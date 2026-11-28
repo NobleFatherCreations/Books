@@ -1,8 +1,8 @@
 === the-60-second-weigh
 title: The 60-second weigh
 question: Is there a quick way to work out whether what's happening is manipulation?
-seo: Is it manipulation? The 60-second weigh, step by step
-short: The quickest way to tell if you're being manipulated, on one screen. Check for danger first, and if it's there, stop and act. Then use the book's eight tools in order: the dial, the ladder, three explanations, the test weight, the gate, the price list, the dashcam and the logbook. End with two sentences kept apart.
+seo: How to tell if you're being manipulated: the 60-second weigh
+short: How to tell if you're being manipulated, in about a minute, on one screen. Check for danger first, and if it's there, stop and act. Then use the book's eight tools in order: the dial, the ladder, three explanations, the test weight, the gate, the price list, the dashcam and the logbook. End with two sentences kept apart.
 ---
 The whole book, small enough for a pocket. Run it in order. Each tool has a chapter behind it for when you have more than a minute, and [the kit](ch:field-card) puts all eight on one page.
 
