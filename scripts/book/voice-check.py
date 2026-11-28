@@ -68,7 +68,7 @@ def main():
     for p in sorted(book.glob("0*.md")):
         for slug, body in chapters(p.read_text()):
             for s in scenes(body):
-                for n in set(re.findall(r"\b([A-Z][a-z]{2,})\b", s)) - STOP:
+                for n in set(re.findall(r"\b([A-Z][a-z]{2,})\b(?!['’])", s)) - STOP:
                     seen.setdefault(n, set()).add(slug)
     mine = {slug for slug, _ in chapters(f.read_text())}
     for n, where in sorted(seen.items()):
