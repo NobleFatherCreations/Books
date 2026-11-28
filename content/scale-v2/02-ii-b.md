@@ -16,11 +16,11 @@ Often because the thinking is protecting you from the loss. Investigating feels 
 
 Something ended, or was revealed, or turned out never to have been what you thought. Underneath it is a loss. A person, a marriage, a community, a version of your own history, a future you had already spent years living in your head.
 
-Grief can't be survived in large pieces. Analysis can. So the mind offers a brilliant substitution: instead of feeling the loss, *build the case*. Reread the messages. Rebuild the timeline. Find the tell in the 2019 photo. Learn the vocabulary. Name the tactics. Explain it, completely, until it makes sense.
+Grief is too big to take in all at once. Analysis comes in small pieces. So the mind offers a brilliant substitution: instead of feeling the loss, *build the case*. Reread the messages. Rebuild the timeline. Find the tell in the 2019 photo. Learn the vocabulary. Name the tactics. Explain it, completely, until it makes sense.
 
 And it works. Analysis is absorbing and it feels like progress, and **it postpones the feeling indefinitely.** It's hard to grieve something you're still investigating. It's very hard to cry while cross-referencing a bank statement, which is partly why people cross-reference bank statements at midnight.
 
-Grief researchers have a name for a version of this. In 2007, Margaret Stroebe and colleagues proposed that rumination after a death, going over and over why it happened and what it means, can work as avoidance: a way of not facing the painful reality of the loss. Their work is about bereavement. The shape fits any loss where the mind prefers *why* to *gone*.
+Grief researchers have studied a version of this. In 2007, Margaret Stroebe and colleagues proposed that rumination after a death, going over and over why it happened and what it means, can work as avoidance: a way of not facing the painful reality of the loss. Their work is about bereavement. The shape fits any loss where the mind prefers *why* to *gone*.
 
 ::: ask
 Ask yourself: if I found the missing piece tonight, what would change tomorrow?
@@ -106,7 +106,7 @@ She closes the laptop and says the sentence out loud in her kitchen. "I was marr
 
 Then she cries, properly, for the first time since April.
 
-She doesn't delete the spreadsheet. She stops adding rows, and on Sunday she rings her sister instead.
+She doesn't delete the spreadsheet. She stops adding rows, and on Sunday she calls her sister instead.
 :::
 
 ## Say it back
@@ -143,11 +143,11 @@ question: Now that I know the truth, was any of it real?
 seo: Was the whole relationship a lie? Sorting your memories
 short: After a betrayal comes out, the whole relationship can feel like a lie, and the mind rewrites every memory at once: the holiday was cover, the kindness was strategy. Some of that is accurate, because you finally have the missing facts. A total overwrite isn't. Sort memories one at a time into still true, needs revising and can't know.
 ---
-Picture the album. Every photo from those years, in order. The holiday, the flat with the bad boiler, the birthday where the cake collapsed and everyone ate it off the plate anyway.
+Picture the album. Every photo from those years, in order. The holiday, the apartment with the bad heater, the birthday where the cake collapsed and everyone ate it off the plate anyway.
 
 Then something comes out. A confession, a document, a diagnosis, a pattern you finally see. And overnight someone goes through the whole album with a red pen and rewrites every caption.
 
-"Crete, 2018" becomes "Crete, 2018 (he was texting her from the pool)." The birthday becomes maintenance. The good year becomes a lull. The photo you loved is now unbearable, because you can see what he was doing with his hand. By morning even the boiler looks like an accomplice.
+"Crete, 2018" becomes "Crete, 2018 (he was texting her from the pool)." The birthday becomes maintenance. The good year becomes a lull. The photo you loved is now unbearable, because you can see what he was doing with his hand. By morning even the heater looks like an accomplice.
 
 If you've scrolled back through four years of photos at 3am, zooming in to check whether he looked guilty at a barbecue, you've met the red pen: the habit of going back over the past and rewriting every caption.
 
@@ -223,7 +223,7 @@ She puts the birthday photo back on the fridge, under the magnet from Lisbon.
 
 ## The rewrite runs the other way, too
 
-After you leave, the red pen can switch sides. Lonely evenings start recaptioning the album in soft focus: the holidays, the in-jokes, the way he was with your mum. The fights fade to grey. Suddenly it was mostly good, and maybe you overreacted.
+After you leave, the red pen can switch sides. Lonely evenings start recaptioning the album in soft focus: the holidays, the in-jokes, the way he was with your mother. The fights fade to grey. Suddenly it was mostly good, and maybe you overreacted.
 
 That rewrite is just as total, and just as unsorted. It's also exactly what [hoovering](/playbook/hoovering-relief-bait) works with, when someone gets back in touch at the moment the album looks its best. Run the same three captions. A good memory that's still true doesn't cancel a bad one that's still true.
 
@@ -232,7 +232,7 @@ That rewrite is just as total, and just as unsorted. It's also exactly what [hoo
 The person who did the harm will often have opinions about your album.
 
 ::: warn If they tell you you're rewriting history
-"We had good times, so you're rewriting history" is a sentence that tries to use the still-true photos to cancel the needs-revising ones. Both stay in the album. Telling you that what you remember never happened has a Decoder page, [revisionist history](/playbook/revisionist-history), and it's a close relative of [gaslighting](/playbook/gaslighting). If someone hands you this chapter to argue the good times prove you're wrong about them, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+"We had good times, so you're rewriting history" is a sentence that tries to use the still-true photos to cancel the needs-revising ones. Both stay in the album. Telling you that what you remember never happened has a Pattern Decoder page, [revisionist history](/playbook/revisionist-history), and it's a close relative of [gaslighting](/playbook/gaslighting). If someone hands you this chapter to argue the good times prove you're wrong about them, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
 "Can't know" is about memories. It never means you owe anyone contact, another chance or an open door. If you're afraid of them, go to [When weighing stops](ch:when-weighing-stops).
 :::
@@ -246,7 +246,7 @@ Seven memories from seven different albums. Give each one a caption before you t
 - She was lovely to you on the Crete holiday. The affair started two years later. || Still true. The new fact doesn't reach a holiday two years before it began.
 - He said he'd never been happier, the week you got engaged. He was seeing someone else at the time. || Needs revising, and partly can't know. You know what he was hiding. You can't know what he felt.
 - It's 3am, the truth came out yesterday, and you're recaptioning a whole decade. What do you ask yourself? || Which part of this memory does the new fact actually touch? Then do one photo, not the album.
-- The church paid your mum's rent when she was ill. Its leaders hid abuse for years. || Still true. An institution can hide harm and still have paid the rent. Both go in the album.
+- The church paid your mother's rent when she was ill. Its leaders hid abuse for years. || Still true. An institution can hide harm and still have paid the rent. Both go in the album.
 - He worked late every Thursday that year. The affair was on Thursdays. || Needs revising. The new fact lands right on it.
 - You both laughed until you cried when the ferry left without you. || Still true. Your laugh was yours, whatever his was doing.
 :::
@@ -256,7 +256,7 @@ If the rewrite has left you doubting your memory itself, asking whether you're m
 :::
 
 ::: try Try three photos
-Open your camera roll and pick three photos from the years in question: single moments, like one dinner or one car journey. Under each one, in your notes app, write one caption: still true, needs revising, or can't know. Stop at three. Three is enough to break the rewrite-everything reflex, and the rest of your life can wait until you've slept.
+Open your camera roll and pick three photos from the years in question: single moments, like one dinner or one car ride. Under each one, in your notes app, write one caption: still true, needs revising, or can't know. Stop at three. Three is enough to break the rewrite-everything reflex, and the rest of your life can wait until you've slept.
 :::
 
 The finished position sounds like this: *That person did real harm, and that Tuesday was genuinely good.* Neither half weakens the other. If the rewriting mostly happens in the small hours, the problem may be the hour as much as the album, and [The state you're judging from](ch:the-state-youre-judging-from) is the checklist for that.
@@ -328,7 +328,7 @@ How long since you said any of this out loud to someone who would push back? Thi
 
 ### How long have you been in this?
 
-Reading old messages, scrolling their profile, rereading the thread. My rough line is forty minutes. Past that, you've stopped gathering and started marinating. Minute ninety of a scroll is where the missing piece isn't.
+Reading old messages, scrolling their profile, rereading the thread. My rough line is forty minutes. Past that, you've stopped gathering and started marinating. By minute ninety of a scroll, the missing piece still isn't there.
 
 ### What time is it?
 
@@ -338,7 +338,7 @@ After midnight, no verdicts. Write it down, put the phone across the room, and d
 
 Other people are the correction. They don't have to be wiser than you. Saying a conclusion out loud to someone outside your head forces it through language, and a surprising number of certainties don't survive the trip. You've had it happen: you start explaining, and halfway through you hear it.
 
-Take that away and judgement runs in a closed loop. Every pass raises your confidence and none of them raises your accuracy. This is exactly why controlling partners and cults both work to cut people off. A lone person is easier to influence, and a lone person also **loses the mechanism that would have caught it.** The Decoder has the full page on [isolation](/playbook/isolation).
+Take that away and judgement runs in a closed loop. Every pass raises your confidence and none of them raises your accuracy. This is exactly why controlling partners and cults both work to cut people off. A lone person is easier to influence, and a lone person also **loses the mechanism that would have caught it.** The Pattern Decoder has the full page on [isolation](/playbook/isolation).
 
 ## The reverse reading
 
@@ -353,7 +353,7 @@ Compare "I'm exhausted this month because of work" with "I'm exhausted every tim
 ::: scene
 *Made up, but you've met these people.*
 
-Every Sunday, Marcus comes home from Leah's flat feeling like he's done something wrong. He can't say what.
+Every Sunday, Marcus comes home from Leah's apartment feeling like he's done something wrong. He can't say what.
 
 He starts running the checklist on Sunday mornings, in her bathroom, on his phone. Slept: four hours, three weekends running. Alone with it: he hasn't told anyone. How long: the "talks" start around midnight and end near three.
 
@@ -429,14 +429,14 @@ It looks messier than most people expect. Healthy couples argue, disappoint each
 ## Eight myths about healthy relationships
 
 ::: myth
-- **Myth:** Healthy couples don't fight. / **True:** They disagree regularly, mostly about nothing. The bins. The thermostat. Whose turn it is to ring the plumber.
+- **Myth:** Healthy couples don't fight. / **True:** They disagree regularly, mostly about nothing: the trash, the thermostat, whose turn it is to call the plumber.
 - **Myth:** Healthy couples solve their problems. / **True:** Most of their problems are permanent. They learn to live with them and keep talking about them.
-- **Myth:** In a good relationship you're never disappointed. / **True:** Forgotten things, small broken promises, someone not showing up the way you needed. Routinely.
+- **Myth:** In a good relationship you're never disappointed. / **True:** It happens routinely: forgotten things, small broken promises, someone not showing up the way you needed.
 - **Myth:** Healthy people don't get defensive. / **True:** They do, especially when tired. They come back to it later, and that's the part that matters.
 - **Myth:** A good partner always puts you first. / **True:** People put themselves first regularly. You did it this morning, with the last of the hot water.
-- **Myth:** Good couples feel close all the time. / **True:** Weeks or months of being less close, for no dramatic reason, that then pass.
+- **Myth:** Good couples feel close all the time. / **True:** They go through weeks or months of feeling less close, for no dramatic reason, and then it passes.
 - **Myth:** When it's right, it feels easy. / **True:** Plenty of good couples have a subject or two they've handled badly for years.
-- **Myth:** Real love looks like the couples online. / **True:** The couple filming their anniversary dinner is not, at that moment, arguing about the bins. You're watching the trailer.
+- **Myth:** Real love looks like the couples online. / **True:** The couple filming their anniversary dinner is not, at that moment, arguing about the trash. You're watching the trailer.
 :::
 
 Everyone is sometimes unfair to the people closest to them, too. You've probably been unfair to someone who loves you this year, over something you can't now remember. How often, and what happens afterwards, is what separates that from anything worse.
@@ -464,14 +464,14 @@ So if healthy relationships contain all of that, what separates them? Four marks
 3. **"No" is survivable.** Refusing something costs some disappointment, and never your standing. That's [the cost of "no"](ch:the-cost-of-no).
 4. **Your freedom isn't shrinking.** Over a year, the moves open to you (friendships, money, going places, having opinions) stay the same or grow.
 
-Every one of those marks is about the morning after, and none of them is about the row.
+Every one of those marks is about the morning after, and none of them is about the argument.
 
 ::: tool THE TEST WEIGHT
-When a row or a sulk has you braced for the worst, or telling yourself it's nothing.
-Ask yourself: am I weighing the row, or the morning after it?
+When an argument or a sulk has you braced for the worst, or telling yourself it's nothing.
+Ask yourself: am I weighing the argument, or the morning after it?
 :::
 
-::: compare The morning after the same row
+::: compare The morning after the same argument
 | Healthy aftermath | Worrying aftermath |
 |---|---|
 | Someone brings it up again, calmer. | Nobody may bring it up again, or only one person may. |
@@ -510,12 +510,12 @@ A month later the note is still on the fridge, and nobody has mentioned the dinn
 Sort each one before you tap. Trouble tells you little by itself. The aftermath tells you more.
 
 ::: sort
-- You've stopped seeing two friends because it causes rows. || Aftermath, and a serious one. Your freedom is shrinking.
+- You've stopped seeing two friends because it causes arguments. || Aftermath, and a serious one. Your freedom is shrinking.
 - They forgot your birthday. || Trouble. Doesn't tell you much yet. What happened when you mentioned it?
 - Name the four marks. || Things can be named. Repair happens. "No" is survivable. Your freedom isn't shrinking.
 - When you said you were hurt, they told you you're too sensitive. || Aftermath, and a bad one. The problem got swapped for your reaction.
 - They were defensive when you raised it. || Trouble. Healthy people get defensive. Did they come back to it?
-- He went quiet after a row and you're already drafting a three-page apology. What do you ask yourself? || Am I weighing the row, or the morning after it? Wait for the morning, then grade that.
+- He went quiet after an argument and you're already drafting a three-page apology. What do you ask yourself? || Am I weighing the argument, or the morning after it? Wait for the morning, then grade that.
 - You argue about money every couple of months. || Trouble. A perpetual problem, like most couples have. Watch how the arguments end.
 - You turned down their family's Christmas and they sulked for an afternoon. || Aftermath, and survivable. Some disappointment, no lasting price. Keep watching if it grows.
 - After the argument, they came back the next day and said what they'd got wrong. || Aftermath, and a good one. Something got repaired.
@@ -525,7 +525,7 @@ Sort each one before you tap. Trouble tells you little by itself. The aftermath 
 
 You can't install a different childhood. You can gather evidence.
 
-Fiction is a poor sample. Stories compress years into incidents and demand a resolution. Relationship content online is worse, because it's edited by the people in it. Real relationships are mostly logistics and low-grade negotiation, broken up by ordinary disappointment. A reader grading a partner against a screenplay will find them wanting, correctly, and for no reason.
+Fiction is a poor sample. Stories compress years into incidents and demand a resolution. Relationship content online is worse, because it's edited by the people in it. Real relationships are mostly logistics and low-grade negotiation, broken up by ordinary disappointment. A reader who grades a partner against a screenplay will find the partner lacking every time, for no good reason.
 
 People are a better sample, if you ask them the right question.
 

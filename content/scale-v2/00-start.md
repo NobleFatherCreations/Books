@@ -20,20 +20,20 @@ Everyone else: pick the heading that sounds most like what's going on. You don't
 
 Fights are normal, loud ones included, if they're about something specific, they pass, and you can both still argue back. It's a different thing if you've started editing yourself before you speak, to dodge their reaction, and your life is quietly getting smaller. These three chapters tell the two apart.
 
-You love them, and something keeps happening that you can't name. Stop three is a test, so read [Before you test](ch:before-you-test-is-testing-safe) before you run it.
+You love them, and something keeps happening that you can't name. The third chapter below is a test, so read [Before you test](ch:before-you-test-is-testing-safe) before you run it.
 
 1. [Conflict or control](ch:conflict-or-control): bad weather that blows over, or a climate you've started dressing for.
-2. [One thing is not a pattern](ch:one-thing-is-not-a-pattern): the four questions that turn a bad night into evidence or let it go.
-3. [The cost of "no"](ch:the-cost-of-no): refuse something small, then read the price list of what it costs you.
+2. [One thing is not a pattern](ch:one-thing-is-not-a-pattern): the four questions that decide whether a bad night counts as evidence or gets let go.
+3. [The cost of "no"](ch:the-cost-of-no): refuse something small, then see what it costs you.
 
 ## Is it love bombing, or are they just keen?
 
-Early on you can't weigh the whole person, because there isn't enough of them yet. You can weigh the pace, and what happens to it when you slow things down. Someone keen lets you set the speed. Someone love bombing needs you to keep up. Start with these three.
+Early on you can't weigh the whole person, because there isn't enough of them yet. You can weigh the pace, and what happens to it when you slow things down. Someone who's keen lets you set the speed. Someone who's love bombing needs you to keep up. Start with these three.
 
 Three weeks in, they've said "soulmate" and you've said "um." Your gut has opinions you can't check yet.
 
 1. [Weighing someone new](ch:weighing-someone-new): what you can know in the first ninety days, and what happens when you touch the brake.
-2. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker): which bin each worry belongs in.
+2. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker): which pile each worry belongs in.
 3. [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm): whether your gut is reporting something or remembering someone.
 
 ## Am I overreacting about my family?
@@ -44,16 +44,16 @@ Family comes with thirty years of history and a seating plan. The hard part is d
 
 1. [Weighing your own family](ch:weighing-family): one dinner table, every chair weighed on its own, yours included.
 2. [When people say you're overreacting](ch:when-people-say-youre-overreacting): measure the event and your reaction with separate rulers, then check who's holding them.
-3. [A boundary, or a rule for someone else](ch:a-boundary-or-a-rule): whose behaviour your sentence governs, and whose theirs does.
+3. [A boundary, or a rule for someone else](ch:a-boundary-or-a-rule): which sentences govern your own behaviour and which try to govern theirs.
 
 ## Is my friend using me?
 
-Look at two seasons of the friendship. In a hard season the giving tips one way for a reason you can name, and it tips back later. Using stays one-sided even when their life is fine. Check the boring causes first, then ask for something small and see what comes back.
+Look at two seasons of the friendship. In a hard season the giving tips one way for a reason you can name, and it tips back later. Using you stays one-sided even when their life is fine. Check the boring causes first, then ask for something small and see what comes back.
 
-Every message is a favour or a sulk. They might be in a hard season, or they might have worked out that you never say no.
+Every message from them is either a favour or a sulk. They might be in a hard season, or they might have worked out that you never say no.
 
 1. [Weighing a friend](ch:weighing-a-friend): the two-season ledger of give and take.
-2. [The boring explanations](ch:the-boring-explanations): tired, broke, grieving, bad at texting, checked first.
+2. [The boring explanations](ch:the-boring-explanations): tired, broke, grieving or just bad at texting, all checked first.
 3. [The naming test](ch:the-naming-test): say what happened and how it landed, then watch what they do with it.
 
 ## Is it my boss, or the whole place?
@@ -138,7 +138,7 @@ The Toolbox at the back holds [the kit](ch:field-card): the eight tools on one p
 
 Anyone trying to read a person and not wanting to get it wrong. Someone in a relationship that confuses them. Someone dating again after a bad one, whose alarm now goes off at a late reply. Someone whose friends have all reached a verdict and who'd like to reach their own. Someone who has started to wonder if they're the problem, which is a fair question and gets a fair chapter.
 
-It's for people of every gender and age, in relationships of every kind. The examples switch on purpose: men get controlled in them, parents and flatmates and people past sixty weigh in them, and plenty of them have no partner in the story at all.
+It's for people of every gender and age, in relationships of every kind. The examples switch on purpose: men get controlled in them, parents and housemates and people past sixty weigh in them, and plenty of them have no partner in the story at all.
 
 ## The rest of the library
 

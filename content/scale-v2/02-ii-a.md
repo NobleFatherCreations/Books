@@ -12,7 +12,7 @@ It is still tuned to that room.
 
 Nothing in you broke. The system did what it was built to do. A person who learns, at nine or nineteen or thirty-four, that a particular silence comes before shouting grows a fast, very reliable alarm for that silence. That alarm may have kept you safe for years.
 
-The trouble is that it doesn't know the war ended, and it doesn't check ID.
+The trouble is that it doesn't know the danger is over, and it doesn't check ID.
 
 ## What is hypervigilance?
 
@@ -20,7 +20,7 @@ Hypervigilance is a threat alarm with the threshold turned down and the speed tu
 
 It tends to grow wherever danger was real and hard to predict. It fires on *resemblance* rather than evidence, because in the place that built it there was no time to gather evidence. By the time you had proof, it was too late to use it. So the system learned to act on the first two notes of the song.
 
-That means it now fires on anyone who happens to hit those two notes. A build. A cadence. A particular flavour of silence. Someone who pauses before answering the way your father paused before answering.
+That means it now fires on anyone who happens to hit those two notes. A similar build, a similar way of speaking, a similar kind of silence, or someone who pauses before answering the way your father paused before answering.
 
 The alarm is real, and it's reporting something true. What it reports is *this resembles the thing that hurt me.* That's information about your history. It isn't yet information about the person in front of you.
 
@@ -166,7 +166,7 @@ Yes, as a first reading. Your gut is fast pattern-matching on lots of small sign
 
 Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and it's fast.
 
-Almost everyone has overridden that signal to be polite, or to avoid seeming paranoid, and sometimes it costs a lot. Smaller version: you've stayed at a party an hour longer than your gut wanted, because leaving felt rude, and spent that hour next to someone explaining crypto.
+Almost everyone has overridden that signal to be polite, or to avoid seeming paranoid, and sometimes it costs a lot. Here's a smaller version: you've stayed at a party an hour longer than your gut wanted, because leaving felt rude, and spent that hour next to someone explaining crypto.
 
 ## Why the gut can't be the whole case
 
@@ -232,7 +232,7 @@ Reading someone's "recently played" at 2am for evidence of a secret emotional li
 
 Five weeks in, Nadia's gut says something is off about Chris. Her friends love him. She can't say why, so she gives it ten minutes and the back of a receipt, camera facts only.
 
-One: he has given her three different reasons why he's between flats. Two: when she asked what he does at work, he talked for five minutes about his boss and never said. Three: he has asked to borrow money twice, three hundred for a deposit and then a hundred and fifty "till Friday."
+One: he has given her three different reasons why he's between apartments. Two: when she asked what he does at work, he talked for five minutes about his boss and never said. Three: he has asked to borrow money twice, three hundred for a deposit and then a hundred and fifty "till Friday."
 
 Three items. A sensor reading. She doesn't accuse him of anything. She says no to the loan and asks for his new landlord's name, so she can help with the move.
 
@@ -241,7 +241,7 @@ He goes cold. Then he says she obviously doesn't trust him after everything he's
 Two weeks later a mutual friend tells her Chris owes money to two other women he met this year. Both heard about the same deposit.
 :::
 
-The move he made when she said no has a page in the Decoder: [guilt-tripping](/playbook/guilt-tripping). Notice what Nadia didn't need. She didn't need to be sure before she kept her money. She only needed to be sure before she said anything about him.
+The move he made when she said no has a page in the Pattern Decoder: [guilt-tripping](/playbook/guilt-tripping). Notice what Nadia didn't need. She didn't need to be sure before she kept her money. She only needed to be sure before she said anything about him.
 
 ## The exception that outranks the test
 
@@ -251,7 +251,7 @@ Dread you can't explain is still worth acting on **for safety**. If you can't na
 You do not need to justify a decision that costs you an inconvenience when the other choice might cost you everything.
 :::
 
-The distinction is between *protecting yourself*, which needs no evidence at all, and *concluding something about a person*, which does. You can decline the lift and hold the question open. Those aren't in conflict, and confusing them is why people either ignore their instincts or convict on them.
+The distinction is between *protecting yourself*, which needs no evidence at all, and *concluding something about a person*, which does. You can decline the ride and hold the question open. Those aren't in conflict, and confusing them is why people either ignore their instincts or convict on them.
 
 ## Say it back
 
@@ -276,7 +276,7 @@ question: How do I know if it's my gut telling me something, or just my anxiety?
 seo: Gut feeling or anxiety? How to tell intuition from fear
 short: Gut feeling or anxiety? A gut feeling points at something specific outside you, and it settles or sharpens when you get information. Anxiety is vaguer, loops back to you, and wants another answer every time it gets one. OCD doubt, trauma alarms and attachment panic have their own tells. Having anxiety doesn't make you wrong. Intuition informs. Anxiety interrogates.
 ---
-Intuition and anxiety ring from the same number. Both go off in your chest, both say "something's wrong," and neither leaves its name.
+Intuition and anxiety feel alike at first. Both go off in your chest, both say "something's wrong," and neither says who's calling.
 
 The difference is what each one does with an answer. Give intuition a fact and it either settles or sharpens into a better question.
 
@@ -322,7 +322,7 @@ There's research on the trap. In a 1995 study, Arnoud Arntz and colleagues found
 
 The researchers called it ex-consequentia reasoning: *I feel afraid, so there must be something to be afraid of.* Your fear is a reading about you. Treat it as one, and go and find the facts about them.
 
-Having anxiety doesn't make you wrong. Anxious people get lied to, cheated on and controlled like everyone else, and a person who wants to control you will find your anxiety very convenient. "That's just your anxiety," used to close down a specific question, is something the Decoder calls [trash-can diagnosis](/playbook/accountability-evasion-via-diagnosis-trash-can-diagnosis).
+Having anxiety doesn't make you wrong. Anxious people get lied to, cheated on and controlled like everyone else, and a person who wants to control you will find your anxiety very convenient. "That's just your anxiety," used to close down a specific question, is something the Pattern Decoder calls [trash-can diagnosis](/playbook/accountability-evasion-via-diagnosis-trash-can-diagnosis).
 
 ## Is it my gut or my OCD?
 
@@ -367,7 +367,7 @@ The feeling drops for about four minutes. Then it starts on whether "yes!!" is s
 
 Farah puts the phone face down and waits the twenty minutes.
 
-Jess gets in at 12.15 with a takeaway.
+Jess gets in at 12.15 with takeout.
 :::
 
 ## Name the source
@@ -423,9 +423,9 @@ Place it on [the gradient](ch:the-gradient), the seven-position dial from rude t
 
 Most arguments about overreacting fall apart once you split the reaction in two. Your feeling and your action get measured separately.
 
-Feelings don't have to be proportionate. You can feel furious about a missed bin day. That's yours to feel, and it's allowed. Actions have to be sized: what you said, how loudly, what you did, and for how long. "Overreacting" is only a fair word for actions. Nobody gets to tell you your feeling was the wrong size.
+Feelings don't have to be proportionate. You can feel furious about a mug left on the counter. That's yours to feel, and it's allowed. Actions have to be sized: what you said, how loudly, what you did, and for how long. "Overreacting" is only a fair word for actions. Nobody gets to tell you your feeling was the wrong size.
 
-Then add history. A big reaction to a small event can be the right size for the fortieth time it happened. If so, say the fortieth time out loud, because the other person can only see tonight's bin. And if the history is older than this relationship, [Your detector has a history](ch:your-detector-has-a-history) helps you find which room it's from.
+Then add history. A big reaction to a small event can be the right size for the fortieth time it happened. If so, say the fortieth time out loud, because the other person can only see tonight's mug. And if the history is older than this relationship, [Your detector has a history](ch:your-detector-has-a-history) helps you find which room it's from.
 
 ## Then check who's holding the rulers
 
@@ -433,7 +433,7 @@ The same measurement means different things depending on who takes it.
 
 - **The person who did it.** They have a reason to want a short ruler for the event and a long one for your reaction. Their verdict counts, but it counts least.
 - **Someone with no stake.** A friend who likes you both, a sibling who wasn't there. Their read is worth the most.
-- **You, at 2am.** Every ruler is longer at 2am. [The state you're judging from](ch:the-state-youre-judging-from) explains why.
+- **You, at 2am.** Everything measures bigger at 2am. [The state you're judging from](ch:the-state-youre-judging-from) explains why.
 - **The group chat.** It will tell you you're *under*-reacting to a missed call. It's casting a drama, and your partner just got the villain's part. If you've been in that chat for someone else, you may have done some of the casting.
 
 ::: ask
@@ -482,7 +482,7 @@ When you're told you're overreacting, you can agree to look at your reaction and
 **You:** "Okay. When can we talk about it?"
 :::
 
-Refusing to discuss what you said until your tone is perfect has a Decoder page: [tone policing](/playbook/tone-policing). So does being told that what you feel is wrong: [emotional invalidation](/playbook/emotional-invalidation).
+Refusing to discuss what you said until your tone is perfect has a Pattern Decoder page: [tone policing](/playbook/tone-policing). So does being told that what you feel is wrong: [emotional invalidation](/playbook/emotional-invalidation).
 
 ::: warn If this chapter is used on you
 If someone hands you this chapter, or the tree above, to prove you're overreacting about them, that is the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) describes. The rulers are yours to hold. And you never need to win the size argument before you protect yourself.
@@ -537,7 +537,7 @@ He looks at the list. "Right-hand actions. All three."
 
 He deletes the draft and texts: "You forgot my birthday, you knucklehead."
 
-Wes calls inside a minute. "Oh no. Oh, Dan. First round's mine Friday. Second as well."
+Wes calls inside a minute. "Oh no. Oh, Dan. Drinks are on me Friday. The first two rounds."
 :::
 
 ## Measure it again, without looking
@@ -565,7 +565,7 @@ short: Cognitive biases in relationships are the mental shortcuts people judge e
 ---
 Your brain judges people with shortcuts. They're fast, they're usually fine, and they go wrong in predictable directions. Psychologists have been cataloguing them for about fifty years, and the news for you personally isn't great: you aren't special. Everyone has them, including everyone who has ever written a book about them. This one included.
 
-So here's a field guide. Think of a bird-spotter's guide, except every bird lives in your head. Each card has the name, one sentence on what it does, how it looks in the wild, and one move that checks it.
+So here's a field guide. Think of a birdwatcher's guide, except every bird lives in your head. Each card has the name, one sentence on what it does, how it looks in the wild, and one move that checks it.
 
 ## What are cognitive biases in relationships?
 
@@ -613,7 +613,7 @@ If your detector was tuned in a room where things often *were* on purpose, expec
 
 In 1977, Richard Nisbett and Timothy Wilson showed students one of two videos of the same lecturer, acting either warm or cold. Students who saw him warm found his appearance, mannerisms and accent appealing. Students who saw him cold found the same things irritating. They didn't know their overall impression was doing it.
 
-The halo is a controlling person's best friend: concerns about how they treat you get answered with how much everyone loves them, a move the Decoder calls [halo effect exploitation](/playbook/halo-effect-exploitation).
+The halo is a controlling person's best friend: concerns about how they treat you get answered with how much everyone loves them, a move the Pattern Decoder calls [halo effect exploitation](/playbook/halo-effect-exploitation).
 
 ### 4. Negativity bias
 
@@ -643,7 +643,7 @@ It's also the engine of "I should have known," which is unfair to the version of
 
 **What it does:** reaches the conclusion you want, then finds reasons that sound fair.
 
-**In the wild:** You want him to be the one, so the lie about his job was "a misunderstanding." Or you want out, so forgetting your mum's birthday was "contempt."
+**In the wild:** You want him to be the one, so the lie about his job was "a misunderstanding." Or you want out, so forgetting your mother's birthday was "contempt."
 
 **Counter-move:** Ask what you'd conclude if you wanted the opposite. If the evidence would flip, it wasn't the evidence deciding.
 
@@ -688,7 +688,7 @@ Theo's manager, Ruth, sends emails like "Need this by 3." and "See me." By week 
 
 He runs three cards. Hostile attribution: what would innocent emails look like? Exactly like these. Fundamental attribution error: what would make a decent person write like that? Back-to-back meetings. Negativity bias: he counts. Eleven curt emails. Also, she put his name on the update to the director and asked how his son's operation went.
 
-On Thursday he mentions the emails. Ruth looks horrified. "God, I write them in the lift. I'll add a hello."
+On Thursday he mentions the emails. Ruth looks horrified. "God, I write them in the elevator. I'll add a hello."
 
 She never adds a hello.
 :::
