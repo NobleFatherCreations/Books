@@ -42,7 +42,7 @@ The columns are the seats: in public with you, in private with you, with other p
 | Targeting | Warm, attentive, jokes about how lucky they are | Cold, cutting, contemptuous | Easy and generous with everyone, including the people closest to them |
 :::
 
-The bottom row has a Decoder page: [Dr Jekyll and Mr Hyde](/playbook/performative-public-affection-dr-jekyll-and-mr-hyde) (performative public affection). Its sharpest form is the partner whose public warmth is so convincing that your friends would never believe the private version, which is part of what the warmth is for.
+The bottom row has a Pattern Decoder page: [Dr Jekyll and Mr Hyde](/playbook/performative-public-affection-dr-jekyll-and-mr-hyde) (performative public affection). Its sharpest form is the partner whose public warmth is so convincing that your friends would never believe the private version, which is part of what the warmth is for.
 
 ## Three questions that fill in the table
 
@@ -58,7 +58,7 @@ Check before you decide, and check in specifics. Think of how they treat a waite
 
 ## What if everyone is difficult with me?
 
-Then turn the test around. If every partner, flatmate, boss and friend has turned out to be the problem, the audience test points at the one person who was at every one of those dinners. That might be bad luck, or a detector tuned to one kind of person. It might be you. [Am I the one doing it?](ch:am-i-the-one-doing-it) checks.
+Then turn the test around. If every partner, roommate, boss and friend has turned out to be the problem, the audience test points at the one person who was at every one of those dinners. That might be bad luck, or a detector tuned to one kind of person. It might be you. [Am I the one doing it?](ch:am-i-the-one-doing-it) checks.
 
 Two honest footnotes. A detector set by an old relationship can keep choosing the same kind of person, and [Your detector has a history](ch:your-detector-has-a-history) is about that. And people who have been treated badly for years sometimes find it everywhere afterwards, which is a reason to check. Being treated badly more than once doesn't mean you caused it, and it's no verdict on you.
 
@@ -87,13 +87,13 @@ Tony has started to wonder whether Michelle saves her worst for him. At work she
 
 He tries the three questions for a month, and asks nobody anything leading.
 
-Across people: on the phone to her dad she's short within two minutes. With her sister, the same. With the neighbour who drops round, she's lovely.
+Across people: on the phone to her dad she's short within two minutes. With her sister, the same. With the neighbor who drops by, she's lovely.
 
-Across witnesses: their two teenagers are in the kitchen for most of it, and she doesn't change gear for them. When his mother visits, she's all smiles.
+Across witnesses: their two teenagers are in the kitchen for most of it, and she doesn't change how she acts for them. When his mother visits, she's all smiles.
 
-Across stakes: it doesn't cluster around anything he asks for. It clusters around Fridays, and around the weeks when he's the one doing the school run.
+Across stakes: it doesn't cluster around anything he asks for. It clusters around Fridays, and around the weeks when he's the one driving the kids to school.
 
-Then their fifteen-year-old, loading her own plate into the dishwasher, says, "Mum's only like that with you, you know."
+Then their fifteen-year-old, loading her own plate into the dishwasher, says, "You know she's only like that with you."
 
 Tony doesn't know whether that's a witness or a teenager taking a side. He writes it in the third column anyway, and leaves the other two half full.
 :::
@@ -103,13 +103,13 @@ Tony doesn't know whether that's a witness or a teenager taking a side. He write
 Cover the answers. Personality, intimacy or targeting?
 
 ::: sort
-- He mocks your accent at home, and goes quiet mid-sentence when his sister walks in. || Targeting. A behaviour that pauses when observed can be controlled.
+- He mocks your accent at home, and goes quiet mid-sentence when his sister walks in. || That's targeting. A behaviour that pauses when observed can be controlled.
 - Everyone you've dated for ten years has "turned out" cold with you and only you. || Turn the test around. You're the common factor, so [check the mirror](ch:am-i-the-one-doing-it) before the verdict.
-- He's snappish with you, his mum and his best friend, and polite with everyone else. Witnesses make no difference. || Intimacy. Closeness wears down his manners. Worth raising, and a different problem from targeting.
+- He's snappish with you, his mother and his best friend, and polite with everyone else. Witnesses make no difference. || That's intimacy. Closeness wears down his manners. Worth raising, and a different problem from targeting.
 - Charming at the party, cold the moment the car doors shut. What do you ask yourself? || Would this still be happening if someone walked in right now? Then check the other two columns.
-- She's sharp with you, the shop assistant, her boss and her own brother, in public and in private. || Personality. Unpleasant, maybe, but the same show for every audience.
+- She's sharp with you, the store clerk, her boss and her own brother, in public and in private. || That's personality. It's unpleasant, maybe, but the same show for every audience.
 - She's short with you only when you ask her for help with money. || Look at stakes. It appears where you ask for something, which is worth watching over time.
-- She's warm to you at dinner parties and silent and cold the moment the front door closes. With her friends she's warm all the time. || Targeting. Only you, only unwatched.
+- She's warm to you at dinner parties and silent and cold the moment the front door closes. With her friends she's warm all the time. || That's targeting. It's only you, and only when unwatched.
 :::
 
 ## If someone turns the audience test on you
@@ -145,10 +145,10 @@ Now hand the card to four different people and let each of them say it to you.
 ::: compare The swap
 | Who says it | What saying no would cost you | What the sentence actually is |
 |---|---|---|
-| A friend who's moving flat | A bit of guilt, and you help next time | A request |
+| A friend who's moving apartments | A bit of guilt, and you help next time | A request |
 | A partner who controls the household money | The grocery money arrives late, with a speech about who pays for everything | An instruction, with a smile on it |
-| Your manager | Fewer shifts on the next rota, and a cooler reference | An instruction you can't prove was one |
-| Your landlord, about letting a buyer view the flat | Your lease renewal, which is to say your home | Whatever he wants to call it |
+| Your manager | Fewer shifts on the next schedule, and a cooler reference | An instruction you can't prove was one |
+| Your landlord, about letting a buyer view the apartment | Your lease renewal, which is to say your home | Whatever he wants to call it |
 :::
 
 The same fourteen words, read in the same tone. Four different sentences.
@@ -183,7 +183,7 @@ Add the quiet ones too, because they're easy to miss: whose name is on the lease
 
 ## What power does to ordinary behaviour
 
-- **Requests become instructions.** A boss saying "no pressure" has not removed the pressure. They've removed their name from it. The Decoder calls the general move [plausible deniability](/playbook/plausible-deniability).
+- **Requests become instructions.** A boss saying "no pressure" has not removed the pressure. They've removed their name from it. The Pattern Decoder calls the general move [plausible deniability](/playbook/plausible-deniability).
 - **Persistence becomes coercion.** Asking three times is asking three times, from a peer. From someone who controls something you need, the third ask isn't a question, and both of you know it.
 - **Silence becomes a message.** When the powerful say nothing, the less powerful have to interpret it, and they assume the worst, because the worst is the safe guess. A hint about what might happen is [intimidation](/playbook/intimidation) even when nothing is ever said outright.
 - **Jokes become policy.** A remark from above sets a norm, whatever was intended. If the head of the department jokes that holidays are for the weak, nobody books a holiday.
@@ -220,9 +220,9 @@ If the person who holds power over you has threatened to use it (your visa, your
 
 ## Run the map in both directions
 
-This is the half readers skip. A map that only ever raises the bar for the people above you is a grievance instrument.
+This is the half readers skip. A map that only ever raises the bar for the people above you is just a way of collecting grievances.
 
-You hold power somewhere. Over a report at work, a student, a younger sibling, a client, a lodger, a partner who depends on your income, a child. In those relationships your ordinary behaviour lands with the same amplification. Your bad mood is weather to you and climate to them. Your casual preference is an instruction. Your "I'm fine" is something they'll spend two days decoding.
+You hold power somewhere. Over a report at work, a student, a younger sibling, a client, a renter in your spare room, a partner who depends on your income, a child. In those relationships your ordinary behaviour lands with the same amplification. Your bad mood is a passing weather event to you, and the permanent climate to them. Your casual preference is an instruction. Your "I'm fine" is something they'll spend two days decoding.
 
 Someone is weighing you with this chapter right now. They've already worked out what you could take from them. You may not have noticed you were holding it.
 
@@ -233,7 +233,7 @@ Lorraine has run her bakery for thirty years. At 9.40pm she texts Toby, nineteen
 
 He says yes. He always says yes. She's told her sister he's the keenest kid she's ever hired.
 
-Then she runs the map on herself. She writes the rota and she'll write his reference. He has one job; she has four staff, and they'd back her. At nineteen, she said yes to everything too.
+Then she runs the map on herself. She writes the schedule and she'll write his reference. He has one job; she has four staff, and they'd back her. At nineteen, she said yes to everything too.
 
 Extra shifts now go on a sheet each Monday, with "can't" printed as an option.
 
@@ -250,11 +250,11 @@ Cover the answers. What has power turned each sentence into?
 
 ::: sort
 - Your manager: "Totally up to you whether you come to the Saturday training." || A request on paper, an instruction in practice, if skipping it would show on your review.
-- A flatmate, about the washing up, for the third time. || Still a request. Annoying, but neither of you holds anything over the other.
+- A roommate, asking about the dishes for the third time. || Still a request. Annoying, but neither of you holds anything over the other.
 - Your landlord, asking a third time whether you'd "consider" the higher rent early. || Persistence from someone who controls your home. The third ask is pressure.
 - A partner who holds all the money goes quiet after you buy a coat. || Silence you have to decode, from someone who controls what you need. Watch what happens to the money next.
-- Your flatmate pays the rent on time and asks you, for the second time, to keep the noise down after eleven. You want to wave it off. What do you ask yourself? || What would a no cost here, and who would pay it? Here, nobody holds much over anybody. It's a request, and a fair one.
-- The head teacher, joking to new staff that "nobody here goes home before six". || Policy, wearing a joke. Watch who leaves at five.
+- Your roommate pays the rent on time and asks you, for the second time, to keep the noise down after eleven. You want to wave it off. What do you ask yourself? || What would a no cost here, and who would pay it? Here, nobody holds much over anybody. It's a request, and a fair one.
+- The principal, joking to new staff that "nobody here goes home before six". || Policy, wearing a joke. Watch who leaves at five.
 - You, texting your intern at 10pm: "only if you're free!" || A request from you, an instruction to them. Run the map on yourself.
 :::
 
@@ -313,7 +313,7 @@ Read across. The left column is what you saw. The right column is what to ask be
 | Little eye contact | Shifty, lying | Respect in some cultures, comfort for many autistic people, shyness for others | None. Eye contact tells you nothing about honesty |
 | Answers the question you asked, not the one you meant | Obtuse, dodging | Literal processing, common in autistic people and in anyone speaking a second language | Ask the question you actually mean |
 | Short, blunt messages | Rude, annoyed | A second language, where softeners ("would you possibly mind") are the hardest part to learn | "Are we okay?" once, then believe the answer |
-| Replies two days later | Punishing you | A different generation or a different life, where messages are post rather than conversation | "Is two days normal for you, or was it this message?" |
+| Replies two days later | Punishing you | A different generation or a different life, where messages are more like letters than conversation | "Is two days normal for you, or was it this message?" |
 | Talks over you, loudly, at dinner | Aggressive, dismissive | In plenty of families, overlapping talk is enthusiasm and silence would be the insult | "Do you want me to fight for the floor, or wait?" |
 | Never says thank you for small things, or says it constantly | Arrogant, or fake | Gratitude and apology norms vary hugely; in some homes you only thank guests | "Does thanking you feel formal to you?" |
 | Keeps score of every penny, or never notices the bill | Tight and controlling, or careless and using you | Money habits are class and family habits. Growing up with little or with plenty both leave marks | "How did money work in your house?" |
@@ -327,7 +327,7 @@ When an autistic person and a non-autistic person misread each other, the usual 
 
 The same logic holds across any two dialects. If you find someone impossible to read, there's a fair chance they find you just as baffling, and are quietly drawing conclusions about your character too.
 
-The Decoder has a page for the version where one dialect gets marked as the correct one and every other way of speaking or working gets graded down: [cultural penalty](/playbook/cultural-penalty). Read it with your own rulebook open. Most of us have marked someone down for doing it their way.
+The Pattern Decoder has a page for the version where one dialect gets marked as the correct one and every other way of speaking or working gets graded down: [cultural penalty](/playbook/cultural-penalty). Read it with your own rulebook open. Most of us have marked someone down for doing it their way.
 
 ::: pull
 The question that catches this: **does my read depend on an unstated assumption about how people are supposed to behave?** If so, check the assumption before it hardens into a verdict.
@@ -337,20 +337,20 @@ The question that catches this: **does my read depend on an unstated assumption 
 
 Ask about the usual, before the incident, and without accusation. "Do you usually take a while to reply, or was this about my message?" "When you say it like that, do you mean it as a decision or as thinking out loud?"
 
-Many norm mismatches dissolve on contact with a direct question, which is one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks. Each person privately concludes the other is doing something to them, and two decent people spend a decade building cases against each other over a full stop and a missing thank-you.
+Many norm mismatches dissolve on contact with a direct question, which is one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks. Each person privately concludes the other is doing something to them, and two decent people spend a decade building cases against each other over a period and a missing thank-you.
 
 Apologies are a good example. How often people say sorry, and for what, is a family norm. Someone raised without the word may sound arrogant to someone raised with it after every sentence. A [non-apology](/playbook/non-apology-apologies) that puts the fault in your feelings is a different thing, and it shows up in any dialect.
 
 ::: scene
 *Made up, but you've met these people.*
 
-Danielle has cooked for Kenji six times. He has seconds, washes up unasked, and has never once said thank you. Her mum, consulted by phone, agrees he takes her for granted, with some enthusiasm.
+Danielle has cooked for Kenji six times. He has seconds, does the dishes unasked, and has never once said thank you. Her mother, consulted by phone, agrees he takes her for granted, with some enthusiasm.
 
 Danielle asks about the norm instead. "You never say thanks for dinner. Is that a you thing or a me thing?"
 
-Kenji looks startled. "In my house you only thanked guests. Thanking family was like calling them visitors. I wash up. That was the thank you."
+Kenji looks startled. "In my house you only thanked guests. Thanking family was like calling them visitors. I do the dishes. That was the thank you."
 
-She tells him that in her family the words are the thank you, and the washing up is just washing up.
+She tells him that in her family the words are the thank you, and doing the dishes is just doing the dishes.
 
 The next week he says, slightly awkwardly, "Thanks. That was really good." He still washes up.
 :::
@@ -405,7 +405,7 @@ question: How do I judge a school, church, employer or organisation that treated
 seo: Institutional betrayal: how to judge what a system rewards
 short: Institutional betrayal is hard to judge because an institution has no single mind, so "did they mean to hurt me?" has no answer. Ask what the structure rewards and protects instead. Who decides? Who audits? Who can remove the people at the top? What happened to the last three people who complained? Institutions leave paper, so check the records.
 ---
-Three beliefs to drop before you start.
+Here are three beliefs to drop before you start.
 
 ::: myth
 - **Myth:** If the people are kind, the place is safe. / **True:** Kind people inside a bad structure still produce bad outcomes. Judging an institution by the person in front of you is like judging the weather by the person handing you an umbrella.
@@ -413,13 +413,13 @@ Three beliefs to drop before you start.
 - **Myth:** Their policy says they take concerns seriously, so they do. / **True:** The policy tells you what they want to be seen to reward. What happened to the last three people who raised a concern tells you what they actually reward.
 :::
 
-Everything before this chapter weighs a person. Institutions need different instruments. Use the person tools on an organisation and you go wrong in both directions: enraged at a machine that was never thinking about you, or reassured by individuals who are genuinely kind inside a structure that isn't. Most of us have shouted at a call handler who earns less than we do and decides nothing.
+Everything before this chapter is about weighing a person. Institutions need different instruments. Use the person tools on an organisation and you go wrong in both directions: enraged at a machine that was never thinking about you, or reassured by individuals who are genuinely kind inside a structure that isn't. Most of us have shouted at a call handler who earns less than we do and decides nothing.
 
 ## There is no mind to read
 
 An institution has no intent. It has hundreds or thousands of people, most of whom mean well, working inside incentives that produce an outcome none of them chose.
 
-That's why the person question fails. "Did they mean to hurt me?" has no answer, because there is no *they*. Swap motive for incentive.
+That's why the person question fails. "Did they mean to hurt me?" has no answer, because there is no *they*. So swap motive for incentive.
 
 ::: pull
 **What does this structure reward, and what does it protect?** The website says what it values. The last three complaints show what it rewards.
@@ -435,7 +435,7 @@ Ask yourself: what happened to the last person who complained?
 
 Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none: their job, the organisation's reputation, a friend higher up. Ask where your report went, who could act on it, and what acting would have cost them.
 
-The psychologists Carly Smith and Jennifer Freyd gave this a name in 2014: **institutional betrayal**. It covers an institution harming the people who depend on it, including by failing to prevent harm or failing to respond well when someone reports it. Their work treats the institution's response as a harm of its own, on top of whatever happened first. If the way they handled your report hurt as much as the original thing, that's why. The Decoder's page is [institutional betrayal](/playbook/institutional-betrayal).
+The psychologists Carly Smith and Jennifer Freyd gave this a name in 2014: **institutional betrayal**. It covers an institution harming the people who depend on it, including by failing to prevent harm or failing to respond well when someone reports it. Their work treats the institution's response as a harm of its own, on top of whatever happened first. If the way they handled your report hurt as much as the original thing, that's why. The Pattern Decoder's page is [institutional betrayal](/playbook/institutional-betrayal).
 
 ## Draw the org chart
 
@@ -488,15 +488,15 @@ Sometimes, when your interests and the organisation's line up. HR's job is to pr
 ::: scene
 *Made up, but you've met these people.*
 
-Carol uses a wheelchair and lives on the fourth floor. The lift has broken five times since spring. When it's down, she can't leave the flat: no shopping, no physio, no work. She's reported it each time. Every call handler is lovely. One says, "I'm so sorry, I'll escalate that personally."
+Carol uses a wheelchair and lives on the fourth floor. The elevator has broken five times since spring. When it's down, she can't leave the apartment: no shopping, no physical therapy, no work. She's reported it each time. Every call handler is lovely. One says, "I'm so sorry, I'll escalate that personally."
 
 She stops asking whether her landlord cares, and draws the chart.
 
-Who decides? A repairs team that, according to the landlord's own website, prides itself on closing tickets within two days. So an engineer resets the lift, the ticket closes, and it breaks again by Thursday. Who audits? The city's housing inspector, named at the bottom of their complaints page. What's disclosed? Their published policy promises a written response within ten working days. She has never had one.
+Who decides? A repairs team that, according to the landlord's own website, prides itself on closing tickets within two days. So a technician resets the elevator, the ticket closes, and it breaks again by Thursday. Who audits? The city's housing inspector, named at the bottom of their complaints page. What's disclosed? Their published policy promises a written response within ten working days. She has never had one.
 
-Then the last three people who complained. Two neighbours waited months for a broken entry door. A third wrote to a local reporter and had a contractor round within a week.
+Then the last three people who complained. Two neighbours waited months for a broken entry door. A third wrote to a local reporter and had a contractor there within a week.
 
-Nobody there wishes her harm. Nobody there is paid to fix the lift properly either.
+Nobody there wishes her harm. Nobody there is paid to fix the elevator properly either.
 
 She writes one letter. It quotes their own policy, lists the five dates she was stuck indoors and the deadline they missed, and copies in the housing inspector. A contractor comes nine days later, with a replacement part.
 :::
@@ -527,7 +527,7 @@ Cover the answers. Which of the five chart questions does each fact answer?
 :::
 
 ::: try Try it today
-Find the institution's complaints policy online, and the name of whoever regulates or oversees it. Five minutes. Write both down next to the dates of whatever happened. If you ever have to write the letter, that's half of it done.
+Find the institution's complaints policy online, and the name of whoever regulates or oversees it. It takes about five minutes. Write both down next to the dates of whatever happened. If you ever have to write the letter, that's half of it done.
 :::
 
 Institutions have no single mind to read. Couples have two, and sometimes both of them are telling you they're the injured party. That's the next chapter: [When you both say you're the victim](ch:when-you-both-say-victim).
@@ -568,9 +568,9 @@ Ask yourself: which of us listens for the other's key?
 
 Reactive abuse is a survivors' and support workers' term, not a diagnosis. It describes what happens when someone controlled or provoked for a long time finally reacts, by screaming, swearing, shoving or throwing something, and the controlling person then holds up that reaction as proof that the victim is the abuser, or that the abuse is mutual.
 
-The name is clumsy. The reaction is the one part of the picture that isn't the pattern. This book uses the term because it's the word people search for.
+The name is clumsy, because the reaction is the one part of the picture that isn't the pattern. This book uses the term because it's the word people search for.
 
-Sometimes the reaction is engineered. Pressure is applied steadily until something gives, and the moment it does, that moment becomes the official story. The hour before it disappears. The Decoder calls this [baiting](/playbook/baiting). The finish is often [DARVO](/playbook/darvo): deny, attack, and reverse victim and offender, so the person who was pushed for an hour becomes the person who "attacked" in front of everyone.
+Sometimes the reaction is engineered. Pressure is applied steadily until something gives, and the moment it does, that moment becomes the official story. The hour before it disappears. The Pattern Decoder calls this [baiting](/playbook/baiting). The finish is often [DARVO](/playbook/darvo): deny, attack, and reverse victim and offender, so the person who was pushed for an hour becomes the person who "attacked" in front of everyone.
 
 ::: bridge silence:being-provoked-into-being-the-bad-one
 [Being provoked into being the bad one](/silence/being-provoked-into-being-the-bad-one) in The Silence, written for men who are being abused, explains how a manufactured incident is built and why walking away still works, even though it feels like losing.
@@ -653,13 +653,13 @@ You can start from there. [Am I the one doing it?](ch:am-i-the-one-doing-it) is 
 ::: scene
 *Made up, but you've met these people.*
 
-By Saturday, Amber's sister has seen the photo. A broken mug on the kitchen floor, sent by Aziz: "I didn't want to say anything, but she's been violent. Honestly, we're both toxic." Her sister rings, worried. Amber starts to believe him.
+By Saturday, Amber's sister has seen the photo. A broken mug on the kitchen floor, sent by Aziz: "I didn't want to say anything, but she's been violent. Honestly, we're both toxic." Her sister calls, worried. Amber starts to believe him.
 
 The mug is real. On Wednesday she threw it at the wall, not at him, after an hour of him following her from room to room, calling her pathetic in a calm, low voice.
 
 At midnight she runs the fear test on paper.
 
-Who is afraid of whom? She is. She checks his mood from his texts before she comes home. He isn't afraid of her. After the mug he made a cup of tea, took the photo and slept fine.
+Who is afraid of whom? She is: she checks his mood from his texts before she comes home. He isn't afraid of her. After the mug he made a cup of tea, took the photo and slept fine.
 
 Who adapts? She does. She's stopped going to her running club. She tells him about plans on Sundays, when he's calmest.
 
@@ -680,7 +680,7 @@ Cover the answers. What does the fear test tell you?
 - She shouted at him last night. He went out with his friends as planned, came home late and slept well. || A shout happened. Fear didn't. Look at the pattern, not the night.
 - He hasn't told her about his promotion yet. He's waiting for a good week. || Adapting in advance. That's the climate.
 - You're both saying "you're the abuser", and you want a fair way to tell. What do you ask yourself? || Which of us listens for the other's key? Then answer the other three questions about both of you.
-- After the row, she rang his mother before he'd left the room. || Who tells the story first. Note it, and watch whether it happens every time.
+- After the argument, she called his mother before he'd left the room. || Who tells the story first. Note it, and watch whether it happens every time.
 - They both yell, both apologise, and both still see their own friends and spend their own money. || Looks like two people with a conflict problem, not one controlling the other.
 - "I'm scared of you," he says, and checks her phone every night. || Claimed fear with no adaptation. The phone-checking is the finding.
 - She pushed past him when he stood in the doorway to stop her leaving the room. || Being blocked from leaving is a safety issue. Don't weigh it as a fair fight. Go to [When weighing stops](ch:when-weighing-stops).

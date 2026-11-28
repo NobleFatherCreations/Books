@@ -8,7 +8,7 @@ Manipulation is an expensive explanation.
 
 For it to be true, someone has to want something from you, plan for it, keep it going for weeks, and remember what they told you and what they told everyone else. They have to do all of that while holding down a job and remembering to buy milk. Some people do run that operation. Most people can't remember which of their passwords has the exclamation mark. Neither can you.
 
-When a cheap explanation fits the same facts, reach for it first. Once you've learned the names of the tactics, your eye skips straight past the cheap ones, which is why they're written down here as a countdown. The order is my bet about how often each one turns up. Nobody has surveyed it. Like any chart show, the biggest hit comes last.
+When a cheap explanation fits the same facts, reach for it first. Once you've learned the names of the tactics, your eye skips straight past the cheap ones, which is why they're written down here as a countdown. The order is my bet about how often each one turns up. Nobody has surveyed it. Like a top-ten countdown, the biggest one comes last.
 
 ## Is it manipulation, or are they just tired?
 
@@ -18,7 +18,7 @@ Usually they're tired, or distracted, or bad at hard conversations. Those causes
 
 ### 10. Their own grief or stress
 
-Money trouble, a parent's diagnosis, a job that's wobbling. People rarely announce these, and they bend everything, from patience to how much warmth is left at the end of the day. You often find out months later, and rewrite the whole spring in a second.
+It might be money trouble, a parent's diagnosis or a job that's wobbling. People rarely announce these, and they bend everything, from patience to how much warmth is left at the end of the day. You often find out months later, and then you rewrite the whole spring in a second.
 
 ### 9. Fear
 
@@ -32,21 +32,21 @@ Some people apologise badly, comfort badly and ask badly. The intent is good and
 
 ### 7. No skill at hard conversations
 
-Most people are bad at difficult conversations. Nobody taught them, so they improvise. What looks like evasion is often a person who has run out of words and is hoping the subject will leave on its own, like a wasp. You've done the wasp. Most of us have stood very still in a kitchen waiting for a topic to fly out of the window.
+Most people are bad at difficult conversations. Nobody taught them, so they improvise. What looks like evasion is often a person who has run out of words and is hoping the subject will leave on its own, like a wasp in the room. You've probably done it yourself: stood very still in a kitchen, waiting for a topic to fly out of the window.
 
 ### 6. The body
 
-Pain, illness, hunger, a bad night, a new medication, a hangover nobody's admitting to. Someone with a migraine gives three-word answers and wants the lights off, which from the doorway looks a lot like the silent treatment. [The state you're judging from](ch:the-state-youre-judging-from) covers what a body does to judgement, and it applies to theirs as much as yours.
+It might be pain, illness, hunger, a bad night, a new medication or a hangover nobody's admitting to. Someone with a migraine gives three-word answers and wants the lights off, which from the doorway looks a lot like the silent treatment. [The state you're judging from](ch:the-state-youre-judging-from) covers what a body does to judgement, and it applies to theirs as much as yours.
 
 ### 5. Logistics
 
-The message didn't send. The calendar didn't sync. They thought dinner was Thursday because you said Thursday, in a voice note, over a boiling kettle. A surprising share of "he ignored me" turns out to be a grey tick and a train through a tunnel.
+The message didn't send. The calendar didn't sync. They thought dinner was Thursday because you said Thursday, in a voice note, over a noisy blender. A surprising share of "he ignored me" turns out to be a message that never delivered and a train going through a tunnel.
 
 Logistics is the easiest cause to check, so check it before you diagnose a person.
 
 ### 4. Mismatched expectations
 
-Two people running different unwritten rules about replies, punctuality, money, birthdays or affection, each experiencing the other as inconsiderate. In her family you ring on birthdays. In his, a text counts and a card is showing off. Neither is wrong, and both have been keeping score for three Christmases. [Difference is not malice](ch:difference-is-not-malice) goes further into this one.
+This is two people running different unwritten rules about replies, punctuality, money, birthdays or affection, and each of them experiencing the other as inconsiderate. In her family you call on birthdays. In his, a text counts and a card is showing off. Neither is wrong, and both have been keeping score for three Christmases. [Difference is not malice](ch:difference-is-not-malice) goes further into this one.
 
 ### 3. Distraction
 
@@ -54,7 +54,7 @@ They were thinking about something else. That's the whole explanation, and it co
 
 ### 2. Exhaustion
 
-My bet for the single largest cause of behaviour mistaken for strategy. Tired people are short, forgetful, withdrawn and terrible at reading others. Put a decent person on four hours' sleep for a week and they'll produce a near-perfect imitation of someone who doesn't care about you, without meaning to and without noticing. You've been that person. Last time you were worn out, someone sent you a long, careful message and you answered "haha yeah".
+This is my bet for the single largest cause of behaviour that gets mistaken for strategy. Tired people are short, forgetful, withdrawn and terrible at reading others. Put a decent person on four hours' sleep for a week and they'll produce a near-perfect imitation of someone who doesn't care about you, without meaning to and without noticing. You've been that person. Last time you were worn out, someone sent you a long, careful message and you answered "haha yeah".
 
 ### 1. Plain thoughtlessness
 
@@ -74,7 +74,7 @@ Ask one question: *how much work would this have to be, for it to be strategy?*
 
 Write the bill for each reading. The hostile one needs the person to have planned three moves ahead, kept a story straight, predicted your reaction, and held all of it together through a week when they were also working and sleeping. The boring one needs them to have been tired.
 
-Start with the cheap one. None of this proves anything. Some people really do run the expensive version, and this book won't tell you they don't exist. Where you stop depends on what the evidence does next.
+Start with the cheap one, though none of this proves anything. Some people really do run the expensive version, and this book won't tell you they don't exist. Where you stop depends on what the evidence does next.
 
 ## The boring-fix test
 
@@ -90,9 +90,9 @@ Boring causes respond to boring fixes. That's how you tell a real one from a tac
 | Their stress | Ask, then give it time | It lifts when the stress does | The stress ends and the behaviour stays |
 :::
 
-A boring explanation used every time, for months, to cover the same thing has turned into a cover story with excellent attendance.
+A boring explanation used every time, for months, to cover the same thing has turned into a cover story that shows up every single time.
 
-The Decoder has names for that. When "I'm just useless at that" means the job always lands on you, it's [weaponized incompetence](/playbook/weaponized-incompetence). When "I was only tired" is used to shrink something serious, it's [minimization](/playbook/minimization). [One thing is not a pattern](ch:one-thing-is-not-a-pattern) shows how to count whether you're there.
+The Pattern Decoder has names for that. When "I'm just useless at that" means the job always lands on you, it's [weaponized incompetence](/playbook/weaponized-incompetence). When "I was only tired" is used to shrink something serious, it's [minimization](/playbook/minimization). [One thing is not a pattern](ch:one-thing-is-not-a-pattern) shows how to count whether you're there.
 
 ## Some behaviour has no boring version
 
@@ -100,7 +100,7 @@ A few acts don't come in a cheap model. Tiredness doesn't install a tracking app
 
 ## Red flag or normal?
 
-Most annoying behaviour is normal: late replies, forgotten plans, a bad mood, a clumsy apology. It becomes a red flag when it shrinks your freedom, repeats after you've named it, or comes with a price for saying no. Check the boring causes first, then the pattern. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) has the bins.
+Most annoying behaviour is normal: late replies, forgotten plans, a bad mood, a clumsy apology. It becomes a red flag when it shrinks your freedom, repeats after you've named it, or comes with a price for saying no. Check the boring causes first, then the pattern. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) explains the three categories.
 
 ## Is my partner manipulative or just bad at communicating?
 
@@ -121,11 +121,11 @@ You can lose good people this way. Think of the last person you wrote off over s
 
 Gabe's half of the rent is late for the third month running. Asha has started to wonder whether she's being tested.
 
-On the bus she runs the countdown. He's been on night shifts since August. Exhaustion, obviously. Logistics: unchecked.
+On the bus she runs the countdown. He's been on night shifts since August, so exhaustion looks like the obvious cause. She hasn't checked the logistics yet.
 
 So she tries the boring fix. "I need the rent by the first. Can we set up an automatic payment tonight?"
 
-At the kitchen table Gabe opens his banking app and goes red. His bank changed his account details in a merger in July. The old payment has bounced every month since, and the warnings went to his old university email.
+At the kitchen table Gabe opens his banking app and turns red in the face. His bank changed his account details in a merger in July. The old payment has bounced every month since, and the warnings went to his old university email.
 
 On the first of the next month, the rent lands.
 :::
@@ -135,13 +135,13 @@ On the first of the next month, the rent lands.
 Before you tap, name the likeliest boring cause and the fix you'd try. One of these has no boring version.
 
 ::: sort
-- He says he never got your message about Saturday. || Logistics, maybe. Check it was sent. If messages go missing four times a month and only the awkward ones, that's no longer plumbing.
-- She checks your location every evening "in case something's happened." || No boring version holds. Worry doesn't need daily [location tracking](/playbook/location-tracking). Weigh it as monitoring.
-- Your flatmate never replaces the toilet roll. || Thoughtlessness, almost certainly. Say it plainly, once. This one will outlive us all.
+- He says he never got your message about Saturday. || Maybe logistics. Check that it was sent. If messages go missing four times a month, and only the awkward ones, that's no longer a technical glitch.
+- She checks your location every evening "in case something's happened." || No boring explanation holds up here. Worry doesn't need daily [location tracking](/playbook/location-tracking). Weigh it as monitoring.
+- Your roommate never replaces the toilet paper. || Almost certainly thoughtlessness. Say it plainly, once. This one will outlive us all.
 - Something they did is bugging you, and you're already drafting the case against them. What do you ask yourself first? || What's the most boring reason this could have happened? Then try that reason's fix.
-- He apologised with "I'm sorry you took it that way." || Clumsy care, or a non-apology. Tell him it didn't land, and watch what the second attempt looks like.
-- She's replied "ok" to everything since Tuesday, the week her dad went into hospital. || Their own stress. Ask how her dad is, and leave the "ok"s alone for now.
-- He snapped at you on his third night shift in a row. || Exhaustion. Raise it after he's slept, and see whether he does it rested.
+- He apologised with "I'm sorry you took it that way." || It's either clumsy care or a non-apology. Tell him it didn't land, and watch what the second attempt looks like.
+- She's replied "ok" to everything since Tuesday, the week her dad went into the hospital. || Most likely her own stress. Ask how her dad is, and leave the "ok"s alone for now.
+- He snapped at you on his third night shift in a row. || Most likely exhaustion. Raise it after he's slept, and see whether he does it rested.
 :::
 
 ::: warn Boring first is a starting point, never a requirement
@@ -170,13 +170,13 @@ Both sentences make the same mistake. They fuse three different questions into o
 
 Picture three boxes on a table.
 
-**Box one: what they did.** Knowable, and usually not in dispute. It's the version a camera would have caught, the one [What is evidence](ch:what-is-evidence) asks you to write down.
+**Box one: what they did.** You can know this, and it's usually not in dispute. It's the version a camera would have caught, the one [What is evidence](ch:what-is-evidence) asks you to write down.
 
-**Box two: what it did to you.** Knowable, and yours to report. Nobody else gets a vote on whether you were hurt. They can argue about whether your reaction was reasonable, but that's a separate conversation.
+**Box two: what it did to you.** You can know this too, and it's yours to report. Nobody else gets a vote on whether you were hurt. They can argue about whether your reaction was reasonable, but that's a separate conversation.
 
-**Box three: what they meant.** Usually not knowable, and where nearly every overreach lives.
+**Box three: what they meant.** You usually can't know this, and it's where nearly every overreach lives.
 
-Now draw a thick line through box three. It matters. You just can't open it.
+Now cross box three off your list of things to argue about. It matters. You just can't open it.
 
 ::: ask
 Ask yourself: can I say what they did and what it did to me, without saying what they meant?
@@ -192,7 +192,7 @@ Confident claims about someone else's inner state are one of the commonest failu
 
 You don't have access to that. Nobody does. What you have is a behaviour and a plausible motive. The certainty attached to the motive comes from the machinery [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm) took apart. The motive arrives fully formed and feels like seeing. It's a guess that has borrowed a confident voice.
 
-Your friend who has met him twice will supply a motive within four minutes. So will the internet, which has diagnosed everyone it has never met.
+A friend who has met him twice will supply a motive within four minutes. So will the internet, which has diagnosed everyone it has never met.
 
 Claiming to know someone else's inner state is itself a move in the tactic lists. Telling a person what they really think and what they're really like, while refusing their own account of it, is a recognised form of control. If you've read this library, you're not exempt. Most of us have told someone what they "really" meant at least once this year, usually halfway through an argument about the dishwasher.
 
@@ -209,7 +209,7 @@ You do not need to prove intent to be entitled to a boundary.
 That holds for a request, a boundary, leaving a room, ending a relationship, or deciding what you'll put up with. It holds with partners, family, friends and bosses. It doesn't decide what anyone else must believe about the person, and it passes no verdict on their character. It gives you permission to act on what happened.
 
 ::: bridge loop:index
-[The Loop](https://noblefathercreations.com/loop) links to that exact sentence as its own foundation for separating intent from impact, applied to the apps and feeds that shape what you see.
+[The Loop](https://noblefathercreations.com/loop) uses that exact sentence as its own foundation for separating intent from impact, and applies it to the apps and feeds that shape what you see.
 :::
 
 "When you did X, the effect on me was Y, and I need it to stop" is complete. It needs no theory of their psychology. It can't be beaten by "that's not what I meant," because it never claimed to know what they meant. And it's the version most likely to change behaviour, because they can accept the request without first accepting a description of themselves.
@@ -256,18 +256,18 @@ Impact tells you something landed. It doesn't prove a wrong.
 
 Someone can say your boundary hurt them, or that being asked where the money went felt like an attack. They may well have felt it. That doesn't oblige you to drop the boundary or the question. Hurt that comes from being told no, or from being asked a fair question, is real hurt about a fair thing.
 
-Watch for the swap. You raise an impact, and within a minute the conversation is about the impact *your raising it* had on them. That reversal has a name in the Decoder, [DARVO](/playbook/darvo). And if anyone uses "impact is all that matters" to make you stop doing ordinary, reasonable things, that's the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) describes.
+Watch for the swap. You raise an impact, and within a minute the conversation is about the impact *your raising it* had on them. That reversal has a name in the Pattern Decoder, [DARVO](/playbook/darvo). And if anyone uses "impact is all that matters" to make you stop doing ordinary, reasonable things, that's the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) describes.
 
 ## The three boxes at a family lunch
 
 ::: scene
 *Made up, but you've met these people.*
 
-At every family lunch, Mia's brother Ross comments on her body. This time: "Someone's found the biscuit tin," loud enough for their mum to hear.
+At every family lunch, Mia's brother Ross comments on her body. This time: "Someone's found the cookie jar," loud enough for their mother to hear.
 
 Mia drafts a text: "You do it on purpose to humiliate me because you've always been jealous."
 
-She sorts it. Box one: four comments about her body, in front of their mum, since spring. Box two: she dreads the lunches. Box three: jealousy, on purpose. She crosses it out.
+She sorts it. In box one, there have been four comments about her body since spring, in front of their mother. In box two, she dreads the lunches. In box three, there's jealousy and doing it on purpose, and she crosses that box out.
 
 She sends: "Your comments about my body make me dread lunch. Please stop."
 
@@ -282,7 +282,7 @@ Next lunch, he opens his mouth, catches her eye, and asks about dessert.
 
 ## Draw the boxes from memory
 
-Without scrolling up, can you name all of it?
+Without scrolling up, can you name each part?
 
 ::: check
 ☐ Box one: what they did. Knowable.
@@ -344,7 +344,7 @@ Picture a face on a screen with the sound off. Every myth below depends on that 
 - **Myth:** Trained professionals can tell. / **True:** In the 2006 review, experts were no more accurate than students.
 :::
 
-If you can tell your partner is lying because he touches his nose, the research has bad news for you and great news for anyone with hay fever.
+If you can tell your partner is lying because he touches his nose, the research has bad news for you, and good news for anyone who touches their nose because of hay fever.
 
 ## What actually works
 
@@ -368,15 +368,15 @@ Two of their findings are worth knowing. In 2008, asking people to tell their st
 
 In 2009, pairs of liars and pairs of truth tellers were questioned separately about a meal they'd supposedly shared. On the questions liars expected, both pairs matched. On unexpected questions about where they sat and what happened when, and when asked to sketch the restaurant, the liars' accounts stopped matching each other. Up to 80% of people were classified correctly that way.
 
-Those are interview techniques tested in labs. Your kitchen is not a police station, and you shouldn't run it like one. Question someone the way a detective questions a suspect and you'll make an honest person look guilty, which [The file that builds itself](ch:the-file-that-builds-itself) explains. Repeated grilling has its own Decoder page, [interrogation](/playbook/interrogation). If you've ever asked someone to tell you about their evening "from the start, slowly", you've already met it.
+Those are interview techniques tested in labs. Your kitchen is not a police station, and you shouldn't run it like one. Question someone the way a detective questions a suspect and you'll make an honest person look guilty, which [The file that builds itself](ch:the-file-that-builds-itself) explains. Repeated grilling has its own Pattern Decoder page, [interrogation](/playbook/interrogation). If you've ever asked someone to tell you about their evening "from the start, slowly", you've already met it.
 
 If the person is someone you're afraid of, skip this move and read [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) first.
 
-The kitchen version is one natural question for a specific, checkable detail. *Who else was there? Which place was it?* Honest people usually answer easily. Vagueness or irritation in reply to an easy, specific question is worth a note in pencil.
+The kitchen version is one natural question for a specific, checkable detail. *Who else was there? Which place was it?* Honest people usually answer easily. If you get vagueness or irritation in reply to an easy, specific question, make a note of it in pencil.
 
 ### Move three: watch the story over time
 
-Memory rebuilds itself every time it's used, so small details drift in honest accounts. Whether it was Tuesday or Wednesday, who ordered what. That's normal, and [I don't remember it that way](ch:i-dont-remember-it-that-way) shows why.
+Memory rebuilds itself every time it's used, so small details drift in honest accounts. That includes whether it was Tuesday or Wednesday, or who ordered what. That's normal, and [I don't remember it that way](ch:i-dont-remember-it-that-way) shows why.
 
 Core facts shouldn't move: who they were with, where they were, how much it cost. When the important facts change between tellings, write down each version with the date.
 
@@ -405,13 +405,13 @@ A denial is a claim, like any other. Don't believe it because it was calm, and d
 Before you tap, decide whether each one is a face-reading myth or a method that works.
 
 ::: sort
-- She went red and stumbled over her words when I asked. || Myth. Being doubted makes honest people go red too.
-- The bank statement doesn't match what he said the car repair cost. || Method. The record. Lies are mostly caught by receipts.
-- I know him. I'd be able to tell. || Myth. People who know each other do barely better than strangers.
+- She went red and stumbled over her words when I asked. || A myth. Being doubted makes honest people go red too.
+- The bank statement doesn't match what he said the car repair cost. || A method. This is the record, and lies are mostly caught by receipts.
+- I know him. I'd be able to tell. || A myth. People who know each other do barely better than strangers.
 - You're watching his face while he answers, trying to catch something. What do you ask yourself? || Am I reading their face, or checking a fact? Then find one fact you could check.
-- He wouldn't look at me when he answered. || Myth. Eye contact has almost no link to lying.
-- He answered "where were you?" with "why are you always checking up on me?" || Method, partly. A question answered with a different question is worth noting. Once is nothing. Every time is a pattern, and the Decoder calls it [deflection](/playbook/deflection).
-- Her account of Saturday has named three different friends in three weeks. || Method. A core fact that keeps moving is worth writing down, with dates.
+- He wouldn't look at me when he answered. || A myth. Eye contact has almost no link to lying.
+- He answered "where were you?" with "why are you always checking up on me?" || A method, partly. A question answered with a different question is worth noting. Once is nothing, but every time is a pattern, and the Decoder calls it [deflection](/playbook/deflection).
+- Her account of Saturday has named three different friends in three weeks. || A method. A core fact that keeps moving is worth writing down, with dates.
 :::
 
 ## Reading the neck, then the payslip
@@ -467,7 +467,7 @@ question: What does this text actually mean, and am I reading too much into it?
 seo: What does this text mean? Tone, "k" and being left on read
 short: What does this text mean? Usually less than you think. A text strips the face, voice and timing that carry most of the tone, so your brain fills them in, often with your worst guess. In one set of studies, people read written tone right about 56% of the time while feeling 90% sure. Ask what you'd need to know.
 ---
-You've read it eleven times. It hasn't changed. It still says "Sure." with a full stop, and you're still deciding whether the full stop is a threat.
+You've read it eleven times. It hasn't changed. It still says "Sure." with a period, and you're still deciding whether the period is a threat.
 
 A text arrives with the face cut out. No voice, no expression, no half-second pause before "sure." Your brain hates a blank, so it pastes a face into the hole. When you're anxious, the face it reaches for is the worst one it owns.
 
@@ -498,7 +498,7 @@ Each of these is a screenshot in words. For each, there's the worst guess, the b
 *Reply to four paragraphs you sent about your week.*
 
 - **Worst guess:** they're furious, or they don't care.
-- **Boring guess:** they read it standing in line at the shop, and "k." meant "got it, proper reply later." Later never quite arrived.
+- **Boring guess:** they read it standing in line at the store, and "k." meant "got it, I'll reply properly later." Later never quite arrived.
 - **About you:** four paragraphs is a lot to answer from a checkout line.
 
 **What you'd need to know:** Is "k." how they reply to everyone? Does a real answer turn up later? Did anything in your four paragraphs actually need one?
@@ -551,7 +551,7 @@ Typing dots that appear and vanish tell you someone started typing. That's all. 
 
 "Online at 1am, didn't reply to me" tells you their phone was on at 1am. They could have been answering a group chat, failing to sleep, or watching a man restore a rusty axe.
 
-A full stop, a missing kiss, a shorter message than usual: all of these change with the sender's mood, age, phone and thumbs. One instance tells you very little. A change that lasts for weeks, and shows up off the phone too, is worth asking about.
+A period, a missing kiss, a shorter message than usual: all of these change with the sender's mood, age, phone and thumbs. One instance tells you very little. A change that lasts for weeks, and shows up off the phone too, is worth asking about.
 
 ## What a text can tell you
 
@@ -576,16 +576,16 @@ A little lying over text is ordinary. In a 2009 study of nearly 7,000 instant me
 
 The modern classic, "sorry, only just seen this", belongs to the same family. It may well be a lie, and it's almost always a harmless one. You've sent it this week, probably about a message you'd read three times.
 
-## The full stop
+## The period at the end
 
 ::: scene
 *Made up, but you've met these people.*
 
-Bri holds her phone out to her flatmate, Dana. "Read that."
+Bri holds her phone out to her roommate, Dana. "Read that."
 
 "'Nice.'"
 
-"With a full stop. I sent Josh the haircut at lunch. Two hours, then 'Nice.' Full stop. No kiss."
+"With a period. I sent Josh a photo of my haircut at lunch. Two hours, then 'Nice.' Period. No kiss."
 
 "Okay. Worst reading?"
 
@@ -605,13 +605,13 @@ Bri holds her phone out to her flatmate, Dana. "Read that."
 
 "Then scroll up."
 
-Bri scrolls. "'On my way.' Full stop. 'Pizza?' Fine. 'I love you.'" She looks up. "Full stop. On 'I love you.'"
+Bri scrolls. "'On my way.' Period. 'Pizza?' Fine. 'I love you.'" She looks up. "Period. On 'I love you.'"
 
 "He texts like he's paying by the letter."
 
-That evening Josh rings. "The haircut looks great. Why'd you go quiet all afternoon?"
+That evening Josh calls. "The haircut looks great. Why'd you go quiet all afternoon?"
 
-She tells him about the full stop. He laughs for a full minute. "Wait. You can text without one?"
+She tells him about the period. He laughs for a full minute. "Wait. You can text without one?"
 :::
 
 ## Read these without scissors

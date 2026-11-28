@@ -64,7 +64,7 @@ Three rows do most of the work.
 
 **Which way the errors fall.** Honest memory errors are scattered. Over a year they favour you sometimes and them sometimes, because memory is sloppy for everyone and sloppy in every direction. When the errors hit the same target every time, and the target is always their convenience, you're no longer looking at sloppiness. One disputed memory is an observation. A dozen that all lean one way is a pattern, and [One thing is not a pattern](ch:one-thing-is-not-a-pattern) shows how to count it.
 
-**What gets attacked.** "I don't think that's right" is a claim about a memory. "You're crazy, you imagine things, you should see someone" is a claim about you. Somebody who honestly remembers it differently has no need to diagnose you to make their point. When naming the pattern gets you "you're the one gaslighting me by saying that," the Decoder calls it [meta-gaslighting](/playbook/meta-gaslighting).
+**What gets attacked.** "I don't think that's right" is a claim about a memory. "You're crazy, you imagine things, you should see someone" is a claim about you. Somebody who honestly remembers it differently has no need to diagnose you to make their point. When naming the pattern gets you "you're the one gaslighting me by saying that," the Pattern Decoder calls it [meta-gaslighting](/playbook/meta-gaslighting).
 
 **What happens to the record.** An honest person who remembers differently is usually glad to check, because they'd like to know too. Someone doing [gaslighting](/playbook/gaslighting) needs the record gone, discredited or recast as an attack. When the texts come out and the answer is "you probably edited those," the argument has moved from what happened to what's wrong with you. The Decoder calls deleting the evidence [record erasure](/playbook/record-erasure), and the slow rewrite of shared history [revisionist history](/playbook/revisionist-history).
 
@@ -99,15 +99,15 @@ A record helps whichever way it turns out. If you've been misremembering, it sho
 ::: scene
 *Made up, but you've met these people.*
 
-"You chose it," Nina says. "In the shop. You called it brave."
+"You chose it," Nina says. "In the store. You called it brave."
 
 "I said 'brave' as a warning," Kwame says. "You chose it."
 
-This is round forty-one about the mustard sofa. They're three years in.
+They've had this argument about the mustard sofa dozens of times. They're three years into the relationship.
 
 "Fine," Nina says. "Three lines each, written down. Then we compare."
 
-They read them out. Same shop. Same price. Same word.
+They read them out. Same store. Same price. Same word.
 
 "So we agree on everything," Kwame says, "except whose mouth 'brave' came out of."
 
@@ -117,7 +117,7 @@ A pause. "I could be wrong," he says.
 
 Nina stares at him. "So could I."
 
-Kwame is already scrolling his email. "Order confirmation. In your name." He reads the delivery note aloud. "'Kwame thinks it's brave. He's wrong.'"
+Kwame is already scrolling his email. "Order confirmation. In your name." He reads aloud the delivery note she typed when she ordered it: "'Kwame thinks it's brave. He's wrong.'"
 
 Nina laughs until she has to sit down, on the sofa.
 
@@ -129,12 +129,12 @@ Kwame screenshots the email for future use.
 Before you tap, decide which side of the table each one sits on.
 
 ::: sort
-- "I thought we said Saturday, not Sunday. Let me check." || Honest. A detail, and a check offered.
-- "That never happened. You dream things up and then believe them." || Attacks the rememberer. A memory claim would have stopped after the first sentence.
+- "I thought we said Saturday, not Sunday. Let me check." || Honest. It's a detail, and a check is offered.
+- "That never happened. You dream things up and then believe them." || This attacks the rememberer. A memory claim would have stopped after the first sentence.
 - "We remember it differently. I'm honestly not sure who's right." || Honest, and rarer than it should be.
 - You're on round three of who agreed to host Christmas, and the volume is going up. What do you ask yourself? || Are we arguing about what happened, or about which of us is the problem?
-- "Why have you got screenshots of our arguments? Normal people don't do that." || The record under attack, if it comes with a refusal to look at what's in them. Notice the subject has moved from what was said to what's wrong with you.
-- "Even your mum says your memory's shocking." || Was your mum there? If not, that's a second witness to nothing. Bringing in an outside opinion to win an argument is what the Decoder calls [triangulation](/playbook/triangulation).
+- "Why do you have screenshots of our arguments? Normal people don't do that." || The record under attack, if it comes with a refusal to look at what's in them. Notice the subject has moved from what was said to what's wrong with you.
+- "Even your mother says your memory's terrible." || Was your mother there? If not, that's a second witness to nothing. Bringing in an outside opinion to win an argument is what the Pattern Decoder calls [triangulation](/playbook/triangulation).
 - He got the restaurant wrong, you got the year wrong, and you both laughed. || Honest. Errors in both directions, and a shrug.
 :::
 
@@ -157,13 +157,13 @@ It's the third time this year. In January it was the dentist bill she'd promised
 
 He books a check-up, because at sixty-four you would. It's fine. He still does the crossword in pen and hasn't missed a grandchild's birthday.
 
-So he starts writing things down on the day, in a notes app with a passcode. By May he can run the table. Three disputes, all settled her way, each ending on his mind. When he once mentioned the notes, she said, "Writing down what I say? That's sick." This is gaslighting.
+So he starts writing things down on the day, in a notes app with a passcode. By May he can run the comparison table from this chapter on his notes. There are three disputes, all settled her way, each ending in an attack on his mind. When he once mentioned the notes, she said, "Writing down what I say? That's sick." This is gaslighting.
 
 Then he finds the March text. "leave the insurance with me, I'll sort it tonight x". He forwards it to his own email before he does anything else, then he shows her.
 
 "You could have faked that," she says. "People do it with apps."
 
-Gary already has the original. He rings his son.
+Gary already has the original. He calls his son.
 :::
 
 ::: try Try it this week
@@ -194,7 +194,7 @@ Of what's inside the frame, yes, if it's genuine. A screenshot is a record, the 
 
 ## One conversation, cropped three ways
 
-Here's a whole conversation between two flatmates, Imogen and Dex, on a Thursday night.
+Here's a whole conversation between two roommates, Imogen and Dex, on a Thursday night.
 
 1. **Dex:** did you eat my leftover curry
 2. **Imogen:** yes sorry, I'll replace it
@@ -202,14 +202,14 @@ Here's a whole conversation between two flatmates, Imogen and Dex, on a Thursday
 4. **Imogen:** I know. I'm a nightmare. I'll buy two
 5. **Dex:** honestly I can't live like this
 6. **Dex:** 😂 joking. get the good naan though
-7. **Imogen:** deal. also you still owe me forty for the gas
+7. **Imogen:** deal. also you still owe me forty for the heating bill
 8. **Dex:** I paid you that
 9. **Imogen:** you didn't, I checked
 10. **Dex:** wow ok. you're unbelievable
 
 Now crop it.
 
-**Crop one: lines 3 to 5.** Dex sends this to a friend. It shows a flatmate who keeps stealing food, admits it, and has pushed him to breaking point. The joke on line 6 is gone.
+**Crop one: lines 3 to 5.** Dex sends this to a friend. It shows a roommate who keeps stealing food, admits it, and has pushed him to breaking point. The joke on line 6 is gone.
 
 **Crop two: lines 8 to 10.** Imogen sends this to her sister. Dex denies a debt and then insults her. The friendly half of the thread, which shows two people who get on fine, is gone.
 
@@ -225,7 +225,7 @@ Ask yourself: if this were my screenshot, what would I want shown above and belo
 
 ## The four edges and the hand
 
-Picture a screenshot as a photo with four edges, held in somebody's hand. Each part hides something different.
+Picture a screenshot as a photo under a pane of glass, with four edges, held in somebody's hand. Each part hides something different.
 
 **The top edge: what came before.** The message that provoked the reply, the joke it was answering, the question it dodged. A screenshot that starts mid-conversation started there for a reason.
 
@@ -233,7 +233,7 @@ Picture a screenshot as a photo with four edges, held in somebody's hand. Each p
 
 **The sides: everything that happened somewhere else.** The phone call between two messages, the talk in the kitchen, the other app, the voice note. Texts are a thin slice of most relationships, and a four-hour gap between two messages can hold the whole argument.
 
-**The glass: whether it was altered.** Messages can be deleted from the middle, names swapped, whole threads invented. Fake-chat generators exist for exactly this, and using one takes no skill at all. The Decoder covers [forged screenshots and edited evidence](/playbook/forged-screenshots-edited-evidence).
+**The glass: whether it was altered.** Messages can be deleted from the middle, names swapped, whole threads invented. Fake-chat generators exist for exactly this, and using one takes no skill at all. The Pattern Decoder covers [forged screenshots and edited evidence](/playbook/forged-screenshots-edited-evidence).
 
 **The hand: who chose this slice, and why.** Someone picked these lines, at this moment, for you. Ask what they want you to do once you've read them. Saving someone's words and bringing them out later, stripped of where they came from, is what the Decoder calls [context collapse](/playbook/context-collapse). Sending crops around to turn people against someone is a [smear campaign](/playbook/smear-campaigns).
 
@@ -288,7 +288,7 @@ Before you scroll, name the four edges and the hand from memory. Then check your
 
 When you're the one keeping a record, keep it whole. Screenshot the full thread with the dates showing, or export the chat if your app allows it. Don't crop for drama, even in your own files. A complete record holds up when someone disputes it. A cropped one hands them the argument.
 
-And when you send a thread to a friend to ask "am I mad?", send all of it, including your own worst line. Otherwise you're running crop two on your own sister, and she'll hand you back exactly the verdict you cropped for.
+And when you send a thread to a friend to ask "am I overreacting?", send all of it, including your own worst line. Otherwise you're sending a cropped version, like crop two above, and your friend will hand you back exactly the verdict you cropped for.
 
 ::: bridge feminine:synthetic-evidence
 If someone is using edited or fake screenshots, recordings or images against you, [Synthetic "evidence"](/feminine/synthetic-evidence) in The Sovereign Divine Feminine covers how to respond without arguing with a fake.
@@ -301,7 +301,7 @@ If someone is using edited or fake screenshots, recordings or images against you
 
 At 11pm Kelsey gets a screenshot from Brooke, her brother Ryan's girlfriend. Ryan, in his words: "honestly my sister is exhausting, I can't keep doing this". Under it: "thought you should know what he really says about you x".
 
-Kelsey runs the frame check. Top edge: unknown. Bottom edge: the worst line. The hand: Brooke, frosty since the engagement party.
+Kelsey runs the frame check. She doesn't know what came before the screenshot, and it ends on the worst line. The hand that chose it is Brooke's, and Brooke has been frosty since the engagement party.
 
 She asks Ryan for the whole thread. Above the line, Brooke had asked about his half-marathon training. Below it: "...these 6am runs she's got me doing. my legs have filed a complaint".
 
@@ -335,7 +335,7 @@ You can't stop hearing about people secondhand, and you wouldn't want to. So you
 
 ## What is a secondhand account?
 
-Anything you know about a person because someone else told you: a friend's story about your partner, a colleague's version of a meeting, your mum's report of what your brother said. You weren't there, so you're weighing two things at once, what happened and the person telling you. It's the riskiest kind of evidence, and the most common.
+Anything you know about a person because someone else told you: a friend's story about your partner, a colleague's version of a meeting, your mother's report of what your brother said. You weren't there, so you're weighing two things at once, what happened and the person telling you. It's the riskiest kind of evidence, and the most common.
 
 ## The telephone game, played at a barbecue
 
@@ -345,7 +345,7 @@ Now watch it travel.
 
 **Hop one.** Pippa walked up just in time to hear "No, I'm not doing the drive again tonight." She tells Gethin: "Idris refused to drive Tamsin home. He was really cold about it."
 
-The last four drives have gone, and so has the taxi. "Cold" has arrived from nowhere.
+The last four drives and the taxi have been dropped from the story, and "cold" has arrived from nowhere.
 
 **Hop two.** Gethin tells his girlfriend Hattie, who has never liked Idris: "Idris left Tamsin stranded at a barbecue."
 
@@ -383,7 +383,7 @@ Some signs that a story is being positioned for you:
 - The teller gains from your conclusion: your loyalty, your distance from a third person, your agreement that they were wronged.
 - You're asked not to check.
 
-That last one is the strongest. An honest account can survive you talking to the other person. A shaped one usually can't, and will explain in advance why you shouldn't. When the story comes with a job for you, such as passing on a message, reporting back, or cooling things off with someone, the Decoder calls that [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment).
+That last one is the strongest. An honest account can survive you talking to the other person. A shaped one usually can't, and will explain in advance why you shouldn't. When the story comes with a job for you, such as passing on a message, reporting back, or cooling things off with someone, the Pattern Decoder calls that [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment).
 
 There's one big exception. If the story is about someone being hurt or frightened, "please don't tell him I told you" may be about safety. Then you keep the confidence, and you don't go and check with the person they're afraid of.
 
@@ -415,9 +415,9 @@ Before you tap, name what happened to the story on the way to you.
 ::: sort
 - "She didn't reply for a day" arrived as "she ghosted him." || Adjective substitution. One verb carried a whole verdict in with it.
 - A two-year falling-out, told to you in three sentences, all about one night at a wedding. || Compression. You got the peaks.
-- "He shouted at me", with no mention of the hour-long row before it. || Context stripping. Ask what happened just before.
-- Your sister rings, already furious, with a story about your best friend's husband. What do you ask yourself first? || Who actually saw this, and what do they want me to do with it?
-- Your friend tells you the story with more outrage and a better ending than he told his mum. || Audience shaping. He knows what you'll find convincing.
+- "He shouted at me", with no mention of the hour-long argument before it. || Context stripping. Ask what happened just before.
+- Your sister calls, already furious, with a story about your best friend's husband. What do you ask yourself first? || Who actually saw this, and what do they want me to do with it?
+- Your friend tells you the story with more outrage and a better ending than he told his mother. || Audience shaping. He knows what you'll find convincing.
 - In everybody's version of the office feud, the person telling it was being perfectly reasonable. || Role stabilisation. Every narrator is reasonable, from where they stand.
 - "I'm only telling you because I care. Don't ask her about it, she'll only lie." || Shaped, and asked not to check, which is the strongest sign. The exception is a story about someone being hurt, where secrecy may be about safety.
 :::
@@ -448,12 +448,12 @@ You don't need to cross-examine anyone. A few calm questions sort most accounts.
 
 Notice which answers come back as facts and which come back as adjectives. "He was horrible to her" is an adjective. "He told her to get out of the car" is a fact.
 
-## The account from the car park
+## The account from the parking lot
 
 ::: scene
 *Made up, but you've met these people.*
 
-On Monday, Mike's colleague Kim asks him for a word. On Saturday, in the supermarket car park, she saw his sister Funmi with her husband.
+On Monday, Mike's colleague Kim asks to talk to him privately. On Saturday, in the supermarket parking lot, she saw his sister Funmi with her husband.
 
 Mike asks the messenger questions. Did she see it herself? Yes, from two cars away. What were the words? Kim doesn't do adjectives. "He said, 'Get in the car or walk home.' He threw the keys onto the roof. She picked them up and got in." What happened before? She doesn't know. She only saw that much.
 
@@ -461,15 +461,15 @@ Was she going to say anything? "No. I went back and forth all weekend. I don't w
 
 She doesn't ask him to do anything. She gains nothing from telling him, and it has cost her a weekend of worry. The account is specific and unpolished, and it arrives with no verdict attached.
 
-Mike doesn't confront the husband, and he doesn't repeat the story as though he'd been there. He rings Funmi that evening.
+Mike doesn't confront the husband, and he doesn't repeat the story as though he'd been there. He calls Funmi that evening.
 
 "Kim from your work?" A pause. "He'd had a terrible week. He said sorry in the car. Honestly, it's fine."
 
 "Okay," Mike says. "I'm around. Any time, for anything."
 
-"I know," Funmi says. "How's the new flat?"
+"I know," Funmi says. "How's the new apartment?"
 
-He tells her about the flat.
+He tells her about the apartment.
 :::
 
 ## When you're the messenger
@@ -495,7 +495,7 @@ question: Can I judge someone from a clip, a thread or a viral video?
 seo: Can you judge someone from a video? The eight-second test
 short: Can you judge someone from a video? The act sometimes, the person rarely. A clip is the most shareable seconds of a life, chosen for a reason and spread by systems that reward outrage. Ask whether context could change what you're seeing. For tone and reactions it nearly always could. For documented acts and on-the-record statements, it often can't.
 ---
-At some point this year you held a firm opinion about a man in a car park in a country you've never visited. Everybody did. None of us knows his name.
+At some point this year you held a firm opinion about a man in a parking lot in a country you've never visited. Everybody did. None of us knows his name.
 
 He reached you through a feed, picked by a machine that gets paid when you react and earns nothing when you get him right.
 
@@ -532,7 +532,7 @@ Every instinct this book has taught you, to check the base rate, generate three 
 
 You now have a framework for coercive influence, and the largest instance of it in your life may be the thing sorting what you see, which has no face at all. [That's a different book: The Loop.](https://noblefathercreations.com/loop)
 
-Outrage also gets used on purpose. A clip posted with a caption telling you exactly how furious to be is asking you to do something with that fury, and the Decoder calls that [moral outrage as a weapon](/playbook/moral-outrage-as-weapon).
+Outrage also gets used on purpose. A clip posted with a caption telling you exactly how furious to be is asking you to do something with that fury, and the Pattern Decoder calls that [moral outrage as a weapon](/playbook/moral-outrage-as-weapon).
 
 ## The clip test
 
@@ -560,7 +560,7 @@ Even where the act is clear, judge the act. One documented cruelty tells you som
 Before you tap, decide whether context could change each one.
 
 ::: sort
-- A cyclist shouting at a driver at a junction. || Easily. You don't know what the driver did before the camera started.
+- A cyclist shouting at a driver at an intersection. || Easily. You don't know what the driver did before the camera started.
 - A city councillor's recorded vote to close the library. || No. The vote is the vote. Why they cast it is a separate argument.
 - A teenager rolling his eyes at a teacher, captioned "the state of kids today". || Yes. One teenager, eight seconds, picked for being annoying. That's a sample of one, sent to an audience of millions.
 - A post a celebrity wrote, under their own name, and hasn't deleted or explained. || Mostly no. It's on the record in their words. Check it's really theirs.
@@ -592,7 +592,7 @@ Ten thousand confident strangers can cost one person their job and their front d
 
 The clip lands in three of Yusuf's group chats at lunch. A woman at a bus stop snaps "Don't touch me, get away!" at an older man. Caption: "Imagine treating an old man like this." Yusuf has a quote post typed.
 
-He runs the clip test. Tone, one moment: context could change it. Who filmed it? No idea. The account mostly posts women losing their temper.
+He runs the clip test. It shows tone and one moment, so context could change it. Who filmed it? He has no idea, and the account mostly posts women losing their temper.
 
 He puts the phone down.
 

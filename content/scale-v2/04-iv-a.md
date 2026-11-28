@@ -51,7 +51,7 @@ Testing is for uncertainty. If you already know, the tests have nothing to add a
 
 **What happened the last time you refused.** Not what you imagine. What happened. If the honest answer includes rage, punishment or a price that frightened you, the test has already been run and you have the result. [The cost of "no"](ch:the-cost-of-no) describes that test. You don't need to run it again.
 
-**What they control.** Your home, your money, your job, your visa or residency status, your access to your children, your standing in a community you can't easily leave. Dependency turns a small experiment into a large gamble, because someone who holds the things you need can make a refusal very expensive very fast. The Decoder has pages on [financial control](/playbook/financial-control) and on [legal and administrative threats](/playbook/legal-administrative-threats), such as threats about a visa.
+**What they control.** Your home, your money, your job, your visa or residency status, your access to your children, your standing in a community you can't easily leave. Dependency turns a small experiment into a large gamble, because someone who holds the things you need can make a refusal very expensive very fast. The Pattern Decoder has pages on [financial control](/playbook/financial-control) and on [legal and administrative threats](/playbook/legal-administrative-threats), such as threats about a visa.
 
 Pulling away from a controlling partner can itself be a dangerous time. A study led by the nursing researcher Jacquelyn Campbell, across eleven US cities, compared women killed by a partner with abused women who survived. Separation was linked to higher risk, especially when the partner was controlling. So was an earlier threat with a weapon. This is why domestic abuse services help people plan the leaving itself, and why no test in this book is a substitute for that plan.
 
@@ -98,7 +98,7 @@ On Thursday night she reads the gate.
 
 The first line stops her. In the spring, when she said she didn't want his brother staying for a month, Victor put his fist through the bathroom door. That answers the second line too: what happened the last time she refused. The third line stops her as well. Her visa depends on him, and he has said more than once that he could "make one phone call."
 
-Three ticks. On Friday she doesn't say the sentence. She already has the result.
+She ticks three lines. On Friday she doesn't say the sentence, because she already has the result.
 
 At work, on a colleague's phone, she contacts the domestic abuse service where she lives. They talk about her visa, about money, and about what she would need to take with her.
 
@@ -115,7 +115,7 @@ If every line of the gate is clear, three rules keep the tests proportionate.
 
 **Start small.** Test on something that doesn't matter much: a small no, a minor named irritation. Low stakes give you the same information at a fraction of the cost. If the response to a trivial thing is enormous, you have your answer without ever raising the real one.
 
-**Test once, then wait.** These are not interrogations. Run one, then let weeks pass and watch what happens on its own. Most of what these tests measure only shows over time. Someone who runs four tests in a fortnight has stopped assessing a relationship and started managing an experiment inside it.
+**Test once, then wait.** These are not interrogations. Run one, then let weeks pass and watch what happens on its own. Most of what these tests measure only shows over time. Someone who runs four tests in two weeks has stopped assessing a relationship and started managing an experiment inside it.
 
 **Stop if the answer frightens you.** If a test you thought was safe produces anything that frightens you, the gate has changed. Stop testing and go to [When weighing stops](ch:when-weighing-stops).
 
@@ -191,9 +191,9 @@ The rest of this chapter is the protocol, in six steps, written up like a lab ex
 
 Pick a calm moment: sober, rested, daylight, just the two of you. People behave differently with witnesses, and that difference is a separate test ([Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)).
 
-Pick something small, true and recent. Ideally it has happened more than once, so you're naming a behaviour and not a bad afternoon.
+Pick something that's small, true and recent. Ideally it has happened more than once, so you're naming a behaviour and not a bad afternoon.
 
-Bring one sample. If you arrive with eleven years of grievances in a ring binder, the response will be about the binder.
+Bring one sample. If you arrive with eleven years of grievances in a binder, the response will be about the binder.
 
 Say it in person or on a call if you can. Text strips out the face and the timing, and you'll spend a week reading the reply instead of watching it ([Reading a text message](ch:reading-a-text-message) covers why).
 
@@ -205,7 +205,7 @@ The test only works if the naming is clean, and most people's first draft is a c
 
 **Instead:** "You said you'd call on Tuesday and didn't, and when I brought it up you said we never agreed that. That's the third time this month, and it's making me doubt my own memory."
 
-Act, then effect, with no diagnosis and no motive. [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap) explains why motive stays out: you can't see it, and they can always deny it.
+Say the act, then the effect, with no diagnosis and no guess at motive. [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap) explains why motive stays out: you can't see it, and they can always deny it.
 
 The discipline is practical. A diagnosis gives the response somewhere legitimate to go. Say "you're [gaslighting](/playbook/gaslighting) me" and a completely innocent person will defend themselves against the label, and you'll read the defence as evasion. The reply "Good catch, I'll stop" isn't coming. The clean version removes that exit and leaves only the behaviour on the table.
 
@@ -217,7 +217,7 @@ The discipline is practical. A diagnosis gives the response somewhere legitimate
 **You:** "Okay. I'll leave it for now." Then leave it. You have your observation.
 :::
 
-One return line, then stop. The test watches where they take the subject.
+You get one return line, and then you stop, because the test is watching where they take the subject.
 
 ## Step 3: Say it, then stop talking
 
@@ -237,7 +237,7 @@ In a coercive response, the behaviour never gets addressed. The response attacks
 
 - **Your memory becomes the subject.** "That's not what happened." "You always remember things wrong." ([Gaslighting](/playbook/gaslighting).)
 - **Your character becomes the subject.** "Why do you have to make everything a problem?"
-- **Your mental health becomes the subject.** "Have you taken your medication?" "This is your anxiety." The Decoder calls this [diagnosis as a dodge](/playbook/accountability-evasion-via-diagnosis-trash-can-diagnosis).
+- **Your mental health becomes the subject.** "Have you taken your medication?" "This is your anxiety." The Pattern Decoder calls this [diagnosis as a dodge](/playbook/accountability-evasion-via-diagnosis-trash-can-diagnosis).
 - **Your loyalty becomes the subject.** "After everything I've done for you." ([Guilt-tripping](/playbook/guilt-tripping).)
 - **Your tone becomes the subject.** "I'm not discussing anything while you speak to me like that." ([Tone policing](/playbook/tone-policing).)
 - **The timing becomes the subject.** Every moment is the wrong moment, permanently.
@@ -256,7 +256,7 @@ Ask yourself: five minutes in, are we still talking about what they did?
 
 No. Defensiveness is what most people do when they hear they've hurt someone, guilty or not, so it tells you about their nerves. The signal is what comes after: whether they come back to the subject, even an hour later and grumpily. Defensive and engaged is normal. Calm and never engaged is the one to watch.
 
-Picture it. At seven: "Oh, come on, it was a joke." At ten: "I did it at Nell's too, didn't I. I'll knock it off." That's a pass, delivered by someone who hates being wrong, which describes a lot of decent people, possibly including you.
+Picture it. At 7pm they say, "Oh, come on, it was a joke." At 10pm they say, "I did it at Nell's too, didn't I. I'll knock it off." That's a pass, delivered by someone who hates being wrong, which describes a lot of decent people, possibly including you.
 
 ## Step 5: Read the result
 
@@ -276,7 +276,7 @@ The response in the room is only half the test. The other half arrives over the 
 
 - Did the behaviour change?
 - Was raising it held against you later?
-- Was there a cost: coolness, withdrawal, a price paid quietly over the next fortnight?
+- Was there a cost: coolness, withdrawal, a price paid quietly over the next two weeks?
 - Can you raise it a second time, or has it become untouchable?
 
 That last question is the one. In a healthy relationship, subjects stay available. In a coercive one, each naming makes the next one harder, until there is a list of things that cannot be said, and the list is the relationship.
@@ -300,7 +300,7 @@ Three weeks later it happens again, at a birthday. He raises it once more. "We a
 
 Both times the subject moved to his mind. It was manipulation: [gaslighting](/playbook/gaslighting) about the tone, [weaponised therapy-speak](/playbook/weaponized-therapy-speak) about his "fragility," and a quiet [smear campaign](/playbook/smear-campaigns) behind it.
 
-He writes the second date under the first. Then he rings his brother, and books a call with a domestic abuse service to ask what the pattern means before he raises it a third time.
+He writes the second date under the first. Then he calls his brother, and books a call with a domestic abuse service to ask what the pattern means before he raises it a third time.
 :::
 
 ::: warn If the test gets turned on you
@@ -314,16 +314,16 @@ And if someone says you "failed" because you got upset when they named you, upse
 Cover the answers. For each reply, decide: did the subject stay, or did it move to you?
 
 ::: sort
-- "That's not what happened. You always remember things wrong." || Moved. Your memory became the subject.
-- "Ugh. Fine. It was twice, not three times, but I get it." || Stayed. Grumpy, argued the count, engaged.
-- "Have you been taking your meds?" || Moved. Your mental health became the subject.
-- "Can we talk about this tomorrow? I'm wiped." || Stayed, if tomorrow arrives. If it never does, the timing became the subject.
-- Ten minutes after you raised the dinners, you're discussing your sleep, your mum and your tone. What do you ask yourself? || Are we still talking about what they did? If not, the subject moved to you.
-- "After everything I've done for you, this is what you bring me?" || Moved. Your loyalty became the subject.
-- "I didn't realise it came across like that. What did it sound like from your side?" || Stayed. They got curious about the effect.
-- "You're the one gaslighting me right now." || Moved, by reversal. That's DARVO.
-- A slammed door, then a week where raising it again feels unthinkable. || Moved, by volume. The reaction was big enough to close the subject. If it frightened you, stop testing and go to [When weighing stops](ch:when-weighing-stops).
-- An hour later: "I was rude before. You're right about the dinners." || Stayed. Late passes count.
+- "That's not what happened. You always remember things wrong." || It moved. Your memory became the subject.
+- "Ugh. Fine. It was twice, not three times, but I get it." || It stayed. They were grumpy and argued the count, but they engaged.
+- "Have you been taking your meds?" || It moved. Your mental health became the subject.
+- "Can we talk about this tomorrow? I'm wiped." || It stayed, if tomorrow arrives. If it never does, the timing became the subject.
+- Ten minutes after you raised the dinners, you're discussing your sleep, your mother and your tone. What do you ask yourself? || Are we still talking about what they did? If not, the subject moved to you.
+- "After everything I've done for you, this is what you bring me?" || It moved. Your loyalty became the subject.
+- "I didn't realise it came across like that. What did it sound like from your side?" || It stayed. They got curious about the effect.
+- "You're the one gaslighting me right now." || It moved, by reversal. That's DARVO.
+- A slammed door, then a week where raising it again feels unthinkable. || It moved, by volume. The reaction was big enough to close the subject. If it frightened you, stop testing and go to [When weighing stops](ch:when-weighing-stops).
+- An hour later: "I was rude before. You're right about the dinners." || It stayed. Late passes count.
 :::
 
 ::: try Try it this week
@@ -338,11 +338,11 @@ question: How do I know if an apology is real or just words?
 seo: Real apology vs fake apology: how to tell the difference
 short: Real apology vs fake apology: a real one names the specific thing, comes without conditions or counter-charges, and asks for nothing back. Then behaviour changes and stays changed for weeks. Fakes copy the words: sorry you feel that way, the tearful reset, the apology that ends with you comforting them. Check again in six weeks.
 ---
-You've probably hurt someone you love this week, over something small, like the tone you used about the bins. Everyone causes harm, and no amount of good character prevents it.
+You've probably hurt someone you love this week, over something small, like the tone you used about the trash. Everyone causes harm, and no amount of good character prevents it.
 
 So the harm itself is a weak signal. What happens afterwards tells you far more.
 
-A shopkeeper handed a large note holds it up to the light. The watermark is there or it isn't, and the thread runs through the paper or it's printed on. Nobody checks a note by how confidently it was handed over.
+A shopkeeper handed a large banknote holds it up to the light. The watermark is there or it isn't, and the thread runs through the paper or it's printed on. Nobody checks a note by how confidently it was handed over.
 
 Apologies get the same check here. They're currency: they buy the end of an argument. Which is exactly why they get forged.
 
@@ -364,7 +364,7 @@ Hold any apology up to the light and look for these four.
 
 **3 · Changed.** Behaviour shifts and stays shifted. This is the only feature that can't be printed in a hurry. It takes weeks.
 
-**4 · No bill.** Having apologised doesn't become a debt you owe. If the apology is later produced as a receipt ("I said sorry, what more do you want?"), it was a transaction. Forgiveness demanded on the spot is the same bill, paid in advance; the Decoder calls it [forced forgiveness](/playbook/forced-forgiveness-weaponized-forgiveness).
+**4 · No bill.** Having apologised doesn't become a debt you owe. If the apology is later produced as a receipt ("I said sorry, what more do you want?"), it was a transaction. Forgiveness demanded on the spot is the same bill, paid in advance; the Pattern Decoder calls it [forced forgiveness](/playbook/forced-forgiveness-weaponized-forgiveness).
 
 One well-known study of apology structure points the same way. In two experiments with 755 people, Roy Lewicki, Beth Polin and Robert Lount had participants rate apologies built from up to six parts: regret, an explanation, acknowledging responsibility, declaring repentance, offering repair, and asking for forgiveness. Acknowledging responsibility mattered most. Asking for forgiveness mattered least.
 
@@ -376,7 +376,7 @@ Ask yourself: what does this apology want from me?
 
 ## What does a real apology sound like?
 
-Short, and a little uncomfortable to say. "I mocked your cooking in front of your parents. That wasn't okay, and I won't do it again. Tell me if I do." It names the act, owns it, says what changes, and asks for nothing. Real apologies are often clumsy.
+A real apology is short, and a little uncomfortable to say. "I mocked your cooking in front of your parents. That wasn't okay, and I won't do it again. Tell me if I do." It names the act, owns it, says what changes, and asks for nothing. Real apologies are often clumsy.
 
 ## Is "I'm sorry you feel that way" an apology?
 
@@ -413,7 +413,7 @@ Cover the answers. Real, or which counterfeit?
 - A three-page letter, a weekend away, and "I'm a completely different person now." The second time this year. || The grand repentance. Big show, clean ledger, same pattern.
 - "Sorry I was late." The problem was what he said when he got there. || The wrong thing. Sincere, and beside the point.
 - "Sorry." Said within four seconds, for the fifth time this month, about the same thing. || The fast one. Fluent because it's had practice.
-- "I told your mum about the job before you were ready. That was yours to share, and I won't do it again." || Real. Specific, owned, says what changes, asks for nothing. Now watch the next six weeks.
+- "I told your mother about the job before you were ready. That was yours to share, and I won't do it again." || Real. Specific, owned, says what changes, asks for nothing. Now watch the next six weeks.
 :::
 
 ## Why does my partner apologise but never change?
@@ -441,11 +441,11 @@ Since Ray and Bev both retired, they share the same sofa most of the day. Lately
 
 "Who's Phil? Why is Phil sending you a thumbs-up?"
 
-"Phil from bowls. Bev, you've read my screen twice this week while I was typing. It makes me feel watched in my own front room."
+"Phil from the bowling club. Bev, you've read my screen twice this week while I was typing. It makes me feel watched in my own living room."
 
 "I'm sorry you feel watched. I'm just interested in your life."
 
-Sorry for his feeling, nothing about her behaviour. Ray tries once more. "That didn't really land. It's the reading over my shoulder I mean."
+She has apologised for his feeling and said nothing about her own behaviour. Ray tries once more. "That didn't really land. It's the reading over my shoulder I mean."
 
 Bev goes to bed annoyed.
 
@@ -496,7 +496,7 @@ question: What happens when I say no to them, and what does it tell me?
 seo: What happens when you say no to a controlling person?
 short: The cost of no is what happens after you refuse. With most people it's a little disappointment, then it's gone. When you say no to a controlling person, the price is quieter and lasts: the temperature drops, things you rely on get harder, and your no becomes proof you're selfish. Refuse something small, and track the price for weeks.
 ---
-You already know what a no costs with most people in your life. Your best friend: "boo." Your mum: a long sigh down the phone. You've just never written the prices down.
+You already know what a no costs with most people in your life. Your best friend: "boo." Your mother: a long sigh down the phone. You've just never written the prices down.
 
 Picture a price list. Every no you say has a price on it. In most relationships the prices are cheap and printed on the front: a sigh, a "shame," maybe a sulky evening. Some relationships run a different shop. Nothing is printed, and you find out what the no cost when the bill turns up days later, in a currency you didn't know you were paying in.
 
@@ -510,27 +510,27 @@ This test is only for situations that passed [Before you test: is testing safe?]
 
 ## The price list
 
-People expect a no to be punished with a row, so they watch for a row. Coercive prices are usually paid in weather. They're deniable on purpose, and that's why people looking for a confrontation miss them.
+People expect a no to be punished with an argument, so they watch for an argument. Coercive prices are usually paid in weather, meaning mood and coldness. They're deniable on purpose, and that's why people looking for a confrontation miss them.
 
 ::: compare The price list
 | What gets charged | Ordinary disappointment | A coercive price |
 |---|---|---|
 | Temperature | A sulky evening, back to normal by breakfast. | Cool for days. "I'm fine," at a temperature that could store vaccines. |
-| Access | Nothing you rely on changes. | Something gets harder: the lift, the money, the flexibility, the help. |
+| Access | Nothing you rely on changes. | Something gets harder: the car ride, the money, the flexibility, the help. |
 | Framing | "Shame, I'd have liked that." | Your no becomes evidence about you. Selfish. Difficult. Not who you used to be. |
 | The ask | Accepted, or asked once more, nicely. | Comes back bigger, or tied to something else, until refusing costs more than agreeing would have. |
 | Other people | Nobody else hears about it. | Others somehow know, and their view of you has shifted before you said a word. |
 | Memory | Forgotten. | Brought back months later as a debt. |
 :::
 
-Each line of the coercive column has a Decoder page.
+Each line of the coercive column has a Pattern Decoder page.
 
 - **Temperature** is the everyday form of the [silent treatment](/playbook/withholding-silent-treatment). Nothing is said, for days.
 - **Access** is how small refusals get taxed when someone holds the purse or the car keys. At its heaviest it's [financial control](/playbook/financial-control).
 - **Framing** turns your no into a character reference, which is [guilt-tripping](/playbook/guilt-tripping) with a longer memory.
 - **The ask, escalated** is [punishment of boundaries](/playbook/punishment-of-boundaries). The request comes back like a sequel nobody asked for, with a bigger budget and the same plot.
 - **Other people** knowing is [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment). His mother texts to ask why you're "making things so hard for him."
-- **Memory** is [favour debt](/playbook/favor-debt). Your no to Saturday dinner turns up in March, in an argument about the bins, dressed as evidence.
+- **Memory** is [favour debt](/playbook/favor-debt). Your no to Saturday dinner turns up in March, in an argument about the trash, dressed as evidence.
 
 ::: tool THE PRICE LIST
 When you want to say no to them and you're already rehearsing your reasons.
@@ -547,7 +547,7 @@ Sometimes a scene. More often a price paid later, and deniably: a cold few days,
 
 Choose a no that is small and entirely defensible, something no fair person could object to. Not a boundary you're frightened about. A trivial one.
 
-Skipping the work drinks. Not lending the car on Saturday. Not watching a third episode tonight. If the response to "no, I'll pass on the third episode" is four days of frost, you have learned a great deal for the price of forty minutes of television.
+Examples are skipping the work drinks, not lending the car on Saturday, or not watching a third episode tonight. If the response to "no, I'll pass on the third episode" is four days of frost, you have learned a great deal for the price of forty minutes of television.
 
 Say it once, plainly, with no justification attached. Reasons are handles. Give three and you've handed over three things to argue with. Most of us have softened a no with a dentist appointment that doesn't exist. Skip the dentist. "No, I can't make Saturday" is a full sentence, and it doesn't need an appendix.
 
@@ -568,7 +568,7 @@ Jonah asks his partner, Alicia, to come to his work quiz night. She doesn't want
 
 Jonah's face drops. "Fine. I'll go on my own, then." He's quiet all evening.
 
-That night she writes three words: *Cool. Nothing. Nothing.* Temperature, access, framing.
+That night she writes three words, one each for temperature, access and framing: *Cool. Nothing. Nothing.*
 
 On day three Jonah tells her his team came fourth and does an impression of his boss reading out the questions. On day seven he's still making her coffee before work. Nobody has mentioned the quiz.
 
@@ -592,7 +592,7 @@ Cover the answers. Which line of the price list is this, or is it ordinary disap
 - His mother texts to ask why you're "making things so hard for him." || Other people. The story reached them before you said a word.
 - Eight months later: "Remember when you wouldn't help me move? So don't talk to me about support." || Memory. The no came back as a debt.
 - She asks once more the next day, nicely, and accepts the second no. || Ordinary. Asking twice isn't a price.
-- The weekend away you declined comes back as a fortnight abroad, half-booked already, "for us." || The ask, escalated. Refusing now costs more than agreeing would have.
+- The weekend away you declined comes back as two weeks abroad, half-booked already, "for us." || The ask, escalated. Refusing now costs more than agreeing would have.
 :::
 
 ::: warn When "no" gets borrowed
@@ -601,7 +601,7 @@ A controlling person can claim this chapter too. They can call their demands "my
 Or they can refuse things on purpose and call your disappointment "the cost of no," to prove you're the controlling one. Being sad about a no is allowed. A price is a cost imposed on someone for refusing. If someone hands you this chapter to prove you punish them, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 :::
 
-Turn the price list round, too. What does a no cost the people who live with you? You've probably charged someone a long sigh and a day of short replies for turning us down. [Am I the one doing it?](ch:am-i-the-one-doing-it) asks it properly.
+Turn the price list around, too. What does a no cost the people who live with you? You've probably charged someone a long sigh and a day of short replies for saying no to you. [Am I the one doing it?](ch:am-i-the-one-doing-it) asks it properly.
 
 ## Why do I feel scared to say no to my partner?
 
