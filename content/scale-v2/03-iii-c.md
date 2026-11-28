@@ -151,19 +151,19 @@ Do your corrections always land your way? When they bring up an old text, are yo
 
 In March, Denise tells Gary she'll renew the car insurance. In April it lapses. She says, "I never said that. You invent conversations, Gary. At your age you should get your memory looked at."
 
-He's sixty-four. She knows exactly what "at your age" will do to him.
+He's sixty-four. "At your age" lands hard.
 
 It's the third time this year. In January it was the dentist bill she'd promised to pay. In February it was the weekend she'd agreed to have her sister to stay. Each time, Gary ended up apologising.
 
-He books a check-up, because at sixty-four you would. It's fine. He still does the crossword in pen and hasn't missed a grandchild's birthday. A bad memory would be bad at everything. His only fails in conversations where Denise promised something.
+He books a check-up, because at sixty-four you would. It's fine. He still does the crossword in pen and hasn't missed a grandchild's birthday.
 
 So he starts writing things down on the day, in a notes app with a passcode. By May he can run the table. Three disputes, all settled her way, each ending on his mind. When he once mentioned the notes, she said, "Writing down what I say? That's sick." This is gaslighting.
 
-Then he finds the March text. "leave the insurance with me, I'll sort it tonight x". He shows her.
+Then he finds the March text. "leave the insurance with me, I'll sort it tonight x". He forwards it to his own email before he does anything else, then he shows her.
 
 "You could have faked that," she says. "People do it with apps."
 
-Gary forwards the text to his own email. Then he rings his son.
+Gary already has the original. He rings his son.
 :::
 
 ::: try Try it this week
@@ -184,7 +184,7 @@ question: Can I trust a screenshot, a recording or a video someone shows me?
 seo: Can a screenshot be used as proof? What the crop leaves out
 short: A genuine screenshot can be used as proof of what's inside its frame and nothing else. It can't show what came before, what came after, the phone call in between, or why someone chose that slice. Edits and AI fakes are now cheap, and people can't reliably spot them by eye. Ask for the whole thread, and check the source.
 ---
-Nobody in history has screenshotted the bit where they were wrong. Including you.
+Almost nobody screenshots the bit where they were wrong. Probably including you.
 
 A screenshot is a photograph of a conversation, taken by someone who was in it, cropped by the same person, and sent to someone they'd like on their side. Every one of those steps is a choice, and the picture can still be completely genuine. A real screenshot misleads you at the edges.
 
@@ -255,7 +255,7 @@ A wrong font or an impossible timestamp will catch a lazy fake. A careful one wo
 
 Often you can't tell by looking, and you're probably worse at it than you think. Judge AI-made images, video and voices by where they came from. Where did it first appear? Can you reach the person shown by another route? A call in a relative's voice asking for money gets a hang-up and a call back on their usual number.
 
-In 2021, Nils Köbis, Barbora Doležalová and Ivan Soraperra showed 210 people a mix of real videos and deepfakes. They got about 58% right. They leaned hard towards "it's real", labelling about two thirds of the videos authentic when half were fake, and they thought they'd done better than they had. Warning them about deepfakes didn't help. Paying them for right answers didn't help either.
+In 2021, Nils Köbis, Barbora Doležalová and Ivan Soraperra showed 210 people a mix of real videos and deepfakes. They did only a little better than chance. They leaned towards "it's real" when a video was fake, and they thought they'd done better than they had. Warning them about deepfakes didn't help. Paying them for right answers didn't help either.
 
 That's the face-reading problem from [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying) again, with better graphics. "I'd know a fake if I saw one" is the new "I'd know if he was lying." The cloned-voice version has its own Decoder page, [AI voice cloning](/playbook/ai-voice-cloning).
 
@@ -365,7 +365,7 @@ Five things, all done by honest people, none of them lying.
 
 - **Compression.** Six months becomes four sentences, and the four sentences are the peaks. Twenty seconds at a barbecue became one line.
 - **Context stripping.** What came before the incident is gone, especially if the teller contributed to it. The four previous drives and the taxi didn't make the trip.
-- **Role stabilisation.** Every account has a narrator, and narrators come out reasonable. Nobody has to lie for that to happen. Being inside one skull does it. Each hop also hardened the roles, until Idris was the villain in a story he'd never heard.
+- **Role stabilisation.** Every account has a narrator, and narrators come out reasonable. Nobody has to lie for that to happen. Being one person with one view does it. Each hop also hardened the roles, until Idris was the villain in a story he'd never heard.
 - **Adjective substitution.** "He said no" becomes "he refused, coldly." The interpretation travels attached to the fact and arrives looking like part of it.
 - **Audience shaping.** The story is told differently to you than to someone else, because the teller knows what you'll find convincing. Gethin told Hattie the version Hattie would enjoy.
 
@@ -418,7 +418,7 @@ Before you tap, name what happened to the story on the way to you.
 - "He shouted at me", with no mention of the hour-long row before it. || Context stripping. Ask what happened just before.
 - Your sister rings, already furious, with a story about your best friend's husband. What do you ask yourself first? || Who actually saw this, and what do they want me to do with it?
 - Your friend tells you the story with more outrage and a better ending than he told his mum. || Audience shaping. He knows what you'll find convincing.
-- In everybody's version of the office feud, the person telling it was being perfectly reasonable. || Role stabilisation. Every narrator is reasonable, from inside their own skull.
+- In everybody's version of the office feud, the person telling it was being perfectly reasonable. || Role stabilisation. Every narrator is reasonable, from where they stand.
 - "I'm only telling you because I care. Don't ask her about it, she'll only lie." || Shaped, and asked not to check, which is the strongest sign. The exception is a story about someone being hurt, where secrecy may be about safety.
 :::
 
@@ -577,7 +577,7 @@ You can't weigh a stranger's apology through a screen, because the part that cou
 
 **Judgements about strangers stay provisional, and stay private.**
 
-You're allowed to have a reaction. You're not obliged to publish it, forward it, or add to a pile. Holding a private, provisional view of a stranger costs nothing. Nobody has ever lain awake over a comment they didn't post.
+You're allowed to have a reaction. You're not obliged to publish it, forward it, or add to a pile. Holding a private, provisional view of a stranger costs nothing. Few people have lain awake over a comment they didn't post.
 
 Ten thousand people each adding one small comment is how a [pile-on](/playbook/pile-ons-brigading) works, and none of them feels responsible. The correction, when it comes, reaches a fraction of the people who saw the first version. The Decoder calls that gap the [uncorrected record](/playbook/uncorrected-record).
 

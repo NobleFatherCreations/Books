@@ -22,13 +22,13 @@ Money trouble, a parent's diagnosis, a job that's wobbling. People rarely announ
 
 ### 9. Fear
 
-People who are frightened of your reaction, of losing you, or of a conversation going badly will lie, avoid, minimise and go vague. All of that looks exactly like manipulation, and it comes from someone who feels like they're losing. The person dodging your question may feel like the weakest person in the room.
+People who are frightened of your reaction, of losing you, or of a conversation going badly will lie, avoid, minimise and go vague. All of that looks exactly like manipulation, and it comes from someone who feels like they're losing. The person dodging your question may feel like the weakest person in the room. That explains the dodge. It doesn't oblige you to keep accepting it.
 
 A lie told out of fear is still a lie, and fear only changes what it was for. [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying) covers how to check one.
 
 ### 8. Clumsy care
 
-Some people apologise badly, comfort badly and ask badly. The intent is good and the delivery lands like a dropped tray. "Sorry you feel that way" can be a [non-apology](/playbook/non-apology-apologies). It can also be a man who has never once seen a real apology, doing his best impression of one.
+Some people apologise badly, comfort badly and ask badly. The intent is good and the delivery lands like a dropped tray. "Sorry you feel that way" can be a [non-apology](/playbook/non-apology-apologies). It can also be someone who has never once seen a real apology, doing their best impression of one.
 
 ### 7. No skill at hard conversations
 
@@ -54,11 +54,11 @@ They were thinking about something else. That's the whole explanation, and it co
 
 ### 2. Exhaustion
 
-My bet for the single largest cause of behaviour mistaken for strategy. Tired people are short, forgetful, withdrawn and terrible at reading others. Put a decent person on four hours' sleep for a week and they'll produce a near-perfect imitation of someone who doesn't care about you, without meaning to and without noticing. You've been that person. Last time you were wrecked, someone sent you a long, careful message and you answered "haha yeah".
+My bet for the single largest cause of behaviour mistaken for strategy. Tired people are short, forgetful, withdrawn and terrible at reading others. Put a decent person on four hours' sleep for a week and they'll produce a near-perfect imitation of someone who doesn't care about you, without meaning to and without noticing. You've been that person. Last time you were worn out, someone sent you a long, careful message and you answered "haha yeah".
 
 ### 1. Plain thoughtlessness
 
-They didn't think about it. The thought never arrived, so there was nothing to choose. I'd bet this causes more hurt feelings between people who love each other than anything else on the list, and it's the hardest one to accept, because "it never crossed his mind" can feel worse than malice. Malice at least means you were on his mind.
+They didn't think about it. The thought never arrived, so there was nothing to choose. I'd bet this causes more hurt feelings between people who love each other than anything else on the list, and it's the hardest one to accept, because "it never crossed his mind" can feel worse than malice. Malice, at least, means you were on their mind.
 
 ::: pull
 Every item on that list produces behaviour that **looks identical** to a tactic. Tactics work because they copy ordinary human failure closely enough to be deniable.
@@ -104,7 +104,7 @@ Most annoying behaviour is normal: late replies, forgotten plans, a bad mood, a 
 
 ## Is my partner manipulative or just bad at communicating?
 
-Bad communicators are bad with everyone, and they improve a little when you tell them clearly what you need. Manipulative communication is selective. It shows up where it gets them something, and it gets worse, or turns on you, when you name it. So ask what changed the last time you said it plainly.
+Bad communicators are bad with everyone, and they improve a little when you tell them clearly what you need. Manipulative communication is selective. It shows up where it gets them something, and it gets worse, or turns on you, when you name it. So ask what changed the last time you said it plainly. If you suspect control rather than clumsiness, read [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) before you say anything.
 
 Whether it's only you who gets this treatment is a test of its own, in [Is it you or is it everyone?](ch:is-it-you-or-is-it-everyone)
 
@@ -112,7 +112,7 @@ Whether it's only you who gets this treatment is a test of its own, in [Is it yo
 
 If you treat exhaustion as strategy, you'll fight a war against someone who isn't in one. They'll be accused of things they didn't do, with no way to disprove an intent they never had. They'll get defensive, which will read as confirmation. The relationship will get worse, which will read as more confirmation. And the whole structure will rest on a Tuesday when they hadn't slept.
 
-You can lose good people this way. Think of the last person you quietly wrote off. Do you know how much they were sleeping that month?
+You can lose good people this way. Think of the last person you wrote off over something small. Do you know how much they were sleeping that month?
 
 ## The countdown, run for real
 
@@ -190,7 +190,7 @@ Intent is what someone meant to do. Impact is what their action actually did to 
 
 Confident claims about someone else's inner state are one of the commonest failures in amateur analysis. *He knew exactly what he was doing. She said that to make me feel small. He wanted me to react.*
 
-You don't have access to that. Nobody does. What you have is a behaviour and a plausible motive. The certainty attached to the motive comes from the machinery [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm) took apart. The motive arrives fully formed and feels like seeing. It's a guess wearing a lab coat.
+You don't have access to that. Nobody does. What you have is a behaviour and a plausible motive. The certainty attached to the motive comes from the machinery [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm) took apart. The motive arrives fully formed and feels like seeing. It's a guess that has borrowed a confident voice.
 
 Your friend who has met him twice will supply a motive within four minutes. So will the internet, which has diagnosed everyone it has never met.
 
@@ -294,7 +294,7 @@ Without scrolling up, can you name all of it?
 :::
 
 ::: warn You never need to know what they meant to stay safe
-If you're frightened of someone, their intent is irrelevant to what you do next. Leave first and understand later, and go to [When weighing stops](ch:when-weighing-stops).
+If you're frightened of someone, their intent is irrelevant to what you do next. A threat means what it says, with no mind-reading needed. Leave first and understand later, and go to [When weighing stops](ch:when-weighing-stops).
 :::
 
 ::: try The exercise
@@ -319,7 +319,7 @@ In 2006, Charles Bond and Bella DePaulo pulled together 206 studies in which 24,
 
 People did better at recognising truths, about 61%, than lies, about 47%. Most of us lean towards believing what we're told. That lean is mostly useful, because most of what people tell us is true. It also means a confident liar starts with the odds on their side.
 
-Two more findings from the same review close the obvious escape routes. Experts did no better than anyone else: police, judges and other professionals stayed under 55%. And knowing someone well didn't rescue people either. Judgements of long-term acquaintances stayed within a few points of 50%, and people were slow to suspect anyone familiar.
+Two more findings from the same review close the obvious escape routes. Experts did no better than anyone else: police, judges and other professionals stayed under 55%. And knowing someone well didn't reliably rescue people either. People were slow to suspect anyone familiar.
 
 So if you've been reading his face for weeks, the face has told you roughly what a coin would have.
 
@@ -369,6 +369,8 @@ Two of their findings are worth knowing. In 2008, asking people to tell their st
 In 2009, pairs of liars and pairs of truth tellers were questioned separately about a meal they'd supposedly shared. On the questions liars expected, both pairs matched. On unexpected questions about where they sat and what happened when, and when asked to sketch the restaurant, the liars' accounts stopped matching each other. Up to 80% of people were classified correctly that way.
 
 Those are interview techniques tested in labs. Your kitchen is not a police station, and you shouldn't run it like one. Question someone the way a detective questions a suspect and you'll make an honest person look guilty, which [The file that builds itself](ch:the-file-that-builds-itself) explains. Repeated grilling has its own Decoder page, [interrogation](/playbook/interrogation). If you've ever asked someone to tell you about their evening "from the start, slowly", you've already met it.
+
+If the person is someone you're afraid of, skip this move and read [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) first.
 
 The kitchen version is one natural question for a specific, checkable detail. *Who else was there? Which place was it?* Honest people usually answer easily. Vagueness or irritation in reply to an easy, specific question is worth a note in pencil.
 
@@ -505,7 +507,7 @@ Each of these is a screenshot in words. For each, there's the worst guess, the b
 
 - **Worst guess:** they're ignoring you, and they want you to know they've seen it.
 - **Boring guess:** they opened it in a meeting, meant to answer when they could think, and forgot. Opening a message and replying to it are two different jobs.
-- **About you:** you've checked that "Read" more times today than they've checked their phone.
+- **About you:** you may have checked that "Read" more often today than they've checked their phone.
 
 **What you'd need to know:** How long do they usually take? Did your message ask something that needs thought? Do they do this with everyone, or only with you?
 
@@ -535,7 +537,7 @@ The read receipt tells you that someone saw a message, and nothing else. Somehow
 - **Boring guess:** they want to sort out holiday dates and they're on a bus.
 - **About you:** your stomach dropped because the last time someone sent this, it ended something.
 
-**What you'd need to know:** Which kind of talk it is, and you're allowed to ask. "Good talk or bad talk? Happy to wait, I'd just like to know which." Nothing in the language makes a stomach drop faster, and it's usually about a boiler.
+**What you'd need to know:** Which kind of talk it is, and you're allowed to ask. "Good talk or bad talk? Happy to wait, I'd just like to know which." Nothing in the language makes a stomach drop faster, and it's usually about whose turn it is to call the plumber.
 
 ### 6. "Where are you? Why aren't you answering? Send me a photo of who you're with."
 

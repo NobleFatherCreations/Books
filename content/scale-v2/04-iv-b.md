@@ -20,9 +20,9 @@ A man who is brusque with waiters, colleagues, his mother and you is brusque. Th
 
 A man who is warm and easy with everyone, and cutting only with you, only when nobody else is present, is targeting you.
 
-The test works because it separates **personality** from **strategy**. Personality is expensive to switch on and off. Nobody's genuine short temper has ever waited politely for the in-laws to leave. Strategy is selective. It turns up where it's useful and disappears where it would cost something.
+The test works because it separates **personality** from **strategy**. Personality is expensive to switch on and off. A genuine short temper rarely waits politely for the in-laws to leave. Strategy is selective. It turns up where it's useful and disappears where it would cost something.
 
-So a trait that reliably vanishes in front of witnesses and comes back in private behaves like a decision. The selectivity is the evidence.
+So a trait that reliably vanishes in front of witnesses and comes back in private behaves like a decision.
 
 It's also why the test is hard to argue with. "That's just how he is" can always shrug off your account of how it feels. It has no answer to the plain observation that it's how he is with nobody else.
 
@@ -60,7 +60,7 @@ Check before you decide, and check in specifics. Think of how they treat a waite
 
 Then turn the test around. If every partner, flatmate, boss and friend has turned out to be the problem, the audience test points at the one person who was at every one of those dinners. That might be bad luck, or a detector tuned to one kind of person. It might be you. [Am I the one doing it?](ch:am-i-the-one-doing-it) checks.
 
-Two honest footnotes. A detector set by an old relationship can keep choosing the same kind of person, and [Your detector has a history](ch:your-detector-has-a-history) is about that. And people who have been treated badly for years sometimes find it everywhere afterwards, which is a reason to check. It's no verdict on you.
+Two honest footnotes. A detector set by an old relationship can keep choosing the same kind of person, and [Your detector has a history](ch:your-detector-has-a-history) is about that. And people who have been treated badly for years sometimes find it everywhere afterwards, which is a reason to check. Being treated badly more than once doesn't mean you caused it, and it's no verdict on you.
 
 ## How to gather this without building a surveillance operation
 
@@ -165,7 +165,7 @@ Power changes what words mean even when it's never used, because the person with
 
 ## Why does it matter who says it?
 
-Refusing has a price, and the price depends on what the speaker can do to you. A blunt question from a peer is a question. The identical sentence from someone who controls your pay, your home, your immigration status or your access to your children is a pressure wearing a question's grammar. Judge the words after you know their weight.
+Refusing has a price, and the price depends on what the speaker can do to you. A blunt question from a peer is a question. The identical sentence from someone who controls your pay, your home, your immigration status or your access to your children is a pressure wearing a question's grammar.
 
 ## Map it before you judge the words
 
@@ -194,9 +194,7 @@ Add the quiet ones too, because they're easy to miss: whose name is on the lease
 
 People with more power tend to see it less, and this isn't only a moral failing. It shows up in research.
 
-In a 2003 review in *Psychological Review*, the psychologists Dacher Keltner, Deborah Gruenfeld and Cameron Anderson set out a theory, built from many studies, of how power changes people. Having less power, they argued, makes people more alert to threat and more attentive to the people above them, and better at judging what those people think of them. Having more power makes people quicker to act on impulse and less accurate about what others think and want.
-
-The findings they gather go all the way down to the petty. Among them: people with power are more likely to interrupt, and more likely to take the second cookie from a shared plate. If you've ever chaired a meeting, you know who got the last one.
+In a 2003 review in *Psychological Review*, the psychologists Dacher Keltner, Deborah Gruenfeld and Cameron Anderson set out a theory, built from many studies, of how power changes people. Having less power, they argued, makes people more alert to threat and more attentive to the people above them, and more guarded. Having more power makes people quicker to act on impulse and less attentive to what others think and want.
 
 So the person with less power has usually drawn the map already. The person with more often hasn't noticed there's a map.
 
@@ -310,7 +308,7 @@ Read across. The left column is what you saw. The right column is what to ask be
 | What you saw | How it can read | What it may be | The question to ask |
 |---|---|---|---|
 | Says the hard thing straight away | Brutal, aggressive | In plenty of families and cultures, directness is respect: you tell the truth to people you take seriously | "Is that a decision, or are you thinking out loud?" |
-| Hints, softens, never says a flat no | Evasive, manipulative | In much of the world a flat no is rude, and the no lives in the hint | "If this were a no, would you tell me straight out?" |
+| Hints, softens, never says a flat no | Evasive, manipulative | In many cultures a flat no is rude, and the no lives in the hint | "If this were a no, would you tell me straight out?" |
 | A flat face and voice | Cold, hiding something | Common in many autistic people, and in people raised in undemonstrative homes | "I can't tell how you feel about this. Can you say?" |
 | Little eye contact | Shifty, lying | Respect in some cultures, comfort for many autistic people, shyness for others | None. Eye contact tells you nothing about honesty |
 | Answers the question you asked, not the one you meant | Obtuse, dodging | Literal processing, common in autistic people and in anyone speaking a second language | Ask the question you actually mean |
@@ -339,7 +337,7 @@ The question that catches this: **does my read depend on an unstated assumption 
 
 Ask about the usual, before the incident, and without accusation. "Do you usually take a while to reply, or was this about my message?" "When you say it like that, do you mean it as a decision or as thinking out loud?"
 
-Most norm mismatches dissolve on contact with a direct question, which is one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks. Each person privately concludes the other is doing something to them, and two decent people spend a decade building cases against each other over a full stop and a missing thank-you.
+Many norm mismatches dissolve on contact with a direct question, which is one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks. Each person privately concludes the other is doing something to them, and two decent people spend a decade building cases against each other over a full stop and a missing thank-you.
 
 Apologies are a good example. How often people say sorry, and for what, is a family norm. Someone raised without the word may sound arrogant to someone raised with it after every sentence. A [non-apology](/playbook/non-apology-apologies) that puts the fault in your feelings is a different thing, and it shows up in any dialect.
 
@@ -590,7 +588,7 @@ Four questions. Answer each one about both of you, with recent, specific example
 
 **4. Who tells the story afterwards?** Who reaches friends, family, the counsellor or the police first with a version? Who keeps the photos? Who apologises, and who accepts the apology as a confession? Watch which of you is worried about being believed, and which is confident they will be.
 
-Fear shows up as behaviour. Anyone can say "I'm scared of you." Fear you can see is adaptation: a person who is afraid of you changes what they do. If someone says they're afraid but still does whatever they like, whenever they like, while you're the one who stopped seeing your friends, the word "afraid" is doing a job.
+Fear shows up as behaviour. Anyone can say "I'm scared of you." Fear you can see is adaptation: a person who is afraid of you changes what they do. If someone says they're afraid but still does whatever they like, whenever they like, while you're the one who stopped seeing your friends, the word "afraid" is doing a job. The reverse isn't a rule, though: some frightened people hide it well. If you're afraid, believe your own fear.
 
 ::: compare One-sided, or genuinely mutual?
 | | A one-sided pattern with a reaction | Genuinely mutual |
@@ -610,7 +608,7 @@ Usually not, though sometimes yes. "We both do it" often counts incidents instea
 
 The research points the same way. Michael Johnson's typology, covered in [Conflict or control](ch:conflict-or-control), has a name for violence used against a controlling partner: violent resistance. And when Suzanne Swan and David Snow studied 108 women who had all used physical violence against a male partner in the previous six months, they classed about a third of them as victims rather than aggressors. Even where the women were classed as the aggressors, most had also suffered significant violence from their partners.
 
-That study was about women, but the pattern doesn't care about gender. Men are controlled and provoked into reacting too, and the reaction gets used against them the same way.
+That study was about women. Men are controlled and provoked into reacting too, and the reaction gets used against them the same way.
 
 "Mutual abuse" is a tidy phrase. It lets friends stay neutral, and it lets a counsellor avoid picking a side. For the person doing the controlling, it has one more use: it turns a clear pattern into a fog that is nobody's fault in particular.
 

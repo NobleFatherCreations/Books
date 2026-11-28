@@ -39,7 +39,7 @@ Ask yourself: is this a record, something I saw, something I concluded, or somet
 
 None of these rungs is forbidden. The failure is not knowing which one you're standing on, then defending a rung-four feeling as though it were a rung-one record.
 
-Most of us have handed a group chat a rung-four feeling dressed up as a rung-one record, and the group chat accepted it, because the group chat accepts vibes.
+You've probably handed a group chat a rung-four feeling dressed up as a rung-one record, and the group chat accepted it, because the group chat accepts vibes.
 
 ## Why the inference rung causes most fights
 
@@ -167,7 +167,7 @@ A number, in a stated window. "Constantly" is not a number. Neither is "every si
 
 Memory counts the way fishermen measure, generously and with hand gestures. You've said "you always do this" to someone. Most of us have. Count it next time, and "always" usually turns out to be two Tuesdays and your birthday.
 
-Counting can surprise you the other way too. "Now and then" becomes nine times in six weeks once it's written down, because each one got filed as a one-off. Count on paper, with dates if you can. The form doesn't care which way the number goes.
+Counting can surprise you the other way too. "Now and then" becomes nine times in six weeks once it's written down, because each one got filed as a one-off. Count on paper, with dates if you can.
 
 ## Blank two: how long
 
@@ -344,7 +344,7 @@ Confirmation bias in relationships starts the day you suspect your partner of so
 
 **It manufactures its own evidence.** In 1978, Mark Snyder and William Swann asked people to find out whether someone was an extravert. They mostly chose questions that would confirm it, and the people they interviewed came across as more outgoing as a result. Paying them for accuracy didn't stop it.
 
-That last one matters in a kitchen. If you question a partner the way a detective questions a suspect, you'll get guarded, defensive answers. Guarded and defensive is exactly what a guilty person looks like. The folder wrote the answer, then filed it.
+That last one matters in a kitchen. If you question a partner the way a detective questions a suspect, you'll get guarded, defensive answers. Guarded and defensive is exactly what a guilty person looks like.
 
 ::: ask
 Ask yourself: what would they have to do to land in the other column?
@@ -445,7 +445,7 @@ One explanation is a conclusion that arrived already formed.
 
 Two explanations is a hostage situation: either he's manipulating you or you're losing your mind. That's a false choice, and people who've been lied to before fall into it all the time. It's also a choice someone [gaslighting](/playbook/gaslighting) you would be delighted to offer.
 
-Three forces you to actually generate. The third slot, the one about you or the circumstances, is there because it's the one everyone skips. It's also very often where the answer is. You've picked a fight over a text that was fine. You hadn't eaten since breakfast.
+Three forces you to actually generate. The third slot, the one about you or the circumstances, is there because it's the one everyone skips. It's also very often where the answer is. Maybe the text was fine, and the day was one where you'd skipped lunch.
 
 There's research behind making yourself explain an alternative. In 1995, Edward Hirt and Keith Markman found that explaining any plausible alternative outcome reduced the bias that comes from explaining only one, and the alternative didn't have to be the opposite. It did have to be plausible. Explaining an unlikely alternative didn't help.
 
@@ -539,11 +539,11 @@ She has. Last year it was his sister, supposedly calling Dev "a lot" at Christma
 
 This time he asks Jamal. Jamal is baffled. He wasn't at that party. He was at his grandmother's eightieth, and there are photos.
 
-That evening Dev tells Kayla he asked Jamal. She doesn't ask how Jamal is. She's furious that Dev "went behind her back," and says that if he trusts Jamal over her, maybe he should go and live with Jamal.
+Dev doesn't tell Kayla what Jamal said. He isn't sure how she'd take it, and he wants to understand it before he raises it.
 
-The neutral explanation didn't survive one phone call, and that's two of his people in a year. It's manipulation: [triangulation](/playbook/triangulation), aimed at [isolation](/playbook/isolation).
+The neutral explanation didn't survive one phone call, and that's two of his people in a year. It looks like [triangulation](/playbook/triangulation), aimed at [isolation](/playbook/isolation).
 
-Dev rings his sister that night and asks her about Christmas.
+Dev rings his sister that night and asks her about Christmas. Then he books a talk with a counsellor, before he decides what to say to Kayla.
 :::
 
 ## When you can't come up with three

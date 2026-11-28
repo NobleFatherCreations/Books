@@ -217,7 +217,7 @@ The discipline is practical. A diagnosis gives the response somewhere legitimate
 **You:** "Okay. I'll leave it for now." Then leave it. You have your observation.
 :::
 
-One return line, then stop. The test watches where they take the subject. It doesn't require you to win the subject back.
+One return line, then stop. The test watches where they take the subject.
 
 ## Step 3: Say it, then stop talking
 
@@ -241,11 +241,11 @@ In a coercive response, the behaviour never gets addressed. The response attacks
 - **Your loyalty becomes the subject.** "After everything I've done for you." ([Guilt-tripping](/playbook/guilt-tripping).)
 - **Your tone becomes the subject.** "I'm not discussing anything while you speak to me like that." ([Tone policing](/playbook/tone-policing).)
 - **The timing becomes the subject.** Every moment is the wrong moment, permanently.
-- **Volume replaces content.** The reaction is so large that raising it again becomes unthinkable, which is what it's for.
+- **Volume replaces content.** The reaction is so large that raising it again becomes unthinkable, which is what it achieves.
 - **Instant reversal.** Within ninety seconds you're apologising and can't reconstruct how. It's a magic trick where the rabbit is your point. The Decoder's page is [DARVO](/playbook/darvo).
 
 ::: pull
-Watch the **shape** of the response. A gentle answer that never touches the subject is worse news than an angry one that does. Warmth is the easiest thing to fake. Staying on an inconvenient subject is one of the hardest.
+Watch the **shape** of the response. A gentle answer that never touches the subject is worse news than a sharp one that does. Warmth is the easiest thing to fake. Staying on an inconvenient subject is one of the hardest.
 :::
 
 ::: ask
@@ -256,7 +256,7 @@ Ask yourself: five minutes in, are we still talking about what they did?
 
 No. Defensiveness is what most people do when they hear they've hurt someone, guilty or not, so it tells you about their nerves. The signal is what comes after: whether they come back to the subject, even an hour later and grumpily. Defensive and engaged is normal. Calm and never engaged is the one to watch.
 
-Picture it. At seven: "Oh, come on, it was a joke." At ten: "I did it at Nell's too, didn't I. I'll knock it off." That's a pass, delivered by someone who hates being wrong, which describes most of the population, probably including you.
+Picture it. At seven: "Oh, come on, it was a joke." At ten: "I did it at Nell's too, didn't I. I'll knock it off." That's a pass, delivered by someone who hates being wrong, which describes a lot of decent people, possibly including you.
 
 ## Step 5: Read the result
 
@@ -300,7 +300,7 @@ Three weeks later it happens again, at a birthday. He raises it once more. "We a
 
 Both times the subject moved to his mind. It was manipulation: [gaslighting](/playbook/gaslighting) about the tone, [weaponised therapy-speak](/playbook/weaponized-therapy-speak) about his "fragility," and a quiet [smear campaign](/playbook/smear-campaigns) behind it.
 
-He writes the second date under the first. Then he rings his brother.
+He writes the second date under the first. Then he rings his brother, and books a call with a domestic abuse service to ask what the pattern means before he raises it a third time.
 :::
 
 ::: warn If the test gets turned on you
@@ -322,7 +322,7 @@ Cover the answers. For each reply, decide: did the subject stay, or did it move 
 - "After everything I've done for you, this is what you bring me?" || Moved. Your loyalty became the subject.
 - "I didn't realise it came across like that. What did it sound like from your side?" || Stayed. They got curious about the effect.
 - "You're the one gaslighting me right now." || Moved, by reversal. That's DARVO.
-- A slammed door, then a week where raising it again feels unthinkable. || Moved, by volume. The reaction was big enough to close the subject.
+- A slammed door, then a week where raising it again feels unthinkable. || Moved, by volume. The reaction was big enough to close the subject. If it frightened you, stop testing and go to [When weighing stops](ch:when-weighing-stops).
 - An hour later: "I was rude before. You're right about the dinners." || Stayed. Late passes count.
 :::
 
@@ -338,7 +338,7 @@ question: How do I know if an apology is real or just words?
 seo: Real apology vs fake apology: how to tell the difference
 short: Real apology vs fake apology: a real one names the specific thing, comes without conditions or counter-charges, and asks for nothing back. Then behaviour changes and stays changed for weeks. Fakes copy the words: sorry you feel that way, the tearful reset, the apology that ends with you comforting them. Check again in six weeks.
 ---
-You've hurt someone you love this week. Probably over something small, like the tone you used about the bins. Everyone causes harm, and no amount of good character prevents it.
+You've probably hurt someone you love this week, over something small, like the tone you used about the bins. Everyone causes harm, and no amount of good character prevents it.
 
 So the harm itself is a weak signal. What happens afterwards tells you far more.
 
@@ -376,7 +376,7 @@ Ask yourself: what does this apology want from me?
 
 ## What does a real apology sound like?
 
-Short, and a little uncomfortable to say. "I mocked your cooking in front of your parents. That wasn't okay, and I won't do it again. Tell me if I do." It names the act, owns it, says what changes, and asks for nothing. Real apologies are often clumsy. Specifics count for far more than fluency.
+Short, and a little uncomfortable to say. "I mocked your cooking in front of your parents. That wasn't okay, and I won't do it again. Tell me if I do." It names the act, owns it, says what changes, and asks for nothing. Real apologies are often clumsy.
 
 ## Is "I'm sorry you feel that way" an apology?
 
@@ -394,7 +394,7 @@ Each of these looks enough like repair to end the conversation, and ending the c
 
 **The fast apology that changes nothing.** Immediate, fluent, complete, and identical to the last four, because it costs nothing and buys quiet. The Decoder files these under [apologies without repair](/playbook/apologies-without-repair).
 
-**The grand repentance.** Enormous, tearful, sometimes truly felt, with a speech and flowers big enough to need their own chair. It resets the whole scoreboard: everything before is wiped, the pattern is declared over, and six weeks later it resumes on a clean ledger. Size predicts nothing. Plenty of people cry sincerely and change nothing. The Decoder calls the wipe an [accountability reset](/playbook/accountability-reset). When the show arrives just as you were pulling away, it's often [relief bait](/playbook/hoovering-relief-bait).
+**The grand repentance.** Enormous, tearful, sometimes truly felt, with a speech and flowers big enough to need their own chair. It resets the whole scoreboard: everything before is wiped, the pattern is declared over, and six weeks later it resumes on a clean ledger. Size predicts nothing. Plenty of people cry sincerely and change nothing. The Decoder calls the wipe an [accountability reset](/playbook/accountability-reset). When the show arrives just as you were pulling away, it can be [relief bait](/playbook/hoovering-relief-bait).
 
 **The self-flagellation.** They collapse so completely that you end up comforting them, and the original harm disappears under the job of managing their distress. You came in with a complaint and leave holding the tissues, apologising for bringing it up. Watch who is being consoled at the end. The Decoder's page is [martyrdom display](/playbook/martyrdom-display).
 
@@ -427,7 +427,7 @@ Because the apology is doing a different job. For some people it's how they end 
 Waiting here means holding the question open while you gather the only data that answers it. You write down what would be different, and you look again on a date. Putting up with it has no date.
 
 ::: pull
-**Repair shows up in the weeks after.** Anyone can perform the moment. Six weeks of adjusted behaviour is very hard to fake for someone who didn't mean it, because it's too much work for too long.
+**Repair shows up in the weeks after.** Anyone can perform the moment. Six weeks of adjusted behaviour is much harder to fake than a moment, because it takes steady work for a long time.
 :::
 
 It also protects you in the other direction. People do change and don't get credited, because nobody was measuring. A note with a date on it makes you fair to them as well.
@@ -455,8 +455,10 @@ Ray writes the date on the calendar by the fridge, and one line: *Won't read my 
 
 In week three she leans over, catches herself and says, "Sorry. Habit."
 
-Six weeks on, he turns the calendar page. She hasn't mentioned the apology once, or suggested he ought to be grateful for it. Phil has sent eleven more thumbs-ups.
+Six weeks on, he turns the calendar page. She hasn't mentioned the apology once, or suggested he ought to be grateful for it.
 :::
+
+Bev stopped when asked, and nothing was charged for the asking. If she hadn't, or if asking had cost Ray something, it would be [monitoring](/playbook/monitoring-surveillance), and the gate comes first.
 
 ## Why repair tells you more than the fight
 
@@ -500,7 +502,7 @@ Picture a price list. Every no you say has a price on it. In most relationships 
 
 ## What is the cost of no?
 
-The cost of no is what happens to you after you refuse someone something reasonable. In a healthy relationship it's small and brief: disappointment, a sulk, a conversation, then nothing. In a controlling one it's a price paid later, often deniably: colder weather, things you rely on getting harder, your character on trial. The price over time is the finding.
+The cost of no is what happens to you after you refuse someone something reasonable. In a healthy relationship it's small and brief: disappointment, a sulk, a conversation, then nothing. In a controlling one it's a price paid later, often deniably: colder weather, things you rely on getting harder, your character on trial.
 
 ::: warn Only after the gate
 This test is only for situations that passed [Before you test: is testing safe?](ch:before-you-test-is-testing-safe). If refusing has ever been met with violence, threats or a punishment you were afraid of, don't refuse something to see what happens. You already know the price. Go to [When weighing stops](ch:when-weighing-stops).
@@ -599,7 +601,7 @@ A controlling person can claim this chapter too. They can call their demands "my
 Or they can refuse things on purpose and call your disappointment "the cost of no," to prove you're the controlling one. Being sad about a no is allowed. A price is a cost imposed on someone for refusing. If someone hands you this chapter to prove you punish them, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 :::
 
-Turn the price list round, too. What does a no cost the people who live with you? Most of us have charged someone a long sigh and a day of short replies for turning us down. [Am I the one doing it?](ch:am-i-the-one-doing-it) asks it properly.
+Turn the price list round, too. What does a no cost the people who live with you? You've probably charged someone a long sigh and a day of short replies for turning us down. [Am I the one doing it?](ch:am-i-the-one-doing-it) asks it properly.
 
 ## Why do I feel scared to say no to my partner?
 
