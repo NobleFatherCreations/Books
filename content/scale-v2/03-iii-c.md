@@ -69,7 +69,7 @@ Three rows do most of the work.
 **What happens to the record.** An honest person who remembers differently is usually glad to check, because they'd like to know too. Someone doing [gaslighting](/playbook/gaslighting) needs the record gone, discredited or recast as an attack. When the texts come out and the answer is "you probably edited those," the argument has moved from what happened to what's wrong with you. The Decoder calls deleting the evidence [record erasure](/playbook/record-erasure), and the slow rewrite of shared history [revisionist history](/playbook/revisionist-history).
 
 ::: ask
-Ask yourself: are we arguing about what happened, or about what's wrong with someone's head?
+Ask yourself: are we arguing about what happened, or about which of us is the problem?
 :::
 
 ## Am I being gaslighted, or do I just have a bad memory?
@@ -132,7 +132,7 @@ Before you tap, decide which side of the table each one sits on.
 - "I thought we said Saturday, not Sunday. Let me check." || Honest. A detail, and a check offered.
 - "That never happened. You dream things up and then believe them." || Attacks the rememberer. A memory claim would have stopped after the first sentence.
 - "We remember it differently. I'm honestly not sure who's right." || Honest, and rarer than it should be.
-- You're on round three of who agreed to host Christmas, and the volume is going up. What do you ask yourself? || Are we arguing about what happened, or about what's wrong with someone's head?
+- You're on round three of who agreed to host Christmas, and the volume is going up. What do you ask yourself? || Are we arguing about what happened, or about which of us is the problem?
 - "Why have you got screenshots of our arguments? Normal people don't do that." || The record under attack, if it comes with a refusal to look at what's in them. Notice the subject has moved from what was said to what's wrong with you.
 - "Even your mum says your memory's shocking." || Was your mum there? If not, that's a second witness to nothing. Bringing in an outside opinion to win an argument is what the Decoder calls [triangulation](/playbook/triangulation).
 - He got the restaurant wrong, you got the year wrong, and you both laughed. || Honest. Errors in both directions, and a shrug.

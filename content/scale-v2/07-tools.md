@@ -159,7 +159,7 @@ One question per chapter, for the moment you know which chapter you're standing 
 - [Ask yourself: can I say what they did and what it did to me, without saying what they meant?](ch:intent-impact-and-the-mind-reading-trap)
 - [Ask yourself: am I reading their face, or checking a fact?](ch:can-you-tell-when-someone-is-lying)
 - [Ask yourself: am I reading their words, or the face I've pasted on them?](ch:reading-a-text-message)
-- [Ask yourself: are we arguing about what happened, or about what's wrong with someone's head?](ch:i-dont-remember-it-that-way)
+- [Ask yourself: are we arguing about what happened, or about which of us is the problem?](ch:i-dont-remember-it-that-way)
 - [Ask yourself: if this were my screenshot, what would I want shown above and below it?](ch:screenshots-and-what-they-leave-out)
 - [Ask yourself: who actually saw this, and what do they want me to do with it?](ch:secondhand-accounts)
 - [Ask yourself: could anything before or after these eight seconds change what I'm seeing?](ch:judging-strangers-through-screens)

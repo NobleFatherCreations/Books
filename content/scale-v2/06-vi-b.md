@@ -492,7 +492,7 @@ Treat the fear as enough. Get somewhere safe, tell one person outside the relati
 
 Three things, in order.
 
-**Distance first, when you can get it safely.** Physical separation, even for a night. Everything else is easier from somewhere else, and nothing is easier from inside. If leaving itself looks dangerous, the domestic abuse service will help you plan it.
+**Distance first, when you can get to it safely.** Physical separation, even for a night. Almost everything else is easier from somewhere else, and not much is easier from the inside. If leaving itself looks dangerous, the domestic abuse service will help you plan it.
 
 **One person outside who knows.** Not for advice. For the fact of someone knowing. [Isolation](/playbook/isolation) is the mechanism, and one person who knows starts to break it. Tell them plainly, including the parts that sound exaggerated.
 

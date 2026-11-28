@@ -280,7 +280,7 @@ Intuition and anxiety ring from the same number. Both go off in your chest, both
 
 The difference is what each one does with an answer. Give intuition a fact and it either settles or sharpens into a better question.
 
-Give anxiety a fact and it thanks you, files it, and asks for three more. Anxiety is the friend who watches you lock the door, asks if you're sure you locked it, asks you to film yourself locking it, then wonders whether the video might be from yesterday.
+Give anxiety a fact and it thanks you, files it, and asks for three more. Anxiety is like a friend who watches you lock the door and then asks whether you're sure you locked it. Then it asks you to film yourself doing it, and afterwards it wonders whether the video might be from yesterday.
 
 Intuition informs. Anxiety interrogates. One quick question tells you which one has the microphone.
 
@@ -535,7 +535,7 @@ He looks at the list. "Right-hand actions. All three."
 
 "I like you both," she says. "I gain nothing either way. You're overreacting. You're allowed to be hurt."
 
-He deletes the draft and texts: "You forgot my birthday, you absolute goldfish."
+He deletes the draft and texts: "You forgot my birthday, you knucklehead."
 
 Wes calls inside a minute. "Oh no. Oh, Dan. First round's mine Friday. Second as well."
 :::

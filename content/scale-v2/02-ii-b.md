@@ -149,7 +149,7 @@ Then something comes out. A confession, a document, a diagnosis, a pattern you f
 
 "Crete, 2018" becomes "Crete, 2018 (he was texting her from the pool)." The birthday becomes maintenance. The good year becomes a lull. The photo you loved is now unbearable, because you can see what he was doing with his hand. By morning even the boiler looks like an accomplice.
 
-If you've scrolled back through four years of photos at 3am, zooming in to check whether he looked guilty at a barbecue, you've met the pen.
+If you've scrolled back through four years of photos at 3am, zooming in to check whether he looked guilty at a barbecue, you've met the red pen: the habit of going back over the past and rewriting every caption.
 
 Some of what it writes is accurate and necessary. Some of it quietly takes things it had no right to, and almost nobody warns you about that part.
 
