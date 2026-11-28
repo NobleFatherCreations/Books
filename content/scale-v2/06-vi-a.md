@@ -545,7 +545,9 @@ The message from Crystal arrives forty minutes after Irene is removed from the g
 
 Irene reads it twice, standing in the kitchen with her coat still on. Then she gets out the receipt she did her sums on this morning.
 
-She left her husband in January, after six years of him checking her phone and telling her she imagined things. By March she'd found an online recovery group run by a coach called Crystal. It was wonderful at first. They believed her within a minute. Then the explanations widened. Her mother was a narcissist too. So was her manager. Her best friend, who'd asked whether she'd been sleeping, was a "flying monkey." Doubting any of it meant you were "still trauma bonded." The paid tier, Level Two: Total Clarity, started Friday.
+She left her husband in January, after six years of him checking her phone and telling her she imagined things. By March she'd found an online recovery group run by a coach called Crystal. It was wonderful at first. They believed her within a minute.
+
+Then the explanations widened. Her mother was a narcissist too. So was her manager. Her best friend, who'd asked whether she'd been sleeping, was a "flying monkey." Doubting any of it meant you were "still trauma bonded." The paid tier, Level Two: Total Clarity, started Friday.
 
 The receipt said: explains everything, yes. Can't be wrong, yes. Doubt costs, she'd just found out. Clean split, the healed and the bonded. Urgency, Friday. It was the same [isolation](/playbook/isolation) and the same doubt-is-betrayal rule her marriage had run on, now with a payment page.
 

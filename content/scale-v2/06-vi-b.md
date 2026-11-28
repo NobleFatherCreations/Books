@@ -845,4 +845,4 @@ Go and be close to people. Extend a little more than you can prove. Notice what 
 Pick one person you'd like to trust a little more. Choose one step you can afford to lose: lend something, share one small true thing, or say one small no. Take it this week, and write one line afterwards about what happened.
 :::
 
-For the difficult days, the method fits on one screen in [The 60-second weigh](ch:the-60-second-weigh), and every tool in this book sits on [The field card](ch:field-card). Keep the card on your phone. Then close the book, and go and be close to someone.
+For the difficult days, the method fits on one screen in [The 60-second weigh](ch:the-60-second-weigh), and every tool in this book sits on [The kit](ch:field-card). Keep the card on your phone. Then close the book, and go and be close to someone.
