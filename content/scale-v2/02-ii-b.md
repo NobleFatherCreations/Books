@@ -210,7 +210,7 @@ Ask yourself: which part of this memory does the new fact actually touch?
 ::: scene
 *Made up, but you've met these people.*
 
-Two days after the letter from the bank, Marta has three photos on the kitchen table and a rule: three photos tonight, and the album stays shut.
+Two days after the letter from the bank, Martha has three photos on the kitchen table and a rule: three photos tonight, and the album stays shut.
 
 The letter said forty thousand in gambling debt, and a loan against the house. Ian had kept it from her for four years. That part of the red pen is accurate, and she's keeping it.
 

@@ -9,6 +9,7 @@ import re, sys
 from pathlib import Path
 
 STOP = set((Path(__file__).with_name("voice-stopwords.txt")).read_text().split())
+RARE = set((Path(__file__).with_name("voice-rare-names.txt")).read_text().split())   # owner: everyday, common names (2026-11-24)
 FAIL = {
     "handle block left in (use ::: tool or a self-check question)": r"(?m)^::: handle\b",
     "country marker": r"£|\$\d|\bhalf (?:six|seven|eight|nine|ten|eleven|twelve)\b|five-a-side|housing association|\bsolicitor|\bthe council\b|Pembrokeshire|\bNHS\b|\bA&E\b|\bGP\b",
@@ -63,6 +64,10 @@ def main():
             lines = [l for l in card[1].strip().split("\n") if l.strip()]
             if not card[0].strip() or len(lines) != 2 or not lines[0].startswith("When ") or not lines[1].startswith("Ask yourself:"):
                 probs.append(f"{slug}: tool card must be '::: tool NAME' then 'When ...' then 'Ask yourself: ...'")
+    for slug, body in chapters(f.read_text()):
+        for s_ in scenes(re.sub(r"(?ms)^## Sources.*", "", body)):
+            for n in sorted(set(re.findall(r"\b([A-Z][a-z]{2,})\b(?!['’])", s_)) & RARE):
+                probs.append(f"{slug}: uncommon name '{n}' in an example: use an everyday name (see CAST.md)")
     # book-wide: a character name may appear in one chapter's examples only
     seen = {}
     for p in sorted(book.glob("0*.md")):

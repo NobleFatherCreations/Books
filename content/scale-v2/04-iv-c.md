@@ -411,11 +411,11 @@ Before you scroll up: which line does each one score?
 ::: scene
 *Made up, but you've met these people.*
 
-Kasia has worked under Sandra for two years. Lately she dreads Mondays and can't say why, so on a Sunday she fills in the reversed review.
+Katie has worked under Sandra for two years. Lately she dreads Mondays and can't say why, so on a Sunday she fills in the reversed review.
 
 Clarity: 4. Sandra is clear. Credit: 3. Fair, mostly.
 
-Consistency: 2. In March Kasia asked HR whether overtime was paid. Since then her targets have gone up twice. Nobody else's have.
+Consistency: 2. In March Katie asked HR whether overtime was paid. Since then her targets have gone up twice. Nobody else's have.
 
 Your no: 1. She declined a Saturday in April. The next schedule moved her off client calls, with a day's notice.
 
@@ -423,9 +423,9 @@ Your voice: 1. She mentioned the schedule to a colleague over lunch. The next mo
 
 Your exit: 1. She asked about a transfer. Sandra said she'd support it, "but I'd have to be honest about your attitude in any reference."
 
-Lines 1 to 3 are fine. Lines 4 to 6 are on the floor. Sandra is fine at her job and good at Kasia. It's coercion: [punishment of boundaries](/playbook/punishment-of-boundaries), [controlled communication](/playbook/controlled-communication) and [intimidation](/playbook/intimidation) about her reference.
+Lines 1 to 3 are fine. Lines 4 to 6 are on the floor. Sandra is fine at her job and good at Katie. It's coercion: [punishment of boundaries](/playbook/punishment-of-boundaries), [controlled communication](/playbook/controlled-communication) and [intimidation](/playbook/intimidation) about her reference.
 
-That evening Kasia starts a dated log at home. She gets advice from the employment advice service where she lives, and starts applying elsewhere before she says another word to Sandra.
+That evening Katie starts a dated log at home. She gets advice from the employment advice service where she lives, and starts applying elsewhere before she says another word to Sandra.
 :::
 
 ## When it's more than a bad job
@@ -694,7 +694,7 @@ Watch for the particular shape. Your friends and family become your market. Buyi
 ::: scene
 *Made up, but you've met these people.*
 
-Shauna's gym friend, Nkechi, invites her to "the Collective", a wellness team that meets for Saturday brunch. Month one is lovely. Forty people learn her name in a fortnight. The group chat never sleeps, and everyone says she's glowing.
+Shauna's gym friend, Natalie, invites her to "the Collective", a wellness team that meets for Saturday brunch. Month one is lovely. Forty people learn her name in a fortnight. The group chat never sleeps, and everyone says she's glowing.
 
 The Collective also sells supplements. To stay on the inner team she buys a monthly pack for a hundred and forty, and joins the Sunday "mindset calls". When she asks where the money goes, the leader, Brett, says that question is "coming from scarcity".
 
@@ -706,7 +706,7 @@ She tells Brett she's stepping back to being a customer.
 
 Within a day, thirty-nine of the forty stop replying. One posts about people who "quit on their dreams". Shauna reads it twice. [Love bombing](/playbook/love-bombing) on the way in, [sunk cost exploitation](/playbook/sunk-cost-exploitation) in the middle, [ostracism](/playbook/ostracism) at the door: the Collective is a high-demand group.
 
-On Tuesday Nkechi texts. "Coffee? Not Collective stuff. Just us."
+On Tuesday Natalie texts. "Coffee? Not Collective stuff. Just us."
 
 Shauna says yes.
 :::

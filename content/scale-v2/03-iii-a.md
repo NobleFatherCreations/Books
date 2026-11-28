@@ -108,9 +108,9 @@ Look at how many of those sounded like facts when you first read them. "She's be
 ::: scene
 *Made up, but you've met these people.*
 
-Hana tells her sister that Tyler humiliated her at Ben's birthday. Her sister, who is annoying in the way of people who are usually right, asks what happened.
+Hannah tells her sister that Tyler humiliated her at Ben's birthday. Her sister, who is annoying in the way of people who are usually right, asks what happened.
 
-So Hana sorts it on the bus home, fast and furious.
+So Hannah sorts it on the bus home, fast and furious.
 
 Feeling: humiliated, hot-faced, wanted to leave. Observation: he made her look stupid in front of his friends. Record: none, but Ben was standing right there.
 
@@ -124,7 +124,7 @@ She texts Ben. Ben replies, "at least twice, it was a bit much."
 
 Tyler goes quiet, then apologises. His new manager was at the party, and he'd been nervous and pedantic all night. He says he'll keep his corrections to himself.
 
-Hana puts the date in her notes app, under "Ben's birthday", with the camera version underneath.
+Hannah puts the date in her notes app, under "Ben's birthday", with the camera version underneath.
 :::
 
 ::: bridge longafter:what-to-document-and-how

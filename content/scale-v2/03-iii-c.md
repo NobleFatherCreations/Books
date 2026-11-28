@@ -453,19 +453,19 @@ Notice which answers come back as facts and which come back as adjectives. "He w
 ::: scene
 *Made up, but you've met these people.*
 
-On Monday, Femi's colleague Kim asks him for a word. On Saturday, in the supermarket car park, she saw his sister Funmi with her husband.
+On Monday, Mike's colleague Kim asks him for a word. On Saturday, in the supermarket car park, she saw his sister Funmi with her husband.
 
-Femi asks the messenger questions. Did she see it herself? Yes, from two cars away. What were the words? Kim doesn't do adjectives. "He said, 'Get in the car or walk home.' He threw the keys onto the roof. She picked them up and got in." What happened before? She doesn't know. She only saw that much.
+Mike asks the messenger questions. Did she see it herself? Yes, from two cars away. What were the words? Kim doesn't do adjectives. "He said, 'Get in the car or walk home.' He threw the keys onto the roof. She picked them up and got in." What happened before? She doesn't know. She only saw that much.
 
 Was she going to say anything? "No. I went back and forth all weekend. I don't want to make trouble in your family."
 
 She doesn't ask him to do anything. She gains nothing from telling him, and it has cost her a weekend of worry. The account is specific and unpolished, and it arrives with no verdict attached.
 
-Femi doesn't confront the husband, and he doesn't repeat the story as though he'd been there. He rings Funmi that evening.
+Mike doesn't confront the husband, and he doesn't repeat the story as though he'd been there. He rings Funmi that evening.
 
 "Kim from your work?" A pause. "He'd had a terrible week. He said sorry in the car. Honestly, it's fine."
 
-"Okay," Femi says. "I'm around. Any time, for anything."
+"Okay," Mike says. "I'm around. Any time, for anything."
 
 "I know," Funmi says. "How's the new flat?"
 

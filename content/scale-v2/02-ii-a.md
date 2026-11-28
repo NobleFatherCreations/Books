@@ -100,7 +100,7 @@ Safety. If the alarm says *get out of this room*, get out of the room, and do th
 ::: scene
 *Made up, but you've met these people.*
 
-Bea is on a second date with Owen. He's funny, and he's nice to the waiter. Then she mentions she might quit her job, and he goes quiet for three seconds, looks down at the table, and says, "Right."
+Bethany is on a second date with Owen. He's funny, and he's nice to the waiter. Then she mentions she might quit her job, and he goes quiet for three seconds, looks down at the table, and says, "Right."
 
 Her chest locks. She wants to leave. She goes to the bathroom and digs instead.
 

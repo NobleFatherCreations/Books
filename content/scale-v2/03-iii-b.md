@@ -263,9 +263,9 @@ Watch for the swap. You raise an impact, and within a minute the conversation is
 ::: scene
 *Made up, but you've met these people.*
 
-At every family lunch, Mira's brother Ross comments on her body. This time: "Someone's found the biscuit tin," loud enough for their mum to hear.
+At every family lunch, Mia's brother Ross comments on her body. This time: "Someone's found the biscuit tin," loud enough for their mum to hear.
 
-Mira drafts a text: "You do it on purpose to humiliate me because you've always been jealous."
+Mia drafts a text: "You do it on purpose to humiliate me because you've always been jealous."
 
 She sorts it. Box one: four comments about her body, in front of their mum, since spring. Box two: she dreads the lunches. Box three: jealousy, on purpose. She crosses it out.
 

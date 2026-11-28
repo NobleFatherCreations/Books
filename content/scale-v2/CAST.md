@@ -64,9 +64,12 @@ Shape totals: misuse-caught 6, mostly-dialogue 8, short (under 120 words) 12, st
 | 55 | certainty-is-the-tell | Sage→Crystal | starts-in-aftermath |  |
 | 56 | can-people-change | keep names | starts-in-aftermath | SWAP: Malik moved out; Zainab was the one in control; Malik's letter-writer is now her |
 | 57 | can-people-change | Cosmo→Aaron, Lucian→Jamie | mostly-dialogue |  |
-| 58 | weighing-an-expert | keep names | tool-in-action |  |
-| 59 | helping-someone-else-weigh | Saskia→Lauren, Anders→Brad | unresolved |  |
+| 58 | weighing-an-expert | Pilar→Paula | tool-in-action |  |
+| 59 | helping-someone-else-weigh | Saskia→Lauren, Anders→Brad, Esperanza→Maria | unresolved |  |
 | 60 | weighing-after-youve-left | Ciaran→Lee | starts-in-aftermath |  |
-| 61 | when-weighing-stops | Magnus→Craig | tool-in-action |  |
+| 61 | when-weighing-stops | Magnus→Craig, Dorota→Donna | tool-in-action |  |
 | 62 | changing-your-mind-out-loud | Lorcan→Kevin, Achille→Nathan, Moira→Lisa | starts-in-aftermath |  |
 | 63 | trust-as-a-skill-you-rebuild | Clemence→Gloria, Signe→Pam | starts-in-aftermath | 60s: a choir |
+
+## Names pass 2 (2026-11-28, owner asked whether names were made more common)
+`voice-check.py` now fails any uncommon name listed in `scripts/book/voice-rare-names.txt`. Applied by script to the finished files: Bea→Bethany, Hana→Hannah, Mira→Mia, Marta→Martha, Kasia→Katie, Femi→Mike (it collided with Funmi), Nkechi→Natalie, Tobi→Toby. For the 06-vi-a file: Beatriz→Bianca, Joaquin→Joe, Thandiwe→Tasha, Desmond→Dave, Ifeoma→Irene (plus the renames already in rows 52-56). Kept on purpose as the "cultural range" (common within their communities): Kofi, Ama, Priya, Ade, Yaw, Ngozi, Halima, Aziz, Kenji, Noor, Zainab, Malik, Yusuf, Dev, Funmi, Ines.

@@ -231,7 +231,7 @@ Someone is weighing you with this chapter right now. They've already worked out 
 ::: scene
 *Made up, but you've met these people.*
 
-Lorraine has run her bakery for thirty years. At 9.40pm she texts Tobi, nineteen, saving for college: "No pressure!! Any chance you could open tomorrow? Totally fine if not x"
+Lorraine has run her bakery for thirty years. At 9.40pm she texts Toby, nineteen, saving for college: "No pressure!! Any chance you could open tomorrow? Totally fine if not x"
 
 He says yes. He always says yes. She's told her sister he's the keenest kid she's ever hired.
 
