@@ -2,9 +2,9 @@
 title: The 60-second weigh
 question: Is there a quick way to work out whether what's happening is manipulation?
 seo: Is it manipulation? The 60-second weigh, step by step
-short: The quickest way to tell if you're being manipulated, on one screen. First check for danger, and if it's there, stop and act. Then name the room, place the behaviour on the gradient, write three explanations, ask the four pattern questions, run one safe test, and write two separate sentences: what you believe and what you'll do.
+short: The quickest way to tell if you're being manipulated, on one screen. Check for danger first, and if it's there, stop and act. Then use the book's eight tools in order: the dial, the ladder, three explanations, the test weight, the gate, the price list, the dashcam and the logbook. End with two sentences kept apart.
 ---
-The whole book, folded small enough to fit in a pocket. Run it in order. Each step has a chapter behind it for when you have more than a minute.
+The whole book, small enough for a pocket. Run it in order. Each tool has a chapter behind it for when you have more than a minute, and [the kit](ch:field-card) puts all eight on one page.
 
 ## 0. The floor: is anyone in danger?
 
@@ -16,23 +16,35 @@ If it's 2am and you're exhausted, also stop here, for a different reason. Write 
 
 Is this the wide world, where late replies and bad moods are nearly always boring? Or a local room with a history of punishment, watching or cutting off, where the odds start higher? Say which out loud. [Most people, most days](ch:most-people-most-days)
 
-## 2. Place it on the gradient
+## 2. Pick a notch on THE DIAL
 
-Rude, thoughtless, inconsiderate, unkind, harmful, controlling, abusive. Pick a notch. Three things turn it right: your freedom shrank, it keeps happening, and naming it made things worse. [The gradient](ch:the-gradient)
+You're stuck on "abuse" or "fine". Rude, thoughtless, inconsiderate, unkind, harmful, controlling, abusive: pick one. Then run the three tests. Did your freedom shrink? Does it keep happening? Did naming it make things worse? [The gradient](ch:the-gradient)
 
-## 3. Write three explanations
+## 3. Climb THE LADDER
+
+What are you holding: a record, something you saw, something you concluded, or something you felt? Only the top two carry a verdict. Then ask the four pattern questions: how often, over how long, getting worse or easing, and what changed when you named it. Some things need no pattern: violence, sexual coercion, harm to a child, a deception that changed the shape of your life. [What is evidence](ch:what-is-evidence), [One thing is not a pattern](ch:one-thing-is-not-a-pattern)
+
+## 4. Write THREE EXPLANATIONS
 
 One hostile, one neutral, one about you or the situation. Then the line that matters: what could you see or find out that would tell them apart? Check the boring causes first. [The discipline of three explanations](ch:the-discipline-of-three-explanations), [The boring explanations](ch:the-boring-explanations)
 
-## 4. Ask the four pattern questions
+## 5. Use THE TEST WEIGHT
 
-How often, in what window? Over how long? Getting worse, stable or easing? What changed when you named it? Some things need no pattern at all: violence, sexual coercion, harm to a child, a deception that changed the shape of your life. [One thing is not a pattern](ch:one-thing-is-not-a-pattern)
+A row or a sulk has you braced for the worst, or telling yourself it's nothing. Weigh the morning after it. Could it be named, did anyone repair it, was a no survivable? [The reference sample](ch:the-reference-sample)
 
-## 5. Run one safe test
+## 6. Open THE GATE before any test
 
-Only if [Before you test](ch:before-you-test-is-testing-safe) comes back clear. Then pick one: say the act and the effect and stop talking ([The naming test](ch:the-naming-test)), or refuse something small and watch the price ([The cost of "no"](ch:the-cost-of-no)). If you can't bring yourself to run it, that's a finding too.
+Read the seven lines in [the kit](ch:field-card) or in [Before you test](ch:before-you-test-is-testing-safe). If any gate line is true, stop. Don't test, not even a small one. Go to [When weighing stops](ch:when-weighing-stops).
 
-## 6. Two sentences, kept apart
+## 7. Run one test, if the gate is clear
+
+Say the act and the effect, then stop talking ([The naming test](ch:the-naming-test)). Or refuse something small and read THE PRICE LIST: what did it cost, and for how long ([The cost of "no"](ch:the-cost-of-no)). If you can't bring yourself to run it, don't. Fear is a reason to stop.
+
+## 8. Turn THE DASHCAM on yourself
+
+Before you act on the verdict, ask what the footage of you would show with the sound off. [Am I the one doing it?](ch:am-i-the-one-doing-it)
+
+## 9. Two sentences, then THE LOGBOOK
 
 *"What I currently believe is happening is ___, and I'm about ___% sure."*
 
@@ -40,148 +52,152 @@ Only if [Before you test](ch:before-you-test-is-testing-safe) comes back clear. 
 
 The second sentence never has to wait for the first to reach 100. "I don't want this" is a complete reason. [Assessment is not decision](ch:assessment-is-not-decision)
 
-Then write the call down with a date, so future you can mark it. [Your track record sheet](ch:track-record-sheet) has the slip, and [The weighing sheet](ch:weighing-sheet) prints this whole page as a form.
+Then write the call down with a date, before you know how it ends. [Your track record sheet](ch:track-record-sheet) has the slip, [Scoring your own past calls](ch:scoring-your-own-past-calls) has the method, and [The weighing sheet](ch:weighing-sheet) prints this whole page as a form.
+
+If someone hands you this page to prove you're overreacting, that's [rule two](ch:this-book-in-the-wrong-hands). Close it.
 
 === field-card
-title: The field card
-question: What are the main lessons of The Weighing on one page?
-seo: Manipulation or normal? A one-page checklist
-short: One page, a checklist for telling manipulation from normal behaviour. Screenshot it, print it, keep it where you will actually find it. Every chapter's line to remember, in book order and grouped by movement, with the floor rules on top and the few working tools that need more than one line.
+title: The kit
+question: What are the book's tools, and which one do I need right now?
+seo: Manipulation or normal checklist: the kit on one page
+short: The kit is the book's field card: a one-page manipulation or normal checklist. It holds the three floor rules, the seven-line safety gate and eight tools, each with a "When" line and one question, looked up by what's happening to you. Screenshot it. Below it sits every chapter's question, by movement.
 ---
-## The floor: outranks everything else
-
-These three come from [This book in the wrong hands](ch:this-book-in-the-wrong-hands), word for word. If anything below seems to contradict them, the rule wins.
+## The floor
 
 ::: warn danger The three rules
 1. **You do not owe anyone certainty before you protect yourself.**
 2. **If someone hands you this book to make you doubt an accusation you made about them, that act is itself evidence.**
 3. **Calibration is for peacetime. In danger, you act first and understand later.**
-
-Danger means violence or a threat of it, a child at risk, being cut off from people who could help, leaving made difficult or expensive or dangerous, or fear that is physical rather than analytical. Go to [When weighing stops](ch:when-weighing-stops).
 :::
 
-## I. Why weigh at all
+[The full rules](ch:this-book-in-the-wrong-hands) outrank everything below.
 
-- **1.** [Resemblance is cheap. Explanations cost.](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)
-- **2.** [You don't owe anyone certainty before you protect yourself.](ch:this-book-in-the-wrong-hands)
-- **3.** [Price both mistakes.](ch:the-two-errors-and-what-they-actually-cost)
-- **4.** [Name the room first.](ch:most-people-most-days)
-- **5.** [Seven positions, not two.](ch:the-gradient)
-- **6.** [Flaws annoy you. Red flags predict.](ch:red-flag-flaw-or-dealbreaker)
-- **7.** [Storms pass. Climate stays.](ch:conflict-or-control)
-- **8.** [Whose behaviour does it govern?](ch:a-boundary-or-a-rule)
+## The safety gate
 
-**The two-sided question.** If I'm wrong that this is manipulation, what does that cost me? If I'm wrong that this is innocent, what does that cost me? The larger number moves your threshold, not your conclusion.
+One tick and you don't test. Go to [When weighing stops](ch:when-weighing-stops).
 
-**Two base rates.** Wide: how common this is in people generally. Local: how common it is in *this room*. Name which room you're in before you read the signal.
-
-::: gradient
-- rude
-- thoughtless
-- inconsiderate
-- unkind
-- harmful
-- controlling
-- abusive
+::: check The safety gate
+☐ They have been violent or threatened violence, towards me, a child, a pet, my things, or themselves to control me.
+☐ Last time I refused them something, there was rage, punishment or a price I feared.
+☐ They control something I can't easily replace: home, money, job, visa, children, community.
+☐ They're cutting me off from help, or making leaving hard or dangerous.
+☐ Picturing naming something to them makes my body afraid, not just embarrassed.
+☐ I'm worried about a child's safety.
+☐ If a test went badly, I'd have nowhere safe to go tonight.
 :::
 
-The hinge is freedom: does this hurt, or does it reduce the moves available to you? The other two dials are repetition and what happened when you named it.
+## The eight tools, by what's happening to you
 
-## II. The instrument is you
+### Something just happened and you're sizing it
 
-- **9.** [Whose voice does this alarm sound like?](ch:your-detector-has-a-history)
-- **10.** [Name the smoke, or call it an alarm.](ch:the-gut-sensor-or-smoke-alarm)
-- **11.** [Intuition informs. Anxiety interrogates.](ch:gut-feeling-or-anxiety)
-- **12.** [Match the size, then check who's measuring.](ch:when-people-say-youre-overreacting)
-- **13.** [Your brain has defaults. Check them.](ch:the-biases-in-everyone)
-- **14.** [Investigation that never reaches a verdict is grief.](ch:grief-in-the-costume-of-analysis)
-- **15.** [Revise memory by memory, not all at once.](ch:the-retrospective-rewrite)
-- **16.** [No verdicts at 2am.](ch:the-state-youre-judging-from)
-- **17.** [Grade the aftermath, not the trouble.](ch:the-reference-sample)
+**[THE DIAL](ch:the-gradient)**
+When someone's hurt you and the only words in your head are "abuse" and "fine".
+Ask yourself: did my life get smaller, or just my evening?
 
-**Sensor or smoke alarm?** Give the feeling ten minutes and a piece of paper, camera facts only. Specifics mean a sensor reading worth weighing. Only atmosphere means an alarm: worth noticing, not yet worth acting on beyond caution.
+**[THE TEST WEIGHT](ch:the-reference-sample)**
+When a row or a sulk has you braced for the worst, or telling yourself it's nothing.
+Ask yourself: am I weighing the row, or the morning after it?
 
-**Before you trust your own reading:** slept, eaten, frightened, alone with it, how long in this, what time is it? A reaction much bigger than the event usually means you're reading history, not the present.
+**[THREE EXPLANATIONS](ch:the-discipline-of-three-explanations)**
+When you've already decided why they did it, and it's the worst possible reason.
+Ask yourself: what's the hostile reading, the neutral one, the one about me, and what would tell them apart?
 
-**What healthy actually looks like.** Regular conflict, disappointment, unresolved things and spells of distance are all normal. What sets healthy apart: things can be named, repair happens, "no" is survivable, and your freedom isn't shrinking.
+### You're about to say something, or say no
 
-## III. What counts
+**[THE LADDER](ch:what-is-evidence)**
+When you're sure what they did, and you're about to say it to their face.
+Ask yourself: is this a record, something I saw, something I concluded, or something I felt?
 
-- **18.** [Record, observation, inference, feeling: know which rung you're on.](ch:what-is-evidence)
-- **19.** [How often, how long, getting worse, what changed when named?](ch:one-thing-is-not-a-pattern)
-- **20.** [If kindness goes in the file, the file is rigged.](ch:the-file-that-builds-itself)
-- **21.** [Hostile, neutral, you. Then: what would tell them apart?](ch:the-discipline-of-three-explanations)
-- **22.** [Boring first.](ch:the-boring-explanations)
-- **23.** [Defend what happened, not what they meant.](ch:intent-impact-and-the-mind-reading-trap)
-- **24.** [Don't read faces. Check facts.](ch:can-you-tell-when-someone-is-lying)
-- **25.** [Text strips the face. Don't fill it with your worst guess.](ch:reading-a-text-message)
-- **26.** [Two honest memories can disagree. Gaslighting attacks the rememberer.](ch:i-dont-remember-it-that-way)
-- **27.** [Ask what's outside the frame.](ch:screenshots-and-what-they-leave-out)
-- **28.** [Who saw it, and what do they want?](ch:secondhand-accounts)
-- **29.** [Eight seconds is not a person.](ch:judging-strangers-through-screens)
+**[THE GATE](ch:before-you-test-is-testing-safe)**
+When you're about to say no, or name something, just to see what they'll do.
+Ask yourself: is it safe to find out?
 
-**Four dimensions that turn an incident into a finding.** Frequency: how many times, in what window. Duration: over what span. Escalation: growing, stable or shrinking. Response to feedback: what changed after it was named.
+**[THE PRICE LIST](ch:the-cost-of-no)**
+When you want to say no to them and you're already rehearsing your reasons.
+Ask yourself: what did my last small no cost, and for how long?
 
-**No pattern required** for violence or a credible threat of it, sexual coercion, harm to a child, or a deception that changed the shape of your life. Once is a finding.
+### You're judging yourself
 
-## IV. The tests that work
+**[THE DASHCAM](ch:am-i-the-one-doing-it)**
+When you catch yourself explaining what you meant instead of what you did.
+Ask yourself: what would the footage show with the sound off?
 
-- **30.** [If testing could cost your safety, don't test. Leave or get help.](ch:before-you-test-is-testing-safe)
-- **31.** [Say the act and the effect. Then stop talking.](ch:the-naming-test)
-- **32.** [Specific, unconditional, changed, no bill.](ch:repair-and-apologys-counterfeit)
-- **33.** [Refuse something small. Watch the price.](ch:the-cost-of-no)
-- **34.** [Only you, only unwatched: that's information.](ch:is-it-you-or-is-it-everyone)
-- **35.** [Same words, different weight.](ch:power-changes-the-meaning)
-- **36.** [Different isn't dangerous. Check the aftermath.](ch:difference-is-not-malice)
-- **37.** [Ask what the system rewards.](ch:institutions-weigh-differently)
-- **38.** [Ask who is afraid, not who shouted.](ch:when-you-both-say-victim)
-- **39.** [Fast is information. Watch the first no.](ch:weighing-someone-new)
-- **40.** [Difficult costs you an evening. Controlling costs you yourself.](ch:weighing-family)
-- **41.** [Bad bosses are bad at work. Coercive ones are good at you.](ch:weighing-a-boss)
-- **42.** [Seasons end. Patterns don't.](ch:weighing-a-friend)
-- **43.** [Can you leave and still be spoken to?](ch:weighing-a-group)
+**[THE LOGBOOK](ch:scoring-your-own-past-calls)**
+When you catch yourself saying "I knew it", or "I'm always wrong about people".
+Ask yourself: did I write the call down before I knew how it ended?
 
-**The safety gate.** Any violence or threats? What happened the last time you refused? What do they control: home, money, job, visa, children, community? Does the thought of naming it make your body afraid? Any worry about a child? Nowhere safe to go tonight if it went badly? One tick and you don't test.
+## Every question, by movement
 
-**The naming test, scored.** Healthy: eventually engages the content, even grumpily. Coercive: the subject becomes your memory, character, health, loyalty or timing. The real test is weeks later: can you raise it a second time?
+One question per chapter, for the moment you know which chapter you're standing in. The eight chapters with a tool are above. If none of these is yours, [Questions people ask](ch:questions-people-ask) answers the ones people type at 2am.
 
-**The cost of "no."** Watch temperature, access and framing, not for a row. Track the pattern, not one reaction.
+### Why weigh at all
 
-**The fear test.** Who is afraid of whom? Who adapts in advance? Who can say no? Who tells the story afterwards?
+- [Ask yourself: did I explain what happened, or did it just remind me of a tactic?](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)
+- [Ask yourself: what would I do right now if I didn't have to be sure first?](ch:this-book-in-the-wrong-hands)
+- [Ask yourself: if I'm wrong about this, which way of being wrong costs me more?](ch:the-two-errors-and-what-they-actually-cost)
+- [Ask yourself: am I in the wide world, or in a room where this has happened before?](ch:most-people-most-days)
+- [Ask yourself: if this got worse, would it cost me patience or a piece of my life?](ch:red-flag-flaw-or-dealbreaker)
+- [Ask yourself: who in this house is afraid of whose reaction?](ch:conflict-or-control)
+- [Ask yourself: whose behaviour does this sentence govern, mine or theirs?](ch:a-boundary-or-a-rule)
 
-## V. The mirror
+### The instrument is you
 
-- **44.** [Behaviour, not intention.](ch:am-i-the-one-doing-it)
-- **45.** [Say it in plain words, or it's only a label.](ch:the-vocabulary-as-a-weapon)
-- **46.** [Find one person with no stake.](ch:who-benefits-from-your-verdict)
-- **47.** [Listen before you defend. Weigh before you answer.](ch:when-youre-the-one-accused)
-- **48.** [Name it, withdraw it, don't perform it, accept their timing.](ch:being-wrong-well)
+- [Ask yourself: whose voice does this alarm sound like?](ch:your-detector-has-a-history)
+- [Ask yourself: can I name what set it off, in things a camera would have caught?](ch:the-gut-sensor-or-smoke-alarm)
+- [Ask yourself: when I got an answer, did the feeling settle, or ask for another one?](ch:gut-feeling-or-anxiety)
+- [Ask yourself: if I list only what I said and did, does it fit the size of what happened?](ch:when-people-say-youre-overreacting)
+- [Ask yourself: if I'd done exactly this, what excuse would I give myself?](ch:the-biases-in-everyone)
+- [Ask yourself: if I found the missing piece tonight, what would change tomorrow?](ch:grief-in-the-costume-of-analysis)
+- [Ask yourself: which part of this memory does the new fact actually touch?](ch:the-retrospective-rewrite)
+- [Ask yourself: would I let a friend in this exact state decide anything tonight?](ch:the-state-youre-judging-from)
 
-**Run the self-audit on the last six months.** When did you last go quiet at someone rather than say the thing? What do people close to you apologise for most often? If the answer is nothing, you didn't run it.
+### What counts
 
-**Certainty that rises without new evidence** is applause, not proof.
+- [Ask yourself: have I actually counted this, or have I just felt it a lot?](ch:one-thing-is-not-a-pattern)
+- [Ask yourself: what would they have to do to land in the other column?](ch:the-file-that-builds-itself)
+- [Ask yourself: what's the most boring reason this could have happened?](ch:the-boring-explanations)
+- [Ask yourself: can I say what they did and what it did to me, without saying what they meant?](ch:intent-impact-and-the-mind-reading-trap)
+- [Ask yourself: am I reading their face, or checking a fact?](ch:can-you-tell-when-someone-is-lying)
+- [Ask yourself: am I reading their words, or the face I've pasted on them?](ch:reading-a-text-message)
+- [Ask yourself: are we arguing about what happened, or about what's wrong with someone's head?](ch:i-dont-remember-it-that-way)
+- [Ask yourself: if this were my screenshot, what would I want shown above and below it?](ch:screenshots-and-what-they-leave-out)
+- [Ask yourself: who actually saw this, and what do they want me to do with it?](ch:secondhand-accounts)
+- [Ask yourself: could anything before or after these eight seconds change what I'm seeing?](ch:judging-strangers-through-screens)
 
-## VI. Living calibrated
+### The tests that work
 
-- **49.** [What I believe. What I'll do. Neither needs the other.](ch:assessment-is-not-decision)
-- **50.** [Close the tab without a verdict.](ch:when-you-cant-ever-know)
-- **51.** [Write the call before you learn the answer.](ch:scoring-your-own-past-calls)
-- **52.** [Check the shape, not the content.](ch:certainty-is-the-tell)
-- **53.** [Change is a pattern, not a promise.](ch:can-people-change)
-- **54.** [Credentials aren't a verdict. Ask what they saw.](ch:weighing-an-expert)
-- **55.** [Steady beats fierce.](ch:helping-someone-else-weigh)
-- **56.** [Turn it down, never off.](ch:weighing-after-youve-left)
-- **57.** [In danger, act first. Understand later.](ch:when-weighing-stops)
-- **58.** [Update in public, briefly.](ch:changing-your-mind-out-loud)
-- **59.** [Trust in steps you can afford to lose.](ch:trust-as-a-skill-you-rebuild)
+- [Ask yourself: five minutes in, are we still talking about what they did?](ch:the-naming-test)
+- [Ask yourself: what does this apology want from me?](ch:repair-and-apologys-counterfeit)
+- [Ask yourself: would this still be happening if someone walked in right now?](ch:is-it-you-or-is-it-everyone)
+- [Ask yourself: what would a no cost here, and who would pay it?](ch:power-changes-the-meaning)
+- [Ask yourself: what rule did I assume they were breaking?](ch:difference-is-not-malice)
+- [Ask yourself: what happened to the last person who complained?](ch:institutions-weigh-differently)
+- [Ask yourself: which of us listens for the other's key?](ch:when-you-both-say-victim)
+- [Ask yourself: have I actually pressed the brake yet, or only worried about it at 1am?](ch:weighing-someone-new)
+- [Ask yourself: when I say no to them, do I get a sigh or a bill?](ch:weighing-family)
+- [Ask yourself: what did my last no to this person cost me?](ch:weighing-a-boss)
+- [Ask yourself: when my life was the hard one, did they show up?](ch:weighing-a-friend)
+- [Ask yourself: if I stopped going tomorrow, who would still speak to me?](ch:weighing-a-group)
 
-**The two sentences.** *"What I currently believe is happening is ___, and I'm about ___% sure."* *"What I'm going to do is ___, because ___."* Windows can be opened on a lean. Walls deserve more evidence, more preparation, or both.
+### The mirror
 
-**Your own track record.** Three lines whenever you reach a real conclusion about someone: the call, how sure (a percentage), what would show you wrong. Months later, a fourth: what actually happened. After eight or ten entries your tilt appears, and it corrects every judgement you'll make after that.
+- [Ask yourself: if I couldn't use the word, what would I say they actually did?](ch:the-vocabulary-as-a-weapon)
+- [Ask yourself: who would be disappointed if I concluded the opposite?](ch:who-benefits-from-your-verdict)
+- [Ask yourself: have I heard all of it, or just enough to start my reply?](ch:when-youre-the-one-accused)
+- [Ask yourself: does anything after "I was wrong" quietly make it their fault?](ch:being-wrong-well)
 
-**The shape check.** It explains everything · nothing could prove it wrong · doubt costs you · the world splits clean · certainty climbs faster than evidence. Applies to this book too.
+### Living calibrated
 
-When a line isn't enough, the questions people type at 2am are answered one by one in [Questions people ask](ch:questions-people-ask).
+- [Ask yourself: am I waiting for proof, or for permission?](ch:assessment-is-not-decision)
+- [Ask yourself: what would I have to accept if this tab closed?](ch:when-you-cant-ever-know)
+- [Ask yourself: what would this explanation have to get wrong before I'd drop it?](ch:certainty-is-the-tell)
+- [Ask yourself: is this change happening when nobody's watching?](ch:can-people-change)
+- [Ask yourself: what did this person actually see, and who told them?](ch:weighing-an-expert)
+- [Ask yourself: am I about to ask a question or hand over a verdict?](ch:helping-someone-else-weigh)
+- [Ask yourself: did they do something, or do they just remind me of someone who did?](ch:weighing-after-youve-left)
+- [Ask yourself: if my closest friend told me this, would I tell them to wait until they're sure?](ch:when-weighing-stops)
+- [Ask yourself: who heard my first verdict, and have they heard the update?](ch:changing-your-mind-out-loud)
+- [Ask yourself: if this step gives way, can I afford the fall?](ch:trust-as-a-skill-you-rebuild)
 
 === questions-people-ask
 title: Questions people ask
@@ -189,105 +205,105 @@ question: What are the most common questions about telling manipulation from nor
 seo: Am I overreacting or being manipulated? Common questions
 short: Short, straight answers to the questions people actually type about manipulation at 2am: am I overreacting, am I the toxic one, is it anxiety or manipulation, red flag or flaw, are they lying, can they change, do I need proof to leave. Each answer links to the chapter that does the full job.
 ---
-Each answer is the short version. The chapter behind it has the long one, with the tests and the exceptions. If anyone is in danger, skip all of this and go to [When weighing stops](ch:when-weighing-stops).
+Each answer is the short version, and the chapter behind it has the long one. If anyone is in danger, skip all of this and go to [When weighing stops](ch:when-weighing-stops).
 
 ## Is it me?
 
-**Am I overreacting?** Split it in two. Size the event on the gradient, size your reaction by what you did rather than what you felt, and compare. A match means you aren't, whoever says otherwise. A big gap usually means you're carrying a pattern or your past into tonight. [Read more](ch:when-people-say-youre-overreacting)
+**Am I overreacting?** Measure twice, with two rulers. Size what happened, then size what you said and did, not what you felt. If they match, you aren't overreacting, whoever says so. If your reaction is bigger, check whether it's carrying an old pattern. Then check who's holding the ruler. [Read more](ch:when-people-say-youre-overreacting)
 
-**Why do people say "you're overreacting"?** Sometimes because it's true, sometimes because your reaction startled them, and sometimes because it works: the subject quietly changes from what they did to how you took it. If the original thing never gets discussed, the word is doing a job. [Read more](ch:when-people-say-youre-overreacting)
+**Why do people say "you're overreacting"?** Sometimes it's true. Sometimes your reaction startled them. And sometimes it's a swap: the subject moves from what they did to how you took it. Ask whether the original thing ever got discussed. If it didn't, the word did a job. Most of us have used it to end an argument we were losing. [Read more](ch:when-people-say-youre-overreacting)
 
-**Am I the toxic one?** Find out the way you'd check anyone else: dated acts from the last six months, how often, and what happened when someone raised them. Most people turn up a habit or two, not a character. Instant, total guilt is its own warning sign. [Read more](ch:am-i-the-one-doing-it)
+**Am I the toxic one?** Judge yourself the way you'd judge anyone else, on what you did and not what you meant. THE DASHCAM asks what the footage would show with the sound off. List dated acts, how often, and what happened when someone raised them. Most people find a habit or two. Instant, total guilt is a warning sign too. [Read more](ch:am-i-the-one-doing-it)
 
-**Am I the toxic one or the victim?** It can be some of both. The fear test sorts it: who is afraid, who adapts in advance, whose no costs them. One snap after months of pressure doesn't make you the abuser, and being provoked once doesn't make you the victim. [Read more](ch:when-you-both-say-victim)
+**Am I the toxic one or the victim?** Possibly some of both, and the fear test sorts it: who is afraid of whom, who adapts in advance, whose no costs them, who tells the story afterwards. Answer each about both of you. One snap after months of pressure doesn't make you the abuser. Being provoked once doesn't make you the victim. [Read more](ch:when-you-both-say-victim)
 
-**Is it me, or am I being manipulated?** That's a two-answer question for a three-answer world. Write one hostile, one neutral and one you-or-the-situation explanation, then find what would tell them apart. If the hostile one survives the check, you have an answer backed by evidence. [Read more](ch:the-discipline-of-three-explanations)
+**Is it me, or am I being manipulated?** A two-answer question in a three-answer world. Use THREE EXPLANATIONS: write the hostile reading, the neutral one and the one about you or the situation, then find what would tell them apart. Sometimes the hostile one survives the check. Then you have an answer with evidence behind it. [Read more](ch:the-discipline-of-three-explanations)
 
-**Should I trust my gut about someone?** As a first reading, yes, never as a verdict. Give the feeling ten minutes and a pen. If it turns into things a camera would have caught, you have something to weigh. If it stays as atmosphere, it's an alarm, and caution is all it has earned. [Read more](ch:the-gut-sensor-or-smoke-alarm)
+**Should I trust my gut about someone?** As a first reading, yes. As a verdict, no. Give it ten minutes and a pen, and write only what a camera would have caught. Specifics mean a sensor worth weighing. Nothing but atmosphere means a smoke alarm, which earns caution and nothing more. You never need your gut to be right before you protect yourself. [Read more](ch:the-gut-sensor-or-smoke-alarm)
 
-**Is it my gut feeling or anxiety?** Feed it one fact and watch. Intuition settles or sharpens into a better question. Anxiety takes the fact and asks for another. Reassurance that wears off in twenty minutes is the giveaway. [Read more](ch:gut-feeling-or-anxiety)
+**Is it my gut feeling or anxiety?** Feed it one fact and watch. A gut feeling settles, or sharpens into a better question. Anxiety swallows the fact and asks for another. If reassurance wears off within twenty minutes, that's the giveaway. Having anxiety doesn't make you wrong about the person. It makes the interrogation unreliable. [Read more](ch:gut-feeling-or-anxiety)
 
-**Is it anxiety or manipulation?** Often both, feeding each other, so don't try to diagnose your nerves. Look at what the other person actually did, in specifics, and whether it repeats. Their behaviour can answer the question. Your pulse can't. [Read more](ch:gut-feeling-or-anxiety)
+**Is it anxiety or manipulation?** Often both, feeding each other, so skip diagnosing your nerves. Look at what the other person did, in dated specifics, and whether it repeats. Their behaviour can answer the question. Your pulse can't. If the only evidence is how you feel around them, write it down as a feeling and weigh it as one. [Read more](ch:gut-feeling-or-anxiety)
 
-**Why do I see manipulation everywhere now?** Because the tactic names are built from ordinary behaviour, so once you know them nearly everything resembles one. Resemblance costs nothing and proves little. The next skill is asking whether the tactic is the best explanation for what happened. [Read more](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)
+**Why do I see manipulation everywhere now?** The tactic names are built from ordinary behaviour, so once you know them nearly everything resembles one. Resemblance is cheap and proves little. A bad Tuesday looks a lot like a tactic. The skill that comes next is asking whether the tactic is the best explanation for what happened. [Read more](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)
 
-**How do I stop seeing red flags everywhere after a toxic relationship?** Don't fight the alarm. Log it. Note what set it off, sort resemblance from behaviour, and try small trusts to see how people respond. Over weeks the resemblance alarms quieten and the real ones keep working. [Read more](ch:weighing-after-youve-left)
+**How do I stop seeing red flags everywhere after a toxic relationship?** Don't fight the alarm, because it's still set for the room you left. Log what sets it off, name the specifics, check which room you're in, and test small trusts over weeks. Resemblance alarms quieten with evidence. The real ones keep working, so keep yours at full volume for the ex. [Read more](ch:weighing-after-youve-left)
 
 ## Normal, flaw, or something worse?
 
-**What's the difference between rude and abusive?** Rudeness hurts and leaves your life the same size. Abuse shrinks it: where you go, who you see, what you say or spend. Five more positions sit between the two, and most bad behaviour lives there. [Read more](ch:the-gradient)
+**What's the difference between rude and abusive?** Rude hurts and leaves your life the same size. Abuse shrinks it: where you go, who you see, what you say or spend. THE DIAL puts five more positions between them, and most bad behaviour lives there. Three tests move a behaviour to the right: freedom, repetition, and what happens when you name it. [Read more](ch:the-gradient)
 
-**Is it a red flag or just a flaw?** Picture it getting worse. A flaw becomes a bigger version of the same annoyance. A red flag becomes something that takes from you: time, friends, money, your trust in your own memory. Then watch how they handle your first no. [Read more](ch:red-flag-flaw-or-dealbreaker)
+**Is it a red flag or just a flaw?** Imagine it getting worse. A flaw becomes a bigger version of the same annoyance and costs you patience. A red flag becomes something that takes from you: time, friends, money, trust in your own memory. Then watch what they do with your first no. A flag that changes when you name it was probably a flaw. [Read more](ch:red-flag-flaw-or-dealbreaker)
 
-**What's the difference between a red flag and a dealbreaker?** A red flag predicts something about them. A dealbreaker is a decision about you, and it needs no evidence or defence. Wanting children when they don't is a dealbreaker, not a flag, and it's still allowed to end things. [Read more](ch:red-flag-flaw-or-dealbreaker)
+**What's the difference between a red flag and a dealbreaker?** A red flag predicts something about them. A dealbreaker is a decision about you, and it needs no evidence and no defence. Wanting children when they don't is a dealbreaker, and it's allowed to end things. Nobody has to prove a dealbreaker to a jury. [Read more](ch:red-flag-flaw-or-dealbreaker)
 
-**Is it normal fighting or abuse?** Ordinary fights are about something, run both ways and end with some repair. Abuse is about who decides: one person is afraid, does the adapting, and pays for every no. Ask what you've stopped doing, and whether you chose to. [Read more](ch:conflict-or-control)
+**Is it normal fighting or abuse?** Ordinary fights are weather: about something specific, run both ways, and ending in some repair. Control is climate: one person is afraid, adapts in advance and pays for every no. Ask who in the house is afraid of whose reaction, and what you've stopped doing. Then ask whether you chose to stop. [Read more](ch:conflict-or-control)
 
-**What is coercive control?** A pattern of intimidation, isolation, monitoring and rules that steadily shrinks one partner's life. Evan Stark called it a "liberty crime" and argued it can do its damage with little or no physical violence. [Read more](ch:conflict-or-control)
+**What is coercive control?** A pattern of intimidation, isolation, monitoring and rules that steadily shrinks one partner's life. The sociologist Evan Stark called it a "liberty crime" and argued it can do its damage with little or no physical violence. The test is freedom: what have you stopped doing, and did you choose to stop? [Read more](ch:conflict-or-control)
 
-**Is my partner setting boundaries or controlling me?** Look at whose behaviour the sentence governs. If it changes what they will do, it's a boundary, even if you hate it. If it changes what you're allowed to do, wear, see or keep private, it's a rule, whatever they call it. [Read more](ch:a-boundary-or-a-rule)
+**Is my partner setting boundaries or controlling me?** Look at whose behaviour the sentence governs. If its subject is "I" and it changes what they will do, it's a boundary, even if you hate it. If its subject is "you" and it changes what you're allowed to wear, see or keep private, it's a rule, whatever they call it. [Read more](ch:a-boundary-or-a-rule)
 
-**Is it love bombing or genuine interest?** You can't tell from the speed, so ask for a slower pace and watch. Real interest is disappointed, adjusts and is still there next week. Love bombing argues, sulks or speeds up. [Read more](ch:weighing-someone-new)
+**Is it love bombing or genuine interest?** Speed can't tell you, because keen people and love bombers both move fast. Slow it one notch and watch. Someone keen is disappointed, adjusts and is still there next week. Love bombing argues, sulks or speeds up. Weigh the pace and what happens when you touch the brake. [Read more](ch:weighing-someone-new)
 
-**Is my parent controlling or just difficult?** Difficult parents cost you an evening and your choices stay yours. Controlling ones charge for your choices: a punished no, a reach into your money, keys or partner, a relative sent with the message. Disapproval is allowed. Punishment is the line. [Read more](ch:weighing-family)
+**Is my parent controlling or just difficult?** Difficult parents cost you an evening: the sigh, the comment, the old argument, then you go home still yourself. Controlling ones charge for your choices: a punished no, a reach into your money, keys or partner, a relative sent with the message. Disapproval is allowed. Punishment is the line. [Read more](ch:weighing-family)
 
-**Is my boss bad or toxic?** Score them on six lines with examples. Weak clarity, consistency or credit is bad management. Trouble that lands on your nos, your concerns or your way out is coercion, and it calls for records and advice. [Read more](ch:weighing-a-boss)
+**Is my boss bad or toxic?** Score them on six lines, with examples. Weak clarity, consistency or credit is bad management, and it lands on the whole team. Trouble that lands on your nos, your concerns or your way out is coercion, and it calls for records and advice. A bad boss is bad at the job. A toxic one is good at you. [Read more](ch:weighing-a-boss)
 
-**Is my friend using me?** Compare two seasons, not one. A hard season tips the giving one way for a reason you can name, and small returns still turn up. Using tips it one way even when their life is fine. A small ask will tell you which. [Read more](ch:weighing-a-friend)
+**Is my friend using me?** Compare two seasons, not one. In a hard season the giving tips one way for a reason you can name, and small returns still turn up. Using tips one way even when their life is fine. Ask for something small and see what comes back. If what comes back is a sulk, write that down. [Read more](ch:weighing-a-friend)
 
-**What does a healthy relationship actually look like?** Less tidy than people think: arguments, defensiveness and problems that never get solved. The difference is the aftermath. Problems can be raised, repairs happen, a no doesn't cost you your standing, and nobody's world keeps shrinking. [Read more](ch:the-reference-sample)
+**What does a healthy relationship actually look like?** Messier than most people think: arguments, defensiveness, problems that never get solved. What sets it apart is the aftermath. Things can be named, repair happens, a no is survivable, and nobody's freedom is shrinking. THE TEST WEIGHT is that baseline. If yours came from a controlling home, borrow a better one. [Read more](ch:the-reference-sample)
 
 ## Lies, texts and memory
 
-**How can you tell if someone is lying?** Not by their face. In a review of 206 studies people spotted lies and truths about 54% of the time, barely above a coin toss. Check facts instead: checkable detail, core facts across tellings, the record, and time. [Read more](ch:can-you-tell-when-someone-is-lying)
+**How can you tell if someone is lying?** Not by their face. Across 206 studies, people judged lies and truths correctly about 54% of the time, barely above a coin toss. Eye contact and fidgeting tell you almost nothing. Check facts instead: details you can verify, core facts that hold or move over time, the record, and other people. [Read more](ch:can-you-tell-when-someone-is-lying)
 
-**Can you tell if someone is lying over text?** Not from tone, punctuation or reply speed. Content is what helps: easy questions answered vaguely, a different question answered, core facts that drift. The thread is a record, so scroll up and compare it with what you can check. [Read more](ch:reading-a-text-message)
+**Can you tell if someone is lying over text?** Not from tone, punctuation or reply speed. Content helps: an easy question answered vaguely, a different question answered, core facts that drift between messages. A thread is a record, so scroll up and compare it with what you can check. Everything else is your worst guess wearing their name. [Read more](ch:reading-a-text-message)
 
-**What does this text mean?** Less than it feels like. A text carries the words and leaves the face, voice and timing out, so an anxious reader fills the gap with the worst guess. List three readings, then ask what you'd need to know to choose between them. [Read more](ch:reading-a-text-message)
+**What does this text mean?** Less than it feels like. A text carries the words and drops the face, voice and timing, so an anxious reader fills the gap with the worst guess. In one set of studies people read written tone right about 56% of the time while feeling 90% sure. Write three readings, then ask what you'd need to know to choose. [Read more](ch:reading-a-text-message)
 
-**Is it gaslighting or do we just remember it differently?** Honest disagreement is occasional, cuts both ways and stays about details. Gaslighting is a pattern whose corrections always favour one person, goes after your mind rather than your memory, and treats your records as the problem. [Read more](ch:i-dont-remember-it-that-way)
+**Is it gaslighting or do we just remember it differently?** Memory rebuilds itself each time, so two honest people can recall one evening two ways. That's occasional, cuts both ways and welcomes a check. Gaslighting is a pattern: the corrections always favour one person, your mind becomes the subject instead of your memory, and your records become the problem. [Read more](ch:i-dont-remember-it-that-way)
 
-**How do I know if it's a pattern?** Fill in four blanks: how often, over how long, whether it's getting worse, and what changed when you named it. That last one usually decides it. Some acts, such as violence, need no pattern at all. [Read more](ch:one-thing-is-not-a-pattern)
+**How do I know if it's a pattern?** Fill in four blanks: how often, over how long, whether it's getting worse, and what changed when you named it. Count it, don't feel it. The last answer usually decides. Some acts need no pattern at all: violence, sexual coercion, harm to a child, or a deception that changed your life. [Read more](ch:one-thing-is-not-a-pattern)
 
-**Am I being paranoid about my partner?** Check whether your file has a column for the kind things. If everything they do, warm or cold, counts against them, the file is running itself. Specific, dated acts that kindness hasn't cancelled may mean you're simply right. [Read more](ch:the-file-that-builds-itself)
+**Am I being paranoid about my partner?** Check whether your file has a column for the kind things. If everything they do, warm or cold, goes against them, the file is running itself. Dated, specific acts that kindness hasn't cancelled may mean you're simply right. Ask what they would have to do to land in the other column. [Read more](ch:the-file-that-builds-itself)
 
 ## Bringing it up
 
-**How do I bring something up and tell if they're manipulating me?** Say the act and its effect in one sentence, with no diagnosis or guess at motive, then stop talking. Watch whether the subject stays on what they did or moves onto you. Only do it if it's safe, and check weeks later whether you can raise it again. [Read more](ch:the-naming-test)
+**How do I bring something up and tell if they're manipulating me?** Say the act and its effect in one sentence, with no diagnosis and no guess at motive, then stop talking. Watch whether the subject stays on what they did or moves onto you. Run THE GATE first, and only go ahead if it's safe. Weeks later, check whether you can raise it again. [Read more](ch:the-naming-test)
 
-**Is getting defensive a sign of guilt?** Not on its own. Nearly everyone bristles when told they've hurt someone. What matters is whether they come back to the subject, even grumpily and an hour later. Defensive and engaged is normal. Smooth and never engaged is the one to watch. [Read more](ch:the-naming-test)
+**Is getting defensive a sign of guilt?** Not on its own. Nearly everyone bristles when told they've hurt someone, and that includes you. What matters is whether they come back to the subject, even grumpily and an hour later. Defensive and engaged is normal. Smooth and never engaged is the one to watch. [Read more](ch:the-naming-test)
 
-**How do I know if an apology is real?** Check four features: it names the act, it carries no conditions or counter-charges, the behaviour changes and stays changed, and it never turns into a debt. The weeks after tell you more than the words. [Read more](ch:repair-and-apologys-counterfeit)
+**How do I know if an apology is real?** A real apology names the specific act, carries no conditions or counter-charges, and asks for nothing back. Then the behaviour changes and stays changed. Fakes copy the words: "sorry you feel that way", the tearful reset, the apology that ends with you comforting them. Check again in six weeks. [Read more](ch:repair-and-apologys-counterfeit)
 
-**What happens when you say no to a controlling person?** Rarely a scene. More often a quiet, deniable bill: a cold few days, help withdrawn, your no retold as selfishness, the request back and bigger. One sulk means little. Being charged for every small no is control. [Read more](ch:the-cost-of-no)
+**What happens when you say no to a controlling person?** Rarely a scene. More often a quiet, deniable bill: a cold few days, help withdrawn, your no retold as selfishness, the request back and bigger. One sulk means little. Being charged for every small no is control. Run THE GATE before you try, then keep THE PRICE LIST. [Read more](ch:the-cost-of-no)
 
-**Can a manipulative person change?** Some do, slowly, and promises are not the evidence. Real change is specific behaviour that holds for months, through inconvenience and with nobody watching. The clearest sign is that your no gets cheaper. [Read more](ch:can-people-change)
+**Can a manipulative person change?** Some do, slowly, and promises aren't the evidence. Real change is specific behaviour that holds for months, especially when it costs them and nobody's watching. Performed change is big, early and fluent, then fades. Judge it at one, six and twelve months. Your no getting cheaper is the clearest sign. [Read more](ch:can-people-change)
 
 ## Deciding, and after
 
-**Do I need proof to leave a relationship?** No. Proof is for convincing other people, and leaving needs nobody's agreement. "I don't want this" is enough. Weighing helps you choose well, and it was never the price of permission. [Read more](ch:assessment-is-not-decision)
+**Do I need proof to leave a relationship?** No. Proof is for convincing other people, and leaving needs nobody's agreement. "I don't want this" is a complete reason. What you believe is happening and what you'll do about it are separate questions with separate standards. Weighing helps you choose well. It was never the price of permission. [Read more](ch:assessment-is-not-decision)
 
-**What should I do if I'm scared of my partner?** Treat the fear as reason enough. Get somewhere safe, tell one person outside the relationship, and contact the domestic abuse service where you live. In danger now, call your local emergency number. You don't need proof first. [Read more](ch:when-weighing-stops)
+**What should I do if I'm scared of my partner?** Treat the fear as reason enough. You don't need proof first. Get somewhere safe, tell one person outside the relationship, and contact the domestic abuse service where you live. In danger now, call your local emergency number. Stop weighing until you're safe, because thinking is easier from there. [Read more](ch:when-weighing-stops)
 
-**How do I stop second-guessing myself?** Keep a record instead of arguing in your head. Write each call, how sure you are and what would show you wrong, then check back months later. After about ten entries you'll know whether your doubt is earned. [Read more](ch:scoring-your-own-past-calls)
+**How do I stop second-guessing myself?** Keep a record instead of arguing in your head. THE LOGBOOK: write each call, how sure you are and what would show you wrong, before you know how it ends. Add what happened months later. After ten entries you'll see your tilt, where you run hot and where you run soft, and whether your doubt is earned. [Read more](ch:scoring-your-own-past-calls)
 
-**Is it paranoia if you're right?** Being right once doesn't make the method sound. Paranoia is a method where everything confirms and nothing could disconfirm, so it will be wrong about the next ten people. Check how you got there as well as where you landed. [Read more](ch:certainty-is-the-tell)
+**Is it paranoia if you're right?** Being right once doesn't make the method sound. Check the shape: it explains everything, nothing could prove it wrong, doubt costs you, and certainty climbs faster than evidence. That's a funnel, and a funnel will be wrong about the next ten people. You're probably right about what you escaped. [Read more](ch:certainty-is-the-tell)
 
-**How do you get closure when you'll never know the truth?** Settle your position instead of the question. Say "I don't know, and here's how I'm going to live anyway," then turn it into behaviour: what you'll stop checking, who you'll stop asking, which explanation you'll act on. [Read more](ch:when-you-cant-ever-know)
+**How do you get closure when you'll never know the truth?** Settle your position instead of the question. Say "I don't know, and here's how I'm going to live anyway." Then turn it into behaviour: what you'll stop checking, who you'll stop asking, which explanation you'll act on. Reopen it only if real news arrives. A tab left open for ten years is still open. [Read more](ch:when-you-cant-ever-know)
 
-**How do I trust again after being manipulated?** In steps you can afford to lose. Rely on someone for something small, share something minor, say a small no, and watch each time. Climb when it holds and step back when it doesn't. You'll still be wrong sometimes, at a height you can survive. [Read more](ch:trust-as-a-skill-you-rebuild)
+**How do I trust again after being manipulated?** In steps you can afford to lose. Rely on someone for something small, share something minor, say a small no, and watch each time. Climb when it holds and step back when it doesn't. Watch three signals: can things be named, does repair happen, what does a no cost. You'll still be wrong sometimes, at a height you can survive. [Read more](ch:trust-as-a-skill-you-rebuild)
 
 === a-to-z
 title: A to Z
 question: What do terms like base rate, false positive, DARVO and coercive control mean?
 seo: Manipulation and judgement terms explained, A to Z
-short: A glossary of every working term in The Weighing, manipulation terms included, in one or two plain sentences: base rate, calibration, the gradient, false positives and negatives, confirmation bias, reactive abuse, coercive control, DARVO, love bombing, concept creep and more. Each one links to the chapter that uses it, and to the Pattern Decoder where it has a page.
+short: A glossary of every working term in The Weighing, manipulation terms included, in one or two plain sentences: base rate, calibration, the dial, the kit, false positives and negatives, confirmation bias, reactive abuse, coercive control, DARVO, love bombing and more. Each one links to its chapter, and to the Pattern Decoder where it has a page.
 ---
-Plain definitions, as this book uses the words. Where the Pattern Decoder has a page on the same pattern, the link sits at the end.
+Plain definitions, as this book uses the words. The eight tools are here too, in capitals. Where the Pattern Decoder has a page on the same pattern, the link sits at the end.
 
 ## A to F
 
-**Assessment and decision.** Two separate questions: what you believe is happening, and what you're going to do. The first needs evidence; the second needs only what you want, what you can bear and what it costs. [Assessment is not decision](ch:assessment-is-not-decision)
+**Assessment and decision.** Two separate questions: what you believe is happening, and what you're going to do. The first needs evidence. The second needs only what you want, what you can bear and what it costs. [Assessment is not decision](ch:assessment-is-not-decision)
 
 **Attribution error.** Explaining someone else's behaviour by their character when the situation explains it, while excusing your own by the situation. "He's late because he's selfish. I'm late because of traffic." [The biases in everyone](ch:the-biases-in-everyone)
 
@@ -297,7 +313,7 @@ Plain definitions, as this book uses the words. Where the Pattern Decoder has a 
 
 **BITE model.** Steven Hassan's model of how high-demand groups control members, sorted into Behaviour, Information, Thought and Emotional control. A checklist of questions, not a test that proves anything. [Weighing a group](ch:weighing-a-group) · Decoder, for the B: [Behavior control](/playbook/behavior-control)
 
-**Boring explanations.** The ordinary causes behind most bad moments: thoughtlessness, exhaustion, distraction, mismatched expectations, logistics, the body. Check them before a plan, then watch what a boring fix does. [The boring explanations](ch:the-boring-explanations)
+**Boring explanations.** The ordinary causes behind most bad moments: thoughtlessness, exhaustion, distraction, mismatched expectations, logistics, the body. Check them before you build a plan, then watch what a boring fix does. [The boring explanations](ch:the-boring-explanations)
 
 **Boundary.** A sentence about what you will do, with "I" as its subject: "If you shout, I'll leave the room." It governs your own behaviour, even when the other person hates it. [A boundary or a rule](ch:a-boundary-or-a-rule)
 
@@ -305,21 +321,25 @@ Plain definitions, as this book uses the words. Where the Pattern Decoder has a 
 
 **Coercive control.** A pattern in which one partner takes over the other's everyday life through intimidation, isolation, monitoring and rules, until their freedom has shrunk. Evan Stark called it a liberty crime. [Conflict or control](ch:conflict-or-control) · Decoder: [Coercive control](/playbook/route-coercive-control)
 
-**Concept creep.** The psychologist Nick Haslam's term for words like abuse, bullying and trauma widening over time to cover milder experiences than they first described. Some of the widening caught real harm; some of it blunted the words. [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon)
+**Concept creep.** The psychologist Nick Haslam's term for words like abuse, bullying and trauma widening over time to cover milder experiences than they first described. Some of the widening caught real harm, and some of it blunted the words. [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon)
 
-**Confirmation bias.** The habit of looking for, noticing and interpreting evidence in ways that favour what you already believe. Certainty rises with every entry; accuracy doesn't move. [The file that builds itself](ch:the-file-that-builds-itself) · Decoder, for the reverse, where someone feeds your hopeful reading: [Confirmation bias exploitation](/playbook/confirmation-bias-exploitation)
+**Confirmation bias.** The habit of looking for, noticing and interpreting evidence in ways that favour what you already believe. Certainty rises with every entry while accuracy stays put. [The file that builds itself](ch:the-file-that-builds-itself) · Decoder, for the reverse, where someone feeds your hopeful reading: [Confirmation bias exploitation](/playbook/confirmation-bias-exploitation)
 
-**Cost of no.** What happens to you after you refuse someone something reasonable. Small and brief in a healthy relationship; in a controlling one, a price paid later in temperature, access and framing. [The cost of "no"](ch:the-cost-of-no) · Decoder: [Punishment of boundaries](/playbook/punishment-of-boundaries)
+**Cost of no.** What happens to you after you refuse someone something reasonable. In a healthy relationship it's small and brief. In a controlling one it's a price paid later in temperature, access and framing. Keeping count is THE PRICE LIST. [The cost of "no"](ch:the-cost-of-no) · Decoder: [Punishment of boundaries](/playbook/punishment-of-boundaries)
 
-**DARVO.** Deny, attack, and reverse victim and offender: the person who was named ends up cast as the one who was wronged. Not every denial is DARVO, because some denials are true. [When you both say you're the victim](ch:when-you-both-say-victim) · Decoder: [DARVO](/playbook/darvo)
+**DARVO.** Deny, attack, and reverse victim and offender: the person who was named ends up cast as the one who was wronged. Some denials are true, so not every denial is DARVO. [When you both say you're the victim](ch:when-you-both-say-victim) · Decoder: [DARVO](/playbook/darvo)
 
-**Dealbreaker.** Anything you won't live with, for your own reasons. A red flag is a prediction about them; a dealbreaker is a decision about you, and it needs no justification. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker)
+**THE DASHCAM.** The tool for judging your own behaviour. Describe what you did the way a camera would record it, then ask what the footage would show with the sound off. [Am I the one doing it?](ch:am-i-the-one-doing-it)
 
-**Evidence ladder.** Four rungs, from strongest to weakest: the record, the observation, the inference, the feeling. All are real, but only the top rungs can carry a verdict. [What is evidence](ch:what-is-evidence)
+**Dealbreaker.** Anything you won't live with, for your own reasons. A red flag is a prediction about them. A dealbreaker is a decision about you, and it needs no justification. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker)
 
-**False negative.** Missing something real: manipulation explained away as a hard week, one more time. Its cost is paid in years. [The two errors](ch:the-two-errors-and-what-they-actually-cost)
+**THE DIAL.** The tool for sizing hurtful behaviour: seven positions from rude to abusive, with three tests that move a behaviour to the right. When all you have is "abuse" and "fine", ask whether your life got smaller or just your evening. [The gradient](ch:the-gradient)
 
-**False positive.** Seeing something sinister where there's ordinary failure: a bad Tuesday filed as a tactic. Its cost is paid in people. [The two errors](ch:the-two-errors-and-what-they-actually-cost)
+**Evidence ladder.** Four rungs, from strongest to weakest: the record, the observation, the inference, the feeling. All four are real, and only the top rungs can carry a verdict. [What is evidence](ch:what-is-evidence)
+
+**False negative.** Missing something real: manipulation explained away as a hard week, one more time. The cost arrives in years. [The two errors](ch:the-two-errors-and-what-they-actually-cost)
+
+**False positive.** Seeing something sinister where there's ordinary failure: a bad Tuesday filed as a tactic. The cost arrives in people you've pushed away. [The two errors](ch:the-two-errors-and-what-they-actually-cost)
 
 **Fear test.** Four questions for when both people say they're the victim: who is afraid of whom, who adapts in advance, who can say no, and who tells the story afterwards. Answer each about both of you. [When you both say you're the victim](ch:when-you-both-say-victim)
 
@@ -329,59 +349,73 @@ Plain definitions, as this book uses the words. Where the Pattern Decoder has a 
 
 ## G to N
 
-**Gaslighting.** A pattern of making someone doubt their memory and their sanity over time, with corrections that always favour the gaslighter and records treated as the problem. One disagreement about a memory is two memories, not gaslighting. [I don't remember it that way](ch:i-dont-remember-it-that-way) · Decoder: [Gaslighting](/playbook/gaslighting)
+**Gaslighting.** A pattern of making someone doubt their memory and their sanity over time, with corrections that always favour the gaslighter and records treated as the problem. One disagreement about a memory is two memories, and that isn't gaslighting. [I don't remember it that way](ch:i-dont-remember-it-that-way) · Decoder: [Gaslighting](/playbook/gaslighting)
 
-**The gradient.** A seven-position scale for hurtful behaviour: rude, thoughtless, inconsiderate, unkind, harmful, controlling, abusive. Three dials turn a behaviour right: shrinking freedom, repetition, and the response when you name it. [The gradient](ch:the-gradient)
+**THE GATE.** The safety check before any test in this book: seven lines, and if any one is true you don't test. The question is whether it's safe to find out. [Before you test](ch:before-you-test-is-testing-safe)
+
+**The gradient.** The chapter and the scale behind THE DIAL: seven positions for hurtful behaviour, rude, thoughtless, inconsiderate, unkind, harmful, controlling, abusive. "Dial" means only that scale. The three tests are separate. [The gradient](ch:the-gradient)
 
 **Group polarisation.** People who already lean one way end up further that way after discussing it together. It's why certainty about your partner can rise in a group chat with no new facts at all. [Who benefits from your verdict?](ch:who-benefits-from-your-verdict)
 
 **Halo effect.** Letting one strong good trait colour everything else about a person, so a charming partner's cruelty gets read as banter. Its mirror image, the horns effect, does the same with one bad trait. [The biases in everyone](ch:the-biases-in-everyone) · Decoder: [Halo effect exploitation](/playbook/halo-effect-exploitation)
 
-**Hindsight bias.** Outcomes looking obvious once you know them. It edits old calls to fit what happened and then blames you for not seeing it sooner. [The biases in everyone](ch:the-biases-in-everyone)
+**Hindsight bias.** Outcomes looking obvious once you know them. It edits old calls to fit what happened, then blames you for not seeing it sooner. [The biases in everyone](ch:the-biases-in-everyone)
 
 **Hostile attribution bias.** Reading hostility into accidents and ambiguous acts. "She didn't hold the door. She wanted it to hit me." [The biases in everyone](ch:the-biases-in-everyone)
 
 **Hypervigilance.** A threat alarm with the threshold turned down and the speed turned up, usually built where danger was real and hard to predict. Excellent at detection, prone to false alarms, and often right. [Your detector has a history](ch:your-detector-has-a-history)
 
-**Intent and impact.** Intent is what someone meant; impact is what their action did to you. You can know the impact for certain and rarely the intent, so a request can rest on impact alone. [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap)
+**Intent and impact.** Intent is what someone meant. Impact is what their action did to you. You can know the impact for certain and rarely the intent, so a request can rest on impact alone. [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap)
 
-**Local base rate.** How common something is in this particular room, as opposed to people in general. Inside a controlling home, group or workplace, manipulation really is more common, so the odds start higher. [Most people, most days](ch:most-people-most-days)
+**The kit.** The book's eight tools on one page, looked up by what's happening to you. Each has a "When" line and one question. The kit also holds the three floor rules and the seven-line gate. [The kit](ch:field-card)
 
-**Love bombing.** Fast, intense attention that argues with your pace, sulks or speeds up when you ask for less. Defined by what it does to your freedom, not by how nice it feels. [Weighing someone new](ch:weighing-someone-new) · Decoder: [Love bombing](/playbook/love-bombing)
+**THE LADDER.** The tool for sorting what you know about someone: is this a record, something you saw, something you concluded, or something you felt? Only the top rungs can carry a verdict. [What is evidence](ch:what-is-evidence)
+
+**Local base rate.** How common something is in this particular room, as opposed to among people in general. Inside a controlling home, group or workplace, manipulation really is more common, so the odds start higher. [Most people, most days](ch:most-people-most-days)
+
+**THE LOGBOOK.** The tool for your own track record. Write the call down, with how sure you are, before you know how it ended. Without that, "I knew it" and "I'm always wrong" are both just memory. [Scoring your own past calls](ch:scoring-your-own-past-calls)
+
+**Love bombing.** Fast, intense attention that argues with your pace, sulks or speeds up when you ask for less. It's defined by what it does to your freedom, however nice it feels. [Weighing someone new](ch:weighing-someone-new) · Decoder: [Love bombing](/playbook/love-bombing)
 
 **Motivated reasoning.** Reaching the conclusion you need and finding reasons afterwards. It often pushes toward excuses, protecting a relationship you've invested years in. [The biases in everyone](ch:the-biases-in-everyone)
 
 **Mutual abuse.** Both people controlling and frightening each other. It exists, but the label often counts incidents and hides a one-sided pattern, which the fear test is built to see. [When you both say you're the victim](ch:when-you-both-say-victim)
 
-**Naming test.** Describing what someone did and its effect on you in one plain sentence, with no diagnosis or motive, then stopping and watching. A decent person engages with the subject; a controlling one moves it onto you. [The naming test](ch:the-naming-test)
+**Naming test.** Describing what someone did and its effect on you in one plain sentence, with no diagnosis or motive, then stopping and watching. A decent person engages with the subject. A controlling one moves it onto you. [The naming test](ch:the-naming-test)
 
 **Negativity bias.** Weighting one bad moment over many good ones. "Nine good weeks and one bad night, and the night is all I think about." [The biases in everyone](ch:the-biases-in-everyone)
 
-## R to W
+## O to W
+
+**THE PRICE LIST.** The tool for the cost of no. Before you refuse, ask what your last small no cost and for how long, then write down what this one costs. [The cost of "no"](ch:the-cost-of-no)
 
 **Reactive abuse.** A survivors' and support workers' term, not a diagnosis. Someone controlled or provoked for a long time finally snaps, and the controlling person holds up the reaction as proof the victim is the abuser. [When you both say you're the victim](ch:when-you-both-say-victim) · Decoder, for when the reaction was provoked on purpose: [Baiting](/playbook/baiting)
 
 **Red flag.** Behaviour that predicts harm, usually to your freedom, honesty or safety, because of what it tends to grow into. A flag that changes when you name it was probably a flaw. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker)
 
-**Reference sample.** Your working picture of ordinary, decent relationships, which you weigh every relationship against. Built in a controlling home or relationship, it misreads friction and danger both. [The reference sample](ch:the-reference-sample)
+**Reference sample.** Your working picture of ordinary, decent relationships, which you weigh every relationship against. If it was built in a controlling home or relationship, it misreads friction and danger both. [The reference sample](ch:the-reference-sample)
 
 **Repair.** What someone does after hurting you to make the relationship safe again: an apology that is specific, unconditional and sends no bill, followed by changed behaviour over weeks. The weeks are the part you check. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) · Decoder: [Non-apology apologies](/playbook/non-apology-apologies)
 
 **Rule.** A sentence about what someone else must do, with "you" as its subject, whatever it's called. "You're not going out tonight" is a rule, and so is "my boundary is that you don't talk to your ex." [A boundary or a rule](ch:a-boundary-or-a-rule)
 
-**Secondhand account.** Anything you know about a person because someone else told you. You're weighing two things at once, what happened and the teller. [Secondhand accounts](ch:secondhand-accounts) · Decoder, for stories carried on someone else's behalf: [Flying monkeys](/playbook/flying-monkeys-proxy-recruitment)
+**Secondhand account.** Anything you know about a person because someone else told you. You're weighing two things at once: what happened, and the teller. [Secondhand accounts](ch:secondhand-accounts) · Decoder, for stories carried on someone else's behalf: [Flying monkeys](/playbook/flying-monkeys-proxy-recruitment)
 
-**Shape check.** Five signs that a belief is a funnel rather than an explanation: it explains everything, nothing could prove it wrong, doubt costs you, the world splits clean, and certainty climbs faster than evidence. [Certainty is the tell](ch:certainty-is-the-tell)
+**Shape check.** Five signs that a belief is a funnel and not an explanation: it explains everything, nothing could prove it wrong, doubt costs you, the world splits clean, and certainty climbs faster than evidence. [Certainty is the tell](ch:certainty-is-the-tell)
 
 **Smoke alarm.** A gut reading that fired on resemblance to old harm rather than on anything this person did. It arrives as certainty but won't unpack into specifics a camera would have caught. [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm)
 
-**Three explanations.** Before settling on why someone did something, write one hostile, one neutral and one about you or the situation, then ask what would tell them apart. Sometimes it confirms the hostile one. [The discipline of three explanations](ch:the-discipline-of-three-explanations)
+**THE TEST WEIGHT.** The tool for weighing against something known. Before you size a row or a sulk, check it against what an ordinary decent relationship does the morning after. [The reference sample](ch:the-reference-sample)
+
+**THREE EXPLANATIONS.** The tool for when you've already decided why they did it. Write one hostile explanation, one neutral and one about you or the situation, then ask what would tell them apart. Sometimes it confirms the hostile one. [The discipline of three explanations](ch:the-discipline-of-three-explanations)
+
+**The three tests.** Does your freedom shrink, does it keep happening, and what happens when you name it. Each one moves a behaviour to the right on THE DIAL. [The gradient](ch:the-gradient)
 
 **Tilt.** The direction your judgement leans, shown by a track record: where you run hot, where you run soft. Once you know it, you can correct for it. [Scoring your own past calls](ch:scoring-your-own-past-calls)
 
 **Track record.** A written list of your calls about people: what you concluded, how sure you were, what would have proved you wrong, and what actually happened. It stops memory editing old calls after the fact. [Scoring your own past calls](ch:scoring-your-own-past-calls)
 
-**Weaponised therapy-speak.** Using psychological terms to win, end or dodge a conversation instead of describing what happened. If it can't be said in plain words, it's a label, not a finding. [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon) · Decoder: [Weaponized therapy-speak](/playbook/weaponized-therapy-speak)
+**Weaponised therapy-speak.** Using psychological terms to win, end or dodge a conversation instead of describing what happened. If it can't be said in plain words, it's a label and not a finding. [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon) · Decoder: [Weaponized therapy-speak](/playbook/weaponized-therapy-speak)
 
 **Windows and walls.** Windows are reversible decisions you can open on a lean and shut again. Walls stay knocked through, so they deserve more evidence, more preparation, or both. [Assessment is not decision](ch:assessment-is-not-decision)
 
@@ -404,6 +438,12 @@ One sheet per situation. Fill it in by hand, in daylight, somewhere private. If 
 ☐ I'm being cut off from help, or leaving is being made hard or dangerous.
 
 ☐ I'm physically afraid.
+
+☐ Last time I said no to them, there was rage, punishment or a price I feared.
+
+☐ They control something I can't easily replace: home, money, job, visa, children, community.
+
+☐ If this went badly, I'd have nowhere safe to go tonight.
 
 Any tick: don't fill in the rest. Go to When weighing stops, and contact the domestic abuse service where you live.
 
@@ -463,7 +503,9 @@ This is a ☐ window (I can undo it) ☐ wall (I can't). If a wall, what I need 
 
 ## How to use it
 
-Fill the top block honestly before anything else. A single tick there means the sheet has done its job, and the next step is [When weighing stops](ch:when-weighing-stops), not the next box.
+Fill the top block honestly before anything else. It carries the lines of THE GATE from [the kit](ch:field-card), shortened. A single tick there means the sheet has done its job, and the next step is [When weighing stops](ch:when-weighing-stops), not the next box.
+
+The "what happened" lines are THE LADDER's bottom rungs: what a camera would have caught, in plain words. [What is evidence](ch:what-is-evidence) shows which rungs can carry a verdict.
 
 The line people skip is *what would tell them apart*. Write it anyway, because it turns a feeling into something you can go and check. [The discipline of three explanations](ch:the-discipline-of-three-explanations) shows how. If any blank in the pattern section reads "constantly," count again. [One thing is not a pattern](ch:one-thing-is-not-a-pattern) explains why a number beats a mood.
 
@@ -477,11 +519,11 @@ When you've reached a real call, copy it onto [Your track record sheet](ch:track
 title: Your track record sheet
 question: How do I keep track of whether my judgement about people is any good?
 seo: Judgement journal template: a printable track record sheet
-short: A printable judgement journal template for your calls about people. Each entry is three lines written at the time (the call, how sure you are, what would show you wrong) and a fourth added months later: what actually happened. After eight or ten entries, read down the last column to find your tilt.
+short: A printable judgement journal template for your calls about people, and the sheet behind THE LOGBOOK. Each entry is three lines written at the time (the call, how sure you are, what would show you wrong) and a fourth added months later: what actually happened. After ten entries, read down the last column to find your tilt.
 ---
-This is the sheet from [Scoring your own past calls](ch:scoring-your-own-past-calls). The rule is the chapter's handle: write the call before you learn the answer. A slip filled in after the race is worth nothing, because hindsight wins every bet it places.
+This is the sheet behind THE LOGBOOK, from [Scoring your own past calls](ch:scoring-your-own-past-calls). The question to ask yourself: did I write the call down before I knew how it ended? A slip filled in after the race is worth nothing, because hindsight wins every bet it places.
 
-Keep it private and boring. It's a record of your judgement, not a file on anyone, so hold no more detail about the other person than you need to remember what you thought. If someone reads your phone or notebooks, use initials, keep it elsewhere, or wait.
+Keep it private and boring. It's a record of your judgement and not a file on anyone, so hold no more detail about the other person than you need to remember what you thought. If someone reads your phone or notebooks, use initials, keep it elsewhere, or wait.
 
 ::: sheet track-record
 
@@ -607,9 +649,9 @@ Read down the "what actually happened" lines, not across them. One entry tells y
 
 Then use it. If you know you run twenty points hot on one kind of person, knock twenty points off the next time your gut says 85%. The wrong entries are the valuable ones, because they're the only ones carrying new information.
 
-If you can't fill in *what would show me wrong*, you haven't made a call. You've adopted a position. Look hard, too, at any entry marked 95 or 100: [Certainty is the tell](ch:certainty-is-the-tell) explains why.
+If you can't fill in *what would show me wrong*, you have a position and no call. Look hard, too, at any entry marked 95 or 100: [Certainty is the tell](ch:certainty-is-the-tell) explains why.
 
-The logbook is for calls, not for danger. You never need a good track record to be allowed to protect yourself, and if someone points at your wrong entries to say you're wrong about them, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). If you're frightened of someone, don't write a percentage. Go to [When weighing stops](ch:when-weighing-stops).
+The logbook is for calls, and danger is a separate matter. You never need a good track record to be allowed to protect yourself, and if someone points at your wrong entries to say you're wrong about them, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). If you're frightened of someone, don't write a percentage. Go to [When weighing stops](ch:when-weighing-stops).
 
 === limits
 title: The limits of this instrument
@@ -617,25 +659,27 @@ question: What can't this book tell me, and where could it be wrong?
 seo: The Weighing's limits: what it can't do, where it fails
 short: Self-help books have limits, and this one names its own. It can't tell you whether a specific person is manipulating you, make you safe, or diagnose anyone. It's most likely to fail someone inside a coercive situation. It also lists where it could be wrong and the findings that would change its mind.
 ---
-A book that demands evidentiary standards and publishes none for itself fails its own test. So here is the honest accounting.
+This page is the book's own evidence standard, applied to the book.
 
 ## What this book cannot do
 
-**It cannot tell you whether a specific person is manipulating you.** It has never met them, and no framework applied at a distance can substitute for evidence you gather yourself. Anyone offering that certainty in a book is selling something.
+**It cannot tell you whether a specific person is manipulating you.** It has never met them, and no framework applied at a distance can replace evidence you gather yourself. Anyone offering that certainty in a book is selling something.
 
 **It cannot make you safe.** Calibration is a thinking skill. Safety is a logistics problem: money, housing, documents, distance, and people whose job this is. [When weighing stops](ch:when-weighing-stops) points at them and stops, because those answers are local and this book is not.
 
-**It cannot diagnose anyone, including you.** Nothing here is clinical. The vocabulary this library uses is descriptive, not diagnostic, and [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon) is about what happens when that line is crossed.
+**It cannot diagnose anyone, including you.** Nothing here is clinical. The vocabulary this library uses is descriptive and not diagnostic, and [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon) covers what happens when that line is crossed.
 
-**It cannot resolve the unresolvable.** Some questions never close. [When you can't ever know](ch:when-you-cant-ever-know) is an admission, not a technique.
+**It cannot resolve the unresolvable.** Some questions never close. [When you can't ever know](ch:when-you-cant-ever-know) is an admission, and says so.
+
+**Its tools cannot detect anything.** [The kit](ch:field-card) holds eight tools, and each one is a question you ask yourself. None reads a person. A tool gives you a better question to answer from your own evidence, and it can't answer for you. Use the tools on your own reading, never to rule on someone else's.
 
 ## Where it is most likely to fail
 
-**On someone currently inside a coercive situation.** This is the book's central risk and it is real. Every argument here (consider alternatives, check your instrument, wait for a pattern) is available for misuse against exactly the reader who most needs to act. The safeguards in [This book in the wrong hands](ch:this-book-in-the-wrong-hands), [Before you test](ch:before-you-test-is-testing-safe), [Helping someone else weigh](ch:helping-someone-else-weigh) and [When weighing stops](ch:when-weighing-stops) exist because of this, and they may not be enough for every reader. If these chapters are making you slower and more apologetic rather than clearer, something has gone wrong and you should stop.
+**On someone currently inside a coercive situation.** This is the book's central risk and it is real. Every argument here (consider alternatives, check your instrument, wait for a pattern) is available for misuse against exactly the reader who most needs to act. The safeguards in [This book in the wrong hands](ch:this-book-in-the-wrong-hands), [Before you test](ch:before-you-test-is-testing-safe), [Helping someone else weigh](ch:helping-someone-else-weigh) and [When weighing stops](ch:when-weighing-stops) exist because of this, and they may not be enough for every reader. If these chapters are making you slower and more apologetic instead of clearer, something has gone wrong and you should stop.
 
 **On grief.** [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis) names the problem and cannot solve it. Analysis holding up a loss will not be dislodged by better analysis.
 
-**Across cultures it does not know.** The norms in [Difference is not malice](ch:difference-is-not-malice) are illustrative, not exhaustive, and the book's own assumptions about directness, apology, and emotional expression are not neutral.
+**Across cultures it does not know.** The norms in [Difference is not malice](ch:difference-is-not-malice) are illustrative and far from exhaustive, and the book's own assumptions about directness, apology, and emotional expression are not neutral.
 
 **On institutions, at depth.** [Institutions weigh differently](ch:institutions-weigh-differently) is an introduction. The real instrument for that is The Sacred Divide and its records toolkit.
 
@@ -646,14 +690,14 @@ Stated plainly, so it can be held to them:
 - If readers of the calibration material reliably became *slower to leave harmful situations* than readers of the recognition material alone, the central premise would be wrong and the book should not exist in this form.
 - If the naming test turned out not to discriminate (if healthy and coercive responses to plain description were indistinguishable in practice), movement four would need rebuilding.
 - If the four pattern dimensions failed to predict outcomes better than a single strong instance, [One thing is not a pattern](ch:one-thing-is-not-a-pattern) would be overstating its case.
-- If the "three explanations" exercise were shown to function mainly as a rationalisation device rather than a discrimination device, [The discipline of three explanations](ch:the-discipline-of-three-explanations) would need to go.
+- If THREE EXPLANATIONS were shown to work mainly as a rationalisation device and not as a way to tell readings apart, [The discipline of three explanations](ch:the-discipline-of-three-explanations) would need to go.
 - If research found a face or body cue that ordinary people could use to spot lies well above chance, [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying) would be wrong. It tells you to stop reading faces because, in the studies, people did little better than a coin.
 - If people read tone in texts from those close to them far better than the email studies found, [Reading a text message](ch:reading-a-text-message) would be too cautious. You could trust your first reading more than it says.
-- If fear, adapting and the price of a no were spread as evenly in controlling relationships as in mutual ones, the fear test would not tell them apart. [When you both say you're the victim](ch:when-you-both-say-victim) would need rebuilding. Its term "reactive abuse" is a survivors' and support workers' term, not a diagnosis, and the chapter says so.
+- If fear, adapting and the price of a no were spread as evenly in controlling relationships as in mutual ones, the fear test would not tell them apart. [When you both say you're the victim](ch:when-you-both-say-victim) would need rebuilding. Its term "reactive abuse" is a survivors' and support workers' term and not a diagnosis, and the chapter says so.
 - If real and performed change looked the same at twelve months, the audit in [Can people change?](ch:can-people-change) would be useless. If programmes for people who abuse partners ended everyday control as well as they cut physical violence, the chapter would be too cautious.
 
 ## What this book is confident about
 
-Two things only. That recognition without calibration produces isolation, and that the aftermath of a harm (whether it can be named, whether repair happens, what a refusal costs) carries more information than the harm itself.
+Two things only. That recognition without calibration produces isolation, and that the aftermath of a harm (whether it can be named, whether repair happens, what a refusal costs) tells you more than the harm itself. Both are the book's judgement from the research it cites, and neither is a proven law.
 
 Everything else here is an instrument offered for testing, including by you.
