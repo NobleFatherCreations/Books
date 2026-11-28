@@ -14,7 +14,7 @@ Both are allowed. What you can know in the first ninety days is less than you'd 
 
 You can't know who they are. Not in a month. Everyone is on their best behaviour early on, including you. They haven't met your "I'm fine" yet, and you haven't met their opinions about parking. Most of us have said "I don't normally do this" on a date we were very much normally doing.
 
-The internet disagrees. By its rules, every good-morning text is love bombing and every gift is a tactic. Follow that and you'll end up suspicious of a man for buying you a sandwich.
+The internet disagrees. By its rules, every good-morning text is love bombing and every gift is a tactic. Follow that and you'll end up suspicious of someone for buying you a sandwich.
 
 So the whole-person verdict is off the table. A pattern needs weeks to show itself, and you don't have the weeks yet ([One thing is not a pattern](ch:one-thing-is-not-a-pattern) counts them). Most new people are also ordinary, which is less exciting than the threads suggest ([Most people, most days](ch:most-people-most-days) explains why that matters).
 
@@ -72,7 +72,7 @@ The communication researcher Jeffrey Hall estimated how much time it takes to ma
 
 ## Is it love bombing, or am I just not used to being treated well?
 
-Sometimes the second. If your last relationship was cold, ordinary kindness can feel suspicious, and your alarm calls it love bombing. What makes something love bombing is what it does to your freedom. How nice it feels doesn't come into it. Kindness that respects your pace is kindness. Kindness that needs you to keep up is pressure.
+Sometimes the second. If your last relationship was cold, ordinary kindness can feel suspicious, and your alarm calls it love bombing. What makes something love bombing is what it does to your freedom. How nice it feels doesn't come into it. Kindness that respects your pace is kindness. Kindness that needs you to keep up is pressure. And if you've said no to something and they argued with it, that wasn't your history talking. That was the brake.
 
 [Your detector has a history](ch:your-detector-has-a-history) covers alarms built in an old relationship. If you're dating after one that hurt you, so does the Long After chapter in the bridge below.
 
@@ -86,7 +86,7 @@ Use it as a pointer, then check where it points. If your gut can name specifics,
 
 You don't need to invent a test. Early dating hands you dozens of natural brakes: a night you're busy, a weekend you're not ready for, a topic you'd rather not discuss yet. Use a real one.
 
-Say it once, warmly, without a speech. Then watch the next few days. [The cost of "no"](ch:the-cost-of-no) has the price list (temperature, access, framing), and it works on someone you've known for a month as well as on someone you've known for ten years.
+Say it once, warmly, without a speech. Then watch the next few days. If you're already afraid of how they might react, skip this and read the warning below first. [The cost of "no"](ch:the-cost-of-no) has the price list (temperature, access, framing), and it works on someone you've known for a month as well as on someone you've known for ten years.
 
 ::: script Pressing the brake
 **You:** "I'm really enjoying this. I'd like to keep it to weekends for a while."
@@ -162,7 +162,7 @@ short: To tell if you're overreacting about your parents, look at what it costs.
 ---
 Every family has a seating plan nobody wrote down, and everyone knows exactly where it is.
 
-Picture one long table on a holiday. The good plates are out. You arrived forty minutes ago and you already feel about fourteen. You're thirty-eight, you manage a team of twelve, and you have just sulked in your childhood bedroom under a poster of a band you now deny liking.
+Picture one long table on a holiday. The good plates are out. You arrived forty minutes ago and you already feel about fourteen. You're thirty-eight, you manage a team of twelve, and you've just caught yourself sulking in your childhood bedroom under a poster of a band you now deny liking.
 
 Families are the hardest people to weigh, for three reasons. Your detector was built in this house, so the house reads as normal. Leaving costs more than leaving anyone else does. And every one of them can say the sentence that ends arguments: "We're your family."
 
@@ -180,7 +180,7 @@ He asks whether you're "still doing the website thing" as if it were a phase. He
 
 Weigh him with the three tests from [the gradient](ch:the-gradient). Freedom: does anything shrink? No. You do the website thing, he grumbles, and nothing happens. Repetition: every year. Response: you told him once, years ago, that the job comments got to you. He grumbled, then toned it down for a month or two.
 
-**Difficult.** He costs you an evening and some patience. Your life stays your own.
+**Difficult.** He costs you an evening and some patience.
 
 ## Chair two: your mum
 
@@ -202,7 +202,7 @@ He's the one who says, "It's just Mum, why do you have to make it a thing?" When
 
 He's easy to file as the enemy. Run the audience test first ([Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)). Is he like this with everyone, or only with you? He smooths things over for everyone. He's done it since he was eight, and he flinches when Mum's voice goes up.
 
-**A minimiser.** He's keeping the peace in a house where peace was expensive. That still costs you, and you're allowed to say so. He doesn't hold anything over you, though, and he's scared of the same thing you are.
+**A minimiser.** He's keeping the peace in a house where peace was expensive. That still costs you, and you're allowed to say so. He doesn't hold anything over you, though, and he may be scared of the same thing you are.
 
 Families hand out roles, and the roles outlast childhood. One child gets to be the good one, which the Decoder calls [golden child elevation](/playbook/golden-child-elevation). Another gets blamed for everything, which is [scapegoating](/playbook/scapegoating). A third ends up looking after the adults, which is [parentification](/playbook/parentification). Siblings in different roles grew up in different families under the same roof, which is why you can describe the same childhood and disagree about everything.
 
@@ -286,7 +286,7 @@ Is it her mum with everyone? Kerry's brother, who borrowed nothing, skips Sunday
 
 Kerry tells her she can do every other Sunday.
 
-On Monday her mum texts that she "didn't realise the money bought so little." On Wednesday Kerry's brother rings to say Mum is "really hurt" and could she just come. On Friday her mum lets herself into the flat while Kerry's at work, "to check the boiler," and leaves a repayment schedule on the kitchen table, due in six months.
+On Monday her mum texts that she "didn't realise the money bought so little." On Wednesday Kerry's brother rings to say Mum is "really hurt" and could she just come. On Friday her mum lets herself into the flat while Kerry's at work, "to check the smoke alarm," and leaves a repayment schedule on the kitchen table, due in six months.
 
 A sulk would have been disappointment. This is control: [financial control](/playbook/financial-control), [favour debt](/playbook/favor-debt), and a brother sent as the messenger.
 
@@ -327,7 +327,7 @@ short: A bad boss is bad at the job: disorganised, moody, unclear, sometimes unf
 ---
 Once a year, your manager fills in a form about you. This chapter hands you the pen.
 
-Most bad bosses aren't villains. They were good at the job, got promoted for it, and now do a different job nobody trained them for, badly, while forwarding you emails titled "FW: FW: Re: urgent??". That's miserable to work for, and it needs a different fix from a boss who is coercive.
+Plenty of bad bosses aren't villains. They were good at the job, got promoted for it, and now do a different job nobody trained them for, badly, while forwarding you emails titled "FW: FW: Re: urgent??". That's miserable to work for, and it needs a different fix from a boss who is coercive.
 
 A bad boss needs managing around, or leaving. A coercive one needs a paper trail first.
 
@@ -398,7 +398,7 @@ Before you scroll up: which line does each one score?
 
 ::: sort
 - You declined unpaid Saturday work and your next schedule cut your hours. || Line 4, your no. That's a price.
-- Nobody has ever told you what a good month looks like. || Line 1, clarity. Bad management, unless it's kept vague on purpose.
+- No one has told you what a good month looks like. || Line 1, clarity. Bad management, unless it's kept vague on purpose.
 - Your manager asks if you can "just cover" another weekend, and you can't tell whether it's a question. What do you ask yourself? || What did my last no to this person cost me?
 - You mentioned a problem to a colleague, and your manager said "I hear you've been talking about me." || Line 5, your voice. Watch what happens next.
 - Your manager is grumpy with everyone before ten. || Not a line. That's a person who needs coffee.
@@ -508,6 +508,8 @@ Ask yourself: when my life was the hard one, did they show up?
 :::
 
 Some people only ring when they need a lift to the airport. That's a taxi service with feelings.
+
+One caution before you use the right-hand column. A run of crises can also mean someone is ill, or is being hurt. That isn't using, however many times it comes back. If you suspect it, the warning below comes first.
 
 The using column has Decoder pages. The friend who drains you and gives nothing back is [emotional parasitism](/playbook/emotional-parasitism). Wearing out everyone around them, one helper at a time, is [support system exhaustion](/playbook/support-system-exhaustion). Turning your news into a contest about who has it worse is [competitive victimhood](/playbook/competitive-victimhood). And the favour from three years ago that keeps getting cashed is [favour debt](/playbook/favor-debt).
 
@@ -648,7 +650,7 @@ So don't judge the group by month one. Keep the pack and open it again later.
 | Nothing when you leave. You're still invited to the barbecue | Silence. Former friends stop replying, and your name stops being said |
 :::
 
-The healthy pack stays about the same size. The high-demand one keeps growing, and you pay for it in instalments small enough that each one seems fine. That's the gradient from [The gradient](ch:the-gradient), stretched over a year. Nobody joins a group that asks for everything. People join groups that ask for a little more than last time.
+The healthy pack stays about the same size. The high-demand one keeps growing, and you pay for it in instalments small enough that each one seems fine. That's the gradient from [The gradient](ch:the-gradient), stretched over a year.
 
 ## Can you leave and still be spoken to?
 
@@ -698,7 +700,7 @@ Shauna's gym friend, Natalie, invites her to "the Collective", a wellness team t
 
 The Collective also sells supplements. To stay on the inner team she buys a monthly pack for a hundred and forty, and joins the Sunday "mindset calls". When she asks where the money goes, the leader, Brett, says that question is "coming from scarcity".
 
-In month eleven she adds it up: eighteen hundred and fifty, and every Sunday since March. She opens the welcome pack again. Month one gave her brunch. Month eleven asks for her Sundays, her savings and her doubts.
+In month eleven she adds it up: eighteen hundred and fifty on packs and courses, and every Sunday since March. She opens the welcome pack again. Month one gave her brunch. Month eleven asks for her Sundays, her savings and her doubts.
 
 She tells Brett she's stepping back to being a customer.
 
@@ -728,7 +730,7 @@ Before you scroll up: what does each one tell you?
 
 ## How to help someone in a group like this
 
-Don't attack the group. Arguments about the teaching push people further in, because the group has usually warned them that outsiders would say exactly that. Keep the relationship warm and the door open. Ask questions they can answer privately: "What would happen if you took a month off?" The person who still speaks to them afterwards is often the reason they can leave. [Helping someone else weigh](ch:helping-someone-else-weigh) has the scripts.
+Don't attack the group. Arguments about the teaching can push people further in, because the group may have warned them that outsiders would say exactly that. Keep the relationship warm and the door open. Ask questions they can answer privately: "What would happen if you took a month off?" The person who still speaks to them afterwards is often the reason they can leave. [Helping someone else weigh](ch:helping-someone-else-weigh) has the scripts.
 
 ## When a group is a danger
 

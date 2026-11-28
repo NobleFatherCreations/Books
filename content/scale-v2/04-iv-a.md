@@ -539,7 +539,7 @@ Ask yourself: what did my last small no cost, and for how long?
 
 ## What happens when you say no to a controlling person?
 
-Usually not a scene. More often a price paid later, and deniably: a cold few days, help that stops arriving, your no retold as proof you're selfish, the request coming back bigger. One bad reaction means little. When every small no gets charged for, refusing is being made expensive, and that is control.
+Sometimes a scene. More often a price paid later, and deniably: a cold few days, help that stops arriving, your no retold as proof you're selfish, the request coming back bigger. Being charged for every small no is control. If a scene is possible, don't test: that's the gate.
 
 [Conflict or control](ch:conflict-or-control) explains why that matters: control is measured by how much room you have left to refuse.
 

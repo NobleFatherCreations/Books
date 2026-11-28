@@ -213,7 +213,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Why do people say "you're overreacting"?** Sometimes it's true. Sometimes your reaction startled them. And sometimes it's a swap: the subject moves from what they did to how you took it. Ask whether the original thing ever got discussed. If it didn't, the word did a job. Most of us have used it to end an argument we were losing. [Read more](ch:when-people-say-youre-overreacting)
 
-**Am I the toxic one?** Judge yourself the way you'd judge anyone else, on what you did and not what you meant. THE DASHCAM asks what the footage would show with the sound off. List dated acts, how often, and what happened when someone raised them. Most people find a habit or two. Instant, total guilt is a warning sign too. [Read more](ch:am-i-the-one-doing-it)
+**Am I the toxic one?** Judge yourself the way you'd judge anyone else, on what you did and not what you meant. THE DASHCAM asks what the footage would show with the sound off. List dated acts, how often, and what happened when someone raised them. Plenty of people find a habit or two. Instant, total guilt is a warning sign too. [Read more](ch:am-i-the-one-doing-it)
 
 **Am I the toxic one or the victim?** Possibly some of both, and the fear test sorts it: who is afraid of whom, who adapts in advance, whose no costs them, who tells the story afterwards. Answer each about both of you. One snap after months of pressure doesn't make you the abuser. Being provoked once doesn't make you the victim. [Read more](ch:when-you-both-say-victim)
 
@@ -227,7 +227,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Why do I see manipulation everywhere now?** The tactic names are built from ordinary behaviour, so once you know them nearly everything resembles one. Resemblance is cheap and proves little. A bad Tuesday looks a lot like a tactic. The skill that comes next is asking whether the tactic is the best explanation for what happened. [Read more](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)
 
-**How do I stop seeing red flags everywhere after a toxic relationship?** Don't fight the alarm, because it's still set for the room you left. Log what sets it off, name the specifics, check which room you're in, and test small trusts over weeks. Resemblance alarms quieten with evidence. The real ones keep working, so keep yours at full volume for the ex. [Read more](ch:weighing-after-youve-left)
+**How do I stop seeing red flags everywhere after a toxic relationship?** Don't fight the alarm, because it's still set for the room you left. Log what sets it off, name the specifics, check which room you're in, and test small trusts over weeks. Resemblance alarms often quieten with evidence. The real ones keep working, so keep yours at full volume for the ex. [Read more](ch:weighing-after-youve-left)
 
 ## Normal, flaw, or something worse?
 
@@ -239,7 +239,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Is it normal fighting or abuse?** Ordinary fights are weather: about something specific, run both ways, and ending in some repair. Control is climate: one person is afraid, adapts in advance and pays for every no. Ask who in the house is afraid of whose reaction, and what you've stopped doing. Then ask whether you chose to stop. [Read more](ch:conflict-or-control)
 
-**What is coercive control?** A pattern of intimidation, isolation, monitoring and rules that steadily shrinks one partner's life. The sociologist Evan Stark called it a "liberty crime" and argued it can do its damage with little or no physical violence. The test is freedom: what have you stopped doing, and did you choose to stop? [Read more](ch:conflict-or-control)
+**What is coercive control?** A pattern of intimidation, isolation, monitoring and rules that steadily shrinks one partner's life. Evan Stark called it a "liberty crime" and argued it can do its damage with little or no physical violence. The test is freedom: what have you stopped doing, and did you choose to stop? [Read more](ch:conflict-or-control)
 
 **Is my partner setting boundaries or controlling me?** Look at whose behaviour the sentence governs. If its subject is "I" and it changes what they will do, it's a boundary, even if you hate it. If its subject is "you" and it changes what you're allowed to wear, see or keep private, it's a rule, whatever they call it. [Read more](ch:a-boundary-or-a-rule)
 
@@ -249,7 +249,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Is my boss bad or toxic?** Score them on six lines, with examples. Weak clarity, consistency or credit is bad management, and it lands on the whole team. Trouble that lands on your nos, your concerns or your way out is coercion, and it calls for records and advice. A bad boss is bad at the job. A toxic one is good at you. [Read more](ch:weighing-a-boss)
 
-**Is my friend using me?** Compare two seasons, not one. In a hard season the giving tips one way for a reason you can name, and small returns still turn up. Using tips one way even when their life is fine. Ask for something small and see what comes back. If what comes back is a sulk, write that down. [Read more](ch:weighing-a-friend)
+**Is my friend using me?** Compare two seasons, not one. In a hard season the giving tips one way for a reason you can name, and small returns still turn up. Using tips one way even when their life is fine. A run of crises can also mean illness or abuse, which isn't using. Ask for something small and see what comes back. If what comes back is a sulk, write that down. [Read more](ch:weighing-a-friend)
 
 **What does a healthy relationship actually look like?** Messier than most people think: arguments, defensiveness, problems that never get solved. What sets it apart is the aftermath. Things can be named, repair happens, a no is survivable, and nobody's freedom is shrinking. THE TEST WEIGHT is that baseline. If yours came from a controlling home, borrow a better one. [Read more](ch:the-reference-sample)
 
@@ -275,15 +275,15 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **How do I know if an apology is real?** A real apology names the specific act, carries no conditions or counter-charges, and asks for nothing back. Then the behaviour changes and stays changed. Fakes copy the words: "sorry you feel that way", the tearful reset, the apology that ends with you comforting them. Check again in six weeks. [Read more](ch:repair-and-apologys-counterfeit)
 
-**What happens when you say no to a controlling person?** Rarely a scene. More often a quiet, deniable bill: a cold few days, help withdrawn, your no retold as selfishness, the request back and bigger. One sulk means little. Being charged for every small no is control. Run THE GATE before you try, then keep THE PRICE LIST. [Read more](ch:the-cost-of-no)
+**What happens when you say no to a controlling person?** Sometimes a scene, more often a quiet, deniable bill: a cold few days, help withdrawn, your no retold as selfishness, the request back and bigger. One sulk means little. Being charged for every small no is control. Run THE GATE before you try, then keep THE PRICE LIST. [Read more](ch:the-cost-of-no)
 
-**Can a manipulative person change?** Some do, slowly, and promises aren't the evidence. Real change is specific behaviour that holds for months, especially when it costs them and nobody's watching. Performed change is big, early and fluent, then fades. Judge it at one, six and twelve months. Your no getting cheaper is the clearest sign. [Read more](ch:can-people-change)
+**Can a manipulative person change?** Some do, slowly, and promises aren't the evidence. Real change is specific behaviour that holds for months, especially when it costs them and nobody's watching. Performed change is big, early and fluent, then fades. Judge it at one, six and twelve months. Your no getting cheaper is one of the clearest signs. [Read more](ch:can-people-change)
 
 ## Deciding, and after
 
-**Do I need proof to leave a relationship?** No. Proof is for convincing other people, and leaving needs nobody's agreement. "I don't want this" is a complete reason. What you believe is happening and what you'll do about it are separate questions with separate standards. Weighing helps you choose well. It was never the price of permission. [Read more](ch:assessment-is-not-decision)
+**Do I need proof to leave a relationship?** No. Proof is for convincing other people, and leaving needs nobody's agreement. "I don't want this" is a complete reason. What you believe is happening and what you'll do about it are separate questions with separate standards. Weighing helps you choose well. [Read more](ch:assessment-is-not-decision)
 
-**What should I do if I'm scared of my partner?** Treat the fear as reason enough. You don't need proof first. Get somewhere safe, tell one person outside the relationship, and contact the domestic abuse service where you live. In danger now, call your local emergency number. Stop weighing until you're safe, because thinking is easier from there. [Read more](ch:when-weighing-stops)
+**What should I do if I'm scared of my partner?** Treat the fear as reason enough. You don't need proof first. Get somewhere safe when you safely can, tell one person outside the relationship, and contact the domestic abuse service where you live, who will help you plan it. In danger now, call your local emergency number. Stop weighing until you're safe, because thinking is easier from there. [Read more](ch:when-weighing-stops)
 
 **How do I stop second-guessing myself?** Keep a record instead of arguing in your head. THE LOGBOOK: write each call, how sure you are and what would show you wrong, before you know how it ends. Add what happened months later. After ten entries you'll see your tilt, where you run hot and where you run soft, and whether your doubt is earned. [Read more](ch:scoring-your-own-past-calls)
 
@@ -307,7 +307,7 @@ Plain definitions, as this book uses the words. The eight tools are here too, in
 
 **Attribution error.** Explaining someone else's behaviour by their character when the situation explains it, while excusing your own by the situation. "He's late because he's selfish. I'm late because of traffic." [The biases in everyone](ch:the-biases-in-everyone)
 
-**Audience test.** Comparing how someone behaves with you, with others, in public and in private. Worse with everyone is personality, worse with everyone close is intimacy, and worse only with you, only unwatched, is information. [Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)
+**Audience test.** Comparing how someone behaves with you, with others, in public and in private. Worse with everyone is personality, worse with everyone close is intimacy, and worse only with you, only unwatched, is targeting. [Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)
 
 **Base rate.** How often something is true before you know anything about the particular case. Your evidence has to drag a suspicion up from that starting number. [Most people, most days](ch:most-people-most-days)
 
@@ -698,6 +698,6 @@ Stated plainly, so it can be held to them:
 
 ## What this book is confident about
 
-Two things only. That recognition without calibration produces isolation, and that the aftermath of a harm (whether it can be named, whether repair happens, what a refusal costs) tells you more than the harm itself. Both are the book's judgement from the research it cites, and neither is a proven law.
+Two things only. That recognition without calibration can produce isolation, and that the aftermath of a harm (whether it can be named, whether repair happens, what a refusal costs) tells you more than the harm itself. Both are the book's judgement from the research it cites, and neither is a proven law.
 
 Everything else here is an instrument offered for testing, including by you.
