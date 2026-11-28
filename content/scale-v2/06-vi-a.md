@@ -1,15 +1,15 @@
 === assessment-is-not-decision
 title: Assessment is not decision
 question: Do I need proof it's manipulation before I'm allowed to leave or pull back?
-seo: Do you need proof to leave? Assessment vs decision
+seo: Do I need proof to leave? Assessment vs decision
 short: No. Whether something is manipulation and what you'll do about it are separate questions with separate standards. The first needs evidence. The second needs only what you want, what you can bear and what it costs. "I don't want this" is a complete reason to leave or step back. Proof is only needed to accuse.
 ---
-Two questions get welded together constantly, and prising them apart frees more people than any other page in this book.
+Two questions get welded together constantly, and most people stay stuck on the weld.
 
 - **Is this manipulation?** A question about what's true.
 - **What am I going to do?** A question about what you want.
 
-They have different standards and different evidence, and neither one decides the other.
+Assessment is not decision. They have different standards and different evidence, and neither one decides the other.
 
 Picture a thermometer and a thermostat on the same wall. The thermometer reads the room. The thermostat is the bit you set. They sit side by side, they look alike, and people treat them as one machine. Nobody waits for the thermometer to say forty degrees before they're allowed to open a window. You open it because you're hot.
 
@@ -19,7 +19,7 @@ No. Proof is what you'd need to convince someone else, and leaving doesn't requi
 
 ## The two sentences
 
-Here's the whole chapter as a fill-in. Write each sentence on its own line, and notice that both can be true at once.
+Write each sentence on its own line. Both can be true at once.
 
 ::: pull
 *"What I currently believe is happening is ___, and I'm about ___% sure."*
@@ -29,21 +29,23 @@ Here's the whole chapter as a fill-in. Write each sentence on its own line, and 
 
 The first sentence is the thermometer. The second is the thermostat. The trap is believing the second one can't be written until the first one reads 100.
 
-::: handle
-What I believe. What I'll do. Neither needs the other.
-:::
-
 ## The trap
 
 People believe they must first *establish* harm in order to be *entitled* to act on it. So they build a case. They gather, they wait for a clearer instance, they hold on through another year because the evidence isn't conclusive yet, and they aren't the sort of person who would leave over something they couldn't prove.
 
-The case is being built for a tribunal that doesn't exist. Nobody will ever read it. There is no hearing. You're polishing a closing speech for a court that has never once sat, and the judge you're waiting for is you, on the day you finally feel sure enough. For most people that day doesn't come.
+The case is being built for a tribunal that doesn't exist. You're polishing a closing speech for a court that has never once sat, and the judge you're waiting for is you, on the day you finally feel sure enough. For most people that day doesn't come.
+
+You've walked out of a cinema halfway through without a certificate proving the film was bad.
+
+::: ask
+Ask yourself: am I waiting for proof, or for permission?
+:::
 
 ::: pull
 You don't need to prove harm to be allowed to act. **"I don't want this" is a complete reason**, for a relationship, a job, a friendship, a church, or a Tuesday.
 :::
 
-That's rule one from [This book in the wrong hands](ch:this-book-in-the-wrong-hands), arriving with forty-eight chapters behind it. You've spent most of a book learning what evidence is. The conclusion is not that you need more of it before you're allowed to want what you want.
+That's rule one from [This book in the wrong hands](ch:this-book-in-the-wrong-hands). You've spent most of a book learning what evidence is, and a toll booth was never part of the deal.
 
 ## Proof is for accusations
 
@@ -53,7 +55,7 @@ The decision sentence has a limit, and it runs the other way. You need no eviden
 
 ## The four combinations, all legitimate
 
-**Sure it's harmful, and you leave.** The expected case, and the least common.
+**Sure it's harmful, and you leave.** The case people picture, and the least common.
 
 **Sure it's harmful, and you stay, for now.** Children, money, timing, immigration, a plan that isn't ready, or love, which is a real reason even when it isn't a sufficient one. Staying with your eyes open is a different situation from staying because you can't see. It has a plan attached, a threshold that would change it, and someone outside who knows.
 
@@ -65,17 +67,17 @@ The decision sentence has a limit, and it runs the other way. You need no eviden
 
 **Assessment** needs evidence, alternatives, patterns, time, and other people to check it against. It's slow, and it's what this book has been teaching.
 
-**Decision** needs something else entirely: what you want, what you can bear, what it costs, what you'd need in order to go, and who would help. Evidence informs it. Evidence doesn't make it.
+**Decision** needs something else entirely: what you want, what you can bear, what it costs, what you'd need in order to go, and who would help. Evidence feeds the decision. You sign it.
 
 ## How to decide when you're not sure
 
-Most real decisions get made in the middle of the dial, at 40 or 60 per cent, which is exactly where nobody has written you any instructions. Three ideas do most of the work.
+Most real decisions get made in the middle of the scale, at 40 or 60 per cent, which is exactly where nobody has written you any instructions. Three ideas do most of the work.
 
 ### Windows and walls
 
 Some decisions are windows. You open one, it's too cold, you shut it again. A weekend at your sister's. Muting the group chat. Seeing a counsellor on your own. Opening a bank account in your name. Skipping one family dinner. Saying no to one thing and watching what it costs.
 
-Some decisions are walls. Once one's knocked through, it stays knocked through. Telling his whole family at the christening. Posting about it. Moving in together, signing a joint mortgage, having a baby, quitting with nothing lined up.
+Some decisions are walls. Once one's knocked through, it stays knocked through. Telling the whole family at the wedding. Posting about it. Moving in together, signing a joint mortgage, having a baby, quitting with nothing lined up.
 
 Windows can be opened on a lean. Walls deserve more evidence, or more preparation, or both. Most people get them the wrong way round. They treat a weekend at their sister's like emigrating, and sign a joint mortgage like it's a library book.
 
@@ -83,9 +85,9 @@ Waiting belongs on the list too. Another year of waiting for the thermometer is 
 
 ### Small safe experiments
 
-When you can't tell, change one small thing in your own life and watch what happens. See your friends every week for a month. Keep one evening a week for yourself. Take the overtime you'd been turning down because it caused a row. None of these is a trap set for someone. They're changes you were allowed to make anyway, and the response is information.
+When you can't tell, change one small thing in your own life and watch what happens. See your friends every week for a month. Keep one evening a week for yourself. Take the overtime you'd been turning down because it caused a row, and see whether the row comes. None of these is a trap set for someone. They're changes you were allowed to make anyway, and the response is information.
 
-A good experiment is small, reversible and yours: you'd be glad you did it even if the answer turned out boring. [The cost of "no"](ch:the-cost-of-no) shows how to read the price of a small refusal, and [The naming test](ch:the-naming-test) is the version with words.
+A good experiment is small, and it's yours: you'd be glad you ran it even if the answer turned out boring. [The cost of "no"](ch:the-cost-of-no) shows how to read the price of a small refusal, and [The naming test](ch:the-naming-test) is the version with words.
 
 ::: warn Before any experiment
 Only experiment where [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) came back clear. If a small change in your own life could get you hurt, that is the answer, and the next step is [When weighing stops](ch:when-weighing-stops). Some steps, like a bank account in your own name, belong to safety planning. Take them quietly, whatever you currently believe.
@@ -102,16 +104,16 @@ Size the response to two things: how sure you are, and what it costs to be wrong
 - If you're sure, or you simply don't want this any more → You can take the wall. Prepare it properly, with someone outside who knows.
 :::
 
-The last line has two ways in on purpose. Certainty is one route to a big decision. Not wanting it any more is the other, and it's every bit as valid.
+The last line has two ways in on purpose. Certainty is one route to a big decision. Not wanting it any more is the other.
 
 ## The two sentences, used
 
 ::: scene
 *Made up, but you've met these people.*
 
-Rasmus has spent eight months deciding whether Oona's jokes are contempt. At her work dinners she tells the story of him getting lost in IKEA, every time, and the table howls, and on the drive home he feels about four foot tall.
+Jason has spent eight months deciding whether Erin's jokes are contempt. At her work dinners she tells the story of him getting lost in IKEA, every time, and the table howls, and on the drive home he feels about four foot tall.
 
-He's read half this book trying to reach a verdict. Cruel, or a woman with exactly one good anecdote?
+He's read the chapters on intent and on patterns and still can't land it. Cruel, or a woman with exactly one good anecdote?
 
 One Sunday he writes the two sentences instead.
 
@@ -119,11 +121,13 @@ One Sunday he writes the two sentences instead.
 
 *"What I'm going to do is skip her work dinners until spring and see a counsellor on my own, because I'm tired of the drive home."*
 
-Both steps are windows. Neither needs Oona to be guilty.
+He tells her plainly. She's hurt, then asks, "Is this about IKEA?"
 
-He tells her plainly. She's hurt, then asks, "Is this about IKEA?" He says yes. She goes quiet, and says she thought he found it funny.
+"Yes."
 
-Two months on, he still doesn't know what she meant. He knows he likes his Thursdays, and that what she does next will fill in the first sentence better than eight months of wondering did.
+She goes quiet. Then: "I thought you found it funny."
+
+In March her firm has its spring dinner. She hasn't said whether she'll tell the story. He hasn't said whether he's coming. They're both being very casual about the calendar.
 :::
 
 ## Welded or separate
@@ -135,6 +139,7 @@ Before you look: is each of these one question doing its own job, or two questio
 - "I think it's about 50/50, and I'm going to stay at my sister's for a fortnight." || Separate. A middling belief and a window.
 - "If I start seeing my friends again, that means I've decided he's controlling." || Welded, backwards. What you do isn't a ruling on what he is.
 - "I'm sure she's been lying, and I'm staying until the kids finish school. My brother knows the plan." || Separate. Eyes open, with a threshold and a witness.
+- You've lain awake all week over whether you're "allowed" to leave. What do you ask yourself? || Am I waiting for proof, or for permission? Then write the two sentences.
 - "I don't have enough evidence to stop going to my dad's every Sunday." || Welded. Sunday lunch isn't a courtroom.
 - "I don't want this any more. I can't prove anything and I don't need to." || Separate, and complete.
 - "I'm leaving, so I'm telling everyone she's a narcissist." || Separate questions, wrong standard. Leaving needs no proof. The label does.
@@ -145,7 +150,7 @@ If someone tells you that you can't leave, step back or say no until you've prov
 :::
 
 ::: try Try it in three minutes
-Write the two sentences about whatever is on your mind. Then look at the second one and label it: window or wall? If it's a wall, write one thing you'd need in place first. If you couldn't write the second sentence until the first one reached certainty, you've found the trap, and it's the thing that has been keeping you in place.
+Write the two sentences about whatever is on your mind. Then look at the second one and label it: window or wall? If it's a wall, write one thing you'd need in place first. If you couldn't write the second sentence until the first one reached certainty, you've found what has been keeping you in place.
 :::
 
 Sometimes the first sentence never fills in, however long you wait, because nobody who's left can or will tell you. That's the next chapter: [When you can't ever know](ch:when-you-cant-ever-know).
@@ -156,9 +161,9 @@ question: How do I get closure when I'll never know the truth about what happene
 seo: How to get closure when you'll never know the truth
 short: When you'll never know the truth, because the person is gone, would lie, or the only record is memory, closure comes from settling your own position instead. Say "I don't know, and here's how I'm going to live anyway," then write down what you'll stop checking and which explanation you'll act on. Reopen it if real news arrives.
 ---
-Suppose the answer arrived tonight. An envelope on the mat: *Yes, he meant it.* Or *No, she never did.* What would you do differently tomorrow?
+Suppose the answer arrived tonight. An envelope on the doormat: *Yes, he meant it.* Or *No, she never did.* What would you do differently tomorrow?
 
-Most people, asked honestly, say: nothing much. The flat stays the flat. The divorce stays done. The friend stays gone. So the question has stopped waiting for information, and started doing some other job.
+Most people, asked honestly, say: nothing much. The flat stays the flat. The divorce stays done. The friend stays gone. The question stopped needing information a while ago. It's doing some other job.
 
 Picture a browser tab you opened two years ago and never closed. You've stopped seeing it. It sits there among dozens of others, quietly eating memory, and every so often something starts playing audio and you can't find which tab it is. Closing it doesn't delete the page. You can open it again if anything new is ever published. Nearly nothing ever is.
 
@@ -170,7 +175,7 @@ Stop trying to settle the question, and settle your position instead. Say "I don
 
 Some questions never close. The person is dead, or gone, or unreachable, or would lie if asked. The records don't exist. The only two people who know are you and someone who will never tell you. You can weigh this for the rest of your life and the answer won't arrive, because there's nothing left to weigh it with.
 
-The usual suspects:
+The usual ones:
 
 - *Did he ever love me, or was it all an act?*
 - *Was she cheating the whole time, or only at the end?*
@@ -191,6 +196,10 @@ It also protects you from a verdict you don't want. If you never conclude, you n
 The demand for certainty is often a form of attachment. Ask what would have to be true for you to stop needing to know. The answer is rarely a fact.
 :::
 
+::: ask
+Ask yourself: what would I have to accept if this tab closed?
+:::
+
 ## Check it's really closed
 
 Not every open question is a dead one. Before you close anything, check whether there's still a source.
@@ -207,29 +216,23 @@ If every box is empty, the question is closed in practice, whatever it feels lik
 
 ## Closing without a verdict
 
-The move is to stop trying to settle the question and settle *your position* instead. They're different, and only one of them is available.
-
-The sentence is short. *"I don't know, and here is how I am going to live anyway."*
+Your position is the part you can settle. The sentence is short. *"I don't know, and here is how I am going to live anyway."*
 
 Say it about the specific question. Then write the second half properly, as behaviour rather than feeling. *I'm not going to contact him. I'm going to assume the middle explanation and act on it. I'm not going to relitigate this with my sister.* Your sister has heard this question more often than her own name, and she'll take the news well.
 
-The middle explanation is the one that needs nobody to be a saint or a monster. He meant some of it and not the rest. She was unhappy for a long time before she did anything about it. You won't know it's true. You'll know it's livable, and it's usually the likeliest thing on the shelf.
+The middle explanation is the one that needs nobody to be a saint or a monster. He meant some of it and not the rest. She was unhappy for a long time before she did anything about it. You won't know it's true. You'll know it's livable, and it's usually the likeliest one.
 
-You can revise it later if something arrives. Nearly nothing ever arrives.
-
-::: handle
-Close the tab without a verdict.
-:::
-
-## The vocabulary of the middle
+You can revise it later if something real arrives.
 
 ::: aside
 See also: [The Loop](https://noblefathercreations.com/loop), which cites this vocabulary by name.
 :::
 
-Most people own two words for belief, *definitely* and *definitely not*, and everything in between gets shoved into whichever is nearer. That's a language problem, and it produces false verdicts constantly.
+## The vocabulary of the middle
 
-The middle register is where nearly all adult judgment actually lives:
+Most of us own two words for belief, *definitely* and *definitely not*, and everything in between gets shoved into whichever is nearer. The result is a false verdict with a confident face.
+
+The middle register is where nearly all adult judgement actually lives:
 
 - *Probably.* More likely than not, and I'm acting on it.
 - *Plausibly.* It fits, but so do other things.
@@ -237,7 +240,7 @@ The middle register is where nearly all adult judgment actually lives:
 - *I don't know.* A complete answer, and no admission of failure.
 - *It doesn't matter enough to resolve.* The most underused sentence available. Some questions aren't worth the years.
 
-None of these is weaker than certainty. Each is more accurate, and a person who can say them holds far more precise beliefs than someone whose only two settings are conviction and denial.
+Each of these is more accurate than certainty, and a person who can say them holds far more precise beliefs than someone with two settings, conviction and denial.
 
 ## Pick the word
 
@@ -245,6 +248,7 @@ Before you look: which word from the middle fits each of these?
 
 ::: sort
 - One hotel receipt, from a city he swore he'd never been to. Nothing else, ever. || *Plausibly.* It fits an affair. It also fits a lie about something smaller.
+- It's one in the morning and you're rereading the same old messages for the fifth time this month. What do you ask yourself? || What would I have to accept if this tab closed?
 - Your mother died before you could ask whether she knew Dad was gambling the savings. She changed the subject every time money came up. || *I lean that way.* Real information, held honestly, with no confession to confirm it.
 - Your ex says he was faithful for the first five years. He also lied about the last two. || *I don't know.* His word is the only source, and the source has a record.
 - Whether your school friend dropped you because of your divorce, or because she was moving abroad anyway. || *It doesn't matter enough to resolve.* The friendship ended either way.
@@ -260,19 +264,23 @@ Yes. An apology can help, but it's one possible ingredient, and the one you cont
 ::: scene
 *Made up, but you've met these people.*
 
-Beatriz's ex-husband moved to Valencia two years ago and blocked everyone, including their dog's vet. She still doesn't know when the affair started. Year two of the marriage, or year nine?
+Bianca's ex-husband moved to Valencia two years ago and blocked everyone, including their dog's vet. She still doesn't know when the affair started. Year two of the marriage, or year nine?
 
-She checks his sister's Instagram about twice a week. She's asked three mutual friends, one of them twice. Her own sister now says "Valencia?" whenever Beatriz takes a breath, to save time.
+She checks his sister's Instagram about twice a week. She's asked three mutual friends, one of them twice. Her own sister now says "Valencia?" whenever Bianca takes a breath, to save time.
 
-She runs the check. Nobody left would tell her the truth. No record. Nothing new in a year. She wouldn't believe him if he rang. And the answer would change nothing: the house is sold, and she likes the flat.
+Tonight she runs the check. Nobody left would tell her the truth. No record. Nothing new in a year. She wouldn't believe him if he rang. And the answer would change nothing: the house is sold, and she likes the flat.
 
-So she writes it down. *"I don't know when it started, and here's how I'm going to live anyway. I'll assume the marriage was mostly real and ended badly. I'll mute his sister. I won't ask Joaquin again. I'll tell my sister the subject is closed, and mean it."*
+So she writes it down. *"I don't know when it started, and here's how I'm going to live anyway. I'll assume the marriage was mostly real and ended badly. I'll mute his sister. I won't ask Joe again. I'll tell my sister the subject is closed, and mean it."*
 
-Six months later his sister posts something big. Beatriz hears about it from a friend, a week late, and realises she never looked.
+She sticks it to the fridge. She mutes the sister. Her phone buzzes, a friend.
+
+*Did you see what his sister just posted?*
+
+Bianca looks at the fridge.
 :::
 
 ::: warn When someone else closes the question for you
-This chapter is for questions with no source left. A partner who's right there and won't answer a direct question isn't an unknowable. The refusal is an answer of its own. If someone tells you "you'll never know what really happened, so let it go" about something they could simply tell you, they're closing a tab on your screen.
+This chapter is for questions with no source left. A partner who's right there and won't answer a direct question isn't an unknowable. The refusal is an answer of its own. If someone tells you "you'll never know what really happened, so let it go" about something they could simply tell you, they're ending your questions for you.
 
 If someone uses this chapter to stop you asking about something happening now, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). And "will they hurt me?" is never a question to sit with. Go to [When weighing stops](ch:when-weighing-stops).
 :::
@@ -281,7 +289,7 @@ If someone uses this chapter to stop you asking about something happening now, r
 
 People expect closing without a verdict to feel like defeat. It usually feels like putting something heavy down.
 
-The weight was never the not-knowing. It was the obligation to keep working on it: the file, the timeline, the permanent pending state. Setting that obligation down is available to you today, and it doesn't need anyone's permission, including your own past self's.
+The weight is the obligation to keep working on it: the checking, the timeline, the permanent pending state. Setting that obligation down is available to you today, and it doesn't need anyone's permission, including your own past self's.
 
 ::: try Try it tonight
 Pick the one question you keep reopening. Write *"I don't know, and here's how I'm going to live anyway,"* and underneath it three behaviours: one thing you'll stop checking, one person you'll stop asking, one explanation you'll act on. Date it. If there's a real tab, profile or thread you keep going back to, mute or close it before you put the pen down.
@@ -295,14 +303,15 @@ question: How do I stop second-guessing myself and find out whether my judgement
 seo: How to stop second-guessing yourself: keep a track record
 short: To stop second-guessing yourself about people, keep a track record. Each time you reach a real conclusion, write the call, how sure you are, and what would prove you wrong. Months later, add what happened. After ten entries you'll see your tilt, where you run hot and where you run soft, and you can correct for it.
 ---
-This is the only mechanism in the book that keeps improving after you finish reading it, and it takes about a minute a month.
+A logbook takes about a minute a month, and it gets more useful every month you keep it.
 
 Picture a betting shop. You write the slip, hand it over, and the race runs. What the bookmaker will never do is take your slip after the horses have crossed the line. Your memory will. It takes bets after every race, lets you pick the winner, and then tells you you're a natural. That's [hindsight bias](ch:the-biases-in-everyone), and it's why almost nobody knows how good their judgement is. The record keeps getting rewritten after the fact, usually in their favour, and for some people always against them.
 
 The fix is boring, and it works. Write the slip first.
 
-::: handle
-Write the call before you learn the answer.
+::: tool THE LOGBOOK
+When you catch yourself saying "I knew it", or "I'm always wrong about people".
+Ask yourself: did I write the call down before I knew how it ended?
 :::
 
 ## What is a track record?
@@ -311,7 +320,7 @@ A track record is a written list of the calls you've made about people: what you
 
 Calibration, in the literal sense, means checking predictions against outcomes. The question is whether your *confidence* was right. A person who's certain and correct half the time is badly calibrated. A person who says "probably" and is right about seventy per cent of the time is very well calibrated, and far more useful to themselves.
 
-Experts don't get this for free. Philip Tetlock spent years collecting forecasts from political experts and found them seriously overconfident. In his own summary, events they called 90 per cent likely happened more like 70 per cent of the time. In the forecasting tournament that came later, Barbara Mellers, Tetlock and their colleagues found that training in probability, working in teams, and grouping the best forecasters together all improved both accuracy and calibration. The whole tournament ran on a score kept for every single forecast.
+Experts don't get this for free. Philip Tetlock spent years collecting forecasts from political experts and found them seriously overconfident: events they called near-certain failed to happen far more often than near-certain allows. In the forecasting tournament that came later, Barbara Mellers, Tetlock and their colleagues found that training in probability, working in teams, and grouping the best forecasters together all improved accuracy. The whole tournament ran on a score kept for every single forecast.
 
 ## The logbook
 
@@ -343,7 +352,7 @@ Now read down the last column, because that's where the tilt lives. This person 
 
 ## What you'll find
 
-After eight or ten entries, a direction appears. Almost everyone has one, and almost nobody knows theirs before they measure.
+After eight or ten entries, a direction appears. Almost everyone has one, and almost nobody knows theirs before they measure. It's like hearing your own voice on a recording: it was always there, and everyone else already knew.
 
 - *I run hot on people who remind me of my father.*
 - *I'm consistently too generous to people who are charming to me.*
@@ -352,34 +361,35 @@ After eight or ten entries, a direction appears. Almost everyone has one, and al
 - *I'm right about the behaviour and wrong about the reason, nearly every time.*
 
 ::: pull
-Knowing your own tilt is worth more than any test in this book, because it applies to every judgement you'll ever make and it corrects in real time. If you know you run twenty per cent hot in one direction, you can simply subtract it.
+Your tilt applies to every judgement you'll ever make, and it corrects in real time. If you know you run twenty per cent hot in one direction, you can simply subtract it.
 :::
 
 ## How do I stop second-guessing myself?
 
 Move the argument out of your head and onto paper. Write each call, how sure you are and what would prove you wrong, then check back in a few months. After ten entries you'll know whether your doubts are earned. Second-guessing feeds on a record nobody kept. A kept one gives the doubt something real to argue with.
 
-## Two things this is not
+## Two ways to misuse it
 
-**A scorecard for self-punishment.** The entries where you were wrong are the valuable ones. They're the only ones carrying new information. A record that makes you feel bad is being read wrong.
+**As a scorecard for self-punishment.** The entries where you were wrong are the valuable ones. They're the only ones carrying new information. A record that makes you feel bad is being read wrong.
 
-**A reason to distrust yourself.** Plenty of people find they're right more often than they feared, and some find that their first read was better than the one they argued themselves into. That's worth knowing too, and it's the opposite of the lesson people fear this book is teaching.
+**As a reason to distrust yourself.** Plenty of people find they're right more often than they feared, and some find that their first read was better than the one they argued themselves into. That's worth knowing too, and it's the opposite of the lesson people fear this book is teaching.
 
 ## The hardest part
 
 Writing the third line honestly, *what would show me wrong*, before you know the answer.
 
-If you can't name anything that would change your mind, you haven't made a judgement. You've adopted a position, and [The file that builds itself](ch:the-file-that-builds-itself) already explained what that costs. Writing that line at the moment of conclusion, while it's genuinely open, is the single most disciplined thing in this book, and it takes eight seconds.
+If you can't name anything that would change your mind, what you have is a position, and [The file that builds itself](ch:the-file-that-builds-itself) already explained what that costs. Writing that line at the moment of conclusion, while it's genuinely open, takes eight seconds.
 
 ## Fix the slip
 
 Before you look: what's missing or broken in each entry?
 
 ::: sort
-- "He's bad news." || No percentage, and nothing that would show you wrong. A mood holding a pen.
 - "She's lying about the overtime. 95%. Nothing would change my mind." || The third line gives it away. That's a position wearing a percentage.
-- "My sister's husband is controlling. 60%. If she still comes on the girls' weekend in May." || Complete. Check it in June.
+- "He's bad news." || No percentage, and nothing that would show you wrong. A mood holding a pen.
 - Written in September about something you thought in March: "Knew it all along. 90%." || A slip filled in after the race. Hindsight wins every bet it places.
+- "My sister's husband is controlling. 60%. If she still comes on the girls' weekend in May." || Complete. Check it in June.
+- You hear yourself say "I knew it." What do you ask? || Did I write the call down before I knew how it ended?
 - "My neighbour hates me. 70%. If she waves back after I fix the fence. Happened: she waved, and brought round a cake." || Complete, and wrong. That's the useful kind.
 :::
 
@@ -388,17 +398,17 @@ Before you look: what's missing or broken in each entry?
 ::: scene
 *Made up, but you've met these people.*
 
-Thandiwe starts a logbook after her divorce, mostly because her counsellor wouldn't stop suggesting it. By the following October she has eleven entries.
+Tasha's second date with Dave ends at the bus stop. He asks for a third, she says no, and watches his face. "No worries, another time," he says, and means it.
 
-She reads down the last column on the bus. The manager she was sure hated her: wrong. The neighbour she thought was nosy: wrong, just lonely. Her cousin's boyfriend, whom she'd called controlling at 55%: right. He's gone, and the cousin is back at family dinners.
+On the bus home she opens the logbook and adds it to his line. The percentage stays where it was.
 
-Then the pattern, plain as a receipt. Three entries about charming men, all marked "fine, just friendly" at 80% or higher. All three wrong. One borrowed money and vanished. One sulked for a week when she cancelled a date.
+The logbook was her counsellor's idea, after the divorce, and Tasha started it mostly to make her counsellor stop suggesting it. By October there were eleven entries. Down the last column: the manager she was sure hated her, wrong. The neighbour she thought was nosy, wrong, just lonely. Her cousin's boyfriend, called controlling at 55%: right. He's gone, and the cousin is back at family dinners.
 
-In November she meets Desmond at a friend's birthday. He's funny, attentive, and asks for her number before the cake comes out. Her gut says 85%, lovely.
+Then the pattern. Three entries about charming men, all marked "fine, just friendly" at 80% or higher. All three wrong. One borrowed money and vanished. One sulked for a week when she cancelled a date.
 
-She writes it down, knocks off twenty points for charm, and decides to watch what happens at the first no.
+In November she met Dave at a friend's birthday. He was funny, attentive, and asked for her number before the cake came out. Her gut said 85%, lovely.
 
-She turns down a second date that weekend. He says, "No worries, another time," and means it. She adds that to the line.
+She wrote it down, knocked twenty points off for charm, and picked the first no as the test.
 :::
 
 ## The floor
@@ -422,7 +432,7 @@ question: Why am I suddenly so sure about everything? Am I seeing clearly, or be
 seo: Is it paranoia if you're right? Certainty as a red flag
 short: Certainty as a tell means treating a total sense of clarity as a warning sign. It isn't paranoia, and you're probably right about what you escaped. But people who've just left one controlling belief system are prime recruits for the next. So check the shape: does it explain everything, survive every fact, punish doubt, and grow surer without new evidence?
 ---
-Here is the failure mode that catches people who have just done everything right.
+This catches people who've just done everything right.
 
 Someone leaves a coercive relationship, or a controlling church, or a family that was rewriting reality on them. They've learned to see. They arrive on the other side carrying one enormous, correct realisation: *I was lied to, comprehensively, for years, and everyone around me went along with it.*
 
@@ -436,9 +446,11 @@ Because they have three things at once that almost nobody has together. They've 
 
 Any framework offering a new total explanation is landing on prepared ground. It doesn't have to be true. It only has to explain everything and welcome them.
 
-The social psychologist Michael Hogg has built a theory around a version of this. His uncertainty-identity theory proposes that when people feel uncertain about who they are, after social upheaval or a personal upheaval, they're drawn to groups with a clear, distinctive identity, firm rules for how to behave, and strong, directive leaders. The more uncertain the person, the more appealing the extreme version. A divorce or an escape leaves a self about as uncertain as it gets.
+The social psychologist Michael Hogg has built a theory around a version of this. His uncertainty-identity theory proposes that when people feel uncertain about who they are, after social upheaval or a personal upheaval, they're drawn to groups with a clear, distinctive identity, firm rules for how to behave, and strong, directive leaders.
 
-This is how someone who escapes a high-control church joins a high-control political movement. How a person who leaves a coercive marriage ends up inside a conspiracy that explains every institution at once. How someone who correctly identified one manipulator concludes that everyone is manipulating, which is the same blindness with the polarity reversed.
+The more uncertain the person, the more appealing the extreme version. A divorce or an escape can leave a self very uncertain.
+
+It's how someone who escapes a high-control church joins a high-control political movement, how a person who leaves a coercive marriage ends up inside a conspiracy that explains every institution at once, and how someone who correctly spotted one manipulator decides everyone is one, which is the same blindness with the polarity reversed.
 
 Picture a funnel. Whatever you pour in at the top, the same thing comes out of the spout. A job loss, a rude waiter, a sister who doesn't text back, an election: pour it in, and out comes *narcissists*, or *the elites*, or *women these days*, or *the system*. A good explanation works like a sieve. Some things go through, some don't, and some get stuck and make you think. A funnel never gets stuck, which is how you know you're holding one.
 
@@ -457,20 +469,20 @@ Don't ask **is this true?** Ask **what shape is this?**
 :::
 
 1. **It explains everything.** Total coverage, no remainder. Real explanations have edges and unexplained bits. If it accounts for your ex, your boss, your back pain and the price of eggs, it's a funnel.
-2. **Nothing could prove it wrong.** Unfalsifiable claims presented as findings. Every counter-example becomes more proof: "Of course he was kind that week. That's what they do." Nobody seems to notice this is a problem. Often there's a doctrine you're not allowed to question at all, which the Decoder calls [sacred science](/playbook/sacred-science).
+2. **Nothing could prove it wrong.** Unfalsifiable claims presented as findings. Every counter-example becomes more proof: "Of course he was kind that week. That's what they do." Often there's a doctrine you're not allowed to question at all, which the Decoder calls [sacred science](/playbook/sacred-science).
 3. **Doubt costs you.** Disagreement gets reframed as naivety or complicity. You're asleep, or compromised, or still under the spell. There's a question you can't ask without losing your standing, and a stock phrase that ends the conversation when you try ([thought-stopping clichés](/playbook/thought-stopping-clich-s)).
 4. **The world splits clean.** Those who see, and those who don't. A special vocabulary marks who's in ([loaded language](/playbook/loaded-language)), and the people outside stop counting as people worth hearing.
 5. **Certainty climbs faster than evidence.** Confidence rises with exposure, not with information. And it's always urgent: there's a reason this must be understood now, and always a next level, a deeper course, a further truth ([manufactured urgency](/playbook/manufactured-urgency)).
 
-::: handle
-Check the shape, not the content.
+::: ask
+Ask yourself: what would this explanation have to get wrong before I'd drop it?
 :::
 
 ::: aside
 See also: [The Loop](https://noblefathercreations.com/loop), which cites this chapter twice as the foundation for its own argument about certainty.
 :::
 
-Read that list twice, because it's the same list this library uses for high-control religion, for coercive relationships and for institutions. The shape is the finding. That's the whole thesis of the Fractal, arriving here as self-defence.
+Read that list twice, because it's the same list this library uses for high-control religion, for coercive relationships and for institutions. That's the Fractal's whole argument, arriving here as self-defence.
 
 ## The check, run three times
 
@@ -494,14 +506,14 @@ If you're a man coming out of something like this, [The manosphere will offer to
 
 ## Apply it to this book
 
-This book fails several of those tests deliberately, and you should check.
+Run the five points on this book too, and check the sums.
 
-It doesn't explain everything: [When you can't ever know](ch:when-you-cant-ever-know) is an admission that some things never resolve. It states what would change its mind, in [The limits of this instrument](ch:limits). It expects to be wrong about individual readers, and says so. Disagreeing with it doesn't mean you're still captured. It may just mean the book is wrong.
+It doesn't explain everything: [When you can't ever know](ch:when-you-cant-ever-know) admits that some things never resolve. It states what would change its mind, in [The limits of this instrument](ch:limits). It expects to be wrong about individual readers, and says so. Disagreeing with it doesn't mean you're still captured. It may just mean the book is wrong.
 
 If you ever notice these chapters producing the feeling of total clarity, that you now understand people and the fog has lifted for good, that feeling is the thing this chapter is warning you about. It doesn't become safe because the framework happens to be this one.
 
 ::: pull
-Treat your own rising certainty as a signal to **slow down**, not as a sign of progress. That instruction is the most portable thing in this book, and it'll still be working long after you've forgotten the tests.
+When your own certainty starts climbing, **slow down.** It works on every framework, this book's included, long after you've forgotten the tests.
 :::
 
 ## Spot the funnel
@@ -511,6 +523,7 @@ Before you look: which point of the shape check does each line fail? Some fail m
 ::: sort
 - "Once you see it, you'll see it everywhere." || Point 1. Seeing it everywhere is the funnel working.
 - "The fact that you're defending her proves how deep the conditioning goes." || Points 2 and 3. Your disagreement just became evidence against you.
+- It's been three weeks, and every conversation now ends in the same explanation. What do you ask yourself? || What would this explanation have to get wrong before I'd drop it?
 - "People who leave this group always end up back with their abusers." || Point 3, with a threat attached. Leaving now costs your future.
 - "There are two kinds of people: those who've done the work and those who haven't." || Point 4. A clean split.
 - "I've been reading this forum for three weeks and I've never been so sure of anything." || Point 5. Three weeks of reading, and the certainty grew faster than the facts.
@@ -528,17 +541,15 @@ A man who calls every new neighbour a criminal will eventually be right about on
 ::: scene
 *Made up, but you've met these people.*
 
-Ifeoma left her husband in January, after six years of him checking her phone and telling her she imagined things. By March she's found an online recovery group run by a coach called Sage.
+The message from Crystal arrives forty minutes after Irene is removed from the group chat. "If you choose denial, I can't help you. Most women who leave this group go back to their abusers."
 
-It's wonderful at first. They believe her within a minute. Then the explanations widen. Her mother is a narcissist too. So is her manager. Her best friend, who asked whether she'd been sleeping, is a "flying monkey." Doubting any of this means you're "still trauma bonded." The paid tier, Level Two: Total Clarity, starts Friday.
+Irene reads it twice, standing in the kitchen with her coat still on. Then she gets out the receipt she did her sums on this morning.
 
-She runs the check on the back of a receipt. Explains everything: yes. Can't be wrong: yes. Doubt costs: she's about to find out. Clean split: the healed and the bonded. Urgency: Friday.
+She left her husband in January, after six years of him checking her phone and telling her she imagined things. By March she'd found an online recovery group run by a coach called Crystal. It was wonderful at first. They believed her within a minute. Then the explanations widened. Her mother was a narcissist too. So was her manager. Her best friend, who'd asked whether she'd been sleeping, was a "flying monkey." Doubting any of it meant you were "still trauma bonded." The paid tier, Level Two: Total Clarity, started Friday.
 
-So she posts one honest line. "I'm not sure my manager is a narcissist. I think she's just stressed."
+The receipt said: explains everything, yes. Can't be wrong, yes. Doubt costs, she'd just found out. Clean split, the healed and the bonded. Urgency, Friday. It was the same [isolation](/playbook/isolation) and the same doubt-is-betrayal rule her marriage had run on, now with a payment page.
 
-Within the hour Sage has removed her from the group chat and messaged her privately: "If you choose denial, I can't help you. Most women who leave this group go back to their abusers."
-
-Yes, it was manipulation: the same [isolation](/playbook/isolation) and the same doubt-is-betrayal rule her marriage ran on, now with a payment page.
+The line that got her removed was one sentence long. "I'm not sure my manager is a narcissist. I think she's just stressed."
 :::
 
 Most survivor groups are nothing like this, and many are the reason people get out. The test from [Who benefits from your verdict](ch:who-benefits-from-your-verdict) sorts them: can you say an inconvenient thing and still belong?
@@ -575,9 +586,9 @@ short: Yes, a manipulative person can change, but rarely fast and never because 
 ---
 Yes, people can change. Most of the people who promise to, don't. Both are true, and you need both, because either one on its own will hurt you.
 
-"People never change" is a funnel. It explains every ex and lets you stop looking. "He's changed completely" is a funnel too, usually poured on the third night of a very good apology. The calendar is the only thing that sorts them.
+"People never change" is a funnel. It explains every ex and lets you stop looking. "He's changed completely" (or she has) is a funnel too, usually poured on the third night of a very good apology. The calendar is the only thing that sorts them.
 
-Picture a home makeover show. The reveal: cushions plumped, a candle lit, the family crying in the doorway. Nobody films the same house in February, after three months of the heating on, when you find out whether the boiler was fixed or only painted. Performed change is the reveal. Real change is February.
+Picture a home makeover show. The reveal: cushions plumped, a candle lit, the family crying in the doorway. Nobody films the same house in February, after three months of the heating on, when you find out whether the boiler was fixed or only painted.
 
 ## Can a manipulative person change?
 
@@ -607,8 +618,8 @@ Here's what real and performed change tend to look like at one, six and twelve m
 
 The month-one counterfeit has Decoder pages. Promises of a future that never gets built are [future faking](/playbook/future-faking). Sudden sweetness just as you pull away is [relief bait](/playbook/hoovering-relief-bait). "That's all in the past now" is an [accountability reset](/playbook/accountability-reset). And if the whole thing runs on a loop, warm then cold then warm again, that's the [idealise-devalue-discard cycle](/playbook/idealize-devalue-discard-cycle).
 
-::: handle
-Change is a pattern, not a promise.
+::: ask
+Ask yourself: is this change happening when nobody's watching?
 :::
 
 ## Why it takes months
@@ -619,9 +630,9 @@ The test that matters most is the situation that used to set it off. If he contr
 
 ## Whose project it is
 
-Real change has an owner, and it's them. If you're the one booking their therapy, reminding them of their goals, tracking their progress and grading their apologies, the change has become your project, and it will last exactly as long as you keep running it. A person who's changing doesn't need a supervisor. They need time, and they need you to stay free to leave while they use it.
+Real change has an owner, and it's them. If you're the one booking their therapy, reminding them of their goals, tracking their progress and grading their apologies, the change has become your project, and it will last exactly as long as you keep running it. A person who's really changing needs time, and needs you free to leave while they take it.
 
-Real change doesn't create a debt either. Even if every bit of it is genuine, you're allowed to decide it came too late for you. Their growth belongs to them. It doesn't arrive with an invoice. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) calls this "no bill."
+Even if every bit of the change is genuine, you're allowed to decide it came too late for you. Their growth belongs to them, and the invoice never arrives. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) calls this "no bill."
 
 ## Should I give them a second chance?
 
@@ -630,7 +641,7 @@ That's yours to decide, and you don't need anyone's permission, including this b
 This chapter won't tell you to go back, to stay, or to stay away. People reconcile and it works. People leave for good and that works. The audit is for seeing clearly whichever you choose, and [Assessment is not decision](ch:assessment-is-not-decision) explains why seeing and choosing are separate jobs. You can also watch month six from your own flat.
 
 ::: bridge longafter:if-you-go-back
-If you've gone back, or you're thinking about it, [If you go back](/longafter/if-you-go-back) in The Long After is written without judgment, for exactly that: what tends to be different about the leaving that lasts, and how to keep one door open.
+If you've gone back, or you're thinking about it, [If you go back](/longafter/if-you-go-back) in The Long After is written without judgement, for exactly that: what tends to be different about the leaving that lasts, and how to keep one door open.
 :::
 
 ## Real or performed
@@ -638,12 +649,13 @@ If you've gone back, or you're thinking about it, [If you go back](/longafter/if
 Before you look: which column of the audit does each one belong in?
 
 ::: sort
-- Week two: "I've been doing so much work on my attachment wound. When can I come home?" || Performed. Fluent vocabulary, and a deadline on you.
 - Month four: before you've said anything, he tells you he snapped at you on Tuesday, and what he'll do instead next time. || Real. Raising his own slip is the sign.
-- Month six: "I've changed. Why do you keep bringing up the past?" || Performed. The past just got wiped, and the change became a bill.
-- Month two: she books her own counselling, goes, and doesn't report back on every session for credit. || Real. Her project, no audience.
+- Week two: "I've been doing so much work on my attachment wound. When can I come home?" || Performed. Fluent vocabulary, and a deadline on you.
 - Month one: a weekend in Paris, a ring, and "I'm a completely different person." || Performed. The reveal, filmed well before February.
 - Month eleven: you say you're skipping his brother's wedding, and the evening stays completely normal. || Real. Your no got cheap.
+- Their apology is lovely, and nobody has watched them behave for a month. What do you ask yourself? || Is this change happening when nobody's watching?
+- Month six: "I've changed. Why do you keep bringing up the past?" || Performed. The past just got wiped, and the change became a bill.
+- Month two: she books her own counselling, goes, and doesn't report back on every session for credit. || Real. Her project, no audience.
 :::
 
 ## The audit, used twice
@@ -651,35 +663,45 @@ Before you look: which column of the audit does each one belong in?
 ::: scene
 *Made up, but you've met these people.*
 
-Zainab moved out in March. For three years Malik had decided what she spent, who she saw, and what she'd "really" meant.
+In July Malik takes out the note and reads it again. Three lines, written in April. Not one has moved.
 
-In April a letter arrives, four pages. He's in therapy. He understands his "control patterns" now. He's never felt so clear. Could they get coffee?
+He moved out in March. For three years Zainab had decided what he spent, who he saw, and what he'd "really" meant. In April a letter arrived, four pages. She was in therapy. She understood her "control patterns" now. She had never felt so clear. Could they get coffee?
 
-She agrees to one coffee a month and opens a private note: *Month 1, 6, 12. What would be different?* She writes three lines. *My money is mine. My friends aren't discussed. My no isn't punished.*
+He said yes to one coffee a month, and opened a private note: *Month 1, 6, 12. What would be different?* He wrote three lines. *My money is mine. My friends aren't discussed. My no isn't punished.*
 
-At the May coffee he says therapy is going "incredibly." At the June coffee she mentions she's seeing her old friend Priyanka again. He goes quiet, then says, "After all the work I've done, you're spending time with people who hate me?"
+At the May coffee she said therapy was going "incredibly." At the June coffee he mentioned he was seeing his old friend Priyanka again. Zainab went quiet, then said, "After all the work I've done, you're spending time with people who hate me?"
 
-In July his sister lets slip that he went to one session, in April. He's been ringing Zainab's colleagues to ask how she's "coping."
+It was the control again, run from across town: a [future](/playbook/future-faking) she described and never built, and sweetness timed to his leaving.
 
-She checks her note. Not one line has moved.
-
-Yes, it was manipulation: a [future](/playbook/future-faking) he described and never built, sweetness timed to her leaving, and the same control, now run from across town.
+Then her sister let slip that Zainab had gone to one session, in April. And that she'd been ringing Malik's colleagues to ask how he was "coping."
 :::
 
 ::: scene
 *Made up, but you've met these people.*
 
-Every time Cosmo brought his partner Lucian to his mother's, she found something. The haircut. The job. "Is he still doing that little website?"
+"Is he still doing that little website?"
 
-Last spring Cosmo named it, plainly. "Every visit you criticise Lucian, and he's started making excuses not to come." She cried, then got cross, then rang two days later. "I've been horrible to him. I don't know why. I'll stop."
+Aaron's mother asks it every visit, about Jamie, in front of Jamie. The haircut, the job, the website. Last spring Aaron finally says so, in her kitchen.
 
-Month one was stilted. She asked Lucian about his work in the voice of someone reading the terms and conditions aloud.
+"Every time we come, you find something wrong with him. He's started making excuses not to."
 
-Month five, she started a remark about his shoes, stopped halfway, and said, "No. Sorry. They're nice shoes."
+She cries, then gets cross. Two days later she rings.
 
-By Christmas nobody was tracking anything. On the drive home Lucian said, "Your mum asked about the website and actually listened to the answer." Cosmo realised he hadn't braced once all day.
+"I've been horrible to him. I don't know why. I'll stop."
 
-That's what real change tends to look like at twelve months. Boring, and a slightly better drive home.
+Month one, at the table, in the voice of someone reading the terms and conditions aloud: "So, Jamie. How's work?"
+
+Month five: "Your shoes are... no. Sorry. They're nice shoes."
+
+By Christmas nobody is counting.
+
+In the car, Jamie says, "Your mum asked about the website and actually listened to the answer."
+
+"Did she?"
+
+"She asked a follow-up question. I nearly pulled over."
+
+Aaron realises he hasn't braced once all day.
 :::
 
 ::: warn Before you wait and watch
