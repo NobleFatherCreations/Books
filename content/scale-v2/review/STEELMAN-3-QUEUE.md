@@ -8,3 +8,4 @@
 - 04-iv-a: Phil thumbs-up closing joke; 'most of the population, probably including you' jab; 'the friction is the danger' line in safety chapter
 - 04-iv-b: 'twice, in the shower'; 'smear campaign with a hand-picked sample'; Lorraine 'four staff' count; Carol case facts changed (mould->lift, 4->5 calls)
 - 04-iv-c: 'align' meeting line; 'her stomach still thinks every keen man is her ex' (controlling-ex case); 'podcast they call into'
+- polish: conflict-or-control 'What is coercive control?' answer is 74 words; trim to 60
