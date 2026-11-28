@@ -94,7 +94,7 @@ short: The Weighing is a free book about being right about people: how to tell m
 ---
 This is a book about being right about people, which is harder than being suspicious and harder than being nice.
 
-Most of us were handed one of two settings. Some people trust everyone until it costs them a decade. Others learned the vocabulary of manipulation last spring and have since diagnosed their partner, their mother, two coworkers and a barista who said "no worries" in a tone. Both settings get people hurt. Most of us have run both, sometimes in the same week. This book is about the middle setting, which takes more work than either.
+Most of us were handed one of two settings. Some people trust everyone until it costs them a decade. Others learned the vocabulary of manipulation last spring and have since diagnosed their partner, their mother, two coworkers and a barista who said "no worries" in a tone. Both settings get people hurt. You've probably run both, sometimes in the same week. This book is about the middle setting, which takes more work than either.
 
 ## What is The Weighing?
 

@@ -60,7 +60,7 @@ This is the newest layer, and the only one you installed yourself, at 1am, one v
 
 Now it fires on "phrases narcissists use" that turn out to be phrases everyone uses, like "I'm tired" and "Can we talk about this later?" You've said both this week. Possibly to the person you're worried about.
 
-The internet gave a lot of people the words for what happened to them. It also hands out other people's alarms for free. If the honest answer to "whose voice?" is an account with two million followers that has never met your husband, that's a layer-three alarm. It's the easiest one to turn down, because you can stop feeding it.
+The internet gave a lot of people the words for what happened to them. It also hands out other people's alarms for free. If the honest answer to "whose voice?" is an account with two million followers that has never met your partner, that's a layer-three alarm. It's the easiest one to turn down, because you can stop feeding it.
 
 ## Is it my trauma or a real red flag?
 
@@ -166,7 +166,7 @@ Yes, as a first reading. Your gut is fast pattern-matching on lots of small sign
 
 Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and it's fast.
 
-People who override that signal to be polite, or to avoid seeming paranoid, sometimes pay enormously for the courtesy. Smaller version: you've stayed at a party an hour longer than your gut wanted, because leaving felt rude, and spent that hour next to the man explaining crypto.
+Almost everyone has overridden that signal to be polite, or to avoid seeming paranoid, and sometimes it costs a lot. Smaller version: you've stayed at a party an hour longer than your gut wanted, because leaving felt rude, and spent that hour next to someone explaining crypto.
 
 ## Why the gut can't be the whole case
 
@@ -223,7 +223,7 @@ Decide before you tap.
 
 Trust it enough to look at what changed, and not enough to convict. A gut picking up real change can usually name it: new passwords, new hours, a story with gaps in it. A gut that names nothing, and gets louder at 2am, is more likely an alarm or anxiety. Behaviour you can describe beats a feeling you can't.
 
-Reading someone's "recently played" at 2am for evidence of a secret emotional life is a hobby. Most of us have read a playlist like a ransom note at least once. Why 2am readings run hot is in [The state you're judging from](ch:the-state-youre-judging-from). Why a suspicion keeps finding support once you start looking is in [The file that builds itself](ch:the-file-that-builds-itself).
+Reading someone's "recently played" at 2am for evidence of a secret emotional life is a hobby. You've probably read a playlist like a ransom note at least once. Why 2am readings run hot is in [The state you're judging from](ch:the-state-youre-judging-from). Why a suspicion keeps finding support once you start looking is in [The file that builds itself](ch:the-file-that-builds-itself).
 
 ## When the gut was right
 
@@ -248,7 +248,7 @@ The move he made when she said no has a page in the Decoder: [guilt-tripping](/p
 Dread you can't explain is still worth acting on **for safety**. If you can't name why you don't want to get in the car, don't get in the car.
 
 ::: warn This overrides everything above
-You do not need to justify a decision that costs you an inconvenience and might cost you everything else.
+You do not need to justify a decision that costs you an inconvenience when the other choice might cost you everything.
 :::
 
 The distinction is between *protecting yourself*, which needs no evidence at all, and *concluding something about a person*, which does. You can decline the lift and hold the question open. Those aren't in conflict, and confusing them is why people either ignore their instincts or convict on them.
@@ -336,7 +336,7 @@ That matters for how you use this book. Most of it says *gather more information
 
 Attachment panic fires on distance: a slow reply, a quiet evening, vague plans. It asks for contact, and contact calms it until the next gap. Intuition fires on behaviour, such as a story that changed or a promise that broke, and it stays put after they text back. If a reply fixes the feeling, the feeling was about the gap.
 
-You have done more forensic analysis of "haha" against "hahaha" than most police forces have done of anything. That was attachment panic holding the magnifying glass. What reply speed and punctuation can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
+You've probably done more forensic analysis of "haha" against "hahaha" than most police forces have done of anything. That was attachment panic holding the magnifying glass. What reply speed and punctuation can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
 
 ## Is it intuition or trauma?
 
@@ -405,7 +405,7 @@ question: Am I overreacting, or are they making me think I am?
 seo: Am I overreacting? How to tell, and when it's a tactic
 short: Am I overreacting? Measure two things: how big the event was, and how big your reaction was in what you said and did. If they match, you aren't overreacting. If your reaction is bigger, check whether it's carrying a pattern or your past. Then check who's measuring. "You're overreacting" from the person who did it, every time, is a tactic.
 ---
-"You're overreacting" has never once calmed anybody down. It's a sentence that throws fuel on the fire and then complains about the smoke. You've said it too, at least once, and it didn't work for you either.
+"You're overreacting" almost never calms anybody down. It's a sentence that throws fuel on the fire and then complains about the smoke. You've said it too, at least once, and it didn't work for you either.
 
 It's also true sometimes, which is what makes it such a good weapon. So you need a way to check it that doesn't depend on the person saying it.
 
@@ -446,7 +446,7 @@ Ask yourself: if I list only what I said and did, does it fit the size of what h
 - If you're frightened of them, or there's been a threat → Stop measuring. Fear isn't a reaction to be sized. Go to [When weighing stops](ch:when-weighing-stops).
 - If your actions were much bigger than the event, and the event has no history → You may be overreacting. Check whose voice the alarm has and what state you're in. Then repair the action. The feeling doesn't need repairing.
 - If your actions were bigger than this event but the right size for a pattern → You're reacting to the pattern. Name the pattern rather than the incident. [One thing is not a pattern](ch:one-thing-is-not-a-pattern) helps you describe it.
-- If your reaction was smaller than the event → You may be under-reacting. Imagine your closest friend describing it about her partner, and listen to what you'd say back.
+- If your reaction was smaller than the event → You may be under-reacting. Imagine your closest friend describing it about their partner, and listen to what you'd say back.
 - If the sizes match and you're still told you're overreacting, by the person who did it, every time you raise anything → The word is being used to close the subject. That's [minimization](/playbook/minimization). If it comes with "that never happened," it's heading toward [gaslighting](/playbook/gaslighting).
 :::
 
@@ -454,7 +454,7 @@ Ask yourself: if I list only what I said and did, does it fit the size of what h
 
 People who were told for years that they overreact start shrinking things before anyone else can. "It's fine, she only reads my messages when she's stressed." "He's just like that when he's had a few." By the time they describe it to anyone, the event has been pre-measured down to nothing.
 
-If that's you, use the friend test from the tree. Your friend's partner reading her messages whenever she's stressed is not something you'd call fine.
+If that's you, use the friend test from the tree. Your friend's partner reading their messages whenever they're stressed is not something you'd call fine.
 
 ## How do I know if I'm overreacting in a relationship?
 
@@ -503,7 +503,7 @@ The next morning she comes back calm and says it in one sentence: "Reading my jo
 
 Joel says she's hysterical. Then he says he never read it, she must have left it open herself, and maybe she should see someone about how paranoid she's getting.
 
-That's three moves in two minutes. "Barely" became "never." Her reaction became the topic, and then her mind did. It's manipulation: minimization at bedtime, gaslighting before breakfast.
+That's three moves in two minutes. "Barely" became "never." Her reaction became the topic, and then her mind did. It's manipulation: minimization first, then gaslighting.
 
 She writes down both versions of his story, with the times, and calls Rachel.
 :::

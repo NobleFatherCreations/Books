@@ -4,7 +4,7 @@ question: Why can't I stop analysing what happened, even though I already know?
 seo: Can't stop thinking about what happened? It may be grief
 short: If you can't stop thinking about what happened even though you understand it, the investigation may be doing a second job: holding a loss at arm's length. Analysis feels productive and grief doesn't, so the mind swaps one for the other. The tell is a case that never closes and doesn't want to.
 ---
-Somewhere in your phone is a folder called "proof," or "receipts," or, if you were being careful, "receipts 2." You know the timeline by heart. You have zoomed in on a photo from 2019 until it turned into squares. You know his ex's dog's name. You have never met his ex. You have possibly never met the dog.
+Somewhere in your phone is a folder called "proof," or "receipts," or, if you were being careful, "receipts 2." You know the timeline by heart. You have zoomed in on a photo from 2019 until it turned into squares. You know their ex's dog's name. You have never met their ex. You have possibly never met the dog.
 
 You worked out what happened months ago. And every night you're still building the wall: printouts, dates, red string from the lie in March to the lie in June, one new pin before bed.
 
@@ -18,7 +18,7 @@ Something ended, or was revealed, or turned out never to have been what you thou
 
 Grief can't be survived in large pieces. Analysis can. So the mind offers a brilliant substitution: instead of feeling the loss, *build the case*. Reread the messages. Rebuild the timeline. Find the tell in the 2019 photo. Learn the vocabulary. Name the tactics. Explain it, completely, until it makes sense.
 
-And it works. Analysis is absorbing and it feels like progress, and **it postpones the feeling indefinitely.** You cannot grieve something you are still investigating. It's very hard to cry while cross-referencing a bank statement, which is partly why people cross-reference bank statements at midnight.
+And it works. Analysis is absorbing and it feels like progress, and **it postpones the feeling indefinitely.** It's hard to grieve something you're still investigating. It's very hard to cry while cross-referencing a bank statement, which is partly why people cross-reference bank statements at midnight.
 
 Grief researchers have a name for a version of this. In 2007, Margaret Stroebe and colleagues proposed that rumination after a death, going over and over why it happened and what it means, can work as avoidance: a way of not facing the painful reality of the loss. Their work is about bereavement. The shape fits any loss where the mind prefers *why* to *gone*.
 
@@ -100,7 +100,7 @@ She left Daniel in April. In February she'd found his second phone: two years of
 
 Her friend Suki asks what she's hoping to find. "The whole picture," Grace says. Suki asks what would change if she found it. Grace opens her mouth and nothing comes out.
 
-That night she runs the tells. New evidence only adds: yes. Verdict reached in February: yes. Stopping feels like letting him off: yes.
+That night she runs the tells. New evidence only adds: yes. Verdict reached in February: yes. Stopping feels like betrayal: yes.
 
 She closes the laptop and says the sentence out loud in her kitchen. "I was married to someone who didn't exist." She gets about four seconds in before she starts telling the fridge that the second phone was a Samsung.
 
@@ -184,8 +184,6 @@ A person can hide something enormous and still have laughed with you, properly, 
 ::: pull
 When the overwrite erases them, you lose twice: once to what was done, and once to **the twenty years you are no longer allowed to have had.**
 :::
-
-People describe it precisely: *it took my whole past*.
 
 ## Were the good times real?
 
@@ -279,7 +277,7 @@ Your judgement works the same way. A tired, hungry, frightened brain that's six 
 
 ## Why does everything feel worse at night?
 
-Because you're usually tired, alone and short on distractions, and all three push your brain toward threat. Sleep loss makes the brain react more strongly to bad things and weakens the part that calms that reaction down. Night thinking feels just as certain as daytime thinking, and it's reliably darker. Write it down. Decide in daylight.
+Because you're usually tired, alone and short on distractions, and all three push your brain toward threat. Sleep loss makes the brain react more strongly to bad things and weakens the part that calms that reaction down. Night thinking feels just as certain as daytime thinking, and it runs darker. Write it down.
 
 ## The pre-flight check
 
@@ -420,7 +418,7 @@ Many readers of this library don't have one. If you grew up checking the mood in
 
 A reference sample is your working picture of ordinary, decent relationships: how often people argue, how they make up, what normal disappointment looks like. You weigh every relationship against it, usually without noticing. If yours was built in a controlling home or relationship, it's the wrong weight, and you'll misjudge in both directions without knowing which.
 
-Ordinary friction reads as danger. Ordinary danger reads as friction. Both are being measured against a weight that was never a kilo.
+Ordinary friction reads as danger. Real danger reads as friction. Both are being measured against a weight that was never a kilo.
 
 So here's a baseline. It's deliberately unromantic.
 
@@ -437,11 +435,11 @@ It looks messier than most people expect. Healthy couples argue, disappoint each
 - **Myth:** Healthy people don't get defensive. / **True:** They do, especially when tired. They come back to it later, and that's the part that matters.
 - **Myth:** A good partner always puts you first. / **True:** People put themselves first regularly. You did it this morning, with the last of the hot water.
 - **Myth:** Good couples feel close all the time. / **True:** Weeks or months of being less close, for no dramatic reason, that then pass.
-- **Myth:** When it's right, it feels easy. / **True:** Nearly every good couple has two or three subjects they've handled badly for years.
+- **Myth:** When it's right, it feels easy. / **True:** Plenty of good couples have a subject or two they've handled badly for years.
 - **Myth:** Real love looks like the couples online. / **True:** The couple filming their anniversary dinner is not, at that moment, arguing about the bins. You're watching the trailer.
 :::
 
-Everyone is sometimes unfair to the people closest to them, too. You've been unfair to someone who loves you this year, probably over something you can't now remember. How often, and what happens afterwards, is what separates that from anything worse.
+Everyone is sometimes unfair to the people closest to them, too. You've probably been unfair to someone who loves you this year, over something you can't now remember. How often, and what happens afterwards, is what separates that from anything worse.
 
 ::: pull
 If your model of healthy is frictionless, every real relationship will fail your test, and every relationship that passes will be one where somebody is performing.
@@ -466,7 +464,7 @@ So if healthy relationships contain all of that, what separates them? Four marks
 3. **"No" is survivable.** Refusing something costs some disappointment, and never your standing. That's [the cost of "no"](ch:the-cost-of-no).
 4. **Your freedom isn't shrinking.** Over a year, the moves open to you (friendships, money, going places, having opinions) stay the same or grow.
 
-Every one of those marks is about the morning after, and none of them is about the row. Put the row down and weigh what happened next.
+Every one of those marks is about the morning after, and none of them is about the row.
 
 ::: tool THE TEST WEIGHT
 When a row or a sulk has you braced for the worst, or telling yourself it's nothing.
@@ -509,7 +507,7 @@ A month later the note is still on the fridge, and nobody has mentioned the dinn
 
 ## Trouble or aftermath?
 
-Sort each one before you tap. Only one kind counts as evidence.
+Sort each one before you tap. Trouble tells you little by itself. The aftermath tells you more.
 
 ::: sort
 - You've stopped seeing two friends because it causes rows. || Aftermath, and a serious one. Your freedom is shrinking.
@@ -532,7 +530,7 @@ Fiction is a poor sample. Stories compress years into incidents and demand a res
 People are a better sample, if you ask them the right question.
 
 ::: try Try the awkward question this week
-Ask two or three people whose relationships you think are decent: "How often do you two argue? What about? How does it usually end?" Most people answer honestly, and the answers surprise almost everyone. They argue more often than you'd guess, about pettier things, and plenty of it never gets settled. That surprise is the recalibration. Do it three times and you have a test weight you didn't have last week.
+Ask two or three people whose relationships you think are decent: "How often do you two argue? What about? How does it usually end?" Plenty of people answer honestly, and the answers can be a surprise: more arguments than you'd guess, about pettier things, and plenty of it never settled. That surprise is the recalibration. Do it three times and you have a test weight you didn't have last week.
 :::
 
 That's the end of the instrument. You know where your alarm was tuned, what bends it, and what it should be checked against. Next comes what it's measuring, starting with the question of what counts as evidence at all, in [What is evidence](ch:what-is-evidence).
