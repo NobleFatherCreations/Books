@@ -20,11 +20,11 @@ So the whole-person verdict is off the table. A pattern needs weeks to show itse
 
 ## What you can know: the dual-control car
 
-Picture a driving-school car. Two sets of pedals. The learner drives, and the instructor has a brake on the passenger side.
+Picture a driving-school car. It has two sets of pedals: the learner drives, and the instructor has a brake on the passenger side.
 
 A new relationship, or a new friendship, is that car with both of you in it. Either of you can drive fast. The thing to watch is whether your brake still works.
 
-- **Enthusiasm** drives fast, and slows down when you press your brake. A bit disappointed, maybe. Still slows down.
+- **Enthusiasm** drives fast, and slows down when you press your brake. They might be a bit disappointed, but they still slow down.
 - **Love bombing** drives fast, and treats your brake as a fault. It argues with the pedal, sulks about the pedal, or puts its foot down harder.
 
 That's why pace on its own proves nothing. Lots of decent people are fast. What tells you something is the speed after you've pressed the brake.
@@ -50,11 +50,11 @@ Both are fast and both feel wonderful, so speed alone won't tell you. Slow thing
 
 "I've never felt this way about anyone" in week two is either true or a line, and both versions sound the same. The line version is identical on everyone it's used on, like a mail merge with your name typed in.
 
-The Decoder files the pieces separately: [love bombing](/playbook/love-bombing) itself, [future faking](/playbook/future-faking) for the cottage in March, [premature exclusivity](/playbook/premature-exclusivity) for "delete the apps, I already have", and [mirroring on demand](/playbook/mirroring-on-demand) for the person who, astonishingly, loves every one of your favourite bands. The last stage, where the warmth is withdrawn once you're attached, is the [idealise, devalue, discard cycle](/playbook/idealize-devalue-discard-cycle).
+The Pattern Decoder files the pieces separately: [love bombing](/playbook/love-bombing) itself, [future faking](/playbook/future-faking) for the cottage in March, [premature exclusivity](/playbook/premature-exclusivity) for "delete the apps, I already have", and [mirroring on demand](/playbook/mirroring-on-demand) for the person who, astonishingly, loves every one of your favourite bands. The last stage, where the warmth is withdrawn once you're attached, is the [idealise, devalue, discard cycle](/playbook/idealize-devalue-discard-cycle).
 
 ## The first ninety days
 
-What's ordinary, what to watch and when to press the brake, by stage. None of this is a deadline. Some people move faster, some slower, and both are fine if both of you are choosing it.
+Here is what's ordinary, what to watch and when to press the brake, stage by stage. None of this is a deadline. Some people move faster, some slower, and both are fine if both of you are choosing it.
 
 **Week one.** Ordinary: lots of questions, some nerves, texting more than you will later, a slightly edited version of their life. Worth watching: how they talk about exes ([Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) has that one), and how they treat the waiter. Press the brake if: they want a promise of exclusivity before a second date. If they push after you say no to anything physical, you're past braking: see the warning further down.
 
@@ -66,7 +66,7 @@ What's ordinary, what to watch and when to press the brake, by stage. None of th
 
 Friendships get love bombed too, and nobody warns you, because we don't have songs about it.
 
-The new friend who calls you their best friend after one weekend, wants every evening, tells you a huge secret in hour two, and gets oddly cold about your older friends is running the same pattern without the flowers.
+The new friend who calls you their best friend after one weekend, wants every evening, tells you a huge secret in hour two and gets oddly cold about your older friends is running the same pattern without the flowers.
 
 The communication researcher Jeffrey Hall estimated how much time it takes to make a friend. Roughly 50 hours together takes you from acquaintance to casual friend, about 90 to friend, and more than 200 to close friend. Those are averages, measured on friendship, and people vary. Still, someone calling you their best friend after a weekend has skipped about 190 hours of the course and is asking for the certificate.
 
@@ -86,7 +86,7 @@ Use it as a pointer, then check where it points. If your gut can name specifics,
 
 You don't need to invent a test. Early dating hands you dozens of natural brakes: a night you're busy, a weekend you're not ready for, a topic you'd rather not discuss yet. Use a real one.
 
-Say it once, warmly, without a speech. Then watch the next few days. If you're already afraid of how they might react, skip this and read the warning below first. [The cost of "no"](ch:the-cost-of-no) has the price list (temperature, access, framing), and it works on someone you've known for a month as well as on someone you've known for ten years.
+Say it once, warmly, and without a speech. Then watch the next few days. If you're already afraid of how they might react, skip this and read the warning below first. [The cost of "no"](ch:the-cost-of-no) has the price list (temperature, access, framing), and it works on someone you've known for a month as well as on someone you've known for ten years.
 
 ::: script Pressing the brake
 **You:** "I'm really enjoying this. I'd like to keep it to weekends for a while."
@@ -129,7 +129,7 @@ Answer first, then tap.
 ::: sort
 - They take your "weekends only" well, and keep taking it well. || The brake works. That's most of what month one can tell you.
 - "I've never felt this way" in week two. Proof of what? || Nothing yet. True and scripted sound the same. Watch the brake.
-- It's week four, they're planning March, and you're reading about love bombing at 1am. What do you ask yourself? || Have I actually pressed the brake yet, or only worried about it? Then press it once, kindly.
+- It's week four, they're planning March, and you're reading about love bombing at 1am. What do you ask yourself? || Have I actually pressed the brake yet, or only worried about it at 1am? Then press it once, kindly.
 - In month one, what can you actually weigh? || The pace, and what happens to it when you press the brake.
 - They push past your no about going back to theirs. || Not a pace question. A serious red flag, and you don't need to see it twice.
 - A new friend calls you their best friend after one weekend. || Fast. Probably about 190 hours early. Watch how they take your other friends.
@@ -141,7 +141,7 @@ A fast mover can borrow it: "You said fast is fine, so stop being cold." Fast is
 :::
 
 ::: bridge longafter:dating-when-youre-ready-and-when-youre-not
-Dating again after a relationship that hurt you? [Dating when you're ready, and when you're not](/longafter/dating-when-youre-ready-and-when-youre-not) in The Long After covers readiness, love bombing and the early signs that matter most the second time round.
+Dating again after a relationship that hurt you? [Dating when you're ready, and when you're not](/longafter/dating-when-youre-ready-and-when-youre-not) in The Long After covers readiness, love bombing and the early signs that matter most the second time around.
 :::
 
 ::: try Try it this week
@@ -178,19 +178,19 @@ Maybe. Check two things. First, the size: does your reaction match what they did
 
 He asks whether you're "still doing the website thing" as if it were a phase. He has strong views on the gravy. He's told the same story about the time the car broke down since you were nine, and he's asleep by eight.
 
-Weigh him with the three tests from [the gradient](ch:the-gradient). Freedom: does anything shrink? No. You do the website thing, he grumbles, and nothing happens. Repetition: every year. Response: you told him once, years ago, that the job comments got to you. He grumbled, then toned it down for a month or two.
+Weigh him with the three tests from [the gradient](ch:the-gradient). Freedom: does anything shrink? No. You do the website thing, he grumbles, and nothing else happens. Repetition: every year. Response: you told him once, years ago, that the job comments got to you. He grumbled, then toned it down for a month or two.
 
 **Difficult.** He costs you an evening and some patience.
 
-## Chair two: your mum
+## Chair two: your mother
 
-She cooked for three days and she's lovely. She also asks if you've booked your flight for Easter, which is in four months. She has a key to your flat and uses it to leave food and, once, to tidy your post into piles. When you mentioned spending Christmas with your partner's family, she cried at the table and didn't touch her dessert.
+She cooked for three days and she's lovely. She also asks if you've booked your flight for Easter, which is in four months. She has a key to your apartment and uses it to leave food and, once, to tidy your mail into piles. When you mentioned spending Christmas with your partner's family, she cried at the table and didn't touch her dessert.
 
-Weigh it with [The cost of "no"](ch:the-cost-of-no). Last year you did go to your partner's family. She didn't speak to you until February. Your aunt rang to ask why you'd "abandoned" her. When contact came back, it came back with a condition: next year, no excuses.
+Weigh it with [The cost of "no"](ch:the-cost-of-no). Last year you did go to your partner's family. She didn't speak to you until February. Your aunt called to ask why you'd "abandoned" her. When contact came back, it came back with a condition: next year, no excuses.
 
-**Controlling.** The warmth is real, and it's also the currency. Love that's switched off when you choose differently is what the Decoder calls [conditional love](/playbook/conditional-love). "After everything I've done" is a [guilt legacy](/playbook/guilt-legacy), the aunt's phone call is [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment), and the key used without asking is your adult life with a door that doesn't lock.
+**Controlling.** The warmth is real, and it's also the currency. Love that's switched off when you choose differently is what the Pattern Decoder calls [conditional love](/playbook/conditional-love). "After everything I've done" is a [guilt legacy](/playbook/guilt-legacy), the aunt's phone call is [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment), and the key used without asking is your adult life with a door that doesn't lock.
 
-That's the line between the first two chairs. Your dad disapproves of your choices. Your mum invoices you for them.
+That's the line between the first two chairs. Your dad disapproves of your choices. Your mother invoices you for them.
 
 ::: ask
 Ask yourself: when I say no to them, do I get a sigh or a bill?
@@ -198,9 +198,9 @@ Ask yourself: when I say no to them, do I get a sigh or a bill?
 
 ## Chair three: your brother
 
-He's the one who says, "It's just Mum, why do you have to make it a thing?" When you leave early, he texts that you've ruined the day.
+He's the one who says, "It's just how she is, so why do you have to make it a thing?" When you leave early, he texts that you've ruined the day.
 
-He's easy to file as the enemy. Run the audience test first ([Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)). Is he like this with everyone, or only with you? He smooths things over for everyone. He's done it since he was eight, and he flinches when Mum's voice goes up.
+He's easy to file as the enemy. Run the audience test first ([Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)). Is he like this with everyone, or only with you? He smooths things over for everyone. He's done it since he was eight, and he flinches when your mother's voice goes up.
 
 **A minimiser.** He's keeping the peace in a house where peace was expensive. That still costs you, and you're allowed to say so. He doesn't hold anything over you, though, and he may be scared of the same thing you are.
 
@@ -218,9 +218,9 @@ Weigh it with [Difference is not malice](ch:difference-is-not-malice). She has n
 
 There's one more chair, and it's yours.
 
-You arrived with a script. You're braced for your mum before she's said anything, and you snapped at your dad about the gravy, which was a gravy comment. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you.
+You arrived with a script. You're braced for your mother before she's said anything, and you snapped at your dad about the gravy, even though it was only a gravy comment. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you.
 
-That doesn't cancel anything above. Your mum's prices are real. But [Your detector has a history](ch:your-detector-has-a-history), and this is the room it was built in, so check it here more than anywhere.
+That doesn't cancel anything above. Your mother's prices are real. But [Your detector has a history](ch:your-detector-has-a-history), and this is the room it was built in, so check it here more than anywhere.
 
 ## Am I the toxic one in my family?
 
@@ -247,9 +247,9 @@ Not if the step matches what's happening. Seeing them less, leaving earlier or s
 Before you scroll up: difficult, controlling, or something else?
 
 ::: sort
-- A relative rings to say your mum is "devastated" and you should apologise. || Proxy recruitment. The message has a sender. Talk to the sender.
-- Your grandad makes old-fashioned comments and drops them when you change the subject. || Difference. He controls nothing you need.
-- Your mum stops speaking to you for six weeks after you spend a holiday elsewhere. || Controlling. That's the price of a no.
+- A relative calls to say your mother is "devastated" and you should apologise. || Proxy recruitment. The message has a sender. Talk to the sender.
+- Your grandfather makes old-fashioned comments and drops them when you change the subject. || Difference. He controls nothing you need.
+- Your mother stops speaking to you for six weeks after you spend a holiday elsewhere. || Controlling. That's the price of a no.
 - You snap at everyone within an hour of arriving, before anyone has said anything. || Check chair five. Your detector was built in this house.
 - Your parents paid for your wedding and now decide where you spend Sundays. || Power turning gifts into orders. Watch what happens when you say no to a Sunday.
 - You've told your parents you're not staying the whole week, and you're bracing for the reaction. What do you ask yourself? || When I say no to them, do I get a sigh or a bill?
@@ -278,19 +278,19 @@ Say the plan, say it again, and don't add reasons. Each reason is something new 
 ::: scene
 *Made up, but you've met these people.*
 
-Kerry's mum lent her fifteen thousand towards her flat. No paperwork. "Family doesn't need contracts." Since then her mum has had a key, an opinion about Kerry's boyfriend, and a standing expectation of Sunday lunch.
+Kerry's mother lent her fifteen thousand toward her apartment. There was no paperwork. "Family doesn't need contracts." Since then her mother has had a key, an opinion about Kerry's boyfriend and a standing expectation of Sunday lunch.
 
-Kerry's new job has weekend shifts, and she starts to feel ungrateful. So she weighs her mum's chair.
+Kerry's new job has weekend shifts, and she starts to feel ungrateful. So she weighs her mother's chair.
 
-Is it her mum with everyone? Kerry's brother, who borrowed nothing, skips Sundays all the time and gets a shrug. Power: her mum holds the loan and the key.
+Is her mother like this with everyone? Kerry's brother, who borrowed nothing, skips Sundays all the time and gets a shrug. As for power, her mother holds the loan and the key.
 
 Kerry tells her she can do every other Sunday.
 
-On Monday her mum texts that she "didn't realise the money bought so little." On Wednesday Kerry's brother rings to say Mum is "really hurt" and could she just come. On Friday her mum lets herself into the flat while Kerry's at work, "to check the smoke alarm," and leaves a repayment schedule on the kitchen table, due in six months.
+On Monday her mother texts that she "didn't realise the money bought so little." On Wednesday Kerry's brother calls to say their mother is "really hurt" and could she just come. On Friday her mother lets herself into the apartment while Kerry's at work, "to check the smoke alarm," and leaves a repayment schedule on the kitchen table, due in six months.
 
 A sulk would have been disappointment. This is control: [financial control](/playbook/financial-control), [favour debt](/playbook/favor-debt), and a brother sent as the messenger.
 
-Kerry changes the locks first. Then she rings a free debt advice service about repaying a family loan, and writes to her mum with a schedule she can actually keep.
+Kerry changes the locks first. Then she calls a free debt advice service about repaying a family loan, and writes to her mother with a schedule she can actually keep.
 :::
 
 ## If home isn't safe
@@ -323,7 +323,7 @@ Family holds your history. A boss holds your rent, and the weighing changes when
 title: Weighing a boss
 question: Is my boss just bad at managing, or is this something worse?
 seo: Bad boss vs toxic boss: how to tell if it's coercion
-short: A bad boss is bad at the job: disorganised, moody, unclear, sometimes unfair, and it usually lands on the whole team. A toxic boss is good at you. They control what you can say, who you can talk to and what it costs to refuse, complain or leave, and it lands hardest on whoever objects. Review them on six lines.
+short: A bad boss is bad at the job: disorganised, moody, unclear, sometimes unfair, and it usually lands on the whole team. A toxic boss is good at controlling you. They control what you can say, who you can talk to and what it costs to refuse, complain or leave, and it lands hardest on whoever objects. Review them on six lines.
 ---
 Once a year, your manager fills in a form about you. This chapter hands you the pen.
 
@@ -352,13 +352,13 @@ Score your manager from 1 to 5 on each line, with one dated example each. If you
 
 Now look at where the low scores sit.
 
-Lines 1 to 3 measure whether someone can manage. Lines 4 to 6 measure whether they're managing you: your no, your voice, your way out. Plenty of decent people score 2 on clarity. If you've ever managed anyone, you have too, probably in a meeting you called to "align". A boss who scores low on 4, 5 and 6 has stopped being bad at work and started being good at something else.
+Lines 1 to 3 measure whether someone can manage. Lines 4 to 6 measure whether they're managing you: your no, your voice, your way out. Plenty of decent people score 2 on clarity. If you've ever managed anyone, you have too, probably in a meeting you called to "align". A boss who scores low on 4, 5 and 6 has stopped being bad at the work and started being good at controlling you.
 
 ::: ask
 Ask yourself: what did my last no to this person cost me?
 :::
 
-Each low score on lines 2 to 6 has a Decoder page. The moving target is [moving the goalposts](/playbook/moving-goalposts). Taking your wins is [credit theft](/playbook/credit-theft), and handing you their misses is [blame shifting](/playbook/blame-shifting). A no that changes your schedule is [punishment of boundaries](/playbook/punishment-of-boundaries). "Bring it only to me" is [controlled communication](/playbook/controlled-communication), and if it comes with cutting you out of meetings it's [isolation](/playbook/isolation). The reference hint is [intimidation](/playbook/intimidation).
+Each low score on lines 2 to 6 has a Pattern Decoder page. The moving target is [moving the goalposts](/playbook/moving-goalposts). Taking your wins is [credit theft](/playbook/credit-theft), and handing you their misses is [blame shifting](/playbook/blame-shifting). A no that changes your schedule is [punishment of boundaries](/playbook/punishment-of-boundaries). "Bring it only to me" is [controlled communication](/playbook/controlled-communication), and if it comes with cutting you out of meetings it's [isolation](/playbook/isolation). The reference hint is [intimidation](/playbook/intimidation).
 
 ## Is my boss bad or toxic?
 
@@ -384,13 +384,13 @@ The Decoder calls the slow version being [managed out through exhaustion](/playb
 
 ## Am I overreacting at work?
 
-Use the same two rulers as anywhere else: does your reaction match the event, and who is telling you you're overreacting? If it's colleagues with nothing to gain, listen. If it's the manager whose behaviour you raised, every time, the word is closing a subject. [When people say you're overreacting](ch:when-people-say-youre-overreacting) has the tree.
+Use the same two rulers as anywhere else: does your reaction match the event, and who is telling you you're overreacting? If it's colleagues with nothing to gain, listen. If it's the manager whose behaviour you raised, every time, "overreacting" is just a way of closing the subject. [When people say you're overreacting](ch:when-people-say-youre-overreacting) has the tree.
 
 ## A bad boss, briefly
 
 Priti's manager double-books meetings, forgets what he asked for on Monday, and once sent the whole team a spreadsheet called "FINAL final v3 USE THIS ONE". When Priti told him she couldn't take on the new client, he sighed, said "ugh, fine", and gave it to someone else. Nothing changed on her schedule. Her next review was late, vague and fair.
 
-Lines 1 and 2: low. Lines 4 to 6: fine. Priti has a bad boss, and a decision to make about whether to stay. She doesn't need a lawyer.
+Priti's lines 1 and 2 score low, and her lines 4 to 6 are fine. She has a bad boss, and a decision to make about whether to stay. She doesn't need a lawyer.
 
 ## Fill in the review
 
@@ -413,17 +413,17 @@ Before you scroll up: which line does each one score?
 
 Katie has worked under Sandra for two years. Lately she dreads Mondays and can't say why, so on a Sunday she fills in the reversed review.
 
-Clarity: 4. Sandra is clear. Credit: 3. Fair, mostly.
+Clarity scores a 4, because Sandra is clear, and credit scores a 3, because she's fair, mostly.
 
-Consistency: 2. In March Katie asked HR whether overtime was paid. Since then her targets have gone up twice. Nobody else's have.
+Consistency scores a 2. In March Katie asked HR whether overtime was paid, and since then her targets have gone up twice. Nobody else's have.
 
-Your no: 1. She declined a Saturday in April. The next schedule moved her off client calls, with a day's notice.
+Your no scores a 1. She declined a Saturday in April, and the next schedule moved her off client calls, with a day's notice.
 
-Your voice: 1. She mentioned the schedule to a colleague over lunch. The next morning Sandra said, "I hear you've been talking about me. Bring things to me, not the team." The colleague now eats at her desk.
+Your voice scores a 1. She mentioned the schedule to a colleague over lunch, and the next morning Sandra said, "I hear you've been talking about me. Bring things to me, not the team." The colleague now eats at her desk.
 
-Your exit: 1. She asked about a transfer. Sandra said she'd support it, "but I'd have to be honest about your attitude in any reference."
+Your exit scores a 1. She asked about a transfer, and Sandra said she'd support it, "but I'd have to be honest about your attitude in any reference."
 
-Lines 1 to 3 are fine. Lines 4 to 6 are on the floor. Sandra is fine at her job and good at Katie. It's coercion: [punishment of boundaries](/playbook/punishment-of-boundaries), [controlled communication](/playbook/controlled-communication) and [intimidation](/playbook/intimidation) about her reference.
+Lines 1 to 3 are fine. Lines 4 to 6 are on the floor. Sandra is fine at her job and very effective at controlling Katie. It's coercion: [punishment of boundaries](/playbook/punishment-of-boundaries), [controlled communication](/playbook/controlled-communication) and [intimidation](/playbook/intimidation) about her reference.
 
 That evening Katie starts a dated log at home. She gets advice from the employment advice service where she lives, and starts applying elsewhere before she says another word to Sandra.
 :::
@@ -464,9 +464,9 @@ question: Is my friend just going through a hard time, or are they using me?
 seo: One-sided friendship or a hard season? How to tell
 short: Every friendship runs a ledger of give and take. In a hard season it tips one way for a while, and that's what friends are for. A one-sided friendship is a ledger that never tips back, even when their life is fine. Look at two seasons of the friendship, then ask for something small back and watch.
 ---
-Your friend has rung you every night for six weeks.
+Your friend has called you every night for six weeks.
 
-You know their ex's new partner's name, her job, and the name of her dog. Meanwhile you've been promoted, moved flat and adopted a cat, and your friend knows about none of it, because every call opens with "okay, so he's posted again."
+You know their ex's new partner's name, her job, and the name of her dog. Meanwhile you've been promoted, moved apartments and adopted a cat, and your friend knows about none of it, because every call opens with "okay, so he's posted again."
 
 At this point you're a podcast they call into.
 
@@ -507,11 +507,11 @@ Ask yourself: when my life was the hard one, did they show up?
 | Season two | They were there when yours was hard | They weren't, or they turned up for the gossip |
 :::
 
-Some people only ring when they need a lift to the airport. That's a taxi service with feelings.
+Some people only call when they need a ride to the airport. That's a taxi service with feelings.
 
 One caution before you use the right-hand column. A run of crises can also mean someone is ill, or is being hurt. That isn't using, however many times it comes back. If you suspect it, the warning below comes first.
 
-The using column has Decoder pages. The friend who drains you and gives nothing back is [emotional parasitism](/playbook/emotional-parasitism). Wearing out everyone around them, one helper at a time, is [support system exhaustion](/playbook/support-system-exhaustion). Turning your news into a contest about who has it worse is [competitive victimhood](/playbook/competitive-victimhood). And the favour from three years ago that keeps getting cashed is [favour debt](/playbook/favor-debt).
+The using column has Pattern Decoder pages. The friend who drains you and gives nothing back is [emotional parasitism](/playbook/emotional-parasitism). Wearing out everyone around them, one helper at a time, is [support system exhaustion](/playbook/support-system-exhaustion). Turning your news into a contest about who has it worse is [competitive victimhood](/playbook/competitive-victimhood). And the favour from three years ago that keeps getting cashed is [favour debt](/playbook/favor-debt).
 
 ## Ask for something small back
 
@@ -519,9 +519,9 @@ The friend version of [the cost of "no"](ch:the-cost-of-no) has two halves.
 
 **Say a small no.** "I can't do tonight, I'm wiped." A friend in a hard season is disappointed and finds another way through the evening. A user makes you pay for it: coldness, a guilt speech, or a message to someone else about how you've changed.
 
-**Ask for a small thing.** "Can you come with me to look at the flat on Saturday?" A friend in a hard season says yes, or says "I can't this week, but I owe you," and means it. A user is suddenly busy, every time.
+**Ask for a small thing.** "Can you come with me to look at an apartment on Saturday?" A friend in a hard season says yes, or says "I can't this week, but I owe you," and means it. A user is suddenly busy, every time.
 
-Neither half needs a confrontation. Life provides both within a fortnight.
+Neither half needs a confrontation. Life provides both within two weeks.
 
 ## How do I tell a friend I can't be their therapist?
 
@@ -552,15 +552,15 @@ Being the one in the long season isn't a failing. Leaving a hard stretch, especi
 ::: scene
 *Made up, but you've met these people.*
 
-Maureen and Jackie have been friends for forty years. Since spring, Maureen has carried Jackie through a divorce at sixty-four: lifts to the lawyer, calls most nights. Maureen's sister says, "She's using you."
+Maureen and Jackie have been friends for forty years. Since spring, Maureen has carried Jackie through a divorce at sixty-four: rides to the lawyer, calls most nights. Maureen's sister says, "She's using you."
 
-Maureen draws the ledger. Now: all one way. When Maureen was widowed twelve years ago, Jackie slept on her sofa for a week and made the funeral sandwiches. She rings every anniversary.
+Maureen draws the ledger. Now: all one way. When Maureen was widowed twelve years ago, Jackie slept on her sofa for a week and made the funeral sandwiches. She still calls every anniversary.
 
-Maureen tries a small no. "I need tonight off, love."
+Maureen tries a small no. "I need tonight off, Jackie."
 
 "God, of course," Jackie says. "I've been a lot. Thursday?"
 
-In month eight Jackie arrives with wine, coat still on. "Right. Your turn. Talk."
+In month eight Jackie arrives with wine, coat still on. "Okay. Your turn. Talk."
 
 Maureen talks for two hours about her grandson's driving test.
 :::
@@ -570,13 +570,13 @@ Maureen talks for two hours about her grandson's driving test.
 Before you scroll up: a hard season, or using?
 
 ::: sort
-- When your relationship ended, she turned up with soup and stayed till midnight. || Season two, in her favour. Put it in the ledger.
+- When your relationship ended, she turned up with soup and stayed until midnight. || Season two, in her favour. Put it in the ledger.
 - Every time you share good news, she has a crisis by the end of the call. || Worth watching. Your news keeps getting replaced. Check season two.
 - He only gets in touch when he needs the van, and he's been fine for two years. || Using, or close to it. The ledger never tips back.
 - Your friend has called every night for a month and you're starting to resent it. What do you ask yourself? || When my life was the hard one, did they show up?
 - He's been grieving for eight months and you're starting to feel tired. || Still a season. Grief runs on its own clock. Say what you can give, and keep giving that.
 - You said you couldn't talk tonight and she told your group chat you've "gone cold on her." || The cost of no. Watch whether it happens again.
-- Her mum is in hospital, she's calling every night, and she asked how your interview went. || Hard season. Small returns are still happening.
+- Her mother is in the hospital, she's calling every night, and she asked how your interview went. || Hard season. Small returns are still happening.
 :::
 
 ::: warn When the ledger closes
@@ -656,7 +656,7 @@ The healthy pack stays about the same size. The high-demand one keeps growing, a
 
 If yes, it's probably just a group, however demanding it is. If leaving means old friends go silent, your name stops being said and people who left are treated as traitors, the group is using belonging as a lock. Start with this question.
 
-In a healthy group, leaving is a change of schedule. You stop going, people say they'll miss you, and someone still sends you a birthday message. In a high-demand group, leaving is treated as betrayal, and the punishment is the whole social world you built inside it. The Decoder calls it [ostracism](/playbook/ostracism).
+In a healthy group, leaving is a change of schedule. You stop going, people say they'll miss you, and someone still sends you a birthday message. In a high-demand group, leaving is treated as betrayal, and the punishment is the whole social world you built inside it. The Pattern Decoder calls it [ostracism](/playbook/ostracism).
 
 You can often answer the question without leaving. Think of the last three people who left. Are they still spoken to? Are they spoken *about*? In what tone?
 
@@ -670,10 +670,10 @@ The BITE model is a model of how high-demand groups control members, built by th
 
 Hassan set out the four kinds in his 1988 book *Combatting Cult Mind Control* and in his 2020 doctoral dissertation. Some examples from his lists, in plain words:
 
-- **Behaviour.** Needing permission for major decisions. Your schedule, diet, sleep or money set by the group. Individuality discouraged. The Decoder's page is [behaviour control](/playbook/behavior-control).
-- **Information.** Outside sources discouraged. Some teachings kept for insiders. Members encouraged to report on each other. The Decoder's page is [information control](/playbook/information-control).
-- **Thought.** Critical questions about the leader or teaching not allowed. Other beliefs labelled evil or worthless. A private vocabulary, including stock phrases that end a thought before it finishes. The Decoder has [thought control](/playbook/thought-control), [loaded language](/playbook/loaded-language) and [thought-stopping clichés](/playbook/thought-stopping-clich-s).
-- **Emotion.** Feelings narrowed to the approved ones. Your needs called selfish. Fear of the outside world, of leaving, or of what happens to people who leave. The Decoder has [emotional control](/playbook/emotion-control) and [phobia indoctrination](/playbook/phobia-indoctrination-catastrophizing).
+- **Behaviour.** Members need permission for major decisions, the group sets their schedule, diet, sleep or money, and individuality is discouraged. The Decoder's page is [behaviour control](/playbook/behavior-control).
+- **Information.** Outside sources are discouraged, some teachings are kept for insiders, and members are encouraged to report on each other. The Decoder's page is [information control](/playbook/information-control).
+- **Thought.** Critical questions about the leader or the teaching aren't allowed, other beliefs are labelled evil or worthless, and the group has a private vocabulary, including stock phrases that end a thought before it finishes. The Decoder has [thought control](/playbook/thought-control), [loaded language](/playbook/loaded-language) and [thought-stopping clichés](/playbook/thought-stopping-clich-s).
+- **Emotion.** Feelings are narrowed to the approved ones, your needs are called selfish, and you're taught to fear the outside world, leaving, or what happens to people who leave. The Decoder has [emotional control](/playbook/emotion-control) and [phobia indoctrination](/playbook/phobia-indoctrination-catastrophizing).
 
 Treat it as one author's framework. Some researchers who study religious movements reject "mind control" language altogether, arguing that it underrates the choices people make in joining and leaving.
 
@@ -696,7 +696,7 @@ Watch for the particular shape. Your friends and family become your market. Buyi
 ::: scene
 *Made up, but you've met these people.*
 
-Shauna's gym friend, Natalie, invites her to "the Collective", a wellness team that meets for Saturday brunch. Month one is lovely. Forty people learn her name in a fortnight. The group chat never sleeps, and everyone says she's glowing.
+Shauna's gym friend, Natalie, invites her to "the Collective", a wellness team that meets for Saturday brunch. Month one is lovely. Forty people learn her name in two weeks. The group chat never sleeps, and everyone says she's glowing.
 
 The Collective also sells supplements. To stay on the inner team she buys a monthly pack for a hundred and forty, and joins the Sunday "mindset calls". When she asks where the money goes, the leader, Brett, says that question is "coming from scarcity".
 

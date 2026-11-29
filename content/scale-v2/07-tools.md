@@ -26,11 +26,11 @@ What are you holding: a record, something you saw, something you concluded, or s
 
 ## 4. Write THREE EXPLANATIONS
 
-One hostile, one neutral, one about you or the situation. Then the line that matters: what could you see or find out that would tell them apart? Check the boring causes first. [The discipline of three explanations](ch:the-discipline-of-three-explanations), [The boring explanations](ch:the-boring-explanations)
+Write one hostile reading, one neutral one, and one about you or the situation. Then add the line that matters: what could you see or find out that would tell them apart? Check the boring causes first. [The discipline of three explanations](ch:the-discipline-of-three-explanations), [The boring explanations](ch:the-boring-explanations)
 
 ## 5. Use THE TEST WEIGHT
 
-A row or a sulk has you braced for the worst, or telling yourself it's nothing. Weigh the morning after it. Could it be named, did anyone repair it, was a no survivable? [The reference sample](ch:the-reference-sample)
+An argument or a sulk has you braced for the worst, or telling yourself it's nothing. Weigh the morning after it. Could it be named, did anyone repair it, was a no survivable? [The reference sample](ch:the-reference-sample)
 
 ## 6. Open THE GATE before any test
 
@@ -95,8 +95,8 @@ When someone's hurt you and the only words in your head are "abuse" and "fine".
 Ask yourself: did my life get smaller, or just my evening?
 
 **[THE TEST WEIGHT](ch:the-reference-sample)**
-When a row or a sulk has you braced for the worst, or telling yourself it's nothing.
-Ask yourself: am I weighing the row, or the morning after it?
+When an argument or a sulk has you braced for the worst, or telling yourself it's nothing.
+Ask yourself: am I weighing the argument, or the morning after it?
 
 **[THREE EXPLANATIONS](ch:the-discipline-of-three-explanations)**
 When you've already decided why they did it, and it's the worst possible reason.
@@ -225,7 +225,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Is it anxiety or manipulation?** Often both, feeding each other, so skip diagnosing your nerves. Look at what the other person did, in dated specifics, and whether it repeats. Their behaviour can answer the question. Your pulse can't. If the only evidence is how you feel around them, write it down as a feeling and weigh it as one. [Read more](ch:gut-feeling-or-anxiety)
 
-**Why do I see manipulation everywhere now?** The tactic names are built from ordinary behaviour, so once you know them nearly everything resembles one. Resemblance is cheap and proves little. A bad Tuesday looks a lot like a tactic. The skill that comes next is asking whether the tactic is the best explanation for what happened. [Read more](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)
+**Why do I see manipulation everywhere now?** The tactic names are built from ordinary behaviour, so once you know them nearly everything resembles one. Resemblance is cheap and proves little. An ordinary bad day looks a lot like a tactic. The skill that comes next is asking whether the tactic is the best explanation for what happened. [Read more](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)
 
 **How do I stop seeing red flags everywhere after a toxic relationship?** Don't fight the alarm, because it's still set for the room you left. Log what sets it off, name the specifics, check which room you're in, and test small trusts over weeks. Resemblance alarms often quieten with evidence. The real ones keep working, so keep yours at full volume for the ex. [Read more](ch:weighing-after-youve-left)
 
@@ -247,7 +247,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Is my parent controlling or just difficult?** Difficult parents cost you an evening: the sigh, the comment, the old argument, then you go home still yourself. Controlling ones charge for your choices: a punished no, a reach into your money, keys or partner, a relative sent with the message. Disapproval is allowed. Punishment is the line. [Read more](ch:weighing-family)
 
-**Is my boss bad or toxic?** Score them on six lines, with examples. Weak clarity, consistency or credit is bad management, and it lands on the whole team. Trouble that lands on your nos, your concerns or your way out is coercion, and it calls for records and advice. A bad boss is bad at the job. A toxic one is good at you. [Read more](ch:weighing-a-boss)
+**Is my boss bad or toxic?** Score them on six lines, with examples. Weak clarity, consistency or credit is bad management, and it lands on the whole team. Trouble that lands on your nos, your concerns or your way out is coercion, and it calls for records and advice. A bad boss is bad at the job. A toxic one is good at controlling you. [Read more](ch:weighing-a-boss)
 
 **Is my friend using me?** Compare two seasons, not one. In a hard season the giving tips one way for a reason you can name, and small returns still turn up. Using tips one way even when their life is fine. A run of crises can also mean illness or abuse, which isn't using. Ask for something small and see what comes back. If what comes back is a sulk, write that down. [Read more](ch:weighing-a-friend)
 
@@ -289,7 +289,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Is it paranoia if you're right?** Being right once doesn't make the method sound. Check the shape: it explains everything, nothing could prove it wrong, doubt costs you, and certainty climbs faster than evidence. That's a funnel, and a funnel will be wrong about the next ten people. You're probably right about what you escaped. [Read more](ch:certainty-is-the-tell)
 
-**How do you get closure when you'll never know the truth?** Settle your position instead of the question. Say "I don't know, and here's how I'm going to live anyway." Then turn it into behaviour: what you'll stop checking, who you'll stop asking, which explanation you'll act on. Reopen it only if real news arrives. A tab left open for ten years is still open. [Read more](ch:when-you-cant-ever-know)
+**How do you get closure when you'll never know the truth?** Settle your position instead of the question. Say "I don't know, and here's how I'm going to live anyway." Then turn it into behaviour: what you'll stop checking, who you'll stop asking, which explanation you'll act on. Reopen it only if real news arrives. It's like closing a browser tab that will never update. [Read more](ch:when-you-cant-ever-know)
 
 **How do I trust again after being manipulated?** In steps you can afford to lose. Rely on someone for something small, share something minor, say a small no, and watch each time. Climb when it holds and step back when it doesn't. Watch three signals: can things be named, does repair happen, what does a no cost. You'll still be wrong sometimes, at a height you can survive. [Read more](ch:trust-as-a-skill-you-rebuild)
 
@@ -339,7 +339,7 @@ Plain definitions, as this book uses the words. The eight tools are here too, in
 
 **False negative.** Missing something real: manipulation explained away as a hard week, one more time. The cost arrives in years. [The two errors](ch:the-two-errors-and-what-they-actually-cost)
 
-**False positive.** Seeing something sinister where there's ordinary failure: a bad Tuesday filed as a tactic. The cost arrives in people you've pushed away. [The two errors](ch:the-two-errors-and-what-they-actually-cost)
+**False positive.** Seeing something sinister where there's ordinary failure: an ordinary bad day filed as a tactic. The cost arrives in people you've pushed away. [The two errors](ch:the-two-errors-and-what-they-actually-cost)
 
 **Fear test.** Four questions for when both people say they're the victim: who is afraid of whom, who adapts in advance, who can say no, and who tells the story afterwards. Answer each about both of you. [When you both say you're the victim](ch:when-you-both-say-victim)
 
@@ -405,7 +405,7 @@ Plain definitions, as this book uses the words. The eight tools are here too, in
 
 **Smoke alarm.** A gut reading that fired on resemblance to old harm rather than on anything this person did. It arrives as certainty but won't unpack into specifics a camera would have caught. [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm)
 
-**THE TEST WEIGHT.** The tool for weighing against something known. Before you size a row or a sulk, check it against what an ordinary decent relationship does the morning after. [The reference sample](ch:the-reference-sample)
+**THE TEST WEIGHT.** The tool for weighing against something known. Before you size an argument or a sulk, check it against what an ordinary decent relationship does the morning after. [The reference sample](ch:the-reference-sample)
 
 **THREE EXPLANATIONS.** The tool for when you've already decided why they did it. Write one hostile explanation, one neutral and one about you or the situation, then ask what would tell them apart. Sometimes it confirms the hostile one. [The discipline of three explanations](ch:the-discipline-of-three-explanations)
 
@@ -417,7 +417,7 @@ Plain definitions, as this book uses the words. The eight tools are here too, in
 
 **Weaponised therapy-speak.** Using psychological terms to win, end or dodge a conversation instead of describing what happened. If it can't be said in plain words, it's a label and not a finding. [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon) · Decoder: [Weaponized therapy-speak](/playbook/weaponized-therapy-speak)
 
-**Windows and walls.** Windows are reversible decisions you can open on a lean and shut again. Walls stay knocked through, so they deserve more evidence, more preparation, or both. [Assessment is not decision](ch:assessment-is-not-decision)
+**Windows and walls.** Windows are reversible decisions you can open when you're only leaning that way, and shut again. Walls stay knocked through, so they deserve more evidence, more preparation, or both. [Assessment is not decision](ch:assessment-is-not-decision)
 
 === weighing-sheet
 title: The weighing sheet
@@ -645,7 +645,7 @@ Read down the "what actually happened" lines, not across them. One entry tells y
 
 - **Ran hot** means you saw more than was there: the curt manager who turned out to be curt with everyone.
 - **Ran soft** means you saw less: the charming one who sulked at the first no.
-- **Look for clusters.** Hot on people who remind you of someone? Soft on charm? Good at work, shaky with family? Right about the behaviour and wrong about the reason?
+- **Look for clusters.** Are you hot on people who remind you of someone, soft on charm, good at work but shaky with family, or right about the behaviour and wrong about the reason?
 
 Then use it. If you know you run twenty points hot on one kind of person, knock twenty points off the next time your gut says 85%. The wrong entries are the valuable ones, because they're the only ones carrying new information.
 

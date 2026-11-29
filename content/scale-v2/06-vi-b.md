@@ -22,7 +22,7 @@ Ask yourself: what did this person actually see, and who told them?
 
 ## The job sheet
 
-Before any professional opinion gets the final word, run it through six questions. They work on a psychiatrist, a couples counsellor, a social worker, a life coach on Instagram, and the chatbot you pasted his texts into at 1am.
+Before any professional opinion gets the final word, run it through six questions. They work on a psychiatrist, a couples counsellor, a social worker, a life coach on social media, and the chatbot you pasted his texts into at 1am.
 
 ::: check The second-opinion checklist
 ☐ **What did they see?** Who was in the room, for how long, telling whose story?
@@ -33,7 +33,7 @@ Before any professional opinion gets the final word, run it through six question
 ☐ **Did they say where it stops?** Good professionals do, unasked.
 :::
 
-A court reporter writes for the court, and a chatbot works for whoever is typing. It can also lean towards agreeing with whoever is typing, which is why the 1am version often agrees with you.
+A court reporter writes for the court, and a chatbot works for whoever is typing. It can also lean toward agreeing with whoever is typing, which is why the 1am version often agrees with you.
 
 If an opinion passes all six, give it real weight. Trained eyes catch things yours miss, and a good professional has seen many relationships shaped like yours. If it fails several, you're holding a mechanic's "she's fine."
 
@@ -45,7 +45,7 @@ Individual therapy can be one of the most useful things a person does, which is 
 
 So when it lands at your end of the sofa as "my therapist agrees you're controlling," three things have happened. A professional heard a story. Your partner summarised what was said back. And the summary arrived mid-argument, which is where summaries go to get edited. That's [a secondhand account](ch:secondhand-accounts) with a certificate stapled to it.
 
-Therapy vocabulary swung as a club has a Decoder page: [weaponised therapy-speak](/playbook/weaponized-therapy-speak). It works in both directions. Your own therapist has heard your version. Quoting them at your partner is the same move with the arrows reversed.
+Therapy vocabulary swung as a club has a Pattern Decoder page: [weaponised therapy-speak](/playbook/weaponized-therapy-speak). It works in both directions. Your own therapist has heard your version. Quoting them at your partner is the same move with the arrows reversed.
 
 ### Couples counselling with a controlling partner
 
@@ -61,7 +61,7 @@ A careful couples counsellor sees each partner alone before working with both, a
 
 ### The diagnosis from a distance
 
-The internet will diagnose your partner for free, in under a minute, with background music. A stranger in a ring light lists eleven signs of a covert narcissist. He has nine. So does your postman. A chatbot reads three of his texts, pasted in with your commentary, and finds "a pattern consistent with narcissistic abuse." It has never met him. It has never met anyone.
+The internet will diagnose your partner for free, in under a minute, with background music. A stranger in a ring light lists eleven signs of a covert narcissist. He has nine. So does your mail carrier. A chatbot reads three of his texts, pasted in with your commentary, and finds "a pattern consistent with narcissistic abuse." It has never met him. It has never met anyone.
 
 Psychiatry has a rule about the famous version of this. In 1973 the American Psychiatric Association wrote into its ethics code that psychiatrists shouldn't give a professional opinion about a public figure they haven't examined. It's called the Goldwater Rule, and psychiatrists still argue about where its edges are. The principle underneath is the job sheet. No examination, no finding.
 
@@ -99,7 +99,7 @@ Before you look: which question from the checklist does each one fail?
 
 ::: sort
 - A chatbot reads your summary of the argument and agrees with you. || What didn't they have? Everything except your account, typed at your angriest.
-- Your partner quotes their therapist in the middle of an argument. What do you ask yourself? || What did that person actually see, and who told them?
+- Your partner quotes their therapist in the middle of an argument. What do you ask yourself? || What did this person actually see, and who told them?
 - Your own counsellor, after a year: "I've noticed you describe being frightened when he drinks." || Passes. She saw you over time, and she's describing what you've said rather than diagnosing him.
 - A couples counsellor who has only seen you together, while you're afraid to speak. || What did they see? An edited script.
 - A court reporter met each parent for an hour and never saw the messages. || What didn't they have? The record. Get it to them through your lawyer.
@@ -158,11 +158,11 @@ question: My friend thinks they might be in a manipulative relationship. What do
 seo: How to help a friend in a toxic relationship: what to say
 short: To help a friend weigh a relationship that might be toxic, ask questions instead of handing over a verdict. "What do you want?" does more than "Leave him." Stay steady, keep your outrage out of the room, and keep the door open whatever they decide. If there's violence, a threat or fear, stop weighing and help them get safe.
 ---
-You will be handed other people's situations. Once it's known that you've read a book like this, they arrive constantly. A friend at the kitchen table. A sister on the phone at eleven at night. A colleague who opens with "Can I ask you something odd?"
+You will be handed other people's situations. Once it's known that you've read a book like this, they arrive constantly: a friend at the kitchen table, a sister on the phone at eleven at night, a colleague who opens with "Can I ask you something odd?"
 
 The instinct is to supply the verdict. You've read a book about this, you have opinions, and they've just described someone who checks the mileage on her car. Resist it. The reasons are practical.
 
-Picture your friend standing on a chair with their head through a loft hatch, in the dark. You're below, holding the torch. Your job is to put the light where they point and keep it steady. Whoever's on the chair gets to look first.
+Picture your friend standing on a chair with their head through an attic hatch, in the dark. You're below, holding the flashlight. Your job is to put the light where they point and keep it steady. Whoever's on the chair gets to look first.
 
 ## What do I say to a friend in a toxic relationship?
 
@@ -182,11 +182,11 @@ Ask yourself: am I about to ask a question or hand over a verdict?
 
 **It costs them the way back to you.** If you told them to leave and they stayed, they now can't tell you what happened next. Some people vanish from their support at exactly the moment they most need it, because they can't face the friend who was told and ignored.
 
-## Two ways to drop the torch
+## Two ways to drop the flashlight
 
 ### The escalator
 
-The escalator swings the torch round the loft yelling "Rat! That's a rat! It's definitely a rat!" Being the most outraged person in the room feels like loyalty. It's rarely the most useful thing on offer.
+The escalator swings the flashlight around the attic yelling "Rat! That's a rat! It's definitely a rat!" Being the most outraged person in the room feels like loyalty. It's rarely the most useful thing on offer.
 
 Escalation makes the situation harder to describe honestly. Your friend starts editing what they tell you so as not to set you off, which means you get a worse account every time. It makes going back shameful, so if they stay, you lose them. And it puts your feelings into a room that already had plenty.
 
@@ -194,11 +194,11 @@ It's also how a friend who knows the partner from one wedding ends up casting hi
 
 ### The minimiser
 
-The minimiser switches the torch off. "There's nothing up there. Every couple argues. He's lovely, though. Are you sure you're not reading into it?"
+The minimiser switches the flashlight off. "There's nothing up there. Every couple argues. He's lovely, though. Are you sure you're not reading into it?"
 
 People minimise because they like the partner, because the couple is a fixture at every birthday, and because the truth would be inconvenient. Most of us have said "every couple argues" to dodge a hard dinner. Sometimes they're right, and nothing is up there.
 
-But a minimiser teaches your friend that bringing it to you costs more than keeping quiet, so they stop bringing it. And if something is up there, you've just joined the chorus telling them their reaction is too big. The Decoder calls that [minimization](/playbook/minimization).
+But a minimiser teaches your friend that bringing it to you costs more than keeping quiet, so they stop bringing it. And if something is up there, you've just joined the chorus telling them their reaction is too big. The Pattern Decoder calls that [minimization](/playbook/minimization).
 
 ::: pull
 Between *"That's disgusting, you have to leave"* and *"Oh, he doesn't mean it"* sits *"That sounds hard. Tell me more about what happened."* It holds more weight than either.
@@ -220,11 +220,11 @@ Between *"That's disgusting, you have to leave"* and *"Oh, he doesn't mean it"* 
 What each one does:
 
 - **"What happened, exactly?"** Then stay there. Most of the work is getting from interpretation to events. "Horrible" is a verdict. "He told my sister I was unstable" is an event.
-- **"How often?"** The [pattern questions](ch:one-thing-is-not-a-pattern), asked gently.
-- **"What happened when you told them?"** [The naming test](ch:the-naming-test), without anyone having to call it that.
+- **"How often?"** These are the [pattern questions](ch:one-thing-is-not-a-pattern), asked gently.
+- **"What happened when you told them?"** This is [the naming test](ch:the-naming-test), without anyone having to call it that.
 - **"What's it like when it's good?"** Few people ask this. The answer tells you a great deal, and it tells your friend you aren't running a prosecution.
 - **"What would you need?"** It moves toward action without prescribing one.
-- **"What do you want?"** Often the first time anyone has asked.
+- **"What do you want?"** This is often the first time anyone has asked.
 
 ## When they ask for the verdict
 
@@ -255,7 +255,7 @@ The same rules hold if the "relationship" is a group: a church, a team, a coach 
 
 ## Steady, fierce or switched off
 
-Before you look: is each one holding the torch, swinging it, or switching it off?
+Before you look: is each one holding the flashlight, swinging it, or switching it off?
 
 ::: sort
 - "I always knew there was something off about him." || Swinging it, backwards in time. A verdict nobody asked for, about the past.
@@ -267,7 +267,7 @@ Before you look: is each one holding the torch, swinging it, or switching it off
 - "What did he say, exactly?" || Holding it. Events, not adjectives.
 :::
 
-## The torch, held
+## The flashlight, held
 
 ::: scene
 *Made up, but you've met these people.*
@@ -329,7 +329,7 @@ short: Seeing red flags everywhere after a toxic or controlling relationship is 
 ---
 You got out. Your smoke alarm came with you, still set for the old kitchen.
 
-[The first chapter](ch:you-learned-to-see-this-is-how-you-learn-to-weigh) used the smoke alarm and the toast. After a controlling relationship, that alarm is wired to a hair trigger. A colleague's "Quick question?" is a house fire. A date who arrives five minutes early is a house fire with sirens. Your new neighbour waves and you spend the evening wondering what she wants.
+[The first chapter](ch:you-learned-to-see-this-is-how-you-learn-to-weigh) used the image of a smoke alarm that can't tell burnt toast from a fire. After a controlling relationship, that alarm is wired to a hair trigger. A colleague's "Quick question?" is a house fire. A date who arrives five minutes early is a house fire with sirens. Your new neighbour waves and you spend the evening wondering what she wants.
 
 There are two quick fixes, and both are bad. You can pull the battery: decide you're healed and walk into the next charming person's kitchen with no alarm at all. Or you can obey every ring: stop dating, quit the job, move out of every kitchen in the world. This chapter is the third option. You turn the alarm down, you test it, and you keep it.
 
@@ -373,14 +373,14 @@ Some entries will be real. Leave them in. The log is for counting, and sorting c
 Go back through each entry and ask three questions.
 
 - **What exactly set it off?** A specific act, or a resemblance: the same aftershave, the same phrase, the same jaw? [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm) has the test.
-- **Which room am I in?** A new manager asking where you were at ten is the wide room's ordinary behaviour. Your ex asking was the local room's.
+- **Which room am I in?** A new manager asking where you were at ten is ordinary behaviour in the wide room, the everyday world. Your ex asking was behaviour from the local room, where suspicion was correct.
 - **Whose voice is this?** If the alarm sounds exactly like the old relationship, mark it.
 
 Plenty of entries turn out to be resemblance, which is cheap. Behaviour is what costs. Mark the few that are behaviour, and keep watching them.
 
 ### Weeks 5 to 8: small trusts, small tests
 
-Now, with people you've no reason to fear, extend things you can afford to lose. Lend a book. Accept a lift. Tell a new friend something small and true. Say no to a minor plan and watch what it costs. The price of a small no is one of the best single readings you can take of a new person, and [Weighing someone new](ch:weighing-someone-new) has the timeline for dating.
+Now, with people you've no reason to fear, extend things you can afford to lose. Lend a book. Accept a ride. Tell a new friend something small and true. Say no to a minor plan and watch what it costs. The price of a small no is one of the best single readings you can take of a new person, and [Weighing someone new](ch:weighing-someone-new) has the timeline for dating.
 
 Write the results in the log. "Said I couldn't do Saturday. She said 'next time' and meant it." Those lines matter more than the alarms, because they're the alarm being told it was wrong, with evidence.
 
@@ -396,7 +396,7 @@ Second, and this is the point: did the real alarms still ring? If someone in tho
 
 Turning the alarm down is for the world. For the person you left, keep it exactly where it is.
 
-Contact from an ex after leaving often arrives sweet: an apology, a memory, a crisis only you can help with. The Decoder files that under [hoovering](/playbook/hoovering-relief-bait). It also arrives through other people. His mother is worried about him. Her best friend thinks you should talk. That's [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), and the alarm should ring at it whatever the messenger's tone.
+Contact from an ex after leaving often arrives sweet: an apology, a memory, a crisis only you can help with. The Pattern Decoder files that under [hoovering](/playbook/hoovering-relief-bait), the name for pulling someone back in. It also arrives through other people. His mother is worried about him. Her best friend thinks you should talk. That's [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), and the alarm should ring at it whatever the messenger's tone.
 
 If you share children, a home, a business or a court case, the contact may not stop for years. [What is post-separation abuse?](/longafter/what-is-post-separation-abuse) in The Long After covers what keeps going after the relationship ends.
 
@@ -490,11 +490,11 @@ Treat the fear as enough. Get somewhere safe, tell one person outside the relati
 
 ## What to do instead of weighing
 
-Three things, in order.
+There are three things to do instead, in this order.
 
 **Distance first, when you can get to it safely.** Physical separation, even for a night. Almost everything else is easier from somewhere else, and not much is easier from the inside. If leaving itself looks dangerous, the domestic abuse service will help you plan it.
 
-**One person outside who knows.** Not for advice. For the fact of someone knowing. [Isolation](/playbook/isolation) is the mechanism, and one person who knows starts to break it. Tell them plainly, including the parts that sound exaggerated.
+**One person outside who knows.** You want them for the fact of someone knowing, not for advice. [Isolation](/playbook/isolation) is the mechanism, and one person who knows starts to break it. Tell them plainly, including the parts that sound exaggerated.
 
 **People whose job this is.** Domestic abuse services, child protection, legal aid, and their equivalents wherever you are. They exist in many countries. Many are free, they have heard this before, and they won't be shocked. They also know things about money, housing and legal options that no book can tell you, because those answers are local.
 
@@ -528,7 +528,7 @@ In these conditions, acting on an incomplete read is discernment working correct
 
 ## Say the conditions without looking
 
-Cover the top of this page. These are the five. Check that you could name each one.
+Cover the top of this page. Here are the five conditions. Check that you could name each one.
 
 ::: check The five conditions
 ☐ Violence, or a threat of it, toward anyone or anything, including pets, property, children, or themselves, used as leverage.
@@ -551,7 +551,7 @@ On a Thursday night he punches the wall beside her head. Then he says, quietly, 
 
 She reaches for the notebook out of habit, and stops. There has been violence, and a threat of more. There is nothing left to weigh.
 
-On Friday, after he leaves for work, she rings the domestic abuse service where she lives from her work phone, before she packs anything. The adviser doesn't ask her to prove anything. They talk about what to take, where to go and who to tell, and later about her job and legal advice. That afternoon she collects the children and takes them, and their passports, to her mother's flat across town.
+On Friday, after he leaves for work, she calls the domestic abuse service where she lives from her work phone, before she packs anything. The adviser doesn't ask her to prove anything. They talk about what to take, where to go and who to tell, and later about her job and legal advice. That afternoon she collects the children and takes them, and their passports, to her mother's apartment across town.
 
 The notebook stays in the kitchen drawer.
 :::
@@ -592,9 +592,9 @@ question: How do I tell people I was wrong about someone, or tell a friend they 
 seo: How to admit you were wrong about someone: what to say
 short: To admit you were wrong about someone, tell the people who heard your first verdict, briefly: what you said, what you think now, and that you don't need a reply. Telling a friend "you were right about him" works the same way. Keep it short, skip the backstory and self-punishment, and never retract something true because someone pushes you to.
 ---
-A verdict about a person travels. It goes to your sister, your group chat, your mum, the friend who tells everyone everything. When your view changes, the verdict keeps travelling without you, because nobody announced the update.
+A verdict about a person travels. It goes to your sister, your group chat, your mother, the friend who tells everyone everything. When your view changes, the verdict keeps travelling without you, because nobody announced the update.
 
-Picture a station announcement. "Passengers for the 5.42 to the airport: this train will now depart from platform nine." The old information, the new information, what to do about it. Nobody explains the signalling fault, apologises for the history of the railway, or asks the passengers to say it's all right. Then the tannoy goes quiet, and everyone moves to platform nine.
+Picture a station announcement. "Passengers for the 5:42 to the airport: this train will now leave from platform nine." The old information, the new information, what to do about it. Nobody explains the signalling fault, apologises for the history of the railway, or asks the passengers to say it's all right. Then the speaker goes quiet, and everyone moves to platform nine.
 
 ## How do I tell people I was wrong about someone?
 
@@ -617,7 +617,7 @@ Ask yourself: who heard my first verdict, and have they heard the update?
 The most common one. Same volume as the original: a verdict delivered in the group chat gets corrected in the group chat, and a verdict told to your dad over Sunday lunch gets corrected to your dad.
 
 ::: script To the people who heard it
-**You:** A while ago I told you Ana was cold and only with Gareth for his money. I was wrong. I've got to know her, she's shy and works nights, and I was unfair. I didn't want that hanging around.
+**You:** A while ago I told you Ana was cold and only with Gareth for his money. I was wrong. I've come to know her, she's shy and works nights, and I was unfair. I didn't want that hanging around.
 **If they say:** Ha, I did wonder.
 **You:** Fair. Anyway, that's the update.
 **If they say:** Are you sure? You were really convinced.
@@ -693,15 +693,15 @@ Before you look: would each one get everyone to the right platform?
 
 Kevin typed the message four times before he sent it to the family chat. "I told you all Lisa was overreacting about Nathan. I was wrong. I've heard what happened. I believe her."
 
-For two years he had defended his brother-in-law. Nathan drove Kevin to the airport at 4am, remembered his kids' birthdays, and rang him now and then, worried. "Lisa's been so up and down. I just want her to get help."
+For two years he had defended his brother-in-law. Nathan drove Kevin to the airport at 4am, remembered his kids' birthdays, and called him now and then, worried. "Lisa's been so up and down. I just want her to get help."
 
 So when his sister said Nathan checked her phone and decided which friends she could see, Kevin told the chat she was being dramatic. "He's the most patient man I know."
 
 In March Lisa left. She showed Kevin the messages: hundreds, telling her where to be, who she'd be "punished" for seeing, and that her own family thought she was unstable. Several quoted Kevin, word for word.
 
-The worried calls hadn't been concern. Nathan had been feeding Kevin the story so that Kevin would carry it to Lisa. That's what the Decoder calls [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), and Kevin had been one without knowing it.
+The worried calls hadn't been concern. Nathan had been feeding Kevin the story so that Kevin would carry it to Lisa. That's what the Pattern Decoder calls [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), and Kevin had been one without knowing it.
 
-He rang his sister before he wrote to the chat, which Nathan isn't in. "You were right, and I didn't listen. I'm sorry. I'm on your side." She read his draft for the chat and said yes, as long as her messages stayed out of it.
+He called his sister before he wrote to the chat, which Nathan isn't in. "You were right, and I didn't listen. I'm sorry. I'm on your side." She read his draft for the chat and said yes, as long as her messages stayed out of it.
 
 Two days later Lisa asked him to come with her to the lawyer's. He went.
 :::
@@ -748,7 +748,7 @@ Start small and go up in steps. Rely on someone for something minor, share somet
 
 ## The staircase
 
-Picture the stairs in an old house. You don't take them three at a time in the dark. You put a little weight on each step, feel it hold, then move up. If one creaks badly, you step back down and go round. Nobody calls that paranoid. It's how people climb old stairs.
+Picture the stairs in an old house. You don't take them three at a time in the dark. You put a little weight on each step, feel it hold, then move up. If one creaks badly, you step back down and go around. Nobody calls that paranoid. It's how people climb old stairs.
 
 ::: ask
 Ask yourself: if this step gives way, can I afford the fall?
@@ -759,7 +759,7 @@ Here's a staircase for a new person: a friend, a partner, a colleague. The order
 ::: compare The steps
 | Step | What you give | What you watch |
 |---|---|---|
-| 1. Small reliance | A lift, a lent book, "meet you at seven." | Do they turn up? Does the book come back? |
+| 1. Small reliance | A ride, a lent book, "meet you at seven." | Do they turn up? Does the book come back? |
 | 2. Small confidence | Something true and minor about you. | Does it stay with them? |
 | 3. A small no | Turning down a plan or a favour. | What does it cost, over the next few days? |
 | 4. A real disagreement | Saying something they did bothered you. | Can it be named? Does repair happen? |
@@ -812,7 +812,7 @@ Before you look: is each one a sensible step, a skipped one, or a staircase nobo
 ::: scene
 *Made up, but you've met these people.*
 
-On Thursday Pam is flat again in the alto section, apologising to everyone within earshot, and Gloria, sixty-three, hums over the top of her. Four days earlier, walking home after the concert, she told Pam all of it: the thirty-one years, the money, why she left. Pam listened to the end and asked if she wanted tea.
+On Thursday Pam is out of tune again in the alto section, apologising to everyone within earshot, and Gloria, sixty-three, hums quietly over the top of her to help. Four days earlier, walking home after the concert, Gloria told Pam all of it: the thirty-one years, the money, why she left. Pam listened to the end and asked if she wanted tea.
 
 It took eight months. Two years after she left, Gloria joined the choir and found herself next to Pam.
 
@@ -824,9 +824,9 @@ Step three: Pam invited her away for a weekend. Gloria said no. "No worries," Pa
 
 Meanwhile a woman from Gloria's book club repeated a small thing she'd told her about her ex, to the whole book club. Gloria dropped that step, said nothing more personal there, and noticed she didn't conclude anything about the rest of the world.
 
-Step four came in spring. Pam forgot her birthday, then rang the next day. "I forgot, I've no excuse, and I'm sorry. Can I take you out on Saturday?"
+Step four came in spring. Pam forgot her birthday, then called the next day. "I forgot, I have no excuse, and I'm sorry. Can I take you out on Saturday?"
 
-Gloria checks her diary, and says yes.
+Gloria checks her calendar, and says yes.
 :::
 
 ::: warn Steps are for people who've passed the gate
