@@ -425,7 +425,7 @@ question: Is there a worksheet to help me think through whether someone is manip
 seo: Is it manipulation? A printable worksheet to weigh it
 short: A printable worksheet that walks one situation in a relationship through the whole method: the danger check, the two-sided question, three explanations, the four pattern blanks, and two separate sentences for what you believe and what you'll do. Print it, fill it in by hand, and keep it somewhere private.
 ---
-One sheet per situation. Fill it in by hand, in daylight, somewhere private. If you live with someone who reads your things, keep it in your head instead, or use initials. Your safety outranks your paperwork.
+One sheet per situation. Fill it in by hand, in daylight, somewhere private. If you live with someone who reads your things, keep it in your head instead, or use initials. Your safety outranks your paperwork. Take your time with it, with a warm drink beside you if that helps, because a line is allowed to stay blank until you know.
 
 ::: sheet weighing
 
@@ -647,7 +647,7 @@ Read down the "what actually happened" lines, not across them. One entry tells y
 - **Ran soft** means you saw less: the charming one who sulked at the first no.
 - **Look for clusters.** Are you hot on people who remind you of someone, soft on charm, good at work but shaky with family, or right about the behaviour and wrong about the reason?
 
-Then use it. If you know you run twenty points hot on one kind of person, knock twenty points off the next time your gut says 85%. The wrong entries are the valuable ones, because they're the only ones carrying new information.
+Then use it. If you know you run twenty points hot on one kind of person, knock twenty points off the next time your gut says 85%. The wrong entries are the valuable ones, because they're the only ones carrying new information. A wrong entry can sting, and it deserves the patience you would give a friend who had made it: you were doing your best with what you knew then.
 
 If you can't fill in *what would show me wrong*, you have a position and no call. Look hard, too, at any entry marked 95 or 100: [Certainty is the tell](ch:certainty-is-the-tell) explains why.
 
@@ -675,7 +675,9 @@ This page is the book's own evidence standard, applied to the book.
 
 ## Where it is most likely to fail
 
-**On someone currently inside a coercive situation.** This is the book's central risk and it is real. Every argument here (consider alternatives, check your instrument, wait for a pattern) is available for misuse against exactly the reader who most needs to act. The safeguards in [This book in the wrong hands](ch:this-book-in-the-wrong-hands), [Before you test](ch:before-you-test-is-testing-safe), [Helping someone else weigh](ch:helping-someone-else-weigh) and [When weighing stops](ch:when-weighing-stops) exist because of this, and they may not be enough for every reader. If these chapters are making you slower and more apologetic instead of clearer, something has gone wrong and you should stop.
+**On someone currently inside a coercive situation.** This is the book's central risk and it is real. Every argument here (consider alternatives, check your instrument, wait for a pattern) is available for misuse against exactly the reader who most needs to act. The safeguards in [This book in the wrong hands](ch:this-book-in-the-wrong-hands), [Before you test](ch:before-you-test-is-testing-safe), [Helping someone else weigh](ch:helping-someone-else-weigh) and [When weighing stops](ch:when-weighing-stops) exist because of this, and they may not be enough for every reader.
+
+If these chapters are making you slower and more apologetic instead of clearer, something has gone wrong, the fault is the book's and not yours, and you should stop.
 
 **On grief.** [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis) names the problem and cannot solve it. Analysis holding up a loss will not be dislodged by better analysis.
 

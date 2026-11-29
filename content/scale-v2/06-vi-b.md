@@ -10,7 +10,7 @@ Picture two mechanics. The first hands back your keys and says, "She's fine." Th
 
 Plenty of expert opinions about people reach you like the first mechanic's. "My therapist says you're the problem." "The counsellor thinks we're both to blame." "This video says he's a covert narcissist."
 
-You've passed one of these on yourself. Most of us have quoted a podcast at someone mid-argument, host's name and all.
+You've passed one of these on yourself. Most of us have quoted a podcast at someone mid-argument, host's name and all. If you have ever doubted what you saw in your own kitchen because a professional's opinion pointed the other way, you were extending the trust a qualification is meant to earn, and the doubt did not mean you were wrong.
 
 ## Can a therapist tell if someone is a narcissist?
 
@@ -120,13 +120,13 @@ What the counsellor hasn't heard is that Rohan checks Paula's receipts every nig
 
 At home he says, "Even the counsellor thinks you're inflexible about money."
 
-Paula runs the six questions in her head on the bus. What did the counsellor see? Two people, one of them editing. What is she trained in? Her website says relationship work, mostly. Who is her client? The couple. What didn't she have? The receipts, the card, the two days.
+Paula sits near the back of the bus with her bag held against her, and runs the six questions in her head. What did the counsellor see? Two people, one of them editing. What is she trained in? Her website says relationship work, mostly. Who is her client? The couple. What didn't she have? The receipts, the card, the two days.
 
-Paula contacts the domestic abuse service where she lives, from a work computer. They help her find a counsellor who knows coercive control, and she books a session on her own.
+Paula contacts the domestic abuse service where she lives, from a work computer, closing the window twice before she goes through with it. They help her find a counsellor who knows coercive control, and she books a session on her own.
 
 The new counsellor's first question is, "Is there anything you can't say in front of him?"
 
-"Most things," Paula says.
+"Most things," Paula says, and the room does not tense around her answer.
 :::
 
 ::: warn If someone uses an expert, or this chapter, on you
@@ -196,7 +196,7 @@ It's also how a friend who knows the partner from one wedding ends up casting hi
 
 The minimiser switches the flashlight off. "There's nothing up there. Every couple argues. He's lovely, though. Are you sure you're not reading into it?"
 
-People minimise because they like the partner, because the couple is a fixture at every birthday, and because the truth would be inconvenient. Most of us have said "every couple argues" to dodge a hard dinner. Sometimes they're right, and nothing is up there.
+People minimise because they like the partner, because the couple is a fixture at every birthday, and because the truth would be inconvenient. Most of us have said "every couple argues" to dodge a hard dinner. Sometimes they're right, and nothing is up there. If you have been either kind of friend, it was most likely fear of losing them or fear for them, which comes from caring, and it can be done differently next time.
 
 But a minimiser teaches your friend that bringing it to you costs more than keeping quiet, so they stop bringing it. And if something is up there, you've just joined the chorus telling them their reaction is too big. The Pattern Decoder calls that [minimization](/playbook/minimization).
 
@@ -249,7 +249,7 @@ Usually not in those words. Telling someone to leave ends the conversation, and 
 
 ## If they go back
 
-People often go back, sometimes more than once. Keep the door open anyway, and don't make them earn their way back through it. The friend who can still be called can be the reason the next attempt works. [If you go back](/longafter/if-you-go-back) in The Long After is written for them, without judgement, if they want it.
+People often go back, sometimes more than once. Keep the door open anyway, and don't make them earn their way back through it. If you feel you failed them because they went back, the open door is the help, and it was already there. The friend who can still be called can be the reason the next attempt works. [If you go back](/longafter/if-you-go-back) in The Long After is written for them, without judgement, if they want it.
 
 The same rules hold if the "relationship" is a group: a church, a team, a coach with a following. Don't argue doctrine. Keep the relationship warm and ask questions they can answer privately. [Weighing a group](ch:weighing-a-group) has the one that matters most.
 
@@ -286,11 +286,11 @@ Lauren thinks. "Since the spring. Maybe five times."
 
 "What happened when you told him it bothered you?"
 
-A long pause. "I haven't. I don't think I'm allowed to." Lauren hears herself say it and puts her chopsticks down.
+A long pause. "I haven't. I don't think I'm allowed to." Lauren hears herself say it and puts her chopsticks down, and for a moment neither of them looks at the other.
 
 Maria doesn't say "that's control." She says, "That sounds hard. I'm not going anywhere."
 
-The bill comes. Lauren photographs the receipt and sends it. Maria asks if she wants to split a dessert.
+The bill comes. Lauren photographs the receipt and sends it. Maria asks if she wants to split a dessert, and Lauren's smile arrives a moment late.
 
 That night Maria finds the number of the domestic abuse service where Lauren lives, and saves it, in case Lauren asks.
 :::
@@ -335,7 +335,7 @@ There are two quick fixes, and both are bad. You can pull the battery: decide yo
 
 ## Is it normal to see red flags everywhere after a toxic relationship?
 
-Yes. Your alarm was set in a room where suspicion was correct, and it's still firing at that room's rate. That's an honest reading from the wrong room, and it can be reset. The aim is an alarm that rings at smoke and stays quiet for toast.
+Yes. Your alarm was set in a room where suspicion was correct, and it's still firing at that room's rate. That's an honest reading from the wrong room, and it can be reset. If you have ever cancelled a good dinner because the kindness felt wrong, and gone home ashamed, that was an alarm doing the job it was trained to do, by someone else. The aim is an alarm that rings at smoke and stays quiet for toast.
 
 Why it was set that high is covered elsewhere. [Most people, most days](ch:most-people-most-days) explains the two rooms, and [Your detector has a history](ch:your-detector-has-a-history) digs up whose voice the alarm is using. The body's side of it, the startle and the scanning, is in [What your nervous system is doing](/longafter/what-your-nervous-system-is-doing) in The Long After.
 
@@ -425,7 +425,7 @@ Before you look: where does each alarm belong?
 ::: scene
 *Made up, but you've met these people.*
 
-On the bus home from the third date, fourteen months after leaving Lee, Yasmin writes one line in her log. *Leon, clothes comment. Alarm: big.*
+On the bus home from the third date, fourteen months after leaving Lee, Yasmin writes one line in her log, her breathing still quick. *Leon, clothes comment. Alarm: big.*
 
 At dinner Leon had said, "You should wear green more. It really suits you." Her stomach dropped. Lee used to lay her clothes out on the bed.
 
@@ -437,7 +437,7 @@ On the fourth date she wears black. When Leon mentions green again, she says, "I
 
 That same week, Lee's mother messages. "He's not sleeping. One call from you would help him so much."
 
-Yasmin doesn't turn that alarm down. She screenshots it, doesn't reply, and adds a line to her log.
+Yasmin doesn't turn that alarm down. She feels the old pull to answer, strong for a minute and then fainter. She screenshots it, doesn't reply, and adds a line to her log.
 :::
 
 ::: warn When the alarm is right
@@ -466,7 +466,7 @@ question: When should I stop trying to work out what's happening and just get sa
 seo: Scared of your partner? When to stop and get safe
 short: Stop weighing and get safe if there's been violence or the threat of it, a child is at risk, you're cut off from help, leaving is made difficult or dangerous, or you're physically scared of your partner or anyone. You don't need proof, whatever you're told. In danger, call your local emergency number. Otherwise, contact your local domestic abuse service.
 ---
-Everything in this book assumes you have room to think. This chapter is about the conditions where you don't, and where thinking is the wrong activity.
+Everything in this book assumes you have room to think. This chapter is about the conditions where you don't, and where thinking is the wrong activity. If you are reading with one ear listening for a door or a car, you can read quickly, and you can stop at any point and act.
 
 It appeared as rule three in [This book in the wrong hands](ch:this-book-in-the-wrong-hands). It appears again here, at full strength, because you now have a book's worth of tools and might otherwise use them somewhere they don't belong.
 
@@ -551,7 +551,7 @@ On a Thursday night he punches the wall beside her head. Then he says, quietly, 
 
 She reaches for the notebook out of habit, and stops. There has been violence, and a threat of more. There is nothing left to weigh.
 
-On Friday, after he leaves for work, she calls the domestic abuse service where she lives from her work phone, before she packs anything. The adviser doesn't ask her to prove anything. They talk about what to take, where to go and who to tell, and later about her job and legal advice. That afternoon she collects the children and takes them, and their passports, to her mother's apartment across town.
+On Friday, after he leaves for work, she calls the domestic abuse service where she lives from her work phone, before she packs anything. The adviser doesn't ask her to prove anything, and for the first time in a year Donna doesn't have to interpret what someone's calm is hiding. They talk about what to take, where to go and who to tell, and later about her job and legal advice. That afternoon she collects the children and takes them, and their passports, to her mother's apartment across town.
 
 The notebook stays in the kitchen drawer.
 :::
@@ -560,7 +560,7 @@ The notebook stays in the kitchen drawer.
 
 Many people in these situations say the danger was only part of what kept them in place. The rest was a standard they held themselves to: the sense that they weren't allowed to act until they could prove it, justify it, or explain it to someone else's satisfaction.
 
-So here is the sentence, one more time. It outranks everything else in this book.
+If you spent months or years weighing, writing and waiting, that was a careful mind trying to be fair, and it was never a failure; this page is where being fair stops being your job. So here is the sentence, one more time. It outranks everything else in this book.
 
 ::: pull
 **You do not owe anyone certainty before you protect yourself.** Not them, not your family, not a court, not a friend, and not this book.
@@ -628,7 +628,7 @@ You don't need to explain how you came to think it. The explanation is where peo
 
 ### "You were right"
 
-Harder, because it costs pride instead of time. A friend warned you about someone, you defended them, maybe you went quiet on the friend for a while. Now you know.
+Harder, because it costs pride instead of time. A friend warned you about someone, you defended them, maybe you went quiet on the friend for a while. Now you know. The sting is real: you defended them out of loyalty, and loyalty gave a bad answer this time without being a bad thing.
 
 ::: script To the person who warned you
 **You:** You told me last year you were worried about how Callan talked to me. I didn't want to hear it. You were right, and I'm sorry I pushed you away for saying it.
@@ -697,9 +697,9 @@ For two years he had defended his brother-in-law. Nathan drove Kevin to the airp
 
 So when his sister said Nathan checked her phone and decided which friends she could see, Kevin told the chat she was being dramatic. "He's the most patient man I know."
 
-In March Lisa left. She showed Kevin the messages: hundreds, telling her where to be, who she'd be "punished" for seeing, and that her own family thought she was unstable. Several quoted Kevin, word for word.
+In March Lisa left. She showed Kevin the messages in a parked car with the engine still running, because neither of them wanted to go inside: hundreds, telling her where to be, who she'd be "punished" for seeing, and that her own family thought she was unstable. Several quoted Kevin, word for word.
 
-The worried calls hadn't been concern. Nathan had been feeding Kevin the story so that Kevin would carry it to Lisa. That's what the Pattern Decoder calls [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), and Kevin had been one without knowing it.
+The worried calls hadn't been concern. Nathan had been feeding Kevin the story so that Kevin would carry it to Lisa. That's what the Pattern Decoder calls [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), and Kevin had been one without knowing it. Trusting a man who had been kind to him was an ordinary thing to do, and it doesn't make Lisa's two years of being doubted any lighter.
 
 He called his sister before he wrote to the chat, which Nathan isn't in. "You were right, and I didn't listen. I'm sorry. I'm on your side." She read his draft for the chat and said yes, as long as her messages stayed out of it.
 
@@ -730,7 +730,7 @@ Everyone who gets this far is carrying the same question, and it's usually asked
 
 *If I can never really be certain about anyone, if impressions aren't evidence, if intent can't be read, if my own instrument is bent and the tests take months, how am I ever supposed to trust another person again?*
 
-The answer is that you were never doing it the way you think you were.
+The answer is that you were never doing it the way you think you were. If you flinch when a text arrives, or rehearse a sentence three times before saying it to someone kind, you are exactly where a careful person would be after what you have been through.
 
 ## Trust was never a verdict
 
@@ -785,7 +785,7 @@ Not in the sense of certainty, and you never needed to. People with good relatio
 
 Calibration, from [the first chapter](ch:you-learned-to-see-this-is-how-you-learn-to-weigh), means matching how sure you are to how often you're right. It can't stop you being deceived, because nothing does, and any book claiming otherwise should be checked against [Certainty is the tell](ch:certainty-is-the-tell).
 
-Its job is to make trust affordable. A person with no way to weigh has two strategies, and both are terrible. Trust everyone, and keep getting hurt. Or trust nobody, and be safe and alone.
+Its job is to make trust affordable. A person with no way to weigh has two strategies, and both are terrible. Trust everyone, and keep getting hurt. Or trust nobody, and be safe and alone. If you once trusted fast and paid for it, you were doing what people do when nobody has taught them the steps, and nobody learns the steps without a fall or two.
 
 Someone who can weigh has a third option. They can extend trust early, because they'll notice. They can be wrong on a Tuesday and correct by Friday. They can risk being close to people, because being wrong is no longer catastrophic. It's recoverable.
 
@@ -818,7 +818,7 @@ It took eight months. Two years after she left, Gloria joined the choir and foun
 
 Step one: Gloria lent her a coat after a wet rehearsal. It came back dry-cleaned, with a chocolate in the pocket, which felt like overdoing it, and also nice.
 
-Step two: over a drink, Gloria mentioned she was divorced. She waited to hear it come back from someone else. It never did.
+Step two: over a drink, Gloria mentioned she was divorced. She waited, a little braced, to hear it come back from someone else. It never did.
 
 Step three: Pam invited her away for a weekend. Gloria said no. "No worries," Pam said, and two weeks later asked about something else.
 
@@ -826,7 +826,7 @@ Meanwhile a woman from Gloria's book club repeated a small thing she'd told her 
 
 Step four came in spring. Pam forgot her birthday, then called the next day. "I forgot, I have no excuse, and I'm sorry. Can I take you out on Saturday?"
 
-Gloria checks her calendar, and says yes.
+Gloria checks her calendar, taking a moment longer than she needs to, and says yes.
 :::
 
 ::: warn Steps are for people who've passed the gate

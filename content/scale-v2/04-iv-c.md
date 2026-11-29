@@ -6,7 +6,7 @@ short: In the first months you have almost no record, so don't try to weigh the 
 ---
 Week three. They know your coffee order. They've met your dog on video. They've named the cottage you'll rent in March, and the dog is invited.
 
-You're delighted. You're also reading this at 1am, which tells you something too.
+You're delighted. You're also reading this at 1am, phone dimmed against your chest so the screen doesn't wake anyone, which tells you something too, and neither the delight nor the reading needs an apology.
 
 Both are allowed. What you can know in the first ninety days is less than you'd like. What you can watch is more than you think.
 
@@ -74,6 +74,8 @@ The communication researcher Jeffrey Hall estimated how much time it takes to ma
 
 Sometimes the second. If your last relationship was cold, ordinary kindness can feel suspicious, and your alarm calls it love bombing. What makes something love bombing is what it does to your freedom. How nice it feels doesn't come into it. Kindness that respects your pace is kindness. Kindness that needs you to keep up is pressure. And if you've said no to something and they argued with it, that wasn't your history talking. That was the brake.
 
+If you have ever backed away from someone kind because the kindness felt unfamiliar, or stayed with someone because the early weeks were so lovely, each choice was made by a person doing their best with the signals they had, and neither says anything bad about you.
+
 [Your detector has a history](ch:your-detector-has-a-history) covers alarms built in an old relationship. If you're dating after one that hurt you, so does the Long After chapter in the bridge below.
 
 ## Trusting your gut when dating
@@ -111,13 +113,13 @@ Zara's last boyfriend sent flowers to her office on their second date, and a yea
 
 In week four he says he thinks he's falling for her, and that his friend has a cottage by the sea they could borrow in March.
 
-She doesn't diagnose him. She presses the brake. "I like you a lot. I want to keep it to once a week for now, and I'm not ready for a weekend away."
+She doesn't diagnose him. She presses the brake, with a sentence she rehearsed twice in the bathroom mirror and still says a little too fast. "I like you a lot. I want to keep it to once a week for now, and I'm not ready for a weekend away."
 
 Diego goes pink. "Right. Sorry. My sister calls me a golden retriever." The good-morning texts carry on, a little less often. He asks how her pottery class went, and remembers the teacher's name. Saturday arrives as planned.
 
 Two weeks later, over pasta, he mentions that he's asked his friend to keep March free for them. "Just in case. No pressure."
 
-Zara puts her fork down. Her sister thinks he's adorable. Her stomach still thinks every keen man is her ex. The brake has worked once.
+Zara puts her fork down. Her sister thinks he's adorable. Her stomach still thinks every keen man is her ex. The brake has worked once, and she keeps her fingers around her water glass so nobody can see them.
 
 She says, "Let's talk about March in March," and watches his face.
 :::
@@ -188,7 +190,7 @@ She cooked for three days and she's lovely. She also asks if you've booked your 
 
 Weigh it with [The cost of "no"](ch:the-cost-of-no). Last year you did go to your partner's family. She didn't speak to you until February. Your aunt called to ask why you'd "abandoned" her. When contact came back, it came back with a condition: next year, no excuses.
 
-**Controlling.** The warmth is real, and it's also the currency. Love that's switched off when you choose differently is what the Pattern Decoder calls [conditional love](/playbook/conditional-love). "After everything I've done" is a [guilt legacy](/playbook/guilt-legacy), the aunt's phone call is [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment), and the key used without asking is your adult life with a door that doesn't lock.
+**Controlling.** The warmth is real, and it's also the currency. Love that's switched off when you choose differently is what the Pattern Decoder calls [conditional love](/playbook/conditional-love). "After everything I've done" is a [guilt legacy](/playbook/guilt-legacy), the aunt's phone call is [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment), and the key used without asking is your adult life with a door that doesn't lock. If the sound of a key turning in your front door has ever made you stop mid-sentence, that reaction was real, and it was never ingratitude.
 
 That's the line between the first two chairs. Your dad disapproves of your choices. Your mother invoices you for them.
 
@@ -218,7 +220,7 @@ Weigh it with [Difference is not malice](ch:difference-is-not-malice). She has n
 
 There's one more chair, and it's yours.
 
-You arrived with a script. You're braced for your mother before she's said anything, and you snapped at your dad about the gravy, even though it was only a gravy comment. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you.
+You arrived with a script. You're braced for your mother before she's said anything, and you snapped at your dad about the gravy, even though it was only a gravy comment. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you. If you have ever driven home convinced you were the unreasonable one, that conviction was most likely learned in this house, and a conviction that was learned can be unlearned slowly.
 
 That doesn't cancel anything above. Your mother's prices are real. But [Your detector has a history](ch:your-detector-has-a-history), and this is the room it was built in, so check it here more than anywhere.
 
@@ -280,7 +282,7 @@ Say the plan, say it again, and don't add reasons. Each reason is something new 
 
 Kerry's mother lent her fifteen thousand toward her apartment. There was no paperwork. "Family doesn't need contracts." Since then her mother has had a key, an opinion about Kerry's boyfriend and a standing expectation of Sunday lunch.
 
-Kerry's new job has weekend shifts, and she starts to feel ungrateful. So she weighs her mother's chair.
+Kerry's new job has weekend shifts, and she starts to feel ungrateful, a small hot guilt she carries through the whole commute. That feeling was the debt talking, and it is an ordinary thing to feel when help came without terms. So she weighs her mother's chair.
 
 Is her mother like this with everyone? Kerry's brother, who borrowed nothing, skips Sundays all the time and gets a shrug. As for power, her mother holds the loan and the key.
 
@@ -290,7 +292,7 @@ On Monday her mother texts that she "didn't realise the money bought so little."
 
 A sulk would have been disappointment. This is control: [financial control](/playbook/financial-control), [favour debt](/playbook/favor-debt), and a brother sent as the messenger.
 
-Kerry changes the locks first. Then she calls a free debt advice service about repaying a family loan, and writes to her mother with a schedule she can actually keep.
+Kerry changes the locks first, and the first night the new key turns in the door, the apartment is quiet in a way it hasn't been since the loan. Then she calls a free debt advice service about repaying a family loan, and writes to her mother with a schedule she can actually keep.
 :::
 
 ## If home isn't safe
@@ -325,7 +327,7 @@ question: Is my boss just bad at managing, or is this something worse?
 seo: Bad boss vs toxic boss: how to tell if it's coercion
 short: A bad boss is bad at the job: disorganised, moody, unclear, sometimes unfair, and it usually lands on the whole team. A toxic boss is good at controlling you. They control what you can say, who you can talk to and what it costs to refuse, complain or leave, and it lands hardest on whoever objects. Review them on six lines.
 ---
-Once a year, your manager fills in a form about you. This chapter hands you the pen.
+Once a year, your manager fills in a form about you. This chapter hands you the pen. If you have ever sat in the car park with the engine still running, rehearsing how to walk in, you have probably started this review in your head already.
 
 Plenty of bad bosses aren't villains. They were good at the job, got promoted for it, and now do a different job nobody trained them for, badly, while forwarding you emails titled "FW: FW: Re: urgent??". That's miserable to work for, and it needs a different fix from a boss who is coercive.
 
@@ -425,7 +427,7 @@ Your exit scores a 1. She asked about a transfer, and Sandra said she'd support 
 
 Lines 1 to 3 are fine. Lines 4 to 6 are on the floor. Sandra is fine at her job and very effective at controlling Katie. It's coercion: [punishment of boundaries](/playbook/punishment-of-boundaries), [controlled communication](/playbook/controlled-communication) and [intimidation](/playbook/intimidation) about her reference.
 
-That evening Katie starts a dated log at home. She gets advice from the employment advice service where she lives, and starts applying elsewhere before she says another word to Sandra.
+Two years of wondering whether the problem was her is what a person does when the harm has no name yet, and the six lines have just given it one. That evening Katie shuts the laptop and sits for a minute in the quiet apartment, relieved to see in numbers what she had only been able to feel. Then she starts a dated log at home. She gets advice from the employment advice service where she lives, and starts applying elsewhere before she says another word to Sandra.
 :::
 
 ## When it's more than a bad job
@@ -466,7 +468,7 @@ short: Every friendship runs a ledger of give and take. In a hard season it tips
 ---
 Your friend has called you every night for six weeks.
 
-You know their ex's new partner's name, her job, and the name of her dog. Meanwhile you've been promoted, moved apartments and adopted a cat, and your friend knows about none of it, because every call opens with "okay, so he's posted again."
+You know their ex's new partner's name, her job, and the name of her dog. Meanwhile you've been promoted, moved apartments and adopted a cat, and your friend knows about none of it, because every call opens with "okay, so he's posted again." You answer anyway, with the phone on speaker beside the sink, partly because a ringing phone is hard to ignore and partly because you love them, and both are true.
 
 At this point you're a podcast they call into.
 
@@ -480,7 +482,7 @@ Maybe, or maybe they're in a hard season. Look past now. In a hard season the gi
 
 Everyone says friends don't keep score. Everyone also knows exactly who hasn't bought a round since 2019. If nobody springs to mind, it might be you.
 
-A ledger isn't petty if you do it honestly, and honest means both columns. That's the difference from the rigged file in [The file that builds itself](ch:the-file-that-builds-itself). A rigged file only collects evidence against someone. A ledger records what they gave too.
+A ledger isn't petty if you do it honestly, and honest means both columns. If drawing one makes you feel disloyal, that feeling is loyalty, a sign you're trying to keep the friendship rather than end it. That's the difference from the rigged file in [The file that builds itself](ch:the-file-that-builds-itself). A rigged file only collects evidence against someone. A ledger records what they gave too.
 
 Draw two columns: **what I gave**, **what I got**. Then draw it twice.
 
@@ -556,13 +558,13 @@ Maureen and Jackie have been friends for forty years. Since spring, Maureen has 
 
 Maureen draws the ledger. Now: all one way. When Maureen was widowed twelve years ago, Jackie slept on her sofa for a week and made the funeral sandwiches. She still calls every anniversary.
 
-Maureen tries a small no. "I need tonight off, Jackie."
+Maureen tries a small no. She pauses first, because "I need tonight off" feels like the rudest thing she has ever said to her oldest friend. "I need tonight off, Jackie."
 
 "God, of course," Jackie says. "I've been a lot. Thursday?"
 
 In month eight Jackie arrives with wine, coat still on. "Okay. Your turn. Talk."
 
-Maureen talks for two hours about her grandson's driving test.
+Maureen talks for two hours about her grandson's driving test, her coffee going cold beside her.
 :::
 
 ## Season or pattern?
@@ -656,7 +658,7 @@ The healthy pack stays about the same size. The high-demand one keeps growing, a
 
 If yes, it's probably just a group, however demanding it is. If leaving means old friends go silent, your name stops being said and people who left are treated as traitors, the group is using belonging as a lock. Start with this question.
 
-In a healthy group, leaving is a change of schedule. You stop going, people say they'll miss you, and someone still sends you a birthday message. In a high-demand group, leaving is treated as betrayal, and the punishment is the whole social world you built inside it. The Pattern Decoder calls it [ostracism](/playbook/ostracism).
+In a healthy group, leaving is a change of schedule. You stop going, people say they'll miss you, and someone still sends you a birthday message. In a high-demand group, leaving is treated as betrayal, and the punishment is the whole social world you built inside it. The Pattern Decoder calls it [ostracism](/playbook/ostracism). If you stayed longer than you now think you should have, that was a person who wanted belonging and found it, and the price was set by the group, not by your wanting.
 
 You can often answer the question without leaving. Think of the last three people who left. Are they still spoken to? Are they spoken *about*? In what tone?
 
@@ -706,11 +708,11 @@ She tells Brett she's stepping back to being a customer.
 
 "Totally respect it," Brett replies. "I'll take you out of the team chat. It's for people who are committed."
 
-Within a day, thirty-nine of the forty stop replying. One posts about people who "quit on their dreams". Shauna reads it twice. [Love bombing](/playbook/love-bombing) on the way in, [sunk cost exploitation](/playbook/sunk-cost-exploitation) in the middle, [ostracism](/playbook/ostracism) at the door: the Collective is a high-demand group.
+Within a day, thirty-nine of the forty stop replying. One posts about people who "quit on their dreams". Shauna reads it twice, standing in her kitchen after the kettle has clicked off. [Love bombing](/playbook/love-bombing) on the way in, [sunk cost exploitation](/playbook/sunk-cost-exploitation) in the middle, [ostracism](/playbook/ostracism) at the door: the Collective is a high-demand group.
 
 On Tuesday Natalie texts. "Coffee? Not Collective stuff. Just us."
 
-Shauna says yes.
+Shauna says yes, and is surprised by how unsteady her voice sounds on the word.
 :::
 
 ## Open the pack again

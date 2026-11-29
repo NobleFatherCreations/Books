@@ -33,7 +33,7 @@ The first sentence is the thermometer. The second is the thermostat. The trap is
 
 People believe they must first *establish* harm in order to be *entitled* to act on it. So they build a case. They gather, they wait for a clearer instance, they hold on through another year because the evidence isn't conclusive yet, and they aren't the sort of person who would leave over something they couldn't prove.
 
-The case is being built for a tribunal that doesn't exist. You're polishing a closing speech for a court that has never once sat, and the judge you're waiting for is you, on the day you finally feel sure enough. For many people that day doesn't come.
+The case is being built for a tribunal that doesn't exist. You're polishing a closing speech for a court that has never once sat, and the judge you're waiting for is you, on the day you finally feel sure enough. For many people that day doesn't come. If you stayed another year because you wanted to be fair to them, that was a kind instinct pointed the wrong way, and the year was not a failure of yours.
 
 You've walked out of a movie halfway through without a certificate proving it was bad.
 
@@ -123,11 +123,11 @@ One Sunday he writes the two sentences instead.
 
 *"What I'm going to do is skip her work dinners until spring and see a counsellor on my own, because I'm tired of the drive home."*
 
-He tells her plainly. She's hurt, then asks, "Is this about the furniture store?"
+He tells her plainly, at the kitchen table, with his coffee gone cold and his voice quieter than he meant. She's hurt, then asks, "Is this about the furniture store?"
 
 "Yes."
 
-She goes quiet. Then: "I thought you found it funny."
+She goes quiet. Then: "I thought you found it funny." He feels something he has carried for eight months come off all at once.
 
 In March her firm has its spring dinner. She hasn't said whether she'll tell the story. He hasn't said whether he's coming. They're both being very casual about the calendar.
 :::
@@ -165,7 +165,7 @@ short: When you'll never know the truth, because the person is gone, would lie, 
 ---
 Suppose the answer arrived tonight. An envelope on the doormat: *Yes, he meant it.* Or *No, she never did.* What would you do differently tomorrow?
 
-Plenty of people, asked honestly, say: nothing much. The apartment stays the apartment. The divorce stays done. The friend stays gone. The question stopped needing information a while ago. It's doing some other job.
+Plenty of people, asked honestly, say: nothing much. The apartment stays the apartment. The divorce stays done. The friend stays gone. The question stopped needing information a while ago. It's doing some other job. If you have lain awake with that question, that was the part of you that loved them asking for an ending, and it deserves a gentler answer than "move on".
 
 Picture a browser tab you opened two years ago and never closed. You've stopped seeing it. It sits there among dozens of others, quietly eating memory, and every so often something starts playing audio and you can't find which tab it is. Closing it doesn't delete the page. You can open it again if anything new is ever published. Nearly nothing ever is.
 
@@ -192,7 +192,7 @@ The information rarely turns up, and the question keeps going anyway, because it
 
 An unresolved question keeps a relationship alive. As long as *did he ever mean it?* stays open, he's still a live presence: still being consulted, still being argued with, still taking up a chair in the room. Closing the question means letting the person actually leave, which is a loss, which is [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis).
 
-It also protects you from a verdict you don't want. If you never conclude, you never have to accept either *it was real and I lost it* or *it wasn't real and I gave it fifteen years*. Both are unbearable in different ways, so the mind holds the question open indefinitely, and calls it thoroughness.
+It also protects you from a verdict you don't want. If you never conclude, you never have to accept either *it was real and I lost it* or *it wasn't real and I gave it fifteen years*. Both are unbearable in different ways, so the mind holds the question open indefinitely, and calls it thoroughness. If you have kept one open for years, you were shielding yourself from a loss too large to hold all at once, and nothing about that was foolish.
 
 ::: pull
 The demand for certainty is often a form of attachment. Ask what would have to be true for you to stop needing to know. The answer is rarely a fact.
@@ -274,11 +274,11 @@ Tonight she runs the check. Nobody left would tell her the truth, there's no rec
 
 So she writes it down. *"I don't know when it started, and here's how I'm going to live anyway. I'll assume the marriage was mostly real and ended badly. I'll mute his sister. I won't ask Joe again. I'll tell my sister the subject is closed, and mean it."*
 
-She sticks it to the fridge and mutes the sister. Then her phone buzzes. It's a friend.
+She reads it aloud once to the empty apartment, and her voice cracks on "anyway". She sticks it to the fridge and mutes the sister. Then her phone buzzes, and for a second her whole body leans toward it. It's a friend.
 
 *Did you see what his sister just posted?*
 
-Bianca looks at the fridge.
+Bianca looks at the fridge. The longing under all that checking was never foolish: it was grief, looking for a fact to hold.
 :::
 
 ::: warn When someone else closes the question for you
@@ -307,7 +307,9 @@ short: To stop second-guessing yourself about people, keep a track record. Each 
 ---
 A logbook takes a few minutes a month, and it gets more useful every month you keep it.
 
-Picture placing a bet on a horse race. You write the slip, hand it over, and the race runs. What the bookmaker will never do is take your slip after the horses have crossed the line. Your memory will. It takes bets after every race, lets you pick the winner, and then tells you you're a natural. That's [hindsight bias](ch:the-biases-in-everyone), and it's why so few people know how good their judgement is. The record keeps being rewritten, usually in their favour, and for some people always against them.
+Picture placing a bet on a horse race. You write the slip, hand it over, and the race runs. What the bookmaker will never do is take your slip after the horses have crossed the line. Your memory will. It takes bets after every race, lets you pick the winner, and then tells you you're a natural, or, on a bad night at the kitchen table, tells you that you should have seen it coming.
+
+That's [hindsight bias](ch:the-biases-in-everyone), and it's why so few people know how good their judgement is. The record keeps being rewritten, usually in their favour, and for some people always against them.
 
 The fix is boring, and it works. Write the slip first.
 
@@ -354,7 +356,7 @@ Now read down the last column, because that's where the tilt lives. This person 
 
 ## What you'll find
 
-After eight or ten entries, a direction appears. Many people have one, and few know theirs before they measure. It's like hearing your own voice on a recording: it was always there, and everyone else already knew.
+After eight or ten entries, a direction appears. Many people have one, and few know theirs before they measure. It's like hearing your own voice on a recording: it was always there, and everyone else already knew. Finding yours can sting, because every entry behind it was a real moment when you were trying to protect yourself or someone you loved with what you knew then. The tilt is what your caution learned along the way, and it can be adjusted without anyone being blamed.
 
 - *I run hot on people who remind me of my father.*
 - *I'm consistently too generous to people who are charming to me.*
@@ -402,11 +404,11 @@ Before you look: what's missing or broken in each entry?
 
 Tasha's second date with Dave ends at the bus stop. He asks for a third, she says no, and watches his face. "No worries, another time," he says, and means it.
 
-On the bus home she opens the logbook and adds it to his line. The percentage stays where it was.
+On the bus home, with her breath fogging the window, she opens the logbook and adds it to his line. The percentage stays where it was.
 
 The logbook was her counsellor's idea, after the divorce, and Tasha started it mostly to make her counsellor stop suggesting it. By October there were eleven entries. Down the last column: the manager she was sure hated her, wrong. The neighbour she thought was nosy, wrong, just lonely. Her cousin's boyfriend, called controlling at 55%: right. He's gone, and the cousin is back at family dinners.
 
-Then the pattern. Three entries about charming men, all marked "fine, just friendly" at 80% or higher. All three wrong. One borrowed money and vanished. One sulked for a week when she cancelled a date.
+Then the pattern. Three entries about charming men, all marked "fine, just friendly" at 80% or higher. All three wrong. It stings to see that in her own handwriting, and she lets it sting. One borrowed money and vanished. One sulked for a week when she cancelled a date.
 
 In November she met Dave at a friend's birthday. He was funny, attentive, and asked for her number before the cake came out. Her gut said 85%, lovely.
 
@@ -434,7 +436,7 @@ question: Why am I suddenly so sure about everything? Am I seeing clearly, or be
 seo: Is it paranoia if you're right? Certainty as a red flag
 short: Certainty as a tell means treating a total sense of clarity as a warning sign. It isn't paranoia, and you're probably right about what you escaped. But people who've just left one controlling belief system are prime recruits for the next. So check the shape: does it explain everything, survive every fact, punish doubt, and grow surer without new evidence?
 ---
-This catches people who've just done everything right.
+This catches people who've just done everything right. If that's you, the clarity you feel was earned the hard way, and nobody is asking you to give it up, only to look at what it is holding.
 
 Someone leaves a coercive relationship, or a controlling church, or a family that was rewriting reality on them. They've learned to see. They arrive on the other side carrying one enormous, correct realisation: *I was lied to, comprehensively, for years, and everyone around me went along with it.*
 
@@ -547,13 +549,13 @@ The message from Crystal arrives forty minutes after Irene is removed from the g
 
 Irene reads it twice, standing in the kitchen with her coat still on. Then she gets out the receipt she did her sums on this morning and, on the back, runs the five points.
 
-She left her husband in January, after six years of him checking her phone and telling her she imagined things. By March she'd found an online recovery group run by a coach called Crystal. It was wonderful at first. They believed her within a minute.
+She left her husband in January, after six years of him checking her phone and telling her she imagined things. By March she'd found an online recovery group run by a coach called Crystal. It was wonderful at first. They believed her within a minute, which after six years of being doubted was exactly what she needed.
 
 Then the explanations widened. Her mother was a narcissist too. So was her manager. Her best friend, who'd asked whether she'd been sleeping, was a "flying monkey," the group's name for anyone who takes the other side. Doubting any of it meant you were "still trauma bonded." The paid tier, Level Two: Total Clarity, started Friday.
 
 The receipt said: explains everything, yes. Can't be wrong, yes. Doubt costs, she'd just found out. Clean split, the healed and the bonded. Urgency, Friday. It was the same [isolation](/playbook/isolation) and the same doubt-is-betrayal rule that her marriage had run on.
 
-The line that got her removed was one sentence long. "I'm not sure my manager is a narcissist. I think she's just stressed."
+She feels the old drop of being told what she thinks, and then, a moment later, a steadiness that has nothing to do with the group's certainty. The line that got her removed was one sentence long. "I'm not sure my manager is a narcissist. I think she's just stressed."
 :::
 
 Many survivor groups are nothing like this, and they're often the reason people get out. The test from [Who benefits from your verdict](ch:who-benefits-from-your-verdict) sorts them: can you say an inconvenient thing and still belong?
@@ -640,7 +642,7 @@ Even if every bit of the change is genuine, you're allowed to decide it came too
 
 ## Should I give them a second chance?
 
-That's yours to decide, and you don't need anyone's permission, including this book's. If you do give one, make it a chance with terms: what specifically changes, how you'll both know, and what happens if it doesn't. If you're afraid of them, read the warning below before you set any terms. A second chance with no terms is the first chance with a short break in the middle.
+That's yours to decide, and you don't need anyone's permission, including this book's. If you do give one, make it a chance with terms: what specifically changes, how you'll both know, and what happens if it doesn't. If you're afraid of them, read the warning below before you set any terms. A second chance with no terms is the first chance with a short break in the middle. If you hoped for months that it was real, that was love doing what love does, and hoping was never the mistake.
 
 This chapter won't tell you to go back, to stay, or to stay away. People reconcile and it works. People leave for good and that works. The audit is for seeing clearly whichever you choose, and [Assessment is not decision](ch:assessment-is-not-decision) explains why seeing and choosing are separate jobs. You can also watch month six from your own apartment.
 
@@ -677,7 +679,7 @@ At the May coffee she said therapy was going "incredibly." At the June coffee he
 
 It was the control again, run from across town: a [future](/playbook/future-faking) she described and never built, and sweetness timed to his leaving.
 
-Then her sister let slip that Zainab had gone to one session, in April. And that she'd been calling Malik's colleagues to ask how he was "coping."
+Then her sister let slip that Zainab had gone to one session, in April. Malik feels the old cold drop and, this time, doesn't argue with it. And that she'd been calling Malik's colleagues to ask how he was "coping."
 
 Malik adds both dates to his note, and calls a domestic abuse service to ask what to do about the calls to his colleagues.
 :::
@@ -707,7 +709,7 @@ In the car, Jamie says, "Your mother asked about the website and actually listen
 
 "She asked a follow-up question. I nearly pulled over."
 
-Aaron realises he hasn't braced once all day.
+Aaron realises he hasn't braced once all day, and has to look out of the window for a moment.
 :::
 
 ::: warn Before you wait and watch
