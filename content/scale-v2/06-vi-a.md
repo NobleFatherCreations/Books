@@ -71,13 +71,15 @@ An accusation is about theirs, and that's where the first sentence has to carry 
 
 **Decision** needs something else entirely: what you want, what you can bear, what it costs, what you'd need in order to go, and who would help. Evidence feeds the decision.
 
+The same goes for "is this person bad, or is this just how the situation works?" If a partner is controlling you, you don't need to decide which before you act.
+
 ## How to decide when you're not sure
 
 Plenty of real decisions get made in the middle of the scale, at 40 or 60 per cent, which is exactly where nobody has written you any instructions. Three ideas do most of the work.
 
 ### Windows and walls
 
-Some decisions are windows. You open one, it's too cold, you shut it again. Examples are a weekend at your sister's, muting the group chat, seeing a counsellor on your own, opening a bank account in your name, skipping one family dinner, or saying no to one thing and watching what it costs.
+Some decisions are windows. You open one, it's too cold, you shut it again. Examples are a weekend at your sister's, muting the group chat, seeing a counsellor on your own, opening a bank account in your name, skipping one family dinner, or saying no to one thing and noticing what it costs.
 
 Some decisions are walls. Once one's knocked through, it stays knocked through. Examples are telling the whole family at the wedding, posting about it, moving in together, signing a joint mortgage, having a baby, or quitting with nothing lined up.
 
@@ -87,7 +89,7 @@ Waiting belongs on the list too. Another year of waiting for the thermometer is 
 
 ### Small safe experiments
 
-When you can't tell, change one small thing in your own life and watch what happens. See your friends every week for a month. Keep one evening a week for yourself. Take the overtime you'd been turning down because it caused an argument, and see whether the argument comes. None of these is a trap set for someone. They're changes you were allowed to make anyway, and the response is information.
+When you can't tell, change one small thing in your own life and notice what happens. See your friends every week for a month. Keep one evening a week for yourself. Take the overtime you'd been turning down because it caused an argument, and see whether the argument comes. None of these is a trap set for someone. They're changes you were allowed to make anyway, and the response is information.
 
 A good experiment is small, and it's yours: you'd be glad you ran it even if the answer turned out boring. [The cost of "no"](ch:the-cost-of-no) shows how to read the price of a small refusal, and [The naming test](ch:the-naming-test) is the version with words.
 
@@ -100,7 +102,7 @@ Only experiment where [Before you test: is testing safe?](ch:before-you-test-is-
 Size the response to two things: how sure you are, and what it costs to be wrong. [The two errors](ch:the-two-errors-and-what-they-actually-cost) gave you the price tags.
 
 ::: tree
-- If you're not very sure and being wrong costs little → Watch, write down what you see with dates, and keep living. A note beats a theory.
+- If you're not very sure and being wrong costs little → Notice what happens, write down what you see with dates, and keep living. A note beats a theory.
 - If you're not very sure but being wrong could cost your safety → Protect yourself anyway. You don't owe anyone certainty first. Go to [When weighing stops](ch:when-weighing-stops).
 - If you're fairly sure and the stakes are ordinary → Open a window: a reversible step that changes how exposed you are, then see what happens.
 - If you're sure, or you simply don't want this any more → You can take the wall. Prepare it properly, with someone outside who knows.
@@ -152,6 +154,8 @@ If someone tells you that you can't leave, step back or say no until you've prov
 :::
 
 ::: try Try it in three minutes
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Write the two sentences about whatever is on your mind. Then look at the second one and label it: window or wall? If it's a wall, write one thing you'd need in place first. If you couldn't write the second sentence until the first one reached certainty, you've found what has been keeping you in place.
 :::
 
@@ -268,7 +272,7 @@ Yes. An apology can help, but it's one possible ingredient, and the one you cont
 
 Bianca's ex-husband moved to Valencia two years ago and blocked everyone, including their dog's vet. She still doesn't know when the affair started. Year two of the marriage, or year nine?
 
-She checks his sister's social media about twice a week. She's asked three mutual friends, one of them twice. Her own sister now says "Valencia?" whenever Bianca takes a breath, to save time.
+She checks his sister's social media about twice a week. She's asked three mutual friends, one of them twice.
 
 Tonight she runs the check. Nobody left would tell her the truth, there's no record, and there's been nothing new in a year. She wouldn't believe him if he called, and the answer would change nothing: the house is sold, and she likes her apartment.
 
@@ -278,7 +282,7 @@ She reads it aloud once to the empty apartment, and her voice cracks on "anyway"
 
 *Did you see what his sister just posted?*
 
-Bianca looks at the fridge. The longing under all that checking was never foolish: it was grief, looking for a fact to hold.
+Bianca looks at the fridge. The longing under all that checking was grief, looking for a fact to hold.
 :::
 
 ::: warn When someone else closes the question for you
@@ -294,6 +298,8 @@ People expect closing without a verdict to feel like defeat. It often feels like
 The weight is the obligation to keep working on it: the checking, the timeline, the permanent pending state. Setting that obligation down is available to you today, and it doesn't need anyone's permission, including your own past self's.
 
 ::: try Try it tonight
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Pick the one question you keep reopening. Write *"I don't know, and here's how I'm going to live anyway,"* and underneath it three behaviours: one thing you'll stop checking, one person you'll stop asking, one explanation you'll act on. Date it. If there's a real tab, profile or thread you keep going back to, mute or close it before you put the pen down.
 :::
 
@@ -370,7 +376,7 @@ Your tilt shows up in your judgements, and once you know it you can correct for 
 
 ## How do I stop second-guessing myself?
 
-Move the argument out of your head and onto paper. Write each call, how sure you are and what would prove you wrong, then check back in a few months. After ten entries you'll know whether your doubts are earned. Second-guessing feeds on a record nobody kept. A kept one gives the doubt something real to argue with.
+Move the argument out of your head and onto paper. Write each call, how sure you are and what would prove you wrong, then look back in a few months. After ten entries you'll know whether your doubts are earned. Second-guessing feeds on a record nobody kept. A kept one gives the doubt something real to argue with.
 
 ## Two ways to misuse it
 
@@ -392,7 +398,7 @@ Before you look: what's missing or broken in each entry?
 - "She's lying about the overtime. 95%. Nothing would change my mind." || The third line gives it away. That's a position wearing a percentage.
 - "He's bad news." || No percentage, and nothing that would show you wrong. A mood holding a pen.
 - Written in September about something you thought in March: "Knew it all along. 90%." || A slip filled in after the race. Hindsight wins every bet it places.
-- "My sister's husband is controlling. 60%. If she still comes on the girls' weekend in May." || Complete. Check it in June.
+- "My sister's husband is controlling. 60%. If she still comes on the girls' weekend in May." || Complete. Look at it in June.
 - You hear yourself say "I knew it." What do you ask? || Did I write the call down before I knew how it ended?
 - "My neighbour hates me. 70%. If she waves back after I fix the fence. Happened: she waved, and brought over a cake." || Complete, and wrong. That's the useful kind.
 :::
@@ -420,6 +426,8 @@ She wrote it down, knocked twenty points off for charm, and picked the first no 
 You never need a good track record to be allowed to protect yourself. If someone points at your logbook and says "see, you're often wrong, so you're wrong about me," reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). A tilt is something you correct for. It's never a reason to stop believing what you saw. And the logbook is for calls, not for danger. If you're frightened of someone, don't write a percentage. Go to [When weighing stops](ch:when-weighing-stops).
 
 ::: try Try it now
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Write your first entry: one call about someone you've been weighing, a percentage, and one thing that would show you wrong. Two minutes. Then set a reminder for three months from today that says only "What happened?"
 :::
 
@@ -573,6 +581,8 @@ Slowing down applies to beliefs about the world and to frameworks that explain e
 :::
 
 ::: try Try it in five minutes
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Pick the belief you've grown most certain of in the last six months, about a person, a group or the world. Write it at the top of a page and run the five points: explains everything, can't be wrong, doubt costs, clean split, certainty outrunning evidence. Score it out of five. If it scores three or more, find one person who disagrees and ask for their best case.
 :::
 
@@ -608,7 +618,7 @@ Change in people who abuse a partner is slower, harder and less common. Julia Ba
 
 The most detailed UK study asked the women themselves. In Project Mirabal, Liz Kelly and Nicole Westmarland followed men through perpetrator programmes for a year. In the women's reports, physical and sexual violence fell sharply. The everyday abuse (belittling, intimidation, controlling behaviour) was more common to begin with, and it improved less than the violence did.
 
-So the headline behaviour can stop while the shape underneath stays put. Don't only watch the thing they apologised for. Watch what your no costs. [The cost of "no"](ch:the-cost-of-no) has the price list.
+So the headline behaviour can stop while the shape underneath stays put. Don't only look at the thing they apologised for. Notice what your no costs. [The cost of "no"](ch:the-cost-of-no) has the price list.
 
 ## The before-and-after audit
 
@@ -619,7 +629,7 @@ Real and performed change tend to look different at one, six and twelve months. 
 |---|---|---|
 | **Month 1** | Names specific behaviours without being prompted. Awkward rather than fluent. Gets their own help, and goes. Accepts you may need distance, and sets no deadline. | Big gestures, flowers, a four-page letter. Fluent therapy vocabulary. "So are we good?" by the weekend. A lot of talk about how hard this is for *them*. |
 | **Month 6** | The change holds when it's inconvenient. Your no costs less than it did. They mention their own slips before you do. Subjects you couldn't raise are raisable again. | The sweetness has worn off, roughly on schedule. The old behaviour is back in a new outfit. "After all the work I've done" appears, as a bill. Slips get blamed on you. |
-| **Month 12** | Boring. The change has stopped being an event. You've stopped tracking because there's nothing to track. It held through a bad month: a job loss, an illness, Christmas. | Back at the start, or the cycle has gone around again. "I changed for you and you're still punishing me." A new apology, word for word the old one. |
+| **Month 12** | Boring. The change has stopped being an event. You've stopped noticing because there's nothing to notice. It held through a bad month: a job loss, an illness, Christmas. | Back at the start, or the cycle has gone around again. "I changed for you and you're still punishing me." A new apology, word for word the old one. |
 :::
 
 The month-one counterfeit has Pattern Decoder pages. Promises of a future that never gets built are [future faking](/playbook/future-faking). Sudden sweetness just as you pull away is [relief bait](/playbook/hoovering-relief-bait). "That's all in the past now" is an [accountability reset](/playbook/accountability-reset). And if the whole thing runs on a loop, warm then cold then warm again, that's the [idealise-devalue-discard cycle](/playbook/idealize-devalue-discard-cycle).
@@ -632,7 +642,7 @@ Ask yourself: is this change happening when nobody's watching?
 
 Almost anyone can be on their best behaviour for two weeks. It's called a first date. What's hard to fake is the same change through a bad week, an argument they didn't win, a no they didn't like, and a long stretch where nobody's watching or praising them. Those conditions take months to come around. Change that hasn't met them hasn't been tested yet.
 
-The test that matters most is the situation that used to set it off. If he controlled the money, watch the month an unexpected bill arrives. If she sulked whenever you saw your friends, watch the weekend away with them.
+The test that matters most is the situation that used to set it off. If he controlled the money, notice the month an unexpected bill arrives. If she sulked whenever you saw your friends, notice the weekend away with them.
 
 ## Whose project it is
 
@@ -642,9 +652,11 @@ Even if every bit of the change is genuine, you're allowed to decide it came too
 
 ## Should I give them a second chance?
 
-That's yours to decide, and you don't need anyone's permission, including this book's. If you do give one, make it a chance with terms: what specifically changes, how you'll both know, and what happens if it doesn't. If you're afraid of them, read the warning below before you set any terms. A second chance with no terms is the first chance with a short break in the middle. If you hoped for months that it was real, that was love doing what love does, and hoping was never the mistake.
+That's yours to decide, and you don't need anyone's permission, including this book's. If you do give one, make it a chance with terms: what specifically changes, how you'll both know, and what happens if it doesn't. If you're afraid of them, read the warning below before you set any terms. A second chance with no terms is the first chance with a short break in the middle.
 
-This chapter won't tell you to go back, to stay, or to stay away. People reconcile and it works. People leave for good and that works. The audit is for seeing clearly whichever you choose, and [Assessment is not decision](ch:assessment-is-not-decision) explains why seeing and choosing are separate jobs. You can also watch month six from your own apartment.
+If you hoped for months that it was real, that's understandable: hope is a normal answer to an apology, and it doesn't tell you the change was real.
+
+This chapter won't tell you to go back, to stay, or to stay away. People reconcile and it works. People leave for good and that works. The audit is for seeing clearly whichever you choose, and [Assessment is not decision](ch:assessment-is-not-decision) explains why seeing and choosing are separate jobs. You can also notice month six from your own apartment.
 
 ::: bridge longafter:if-you-go-back
 If you've gone back, or you're thinking about it, [If you go back](/longafter/if-you-go-back) in The Long After is written without judgement, for exactly that: what tends to be different about the leaving that lasts, and how to keep one door open.
@@ -677,9 +689,9 @@ He said yes to one coffee a month, and opened a private note: *Month 1, 6, 12. W
 
 At the May coffee she said therapy was going "incredibly." At the June coffee he mentioned he was seeing his old friend Priyanka again. Zainab went quiet, then said, "After all the work I've done, you're spending time with people who hate me?"
 
-It was the control again, run from across town: a [future](/playbook/future-faking) she described and never built, and sweetness timed to his leaving.
+Against his three lines, the June coffee had failed two: his friends had been discussed, and his no had been punished. The letter had described a [future](/playbook/future-faking) that nothing since had built.
 
-Then her sister let slip that Zainab had gone to one session, in April. Malik feels the old cold drop and, this time, doesn't argue with it. And that she'd been calling Malik's colleagues to ask how he was "coping."
+Then her sister let slip that Zainab had gone to one session, in April, and that she'd been calling Malik's colleagues to ask how he was "coping." Malik feels the old cold drop and, this time, doesn't argue with it.
 
 Malik adds both dates to his note, and calls a domestic abuse service to ask what to do about the calls to his colleagues.
 :::
@@ -727,6 +739,8 @@ If you're the one trying to change, [What changes and what doesn't](/repair/what
 :::
 
 ::: try Try it today
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Write one line: *If this change were real, what specific thing would be different in six months?* Make it something you could see, like "I can visit my sister without a cold evening after," rather than "he'll be nicer." Keep it somewhere private, with three dates beside it: one month, six months and twelve months from today.
 :::
 

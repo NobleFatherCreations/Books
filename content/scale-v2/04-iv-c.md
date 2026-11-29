@@ -8,7 +8,7 @@ Week three. They know your coffee order. They've met your dog on video. They've 
 
 You're delighted. You're also reading this at 1am, phone dimmed against your chest so the screen doesn't wake anyone, which tells you something too, and neither the delight nor the reading needs an apology.
 
-Both are allowed. What you can know in the first ninety days is less than you'd like. What you can watch is more than you think.
+Both are allowed. What you can know in the first ninety days is less than you'd like. What you can notice is more than you think.
 
 ## What you can't know yet
 
@@ -22,7 +22,7 @@ So the whole-person verdict is off the table. A pattern needs weeks to show itse
 
 Picture a driving-school car. It has two sets of pedals: the learner drives, and the instructor has a brake on the passenger side.
 
-A new relationship, or a new friendship, is that car with both of you in it. Either of you can drive fast. The thing to watch is whether your brake still works.
+A new relationship, or a new friendship, is that car with both of you in it. Either of you can drive fast. The thing to notice is whether your brake still works.
 
 - **Enthusiasm** drives fast, and slows down when you press your brake. They might be a bit disappointed, but they still slow down.
 - **Love bombing** drives fast, and treats your brake as a fault. It argues with the pedal, sulks about the pedal, or puts its foot down harder.
@@ -35,7 +35,7 @@ Ask yourself: have I actually pressed the brake yet, or only worried about it at
 
 ## Love bombing or genuine interest?
 
-Both are fast and both feel wonderful, so speed alone won't tell you. Slow things down a notch and watch. Genuine interest is disappointed, adjusts to your pace, and is still there next week. Love bombing argues with your pace, sulks, or speeds up. Watch what the attention does when you ask for less of it.
+Both are fast and both feel wonderful, so speed alone won't tell you. Slow things down a notch and notice. Genuine interest is disappointed, adjusts to your pace, and is still there next week. Love bombing argues with your pace, sulks, or speeds up. Notice what the attention does when you ask for less of it.
 
 ::: compare Enthusiasm or love bombing
 | | Enthusiasm | Love bombing |
@@ -54,13 +54,13 @@ The Pattern Decoder files the pieces separately: [love bombing](/playbook/love-b
 
 ## The first ninety days
 
-Here is what's ordinary, what to watch and when to press the brake, stage by stage. None of this is a deadline. Some people move faster, some slower, and both are fine if both of you are choosing it.
+Here is what's ordinary, what to notice and when to press the brake, stage by stage. None of this is a deadline. Some people move faster, some slower, and both are fine if both of you are choosing it.
 
-**Week one.** Ordinary: lots of questions, some nerves, texting more than you will later, a slightly edited version of their life. Worth watching: how they talk about exes ([Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) has that one), and how they treat the waiter. Press the brake if: they want a promise of exclusivity before a second date. If they push after you say no to anything physical, you're past braking: see the warning further down.
+**Week one.** Ordinary: lots of questions, some nerves, texting more than you will later, a slightly edited version of their life. Worth noticing: how they talk about exes ([Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) has that one), and how they treat the waiter. Press the brake if: they want a promise of exclusivity before a second date. If they push after you say no to anything physical, you're past braking: see the warning further down.
 
-**Month one.** Ordinary: plans for the next few weeks, meeting a friend or two, your first small disagreement, a bit of excitement about where this might go. Worth watching: the first no, in either direction. Press the brake if: they're planning years ahead, asking you to drop friends or apps, or sharing something enormous on date two and then expecting your secrets in return. The Decoder calls that last one [premature vulnerability](/playbook/premature-vulnerability-trauma-dumping), and the debt it creates is the point.
+**Month one.** Ordinary: plans for the next few weeks, meeting a friend or two, your first small disagreement, a bit of excitement about where this might go. Worth noticing: the first no, in either direction. Press the brake if: they're planning years ahead, asking you to drop friends or apps, or sharing something enormous on date two and then expecting your secrets in return. The Decoder calls that last one [premature vulnerability](/playbook/premature-vulnerability-trauma-dumping), and the debt it creates is the point.
 
-**Month three.** Ordinary: less performance on both sides. You've seen them tired and a bit boring, and they've seen you the same. Worth watching: what happens to the warmth when you have a life of your own that week. Press the brake if: you've started adapting in advance, checking their mood before you mention plans. That's the climate from [Conflict or control](ch:conflict-or-control), arriving early.
+**Month three.** Ordinary: less performance on both sides. You've seen them tired and a bit boring, and they've seen you the same. Worth noticing: what happens to the warmth when you have a life of your own that week. Press the brake if: you've started adapting in advance, checking their mood before you mention plans. That's the climate from [Conflict or control](ch:conflict-or-control), arriving early.
 
 ## The same thing, with a new friend
 
@@ -88,7 +88,7 @@ Use it as a pointer, then check where it points. If your gut can name specifics,
 
 You don't need to invent a test. Early dating hands you dozens of natural brakes: a night you're busy, a weekend you're not ready for, a topic you'd rather not discuss yet. Use a real one.
 
-Say it once, warmly, and without a speech. Then watch the next few days. If you're already afraid of how they might react, skip this and read the warning below first. [The cost of "no"](ch:the-cost-of-no) has the price list (temperature, access, framing), and it works on someone you've known for a month as well as on someone you've known for ten years.
+Say it once, warmly, and without a speech. Then notice the next few days. If you're already afraid of how they might react, skip this and read the warning below first. [The cost of "no"](ch:the-cost-of-no) has the price list (temperature, access, framing), and it works on someone you've known for a month as well as on someone you've known for ten years.
 
 ::: script Pressing the brake
 **You:** "I'm really enjoying this. I'd like to keep it to weekends for a while."
@@ -97,7 +97,7 @@ Say it once, warmly, and without a speech. Then watch the next few days. If you'
 **If they say:** "I thought we had something special."
 **You:** "We might. I'd like to find out at my speed."
 **If they say:** anything about your past, your walls, or your trust issues.
-**You:** "Maybe. Weekends, for now." Then watch what the week brings.
+**You:** "Maybe. Weekends, for now." Then notice what the week brings.
 :::
 
 ::: warn Not a pace question
@@ -130,11 +130,11 @@ Answer first, then tap.
 
 ::: sort
 - They take your "weekends only" well, and keep taking it well. || The brake works. That's most of what month one can tell you.
-- "I've never felt this way" in week two. Proof of what? || Nothing yet. True and scripted sound the same. Watch the brake.
+- "I've never felt this way" in week two. Proof of what? || Nothing yet. True and scripted sound the same. Notice the brake.
 - It's week four, they're planning March, and you're reading about love bombing at 1am. What do you ask yourself? || Have I actually pressed the brake yet, or only worried about it at 1am? Then press it once, kindly.
 - In month one, what can you actually weigh? || The pace, and what happens to it when you press the brake.
 - They push past your no about going back to theirs. || Not a pace question. A serious red flag, and you don't need to see it twice.
-- A new friend calls you their best friend after one weekend. || Fast. Probably about 190 hours early. Watch how they take your other friends.
+- A new friend calls you their best friend after one weekend. || Fast. Probably about 190 hours early. Notice how they take your other friends.
 - What separates enthusiasm from love bombing? || What the attention does when you ask for less of it. Enthusiasm adjusts. Love bombing argues, sulks or speeds up.
 :::
 
@@ -147,6 +147,8 @@ Dating again after a relationship that hurt you? [Dating when you're ready, and 
 :::
 
 ::: try Try it this week
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Pick one real thing you'd like slower: a weekend, a label, a nightly call. Write the sentence that slows it by one notch, and say it once, kindly. On day three, write one line: did the warmth stay, go cold, or speed up?
 :::
 
@@ -204,7 +206,7 @@ He's the one who says, "It's just how she is, so why do you have to make it a th
 
 He's easy to file as the enemy. Run the audience test first ([Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)). Is he like this with everyone, or only with you? He smooths things over for everyone. He's done it since he was eight, and he flinches when your mother's voice goes up.
 
-**A minimiser.** He's keeping the peace in a house where peace was expensive. That still costs you, and you're allowed to say so. He doesn't hold anything over you, though, and he may be scared of the same thing you are.
+**A minimiser.** He smooths things over, in a house where peace was expensive. That still costs you, and you're allowed to say so. He doesn't hold anything over you, though, and he may be scared of the same thing you are.
 
 Families hand out roles, and the roles outlast childhood. One child gets to be the good one, which the Decoder calls [golden child elevation](/playbook/golden-child-elevation). Another gets blamed for everything, which is [scapegoating](/playbook/scapegoating). A third ends up looking after the adults, which is [parentification](/playbook/parentification). Siblings in different roles grew up in different families under the same roof, which is why you can describe the same childhood and disagree about everything.
 
@@ -232,7 +234,7 @@ Check the same way you checked them. What does your no cost other people? Do rel
 
 ## Is my parent controlling or just difficult?
 
-Difficult parents criticise, nag, sulk and repeat themselves, but your choices stay yours. Controlling parents need to approve them. Watch for three things: your no gets punished, they reach into your adult life (money, keys, partner, children), and other relatives get sent to deliver the message. Disapproval is allowed. Punishment is the line.
+Difficult parents criticise, nag, sulk and repeat themselves, but your choices stay yours. Controlling parents need to approve them. Look for three things: your no gets punished, they reach into your adult life (money, keys, partner, children), and other relatives get sent to deliver the message. Disapproval is allowed. Punishment is the line.
 
 Add power. A parent who holds your deposit, your childcare or your inheritance can make an ordinary request work as an order. [Power changes the meaning](ch:power-changes-the-meaning) shows how.
 
@@ -253,7 +255,7 @@ Before you scroll up: difficult, controlling, or something else?
 - Your grandfather makes old-fashioned comments and drops them when you change the subject. || Difference. He controls nothing you need.
 - Your mother stops speaking to you for six weeks after you spend a holiday elsewhere. || Controlling. That's the price of a no.
 - You snap at everyone within an hour of arriving, before anyone has said anything. || Check chair five. Your detector was built in this house.
-- Your parents paid for your wedding and now decide where you spend Sundays. || Power turning gifts into orders. Watch what happens when you say no to a Sunday.
+- Your parents paid for your wedding and now decide where you spend Sundays. || Power turning gifts into orders. Notice what happens when you say no to a Sunday.
 - You've told your parents you're not staying the whole week, and you're bracing for the reaction. What do you ask yourself? || When I say no to them, do I get a sigh or a bill?
 - Your sister tells you that you're overreacting, and does the same for everyone. || A minimiser. It costs you, and she holds nothing over you.
 - Your dad says your job isn't a real job, every Christmas, and nothing else happens. || Difficult. It costs patience. Your freedom stays put.
@@ -273,7 +275,7 @@ Family arguments are hard to win because nobody's arguing about the thing. You'r
 **You:** "I know. I'm grateful. The twenty-eighth."
 :::
 
-Say the plan, say it again, and don't add reasons. Each reason is something new to argue with. Then watch the week, as you would with anyone else.
+Say the plan, say it again, and don't add reasons. Each reason is something new to argue with. Then notice the week, as you would with anyone else.
 
 ## The cost of no, at home
 
@@ -290,7 +292,7 @@ Kerry tells her she can do every other Sunday.
 
 On Monday her mother texts that she "didn't realise the money bought so little." On Wednesday Kerry's brother calls to say their mother is "really hurt" and could she just come. On Friday her mother lets herself into the apartment while Kerry's at work, "to check the smoke alarm," and leaves a repayment schedule on the kitchen table, due in six months.
 
-A sulk would have been disappointment. This is control: [financial control](/playbook/financial-control), [favour debt](/playbook/favor-debt), and a brother sent as the messenger.
+A sulk would have been disappointment. A text, a call from her brother, an entry while she was out and a repayment schedule on the table, all within five days of a no, is a price. The Decoder files it under [financial control](/playbook/financial-control) and [favour debt](/playbook/favor-debt).
 
 Kerry changes the locks first, and the first night the new key turns in the door, the apartment is quiet in a way it hasn't been since the loan. Then she calls a free debt advice service about repaying a family loan, and writes to her mother with a schedule she can actually keep.
 :::
@@ -316,6 +318,8 @@ Worried about an ageing parent, and the person controlling them? [This is writte
 If your parents took the other side when you left an abusive relationship, [Your parents](/longafter/your-parents) in The Long After is written for that.
 
 ::: try Try it before the next visit
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Choose one small no you'll say: leaving at nine, skipping one event, not discussing one subject. Write the sentence. Say it once. On day three, write down what it cost and who delivered the bill.
 :::
 
@@ -402,7 +406,7 @@ Before you scroll up: which line does each one score?
 - You declined unpaid Saturday work and your next schedule cut your hours. || Line 4, your no. That's a price.
 - No one has told you what a good month looks like. || Line 1, clarity. Bad management, unless it's kept vague on purpose.
 - Your manager asks if you can "just cover" another weekend, and you can't tell whether it's a question. What do you ask yourself? || What did my last no to this person cost me?
-- You mentioned a problem to a colleague, and your manager said "I hear you've been talking about me." || Line 5, your voice. Watch what happens next.
+- You mentioned a problem to a colleague, and your manager said "I hear you've been talking about me." || Line 5, your voice. Notice what happens next.
 - Your manager is grumpy with everyone before ten. || Not a line. That's a person who needs coffee.
 - Your manager presented your analysis to the director as theirs. || Line 3, credit. Bad if careless, worse if it happens every time.
 - You asked about a transfer, and were told they'd have to be "honest about your attitude" in any reference. || Line 6, your exit. That's a threat about your way out.
@@ -425,7 +429,7 @@ Your voice scores a 1. She mentioned the schedule to a colleague over lunch, and
 
 Your exit scores a 1. She asked about a transfer, and Sandra said she'd support it, "but I'd have to be honest about your attitude in any reference."
 
-Lines 1 to 3 are fine. Lines 4 to 6 are on the floor. Sandra is fine at her job and very effective at controlling Katie. It's coercion: [punishment of boundaries](/playbook/punishment-of-boundaries), [controlled communication](/playbook/controlled-communication) and [intimidation](/playbook/intimidation) about her reference.
+Lines 1 to 3 are fine. Lines 4 to 6 are on the floor, and each of the three came right after something Katie did. By the six lines, that is coercion and not bad management: [punishment of boundaries](/playbook/punishment-of-boundaries), [controlled communication](/playbook/controlled-communication) and [intimidation](/playbook/intimidation) about her reference.
 
 Two years of wondering whether the problem was her is what a person does when the harm has no name yet, and the six lines have just given it one. That evening Katie shuts the laptop and sits for a minute in the quiet apartment, relieved to see in numbers what she had only been able to feel. Then she starts a dated log at home. She gets advice from the employment advice service where she lives, and starts applying elsewhere before she says another word to Sandra.
 :::
@@ -451,6 +455,8 @@ If you manage people, fill in the review on yourself, as your team would. [Am I 
 :::
 
 ::: try Try it tonight
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Score your manager on the six lines, 1 to 5, with one dated example each. Skip any line where you have no example. If lines 4 to 6 come out low, start a dated log tomorrow and keep it off work devices.
 :::
 
@@ -476,7 +482,7 @@ Is it a hard season, or is it who they are? Draw the ledger and find out.
 
 ## Is my friend using me?
 
-Maybe, or maybe they're in a hard season. Look past now. In a hard season the giving runs one way for a while, there's a cause you can name, and small returns still happen. A one-sided friendship runs one way in the good times too. Ask for something small back, and watch what happens.
+Maybe, or maybe they're in a hard season. Look past now. In a hard season the giving runs one way for a while, there's a cause you can name, and small returns still happen. A one-sided friendship runs one way in the good times too. Ask for something small back, and notice what happens.
 
 ## The ledger
 
@@ -573,11 +579,11 @@ Before you scroll up: a hard season, or using?
 
 ::: sort
 - When your relationship ended, she turned up with soup and stayed until midnight. || Season two, in her favour. Put it in the ledger.
-- Every time you share good news, she has a crisis by the end of the call. || Worth watching. Your news keeps getting replaced. Check season two.
+- Every time you share good news, she has a crisis by the end of the call. || Worth noticing. Your news keeps getting replaced. Look at season two.
 - He only gets in touch when he needs the van, and he's been fine for two years. || Using, or close to it. The ledger never tips back.
 - Your friend has called every night for a month and you're starting to resent it. What do you ask yourself? || When my life was the hard one, did they show up?
 - He's been grieving for eight months and you're starting to feel tired. || Still a season. Grief runs on its own clock. Say what you can give, and keep giving that.
-- You said you couldn't talk tonight and she told your group chat you've "gone cold on her." || The cost of no. Watch whether it happens again.
+- You said you couldn't talk tonight and she told your group chat you've "gone cold on her." || The cost of no. Notice whether it happens again.
 - Her mother is in the hospital, she's calling every night, and she asked how your interview went. || Hard season. Small returns are still happening.
 :::
 
@@ -596,6 +602,8 @@ If you're the one who has leaned on friends through leaving someone, [The friend
 :::
 
 ::: try Try it this week
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Draw the ledger on one page: two columns, two seasons, three entries in each box. Then make one small ask of that friend this week, and write one line afterwards about what happened.
 :::
 
@@ -617,7 +625,7 @@ Most groups are just groups. They have annoying committee meetings and one perso
 
 A group with strange beliefs and an open door is fine. A group with ordinary beliefs and a locked door isn't.
 
-So this chapter never asks whether the teaching is true, whether the supplements work or whether the leader really channels anything. It asks what the group does to your time, your money, your doubts, your friendships and your exit. Those can be checked from the outside, in any faith or none.
+So this chapter never asks whether the teaching is true, whether the supplements work or whether the leader really channels anything. It asks what the group does to your time, your money, your doubts, your friendships and your exit. Those can be seen from the outside, in any faith or none.
 
 ## Is it a cult?
 
@@ -658,7 +666,7 @@ The healthy pack stays about the same size. The high-demand one keeps growing, a
 
 If yes, it's probably just a group, however demanding it is. If leaving means old friends go silent, your name stops being said and people who left are treated as traitors, the group is using belonging as a lock. Start with this question.
 
-In a healthy group, leaving is a change of schedule. You stop going, people say they'll miss you, and someone still sends you a birthday message. In a high-demand group, leaving is treated as betrayal, and the punishment is the whole social world you built inside it. The Pattern Decoder calls it [ostracism](/playbook/ostracism). If you stayed longer than you now think you should have, that was a person who wanted belonging and found it, and the price was set by the group, not by your wanting.
+In a healthy group, leaving is a change of schedule. You stop going, people say they'll miss you, and someone still sends you a birthday message. In a high-demand group, leaving is treated as betrayal, and the punishment is the whole social world you built inside it. The Pattern Decoder calls it [ostracism](/playbook/ostracism). If you stayed longer than you now think you should have, that is understandable: you wanted belonging and found it. The price was set by the group, not by your wanting.
 
 You can often answer the question without leaving. Think of the last three people who left. Are they still spoken to? Are they spoken *about*? In what tone?
 
@@ -691,7 +699,7 @@ What separates them is the same thing that separated conflict from control in [C
 
 Usually it's a business, but some run like a high-demand group. Weigh it the same way: what it asks in month twelve, and whether you're still spoken to after you stop selling. The US Federal Trade Commission says most people who join legitimate MLMs make little or no money, and some lose money.
 
-Watch for the particular shape. Your friends and family become your market. Buying stock becomes the price of staying "active". Doubts get called negativity or a "poverty mindset". And the money you've already put in becomes the reason to put in more, which the Decoder calls [sunk cost exploitation](/playbook/sunk-cost-exploitation).
+Look for the particular shape. Your friends and family become your market. Buying stock becomes the price of staying "active". Doubts get called negativity or a "poverty mindset". And the money you've already put in becomes the reason to put in more, which the Decoder calls [sunk cost exploitation](/playbook/sunk-cost-exploitation).
 
 ## Twelve months in
 
@@ -755,6 +763,8 @@ If the group lives online, [The pipeline](/loop/the-pipeline) in The Loop shows 
 :::
 
 ::: try Try it today
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Write two short lists: what the group gave you in your first month, and what it asks of you now. Then think of the last three people who left, and write one line on how the group talks about them.
 :::
 

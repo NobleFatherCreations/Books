@@ -61,7 +61,7 @@ A careful couples counsellor sees each partner alone before working with both, a
 
 ### The diagnosis from a distance
 
-The internet will diagnose your partner for free, in under a minute, with background music. A stranger in a ring light lists eleven signs of a covert narcissist. He has nine. So does your mail carrier. A chatbot reads three of his texts, pasted in with your commentary, and finds "a pattern consistent with narcissistic abuse." It has never met him. It has never met anyone.
+The internet will diagnose your partner for free, in under a minute, with background music. A stranger in a ring light lists eleven signs of a covert narcissist. He has nine. So would most people you know. A chatbot reads three of his texts, pasted in with your commentary, and finds "a pattern consistent with narcissistic abuse." It has never met him.
 
 Psychiatry has a rule about the famous version of this. In 1973 the American Psychiatric Association wrote into its ethics code that psychiatrists shouldn't give a professional opinion about a public figure they haven't examined. It's called the Goldwater Rule, and psychiatrists still argue about where its edges are. The principle underneath is the job sheet. No examination, no finding.
 
@@ -140,6 +140,8 @@ If you're looking for help for yourself, [Finding a therapist who understands th
 :::
 
 ::: try Try it in five minutes
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Take one professional opinion that's been sitting on you. Write the six questions down the side of a page and fill in only what you actually know. The blank lines are the parts the opinion doesn't cover.
 :::
 
@@ -356,7 +358,7 @@ Twelve weeks, four stages. Treat the weeks as a practice schedule, never a recov
 |---|---|---|
 | 1 to 2 | Log every alarm. Change nothing. | How often it rings, and at what. |
 | 3 to 4 | Name the smoke for each entry, and the room. | Which alarms are resemblance and which are behaviour. |
-| 5 to 8 | Extend small trusts. Watch the first no. | How new people actually respond. |
+| 5 to 8 | Extend small trusts. Notice the first no. | How new people actually respond. |
 | 9 to 12 | Read the log back. Check the real alarms still ring. | Whether you turned it down without switching it off. |
 :::
 
@@ -376,11 +378,11 @@ Go back through each entry and ask three questions.
 - **Which room am I in?** A new manager asking where you were at ten is ordinary behaviour in the wide room, the everyday world. Your ex asking was behaviour from the local room, where suspicion was correct.
 - **Whose voice is this?** If the alarm sounds exactly like the old relationship, mark it.
 
-Plenty of entries turn out to be resemblance, which is cheap. Behaviour is what costs. Mark the few that are behaviour, and keep watching them.
+Plenty of entries turn out to be resemblance, which is cheap. Behaviour is what costs. Mark the few that are behaviour, and keep noticing them.
 
 ### Weeks 5 to 8: small trusts, small tests
 
-Now, with people you've no reason to fear, extend things you can afford to lose. Lend a book. Accept a ride. Tell a new friend something small and true. Say no to a minor plan and watch what it costs. The price of a small no is one of the best single readings you can take of a new person, and [Weighing someone new](ch:weighing-someone-new) has the timeline for dating.
+Now, with people you've no reason to fear, extend things you can afford to lose. Lend a book. Accept a ride. Tell a new friend something small and true. Say no to a minor plan and notice what it costs. The price of a small no is one of the best single readings you can take of a new person, and [Weighing someone new](ch:weighing-someone-new) has the timeline for dating.
 
 Write the results in the log. "Said I couldn't do Saturday. She said 'next time' and meant it." Those lines matter more than the alarms, because they're the alarm being told it was wrong, with evidence.
 
@@ -396,7 +398,7 @@ Second, and this is the point: did the real alarms still ring? If someone in tho
 
 Turning the alarm down is for the world. For the person you left, keep it exactly where it is.
 
-Contact from an ex after leaving often arrives sweet: an apology, a memory, a crisis only you can help with. The Pattern Decoder files that under [hoovering](/playbook/hoovering-relief-bait), the name for pulling someone back in. It also arrives through other people. His mother is worried about him. Her best friend thinks you should talk. That's [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), and the alarm should ring at it whatever the messenger's tone.
+Contact from an ex after leaving often arrives sweet: an apology, a memory, a crisis only you can help with. The Pattern Decoder files that under [hoovering](/playbook/hoovering-relief-bait), the name for pulling someone back in. It also arrives through other people. His mother is worried about him. Her best friend thinks you should talk. That can be [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), and the alarm should ring at it whatever the messenger's tone.
 
 If you share children, a home, a business or a court case, the contact may not stop for years. [What is post-separation abuse?](/longafter/what-is-post-separation-abuse) in The Long After covers what keeps going after the relationship ends.
 
@@ -404,7 +406,7 @@ If you share children, a home, a business or a court case, the contact may not s
 
 The year after leaving is when the alarm is loudest, and also when people most want it gone. Someone very charming arrives, and the relief of finally not suspecting anyone feels like healing. A coach or a forum arrives with an explanation for everything, and the relief of finally understanding feels like clarity. [Certainty is the tell](ch:certainty-is-the-tell) covers why that moment is when a quick answer is most tempting.
 
-Being "done with all that" is the battery out of the alarm. Pace in a new relationship is still information, and a big early rush still deserves a look. The Decoder's page on [love bombing](/playbook/love-bombing) describes the version to watch for.
+Being "done with all that" is the battery out of the alarm. Pace in a new relationship is still information, and a big early rush still deserves a look. The Decoder's page on [love bombing](/playbook/love-bombing) describes the version to look for.
 
 ## Resemblance, behaviour, or the ex's room
 
@@ -416,8 +418,8 @@ Before you look: where does each alarm belong?
 - "He wears the same aftershave as my ex." || Resemblance. A smell isn't a behaviour.
 - The alarm goes off and you can't tell why. What do you ask yourself? || Did they do something, or do they just remind me of someone who did?
 - "My ex's sister messaged: he's struggling and one call would help." || The ex's room. Full volume, whoever is carrying the message.
-- "My date got annoyed when I said I'd drive myself." || Behaviour. Log it, and watch the next no closely.
-- "My new manager asked where I was at ten this morning." || Probably the wide room. Managers ask that. Check whether she asks everyone.
+- "My date got annoyed when I said I'd drive myself." || Behaviour. Log it, and notice what the next no costs.
+- "My new manager asked where I was at ten this morning." || Probably the wide room. Managers ask that. Notice whether she asks everyone.
 :::
 
 ## The plan, used
@@ -455,6 +457,8 @@ If you're thinking about dating again, [Dating when you're ready, and when you'r
 :::
 
 ::: try Start tonight
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Open a note on your phone, somewhere only you can open it, and title it "Alarms." Next time the alarm goes off, write one line: the time, what set it off, what you did. Nothing else. That's week one started.
 :::
 
@@ -510,7 +514,7 @@ If you can keep a record safely, keep it: messages, dates, photographs, stored s
 
 ## Is it abuse if they've never hit me?
 
-It can be. Threats, [intimidation](/playbook/intimidation), cutting you off from people, controlling money or documents, and making you afraid are all on this chapter's list without any physical violence. You don't need a bruise, or a word for it, to contact a domestic abuse service. [Conflict or control](ch:conflict-or-control) explains the difference from ordinary fighting.
+It can be. Threats, [intimidation](/playbook/intimidation), cutting you off from people, controlling money or documents, and making you afraid are all on this chapter's list without any physical violence. You don't need a bruise, or a word for it, to contact a domestic abuse service. Being pressured or forced into sex, or having contraception or pregnancy controlled, belongs on the list too: [If there was sexual abuse or reproductive coercion](/longafter/if-there-was-sexual-abuse) in The Long After is written for that. [Conflict or control](ch:conflict-or-control) explains the difference from ordinary fighting.
 
 Threats to report you to the authorities over something small, or to use your visa, your job or the courts against you if you leave, belong here too. The Decoder covers them as [administrative escalation](/playbook/administrative-escalation) and [legal and administrative threats](/playbook/legal-administrative-threats).
 
@@ -699,7 +703,7 @@ So when his sister said Nathan checked her phone and decided which friends she c
 
 In March Lisa left. She showed Kevin the messages in a parked car with the engine still running, because neither of them wanted to go inside: hundreds, telling her where to be, who she'd be "punished" for seeing, and that her own family thought she was unstable. Several quoted Kevin, word for word.
 
-The worried calls hadn't been concern. Nathan had been feeding Kevin the story so that Kevin would carry it to Lisa. That's what the Pattern Decoder calls [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), and Kevin had been one without knowing it. Trusting a man who had been kind to him was an ordinary thing to do, and it doesn't make Lisa's two years of being doubted any lighter.
+The worried calls had carried the same story. Kevin had been passing Nathan's account to Lisa without knowing it, which the Pattern Decoder calls [flying monkeys](/playbook/flying-monkeys-proxy-recruitment). Trusting a man who had been kind to him was an ordinary thing to do, and it doesn't make Lisa's two years of being doubted any lighter.
 
 He called his sister before he wrote to the chat, which Nathan isn't in. "You were right, and I didn't listen. I'm sorry. I'm on your side." She read his draft for the chat and said yes, as long as her messages stayed out of it.
 
@@ -715,6 +719,8 @@ If what you got wrong is already public and can't be taken back, [Being wrong in
 :::
 
 ::: try Try it in five minutes
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Think of one verdict you've told people and no longer hold, or one warning someone gave you that turned out right. Write the announcement in under forty words: what you said, what you think now. Send it, or save it for when you're ready.
 :::
 
@@ -736,15 +742,15 @@ The answer is that you were never doing it the way you think you were. If you fl
 
 People imagine trust as a state you enter once you've established that someone is safe. A conclusion, reached, and then relaxed into.
 
-That isn't how it works. The certainty it needs doesn't exist. What people do instead, including everyone you know with good relationships, is extend trust in increments, watch what happens, and revise.
+That isn't how it works. The certainty it needs doesn't exist. What people do instead, including everyone you know with good relationships, is extend trust in increments, notice what happens, and revise.
 
 ::: pull
-Trust is a **practice**: give a little, watch, give a little more. Nobody has proof, and everybody manages anyway.
+Trust is a **practice**: give a little, notice, give a little more. Nobody has proof, and everybody manages anyway.
 :::
 
 ## How do I trust again after being manipulated?
 
-Start small and go up in steps. Rely on someone for something minor, share something low-stakes, say a small no, and watch what happens each time. Climb when they handle it well, step back when they don't. Expect to be wrong sometimes. The point is to be wrong at a height you can survive.
+Start small and go up in steps. Rely on someone for something minor, share something low-stakes, say a small no, and notice what happens each time. Climb when they handle it well, step back when they don't. Expect to be wrong sometimes. The point is to be wrong at a height you can survive.
 
 ## The staircase
 
@@ -757,7 +763,7 @@ Ask yourself: if this step gives way, can I afford the fall?
 Here's a staircase for a new person: a friend, a partner, a colleague. The order matters more than the speed.
 
 ::: compare The steps
-| Step | What you give | What you watch |
+| Step | What you give | What you notice |
 |---|---|---|
 | 1. Small reliance | A ride, a lent book, "meet you at seven." | Do they turn up? Does the book come back? |
 | 2. Small confidence | Something true and minor about you. | Does it stay with them? |
@@ -800,7 +806,7 @@ Before you look: is each one a sensible step, a skipped one, or a staircase nobo
 ::: sort
 - "If you really loved me, you'd trust me with your passwords." || Someone demanding you skip steps. That's information about them.
 - Eighteen months of good evidence, and you still won't tell your partner anything about your past. || Nobody's climbing. The bottom step feels safe, and it keeps you alone.
-- You tell a new colleague a small, true thing about your week, and watch whether it travels. || Step two, done right.
+- You tell a new colleague a small, true thing about your week, and notice whether it travels. || Step two, done right.
 - Three dates in, he asks you to lend him a month's rent for his car. || A skipped step, and he's the one doing the skipping. Step five, asked for at step one.
 - Someone's about to ask you for more than you'd give a stranger. What do you ask yourself? || If this step gives way, can I afford the fall?
 - After a year of kept promises, you give your friend a spare key. || A sensible step. The evidence and the stakes match.
@@ -850,6 +856,8 @@ You can put the instrument down now. It'll be there when you need it, for the da
 Go and be close to people. Extend a little, in steps you can afford. Notice what happens. Revise.
 
 ::: try One step this week
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Pick one person you'd like to trust a little more. Choose one step you can afford to lose: lend something, share one small true thing, or say one small no. Take it this week, and write one line afterwards about what happened.
 :::
 

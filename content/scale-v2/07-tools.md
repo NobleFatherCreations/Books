@@ -26,7 +26,7 @@ What are you holding: a record, something you saw, something you concluded, or s
 
 ## 4. Write THREE EXPLANATIONS
 
-Write one hostile reading, one neutral one, and one about you or the situation. Then add the line that matters: what could you see or find out that would tell them apart? Check the boring causes first. [The discipline of three explanations](ch:the-discipline-of-three-explanations), [The boring explanations](ch:the-boring-explanations)
+Write one hostile reading, one neutral one, and one about you or the situation. Then add the line that matters: what could you see or find out that would tell them apart? Consider the boring causes first. [The discipline of three explanations](ch:the-discipline-of-three-explanations), [The boring explanations](ch:the-boring-explanations)
 
 ## 5. Use THE TEST WEIGHT
 
@@ -219,7 +219,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Is it me, or am I being manipulated?** A two-answer question in a three-answer world. Use THREE EXPLANATIONS: write the hostile reading, the neutral one and the one about you or the situation, then find what would tell them apart. Sometimes the hostile one survives the check. Then you have an answer with evidence behind it. [Read more](ch:the-discipline-of-three-explanations)
 
-**Should I trust my gut about someone?** As a first reading, yes. As a verdict, no. Give it ten minutes and a pen, and write only what a camera would have caught. Specifics mean a sensor worth weighing. Nothing but atmosphere means a smoke alarm, which earns caution and nothing more. You never need your gut to be right before you protect yourself. [Read more](ch:the-gut-sensor-or-smoke-alarm)
+**Should I trust my gut about someone?** As a first reading, yes. As a verdict, no. Give it ten minutes and a pen, and write only what a camera would have caught. The camera records what was said or done, and the alarm is what you felt. Specific camera facts that repeat, including what you've stopped doing or saying, mean a sensor reading worth weighing. Nothing but atmosphere means a smoke alarm: be careful and tell one person you trust. A feeling you can't explain isn't false, and you never need your gut to be right before you protect yourself. [Read more](ch:the-gut-sensor-or-smoke-alarm)
 
 **Is it my gut feeling or anxiety?** Feed it one fact and watch. A gut feeling settles, or sharpens into a better question. Anxiety swallows the fact and asks for another. If reassurance wears off within twenty minutes, that's the giveaway. Having anxiety doesn't make you wrong about the person. It makes the interrogation unreliable. [Read more](ch:gut-feeling-or-anxiety)
 
@@ -233,7 +233,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **What's the difference between rude and abusive?** Rude hurts and leaves your life the same size. Abuse shrinks it: where you go, who you see, what you say or spend. THE DIAL puts five more positions between them, and most bad behaviour lives there. Three tests move a behaviour to the right: freedom, repetition, and what happens when you name it. [Read more](ch:the-gradient)
 
-**Is it a red flag or just a flaw?** Imagine it getting worse. A flaw becomes a bigger version of the same annoyance and costs you patience. A red flag becomes something that takes from you: time, friends, money, trust in your own memory. Then watch what they do with your first no. A flag that changes when you name it was probably a flaw. [Read more](ch:red-flag-flaw-or-dealbreaker)
+**Is it a red flag or just a flaw?** Imagine it getting worse. A flaw becomes a bigger version of the same annoyance and costs you patience. A red flag becomes something that takes from you: time, friends, money, trust in your own memory. Then notice what they do with your first no. A flag that changes when you name it, and stays changed, was probably a flaw. [Read more](ch:red-flag-flaw-or-dealbreaker)
 
 **What's the difference between a red flag and a dealbreaker?** A red flag predicts something about them. A dealbreaker is a decision about you, and it needs no evidence and no defence. Wanting children when they don't is a dealbreaker, and it's allowed to end things. Nobody has to prove a dealbreaker to a jury. [Read more](ch:red-flag-flaw-or-dealbreaker)
 
@@ -243,7 +243,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Is my partner setting boundaries or controlling me?** Look at whose behaviour the sentence governs. If its subject is "I" and it changes what they will do, it's a boundary, even if you hate it. If its subject is "you" and it changes what you're allowed to wear, see or keep private, it's a rule, whatever they call it. [Read more](ch:a-boundary-or-a-rule)
 
-**Is it love bombing or genuine interest?** Speed can't tell you, because keen people and love bombers both move fast. Slow it one notch and watch. Someone keen is disappointed, adjusts and is still there next week. Love bombing argues, sulks or speeds up. Weigh the pace and what happens when you touch the brake. [Read more](ch:weighing-someone-new)
+**Is it love bombing or genuine interest?** Speed can't tell you, because keen people and love bombers both move fast. Slow it one notch and notice what happens. Someone keen is disappointed, adjusts and is still there next week. Love bombing argues, sulks or speeds up. Weigh the pace and what happens when you touch the brake. [Read more](ch:weighing-someone-new)
 
 **Is my parent controlling or just difficult?** Difficult parents cost you an evening: the sigh, the comment, the old argument, then you go home still yourself. Controlling ones charge for your choices: a punished no, a reach into your money, keys or partner, a relative sent with the message. Disapproval is allowed. Punishment is the line. [Read more](ch:weighing-family)
 
@@ -255,9 +255,9 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 ## Lies, texts and memory
 
-**How can you tell if someone is lying?** Not by their face. Across 206 studies, people judged lies and truths correctly about 54% of the time, barely above a coin toss. Eye contact and fidgeting tell you almost nothing. Check facts instead: details you can verify, core facts that hold or move over time, the record, and other people. [Read more](ch:can-you-tell-when-someone-is-lying)
+**How can you tell if someone is lying?** Not by their face. Across 206 studies, people judged lies and truths correctly about 54% of the time, barely above a coin toss. Eye contact and fidgeting tell you almost nothing. Look at facts instead: details you can confirm, core facts that hold or move over time, the record, and other people. [Read more](ch:can-you-tell-when-someone-is-lying)
 
-**Can you tell if someone is lying over text?** Not from tone, punctuation or reply speed. Content helps: an easy question answered vaguely, a different question answered, core facts that drift between messages. A thread is a record, so scroll up and compare it with what you can check. Everything else is your worst guess wearing their name. [Read more](ch:reading-a-text-message)
+**Can you tell if someone is lying over text?** Not from tone, punctuation or reply speed. Content helps: an easy question answered vaguely, a different question answered, core facts that drift between messages. A thread is a record, so scroll up and compare it with what you can confirm. Everything else is your worst guess wearing their name. [Read more](ch:reading-a-text-message)
 
 **What does this text mean?** Less than it feels like. A text carries the words and drops the face, voice and timing, so an anxious reader fills the gap with the worst guess. In one set of studies people read written tone right about 56% of the time while feeling 90% sure. Write three readings, then ask what you'd need to know to choose. [Read more](ch:reading-a-text-message)
 
@@ -269,11 +269,11 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 ## Bringing it up
 
-**How do I bring something up and tell if they're manipulating me?** Say the act and its effect in one sentence, with no diagnosis and no guess at motive, then stop talking. Watch whether the subject stays on what they did or moves onto you. Run THE GATE first, and only go ahead if it's safe. Weeks later, check whether you can raise it again. [Read more](ch:the-naming-test)
+**How do I bring something up and tell if they're manipulating me?** Say the act and its effect in one sentence, with no diagnosis and no guess at motive, then stop talking. Notice whether the subject stays on what they did or moves onto you. Run THE GATE first, and only go ahead if it's safe. Weeks later, see whether the subject can be raised again. [Read more](ch:the-naming-test)
 
 **Is getting defensive a sign of guilt?** Not on its own. Nearly everyone bristles when told they've hurt someone, and that includes you. What matters is whether they come back to the subject, even grumpily and an hour later. Defensive and engaged is normal. Smooth and never engaged is the one to watch. [Read more](ch:the-naming-test)
 
-**How do I know if an apology is real?** A real apology names the specific act, carries no conditions or counter-charges, and asks for nothing back. Then the behaviour changes and stays changed. Fakes copy the words: "sorry you feel that way", the tearful reset, the apology that ends with you comforting them. Check again in six weeks. [Read more](ch:repair-and-apologys-counterfeit)
+**How do I know if an apology is real?** A real apology names the specific act, carries no conditions or counter-charges, and asks for nothing back. Then the behaviour changes and stays changed. Fakes copy the words: "sorry you feel that way", the tearful reset, the apology that ends with you comforting them. Look again in six weeks. [Read more](ch:repair-and-apologys-counterfeit)
 
 **What happens when you say no to a controlling person?** Sometimes a scene, more often a quiet, deniable bill: a cold few days, help withdrawn, your no retold as selfishness, the request back and bigger. One sulk means little. Being charged for every small no is control. Run THE GATE before you try, then keep THE PRICE LIST. [Read more](ch:the-cost-of-no)
 
@@ -291,7 +291,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **How do you get closure when you'll never know the truth?** Settle your position instead of the question. Say "I don't know, and here's how I'm going to live anyway." Then turn it into behaviour: what you'll stop checking, who you'll stop asking, which explanation you'll act on. Reopen it only if real news arrives. It's like closing a browser tab that will never update. [Read more](ch:when-you-cant-ever-know)
 
-**How do I trust again after being manipulated?** In steps you can afford to lose. Rely on someone for something small, share something minor, say a small no, and watch each time. Climb when it holds and step back when it doesn't. Watch three signals: can things be named, does repair happen, what does a no cost. You'll still be wrong sometimes, at a height you can survive. [Read more](ch:trust-as-a-skill-you-rebuild)
+**How do I trust again after being manipulated?** In steps you can afford to lose. Rely on someone for something small, share something minor, say a small no, and notice each time. Climb when it holds and step back when it doesn't. Notice three signals: can things be named, does repair happen, what does a no cost. You'll still be wrong sometimes, at a height you can survive. [Read more](ch:trust-as-a-skill-you-rebuild)
 
 === a-to-z
 title: A to Z
@@ -313,7 +313,7 @@ Plain definitions, as this book uses the words. The eight tools are here too, in
 
 **BITE model.** Steven Hassan's model of how high-demand groups control members, sorted into Behaviour, Information, Thought and Emotional control. A checklist of questions, not a test that proves anything. [Weighing a group](ch:weighing-a-group) · Decoder, for the B: [Behavior control](/playbook/behavior-control)
 
-**Boring explanations.** The ordinary causes behind most bad moments: thoughtlessness, exhaustion, distraction, mismatched expectations, logistics, the body. Check them before you build a plan, then watch what a boring fix does. [The boring explanations](ch:the-boring-explanations)
+**Boring explanations.** The ordinary causes behind most bad moments: thoughtlessness, exhaustion, distraction, mismatched expectations, logistics, the body. Consider them before you build a plan, then notice what a boring fix does. [The boring explanations](ch:the-boring-explanations)
 
 **Boundary.** A sentence about what you will do, with "I" as its subject: "If you shout, I'll leave the room." It governs your own behaviour, even when the other person hates it. [A boundary or a rule](ch:a-boundary-or-a-rule)
 
@@ -381,7 +381,7 @@ Plain definitions, as this book uses the words. The eight tools are here too, in
 
 **Mutual abuse.** Both people controlling and frightening each other. It exists, but the label often counts incidents and hides a one-sided pattern, which the fear test is built to see. [When you both say you're the victim](ch:when-you-both-say-victim)
 
-**Naming test.** Describing what someone did and its effect on you in one plain sentence, with no diagnosis or motive, then stopping and watching. A decent person engages with the subject. A controlling one moves it onto you. [The naming test](ch:the-naming-test)
+**Naming test.** Describing what someone did and its effect on you in one plain sentence, with no diagnosis or motive, then stopping and noticing. A decent person engages with the subject. A controlling one moves it onto you. [The naming test](ch:the-naming-test)
 
 **Negativity bias.** Weighting one bad moment over many good ones. "Nine good weeks and one bad night, and the night is all I think about." [The biases in everyone](ch:the-biases-in-everyone)
 
@@ -395,7 +395,7 @@ Plain definitions, as this book uses the words. The eight tools are here too, in
 
 **Reference sample.** Your working picture of ordinary, decent relationships, which you weigh every relationship against. If it was built in a controlling home or relationship, it misreads friction and danger both. [The reference sample](ch:the-reference-sample)
 
-**Repair.** What someone does after hurting you to make the relationship safe again: an apology that is specific, unconditional and sends no bill, followed by changed behaviour over weeks. The weeks are the part you check. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) · Decoder: [Non-apology apologies](/playbook/non-apology-apologies)
+**Repair.** What someone does after hurting you to make the relationship safe again: an apology that is specific, unconditional and sends no bill, followed by changed behaviour over weeks. The weeks are the part you look at. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) · Decoder: [Non-apology apologies](/playbook/non-apology-apologies)
 
 **Rule.** A sentence about what someone else must do, with "you" as its subject, whatever it's called. "You're not going out tonight" is a rule, and so is "my boundary is that you don't talk to your ex." [A boundary or a rule](ch:a-boundary-or-a-rule)
 
@@ -403,7 +403,7 @@ Plain definitions, as this book uses the words. The eight tools are here too, in
 
 **Shape check.** Five signs that a belief is a funnel and not an explanation: it explains everything, nothing could prove it wrong, doubt costs you, the world splits clean, and certainty climbs faster than evidence. [Certainty is the tell](ch:certainty-is-the-tell)
 
-**Smoke alarm.** A gut reading that fired on resemblance to old harm rather than on anything this person did. It arrives as certainty but won't unpack into specifics a camera would have caught. [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm)
+**Smoke alarm.** A gut reading that arrives as certainty but won't unpack into specifics a camera would have caught. Often it has fired on resemblance to old harm, but not always, and from the inside you can't tell which. A feeling you can't explain isn't false. [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm)
 
 **THE TEST WEIGHT.** The tool for weighing against something known. Before you size an argument or a sulk, check it against what an ordinary decent relationship does the morning after. [The reference sample](ch:the-reference-sample)
 
@@ -507,7 +507,7 @@ Fill the top block honestly before anything else. It carries the lines of THE GA
 
 The "what happened" lines are THE LADDER's bottom rungs: what a camera would have caught, in plain words. [What is evidence](ch:what-is-evidence) shows which rungs can carry a verdict.
 
-The line people skip is *what would tell them apart*. Write it anyway, because it turns a feeling into something you can go and check. [The discipline of three explanations](ch:the-discipline-of-three-explanations) shows how. If any blank in the pattern section reads "constantly," count again. [One thing is not a pattern](ch:one-thing-is-not-a-pattern) explains why a number beats a mood.
+The line people skip is *what would tell them apart*. Write it anyway, because it turns a feeling into something you can find out, by asking and never by spying. [The discipline of three explanations](ch:the-discipline-of-three-explanations) shows how. If any blank in the pattern section reads "constantly," count again. [One thing is not a pattern](ch:one-thing-is-not-a-pattern) explains why a number beats a mood.
 
 The last section never has to wait for the first sentence to reach certainty. You can be 40% sure and still decide to step back. [Assessment is not decision](ch:assessment-is-not-decision)
 
