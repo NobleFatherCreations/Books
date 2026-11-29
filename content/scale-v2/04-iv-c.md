@@ -50,7 +50,7 @@ Here is what's ordinary, what to notice and when to press the brake, stage by st
 
 **Week one.** Ordinary: lots of questions, some nerves, a slightly edited version of their life. Worth noticing: how they talk about exes ([Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) has that one), and how they treat the waiter. Press the brake if: they want a promise of exclusivity before a second date. If they push after you say no to anything physical, you're past braking: see the warning further down.
 
-**Month one.** Ordinary: plans for the next few weeks, meeting a friend or two, your first small disagreement. Worth noticing: the first no, in either direction. Press the brake if: they're planning years ahead, asking you to drop friends or apps, or sharing something enormous on date two and then expecting your secrets in return. The Decoder calls that last one [premature vulnerability](/playbook/premature-vulnerability-trauma-dumping), and the debt it creates is the point.
+**Month one.** Ordinary: plans for the next few weeks, meeting a friend or two, your first small disagreement. Worth noticing: the first no, in either direction. Press the brake if: they're planning years ahead, asking you to drop friends or apps, or sharing something enormous on date two and then expecting your secrets in return. The Decoder calls that last one [premature vulnerability](/playbook/premature-vulnerability-trauma-dumping), and it leaves you owing a secret.
 
 **Month three.** Ordinary: less performance on both sides. Worth noticing: what happens to the warmth when you have a life of your own that week. Press the brake if: you've started adapting in advance, checking their mood before you mention plans. That's the climate from [Conflict or control](ch:conflict-or-control), arriving early.
 
@@ -73,6 +73,8 @@ You don't need to invent a test. Early dating hands you dozens of natural brakes
 Say it once, warmly, and without a speech. Then notice the next few days. [The cost of "no"](ch:the-cost-of-no) has the price list (temperature, access, framing), and it works on someone you've known for a month as well as on someone you've known for ten years.
 
 A fast mover can borrow this chapter ("You said fast is fine, so stop being cold"), but fast is fine only while your brake works, and your pace is yours ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
+
+{safe}
 
 ::: script Pressing the brake
 **You:** "I'm really enjoying this. I'd like to keep it to weekends for a while."
@@ -113,7 +115,7 @@ She says, "Let's talk about March in March," and watches his face.
 Answer first, then tap.
 
 ::: sort
-- They take your "weekends only" well, and keep taking it well. || The brake works. That's most of what month one can tell you.
+- They take your "weekends only" well, and keep taking it well. || The brake works, so far. That's most of what month one can tell you.
 - It's week four, they're planning March, and you're reading about love bombing at 1am. What do you ask yourself? || Have I actually pressed the brake yet, or only worried about it at 1am? Then press it once, kindly.
 - In month one, what can you actually weigh? || The pace, and what happens to it when you press the brake.
 - A new friend calls you their best friend after one weekend. || Fast. Probably about 190 hours early. Notice how they take your other friends.
@@ -196,9 +198,9 @@ Weigh it with [Difference is not malice](ch:difference-is-not-malice). She has n
 
 ## Chair five: you
 
-You arrived with a script. You're braced for your mother before she's said anything, and you snapped at your dad about the gravy, even though it was only a gravy comment. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you. If you have ever driven home convinced you were the unreasonable one, that conviction was most likely learned in this house.
+You arrived with a script. You're braced for your mother before she's said anything, and you snapped at your dad about the gravy. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you. If you have ever driven home convinced you were the unreasonable one, that conviction was most likely learned in this house.
 
-That doesn't cancel anything above. Your mother's prices are real. But [Your detector has a history](ch:your-detector-has-a-history), and this is the room it was built in, so check it here more than anywhere.
+That doesn't cancel anything above. Your mother's prices are real. But [Your detector has a history](ch:your-detector-has-a-history), and this is the room it was built in, so check it here, except that fear of what they'd actually do is information, not history.
 
 ## Am I the toxic one in my family?
 
@@ -210,7 +212,7 @@ Check the same way you checked them. What does your no cost other people? Do rel
 
 Difficult parents criticise, nag and sulk, but your choices stay yours. Controlling parents need to approve them: your no gets punished, they reach into your adult life (money, keys, partner, children), and other relatives deliver the message. Disapproval is allowed. Punishment is the line.
 
-Add power. A parent who holds your deposit, your childcare or your inheritance can make an ordinary request work as an order. [Power changes the meaning](ch:power-changes-the-meaning) shows how.
+Add power. A parent who holds your deposit, your childcare, your visa sponsorship or your inheritance, or whose care you depend on, can make an ordinary request work as an order. [Power changes the meaning](ch:power-changes-the-meaning) shows how.
 
 ## Am I overreacting by stepping back from my parents?
 
@@ -221,7 +223,7 @@ Not if the step matches what's happening. Seeing them less, leaving earlier or s
 Before you scroll up: difficult, controlling, or something else?
 
 ::: sort
-- A relative calls to say your mother is "devastated" and you should apologise. || Proxy recruitment. The message has a sender. Talk to the sender.
+- A relative calls to say your mother is "devastated" and you should apologise. || Possibly proxy recruitment, if your mother sent it. The message has a sender, so any answer goes to the sender.
 - Your grandfather makes old-fashioned comments and drops them when you change the subject. || Difference. He controls nothing you need.
 - Your mother stops speaking to you for six weeks after you spend a holiday elsewhere. || Controlling. That's the price of a no.
 - You snap at everyone within an hour of arriving, before anyone has said anything. || Check chair five. Your detector was built in this house.
@@ -231,6 +233,8 @@ Before you scroll up: difficult, controlling, or something else?
 ## Saying no to family
 
 Family arguments are hard to win because nobody's arguing about the thing. You're arguing about whether you love them. So keep the sentence about the plan, and keep the love out of the bargaining.
+
+{safe}
 
 ::: script With family
 **You:** "We're spending Christmas with my partner's family this year. We'll come to you on the twenty-eighth."
@@ -267,7 +271,7 @@ Kerry changes the locks first. Then she calls a free debt advice service and wri
 ::: warn If you're a child or teenager
 If you're under eighteen and home doesn't feel safe, because someone hurts or threatens you or you're scared to go home, tell a trusted adult: a teacher, school counsellor or nurse, doctor, relative or a friend's parent, or a children's helpline or the child protection service where you live. You're allowed to tell, even if you're not sure it's "bad enough".
 
-If you're an adult and anyone in your family has been violent, has threatened you, or controls where you can live, stop weighing and go to [When weighing stops](ch:when-weighing-stops). [Find help](/longafter/find-help) shows where to look.
+If you're an adult and anyone in your family has been violent, has threatened you, or controls where you can live, who you marry or your papers, stop weighing and go to [When weighing stops](ch:when-weighing-stops). [Find help](/longafter/find-help) shows where to look.
 :::
 
 ## Older parents, and other books
@@ -339,7 +343,7 @@ The useful word there is *sustained*. A manager who snaps at you once in a terri
 
 ## Is my boss trying to get me to quit?
 
-Sometimes. Look for several signs at once: targets that move only for you, sudden criticism after years of good reviews, being left out of meetings and emails, and a formal improvement plan nobody could pass. One of these is a bad patch. Several at once, starting after you objected to something, is a pattern worth documenting today.
+Sometimes. Look for several signs at once: targets that move only for you, sudden criticism after years of good reviews, being left out of meetings and emails, and a formal improvement plan nobody could pass. One of these is a bad patch. Several at once, starting after you objected to something, is a pattern worth documenting today, somewhere your employer can't see.
 
 The Decoder calls the slow version being [managed out through exhaustion](/playbook/managed-out-through-exhaustion). At Will has a chapter on [the improvement plan that is a termination](/atwill/the-improvement-plan-that-is-a-termination).
 
@@ -458,7 +462,7 @@ Ask yourself: when my life was the hard one, did they show up?
 
 Some people only call when they need a ride to the airport. That's a taxi service with feelings.
 
-One caution before you use the right-hand column. A run of crises can also mean someone is ill, or is being hurt. That isn't using, however many times it comes back. If you suspect it, the warning below comes first.
+One caution before you use the right-hand column. A run of crises can also mean someone is ill, disabled, caring for someone, or being hurt. That isn't using, however many times it comes back. If you suspect it, the warning below comes first.
 
 A friend who's using you can borrow "seasons end" to buy another year ("I'm just in a hard season"), but a season has a cause and an end you can see coming, and season two shows the rest. If you're auditing a grieving friend three weeks after the funeral, stop. And if anyone uses this chapter to make you feel your limits are cruel, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
@@ -487,6 +491,8 @@ Say what you can give instead of what you can't, and name a time. "I love you, a
 **If they say:** "Fine. I'll stop bothering you."
 **You:** "You're not bothering me. Sunday, seven." Then leave it there.
 :::
+
+If "I'll stop bothering you" sounds like it means more than the calls, ask them directly how they are, and use the warning below.
 
 ## Is it a toxic friendship, or am I a bad friend for pulling back?
 
@@ -597,7 +603,7 @@ The healthy pack stays about the same size. The high-demand one keeps growing, a
 
 ## Can you leave and still be spoken to?
 
-If yes, it's probably just a group, however demanding it is. If leaving means old friends go silent and your name stops being said, the group is using belonging as a lock.
+If yes, it's probably not using belonging as a lock, however demanding it is; what it asks of your money and time still counts. If leaving means old friends go silent and your name stops being said, the group is using belonging as a lock.
 
 In a healthy group, leaving is a change of schedule. In a high-demand group, leaving is treated as betrayal, and the punishment is the whole social world you built inside it. The Pattern Decoder calls it [ostracism](/playbook/ostracism). If you stayed longer than you now think you should have, you wanted belonging and found it; the price was set by the group, not by your wanting.
 
@@ -658,7 +664,7 @@ Before you scroll up: what does each one tell you?
 - It was wonderful in month one. || Tells you almost nothing. Ask what it asks in month twelve.
 - The group's leader wants to approve who you date. || Behaviour control. Permission for major decisions.
 - You've been going for a year and you're wondering about taking a break. What do you ask yourself? || If I stopped going tomorrow, who would still speak to me?
-- Your team trains five days a week, and the coach shrugged when someone quit. || Demanding, with an open exit. That's allowed.
+- Your team trains five days a week, and the coach shrugged when someone quit. || Demanding, with an open exit. That alone is allowed.
 - What are the four letters in Hassan's BITE model? || Behaviour, Information, Thought and Emotional control. One author's model of how groups control members. Use it for questions.
 :::
 

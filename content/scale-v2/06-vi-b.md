@@ -303,7 +303,7 @@ If your friend has already left, [Helping someone in year one](/longafter/helpin
 :::
 
 ::: try Try it today
-Think of one person who's brought you a situation lately. Send them one line that keeps the door open: "I've been thinking about what you told me. No opinions, I just want you to know I'm here." Then leave it with them.
+Think of one person who's brought you a situation lately. Send them one line, or say it in person if their phone might be watched, that keeps the door open: "I've been thinking about what you told me. No opinions, I just want you to know I'm here." Then leave it with them.
 :::
 
 Sometimes the friend at the table is you, a year after leaving, wondering why your alarm now goes off at everything. That's the next chapter: [Weighing after you've left](ch:weighing-after-youve-left).
@@ -322,7 +322,7 @@ There are two quick fixes, and both are bad. You can pull the battery and walk i
 
 ## Is it normal to see red flags everywhere after a toxic relationship?
 
-Yes. Your alarm was set in a room where suspicion was correct, and it's still firing at that room's rate. That's an honest reading from the wrong room, and it can be reset. If you have ever cancelled a good dinner because the kindness felt wrong, that was an alarm doing the job it was trained to do, by someone else.
+Yes. Your alarm was set in a room where suspicion was correct, and it's still firing at that room's rate. That's an honest reading from the wrong room, and it can be reset. It doesn't make every alarm false: fear of someone who has actually threatened you is a reading. If you have ever cancelled a good dinner because the kindness felt wrong, that was an alarm doing the job it was trained to do, by someone else.
 
 Why it was set that high is covered elsewhere. [Most people, most days](ch:most-people-most-days) explains the two rooms, and [Your detector has a history](ch:your-detector-has-a-history) digs up whose voice the alarm is using. The body's side of it, the startle and the scanning, is in [What your nervous system is doing](/longafter/what-your-nervous-system-is-doing) in The Long After.
 
@@ -467,7 +467,7 @@ Ask yourself: if my closest friend told me this, would I tell them to wait until
 
 ## What should I do if I'm scared of my partner?
 
-Treat the fear as enough. Get somewhere safe, tell one person outside the relationship, and contact the domestic abuse service where you live. If you're in danger now, call your local emergency number. You don't need to prove anything, name what's happening, or decide anything about the relationship before you reach out.
+Treat the fear as enough, and the same goes if the person is a family member or someone who cares for you. Get somewhere safe, tell one person outside the relationship, and contact the domestic abuse service where you live. If you're in danger now, call your local emergency number. You don't need to prove anything, name what's happening, or decide anything about the relationship before you reach out.
 
 ## What to do instead of weighing
 
@@ -477,7 +477,7 @@ There are three things to do instead, in this order.
 
 **One person outside who knows.** You want them for the fact of someone knowing, not for advice. [Isolation](/playbook/isolation) is the mechanism, and one person who knows starts to break it. Tell them plainly, including the parts that sound exaggerated.
 
-**People whose job this is.** Domestic abuse services, child protection, legal aid, and their equivalents wherever you are. They exist in many countries. Many are free, they have heard this before, and they won't be shocked. They also know things about money, housing and legal options that no book can tell you, because those answers are local.
+**People whose job this is.** Domestic abuse services, child protection, legal aid, and their equivalents wherever you are. They exist in many countries. Many are free, they have heard this before, and they won't be shocked. They also know things about money, housing, immigration and legal options that no book can tell you, because those answers are local, and they can advise on them before you decide who else to contact.
 
 - To find the domestic abuse service where you live, start at [Find help](/longafter/find-help). You don't need to be sure it's abuse to contact them.
 - If talking out loud isn't safe, ask whether they offer text or online chat.
@@ -532,9 +532,9 @@ On a Thursday night he punches the wall beside her head. Then he says, quietly, 
 
 She reaches for the notebook out of habit, and stops. There has been violence, and a threat of more. There is nothing left to weigh.
 
-On Friday, after he leaves for work, she calls the domestic abuse service where she lives from her work phone, before she packs anything. The adviser doesn't ask her to prove anything, and for the first time in a year Donna doesn't have to interpret what someone's calm is hiding. They talk about what to take, where to go and who to tell, and later about her job and legal advice. That afternoon she collects the children and takes them, and their passports, to her mother's apartment across town.
+On Friday, after he leaves for work, she calls the domestic abuse service where she lives from her work phone, before she packs anything. The adviser doesn't ask her to prove anything, and for the first time in a year Donna doesn't have to interpret what someone's calm is hiding. They talk about what to take, where to go and who to tell, and later about her job and legal advice. That afternoon she collects the children and takes them, and their passports, to a place he doesn't know, one the adviser suggested.
 
-The notebook stays in the kitchen drawer.
+She leaves the notebook behind. The adviser tells her what, if anything, to photograph first.
 :::
 
 ## The sentence to keep
@@ -611,6 +611,8 @@ You don't need to explain how you came to think it. The explanation is where peo
 
 Harder, because it costs pride instead of time. A friend warned you about someone, you defended them, maybe you went quiet on the friend for a while. Now you know. You defended them out of loyalty, and loyalty gave a bad answer this time without being a bad thing.
 
+{safe}
+
 ::: script To the person who warned you
 **You:** You told me last year you were worried about how Callan talked to me. I didn't want to hear it. You were right, and I'm sorry I pushed you away for saying it.
 **If they say:** I'm just glad you're okay.
@@ -676,7 +678,7 @@ For two years he had defended his brother-in-law, who drove Kevin to the airport
 
 In March Lisa left. She showed Kevin the messages in a parked car: hundreds, telling her where to be and who she'd be "punished" for seeing, and that her own family thought she was unstable. Several quoted Kevin. He had been passing Nathan's account to Lisa without knowing it, which the Pattern Decoder calls [flying monkeys](/playbook/flying-monkeys-proxy-recruitment). Trusting a man who had been kind to him was ordinary.
 
-He called his sister before he wrote to the chat. "You were right, and I didn't listen. I'm sorry." She said yes to his draft, as long as her messages stayed out of it. Two days later she asked him to come to the lawyer's. He went.
+He called his sister before he wrote to the chat Nathan wasn't in. "You were right, and I didn't listen. I'm sorry." She said yes to his draft, as long as her messages stayed out of it. Two days later she asked him to come to the lawyer's. He went.
 :::
 
 ::: warn If someone demands an announcement
@@ -717,7 +719,7 @@ Trust is a **practice**: give a little, notice, give a little more. Nobody has p
 
 ## How do I trust again after being manipulated?
 
-Start small and go up in steps. Rely on someone for something minor, share something low-stakes, say a small no, and notice what happens each time. Climb when they handle it well, step back when they don't. Expect to be wrong sometimes. The point is to be wrong at a height you can survive.
+Start small, with someone you've no reason to fear, and go up in steps. Rely on someone for something minor, share something low-stakes, say a small no, and notice what happens each time. Climb when they handle it well, step back when they don't. Expect to be wrong sometimes. The point is to be wrong at a height you can survive.
 
 ## The staircase
 
@@ -727,7 +729,7 @@ Picture the stairs in an old house. You don't take them three at a time in the d
 Ask yourself: if this step gives way, can I afford the fall?
 :::
 
-Here's a staircase for a new person: a friend, a partner, a colleague. The order matters more than the speed.
+Here's a staircase for a new person you've no reason to fear: a friend, a partner, a colleague. The order matters more than the speed.
 
 ::: compare The steps
 | Step | What you give | What you notice |
@@ -746,7 +748,7 @@ Steps three and four are the ones people skip, because they're uncomfortable, an
 
 - **Start with what you can afford to lose.** Small confidences, small reliances. These aren't traps. They're the ordinary increments every friendship is built from, and they happen to be information too.
 - **Match the stakes to the evidence.** Six months of good behaviour earns six months' worth of trust. That sounds cold, and it's simply proportion. You already do it with money.
-- **Revise in both directions.** Up as well as down. A reader who only ever downgrades is bracing, and calling it weighing.
+- **Revise in both directions.** Up as well as down. A reader who downgrades everyone, whatever they do, is bracing, and calling it weighing.
 - **A creak isn't a collapse.** One forgotten promise, owned and repaired, is a step that held under strain. That's better news than a step that's never been tested.
 - **Plan on being wrong sometimes.** Not might be: will be, more than once, over a life. Everything else on this list stands on that.
 
@@ -772,7 +774,7 @@ Before you look: is each one a sensible step, a skipped one, or a staircase nobo
 
 ::: sort
 - "If you really loved me, you'd trust me with your passwords." || Someone demanding you skip steps. That's information about them.
-- Eighteen months of good evidence, and you still won't tell your partner anything about your past. || Nobody's climbing. The bottom step feels safe, and it keeps you alone.
+- Eighteen months of good evidence, and you still won't tell your partner anything about your past. || Possibly nobody's climbing: the bottom step feels safe and keeps you alone. Your pace is yours, and "not yet" is allowed.
 - Three dates in, he asks you to lend him a month's rent for his car. || A skipped step, and he's the one doing the skipping. Step five, asked for at step one.
 - Someone's about to ask you for more than you'd give a stranger. What do you ask yourself? || If this step gives way, can I afford the fall?
 - She repeated something you told her, apologised specifically, and hasn't done it since. You tell her something small again. || A sensible step. One creak, repaired, and you've gone back up carefully.

@@ -15,11 +15,11 @@ Picture a thermometer and a thermostat on the same wall. The thermometer reads t
 
 ## Do I need proof to leave a relationship?
 
-No. Proof is what you'd need to convince someone else, and leaving doesn't require convincing anyone. "I don't want this" is a complete reason to end a relationship, a friendship or a job. Weighing what's happening is still worth doing, because it helps you choose well.
+No. Proof is what you'd need to convince someone else, and leaving doesn't require convincing anyone. "I don't want this" is a complete reason to end a relationship, a friendship or a job. Weighing still helps you choose well. If you're afraid of them, plan the leaving with a domestic abuse service first: [When weighing stops](ch:when-weighing-stops).
 
 ## The two sentences
 
-Write each sentence on its own line. Both can be true at once.
+Write each sentence on its own line, in a note only you can open. Both can be true at once.
 
 ::: pull
 *"What I currently believe is happening is ___, and I'm about ___% sure."*
@@ -49,7 +49,7 @@ That's rule one from [This book in the wrong hands](ch:this-book-in-the-wrong-ha
 
 The decision sentence has a limit, and it runs the other way. You need no evidence to leave, step back, see someone less or say no, or to ask a service for help.
 
-You do need evidence to *accuse*: to tell their family they're abusive, to post about them, to tell your friends what kind of person they are. Ending something is about your life. An accusation is about theirs.
+You do need evidence to *accuse*: to tell their family they're abusive, to post about them, to tell your friends what kind of person they are. Telling someone what happened to you isn't accusing anyone. Ending something is about your life. An accusation is about theirs.
 "I'm done" needs no proof. "He's an abuser" needs some. People get this backwards in both directions. They won't leave without a verdict, and they'll announce a verdict they haven't got.
 
 ## The four combinations, all legitimate
@@ -74,7 +74,7 @@ Some decisions are windows. You open one, it's too cold, you shut it again. Exam
 
 Some decisions are walls. Once one's knocked through, it stays knocked through. Examples are telling the whole family at the wedding, posting about it, moving in together, signing a joint mortgage, having a baby, or quitting with nothing lined up.
 
-Windows can be opened when you're only leaning that way. Walls deserve more evidence, or more preparation, or both. Plenty of people get them the wrong way around. They treat a weekend at their sister's like emigrating, and sign a joint mortgage like it's a library book.
+Windows can be opened when you're only leaning that way, if opening them is safe. Walls deserve more evidence, or more preparation, or both. Plenty of people get them the wrong way around. They treat a weekend at their sister's like emigrating, and sign a joint mortgage like it's a library book.
 
 Waiting belongs on the list too. Another year of waiting for the thermometer is a decision with a price, like the others. Sometimes it's the right price. Just know you're paying it.
 
@@ -93,7 +93,7 @@ Only experiment where [Before you test: is testing safe?](ch:before-you-test-is-
 Size the response to two things: how sure you are, and what it costs to be wrong. [The two errors](ch:the-two-errors-and-what-they-actually-cost) gave you the price tags.
 
 ::: tree
-- If you're not very sure and being wrong costs little → Notice what happens, write down what you see with dates, and keep living. A note beats a theory.
+- If you're not very sure and being wrong costs little → Notice what happens, note what you see with dates where only you can reach it, and keep living. A note beats a theory.
 - If you're not very sure but being wrong could cost your safety → Protect yourself anyway. You don't owe anyone certainty first. Go to [When weighing stops](ch:when-weighing-stops).
 - If you're fairly sure and the stakes are ordinary → Open a window: a reversible step that changes how exposed you are, then see what happens.
 - If you're sure, or you simply don't want this any more → You can take the wall. Prepare it properly, with someone outside who knows.
@@ -131,7 +131,7 @@ Before you look: is each of these one question doing its own job, or two questio
 - "I can't leave until I know for sure he meant it." || Welded. The decision is waiting for a verdict that may never arrive.
 - "I think it's about 50/50, and I'm going to stay at my sister's for two weeks." || Separate. A middling belief and a window, if it's safe to take.
 - "If I start seeing my friends again, that means I've decided he's controlling." || Welded, backwards. What you do isn't a ruling on what he is.
-- You've lain awake all week over whether you're "allowed" to leave. What do you ask yourself? || Am I waiting for proof, or for permission? Then write the two sentences.
+- You've lain awake all week over whether you're "allowed" to leave. What do you ask yourself? || Am I waiting for proof, or for permission? Then write the two sentences where only you can reach them.
 - "I don't want this any more. I can't prove anything and I don't need to." || Separate, and complete.
 :::
 
@@ -157,7 +157,7 @@ Picture a browser tab you opened two years ago and never closed. You've stopped 
 
 ## How do you get closure when you'll never know?
 
-Stop trying to settle the question, and settle your position instead. Say "I don't know, and here's how I'm going to live anyway," then write down what that means in behaviour: what you'll stop checking, who you'll stop asking, which explanation you'll act on. Closure is something you do.
+Stop trying to settle the question, and settle your position instead. Say "I don't know, and here's how I'm going to live anyway," then write down, where only you can reach it, what that means in behaviour: what you'll stop checking, who you'll stop asking, which explanation you'll act on. Closure is something you do.
 
 ## The questions that never resolve
 
@@ -181,7 +181,7 @@ An unresolved question keeps a relationship alive. As long as *did he ever mean 
 It also protects you from a verdict you don't want. If you never conclude, you never have to accept either *it was real and I lost it* or *it wasn't real and I gave it fifteen years*. Both are unbearable in different ways, so the mind holds the question open indefinitely, and calls it thoroughness. If you have kept one open for years, you were shielding yourself from a loss too large to hold all at once, and nothing about that was foolish.
 
 ::: pull
-The demand for certainty is often a form of attachment. Ask what would have to be true for you to stop needing to know. The answer is rarely a fact.
+When no one can answer, the demand for certainty is often a form of attachment. Ask what would have to be true for you to stop needing to know. The answer is rarely a fact.
 :::
 
 ::: ask
@@ -208,7 +208,7 @@ Your position is the part you can settle. The sentence is short. *"I don't know,
 
 Say it about the specific question. Then write the second half as behaviour rather than feeling. *I'm not going to contact him. I'm going to assume the middle explanation and act on it. I'm not going to relitigate this with my sister.*
 
-The middle explanation is the one that needs nobody to be a saint or a monster. He meant some of it and not the rest. You won't know it's true. You'll know it's livable, and it's often the likeliest one. If what you do know points to a harsher explanation, act on that one. The middle is a default, not a duty.
+The middle explanation is the one that needs nobody to be a saint or a monster. He meant some of it and not the rest. You won't know it's true. You'll know it's livable. If what you do know points to a harsher explanation, act on that one. The middle is a default for a question that's over, not a duty.
 ::: aside
 See also: [The Loop](https://noblefathercreations.com/loop), which cites this vocabulary by name.
 :::
@@ -340,7 +340,7 @@ Your tilt shows up in your judgements, and once you know it you can correct for 
 
 ## How do I stop second-guessing myself?
 
-Move the argument out of your head and onto paper. Write each call, how sure you are and what would prove you wrong, then look back in a few months. Second-guessing feeds on a record nobody kept. A kept one gives the doubt something real to argue with.
+Move the argument out of your head and onto a page only you can reach. Write each call, how sure you are and what would prove you wrong, then look back in a few months. Second-guessing feeds on a record nobody kept. A kept one gives the doubt something real to argue with.
 
 ## Two ways to misuse it
 
@@ -388,7 +388,7 @@ She wrote it down, adjusted a little for charm, and picked the first no as the t
 You never need a good track record to be allowed to protect yourself. If someone points at your logbook and says "see, you're often wrong, so you're wrong about me," reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). A tilt is something you correct for, never a reason to stop believing what you saw. And the logbook is for calls, not for danger: if you're frightened of someone, don't write a percentage. Go to [When weighing stops](ch:when-weighing-stops).
 
 ::: try Try it now
-Write your first entry, where only you can reach it: one call about someone you've been weighing, a percentage, and one thing that would show you wrong. Two minutes. Then set a reminder for three months from today that says only "What happened?"
+Write your first entry, where only you can reach it: one call about someone you've been weighing, a percentage, and one thing that would show you wrong. Two minutes. Then set a reminder for three months from today that says only "Review"
 :::
 
 When you read your entries back, look hard at the ones marked 95 or 100. Feeling certain is the thing this book trusts least, for reasons the next chapter sets out: [Certainty is the tell](ch:certainty-is-the-tell).
@@ -439,7 +439,7 @@ Don't ask **is this true?** Ask **what shape is this?**
 :::
 
 1. **It explains everything.** It covers everything and leaves no remainder, whereas real explanations have edges and unexplained bits. If it accounts for your ex, your boss, your back pain and the price of eggs, it's a funnel.
-2. **Nothing could prove it wrong.** It makes claims that can't be tested and presents them as findings, and every counter-example becomes more proof: "Of course he was kind that week. That's what they do." Often there's a doctrine you're not allowed to question at all, which the Decoder calls [sacred science](/playbook/sacred-science).
+2. **Nothing could prove it wrong.** It makes claims that can't be tested and presents them as findings, and every counter-example becomes more proof: "Of course he was kind that week. That's what they do." (A dated tense-then-kind cycle is a pattern. Kindness that can never count is a funnel.) Often there's a doctrine you're not allowed to question at all, which the Decoder calls [sacred science](/playbook/sacred-science).
 3. **Doubt costs you.** Disagreement gets reframed as naivety or complicity. You're asleep, or compromised, or still under the spell. There's a question you can't ask without losing your standing, and a stock phrase that ends the conversation when you try ([thought-stopping clichés](/playbook/thought-stopping-clich-s)).
 4. **The world splits clean.** People are either those who see, or those who don't, and a special vocabulary marks who's in ([loaded language](/playbook/loaded-language)), and the people outside stop counting as people worth hearing.
 5. **Certainty climbs faster than evidence.** Confidence rises with exposure, not with information. And it's always urgent: there's a reason this must be understood now, and always a next level, a deeper course, a further truth ([manufactured urgency](/playbook/manufactured-urgency)).
@@ -496,7 +496,7 @@ Before you look: which point of the shape check does each line fail? Some fail m
 
 ## Is it paranoia if you're right?
 
-Being right once doesn't make the method sound. A paranoid method is one in which everything confirms and nothing could ever disconfirm. You can be right about one person while running a method that will be wrong about the next ten. So check how you reached the conclusion, and whether anything could have changed it, as well as where you landed.
+Being right once doesn't make the method sound. A paranoid method is one in which everything confirms and nothing could ever disconfirm. A fear built on what someone actually did is not that method. You can be right about one person while running a method that will be wrong about the next ten. So check how you reached the conclusion, and whether anything could have changed it, as well as where you landed.
 
 A man who calls every new neighbour a criminal will eventually be right about one. Nobody should hire him as a detective. [The file that builds itself](ch:the-file-that-builds-itself) shows how a method that can't lose produces conclusions that feel exactly like findings.
 
@@ -598,7 +598,7 @@ Even if every bit of the change is genuine, you're allowed to decide it came too
 
 ## Should I give them a second chance?
 
-That's yours to decide, and you don't need anyone's permission, including this book's. If you do give one, make it a chance with terms: what specifically changes, how you'll both know, and what happens if it doesn't. A second chance with no terms is the first chance with a short break in the middle.
+That's yours to decide, and you don't need anyone's permission, including this book's. If you do give one, make it a chance with terms: what specifically changes, how you'll both know, and what happens if it doesn't. If they've been violent or frightening, read the warning below first. A second chance with no terms is the first chance with a short break in the middle.
 
 This chapter won't tell you to go back, to stay, or to stay away. People reconcile and it works. People leave for good and that works. [Assessment is not decision](ch:assessment-is-not-decision) explains why seeing and choosing are separate jobs.
 
@@ -614,7 +614,7 @@ Before you look: which column of the audit does each one belong in?
 - Month four: before you've said anything, he tells you he snapped at you on Tuesday, and what he'll do instead next time. || Real, so far. Raising his own slip is the sign.
 - Week two: "I've been doing so much work on my attachment wound. When can I come home?" || Performed. Fluent vocabulary, and a deadline on you.
 - Month one: a weekend in Paris, a ring, and "I'm a completely different person." || Performed. The reveal, filmed well before February.
-- Month eleven: you say you're skipping his brother's wedding, and the evening stays completely normal. || Real. Your no got cheap.
+- Month eleven: you say you're skipping his brother's wedding, and the evening stays completely normal. || Real, so far. Your no got cheap.
 - Their apology is lovely, and nobody has watched them behave for a month. What do you ask yourself? || Is this change happening when nobody's watching?
 :::
 
