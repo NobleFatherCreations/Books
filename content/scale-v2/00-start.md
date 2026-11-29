@@ -23,6 +23,8 @@ They apply to every chapter in this book, which is why the chapters don't repeat
 3. **If you're afraid of this person, or they check your phone or your things, don't write this down and don't ask them.** Read [When weighing stops](ch:when-weighing-stops) first. The Leave button at the top clears this page at any time.
 4. **If someone hands you this book to prove you're wrong about what you saw,** read [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
+When you see {safe} in a chapter, it marks a step where line 2 or 3 matters most. Before you do that step, check that nobody can see what you're writing or doing, and if you're afraid of this person, stop and read [When weighing stops](ch:when-weighing-stops) first.
+
 Now pick the heading that sounds most like what's going on. Read in any order; if two sound like you, start with the one you'd rather not read.
 
 Every route uses the same spine: [the dial](ch:the-gradient), which asks how far along the scale a behaviour sits, and three tests. Does the person let you say no (freedom)? Does it keep happening (repetition)? What do they do when you name it (response)? The Movement IV chapters are those three tests in action.
