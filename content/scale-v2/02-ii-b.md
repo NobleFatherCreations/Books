@@ -47,7 +47,7 @@ The case
 
 ## Am I grieving or still figuring it out?
 
-You can't tell by the amount of analysis; some people need many months to understand what was done to them. Tell by what it *does*: whether it moves you toward a conclusion or keeps one away. Tick what's true.
+You can't tell by the amount of analysis; some people need many months to understand what was done to them. Tell by what it *does*: whether it moves you toward a conclusion or keeps one away. If it's over and you're safe, tick what's true.
 
 ::: check The tells
 ☐ New evidence only ever adds. Nothing counts the other way, and nothing is enough.
@@ -263,13 +263,13 @@ Before you reach any conclusion about a person, run this.
 ::: check Before any verdict
 ☐ I've had less than about six hours' sleep, or I'm running on several bad nights.
 ☐ I haven't eaten in a while.
-☐ I'm frightened, of them, of losing them, or of being wrong.
+☐ I'm frightened of losing them, or of being wrong.
 ☐ I haven't said any of this out loud to someone who would push back.
 ☐ I've been reading, scrolling or rereading about this for more than forty minutes.
 ☐ It's late at night.
 :::
 
-No ticks: you're cleared to weigh. One or two: weigh, and hold the result loosely. Three or more: write things down, and decide in daylight.
+No ticks: you're cleared to weigh. One or two: weigh, and hold the result loosely. Three or more: hold the verdict, and decide in daylight. Frightened of what they might do? That isn't a tick. Skip the list and go to [When weighing stops](ch:when-weighing-stops).
 
 ::: ask
 Ask yourself: would I let a friend in this exact state decide anything tonight?
@@ -305,7 +305,7 @@ Reading old messages, scrolling their profile, rereading the thread. My rough li
 
 ### What time is it?
 
-After midnight, no verdicts. Write it down, put the phone across the room, and decide tomorrow at eleven. If it was true at 2am, it'll survive until eleven.
+After midnight, no verdicts. Write it down where only you can reach it, put the phone across the room, and decide tomorrow at eleven. If it was true at 2am, it'll survive until eleven.
 
 ## Isolation, specifically
 
@@ -332,7 +332,7 @@ He runs the checklist on Sunday mornings, in her bathroom, on his phone, with th
 
 The talks are always about him. A look he gave her friend. Why he's "gone distant." By 3am he's apologising for things he can't name, because quiet is what gets the night over with.
 
-So he tells her he's happy to talk about anything, before eleven. She says that's convenient. The next Saturday she starts at twelve thirty anyway. When he says he's going to sleep, she follows him to the bedroom and keeps talking with the light on. On Sunday she tells him he's impossible to communicate with. Leah is using his exhaustion to win, and she kept going after he asked her to stop.
+So he tells her he's happy to talk about anything, before eleven. She says that's convenient. The next Saturday she starts at twelve thirty anyway. When he says he's going to sleep, she follows him to the bedroom and keeps talking with the light on. On Sunday she tells him he's impossible to communicate with. She kept going after he asked her to stop.
 
 He shows his four Sunday notes to his friend Dean. Dean reads them twice and asks how long she's been doing this.
 :::
@@ -434,7 +434,7 @@ Ask yourself: am I weighing the argument, or the morning after it?
 | A week later you've both mostly forgotten. | A week later you're still managing their mood. |
 :::
 
-The myths describe ordinary trouble; the four marks decide. A relationship can have every ordinary problem on this page and still fail all four, and "every couple argues" doesn't answer whether you're afraid, whether you can say no, or whether your world is shrinking. If someone uses this chapter to prove your relationship is normal, see [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+The myths describe ordinary trouble; the four marks decide. A relationship can have every ordinary problem on this page and still fail all four, and "every couple argues" doesn't answer whether you're afraid, whether you can say no, or whether your world is shrinking. If the argument included a threat, or you're afraid for your safety, don't wait for the morning: go to [When weighing stops](ch:when-weighing-stops). If someone uses this chapter to prove your relationship is normal, see [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
 ## A sulk, weighed
 
@@ -447,7 +447,7 @@ Her old test weight says this is day one of a week. She's drafting an apology lo
 
 Next morning Tom brings her a coffee, and her shoulders drop. "I was snippy last night. I was embarrassed in front of Gemma. Can we put dinners in the shared calendar?"
 
-Named: yes. Repaired: yes, with a change attached. Is no survivable? She tries it, half joking. "I hate shared calendars."
+Named: yes. Repaired: yes, with a change attached. Is no survivable? Tom has never frightened her, so she tries it, half joking. "I hate shared calendars."
 
 He laughs and suggests a note on the fridge.
 

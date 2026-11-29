@@ -61,7 +61,7 @@ Is it trauma or a real red flag? Often both, and the feeling can't tell you, bec
 Once you have the voice, ask two more.
 
 1. *What era does this belong to?* If the feeling comes with a decade attached, a kitchen, a song, a smell, the alarm is coming from an old layer.
-2. *Am I responding to the size of this event, or to the size of the thing it reminds me of?* This one does the sorting: a mismatch between your reaction and the event is the clearest sign you're reading history rather than the present. [When people say you're overreacting](ch:when-people-say-youre-overreacting) has the full size check.
+2. *Am I responding to the size of this event, or to the size of the thing it reminds me of?* This one does the sorting: a mismatch can mean you're reading history rather than the present, unless this event is one more in a pattern you can describe. [When people say you're overreacting](ch:when-people-say-youre-overreacting) has the full size check.
 
 ## Your alarm is often right
 
@@ -69,7 +69,7 @@ Calling your alarm wrong would be the same move the people who hurt you made, in
 
 Hypervigilance is often *right*. People who grew up reading a dangerous adult can become very alert to small signals, because they had to. A very sensitive instrument is excellent at detection and prone to false alarms.
 
-So treat its output as a first reading. Let it tell you *look here*. Don't let it tell you *you already know*. Your history is yours to dig through, privately, by choice. If the person you're worried about says your alarm is only your trauma talking, that is the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) warns about.
+So treat its output as a first reading. Let it tell you *look here*. Don't let it tell you *you already know*. Your history is yours to dig through, privately, by choice. If it feels heavy, go slowly or with a trauma-informed therapist. If the person you're worried about says your alarm is only your trauma talking, that is the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) warns about.
 
 ## The one place it stays in charge
 
@@ -297,7 +297,7 @@ That matters for how you use this book. Most of it says *gather more information
 
 ## Is it intuition or attachment anxiety?
 
-Attachment panic fires on distance: a slow reply, a quiet evening, vague plans. It asks for contact, and contact calms it until the next gap. Intuition fires on behaviour, such as a story that changed or a promise that broke, and it stays put after they text back. If a reply fixes the feeling, the feeling was about the gap.
+Attachment panic fires on distance: a slow reply, a quiet evening, vague plans. It asks for contact, and contact calms it until the next gap. Intuition fires on behaviour, such as a story that changed or a promise that broke, and it stays put after they text back. If a reply fixes the feeling, the feeling was about the gap. Gaps used as punishment are different: that's a behaviour you can describe.
 
 You've probably read "haha" and "hahaha" for longer than either deserved. That was attachment panic holding the magnifying glass. If you've ever pushed someone away by asking for one more reassurance, it makes sense: the feeling was trying to close a gap that hurt. What reply speed can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
 
@@ -309,7 +309,7 @@ The full dig, layer by layer, is in [Your detector has a history](ch:your-detect
 
 ## Is it anxiety or manipulation?
 
-It can be both, and each can feed the other. Anxiety reads threat into ordinary things. Manipulation makes ordinary-looking things threatening on purpose, and living with it makes most people anxious. So skip the question of which one it is. Write down what the other person did, in specifics, and notice whether it keeps happening. If you're afraid for your safety, it doesn't matter which of the five feelings it is.
+It can be both, and each can feed the other. Anxiety reads threat into ordinary things. Manipulation makes ordinary-looking things threatening on purpose, and living with it makes most people anxious. So skip the question of which one it is. Note what the other person did, in specifics, in your head or where only you can reach it, and notice whether it keeps happening. If you're afraid for your safety, it doesn't matter which of the five feelings it is.
 
 ## The table at midnight
 
@@ -336,7 +336,7 @@ Name the source before you tap.
 ::: sort
 - You've texted "you ok?", got an answer, and now you're rereading the answer. What do you ask yourself? || When I got an answer, did the feeling settle, or ask for another one?
 - "I've asked him three times if he's still into me, and each yes helps for about an hour." || Anxiety or attachment panic. Reassurance that wears off fast is the tell.
-- "She said she was at her sister's, but her sister posted from Spain that night." || Intuition, with a fact attached. Specific, outward, checkable.
+- "She said she was at her sister's, but her sister posted from Spain that night." || Intuition, with a fact attached. Specific, outward, nameable.
 - "What if I don't really love him and I'm only scared of being alone? I need to be sure." || OCD-type doubt. The question is about certainty itself. A therapist who knows OCD is the right person to take it to.
 - "He raised one eyebrow exactly like my dad did before he exploded." || Trauma alarm. That's resemblance. Ask whose voice it is.
 :::
@@ -421,6 +421,8 @@ Sometimes because your reaction honestly looked too big. Sometimes because it wo
 
 When you're told you're overreacting, you can agree to look at your reaction and still keep the original topic on the table.
 
+{safe}
+
 ::: script
 **If they say:** "You're overreacting."
 
@@ -454,9 +456,9 @@ The next morning she comes back calm, though her hands are not quite steady, and
 
 Joel says she's hysterical. Then he says he never read it, she must have left it open herself, and maybe she should see someone about how paranoid she's getting.
 
-Three moves in two minutes. "Barely" became "never." Her reaction became the topic, and then her mind did. It's manipulation: minimization first, then gaslighting.
+Three moves in two minutes. "Barely" became "never." Her reaction became the topic, and then her mind did. Minimization first, then gaslighting.
 
-She writes down both versions of his story, with the times, and calls Rachel.
+She tells Rachel both versions of his story, with the times.
 :::
 
 ## When the rulers didn't
@@ -567,7 +569,7 @@ The halo is a controlling person's best friend: concerns about how they treat yo
 
 **In the wild:** Ten kind evenings and one cutting remark, and the remark is what you replay in the shower.
 
-**Counter-move:** Count, in writing. Then ask whether the bad thing is the pattern or the exception.
+**Counter-move:** Count, in your head or where only you can reach it. Then ask whether the bad thing is the pattern or the exception.
 
 In a 2001 review, Roy Baumeister and colleagues concluded that "bad is stronger than good" across a broad range of psychological findings.
 
@@ -589,7 +591,7 @@ It's also the engine of "I should have known," which is unfair to the version of
 
 **What it does:** reaches the conclusion you want, then finds reasons that sound fair.
 
-**In the wild:** You want him to be the one, so the lie about his job was "a misunderstanding." Or you want out, so forgetting your mother's birthday was "contempt."
+**In the wild:** You want him to be the one, so the lie about his job was "a misunderstanding." Or you're already angry, so forgetting your mother's birthday was "contempt."
 
 **Counter-move:** Ask what you'd conclude if you wanted the opposite. If the evidence would flip, it wasn't the evidence deciding.
 
@@ -601,7 +603,7 @@ Ziva Kunda's 1990 review found that people are more likely to arrive at the conc
 
 **In the wild:** "I feel betrayed, so he betrayed me." "I feel guilty, so I must have done something wrong."
 
-**Counter-move:** Name the feeling. Then, on a separate line, list what happened. Feelings are strong evidence about you and weak evidence about them.
+**Counter-move:** Name the feeling. Then, on a separate line, list what happened. Feelings are strong evidence about you and weak evidence about them, though fear of a particular person is worth acting on.
 
 The lab version is the 1995 ex-consequentia study in [Gut feeling or anxiety](ch:gut-feeling-or-anxiety): anxious people treated their own fear as evidence of danger. The guilt version is the one manipulative people farm, and it has a Decoder page: [guilt-tripping](/playbook/guilt-tripping).
 
