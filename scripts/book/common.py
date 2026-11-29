@@ -90,7 +90,7 @@ def blocks(body):
             if rest.strip():
                 out.extend(blocks(rest))
             continue
-        if re.match(r"(?:[-*]|\d+\.)\s", first):
+        if re.match(r"(?:[-*]|\d+\.)\s", first) or re.search(r"(?m)^☐ ", b):   # a tick-list (the safety gate) is a list, not a paragraph
             kind = "list"
         elif first.startswith(">"):
             kind = "quote"

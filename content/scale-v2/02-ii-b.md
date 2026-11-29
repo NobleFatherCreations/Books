@@ -89,11 +89,11 @@ Margaret Stroebe and Henk Schut's dual process model describes healthy grieving 
 ::: scene
 *Made up, but you've met these people.*
 
-September. Grace's spreadsheet has four tabs: Timeline, Lies, Locations, Questions. The Questions tab has 212 rows. She added three tonight. Underneath is something she hasn't said to anyone: that if she stops, it might mean it never mattered.
+September. Grace's spreadsheet has four tabs: Timeline, Lies, Locations, Questions. The Questions tab has 212 rows. Underneath is something she hasn't said to anyone: that if she stops, it might mean it never mattered.
 
 She left Daniel in April. In February she'd found his second phone: two years of a second relationship, confirmed by him, by the other woman and by a bank statement. He lied to her for two years, on purpose. Nobody, Daniel included, disputes a word of it.
 
-Her friend Suki asks what she's hoping to find. "The whole picture," Grace says. Suki asks what would change if she found it. Grace opens her mouth and nothing comes out.
+Her friend Suki asks what she's hoping to find. "The whole picture," Grace says. Suki asks what would change if she found it. Grace has no answer.
 
 That night she runs the tells and answers yes to each. She closes the laptop and says the sentence out loud in her kitchen. "I was married to someone who didn't exist." She gets about four seconds in before she starts telling the fridge that the second phone was a Samsung. Then she cries, properly, for the first time since April.
 
@@ -174,10 +174,6 @@ A person can hide something enormous and still have laughed with you, properly, 
 When the overwrite erases them, you lose twice: once to what was done, and once to **the twenty years you are no longer allowed to have had.**
 :::
 
-## Were the good times real?
-
-Some of them, very likely. A person who lied about one thing wasn't necessarily lying in every moment, and your side of those moments was always real. Ask what the lie actually touched: dates, money, where they were, what they felt. A good evening the lie doesn't reach can stay a good evening.
-
 ## Three captions
 
 So here's the discipline. Revise by evidence, one photo at a time. Each memory gets one of three captions.
@@ -205,9 +201,9 @@ The first is their daughter's first birthday, six years ago, before any of it st
 
 The second is the "surprise" Lisbon weekend, three years ago, that he said he'd saved for months to pay for. He hadn't. It went on the loan. *Needs revising*, and she's exact about it: the trip happened, and the saving didn't.
 
-The third is Ian holding her hand at the hospital scan last spring. Was he thinking about the debt? Was he scared? She has no way of knowing, and she sits with that longest because it hurts the most. *Can't know.* The caption stays "He held my hand."
+The third is Ian holding her hand at the hospital scan last spring. Was he thinking about the debt? Was he scared? She has no way of knowing, *Can't know.* The caption stays "He held my hand."
 
-She puts the birthday photo back on the fridge, under the magnet from Lisbon, and her shoulders ease for the first time in two days.
+She puts the birthday photo back on the fridge, under the magnet from Lisbon.
 :::
 
 ## The rewrite runs the other way, too
@@ -260,10 +256,6 @@ Pilots with thirty years in the seat still run a pre-flight checklist before eve
 
 Your judgement works the same way. A tired, hungry, frightened brain that's six hours into a thread at one in the morning is a different instrument from the one you'll have at eleven tomorrow. It will feel exactly as confident.
 
-## Why does everything feel worse at night?
-
-Because you're usually tired, alone and short on distractions, and all three push your brain toward threat. Sleep loss makes the brain react more strongly to bad things and weakens the part that calms that reaction down. Night thinking feels just as certain as daytime thinking, and it runs darker. Write it down.
-
 ## The pre-flight check
 
 Before you reach any conclusion about a person, run this.
@@ -293,23 +285,19 @@ It can make you read threat where there isn't any. Sleep-deprived brains react m
 
 Matthew Walker's sleep lab at Berkeley has measured this. In a 2007 study led by Seung-Schik Yoo, people kept awake for about 35 hours showed roughly 60% more amygdala reaction to upsetting pictures than people who'd slept, and their amygdala, the brain's threat detector, was less connected to the part of the frontal cortex that reins it in.
 
-A 2010 study from the same lab, led by Els van der Helm, found that sleep-deprived people were worse at recognising anger and happiness in faces. After a bad night your alarm is louder, your brake is weaker, and you're worse at reading the face across the table.
+A 2010 study from the same lab, led by Els van der Helm, found that sleep-deprived people were worse at recognising anger and happiness in faces. After a bad night your alarm is louder, your brake weaker, and your face-reading worse.
 
 ## The other five lines
 
 ### Eaten?
 
-Unglamorous, and real. In a 2019 study, Jennifer MacCormack and Kristen Lindquist found that hungry people rated ambiguous images more negatively, but only when they'd just seen something unpleasant. Hunger didn't create a bad mood out of nothing. It soured a moment that was already tense. Hungry you reads "ok" as a declaration of war.
+In a 2019 study, Jennifer MacCormack and Kristen Lindquist found that hungry people rated ambiguous images more negatively, but only when they'd just seen something unpleasant. Hunger soured a moment that was already tense. Hungry you reads "ok" as a declaration of war.
 
 ### Frightened?
 
 Fear does more than colour judgement. It completes patterns from partial information, which is the exact failure this book is about. A frightened brain sees two dots and draws the whole picture, because in real danger, waiting for the third dot gets people hurt.
 
 That's why fear gets a line here and also the final say elsewhere. If the fear is about your safety, stop weighing and act. If it's fear of losing them or of being wrong, it bends your reading, so wait.
-
-### Alone with it?
-
-How long since you said any of this out loud to someone who would push back? This line matters most, and it gets its own section below.
 
 ### How long have you been in this?
 
@@ -323,7 +311,7 @@ After midnight, no verdicts. Write it down, put the phone across the room, and d
 
 Other people are the correction. They don't have to be wiser than you. Saying a conclusion out loud to someone outside your head forces it through language, and a surprising number of certainties don't survive the trip.
 
-Take that away and judgement runs in a closed loop: every pass raises your confidence and none raises your accuracy. This is why controlling partners and cults both work to cut people off. A lone person also **loses the mechanism that would have caught it.** The Pattern Decoder has the page on [isolation](/playbook/isolation).
+Take that away and judgement runs in a closed loop: every pass raises your confidence and none raises your accuracy. This is why controlling partners and cults work to cut people off: a lone person also **loses the mechanism that would have caught it.** The Pattern Decoder has the page on [isolation](/playbook/isolation).
 
 ## The reverse reading
 
@@ -338,11 +326,11 @@ Compare "I'm exhausted this month because of work" with "I'm exhausted every tim
 ::: scene
 *Made up, but you've met these people.*
 
-Every Sunday, Marcus comes home from Leah's apartment with his shoulders up around his ears, feeling like he's done something wrong. He can't say what.
+Every Sunday, Marcus comes home from Leah's apartment with his shoulders up around his ears.
 
-He starts running the checklist on Sunday mornings, in her bathroom, on his phone, with the tap running so she won't hear him typing. He has slept four hours, three weekends running, he hasn't told anyone, and the "talks" start around midnight and end near three.
+He runs the checklist on Sunday mornings, in her bathroom, on his phone, with the tap running so she won't hear him typing. He has slept four hours, three weekends running, he hasn't told anyone, and the "talks" start around midnight and end near three.
 
-The talks are always about him. A look he gave her friend. Why he's "gone distant." By 3am he's apologising for things he can't name, his voice going quieter each time, because quiet is what gets the night over with.
+The talks are always about him. A look he gave her friend. Why he's "gone distant." By 3am he's apologising for things he can't name, because quiet is what gets the night over with.
 
 So he tells her he's happy to talk about anything, before eleven. She says that's convenient. The next Saturday she starts at twelve thirty anyway. When he says he's going to sleep, she follows him to the bedroom and keeps talking with the light on. On Sunday she tells him he's impossible to communicate with. Leah is using his exhaustion to win, and she kept going after he asked her to stop.
 
@@ -397,40 +385,26 @@ Many readers of this library don't have one. If you grew up checking the mood in
 
 ## What is a reference sample?
 
-A reference sample is your working picture of ordinary, decent relationships: how often people argue, how they make up, what normal disappointment looks like. You weigh every relationship against it, usually without noticing. If yours was built in a controlling home or relationship, it's the wrong weight, and you'll misjudge in both directions without knowing which.
-
-Ordinary friction reads as danger. Real danger reads as friction. Both are being measured against a weight that was never a kilo.
-
-So here's a baseline. It's deliberately unromantic.
+A reference sample is your working picture of ordinary, decent relationships: how often people argue, how they make up, what normal disappointment looks like. You weigh every relationship against it, usually without noticing. If yours was built in a controlling home or relationship, it's the wrong weight: ordinary friction reads as danger and real danger reads as friction. So here's a baseline. It's deliberately unromantic.
 
 ## What does a healthy relationship actually look like?
 
 It looks messier than most people expect. Healthy couples argue, disappoint each other, get defensive when tired, and carry problems they never solve. What sets them apart is what happens next: either person can raise a problem, someone repairs it, saying no doesn't cost you your standing, and nobody's world is getting smaller.
 
-## Six myths about healthy relationships
+## Four myths about healthy relationships
 
 ::: myth
 - **Myth:** Healthy couples don't fight. / **True:** They disagree regularly, mostly about nothing: the trash, the thermostat, whose turn it is to call the plumber.
 - **Myth:** Healthy couples solve their problems. / **True:** Most of their problems are permanent. They learn to live with them and keep talking about them.
-- **Myth:** In a good relationship you're never disappointed. / **True:** It happens routinely: forgotten things, small broken promises, someone not showing up the way you needed.
-- **Myth:** Healthy people don't get defensive. / **True:** They do, especially when tired. They come back to it later, and that's the part that matters.
 - **Myth:** A good partner always puts you first. / **True:** People put themselves first regularly. You did it this morning, with the last of the hot water.
 - **Myth:** Real love looks like the couples online. / **True:** The couple filming their anniversary dinner is not, at that moment, arguing about the trash. You're watching the trailer.
 :::
 
 Everyone is sometimes unfair to the people closest to them, too. How often, and what happens afterwards, is what separates that from anything worse.
 
-::: pull
-If your model of healthy is frictionless, every real relationship will fail your test, and every relationship that passes will be one where somebody is performing.
-:::
-
 ## Is it normal to argue in a healthy relationship?
 
-Yes. Arguing is ordinary, and how often you argue tells you very little. What matters is how the arguments go and how they end. In healthy relationships both people can disagree without fear, nobody keeps score with the past, and someone moves to repair it afterwards, even clumsily.
-
 The relationship researcher John Gottman, who spent decades observing couples in his lab, reports in *The Seven Principles for Making Marriage Work* (with Nan Silver, 1999) that 69% of couples' conflicts are what he calls perpetual problems. These come from lasting differences in personality or needs, and they never get solved. The couples who do well keep a dialogue going about them instead of getting stuck.
-
-Gottman also puts a lot of weight on **repair attempts**: anything either person does during or after a fight to stop it spiralling. A joke, a touch, "Hang on, can we start again?" In his account, whether those attempts land is one of the main things that separate couples who last from couples who don't.
 
 A couple that never argues might be two very easygoing people. It might also be one person who has learned not to start anything. [Conflict or control](ch:conflict-or-control) is how you tell storms from climate.
 
@@ -489,7 +463,6 @@ Sort each one before you tap. Trouble tells you little by itself. The aftermath 
 - Name the four marks. || Things can be named. Repair happens. "No" is survivable. Your freedom isn't shrinking.
 - When you said you were hurt, they told you you're too sensitive. || Aftermath, and a bad one. The problem got swapped for your reaction.
 - He went quiet after an argument and you're already drafting a three-page apology. What do you ask yourself? || Am I weighing the argument, or the morning after it? Wait for the morning, then grade that.
-- You argue about money every couple of months. || Trouble. A perpetual problem, like most couples have. Watch how the arguments end.
 - You turned down their family's Christmas and they sulked for an afternoon. || Aftermath, and survivable. Some disappointment, no lasting price. Notice whether it grows.
 - After the argument, they came back the next day and said what they'd got wrong. || Aftermath, and a good one. Something got repaired.
 :::
