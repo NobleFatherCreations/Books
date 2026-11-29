@@ -1,0 +1,569 @@
+# Consistency digest (generated). Every sentence is tagged chapter-slug. Use it to find disagreements, then read the chapters to confirm.
+
+## Short answers (the book's promise per chapter)
+- what-are-you-trying-to-weigh: Is it manipulation, or a bad week? Start with the person on your mind. Pick the situation below that sounds like yours (a partner, someone new, family, a friend, a boss or group, or yourself) and read its three chapters in order. In danger right now? Skip all of it and go to the safety page first.
+- how-to-use-this-book: The Weighing is a free book about being right about people: how to tell manipulation from a bad day without missing the real thing. Read any chapter on its own. It stores nothing about you, gives no verdicts about people it hasn't met, and never argues you into staying somewhere unsafe.
+- you-learned-to-see-this-is-how-you-learn-to-weigh: You're seeing manipulation everywhere because detection asks whether something resembles a tactic, and once you know the names, nearly everything does. Weighing asks whether that tactic is the best explanation for what actually happened. Resemblance proves very little. Calibration is the second half of the skill: making how sure you feel match how often you're right.
+- this-book-in-the-wrong-hands: Every argument in a book about calibration is also an abuser's line against you: you're overreacting, it's your past, maybe there's another explanation. So three rules come first. You don't owe anyone certainty before you protect yourself. Someone using this book, or therapy language, to make you doubt what you said about them is evidence. In danger, act first.
+- the-two-errors-and-what-they-actually-cost: You can be wrong about a person in two directions. A false negative misses real manipulation. A false positive calls ordinary failure manipulation. Neither is always worse. With a partner, a history of harm and things getting worse, missing it costs most. With a friend or colleague and no history, inventing it does. Price both mistakes.
+- most-people-most-days: A base rate is how often something is true of people before you know what this person is like. Most bad moments have boring causes, so a suspicion has to beat those first. But base rates are local. Inside a controlling home, group or workplace, manipulation really is more common. Name the room first.
+- the-gradient: Rude or abusive? Most hurtful behaviour is neither fine nor abuse. The gradient has seven positions: rude, thoughtless, inconsiderate, unkind, harmful, controlling, abusive. Three tests move a behaviour to the right: whether your freedom shrinks, whether it repeats, and what happens when you name it. Place it accurately and you can answer it without burning the word abuse.
+- red-flag-flaw-or-dealbreaker: Red flag vs flaw: a flaw costs you patience and predicts nothing worse. A red flag predicts harm, usually to your freedom, honesty or safety, because of what it grows into. A dealbreaker is anything you won't live with, for your own reasons. Red flags are about them. Dealbreakers are about you, and need no evidence.
+- conflict-or-control: Toxic relationship or coercive control? Ordinary conflict, even the loud kind, is weather: storms about specific things that pass, with both people free to argue back. Coercive control is climate: one person adapting constantly to avoid the other's reaction while their freedom shrinks. Ask who is afraid, who adapts, and what you've stopped doing.
+- a-boundary-or-a-rule: Boundaries vs control: a boundary governs your own behaviour, what you'll do, accept or leave. A rule tries to control someone else's: who they see, what they wear, where they go. A quick test is grammar: a boundary's subject is "I," a rule's is "you." The real test is whose behaviour it governs.
+- your-detector-has-a-history: Is it trauma or a red flag? Your alarm for danger was tuned in a specific room, by a specific person, when reading them right kept you safe. It still fires on anything that resembles them. Ask whose voice the alarm sounds like, which era it belongs to, and whether your reaction matches the size of the event.
+- the-gut-sensor-or-smoke-alarm: You should trust your gut as a first reading, never as a verdict. A sensor reading unpacks into specifics a camera would have caught. A smoke-alarm reading often won't unpack, because it fired on resemblance to something old, though a feeling you can't explain is not automatically false. Give the feeling ten minutes and a piece of paper. Either way, you never need evidence to protect yourself.
+- gut-feeling-or-anxiety: Gut feeling or anxiety? A gut feeling points at something specific outside you, and it settles or sharpens when you get information. Anxiety is vaguer, loops back to you, and wants another answer every time it gets one. OCD doubt, trauma alarms and attachment panic have their own tells. Having anxiety doesn't make you wrong. Intuition informs. Anxiety interrogates.
+- when-people-say-youre-overreacting: Am I overreacting? Measure two things: how big the event was, and how big your reaction was in what you said and did. If they match, you aren't overreacting. If your reaction is bigger, check whether it's carrying a pattern or your past. Then check who's measuring. "You're overreacting" from the person who did it, every time, is a tactic.
+- the-biases-in-everyone: Cognitive biases in relationships are the mental shortcuts people judge each other through: blaming character over circumstance, reading hostility into accidents, letting one trait colour everything, weighting bad over good. These cognitive biases push toward suspicion of decent people and toward excuses for harmful ones. You can't switch them off, but each has a quick counter-move. Check them.
+- grief-in-the-costume-of-analysis: If you can't stop thinking about what happened even though you understand it, the investigation may be doing a second job: holding a loss at arm's length. Analysis feels productive and grief doesn't, so the mind swaps one for the other. The tell is a case that never closes and doesn't want to.
+- the-retrospective-rewrite: After a betrayal comes out, the whole relationship can feel like a lie, and the mind rewrites every memory at once: the holiday was cover, the kindness was strategy. Some of that is accurate, because you finally have the missing facts. A total overwrite isn't. Sort memories one at a time into still true, needs revising and can't know.
+- the-state-youre-judging-from: Everything feels worse at night because judgement is done by a body, and its state changes the result. Sleep loss, hunger, fear, isolation and hours of scrolling all push readings toward threat while feeling just as certain. Run a six-line check before any verdict. If one person reliably leaves you exhausted or cut off, that's data about them.
+- the-reference-sample: What does a healthy relationship look like? Messier than you'd think: arguments, disappointments, defensiveness and problems that never get solved. What sets it apart is the aftermath: problems can be named, repair happens, "no" is survivable, and nobody's freedom is shrinking. If your baseline came from a controlling home or relationship, borrow a better one.
+- what-is-evidence: What counts as evidence about a person sits on four rungs. A record exists outside your head. An observation is what you saw and heard. An inference is what you concluded from it. A feeling is what it was like. All four count. Only the top two can carry a verdict, and none is needed to protect yourself.
+- one-thing-is-not-a-pattern: One incident fits almost any explanation. A pattern needs four answers: how often it happens, over how long, whether it's getting worse, and what changed when you named it. That last answer usually decides it. Some acts need no pattern at all: violence, sexual coercion, harm to a child, or a deception that changed your life.
+- the-file-that-builds-itself: Confirmation bias in relationships is the habit of seeking and reading evidence in ways that favour what you already believe. Once someone is under suspicion, everything they do gets filed against them, kindness included. A file where every entry confirms is useless. Keep both columns, and ask whether you looked for the other one at all.
+- the-discipline-of-three-explanations: Before you settle on whether it's you or you're being manipulated, write three explanations that fit the same facts: one hostile, one neutral, and one about you or the situation. Then ask what you could observe that would tell them apart. It takes ninety seconds, can still help when you're upset, because it slows you down, and sometimes confirms the hostile one.
+- the-boring-explanations: Manipulation or just tired? Usually tired. Most behaviour that looks like a tactic has a cheaper cause: thoughtlessness, exhaustion, distraction, mismatched expectations, logistics, a body having a bad day. Manipulation needs planning and upkeep, so it's the expensive explanation. Check the boring causes first, then try the boring fix. Tiredness improves with sleep. A tactic carries on rested.
+- intent-impact-and-the-mind-reading-trap: Intent vs impact: intent is what someone meant, and impact is what their action did to you. You know the impact. You rarely know the intent, because it lives in their head, and arguing about it hands them the one subject only they can speak to. You don't need to prove intent to ask for a change.
+- can-you-tell-when-someone-is-lying: How to tell if someone is lying: mostly, not from their face. Across 206 studies, people judged lies and truths correctly about 54% of the time, barely above a coin toss. Eye contact, fidgeting and eye direction tell you almost nothing. What works is slower: checkable detail, core facts that hold or move over time, the record, and other people.
+- reading-a-text-message: What does this text mean? Usually less than you think. A text strips the face, voice and timing that carry most of the tone, so your brain fills them in, often with your worst guess. In one set of studies, people read written tone right about 56% of the time while feeling 90% sure. Ask what you'd need to know.
+- i-dont-remember-it-that-way: Gaslighting or just remembering differently? Memory rebuilds itself each time you recall it, so two honest people often remember the same evening differently. Gaslighting is a pattern: the corrections always land in their favour, they attack your mind instead of your memory, and your records become the problem. An honest disagreement welcomes a check. Gaslighting fights it.
+- screenshots-and-what-they-leave-out: A genuine screenshot can be used as proof of what's inside its frame and nothing else. It can't show what came before, what came after, the phone call in between, or why someone chose that slice. Edits and AI fakes are now cheap, and people can't reliably spot them by eye. Ask for the whole thread, and check the source.
+- secondhand-accounts: Should you believe what people tell you about your partner? Provisionally. Stories change in transit, even between honest people: they shrink, lose context, pick up adjectives and bend towards their audience. Ask who saw it and what the teller wants. Act protectively where someone's safety is at stake, and keep the verdict open until you've heard more.
+- judging-strangers-through-screens: Can you judge someone from a video? The act sometimes, the person rarely. A clip is the most shareable seconds of a life, chosen for a reason and spread by systems that reward outrage. Ask whether context could change what you're seeing. For tone and reactions it nearly always could. For documented acts and on-the-record statements, it often can't.
+- before-you-test-is-testing-safe: Is it safe to confront a controlling partner? Not always. Naming something or refusing a request adds friction, and a dangerous person may answer it with harm. Run the safety gate: violence or threats, punished refusals, what they control, being cut off from help, physical fear, a child at risk, nowhere safe to go. One yes means don't test.
+- the-naming-test: The naming test is how to call out manipulation. Say what someone did and what it did to you, with no diagnosis and no guess at motive. Then stop talking and notice. A decent person may get defensive but stays on the subject. A controlling one moves it onto you. Weeks later, see whether you can raise it again.
+- repair-and-apologys-counterfeit: Real apology vs fake apology: a real one names the specific thing, comes without conditions or counter-charges, and asks for nothing back. Then behaviour changes and stays changed for weeks. Fakes copy the words: sorry you feel that way, the tearful reset, the apology that ends with you comforting them. Check again in six weeks.
+- the-cost-of-no: The cost of no is what happens after you refuse. With most people it's a little disappointment, then it's gone. When you say no to a controlling person, the price is quieter and lasts: the temperature drops, things you rely on get harder, and your no becomes proof you're selfish. Refuse something small, and track the price for weeks.
+- is-it-you-or-is-it-everyone: If they're nice to everyone but you, run three checks: how they treat other people, whether witnesses change it, and what's at stake. The same with everyone is personality. Worse with everyone close is about intimacy. Only with you, only when nobody's watching, and gone the moment someone walks in, means it's aimed at you.
+- power-changes-the-meaning: Power is who can take what from whom, and any power imbalance in relationships changes what words mean. The same sentence from a friend and from someone who controls your money, home, job or visa is not the same sentence, because refusing costs different amounts. Before judging the words, map what each of you could take from the other.
+- difference-is-not-malice: Red flag or just different? Many things that feel like red flags are different norms: how direct people are, how much shows on their face, reply speed, apologies and money. Culture, neurotype, class, generation and language all set them. Ask about their usual way first, then check the aftermath. Difference never excuses control.
+- institutions-weigh-differently: Institutional betrayal is hard to judge because an institution has no single mind, so "did they mean to hurt me?" has no answer. Ask what the structure rewards and protects instead. Who decides? Who audits? Who can remove the people at the top? What happened to the last three people who complained? Institutions leave paper, so check the records.
+- when-you-both-say-victim: When both people say they're the victim, don't count who shouted. Ask who is afraid of whom, who adapts in advance, who can say no, and who tells the story first. Reactive abuse is when someone controlled for a long time snaps, and the snap is used against them. Mutual abuse exists, but the label often hides a one-sided pattern.
+- weighing-someone-new: In the first months you have almost no record, so don't try to weigh the whole person. Weigh the pace, and what happens to it when you slow things down. Genuine interest can be fast and still lets you set the speed. Love bombing is fast and needs you to keep up. Slow it one notch and watch.
+- weighing-family: To tell if you're overreacting about your parents, look at what it costs. Difficult family costs you an evening: the comment, the sigh, the old argument, and then you go home still yourself. Controlling family costs you yourself: your money, partner, friends or plans need their approval, and saying no gets punished. Weigh each person separately.
+- weighing-a-boss: A bad boss is bad at the job: disorganised, moody, unclear, sometimes unfair, and it usually lands on the whole team. A toxic boss is good at controlling you. They control what you can say, who you can talk to and what it costs to refuse, complain or leave, and it lands hardest on whoever objects. Review them on six lines.
+- weighing-a-friend: Every friendship runs a ledger of give and take. In a hard season it tips one way for a while, and that's what friends are for. A one-sided friendship is a ledger that never tips back, even when their life is fine. Look at two seasons of the friendship, then ask for something small back and watch.
+- weighing-a-group: The signs of a high-demand group build slowly. It asks for more each year, more time, money, obedience and distance from outside friends, until leaving costs you everyone. Compare what it gave you in month one with what it asks in month twelve. Then ask the clearest question there is: can you leave and still be spoken to?
+- am-i-the-one-doing-it: To find out whether you're the toxic one, judge yourself the way you'd judge anyone else, on what you did rather than what you meant. Ask what people have stopped raising with you, what your no costs them, and what you do when cornered. Most people find a habit or two. Instant, total guilt is a warning sign too.
+- the-vocabulary-as-a-weapon: Therapy-speak becomes weaponised when a clinical word replaces a description. Narcissist, gaslighting, toxic and boundary arrive with borrowed authority and no burden of proof, so they end arguments instead of settling them. The fix is translation: say what happened in plain, checkable words. If you can't, what you have is a label.
+- who-benefits-from-your-verdict: You should listen to friends about your relationship, and notice that everyone helping you weigh it has a stake in your conclusion: friends who never liked them, family who want peace, a new partner, even a therapist working only from your account. Certainty that rises with every conversation, with no new facts, is applause. Find one person with no stake.
+- when-youre-the-one-accused: When you're accused of being manipulative, toxic or abusive, don't defend yourself in the first hour. Say you've heard it, and write down exactly what was said. Over the next day, weigh it with the tools you'd use on anyone: specific acts, how often, what happened when named. Own what's true. Don't collapse, and don't counter-accuse.
+- being-wrong-well: To apologise for wrongly accusing someone, name exactly what you accused them of, withdraw it with no "but", skip the big show of guilt, and let them take as long as they need. If you were only partly wrong, say both halves: what really hurt you, and what you inflated. Then be reliable for a while, without being asked.
+- assessment-is-not-decision: No. Whether something is manipulation and what you'll do about it are separate questions with separate standards. The first needs evidence. The second needs only what you want, what you can bear and what it costs. "I don't want this" is a complete reason to leave or step back. Proof is only needed to accuse.
+- when-you-cant-ever-know: When you'll never know the truth, because the person is gone, would lie, or the only record is memory, closure comes from settling your own position instead. Say "I don't know, and here's how I'm going to live anyway," then write down what you'll stop checking and which explanation you'll act on. Reopen it if real news arrives.
+- scoring-your-own-past-calls: To stop second-guessing yourself about people, keep a track record. Each time you reach a real conclusion, write the call, how sure you are, and what would prove you wrong. Months later, add what happened. After ten entries your record may show a tilt, where you run hot and where you run soft, and you can adjust a little for it.
+- certainty-is-the-tell: Certainty as a tell means treating a total sense of clarity as a warning sign. It isn't paranoia, and you're probably right about what you escaped. But people who've just left one controlling belief system are prime recruits for the next. So check the shape: does it explain everything, survive every fact, punish doubt, and grow surer without new evidence?
+- can-people-change: Yes, a manipulative person can change, but rarely fast and never because they promised. Real change is specific behaviour that holds for months, especially when it costs them and nobody is watching. Performed change is big, early and fluent, then fades. Judge it at one, six and twelve months. Whether to give a second chance is your call alone.
+- weighing-an-expert: Give a professional opinion the weight of what the professional actually saw. A therapist who has met only one of you, couples counselling with a controlling partner, a stranger diagnosing online, a report written after two interviews: each saw a slice. Ask what they saw, what they're trained to spot and whose account they heard.
+- helping-someone-else-weigh: To help a friend weigh a relationship that might be toxic, ask questions instead of handing over a verdict. "What do you want?" does more than "Leave him." Stay steady, keep your outrage out of the room, and keep the door open whatever they decide. If there's violence, a threat or fear, stop weighing and help them get safe.
+- weighing-after-youve-left: Seeing red flags everywhere after a toxic or controlling relationship is normal, because your alarm is still set for the room you left. Don't switch it off, and don't obey every ring. Log what sets it off, name the specifics, check which room you're in and test small, over weeks. Keep it at full volume for the ex.
+- when-weighing-stops: Stop weighing and get safe if there's been violence or the threat of it, a child is at risk, you're cut off from help, leaving is made difficult or dangerous, or you're physically scared of your partner or anyone. You don't need proof, whatever you're told. In danger, call your local emergency number. Otherwise, contact your local domestic abuse service.
+- changing-your-mind-out-loud: To admit you were wrong about someone, tell the people who heard your first verdict, briefly: what you said, what you think now, and that you don't need a reply. Telling a friend "you were right about him" works the same way. Keep it short, skip the backstory and self-punishment, and never retract something true because someone pushes you to.
+- trust-as-a-skill-you-rebuild: After being manipulated, you trust again the way everyone with good relationships already does: in steps. Extend small things you can afford to lose, watch what happens, then climb or step back. Watch three signals: can things be named, does repair happen, what does a no cost. Weighing won't stop you ever being wrong. It makes being wrong survivable.
+
+## COUNTS of things (tests, questions, steps, rules, tools, lines, columns, notches) (176)
+- what-are-you-trying-to-weigh: This page sends you to the three chapters that matter for your situation.
+- what-are-you-trying-to-weigh: Every route uses the same spine: the dial, which asks how far along the scale a behaviour sits, and three tests.
+- what-are-you-trying-to-weigh: The Movement IV chapters are those three tests in action.
+- what-are-you-trying-to-weigh: These three chapters tell the two apart.
+- what-are-you-trying-to-weigh: One thing is not a pattern: the four questions that decide whether a bad night counts as evidence or gets let go.
+- what-are-you-trying-to-weigh: Am I the one doing it?: the dashcam, eight questions about what you actually did, as a camera would have recorded it.
+- what-are-you-trying-to-weigh: Read The 60-second weigh, the whole method on one screen, then screenshot the kit: the nine tools on one page, looked up by what's happening to you.
+- how-to-use-this-book: The spine is the dial (how far along the scale a behaviour sits) and three tests: freedom (can they hear no?), repetition (does it keep happening?) and response (what do they do when you name it?).
+- how-to-use-this-book: **It gives you something to use in the moment.** Nine chapters hand you a named tool, such as the dial or the dashcam, with the moment it's for and one question to ask yourself when that moment comes.
+- how-to-use-this-book: - **A tool, or a question.** Nine chapters carry a tool card: a name, the moment it's for ("When…"), and a question to ask yourself on the spot.
+- how-to-use-this-book: - **One thing to try.** Most chapters end with a small action, usually under five minutes.
+- how-to-use-this-book: The Toolbox at the back holds the kit, the nine tools on one page, and The 60-second weigh, the method in seven steps for when you have a minute and a decision.
+- you-learned-to-see-this-is-how-you-learn-to-weigh: Those two questions feel like one.
+- you-learned-to-see-this-is-how-you-learn-to-weigh: Give a freshly trained detector two weeks and it will catch your dentist love bombing you.
+- you-learned-to-see-this-is-how-you-learn-to-weigh: The detector asked one question and answered it in four seconds.
+- you-learned-to-see-this-is-how-you-learn-to-weigh: It's the one chapter here you can't skip.
+- this-book-in-the-wrong-hands: Three rules come before anything else in this book.
+- this-book-in-the-wrong-hands: Can you say all three rules, and the question that goes with them?
+- most-people-most-days: Three weeks into a new job, a colleague called Ade says in a meeting, "Let's park Jordan's idea and come back to it."
+- most-people-most-days: The list is empty: three weeks, no history, one sentence in a meeting that was running over.
+- the-gradient: The gradient is a seven-position scale for hurtful behaviour: rude, thoughtless, inconsiderate, unkind, harmful, controlling, abusive.
+- the-gradient: The seven notches are our own scale: a practical way to place behaviour that may help you see where it sits, not a research finding.
+- the-gradient: You place a behaviour with three tests: did your freedom shrink, does it keep happening, and what happened when you named it?
+- the-gradient: Those are the three tests.
+- the-gradient: ## The three tests that move a behaviour right
+- the-gradient: So run the three tests on what you can see.
+- the-gradient: One thing is not a pattern gives you the four questions that measure this.
+- the-gradient: He runs the three tests instead.
+- red-flag-flaw-or-dealbreaker: Six weeks into dating Corey, Ama's best friend asks for "the full list." Her friends treat red flags as a team sport.
+- red-flag-flaw-or-dealbreaker: He's always ten minutes late, owns one pan, and narrates football to the television.
+- red-flag-flaw-or-dealbreaker: Two weeks later she cancels again.
+- conflict-or-control: Measure it with three questions.
+- conflict-or-control: **Do you already know how they'd react if you started again?** If you can describe the reaction in detail, the sulk, the questions, the three days of cold, you've been trained.
+- conflict-or-control: She didn't speak for three days.
+- a-boundary-or-a-rule: This chapter is a grammar lesson, with one rule and a page of exceptions.
+- your-detector-has-a-history: The next chapter gives you a ten-minute test for whether there's anything present-tense to sort.
+- your-detector-has-a-history: Then she mentions she might quit her job, and he goes quiet for three seconds, looks down at the table, and says, "Right."
+- the-gut-sensor-or-smoke-alarm: ## The ten-minute test
+- the-gut-sensor-or-smoke-alarm: Give the feeling ten minutes and a piece of paper.
+- the-gut-sensor-or-smoke-alarm: Five weeks in, Nadia's gut says something is off about Chris.
+- the-gut-sensor-or-smoke-alarm: She can't say why, so she gives it ten minutes and the back of a receipt, camera facts only.
+- the-gut-sensor-or-smoke-alarm: Two: when she asked what he does at work, he talked for five minutes about his boss and never said.
+- the-gut-sensor-or-smoke-alarm: Two weeks later a mutual friend tells her Chris owes money to two other women he met this year.
+- the-gut-sensor-or-smoke-alarm: Sometimes ten minutes gives you neither specifics nor quiet, only a loop of what-ifs that every answer feeds.
+- gut-feeling-or-anxiety: The feeling drops for about four minutes.
+- when-people-say-youre-overreacting: Place it on the gradient, the seven-position dial from rude to abusive.
+- when-people-say-youre-overreacting: The dial runs three tests: did it shrink your freedom, does it keep happening, and what happened when you named it?
+- when-people-say-youre-overreacting: Three moves in two minutes.
+- the-biases-in-everyone: Each card has the name, what it does, how it looks in the wild, and one move that checks it.
+- the-biases-in-everyone: It's the reason three explanations always includes a situational one.
+- the-biases-in-everyone: One line asks for the check instead of the bias.
+- grief-in-the-costume-of-analysis: The discipline of three explanations will later ask for three explanations for anything that worries you.
+- grief-in-the-costume-of-analysis: "I was married to someone who didn't exist." She gets about four seconds in before she starts telling the fridge that the second phone was a Samsung.
+- the-retrospective-rewrite: Two days after the letter from the bank, Martha has three photos on the kitchen table and a rule: three photos tonight, and the album stays shut.
+- the-state-youre-judging-from: ## The other five lines
+- the-state-youre-judging-from: Six lines, the reason each one is there, and the question to ask.
+- the-reference-sample: ## The four marks that do tell them apart
+- the-reference-sample: Four marks tell them apart, and none of them is the absence of trouble.
+- the-reference-sample: The myths describe ordinary trouble; the four marks decide.
+- what-is-evidence: Your four lines are about one moment.
+- one-thing-is-not-a-pattern: It can surprise you the other way too: "now and then" becomes nine times in six weeks once it's written down, because each one got filed as a one-off.
+- one-thing-is-not-a-pattern: Six weeks of withdrawal during a bereavement and six years of it are different things wearing the same description.
+- one-thing-is-not-a-pattern: For how often, she goes back through her messages and finds nine comments in six weeks.
+- the-file-that-builds-itself: Watch one week of it.
+- the-file-that-builds-itself: If you're keeping a record somewhere only you can reach, and for a serious situation you probably should, it needs two columns.
+- the-file-that-builds-itself: A two-column file tells you what happened.
+- the-file-that-builds-itself: For any single thing that bothers you, the next step is to produce more than one explanation for it, and The discipline of three explanations is the drill.
+- the-discipline-of-three-explanations: Write three explanations that fit the same facts: one hostile, one neutral, one that involves you or the situation.
+- the-discipline-of-three-explanations: One explanation is a conclusion that arrived already formed.
+- the-discipline-of-three-explanations: Two explanations leaves you trapped: either he's manipulating you or you're losing your mind.
+- the-discipline-of-three-explanations: For each, set a timer for ninety seconds and write four lines: hostile, neutral, you or the situation, and what would tell them apart.
+- the-discipline-of-three-explanations: **The facts:** she didn't reply to your message for two days, then replied briefly and didn't mention the gap.
+- the-discipline-of-three-explanations: Set a timer for ninety seconds and write the four lines: hostile, neutral, you or the situation, and what would tell them apart.
+- the-discipline-of-three-explanations: Keep the four lines in your head or in a note only you can open.
+- the-boring-explanations: It takes about three minutes to plan.
+- intent-impact-and-the-mind-reading-trap: Yes, for one question: *is this going to keep happening?* A person who didn't know they were hurting you can learn, and often changes once told.
+- intent-impact-and-the-mind-reading-trap: It takes about five minutes.
+- can-you-tell-when-someone-is-lying: Shanice has spent three weeks watching Matt's neck.
+- can-you-tell-when-someone-is-lying: Over dinner: "Who else is on Thursdays?" Kemal and "the new guy." Two weeks later, it's Joanne from accounts.
+- reading-a-text-message: It's the drill from The discipline of three explanations, aimed at your phone.
+- reading-a-text-message: - **About you:** you may have set the speed limit during the first two weeks and still be enforcing it.
+- reading-a-text-message: Add one line saying what would tell them apart.
+- reading-a-text-message: All good?" Then put the phone face down for ten minutes.
+- reading-a-text-message: It takes about three minutes, plus the ten.
+- i-dont-remember-it-that-way: Pick one shared memory that you and someone else tell differently and write your version in three lines, somewhere only you can reach.
+- i-dont-remember-it-that-way: "Three lines each, written down.
+- screenshots-and-what-they-leave-out: It takes about two minutes.
+- secondhand-accounts: Before you react, ask one question: "Did you see that yourself?" If not, ask who did.
+- secondhand-accounts: Then write one line in a note only you can open: what you were told, who told you, and whether they saw it.
+- judging-strangers-through-screens: - **Whether it's representative.** You're watching the most extreme eight seconds of a life, because those are the eight seconds that travel.
+- judging-strangers-through-screens: The test is whether context could plausibly change what you're looking at: for a policy someone signed, it can't, and for eight seconds of tone at a dinner table, it easily could.
+- judging-strangers-through-screens: Two days later the woman posts from her own account.
+- before-you-test-is-testing-safe: The next chapters hold tests to try, each with its own limits, and they are the dial's three tests (freedom, repetition, response) in action.
+- before-you-test-is-testing-safe: She ticks three lines, and her hand is not quite steady on the last one.
+- before-you-test-is-testing-safe: If every line of the gate is clear, three rules keep the tests proportionate.
+- before-you-test-is-testing-safe: Someone who runs four tests in two weeks has stopped assessing a relationship and started managing an experiment inside it.
+- the-naming-test: The rest of this chapter is the protocol, in six steps, written up as a small test you can run.
+- the-naming-test: It's usually three seconds.
+- the-naming-test: - Was there a cost: coolness, withdrawal, a price paid quietly over the next two weeks?
+- the-naming-test: Three weeks later it happens again, at a birthday.
+- the-naming-test: I'll drop it," and three weeks later the jokes had stopped and she could raise the next thing too.
+- the-naming-test: Within an hour, write one line, in your head or where only you can reach it: where did the subject go?
+- the-naming-test: Then set a reminder for three weeks from now, worded so only you would understand it :::
+- repair-and-apologys-counterfeit: It wipes everything before and declares the pattern over, and six weeks later it resumes on a clean ledger.
+- repair-and-apologys-counterfeit: Ray writes the date in his diary, and one line: *Won't read my screen.*
+- repair-and-apologys-counterfeit: Six weeks on, he looks back through his diary.
+- the-cost-of-no: If the response to "no, I'll pass on the third episode" is four days of frost, you have learned a great deal for the price of forty minutes of television.
+- the-cost-of-no: Two weeks later she skips his friend's barbecue.
+- is-it-you-or-is-it-everyone: ## Three questions that fill in the table
+- is-it-you-or-is-it-everyone: He tries the three questions for a month, and asks nobody anything leading.
+- is-it-you-or-is-it-everyone: Across people: on the phone to her dad she's short within two minutes.
+- power-changes-the-meaning: The five questions are our own tool, not a research finding.
+- power-changes-the-meaning: There your bad mood is a passing weather event to you and the permanent climate to them, your casual preference is an instruction, and your "I'm fine" is something they'll spend two days decoding.
+- power-changes-the-meaning: Three weeks later he writes "can't" next to a Sunday.
+- difference-is-not-malice: Write down the rule you assumed they were breaking, in one line, as if it were a law ("People who love you reply within a day").
+- institutions-weigh-differently: Draw your own instead, and add the three lines nobody prints: where the money comes from, where complaints go, and who can fire the top box.
+- institutions-weigh-differently: Then ask five questions of the drawing.
+- institutions-weigh-differently: A repairs team that, by the landlord's own website, closes tickets within two days.
+- institutions-weigh-differently: A contractor comes nine days later, with a replacement part.
+- institutions-weigh-differently: It takes about five minutes.
+- when-you-both-say-victim: When she refused to lend his brother money, he barely spoke for four days.
+- weighing-someone-new: So when Diego sends a good-morning text every day for three weeks, she notices.
+- weighing-someone-new: Two weeks later, over pasta, he mentions that he's asked his friend to keep March free.
+- weighing-someone-new: On day three, write one line: did the warmth stay, go cold, or speed up?
+- weighing-family: Weigh him with the three tests from the gradient.
+- weighing-family: She cooked for three days and she's lovely.
+- weighing-family: A text, a call, an entry and a schedule within five days of a no is a price.
+- weighing-a-friend: Your friend has called you every night for six weeks.
+- weighing-a-friend: Draw two columns: **what I gave**, **what I got**.
+- weighing-a-friend: If you're auditing a grieving friend three weeks after the funeral, stop.
+- weighing-a-friend: Life provides both within two weeks.
+- weighing-a-friend: Draw the ledger on one page: two columns, two seasons, three entries in each box.
+- weighing-a-friend: Then make one small ask of that friend this week, and write one line afterwards about what happened.
+- weighing-a-group: Month one is lovely: forty people learn her name in two weeks, and everyone says she's glowing.
+- am-i-the-one-doing-it: For forty-three chapters this book has tested other people's behaviour.
+- am-i-the-one-doing-it: Eight questions, ours, built from the tactics this book describes.
+- am-i-the-one-doing-it: Run the four questions from One thing is not a pattern on your own entries as you'd run them on anyone's, and use Is it you, or is it everyone?.
+- am-i-the-one-doing-it: Question one: last month he gave Tariq three days of near silence after Tariq forgot his work dinner.
+- am-i-the-one-doing-it: When he says no, she sulks for about ten minutes.
+- am-i-the-one-doing-it: She keeps the ten-minute sulk on her list, reads both entries once more, and closes the note before Yaw's key turns.
+- when-youre-the-one-accused: Four moves wreck the first hour:
+- being-wrong-well: Two weeks later, her aunt on the phone: "Well, it was your ex's sister who told her.
+- being-wrong-well: Three weeks later he calls.
+- being-wrong-well: Check it against the four moves.
+- assessment-is-not-decision: Two questions get welded together constantly, and plenty of people stay stuck on the weld.
+- assessment-is-not-decision: Before you look: is each of these one question doing its own job, or two questions welded together?
+- scoring-your-own-past-calls: Whenever you reach a real conclusion about someone, write three lines.
+- scoring-your-own-past-calls: After eight or ten entries, a direction may appear.
+- scoring-your-own-past-calls: Writing that line at the moment of conclusion, while it's genuinely open, takes eight seconds.
+- scoring-your-own-past-calls: Three entries about charming men, all marked "fine, just friendly" at 80% or higher.
+- can-people-change: Brent Roberts and colleagues reviewed 207 studies of people going through an intervention, mostly therapy, lasting about 24 weeks on average.
+- can-people-change: Almost anyone can be on their best behaviour for two weeks.
+- can-people-change: Against his three lines, the June coffee had failed two.
+- can-people-change: Two days later she calls.
+- weighing-an-expert: Before any professional opinion gets the final word, run it through six questions.
+- weighing-an-expert: One question does a lot of the work.
+- weighing-an-expert: In session one Paula said the word "receipts." In the car afterwards Rohan didn't speak to her for two days.
+- weighing-an-expert: Paula runs the six questions in her head.
+- weighing-an-expert: The receipts, the card, the two days.
+- helping-someone-else-weigh: Last time it was four days."
+- helping-someone-else-weigh: Say plainly that you're worried, that this isn't normal, and that you'll help; this isn't the moment for three explanations.
+- weighing-after-youve-left: A date who arrives five minutes early is a house fire with sirens.
+- weighing-after-youve-left: Twelve weeks, four stages.
+- weighing-after-youve-left: Every time the alarm goes off, write one line: the time, what set it off, what you did.
+- weighing-after-youve-left: Go back through each entry and ask three questions.
+- weighing-after-youve-left: If someone in those twelve weeks made a cruel joke, pushed past a no, or got cold when you saw your friends, and you noticed, your alarm works.
+- weighing-after-youve-left: On the bus home from the third date, fourteen months after leaving Lee, Yasmin writes one line in her log.
+- when-weighing-stops: Three explanations, patterns over months, waiting for a second instance, the honest admission that you can't read intent: each one is right in peacetime, and each one costs time you may not have.
+- when-weighing-stops: Here are the five conditions.
+- when-weighing-stops: Each one gets three explanations: he's exhausted, he's worried about money, she pushed him.
+- changing-your-mind-out-loud: Two days later she asked him to come to the lawyer's.
+- trust-as-a-skill-you-rebuild: It was built one step at a time.
+- trust-as-a-skill-you-rebuild: Four days earlier, walking home after the concert, Gloria told Pam all of it: the thirty-one years, the money, why she left.
+- trust-as-a-skill-you-rebuild: Choose one step you can afford to lose: lend something, share one small true thing, or say one small no.
+- trust-as-a-skill-you-rebuild: Take it this week, and write one line afterwards about what happened.
+- trust-as-a-skill-you-rebuild: For the difficult days, the method fits on one screen in The 60-second weigh, and every tool in this book sits on The kit.
+
+## THRESHOLDS and numbers (percent, points, how many) (11)
+- grief-in-the-costume-of-analysis: Two or more ticks and the wall is probably doing a second job.
+- the-state-youre-judging-from: One or two: weigh, and hold the result loosely.
+- the-state-youre-judging-from: Three or more: hold the verdict, and decide in daylight.
+- what-is-evidence: One moment rarely settles anything about a person, and One thing is not a pattern shows how to tell when you've got more than one.
+- before-you-test-is-testing-safe: What replaces the tests is practical: telling at least one person outside the situation, understanding your real options for money and housing, knowing what you would need to take, and finding the local organisation whose job this is.
+- the-cost-of-no: What you're measuring is whether refusal is *reliably* expensive: three or four small nos over a couple of months, spaced out.
+- am-i-the-one-doing-it: Plenty of honest people find one or two real habits, under one kind of pressure, with one or two people.
+- being-wrong-well: Write the correction in one or two sentences: what you said, and what you now think is true.
+- assessment-is-not-decision: Plenty of real decisions get made in the middle of the scale, at 40 or 60 per cent.
+- certainty-is-the-tell: Answers people called completely certain were wrong roughly 15 to 30 per cent of the time.
+- certainty-is-the-tell: Some fail more than one.
+
+## SAFETY statements (what to do if afraid / leave / emergency / domestic abuse service) (81)
+- what-are-you-trying-to-weigh: When weighing stops says what to do instead.
+- what-are-you-trying-to-weigh: **If you're afraid of this person, or they check your phone or your things, don't write this down and don't ask them.** Read When weighing stops first.
+- what-are-you-trying-to-weigh: Before you do that step, check that nobody can see what you're writing or doing, and if you're afraid of this person, stop and read When weighing stops first.
+- you-learned-to-see-this-is-how-you-learn-to-weigh: If you're not, go to When weighing stops.
+- this-book-in-the-wrong-hands: Rule two says it plainly: if the person you named hands you these chapters to prove you misread them, that act is itself evidence.
+- this-book-in-the-wrong-hands: Rule one covers this, and nothing later in the book overrides it.
+- this-book-in-the-wrong-hands: If you're afraid of this person, plan the leaving with a domestic abuse service first, because leaving can be the riskiest time.
+- this-book-in-the-wrong-hands: ## What Rule two looks like in a kitchen
+- this-book-in-the-wrong-hands: Then she turns back to this chapter and reads Rule two.
+- this-book-in-the-wrong-hands: The next day, from a friend's phone, she contacts the domestic abuse service where she lives and talks it through with someone who has no stake in the answer.
+- this-book-in-the-wrong-hands: Put the book down and go back to Rule one.
+- this-book-in-the-wrong-hands: If there is danger, go to When weighing stops.
+- the-two-errors-and-what-they-actually-cost: Mark has never threatened her, and after talking it through with a money-advice or domestic abuse service she decides telling him is a risk she can price.
+- a-boundary-or-a-rule: If you're afraid of this person, plan it with a domestic abuse service first.
+- your-detector-has-a-history: This is rule three from Chapter two; calibrating doesn't weaken it.
+- your-detector-has-a-history: If you're in danger now, go to When weighing stops.
+- gut-feeling-or-anxiety: If you're afraid for your safety, it doesn't matter which of the five feelings it is.
+- the-biases-in-everyone: If that's what you're counting, stop counting and go to When weighing stops.
+- the-state-youre-judging-from: Skip the list and go to When weighing stops.
+- the-state-youre-judging-from: If you're in danger, go straight to When weighing stops.
+- the-reference-sample: If the argument included a threat, or you're afraid for your safety, don't wait for the morning: go to When weighing stops.
+- what-is-evidence: That's rule one from This book in the wrong hands in everyday use: you don't need proof to protect yourself or to choose for yourself.
+- one-thing-is-not-a-pattern: If what's escalating is threats, intimidation or anything physical, stop filling in forms and go to When weighing stops.
+- one-thing-is-not-a-pattern: The form is never the price of leaving: you don't need a pattern to end a relationship, quit a job or walk out of a conversation, and if someone quotes "one thing isn't a pattern" at you to keep you in place, rule one in This book in the wrong hands is your answer.
+- the-file-that-builds-itself: If you're frightened of them, you don't need the columns: go to When weighing stops.
+- the-boring-explanations: If raising any of these feels risky, skip the fix and go to When weighing stops.
+- can-you-tell-when-someone-is-lying: If you're afraid of them, plan the leaving with a domestic abuse service first.
+- reading-a-text-message: If messages like this come with threats, or leave you frightened, stop reading tone and go to When weighing stops.
+- i-dont-remember-it-that-way: If you're frightened of them, you don't need to settle a single memory before you protect yourself: go to When weighing stops.
+- secondhand-accounts: If what you've been told means someone may be in danger, act to protect them first and weigh later: When weighing stops.
+- before-you-test-is-testing-safe: Go to When weighing stops.
+- before-you-test-is-testing-safe: Find the domestic abuse service where you live through Find help.
+- before-you-test-is-testing-safe: Plan with a domestic abuse service instead.
+- before-you-test-is-testing-safe: This is why domestic abuse services help people plan the leaving itself, and why no test in this book is a substitute for that plan.
+- before-you-test-is-testing-safe: **Being cut off, or kept from leaving.** If friends and family are being steadily pushed out of your life, or leaving is being made difficult, expensive or dangerous, that's rule three in This book in the wrong hands.
+- before-you-test-is-testing-safe: You can contact a domestic abuse service while you're still unsure, still together, and still not calling it abuse.
+- before-you-test-is-testing-safe: At work, on a colleague's phone, she contacts the domestic abuse service where she lives, keeping her voice low.
+- before-you-test-is-testing-safe: Stop testing and go to When weighing stops.
+- before-you-test-is-testing-safe: To talk to someone, contact the domestic abuse service where you live.
+- before-you-test-is-testing-safe: Find help shows where to look.
+- before-you-test-is-testing-safe: If there is danger, go to When weighing stops.
+- the-naming-test: was clear; if naming something could get you hurt, you already have your answer, and the next step is When weighing stops.
+- repair-and-apologys-counterfeit: Waiting weeks is only for situations that passed Before you test: is testing safe?: an apology after violence or a threat doesn't reopen the weighing, and the next step is When weighing stops.
+- the-cost-of-no: You already know the price: go to When weighing stops.
+- the-cost-of-no: If the dread is physical rather than social, don't run this test: When weighing stops.
+- is-it-you-or-is-it-everyone: If you're afraid of them, stop collecting and go to When weighing stops.
+- power-changes-the-meaning: Any of them is a reason to get help, not to test: go to When weighing stops, and find a domestic abuse service through Find help.
+- institutions-weigh-differently: If what happened to you was abuse, a specialist service can support you while you decide what to do: Find help.
+- when-you-both-say-victim: If you're afraid, believe your own fear.
+- when-you-both-say-victim: But many domestic abuse services, including the US National Domestic Violence Hotline, advise against couples counselling in an abusive relationship, because what's said honestly in the room can be punished at home.
+- when-you-both-say-victim: On Monday, from work, she calls the domestic abuse service where she lives and tells them all of it, including the mug.
+- weighing-family: If you're an adult and anyone in your family has been violent, has threatened you, or controls where you can live, who you marry or your papers, stop weighing and go to When weighing stops.
+- weighing-family: Find help shows where to look.
+- who-benefits-from-your-verdict: If your doubt is about whether someone is dangerous, keep your supports and go to When weighing stops.
+- who-benefits-from-your-verdict: If you're frightened, skip this chapter and go to When weighing stops.
+- being-wrong-well: If you're frightened of them, no correction is owed before you're safe: go to When weighing stops.
+- assessment-is-not-decision: If you're afraid of them, plan the leaving with a domestic abuse service first: When weighing stops.
+- assessment-is-not-decision: That's rule one from This book in the wrong hands.
+- scoring-your-own-past-calls: Go to When weighing stops.
+- weighing-an-expert: Couples counselling with a controlling partner is often a bad idea, and many domestic abuse services advise against it.
+- weighing-an-expert: If you're afraid, start with help for you alone: an individual counsellor who knows this area, or the domestic abuse service where you live.
+- weighing-an-expert: Paula contacts the domestic abuse service where she lives.
+- helping-someone-else-weigh: Know where to find the domestic abuse service where they live: Find help shows where to look, and some services will also talk to a worried friend.
+- helping-someone-else-weigh: When weighing stops has the rest.
+- weighing-after-youve-left: If what's setting it off is violence, a threat or fear for your safety, the next chapter is the one that applies: When weighing stops.
+- when-weighing-stops: It appeared as rule three in This book in the wrong hands.
+- when-weighing-stops: If you are in danger right now, call your local emergency number.
+- when-weighing-stops: If you're not safe right now in The Long After lists emergency numbers and helplines for several countries.
+- when-weighing-stops: Get somewhere safe, tell one person outside the relationship, and contact the domestic abuse service where you live.
+- when-weighing-stops: If you're in danger now, call your local emergency number.
+- when-weighing-stops: If leaving itself looks dangerous, the domestic abuse service will help you plan it.
+- when-weighing-stops: **People whose job this is.** Domestic abuse services, child protection, legal aid, and their equivalents wherever you are.
+- when-weighing-stops: - To find the domestic abuse service where you live, start at Find help.
+- when-weighing-stops: Leaving can itself be a dangerous time.
+- when-weighing-stops: That is why services help people plan the leaving itself.
+- when-weighing-stops: You don't need a bruise, or a word for it, to contact a domestic abuse service.
+- when-weighing-stops: On Friday, after he leaves for work, she calls the domestic abuse service where she lives from her work phone, before she packs anything.
+- when-weighing-stops: In danger, call your local emergency number.
+- when-weighing-stops: To talk to someone, contact the domestic abuse service where you live: Find help shows where to look.
+- changing-your-mind-out-loud: Talk to that person first, or to the domestic abuse service where they live, before you say anything wider.
+- trust-as-a-skill-you-rebuild: If you're afraid of someone, none of this applies: keep the alarm on and go to When weighing stops.
+
+## WHEN TO USE a tool / what a tool is called (tool names and the tests) (41)
+- what-are-you-trying-to-weigh: The naming test: say what happened and how it landed, then watch what they do with it.
+- how-to-use-this-book: The tools are practical aids built from those ideas: the dial, the ladder, the gate and the rest.
+- you-learned-to-see-this-is-how-you-learn-to-weigh: The tools for that week are in One thing is not a pattern and The naming test; the Decoder has a page on the non-apology.
+- you-learned-to-see-this-is-how-you-learn-to-weigh: Calibration means your confidence matches your track record.
+- the-gradient: This chapter hands you a dial with seven clicks.
+- the-gradient: Here's the dial, left to right.
+- the-gradient: If the answer is no, you're on the part of the dial this library was built for, and the Decoder calls the general shape behaviour control.
+- the-gradient: People on the left of the dial mostly adjust when told, after some grumbling.
+- the-gradient: If your freedom didn't shrink, it hasn't become a habit, and you haven't told them it hurt, it's almost certainly on the left half of the dial, which has a cheap fix: say something.
+- the-gradient: **It costs you the relationship you wanted.** Many of the people who hurt you this week are on the left half of the dial and would adjust if told.
+- the-gradient: If someone hands you this chapter to argue their behaviour down a notch, see This book in the wrong hands; nobody else gets to turn your dial.
+- the-gradient: ## The dial in a real week
+- the-gradient: The dial places a behaviour.
+- red-flag-flaw-or-dealbreaker: Flaws live at the left end of the dial.
+- red-flag-flaw-or-dealbreaker: This is the response test from the gradient again: what someone does after you say "that doesn't work for me" is better evidence than anything they did before.
+- a-boundary-or-a-rule: You have a floor, two prices, two rooms, a dial, three bins, two weather maps and a red pen.
+- the-gut-sensor-or-smoke-alarm: I read his mood before I speak.* Your own shrinking is a camera fact.
+- the-gut-sensor-or-smoke-alarm: ## Camera fact or smoke alarm?
+- when-people-say-youre-overreacting: The event: he read her private journal, well right of the middle of the dial.
+- the-reference-sample: That's the naming test.
+- one-thing-is-not-a-pattern: The naming test is built entirely on this blank, and Before you test: is testing safe?
+- intent-impact-and-the-mind-reading-trap: You settle it by **pattern over time**, which is One thing is not a pattern, and by **what happens when it's named**, which is The naming test.
+- before-you-test-is-testing-safe: If every line of the gate was clear, the first test is The naming test.
+- when-you-both-say-victim: If the fear test comes back genuinely even, you have a different problem and need a different kind of help, which may include help for the two of you together.
+- when-you-both-say-victim: The fear test is about the pattern, and the pattern may be pointing the other way.
+- when-you-both-say-victim: Then read the fear test as if the other person were answering it, because they are.
+- when-you-both-say-victim: ## The fear test, used
+- when-you-both-say-victim: At midnight she runs the fear test in a note only she can open.
+- when-you-both-say-victim: What does the fear test tell you?
+- when-you-both-say-victim: If the fear test pointed even partly at you, the honest next step is the mirror, asked properly and in the second person: Am I the one doing it?
+- am-i-the-one-doing-it: If you're asking because you both say you're the one being hurt, the fear test in When you both say you're the victim is built for it: who is afraid of whom, who adapts in advance, whose no gets charged for.
+- am-i-the-one-doing-it: Name it to the person it affects, plainly, the way The naming test taught you to name things in others: the act and its effect, then stop talking.
+- when-youre-the-one-accused: If the same person accuses you of something new every time you raise something of theirs, that's a pattern worth weighing in its own right, and When you both say you're the victim has the fear test for it.
+- assessment-is-not-decision: The cost of "no" shows how to read the price of a small refusal, and The naming test is the version with words.
+- scoring-your-own-past-calls: ## What is a track record?
+- scoring-your-own-past-calls: A track record is a written list of the calls you've made about people: what you concluded, how sure you were, what would have proved you wrong, and what actually happened.
+- scoring-your-own-past-calls: There's a printable version in Your track record sheet.
+- scoring-your-own-past-calls: You never need a good track record to be allowed to protect yourself.
+- weighing-an-expert: When you both say victim has the fear test.
+- helping-someone-else-weigh: - **"What happened when you told them?"** This is the naming test, without anyone having to call it that.
+- trust-as-a-skill-you-rebuild: Can things be named (The naming test)?
+
+## ADVICE to wait / act / leave / confront / apologise (186)
+- what-are-you-trying-to-weigh: **You never need proof before you protect yourself.** If something feels dangerous, act on that and skip the tool.
+- what-are-you-trying-to-weigh: **The tools work by asking and noticing.** Don't check, track, follow or search a person or their phone, and don't test someone who may react badly.
+- how-to-use-this-book: None of them can read a person, so use them to organise your own thinking and never to rule on someone else.
+- how-to-use-this-book: There are no streaks or progress bars, and you never make an account.
+- you-learned-to-see-this-is-how-you-learn-to-weigh: Most people have never checked how often their gut was right; they remember the hits.
+- this-book-in-the-wrong-hands: It is never the price of your safety.
+- this-book-in-the-wrong-hands: She sees what has happened: she named a behaviour, he never answered it, and he handed her a book to prove she had misread him.
+- the-two-errors-and-what-they-actually-cost: Both end up paying for the error they never priced.
+- the-two-errors-and-what-they-actually-cost: If you see yourself in either column, that's understandable: people who stayed were trying to keep something good alive, and people who left early were trying never to be hurt like that again.
+- most-people-most-days: In the old house, "let's park that" meant "never," followed by being told you'd imagined it.
+- the-gradient: Forgetting only the plans you make with your friends, every time, is starting to look maintained.
+- the-gradient: File the same behaviour as abuse and it gets a verdict instead, and a verdict has never fixed a rude comment.
+- the-gradient: His freedom hasn't shrunk, she teases him about the lasagne and never about anything that matters, and he has never told her it stings.
+- red-flag-flaw-or-dealbreaker: - **Every story where they're never the problem.** In their telling, the exes are all crazy, the bosses jealous and the friends traitors.
+- red-flag-flaw-or-dealbreaker: If someone tells you their controlling behaviour is "just a flaw" and you should be more accepting, or quotes this chapter to talk you out of a flag you've already seen, sort it yourself and see This book in the wrong hands.
+- conflict-or-control: That's why the couple next door who shout about money get the gossip, and the couple who never raise their voices, because one of them has learned not to, get missed.
+- conflict-or-control: The second is control, which can be dangerous in a house where voices are never raised.
+- conflict-or-control: "You two never even argue.
+- a-boundary-or-a-rule: Leaving the room every time you're asked a question you don't like, so no subject can ever be raised, is stonewalling with good posture.
+- your-detector-has-a-history: If the honest answer to "whose voice?" is an account with two million followers that has never met your partner, that's a layer-three alarm, and the easiest to turn down: you can stop feeding it.
+- the-gut-sensor-or-smoke-alarm: It gets offered as evidence constantly and examined almost never.
+- the-gut-sensor-or-smoke-alarm: You reach for details and find only atmosphere: "something about him," "bad energy," "I just knew." Often it has fired on resemblance, the alarm from the last chapter, rather than on anything this person did, but not always, and from the inside you can't tell which.
+- the-gut-sensor-or-smoke-alarm: It is never a reason to check their phone, follow them or go through their things.
+- when-people-say-youre-overreacting: "You're overreacting" almost never calms anybody down.
+- when-people-say-youre-overreacting: If the original thing never gets discussed, "you're overreacting" is a tactic.
+- when-people-say-youre-overreacting: **If they say:** "You always do this."
+- when-people-say-youre-overreacting: Then he says he never read it, she must have left it open herself, and maybe she should see someone about how paranoid she's getting.
+- when-people-say-youre-overreacting: "Barely" became "never." Her reaction became the topic, and then her mind did.
+- the-biases-in-everyone: She never adds a hello.
+- grief-in-the-costume-of-analysis: You know their ex's dog's name, and you have never met their ex.
+- grief-in-the-costume-of-analysis: So the mind keeps the case open, because an open case means you never have to feel that it's over.
+- grief-in-the-costume-of-analysis: Something ended, or was revealed, or turned out never to have been what you thought.
+- grief-in-the-costume-of-analysis: Underneath is something she hasn't said to anyone: that if she stops, it might mean it never mattered.
+- the-retrospective-rewrite: Part of it is that memory rebuilds itself every time you recall it, which I don't remember it that way covers properly.
+- the-retrospective-rewrite: It never means you owe anyone contact, another chance or an open door.
+- the-state-youre-judging-from: They run it because the checklist never asks whether they feel ready, and feeling ready is the thing a tired pilot is worst at judging.
+- the-state-youre-judging-from: Compare "I'm exhausted this month because of work" with "I'm exhausted every time I spend a weekend there." The first is a reason to postpone your conclusions.
+- the-state-youre-judging-from: The talks are always about him.
+- the-state-youre-judging-from: Some people's instrument was never set right in the first place, because they never saw a healthy relationship up close, and The reference sample gives you one to measure against.
+- the-reference-sample: Healthy couples argue, disappoint each other, get defensive when tired, and carry problems they never solve.
+- the-reference-sample: These come from lasting differences in personality or needs, and they never get solved.
+- the-reference-sample: A couple that never argues might be two very easygoing people.
+- the-reference-sample: **"No" is survivable.** Refusing something costs some disappointment, and never your standing.
+- the-reference-sample: Tom has never frightened her, so she tries it, half joking.
+- the-reference-sample: A reader who grades a partner against a screenplay will find the partner lacking every time.
+- what-is-evidence: Most arguments about people happen on rung three, and that's why they never end.
+- what-is-evidence: She moves it down to inference and writes what a camera would have caught: he corrected her camping story three times, then said, "She always makes things sound more dramatic than they were."
+- what-is-evidence: Tyler has never frightened her, so on Sunday she gives him the camera version.
+- one-thing-is-not-a-pattern: Some get stuck on the last, because they've never said it out loud.
+- one-thing-is-not-a-pattern: Count it, and "always" usually turns out to be two Tuesdays and your birthday.
+- one-thing-is-not-a-pattern: So has behaviour that gets worse, that punishes you for naming it, or that answers with "that never happened" about something that did, which is where gaslighting starts.
+- one-thing-is-not-a-pattern: If you've never named it, the blank stays empty.
+- the-file-that-builds-itself: Thursday: he texts "love you" at lunchtime, which he never does.
+- the-file-that-builds-itself: Luis has never frightened her, so she asks him about the coffee.
+- the-file-that-builds-itself: Fetching always succeeds.
+- the-file-that-builds-itself: One you never opened just shows you what you already believed.
+- the-boring-explanations: It can also be someone who has never once seen a real apology, doing their best impression of one.
+- the-boring-explanations: The thought never arrived, so there was nothing to choose.
+- the-boring-explanations: I'd bet this causes more hurt between people who love each other than anything else here, and it's the hardest to accept, because "it never crossed his mind" can feel worse than malice.
+- the-boring-explanations: Habit makes control cheap too, so cheap never means innocent.
+- the-boring-explanations: A boring explanation used every time, for months, to cover the same thing has become a cover story.
+- the-boring-explanations: When "I'm just useless at that" means the job always lands on you, it's weaponized incompetence.
+- the-boring-explanations: They'll be accused of things they didn't do, with no way to disprove an intent they never had.
+- intent-impact-and-the-mind-reading-trap: It can't be beaten by "that's not what I meant," because it never claimed to know what they meant.
+- intent-impact-and-the-mind-reading-trap: People spend months building the case that he *knew* or she *meant* it, when intent was never required for anything they wanted.
+- intent-impact-and-the-mind-reading-trap: At every family lunch, Mia's brother Ross, who has never frightened her, comments on her body.
+- intent-impact-and-the-mind-reading-trap: Mia drafts a text with angry thumbs: "You do it on purpose to humiliate me because you've always been jealous."
+- can-you-tell-when-someone-is-lying: Memory rebuilds itself every time it's used, so small details drift in honest accounts, like Tuesday or Wednesday, or who ordered what.
+- can-you-tell-when-someone-is-lying: Someone who has avoided every live video call for three months, or whose story always needs money, is giving you facts to weigh.
+- can-you-tell-when-someone-is-lying: Matt has never frightened her, so she puts the payslips on the table.
+- i-dont-remember-it-that-way: When they always hit the same target, their convenience, you're no longer looking at sloppiness.
+- i-dont-remember-it-that-way: "You're crazy, you should see someone" is a claim about you.
+- i-dont-remember-it-that-way: ## If you're the one saying "that never happened"
+- i-dont-remember-it-that-way: Do your corrections always land your way?
+- i-dont-remember-it-that-way: People who would never set out to gaslight anyone can still slide into winning every memory argument by being louder and surer.
+- i-dont-remember-it-that-way: She says, "I never said that.
+- i-dont-remember-it-that-way: At your age you should get your memory looked at."
+- i-dont-remember-it-that-way: Each time, Gary ended up apologising, though he never knew what for.
+- i-dont-remember-it-that-way: If you apologised for things you couldn't remember agreeing to, that doubt was never yours to carry.
+- screenshots-and-what-they-leave-out: It's the newest form of "that never happened", and I don't remember it that way shows how to tell it from honest doubt.
+- screenshots-and-what-they-leave-out: When you're the one keeping a record, keep it whole and somewhere only you can reach: the full thread with the dates showing, never cropped for drama.
+- screenshots-and-what-they-leave-out: Under it: "thought you should know what he really says about you x".
+- secondhand-accounts: You have never watched the thing.
+- secondhand-accounts: **Hop two.** Gethin tells his girlfriend Hattie, who has never liked Idris: "Idris left Tamsin stranded at a barbecue."
+- secondhand-accounts: Each hop also hardened the roles, until Idris was the villain in a story he'd never heard.
+- secondhand-accounts: If someone is struggling to weigh what they've been told, Helping someone else weigh has better questions than "I always knew he was like that."
+- judging-strangers-through-screens: At some point this year you held a firm opinion about a man in a parking lot in a country you've never visited.
+- judging-strangers-through-screens: Ask whether context could change what you're seeing: for tone, reactions and one bad moment it nearly always could, and for a documented act or on-the-record statement it often can't.
+- judging-strangers-through-screens: Publishing that is doxxing, and it's never part of weighing.
+- before-you-test-is-testing-safe: If any line of the gate above is true for you, don't confront them to see what happens.
+- the-naming-test: **Not:** "You're gaslighting me." "You always do this." "You clearly wanted me to feel like that."
+- the-naming-test: **Instead:** "You said you'd call on Tuesday and didn't, and when I brought it up you said we never agreed that.
+- the-naming-test: Intent, impact and the mind-reading trap explains why motive stays out: you can't see it, and they can always deny it.
+- the-naming-test: Don't soften it, and don't apologise for raising it.
+- the-naming-test: In a coercive response, the behaviour never gets addressed.
+- the-naming-test: Calm and never engaged is the one to watch.
+- the-naming-test: **The subject moved to you.** Your memory, mood, loyalty or tone took its place, and the original behaviour never got discussed.
+- the-naming-test: Money never comes up.
+- the-naming-test: The test never gives anyone the right to rule on who you see, where you go or what you wear: A boundary or a rule sorts the difference.
+- repair-and-apologys-counterfeit: Sometimes it's a person who never learned a better script, so tell them it didn't land and notice the second attempt.
+- repair-and-apologys-counterfeit: ## Why does my partner apologise but never change?
+- the-cost-of-no: You've just never written the prices down.
+- the-cost-of-no: If a scene is possible, don't test: that's the gate.
+- is-it-you-or-is-it-everyone: The bottom row has a Pattern Decoder page: Dr Jekyll and Mr Hyde (performative public affection), where public warmth is so convincing that your friends would never believe the private version.
+- power-changes-the-meaning: It changes what words mean even when it's never used, because the person with less of it is always doing the arithmetic.
+- power-changes-the-meaning: Most people never do this out loud, and the person with less power has usually done it already, twice, in the shower.
+- difference-is-not-malice: You never signed it, and you enforce it like a nightclub bouncer.
+- difference-is-not-malice: Eye contact gets treated as a lie detector and it has never worked: Can you tell when someone is lying?.
+- difference-is-not-malice: He has seconds, does the dishes unasked, and has never once said thank you.
+- difference-is-not-malice: "You never say thanks for dinner.
+- institutions-weigh-differently: Use the person tools on an organisation and you go wrong in both directions: enraged at a machine that was never thinking about you, or reassured by individuals who are kind inside a structure that isn't.
+- institutions-weigh-differently: She has never had one.
+- when-you-both-say-victim: Real relationships don't always sort into a victim and an abuser.
+- weighing-someone-new: "I've never felt this way about anyone" in week two is either true or a line, and both versions sound the same.
+- weighing-a-boss: "My door is always open" is a sentence.
+- weighing-a-boss: If it's the manager whose behaviour you raised, every time, "overreacting" is just a way of closing the subject.
+- weighing-a-friend: A user is suddenly busy, every time.
+- weighing-a-friend: A friendship is in trouble when your limits are punished, your news is ignored and the ledger never tips back.
+- weighing-a-group: They have annoying committee meetings and one person who always brings hummus.
+- weighing-a-group: So this chapter never asks whether the teaching is true, whether the supplements work or whether the leader really channels anything.
+- weighing-a-group: If you stayed longer than you now think you should have, you wanted belonging and found it; the price was set by the group, not by your wanting.
+- weighing-a-group: The sociologist Eileen Barker, who studied the Unification Church in the 1970s, found that most people who went to its recruitment workshops never joined, which is hard to square with irresistible mind control.
+- am-i-the-one-doing-it: You know you'd never.
+- am-i-the-one-doing-it: Each one is a tactic seen from the inside, where it never feels like a tactic.
+- am-i-the-one-doing-it: If the people near you rehearse before speaking, apologise constantly, have stopped raising things, or pay a price every time they say no, something you do is expensive for them.
+- am-i-the-one-doing-it: His accusations have no dates, only "always" and "everyone thinks so." She isn't the problem he describes.
+- am-i-the-one-doing-it: A mirror someone holds in front of your face every day, always pointing at you and never at them, is something else.
+- the-vocabulary-as-a-weapon: - **The unanswerable frame.** "Your denial is exactly what someone like you would say." A claim that treats denial as confirmation can never be wrong, and The file that builds itself already told you what that means.
+- the-vocabulary-as-a-weapon: Dominic, 8.12am: "I never said I'd have the kids Christmas Day.
+- who-benefits-from-your-verdict: They also hear only your side, usually on your worst days, and some never liked the person.
+- who-benefits-from-your-verdict: ## Why am I more sure every time I talk about it?
+- who-benefits-from-your-verdict: An old colleague, a cousin who lives abroad, someone at a support service who has never heard of either of you.
+- who-benefits-from-your-verdict: Her best friend never liked him.
+- who-benefits-from-your-verdict: So she called her old manager, Esther, who had met Kyle once and had no view, and told her everything, including the parts that didn't help: she'd stopped trying in the last year too, and Kyle never stopped her seeing anyone.
+- who-benefits-from-your-verdict: If someone uses it to tell you that everyone who believes you is biased, so you should stop listening to them, reread This book in the wrong hands.
+- when-youre-the-one-accused: Not true: you've never stopped her buying anything.
+- when-youre-the-one-accused: Timing is a reason to look closer, never a verdict.
+- when-youre-the-one-accused: Never turn this book's tools on the person who accused you to make them doubt what they experienced: "Are you sure that isn't your anxiety talking?" Using calibration to make someone doubt an accusation about you is itself evidence, as This book in the wrong hands says bluntly.
+- when-youre-the-one-accused: Now you're pretending you never said it."
+- being-wrong-well: Only for an accusation you now believe was wrong, never one you're pushed to retract.
+- being-wrong-well: "If you'd answered your phone, I'd never have thought it." Resist it.
+- being-wrong-well: It never means retracting something true because someone insists, or apologising again every time they bring it up: if you're being pushed to withdraw what was accurate as well, reread This book in the wrong hands.
+- assessment-is-not-decision: You've spent most of a book learning what evidence is, but you were never meant to pay it as a toll before you're allowed to leave.
+- assessment-is-not-decision: At her work dinners she tells the story of him getting lost in a furniture store, every time, and the table howls, and on the drive home he feels about four foot tall.
+- assessment-is-not-decision: If someone hands you this chapter to argue that you should stay until you're certain, reread This book in the wrong hands.
+- assessment-is-not-decision: Sometimes the first sentence never fills in, however long you wait, because nobody who's left can or will tell you.
+- when-you-cant-ever-know: An envelope on the doormat: *Yes, he meant it.* Or *No, she never did.* What would you do differently tomorrow?
+- when-you-cant-ever-know: Picture a browser tab you opened two years ago and never closed.
+- when-you-cant-ever-know: ## How do you get closure when you'll never know?
+- when-you-cant-ever-know: ## The questions that never resolve
+- when-you-cant-ever-know: Some questions never close.
+- when-you-cant-ever-know: The only two people who know are you and someone who will never tell you.
+- when-you-cant-ever-know: The core of each lives inside another person's head, or inside a version of events that never happened.
+- when-you-cant-ever-know: If you never conclude, you never have to accept either *it was real and I lost it* or *it wasn't real and I gave it fifteen years*.
+- when-you-cant-ever-know: You're keeping a tab open on a page that will never update.
+- when-you-cant-ever-know: Plenty of people who reach closure never get the apology, the explanation or the confession.
+- scoring-your-own-past-calls: What the bookmaker will never do is take your slip after the horses have crossed the line.
+- scoring-your-own-past-calls: It lets you pick the winner afterwards, and then tells you you're a natural, or, on a bad night, that you should have seen it coming.
+- scoring-your-own-past-calls: My reads about family are unreliable.* - *I'm right about the behaviour and wrong about the reason, nearly every time.*
+- scoring-your-own-past-calls: A tilt is something you correct for, never a reason to stop believing what you saw.
+- certainty-is-the-tell: A funnel never gets stuck, which is how you know you're holding one.
+- certainty-is-the-tell: Kindness that can never count is a funnel.) Often there's a doctrine you're not allowed to question at all, which the Decoder calls sacred science.
+- certainty-is-the-tell: And it's always urgent: there's a reason this must be understood now, and always a next level, a deeper course, a further truth (manufactured urgency).
+- certainty-is-the-tell: It doesn't explain everything: When you can't ever know admits that some things never resolve.
+- certainty-is-the-tell: Two of the most popular funnels in this whole subject are "people never change" and "he's changed completely." The next chapter checks both against a calendar: Can people change?
+- can-people-change: "People never change" is a funnel.
+- can-people-change: Promises of a future that never gets built are future faking.
+- can-people-change: Their growth belongs to them, and the invoice never arrives.
+- can-people-change: She was in therapy, understood her "control patterns" now, and had never felt so clear.
+- can-people-change: "Every time we come, you find something wrong with him.
+- weighing-an-expert: A therapist can't assess a person they've never met, and they see a client only as that client presents.
+- weighing-an-expert: A therapist hears their client's account for fifty minutes a week, and a careful one won't hand down findings about someone who has never been in the room.
+- weighing-an-expert: If yours never did, the job sheet has a large blank on it.
+- weighing-an-expert: A chatbot reads three of his texts, pasted in with your commentary, and finds "a pattern consistent with narcissistic abuse." It has never met him.
+- weighing-an-expert: You never needed the diagnosis.
+- weighing-an-expert: A frightened one who has learned to play everything down can look just as composed, and a report can't always tell the two apart.
+- weighing-after-youve-left: Treat the weeks as a practice schedule, never a recovery deadline.
+- weighing-after-youve-left: Her best friend thinks you should talk.
+- weighing-after-youve-left: At dinner Leon had said, "You should wear green more.
+- when-weighing-stops: ## Is it abuse if they've never hit me?
+- when-weighing-stops: If you spent months or years weighing, writing and waiting, that was a careful mind trying to be fair, and it was never a failure; this page is where being fair stops being your job.
+- trust-as-a-skill-you-rebuild: *If I can never really be certain about anyone, if impressions aren't evidence, if intent can't be read, if my own instrument is bent and the tests take months, how am I ever supposed to trust another person again?*
+- trust-as-a-skill-you-rebuild: The answer is that you were never doing it the way you think you were.
+- trust-as-a-skill-you-rebuild: ## Trust was never a verdict
+- trust-as-a-skill-you-rebuild: That's better news than a step that's never been tested.
+- trust-as-a-skill-you-rebuild: Not in the sense of certainty, and you never needed to.
