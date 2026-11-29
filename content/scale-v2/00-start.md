@@ -14,7 +14,16 @@ If someone has hurt you or threatened to, a child is at risk, you're being cut o
 [When weighing stops](ch:when-weighing-stops) says what to do instead. The Long After's [If you're not safe right now](/longafter/if-youre-not-safe-right-now) has help lines by country and what to do if this device isn't private.
 :::
 
-Everyone else: pick the heading that sounds most like what's going on. You don't have to read the book in order, and you can come back tomorrow and pick another. If two headings both sound like you, start with the one you'd rather not read.
+## Four safety lines, said once
+
+They apply to every chapter in this book, which is why the chapters don't repeat them. A chapter only adds a box when it has a hazard of its own.
+
+1. **You never need proof before you protect yourself.** If something feels dangerous, act on that and skip the tool.
+2. **The tools work by asking and noticing.** Don't check, track, follow or search a person or their phone, and don't test someone who may react badly.
+3. **If you're afraid of this person, or they check your phone or your things, don't write this down and don't ask them.** Read [When weighing stops](ch:when-weighing-stops) first. The Leave button at the top clears this page at any time.
+4. **If someone hands you this book to prove you're wrong about what you saw,** read [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+
+Now pick the heading that sounds most like what's going on. You don't have to read the book in order, and you can come back tomorrow and pick another. If two headings both sound like you, start with the one you'd rather not read.
 
 ## Is this normal in my relationship?
 
