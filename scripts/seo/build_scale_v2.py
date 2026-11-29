@@ -264,6 +264,7 @@ border:1px solid rgba(255,255,255,.1);border-radius:18px;color:#fff;font-size:1.
 """
 
 # The Weighing's own fixes on top of the inherited skin: long sister-book titles and printable blank lines must wrap on phones
+CSS += ".safe{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}"
 CSS += "article .blk-bridge a{white-space:normal}article .blk-sheet p,article .blk-sheet li{overflow-wrap:anywhere}"
 CSS += (ROOT / "design/scale-v5/skin-b.css").read_text()   # v5.1 look B, Plain Speech (owner pick 2026-11-24)
 
@@ -327,6 +328,41 @@ def a11y(body):
                   lambda m: f'{m.group(1)}<a href="{m.group(3)}" aria-label="Read more: {m.group(2)}">Read more</a>', body)
 
 
+SAFE_SVG = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 1.5 15 14H1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6v3.6M8 11.6v.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>'
+
+
+def safe_badge(h):
+    """The `{safe}` token in the text is the book's one safety symbol: a small labelled badge that links to the four safety lines on the start page.
+    The label is text, so it survives print, discreet mode and screen readers."""
+    tag = (f'<a class="safe-tag" href="{BASE}/what-are-you-trying-to-weigh#four-safety-lines-said-once" '
+           f'aria-label="Safety note: read the four safety lines before this step">{SAFE_SVG}<span>Safety note</span></a>')
+    h = re.sub(r"<p>\s*\{safe\}\s*</p>", f'<p class="safe">{tag}</p>', h)
+    return h.replace("{safe}", tag)
+
+
+def sources_html():
+    """One list of every source in the book (owner 2026-11-29: sources cited at the end of the book), each with the chapters that cite it."""
+    seen = {}
+    for s in ORDER:
+        _, src = split_sources(META_BODY[s])
+        for line in src.splitlines():
+            m = re.match(r"^\s*(?:[-*]|\d+\.)\s+(.*\S)\s*$", line)
+            if not m:
+                continue
+            key = re.sub(r"[^a-z0-9]+", " ", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", m.group(1)).lower()).strip()
+            e = seen.setdefault(key, [m.group(1), []])
+            if s not in e[1]:
+                e[1].append(s)
+    items = sorted(seen.values(), key=lambda e: re.sub(r"[^a-z0-9]+", " ", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", e[0]).lower()))
+    lis = "".join(
+        f'<li>{inline(e[0])} <span class="cited">Cited in: ' + ", ".join(f'<a href="{BASE}/{s}">{html.escape(CH[s]["title"])}</a>' for s in e[1]) + "</span></li>"
+        for e in items)
+    inner = (f'<p class="lede">Every source named in the chapters of The Weighing, {len(items)} in all, in one list. Each one says where it is used. '
+             'The findings in this book come from this research. The tools are our own practical aids, built from those ideas and not tested as instruments; '
+             f'see <a href="{BASE}/how-to-use-this-book">how to use this book</a>.</p><ol class="srclist">{lis}</ol>')
+    return simple("Sources", "Every source cited in The Weighing, in one list, with the chapters that use each.", f"{URL}/sources", inner)
+
+
 def whole_sentences(text, n=158):
     """Meta description from the short answer: whole sentences up to n chars; if that is under 110 chars, cut at a word."""
     t = plain(text)
@@ -364,7 +400,7 @@ def frame(*, title, desc, url, ld, body, part, robots=None, og_type="article", e
             f'\n<footer><div class="wrap"><p>{S.LICENSE_LINE}</p><p>{BOOK["notice_short"]} '
             f'<a href="{BASE}/limits">What this book can\u2019t do</a>.</p>'
             f'<nav aria-label="More"><a href="{BASE}">The Weighing</a><a href="{BASE}/contents">Every chapter</a>'
-            f'<a href="{BASE}/search">Search</a><a href="{BASE}/all">The whole book on one page</a><a href="/playbook">The Pattern Decoder</a>'
+            f'<a href="{BASE}/search">Search</a><a href="{BASE}/all">The whole book on one page</a><a href="{BASE}/sources">Sources</a><a href="/playbook">The Pattern Decoder</a>'
             f'<a href="/topics">All topics</a><a href="{MANIFEST["about_url"]}">Who made this</a><a href="/">Noble Father Creations</a></nav>'
             '<button class="disc" type="button" data-discreet aria-pressed="false" data-js>Discreet mode</button></div></footer>\n'
             + hh + "\n" + hj + "\n" + JS + "\n" + beacon + "\n</body>\n</html>\n")
@@ -407,7 +443,7 @@ def page(slug, ch, pos):
     m.setdefault("seo", f'{c["title"]}: The Weighing')
     url = f"{URL}/{slug}"
     main, src = split_sources(ch["body"])
-    body_html = labels(md(main))
+    body_html = safe_badge(labels(md(main)))
     dec_html, _ = JB.decoder_block(c["title"], body_html)
     body_html += dec_html
     if slug in TEL_PAGES:
@@ -421,7 +457,7 @@ def page(slug, ch, pos):
         callnow = ""
     src_html = ""
     if src:
-        src_html = '<details class="sources"><summary>Sources for this page</summary>' + md(src) + "</details>"
+        src_html = '<details class="sources"><summary>Sources for this page</summary>' + md(src) + f'<p><a href="{BASE}/sources">Every source in the book, in one list</a></p></details>'
     # next, if this is you: the next page in reading order, then the first in-text chapter links
     links = []
     i = ORDER.index(slug)
@@ -563,7 +599,7 @@ def all_html():
         parts.append(f'<section id="{s}"><h2 style="font:400 2rem/1.15 var(--disp);color:#fff;margin:2.4em 0 .2em">{html.escape(c["title"])}</h2>' +
                      (f'<p class="q" style="color:var(--fg2)">{html.escape(smart(mm["question"]))}</p>' if mm.get("question") else "") +
                      f'<div class="short" style="margin:16px 0"><p class="lab">The short answer</p><p>{(inline(mm["short"]))}</p></div>'
-                     f'<article>{md(main)}</article></section>')
+                     f'<article>{safe_badge(md(main))}</article></section>')
     toc = "<ol>" + "".join(f'<li><a href="#{s}">{html.escape(CH[s]["title"])}</a></li>' for s in ORDER) + "</ol>"
     inner = ('<p class="lede">The whole book on one page, for reading offline or printing. Save this page to keep it on your device. '
              f'Each chapter also has its own page with sources.</p><details><summary>Contents</summary>{toc}</details>' + "".join(parts))
@@ -627,7 +663,7 @@ def main():
     for s in ORDER:
         META[s] = chs[s]["meta"]; META_BODY[s] = chs[s]["body"]
     HOUSE = house()
-    keep = {"index.html", "contents.html", "search.html", "all.html"}
+    keep = {"index.html", "contents.html", "search.html", "all.html", "sources.html"}
     for i, s in enumerate(ORDER, 1):
         S.write(OUT / f"{s}.html", page(s, chs[s], i))
         keep.add(f"{s}.html")
@@ -640,10 +676,11 @@ def main():
     S.write(OUT / "contents.html", contents_html())
     S.write(OUT / "search.html", search_html())
     S.write(OUT / "all.html", all_html())
+    S.write(OUT / "sources.html", sources_html())
     stale = [f.name for f in OUT.glob("*.html") if f.name not in keep]
     for n in stale:
         (OUT / n).unlink()
-    urls = [URL, URL + "/contents"] + [f"{URL}/{s}" for s in ORDER]
+    urls = [URL, URL + "/contents", URL + "/sources"] + [f"{URL}/{s}" for s in ORDER]
     S.write(OUT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "".join(f"  <url><loc>{u}</loc><lastmod>{S.TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     S.write(OUT / "llms.txt", llms_txt())
