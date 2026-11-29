@@ -532,7 +532,9 @@ On a Thursday night he punches the wall beside her head. Then he says, quietly, 
 
 She reaches for the notebook out of habit, and stops. There has been violence, and a threat of more. There is nothing left to weigh.
 
-On Friday, after he leaves for work, she calls the domestic abuse service where she lives from her work phone, before she packs anything. The adviser doesn't ask her to prove anything, and for the first time in a year Donna doesn't have to interpret what someone's calm is hiding. They talk about what to take, where to go and who to tell, and later about her job and legal advice. That afternoon she collects the children and takes them, and their passports, to a place he doesn't know, one the adviser suggested.
+On Friday, after he leaves for work, she calls the domestic abuse service where she lives from her work phone, before she packs anything. The adviser doesn't ask her to prove anything, and for the first time in a year Donna doesn't have to interpret what someone's calm is hiding. They talk about what to take, where to go and who to tell, and later about her job and legal advice.
+
+That afternoon she collects the children and takes them, and their passports, to a place he doesn't know, one the adviser suggested.
 
 She leaves the notebook behind. The adviser tells her what, if anything, to photograph first.
 :::
