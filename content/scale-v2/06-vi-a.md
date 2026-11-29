@@ -283,7 +283,7 @@ Picture placing a bet on a horse race. You write the slip, hand it over, and the
 
 That's [hindsight bias](ch:the-biases-in-everyone), and it's why so few people know how good their judgement is. The fix is boring, and it works. Write the slip first.
 
-::: tool THE LOGBOOK
+::: tool TRACK RECORD
 When you catch yourself saying "I knew it", or "I'm always wrong about people".
 Ask yourself: did I write the call down before I knew how it ended?
 :::

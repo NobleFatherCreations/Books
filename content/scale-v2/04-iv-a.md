@@ -22,7 +22,7 @@ Stop here before you run any test in this part of the book. Answer these honestl
 You have already reached the answer that matters: this situation isn't safe enough to experiment inside. Go to [When weighing stops](ch:when-weighing-stops). Find the domestic abuse service where you live through [Find help](/longafter/find-help). If you have left or are planning to, [A safety plan for after you've left](/longafter/a-safety-plan-for-after-youve-left) in The Long After covers your home, your routines, your phone and who to call. You don't need to be sure it's abuse to get help.
 :::
 
-::: tool THE GATE
+::: tool SAFE TO FIND OUT?
 When you're about to say no, or name something, just to see what they'll do.
 Ask yourself: is it safe to find out?
 :::
@@ -234,7 +234,8 @@ In a coercive response, the behaviour never gets addressed. The response attacks
 Notice the **shape** of the response. A gentle answer that never touches the subject is worse news than a sharp one that does. Warmth is the easiest thing to fake. Staying on an inconvenient subject is one of the hardest.
 :::
 
-::: ask
+::: tool ONE-SENTENCE CHECK
+When you've raised something hard with them, and later you're the one apologising and can't say how.
 Ask yourself: five minutes in, are we still talking about what they did?
 :::
 
@@ -485,7 +486,7 @@ Each line of the coercive column has a Pattern Decoder page.
 - **Other people** knowing is [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment). His mother texts to ask why you're "making things so hard for him."
 - **Memory** is [favour debt](/playbook/favor-debt). Your no to Saturday dinner turns up in March, in an argument about the trash.
 
-::: tool THE PRICE LIST
+::: tool COST OF REFUSING
 When you want to say no to them and you're already rehearsing your reasons.
 Ask yourself: what did my last small no cost, and for how long?
 :::

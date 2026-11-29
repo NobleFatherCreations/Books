@@ -87,7 +87,7 @@ Asking is a decent sign, and it isn't proof either way. You need an honest look 
 
 ## No time?
 
-Read [The 60-second weigh](ch:the-60-second-weigh), the whole method on one screen, then screenshot [the kit](ch:field-card): the eight tools on one page, looked up by what's happening to you. To know what this book will and won't do first, read [How to use this book](ch:how-to-use-this-book).
+Read [The 60-second weigh](ch:the-60-second-weigh), the whole method on one screen, then screenshot [the kit](ch:field-card): the nine tools on one page, looked up by what's happening to you. To know what this book will and won't do first, read [How to use this book](ch:how-to-use-this-book).
 
 === how-to-use-this-book
 title: How to use this book
@@ -113,7 +113,7 @@ The findings in this book come from published research, and each chapter names i
 
 **It takes both errors seriously.** The book will talk you down from the 3am investigation, and it will also tell you plainly when something is control. Some of its examples turn out innocent and some turn out to be control, and it says which. A book that only taught doubt would be a gift to the people it's meant to catch.
 
-**It gives you something to use in the moment.** Eight chapters hand you a named tool, such as the dial or the dashcam, with the moment it's for and one question to ask yourself when that moment comes. Every other chapter gives you a single "Ask yourself" question.
+**It gives you something to use in the moment.** Nine chapters hand you a named tool, such as the dial or the dashcam, with the moment it's for and one question to ask yourself when that moment comes. Every other chapter gives you a single "Ask yourself" question.
 
 ## Three refusals
 
@@ -131,13 +131,13 @@ The doubt tools in this book are for ordinary life. They don't apply to someone 
 
 Every chapter stands on its own, so start wherever you are. The headings use the words people actually type ("Am I overreacting?", "Red flag or just a flaw?").
 
-- **A tool, or a question.** Eight chapters carry a tool card: a name, the moment it's for ("When…"), and a question to ask yourself on the spot. Planning what you'll do when a moment arrives makes you likelier to do it. The other chapters carry one "Ask yourself" line, about you about half the time.
+- **A tool, or a question.** Nine chapters carry a tool card: a name, the moment it's for ("When…"), and a question to ask yourself on the spot. Planning what you'll do when a moment arrives makes you likelier to do it. The other chapters carry one "Ask yourself" line, about you about half the time.
 - **Tap to reveal.** Some chapters ask you to sort, place or name things before you see the answer. Answer in your head, then tap. Pulling an answer out of your own memory makes it stick better than reading it again.
 - **Made-up examples.** Short cases with invented people and everyday detail. In some, the person gets the method wrong and catches it. A few stop before the answer, because real life does that too.
 - **One thing to try.** Most chapters end with a small action, usually under five minutes. Nobody is marking it.
 - **What to read next.** The last paragraph points to the chapter that usually comes next for someone in your place.
 
-The Toolbox at the back holds [the kit](ch:field-card), the eight tools on one page, and [The 60-second weigh](ch:the-60-second-weigh), the method in seven steps for when you have a minute and a decision.
+The Toolbox at the back holds [the kit](ch:field-card), the nine tools on one page, and [The 60-second weigh](ch:the-60-second-weigh), the method in seven steps for when you have a minute and a decision.
 
 ## Who is it for?
 

@@ -419,7 +419,7 @@ Four marks tell them apart, and none of them is the absence of trouble. They're 
 
 Every one of those marks is about the morning after, and none of them is about the argument.
 
-::: tool THE TEST WEIGHT
+::: tool AFTERMATH CHECK
 When an argument or a sulk has you braced for the worst, or telling yourself it's nothing.
 Ask yourself: am I weighing the argument, or the morning after it?
 :::
