@@ -264,7 +264,8 @@ border:1px solid rgba(255,255,255,.1);border-radius:18px;color:#fff;font-size:1.
 """
 
 # The Weighing's own fixes on top of the inherited skin: long sister-book titles and printable blank lines must wrap on phones
-CSS += ".safe{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}"
+CSS += "article .blk-warn{border:1.5px solid var(--accent,#ffd23f);border-radius:12px;padding:14px 18px;background:rgba(255,210,63,.07)}article .blk-warn.blk-danger{border-color:#e0605a;background:rgba(224,96,90,.10)}article .blk-warn .blk-k{font-weight:700;margin-top:0}article .blk-warn p:last-child{margin-bottom:0}"
+CSS += ".sfn{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}"
 CSS += "article .blk-bridge a{white-space:normal}article .blk-sheet p,article .blk-sheet li{overflow-wrap:anywhere}"
 CSS += (ROOT / "design/scale-v5/skin-b.css").read_text()   # v5.1 look B, Plain Speech (owner pick 2026-11-24)
 
@@ -336,7 +337,7 @@ def safe_badge(h):
     The label is text, so it survives print, discreet mode and screen readers."""
     tag = (f'<a class="safe-tag" href="{BASE}/what-are-you-trying-to-weigh#four-safety-lines-said-once" '
            f'aria-label="Safety note: read the four safety lines before this step">{SAFE_SVG}<span>Safety note</span></a>')
-    h = re.sub(r"<p>\s*\{safe\}\s*</p>", f'<p class="safe">{tag}</p>', h)
+    h = re.sub(r"<p>\s*\{safe\}\s*</p>", f'<p class="sfn">{tag}</p>', h)
     return h.replace("{safe}", tag)
 
 
@@ -359,8 +360,14 @@ def sources_html():
         for e in items)
     inner = (f'<p class="lede">Every source named in the chapters of The Weighing, {len(items)} in all, in one list. Each one says where it is used. '
              'The findings in this book come from this research. The tools are our own practical aids, built from those ideas and not tested as instruments; '
-             f'see <a href="{BASE}/how-to-use-this-book">how to use this book</a>.</p><ol class="srclist">{lis}</ol>')
-    return simple("Sources", "Every source cited in The Weighing, in one list, with the chapters that use each.", f"{URL}/sources", inner)
+             f'see <a href="{BASE}/how-to-use-this-book">how to use this book</a>.</p><ol class="srclist">{lis}</ol>'
+             f'<p class="notice" style="margin-top:28px">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>')
+    graph = [{"@type": "CollectionPage", "@id": URL + "/sources", "url": URL + "/sources", "name": "The Weighing: Sources",
+              "isPartOf": {"@id": URL + "#book"}, "inLanguage": "en", "dateModified": S.TODAY},
+             S.crumbs_ld([("Noble Father Creations", S.DOMAIN + "/"), ("The Weighing", URL), ("Sources", URL + "/sources")]),
+             S.book_node(BOOK), S.PERSON, S.ORG]
+    return simple("Sources", "Every source cited in The Weighing, in one list, with the chapters that use each.", f"{URL}/sources", inner,
+                  ld={"@context": "https://schema.org", "@graph": graph})
 
 
 def whole_sentences(text, n=158):
