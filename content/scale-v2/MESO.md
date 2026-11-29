@@ -138,7 +138,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 ### what-are-you-trying-to-weigh → how-to-use-this-book
 
-> **ends:** …Read The 60-second weigh, the whole method on one screen, then screenshot the kit: the eight tools on one page, looked up by what's happening to you. To know what this book will and won't do first, read How to use this book.
+> **ends:** …Read The 60-second weigh, the whole method on one screen, then screenshot the kit: the nine tools on one page, looked up by what's happening to you. To know what this book will and won't do first, read How to use this book.
 >
 > **next opens:** This is a book about being right about people, which is harder than being suspicious and harder than being nice.…
 
@@ -270,7 +270,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 ### the-discipline-of-three-explanations → the-boring-explanations
 
-> **ends:** …Run honestly, the neutral explanation wins more often than you'd guess, and it's usually something dull. The boring explanations counts down the most common ones.
+> **ends:** …Run honestly, and when you aren't afraid of them, the neutral explanation often wins, and it's usually something dull. The boring explanations counts down the most common ones.
 >
 > **next opens:** Manipulation is an expensive explanation.…
 
@@ -446,7 +446,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …A closed question can still teach you something, as long as you wrote down what you thought before you stopped asking. The next chapter shows how: Scoring your own past calls.
 >
-> **next opens:** A logbook takes a few minutes a month, and it gets more useful every month you keep it.…
+> **next opens:** A track record takes a few minutes a month, and it gets more useful every month you keep it.…
 
 ### scoring-your-own-past-calls → certainty-is-the-tell
 
@@ -500,13 +500,13 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …For the difficult days, the method fits on one screen in The 60-second weigh, and every tool in this book sits on The kit. Keep the card on your phone, if no one else checks it.
 >
-> **next opens:** The whole book, small enough for a pocket. Run it in order. Each tool has a chapter behind it, and the kit puts all eight on one page.…
+> **next opens:** The whole book, small enough for a pocket. Run it in order. Each tool has a chapter behind it, and the kit puts all nine on one page.…
 
 ### the-60-second-weigh → field-card
 
 > **ends:** …If someone hands you this page to prove you're overreacting, that's rule two. Close it.
 >
-> **next opens:** The tools are our practical aids, built from published ideas. They are not tested instruments, and none of them can read a person.…
+> **next opens:** The tools are our practical aids, built from published ideas. Each is a tool that may help you think things through, and none of them can read a person.…
 
 ### field-card → questions-people-ask
 
@@ -519,9 +519,9 @@ Ask yourself: if this step gives way, can I afford the fall?
 
 ### questions-people-ask → a-to-z
 
-> **ends:** …after being manipulated? In steps you can afford to lose. Rely on someone for something small, share something minor, say a small no, and notice each time. Climb when it holds and step back when it doesn't. Notice three signals: can things be named, does repair happen, what does a no cost. Read more
+> **ends:** …an afford to lose, with someone you've no reason to fear. Rely on someone for something small, share something minor, say a small no, and notice each time. Climb when it holds and step back when it doesn't. Notice three signals: can things be named, does repair happen, what does a no cost. Read more
 >
-> **next opens:** Plain definitions, as this book uses the words. The eight tools are here too, in capitals. Where the Pattern Decoder has a page on the same pattern, the link sits at the end.…
+> **next opens:** Plain definitions, as this book uses the words. The nine tools are here too, in capitals. Where the Pattern Decoder has a page on the same pattern, the link sits at the end.…
 
 ### a-to-z → weighing-sheet
 
@@ -533,7 +533,7 @@ Ask yourself: if this step gives way, can I afford the fall?
 
 > **ends:** …rst sentence to reach certainty. You can be 40% sure and still decide to step back: Assessment is not decision. If someone hands you this sheet and asks you to fill it in about them, that's This book in the wrong hands, rule two. When you've reached a real call, copy it onto Your track record sheet.
 >
-> **next opens:** This is the sheet behind THE LOGBOOK, from Scoring your own past calls. The question to ask yourself: did I write the call down before I knew how it ended? A slip filled in after the race is worth nothing, because hindsight wins every bet it places.…
+> **next opens:** This is the sheet behind TRACK RECORD, from Scoring your own past calls. The question to ask yourself: did I write the call down before I knew how it ended? A slip filled in after the race is worth nothing, because hindsight wins every bet it places.…
 
 ### track-record-sheet → limits
 
