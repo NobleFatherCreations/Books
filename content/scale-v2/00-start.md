@@ -109,7 +109,7 @@ It's built for the moment you need it: a text you can't read, a fight you can't 
 
 **It shows its working.** Where a chapter states a research finding, it names the source at the bottom. Where the evidence is thin, it says so in one plain line. [The limits of this instrument](ch:limits) collects everything the book might have wrong and what would change its mind.
 
-The findings in this book come from published research, and each chapter names its source. The tools are different: the dial, the ladder, the gate, the naming test and the rest are our own practical aids, built from those ideas. We haven't tested them as instruments, and none of them can read a person, so use them to organise your own thinking and never to rule on someone else. Where a tool is ours and not a research finding, the chapter says so.
+The findings in this book come from published research, and each chapter names its source. The tools are practical aids built from those ideas: the dial, the ladder, the gate and the rest. Each one is a tool that may help you think a situation through. None of them can read a person, so use them to organise your own thinking and never to rule on someone else. Where a tool is ours and not a research finding, the chapter says so.
 
 **It takes both errors seriously.** The book will talk you down from the 3am investigation, and it will also tell you plainly when something is control. Some of its examples turn out innocent and some turn out to be control, and it says which. A book that only taught doubt would be a gift to the people it's meant to catch.
 

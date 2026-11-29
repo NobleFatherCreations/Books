@@ -410,7 +410,7 @@ A couple that never argues might be two very easygoing people. It might also be 
 
 ## The four marks that do tell them apart
 
-Four marks tell them apart, and none of them is the absence of trouble. They're our own, built on the base-rate idea of weighing against what's ordinary, not a measured instrument; Gottman's work supports the points about perpetual problems and repair, not the list.
+Four marks tell them apart, and none of them is the absence of trouble. They're our own, built on the base-rate idea of weighing against what's ordinary; Gottman's work supports the points about perpetual problems and repair, not the list.
 
 1. **Things can be named.** You can raise a problem and have the problem be the subject, instead of your tone or your past. That's [the naming test](ch:the-naming-test).
 2. **Repair happens.** Perfect apologies aren't the standard; adjustment over the following weeks is. Watch for counterfeits: [non-apologies](/playbook/non-apology-apologies) that apologise for how you feel, and warm reunions that change nothing, which is how [hoovering](/playbook/hoovering-relief-bait) works. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) has the full forgery check.

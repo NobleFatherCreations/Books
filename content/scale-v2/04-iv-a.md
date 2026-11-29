@@ -179,7 +179,7 @@ What happens to a subject after you say it out loud?
 
 That's the whole test. You say one plain sentence about something a person did, and then you notice where the subject goes. Either it stays on the table, or it gets carried out of the room and somehow you're the one on the table instead. You've probably run it by accident already: you raised something small, and twenty minutes later you were apologising for your tone.
 
-The test is ours, built on the plain I-statement format (the act, then its effect on you). It is not a validated instrument and it can't read a person. Run it only if every line of [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) was clear; if naming something could get you hurt, you already have your answer, and the next step is [When weighing stops](ch:when-weighing-stops). The rest of this chapter is the protocol, in six steps, written up as a small test you can run.
+The test is ours, built on the plain I-statement format (the act, then its effect on you). It's a tool that may help, and it can't read a person. Run it only if every line of [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) was clear; if naming something could get you hurt, you already have your answer, and the next step is [When weighing stops](ch:when-weighing-stops). The rest of this chapter is the protocol, in six steps, written up as a small test you can run.
 
 ## Step 1: Set the conditions
 

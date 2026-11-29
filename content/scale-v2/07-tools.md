@@ -62,7 +62,7 @@ question: What are the book's tools, and which one do I need right now?
 seo: Manipulation or normal checklist: the kit on one page
 short: The kit is the book's field card: a one-page manipulation or normal checklist. It holds the three floor rules, the seven-line safety gate and eight tools, each with a "When" line and one question, looked up by what's happening to you. Screenshot it. Below it sits every chapter's question, by movement.
 ---
-The tools are our practical aids, built from published ideas. They are not tested instruments, and none of them can read a person.
+The tools are our practical aids, built from published ideas. Each is a tool that may help you think things through, and none of them can read a person.
 
 ## The floor
 
@@ -633,7 +633,7 @@ I run soft on: ________________________________________________________
 
 My reads are good about: _______________________________________________
 
-Next time I'm sure about one of these, I'll adjust a little, by about ______ points.
+Next time I feel sure about one of these, I'll trim my certainty by about ______ points.
 
 :::
 
