@@ -108,7 +108,7 @@ Heuristic: scenario = opens on a situation or a quote; question = opens on a que
 |---|---|---|---:|
 | gaslighting | 2: i-dont-remember-it-that-way, the-vocabulary-as-a-weapon | 3: i-dont-remember-it-that-way, the-vocabulary-as-a-weapon, when-youre-the-one-accused | 11 |
 | calibration | 2: you-learned-to-see-this-is-how-you-learn-to-weigh, this-book-in-the-wrong-hands | 2: you-learned-to-see-this-is-how-you-learn-to-weigh, weighing-after-youve-left | 9 |
-| repair | 2: repair-and-apologys-counterfeit, can-people-change | 2: repair-and-apologys-counterfeit, when-you-cant-ever-know | 17 |
+| repair | 2: repair-and-apologys-counterfeit, can-people-change | 2: repair-and-apologys-counterfeit, when-you-cant-ever-know | 18 |
 | false positive | 2: the-two-errors-and-what-they-actually-cost, difference-is-not-malice | 1: the-two-errors-and-what-they-actually-cost | 0 |
 | the naming test | 2: one-thing-is-not-a-pattern, the-naming-test | 1: the-naming-test | 8 |
 | the cost of no | 1: the-cost-of-no | 2: the-cost-of-no, weighing-family | 4 |
@@ -264,7 +264,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …A two-column file tells you what happened. It doesn't tell you why. For any single thing that bothers you, the next step is to produce more than one explanation for it, and The discipline of three explanations is the drill.
 >
-> **next opens:** This is the drill for the moment you've already decided why they did it. It takes about ninety seconds, and it's deliberately mechanical, because it has to work when you're upset, which is exactly when thinking doesn't.…
+> **next opens:** This is the drill for the moment you've already decided why they did it. Nobody picks the worst explanation on purpose. It arrives while your heart is still going fast, and the drill is a way to slow down without pretending the worry isn't real. It takes about ninety seconds, and it's deliberately m…
 
 ### the-discipline-of-three-explanations → the-boring-explanations
 
@@ -300,7 +300,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …A record is the best answer to a memory fight, until someone shows you a record with the edges cut off. Screenshots and what they leave out is about what a frame can hide.
 >
-> **next opens:** Almost nobody screenshots the bit where they were wrong. Probably including you.…
+> **next opens:** Almost nobody screenshots the bit where they were wrong. Probably including you. And if a cropped message has ever left you shaking, the shaking was real even when the frame wasn't.…
 
 ### screenshots-and-what-they-leave-out → secondhand-accounts
 
@@ -318,7 +318,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …That's the end of the evidence. The next movement is about tests that tell people apart, and its first page is a gate rather than a test. Before you test: is testing safe? comes before every one of them.
 >
-> **next opens:** Stop here before you run any test in this part of the book. Answer these honestly, and quickly. This is not an exercise in being fair to them.…
+> **next opens:** Stop here before you run any test in this part of the book. Answer these honestly, and quickly. This is not an exercise in being fair to them. Asking this question first is a sensible way to look after yourself, and nobody has to agree with you for it to count.…
 
 ### before-you-test-is-testing-safe → the-naming-test
 
@@ -384,7 +384,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Family holds your history. A boss holds your rent, and the weighing changes when someone can take your income away: Weighing a boss.
 >
-> **next opens:** Once a year, your manager fills in a form about you. This chapter hands you the pen.…
+> **next opens:** Once a year, your manager fills in a form about you. This chapter hands you the pen. If you have ever sat in the car park with the engine still running, rehearsing how to walk in, you have probably started this review in your head already.…
 
 ### weighing-a-boss → weighing-a-friend
 
@@ -450,7 +450,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …When you read your entries back, look hard at the ones marked 95 or 100. Feeling certain is the thing this book trusts least, for reasons the next chapter sets out: Certainty is the tell.
 >
-> **next opens:** This catches people who've just done everything right.…
+> **next opens:** This catches people who've just done everything right. If that's you, the clarity you feel was earned the hard way, and nobody is asking you to give it up, only to look at what it is holding.…
 
 ### certainty-is-the-tell → can-people-change
 
@@ -480,7 +480,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Sometimes the alarm isn't miscalibrated at all. If what's setting it off is violence, a threat or fear for your safety, the next chapter is the one that applies: When weighing stops.
 >
-> **next opens:** Everything in this book assumes you have room to think. This chapter is about the conditions where you don't, and where thinking is the wrong activity.…
+> **next opens:** Everything in this book assumes you have room to think. This chapter is about the conditions where you don't, and where thinking is the wrong activity. If you are reading with one ear listening for a door or a car, you can read quickly, and you can stop at any point and act.…
 
 ### when-weighing-stops → changing-your-mind-out-loud
 
@@ -527,7 +527,7 @@ Ask yourself: if this step gives way, can I afford the fall?
 
 > **ends:** …Windows and walls. Windows are reversible decisions you can open when you're only leaning that way, and shut again. Walls stay knocked through, so they deserve more evidence, more preparation, or both. Assessment is not decision
 >
-> **next opens:** One sheet per situation. Fill it in by hand, in daylight, somewhere private. If you live with someone who reads your things, keep it in your head instead, or use initials. Your safety outranks your paperwork.…
+> **next opens:** One sheet per situation. Fill it in by hand, in daylight, somewhere private. If you live with someone who reads your things, keep it in your head instead, or use initials. Your safety outranks your paperwork. Take your time with it, with a warm drink beside you if that helps, because a line is allow…
 
 ### weighing-sheet → track-record-sheet
 
