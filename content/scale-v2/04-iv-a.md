@@ -105,7 +105,7 @@ At work, on a colleague's phone, she contacts the domestic abuse service where s
 She hasn't decided anything yet. She starts keeping copies of her documents in her locker.
 :::
 
-If you also had your sentence ready, and have only now seen what it might cost, you weren't reckless. You were hoping for a way to be heard.
+If you also had your sentence ready, and have only now seen what it might cost, the wish behind it was to be heard. That is a fair thing to want, and the gate is how you learn the price first.
 
 ## If the check is clear: testing without escalating
 
@@ -117,17 +117,17 @@ If every line of the gate is clear, three rules keep the tests proportionate.
 
 **Start small.** Test on something that doesn't matter much: a small no, a minor named irritation. Low stakes give you the same information at a fraction of the cost. If the response to a trivial thing is enormous, you have your answer without ever raising the real one.
 
-**Test once, then wait.** These are not interrogations. Run one, then let weeks pass and watch what happens on its own. Most of what these tests measure only shows over time. Someone who runs four tests in two weeks has stopped assessing a relationship and started managing an experiment inside it.
+**Test once, then wait.** These are not interrogations. Run one, then let weeks pass and notice what happens on its own. Most of what these tests measure only shows over time. Someone who runs four tests in two weeks has stopped assessing a relationship and started managing an experiment inside it.
 
 **Stop if the answer frightens you.** If a test you thought was safe produces anything that frightens you, the gate has changed. Stop testing and go to [When weighing stops](ch:when-weighing-stops).
 
 ::: compare The tests in this part, at a glance
 | Test | What you do | Healthy signal | Coercive signal |
 |---|---|---|---|
-| [The naming test](ch:the-naming-test) | Describe the behaviour plainly, then watch what the response does. | Engages with the content: disputes facts, apologises, argues the specifics. The subject stays available. | Attacks the act of naming itself. Your memory, character, mental health or loyalty becomes the subject. |
-| [Repair](ch:repair-and-apologys-counterfeit) | Watch what happens after harm, not the harm itself. | Specific acknowledgement, no conditions or counter-charges, changed behaviour over time. | Vague apology, bundled counter-charges, no lasting change. |
-| [The cost of "no"](ch:the-cost-of-no) | Refuse something small and reasonable. Watch the price over the following days. | The refusal is absorbed, with no lasting cost. | Temperature drop, access changes, reframing, escalated cost, or the refusal brought back later as a debt. |
-| [Targeting](ch:is-it-you-or-is-it-everyone) | Check the behaviour across people, witnesses and stakes. | The same whether or not anyone is watching. | Worse only in private, only with you, only unobserved. The selectivity is the evidence. |
+| [The naming test](ch:the-naming-test) | Describe the behaviour plainly, then notice what the response does. | Engages with the content: disputes facts, apologises, argues the specifics. The subject stays available. | Attacks the act of naming itself. Your memory, character, mental health or loyalty becomes the subject. |
+| [Repair](ch:repair-and-apologys-counterfeit) | Notice what happens after harm, not the harm itself. | Specific acknowledgement, no conditions or counter-charges, changed behaviour over time. | Vague apology, bundled counter-charges, no lasting change. |
+| [The cost of "no"](ch:the-cost-of-no) | Refuse something small and reasonable. Notice the price over the following days. | The refusal is absorbed, with no lasting cost. | Temperature drop, access changes, reframing, escalated cost, or the refusal brought back later as a debt. |
+| [Targeting](ch:is-it-you-or-is-it-everyone) | Compare the behaviour across people, witnesses and stakes. | The same whether or not anyone is watching. | Worse only in private, only with you, only unobserved. The selectivity is the evidence. |
 | [Power](ch:power-changes-the-meaning) | Map who can take what from whom before judging the words. | Ordinary weight: answerable, refusable, revisable. | Requests work as instructions. Persistence becomes coercion. Silence has to be decoded under threat. |
 | [Norm difference](ch:difference-is-not-malice) | Ask directly about the norm, not the incident, before concluding intent. | The mismatch dissolves after a plain, non-accusatory question. | "That's just how I am" is used afterwards to shield behaviour that shrinks your choices. |
 | [Institutions](ch:institutions-weigh-differently) | Ask what the structure rewards and protects, not what it intends. | Outside audit, voluntary disclosure, named people accountable, complaints acted on. | People who raise concerns are sidelined. Nobody outside can look. Policy and practice diverge. |
@@ -173,15 +173,17 @@ question: How do I bring something up and tell whether they're manipulating me?
 seo: The naming test: how to call out manipulation calmly
 short: The naming test is how to call out manipulation. Say what someone did and what it did to you, with no diagnosis and no guess at motive. Then stop talking and watch. A decent person may get defensive but stays on the subject. A controlling one moves it onto you. Weeks later, check whether you can raise it again.
 ---
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 What happens to a subject after you say it out loud?
 
-That's the whole experiment. You say one plain sentence about something a person did, and then you watch where the subject goes. Either it stays on the table, or it gets carried out of the room and somehow you're the one on the table instead.
+That's the whole experiment. You say one plain sentence about something a person did, and then you notice where the subject goes. Either it stays on the table, or it gets carried out of the room and somehow you're the one on the table instead.
 
 You've probably run it by accident already. You raised something small, and twenty minutes later you were apologising for your tone and couldn't say how you got there. This chapter runs it on purpose, and takes notes.
 
 ## What is the naming test?
 
-The naming test means describing what someone did, and its effect on you, in one plain sentence with no diagnosis and no guess at motive. Then you stop talking and watch. A decent person engages with the subject, even badly. A controlling person moves the subject onto you. Weeks later, you check whether the subject can be raised again.
+The naming test means describing what someone did, and its effect on you, in one plain sentence with no diagnosis and no guess at motive. Then you stop talking and notice. A decent person engages with the subject, even badly. A controlling person moves the subject onto you. Weeks later, you see whether the subject can be raised again.
 
 ::: warn Only after the gate
 Run this test only if every line of [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) was clear. If naming something could get you hurt, you already have your answer, and the next step is [When weighing stops](ch:when-weighing-stops).
@@ -197,7 +199,7 @@ Pick something that's small, true and recent. Ideally it has happened more than 
 
 Bring one sample. If you arrive with eleven years of grievances in a binder, the response will be about the binder.
 
-Say it in person or on a call if you can. Text strips out the face and the timing, and you'll spend a week reading the reply instead of watching it ([Reading a text message](ch:reading-a-text-message) covers why).
+Say it in person or on a call if you can. Text strips out the face and the timing, and you'll spend a week reading the reply instead of noticing it ([Reading a text message](ch:reading-a-text-message) covers why).
 
 ## Step 2: How to call out manipulation in one sentence
 
@@ -219,7 +221,7 @@ The discipline is practical. A diagnosis gives the response somewhere legitimate
 **You:** "Okay. I'll leave it for now." Then leave it. You have your observation.
 :::
 
-You get one return line, and then you stop, because the test is watching where they take the subject.
+You get one return line, and then you stop, because the test is noticing where they take the subject.
 
 ## Step 3: Say it, then stop talking
 
@@ -244,10 +246,10 @@ In a coercive response, the behaviour never gets addressed. The response attacks
 - **Your tone becomes the subject.** "I'm not discussing anything while you speak to me like that." ([Tone policing](/playbook/tone-policing).)
 - **The timing becomes the subject.** Every moment is the wrong moment, permanently.
 - **Volume replaces content.** The reaction is so large that raising it again becomes unthinkable, which is what it achieves.
-- **Instant reversal.** Within ninety seconds you're apologising and can't reconstruct how. It's a magic trick where the rabbit is your point. The Decoder's page is [DARVO](/playbook/darvo).
+- **Instant reversal.** Within ninety seconds you're apologising and can't reconstruct how. The Decoder's page is [DARVO](/playbook/darvo).
 
 ::: pull
-Watch the **shape** of the response. A gentle answer that never touches the subject is worse news than a sharp one that does. Warmth is the easiest thing to fake. Staying on an inconvenient subject is one of the hardest.
+Notice the **shape** of the response. A gentle answer that never touches the subject is worse news than a sharp one that does. Warmth is the easiest thing to fake. Staying on an inconvenient subject is one of the hardest.
 :::
 
 ::: ask
@@ -264,7 +266,7 @@ Picture it. At 7pm they say, "Oh, come on, it was a joke." At 10pm they say, "I 
 
 There are two clear outcomes and one that needs time.
 
-**The subject stayed.** However messily, they dealt with what you raised. That's a healthy result. It doesn't make them a saint. It means this subject is safe to raise with this person.
+**The subject stayed.** However messily, they dealt with what you raised. That's a healthy result. It doesn't make them a saint. It means this subject is safe to raise with this person. A good reply once is only a start, because people who control can sound open when it suits them, so Step 6 matters.
 
 **The subject moved to you.** Your memory, mood, loyalty or tone took its place, and the original behaviour never got discussed. One result like this is an observation. Write it down. If you've come away from a conversation like this doubting yourself, that doubt came from the reroute, and it says nothing about whether what you raised was fair.
 
@@ -283,7 +285,7 @@ The response in the room is only half the test. The other half arrives over the 
 
 That last question is the one. In a healthy relationship, subjects stay available. In a coercive one, each naming makes the next one harder, until there is a list of things that cannot be said, and the list is the relationship.
 
-Watch for one more result. Sometimes the subject doesn't change, but the mood does: a week of unusual sweetness, a surprise dinner, a "we're so good right now." Relief feels like an answer. If the behaviour itself is untouched, the sweetness was [relief bait](/playbook/hoovering-relief-bait), and the subject is still waiting.
+Notice one more result. Sometimes the subject doesn't change, but the mood does: a week of unusual sweetness, a surprise dinner, a "we're so good right now." Relief feels like an answer. If the behaviour itself is untouched, the sweetness was [relief bait](/playbook/hoovering-relief-bait), and the subject is still waiting.
 
 ## The protocol, run twice
 
@@ -329,6 +331,8 @@ Cover the answers. For each reply, decide: did the subject stay, or did it move 
 :::
 
 ::: try Try it this week
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Write the sentence first: act, then effect, under 30 words. Say it once, at a calm moment, and stop talking. Within an hour, write one line: where did the subject go? Then set a reminder for three weeks from now that says "Can I raise it again?"
 :::
 
@@ -350,7 +354,7 @@ Apologies get the same check here. They're currency: they buy the end of an argu
 
 ## What is repair?
 
-Repair is what someone does after hurting you to make the relationship safe to be in again. It starts with an apology that names the harm and asks nothing back, and it finishes in changed behaviour over the following weeks. The words take a minute. Repair takes weeks, and the weeks are the part you check.
+Repair is what someone does after hurting you to make the relationship safe to be in again. It starts with an apology that names the harm and asks nothing back, and it finishes in changed behaviour over the following weeks. The words take a minute. Repair takes weeks, and the weeks are the part you look at.
 
 ::: warn Only after the gate
 Waiting weeks to see whether behaviour changes is only for situations that passed [Before you test: is testing safe?](ch:before-you-test-is-testing-safe). An apology after violence or a threat doesn't reopen the weighing. Go to [When weighing stops](ch:when-weighing-stops).
@@ -382,7 +386,7 @@ A real apology is short, and a little uncomfortable to say. "I mocked your cooki
 
 ## Is "I'm sorry you feel that way" an apology?
 
-Usually not. It apologises for your feelings, which puts the fault in your perception instead of their behaviour. The Decoder calls it a [non-apology](/playbook/non-apology-apologies). Sometimes it's a person who never learned a better script, so tell them it didn't land and watch the second attempt. A real apologiser tries again. A forger gets annoyed that you checked.
+Usually not. It apologises for your feelings, which puts the fault in your perception instead of their behaviour. The Decoder calls it a [non-apology](/playbook/non-apology-apologies). Sometimes it's a person who never learned a better script, so tell them it didn't land and notice the second attempt. A real apologiser tries again. A forger gets annoyed that you said so.
 
 "I'm sorry you feel that way" is an apology in the way a parking ticket is a greeting card. It has your name on it, and that's where the resemblance ends.
 
@@ -396,7 +400,7 @@ Each of these looks enough like repair to end the conversation, and ending the c
 
 **The fast apology that changes nothing.** Immediate, fluent, complete, and identical to the last four, because it costs nothing and buys quiet. The Decoder files these under [apologies without repair](/playbook/apologies-without-repair).
 
-**The grand repentance.** Enormous, tearful, sometimes truly felt, with a speech and flowers big enough to need their own chair. It resets the whole scoreboard: everything before is wiped, the pattern is declared over, and six weeks later it resumes on a clean ledger. Size predicts nothing. Plenty of people cry sincerely and change nothing. The Decoder calls the wipe an [accountability reset](/playbook/accountability-reset). When the show arrives just as you were pulling away, it can be [relief bait](/playbook/hoovering-relief-bait).
+**The grand repentance.** Enormous, tearful, sometimes truly felt, with a speech and flowers. It resets the whole scoreboard: everything before is wiped, the pattern is declared over, and six weeks later it resumes on a clean ledger. Size predicts nothing. Plenty of people cry sincerely and change nothing. The Decoder calls the wipe an [accountability reset](/playbook/accountability-reset). When the show arrives just as you were pulling away, it can be [relief bait](/playbook/hoovering-relief-bait).
 
 **The self-flagellation.** They collapse so completely that you end up comforting them, and the original harm disappears under the job of managing their distress. You came in with a complaint and leave holding the tissues, apologising for bringing it up. Watch who is being consoled at the end. The Decoder's page is [martyrdom display](/playbook/martyrdom-display).
 
@@ -415,12 +419,12 @@ Cover the answers. Real, or which counterfeit?
 - A three-page letter, a weekend away, and "I'm a completely different person now." The second time this year. || The grand repentance. Big show, clean ledger, same pattern.
 - "Sorry I was late." The problem was what he said when he got there. || The wrong thing. Sincere, and beside the point.
 - "Sorry." Said within four seconds, for the fifth time this month, about the same thing. || The fast one. Fluent because it's had practice.
-- "I told your mother about the job before you were ready. That was yours to share, and I won't do it again." || Real. Specific, owned, says what changes, asks for nothing. Now watch the next six weeks.
+- "I told your mother about the job before you were ready. That was yours to share, and I won't do it again." || Real. Specific, owned, says what changes, asks for nothing. Now notice the next six weeks.
 :::
 
 ## Why does my partner apologise but never change?
 
-Because the apology is doing a different job. For some people it's how they end the discomfort of being in trouble, and it works, so nothing pushes them to change. For others, change is truly hard and they keep failing at it. The weeks after tell you which. Count the changed behaviour. Sorries are free. If you've accepted the quick sorry more than once, that was hope doing what hope does, and you were trying to protect something worth keeping.
+Because the apology is doing a different job. For some people it's how they end the discomfort of being in trouble, and it works, so nothing pushes them to change. For others, change is truly hard and they keep failing at it. The weeks after tell you which. Count the changed behaviour. Sorries are free. If you've accepted the quick sorry more than once, that was hope doing what hope does, and nothing to be ashamed of. It doesn't tell you the sorry was real.
 
 [Can people change?](ch:can-people-change) covers what real change looks like at one, six and twelve months.
 
@@ -483,7 +487,9 @@ If you're the one who owes an apology, [What an apology is for](/repair/what-an-
 :::
 
 ::: try Try it after the next apology
-Note the date and one sentence: *what specifically would be different if this were real?* Make it something you could check. "He'll be more considerate" can't be checked. "He'll tell me when he's going to be late" can. Then set a reminder for six weeks from today and look again.
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
+Note the date and one sentence: *what specifically would be different if this were real?* Make it something you would notice. "He'll be more considerate" is too vague to notice. "He'll tell me when he's going to be late" isn't. Then set a reminder for six weeks from today and look again.
 :::
 
 An apology shows you what happens after harm. The next test shows you what happens after you refuse something: [The cost of "no"](ch:the-cost-of-no).
@@ -498,6 +504,8 @@ question: What happens when I say no to them, and what does it tell me?
 seo: What happens when you say no to a controlling person?
 short: The cost of no is what happens after you refuse. With most people it's a little disappointment, then it's gone. When you say no to a controlling person, the price is quieter and lasts: the temperature drops, things you rely on get harder, and your no becomes proof you're selfish. Refuse something small, and track the price for weeks.
 ---
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 You already know what a no costs with most people in your life. Your best friend: "boo." Your mother: a long sigh down the phone. You've just never written the prices down.
 
 Picture a price list. Every no you say has a price on it. In most relationships the prices are cheap and printed on the front: a sigh, a "shame," maybe a sulky evening. Some relationships run a different shop. Nothing is printed, and you find out what the no cost when the bill turns up days later, in a currency you didn't know you were paying in.
@@ -559,7 +567,7 @@ Everyone is disappointed badly sometimes. Everyone occasionally sulks. A single 
 
 What you're measuring is whether refusal is *reliably* expensive. Three or four small nos over a couple of months, spaced out, and the answer becomes obvious without any single one carrying the weight.
 
-Keep it simple. After each no, write one word each for temperature, access and framing, on the night, on day three and on day seven. Three words, three times. You're checking how long the price lasts, and a sulk with a shelf life of one evening is a different thing from a winter.
+Keep it simple. After each no, write one word each for temperature, access and framing, on the night, on day three and on day seven. Three words, three times. You're seeing how long the price lasts, and a sulk with a shelf life of one evening is a different thing from a winter.
 
 ## The price list, used
 
@@ -616,6 +624,8 @@ If you can't bring yourself to refuse something small, **you already know what a
 [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) has the full gate. If the dread is physical rather than social, what you need now is [When weighing stops](ch:when-weighing-stops).
 
 ::: try Try it this week
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 If the gate was clear, pick one trivial no and say it once, with no reasons attached. That night, on day three and on day seven, write one word each for temperature, access and framing. In a few weeks, try a different small no and compare the two price tags.
 :::
 

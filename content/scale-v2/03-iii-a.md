@@ -58,6 +58,8 @@ This is also why [gaslighting](/playbook/gaslighting) aims at rung two. It tells
 The quickest way to find your rung is to ask what a camera would have caught.
 
 ::: try The camera test
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Take the event and write the version a camera would have recorded. No adjectives about mood and no motives: strike "dismissively", "coldly" and "deliberately". Only what a lens and a microphone would have captured.
 
 Then read both versions side by side.
@@ -92,7 +94,7 @@ Eleven things people offer as evidence. Name the rung before you tap.
 - "He rolled his eyes when I mentioned my promotion." || An observation. You saw it yourself, but it's only one instance.
 - "He's jealous of my career." || An inference. It may be built on the eye-roll, but what else would show it?
 - "The room went cold when I walked in." || A feeling. What did people actually do? Stop talking? Leave? That would be an observation.
-- A bank statement showing six hundred withdrawn the week she said she was broke. || A record. It's checkable, dated, and very hard to argue with.
+- A bank statement showing six hundred withdrawn the week she said she was broke. || A record. It's dated, it exists outside anyone's head, and it's very hard to argue with.
 - "My sister saw him grab my arm at the party." || A second observation, which works almost like a record. Her memory rebuilds too, but two memories that agree are much harder to dispute.
 - "She's been distant for a month." || An inference dressed up as an observation. What did she actually do? Cancel three plans? Stop asking about your day? Those are observations.
 - You're certain what he did, and you're about to say it to his face. What do you ask yourself first? || Which rung is this on: a record, something I saw, something I concluded, or something I felt? Then say it from the highest rung you have.
@@ -122,7 +124,7 @@ She texts Ben. Ben replies, "at least twice, it was a bit much."
 
 Tyler goes quiet, then apologises. His new manager was at the party, and he'd been nervous and pedantic all night. He says he'll keep his corrections to himself.
 
-Hannah puts the date in her notes app, under "Ben's birthday", with the camera version underneath.
+Hannah puts the date in her notes app, under "Ben's birthday", with the camera version underneath. In a month she'll look at whether the corrections have stopped.
 :::
 
 ::: bridge longafter:what-to-document-and-how
@@ -130,6 +132,8 @@ If what you're weighing is serious enough that the record rung matters, [What to
 :::
 
 ::: try Try it tonight
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Take the thing you're most sure about this week and write it as four short lines, one per rung: record, observation, inference, feeling. Leave a rung blank if you have nothing for it. The blank lines are the most useful part, because they tell you what you'd need before you could be sure. It takes about four minutes.
 :::
 
@@ -219,7 +223,7 @@ Noor doesn't argue with Tash about it. She shows the form to her roommate, then 
 
 You might be, if the pattern appeared after one event sent you searching the past for matches. That's building a pattern backwards, and everyone does it. The check is simple: would you have listed those moments last week, before this happened? If not, you may have built the pattern rather than found it.
 
-Once something happens, a search runs automatically. *Has he done this before?* And the archive obliges. It always obliges. It hands back six half-remembered moments across nine years, all recoloured by today. Memory is a very cooperative witness. Ask it for six examples and it'll find eight, two of which happened to someone on a podcast.
+Once something happens, a search runs automatically. *Has he done this before?* And the archive obliges. It always obliges. It hands back six half-remembered moments across nine years, all recoloured by today. Memory is a very cooperative witness. Ask it for six examples and it'll find eight.
 
 That doesn't establish a pattern. It establishes that you searched.
 
@@ -260,6 +264,8 @@ If you're filling in the form about yourself, [Your own file](/repair/your-own-f
 :::
 
 ::: try Fill in the form
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Take your current concern and fill in the four blanks on paper: *___ times*, over *___ months*, *growing / stable / shrinking*, and when I named it, *___*. Count from messages or a diary rather than from feel. If the last blank stays empty because you've never named it, that's your answer for now, and movement four, starting with [The naming test](ch:the-naming-test), is where you go next.
 :::
 
@@ -318,7 +324,7 @@ Here's one person's week, read through two lenses.
 Notice that **every square is filled.** Warmth and coldness, apology and silence, attention and inattention: all six confirm. A theory that every possible fact confirms has stopped being tested and started being decorated.
 :::
 
-At this point the man could sit perfectly still in a chair all weekend, and that would go in the folder too, under [stonewalling](/playbook/stonewalling).
+Even sitting quietly in a chair all weekend would go in the folder, under [stonewalling](/playbook/stonewalling).
 
 ## What is confirmation bias?
 
@@ -364,19 +370,19 @@ The acquittals column takes things like these, whenever they happen:
 - A time they accepted a "no" without charging for it.
 - A time you were wrong about them.
 
-If weeks pass and the right-hand column stays empty while you're honestly watching for it, that's a finding. It's a stronger one than any single entry on the left, because you were looking.
+If weeks pass and the right-hand column stays empty while you're honestly looking for it, that's a finding. It's a stronger one than any single entry on the left, because you were looking.
 
-Fairness to them is a side effect. The real reason is what the file can tell you. A file holding only hits can't tell a manipulator from an ordinary person you've been watching closely, because it would look the same in both cases. The acquittals column is what lets the file say anything at all.
+Fairness to them is a side effect. The real reason is what the file can tell you. A file holding only hits can't tell a manipulator from an ordinary person you've come to suspect, because it would look the same in both cases. The acquittals column is what lets the file say anything at all.
 
 ## Two tells that the file has taken over
 
 **Nothing is ever in their favour.** Every new fact strengthens the case and none weakens it. Real evidence about real people doesn't behave like that. Real people are inconsistent.
 
-**You're fetching rather than noticing.** There's a difference between things arriving and you going out to get them. Re-reading old messages, checking, comparing timelines, scrolling back to 2019 at 1am. That's fetching, and fetching always succeeds. So does typing "is my husband secretly" into a search bar, and most of us have typed some version of it. The autocomplete has never once replied "probably not, go to bed."
+**You're fetching rather than noticing.** There's a difference between things arriving and you going out to get them. Re-reading old messages, checking, comparing timelines, scrolling back to 2019 at 1am. That's fetching, and fetching always succeeds. So does typing "is my husband secretly" into a search bar, and most of us have typed some version of it.
 
 ## Am I being paranoid about my partner?
 
-Ask whether your file has a second column. If every single thing they do, warm or cold, counts against them, your folder is probably running itself. If you have specific, dated things they did, and the kind things you noticed haven't cancelled them, you may simply be right. Count both, then check what happened when you named it.
+Ask whether your file has a second column. If every single thing they do, warm or cold, counts against them, your folder is probably running itself. If you have specific, dated things they did, and the kind things you noticed haven't cancelled them, you may simply be right. Count both, then look at what happened when you named it.
 
 ## The honest complication
 
@@ -405,7 +411,9 @@ Before you tap, decide where each entry goes, or whether the file is rigged.
 :::
 
 ::: try Try it this week
-Open a note with two columns, Against and For. For seven days, add an entry only when something arrives on its own: no scrolling back, no checking. At the end of the week, count each column. If the For column is empty, ask yourself honestly whether you were watching for it. Then decide what the count tells you.
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
+Open a note with two columns, Against and For. For seven days, add an entry only when something arrives on its own: no scrolling back, no checking. At the end of the week, count each column. If the For column is empty, ask yourself honestly whether you were looking for it. Then decide what the count tells you.
 :::
 
 A two-column file tells you what happened. It doesn't tell you why. For any single thing that bothers you, the next step is to produce more than one explanation for it, and [The discipline of three explanations](ch:the-discipline-of-three-explanations) is the drill.
@@ -497,7 +505,7 @@ Without looking back up, can you say the whole drill?
 - Hostile || She's sidelining you, and the promotion has already been decided.
 - Neutral || Your slot clashes with a client call that keeps moving, and your colleague's slot doesn't.
 - You or the situation || You're anxious about the promotion, so every calendar change reads as a verdict. Or you turned down the alternative time she offered, and forgot.
-- What would tell them apart? || Ask for a fixed slot and see whether it holds. Check whether other people's meetings moved too. Notice whether what she says in the meeting matches what she says about you to others.
+- What would tell them apart? || Ask for a fixed slot and see whether it holds. Find out whether other people's meetings moved too. Notice whether what she says in the meeting matches what she says about you to others.
 :::
 
 If the place you keep running this drill about is your job, [Weighing a boss](ch:weighing-a-boss) has the rest.
@@ -529,7 +537,7 @@ Dev is hurt, and the word "exhausting" keeps replaying while he stares at his sa
 
 His hostile explanation is that Kayla is driving a wedge between him and Jamal. The neutral one is that Jamal said it, and Kayla is passing it on because she cares. The third is that Jamal said something milder, and it grew on the way home. What would tell them apart? Asking Jamal, and finding out whether Kayla has done this before.
 
-She has. Last year it was his sister, supposedly calling Dev "a lot" at Christmas. Dev never checked. He remembers how quickly he believed it then, because it sounded like the very thing he feared people thought of him, and believing it fast says nothing about how trusting he is.
+She has. Last year it was his sister, supposedly calling Dev "a lot" at Christmas. Dev never asked. He remembers how quickly he believed it then, because it sounded like the very thing he feared people thought of him, and believing it fast says nothing about how trusting he is.
 
 This time he asks Jamal. Jamal is baffled. He wasn't at that party. He was at his grandmother's eightieth, and there are photos.
 
@@ -555,7 +563,9 @@ If you're frightened for your safety, don't generate explanations. Leave, and go
 :::
 
 ::: try Try it once today
-Pick one thing someone did this week that bothered you. Set a timer for ninety seconds and write the four lines: hostile, neutral, you or the situation, and what would tell them apart. Don't decide anything yet. Then do one small, safe thing from the fourth line, such as checking a date or asking one plain question.
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
+Pick one thing someone did this week that bothered you. Set a timer for ninety seconds and write the four lines: hostile, neutral, you or the situation, and what would tell them apart. Don't decide anything yet. Then do one small, safe thing from the fourth line, such as confirming a date with someone who was there, or asking one plain question.
 :::
 
 When you run the drill honestly, the neutral explanation wins more often than you'd guess, and it's usually something very dull. [The boring explanations](ch:the-boring-explanations) counts down the most common ones.

@@ -169,6 +169,8 @@ Gary already has the original. He calls his son, and for the first time in month
 If you apologised for things you couldn't remember agreeing to, you were keeping the peace under a doubt someone else had planted, and that doubt was never yours to carry.
 
 ::: try Try it this week
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Next time a memory dispute comes up, write it down the same day, privately: the date, the words as close as you can get them, who was there. Add one line for how it ended. After four or five entries, read them back and ask two questions. Which way did the corrections fall? And what happened when a record came up? It takes about three minutes an entry.
 :::
 
@@ -249,7 +251,7 @@ If you're thinking of recording someone yourself, the rules on recording people 
 
 ## How to tell if a screenshot is fake
 
-Mostly you can't tell by looking, so stop squinting at fonts. Check the source. Ask to see the conversation on the original phone, scrolled up and down. Compare it with your own copy of the thread if you were in it. Check that names, times and dates fit what you know. If someone won't show the original, weigh the screenshot as a rumour with a picture attached.
+Mostly you can't tell by looking, so stop squinting at fonts. Find the source. Ask to see the conversation on the original phone, scrolled up and down. Compare it with your own copy of the thread if you were in it. See whether names, times and dates fit what you know. If someone won't show the original, weigh the screenshot as a rumour with a picture attached.
 
 A wrong font or an impossible timestamp will catch a lazy fake. A careful one won't have either.
 
@@ -265,7 +267,7 @@ That's the face-reading problem from [Can you tell when someone is lying?](ch:ca
 
 Fakes have a second cost, and it may be the bigger one. Once everyone knows fakes are possible, anyone caught on a real recording can say it's fake. In 2019 the law professors Bobby Chesney and Danielle Citron called this the liar's dividend. The more people learn about deepfakes, the more believable "that's a deepfake" becomes as a denial.
 
-In a relationship it sounds like "you could have faked that", said about a text you've had for months. It's the newest form of "that never happened", and [I don't remember it that way](ch:i-dont-remember-it-that-way) shows how to tell it from honest doubt. Watch what happens to the record. An honest person asks to see the original. A person cashing the liar's dividend wants the record thrown out.
+In a relationship it sounds like "you could have faked that", said about a text you've had for months. It's the newest form of "that never happened", and [I don't remember it that way](ch:i-dont-remember-it-that-way) shows how to tell it from honest doubt. Notice what happens to the record. An honest person asks to see the original. A person cashing the liar's dividend wants the record thrown out.
 
 ::: bridge loop:synthetic-evidence
 [Synthetic evidence](/loop/synthetic-evidence) in The Loop goes further into the liar's dividend, and why getting better at spotting fakes won't fix it.
@@ -315,6 +317,8 @@ If someone is threatening to post or send images or recordings of you, real or f
 :::
 
 ::: try Try it on the next screenshot
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Take the last screenshot someone sent you about another person. On a scrap of paper, write the four edges and the hand, and next to each one, what you actually know. If most of the list says "no idea", you're holding a fragment, so treat it like one. If it matters, ask for the whole thread. It takes about two minutes.
 :::
 
@@ -383,11 +387,11 @@ Some signs that a story is being positioned for you:
 - Asking for specifics gets you more *adjectives*.
 - You're asked early to take a side, or to change how you treat someone.
 - The teller gains from your conclusion: your loyalty, your distance from a third person, your agreement that they were wronged.
-- You're asked not to check.
+- You're asked not to ask the person it's about.
 
 That last one is the strongest. An honest account can survive you talking to the other person. A shaped one usually can't, and will explain in advance why you shouldn't. When the story comes with a job for you, such as passing on a message, reporting back, or cooling things off with someone, the Pattern Decoder calls that [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment).
 
-There's one big exception. If the story is about someone being hurt or frightened, "please don't tell him I told you" may be about safety. Then you keep the confidence, and you don't go and check with the person they're afraid of.
+There's one big exception. If the story is about someone being hurt or frightened, "please don't tell him I told you" may be about safety. Then you keep the confidence, and you don't go and ask the person they're afraid of.
 
 ::: warn The inversion: read this before using the chapter
 **Survivor accounts are frequently the only evidence that exists.**
@@ -399,11 +403,11 @@ If someone uses this chapter to wave away an account of abuse as "just hearsay",
 
 ## Should I believe what people tell me about my partner?
 
-Believe it provisionally, in proportion to who actually saw it and what the teller gains from your reaction. Ask for the words, the date and what came before. Check what you can without spying. An honest account survives you hearing the other side. And if the story involves someone's safety, act protectively first and weigh it afterwards.
+Believe it provisionally, in proportion to who actually saw it and what the teller gains from your reaction. Ask for the words, the date and what came before. Use only what you can learn without spying. An honest account survives you hearing the other side. And if the story involves someone's safety, act protectively first and weigh it afterwards.
 
 ## How to weigh an account without discounting it
 
-Demanding proof won't do it, because the truest accounts often have none. Watch for the qualities that track truthfulness.
+Demanding proof won't do it, because the truest accounts often have none. Look for the qualities that track truthfulness.
 
 - **Specificity.** Real accounts contain odd, unhelpful, undramatic detail: the wrong day of the week, what was on the counter. Constructed accounts tend to be smoother and more thematic.
 - **Consistency without rigidity.** Truthful retellings vary in wording and detail while holding the core. A word-perfect repetition is as notable as a contradictory one.
@@ -421,7 +425,7 @@ Before you tap, name what happened to the story on the way to you.
 - Your sister calls, already furious, with a story about your best friend's husband. What do you ask yourself first? || Who actually saw this, and what do they want me to do with it?
 - Your friend tells you the story with more outrage and a better ending than he told his mother. || Audience shaping. He knows what you'll find convincing.
 - In everybody's version of the office feud, the person telling it was being perfectly reasonable. || Role stabilisation. Every narrator is reasonable, from where they stand.
-- "I'm only telling you because I care. Don't ask her about it, she'll only lie." || Shaped, and asked not to check, which is the strongest sign. The exception is a story about someone being hurt, where secrecy may be about safety.
+- "I'm only telling you because I care. Don't ask her about it, she'll only lie." || Shaped, and asked not to ask her, which is the strongest sign. The exception is a story about someone being hurt, where secrecy may be about safety.
 :::
 
 ## The questions to ask the messenger
@@ -485,6 +489,8 @@ When you pass something on, never tell it as though you were there. Say whether 
 If you've got two people telling you opposite stories about each other, each casting themselves as the one wronged, [When you both say victim](ch:when-you-both-say-victim) has the test that usually separates them.
 
 ::: try Try it next time someone tells you something
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Before you react, ask one question: "Did you see that yourself?" If not, ask who did. Then write one line in your notes: what you were told, who told you, and whether they saw it. Label it secondhand. It takes about a minute, and it stops you passing it on as if you'd been there.
 :::
 

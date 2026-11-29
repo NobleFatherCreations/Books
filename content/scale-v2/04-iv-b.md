@@ -12,7 +12,7 @@ Picture a stage. Personality plays the same show to a full house and an empty on
 
 ## Why are they nice to everyone except me?
 
-Sometimes because you're the person they're closest to, and closeness wears down everyone's manners. Sometimes because you're the person they've chosen to aim at. Check who else gets it. Worse with everyone close is about intimacy. Worse only with you, only in private, and gone the moment someone walks in, is targeting.
+Sometimes because you're the person they're closest to, and closeness wears down everyone's manners. Sometimes because you're the person they've chosen to aim at. Notice who else gets it. Worse with everyone close is about intimacy. Worse only with you, only in private, and gone the moment someone walks in, is targeting.
 
 ## Personality is the same show every night
 
@@ -54,13 +54,13 @@ You need all three. One friend saying "he's lovely with me" answers the first qu
 
 ## Is it me, or are they like this with everyone?
 
-Check before you decide, and check in specifics. Think of how they treat a waiter, a colleague, a sibling and an old friend. The same with all of them means it's their personality. Worse with the close ones means intimacy. If it's only you, and only when nobody's watching, take it seriously, and keep reading.
+Look before you decide, and look in specifics. Think of how they treat a waiter, a colleague, a sibling and an old friend. The same with all of them means it's their personality. Worse with the close ones means intimacy. If it's only you, and only when nobody's watching, take it seriously, and keep reading.
 
 ## What if everyone is difficult with me?
 
 Then turn the test around. If every partner, roommate, boss and friend has turned out to be the problem, the audience test points at the one person who was at every one of those dinners. That might be bad luck, or a detector tuned to one kind of person. It might be you. [Am I the one doing it?](ch:am-i-the-one-doing-it) checks.
 
-Two honest footnotes. A detector set by an old relationship can keep choosing the same kind of person, and [Your detector has a history](ch:your-detector-has-a-history) is about that. And people who have been treated badly for years sometimes find it everywhere afterwards, which is a reason to check. Being treated badly more than once doesn't mean you caused it, and it's no verdict on you.
+Two honest footnotes. A detector set by an old relationship can keep choosing the same kind of person, and [Your detector has a history](ch:your-detector-has-a-history) is about that. And people who have been treated badly for years sometimes find it everywhere afterwards, which is a reason to look twice. Being treated badly more than once doesn't mean you caused it, and it's no verdict on you.
 
 ## How to gather this without building a surveillance operation
 
@@ -106,9 +106,9 @@ Cover the answers. Personality, intimacy or targeting?
 - He mocks your accent at home, and goes quiet mid-sentence when his sister walks in. || That's targeting. A behaviour that pauses when observed can be controlled.
 - Everyone you've dated for ten years has "turned out" cold with you and only you. || Turn the test around. You're the common factor, so [check the mirror](ch:am-i-the-one-doing-it) before the verdict.
 - He's snappish with you, his mother and his best friend, and polite with everyone else. Witnesses make no difference. || That's intimacy. Closeness wears down his manners. Worth raising, and a different problem from targeting.
-- Charming at the party, cold the moment the car doors shut. What do you ask yourself? || Would this still be happening if someone walked in right now? Then check the other two columns.
+- Charming at the party, cold the moment the car doors shut. What do you ask yourself? || Would this still be happening if someone walked in right now? Then look at the other two columns.
 - She's sharp with you, the store clerk, her boss and her own brother, in public and in private. || That's personality. It's unpleasant, maybe, but the same show for every audience.
-- She's short with you only when you ask her for help with money. || Look at stakes. It appears where you ask for something, which is worth watching over time.
+- She's short with you only when you ask her for help with money. || Look at stakes. It appears where you ask for something, which is worth noticing over time.
 - She's warm to you at dinner parties and silent and cold the moment the front door closes. With her friends she's warm all the time. || That's targeting. It's only you, and only when unwatched.
 :::
 
@@ -125,6 +125,8 @@ If the place you're weighing is a job, with a manager who is charming in the all
 :::
 
 ::: try Try it tonight
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Draw three columns on paper: in public, in private, with other people. In each, write one recent, specific example of how they treat you or others. If a column is blank, don't go hunting. Just notice for the next month, and fill it in from ordinary life.
 :::
 
@@ -136,6 +138,14 @@ question: Why does the same comment feel so different coming from my boss, my la
 seo: Power imbalance in relationships: how it changes words
 short: Power is who can take what from whom, and any power imbalance in relationships changes what words mean. The same sentence from a friend and from someone who controls your money, home, job or visa is not the same sentence, because refusing costs different amounts. Before judging the words, map what each of you could take from the other.
 ---
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
+::: warn When the power is a threat
+If the person who holds power over you has threatened to use it, or has only hinted at it, don't weigh their words for tone.
+
+That covers threats to out you, to cut off the care or help you depend on, to report or endanger your immigration status, to cut off your money, to take the children or turn them against you, and to take your home or job. Many of these are what the Decoder calls [a legal or administrative threat](/playbook/legal-administrative-threats). Any of them is a reason to get help, not to test. Go to [When weighing stops](ch:when-weighing-stops), and find the domestic abuse service where you live through [Find help](/longafter/find-help).
+:::
+
 Write one sentence on an index card:
 
 *"No pressure, but it would really help me out if you could do Saturday."*
@@ -169,7 +179,7 @@ Refusing has a price, and the price depends on what the speaker can do to you. A
 
 ## Map it before you judge the words
 
-Most people never do this out loud. It takes fifteen seconds, and the person with less power has usually done it already, twice, in the shower.
+Most people never do this out loud, and the person with less power has usually done it already, twice, in the shower. Keep the five questions in your head, or somewhere the other person can't see.
 
 - What can they take away from me?
 - What can I take away from them?
@@ -192,15 +202,15 @@ Add the quiet ones too, because they're easy to miss: whose name is on the lease
 
 ## The view from the top is worse
 
-People with more power tend to see it less, and this isn't only a moral failing. It shows up in research.
+People with more power tend to see it less.
 
-In a 2003 review in *Psychological Review*, the psychologists Dacher Keltner, Deborah Gruenfeld and Cameron Anderson set out a theory, built from many studies, of how power changes people. Having less power, they argued, makes people more alert to threat and more attentive to the people above them, and more guarded. Having more power makes people quicker to act on impulse and less attentive to what others think and want.
+In a 2003 review in *Psychological Review*, the psychologists Dacher Keltner, Deborah Gruenfeld and Cameron Anderson argued that having less power makes people more alert to threat and to the people above them, while having more makes people less attentive to what others think and want.
 
-So the person with less power has usually drawn the map already. The person with more often hasn't noticed there's a map.
+So the person with less power has usually drawn the map already. The person with more may not have noticed there's a map, and a person who is fully aware of it and does it anyway is making a choice.
 
 ## Can I really say no to my boss?
 
-On paper, often yes. In practice, it depends on what a no would cost you, and you're the best judge of that. If refusing would cost you shifts, a reference or the next contract, the request is working as an instruction, however politely it was put. Treat it as one, and keep a dated note of what was asked. If you said yes before because a no would have cost too much, that was an accurate reading of the price, and it was never a weakness.
+On paper, often yes. In practice, it depends on what a no would cost you, and you're the best judge of that. If refusing would cost you shifts, a reference or the next contract, the request is working as an instruction, however politely it was put. Treat it as one, and keep a dated note of what was asked. If you said yes before because a no would have cost too much, that was an accurate reading of the price. You were counting correctly.
 
 [Weighing a boss](ch:weighing-a-boss) separates a bad manager from a coercive one.
 
@@ -214,17 +224,13 @@ Not on its own. One partner earning more is common and can be completely fine. I
 
 If the honest answer frightens you, the Decoder's page on [financial control](/playbook/financial-control) describes the pattern, and [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) comes before any experiment.
 
-::: warn When the power is a threat
-If the person who holds power over you has threatened to use it (your visa, your children, your home, your job), don't weigh their words for tone. A threat about what someone controls is [a legal or administrative threat](/playbook/legal-administrative-threats), and it's a reason to get help, not to test. Go to [When weighing stops](ch:when-weighing-stops), and find the domestic abuse service where you live through [Find help](/longafter/find-help).
-:::
-
 ## Run the map in both directions
 
 This is the half readers skip. A map that only ever raises the bar for the people above you is just a way of collecting grievances.
 
 You hold power somewhere. Over a report at work, a student, a younger sibling, a client, a renter in your spare room, a partner who depends on your income, a child. In those relationships your ordinary behaviour lands with the same amplification. Your bad mood is a passing weather event to you, and the permanent climate to them. Your casual preference is an instruction. Your "I'm fine" is something they'll spend two days decoding.
 
-Someone is weighing you with this chapter right now. They've already worked out what you could take from them. You may not have noticed you were holding it. Finding that out can sting, and it doesn't make you cruel.
+Anyone with less power than you is probably watching you closely, and has already worked out what you could take from them. You may not have noticed you were holding it. Finding that out can sting, and it doesn't make you cruel. What you do next is the part that counts.
 
 ::: scene
 *Made up, but you've met these people.*
@@ -252,9 +258,9 @@ Cover the answers. What has power turned each sentence into?
 - Your manager: "Totally up to you whether you come to the Saturday training." || A request on paper, an instruction in practice, if skipping it would show on your review.
 - A roommate, asking about the dishes for the third time. || Still a request. Annoying, but neither of you holds anything over the other.
 - Your landlord, asking a third time whether you'd "consider" the higher rent early. || Persistence from someone who controls your home. The third ask is pressure.
-- A partner who holds all the money goes quiet after you buy a coat. || Silence you have to decode, from someone who controls what you need. Watch what happens to the money next.
+- A partner who holds all the money goes quiet after you buy a coat. || Silence you have to decode, from someone who controls what you need. Notice what happens to the money next.
 - Your roommate pays the rent on time and asks you, for the second time, to keep the noise down after eleven. You want to wave it off. What do you ask yourself? || What would a no cost here, and who would pay it? Here, nobody holds much over anybody. It's a request, and a fair one.
-- The principal, joking to new staff that "nobody here goes home before six". || Policy, wearing a joke. Watch who leaves at five.
+- The principal, joking to new staff that "nobody here goes home before six". || Policy, wearing a joke. Notice who leaves at five.
 - You, texting your intern at 10pm: "only if you're free!" || A request from you, an instruction to them. Run the map on yourself.
 :::
 
@@ -273,6 +279,8 @@ A controlling person can claim the power map backwards: "You have all the power 
 :::
 
 ::: try Try it today
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Take the sentence that's bothering you. Write who said it and answer the five map questions in one line each. Then reread the sentence as if a friend with nothing over you had said it. If your reaction drops, the weight came from power. You're allowed to count it.
 :::
 
@@ -288,13 +296,19 @@ question: Are they being rude or cold on purpose, or do they just do things diff
 seo: Rude or just different? When it's not a red flag at all
 short: Red flag or just different? Many things that feel like red flags are different norms: how direct people are, how much shows on their face, reply speed, apologies and money. Culture, neurotype, class, generation and language all set them. Ask about their usual way first, then check the aftermath. Difference never excuses control.
 ---
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
+::: warn Read this first
+Difference is a doubt tool, built for honest confusion. If you're afraid of someone, stop translating and go to [When weighing stops](ch:when-weighing-stops). And if someone hands you this chapter to explain away what they did to you, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+:::
+
 You carry a rulebook for how people are supposed to behave. You never signed it, nobody showed it to you, and you enforce it like a nightclub bouncer.
 
 Your family wrote most of it. Your region, your class, your generation, your neurology and your first language added chapters. It has never once been checked by anyone outside the building. And because it's the only one you've lived inside, it feels like a plain description of normal, which is exactly why anyone breaking it seems to be doing it on purpose.
 
 If you've ever carried a hurt for days over a silence that turned out to be a habit, you weren't foolish. You were reading with the only rulebook you had.
 
-So this chapter is a phrasebook. Behaviour has dialects, and a lot of what reads as cold, rude or evasive is someone speaking theirs.
+So this chapter is a phrasebook. Behaviour has dialects, and a lot of what reads as cold, rude or evasive is someone speaking theirs. The aim is one extra question, not doubting what you felt.
 
 ## Is it a red flag or just a difference?
 
@@ -304,21 +318,21 @@ A lot of false positives are misread *norms*. ([The two errors](ch:the-two-error
 
 ## The phrasebook
 
-Read across. The left column is what you saw. The right column is what to ask before you decide what it meant.
+Read across. The left column is what you saw, and how it can read. The right column is what to ask before you decide what it meant.
 
 ::: compare The translation table
-| What you saw | How it can read | What it may be | The question to ask |
-|---|---|---|---|
-| Says the hard thing straight away | Brutal, aggressive | In plenty of families and cultures, directness is respect: you tell the truth to people you take seriously | "Is that a decision, or are you thinking out loud?" |
-| Hints, softens, never says a flat no | Evasive, manipulative | In many cultures a flat no is rude, and the no lives in the hint | "If this were a no, would you tell me straight out?" |
-| A flat face and voice | Cold, hiding something | Common in many autistic people, and in people raised in undemonstrative homes | "I can't tell how you feel about this. Can you say?" |
-| Little eye contact | Shifty, lying | Respect in some cultures, comfort for many autistic people, shyness for others | None. Eye contact tells you nothing about honesty |
-| Answers the question you asked, not the one you meant | Obtuse, dodging | Literal processing, common in autistic people and in anyone speaking a second language | Ask the question you actually mean |
-| Short, blunt messages | Rude, annoyed | A second language, where softeners ("would you possibly mind") are the hardest part to learn | "Are we okay?" once, then believe the answer |
-| Replies two days later | Punishing you | A different generation or a different life, where messages are more like letters than conversation | "Is two days normal for you, or was it this message?" |
-| Talks over you, loudly, at dinner | Aggressive, dismissive | In plenty of families, overlapping talk is enthusiasm and silence would be the insult | "Do you want me to fight for the floor, or wait?" |
-| Never says thank you for small things, or says it constantly | Arrogant, or fake | Gratitude and apology norms vary hugely; in some homes you only thank guests | "Does thanking you feel formal to you?" |
-| Keeps score of every penny, or never notices the bill | Tight and controlling, or careless and using you | Money habits are class and family habits. Growing up with little or with plenty both leave marks | "How did money work in your house?" |
+| What you saw, and how it can read | What it may be | The question to ask |
+|---|---|---|
+| Says the hard thing straight away. Can read as brutal, aggressive | In plenty of families and cultures, directness is respect: you tell the truth to people you take seriously | "Is that a decision, or are you thinking out loud?" |
+| Hints, softens, never says a flat no. Can read as evasive, manipulative | In many cultures a flat no is rude, and the no lives in the hint | "If this were a no, would you tell me straight out?" |
+| A flat face and voice. Can read as cold, hiding something | Common in many autistic people, and in people raised in undemonstrative homes | "I can't tell how you feel about this. Can you say?" |
+| Little eye contact. Can read as shifty, lying | Respect in some cultures, comfort for many autistic people, shyness for others | None. Eye contact tells you nothing about honesty |
+| Answers the question you asked, not the one you meant. Can read as obtuse, dodging | Literal processing, common in autistic people and in anyone speaking a second language | Ask the question you actually mean |
+| Short, blunt messages. Can read as rude, annoyed | A second language, where softeners ("would you possibly mind") are the hardest part to learn | "Are we okay?" once, then watch the next few weeks (one good answer isn't proof, because controlling partners adapt convincingly) |
+| Replies two days later. Can read as punishing you | A different generation or a different life, where messages are more like letters than conversation | "Is two days normal for you, or was it this message?" |
+| Talks over you, loudly, at dinner. Can read as aggressive, dismissive | In plenty of families, overlapping talk is enthusiasm and silence would be the insult | "Do you want me to fight for the floor, or wait?" |
+| Never says thank you for small things, or says it constantly. Can read as arrogant, or fake | Gratitude and apology norms vary hugely; in some homes you only thank guests | "Does thanking you feel formal to you?" |
+| Keeps score of every penny, or never notices the bill. Can read as tight and controlling, or careless and using you | Money habits are class and family habits. Growing up with little or with plenty both leave marks. Not if the money is controlled, hidden or used to punish: that is [financial control](/playbook/financial-control) | "How did money work in your house?" |
 :::
 
 Two rows need a note. Eye contact gets treated as a lie detector and it has never worked; [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying) has the research. And text style differs so much by age that it gets its own chapter, [Reading a text message](ch:reading-a-text-message).
@@ -339,7 +353,9 @@ The question that catches this: **does my read depend on an unstated assumption 
 
 Ask about the usual, before the incident, and without accusation. "Do you usually take a while to reply, or was this about my message?" "When you say it like that, do you mean it as a decision or as thinking out loud?"
 
-Many norm mismatches dissolve on contact with a direct question, which is one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks. Each person privately concludes the other is doing something to them, and two decent people spend a decade building cases against each other over a period and a missing thank-you. If you ended something over a mismatch like that, you were guarding against a hurt that felt real, and that's easy to understand.
+Many norm mismatches dissolve on contact with a direct question, which is one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks. Each person privately concludes the other is doing something to them, and two decent people spend a decade building cases against each other over a late reply and a missing thank-you.
+
+If you ended something over a mismatch like that, you were guarding against a hurt that felt real. If you left because you were afraid, that was not a mismatch.
 
 Apologies are a good example. How often people say sorry, and for what, is a family norm. Someone raised without the word may sound arrogant to someone raised with it after every sentence. A [non-apology](/playbook/non-apology-apologies) that puts the fault in your feelings is a different thing, and it shows up in any dialect.
 
@@ -375,8 +391,6 @@ Cultural, generational or neurological framing doesn't neutralise a harmful act.
 The line is the one from [The gradient](ch:the-gradient): does this **differ from your expectations**, or does it **reduce the moves available to you**? Difference is difference. Control is control in any dialect, and no tradition, diagnosis or generation converts one into the other.
 :::
 
-Difference is a doubt tool, built for honest confusion. If you're afraid of someone, stop translating and go to [When weighing stops](ch:when-weighing-stops). And if someone hands you this chapter to explain away what they did to you, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
-
 ## Sort it: difference or control
 
 Cover the answers, then decide.
@@ -388,10 +402,12 @@ Cover the answers, then decide.
 - His family talks over each other at dinner and you leave feeling shouted at. || Probably difference. Ask how he'd like you to join in.
 - Your new colleague's emails have no greeting and no sign-off, and you've decided she dislikes you. What do you ask yourself? || What rule did I assume she was breaking? Then ask her about her usual, once.
 - "In my family, partners don't see friends without asking first." || A rule about your life. Difference describes their own behaviour. A rule governs yours. [A boundary or a rule](ch:a-boundary-or-a-rule) sorts it.
-- He's flat when you share good news. || Can't tell yet. Ask about the norm, then watch the aftermath.
+- He's flat when you share good news. || Can't tell yet. Ask about the norm, then notice the aftermath.
 :::
 
 ::: try Try it this week
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Pick the behaviour of theirs that bothers you most. Write down the rule you assumed they were breaking, in one line, as if it were a law ("People who love you reply within a day"). Then ask them about the norm, not the incident, once, and without the case notes.
 :::
 
@@ -453,7 +469,7 @@ Then ask five questions of the drawing. They do more work than any amount of sen
 2. **Who audits?** Is anyone outside allowed to look, and do they publish what they find?
 3. **Who can remove the people at the top, and has it ever happened?**
 4. **What is disclosed without being asked?** Voluntary transparency is expensive, which is why it means something.
-5. **What happens to people who raise things?** If I could ask only one, I'd ask this. Follow the last three people who complained.
+5. **What happens to people who raise things?** If I could ask only one, I'd ask this. Find out what happened to the last three people who complained.
 
 Then trace your own complaint through the chart.
 
@@ -592,7 +608,7 @@ Four questions. Answer each one about both of you, with recent, specific example
 
 **3. Who can say no?** Whose no is absorbed, and whose no gets charged for, in silence, money, access or a story told to others? [The cost of "no"](ch:the-cost-of-no) has the price list.
 
-**4. Who tells the story afterwards?** Who reaches friends, family, the counsellor or the police first with a version? Who keeps the photos? Who apologises, and who accepts the apology as a confession? Watch which of you is worried about being believed, and which is confident they will be.
+**4. Who tells the story afterwards?** Who reaches friends, family, the counsellor or the police first with a version? Who keeps the photos? Who apologises, and who accepts the apology as a confession? Notice which of you is worried about being believed, and which is confident they will be.
 
 Fear shows up as behaviour. Anyone can say "I'm scared of you." Fear you can see is adaptation: a person who is afraid of you changes what they do. If someone says they're afraid but still does whatever they like, whenever they like, while you're the one who stopped seeing your friends, the word "afraid" is doing a job. The reverse isn't a rule, though: some frightened people hide it well. If you're afraid, believe your own fear.
 
@@ -688,7 +704,7 @@ Cover the answers. What does the fear test tell you?
 - She shouted at him last night. He went out with his friends as planned, came home late and slept well. || A shout happened. Fear didn't. Look at the pattern, not the night.
 - He hasn't told her about his promotion yet. He's waiting for a good week. || Adapting in advance. That's the climate.
 - You're both saying "you're the abuser", and you want a fair way to tell. What do you ask yourself? || Which of us listens for the other's key? Then answer the other three questions about both of you.
-- After the argument, she called his mother before he'd left the room. || Who tells the story first. Note it, and watch whether it happens every time.
+- After the argument, she called his mother before he'd left the room. || Who tells the story first. Note it, and notice whether it happens every time.
 - They both yell, both apologise, and both still see their own friends and spend their own money. || Looks like two people with a conflict problem, not one controlling the other.
 - "I'm scared of you," he says, and checks her phone every night. || Claimed fear with no adaptation. The phone-checking is the finding.
 - She pushed past him when he stood in the doorway to stop her leaving the room. || Being blocked from leaving is a safety issue. Don't weigh it as a fair fight. Go to [When weighing stops](ch:when-weighing-stops).
@@ -699,6 +715,8 @@ A controlling partner can borrow every line of it. "I'm the one who's afraid of 
 :::
 
 ::: try Try it somewhere private
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Write the four questions on paper. Answer each one twice, once for you and once for them, with one recent, specific example each. Do it somewhere they can't read it, or keep it in your head. If the answers frighten you, stop there and use [Find help](/longafter/find-help).
 :::
 

@@ -14,7 +14,7 @@ When a cheap explanation fits the same facts, reach for it first. Once you've le
 
 ## Is it manipulation, or are they just tired?
 
-Usually they're tired, or distracted, or bad at hard conversations. Those causes are far more common than a plan, and they produce the same short replies, forgotten promises and vague answers. Check them first. Then watch what a boring fix does: rest, a clear request, a plain conversation. Tiredness improves with sleep. Whatever is left after a good night is worth weighing.
+Usually they're tired, or distracted, or bad at hard conversations. Those causes are far more common than a plan, and they produce the same short replies, forgotten promises and vague answers. Consider them first. Then notice what a boring fix does: rest, a clear request, a plain conversation. Tiredness improves with sleep. Whatever is left after a good night is worth weighing.
 
 ## The countdown
 
@@ -44,7 +44,7 @@ It might be pain, illness, hunger, a bad night, a new medication or a hangover n
 
 The message didn't send. The calendar didn't sync. They thought dinner was Thursday because you said Thursday, in a voice note, over a noisy blender. A surprising share of "he ignored me" turns out to be a message that never delivered and a train going through a tunnel.
 
-Logistics is the easiest cause to check, so check it before you diagnose a person.
+Logistics is the easiest cause to rule out, so rule it out before you diagnose a person.
 
 ### 4. Mismatched expectations
 
@@ -87,10 +87,12 @@ Boring causes respond to boring fixes. That's how you tell a real one from a tac
 |---|---|---|---|
 | Exhaustion | Raise it after they've slept, or after the bad week ends | It eases | Rested and relaxed, they do it anyway |
 | Didn't know it mattered | Say so, plainly, once | It changes, maybe clumsily | It continues, or you pay for asking |
-| Logistics | Check the calendar, the message, the signal | The facts line up | The facts never line up, and there's always a new glitch |
+| Logistics | Look at the calendar, the message you sent, the signal | The facts line up | The facts never line up, and there's always a new glitch |
 | Clumsy care | Say the apology didn't land | They try again | "I said sorry, what more do you want?" |
 | Their stress | Ask, then give it time | It lifts when the stress does | The stress ends and the behaviour stays |
 :::
+
+One easing isn't proof, because anyone can be careful for a week. Notice whether the change holds over the following weeks.
 
 A boring explanation used every time, for months, to cover the same thing has turned into a cover story that shows up every single time.
 
@@ -102,7 +104,7 @@ A few acts don't come in a cheap model. Tiredness doesn't install a tracking app
 
 ## Red flag or normal?
 
-Most annoying behaviour is normal: late replies, forgotten plans, a bad mood, a clumsy apology. It becomes a red flag when it shrinks your freedom, repeats after you've named it, or comes with a price for saying no. Check the boring causes first, then the pattern. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) explains the three categories.
+Most annoying behaviour is normal: late replies, forgotten plans, a bad mood, a clumsy apology. It becomes a red flag when it shrinks your freedom, repeats after you've named it, or comes with a price for saying no. Consider the boring causes first, then the pattern. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) explains the three categories.
 
 ## Is my partner manipulative or just bad at communicating?
 
@@ -116,7 +118,7 @@ If you treat exhaustion as strategy, you'll fight a war against someone who isn'
 
 You can lose good people this way. Think of the last person you wrote off over something small. Do you know how much they were sleeping that month?
 
-If you've done this, you were most likely hurt and trying to protect yourself, and wanting to protect yourself doesn't make you the villain of the story.
+If you've done this, hurt was most likely doing the steering, and noticing that now is enough. This chapter is about small things: if you left because you were afraid, that was not a mistake of this kind.
 
 ## The countdown, run for real
 
@@ -125,7 +127,7 @@ If you've done this, you were most likely hurt and trying to protect yourself, a
 
 Gabe's half of the rent is late for the third month running. Asha has started to wonder whether she's being tested, and the question follows her through the apartment like a held breath.
 
-On the bus she runs the countdown. He's been on night shifts since August, so exhaustion looks like the obvious cause. She hasn't checked the logistics yet.
+On the bus she runs the countdown. He's been on night shifts since August, so exhaustion looks like the obvious cause. She hasn't ruled out the logistics yet.
 
 So she tries the boring fix. "I need the rent by the first. Can we set up an automatic payment tonight?"
 
@@ -139,11 +141,11 @@ Asha feels the suspicion she's been carrying loosen, and a little embarrassed at
 Before you tap, name the likeliest boring cause and the fix you'd try. One of these has no boring version.
 
 ::: sort
-- He says he never got your message about Saturday. || Maybe logistics. Check that it was sent. If messages go missing four times a month, and only the awkward ones, that's no longer a technical glitch.
+- He says he never got your message about Saturday. || Maybe logistics. Look at whether it was sent. If messages go missing four times a month, and only the awkward ones, that's no longer a technical glitch.
 - She checks your location every evening "in case something's happened." || No boring explanation holds up here. Worry doesn't need daily [location tracking](/playbook/location-tracking). Weigh it as monitoring.
 - Your roommate never replaces the toilet paper. || Almost certainly thoughtlessness. Say it plainly, once. This one will outlive us all.
 - Something they did is bugging you, and you're already drafting the case against them. What do you ask yourself first? || What's the most boring reason this could have happened? Then try that reason's fix.
-- He apologised with "I'm sorry you took it that way." || It's either clumsy care or a non-apology. Tell him it didn't land, and watch what the second attempt looks like.
+- He apologised with "I'm sorry you took it that way." || It's either clumsy care or a non-apology. Tell him it didn't land, and notice what the second attempt looks like.
 - She's replied "ok" to everything since Tuesday, the week her dad went into the hospital. || Most likely her own stress. Ask how her dad is, and leave the "ok"s alone for now.
 - He snapped at you on his third night shift in a row. || Most likely exhaustion. Raise it after he's slept, and see whether he does it rested.
 :::
@@ -153,7 +155,9 @@ None of this applies if you're frightened of someone. Fear doesn't need a countd
 :::
 
 ::: try Try it on one thing tonight
-Take the thing that's bothering you and go down the countdown from ten to one. Tick every cause that could fit. Pick the likeliest, and choose its boring fix: a night's sleep, one plain sentence, a check of the calendar. Do it this week, and write down what changed. It takes about three minutes to plan.
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
+Take the thing that's bothering you and go down the countdown from ten to one. Tick every cause that could fit. Pick the likeliest, and choose its boring fix: a night's sleep, one plain sentence, a look at the calendar. Do it this week, and write down what changed. It takes about three minutes to plan.
 :::
 
 Even when the cause turns out to be boring, it still hurt. Whether that hurt counts if they didn't mean it is the next question, and [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap) answers it.
@@ -302,6 +306,8 @@ If you're frightened of someone, their intent is irrelevant to what you do next.
 :::
 
 ::: try The exercise
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Take your strongest accusation and rewrite it with every intent claim removed. Keep only box one and box two: the act and the effect. Read it back.
 
 Two things usually happen. It gets shorter, and it gets much harder to argue with. If it now feels *too weak*, if the sentence only lands with the motive attached, notice that. It may mean the act itself is smaller than the story around it. It may mean you need a pattern rather than an incident. Either is worth knowing before the conversation. It takes about five minutes.
@@ -325,11 +331,11 @@ People did better at recognising truths, about 61%, than lies, about 47%. Most o
 
 Two more findings from the same review close the obvious escape routes. Experts did no better than anyone else: police, judges and other professionals stayed under 55%. And knowing someone well didn't reliably rescue people either. People were slow to suspect anyone familiar.
 
-So if you've been reading his face for weeks, the face has told you roughly what a coin would have. Staring at it for weeks, waiting for it to give them away, wasn't foolish. It was the only tool anyone had ever handed you.
+So if you've been reading his face for weeks, the face has told you roughly what a coin would have. Staring at it for weeks, waiting for it to give them away, was using the only tool anyone had ever handed you.
 
 ## How to tell if someone is lying
 
-To tell if someone is lying, stop watching their face and start checking their story. Body language is close to useless for spotting lies. What helps is asking for specific, checkable detail, comparing their account with facts you already have, noticing whether the important parts change between tellings, and giving it time. Most lies come out later, through facts and other people.
+To tell if someone is lying, stop watching their face and start looking at what their story rests on. Body language is close to useless for spotting lies. What helps is asking for specific detail, comparing their account with facts you already have, noticing whether the important parts change between tellings, and giving it time. Most lies come out later, through facts and other people.
 
 ## Can you tell if someone is lying from their eyes?
 
@@ -348,7 +354,7 @@ Picture a face on a screen with the sound off. Every myth below depends on that 
 - **Myth:** Trained professionals can tell. / **True:** In the 2006 review, experts were no more accurate than students.
 :::
 
-If you can tell your partner is lying because he touches his nose, the research has bad news for you, and good news for anyone who touches their nose because of hay fever.
+If you've been sure your partner was lying because he touches his nose, the research says that sign doesn't work.
 
 ## What actually works
 
@@ -376,7 +382,7 @@ Those are interview techniques tested in labs. Your kitchen is not a police stat
 
 If the person is someone you're afraid of, skip this move and read [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) first.
 
-The kitchen version is one natural question for a specific, checkable detail. *Who else was there? Which place was it?* Honest people usually answer easily. If you get vagueness or irritation in reply to an easy, specific question, make a note of it in pencil.
+The kitchen version is one natural question for a specific detail. *Who else was there? Which place was it?* Honest people usually answer easily. If you get vagueness or irritation in reply to an easy, specific question, make a note of it in pencil.
 
 ### Move three: watch the story over time
 
@@ -400,9 +406,9 @@ If the person exists only on your screen, checkable facts matter even more. Some
 
 ## Is my partner lying about cheating? How to tell
 
-You can't tell if someone is lying about cheating from their face, their tone or how fast they deny it. Look at what you can check without spying: specific accounts that hold or don't, money and times that fit or don't, what other people tell you directly, and whether the core story changes. You don't need proof to protect yourself, or to leave.
+You can't tell if someone is lying about cheating from their face, their tone or how fast they deny it. Look at what is already in front of you, without spying: specific accounts that hold or don't, money and times that fit or don't, what other people tell you directly, and whether the core story changes. You don't need proof to protect yourself, or to leave.
 
-A denial is a claim, like any other. Don't believe it because it was calm, and don't disbelieve it because it was flustered. Weigh it against the record and the pattern, the same as everything else. Searching their phone is a separate decision with costs of its own. This chapter is about what you can weigh without it.
+A denial is a claim, like any other. Don't believe it because it was calm, and don't disbelieve it because it was flustered. Weigh it against the record and the pattern, the same as everything else. Searching their phone is surveillance, and it carries costs of its own, so it is no part of this method. This chapter is about what you can weigh without it. One denial isn't the end of it either: notice whether the facts keep fitting over the following weeks.
 
 ## Sort the myths from the methods
 
@@ -429,7 +435,7 @@ One night she adds a fifth date and opens the article to quote it at him. Two pa
 
 She tries the methods instead. Over dinner, lightly: "Who else is on Thursdays?" Kemal and "the new guy." Two weeks later, asked in passing, it's Joanne from accounts.
 
-Then she checks a fact already in the house. Matt's wages go into their joint account. The March, April and May payslips show no overtime. The joint savings are two thousand three hundred down since February.
+Then she looks at a fact already in the house. Matt's wages go into their joint account. The March, April and May payslips show no overtime. The joint savings are two thousand three hundred down since February.
 
 She puts the payslips on the table, her hands not quite steady, and keeps them flat on the paper so he won't see. Matt says she can't know he's lying. He's seen her articles, and they all say you can't tell from someone's face.
 
@@ -447,7 +453,9 @@ A liar can quote this research too. "You can't tell lies from faces, so you can'
 :::
 
 ::: try Try it this week
-Write down the one thing you suspect someone is lying about. Underneath, list only what you could check: a date, an amount, a place, a person who was there. Cross out anything that depends on their face or tone. What's left is your real evidence. If the list is empty, what you have is a feeling, and a feeling is something to watch. It takes about five minutes.
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
+Write down the one thing you suspect someone is lying about. Underneath, list only what you could confirm without spying: a date, an amount, a place, a person who was there. Cross out anything that depends on their face or tone. What's left is your real evidence. If the list is empty, what you have is a feeling, and a feeling is something to notice. It takes about five minutes.
 :::
 
 A lot of lies, and a lot more imagined ones, arrive by text, where there's no face to misread and every message gets read eleven times. [Reading a text message](ch:reading-a-text-message) is about what a message can and can't tell you.
@@ -511,11 +519,11 @@ Each of these is a screenshot in words. For each, there's the worst guess, the b
 
 - **Worst guess:** they're ignoring you, and they want you to know they've seen it.
 - **Boring guess:** they opened it in a meeting, meant to answer when they could think, and forgot. Opening a message and replying to it are two different jobs.
-- **About you:** you may have checked that "Read" more often today than they've checked their phone.
+- **About you:** you may have looked at that "Read" more often today than they've looked at their phone.
 
 **What you'd need to know:** How long do they usually take? Did your message ask something that needs thought? Do they do this with everyone, or only with you?
 
-The read receipt tells you that someone saw a message, and nothing else. Somehow we've all agreed to treat it as a confession.
+The read receipt tells you that someone saw a message, and nothing else.
 
 ### 3. They used to reply in seconds. Now it's hours.
 
@@ -641,6 +649,8 @@ If texts from someone frighten you, you don't need to work out their tone before
 :::
 
 ::: try Try it next time a text lands badly
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Before you reply, write the three readings: the worst, the boring, and the one about you. Add one line saying what would tell them apart. If that thing can be asked, ask it in plain words: "Not sure how to read that. All good?" Then put the phone face down for ten minutes. It takes about three minutes, plus the ten.
 :::
 
