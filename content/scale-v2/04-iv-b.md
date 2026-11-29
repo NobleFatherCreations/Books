@@ -6,7 +6,7 @@ short: If they're nice to everyone but you, run three checks: how they treat oth
 ---
 Who else gets this version of them?
 
-You've probably been told "that's just how he is". Fine. Then why is he a delight at his sister's birthday, a complete charmer with your friends, and only like this with you, in the car, on the way home?
+You've probably been told "that's just how he is". Fine. Then why is he a delight at his sister's birthday, a complete charmer with your friends, and only like this with you, in the car, on the way home? If you've sat in that car with your hands in your lap, replaying how the evening turned, you were already doing the noticing this chapter asks for.
 
 Picture a stage. Personality plays the same show to a full house and an empty one. Strategy checks the seats before it starts. This chapter checks the seats.
 
@@ -76,14 +76,14 @@ Don't read their messages, track their location or recruit people into watching 
 
 Some behaviour really is saved for one relationship without being malicious.
 
-Closeness brings out things distance never does. People are shorter with the ones they trust most, because they've stopped performing. Someone may be endlessly patient at work and snappish at home because home is the one place they stop managing themselves. You know this one. You're nicer to the delivery driver than to whoever you live with. That's a real problem, and worth raising. Targeting is something else.
+Closeness brings out things distance never does. People are shorter with the ones they trust most, because they've stopped performing. Someone may be endlessly patient at work and snappish at home because home is the one place they stop managing themselves. You know this one. You're nicer to the delivery driver than to whoever you live with. That's a real problem, and worth raising. Targeting is something else. If you have mistaken one for the other, that was an understandable thing to do while it hurt.
 
 The question that separates them is **whether it tracks closeness or tracks being watched.** Worse with everyone close and better with everyone distant is about intimacy. Worse specifically when nobody is watching, and switched off the moment a witness appears, is about being seen.
 
 ::: scene
 *Made up, but you've met these people.*
 
-Tony has started to wonder whether Michelle saves her worst for him. At work she's famous for her patience. At home, if he loads the dishwasher wrong, he gets a sigh that could strip paint.
+Tony has started to wonder whether Michelle saves her worst for him, and he feels disloyal even thinking it. At work she's famous for her patience. At home, if he loads the dishwasher wrong, he gets a sigh that could strip paint.
 
 He tries the three questions for a month, and asks nobody anything leading.
 
@@ -95,7 +95,7 @@ Across stakes: it doesn't cluster around anything he asks for. It clusters aroun
 
 Then their fifteen-year-old, loading her own plate into the dishwasher, says, "You know she's only like that with you."
 
-Tony doesn't know whether that's a witness or a teenager taking a side. He writes it in the third column anyway, and leaves the other two half full.
+Tony doesn't know whether that's a witness or a teenager taking a side. He writes it in the third column anyway, and leaves the other two half full. He sits a while with the dishwasher humming, and finds he feels a little less alone in having noticed.
 :::
 
 ## Sort the readings
@@ -200,7 +200,7 @@ So the person with less power has usually drawn the map already. The person with
 
 ## Can I really say no to my boss?
 
-On paper, often yes. In practice, it depends on what a no would cost you, and you're the best judge of that. If refusing would cost you shifts, a reference or the next contract, the request is working as an instruction, however politely it was put. Treat it as one, and keep a dated note of what was asked.
+On paper, often yes. In practice, it depends on what a no would cost you, and you're the best judge of that. If refusing would cost you shifts, a reference or the next contract, the request is working as an instruction, however politely it was put. Treat it as one, and keep a dated note of what was asked. If you said yes before because a no would have cost too much, that was an accurate reading of the price, and it was never a weakness.
 
 [Weighing a boss](ch:weighing-a-boss) separates a bad manager from a coercive one.
 
@@ -224,14 +224,14 @@ This is the half readers skip. A map that only ever raises the bar for the peopl
 
 You hold power somewhere. Over a report at work, a student, a younger sibling, a client, a renter in your spare room, a partner who depends on your income, a child. In those relationships your ordinary behaviour lands with the same amplification. Your bad mood is a passing weather event to you, and the permanent climate to them. Your casual preference is an instruction. Your "I'm fine" is something they'll spend two days decoding.
 
-Someone is weighing you with this chapter right now. They've already worked out what you could take from them. You may not have noticed you were holding it.
+Someone is weighing you with this chapter right now. They've already worked out what you could take from them. You may not have noticed you were holding it. Finding that out can sting, and it doesn't make you cruel.
 
 ::: scene
 *Made up, but you've met these people.*
 
 Lorraine has run her bakery for thirty years. At 9.40pm she texts Toby, nineteen, saving for college: "No pressure!! Any chance you could open tomorrow? Totally fine if not x"
 
-He says yes. He always says yes. She's told her sister he's the keenest kid she's ever hired.
+He says yes. He always says yes. She's told her sister he's the keenest kid she's ever hired. Lorraine feels a flicker of warmth at how fast he answered, and then, alone with her phone, a small unease she can't place.
 
 Then she runs the map on herself. She writes the schedule and she'll write his reference. He has one job; she has four staff, and they'd back her. At nineteen, she said yes to everything too.
 
@@ -292,6 +292,8 @@ You carry a rulebook for how people are supposed to behave. You never signed it,
 
 Your family wrote most of it. Your region, your class, your generation, your neurology and your first language added chapters. It has never once been checked by anyone outside the building. And because it's the only one you've lived inside, it feels like a plain description of normal, which is exactly why anyone breaking it seems to be doing it on purpose.
 
+If you've ever carried a hurt for days over a silence that turned out to be a habit, you weren't foolish. You were reading with the only rulebook you had.
+
 So this chapter is a phrasebook. Behaviour has dialects, and a lot of what reads as cold, rude or evasive is someone speaking theirs.
 
 ## Is it a red flag or just a difference?
@@ -337,14 +339,14 @@ The question that catches this: **does my read depend on an unstated assumption 
 
 Ask about the usual, before the incident, and without accusation. "Do you usually take a while to reply, or was this about my message?" "When you say it like that, do you mean it as a decision or as thinking out loud?"
 
-Many norm mismatches dissolve on contact with a direct question, which is one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks. Each person privately concludes the other is doing something to them, and two decent people spend a decade building cases against each other over a period and a missing thank-you.
+Many norm mismatches dissolve on contact with a direct question, which is one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks. Each person privately concludes the other is doing something to them, and two decent people spend a decade building cases against each other over a period and a missing thank-you. If you ended something over a mismatch like that, you were guarding against a hurt that felt real, and that's easy to understand.
 
 Apologies are a good example. How often people say sorry, and for what, is a family norm. Someone raised without the word may sound arrogant to someone raised with it after every sentence. A [non-apology](/playbook/non-apology-apologies) that puts the fault in your feelings is a different thing, and it shows up in any dialect.
 
 ::: scene
 *Made up, but you've met these people.*
 
-Danielle has cooked for Kenji six times. He has seconds, does the dishes unasked, and has never once said thank you. Her mother, consulted by phone, agrees he takes her for granted, with some enthusiasm.
+Danielle has cooked for Kenji six times. He has seconds, does the dishes unasked, and has never once said thank you. Her mother, consulted by phone, agrees he takes her for granted, with some enthusiasm. Danielle hangs up feeling smaller than when she dialled, with a quiet ache that has little to do with dinner.
 
 Danielle asks about the norm instead. "You never say thanks for dinner. Is that a you thing or a me thing?"
 
@@ -352,7 +354,7 @@ Kenji looks startled. "In my house you only thanked guests. Thanking family was 
 
 She tells him that in her family the words are the thank you, and doing the dishes is just doing the dishes.
 
-The next week he says, slightly awkwardly, "Thanks. That was really good." He still washes up.
+The next week he says, slightly awkwardly, "Thanks. That was really good." He still washes up, and the old ache has loosened without her noticing.
 :::
 
 ## Check the aftermath
@@ -415,6 +417,8 @@ Here are three beliefs to drop before you start.
 
 Everything before this chapter is about weighing a person. Institutions need different instruments. Use the person tools on an organisation and you go wrong in both directions: enraged at a machine that was never thinking about you, or reassured by individuals who are genuinely kind inside a structure that isn't. Most of us have shouted at a call handler who earns less than we do and decides nothing.
 
+If a place you trusted let you down, the hurt is real, and these tools help you aim it at the structure that earned it.
+
 ## There is no mind to read
 
 An institution has no intent. It has hundreds or thousands of people, most of whom mean well, working inside incentives that produce an outcome none of them chose.
@@ -434,6 +438,8 @@ Ask yourself: what happened to the last person who complained?
 ## Why did nobody do anything when I reported it?
 
 Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none: their job, the organisation's reputation, a friend higher up. Ask where your report went, who could act on it, and what acting would have cost them.
+
+If you've been asking yourself whether you reported it badly or too late, that question tends to arrive when a system fails to answer, and it points at you when it should point at the chain.
 
 The psychologists Carly Smith and Jennifer Freyd gave this a name in 2014: **institutional betrayal**. It covers an institution harming the people who depend on it, including by failing to prevent harm or failing to respond well when someone reports it. Their work treats the institution's response as a harm of its own, on top of whatever happened first. If the way they handled your report hurt as much as the original thing, that's why. The Pattern Decoder's page is [institutional betrayal](/playbook/institutional-betrayal).
 
@@ -488,7 +494,7 @@ Sometimes, when your interests and the organisation's line up. HR's job is to pr
 ::: scene
 *Made up, but you've met these people.*
 
-Carol uses a wheelchair and lives on the fourth floor. The elevator has broken five times since spring. When it's down, she can't leave the apartment: no shopping, no physical therapy, no work. She's reported it each time. Every call handler is lovely. One says, "I'm so sorry, I'll escalate that personally."
+Carol uses a wheelchair and lives on the fourth floor. The elevator has broken five times since spring. When it's down, she can't leave the apartment: no shopping, no physical therapy, no work. She's reported it each time, and on the bad days she sits by the window listening to the building carry on without her. Every call handler is lovely. One says, "I'm so sorry, I'll escalate that personally."
 
 She stops asking whether her landlord cares, and draws the chart.
 
@@ -498,14 +504,14 @@ Then the last three people who complained. Two neighbours waited months for a br
 
 Nobody there wishes her harm. Nobody there is paid to fix the elevator properly either.
 
-She writes one letter. It quotes their own policy, lists the five dates she was stuck indoors and the deadline they missed, and copies in the housing inspector. A contractor comes nine days later, with a replacement part.
+She writes one letter. It quotes their own policy, lists the five dates she was stuck indoors and the deadline they missed, and copies in the housing inspector. A contractor comes nine days later, with a replacement part. The next morning Carol hears the elevator hum back to life and has to sit down for a moment.
 :::
 
 ## Two errors to avoid
 
 **Seeing a conspiracy where there's an incentive.** The result can be identical for you, but the diagnosis decides what would fix it. A conspiracy needs exposing. An incentive needs changing, or going around.
 
-**Being reassured by good individuals.** The kindness of the person in front of you is real, and it tells you nothing about the structure behind them. Many people inside harmful institutions are decent and constrained. Some of them are the next people the structure will sideline.
+**Being reassured by good individuals.** The kindness of the person in front of you is real, and it tells you nothing about the structure behind them. Many people inside harmful institutions are decent and constrained. Some of them are the next people the structure will sideline. If you trusted one of them and were let down, your trust in that person was reasonable.
 
 One more tell. When an organisation announces new leadership, a new name or a new programme, and suddenly everything before it no longer counts, the Decoder calls that an [accountability reset](/playbook/accountability-reset). A fresh start that wipes the record is the old structure protecting itself on new letterhead.
 
@@ -544,7 +550,7 @@ short: When both people say they're the victim, don't count who shouted. Ask who
 ---
 Two people. Two stories. Both of them say, "I'm the one being hurt."
 
-Friends pick sides by who got to them first. Family picks by blood. And somewhere a person who has been controlled for years sits at the kitchen table at midnight, typing "am I the abuser" into a search bar, because of the one time they screamed back.
+Friends pick sides by who got to them first. Family picks by blood. And somewhere a person who has been controlled for years sits at the kitchen table at midnight, typing "am I the abuser" into a search bar, because of the one time they screamed back. If that person is you, this chapter was written with you in mind, and nothing in it will ask you to prove you are good.
 
 This chapter gives you a way through that doesn't depend on who tells it better.
 
@@ -628,7 +634,7 @@ Possibly some of both, and one doesn't cancel the other. Run the fear test hones
 
 ### If you snapped
 
-If you screamed, threw something, or pushed back after months of pressure, you are not "the abuser" because of that moment. The fear test is about the pattern, and the pattern may be pointing the other way.
+If you screamed, threw something, or pushed back after months of pressure, you are not "the abuser" because of that moment. Shame afterwards is common, and it can sit louder than everything that led up to it. The fear test is about the pattern, and the pattern may be pointing the other way.
 
 It's still yours to own, as something you don't want to happen again, for your own sake as much as theirs. Owning it doesn't rewrite everything that came before. A reaction can be used against you, sometimes officially, and the one thing it never does is end the pattern that produced it. When you feel it coming, leave the room. Afterwards, write down what happened, plainly, while it's fresh: [what is evidence](ch:what-is-evidence) shows how.
 
@@ -653,11 +659,11 @@ You can start from there. [Am I the one doing it?](ch:am-i-the-one-doing-it) is 
 ::: scene
 *Made up, but you've met these people.*
 
-By Saturday, Amber's sister has seen the photo. A broken mug on the kitchen floor, sent by Aziz: "I didn't want to say anything, but she's been violent. Honestly, we're both toxic." Her sister calls, worried. Amber starts to believe him.
+By Saturday, Amber's sister has seen the photo. A broken mug on the kitchen floor, sent by Aziz: "I didn't want to say anything, but she's been violent. Honestly, we're both toxic." Her sister calls, worried. Amber starts to believe him, rereading the message until the words blur.
 
 The mug is real. On Wednesday she threw it at the wall, not at him, after an hour of him following her from room to room, calling her pathetic in a calm, low voice.
 
-At midnight she runs the fear test on paper.
+At midnight, with the house quiet and her handwriting small, she runs the fear test on paper.
 
 Who is afraid of whom? She is: she checks his mood from his texts before she comes home. He isn't afraid of her. After the mug he made a cup of tea, took the photo and slept fine.
 
@@ -669,8 +675,10 @@ Who told the story first? He did, with a photo, within forty-eight hours.
 
 The mug was hers to own, and she owns it. The pattern around it was his: [baiting](/playbook/baiting), then [DARVO](/playbook/darvo), then a [smear campaign](/playbook/smear-campaigns) to her own sister.
 
-On Monday, from work, she calls the domestic abuse service where she lives and tells them all of it, including the mug.
+On Monday, from work, she calls the domestic abuse service where she lives and tells them all of it, including the mug. Her voice shakes on that word, and the person on the line simply waits.
 :::
+
+If you half believed a story about yourself like his, that was the tiredness of being told who you are, and it was never a failure to see clearly.
 
 ## Run the test on these
 

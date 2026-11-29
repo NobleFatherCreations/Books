@@ -4,7 +4,7 @@ question: Is it safe to test whether someone is controlling me?
 seo: Is it safe to test a controlling partner? Check first
 short: Is it safe to confront a controlling partner? Not always. Naming something or refusing a request adds friction, and a dangerous person may answer it with harm. Run the safety gate: violence or threats, punished refusals, what they control, being cut off from help, physical fear, a child at risk, nowhere safe to go. One yes means don't test.
 ---
-Stop here before you run any test in this part of the book. Answer these honestly, and quickly. This is not an exercise in being fair to them.
+Stop here before you run any test in this part of the book. Answer these honestly, and quickly. This is not an exercise in being fair to them. Asking this question first is a sensible way to look after yourself, and nobody has to agree with you for it to count.
 
 ::: check The safety gate
 ☐ They have been violent or threatened violence, towards me, a child, a pet, my things, or themselves to control me.
@@ -69,7 +69,7 @@ No. The first rule of this book is that you do not owe anyone certainty before y
 
 ## If the check says stop
 
-Then the tests are suspended, and the work changes from assessment to planning. You haven't failed at weighing.
+Then the tests are suspended, and the work changes from assessment to planning. You haven't failed at weighing, and ticking a line is not you being dramatic.
 
 What replaces the tests is practical: telling at least one person outside the situation, understanding your real options for money and housing, knowing what you would need to take, and finding the local organisation whose job this is. This book doesn't do that part. Organisations that specialise in it exist in nearly every country, and most are free.
 
@@ -94,16 +94,18 @@ These tests are for your own judgement, run by choice, in safety. Nobody gets to
 
 Halima has read the next few chapters and has her sentence ready. Her husband, Victor, takes her wages every month "to manage them." On Friday she plans to tell him she's keeping a small part of this month's pay for herself, and see what he does.
 
-On Thursday night she reads the gate.
+On Thursday night she reads the gate with the bedroom door closed and the screen turned low.
 
 The first line stops her. In the spring, when she said she didn't want his brother staying for a month, Victor put his fist through the bathroom door. That answers the second line too: what happened the last time she refused. The third line stops her as well. Her visa depends on him, and he has said more than once that he could "make one phone call."
 
-She ticks three lines. On Friday she doesn't say the sentence, because she already has the result.
+She ticks three lines, and her hand is not quite steady on the last one. On Friday she doesn't say the sentence, because she already has the result.
 
-At work, on a colleague's phone, she contacts the domestic abuse service where she lives. They talk about her visa, about money, and about what she would need to take with her.
+At work, on a colleague's phone, she contacts the domestic abuse service where she lives, keeping her voice low. They talk about her visa, about money, and about what she would need to take with her.
 
 She hasn't decided anything yet. She starts keeping copies of her documents in her locker.
 :::
+
+If you also had your sentence ready, and have only now seen what it might cost, you weren't reckless. You were hoping for a way to be heard.
 
 ## If the check is clear: testing without escalating
 
@@ -264,7 +266,7 @@ There are two clear outcomes and one that needs time.
 
 **The subject stayed.** However messily, they dealt with what you raised. That's a healthy result. It doesn't make them a saint. It means this subject is safe to raise with this person.
 
-**The subject moved to you.** Your memory, mood, loyalty or tone took its place, and the original behaviour never got discussed. One result like this is an observation. Write it down.
+**The subject moved to you.** Your memory, mood, loyalty or tone took its place, and the original behaviour never got discussed. One result like this is an observation. Write it down. If you've come away from a conversation like this doubting yourself, that doubt came from the reroute, and it says nothing about whether what you raised was fair.
 
 **"Can we talk tomorrow?"** That's fine, if tomorrow arrives. If tomorrow keeps not arriving, the timing has become the subject, and you have your result.
 
@@ -292,9 +294,9 @@ Sean's partner, Carla, has started joking at dinner parties that he's "useless w
 
 On a quiet Sunday he says it. "Twice this month, at dinner with friends, you've said I can't be trusted with money. When I mentioned it after, you said I was imagining the tone. It made me feel small in front of people I like."
 
-Then he stops talking.
+Then he stops talking, and the silence presses on his ears while he keeps his hands flat on his knees.
 
-Carla laughs. "Here we go. Is this your therapist's idea? You've been so fragile lately." By the end of the evening they're discussing whether Sean might be depressed. Money never comes up. He writes down the date and where the subject went.
+Carla laughs. "Here we go. Is this your therapist's idea? You've been so fragile lately." By the end of the evening they're discussing whether Sean might be depressed. Money never comes up. Part of him has started to wonder whether she's right, and he writes down the date and where the subject went anyway.
 
 Three weeks later it happens again, at a birthday. He raises it once more. "We already did this. You're obsessed. It's a bit worrying." At the next dinner a friend asks him quietly whether he's "doing okay." Carla has been telling people he's struggling.
 
@@ -418,7 +420,7 @@ Cover the answers. Real, or which counterfeit?
 
 ## Why does my partner apologise but never change?
 
-Because the apology is doing a different job. For some people it's how they end the discomfort of being in trouble, and it works, so nothing pushes them to change. For others, change is truly hard and they keep failing at it. The weeks after tell you which. Count the changed behaviour. Sorries are free.
+Because the apology is doing a different job. For some people it's how they end the discomfort of being in trouble, and it works, so nothing pushes them to change. For others, change is truly hard and they keep failing at it. The weeks after tell you which. Count the changed behaviour. Sorries are free. If you've accepted the quick sorry more than once, that was hope doing what hope does, and you were trying to protect something worth keeping.
 
 [Can people change?](ch:can-people-change) covers what real change looks like at one, six and twelve months.
 
@@ -441,7 +443,7 @@ Since Ray and Bev both retired, they share the same sofa most of the day. Lately
 
 "Who's Phil? Why is Phil sending you a thumbs-up?"
 
-"Phil from the bowling club. Bev, you've read my screen twice this week while I was typing. It makes me feel watched in my own living room."
+"Phil from the bowling club. Bev, you've read my screen twice this week while I was typing. It makes me feel watched in my own living room." Ray says it as evenly as he can, and his heart is going harder than the sentence deserves.
 
 "I'm sorry you feel watched. I'm just interested in your life."
 
@@ -455,7 +457,7 @@ Ray writes the date on the calendar by the fridge, and one line: *Won't read my 
 
 In week three she leans over, catches herself and says, "Sorry. Habit."
 
-Six weeks on, he turns the calendar page. She hasn't mentioned the apology once, or suggested he ought to be grateful for it.
+Six weeks on, he turns the calendar page. She hasn't mentioned the apology once, or suggested he ought to be grateful for it, and he feels the small, strange relief of something staying fixed.
 :::
 
 Bev stopped when asked, and nothing was charged for the asking. If she hadn't, or if asking had cost Ray something, it would be [monitoring](/playbook/monitoring-surveillance), and the gate comes first.
@@ -564,7 +566,7 @@ Keep it simple. After each no, write one word each for temperature, access and f
 ::: scene
 *Made up, but you've met these people.*
 
-Jonah asks his partner, Alicia, to come to his work quiz night. She doesn't want to. Her last partner charged for every no, so she braces. She reads the gate: nothing frightening has ever followed a refusal, they split the bills, and she has her own car. So she makes it a small test. "No, I'll skip this one."
+Jonah asks his partner, Alicia, to come to his work quiz night. She doesn't want to. Her last partner charged for every no, so she braces. She reads the gate: nothing frightening has ever followed a refusal, they split the bills, and she has her own car. So she makes it a small test. "No, I'll skip this one," she says, with her pulse quick and her eyes on the table.
 
 Jonah's face drops. "Fine. I'll go on my own, then." He's quiet all evening.
 
@@ -574,7 +576,7 @@ On day three Jonah tells her his team came fourth and does an impression of his 
 
 Two weeks later she skips his friend's barbecue. He asks if she'd come for just an hour. She says no again. He goes, and comes home with a burger wrapped in foil for her.
 
-That night she writes: *Warm. Nothing. Nothing.*
+That night she writes: *Warm. Nothing. Nothing.* Then she sits with the unfamiliar quiet of nothing being owed.
 :::
 
 If your alarm rings louder than the price, check where it was set. Alicia's was set by her last relationship, and [Your detector has a history](ch:your-detector-has-a-history) covers alarms tuned that way.
@@ -601,11 +603,11 @@ A controlling person can claim this chapter too. They can call their demands "my
 Or they can refuse things on purpose and call your disappointment "the cost of no," to prove you're the controlling one. Being sad about a no is allowed. A price is a cost imposed on someone for refusing. If someone hands you this chapter to prove you punish them, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 :::
 
-Turn the price list around, too. What does a no cost the people who live with you? You've probably charged someone a long sigh and a day of short replies for saying no to you. [Am I the one doing it?](ch:am-i-the-one-doing-it) asks it properly.
+Turn the price list around, too. What does a no cost the people who live with you? You've probably charged someone a long sigh and a day of short replies for saying no to you, most often out of hurt rather than design. [Am I the one doing it?](ch:am-i-the-one-doing-it) asks it properly.
 
 ## Why do I feel scared to say no to my partner?
 
-Because part of you has already priced it. If picturing a small refusal makes you rehearse justifications, plan the timing and brace for their mood, you've learned what a no costs in this relationship. That learning is data. If the fear is physical, don't run this test at all. You already have your answer.
+Because part of you has already priced it. If picturing a small refusal makes you rehearse justifications, plan the timing and brace for their mood, you've learned what a no costs in this relationship, and being able to read that price so exactly is not a flaw in you. That learning is data. If the fear is physical, don't run this test at all. You already have your answer.
 
 ::: pull
 If you can't bring yourself to refuse something small, **you already know what a no costs here.** You've priced it accurately enough that you avoid it without deciding to.

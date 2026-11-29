@@ -6,7 +6,7 @@ short: What counts as evidence about a person sits on four rungs. A record exist
 ---
 "He humiliated me."
 
-Is that evidence? It's something. It might be the truest sentence you say all year. But hand it to someone who wasn't there and they can't do anything with it, because it's three different things squashed into one: what happened, what you think it meant, and how it felt.
+Is that evidence? It's something. It might be the truest sentence you say all year. But hand it to someone who wasn't there and they can't do anything with it, because it's three different things squashed into one: what happened, what you think it meant, and how it felt. If it came out of you in a shaky voice and nobody seemed to take it seriously, that doesn't make it small. It only means it needs sorting before it can travel.
 
 Here's the standard the rest of this part runs on.
 
@@ -47,7 +47,7 @@ Most arguments about people happen on rung three, and that's why they never end.
 
 "You did that to embarrass me" is an inference about someone's intent. They can deny it all night, and there's no way to settle it, because neither of you can open their skull. "You told the story about my driving test twice in front of your boss" is an observation. It's much harder to deny, and if they do deny it, you've learned something more useful.
 
-You've almost certainly told someone they did something on purpose. At least once, they were just bad at it.
+You've almost certainly told someone they did something on purpose. At least once, they were just bad at it. If that sounds like you, it was usually hurt looking for a reason, because an explanation is easier to carry than a sting with no cause.
 
 So when you raise something, raise it from the highest rung you have. Say what happened. Keep the inference for later, or for yourself. Why intent is a trap in its own right is in [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap).
 
@@ -110,11 +110,11 @@ Look at how many of those sounded like facts when you first read them. "She's be
 
 Hannah tells her sister that Tyler humiliated her at Ben's birthday. Her sister, who is annoying in the way of people who are usually right, asks what happened.
 
-So Hannah sorts it on the bus home, still angry. For the feeling, she was humiliated, hot-faced and wanted to leave. For the observation, she writes that he made her look stupid in front of his friends. She has no record, but Ben was standing right there.
+So Hannah sorts it on the bus home, still angry, with her phone warm in her hand and the words she never said at the party still crowding her throat. For the feeling, she was humiliated, hot-faced and wanted to leave. For the observation, she writes that he made her look stupid in front of his friends. She has no record, but Ben was standing right there.
 
 She reads it back and stops at the observation line. A camera couldn't film "made her look stupid". That's rung three, sitting on rung two. She moves it down to inference and writes what a camera would have caught: he corrected her camping story three times, then said, "She always makes things sound more dramatic than they were."
 
-On Sunday she gives Tyler the camera version.
+On Sunday she gives Tyler the camera version, and her voice comes out steadier than she expected.
 
 Tyler frowns. "Three times? I don't think so."
 
@@ -204,17 +204,13 @@ The full size check, two rulers and who's holding them, is in [When people say y
 ::: scene
 *Made up, but you've met these people.*
 
-Noor's roommate asks why she keeps changing before she goes out. Noor says her girlfriend, Tash, "sometimes" comments on what she wears. Then she fills in the form, because "sometimes" won't fit in the first blank.
+Noor's roommate asks why she keeps changing before she goes out. Noor says her girlfriend, Tash, "sometimes" comments on what she wears. Then she fills in the form, because "sometimes" won't fit in the first blank, and part of her is already dreading what the number will say.
 
-How often: she goes back through her messages and her diary and finds nine comments in six weeks.
+For how often, she goes back through her messages and her diary and finds nine comments in six weeks. For how long, it has been going on since the spring, so about five months.
 
-How long: it has been going on since the spring, so about five months.
+For whether it's getting worse, it started as "You're wearing that?", by July Tash was asking for a photo before Noor left, and now Tash sulks if Noor goes out at all and asks who'll be there. For what changed when she named it, in June Noor told Tash the comments made her feel like she couldn't dress herself, and Tash said she was too sensitive. The photo requests started the following week.
 
-Getting worse: it started as "You're wearing that?" By July, Tash was asking for a photo before Noor left. Now Tash sulks if Noor goes out at all, and asks who'll be there.
-
-What changed when she named it: in June, Noor told Tash the comments made her feel like she couldn't dress herself. Tash said she was too sensitive. The photo requests started the following week.
-
-All four answers point the same way, and this is control. The photo requests have a name in the Pattern Decoder, which is this library's reference of named tactics: [monitoring](/playbook/monitoring-surveillance), and naming them made them worse.
+Seeing the nine written down makes her throat tighten, because "sometimes" had been easier to live with. All four answers point the same way, and this is control. The photo requests have a name in the Pattern Decoder, which is this library's reference of named tactics: [monitoring](/playbook/monitoring-surveillance), and naming them made them worse.
 
 Noor doesn't argue with Tash about it. She shows the form to her roommate, then to her oldest friend. On Friday she goes out in the green dress, with her phone charged and a plan for getting home.
 :::
@@ -286,7 +282,7 @@ Why does everything they do seem to prove you right? Usually because of somethin
 
 Gina's friend mentions, carefully, that she saw Luis having coffee with his ex.
 
-That night Gina opens a note on her phone. She doesn't call it a file. She calls it "stuff."
+That night Gina opens a note on her phone. She doesn't call it a file. She calls it "stuff." Her thumb is steady, but her chest feels like it is waiting for a verdict.
 
 Tuesday: Luis cooks her favourite dinner without being asked. She writes "guilty conscience?"
 
@@ -296,14 +292,14 @@ Thursday: he texts "love you" at lunchtime, which he never does. "Overcompensati
 
 Friday: he's quiet and goes to bed early. "Pulling away."
 
-On Saturday morning she reads the note back from the top and stops at Tuesday. A man made her dinner, and she filed it as evidence against him. She looks at the other three entries and can't think of a single thing Luis could have done that week that wouldn't have gone in the note.
+On Saturday morning she reads the note back from the top, a little ashamed, and stops at Tuesday. A man made her dinner, and she filed it as evidence against him. She looks at the other three entries and can't think of a single thing Luis could have done that week that wouldn't have gone in the note.
 
 So she asks him about the coffee. Luis looks puzzled, then remembers. His ex is moving abroad and wanted to give back his good saucepan. He'd forgotten to mention it because it was, in his words, "the least interesting coffee of my life."
 
 Gina deletes the note. That night Luis makes pasta in the saucepan, and she eats it without writing anything down.
 :::
 
-Gina's note filled itself. Suspicion does that. It runs on its own and turns everything it touches into evidence.
+Gina's note filled itself. Suspicion does that. It runs on its own and turns everything it touches into evidence. If you've kept a note like hers, that wasn't a flaw in you. It was fear trying to be ready, because being ready felt better than being surprised.
 
 Picture a manila folder with a name on the front. Once the name is written, the folder starts filling. Nobody has to put anything in it. It eats.
 
@@ -426,7 +422,7 @@ question: How do I stop jumping to the worst explanation, without talking myself
 seo: Is it me or am I being manipulated? Three explanations
 short: Before you settle on whether it's you or you're being manipulated, write three explanations that fit the same facts: one hostile, one neutral, and one about you or the situation. Then ask what you could observe that would tell them apart. It takes ninety seconds, works when you're upset, and sometimes confirms the hostile one.
 ---
-This is the drill for the moment you've already decided why they did it. It takes about ninety seconds, and it's deliberately mechanical, because it has to work when you're upset, which is exactly when thinking doesn't.
+This is the drill for the moment you've already decided why they did it. Nobody picks the worst explanation on purpose. It arrives while your heart is still going fast, and the drill is a way to slow down without pretending the worry isn't real. It takes about ninety seconds, and it's deliberately mechanical, because it has to work when you're upset, which is exactly when thinking doesn't.
 
 ## What is the three explanations exercise?
 
@@ -441,7 +437,7 @@ Ask yourself: what's the hostile reading, the neutral one, the one about me, and
 
 One explanation is a conclusion that arrived already formed.
 
-Two explanations leaves you trapped: either he's manipulating you or you're losing your mind. That's a false choice, and people who've been lied to before fall into it all the time. It's also a choice someone [gaslighting](/playbook/gaslighting) you would be delighted to offer.
+Two explanations leaves you trapped: either he's manipulating you or you're losing your mind. That's a false choice, and people who've been lied to before fall into it all the time, which says they were hurt once, not that they're weak. It's also a choice someone [gaslighting](/playbook/gaslighting) you would be delighted to offer.
 
 Three forces you to actually generate. The third slot, the one about you or the circumstances, is there because it's the one everyone skips. It's also very often where the answer is. Maybe the text was fine, and the day was one where you'd skipped lunch.
 
@@ -529,11 +525,11 @@ Discernment means believing the best-**supported** thing about people, including
 
 Dev's girlfriend, Kayla, tells him that his friend Jamal has been saying things behind his back. Apparently Jamal called Dev "exhausting" at a party Kayla went to alone.
 
-Dev is hurt. Then he runs the drill on his lunch break.
+Dev is hurt, and the word "exhausting" keeps replaying while he stares at his sandwich. Then he runs the drill on his lunch break.
 
 His hostile explanation is that Kayla is driving a wedge between him and Jamal. The neutral one is that Jamal said it, and Kayla is passing it on because she cares. The third is that Jamal said something milder, and it grew on the way home. What would tell them apart? Asking Jamal, and finding out whether Kayla has done this before.
 
-She has. Last year it was his sister, supposedly calling Dev "a lot" at Christmas. Dev never checked.
+She has. Last year it was his sister, supposedly calling Dev "a lot" at Christmas. Dev never checked. He remembers how quickly he believed it then, because it sounded like the very thing he feared people thought of him, and believing it fast says nothing about how trusting he is.
 
 This time he asks Jamal. Jamal is baffled. He wasn't at that party. He was at his grandmother's eightieth, and there are photos.
 

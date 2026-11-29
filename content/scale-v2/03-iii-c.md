@@ -103,7 +103,7 @@ A record helps whichever way it turns out. If you've been misremembering, it sho
 
 "I said 'brave' as a warning," Kwame says. "You chose it."
 
-They've had this argument about the mustard sofa dozens of times. They're three years into the relationship.
+They've had this argument about the mustard sofa dozens of times. They're three years into the relationship, and Nina feels the familiar tightness settle in her jaw.
 
 "Fine," Nina says. "Three lines each, written down. Then we compare."
 
@@ -113,7 +113,7 @@ They read them out. Same store. Same price. Same word.
 
 "And what it meant."
 
-A pause. "I could be wrong," he says.
+A pause. "I could be wrong," he says, slowly, as if the words cost something.
 
 Nina stares at him. "So could I."
 
@@ -142,7 +142,7 @@ Before you tap, decide which side of the table each one sits on.
 
 Run the same table on yourself. If you've ever won an argument about a restaurant by saying its name more confidently, this part is for you.
 
-Do your corrections always land your way? When they bring up an old text, are you curious or annoyed? When did you last say "fair, you're right"? People who would never set out to gaslight anyone can still slide into winning every memory argument, mostly by being louder and surer. [Am I the one doing it?](ch:am-i-the-one-doing-it) has the full mirror.
+Do your corrections always land your way? When they bring up an old text, are you curious or annoyed? When did you last say "fair, you're right"? People who would never set out to gaslight anyone can still slide into winning every memory argument, mostly by being louder and surer. If you recognise yourself, it usually comes from not wanting to be the one who got it wrong, which is a very ordinary fear and a habit you can change. [Am I the one doing it?](ch:am-i-the-one-doing-it) has the full mirror.
 
 ## When the record was the problem
 
@@ -151,9 +151,9 @@ Do your corrections always land your way? When they bring up an old text, are yo
 
 In March, Denise tells Gary she'll renew the car insurance. In April it lapses. She says, "I never said that. You invent conversations, Gary. At your age you should get your memory looked at."
 
-He's sixty-four. "At your age" lands hard.
+He's sixty-four. "At your age" lands hard, and he stands in the hallway feeling his own certainty slip.
 
-It's the third time this year. In January it was the dentist bill she'd promised to pay. In February it was the weekend she'd agreed to have her sister to stay. Each time, Gary ended up apologising.
+It's the third time this year. In January it was the dentist bill she'd promised to pay. In February it was the weekend she'd agreed to have her sister to stay. Each time, Gary ended up apologising, though he never quite knew what for.
 
 He books a check-up, because at sixty-four you would. It's fine. He still does the crossword in pen and hasn't missed a grandchild's birthday.
 
@@ -163,8 +163,10 @@ Then he finds the March text. "leave the insurance with me, I'll sort it tonight
 
 "You could have faked that," she says. "People do it with apps."
 
-Gary already has the original. He calls his son.
+Gary already has the original. He calls his son, and for the first time in months his voice doesn't shake.
 :::
+
+If you apologised for things you couldn't remember agreeing to, you were keeping the peace under a doubt someone else had planted, and that doubt was never yours to carry.
 
 ::: try Try it this week
 Next time a memory dispute comes up, write it down the same day, privately: the date, the words as close as you can get them, who was there. Add one line for how it ended. After four or five entries, read them back and ask two questions. Which way did the corrections fall? And what happened when a record came up? It takes about three minutes an entry.
@@ -184,7 +186,7 @@ question: Can I trust a screenshot, a recording or a video someone shows me?
 seo: Can a screenshot be used as proof? What the crop leaves out
 short: A genuine screenshot can be used as proof of what's inside its frame and nothing else. It can't show what came before, what came after, the phone call in between, or why someone chose that slice. Edits and AI fakes are now cheap, and people can't reliably spot them by eye. Ask for the whole thread, and check the source.
 ---
-Almost nobody screenshots the bit where they were wrong. Probably including you.
+Almost nobody screenshots the bit where they were wrong. Probably including you. And if a cropped message has ever left you shaking, the shaking was real even when the frame wasn't.
 
 A screenshot is a photograph of a conversation, taken by someone who was in it, cropped by the same person, and sent to someone they'd like on their side. Every one of those steps is a choice, and the picture can still be completely genuine. A real screenshot misleads you at the edges.
 
@@ -288,7 +290,7 @@ Before you scroll, name the four edges and the hand from memory. Then check your
 
 When you're the one keeping a record, keep it whole. Screenshot the full thread with the dates showing, or export the chat if your app allows it. Don't crop for drama, even in your own files. A complete record holds up when someone disputes it. A cropped one hands them the argument.
 
-And when you send a thread to a friend to ask "am I overreacting?", send all of it, including your own worst line. Otherwise you're sending a cropped version, like crop two above, and your friend will hand you back exactly the verdict you cropped for.
+And when you send a thread to a friend to ask "am I overreacting?", send all of it, including your own worst line. Otherwise you're sending a cropped version, like crop two above, and your friend will hand you back exactly the verdict you cropped for. If you've sent a crop in the heat of a bad night, you were looking for someone to say you weren't wrong, which is easy to understand.
 
 ::: bridge feminine:synthetic-evidence
 If someone is using edited or fake screenshots, recordings or images against you, [Synthetic "evidence"](/feminine/synthetic-evidence) in The Sovereign Divine Feminine covers how to respond without arguing with a fake.
@@ -299,13 +301,13 @@ If someone is using edited or fake screenshots, recordings or images against you
 ::: scene
 *Made up, but you've met these people.*
 
-At 11pm Kelsey gets a screenshot from Brooke, her brother Ryan's girlfriend. Ryan, in his words: "honestly my sister is exhausting, I can't keep doing this". Under it: "thought you should know what he really says about you x".
+At 11pm Kelsey gets a screenshot from Brooke, her brother Ryan's girlfriend. Ryan, in his words: "honestly my sister is exhausting, I can't keep doing this". Under it: "thought you should know what he really says about you x". Kelsey's face goes hot, and her first impulse is to type something she can't take back.
 
 Kelsey runs the frame check. She doesn't know what came before the screenshot, and it ends on the worst line. The hand that chose it is Brooke's, and Brooke has been frosty since the engagement party.
 
 She asks Ryan for the whole thread. Above the line, Brooke had asked about his half-marathon training. Below it: "...these 6am runs she's got me doing. my legs have filed a complaint".
 
-Kelsey doesn't reply to Brooke. She saves both versions with the dates, then tells Ryan she'll go easier on the 6am starts.
+Kelsey doesn't reply to Brooke. She saves both versions with the dates, then tells Ryan she'll go easier on the 6am starts, letting out a breath she hadn't known she was holding.
 :::
 
 ::: warn If someone threatens to share images or recordings of you
@@ -455,7 +457,7 @@ Notice which answers come back as facts and which come back as adjectives. "He w
 
 On Monday, Mike's colleague Kim asks to talk to him privately. On Saturday, in the supermarket parking lot, she saw his sister Funmi with her husband.
 
-Mike asks the messenger questions. Did she see it herself? Yes, from two cars away. What were the words? Kim doesn't do adjectives. "He said, 'Get in the car or walk home.' He threw the keys onto the roof. She picked them up and got in." What happened before? She doesn't know. She only saw that much.
+Mike's chest tightens as she talks, and he keeps his voice level while he asks the messenger questions. Did she see it herself? Yes, from two cars away. What were the words? Kim doesn't do adjectives. "He said, 'Get in the car or walk home.' He threw the keys onto the roof. She picked them up and got in." What happened before? She doesn't know. She only saw that much.
 
 Was she going to say anything? "No. I went back and forth all weekend. I don't want to make trouble in your family."
 
@@ -469,12 +471,16 @@ Mike doesn't confront the husband, and he doesn't repeat the story as though he'
 
 "I know," Funmi says. "How's the new apartment?"
 
-He tells her about the apartment.
+He tells her about the apartment, and stays on the line a little longer than the conversation needs.
 :::
 
 ## When you're the messenger
 
-You're a hop too. When you pass something on, never tell it as though you were there. Say whether you saw it or heard it, give the words rather than the adjectives, and tell it the same way you'd tell it to the person it's about. If someone is struggling to weigh what they've been told, [Helping someone else weigh](ch:helping-someone-else-weigh) has better questions than "I always knew he was like that."
+You're a hop too.
+
+If you've passed on something you only half saw, it was most likely because you were worried and wanted to help, and it can be told more carefully next time.
+
+When you pass something on, never tell it as though you were there. Say whether you saw it or heard it, give the words rather than the adjectives, and tell it the same way you'd tell it to the person it's about. If someone is struggling to weigh what they've been told, [Helping someone else weigh](ch:helping-someone-else-weigh) has better questions than "I always knew he was like that."
 
 If you've got two people telling you opposite stories about each other, each casting themselves as the one wronged, [When you both say victim](ch:when-you-both-say-victim) has the test that usually separates them.
 
@@ -577,7 +583,7 @@ You can't weigh a stranger's apology through a screen, because the part that cou
 
 **Judgements about strangers stay provisional, and stay private.**
 
-You're allowed to have a reaction. You're not obliged to publish it, forward it, or add to a pile. Holding a private, provisional view of a stranger costs nothing. Few people have lain awake over a comment they didn't post.
+You're allowed to have a reaction. You're not obliged to publish it, forward it, or add to a pile. Holding a private, provisional view of a stranger costs nothing. Few people have lain awake over a comment they didn't post. And if you've posted one you wish you hadn't, that was a quick reaction to something designed to provoke it, and it says little about your character.
 
 Ten thousand people each adding one small comment is how a [pile-on](/playbook/pile-ons-brigading) works, and none of them feels responsible. The correction, when it comes, reaches a fraction of the people who saw the first version. The Decoder calls that gap the [uncorrected record](/playbook/uncorrected-record).
 
@@ -590,11 +596,11 @@ Ten thousand confident strangers can cost one person their job and their front d
 ::: scene
 *Made up, but you've met these people.*
 
-The clip lands in three of Yusuf's group chats at lunch. A woman at a bus stop snaps "Don't touch me, get away!" at an older man. Caption: "Imagine treating an old man like this." Yusuf has a quote post typed.
+The clip lands in three of Yusuf's group chats at lunch. A woman at a bus stop snaps "Don't touch me, get away!" at an older man. Caption: "Imagine treating an old man like this." Yusuf has a quote post typed, his thumb hovering over the button and a hot certainty rising in his chest.
 
 He runs the clip test. It shows tone and one moment, so context could change it. Who filmed it? He has no idea, and the account mostly posts women losing their temper.
 
-He puts the phone down.
+He puts the phone down, and the certainty drains slowly, leaving him a little unsettled at how sure he'd been.
 
 Two days later the woman posts from her own account. The man had followed her for three stops and tried to take her hand. The filming started when she finally shouted. Her post has a fraction of the views.
 

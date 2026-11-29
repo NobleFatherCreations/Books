@@ -8,6 +8,8 @@ Manipulation is an expensive explanation.
 
 For it to be true, someone has to want something from you, plan for it, keep it going for weeks, and remember what they told you and what they told everyone else. They have to do all of that while holding down a job and remembering to buy milk. Some people do run that operation. Most people can't remember which of their passwords has the exclamation mark. Neither can you.
 
+If you've ever lain awake building a case against someone, you were most likely trying to understand a hurt, and nothing in this chapter is here to laugh at that.
+
 When a cheap explanation fits the same facts, reach for it first. Once you've learned the names of the tactics, your eye skips straight past the cheap ones, which is why they're written down here as a countdown. The order is my bet about how often each one turns up. Nobody has surveyed it. Like a top-ten countdown, the biggest one comes last.
 
 ## Is it manipulation, or are they just tired?
@@ -114,12 +116,14 @@ If you treat exhaustion as strategy, you'll fight a war against someone who isn'
 
 You can lose good people this way. Think of the last person you wrote off over something small. Do you know how much they were sleeping that month?
 
+If you've done this, you were most likely hurt and trying to protect yourself, and wanting to protect yourself doesn't make you the villain of the story.
+
 ## The countdown, run for real
 
 ::: scene
 *Made up, but you've met these people.*
 
-Gabe's half of the rent is late for the third month running. Asha has started to wonder whether she's being tested.
+Gabe's half of the rent is late for the third month running. Asha has started to wonder whether she's being tested, and the question follows her through the apartment like a held breath.
 
 On the bus she runs the countdown. He's been on night shifts since August, so exhaustion looks like the obvious cause. She hasn't checked the logistics yet.
 
@@ -127,7 +131,7 @@ So she tries the boring fix. "I need the rent by the first. Can we set up an aut
 
 At the kitchen table Gabe opens his banking app and turns red in the face. His bank changed his account details in a merger in July. The old payment has bounced every month since, and the warnings went to his old university email.
 
-On the first of the next month, the rent lands.
+Asha feels the suspicion she's been carrying loosen, and a little embarrassed at how long she held it. On the first of the next month, the rent lands.
 :::
 
 ## Find the boring cause
@@ -214,7 +218,7 @@ That holds for a request, a boundary, leaving a room, ending a relationship, or 
 
 "When you did X, the effect on me was Y, and I need it to stop" is complete. It needs no theory of their psychology. It can't be beaten by "that's not what I meant," because it never claimed to know what they meant. And it's the version most likely to change behaviour, because they can accept the request without first accepting a description of themselves.
 
-People spend months building the case that he *knew* or she *meant* it, when intent was never required for anything they wanted. How long has your case file been open?
+People spend months building the case that he *knew* or she *meant* it, when intent was never required for anything they wanted. How long has your case file been open? That effort usually comes from wanting someone to finally agree it was deliberate, because deliberate would at least explain why it hurt so much.
 
 ## Saying it out loud
 
@@ -246,7 +250,7 @@ Intent also matters to how you feel about them and whether you forgive. That's y
 
 ## When you're the one who didn't mean it
 
-The rule cuts both ways. When you hurt someone, your good intentions don't cancel what it did to them. You've said "I didn't mean it like that." It was true, and it didn't help, because the other person was still standing in box two.
+The rule cuts both ways. When you hurt someone, your good intentions don't cancel what it did to them. You've said "I didn't mean it like that." It was true, and it didn't help, because the other person was still standing in box two. The urge to explain usually comes from caring a great deal about being seen as kind, and the next sentence can honour that.
 
 "I didn't mean it" may be true, and the right next sentence is still about the impact: what it did, and what you'll change. If you're checking your own behaviour, [Am I the one doing it?](ch:am-i-the-one-doing-it) runs the same three boxes on you.
 
@@ -263,9 +267,9 @@ Watch for the swap. You raise an impact, and within a minute the conversation is
 ::: scene
 *Made up, but you've met these people.*
 
-At every family lunch, Mia's brother Ross comments on her body. This time: "Someone's found the cookie jar," loud enough for their mother to hear.
+At every family lunch, Mia's brother Ross comments on her body. This time: "Someone's found the cookie jar," loud enough for their mother to hear. Mia's face goes hot, and she studies her plate until the conversation moves on.
 
-Mia drafts a text: "You do it on purpose to humiliate me because you've always been jealous."
+Mia drafts a text with angry thumbs: "You do it on purpose to humiliate me because you've always been jealous."
 
 She sorts it. In box one, there have been four comments about her body since spring, in front of their mother. In box two, she dreads the lunches. In box three, there's jealousy and doing it on purpose, and she crosses that box out.
 
@@ -277,7 +281,7 @@ She sends: "Your comments about my body make me dread lunch. Please stop."
 
 A day later: "fair enough. sorry."
 
-Next lunch, he opens his mouth, catches her eye, and asks about dessert.
+Next lunch, he opens his mouth, catches her eye, and asks about dessert, and Mia breathes easily through the whole meal.
 :::
 
 ## Draw the boxes from memory
@@ -317,11 +321,11 @@ That's one of the steadiest findings in the research on lying, and the internet 
 
 In 2006, Charles Bond and Bella DePaulo pulled together 206 studies in which 24,483 people judged whether someone was lying. Average accuracy was 54%. A coin manages 50%.
 
-People did better at recognising truths, about 61%, than lies, about 47%. Most of us lean towards believing what we're told. That lean is mostly useful, because most of what people tell us is true. It also means a confident liar starts with the odds on their side.
+People did better at recognising truths, about 61%, than lies, about 47%. Most of us lean towards believing what we're told. That lean is mostly useful, because most of what people tell us is true. It also means a confident liar starts with the odds on their side. If you believed someone who turned out to be lying, that was trust doing its ordinary work.
 
 Two more findings from the same review close the obvious escape routes. Experts did no better than anyone else: police, judges and other professionals stayed under 55%. And knowing someone well didn't reliably rescue people either. People were slow to suspect anyone familiar.
 
-So if you've been reading his face for weeks, the face has told you roughly what a coin would have.
+So if you've been reading his face for weeks, the face has told you roughly what a coin would have. Staring at it for weeks, waiting for it to give them away, wasn't foolish. It was the only tool anyone had ever handed you.
 
 ## How to tell if someone is lying
 
@@ -419,7 +423,7 @@ Before you tap, decide whether each one is a face-reading myth or a method that 
 ::: scene
 *Made up, but you've met these people.*
 
-Shanice has spent three weeks watching Matt's neck. He's been doing "overtime" on Thursdays since March, and whenever she asks about it he scratches just under his collar. She has read that liars touch their necks. She keeps a note on her phone with the date of every scratch.
+Shanice has spent three weeks watching Matt's neck. He's been doing "overtime" on Thursdays since March, and whenever she asks about it he scratches just under his collar. She has read that liars touch their necks. She keeps a note on her phone with the date of every scratch, and she hates how closely she has started to watch him, and can't stop.
 
 One night she adds a fifth date and opens the article to quote it at him. Two paragraphs down it says liars don't reliably touch anything. Her note is a careful record of a man's skin. She deletes it.
 
@@ -427,11 +431,11 @@ She tries the methods instead. Over dinner, lightly: "Who else is on Thursdays?"
 
 Then she checks a fact already in the house. Matt's wages go into their joint account. The March, April and May payslips show no overtime. The joint savings are two thousand three hundred down since February.
 
-She puts the payslips on the table. Matt says she can't know he's lying. He's seen her articles, and they all say you can't tell from someone's face.
+She puts the payslips on the table, her hands not quite steady, and keeps them flat on the paper so he won't see. Matt says she can't know he's lying. He's seen her articles, and they all say you can't tell from someone's face.
 
 "I'm not reading your face," Shanice says. "I'm reading the payslip."
 
-That night he admits he was lying. There was no overtime. Thursdays were with someone he met in January, and the savings paid for it.
+That night he admits he was lying. There was no overtime. Thursdays were with someone he met in January, and the savings paid for it. Shanice sits very still, listening to the fridge hum, and finds she isn't surprised, which hurts in its own way.
 :::
 
 ## When the liar has read this too
@@ -477,7 +481,7 @@ Keep that picture: a message with the face cut out, and you holding the scissors
 
 In 2005, Justin Kruger, Nicholas Epley and colleagues ran a set of studies on reading tone in email. People sent short messages, some sarcastic, some serious, and guessed how many would be read the way they meant. Senders expected about 78%. Readers actually got the tone right about 56% of the time, not much better than guessing. And readers believed they'd got it right about 90% of the time.
 
-Knowing each other well didn't fix it. The overconfidence held whether or not people knew each other.
+Knowing each other well didn't fix it. The overconfidence held whether or not people knew each other. So if you've read a kind message as cold, or a cold one as kind, you were doing what every reader does, and it says nothing about how perceptive you are.
 
 So when you're certain what a text "obviously" means, you're running at roughly coin-toss accuracy with the confidence of a judge.
 
@@ -581,7 +585,7 @@ The modern classic, "sorry, only just seen this", belongs to the same family. It
 ::: scene
 *Made up, but you've met these people.*
 
-Bri holds her phone out to her roommate, Dana. "Read that."
+Bri holds her phone out to her roommate, Dana, her thumb still hovering as if she might snatch it back. "Read that."
 
 "'Nice.'"
 
@@ -611,7 +615,7 @@ Bri scrolls. "'On my way.' Period. 'Pizza?' Fine. 'I love you.'" She looks up. "
 
 That evening Josh calls. "The haircut looks great. Why'd you go quiet all afternoon?"
 
-She tells him about the period. He laughs for a full minute. "Wait. You can text without one?"
+She tells him about the period, feeling a little silly and a lot lighter. He laughs for a full minute. "Wait. You can text without one?"
 :::
 
 ## Read these without scissors
