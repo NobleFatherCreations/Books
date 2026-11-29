@@ -18,7 +18,7 @@ Something ended, or was revealed, or turned out never to have been what you thou
 
 Grief is too big to take in all at once. Analysis comes in small pieces. So the mind offers a brilliant substitution: instead of feeling the loss, *build the case*. Reread the messages. Rebuild the timeline. Find the tell in the 2019 photo. Learn the vocabulary. Name the tactics. Explain it, completely, until it makes sense.
 
-And it works. Analysis is absorbing and it feels like progress, and **it postpones the feeling indefinitely.** It's hard to grieve something you're still investigating. It's very hard to cry while cross-referencing a bank statement, which is partly why people cross-reference bank statements at midnight.
+And it works. Analysis is absorbing and it feels like progress, and **it postpones the feeling indefinitely.** It's hard to grieve something you're still investigating. It's very hard to cry while cross-referencing a bank statement, and that is part of why the cross-referencing goes on.
 
 Grief researchers have studied a version of this. In 2007, Margaret Stroebe and colleagues proposed that rumination after a death, going over and over why it happened and what it means, can work as avoidance: a way of not facing the painful reality of the loss. Their work is about bereavement. The shape fits any loss where the mind prefers *why* to *gone*.
 
@@ -149,7 +149,7 @@ Then something comes out. A confession, a document, a diagnosis, a pattern you f
 
 "Crete, 2018" becomes "Crete, 2018 (he was texting her from the pool)." The birthday becomes maintenance. The good year becomes a lull. The photo you loved is now unbearable, because you can see what he was doing with his hand. By morning even the heater looks like an accomplice.
 
-If you've scrolled back through four years of photos at 3am, zooming in to check whether he looked guilty at a barbecue, you've met the red pen: the habit of going back over the past and rewriting every caption.
+If you've scrolled back through four years of photos at 3am, zooming in on a barbecue photo to see whether he looked guilty, you've met the red pen: the habit of going back over the past and rewriting every caption.
 
 Some of what it writes is accurate and necessary. Some of it quietly takes things it had no right to, and almost nobody warns you about that part.
 
@@ -256,6 +256,8 @@ If the rewrite has left you doubting your memory itself, asking whether you're m
 :::
 
 ::: try Try three photos
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Open your camera roll and pick three photos from the years in question: single moments, like one dinner or one car ride. Under each one, in your notes app, write one caption: still true, needs revising, or can't know. Stop at three. Three is enough to break the rewrite-everything reflex, and the rest of your life can wait until you've slept.
 :::
 
@@ -346,7 +348,7 @@ Run the check backwards and it stops measuring you. It starts measuring someone 
 
 If a specific person or place reliably leaves you sleepless, unfed, frightened or cut off, the ticks have a source. **That's data about them.**
 
-Compare "I'm exhausted this month because of work" with "I'm exhausted every time I spend a weekend there." The first is a reason to postpone your conclusions. The second is the beginning of a conclusion, and it belongs in [One thing is not a pattern](ch:one-thing-is-not-a-pattern), where you check how often, how long and whether it's getting worse.
+Compare "I'm exhausted this month because of work" with "I'm exhausted every time I spend a weekend there." The first is a reason to postpone your conclusions. The second is the beginning of a conclusion, and it belongs in [One thing is not a pattern](ch:one-thing-is-not-a-pattern), where you work out how often, how long and whether it's getting worse.
 
 ## The Sunday notes
 
@@ -391,6 +393,8 @@ If you can't sleep since leaving someone, and the nights are where everything ge
 :::
 
 ::: try Try a verdict curfew tonight
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Set a phone reminder for 11pm that says "Write it down. Decide at 11am." When it goes off, anything you're chewing on about a person goes into one note, in one line, and the phone goes across the room. Tomorrow at eleven, read the note. If it's still true, act on it. If it reads like 2am wrote it, delete it.
 :::
 
@@ -517,7 +521,7 @@ Sort each one before you tap. Trouble tells you little by itself. The aftermath 
 - They were defensive when you raised it. || Trouble. Healthy people get defensive. Did they come back to it?
 - He went quiet after an argument and you're already drafting a three-page apology. What do you ask yourself? || Am I weighing the argument, or the morning after it? Wait for the morning, then grade that.
 - You argue about money every couple of months. || Trouble. A perpetual problem, like most couples have. Watch how the arguments end.
-- You turned down their family's Christmas and they sulked for an afternoon. || Aftermath, and survivable. Some disappointment, no lasting price. Keep watching if it grows.
+- You turned down their family's Christmas and they sulked for an afternoon. || Aftermath, and survivable. Some disappointment, no lasting price. Notice whether it grows.
 - After the argument, they came back the next day and said what they'd got wrong. || Aftermath, and a good one. Something got repaired.
 :::
 

@@ -30,7 +30,7 @@ You love them, and something keeps happening that you can't name. The third chap
 
 Early on you can't weigh the whole person, because there isn't enough of them yet. You can weigh the pace, and what happens to it when you slow things down. Someone who's keen lets you set the speed. Someone who's love bombing needs you to keep up. Start with these three.
 
-Three weeks in, they've said "soulmate" and you've said "um." Your gut has opinions you can't check yet.
+Three weeks in, they've said "soulmate" and you've said "um." Your gut has opinions you can't confirm yet.
 
 1. [Weighing someone new](ch:weighing-someone-new): what you can know in the first ninety days, and what happens when you touch the brake.
 2. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker): which pile each worry belongs in.

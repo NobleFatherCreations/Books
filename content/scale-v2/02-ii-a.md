@@ -133,6 +133,8 @@ If the middle layer is tuned to someone you still miss, or keep going back to, [
 :::
 
 ::: try Try it next time it fires
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 When the alarm goes off, type three words into your phone before you do anything else: the layer, the voice, the era. "One, stepdad, fourteen." It takes thirty seconds. You haven't decided anything about the person in front of you. You've stopped your history from voting twice.
 :::
 
@@ -146,8 +148,14 @@ Knowing where the alarm came from tells you whose voice it's using. It doesn't t
 title: The gut: sensor or smoke alarm
 question: Should I trust my gut feeling about someone?
 seo: Should you trust your gut about someone? A 10-minute test
-short: You should trust your gut as a first reading, never as a verdict. A sensor reading unpacks into specifics a camera would have caught. A smoke-alarm reading won't unpack, because it fired on resemblance to something old. Give the feeling ten minutes and a piece of paper. Either way, you never need evidence to protect yourself.
+short: You should trust your gut as a first reading, never as a verdict. A sensor reading unpacks into specifics a camera would have caught. A smoke-alarm reading often won't unpack, because it fired on resemblance to something old, though a feeling you can't explain is not automatically false. Give the feeling ten minutes and a piece of paper. Either way, you never need evidence to protect yourself.
 ---
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
+::: warn This overrides everything below
+You do not need to justify a decision that costs you an inconvenience when the other choice might cost you everything.
+:::
+
 "I just had a feeling about him."
 
 It gets offered as evidence constantly and examined almost never. Your gut is a pattern detector with a grudge. Sometimes the grudge is against exactly the right person.
@@ -158,13 +166,13 @@ So take it seriously first, then sort it.
 
 ## Should you trust your gut about someone?
 
-Yes, as a first reading. Your gut is fast pattern-matching on lots of small signals you never consciously noticed, and it often gets somewhere before your reasoning does. But the same machinery fires on resemblance to old harm, and the two feel identical. Trust it enough to look closer. Test it before you conclude anything about a person.
+Yes, as a first reading. Your gut is fast pattern-matching on lots of small signals you never consciously noticed, and it can get somewhere before your reasoning does. But the same machinery fires on resemblance to old harm, and the two feel identical. Trust it enough to look closer. Test it before you conclude anything about a person.
 
 ## Why the gut deserves respect
 
 Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and it's fast.
 
-Almost everyone has overridden that signal to be polite, or to avoid seeming paranoid, and sometimes it costs a lot. Here's a smaller version: you've stayed at a party an hour longer than your gut wanted, because leaving felt rude, and spent that hour next to someone explaining crypto. If you've overridden it in bigger ways, that makes sense too: you were trying to be fair, and being fair to someone else is not a failure.
+Almost everyone has overridden that signal to be polite, or to avoid seeming paranoid, and sometimes it costs a lot. Here's a smaller version: you've stayed at a party an hour longer than your gut wanted, because leaving felt rude, and spent that hour next to someone explaining crypto. If you've overridden it in bigger ways, that's understandable too: you were trying to be fair, and being fair to someone else is not a failure.
 
 ## Why the gut can't be the whole case
 
@@ -174,9 +182,9 @@ The feeling of certainty is a sensation. Your brain produces the same one whethe
 
 ## What is a smoke-alarm reading?
 
-A smoke-alarm reading is a gut feeling that fired on resemblance rather than on anything this person did. It arrives as certainty but won't unpack into specifics. You reach for details and find only atmosphere: "something about him," "bad energy," "I just knew." Like the one in your kitchen, it's loud, and it's often set off by toast.
+A smoke-alarm reading is a gut feeling that arrives as certainty but won't unpack into specifics. You reach for details and find only atmosphere: "something about him," "bad energy," "I just knew." Often it has fired on resemblance rather than on anything this person did, but not always, and from the inside you can't tell which. Like the one in your kitchen, it's loud, and sometimes it's set off by toast.
 
-[Chapter one](ch:you-learned-to-see-this-is-how-you-learn-to-weigh) introduced the alarm that can't tell toast from fire. It fires on things that only look like danger, and so does this one. A **sensor** reading is the other kind. With some effort it unpacks into present-tense specifics, things a camera would have caught.
+[Chapter one](ch:you-learned-to-see-this-is-how-you-learn-to-weigh) introduced the alarm that can't tell toast from fire. The camera works the other way round: it records only what was said or done. A **sensor** reading is a feeling with camera facts behind it, things a camera would have caught, in the present tense.
 
 ## The ten-minute test
 
@@ -188,40 +196,53 @@ Ask yourself: can I name what set it off, in things a camera would have caught?
 
 Give the feeling ten minutes and a piece of paper. Write down only what a camera would have recorded. Mood words and adjectives about energy don't count.
 
-**Sensor** sounds like this once you sit with it: *he answered a question I didn't ask. She looked at her phone when I mentioned the money. His story about Tuesday doesn't fit what he said on Sunday. Everyone at that table went quiet when he walked in.* Specifics. Present tense.
+A **sensor** reading unpacks into camera facts, and they sound like this: *he answered a question I didn't ask. She looked at her phone when I mentioned the money. His story about Tuesday doesn't fit what he said on Sunday. Everyone at that table went quiet when he walked in.* Specifics. Present tense.
 
-**Smoke alarm** resists unpacking. The camera test is brutal on vibes. "He had a dark energy" becomes "he wore a black jacket and didn't laugh at my joke," which describes every bass player alive. That still counts for something. It counts as a reading about resemblance, and you treat it as one.
+What you've stopped doing counts too, because a camera would have recorded it: *I stopped bringing things up. I rehearse a sentence before I say it. I read his mood before I speak.* Your own shrinking is a camera fact.
+
+A **smoke alarm** reading resists unpacking, and the camera test is hard on vibes: "he had a dark energy" becomes "he wore a black jacket and didn't laugh at my joke," which tells you very little. That still counts for something. It's a reading about how you felt, and you treat it as one.
+
+Being unable to put a feeling into words is common, and it doesn't make the feeling false. It's common after trauma, in a second language, and when the details have been trained out of you. If you get only atmosphere, the response is caution and a second person, not dismissal.
 
 ::: tree What did ten minutes give you?
-- If you're frightened for your safety, or there's been a threat → Skip the test. Leave, decline, get somewhere safe. Go to [When weighing stops](ch:when-weighing-stops).
-- If you wrote down three or more camera facts → Sensor reading. You've got something to weigh. Take it to [What is evidence?](ch:what-is-evidence) and [One thing is not a pattern](ch:one-thing-is-not-a-pattern).
-- If you wrote down one or two → Partial reading. Keep the list and keep watching. One thing isn't a pattern yet.
-- If you got only atmosphere → Smoke alarm. Worth some caution. Ask whose voice it is before you conclude anything.
+- If you're frightened for your safety, or there's been a threat → Skip the test. Leave with a plan, decline, or get somewhere safe; if you share a home, talk to a service first. Go to [When weighing stops](ch:when-weighing-stops).
+- If you wrote down specific camera facts that repeat → Sensor reading. You've got something to weigh. Take it to [What is evidence?](ch:what-is-evidence) and [One thing is not a pattern](ch:one-thing-is-not-a-pattern).
+- If you wrote down one or two that haven't repeated → Partial reading. Keep the list, notice whether it repeats, and tell one person you trust. One thing isn't a pattern yet.
+- If you got only atmosphere → Smoke alarm. Be careful and talk to one person you trust. Ask whose voice it is before you conclude anything about them.
 - If you got a loop of "what if" that every answer feeds → That may be anxiety rather than your gut. [Gut feeling or anxiety](ch:gut-feeling-or-anxiety) has the table.
 :::
 
-## Sensor or smoke alarm? Sort ten real ones
+These tests are aids, and a worried mind can bend them, finding three camera facts for a fear it already holds or none for a danger it can't yet name. Go through your list with one person you trust before you act on it.
+
+Do the ten minutes once per worry, then stop. If the same worry returns with nothing new in it, that's the loop in the last branch, and another round will only feed it. If you keep checking and the relief never lasts, a therapist who works with this can help more than another list.
+
+## Camera fact or smoke alarm? Sort eleven real ones
 
 Decide before you tap.
 
 ::: sort
-- "He answered a question I didn't ask." || Sensor. Specific, present tense, and a camera would have caught it. One instance, so keep watching.
+- "He answered a question I didn't ask." || Camera fact. Specific, present tense, and a camera would have caught it. One instance, so it isn't a pattern yet.
 - "Something about her energy was off." || Smoke alarm, for now. Run the camera test. What did she actually do?
-- "She looked at her phone every time I mentioned money." || Sensor. Specific, and it happened more than once.
+- "She looked at her phone every time I mentioned money." || Camera fact, and it repeated.
 - "He reminds me of my ex." || Smoke alarm, and an honest one. That's resemblance. Ask which layer it comes from.
-- "His story about Tuesday doesn't match what he said on Sunday." || Sensor. It's checkable, so check it.
-- "I just know he's cheating." || Smoke alarm, unless you can list what changed. A new passcode, new gym hours, a name that came up a lot and then stopped: those are sensor items.
-- "Everyone at the table went quiet when he walked in." || Sensor. Other people's detectors are data too.
-- "I felt sick the moment I met her." || Either. Spend the ten minutes. If nothing comes, it's an alarm, and you can still keep your distance.
-- "He pushed back when I said I'd get a cab home on my own." || Sensor, and a serious one. How someone treats your first no is evidence.
-- "The group felt weirdly perfect." || Partial. Ask what made it perfect. Everyone agreeing with the leader, or three people asking for your number in the first hour, are sensor items. [Weighing a group](ch:weighing-a-group) takes it from there.
+- "His story about Tuesday doesn't match what he said on Sunday." || Camera fact. If it matters, ask him about it. Asking is how you find out, and searching his things isn't.
+- "I just know he's cheating." || Smoke alarm, unless you can list what changed. New gym hours, or a name that came up a lot and then stopped, can be camera facts, and the response is to ask. They aren't permission to check his phone, and a new passcode can be someone staying safe.
+- "Everyone at the table went quiet when he walked in." || Camera fact. Other people's reactions are data too.
+- "I felt sick the moment I met her." || Either. Spend the ten minutes. If nothing comes, it's an alarm, which doesn't make it false. Keep your distance and tell someone.
+- "He pushed back when I said I'd get a taxi home on my own." || Camera fact, and a serious one. How someone treats your first no is evidence.
+- "The group felt weirdly perfect." || Not yet a camera fact. Ask what made it perfect. Everyone agreeing with the leader, or three people asking for your number in the first hour, are camera facts. [Weighing a group](ch:weighing-a-group) takes it from there.
+- "I stopped bringing things up with him." || Camera fact. Your own shrinking is something a camera would have recorded. If you're doing it to avoid his reaction, go to [When weighing stops](ch:when-weighing-stops).
 :::
 
 ## Should I trust my gut about cheating?
 
-Trust it enough to look at what changed, and not enough to convict. A gut picking up real change can usually name it: new passwords, new hours, a story with gaps in it. A gut that names nothing, and gets louder at 2am, is more likely an alarm or anxiety. Behaviour you can describe beats a feeling you can't.
+Trust it enough to look at what changed, and not enough to convict. A gut picking up real change can usually name it: new hours, a story with gaps in it, a name that came up a lot and then stopped.
 
-Reading someone's "recently played" at 2am for evidence of a secret emotional life is a hobby. You've probably read a playlist like a ransom note at least once. Why 2am readings run hot is in [The state you're judging from](ch:the-state-youre-judging-from). Why a suspicion keeps finding support once you start looking is in [The file that builds itself](ch:the-file-that-builds-itself).
+A change like that is a reason to ask. It is never a reason to check their phone, follow them or go through their things. That is control, and a new passcode can be someone protecting themselves.
+
+A gut that names nothing, and gets louder at 2am, may be an alarm or anxiety, and it may not. Behaviour you can describe beats a feeling you can't, and dread about your physical safety is worth acting on either way (see the box at the top).
+
+Reading someone's accounts, playlists or messages at 2am for signs of a secret life doesn't answer the question. It feeds it. Why 2am readings run hot is in [The state you're judging from](ch:the-state-youre-judging-from). Why a suspicion keeps finding support once you start looking is in [The file that builds itself](ch:the-file-that-builds-itself).
 
 ## When the gut was right
 
@@ -234,7 +255,7 @@ One: he has given her three different reasons why he's between apartments. Two: 
 
 Three items. A sensor reading. She doesn't accuse him of anything. She says no to the loan and asks for his new landlord's name, so she can help with the move.
 
-He goes cold, and she feels the old pull to say sorry and fix it. Then he says she obviously doesn't trust him after everything he's shared with her, and that his ex was exactly the same. It's manipulation: a guilt trip built to put the loan back on the table.
+He goes cold, and she feels the old pull to say sorry and fix it. Then he says she obviously doesn't trust him after everything he's shared with her, and that his ex was exactly the same. The loan is back on the table, and the conversation is now about her loyalty.
 
 Two weeks later a mutual friend tells her Chris owes money to two other women he met this year. Both heard about the same deposit. Her stomach turns, and for a moment she feels foolish for having liked him at all.
 :::
@@ -243,11 +264,7 @@ Liking him was no mistake, since warmth can be real to feel and still sit beside
 
 ## The exception that outranks the test
 
-Dread you can't explain is still worth acting on **for safety**. If you can't name why you don't want to get in the car, don't get in the car.
-
-::: warn This overrides everything above
-You do not need to justify a decision that costs you an inconvenience when the other choice might cost you everything.
-:::
+Dread you can't explain is still worth acting on **for safety**. If you can't name why you don't want to get in the car, don't get in the car. The same goes for going home.
 
 The distinction is between *protecting yourself*, which needs no evidence at all, and *concluding something about a person*, which does. You can decline the ride and hold the question open. Those aren't in conflict, and confusing them is why people either ignore their instincts or convict on them.
 
@@ -256,17 +273,23 @@ The distinction is between *protecting yourself*, which needs no evidence at all
 Cover the page and answer first.
 
 ::: sort
-- What counts as a camera fact? || Something said or done, in the present tense. Mood words don't count.
+- What counts as a camera fact? || Something said or done, including what you've stopped doing or saying. Mood words don't count.
 - When does unexplained dread win anyway? || Safety. Protecting yourself needs no evidence. Concluding something about a person does.
 - You've just met someone and "something's off." What do you ask yourself? || Can I name what set it off, in things a camera would have caught?
 - How long do you give the feeling? || Ten minutes and a piece of paper.
 :::
 
 ::: try Try it next time the feeling arrives
-Set a ten-minute timer and write only what a camera would have recorded. If you get three concrete items, you have a sensor reading and something to weigh. If ten minutes gives you nothing but atmosphere, you have an alarm. Notice it, stay a little careful, and don't act on it beyond caution.
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
+Set a ten-minute timer and write only what a camera would have recorded, including anything you've stopped doing or saying. If you get specific camera facts that repeat, you have a sensor reading and something to weigh. If ten minutes gives you nothing but atmosphere, you have an alarm, which isn't false but is unproven. Be careful, tell one person you trust, and if the feeling is about your safety, act on it. Do this once per worry, then stop.
 :::
 
 Sometimes ten minutes gives you neither specifics nor quiet, only a loop of what-ifs that every answer feeds. That's often not your gut at all, and [Gut feeling or anxiety](ch:gut-feeling-or-anxiety) shows how to tell.
+
+## Sources
+
+- Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. *American Psychologist*, 64(6), 515–526.
 
 === gut-feeling-or-anxiety
 title: Gut feeling or anxiety
@@ -278,7 +301,7 @@ Intuition and anxiety feel alike at first. Both go off in your chest, both say "
 
 The difference is what each one does with an answer. Give intuition a fact and it either settles or sharpens into a better question.
 
-Give anxiety a fact and it thanks you, files it, and asks for three more. Anxiety is like a friend who watches you lock the door and then asks whether you're sure you locked it. Then it asks you to film yourself doing it, and afterwards it wonders whether the video might be from yesterday.
+Give anxiety a fact and it thanks you, files it, and asks for three more. Anxiety is like a friend who watches you lock the door and then asks whether you're sure you locked it, and who isn't reassured by your answer.
 
 Intuition informs. Anxiety interrogates. One quick question tells you which one has the microphone.
 
@@ -334,7 +357,7 @@ That matters for how you use this book. Most of it says *gather more information
 
 Attachment panic fires on distance: a slow reply, a quiet evening, vague plans. It asks for contact, and contact calms it until the next gap. Intuition fires on behaviour, such as a story that changed or a promise that broke, and it stays put after they text back. If a reply fixes the feeling, the feeling was about the gap.
 
-You've probably done more forensic analysis of "haha" against "hahaha" than most police forces have done of anything. That was attachment panic holding the magnifying glass. If you've ever pushed someone away by asking for one more reassurance, it makes sense: the feeling was trying to close a gap that hurt, and asking was the only way you knew. What reply speed and punctuation can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
+You've probably read "haha" and "hahaha" for longer than either deserved. That was attachment panic holding the magnifying glass. If you've ever pushed someone away by asking for one more reassurance, it makes sense: the feeling was trying to close a gap that hurt, and asking was the only way you knew. What reply speed and punctuation can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
 
 ## Is it intuition or trauma?
 
@@ -344,7 +367,7 @@ The full dig, layer by layer, is in [Your detector has a history](ch:your-detect
 
 ## Is it anxiety or manipulation?
 
-It can be both, and each can feed the other. Anxiety reads threat into ordinary things. Manipulation makes ordinary-looking things threatening on purpose, and living with it makes most people anxious. So skip the question of which one it is. Write down what the other person did, in specifics, and check whether it keeps happening.
+It can be both, and each can feed the other. Anxiety reads threat into ordinary things. Manipulation makes ordinary-looking things threatening on purpose, and living with it makes most people anxious. So skip the question of which one it is. Write down what the other person did, in specifics, and notice whether it keeps happening.
 
 ::: warn Anxiety doesn't cancel your evidence
 If someone points at your anxiety, your diagnosis or your therapy to dismiss a specific thing you've raised, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). And if you're afraid for your safety, it doesn't matter which of the five feelings it is. Go to [When weighing stops](ch:when-weighing-stops).
@@ -387,6 +410,8 @@ If anxiety, doubt or old alarms are running more of your life than you'd like, [
 :::
 
 ::: try Try the one-answer test
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Next time the feeling hits, write down the one fact that would settle it. Get it if you safely can, then set a timer for an hour. If it's still settled when the timer rings, it was a real question. If it's back with a new one, that was anxiety, and the answer to anxiety is rarely another answer.
 :::
 
@@ -550,6 +575,8 @@ Wes calls inside a minute. "Oh no. Oh, Dan. Drinks are on me Friday. The first t
 :::
 
 ::: try Try it in two minutes
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Take the last time someone said you were overreacting. Write three lines. One: where the event sits on the dial. Two: what you actually did and said, as a list. Three: who said "overreacting," and what it saved them from talking about. Read the three lines back as if a friend had written them.
 :::
 
@@ -710,6 +737,8 @@ Name each one before you tap. One line asks for the check instead of the bias.
 :::
 
 ::: try Try it today
+**Not if you're afraid of this person, or they check your phone.** Don't write this down or ask them. Read [When weighing stops](ch:when-weighing-stops) first.
+
 Pick one judgement you made about someone this week. Run it past two cards from the guide and write each counter-move's answer in a line. If your judgement survives both, keep it with more confidence. If it doesn't, you've just saved somebody a very strange conversation.
 :::
 
