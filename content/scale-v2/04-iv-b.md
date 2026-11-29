@@ -476,7 +476,7 @@ Couples have two minds, and sometimes both claim to be the injured party: [When 
 
 ## Sources
 
-- Smith, C. P., & Freyd, J. J. (2014). Institutional betrayal. *American Psychologist*, 69(6), 575–584. https://doi.org/10.1037/a0037564
+- Smith, C. P., & Freyd, J. J. (2014). Institutional betrayal. *American Psychologist*, 69(6), 575–587. https://doi.org/10.1037/a0037564
 
 === when-you-both-say-victim
 title: When you both say you’re the victim
@@ -506,7 +506,7 @@ Ask yourself: which of us listens for the other's key?
 
 Reactive abuse is a survivors' and support workers' term, not a diagnosis. It describes what happens when someone controlled or provoked for a long time finally reacts, by screaming, swearing, shoving or throwing something, and the controlling person then holds up that reaction as proof that the victim is the abuser, or that the abuse is mutual. The name is clumsy, because the reaction is the one part that isn't the pattern. This book uses it because it's the word people search for.
 
-Sometimes the reaction is engineered. Pressure is applied steadily until something gives, and that moment becomes the official story. The hour before it disappears. The Pattern Decoder calls this [baiting](/playbook/baiting). The finish is often [DARVO](/playbook/darvo): deny, attack, and reverse victim and offender, so the person who was pushed for an hour becomes the person who "attacked" in front of everyone.
+Sometimes the reaction is engineered. Pressure is applied steadily until something gives, and that moment becomes the official story. The hour before it disappears. The Pattern Decoder calls this [baiting](/playbook/baiting). The finish can be [DARVO](/playbook/darvo): deny, attack, and reverse victim and offender, so the person who was pushed for an hour becomes the person who "attacked" in front of everyone.
 
 ::: bridge silence:being-provoked-into-being-the-bad-one
 [Being provoked into being the bad one](/silence/being-provoked-into-being-the-bad-one) in The Silence, written for men who are being abused, explains how a manufactured incident is built and why walking away still works, even though it feels like losing.
@@ -620,6 +620,7 @@ If the fear test pointed even partly at you, the honest next step is the mirror,
 
 ## Sources
 
+- Harsey, S. J., Zurbriggen, E. L., & Freyd, J. J. (2017). Perpetrator responses to victim confrontation: DARVO and victim self-blame. *Journal of Aggression, Maltreatment & Trauma*, 26(6), 644–663. https://doi.org/10.1080/10926771.2017.1320777
 - Johnson, M. P. (2008). *A typology of domestic violence: Intimate terrorism, violent resistance, and situational couple violence*. Northeastern University Press.
 - National Domestic Violence Hotline (n.d.). *Should I go to couples therapy with my abusive partner?* https://www.thehotline.org/?p=1410
 - Swan, S. C., & Snow, D. L. (2002). A typology of women's use of violence in intimate relationships. *Violence Against Women*, 8(3), 286–319.

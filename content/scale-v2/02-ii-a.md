@@ -67,7 +67,7 @@ Once you have the voice, ask two more.
 
 Calling your alarm wrong would be the same move the people who hurt you made, in kinder language.
 
-Hypervigilance is often *right*. People who grew up reading a dangerous adult can be very sharp observers, because they had to. A very sensitive instrument is excellent at detection and prone to false alarms.
+Hypervigilance is often *right*. People who grew up reading a dangerous adult can become very alert to small signals, because they had to. A very sensitive instrument is excellent at detection and prone to false alarms.
 
 So treat its output as a first reading. Let it tell you *look here*. Don't let it tell you *you already know*. Your history is yours to dig through, privately, by choice. If the person you're worried about says your alarm is only your trauma talking, that is the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) warns about.
 
@@ -138,7 +138,7 @@ It can't be dismissed either: dismissing it is how people get talked back into h
 
 ## Why the gut deserves respect
 
-Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and fast.
+Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and fast. Intuition earns trust where situations repeat and you've had feedback on your guesses; it earns much less with a stranger or a new situation, which is when you most want it.
 
 Almost everyone has overridden that signal to be polite, and sometimes it costs a lot. If you have, that's understandable: you were trying to be fair.
 

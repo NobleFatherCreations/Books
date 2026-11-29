@@ -73,7 +73,7 @@ Family court reports, welfare reports, custody evaluations: the names change by 
 
 Courts have missed abuse. In 2020 a panel commissioned by the Ministry of Justice in England and Wales, with Rosemary Hunter, Mandy Burton and Liz Trinder as its lead authors, gathered more than 1,200 responses.
 
-The evidence described domestic abuse being minimised in children's cases, and courts putting undue priority on contact with the other parent. Changes followed. Practice still varies by court, and by person.
+The evidence described domestic abuse being minimised in children's cases, and courts putting undue priority on contact with the other parent. Practice still varies by court, and by person.
 If a report gets you wrong, the top rung of [What is evidence](ch:what-is-evidence) applies: records beat adjectives. Answer it through a lawyer, with dates and documents. [Family court, honestly](/longafter/family-court-honestly) in The Long After covers what helps.
 
 ## What a good expert sounds like
