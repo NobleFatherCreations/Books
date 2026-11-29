@@ -367,7 +367,7 @@ Asking is the first half of the test. The second half is what happens after you'
 Ask yourself: what rule did I assume they were breaking?
 :::
 
-::: warn This cuts both ways — it is not a shield
+::: warn This cuts both ways, and it is not a shield
 Cultural, generational or neurological framing doesn't neutralise a harmful act. "That's just how we do things here" is a defence the Decoder catalogues, and it's used to protect real harm constantly.
 
 The line is the one from [The gradient](ch:the-gradient): does this **differ from your expectations**, or does it **reduce the moves available to you**? Difference is difference. Control is control in any dialect, and no tradition, diagnosis or generation converts one into the other.

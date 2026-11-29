@@ -387,7 +387,7 @@ That last one is the strongest. An honest account can survive you talking to the
 
 There's one big exception. If the story is about someone being hurt or frightened, "please don't tell him I told you" may be about safety. Then you keep the confidence, and you don't go and check with the person they're afraid of.
 
-::: warn The inversion — read this before using the chapter
+::: warn The inversion: read this before using the chapter
 **Survivor accounts are frequently the only evidence that exists.**
 
 Coercion is done in private, on purpose. Often nobody else saw it, nothing was recorded and nothing was written down. That gap comes with the harm, and it counts for nothing against the account. This chapter is not a licence to disbelieve people by default. Using it that way would make you exactly the obstacle that keeps this kind of harm working.

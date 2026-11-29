@@ -338,7 +338,7 @@ Keep it somewhere private and boring. It's a file on your own judgement, and it 
 
 ## A year of entries
 
-Here's what a logbook looks like once it's had time to fill in. Five calls, one person, about twelve months.
+This is a logbook after it has had time to fill in. Five calls, one person, about twelve months.
 
 ::: compare One year of calls
 | The call | How sure | What would show me wrong | What happened |
@@ -610,7 +610,7 @@ So the headline behaviour can stop while the shape underneath stays put. Don't o
 
 ## The before-and-after audit
 
-Here's what real and performed change tend to look like at one, six and twelve months. Treat the months as rough marks. Some real change is slower, and one slip owned quickly doesn't cancel it.
+Real and performed change tend to look different at one, six and twelve months. Treat the months as rough marks. Some real change is slower, and one slip owned quickly doesn't cancel it.
 
 ::: compare Real change and performed change
 | | Real change | Performed change |
