@@ -146,7 +146,7 @@ Cover the top of this page. Before any test, the gate asks about seven things. H
 - Is a child… || At risk. Any worry about a child's safety counts.
 - What happened when you… || Last refused them something. What actually happened, not what you imagine.
 - Are they cutting you… || Off from help, or making leaving hard or dangerous.
-- And if any answer is yes? || Don't test. Leave or get help.
+- And if any answer is yes? || Don't test. Get help, and plan any leaving with a domestic abuse service first.
 :::
 
 ## If you ticked a line
@@ -183,7 +183,7 @@ The test is ours, built on the plain I-statement format (the act, then its effec
 
 ## Step 1: Set the conditions
 
-Pick a calm moment: sober, rested, daylight, just the two of you. People behave differently with witnesses, and that difference is a separate test ([Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)).
+Pick a calm moment: sober, rested, daylight, just the two of you, somewhere you can walk out of. People behave differently with witnesses, and that difference is a separate test ([Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)).
 
 Pick something small, true and recent, ideally something that has happened more than once, and bring one sample. If you arrive with eleven years of grievances in a binder, the response will be about the binder.
 
@@ -217,7 +217,7 @@ Say the sentence once. Then stop. Don't soften it, and don't apologise for raisi
 
 ## Step 4: Watch the shape
 
-Healthy responses are often not pleasant. A decent person who is tired, embarrassed or caught out may get defensive, say something sharp, argue about whether it was three times or two, or need a day. What they eventually do is **engage with the content.** They dispute the facts or accept them, explain, apologise, or come back to it that evening. The subject stays the subject.
+Healthy responses are often not pleasant. A decent person who is tired, embarrassed or caught out may get defensive, say something sharp, argue about whether it was three times or two, or need a day. They don't threaten or frighten you. What they eventually do is **engage with the content.** They dispute the facts or accept them, explain, apologise, or come back to it that evening. The subject stays the subject.
 
 In a coercive response, the behaviour never gets addressed. The response attacks *the act of naming itself*, and the conversation reroutes to you.
 
@@ -247,9 +247,9 @@ No. Defensiveness is what most people do when they hear they've hurt someone, gu
 
 There are two clear outcomes and one that needs time.
 
-**The subject stayed.** However messily, they dealt with what you raised. That's a healthy result. It doesn't make them a saint. It means this subject is safe to raise with this person. A good reply once is only a start, because people who control can sound open when it suits them, so Step 6 matters.
+**The subject stayed.** However messily, they dealt with what you raised. That's a healthy result. It doesn't make them a saint. It means this subject was safe to raise this time. A good reply once is only a start, because people who control can sound open when it suits them, so Step 6 matters.
 
-**The subject moved to you.** Your memory, mood, loyalty or tone took its place, and the original behaviour never got discussed. One result like this is an observation. Write it down. If you've come away doubting yourself, that doubt came from the reroute, and it says nothing about whether what you raised was fair.
+**The subject moved to you.** Your memory, mood, loyalty or tone took its place, and the original behaviour never got discussed. One result like this is an observation. Note it where only you can reach it. If you've come away doubting yourself, that doubt came from the reroute, and it says nothing about whether what you raised was fair.
 
 **"Can we talk tomorrow?"** That's fine, if tomorrow arrives. If tomorrow keeps not arriving, the timing has become the subject, and you have your result.
 
@@ -257,7 +257,7 @@ One pass doesn't clear anyone, and one fail doesn't convict anyone: [One thing i
 
 ## Step 6: Run it again in a few weeks
 
-The response in the room is only half the test. The real signal arrives over the following weeks.
+The response in the room is only half the test. The real signal arrives over the following weeks. If the first time brought a reroute or a big reaction, don't run it again: talk to someone you trust first.
 
 - Did the behaviour change?
 - Was raising it held against you later?
@@ -279,7 +279,7 @@ Carla laughs. "Here we go. Is this your therapist's idea? You've been so fragile
 
 Three weeks later it happens again, at a birthday. He raises it again. "We already did this. You're obsessed. It's a bit worrying." At the next dinner a friend asks him quietly whether he's "doing okay." Carla has been telling people he's struggling.
 
-Both times the subject moved to his mind: [gaslighting](/playbook/gaslighting) about the tone, [weaponised therapy-speak](/playbook/weaponized-therapy-speak) about his "fragility," and a quiet [smear campaign](/playbook/smear-campaigns) behind it.
+Both times the subject moved to his mind: [gaslighting](/playbook/gaslighting) about the tone, [weaponised therapy-speak](/playbook/weaponized-therapy-speak) about his "fragility," and what looks like a quiet [smear campaign](/playbook/smear-campaigns) behind it.
 
 He writes the second date under the first, then calls his brother before he raises it a third time.
 :::
@@ -309,7 +309,7 @@ Cover the answers. For each reply, decide: did the subject stay, or did it move 
 ::: try Try it this week
 {safe}
 
-Write the sentence first, in a note only you can open: act, then effect, under 30 words. Say it once, at a calm moment, and stop talking. Within an hour, write one line, in your head or where only you can reach it: where did the subject go? Then set a reminder for three weeks from now that says "Can I raise it again?"
+Write the sentence first, in a note only you can open: act, then effect, under 30 words. Say it once, at a calm moment, and stop talking. Within an hour, write one line, in your head or where only you can reach it: where did the subject go? Then set a reminder for three weeks from now, worded so only you would understand it
 :::
 
 An apology is good, and also not the end of the test, because apologies have forgeries: [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit).
@@ -407,11 +407,11 @@ Bev goes to bed annoyed.
 
 Over coffee the next morning: "I said that badly last night. I read your screen twice this week, and that's not okay. I'll stop. If I do it again, tell me."
 
-Ray writes the date on the calendar by the fridge, and one line: *Won't read my screen.*
+Ray writes the date in his diary, and one line: *Won't read my screen.*
 
 In week three she leans over, catches herself and says, "Sorry. Habit."
 
-Six weeks on, he turns the calendar page. She hasn't mentioned the apology once, or suggested he ought to be grateful for it.
+Six weeks on, he looks back through his diary. She hasn't mentioned the apology once, or suggested he ought to be grateful for it.
 :::
 
 Bev stopped when asked, and nothing was charged for the asking. If she hadn't, or if asking had cost Ray something, it would be [monitoring](/playbook/monitoring-surveillance), and the gate comes first.
@@ -547,10 +547,10 @@ Turn the price list around, too: what does a no cost the people who live with yo
 
 ## Why do I feel scared to say no to my partner?
 
-Because part of you has already priced it. If picturing a small refusal makes you rehearse justifications and brace for their mood, you've learned what a no costs in this relationship, and that learning is data, not a flaw in you.
+Because part of you has already priced it. If picturing a small refusal makes you rehearse justifications and brace for their mood, you've learned what a no costs, here or in an earlier relationship, and that learning is data, not a flaw in you.
 
 ::: pull
-If you can't bring yourself to refuse something small, **you already know what a no costs here.**
+If you can't bring yourself to refuse something small, **you may already know what a no costs here.**
 :::
 
 [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) has the full gate. If the dread is physical rather than social, don't run this test: [When weighing stops](ch:when-weighing-stops).

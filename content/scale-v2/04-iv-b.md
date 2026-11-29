@@ -12,7 +12,7 @@ Picture a stage. Personality plays the same show to a full house and an empty on
 
 ## Personality is the same show every night
 
-A man who is brusque with waiters, colleagues, his mother and you is brusque. That may be unpleasant to live with, and it tells you about him. A man who is warm with everyone and cutting only with you, only when nobody else is present, is targeting you.
+A man who is brusque with waiters, colleagues, his mother and you is brusque. That may be unpleasant to live with, and it's no excuse if it shrinks your choices. A man who is warm with everyone and cutting only with you, only when nobody else is present, is targeting you.
 
 Personality is expensive to switch on and off. A genuine short temper rarely waits politely for the in-laws to leave. Strategy is selective: it turns up where it's useful and disappears where it would cost something. "That's just how he is" has no answer to the plain observation that it's how he is with nobody else.
 
@@ -359,7 +359,7 @@ Here are three beliefs to drop before you start.
 
 ::: myth
 - **Myth:** If the people are kind, the place is safe. / **True:** Kind people inside a bad structure still produce bad outcomes. Judging an institution by the person in front of you is like judging the weather by the person handing you an umbrella.
-- **Myth:** Something this consistent must have been planned. / **True:** Most institutional harm is ordinary self-protection, compounding. Nobody needs to coordinate for the result to be the same every time.
+- **Myth:** Something this consistent must have been planned. / **True:** A lot of institutional harm is ordinary self-protection, compounding. Nobody needs to coordinate for the result to be the same every time.
 - **Myth:** Their policy says they take concerns seriously, so they do. / **True:** The policy tells you what they want to be seen to reward. What happened to the last three people who raised a concern tells you what they actually reward.
 :::
 
@@ -381,7 +381,7 @@ Ask yourself: what happened to the last person who complained?
 
 ## Why did nobody do anything when I reported it?
 
-Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none. Ask where your report went, who could act on it, and what acting would have cost them. If you've wondered whether you reported it badly or too late, that question points at you when it should point at the chain.
+Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none. Ask where your report went, who could act on it, and what acting would have cost them. If you've wondered whether you reported it badly or too late, that question points at you when it should point at the chain. If what happened to you was abuse, a specialist service can support you while you decide what to do: [Find help](/longafter/find-help).
 
 The psychologists Carly Smith and Jennifer Freyd gave this a name in 2014: **institutional betrayal**, an institution harming the people who depend on it, including by failing to respond well when someone reports it. Their work treats the institution's response as a harm of its own, on top of whatever happened first. The Pattern Decoder's page is [institutional betrayal](/playbook/institutional-betrayal).
 
@@ -442,7 +442,7 @@ Who decides? A repairs team that, by the landlord's own website, closes tickets 
 
 Then the last three people who complained. Two neighbours waited months for a broken door. A third wrote to a local reporter and had a contractor within a week.
 
-Nobody there wishes her harm. Nobody there is paid to fix the elevator properly either.
+Nobody there needs to wish her harm. Nobody there is paid to fix the elevator properly either.
 
 She writes one letter, quoting their own policy, listing the five dates she was stuck indoors and the deadline they missed, and copying in the housing inspector. A contractor comes nine days later, with a replacement part.
 :::
@@ -469,6 +469,8 @@ Cover the answers. Which of the five chart questions does each fact answer?
 :::
 
 ::: try Try it today
+{safe}
+
 Find the institution's complaints policy online, and the name of whoever regulates or oversees it. It takes about five minutes. Write both down next to the dates of whatever happened. If you ever have to write the letter, that's half of it done.
 :::
 
@@ -564,7 +566,7 @@ Possibly some of both, and one doesn't cancel the other. If you're the one who i
 
 ### If you snapped
 
-If you screamed, threw something, or pushed back after months of pressure, you are not "the abuser" because of that moment. The fear test is about the pattern, and the pattern may be pointing the other way. It's still yours to own, as something you don't want to happen again, for your own sake as much as theirs. When you feel it coming, leave the room. Afterwards, write down what happened, plainly, while it's fresh: [what is evidence](ch:what-is-evidence) shows how.
+If you screamed, threw something, or pushed back after months of pressure, you are not "the abuser" because of that moment. The fear test is about the pattern, and the pattern may be pointing the other way. It's still yours to own, as something you don't want to happen again, for your own sake as much as theirs. When you feel it coming, leave the room if you safely can. Afterwards, write down what happened, plainly, while it's fresh, somewhere only you can reach: [what is evidence](ch:what-is-evidence) shows how.
 
 ::: bridge silence:if-you-have-done-both
 If you recognise yourself on both sides, [If you have done both](/silence/if-you-have-done-both) in The Silence starts from one line: being harmed does not erase harm done. It sets out which book to use for which part, and in what order.
@@ -587,7 +589,7 @@ By Saturday, Amber's sister has seen the photo. A broken mug on the kitchen floo
 
 The mug is real. On Wednesday she threw it at the wall, not at him, after an hour of him following her from room to room, calling her pathetic in a calm, low voice.
 
-At midnight she runs the fear test on paper.
+At midnight she runs the fear test in a note only she can open.
 
 Who is afraid of whom? She is: she checks his mood from his texts before she comes home. After the mug he made a cup of tea, took the photo and slept fine.
 

@@ -101,13 +101,13 @@ When an argument or a sulk has you braced for the worst, or telling yourself it'
 Ask yourself: am I weighing the argument, or the morning after it?
 
 **[THREE EXPLANATIONS](ch:the-discipline-of-three-explanations)**
-When you've already decided why they did it, and it's the worst possible reason.
+When you aren't afraid of them, but you've already decided why they did it, and it's the worst possible reason.
 Ask yourself: what's the hostile reading, the neutral one, the one about me, and what would tell them apart?
 
 ### You're about to say something, or say no
 
 **[EVIDENCE LADDER](ch:what-is-evidence)**
-When you're sure what they did, and you're about to say it to their face.
+When you're sure what they did, and you're about to raise it with them.
 Ask yourself: is this a record, something I saw, something I concluded, or something I felt?
 
 **[SAFE TO FIND OUT?](ch:before-you-test-is-testing-safe)**

@@ -29,7 +29,7 @@ Picture a ladder in a courtroom. Each rung holds more weight than the one below 
 **Rung four, at the bottom: the feeling.** What it was like. The atmosphere. What you sensed. [The gut chapter](ch:the-gut-sensor-or-smoke-alarm) showed that this can be real pattern-matching running below language. It's also a reading of *you reading them*, and it can't hold a verdict up on its own.
 
 ::: tool EVIDENCE LADDER
-When you're sure what they did, and you're about to say it to their face.
+When you're sure what they did, and you're about to raise it with them.
 Ask yourself: is this a record, something I saw, something I concluded, or something I felt?
 :::
 
@@ -43,7 +43,7 @@ Most arguments about people happen on rung three, and that's why they never end.
 
 You've almost certainly told someone they did something on purpose when they were just bad at it. That's usually hurt looking for a reason, because an explanation is easier to carry than a sting with no cause.
 
-So when you raise something, raise it from the highest rung you have. Say what happened. Keep the inference for later, or for yourself. Why intent is a trap in its own right is in [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap).
+So when you raise something that is safe to raise, raise it from the highest rung you have. Say what happened. Keep the inference for later, or for yourself. Why intent is a trap in its own right is in [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap).
 
 This is also why [gaslighting](/playbook/gaslighting) aims at rung two. It tells you that what you saw and heard didn't happen. If your observations get knocked out, only the record is left standing.
 
@@ -103,7 +103,7 @@ Hannah sorts it on the bus home. For the feeling, she was humiliated. For the ob
 
 She reads it back. A camera couldn't film "made her look stupid". That's rung three, sitting on rung two. She moves it down to inference and writes what a camera would have caught: he corrected her camping story three times, then said, "She always makes things sound more dramatic than they were."
 
-On Sunday she gives Tyler the camera version.
+Tyler has never frightened her, so on Sunday she gives him the camera version.
 
 Tyler frowns. "Three times? I don't think so."
 
@@ -111,7 +111,7 @@ She texts Ben. Ben replies, "at least twice, it was a bit much."
 
 Tyler goes quiet, then apologises. His new manager was at the party, and he'd been nervous and pedantic all night.
 
-Hannah puts the date in her notes app, under "Ben's birthday", with the camera version underneath. In a month she'll look at whether the corrections have stopped.
+Hannah puts the date in a locked note, under "Ben's birthday", with the camera version underneath. In a month she'll look at whether the corrections have stopped.
 :::
 
 ::: bridge longafter:what-to-document-and-how
@@ -148,7 +148,7 @@ Ask yourself: have I actually counted this, or have I just felt it a lot?
 
 You need a number, in a stated window. "Constantly" is not a number. Neither is "every single time," which on inspection often means four times and once in a dream.
 
-Memory counts the way fishermen measure, generously and with hand gestures. Count it, and "always" usually turns out to be two Tuesdays and your birthday. It can surprise you the other way too: "now and then" becomes nine times in six weeks once it's written down, because each one got filed as a one-off. Count on paper, with dates.
+Memory counts the way fishermen measure, generously and with hand gestures. Count it, and "always" usually turns out to be two Tuesdays and your birthday. It can surprise you the other way too: "now and then" becomes nine times in six weeks once it's written down, because each one got filed as a one-off. Count with dates, in a note only you can open.
 
 ## Blank two: how long
 
@@ -225,7 +225,7 @@ If you're filling in the form about yourself, [Your own file](/repair/your-own-f
 :::
 
 ::: try Fill in the form
-Take your current concern and fill in the four blanks on paper or in a note only you can open: *___ times*, over *___ months*, *growing / stable / shrinking*, and when I named it, *___*. Count from messages or a diary rather than from feel. If the last blank stays empty because you've never named it, that's your answer for now, and movement four, starting with [The naming test](ch:the-naming-test), is where you go next.
+Take your current concern and fill in the four blanks in a note only you can open: *___ times*, over *___ months*, *growing / stable / shrinking*, and when I named it, *___*. Count from messages or a diary rather than from feel. If the last blank stays empty because you've never named it, that's your answer for now. Movement four is where you go next. Its first page, [Before you test: is testing safe?](ch:before-you-test-is-testing-safe), comes before [The naming test](ch:the-naming-test).
 :::
 
 Once you suspect someone, the evidence starts arriving on its own. [The file that builds itself](ch:the-file-that-builds-itself) shows how.
@@ -247,7 +247,7 @@ Why does everything they do seem to prove you right? Usually because of somethin
 
 Gina's friend mentions, carefully, that she saw Luis having coffee with his ex.
 
-That night Gina opens a note on her phone. She doesn't call it a file. She calls it "stuff."
+That night Gina opens a locked note on her phone. She doesn't call it a file. She calls it "stuff."
 
 Tuesday: Luis cooks her favourite dinner without being asked. She writes "guilty conscience?"
 
@@ -259,7 +259,7 @@ Friday: he's quiet and goes to bed early. "Pulling away."
 
 On Saturday morning she reads the note back from the top and stops at Tuesday. A man made her dinner, and she filed it as evidence against him. She can't think of a single thing Luis could have done that week that wouldn't have gone in the note.
 
-So she asks him about the coffee. Luis looks puzzled, then remembers. His ex is moving abroad and wanted to give back his good saucepan. He'd forgotten to mention it because it was, in his words, "the least interesting coffee of my life."
+Luis has never frightened her, so she asks him about the coffee. Luis looks puzzled, then remembers. His ex is moving abroad and wanted to give back his good saucepan. He'd forgotten to mention it because it was, in his words, "the least interesting coffee of my life."
 
 Gina deletes the note. That night Luis makes pasta in the saucepan, and she eats it without writing anything down.
 :::
@@ -307,7 +307,7 @@ Ask yourself: what would they have to do to land in the other column?
 
 ## The counter-discipline: keep the acquittals
 
-If you're keeping a record, and for a serious situation you probably should, it needs two columns.
+If you're keeping a record somewhere only you can reach, and for a serious situation you probably should, it needs two columns.
 
 ::: compare The two-column log
 | Against | For (the acquittals) |
@@ -337,7 +337,7 @@ If weeks pass and the right-hand column stays empty while you're honestly lookin
 
 Sometimes the file is one-sided because the person is one-sided. A reader trained to doubt themselves will use this chapter to keep excusing them.
 
-So ask *did I look?* A file with an empty acquittals column after months of honest attention is evidence. One you never opened just shows you what you already believed. And if the person you're worried about says your concerns are "just confirmation bias", ask what's in their other column ([This book in the wrong hands](ch:this-book-in-the-wrong-hands) covers this move). If you're frightened of them, don't keep a file: go to [When weighing stops](ch:when-weighing-stops).
+So ask *did I look?* A file with an empty acquittals column after months of honest attention is evidence. One you never opened just shows you what you already believed. And if the person you're worried about says your concerns are "just confirmation bias", ask what's in their other column ([This book in the wrong hands](ch:this-book-in-the-wrong-hands) covers this move). If you're frightened of them, you don't need the columns: go to [When weighing stops](ch:when-weighing-stops).
 
 The opposite machine exists too. Some files empty themselves: every broken promise gets wiped by "new start, I've changed," until nothing counts against them. The Pattern Decoder calls it [accountability reset](/playbook/accountability-reset). People do it in kitchens, with flowers.
 
@@ -347,7 +347,7 @@ Before you tap, decide where each entry goes, or whether the file is rigged.
 
 ::: sort
 - She was distant on Wednesday, and you filed it as "punishing me" before you asked. || Rung three, an inference, filed as a fact. What did she actually do?
-- She made you tea without being asked, and you wrote "buttering me up." || The file is rigged. That was an acquittal filed as a charge.
+- She made you tea without being asked, and you wrote "buttering me up." || The file is rigged. That was an acquittal filed as a charge, unless kindness only ever arrives after harm.
 - He accepted your "no" to his work party without sulking. || Acquittals column. A no with no price is one of the strongest entries it can hold.
 - You notice you've filed something nice they did as a sign of guilt. What do you ask yourself? || What would they have to do to land in the other column? If the answer is "nothing", the file is rigged.
 - Every entry this month is on the left, and you've been honestly looking for the right. || A real finding. Take it to [One thing is not a pattern](ch:one-thing-is-not-a-pattern) and count it.
@@ -376,7 +376,7 @@ This is the drill for the moment you've already decided why they did it. Nobody 
 Write three explanations that fit the same facts: one hostile, one neutral, one that involves you or the situation. Then ask what would tell them apart. Sometimes it confirms the hostile one.
 
 ::: tool THREE EXPLANATIONS
-When you've already decided why they did it, and it's the worst possible reason.
+When you aren't afraid of them, but you've already decided why they did it, and it's the worst possible reason.
 Ask yourself: what's the hostile reading, the neutral one, the one about me, and what would tell them apart?
 :::
 
@@ -416,7 +416,7 @@ Without looking back up, can you say the whole drill?
 ☐ One neutral explanation, plausible enough that a reasonable person would believe it.
 ☐ One about me or the situation.
 ☐ The question that does the work: what would I see or find out that tells them apart?
-☐ The moment to use it: when I've already decided why they did it, and it's the worst possible reason.
+☐ The moment to use it: when I'm not afraid of them, but I've already decided why they did it, and it's the worst possible reason.
 :::
 
 ### Round two: the moved meeting
@@ -475,7 +475,7 @@ If the neutral explanation won't come, it means one of three things.
 **The case is holding something up.** [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis) covers this: if a neutral explanation would collapse something you're standing on, your mind will refuse to produce one.
 
 ::: warn When not to run the drill
-If you're frightened for your safety, don't generate explanations. Leave, and go to [When weighing stops](ch:when-weighing-stops). The drill is yours to run, privately, by choice: nobody can demand innocent explanations from you with it ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
+If you're frightened for your safety, don't generate explanations: go to [When weighing stops](ch:when-weighing-stops). The drill is yours to run, privately, by choice: nobody can demand innocent explanations from you with it ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
 :::
 
 ::: try Try it once today
@@ -484,7 +484,7 @@ If you're frightened for your safety, don't generate explanations. Leave, and go
 Pick one thing someone did this week that bothered you. Set a timer for ninety seconds and write the four lines: hostile, neutral, you or the situation, and what would tell them apart. Don't decide anything yet. Then do one small, safe thing from the fourth line, such as confirming a date with someone who was there, or asking one plain question. Keep the four lines in your head or in a note only you can open.
 :::
 
-Run honestly, the neutral explanation wins more often than you'd guess, and it's usually something dull. [The boring explanations](ch:the-boring-explanations) counts down the most common ones.
+Run honestly, and when you aren't afraid of them, the neutral explanation often wins, and it's usually something dull. [The boring explanations](ch:the-boring-explanations) counts down the most common ones.
 
 ## Sources
 

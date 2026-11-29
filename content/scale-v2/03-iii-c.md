@@ -14,7 +14,7 @@ Two of you were there. Two of you are certain. One of you is wrong, and neither 
 
 Picture two honest witnesses to the same small event, giving statements in separate rooms. They don't match. The interesting part is what each does next.
 
-Try it. Pick one shared memory that you and someone else tell differently and write your version in three lines. Usually the split is in the details: the day, the order, who said which line. The core tends to survive.
+Try it. Pick one shared memory that you and someone else tell differently and write your version in three lines, somewhere only you can reach. Usually the split is in the details: the day, the order, who said which line. The core tends to survive.
 
 ## How memory rebuilds itself
 
@@ -58,7 +58,7 @@ Ask yourself: are we arguing about what happened, or about which of us is the pr
 
 ## Am I being gaslighted, or do I just have a bad memory?
 
-Possibly both. You can be wrong about a detail and still be gaslit about the pattern. Don't settle it inside one argument: write disputed moments down on the day, and after a few weeks look at which way the corrections fall. A truly bad memory is bad at everything. It doesn't specialise in losing only the conversations where the other person promised to do something.
+Possibly both. You can be wrong about a detail and still be gaslit about the pattern. Don't settle it inside one argument: write disputed moments down on the day, somewhere only you can reach, and after a few weeks look at which way the corrections fall. A truly bad memory is bad at everything. It doesn't specialise in losing only the conversations where the other person promised to do something.
 
 ::: warn If you've been told your memory is the problem
 This chapter isn't asking you to doubt yourself more. The memory research applies to everyone, including the person insisting you're the one who gets things wrong, so keep your own record and trust it over anyone's insistence ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
@@ -136,7 +136,7 @@ It's the third time this year. In January it was the dentist bill she'd promised
 
 He books a check-up. It's fine.
 
-So he starts writing things down on the day, in a notes app with a passcode. By May the comparison table fits his notes: three disputes, all settled her way, each ending in an attack on his mind. When he mentioned the notes, she said, "Writing down what I say? That's sick." This is gaslighting.
+So he starts writing things down on the day, in a notes app with a passcode. By May the comparison table fits his notes: three disputes, all settled her way, each ending in an attack on his mind. When he mentioned the notes, she said, "Writing down what I say? That's sick." Every row of the table fits.
 
 Then he finds the March text. "leave the insurance with me, I'll sort it tonight x". He forwards it to himself, then shows her.
 
@@ -218,7 +218,7 @@ Picture a screenshot as a photo under glass, with four edges, held in somebody's
 
 A recording is a screenshot that moves, with its edges in time. It starts when someone pressed record, usually after the thing that made them want to. A clip of someone shouting doesn't show the forty minutes before, or who raised their voice first. When did it start? When did it stop? Who's holding the phone?
 
-If you're thinking of recording someone yourself, the rules on recording people without telling them differ a lot from place to place, so check the rules where you live. And if they'd be angry to find out, read [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) first.
+If you're thinking of recording someone yourself, the rules on recording people without telling them differ a lot from place to place, so check the rules where you live. And if finding out could put you at risk, read [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) first.
 
 ## How to tell if it's fake or AI-made
 
@@ -255,7 +255,7 @@ Name the four edges and the hand from memory, then check against the list, which
 
 ## Keeping your own screenshots
 
-When you're the one keeping a record, keep it whole: the full thread with the dates showing, never cropped for drama. A complete record holds up when someone disputes it. A cropped one hands them the argument.
+When you're the one keeping a record, keep it whole and somewhere only you can reach: the full thread with the dates showing, never cropped for drama. A complete record holds up when someone disputes it. A cropped one hands them the argument.
 
 And when you send a thread to a friend to ask "am I overreacting?", send all of it, including your own worst line, or your friend will hand you back exactly the verdict you cropped for. If you've sent a crop in the heat of a bad night, you were looking for someone to say you weren't wrong, which is easy to understand.
 
@@ -363,7 +363,7 @@ Believe an account provisionally, in proportion to who saw it and what the telle
 - **Specificity.** Real accounts contain odd, undramatic detail: the wrong day of the week, what was on the counter. Constructed accounts tend to be smoother.
 - **Consistency without rigidity.** Truthful retellings vary in wording while holding the core. Word-perfect repetition is as notable as contradiction.
 - **Cost to the teller.** Accounts that include the teller's own poor behaviour, or that are told reluctantly, carry more weight.
-- **Proportion.** Does the emotional weight match the events, in either direction? Flat delivery of something enormous is common, and it isn't a red flag.
+- **Proportion.** Does the emotional weight match the events, in either direction? Flat or patchy delivery of something enormous is common after frightening events, and it isn't a red flag.
 
 ## Name the distortion
 
@@ -379,7 +379,7 @@ Before you tap, name what happened to the story on the way to you.
 
 ## The questions to ask the messenger
 
-A few calm questions sort most accounts.
+A few calm questions sort most accounts. Don't put them to someone telling you what was done to them.
 
 ::: script
 **You:** "Did you see it yourself, or did someone tell you?"

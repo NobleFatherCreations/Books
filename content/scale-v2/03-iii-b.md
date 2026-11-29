@@ -6,7 +6,7 @@ short: Manipulation or just tired? Usually tired. Most behaviour that looks like
 ---
 Manipulation is an expensive explanation.
 
-For it to be true, someone has to want something from you, plan for it, keep it going for weeks, and remember what they told everyone. They have to do all that while holding down a job and remembering to buy milk. Some people do run that operation. Most people can't remember which of their passwords has the exclamation mark.
+For it to be true, someone has to want something from you, keep it going for weeks, and remember what they told everyone. They have to do all that while holding down a job and remembering to buy milk. Some people do run that operation. Most people can't remember which of their passwords has the exclamation mark.
 
 If you've ever lain awake building a case against someone, you were most likely trying to understand a hurt, and nothing in this chapter is here to laugh at that.
 
@@ -64,9 +64,9 @@ Ask yourself: what's the most boring reason this could have happened?
 
 ## The economy test
 
-Ask: *how much work would this have to be, for it to be strategy?* The hostile reading needs the person to have planned three moves ahead, kept a story straight and predicted your reaction, through a week when they were also working and sleeping. The boring one needs them to have been tired.
+Ask: *how much work would this have to be, for it to be strategy?* The hostile reading needs the person to have kept a story straight and predicted your reaction, through a week when they were also working and sleeping. The boring one needs them to have been tired.
 
-Start with the cheap one, though none of this proves anything. Some people really do run the expensive version. Where you stop depends on what the evidence does next.
+Start with the cheap one, though none of this proves anything. Habit makes control cheap too, so cheap never means innocent. Some people really do run the expensive version. Where you stop depends on what the evidence does next.
 
 ## The boring-fix test
 
@@ -82,7 +82,7 @@ Boring causes respond to boring fixes. That's how you tell a real one from a tac
 | Their stress | Ask, then give it time | It lifts when the stress does | The stress ends and the behaviour stays |
 :::
 
-One easing isn't proof, because anyone can be careful for a week. Notice whether the change holds over the following weeks.
+If raising any of these feels risky, skip the fix and go to [When weighing stops](ch:when-weighing-stops). One easing isn't proof, because anyone can be careful for a week. Notice whether the change holds over the following weeks.
 
 Here's the opposite case. Leila forgets to say when she'll be late. Rested, after a plain "please text me", she still doesn't, and says "why are you tracking me?" The boring fix failed twice, and that failure is information.
 
@@ -130,7 +130,7 @@ Before you tap, name the likeliest boring cause and the fix you'd try. One of th
 - Your roommate never replaces the toilet paper. || Almost certainly thoughtlessness. Say it plainly, once.
 - Something they did is bugging you, and you're already drafting the case against them. What do you ask yourself first? || What's the most boring reason this could have happened? Then try that reason's fix.
 - He apologised with "I'm sorry you took it that way." || It's either clumsy care or a non-apology. Tell him it didn't land, and notice what the second attempt looks like.
-- He snapped at you on his third night shift in a row. || Most likely exhaustion. Raise it after he's slept, and see whether he does it rested.
+- He snapped at you on his third night shift in a row. || If he's never frightened you, most likely exhaustion. Raise it after he's slept, and see whether he does it rested.
 :::
 
 ::: warn Boring first is a starting point, never a requirement
@@ -203,6 +203,8 @@ People spend months building the case that he *knew* or she *meant* it, when int
 
 Every line below stays in boxes one and two.
 
+{safe}
+
 ::: script
 **You:** "When you told the story about my driving at your sister's, I felt small in front of everyone. Please don't tell it again."
 
@@ -240,7 +242,7 @@ Watch for the swap: you raise an impact, and within a minute the conversation is
 ::: scene
 *Made up, but you've met these people.*
 
-At every family lunch, Mia's brother Ross comments on her body. This time: "Someone's found the cookie jar," loud enough for their mother to hear. Mia studies her plate.
+At every family lunch, Mia's brother Ross, who has never frightened her, comments on her body. This time: "Someone's found the cookie jar," loud enough for their mother to hear. Mia studies her plate.
 
 Mia drafts a text with angry thumbs: "You do it on purpose to humiliate me because you've always been jealous."
 
@@ -296,7 +298,7 @@ In 2006, Charles Bond and Bella DePaulo pulled together 206 studies in which 24,
 
 People did better at recognising truths, about 61%, than lies, about 47%. Most of us lean towards believing what we're told, which is mostly useful and also gives a confident liar the odds. If you believed someone who turned out to be lying, that was trust doing its ordinary work.
 
-Two more findings from the same review: experts did no better than anyone else (police, judges and other professionals stayed under 55%), and knowing someone well didn't reliably help. So if you've been reading his face for weeks, it has told you roughly what a coin would have. That was using the only tool anyone had ever handed you.
+Two more findings from the same review: experts did no better than anyone else (police, judges and other professionals stayed under 55%), and knowing someone well didn't reliably help. So if you've been reading his face for weeks, it has told you roughly what a coin would have. That is about lies. Sensing that this person is turning dangerous is a different skill, built on what they've done, and yours to act on.
 
 ## The myths
 
@@ -335,13 +337,13 @@ Those are interview techniques tested in labs. Your kitchen is not a police stat
 
 If the person is someone you're afraid of, skip this move and read [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) first.
 
-The kitchen version is one natural question for a specific detail. *Who else was there? Which place was it?* Honest people usually answer easily. If you get vagueness or irritation in reply to an easy, specific question, make a note of it in pencil.
+The kitchen version is one natural question for a specific detail. *Who else was there? Which place was it?* Honest people usually answer easily. If you get vagueness or irritation in reply to an easy, specific question, note it somewhere only you can reach.
 
 ### Move three: watch the story over time
 
 Memory rebuilds itself every time it's used, so small details drift in honest accounts, like Tuesday or Wednesday, or who ordered what. [I don't remember it that way](ch:i-dont-remember-it-that-way) shows why.
 
-Core facts shouldn't move: who they were with, where they were, how much it cost. When the important facts change between tellings, write down each version with the date.
+Core facts shouldn't move: who they were with, where they were, how much it cost. When the important facts change between tellings, note each version with the date, somewhere only you can reach.
 
 ### Move four: weigh the record and the pattern
 
@@ -359,7 +361,7 @@ If the person exists only on your screen, checkable facts matter even more. Some
 
 ## Is my partner lying about cheating?
 
-You can't tell from their face, their tone or how fast they deny it. Look at what is already in front of you, without spying: specific accounts that hold or don't, money and times that fit or don't, what other people tell you directly, and whether the core story changes. You don't need proof to protect yourself, or to leave.
+You can't tell from their face, their tone or how fast they deny it. Look at what is already in front of you, without spying: specific accounts that hold or don't, money and times that fit or don't, what other people tell you directly, and whether the core story changes. You don't need proof to protect yourself, or to leave. If you're afraid of them, plan the leaving with a domestic abuse service first.
 
 A denial is a claim, like any other. Don't believe it because it was calm, and don't disbelieve it because it was flustered. Weigh it against the record and the pattern, the same as everything else. Searching their phone is surveillance, and it carries costs of its own, so it is no part of this method. This chapter is about what you can weigh without it. One denial isn't the end of it either: notice whether the facts keep fitting over the following weeks.
 
@@ -388,7 +390,7 @@ She tries the methods instead. Over dinner: "Who else is on Thursdays?" Kemal an
 
 Then she looks at a fact already in the house. Matt's wages go into their joint account. The March, April and May payslips show no overtime. The joint savings are two thousand three hundred down since February.
 
-She puts the payslips on the table. Matt says she can't know he's lying, because you can't tell from someone's face.
+Matt has never frightened her, so she puts the payslips on the table. Matt says she can't know he's lying, because you can't tell from someone's face.
 
 "I'm not reading your face," Shanice says. "I'm reading the payslip."
 
@@ -470,7 +472,7 @@ The read receipt tells you that someone saw a message, and nothing else.
 
 - **Worst guess:** they're losing interest, or there's someone else.
 - **Boring guess:** a new job, a new schedule, or the end of the early weeks, when everyone replies like they're being paid by the minute.
-- **About you:** you set the speed limit during the first two weeks and you're still enforcing it.
+- **About you:** you may have set the speed limit during the first two weeks and still be enforcing it.
 
 **What you'd need to know:** Did anything else change? Are they as warm in person? Slower texting with the same warmth face to face is a phone habit. Slower everything is information. If this is someone new, [Weighing someone new](ch:weighing-someone-new) covers what pace does and doesn't tell you.
 
@@ -565,7 +567,7 @@ Before you tap, decide what you'd need to know, or whether the message needs rea
 - Typing dots appeared and vanished three times, then nothing. || Tells you they started typing. Nothing more. Wait, or ask.
 - A message has landed badly and you've reread it six times. What do you ask yourself? || Am I reading their words, or the face I've pasted on them? Then list three readings.
 - "Fine." after you cancelled your plans. || Could be any of the three readings. Is "Fine." their usual style? Did they say anything else? How are they next time you see them?
-- Three weeks of short replies, and in person they're short too, and they've cancelled twice. || Now it's a pattern across channels, which a phone habit can't explain. Ask about it directly, in person.
+- Three weeks of short replies, and in person they're short too, and they've cancelled twice. || Now it's a pattern across channels, which a phone habit can't explain. Ask about it directly, in person, if that feels safe.
 - "Who's Sam? Why is he liking your photos? Unfollow him." || No reading needed. That's a rule about who you can talk to. [A boundary, or a rule for someone else](ch:a-boundary-or-a-rule) explains the difference.
 :::
 
