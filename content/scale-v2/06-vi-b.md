@@ -477,7 +477,7 @@ It appeared as rule three in [This book in the wrong hands](ch:this-book-in-the-
 ::: warn danger Weighing stops entirely here
 - **There has been violence, or a threat of it.** Including toward property, pets, children, or themselves, used as leverage.
 - **A child is at risk.** Any child, including one you're not related to. This is the one condition where you act on suspicion rather than evidence, and where being wrong is an acceptable cost.
-- **You are being cut off from people who could help.** Actively, deliberately, over time.
+- **You are being cut off from people who could help.** Actively and deliberately, and over time.
 - **Leaving is being made difficult, dangerous or impossible.** Money, documents, immigration status, transport, threats about the children, threats about what would happen if you left.
 - **Your fear is physical rather than analytical.** Not "this is a bad relationship," but your body doing what it does when a door opens.
 :::
@@ -536,10 +536,10 @@ Cover the top of this page. Here are the five conditions. Check that you could n
 
 ::: check The five conditions
 ☐ Violence, or a threat of it, toward anyone or anything, including pets, property, children, or themselves, used as leverage.
-☐ A child at risk.
-☐ Being cut off from people who could help.
-☐ Leaving being made difficult, dangerous or impossible.
-☐ Fear that is physical, not analytical.
+☐ A child is at risk.
+☐ I am being cut off from people who could help.
+☐ Leaving is being made difficult, dangerous or impossible.
+☐ My fear is physical, not just analytical.
 :::
 
 If any of them is true for you, you already have the answer this book can give. The rest of the work belongs to people whose job it is.

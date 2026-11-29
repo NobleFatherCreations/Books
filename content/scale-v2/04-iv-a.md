@@ -7,11 +7,11 @@ short: Is it safe to confront a controlling partner? Not always. Naming somethin
 Stop here before you run any test in this part of the book. Answer these honestly, and quickly. This is not an exercise in being fair to them. Asking this question first is a sensible way to look after yourself, and nobody has to agree with you for it to count.
 
 ::: check The safety gate
-☐ They have been violent or threatened violence, towards me, a child, a pet, my things, or themselves to control me.
+☐ They have been violent or threatened violence, toward me, a child, a pet, my things, or themselves to control me.
 ☐ Last time I refused them something, there was rage, punishment or a price I feared.
 ☐ They control something I can't easily replace: home, money, job, visa, children, community.
 ☐ They're cutting me off from help, or making leaving hard or dangerous.
-☐ Picturing naming something to them makes my body afraid, not just embarrassed.
+☐ When I picture naming something to them, my body feels afraid, not just embarrassed.
 ☐ I'm worried about a child's safety.
 ☐ If a test went badly, I'd have nowhere safe to go tonight.
 :::

@@ -77,11 +77,11 @@ short: The kit is the book's field card: a one-page manipulation or normal check
 One tick and you don't test. Go to [When weighing stops](ch:when-weighing-stops).
 
 ::: check The safety gate
-☐ They have been violent or threatened violence, towards me, a child, a pet, my things, or themselves to control me.
+☐ They have been violent or threatened violence, toward me, a child, a pet, my things, or themselves to control me.
 ☐ Last time I refused them something, there was rage, punishment or a price I feared.
 ☐ They control something I can't easily replace: home, money, job, visa, children, community.
 ☐ They're cutting me off from help, or making leaving hard or dangerous.
-☐ Picturing naming something to them makes my body afraid, not just embarrassed.
+☐ When I picture naming something to them, my body feels afraid, not just embarrassed.
 ☐ I'm worried about a child's safety.
 ☐ If a test went badly, I'd have nowhere safe to go tonight.
 :::
