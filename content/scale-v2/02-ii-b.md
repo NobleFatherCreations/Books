@@ -26,7 +26,7 @@ Grief researchers have studied a version of this. In 2007, Margaret Stroebe and 
 Ask yourself: if I found the missing piece tonight, what would change tomorrow?
 :::
 
-A real investigation wants to finish. This one would be ruined by finishing, because a conclusion would end the activity that's keeping the grief out.
+A real investigation wants to finish. This one would be ruined by finishing, because a conclusion would end the activity that's keeping the grief out. If that has been you, it makes sense. A mind that keeps the case open isn't ready yet to be alone with the loss, and the case was the only company it could find.
 
 ## A letter from the wall
 
@@ -94,13 +94,13 @@ Margaret Stroebe and Henk Schut's dual process model describes healthy grieving 
 ::: scene
 *Made up, but you've met these people.*
 
-September. Grace's spreadsheet has four tabs: Timeline, Lies, Locations, Questions. The Questions tab has 212 rows. She added three tonight.
+September. Grace's spreadsheet has four tabs: Timeline, Lies, Locations, Questions. The Questions tab has 212 rows. She added three tonight. Underneath the tabs is something she hasn't said to anyone: that if she stops, it might mean it never mattered.
 
 She left Daniel in April. In February she'd found his second phone: two years of a second relationship, confirmed by him, by the other woman and by a bank statement. He lied to her for two years, on purpose. Nobody, Daniel included, disputes a word of it.
 
-Her friend Suki asks what she's hoping to find. "The whole picture," Grace says. Suki asks what would change if she found it. Grace opens her mouth and nothing comes out.
+Her friend Suki asks what she's hoping to find. "The whole picture," Grace says. Suki asks what would change if she found it. Grace opens her mouth and nothing comes out, and her eyes sting.
 
-That night she runs the tells. New evidence only adds: yes. Verdict reached in February: yes. Stopping feels like betrayal: yes.
+That night she runs the tells and answers yes to each: new evidence only adds, her verdict was reached in February, and stopping feels like betrayal.
 
 She closes the laptop and says the sentence out loud in her kitchen. "I was married to someone who didn't exist." She gets about four seconds in before she starts telling the fridge that the second phone was a Samsung.
 
@@ -171,7 +171,7 @@ Part of this is [hindsight bias](ch:the-biases-in-everyone), which makes outcome
 
 ## What the red pen gets right
 
-A great deal. Concealment means your original captions were written with missing information. Correcting them is catching up on the facts. If someone ran a deception for a decade, then the decade contained the deception, and rereading it that way is accuracy.
+A great deal. Concealment means your original captions were written with missing information. Correcting them is catching up on the facts. If someone ran a deception for a decade, then the decade contained the deception, and rereading it that way is accuracy. If part of you keeps asking how you missed it, concealment works by being missed, and trusting someone you loved was a reasonable thing to do.
 
 Your revision is right as far as it reaches. The trouble is that the mind, left to itself, applies it far beyond that reach.
 
@@ -208,17 +208,17 @@ Ask yourself: which part of this memory does the new fact actually touch?
 ::: scene
 *Made up, but you've met these people.*
 
-Two days after the letter from the bank, Martha has three photos on the kitchen table and a rule: three photos tonight, and the album stays shut.
+Two days after the letter from the bank, Martha has three photos on the kitchen table, her hands not quite steady, and a rule: three photos tonight, and the album stays shut.
 
-The letter said forty thousand in gambling debt, and a loan against the house. Ian had kept it from her for four years. That part of the red pen is accurate, and she's keeping it.
+The letter said forty thousand in gambling debt, and a loan against the house. Ian had kept it from her for four years. That part of the red pen is accurate, and she's keeping it, though it lands like a stone each time she says it.
 
 The first is their daughter's first birthday, six years ago, before any of it started. The new fact doesn't reach it. *Still true.*
 
 The second is the "surprise" Lisbon weekend, three years ago, that he said he'd saved for months to pay for. He hadn't. It went on the loan. *Needs revising*, and she's exact about it: the trip happened, and the saving didn't.
 
-The third is Ian holding her hand at the hospital scan last spring. Was he thinking about the debt? Was he scared? She has no way of knowing. *Can't know.* The caption stays "He held my hand."
+The third is Ian holding her hand at the hospital scan last spring. Was he thinking about the debt? Was he scared? She has no way of knowing, and she sits with that longer than with the other two because it hurts the most. *Can't know.* The caption stays "He held my hand."
 
-She puts the birthday photo back on the fridge, under the magnet from Lisbon.
+She puts the birthday photo back on the fridge, under the magnet from Lisbon, and her shoulders ease for the first time in two days.
 :::
 
 ## The rewrite runs the other way, too
@@ -353,20 +353,20 @@ Compare "I'm exhausted this month because of work" with "I'm exhausted every tim
 ::: scene
 *Made up, but you've met these people.*
 
-Every Sunday, Marcus comes home from Leah's apartment feeling like he's done something wrong. He can't say what.
+Every Sunday, Marcus comes home from Leah's apartment with his shoulders up around his ears, feeling like he's done something wrong. He can't say what.
 
-He starts running the checklist on Sunday mornings, in her bathroom, on his phone. Slept: four hours, three weekends running. Alone with it: he hasn't told anyone. How long: the "talks" start around midnight and end near three.
+He starts running the checklist on Sunday mornings, in her bathroom, on his phone, with the tap running so she won't hear him typing. He has slept four hours, three weekends running, he hasn't told anyone, and the "talks" start around midnight and end near three.
 
-The talks are always about him. A look he gave her friend. Why he's "gone distant." By 3am he's apologising for things he can't name.
+The talks are always about him. A look he gave her friend. Why he's "gone distant." By 3am he's apologising for things he can't name, his voice going quieter each time, because quiet is what gets the night over with.
 
 So he tells her he's happy to talk about anything, before eleven.
 
 She says that's convenient. The next Saturday she starts at twelve thirty anyway. When he says he's going to sleep, she follows him to the bedroom and keeps talking with the light on. On Sunday she tells him he's impossible to communicate with. Leah is using his exhaustion to win, and she kept going after he asked her to stop.
 
-He shows his four Sunday notes to his friend Dean. Dean reads them twice and asks how long she's been doing this.
+His hands aren't quite steady as he shows his four Sunday notes to his friend Dean. Dean reads them twice and asks how long she's been doing this.
 :::
 
-Keeping someone awake so they'll give in has a Decoder page: [sleep deprivation](/playbook/sleep-deprivation).
+Keeping someone awake so they'll give in has a Decoder page: [sleep deprivation](/playbook/sleep-deprivation). If you've ever apologised for something you couldn't name, you were doing what a kind person does to end a night that was hurting, and it doesn't make any of it your fault.
 
 ::: warn When "you're tired" is used on you
 This checklist postpones verdicts. It never postpones protection. If someone says "not when you're like this" or "you're just tired" every time you raise something, and the right time never comes, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). If being kept awake comes with fear of what happens when you refuse, it's past weighing. Go to [When weighing stops](ch:when-weighing-stops).
@@ -412,7 +412,7 @@ A kitchen scale gets checked with a test weight: a lump of metal you know is exa
 
 Every judgement in this book is a weighing against something. Is this more than normal? Worse than usual? Outside the range? You can't answer any of those without a known weight to check against.
 
-Many readers of this library don't have one. If you grew up checking the mood in the hall before you took your coat off, that's the scale you've been weighing on ever since. Nobody told you it was off. It was the only scale in the house.
+Many readers of this library don't have one. If you grew up checking the mood in the hall before you took your coat off, that's the scale you've been weighing on ever since. Nobody told you it was off. It was the only scale in the house. It was set honestly, by someone trying to stay safe, and it can be adjusted.
 
 ## What is a reference sample?
 
@@ -490,13 +490,13 @@ The myths describe ordinary trouble. The four marks decide. A relationship can h
 ::: scene
 *Made up, but you've met these people.*
 
-Becca grew up in a house where a slammed door meant a week of silence. Eight months into dating Tom, she forgets she promised to cook when his sister visits. He's short with her all evening. "It's fine." It is very clearly not fine.
+Becca grew up in a house where a slammed door meant a week of silence. Eight months into dating Tom, she forgets she promised to cook when his sister visits. He's short with her all evening. "It's fine." It is very clearly not fine. Becca can feel her whole body bracing, as if the house might go quiet for a week.
 
 Her old test weight says this is day one of a week. She's drafting an apology long enough to need chapters.
 
 She decides to weigh the morning after instead. She doesn't have to wait long.
 
-Next morning Tom brings her a coffee. "I was snippy last night. I was embarrassed in front of Gemma. Can we put dinners in the shared calendar?"
+Next morning Tom brings her a coffee, and she takes the mug in both hands, surprised at how far her shoulders drop. "I was snippy last night. I was embarrassed in front of Gemma. Can we put dinners in the shared calendar?"
 
 Named: yes. Repaired: yes, with a change attached. Is no survivable? She tries it, half joking. "I hate shared calendars."
 

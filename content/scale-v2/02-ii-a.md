@@ -79,6 +79,8 @@ Once you have the voice, ask two more.
 
 Often because the small thing matches a big old one. Your alarm fires on resemblance, so a sigh, a pause or a one-word reply can set off the reaction built for the person who used to do it. Ask whose voice the alarm has and which era it comes from. Then check the size of tonight's event on its own.
 
+If you've ever ended something over a tone that belonged to someone else, it makes sense: your body was protecting you from a person who wasn't in the room, out of loyalty to the version of you who needed it.
+
 ## Your alarm is often right
 
 Calling your alarm wrong would be the same move the people who hurt you made, in kinder language.
@@ -102,19 +104,15 @@ Safety. If the alarm says *get out of this room*, get out of the room, and do th
 
 Bethany is on a second date with Owen. He's funny, and he's nice to the waiter. Then she mentions she might quit her job, and he goes quiet for three seconds, looks down at the table, and says, "Right."
 
-Her chest locks. She wants to leave. She goes to the bathroom and digs instead.
+Her chest locks, the restaurant noise seems to pull away, and her hands go still around her glass. She wants to leave. She goes to the bathroom and digs instead.
 
-Whose voice? Her stepdad's. That exact "Right," with the look at the table, meant he'd decided she was being stupid and would say so later, in front of people.
-
-What era? She was fourteen. The kitchen with the orange tiles.
-
-What size? Owen said one word. Her body is reacting to four years.
+Whose voice? Her stepdad's, and that exact "Right," with the look at the table, meant he'd decided she was being stupid and would say so later, in front of people. What era? She was fourteen, in the kitchen with the orange tiles. What size? Owen said one word, and her body is reacting to four years.
 
 She goes back and asks. "You went quiet when I said I might quit."
 
 Owen shrugs. "Did I? Sorry. Job stuff. Long story." He picks up the menu. "Are we getting dessert?"
 
-They get dessert. He's funny again. He asks for a third date, Thursday, and she says she'll let him know.
+They get dessert. He's funny again. He asks for a third date, Thursday, and she says she'll let him know, a little sad under the relief at how hard her body worked over one word.
 :::
 
 ## Dig it up again
@@ -166,7 +164,7 @@ Yes, as a first reading. Your gut is fast pattern-matching on lots of small sign
 
 Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and it's fast.
 
-Almost everyone has overridden that signal to be polite, or to avoid seeming paranoid, and sometimes it costs a lot. Here's a smaller version: you've stayed at a party an hour longer than your gut wanted, because leaving felt rude, and spent that hour next to someone explaining crypto.
+Almost everyone has overridden that signal to be polite, or to avoid seeming paranoid, and sometimes it costs a lot. Here's a smaller version: you've stayed at a party an hour longer than your gut wanted, because leaving felt rude, and spent that hour next to someone explaining crypto. If you've overridden it in bigger ways, that makes sense too: you were trying to be fair, and being fair to someone else is not a failure.
 
 ## Why the gut can't be the whole case
 
@@ -230,18 +228,18 @@ Reading someone's "recently played" at 2am for evidence of a secret emotional li
 ::: scene
 *Made up, but you've met these people.*
 
-Five weeks in, Nadia's gut says something is off about Chris. Her friends love him. She can't say why, so she gives it ten minutes and the back of a receipt, camera facts only.
+Five weeks in, Nadia's gut says something is off about Chris. Her friends love him, and she feels disloyal for even noticing. She can't say why, so she gives it ten minutes and the back of a receipt, camera facts only.
 
 One: he has given her three different reasons why he's between apartments. Two: when she asked what he does at work, he talked for five minutes about his boss and never said. Three: he has asked to borrow money twice, three hundred for a deposit and then a hundred and fifty "till Friday."
 
 Three items. A sensor reading. She doesn't accuse him of anything. She says no to the loan and asks for his new landlord's name, so she can help with the move.
 
-He goes cold. Then he says she obviously doesn't trust him after everything he's shared with her, and that his ex was exactly the same. It's manipulation: a guilt trip built to put the loan back on the table.
+He goes cold, and she feels the old pull to say sorry and fix it. Then he says she obviously doesn't trust him after everything he's shared with her, and that his ex was exactly the same. It's manipulation: a guilt trip built to put the loan back on the table.
 
-Two weeks later a mutual friend tells her Chris owes money to two other women he met this year. Both heard about the same deposit.
+Two weeks later a mutual friend tells her Chris owes money to two other women he met this year. Both heard about the same deposit. Her stomach turns, and for a moment she feels foolish for having liked him at all.
 :::
 
-The move he made when she said no has a page in the Pattern Decoder: [guilt-tripping](/playbook/guilt-tripping). Notice what Nadia didn't need. She didn't need to be sure before she kept her money. She only needed to be sure before she said anything about him.
+Liking him was no mistake, since warmth can be real to feel and still sit beside a request for money. The move he made when she said no has a page in the Pattern Decoder: [guilt-tripping](/playbook/guilt-tripping). Notice what Nadia didn't need. She didn't need to be sure before she kept her money. She only needed to be sure before she said anything about him.
 
 ## The exception that outranks the test
 
@@ -336,7 +334,7 @@ That matters for how you use this book. Most of it says *gather more information
 
 Attachment panic fires on distance: a slow reply, a quiet evening, vague plans. It asks for contact, and contact calms it until the next gap. Intuition fires on behaviour, such as a story that changed or a promise that broke, and it stays put after they text back. If a reply fixes the feeling, the feeling was about the gap.
 
-You've probably done more forensic analysis of "haha" against "hahaha" than most police forces have done of anything. That was attachment panic holding the magnifying glass. What reply speed and punctuation can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
+You've probably done more forensic analysis of "haha" against "hahaha" than most police forces have done of anything. That was attachment panic holding the magnifying glass. If you've ever pushed someone away by asking for one more reassurance, it makes sense: the feeling was trying to close a gap that hurt, and asking was the only way you knew. What reply speed and punctuation can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
 
 ## Is it intuition or trauma?
 
@@ -359,13 +357,13 @@ If someone points at your anxiety, your diagnosis or your therapy to dismiss a s
 
 Farah's girlfriend, Jess, is at a colleague's farewell drinks. It's 11.40pm. Jess's last message, at nine, said "home by 11 x."
 
-Farah runs the table. Specific? No. Jess hasn't done anything except be late. Where does it point? At the gap. She texts "you ok?"
+Farah runs the table. The feeling isn't specific, because Jess hasn't done anything except be late, and it points at the gap between them. Her thumb hovers over the screen, her chest tight, far longer than the message deserves, and then she texts "you ok?"
 
 11.52: "yes!! train delayed, sorry, 20 mins."
 
 The feeling drops for about four minutes. Then it starts on whether "yes!!" is suspiciously cheerful.
 
-Farah puts the phone face down and waits the twenty minutes.
+Farah puts the phone face down, her hand flat on top of it so she can't turn it over, and waits the twenty minutes.
 
 Jess gets in at 12.15 with takeout.
 :::
@@ -452,7 +450,7 @@ Ask yourself: if I list only what I said and did, does it fit the size of what h
 
 ## The outcome nobody mentions: under-reacting
 
-People who were told for years that they overreact start shrinking things before anyone else can. "It's fine, she only reads my messages when she's stressed." "He's just like that when he's had a few." By the time they describe it to anyone, the event has been pre-measured down to nothing.
+People who were told for years that they overreact start shrinking things before anyone else can. "It's fine, she only reads my messages when she's stressed." "He's just like that when he's had a few." By the time they describe it to anyone, the event has been pre-measured down to nothing. That makes sense: after years of being told you're too much, making it small first can feel like the only safe way to say it.
 
 If that's you, use the friend test from the tree. Your friend's partner reading their messages whenever they're stressed is not something you'd call fine.
 
@@ -493,13 +491,13 @@ If someone hands you this chapter, or the tree above, to prove you're overreacti
 ::: scene
 *Made up, but you've met these people.*
 
-Imani finds her journal in the wrong drawer, open at last week. She asks Joel about it. He says he flicked through it, "barely," and asks why she's being so dramatic.
+Imani finds her journal in the wrong drawer, open at last week. She asks Joel about it. He says he flicked through it, "barely," and asks why she's being so dramatic. Her pulse is loud in her ears, and for a moment she almost apologises.
 
 She measures. The event: he read her private journal. That sits well right of the middle of the dial. Her reaction: she cried, said she felt violated, and slept at her friend Rachel's. Big, but the sizes match.
 
 Who's measuring? Joel. The person who did it.
 
-The next morning she comes back calm and says it in one sentence: "Reading my journal crossed a line, and I need it not to happen again."
+The next morning she comes back calm, though her hands are not quite steady, and says it in one sentence: "Reading my journal crossed a line, and I need it not to happen again."
 
 Joel says she's hysterical. Then he says he never read it, she must have left it open herself, and maybe she should see someone about how paranoid she's getting.
 
@@ -513,7 +511,7 @@ She writes down both versions of his story, with the times, and calls Rachel.
 ::: scene
 *Made up, but you've met these people.*
 
-Dan's sister reads the draft over his shoulder. "Six hundred words? About a phone call?"
+Dan hunches over the laptop, the way he does when he's embarrassed by how much something matters. His sister reads the draft over his shoulder. "Six hundred words? About a phone call?"
 
 "About loyalty. Twelve years, and Wes forgets my birthday."
 
@@ -531,11 +529,11 @@ Dan's sister reads the draft over his shoulder. "Six hundred words? About a phon
 
 "Ruler two."
 
-He looks at the list. "Right-hand actions. All three."
+His ears go hot as he looks at the list. "Right-hand actions. All three."
 
 "I like you both," she says. "I gain nothing either way. You're overreacting. You're allowed to be hurt."
 
-He deletes the draft and texts: "You forgot my birthday, you knucklehead."
+He deletes the draft, something small loosening in his chest, and texts: "You forgot my birthday, you knucklehead."
 
 Wes calls inside a minute. "Oh no. Oh, Dan. Drinks are on me Friday. The first two rounds."
 :::
@@ -673,6 +671,8 @@ Geraldine Downey and Scott Feldman, in 1996, described people high in rejection 
 
 Yes. People think of bias as the thing that makes you paranoid, but several of these push toward excuses. The halo turns a charming partner's cruelty into banter. Motivated reasoning protects a relationship you've invested years in. Hindsight bias then blames you for not seeing it sooner. Before you correct for a bias, check which direction it's pushing you.
 
+If one of them once led you to excuse someone who didn't deserve it, or to doubt someone who did, that is what brains do under strain, and it says nothing about how clever or kind you are.
+
 ::: warn "You're just biased" is not an answer
 Everyone has all eight of these, including the person telling you you're biased. If someone uses this chapter to wave away something you've seen, ask them which bias and which counter-move, then run it yourself.
 
@@ -684,7 +684,7 @@ If the person saying it is the one you're worried about, reread [This book in th
 ::: scene
 *Made up, but you've met these people.*
 
-Theo's manager, Ruth, sends emails like "Need this by 3." and "See me." By week two Theo has decided she dislikes him and is asking an old colleague if her team is hiring.
+Theo's manager, Ruth, sends emails like "Need this by 3." and "See me." By week two, with his stomach dropping each time her name lands in his inbox, Theo has decided she dislikes him and is asking an old colleague if her team is hiring.
 
 He runs three cards. Hostile attribution: what would innocent emails look like? Exactly like these. Fundamental attribution error: what would make a decent person write like that? Back-to-back meetings. Negativity bias: he counts. Eleven curt emails. Also, she put his name on the update to the director and asked how his son's operation went.
 

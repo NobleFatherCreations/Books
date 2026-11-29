@@ -4,7 +4,7 @@ question: Something feels off about someone. Where do I start?
 seo: Is it manipulation? Start here and pick your situation
 short: Is it manipulation, or a bad week? Start with the person on your mind. Pick the situation below that sounds like yours (a partner, someone new, family, a friend, a boss or group, or yourself) and read its three chapters in order. In danger right now? Skip all of it and go to the safety page first.
 ---
-Somebody did something, or keeps doing something, and you'd like to know whether it's a bad week or a bad person before the group chat finishes voting. This page skips the theory and sends you to the three chapters that matter for your situation.
+Somebody did something, or keeps doing something, and you'd like to know whether it's a bad week or a bad person before the group chat finishes voting. Whatever brought you here has probably been sitting in your chest for a while, and wanting to get it right is a good reason to be reading. This page skips the theory and sends you to the three chapters that matter for your situation.
 
 ## In danger right now?
 
