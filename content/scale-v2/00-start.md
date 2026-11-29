@@ -27,7 +27,7 @@ When you see {safe} in a chapter, it marks a step where line 2 or 3 matters most
 
 Now pick the heading that sounds most like what's going on. Read in any order; if two sound like you, start with the one you'd rather not read.
 
-Every route uses the same spine: [the dial](ch:the-gradient), which asks how far along the scale a behaviour sits, and three tests. Does the person let you say no (freedom)? Does it keep happening (repetition)? What do they do when you name it (response)? The Movement IV chapters are those three tests in action.
+Every route uses the same spine: [the dial](ch:the-gradient), which asks how far along the scale a behaviour sits, and three tests. Is your life getting smaller (freedom)? Does it keep happening (repetition)? What do they do when you name it (response)? Movement IV puts them to work: the naming test and repair are response, and the cost of "no" is freedom.
 
 ## Is this normal in my relationship?
 
@@ -83,7 +83,7 @@ Asking is a decent sign, and it isn't proof either way. You need an honest look 
 - It's over, and you can't stop investigating: [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis).
 - Someone has accused you: [When you're the one accused](ch:when-youre-the-one-accused).
 - You're worried about a friend's relationship: [Helping someone else weigh](ch:helping-someone-else-weigh).
-- You don't trust your own judgement any more: [Scoring your own past calls](ch:scoring-your-own-past-calls), where the logbook shows you how often you've actually been right.
+- You don't trust your own judgement any more: [Scoring your own past calls](ch:scoring-your-own-past-calls), where your track record shows you how often you've actually been right.
 
 ## No time?
 
@@ -101,7 +101,7 @@ Most of us were handed one of two settings. Some people trust everyone until it 
 
 ## What is The Weighing?
 
-The Weighing is a free book on judging people accurately. It teaches you to weigh what someone did against how common it is, how often it happens, what changes when you name it and who has the power. The spine is the dial (how far along the scale a behaviour sits) and three tests: freedom (can they hear no?), repetition (does it keep happening?) and response (what do they do when you name it?). The goal is fewer mistakes in both directions.
+The Weighing is a free book on judging people accurately. It teaches you to weigh what someone did against how common it is, how often it happens, what changes when you name it and who has the power. The spine is the dial (how far along the scale a behaviour sits) and three tests: freedom (is your life getting smaller?), repetition (does it keep happening?) and response (what do they do when you name it?). The goal is fewer mistakes in both directions.
 
 It's built for the moment you need it: a text you can't read, a fight you can't size, the 2am search for "covert narcissist signs".
 
@@ -109,7 +109,7 @@ It's built for the moment you need it: a text you can't read, a fight you can't 
 
 **It shows its working.** Where a chapter states a research finding, it names the source at the bottom. Where the evidence is thin, it says so in one plain line. [The limits of this instrument](ch:limits) collects everything the book might have wrong and what would change its mind.
 
-The findings in this book come from published research, and each chapter names its source. The tools are practical aids built from those ideas: the dial, the ladder, the gate and the rest. Each one is a tool that may help you think a situation through. None of them can read a person, so use them to organise your own thinking and never to rule on someone else. Where a tool is ours and not a research finding, the chapter says so.
+The findings in this book come from published research, and each chapter names its source. The tools are practical aids built from those ideas: the dial, the evidence ladder, the gate and the rest. Each one is a tool that may help you think a situation through. None of them can read a person, so use them to organise your own thinking and never to rule on someone else. Where a tool is ours and not a research finding, the chapter says so.
 
 **It takes both errors seriously.** The book will talk you down from the 3am investigation, and it will also tell you plainly when something is control. Some of its examples turn out innocent and some turn out to be control, and it says which. A book that only taught doubt would be a gift to the people it's meant to catch.
 
@@ -137,7 +137,7 @@ Every chapter stands on its own, so start wherever you are. The headings use the
 - **One thing to try.** Most chapters end with a small action, usually under five minutes. Nobody is marking it.
 - **What to read next.** The last paragraph points to the chapter that usually comes next for someone in your place.
 
-The Toolbox at the back holds [the kit](ch:field-card), the nine tools on one page, and [The 60-second weigh](ch:the-60-second-weigh), the method in seven steps for when you have a minute and a decision.
+The Toolbox at the back holds [the kit](ch:field-card), the nine tools on one page, and [The 60-second weigh](ch:the-60-second-weigh), the method in ten short steps for when you have a minute and a decision.
 
 ## Who is it for?
 

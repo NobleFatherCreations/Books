@@ -18,7 +18,7 @@ Is this the wide world, where late replies and bad moods are nearly always borin
 
 ## 2. Pick a notch on DIAL
 
-You're stuck on "abuse" or "fine". Rude, thoughtless, inconsiderate, unkind, harmful, controlling, abusive: pick one. Then run the three tests. Did your freedom shrink? Does it keep happening? Did naming it make things worse? [The gradient](ch:the-gradient)
+You're stuck on "abuse" or "fine". Rude, thoughtless, inconsiderate, unkind, harmful, controlling, abusive: pick one. Then run the three tests. Did your freedom shrink? Does it keep happening? What happened when you named it? [The gradient](ch:the-gradient)
 
 ## 3. Climb EVIDENCE LADDER
 
@@ -30,7 +30,7 @@ Write, privately, one hostile reading, one neutral one, and one about you or the
 
 ## 5. Use AFTERMATH CHECK
 
-An argument or a sulk has you braced for the worst, or telling yourself it's nothing. Weigh the morning after it. Could it be named, did anyone repair it, was a no survivable? [The reference sample](ch:the-reference-sample)
+An argument or a sulk has you braced for the worst, or telling yourself it's nothing. Weigh the morning after it. Could it be named, did anyone repair it, was a no survivable, is anyone's freedom shrinking? [The reference sample](ch:the-reference-sample)
 
 ## 6. Open SAFE TO FIND OUT? before any test
 
@@ -226,7 +226,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Should I trust my gut about someone?** As a first reading, yes. As a verdict, no. Give it ten minutes and a pen, and write only what a camera would have caught. Specific camera facts that repeat, including what you've stopped doing or saying, mean a sensor reading worth weighing. Nothing but atmosphere means a smoke alarm: be careful and tell one person you trust. A feeling you can't explain isn't false, and you never need your gut to be right before you protect yourself. [Read more](ch:the-gut-sensor-or-smoke-alarm)
 
-**Is it my gut feeling or anxiety?** Feed it one fact and watch. A gut feeling settles, or sharpens into a better question. Anxiety swallows the fact and asks for another. If reassurance wears off within twenty minutes, that's the giveaway. Having anxiety doesn't make you wrong about the person. It makes the interrogation unreliable. [Read more](ch:gut-feeling-or-anxiety)
+**Is it my gut feeling or anxiety?** Feed it one fact and watch. A gut feeling settles, or sharpens into a better question. Anxiety swallows the fact and asks for another. If reassurance wears off within the hour, that's the giveaway. Having anxiety doesn't make you wrong about the person. It makes the interrogation unreliable. [Read more](ch:gut-feeling-or-anxiety)
 
 **Is it anxiety or manipulation?** Often both, feeding each other, so skip diagnosing your nerves. Look at what the other person did, in dated specifics, and whether it repeats. Their behaviour can answer the question. Your pulse can't, though a body afraid of them is reason enough to act. [Read more](ch:gut-feeling-or-anxiety)
 
@@ -256,7 +256,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Is my friend using me?** Compare two seasons, not one. In a hard season the giving tips one way for a reason you can name, and small returns still turn up. Using tips one way even when their life is fine. A run of crises can also mean illness or abuse, which isn't using. Ask for something small and see what comes back. [Read more](ch:weighing-a-friend)
 
-**What does a healthy relationship actually look like?** Messier than most people think: arguments, defensiveness, problems that never get solved. What sets it apart is the aftermath. Things can be named, repair happens, a no is survivable, nobody is afraid, and nobody's freedom is shrinking. AFTERMATH CHECK is that baseline. [Read more](ch:the-reference-sample)
+**What does a healthy relationship actually look like?** Messier than most people think: arguments, defensiveness, problems that never get solved. What sets it apart is the aftermath. Things can be named, repair happens, a no is survivable, and nobody's freedom is shrinking. AFTERMATH CHECK is that baseline. [Read more](ch:the-reference-sample)
 
 ## Lies, texts and memory
 
@@ -654,7 +654,7 @@ Then use it. If you know you run twenty points hot on one kind of person, adjust
 
 If you can't fill in *what would show me wrong*, you have a position and no call. Look hard, too, at any entry marked 95 or 100: [Certainty is the tell](ch:certainty-is-the-tell) explains why.
 
-The logbook is for calls, and danger is a separate matter. You never need a good track record to be allowed to protect yourself, and if someone points at your wrong entries to say you're wrong about them, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). If you're frightened of someone, don't write a percentage. Go to [When weighing stops](ch:when-weighing-stops).
+The track record is for calls, and danger is a separate matter. You never need a good track record to be allowed to protect yourself, and if someone points at your wrong entries to say you're wrong about them, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). If you're frightened of someone, don't write a percentage. Go to [When weighing stops](ch:when-weighing-stops).
 
 === limits
 title: The limits of this instrument

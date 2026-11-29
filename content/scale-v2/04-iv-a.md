@@ -59,7 +59,7 @@ Pulling away from a controlling partner can itself be a dangerous time. A study 
 
 **Physical fear.** If the thought of naming something plainly produces physical fear rather than social awkwardness, that fear is the finding. You don't need the test.
 
-**A child.** If a child is at risk, you don't weigh at all. This is the one situation where you act on suspicion rather than evidence, and where being wrong is an acceptable cost. Contact the police or the child protection service where you live.
+**A child.** If a child is at risk, you don't weigh at all. This is a situation where you act on suspicion rather than evidence, and where being wrong is an acceptable cost. Contact the police or the child protection service where you live.
 
 **Somewhere to go tonight.** If a test went badly and you would have nowhere safe to go, don't run it until you would.
 
@@ -181,6 +181,8 @@ That's the whole test. You say one plain sentence about something a person did, 
 
 The test is ours, built on the plain I-statement format (the act, then its effect on you). It's a tool that may help, and it can't read a person. Run it only if every line of [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) was clear; if naming something could get you hurt, you already have your answer, and the next step is [When weighing stops](ch:when-weighing-stops). The rest of this chapter is the protocol, in six steps, written up as a small test you can run.
 
+These are the dial's tests under working names: this chapter and repair are the response test, the cost of "no" is the freedom test, and counting how often and how long is repetition.
+
 ## Step 1: Set the conditions
 
 Pick a calm moment: sober, rested, daylight, just the two of you, somewhere you can walk out of. People behave differently with witnesses, and that difference is a separate test ([Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)).
@@ -247,7 +249,7 @@ No. Defensiveness is what most people do when they hear they've hurt someone, gu
 
 There are two clear outcomes and one that needs time.
 
-**The subject stayed.** However messily, they dealt with what you raised. That's a healthy result. It doesn't make them a saint. It means this subject was safe to raise this time. A good reply once is only a start, because people who control can sound open when it suits them, so Step 6 matters.
+**The subject stayed.** However messily, they dealt with what you raised. That's a healthy result. It means this subject was safe to raise this time. A good reply once is only a start, because people who control can sound open when it suits them, so Step 6 matters.
 
 **The subject moved to you.** Your memory, mood, loyalty or tone took its place, and the original behaviour never got discussed. One result like this is an observation. Note it where only you can reach it. If you've come away doubting yourself, that doubt came from the reroute, and it says nothing about whether what you raised was fair.
 
@@ -257,7 +259,7 @@ One pass doesn't clear anyone, and one fail doesn't convict anyone: [One thing i
 
 ## Step 6: Run it again in a few weeks
 
-The response in the room is only half the test. The real signal arrives over the following weeks. If the first time brought a reroute or a big reaction, don't run it again: talk to someone you trust first.
+The response in the room is only half the test. The real signal arrives over the following weeks. If the first time brought fear or a big reaction, don't run it again: talk to someone you trust first.
 
 - Did the behaviour change?
 - Was raising it held against you later?
@@ -284,7 +286,7 @@ Both times the subject moved to his mind: [gaslighting](/playbook/gaslighting) a
 He writes the second date under the first, then calls his brother before he raises it a third time.
 :::
 
-It can go the other way. When Maya told her brother Tom that his jokes about her weight made her dread lunches, he went red and said, "It was a joke." By evening he'd texted, "Fair. Sorry. I'll drop it," and three weeks later the jokes had stopped and she could raise the next thing too.
+It can go the other way. When Ivy told her brother Callum that his jokes about her weight made her dread lunches, he went red and said, "It was a joke." By evening he'd texted, "Fair. Sorry. I'll drop it," and three weeks later the jokes had stopped and she could raise the next thing too.
 
 ::: warn If the test gets turned on you
 A controlling person can borrow this format. "When you see your sister, I feel abandoned" has the shape of a naming sentence and the function of a leash.
@@ -300,7 +302,7 @@ Cover the answers. For each reply, decide: did the subject stay, or did it move 
 - "That's not what happened. You always remember things wrong." || It moved. Your memory became the subject.
 - "Ugh. Fine. It was twice, not three times, but I get it." || It stayed. They were grumpy and argued the count, but they engaged.
 - "Can we talk about this tomorrow? I'm wiped." || It stayed, if tomorrow arrives. If it never does, the timing became the subject.
-- Ten minutes after you raised the dinners, you're discussing your sleep, your mother and your tone. What do you ask yourself? || Are we still talking about what they did? If not, the subject moved to you.
+- Five minutes after you raised the dinners, you're discussing your sleep, your mother and your tone. What do you ask yourself? || Are we still talking about what they did? If not, the subject moved to you.
 - "I didn't realise it came across like that. What did it sound like from your side?" || It stayed. They got curious about the effect.
 - "You're the one gaslighting me right now." || It moved, by reversal. That's DARVO.
 - A slammed door, then a week where raising it again feels unthinkable. || It moved, by volume. The reaction was big enough to close the subject. If it frightened you, stop testing and go to [When weighing stops](ch:when-weighing-stops).
@@ -324,7 +326,7 @@ You've probably hurt someone you love this week, over something small. Everyone 
 
 A shopkeeper handed a large banknote holds it up to the light. Nobody checks a note by how confidently it was handed over. Apologies are currency: they buy the end of an argument, which is exactly why they get forged.
 
-Repair is what someone does after hurting you to make the relationship safe to be in again. It starts with an apology that names the harm and asks nothing back, and it finishes in changed behaviour over the following weeks. The words take a minute, and the weeks are the part you look at. Waiting weeks is only for situations that passed [Before you test: is testing safe?](ch:before-you-test-is-testing-safe): an apology after violence or a threat doesn't reopen the weighing, and the next step is [When weighing stops](ch:when-weighing-stops).
+Repair is what someone does after hurting you to make the relationship safe to be in again. It starts with an apology that names the harm and asks nothing back, and it finishes in changed behaviour over the following weeks. Waiting weeks is only for situations that passed [Before you test: is testing safe?](ch:before-you-test-is-testing-safe): an apology after violence or a threat doesn't reopen the weighing, and the next step is [When weighing stops](ch:when-weighing-stops).
 
 ## The four security features
 
@@ -493,7 +495,7 @@ Ask yourself: what did my last small no cost, and for how long?
 
 ## What happens when you say no to a controlling person?
 
-Sometimes a scene. More often a price paid later, and deniably. Being charged for every small no is a pattern commonly described as control: [Conflict or control](ch:conflict-or-control) explains why, since control is measured by how much room you have left to refuse. If a scene is possible, don't test: that's the gate.
+Sometimes a scene. More often a price paid later, and deniably. Being charged for every small no is a pattern commonly described as control: [Conflict or control](ch:conflict-or-control) explains why, since control is measured by how much room you have left to refuse. If a scene you'd fear is possible, don't test: that's the gate.
 
 ## Choosing the no
 

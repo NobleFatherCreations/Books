@@ -67,7 +67,7 @@ Tony has started to wonder whether Michelle saves her worst for him. At work she
 
 He tries the three questions for a month, and asks nobody anything leading.
 
-Across people: on the phone to her dad she's short within two minutes. With her sister, the same. With the neighbor who drops by, she's lovely.
+Across people: on the phone to her dad she's short within two minutes. With her sister, the same. With the neighbour who drops by, she's lovely.
 
 Across witnesses: their two teenagers are in the kitchen for most of it, and she doesn't change how she acts for them. When his mother visits, she's all smiles.
 
@@ -484,7 +484,7 @@ Couples have two minds, and sometimes both claim to be the injured party: [When 
 title: When you both say you’re the victim
 question: We both say the other one is abusive. How do I know if I'm the toxic one or the victim?
 seo: Reactive abuse or mutual abuse? Ask who is afraid of whom
-short: When both people say they're the victim, don't count who shouted. Ask who is afraid of whom, who adapts in advance, who can say no, and who tells the story first. Reactive abuse is when someone controlled for a long time snaps, and the snap is used against them. Mutual abuse exists, but the label often hides a one-sided pattern.
+short: When both people say they're the victim, don't count who shouted. Ask who is afraid of whom, who adapts in advance, who can say no, and who tells the story afterwards. Reactive abuse is when someone controlled for a long time snaps, and the snap is used against them. Mutual abuse exists, but the label often hides a one-sided pattern.
 ---
 Two people. Two stories. Both of them say, "I'm the one being hurt."
 

@@ -277,7 +277,7 @@ question: How do I stop second-guessing myself and find out whether my judgement
 seo: How to stop second-guessing yourself: keep a track record
 short: To stop second-guessing yourself about people, keep a track record. Each time you reach a real conclusion, write the call, how sure you are, and what would prove you wrong. Months later, add what happened. After ten entries your record may show a tilt, where you run hot and where you run soft, and you can adjust a little for it.
 ---
-A logbook takes a few minutes a month, and it gets more useful every month you keep it.
+A track record takes a few minutes a month, and it gets more useful every month you keep it.
 
 Picture placing a bet on a horse race. You write the slip, hand it over, and the race runs. What the bookmaker will never do is take your slip after the horses have crossed the line. Your memory will. It lets you pick the winner afterwards, and then tells you you're a natural, or, on a bad night, that you should have seen it coming.
 
@@ -294,9 +294,9 @@ A track record is a written list of the calls you've made about people: what you
 
 Calibration means checking predictions against outcomes: was your *confidence* right? A person who's certain and correct half the time is badly calibrated. A person who says "probably" and is right about seventy per cent of the time is very well calibrated.
 
-Experts don't get this for free. Philip Tetlock spent years collecting forecasts from political experts and found them seriously overconfident: events they called near-certain failed to happen far more often than near-certain allows. In the forecasting tournament that came later, Barbara Mellers, Tetlock and colleagues found that training in probability, working in teams, and grouping the best forecasters together all improved accuracy. The tournament ran on a score kept for every forecast.
+Experts don't get this for free. Philip Tetlock spent years collecting forecasts from political experts and found them seriously overconfident: events they called near-certain failed to happen far more often than near-certain allows. In the forecasting tournament that came later, Barbara Mellers, Tetlock and colleagues found that training in probability, working in teams, and grouping the best forecasters together all improved accuracy.
 
-## The logbook
+## The three lines
 
 Whenever you reach a real conclusion about someone, write three lines.
 
@@ -304,13 +304,13 @@ Whenever you reach a real conclusion about someone, write three lines.
 - **How sure:** a rough percentage. A guess is fine, and the guess is the point.
 - **What would show me wrong:** one thing you could actually observe.
 
-Months later, add a fourth line: **what actually happened.** That's the whole system. There's a printable version in [Your track record sheet](ch:track-record-sheet).
+Months later, add a fourth line: **what actually happened.** That's the whole system, our own practical aid and not a tested instrument. There's a printable version in [Your track record sheet](ch:track-record-sheet).
 
 Keep it private and boring, with no more detail about anyone else than you need to remember what you thought. If you live with someone who reads your phone or your notebooks, keep it where they can't reach, or in initials, or don't keep it yet. Your safety outranks your data.
 
 ## A year of entries
 
-This is a logbook after it has had time to fill in. Five calls, one person, about twelve months.
+This is a track record after it has had time to fill in. Five calls, one person, about twelve months.
 
 ::: compare One year of calls
 | The call | How sure | What would show me wrong | What happened |
@@ -326,7 +326,7 @@ Now read down the last column, because that's where the tilt lives. This person 
 
 ## What you may find
 
-After eight or ten entries, a direction may appear. Many people have one, and few know theirs before they measure. Finding yours can sting, because every entry behind it was a real moment when you were trying to protect yourself or someone you loved with what you knew then. The tilt is what your caution learned along the way, and it can be adjusted without anyone being blamed.
+After ten entries, a direction may appear. Many people have one, and few know theirs before they measure. Finding yours can sting, because every entry behind it was a real moment when you were trying to protect yourself or someone you loved with what you knew then. The tilt is what your caution learned along the way, and it can be adjusted without anyone being blamed.
 
 - *I run hot on people who remind me of my father.*
 - *I'm consistently too generous to people who are charming to me.*
@@ -365,16 +365,16 @@ Before you look: what's missing or broken in each entry?
 - "My neighbour hates me. 70%. If she waves back after I fix the fence. Happened: she waved, and brought over a cake." || Complete, and wrong. That's the useful kind.
 :::
 
-## The logbook, used
+## The three lines, used
 
 ::: scene
 *Made up, but you've met these people.*
 
 Tasha's second date with Dave ends at the bus stop. He asks for a third, she says no, and watches his face. "No worries, another time," he says, and means it.
 
-On the bus home she opens the logbook and adds it to his line. The percentage stays where it was.
+On the bus home she opens her track record and adds it to his line. The percentage stays where it was.
 
-The logbook was her counsellor's idea, after the divorce. By October there were eleven entries. Down the last column: the manager she was sure hated her, wrong. The neighbour she thought was nosy, wrong, just lonely. Her cousin's boyfriend, called controlling at 55%: right. He's gone, and the cousin is back at family dinners.
+The track record was her counsellor's idea, after the divorce. By October there were eleven entries. Down the last column: the manager she was sure hated her, wrong. The neighbour she thought was nosy, wrong, just lonely. Her cousin's boyfriend, called controlling at 55%: right. He's gone, and the cousin is back at family dinners.
 
 Then the pattern. Three entries about charming men, all marked "fine, just friendly" at 80% or higher. All three wrong. One borrowed money and vanished. One sulked for a week when she cancelled a date.
 
@@ -385,7 +385,7 @@ She wrote it down, adjusted a little for charm, and picked the first no as the t
 
 ## The floor
 
-You never need a good track record to be allowed to protect yourself. If someone points at your logbook and says "see, you're often wrong, so you're wrong about me," reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). A tilt is something you correct for, never a reason to stop believing what you saw. And the logbook is for calls, not for danger: if you're frightened of someone, don't write a percentage. Go to [When weighing stops](ch:when-weighing-stops).
+You never need a good track record to be allowed to protect yourself. If someone points at your track record and says "see, you're often wrong, so you're wrong about me," reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands). A tilt is something you correct for, never a reason to stop believing what you saw. And a track record is for calls, not for danger: if you're frightened of someone, don't write a percentage. Go to [When weighing stops](ch:when-weighing-stops).
 
 ::: try Try it now
 Write your first entry, where only you can reach it: one call about someone you've been weighing, a percentage, and one thing that would show you wrong. Two minutes. Then set a reminder for three months from today that says only "Review"

@@ -373,7 +373,7 @@ short: Before you settle on whether it's you or you're being manipulated, write 
 ---
 This is the drill for the moment you've already decided why they did it. Nobody picks the worst explanation on purpose. It arrives while your heart is still going fast, and the drill slows you down without pretending the worry isn't real. It takes about ninety seconds and it's deliberately mechanical: it can still help when you're upset, because it slows you down.
 
-Write three explanations that fit the same facts: one hostile, one neutral, one that involves you or the situation. Then ask what would tell them apart. Sometimes it confirms the hostile one.
+Write three explanations that fit the same facts: one hostile, one neutral, one that involves you or the situation. Then ask what would tell them apart.
 
 ::: tool THREE EXPLANATIONS
 When you aren't afraid of them, but you've already decided why they did it, and it's the worst possible reason.
@@ -388,11 +388,11 @@ Two explanations leaves you trapped: either he's manipulating you or you're losi
 
 Three forces you to generate. The third slot, the one about you or the circumstances, is the one everyone skips, and it's very often where the answer is. Maybe the text was fine, and you'd skipped lunch.
 
-In 1995, Edward Hirt and Keith Markman found that explaining any plausible alternative outcome reduced the bias that comes from explaining only one. Explaining an unlikely alternative didn't help. So your neutral explanation has to be one a reasonable person would believe. If it needs an identical twin, a dead phone and a solar flare, you've written fan fiction.
+In 1995, Edward Hirt and Keith Markman found that explaining any plausible alternative outcome reduced the bias that comes from explaining only one. Explaining an unlikely alternative didn't help. So your neutral explanation has to be one a reasonable person would believe. If it needs an identical twin, a dead phone and a solar flare, you've written fan fiction. The drill itself is our practical aid, not a tested method.
 
 ## The drill
 
-Two rounds. For each, set a timer for ninety seconds and write four lines: hostile, neutral, you or the situation, and what would tell them apart. Then tap to compare. Yours will differ. The fourth line matters most.
+Two rounds. For each, set a timer for ninety seconds and write four lines: hostile, neutral, you or the situation, and what would tell them apart. Then tap to compare. The fourth line matters most.
 
 ### Round one: the slow reply
 

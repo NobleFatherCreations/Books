@@ -146,7 +146,7 @@ Almost everyone has overridden that signal to be polite, and sometimes it costs 
 
 A smoke-alarm reading is a gut feeling that arrives as certainty but won't unpack into specifics. You reach for details and find only atmosphere: "something about him," "bad energy," "I just knew." Often it has fired on resemblance, the alarm from [the last chapter](ch:your-detector-has-a-history), rather than on anything this person did, but not always, and from the inside you can't tell which. Present-tense signals and old resemblance feel identical.
 
-As [chapter one](ch:you-learned-to-see-this-is-how-you-learn-to-weigh) said, a camera records only what was said or done. A **sensor** reading is a feeling with camera facts behind it: things a camera would have caught, in the present tense.
+[Chapter one](ch:you-learned-to-see-this-is-how-you-learn-to-weigh) split one evening into what happened and what it resembled. A camera records only what was said or done, and a **sensor** reading is a feeling with camera facts behind it: things a camera would have caught, in the present tense.
 
 ## The ten-minute test
 

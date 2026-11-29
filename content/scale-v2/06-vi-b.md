@@ -453,7 +453,7 @@ It appeared as rule three in [This book in the wrong hands](ch:this-book-in-the-
 
 ::: warn danger Weighing stops entirely here
 - **There has been violence, or a threat of it.** Including toward property, pets, children, or themselves, used as leverage.
-- **A child is at risk.** Any child, including one you're not related to. This is the one condition where you act on suspicion rather than evidence, and where being wrong is an acceptable cost.
+- **A child is at risk.** Any child, including one you're not related to. This is a condition where you act on suspicion rather than evidence, and where being wrong is an acceptable cost.
 - **You are being cut off from people who could help.** Actively and deliberately, and over time.
 - **Leaving is being made difficult, dangerous or impossible.** Money, documents, immigration status, transport, threats about the children, threats about what would happen if you left.
 - **Your fear is physical rather than analytical.** Not "this is a bad relationship," but your body doing what it does when a door opens.
@@ -663,10 +663,10 @@ Before you look: would each one get everyone to the right platform?
 
 ::: sort
 - "As I always said, she was trouble." || No. That's a victory lap, with a rewrite of what you always said.
-- In the group chat: "Update: I was wrong about Josh. He's not a cheat, the receipts were his brother's. Sorry, all." || Yes. Same place as the verdict, old and new, done.
+- In the group chat: "Update: I was wrong about Rob. He's not a cheat, the receipts were his brother's. Sorry, all." || Yes. Same place as the verdict, old and new, done.
 - You've just realised you were wrong about someone. What do you ask yourself? || Who heard my first verdict, and have they heard the update?
-- A three-page message about your trust issues, your childhood and your ex, ending "so yes, I was wrong about Josh." || Too long. The update is buried under the signalling fault.
-- "I was wrong about Josh, but honestly, can you blame me after how he acted at Christmas?" || No. The "but" reboards the old train.
+- A three-page message about your trust issues, your childhood and your ex, ending "so yes, I was wrong about Rob." || Too long. The update is buried under the signalling fault.
+- "I was wrong about Rob, but honestly, can you blame me after how he acted at Christmas?" || No. The "but" reboards the old train.
 :::
 
 ## The announcement, used
