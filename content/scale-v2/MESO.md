@@ -107,7 +107,7 @@ Heuristic: scenario = opens on a situation or a quote; question = opens on a que
 | Concept | Defined in | Has a section or title on it | Mentioned only in |
 |---|---|---|---:|
 | gaslighting | 2: i-dont-remember-it-that-way, the-vocabulary-as-a-weapon | 3: i-dont-remember-it-that-way, the-vocabulary-as-a-weapon, when-youre-the-one-accused | 11 |
-| calibration | 2: you-learned-to-see-this-is-how-you-learn-to-weigh, this-book-in-the-wrong-hands | 2: you-learned-to-see-this-is-how-you-learn-to-weigh, weighing-after-youve-left | 10 |
+| calibration | 2: you-learned-to-see-this-is-how-you-learn-to-weigh, this-book-in-the-wrong-hands | 2: you-learned-to-see-this-is-how-you-learn-to-weigh, weighing-after-youve-left | 9 |
 | repair | 2: repair-and-apologys-counterfeit, can-people-change | 2: repair-and-apologys-counterfeit, when-you-cant-ever-know | 17 |
 | false positive | 2: the-two-errors-and-what-they-actually-cost, difference-is-not-malice | 1: the-two-errors-and-what-they-actually-cost | 0 |
 | the naming test | 2: one-thing-is-not-a-pattern, the-naming-test | 1: the-naming-test | 8 |
@@ -121,7 +121,7 @@ Heuristic: scenario = opens on a situation or a quote; question = opens on a que
 | track record | 1: scoring-your-own-past-calls | 1: scoring-your-own-past-calls | 3 |
 | love bombing | 1: weighing-someone-new | 1: weighing-someone-new | 6 |
 | three explanations | 0: - | 1: the-discipline-of-three-explanations | 9 |
-| smoke alarm | 0: - | 1: the-gut-sensor-or-smoke-alarm | 6 |
+| smoke alarm | 0: - | 1: the-gut-sensor-or-smoke-alarm | 7 |
 | intent and impact | 0: - | 1: intent-impact-and-the-mind-reading-trap | 5 |
 | secondhand accounts | 0: - | 1: secondhand-accounts | 4 |
 | power | 0: - | 1: power-changes-the-meaning | 5 |
@@ -180,7 +180,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Red flags show up early. Once you're well into a relationship the question changes shape, from "what does this predict?" to "are we just fighting, or is something else going on?" That's Conflict or control.
 >
-> **next opens:** Every relationship has weather. People who share a bathroom, a bank account and a set of opinions about how to load a dishwasher will argue, sometimes with the intensity of a constitutional crisis. That's weather. It's loud and it passes. You've had a forty-minute row about a wet towel. Nobody's fre…
+> **next opens:** Every relationship has weather. People who share a bathroom, a bank account and a set of opinions about how to load a dishwasher will argue, sometimes with the intensity of a constitutional crisis. That's weather. It's loud and it passes. You've had a forty-minute argument about a wet towel. Nobody'…
 
 ### conflict-or-control → a-boundary-or-a-rule
 
@@ -190,7 +190,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 ### a-boundary-or-a-rule → your-detector-has-a-history
 
-> **ends:** …t's the end of the first movement. You have a floor, two prices, two rooms, a dial, three bins, two weather maps and a red pen. Every one of them gets pointed at other people. The next movement points them at the instrument doing the weighing, which is you, starting with Your detector has a history.
+> **ends:** …have a floor, two prices, two rooms, a dial, three bins, two weather maps and a red pen for circling the subject of a sentence. Every one of them gets pointed at other people. The next movement points them at the instrument doing the weighing, which is you, starting with Your detector has a history.
 >
 > **next opens:** Every alarm was installed by somebody. Yours went in during a stretch of your life when reading one particular person correctly kept you safe. A parent, a partner, a boss, sometimes a whole house. You learned that a certain tone came before a bad night, and you learned it fast, because slow learners…
 
@@ -204,13 +204,13 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Sometimes ten minutes gives you neither specifics nor quiet, only a loop of what-ifs that every answer feeds. That's often not your gut at all, and Gut feeling or anxiety shows how to tell.
 >
-> **next opens:** Intuition and anxiety ring from the same number. Both go off in your chest, both say "something's wrong," and neither leaves its name.…
+> **next opens:** Intuition and anxiety feel alike at first. Both go off in your chest, both say "something's wrong," and neither says who's calling.…
 
 ### gut-feeling-or-anxiety → when-people-say-youre-overreacting
 
 > **ends:** …Sometimes the doubt doesn't start inside you at all. Somebody else hands it to you, in three words, and When people say you're overreacting is how you check whether they're right.
 >
-> **next opens:** "You're overreacting" has never once calmed anybody down. It's a sentence that throws fuel on the fire and then complains about the smoke. You've said it too, at least once, and it didn't work for you either.…
+> **next opens:** "You're overreacting" almost never calms anybody down. It's a sentence that throws fuel on the fire and then complains about the smoke. You've said it too, at least once, and it didn't work for you either.…
 
 ### when-people-say-youre-overreacting → the-biases-in-everyone
 
@@ -222,13 +222,13 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Biases bend a judgement. Sometimes the whole investigation exists for a different reason, which is to keep a loss at arm's length, and that's Grief in the costume of analysis.
 >
-> **next opens:** Somewhere in your phone is a folder called "proof," or "receipts," or, if you were being careful, "receipts 2." You know the timeline by heart. You have zoomed in on a photo from 2019 until it turned into squares. You know his ex's dog's name. You have never met his ex. You have possibly never met t…
+> **next opens:** Somewhere in your phone is a folder called "proof," or "receipts," or, if you were being careful, "receipts 2." You know the timeline by heart. You have zoomed in on a photo from 2019 until it turned into squares. You know their ex's dog's name. You have never met their ex. You have possibly never m…
 
 ### grief-in-the-costume-of-analysis → the-retrospective-rewrite
 
 > **ends:** …pened smaller. The harm can be entirely real and the analysis can still be doing a second job. Usually both are true at once. A revelation does one more strange thing to the past, which is rewrite every memory overnight, and The retrospective rewrite shows you how to check which rewrites were right.
 >
-> **next opens:** Picture the album. Every photo from those years, in order. The holiday, the flat with the bad boiler, the birthday where the cake collapsed and everyone ate it off the plate anyway.…
+> **next opens:** Picture the album. Every photo from those years, in order. The holiday, the apartment with the bad heater, the birthday where the cake collapsed and everyone ate it off the plate anyway.…
 
 ### the-retrospective-rewrite → the-state-youre-judging-from
 
@@ -288,7 +288,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …A lot of lies, and a lot more imagined ones, arrive by text, where there's no face to misread and every message gets read eleven times. Reading a text message is about what a message can and can't tell you.
 >
-> **next opens:** You've read it eleven times. It hasn't changed. It still says "Sure." with a full stop, and you're still deciding whether the full stop is a threat.…
+> **next opens:** You've read it eleven times. It hasn't changed. It still says "Sure." with a period, and you're still deciding whether the period is a threat.…
 
 ### reading-a-text-message → i-dont-remember-it-that-way
 
@@ -300,7 +300,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …A record is the best answer to a memory fight, until someone shows you a record with the edges cut off. Screenshots and what they leave out is about what a frame can hide.
 >
-> **next opens:** Nobody in history has screenshotted the bit where they were wrong. Including you.…
+> **next opens:** Almost nobody screenshots the bit where they were wrong. Probably including you.…
 
 ### screenshots-and-what-they-leave-out → secondhand-accounts
 
@@ -312,7 +312,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Stories from people you know at least come from someone you can ask. Stories about strangers arrive as clips, picked by a machine, and Judging strangers through screens deals with those.
 >
-> **next opens:** At some point this year you held a firm opinion about a man in a car park in a country you've never visited. Everybody did. None of us knows his name.…
+> **next opens:** At some point this year you held a firm opinion about a man in a parking lot in a country you've never visited. Everybody did. None of us knows his name.…
 
 ### judging-strangers-through-screens → before-you-test-is-testing-safe
 
@@ -330,13 +330,13 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …If the response was an apology, good. It's also not the end of the test, because apologies have forgeries. The next chapter shows you how to hold one up to the light: Repair, and apology's counterfeit.
 >
-> **next opens:** You've hurt someone you love this week. Probably over something small, like the tone you used about the bins. Everyone causes harm, and no amount of good character prevents it.…
+> **next opens:** You've probably hurt someone you love this week, over something small, like the tone you used about the trash. Everyone causes harm, and no amount of good character prevents it.…
 
 ### repair-and-apologys-counterfeit → the-cost-of-no
 
 > **ends:** …An apology shows you what happens after harm. The next test shows you what happens after you refuse something: The cost of "no".
 >
-> **next opens:** You already know what a no costs with most people in your life. Your best friend: "boo." Your mum: a long sigh down the phone. You've just never written the prices down.…
+> **next opens:** You already know what a no costs with most people in your life. Your best friend: "boo." Your mother: a long sigh down the phone. You've just never written the prices down.…
 
 ### the-cost-of-no → is-it-you-or-is-it-everyone
 
@@ -360,7 +360,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Difference is a mismatch between two people's rulebooks. The next chapter is about a rulebook with no single author at all, the kind that schools, churches, employers and charities run on: Institutions weigh differently.
 >
-> **next opens:** Three beliefs to drop before you start.…
+> **next opens:** Here are three beliefs to drop before you start.…
 
 ### institutions-weigh-differently → when-you-both-say-victim
 
@@ -390,7 +390,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …A boss pays you, so the power is easy to see. A friend doesn't, which makes their ledger harder to read: Weighing a friend.
 >
-> **next opens:** Your friend has rung you every night for six weeks.…
+> **next opens:** Your friend has called you every night for six weeks.…
 
 ### weighing-a-friend → weighing-a-group
 
@@ -402,7 +402,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …You've now weighed partners, strangers, family, bosses, friends and groups. One person has been at every one of those tables, and the next part of the book turns the instrument on them: Am I the one doing it?
 >
-> **next opens:** For forty-three chapters this book has tested other people's behaviour. Even the chapters about your detector were about how you read them. Now the tests turn round and point at you.…
+> **next opens:** For forty-three chapters this book has tested other people's behaviour. Even the chapters about your detector were about how you read them. Now the tests turn around and point at you.…
 
 ### am-i-the-one-doing-it → the-vocabulary-as-a-weapon
 
@@ -412,8 +412,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 ### the-vocabulary-as-a-weapon → who-benefits-from-your-verdict
 
-> **ends:** …Plain words take the lab coat off an accusation.
- Next, look at the people who helped you write it, and what each of them gets from your conclusion: Who benefits from your verdict.
+> **ends:** …Next, look at the people who helped you write it, and what each of them gets from your conclusion: Who benefits from your verdict.
 >
 > **next opens:** Almost nobody weighs alone. You talk to people, and the people you talk to have stakes.…
 
@@ -427,13 +426,13 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Sometimes what you find in the parcel is an accusation you once made yourself, about someone else, that turned out to be wrong. The next chapter is about putting that right: Being wrong well.
 >
-> **next opens:** Calibration that can't reverse is only a slower route to the same verdict.…
+> **next opens:** Careful weighing is only a slower route to the same verdict if you can't reverse a conclusion when you're wrong.…
 
 ### being-wrong-well → assessment-is-not-decision
 
 > **ends:** …That closes the mirror. The last movement is about living with what you've weighed, starting with the gap between what you believe about someone and what you decide to do about it: Assessment is not decision.
 >
-> **next opens:** Two questions get welded together constantly, and most people stay stuck on the weld.…
+> **next opens:** Two questions get welded together constantly, and plenty of people stay stuck on the weld.…
 
 ### assessment-is-not-decision → when-you-cant-ever-know
 
@@ -445,7 +444,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …A closed question can still teach you something, as long as you wrote down what you thought before you stopped asking. The next chapter shows how: Scoring your own past calls.
 >
-> **next opens:** A logbook takes about a minute a month, and it gets more useful every month you keep it.…
+> **next opens:** A logbook takes a few minutes a month, and it gets more useful every month you keep it.…
 
 ### scoring-your-own-past-calls → certainty-is-the-tell
 
@@ -457,19 +456,19 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Two of the most popular funnels in this whole subject are "people never change" and "he's changed completely." The next chapter checks both against a calendar: Can people change?
 >
-> **next opens:** Yes, people can change. Most of the people who promise to, don't. Both are true, and you need both, because either one on its own will hurt you.…
+> **next opens:** Yes, people can change. Plenty of the people who promise to, don't. Both are true, and you need both, because either one on its own will hurt you.…
 
 ### can-people-change → weighing-an-expert
 
 > **ends:** …Sometimes the evidence of change arrives with a stamp on it: "My therapist says I've made huge progress." What a professional opinion can and can't tell you is next: Weighing an expert.
 >
-> **next opens:** A qualification buys you a better instrument. Nobody has ever been issued one with eyes in your kitchen.…
+> **next opens:** A qualification buys you a better instrument. No qualification comes with eyes in your kitchen.…
 
 ### weighing-an-expert → helping-someone-else-weigh
 
 > **ends:** …Sometimes you're the one being treated as the expert: a friend at your kitchen table, asking what you think. That's the next chapter: Helping someone else weigh.
 >
-> **next opens:** You will be handed other people's situations. Once it's known that you've read a book like this, they arrive constantly. A friend at the kitchen table. A sister on the phone at eleven at night. A colleague who opens with "Can I ask you something odd?"…
+> **next opens:** You will be handed other people's situations. Once it's known that you've read a book like this, they arrive constantly: a friend at the kitchen table, a sister on the phone at eleven at night, a colleague who opens with "Can I ask you something odd?"…
 
 ### helping-someone-else-weigh → weighing-after-youve-left
 
@@ -487,7 +486,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …If you're safe, and reading on, the next chapter is about telling people when your view of someone has changed: Changing your mind out loud.
 >
-> **next opens:** A verdict about a person travels. It goes to your sister, your group chat, your mum, the friend who tells everyone everything. When your view changes, the verdict keeps travelling without you, because nobody announced the update.…
+> **next opens:** A verdict about a person travels. It goes to your sister, your group chat, your mother, the friend who tells everyone everything. When your view changes, the verdict keeps travelling without you, because nobody announced the update.…
 
 ### changing-your-mind-out-loud → trust-as-a-skill-you-rebuild
 
@@ -497,7 +496,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 ### trust-as-a-skill-you-rebuild → the-60-second-weigh
 
-> **ends:** …For the difficult days, the method fits on one screen in The 60-second weigh, and every tool in this book sits on The kit. Keep the card on your phone. Then close the book, and go and be close to someone.
+> **ends:** …For the difficult days, the method fits on one screen in The 60-second weigh, and every tool in this book sits on The kit. Keep the card on your phone, if no one else checks it.
 >
 > **next opens:** The whole book, small enough for a pocket. Run it in order. Each tool has a chapter behind it for when you have more than a minute, and the kit puts all eight on one page.…
 
@@ -526,7 +525,7 @@ Ask yourself: if this step gives way, can I afford the fall?
 
 ### a-to-z → weighing-sheet
 
-> **ends:** …Windows and walls. Windows are reversible decisions you can open on a lean and shut again. Walls stay knocked through, so they deserve more evidence, more preparation, or both. Assessment is not decision
+> **ends:** …Windows and walls. Windows are reversible decisions you can open when you're only leaning that way, and shut again. Walls stay knocked through, so they deserve more evidence, more preparation, or both. Assessment is not decision
 >
 > **next opens:** One sheet per situation. Fill it in by hand, in daylight, somewhere private. If you live with someone who reads your things, keep it in your head instead, or use initials. Your safety outranks your paperwork.…
 
