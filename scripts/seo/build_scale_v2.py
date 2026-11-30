@@ -270,6 +270,9 @@ CSS += "article .blk-bridge a{white-space:normal}article .blk-sheet p,article .b
 CSS += (ROOT / "design/scale-v5/skin-b.css").read_text()   # v5.1 look B, Plain Speech (owner pick 2026-11-24)
 
 JS = SH.js(OLD['chapters'], OLD['routes'], BASE)
+JS += """<script>(function(){var y=0,q=false;function on(){var c=window.scrollY;if(c>140&&c>y+6)document.body.classList.add("bar-hide");else if(c<y-6||c<=140)document.body.classList.remove("bar-hide");y=c;q=false}
+addEventListener("scroll",function(){if(!q){q=true;requestAnimationFrame(on)}},{passive:true});
+document.addEventListener("focusin",function(e){if(e.target.closest&&e.target.closest(".bar"))document.body.classList.remove("bar-hide")})})();</script>"""
 JS += """<script>(function(){
 document.querySelectorAll('ol.path>li[id^="part-"]').forEach(function(li){var h=li.querySelector('h3'),ol=li.querySelector('ol');if(!h||!ol)return;
 var d=document.createElement('details'),s=document.createElement('summary');s.innerHTML=h.innerHTML+'<span class="cnt">'+ol.children.length+' chapters</span>';
@@ -327,6 +330,26 @@ def a11y(body):
     body = body.replace('<div class="blk blk-ask">\n<p>Ask yourself:', '<div class="blk blk-ask">\n<p class="ask">Ask yourself:')
     return re.sub(r'(<strong>([^<]+\?)</strong>[^<]*)<a href="([^"]+)">Read more</a>',
                   lambda m: f'{m.group(1)}<a href="{m.group(3)}" aria-label="Read more: {m.group(2)}">Read more</a>', body)
+
+
+def kit_cards(h):
+    """The nine tool entries on the kit page become hard-edged cards (same words, new markup): name, 'When', 'Ask yourself'."""
+    i = h.find('<h2 id="the-nine-tools')
+    if i < 0:
+        return h
+    j = h.find("<h2", i + 10)
+    seg = h[i:j]
+    def card(m):
+        return (f'<p class="kc"><strong>{m.group(1)}</strong><span class="when">{m.group(2)}</span>'
+                f'<span class="ask">Ask yourself:{m.group(3)}</span></p>')
+    seg2 = re.sub(r"<p><strong>(<a [^>]*>[^<]*</a>)</strong>\s*(When .*?)\s*Ask yourself:(.*?)</p>", card, seg)
+    seg2 = re.sub(r"(<h3[^>]*>.*?</h3>)((?:\s*<p class=\"kc\">.*?</p>)+)", r'\1<div class="kc-grid">\2</div>', seg2, flags=re.S)
+    h = h[:i] + seg2 + h[j:]
+    a = h.find('<h2 id="every-question-by-movement">')
+    if a >= 0:
+        b = h.find("<h2", a + 10)
+        h = h[:a] + '<div class="kit-extra">' + h[a:b] + "</div>" + h[b:]
+    return h
 
 
 SAFE_SVG = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 1.5 15 14H1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6v3.6M8 11.6v.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>'
@@ -462,6 +485,8 @@ def page(slug, ch, pos):
     url = f"{URL}/{slug}"
     main, src = split_sources(ch["body"])
     body_html = safe_badge(labels(md(main)))
+    if slug == "field-card":
+        body_html = kit_cards(body_html)
     dec_html, _ = JB.decoder_block(c["title"], body_html)
     body_html += dec_html
     if slug in TEL_PAGES:
@@ -532,7 +557,7 @@ def page(slug, ch, pos):
             '<div class="hrow"><div class="tools" data-js><div class="mode" role="group" aria-label="How much to show">'
             '<button type="button" data-mode="full" aria-pressed="true">Full read</button><button type="button" data-mode="steps" aria-pressed="false">Just the steps</button></div>'
             f'<button class="disc" type="button" data-discreet aria-pressed="false">Discreet mode</button></div>{otp}</div></div></div>\n'
-            f'<main id="text">{callnow}<section class="short" aria-label="The short answer"><p class="lab">The short answer</p>'
+            f'<main id="text">{callnow}' + (f'<p class="findhelp"><a href="/longafter/find-help">Find help where you live</a></p>' if slug == "when-weighing-stops" else "") + f'<section class="short" aria-label="The short answer"><p class="lab">The short answer</p>'
             f'<p>{(inline(m["short"]))}</p></section>\n<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{body_html}</article>{src_html}{nxt}{end}</main>')
     return frame(title=title, desc=desc, url=url, ld={"@context": "https://schema.org", "@graph": graph}, body=body, part=c["part"])
 
@@ -562,7 +587,7 @@ def index_html():
               "dateModified": S.TODAY, "isAccessibleForFree": True, "license": S.LICENSE_URL}, S.PERSON, S.ORG]
     start = "".join(f'<li><a href="{BASE}/{s}">{html.escape(CH[s]["title"])}</a></li>' for s in (PARTS["start"]["chapters"] if "start" in PARTS else []))
     body = (f'<div class="sky"><div class="cover">'
-            f'<img src="{BASE}/cover.webp" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high">'
+            f'<img src="{BASE}/cover.webp" srcset="{BASE}/cover-360.webp 360w, {BASE}/cover.webp 720w" sizes="(max-width:600px) 48vw, 210px" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high">'
             '<h1>The Weighing</h1><p class="q">How to be right about people. A free book on telling manipulation from ordinary conflict, '
             'weighing the evidence, checking your own read, and trusting again.</p></div></div>\n<main id="text">'
             f'<p class="safe">In danger right now? Stop weighing and get safe. <a href="{BASE}/when-weighing-stops">When weighing stops</a>. '
