@@ -265,7 +265,7 @@ border:1px solid rgba(255,255,255,.1);border-radius:18px;color:#fff;font-size:1.
 
 # The Weighing's own fixes on top of the inherited skin: long sister-book titles and printable blank lines must wrap on phones
 CSS += "article .blk-warn{border:1.5px solid var(--accent,#ffd23f);border-radius:12px;padding:14px 18px;background:rgba(255,210,63,.07)}article .blk-warn.blk-danger{border-color:#e0605a;background:rgba(224,96,90,.10)}article .blk-warn .blk-k{font-weight:700;margin-top:0}article .blk-warn p:last-child{margin-bottom:0}"
-CSS += ".sfn{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}"
+CSS += ".aboutauthor{max-width:44rem;margin:2.2em auto 0;padding-top:12px;border-top:1px solid var(--line)}.aboutauthor h2{margin-top:0}.sfn{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}"
 CSS += "article .blk-bridge a{white-space:normal}article .blk-sheet p,article .blk-sheet li{overflow-wrap:anywhere}"
 CSS += (ROOT / "design/scale-v5/skin-b.css").read_text()   # v5.1 look B, Plain Speech (owner pick 2026-11-24)
 
@@ -330,6 +330,17 @@ def a11y(body):
 
 
 SAFE_SVG = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 1.5 15 14H1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6v3.6M8 11.6v.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>'
+
+
+def about_author(heading=True):
+    """The short 'Who made this' text from content/about.md (owner 2026-11-30: About the author in the book, same as The Long After; text only, no photo, for shared screens)."""
+    txt = (ROOT / "content/about.md").read_text()
+    sec = txt.split("## Short version", 1)[1].split("\n---", 1)[0]
+    paras = [p.strip() for p in sec.split("\n\n")[1:] if p.strip() and not p.strip().startswith("[Read why")]
+    body = "".join(f"<p>{inline(p)}</p>" for p in paras)
+    h = '<h2 id="about-the-author">About the author</h2>' if heading else ""
+    return (f'<section class="aboutauthor" aria-label="About the author">{h}{body}'
+            f'<p><a href="{MANIFEST["about_url"]}">Read why, and who made this \u2192</a></p></section>')
 
 
 def safe_badge(h):
@@ -507,6 +518,7 @@ def page(slug, ch, pos):
     end = (f'<aside class="end" aria-label="Who made this"><p>{html.escape(MANIFEST["who_made_this"])} '
            f'<a href="{MANIFEST["about_url"]}">Who made this \u2192</a></p>'
            '<p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p></aside>'
+           + (about_author() if slug == ORDER[-1] else "")
            if slug not in CRISIS else "")
     chrome = ('<div class="prog" aria-hidden="true"><i></i></div>'
               f'<nav class="rail" aria-label="This chapter"><p class="r-loc">{loc_line(c)}</p><p class="r-t">{title_h}</p>'
@@ -563,8 +575,7 @@ def index_html():
             '<p class="lede">Six movements, from why to weigh at all to trusting people again. Every chapter stands alone.</p>'
             f'{contents_list()}</section>'
             f'<section class="sec" id="toolbox" aria-labelledby="t-h"><h2 id="t-h">Toolbox</h2><p class="lede">Things to keep, print or screenshot.</p>{tools_list()}</section>'
-            f'<section class="sec" id="who" aria-labelledby="who-h"><h2 id="who-h">Who made this</h2><p class="lede">{html.escape(MANIFEST["who_made_this"])} '
-            f'<a href="{MANIFEST["about_url"]}">Read why \u2192</a></p></section>'
+            f'<section class="sec" id="who" aria-labelledby="who-h"><h2 id="who-h">About the author</h2>{about_author(heading=False)}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
             '<p class="lede">v4 \u00b7 21 November 2026. Every chapter got its own page, a contents page, links to the matching patterns in the '
             'Pattern Decoder, and new cover art. v3 \u00b7 1 September 2026. The list of other books was brought up to date. '
@@ -609,7 +620,7 @@ def all_html():
                      f'<article>{safe_badge(md(main))}</article></section>')
     toc = "<ol>" + "".join(f'<li><a href="#{s}">{html.escape(CH[s]["title"])}</a></li>' for s in ORDER) + "</ol>"
     inner = ('<p class="lede">The whole book on one page, for reading offline or printing. Save this page to keep it on your device. '
-             f'Each chapter also has its own page with sources.</p><details><summary>Contents</summary>{toc}</details>' + "".join(parts))
+             f'Each chapter also has its own page with sources.</p><details><summary>Contents</summary>{toc}</details>' + "".join(parts) + about_author())
     return simple("The whole book on one page", "The Weighing, every chapter on one page.", f"{URL}/all", inner, robots="noindex, follow")
 
 
@@ -617,7 +628,7 @@ def contents_html():
     n = len([s for s in ORDER if CH[s]["part"] not in NOT_MOVEMENTS])
     inner = (f'<p class="lede">Every chapter of The Weighing, by movement. {n} chapters, free to read.</p>'
              f'<h2 id="the-six-movements" style="font:400 1.6rem/1.2 var(--disp);color:#fff">The six movements</h2>{contents_list()}'
-             f'<h2 id="toolbox">Toolbox</h2>{tools_list()}<p class="notice" style="margin-top:28px">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>. <a href="{BASE}/limits">What this book can\u2019t do</a>.</p>')
+             f'<h2 id="toolbox">Toolbox</h2>{tools_list()}<p class="notice" style="margin-top:28px">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>. <a href="{BASE}/limits">What this book can\u2019t do</a>.</p>' + about_author())
     graph = [{"@type": "CollectionPage", "@id": URL + "/contents", "url": URL + "/contents", "name": "The Weighing: Every Chapter",
               "isPartOf": {"@id": URL + "#book"}, "inLanguage": "en", "dateModified": S.TODAY,
               "mainEntity": {"@type": "ItemList", "numberOfItems": len(ORDER), "itemListElement": [
