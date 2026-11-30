@@ -56,3 +56,11 @@ See `docs/design-catalogue/templates/OWNER-TASTE.md` for the table to fill; add 
 - 2026-11-24: "Don't draft anything for reaching out to others for SEO - I want the final book only right now." Outreach, directories, other-site link deploys and measurement setup are parked; SEO work is limited to the book's own pages.
 - 2026-11-24 (pilot review): Look = **B Plain Speech**. Discreet mode: keep, off by default. Approved: the 22 search descriptions and "judgement" throughout.
 - Tone, verbatim: "Funnier where possible, blunt as much as needed, but the goal is to help people reflect honestly and lower barriers to take accountability and make points that will stick with the reader. The goal isn't to be blunt or funny, it's to use these tools to better help integrate the knowledge and spur honest reflection."
+
+## 2026-11-30 (The Weighing, design reopened: "no restriction on design ideas, preserve nothing")
+- The book is for anyone who wants to learn to test discernment, not only people in crisis. Safety features stay as functions (Leave, find-help, safety note, discreet mode); they do not set the look.
+- Fonts: open to any open-licence typeface, self-hosted; may add a serif for long reading.
+- Theme: both dark and a designed light/paper theme, with a switch; follows the phone setting by default.
+- Ambition: bold (scroll-driven chapter scenes, canvas or WebGL dial and cover, view transitions, kinetic type in chosen moments), under a small weight budget; reduced motion always designed.
+- References: experimental, art-object, Awwwards-calibre. (Safety, accessibility floors, frozen words, self-contained architecture still apply.)
+- Process failures named by the owner: design skills were run as checkers instead of idea generators; options were written without running them through the skills; "done" was measured as nothing failing. Fix: coverage ledger (every catalogue section), per-skill idea sheets, synthesis, build, steelman, critic told to find missing additions.
