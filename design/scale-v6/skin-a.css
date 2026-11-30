@@ -1,0 +1,41 @@
+/* ===== Option A: THE INSTRUMENT =====
+   Concept: a calibrated instrument for testing discernment. Graph-paper ground, one amber hue, a ruler down the margin, numbered sections like a data sheet,
+   tool cards as instrument labels with registration corners, the dial drawn as a scale with ticks. Sits on top of skin-b (structure) and replaces its colour and type voice. */
+html:root{--night:#0a0e13;--panel:#101720;--panel2:#16202b;--fg:#e9eef3;--fg2:#9db0c2;--line:#22313f;--acc:#ffb000}
+body{background-color:var(--night);background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:28px 28px}
+.bar{background:rgba(10,14,19,.96)}
+.sky{background:transparent!important}
+/* type voice: tight display, instrument labels in tracked small caps with tabular figures */
+h1,h2,h3{font-family:var(--disp);letter-spacing:-.03em}
+.loc,.sky .loc,.blk-k,article .blk:not(.blk-tool):not(.blk-warn) .blk-k,.short .lab,.r-loc{font-family:var(--body);font-weight:700!important;font-size:.78rem!important;letter-spacing:.14em!important;text-transform:uppercase!important;font-variant-numeric:tabular-nums}
+/* the ruler: ticks run down the left margin of every chapter, a major tick each 5 */
+main article,.wrap>article{position:relative;padding-left:22px}
+main article::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;opacity:.85;
+ background:repeating-linear-gradient(to bottom,var(--acc) 0 2px,transparent 2px 120px),repeating-linear-gradient(to bottom,rgba(255,176,0,.55) 0 1px,transparent 1px 24px);
+ background-size:10px 100%,6px 100%;background-repeat:no-repeat;background-position:left top,left top}
+main article::after{content:"";position:absolute;left:10px;top:0;bottom:0;width:1px;background:var(--line)}
+/* sections numbered like a data sheet */
+main article{counter-reset:sec}
+article h2{counter-increment:sec;position:relative}
+article h2::before{content:counter(sec,decimal-leading-zero);display:block;font:700 .8rem/1 var(--body);letter-spacing:.16em;color:var(--acc);margin:0 0 10px;font-variant-numeric:tabular-nums}
+/* chapter opener: number in outline, section marker as a gauge */
+.sky .chno{-webkit-text-stroke:1.5px var(--acc);font-weight:800}
+.sky .mv i{height:10px;border-radius:0;width:26px}
+.sky .mv{gap:2px;padding-top:6px;background:repeating-linear-gradient(90deg,var(--acc) 0 1px,transparent 1px 28px) top/100% 5px no-repeat}
+/* instrument labels: registration corners, no radius */
+article .blk-tool,.kc,.blk-warn,.blk-check,.blk-ask,.short{border-radius:0!important}
+article .blk-tool,.kc{border:1px solid var(--acc);background:var(--panel);
+ background-image:linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc));
+ background-size:14px 3px,3px 14px,14px 3px,3px 14px,14px 3px,3px 14px,14px 3px,3px 14px;
+ background-position:-1px -2px,-2px -1px,calc(100% + 1px) -2px,calc(100% + 2px) -1px,-1px calc(100% + 2px),-2px calc(100% + 1px),calc(100% + 1px) calc(100% + 2px),calc(100% + 2px) calc(100% + 1px);background-repeat:no-repeat}
+article .blk-tool::before,.kc::after{display:none!important}
+article .blk-tool .blk-k{font-family:var(--disp)!important;font-size:1.5rem!important;letter-spacing:-.02em!important;text-transform:none!important;color:var(--acc)}
+article .blk-tool .ask,.kc .ask{border-top:1px solid var(--acc);border-top-style:solid}
+/* the cover scale: the ramp as a calibrated bar with ticks */
+.sky .cover h1::after{height:22px;border-radius:0;background:linear-gradient(90deg,#6b4a00 0 14.28%,#8a5f00 0 28.56%,#a97400 0 42.84%,#c88900 0 57.12%,#e39d00 0 71.4%,#ffb000 0) bottom/100% 8px no-repeat,repeating-linear-gradient(90deg,var(--acc) 0 1px,transparent 1px calc(100%/14)) top/100% 12px no-repeat}
+.cover .cta a{border-radius:0;background:var(--acc);color:#0a0e13;letter-spacing:.02em}.cover .cta a.alt{border:1px solid var(--fg);background:transparent;color:var(--fg)}
+.chips a{border-radius:0}.chips.big a{border:1px solid var(--acc);color:var(--fg);font-family:var(--body);text-transform:uppercase;letter-spacing:.1em;font-size:.95rem}
+.chips.tags a{border-radius:0}
+.prog i{background:var(--acc)!important}
+.sort summary{font-variant-numeric:tabular-nums}
+.copycard,.sort-more{border-radius:0}

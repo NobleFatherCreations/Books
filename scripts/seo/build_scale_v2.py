@@ -7,6 +7,7 @@ search.html (offline, nothing sent anywhere), all.html (whole book on one page),
 #/limits links are forwarded to their new pages. Skin: interim (the v4 brass on dark); the v5 look comes from the design phase.
 """
 import html
+import os
 import json
 from urllib.parse import quote
 import re
@@ -268,8 +269,14 @@ CSS += "article .blk-warn{border:1.5px solid var(--accent,#ffd23f);border-radius
 CSS += ".aboutauthor{max-width:44rem;margin:2.2em auto 0;padding-top:12px;border-top:1px solid var(--line)}.aboutauthor h2{margin-top:0}.results li.nomatch{display:block}.results li.nomatch a{display:inline;padding:0;font:inherit;min-height:0}.sfn{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}"
 CSS += "article .blk-bridge a{white-space:normal}article .blk-sheet p,article .blk-sheet li{overflow-wrap:anywhere}"
 CSS += (ROOT / "design/scale-v5/skin-b.css").read_text()   # v5.1 look B, Plain Speech (owner pick 2026-11-24)
+SKIN = os.environ.get("SKIN", "b")   # design options for review: a (Instrument), b (Plain Speech, current), c (Ledger), d (Dial)
+if SKIN != "b":
+    CSS += (ROOT / f"design/scale-v6/skin-{SKIN}.css").read_text()
 
 JS = SH.js(OLD['chapters'], OLD['routes'], BASE)
+JS += """<script>(function(){function txt(e){return e.textContent.replace(/\\s+/g," ").trim()}
+document.querySelectorAll(".blk-tool").forEach(function(c){var b=document.createElement("button");b.type="button";b.className="copycard";b.textContent="Copy this card";b.addEventListener("click",function(){var n=c.querySelector(".blk-k"),w=c.querySelector(".when"),a=c.querySelector(".ask");var s=[n&&txt(n),w&&txt(w),a&&txt(a)].filter(Boolean).join("\\n");var done=function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy this card"},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,function(){})}});c.appendChild(b)});
+document.querySelectorAll("ul.sort").forEach(function(u){var all=u.querySelectorAll("details");if(all.length<3)return;var s=document.createElement("p");s.className="sort-count";s.setAttribute("role","status");s.setAttribute("aria-live","polite");u.parentNode.insertBefore(s,u);var upd=function(){var n=u.querySelectorAll("details[open]").length;s.textContent=n?n+" of "+all.length+" checked":""};all.forEach(function(d){d.addEventListener("toggle",upd)})})})();</script>"""
 JS += """<script>(function(){document.querySelectorAll(".blk-check").forEach(function(b){var box=b.nextElementSibling;if(!box||!box.classList.contains("blk-danger"))return;var l=document.createElement("p");l.className="gate-live";l.setAttribute("role","status");b.appendChild(l);b.addEventListener("change",function(){var on=b.querySelector("input:checked");box.classList.toggle("is-on",!!on);l.textContent=on?"You ticked a line. Don\u2019t test. Read the box below.":""})})})();</script>"""
 JS += """<script>(function(){var y=0,q=false;function on(){var c=window.scrollY;if(c>140&&c>y+6)document.body.classList.add("bar-hide");else if(c<y-6||c<=140)document.body.classList.remove("bar-hide");y=c;q=false}
 addEventListener("scroll",function(){if(!q){q=true;requestAnimationFrame(on)}},{passive:true});
@@ -459,6 +466,13 @@ def loc_line(c):
     return f'<a href="{BASE}#part-{c["part"]}">Movement {ROMAN[c["part"]]}: {html.escape(p["title"])}</a>, chapter {n} of {len(p["chapters"])}'
 
 
+def chapter_no(c):
+    if c["part"] in NOT_MOVEMENTS:
+        return ""
+    n = PARTS[c["part"]]["chapters"].index(c["slug"]) + 1
+    return f'<span class="chno" aria-hidden="true">{n:02d}</span>'
+
+
 def mv_strip(c):
     """Six ticks, one per movement, the current one lit: the book's position drawn in the same yellow ramp as the dial."""
     ids = [x["id"] for x in PLAN["parts"] if x["id"] not in NOT_MOVEMENTS]
@@ -466,7 +480,7 @@ def mv_strip(c):
         return ""
     n = ids.index(c["part"]) + 1
     ticks = "".join(f'<i class="{"on" if i <= n else ""}{" now" if i == n else ""}" style="--i:{i}"></i>' for i in range(1, len(ids) + 1))
-    return f'<span class="mv" role="img" aria-label="Movement {n} of {len(ids)}">{ticks}</span>'
+    return f'<span class="mv" style="--n:{n}" role="img" aria-label="Movement {n} of {len(ids)}">{ticks}</span>'
 
 
 def crumbs(c, url):
@@ -564,7 +578,7 @@ def page(slug, ch, pos):
               '<nav class="dock" aria-label="Quick actions">' + (f'<a class="dock-help" href="/longafter/find-help">Find help</a>' if slug == "when-weighing-stops" else '<button type="button" data-mode-toggle aria-pressed="false" data-js>Just the steps</button>') +
               f'<a href="{BASE}/contents">Contents</a><button class="leave" type="button" data-leave>Leave</button></nav>\n')
     body = (f'{chrome}<div class="sky"><div class="in"><p class="loc">{loc_line(c)}</p>{mv_strip(c)}'
-            f'<h1 id="top">{title_h}</h1>' + (f'<p class="q">{html.escape(smart(m["question"]))}</p>' if m["question"] else "") +
+            f'{chapter_no(c)}<h1 id="top">{title_h}</h1>' + (f'<p class="q">{html.escape(smart(m["question"]))}</p>' if m["question"] else "") +
             f'<p class="by">By <a href="{MANIFEST["about_url"]}">{MANIFEST["author"]}</a> \u00b7 Last reviewed <time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time> \u00b7 <span style="white-space:nowrap">{mins} min read</span></p>'
             '<div class="hrow"><div class="tools" data-js><div class="mode" role="group" aria-label="How much to show">'
             '<button type="button" data-mode="full" aria-pressed="true">Full read</button><button type="button" data-mode="steps" aria-pressed="false">Just the steps</button></div>'
@@ -572,6 +586,52 @@ def page(slug, ch, pos):
             f'<main id="text">{callnow}' + (f'<p class="findhelp"><a href="/longafter/find-help">Find help where you live</a></p>' if slug == "when-weighing-stops" else "") + f'<section class="short" aria-label="The short answer"><p class="lab">The short answer</p>'
             f'<p>{(inline(m["short"]))}</p></section>\n<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{body_html}</article>{src_html}{nxt}{end}</main>')
     return frame(title=title, desc=desc, url=url, ld={"@context": "https://schema.org", "@graph": graph}, body=body, part=c["part"])
+
+
+SITUATIONS = [("A partner", "is-this-normal-in-my-relationship"), ("Someone new", "is-it-love-bombing-or-are-they-just-keen"),
+              ("Family", "am-i-overreacting-about-my-family"), ("A friend", "is-my-friend-using-me"),
+              ("A boss or group", "is-it-my-boss-or-the-whole-place"), ("Myself", "am-i-the-problem")]
+TOOL_CHIPS = [("Dial", "the-gradient"), ("Aftermath check", "the-reference-sample"), ("Three explanations", "the-discipline-of-three-explanations"),
+              ("Evidence ladder", "what-is-evidence"), ("Safe to find out?", "before-you-test-is-testing-safe"), ("One-sentence check", "the-naming-test"),
+              ("Cost of refusing", "the-cost-of-no"), ("Dashcam", "am-i-the-one-doing-it"), ("Track record", "scoring-your-own-past-calls")]
+
+
+def dial_html(cover=False):
+    """Option D only: a drawn dial with the seven positions; tap a position to read it."""
+    words = ["rude", "thoughtless", "inconsiderate", "unkind", "harmful", "controlling", "abusive"]
+    import math
+    cx = cy = 150; r = 120
+    notches = ""; labels = ""
+    for i, w in enumerate(words):
+        a = math.radians(-210 + i * 40)   # sweep from lower left, over the top, to lower right
+        x1, y1 = cx + (r - 14) * math.cos(a), cy + (r - 14) * math.sin(a)
+        x2, y2 = cx + r * math.cos(a), cy + r * math.sin(a)
+        xb, yb = cx + (r + 22) * math.cos(a), cy + (r + 22) * math.sin(a)
+        notches += (f'<g class="nt" data-i="{i}" data-w="{w}" tabindex="0" role="button" aria-label="Position {i+1} of 7: {w}">'
+                    f'<circle cx="{xb:.1f}" cy="{yb:.1f}" r="19" class="hit"/><line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" class="tk"/>'
+                    f'<circle cx="{xb:.1f}" cy="{yb:.1f}" r="5" class="dot"/></g>')
+    head = ('<div class="dialcover">' if cover else '<section class="sec dialsec" aria-labelledby="dl-h"><h2 id="dl-h">The dial</h2>'
+            '<p class="lede">Seven positions for hurtful behaviour, from rude to abusive. Tap one.</p>')
+    tail = '</div>' if cover else '</section>'
+    return (head +
+            f'<div class="dial"><svg viewBox="0 0 300 300" role="group" aria-label="The dial, seven positions" width="300" height="300">'
+            f'<circle cx="150" cy="150" r="104" class="face"/><path d="M 150 150 L 150 62" class="needle" id="needle" style="transform-origin:150px 150px;transform:rotate(-120deg)"/>'
+            f'<circle cx="150" cy="150" r="9" class="hub"/>{notches}</svg>'
+            f'<p class="dial-word" id="dial-word" aria-live="polite">rude</p></div>'
+            f'<p><a class="dial-go" href="{BASE}/the-gradient">Open the dial</a></p>'
+            """<script>(function(){var n=document.getElementById("needle"),w=document.getElementById("dial-word");document.querySelectorAll(".dial .nt").forEach(function(g){function go(){var i=+g.dataset.i;n.style.transform="rotate("+(-120+i*40)+"deg)";w.textContent=g.dataset.w;document.querySelectorAll(".dial .nt").forEach(function(o){o.classList.toggle("on",o===g)})}g.addEventListener("click",go);g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})})})();</script>""" + tail)
+
+
+def situations_html():
+    lis = "".join(f'<li><a href="{BASE}/what-are-you-trying-to-weigh#{a}">{html.escape(n)}</a></li>' for n, a in SITUATIONS)
+    return (f'<section class="sec" aria-labelledby="sit-h"><h2 id="sit-h">What are you trying to weigh?</h2>'
+            f'<p class="lede">Pick the person on your mind. Each one has three chapters, in order.</p><ul class="chips big">{lis}</ul></section>')
+
+
+def tools_strip():
+    lis = "".join(f'<li><a href="{BASE}/{s}">{html.escape(n)}</a></li>' for n, s in TOOL_CHIPS)
+    return (f'<section class="sec" aria-labelledby="tl-h"><h2 id="tl-h">Nine tools to keep</h2>'
+            f'<p class="lede">Each one is a moment and a question. They are all on one page, <a href="{BASE}/field-card">the kit</a>.</p><ul class="chips tags">{lis}</ul></section>')
 
 
 def contents_list():
@@ -599,12 +659,15 @@ def index_html():
               "dateModified": S.TODAY, "isAccessibleForFree": True, "license": S.LICENSE_URL}, S.PERSON, S.ORG]
     start = "".join(f'<li><a href="{BASE}/{s}">{html.escape(CH[s]["title"])}</a></li>' for s in (PARTS["start"]["chapters"] if "start" in PARTS else []))
     body = (f'<div class="sky"><div class="cover">'
-            f'<img src="{BASE}/cover.webp" srcset="{BASE}/cover-360.webp 360w, {BASE}/cover.webp 720w" sizes="(max-width:600px) 40vw, 170px" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high">'
+            '<div class="cover-text">'
             '<h1>The Weighing</h1><p class="q">How to be right about people. A free book on telling manipulation from ordinary conflict, '
-            'weighing the evidence, checking your own read, and trusting again.</p><p class="cta"><a href="#w-h">Start here</a></p></div></div>\n<main id="text">'
+            'weighing the evidence, checking your own read, and trusting again.</p><p class="cta"><a href="#sit-h">Start here</a><a class="alt" href="#s-h">Search the book</a></p></div>' +
+            (dial_html(cover=True) if SKIN == 'd' else f'<img src="{BASE}/cover.webp" srcset="{BASE}/cover-360.webp 360w, {BASE}/cover.webp 720w" sizes="(max-width:600px) 40vw, 170px" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high">') +
+            '</div></div>\n<main id="text">'
             f'<p class="safe">In danger right now? Stop weighing and get safe. <a href="{BASE}/when-weighing-stops">When weighing stops</a>. '
             'The <b>Leave</b> button at the top clears this page instantly.</p>'
-            + (f'<section class="sec" aria-labelledby="w-h"><h2 id="w-h">Start here</h2><ul class="where">{start}</ul></section>' if start else "") +
+            + (dial_html() if SKIN == 'd' else '') + situations_html() + tools_strip() +
+            (f'<section class="sec" aria-labelledby="w-h"><h2 id="w-h">Before you start</h2><ul class="where">{start}</ul></section>' if start else "") +
             f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you\u2019d say it. Nothing you type leaves this page.</p>'
             f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="skip" for="q">Search the book</label>'
             '<input id="q" name="q" type="search" placeholder="am i overreacting" autocomplete="off"><button type="submit">Search</button></form></section>'
