@@ -1,5 +1,5 @@
 /* ===== Option A: THE INSTRUMENT =====
-   Concept: a calibrated instrument for testing discernment. Graph-paper ground, one amber hue, a ruler down the margin, numbered sections like a data sheet,
+   Concept: a calibrated instrument for testing discernment. One amber hue, a margin rule, numbered sections like a data sheet,
    tool cards as instrument labels with registration corners, the dial drawn as a scale with ticks. Sits on top of skin-b (structure) and replaces its colour and type voice. */
 html:root{--night:#0a0e13;--panel:#101720;--panel2:#16202b;--fg:#e9eef3;--fg2:#9db0c2;--line:#22313f;--acc:#ffb000}
 body{background-color:var(--night)}
@@ -9,11 +9,8 @@ body{background-color:var(--night)}
 /* type voice: tight display, instrument labels in tracked small caps with tabular figures */
 h1,h2,h3{font-family:var(--disp);letter-spacing:-.03em}
 .loc,.sky .loc,.blk-k,article .blk:not(.blk-tool):not(.blk-warn) .blk-k,.short .lab,.r-loc{font-family:var(--body);font-weight:700!important;font-size:.78rem!important;letter-spacing:.14em!important;text-transform:uppercase!important;font-variant-numeric:tabular-nums}
-/* the ruler: ticks run down the left margin of every chapter, a major tick each 5 */
+/* the margin rule: a single line, no decorative ticks (ticks return only if they are a real scroll-linked position marker) */
 main article,.wrap>article{position:relative;padding-left:22px}
-main article::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;opacity:.85;
- background:repeating-linear-gradient(to bottom,var(--acc) 0 2px,transparent 2px 120px),repeating-linear-gradient(to bottom,rgba(255,176,0,.55) 0 1px,transparent 1px 24px);
- background-size:10px 100%,6px 100%;background-repeat:no-repeat;background-position:left top,left top}
 main article::after{content:"";position:absolute;left:10px;top:0;bottom:0;width:1px;background:var(--line)}
 /* sections numbered like a data sheet */
 main article{counter-reset:sec}
