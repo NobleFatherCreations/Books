@@ -2,9 +2,10 @@
    Concept: a calibrated instrument for testing discernment. Graph-paper ground, one amber hue, a ruler down the margin, numbered sections like a data sheet,
    tool cards as instrument labels with registration corners, the dial drawn as a scale with ticks. Sits on top of skin-b (structure) and replaces its colour and type voice. */
 html:root{--night:#0a0e13;--panel:#101720;--panel2:#16202b;--fg:#e9eef3;--fg2:#9db0c2;--line:#22313f;--acc:#ffb000}
-body{background-color:var(--night);background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:28px 28px}
+body{background-color:var(--night)}
 .bar{background:rgba(10,14,19,.96)}
-.sky{background:transparent!important}
+/* the grid belongs only where something is measured: the cover scale and the chapter opener, never behind running text */
+.sky{background-color:transparent!important;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px)!important;background-size:28px 28px!important}
 /* type voice: tight display, instrument labels in tracked small caps with tabular figures */
 h1,h2,h3{font-family:var(--disp);letter-spacing:-.03em}
 .loc,.sky .loc,.blk-k,article .blk:not(.blk-tool):not(.blk-warn) .blk-k,.short .lab,.r-loc{font-family:var(--body);font-weight:700!important;font-size:.78rem!important;letter-spacing:.14em!important;text-transform:uppercase!important;font-variant-numeric:tabular-nums}
