@@ -81,3 +81,48 @@ No page-wide parallax, no cursor effects, no smooth-scroll hijack, no sound, no 
 5. Paper as the default when the phone gives no preference: confirmed?
 
 On "yes" the next steps are: the shared core (fonts, tokens, themes, dial, tags, rail, tray, strip), then the page types, then comps for you in Night and Paper on phone, then a critic told to find missing additions, then guards and release prep.
+
+---
+
+# Addendum (2026-11-30): the five signature elements and the ten upgrades, analysed
+
+Two outside proposals arrived: five bold signature elements, and a critique with ten upgrades. Each was tested against the same rules: words frozen (no new prose), WCAG 2.2 AA from the first frame, nothing stored or asked of the reader's device, no gamification, no effects near content-note chapters, a designed reduced-motion state, the restraint ledger (one signature move per screen, at most one dealt moment per chapter) and the weight budget (70 KB chapter, 90 cover, 80 kit, excluding shared fonts).
+
+The critique's central point is right and is adopted: the Gauge Plate was too quiet. The fix is **atmosphere through material, not through motion**: surface, metal, paper, edges and scale carry the boldness, so the page stays calm for a reader who may be in a hard moment.
+
+## Verdicts on the five signature elements
+
+| # | Proposal | Verdict | What changes |
+|---|---|---|---|
+| 1 | Thermal-burn epigraphs | **Incorporate, improved** | The text never starts below AA contrast: a faint watermark fails low-vision readers and anyone whose browser ignores scroll-driven animation. What develops is the ground (chalk to a warm ochre tint, or obsidian to a warm dark) and a hairline rule, while the text stays fully legible and sharpens only in weight and tone. Uses `animation-timeline: view()` as an enhancement inside `@supports`; without support, with reduced motion, or in forced colours, the finished state shows. Counts as the chapter's one dealt moment. Never in quiet chapters. |
+| 2 | Redaction and reveal evidence slips | **Incorporate: the strongest new idea, with a condition** | Both layers live in the page as real text in reading order (the said line, then the plain translation), so a screen reader and a no-script page get both. The lens is a labelled range control (keyboard, touch on the handle only), with a "Show both" button. **Condition: no new words.** Scenes in the book are narrative, not said-and-meant pairs, so each slip must reuse a quotation and the book's own adjacent translation sentence. A text audit comes first; if fewer than four clean pairs exist, fewer slips ship. Never in content-note chapters or on survivor scenes such as Jordan's. Framed as reading a line, never as catching someone out. |
+| 3 | Heavy-press drop-cap numerals and vernier rule | **Incorporate, narrowed** | The giant numeral (four lines of Literata, hairline frame) goes on the six Movement interludes only, where the book already pauses; it is hidden from screen readers because "Movement 4 of 6" is already read. The vernier rule must measure something, so it is the movement strip drawn vertically with the current movement marked. Decorative ticks stay out (the Instrument option was dropped for exactly that). |
+| 4 | Gyroscope-driven foil sheen with `fePointLight` | **Decline the mechanism, keep the effect** | iPhone makes a page ask for motion-sensor permission with a prompt, which is wrong for a safety-sensitive book and reads as tracking on a shared phone. SVG lighting filters also repaint every frame on a phone and cost battery. The same glint is produced with a scroll-driven gradient on the cover plate, dial bezel and tag eyelets: no sensor, no permission, no filter, a few hundred bytes. Static highlight under reduced motion. |
+| 5 | Torn-stub end-of-chapter tile | **Incorporate, with a firewall clause** | The tile carries a perforation. On tap the stub drops a few pixels and fades while the top half carries the number and title into the next opener (two named view-transition groups, about 300 ms, reversed going back). It must not mean "completed": a reader arriving by a situation door has not "finished" anything, and there is no done state, count or memory of it. Instant swap under reduced motion; not used when the next page is the crisis page or a content-note chapter. |
+
+## Verdicts on the ten upgrades
+
+| # | Upgrade | Verdict | Note |
+|---|---|---|---|
+| 1 | Split-plate cover | **Accept**: resolves decision 2 | Painted plate above, the dial in its own clean housing below, no overlap. **Conflict to resolve:** guards require the danger notice and a Start action inside the first phone screen, so the plate is a compact crop (about 36 percent of the screen), then the dial, Start and the notice; situation doors move just below the fold. |
+| 2 | Marginalia and specimen plates | **Accept, narrowed** | Applied to the existing pull-quotes and short answers only, with hairlines. No new reference numbers or words. |
+| 3 | Dial detent mechanics | **Partly accept** | Accept: the label slides out and in like a drum counter (about 140 ms, identical for every position, nothing special at the abusive end) and a hairline shadow that widens when the handle is held. Reject: the vernier micro-scale. The dial has seven discrete positions, and a fine scale implies a precision the book does not claim. |
+| 4 | Procedural paper and ink texture | **Accept, changed method** | Live `feTurbulence` as a full-page background repaints while scrolling and burns battery. Use one tiny pre-rendered grain tile (about 1.5 KB, inside the budget) at 2 to 3 percent, off under forced colours, more contrast and the discreet look, and contrast measured with it on. |
+| 5 | Perforated tear-off receipts | **Accept** | Serrated edge by CSS mask (no bytes), thermal feel from the system monospace stack (no extra font download), a soft fold-crease gradient. Printed once; static with reduced motion. |
+| 6 | Tactile luggage tags | **Accept** | Brass or ochre eyelet, one-pixel card-stock edge, a "stamped" state on Copy that resets on reload (nothing remembered). |
+| 7 | Replace the edge ruler | **Accept: the critique is right** | Android's back gesture works from both edges and cases make edges hard to hit. The ruler is removed. The Contents button opens a sheet that lists "In this chapter" first, then the movements. Long-press scrubbing may be added as an optional extra but never as the only route. |
+| 8 | Dramatic opener contrast | **Accept** | Already in the plan; tracking tightened to about -0.03em at display sizes only, checked for legibility. |
+| 9 | Hairline wipe on chapter change | **Reject as a separate effect** | It would compete with the stub transition. One transition language only: the number and title carry across. |
+| 10 | Tappable page-weight footer | **Accept, one line removed** | Tap opens a plain colophon receipt: the page's size, font subset sizes, hosts contacted (none), data stored (none), generated at build so it cannot drift. The "offline cache status" line is dropped because there is no offline cache and saying so would be false. |
+
+## Restraint ledger after the additions
+
+Per chapter at most one dealt moment, chosen from: thermal epigraph, receipts printing, lens slip, gradient scene. The cover has one (the plate developing). Constant, not dealt, because they carry no motion: the grain, the metal sheen (scroll-driven, very slow), the drop-cap numerals, the marginalia plates and the tag eyelets. The stub transition and the theme reveal are navigation, not moments. No quiet chapter, the crisis page or the discreet look gets any of the above.
+
+## Weight check (an estimate, not a measurement)
+Grain tile about 1.5 KB, plates and tag, receipt and stub CSS about 3 KB, scroll-driven CSS about 1 KB, lens script under 1 KB, colophon about 0.5 KB: roughly 6 to 7 KB on top of the core. That should fit the 70 KB chapter budget, but the number only counts when the guard measures it.
+
+## Decisions still needed
+1. Confirm the split-plate cover and the first-screen order (plate crop, dial, Start, notice; doors below).
+2. Approve the text audit for the evidence slips (finding existing said-and-translation pairs; fewer slips if fewer pairs).
+3. Confirm the rail wording and Paper as default (earlier questions 3 to 5 still stand).
