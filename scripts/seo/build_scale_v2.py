@@ -269,8 +269,9 @@ CSS += "article .blk-warn{border:1.5px solid var(--accent,#ffd23f);border-radius
 CSS += ".aboutauthor{max-width:44rem;margin:2.2em auto 0;padding-top:12px;border-top:1px solid var(--line)}.aboutauthor h2{margin-top:0}.results li.nomatch{display:block}.results li.nomatch a{display:inline;padding:0;font:inherit;min-height:0}.sfn{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}"
 CSS += "article .blk-bridge a{white-space:normal}article .blk-sheet p,article .blk-sheet li{overflow-wrap:anywhere}"
 CSS += (ROOT / "design/scale-v5/skin-b.css").read_text()   # v5.1 look B, Plain Speech (owner pick 2026-11-24)
-SKIN = os.environ.get("SKIN", "b")   # design options for review: a (Instrument), b (Plain Speech, current), c (Ledger), d (Dial)
-if SKIN != "b":
+SKIN = os.environ.get("SKIN", "b")   # design options for review: a (Instrument), b (Plain Speech, current), c (Ledger), d (Dial), core (v7 Gauge Plate, design/scale-v7/)
+CORE = SKIN == "core"
+if SKIN not in ("b", "core"):
     CSS += (ROOT / f"design/scale-v6/skin-{SKIN}.css").read_text()
 
 JS = SH.js(OLD['chapters'], OLD['routes'], BASE)
@@ -571,6 +572,9 @@ def page(slug, ch, pos):
            '<p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p></aside>'
            + (about_author() if slug == ORDER[-1] else "")
            if slug not in CRISIS else "")
+    if CORE:
+        return core_chapter(dict(slug=slug, c=c, m=m, body_html=body_html, src_html=src_html, nxt=nxt, end=end, mins=mins, h2s=h2s,
+                                 title=title, desc=desc, url=url, graph=graph, links=links, title_h=title_h))
     chrome = ('<div class="prog" aria-hidden="true"><i></i></div>'
               f'<nav class="rail" aria-label="This chapter"><p class="r-loc">{loc_line(c)}</p><p class="r-t">{title_h}</p>'
               + (f'<ol>{jump}</ol>' if h2s else "") +
@@ -653,6 +657,8 @@ def tools_list():
 
 
 def index_html():
+    if CORE:
+        return core_index()
     graph = [dict(S.book_node(BOOK, [CH[s] for s in ORDER]), **{"mainEntityOfPage": URL}),
              {"@type": "WebPage", "@id": URL, "url": URL, "name": "The Weighing: Is It Manipulation or Ordinary Conflict?",
               "description": BOOK["description"], "inLanguage": "en", "about": {"@id": URL + "#book"},
@@ -685,6 +691,8 @@ def index_html():
 
 
 def simple(title, desc, url, inner, robots=None, part="start", ld=None):
+    if CORE:
+        return core_simple(title, desc, url, inner, robots, part, ld)
     body = (f'<div class="sky"><div class="in"><p class="loc"><a href="{BASE}">The Weighing</a></p><h1 id="top">{title}</h1></div></div>'
             f'<main id="text"><div class="wrap" style="padding-top:24px">{inner}</div></main>')
     return frame(title=f"{plain(title)} \u00b7 The Weighing", desc=desc, url=url, ld=ld, body=body, part=part, robots=robots)
@@ -698,14 +706,19 @@ def search_html():
              '<label class="skip" for="sq">Search the book</label><input id="sq" name="q" type="search" placeholder="Type it the way you\u2019d say it" autocomplete="off">'
              '<button type="button" id="sb">Search</button></form><p class="lede" style="color:var(--fg2)">Nothing you type is sent anywhere or saved.</p>'
              '<ul class="results" id="res" aria-live="polite"></ul>'
-             f'<script>var I={json.dumps(idx)};'
+             + (f"<script>var I=[];" if CORE else f'<script>var I={json.dumps(idx)};') +
              "function n(s){return s.toLowerCase().replace(/[\u2019']/g,'').replace(/[^a-z0-9 ]+/g,' ')}"
              "function go(){var q=n(document.getElementById('sq').value).split(' ').filter(function(w){return w.length>2});var r=document.getElementById('res');r.innerHTML='';if(!q.length)return;"
              "var sc=I.map(function(x){var t=n(x.t),k=n(x.k+' '+x.q),a=n(x.a),s=0;q.forEach(function(w){if(t.indexOf(w)>-1)s+=5;if(k.indexOf(w)>-1)s+=3;if(a.indexOf(w)>-1)s+=1;});return [s,x]}).filter(function(p){return p[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,12);"
              f"if(!sc.length){{r.innerHTML='<li class=\"nomatch\">No match. Try other words, or see <a href=\"{BASE}/contents\">every chapter</a>.</li>';return}}"
              f"sc.forEach(function(p){{var x=p[1],li=document.createElement('li'),a=document.createElement('a');a.href='{BASE}/'+x.s;a.textContent=x.t;var sp=document.createElement('span');sp.textContent=x.q;a.appendChild(sp);li.appendChild(a);r.appendChild(li)}})}}"
              "document.getElementById('sb').onclick=go;document.getElementById('sq').oninput=go;"
-             "var u=new URLSearchParams(location.search).get('q');if(u){document.getElementById('sq').value=u;go()}</script>")
+             + ("function ld(){var u=new URLSearchParams(location.search).get('q');if(u){document.getElementById('sq').value=u;go()}}"
+                f"fetch('{BASE}/f/search.json?v={ASSET_V}').then(function(r){{return r.json()}}).then(function(j){{I=j;ld()}})</script>" if CORE else
+                "var u=new URLSearchParams(location.search).get('q');if(u){document.getElementById('sq').value=u;go()}</script>"))
+    if CORE:
+        (OUT / "f").mkdir(exist_ok=True)
+        (OUT / "f" / "search.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
     return simple("Search", "Search The Weighing. Nothing you type leaves this page.", f"{URL}/search", inner, robots="noindex, follow")
 
 
@@ -727,7 +740,7 @@ def all_html():
 def contents_html():
     n = len([s for s in ORDER if CH[s]["part"] not in NOT_MOVEMENTS])
     inner = (f'<p class="lede">Every chapter of The Weighing, by movement. {n} chapters, free to read.</p>'
-             f'<h2 id="the-six-movements" style="font:400 1.6rem/1.2 var(--disp);color:#fff">The six movements</h2>{contents_list()}'
+             f'<h2 id="the-six-movements" style="font:400 1.6rem/1.2 var(--disp);color:#fff">The six movements</h2>{contents_core(True) if CORE else contents_list()}'
              f'<h2 id="toolbox">Toolbox</h2>{tools_list()}<p class="notice" style="margin-top:28px">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>. <a href="{BASE}/limits">What this book can\u2019t do</a>.</p>' + about_author())
     graph = [{"@type": "CollectionPage", "@id": URL + "/contents", "url": URL + "/contents", "name": "The Weighing: Every Chapter",
               "isPartOf": {"@id": URL + "#book"}, "inLanguage": "en", "dateModified": S.TODAY,
@@ -773,6 +786,305 @@ def llms_txt():
     return "\n".join(out)
 
 
+# ================================================================ v7 core: THE GAUGE PLATE (SKIN=core), design/scale-v7/
+# Every interface string the core adds lives in STRINGS (one place to edit or translate). Book text is never touched here.
+STRINGS = {
+    "skip": "Skip to the text",
+    "rail_label": "Main", "r_contents": "Contents", "r_tools": "Tools", "r_help": "Find help", "r_leave": "Leave",
+    "leave_aria": "Leave this page now", "close": "Close", "resize": "Resize this panel",
+    "contents_h": "Contents", "in_chapter": "In this chapter", "movements": "The six movements", "n_chapters": "{n} chapters",
+    "every_chapter": "Every chapter, by movement", "search_book": "Search the book", "cover": "The Weighing, cover",
+    "tools_h": "Nine tools", "tools_lede": "Each one is a moment and a question.", "kit_page": "All nine on one page: the kit",
+    "set_btn": "Display", "set_h": "Display", "theme": "Theme", "t_auto": "Phone setting", "t_paper": "Paper", "t_night": "Night",
+    "size": "Text size", "smaller": "A\u2212, smaller text", "larger": "A+, larger text", "spacing": "Spacing", "sp_tight": "Tight", "sp_normal": "Normal", "sp_roomy": "Roomy",
+    "reading": "Reading", "full_read": "Full read", "just_steps": "Just the steps", "contrast": "More contrast", "discreet": "Discreet look",
+    "set_note": "These settings live in the address of this page. Nothing is saved on your device.",
+    "kb_btn": "Keyboard help", "kb_h": "Keyboard help",
+    "kb": ["Tab and Shift+Tab move between controls.", "Enter or Space presses a button or opens a panel.",
+           "On the dial, the arrow keys move one position; Home and End go to the first and last.",
+           "Esc closes a panel.", "Esc twice, quickly, leaves this page at once."],
+    "dial_h": "The dial", "dial_label": "Hurtful behaviour, from rude to abusive",
+    "dial_pos": "Position {i} of 7: {w}", "dial_table": "Show as a table", "dial_open": "Open the dial",
+    "dial_col1": "Position", "dial_col2": "Name",
+    "when": "When", "ask": "Ask yourself", "copy": "Copy this card", "copied": "Copied", "copy_status": "Card copied. Nothing was saved.", "copy_fail": "Could not copy. Select the text instead.",
+    "weighs": "This page weighs {kb} KB", "colo_h": "How this page was made",
+    "colo_size": "This page", "colo_shared": "Style and script (shared, kept for the next page)", "colo_inline": "inside this page", "colo_fonts": "Fonts", "colo_hosts": "Hosts contacted", "colo_store": "Data stored on your device",
+    "colo_none": "none", "colo_hosts_v": "none, except an anonymous visit counter (no cookies, nothing about you)",
+    "colo_built": "Generated at build", "colo_reload": "Everything here resets when you reload the page.",
+    "find_help_bar": "Find help", "gate_on": "You ticked a line. Don\u2019t test. Read the box below.",
+    "safe": "In danger right now? Stop weighing and get safe. <a href=\"{u}\">When weighing stops</a>. The <b>Leave</b> button at the bottom of the screen clears this page instantly.",
+    "movement_of": "Movement {n} of {t}", "chapter_of": "chapter {c} of {t}",
+}
+ST = STRINGS
+QUIET = {c["slug"] for c in PLAN["chapters"] if c.get("heavy")} | CRISIS
+POS = ["rude", "thoughtless", "inconsiderate", "unkind", "harmful", "controlling", "abusive"]
+KB_MARK = "⁣KB⁣"   # replaced by the measured size once the page is complete
+NEXT_NOQUIET = lambda s: s and s not in QUIET and s not in CRISIS
+
+
+def _min_css(t):
+    t = re.sub(r"/\*.*?\*/", "", t, flags=re.S)
+    t = re.sub(r"\s*\n\s*", "", t)
+    t = re.sub(r"\s*([{};,>])\s*", r"\1", t)
+    return re.sub(r";}", "}", t)
+
+
+def _min_js(t):
+    t = re.sub(r"/\*.*?\*/", "", t, flags=re.S)
+    return "\n".join(l.strip() for l in t.splitlines() if l.strip())
+
+
+def _min_house(t):
+    t = re.sub(r"/\*.*?\*/", "", t, flags=re.S)
+    return "\n".join(l.strip() for l in t.splitlines() if l.strip() and not l.strip().startswith("//"))
+
+
+def _fonts_core():
+    """Literata (reading, optical size axis) and Bricolage Grotesque (display, interface): self-hosted, one roman file each, size-adjusted fallbacks.
+    Fallback numbers: average advance width of Literata / Bricolage over a page of the book's own text against the system face; ascent and descent from the hhea tables."""
+    f = BASE + "/f"
+    return (f"@font-face{{font-family:Literata;font-weight:400 700;font-style:normal;font-display:swap;src:url({f}/literata-roman-400-700.woff2) format('woff2')}}"
+            f"@font-face{{font-family:Bricolage;font-weight:500 800;font-style:normal;font-display:swap;src:url({f}/bricolage-500-800.woff2) format('woff2')}}"
+            "@font-face{font-family:LF-g;src:local(Georgia);size-adjust:101%;ascent-override:116.5%;descent-override:30.5%;line-gap-override:0%}"
+            "@font-face{font-family:LF-t;src:local('Times New Roman'),local('Liberation Serif'),local(Times);size-adjust:118.7%;ascent-override:99.2%;descent-override:25.9%;line-gap-override:0%}"
+            "@font-face{font-family:BF;src:local(Arial),local('Liberation Sans'),local(Helvetica);size-adjust:99%;ascent-override:93.9%;descent-override:27.3%;line-gap-override:0%}")
+
+
+CORE_DIR = ROOT / "design/scale-v7"
+IC = {"contents": '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
+      "tools": '<path d="M12.6 2.6a2 2 0 0 0-1.4-.6H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1"/>',
+      "help": '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.9 4.9 4.3 4.3M14.8 14.8l4.3 4.3M14.8 9.2l4.3-4.3M4.9 19.1l4.3-4.3"/>',
+      "leave": '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
+      "x": '<path d="M18 6 6 18M6 6l12 12"/>',
+      "sliders": '<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>'}
+
+
+def _ic(n):
+    return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{IC[n]}</svg>'
+
+
+def _grain():
+    """One pre-rendered 64x64 grain tile, 2-bit palette PNG (about 1 KB), about 3.5 percent specks: the theme sets how much of it shows."""
+    import base64, io, random
+    from PIL import Image
+    r = random.Random(7)
+    im = Image.new("P", (64, 64))
+    im.putpalette([0, 0, 0, 0, 0, 0, 255, 255, 255, 255, 255, 255])
+    im.putdata([r.choice((0, 0, 1, 2, 2, 3)) for _ in range(64 * 64)])
+    b = io.BytesIO()
+    im.save(b, "PNG", optimize=True, transparency=bytes([0, 9, 9, 0]), bits=2)
+    return "data:image/png;base64," + base64.b64encode(b.getvalue()).decode()
+
+
+def strip_core(c):
+    """Orientation only: six segments, the current movement marked, no fills, no percentages."""
+    ids = [x["id"] for x in PLAN["parts"] if x["id"] not in NOT_MOVEMENTS]
+    if c["part"] not in ids:
+        return ""
+    n = ids.index(c["part"]) + 1
+    segs = "".join(f'<i{" class=now" if i == n else ""}></i>' for i in range(1, len(ids) + 1))
+    return f'<span class="mv" role="img" aria-label="{ST["movement_of"].format(n=n, t=len(ids))}">{segs}</span>'
+
+
+def loc_core(c):
+    if c["part"] == "start":
+        return f'<a href="{BASE}">Start here</a>'
+    if c["part"] in ("tools", "appendix"):
+        return f'<a href="{BASE}#toolbox">Toolbox</a>'
+    ids = [x["id"] for x in PLAN["parts"] if x["id"] not in NOT_MOVEMENTS]
+    p = PARTS[c["part"]]
+    n = p["chapters"].index(c["slug"]) + 1
+    return (f'<a href="{BASE}/contents#part-{c["part"]}">{ST["movement_of"].format(n=ids.index(c["part"]) + 1, t=len(ids))}</a>'
+            f' · {ST["chapter_of"].format(c=n, t=len(p["chapters"]))}')
+
+
+def chapter_no_core(c):
+    if c["part"] in NOT_MOVEMENTS:
+        return ""
+    return f'<span class="o-num" aria-hidden="true">{PARTS[c["part"]]["chapters"].index(c["slug"]) + 1}</span>'
+
+
+def ui_json():
+    """Everything the sheets are made of, handed to core.js as data (the sheets are built in the browser, so no page carries them: about 7 KB saved per page)."""
+    keys = ("resize", "close", "contents_h", "in_chapter", "movements", "every_chapter", "search_book", "cover", "tools_h", "tools_lede", "kit_page", "set_h", "theme", "t_auto", "t_paper",
+            "t_night", "size", "smaller", "larger", "spacing", "sp_tight", "sp_normal", "sp_roomy", "reading", "full_read", "just_steps", "contrast", "discreet", "set_note", "kb_h", "kb")
+    ids = [x["id"] for x in PLAN["parts"] if x["id"] not in NOT_MOVEMENTS]
+    u = {k: ST[k] for k in keys}
+    u.update(base=BASE, xicon=_ic("x"),
+             mv=[[pid, html.escape(PARTS[pid]["title"]), ST["n_chapters"].format(n=len(PARTS[pid]["chapters"]))] for pid in ids],
+             tools=[[html.escape(n), f"{BASE}/{sl}"] for n, sl in TOOL_CHIPS])
+    return u
+
+
+def rail_html(kind, quiet):
+    items = [("contents", ST["r_contents"], f'<a class="rb" href="{BASE}/contents" data-sheet="sh-contents">'),
+             ("tools", ST["r_tools"], f'<a class="rb" href="{BASE}/field-card" data-sheet="sh-tools">'),
+             ("help", ST["r_help"], f'<a class="rb help" href="{BASE}/when-weighing-stops">'),
+             ("leave", ST["r_leave"], f'<a class="rb leave" href="about:blank" data-leave aria-label="{ST["leave_aria"]}">')]
+    if quiet:
+        items = [items[2]] + items[:2] + items[3:]
+    return (f'<nav class="rail" aria-label="{ST["rail_label"]}">' + "".join(f'{o}{_ic(k)}<span>{html.escape(t)}</span></a>' for k, t, o in items) + "</nav>")
+
+
+def footer_core(inline=False):
+    return (f'<footer><div class="wrap"><p>{S.LICENSE_LINE}</p><p>{BOOK["notice_short"]} <a href="{BASE}/limits">What this book can’t do</a>.</p>'
+            f'<nav aria-label="More"><a href="{BASE}">The Weighing</a><a href="{BASE}/contents">Every chapter</a>'
+            f'<a href="{BASE}/search">Search</a><a href="{BASE}/all">The whole book on one page</a><a href="{BASE}/sources">Sources</a><a href="/playbook">The Pattern Decoder</a>'
+            f'<a href="/topics">All topics</a><a href="{MANIFEST["about_url"]}">Who made this</a><a href="/">Noble Father Creations</a></nav>'
+            f'<p class="fbtn" data-js><button type="button" data-sheet="sh-set">{ST["set_btn"]}</button><button type="button" data-sheet="sh-kb">{ST["kb_btn"]}</button></p>'
+            f'<details class="colo"><summary>{ST["weighs"].format(kb=KB_MARK)}</summary><div class="receipt"><h2>{ST["colo_h"]}</h2><dl>'
+            f'<dt>{ST["colo_size"]}</dt><dd>{KB_MARK} KB</dd><dt>{ST["colo_shared"]}</dt><dd>{ST["colo_inline"] if inline else str(SHARED_KB) + " KB"}</dd><dt>{ST["colo_fonts"]}</dt><dd>Literata {FONT_KB["literata-roman-400-700.woff2"]} KB, Bricolage Grotesque {FONT_KB["bricolage-500-800.woff2"]} KB</dd>'
+            f'<dt>{ST["colo_hosts"]}</dt><dd>{ST["colo_hosts_v"]}</dd><dt>{ST["colo_store"]}</dt><dd>{ST["colo_none"]}</dd>'
+            f'<dt>{ST["colo_built"]}</dt><dd>{S.TODAY}</dd></dl><p>{ST["colo_reload"]}</p></div></details></div></footer>')
+
+
+FONT_KB = {f: round((ROOT / "tools/fonts/web-scale" / f).stat().st_size / 1024) for f in ("literata-roman-400-700.woff2", "bricolage-500-800.woff2")}
+
+
+def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None, og_type="article", c=None, h2s=(), nxt=None, inline=False):
+    hc, hh, hj, beacon = HOUSE
+    head = S.head_tags(BOOK, title, desc, url, f"{URL}/og.png", "The Weighing by Shae Stovell, free to read", og_type)
+    if robots:
+        head = re.sub(r'<meta name="robots"[^>]*>', f'<meta name="robots" content="{robots}">', head)
+    over = "@view-transition{navigation:none}" if quiet else ""
+    pre = "".join(f'<link rel="preload" href="{BASE}/f/{f}" as="font" type="font/woff2" crossorigin>\n' for f in ("literata-roman-400-700.woff2", "bricolage-500-800.woff2"))
+    prefetch = f'<link rel="prefetch" href="{BASE}/{nxt}">\n' if (nxt and NEXT_NOQUIET(nxt) and not quiet) else ""
+    page = ("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n" + head +
+            '<meta name="theme-color" content="#edf0f2" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">\n'
+            + pre + prefetch + "<script>" + _min_js(HEAD_JS) + "</script>\n"
+            + _min_house(hc) + "\n"
+            f"<style>{_fonts_core()}{CSS_MIN if inline else ''}</style>\n"
+            + ("" if inline else f'<link rel="stylesheet" href="{BASE}/f/core.css?v={ASSET_V}">\n')
+            + (f"<style>{over}</style>\n" if over else "")
+            + (f'<script type="application/ld+json">{S.ld_json(ld)}</script>\n' if ld else "") + "</head>\n"
+            f'<body data-page="{kind}"{" data-quiet" if quiet else ""}{(" data-part=" + c["part"]) if c and c["part"] not in NOT_MOVEMENTS else ""}>\n<div id="pg"><a class="skip" href="#text">{ST["skip"]}</a>\n'
+            + main + "\n" + footer_core(inline) + "</div>\n"
+            + "\n"
+            + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + "\n" + beacon + "\n</body>\n</html>\n")
+    # the page weighs what it weighs: measure, write the number in, and settle (a digit more or less changes the size by a byte)
+    kb = 0
+    for _ in range(4):
+        out = page.replace(KB_MARK, str(kb))
+        n = round(len(out.encode()) / 1024)
+        if n == kb:
+            break
+        kb = n
+    return out
+
+
+def _doc_a11y(body):
+    return a11y(body)
+
+
+def core_opener(c, title_h, q, mins):
+    return (f'<header class="opener"><p class="o-loc">{loc_core(c)}</p><div class="o-row">{strip_core(c)}<p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p></div>'
+            f'{chapter_no_core(c)}<h1 class="o-title" id="top">{title_h}</h1>' + (f'<p class="q">{html.escape(smart(q))}</p>' if q else "") +
+            f'<p class="by">By <a href="{MANIFEST["about_url"]}">{MANIFEST["author"]}</a> · Last reviewed <time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time><span class="dot"> · </span><span class="nw">{mins} min read</span></p></header>')
+
+
+def core_chapter(d):
+    slug, c, m = d["slug"], d["c"], d["m"]
+    quiet = slug in QUIET
+    crisis = slug in TEL_PAGES
+    bar = ""
+    if crisis:
+        bar = f'<p class="findhelp"><a href="/longafter/find-help">Find help where you live</a></p>'
+    elif quiet:
+        bar = f'<p class="findhelp"><a href="{BASE}/when-weighing-stops">{ST["find_help_bar"]}</a></p>'
+    pw = f'<main id="text" class="cw">{bar}' + core_opener(c, d["title_h"], m["question"], d["mins"]) + (
+        f'<section class="short" aria-label="The short answer"><p class="lab">The short answer</p><p>{inline(m["short"])}</p></section>\n'
+        f'<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{d["body_html"]}</article>{d["src_html"]}{d["nxt"]}{d["end"]}</main>')
+    kind = "crisis" if crisis else ("quiet" if quiet else ("kit" if slug == "field-card" else "chapter"))
+    nx = ORDER[ORDER.index(slug) + 1] if ORDER.index(slug) + 1 < len(ORDER) else None
+    return core_doc(title=d["title"], desc=d["desc"], url=d["url"], ld={"@context": "https://schema.org", "@graph": d["graph"]},
+                    main=_doc_a11y(pw), part=c["part"], kind=kind, quiet=quiet, c=c, h2s=d["h2s"], nxt=nx)
+
+
+def core_simple(title, desc, url, inner, robots, part, ld):
+    inner = re.sub(r' style="[^"]*"', "", inner)
+    body = (f'<main id="text" class="cw"><header class="opener"><p class="o-loc"><a href="{BASE}">The Weighing</a></p>'
+            f'<div class="o-row"><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p></div>'
+            f'<h1 class="o-title" id="top">{title}</h1></header><div class="wrap">{inner}</div></main>')
+    return core_doc(title=f"{plain(title)} · The Weighing", desc=desc, url=url, ld=ld, main=_doc_a11y(body), part=part, kind="simple", robots=robots)
+
+
+DIAL = dict(px=150, py=163, r=135, a0=140, step=100 / 6, w=300, h=106)   # geometry shared with core.js (A0, STEP, PY, R)
+
+
+def dial_core():
+    import math
+    D = DIAL
+    pts = [(D["px"] + D["r"] * math.cos(math.radians(D["a0"] - D["step"] * i)), D["py"] - D["r"] * math.sin(math.radians(D["a0"] - D["step"] * i))) for i in range(7)]
+    segs = "".join(f'<path d="M{pts[i][0]:.1f} {pts[i][1]:.1f}A{D["r"]} {D["r"]} 0 0 1 {pts[i+1][0]:.1f} {pts[i+1][1]:.1f}" stroke="var(--r{i+1})"/>' for i in range(6))
+    dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="var(--r{i+1})"/>' for i, (x, y) in enumerate(pts))
+    x0, y0 = pts[0]
+    rows = "".join(f'<tr><td>{i+1}</td><td>{w}</td></tr>' for i, w in enumerate(POS))
+    return (f'<section class="dial" id="dial" aria-labelledby="dl-h"><div class="bezel"><div class="face">'
+            f'<h2 class="dl-h" id="dl-h">{ST["dial_h"]}</h2><p class="dl-read" aria-hidden="true"><span>{POS[0]}</span></p>'
+            f'<div class="stage"><svg viewBox="0 0 {D["w"]} {D["h"]}" aria-hidden="true" focusable="false"><g class="arc" fill="none" stroke-width="7" stroke-linecap="butt">{segs}</g>{dots}'
+            f'<line class="needle" x1="{D["px"]}" y1="{D["py"]}" x2="{x0:.1f}" y2="{y0:.1f}"/></svg>'
+            f'<div class="handle" role="slider" tabindex="0" aria-label="{ST["dial_label"]}" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1" '
+            f'aria-valuetext="{ST["dial_pos"].format(i=1, w=POS[0])}" style="left:{x0/D["w"]*100:.2f}%;top:{y0/D["h"]*100:.2f}%"></div></div>'
+            f'<p class="dl-ends"><span>{POS[0]}</span><span>{POS[-1]}</span></p>'
+            f'<div class="dl-foot"><details class="dl-tbl"><summary>{ST["dial_table"]}</summary><table><thead><tr><th scope="col">{ST["dial_col1"]}</th><th scope="col">{ST["dial_col2"]}</th></tr></thead><tbody>{rows}</tbody></table></details>'
+            f'<a class="dl-go" href="{BASE}/the-gradient">{ST["dial_open"]}</a></div></div></div></section>')
+
+
+def contents_core(open_all=False):
+    out = ['<ol class="path">']
+    for pid in [p["id"] for p in PLAN["parts"] if p["id"] not in NOT_MOVEMENTS]:
+        p = PARTS[pid]
+        out.append(f'<li id="part-{pid}"><details{" open" if open_all else ""}><summary><h3 id="ph-{pid}"><small>Movement {ROMAN[pid]}</small>{html.escape(p["title"])}</h3>'
+                   f'<span class="cnt">{ST["n_chapters"].format(n=len(p["chapters"]))}</span></summary><ol>')
+        for s in p["chapters"]:
+            out.append(f'<li><a href="{BASE}/{s}"><b>{html.escape(CH[s]["title"])}</b><span>{html.escape(smart(META[s].get("question") or META[s]["short"]))}</span></a></li>')
+        out.append("</ol></details></li>")
+    out.append("</ol>")
+    return "\n".join(out)
+
+
+def core_index():
+    graph = [dict(S.book_node(BOOK, [CH[s] for s in ORDER]), **{"mainEntityOfPage": URL}),
+             {"@type": "WebPage", "@id": URL, "url": URL, "name": "The Weighing: Is It Manipulation or Ordinary Conflict?",
+              "description": BOOK["description"], "inLanguage": "en", "about": {"@id": URL + "#book"},
+              "dateModified": S.TODAY, "isAccessibleForFree": True, "license": S.LICENSE_URL}, S.PERSON, S.ORG]
+    start = "".join(f'<li><a href="{BASE}/{s}">{html.escape(CH[s]["title"])}</a></li>' for s in (PARTS["start"]["chapters"] if "start" in PARTS else []))
+    body = ('<main id="text" class="cw cover-pg"><section class="cv" aria-label="Title">'
+            f'<figure class="plate"><img src="{BASE}/cover-360.webp" srcset="{BASE}/cover-360.webp 360w, {BASE}/cover.webp 720w" sizes="(max-width:600px) 100vw, 560px" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high"></figure>'
+            f'<div class="cv-t"><h1>The Weighing</h1><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p></div><p class="q">How to be right about people. A free book on telling manipulation from ordinary conflict, '
+            'weighing the evidence, checking your own read, and trusting again.</p>' + dial_core() +
+            '<p class="cta"><a class="go" href="#sit-h">Start here</a><a class="alt" href="#s-h">Search the book</a></p>'
+            + f'<p class="safe">{ST["safe"].format(u=BASE + "/when-weighing-stops")}</p></section>'
+            + situations_html() + tools_strip() +
+            (f'<section class="sec" aria-labelledby="w-h"><h2 id="w-h">Before you start</h2><ul class="where">{start}</ul></section>' if start else "") +
+            f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
+            f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="skip" for="q">Search the book</label>'
+            '<input id="q" name="q" type="search" placeholder="am i overreacting" autocomplete="off"><button type="submit">Search</button></form></section>'
+            f'<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
+            '<p class="lede">Six movements, from why to weigh at all to trusting people again. Every chapter stands alone.</p>'
+            f'{contents_core()}</section>'
+            f'<section class="sec" id="toolbox" aria-labelledby="t-h"><h2 id="t-h">Toolbox</h2><p class="lede">Things to keep, print or screenshot.</p>{tools_list()}</section>'
+            f'<section class="sec" id="who" aria-labelledby="who-h"><h2 id="who-h">About the author</h2>{about_author(heading=False)}</section>'
+            '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            '<p class="lede">v4 · 21 November 2026. Every chapter got its own page, a contents page, links to the matching patterns in the '
+            'Pattern Decoder, and new cover art. v3 · 1 September 2026. The list of other books was brought up to date. '
+            'v2 · 5 August 2026. A leftover build note was removed.</p></section></main>')
+    return core_doc(title="The Weighing: Is It Manipulation or Ordinary Conflict?", desc=BOOK["description"], url=URL,
+                    ld={"@context": "https://schema.org", "@graph": graph}, main=_doc_a11y(body), part="start", kind="cover", og_type="book", c=None, h2s=(), nxt=ORDER[0] if ORDER else None)
+
+
+CORE_CSS = (CORE_DIR / "core.css").read_text() if CORE else ""
+CORE_JS = ((CORE_DIR / "core.js").read_text().replace("__DIAL__", json.dumps(DIAL)).replace("__UI__", json.dumps(ui_json(), ensure_ascii=False)).replace("__STR__", json.dumps({k: ST[k] for k in ("copy", "copied", "copy_status", "copy_fail", "dial_pos", "gate_on")} | {"pos": POS}, ensure_ascii=False))) if CORE else ""
+HEAD_JS = (CORE_DIR / "head.js").read_text() if CORE else ""
+_GRAIN = _grain() if CORE else ""
+CSS_MIN = _min_css(CORE_CSS.replace("GRAIN_URL", _GRAIN)) if CORE else ""
+JS_MIN = _min_js(CORE_JS) if CORE else ""
+import hashlib as _hl
+ASSET_V = _hl.sha1((CSS_MIN + JS_MIN).encode()).hexdigest()[:8]
+SHARED_KB = round((len(CSS_MIN.encode()) + len(JS_MIN.encode())) / 1024)
+
+
 def main():
     global HOUSE
     chs = parse()
@@ -788,7 +1100,10 @@ def main():
     for old, new in PLAN.get("old_redirects", {}).items():
         S.write(OUT / f"{old}.html", redirect_html(new)); keep.add(f"{old}.html")
     (OUT / "f").mkdir(exist_ok=True)
-    for ff in FONT_FILES:
+    if CORE:
+        (OUT / "f" / "core.css").write_text(CSS_MIN)
+        (OUT / "f" / "core.js").write_text(JS_MIN)
+    for ff in (["literata-roman-400-700.woff2", "bricolage-500-800.woff2"] if CORE else FONT_FILES):
         (OUT / "f" / ff).write_bytes((ROOT / "tools/fonts/web-scale" / ff).read_bytes())
     S.write(OUT / "index.html", index_html())
     S.write(OUT / "contents.html", contents_html())

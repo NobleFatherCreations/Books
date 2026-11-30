@@ -476,3 +476,6 @@ book's own design and stance are untouched; the plain pages use the book's own f
 | The Sacred Divide | (already 34 pages) | Tagged in place, no text moved; build_faith.py runs after sacred-divide-site.py |
 
 All seven: CC BY-NC-ND 4.0, visible byline + updated date, one-line notice linking the full notice.
+
+## The Weighing (scale) design, 2026-11-30
+Look: THE GAUGE PLATE (see content/scale-v2/review/DESIGN-FINAL-PHONE.md). Built with `SKIN=core python3 scripts/seo/build_scale_v2.py`; source design/scale-v7/. Bottom rail (Contents, Tools, Find help, Leave), Paper/Night themes via ?theme= and the phone setting, SVG dial with table alternative, tool tags, Contents/Tools/Display sheets, quiet register for content-note and crisis pages. Nothing stored; same-origin shared css/js; page weight shown in a colophon. Part 2 moments are pending (see MEMORY.md).

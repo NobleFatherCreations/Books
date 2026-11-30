@@ -83,3 +83,7 @@ Branch `claude/nice-ride-fqzura` (repo NobleFatherCreations/Books). Last commit 
 - **Writers propose keywords in their reports.** Put them in plan.json straight away (the on-page audit needs them).
 - **Book home links without a trailing slash** (`/faith`, not `/faith/`): proxy routing.
 - **Don't run build_jsbook.py** to fix links in other books (MEMORY 2026-11-23). It was only edited here (a decoder_index title regex fix), not run.
+
+---
+## Update 2026-11-30: design is now THE GAUGE PLATE
+Read content/scale-v2/review/DESIGN-FINAL-PHONE.md and DESIGN-CORE-REPORT.md. Build: `SKIN=core python3 scripts/seo/build_scale_v2.py`; guards: `NODE_PATH=<axe-core node_modules>:$(npm root -g) node design/scale-v7/check-core.mjs`. The v5 skin-b remains the default build until the owner approves release of the core. Remaining: part 2 moments, comps for the owner, critic round, release paperwork.

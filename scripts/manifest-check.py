@@ -55,7 +55,7 @@ def main():
         reading = sum(len(p["chapters"]) for p in plan["parts"] if p["id"] not in ("start", "tools"))
         cover = ROOT / b["built"] / "index.html"
         if cover.exists():
-            for k in set(re.findall(r"\b(\d+) chapters\b", cover.read_text(encoding="utf-8"))):
+            for k in set(re.findall(r"(?<!class=\"cnt\">)\b(\d+) chapters\b", cover.read_text(encoding="utf-8"))):  # per-movement counts (span.cnt) are not whole-book claims
                 if int(k) != reading:
                     bad.append(f"{slug}: cover says {k} chapters, plan has {reading} reading chapters")
     for b in bad:

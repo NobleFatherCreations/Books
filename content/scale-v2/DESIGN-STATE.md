@@ -41,3 +41,6 @@ Next: R2 (concept sentence and budget), then three comps for the owner to pick b
   - **B "Plain Speech":** S-44 gov-grade plain + S-46 big-sans. Maximum clarity at 2am, oversized blunt headings (the deadpan voice in type), tool cards as hard-edged signs.
   - **C "The Ledger":** S-49 receipt/label/ticket + S-45 modern serif. The book's own receipts, price list and logbook become the visual language; tool cards are tags, the kit is a receipt.
 - Comps are built on the v5.1 pilot chapters (01-i-b) so the owner sees the new tool and ask blocks, the new cases and the new voice in one review. Faults from R1 that every comp must fix: the cover moment, movement cards instead of the 11-screen list, the gradient drawn rather than bulleted, one crisis notice, the kit as one screen or one page, batched sorts, 2 fonts.
+
+## 2026-11-30: final design chosen and part 1 built
+THE GAUGE PLATE (design/scale-v7/, SKIN=core). Guards: design/scale-v7/check-core.mjs. Report: content/scale-v2/review/DESIGN-CORE-REPORT.md. Pending part 2 (epigraphs, lens slips after a text audit, movement numerals, stub tile, receipts animation, gradient scene) and release prep.
