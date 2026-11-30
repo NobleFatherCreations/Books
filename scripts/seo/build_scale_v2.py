@@ -339,8 +339,8 @@ def about_author(heading=True):
     paras = [p.strip() for p in sec.split("\n\n")[1:] if p.strip() and not p.strip().startswith("[Read why")]
     body = "".join(f"<p>{inline(p)}</p>" for p in paras)
     h = '<h2 id="about-the-author">About the author</h2>' if heading else ""
-    return (f'<section class="aboutauthor" aria-label="About the author">{h}{body}'
-            f'<p><a href="{MANIFEST["about_url"]}">Read why, and who made this \u2192</a></p></section>')
+    return (f'<div class="aboutauthor">{h}{body}'
+            f'<p><a href="{MANIFEST["about_url"]}">Read why, and who made this \u2192</a></p></div>')
 
 
 def safe_badge(h):

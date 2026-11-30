@@ -109,7 +109,7 @@ Heuristic: scenario = opens on a situation or a quote; question = opens on a que
 | Concept | Defined in | Has a section or title on it | Mentioned only in |
 |---|---|---|---:|
 | calibration | 3: you-learned-to-see-this-is-how-you-learn-to-weigh, this-book-in-the-wrong-hands, scoring-your-own-past-calls | 2: you-learned-to-see-this-is-how-you-learn-to-weigh, weighing-after-youve-left | 8 |
-| repair | 2: repair-and-apologys-counterfeit, can-people-change | 2: repair-and-apologys-counterfeit, when-you-cant-ever-know | 19 |
+| repair | 3: the-naming-test, repair-and-apologys-counterfeit, can-people-change | 2: repair-and-apologys-counterfeit, when-you-cant-ever-know | 18 |
 | gaslighting | 1: the-vocabulary-as-a-weapon | 3: i-dont-remember-it-that-way, the-vocabulary-as-a-weapon, when-youre-the-one-accused | 12 |
 | coercive control | 2: conflict-or-control, weighing-an-expert | 1: conflict-or-control | 1 |
 | base rate | 1: most-people-most-days | 1: most-people-most-days | 2 |
@@ -224,7 +224,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …Biases bend a judgement. Sometimes the whole investigation exists for a different reason, which is to keep a loss at arm's length, and that's Grief in the costume of analysis.
 >
-> **next opens:** Somewhere in your phone is a folder called "proof," or "receipts," or, if you were being careful, "receipts 2." You know the timeline by heart. You have zoomed in on a photo from 2019 until it turned into squares. You know their ex's dog's name, and you have never met their ex.…
+> **next opens:** Somewhere in your phone is a folder called "proof" or "receipts." You know the timeline by heart. You have zoomed in on a photo from 2019 until it turned into squares.…
 
 ### grief-in-the-costume-of-analysis → the-retrospective-rewrite
 
@@ -320,7 +320,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 > **ends:** …That's the end of the evidence. The next movement is about tests that tell people apart, and its first page is a gate rather than a test. Before you test: is testing safe? comes before every one of them.
 >
-> **next opens:** Stop here before you run any test in this part of the book. Answer these honestly, and quickly. This is not an exercise in being fair to them. Asking this question first is a sensible way to look after yourself, and nobody has to agree with you for it to count.…
+> **next opens:** Stop here before you run any test in this part of the book. Read this where nobody can see your screen, and tick the lines in your head. Answer these honestly, and quickly. This is not an exercise in being fair to them. Asking this question first is a sensible way to look after yourself, and nobody …
 
 ### before-you-test-is-testing-safe → the-naming-test
 
@@ -525,13 +525,13 @@ Ask yourself: if this step gives way, can I afford the fall?
 
 ### a-to-z → weighing-sheet
 
-> **ends:** …Windows and walls. Windows are reversible decisions you can open when you're only leaning that way. Walls stay knocked through, so they deserve more evidence, more preparation, or both. Assessment is not decision
+> **ends:** …Windows and walls. Windows are reversible decisions you can open when you're only leaning that way. Walls stay knocked through, so they deserve more evidence, more preparation, or both. If a step could put you in danger, plan it with a domestic abuse service first. Assessment is not decision
 >
 > **next opens:** One sheet per situation. Fill it in by hand, in daylight, somewhere private. If you live with someone who reads your things, keep it in your head instead, or use initials. Your safety outranks your paperwork. A line is allowed to stay blank until you know.…
 
 ### weighing-sheet → track-record-sheet
 
-> **ends:** …rst sentence to reach certainty. You can be 40% sure and still decide to step back: Assessment is not decision. If someone hands you this sheet and asks you to fill it in about them, that's This book in the wrong hands, rule two. When you've reached a real call, copy it onto Your track record sheet.
+> **ends:** …sessment is not decision. If someone hands you this sheet and asks you to fill it in about them, that's This book in the wrong hands, rule two. When you've reached a real call, copy it onto Your track record sheet. A printed form feels like a measurement. It isn't: it puts what you know on one page.
 >
 > **next opens:** This is the sheet behind TRACK RECORD, from Scoring your own past calls. The question to ask yourself: did I write the call down before I knew how it ended? A slip filled in after the race is worth nothing, because hindsight wins every bet it places.…
 
