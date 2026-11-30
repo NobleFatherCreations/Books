@@ -4,7 +4,7 @@ question: Why can't I stop analysing what happened, even though I already know?
 seo: Can't stop thinking about what happened? It may be grief
 short: If you can't stop thinking about what happened even though you understand it, the investigation may be doing a second job: holding a loss at arm's length. Analysis feels productive and grief doesn't, so the mind swaps one for the other. The tell is a case that never closes and doesn't want to.
 ---
-Somewhere in your phone is a folder called "proof," or "receipts," or, if you were being careful, "receipts 2." You know the timeline by heart. You have zoomed in on a photo from 2019 until it turned into squares. You know their ex's dog's name, and you have never met their ex.
+Somewhere in your phone is a folder called "proof" or "receipts." You know the timeline by heart. You have zoomed in on a photo from 2019 until it turned into squares.
 
 You worked out what happened months ago. And every night you're still building the wall: dates, printouts, red string from the lie in March to the lie in June.
 
@@ -80,7 +80,7 @@ Ask someone in case mode to consider another explanation and what they hear is *
 
 "Stop analysing" is useless advice. You'd be pulling a wall out from under something heavy.
 
-Put something else under the loss first. Grief needs a real container: a person who will sit with it, a therapist, a ritual, one evening a week when you deliberately don't open the folder. The analysis loosens on its own once it isn't the only thing standing between you and the loss.
+Put something else under the loss first. Grief needs a real container: a person who will sit with it, a therapist, a ritual, one evening a week when you deliberately don't open the folder. The analysis loosens on its own once it isn't the only thing standing between you and the loss. If it feels unbearable, or you have thoughts of harming yourself, call a crisis line or your doctor today.
 
 Margaret Stroebe and Henk Schut's dual process model describes healthy grieving as a back-and-forth. People face the loss, then turn away from it toward ordinary life, work and new things, then face it again. Turning away is part of coping, in doses. The trouble starts when one mode is the only mode, and for the person at the wall, the case has become the turning away.
 
@@ -195,7 +195,7 @@ Ask yourself: which part of this memory does the new fact actually touch?
 
 Two days after the letter from the bank, Martha has three photos on the kitchen table and a rule: three photos tonight, and the album stays shut.
 
-The letter said forty thousand in gambling debt, and a loan against the house. Ian had kept it from her for four years. That part of the red pen is accurate, and she's keeping it.
+The letter said forty thousand in gambling debt, and a loan against the house. Ian had kept it from her for four years. A debt secured on the house is worth a free money-advice service, whatever she decides. That part of the red pen is accurate, and she's keeping it.
 
 The first is their daughter's first birthday, six years ago, before any of it started. The new fact doesn't reach it. *Still true.*
 
@@ -237,7 +237,7 @@ If the rewrite has left you doubting your memory itself, asking whether you're m
 :::
 
 ::: try Try three photos
-Open your camera roll and pick three photos from the years in question: single moments, like one dinner or one car ride. Under each, write one caption (in a note only you can open, or in your head): still true, needs revising, or can't know. Stop at three. Three is enough to break the rewrite-everything reflex, and the rest of your life can wait until you've slept.
+Open your camera roll and pick three photos from the years in question: single moments, like one dinner or one car ride. Under each, write one caption (in a note only you can open, or in your head): still true, needs revising, or can't know. Stop at three. Three is enough to break the rewrite-everything reflex, and the rest can wait until you've slept.
 :::
 
 The finished position sounds like this: *That person did real harm, and that Tuesday was genuinely good.* If the rewriting mostly happens in the small hours, the problem may be the hour as much as the album, and [The state you're judging from](ch:the-state-youre-judging-from) is the checklist for that.
@@ -360,7 +360,7 @@ If you can't sleep since leaving someone, and the nights are where everything ge
 :::
 
 ::: try Try a verdict curfew tonight
-Set a phone reminder for 11pm that says "Write it down. Decide at 11am." When it goes off, anything you're chewing on about a person goes into one note, in one line (a note only you can open, or just your head), and the phone goes across the room. Tomorrow at eleven, read the note. If it's still true, act on it. If it reads like 2am wrote it, delete it.
+Set a phone reminder for 11pm that says "Lights out." When it goes off, anything you're chewing on about a person goes into one note, in one line (a note only you can open, or just your head), and the phone goes across the room. Tomorrow at eleven, read the note. If it's still true, act on it. If it reads like 2am wrote it, delete it.
 :::
 
 The checklist tells you when the instrument is off. Some people's instrument was never set right in the first place, because they never saw a healthy relationship up close, and [The reference sample](ch:the-reference-sample) gives you one to measure against.
@@ -415,7 +415,7 @@ Four marks tell them apart, and none of them is the absence of trouble. They're 
 1. **Things can be named.** You can raise a problem and have the problem be the subject, instead of your tone or your past. That's [the naming test](ch:the-naming-test).
 2. **Repair happens.** Perfect apologies aren't the standard; adjustment over the following weeks is. Watch for counterfeits: [non-apologies](/playbook/non-apology-apologies) that apologise for how you feel, and warm reunions that change nothing, which is how [hoovering](/playbook/hoovering-relief-bait) works. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) has the full forgery check.
 3. **"No" is survivable.** Refusing something costs some disappointment, and never your standing. That's [the cost of "no"](ch:the-cost-of-no).
-4. **Your freedom isn't shrinking.** Over a year, the moves open to you (friendships, money, going places, having opinions) stay the same or grow.
+4. **Your freedom isn't shrinking.** Over a year, the moves open to you (friendships, money, going places, having opinions) stay the same or grow, setting aside illness or age, which aren't anyone's doing.
 
 Every one of those marks is about the morning after, and none of them is about the argument.
 
@@ -476,7 +476,7 @@ Fiction is a poor sample: stories compress years into incidents and demand a res
 People are a better sample, if you ask them the right question.
 
 ::: try Try the awkward question this week
-Ask two or three people whose relationships you think are decent: "How often do you two argue? What about? How does it usually end?" Plenty of people answer honestly, and the answers can be a surprise: more arguments than you'd guess, about pettier things, and plenty of it never settled. That surprise is the recalibration. Do it three times and you have a test weight you didn't have last week.
+Ask two or three people whose relationships you think are decent: "How often do you two argue? What about? How does it usually end?" Plenty of people answer honestly, and the answers can be a surprise: more arguments than you'd guess, about pettier things, and plenty of it never settled. That surprise is the recalibration. Do it three times and you have a better starting point than you had last week.
 :::
 
 That's the end of the instrument. You know where your alarm was tuned, what bends it, and what it should be checked against. Next comes what it's measuring, starting with the question of what counts as evidence at all, in [What is evidence](ch:what-is-evidence).

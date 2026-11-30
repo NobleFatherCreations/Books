@@ -44,7 +44,7 @@ The middle layer is tuned to one person, very precisely. You learned their warni
 
 This layer holds a second setting people don't expect, which is relief. If someone hurt you and then came back warm, your system learned that their return felt like safety. That's the hook in [hoovering](/playbook/hoovering-relief-bait): the person who set the alarm off turns up offering to switch it off. The relief is real. It still isn't evidence that anything changed.
 
-If the voice is your ex's and the person in front of you is a new date who checked his phone once, the alarm is reading from the old file.
+If the voice is your ex's and the person in front of you is a new date who checked his phone once, the alarm may be reading from the old file. If he keeps doing what your ex did, that's behaviour, not resemblance.
 
 ### Layer three: the internet
 
@@ -67,7 +67,7 @@ Once you have the voice, ask two more.
 
 Calling your alarm wrong would be the same move the people who hurt you made, in kinder language.
 
-Hypervigilance is often *right*. People who grew up reading a dangerous adult can become very alert to small signals, because they had to. A very sensitive instrument is excellent at detection and prone to false alarms.
+Hypervigilance can be *right*. People who grew up reading a dangerous adult can become very alert to small signals, because they had to. A very sensitive instrument is excellent at detection and prone to false alarms.
 
 So treat its output as a first reading. Let it tell you *look here*. Don't let it tell you *you already know*. Your history is yours to dig through, privately, by choice. If it feels heavy, go slowly or with a trauma-informed therapist. If the person you're worried about says your alarm is only your trauma talking, that is the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) warns about.
 
@@ -90,7 +90,7 @@ She goes back and asks. "You went quiet when I said I might quit."
 
 Owen shrugs. "Did I? Sorry. Job stuff. Long story." He picks up the menu. "Are we getting dessert?"
 
-They get dessert. He's funny again. He asks for a third date, Thursday, and she says she'll let him know, a little sad under the relief at how hard her body worked over one word.
+It isn't much of an answer, but he didn't bristle at the question. They get dessert. He asks for a third date, Thursday, and she says she'll let him know, a little sad under the relief at how hard her body worked over one word.
 :::
 
 ## Dig it up again
@@ -132,7 +132,7 @@ You do not need to justify a decision that costs you an inconvenience when the o
 
 "I just had a feeling about him."
 
-It gets offered as evidence constantly and examined almost never. Your gut is a pattern detector with a grudge, and sometimes the grudge is against exactly the right person.
+Your gut is a pattern detector with a grudge, and sometimes the grudge is against exactly the right person.
 
 It can't be dismissed either: dismissing it is how people get talked back into houses they had already correctly decided to leave. So take it seriously first, then sort it.
 
@@ -172,7 +172,7 @@ Being unable to put a feeling into words is common, after trauma, in a second la
 - If you got a loop of "what if" that every answer feeds → That may be anxiety rather than your gut. [Gut feeling or anxiety](ch:gut-feeling-or-anxiety) has the table.
 :::
 
-These tests are aids, and a worried mind can bend them, finding camera facts for a fear it already holds or none for a danger it can't yet name. Go through your list with one person you trust before you act on it.
+These tests are aids, and a worried mind can bend them, finding camera facts for a fear it already holds or none for a danger it can't yet name. If tone is hard for you to read, camera facts help most. Go through your list with one person you trust before you act on it.
 
 ## Camera fact or smoke alarm? Sort seven real ones
 
@@ -207,7 +207,7 @@ One: he has given her three different reasons why he's between apartments. Two: 
 
 A sensor reading. She doesn't accuse him of anything. She says no to the loan and asks for his new landlord's name, so she can help with the move.
 
-He goes cold. Then he says she obviously doesn't trust him after everything he's shared with her, and that his ex was exactly the same. The loan is back on the table, and the conversation is now about her loyalty.
+He goes cold. Then he says she obviously doesn't trust him after everything he's shared with her, and that his ex was exactly the same. The loan is back on the table, and the conversation is now about her loyalty. Had he frightened her, she would have stopped there.
 
 Two weeks later a mutual friend tells her Chris owes money to two other women he met this year. Both heard about the same deposit.
 :::
@@ -251,7 +251,7 @@ Intuition and anxiety feel alike at first. Both go off in your chest, both say "
 
 The difference is what each one does with an answer. Give intuition a fact and it either settles or sharpens into a better question.
 
-Give anxiety a fact and it thanks you, files it, and asks for three more. It's like a friend who watches you lock the door and then asks whether you're sure you locked it.
+Give anxiety a fact and it thanks you, files it, and asks for three more.
 
 Intuition informs. Anxiety interrogates. One quick question tells you which one has the microphone.
 
@@ -283,7 +283,7 @@ Start with the "what an answer does" column and read down. A real signal gets *m
 
 You can, with one adjustment. Anxiety makes your alarm fire more often, so a feeling alone counts for less and specifics count for more. If you can name what you'd point to, weigh it like anyone would. If you can't, let the feeling make you careful, not certain.
 
-There's research on the trap. In a 1995 study, Arnoud Arntz and colleagues found that people with anxiety disorders inferred danger from their own anxious feelings as well as from the facts, while people without them went by the facts. They called it ex-consequentia reasoning: *I feel afraid, so there must be something to be afraid of.* Your fear is a reading about you. Treat it as one, and go and find the facts about them.
+There's research on the trap. In a 1995 study, Arnoud Arntz and colleagues found that people with anxiety disorders inferred danger from their own anxious feelings as well as from the facts, while people without them went by the facts. They called it ex-consequentia reasoning: *I feel afraid, so there must be something to be afraid of.* Your fear is a reading about you. Treat it as one, and go and find the facts about them, unless you're afraid of them: then act first.
 
 Having anxiety doesn't make you wrong. Anxious people get lied to, cheated on and controlled like everyone else, and a person who wants to control you will find your anxiety very convenient. "That's just your anxiety," used to close down a specific question, is something the Pattern Decoder calls [trash-can diagnosis](/playbook/accountability-evasion-via-diagnosis-trash-can-diagnosis).
 
@@ -299,7 +299,7 @@ That matters for how you use this book. Most of it says *gather more information
 
 Attachment panic fires on distance: a slow reply, a quiet evening, vague plans. It asks for contact, and contact calms it until the next gap. Intuition fires on behaviour, such as a story that changed or a promise that broke, and it stays put after they text back. If a reply fixes the feeling, the feeling was about the gap. Gaps used as punishment are different: that's a behaviour you can describe.
 
-You've probably read "haha" and "hahaha" for longer than either deserved. That was attachment panic holding the magnifying glass. If you've ever pushed someone away by asking for one more reassurance, it makes sense: the feeling was trying to close a gap that hurt. What reply speed can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
+You've probably reread a short text for longer than it deserved. That was attachment panic. If you've ever pushed someone away by asking for one more reassurance, it makes sense: the feeling was trying to close a gap that hurt. What reply speed can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
 
 ## Is it intuition or trauma?
 
@@ -362,7 +362,7 @@ Sometimes the doubt doesn't start inside you at all. Somebody else hands it to y
 title: When people say you’re overreacting
 question: Am I overreacting, or are they making me think I am?
 seo: Am I overreacting? How to tell, and when it's a tactic
-short: Am I overreacting? Measure two things: how big the event was, and how big your reaction was in what you said and did. If they match, you aren't overreacting. If your reaction is bigger, check whether it's carrying a pattern or your past. Then check who's measuring. "You're overreacting" from the person who did it, every time, is a tactic.
+short: Am I overreacting? Measure two things: how big the event was, and how big your reaction was in what you said and did. If they match, you aren't overreacting. If your reaction is bigger, check whether it's carrying a pattern or your past. Then ask who's measuring. "You're overreacting" from the person who did it, every time, is a tactic.
 ---
 "You're overreacting" almost never calms anybody down. It throws fuel on the fire and then complains about the smoke. You've said it too, and it didn't work for you either.
 

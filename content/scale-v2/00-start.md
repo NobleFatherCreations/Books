@@ -47,10 +47,10 @@ Early on there isn't enough of the person to weigh, but you can weigh the pace, 
 
 ## Am I overreacting about my family?
 
-Maybe, and there's a way to check. A difficult relative costs you an evening, and you go home still yourself. A controlling one costs you decisions: your money, partner or plans need their sign-off, and saying no gets punished. Weigh each person separately, and measure your reaction as carefully as theirs, even while the table says you're too sensitive.
+Maybe, and there's a way to weigh it. A difficult relative costs you an evening, and you go home still yourself. A controlling one costs you decisions: your money, partner or plans need their sign-off, and saying no gets punished. Weigh each person separately, and measure your reaction as carefully as theirs, even while the table says you're too sensitive.
 
 1. [Weighing your own family](ch:weighing-family): one dinner table, every chair weighed on its own, yours included.
-2. [When people say you're overreacting](ch:when-people-say-youre-overreacting): measure the event and your reaction with separate rulers, then check who's holding them.
+2. [When people say you're overreacting](ch:when-people-say-youre-overreacting): measure the event and your reaction with separate rulers, then ask who's holding them.
 3. [A boundary, or a rule for someone else](ch:a-boundary-or-a-rule): which sentences govern your own behaviour and which try to govern theirs.
 
 ## Is my friend using me?
@@ -59,7 +59,7 @@ Look at two seasons of the friendship. In a hard season the giving tips one way 
 
 1. [Weighing a friend](ch:weighing-a-friend): the two-season ledger of give and take.
 2. [The boring explanations](ch:the-boring-explanations): tired, broke, grieving or just bad at texting, all checked first.
-3. [The naming test](ch:the-naming-test): say what happened and how it landed, then watch what they do with it.
+3. [The naming test](ch:the-naming-test): say what happened and how it landed, then notice what they do with it.
 
 ## Is it my boss, or the whole place?
 
@@ -117,7 +117,7 @@ The findings in this book come from published research, and each chapter names i
 
 ## Three refusals
 
-**It won't track you.** Nothing you read or tap is stored. There are no streaks or progress bars, and you never make an account. The **Leave** button at the top blanks the page at once. If someone checks your phone, a private window helps too.
+**It won't track you.** Nothing you read or tap is stored. There are no streaks or progress bars, and you never make an account. The **Leave** button at the top blanks the page at once. If someone checks your phone, a private window hides your history but not what's on your screen.
 
 **It won't give verdicts about people it hasn't met.** It can't tell you your partner is a narcissist, and neither can the stranger in the comments who has seen one screenshot. It can help you weigh what you've actually seen, and decide what you'll do about it.
 
