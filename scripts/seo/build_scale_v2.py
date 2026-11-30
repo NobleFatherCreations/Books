@@ -347,7 +347,8 @@ def kit_cards(h):
     h = h[:i] + seg2 + h[j:]
     a = h.find('<h2 id="every-question-by-movement">')
     if a >= 0:
-        b = h.find("<h2", a + 10)
+        mm = re.search(r"<(?:section|h2)\b", h[a + 10:])
+        b = a + 10 + mm.start() if mm else len(h)
         h = h[:a] + '<div class="kit-extra">' + h[a:b] + "</div>" + h[b:]
     return h
 
@@ -549,7 +550,7 @@ def page(slug, ch, pos):
               f'<nav class="rail" aria-label="This chapter"><p class="r-loc">{loc_line(c)}</p><p class="r-t">{title_h}</p>'
               + (f'<ol>{jump}</ol>' if h2s else "") +
               '<button class="leave" type="button" data-leave>Leave</button></nav>'
-              '<nav class="dock" aria-label="Quick actions"><button type="button" data-mode-toggle aria-pressed="false" data-js>Just the steps</button>'
+              '<nav class="dock" aria-label="Quick actions">' + (f'<a class="dock-help" href="/longafter/find-help">Find help</a>' if slug == "when-weighing-stops" else '<button type="button" data-mode-toggle aria-pressed="false" data-js>Just the steps</button>') +
               f'<a href="{BASE}/contents">Contents</a><button class="leave" type="button" data-leave>Leave</button></nav>\n')
     body = (f'{chrome}<div class="sky"><div class="in"><p class="loc">{loc_line(c)}</p>'
             f'<h1 id="top">{title_h}</h1>' + (f'<p class="q">{html.escape(smart(m["question"]))}</p>' if m["question"] else "") +
@@ -587,9 +588,9 @@ def index_html():
               "dateModified": S.TODAY, "isAccessibleForFree": True, "license": S.LICENSE_URL}, S.PERSON, S.ORG]
     start = "".join(f'<li><a href="{BASE}/{s}">{html.escape(CH[s]["title"])}</a></li>' for s in (PARTS["start"]["chapters"] if "start" in PARTS else []))
     body = (f'<div class="sky"><div class="cover">'
-            f'<img src="{BASE}/cover.webp" srcset="{BASE}/cover-360.webp 360w, {BASE}/cover.webp 720w" sizes="(max-width:600px) 48vw, 210px" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high">'
+            f'<img src="{BASE}/cover.webp" srcset="{BASE}/cover-360.webp 360w, {BASE}/cover.webp 720w" sizes="(max-width:600px) 40vw, 170px" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high">'
             '<h1>The Weighing</h1><p class="q">How to be right about people. A free book on telling manipulation from ordinary conflict, '
-            'weighing the evidence, checking your own read, and trusting again.</p></div></div>\n<main id="text">'
+            'weighing the evidence, checking your own read, and trusting again.</p><p class="cta"><a href="#w-h">Start here</a></p></div></div>\n<main id="text">'
             f'<p class="safe">In danger right now? Stop weighing and get safe. <a href="{BASE}/when-weighing-stops">When weighing stops</a>. '
             'The <b>Leave</b> button at the top clears this page instantly.</p>'
             + (f'<section class="sec" aria-labelledby="w-h"><h2 id="w-h">Start here</h2><ul class="where">{start}</ul></section>' if start else "") +
