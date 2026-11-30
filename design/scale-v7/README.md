@@ -1,4 +1,4 @@
-# The Weighing, v7 core: THE GAUGE PLATE (part 1)
+# The Weighing, v7 core: THE GAUGE PLATE (parts 1 and 2)
 
 Source for the `SKIN=core` build of `scripts/seo/build_scale_v2.py`. Nothing here is deployed. The text of the book (`content/scale-v2/*.md`) is frozen and untouched;
 `scripts/book/shell.py` is untouched (the other books keep using it).
@@ -37,3 +37,14 @@ axe-core is not in the repo: `npm i --no-save axe-core` in any scratch folder an
 No storage, no cookies, no service worker, no third-party host (the Cloudflare beacon is the one sanctioned exception and is blocked by the test run), no sensor, no SVG lighting filter,
 no feTurbulence, no sound, no gamification, nothing pre-ticked, no urgency. Leave is `location.replace('about:blank')`, no exit handler. Every effect has a designed still version under
 `prefers-reduced-motion`; grain is off under forced colours, more contrast, discreet and in the quiet register.
+
+## Part 2 (dealt moments, interludes, stub)
+
+| File | What it is |
+|---|---|
+| `slips.json` | The five lens-slip pairs: exact existing strings the builder must find verbatim (build fails otherwise). Audit: `content/scale-v2/review/LENS-SLIP-AUDIT.md`. |
+| `epigraphs.json` | The eight existing pull blocks that become thermal epigraphs (same verbatim rule). |
+| `head-stub.js` | Inline, only on pages that carry a stub tile: names the tile's number and title for the cross-document view transition (forward and back). |
+| `shoot-part2.mjs` | Part 2 screenshots (`shots/p2-*`). |
+
+Restraint ledger: at most one of epigraph, receipts, lens slip, gradient scene per chapter; none on quiet pages, the crisis page, discreet or print (guard `ledger`).

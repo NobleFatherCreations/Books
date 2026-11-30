@@ -58,6 +58,9 @@ OLD_UI = r"(Movement [IVX]+: .*, chapter \d+ of \d+|Discreet mode|Full read|Just
 
 
 def norm(t):
+    # Narrow, deliberate relaxation (owner-requested British date order, part 2 step 0): only the build-time review date in the byline compares as DATE, so
+    # '30 November 2026' (core) equals 'November 30, 2026' (the SKIN=b baseline). No book sentence is touched by this rule.
+    t = re.sub(r"(Last reviewed) (?:\d{1,2} [A-Z][a-z]+ \d{4}|[A-Z][a-z]+ \d{1,2}, \d{4})", r"\1 DATE", t)
     return re.sub(r"[\s⁣]+", "", t)
 
 

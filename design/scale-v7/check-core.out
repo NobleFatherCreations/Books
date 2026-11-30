@@ -15,7 +15,7 @@ PASS cover: painted plate sits above the dial housing with no overlap  plate bot
 PASS cover: plate is a compact crop (< 20% of the screen height)  17.2%
 PASS cover: situation doors sit just below the fold  doors heading top 800, list bottom 1103 > rail top 787
 PASS cover: title is above the dial
-PASS cover 360x740 (small phone): Start still above the rail; notice reported  notice bottom 736 vs rail 683 (notice runs under the rail on the smallest phones)
+PASS cover 360x740 (small phone): Start and the whole safety notice are above the rail (part 2 step 0)  notice bottom 640 vs rail 683 (inside)
 PASS dial: role=slider, min 1, max 7, now 1, plain valuetext and label  {"role":"slider","min":"1","max":"7","now":"1","txt":"Position 1 of 7: rude","lab":"Hurtful behaviour, from rude to abusive","w":56,"h":56,"ta":"none","stageTa":"auto","svgTa":"auto"}
 PASS dial: handle is 56px  56x56
 PASS dial: only the handle captures touch (touch-action none on the handle only)  handle none, stage auto
@@ -35,15 +35,16 @@ PASS dial: label changes by one 140ms drum-slide (out and in), identical every t
 PASS dial: no end-position decoration (no extra elements or classes at the abusive end)  {"w":"controlling","cls":"dial","extra":0}
 PASS dial: core.js has no special case for the abusive end
 PASS dial: no vernier micro-scale
-PASS thumb: a vertical swipe starting on the dial (not the handle) scrolls the page  scrollY 0 -> 295
+PASS thumb: a vertical swipe starting on the dial (not the handle) scrolls the page  scrollY 0 -> 285
 PASS thumb: dragging the handle by touch moves the dial and does not scroll the page  value 6, scrollY 0
 PASS tray: Tools button announces a dialog and its state
-PASS tray: opens by keyboard, focus moves into it, page behind is inert  {"vis":true,"modal":"true","inSheet":true,"inert":true,"exp":"true","n":9,"bottom":57,"railH":57}
+PASS tray: opens by keyboard, focus moves into it, page behind is inert  {"vis":true,"modal":"true","inSheet":true,"inert":true,"exp":"true","n":9,"bottom":57,"railZ":true,"railH":57}
 PASS tray: lists the nine tool tags
 PASS tray: sits above the rail (rail stays visible and usable), safe-area aware  gap 57.0 vs rail 57.0
 PASS tray: bottom padding and rail height use env(safe-area-inset-bottom)
 PASS tray: focus is trapped (24 Tab / Shift+Tab presses never leave the sheet and rail)  strays 0
 PASS tray: Esc closes it and returns focus to the Tools button  {"hidden":true,"ae":"sh-tools","inert":false}
+PASS tray: snapping animates transform, never a layout property (no height transition anywhere)
 PASS tray: snaps between peek, half and full  [["half",523],["full",777],["peek",287]]
 PASS tray: dragging the grabber down closes it
 PASS tray: every tool is also reachable without the sheet and without script (rail link to the kit page, nine tags on the kit page, nine tag links on the cover)  rail→/scale/field-card, kit tags 9, cover chips 9
@@ -75,7 +76,7 @@ PASS view transition: the chapter number and title are named so they carry acros
 PASS no horizontal overflow at 360, 390, 430 and 1440 on all 14 page types
 PASS nothing stuck at opacity 0 after scrolling the whole page
 PASS no console or page errors on any page at any width (the analytics beacon is blocked by the test, as it cannot load on localhost)
-PASS the last line of the page is never under the rail  {"fb":787.3125,"lb":759.3125,"rail":787}
+PASS the last line of the page is never under the rail  {"fb":786.59375,"lb":758.59375,"rail":787}
 PASS no third-party hosts contacted on any page (the sanctioned Cloudflare beacon excluded)  hosts: localhost:8765, static.cloudflareinsights.com
 PASS no localStorage/sessionStorage/cookie/IndexedDB/service worker use at runtime, even after using every control  []
 PASS no storage API is even named in core.js or head.js
@@ -85,24 +86,24 @@ PASS firewall: no score, streak, points, percentage or celebration in any rail o
 PASS firewall: the movement strip is orientation only (six segments, one marked, none filled)
 PASS firewall: no pre-ticked checkbox on any page
   weights (raw HTML bytes, gzip not counted, shared fonts and shared core.css/core.js excluded; all.html is exempt: the whole book on one page, inline):
-    cover    budget 90 KB   pages 1   min 63.2   mean 63.2   max 63.2 (index)
-    kit      budget 80 KB   pages 1   min 46.7   mean 46.7   max 46.7 (field-card)
-    chapter  budget 70 KB   pages 70   min 29.3   mean 47.4   max 67.6 (questions-people-ask)
-    shared (cached after the first page): core.css 32.0 KB + core.js 18.3 KB; fonts 60.9 + 32.4 KB = 93.3 KB
-    first visit, everything except fonts: cover 113.5 KB, typical chapter 97.2 KB (median)
+    cover    budget 90 KB   pages 1   min 65.1   mean 65.1   max 65.1 (index)
+    kit      budget 80 KB   pages 1   min 47.6   mean 47.6   max 47.6 (field-card)
+    chapter  budget 70 KB   pages 70   min 29.3   mean 48.3   max 68.5 (questions-people-ask)
+    shared (cached after the first page): core.css 42.8 KB + core.js 19.8 KB; fonts 60.9 + 32.4 KB = 93.3 KB
+    first visit, everything except fonts: cover 127.6 KB, typical chapter 110.4 KB (median)
     over budget: none
-PASS weight budget (failing guard): cover <= 90 KB, kit <= 80 KB, every chapter and reference page <= 70 KB of HTML  max chapter 67.6 KB, cover 63.2 KB, kit 46.7 KB
+PASS weight budget (failing guard): cover <= 90 KB, kit <= 80 KB, every chapter and reference page <= 70 KB of HTML  max chapter 68.5 KB, cover 65.1 KB, kit 47.6 KB
 PASS footer 'This page weighs N KB' is the measured size of that page  73 pages
 PASS grain: one pre-rendered tile, ~1.5 KB (PNG bytes)  1196 bytes (the build injects GRAIN_URL)
 PASS all.html is exempt from the budget (whole book inline for saving offline)  830 KB
-PASS colophon: the weight line opens a plain receipt (page size, font sizes, hosts, data stored: none, generated at build)  This page weighs 46 KB
+PASS colophon: the weight line opens a plain receipt (page size, font sizes, hosts, data stored: none, generated at build)  This page weighs 48 KB
 PASS colophon: no offline-cache line (there is no offline cache)
 PASS colophon receipt: serrated edge made with a CSS mask  conic-gradient(from -45deg at 50% 100%, rgba(0, 0, 0, 0), rg
 PASS colophon receipt: system monospace stack (no extra font download)
 PASS prefetch: only the next chapter, never help pages, never from quiet pages  62 prefetch links in total
 PASS material: scroll-driven metal sheen lives inside @supports (animation-timeline)
 PASS material: sheen runs on plate/bezel/eyelets where supported, static (50% highlight) otherwise  {"plate":"0%","an":"sheen","tl":"scroll(root)","support":true}
-PASS material: sheen position changes with scroll  0% → 10.698%
+PASS material: sheen position changes with scroll  0% → 9.18485%
 PASS material: hairline specimen plate around the short answer (and pull-quotes)
 PASS tag: eyelet, perforation, When, Ask yourself, and a 44px Copy this card button  {"hole":true,"perf":"dashed","when":true,"ask":true,"btn":true,"h":44,"name":"lowercase"}
 PASS tag: press transition is 120ms  0.12s transform
@@ -113,7 +114,7 @@ PASS safety gate: ticking a line fills the stop box and says what to do (nothing
 PASS safety gate: nothing is pre-ticked on load
   reduced-motion table (effect | normal | reduced | ok):
     ok   cover plate develops once (560ms, opacity and filter only) | develop 0.56s | none opacity 1
-    ok   dial needle: critically damped spring | starts moving (frame 1 at 62 of 275) | jumps (275 = 275)
+    ok   dial needle: critically damped spring | starts moving (frame 1 at 68 of 275) | jumps (275 = 275)
     ok   dial label: 140ms drum-slide | animated (2 x 140ms) | text replaced, 0 animations
     ok   dial handle: hairline shadow widens while held | 0.12s | 0s
     ok   metal sheen on plate, bezel and eyelets (scroll-driven) | sheen | none
@@ -123,8 +124,14 @@ PASS safety gate: nothing is pre-ticked on load
     ok   tag 'Copy this card' press (120ms) | 0.12s | 0s
     ok   tag label swap (2 x 70ms) and stamp | 2 animations | 0 animations (text replaced)
     ok   safety gate: stop box fills (quiet register has none; reduced motion none) | quiet page: 0s | 0s
-    ok   running animations on a normal chapter at rest | 2 | 0
-PASS reduced motion: every effect has a designed still replacement (table above)  12 effects
+    ok   running animations on a normal chapter at rest | 9 | 0
+    ok   thermal epigraph: ground develops chalk to ochre as it scrolls through (scroll-driven) | heat heat 0 anims 1 | none heat 1 anims 0
+    ok   lens slip: bar eases away for keyboard and Show both (240ms); dragging follows the finger directly | 0.24s | 0s
+    ok   receipts print downward once as they enter view (clip-path, 600ms) | rc-print 600ms clip inset(0px 0px calc(67.498% - 0.65004px)) | none clip none
+    ok   gradient scene: sticky panel, needle and bands follow the scroll | block sticky needle sc-needle | none static needle none (captions stacked)
+    ok   torn stub: stub drops and fades, number and title carry to the next opener (300ms view transition) | true | false (instant swap)
+    ok   movement interludes: giant numeral, blurb, vertical strip (no motion by design) | 0 animations | 0 animations
+PASS reduced motion: every effect has a designed still replacement (table above)  18 effects
   contrast table (theme | pair | fg | bg | ratio | min | kind):
     ok  paper          ink on bg                                #15181c  #edf0f2   15.56  >= 4.5  text
     ok  paper          ink on sf                                #15181c  #f7f9fa   16.86  >= 4.5  text
@@ -251,8 +258,8 @@ PASS reduced motion: every effect has a designed still replacement (table above)
     ok  discreet-night stop fill on rail surface (Leave)        #c43d2e  #1e1e1e    3.22  >= 3  non-text
     ok  discreet-night focus ring (ink) on bg                   #e6e6e6  #161616   14.50  >= 3  non-text
 PASS contrast: every token pair in Paper, Night and both Discreet looks meets 4.5:1 for text and 3:1 for non-text (124 pairs)
-  axe-core 72 runs (page types x themes x forced-colors x open sheets), violations total 0
-PASS axe-core: zero violations on all page types in Paper, Night and forced-colors (also with each sheet, the dial table and the colophon open)  72 runs, 0 violations
+  axe-core 103 runs (page types x themes x forced-colors x open sheets), violations total 0
+PASS axe-core: zero violations on all page types in Paper, Night and forced-colors (also with each sheet, the dial table and the colophon open)  103 runs, 0 violations
     [1] scripts/book/text-diff.py check against the frozen v5.1 snapshot (whole-page text; differs because the interface around the text changed):
         73 pages compared; reader text differs on 73; HTML differs beyond block wrappers on 73
     [2a block compare vs frozen v5.1 (cover sections added in v5.2 show as new here)] 73 pages; blocks lost: 2; unexplained new blocks: 22
@@ -271,5 +278,83 @@ PASS axe-core: zero violations on all page types in Paper, Night and forced-colo
         NEW   Find help where you live
     [2b block compare vs the live default build (the strict gate)] 73 pages; blocks lost: 0; unexplained new blocks: 0
 PASS page text unchanged versus the frozen text (text-diff.py check, then block-by-block: nothing lost, only declared interface strings added)  exit 0
+  dealt moments by page (one per chapter at most): a-boundary-or-a-rule = slip; assessment-is-not-decision = epi; certainty-is-the-tell = epi; difference-is-not-malice = slip; intent-impact-and-the-mind-reading-trap = epi; power-changes-the-meaning = slip; repair-and-apologys-counterfeit = slip; the-gradient = scene; the-naming-test = epi; the-two-errors-and-what-they-actually-cost = receipts; the-vocabulary-as-a-weapon = slip; trust-as-a-skill-you-rebuild = epi; what-is-evidence = epi; who-benefits-from-your-verdict = epi; you-learned-to-see-this-is-how-you-learn-to-weigh = epi
+PASS restraint ledger: no chapter carries more than one dealt moment (epigraph, receipts, lens slip, gradient scene), and none sits on a quiet page, the crisis page or a content-note chapter  15 pages carry one: epi,epi,epi,epi,epi,epi,epi,epi,receipts,scene,slip,slip,slip,slip,slip
+PASS ledger: the pages that carry a moment are exactly the ones named in slips.json and epigraphs.json (plus the one receipts page and the one gradient page)  5 slips, 8 epigraphs, 1 receipts, 1 scene
+PASS slips and epigraphs are built only from sentences that already existed (every string is a block of the live default build, word for word)  10 slip sentences, 8 pull blocks
+PASS movement interludes print only the six blurbs that already exist in plan.json (verbatim)
+PASS ledger: discreet mode (?discreet) shows every moment in its finished still state: nothing animates, no lens control, no redaction bar, no panel
+PASS ledger: print shows the finished state of every moment (both slip sentences stacked with no bar or control, white epigraph ground, receipts unclipped, no panel)
+PASS lens slip: both layers are real text in the DOM, the said line then the plain translation, exactly the book's own strings  order ok
+PASS lens slip: a labelled range input ("Lens") and a "Show both" button, one slip on the page  {"label":"Lens","btn":"Show both"}
+PASS lens slip: the lens is reachable by keyboard (Tab)  after 19 Tab presses
+PASS lens slip: arrows, End and Home work; End opens it fully; valuetext names the state  {"k1":"Part of each","k2":"The plain version"}
+PASS "Show both" is the next Tab stop and Enter shows everything  {"v":"10","ae":"Show both"}
+PASS lens slip: at lens 0 the bar covers the whole translation, at 5 half, at 10 none  0.00 / 0.33 / none
+PASS lens slip: a vertical swipe that starts on the handle scrolls the page and does not move the lens  scrollY 7155 -> 7436, lens 0
+PASS lens slip: a touch that starts on the track (not the handle) does nothing to the lens and scrolls the page  scrollY 7155 -> 7439, lens 0
+PASS lens slip: dragging the handle sideways by touch moves the lens and does not scroll  lens 10, scrollY change 0
+PASS lens slip: the control declares touch-action pan-y (vertical scroll is never trapped)
+PASS lens slip: with no script both sentences are shown stacked, no control, no bar  {"stacked":true,"ctl":0,"bar":"none"}
+PASS lens slip: forced colours shows both sentences with no bar (designed, not left to chance)  {"ctl":0,"bar":"none"}
+PASS lens slip: the bar eases 240ms for keyboard and Show both, and not at all under reduced motion  0.24s|slip step vs 0s|slip step
+PASS lens slip: never in a quiet or content-note chapter
+  epigraph exposure, Paper: before (below the fold): heat 0.00 ground #f7f9fa text 16.9:1 rule opacity 1.00 | entering: heat 0.06 ground #f7f8f6 text 16.7:1 rule opacity 1.00 | middle: heat 0.71 ground #f2e7cb text 14.5:1 rule opacity 1.00 | end (passing): heat 1.00 ground #f0dfb8 text 13.5:1 rule opacity 1.00
+PASS epigraph (Paper): text contrast is at least 4.5:1 at the start, entering, middle and end of the scroll range, and the text is never faded (opacity 1 throughout)  lowest 13.53:1
+PASS epigraph (Paper): the ground really develops (chalk to ochre / obsidian to warm dark) as it scrolls through  #f7f9fa -> #f0dfb8, heat 0 -> 1
+  epigraph exposure, Night: before (below the fold): heat 0.00 ground #1a1c1f text 14.7:1 rule opacity 1.00 | entering: heat 0.06 ground #1b1d1f text 14.6:1 rule opacity 1.00 | middle: heat 0.71 ground #27221b text 13.6:1 rule opacity 1.00 | end (passing): heat 1.00 ground #2d2519 text 13.0:1 rule opacity 1.00
+PASS epigraph (Night): text contrast is at least 4.5:1 at the start, entering, middle and end of the scroll range, and the text is never faded (opacity 1 throughout)  lowest 13.05:1
+PASS epigraph (Night): the ground really develops (chalk to ochre / obsidian to warm dark) as it scrolls through  #1a1c1f -> #2d2519, heat 0 -> 1
+PASS epigraph: where animation-timeline is unsupported the finished state shows at every scroll position, with no animation  1 0 / 1 0
+PASS epigraph: with reduced motion the finished state shows from the start (no animation)  {"heat":"1","a":0}
+PASS epigraph: forced colours shows the system canvas with no animation  {"bg":"rgb(255, 255, 255)","a":0}
+PASS epigraph: more contrast removes the tint (ground stays the plain surface)
+PASS epigraph: exactly one per chosen chapter, none in a quiet chapter  you-learned-to-see-this-is-how-you-learn-to-weigh, what-is-evidence, intent-impact-and-the-mind-reading-trap, the-naming-test, who-benefits-from-your-verdict, assessment-is-not-decision, trust-as-a-skill-you-rebuild, certainty-is-the-tell
+PASS interludes: six movement openers on the contents page  6
+PASS interludes: giant numeral in Literata, hairline frame, aria-hidden (Movement N of 6 is already read by the strip)  "1" "2" "3" "4" "5" "6"
+PASS interludes: the numeral is about four lines tall  3.5 3.5 3.5 3.5 3.5 3.5 lines
+PASS interludes: the vertical strip measures one thing (six movements, the current one marked, drawn vertically) and has no decorative ticks  1,2,3,4,5,6
+PASS interludes: each carries its own existing blurb word for word
+PASS interludes: no horizontal overflow on the contents page at 390
+PASS interludes: no horizontal overflow at 360
+PASS interludes: forced colours draws the frame with system colours
+PASS stub tile: appears only between ordinary chapters (never into or out of a content-note chapter or the crisis page) and carries no done state, count or progress word  61 tiles
+PASS stub tile: the chapter before a quiet chapter has a plain tile (no stub, no transition into it)
+PASS stub tile: on tap the tile's number and title take the transition names (vt-num, vt-title), the stub its own (vt-stub), and the old opener releases them  {"ev":"pageswap","num":"vt-num","title":"vt-title","cut":"vt-stub","onum":"none","otitle":"none","cls":"js vt-fwd"}
+PASS stub tile: the next opener's number and title receive the same names, so the pair carries across with the cross-document view transition  {"ev":"pagereveal","num":"none","title":"none","cut":"none","onum":"vt-num","otitle":"vt-title","vt":1,"type":"push"}
+PASS stub tile: going back reverses it (the tile's number and title receive the names on the page we return to)  {"ev":"pagereveal","num":"vt-num","title":"vt-title","cut":"none","onum":"none","otitle":"none","vt":1,"type":"traverse"}
+PASS stub tile: the two named groups run 300ms and the stub drops and fades in 300ms  {"group":"0.3s","stub":"stub-drop .3s var(--ease) both"}
+PASS stub tile: a perforation (dashed tear line) separates the top half from the stub  {"perf":"dashed","pw":"2px"}
+PASS stub tile: with no script it is a plain link and navigation works  http://localhost:8765/scale/one-thing-is-not-a-pattern
+PASS stub tile: under reduced motion the swap is instant (no view transition) and nothing is stored  {"vt":false,"log":[]}
+PASS stub tile: tapping it stores nothing and remembers nothing (no storage, cookie or IndexedDB call)  []
+PASS stub tile: print drops the stub and the notches
+PASS receipts: the two receipts (two columns of the existing table) on one page only  {"n":1,"th":2}
+PASS receipts: system monospace stack (no extra font download) and a serrated edge made by a CSS mask  ui-monospace | conic-gradient(from -45deg at 50% 100%, 
+PASS receipts: below the fold they wait, unprinted (clipped to nothing) until they enter view  inset(0px 0px 100%)
+PASS receipts: entering view prints them downward once, a clip-path reveal of 600ms  {"n":1,"name":"rc-print","dur":600,"clip":"inset(0px 0px calc(52.657% - 0.94686px))"}
+PASS receipts: finished state is plain and complete  {"clip":"none","cls":"blk blk-compare rcpt","a":0}
+PASS receipts: they print once only (scrolling away and back does not replay)
+PASS receipts: with reduced motion they are simply there (static, finished)  {"cls":"blk blk-compare rcpt","clip":"none","a":0}
+PASS receipts: with no script they are static and complete
+PASS receipts: forced colours draws the strips with system-colour borders
+PASS receipts: both strips fit at 360px without sideways scrolling
+PASS receipts: both strips fit at 390px without sideways scrolling
+PASS scene: on a phone the panel is sticky, decorative (aria-hidden), and the chapter's three tests are the captions  {"pos":"sticky","caps":3,"bands":["\"Freedom\"","\"Repetition\"","\"Response\""]}
+PASS scene: the panel takes less than a quarter of the screen and scroll-padding keeps focused text clear of it  panel 168px of 844, scroll-padding-top 184px
+  scene frames (panel top, needle angle, band opacities, caption marks): 8px 9deg [1.00,0.40,0.40] [1,0,0] | 8px 46deg [0.40,1.00,0.40] [0,1,0] | 8px 82deg [0.40,0.40,1.00] [0,0,1]
+PASS scene: the panel stays pinned at the top while the section scrolls  8,8,8
+PASS scene: the needle turns steadily to the right as the three tests scroll past  9 < 46 < 82
+PASS scene: the three bands light in turn (Freedom, Repetition, Response)  1.00/0.40/0.40 | 0.40/1.00/0.40 | 0.40/0.40/1.00
+PASS scene: the captions are the chapter's own paragraphs in their own order  Freedom. Thi | Repetition.  | Response. Wh
+PASS scene: where scroll-driven animation is unsupported the panel is not shown and the captions simply stack  {"d":"none","a":2}
+PASS scene: with reduced motion the panel is not shown and the captions simply stack  {"d":"none","a":0}
+PASS scene: phones only (no panel at desktop width)
+PASS scene: only the gradient chapter has it, and nothing else in that chapter is a dealt moment  the-gradient.html
+  CLS (sum of layout shifts after load and a full scroll): cover 0.0000; contents 0.0000; gradient (scene) 0.0000; epigraph + stub 0.0000; receipts 0.0000; slip power-changes-the-meaning 0.0000; slip a-boundary-or-a-rule 0.0000; slip repair-and-apologys-counterfeit 0.0000; slip the-vocabulary-as-a-weapon 0.0000; slip difference-is-not-malice 0.0000; epigraph what-is-evidence 0.0000; epigraph intent-impact-and-the-mind-reading-trap 0.0000; epigraph the-naming-test 0.0000; epigraph who-benefits-from-your-verdict 0.0000; epigraph assessment-is-not-decision 0.0000; epigraph trust-as-a-skill-you-rebuild 0.0000; epigraph certainty-is-the-tell 0.0000
+PASS CLS is 0 on every page that carries a part-2 component  17 pages
+PASS nothing stuck at opacity 0 or clipped to nothing after scrolling the whole page, on the pages that carry the new components
+PASS part 2 adds no storage, sensor, SVG lighting filter, feTurbulence, sound or network request (core.js and core.css scanned)
+PASS part 2 adds no gamification wording or mechanics (no score, streak, points, badge, confetti)
 
-110 passed, 0 failed
+184 passed, 0 failed

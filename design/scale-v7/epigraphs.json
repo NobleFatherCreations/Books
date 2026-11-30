@@ -1,0 +1,13 @@
+{
+  "_note": "Thermal epigraphs. Each entry names an EXISTING ::: pull block (by the chapter and the first words of its text). The builder must find exactly one such block in that chapter or the build fails. One per chapter at most, never in a quiet chapter, never in a chapter that carries another dealt moment (slip, receipts, gradient scene).",
+  "epigraphs": [
+    {"slug": "you-learned-to-see-this-is-how-you-learn-to-weigh", "starts": "Detection asks: does this resemble a tactic?"},
+    {"slug": "what-is-evidence", "starts": "Evidence is what was said, done, written, or observable."},
+    {"slug": "intent-impact-and-the-mind-reading-trap", "starts": "You do not need to prove intent to be entitled to a boundary."},
+    {"slug": "the-naming-test", "starts": "Notice the shape of the response."},
+    {"slug": "who-benefits-from-your-verdict", "starts": "Almost nobody in your corner is lying to you."},
+    {"slug": "assessment-is-not-decision", "starts": "You don’t need to prove harm to be allowed to act."},
+    {"slug": "trust-as-a-skill-you-rebuild", "starts": "Trust is a practice: give a little, notice, give a little more."},
+    {"slug": "certainty-is-the-tell", "starts": "Don’t ask is this true? Ask what shape is this?"}
+  ]
+}

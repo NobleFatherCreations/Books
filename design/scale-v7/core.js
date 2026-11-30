@@ -163,4 +163,21 @@ $$('[data-share]').forEach(function(b){b.addEventListener('click',function(){var
   e.preventDefault();i=Math.max(0,Math.min(6,i));tt=i;set(i,true);go()});
  function fromHash(){var i=W.indexOf(location.hash.slice(1));if(i<0)return;tt=t=i;v=0;set(i,false);word(W[i],false);draw()}
  fromHash();addEventListener('hashchange',fromHash)})();
+
+/* ---- part 2: lens slips. Both sentences are always in the page; the lens only draws a bar away from the second one. Touch is taken by the handle alone. ---- */
+$$('[data-slip]').forEach(function(sl){var r=$('input[type=range]',sl),b=$('button',sl),mx=+r.max,tm;
+ function set(v,step){if(step){sl.classList.add('step');clearTimeout(tm);tm=setTimeout(function(){sl.classList.remove('step')},300)}
+  r.value=v;sl.style.setProperty('--f',v/mx);r.setAttribute('aria-valuetext',v<=0?r.getAttribute('data-t0'):v>=mx?r.getAttribute('data-t1'):r.getAttribute('data-tm'));
+  if(v>=mx)sl.setAttribute('data-open','');else sl.removeAttribute('data-open');b.setAttribute('aria-pressed',String(v>=mx))}
+ sl.setAttribute('data-lens','');set(+r.value,false);
+ r.addEventListener('input',function(){set(+r.value,false)});
+ r.addEventListener('keydown',function(){sl.classList.add('step')});
+ b.addEventListener('click',function(){set(mx,true)});
+ addEventListener('beforeprint',function(){sl.removeAttribute('data-lens')});addEventListener('afterprint',function(){sl.setAttribute('data-lens','')})});
+
+/* ---- part 2: receipts print downward once, as they enter view. Already in view, unsupported or reduced motion: they are simply there. ---- */
+$$('.rcpt').forEach(function(b){if(rm()||H.hasAttribute('data-discreet')||!window.IntersectionObserver)return;var q=b.getBoundingClientRect();if(q.top<innerHeight&&q.bottom>0)return;
+ b.classList.add('rc-wait');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.disconnect();b.classList.remove('rc-wait');b.classList.add('rc-go');setTimeout(function(){b.classList.remove('rc-go')},700)})},{threshold:.15});io.observe(b);
+ addEventListener('beforeprint',function(){b.classList.remove('rc-wait','rc-go')})});
+
 })();

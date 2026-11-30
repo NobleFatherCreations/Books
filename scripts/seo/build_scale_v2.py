@@ -539,7 +539,7 @@ def page(slug, ch, pos):
         if len(links) >= 3:
             break
     nxt = ('<nav class="next" aria-labelledby="nx-h"><h2 id="nx-h">Next, if this is you</h2><ul>'
-           + "".join(f'<li><a href="{BASE}/{t}"><small>{k}</small>{html.escape(CH[t]["title"])}</a></li>' for k, t in links)
+           + "".join((stub_tile(slug, k, t) if CORE else f'<li><a href="{BASE}/{t}"><small>{k}</small>{html.escape(CH[t]["title"])}</a></li>') for k, t in links)
            + "</ul></nav>")
     desc = m.get("desc") or CH.get(c["slug"], {}).get("desc") or whole_sentences(m["short"], 158)
     title = m["seo"]
@@ -814,6 +814,10 @@ STRINGS = {
     "find_help_bar": "Find help", "gate_on": "You ticked a line. Don\u2019t test. Read the box below.",
     "safe": "In danger right now? Stop weighing and get safe. <a href=\"{u}\">When weighing stops</a>. The <b>Leave</b> button at the bottom of the screen clears this page instantly.",
     "movement_of": "Movement {n} of {t}", "chapter_of": "chapter {c} of {t}",
+    # part 2: the lens slip (the only new interface words; every slip's two sentences are the book's own)
+    "lens_label": "Lens", "lens_said": "The line as said", "lens_plain": "The plain version", "lens_mid": "Part of each", "lens_both": "Show both",
+    # the six movement blurbs printed under each movement opener: existing wording, taken verbatim from content/scale-v2/plan.json (check-core.mjs compares them)
+    "movement_blurbs": [p["blurb"] for p in PLAN["parts"] if p["id"] not in NOT_MOVEMENTS],
 }
 ST = STRINGS
 QUIET = {c["slug"] for c in PLAN["chapters"] if c.get("heavy")} | CRISIS
@@ -856,6 +860,7 @@ IC = {"contents": '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>
       "help": '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.9 4.9 4.3 4.3M14.8 14.8l4.3 4.3M14.8 9.2l4.3-4.3M4.9 19.1l4.3-4.3"/>',
       "leave": '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
       "x": '<path d="M18 6 6 18M6 6l12 12"/>',
+      "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
       "sliders": '<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>'}
 
 
@@ -941,7 +946,7 @@ def footer_core(inline=False):
 FONT_KB = {f: round((ROOT / "tools/fonts/web-scale" / f).stat().st_size / 1024) for f in ("literata-roman-400-700.woff2", "bricolage-500-800.woff2")}
 
 
-def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None, og_type="article", c=None, h2s=(), nxt=None, inline=False):
+def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None, og_type="article", c=None, h2s=(), nxt=None, inline=False, stub=None):
     hc, hh, hj, beacon = HOUSE
     head = S.head_tags(BOOK, title, desc, url, f"{URL}/og.png", "The Weighing by Shae Stovell, free to read", og_type)
     if robots:
@@ -949,10 +954,10 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
     over = "@view-transition{navigation:none}" if quiet else ""
     pre = "".join(f'<link rel="preload" href="{BASE}/f/{f}" as="font" type="font/woff2" crossorigin>\n' for f in ("literata-roman-400-700.woff2", "bricolage-500-800.woff2"))
     prefetch = f'<link rel="prefetch" href="{BASE}/{nxt}">\n' if (nxt and NEXT_NOQUIET(nxt) and not quiet) else ""
-    page = ("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n"
+    page = ("<!DOCTYPE html>\n<html lang=\"en\"" + (f' data-next="{BASE}/{stub}"' if stub else "") + ">\n<head>\n<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n" + head +
             '<meta name="theme-color" content="#edf0f2" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">\n'
-            + pre + prefetch + "<script>" + _min_js(HEAD_JS) + "</script>\n"
+            + pre + prefetch + "<script>" + _min_js(HEAD_JS) + "</script>\n" + (("<script>" + _min_js(HEAD_STUB_JS) + "</script>\n") if stub else "")
             + _min_house(hc) + "\n"
             f"<style>{_fonts_core()}{CSS_MIN if inline else ''}</style>\n"
             + ("" if inline else f'<link rel="stylesheet" href="{BASE}/f/core.css?v={ASSET_V}">\n')
@@ -980,7 +985,7 @@ def _doc_a11y(body):
 def core_opener(c, title_h, q, mins):
     return (f'<header class="opener"><p class="o-loc">{loc_core(c)}</p><div class="o-row">{strip_core(c)}<p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p></div>'
             f'{chapter_no_core(c)}<h1 class="o-title" id="top">{title_h}</h1>' + (f'<p class="q">{html.escape(smart(q))}</p>' if q else "") +
-            f'<p class="by">By <a href="{MANIFEST["about_url"]}">{MANIFEST["author"]}</a> · Last reviewed <time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time><span class="dot"> · </span><span class="nw">{mins} min read</span></p></header>')
+            f'<p class="by">By <a href="{MANIFEST["about_url"]}">{MANIFEST["author"]}</a> · Last reviewed <time datetime="{S.TODAY}">{TODAY_UK}</time><span class="dot"> · </span><span class="nw">{mins} min read</span></p></header>')
 
 
 def core_chapter(d):
@@ -994,11 +999,11 @@ def core_chapter(d):
         bar = f'<p class="findhelp"><a href="{BASE}/when-weighing-stops">{ST["find_help_bar"]}</a></p>'
     pw = f'<main id="text" class="cw">{bar}' + core_opener(c, d["title_h"], m["question"], d["mins"]) + (
         f'<section class="short" aria-label="The short answer"><p class="lab">The short answer</p><p>{inline(m["short"])}</p></section>\n'
-        f'<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{d["body_html"]}</article>{d["src_html"]}{d["nxt"]}{d["end"]}</main>')
+        f'<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{core_moments(slug, d["body_html"])}</article>{d["src_html"]}{d["nxt"]}{d["end"]}</main>')
     kind = "crisis" if crisis else ("quiet" if quiet else ("kit" if slug == "field-card" else "chapter"))
     nx = ORDER[ORDER.index(slug) + 1] if ORDER.index(slug) + 1 < len(ORDER) else None
     return core_doc(title=d["title"], desc=d["desc"], url=d["url"], ld={"@context": "https://schema.org", "@graph": d["graph"]},
-                    main=_doc_a11y(pw), part=c["part"], kind=kind, quiet=quiet, c=c, h2s=d["h2s"], nxt=nx)
+                    main=_doc_a11y(pw), part=c["part"], kind=kind, quiet=quiet, c=c, h2s=d["h2s"], nxt=nx, stub=(nx if nx and not quiet and nx not in QUIET else None))
 
 
 def core_simple(title, desc, url, inner, robots, part, ld):
@@ -1031,12 +1036,21 @@ def dial_core():
             f'<a class="dl-go" href="{BASE}/the-gradient">{ST["dial_open"]}</a></div></div></div></section>')
 
 
+def interlude_strip(pid):
+    ids = [x["id"] for x in PLAN["parts"] if x["id"] not in NOT_MOVEMENTS]
+    n = ids.index(pid) + 1
+    segs = "".join(f'<i{" class=now" if i == n else ""}></i>' for i in range(1, len(ids) + 1))
+    return f'<span class="il-v" role="img" aria-label="{ST["movement_of"].format(n=n, t=len(ids))}">{segs}</span>'
+
+
 def contents_core(open_all=False):
+    """The six movement openers. Each is an interlude: a giant numeral (decorative, 'Movement N of 6' is read by the strip), the movement's own title and blurb
+    (existing wording from plan.json), and a vertical strip that measures one thing: which of the six movements this is."""
     out = ['<ol class="path">']
-    for pid in [p["id"] for p in PLAN["parts"] if p["id"] not in NOT_MOVEMENTS]:
+    for i, pid in enumerate([p["id"] for p in PLAN["parts"] if p["id"] not in NOT_MOVEMENTS], 1):
         p = PARTS[pid]
-        out.append(f'<li id="part-{pid}"><details{" open" if open_all else ""}><summary><h3 id="ph-{pid}"><small>Movement {ROMAN[pid]}</small>{html.escape(p["title"])}</h3>'
-                   f'<span class="cnt">{ST["n_chapters"].format(n=len(p["chapters"]))}</span></summary><ol>')
+        out.append(f'<li id="part-{pid}" class="interlude"><details{" open" if open_all else ""}><summary><span class="il-n" aria-hidden="true" data-n="{i}"></span><h3 id="ph-{pid}"><small>Movement {ROMAN[pid]}</small>{html.escape(p["title"])}</h3>'
+                   f'<span class="cnt">{ST["n_chapters"].format(n=len(p["chapters"]))}</span>{interlude_strip(pid)}</summary><p class="il-b">{html.escape(p["blurb"])}</p><ol>')
         for s in p["chapters"]:
             out.append(f'<li><a href="{BASE}/{s}"><b>{html.escape(CH[s]["title"])}</b><span>{html.escape(smart(META[s].get("question") or META[s]["short"]))}</span></a></li>')
         out.append("</ol></details></li>")
@@ -1074,9 +1088,111 @@ def core_index():
                     ld={"@context": "https://schema.org", "@graph": graph}, main=_doc_a11y(body), part="start", kind="cover", og_type="book", c=None, h2s=(), nxt=ORDER[0] if ORDER else None)
 
 
+
+# ---------------------------------------------------------------- v7 core, part 2: the dealt moments and the interludes (design/scale-v7/slips.json, epigraphs.json)
+import datetime as _dt
+_d = _dt.date.today()
+TODAY_UK = f"{_d.day} {_d.strftime('%B')} {_d.year}"   # British date order for the opener (the shared builder's TODAY_HUMAN is US order and stays untouched)
+SLIPS = json.loads((CORE_DIR / "slips.json").read_text())["slips"]
+EPIGRAPHS = json.loads((CORE_DIR / "epigraphs.json").read_text())["epigraphs"]
+GRADIENT_SLUG = "the-gradient"
+RECEIPTS_SLUG = "the-two-errors-and-what-they-actually-cost"
+
+
+def _plain_text(h):
+    return html.unescape(re.sub(r"<[^>]+>", "", h)).strip()
+
+
+def apply_slips(slug, body):
+    """Wrap an existing quiz item (the quoted line, then the book's own plain translation) as a lens slip. No prose is added:
+    slips.json holds the two strings exactly as printed, and the build fails if the pair is not found once, verbatim."""
+    pat = re.compile(r"<li><details><summary>(.*?)</summary><p>(.*?)</p></details></li>", re.S)
+    for n, sl in enumerate([x for x in SLIPS if x["slug"] == slug], 1):
+        hits = [m for m in pat.finditer(body) if _plain_text(m.group(1)) == sl["said"] and _plain_text(m.group(2)) == sl["says"]]
+        assert len(hits) == 1, f"lens slip not found verbatim exactly once in {slug}: {sl['said'][:60]}"
+        m = hits[0]
+        uid = f"lens-{n}"
+        new = (f'<li class="slip-li"><div class="slip" data-slip><p class="slip-said">{m.group(1)}</p>'
+               f'<div class="slip-ctl" data-js><label for="{uid}">{ST["lens_label"]}</label>'
+               f'<input id="{uid}" type="range" min="0" max="10" step="1" value="0" data-t0="{ST["lens_said"]}" data-t1="{ST["lens_plain"]}" data-tm="{ST["lens_mid"]}">'
+               f'<button type="button">{ST["lens_both"]}</button></div>'
+               f'<p class="slip-says">{m.group(2)}</p></div></li>')
+        body = body[:m.start()] + new + body[m.end():]
+    return body
+
+
+def apply_epigraph(slug, body):
+    for e in [x for x in EPIGRAPHS if x["slug"] == slug]:
+        pat = re.compile(r'<div class="blk blk-pull">(.*?)</div>', re.S)
+        hits = [m for m in pat.finditer(body) if _plain_text(m.group(1)).startswith(e["starts"])]
+        assert len(hits) == 1, f"epigraph pull not found exactly once in {slug}: {e['starts'][:50]}"
+        m = hits[0]
+        body = body[:m.start()] + '<div class="blk blk-pull epi">' + m.group(1) + "</div>" + body[m.end():]
+    return body
+
+
+def apply_receipts(slug, body):
+    if slug != RECEIPTS_SLUG:
+        return body
+    a = '<div class="blk blk-compare"><p class="blk-k">Two receipts</p>'
+    assert body.count(a) == 1, "the two receipts block not found"
+    return body.replace(a, '<div class="blk blk-compare rcpt"><p class="blk-k">Two receipts</p>')
+
+
+def _scene_panel(labels):
+    """The sticky panel of the gradient scene: the arc with its seven positions, a needle that turns with the scroll, and three bands named with the chapter's own three test words.
+    Decorative (aria-hidden): every sentence it relates to stays in the chapter, in order."""
+    import math
+    D = DIAL
+    pts = [(D["px"] + D["r"] * math.cos(math.radians(D["a0"] - D["step"] * i)), D["py"] - D["r"] * math.sin(math.radians(D["a0"] - D["step"] * i))) for i in range(7)]
+    segs = "".join(f'<path d="M{pts[i][0]:.1f} {pts[i][1]:.1f}A{D["r"]} {D["r"]} 0 0 1 {pts[i+1][0]:.1f} {pts[i+1][1]:.1f}" stroke="var(--r{i+1})"/>' for i in range(6))
+    dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="var(--r{i+1})"/>' for i, (x, y) in enumerate(pts))
+    x0, y0 = pts[0]
+    bands = "".join(f'<li class="b{i+1}" data-t="{html.escape(t)}"></li>' for i, t in enumerate(labels))
+    return (f'<div class="scene-panel" aria-hidden="true"><svg viewBox="0 0 {D["w"]} {D["h"]}" focusable="false"><g fill="none" stroke-width="7">{segs}</g>{dots}'
+            f'<line class="sc-needle" x1="{D["px"]}" y1="{D["py"]}" x2="{x0:.1f}" y2="{y0:.1f}"/></svg><ol class="sc-bands">{bands}</ol></div>')
+
+
+def apply_scene(slug, body):
+    """The gradient scene: wrap the chapter's own section 'The three tests that move a behaviour right' (heading, lead-in and the three tests) so a sticky panel can sit above it."""
+    if slug != GRADIENT_SLUG:
+        return body
+    m = re.search(r'<h2 id="the-three-tests-that-move-a-behaviour-right">.*?(?=<div class="blk blk-tool">)', body, re.S)
+    assert m, "gradient scene section not found"
+    sec = m.group(0)
+    labels = re.findall(r"<p><strong>(Freedom|Repetition|Response)\.</strong>", sec)
+    assert len(labels) == 3, "the three test paragraphs were not found"
+    sec = re.sub(r"<p>(<strong>(?:Freedom|Repetition|Response)\.</strong>)", r'<p class="sc-cap">\1', sec)
+    return body[:m.start()] + '<section class="scene-pin" data-scene>' + _scene_panel(labels) + sec + "</section>" + body[m.end():]
+
+
+def core_moments(slug, body):
+    """At most one dealt moment per chapter, never in a quiet chapter (asserted here, and guarded in check-core.mjs)."""
+    body = apply_slips(slug, body)
+    body = apply_epigraph(slug, body)
+    body = apply_receipts(slug, body)
+    body = apply_scene(slug, body)
+    n = len(re.findall(r'class="slip"|blk-pull epi|blk-compare rcpt|class="scene-pin"', body))
+    assert n <= 1, f"{slug}: more than one dealt moment"
+    assert n == 0 or slug not in QUIET, f"{slug}: a dealt moment in a quiet chapter"
+    return body
+
+
+def stub_tile(slug, kind, t):
+    """The next-chapter tile. Only the first ('Next') tile becomes a torn stub, and only between two ordinary chapters:
+    never into or out of a content-note chapter or the crisis page. It carries no done state, count or memory."""
+    title = html.escape(CH[t]["title"])
+    if kind != "Next" or slug in QUIET or t in QUIET:
+        return f'<li><a href="{BASE}/{t}"><small>{kind}</small>{title}</a></li>'
+    n = PARTS[CH[t]["part"]]["chapters"].index(t) + 1 if CH[t]["part"] not in NOT_MOVEMENTS else 0
+    num = f'<span class="st-num" aria-hidden="true" data-n="{n}"></span>' if n else ""
+    return (f'<li><a class="stub" href="{BASE}/{t}"><span class="st-top"><small>{kind}</small>{num}<span class="st-title">{title}</span></span>'
+            f'<span class="st-cut" aria-hidden="true">{_ic("arrow")}</span></a></li>')
+
 CORE_CSS = (CORE_DIR / "core.css").read_text() if CORE else ""
 CORE_JS = ((CORE_DIR / "core.js").read_text().replace("__DIAL__", json.dumps(DIAL)).replace("__UI__", json.dumps(ui_json(), ensure_ascii=False)).replace("__STR__", json.dumps({k: ST[k] for k in ("copy", "copied", "copy_status", "copy_fail", "dial_pos", "gate_on")} | {"pos": POS}, ensure_ascii=False))) if CORE else ""
 HEAD_JS = (CORE_DIR / "head.js").read_text() if CORE else ""
+HEAD_STUB_JS = (CORE_DIR / "head-stub.js").read_text() if CORE else ""
 _GRAIN = _grain() if CORE else ""
 CSS_MIN = _min_css(CORE_CSS.replace("GRAIN_URL", _GRAIN)) if CORE else ""
 JS_MIN = _min_js(CORE_JS) if CORE else ""
