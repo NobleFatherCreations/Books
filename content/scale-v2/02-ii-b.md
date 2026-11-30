@@ -93,7 +93,7 @@ September. Grace's spreadsheet has four tabs: Timeline, Lies, Locations, Questio
 
 She left Daniel in April. In February she'd found his second phone: two years of a second relationship, confirmed by him, by the other woman and by a bank statement. He lied to her for two years, on purpose. Nobody, Daniel included, disputes a word of it.
 
-Her friend Suki asks what she's hoping to find. "The whole picture," Grace says. Suki asks what would change if she found it. Grace has no answer.
+Her friend Sally asks what she's hoping to find. "The whole picture," Grace says. Sally asks what would change if she found it. Grace has no answer.
 
 That night she runs the tells and answers yes to each. She closes the laptop and says the sentence out loud in her kitchen. "I was married to someone who didn't exist." She gets about four seconds in before she starts telling the fridge that the second phone was a Samsung. Then she cries, properly, for the first time since April.
 

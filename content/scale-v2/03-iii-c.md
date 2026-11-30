@@ -408,19 +408,19 @@ Notice which answers come back as facts and which come back as adjectives. "He w
 ::: scene
 *Made up, but you've met these people.*
 
-On Monday, Mike's colleague Kim asks to talk to him privately. On Saturday, in the supermarket parking lot, she saw his sister Funmi with her husband.
+On Monday, Mike's colleague Kim asks to talk to him privately. On Saturday, in the supermarket parking lot, she saw his sister Fiona with her husband.
 
 Mike keeps his voice level and asks the messenger questions. Did she see it herself? Yes, from two cars away. What were the words? Kim doesn't do adjectives. "He said, 'Get in the car or walk home.' He threw the keys onto the roof. She picked them up and got in." What happened before? She doesn't know. She only saw that much.
 
 Was she going to say anything? "No. I went back and forth all weekend. I don't want to make trouble in your family."
 
-She asks him for nothing and gains nothing, and the account arrives with no verdict attached. Mike doesn't confront the husband. He calls Funmi that evening.
+She asks him for nothing and gains nothing, and the account arrives with no verdict attached. Mike doesn't confront the husband. He calls Fiona that evening.
 
 "Kim from your work?" A pause. "He'd had a terrible week. He said sorry in the car. Honestly, it's fine."
 
 "Okay," Mike says. "I'm around. Any time, for anything."
 
-"I know," Funmi says. "How's the new apartment?"
+"I know," Fiona says. "How's the new apartment?"
 
 He tells her about the apartment, and stays on the line a little longer.
 :::

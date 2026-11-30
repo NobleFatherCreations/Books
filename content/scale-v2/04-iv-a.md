@@ -286,7 +286,7 @@ Both times the subject moved to his mind: [gaslighting](/playbook/gaslighting) a
 He writes the second date under the first, then calls his brother before he raises it a third time.
 :::
 
-It can go the other way. When Ivy told her brother Callum that his jokes about her weight made her dread lunches, he went red and said, "It was a joke." By evening he'd texted, "Fair. Sorry. I'll drop it," and three weeks later the jokes had stopped and she could raise the next thing too.
+It can go the other way. When Ivy told her brother Cole that his jokes about her weight made her dread lunches, he went red and said, "It was a joke." By evening he'd texted, "Fair. Sorry. I'll drop it," and three weeks later the jokes had stopped and she could raise the next thing too.
 
 ::: warn If the test gets turned on you
 A controlling person can borrow this format. "When you see your sister, I feel abandoned" has the shape of a naming sentence and the function of a leash.
@@ -395,17 +395,17 @@ Waiting here means holding the question open while you gather the only data that
 ::: scene
 *Made up, but you've met these people.*
 
-Since Ray and Bev both retired, they share the same sofa most of the day. Lately Bev reads his phone over his shoulder.
+Since Ray and Linda both retired, they share the same sofa most of the day. Lately Linda reads his phone over his shoulder.
 
 "Who's Phil? Why is Phil sending you a thumbs-up?"
 
-"Phil from the bowling club. Bev, you've read my screen twice this week while I was typing. It makes me feel watched in my own living room." Ray says it as evenly as he can.
+"Phil from the bowling club. Linda, you've read my screen twice this week while I was typing. It makes me feel watched in my own living room." Ray says it as evenly as he can.
 
 "I'm sorry you feel watched. I'm just interested in your life."
 
 She has apologised for his feeling and said nothing about her own behaviour. Ray tries once more. "That didn't really land. It's the reading over my shoulder I mean."
 
-Bev goes to bed annoyed.
+Linda goes to bed annoyed.
 
 Over coffee the next morning: "I said that badly last night. I read your screen twice this week, and that's not okay. I'll stop. If I do it again, tell me."
 
@@ -416,7 +416,7 @@ In week three she leans over, catches herself and says, "Sorry. Habit."
 Six weeks on, he looks back through his diary. She hasn't mentioned the apology once, or suggested he ought to be grateful for it.
 :::
 
-Bev stopped when asked, and nothing was charged for the asking. If she hadn't, or if asking had cost Ray something, it would be [monitoring](/playbook/monitoring-surveillance), and the gate comes first.
+Linda stopped when asked, and nothing was charged for the asking. If she hadn't, or if asking had cost Ray something, it would be [monitoring](/playbook/monitoring-surveillance), and the gate comes first.
 
 ## Why repair tells you more than the fight
 

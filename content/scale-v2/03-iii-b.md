@@ -386,7 +386,7 @@ Shanice has spent three weeks watching Matt's neck. He's been doing "overtime" o
 
 One night she opens the article to quote it. Two paragraphs down it says liars don't reliably touch anything. Her note is a record of a man's skin. She deletes it.
 
-She tries the methods instead. Over dinner: "Who else is on Thursdays?" Kemal and "the new guy." Two weeks later, it's Joanne from accounts.
+She tries the methods instead. Over dinner: "Who else is on Thursdays?" Kenny and "the new guy." Two weeks later, it's Joanne from accounts.
 
 Then she looks at a fact already in the house. Matt's wages go into their joint account. The March, April and May payslips show no overtime. The joint savings are two thousand three hundred down since February.
 
@@ -526,7 +526,7 @@ Lying over text can't be read from tone or punctuation either. Look at content, 
 ::: scene
 *Made up, but you've met these people.*
 
-Bri holds her phone out to her roommate, Dana. "Read that."
+Megan holds her phone out to her roommate, Dana. "Read that."
 
 "'Nice.'"
 
@@ -550,7 +550,7 @@ Bri holds her phone out to her roommate, Dana. "Read that."
 
 "Then scroll up."
 
-Bri scrolls. "'On my way.' Period. 'Pizza?' Fine. 'I love you.'" She looks up. "Period. On 'I love you.'"
+Megan scrolls. "'On my way.' Period. 'Pizza?' Fine. 'I love you.'" She looks up. "Period. On 'I love you.'"
 
 "He texts like he's paying by the letter."
 
