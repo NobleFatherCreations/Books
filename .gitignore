@@ -55,3 +55,7 @@ design/scale-v5/r1/*/*/[0-9]*.jpg
 design/scale-v5/r1/*/*/[0-9]*.json
 design/scale-v5/comp-shots/[abc]-*.png
 design/scale-v5/comps/
+design/scale-v5/r3/*/*/[0-9]*.jpg
+design/scale-v5/r3/*/*/[0-9]*.json
+design/scale-v5/r3/*/*/sync-*.jpg
+design/scale-v5/r3/*/*/*.png
