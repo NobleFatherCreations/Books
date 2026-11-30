@@ -270,6 +270,7 @@ CSS += "article .blk-bridge a{white-space:normal}article .blk-sheet p,article .b
 CSS += (ROOT / "design/scale-v5/skin-b.css").read_text()   # v5.1 look B, Plain Speech (owner pick 2026-11-24)
 
 JS = SH.js(OLD['chapters'], OLD['routes'], BASE)
+JS += """<script>(function(){document.querySelectorAll(".blk-check").forEach(function(b){var box=b.nextElementSibling;if(!box||!box.classList.contains("blk-danger"))return;var l=document.createElement("p");l.className="gate-live";l.setAttribute("role","status");b.appendChild(l);b.addEventListener("change",function(){var on=b.querySelector("input:checked");box.classList.toggle("is-on",!!on);l.textContent=on?"You ticked a line. Don\u2019t test. Read the box below.":""})})})();</script>"""
 JS += """<script>(function(){var y=0,q=false;function on(){var c=window.scrollY;if(c>140&&c>y+6)document.body.classList.add("bar-hide");else if(c<y-6||c<=140)document.body.classList.remove("bar-hide");y=c;q=false}
 addEventListener("scroll",function(){if(!q){q=true;requestAnimationFrame(on)}},{passive:true});
 document.addEventListener("focusin",function(e){if(e.target.closest&&e.target.closest(".bar"))document.body.classList.remove("bar-hide")})})();</script>"""
@@ -458,6 +459,16 @@ def loc_line(c):
     return f'<a href="{BASE}#part-{c["part"]}">Movement {ROMAN[c["part"]]}: {html.escape(p["title"])}</a>, chapter {n} of {len(p["chapters"])}'
 
 
+def mv_strip(c):
+    """Six ticks, one per movement, the current one lit: the book's position drawn in the same yellow ramp as the dial."""
+    ids = [x["id"] for x in PLAN["parts"] if x["id"] not in NOT_MOVEMENTS]
+    if c["part"] not in ids:
+        return ""
+    n = ids.index(c["part"]) + 1
+    ticks = "".join(f'<i class="{"on" if i <= n else ""}{" now" if i == n else ""}" style="--i:{i}"></i>' for i in range(1, len(ids) + 1))
+    return f'<span class="mv" role="img" aria-label="Movement {n} of {len(ids)}">{ticks}</span>'
+
+
 def crumbs(c, url):
     trail = [("Noble Father Creations", S.DOMAIN + "/"), ("The Weighing", URL)]
     if c["part"] not in NOT_MOVEMENTS:
@@ -552,7 +563,7 @@ def page(slug, ch, pos):
               '<button class="leave" type="button" data-leave>Leave</button></nav>'
               '<nav class="dock" aria-label="Quick actions">' + (f'<a class="dock-help" href="/longafter/find-help">Find help</a>' if slug == "when-weighing-stops" else '<button type="button" data-mode-toggle aria-pressed="false" data-js>Just the steps</button>') +
               f'<a href="{BASE}/contents">Contents</a><button class="leave" type="button" data-leave>Leave</button></nav>\n')
-    body = (f'{chrome}<div class="sky"><div class="in"><p class="loc">{loc_line(c)}</p>'
+    body = (f'{chrome}<div class="sky"><div class="in"><p class="loc">{loc_line(c)}</p>{mv_strip(c)}'
             f'<h1 id="top">{title_h}</h1>' + (f'<p class="q">{html.escape(smart(m["question"]))}</p>' if m["question"] else "") +
             f'<p class="by">By <a href="{MANIFEST["about_url"]}">{MANIFEST["author"]}</a> \u00b7 Last reviewed <time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time> \u00b7 <span style="white-space:nowrap">{mins} min read</span></p>'
             '<div class="hrow"><div class="tools" data-js><div class="mode" role="group" aria-label="How much to show">'
@@ -567,7 +578,7 @@ def contents_list():
     out = ['<ol class="path">']
     for pid in [p["id"] for p in PLAN["parts"] if p["id"] not in NOT_MOVEMENTS]:
         p = PARTS[pid]
-        out.append(f'<li id="part-{pid}" style="--pa:{SKY[pid][2]}"><h3 id="ph-{pid}"><small>MOVEMENT {ROMAN[pid]}</small>{html.escape(p["title"])}</h3><ol>')
+        out.append(f'<li id="part-{pid}" style="--pa:{SKY[pid][2]}"><h3 id="ph-{pid}"><small>MOVEMENT {ROMAN[pid]}</small>{html.escape(p["title"])}</h3>{mv_strip({"part": pid})}<ol>')
         for s in p["chapters"]:
             c = CH[s]
             out.append(f'<li><a href="{BASE}/{s}"><b>{html.escape(c["title"])}</b><span>{html.escape(smart(META[s].get("question") or META[s]["short"]))}</span></a></li>')

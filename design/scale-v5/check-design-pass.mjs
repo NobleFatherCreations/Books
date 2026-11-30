@@ -95,6 +95,18 @@ await p.goto(BASE + '/field-card'); await p.emulateMedia({ media: 'print' });
 ok('print: links are black', await p.evaluate(() => getComputedStyle(document.querySelector('main a')).color === 'rgb(0, 0, 0)'));
 await p.emulateMedia({ media: 'screen' });
 
+// ---- design enhancements ----
+await p.goto(BASE + '/the-gradient'); await p.waitForTimeout(900);
+ok('every chapter shows where you are: six ticks, one lit', await p.evaluate(() => { const m = document.querySelector('.sky .mv'); return !!m && m.querySelectorAll('i').length === 6 && m.querySelectorAll('i.now').length === 1 && /Movement \d of 6/.test(m.getAttribute('aria-label')); }));
+ok('tool card is a tag with a punched hole and a perforated question line', await p.evaluate(() => { const c = document.querySelector('.blk-tool'); const b = getComputedStyle(c, '::before'); const a = getComputedStyle(c.querySelector('.ask')); return b.content !== 'none' && parseFloat(b.width) >= 14 && a.borderTopStyle === 'dashed'; }));
+await p.goto(BASE + '/before-you-test-is-testing-safe'); await p.waitForTimeout(300);
+await p.click('.blk-check li:nth-child(2) label'); await p.waitForTimeout(500);
+ok('ticking a gate line fills the stop box and says what to do', await p.evaluate(() => document.querySelector('.blk-danger').classList.contains('is-on') && /Don.t test/.test(document.querySelector('.gate-live').textContent)));
+await p.click('.blk-check li:nth-child(2) label'); await p.waitForTimeout(300);
+ok('unticking clears it', await p.evaluate(() => !document.querySelector('.blk-danger').classList.contains('is-on') && document.querySelector('.gate-live').textContent === ''));
+await p.goto(BASE); await p.waitForTimeout(300);
+ok('contents shows the movement ramp under each movement heading', await p.evaluate(() => document.querySelectorAll('.path > li > .mv').length === 6));
+
 await b.close();
 console.log(fails ? `\n${fails} FAILED` : '\nALL GUARDS PASS');
 process.exit(fails ? 1 : 0);

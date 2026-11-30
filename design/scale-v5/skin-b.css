@@ -132,3 +132,38 @@ article .blk-action{border-top:0;border-left:4px solid var(--acc);border-radius:
 /* web-design-guidelines: no double-tap zoom delay on controls, tap highlight chosen on purpose */
 a,button,summary,label,input,select,textarea,[role=button]{touch-action:manipulation}
 html{-webkit-tap-highlight-color:rgba(255,210,63,.18)}
+/* ===== design enhancements 2026-11-30 (words frozen) ===== */
+/* 1. Where you are in the book: six ticks in the dial's yellow ramp, the current movement lit. Used on every chapter and on the contents. */
+.mv{display:flex;gap:4px;margin:12px 0 2px}
+.mv i{display:block;width:30px;height:6px;border-radius:3px;background:#2c2e33}
+.mv i.on{background:#917220}.mv i:nth-child(2).on{background:#a98626}.mv i:nth-child(3).on{background:#c19a2c}.mv i:nth-child(4).on{background:#d9ae34}.mv i:nth-child(5).on{background:#f0c23b}.mv i:nth-child(6).on{background:#ffd23f}
+.mv i.now{background:#ffd23f;box-shadow:0 0 0 2px var(--night),0 0 0 3px #ffd23f}
+.path>li>.mv{margin:2px 0 14px}
+@media (prefers-reduced-motion:no-preference){.sky .mv i{transform-origin:left;animation:mvfill .45s cubic-bezier(.23,1,.32,1) both;animation-delay:calc(var(--i) * 55ms)}@keyframes mvfill{from{transform:scaleX(0);opacity:0}to{transform:none;opacity:1}}}
+/* 2. The nine tools are one object: a tag with a punched hole and a perforated line between the moment and the question. Same on the page and in the kit. */
+article .blk-tool{background:var(--panel);color:var(--fg);border:2px solid var(--acc);border-radius:6px;padding:22px 64px 20px 22px;position:relative}
+article .blk-tool::before{display:block!important;content:"";position:absolute;top:16px;right:16px;width:18px;height:18px;border-radius:50%;background:var(--night);border:2px solid var(--acc)}
+article .blk-tool .blk-k{color:var(--acc);margin:0 0 8px}
+article .blk-tool p,article .blk-tool .when{color:var(--fg2)}
+article .blk-tool .ask{color:var(--fg);border-top:2px dashed rgba(255,210,63,.55);padding-top:12px;margin-top:12px}
+.kc{position:relative;padding-right:46px}
+.kc::after{content:"";position:absolute;top:12px;right:12px;width:14px;height:14px;border-radius:50%;background:var(--night);border:2px solid var(--fg)}
+.kc .ask{border-top:2px dashed var(--line)}
+@media print{.kc::after,article .blk-tool::before{border-color:#000;background:#fff}.kc .ask{border-top:1px dashed #666}}
+/* 3. The safety gate answers when you tick a line: the stop box fills, and a status line says what to do. No motion under reduced motion. */
+.blk-danger{transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease}
+.blk-danger.is-on{background:rgba(224,96,90,.2);border-color:#ff6b61;box-shadow:0 0 0 4px rgba(224,96,90,.28)}
+.gate-live{margin:10px 0 0;font-weight:800;color:#ffd6d0}.gate-live:empty{display:none}
+@media (prefers-reduced-motion:reduce){.blk-danger{transition:none}}
+/* 4. Tap-to-reveal answers open smoothly where the browser supports it (progressive enhancement), and the marker turns. */
+.sort details{interpolate-size:allow-keywords}
+.sort details::details-content{height:0;overflow:clip;transition:height .2s cubic-bezier(.23,1,.32,1),content-visibility .2s allow-discrete}
+.sort details[open]::details-content{height:auto}
+.sort summary::marker{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){.sort details::details-content{transition:none}}
+/* 5. Type: balanced headings, no widows, a larger first answer, tabular figures, a firmer heading rhythm. */
+article p,article li{text-wrap:pretty}
+.short p:not(.lab){font-size:1.22rem;line-height:1.55}
+article h2{font-size:clamp(1.65rem,5.6vw,2.15rem);line-height:1.1;letter-spacing:-.02em;margin-top:2.6em}
+.mv,.kc,table,.sort summary{font-variant-numeric:tabular-nums}
+.sky .mv{margin:12px 0 14px}
