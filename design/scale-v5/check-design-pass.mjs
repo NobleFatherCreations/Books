@@ -87,7 +87,7 @@ ok('gradient list is preceded by a horizontal ramp on phones', await p.evaluate(
 ok('gradient first swatch is at least half strength', await p.evaluate(() => parseFloat(getComputedStyle(document.querySelector('.blk-gradient li'), '::before').opacity) >= 0.5));
 // 15. labels that tell you what to do are visible text
 await p.goto(BASE + '/trust-as-a-skill-you-rebuild');
-ok('try-block labels are bold small caps', await p.evaluate(() => { const k = document.querySelector('.blk-try .blk-k'); const s = getComputedStyle(k); return +s.fontWeight >= 700 && s.textTransform === 'uppercase'; }));
+ok('try-block labels are bold and body-sized or larger', await p.evaluate(() => { const k = document.querySelector('.blk-try .blk-k'); const s = getComputedStyle(k); return +s.fontWeight >= 700 && parseFloat(s.fontSize) >= 15; }));
 // 16. tables keep readable columns
 ok('phone tables have a minimum width and scroll', await p.evaluate(() => { const t = document.querySelector('.tbl table'); return !t || t.getBoundingClientRect().width >= 480; }));
 // 17. print: kit links are black

@@ -90,7 +90,7 @@ a{color:var(--acc);text-underline-offset:.2em;text-decoration-thickness:1px}a:ho
 .bar{position:sticky;top:0;z-index:9000;display:flex;align-items:center;gap:6px;padding:6px 88px 6px 12px;min-height:60px;
 background:rgba(17,14,25,.94);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line);font-family:var(--sans)}
 .bar .home{font:400 1.2rem/1 var(--disp);color:var(--fg);text-decoration:none;margin-right:auto;padding:12px 4px;white-space:nowrap}
-.bar a.b,.bar button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 12px;border-radius:10px;
+.bar a.b,.bar button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 12px;border-radius:8px;
 border:1px solid var(--line);background:transparent;color:var(--fg);font:600 .95rem/1 var(--sans);text-decoration:none;cursor:pointer}
 .bar .leave{background:#7a2730;border-color:#a33a45;color:#fff;min-width:84px}
 .bar .leave:hover{background:#962f3a}
@@ -121,7 +121,7 @@ blockquote.pull{border-left:3px solid var(--acc);padding:4px 0 4px 20px;font:ita
 blockquote.pull p{margin:0 0 .5em}
 blockquote.say{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
 blockquote.say p{margin:.3em 0}blockquote.say strong{color:var(--acc);font-family:var(--sans);font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
-.tbl{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px}
+.tbl{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:8px}
 table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
 th{font:700 .85rem/1.3 var(--sans);letter-spacing:.03em;color:var(--fg2);background:var(--panel)}
 details.sources{max-width:44rem;margin:2.5em auto 0;border-top:1px solid var(--line);padding-top:12px;font-size:1rem}
@@ -152,8 +152,8 @@ footer .wrap p{margin:0 0 10px}footer nav{display:flex;flex-wrap:wrap;gap:4px 18
 color:var(--fg);text-decoration:none;font:600 1.05rem/1.3 var(--sans)}
 @media (hover:hover) and (pointer:fine){.where a:hover{border-color:var(--acc)}}
 details.more{margin-top:10px}details.more summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600;color:var(--acc)}details.more summary::before{content:"▸";margin-right:10px;transition:transform .2s var(--ease-out)}details.more[open] summary::before{transform:rotate(90deg)}details.more .where{margin-top:8px}
-form.find{display:flex;gap:8px}form.find input{flex:1;min-width:0;min-height:48px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:#0c0a13;color:var(--fg);font:1.05rem var(--sans)}
-form.find button{min-height:48px;padding:0 18px;border-radius:10px;border:0;background:var(--acc);color:#1a1020;font:700 1rem var(--sans);cursor:pointer}
+form.find{display:flex;gap:8px}form.find input{flex:1;min-width:0;min-height:48px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:#0c0a13;color:var(--fg);font:1.05rem var(--sans)}
+form.find button{min-height:48px;padding:0 18px;border-radius:8px;border:0;background:var(--acc);color:#1a1020;font:700 1rem var(--sans);cursor:pointer}
 .path{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
 .path::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,#3a2346,#a27d76)}
 .path>li{position:relative;margin:0 0 26px}
@@ -229,7 +229,7 @@ article .blk-bridge{{border-top:1px dashed #3d3550;border-bottom:1px dashed #3d3
 article .blk-bridge a{{font-size:1.12em;{SC}white-space:nowrap}}
 article .blk-bridge a::after{{content:"";display:inline-block;width:18px;height:18px;margin-left:6px;vertical-align:-3px;background:currentColor;{mask('arrow')}}}
 /* sheet: cut along the dashes */
-article .blk-sheet{{border:2px dashed color-mix(in srgb,var(--fg2) 55%,transparent);border-radius:10px;padding:18px 18px 12px;background:#16121e}}
+article .blk-sheet{{border:2px dashed color-mix(in srgb,var(--fg2) 55%,transparent);border-radius:8px;padding:18px 18px 12px;background:#16121e}}
 .blk-sheet::before{{content:"Printable sheet";color:var(--fg2);padding-left:30px;min-height:22px;background:{ico('printer', '#bdb3cc')} left center/22px no-repeat}}
 .blk-sheet::after{{content:"";position:absolute;right:28px;top:-14px;width:28px;height:26px;background:var(--night) {ico('scissors', '#bdb3cc')} center/22px no-repeat}}
 article .blk-sheet h2{{font-size:1.3rem;margin:1.3em 0 .3em}}
@@ -260,7 +260,7 @@ border:1px solid rgba(255,255,255,.1);border-radius:18px;color:#fff;font-size:1.
 .where.tiles li:nth-child(5) a{{--t1:#2a1520;--t2:#5a2633}}.where.tiles li:nth-child(6) a{{--t1:#1a2e48;--t2:#4b5068}}
 @media (hover:hover) and (pointer:fine){{.where.tiles a:hover{{border-color:var(--acc)}}}}
 .more .where{{grid-template-columns:1fr 1fr}}
-.more .where a{{min-height:64px;padding:10px 12px;font-size:1.1rem;line-height:1.28;border-radius:14px;background:linear-gradient(165deg,#2a2440,#1a1527)}}
+.more .where a{{min-height:64px;padding:10px 12px;font-size:1.1rem;line-height:1.28;border-radius:12px;background:linear-gradient(165deg,#2a2440,#1a1527)}}
 """
 
 # The Weighing's own fixes on top of the inherited skin: long sister-book titles and printable blank lines must wrap on phones
@@ -428,7 +428,7 @@ def frame(*, title, desc, url, ld, body, part, robots=None, og_type="article", e
     body = a11y(body)
     return ("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n" + head +
-            f'<meta name="theme-color" content="{s1}">\n'
+            f'<meta name="theme-color" content="#111214">\n'
             f'<link rel="preload" href="{BASE}/f/publicsans-var.woff2" as="font" type="font/woff2" crossorigin>\n'
             f'<link rel="preload" href="{BASE}/f/bricolage-500-800.woff2" as="font" type="font/woff2" crossorigin>\n'
             "<script>document.documentElement.className+=' js'</script>\n"

@@ -42,7 +42,7 @@ ul.sort{list-style:none;padding-left:0}
 .sort li.batch-hidden{display:none}
 .sort-more{margin:8px 0 0;min-height:44px;padding:0 18px;border:0;border-radius:0;background:var(--acc);color:#111;font:800 1rem/1 var(--body);cursor:pointer}
 /* contents: movement cards (script wraps each movement in <details>) */
-.path>li>details{border-top:3px solid var(--fg);padding:18px 0}
+.path>li>details{border-top:2px solid var(--fg);padding:18px 0}
 .path>li>details>summary{display:grid;grid-template-columns:1fr auto;gap:6px;cursor:pointer;list-style:none;font:800 1.6rem/1.05 var(--disp);letter-spacing:-.02em}
 .path>li>details>summary::-webkit-details-marker{display:none}
 .path>li>details>summary small{grid-column:1/-1;color:var(--acc)}
@@ -112,8 +112,23 @@ article .blk-gradient li::before{opacity:calc(.5 + var(--i,0) * .083)}
 .cover .cta a:hover,.cover .cta a:focus-visible{background:#fff}
 .sky .cover img{width:min(40vw,170px)}
 /* labels that tell you what to do are the most visible text in their box */
-article .blk:not(.blk-tool):not(.blk-warn) .blk-k{font:800 .8rem/1.3 var(--body);text-transform:uppercase;letter-spacing:.07em;color:var(--acc);margin:0 0 8px}
+article .blk:not(.blk-tool):not(.blk-warn) .blk-k{font:800 1rem/1.3 var(--body);letter-spacing:0;color:var(--acc);margin:0 0 8px}
 /* tables on phones keep readable columns and scroll sideways */
 .tbl table{min-width:34rem}
 /* print: links black, no dark bands even with background graphics on */
 @media print{html,body{background:#fff!important;color:#000!important}.sky,.sky *{background:#fff!important;color:#000!important}.sky::before,.sky::after{display:none!important}a,a:visited{color:#000!important;text-decoration:underline!important}.kc{background:#fff!important}.nf-seal{display:none!important}}
+/* ===== skills pass 2026-11-30: impeccable detector, better-accessibility, refactoring-ui ===== */
+/* no thick accent edge on a rounded card; the action block keeps a left rule instead */
+article .blk-action{border-top:0;border-left:4px solid var(--acc);border-radius:6px}
+.path>li>details{border-radius:0}
+/* people who ask for more contrast or no transparency get an opaque header and firmer borders */
+@media (prefers-contrast:more){.bar{background:#111214}.kc,.blk-warn,.blk-check,.blk-tool{border-width:2px}.safe-tag{border-width:2px}:root{--fg2:#dcdcd6;--line:#6a6d72}}
+@media (prefers-reduced-transparency:reduce){.bar,.dock{background:#111214;-webkit-backdrop-filter:none;backdrop-filter:none}}
+/* forced colours (Windows high contrast): keep every box, badge, card and the ramp visible with system colours */
+@media (forced-colors:active){.kc,.blk-warn,.blk-check,.blk-tool,.blk-ask,.short,.safe-tag,.findhelp a,.cover .cta a,.bar a.b,.bar button,.dock a,.dock button{border:2px solid CanvasText;forced-color-adjust:none;background:Canvas;color:CanvasText}
+ .findhelp a,.cover .cta a{background:ButtonFace;color:ButtonText}
+ article .blk-gradient li::before{background:Highlight;opacity:1}.sky .cover h1::after,body:has(.kc-grid) .sky h1::after{background:Highlight;forced-color-adjust:none}
+ a:focus-visible,button:focus-visible{outline:3px solid Highlight}}
+/* web-design-guidelines: no double-tap zoom delay on controls, tap highlight chosen on purpose */
+a,button,summary,label,input,select,textarea,[role=button]{touch-action:manipulation}
+html{-webkit-tap-highlight-color:rgba(255,210,63,.18)}
