@@ -120,7 +120,7 @@ He tells her plainly, at the kitchen table. She's hurt, then asks, "Is this abou
 
 She goes quiet. Then: "I thought you found it funny."
 
-In March her firm has its spring dinner. She hasn't said whether she'll tell the story. He hasn't said whether he's coming. They're both being very casual about the calendar.
+In March her firm has its spring dinner. She hasn't said whether she'll tell the story. He hasn't said whether he's coming. Neither of them has mentioned the calendar.
 :::
 
 ## Welded or separate
@@ -147,7 +147,7 @@ Sometimes the first sentence never fills in, however long you wait, because nobo
 title: When you can’t ever know
 question: How do I get closure when I'll never know the truth about what happened?
 seo: How to get closure when you'll never know the truth
-short: When you'll never know the truth, because the person is gone, would lie, or the only record is memory, closure comes from settling your own position instead. Say "I don't know, and here's how I'm going to live anyway," then write down what you'll stop checking and which explanation you'll act on. Reopen it if real news arrives.
+short: When you'll never know the truth, because the person is gone, would lie, or the only record is memory, closure comes from settling your own position instead. Say "I don't know, and here's how I'm going to live anyway," then write down what you'll stop searching for and which explanation you'll act on. Reopen it if real news arrives.
 ---
 Suppose the answer arrived tonight. An envelope on the doormat: *Yes, he meant it.* Or *No, she never did.* What would you do differently tomorrow?
 
@@ -243,7 +243,7 @@ Yes. An apology can help, but it's one possible ingredient, and the one you cont
 ::: scene
 *Made up, but you've met these people.*
 
-Bianca's ex-husband moved to Valencia two years ago and blocked everyone, including their dog's vet. She still doesn't know when the affair started. Year two of the marriage, or year nine?
+Bianca's ex-husband moved away two years ago and blocked everyone who might know. She still doesn't know when the affair started. Year two of the marriage, or year nine?
 
 She checks his sister's social media about twice a week, and she's asked three mutual friends, one of them twice.
 
@@ -315,7 +315,7 @@ This is a track record after it has had time to fill in. Five calls, one person,
 ::: compare One year of calls
 | The call | How sure | What would show me wrong | What happened |
 |---|---|---|---|
-| My new manager is setting me up to fail. | 80% | She credits my work in front of the directors. | She did, twice. She's curt with everyone. **Wrong, ran hot.** |
+| My new manager is setting me up to fail. | 80% | She credits my work in front of the directors. | She did, twice, and no setting-up came. **Wrong, ran hot.** |
 | My brother's new girlfriend is cutting him off from us. | 60% | He keeps coming to our Sunday games all summer. | He stopped in June and missed our mother's birthday. Then he called me, upset. **Right.** |
 | My roommate eats my food to wind me up. | 70% | It stops once I label the shelves. | It stopped. He'd thought the top shelf was shared. **Wrong, ran hot.** |
 | The charming guy from climbing is just friendly. | 90% | He gets odd when I turn down a drink. | He sulked, then told people I'd led him on. **Wrong, ran soft.** |
@@ -326,7 +326,7 @@ Now read down the last column, because that's where the tilt lives. This person 
 
 ## What you may find
 
-After ten entries, a direction may appear. Many people have one, and few know theirs before they measure. Finding yours can sting, because every entry behind it was a real moment when you were trying to protect yourself or someone you loved with what you knew then. The tilt is what your caution learned along the way, and it can be adjusted without anyone being blamed.
+After ten entries, a direction may appear, though ten is a small sample. Many people have one, and few know theirs before they measure. Finding yours can sting, because every entry behind it was a real moment when you were trying to protect yourself or someone you loved with what you knew then. The tilt is what your caution learned along the way, and it can be adjusted without anyone being blamed.
 
 - *I run hot on people who remind me of my father.*
 - *I'm consistently too generous to people who are charming to me.*
@@ -380,7 +380,7 @@ Then the pattern. Three entries about charming men, all marked "fine, just frien
 
 In November she met Dave at a friend's birthday. He was funny, attentive, and asked for her number before the cake came out. Her gut said 85%, lovely.
 
-She wrote it down, adjusted a little for charm, and picked the first no as the test.
+She wrote it down, adjusted a little for charm, and, with nothing frightening in the way, picked the first no as the test.
 :::
 
 ## The floor
@@ -402,7 +402,7 @@ When you read your entries back, look hard at the ones marked 95 or 100. Feeling
 title: Certainty is the tell
 question: Why am I suddenly so sure about everything? Am I seeing clearly, or being pulled into something new?
 seo: Is it paranoia if you're right? Certainty as a red flag
-short: Certainty as a tell means treating a total sense of clarity as a warning sign. It isn't paranoia, and you're probably right about what you escaped. But people who've just left one controlling belief system are prime recruits for the next. So check the shape: does it explain everything, survive every fact, punish doubt, and grow surer without new evidence?
+short: Certainty as a tell means treating total clarity as a warning sign. It isn't paranoia, and you're probably right about what you escaped. But people who've just left one controlling belief system are prime recruits for the next. Ask the shape of the explanation: does it explain everything, survive every fact, punish doubt, split the world clean, and grow surer faster than the evidence?
 ---
 This catches people who've just done everything right. If that's you, the clarity you feel was earned the hard way, and nobody is asking you to give it up, only to look at what it is holding.
 
@@ -533,7 +533,7 @@ Slowing down applies to beliefs about the world and to frameworks that explain e
 :::
 
 ::: try Try it in five minutes
-Pick the belief you've grown most certain of in the last six months, about a person, a group or the world. Write it at the top of a page, where only you can reach it, and run the five points: explains everything, can't be wrong, doubt costs, clean split, certainty outrunning evidence. Score it out of five. If it scores three or more, find one person who disagrees and ask for their best case.
+Pick the belief you've grown most certain of in the last six months, about a person, a group or the world. Write it at the top of a page, where only you can reach it, and run the five points: explains everything, can't be wrong, doubt costs, clean split, certainty outrunning evidence. Score it out of five. If it scores three or more, find one person you trust who disagrees and ask for their best case.
 :::
 
 Two of the most popular funnels in this whole subject are "people never change" and "he's changed completely." The next chapter checks both against a calendar: [Can people change?](ch:can-people-change)

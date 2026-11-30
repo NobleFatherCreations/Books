@@ -416,11 +416,11 @@ A lot of lies, and a lot more imagined ones, arrive by text. [Reading a text mes
 - Bond, C. F., Jr., & DePaulo, B. M. (2006). Accuracy of deception judgments. *Personality and Social Psychology Review*, 10(3), 214–234. https://pubmed.ncbi.nlm.nih.gov/16859438/
 - DePaulo, B. M., Lindsay, J. J., Malone, B. E., Muhlenbruck, L., Charlton, K., & Cooper, H. (2003). Cues to deception. *Psychological Bulletin*, 129(1), 74–118. https://pubmed.ncbi.nlm.nih.gov/12555795/
 - The Global Deception Research Team. (2006). A world of lies. *Journal of Cross-Cultural Psychology*, 37(1), 60–74. https://doi.org/10.1177/0022022105282295
-- Hancock, J. T., Thom-Santelli, J., & Ritchie, T. (2004). Deception and design: The impact of communication technology on lying behavior. *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2004)*, 129–134. ACM.
-- Park, H. S., Levine, T. R., McCornack, S. A., Morrison, K., & Ferrara, M. (2002). How people really detect lies. *Communication Monographs*, 69, 144–157.
+- Hancock, J. T., Thom-Santelli, J., & Ritchie, T. (2004). Deception and design: The impact of communication technology on lying behavior. *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2004)*, 129–134. ACM. https://doi.org/10.1145/985692.985709
+- Park, H. S., Levine, T. R., McCornack, S. A., Morrison, K., & Ferrara, M. (2002). How people really detect lies. *Communication Monographs*, 69, 144–157. https://doi.org/10.1080/714041710
 - Serota, K. B., Levine, T. R., & Boster, F. J. (2010). The prevalence of lying in America: Three studies of self-reported lies. *Human Communication Research*, 36, 2–25. https://doi.org/10.1111/j.1468-2958.2009.01366.x
 - Vrij, A., Granhag, P. A., Mann, S., & Leal, S. (2011). Outsmarting the liars: Toward a cognitive lie detection approach. *Current Directions in Psychological Science*, 20(1), 28–32. https://doi.org/10.1177/0963721410391245
-- Vrij, A., Leal, S., Granhag, P. A., Mann, S., Fisher, R. P., Hillman, J., & Sperry, K. (2009). Outsmarting the liars: The benefit of asking unanticipated questions. *Law and Human Behavior*, 33, 159–166.
+- Vrij, A., Leal, S., Granhag, P. A., Mann, S., Fisher, R. P., Hillman, J., & Sperry, K. (2009). Outsmarting the liars: The benefit of asking unanticipated questions. *Law and Human Behavior*, 33, 159–166. https://doi.org/10.1007/s10979-008-9143-y
 - Vrij, A., Mann, S. A., Fisher, R. P., Leal, S., Milne, R., & Bull, R. (2008). Increasing cognitive load to facilitate lie detection: The benefit of recalling an event in reverse order. *Law and Human Behavior*, 32(3), 253–265. https://doi.org/10.1007/s10979-007-9103-y
 - Wiseman, R., Watt, C., ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. (2012). The eyes don't have it: Lie detection and neuro-linguistic programming. *PLoS ONE*, 7(7), e40259. https://doi.org/10.1371/journal.pone.0040259
 
@@ -589,5 +589,5 @@ A crop can make a message mean almost anything: [Screenshots and what they leave
 
 ## Sources
 
-- Hancock, J., Birnholtz, J., Bazarova, N., Guillory, J., Perlin, J., & Amos, B. (2009). Butler lies: Awareness, deception, and design. *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2009)*, 517–526. ACM.
-- Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? *Journal of Personality and Social Psychology*, 89, 925–936. https://pubmed.ncbi.nlm.nih.gov/16393025/
+- Hancock, J., Birnholtz, J., Bazarova, N., Guillory, J., Perlin, J., & Amos, B. (2009). Butler lies: Awareness, deception, and design. *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2009)*, 517–526. ACM. https://doi.org/10.1145/1518701.1518782
+- Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? *Journal of Personality and Social Psychology*, 89, 925–936. https://pubmed.ncbi.nlm.nih.gov/16393025/ https://doi.org/10.1037/0022-3514.89.6.925

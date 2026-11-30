@@ -2,7 +2,7 @@
 title: Weighing someone new
 question: Is this new person just keen, or is this love bombing?
 seo: Love bombing or genuine interest? Weighing someone new
-short: In the first months you have almost no record, so don't try to weigh the whole person. Weigh the pace, and what happens to it when you slow things down. Genuine interest can be fast and still lets you set the speed. Love bombing is fast and needs you to keep up. Slow it one notch and watch.
+short: In the first months you have almost no record, so don't try to weigh the whole person. Weigh the pace, and what happens to it when you slow things down. Genuine interest can be fast and still lets you set the speed. Love bombing is fast and needs you to keep up. Slow it one notch and see what happens.
 ---
 Week three. They know your coffee order. They've met your dog on video. They've named the cottage you'll rent in March, and the dog is invited.
 
@@ -36,7 +36,7 @@ Ask yourself: have I actually pressed the brake yet, or only worried about it at
 | The future | Next weekend, maybe a gig next month | Moving in, holidays, children, all before you've seen their kitchen |
 | When you slow it down | "Fair enough." Still there next week | Hurt, a speech, ten messages, or bigger gestures |
 | Gifts and favours | Easy to say no to, nothing owed | Arrive with a weight attached, and come up later |
-| Your friends and plans | Wants to meet them. Fine when you're busy | Wants you to themselves, or charms your friends like it's a campaign |
+| Your friends and plans | Wants to meet them. Fine when you're busy | Wants you to themselves, or wins your friends over before you've decided |
 | Month three | Warmth settles into something ordinary | Warmth turns conditional, on when you comply and off when you don't |
 :::
 
@@ -198,7 +198,7 @@ Weigh it with [Difference is not malice](ch:difference-is-not-malice). She has n
 
 ## Chair five: you
 
-You arrived with a script. You're braced for your mother before she's said anything, and you snapped at your dad about the gravy. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you. If you have ever driven home convinced you were the unreasonable one, that conviction was most likely learned in this house.
+You arrived with a script. You're braced for your mother before she's said anything, and you snapped at your dad about the gravy. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you. If you have ever driven home convinced you were the unreasonable one, that conviction may well have been learned in this house.
 
 That doesn't cancel anything above. Your mother's prices are real. But [Your detector has a history](ch:your-detector-has-a-history), and this is the room it was built in, so check it here, except that fear of what they'd actually do is information, not history.
 
@@ -263,7 +263,7 @@ On Monday her mother texts that she "didn't realise the money bought so little."
 
 A text, a call, an entry and a schedule within five days of a no is a price. The Decoder files it under [financial control](/playbook/financial-control) and [favour debt](/playbook/favor-debt).
 
-Kerry changes the locks first. Then she calls a free debt advice service and writes to her mother with a repayment schedule she can keep.
+Kerry asks for the key back, in writing. Then she calls a free debt advice service and writes to her mother with a repayment schedule she can keep.
 :::
 
 ## If home isn't safe
@@ -355,7 +355,7 @@ Use the same two rulers as anywhere else: does your reaction match the event, an
 
 Priti's manager double-books meetings, forgets what he asked for on Monday, and once sent the whole team a spreadsheet called "FINAL final v3 USE THIS ONE". When Priti told him she couldn't take on the new client, he sighed, said "ugh, fine", and gave it to someone else. Nothing changed on her schedule. Her next review was late, vague and fair.
 
-Priti's lines 1 and 2 score low, and her lines 4 to 6 are fine. She has a bad boss, and a decision to make about whether to stay. She doesn't need a lawyer.
+Priti's lines 1 and 2 score low, and her lines 4 to 6 are fine. She has a bad boss, and a decision to make about whether to stay.
 
 ## Fill in the review
 
@@ -409,13 +409,13 @@ A boss pays you, so the power is easy to see. A friend doesn't, which makes thei
 
 ## Sources
 
-- Tepper, B. J. (2000). Consequences of abusive supervision. *Academy of Management Journal*, 43(2), 178–190.
+- Tepper, B. J. (2000). Consequences of abusive supervision. *Academy of Management Journal*, 43(2), 178–190. https://doi.org/10.2307/1556375
 
 === weighing-a-friend
 title: Weighing a friend
 question: Is my friend just going through a hard time, or are they using me?
 seo: One-sided friendship or a hard season? How to tell
-short: Every friendship runs a ledger of give and take. In a hard season it tips one way for a while, and that's what friends are for. A one-sided friendship is a ledger that never tips back, even when their life is fine. Look at two seasons of the friendship, then ask for something small back and watch.
+short: Every friendship runs a ledger of give and take. In a hard season it tips one way for a while, and that's what friends are for. A one-sided friendship is a ledger that never tips back, even when their life is fine. Look at two seasons of the friendship, then ask for something small back and notice what happens.
 ---
 Your friend has called you every night for six weeks.
 
@@ -449,7 +449,7 @@ Ask yourself: when my life was the hard one, did they show up?
 ## Hard season or using?
 
 ::: compare The two ledgers
-| | A hard season | Using |
+| | A hard season | One-sided |
 |---|---|---|
 | The cause | You can name it: a death, a breakup, illness, a job lost, a new baby | Always a crisis. A new one arrives as the last one ends |
 | They know | "Sorry, I'm all me at the moment" | It doesn't occur to them, or it's your job |
@@ -464,17 +464,17 @@ Some people only call when they need a ride to the airport. That's a taxi servic
 
 One caution before you use the right-hand column. A run of crises can also mean someone is ill, disabled, caring for someone, or being hurt. That isn't using, however many times it comes back. If you suspect it, the warning below comes first.
 
-A friend who's using you can borrow "seasons end" to buy another year ("I'm just in a hard season"), but a season has a cause and an end you can see coming, and season two shows the rest. If you're auditing a grieving friend three weeks after the funeral, stop. And if anyone uses this chapter to make you feel your limits are cruel, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+A one-sided friend can borrow "seasons end" to buy another year ("I'm just in a hard season"), but a season has a cause and an end you can see coming, and season two shows the rest. If you're auditing a grieving friend three weeks after the funeral, stop. And if anyone uses this chapter to make you feel your limits are cruel, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
-The using column has Pattern Decoder pages. The friend who drains you and gives nothing back is [emotional parasitism](/playbook/emotional-parasitism). Wearing out everyone around them, one helper at a time, is [support system exhaustion](/playbook/support-system-exhaustion). Turning your news into a contest about who has it worse is [competitive victimhood](/playbook/competitive-victimhood). And the favour from three years ago that keeps getting cashed is [favour debt](/playbook/favor-debt).
+The right-hand column has Pattern Decoder pages. The friend who drains you and gives nothing back is [emotional parasitism](/playbook/emotional-parasitism). Wearing out everyone around them, one helper at a time, is [support system exhaustion](/playbook/support-system-exhaustion). Turning your news into a contest about who has it worse is [competitive victimhood](/playbook/competitive-victimhood). And the favour from three years ago that keeps getting cashed is [favour debt](/playbook/favor-debt).
 
 ## Ask for something small back
 
 The friend version of [the cost of "no"](ch:the-cost-of-no) has two halves.
 
-**Say a small no.** "I can't do tonight, I'm wiped." A friend in a hard season is disappointed and finds another way through the evening. A user makes you pay for it: coldness, a guilt speech, or a message to someone else about how you've changed.
+**Say a small no.** "I can't do tonight, I'm wiped." A friend in a hard season is disappointed and finds another way through the evening. A one-sided friend makes you pay for it: coldness, a guilt speech, or a message to someone else about how you've changed.
 
-**Ask for a small thing.** "Can you come with me to look at an apartment on Saturday?" A friend in a hard season says yes, or says "I can't this week, but I owe you," and means it. A user is suddenly busy, every time.
+**Ask for a small thing.** "Can you come with me to look at an apartment on Saturday?" A friend in a hard season says yes, or says "I can't this week, but I owe you," and means it. They're suddenly busy, every time. Skip this half if they're in a crisis right now.
 
 Neither half needs a confrontation. Life provides both within two weeks.
 
@@ -524,11 +524,11 @@ Maureen talks for two hours about her grandson's driving test.
 
 ## Season or pattern?
 
-Before you scroll up: a hard season, or using?
+Before you scroll up: a hard season, or one-sided?
 
 ::: sort
 - When your relationship ended, she turned up with soup and stayed until midnight. || Season two, in her favour. Put it in the ledger.
-- He only gets in touch when he needs the van, and he's been fine for two years. || Using, or close to it. The ledger never tips back.
+- He only gets in touch when he needs the van, and he's been fine for two years. || Maybe one-sided, but two facts aren't a ledger. Draw season two before you decide.
 - Your friend has called every night for a month and you're starting to resent it. What do you ask yourself? || When my life was the hard one, did they show up?
 - He's been grieving for eight months and you're starting to feel tired. || Still a season. Grief runs on its own clock. Say what you can give, and keep giving that.
 - You said you couldn't talk tonight and she told your group chat you've "gone cold on her." || The cost of no. Notice whether it happens again.

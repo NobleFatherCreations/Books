@@ -239,7 +239,7 @@ Sometimes ten minutes gives you neither specifics nor quiet, only a loop of what
 
 ## Sources
 
-- Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. *American Psychologist*, 64(6), 515–526.
+- Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. *American Psychologist*, 64(6), 515–526. https://doi.org/10.1037/a0016755
 
 === gut-feeling-or-anxiety
 title: Gut feeling or anxiety
@@ -662,7 +662,7 @@ Biases bend a judgement. Sometimes the whole investigation exists for a differen
 
 - Arntz, A., Rauner, M., & van den Hout, M. (1995). "If I feel anxious, there must be danger": Ex-consequentia reasoning in inferring danger in anxiety disorders. *Behaviour Research and Therapy*, 33(8), 917–925. https://doi.org/10.1016/0005-7967(95)00032-S
 - Baumeister, R. F., Bratslavsky, E., Finkenauer, C., & Vohs, K. D. (2001). Bad is stronger than good. *Review of General Psychology*, 5(4), 323–370. https://doi.org/10.1037/1089-2680.5.4.323
-- Dodge, K. A. (1980). Social cognition and children's aggressive behavior. *Child Development*, 51(1), 162–170.
+- Dodge, K. A. (1980). Social cognition and children's aggressive behavior. *Child Development*, 51(1), 162–170. https://doi.org/10.2307/1129603
 - Downey, G., & Feldman, S. I. (1996). Implications of rejection sensitivity for intimate relationships. *Journal of Personality and Social Psychology*, 70(6), 1327–1343. https://doi.org/10.1037/0022-3514.70.6.1327
 - Fischhoff, B. (1975). Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. *Journal of Experimental Psychology: Human Perception and Performance*, 1(3), 288–299. https://doi.org/10.1037/0096-1523.1.3.288
 - Kunda, Z. (1990). The case for motivated reasoning. *Psychological Bulletin*, 108(3), 480–498. https://doi.org/10.1037/0033-2909.108.3.480

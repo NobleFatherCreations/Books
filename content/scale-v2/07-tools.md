@@ -2,7 +2,7 @@
 title: The 60-second weigh
 question: Is there a quick way to work out whether what's happening is manipulation?
 seo: How to tell if you're being manipulated: the 60-second weigh
-short: How to tell if you're being manipulated, in about a minute, on one screen. Check for danger first, and if it's there, stop and act. Then use the book's nine tools: the dial, the evidence ladder, three explanations, the aftermath check, the safe-to-find-out check, the one-sentence check, the cost of refusing, the dashcam and the track record. End with two sentences kept apart.
+short: How to tell if you're being manipulated, in about a minute, on one screen: a way to weigh it, not a verdict. Check for danger first, and if it's there, stop and act. Then use the book's nine tools: the dial, the evidence ladder, three explanations, the aftermath check, the safe-to-find-out check, the one-sentence check, the cost of refusing, the dashcam and the track record. End with two sentences kept apart.
 ---
 The whole book, small enough for a pocket. Run it in order. Each tool has a chapter behind it, and [the kit](ch:field-card) puts all nine on one page.
 
@@ -226,11 +226,11 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Should I trust my gut about someone?** As a first reading, yes. As a verdict, no. Give it ten minutes and a pen, and write only what a camera would have caught. Specific camera facts that repeat, including what you've stopped doing or saying, mean a sensor reading worth weighing. Nothing but atmosphere means a smoke alarm: be careful and tell one person you trust. A feeling you can't explain isn't false, and you never need your gut to be right before you protect yourself. [Read more](ch:the-gut-sensor-or-smoke-alarm)
 
-**Is it my gut feeling or anxiety?** Feed it one fact and watch. A gut feeling settles, or sharpens into a better question. Anxiety swallows the fact and asks for another. If reassurance wears off within the hour, that's the giveaway. Having anxiety doesn't make you wrong about the person. It makes the interrogation unreliable. [Read more](ch:gut-feeling-or-anxiety)
+**Is it my gut feeling or anxiety?** Feed it one fact, safely, and notice what happens. A gut feeling settles, or sharpens into a better question. Anxiety swallows the fact and asks for another. If reassurance wears off within the hour, that's the giveaway. Having anxiety doesn't make you wrong about the person. It makes the interrogation unreliable. [Read more](ch:gut-feeling-or-anxiety)
 
 **Is it anxiety or manipulation?** Often both, feeding each other, so skip diagnosing your nerves. Look at what the other person did, in dated specifics, and whether it repeats. Their behaviour can answer the question. Your pulse can't, though a body afraid of them is reason enough to act. [Read more](ch:gut-feeling-or-anxiety)
 
-**Why do I see manipulation everywhere now?** The tactic names are built from ordinary behaviour, so once you know them nearly everything resembles one. Resemblance is cheap and proves little. The skill that comes next is asking whether the tactic is the best explanation for what happened. [Read more](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)
+**Why do I see manipulation everywhere now?** The tactic names are built from ordinary behaviour, so once you know them nearly everything resembles one. Resemblance is cheap and proves little. The skill that comes next is asking whether the tactic is the best explanation for what happened. If one person has actually frightened you, that isn't resemblance. [Read more](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)
 
 **How do I stop seeing red flags everywhere after a toxic relationship?** Don't fight the alarm, because it's still set for the room you left. Log what sets it off, name the specifics, check which room you're in, and test small trusts over weeks. Keep yours at full volume for the ex. [Read more](ch:weighing-after-youve-left)
 
@@ -254,7 +254,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Is my boss bad or toxic?** Score them on six lines, with examples. Weak clarity, consistency or credit is bad management, and it lands on the whole team. Trouble that lands on your nos, your concerns or your way out is coercion, and it calls for records and advice. [Read more](ch:weighing-a-boss)
 
-**Is my friend using me?** Compare two seasons, not one. In a hard season the giving tips one way for a reason you can name, and small returns still turn up. Using tips one way even when their life is fine. A run of crises can also mean illness or abuse, which isn't using. Ask for something small and see what comes back. [Read more](ch:weighing-a-friend)
+**Is my friend using me?** Compare two seasons, not one. In a hard season the giving tips one way for a reason you can name, and small returns still turn up. A one-sided friendship tips one way even when their life is fine. A run of crises can also mean illness or abuse, which isn't that. Ask for something small and notice what comes back, unless they're in a crisis right now. [Read more](ch:weighing-a-friend)
 
 **What does a healthy relationship actually look like?** Messier than most people think: arguments, defensiveness, problems that never get solved. What sets it apart is the aftermath. Things can be named, repair happens, a no is survivable, and nobody's freedom is shrinking. AFTERMATH CHECK is that baseline. [Read more](ch:the-reference-sample)
 
@@ -264,9 +264,9 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **Can you tell if someone is lying over text?** Not from tone, punctuation or reply speed. Content helps: an easy question answered vaguely, a different question answered, core facts that drift between messages. A thread is a record, so scroll up and compare it with what you can confirm. [Read more](ch:reading-a-text-message)
 
-**What does this text mean?** Less than it feels like. A text drops the face, voice and timing, so an anxious reader fills the gap with the worst guess. In one set of studies people read written tone right about 56% of the time while feeling 90% sure. Write three readings, then ask what you'd need to know to choose. [Read more](ch:reading-a-text-message)
+**What does this text mean?** Less than it feels like. A text drops the face, voice and timing, so an anxious reader fills the gap with the worst guess. In one set of studies people read written tone right about 56% of the time while feeling 90% sure. Write three readings, then ask what you'd need to know to choose. If the sender frightens you, the text isn't the question. [Read more](ch:reading-a-text-message)
 
-**Is it gaslighting or do we just remember it differently?** Memory rebuilds itself each time, so two honest people can recall one evening two ways. That's occasional, cuts both ways and welcomes a check. Gaslighting is a pattern: the corrections always favour one person, your mind becomes the subject instead of your memory, and your records become the problem. [Read more](ch:i-dont-remember-it-that-way)
+**Is it gaslighting or do we just remember it differently?** Memory rebuilds itself each time, so two honest people can recall one evening two ways. That's occasional, cuts both ways and can survive a look at the record. Gaslighting is a pattern: the corrections always favour one person, your mind becomes the subject instead of your memory, and your records become the problem. [Read more](ch:i-dont-remember-it-that-way)
 
 **How do I know if it's a pattern?** Fill in four blanks: how often, over how long, whether it's getting worse, and what changed when you named it. Count it, don't only feel it. The last answer usually decides. Some acts need no pattern at all: violence, sexual coercion, harm to a child, or a deception that changed your life. [Read more](ch:one-thing-is-not-a-pattern)
 
@@ -276,7 +276,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **How do I bring something up and tell if they're manipulating me?** Say the act and its effect in one sentence, with no diagnosis and no guess at motive, then stop talking. Notice whether the subject stays on what they did or moves onto you. Run SAFE TO FIND OUT? first, and only go ahead if it's safe. Weeks later, see whether the subject can be raised again. [Read more](ch:the-naming-test)
 
-**Is getting defensive a sign of guilt?** Not on its own. What matters is whether they come back to the subject, even grumpily and an hour later. Defensive and engaged is normal. Smooth and never engaged is the one to watch. Either way, if raising it has cost you before, that matters more. [Read more](ch:the-naming-test)
+**Is getting defensive a sign of guilt?** Not on its own. What matters is whether they come back to the subject, even grumpily and an hour later. Defensive and engaged is normal. Calm and never engaged is the one to look at twice. Either way, if raising it has cost you before, that matters more. [Read more](ch:the-naming-test)
 
 **How do I know if an apology is real?** A real apology names the specific act, carries no conditions or counter-charges, and asks for nothing back. Then the behaviour changes and stays changed. Fakes copy the words: "sorry you feel that way", the tearful reset, the apology that ends with you comforting them. Look again in six weeks. [Read more](ch:repair-and-apologys-counterfeit)
 
@@ -292,7 +292,7 @@ Each answer is the short version, and the chapter behind it has the long one. If
 
 **How do I stop second-guessing myself?** Keep a record instead of arguing in your head. TRACK RECORD: write each call privately, how sure you are and what would show you wrong, before you know how it ends. Add what happened months later. After ten entries your record may show a tilt, where you run hot and where you run soft, and whether your doubt is earned. [Read more](ch:scoring-your-own-past-calls)
 
-**Is it paranoia if you're right?** Being right once doesn't make the method sound. Check the shape: it explains everything, nothing could prove it wrong, doubt costs you, and certainty climbs faster than evidence. That's a funnel. A fear built on what someone actually did is not. You're probably right about what you escaped. [Read more](ch:certainty-is-the-tell)
+**Is it paranoia if you're right?** Being right once doesn't make the method sound. Ask what shape it has: it explains everything, nothing could prove it wrong, doubt costs you, the world splits clean, and certainty climbs faster than evidence. That's a funnel. A fear built on what someone actually did is not. You're probably right about what you escaped. [Read more](ch:certainty-is-the-tell)
 
 **How do you get closure when you'll never know the truth?** Settle your position instead of the question. Say "I don't know, and here's how I'm going to live anyway." Then make it behaviour: what you'll stop checking, who you'll stop asking, which explanation you'll act on. This is for questions nobody can answer, never one a partner could just answer. Reopen it only if real news arrives. [Read more](ch:when-you-cant-ever-know)
 
@@ -314,7 +314,7 @@ Plain definitions, as this book uses the words. The nine tools are here too, in 
 
 **Attribution error.** Explaining someone else's behaviour by their character, and your own by the situation. "He's late because he's selfish. I'm late because of traffic." [The biases in everyone](ch:the-biases-in-everyone)
 
-**Audience test.** Comparing how someone behaves with you, with others, in public and in private. Worse only with you, and only unwatched, is targeting. [Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)
+**Audience test.** Comparing how someone behaves with you, with others, in public and in private. Worse only with you, and only unwatched, is a sign of targeting, not proof of it. [Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)
 
 **Base rate.** How often something is true before you know anything about the particular case. Your evidence has to drag a suspicion up from that number. [Most people, most days](ch:most-people-most-days)
 
@@ -424,13 +424,13 @@ Plain definitions, as this book uses the words. The nine tools are here too, in 
 
 **Weaponised therapy-speak.** Using psychological terms to win, end or dodge a conversation instead of describing what happened. If it can't be said in plain words, it's a label and not a finding. [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon) · Decoder: [Weaponized therapy-speak](/playbook/weaponized-therapy-speak)
 
-**Windows and walls.** Windows are reversible decisions you can open when you're only leaning that way. Walls stay knocked through, so they deserve more evidence, more preparation, or both. [Assessment is not decision](ch:assessment-is-not-decision)
+**Windows and walls.** Windows are reversible decisions you can open when you're only leaning that way. Walls stay knocked through, so they deserve more evidence, more preparation, or both. If a step could put you in danger, plan it with a domestic abuse service first. [Assessment is not decision](ch:assessment-is-not-decision)
 
 === weighing-sheet
 title: The weighing sheet
 question: Is there a worksheet to help me think through whether someone is manipulating me?
 seo: Is it manipulation? A printable worksheet to weigh it
-short: A printable worksheet that walks one situation in a relationship through the whole method: the danger check, the two-sided question, three explanations, the four pattern blanks, and two separate sentences for what you believe and what you'll do. Print it, fill it in by hand, and keep it somewhere private.
+short: A printable worksheet that walks one situation in a relationship through the whole method: the danger check, the two-sided question, three explanations, the four pattern blanks, and two separate sentences for what you believe and what you'll do. Print it only if you can keep it private, and fill it in by hand.
 ---
 One sheet per situation. Fill it in by hand, in daylight, somewhere private. If you live with someone who reads your things, keep it in your head instead, or use initials. Your safety outranks your paperwork. A line is allowed to stay blank until you know.
 
@@ -516,7 +516,7 @@ The "what happened" lines are EVIDENCE LADDER's bottom rungs: what a camera woul
 
 The line people skip is *what would tell them apart*. Write it anyway, because it turns a feeling into something you can find out, by asking, once the top block is clear, and never by spying: [The discipline of three explanations](ch:the-discipline-of-three-explanations). If any blank in the pattern section reads "constantly," count again ([One thing is not a pattern](ch:one-thing-is-not-a-pattern)).
 
-The last section never has to wait for the first sentence to reach certainty. You can be 40% sure and still decide to step back: [Assessment is not decision](ch:assessment-is-not-decision). If someone hands you this sheet and asks you to fill it in about them, that's [This book in the wrong hands](ch:this-book-in-the-wrong-hands), rule two. When you've reached a real call, copy it onto [Your track record sheet](ch:track-record-sheet).
+The last section never has to wait for the first sentence to reach certainty. You can be 40% sure and still decide to step back: [Assessment is not decision](ch:assessment-is-not-decision). If someone hands you this sheet and asks you to fill it in about them, that's [This book in the wrong hands](ch:this-book-in-the-wrong-hands), rule two. When you've reached a real call, copy it onto [Your track record sheet](ch:track-record-sheet). A printed form feels like a measurement. It isn't: it puts what you know on one page.
 
 === track-record-sheet
 title: Your track record sheet
@@ -684,7 +684,7 @@ If these chapters are making you slower and more apologetic instead of clearer, 
 
 **On grief.** [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis) names the problem and cannot solve it.
 
-**Across cultures it does not know.** The norms in [Difference is not malice](ch:difference-is-not-malice) are illustrative, and the book's own assumptions about directness, apology, and emotional expression are not neutral.
+**Across cultures it does not know.** The norms in [Difference is not malice](ch:difference-is-not-malice) are illustrative, and the book's own assumptions about directness, apology, and emotional expression are not neutral, whether a reader's norms come from another culture, another generation or a different way of reading people.
 
 **On institutions, at depth.** [Institutions weigh differently](ch:institutions-weigh-differently) is an introduction. The real instrument for that is The Sacred Divide and its records toolkit.
 

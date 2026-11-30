@@ -626,5 +626,5 @@ If the fear test pointed even partly at you, the honest next step is the mirror,
 
 - Harsey, S. J., Zurbriggen, E. L., & Freyd, J. J. (2017). Perpetrator responses to victim confrontation: DARVO and victim self-blame. *Journal of Aggression, Maltreatment & Trauma*, 26(6), 644–663. https://doi.org/10.1080/10926771.2017.1320777
 - Johnson, M. P. (2008). *A typology of domestic violence: Intimate terrorism, violent resistance, and situational couple violence*. Northeastern University Press.
-- National Domestic Violence Hotline (n.d.). *Should I go to couples therapy with my abusive partner?* https://www.thehotline.org/?p=1410
-- Swan, S. C., & Snow, D. L. (2002). A typology of women's use of violence in intimate relationships. *Violence Against Women*, 8(3), 286–319.
+- National Domestic Violence Hotline (n.d.). *Should I go to couples therapy with my abusive partner?* https://www.thehotline.org/resources/should-i-go-to-couples-therapy-with-my-abusive-partner/
+- Swan, S. C., & Snow, D. L. (2002). A typology of women's use of violence in intimate relationships. *Violence Against Women*, 8(3), 286–319. https://doi.org/10.1177/10778010222183071

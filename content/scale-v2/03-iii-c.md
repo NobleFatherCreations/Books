@@ -156,7 +156,7 @@ A record is the best answer to a memory fight, until it comes with the edges cut
 ## Sources
 
 - Bartlett, F. C. (1932). *Remembering: A Study in Experimental and Social Psychology*. Cambridge University Press. https://doi.org/10.1017/CBO9780511759185
-- Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. *Journal of Verbal Learning and Verbal Behavior*, 13(5), 585–589.
+- Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. *Journal of Verbal Learning and Verbal Behavior*, 13(5), 585–589. https://doi.org/10.1016/s0022-5371(74)80011-3
 - Talarico, J. M., & Rubin, D. C. (2003). Confidence, not consistency, characterizes flashbulb memories. *Psychological Science*, 14(5), 455–461. https://doi.org/10.1111/1467-9280.02453
 
 === screenshots-and-what-they-leave-out

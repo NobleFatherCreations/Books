@@ -55,7 +55,7 @@ Battered Women's Support Services in Canada makes the same point: abuse is a pat
 
 One question does a lot of the work. *Would I say the true thing in that room, knowing who drives me home?* If the answer is no, the counsellor is working from an edited script, and their opinion is an opinion about the edit.
 
-A careful couples counsellor sees each partner alone first, and asks directly about fear. If yours never did, the job sheet has a large blank on it. If you're afraid, start with help for you alone: an individual counsellor who knows this area, or the domestic abuse service where you live. [When you both say victim](ch:when-you-both-say-victim) has the fear test.
+A careful couples counsellor sees each partner alone first, and asks directly about fear. If yours never did, the job sheet has a large blank on it. If you're afraid, start with help for you alone: an individual counsellor who knows this area, or the domestic abuse service where you live. If refusing couples counselling isn't safe, tell that service before you answer. [When you both say victim](ch:when-you-both-say-victim) has the fear test.
 
 ### The diagnosis from a distance
 
@@ -73,7 +73,7 @@ Family court reports, welfare reports, custody evaluations: the names change by 
 
 Courts have missed abuse. In 2020 a panel commissioned by the Ministry of Justice in England and Wales, with Rosemary Hunter, Mandy Burton and Liz Trinder as its lead authors, gathered more than 1,200 responses.
 
-The evidence described domestic abuse being minimised in children's cases, and courts putting undue priority on contact with the other parent. Practice still varies by court, and by person.
+The evidence described domestic abuse being minimised in children's cases, and courts putting undue priority on contact with the other parent.
 If a report gets you wrong, the top rung of [What is evidence](ch:what-is-evidence) applies: records beat adjectives. Answer it through a lawyer, with dates and documents. [Family court, honestly](/longafter/family-court-honestly) in The Long After covers what helps.
 
 ## What a good expert sounds like
@@ -117,7 +117,7 @@ At home he says, "Even the counsellor thinks you're inflexible about money."
 
 Paula runs the six questions in her head. What did the counsellor see? Two people, one of them editing. What is she trained in? Her website says relationship work, mostly. Who is her client? The couple. What didn't she have? The receipts, the card, the two days.
 
-Paula contacts the domestic abuse service where she lives. They help her find a counsellor who knows coercive control, and she books a session on her own.
+Paula contacts the domestic abuse service where she lives. They help her find a counsellor who knows coercive control and a way to pay that Rohan won't see on a statement, and she books a session on her own.
 
 The new counsellor's first question is, "Is there anything you can't say in front of him?"
 
@@ -312,7 +312,7 @@ Sometimes the friend at the table is you, a year after leaving, wondering why yo
 title: Weighing after you’ve left
 question: I left a controlling relationship and now I see red flags everywhere. How do I trust my own judgement again?
 seo: Seeing red flags everywhere after a toxic relationship
-short: Seeing red flags everywhere after a toxic or controlling relationship is normal, because your alarm is still set for the room you left. Don't switch it off, and don't obey every ring. Log what sets it off, name the specifics, check which room you're in and test small, over weeks. Keep it at full volume for the ex.
+short: Seeing red flags everywhere after a toxic or controlling relationship is normal, because your alarm is still set for the room you left. Don't switch it off, and don't obey every ring. Log what sets it off, name the specifics, ask which room you're in and notice small things, over weeks. Keep it at full volume for the ex.
 ---
 You got out. Your smoke alarm came with you, still set for the old kitchen.
 
@@ -398,7 +398,7 @@ Before you look: where does each alarm belong?
 - The alarm goes off and you can't tell why. What do you ask yourself? || Did they do something, or do they just remind me of someone who did?
 - "My ex's sister messaged: he's struggling and one call would help." || The ex's room. Full volume, whoever is carrying the message.
 - "My date got annoyed when I said I'd drive myself." || Behaviour. Log it, and notice what the next no costs.
-- "My new manager asked where I was at ten this morning." || Probably the wide room. Managers ask that. Notice whether she asks everyone.
+- "My new manager asked where I was at ten this morning." || Maybe the wide room: managers often ask that. Notice whether she asks everyone, and whether it keeps happening.
 :::
 
 ## The plan, used
@@ -703,7 +703,7 @@ Being able to say "I was wrong" in public is what makes the last skill in this b
 title: Trust as a skill you rebuild
 question: If I can never be certain about anyone, how am I supposed to trust people again?
 seo: How to trust again after being manipulated, step by step
-short: After being manipulated, you trust again the way everyone with good relationships already does: in steps. Extend small things you can afford to lose, watch what happens, then climb or step back. Watch three signals: can things be named, does repair happen, what does a no cost. Weighing won't stop you ever being wrong. It makes being wrong survivable.
+short: After being manipulated, you trust again the way people with good relationships do: in steps, with someone you've no reason to fear. Extend small things you can afford to lose, notice what happens, then climb or step back. Look for three signals: can things be named, does repair happen, what does a no cost. Weighing won't stop you being wrong. It makes being wrong survivable.
 ---
 Everyone who gets this far is carrying the same question.
 
