@@ -41,7 +41,7 @@ Most arguments about people happen on rung three, and that's why they never end.
 
 "You did that to embarrass me" is an inference about someone's intent. They can deny it all night, and there's no way to settle it, because neither of you can open their skull. "You told the story about my driving test twice in front of your boss" is an observation. It's much harder to deny, and if they do deny it, you've learned something more useful.
 
-You've almost certainly told someone they did something on purpose when they were just bad at it. That's usually hurt looking for a reason, because an explanation is easier to carry than a sting with no cause.
+You've almost certainly told someone they did something on purpose when they were just bad at it. That's often hurt looking for a reason, because an explanation is easier to carry than a sting with no cause.
 
 So when you raise something that is safe to raise, raise it from the highest rung you have. Say what happened. Keep the inference for later, or for yourself. Why intent is a trap in its own right is in [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap).
 
@@ -162,7 +162,7 @@ If what's escalating is threats, [intimidation](/playbook/intimidation) or anyth
 
 ## Blank four: what changed when you named it
 
-This is the decisive one. Nearly everything on the left of [the gradient](ch:the-gradient) improves, at least partly, once it's raised. People who didn't realise they were doing something mostly stop, or try to.
+This is usually the decisive one. Nearly everything on the left of [the gradient](ch:the-gradient) improves, at least partly, once it's raised. People who didn't realise they were doing something often stop, or try to.
 
 Behaviour that continues unchanged after being clearly named has told you what it is. So has behaviour that gets worse, that punishes you for naming it, or that answers with "that never happened" about something that did, which is where [gaslighting](/playbook/gaslighting) starts. [The naming test](ch:the-naming-test) is built entirely on this blank, and [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) comes first if naming it could cost you.
 
@@ -187,7 +187,7 @@ For how often, she goes back through her messages and finds nine comments in six
 
 For whether it's getting worse, it started as "You're wearing that?", by July Tash was asking for a photo before Noor left, and now Tash sulks if Noor goes out at all. For what changed when she named it, in June Noor told Tash the comments made her feel like she couldn't dress herself, and Tash said she was too sensitive. The photo requests started the following week.
 
-All four answers point the same way, and this is control. The photo requests are [monitoring](/playbook/monitoring-surveillance), and naming them made them worse.
+All four answers point the same way, and that is the shape of control. The photo requests are [monitoring](/playbook/monitoring-surveillance), and naming them made them worse.
 
 She shows the form to her roommate, then to her oldest friend. On Friday she goes out in the green dress, with her phone charged and a plan for getting home.
 :::
@@ -369,7 +369,7 @@ A two-column file tells you what happened. It doesn't tell you why. For any sing
 title: The discipline of three explanations
 question: How do I stop jumping to the worst explanation, without talking myself out of the right one?
 seo: Is it me or am I being manipulated? Three explanations
-short: Before you settle on whether it's you or you're being manipulated, write three explanations that fit the same facts: one hostile, one neutral, and one about you or the situation. Then ask what you could observe that would tell them apart. It takes ninety seconds, can still help when you're upset, because it slows you down, and sometimes confirms the hostile one.
+short: Before you settle on whether it's you or you're being manipulated, write three explanations that fit the same facts: one hostile, one neutral, and one about you or the situation. Then ask what you could observe that would tell them apart. It takes ninety seconds, slows you down when you're upset, and sometimes confirms the hostile one.
 ---
 This is the drill for the moment you've already decided why they did it. Nobody picks the worst explanation on purpose. It arrives while your heart is still going fast, and the drill slows you down without pretending the worry isn't real. It takes about ninety seconds and it's deliberately mechanical: it can still help when you're upset, because it slows you down.
 
@@ -386,7 +386,7 @@ One explanation is a conclusion that arrived already formed.
 
 Two explanations leaves you trapped: either he's manipulating you or you're losing your mind. That's a false choice, and people who've been lied to before fall into it all the time. It's also a choice someone [gaslighting](/playbook/gaslighting) you would be delighted to offer.
 
-Three forces you to generate. The third slot, the one about you or the circumstances, is the one everyone skips, and it's very often where the answer is. Maybe the text was fine, and you'd skipped lunch.
+Three forces you to generate. The third slot, the one about you or the circumstances, is the one everyone skips, and it's very often where the answer is. Maybe the text was fine, and they were in a hurry.
 
 In 1995, Edward Hirt and Keith Markman found that explaining any plausible alternative outcome reduced the bias that comes from explaining only one. Explaining an unlikely alternative didn't help. So your neutral explanation has to be one a reasonable person would believe. If it needs an identical twin, a dead phone and a solar flare, you've written fan fiction. The drill itself is our practical aid, not a tested method.
 

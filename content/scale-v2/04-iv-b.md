@@ -44,7 +44,7 @@ You need all three. One friend saying "he's lovely with me" answers the first qu
 
 ## What if everyone is difficult with me?
 
-Then turn the test around. If every partner, roommate, boss and friend has turned out to be the problem, the test points at the one person who was at every one of those dinners. That might be bad luck, a detector tuned to one kind of person ([Your detector has a history](ch:your-detector-has-a-history)), or it might be you: [Am I the one doing it?](ch:am-i-the-one-doing-it) checks. Being treated badly more than once doesn't mean you caused it.
+Then turn the test around. If every partner, roommate, boss and friend has turned out to be the problem, the one thing they share is you. That might be bad luck, a detector tuned to one kind of person ([Your detector has a history](ch:your-detector-has-a-history)), or it might be your own habits: [Am I the one doing it?](ch:am-i-the-one-doing-it) checks. Being treated badly more than once doesn't mean you caused it.
 
 ## How to gather this without building a surveillance operation
 
@@ -63,7 +63,7 @@ The question that separates them is **whether it tracks closeness or tracks bein
 ::: scene
 *Made up, but you've met these people.*
 
-Tony has started to wonder whether Michelle saves her worst for him. At work she's famous for her patience. At home, if he loads the dishwasher wrong, he gets a sigh that could strip paint.
+Tony has started to wonder whether Michelle saves her worst for him. At work she's famous for her patience. At home, if he loads the dishwasher wrong, he gets a long sigh.
 
 He tries the three questions for a month, and asks nobody anything leading.
 
@@ -163,7 +163,7 @@ The answers don't decide the case. They decide how much the same behaviour means
 - **Persistence becomes coercion.** Asking three times is asking three times, from a peer. From someone who controls something you need, the third ask isn't a question.
 - **Silence becomes a message.** The less powerful interpret it, and assume the worst, because the worst is the safe guess. A hint about what might happen is [intimidation](/playbook/intimidation) even when nothing is said outright.
 - **Jokes become policy.** If the head of the department jokes that holidays are for the weak, nobody books a holiday.
-- **Consent becomes unreadable.** Agreement from someone who can't afford to refuse tells you nothing about what they wanted.
+- **Consent becomes unreadable.** Agreement from someone who can't afford to refuse tells you nothing about what they wanted. That includes sex: if you said yes to avoid a price, a sexual violence service will listen.
 - **Small complaints become big weapons.** Someone with access to formal channels can turn a minor disagreement into a warning, a report or a legal letter: [administrative escalation](/playbook/administrative-escalation).
 
 ## The view from the top is worse
@@ -228,7 +228,9 @@ Cover the answers. What has power turned each sentence into?
 Unaccountable power doesn't need malice to produce harm reliably. It only needs ordinary self-interest and nothing to check it.
 :::
 
-That dissolves a question people waste years on: *are they a bad person, or is this just how it works here?* Often the honest answer is the second, and it changes nothing about whether it's harming you. For an individual, the remedy is a conversation. For a structure, it's accountability: someone who can compel an answer, a route of appeal, a record. A new boss announcing a fresh start doesn't count: that's an [accountability reset](/playbook/accountability-reset). Structures get their own chapter, [Institutions weigh differently](ch:institutions-weigh-differently).
+That dissolves a question people waste years on: *are they a bad person, or is this just how it works here?* Often the honest answer is the second, and it changes nothing about whether it's harming you. If a partner is controlling you, you don't have to decide which.
+
+For an individual, the remedy is a conversation. For a structure, it's accountability: someone who can compel an answer, a route of appeal, a record. A new boss announcing a fresh start doesn't count: that's an [accountability reset](/playbook/accountability-reset). Structures get their own chapter, [Institutions weigh differently](ch:institutions-weigh-differently).
 
 A controlling person can claim the map backwards: "You have all the power here. You could leave me any time." Power is measured by what each person can actually take from the other, not by who feels powerless, so run the map with a friend who has no stake in the answer ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
 
@@ -246,7 +248,7 @@ Power explains why the same words can weigh more. Difference explains why innoce
 title: Difference is not malice
 question: Are they being rude or cold on purpose, or do they just do things differently?
 seo: Rude or just different? When it's not a red flag at all
-short: Red flag or just different? Many things that feel like red flags are different norms: how direct people are, how much shows on their face, reply speed, apologies and money. Culture, neurotype, class, generation and language all set them. Ask about their usual way first, then check the aftermath. Difference never excuses control.
+short: Red flag or just different? Many things that feel like red flags are different norms: how direct people are, how much shows on their face, reply speed, apologies and money. Culture, neurotype, class, generation and language all set them. Ask about their usual way first, then notice the aftermath. Difference never excuses control.
 ---
 {safe}
 
@@ -272,7 +274,7 @@ Read across. The left column is what you saw, and how it can read. The right col
 | A flat face and voice. Can read as cold, hiding something | Common in many autistic people, and in people raised in undemonstrative homes | "I can't tell how you feel about this. Can you say?" |
 | Little eye contact. Can read as shifty, lying | Respect in some cultures, comfort for many autistic people, shyness for others | None. Eye contact tells you nothing about honesty |
 | Answers the question you asked, not the one you meant. Can read as obtuse, dodging | Literal processing, common in autistic people and in anyone speaking a second language | Ask the question you actually mean |
-| Short, blunt messages. Can read as rude, annoyed | A second language, where softeners ("would you possibly mind") are the hardest part to learn | "Are we okay?" once, then watch the next few weeks (one good answer isn't proof, because controlling partners adapt convincingly) |
+| Short, blunt messages. Can read as rude, annoyed | A second language, where softeners ("would you possibly mind") are the hardest part to learn | "Are we okay?" once, then notice the next few weeks (one good answer isn't proof, because controlling partners adapt convincingly) |
 | Replies two days later. Can read as punishing you | A different generation or a different life, where messages are more like letters than conversation | "Is two days normal for you, or was it this message?" |
 | Talks over you, loudly, at dinner. Can read as aggressive, dismissive | In plenty of families, overlapping talk is enthusiasm and silence would be the insult | "Do you want me to fight for the floor, or wait?" |
 | Never says thank you for small things, or says it constantly. Can read as arrogant, or fake | Gratitude and apology norms vary hugely; in some homes you only thank guests | "Does thanking you feel formal to you?" |
@@ -399,9 +401,9 @@ Then trace your own complaint through the chart.
 
 ::: tree Where did the complaint go?
 - If it went to someone outside the chain, who publishes outcomes → That's a structure built to hear bad news. Use it, and hold them to their published timeline.
-- If it went to the manager of the person you complained about → The structure asked someone to judge their own team. Expect delay. Put everything in writing and ask who reviews their decision.
+- If it went to the manager of the person you complained about → The structure asked someone to judge their own team. Expect delay. Put everything in writing, if that's safe, and ask who reviews their decision.
 - If it went to someone whose pay or reputation depends on the same people → The structure rewards quiet. Look for the next box up, or the regulator outside the chart.
-- If nobody can tell you where it went → That's your answer about question 2. Ask in writing, and keep the reply.
+- If nobody can tell you where it went → That's your answer about question 2. Ask in writing, if that's safe, and keep the reply.
 - If it involves a child at risk → Don't weigh the institution. Report it straight to the police or child protection services. [When weighing stops](ch:when-weighing-stops) has the rest.
 :::
 
@@ -597,7 +599,7 @@ Who adapts? She does. She's stopped going to her running club.
 
 Who can say no? When she refused to lend his brother money, he barely spoke for four days. Who told the story first? He did, with a photo.
 
-The mug was hers to own, and she owns it. The pattern around it was his: [baiting](/playbook/baiting), then [DARVO](/playbook/darvo), then a [smear campaign](/playbook/smear-campaigns) to her own sister.
+The mug was hers to own, and she owns it. The pattern around it looks like his: [baiting](/playbook/baiting), then [DARVO](/playbook/darvo), then a [smear campaign](/playbook/smear-campaigns) to her own sister.
 
 On Monday, from work, she calls the domestic abuse service where she lives and tells them all of it, including the mug.
 :::

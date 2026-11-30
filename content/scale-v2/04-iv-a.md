@@ -4,7 +4,7 @@ question: Is it safe to test whether someone is controlling me?
 seo: Is it safe to test a controlling partner? Check first
 short: Is it safe to confront a controlling partner? Not always. Naming something or refusing a request adds friction, and a dangerous person may answer it with harm. Run the safety gate: violence or threats, punished refusals, what they control, being cut off from help, physical fear, a child at risk, nowhere safe to go. One yes means don't test.
 ---
-Stop here before you run any test in this part of the book. Answer these honestly, and quickly. This is not an exercise in being fair to them. Asking this question first is a sensible way to look after yourself, and nobody has to agree with you for it to count.
+Stop here before you run any test in this part of the book. Read this where nobody can see your screen, and tick the lines in your head. Answer these honestly, and quickly. This is not an exercise in being fair to them. Asking this question first is a sensible way to look after yourself, and nobody has to agree with you for it to count.
 
 ::: check The safety gate
 ☐ They have been violent or threatened violence, toward me, a child, a pet, my things, or themselves to control me.
@@ -171,7 +171,7 @@ If there is danger, go to [When weighing stops](ch:when-weighing-stops). If ever
 title: The naming test
 question: How do I bring something up and tell whether they're manipulating me?
 seo: The naming test: how to call out manipulation calmly
-short: The naming test is how to call out manipulation. Say what someone did and what it did to you, with no diagnosis and no guess at motive. Then stop talking and notice. A decent person may get defensive but stays on the subject. A controlling one moves it onto you. Weeks later, see whether you can raise it again.
+short: The naming test is how to call out manipulation. Say what someone did and what it did to you, with no diagnosis and no guess at motive. Then stop talking and notice. Staying on the subject, even badly, is a good sign. Moving it onto you is a warning sign. One reply is a clue, not a verdict. Weeks later, see whether you can raise it again.
 ---
 {safe}
 
@@ -217,7 +217,7 @@ You get one return line, and then you stop, because the test is noticing where t
 
 Say the sentence once. Then stop. Don't soften it, and don't apologise for raising it. The silence will feel about four hours long. It's usually three seconds. Filling it with "sorry, it's probably nothing" is pouring your sample down the sink before anyone looks at it.
 
-## Step 4: Watch the shape
+## Step 4: Notice the shape
 
 Healthy responses are often not pleasant. A decent person who is tired, embarrassed or caught out may get defensive, say something sharp, argue about whether it was three times or two, or need a day. They don't threaten or frighten you. What they eventually do is **engage with the content.** They dispute the facts or accept them, explain, apologise, or come back to it that evening. The subject stays the subject.
 
@@ -243,7 +243,7 @@ Ask yourself: five minutes in, are we still talking about what they did?
 
 ## Is getting defensive a sign of guilt?
 
-No. Defensiveness is what most people do when they hear they've hurt someone, guilty or not. The signal is whether they come back to the subject, even an hour later and grumpily. Defensive and engaged is normal. Calm and never engaged is the one to watch. At 7pm they say, "Oh, come on, it was a joke." At 10pm: "I did it at Nell's too, didn't I. I'll knock it off." That's a pass, from someone who hates being wrong.
+No. Defensiveness is common when people hear they've hurt someone, guilty or not. The signal is whether they come back to the subject, even an hour later and grumpily. Defensive and engaged is normal. Calm and never engaged is the one to look at twice. At 7pm they say, "Oh, come on, it was a joke." At 10pm: "I did it at Nell's too, didn't I. I'll knock it off." That's a pass, from someone who hates being wrong.
 
 ## Step 5: Read the result
 
@@ -311,7 +311,7 @@ Cover the answers. For each reply, decide: did the subject stay, or did it move 
 ::: try Try it this week
 {safe}
 
-Write the sentence first, in a note only you can open: act, then effect, under 30 words. Say it once, at a calm moment, and stop talking. Within an hour, write one line, in your head or where only you can reach it: where did the subject go? Then set a reminder for three weeks from now, worded so only you would understand it
+Write the sentence first, in a note only you can open: act, then effect, under 30 words. Say it once, at a calm moment, and stop talking. Within an hour, write one line, in your head or where only you can reach it: where did the subject go? Then set a reminder for three weeks from now, worded so only you would understand it.
 :::
 
 An apology is good, and also not the end of the test, because apologies have forgeries: [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit).
@@ -320,7 +320,7 @@ An apology is good, and also not the end of the test, because apologies have for
 title: Repair, and apology’s counterfeit
 question: How do I know if an apology is real or just words?
 seo: Real apology vs fake apology: how to tell the difference
-short: Real apology vs fake apology: a real one names the specific thing, comes without conditions or counter-charges, and asks for nothing back. Then behaviour changes and stays changed for weeks. Fakes copy the words: sorry you feel that way, the tearful reset, the apology that ends with you comforting them. Check again in six weeks.
+short: Real apology vs fake apology: a real one names the specific thing, comes without conditions or counter-charges, and asks for nothing back. Then behaviour changes and stays changed for weeks. Fakes copy the words: sorry you feel that way, the tearful reset, the apology that ends with you comforting them. Look again in six weeks.
 ---
 You've probably hurt someone you love this week, over something small. Everyone causes harm, so the harm itself is a weak signal. What happens afterwards tells you far more.
 
@@ -358,9 +358,9 @@ Each of these looks enough like repair to end the conversation, and ending the c
 
 **The fast apology that changes nothing.** Immediate, fluent, and identical to the last four, because it costs nothing and buys quiet. The Decoder files these under [apologies without repair](/playbook/apologies-without-repair).
 
-**The grand repentance.** Enormous, tearful, sometimes truly felt, with a speech and flowers. It wipes everything before and declares the pattern over, and six weeks later it resumes on a clean ledger. Size predicts nothing. The Decoder calls the wipe an [accountability reset](/playbook/accountability-reset), and when it arrives just as you were pulling away, [relief bait](/playbook/hoovering-relief-bait).
+**The grand repentance.** Enormous, tearful, sometimes truly felt, with a speech and flowers. It wipes everything before and declares the pattern over, and it often resumes within weeks, on a clean ledger. Size predicts nothing. The Decoder calls the wipe an [accountability reset](/playbook/accountability-reset), and when it arrives just as you were pulling away, [relief bait](/playbook/hoovering-relief-bait).
 
-**The self-flagellation.** They collapse so completely that you end up comforting them, and the original harm disappears. You came in with a complaint and leave holding the tissues. Notice who is being consoled at the end: [martyrdom display](/playbook/martyrdom-display).
+**The self-flagellation.** They collapse so completely that you end up comforting them, and the original harm disappears. If they talk about harming themselves, that is a separate matter: take it seriously and call a crisis line or emergency services. Notice who is being consoled at the end: [martyrdom display](/playbook/martyrdom-display).
 
 **The apology for the wrong thing.** A sincere apology for something next door to the problem, while the actual matter goes unaddressed. "Sorry I was late," when the problem was what he said when he arrived.
 
@@ -452,7 +452,7 @@ Next, what happens after you refuse something: [The cost of "no"](ch:the-cost-of
 title: The cost of “no”
 question: What happens when I say no to them, and what does it tell me?
 seo: What happens when you say no to a controlling person?
-short: The cost of no is what happens after you refuse. With most people it's a little disappointment, then it's gone. When you say no to a controlling person, the price is quieter and lasts: the temperature drops, things you rely on get harder, and your no becomes proof you're selfish. Refuse something small, and track the price for weeks.
+short: The cost of no is what happens after you refuse. With most people it's a little disappointment, then it's gone. When you say no to a controlling person, the price is quieter and lasts: the temperature drops, things you rely on get harder, and your no becomes proof you're selfish. Refuse something small, and notice the price over the following weeks.
 ---
 {safe}
 
@@ -471,7 +471,7 @@ People expect a no to be punished with an argument, so they watch for one. Coerc
 ::: compare The price list
 | What gets charged | Ordinary disappointment | A coercive price |
 |---|---|---|
-| Temperature | A sulky evening, back to normal by breakfast. | Cool for days. "I'm fine," at a temperature that could store vaccines. |
+| Temperature | A sulky evening, back to normal by breakfast. | Cool for days. "I'm fine," and the chill stays. |
 | Access | Nothing you rely on changes. | Something gets harder: the car ride, the money, the flexibility, the help. |
 | Framing | "Shame, I'd have liked that." | Your no becomes evidence about you. Selfish. Difficult. Not who you used to be. |
 | The ask | Accepted, or asked once more, nicely. | Comes back bigger, or tied to something else, until refusing costs more than agreeing would have. |
@@ -484,7 +484,7 @@ Each line of the coercive column has a Pattern Decoder page.
 - **Temperature** is the [silent treatment](/playbook/withholding-silent-treatment). Nothing is said, for days.
 - **Access** is how small refusals get taxed when someone holds the purse or the car keys. At its heaviest it's [financial control](/playbook/financial-control).
 - **Framing** is [guilt-tripping](/playbook/guilt-tripping) with a longer memory.
-- **The ask, escalated** is [punishment of boundaries](/playbook/punishment-of-boundaries). The request comes back like a sequel nobody asked for, with a bigger budget and the same plot.
+- **The ask, escalated** is [punishment of boundaries](/playbook/punishment-of-boundaries). The request comes back bigger, with the same plot.
 - **Other people** knowing is [proxy recruitment](/playbook/flying-monkeys-proxy-recruitment). His mother texts to ask why you're "making things so hard for him."
 - **Memory** is [favour debt](/playbook/favor-debt). Your no to Saturday dinner turns up in March, in an argument about the trash.
 
@@ -499,11 +499,11 @@ Sometimes a scene. More often a price paid later, and deniably. Being charged fo
 
 ## Choosing the no
 
-Choose a no that is small and entirely defensible, not a boundary you're frightened about: skipping the work drinks, not lending the car on Saturday, not watching a third episode tonight. If the response to "no, I'll pass on the third episode" is four days of frost, you have learned a great deal for the price of forty minutes of television.
+Choose a no that is small and entirely defensible, not a boundary you're frightened about: skipping the work drinks, not lending the car on Saturday, not watching a third episode tonight. If the response to "no, I'll pass on the third episode" is four days of frost, you have some evidence for the price of forty minutes of television.
 
 Say it once, plainly, with no justification attached. Reasons are handles. Skip the dentist appointment that doesn't exist: "No, I can't make Saturday" is a full sentence.
 
-## Track how long the price lasts
+## Notice how long the price lasts
 
 Everyone occasionally sulks, and a single sour response means very little, because people are allowed to want things. What you're measuring is whether refusal is *reliably* expensive: three or four small nos over a couple of months, spaced out. After each, write one word each for temperature, access and framing, on the night, on day three and on day seven, in a note only you can open. A sulk with a shelf life of one evening is a different thing from a winter.
 

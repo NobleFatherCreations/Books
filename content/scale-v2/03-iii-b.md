@@ -1,8 +1,8 @@
 === the-boring-explanations
 title: The boring explanations
 question: Is this manipulation, or are they just tired, stressed or bad at this?
-seo: Manipulation or just tired? Check the boring causes first
-short: Manipulation or just tired? Usually tired. Most behaviour that looks like a tactic has a cheaper cause: thoughtlessness, exhaustion, distraction, mismatched expectations, logistics, a body having a bad day. Manipulation needs planning and upkeep, so it's the expensive explanation. Check the boring causes first, then try the boring fix. Tiredness improves with sleep. A tactic carries on rested.
+seo: Manipulation or just tired? Consider the boring causes first
+short: Manipulation or just tired? Often tired. Most behaviour that looks like a tactic has a cheaper cause: thoughtlessness, exhaustion, distraction, mismatched expectations, logistics, a body having a bad day. Manipulation takes upkeep, though habit makes control cheap too. Consider the boring causes first, then try the boring fix. Tiredness improves with sleep. A tactic carries on rested.
 ---
 Manipulation is an expensive explanation.
 
@@ -197,7 +197,7 @@ That holds for a request, a boundary, leaving a room or ending a relationship, w
 
 "When you did X, the effect on me was Y, and I need it to stop" is complete. It needs no theory of their psychology. It can't be beaten by "that's not what I meant," because it never claimed to know what they meant. And it's the version most likely to change behaviour, because they can accept the request without first accepting a description of themselves.
 
-People spend months building the case that he *knew* or she *meant* it, when intent was never required for anything they wanted. That effort usually comes from wanting someone to agree it was deliberate, because deliberate would at least explain why it hurt so much.
+People spend months building the case that he *knew* or she *meant* it, when intent was never required for anything they wanted. That effort often comes from wanting someone to agree it was deliberate, because deliberate would at least explain why it hurt so much.
 
 ## Saying it out loud
 
@@ -233,7 +233,7 @@ The rule cuts both ways. When you hurt someone, your good intentions don't cance
 
 ## When impact gets used as a trump card
 
-Impact tells you something landed. It doesn't prove a wrong. Someone can say your boundary hurt them, or that being asked where the money went felt like an attack. They may well have felt it, and it still doesn't oblige you to drop the boundary or the question.
+Impact tells you something landed. It doesn't prove a wrong. Someone can say your boundary hurt them, or that being asked where the money went felt like an attack. They may well have felt it, and it still doesn't oblige you to drop the boundary, or the question if it's safe to ask.
 
 Watch for the swap: you raise an impact, and within a minute the conversation is about the impact *your raising it* had on them. That reversal is [DARVO](/playbook/darvo). And if anyone uses "impact is all that matters" to make you stop doing ordinary, reasonable things, that's the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) describes.
 
@@ -288,7 +288,7 @@ Motive is one thing people try to read off a face. The other is whether it's lyi
 title: Can you tell when someone is lying?
 question: How can I tell if someone is lying to me?
 seo: How to tell if someone is lying, and why faces don't help
-short: How to tell if someone is lying: mostly, not from their face. Across 206 studies, people judged lies and truths correctly about 54% of the time, barely above a coin toss. Eye contact, fidgeting and eye direction tell you almost nothing. What works is slower: checkable detail, core facts that hold or move over time, the record, and other people.
+short: How to tell if someone is lying: mostly, not from their face. Across 206 studies, people judged lies and truths correctly about 54% of the time, barely above a coin toss. Eye contact, fidgeting and eye direction tell you almost nothing. What works is slower: specific detail, core facts that hold or move over time, the record, and other people.
 ---
 You can't tell by looking. Almost nobody can.
 
@@ -325,7 +325,7 @@ In 2002, Hee Sun Park, Timothy Levine and colleagues asked people to describe a 
 
 Lies are mostly caught by receipts: the bank statement, the friend who was actually there, the date that doesn't fit. That's the top rung of the ladder in [What is evidence](ch:what-is-evidence).
 
-### Move two: ask for detail you could check, once, calmly
+### Move two: ask for specific detail, once, calmly
 
 Aldert Vrij and colleagues have spent years testing what separates liars from truth tellers in interviews.
 
@@ -339,7 +339,7 @@ If the person is someone you're afraid of, skip this move and read [Before you t
 
 The kitchen version is one natural question for a specific detail. *Who else was there? Which place was it?* Honest people usually answer easily. If you get vagueness or irritation in reply to an easy, specific question, note it somewhere only you can reach.
 
-### Move three: watch the story over time
+### Move three: notice the story over time
 
 Memory rebuilds itself every time it's used, so small details drift in honest accounts, like Tuesday or Wednesday, or who ordered what. [I don't remember it that way](ch:i-dont-remember-it-that-way) shows why.
 
@@ -513,7 +513,7 @@ Texts are bad at tone and good at content. A text is reliable on:
 - threats, demands and rules about your life, which mean what they say;
 - patterns over weeks, which no single message can show.
 
-It's also very good at carrying one plain question. "Not sure how to read that. All good?" settles more than eleven rereads.
+It's also very good at carrying one plain question when asking is safe. "Not sure how to read that. All good?" settles more than eleven rereads.
 
 ## Reply speed, and lying over text
 
@@ -568,7 +568,7 @@ Before you tap, decide what you'd need to know, or whether the message needs rea
 - A message has landed badly and you've reread it six times. What do you ask yourself? || Am I reading their words, or the face I've pasted on them? Then list three readings.
 - "Fine." after you cancelled your plans. || Could be any of the three readings. Is "Fine." their usual style? Did they say anything else? How are they next time you see them?
 - Three weeks of short replies, and in person they're short too, and they've cancelled twice. || Now it's a pattern across channels, which a phone habit can't explain. Ask about it directly, in person, if that feels safe.
-- "Who's Sam? Why is he liking your photos? Unfollow him." || No reading needed. That's a rule about who you can talk to. [A boundary, or a rule for someone else](ch:a-boundary-or-a-rule) explains the difference.
+- "Who's Dylan? Why is he liking your photos? Unfollow him." || No reading needed. That's a rule about who you can talk to. [A boundary, or a rule for someone else](ch:a-boundary-or-a-rule) explains the difference.
 :::
 
 ::: bridge loop:variable-reward

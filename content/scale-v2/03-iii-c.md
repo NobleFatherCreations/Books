@@ -2,7 +2,7 @@
 title: “I don’t remember it that way”
 question: Are they gaslighting me, or do we just remember it differently?
 seo: Gaslighting or just remembering differently? How to tell
-short: Gaslighting or just remembering differently? Memory rebuilds itself each time you recall it, so two honest people often remember the same evening differently. Gaslighting is a pattern: the corrections always land in their favour, they attack your mind instead of your memory, and your records become the problem. An honest disagreement welcomes a check. Gaslighting fights it.
+short: Gaslighting or just remembering differently? Memory rebuilds itself each time you recall it, so two honest people often remember the same evening differently. Gaslighting is a pattern: the corrections always land in their favour, they attack your mind instead of your memory, and your records become the problem. An honest disagreement can survive a look at the record. Gaslighting fights it.
 ---
 Ask your brother who broke the greenhouse window in 1998. Then stand well back.
 
@@ -40,7 +40,7 @@ So you misremember, they misremember too, and how sure either of you feels settl
 | What it's about | Details: the day, the exact words, who went first | Whether it happened at all, usually about things that matter |
 | What gets attacked | The memory: "I think it was Friday" | The rememberer: "You always invent things. You need help." |
 | Curiosity | They want to hear how you remember it | They want your version withdrawn |
-| Records | Welcome: "Let's check the texts" | Attacked: "Why are you keeping notes? That's sick." Or they go missing |
+| Records | Welcome: "Let's look at the texts" | Attacked: "Why are you keeping notes? That's sick." Or they go missing |
 | Afterwards | A shrug, a laugh, sometimes "fair, you're right" | You feel less sure of yourself, and you apologise |
 :::
 
@@ -136,7 +136,7 @@ It's the third time this year. In January it was the dentist bill she'd promised
 
 He books a check-up. It's fine.
 
-So he starts writing things down on the day, in a notes app with a passcode. By May the comparison table fits his notes: three disputes, all settled her way, each ending in an attack on his mind. When he mentioned the notes, she said, "Writing down what I say? That's sick." Every row of the table fits.
+So he starts writing things down on the day, in a notes app with a passcode. By May the comparison table fits his notes: three disputes, all settled her way, each ending in an attack on his mind. When she glimpsed the notes, she said, "Writing down what I say? That's sick." Every row of the table fits.
 
 Then he finds the March text. "leave the insurance with me, I'll sort it tonight x". He forwards it to himself, then shows her.
 
@@ -222,7 +222,7 @@ If you're thinking of recording someone yourself, the rules on recording people 
 
 ## How to tell if it's fake or AI-made
 
-Mostly you can't tell by looking, so stop squinting at fonts. Find the source. Ask to see the conversation on the original phone, scrolled up and down. Compare it with your own copy of the thread if you were in it. See whether names, times and dates fit what you know. If someone won't show the original, weigh the screenshot as a rumour with a picture attached.
+Mostly you can't tell by looking, so stop squinting at fonts. Find the source. Ask to see the conversation on the original phone, scrolled up and down. Compare it with your own copy of the thread if you were in it. See whether names, times and dates fit what you know. If someone won't show the original, weigh the screenshot as a rumour with a picture attached. A threat aimed at you is different: keep it and get help.
 
 A wrong font or an impossible timestamp will catch a lazy fake. A careful one won't have either. The same goes for AI-made images, video and voices, and you're probably worse at spotting them than you think: judge by where it came from. Where did it first appear? Can you reach the person shown by another route? A call in a relative's voice asking for money gets a hang-up and a call back on their usual number.
 
@@ -270,7 +270,7 @@ If someone is using edited or fake screenshots, recordings or images against you
 
 At 11pm Kelsey gets a screenshot from Brooke, her brother Ryan's girlfriend. Ryan, in his words: "honestly my sister is exhausting, I can't keep doing this". Under it: "thought you should know what he really says about you x".
 
-Kelsey runs the frame check. She doesn't know what came before the screenshot, and it ends on the worst line. The hand that chose it is Brooke's, and Brooke has been frosty since the engagement party.
+Kelsey runs the frame check. She doesn't know what came before the screenshot, and it ends on the worst line. The hand that chose it is Brooke's, and Kelsey can't tell why she chose it.
 
 She asks Ryan for the whole thread. Above the line, Brooke had asked about his half-marathon training. Below it: "...these 6am runs she's got me doing. my legs have filed a complaint".
 
@@ -414,7 +414,7 @@ Mike keeps his voice level and asks the messenger questions. Did she see it hers
 
 Was she going to say anything? "No. I went back and forth all weekend. I don't want to make trouble in your family."
 
-She asks him for nothing and gains nothing, and the account arrives with no verdict attached. Mike doesn't confront the husband. He calls Fiona that evening.
+She asks him for nothing and gains nothing, and the account arrives with no verdict attached. Mike doesn't confront the husband. He calls Fiona that evening and asks first whether it's a good time to talk.
 
 "Kim from your work?" A pause. "He'd had a terrible week. He said sorry in the car. Honestly, it's fine."
 
