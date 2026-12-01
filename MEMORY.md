@@ -5165,3 +5165,5 @@ Owner said yes to every gap. Done: cover buttons read Begin/Contents; illuminate
 Still open: kit card dialog with morph (kit card links to the kit page), full Movement V interlude with giant V and proof sheet, Safari/real phone, skill-led a11y/perf audit, Swan and Snow 34% verified at abstract level only (paywalled), capitalisation-in-images remark unclarified.
 
 - 2026-12-01 later: font-display optional on Ultra/Crimson deployed (deploy 6b0eb9bb3d487b47fdb104a3); home CLS 0.21 -> 0 on throttled phone. the-gradient CLS 0.06 (body shifts 8px at load; under budget 0.1, guard wants 0; open). Guards 177/178.
+
+- 2026-12-01 v5.2 (deploy 6b0ec4853f96c0a99297aca0): owner reported confusing navigation (screenshots IMG_3061-3064). Done: tables stack on phones (were clipped sideways), footer folded to 3 links + More places, rail theme button labelled. OPEN (needs owner decision): navigation redesign - rail has 5 targets (Night, Contents, Tools, Find help, Leave); 'Tools' meaning unclear; chapter end has Next + Related cards + inline links; no visible 'back to where I was'.
