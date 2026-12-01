@@ -78,25 +78,34 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 .lyr:not(.base) img,.thru img{transition:opacity 240ms var(--ease-out)}
 .cover:not(.ready) .lyr:not(.base) img,.cover:not(.ready) .thru img{opacity:0}
 /* a gravure is printed into paper: a plate-mark bevel and the sheet's own grain */
-/* printed as a gravure plate: a fine engraved line screen and the sheet's grain over the crisp painting */
-.plate::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(118deg,rgba(24,14,6,0) 0 1.3px,rgba(24,14,6,.26) 1.3px 2.1px);mix-blend-mode:multiply}
+/* printed as an aquatint: a fine stochastic grain (inline noise, no line screen, so no stripes or moire at any density) */
+.plate::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.22;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1  0 0 0 0 .06  0 0 0 0 .02  0 0 0 -1.6 1.15'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E") 0 0/180px 180px}
 .plate::after{z-index:1;content:"";position:absolute;inset:0;pointer-events:none;background:var(--tex);background-size:520px;mix-blend-mode:multiply;opacity:.35;box-shadow:inset 0 0 0 1px rgba(60,35,15,.25),inset 0 0 0 7px rgba(236,223,195,.0),inset 0 0 26px 2px rgba(40,20,8,.35)}
-/* the tissue folds like paper: the hinge side stays flat on the plate, the free side curls up over a moving fold line.
-   Both segments are clipped to the plate's box, so nothing spills over the margin. Transforms only. */
+/* the tissue folds like paper along a tilted axis: the fold line passes under the hand, so a grab right of centre lifts the
+   right corner first; the tilt eases to level as the sheet nears the hinge. Two oversized boxes, each turned to the fold's angle
+   and clipped on the fold line, carry a counter-turned copy of the plate-sized sheet: the hinge side lies flat, the free side
+   turns up about the fold. Everything is clipped to the plate's box, so nothing spills over the margin. Transforms only. */
 .tclip{position:absolute;inset:0;z-index:4;overflow:hidden;perspective:1000px;perspective-origin:50% 0;pointer-events:none}
-/* the bend: a rounded crease where the sheet turns, lit on its crown */
-.bend{position:absolute;left:0;right:0;top:0;height:16px;margin-top:-8px;opacity:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,252,242,0),rgba(255,252,242,.75) 40%,rgba(120,90,60,.28) 75%,rgba(120,90,60,0))}
+/* the bend: a rounded roll on the crease, lit on its crown, shaded where it turns under */
+.bend{position:absolute;left:0;top:0;height:12px;margin-top:-6px;opacity:0;pointer-events:none;transform-origin:50% 50%;
+  background:linear-gradient(180deg,rgba(255,250,236,0),rgba(255,250,236,.45) 26%,rgba(255,253,246,.95) 46%,rgba(255,243,220,.55) 62%,rgba(110,76,42,.3) 82%,rgba(110,76,42,0))}
+[data-theme=night] .bend{background:linear-gradient(180deg,rgba(255,240,214,0),rgba(255,240,214,.3) 26%,rgba(255,244,224,.7) 46%,rgba(240,214,176,.35) 62%,rgba(40,24,10,.4) 82%,rgba(40,24,10,0))}
 .tissue{position:absolute;inset:0}
-.seg{position:absolute;left:0;right:0;top:0;height:100%;overflow:hidden;will-change:transform}
-.seg-in{position:absolute;inset:0;will-change:transform}
+.seg{position:absolute;left:0;top:0;overflow:hidden;will-change:transform}
+.seg-flat{transform-origin:50% 100%}
 .seg-fold{transform-origin:50% 0}
+.seg-in{position:absolute;left:0;top:0;overflow:hidden;transform-origin:0 0}
 /* the contact shadow on the plate under the lifted part, and the shade the overhang casts on the flat part */
-.tshadow{position:absolute;left:0;right:0;top:0;height:30%;pointer-events:none;opacity:0;transform-origin:50% 0;background:linear-gradient(180deg,rgba(18,9,3,.62),rgba(18,9,3,.22) 22%,rgba(18,9,3,0))}
-.tshade{position:absolute;left:0;right:0;bottom:0;height:22%;pointer-events:none;opacity:0;transform-origin:50% 100%;background:linear-gradient(0deg,rgba(18,9,3,.42),rgba(18,9,3,0))}
-.fold-shade{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(30,18,8,.06),rgba(30,18,8,.3))}
-/* the flap's upper side catches the light while it stands up off the plate */
-.fold-lite{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(255,251,240,.5),rgba(255,251,240,.18))}
-.crease{position:absolute;left:0;right:0;top:0;height:14px;opacity:0;background:linear-gradient(180deg,rgba(255,252,242,.85),rgba(255,252,242,.25) 35%,rgba(255,252,242,0))}
+.tshadow{position:absolute;left:0;top:0;pointer-events:none;opacity:0;transform-origin:50% 0;background:linear-gradient(180deg,rgba(18,9,3,.62),rgba(18,9,3,.22) 22%,rgba(18,9,3,0))}
+.tshade{position:absolute;left:0;right:0;bottom:0;pointer-events:none;opacity:0;transform-origin:50% 100%;background:linear-gradient(0deg,rgba(18,9,3,.42),rgba(18,9,3,0))}
+/* the flap, set out from the fold line and clipped to the sheet: its upper side catches the light while it stands;
+   past edge-on its underside shows as warm glassine, light at the crease and deeper toward the free edge, the plate showing through */
+.flap{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none}
+.flap .under,.flap .fold-lite{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;transform-origin:50% 0}
+.flap .fold-lite{background:linear-gradient(180deg,rgba(255,251,240,.5),rgba(255,251,240,.16))}
+.flap .under{background:linear-gradient(180deg,rgba(255,247,230,.66) 0,rgba(240,214,172,.46) 16%,rgba(210,166,110,.42) 58%,rgba(172,124,72,.5) 100%)}
+[data-theme=night] .flap .under{background:linear-gradient(180deg,rgba(252,230,192,.46) 0,rgba(214,170,112,.36) 18%,rgba(160,112,62,.42) 64%,rgba(122,82,42,.52) 100%)}
+.flap .crease{position:absolute;left:0;top:0;width:100%;height:14px;opacity:0;background:linear-gradient(180deg,rgba(255,252,242,.8),rgba(255,252,242,.22) 40%,rgba(255,252,242,0))}
 /* glassine: see-through, no blur. Fine laid fibres close to the sheet's own tone, one soft sheen band, a paste crease under the hinge */
 .tissue .face{position:absolute;inset:0;background:
   linear-gradient(103deg,transparent 22%,rgba(255,252,242,.22) 36%,rgba(255,252,242,.06) 48%,transparent 58%),
@@ -170,7 +179,6 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 .now-t i{display:inline-block;font-style:normal}
 .lwin{position:relative;min-height:0;display:flex;flex-direction:column;border-top:3px double var(--verm)}
 .lg-view{position:relative;flex:1;min-height:0;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 28px),transparent)}
-.lwin.deep .lg-view{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 44px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(180deg,transparent 0,#000 44px,#000 calc(100% - 28px),transparent)}
 .ledger{position:relative;list-style:none;margin:0;padding:0;will-change:transform}
 /* the spine: a vermilion rule between claim and evidence */
 .ledger::before{content:"";position:absolute;top:0;bottom:0;left:calc(7.6rem + 6px);width:5px;border-left:1.5px solid var(--rule);border-right:1px solid var(--rule);pointer-events:none}
@@ -227,8 +235,10 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 :root[data-theme=night]{--mask-src:url(assets/comp/fig-mask-night.webp)}
 .fig{perspective:900px;perspective-origin:28% 52%}
 /* opacity on a 3D group would flatten it (and show the face mirrored past edge-on), so the shell fades through its parts */
-.frisket{position:absolute;z-index:3;left:6.75%;top:33.62%;width:51.25%;height:44.55%;transform-origin:12% 46%;transform-style:preserve-3d;will-change:transform;--mo:1}
-.frisket .m-face,.frisket .m-in,.frisket .m-rim,.frisket .slipq{opacity:var(--mo)}
+.frisket{position:absolute;z-index:3;left:6.75%;top:33.62%;width:51.25%;height:44.55%;transform-origin:12% 46%;transform-style:preserve-3d;will-change:transform;--mo:1;--so:1}
+.frisket .m-face,.frisket .m-in,.frisket .m-rim{opacity:var(--mo)}
+/* the polite slip goes before the turn is half done, so it never crosses the stamped meaning */
+.frisket .slipq{opacity:var(--so)}
 .m-face,.m-in,.m-rim{position:absolute;inset:0}
 .m-face{backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:translateZ(0)}
 .m-face img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
@@ -325,9 +335,12 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 /* ---------- 7. contents: a tally dial over the ledger index ---------- */
 .map{padding:96px var(--gut-r) 120px var(--gut);max-width:1440px;margin:0 auto}
 .map-lede{margin:0 0 20px;max-width:44ch;color:var(--soft)}
-/* the dial is sticky only while the index runs under it: its box ends with row VI, so it never sits over the colophon */
+/* the dial is sticky only while the index runs under it. Its bottom margin (cancelled by the index's negative top margin) is
+   the height of row VI, so it lets go as row VI reaches its lower rule: the last title is never passed under the plate */
 .dial-run{position:relative}
 .dialbox{position:sticky;top:0;z-index:3;padding:10px 0 8px;background:var(--ground) var(--tex);background-size:700px;border-bottom:3px double var(--verm)}
+/* rows passing under the dial fade into the paper under its rule instead of being sliced by it */
+.dialbox::after{content:"";position:absolute;left:0;right:0;top:100%;height:30px;margin-top:3px;pointer-events:none;background:linear-gradient(180deg,var(--ground) 0,color-mix(in srgb,var(--ground) 70%,transparent) 40%,transparent)}
 .tdial{width:100%;max-width:360px;height:auto;margin:0 auto;overflow:visible}
 .tdial .tick{stroke:var(--ink);stroke-width:2.2;stroke-linecap:round}
 .tdial .sec-l{font:400 15px/1 var(--display);fill:var(--ink);text-anchor:middle}
@@ -365,29 +378,33 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
   .dial-run{display:contents}
   body::before{left:102px}
   body{padding-bottom:0}
-  .cover{grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;column-gap:64px;row-gap:0;align-content:start;padding-top:26px;padding-bottom:48px;--tfs:200px}
+  .cover{grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;column-gap:64px;row-gap:0;align-content:stretch;padding-top:26px;padding-bottom:64px;--tfs:200px}
   .title{grid-column:1/3;grid-row:1}
-  .cover-copy{grid-column:1;grid-row:2;align-self:start;margin-top:56px;gap:22px;max-width:34rem}
-  .tagline{font-size:4.2rem;line-height:1.02}
+  /* the left column is anchored to the foot of the screen, so the type spans the plate's full height */
+  .cover-copy{grid-column:1;grid-row:2;align-self:end;margin-top:40px;gap:24px;max-width:36rem}
+  .tagline{font-size:clamp(4.2rem,6.4vh,5.6rem);line-height:1}
   .lede{font-size:1.4rem}
-  /* the plate bleeds to the right edge and runs the screen's height; the title crosses about a third of it */
-  .tip{position:absolute;top:8px;right:0;left:calc(var(--gut) + (100% - var(--gut) - var(--gut-r) - 64px) * 5 / 11 + 64px);width:auto;height:calc(100svh - 84px);min-height:560px;margin:0;aspect-ratio:auto;transform:none}
-  .tip::before{left:-6px;right:0}
+  /* the plate bleeds off the top, the right and the foot: the full height of the screen; the title crosses about a third of it.
+     The tab rides on the sheet, just inside its free edge */
+  .tip{position:absolute;top:0;right:0;left:calc(var(--gut) + (100% - var(--gut) - var(--gut-r) - 64px) * 5 / 11 + 64px);width:auto;height:100svh;min-height:600px;margin:0;aspect-ratio:auto;transform:none}
+  .tip::before{display:none}
+  .lift-tab{top:calc(100% - 74px);right:32px;border-top:1px solid rgba(40,25,10,.35)}
   .opener{display:grid;grid-template-columns:16rem 1fr;column-gap:56px;padding:180px 56px 140px var(--gut)}
   .folio{grid-column:1;grid-row:1/4;flex-direction:column;align-items:flex-start;position:sticky;top:96px;align-self:start}
   .folio b{font-size:6rem}
   .imp,.op-q,.op-body{grid-column:2}
   .initial{width:9rem;height:9rem}.initial span{font-size:7rem}
-  .scene-pin{grid-template-columns:6fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch;column-gap:56px;row-gap:14px;padding:40px 56px 64px var(--gut);align-items:start}
+  /* the entry's name is set across both columns, over the beam, as the phone opener sets it across the screen */
+  .scene-pin{grid-template-columns:6fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch;column-gap:56px;row-gap:10px;padding:32px 56px 48px var(--gut);align-items:start}
   .sc-head{position:static;grid-column:1/3}
-  .scale-wrap{grid-column:1;grid-row:2/4;height:100%;min-height:62svh;margin:0}
-  .now{grid-column:2;grid-row:2;height:6.4rem}
-  .now-t{font-size:6rem}
+  .scale-wrap{grid-column:1;grid-row:3;height:100%;min-height:0;margin:0}
+  .now{grid-column:1/3;grid-row:2;height:clamp(8rem,21svh,12rem);margin:0}
+  .now-t{font-size:10rem}
   .lwin{grid-column:2;grid-row:3}
   .lg-view{overflow:visible;-webkit-mask-image:none!important;mask-image:none!important}
-  .ledger::before{left:calc(10rem + 9px)}
-  .lg-head,.ledger li .g,.ledger li .ink{grid-template-columns:10rem 1fr}
-  .lg-head::before{left:calc(10rem + 9px)}
+  .ledger::before{left:calc(11.75rem + 9px)}
+  .lg-head,.ledger li .g,.ledger li .ink{grid-template-columns:11.75rem 1fr}
+  .lg-head::before{left:calc(11.75rem + 9px)}
   .lg-n{font-size:1.2rem}
   .lg-e{font-size:1.12rem}
   .ledger li.on .lg-e{font-size:1.2rem;line-height:1.3}
@@ -416,6 +433,7 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
   .map{display:grid;grid-template-columns:5fr 7fr;column-gap:64px;padding:140px 56px 200px var(--gut);align-items:start}
   .map-h-wrap{grid-column:1/3}
   .dialbox{grid-column:1;top:80px;border:0;background:none}
+  .dialbox::after{display:none}
   .tdial{max-width:440px}
   .index{grid-column:2}
   .ends{grid-column:2}
@@ -463,7 +481,7 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
       <div class="tshadow"></div>
       <div class="tissue" id="tissue">
         <div class="seg seg-flat" id="segFlat"><div class="seg-in"><div class="face"></div></div><div class="tshade"></div></div>
-        <div class="seg seg-fold" id="segFold"><div class="seg-in"><div class="face"></div></div><div class="fold-lite"></div><div class="fold-shade"></div><div class="crease"></div></div>
+        <div class="seg seg-fold" id="segFold"><div class="seg-in"><div class="face"></div><div class="flap"><div class="fold-lite"></div><div class="under"></div><div class="crease"></div></div></div></div>
         <div class="bend"></div>
       </div>
     </div>
@@ -674,52 +692,77 @@ function Spring(o){var s={x:o.x||0,v:0,tg:o.x||0,drag:false,run:false,last:0};
 /* while a drag is live nothing on the page can be selected, and a stray selection is cleared */
 function grabbing(on){R.classList.toggle('dragging',on);if(on)try{getSelection().removeAllRanges()}catch(_){}}
 /* pointer helper: 1:1 with grab offset, velocity from the last 90 ms, projection on release */
-function dragger(el,axis,size,spring,opt){var hist=[],grab=0,id=null,start=null,locked=false;
+/* release is direction-aware: from open, a drag back past a quarter closes; from shut, a drag past a quarter opens */
+function dragger(el,axis,size,spring,opt){var hist=[],grab=0,id=null,start=null,locked=false,from=0;
   function pos(e){return axis==='y'?-e.clientY/size():e.clientX/size()}
-  el.addEventListener('pointerdown',function(e){if(spring.drag||(opt&&opt.disabled&&opt.disabled()))return;if(opt&&opt.ignore&&e.target.closest(opt.ignore))return;if(opt&&opt.stop)e.stopPropagation();if(e.pointerType==='mouse')e.preventDefault();id=e.pointerId;start={x:e.clientX,y:e.clientY};locked=!(opt&&opt.lockAxis);grab=pos(e)-spring.x;hist=[{t:performance.now(),x:spring.x}];
+  el.addEventListener('pointerdown',function(e){if(spring.drag||(opt&&opt.disabled&&opt.disabled()))return;if(opt&&opt.ignore&&e.target.closest(opt.ignore))return;if(opt&&opt.stop)e.stopPropagation();if(e.pointerType==='mouse')e.preventDefault();id=e.pointerId;start={x:e.clientX,y:e.clientY};locked=!(opt&&opt.lockAxis);grab=pos(e)-spring.x;from=spring.tg>.5?1:0;hist=[{t:performance.now(),x:spring.x}];
     if(locked){spring.drag=true;el.setPointerCapture(id);grabbing(true);opt&&opt.down&&opt.down()}spring.go()});
   el.addEventListener('pointermove',function(e){if(e.pointerId!==id)return;
     if(!locked){var dx=Math.abs(e.clientX-start.x),dy=Math.abs(e.clientY-start.y);if(dx<8&&dy<8)return;if(dy>dx){id=null;return}locked=true;spring.drag=true;el.setPointerCapture(id);grabbing(true);grab=pos(e)-spring.x;opt&&opt.down&&opt.down()}
     var nx=pos(e)-grab,now=performance.now();hist.push({t:now,x:nx});while(hist.length>2&&now-hist[0].t>90)hist.shift();var h=hist[0];spring.v=(nx-h.x)/Math.max(.016,(now-h.t)/1000);spring.x=nx;opt.render(spring)});
   function up(e){if(e.pointerId!==id)return;id=null;if(!spring.drag)return;spring.drag=false;grabbing(false);opt&&opt.up&&opt.up();var last=hist[hist.length-1];if(performance.now()-last.t>80)spring.v=0;
-    var end=spring.x+project(spring.v);spring.to(end>.5?1:0)}
+    var end=spring.x+project(spring.v);spring.to(from?(end<.75?0:1):(end>.25?1:0))}
   el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up)}
 
 /* ---------- 1. tissue guard ---------- */
 var tip=D.getElementById('tip'),segFlat=D.getElementById('segFlat'),segFold=D.getElementById('segFold'),tsh=D.querySelector('.tshadow'),tshade=D.querySelector('.tshade'),thru=D.querySelector('.thru'),liftBtn=D.getElementById('liftBtn'),liftLbl=liftBtn.querySelector('span'),lyrs=[].slice.call(tip.querySelectorAll('.lyr'));
-var flatIn=segFlat.firstElementChild,foldIn=segFold.firstElementChild,foldShade=segFold.querySelector('.fold-shade'),foldLite=segFold.querySelector('.fold-lite'),bend=tip.querySelector('.bend'),crease=segFold.querySelector('.crease'),coverEl=D.getElementById('cover');
+var flatIn=segFlat.firstElementChild,foldIn=segFold.firstElementChild,flap=segFold.querySelector('.flap'),foldLite=flap.querySelector('.fold-lite'),under=flap.querySelector('.under'),bend=tip.querySelector('.bend'),crease=flap.querySelector('.crease'),coverEl=D.getElementById('cover'),tclip=tip.querySelector('.tclip');
 var sm=function(a,b,x){x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)},tabPark=60;
 /* where the tab parks when the sheet is up: just clear of the title's overprint, on the bared plate */
 function parkTab(){var t=D.getElementById('book-title').getBoundingClientRect(),r=tip.getBoundingClientRect();tabPark=Math.max(12,innerWidth>=900?24:t.bottom-r.top+10)}
-/* the fold: the hinge side [0,F] lies flat; the free side [F,H] turns up about the fold line by th degrees.
-   As p goes 0 to 1 the fold line runs from the free edge to the hinge, so the whole sheet ends folded back over the hinge,
-   out of the plate's box, and nothing is left cut off. The tab rides the free edge. */
-function fold(p){var H=tip.offsetHeight||1,pc=clamp(p,0,1),F=H*(1-pc),th=pc<=0?Math.max(p,-.06)*120:180*Math.pow(pc,.72),r=th*Math.PI/180,sn=Math.sin(r),cs=Math.cos(r);
-  segFlat.style.transform='translateY('+(F-H).toFixed(1)+'px)';flatIn.style.transform='translateY('+(H-F).toFixed(1)+'px)';
-  segFold.style.transform='translateY('+F.toFixed(1)+'px) rotateX('+th.toFixed(2)+'deg)';foldIn.style.transform='translateY('+(-F).toFixed(1)+'px)';
-  var L=H-F,ss=Math.max(0,sn);
-  foldShade.style.opacity=(th>90?.55+.45*(-cs):.35*(1-cs)).toFixed(3);
-  crease.style.opacity=(ss*.9).toFixed(3);foldLite.style.opacity=(ss*(th<120?1:.5)).toFixed(3);
-  bend.style.transform='translateY('+F.toFixed(1)+'px)';bend.style.opacity=(Math.min(1,L/18)*Math.sin(Math.min(r,2.6))*(1-sm(.85,1,pc))).toFixed(3);
-  /* contact shadow: on the bared plate just under the fold line, deepest while the flap stands up */
-  tsh.style.transform='translateY('+F.toFixed(1)+'px) scaleY('+(.25+Math.min(1,L/H*2.2)*ss).toFixed(3)+')';tsh.style.opacity=(Math.min(1,L/24)*ss*.9).toFixed(3);
-  /* shade from the overhang on the flat part above the fold, once the flap leans back over it */
+/* sizes for the fold: the plate, its diagonal, and the oversized boxes that carry the two parts of the sheet */
+var TG={W:1,H:1,BW:1,BH:1,dg:1,tabX:1},gx=.82,foldA0=-15;
+function tsize(){var W=tip.offsetWidth||1,H=tip.offsetHeight||1,dg=Math.hypot(W,H),BW=Math.ceil(dg*2.2),BH=Math.ceil(dg*1.05);
+  TG={W:W,H:H,BW:BW,BH:BH,dg:dg,tabX:liftBtn.offsetLeft+liftBtn.offsetWidth/2,tabY:liftBtn.offsetTop};
+  [segFlat,segFold].forEach(function(e){e.style.width=BW+'px';e.style.height=BH+'px'});[flatIn,foldIn].forEach(function(e){e.style.width=W+'px';e.style.height=H+'px'});
+  flap.style.width=BW+'px';flap.style.height=Math.ceil(dg)+'px';bend.style.width=BW+'px';tsh.style.width=BW+'px';tsh.style.height=Math.round(H*.3)+'px';tshade.style.height=Math.round(H*.22)+'px';
+  tclip.style.perspective=Math.max(1000,Math.round(dg*1.6))+'px'}
+/* the grab point sets the fold's tilt: right of centre lifts the right corner first (8 to 20 degrees), left lifts the left */
+function aim(fx){gx=clamp(fx,.06,.94);var k=Math.min(1,Math.abs(gx-.5)/.42);foldA0=(gx>=.5?-1:1)*(8+12*k)}
+var f2=function(n){return n.toFixed(2)};
+/* the fold: a line through the grab point at the tilt, F = H(1 - p) down the plate there. The hinge side lies flat, the free side
+   turns up about the line by th degrees. As p goes 0 to 1 the line runs to the hinge and levels, so the sheet ends folded back over
+   the hinge, out of the plate's box. The tab rides the free edge. */
+function fold(p){var W=TG.W,H=TG.H,BW=TG.BW,BH=TG.BH,pc=clamp(p,0,1),th=pc<=0?Math.max(p,-.06)*120:180*Math.pow(pc,.72),r=th*Math.PI/180,sn=Math.sin(r),cs=Math.cos(r);
+  var al=foldA0*(1-sm(.45,.96,pc)),ar=al*Math.PI/180,sa=Math.sin(ar),ca=Math.cos(ar),fx=gx*W,fy=H*(1-pc),nx=-sa,ny=ca,dm=0;
+  [[0,0],[W,0],[0,H],[W,H]].forEach(function(c){var d=(c[0]-fx)*nx+(c[1]-fy)*ny;if(d>dm)dm=d});
+  var turn=' rotate('+f2(al)+'deg)',back=' rotate('+f2(-al)+'deg) translate('+f2(-fx)+'px,'+f2(-fy)+'px)';
+  segFlat.style.transform='translate('+f2(fx-BW/2)+'px,'+f2(fy-BH)+'px)'+turn;flatIn.style.transform='translate('+f2(BW/2)+'px,'+BH+'px)'+back;
+  segFold.style.transform='translate('+f2(fx-BW/2)+'px,'+f2(fy)+'px)'+turn+' rotateX('+f2(th)+'deg)';foldIn.style.transform='translate('+f2(BW/2)+'px,0)'+back;
+  flap.style.transform='translate('+f2(fx)+'px,'+f2(fy)+'px)'+turn+' translate('+f2(-BW/2)+'px,0)';
+  var ss=Math.max(0,sn),under1=sm(80,100,th),sc='scaleY('+(dm/TG.dg).toFixed(4)+')';
+  under.style.transform=sc;foldLite.style.transform=sc;
+  foldLite.style.opacity=(ss*(1-under1)).toFixed(3);under.style.opacity=under1.toFixed(3);crease.style.opacity=(ss*.8).toFixed(3);
+  var edgeT='translate('+f2(fx-BW/2)+'px,'+f2(fy)+'px)'+turn;
+  bend.style.transform=edgeT;bend.style.opacity=(Math.min(1,dm/18)*Math.sin(Math.min(r,2.6))*(1-sm(.85,1,pc))).toFixed(3);
+  /* contact shadow: on the bared plate just past the fold line, deepest while the flap stands up */
+  tsh.style.transform=edgeT+' scaleY('+(.25+Math.min(1,dm/H*2.2)*ss).toFixed(3)+')';tsh.style.opacity=(Math.min(1,dm/24)*ss*.9).toFixed(3);
+  /* shade from the overhang on the flat part, once the flap leans back over it */
   tshade.style.transform='scaleY('+(.3+.7*Math.max(0,-cs)).toFixed(3)+')';tshade.style.opacity=(th>70?Math.min(1,(th-70)/40)*(1-sm(.82,1,pc)):0).toFixed(3);
   thru.style.opacity=(.5*(1-sm(0,.9,pc))).toFixed(3);
-  /* the free edge, projected: F + L cos th. The tab hangs from it, and parks under the title once the sheet is up */
-  var edge=F+L*cs,top=tabPark;
-  liftBtn.style.transform='translateY('+(Math.max(edge,top)-H).toFixed(1)+'px)';
+  /* the free edge under the tab, projected: it rises by d cos(tilt)(1 - cos th), and leans with the reflected edge */
+  var d=(TG.tabX-fx)*nx+(H-fy)*ny,edge=H,rot=0;
+  if(d>0){edge=H-d*ca*(1-cs);rot=Math.atan2(sa*ca*(1-cs),ca*ca+sa*sa*cs)*180/Math.PI*sm(0,30,d)}
+  /* the tab keeps its rest offset from the edge (it hangs below it on phone, sits just inside it wide) and parks at the top */
+  var o=TG.tabY,ty=Math.max(edge-(H-o),tabPark-12);if(ty<=tabPark-12+.5)rot=0;
+  liftBtn.style.transform='translateY('+f2(ty-o)+'px) rotate('+f2(rot)+'deg)';
   return pc}
 function tissueRender(s){var p=s.x<0?rb(s.x,1):s.x>1?1+rb(s.x-1,1):s.x,pc=fold(p);
   var q=1-pc;lyrs.forEach(function(l){var d=+l.dataset.depth||0,dx=+l.dataset.dx||0,dy=+l.dataset.dy||0;l.style.translate=(dx*d*2.2*q).toFixed(2)+'px '+(dy*d*1.4*q+d*.8*q).toFixed(2)+'px';l.style.scale=String(1+d*.006*q)});
   var up=s.tg>.5;if(liftBtn.getAttribute('aria-pressed')!==String(up)){liftBtn.setAttribute('aria-pressed',String(up));liftLbl.textContent=up?'Lower the tissue':'Lift the tissue';tip.classList.toggle('up',up)}}
+/* the hand sets the fold: where it grabs, and where it travels across the plate while it lifts */
+var tipDown=false;
+tip.addEventListener('pointerdown',function(e){if(e.target.closest('button'))return;var r=tip.getBoundingClientRect();tipDown=true;aim((e.clientX-r.left)/r.width)});
+tip.addEventListener('pointermove',function(e){if(!tipDown||!TS.drag)return;var r=tip.getBoundingClientRect(),t=(e.clientX-r.left)/r.width;aim(gx+(clamp(t,.06,.94)-gx)*.35)});
+['pointerup','pointercancel'].forEach(function(ev){tip.addEventListener(ev,function(){tipDown=false})});
+tsize();
 var TS=Spring({x:0,k:120,z:.86,render:tissueRender});
 dragger(tip,'y',function(){return tip.getBoundingClientRect().height},TS,{render:tissueRender,ignore:'button'});
-liftBtn.addEventListener('click',function(){TS.to(TS.tg>.5?0:1)});
+liftBtn.addEventListener('click',function(){aim(TG.tabX/TG.W);if(COMP.hint)COMP.hint();TS.to(TS.tg>.5?0:1)});
 TS.jump(0);
-COMP.tissue=function(p){TS.jump(p)};
+COMP.tissue=function(p,g){if(g!==undefined)aim(g);TS.jump(p)};
 /* the corner lift: the free edge curls a little off the plate, once, then rests */
-function cornerLift(a){fold(a)}
+function cornerLift(a){if(a>0)aim(.86);fold(a)}
 COMP.corner=cornerLift;
 /* first paint: hold the cut-out and glow layers until every plate layer has decoded (the placeholder carries 0 to 100 ms) */
 var plateImgs=[].slice.call(tip.querySelectorAll('img'));
@@ -729,7 +772,7 @@ COMP.ready=Promise.all(plateImgs.map(function(im){return (im.decode?im.decode():
 var titleEl=D.getElementById('book-title'),tCv=D.createElement('canvas').getContext('2d');
 function fitTitle(){var cs=getComputedStyle(coverEl),wide=innerWidth>=900,col=coverEl.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
   tCv.font='400 100px Ultra, serif';var m=tCv.measureText('Weighing').width*1.01;var target=wide?Math.min(col*.74,1000):col+6;var fs=target/m*100;if(wide)fs=Math.min(fs,224);
-  coverEl.style.setProperty('--tfs',fs.toFixed(1)+'px');parkTab();if(TS)tissueRender(TS)}
+  coverEl.style.setProperty('--tfs',fs.toFixed(1)+'px');parkTab();tsize();if(TS)tissueRender(TS)}
 fitTitle();addEventListener('resize',fitTitle);
 
 /* ---------- 2. opener: build the sorts for the stick ---------- */
@@ -786,12 +829,13 @@ function setIdx(i,instant){if(i===cur)return;var up=i>cur,prev=cur;cur=i;
 /* the heart (what it felt like) cools to ash and shrinks one step per entry, while the evidence pan fills */
 function panState(svg,i){var hg=svg.querySelector('.heart-g'),hot=svg.querySelector('.heart-hot'),ash=svg.querySelector('.heart-ash'),ev=svg.querySelector('.ev-g');if(!hg)return;var t=i/6;
   hg.style.transform='scale('+(1-.38*t).toFixed(3)+')';hot.style.opacity=(1-t).toFixed(3);ash.style.opacity=Math.min(1,t*1.2).toFixed(3);ev.style.transform='scale('+(.72+.34*t).toFixed(3)+')'}
-/* phone: the ledger is a window under a fixed scale band. It scrolls so the current entry is whole, the one before it shows
-   above under a soft edge, and the blank entries still to come show below. Wide, the whole ledger is set out. */
+/* phone: the ledger is a window under a fixed scale band. It scrolls so the current entry is whole, with as many whole
+   earlier entries above it as fit, and the blank entries still to come below. Wide, the whole ledger is set out. */
 var lgEl=D.getElementById('ledger'),lwin=D.getElementById('lwin');
 function placeLedger(i,instant){var view=lgEl.parentNode,flat=innerWidth>=900||D.getElementById('gradient').classList.contains('still');
-  var y=0;if(!flat&&i>=0){var vh=view.clientHeight,li=rows[i],top=li.offsetTop,bot=top+li.offsetHeight;y=clamp(bot+(i===rows.length-1?14:64)-vh,0,Math.max(0,top-30))}
-  lwin.classList.toggle('deep',y>0);
+  /* snapped to whole rows: the window starts on a row's top rule, so no entry is ever sliced under the header */
+  var y=0;if(!flat&&i>=0){var vh=view.clientHeight,bot=rows[i].offsetTop+rows[i].offsetHeight+(i===rows.length-1?4:40);
+    for(var k=0;k<=i;k++){y=rows[k].offsetTop;if(bot-y<=vh)break}}
   if(!window.gsap||instant||reduce.matches){if(window.gsap)gsap.set(lgEl,{y:-y});else lgEl.style.transform='translateY('+(-y)+'px)';return}
   gsap.to(lgEl,{y:-y,duration:.5,ease:'power3.out',overwrite:true})}
 /* phone: the balance sits down on the name under it; wide: it is centred in its column */
@@ -814,8 +858,11 @@ COMP.scaleTo=function(i){cur=-1;setIdx(i,true)};
        then it turns away on its far edge past edge-on, so the hollow inside of the porcelain shows, and leaves */
     var lift=sm(0,.12,pc),ang=12*lift+148*clamp(p,-.08,1.04),z=34*lift+26*pc;
     var tt=clamp(s.v*2.4,-5,5);tilt+=(tt-tilt)*.25;
-    fr.style.transform='translate('+(pc*16).toFixed(2)+'%,'+(-lift*3+pc*4).toFixed(2)+'%) translateZ('+z.toFixed(1)+'px) rotateY('+ang.toFixed(2)+'deg) rotateZ('+(-tilt-pc*8).toFixed(2)+'deg)';
-    fr.style.setProperty('--mo',(1-sm(.8,1,p)).toFixed(3));        /* nothing left as a sliver at 100 */
+    /* the shell swings out to the left as it turns, so its hinge edge clears the meaning slip before the stamp lands */
+    var sw=sm(.06,.55,pc);
+    fr.style.transform='translate('+(-24*sw).toFixed(2)+'%,'+(-lift*3+pc*4).toFixed(2)+'%) translateZ('+z.toFixed(1)+'px) rotateY('+ang.toFixed(2)+'deg) rotateZ('+(-tilt-pc*8).toFixed(2)+'deg)';
+    var mo=1-sm(.8,1,p);fr.style.setProperty('--mo',mo.toFixed(3));        /* nothing left as a sliver at 100 */
+    fr.style.setProperty('--so',((1-sm(.16,.42,pc))*mo).toFixed(3));
     var r=ang*Math.PI/180,cx=Math.max(.06,Math.abs(Math.cos(r)));
     msh.style.transform='translate('+(6+30*lift+30*pc).toFixed(1)+'px,'+(9+20*lift+26*pc).toFixed(1)+'px) scaleX('+cx.toFixed(3)+') rotateZ('+(-tilt-pc*8).toFixed(2)+'deg)';
     msh.style.opacity=((.7-.25*lift)*(1-sm(.25,.5,pc))).toFixed(3);   /* gone before the meaning lands */
@@ -824,8 +871,10 @@ COMP.scaleTo=function(i){cur=-1;setIdx(i,true)};
     var n=Math.round(pc*100);grip.setAttribute('aria-valuenow',n);grip.setAttribute('aria-valuetext',n===0?'Showing what was said':n===100?'Showing what it says':n+' percent lifted')}
   var S=Spring({x:0,k:150,z:.8,render:render});
   var off=function(){return root.classList.contains('both')};
-  dragger(stage,'x',function(){return W},S,{render:render,lockAxis:true,disabled:off,ignore:'.grip'});
-  dragger(grip,'x',function(){return W},S,{render:render,disabled:off,stop:true});
+  /* a full open takes three quarters of the plate's width, so a drag back across the plate always reaches the close side;
+     the lug travels its own track, 1:1 under the finger */
+  dragger(stage,'x',function(){return W*.75},S,{render:render,lockAxis:true,disabled:off,ignore:'.grip'});
+  dragger(grip,'x',function(){return W-64},S,{render:render,disabled:off,stop:true});
   grip.addEventListener('keydown',function(e){var st={ArrowRight:.1,ArrowUp:.1,ArrowLeft:-.1,ArrowDown:-.1,PageUp:.25,PageDown:-.25}[e.key];var t=S.tg;
     if(st!==undefined)t=clamp(Math.round((t+st)*100)/100,0,1);else if(e.key==='Home')t=0;else if(e.key==='End')t=1;else return;e.preventDefault();S.to(t)});
   both.addEventListener('click',function(){var on=!root.classList.contains('both');root.classList.toggle('both',on);both.setAttribute('aria-pressed',String(on));both.textContent=on?'Show the mask':'Show both';stage.style.paddingBottom=on?(says.offsetHeight+24)+'px':'';if(!on){measure();render(S)}});
@@ -860,6 +909,8 @@ function drawHand(){hand.setAttribute('transform','rotate('+handA.a.toFixed(2)+'
 function swing(m,instant){if(m===curM)return;curM=m;secs.forEach(function(s,i){s.classList.toggle('on',i===m)});ixRows.forEach(function(r,i){r.classList.toggle('on',i===m)});
   var a=td.__mids[m];if(window.gsap&&!instant&&!reduce.matches){gsap.killTweensOf(handA);gsap.to(handA,{a:a,duration:.5,ease:'power3.out',onUpdate:drawHand})}else{handA.a=a;drawHand()}}
 swing(0,true);
+function dialRelease(){var h=innerWidth>=900?0:ixRows[ixRows.length-1].offsetHeight+4;dialbox.style.marginBottom=h+'px';D.getElementById('index').style.marginTop=(-h)+'px'}
+dialRelease();addEventListener('resize',dialRelease);D.fonts&&D.fonts.ready.then(dialRelease);
 ixRows.forEach(function(r,i){var a=r.querySelector('a');a.addEventListener('focus',function(){swing(i)});a.addEventListener('pointerenter',function(){swing(i)})});
 /* one index drives both: on phone the movement is the first row clear of the sticky dial; wide, the row at the reading line */
 var mapEl=D.getElementById('contents'),pickQ=false;
@@ -889,8 +940,9 @@ mm.add({motion:'(prefers-reduced-motion: no-preference)',still:'(prefers-reduced
   var cl={a:0},tHint=gsap.timeline({paused:true,onUpdate:function(){if(TS.x===0&&!TS.drag)cornerLift(cl.a)}})
     .to(cl,{a:.075,duration:.42,ease:'power2.out'})
     .to(cl,{a:0,duration:.9,ease:'power3.inOut'},'+=.28')
-    .add(function(){cornerLift(0)});
+    .add(function(){if(TS.x===0&&!TS.drag)cornerLift(0)});
   COMP.ready.then(function(){gsap.delayedCall(.18,function(){if(TS.x===0&&!TS.drag)tHint.play()})});
+  COMP.hint=function(){if(tHint.isActive())tHint.kill()};
   tip.addEventListener('pointerdown',function(){if(tHint.isActive()){tHint.kill();cornerLift(0)}});
   lyrs.forEach(function(l){var d=+l.dataset.depth||0;if(!d)return;gsap.to(l,{y:-d*7,ease:'none',scrollTrigger:{trigger:'#cover',start:'top top',end:'bottom top',scrub:true}})});
 

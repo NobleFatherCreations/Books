@@ -38,7 +38,8 @@ D = defs.append
 
 # ---------- stand (fixed) ----------
 # plinth steps
-steps = [(236, 404, 342, 358), (206, 434, 358, 378), (176, 464, 378, 402)]
+# Round 5: the steps are narrowed so the sunk pan at entry 7 (and the left pan at entry 1) clears the plinth by 8 px or more
+steps = [(242, 398, 342, 358), (217, 423, 358, 378), (192, 448, 378, 402)]
 stand = []
 S = stand.append
 for i, (x0, x1, y0, y1) in enumerate(steps):

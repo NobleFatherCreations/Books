@@ -415,3 +415,112 @@ Both are under the 1.2 MB ceiling. Paper fell from about 1070 KB in round 3, mos
   - The 1440 scene name still spans only the ledger column (jury Typographic 3).
   - The cover plate keeps its CSS line screen; only the figure's screen was replaced.
 - **Testing limits.** Chromium only: no iOS Safari or device check. Nested `preserve-3d` with `backface-visibility`, CSS `mask-image` and View Transitions most need that check. Motion was judged from frames, not video.
+
+## Round 5 fixes (2026-12-01)
+
+Scope: the shortest path in `GATE3-JURY-R4.md`, worked in its order, phone first. Source `comp-final.src.html`, rebuilt with `build-final.py`. Also changed: `draw-scale.py` (and so `scale-engraved.svg.txt`), and the two paper tiles `assets/comp/tex-paper.webp` and `tex-paper-night.webp`. Not touched: `library/scale`, `build_scale_v2.py`, `design/scale-v7` and the book text. Nothing was committed or deployed, and no agents were spawned. No scores are claimed.
+
+Before and after: `proof5-before-*` frames come from a saved copy of the round-4 build (with its original paper tiles), and `proof5-after-*` from this build. Both were driven by the same real-mouse script. The jury's own round-4 frames in `/tmp/jr4/` are also "before" evidence.
+
+### 1. Mask: Fixed
+- **The shell never crosses text.**
+  - As it turns, the shell swings out to the left by 24% of its width. By the half-turn its hinge edge sits at the plate's left edge, clear of the meaning slip.
+  - The polite slip fades out between 16% and 42%, so it is gone before 50%.
+  - The stamp is unchanged: it still lands at 55%.
+  - A bounding-box check of every shell part (face, rim slices, inside, polite slip) against the stamped slip gives 0 px of overlap at 55, 65, 80 and 100.
+  - Frames:
+    - `final-*-390-lens-0/30/45/55/80/100`.
+    - Before and after at the jury's worst frames: `proof5-before-night-390-mask-back30` (the shell cuts "A|request") against `proof5-after-night-390-mask-back30` (clear).
+- **Direction-aware release.**
+  - This applies to both the mask and the tissue.
+  - When closing from open, a release below 75 closes. When opening from shut, a release above 25 opens. Flicks still project.
+  - A one-third-plate drag back from open closes: `shortBack: 0` in all four runs.
+- **Drag distance.**
+  - On the plate, a full open now takes 75% of the stage width. The lug travels 1:1 on its own track.
+  - Real drag values match the drag fraction: 30, 45, 55 and 80.
+  - The jury's drag back (60% to 5% of the plate) reads 67 at 30% and 33 at 5%, then releases to 0 at both widths and in both themes (`final-*-lens-back-drag`, `lens-back-rest`).
+  - Round-4 build, same script: 75, then 50, then a release to 0. On a slightly shorter drag it sat on the 50 line, which is how the jury got it to spring open.
+
+### 2. Tissue: Fixed (one weakness below)
+- **Tilted fold.**
+  - The fold is now a line through the grab point, tilted 8° to 20° by how far off centre the hand grabs. A grab right of centre lifts the right corner first, and a grab left of centre lifts the left.
+  - The tilt follows the hand sideways during the drag, and it eases to level between 45% and 96%.
+  - How it is built: two oversized boxes, each turned to the fold angle and clipped on the fold line. Each carries a counter-turned copy of the plate-sized sheet. It uses transforms only, and everything is still clipped to the plate.
+  - The tab rides the projected free edge and leans with the reflected edge.
+  - Frames:
+    - A drag from the right corner: `final-*-390-tissue-corner-early`, `tissue-corner-mid`, `tissue-mid`, `tissue-late`, and 1440 `tissue-corner-mid`.
+    - Before and after: `proof5-before-*-390-tissue-t50` (level blind, grey band) against `proof5-after-*-390-tissue-t50`.
+- **Rounded crease.** A 12 px roll sits on the fold line: lit crown, then a warm shade where the sheet turns under.
+- **Underside.**
+  - Past edge-on, the flap shows a warm translucent glassine: light at the crease, deeper amber toward the free edge, with the plate showing through.
+  - The flat grey `fold-shade` band is gone.
+  - Night has its own warmer, darker underside, with no cold grey (checked on a crop of `final-night-390-tissue-mid` and `tissue-late`).
+- **Bug found and fixed.**
+  - The corner-lift hint's last step reset the fold to 0 without checking for a hand or a lift. A lift made during the first 1.6 s could snap shut on screen.
+  - That step now has the same guard as the rest of the hint, and a tap on the tab stops the hint.
+
+### 3. Phone text at rest: Fixed
+- **Ledger.**
+  - The window now snaps to whole rows. It starts on a row's top rule with as many whole earlier entries as fit.
+  - The top fade is removed, since no row is cut any more.
+  - Frames:
+    - `final-*-390-scene-1/4/7`. Entry 7 shows harmful, controlling and abusive whole.
+    - Before and after: `proof5-before-*-390-scene-7` (half row under the header) against `proof5-after-*-390-scene-7`.
+- **Contents dial.**
+  - The dial now lets go as row VI reaches its lower rule. Its bottom margin equals row VI's height, cancelled by a negative top margin on the index, so the layout does not move.
+  - A 30 px paper fade under the dial's rule means rows I to V pass under it softly instead of being sliced.
+  - Frames: `final-*-390-contents`, `contents-vi-0/1/2` and `contents-end` (row VI always whole). The jury's `night-m2` is the before.
+
+### 4. Small craft: Fixed
+- **Cover plate screen.**
+  - The 45° line screen is replaced by a fine stochastic grain: an inline SVG noise tile, multiplied at 22%, with no request.
+  - Before and after, zoomed: `proof5-before-*-390-plate-zoom` (stripes) against `proof5-after-*-390-plate-zoom`.
+- **Entry 7 pan.**
+  - The plinth steps are narrowed to 156, 206 and 256 units wide (from 168, 228 and 288).
+  - The sunk evidence bowl now clears the bottom step by about 9 units at entry 7, and the left bowl clears it by about 9 at entry 1 (`final-*-390-scene-7`, `scene-1`).
+- **Paper specks.**
+  - Both tiles were retouched. Pixels darker than a 21 px median of the tile by more than 9 (Paper) or 7 (Night) levels are replaced with the median plus the original fine grain. The tile is wrap-padded, so it stays seamless.
+  - The "⌒" and "\\" ticks are gone (`final-paper-390-lens-0` under the grip, `cover-800ms`, `scene-4`).
+
+### 5. 1440: Fixed (one weakness below)
+- **Scene name.**
+  - The name now runs across both columns, over the beam, at up to 21svh high: "unkind" is about 840 px wide (`final-*-1440-scene-4`).
+  - The ledger widened from 10rem to 11.75rem, so "inconsiderate" now ends 29 px clear of the column rule (it was 1 px; measured in `proof5`).
+- **Cover.**
+  - The plate now runs the full 900 px, bleeding off the top, the right and the foot.
+  - The tab sits on the sheet, just inside its free edge, and parks at the top when lifted.
+  - The tagline, lede and buttons are anchored to the foot of the left column (`final-*-1440-cover-800ms`, `proof5-*-1440-cover`).
+
+### Earlier fixes, re-checked (`shoot5.js`, both themes, 390 at 2x and 1440)
+- **Selection:** 0 during the tissue, mask and card drags.
+- **No page jump:** the 1440 lift reads `scrollY` 0 → 0.
+- **First paint:** the placeholder plate shows at 0 ms with no discs (`cover-0ms`, `cover-100ms`).
+- **Unchanged and working:**
+  - the dial hand at VI at the end;
+  - the reduced-motion ledger, with every row printed and nothing hidden;
+  - the two-way mask;
+  - the whole interlude V;
+  - the card opening at 0°;
+  - the cooling heart and the filling evidence.
+
+### Checks
+- 0 console errors and 0 page errors in all runs.
+- 0 requests to any non-local host.
+- Horizontal overflow 0 px at 360, 390, 430 and 1440 across a full scroll.
+- After a full scroll, the only element at opacity 0 is the meaning under the mask at rest (`P.says`), which is intended.
+- **Motion:**
+  - The tissue, tab, shadows, bend, flap, mask, ledger and dial hand animate transform and opacity only.
+  - The dial's bottom margin is set once on load and resize, not per frame.
+- **Weight after a full scroll at 390:** 938 KB on Paper (27 files) and 955 KB on Night (28 files). The page is 109 KB.
+
+Boards rebuilt: `_board-final-phone-paper.jpg` and `_board-final-phone-night.jpg`, 20 phone states each, including the corner-grab fold and the full mask sequence.
+
+### Honest weaknesses
+- **Tab on the flap.** At 390 the pull tab rides the flap's free edge and covers much of the narrow underside band mid-fold (`final-*-390-tissue-mid`). It reads as a label on the edge, but it hides some of the new underside.
+- **The fold is a hinge, not a curl.** It is still a straight crease of fixed radius. Mid-fold, the far corner lags in a straight line rather than bending.
+- **The shell leaves the plate.** Swung clear, the mask turns at the plate's left edge and briefly passes over the sheet's margin (`lens-45`). It is clear of text, but it is a less centred turn than round 4's.
+- **1440 cover:** about 250 px of empty ground remains mid-left, between the title and the tagline. The scene still has about 180 px of empty ground under the scale.
+- **Dial fade:** on Night the fade under the dial's rule reads faintly as a flat band against the textured ground.
+- **The proof's dial frames do not show the arrival moment.** In `contents-vi-*` the sticky had already let go in the test, so those frames show that row VI is whole, not the exact frame where it arrives under the dial.
+- **Paper tiles:** the retouch softens the grain slightly where specks were removed.
+- **Unrelated working-tree changes:** `git status` also shows changes in `library/scale/` dated 2026-11-30. They predate this session and were not made by it.
