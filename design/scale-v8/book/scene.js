@@ -28,7 +28,7 @@ function setIdx(i,instant){if(i===cur)return;var up=i>cur,prev=cur;cur=i;
     notches.forEach(function(nt,n){nt.classList.toggle('on',n===i)});
     slips.forEach(function(sl,n){var on=n<i,was=sl.classList.contains('in');sl.classList.toggle('in',on);
       if(still){sl.style.opacity=on?1:0;sl.style.transform='';return}
-      if(on&&!was)gsap.fromTo(sl,{y:-150,opacity:1},{y:0,duration:.6,ease:'bounce.out'});else if(!on&&was)gsap.to(sl,{y:-150,opacity:0,duration:.25,ease:'power2.in'})});
+      if(on&&!was)gsap.fromTo(sl,{y:-150,opacity:1},{y:0,duration:.6,ease:'power4.out'});else if(!on&&was)gsap.to(sl,{y:-150,opacity:0,duration:.25,ease:'power2.in'})});
     if(!still)gsap.to(drum,{yPercent:-100/7*i,duration:.34,ease:'power3.out'});else drum.style.transform='translateY('+(-100/7*i)+'%)';
     if(still)engine.jump(ANG(i));else engine.set(ANG(i),up?30:-30);
     panState(scaleSvg,i);placeLedger(i,still)}

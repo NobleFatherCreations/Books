@@ -28,7 +28,7 @@ var tip=D.getElementById('tip'),segFlat=D.getElementById('segFlat'),segFold=D.ge
 var flatIn=segFlat.firstElementChild,foldIn=segFold.firstElementChild,flap=segFold.querySelector('.flap'),foldLite=flap.querySelector('.fold-lite'),under=flap.querySelector('.under'),bend=tip.querySelector('.bend'),crease=flap.querySelector('.crease'),coverEl=D.getElementById('cover'),tclip=tip.querySelector('.tclip');
 var sm=function(a,b,x){x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)},tabPark=60;
 /* where the tab parks when the sheet is up: just clear of the title's overprint, on the bared plate */
-function parkTab(){var t=D.getElementById('book-title').getBoundingClientRect(),r=tip.getBoundingClientRect();tabPark=Math.max(12,innerWidth>=900?24:t.bottom-r.top+10)}
+function parkTab(){var t=D.getElementById('book-title').getBoundingClientRect(),r=tip.getBoundingClientRect();tabPark=Math.max(12,innerWidth>=900?24:t.bottom-r.top+20)}
 /* sizes for the fold: the plate, its diagonal, and the oversized boxes that carry the two parts of the sheet */
 var TG={W:1,H:1,BW:1,BH:1,dg:1,tabX:1},gx=.82,foldA0=-15;
 function tsize(){var W=tip.offsetWidth||1,H=tip.offsetHeight||1,dg=Math.hypot(W,H),BW=Math.ceil(dg*2.2),BH=Math.ceil(dg*1.05);
@@ -93,5 +93,13 @@ function fitTitle(){var cs=getComputedStyle(coverEl),wide=innerWidth>=900,col=co
   tCv.font='400 100px Ultra, serif';var m=tCv.measureText('Weighing').width*1.01;var target=wide?Math.min(col*.74,1000):col+6;var fs=target/m*100;if(wide)fs=Math.min(fs,224);
   coverEl.style.setProperty('--tfs',fs.toFixed(1)+'px');parkTab();tsize();if(TS)tissueRender(TS)}
 fitTitle();addEventListener('resize',fitTitle);
+
+/* the corner lift: once, the free corner lifts off the plate a little and settles, so the hand knows the tissue lifts (instant stop on touch; none under reduced motion) */
+(function(){if(reduce.matches)return;var t0=0,id=0,dead=false;function out(p){return 1-Math.pow(1-p,3)}function inout(p){return p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2}
+function stop(){dead=true;cancelAnimationFrame(id);if(TS.x===0&&!TS.drag)cornerLift(0)}
+tip.addEventListener("pointerdown",stop);liftBtn.addEventListener("click",stop);
+function frame(t){if(dead)return;var e=t-t0,a=0;if(e<420)a=.075*out(e/420);else if(e<1120)a=.075;else if(e<2020)a=.075*(1-inout((e-1120)/900));else{cornerLift(0);return}
+ if(TS.x===0&&!TS.drag)cornerLift(a);id=requestAnimationFrame(frame)}
+COMP.ready.then(function(){setTimeout(function(){if(dead||TS.x!==0||TS.drag)return;t0=performance.now();id=requestAnimationFrame(frame)},180)})})();
 
 })();

@@ -44,7 +44,7 @@ js = "\n".join(L[788:845])                       # the balance engine, steps, le
 js = js.replace("'#scaleWrap svg'", "'#scaleWrap8 svg'").replace("D.getElementById('nowT')", "D.getElementById('nowT8')").replace("'#ledger li:not(.lg-head)'", "'#ledger8 li'")
 js = js.replace("D.getElementById('ledger')", "D.getElementById('ledger8')").replace("D.getElementById('lwin')", "D.getElementById('lwin8')").replace("D.getElementById('gradient')", "D.getElementById('gradient8')")
 js = js.replace("'.slip'", "'.sl8'").replace("classList.contains('still')", "classList.contains('still')")
-js = js.replace("COMP.scaleTo=function(i){cur=-1;setIdx(i,true)};", "")
+js = js.replace("COMP.scaleTo=function(i){cur=-1;setIdx(i,true)};", "").replace("ease:'bounce.out'", "ease:'power4.out'")
 js = js.replace("scaleSvg.querySelectorAll('.slip')", "scaleSvg.querySelectorAll('.sl8')")
 pre = ('(function(){"use strict";var D=document,reduce=matchMedia("(prefers-reduced-motion: reduce)"),COMP={};var clamp=function(v,a,b){return v<a?a:v>b?b:v};\n'
        'var scene=D.getElementById("gradient8");if(!scene)return;\n')

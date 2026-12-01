@@ -83,19 +83,7 @@ footer{border-top:2px solid var(--ink);background:var(--sf)}
 body:not([data-quiet]):not([data-page=crisis]) .o-title{filter:url(#impressl)}
 [data-discreet] .o-title{filter:none}
 
-/* the Lens, with the owner's figure: the porcelain mask sits half off his face and lifts away as the slider moves (core sets --f on the slip, 0 to 1) */
-:root{--fb:url(V8F/fig-bare-paper.webp);--mk:url(V8F/fig-mask-paper.webp)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=paper]){--fb:url(V8F/fig-bare-night.webp);--mk:url(V8F/fig-mask-night.webp)}}
-:root[data-theme=night]{--fb:url(V8F/fig-bare-night.webp);--mk:url(V8F/fig-mask-night.webp)}
-.slip{border:2px solid var(--ink);border-radius:2px;outline:0;box-shadow:3px 3px 0 var(--ink)}
-.slip-fig{float:right;position:relative;width:72px;height:101px;margin:0 0 4px 12px;background:var(--fb) 0 0/100% 100% no-repeat;border:2px solid var(--ink);overflow:hidden}
-.slip-fig::after{content:"";position:absolute;left:6.75%;top:33.62%;width:51.25%;height:44.55%;background:var(--mk) 0 0/100% 100% no-repeat;transform-origin:12% 46%;
-  transform:translate(calc(var(--f,0)*-18%),calc(var(--f,0)*-3%)) rotate(calc(var(--f,0)*-22deg))}
-@media (prefers-reduced-motion:no-preference){.slip.step .slip-fig::after{transition:transform .24s var(--ease)}}
-html:not(.js) .slip-fig{display:none}
-[data-discreet] .slip-fig{display:none}
-@media print{.slip-fig{display:none}}
-.slip-ctl{clear:both}
+
 
 /* ---- the labelled cards: the short answer, scenes, try-its, asks, warnings, pulls. One system: a card-stock panel, a hard shadow,
    and a vermilion index tab in the corner set in the display face. Text inside is Crimson Pro at reading size, never small. ---- */
@@ -224,3 +212,11 @@ footer .credits{font-size:.95rem;color:var(--ink2)}
 .imp .roller{position:absolute;top:-10px;bottom:-10px;left:0;width:30px;z-index:3;border-radius:15px;opacity:0;visibility:hidden;pointer-events:none;background:linear-gradient(90deg,#000 0,#2a2523 30%,#4b4542 45%,#1a1716 70%,#000);box-shadow:0 10px 16px -8px rgba(0,0,0,.6)}
 .imp .platen{position:absolute;left:-10px;right:-10px;top:-8px;bottom:-8px;z-index:4;opacity:0;visibility:hidden;pointer-events:none;border-radius:4px;background:linear-gradient(180deg,#4a4640,#25221f 14%,#1c1a18 86%,#0e0d0c);box-shadow:inset 0 2px 0 rgba(255,255,255,.22),0 26px 36px -18px rgba(0,0,0,.75)}
 @media print,(forced-colors:active){.imp .stick,.imp .roller,.imp .platen{display:none}}
+
+/* movement V, the mirror: the cracked masks seen in a carved mirror frame (de Bruyn) in place of the small plate */
+.path>li.interlude:nth-child(5)>details>summary{padding-right:170px;min-height:150px}
+.path>li.interlude:nth-child(5)>details>summary::after{width:156px;height:116px;top:10px;border:0;box-shadow:0 14px 20px -14px rgba(0,0,0,.6);transform:rotate(2deg);
+  background:url(V8F/mv5-frame-light.webp) center/100% 100% no-repeat,url(V8F/mv5-masks.webp) 50% 44.2%/52% 57% no-repeat #120d0a}
+:root[data-theme=night] .path>li.interlude:nth-child(5)>details>summary::after{background:url(V8F/mv5-frame-gilt.webp) center/100% 100% no-repeat,url(V8F/mv5-masks.webp) 50% 44.2%/52% 57% no-repeat #120d0a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=paper]) .path>li.interlude:nth-child(5)>details>summary::after{background:url(V8F/mv5-frame-gilt.webp) center/100% 100% no-repeat,url(V8F/mv5-masks.webp) 50% 44.2%/52% 57% no-repeat #120d0a}}
+[data-discreet] .path>li.interlude:nth-child(5)>details>summary{padding-right:0;min-height:0}

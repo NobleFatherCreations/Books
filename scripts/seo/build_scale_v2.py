@@ -839,6 +839,9 @@ STRINGS = {
     "sc_entry": "Entry", "sc_of": "of 7", "sc_run": "The gradient", "sc_claim": "Claim", "sc_ev": "Evidence",
     "card_open": "Open the kit",
     "credits": "Movement plates: details of Albrecht D\u00fcrer, Melencolia I (1514), and Nicolaes de Bruyn, Frames for Mirrors (about 1600), both The Metropolitan Museum of Art, CC0. Paper: the blank margin of a sheet printed by Master ES, 1466 to 1467. Set in Ultra, Crimson Pro and UnifrakturMaguntia.",
+    "lens_h": "Read the line", "lens_hint": "Drag the mask, or use the arrow keys.", "lens_unmask": "Show the mask",
+    "lens_grip": "Lift the mask: how much of the plain meaning to show", "lens_vt0": "Showing what was said", "lens_vt1": "Showing what it says", "lens_vtn": "{n} percent lifted",
+    "lens_fig": "A faceless man in a black fedora; a cracked porcelain mask is coming away from his face.",
     "lift": "Lift the tissue", "lower": "Lower the tissue",
     "lens_label": "Lens", "lens_said": "The line as said", "lens_plain": "The plain version", "lens_mid": "Part of each", "lens_both": "Show both",
     # the six movement blurbs printed under each movement opener: existing wording, taken verbatim from content/scale-v2/plan.json (check-core.mjs compares them)
@@ -992,9 +995,9 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
             + (f"<style>{over}</style>\n" if over else "")
             + (f'<script type="application/ld+json">{S.ld_json(ld)}</script>\n' if ld else "") + "</head>\n"
             f'<body data-page="{kind}"{" data-quiet" if quiet else ""}{(" data-part=" + c["part"]) if c and c["part"] not in NOT_MOVEMENTS else ""}>\n<div id="pg"><a class="skip" href="#text">{ST["skip"]}</a>\n'
-            + (V8_DEFS if (V8 and kind != "cover" and not quiet) else "") + main + "\n" + footer_core(inline) + "</div>\n"
+            + (V8_DEFS if (V8 and kind != "cover" and not quiet) else "") + (V8_STAMP if (V8 and 'class="lens8"' in main and not quiet) else "") + main + "\n" + footer_core(inline) + "</div>\n"
             + "\n"
-            + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + (f'<script defer src="{BASE}/f/opener.js?v={ASSET_V}"></script>' if (V8 and kind in ("chapter", "kit") and not quiet) else "") + "\n" + beacon + "\n</body>\n</html>\n")
+            + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + (f'<script defer src="{BASE}/f/opener.js?v={ASSET_V}"></script>' if (V8 and kind in ("chapter", "kit") and not quiet) else "") + (f'<script defer src="{BASE}/f/lens.js?v={ASSET_V}"></script>' if (V8 and 'class="lens8"' in main) else "") + "\n" + beacon + "\n</body>\n</html>\n")
     # the page weighs what it weighs: measure, write the number in, and settle (a digit more or less changes the size by a byte)
     kb = 0
     for _ in range(4):
@@ -1111,7 +1114,10 @@ def core_index():
               "dateModified": S.TODAY, "isAccessibleForFree": True, "license": S.LICENSE_URL}, S.PERSON, S.ORG]
     start = "".join(f'<li><a href="{BASE}/{s}">{html.escape(CH[s]["title"])}</a></li>' for s in (PARTS["start"]["chapters"] if "start" in PARTS else []))
     top = ('<main id="text" class="cw cover-pg">' + v8_cover() + '<section class="cv" aria-label="Contents and help">'
-             + dial_core() + f'<p class="safe">{ST["safe"].format(u=BASE + "/when-weighing-stops")}</p></section>') if V8 else ('<main id="text" class="cw cover-pg"><section class="cv" aria-label="Title">'
+             + dial_core() + f'<p class="safe">{ST["safe"].format(u=BASE + "/when-weighing-stops")}</p></section>'
+             + f'<section class="lens-sec" id="lens" aria-labelledby="lens-h"><div class="lens-in"><h2 class="lens-h" id="lens-h">{ST["lens_h"]}</h2>'
+             + lens8(html.escape(ST["lens_ex_said"], quote=False), html.escape(ST["lens_ex_says"], quote=False))
+             + f'<p class="lens-src">From <a href="{BASE}/power-changes-the-meaning">{html.escape(CH["power-changes-the-meaning"]["title"])}</a>.</p></div></section>') if V8 else ('<main id="text" class="cw cover-pg"><section class="cv" aria-label="Title">'
             f'<figure class="plate"><img src="{BASE}/cover-360.webp" srcset="{BASE}/cover-360.webp 360w, {BASE}/cover.webp 720w" sizes="(max-width:600px) 100vw, 560px" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high"></figure>'
             f'<div class="cv-t"><h1>The Weighing</h1><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p></div><p class="q">How to be right about people. A free book on telling manipulation from ordinary conflict, '
             'weighing the evidence, checking your own read, and trusting again.</p>' + dial_core() +
@@ -1142,6 +1148,10 @@ import datetime as _dt
 _d = _dt.date.today()
 TODAY_UK = f"{_d.day} {_d.strftime('%B')} {_d.year}"   # British date order for the opener (the shared builder's TODAY_HUMAN is US order and stays untouched)
 SLIPS = json.loads((CORE_DIR / "slips.json").read_text())["slips"]
+if V8:
+    _ex = next(x for x in SLIPS if x["slug"] == "power-changes-the-meaning")
+    ST["lens_ex_said"], ST["lens_ex_says"] = _ex["said"], _ex["says"]
+    ST["lens_src"] = f'From {CH["power-changes-the-meaning"]["title"]}.'
 EPIGRAPHS = json.loads((CORE_DIR / "epigraphs.json").read_text())["epigraphs"]
 GRADIENT_SLUG = "the-gradient"
 RECEIPTS_SLUG = "the-two-errors-and-what-they-actually-cost"
@@ -1149,6 +1159,26 @@ RECEIPTS_SLUG = "the-two-errors-and-what-they-actually-cost"
 
 def _plain_text(h):
     return html.unescape(re.sub(r"<[^>]+>", "", h)).strip()
+
+
+V8_STAMP = '<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="stampinks" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="9" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -.9 1.55" result="holes"/><feComposite in="SourceGraphic" in2="holes" operator="in" result="pitted"/><feDisplacementMap in="pitted" in2="n" scale=".9"/></filter></svg>'
+
+
+def lens8(said_html, says_html):
+    """The comp's Lens: the owner's faceless figure, a porcelain mask that lifts away, the polite line on a slip pinned to the mask, the plain meaning stamped on his chest.
+    The said and says texts are the book's own sentences (real elements, so the words stay in the page)."""
+    rims = "".join(f'<div class="m-rim r{i}" aria-hidden="true"></div>' for i in range(6, 0, -1))
+    return ('<div class="lens8"><div class="sh8"><div class="lens-stage"><div class="fig">'
+            f'<div class="fig-plate" role="img" aria-label="{html.escape(ST["lens_fig"], quote=True)}"></div>'
+            f'<p class="says"><span class="imp-ink">{says_html}</span></p><div class="m-shadow" aria-hidden="true"></div>'
+            f'<div class="frisket">{rims}<div class="m-in" aria-hidden="true"></div><div class="m-face" aria-hidden="true"></div><div class="said"><p class="slipq">{said_html_wrap(said_html)}</p></div></div></div>'
+            f'<div class="grip" role="slider" tabindex="0" aria-label="{html.escape(ST["lens_grip"], quote=True)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="{ST["lens_vt0"]}" '
+            f'data-vt0="{ST["lens_vt0"]}" data-vt1="{ST["lens_vt1"]}" data-vtn="{ST["lens_vtn"]}"></div></div></div>'
+            f'<div class="lens-foot"><p class="lens-read">{ST["lens_hint"]}</p><button type="button" class="l8-btn" data-both aria-pressed="false" data-on="{ST["lens_unmask"]}">{ST["lens_both"]}</button></div></div>')
+
+
+def said_html_wrap(x):
+    return x
 
 
 def apply_slips(slug, body):
@@ -1160,11 +1190,15 @@ def apply_slips(slug, body):
         assert len(hits) == 1, f"lens slip not found verbatim exactly once in {slug}: {sl['said'][:60]}"
         m = hits[0]
         uid = f"lens-{n}"
-        new = (f'<li class="slip-li"><div class="slip" data-slip>' + ('<span class="slip-fig" aria-hidden="true"></span>' if V8 else '') + f'<p class="slip-said">{m.group(1)}</p>'
-               f'<div class="slip-ctl" data-js><label for="{uid}">{ST["lens_label"]}</label>'
-               f'<input id="{uid}" type="range" min="0" max="10" step="1" value="0" data-t0="{ST["lens_said"]}" data-t1="{ST["lens_plain"]}" data-tm="{ST["lens_mid"]}">'
-               f'<button type="button">{ST["lens_both"]}</button></div>'
-               f'<p class="slip-says">{m.group(2)}</p></div></li>')
+        if V8:
+            new = '<li class="slip-li">' + lens8(m.group(1), m.group(2)) + '</li>'
+        else:
+            new = (f'<li class="slip-li"><div class="slip" data-slip>' + ('<span class="slip-fig" aria-hidden="true"></span>' if V8 else '') + f'<p class="slip-said">{m.group(1)}</p>'
+                           f'<div class="slip-ctl" data-js><label for="{uid}">{ST["lens_label"]}</label>'
+                           f'<input id="{uid}" type="range" min="0" max="10" step="1" value="0" data-t0="{ST["lens_said"]}" data-t1="{ST["lens_plain"]}" data-tm="{ST["lens_mid"]}">'
+                           f'<button type="button">{ST["lens_both"]}</button></div>'
+                           f'<p class="slip-says">{m.group(2)}</p></div></li>')
+
         body = body[:m.start()] + new + body[m.end():]
     return body
 
@@ -1272,7 +1306,7 @@ CORE_JS = ((CORE_DIR / "core.js").read_text().replace("#111214", "#1B1714" if V8
 HEAD_JS = (CORE_DIR / "head.js").read_text().replace("#111214", "#1B1714" if V8 else "#111214").replace("#edf0f2", "#E9DEC6" if V8 else "#edf0f2") if CORE else ""
 HEAD_STUB_JS = (CORE_DIR / "head-stub.js").read_text() if CORE else ""
 _GRAIN = _grain() if CORE else ""
-CSS_MIN = _min_css((CORE_CSS + (((ROOT / "design/scale-v8/book/v8.css").read_text() + (ROOT / "design/scale-v8/book/cover.css").read_text() + (ROOT / "design/scale-v8/book/scene.css").read_text()) if V8 else "")).replace("GRAIN_URL", _GRAIN).replace("V8F/", BASE + "/f/")) if CORE else ""
+CSS_MIN = _min_css((CORE_CSS + (((ROOT / "design/scale-v8/book/v8.css").read_text() + (ROOT / "design/scale-v8/book/cover.css").read_text() + (ROOT / "design/scale-v8/book/scene.css").read_text() + (ROOT / "design/scale-v8/book/lens.css").read_text()) if V8 else "")).replace("GRAIN_URL", _GRAIN).replace("V8F/", BASE + "/f/")) if CORE else ""
 JS_MIN = _min_js(CORE_JS) if CORE else ""
 import hashlib as _hl
 ASSET_V = _hl.sha1((CSS_MIN + JS_MIN).encode()).hexdigest()[:8]
@@ -1308,6 +1342,9 @@ def main():
         for vf in ("gsap.min.js", "ScrollTrigger.min.js"):
             (OUT / "f" / vf).write_bytes((ROOT / "design/scale-v8/vendor" / vf).read_bytes())
         (OUT / "f" / "opener.js").write_text(_min_js((ROOT / "design/scale-v8/book/opener.js").read_text()))
+        for src, dst in (("fig-bare-paper.webp", "lens-bare-paper.webp"), ("fig-bare-night.webp", "lens-bare-night.webp"), ("fig-mask-paper.webp", "lens-mask-paper.webp"), ("fig-mask-night.webp", "lens-mask-night.webp"), ("fig-mask-in.webp", "lens-mask-in.webp"), ("tex-obsidian.webp", "tex-obsidian.webp")):
+            (OUT / "f" / dst).write_bytes((ROOT / "design/scale-v8/assets/comp" / src).read_bytes())
+        (OUT / "f" / "lens.js").write_text(_min_js((ROOT / "design/scale-v8/book/lens.js").read_text()))
         (OUT / "f" / "tally.js").write_text(_min_js((ROOT / "design/scale-v8/book/tally.js").read_text()))
         (OUT / "f" / "scene.js").write_text(_min_js((ROOT / "design/scale-v8/book/scene.js").read_text()))
         for pn in ("pan-evidence.webp", "pan-heart-ash.webp", "pan-heart.webp"):

@@ -48,10 +48,19 @@ body:has(.cv8)::before{left:22px}
 (B / "cover.css").write_text(css + wide)
 
 js = "\n".join(L[683:777])                       # spring helpers + tissue + title fit (lines 684-777)
-js = js.replace("COMP.hint","COMP_hint").replace("up?'Lower the tissue':'Lift the tissue'","up?liftBtn.dataset.dn:liftBtn.dataset.up")
+js = js.replace("COMP.hint","COMP_hint").replace("tabPark=Math.max(12,innerWidth>=900?24:t.bottom-r.top+10)","tabPark=Math.max(12,innerWidth>=900?24:t.bottom-r.top+20)").replace("up?'Lower the tissue':'Lift the tissue'","up?liftBtn.dataset.dn:liftBtn.dataset.up")
 pre = ('(function(){"use strict";var D=document,R=D.documentElement,reduce=matchMedia("(prefers-reduced-motion: reduce)"),COMP={};var COMP_hint=null;\n'
        'var clamp=function(v,a,b){return v<a?a:v>b?b:v};function rb(o,d){return o*d*.55/(d+.55*Math.abs(o))}function project(v){return v*.998/(1-.998)/1000}\n')
-(B / "cover.js").write_text(pre + js + "\n})();\n")
+hint = """
+/* the corner lift: once, the free corner lifts off the plate a little and settles, so the hand knows the tissue lifts (instant stop on touch; none under reduced motion) */
+(function(){if(reduce.matches)return;var t0=0,id=0,dead=false;function out(p){return 1-Math.pow(1-p,3)}function inout(p){return p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2}
+function stop(){dead=true;cancelAnimationFrame(id);if(TS.x===0&&!TS.drag)cornerLift(0)}
+tip.addEventListener("pointerdown",stop);liftBtn.addEventListener("click",stop);
+function frame(t){if(dead)return;var e=t-t0,a=0;if(e<420)a=.075*out(e/420);else if(e<1120)a=.075;else if(e<2020)a=.075*(1-inout((e-1120)/900));else{cornerLift(0);return}
+ if(TS.x===0&&!TS.drag)cornerLift(a);id=requestAnimationFrame(frame)}
+COMP.ready.then(function(){setTimeout(function(){if(dead||TS.x!==0||TS.drag)return;t0=performance.now();id=requestAnimationFrame(frame)},180)})})();
+"""
+(B / "cover.js").write_text(pre + js + hint + "\n})();\n")
 
 html = "\n".join(L[467:497])                       # <section class="cover"> ... </section>
 html = html.replace('class="seg ', 'class="tseg ').replace('class="seg-in"', 'class="tseg-in"')
