@@ -163,3 +163,42 @@ body[data-quiet] .short,body[data-quiet] .blk-scene,body[data-quiet] .blk-try,bo
 :root[data-contrast=more]{--ink2:var(--ink);--edge:var(--ink);--hair:var(--ink);--acc:var(--ink);--onacc:var(--bg);--tab:var(--ink);--ontab:var(--bg);--r1:var(--ink);--r2:var(--ink);--r3:var(--ink);--r4:var(--ink);--r5:var(--ink);--r6:var(--ink);--r7:var(--ink)}
 :root[data-contrast=more] body,:root[data-contrast=more] .sheet,:root[data-contrast=more] .short,:root[data-contrast=more] .blk-scene,:root[data-contrast=more] .blk-try,:root[data-contrast=more] .blk-ask,:root[data-contrast=more] .blk-warn,:root[data-contrast=more] .blk-pull,:root[data-contrast=more] .blk-tool,:root[data-contrast=more] .kc,:root[data-contrast=more] .dial .face,:root[data-contrast=more] .next a{background-image:none}
 :root[data-contrast=more] body::before{display:none}
+
+/* the contents dial: tally ticks by movement and a hand that swings to the one in view (decorative; the list below is the contents) */
+.dialbox{position:sticky;top:0;z-index:3;padding:10px 0 8px;background:var(--bg) var(--tex);background-size:700px;border-bottom:3px double var(--verm)}
+.dialbox::after{content:"";position:absolute;left:0;right:0;top:100%;height:26px;margin-top:3px;pointer-events:none;background:var(--bg) var(--tex);background-size:700px;-webkit-mask:linear-gradient(180deg,#000,transparent);mask:linear-gradient(180deg,#000,transparent)}
+.tdial{display:block;width:100%;max-width:340px;height:auto;margin:0 auto;overflow:visible}
+.tdial .tick{stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;fill:none}
+.tdial .sec-l{font:400 15px/1 var(--display);fill:var(--ink);text-anchor:middle}
+.tdial .sec.on .tick{stroke:var(--verm)}.tdial .sec.on .sec-l{fill:var(--acc)}
+.tdial .k{fill:var(--ink)}.tdial .kv{fill:var(--verm)}
+.path>li.on>details>summary .il-n{border-color:var(--verm)}
+.path>li>details>summary::before{content:"";position:absolute;left:0;right:0;bottom:-3px;height:6px;border-top:2.5px solid var(--verm);border-bottom:1px solid var(--verm);transform:scaleX(0);transform-origin:0 50%;transition:transform 380ms cubic-bezier(.23,1,.32,1);pointer-events:none}
+.path>li.on>details>summary::before{transform:scaleX(1)}
+.cnt .tally{height:20px;width:auto;flex:none;margin-right:8px;vertical-align:middle}
+.cnt .tally path{stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;fill:none}
+@media (prefers-reduced-motion:reduce){.path>li>details>summary::before{transition:none}}
+@media print,(forced-colors:active){.dialbox{display:none}}
+[data-discreet] .dialbox{display:none}
+
+/* the kit: an index card file on the home page. The top card is a real link to the kit; two cards stand behind it (decoration) */
+.cf8{position:relative;display:grid;padding-top:104px;max-width:30rem;margin:1.4rem 24px 1.8rem 0}
+.cf8>*{grid-area:1/1}
+.ic8{position:relative;display:block;text-align:left;text-decoration:none;color:#1a1410;padding:26px 24px 22px 26px;transform:rotate(-2deg);z-index:3;
+  background:linear-gradient(180deg,transparent 70px,rgba(176,51,31,.75) 70px 72px,transparent 72px),#F7F0DD;
+  box-shadow:0 1px 0 rgba(0,0,0,.1),0 22px 30px -18px rgba(30,15,5,.65),0 5px 9px -5px rgba(30,15,5,.3);transition:transform 220ms cubic-bezier(.23,1,.32,1),box-shadow 220ms cubic-bezier(.23,1,.32,1)}
+.ic8:active{transform:rotate(-2deg) translateY(4px) scale(.975);box-shadow:0 2px 3px -1px rgba(30,15,5,.55),inset 0 2px 6px rgba(60,30,10,.28);transition-duration:90ms}
+.ic8 .hole{position:absolute;top:14px;right:18px;width:18px;height:18px;border-radius:50%;background:var(--bg);box-shadow:inset 0 2px 3px rgba(0,0,0,.5),0 0 0 3px #b9b2a0,0 0 0 4px #7d7564}
+.ic8 .ic-tab{display:inline-block;margin:0 40px 8px 0;padding:4px 10px 3px;background:#efe3c4;border:1px solid rgba(40,25,10,.25);font:500 .88rem/1.25 "Courier New",Courier,ui-monospace,monospace;color:#2a1e14}
+.ic-tab::before,.ic-open::before{content:attr(data-t)}
+.ic8 .ic-name{display:block;margin-top:18px;font:400 clamp(2.6rem,12vw,4rem)/.9 var(--display);color:#14110F}
+.ic8 .ic-when,.ic8 .ic-ask{display:block;background:repeating-linear-gradient(180deg,transparent 0 29px,rgba(70,110,160,.3) 29px 30px);font:500 1.1rem/30px var(--body);margin-top:10px}
+.ic8 .ic-ask{font-style:italic;font-weight:700;color:#8f2414;margin-top:0}
+.ic8 .ic-open{display:inline-block;margin-top:12px;font:700 1.05rem/1 var(--body);text-decoration:underline;text-underline-offset:4px}
+.ic8.back{cursor:default;pointer-events:none;padding:14px 22px 20px 24px;transform-origin:20% 100%;background:linear-gradient(180deg,transparent 46px,rgba(176,51,31,.7) 46px 48px,transparent 48px),#F3EBD5}
+.ic8.b1{z-index:2;transform:translate(6px,-52px) rotate(1deg)}
+.ic8.b2{z-index:1;transform:translate(12px,-100px) rotate(2.6deg);background:linear-gradient(180deg,transparent 46px,rgba(176,51,31,.7) 46px 48px,transparent 48px),#EFE6CD}
+.ic8 .bk-name{display:block;white-space:nowrap;font:400 clamp(1rem,4.4vw,1.4rem)/1.2 var(--display);color:#14110F}
+@media (prefers-reduced-motion:reduce){.ic8{transition:none}}
+@media (forced-colors:active){.ic8,.ic8.back{background:Canvas;border:2px solid CanvasText;box-shadow:none;color:CanvasText}}
+[data-discreet] .cf8{display:none}

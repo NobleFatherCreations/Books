@@ -633,10 +633,28 @@ def situations_html():
             f'<p class="lede">Pick the person on your mind. Each one has three chapters, in order.</p><ul class="chips big">{lis}</ul></section>')
 
 
+def kit_fan():
+    """v8: the comp's card file. Three of the book's own tool cards (name, When, Ask yourself) filed behind one another; the top card links to the kit page.
+    The two cards behind are decoration (aria-hidden) and draw their words from data attributes, so no second copy of the kit text sits in the page."""
+    f = OUT / "field-card.html"
+    if not f.exists():
+        return ""
+    h = f.read_text()
+    cards = re.findall(r'<p class="kc"><strong><a href="([^"]*)">([^<]*)</a></strong><span class="when">(.*?)</span><span class="ask">(.*?)</span></p>', h, re.S)
+    tab = re.search(r"<h3[^>]*>([^<]*)</h3>", h[h.find('id="the-nine-tools'):])
+    if len(cards) < 3 or not tab:
+        return ""
+    esc = lambda x: html.escape(_plain_text(x), quote=True)
+    (u1, n1, w1, a1), (u2, n2, w2, a2), (u3, n3, w3, a3) = cards[0], cards[1], cards[2]
+    return (f'<div class="cf8"><a class="ic8" href="{u1}"><span class="hole" aria-hidden="true"></span><span class="ic-tab" data-t="{esc(tab.group(1))}"></span>'
+            f'<span class="ic-name">{html.escape(n1)}</span><span class="ic-when">{w1}</span><span class="ic-ask">{a1}</span><span class="ic-open" data-t="{ST["card_open"]}"></span></a>'
+            f'<div class="ic8 back b1" aria-hidden="true"><span class="bk-name">{html.escape(n2)}</span></div><div class="ic8 back b2" aria-hidden="true"><span class="bk-name">{html.escape(n3)}</span></div></div>')
+
+
 def tools_strip():
     lis = "".join(f'<li><a href="{BASE}/{s}">{html.escape(n)}</a></li>' for n, s in TOOL_CHIPS)
     return (f'<section class="sec" aria-labelledby="tl-h"><h2 id="tl-h">Nine tools to keep</h2>'
-            f'<p class="lede">Each one is a moment and a question. They are all on one page, <a href="{BASE}/field-card">the kit</a>.</p><ul class="chips tags">{lis}</ul></section>')
+            f'<p class="lede">Each one is a moment and a question. They are all on one page, <a href="{BASE}/field-card">the kit</a>.</p>{kit_fan() if V8 else ""}<ul class="chips tags">{lis}</ul></section>')
 
 
 def contents_list():
@@ -819,6 +837,7 @@ STRINGS = {
     # part 2: the lens slip (the only new interface words; every slip's two sentences are the book's own)
     "upd_v5": "v5 · 1 December 2026. A new look: heavier type on a paper or night ground, a cover under tissue that you can lift, a mask on the quiz lines that you lift away to read the plain version, a plate for each movement, and larger print everywhere. The words of the book did not change.",
     "sc_entry": "Entry", "sc_of": "of 7", "sc_run": "The gradient", "sc_claim": "Claim", "sc_ev": "Evidence",
+    "card_open": "Open the kit",
     "lift": "Lift the tissue", "lower": "Lower the tissue",
     "lens_label": "Lens", "lens_said": "The line as said", "lens_plain": "The plain version", "lens_mid": "Part of each", "lens_both": "Show both",
     # the six movement blurbs printed under each movement opener: existing wording, taken verbatim from content/scale-v2/plan.json (check-core.mjs compares them)
@@ -1060,6 +1079,8 @@ def contents_core(open_all=False):
             out.append(f'<li><a href="{BASE}/{s}"><b>{html.escape(CH[s]["title"])}</b><span>{html.escape(smart(META[s].get("question") or META[s]["short"]))}</span></a></li>')
         out.append("</ol></details></li>")
     out.append("</ol>")
+    if V8:
+        out.append(f'<script defer src="{BASE}/f/tally.js?v={ASSET_V}"></script>')
     return "\n".join(out)
 
 
@@ -1281,6 +1302,7 @@ def main():
             (OUT / "f" / pl.name).write_bytes(pl.read_bytes())
         for vf in ("gsap.min.js", "ScrollTrigger.min.js"):
             (OUT / "f" / vf).write_bytes((ROOT / "design/scale-v8/vendor" / vf).read_bytes())
+        (OUT / "f" / "tally.js").write_text(_min_js((ROOT / "design/scale-v8/book/tally.js").read_text()))
         (OUT / "f" / "scene.js").write_text(_min_js((ROOT / "design/scale-v8/book/scene.js").read_text()))
         for pn in ("pan-evidence.webp", "pan-heart-ash.webp", "pan-heart.webp"):
             (OUT / "f" / pn).write_bytes((ROOT / "design/scale-v8/assets/comp" / pn).read_bytes())
