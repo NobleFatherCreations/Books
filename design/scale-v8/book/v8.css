@@ -70,3 +70,33 @@ footer{border-top:2px solid var(--ink);background:var(--sf)}
 @media (forced-colors:active){body::before{display:none}.short.ini p:not(.lab)::first-letter{background:none;color:CanvasText;border:0;box-shadow:none}}
 @media print{body::before{display:none}body{background:#fff;color:#000}.short.ini p:not(.lab)::first-letter{background:none;color:#000;border:0;box-shadow:none;font-family:serif}}
 [data-discreet] body::before{display:none}[data-discreet] .short.ini p:not(.lab)::first-letter{all:unset}
+
+/* movement plates: each movement's engraving is pinned beside its opener (small renditions, Paper uses the light plate, Night the gilt one) */
+.path>li.interlude>details>summary{position:relative;padding-right:112px;min-height:136px}
+.path>li.interlude>details>summary::after{content:"";position:absolute;right:0;top:14px;width:92px;height:116px;background:var(--mvp) center/cover no-repeat;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.path>li:nth-child(1){--mvp:url(V8F/mv1-light.webp)}.path>li:nth-child(2){--mvp:url(V8F/mv2-light.webp)}.path>li:nth-child(3){--mvp:url(V8F/mv3-light.webp)}
+.path>li:nth-child(4){--mvp:url(V8F/mv4-light.webp)}.path>li:nth-child(5){--mvp:url(V8F/mv5-light.webp)}.path>li:nth-child(6){--mvp:url(V8F/mv6-light.webp)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=paper]) .path>li:nth-child(1){--mvp:url(V8F/mv1-gilt.webp)}:root:not([data-theme=paper]) .path>li:nth-child(2){--mvp:url(V8F/mv2-gilt.webp)}:root:not([data-theme=paper]) .path>li:nth-child(3){--mvp:url(V8F/mv3-gilt.webp)}
+:root:not([data-theme=paper]) .path>li:nth-child(4){--mvp:url(V8F/mv4-gilt.webp)}:root:not([data-theme=paper]) .path>li:nth-child(5){--mvp:url(V8F/mv5-gilt.webp)}:root:not([data-theme=paper]) .path>li:nth-child(6){--mvp:url(V8F/mv6-gilt.webp)}}
+:root[data-theme=night] .path>li:nth-child(1){--mvp:url(V8F/mv1-gilt.webp)}:root[data-theme=night] .path>li:nth-child(2){--mvp:url(V8F/mv2-gilt.webp)}:root[data-theme=night] .path>li:nth-child(3){--mvp:url(V8F/mv3-gilt.webp)}
+:root[data-theme=night] .path>li:nth-child(4){--mvp:url(V8F/mv4-gilt.webp)}:root[data-theme=night] .path>li:nth-child(5){--mvp:url(V8F/mv5-gilt.webp)}:root[data-theme=night] .path>li:nth-child(6){--mvp:url(V8F/mv6-gilt.webp)}
+[data-discreet] .path>li.interlude>details>summary::after{display:none}[data-discreet] .path>li.interlude>details>summary{padding-right:0;min-height:0}
+@media print{.path>li.interlude>details>summary::after{display:none}}
+
+/* pressed type: the title takes the ink-bite impression filter on chapter pages (not on quiet or crisis pages, not in discreet mode) */
+body:not([data-quiet]):not([data-page=crisis]) .o-title{filter:url(#impressl)}
+[data-discreet] .o-title{filter:none}
+
+/* the Lens, with the owner's figure: the porcelain mask sits half off his face and lifts away as the slider moves (core sets --f on the slip, 0 to 1) */
+:root{--fb:url(V8F/fig-bare-paper.webp);--mk:url(V8F/fig-mask-paper.webp)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=paper]){--fb:url(V8F/fig-bare-night.webp);--mk:url(V8F/fig-mask-night.webp)}}
+:root[data-theme=night]{--fb:url(V8F/fig-bare-night.webp);--mk:url(V8F/fig-mask-night.webp)}
+.slip{border:2px solid var(--ink);border-radius:2px;outline:0;box-shadow:3px 3px 0 var(--ink)}
+.slip-fig{float:right;position:relative;width:72px;height:101px;margin:0 0 4px 12px;background:var(--fb) 0 0/100% 100% no-repeat;border:2px solid var(--ink);overflow:hidden}
+.slip-fig::after{content:"";position:absolute;left:6.75%;top:33.62%;width:51.25%;height:44.55%;background:var(--mk) 0 0/100% 100% no-repeat;transform-origin:12% 46%;
+  transform:translate(calc(var(--f,0)*-18%),calc(var(--f,0)*-3%)) rotate(calc(var(--f,0)*-22deg))}
+@media (prefers-reduced-motion:no-preference){.slip.step .slip-fig::after{transition:transform .24s var(--ease)}}
+html:not(.js) .slip-fig{display:none}
+[data-discreet] .slip-fig{display:none}
+@media print{.slip-fig{display:none}}
+.slip-ctl{clear:both}

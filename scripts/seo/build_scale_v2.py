@@ -965,7 +965,7 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
             + (f"<style>{over}</style>\n" if over else "")
             + (f'<script type="application/ld+json">{S.ld_json(ld)}</script>\n' if ld else "") + "</head>\n"
             f'<body data-page="{kind}"{" data-quiet" if quiet else ""}{(" data-part=" + c["part"]) if c and c["part"] not in NOT_MOVEMENTS else ""}>\n<div id="pg"><a class="skip" href="#text">{ST["skip"]}</a>\n'
-            + main + "\n" + footer_core(inline) + "</div>\n"
+            + (V8_DEFS if (V8 and kind != "cover") else "") + main + "\n" + footer_core(inline) + "</div>\n"
             + "\n"
             + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + "\n" + beacon + "\n</body>\n</html>\n")
     # the page weighs what it weighs: measure, write the number in, and settle (a digit more or less changes the size by a byte)
@@ -1059,6 +1059,9 @@ def contents_core(open_all=False):
     return "\n".join(out)
 
 
+V8_DEFS = '<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="impressl" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale=".9"/></filter></svg>'
+
+
 def v8_cover():
     """The approved tissue-guard cover (design/scale-v8/book/cover.html.src, extracted from comp-final by build-cover.py)."""
     s = (ROOT / "design/scale-v8/book/cover.html.src").read_text()
@@ -1127,7 +1130,7 @@ def apply_slips(slug, body):
         assert len(hits) == 1, f"lens slip not found verbatim exactly once in {slug}: {sl['said'][:60]}"
         m = hits[0]
         uid = f"lens-{n}"
-        new = (f'<li class="slip-li"><div class="slip" data-slip><p class="slip-said">{m.group(1)}</p>'
+        new = (f'<li class="slip-li"><div class="slip" data-slip>' + ('<span class="slip-fig" aria-hidden="true"></span>' if V8 else '') + f'<p class="slip-said">{m.group(1)}</p>'
                f'<div class="slip-ctl" data-js><label for="{uid}">{ST["lens_label"]}</label>'
                f'<input id="{uid}" type="range" min="0" max="10" step="1" value="0" data-t0="{ST["lens_said"]}" data-t1="{ST["lens_plain"]}" data-tm="{ST["lens_mid"]}">'
                f'<button type="button">{ST["lens_both"]}</button></div>'
@@ -1239,6 +1242,8 @@ def main():
             (OUT / "f" / ff).write_bytes((ROOT / "design/scale-v8/fonts" / ff).read_bytes())
         for tx in ("tex-paper.webp", "tex-paper-night.webp", "plate-base.webp", "layer-masks-left.webp", "layer-masks-right.webp", "layer-candle-glow.webp", "layer-scale-core.webp", "layer-heart-pan.webp", "layer-evidence-pan.webp", "glassine.webp"):
             (OUT / "f" / tx).write_bytes((ROOT / "design/scale-v8/assets/comp" / tx).read_bytes())
+        for pl in (ROOT / "design/scale-v8/book/plates").glob("*.webp"):
+            (OUT / "f" / pl.name).write_bytes(pl.read_bytes())
         (OUT / "f" / "cover.js").write_text(_min_js((ROOT / "design/scale-v8/book/cover.js").read_text()))
     for ff in (["literata-roman-400-700.woff2", "bricolage-500-800.woff2"] if CORE else FONT_FILES):
         (OUT / "f" / ff).write_bytes((ROOT / "tools/fonts/web-scale" / ff).read_bytes())
