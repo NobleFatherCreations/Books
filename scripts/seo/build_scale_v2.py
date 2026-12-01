@@ -818,6 +818,7 @@ STRINGS = {
     "movement_of": "Movement {n} of {t}", "chapter_of": "chapter {c} of {t}",
     # part 2: the lens slip (the only new interface words; every slip's two sentences are the book's own)
     "upd_v5": "v5 · 1 December 2026. A new look: heavier type on a paper or night ground, a cover under tissue that you can lift, a mask on the quiz lines that you lift away to read the plain version, a plate for each movement, and larger print everywhere. The words of the book did not change.",
+    "sc_entry": "Entry", "sc_of": "of 7", "sc_run": "The gradient", "sc_claim": "Claim", "sc_ev": "Evidence",
     "lift": "Lift the tissue", "lower": "Lower the tissue",
     "lens_label": "Lens", "lens_said": "The line as said", "lens_plain": "The plain version", "lens_mid": "Part of each", "lens_both": "Show both",
     # the six movement blurbs printed under each movement opener: existing wording, taken verbatim from content/scale-v2/plan.json (check-core.mjs compares them)
@@ -1175,12 +1176,42 @@ def _scene_panel(labels):
             f'<line class="sc-needle" x1="{D["px"]}" y1="{D["py"]}" x2="{x0:.1f}" y2="{y0:.1f}"/></svg><ol class="sc-bands">{bands}</ol></div>')
 
 
+def v8_scene(body):
+    """The comp's pinned balance, built from the chapter's own seven quiz pairs (decorative, aria-hidden). Every word shown is the book's own, drawn by CSS from data
+    attributes so it is not a second copy in the page text. Position names and sentences come from the chapter in dial order."""
+    pairs = re.findall(r"<li><details><summary>(.*?)</summary><p>(.*?)</p></details></li>", body, re.S)
+    by = {}
+    for said, says in pairs:
+        w = re.match(r"\s*([A-Za-z]+)", _plain_text(says))
+        if w and w.group(1).lower() in POS and "notches" not in said and w.group(1).lower() not in by:
+            by[w.group(1).lower()] = (_plain_text(said), _plain_text(says))
+    assert len(by) == 7, f"gradient scene: expected 7 position answers, found {sorted(by)}"
+    def verdict(says):
+        sents = re.findall(r"[^.!?]+[.!?]", says)
+        out = sents[0].strip()
+        if len(out) <= 14 and len(sents) > 1 and len(sents[1].strip()) <= 60:
+            out += " " + sents[1].strip()
+        return out
+    esc = lambda x: html.escape(x, quote=True)
+    rows = "".join(f'<li><span class="g"><span class="lg-n" data-t="{esc(w)}"></span></span><span class="ink"><span class="lg-n" data-t="{esc(w)}"></span><span class="lg-e"><span class="lg-t" data-t="{esc(by[w][0])}"></span><span class="lg-v" data-t="{esc(verdict(by[w][1]))}"></span></span></span><span class="wipe"></span></li>' for w in POS)
+    drum = "".join(f"<span>{i}</span>" for i in range(1, 8))
+    svg = (ROOT / "design/scale-v8/book/scene.svg").read_text().replace("{F}", BASE + "/f")
+    return ('<section class="scene8" id="gradient8" aria-hidden="true"><div class="sp8">'
+            f'<div class="sc-head"><span class="ct8"><span class="ct-w" data-t="{ST["sc_entry"]}"></span><span class="drum"><span class="drum-strip">{drum}</span></span><span class="ct-w" data-t="{ST["sc_of"]}"></span></span><span class="sc-run" data-t="{ST["sc_run"]}"></span></div>'
+            f'<div class="scale-wrap" id="scaleWrap8">{svg}</div><div class="now8"><span class="now8-t" id="nowT8"></span></div>'
+            f'<div class="lwin" id="lwin8"><div class="lg-head"><span class="ct-w" data-t="{ST["sc_claim"]}"></span><span class="ct-w" data-t="{ST["sc_ev"]}"></span></div><div class="lg-view"><ol class="lg8" id="ledger8">{rows}</ol></div></div>'
+            f'</div></section>'
+            f'<script defer src="{BASE}/f/gsap.min.js?v={ASSET_V}"></script><script defer src="{BASE}/f/ScrollTrigger.min.js?v={ASSET_V}"></script><script defer src="{BASE}/f/scene.js?v={ASSET_V}"></script>')
+
+
 def apply_scene(slug, body):
     """The gradient scene: wrap the chapter's own section 'The three tests that move a behaviour right' (heading, lead-in and the three tests) so a sticky panel can sit above it."""
     if slug != GRADIENT_SLUG:
         return body
     m = re.search(r'<h2 id="the-three-tests-that-move-a-behaviour-right">.*?(?=<div class="blk blk-tool">)', body, re.S)
     assert m, "gradient scene section not found"
+    if V8:
+        return body[:m.start()] + v8_scene(body) + body[m.start():]
     sec = m.group(0)
     labels = re.findall(r"<p><strong>(Freedom|Repetition|Response)\.</strong>", sec)
     assert len(labels) == 3, "the three test paragraphs were not found"
@@ -1216,7 +1247,7 @@ CORE_JS = ((CORE_DIR / "core.js").read_text().replace("#111214", "#1B1714" if V8
 HEAD_JS = (CORE_DIR / "head.js").read_text().replace("#111214", "#1B1714" if V8 else "#111214").replace("#edf0f2", "#E9DEC6" if V8 else "#edf0f2") if CORE else ""
 HEAD_STUB_JS = (CORE_DIR / "head-stub.js").read_text() if CORE else ""
 _GRAIN = _grain() if CORE else ""
-CSS_MIN = _min_css((CORE_CSS + (((ROOT / "design/scale-v8/book/v8.css").read_text() + (ROOT / "design/scale-v8/book/cover.css").read_text()) if V8 else "")).replace("GRAIN_URL", _GRAIN).replace("V8F/", BASE + "/f/")) if CORE else ""
+CSS_MIN = _min_css((CORE_CSS + (((ROOT / "design/scale-v8/book/v8.css").read_text() + (ROOT / "design/scale-v8/book/cover.css").read_text() + (ROOT / "design/scale-v8/book/scene.css").read_text()) if V8 else "")).replace("GRAIN_URL", _GRAIN).replace("V8F/", BASE + "/f/")) if CORE else ""
 JS_MIN = _min_js(CORE_JS) if CORE else ""
 import hashlib as _hl
 ASSET_V = _hl.sha1((CSS_MIN + JS_MIN).encode()).hexdigest()[:8]
@@ -1248,6 +1279,11 @@ def main():
             (OUT / "f" / tx).write_bytes((ROOT / "design/scale-v8/assets/comp" / tx).read_bytes())
         for pl in (ROOT / "design/scale-v8/book/plates").glob("*.webp"):
             (OUT / "f" / pl.name).write_bytes(pl.read_bytes())
+        for vf in ("gsap.min.js", "ScrollTrigger.min.js"):
+            (OUT / "f" / vf).write_bytes((ROOT / "design/scale-v8/vendor" / vf).read_bytes())
+        (OUT / "f" / "scene.js").write_text(_min_js((ROOT / "design/scale-v8/book/scene.js").read_text()))
+        for pn in ("pan-evidence.webp", "pan-heart-ash.webp", "pan-heart.webp"):
+            (OUT / "f" / pn).write_bytes((ROOT / "design/scale-v8/assets/comp" / pn).read_bytes())
         (OUT / "f" / "cover.js").write_text(_min_js((ROOT / "design/scale-v8/book/cover.js").read_text()))
     for ff in (["literata-roman-400-700.woff2", "bricolage-500-800.woff2"] if CORE else FONT_FILES):
         (OUT / "f" / ff).write_bytes((ROOT / "tools/fonts/web-scale" / ff).read_bytes())
