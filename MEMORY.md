@@ -5163,3 +5163,5 @@ content/longafter-v2/: plan.json (make_plan.py) + 13 Markdown files = 96 pages (
 ## 2026-12-01 v5.1 DEPLOYED (deploy 6b0eb56f82729e9dbe47ec88)
 Owner said yes to every gap. Done: cover buttons read Begin/Contents; illuminated initial moved to the first body paragraph; two typographic ellipses in frozen quotations (03-iii-c, 06-vi-a; frozen baselines updated); IndexNow pinged (71 URLs); external link check clean (1 external link); guards 178/178; text gate 0 lost/0 new; live md5 matches on both hosts.
 Still open: kit card dialog with morph (kit card links to the kit page), full Movement V interlude with giant V and proof sheet, Safari/real phone, skill-led a11y/perf audit, Swan and Snow 34% verified at abstract level only (paywalled), capitalisation-in-images remark unclarified.
+
+- 2026-12-01 later: font-display optional on Ultra/Crimson deployed (deploy 6b0eb9bb3d487b47fdb104a3); home CLS 0.21 -> 0 on throttled phone. the-gradient CLS 0.06 (body shifts 8px at load; under budget 0.1, guard wants 0; open). Guards 177/178.
