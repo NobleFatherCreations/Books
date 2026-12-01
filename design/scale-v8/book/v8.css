@@ -210,3 +210,17 @@ footer .mark{display:block;width:88px;height:88px;object-fit:cover;object-positi
 footer .credits{font-size:.95rem;color:var(--ink2)}
 [data-discreet] footer .mark{display:none}
 @media print{footer .mark{display:none}}
+
+/* pressed-type opener: set in a metal stick, inked, pressed (chapter pages with motion only; the title is plain and visible without it) */
+.imp{position:relative;--opfs:clamp(2.2rem,10.2vw,3.4rem)}
+.imp .o-title{font-size:var(--opfs);position:relative;z-index:1}
+@media (prefers-reduced-motion:no-preference){html.js:not([data-discreet]) body:not([data-quiet]) .imp:not(.done) .o-title{opacity:0;animation:orev .01s 3s forwards}}
+@keyframes orev{to{opacity:1}}
+.imp .stick{position:absolute;left:-10px;right:2px;top:0;bottom:0;z-index:2;visibility:hidden;opacity:0;pointer-events:none;
+  background:linear-gradient(180deg,#5b5852,#3a3834 18%,#2c2a27 82%,#6a665e);border-radius:3px;box-shadow:inset 0 2px 0 rgba(255,255,255,.25),inset 0 -3px 0 rgba(0,0,0,.4),0 14px 22px -14px rgba(0,0,0,.7);padding:6px 10px 12px;overflow:hidden}
+.imp .stick-type{display:block;transform:scaleX(-1);font:400 var(--opfs)/1.04 var(--display);letter-spacing:-.005em;color:#b9b5ac;text-shadow:0 1px 0 #fff4,0 -1px 0 #0008;font-synthesis:none}
+.imp .stick-type .s{display:inline-block;background:linear-gradient(90deg,#6c6962,#8b877f 50%,#5d5a54);box-shadow:inset -1px 0 0 #2a2825,inset 1px 0 0 #a29e95}
+.imp .stick-ink{position:absolute;inset:6px 10px 12px;transform:scaleX(-1);font:400 var(--opfs)/1.04 var(--display);letter-spacing:-.005em;color:#0d0b0a;clip-path:inset(0 0 0 100%);font-synthesis:none}
+.imp .roller{position:absolute;top:-10px;bottom:-10px;left:0;width:30px;z-index:3;border-radius:15px;opacity:0;visibility:hidden;pointer-events:none;background:linear-gradient(90deg,#000 0,#2a2523 30%,#4b4542 45%,#1a1716 70%,#000);box-shadow:0 10px 16px -8px rgba(0,0,0,.6)}
+.imp .platen{position:absolute;left:-10px;right:-10px;top:-8px;bottom:-8px;z-index:4;opacity:0;visibility:hidden;pointer-events:none;border-radius:4px;background:linear-gradient(180deg,#4a4640,#25221f 14%,#1c1a18 86%,#0e0d0c);box-shadow:inset 0 2px 0 rgba(255,255,255,.22),0 26px 36px -18px rgba(0,0,0,.75)}
+@media print,(forced-colors:active){.imp .stick,.imp .roller,.imp .platen{display:none}}

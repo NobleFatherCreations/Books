@@ -994,7 +994,7 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
             f'<body data-page="{kind}"{" data-quiet" if quiet else ""}{(" data-part=" + c["part"]) if c and c["part"] not in NOT_MOVEMENTS else ""}>\n<div id="pg"><a class="skip" href="#text">{ST["skip"]}</a>\n'
             + (V8_DEFS if (V8 and kind != "cover" and not quiet) else "") + main + "\n" + footer_core(inline) + "</div>\n"
             + "\n"
-            + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + "\n" + beacon + "\n</body>\n</html>\n")
+            + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + (f'<script defer src="{BASE}/f/opener.js?v={ASSET_V}"></script>' if (V8 and kind in ("chapter", "kit") and not quiet) else "") + "\n" + beacon + "\n</body>\n</html>\n")
     # the page weighs what it weighs: measure, write the number in, and settle (a digit more or less changes the size by a byte)
     kb = 0
     for _ in range(4):
@@ -1012,7 +1012,7 @@ def _doc_a11y(body):
 
 def core_opener(c, title_h, q, mins):
     return (f'<header class="opener"><p class="o-loc">{loc_core(c)}</p><div class="o-row">{strip_core(c)}<p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p></div>'
-            f'{chapter_no_core(c)}<h1 class="o-title" id="top">{title_h}</h1>' + (f'<p class="q">{html.escape(smart(q))}</p>' if q else "") +
+            f'{chapter_no_core(c)}' + (f'<div class="imp"><h1 class="o-title" id="top">{title_h}</h1><div class="stick" aria-hidden="true" data-t="{html.escape(_plain_text(title_h), quote=True)}"><span class="stick-type"></span><span class="stick-ink"></span></div><span class="roller" aria-hidden="true"></span><span class="platen" aria-hidden="true"></span></div>' if (V8 and c["slug"] not in QUIET and c["slug"] not in CRISIS) else f'<h1 class="o-title" id="top">{title_h}</h1>') + (f'<p class="q">{html.escape(smart(q))}</p>' if q else "") +
             f'<p class="by">By <a href="{MANIFEST["about_url"]}">{MANIFEST["author"]}</a> · Last reviewed <time datetime="{S.TODAY}">{TODAY_UK}</time><span class="dot"> · </span><span class="nw">{mins} min read</span></p></header>')
 
 
@@ -1307,6 +1307,7 @@ def main():
             (OUT / "f" / pl.name).write_bytes(pl.read_bytes())
         for vf in ("gsap.min.js", "ScrollTrigger.min.js"):
             (OUT / "f" / vf).write_bytes((ROOT / "design/scale-v8/vendor" / vf).read_bytes())
+        (OUT / "f" / "opener.js").write_text(_min_js((ROOT / "design/scale-v8/book/opener.js").read_text()))
         (OUT / "f" / "tally.js").write_text(_min_js((ROOT / "design/scale-v8/book/tally.js").read_text()))
         (OUT / "f" / "scene.js").write_text(_min_js((ROOT / "design/scale-v8/book/scene.js").read_text()))
         for pn in ("pan-evidence.webp", "pan-heart-ash.webp", "pan-heart.webp"):
