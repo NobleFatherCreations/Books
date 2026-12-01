@@ -1148,7 +1148,7 @@ import datetime as _dt
 _d = _dt.date.today()
 TODAY_UK = f"{_d.day} {_d.strftime('%B')} {_d.year}"   # British date order for the opener (the shared builder's TODAY_HUMAN is US order and stays untouched)
 SLIPS = json.loads((CORE_DIR / "slips.json").read_text())["slips"]
-if V8:
+if CORE:
     _ex = next(x for x in SLIPS if x["slug"] == "power-changes-the-meaning")
     ST["lens_ex_said"], ST["lens_ex_says"] = _ex["said"], _ex["says"]
     ST["lens_src"] = f'From {CH["power-changes-the-meaning"]["title"]}.'

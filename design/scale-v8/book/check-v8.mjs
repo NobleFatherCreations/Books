@@ -640,64 +640,49 @@ await guard('ledger', async () => {
 });
 
 await guard('slip', async () => {
-  const ctx = await mk({ colorScheme: 'light' }); const p = await open(ctx, U('slip'), 600);
-  const r = await p.evaluate(() => { const s = document.querySelector('.slip'); const a = s.querySelector('.slip-said'), b = s.querySelector('.slip-says'), i = s.querySelector('input'); const t = s => s.textContent.replace(/\s+/g, ' ').trim();
-    return { said: t(a), says: t(b), order: !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING), label: i.labels[0] && i.labels[0].textContent, role: i.type, min: i.min, max: i.max, lens: s.hasAttribute('data-lens'), btn: s.querySelector('button').textContent, hidden: [a, b].map(e => getComputedStyle(e).display + '/' + getComputedStyle(e).visibility), count: document.querySelectorAll('.slip').length, vt: getComputedStyle(s.querySelector('input')).pointerEvents }; });
+  // v8: the Lens is the comp's figure with a lifting porcelain mask (.lens8). The v7 range-input slip is replaced; the words and the safety behaviour are kept.
+  const ctx = await mk({ colorScheme: 'light' }); const p = await open(ctx, U('slip'), 900);
+  const r = await p.evaluate(() => { const s = document.querySelector('.lens8'); const t = x => x.textContent.replace(/\s+/g, ' ').trim(); const a = s.querySelector('.slipq'), b = s.querySelector('.says'), g = s.querySelector('.grip');
+    return { said: t(a), says: t(b), count: document.querySelectorAll('.lens8').length, role: g.getAttribute('role'), min: g.getAttribute('aria-valuemin'), max: g.getAttribute('aria-valuemax'), label: g.getAttribute('aria-label'), tab: g.tabIndex, btn: s.querySelector('[data-both]').textContent, alt: s.querySelector('.fig-plate').getAttribute('aria-label') }; });
   const S0 = SLIPS.find(s => s.slug === 'power-changes-the-meaning');
-  rec(r.said === S0.said && r.says === S0.says && r.order, 'lens slip: both layers are real text in the DOM, the said line then the plain translation, exactly the book\'s own strings', r.order ? 'order ok' : 'ORDER WRONG');
-  rec(r.label === 'Lens' && r.role === 'range' && r.btn === 'Show both' && r.count === 1, 'lens slip: a labelled range input ("Lens") and a "Show both" button, one slip on the page', JSON.stringify({ label: r.label, btn: r.btn }));
-  // keyboard: Tab reaches the lens, arrows and End move it, Show both is the next stop
+  rec(r.said === S0.said && r.says === S0.says, 'lens: both layers are real text in the DOM, exactly the book\'s own strings', JSON.stringify({ s: r.said.slice(0, 40) }));
+  rec(r.role === 'slider' && r.min === '0' && r.max === '100' && r.label && r.tab === 0 && r.btn === 'Show both' && !!r.alt, 'lens: a labelled slider (focusable, 0 to 100), a "Show both" button and a text description of the figure', JSON.stringify({ role: r.role, btn: r.btn }));
   await p.evaluate(() => scrollTo(0, 0)); let reached = false, tabs = 0;
-  for (; tabs < 160; tabs++) { await p.keyboard.press('Tab'); if (await p.evaluate(() => document.activeElement && document.activeElement.matches('.slip input'))) { reached = true; break; } }
-  rec(reached, 'lens slip: the lens is reachable by keyboard (Tab)', `after ${tabs + 1} Tab presses`);
-  await p.keyboard.press('ArrowRight'); await p.keyboard.press('ArrowRight'); await p.keyboard.press('ArrowRight');
-  const k1 = await p.evaluate(() => { const s = document.querySelector('.slip'); const i = s.querySelector('input'); return { v: i.value, f: s.style.getPropertyValue('--f'), txt: i.getAttribute('aria-valuetext'), top: getComputedStyle(s.querySelector('.slip-says'), '::after').top }; });
-  await p.keyboard.press('End');
-  const k2 = await p.evaluate(() => { const s = document.querySelector('.slip'); return { v: s.querySelector('input').value, txt: s.querySelector('input').getAttribute('aria-valuetext'), open: s.hasAttribute('data-open'), pressed: s.querySelector('button').getAttribute('aria-pressed') }; });
-  await p.keyboard.press('Home'); const k3 = await p.evaluate(() => document.querySelector('.slip input').value);
-  rec(k1.v === '3' && k2.v === '10' && k2.open && k2.pressed === 'true' && k3 === '0', 'lens slip: arrows, End and Home work; End opens it fully; valuetext names the state', JSON.stringify({ k1: k1.txt, k2: k2.txt }));
-  await p.keyboard.press('Tab'); await p.keyboard.press('Enter');
-  const k4 = await p.evaluate(() => ({ v: document.querySelector('.slip input').value, ae: document.activeElement.textContent }));
-  rec(k4.v === '10' && k4.ae === 'Show both', '"Show both" is the next Tab stop and Enter shows everything', JSON.stringify(k4));
-  // three positions: the bar covers less as the lens moves
-  const tops = []; for (const v of [0, 5, 10]) { await p.evaluate(v => { const i = document.querySelector('.slip input'); i.value = v; i.dispatchEvent(new Event('input', { bubbles: true })); }, v); await p.waitForTimeout(420); tops.push(await p.evaluate(() => { const b = document.querySelector('.slip-says'); const a = getComputedStyle(b, '::after'); const h = b.getBoundingClientRect().height; return a.display === 'none' ? 'none' : (parseFloat(a.top) / h).toFixed(2); })); }
-  rec(tops[0] === '0.00' && parseFloat(tops[1]) > 0.3 && parseFloat(tops[1]) < 0.7 && tops[2] === 'none', 'lens slip: at lens 0 the bar covers the whole translation, at 5 half, at 10 none', tops.join(' / '));
-  // touch only on the handle: input has no pointer events except the thumb; vertical swipe never trapped
-  const cdp = await ctx.newCDPSession(p);
-  await p.evaluate(() => { const i = document.querySelector('.slip input'); i.value = 0; i.dispatchEvent(new Event('input', { bubbles: true })); document.querySelector('.slip').scrollIntoView({ block: 'center' }); }); await p.waitForTimeout(200);
-  const ib = await p.locator('.slip input').boundingBox(); const tx = ib.x + 22, ty = ib.y + ib.height / 2;
-  const swipe = async (x, y, dx, dy, steps = 10) => { await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] }); for (let i = 1; i <= steps; i++) { await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: x + dx * i / steps, y: y + dy * i / steps }] }); await p.waitForTimeout(16); } await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); await p.waitForTimeout(450); };
-  let y0 = await p.evaluate(() => scrollY); await swipe(tx, ty, 0, -220);
-  const sv = await p.evaluate(() => ({ y: scrollY, v: document.querySelector('.slip input').value }));
-  rec(sv.y > y0 + 80 && sv.v === '0', 'lens slip: a vertical swipe that starts on the handle scrolls the page and does not move the lens', `scrollY ${y0} -> ${sv.y}, lens ${sv.v}`);
-  await p.evaluate(() => document.querySelector('.slip').scrollIntoView({ block: 'center' })); await p.waitForTimeout(200);
-  const ib2 = await p.locator('.slip input').boundingBox();
-  y0 = await p.evaluate(() => scrollY); await swipe(ib2.x + ib2.width * 0.7, ib2.y + ib2.height / 2, 0, -220);
-  const sv2 = await p.evaluate(() => ({ y: scrollY, v: document.querySelector('.slip input').value }));
-  rec(sv2.y > y0 + 80 && sv2.v === '0', 'lens slip: a touch that starts on the track (not the handle) does nothing to the lens and scrolls the page', `scrollY ${y0} -> ${sv2.y}, lens ${sv2.v}`);
-  await p.evaluate(() => document.querySelector('.slip').scrollIntoView({ block: 'center' })); await p.waitForTimeout(200);
-  const ib3 = await p.locator('.slip input').boundingBox(); y0 = await p.evaluate(() => scrollY);
-  await swipe(ib3.x + 22, ib3.y + ib3.height / 2, 160, -6, 8);
-  const sv3 = await p.evaluate(() => ({ y: scrollY, v: +document.querySelector('.slip input').value }));
-  rec(sv3.v > 0 && Math.abs(sv3.y - y0) < 4, 'lens slip: dragging the handle sideways by touch moves the lens and does not scroll', `lens ${sv3.v}, scrollY change ${sv3.y - y0}`);
-  rec(await p.evaluate(() => getComputedStyle(document.querySelector('.slip input')).touchAction === 'pan-y'), 'lens slip: the control declares touch-action pan-y (vertical scroll is never trapped)');
+  for (; tabs < 200; tabs++) { await p.keyboard.press('Tab'); if (await p.evaluate(() => document.activeElement && document.activeElement.matches('.lens8 .grip'))) { reached = true; break; } }
+  rec(reached, 'lens: the grip is reachable by keyboard (Tab)', `after ${tabs + 1} Tab presses`);
+  for (let i = 0; i < 3; i++) await p.keyboard.press('ArrowRight'); await p.waitForTimeout(700);
+  const k1 = await p.evaluate(() => document.querySelector('.lens8 .grip').getAttribute('aria-valuenow'));
+  await p.keyboard.press('End'); await p.waitForTimeout(900);
+  const k2 = await p.evaluate(() => { const g = document.querySelector('.lens8 .grip'); return { v: g.getAttribute('aria-valuenow'), txt: g.getAttribute('aria-valuetext'), op: getComputedStyle(document.querySelector('.lens8 .says')).opacity }; });
+  await p.keyboard.press('Home'); await p.waitForTimeout(900); const k3 = await p.evaluate(() => document.querySelector('.lens8 .grip').getAttribute('aria-valuenow'));
+  rec(+k1 > 20 && +k1 < 40 && k2.v === '100' && +k2.op > .9 && k3 === '0', 'lens: arrows, End and Home work; the meaning is stamped at 100 and gone at 0; valuetext names the state', JSON.stringify({ k1, k2, k3 }));
+  await p.keyboard.press('Tab'); await p.keyboard.press('Enter'); await p.waitForTimeout(300);
+  const k4 = await p.evaluate(() => ({ both: document.querySelector('.lens8').classList.contains('both'), op: getComputedStyle(document.querySelector('.lens8 .says')).opacity, txt: document.querySelector('.lens8 [data-both]').textContent }));
+  rec(k4.both && +k4.op === 1 && k4.txt === 'Show the mask', '"Show both" is the next Tab stop; Enter shows the mask and the meaning together, and the button turns into "Show the mask"', JSON.stringify(k4));
   await ctx.close();
-  // no script: both stacked, no control, no bar
+  // touch: dragging the plate sideways moves the mask; a vertical swipe scrolls the page and never moves it
+  const tc = await mk({ colorScheme: 'light' }); const tp = await open(tc, U('slip'), 800); const cdp = await tc.newCDPSession(tp);
+  await tp.evaluate(() => document.querySelector('.lens8 .lens-stage').scrollIntoView({ block: 'center' })); await tp.waitForTimeout(300);
+  const sb = await tp.locator('.lens8 .lens-stage').boundingBox(); const sx = sb.x + sb.width * .5, sy = sb.y + sb.height * .45;
+  const swipe = async (dx, dy, steps = 10) => { await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: sx, y: sy }] }); for (let i = 1; i <= steps; i++) { await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: sx + dx * i / steps, y: sy + dy * i / steps }] }); await tp.waitForTimeout(16); } await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); await tp.waitForTimeout(700); };
+  let y0 = await tp.evaluate(() => scrollY); await swipe(0, -220);
+  const v1 = await tp.evaluate(() => ({ y: scrollY, v: document.querySelector('.lens8 .grip').getAttribute('aria-valuenow') }));
+  rec(v1.y > y0 + 80 && v1.v === '0', 'lens: a vertical swipe on the plate scrolls the page and does not move the mask', `scrollY ${y0} -> ${v1.y}, lens ${v1.v}`);
+  await tp.evaluate(() => document.querySelector('.lens8 .lens-stage').scrollIntoView({ block: 'center' })); await tp.waitForTimeout(300); y0 = await tp.evaluate(() => scrollY);
+  await swipe(220, -4, 12);
+  const v2 = await tp.evaluate(() => ({ y: scrollY, v: +document.querySelector('.lens8 .grip').getAttribute('aria-valuenow') }));
+  rec(v2.v > 50 && Math.abs(v2.y - y0) < 6, 'lens: dragging the plate sideways lifts the mask and does not scroll the page', `lens ${v2.v}, scrollY change ${v2.y - y0}`);
+  rec(await tp.evaluate(() => getComputedStyle(document.querySelector('.lens8 .lens-stage')).touchAction === 'pan-y'), 'lens: the plate declares touch-action pan-y (vertical scroll is never trapped)');
+  await tc.close();
+  // no script: both lines shown, no grip
   const ns = await browser.newContext({ ...PHONE, javaScriptEnabled: false }); await ns.route(/cloudflareinsights\.com/, r => r.abort());
-  const q = await ns.newPage(); await q.goto(U('slip')); await q.waitForTimeout(400);
-  const n = await q.evaluate(() => { const s = document.querySelector('.slip'); const a = s.querySelector('.slip-said').getBoundingClientRect(), b = s.querySelector('.slip-says').getBoundingClientRect(); return { stacked: a.height > 0 && b.height > 0 && b.top >= a.bottom - 1, ctl: s.querySelector('.slip-ctl').getClientRects().length, bar: getComputedStyle(s.querySelector('.slip-says'), '::after').content }; });
-  rec(n.stacked && !n.ctl && n.bar === 'none', 'lens slip: with no script both sentences are shown stacked, no control, no bar', JSON.stringify(n));
-  await ns.close();
-  // forced colours: stacked, no bar
-  const fc = await mk({ forcedColors: 'active' }); const f = await open(fc, U('slip'), 400);
-  const fr = await f.evaluate(() => { const s = document.querySelector('.slip'); return { ctl: s.querySelector('.slip-ctl').getClientRects().length, bar: getComputedStyle(s.querySelector('.slip-says'), '::after').display }; });
-  rec(!fr.ctl && fr.bar === 'none', 'lens slip: forced colours shows both sentences with no bar (designed, not left to chance)', JSON.stringify(fr)); await fc.close();
-  // reduced motion: no easing on the bar, even for Show both
-  const N = await mk({ colorScheme: 'light' }), R = await mk({ colorScheme: 'light', reducedMotion: 'reduce' }); const ease = async c => { const pg = await open(c, U('slip'), 400); await pg.evaluate(() => { document.querySelector('.slip button').click(); }); return pg.evaluate(() => getComputedStyle(document.querySelector('.slip-says'), '::after').transitionDuration + '|' + document.querySelector('.slip').className); };
-  const en = await ease(N), er = await ease(R);
-  rec(/0\.24s/.test(en) && /^0s/.test(er), 'lens slip: the bar eases 240ms for keyboard and Show both, and not at all under reduced motion', `${en} vs ${er}`); await N.close(); await R.close();
-  // quiet and content-note chapters carry none (static)
-  rec(htmlFiles.filter(([f, h]) => /data-quiet/.test(h) && /class="slip"/.test(h)).length === 0, 'lens slip: never in a quiet or content-note chapter');
+  const q = await ns.newPage(); await q.goto(U('slip')); await q.waitForTimeout(500);
+  const n = await q.evaluate(() => { const s = document.querySelector('.lens8'); return { says: getComputedStyle(s.querySelector('.says')).opacity, grip: getComputedStyle(s.querySelector('.grip')).display }; });
+  rec(n.says === '1' && n.grip === 'none', 'lens: with no script both sentences are shown and there is no control', JSON.stringify(n)); await ns.close();
+  // reduced motion: shown together from the start
+  const R = await mk({ colorScheme: 'light', reducedMotion: 'reduce' }); const rp = await open(R, U('slip'), 500);
+  rec(await rp.evaluate(() => document.querySelector('.lens8').classList.contains('both')), 'lens: under reduced motion the mask and the meaning are shown together from the start'); await R.close();
+  rec(htmlFiles.filter(([f, h]) => /data-quiet/.test(h) && /class="lens8"/.test(h)).length === 0, 'lens: never in a quiet or content-note chapter');
 });
 
 await guard('epigraph', async () => {
