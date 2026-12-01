@@ -23,7 +23,7 @@ You have already reached the answer that matters: this situation isn't safe enou
 :::
 
 ::: tool SAFE TO FIND OUT?
-When you're about to say no, or name something, just to see what they'll do.
+Use this when you're about to say no, or name something, just to see what they'll do.
 Ask yourself: is it safe to find out?
 :::
 
@@ -237,7 +237,7 @@ Notice the **shape** of the response. A gentle answer that never touches the sub
 :::
 
 ::: tool ONE-SENTENCE CHECK
-When you've raised something hard with them, and later you're the one apologising and can't say how.
+Use this when you've raised something hard with them, and later you're the one apologising and can't say how.
 Ask yourself: five minutes in, are we still talking about what they did?
 :::
 
@@ -489,7 +489,7 @@ Each line of the coercive column has a Pattern Decoder page.
 - **Memory** is [favour debt](/playbook/favor-debt). Your no to Saturday dinner turns up in March, in an argument about the trash.
 
 ::: tool COST OF REFUSING
-When you want to say no to them and you're already rehearsing your reasons.
+Use this when you want to say no to them and you're already rehearsing your reasons.
 Ask yourself: what did my last small no cost, and for how long?
 :::
 

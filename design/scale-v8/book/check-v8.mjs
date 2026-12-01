@@ -454,7 +454,7 @@ await guard('tags', async () => {
   const st = await p.evaluate(() => { const c = document.querySelector('.blk-tool'); return { label: c.querySelector('.copycard').textContent, status: c.querySelector('.cc-s').textContent, role: c.querySelector('.cc-s').getAttribute('role'), stamped: c.hasAttribute('data-stamped'), stamp: !!c.querySelector('.stamp') }; });
   const clip = await p.evaluate(() => navigator.clipboard.readText());
   rec(sw >= 1 && st.label === 'Copied' && st.status === 'Card copied. Nothing was saved.' && st.role === 'status' && st.stamped && st.stamp, 'tag: label swaps in 2 x 70ms (140ms), status line announces, stamped state set', JSON.stringify(st) + ` swap anims ${sw}`);
-  rec(/^One-sentence check\nWhen /.test(clip) && /\nAsk yourself:/.test(clip), 'tag: the card text is copied (name in sentence case, When, Ask yourself)', JSON.stringify(clip.slice(0, 80)));
+  rec(/^One-sentence check\n(?:When|Use this when) /.test(clip) && /\nAsk yourself:/.test(clip), 'tag: the card text is copied (name in sentence case, When, Ask yourself)', JSON.stringify(clip.slice(0, 80)));
   await p.reload(); await p.waitForTimeout(400);
   rec(await p.evaluate(() => !document.querySelector('[data-stamped]') && !document.querySelector('.stamp')) && !(await p.evaluate(() => window.__log.length)), "tag: 'stamped' resets on reload and nothing is stored");
   await ctx.close();

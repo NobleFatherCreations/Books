@@ -29,7 +29,7 @@ Picture a ladder in a courtroom. Each rung holds more weight than the one below 
 **Rung four, at the bottom: the feeling.** What it was like. The atmosphere. What you sensed. [The gut chapter](ch:the-gut-sensor-or-smoke-alarm) showed that this can be real pattern-matching running below language. It's also a reading of *you reading them*, and it can't hold a verdict up on its own.
 
 ::: tool EVIDENCE LADDER
-When you're sure what they did, and you're about to raise it with them.
+Use this when you're sure what they did, and you're about to raise it with them.
 Ask yourself: is this a record, something I saw, something I concluded, or something I felt?
 :::
 
@@ -376,7 +376,7 @@ This is the drill for the moment you've already decided why they did it. Nobody 
 Write three explanations that fit the same facts: one hostile, one neutral, one that involves you or the situation. Then ask what would tell them apart.
 
 ::: tool THREE EXPLANATIONS
-When you aren't afraid of them, but you've already decided why they did it, and it's the worst possible reason.
+Use this when you aren't afraid of them, but you've already decided why they did it, and it's the worst possible reason.
 Ask yourself: what's the hostile reading, the neutral one, the one about me, and what would tell them apart?
 :::
 

@@ -350,7 +350,7 @@ def a11y(body):
     if V8: body = v8_tbl(body)
     body = body.replace("<thead><tr><th></th>", "<thead><tr><td></td>")
     # tool cards: "When ..." and "Ask yourself: ..." are two lines (v5.1 retention card)
-    body = re.sub(r'(<div class="blk blk-tool"><p class="blk-k">[^<]*</p>\s*<p>)(When [^<]*?)\s+(Ask yourself:)',
+    body = re.sub(r'(<div class="blk blk-tool"><p class="blk-k">[^<]*</p>\s*<p>)((?:When|Use this when) [^<]*?)\s+(Ask yourself:)',
                   r'\1<span class="when">\2</span></p><p class="ask">\3', body)
     body = body.replace('<div class="blk blk-ask">\n<p>Ask yourself:', '<div class="blk blk-ask">\n<p class="ask">Ask yourself:')
     return re.sub(r'(<strong>([^<]+\?)</strong>[^<]*)<a href="([^"]+)">Read more</a>',
@@ -367,7 +367,7 @@ def kit_cards(h):
     def card(m):
         return (f'<p class="kc"><strong>{m.group(1)}</strong><span class="when">{m.group(2)}</span>'
                 f'<span class="ask">Ask yourself:{m.group(3)}</span></p>')
-    seg2 = re.sub(r"<p><strong>(<a [^>]*>[^<]*</a>)</strong>\s*(When .*?)\s*Ask yourself:(.*?)</p>", card, seg)
+    seg2 = re.sub(r"<p><strong>(<a [^>]*>[^<]*</a>)</strong>\s*((?:When|Use this when) .*?)\s*Ask yourself:(.*?)</p>", card, seg)
     seg2 = re.sub(r"(<h3[^>]*>.*?</h3>)((?:\s*<p class=\"kc\">.*?</p>)+)", r'\1<div class="kc-grid">\2</div>', seg2, flags=re.S)
     h = h[:i] + seg2 + h[j:]
     a = h.find('<h2 id="every-question-by-movement">')

@@ -93,43 +93,43 @@ One tick and you don't test. Go to [When weighing stops](ch:when-weighing-stops)
 ### Something just happened and you're sizing it
 
 **[DIAL](ch:the-gradient)**
-When someone's hurt you and the only words in your head are "abuse" and "fine".
+Use this when someone's hurt you and the only words in your head are "abuse" and "fine".
 Ask yourself: did my life get smaller, or just my evening?
 
 **[AFTERMATH CHECK](ch:the-reference-sample)**
-When an argument or a sulk has you braced for the worst, or telling yourself it's nothing.
+Use this when an argument or a sulk has you braced for the worst, or telling yourself it's nothing.
 Ask yourself: am I weighing the argument, or the morning after it?
 
 **[THREE EXPLANATIONS](ch:the-discipline-of-three-explanations)**
-When you aren't afraid of them, but you've already decided why they did it, and it's the worst possible reason.
+Use this when you aren't afraid of them, but you've already decided why they did it, and it's the worst possible reason.
 Ask yourself: what's the hostile reading, the neutral one, the one about me, and what would tell them apart?
 
 ### You're about to say something, or say no
 
 **[SAFE TO FIND OUT?](ch:before-you-test-is-testing-safe)**
-When you're about to say no, or name something, just to see what they'll do.
+Use this when you're about to say no, or name something, just to see what they'll do.
 Ask yourself: is it safe to find out?
 
 **[EVIDENCE LADDER](ch:what-is-evidence)**
-When you're sure what they did, and you're about to raise it with them.
+Use this when you're sure what they did, and you're about to raise it with them.
 Ask yourself: is this a record, something I saw, something I concluded, or something I felt?
 
 **[ONE-SENTENCE CHECK](ch:the-naming-test)**
-When you've raised something hard with them, and later you're the one apologising and can't say how.
+Use this when you've raised something hard with them, and later you're the one apologising and can't say how.
 Ask yourself: five minutes in, are we still talking about what they did?
 
 **[COST OF REFUSING](ch:the-cost-of-no)**
-When you want to say no to them and you're already rehearsing your reasons.
+Use this when you want to say no to them and you're already rehearsing your reasons.
 Ask yourself: what did my last small no cost, and for how long?
 
 ### You're judging yourself
 
 **[DASHCAM](ch:am-i-the-one-doing-it)**
-When you catch yourself explaining what you meant instead of what you did.
+Use this when you catch yourself explaining what you meant instead of what you did.
 Ask yourself: what would the footage show with the sound off?
 
 **[TRACK RECORD](ch:scoring-your-own-past-calls)**
-When you catch yourself saying "I knew it", or "I'm always wrong about people".
+Use this when you catch yourself saying "I knew it", or "I'm always wrong about people".
 Ask yourself: did I write the call down before I knew how it ended?
 
 ## Every question, by movement
