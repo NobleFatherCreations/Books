@@ -1059,18 +1059,32 @@ def contents_core(open_all=False):
     return "\n".join(out)
 
 
+def v8_cover():
+    """The approved tissue-guard cover (design/scale-v8/book/cover.html.src, extracted from comp-final by build-cover.py)."""
+    s = (ROOT / "design/scale-v8/book/cover.html.src").read_text()
+    s = s.replace("assets/comp/", BASE + "/f/")
+    s = re.sub(r'class="cover"', 'class="cv8"', s, 1)
+    s = s.replace('class="title"', 'class="ctitle"').replace('class="plate" aria-hidden="true"', 'class="cplate" role="img" aria-label="The Weighing by Shae Stovell, book cover: a lantern-lit balance between faces in masks"')
+    s = re.sub(r'<div class="cta">.*?</div>', lambda m: f'<p class="cta"><a class="go" href="#dl-h">Start here</a><a class="alt" href="#s-h">Search the book</a></p><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p>', s, 1, flags=re.S)
+    s = s.replace('<p class="lede">', '<p class="lede q">')
+    defs = '<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="impressl" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale=".9"/></filter></svg>'
+    return defs + s + f'<script defer src="{BASE}/f/cover.js?v={ASSET_V}"></script>'
+
+
 def core_index():
     graph = [dict(S.book_node(BOOK, [CH[s] for s in ORDER]), **{"mainEntityOfPage": URL}),
              {"@type": "WebPage", "@id": URL, "url": URL, "name": "The Weighing: Is It Manipulation or Ordinary Conflict?",
               "description": BOOK["description"], "inLanguage": "en", "about": {"@id": URL + "#book"},
               "dateModified": S.TODAY, "isAccessibleForFree": True, "license": S.LICENSE_URL}, S.PERSON, S.ORG]
     start = "".join(f'<li><a href="{BASE}/{s}">{html.escape(CH[s]["title"])}</a></li>' for s in (PARTS["start"]["chapters"] if "start" in PARTS else []))
-    body = ('<main id="text" class="cw cover-pg"><section class="cv" aria-label="Title">'
+    top = ('<main id="text" class="cw cover-pg">' + v8_cover() + '<section class="cv" aria-label="Contents and help">'
+             + dial_core() + f'<p class="safe">{ST["safe"].format(u=BASE + "/when-weighing-stops")}</p></section>') if V8 else ('<main id="text" class="cw cover-pg"><section class="cv" aria-label="Title">'
             f'<figure class="plate"><img src="{BASE}/cover-360.webp" srcset="{BASE}/cover-360.webp 360w, {BASE}/cover.webp 720w" sizes="(max-width:600px) 100vw, 560px" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high"></figure>'
             f'<div class="cv-t"><h1>The Weighing</h1><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p></div><p class="q">How to be right about people. A free book on telling manipulation from ordinary conflict, '
             'weighing the evidence, checking your own read, and trusting again.</p>' + dial_core() +
             '<p class="cta"><a class="go" href="#sit-h">Start here</a><a class="alt" href="#s-h">Search the book</a></p>'
-            + f'<p class="safe">{ST["safe"].format(u=BASE + "/when-weighing-stops")}</p></section>'
+            + f'<p class="safe">{ST["safe"].format(u=BASE + "/when-weighing-stops")}</p></section>')
+    body = (top
             + situations_html() + tools_strip() +
             (f'<section class="sec" aria-labelledby="w-h"><h2 id="w-h">Before you start</h2><ul class="where">{start}</ul></section>' if start else "") +
             f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
@@ -1195,7 +1209,7 @@ CORE_JS = ((CORE_DIR / "core.js").read_text().replace("__DIAL__", json.dumps(DIA
 HEAD_JS = (CORE_DIR / "head.js").read_text() if CORE else ""
 HEAD_STUB_JS = (CORE_DIR / "head-stub.js").read_text() if CORE else ""
 _GRAIN = _grain() if CORE else ""
-CSS_MIN = _min_css((CORE_CSS + ((ROOT / "design/scale-v8/book/v8.css").read_text() if V8 else "")).replace("GRAIN_URL", _GRAIN).replace("V8F/", BASE + "/f/")) if CORE else ""
+CSS_MIN = _min_css((CORE_CSS + (((ROOT / "design/scale-v8/book/v8.css").read_text() + (ROOT / "design/scale-v8/book/cover.css").read_text()) if V8 else "")).replace("GRAIN_URL", _GRAIN).replace("V8F/", BASE + "/f/")) if CORE else ""
 JS_MIN = _min_js(CORE_JS) if CORE else ""
 import hashlib as _hl
 ASSET_V = _hl.sha1((CSS_MIN + JS_MIN).encode()).hexdigest()[:8]
@@ -1223,8 +1237,9 @@ def main():
     if V8:
         for ff in ("ultra-latin-400-normal.woff2", "crimson-pro-latin-wght-normal.woff2", "crimson-pro-latin-wght-italic.woff2", "unifrakturmaguntia-latin-400-normal.woff2"):
             (OUT / "f" / ff).write_bytes((ROOT / "design/scale-v8/fonts" / ff).read_bytes())
-        for tx in ("tex-paper.webp", "tex-paper-night.webp"):
+        for tx in ("tex-paper.webp", "tex-paper-night.webp", "plate-base.webp", "layer-masks-left.webp", "layer-masks-right.webp", "layer-candle-glow.webp", "layer-scale-core.webp", "layer-heart-pan.webp", "layer-evidence-pan.webp", "glassine.webp"):
             (OUT / "f" / tx).write_bytes((ROOT / "design/scale-v8/assets/comp" / tx).read_bytes())
+        (OUT / "f" / "cover.js").write_text(_min_js((ROOT / "design/scale-v8/book/cover.js").read_text()))
     for ff in (["literata-roman-400-700.woff2", "bricolage-500-800.woff2"] if CORE else FONT_FILES):
         (OUT / "f" / ff).write_bytes((ROOT / "tools/fonts/web-scale" / ff).read_bytes())
     S.write(OUT / "index.html", index_html())

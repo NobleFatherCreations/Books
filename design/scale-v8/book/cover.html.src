@@ -1,0 +1,29 @@
+<section class="cover" id="cover" aria-labelledby="book-title">
+  <h1 class="title" id="book-title"><span class="the">The</span><span class="w">Weighing</span></h1>
+  <div class="tip" id="tip">
+    <div class="plate" aria-hidden="true">
+      <div class="lyr base" data-depth="0"><img src="assets/comp/plate-base.webp" alt="" width="720" height="776" fetchpriority="high" decoding="async"></div>
+      <div class="lyr" data-depth="3" data-dx="-1"><img src="assets/comp/layer-masks-left.webp" alt="" decoding="async"></div>
+      <div class="lyr" data-depth="3" data-dx="1"><img src="assets/comp/layer-masks-right.webp" alt="" decoding="async"></div>
+      <div class="lyr glow" data-depth="1"><img src="assets/comp/layer-candle-glow.webp" alt="" decoding="async"></div>
+      <div class="lyr" data-depth="1"><img src="assets/comp/layer-scale-core.webp" alt="" decoding="async"></div>
+      <div class="lyr" data-depth="2" data-dy="1"><img src="assets/comp/layer-heart-pan.webp" alt="" decoding="async"></div>
+      <div class="lyr" data-depth="2" data-dy="1"><img src="assets/comp/layer-evidence-pan.webp" alt="" decoding="async"></div>
+    </div>
+    <div class="tclip" aria-hidden="true">
+      <div class="tshadow"></div>
+      <div class="tissue" id="tissue">
+        <div class="seg seg-flat" id="segFlat"><div class="seg-in"><div class="face"></div></div><div class="tshade"></div></div>
+        <div class="seg seg-fold" id="segFold"><div class="seg-in"><div class="face"></div><div class="flap"><div class="fold-lite"></div><div class="under"></div><div class="crease"></div></div></div></div>
+        <div class="bend"></div>
+      </div>
+    </div>
+    <div class="thru" aria-hidden="true"><img src="assets/comp/layer-candle-glow.webp" alt="" decoding="async"></div>
+    <button type="button" class="lift-tab" id="liftBtn" aria-controls="tip" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg><span>Lift the tissue</span></button>
+  </div>
+  <div class="cover-copy">
+    <p class="tagline">How to be right about people.</p>
+    <p class="lede">A free book on telling manipulation from ordinary conflict, weighing the evidence, checking your own read, and trusting again.</p>
+    <div class="cta"><a class="btn red" href="#ch">Begin</a><a class="btn" href="#contents">Contents</a></div>
+  </div>
+</section>
