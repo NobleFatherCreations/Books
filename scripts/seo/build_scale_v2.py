@@ -842,6 +842,7 @@ STRINGS = {
     "lens_h": "Read the line", "lens_hint": "Drag the mask, or use the arrow keys.", "lens_unmask": "Show the mask",
     "lens_grip": "Lift the mask: how much of the plain meaning to show", "lens_vt0": "Showing what was said", "lens_vt1": "Showing what it says", "lens_vtn": "{n} percent lifted",
     "lens_fig": "A faceless man in a black fedora; a cracked porcelain mask is coming away from his face.",
+    "to_night": "Switch to Night", "to_paper": "Switch to Paper",
     "lift": "Lift the tissue", "lower": "Lower the tissue",
     "lens_label": "Lens", "lens_said": "The line as said", "lens_plain": "The plain version", "lens_mid": "Part of each", "lens_both": "Show both",
     # the six movement blurbs printed under each movement opener: existing wording, taken verbatim from content/scale-v2/plan.json (check-core.mjs compares them)
@@ -956,7 +957,12 @@ def rail_html(kind, quiet):
              ("leave", ST["r_leave"], f'<a class="rb leave" href="about:blank" data-leave aria-label="{ST["leave_aria"]}">')]
     if quiet:
         items = [items[2]] + items[:2] + items[3:]
-    return (f'<nav class="rail" aria-label="{ST["rail_label"]}">' + "".join(f'{o}{_ic(k)}<span>{html.escape(t)}</span></a>' for k, t, o in items) + "</nav>")
+    themer = ""
+    if V8 and not quiet:
+        themer = (f'<button type="button" class="rb themer" data-set="theme" data-v="night" data-themer data-ln="{ST["to_night"]}" data-lp="{ST["to_paper"]}" aria-label="{ST["to_night"]}">'
+                  '<svg class="i t-p" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>'
+                  '<svg class="i t-n" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>')
+    return (f'<nav class="rail" aria-label="{ST["rail_label"]}">' + themer + "".join(f'{o}{_ic(k)}<span>{html.escape(t)}</span></a>' for k, t, o in items) + "</nav>")
 
 
 def footer_core(inline=False):
@@ -997,7 +1003,7 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
             f'<body data-page="{kind}"{" data-quiet" if quiet else ""}{(" data-part=" + c["part"]) if c and c["part"] not in NOT_MOVEMENTS else ""}>\n<div id="pg"><a class="skip" href="#text">{ST["skip"]}</a>\n'
             + (V8_DEFS if (V8 and kind != "cover" and not quiet) else "") + (V8_STAMP if (V8 and 'class="lens8"' in main and not quiet) else "") + main + "\n" + footer_core(inline) + "</div>\n"
             + "\n"
-            + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + (f'<script defer src="{BASE}/f/opener.js?v={ASSET_V}"></script>' if (V8 and kind in ("chapter", "kit") and not quiet) else "") + (f'<script defer src="{BASE}/f/lens.js?v={ASSET_V}"></script>' if (V8 and 'class="lens8"' in main) else "") + "\n" + beacon + "\n</body>\n</html>\n")
+            + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + (f'<script defer src="{BASE}/f/opener.js?v={ASSET_V}"></script>' if (V8 and kind in ("chapter", "kit") and not quiet) else "") + (f'<script defer src="{BASE}/f/lens.js?v={ASSET_V}"></script>' if (V8 and 'class="lens8"' in main) else "") + (f'<script defer src="{BASE}/f/themer.js?v={ASSET_V}"></script>' if (V8 and not quiet) else "") + "\n" + beacon + "\n</body>\n</html>\n")
     # the page weighs what it weighs: measure, write the number in, and settle (a digit more or less changes the size by a byte)
     kb = 0
     for _ in range(4):
@@ -1341,6 +1347,7 @@ def main():
             (OUT / "f" / pl.name).write_bytes(pl.read_bytes())
         for vf in ("gsap.min.js", "ScrollTrigger.min.js"):
             (OUT / "f" / vf).write_bytes((ROOT / "design/scale-v8/vendor" / vf).read_bytes())
+        (OUT / "f" / "themer.js").write_text(_min_js((ROOT / "design/scale-v8/book/themer.js").read_text()))
         (OUT / "f" / "opener.js").write_text(_min_js((ROOT / "design/scale-v8/book/opener.js").read_text()))
         for src, dst in (("fig-bare-paper.webp", "lens-bare-paper.webp"), ("fig-bare-night.webp", "lens-bare-night.webp"), ("fig-mask-paper.webp", "lens-mask-paper.webp"), ("fig-mask-night.webp", "lens-mask-night.webp"), ("fig-mask-in.webp", "lens-mask-in.webp"), ("tex-obsidian.webp", "tex-obsidian.webp")):
             (OUT / "f" / dst).write_bytes((ROOT / "design/scale-v8/assets/comp" / src).read_bytes())

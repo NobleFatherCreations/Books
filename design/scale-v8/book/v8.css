@@ -220,3 +220,10 @@ footer .credits{font-size:.95rem;color:var(--ink2)}
 :root[data-theme=night] .path>li.interlude:nth-child(5)>details>summary::after{background:url(V8F/mv5-frame-gilt.webp) center/100% 100% no-repeat,url(V8F/mv5-masks.webp) 50% 44.2%/52% 57% no-repeat #120d0a}
 @media (prefers-color-scheme:dark){:root:not([data-theme=paper]) .path>li.interlude:nth-child(5)>details>summary::after{background:url(V8F/mv5-frame-gilt.webp) center/100% 100% no-repeat,url(V8F/mv5-masks.webp) 50% 44.2%/52% 57% no-repeat #120d0a}}
 [data-discreet] .path>li.interlude:nth-child(5)>details>summary{padding-right:0;min-height:0}
+
+/* the rail's theme button: the sun in Night, the moon in Paper (an icon-only 48 px target at the left of the rail) */
+.rb.themer{flex:0 0 52px;min-width:48px;border:0;background:none;color:var(--ink);cursor:pointer;font:inherit}
+.rb.themer .i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rb.themer .t-n{display:none}.rb.themer.is-night .t-n{display:block}.rb.themer.is-night .t-p{display:none}
+@media print{.rb.themer{display:none}}
+.rail:has(.themer){grid-template-columns:52px repeat(4,minmax(0,1fr))}
