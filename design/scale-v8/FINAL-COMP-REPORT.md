@@ -258,3 +258,160 @@ Boards: `_board-final-phone-paper.jpg` and `_board-final-phone-night.jpg`, 20 ph
 - **Heart cut-out.** It keeps a soft round glow disc from its flames, now printed in line screen.
 - **Heart pan.** The scale still argues with the beam only; the heart pan does not visibly lighten (jury Fit 2, not on this round's list).
 - **Testing limits.** Chromium only. iOS Safari is still unchecked for the 3D tissue fold, `rotate3d`/`rotateY` with backface hiding, `paint-order` text stroke and View Transitions. Motion was judged from frames, not video.
+
+## Round 4 fixes (2026-12-01)
+
+Scope: the round-4 list built from `GATE3-JURY-R3.md`, worked in the order given, phone first (390x844), then 1440. Source `comp-final.src.html`, rebuilt with `build-final.py`, which now also inlines the cover placeholder from `lqip.txt`.
+
+Helper scripts:
+- New: `pan-cut.py`. It cuts the crisp heart (with a flood-fill silhouette matte, so the flames are left out), the ash heart and the evidence from the clean 4K cover. It also writes the 60 px placeholder.
+- Changed:
+  - `brand-cut.py`: Paper figure and mask as a warm duotone aquatint with no line screen, plus the new `fig-mask-in.webp`, the inside of the porcelain shell.
+  - `gravure.py`: new glassine fibres.
+  - `draw-scale.py`: new pan images, cropped viewBox, updated label.
+
+Not touched: `library/scale`, `build_scale_v2.py`, `design/scale-v7` and the book text. Nothing was committed or deployed, and no agents were spawned. No scores are claimed.
+
+### The two round-3 faults, reproduced before and after
+The same script (`proof4-*` in `shots/`) ran on a saved copy of the round-3 build and then on this build. It uses a server that delays every image by 250 ms, and Playwright's `locator.click()` on the tab, as the jury did.
+
+| Fault | Before | After |
+|---|---|---|
+| 1440 page jump on "Lift the tissue" | `scrollY` 0 → 433 in both themes (`proof4-before-*-1440-lift250`) | 0 → 0 in both themes at both widths. The shot run reads `liftScroll [0,0]` in all four runs (`final-*-1440-lift-click260`). |
+| First-paint flash | Bare sheet with floating glow discs and a dark stencil of the stand (`proof4-before-night-390-paint0`, `proof4-before-paper-1440-paint0`) | No disc and no stencil (`proof4-after-*-paint0/100/300`). With every image withheld, the plate already shows under the tissue as a soft painting (`final-*-cover-noimages`, both themes, both widths). |
+
+**Cause of the jump.** It was not a `focus()` or `scrollIntoView` call in the page:
+- `html{scroll-padding-bottom:88px}` was set for the phone's bottom rail.
+- At 1440 it made Chrome count the tab, at y≈862, as hidden behind that padding.
+- So any scroll into view centred the tab. That covers Playwright's click and a keyboard Tab.
+- **Fix:** `scroll-padding-bottom:0` at 900 px and up, where the rail is a side rail.
+
+**Flash fix.**
+- A 60 px inline WebP placeholder (920 bytes) is the plate's CSS background.
+- Every cut-out and screen-blend layer, and the candle glow seen through the tissue, stays at `opacity:0` until all the plate images have resolved `img.decode()`. They then arrive together in 240 ms.
+- The corner-lift hint starts only after that.
+
+### Item by item
+**1. Page jump and first paint: Fixed**, as above.
+
+**2. Lens (the owner's figure is unchanged; only its execution was improved): Fixed, with caveats**
+- **Polite line. Fixed.**
+  - It is now a printed paper slip pinned over the mask's chin with a brass pin.
+  - Size: 19.1 px at 390, 20 px at 1440. Crimson Pro 600, ink on paper.
+  - The slip is opaque, so the line never sits on the cracks, never runs off the mask and stays inside the plate.
+  - "Your manager:" heads the slip, and the porcelain is left clean (`final-*-390-lens-0`).
+- **Turn with depth. Fixed.**
+  - The mask is now a real 3D shell:
+    - the glazed face;
+    - six stacked rim slices, 9 px of thickness that shows at edge-on;
+    - the concave biscuit inside (`fig-mask-in.webp`: mirrored, dark bowl, lit rim, eye holes through), which appears past the half-turn (`lens-62`, `lens-back-drag`).
+  - It turns to about 150° and fades through its parts.
+  - Round 3 squashed it flat because of a `drop-shadow` filter and `will-change:opacity` on the 3D group, both of which flatten it. Both are gone.
+  - A separate cast shadow of the shell sits on his face and coat. It moves, gaps and narrows with the turn, and is gone before the meaning lands.
+- **Small drags lift. Fixed.** The first 12% of travel, about 40 px at 390, adds about 12° of turn, 34 px of Z lift and a shadow gap (`lens-12` against `lens-0`).
+- **Stamp past 55%. Fixed.**
+  - The meaning slip is either absent or fully stamped.
+  - At 55% it lands with a 230 ms press: down from 1.07, a 2 px overshoot into the paper, then rest.
+  - Below 50% it lifts off. There is no ghosting mid-drag (`lens-30`, `lens-55` and `lens-62`).
+  - Real drags read value 100 after release and 0 after a drag back, in all four runs.
+
+**3. Tissue: Fixed / Partly**
+- **The fold. Fixed.**
+  - The sheet is two segments in a box clipped to the plate:
+    - the hinge side lies flat;
+    - the free side turns up about a fold line that runs from the free edge to the hinge.
+  - A lit crown sits on the bend, and the flap's upper side catches the light.
+  - A contact shadow falls on the bared plate under the fold, and the overhang shades the flat part.
+  - At 100% the sheet has folded back past the hinge and out of the clip, so nothing is cut off and no light spills over the margin (`tissue-drag16`, `tissue-mid`, `tissue-release110`).
+- **Pull tab. Fixed.** It rides the projected free edge and parks just under the title's overprint once the sheet is up.
+- **Glassine. Fixed.** The fibres are short (5 to 26 px), dense, 1 px, warm off-white, and capped at about 35% alpha. On Night they sit at 42% layer opacity. There is one soft sheen band.
+- **Partly:**
+  - The fold line is straight, a hinge with a lit crease, not a true rolled curl of varying radius.
+  - Near 90° the flap is a narrow foreshortened band.
+
+**4. Phone scene: Fixed / Partly**
+- **Balance size. Partly.**
+  - The band is 304 px at 390x844 (`clamp(236px, 36svh, 304px)`), the viewBox is cropped, and the balance bleeds into the right gutter.
+  - The drawn balance is about 255 to 265 px tall at 390. Its width is now the limit: the beam and pans are 1.4 times wider than they are tall.
+- **Dead ground. Fixed.**
+  - The ledger is now a window under the fixed scale band.
+  - It scrolls (transform only) so the current entry is whole, with the entry before it under a soft top edge and the blank entries still to come below.
+  - The scale and the ledger share the screen at entries 1, 4 and 7, reached by real wheel steps (`scene-1`, `scene-4`, `scene-7`).
+- **Pans. Fixed.** The heart and the evidence are crisp colour cut-outs from the 4K cover. The heart's matte follows its silhouette, so there is no flame disc and no pink blur.
+- **Cooling heart. Fixed.**
+  - At each entry the heart crossfades toward ash and shrinks by about 6%, to 62% at entry 7.
+  - The evidence grows from 72% to 106% while its slips drop in.
+  - The beam lifts the lighter heart.
+  - The reduced-motion ledger shows the same state in each row's small balance.
+
+**5. 1440 cover and kit: Fixed**
+- **Cover.** The plate bleeds to the right edge and runs the screen's height. "Weighing" crosses about 280 px of its 700 px, about 40% (`final-*-1440-cover-800ms`).
+- **Kit.**
+  - The front card is 520 px wide.
+  - The back cards show only their name strips: body text hidden, cards `aria-hidden`.
+  - The current-row type in the 1440 ledger now reads larger than passed rows. In round 3 it was smaller.
+
+**6. Contents dial: Fixed**
+- The sticky dial sits in a wrapper that ends with row VI, so it releases there.
+- `dialOverColophon:false` in all four runs.
+- The hand reaches VI at the end of the index (`handAtEnd:5`, `contents-end`).
+
+**7. Paper figure screen: Fixed**
+- The figure and mask are printed as a warm duotone aquatint with a fine stochastic grain and no line screen. There is no moiré at 390 or 1440.
+- `fig-bare-paper.webp` dropped from 159 KB to 32 KB.
+
+### Round-3 fixes re-checked
+- **Selection:** length 0 in the tissue, mask and card drags, in all four runs.
+- **Dial hand:** inside the dial.
+- **Reduced motion:** the ledger has its own grid and all rows are printed, with nothing hidden (`final-*-390-reduced-scene`, `scene2`).
+- **Mask:** works two ways.
+- **Interlude V:** whole (`interlude`).
+- **Card:** opens at 0° (`tool-open`).
+
+### Checks (Chromium, `shoot4.js`, final build)
+- No console errors or page errors in any run.
+- Zero requests to any non-local host.
+- No horizontal overflow at 360, 390, 430 or 1440 across a full scroll.
+- After a full scroll the only element still at opacity 0 is the meaning under the mask at rest (`P.says`), which is intended.
+- Motion is transform and opacity only:
+  - the tissue, the tab, the mask, the shadow and the ledger window;
+  - the heart and evidence groups;
+  - the stamp, which uses WAAPI transform and opacity.
+- The one bounce left is the slips dropping into the pan, a literal dropped weight.
+
+**Hook note.** The design hook flagged `dark-glow` on the plate's box-shadow. It is the existing near-black elevation shadow (22 px offset) plus a vignette, not a coloured halo, so I left it unchanged.
+
+Boards: `_board-final-phone-paper.jpg` and `_board-final-phone-night.jpg`, 20 phone states each, rebuilt from this round's shots.
+
+### Weight (bytes loaded after a full scroll at 390, uncompressed)
+- **Paper:** 928 KB in 27 files. The largest are:
+
+  | File | Size |
+  |---|---|
+  | page | 104 KB |
+  | mirror frame | 81 KB |
+  | GSAP | 71 KB |
+  | plate | 57 KB |
+  | fonts | 50 and 47 KB |
+  | evidence cut-out | 47 KB |
+  | ornament | 43 KB |
+  | ScrollTrigger | 43 KB |
+  | glassine | 36 KB |
+
+- **Night:** 944 KB.
+
+Both are under the 1.2 MB ceiling. Paper fell from about 1070 KB in round 3, mostly because of the duotone figure.
+
+### Remaining weaknesses (honest)
+- **Lens, 50 to 55%.** Between the mask passing edge-on and the stamp landing, there is a short stretch with a bare face and no words (`lens-55`).
+- **Lens, mid-turn overlap.** During the turn, the receding shell overlaps the first letters of the meaning slip (`lens-62`). It is gone at rest.
+- **Lens, rim.** The rim is stacked slices. At 2x, its edge can read as layered card rather than one continuous wall.
+- **Phone balance.** It is about 260 px, at the low end of the asked range, and smaller at 360.
+- **Phone ledger.** It shows a window. Passed entries scroll up under the top edge, though the full record is in the DOM, on 1440 and in reduced motion.
+- **Mid-step frame.** It still catches the name half-set (`scene-mid160`), since that is a moving state.
+- **Placeholder.** It is soft for the first fraction of a second on a slow network. The glassine fibres and the paper texture arrive with their files, so the grain appears a moment after first paint.
+- **Evidence cut-out.** It keeps a little of the cover's own chain across the papers.
+- **Not on this list, not done.**
+  - The 1440 scene name still spans only the ledger column (jury Typographic 3).
+  - The cover plate keeps its CSS line screen; only the figure's screen was replaced.
+- **Testing limits.** Chromium only: no iOS Safari or device check. Nested `preserve-3d` with `backface-visibility`, CSS `mask-image` and View Transitions most need that check. Motion was judged from frames, not video.

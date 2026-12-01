@@ -75,32 +75,35 @@ cut("cut-heart", lift=.02)
 cut("cut-evidence", lift=.0)
 
 
-# glassine fibres: short, thin, mostly lengthwise strands; tileable, white, low alpha
-def glassine(n=220, size=320):
+# glassine fibres (round 4): short, fine, dense, low in contrast and close to the tissue's own tone.
+# No near-white strands: the fibres are a warm off-white at low alpha, so they read as the sheet's grain,
+# not as scratches on a screen. Tileable.
+def glassine(n=1400, size=256):
     from PIL import ImageDraw, ImageFilter
     big = size * 2
     im = Image.new("L", (big, big), 0)
     d = ImageDraw.Draw(im)
     for _ in range(n):
         x, y = rng.uniform(0, big, 2)
-        ang = rng.normal(0, .35) + (np.pi / 2 if rng.random() < .25 else 0)
-        ln = rng.uniform(18, 110)
-        bend = rng.normal(0, .25)
+        ang = rng.normal(0, .3) + (np.pi / 2 if rng.random() < .2 else 0)
+        ln = rng.uniform(5, 26)
+        bend = rng.normal(0, .3)
         pts = []
-        for k in range(9):
-            t = k / 8
+        for k in range(5):
+            t = k / 4
             a = ang + bend * (t - .5)
             pts.append((x + np.cos(a) * ln * t, y + np.sin(a) * ln * t))
-        val = int(rng.uniform(60, 200))
+        val = int(rng.uniform(40, 110))
         for ox in (-big, 0, big):
             for oy in (-big, 0, big):
-                d.line([(px + ox, py + oy) for px, py in pts], fill=val, width=int(rng.choice([1, 1, 2])))
-    im = im.filter(ImageFilter.GaussianBlur(.9)).resize((size, size), Image.LANCZOS)
+                d.line([(px + ox, py + oy) for px, py in pts], fill=val, width=1)
+    im = im.filter(ImageFilter.GaussianBlur(.7)).resize((size, size), Image.LANCZOS)
     a = np.asarray(im).astype(np.float32)
-    grain = rng.normal(0, 6, a.shape)                         # the sheet's own cloud
-    a = np.clip(a * .55 + 10 + grain, 0, 255).astype(np.uint8)
-    out = Image.merge("RGBA", (Image.new("L", (size, size), 255),) * 3 + (Image.fromarray(a),))
-    out.save(H / "glassine.webp", quality=42, method=6)
+    cloud = np.asarray(Image.fromarray(rng.normal(128, 40, (size // 8, size // 8)).clip(0, 255).astype(np.uint8)).resize((size, size), Image.BICUBIC)).astype(np.float32)
+    a = np.clip(a * .5 + (cloud - 128) * .12 + 14 + rng.normal(0, 3, a.shape), 0, 90).astype(np.uint8)
+    tone = [Image.new("L", (size, size), v) for v in (242, 234, 214)]
+    out = Image.merge("RGBA", tone + [Image.fromarray(a)])
+    out.save(H / "glassine.webp", quality=50, method=6)
     print("glassine", (H / "glassine.webp").stat().st_size)
 
 

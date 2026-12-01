@@ -49,8 +49,6 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 .k{fill:var(--ink)}.w{stroke:var(--paper);fill:none;stroke-linecap:round}.wf{fill:var(--paper)}.ks{stroke:var(--ink);fill:none;stroke-linecap:round}
 .chain{stroke:var(--ink);stroke-width:4.2;stroke-dasharray:6 3.2;fill:none}
 .slip-p{fill:var(--card);stroke:var(--ink);stroke-width:1.4}
-/* Night: the gravure cut-outs are printed in light ink, like the white-line engraving around them */
-[data-theme=night] .pan-img{filter:invert(.9) hue-rotate(180deg) saturate(1.3) brightness(1.05)}
 .notch{transition:stroke 200ms}.notch.on{stroke:var(--verm)}
 
 /* ---------- buttons: wood-type blocks ---------- */
@@ -71,39 +69,55 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 .tip.up{touch-action:pan-y}
 /* the hinge: a strip of paste where the plate is tipped onto the page */
 .tip::before{content:"";position:absolute;left:-6px;right:-6px;top:-7px;height:12px;background:var(--ground) var(--tex);background-size:700px;box-shadow:inset 0 -2px 0 rgba(90,60,30,.18),0 2px 3px -2px rgba(0,0,0,.4);z-index:5}
-.plate{position:absolute;inset:0;overflow:hidden;background:#ECDFC3;box-shadow:0 1px 0 rgba(0,0,0,.4),0 22px 34px -20px rgba(20,10,4,.7),0 4px 8px -4px rgba(20,10,4,.4)}
+/* the plate's inline placeholder (40 px of the same painting) paints with the HTML, so 0 ms already shows the plate */
+.plate{position:absolute;inset:0;overflow:hidden;background:#2a1d14 url({{LQIP}}) 50% 40%/cover no-repeat;box-shadow:0 1px 0 rgba(0,0,0,.4),0 22px 34px -20px rgba(20,10,4,.7),0 4px 8px -4px rgba(20,10,4,.4)}
 .lyr{position:absolute;inset:0;width:100%;height:100%;will-change:transform}
-.lyr img{position:absolute;inset:-2%;width:104%;height:104%;max-width:none}
+.lyr img{position:absolute;inset:-2%;width:104%;height:104%;max-width:none;object-fit:cover;object-position:50% 40%}
 .lyr.glow img{mix-blend-mode:screen;opacity:.7}
+/* first paint: the cut-out and glow layers wait until every plate layer has decoded, then arrive together */
+.lyr:not(.base) img,.thru img{transition:opacity 240ms var(--ease-out)}
+.cover:not(.ready) .lyr:not(.base) img,.cover:not(.ready) .thru img{opacity:0}
 /* a gravure is printed into paper: a plate-mark bevel and the sheet's own grain */
 /* printed as a gravure plate: a fine engraved line screen and the sheet's grain over the crisp painting */
 .plate::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(118deg,rgba(24,14,6,0) 0 1.3px,rgba(24,14,6,.26) 1.3px 2.1px);mix-blend-mode:multiply}
 .plate::after{z-index:1;content:"";position:absolute;inset:0;pointer-events:none;background:var(--tex);background-size:520px;mix-blend-mode:multiply;opacity:.35;box-shadow:inset 0 0 0 1px rgba(60,35,15,.25),inset 0 0 0 7px rgba(236,223,195,.0),inset 0 0 26px 2px rgba(40,20,8,.35)}
-.tshadow{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,0) 55%);opacity:0;transform-origin:50% 0}
-.tissue{position:absolute;inset:0;z-index:4;transform-origin:50% 0;transform-style:preserve-3d;cursor:grab;will-change:transform,opacity}
-.leaf{position:absolute;inset:0;transform-style:preserve-3d;transform-origin:0 0}
-.tissue .face,.tissue .back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-/* glassine: see-through, no blur. Laid fibres, a sheen band, a paste crease under the hinge */
-.tissue .face{background:
-  linear-gradient(103deg,transparent 18%,rgba(255,253,246,.30) 34%,rgba(255,253,246,.08) 47%,transparent 58%),
-  var(--fib) 0 0/200px 200px,
-  rgba(250,246,236,.2);
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),inset 0 -14px 18px -16px rgba(255,255,255,.5),0 1px 2px rgba(0,0,0,.22)}
-.tissue .face::before{content:"";position:absolute;left:0;right:0;top:0;height:18px;background:linear-gradient(180deg,rgba(250,244,230,.55),rgba(250,244,230,.18) 70%,rgba(255,255,255,0));border-bottom:1px solid rgba(255,255,255,.45);box-shadow:0 1px 0 rgba(60,40,20,.16)}
+/* the tissue folds like paper: the hinge side stays flat on the plate, the free side curls up over a moving fold line.
+   Both segments are clipped to the plate's box, so nothing spills over the margin. Transforms only. */
+.tclip{position:absolute;inset:0;z-index:4;overflow:hidden;perspective:1000px;perspective-origin:50% 0;pointer-events:none}
+/* the bend: a rounded crease where the sheet turns, lit on its crown */
+.bend{position:absolute;left:0;right:0;top:0;height:16px;margin-top:-8px;opacity:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,252,242,0),rgba(255,252,242,.75) 40%,rgba(120,90,60,.28) 75%,rgba(120,90,60,0))}
+.tissue{position:absolute;inset:0}
+.seg{position:absolute;left:0;right:0;top:0;height:100%;overflow:hidden;will-change:transform}
+.seg-in{position:absolute;inset:0;will-change:transform}
+.seg-fold{transform-origin:50% 0}
+/* the contact shadow on the plate under the lifted part, and the shade the overhang casts on the flat part */
+.tshadow{position:absolute;left:0;right:0;top:0;height:30%;pointer-events:none;opacity:0;transform-origin:50% 0;background:linear-gradient(180deg,rgba(18,9,3,.62),rgba(18,9,3,.22) 22%,rgba(18,9,3,0))}
+.tshade{position:absolute;left:0;right:0;bottom:0;height:22%;pointer-events:none;opacity:0;transform-origin:50% 100%;background:linear-gradient(0deg,rgba(18,9,3,.42),rgba(18,9,3,0))}
+.fold-shade{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(30,18,8,.06),rgba(30,18,8,.3))}
+/* the flap's upper side catches the light while it stands up off the plate */
+.fold-lite{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(255,251,240,.5),rgba(255,251,240,.18))}
+.crease{position:absolute;left:0;right:0;top:0;height:14px;opacity:0;background:linear-gradient(180deg,rgba(255,252,242,.85),rgba(255,252,242,.25) 35%,rgba(255,252,242,0))}
+/* glassine: see-through, no blur. Fine laid fibres close to the sheet's own tone, one soft sheen band, a paste crease under the hinge */
+.tissue .face{position:absolute;inset:0;background:
+  linear-gradient(103deg,transparent 22%,rgba(255,252,242,.22) 36%,rgba(255,252,242,.06) 48%,transparent 58%),
+  rgba(248,243,230,.24);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.4),inset 0 -14px 18px -16px rgba(255,255,255,.4)}
+.tissue .face::after{content:"";position:absolute;inset:0;background:var(--fib) 0 0/256px 256px;opacity:.85}
+.tissue .face::before{content:"";position:absolute;left:0;right:0;top:0;height:18px;z-index:1;background:linear-gradient(180deg,rgba(250,244,230,.55),rgba(250,244,230,.18) 70%,rgba(255,255,255,0));border-bottom:1px solid rgba(255,255,255,.35);box-shadow:0 1px 0 rgba(60,40,20,.14)}
 [data-theme=night] .tissue .face{background:
-  linear-gradient(103deg,transparent 18%,rgba(255,248,232,.24) 34%,rgba(255,248,232,.06) 47%,transparent 58%),
-  var(--fib) 0 0/200px 200px,
-  rgba(244,236,218,.16)}
-.tissue .back{transform:rotateX(180deg);background:var(--fib) 0 0/200px 200px,rgba(240,233,216,.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+  linear-gradient(103deg,transparent 22%,rgba(255,246,228,.16) 36%,rgba(255,246,228,.04) 48%,transparent 58%),
+  rgba(240,230,210,.15)}
+[data-theme=night] .tissue .face::after{opacity:.42}
 /* the candle reads through the sheet */
 .thru{position:absolute;inset:0;z-index:4;pointer-events:none;mix-blend-mode:screen;opacity:.5}
 .thru img{position:absolute;inset:-2%;width:104%;height:104%;max-width:none}
 /* the tissue's pull tab, at its free edge */
 .lift-tab{position:absolute;z-index:6;right:14px;top:calc(100% - 12px);display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:4px 16px 0;border:1px solid rgba(40,25,10,.35);border-top:0;background:#EFE6CE url(assets/comp/tex-paper.webp);background-size:400px;color:#14110F;font:400 .98rem/1 var(--display);cursor:pointer;
-  box-shadow:0 6px 10px -6px rgba(0,0,0,.55),inset 0 10px 8px -8px rgba(60,40,20,.25);transition:transform 120ms var(--ease-out)}
+  box-shadow:0 6px 10px -6px rgba(0,0,0,.55),inset 0 10px 8px -8px rgba(60,40,20,.25);transition:translate 120ms var(--ease-out);will-change:transform}
+/* the tab is the tissue's free edge: the script carries it with the edge as the sheet folds */
 .lift-tab svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform 200ms var(--ease-out)}
 .lift-tab[aria-pressed=true] svg{transform:rotate(180deg)}
-.lift-tab:active{transform:translateY(2px)}
+.lift-tab:active{translate:0 2px}
 .cover-copy{display:grid;gap:16px;max-width:44ch;margin-top:44px}
 .tagline{margin:0;font:italic 600 clamp(1.6rem,6.4vw,2.6rem)/1.08 var(--read)}
 .lede{margin:0;color:var(--soft);font-size:1.15rem;line-height:1.45}
@@ -139,25 +153,34 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 
 /* ---------- 3. the gradient: a ledger under the balance ---------- */
 .scene{position:relative}
-.scene-pin{position:relative;height:100svh;max-width:1440px;margin:0 auto;display:grid;grid-template-rows:var(--scale-h) auto auto;align-content:start;row-gap:6px;padding:18px var(--gut-r) calc(var(--rail-h) + 14px) var(--gut)}
+.scene-pin{position:relative;height:100svh;max-width:1440px;margin:0 auto;display:grid;grid-template-rows:var(--scale-h) auto minmax(0,1fr);align-content:start;row-gap:6px;padding:18px var(--gut-r) calc(var(--rail-h) + 14px) var(--gut)}
 .sc-head{position:absolute;z-index:2;top:18px;left:var(--gut);right:var(--gut-r);display:flex;justify-content:space-between;align-items:center;gap:12px;font:600 1.02rem/1 var(--read);color:var(--soft)}
 .counter{display:flex;align-items:center;gap:8px}
 .drum{display:inline-block;height:2.1rem;width:2rem;overflow:hidden;border:2px solid var(--ink);background:var(--card);box-shadow:inset 0 6px 6px -6px rgba(0,0,0,.6),inset 0 -6px 6px -6px rgba(0,0,0,.6)}
 .drum-strip{display:block;will-change:transform}
 .drum-strip span{display:block;height:2.1rem;font:400 1.35rem/2.1rem var(--display);text-align:center;color:var(--verm-text)}
 .sc-run{font-style:italic;font-weight:500}
-.scale-wrap{position:relative;min-height:0}
-.scene-pin{--scale-h:clamp(150px,27svh,240px)}
+/* phone: the balance is the instrument, not a header ornament. It bleeds into the right gutter, and the ledger below is a
+   window that scrolls to the current entry, so the scale and the ledger share the screen at every entry with no dead ground */
+.scale-wrap{position:relative;min-height:0;margin:0 calc(-1 * var(--gut-r)) 0 -14px}
+.scene-pin{--scale-h:clamp(236px,36svh,304px)}
 .scale-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .now{position:relative;margin:-6px 0 0;height:4.2rem;display:flex;align-items:flex-end;overflow:hidden}
 .now-t{display:block;font:400 4rem/.95 var(--display);letter-spacing:-.02em;white-space:nowrap;color:var(--ink)}
 .now-t i{display:inline-block;font-style:normal}
-.ledger{position:relative;list-style:none;margin:0;padding:0;border-top:3px double var(--verm)}
+.lwin{position:relative;min-height:0;display:flex;flex-direction:column;border-top:3px double var(--verm)}
+.lg-view{position:relative;flex:1;min-height:0;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 28px),transparent)}
+.lwin.deep .lg-view{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 44px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(180deg,transparent 0,#000 44px,#000 calc(100% - 28px),transparent)}
+.ledger{position:relative;list-style:none;margin:0;padding:0;will-change:transform}
 /* the spine: a vermilion rule between claim and evidence */
 .ledger::before{content:"";position:absolute;top:0;bottom:0;left:calc(7.6rem + 6px);width:5px;border-left:1.5px solid var(--rule);border-right:1px solid var(--rule);pointer-events:none}
-.ledger .lg-head{display:grid;grid-template-columns:7.6rem 1fr;column-gap:18px;padding:5px 0 4px;border-bottom:1px solid var(--rule);font:italic 600 .95rem/1.2 var(--read);color:var(--soft)}
+.lg-head{position:relative;display:grid;grid-template-columns:7.6rem 1fr;column-gap:18px;padding:5px 0 4px;border-bottom:1px solid var(--rule);font:italic 600 .95rem/1.2 var(--read);color:var(--soft)}
+.lg-head::before{content:"";position:absolute;top:0;bottom:0;left:calc(7.6rem + 6px);width:5px;border-left:1.5px solid var(--rule);border-right:1px solid var(--rule)}
+/* the heart cools and shrinks one step per entry; the evidence grows (transform and opacity, set per step) */
+.heart-g,.ev-g{transform-box:fill-box;transform-origin:50% 100%;transition:transform 560ms var(--ease-out)}
+.heart-hot,.heart-ash{transition:opacity 560ms var(--ease-out)}
 .ledger li{position:relative;display:block;border-bottom:1px solid var(--rule)}
-.ledger li .g,.ledger li .ink{display:grid;grid-template-columns:7.6rem 1fr;column-gap:18px;align-items:baseline;padding:5px 0}
+.ledger li .g,.ledger li .ink{display:grid;grid-template-columns:7.6rem 1fr;column-gap:18px;align-items:baseline;padding:9px 0}
 .ledger li .g{position:absolute;inset:0;color:var(--ghost);pointer-events:none}
 .ledger li .g::after{content:"";grid-column:2;align-self:center;height:0;border-top:1px dashed var(--blind)}
 .ledger li .ink{position:relative;clip-path:inset(0 100% 0 0)}
@@ -174,6 +197,7 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 .ledger li.on .lg-v a{color:var(--verm-text);font-weight:700}
 .ledger li .wipe{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--verm);transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
 .scene.still .scene-pin{height:auto;display:block}
+.scene.still .lg-view{overflow:visible;-webkit-mask-image:none;mask-image:none}
 .scene.still .scale-wrap,.scene.still .now,.scene.still .sc-head{display:none}
 /* reduced motion: a still ledger with its own layout. The balance sits in the claim column, the words in the evidence column */
 .scene.still .ledger li .ink{clip-path:none!important;grid-template-rows:auto 1fr;padding:10px 0 12px}
@@ -196,13 +220,34 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 .fig-plate{position:absolute;inset:0;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.35),0 16px 24px -16px rgba(30,15,5,.65)}
 .fig-plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .fig-plate::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(60,35,15,.3),inset 0 0 22px rgba(20,10,4,.35)}
-/* the mask: its resting place is fitted to the owner's reference, half off his face */
-.frisket{position:absolute;z-index:3;left:6.75%;top:33.62%;width:51.25%;height:44.55%;transform-origin:10% 45%;backface-visibility:hidden;-webkit-backface-visibility:hidden;will-change:transform,opacity;filter:drop-shadow(10px 14px 10px rgba(0,0,0,.5))}
-.frisket img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
-/* the polite line, printed on the porcelain in ink, following the mask's turn */
-.said{position:absolute;left:15%;right:11%;top:55%;margin:0;text-align:center;font:650 clamp(.76rem,3.3vw,1.06rem)/1.13 var(--read);color:#1A120B;transform:rotate(-7deg);text-shadow:0 1px 0 rgba(255,250,238,.5)}
-.said .who{display:block;font:italic 600 .9em/1.15 var(--read);margin-bottom:2px;color:#4a3420}
-/* the plain meaning, stamped in vermilion on a slip across his chest, there when the mask comes away */
+/* the mask: its resting place is fitted to the owner's reference, half off his face. It is a porcelain shell with depth:
+   a glazed face, a rim of real thickness (stacked slices), and a concave biscuit inside that shows past the half-turn.
+   No filter on the shell (a filter would flatten the 3D); its shadow is a separate layer on his face and coat. */
+:root[data-theme=paper]{--mask-src:url(assets/comp/fig-mask-paper.webp)}
+:root[data-theme=night]{--mask-src:url(assets/comp/fig-mask-night.webp)}
+.fig{perspective:900px;perspective-origin:28% 52%}
+/* opacity on a 3D group would flatten it (and show the face mirrored past edge-on), so the shell fades through its parts */
+.frisket{position:absolute;z-index:3;left:6.75%;top:33.62%;width:51.25%;height:44.55%;transform-origin:12% 46%;transform-style:preserve-3d;will-change:transform;--mo:1}
+.frisket .m-face,.frisket .m-in,.frisket .m-rim,.frisket .slipq{opacity:var(--mo)}
+.m-face,.m-in,.m-rim{position:absolute;inset:0}
+.m-face{backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:translateZ(0)}
+.m-face img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.m-rim{background:var(--mask-src) 0 0/100% 100% no-repeat;filter:brightness(.5) sepia(.5)}
+.m-rim.r1{transform:translateZ(-1.5px)}.m-rim.r2{transform:translateZ(-3px)}.m-rim.r3{transform:translateZ(-4.5px)}.m-rim.r4{transform:translateZ(-6px)}.m-rim.r5{transform:translateZ(-7.5px)}.m-rim.r6{transform:translateZ(-9px)}
+.m-in{background:url(assets/comp/fig-mask-in.webp) 0 0/100% 100% no-repeat;transform:translateZ(-10px) rotateY(180deg);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+/* the shell's shadow on his face and lapel: it moves with the mask, gaps and thins as the mask lifts */
+.m-shadow{position:absolute;z-index:2;left:6.75%;top:33.62%;width:51.25%;height:44.55%;pointer-events:none;transform-origin:12% 46%;will-change:transform,opacity}
+.m-shadow::before{content:"";position:absolute;inset:0;background:var(--mask-src) 0 0/100% 100% no-repeat;filter:brightness(0) blur(5px);opacity:.75}
+/* the polite line: a printed slip pinned over the mask's chin, so it reads clean of the cracks and turns away with the mask */
+.said{position:absolute;inset:0;margin:0;transform-style:preserve-3d;pointer-events:none}
+.slipq{position:absolute;left:-14%;width:122%;top:74%;padding:10px 14px 12px 16px;background:#F5EDDA url(assets/comp/tex-paper.webp);background-size:360px;color:#17110C;
+  font:600 clamp(1.125rem,4.9vw,1.25rem)/1.22 var(--read);transform:translateZ(3px) rotate(-3deg);transform-origin:70% 0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  box-shadow:0 1px 0 rgba(0,0,0,.25),0 10px 14px -8px rgba(0,0,0,.6),inset 0 0 0 1px rgba(120,80,40,.18)}
+.slipq .who{display:block;font:italic 600 .78em/1.2 var(--read);color:#5a3d22;margin-bottom:3px}
+/* a brass pin through the slip into the mask */
+.slipq::before{content:"";position:absolute;right:22%;top:-7px;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f3dc9c,#9a7428 60%,#5b4012);box-shadow:0 2px 2px rgba(0,0,0,.45)}
+.slipq::after{content:"";position:absolute;right:calc(22% + 4px);top:1px;width:1.5px;height:22px;background:linear-gradient(#8a6a2a,#c9b07a);transform:rotate(14deg);transform-origin:top;opacity:.85}
+/* the plain meaning, stamped in vermilion on a slip across his chest: it lands once the mask is past halfway, never as a ghost */
 .says{position:absolute;z-index:2;left:6%;right:6%;top:63%;margin:0;padding:12px 14px 14px;background:#F4EBD6 url(assets/comp/tex-paper.webp);background-size:400px;transform:rotate(-1.4deg);box-shadow:0 10px 18px -10px rgba(0,0,0,.7),inset 0 0 0 1px rgba(120,80,40,.2);font:400 clamp(1.05rem,4.7vw,1.7rem)/1.12 var(--display);color:var(--verm-text);pointer-events:none;opacity:0}
 .says .imp-ink{filter:url(#stampinks)}
 .grip{position:absolute;z-index:3;bottom:-66px;left:0;width:64px;height:48px;touch-action:none;cursor:grab;display:grid;place-items:center;background:#D8C7A0 url(assets/comp/tex-paper.webp);background-size:300px;border:2px solid #14110F;border-radius:6px;box-shadow:0 6px 10px -4px rgba(0,0,0,.55);will-change:transform}
@@ -212,7 +257,7 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 .lens-foot{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;margin-top:22px}
 .lens-read{margin:0;font-style:italic;color:#CDBB9C;font-size:1.05rem}
 .lens-foot .btn{background:#F3E6CC;color:#14110F;border-color:#F3E6CC;box-shadow:0 2px 0 #000,0 8px 14px -8px #000}
-.lens.both .frisket{transform:none!important;opacity:1!important}
+.lens.both .frisket,.lens.both .m-shadow{transform:none!important;opacity:1!important}.lens.both .frisket{--mo:1!important}
 .lens.both .grip{display:none}.lens.both .lens-stage{cursor:default}.lens.both .lens-stage::after{display:none}.lens.both .sheet{padding-bottom:20px}
 .lens.both .says{top:calc(100% + 18px);left:0;right:0;transform:none!important;opacity:1!important}
 
@@ -228,6 +273,7 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 #toolCard{z-index:3}
 .icard.back{cursor:default;padding:16px 22px 22px 24px;transform-origin:20% 100%;background:linear-gradient(180deg,transparent 50px,rgba(176,51,31,.7) 50px 52px,transparent 52px),#F3EBD5}
 .icard.b1{z-index:2;transform:translate(6px,-56px) rotate(1deg)}
+.icard.back .bk-when,.icard.back .bk-ask{display:none}
 .icard.b2{z-index:1;transform:translate(12px,-110px) rotate(2.6deg);background:linear-gradient(180deg,transparent 50px,rgba(176,51,31,.7) 50px 52px,transparent 52px),#EFE6CD}
 .bk-name{display:block;white-space:nowrap;font:400 clamp(1.05rem,4.6vw,1.5rem)/1.2 var(--display);color:#14110F;letter-spacing:.01em}
 .bk-when{display:block;margin-top:20px;font:500 1.05rem/1.4 var(--read)}
@@ -279,6 +325,8 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 /* ---------- 7. contents: a tally dial over the ledger index ---------- */
 .map{padding:96px var(--gut-r) 120px var(--gut);max-width:1440px;margin:0 auto}
 .map-lede{margin:0 0 20px;max-width:44ch;color:var(--soft)}
+/* the dial is sticky only while the index runs under it: its box ends with row VI, so it never sits over the colophon */
+.dial-run{position:relative}
 .dialbox{position:sticky;top:0;z-index:3;padding:10px 0 8px;background:var(--ground) var(--tex);background-size:700px;border-bottom:3px double var(--verm)}
 .tdial{width:100%;max-width:360px;height:auto;margin:0 auto;overflow:visible}
 .tdial .tick{stroke:var(--ink);stroke-width:2.2;stroke-linecap:round}
@@ -313,6 +361,8 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
 
 @media (min-width:900px){
   :root{--gut:136px;--gut-r:56px}
+  html{scroll-padding-bottom:0}                       /* the rail is a side rail here: nothing covers the bottom of the screen */
+  .dial-run{display:contents}
   body::before{left:102px}
   body{padding-bottom:0}
   .cover{grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;column-gap:64px;row-gap:0;align-content:start;padding-top:26px;padding-bottom:48px;--tfs:200px}
@@ -320,7 +370,9 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
   .cover-copy{grid-column:1;grid-row:2;align-self:start;margin-top:56px;gap:22px;max-width:34rem}
   .tagline{font-size:4.2rem;line-height:1.02}
   .lede{font-size:1.4rem}
-  .tip{grid-column:2;grid-row:2;justify-self:end;align-self:start;width:auto;height:min(calc(100svh - var(--tfs) * .5 - 128px),760px);margin:calc(var(--tfs) * -.46) 0 0 0}
+  /* the plate bleeds to the right edge and runs the screen's height; the title crosses about a third of it */
+  .tip{position:absolute;top:8px;right:0;left:calc(var(--gut) + (100% - var(--gut) - var(--gut-r) - 64px) * 5 / 11 + 64px);width:auto;height:calc(100svh - 84px);min-height:560px;margin:0;aspect-ratio:auto;transform:none}
+  .tip::before{left:-6px;right:0}
   .opener{display:grid;grid-template-columns:16rem 1fr;column-gap:56px;padding:180px 56px 140px var(--gut)}
   .folio{grid-column:1;grid-row:1/4;flex-direction:column;align-items:flex-start;position:sticky;top:96px;align-self:start}
   .folio b{font-size:6rem}
@@ -328,14 +380,17 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
   .initial{width:9rem;height:9rem}.initial span{font-size:7rem}
   .scene-pin{grid-template-columns:6fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch;column-gap:56px;row-gap:14px;padding:40px 56px 64px var(--gut);align-items:start}
   .sc-head{position:static;grid-column:1/3}
-  .scale-wrap{grid-column:1;grid-row:2/4;height:100%;min-height:62svh}
+  .scale-wrap{grid-column:1;grid-row:2/4;height:100%;min-height:62svh;margin:0}
   .now{grid-column:2;grid-row:2;height:6.4rem}
   .now-t{font-size:6rem}
-  .ledger{grid-column:2;grid-row:3}
+  .lwin{grid-column:2;grid-row:3}
+  .lg-view{overflow:visible;-webkit-mask-image:none!important;mask-image:none!important}
   .ledger::before{left:calc(10rem + 9px)}
-  .ledger .lg-head,.ledger li .g,.ledger li .ink{grid-template-columns:10rem 1fr}
+  .lg-head,.ledger li .g,.ledger li .ink{grid-template-columns:10rem 1fr}
+  .lg-head::before{left:calc(10rem + 9px)}
   .lg-n{font-size:1.2rem}
   .lg-e{font-size:1.12rem}
+  .ledger li.on .lg-e{font-size:1.2rem;line-height:1.3}
   .ledger li .g,.ledger li .ink{padding:8px 0}
   .lens-sec{padding:120px 76px 96px calc(var(--gut) + 20px)}
   .lens-in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);grid-template-rows:auto 1fr;column-gap:56px;align-items:start;max-width:1280px;margin:0 auto}
@@ -345,13 +400,14 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
   .sheet{margin:0;padding:36px 48px 100px}
   .says{font-size:2rem}
   .lens-stage{max-width:520px;margin:0 auto}
-  .said{font-size:.92rem;left:17%;right:24%;top:53%}
   .fig{max-width:520px}
   .says .imp-ink{filter:url(#stampink)}
-  .card-file{padding-top:96px;margin-right:180px}
+  .card-wrap{max-width:none}
+  .card-file{padding-top:104px;width:670px;max-width:100%;margin-right:0;padding-right:150px}
+  .card-file .ic-name{font-size:6rem}
   .icard.b1{transform:translate(74px,-50px) rotate(2deg)}
   .icard.b2{transform:translate(148px,-100px) rotate(4deg)}
-  .tool-sec{grid-template-columns:5fr 6fr;align-items:center;padding:140px 56px 160px var(--gut)}
+  .tool-sec{grid-template-columns:4fr 7fr;align-items:center;max-width:1248px;padding:140px 56px 160px var(--gut)}
   .interlude{grid-template-columns:5fr 6fr;column-gap:56px;padding:140px 56px 160px var(--gut);align-items:center}
   /* the whole V is seen: its point stands clear left of the plate, which only covers the foot of the right arm */
   .il-num{grid-area:1/2;justify-self:start;align-self:start;font-size:29rem;line-height:.86;margin:0 0 0 -.16em}
@@ -395,7 +451,7 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
   <h1 class="title" id="book-title"><span class="the">The</span><span class="w">Weighing</span></h1>
   <div class="tip" id="tip">
     <div class="plate" aria-hidden="true">
-      <div class="lyr" data-depth="0"><img src="assets/comp/plate-base.webp" alt="" width="720" height="776" fetchpriority="high" decoding="async"></div>
+      <div class="lyr base" data-depth="0"><img src="assets/comp/plate-base.webp" alt="" width="720" height="776" fetchpriority="high" decoding="async"></div>
       <div class="lyr" data-depth="3" data-dx="-1"><img src="assets/comp/layer-masks-left.webp" alt="" decoding="async"></div>
       <div class="lyr" data-depth="3" data-dx="1"><img src="assets/comp/layer-masks-right.webp" alt="" decoding="async"></div>
       <div class="lyr glow" data-depth="1"><img src="assets/comp/layer-candle-glow.webp" alt="" decoding="async"></div>
@@ -403,9 +459,13 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
       <div class="lyr" data-depth="2" data-dy="1"><img src="assets/comp/layer-heart-pan.webp" alt="" decoding="async"></div>
       <div class="lyr" data-depth="2" data-dy="1"><img src="assets/comp/layer-evidence-pan.webp" alt="" decoding="async"></div>
     </div>
-    <div class="tshadow" aria-hidden="true"></div>
-    <div class="tissue" id="tissue" aria-hidden="true">
-      <div class="leaf" id="leaf"><div class="face"></div><div class="back"></div></div>
+    <div class="tclip" aria-hidden="true">
+      <div class="tshadow"></div>
+      <div class="tissue" id="tissue">
+        <div class="seg seg-flat" id="segFlat"><div class="seg-in"><div class="face"></div></div><div class="tshade"></div></div>
+        <div class="seg seg-fold" id="segFold"><div class="seg-in"><div class="face"></div></div><div class="fold-lite"></div><div class="fold-shade"></div><div class="crease"></div></div>
+        <div class="bend"></div>
+      </div>
     </div>
     <div class="thru" aria-hidden="true"><img src="assets/comp/layer-candle-glow.webp" alt="" decoding="async"></div>
     <button type="button" class="lift-tab" id="liftBtn" aria-controls="tip" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg><span>Lift the tissue</span></button>
@@ -442,8 +502,9 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
     </div>
     <div class="scale-wrap" id="scaleWrap">{{SCALE}}</div>
     <p class="now" aria-hidden="true"><span class="now-t" id="nowT">rude</span></p>
-    <ol class="ledger" id="ledger">
-      <li class="lg-head" aria-hidden="true"><span>Claim</span><span>Evidence</span></li>
+    <div class="lwin" id="lwin">
+    <div class="lg-head" aria-hidden="true"><span>Claim</span><span>Evidence</span></div>
+    <div class="lg-view"><ol class="ledger" id="ledger">
       <li><span class="g" aria-hidden="true"><span class="lg-n">rude</span></span><span class="ink"><span class="lg-n">rude</span><span class="lg-e"><span class="lg-t">She rolled her eyes while you talked about your job.</span><span class="lg-v">Rude, once.</span></span></span><span class="wipe" aria-hidden="true"></span></li>
       <li><span class="g" aria-hidden="true"><span class="lg-n">thoughtless</span></span><span class="ink"><span class="lg-n">thoughtless</span><span class="lg-e"><span class="lg-t">He forgot your birthday.</span><span class="lg-v">Thoughtless. Forgetting isn’t a plan.</span></span></span><span class="wipe" aria-hidden="true"></span></li>
       <li><span class="g" aria-hidden="true"><span class="lg-n">inconsiderate</span></span><span class="ink"><span class="lg-n">inconsiderate</span><span class="lg-e"><span class="lg-t">He booked a weekend away with his friends on your anniversary without asking.</span><span class="lg-v">Inconsiderate. Your plans didn’t cross his mind.</span></span></span><span class="wipe" aria-hidden="true"></span></li>
@@ -451,7 +512,8 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
       <li><span class="g" aria-hidden="true"><span class="lg-n">harmful</span></span><span class="ink"><span class="lg-n">harmful</span><span class="lg-e"><span class="lg-t">He told his friends something you trusted him with.</span><span class="lg-v">Harmful. Real damage to your life and your trust.</span></span></span><span class="wipe" aria-hidden="true"></span></li>
       <li><span class="g" aria-hidden="true"><span class="lg-n">controlling</span></span><span class="ink"><span class="lg-n">controlling</span><span class="lg-e"><span class="lg-t">She says you’re free to see your sister, then sulks for two days every time you do.</span><span class="lg-v">Controlling. Nobody banned anything.</span></span></span><span class="wipe" aria-hidden="true"></span></li>
       <li><span class="g" aria-hidden="true"><span class="lg-n">abusive</span></span><span class="ink"><span class="lg-n">abusive</span><span class="lg-e"><span class="lg-t">She says if you go to the party you’ll regret it, and last time you went she smashed your phone.</span><span class="lg-v">Abusive. This one isn’t a dial question at all. Go to <a href="/scale/when-weighing-stops">When weighing stops</a>.</span></span></span><span class="wipe" aria-hidden="true"></span></li>
-    </ol>
+    </ol></div>
+    </div>
   </div>
 </section>
 
@@ -469,10 +531,15 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
               <img class="paper-only" src="assets/comp/fig-bare-paper.webp" alt="" width="640" height="896" loading="lazy" decoding="async">
             </div>
             <p class="says"><span class="imp-ink"><span class="vh">What it says: </span>A request on paper, an instruction in practice, if skipping it would show on your review.</span></p>
+            <div class="m-shadow" id="mShadow" aria-hidden="true"></div>
             <div class="frisket" id="frisket">
-              <img class="night-only" src="assets/comp/fig-mask-night.webp" alt="" width="328" height="399" loading="lazy" decoding="async">
-              <img class="paper-only" src="assets/comp/fig-mask-paper.webp" alt="" width="328" height="399" loading="lazy" decoding="async">
-              <blockquote class="said"><span class="vh">What was said: </span><span class="who">Your manager:</span>“Totally up to you whether you come to the Saturday training.”</blockquote>
+              <div class="m-rim r6" aria-hidden="true"></div><div class="m-rim r5" aria-hidden="true"></div><div class="m-rim r4" aria-hidden="true"></div><div class="m-rim r3" aria-hidden="true"></div><div class="m-rim r2" aria-hidden="true"></div><div class="m-rim r1" aria-hidden="true"></div>
+              <div class="m-in" aria-hidden="true"></div>
+              <div class="m-face">
+                <img class="night-only" src="assets/comp/fig-mask-night.webp" alt="" width="328" height="399" loading="lazy" decoding="async">
+                <img class="paper-only" src="assets/comp/fig-mask-paper.webp" alt="" width="328" height="399" loading="lazy" decoding="async">
+              </div>
+              <blockquote class="said"><span class="slipq"><span class="vh">What was said: </span><span class="who">Your manager:</span>“Totally up to you whether you come to the Saturday training.”</span></blockquote>
             </div>
           </div>
           <div class="grip" id="grip" role="slider" tabindex="0" aria-label="Lift the mask: how much of the plain meaning to show" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Showing what was said"></div>
@@ -501,8 +568,8 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
       <span class="ic-ask">Ask yourself: did my life get smaller, or just my evening?</span>
       <span class="ic-open">Open the card</span>
     </button>
-    <div class="icard back b1"><span class="bk-name">AFTERMATH CHECK</span><span class="bk-when">When an argument or a sulk has you braced for the worst, or telling yourself it’s nothing.</span><span class="bk-ask">Ask yourself: am I weighing the argument, or the morning after it?</span></div>
-    <div class="icard back b2"><span class="bk-name">THREE EXPLANATIONS</span><span class="bk-when">When you aren’t afraid of them, but you’ve already decided why they did it, and it’s the worst possible reason.</span><span class="bk-ask">Ask yourself: what’s the hostile reading, the neutral one, the one about me, and what would tell them apart?</span></div>
+    <div class="icard back b1" aria-hidden="true"><span class="bk-name">AFTERMATH CHECK</span><span class="bk-when">When an argument or a sulk has you braced for the worst, or telling yourself it’s nothing.</span><span class="bk-ask">Ask yourself: am I weighing the argument, or the morning after it?</span></div>
+    <div class="icard back b2" aria-hidden="true"><span class="bk-name">THREE EXPLANATIONS</span><span class="bk-when">When you aren’t afraid of them, but you’ve already decided why they did it, and it’s the worst possible reason.</span><span class="bk-ask">Ask yourself: what’s the hostile reading, the neutral one, the one about me, and what would tell them apart?</span></div>
   </div>
   <dialog class="card-dlg" id="plateDlg" aria-labelledby="plate-h">
     <div class="icard" id="plateFull">
@@ -538,6 +605,7 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
     <h2 class="sec-h press" id="map-h">Contents</h2>
     <p class="map-lede">Six movements, from why to weigh at all to trusting people again. Every chapter stands alone.</p>
   </div>
+  <div class="dial-run">
   <div class="dialbox" aria-hidden="true">
     <svg class="tdial" id="tdial" viewBox="0 0 360 200"></svg>
   </div>
@@ -549,6 +617,7 @@ html.dragging,html.dragging *{-webkit-user-select:none!important;user-select:non
     <li data-m="4"><a href="#m5"><span class="ix-n" aria-hidden="true">V</span><span class="ix-t">The mirror</span><span class="ix-c"><svg class="tally" data-n="5" aria-hidden="true"></svg>5 chapters</span></a></li>
     <li data-m="5"><a href="#m6"><span class="ix-n" aria-hidden="true">VI</span><span class="ix-t">Living calibrated</span><span class="ix-c"><svg class="tally" data-n="11" aria-hidden="true"></svg>11 chapters</span></a></li>
   </ol>
+  </div>
   <div class="ends"><a class="btn" href="#start">Start here</a><a class="btn" href="#tools">Toolbox</a></div>
 </section>
 <footer class="colophon">
@@ -617,30 +686,50 @@ function dragger(el,axis,size,spring,opt){var hist=[],grab=0,id=null,start=null,
   el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up)}
 
 /* ---------- 1. tissue guard ---------- */
-var tip=D.getElementById('tip'),tissue=D.getElementById('tissue'),leaf=D.getElementById('leaf'),tsh=D.querySelector('.tshadow'),thru=D.querySelector('.thru'),liftBtn=D.getElementById('liftBtn'),liftLbl=liftBtn.querySelector('span'),lyrs=[].slice.call(tip.querySelectorAll('.lyr'));
-var sm=function(a,b,x){x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)};
-function tissueRender(s){var p=s.x<0?rb(s.x,1):s.x>1?1+rb(s.x-1,1):s.x,pp=clamp(p,-.2,1.08),ang=pp<0?pp*40:pp*180,H=tip.offsetHeight;
-  /* it folds back over the hinge, then carries on up and out of the frame: nothing is left cut off at the top */
-  tissue.style.transform='translateY('+(-sm(.5,1,p)*H*.3).toFixed(1)+'px) rotateX('+ang.toFixed(2)+'deg)';
-  tissue.style.opacity=(1-sm(.7,.97,p)).toFixed(3);
-  tsh.style.opacity=(Math.sin(clamp(p,0,1)*Math.PI)*.5).toFixed(3);tsh.style.transform='scaleY('+(1-clamp(p,0,1)*.6).toFixed(3)+')';
-  thru.style.opacity=(.5*(1-clamp(p,0,1))).toFixed(3);
-  var q=1-clamp(p,0,1);lyrs.forEach(function(l){var d=+l.dataset.depth||0,dx=+l.dataset.dx||0,dy=+l.dataset.dy||0;l.style.translate=(dx*d*2.2*q).toFixed(2)+'px '+(dy*d*1.4*q+d*.8*q).toFixed(2)+'px';l.style.scale=String(1+d*.006*q)});
+var tip=D.getElementById('tip'),segFlat=D.getElementById('segFlat'),segFold=D.getElementById('segFold'),tsh=D.querySelector('.tshadow'),tshade=D.querySelector('.tshade'),thru=D.querySelector('.thru'),liftBtn=D.getElementById('liftBtn'),liftLbl=liftBtn.querySelector('span'),lyrs=[].slice.call(tip.querySelectorAll('.lyr'));
+var flatIn=segFlat.firstElementChild,foldIn=segFold.firstElementChild,foldShade=segFold.querySelector('.fold-shade'),foldLite=segFold.querySelector('.fold-lite'),bend=tip.querySelector('.bend'),crease=segFold.querySelector('.crease'),coverEl=D.getElementById('cover');
+var sm=function(a,b,x){x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)},tabPark=60;
+/* where the tab parks when the sheet is up: just clear of the title's overprint, on the bared plate */
+function parkTab(){var t=D.getElementById('book-title').getBoundingClientRect(),r=tip.getBoundingClientRect();tabPark=Math.max(12,innerWidth>=900?24:t.bottom-r.top+10)}
+/* the fold: the hinge side [0,F] lies flat; the free side [F,H] turns up about the fold line by th degrees.
+   As p goes 0 to 1 the fold line runs from the free edge to the hinge, so the whole sheet ends folded back over the hinge,
+   out of the plate's box, and nothing is left cut off. The tab rides the free edge. */
+function fold(p){var H=tip.offsetHeight||1,pc=clamp(p,0,1),F=H*(1-pc),th=pc<=0?Math.max(p,-.06)*120:180*Math.pow(pc,.72),r=th*Math.PI/180,sn=Math.sin(r),cs=Math.cos(r);
+  segFlat.style.transform='translateY('+(F-H).toFixed(1)+'px)';flatIn.style.transform='translateY('+(H-F).toFixed(1)+'px)';
+  segFold.style.transform='translateY('+F.toFixed(1)+'px) rotateX('+th.toFixed(2)+'deg)';foldIn.style.transform='translateY('+(-F).toFixed(1)+'px)';
+  var L=H-F,ss=Math.max(0,sn);
+  foldShade.style.opacity=(th>90?.55+.45*(-cs):.35*(1-cs)).toFixed(3);
+  crease.style.opacity=(ss*.9).toFixed(3);foldLite.style.opacity=(ss*(th<120?1:.5)).toFixed(3);
+  bend.style.transform='translateY('+F.toFixed(1)+'px)';bend.style.opacity=(Math.min(1,L/18)*Math.sin(Math.min(r,2.6))*(1-sm(.85,1,pc))).toFixed(3);
+  /* contact shadow: on the bared plate just under the fold line, deepest while the flap stands up */
+  tsh.style.transform='translateY('+F.toFixed(1)+'px) scaleY('+(.25+Math.min(1,L/H*2.2)*ss).toFixed(3)+')';tsh.style.opacity=(Math.min(1,L/24)*ss*.9).toFixed(3);
+  /* shade from the overhang on the flat part above the fold, once the flap leans back over it */
+  tshade.style.transform='scaleY('+(.3+.7*Math.max(0,-cs)).toFixed(3)+')';tshade.style.opacity=(th>70?Math.min(1,(th-70)/40)*(1-sm(.82,1,pc)):0).toFixed(3);
+  thru.style.opacity=(.5*(1-sm(0,.9,pc))).toFixed(3);
+  /* the free edge, projected: F + L cos th. The tab hangs from it, and parks under the title once the sheet is up */
+  var edge=F+L*cs,top=tabPark;
+  liftBtn.style.transform='translateY('+(Math.max(edge,top)-H).toFixed(1)+'px)';
+  return pc}
+function tissueRender(s){var p=s.x<0?rb(s.x,1):s.x>1?1+rb(s.x-1,1):s.x,pc=fold(p);
+  var q=1-pc;lyrs.forEach(function(l){var d=+l.dataset.depth||0,dx=+l.dataset.dx||0,dy=+l.dataset.dy||0;l.style.translate=(dx*d*2.2*q).toFixed(2)+'px '+(dy*d*1.4*q+d*.8*q).toFixed(2)+'px';l.style.scale=String(1+d*.006*q)});
   var up=s.tg>.5;if(liftBtn.getAttribute('aria-pressed')!==String(up)){liftBtn.setAttribute('aria-pressed',String(up));liftLbl.textContent=up?'Lower the tissue':'Lift the tissue';tip.classList.toggle('up',up)}}
 var TS=Spring({x:0,k:120,z:.86,render:tissueRender});
-dragger(tip,'y',function(){return tip.getBoundingClientRect().height*.9},TS,{render:tissueRender,ignore:'button'});
+dragger(tip,'y',function(){return tip.getBoundingClientRect().height},TS,{render:tissueRender,ignore:'button'});
 liftBtn.addEventListener('click',function(){TS.to(TS.tg>.5?0:1)});
-TS.jump(reduce.matches?0:0);
+TS.jump(0);
 COMP.tissue=function(p){TS.jump(p)};
-/* the corner lift: the free corner rises off the plate along its diagonal, once, then rests */
-function cornerLift(a){var w=leaf.offsetWidth||1,h=leaf.offsetHeight||1;leaf.style.transform=a?'rotateX('+a.toFixed(2)+'deg) rotateY('+(-a*.55).toFixed(2)+'deg)':'';tsh.style.opacity=(Math.abs(a)/14*.35).toFixed(3)}
+/* the corner lift: the free edge curls a little off the plate, once, then rests */
+function cornerLift(a){fold(a)}
 COMP.corner=cornerLift;
+/* first paint: hold the cut-out and glow layers until every plate layer has decoded (the placeholder carries 0 to 100 ms) */
+var plateImgs=[].slice.call(tip.querySelectorAll('img'));
+COMP.ready=Promise.all(plateImgs.map(function(im){return (im.decode?im.decode():Promise.resolve()).catch(function(){})})).then(function(){coverEl.classList.add('ready')});
 
 /* the title is fitted to the column with canvas metrics, so it runs the full measure */
-var titleEl=D.getElementById('book-title'),coverEl=D.getElementById('cover'),tCv=D.createElement('canvas').getContext('2d');
+var titleEl=D.getElementById('book-title'),tCv=D.createElement('canvas').getContext('2d');
 function fitTitle(){var cs=getComputedStyle(coverEl),wide=innerWidth>=900,col=coverEl.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
   tCv.font='400 100px Ultra, serif';var m=tCv.measureText('Weighing').width*1.01;var target=wide?Math.min(col*.74,1000):col+6;var fs=target/m*100;if(wide)fs=Math.min(fs,224);
-  coverEl.style.setProperty('--tfs',fs.toFixed(1)+'px')}
+  coverEl.style.setProperty('--tfs',fs.toFixed(1)+'px');parkTab();if(TS)tissueRender(TS)}
 fitTitle();addEventListener('resize',fitTitle);
 
 /* ---------- 2. opener: build the sorts for the stick ---------- */
@@ -684,7 +773,8 @@ function setIdx(i,instant){if(i===cur)return;var up=i>cur,prev=cur;cur=i;
       if(still){sl.style.opacity=on?1:0;sl.style.transform='';return}
       if(on&&!was)gsap.fromTo(sl,{y:-150,opacity:1},{y:0,duration:.6,ease:'bounce.out'});else if(!on&&was)gsap.to(sl,{y:-150,opacity:0,duration:.25,ease:'power2.in'})});
     if(!still)gsap.to(drum,{yPercent:-100/7*i,duration:.34,ease:'power3.out'});else drum.style.transform='translateY('+(-100/7*i)+'%)';
-    if(still)engine.jump(ANG(i));else engine.set(ANG(i),up?30:-30)}
+    if(still)engine.jump(ANG(i));else engine.set(ANG(i),up?30:-30);
+    panState(scaleSvg,i);placeLedger(i,still)}
   if(stepTl){stepTl.progress(1);stepTl.kill();stepTl=null}
   if(still){setName(NAMES[i]);land();return}
   var old=nowT.querySelectorAll('i');stepTl=gsap.timeline();
@@ -693,29 +783,43 @@ function setIdx(i,instant){if(i===cur)return;var up=i>cur,prev=cur;cur=i;
   stepTl.add(function(){setName(NAMES[i]);land()},'land');
   stepTl.add(function(){gsap.fromTo(nowT.querySelectorAll('i'),{yPercent:-120,autoAlpha:0},{yPercent:0,autoAlpha:1,duration:.24,ease:'power3.out',stagger:.022})},'land');
 }
+/* the heart (what it felt like) cools to ash and shrinks one step per entry, while the evidence pan fills */
+function panState(svg,i){var hg=svg.querySelector('.heart-g'),hot=svg.querySelector('.heart-hot'),ash=svg.querySelector('.heart-ash'),ev=svg.querySelector('.ev-g');if(!hg)return;var t=i/6;
+  hg.style.transform='scale('+(1-.38*t).toFixed(3)+')';hot.style.opacity=(1-t).toFixed(3);ash.style.opacity=Math.min(1,t*1.2).toFixed(3);ev.style.transform='scale('+(.72+.34*t).toFixed(3)+')'}
+/* phone: the ledger is a window under a fixed scale band. It scrolls so the current entry is whole, the one before it shows
+   above under a soft edge, and the blank entries still to come show below. Wide, the whole ledger is set out. */
+var lgEl=D.getElementById('ledger'),lwin=D.getElementById('lwin');
+function placeLedger(i,instant){var view=lgEl.parentNode,flat=innerWidth>=900||D.getElementById('gradient').classList.contains('still');
+  var y=0;if(!flat&&i>=0){var vh=view.clientHeight,li=rows[i],top=li.offsetTop,bot=top+li.offsetHeight;y=clamp(bot+(i===rows.length-1?14:64)-vh,0,Math.max(0,top-30))}
+  lwin.classList.toggle('deep',y>0);
+  if(!window.gsap||instant||reduce.matches){if(window.gsap)gsap.set(lgEl,{y:-y});else lgEl.style.transform='translateY('+(-y)+'px)';return}
+  gsap.to(lgEl,{y:-y,duration:.5,ease:'power3.out',overwrite:true})}
+/* phone: the balance sits down on the name under it; wide: it is centred in its column */
+function sizeScene(){scaleSvg.setAttribute('preserveAspectRatio',innerWidth>=900?'xMidYMid meet':'xMidYMax meet');placeLedger(cur,true)}
 setIdx(0,true);
-/* the ledger's tallest state (all seven inked, the last one open) decides how tall the balance may be,
-   so nothing in the pinned scene moves or truncates as the entries accumulate */
-function sizeScene(){var pin=D.querySelector('.scene-pin');if(innerWidth>=900||D.getElementById('gradient').classList.contains('still')){pin.style.removeProperty('--scale-h');return}
-  var lg=D.getElementById('ledger'),cl=lg.cloneNode(true);cl.removeAttribute('id');cl.style.cssText='position:absolute;visibility:hidden;left:0;top:0;width:'+lg.offsetWidth+'px';
-  [].slice.call(cl.querySelectorAll('li:not(.lg-head)')).forEach(function(li,n,a){li.className='inked'+(n===a.length-1?' on':'');li.querySelector('.ink').style.clipPath='none'});
-  pin.appendChild(cl);var lh=cl.offsetHeight;cl.remove();
-  var cs=getComputedStyle(pin),head=D.querySelector('.sc-head').offsetHeight,now=D.querySelector('.now').offsetHeight;
-  var avail=pin.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-now-2*parseFloat(cs.rowGap||6)+4;
-  pin.style.setProperty('--scale-h',clamp(avail-lh,120,260).toFixed(0)+'px')}
 COMP.scaleTo=function(i){cur=-1;setIdx(i,true)};
 
 /* ---------- 4. the lens: lift the mask off his face. Two-way: drag anywhere on the plate, either way, or use the lug ---------- */
-(function(){var says=D.querySelector('#lensF .says'),root=D.getElementById('lensF'),stage=D.getElementById('lensStage'),fr=D.getElementById('frisket'),grip=D.getElementById('grip'),both=root.querySelector('[data-both]');
-  var tilt=0,W=1;
+(function(){var says=D.querySelector('#lensF .says'),root=D.getElementById('lensF'),stage=D.getElementById('lensStage'),fr=D.getElementById('frisket'),msh=D.getElementById('mShadow'),grip=D.getElementById('grip'),both=root.querySelector('[data-both]');
+  var tilt=0,W=1,stamped=false,stampAnim=null;
   function measure(){W=stage.getBoundingClientRect().width||1}
+  /* the meaning is stamped, never faded in: it lands with a press once the mask is past 55 percent, and lifts off below 50 */
+  function stamp(on,instant){if(on===stamped&&!instant)return;stamped=on;if(stampAnim){stampAnim.cancel();stampAnim=null}
+    if(instant||reduce.matches||!says.animate){says.style.opacity=on?1:0;says.style.transform='rotate(-1.4deg)';return}
+    says.style.opacity=on?1:0;says.style.transform='rotate(-1.4deg)';
+    stampAnim=on?says.animate([{opacity:0,transform:'rotate(-1.4deg) translateY(-10px) scale(1.07)'},{opacity:1,transform:'rotate(-1.4deg) translateY(2px) scale(.985)',offset:.62},{opacity:1,transform:'rotate(-1.4deg) translateY(0) scale(1)'}],{duration:230,easing:'cubic-bezier(.3,.0,.2,1)'})
+      :says.animate([{opacity:1,transform:'rotate(-1.4deg) translateY(0)'},{opacity:0,transform:'rotate(-1.4deg) translateY(-6px)'}],{duration:130,easing:'ease-in'})}
   function render(s){var p=s.x<0?rb(s.x,1):s.x>1?1+rb(s.x-1,1):s.x,pc=clamp(p,0,1);
-    var ang=clamp(p,-.15,1.1)*84;                     /* the mask turns away on its far edge, like a hand taking it off */
+    /* the first few percent visibly lift the shell off his face (about 12 degrees and a shadow gap by 40 px of drag),
+       then it turns away on its far edge past edge-on, so the hollow inside of the porcelain shows, and leaves */
+    var lift=sm(0,.12,pc),ang=12*lift+148*clamp(p,-.08,1.04),z=34*lift+26*pc;
     var tt=clamp(s.v*2.4,-5,5);tilt+=(tt-tilt)*.25;
-    fr.style.transform='translate('+(-pc*16).toFixed(2)+'%,'+(pc*7).toFixed(2)+'%) rotateY('+ang.toFixed(2)+'deg) rotateZ('+(-tilt-pc*10).toFixed(2)+'deg)';
-    fr.style.opacity=clamp((1-p)/.12,0,1).toFixed(3);                  /* nothing left as a sliver at 100 */
-    says.style.opacity=clamp((pc-.18)/.4,0,1).toFixed(3);
-    says.style.transform='rotate(-1.4deg) translateY('+((1-clamp((pc-.18)/.4,0,1))*10).toFixed(1)+'px)';
+    fr.style.transform='translate('+(pc*16).toFixed(2)+'%,'+(-lift*3+pc*4).toFixed(2)+'%) translateZ('+z.toFixed(1)+'px) rotateY('+ang.toFixed(2)+'deg) rotateZ('+(-tilt-pc*8).toFixed(2)+'deg)';
+    fr.style.setProperty('--mo',(1-sm(.8,1,p)).toFixed(3));        /* nothing left as a sliver at 100 */
+    var r=ang*Math.PI/180,cx=Math.max(.06,Math.abs(Math.cos(r)));
+    msh.style.transform='translate('+(6+30*lift+30*pc).toFixed(1)+'px,'+(9+20*lift+26*pc).toFixed(1)+'px) scaleX('+cx.toFixed(3)+') rotateZ('+(-tilt-pc*8).toFixed(2)+'deg)';
+    msh.style.opacity=((.7-.25*lift)*(1-sm(.25,.5,pc))).toFixed(3);   /* gone before the meaning lands */
+    if(!root.classList.contains('both')){if(pc>=.55)stamp(true);else if(pc<.5)stamp(false)}
     grip.style.transform='translateX('+((W-64)*clamp(p,-.06,1.06)).toFixed(1)+'px) rotate('+(-tilt).toFixed(2)+'deg)';
     var n=Math.round(pc*100);grip.setAttribute('aria-valuenow',n);grip.setAttribute('aria-valuetext',n===0?'Showing what was said':n===100?'Showing what it says':n+' percent lifted')}
   var S=Spring({x:0,k:150,z:.8,render:render});
@@ -728,7 +832,7 @@ COMP.scaleTo=function(i){cur=-1;setIdx(i,true)};
   addEventListener('resize',function(){measure();render(S)});
   measure();render(S);
   if(reduce.matches)both.click();
-  COMP.lens=function(p){measure();S.jump(p)};COMP.both=function(){both.click()};
+  COMP.lens=function(p){measure();S.jump(p);stamp(clamp(p,0,1)>=.55,true)};COMP.both=function(){both.click()};
 })();
 
 /* ---------- 5. card: pressed state shows in a still; morph lifts it off the page ---------- */
@@ -761,7 +865,9 @@ ixRows.forEach(function(r,i){var a=r.querySelector('a');a.addEventListener('focu
 var mapEl=D.getElementById('contents'),pickQ=false;
 function pickRow(){pickQ=false;var mr=mapEl.getBoundingClientRect();if(mr.bottom<0||mr.top>innerHeight)return;var m=0;
   if(innerWidth>=900){var line=innerHeight*.45,best=1e9;ixRows.forEach(function(r,i){var b=r.getBoundingClientRect(),d=Math.abs((b.top+b.bottom)/2-line);if(d<best){best=d;m=i}})}
-  else{var edge=dialbox.getBoundingClientRect().bottom+12;m=ixRows.length-1;for(var i=0;i<ixRows.length;i++){if(ixRows[i].getBoundingClientRect().bottom>edge+24){m=i;break}}}
+  else{var edge=dialbox.getBoundingClientRect().bottom+12,last=ixRows[ixRows.length-1].getBoundingClientRect();m=ixRows.length-1;
+    /* once the index's end is in view under the dial, the hand goes to the last movement */
+    if(last.bottom>edge+last.height+40)for(var i=0;i<ixRows.length;i++){if(ixRows[i].getBoundingClientRect().bottom>edge+24){m=i;break}}}
   swing(m)}
 addEventListener('scroll',function(){if(!pickQ){pickQ=true;requestAnimationFrame(pickRow)}},{passive:true});
 COMP.swing=function(m){swing(m,true)};
@@ -775,15 +881,16 @@ mm.add({motion:'(prefers-reduced-motion: no-preference)',still:'(prefers-reduced
     scene.classList.add('still');rows.forEach(function(li){li.querySelector('.ink').style.clipPath='none'});
     rows.forEach(function(li,i){if(li.querySelector('.mini'))return;var s=scaleSvg.cloneNode(true);s.classList.add('mini');s.setAttribute('aria-hidden','true');s.removeAttribute('role');s.removeAttribute('aria-label');
       s.querySelectorAll('[id]').forEach(function(n){n.id=n.id+'-m'+i});s.innerHTML=s.innerHTML.replace(/url\(#(c[a-z0-9]+)\)/g,'url(#$1-m'+i+')');
-      li.querySelector('.ink').appendChild(s);ScaleEngine(s).jump(ANG(i));[].slice.call(s.querySelectorAll('.slip')).forEach(function(w,n){w.style.opacity=n<i?1:0});[].slice.call(s.querySelectorAll('.notch')).forEach(function(w,n){w.classList.toggle('on',n===i)})});
+      li.querySelector('.ink').appendChild(s);ScaleEngine(s).jump(ANG(i));panState(s,i);[].slice.call(s.querySelectorAll('.slip')).forEach(function(w,n){w.style.opacity=n<i?1:0});[].slice.call(s.querySelectorAll('.notch')).forEach(function(w,n){w.classList.toggle('on',n===i)})});
     return function(){scene.classList.remove('still');rows.forEach(function(li){var s=li.querySelector('.mini');if(s)s.remove()})}}
 
   /* cover: the tissue breathes once so the hand knows it lifts; the plate's layers drift with scroll */
   /* by ~600 ms the free corner lifts off the plate and settles back: once, then it rests */
-  var cl={a:0},tHint=gsap.timeline({delay:.38,onUpdate:function(){if(TS.x===0&&!TS.drag)cornerLift(cl.a)}})
-    .to(cl,{a:13,duration:.42,ease:'power2.out'})
+  var cl={a:0},tHint=gsap.timeline({paused:true,onUpdate:function(){if(TS.x===0&&!TS.drag)cornerLift(cl.a)}})
+    .to(cl,{a:.075,duration:.42,ease:'power2.out'})
     .to(cl,{a:0,duration:.9,ease:'power3.inOut'},'+=.28')
     .add(function(){cornerLift(0)});
+  COMP.ready.then(function(){gsap.delayedCall(.18,function(){if(TS.x===0&&!TS.drag)tHint.play()})});
   tip.addEventListener('pointerdown',function(){if(tHint.isActive()){tHint.kill();cornerLift(0)}});
   lyrs.forEach(function(l){var d=+l.dataset.depth||0;if(!d)return;gsap.to(l,{y:-d*7,ease:'none',scrollTrigger:{trigger:'#cover',start:'top top',end:'bottom top',scrub:true}})});
 

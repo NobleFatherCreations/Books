@@ -128,8 +128,11 @@ def hanger(side, content):
     return "".join(h)
 
 
-heart = '<image class="pan-img" href="assets/comp/g-cut-heart.webp" x="-52" y="104" width="104" height="102" preserveAspectRatio="xMidYMax meet"/>'
-evid = ('<image class="pan-img" href="assets/comp/g-cut-evidence.webp" x="-84" y="88" width="168" height="120" preserveAspectRatio="xMidYMax meet"/>'
+# Round 4: crisp cut-outs from the 4K cover (pan-cut.py). The heart cools to ash and shrinks one step per entry,
+# the evidence grows: two stacked images crossfade, a group scales from the pan's lip (set in the page script)
+heart = ('<g class="heart-g"><image class="pan-img heart-hot" href="assets/comp/pan-heart.webp" x="-44" y="84" width="88" height="114" preserveAspectRatio="xMidYMax meet"/>'
+         '<image class="pan-img heart-ash" href="assets/comp/pan-heart-ash.webp" x="-44" y="84" width="88" height="114" preserveAspectRatio="xMidYMax meet" opacity="0"/></g>')
+evid = ('<g class="ev-g"><image class="pan-img" href="assets/comp/pan-evidence.webp" x="-86" y="76" width="172" height="124" preserveAspectRatio="xMidYMax meet"/></g>'
         '<g class="slips">' + "".join(
             f'<g class="slip"><g transform="translate({x} {y}) rotate({r})"><rect x="-17" y="-6" width="34" height="12" class="slip-p"/><path d="M-12 -1.5h22M-12 2.5h15" class="ks" stroke-width="1.3"/></g></g>'
             for x, y, r in ((-42, 190, -8), (-10, 192, 5), (24, 190, -4), (50, 188, 9), (-26, 182, 12), (10, 180, -10))) + "</g>")
@@ -137,7 +140,7 @@ evid = ('<image class="pan-img" href="assets/comp/g-cut-evidence.webp" x="-84" y
 HL = hanger("l", heart)
 HR = hanger("r", evid)
 svg = (
-    '<svg class="scale-svg" viewBox="0 0 640 470" role="img" aria-label="A wood-engraved balance. The left pan holds a burning heart, what it felt like. The right pan holds letters, a phone, a photograph and a magnifier, the evidence. The beam tips one notch further at each position.">'
+    '<svg class="scale-svg" viewBox="14 40 612 430" preserveAspectRatio="xMidYMax meet" role="img" aria-label="A wood-engraved balance. The left pan holds a burning heart, what it felt like. The right pan holds letters, a phone, a photograph and a magnifier, the evidence. At each position the beam tips one notch further, the heart cools, and the evidence pan fills.">'
     '<defs>' + "".join(defs) + '</defs>'
     '<g class="stand">' + "".join(stand) + '</g>'
     f'<g class="hang-l" transform="translate({P[0]-L+4} {P[1]})">' + HL + '</g>'
