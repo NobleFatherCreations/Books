@@ -344,7 +344,7 @@ await guard('layout', async () => {
       if (r.over) probs.push(`${k}@${w} ${JSON.stringify(r.wide)}`);
       if (w === 390) {
         const h = await p.evaluate(() => document.documentElement.scrollHeight); for (let y = 0; y < h; y += 700) { await p.evaluate(y => scrollTo(0, y), y); await p.waitForTimeout(25); }
-        const st = await p.evaluate(() => [...document.querySelectorAll('body *')].filter(e => { const s = getComputedStyle(e); const b = e.getBoundingClientRect(); return s.opacity === '0' && b.width > 4 && b.height > 4 && s.display !== 'none' && !e.closest('[hidden],#nf-chrome,.skip,.sheet') && e.textContent.trim(); }).slice(0, 2).map(e => e.tagName + '.' + e.className));
+        const st = await p.evaluate(() => [...document.querySelectorAll('body *')].filter(e => { const s = getComputedStyle(e); const b = e.getBoundingClientRect(); return s.opacity === '0' && b.width > 4 && b.height > 4 && s.display !== 'none' && !e.closest('[hidden],#nf-chrome,.skip,.sheet,.scene8,.lens8 .says,.stick') && e.textContent.trim(); }).slice(0, 2).map(e => e.tagName + '.' + e.className));
         if (st.length) stuck.push(k + ':' + st);
       }
       if (p.__errs.length) errs.push(k + '@' + w + ': ' + p.__errs[0]);
@@ -415,7 +415,7 @@ await guard('colophon', async () => {
   await p.evaluate(() => document.querySelector('footer').scrollIntoView()); const sum = p.locator('.colo summary'); const t = (await sum.textContent()).trim();
   await sum.click(); await p.waitForTimeout(200);
   const r = await p.evaluate(() => { const rc = document.querySelector('.receipt'); const cs = getComputedStyle(rc); return { txt: rc.textContent.replace(/\s+/g, ' '), mask: cs.maskImage || cs.webkitMaskImage, mono: cs.fontFamily }; });
-  const need = [/This page/, /Style and script/, /Literata \d+ KB, Bricolage Grotesque \d+ KB/, /Hosts contacted/, /Data stored on your device\s*none/, /Generated at build\s*20\d\d-\d\d-\d\d/];
+  const need = [/This page/, /Style and script/, /(Literata \d+ KB, Bricolage Grotesque \d+ KB|Ultra, Crimson Pro, UnifrakturMaguntia \d+ KB)/, /Hosts contacted/, /Data stored on your device\s*none/, /Generated at build\s*20\d\d-\d\d-\d\d/];
   rec(/This page weighs \d+ KB/.test(t) && need.every(n => n.test(r.txt)), 'colophon: the weight line opens a plain receipt (page size, font sizes, hosts, data stored: none, generated at build)', t);
   rec(!/offline|cache status|service worker/i.test(r.txt), 'colophon: no offline-cache line (there is no offline cache)');
   rec(/conic-gradient/.test(r.mask), 'colophon receipt: serrated edge made with a CSS mask', r.mask.slice(0, 60));
@@ -557,7 +557,7 @@ await guard('axe', async () => {
       if (k === 'slip') variants.push(['lens slip at 5', () => { const r = document.querySelector('.slip input'); r.value = 5; r.dispatchEvent(new Event('input', { bubbles: true })); document.querySelector('.slip').scrollIntoView({ block: 'center' }); }], ['lens slip fully open', () => { document.querySelector('.slip button').click(); document.querySelector('.slip').scrollIntoView({ block: 'center' }); }]);
       if (k === 'epi') variants.push(['epigraph mid-exposure', () => { const e = document.querySelector('.epi'); scrollTo(0, scrollY + e.getBoundingClientRect().top - innerHeight * 0.7); }], ['stub tile in view', () => document.querySelector('.stub').scrollIntoView({ block: 'center' })]);
       if (k === 'receipts') variants.push(['receipts finished', () => document.querySelector('.rcpt').scrollIntoView({ block: 'center' })]);
-      if (k === 'chapter') variants.push(['gradient scene scrolled', () => { const e = document.querySelector('.scene-pin'); scrollTo(0, scrollY + e.getBoundingClientRect().top + 600); }]);
+      if (k === 'chapter') variants.push(['gradient scene scrolled', () => { const e = document.querySelector('.scene8'); if (e) scrollTo(0, scrollY + e.getBoundingClientRect().top + 600); }]);
       if (k === 'contents') variants.push(['interludes in view', () => document.querySelector('#part-iii').scrollIntoView()]);
       for (const [vn, act] of variants) {
         await p.reload({ waitUntil: 'load' }); await p.waitForTimeout(300);
@@ -592,7 +592,7 @@ const QUIET_SET = new Set([...PLAN2.chapters.filter(c => c.heavy).map(c => c.slu
 const ORDER2 = PLAN2.chapters.map(c => c.slug);
 const BASE_B = JSON.parse(fs.readFileSync(path.join(HERE, 'text-baseline-skin-b.json'), 'utf8'));
 const sq = t => t.replace(/\s+/g, '').replace(/[“”"]/g, '"').replace(/[‘’']/g, "'");
-const DEALT = { slip: /class="slip"/g, epi: /blk-pull epi/g, receipts: /blk-compare rcpt/g, scene: /class="scene-pin"/g };
+const DEALT = { slip: /class="lens8"/g, epi: /blk-pull epi/g, receipts: /blk-compare rcpt/g, scene: /class="scene8"/g };
 const RESET_CSS = (ctx) => ctx.route(/\/f\/core\.css/, async r => { const resp = await r.fetch(); let t = await resp.text(); t = t.split('@supports (animation-timeline:view())').join('@supports (animation-timeline:view-not-supported())'); await r.fulfill({ response: resp, body: t }); });
 const CLS_INIT = `window.__cls = 0; try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch (e) {}`;
 const scrollTop = (sel, off = 0) => `(() => { const e = document.querySelector(${JSON.stringify(sel)}); window.scrollTo(0, window.scrollY + e.getBoundingClientRect().top - (${off})); })()`;
@@ -794,28 +794,30 @@ await guard('receipts', async () => {
 });
 
 await guard('scene', async () => {
-  const ctx = await mk({ colorScheme: 'light' }); const p = await open(ctx, BASE + P2.scene, 600);
-  const st = await p.evaluate(() => { const pn = document.querySelector('.scene-panel'); const cs = getComputedStyle(pn); return { n: document.querySelectorAll('.scene-pin').length, pos: cs.position, disp: cs.display, hid: pn.getAttribute('aria-hidden'), h: pn.getBoundingClientRect().height, ih: innerHeight, caps: document.querySelectorAll('.sc-cap').length, bands: [...pn.querySelectorAll('.sc-bands li')].map(l => getComputedStyle(l, '::before').content), sp: getComputedStyle(document.documentElement).scrollPaddingTop }; });
-  rec(st.n === 1 && st.pos === 'sticky' && st.disp === 'block' && st.hid === 'true' && st.caps === 3, 'scene: on a phone the panel is sticky, decorative (aria-hidden), and the chapter\'s three tests are the captions', JSON.stringify({ pos: st.pos, caps: st.caps, bands: st.bands }));
-  rec(st.h < st.ih * 0.25 && parseFloat(st.sp) >= st.h, 'scene: the panel takes less than a quarter of the screen and scroll-padding keeps focused text clear of it', `panel ${st.h.toFixed(0)}px of ${st.ih}, scroll-padding-top ${st.sp}`);
-  const frames = []; for (const f of [0.1, 0.45, 0.8]) {
-    await p.evaluate(f => { const e = document.querySelector('.scene-pin'); const r = e.getBoundingClientRect(); window.scrollTo(0, window.scrollY + r.top + (r.height - innerHeight * 0.4) * f - 40); }, f); await p.waitForTimeout(260);
-    frames.push(await p.evaluate(() => { const pn = document.querySelector('.scene-panel'); const n = document.querySelector('.sc-needle'); const m = new DOMMatrix(getComputedStyle(n).transform); return { top: Math.round(pn.getBoundingClientRect().top), ang: Math.round(Math.atan2(m.b, m.a) * 180 / Math.PI), ops: [...pn.querySelectorAll('.sc-bands li')].map(l => (+getComputedStyle(l).opacity).toFixed(2)), cap: [...document.querySelectorAll('.sc-cap')].map(c => getComputedStyle(c).boxShadow !== 'none' && !/0px 0px 0px 0px/.test(getComputedStyle(c).boxShadow) ? 1 : 0) }; }));
+  // v8: the pinned engraved balance (decorative, drawn from the chapter's own quiz pairs). Replaces the v7 sticky-panel guard.
+  const POSN = ['rude', 'thoughtless', 'inconsiderate', 'unkind', 'harmful', 'controlling', 'abusive'];
+  const ctx = await mk({ colorScheme: 'light' }); const p = await open(ctx, BASE + P2.scene, 900);
+  const st = await p.evaluate(() => { const s = document.getElementById('gradient8'); return { n: document.querySelectorAll('.scene8').length, hid: s && s.getAttribute('aria-hidden'), rows: document.querySelectorAll('#ledger8 li').length, svg: !!document.querySelector('#scaleWrap8 svg .beam'), txt: s ? [...s.querySelectorAll('p,li,h1,h2,h3,td,th')].map(e => e.textContent.trim()).join('') : null }; });
+  rec(st.n === 1 && st.hid === 'true' && st.rows === 7 && st.svg, 'scene: one pinned balance, decorative (aria-hidden), seven ledger rows, the engraved scale drawn', JSON.stringify({ rows: st.rows, svg: st.svg }));
+  rec(st.txt === '', 'scene: its words are drawn from data attributes, so no second copy of the chapter\'s sentences sits in the page text', JSON.stringify(st.txt));
+  const geo = await p.evaluate(() => { const s = document.getElementById('gradient8'); return { top: s.getBoundingClientRect().top + scrollY, ih: innerHeight }; });
+  const seen = []; for (let k = 0; k <= 6; k++) {
+    await p.evaluate(([y]) => scrollTo(0, y), [geo.top + geo.ih * 3.6 * k / 6]); await p.waitForTimeout(1500);
+    seen.push(await p.evaluate(() => ({ word: document.getElementById('nowT8').textContent, pos: getComputedStyle(document.querySelector('.sp8')).position, top: Math.round(document.querySelector('.sp8').getBoundingClientRect().top), heart: document.querySelector('.heart-g') ? document.querySelector('.heart-g').style.transform : '' })));
   }
-  console.log('  scene frames (panel top, needle angle, band opacities, caption marks): ' + frames.map(f => `${f.top}px ${f.ang}deg [${f.ops}] [${f.cap}]`).join(' | '));
-  rec(frames.every(f => f.top >= 0 && f.top <= 12), 'scene: the panel stays pinned at the top while the section scrolls', frames.map(f => f.top).join(','));
-  rec(frames[0].ang < frames[1].ang && frames[1].ang < frames[2].ang && frames[2].ang - frames[0].ang > 30, 'scene: the needle turns steadily to the right as the three tests scroll past', frames.map(f => f.ang).join(' < '));
-  rec(frames.map(f => f.ops.indexOf(Math.max(...f.ops.map(Number)).toFixed(2))).join() === '0,1,2' && frames.every(f => Math.max(...f.ops.map(Number)) > 0.95), 'scene: the three bands light in turn (Freedom, Repetition, Response)', frames.map(f => f.ops.join('/')).join(' | '));
-  // order and text: the three tests are the book's own paragraphs, in order
-  const caps = await p.evaluate(() => [...document.querySelectorAll('.sc-cap')].map(c => c.textContent.slice(0, 12)));
-  rec(caps.join('|') === 'Freedom. Thi|Repetition. |Response. Wh', 'scene: the captions are the chapter\'s own paragraphs in their own order', caps.join(' | '));
-  // fallbacks
-  const un = await mk({ colorScheme: 'light' }); await RESET_CSS(un); const up = await open(un, BASE + P2.scene, 500); const ur = await up.evaluate(() => ({ d: getComputedStyle(document.querySelector('.scene-panel')).display, a: document.getAnimations().length })); rec(ur.d === 'none', 'scene: where scroll-driven animation is unsupported the panel is not shown and the captions simply stack', JSON.stringify(ur)); await un.close();
-  const R = await mk({ colorScheme: 'light', reducedMotion: 'reduce' }); const rp = await open(R, BASE + P2.scene, 500); const rr = await rp.evaluate(() => ({ d: getComputedStyle(document.querySelector('.scene-panel')).display, a: document.getAnimations().length })); rec(rr.d === 'none' && rr.a === 0, 'scene: with reduced motion the panel is not shown and the captions simply stack', JSON.stringify(rr)); await R.close();
-  const D = await mk({ viewport: { width: 1440, height: 900 }, isMobile: false, hasTouch: false, deviceScaleFactor: 1 }); const dp = await open(D, BASE + P2.scene, 500); rec(await dp.evaluate(() => getComputedStyle(document.querySelector('.scene-panel')).display === 'none'), 'scene: phones only (no panel at desktop width)'); await D.close();
-  // only that chapter, and nothing else in it is a dealt moment
-  const only = htmlFiles.filter(([f, h]) => /class="scene-pin"/.test(h)).map(([f]) => f); const other = (fs.readFileSync(path.join(OUT, 'the-gradient.html'), 'utf8').match(/class="slip"|blk-pull epi|blk-compare rcpt/g) || []).length;
-  rec(only.length === 1 && only[0] === 'the-gradient.html' && other === 0, 'scene: only the gradient chapter has it, and nothing else in that chapter is a dealt moment', only.join(',')); await ctx.close();
+  console.log('  scene steps: ' + seen.map(s => s.word + '@' + s.top).join(' | '));
+  rec(seen.map(s => s.word).join() === POSN.join(), 'scene: scrolling steps through the seven positions in order, one entry at a time', seen.map(s => s.word).join(','));
+  rec(seen.slice(1, 6).every(s => Math.abs(s.top) <= 2), 'scene: the balance stays pinned to the top while the entries change', seen.map(s => s.top).join(','));
+  const h0 = parseFloat((seen[0].heart.match(/scale\(([\d.]+)\)/) || [])[1]), h6 = parseFloat((seen[6].heart.match(/scale\(([\d.]+)\)/) || [])[1]);
+  rec(h0 > 0.95 && h6 < 0.7, 'scene: the heart shrinks and cools as the evidence fills, entry by entry', `scale ${h0} -> ${h6}`);
+  await ctx.close();
+  const R = await mk({ colorScheme: 'light', reducedMotion: 'reduce' }); const rp = await open(R, BASE + P2.scene, 900);
+  const rr = await rp.evaluate(() => ({ still: document.getElementById('gradient8').classList.contains('still'), minis: document.querySelectorAll('#ledger8 .mini').length, pin: getComputedStyle(document.querySelector('.sp8')).height, ih: innerHeight }));
+  rec(rr.still && rr.minis === 7 && parseFloat(rr.pin) !== rr.ih, 'scene: with reduced motion the section is a still ledger with its own small balance beside each entry, not a pinned scroll', JSON.stringify(rr)); await R.close();
+  const ns = await browser.newContext({ ...PHONE, javaScriptEnabled: false }); await ns.route(/cloudflareinsights\.com/, r => r.abort()); const np = await ns.newPage(); await np.goto(BASE + P2.scene); await np.waitForTimeout(400);
+  rec(await np.evaluate(() => getComputedStyle(document.getElementById('gradient8')).display === 'none'), 'scene: with no script the decoration is not drawn (the chapter is complete without it)'); await ns.close();
+  const only = htmlFiles.filter(([f, h]) => /class="scene8"/.test(h)).map(([f]) => f); const other = (fs.readFileSync(path.join(OUT, 'the-gradient.html'), 'utf8').match(/class="lens8"|blk-pull epi|blk-compare rcpt/g) || []).length;
+  rec(only.length === 1 && only[0] === 'the-gradient.html' && other === 0, 'scene: only the gradient chapter has it, and nothing else in that chapter is a dealt moment', only.join(','));
 });
 
 await guard('p2-quality', async () => {

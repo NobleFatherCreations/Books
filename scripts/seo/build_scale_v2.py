@@ -965,9 +965,9 @@ def rail_html(kind, quiet):
     return (f'<nav class="rail" aria-label="{ST["rail_label"]}">' + themer + "".join(f'{o}{_ic(k)}<span>{html.escape(t)}</span></a>' for k, t, o in items) + "</nav>")
 
 
-def footer_core(inline=False):
-    mark = f'<img class="mark" src="{BASE}/f/brand-mark.webp" alt="" width="88" height="88" loading="lazy" decoding="async">' if V8 else ""
-    cred = f'<p class="credits">{ST["credits"]}</p>' if V8 else ""
+def footer_core(inline=False, home=False):
+    mark = f'<img class="mark" src="{BASE}/f/brand-mark.webp" alt="" width="88" height="88" loading="lazy" decoding="async">' if (V8 and home) else ""
+    cred = f'<p class="credits">{ST["credits"]}</p>' if (V8 and home) else ""
     return (f'<footer><div class="wrap">{mark}<p>{S.LICENSE_LINE}</p>{cred}<p>{BOOK["notice_short"]} <a href="{BASE}/limits">What this book can’t do</a>.</p>'
             f'<nav aria-label="More"><a href="{BASE}">The Weighing</a><a href="{BASE}/contents">Every chapter</a>'
             f'<a href="{BASE}/search">Search</a><a href="{BASE}/all">The whole book on one page</a><a href="{BASE}/sources">Sources</a><a href="/playbook">The Pattern Decoder</a>'
@@ -1001,7 +1001,7 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
             + (f"<style>{over}</style>\n" if over else "")
             + (f'<script type="application/ld+json">{S.ld_json(ld)}</script>\n' if ld else "") + "</head>\n"
             f'<body data-page="{kind}"{" data-quiet" if quiet else ""}{(" data-part=" + c["part"]) if c and c["part"] not in NOT_MOVEMENTS else ""}>\n<div id="pg"><a class="skip" href="#text">{ST["skip"]}</a>\n'
-            + (V8_DEFS if (V8 and kind != "cover" and not quiet) else "") + (V8_STAMP if (V8 and 'class="lens8"' in main and not quiet) else "") + main + "\n" + footer_core(inline) + "</div>\n"
+            + (V8_DEFS if (V8 and kind != "cover" and not quiet) else "") + (V8_STAMP if (V8 and 'class="lens8"' in main and not quiet) else "") + main + "\n" + footer_core(inline, kind == "cover") + "</div>\n"
             + "\n"
             + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + (f'<script defer src="{BASE}/f/opener.js?v={ASSET_V}"></script>' if (V8 and kind in ("chapter", "kit") and not quiet) else "") + (f'<script defer src="{BASE}/f/lens.js?v={ASSET_V}"></script>' if (V8 and 'class="lens8"' in main) else "") + (f'<script defer src="{BASE}/f/themer.js?v={ASSET_V}"></script>' if (V8 and not quiet) else "") + "\n" + beacon + "\n</body>\n</html>\n")
     # the page weighs what it weighs: measure, write the number in, and settle (a digit more or less changes the size by a byte)

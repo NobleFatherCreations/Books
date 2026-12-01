@@ -35,6 +35,7 @@ css += """
 .scene8 .lg-n::before,.scene8 .lg-t::before,.scene8 .lg-v::before,.scene8 .sc-run::before,.scene8 .ct-w::before{content:attr(data-t)}
 .scene8 .lg-v{font-style:italic;font-weight:650}
 .scene8 .pan-img{image-rendering:auto}
+html:not(.js) .scene8{display:none}
 body:has(.scene8)::before{left:22px}
 @media (min-width:900px){body:has(.scene8)::before{left:102px}}
 """
