@@ -40,7 +40,7 @@ spec = _iu.spec_from_file_location("nf_catalogue", ROOT / "scripts/nf-catalogue.
 CAT = _iu.module_from_spec(spec); spec.loader.exec_module(CAT)
 
 BOOK = {
-    "slug": "scale", "title": "The Weighing", "version": "v4",
+    "slug": "scale", "title": "The Weighing", "version": "v5",
     "description": ("A free book on how to be right about people: telling manipulation from ordinary conflict, "
                     "weighing evidence, checking your own read, and trusting again."),
     "genre": ["Psychology", "Critical thinking", "Self-help"],
@@ -684,6 +684,7 @@ def index_html():
             f'<section class="sec" id="toolbox" aria-labelledby="t-h"><h2 id="t-h">Toolbox</h2><p class="lede">Things to keep, print or screenshot.</p>{tools_list()}</section>'
             f'<section class="sec" id="who" aria-labelledby="who-h"><h2 id="who-h">About the author</h2>{about_author(heading=False)}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            + (f'<p class="lede">{ST["upd_v5"]}</p>' if V8 else '') +
             '<p class="lede">v4 \u00b7 21 November 2026. Every chapter got its own page, a contents page, links to the matching patterns in the '
             'Pattern Decoder, and new cover art. v3 \u00b7 1 September 2026. The list of other books was brought up to date. '
             'v2 \u00b7 5 August 2026. A leftover build note was removed.</p></section></main>')
@@ -816,6 +817,7 @@ STRINGS = {
     "safe": "In danger right now? Stop weighing and get safe. <a href=\"{u}\">When weighing stops</a>. The <b>Leave</b> button at the bottom of the screen clears this page instantly.",
     "movement_of": "Movement {n} of {t}", "chapter_of": "chapter {c} of {t}",
     # part 2: the lens slip (the only new interface words; every slip's two sentences are the book's own)
+    "upd_v5": "v5 · 1 December 2026. A new look: heavier type on a paper or night ground, a cover under tissue that you can lift, a mask on the quiz lines that you lift away to read the plain version, a plate for each movement, and larger print everywhere. The words of the book did not change.",
     "lift": "Lift the tissue", "lower": "Lower the tissue",
     "lens_label": "Lens", "lens_said": "The line as said", "lens_plain": "The plain version", "lens_mid": "Part of each", "lens_both": "Show both",
     # the six movement blurbs printed under each movement opener: existing wording, taken verbatim from content/scale-v2/plan.json (check-core.mjs compares them)
@@ -1069,7 +1071,7 @@ def v8_cover():
     s = s.replace("assets/comp/", BASE + "/f/")
     s = re.sub(r'class="cover"', 'class="cv8"', s, 1)
     s = s.replace('class="title"', 'class="ctitle"').replace('class="plate" aria-hidden="true"', 'class="cplate" role="img" aria-label="The Weighing by Shae Stovell, book cover: a lantern-lit balance between faces in masks"')
-    s = re.sub(r'<div class="cta">.*?</div>', lambda m: f'<p class="cta"><a class="go" href="#dl-h">Start here</a><a class="alt" href="#s-h">Search the book</a></p><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p>', s, 1, flags=re.S)
+    s = re.sub(r'<div class="cta">.*?</div>', lambda m: f'<p class="cta"><a class="go" href="#sit-h">Start here</a><a class="alt" href="#s-h">Search the book</a></p><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p>', s, 1, flags=re.S)
     s = re.sub(r'<p class="tagline">(.*?)</p>\s*<p class="lede">(.*?)</p>', r'<p class="lede q"><span class="tagline">\1</span> \2</p>', s, 1, flags=re.S)
     s = s.replace('<span>Lift the tissue</span>', f'<span>{ST["lift"]}</span>').replace('id="liftBtn"', f'id="liftBtn" data-up="{ST["lift"]}" data-dn="{ST["lower"]}"')
     defs = '<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="impressl" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale=".9"/></filter></svg>'

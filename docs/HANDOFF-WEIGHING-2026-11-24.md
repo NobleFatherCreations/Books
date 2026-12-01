@@ -87,3 +87,6 @@ Branch `claude/nice-ride-fqzura` (repo NobleFatherCreations/Books). Last commit 
 ---
 ## Update 2026-11-30: design is now THE GAUGE PLATE
 Read content/scale-v2/review/DESIGN-FINAL-PHONE.md and DESIGN-CORE-REPORT.md. Build: `SKIN=core python3 scripts/seo/build_scale_v2.py`; guards: `NODE_PATH=<axe-core node_modules>:$(npm root -g) node design/scale-v7/check-core.mjs`. The v5 skin-b remains the default build until the owner approves release of the core. Remaining: part 2 moments, comps for the owner, critic round, release paperwork.
+
+## Update 2026-12-01: v5 design built (read this first for what is next)
+The visual redesign is DONE and built into library/scale with `SKIN=v8` (see design/scale-v8/book/README.md and MEMORY.md). Remaining before live: (1) owner's go-ahead words "deploy The Weighing"; (2) optional polish not ported from the comp (pinned engraved scale scene on the-gradient, mirror-type opener animation, tissue tab/curl, textured Night dial fade); (3) test on iPhone Safari/real phone; (4) re-verify two study figures and decide on the typographic "..." in one frozen quotation (owner's yes needed); (5) live link re-check. Deploy = Netlify site noble-the-weighing (id 27ab9f53-5850-4fb1-8bed-6513b33ee11f) from library/scale, then `scripts/verify-deployed.mjs`/`verify-live.mjs`, then commit the built pages.

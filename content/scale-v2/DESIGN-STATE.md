@@ -44,3 +44,6 @@ Next: R2 (concept sentence and budget), then three comps for the owner to pick b
 
 ## 2026-11-30: final design chosen and part 1 built
 THE GAUGE PLATE (design/scale-v7/, SKIN=core). Guards: design/scale-v7/check-core.mjs. Report: content/scale-v2/review/DESIGN-CORE-REPORT.md. Pending part 2 (epigraphs, lens slips after a text audit, movement numerals, stub tile, receipts animation, gradient scene) and release prep.
+
+## 2026-12-01: final comp built into the book (v5)
+SKIN=v8 (design/scale-v8/book/). Guards 183/183. See MEMORY.md for the open items and lessons.

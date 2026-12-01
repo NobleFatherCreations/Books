@@ -102,7 +102,7 @@ html:not(.js) .slip-fig{display:none}
 :root{--tab:#A82F1B;--ontab:#FFF6E6}
 @media (prefers-color-scheme:dark){:root:not([data-theme=paper]){--tab:#B6371D}}
 :root[data-theme=night]{--tab:#B6371D}
-.short,.blk-scene,.blk-try,.blk-ask,.blk-warn,.blk-script,.blk-aside,.blk-compare,.blk-tree,.blk-myth,.blk-sheet,.blk-pull{position:relative;background:var(--sf) var(--tex);background-size:700px;border:2px solid var(--ink);border-radius:2px;box-shadow:4px 4px 0 var(--ink);padding:18px 18px 16px;margin:1.9rem 0 1.5rem;font-size:1.2rem;line-height:1.5;color:var(--ink);outline:0}
+.short,.blk-scene,.blk-try,.blk-ask,.blk-warn,.blk-script,.blk-aside,.blk-compare,.blk-tree,.blk-myth,.blk-sheet,.blk-pull{position:relative;background:var(--sf) var(--tex);background-size:700px;border:2px solid var(--ink);border-radius:2px;box-shadow:4px 4px 0 var(--ink);padding:18px 18px 16px;margin-block:1.9rem 1.5rem;font-size:1.2rem;line-height:1.5;color:var(--ink);outline:0}
 .short .lab,.blk-k{position:static;display:inline-block;margin:-18px 0 12px -18px;padding:8px 12px 6px;background:var(--tab);color:var(--ontab);font:400 .8rem/1 var(--display);letter-spacing:.09em;text-transform:uppercase;font-synthesis:none;border:0;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink)}
 .short{font-size:1.3rem;padding-bottom:18px}
 .short p:not(.lab){margin:0}
@@ -117,11 +117,11 @@ html:not(.js) .slip-fig{display:none}
 .blk-danger .blk-k{background:var(--stop);color:var(--onstop)}
 .blk-pull{border-left:6px solid var(--tab);font-style:italic;font-size:1.34rem;line-height:1.38;background-color:var(--epi);padding:20px 20px 18px}
 .blk-pull.epi{box-shadow:4px 4px 0 var(--ink)}
-.blk-bridge{border:0;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:14px 0;font-size:1.18rem;margin:1.8rem 0}
+.blk-bridge{border:0;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:14px 0;font-size:1.18rem;margin-block:1.8rem}
 .blk-bridge .blk-k{margin:0 0 8px;background:none;color:var(--acc);border:0;padding:0;font-size:.85rem}
 .blk-check ul{font-size:1.15rem}
 /* the small print at the head of a chapter and the foot of the page: bigger, set as printed furniture */
-.notice{font-size:1.02rem;line-height:1.45;color:var(--ink2);border-left:3px solid var(--tab);padding:2px 0 2px 12px;margin:0 0 1.6rem;font-style:italic}
+.notice{font-size:1.02rem;line-height:1.45;color:var(--ink2);border-left:3px solid var(--tab);padding:2px 0 2px 12px;margin-block:0 1.6rem;font-style:italic}
 .by,.o-loc{font-size:.98rem;letter-spacing:.03em;color:var(--ink2)}
 .by{border-top:1px solid var(--rule);padding-top:8px;margin-top:10px}
 .next h2,.sh-sub{font:400 .85rem/1 var(--display);letter-spacing:.09em;text-transform:uppercase;font-synthesis:none;color:var(--acc)}
