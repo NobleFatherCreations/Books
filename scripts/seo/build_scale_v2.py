@@ -832,11 +832,11 @@ def llms_txt():
 # Every interface string the core adds lives in STRINGS (one place to edit or translate). Book text is never touched here.
 STRINGS = {
     "skip": "Skip to the text",
-    "rail_label": "Main", "f_more": "More places", "r_theme": "Night", "r_contents": "Contents", "r_tools": "Tools", "r_help": "Find help", "r_leave": "Leave",
+    "rail_label": "Main", "f_more": "More places", "r_theme": "Night", "r_contents": "Contents", "r_tools": "Tools", "r_back": "Back", "r_help": "Find help", "r_leave": "Leave",
     "leave_aria": "Leave this page now", "close": "Close", "resize": "Resize this panel",
     "contents_h": "Contents", "in_chapter": "In this chapter", "movements": "The six movements", "n_chapters": "{n} chapters",
     "every_chapter": "Every chapter, by movement", "search_book": "Search the book", "cover": "The Weighing, cover",
-    "tools_h": "Nine tools", "tools_lede": "Each one is a moment and a question.", "kit_page": "All nine on one page: the kit",
+    "tools_h": "Worksheets you can use", "tools_lede": "Nine short exercises for your own situation. Each one is a moment and a question.", "kit_page": "All nine on one page: the kit",
     "set_btn": "Display", "set_h": "Display", "theme": "Theme", "t_auto": "Phone setting", "t_paper": "Paper", "t_night": "Night",
     "size": "Text size", "smaller": "A\u2212, smaller text", "larger": "A+, larger text", "spacing": "Spacing", "sp_tight": "Tight", "sp_normal": "Normal", "sp_roomy": "Roomy",
     "reading": "Reading", "full_read": "Full read", "just_steps": "Just the steps", "contrast": "More contrast", "discreet": "Discreet look",
@@ -906,7 +906,8 @@ def _fonts_core():
 
 
 CORE_DIR = ROOT / "design/scale-v7"
-IC = {"contents": '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
+IC = {"back": '<path d="M19 12H5M12 19l-7-7 7-7"/>',
+      "contents": '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
       "tools": '<path d="M12.6 2.6a2 2 0 0 0-1.4-.6H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1"/>',
       "help": '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.9 4.9 4.3 4.3M14.8 14.8l4.3 4.3M14.8 9.2l4.3-4.3M4.9 19.1l4.3-4.3"/>',
       "leave": '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
@@ -973,18 +974,13 @@ def ui_json():
 
 
 def rail_html(kind, quiet):
-    items = [("contents", ST["r_contents"], f'<a class="rb" href="{BASE}/contents" data-sheet="sh-contents">'),
-             ("tools", ST["r_tools"], f'<a class="rb" href="{BASE}/field-card" data-sheet="sh-tools">'),
-             ("help", ST["r_help"], f'<a class="rb help" href="{BASE}/when-weighing-stops">'),
-             ("leave", ST["r_leave"], f'<a class="rb leave" href="about:blank" data-leave aria-label="{ST["leave_aria"]}">')]
-    if quiet:
-        items = [items[2]] + items[:2] + items[3:]
-    themer = ""
-    if V8 and not quiet:
-        themer = (f'<button type="button" class="rb themer" data-set="theme" data-v="night" data-themer data-ln="{ST["to_night"]}" data-lp="{ST["to_paper"]}" aria-label="{ST["to_night"]}">'
-                  '<svg class="i t-p" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>'
-                  '<svg class="i t-n" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>' + ST["r_theme"] + '</span></button>')
-    return (f'<nav class="rail" aria-label="{ST["rail_label"]}">' + themer + "".join(f'{o}{_ic(k)}<span>{html.escape(t)}</span></a>' for k, t, o in items) + "</nav>")
+    """v5.3: three or four targets, each says what it is. Back (not on the cover), Contents (chapters and the worksheets), Find help, Leave."""
+    back = ("back", ST["r_back"], f'<a class="rb back" href="{BASE}/contents" data-back>')
+    cont = ("contents", ST["r_contents"], f'<a class="rb" href="{BASE}/contents" data-sheet="sh-contents">')
+    help_ = ("help", ST["r_help"], f'<a class="rb help" href="{BASE}/when-weighing-stops">')
+    leave = ("leave", ST["r_leave"], f'<a class="rb leave" href="about:blank" data-leave aria-label="{ST["leave_aria"]}">')
+    items = [help_, cont, leave] if quiet else ([cont, help_, leave] if kind == "index" else [back, cont, help_, leave])
+    return (f'<nav class="rail" aria-label="{ST["rail_label"]}">' + "".join(f'{o}{_ic(k)}<span>{html.escape(t)}</span></a>' for k, t, o in items) + "</nav>")
 
 
 def footer_core(inline=False, home=False):

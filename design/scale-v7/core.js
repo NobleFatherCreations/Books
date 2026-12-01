@@ -18,8 +18,8 @@ function sheet(id,title,inner){var s=D.createElement('div');s.className='sheet';
 (function(){var h=$$('article h2[id]'),cur=D.body.getAttribute('data-part'),L='<a href="'+U.base;
  sheet('sh-contents',U.contents_h,(h.length?'<h3 class="sh-sub" id="sh-in">'+U.in_chapter+'</h3><ol class="sh-list" aria-labelledby="sh-in">'+h.map(function(x){return'<li><a href="#'+x.id+'">'+esc(x.textContent)+'</a></li>'}).join('')+'</ol>':'')+
   '<h3 class="sh-sub" id="sh-mv">'+U.movements+'</h3><ol class="sh-list mvl" aria-labelledby="sh-mv">'+U.mv.map(function(m,i){return'<li>'+L+'/contents#part-'+m[0]+'"'+(m[0]==cur?' aria-current="true"':'')+'><b>'+(i+1)+'</b><span>'+m[1]+'</span><small>'+m[2]+'</small></a></li>'}).join('')+'</ol>'+
+  '<h3 class="sh-sub" id="sh-tl">'+U.tools_h+'</h3><p class="lede">'+U.tools_lede+'</p><ul class="tags" aria-labelledby="sh-tl">'+U.tools.map(function(t){return'<li><a class="tg" href="'+t[1]+'"><span class="hole" aria-hidden="true"></span>'+t[0]+'</a></li>'}).join('')+'</ul><p>'+L+'/field-card" class="more">'+U.kit_page+'</a></p>'+
   '<p class="sh-links">'+L+'/contents">'+U.every_chapter+'</a> '+L+'/search">'+U.search_book+'</a> '+L+'">'+U.cover+'</a></p>');
- sheet('sh-tools',U.tools_h,'<p class="lede">'+U.tools_lede+'</p><ul class="tags">'+U.tools.map(function(t){return'<li><a class="tg" href="'+t[1]+'"><span class="hole" aria-hidden="true"></span>'+t[0]+'</a></li>'}).join('')+'</ul><p>'+L+'/field-card" class="more">'+U.kit_page+'</a></p>');
  function seg(k,o){return o.map(function(x){return'<button type="button" data-set="'+k+'" data-v="'+x[0]+'">'+x[1]+'</button>'}).join('')}
  function row(i,t,b){return'<div class="row" role="group" aria-labelledby="'+i+'"><span id="'+i+'">'+t+'</span><div class="seg">'+b+'</div></div>'}
  sheet('sh-set',U.set_h,row('g-th',U.theme,seg('theme',[['',U.t_auto],['paper',U.t_paper],['night',U.t_night]]))+
@@ -181,3 +181,5 @@ $$('.rcpt').forEach(function(b){if(rm()||H.hasAttribute('data-discreet')||!windo
  addEventListener('beforeprint',function(){b.classList.remove('rc-wait','rc-go')})});
 
 })();
+
+(function(){var b=document.querySelector('[data-back]');if(!b)return;b.addEventListener('click',function(e){try{if(history.length>1&&document.referrer&&new URL(document.referrer).origin===location.origin){e.preventDefault();history.back()}}catch(x){}})})();

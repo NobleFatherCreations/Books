@@ -80,7 +80,7 @@ await guard('rail', async () => {
     const m = h.match(/<nav class="rail"[^>]*>(.*?)<\/nav>/s);
     const items = m ? [...m[1].matchAll(/<a class="rb[^"]*" href="([^"]+)"/g)].map(x => x[1]) : [];
     const quiet = /data-quiet/.test(h);
-    const ok = m && items.length === 4 && items[quiet ? 3 : 3] === 'about:blank' && (quiet ? /when-weighing-stops/.test(items[0]) : /contents$/.test(items[0]));
+    const ok = m && (items.length === 3 || items.length === 4) && items[items.length - 1] === 'about:blank' && (quiet ? /when-weighing-stops/.test(items[0]) : (/contents$/.test(items[0]) && (items.length === 3 || /when-weighing-stops/.test(items[2]))));
     if (!ok) bad.push(f);
     if (/<header class="bar"/.test(h)) bad.push(f + ' (old header)');
   }
@@ -93,7 +93,7 @@ await guard('rail', async () => {
       await p.evaluate(y => scrollTo(0, y), y); await p.waitForTimeout(120);
       const r = await p.evaluate(() => { const n = document.querySelector('.rail'); const b = n.getBoundingClientRect(); const cs = getComputedStyle(n); const it = [...n.querySelectorAll('.rb')].map(e => { const q = e.getBoundingClientRect(); return [q.width, q.height]; });
         return { bottomGap: innerHeight - b.bottom, vis: cs.visibility, op: cs.opacity, disp: cs.display, pos: cs.position, tr: cs.transform, it, n: it.length }; });
-      if (r.bottomGap > 1 || r.bottomGap < -1 || r.vis !== 'visible' || r.op !== '1' || r.disp === 'none' || r.pos !== 'fixed' || ![4, 5].includes(r.n) || r.it.some(([w, h]) => w < 44 || h < 48)) probs.push(`${k}@${y}:${JSON.stringify(r)}`);
+      if (r.bottomGap > 1 || r.bottomGap < -1 || r.vis !== 'visible' || r.op !== '1' || r.disp === 'none' || r.pos !== 'fixed' || ![3, 4].includes(r.n) || r.it.some(([w, h]) => w < 44 || h < 48)) probs.push(`${k}@${y}:${JSON.stringify(r)}`);
     }
     await p.close();
   }
@@ -118,7 +118,7 @@ await guard('leave', async () => {
   const u1 = p2.url(); await p2.goBack().catch(() => {}); await p2.waitForTimeout(300);
   rec(u1 === 'about:blank' && !/scale/.test(p2.url()), 'Leave replaces the page in history (Back does not return to the book)', `after leave ${u1}; after back ${p2.url()}`);
   // Esc closes a sheet and does not leave; Esc twice quickly leaves
-  const p3 = await open(ctx, U('chapter')); await p3.click('[data-sheet=sh-tools]'); await p3.waitForTimeout(250);
+  const p3 = await open(ctx, U('chapter')); await p3.click('[data-sheet=sh-contents]'); await p3.waitForTimeout(250);
   await p3.keyboard.press('Escape'); await p3.waitForTimeout(100); await p3.keyboard.press('Escape'); await p3.waitForTimeout(300);
   rec(/scale/.test(p3.url()), 'Esc that closes a sheet does not count towards the double-Esc leave');
   await p3.keyboard.press('Escape'); await p3.waitForTimeout(200); await p3.keyboard.press('Escape'); await p3.waitForTimeout(500);
@@ -229,10 +229,10 @@ await guard('thumb', async () => {
 
 await guard('tray', async () => {
   const ctx = await mk(); const p = await open(ctx, U('chapter'), 500);
-  const btn = '.rail [data-sheet=sh-tools]';
-  rec(await p.evaluate(() => { const b = document.querySelector('.rail [data-sheet=sh-tools]'); return b.getAttribute('aria-haspopup') === 'dialog' && b.getAttribute('aria-expanded') === 'false'; }), 'tray: Tools button announces a dialog and its state');
+  const btn = '.rail [data-sheet=sh-contents]';
+  rec(await p.evaluate(() => { const b = document.querySelector('.rail [data-sheet=sh-contents]'); return b.getAttribute('aria-haspopup') === 'dialog' && b.getAttribute('aria-expanded') === 'false'; }), 'tray: Contents button announces a dialog and its state');
   await p.focus(btn); await p.keyboard.press('Enter'); await p.waitForTimeout(350);
-  const o = await p.evaluate(() => { const s = document.querySelector('#sh-tools'); const a = document.activeElement; return { vis: !s.hidden, modal: s.getAttribute('aria-modal'), inSheet: s.contains(a), inert: document.querySelector('#pg').hasAttribute('inert'), exp: document.querySelector('.rail [data-sheet=sh-tools]').getAttribute('aria-expanded'), n: s.querySelectorAll('.tags li').length, bottom: innerHeight - Math.min(s.getBoundingClientRect().bottom, document.querySelector('.rail').getBoundingClientRect().top), railZ: +getComputedStyle(document.querySelector('.rail')).zIndex > +getComputedStyle(s).zIndex, railH: document.querySelector('.rail').getBoundingClientRect().height }; });
+  const o = await p.evaluate(() => { const s = document.querySelector('#sh-contents'); const a = document.activeElement; return { vis: !s.hidden, modal: s.getAttribute('aria-modal'), inSheet: s.contains(a), inert: document.querySelector('#pg').hasAttribute('inert'), exp: document.querySelector('.rail [data-sheet=sh-contents]').getAttribute('aria-expanded'), n: s.querySelectorAll('.tags li').length, bottom: innerHeight - Math.min(s.getBoundingClientRect().bottom, document.querySelector('.rail').getBoundingClientRect().top), railZ: +getComputedStyle(document.querySelector('.rail')).zIndex > +getComputedStyle(s).zIndex, railH: document.querySelector('.rail').getBoundingClientRect().height }; });
   rec(o.vis && o.modal === 'true' && o.inSheet && o.inert && o.exp === 'true', 'tray: opens by keyboard, focus moves into it, page behind is inert', JSON.stringify(o));
   rec(o.n === 9, 'tray: lists the nine tool tags');
   rec(Math.abs(o.bottom - o.railH) < 1.5 && o.railZ, 'tray: sits above the rail (rail stays visible and usable), safe-area aware', `gap ${o.bottom.toFixed(1)} vs rail ${o.railH.toFixed(1)}`);
@@ -241,20 +241,20 @@ await guard('tray', async () => {
   let stray = 0; for (let i = 0; i < 24; i++) { await p.keyboard.press(i % 7 === 6 ? 'Shift+Tab' : 'Tab'); const ok = await p.evaluate(() => { const a = document.activeElement; return !!a.closest('.sheet:not([hidden])') || !!a.closest('.rail'); }); if (!ok) stray++; }
   rec(stray === 0, 'tray: focus is trapped (24 Tab / Shift+Tab presses never leave the sheet and rail)', 'strays ' + stray);
   await p.keyboard.press('Escape'); await p.waitForTimeout(250);
-  const c = await p.evaluate(() => ({ hidden: document.querySelector('#sh-tools').hidden, ae: document.activeElement.getAttribute('data-sheet'), inert: document.querySelector('#pg').hasAttribute('inert') }));
-  rec(c.hidden && c.ae === 'sh-tools' && !c.inert, 'tray: Esc closes it and returns focus to the Tools button', JSON.stringify(c));
+  const c = await p.evaluate(() => ({ hidden: document.querySelector('#sh-contents').hidden, ae: document.activeElement.getAttribute('data-sheet'), inert: document.querySelector('#pg').hasAttribute('inert') }));
+  rec(c.hidden && c.ae === 'sh-contents' && !c.inert, 'tray: Esc closes it and returns focus to the Contents button', JSON.stringify(c));
   rec(/\.sheet\.snapping\{transition:transform/.test(fs.readFileSync(path.join(HERE, 'core.css'), 'utf8')) && !/transition:\s*height/.test(fs.readFileSync(path.join(HERE, 'core.css'), 'utf8')), 'tray: snapping animates transform, never a layout property (no height transition anywhere)');
   // pointer: open, snap, drag down closes
   await p.click(btn); await p.waitForTimeout(300);
-  const snaps = []; for (let i = 0; i < 3; i++) { snaps.push(await p.evaluate(() => { const s = document.querySelector('#sh-tools'); return [s.getAttribute('data-snap'), Math.round(document.querySelector('.rail').getBoundingClientRect().top - s.getBoundingClientRect().top)]; })); await p.click('#sh-tools .sh-grab'); await p.waitForTimeout(380); }
+  const snaps = []; for (let i = 0; i < 3; i++) { snaps.push(await p.evaluate(() => { const s = document.querySelector('#sh-contents'); return [s.getAttribute('data-snap'), Math.round(document.querySelector('.rail').getBoundingClientRect().top - s.getBoundingClientRect().top)]; })); await p.click('#sh-contents .sh-grab'); await p.waitForTimeout(380); }
   rec(new Set(snaps.map(s => s[0])).size === 3 && snaps[0][1] !== snaps[1][1], 'tray: snaps between peek, half and full', JSON.stringify(snaps));
-  await p.evaluate(() => document.querySelector('#sh-tools').setAttribute('data-snap', 'half')); await p.waitForTimeout(300);
-  const gb = await p.locator('#sh-tools .sh-grab').boundingBox(); await p.mouse.move(gb.x + gb.width / 2, gb.y + 20); await p.mouse.down(); for (let i = 1; i <= 10; i++) await p.mouse.move(gb.x + gb.width / 2, gb.y + 20 + i * 45, { steps: 2 }); await p.mouse.up(); await p.waitForTimeout(300);
-  rec(await p.evaluate(() => document.querySelector('#sh-tools').hidden), 'tray: dragging the grabber down closes it');
+  await p.evaluate(() => document.querySelector('#sh-contents').setAttribute('data-snap', 'half')); await p.waitForTimeout(300);
+  const gb = await p.locator('#sh-contents .sh-grab').boundingBox(); await p.mouse.move(gb.x + gb.width / 2, gb.y + 20); await p.mouse.down(); for (let i = 1; i <= 10; i++) await p.mouse.move(gb.x + gb.width / 2, gb.y + 20 + i * 45, { steps: 2 }); await p.mouse.up(); await p.waitForTimeout(300);
+  rec(await p.evaluate(() => document.querySelector('#sh-contents').hidden), 'tray: dragging the grabber down closes it');
   // reachable without the sheet
-  const nj = await mk({ javaScriptEnabled: false }, { init: false }); const q = await nj.newPage(); await q.goto(U('chapter')); const href = await q.getAttribute('.rail [data-sheet=sh-tools]', 'href'); const q2 = await nj.newPage(); await q2.goto(BASE + '/field-card'); const nk = await q2.locator('.kc').count();
+  const nj = await mk({ javaScriptEnabled: false }, { init: false }); const q = await nj.newPage(); await q.goto(U('chapter')); const href = await q.getAttribute('.rail [data-sheet=sh-contents]', 'href'); const q2 = await nj.newPage(); await q2.goto(BASE + '/field-card'); const nk = await q2.locator('.kc').count();
   const cv = await nj.newPage(); await cv.goto(BASE); const chips = await cv.locator('.chips.tags a').count();
-  rec(href === '/scale/field-card' && nk === 9 && chips === 9, 'tray: every tool is also reachable without the sheet and without script (rail link to the kit page, nine tags on the kit page, nine tag links on the cover)', `rail→${href}, kit tags ${nk}, cover chips ${chips}`);
+  rec(href === '/scale/contents' && nk === 9 && chips === 9, 'tray: every tool is also reachable without the sheet and without script (the rail Contents link, which lists the worksheets, nine tags on the kit page, nine tag links on the cover)', `rail→${href}, kit tags ${nk}, cover chips ${chips}`);
   // Contents sheet
   await p.goto(U('chapter')); await p.waitForTimeout(300);
   await p.click('.rail [data-sheet=sh-contents]'); await p.waitForTimeout(300);
@@ -485,9 +485,9 @@ await guard('reduced', async () => {
   a = await tr(N); b = await tr(R); add('dial handle: hairline shadow widens while held', a, b, /0\.12s/.test(a) && /^0s/.test(b));
   const sh = async ctx => probe(ctx, () => { const p = document.querySelector('.bezel'); return getComputedStyle(p).animationName; });
   a = await sh(N); b = await sh(R); add('metal sheen on plate, bezel and eyelets (scroll-driven)', a, b, (a === 'sheen' || a === 'none') && b === 'none');
-  const up = async ctx => probe(ctx, () => { document.querySelector('[data-sheet=sh-tools]').click(); const s = document.querySelector('#sh-tools'); return getComputedStyle(s).animationName + ' ' + getComputedStyle(s).animationDuration; });
+  const up = async ctx => probe(ctx, () => { document.querySelector('[data-sheet=sh-contents]').click(); const s = document.querySelector('#sh-contents'); return getComputedStyle(s).animationName + ' ' + getComputedStyle(s).animationDuration; });
   a = await up(N); b = await up(R); add('sheet opens (22px rise and fade, 220ms)', a, b, /^up 0\.22s/.test(a) && /^none/.test(b));
-  const sn = async ctx => probe(ctx, () => { document.querySelector('[data-sheet=sh-tools]').click(); return [...document.querySelectorAll('#sh-tools.sheet')].map(s => getComputedStyle(s).transitionDuration).join(); }, 'chapter');
+  const sn = async ctx => probe(ctx, () => { document.querySelector('[data-sheet=sh-contents]').click(); return [...document.querySelectorAll('#sh-contents.sheet')].map(s => getComputedStyle(s).transitionDuration).join(); }, 'chapter');
   const th = async ctx => { const p = await open(ctx, U('chapter'), 300); await p.click('.o-set button'); await p.waitForTimeout(300); await p.evaluate(() => { window.__svt = 0; }); await p.click('#sh-set [data-set=theme][data-v=night]'); await p.waitForTimeout(300); return p.evaluate(() => window.__svt); };
   a = await th(N); b = await th(R); add('theme change: circular reveal from the tap point', `${a} view transition`, `${b} view transitions (instant)`, a === 1 && b === 0);
   const nav = async (ctx) => { const p = await open(ctx, U('chapter'), 200); await p.evaluate(u => { location.href = u; }, U('tool')); await p.waitForLoadState('load'); await p.waitForTimeout(500); return p.evaluate(() => window.__vt); };
@@ -551,7 +551,7 @@ await guard('axe', async () => {
       const p = await ctx.newPage(); await p.goto(U(k) + qs, { waitUntil: 'load' }); await p.waitForTimeout(500);
       const variants = [['page', null]];
       if (k === 'cover') variants.push(['dial table open', () => { document.querySelector('.dl-tbl').open = true; }]);
-      if (k === 'chapter' || k === 'cover') { variants.push(['tools sheet', () => document.querySelector('.rail [data-sheet=sh-tools]').click()], ['contents sheet', () => document.querySelector('.rail [data-sheet=sh-contents]').click()], ['display sheet', () => document.querySelector('.o-set button, .cv .o-set button').click()], ['keyboard sheet', () => document.querySelector('footer [data-sheet=sh-kb]').click()]); }
+      if (k === 'chapter' || k === 'cover') { variants.push(['tools sheet', () => document.querySelector('.rail [data-sheet=sh-contents]').click()], ['contents sheet', () => document.querySelector('.rail [data-sheet=sh-contents]').click()], ['display sheet', () => document.querySelector('.o-set button, .cv .o-set button').click()], ['keyboard sheet', () => document.querySelector('footer [data-sheet=sh-kb]').click()]); }
       if (k === 'chapter') variants.push(['colophon open', () => { document.querySelector('.colo').open = true; }]);
       // part 2: each new component present and in a mid state
       if (k === 'slip') variants.push(['lens in view', () => { document.querySelector('.lens8').scrollIntoView({ block: 'center' }); }]);
