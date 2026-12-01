@@ -93,11 +93,11 @@ await guard('rail', async () => {
       await p.evaluate(y => scrollTo(0, y), y); await p.waitForTimeout(120);
       const r = await p.evaluate(() => { const n = document.querySelector('.rail'); const b = n.getBoundingClientRect(); const cs = getComputedStyle(n); const it = [...n.querySelectorAll('.rb')].map(e => { const q = e.getBoundingClientRect(); return [q.width, q.height]; });
         return { bottomGap: innerHeight - b.bottom, vis: cs.visibility, op: cs.opacity, disp: cs.display, pos: cs.position, tr: cs.transform, it, n: it.length }; });
-      if (r.bottomGap > 1 || r.bottomGap < -1 || r.vis !== 'visible' || r.op !== '1' || r.disp === 'none' || r.pos !== 'fixed' || r.n !== 4 || r.it.some(([w, h]) => w < 44 || h < 48)) probs.push(`${k}@${y}:${JSON.stringify(r)}`);
+      if (r.bottomGap > 1 || r.bottomGap < -1 || r.vis !== 'visible' || r.op !== '1' || r.disp === 'none' || r.pos !== 'fixed' || ![4, 5].includes(r.n) || r.it.some(([w, h]) => w < 44 || h < 48)) probs.push(`${k}@${y}:${JSON.stringify(r)}`);
     }
     await p.close();
   }
-  rec(!probs.length, 'rail visible, fixed, 4 targets each >=48px tall, after scrolling to top, middle, bottom, on all 14 page types', probs.slice(0, 2).join(' | '));
+  rec(!probs.length, 'rail visible, fixed, 4 or 5 targets (the theme button on normal pages) each >=48px tall, after scrolling to top, middle, bottom, on all 14 page types', probs.slice(0, 2).join(' | '));
   // transitions: the rail has none, no animation
   const p = await open(ctx, U('chapter')); const t = await p.evaluate(() => [...document.querySelectorAll('.rail, .rail *')].some(e => { const s = getComputedStyle(e); return s.animationName !== 'none' || parseFloat(s.transitionDuration) > 0; }));
   rec(!t, 'rail is never animated (no transition or animation on the rail or its items)');

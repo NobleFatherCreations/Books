@@ -227,3 +227,4 @@ footer .credits{font-size:.95rem;color:var(--ink2)}
 .rb.themer .t-n{display:none}.rb.themer.is-night .t-n{display:block}.rb.themer.is-night .t-p{display:none}
 @media print{.rb.themer{display:none}}
 .rail:has(.themer){grid-template-columns:52px repeat(4,minmax(0,1fr))}
+@media (forced-colors:active){.rb.themer{border:2px solid CanvasText;background:Canvas;color:CanvasText}}
