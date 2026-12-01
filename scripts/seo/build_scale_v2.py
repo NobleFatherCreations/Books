@@ -838,6 +838,7 @@ STRINGS = {
     "upd_v5": "v5 · 1 December 2026. A new look: heavier type on a paper or night ground, a cover under tissue that you can lift, a mask on the quiz lines that you lift away to read the plain version, a plate for each movement, and larger print everywhere. The words of the book did not change.",
     "sc_entry": "Entry", "sc_of": "of 7", "sc_run": "The gradient", "sc_claim": "Claim", "sc_ev": "Evidence",
     "card_open": "Open the kit",
+    "credits": "Movement plates: details of Albrecht D\u00fcrer, Melencolia I (1514), and Nicolaes de Bruyn, Frames for Mirrors (about 1600), both The Metropolitan Museum of Art, CC0. Paper: the blank margin of a sheet printed by Master ES, 1466 to 1467. Set in Ultra, Crimson Pro and UnifrakturMaguntia.",
     "lift": "Lift the tissue", "lower": "Lower the tissue",
     "lens_label": "Lens", "lens_said": "The line as said", "lens_plain": "The plain version", "lens_mid": "Part of each", "lens_both": "Show both",
     # the six movement blurbs printed under each movement opener: existing wording, taken verbatim from content/scale-v2/plan.json (check-core.mjs compares them)
@@ -956,17 +957,20 @@ def rail_html(kind, quiet):
 
 
 def footer_core(inline=False):
-    return (f'<footer><div class="wrap"><p>{S.LICENSE_LINE}</p><p>{BOOK["notice_short"]} <a href="{BASE}/limits">What this book can’t do</a>.</p>'
+    mark = f'<img class="mark" src="{BASE}/f/brand-mark.webp" alt="" width="88" height="88" loading="lazy" decoding="async">' if V8 else ""
+    cred = f'<p class="credits">{ST["credits"]}</p>' if V8 else ""
+    return (f'<footer><div class="wrap">{mark}<p>{S.LICENSE_LINE}</p>{cred}<p>{BOOK["notice_short"]} <a href="{BASE}/limits">What this book can’t do</a>.</p>'
             f'<nav aria-label="More"><a href="{BASE}">The Weighing</a><a href="{BASE}/contents">Every chapter</a>'
             f'<a href="{BASE}/search">Search</a><a href="{BASE}/all">The whole book on one page</a><a href="{BASE}/sources">Sources</a><a href="/playbook">The Pattern Decoder</a>'
             f'<a href="/topics">All topics</a><a href="{MANIFEST["about_url"]}">Who made this</a><a href="/">Noble Father Creations</a></nav>'
             f'<p class="fbtn" data-js><button type="button" data-sheet="sh-set">{ST["set_btn"]}</button><button type="button" data-sheet="sh-kb">{ST["kb_btn"]}</button></p>'
             f'<details class="colo"><summary>{ST["weighs"].format(kb=KB_MARK)}</summary><div class="receipt"><h2>{ST["colo_h"]}</h2><dl>'
-            f'<dt>{ST["colo_size"]}</dt><dd>{KB_MARK} KB</dd><dt>{ST["colo_shared"]}</dt><dd>{ST["colo_inline"] if inline else str(SHARED_KB) + " KB"}</dd><dt>{ST["colo_fonts"]}</dt><dd>Literata {FONT_KB["literata-roman-400-700.woff2"]} KB, Bricolage Grotesque {FONT_KB["bricolage-500-800.woff2"]} KB</dd>'
+            f'<dt>{ST["colo_size"]}</dt><dd>{KB_MARK} KB</dd><dt>{ST["colo_shared"]}</dt><dd>{ST["colo_inline"] if inline else str(SHARED_KB) + " KB"}</dd><dt>{ST["colo_fonts"]}</dt><dd>{("Ultra, Crimson Pro, UnifrakturMaguntia " + str(FONT_KB_V8) + " KB") if V8 else "Literata " + str(FONT_KB["literata-roman-400-700.woff2"]) + " KB, Bricolage Grotesque " + str(FONT_KB["bricolage-500-800.woff2"]) + " KB"}</dd>'
             f'<dt>{ST["colo_hosts"]}</dt><dd>{ST["colo_hosts_v"]}</dd><dt>{ST["colo_store"]}</dt><dd>{ST["colo_none"]}</dd>'
             f'<dt>{ST["colo_built"]}</dt><dd>{S.TODAY}</dd></dl><p>{ST["colo_reload"]}</p></div></details></div></footer>')
 
 
+FONT_KB_V8 = round(sum((ROOT / "design/scale-v8/fonts" / f).stat().st_size for f in ("ultra-latin-400-normal.woff2", "crimson-pro-latin-wght-normal.woff2", "crimson-pro-latin-wght-italic.woff2", "unifrakturmaguntia-latin-400-normal.woff2")) / 1024)
 FONT_KB = {f: round((ROOT / "tools/fonts/web-scale" / f).stat().st_size / 1024) for f in ("literata-roman-400-700.woff2", "bricolage-500-800.woff2")}
 
 
@@ -1298,6 +1302,7 @@ def main():
             (OUT / "f" / ff).write_bytes((ROOT / "design/scale-v8/fonts" / ff).read_bytes())
         for tx in ("tex-paper.webp", "tex-paper-night.webp", "plate-base.webp", "layer-masks-left.webp", "layer-masks-right.webp", "layer-candle-glow.webp", "layer-scale-core.webp", "layer-heart-pan.webp", "layer-evidence-pan.webp", "glassine.webp"):
             (OUT / "f" / tx).write_bytes((ROOT / "design/scale-v8/assets/comp" / tx).read_bytes())
+        (OUT / "f" / "brand-mark.webp").write_bytes((ROOT / "design/scale-v8/assets/comp/brand-mark.webp").read_bytes())
         for pl in (ROOT / "design/scale-v8/book/plates").glob("*.webp"):
             (OUT / "f" / pl.name).write_bytes(pl.read_bytes())
         for vf in ("gsap.min.js", "ScrollTrigger.min.js"):

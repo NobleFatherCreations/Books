@@ -202,3 +202,11 @@ body[data-quiet] .short,body[data-quiet] .blk-scene,body[data-quiet] .blk-try,bo
 @media (prefers-reduced-motion:reduce){.ic8{transition:none}}
 @media (forced-colors:active){.ic8,.ic8.back{background:Canvas;border:2px solid CanvasText;box-shadow:none;color:CanvasText}}
 [data-discreet] .cf8{display:none}
+
+/* the owner's mark, set once at the foot like a printer's device in a paper roundel */
+footer .mark{display:block;width:88px;height:88px;object-fit:cover;object-position:50% 30%;border-radius:50%;margin:0 0 18px;background:#F4ECDA;mix-blend-mode:multiply;box-shadow:0 0 0 2px var(--ink),0 0 0 5px var(--bg),0 0 0 6.5px var(--verm)}
+:root[data-theme=night] footer .mark{mix-blend-mode:normal}
+@media (prefers-color-scheme:dark){:root:not([data-theme=paper]) footer .mark{mix-blend-mode:normal}}
+footer .credits{font-size:.95rem;color:var(--ink2)}
+[data-discreet] footer .mark{display:none}
+@media print{footer .mark{display:none}}
