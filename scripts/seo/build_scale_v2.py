@@ -957,7 +957,7 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
     prefetch = f'<link rel="prefetch" href="{BASE}/{nxt}">\n' if (nxt and NEXT_NOQUIET(nxt) and not quiet) else ""
     page = ("<!DOCTYPE html>\n<html lang=\"en\"" + (f' data-next="{BASE}/{stub}"' if stub else "") + ">\n<head>\n<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n" + head +
-            '<meta name="theme-color" content="#edf0f2" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">\n'
+            + (f'<meta name="theme-color" content="{"#E9DEC6" if V8 else "#edf0f2"}" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="{"#1B1714" if V8 else "#111214"}" media="(prefers-color-scheme: dark)">\n')
             + pre + prefetch + "<script>" + _min_js(HEAD_JS) + "</script>\n" + (("<script>" + _min_js(HEAD_STUB_JS) + "</script>\n") if stub else "")
             + _min_house(hc) + "\n"
             f"<style>{_fonts_core()}{CSS_MIN if inline else ''}</style>\n"
@@ -1208,8 +1208,8 @@ def stub_tile(slug, kind, t):
             f'<span class="st-cut" aria-hidden="true">{_ic("arrow")}</span></a></li>')
 
 CORE_CSS = (CORE_DIR / "core.css").read_text() if CORE else ""
-CORE_JS = ((CORE_DIR / "core.js").read_text().replace("__DIAL__", json.dumps(DIAL)).replace("__UI__", json.dumps(ui_json(), ensure_ascii=False)).replace("__STR__", json.dumps({k: ST[k] for k in ("copy", "copied", "copy_status", "copy_fail", "dial_pos", "gate_on")} | {"pos": POS}, ensure_ascii=False))) if CORE else ""
-HEAD_JS = (CORE_DIR / "head.js").read_text() if CORE else ""
+CORE_JS = ((CORE_DIR / "core.js").read_text().replace("#111214", "#1B1714" if V8 else "#111214").replace("#edf0f2", "#E9DEC6" if V8 else "#edf0f2").replace("__DIAL__", json.dumps(DIAL)).replace("__UI__", json.dumps(ui_json(), ensure_ascii=False)).replace("__STR__", json.dumps({k: ST[k] for k in ("copy", "copied", "copy_status", "copy_fail", "dial_pos", "gate_on")} | {"pos": POS}, ensure_ascii=False))) if CORE else ""
+HEAD_JS = (CORE_DIR / "head.js").read_text().replace("#111214", "#1B1714" if V8 else "#111214").replace("#edf0f2", "#E9DEC6" if V8 else "#edf0f2") if CORE else ""
 HEAD_STUB_JS = (CORE_DIR / "head-stub.js").read_text() if CORE else ""
 _GRAIN = _grain() if CORE else ""
 CSS_MIN = _min_css((CORE_CSS + (((ROOT / "design/scale-v8/book/v8.css").read_text() + (ROOT / "design/scale-v8/book/cover.css").read_text()) if V8 else "")).replace("GRAIN_URL", _GRAIN).replace("V8F/", BASE + "/f/")) if CORE else ""

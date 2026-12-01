@@ -36,16 +36,12 @@ em{font-style:italic;font-weight:600}
 .short.ini p:not(.lab)::first-letter{font-family:Unifraktur,serif;font-weight:400;color:var(--gilt);background:var(--verm);float:left;font-size:3.4rem;line-height:.82;padding:.14em .1em .02em;margin:.06em .11em 0 0;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
 
 /* surfaces: card stock, pressed rules, a hard shadow instead of a soft glow */
-.short{background:var(--sf);border:2px solid var(--ink);border-radius:2px;box-shadow:4px 4px 0 var(--ink)}
-.short .lab{background:var(--bg);color:var(--acc)}
-.blk-ask{border:2px solid var(--ink);border-radius:2px;background:var(--sf)}
 .next a,.kc,.blk-tool,.results a{border-radius:2px}
 .cw a{text-decoration-color:var(--acc)}
 .findhelp a{background:var(--verm);color:var(--onacc);border-radius:2px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-family:var(--display);font-weight:400}
 form.find button,.sort-more{background:var(--verm);color:var(--onacc);border-color:var(--ink);border-radius:2px;font-family:var(--display);font-weight:400}
 .seg button,.tog,.fbtn button,.o-set button,.copycard,form.find input{border-radius:2px}
 .seg button[aria-pressed=true],.tog[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.blk-pull,.epi{border-left:4px solid var(--verm);background:var(--epi);font-style:italic}
 
 /* rail: card stock with a pressed edge */
 .rail{background:var(--sf);border-top:2px solid var(--ink);box-shadow:0 -1px 0 var(--rule)}
@@ -100,3 +96,42 @@ html:not(.js) .slip-fig{display:none}
 [data-discreet] .slip-fig{display:none}
 @media print{.slip-fig{display:none}}
 .slip-ctl{clear:both}
+
+/* ---- the labelled cards: the short answer, scenes, try-its, asks, warnings, pulls. One system: a card-stock panel, a hard shadow,
+   and a vermilion index tab in the corner set in the display face. Text inside is Crimson Pro at reading size, never small. ---- */
+:root{--tab:#A82F1B;--ontab:#FFF6E6}
+@media (prefers-color-scheme:dark){:root:not([data-theme=paper]){--tab:#B6371D}}
+:root[data-theme=night]{--tab:#B6371D}
+.short,.blk-scene,.blk-try,.blk-ask,.blk-warn,.blk-script,.blk-aside,.blk-compare,.blk-tree,.blk-myth,.blk-sheet,.blk-pull{position:relative;background:var(--sf) var(--tex);background-size:700px;border:2px solid var(--ink);border-radius:2px;box-shadow:4px 4px 0 var(--ink);padding:18px 18px 16px;margin:1.9rem 0 1.5rem;font-size:1.2rem;line-height:1.5;color:var(--ink);outline:0}
+.short .lab,.blk-k{position:static;display:inline-block;margin:-18px 0 12px -18px;padding:8px 12px 6px;background:var(--tab);color:var(--ontab);font:400 .8rem/1 var(--display);letter-spacing:.09em;text-transform:uppercase;font-synthesis:none;border:0;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.short{font-size:1.3rem;padding-bottom:18px}
+.short p:not(.lab){margin:0}
+.blk-scene{border-left:2px solid var(--ink);background-color:var(--sf2)}
+.blk-scene p:first-child{color:var(--ink)}
+.blk-try{border-left:2px solid var(--ink);box-shadow:4px 4px 0 var(--tab)}
+.blk-try .blk-k{background:var(--ink);color:var(--bg)}
+.blk-ask{background-color:var(--sf);border-width:3px;box-shadow:5px 5px 0 var(--tab)}
+.blk-ask p{font-weight:700;font-size:1.28rem}
+.blk-warn{border-color:var(--tab);box-shadow:4px 4px 0 var(--tab)}
+.blk-warn.blk-danger{border-color:var(--stop);background:color-mix(in srgb,var(--stop) 9%,var(--sf));box-shadow:4px 4px 0 var(--stop)}
+.blk-danger .blk-k{background:var(--stop);color:var(--onstop)}
+.blk-pull{border-left:6px solid var(--tab);font-style:italic;font-size:1.34rem;line-height:1.38;background-color:var(--epi);padding:20px 20px 18px}
+.blk-pull.epi{box-shadow:4px 4px 0 var(--ink)}
+.blk-bridge{border:0;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:14px 0;font-size:1.18rem;margin:1.8rem 0}
+.blk-bridge .blk-k{margin:0 0 8px;background:none;color:var(--acc);border:0;padding:0;font-size:.85rem}
+.blk-check ul{font-size:1.15rem}
+/* the small print at the head of a chapter and the foot of the page: bigger, set as printed furniture */
+.notice{font-size:1.02rem;line-height:1.45;color:var(--ink2);border-left:3px solid var(--tab);padding:2px 0 2px 12px;margin:0 0 1.6rem;font-style:italic}
+.by,.o-loc{font-size:.98rem;letter-spacing:.03em;color:var(--ink2)}
+.by{border-top:1px solid var(--rule);padding-top:8px;margin-top:10px}
+.next h2,.sh-sub{font:400 .85rem/1 var(--display);letter-spacing:.09em;text-transform:uppercase;font-synthesis:none;color:var(--acc)}
+.next a{background:var(--sf) var(--tex);background-size:700px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);border-radius:2px}
+.end{font-size:1.05rem;border-top:3px double var(--ink)}
+details.sources summary,.otp summary,.colo summary{font:400 .95rem/1 var(--display);letter-spacing:.07em;text-transform:uppercase;font-synthesis:none;color:var(--ink)}
+details.sources ul{font-size:1.05rem}
+@media (forced-colors:active){.short .lab,.blk-k{border:2px solid CanvasText;background:Canvas;color:CanvasText}}
+@media print{.short,.blk-scene,.blk-try,.blk-ask,.blk-warn,.blk-pull{box-shadow:none;background:#fff}.short .lab,.blk-k{background:none;color:#000;border:0;padding:0;margin:0 0 6px}}
+[data-discreet] .short,[data-discreet] .blk-scene,[data-discreet] .blk-try,[data-discreet] .blk-ask,[data-discreet] .blk-warn,[data-discreet] .blk-pull{box-shadow:none;background-image:none}
+/* the quiet register reads larger than a normal chapter (a guard checks it) */
+body[data-quiet]{font-size:1.34rem}
+body[data-quiet] .short,body[data-quiet] .blk-scene,body[data-quiet] .blk-try,body[data-quiet] .blk-ask,body[data-quiet] .blk-warn,body[data-quiet] .blk-pull{font-size:1.3rem}
