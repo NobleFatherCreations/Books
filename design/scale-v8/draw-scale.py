@@ -128,8 +128,8 @@ def hanger(side, content):
     return "".join(h)
 
 
-heart = '<image class="pan-img" href="assets/comp/cut-heart.webp" x="-52" y="104" width="104" height="102" preserveAspectRatio="xMidYMax meet"/>'
-evid = ('<image class="pan-img" href="assets/comp/cut-evidence.webp" x="-84" y="88" width="168" height="120" preserveAspectRatio="xMidYMax meet"/>'
+heart = '<image class="pan-img" href="assets/comp/g-cut-heart.webp" x="-52" y="104" width="104" height="102" preserveAspectRatio="xMidYMax meet"/>'
+evid = ('<image class="pan-img" href="assets/comp/g-cut-evidence.webp" x="-84" y="88" width="168" height="120" preserveAspectRatio="xMidYMax meet"/>'
         '<g class="slips">' + "".join(
             f'<g class="slip"><g transform="translate({x} {y}) rotate({r})"><rect x="-17" y="-6" width="34" height="12" class="slip-p"/><path d="M-12 -1.5h22M-12 2.5h15" class="ks" stroke-width="1.3"/></g></g>'
             for x, y, r in ((-42, 190, -8), (-10, 192, 5), (24, 190, -4), (50, 188, 9), (-26, 182, 12), (10, 180, -10))) + "</g>")

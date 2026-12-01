@@ -1,4 +1,8 @@
-"""Cut depth layers from the painted cover (library/scale/cover.webp, read-only).
+"""Cut depth layers from the painted cover.
+
+Round 3: the source is now assets/brand/cover-clean-2000.webp, the book's own cover regenerated at 4K with
+the baked title and signature removed (registered to the published cover at 0,0). It is supersampled down to
+720 px so the cuts are crisp at the same coordinates. The published library/scale/cover.webp is untouched.
 
 Writes WebP layers with soft feathered alpha into design/scale-v8/assets/comp/.
 All boxes are in original cover pixels (720x1073). The baked title (y < 172) and
@@ -10,10 +14,10 @@ from PIL import Image, ImageDraw, ImageFilter, ImageChops, ImageEnhance
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-SRC = HERE.parent.parent / "library/scale/cover.webp"
+SRC = HERE / "assets/brand/cover-clean-2000.webp"
 OUT = HERE / "assets/comp"
 OUT.mkdir(parents=True, exist_ok=True)
-im = Image.open(SRC).convert("RGB")
+im = Image.open(SRC).convert("RGB").resize((720, 1073), Image.LANCZOS)
 W, H = im.size
 TOP, BOT = 172, 948  # crop out baked title and signature
 Q = 80

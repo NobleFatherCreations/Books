@@ -172,3 +172,89 @@ After a full scroll, the only element at opacity 0 is the meaning under the fris
 - **Contents on phone.** The dial is sticky, so it covers rows as they scroll under it.
 - **Interlude plate.** The mirror frame is detailed at phone size but small in proportion to the V.
 - **Testing limits.** Chromium only: no Safari or real-device check. 3D `rotateX`/`rotateY` with `backface-visibility`, `backdrop-filter` and View Transitions need checking on iOS. Motion was judged from frames, not video.
+
+## Round 3 fixes (2026-12-01)
+
+Scope: every item in `GATE3-JURY-R2.md`, in its order, plus two owner requests that arrived mid-round (the brand figure in the Lens, and the 4K clean cover as the plate source). Source: `comp-final.src.html`, rebuilt with `build-final.py`. New or changed helper scripts:
+- `cut-cover.py` now cuts from `assets/brand/cover-clean-2000.webp`, supersampled to 720 px. That is the book's own cover regenerated without the baked title and signature, and it registers to the published cover at 0,0.
+- `gravure.py` makes the two-ink gravure pan cut-outs and the glassine fibre texture.
+- `brand-cut.py` makes the Lens figure, the mask layers and the colophon mark.
+
+`library/scale`, `build_scale_v2.py`, `design/scale-v7` and the book text were not touched. Nothing was committed or deployed, and no agents were spawned. No scores are claimed here.
+
+### Fault reproduction, before and after
+`proof-before-*.png` and `proof-after-*.png` in `shots/` come from the same Playwright script. It was run first on the round-2 build and then on this build. The script uses real mouse drags at 390x844, a reduced-motion run, and a 1440 interlude run.
+
+| Fault | Before (round 2 build) | After |
+|---|---|---|
+| (a) Selection while dragging | Frisket drag selected 30 characters, shown as a blue "Your manager:" highlight (`proof-before-a-mask-drag`). The tissue selection reproduced only in the jury's frame `x-tiss60`. My mouse path selected nothing on the old tissue. | 0 characters in every drag frame: tissue, mask, back-drag and card press, both themes, 390 and 1440 (16 checks in the shot run). How: `html.dragging` sets `user-select:none` everywhere while a drag is live. A stray selection is cleared on grab. Mouse `pointerdown` default is prevented on gesture surfaces. `-webkit-touch-callout:none` is set on all gesture surfaces. Reading text stays selectable at rest. |
+| (b) Contents dial hand | At the top of Contents the hand was drawn outside the dial, over row IV (`proof-before-b-contents-0`, `handInsideDial:false`). | Hand inside the dial at all 6 tested offsets. Row and dial section always share one index (`proof-after-b-contents-0/3`). Cause: a `will-change` transform layer on an SVG child of a sticky box. Fix: the hand is drawn by its own `transform` attribute about the dial centre, tweened through a proxy. On phone the current row is the first row clear of the sticky dial. The tinted row box is replaced by an inked vermilion double rule drawn left to right. |
+| (c) Reduced-motion ledger | The mini balance overlapped name and text in all 7 rows. Rows 2 to 7 had an inline `clip-path: inset(0 100% 0 0)`, so they printed empty (`proof-before-c-reduced-ledger`). | `clip:none` on all rows. No mini balance overlaps text or name. The still ledger has its own grid: balance under the claim, words in the evidence column, no absolute positioning (`final-*-390-reduced-scene*.png`). No text is hidden in reduced motion in either theme. |
+| (d) Two-way mask | At 100 a 0.17-opacity sliver stayed. A flick back on the sheet did nothing: the value stayed 100. | At 100 opacity is 0, so there is no sliver. Dragging anywhere on the plate works both ways: a flick back returns it to 0 (`proof-after-d-mask-open`, `-mask-back`; `final-*-lens-back-rest`). The lug still works, as do the keyboard range and Show both. |
+| (e) Interlude V at 1440 | The plate hid the V's point, so only the two arm tops showed as salmon rectangles. They read as bleeding into the kit screen (`proof-before-e-interlude-1440`, `proof-before-e-kit-1440`). | The whole letterform is visible. The point stands clear left of the plate, which covers only the foot of the right arm (`final-*-1440-interlude`). The V is set at 29rem inside the section. At 390 the plate is smaller and lower, so the point shows there too. The interlude sits above the fixed margin rule. |
+
+### Jury list, item by item
+**1. Functional faults:** all five **Fixed**, as in the table above.
+
+**2. Cover: Fixed / Partly**
+- **Glassine. Fixed.** The tissue is a see-through glassine with no `backdrop-filter`. It has a generated fibre texture (`glassine.webp`), a sheen band and a paste crease under the hinge. The candle layer is screen-blended above the sheet, so the light reads through it. Shots: `final-*-390-first-0ms`.
+- **Title. Fixed.** The title is now printed on the page in Ultra, fitted to the full column with canvas metrics. It overprints the plate's top edge, half on paper and half on tissue, with a paper-colour knockout. At 1440 it is fitted at up to 224 px and runs across onto the plate.
+- **Plate size. Fixed.** On phone the plate is larger and bleeds to the right edge.
+- **Buttons. Fixed.** "Lift the tissue" is now a pull tab at the tissue's free edge, and the CTA row is one line.
+- **Corner lift. Fixed.** A self-running lift starts at 380 ms and peaks around 800 ms: the free corner rises off the plate (13 deg rotateX with a twist) and settles, once. It does not run under reduced motion (`final-*-first-600ms`, compared with `first-0ms`).
+- **Lifted state. Fixed.** The tissue folds over the hinge, carries on up and fades out of frame. There is no grey strip and no mirrored letters, and the title stays in the first screen (`final-*-tissue-lifted`, `tissue-mid`).
+- **Empty band. Partly.** About 45 to 70 px of ground remains above the rail at 390x844. This is breathing room, not the old 120 px band.
+
+**3. Frisket, superseded by the owner request: Replaced.** The drawn mask was first redrawn as cut manila card, with a bevelled knife edge, laid lines, hinge tape, a cast shadow and split-fibre cracks. That version is visible only in mid-round frames. The owner then asked for the brand figure, and that is what ships:
+- **The figure.** The faceless fedora figure is a tipped plate on a sheet that stays paper-coloured in both themes. Night uses the candlelit painting. Paper uses the same figure printed as a two-ink gravure.
+- **The mask.** The porcelain mask is a separate layer. Its resting place was fitted by search against `figure-night-masked.webp` (no rotation, centre 379,656), so at rest it sits half off his face.
+- **The polite line** is printed on the mask, turned with it.
+- **Lifting.** The same spring, flick, tilt and keyboard range turn the mask away on its far edge. The faceless figure is revealed, and the meaning arrives stamped in vermilion on a paper slip across his chest.
+- **Show both.** The mask stays on and the slip moves below the plate.
+- **Shots:** `final-*-lens-0`, `lens-drag`, `lens-100`, `lens-back-rest`, `lens-both`.
+- **Colophon.** The brand mark is set once at the end as a small paper roundel. It carries no credit.
+
+**4. Typography: Fixed**
+- **Opener.** The printed title is fitted to the column with equal margins at 390, and the stick end-cap sits inside the gutter (`opener-after`, `opener-120`).
+- **Ledger.** No ellipses: passed rows wrap at 0.86rem, and the current row is set at 0.98rem. The scene measures its tallest state (all seven rows inked, the last one open) and sizes the balance to fit, so nothing moves or truncates (`grad-4`, `grad-7`).
+- **Ink texture.** Phone meaning type uses a gentler ink filter (displacement 0.9, less pitting). The cover title uses a light bite.
+- **Night vermilion.** It is now #F05A38 for text (hue 11, saturation 0.86), lifted in lightness only. Contrast is 5.3:1 on ground and 4.5:1 on card. The fill is #D9482B.
+
+**5. Motion: Fixed**
+- **One timeline.** Each step is a single timeline. The old letters lift out in about 120 ms. Then, on one `land` label, the drum turns, the row inks and the slips drop. The new word sets and the beam takes its impulse at the same moment (`grad-mid150`: counter 3, row 3 inking and "inconsiderate" dropping in together).
+- **Beam.** Travel is now -12 to +12 deg in 4 deg steps, with a damped settle (k 64, ζ 0.36).
+- **Card.** It opens at exactly 0 deg with 16 px gutters. The cause was the hover tilt applying inside the dialog. The blue ruling is now registered to each text block's 32 px line boxes, so rules sit under the descenders (`tool-open`).
+
+**6. Gravure: Partly, by choice**
+- **Pan cut-outs.** The heart and the evidence in the scene are printed as two-ink gravure: a black engraved line screen over warm aquatint, with paper made transparent. They are re-cut from the clean 4K cover. On Night they are inverted to light ink like the white-line engraving.
+- **Cover plate.** After the owner supplied the crisp 4K source, I compared a full gravure plate against the crisp painting. The gravure killed the heart's fire and weighed 215 KB more. So the plate uses the crisp re-cut painting with a fine CSS engraved line screen and the paper grain over it: a colour plate printed on the press, not a pasted render.
+
+**7. Kit and rail: Fixed**
+- **Kit.** It is now a card file of three real cards from `07-tools.md` (DIAL, AFTERMATH CHECK, THREE EXPLANATIONS, the "Something just happened" group), with each name standing proud. DIAL opens. On 1440 the cards fan out wider (`tool`).
+- **Rail.** At 900 px and up the rail is vertical, in its own gutter left of the margin rule. The page gutter is now 136 px, so the rail never covers the drop cap, the lens hint or any control, and stays at least 40 px from content.
+- **Lens caption.** The 1440 orphan lens caption now sits under its heading.
+
+### Checks on the final build (Chromium, `shots/final-*`)
+- No console or page errors in the full shot runs, the reduced-motion runs or the fault runs. The favicon 404 was removed with a data icon.
+- No horizontal overflow at 360, 390, 430 or 1440, in either theme.
+- No requests to any non-local host.
+- After a full scroll, the elements still at opacity 0 are all intended: the lifted tissue, its shadow and the glow-through, the opener's stick, roller, platen and spread, undropped slips, the meaning under the mask, and the lifted proof sheet.
+- The selection length is 0 in every drag frame.
+- In reduced motion no heading, paragraph, list item or blockquote is hidden.
+- The scene reaches entry 7 by real wheel steps in both themes and both widths.
+
+Boards: `_board-final-phone-paper.jpg` and `_board-final-phone-night.jpg`, 20 phone states each, rebuilt from this round's shots.
+
+### Weight (bytes loaded after a full scroll at 390, uncompressed)
+- Paper: about 1070 KB. The largest files are the Paper figure gravure at 156 KB, the page at 91 KB, the mirror frame at 81 KB, GSAP at 71 KB, glassine at 62 KB, the evidence cut-out at 60 KB and the plate at 57 KB.
+- Night: about 938 KB.
+- Both are under the 1.2 MB ceiling. A theme switch adds the other theme's figure, mask and frame.
+
+### Remaining weaknesses (honest)
+- **The polite line on the mask is small.** It is about 12.5 px on phone and 15 px at 1440, set over the porcelain's nose and mouth. It reads, but it competes with the cracks and, on Paper, with the line screen. A larger mask, from a tighter crop, would cost the fedora's crown.
+- **Phone scene, early entries.** The balance is sized for the tallest ledger, so entries 1 to 4 leave about 150 px of empty ground under the ledger. The balance is also smaller than in round 2 (about 200 px tall at 390x844).
+- **Mid-drag Lens frames.** The meaning slip shows under the half-turned mask with the printed line over it. It is a moving state, but it will be screenshotted.
+- **Theme switch.** On a theme switch the other theme's figure is lazy-loaded, so the plate can be blank for a moment.
+- **Heart cut-out.** It keeps a soft round glow disc from its flames, now printed in line screen.
+- **Heart pan.** The scale still argues with the beam only; the heart pan does not visibly lighten (jury Fit 2, not on this round's list).
+- **Testing limits.** Chromium only. iOS Safari is still unchecked for the 3D tissue fold, `rotate3d`/`rotateY` with backface hiding, `paint-order` text stroke and View Transitions. Motion was judged from frames, not video.
