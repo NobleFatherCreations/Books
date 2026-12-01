@@ -228,3 +228,4 @@ footer .credits{font-size:.95rem;color:var(--ink2)}
 @media print{.rb.themer{display:none}}
 .rail:has(.themer){grid-template-columns:52px repeat(4,minmax(0,1fr))}
 @media (forced-colors:active){.rb.themer{border:2px solid CanvasText;background:Canvas;color:CanvasText}}
+@media (forced-colors:active){.lens-sec .lens-h,.lens-sec .lens-src,.lens8 .lens-read,.lens8 .lens-foot{color:CanvasText}}

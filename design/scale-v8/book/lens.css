@@ -69,7 +69,7 @@ html:not(.js) .lens8 .frisket,html:not(.js) .lens8 .m-shadow{transform:none;opac
 html:not(.js) .lens8 .grip{display:none}
 html:not(.js) .lens8 .says{position:static;opacity:1;transform:none;margin:14px 0 0}
 html:not(.js) .lens8 .sh8{padding-bottom:12px}
-@media (forced-colors:active){.lens8,.lens-sec{background:Canvas;border:2px solid CanvasText;box-shadow:none;color:CanvasText}.lens8 .sh8{background:Canvas}}
+@media (forced-colors:active){.lens8,.lens-sec{background:Canvas;border:2px solid CanvasText;box-shadow:none;color:CanvasText}.lens8 .sh8{background:Canvas}.lens-sec .lens-h,.lens-sec .lens-src,.lens8 .lens-read{color:CanvasText}}
 @media print{.lens8,.lens-sec{background:#fff;color:#000;box-shadow:none}.lens8 .fig-plate,.lens8 .frisket,.lens8 .m-shadow,.lens8 .grip,.lens8 .lens-foot{display:none}.lens8 .says{position:static;opacity:1;color:#000}}
 [data-discreet] .lens8 .fig-plate,[data-discreet] .lens8 .frisket,[data-discreet] .lens8 .m-shadow,[data-discreet] .lens8 .grip{display:none}
 [data-discreet] .lens8{background:none;border:1px solid currentColor;color:inherit}
