@@ -768,7 +768,7 @@
       "section": "library",
       "lastDeploy": {
         "date": "2026-12-01",
-        "deployId": "6b0e8b10d168a6af72a1897a",
+        "deployId": "6b0eb56f82729e9dbe47ec88",
         "note": "v5 final comp design, all 73 pages; 178 guards pass; live md5 matches the repo on noble-the-weighing.netlify.app and noblefathercreations.com/scale; first deploy 6b0e8862a9f548999afadc6e was replaced the same day after a live check found a sideways scroll from the title animation"
       }
     },
