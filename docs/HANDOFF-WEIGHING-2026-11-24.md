@@ -90,3 +90,6 @@ Read content/scale-v2/review/DESIGN-FINAL-PHONE.md and DESIGN-CORE-REPORT.md. Bu
 
 ## Update 2026-12-01: v5 design built (read this first for what is next)
 The visual redesign is DONE and built into library/scale with `SKIN=v8` (see design/scale-v8/book/README.md and MEMORY.md). Remaining before live: (1) owner's go-ahead words "deploy The Weighing"; (2) optional polish not ported from the comp (pinned engraved scale scene on the-gradient, mirror-type opener animation, tissue tab/curl, textured Night dial fade); (3) test on iPhone Safari/real phone; (4) re-verify two study figures and decide on the typographic "..." in one frozen quotation (owner's yes needed); (5) live link re-check. Deploy = Netlify site noble-the-weighing (id 27ab9f53-5850-4fb1-8bed-6513b33ee11f) from library/scale, then `scripts/verify-deployed.mjs`/`verify-live.mjs`, then commit the built pages.
+
+## Update 2026-12-01 (later): v5 DEPLOYED
+Deployed 2026-12-01 (deploy 6b0e8b10d168a6af72a1897a). Built pages are committed. See MEMORY.md for what is still not matching the comp and docs/FAILURE-LOG-WEIGHING-V8-2026-12-01.md for every error made. Lesson that cost a live bug: any guard on an animated page must measure after the animation ends.

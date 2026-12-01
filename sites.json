@@ -741,7 +741,7 @@
         {
           "date": "2026-12-01",
           "version": "v5",
-          "summary": "New design across the whole book, built from the approved final comp: heavier letterpress type (Ultra and Crimson Pro), aged-paper and obsidian grounds, a cover under a tissue guard that lifts, a brand-figure Lens that lifts a porcelain mask from the quiz lines to show the plain meaning, a plate for each movement, labelled cards for the short answer and every block, larger print for small text, and Safety kept as function only (Find help, Leave, discreet mode, quiet pages unchanged in behaviour). The words of the book did not change. Guards: 183 checks pass (accessibility, no storage, no third-party requests, frozen text). Built by scripts/seo/build_scale_v2.py with SKIN=v8; not yet deployed."
+          "summary": "New design across the whole book, built from the approved final comp: heavy letterpress type (Ultra, Crimson Pro), aged-paper and obsidian grounds, a cover under a tissue guard that lifts, the brand-figure Lens (a porcelain mask lifts off to show the plain meaning) on the home page and every quiz line, a pinned engraved balance on the gradient chapter where the heart cools as the evidence fills, a tally contents dial, a fanned kit card file, pressed-type chapter titles, a plate for each movement, labelled cards for the short answer and every block, a theme button in the rail, and larger print for small text. Safety is function only: Find help, Leave, discreet mode and the quiet pages keep their behaviour. The words of the book did not change. 178 checks pass. Built with SKIN=v8 by scripts/seo/build_scale_v2.py. Deployed 2026-12-01."
         },
         {
           "date": "2026-11-21",
@@ -766,13 +766,10 @@
       ],
       "repoPath": "library/scale/index.html",
       "section": "library",
-      "pendingDeploy": {
-        "note": "v5 (new design, SKIN=v8) is built in library/scale and awaits the owner's words 'deploy The Weighing'. Netlify site noble-the-weighing, id 27ab9f53-5850-4fb1-8bed-6513b33ee11f."
-      },
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b02055637b43973d1a0f280",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-01",
+        "deployId": "6b0e8b10d168a6af72a1897a",
+        "note": "v5 final comp design, all 73 pages; 178 guards pass; live md5 matches the repo on noble-the-weighing.netlify.app and noblefathercreations.com/scale; first deploy 6b0e8862a9f548999afadc6e was replaced the same day after a live check found a sideways scroll from the title animation"
       }
     },
     {
