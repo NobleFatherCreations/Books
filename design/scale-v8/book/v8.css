@@ -156,3 +156,10 @@ body[data-quiet] .short,body[data-quiet] .blk-scene,body[data-quiet] .blk-try,bo
 [data-discreet] body{background-image:none}
 [data-discreet] .cv8 .tip,[data-discreet] .cv8 .thru,[data-discreet] .slip-fig{display:none}
 [data-discreet] .cv8{min-height:0}
+
+/* more contrast (setting or phone preference): ink on paper, no texture, no ledger rule, tabs inverted */
+@media (prefers-contrast:more){:root{--ink2:var(--ink);--edge:var(--ink);--hair:var(--ink);--acc:var(--ink);--onacc:var(--bg);--tab:var(--ink);--ontab:var(--bg);--r1:var(--ink);--r2:var(--ink);--r3:var(--ink);--r4:var(--ink);--r5:var(--ink);--r6:var(--ink);--r7:var(--ink)}
+  body,.sheet,.short,.blk-scene,.blk-try,.blk-ask,.blk-warn,.blk-pull,.blk-tool,.kc,.dial .face,.next a{background-image:none}body::before{display:none}}
+:root[data-contrast=more]{--ink2:var(--ink);--edge:var(--ink);--hair:var(--ink);--acc:var(--ink);--onacc:var(--bg);--tab:var(--ink);--ontab:var(--bg);--r1:var(--ink);--r2:var(--ink);--r3:var(--ink);--r4:var(--ink);--r5:var(--ink);--r6:var(--ink);--r7:var(--ink)}
+:root[data-contrast=more] body,:root[data-contrast=more] .sheet,:root[data-contrast=more] .short,:root[data-contrast=more] .blk-scene,:root[data-contrast=more] .blk-try,:root[data-contrast=more] .blk-ask,:root[data-contrast=more] .blk-warn,:root[data-contrast=more] .blk-pull,:root[data-contrast=more] .blk-tool,:root[data-contrast=more] .kc,:root[data-contrast=more] .dial .face,:root[data-contrast=more] .next a{background-image:none}
+:root[data-contrast=more] body::before{display:none}

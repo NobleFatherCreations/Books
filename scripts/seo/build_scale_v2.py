@@ -966,7 +966,7 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
             + (f"<style>{over}</style>\n" if over else "")
             + (f'<script type="application/ld+json">{S.ld_json(ld)}</script>\n' if ld else "") + "</head>\n"
             f'<body data-page="{kind}"{" data-quiet" if quiet else ""}{(" data-part=" + c["part"]) if c and c["part"] not in NOT_MOVEMENTS else ""}>\n<div id="pg"><a class="skip" href="#text">{ST["skip"]}</a>\n'
-            + (V8_DEFS if (V8 and kind != "cover") else "") + main + "\n" + footer_core(inline) + "</div>\n"
+            + (V8_DEFS if (V8 and kind != "cover" and not quiet) else "") + main + "\n" + footer_core(inline) + "</div>\n"
             + "\n"
             + rail_html(kind, quiet) + "\n" + hh.replace('aria-label="Open the Catalogue \u2014 Noble Father Creations"', 'aria-label="NF: open the Catalogue of Noble Father Creations"') + "\n" + _min_house(hj) + "\n" + (f"<script>{JS_MIN}</script>" if inline else f'<script defer src="{BASE}/f/core.js?v={ASSET_V}"></script>') + "\n" + beacon + "\n</body>\n</html>\n")
     # the page weighs what it weighs: measure, write the number in, and settle (a digit more or less changes the size by a byte)

@@ -42,6 +42,7 @@ wide = """
 .cv8 .o-set button{margin:0}
 body:has(.cv8)::before{left:22px}
 @media (min-width:900px){body:has(.cv8)::before{left:102px}}
+@media (forced-colors:active){.ctitle,.ctitle .the,.ctitle .w{-webkit-text-stroke:0;color:CanvasText;filter:none;paint-order:normal}.cv8 .tip{forced-color-adjust:auto}}
 @media (prefers-reduced-motion:reduce){.cv8 .lyr img,.cv8 .thru img{transition:none}}
 """
 (B / "cover.css").write_text(css + wide)
