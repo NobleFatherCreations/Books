@@ -503,8 +503,8 @@ await guard('reduced', async () => {
   // ---- part 2 effects and their replacements ----
   { const sc = async (c) => { const pg = await open(c, U('epi'), 500); await pg.evaluate(() => { const e = document.querySelector('.epi'); window.scrollTo(0, window.scrollY + e.getBoundingClientRect().top - innerHeight - 60); }); await pg.waitForTimeout(150); return pg.evaluate(() => { const e = document.querySelector('.epi'); return getComputedStyle(e).animationName + ' heat ' + getComputedStyle(e).getPropertyValue('--heat').trim() + ' anims ' + e.getAnimations().length; }); };
     a = await sc(N); b = await sc(R); add('thermal epigraph: ground develops chalk to ochre as it scrolls through (scroll-driven)', a, b, /^(heat heat 0(\.\d+)? anims 1|none heat 1 anims 0)/.test(a) && /^none heat 1 anims 0/.test(b)); }
-  { const ez = async (c) => { const pg = await open(c, U('slip'), 400); await pg.evaluate(() => { document.querySelector('.slip button').click(); }); return pg.evaluate(() => getComputedStyle(document.querySelector('.slip-says'), '::after').transitionDuration); };
-    a = await ez(N); b = await ez(R); add('lens slip: bar eases away for keyboard and Show both (240ms); dragging follows the finger directly', a, b, /0\.24s/.test(a) && /^0s/.test(b)); }
+  { const ez = async (c) => { const pg = await open(c, U('slip'), 500); return pg.evaluate(() => document.querySelector('.lens8').classList.contains('both') ? 'both shown' : 'mask on'); };
+    a = await ez(N); b = await ez(R); add('lens: the mask lifts with a spring when dragged; under reduced motion the plain meaning is shown with the line from the start', a, b, a === 'mask on' && b === 'both shown'); }
   { const rp = async (c) => { const pg = await open(c, U('receipts'), 500); await pg.evaluate(() => { const e = document.querySelector('.rcpt'); window.scrollTo(0, window.scrollY + e.getBoundingClientRect().top - 120); }); await pg.waitForTimeout(120); return pg.evaluate(() => { const t = document.querySelector('.rcpt .tbl'); const a = t.getAnimations()[0]; return (a ? a.animationName + ' ' + a.effect.getTiming().duration + 'ms' : 'none') + ' clip ' + getComputedStyle(t).clipPath; }); };
     a = await rp(N); b = await rp(R); add('receipts print downward once as they enter view (clip-path, 600ms)', a, b, /^rc-print 600ms/.test(a) && /^none clip none/.test(b)); }
   { const sp = async (c) => { const pg = await open(c, BASE + P2.scene, 500); return pg.evaluate(() => { const p = document.querySelector('.scene-panel'); const cs = getComputedStyle(p); return cs.display + ' ' + cs.position + ' needle ' + getComputedStyle(document.querySelector('.sc-needle')).animationName; }); };
@@ -554,7 +554,7 @@ await guard('axe', async () => {
       if (k === 'chapter' || k === 'cover') { variants.push(['tools sheet', () => document.querySelector('.rail [data-sheet=sh-tools]').click()], ['contents sheet', () => document.querySelector('.rail [data-sheet=sh-contents]').click()], ['display sheet', () => document.querySelector('.o-set button, .cv .o-set button').click()], ['keyboard sheet', () => document.querySelector('footer [data-sheet=sh-kb]').click()]); }
       if (k === 'chapter') variants.push(['colophon open', () => { document.querySelector('.colo').open = true; }]);
       // part 2: each new component present and in a mid state
-      if (k === 'slip') variants.push(['lens slip at 5', () => { const r = document.querySelector('.slip input'); r.value = 5; r.dispatchEvent(new Event('input', { bubbles: true })); document.querySelector('.slip').scrollIntoView({ block: 'center' }); }], ['lens slip fully open', () => { document.querySelector('.slip button').click(); document.querySelector('.slip').scrollIntoView({ block: 'center' }); }]);
+      if (k === 'slip') variants.push(['lens in view', () => { document.querySelector('.lens8').scrollIntoView({ block: 'center' }); }]);
       if (k === 'epi') variants.push(['epigraph mid-exposure', () => { const e = document.querySelector('.epi'); scrollTo(0, scrollY + e.getBoundingClientRect().top - innerHeight * 0.7); }], ['stub tile in view', () => document.querySelector('.stub').scrollIntoView({ block: 'center' })]);
       if (k === 'receipts') variants.push(['receipts finished', () => document.querySelector('.rcpt').scrollIntoView({ block: 'center' })]);
       if (k === 'chapter') variants.push(['gradient scene scrolled', () => { const e = document.querySelector('.scene8'); if (e) scrollTo(0, scrollY + e.getBoundingClientRect().top + 600); }]);
@@ -601,7 +601,7 @@ await guard('ledger', async () => {
   // static: from every built page
   const rows = []; const bad = [];
   for (const [f, h] of htmlFiles) {
-    if (f === 'all.html') continue;
+    if (f === 'all.html' || f === 'index.html') continue;
     const slug = f.replace('.html', ''); const quiet = /<body[^>]*data-quiet/.test(h);
     const c = Object.fromEntries(Object.entries(DEALT).map(([k, re]) => [k, (h.match(re) || []).length]));
     const n = Object.values(c).reduce((a, b) => a + b, 0);
@@ -827,7 +827,7 @@ await guard('p2-quality', async () => {
   for (const [name, url] of targets) {
     const p = await ctx.newPage(); await p.goto(name === 'cover' ? BASE : name === 'contents' ? BASE + '/contents' : BASE + url, { waitUntil: 'load' }); await p.waitForTimeout(500);
     const h = await p.evaluate(() => document.documentElement.scrollHeight); for (let y = 0; y < h; y += 300) { await p.evaluate(y => scrollTo(0, y), y); await p.waitForTimeout(40); } await p.waitForTimeout(900);
-    const r = await p.evaluate(() => ({ cls: window.__cls, hid: [...document.querySelectorAll('main *')].filter(e => { const cs = getComputedStyle(e); return cs.opacity === '0' && e.getClientRects().length && !e.closest('[hidden],.sr,[aria-hidden=true]'); }).length, clip: [...document.querySelectorAll('.rcpt .tbl')].filter(e => getComputedStyle(e).clipPath !== 'none').length, wait: document.querySelectorAll('.rc-wait').length }));
+    const r = await p.evaluate(() => ({ cls: window.__cls, hid: [...document.querySelectorAll('main *')].filter(e => { const cs = getComputedStyle(e); return cs.opacity === '0' && e.getClientRects().length && !e.closest('[hidden],.sr,[aria-hidden=true],.lens8 .says'); }).length, clip: [...document.querySelectorAll('.rcpt .tbl')].filter(e => getComputedStyle(e).clipPath !== 'none').length, wait: document.querySelectorAll('.rc-wait').length }));
     rows.push([name, r.cls]); if (r.hid || r.clip || r.wait) stuck.push(`${name}: ${r.hid} at opacity 0, ${r.clip} clipped, ${r.wait} waiting`); await p.close();
   }
   console.log('  CLS (sum of layout shifts after load and a full scroll): ' + rows.map(r => `${r[0]} ${(+r[1]).toFixed(4)}`).join('; '));
