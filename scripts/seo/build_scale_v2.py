@@ -328,11 +328,26 @@ def labels(h):
 HOUSE = None
 
 
+def v8_tbl(body):
+    """v8: on a phone each table row stacks, every cell labelled by its column heading (drawn from data-h, so the book's words are not duplicated in the text)."""
+    def one(m):
+        t = m.group(0)
+        head, sep, rest = t.partition("</thead>")
+        heads = [re.sub(r"<[^>]+>", "", h).strip() for h in re.findall(r"<th[^>]*>(.*?)</th>", head, re.S)]
+        if not sep or not heads: return t
+        def row(r):
+            i = iter(heads)
+            return re.sub(r"<td([^>]*)>", lambda c: '<td%s data-h="%s">' % (c.group(1), html.escape(next(i, ""), quote=True)), r.group(0))
+        return head + sep + re.sub(r"<tr>.*?</tr>", row, rest, flags=re.S)
+    return re.sub(r"<table>.*?</table>", one, body, flags=re.S)
+
+
 def a11y(body):
     """Weighing-only accessibility fixes (axe 2026-11-24), kept out of shell.py so The Long After stays byte-identical:
     scrollable tables reachable by keyboard, no empty header cells, and FAQ "Read more" links named after their question."""
     n = iter(range(1, 99))
     body = re.sub(r'<div class="tbl"><table>', lambda m: f'<div class="tbl" tabindex="0" role="region" aria-label="Table {next(n)}, scrolls sideways"><table>', body)
+    if V8: body = v8_tbl(body)
     body = body.replace("<thead><tr><th></th>", "<thead><tr><td></td>")
     # tool cards: "When ..." and "Ask yourself: ..." are two lines (v5.1 retention card)
     body = re.sub(r'(<div class="blk blk-tool"><p class="blk-k">[^<]*</p>\s*<p>)(When [^<]*?)\s+(Ask yourself:)',
@@ -817,7 +832,7 @@ def llms_txt():
 # Every interface string the core adds lives in STRINGS (one place to edit or translate). Book text is never touched here.
 STRINGS = {
     "skip": "Skip to the text",
-    "rail_label": "Main", "r_contents": "Contents", "r_tools": "Tools", "r_help": "Find help", "r_leave": "Leave",
+    "rail_label": "Main", "f_more": "More places", "r_theme": "Night", "r_contents": "Contents", "r_tools": "Tools", "r_help": "Find help", "r_leave": "Leave",
     "leave_aria": "Leave this page now", "close": "Close", "resize": "Resize this panel",
     "contents_h": "Contents", "in_chapter": "In this chapter", "movements": "The six movements", "n_chapters": "{n} chapters",
     "every_chapter": "Every chapter, by movement", "search_book": "Search the book", "cover": "The Weighing, cover",
@@ -968,7 +983,7 @@ def rail_html(kind, quiet):
     if V8 and not quiet:
         themer = (f'<button type="button" class="rb themer" data-set="theme" data-v="night" data-themer data-ln="{ST["to_night"]}" data-lp="{ST["to_paper"]}" aria-label="{ST["to_night"]}">'
                   '<svg class="i t-p" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>'
-                  '<svg class="i t-n" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>')
+                  '<svg class="i t-n" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>' + ST["r_theme"] + '</span></button>')
     return (f'<nav class="rail" aria-label="{ST["rail_label"]}">' + themer + "".join(f'{o}{_ic(k)}<span>{html.escape(t)}</span></a>' for k, t, o in items) + "</nav>")
 
 
@@ -976,9 +991,9 @@ def footer_core(inline=False, home=False):
     mark = f'<img class="mark" src="{BASE}/f/brand-mark.webp" alt="" width="88" height="88" loading="lazy" decoding="async">' if (V8 and home) else ""
     cred = f'<p class="credits">{ST["credits"]}</p>' if (V8 and home) else ""
     return (f'<footer><div class="wrap">{mark}<p>{S.LICENSE_LINE}</p>{cred}<p>{BOOK["notice_short"]} <a href="{BASE}/limits">What this book can’t do</a>.</p>'
-            f'<nav aria-label="More"><a href="{BASE}">The Weighing</a><a href="{BASE}/contents">Every chapter</a>'
-            f'<a href="{BASE}/search">Search</a><a href="{BASE}/all">The whole book on one page</a><a href="{BASE}/sources">Sources</a><a href="/playbook">The Pattern Decoder</a>'
-            f'<a href="/topics">All topics</a><a href="{MANIFEST["about_url"]}">Who made this</a><a href="/">Noble Father Creations</a></nav>'
+            f'<nav aria-label="More"><a href="{BASE}/contents">Every chapter</a><a href="{BASE}/search">Search</a><a href="{MANIFEST["about_url"]}">Who made this</a></nav>'
+            f'<details class="fmore"><summary>{ST["f_more"]}</summary><nav aria-label="{ST["f_more"]}"><a href="{BASE}">The Weighing, home</a><a href="{BASE}/all">The whole book on one page</a><a href="{BASE}/sources">Sources</a>'
+            f'<a href="/playbook">The Pattern Decoder</a><a href="/topics">All topics</a><a href="/">Noble Father Creations</a></nav></details>'
             f'<p class="fbtn" data-js><button type="button" data-sheet="sh-set">{ST["set_btn"]}</button><button type="button" data-sheet="sh-kb">{ST["kb_btn"]}</button></p>'
             f'<details class="colo"><summary>{ST["weighs"].format(kb=KB_MARK)}</summary><div class="receipt"><h2>{ST["colo_h"]}</h2><dl>'
             f'<dt>{ST["colo_size"]}</dt><dd>{KB_MARK} KB</dd><dt>{ST["colo_shared"]}</dt><dd>{ST["colo_inline"] if inline else str(SHARED_KB) + " KB"}</dd><dt>{ST["colo_fonts"]}</dt><dd>{("Ultra, Crimson Pro, UnifrakturMaguntia " + str(FONT_KB_V8) + " KB") if V8 else "Literata " + str(FONT_KB["literata-roman-400-700.woff2"]) + " KB, Bricolage Grotesque " + str(FONT_KB["bricolage-500-800.woff2"]) + " KB"}</dd>'

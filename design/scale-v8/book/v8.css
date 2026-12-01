@@ -222,10 +222,23 @@ footer .credits{font-size:.95rem;color:var(--ink2)}
 [data-discreet] .path>li.interlude:nth-child(5)>details>summary{padding-right:0;min-height:0}
 
 /* the rail's theme button: the sun in Night, the moon in Paper (an icon-only 48 px target at the left of the rail) */
-.rb.themer{flex:0 0 52px;min-width:48px;border:0;background:none;color:var(--ink);cursor:pointer;font:inherit}
+.rb.themer{flex:0 0 52px;min-width:48px;border:0;background:none;color:var(--ink);cursor:pointer;font-family:var(--disp);font-weight:600;font-size:.9rem;line-height:1.1}
 .rb.themer .i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .rb.themer .t-n{display:none}.rb.themer.is-night .t-n{display:block}.rb.themer.is-night .t-p{display:none}
 @media print{.rb.themer{display:none}}
-.rail:has(.themer){grid-template-columns:52px repeat(4,minmax(0,1fr))}
+.rail:has(.themer){grid-template-columns:repeat(5,minmax(0,1fr))}.rb.themer{flex:1 1 0;min-width:0}
 @media (forced-colors:active){.rb.themer{border:2px solid CanvasText;background:Canvas;color:CanvasText}}
 @media (forced-colors:active){.lens-sec .lens-h,.lens-sec .lens-src,.lens8 .lens-read,.lens8 .lens-foot{color:CanvasText}}
+
+/* v8.1: fewer choices at once. Footer keeps three links and folds the rest under "More places". */
+.fmore{margin:6px 0 10px}.fmore summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font:400 .95rem/1 var(--display);letter-spacing:.07em;text-transform:uppercase;font-synthesis:none;color:var(--ink)}
+.fmore nav{display:flex;flex-wrap:wrap;gap:0 18px;padding-top:4px}
+/* v8.1: tables read on a phone. Each row stacks and every cell carries its column heading (data-h), instead of a sideways scroll nobody sees. */
+@media (max-width:640px){
+.tbl{overflow:visible;border:0}
+.tbl table,.tbl tbody,.tbl tr,.tbl td{display:block;min-width:0;width:auto}
+.tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tbl tr{border:2px solid var(--ink);margin:0 0 14px;background:var(--sf,transparent)}
+.tbl td{padding:10px 14px;border:0;border-top:1px solid var(--hair,rgba(0,0,0,.25))}.tbl td:first-child{border-top:0}
+.tbl td[data-h]::before{content:attr(data-h);display:block;margin:0 0 4px;font:400 .72rem/1.2 var(--display);letter-spacing:.09em;text-transform:uppercase;font-synthesis:none;color:var(--acc)}
+}
