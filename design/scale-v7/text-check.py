@@ -72,7 +72,7 @@ r = subprocess.run([sys.executable, str(ROOT / "scripts/book/text-diff.py"), "ch
 print("[1] scripts/book/text-diff.py check against the frozen v5.1 snapshot (whole-page text; differs because the interface around the text changed):")
 print("   ", r.stdout.splitlines()[0] if r.stdout else r.stderr[:200])
 
-UI_OK = re.compile(r"(Movement \d of \d \u00b7 chapter \d+ of \d+|\d+ chapters|Show \d more.*|\d+|\d+ KB.*|(?i:movement) [IVX]+ .*|This page weighs .*|Literata \d+ KB, Bricolage Grotesque \d+ KB|Ultra, Crimson Pro, UnifrakturMaguntia \d+ KB|\d{4}-\d\d-\d\d|inside this page)")
+UI_OK = re.compile(r"(Movement \d of \d \u00b7 chapter \d+ of \d+|\d+ chapters|Show \d more.*|\d+|\d+ KB.*|(?i:movement) [IVX]+ .*|This page weighs .*|Literata \d+ KB, Bricolage Grotesque \d+ KB|Ultra, Crimson Pro, UnifrakturMaguntia \d+ KB|\d{4}-\d\d-\d\d|inside this page|Begin|Contents|Begin Contents)")
 
 
 def compare(label, old_by_page):

@@ -33,7 +33,7 @@ em{font-style:italic;font-weight:600}
 .q{font-size:1.3rem;font-style:italic;color:var(--ink2)}
 
 /* illuminated initial: gilt Fraktur on a vermilion block, on the short answer (the builder adds .ini only when it opens on a letter) */
-.short.ini p:not(.lab)::first-letter{font-family:Unifraktur,serif;font-weight:400;color:var(--gilt);background:var(--verm);float:left;font-size:3.4rem;line-height:.82;padding:.14em .1em .02em;margin:.06em .11em 0 0;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
+article p.ini::first-letter{font-family:Unifraktur,serif;font-weight:400;color:var(--gilt);background:var(--verm);float:left;font-size:3.4rem;line-height:.82;padding:.14em .1em .02em;margin:.06em .11em 0 0;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
 
 /* surfaces: card stock, pressed rules, a hard shadow instead of a soft glow */
 .next a,.kc,.blk-tool,.results a{border-radius:2px}
@@ -63,9 +63,9 @@ footer{border-top:2px solid var(--ink);background:var(--sf)}
 .interlude h3{font-family:var(--display);font-weight:400;font-synthesis:none}
 
 @media (prefers-reduced-motion:reduce){.o-title,.plate{transition:none}}
-@media (forced-colors:active){body::before{display:none}.short.ini p:not(.lab)::first-letter{background:none;color:CanvasText;border:0;box-shadow:none}}
-@media print{body::before{display:none}body{background:#fff;color:#000}.short.ini p:not(.lab)::first-letter{background:none;color:#000;border:0;box-shadow:none;font-family:serif}}
-[data-discreet] body::before{display:none}[data-discreet] .short.ini p:not(.lab)::first-letter{all:unset}
+@media (forced-colors:active){body::before{display:none}article p.ini::first-letter{background:none;color:CanvasText;border:0;box-shadow:none}}
+@media print{body::before{display:none}body{background:#fff;color:#000}article p.ini::first-letter{background:none;color:#000;border:0;box-shadow:none;font-family:serif}}
+[data-discreet] body::before{display:none}[data-discreet] article p.ini::first-letter{all:unset}
 
 /* movement plates: each movement's engraving is pinned beside its opener (small renditions, Paper uses the light plate, Night the gilt one) */
 .path>li.interlude>details>summary{position:relative;padding-right:112px;min-height:136px}

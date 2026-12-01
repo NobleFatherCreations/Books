@@ -272,7 +272,7 @@ At 11pm Kelsey gets a screenshot from Brooke, her brother Ryan's girlfriend. Rya
 
 Kelsey runs the frame check. She doesn't know what came before the screenshot, and it ends on the worst line. The hand that chose it is Brooke's, and Kelsey can't tell why she chose it.
 
-She asks Ryan for the whole thread. Above the line, Brooke had asked about his half-marathon training. Below it: "...these 6am runs she's got me doing. my legs have filed a complaint".
+She asks Ryan for the whole thread. Above the line, Brooke had asked about his half-marathon training. Below it: "…these 6am runs she's got me doing. my legs have filed a complaint".
 
 Kelsey doesn't reply to Brooke. She saves both versions with the dates, then tells Ryan she'll go easier on the 6am starts.
 :::

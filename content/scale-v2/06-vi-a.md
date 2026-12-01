@@ -649,7 +649,7 @@ She cries, then gets cross. Two days later she calls.
 
 "I've been horrible to him. I don't know why. I'll stop."
 
-Month one, in the voice of someone reading the terms and conditions aloud: "So, Jamie. How's work?" Month five: "Your shoes are... no. Sorry. They're nice shoes." By Christmas nobody is counting.
+Month one, in the voice of someone reading the terms and conditions aloud: "So, Jamie. How's work?" Month five: "Your shoes are… no. Sorry. They're nice shoes." By Christmas nobody is counting.
 
 In the car, Jamie says, "Your mother asked about the website and actually listened to the answer."
 

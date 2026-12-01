@@ -588,10 +588,17 @@ def page(slug, ch, pos):
             '<div class="hrow"><div class="tools" data-js><div class="mode" role="group" aria-label="How much to show">'
             '<button type="button" data-mode="full" aria-pressed="true">Full read</button><button type="button" data-mode="steps" aria-pressed="false">Just the steps</button></div>'
             f'<button class="disc" type="button" data-discreet aria-pressed="false">Discreet mode</button></div>{otp}</div></div></div>\n'
-            f'<main id="text">{callnow}' + (f'<p class="findhelp"><a href="/longafter/find-help">Find help where you live</a></p>' if slug == "when-weighing-stops" else "") + f'<section class="short{" ini" if (V8 and not quiet and re.match(r"[A-Za-z]", _plain_text(inline(m["short"])))) else ""}" aria-label="The short answer"><p class="lab">The short answer</p>'
-            f'<p>{(inline(m["short"]))}</p></section>\n<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{body_html}</article>{src_html}{nxt}{end}</main>')
+            f'<main id="text">{callnow}' + (f'<p class="findhelp"><a href="/longafter/find-help">Find help where you live</a></p>' if slug == "when-weighing-stops" else "") + f'<section class="short" aria-label="The short answer"><p class="lab">The short answer</p>'
+            f'<p>{(inline(m["short"]))}</p></section>\n<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{v8_ini(body_html, quiet)}</article>{src_html}{nxt}{end}</main>')
     return frame(title=title, desc=desc, url=url, ld={"@context": "https://schema.org", "@graph": graph}, body=body, part=c["part"])
 
+
+def v8_ini(html, quiet=False):
+    """v8: the illuminated initial goes on the first body paragraph (the comp's opener paragraph), only when it opens on a letter."""
+    if not V8 or quiet: return html
+    mm = re.search(r"<p(?P<a>[^>]*)>(?P<t>.*?)</p>", html, re.S)
+    if not mm or 'class=' in mm.group('a') or not re.match(r"[“‘\"]?[A-Za-z]", _plain_text(mm.group('t'))): return html
+    return html[:mm.start()] + '<p class="ini"' + mm.group('a') + '>' + mm.group('t') + '</p>' + html[mm.end():]
 
 SITUATIONS = [("A partner", "is-this-normal-in-my-relationship"), ("Someone new", "is-it-love-bombing-or-are-they-just-keen"),
               ("Family", "am-i-overreacting-about-my-family"), ("A friend", "is-my-friend-using-me"),
@@ -1035,8 +1042,8 @@ def core_chapter(d):
     elif quiet:
         bar = f'<p class="findhelp"><a href="{BASE}/when-weighing-stops">{ST["find_help_bar"]}</a></p>'
     pw = f'<main id="text" class="cw">{bar}' + core_opener(c, d["title_h"], m["question"], d["mins"]) + (
-        f'<section class="short{" ini" if (V8 and not quiet and re.match(r"[A-Za-z]", _plain_text(inline(m["short"])))) else ""}" aria-label="The short answer"><p class="lab">The short answer</p><p>{inline(m["short"])}</p></section>\n'
-        f'<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{core_moments(slug, d["body_html"])}</article>{d["src_html"]}{d["nxt"]}{d["end"]}</main>')
+        f'<section class="short" aria-label="The short answer"><p class="lab">The short answer</p><p>{inline(m["short"])}</p></section>\n'
+        f'<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{v8_ini(core_moments(slug, d["body_html"]), quiet)}</article>{d["src_html"]}{d["nxt"]}{d["end"]}</main>')
     kind = "crisis" if crisis else ("quiet" if quiet else ("kit" if slug == "field-card" else "chapter"))
     nx = ORDER[ORDER.index(slug) + 1] if ORDER.index(slug) + 1 < len(ORDER) else None
     return core_doc(title=d["title"], desc=d["desc"], url=d["url"], ld={"@context": "https://schema.org", "@graph": d["graph"]},
@@ -1106,7 +1113,7 @@ def v8_cover():
     s = s.replace("assets/comp/", BASE + "/f/")
     s = re.sub(r'class="cover"', 'class="cv8"', s, 1)
     s = s.replace('class="title"', 'class="ctitle"').replace('class="plate" aria-hidden="true"', 'class="cplate" role="img" aria-label="The Weighing by Shae Stovell, book cover: a lantern-lit balance between faces in masks"')
-    s = re.sub(r'<div class="cta">.*?</div>', lambda m: f'<p class="cta"><a class="go" href="#sit-h">Start here</a><a class="alt" href="#s-h">Search the book</a></p><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p>', s, 1, flags=re.S)
+    s = re.sub(r'<div class="cta">.*?</div>', lambda m: f'<p class="cta"><a class="go" href="#sit-h">Begin</a><a class="alt" href="#contents">Contents</a></p><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p>', s, 1, flags=re.S)
     s = re.sub(r'<p class="tagline">(.*?)</p>\s*<p class="lede">(.*?)</p>', r'<p class="lede q"><span class="tagline">\1</span> \2</p>', s, 1, flags=re.S)
     s = s.replace('<span>Lift the tissue</span>', f'<span>{ST["lift"]}</span>').replace('id="liftBtn"', f'id="liftBtn" data-up="{ST["lift"]}" data-dn="{ST["lower"]}"')
     defs = '<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="impressl" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale=".9"/></filter></svg>'
