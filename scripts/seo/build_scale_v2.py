@@ -816,6 +816,7 @@ STRINGS = {
     "safe": "In danger right now? Stop weighing and get safe. <a href=\"{u}\">When weighing stops</a>. The <b>Leave</b> button at the bottom of the screen clears this page instantly.",
     "movement_of": "Movement {n} of {t}", "chapter_of": "chapter {c} of {t}",
     # part 2: the lens slip (the only new interface words; every slip's two sentences are the book's own)
+    "lift": "Lift the tissue", "lower": "Lower the tissue",
     "lens_label": "Lens", "lens_said": "The line as said", "lens_plain": "The plain version", "lens_mid": "Part of each", "lens_both": "Show both",
     # the six movement blurbs printed under each movement opener: existing wording, taken verbatim from content/scale-v2/plan.json (check-core.mjs compares them)
     "movement_blurbs": [p["blurb"] for p in PLAN["parts"] if p["id"] not in NOT_MOVEMENTS],
@@ -957,7 +958,7 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
     prefetch = f'<link rel="prefetch" href="{BASE}/{nxt}">\n' if (nxt and NEXT_NOQUIET(nxt) and not quiet) else ""
     page = ("<!DOCTYPE html>\n<html lang=\"en\"" + (f' data-next="{BASE}/{stub}"' if stub else "") + ">\n<head>\n<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n" + head +
-            + (f'<meta name="theme-color" content="{"#E9DEC6" if V8 else "#edf0f2"}" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="{"#1B1714" if V8 else "#111214"}" media="(prefers-color-scheme: dark)">\n')
+            (f'<meta name="theme-color" content="{"#E9DEC6" if V8 else "#edf0f2"}" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="{"#1B1714" if V8 else "#111214"}" media="(prefers-color-scheme: dark)">\n')
             + pre + prefetch + "<script>" + _min_js(HEAD_JS) + "</script>\n" + (("<script>" + _min_js(HEAD_STUB_JS) + "</script>\n") if stub else "")
             + _min_house(hc) + "\n"
             f"<style>{_fonts_core()}{CSS_MIN if inline else ''}</style>\n"
@@ -1069,7 +1070,8 @@ def v8_cover():
     s = re.sub(r'class="cover"', 'class="cv8"', s, 1)
     s = s.replace('class="title"', 'class="ctitle"').replace('class="plate" aria-hidden="true"', 'class="cplate" role="img" aria-label="The Weighing by Shae Stovell, book cover: a lantern-lit balance between faces in masks"')
     s = re.sub(r'<div class="cta">.*?</div>', lambda m: f'<p class="cta"><a class="go" href="#dl-h">Start here</a><a class="alt" href="#s-h">Search the book</a></p><p class="o-set" data-js><button type="button" data-sheet="sh-set">{_ic("sliders")}<span>{ST["set_btn"]}</span></button></p>', s, 1, flags=re.S)
-    s = s.replace('<p class="lede">', '<p class="lede q">')
+    s = re.sub(r'<p class="tagline">(.*?)</p>\s*<p class="lede">(.*?)</p>', r'<p class="lede q"><span class="tagline">\1</span> \2</p>', s, 1, flags=re.S)
+    s = s.replace('<span>Lift the tissue</span>', f'<span>{ST["lift"]}</span>').replace('id="liftBtn"', f'id="liftBtn" data-up="{ST["lift"]}" data-dn="{ST["lower"]}"')
     defs = '<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="impressl" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale=".9"/></filter></svg>'
     return defs + s + f'<script defer src="{BASE}/f/cover.js?v={ASSET_V}"></script>'
 

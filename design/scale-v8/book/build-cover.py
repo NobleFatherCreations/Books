@@ -11,6 +11,7 @@ def ren(s):
     s = re.sub(r"\.cover(?![-\w])", ".cv8", s)
     s = re.sub(r"\.plate(?![-\w])", ".cplate", s)
     s = re.sub(r"\.title(?![-\w])", ".ctitle", s)
+    s = re.sub(r"\.seg(?=[-\s,{:.>)\[])", ".tseg", s)      # core owns .seg (the settings button group)
     return s
 
 css = "\n".join(L[60:134])                       # section 1 of the comp CSS (lines 61-134)
@@ -34,6 +35,7 @@ wide = """
 }
 .cv8{--gut:46px;--gut-r:16px;--rail-h:var(--rail);--ease-out:cubic-bezier(.23,1,.32,1);--fib:url(V8F/glassine.webp);width:100vw;margin-left:calc(50% - 50vw);max-width:none}
 .cv8 .cover-copy .lede{margin:0}
+.cv8 .tagline{display:block;margin:0 0 14px;font:italic 600 clamp(1.6rem,6.4vw,2.6rem)/1.08 var(--body);color:var(--ink)}
 .cv8 .cta{margin-top:6px;display:flex;flex-wrap:wrap;gap:10px}
 .cv8 .cta a{flex:1 1 9.5rem;min-width:0;text-align:center}
 .cv8 .o-set{position:static;margin:0}
@@ -45,11 +47,12 @@ body:has(.cv8)::before{left:22px}
 (B / "cover.css").write_text(css + wide)
 
 js = "\n".join(L[683:777])                       # spring helpers + tissue + title fit (lines 684-777)
-js = js.replace("COMP.hint","COMP_hint")
+js = js.replace("COMP.hint","COMP_hint").replace("up?'Lower the tissue':'Lift the tissue'","up?liftBtn.dataset.dn:liftBtn.dataset.up")
 pre = ('(function(){"use strict";var D=document,R=D.documentElement,reduce=matchMedia("(prefers-reduced-motion: reduce)"),COMP={};var COMP_hint=null;\n'
        'var clamp=function(v,a,b){return v<a?a:v>b?b:v};function rb(o,d){return o*d*.55/(d+.55*Math.abs(o))}function project(v){return v*.998/(1-.998)/1000}\n')
 (B / "cover.js").write_text(pre + js + "\n})();\n")
 
 html = "\n".join(L[467:497])                       # <section class="cover"> ... </section>
+html = html.replace('class="seg ', 'class="tseg ').replace('class="seg-in"', 'class="tseg-in"')
 (B / "cover.html.src").write_text(html)
 print(len(css), len(js))

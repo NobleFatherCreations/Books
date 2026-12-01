@@ -6,7 +6,7 @@
 @font-face{font-family:Unifraktur;src:url(V8F/unifrakturmaguntia-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
 
 /* tokens: Paper is the aged ground, Night is the obsidian ground. Contrast pairs measured by the guards. */
-:root{--bg:#E9DEC6;--sf:#F3EAD6;--sf2:#E0D3B6;--ink:#14110F;--ink2:#4B3B2B;--edge:#6B563F;--hair:#C9B994;
+:root{--r1:#8f6a0e;--r2:#86620d;--r3:#7b590b;--r4:#6f4f09;--r5:#634507;--r6:#573c05;--r7:#4b3303;--bg:#E9DEC6;--sf:#F3EAD6;--sf2:#E0D3B6;--ink:#14110F;--ink2:#4B3B2B;--edge:#6B563F;--hair:#C9B994;
 --acc:#A12C1A;--onacc:#FFF6E6;--epi:#EBD9A8;--redact:#14110F;--gilt:#A8822E;--verm:#B0331F;--rule:rgba(176,51,31,.55);
 --tex:url(V8F/tex-paper.webp);--display:Ultra,"Rockwell Extra Bold",Rockwell,Georgia,serif;
 --body:"Crimson Pro",LF-g,LF-t,Georgia,serif;--disp:"Crimson Pro",LF-g,LF-t,Georgia,serif}
@@ -38,8 +38,8 @@ em{font-style:italic;font-weight:600}
 /* surfaces: card stock, pressed rules, a hard shadow instead of a soft glow */
 .next a,.kc,.blk-tool,.results a{border-radius:2px}
 .cw a{text-decoration-color:var(--acc)}
-.findhelp a{background:var(--verm);color:var(--onacc);border-radius:2px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-family:var(--display);font-weight:400}
-form.find button,.sort-more{background:var(--verm);color:var(--onacc);border-color:var(--ink);border-radius:2px;font-family:var(--display);font-weight:400}
+.findhelp a{background:var(--tab);color:var(--ontab);border-radius:2px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-family:var(--display);font-weight:400}
+form.find button,.sort-more{background:var(--tab);color:var(--ontab);border-color:var(--ink);border-radius:2px;font-family:var(--display);font-weight:400}
 .seg button,.tog,.fbtn button,.o-set button,.copycard,form.find input{border-radius:2px}
 .seg button[aria-pressed=true],.tog[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 
@@ -133,5 +133,26 @@ details.sources ul{font-size:1.05rem}
 @media print{.short,.blk-scene,.blk-try,.blk-ask,.blk-warn,.blk-pull{box-shadow:none;background:#fff}.short .lab,.blk-k{background:none;color:#000;border:0;padding:0;margin:0 0 6px}}
 [data-discreet] .short,[data-discreet] .blk-scene,[data-discreet] .blk-try,[data-discreet] .blk-ask,[data-discreet] .blk-warn,[data-discreet] .blk-pull{box-shadow:none;background-image:none}
 /* the quiet register reads larger than a normal chapter (a guard checks it) */
-body[data-quiet]{font-size:1.34rem}
+body[data-quiet] article{font-size:1.34rem}
 body[data-quiet] .short,body[data-quiet] .blk-scene,body[data-quiet] .blk-try,body[data-quiet] .blk-ask,body[data-quiet] .blk-warn,body[data-quiet] .blk-pull{font-size:1.3rem}
+
+/* kit cards keep their own title (the tab style is for labels on cards, not for a tool's name) */
+.blk-tool>.blk-k,.kc strong{position:static;display:block;margin:0 0 8px;padding:0;background:none;color:var(--ink);border:0;font:400 1.35rem/1.15 var(--display);letter-spacing:0;text-transform:none}
+.blk-tool,.kc{background:var(--sf) var(--tex);background-size:700px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:2px}
+:root{--rail:calc(59px + env(safe-area-inset-bottom,0px))}
+
+/* forced colours: system colours win, nothing is painted from the paper tokens */
+@media (forced-colors:active){
+  body,.rail,.sheet,footer,.short,.blk-scene,.blk-try,.blk-ask,.blk-warn,.blk-script,.blk-aside,.blk-compare,.blk-tree,.blk-myth,.blk-sheet,.blk-pull,.blk-tool,.kc,.next a,.slip,.dial .bezel,.dial .face{background:Canvas;background-image:none;box-shadow:none;color:CanvasText}
+  .blk-try .blk-k,.blk-k,.short .lab,.findhelp a,form.find button,.sort-more{background:Canvas;color:CanvasText;border:2px solid CanvasText}
+  .slip-fig,.path>li.interlude>details>summary::after{display:none}
+}
+/* the sheets are interface, not reading: keep them at a compact size so every control stays clear of the rail */
+.sheet,.sheet .sh-body{font-size:1.02rem}
+.sheet .seg button,.sheet .tog{font-size:1rem}
+@media (forced-colors:active){.rb[aria-expanded=true]{background:Canvas;box-shadow:none}.ctitle,.ctitle .the,.ctitle .w{-webkit-text-stroke:0;color:CanvasText;filter:none}}
+
+/* discreet: no imagery, no texture, no figure, no plates */
+[data-discreet] body{background-image:none}
+[data-discreet] .cv8 .tip,[data-discreet] .cv8 .thru,[data-discreet] .slip-fig{display:none}
+[data-discreet] .cv8{min-height:0}

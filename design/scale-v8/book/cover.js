@@ -68,7 +68,7 @@ function fold(p){var W=TG.W,H=TG.H,BW=TG.BW,BH=TG.BH,pc=clamp(p,0,1),th=pc<=0?Ma
   return pc}
 function tissueRender(s){var p=s.x<0?rb(s.x,1):s.x>1?1+rb(s.x-1,1):s.x,pc=fold(p);
   var q=1-pc;lyrs.forEach(function(l){var d=+l.dataset.depth||0,dx=+l.dataset.dx||0,dy=+l.dataset.dy||0;l.style.translate=(dx*d*2.2*q).toFixed(2)+'px '+(dy*d*1.4*q+d*.8*q).toFixed(2)+'px';l.style.scale=String(1+d*.006*q)});
-  var up=s.tg>.5;if(liftBtn.getAttribute('aria-pressed')!==String(up)){liftBtn.setAttribute('aria-pressed',String(up));liftLbl.textContent=up?'Lower the tissue':'Lift the tissue';tip.classList.toggle('up',up)}}
+  var up=s.tg>.5;if(liftBtn.getAttribute('aria-pressed')!==String(up)){liftBtn.setAttribute('aria-pressed',String(up));liftLbl.textContent=up?liftBtn.dataset.dn:liftBtn.dataset.up;tip.classList.toggle('up',up)}}
 /* the hand sets the fold: where it grabs, and where it travels across the plate while it lifts */
 var tipDown=false;
 tip.addEventListener('pointerdown',function(e){if(e.target.closest('button'))return;var r=tip.getBoundingClientRect();tipDown=true;aim((e.clientX-r.left)/r.width)});

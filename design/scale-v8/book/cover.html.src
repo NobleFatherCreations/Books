@@ -13,8 +13,8 @@
     <div class="tclip" aria-hidden="true">
       <div class="tshadow"></div>
       <div class="tissue" id="tissue">
-        <div class="seg seg-flat" id="segFlat"><div class="seg-in"><div class="face"></div></div><div class="tshade"></div></div>
-        <div class="seg seg-fold" id="segFold"><div class="seg-in"><div class="face"></div><div class="flap"><div class="fold-lite"></div><div class="under"></div><div class="crease"></div></div></div></div>
+        <div class="tseg seg-flat" id="segFlat"><div class="tseg-in"><div class="face"></div></div><div class="tshade"></div></div>
+        <div class="tseg seg-fold" id="segFold"><div class="tseg-in"><div class="face"></div><div class="flap"><div class="fold-lite"></div><div class="under"></div><div class="crease"></div></div></div></div>
         <div class="bend"></div>
       </div>
     </div>
