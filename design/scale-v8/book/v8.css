@@ -1,0 +1,72 @@
+/* The Weighing v8: the approved final comp applied as a theme layer over the v7 core (SKIN=v8). Appended after core.css.
+   Same markup, same behaviour, same guards: this file changes the look. Book words are untouched. */
+@font-face{font-family:Ultra;src:url(V8F/ultra-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Crimson Pro";src:url(V8F/crimson-pro-latin-wght-normal.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Crimson Pro";src:url(V8F/crimson-pro-latin-wght-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:Unifraktur;src:url(V8F/unifrakturmaguntia-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+
+/* tokens: Paper is the aged ground, Night is the obsidian ground. Contrast pairs measured by the guards. */
+:root{--bg:#E9DEC6;--sf:#F3EAD6;--sf2:#E0D3B6;--ink:#14110F;--ink2:#4B3B2B;--edge:#6B563F;--hair:#C9B994;
+--acc:#A12C1A;--onacc:#FFF6E6;--epi:#EBD9A8;--redact:#14110F;--gilt:#A8822E;--verm:#B0331F;--rule:rgba(176,51,31,.55);
+--tex:url(V8F/tex-paper.webp);--display:Ultra,"Rockwell Extra Bold",Rockwell,Georgia,serif;
+--body:"Crimson Pro",LF-g,LF-t,Georgia,serif;--disp:"Crimson Pro",LF-g,LF-t,Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=paper]){--bg:#1B1714;--sf:#242019;--sf2:#2D2721;--ink:#ECDEC4;--ink2:#CDBB9C;--edge:#A08B6B;--hair:#4A3F33;
+--acc:#E8B85A;--onacc:#1B1714;--epi:#3A2F1C;--redact:#050403;--gilt:#D6B060;--verm:#D9482B;--rule:rgba(232,80,48,.62);--tex:url(V8F/tex-paper-night.webp)}}
+:root[data-theme=night]{--bg:#1B1714;--sf:#242019;--sf2:#2D2721;--ink:#ECDEC4;--ink2:#CDBB9C;--edge:#A08B6B;--hair:#4A3F33;
+--acc:#E8B85A;--onacc:#1B1714;--epi:#3A2F1C;--redact:#050403;--gilt:#D6B060;--verm:#D9482B;--rule:rgba(232,80,48,.62);--tex:url(V8F/tex-paper-night.webp)}
+
+/* the ground: paper fibre, and the vermilion double rule of a ledger margin down the whole book */
+body{background:var(--bg) var(--tex) repeat;background-size:700px;font-size:1.22rem;font-weight:400;font-variant-numeric:lining-nums;overflow-x:clip}
+body::before{content:"";position:fixed;top:0;bottom:0;left:max(10px,calc(50% - 25.5rem));width:6px;border-left:2px solid var(--rule);border-right:1px solid var(--rule);z-index:0;pointer-events:none}
+.cw,.cover-pg{position:relative;z-index:1}
+em{font-style:italic;font-weight:600}
+
+/* heavy type: Ultra for display, Crimson Pro for everything read */
+.o-title,.cv-t h1,.mvl b,.next li:first-child a b{font-family:var(--display);font-weight:400;letter-spacing:-.005em;font-synthesis:none}
+.o-title{font-size:clamp(2.2rem,10.2vw,3.4rem);line-height:1.04;padding-bottom:.55rem;border-bottom:2px solid var(--rule);position:relative}
+.o-title::after{content:"";position:absolute;left:0;right:0;bottom:-7px;border-bottom:1px solid var(--rule)}
+.opener{margin-bottom:.4rem}
+.o-loc,.by,.next h2,.short .lab,.sh-sub,.rb{font-family:var(--disp);font-weight:600}
+.cw h2,.cw .sec>h2,.sh-body h2{font-family:var(--display);font-weight:400;letter-spacing:0;font-synthesis:none;line-height:1.12}
+.cw article h2{font-size:clamp(1.55rem,6.4vw,2.1rem);margin:2.2rem 0 .7rem}
+.cw article h3{font-family:var(--disp);font-weight:700;font-size:1.28rem}
+.q{font-size:1.3rem;font-style:italic;color:var(--ink2)}
+
+/* illuminated initial: gilt Fraktur on a vermilion block, on the short answer (the builder adds .ini only when it opens on a letter) */
+.short.ini p:not(.lab)::first-letter{font-family:Unifraktur,serif;font-weight:400;color:var(--gilt);background:var(--verm);float:left;font-size:3.4rem;line-height:.82;padding:.14em .1em .02em;margin:.06em .11em 0 0;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
+
+/* surfaces: card stock, pressed rules, a hard shadow instead of a soft glow */
+.short{background:var(--sf);border:2px solid var(--ink);border-radius:2px;box-shadow:4px 4px 0 var(--ink)}
+.short .lab{background:var(--bg);color:var(--acc)}
+.blk-ask{border:2px solid var(--ink);border-radius:2px;background:var(--sf)}
+.next a,.kc,.blk-tool,.results a{border-radius:2px}
+.cw a{text-decoration-color:var(--acc)}
+.findhelp a{background:var(--verm);color:var(--onacc);border-radius:2px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-family:var(--display);font-weight:400}
+form.find button,.sort-more{background:var(--verm);color:var(--onacc);border-color:var(--ink);border-radius:2px;font-family:var(--display);font-weight:400}
+.seg button,.tog,.fbtn button,.o-set button,.copycard,form.find input{border-radius:2px}
+.seg button[aria-pressed=true],.tog[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.blk-pull,.epi{border-left:4px solid var(--verm);background:var(--epi);font-style:italic}
+
+/* rail: card stock with a pressed edge */
+.rail{background:var(--sf);border-top:2px solid var(--ink);box-shadow:0 -1px 0 var(--rule)}
+.rb{font-size:.9rem}
+.rb[aria-expanded=true]{background:var(--bg);box-shadow:inset 0 0 0 2px var(--ink)}
+.sheet{background:var(--bg) var(--tex);background-size:700px;border:2px solid var(--ink);border-bottom:0}
+footer{border-top:2px solid var(--ink);background:var(--sf)}
+
+/* the dial keeps its measurements; its face takes the new ground and a hard edge */
+.dial .bezel{border:2px solid var(--ink);background:var(--sf);box-shadow:4px 4px 0 var(--ink);border-radius:2px}
+.dial .face{background:var(--bg) var(--tex);background-size:700px}
+
+/* plates and the cover figure */
+.plate{box-shadow:0 18px 30px -18px rgba(0,0,0,.6);border:2px solid var(--ink);border-radius:2px;overflow:hidden}
+.cv-t h1{font-size:clamp(2rem,10.6vw,4.4rem);line-height:.98;white-space:nowrap}
+
+/* movement interludes: giant vermilion numerals set in the display face */
+.il-n::before{font-family:var(--display);color:var(--verm)}
+.interlude h3{font-family:var(--display);font-weight:400;font-synthesis:none}
+
+@media (prefers-reduced-motion:reduce){.o-title,.plate{transition:none}}
+@media (forced-colors:active){body::before{display:none}.short.ini p:not(.lab)::first-letter{background:none;color:CanvasText;border:0;box-shadow:none}}
+@media print{body::before{display:none}body{background:#fff;color:#000}.short.ini p:not(.lab)::first-letter{background:none;color:#000;border:0;box-shadow:none;font-family:serif}}
+[data-discreet] body::before{display:none}[data-discreet] .short.ini p:not(.lab)::first-letter{all:unset}

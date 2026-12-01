@@ -270,8 +270,9 @@ CSS += ".aboutauthor{max-width:44rem;margin:2.2em auto 0;padding-top:12px;border
 CSS += "article .blk-bridge a{white-space:normal}article .blk-sheet p,article .blk-sheet li{overflow-wrap:anywhere}"
 CSS += (ROOT / "design/scale-v5/skin-b.css").read_text()   # v5.1 look B, Plain Speech (owner pick 2026-11-24)
 SKIN = os.environ.get("SKIN", "b")   # design options for review: a (Instrument), b (Plain Speech, current), c (Ledger), d (Dial), core (v7 Gauge Plate, design/scale-v7/)
-CORE = SKIN == "core"
-if SKIN not in ("b", "core"):
+V8 = SKIN == "v8"
+CORE = SKIN in ("core", "v8")
+if SKIN not in ("b", "core", "v8"):
     CSS += (ROOT / f"design/scale-v6/skin-{SKIN}.css").read_text()
 
 JS = SH.js(OLD['chapters'], OLD['routes'], BASE)
@@ -587,7 +588,7 @@ def page(slug, ch, pos):
             '<div class="hrow"><div class="tools" data-js><div class="mode" role="group" aria-label="How much to show">'
             '<button type="button" data-mode="full" aria-pressed="true">Full read</button><button type="button" data-mode="steps" aria-pressed="false">Just the steps</button></div>'
             f'<button class="disc" type="button" data-discreet aria-pressed="false">Discreet mode</button></div>{otp}</div></div></div>\n'
-            f'<main id="text">{callnow}' + (f'<p class="findhelp"><a href="/longafter/find-help">Find help where you live</a></p>' if slug == "when-weighing-stops" else "") + f'<section class="short" aria-label="The short answer"><p class="lab">The short answer</p>'
+            f'<main id="text">{callnow}' + (f'<p class="findhelp"><a href="/longafter/find-help">Find help where you live</a></p>' if slug == "when-weighing-stops" else "") + f'<section class="short{" ini" if (V8 and not quiet and re.match(r"[A-Za-z]", _plain_text(inline(m["short"])))) else ""}" aria-label="The short answer"><p class="lab">The short answer</p>'
             f'<p>{(inline(m["short"]))}</p></section>\n<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{body_html}</article>{src_html}{nxt}{end}</main>')
     return frame(title=title, desc=desc, url=url, ld={"@context": "https://schema.org", "@graph": graph}, body=body, part=c["part"])
 
@@ -952,7 +953,7 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
     if robots:
         head = re.sub(r'<meta name="robots"[^>]*>', f'<meta name="robots" content="{robots}">', head)
     over = "@view-transition{navigation:none}" if quiet else ""
-    pre = "".join(f'<link rel="preload" href="{BASE}/f/{f}" as="font" type="font/woff2" crossorigin>\n' for f in ("literata-roman-400-700.woff2", "bricolage-500-800.woff2"))
+    pre = "".join(f'<link rel="preload" href="{BASE}/f/{f}" as="font" type="font/woff2" crossorigin>\n' for f in (("ultra-latin-400-normal.woff2", "crimson-pro-latin-wght-normal.woff2") if V8 else ("literata-roman-400-700.woff2", "bricolage-500-800.woff2")))
     prefetch = f'<link rel="prefetch" href="{BASE}/{nxt}">\n' if (nxt and NEXT_NOQUIET(nxt) and not quiet) else ""
     page = ("<!DOCTYPE html>\n<html lang=\"en\"" + (f' data-next="{BASE}/{stub}"' if stub else "") + ">\n<head>\n<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n" + head +
@@ -998,7 +999,7 @@ def core_chapter(d):
     elif quiet:
         bar = f'<p class="findhelp"><a href="{BASE}/when-weighing-stops">{ST["find_help_bar"]}</a></p>'
     pw = f'<main id="text" class="cw">{bar}' + core_opener(c, d["title_h"], m["question"], d["mins"]) + (
-        f'<section class="short" aria-label="The short answer"><p class="lab">The short answer</p><p>{inline(m["short"])}</p></section>\n'
+        f'<section class="short{" ini" if (V8 and not quiet and re.match(r"[A-Za-z]", _plain_text(inline(m["short"])))) else ""}" aria-label="The short answer"><p class="lab">The short answer</p><p>{inline(m["short"])}</p></section>\n'
         f'<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{core_moments(slug, d["body_html"])}</article>{d["src_html"]}{d["nxt"]}{d["end"]}</main>')
     kind = "crisis" if crisis else ("quiet" if quiet else ("kit" if slug == "field-card" else "chapter"))
     nx = ORDER[ORDER.index(slug) + 1] if ORDER.index(slug) + 1 < len(ORDER) else None
@@ -1194,7 +1195,7 @@ CORE_JS = ((CORE_DIR / "core.js").read_text().replace("__DIAL__", json.dumps(DIA
 HEAD_JS = (CORE_DIR / "head.js").read_text() if CORE else ""
 HEAD_STUB_JS = (CORE_DIR / "head-stub.js").read_text() if CORE else ""
 _GRAIN = _grain() if CORE else ""
-CSS_MIN = _min_css(CORE_CSS.replace("GRAIN_URL", _GRAIN)) if CORE else ""
+CSS_MIN = _min_css((CORE_CSS + ((ROOT / "design/scale-v8/book/v8.css").read_text() if V8 else "")).replace("GRAIN_URL", _GRAIN).replace("V8F/", BASE + "/f/")) if CORE else ""
 JS_MIN = _min_js(CORE_JS) if CORE else ""
 import hashlib as _hl
 ASSET_V = _hl.sha1((CSS_MIN + JS_MIN).encode()).hexdigest()[:8]
@@ -1219,6 +1220,11 @@ def main():
     if CORE:
         (OUT / "f" / "core.css").write_text(CSS_MIN)
         (OUT / "f" / "core.js").write_text(JS_MIN)
+    if V8:
+        for ff in ("ultra-latin-400-normal.woff2", "crimson-pro-latin-wght-normal.woff2", "crimson-pro-latin-wght-italic.woff2", "unifrakturmaguntia-latin-400-normal.woff2"):
+            (OUT / "f" / ff).write_bytes((ROOT / "design/scale-v8/fonts" / ff).read_bytes())
+        for tx in ("tex-paper.webp", "tex-paper-night.webp"):
+            (OUT / "f" / tx).write_bytes((ROOT / "design/scale-v8/assets/comp" / tx).read_bytes())
     for ff in (["literata-roman-400-700.woff2", "bricolage-500-800.woff2"] if CORE else FONT_FILES):
         (OUT / "f" / ff).write_bytes((ROOT / "tools/fonts/web-scale" / ff).read_bytes())
     S.write(OUT / "index.html", index_html())
