@@ -200,7 +200,7 @@ footer .credits{font-size:.95rem;color:var(--ink2)}
 @media print{footer .mark{display:none}}
 
 /* pressed-type opener: set in a metal stick, inked, pressed (chapter pages with motion only; the title is plain and visible without it) */
-.imp{position:relative;--opfs:clamp(2.2rem,10.2vw,3.4rem)}
+.imp{position:relative;--opfs:clamp(2.2rem,10.2vw,3.4rem);clip-path:inset(-30px 0 -40px -30px)}
 .imp .o-title{font-size:var(--opfs);position:relative;z-index:1}
 @media (prefers-reduced-motion:no-preference){html.js:not([data-discreet]) body:not([data-quiet]) .imp:not(.done) .o-title{opacity:0;animation:orev .01s 3s forwards}}
 @keyframes orev{to{opacity:1}}

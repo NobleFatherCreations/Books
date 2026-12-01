@@ -339,7 +339,7 @@ await guard('layout', async () => {
   for (const w of [360, 390, 430, 1440]) {
     const ctx = await mk(w < 700 ? { viewport: { width: w, height: 800 } } : { viewport: { width: w, height: 900 }, isMobile: false, hasTouch: false, deviceScaleFactor: 1 });
     for (const k of Object.keys(PAGES)) {
-      const p = await open(ctx, U(k), 150);
+      const p = await open(ctx, U(k), 2400);   // v8: long enough for the title animation to finish (a parked roller once caused a sideways scroll)
       const r = await p.evaluate(async () => { const sw = document.documentElement.scrollWidth; const wide = [...document.querySelectorAll('body *')].filter(e => { const b = e.getBoundingClientRect(); return b.right > innerWidth + 1 && b.width > 0 && !e.closest('.tbl,.sheet,#nf-chrome,svg,[hidden]') && getComputedStyle(e).position !== 'fixed'; }).slice(0, 2).map(e => e.tagName + '.' + e.className); return { over: sw > innerWidth + 1, wide }; });
       if (r.over) probs.push(`${k}@${w} ${JSON.stringify(r.wide)}`);
       if (w === 390) {
