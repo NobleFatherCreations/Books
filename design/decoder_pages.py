@@ -106,6 +106,9 @@ a{color:inherit;text-decoration-color:var(--fg-3);text-underline-offset:.2em}a:h
 h1{font:800 clamp(2rem,1.3rem + 3.2vw,3.25rem)/1.04 var(--sign);letter-spacing:-.025em;margin:0}
 h2{font:800 1.375rem/1.2 var(--sign);letter-spacing:-.01em;margin:0 0 12px}
 .sub{color:var(--fg-2);margin:8px 0 0;font-size:1.1875rem;line-height:1.5}
+.credit{margin:16px 0 0;padding:8px 0 8px 16px;border-left:3px solid var(--lc);font-size:1rem;line-height:1.5;max-width:60ch}
+.credit b{display:block;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-2);margin-bottom:2px}
+.credit a{white-space:nowrap}
 .onl{font:700 .9375rem/1.4 var(--sign);color:var(--fg-2);margin:16px 0 32px}
 .warn{margin:0 0 32px;background:var(--panel);border-radius:14px;overflow:hidden}.warn h2{display:flex;gap:8px;align-items:center;margin:0;padding:10px 16px;background:var(--amber-fill);color:var(--amber-fill-ink);font-size:1rem}
 .warn .body{padding:16px}.warn p{margin:0 0 12px}.warn p:last-child{margin:0}
@@ -179,7 +182,7 @@ def frame(title, desc, url, ld, body, house, beacon, extra_head=""):
             "%s\n"
             "<footer class=\"foot\"><p>A reading aid, not a diagnosis, a legal opinion or therapy. If you are in danger, contact emergency services. "
             "Press Escape twice, or the green Leave button, to leave this site quickly.</p><p class=\"lic\">" + LICENSE + "</p>"
-            "<nav aria-label=\"More\"><a href=\"/playbook\">Open the Pattern Decoder</a><a href=\"/playbook/tactics\">Every tactic</a><a href=\"/playbook/patterns\">Patterns</a>"
+            "<nav aria-label=\"More\"><a href=\"/playbook\">Open the Pattern Decoder</a><a href=\"/playbook/tactics\">Every tactic</a><a href=\"/playbook/patterns\">Patterns</a><a href=\"/playbook/sources\">Sources</a>"
             "<a href=\"/playbook#/safety\">Use this safely</a><a href=\"/\">Noble Father Creations</a></nav></footer>\n"
             "%s\n%s\n%s\n</body>\n</html>\n") % (
         esc(title), esc(desc), url, esc(title), esc(desc), url, extra_head, CSS_FINAL, json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
@@ -239,6 +242,7 @@ def tactic_page(e, l, si, by, line_of, house, beacon):
         '<main class="view" data-g="%s"><article aria-labelledby="h">' % l["k"] +
         '<nav class="crumbs" aria-label="You are here"><a href="/playbook">Pattern Decoder</a> \u203a <a href="/playbook/line-%s">%s</a></nav>' % (l["k"], esc(l["label"])) +
         '<header><div class="sign">%s<div><h1 id="h">%s</h1>%s</div></div>' % (bullet(l), H(n), '<p class="sub">%s</p>' % H(e["sub"]) if e["sub"] else "") +
+        '<p class="credit"><b>Source</b>%s <a href="/playbook/sources">All sources</a></p>' % H(e["cr"]["t"]) +
         '<p class="onl">Station %d of %d on the %s line.</p><p class="meta"><span>Code %s</span>%s</p></header>' % (si + 1, len(order), esc(l["label"]), code(l, si + 1),
             "".join("<span>%s</span>" % x for x in (["Stage: " + esc(e["std"]["stage"]), "Standard tactic " + esc(e["std"]["t"])] if e.get("std", {}).get("t") else (["Pattern"] if pt else [])))) +
         ('<section class="warn" role="note" aria-labelledby="w"><h2 id="w"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>Safety first</h2><div class="body">%s</div></section>' % prose(f["safety_note"]) if e["sens"] else "") +
@@ -347,6 +351,30 @@ def patterns_page(by, line_of, house, beacon):
     return frame(title, desc, url, ld, body, house, beacon)
 
 
+def sources_page(by, line_of, house, beacon):
+    """Every tactic's source credit on one page (owner rule 2026-12-06: credit every originator where readers see the term)."""
+    url = SITE + "/sources"
+    title = "Sources and Credits for Every Tactic \u00b7 Pattern Decoder"
+    desc = "Who coined each term, which research each tactic draws on, and where a plain-language name was made for this guide."
+    groups = [("coined", "Terms coined by a named person or work", "The name itself comes from this person or work."),
+              ("framework", "Items in a published framework", "The tactic is a named part of a published list, such as Biderman's Chart of Coercion or Lifton's eight themes."),
+              ("concept", "Concepts from published research", "The idea comes from this research, though the guide may use its own name for it."),
+              ("origin", "Popular terms with a known history", "No single person coined these. The credit gives the documented history of the term."),
+              ("related", "Names made for this guide", "These plain-language names were written for the Pattern Decoder. The credit points to the closest published research. It does not claim that person used this name.")]
+    ents = sorted(by.values(), key=lambda e: e["n"].lower())
+    body = ('<main class="view"><nav class="crumbs" aria-label="You are here"><a href="/playbook">Pattern Decoder</a></nav><h1>Sources and credits</h1>'
+            '<p class="lede">Every tactic in the Pattern Decoder credits its source right under its name. This page lists all %d in one place. '
+            'Each credit was checked against published sources in December 2026. If you know of an earlier or better source for any of them, '
+            'please say so and it will be corrected.</p>' % len(ents) +
+            "".join('<section class="blk"><h2>%s</h2><p>%s</p><div class="rows">%s</div></section>' % (h, d, "".join(
+                '<a class="row" href="/playbook/%s" data-g="%s">%s<span><b>%s</b><small>%s</small></span></a>' % (
+                    e["s"], e["g"], bullet(line_of[e["g"]], "sm"), H(e["n"]), H(e["cr"]["t"]))
+                for e in ents if e["cr"]["k"] == k)) for k, h, d in groups) + "</main>")
+    ld = {"@context": "https://schema.org", "@graph": [term_set(), {
+        "@type": "CollectionPage", "@id": url, "url": url, "name": title, "description": desc, "isPartOf": {"@id": SITE + "#set"}}]}
+    return frame(title, desc, url, ld, body, house, beacon)
+
+
 def crawl_links(lines, count):
     """Links for crawlers that do not run scripts, placed in the app's <noscript>."""
     return ('<nav aria-label="Every tactic" style="max-width:44rem;margin:0 auto;padding:24px 16px">'
@@ -402,7 +430,8 @@ def write_site(out_dir, app_html, entries, lines, house, beacon, logo_data_uri, 
         fh.write(llms_txt(lines, nsingle).replace("## The ten lines", "- [Patterns](%s/patterns): Gaslighting, DARVO, FOG and other famous names, each broken into the single tactics it is made of\n\n## The ten lines" % SITE, 1))
     pages = {"index.html": app_html,
              "tactics.html": index_page(lines, by, nsingle, house, beacon),
-             "patterns.html": patterns_page(by, line_of, house, beacon)}
+             "patterns.html": patterns_page(by, line_of, house, beacon),
+             "sources.html": sources_page(by, line_of, house, beacon)}
     for l in lines:
         pages["line-%s.html" % l["k"]] = line_page(l, by, house, beacon)
         for si, n in enumerate(l["order"]):
@@ -411,7 +440,7 @@ def write_site(out_dir, app_html, entries, lines, house, beacon, logo_data_uri, 
     for name, text in pages.items():
         with open(os.path.join(out_dir, name), "w", encoding="utf-8") as fh:
             fh.write(text)
-    urls = [SITE, SITE + "/tactics", SITE + "/patterns"] + [SITE + "/line-" + l["k"] for l in lines] + [SITE + "/" + by[n]["s"] for l in lines for n in l["order"]]
+    urls = [SITE, SITE + "/tactics", SITE + "/patterns", SITE + "/sources"] + [SITE + "/line-" + l["k"] for l in lines] + [SITE + "/" + by[n]["s"] for l in lines for n in l["order"]]
     with open(os.path.join(out_dir, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                  "".join("  <url><loc>%s</loc><lastmod>%s</lastmod></url>\n" % (u, date) for u in urls) + "</urlset>\n")

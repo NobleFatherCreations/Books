@@ -32,9 +32,10 @@ import decoder_v20  # noqa: E402  (standard list of 335, v20)
 _spec = importlib.util.spec_from_file_location("v10", os.path.join(HERE, "build-decoder-v10.py"))
 v10 = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(v10)
 
-VERSION = "v20"
-DATE = "2026-11-09"
+VERSION = "v21"
+DATE = "2026-12-06"
 UPDATES = [
+    "<strong>Every tactic credits its source (v21).</strong> Right under each tactic's name you now see where it comes from: who coined the term, which published research or framework it draws on, or, where the name was written for this guide, the closest research behind it. All the credits are listed together on a new Sources page. Each one was checked against published sources.",
     "<strong>The standard list (v20).</strong> The guide now holds 335 single tactics, one entry for each distinct move, with 110 new ones added. Where two entries described the same move they are now one, under its standard name, and every old name still finds it in search and at its old address. Gaslighting, DARVO, FOG, Trauma Bonding and the other big names are now marked as patterns, each showing the single tactics it is made of, and they keep their pages. Every tactic now shows its stage (Idealize to Replace) and its standard number, and lists the chapters in the books where it comes up.",
     "<strong>One scroll, no map (v19).</strong> Each tactic is now one page you scroll down, with a slim index at the top that jumps to its four parts: Is this it?, Understand, What to do and Go deeper. The four tabs, the step bar and the swipe are gone. The map of dots and lines is gone too: Browse lists the ten lines and every tactic in plain rows, and search sits on the first page. Colour is quieter to begin with (Vivid is in Settings), the top and bottom bars are frosted so the page slides under them, and the bottom bar slides away while you read down and returns when you scroll up.",
     "<strong>More room to read on a phone (v18).</strong> While you read down a tactic, only the slim step bar stays at the bottom of the screen; scroll up and the four buttons and Back to top come back. Share and Print now sit under More, two look-alikes compare one above the other on a phone, the daytime look uses the same warm gold as the night one, and a stray quote mark in a few comparisons is fixed.",
@@ -350,6 +351,7 @@ def main():
     if a.draft: a.out = os.path.join(ROOT, "instruments", "playbook", "_undeployed", "v15", "draft.html")
     entries, by, recipes, aliases, narrow, feelings, feeling_groups, stop, common = assemble()
     entries, by, recipes, aliases, narrow, common, redirects = decoder_v20.transform(entries, recipes, aliases, narrow, common)
+    decoder_v20.attach_credits(entries)  # gate: stops the build if any tactic lacks a source credit
     nsingle = sum(1 for e in entries if "pt" not in e)
     pages.BOOKREFS = decoder_v20.book_mentions(redirects)
 
@@ -370,7 +372,7 @@ def main():
     idx = []
     for i, e in enumerate(entries):
         idx.append({"n": e["n"], "s": e["s"], "g": e["g"], "w": e["w"], "sub": e["sub"], "kw": e["kw"], "sens": e["sens"],
-                    "abs": e["abs"], "rel": e["rel"], "pop": e["pop"], "kind": e["kind"], "p": pos[e["n"]],
+                    "abs": e["abs"], "rel": e["rel"], "pop": e["pop"], "kind": e["kind"], "p": pos[e["n"]], "cr": e["cr"]["t"],
                     "f": {f: e["f"][f] for f in INDEX_FIELDS}})
     full = {l["k"]: {e["n"]: {f: v for f, v in e["f"].items() if f not in INDEX_FIELDS} for e in entries if e["g"] == l["k"]}
             for l in lines}
@@ -429,7 +431,7 @@ def main():
         bad += [e["n"] for e in entries if e["s"] + ".html" not in written]
         with open(os.path.join(site, "_redirects"), "w", encoding="utf-8") as fh:
             fh.write(decoder_v20.redirects_file(redirects))
-        if bad or len(urls) != len(entries) + len(lines) + 3:
+        if bad or len(urls) != len(entries) + len(lines) + 4:   # + home, tactics, patterns, sources
             print("PLAIN PAGES FAILED:", bad[:10], len(urls)); sys.exit(1)
         print(f"plain pages: {len(written) - 1} written ({len(entries)} tactics, {len(lines)} lines, 1 index), sitemap {len(urls)} addresses")
     print("pre-compile gate: all", len(entries), "entries checked and read back from the page, byte for byte")

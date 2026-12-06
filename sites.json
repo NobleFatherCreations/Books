@@ -134,8 +134,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v20",
+      "version": "v21",
       "changelog": [
+        {
+          "date": "2026-12-06",
+          "version": "v21",
+          "summary": "Every tactic and pattern (367) credits its source under its name: coined terms name the person or work (Perspecticide: Evan Stark, Coercive Control, 2007; developed by Lisa A. Fontes, Invisible Chains, 2015), framework items name the framework, concepts name the research, popular terms give their documented origin, and the guide's own names point to the closest research without claiming coinage. New /playbook/sources page lists all 367. Register content/decoder-v20/attributions.tsv; the build refuses to ship a tactic with no credit; audit scripts/decoder-attribution-audit.py."
+        },
         {
           "date": "2026-11-09",
           "version": "v20",

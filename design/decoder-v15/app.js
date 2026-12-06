@@ -360,6 +360,7 @@ function viewStation(e,stepArg){
   return gloss('<article class="view station" data-g="'+e.g+'" aria-labelledby="st-h">'+
     '<div class="printhead" aria-hidden="true"><b>Pattern Decoder</b><span>'+bullet(l)+emblem(l)+esc(lineName(l))+' · Station '+(si+1)+' of '+l.order.length+'</span></div>'+
     '<header class="sname"><div class="sign">'+bullet(l,"lg")+'<div><h1 class="h-st" id="st-h" tabindex="-1">'+H(e.n)+'</h1>'+(e.sub?'<p class="sub">'+H(e.sub)+'</p>':'')+'</div></div>'+
+      (e.cr?'<p class="credit"><b>Source</b>'+H(e.cr)+' <a href="/playbook/sources">All sources</a></p>':'')+
       '<p class="onl">On the <a href="'+lnH(l)+'">'+esc(lineName(l))+'</a>'+plate(l,si+1)+'</p>'+
       (HID.has(e.g)?'<p class="restnote">You have rested this line. <button class="linkbtn" type="button" data-unhide="'+e.g+'">Show the line</button></p>':'')+
       '</header>'+
