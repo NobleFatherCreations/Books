@@ -268,3 +268,4 @@ footer .credits{font-size:.95rem;color:var(--ink2)}
 @media (forced-colors:active){.path>li.interlude:nth-child(5) .il-n::before{color:CanvasText}.path>li.interlude:nth-child(5)>details>summary::before{display:none}}
 @media print{.path>li.interlude:nth-child(5) .il-n::before,.path>li.interlude:nth-child(5)>details>summary::before{display:none}.path>li.interlude:nth-child(5)>details>summary{padding-top:0}}
 [data-discreet] .path>li.interlude:nth-child(5) .il-n::before,[data-discreet] .path>li.interlude:nth-child(5)>details>summary::before{display:none}[data-discreet] .path>li.interlude:nth-child(5)>details>summary{padding-top:0}
+.path>li.interlude:nth-child(5) .il-v{width:max-content}
