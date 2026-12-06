@@ -1,35 +1,35 @@
 {
-  "_note": "Lens slips. Each entry is a pair of EXISTING strings (plain text, exactly as printed in the book) that the builder must find, verbatim, as one quiz item (a quoted line, then the book's own plain translation). The builder wraps those two strings and writes no prose of its own; if a pair is missing or appears twice the build fails. Source lines and the audit are in content/scale-v2/review/LENS-SLIP-AUDIT.md.",
-  "slips": [
-    {
-      "slug": "power-changes-the-meaning",
-      "src": "04-iv-b.md:218",
-      "said": "Your manager: “Totally up to you whether you come to the Saturday training.”",
-      "says": "A request on paper, an instruction in practice, if skipping it would show on your review."
-    },
-    {
-      "slug": "a-boundary-or-a-rule",
-      "src": "01-i-b.md:377",
-      "said": "“My boundary is that you don’t talk to your ex.”",
-      "says": "A rule in a boundary’s clothes. The honest version is a feeling and a request: “It bothers me how much you two talk. Can we talk about it?” If nothing changes, the boundary is about you: “I can’t stay in a relationship where that’s happening.” Then the choice to stay is yours, and so is the choice to leave."
-    },
-    {
-      "slug": "repair-and-apologys-counterfeit",
-      "src": "04-iv-a.md:372",
-      "said": "“I’m sorry you took it that way.”",
-      "says": "The accusation. It apologises for your perception."
-    },
-    {
-      "slug": "the-vocabulary-as-a-weapon",
-      "src": "05-v.md:229",
-      "said": "“I need to protect my peace.”",
-      "says": "“I don’t want to talk about money tonight. Can we do Saturday morning?”"
-    },
-    {
-      "slug": "difference-is-not-malice",
-      "src": "04-iv-b.md:339",
-      "said": "“In my family, partners don’t see friends without asking first.”",
-      "says": "A rule about your life. Difference describes their own behaviour. A rule governs yours. A boundary or a rule sorts it."
-    }
-  ]
+ "_note": "Lens slips. Each entry is a pair of EXISTING strings (plain text, exactly as printed in the book) that the builder must find, verbatim, as one quiz item (a quoted line, then the book's own plain translation). The builder wraps those two strings and writes no prose of its own; if a pair is missing or appears twice the build fails. Source lines and the audit are in content/scale-v2/review/LENS-SLIP-AUDIT.md.",
+ "slips": [
+  {
+   "slug": "power-changes-the-meaning",
+   "src": "04-iv-b.md:218",
+   "said": "Your manager: “Totally up to you whether you come to the Saturday training.”",
+   "says": "It’s a request on paper and an instruction in practice, if skipping it would show on your review."
+  },
+  {
+   "slug": "a-boundary-or-a-rule",
+   "src": "01-i-b.md:377",
+   "said": "“My boundary is that you don’t talk to your ex.”",
+   "says": "That’s a rule in a boundary’s clothes. The honest version is a feeling and a request: “It bothers me how much you two talk. Can we talk about it?” If nothing changes, the boundary is about you: “I can’t stay in a relationship where that’s happening.” Then the choice to stay is yours, and so is the choice to leave."
+  },
+  {
+   "slug": "repair-and-apologys-counterfeit",
+   "src": "04-iv-a.md:372",
+   "said": "“I’m sorry you took it that way.”",
+   "says": "That’s the accusation. It apologises for your perception."
+  },
+  {
+   "slug": "the-vocabulary-as-a-weapon",
+   "src": "05-v.md:229",
+   "said": "“I need to protect my peace.”",
+   "says": "“I don’t want to talk about money tonight. Can we do Saturday morning?”"
+  },
+  {
+   "slug": "difference-is-not-malice",
+   "src": "04-iv-b.md:339",
+   "said": "“In my family, partners don’t see friends without asking first.”",
+   "says": "That’s a rule about your life. Difference describes their own behaviour. A rule governs yours. A boundary or a rule sorts it."
+  }
+ ]
 }

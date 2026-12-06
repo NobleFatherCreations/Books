@@ -604,7 +604,7 @@ def page(slug, ch, pos):
             '<button type="button" data-mode="full" aria-pressed="true">Full read</button><button type="button" data-mode="steps" aria-pressed="false">Just the steps</button></div>'
             f'<button class="disc" type="button" data-discreet aria-pressed="false">Discreet mode</button></div>{otp}</div></div></div>\n'
             f'<main id="text">{callnow}' + (f'<p class="findhelp"><a href="/longafter/find-help">Find help where you live</a></p>' if slug == "when-weighing-stops" else "") + f'<section class="short" aria-label="The short answer"><p class="lab">The short answer</p>'
-            f'<p>{(inline(m["short"]))}</p></section>\n<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{v8_ini(body_html, quiet)}</article>{src_html}{nxt}{end}</main>')
+            f'<p>{(inline(m["short"]))}</p></section>\n<p class="notice">{BOOK["notice_short"]} <a href="{BASE}/how-to-use-this-book">Full notice</a>.</p>\n<article>{v8_ini(body_html, False)}</article>{src_html}{nxt}{end}</main>')
     return frame(title=title, desc=desc, url=url, ld={"@context": "https://schema.org", "@graph": graph}, body=body, part=c["part"])
 
 
@@ -1265,7 +1265,7 @@ def v8_scene(body):
     pairs = re.findall(r"<li><details><summary>(.*?)</summary><p>(.*?)</p></details></li>", body, re.S)
     by = {}
     for said, says in pairs:
-        w = re.match(r"\s*([A-Za-z]+)", _plain_text(says))
+        w = re.match(r"\s*(?:(?:That|It)(?:\u2019s|'s| is) (?:an? )?)?([A-Za-z]+)", _plain_text(says))
         if w and w.group(1).lower() in POS and "notches" not in said and w.group(1).lower() not in by:
             by[w.group(1).lower()] = (_plain_text(said), _plain_text(says))
     assert len(by) == 7, f"gradient scene: expected 7 position answers, found {sorted(by)}"
