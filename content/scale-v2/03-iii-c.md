@@ -20,7 +20,7 @@ Try it. Pick one shared memory that you and someone else tell differently and wr
 
 Memory doesn't keep a recording. It keeps pieces, and rebuilds the event each time you recall it, filling the gaps with what you expected and what you've learned since. Two honest people at the same dinner routinely leave with different dinners. What happens after the disagreement is where the information is.
 
-In 1932 the psychologist Frederic Bartlett had people retell stories and pass them along. Details fell out, and the stories bent towards what the tellers already knew, settling into more familiar shapes. He concluded that remembering is rebuilding. Each recall puts the event back together from parts.
+In 1932 the psychologist Frederic Bartlett had people retell stories and pass them along. Details fell out, and the stories bent towards what the tellers already knew. They settled into more familiar shapes. He concluded that remembering is rebuilding. Each recall puts the event back together from parts.
 
 In 1974 Elizabeth Loftus and John Palmer showed students a film of a car crash, then asked how fast the cars were going when they "hit" or "smashed into" each other. A week later, 32% of the "smashed" group said they'd seen broken glass, against 14% of the "hit" group. The film had no broken glass in it.
 
@@ -35,13 +35,13 @@ So you misremember, they misremember too, and how sure either of you feels settl
 ::: compare Two witnesses, or a witness and a prosecutor
 | | Honest disagreement | Gaslighting |
 |---|---|---|
-| How often | Now and then | A pattern, often getting more frequent |
-| Which way the errors fall | Both ways. Sometimes you're right, sometimes they are | Always their way |
-| What it's about | Details: the day, the exact words, who went first | Whether it happened at all, usually about things that matter |
-| What gets attacked | The memory: "I think it was Friday" | The rememberer: "You always invent things. You need help." |
+| How often | It happens now and then | It's a pattern, and it often gets more frequent |
+| Which way the errors fall | Both ways. Sometimes you're right, sometimes they are | The errors always go their way |
+| What it's about | It's about details: the day, the exact words, who went first | It's about whether it happened at all, usually on things that matter |
+| What gets attacked | They question the memory: "I think it was Friday" | They attack you: "You always invent things. You need help." |
 | Curiosity | They want to hear how you remember it | They want your version withdrawn |
-| Records | Welcome: "Let's look at the texts" | Attacked: "Why are you keeping notes? That's sick." Or they go missing |
-| Afterwards | A shrug, a laugh, sometimes "fair, you're right" | You feel less sure of yourself, and you apologise |
+| Records | They welcome them: "Let's look at the texts" | They attack them: "Why are you keeping notes? That's sick." Or the records go missing |
+| Afterwards | They shrug or laugh, and sometimes say "fair, you're right" | You feel less sure of yourself, and you apologise |
 :::
 
 Three rows do most of the work.
@@ -68,7 +68,7 @@ If reflexive self-doubt has outlasted the person who planted it, the Decoder cal
 
 ## Write it down the same day
 
-Memory rebuilds. Paper doesn't. The cheapest protection against honest drift and against gaslighting is the same: a note made the same day. The date, what was said in the closest words you can manage, who was there, and what happened next.
+Memory rebuilds. Paper doesn't. The cheapest protection against honest drift and against gaslighting is the same: a note made the same day. Write down the date, what was said in the closest words you can manage, who was there, and what happened next.
 
 A record helps whichever way it turns out. If you've been misremembering, it shows you, privately. If you haven't, it holds steady on the evenings when your confidence doesn't. Keep it somewhere nobody else can reach, because a record found by the wrong person can cost you more than it protects.
 
@@ -89,7 +89,7 @@ They've had this argument about the mustard sofa dozens of times.
 
 "Fine," Nina says. "Three lines each, written down. Then we compare."
 
-They read them out. Same store. Same price. Same word.
+They read them out. It was the same store, the same price and the same word.
 
 "So we agree on everything," Kwame says, "except whose mouth 'brave' came out of."
 
@@ -111,17 +111,17 @@ Kwame screenshots the email for future use.
 Before you tap, decide which side of the table each one sits on.
 
 ::: sort
-- "I thought we said Saturday, not Sunday. Let me check." || Honest. It's a detail, and a check is offered.
+- "I thought we said Saturday, not Sunday. Let me check." || That's honest. It's a detail, and a check is offered.
 - "That never happened. You dream things up and then believe them." || This attacks the rememberer. A memory claim would have stopped after the first sentence.
-- "We remember it differently. I'm honestly not sure who's right." || Honest, and rarer than it should be.
+- "We remember it differently. I'm honestly not sure who's right." || That's honest, and rarer than it should be.
 - You're on round three of who agreed to host Christmas, and the volume is going up. What do you ask yourself? || Are we arguing about what happened, or about which of us is the problem?
-- "Why do you have screenshots of our arguments? Normal people don't do that." || The record under attack, if it comes with a refusal to look at what's in them. Notice the subject has moved from what was said to what's wrong with you.
+- "Why do you have screenshots of our arguments? Normal people don't do that." || That's the record under attack, if it comes with a refusal to look at what's in them. Notice the subject has moved from what was said to what's wrong with you.
 - "Even your mother says your memory's terrible." || Was your mother there? If not, that's a second witness to nothing. The Decoder calls it [triangulation](/playbook/triangulation).
 :::
 
 ## If you're the one saying "that never happened"
 
-Run the same table on yourself. Do your corrections always land your way? When they bring up an old text, are you curious or annoyed? When did you last say "fair, you're right"? People who would never set out to gaslight anyone can still slide into winning every memory argument by being louder and surer. That usually comes from not wanting to be the one who got it wrong, an ordinary fear and a habit you can change. [Am I the one doing it?](ch:am-i-the-one-doing-it) has the full mirror.
+Run the same table on yourself. Do your corrections always land your way? When they bring up an old text, are you curious or annoyed? When did you last say "fair, you're right"? People who would never set out to gaslight anyone can still slide into winning every memory argument by being louder and surer. That usually comes from not wanting to be the one who got it wrong. It's an ordinary fear, and a habit you can change. [Am I the one doing it?](ch:am-i-the-one-doing-it) has the full mirror.
 
 ## When the record was the problem
 
@@ -169,7 +169,7 @@ Almost nobody screenshots the bit where they were wrong. And if a cropped messag
 
 A screenshot is a photograph of a conversation, taken by someone who was in it, cropped by the same person, and sent to someone they'd like on their side. Every step is a choice, and the picture can still be completely genuine. A real screenshot misleads you at the edges.
 
-Of what's inside the frame, a genuine one is a record, the top rung in [What is evidence](ch:what-is-evidence): proof of a fragment, so ask for the rest.
+Of what's inside the frame, a genuine one is a record, the top rung in [What is evidence](ch:what-is-evidence): it's proof of a fragment, so ask for the rest.
 
 ## One conversation, cropped three ways
 
@@ -194,7 +194,7 @@ Now crop it.
 
 **Crop three: line 10 alone.** "wow ok. you're unbelievable", with Dex's name at the top. Posted in a group chat, it's all anyone needs to decide Dex is a bully.
 
-Every crop is genuine. Nobody edited a pixel, and each produces a different verdict that would feel to its reader like seeing the evidence first-hand. Whether Dex paid the forty has its answer in a banking app. Nobody screenshotted that.
+Every crop is genuine. Nobody edited a pixel. Each one produces a different verdict, and to its reader that verdict would feel like seeing the evidence first-hand. Whether Dex paid the forty has its answer in a banking app. Nobody screenshotted that.
 
 ::: ask
 Ask yourself: if this were my screenshot, what would I want shown above and below it?
@@ -204,13 +204,13 @@ Ask yourself: if this were my screenshot, what would I want shown above and belo
 
 Picture a screenshot as a photo under glass, with four edges, held in somebody's hand.
 
-**The top edge: what came before.** The message that provoked the reply, the joke it was answering. A screenshot that starts mid-conversation started there for a reason.
+**The top edge: what came before.** It's the message that provoked the reply, or the joke it was answering. A screenshot that starts mid-conversation started there for a reason.
 
-**The bottom edge: what came after.** The "😂 joking", the "sorry, that came out wrong". A screenshot that ends on the worst line was ended there by someone.
+**The bottom edge: what came after.** It's the "😂 joking" or the "sorry, that came out wrong". A screenshot that ends on the worst line was ended there by someone.
 
-**The sides: everything that happened somewhere else.** The phone call between two messages, the talk in the kitchen, the voice note. A four-hour gap between two messages can hold the whole argument.
+**The sides: everything that happened somewhere else.** It's the phone call between two messages, the talk in the kitchen or the voice note. A four-hour gap between two messages can hold the whole argument.
 
-**The glass: whether it was altered.** Messages can be deleted from the middle, names swapped, whole threads invented, and fake-chat generators take no skill. The Pattern Decoder covers [forged screenshots and edited evidence](/playbook/forged-screenshots-edited-evidence).
+**The glass: whether it was altered.** Messages can be deleted from the middle, names can be swapped, whole threads can be invented, and fake-chat generators take no skill. The Pattern Decoder covers [forged screenshots and edited evidence](/playbook/forged-screenshots-edited-evidence).
 
 **The hand: who chose this slice, and why.** Someone picked these lines, at this moment, for you. Ask what they want you to do once you've read them. Words brought out later, stripped of where they came from, are [context collapse](/playbook/context-collapse). Crops sent round to turn people against someone are a [smear campaign](/playbook/smear-campaigns).
 
@@ -240,7 +240,7 @@ In a relationship it sounds like "you could have faked that", said about a text 
 
 ## The frame check
 
-Name the four edges and the hand from memory, then check against the list, which works for the next screenshot, recording or video someone hands you.
+Name the four edges and the hand from memory, then check against the list. It works for the next screenshot, recording or video someone hands you.
 
 ::: check
 ☐ Top edge: what came before the first line?
@@ -306,7 +306,7 @@ You can't stop hearing about people secondhand, and you wouldn't want to. A seco
 
 ## The telephone game, played at a barbecue
 
-At a friend's barbecue, Tamsin asks her partner Idris to drive them home. He says, "No, I'm not doing the drive again tonight. I've done the last four. Let's get a taxi." She laughs and books one. Twenty seconds. Now watch it travel.
+At a friend's barbecue, Tamsin asks her partner Idris to drive them home. He says, "No, I'm not doing the drive again tonight. I've done the last four. Let's get a taxi." She laughs and books one. That took twenty seconds. Now watch it travel.
 
 **Hop one.** Pippa walked up just in time to hear "No, I'm not doing the drive again tonight." She tells Gethin: "Idris refused to drive Tamsin home. He was really cold about it."
 
@@ -326,7 +326,7 @@ Ask yourself: who actually saw this, and what do they want me to do with it?
 
 ## What happens to a story in transit
 
-Five things, all done by honest people.
+Five things happen, and honest people do all of them.
 
 - **Compression.** Six months becomes four sentences, and the sentences are the peaks.
 - **Context stripping.** What came before is gone, especially if the teller contributed to it.
@@ -338,7 +338,7 @@ Audience shaping also changes the teller. In 2005, Gerald Echterhoff, Tory Higgi
 
 ## Told to you, or shaped for you
 
-Some signs that a story is being positioned for you:
+Here are some signs that a story is being positioned for you:
 
 - It arrives with the conclusion already attached, and the conclusion matters more to the teller than the events.
 - Asking for specifics gets you more *adjectives*.
@@ -370,11 +370,11 @@ Believe an account provisionally, in proportion to who saw it and what the telle
 Before you tap, name what happened to the story on the way to you.
 
 ::: sort
-- "She didn't reply for a day" arrived as "she ghosted him." || Adjective substitution. One verb carried a whole verdict in with it.
-- "He shouted at me", with no mention of the hour-long argument before it. || Context stripping. Ask what happened just before.
+- "She didn't reply for a day" arrived as "she ghosted him." || That's adjective substitution. One verb carried a whole verdict in with it.
+- "He shouted at me", with no mention of the hour-long argument before it. || That's context stripping. Ask what happened just before.
 - Your sister calls, already furious, with a story about your best friend's husband. What do you ask yourself first? || Who actually saw this, and what do they want me to do with it?
-- Your friend tells you the story with more outrage and a better ending than he told his mother. || Audience shaping. He knows what you'll find convincing.
-- "I'm only telling you because I care. Don't ask her about it, she'll only lie." || Shaped, and asked not to ask her, which is the strongest sign. The exception is a story about someone being hurt, where secrecy may be about safety.
+- Your friend tells you the story with more outrage and a better ending than he told his mother. || That's audience shaping. He knows what you'll find convincing.
+- "I'm only telling you because I care. Don't ask her about it, she'll only lie." || That's a shaped story, and you're asked not to ask her, which is the strongest sign. The exception is a story about someone being hurt, where secrecy may be about safety.
 :::
 
 ## The questions to ask the messenger
@@ -456,12 +456,12 @@ Sometimes you can judge the act on screen. You can rarely judge the person. Ask 
 
 ## What a clip leaves out
 
-- **What came before.** The provocation, the two hours of context, the running joke, the previous eleven times.
-- **What came after.** The apology, the correction, the conversation that resolved it.
+- **What came before.** You don't see the provocation, the two hours of context, the running joke or the previous eleven times.
+- **What came after.** You don't see the apology, the correction or the conversation that resolved it.
 - **Whether it's representative.** You're watching the most extreme eight seconds of a life, because those are the eight seconds that travel.
 - **Tone.** Text destroys it and video squashes it. Sarcasm, affection and exhaustion all read as [contempt](/playbook/contempt) in low resolution.
-- **Whether it's real.** Editing, sequencing, staging, and now synthesis. The floor under "I saw it with my own eyes" has quietly gone. [Screenshots and what they leave out](ch:screenshots-and-what-they-leave-out) has the checks.
-- **Who chose to show you.** Someone did. They had a reason.
+- **Whether it's real.** It may have been edited, sequenced, staged or, now, synthesised. The floor under "I saw it with my own eyes" has quietly gone. [Screenshots and what they leave out](ch:screenshots-and-what-they-leave-out) has the checks.
+- **Who chose to show you.** Someone did, and they had a reason.
 
 ::: ask
 Ask yourself: could anything before or after these eight seconds change what I'm seeing?
@@ -505,8 +505,8 @@ Even where the act is clear, judge the act. One documented cruelty tells you som
 Before you tap, decide whether context could change each one.
 
 ::: sort
-- A city councillor's recorded vote to close the library. || No. The vote is the vote. Why they cast it is a separate argument.
-- A teenager rolling his eyes at a teacher, captioned "the state of kids today". || Yes. One teenager, eight seconds, picked for being annoying. That's a sample of one, sent to an audience of millions.
+- A city councillor's recorded vote to close the library. || No, context can't change it. The vote is the vote. Why they cast it is a separate argument.
+- A teenager rolling his eyes at a teacher, captioned "the state of kids today". || Yes, it could. It's one teenager and eight seconds, picked for being annoying. That's a sample of one, sent to an audience of millions.
 - A man shouting at a restaurant worker, posted by an account with 900,000 followers. || The shout happened. What it says about him needs what came before. The follower count tells you about the hand holding the camera, not the man.
 - A clip of a stranger has you typing a reply. What do you ask yourself before you post? || Could anything before or after these eight seconds change what I'm seeing?
 - An apology video posted the day after a pile-on. || You can't weigh it from here. Repair shows in what someone does next, off camera.
