@@ -4,7 +4,7 @@ question: Is it safe to test whether someone is controlling me?
 seo: Is it safe to test a controlling partner? Check first
 short: Is it safe to confront a controlling partner? Not always. Naming something or refusing a request adds friction, and a dangerous person may answer it with harm. Run the safety gate: violence or threats, punished refusals, what they control, being cut off from help, physical fear, a child at risk, nowhere safe to go. One yes means don't test.
 ---
-Stop here before you run any test in this part of the book. Read this where nobody can see your screen, and tick the lines in your head. Answer these honestly, and quickly. This is not an exercise in being fair to them. Asking this question first is a sensible way to look after yourself, and nobody has to agree with you for it to count.
+Stop here before you run any test in this part of the book. Read this where nobody can see your screen, and tick the lines in your head. Answer honestly, and quickly. This isn't about being fair to them. Asking this question first is a sensible way to look after yourself, and nobody has to agree with you for it to count.
 
 ::: check The safety gate
 ☐ They have been violent or threatened violence, toward me, a child, a pet, my things, or themselves to control me.
@@ -33,7 +33,7 @@ Not always. Naming a behaviour or refusing a request adds friction, and a contro
 
 ## Why the tests need a gate
 
-The next chapters hold tests to try, each with its own limits, and they are the dial's three tests (freedom, repetition, response) in action. Several add friction on purpose: naming a behaviour, refusing a request, declining to smooth something over.
+The next few chapters hold tests you can try. Each has its own limits, and together they are the dial's three tests (freedom, repetition, response) put to work. Several add friction on purpose: naming a behaviour, refusing a request, declining to smooth something over. Here's why that matters.
 
 With an ordinary person, that friction is informative and cheap.
 
@@ -42,16 +42,16 @@ With a dangerous person, the friction is the danger.
 ::: warn Read this before running any test in this movement
 **You do not need to run a test on someone you already need to get away from.**
 
-Testing is for uncertainty. If you already know, the tests have nothing to add and everything to cost.
+Testing is for when you're unsure. If you already know, the tests have nothing to add and everything to cost.
 :::
 
 ## What each line of the gate is asking
 
 **Violence, or a threat of it.** This includes harm to property, to pets, to children, and threats to hurt themselves used as leverage. If someone has used force or threatened it, provoking a reaction to see what happens is a gamble with your body. Stop here.
 
-**What happened the last time you refused.** Go by what actually happened, not what you imagine. If the honest answer includes rage, punishment or a price that frightened you, the test has already been run and you have the result. [The cost of "no"](ch:the-cost-of-no) describes that test. You don't need to run it again.
+**What happened the last time you refused.** Go by what actually happened, not by what you imagine might happen. If the honest answer includes rage, punishment or a price that frightened you, then the test has already been run, and you have the result. [The cost of "no"](ch:the-cost-of-no) describes that test. You don't need to run it again.
 
-**What they control.** This means your home, your money, your job, your visa or residency status, your access to your children, or your standing in a community you can't easily leave. Dependency turns a small experiment into a large gamble, because someone who holds the things you need can make a refusal very expensive very fast. The Pattern Decoder has pages on [financial control](/playbook/financial-control) and on [legal and administrative threats](/playbook/legal-administrative-threats), such as threats about a visa.
+**What they control.** This means your home, your money, your job, your visa or residency status, your access to your children, or your standing in a community you can't easily leave. When someone holds the things you need, a small experiment becomes a large gamble, because they can make a refusal very expensive very fast. The Pattern Decoder has pages on [financial control](/playbook/financial-control) and on [legal and administrative threats](/playbook/legal-administrative-threats), such as threats about a visa.
 
 Pulling away from a controlling partner can itself be a dangerous time. A study led by the nursing researcher Jacquelyn Campbell, across eleven US cities, compared women killed by a partner with abused women who survived. Separation was linked to higher risk, especially when the partner was controlling. So was an earlier threat with a weapon. This is why domestic abuse services help people plan the leaving itself, and why no test in this book is a substitute for that plan.
 
@@ -59,7 +59,7 @@ Pulling away from a controlling partner can itself be a dangerous time. A study 
 
 **Physical fear.** If the thought of naming something plainly produces physical fear rather than social awkwardness, that fear is the finding. You don't need the test.
 
-**A child.** If a child is at risk, you don't weigh at all. This is a situation where you act on suspicion rather than evidence, and where being wrong is an acceptable cost. Contact the police or the child protection service where you live.
+**A child.** If a child is at risk, you don't weigh at all. You act on suspicion rather than waiting for evidence, and being wrong is a cost worth paying. Contact the police or the child protection service where you live.
 
 **Somewhere to go tonight.** If a test went badly and you would have nowhere safe to go, don't run it until you would.
 
@@ -69,9 +69,9 @@ No. The first rule of this book is that you do not owe anyone certainty before y
 
 ## If the check says stop
 
-Then the tests are suspended, and the work changes from assessment to planning. You haven't failed at weighing, and ticking a line is not you being dramatic.
+Then the tests are put on hold, and the work changes from judging to planning. You haven't failed at weighing, and ticking a line doesn't mean you're being dramatic.
 
-What replaces the tests is practical: telling at least one person outside the situation, understanding your real options for money and housing, knowing what you would need to take, and finding the local organisation whose job this is. This book doesn't do that part. Organisations that specialise in it exist in nearly every country, and most are free.
+What replaces the tests is practical. Tell at least one person outside the situation. Understand your real options for money and housing. Know what you would need to take. Find the local organisation whose job this is. This book doesn't do that part. Organisations that specialise in it exist in nearly every country, and most are free.
 
 ::: pull
 The rule from [This book in the wrong hands](ch:this-book-in-the-wrong-hands) applies here most of all: **calibration is a peacetime skill.** The tests in this part are for working out what is true in a situation where being wrong is survivable.
@@ -79,7 +79,7 @@ The rule from [This book in the wrong hands](ch:this-book-in-the-wrong-hands) ap
 
 ## If someone uses these tests on you
 
-The tests in this part can be turned around. A controlling person can borrow them to grade you instead of themselves.
+Here's an uncomfortable thing to know. The tests in this part can be turned around, and a controlling person can borrow them to grade you instead of themselves.
 
 ::: warn If someone runs a test on you
 Someone can "name" your behaviour in order to rewrite it, refuse you things to see how much less you will accept, or tell you that you "failed" a test because you were upset.
@@ -113,11 +113,11 @@ If you also had your sentence ready, and have only now seen what it might cost, 
 Run this first: [The state you're judging from](ch:the-state-youre-judging-from), the pre-flight check. That one asks whether *you* are fit to judge right now. It's a different question from whether testing is safe, and this part of the book needs both answered.
 :::
 
-If every line of the gate is clear, three rules keep the tests proportionate.
+If every line of the gate is clear, three rules keep the tests proportionate. Here they are.
 
-**Start small.** Test on something that doesn't matter much: a small no, a minor named irritation. Low stakes give you the same information at a fraction of the cost. If the response to a trivial thing is enormous, you have your answer without ever raising the real one.
+**Start small.** Pick something that doesn't matter much, like a small no or a minor irritation you name. Low stakes give you the same information at a fraction of the cost. If the response to a trivial thing is enormous, you have your answer without ever raising the real one.
 
-**Test once, then wait.** These are not interrogations. Run one, then let weeks pass and notice what happens on its own. Most of what these tests measure only shows over time. Someone who runs four tests in two weeks has stopped assessing a relationship and started managing an experiment inside it.
+**Test once, then wait.** These are not interrogations. Run one, then let weeks pass and notice what happens on its own, because most of what these tests measure only shows over time. Someone who runs four tests in two weeks has stopped assessing a relationship and started managing an experiment inside it.
 
 **Stop if the answer frightens you.** If a test you thought was safe produces anything that frightens you, the gate has changed. Stop testing and go to [When weighing stops](ch:when-weighing-stops).
 
@@ -179,9 +179,9 @@ What happens to a subject after you say it out loud?
 
 That's the whole test. You say one plain sentence about something a person did, and then you notice where the subject goes. Either it stays on the table, or it gets carried out of the room and somehow you're the one on the table instead. You've probably run it by accident already: you raised something small, and twenty minutes later you were apologising for your tone.
 
-The test is ours, built on the plain I-statement format (the act, then its effect on you). It's a tool that may help, and it can't read a person. Run it only if every line of [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) was clear; if naming something could get you hurt, you already have your answer, and the next step is [When weighing stops](ch:when-weighing-stops). The rest of this chapter is the protocol, in six steps, written up as a small test you can run.
+We built this test on the plain I-statement format: the act, then its effect on you. It may help, but it can't read a person. Run it only if every line of [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) was clear; if naming something could get you hurt, you already have your answer, and the next step is [When weighing stops](ch:when-weighing-stops). The rest of this chapter walks you through it in six steps.
 
-These are the dial's tests under working names: this chapter and repair are the response test, the cost of "no" is the freedom test, and counting how often and how long is repetition.
+These are the dial's tests under working names, so you can match them up: this chapter and repair are the response test, the cost of "no" is the freedom test, and counting how often and how long is repetition.
 
 ## Step 1: Set the conditions
 
@@ -201,7 +201,7 @@ Most people's first draft is a closing argument with a diagnosis stapled to it.
 
 Say the act, then the effect, with no diagnosis and no guess at motive. [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap) explains why motive stays out: you can't see it, and they can always deny it.
 
-A diagnosis gives the response somewhere legitimate to go. Say "you're [gaslighting](/playbook/gaslighting) me" and an innocent person will defend themselves against the label, and you'll read the defence as evasion. The clean version leaves only the behaviour on the table.
+Here's why the diagnosis matters. It gives the response somewhere legitimate to go. Say "you're [gaslighting](/playbook/gaslighting) me" and an innocent person will defend themselves against the label, and you'll read the defence as evasion. The clean version leaves only the behaviour on the table.
 
 ::: script The words
 **You:** "You said you'd call on Tuesday and didn't. When I brought it up, you said we never agreed that. That's the third time this month, and it's making me doubt my own memory."
@@ -211,7 +211,7 @@ A diagnosis gives the response somewhere legitimate to go. Say "you're [gaslight
 **You:** "Okay. I'll leave it for now." Then leave it. You have your observation.
 :::
 
-You get one return line, and then you stop, because the test is noticing where they take the subject.
+You get one return line, and then you stop. The test is about noticing where they take the subject, and you can't do that while you're still arguing.
 
 ## Step 3: Say it, then stop talking
 
@@ -221,7 +221,7 @@ Say the sentence once. Then stop. Don't soften it, and don't apologise for raisi
 
 Healthy responses are often not pleasant. A decent person who is tired, embarrassed or caught out may get defensive, say something sharp, argue about whether it was three times or two, or need a day. They don't threaten or frighten you. What they eventually do is **engage with the content.** They dispute the facts or accept them, explain, apologise, or come back to it that evening. The subject stays the subject.
 
-In a coercive response, the behaviour never gets addressed. The response attacks *the act of naming itself*, and the conversation reroutes to you.
+A coercive response looks different. The behaviour never gets addressed, because the response attacks *the act of naming itself*, and the conversation reroutes to you. It usually goes one of these ways.
 
 - **Your memory becomes the subject.** "That's not what happened." "You always remember things wrong." ([Gaslighting](/playbook/gaslighting).)
 - **Your character becomes the subject.** "Why do you have to make everything a problem?"
@@ -266,7 +266,7 @@ The response in the room is only half the test. The real signal arrives over the
 - Was there a cost: coolness, withdrawal, a price paid quietly over the next two weeks?
 - Can you raise it a second time, or has it become untouchable?
 
-That last question is the one. In a healthy relationship, subjects stay available. In a coercive one, each naming makes the next one harder, until there is a list of things that cannot be said. Sometimes the mood changes but the behaviour doesn't: a week of unusual sweetness, a surprise dinner. If the behaviour itself is untouched, the sweetness was [relief bait](/playbook/hoovering-relief-bait), and the subject is still waiting.
+That last question matters most. In a healthy relationship, subjects stay available. In a coercive one, each naming makes the next one harder, until there is a list of things that cannot be said. Sometimes the mood changes but the behaviour doesn't: a week of unusual sweetness, a surprise dinner. It can feel lovely, and wanting that is human. But if the behaviour itself is untouched, the sweetness was [relief bait](/playbook/hoovering-relief-bait), and the subject is still waiting.
 
 ## The protocol, run twice
 
@@ -322,9 +322,9 @@ question: How do I know if an apology is real or just words?
 seo: Real apology vs fake apology: how to tell the difference
 short: Real apology vs fake apology: a real one names the specific thing, comes without conditions or counter-charges, and asks for nothing back. Then behaviour changes and stays changed for weeks. Fakes copy the words: sorry you feel that way, the tearful reset, the apology that ends with you comforting them. Look again in six weeks.
 ---
-You've probably hurt someone you love this week, over something small. Everyone causes harm, so the harm itself is a weak signal. What happens afterwards tells you far more.
+You've probably hurt someone you love this week, over something small. Most of us have. Everyone causes harm, so the harm itself is a weak signal. What happens afterwards tells you far more.
 
-A shopkeeper handed a large banknote holds it up to the light. Nobody checks a note by how confidently it was handed over. Apologies are currency: they buy the end of an argument, which is exactly why they get forged.
+Think of it like this. A shopkeeper handed a large banknote holds it up to the light. Nobody checks a note by how confidently it was handed over. Apologies are currency: they buy the end of an argument, which is exactly why they get forged.
 
 Repair is what someone does after hurting you to make the relationship safe to be in again. It starts with an apology that names the harm and asks nothing back, and it finishes in changed behaviour over the following weeks. Waiting weeks is only for situations that passed [Before you test: is testing safe?](ch:before-you-test-is-testing-safe): an apology after violence or a threat doesn't reopen the weighing, and the next step is [When weighing stops](ch:when-weighing-stops).
 
@@ -334,7 +334,7 @@ Hold any apology up to the light and look for these four.
 
 **1 · Specific.** They name the actual thing. "I said I'd call and I didn't, twice," not "I'm sorry things have been difficult."
 
-**2 · Unconditional.** The apology arrives on its own, not bundled with what you did, and not dependent on you conceding something. A sentence with "but" in the middle is usually two sentences, and the second one is the point.
+**2 · Unconditional.** The apology arrives on its own. It isn't bundled with what you did, and it doesn't depend on you conceding something. A sentence with "but" in the middle is usually two sentences, and the second one is the point.
 
 **3 · Changed.** Behaviour shifts and stays shifted. This is the only feature that can't be printed in a hurry. It takes weeks.
 
@@ -380,11 +380,11 @@ Cover the answers. Real, or which counterfeit?
 
 ## Why does my partner apologise but never change?
 
-Because the apology is doing a different job. For some people it ends the discomfort of being in trouble, and it works, so nothing pushes them to change. For others, change is truly hard and they keep failing at it. The weeks after tell you which. Sorries are free; count the changed behaviour. If you've accepted the quick sorry more than once, that was hope doing what hope does. [Can people change?](ch:can-people-change) covers what real change looks like at one, six and twelve months.
+Because the apology is doing a different job. For some people it ends the discomfort of being in trouble, and it works, so nothing pushes them to change. For others, change is truly hard and they keep failing at it. The weeks after tell you which. Sorries are free, so count the changed behaviour instead. If you've accepted the quick sorry more than once, that was hope doing what hope does, and there's nothing foolish in it. [Can people change?](ch:can-people-change) covers what real change looks like at one, six and twelve months.
 
 ## How do I wait without just putting up with it?
 
-Waiting here means holding the question open while you gather the only data that answers it. You write down what would be different, and you look again on a date. Putting up with it has no date. It also protects you in the other direction: people do change and don't get credited, because nobody was measuring.
+Waiting here means holding the question open while you gather the only evidence that answers it. You write down what would be different, and you look again on a set date. Putting up with it has no date. It also protects you in the other direction: people do change and don't get credited, because nobody was measuring.
 
 ::: pull
 **Repair shows up in the weeks after.** Anyone can perform the moment. Six weeks of adjusted behaviour is much harder to fake.
@@ -416,7 +416,7 @@ In week three she leans over, catches herself and says, "Sorry. Habit."
 Six weeks on, he looks back through his diary. She hasn't mentioned the apology once, or suggested he ought to be grateful for it.
 :::
 
-Linda stopped when asked, and nothing was charged for the asking. If she hadn't, or if asking had cost Ray something, it would be [monitoring](/playbook/monitoring-surveillance), and the gate comes first.
+Linda stopped when asked, and Ray paid nothing for asking. If she hadn't, or if asking had cost him something, it would be [monitoring](/playbook/monitoring-surveillance), and the gate comes first.
 
 ## Why repair tells you more than the fight
 
@@ -466,7 +466,7 @@ This test is only for situations that passed [Before you test: is testing safe?]
 
 ## The price list
 
-People expect a no to be punished with an argument, so they watch for one. Coercive prices are often described as paid in weather, meaning mood and coldness, which is deniable and easy to miss.
+People expect a no to be punished with an argument, so they watch for one. But coercive prices are often described as paid in weather, meaning mood and coldness. That's deniable, and easy to miss.
 
 ::: compare The price list
 | What gets charged | Ordinary disappointment | A coercive price |
@@ -495,17 +495,17 @@ Ask yourself: what did my last small no cost, and for how long?
 
 ## What happens when you say no to a controlling person?
 
-Sometimes there's a scene. More often you pay a price later, and deniably. Being charged for every small no is a pattern commonly described as control: [Conflict or control](ch:conflict-or-control) explains why, since control is measured by how much room you have left to refuse. If a scene you'd fear is possible, don't test: that's the gate.
+Sometimes there's a scene. More often you pay a price later, and deniably. Being charged for every small no is a pattern commonly described as control: [Conflict or control](ch:conflict-or-control) explains why, since control is measured by how much room you have left to refuse. If a scene you'd fear is possible, don't test. That's what the gate is for.
 
 ## Choosing the no
 
-Choose a no that is small and entirely defensible, not a boundary you're frightened about: skipping the work drinks, not lending the car on Saturday, not watching a third episode tonight. If the response to "no, I'll pass on the third episode" is four days of frost, you have some evidence for the price of forty minutes of television.
+Choose a no that is small and entirely defensible, not a boundary you're frightened about. Think of skipping the work drinks, not lending the car on Saturday, or not watching a third episode tonight. If the response to "no, I'll pass on the third episode" is four days of frost, you have some evidence for the price of forty minutes of television.
 
-Say it once, plainly, with no justification attached. Reasons are handles. Skip the dentist appointment that doesn't exist: "No, I can't make Saturday" is a full sentence.
+Say it once, plainly, with no justification attached. Reasons are handles, and they give the other person something to pull on. Don't invent a dentist appointment: "No, I can't make Saturday" is a full sentence.
 
 ## Notice how long the price lasts
 
-Everyone occasionally sulks, and a single sour response means very little, because people are allowed to want things. What you're measuring is whether refusal is *reliably* expensive: three or four small nos over a couple of months, spaced out. After each, write one word each for temperature, access and framing, on the night, on day three and on day seven, in a note only you can open. A sulk with a shelf life of one evening is a different thing from a winter.
+Everyone occasionally sulks, and a single sour response means very little, because people are allowed to want things. What you're looking for is whether refusal is *reliably* expensive. So try three or four small nos over a couple of months, spaced out. After each one, write a single word for temperature, access and framing, on the night, on day three and on day seven, in a note only you can open. A sulk with a shelf life of one evening is a different thing from a winter.
 
 ## The price list, used
 
