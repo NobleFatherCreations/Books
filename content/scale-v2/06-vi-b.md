@@ -14,7 +14,7 @@ Most of us have quoted a podcast at someone mid-argument. If you have ever doubt
 
 ## Can a therapist tell if someone is a narcissist?
 
-Only someone they've worked with, over time, and only for what they're trained to spot. A therapist can't assess a person they've never met, and they see a client only as that client presents. A diagnosis wouldn't answer your real question anyway, which is what this person does to you. Behaviour answers that.
+Only if they've worked with that person over time, and only for what they're trained to spot. A therapist can't assess a person they've never met, and they see a client only as that client presents. A diagnosis wouldn't answer your real question anyway, which is what this person does to you. Behaviour answers that.
 
 ::: ask
 Ask yourself: what did this person actually see, and who told them?
@@ -33,7 +33,7 @@ Before any professional opinion gets the final word, run it through six question
 ☐ **Did they say where it stops?** Good professionals do, unasked.
 :::
 
-A court reporter writes for the court, and a chatbot works for whoever is typing, and can lean toward agreeing with them, which is why the 1am version often agrees with you.
+A court reporter writes for the court. A chatbot works for whoever is typing and can lean toward agreeing with them, so the 1am version often agrees with you.
 
 If an opinion passes all six, give it real weight. Trained eyes catch things yours miss, and a good professional has seen many relationships shaped like yours. If it fails several, you're holding a mechanic's "she's fine."
 
@@ -41,7 +41,7 @@ If an opinion passes all six, give it real weight. Trained eyes catch things you
 
 ### The therapist who met one of you
 
-Individual therapy can be one of the most useful things a person does, which is exactly why it gets quoted. A therapist hears their client's account for fifty minutes a week, and a careful one won't hand down findings about someone who has never been in the room. So when it lands as "my therapist agrees you're controlling," a professional heard a story, your partner summarised it, and the summary arrived mid-argument, which is where summaries go to get edited. That's [a secondhand account](ch:secondhand-accounts) with a certificate stapled to it.
+Individual therapy can be one of the most useful things a person does, which is exactly why it gets quoted. A therapist hears their client's account for fifty minutes a week, and a careful one won't hand down findings about someone who has never been in the room. So when it lands as "my therapist agrees you're controlling," a professional heard a story, your partner summarised it, and the summary arrived mid-argument. That is where summaries go to get edited. That's [a secondhand account](ch:secondhand-accounts) with a certificate stapled to it.
 
 Therapy vocabulary swung as a club has a Pattern Decoder page: [weaponised therapy-speak](/playbook/weaponized-therapy-speak). Your own therapist has heard your version, and quoting them at your partner is the same move with the arrows reversed.
 
@@ -95,10 +95,10 @@ Careful language is what competence sounds like here. [Certainty is the tell](ch
 Before you look: which question from the checklist does each one fail?
 
 ::: sort
-- A chatbot reads your summary of the argument and agrees with you. || What didn't they have? Everything except your account, typed at your angriest.
+- A chatbot reads your summary of the argument and agrees with you. || What didn't they have? They had nothing except your account, typed at your angriest.
 - Your partner quotes their therapist in the middle of an argument. What do you ask yourself? || What did this person actually see, and who told them?
-- Your own counsellor, after a year: "I've noticed you describe being frightened when he drinks." || Passes. She saw you over time, and she's describing what you've said rather than diagnosing him.
-- A couples counsellor who has only seen you together, while you're afraid to speak. || What did they see? An edited script.
+- Your own counsellor, after a year: "I've noticed you describe being frightened when he drinks." || It passes. She saw you over time, and she's describing what you've said rather than diagnosing him.
+- A couples counsellor who has only seen you together, while you're afraid to speak. || What did they see? They saw an edited script.
 - "My therapist says you're the one with the anger problem." || Did it reach you directly? It's your partner's summary of a room you weren't in.
 :::
 
@@ -115,7 +115,7 @@ What the counsellor hasn't heard is that Rohan checks Paula's receipts every nig
 
 At home he says, "Even the counsellor thinks you're inflexible about money."
 
-Paula runs the six questions in her head. What did the counsellor see? Two people, one of them editing. What is she trained in? Her website says relationship work, mostly. Who is her client? The couple. What didn't she have? The receipts, the card, the two days.
+Paula runs the six questions in her head. What did the counsellor see? Two people, and one of them was editing. What is she trained in? Her website says relationship work, mostly. Who is her client? The couple. What didn't she have? She hadn't seen the receipts, the card or the two days.
 
 Paula contacts the domestic abuse service where she lives. They help her find a counsellor who knows coercive control and a way to pay that Rohan won't see on a statement, and she books a session on her own.
 
@@ -251,11 +251,11 @@ The same rules hold if the "relationship" is a group: a church, a team, a coach 
 Before you look: is each one holding the flashlight, swinging it, or switching it off?
 
 ::: sort
-- "I always knew there was something off about him." || Swinging it, backwards in time. A verdict nobody asked for, about the past.
-- "Whatever you decide, I'm still here." || Holding it. One of the most useful sentences in this chapter.
-- "Every couple has their stuff. You two are so good together." || Switched off. Now they know not to bring it up again.
+- "I always knew there was something off about him." || That's swinging it, backwards in time. It's a verdict nobody asked for, about the past.
+- "Whatever you decide, I'm still here." || That's holding it. It's one of the most useful sentences in this chapter.
+- "Every couple has their stuff. You two are so good together." || That's switching it off. Now they know not to bring it up again.
 - Your friend finishes describing something awful and you can feel a verdict loading. What do you ask yourself? || Am I about to ask a question or hand over a verdict?
-- "He sounds like a total narcissist. Block him tonight." || Swinging it. A diagnosis from a stranger and an instruction, in one breath.
+- "He sounds like a total narcissist. Block him tonight." || That's swinging it. It's a diagnosis from a stranger and an instruction, in one breath.
 :::
 
 ## The flashlight, held
@@ -336,12 +336,12 @@ Ask yourself: did they do something, or do they just remind me of someone who di
 
 ## The recalibration plan
 
-Twelve weeks, four stages. Treat the weeks as a practice schedule, never a recovery deadline. Some people need a month for each stage.
+It runs for twelve weeks, in four stages. Treat the weeks as a practice schedule, never a recovery deadline. Some people need a month for each stage.
 
 ::: compare Twelve weeks, four stages
 | Weeks | What you do | What you're finding out |
 |---|---|---|
-| 1 to 2 | Log every alarm. Change nothing. | How often it rings, and at what. |
+| 1 to 2 | Log every alarm. Change nothing. | How often it rings and what sets it off. |
 | 3 to 4 | Name the smoke for each entry, and the room. | Which alarms are resemblance and which are behaviour. |
 | 5 to 8 | Extend small trusts. Notice the first no. | How new people actually respond. |
 | 9 to 12 | Read the log back. Check the real alarms still ring. | Whether you turned it down without switching it off. |
@@ -349,7 +349,7 @@ Twelve weeks, four stages. Treat the weeks as a practice schedule, never a recov
 
 ### Weeks 1 to 2: log it
 
-Every time the alarm goes off, write one line: the time, what set it off, what you did. No verdicts. You're counting rings, not investigating fires.
+Every time the alarm goes off, write one line: the time, what set it off, what you did. Don't write verdicts. You're only counting rings.
 
 Expect the log to be long. *Tuesday, 9.14. Barista asked if I wanted "the usual." Alarm: he knows my routine.* Keep it where only you can read it.
 
@@ -373,7 +373,7 @@ Read the whole log in one sitting. Look for two things.
 
 First, the ratio. How many alarms were resemblance, and how many were behaviour? Many people find the first group shrinking, slowly. Some don't, and that's information too: it may be time for help, which is what [Finding a therapist who understands this](/longafter/finding-a-therapist-who-understands-this) is for.
 
-Second, and this is the point: did the real alarms still ring? If someone in those twelve weeks made a cruel joke, pushed past a no, or got cold when you saw your friends, and you noticed, your alarm works. You turned the volume down and kept the circuit live, which is the whole job.
+Second, and this is the point: did the real alarms still ring? If someone in those twelve weeks made a cruel joke, pushed past a no, or got cold when you saw your friends, and you noticed, your alarm works. You turned the volume down and kept the circuit live. That's the whole job.
 
 ## The room where it stays on full
 
@@ -394,11 +394,11 @@ The year after leaving is when the alarm is loudest, and also when people most w
 Before you look: where does each alarm belong?
 
 ::: sort
-- "A friend didn't reply for two days." || Resemblance, until it's a pattern. [One thing is not a pattern](ch:one-thing-is-not-a-pattern) has the four blanks.
+- "A friend didn't reply for two days." || That's resemblance, until it's a pattern. [One thing is not a pattern](ch:one-thing-is-not-a-pattern) has the four blanks.
 - The alarm goes off and you can't tell why. What do you ask yourself? || Did they do something, or do they just remind me of someone who did?
-- "My ex's sister messaged: he's struggling and one call would help." || The ex's room. Full volume, whoever is carrying the message.
-- "My date got annoyed when I said I'd drive myself." || Behaviour. Log it, and notice what the next no costs.
-- "My new manager asked where I was at ten this morning." || Maybe the wide room: managers often ask that. Notice whether she asks everyone, and whether it keeps happening.
+- "My ex's sister messaged: he's struggling and one call would help." || That's the ex's room. Keep it at full volume, whoever is carrying the message.
+- "My date got annoyed when I said I'd drive myself." || That's behaviour. Log it, and notice what the next no costs.
+- "My new manager asked where I was at ten this morning." || It may be the wide room, because managers often ask that. Notice whether she asks everyone, and whether it keeps happening.
 :::
 
 ## The plan, used
@@ -410,7 +410,7 @@ On the bus home from the third date, fourteen months after leaving Lee, Yasmin w
 
 At dinner Leon had said, "You should wear green more. It really suits you." Her stomach dropped. Lee used to lay her clothes out on the bed.
 
-Now she names the smoke. One compliment, about a colour. No instruction, no sulk attached. Which room? People say "that suits you" all the time. Whose voice? Lee's, completely.
+Now she names the smoke. It was one compliment, about a colour, with no instruction and no sulk attached. Which room? People say "that suits you" all the time. Whose voice? Lee's, completely.
 
 On the fourth date she wears black. When Leon mentions green again, she says, "I liked hearing it, but black's my colour."
 
@@ -432,7 +432,7 @@ If you're thinking about dating again, [Dating when you're ready, and when you'r
 :::
 
 ::: bridge longafter:what-recovered-actually-means
-[What recovered actually means](/longafter/what-recovered-actually-means) gives a working definition of recovery with no finish line: choice and capacity back, hard days still allowed.
+[What recovered actually means](/longafter/what-recovered-actually-means) gives a working definition of recovery with no finish line: you have your choices and capacity back, and hard days are still allowed.
 :::
 
 ::: try Start tonight
@@ -577,7 +577,7 @@ short: To admit you were wrong about someone, tell the people who heard your fir
 ---
 A verdict about a person travels. It goes to your sister, your group chat, your mother, the friend who tells everyone everything. When your view changes, the verdict keeps travelling without you, because nobody announced the update.
 
-Picture a station announcement. "Passengers for the 5:42 to the airport: this train will now leave from platform nine." The old information, the new information, what to do about it. Nobody explains the signalling fault or asks the passengers to say it's all right. Then everyone moves to platform nine.
+Picture a station announcement. "Passengers for the 5:42 to the airport: this train will now leave from platform nine." It gives the old information, the new information and what to do about it. Nobody explains the signalling fault or asks the passengers to say it's all right. Then everyone moves to platform nine.
 
 ## How do I tell people I was wrong about someone?
 
@@ -597,7 +597,7 @@ Ask yourself: who heard my first verdict, and have they heard the update?
 
 ### "I was wrong about them"
 
-The most common one. Same volume as the original: a verdict delivered in the group chat gets corrected in the group chat, and a verdict told to your dad over Sunday lunch gets corrected to your dad.
+This is the most common one. Use the same volume as the original: a verdict delivered in the group chat gets corrected in the group chat, and a verdict told to your dad over Sunday lunch gets corrected to your dad.
 
 ::: script To the people who heard it
 **You:** A while ago I told you Ana was cold and only with Gareth for his money. I was wrong. I've come to know her, she's shy and works nights, and I was unfair. I didn't want that hanging around.
@@ -611,7 +611,7 @@ You don't need to explain how you came to think it. The explanation is where peo
 
 ### "You were right"
 
-Harder, because it costs pride instead of time. A friend warned you about someone, you defended them, maybe you went quiet on the friend for a while. Now you know. You defended them out of loyalty, and loyalty gave a bad answer this time without being a bad thing.
+This one is harder, because it costs pride instead of time. A friend warned you about someone, you defended them, maybe you went quiet on the friend for a while. Now you know. You defended them out of loyalty, and loyalty gave a bad answer this time without being a bad thing.
 
 {safe}
 
@@ -663,9 +663,9 @@ Before you look: would each one get everyone to the right platform?
 
 ::: sort
 - "As I always said, she was trouble." || No. That's a victory lap, with a rewrite of what you always said.
-- In the group chat: "Update: I was wrong about Rob. He's not a cheat, the receipts were his brother's. Sorry, all." || Yes. Same place as the verdict, old and new, done.
+- In the group chat: "Update: I was wrong about Rob. He's not a cheat, the receipts were his brother's. Sorry, all." || Yes. It goes where the verdict went, gives the old and the new, and stops.
 - You've just realised you were wrong about someone. What do you ask yourself? || Who heard my first verdict, and have they heard the update?
-- A three-page message about your trust issues, your childhood and your ex, ending "so yes, I was wrong about Rob." || Too long. The update is buried under the signalling fault.
+- A three-page message about your trust issues, your childhood and your ex, ending "so yes, I was wrong about Rob." || That's too long. The update is buried under the signalling fault.
 - "I was wrong about Rob, but honestly, can you blame me after how he acted at Christmas?" || No. The "but" reboards the old train.
 :::
 
@@ -748,11 +748,11 @@ Steps three and four are the ones people skip, because they're uncomfortable, an
 
 ## Rules for the stairs
 
-- **Start with what you can afford to lose.** Small confidences, small reliances. These aren't traps. They're the ordinary increments every friendship is built from, and they happen to be information too.
+- **Start with what you can afford to lose.** Small confidences, small reliances. These are the ordinary increments every friendship is built from, and they happen to be information too.
 - **Match the stakes to the evidence.** Six months of good behaviour earns six months' worth of trust. That sounds cold, and it's simply proportion. You already do it with money.
 - **Revise in both directions.** Up as well as down. A reader who downgrades everyone, whatever they do, is bracing, and calling it weighing.
 - **A creak isn't a collapse.** One forgotten promise, owned and repaired, is a step that held under strain. That's better news than a step that's never been tested.
-- **Plan on being wrong sometimes.** Not might be: will be, more than once, over a life. Everything else on this list stands on that.
+- **Plan on being wrong sometimes.** You will be wrong, more than once, over a life. Everything else on this list stands on that.
 
 ## Can you ever trust someone 100%?
 
@@ -775,11 +775,11 @@ A calibrated person can afford to be **relaxed**, because they aren't relying on
 Before you look: is each one a sensible step, a skipped one, or a staircase nobody is climbing?
 
 ::: sort
-- "If you really loved me, you'd trust me with your passwords." || Someone demanding you skip steps. That's information about them.
+- "If you really loved me, you'd trust me with your passwords." || That's someone demanding you skip steps. It's information about them.
 - Eighteen months of good evidence, and you still won't tell your partner anything about your past. || Possibly nobody's climbing: the bottom step feels safe and keeps you alone. Your pace is yours, and "not yet" is allowed.
-- Three dates in, he asks you to lend him a month's rent for his car. || A skipped step, and he's the one doing the skipping. Step five, asked for at step one.
+- Three dates in, he asks you to lend him a month's rent for his car. || That's a skipped step, and he's the one doing the skipping. He's asking for step five at step one.
 - Someone's about to ask you for more than you'd give a stranger. What do you ask yourself? || If this step gives way, can I afford the fall?
-- She repeated something you told her, apologised specifically, and hasn't done it since. You tell her something small again. || A sensible step. One creak, repaired, and you've gone back up carefully.
+- She repeated something you told her, apologised specifically, and hasn't done it since. You tell her something small again. || That's a sensible step. There was one creak, it was repaired, and you've gone back up carefully.
 :::
 
 ## The staircase, used
