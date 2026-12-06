@@ -76,7 +76,7 @@ Boring causes respond to boring fixes. That's how you tell a real one from a tac
 | The cause | The boring fix | If it was boring | If it wasn't |
 |---|---|---|---|
 | Exhaustion | Raise it after they've slept, or after the bad week ends | It eases | Rested and relaxed, they do it anyway |
-| Didn't know it mattered | Say so, plainly, once | It changes, maybe clumsily | It continues, or you pay for asking |
+| They didn't know it mattered | Say so, plainly, once | It changes, maybe clumsily | It continues, or you pay for asking |
 | Logistics | Look at the calendar, the message you sent, the signal | The facts line up | The facts never line up, and there's always a new glitch |
 | Clumsy care | Say the apology didn't land | They try again | "I said sorry, what more do you want?" |
 | Their stress | Ask, then give it time | It lifts when the stress does | The stress ends and the behaviour stays |
@@ -125,12 +125,12 @@ Asha feels the suspicion loosen. On the first of the next month, the rent lands.
 Before you tap, name the likeliest boring cause and the fix you'd try. One of these has no boring version.
 
 ::: sort
-- He says he never got your message about Saturday. || Maybe logistics. Look at whether it was sent. If messages go missing four times a month, and only the awkward ones, that's no longer a technical glitch.
+- He says he never got your message about Saturday. || It might be logistics. Look at whether it was sent. If messages go missing four times a month, and only the awkward ones, that's no longer a technical glitch.
 - She checks your location every evening "in case something's happened." || No boring explanation holds up here. Worry doesn't need daily [location tracking](/playbook/location-tracking). Weigh it as monitoring.
-- Your roommate never replaces the toilet paper. || Almost certainly thoughtlessness. Say it plainly, once.
+- Your roommate never replaces the toilet paper. || That's almost certainly thoughtlessness. Say it plainly, once.
 - Something they did is bugging you, and you're already drafting the case against them. What do you ask yourself first? || What's the most boring reason this could have happened? Then try that reason's fix.
 - He apologised with "I'm sorry you took it that way." || It's either clumsy care or a non-apology. Tell him it didn't land, and notice what the second attempt looks like.
-- He snapped at you on his third night shift in a row. || If he's never frightened you, most likely exhaustion. Raise it after he's slept, and see whether he does it rested.
+- He snapped at you on his third night shift in a row. || If he's never frightened you, it's most likely exhaustion. Raise it after he's slept, and see whether he does it rested.
 :::
 
 ::: warn Boring first is a starting point, never a requirement
@@ -197,7 +197,7 @@ That holds for a request, a boundary, leaving a room or ending a relationship, w
 
 "When you did X, the effect on me was Y, and I need it to stop" is complete. It needs no theory of their psychology. It can't be beaten by "that's not what I meant," because it never claimed to know what they meant. And it's the version most likely to change behaviour, because they can accept the request without first accepting a description of themselves.
 
-People spend months building the case that he *knew* or she *meant* it, when intent was never required for anything they wanted. That effort often comes from wanting someone to agree it was deliberate, because deliberate would at least explain why it hurt so much.
+People spend months building the case that he *knew* or she *meant* it, when intent was never required for anything they wanted. That effort often comes from wanting someone to agree it was deliberate. Deliberate would at least explain why it hurt so much.
 
 ## Saying it out loud
 
@@ -256,7 +256,7 @@ She sends: "Your comments about my body make me dread lunch. Please stop."
 
 A day later: "fair enough. sorry."
 
-Next lunch, he opens his mouth, catches her eye, and asks about dessert, and Mia breathes easily through the whole meal.
+Next lunch, he opens his mouth, catches her eye, and asks about dessert. Mia breathes easily through the whole meal.
 :::
 
 ## Draw the boxes from memory
@@ -370,11 +370,11 @@ A denial is a claim, like any other. Don't believe it because it was calm, and d
 Before you tap, decide whether each one is a face-reading myth or a method that works.
 
 ::: sort
-- She went red and stumbled over her words when I asked. || A myth. Being doubted makes honest people go red too.
-- The bank statement doesn't match what he said the car repair cost. || A method. This is the record, and lies are mostly caught by receipts.
+- She went red and stumbled over her words when I asked. || That's a myth. Being doubted makes honest people go red too.
+- The bank statement doesn't match what he said the car repair cost. || That's a method. This is the record, and lies are mostly caught by receipts.
 - You're watching his face while he answers, trying to catch something. What do you ask yourself? || Am I reading their face, or checking a fact? Then find one fact you could check.
-- He answered "where were you?" with "why are you always checking up on me?" || A method, partly. A question answered with a different question is worth noting. Once is nothing, but every time is a pattern, and the Decoder calls it [deflection](/playbook/deflection).
-- Her account of Saturday has named three different friends in three weeks. || A method. A core fact that keeps moving is worth writing down, with dates.
+- He answered "where were you?" with "why are you always checking up on me?" || That's partly a method. A question answered with a different question is worth noting. Once is nothing, but every time is a pattern, and the Decoder calls it [deflection](/playbook/deflection).
+- Her account of Saturday has named three different friends in three weeks. || That's a method. A core fact that keeps moving is worth writing down, with dates.
 :::
 
 ## Reading the neck, then the payslip
@@ -432,7 +432,7 @@ short: What does this text mean? Usually less than you think. A text strips the 
 ---
 You've read it eleven times. It hasn't changed. It still says "Sure." with a period, and you're still deciding whether the period is a threat.
 
-A text arrives with the face cut out. No voice, no expression, no half-second pause before "sure." Your brain hates a blank, so it pastes a face into the hole, and when you're anxious it reaches for the worst one it owns.
+A text arrives with the face cut out. There's no voice or expression, and no half-second pause before "sure." Your brain hates a blank, so it pastes a face into the hole, and when you're anxious it reaches for the worst one it owns.
 
 ## You're worse at this than you feel
 
@@ -480,7 +480,7 @@ The read receipt tells you that someone saw a message, and nothing else.
 
 *In reply to a question that mattered to you.*
 
-- **Worst guess:** dismissive. A door closed politely.
+- **Worst guess:** they're being dismissive, a door closed politely.
 - **Boring guess:** to plenty of people it means yes, and nothing more. Your dad uses it to mean "message received, love you, drive safely."
 - **About you:** you asked something important and got an emoji, which would sting whatever it meant.
 
@@ -488,7 +488,7 @@ The read receipt tells you that someone saw a message, and nothing else.
 
 ### 5. "Can we talk later?"
 
-- **Worst guess:** a break-up, or you're in trouble.
+- **Worst guess:** it's a break-up, or you're in trouble.
 - **Boring guess:** they want to sort out holiday dates and they're on a bus.
 - **About you:** your stomach dropped because the last time someone sent this, it ended something.
 
@@ -564,9 +564,9 @@ She tells him about the period. He laughs for a full minute. "Wait. You can text
 Before you tap, decide what you'd need to know, or whether the message needs reading at all.
 
 ::: sort
-- Typing dots appeared and vanished three times, then nothing. || Tells you they started typing. Nothing more. Wait, or ask.
+- Typing dots appeared and vanished three times, then nothing. || That tells you they started typing, and nothing more. Wait, or ask.
 - A message has landed badly and you've reread it six times. What do you ask yourself? || Am I reading their words, or the face I've pasted on them? Then list three readings.
-- "Fine." after you cancelled your plans. || Could be any of the three readings. Is "Fine." their usual style? Did they say anything else? How are they next time you see them?
+- "Fine." after you cancelled your plans. || It could be any of the three readings. Is "Fine." their usual style? Did they say anything else? How are they next time you see them?
 - Three weeks of short replies, and in person they're short too, and they've cancelled twice. || Now it's a pattern across channels, which a phone habit can't explain. Ask about it directly, in person, if that feels safe.
 - "Who's Dylan? Why is he liking your photos? Unfollow him." || No reading needed. That's a rule about who you can talk to. [A boundary, or a rule for someone else](ch:a-boundary-or-a-rule) explains the difference.
 :::
