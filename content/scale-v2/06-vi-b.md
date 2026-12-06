@@ -4,17 +4,17 @@ question: A therapist, a couples counsellor, a court report or someone online ha
 seo: Couples counselling with a controlling partner? Read first
 short: Give a professional opinion the weight of what the professional actually saw. A therapist who has met only one of you, couples counselling with a controlling partner, a stranger diagnosing online, a report written after two interviews: each saw a slice. Ask what they saw, what they're trained to spot and whose account they heard.
 ---
-A qualification buys you a better instrument. No qualification comes with eyes in your kitchen.
+Here's the idea in one breath. A qualification buys you a better instrument. No qualification comes with eyes in your kitchen.
 
-Picture two mechanics. The first hands back your keys and says, "She's fine." The second hands you a job sheet: brakes checked, tyres checked, oil changed, exhaust not inspected because the ramp was broken. The second is the professional: she's told you where her opinion stops.
+Think of it like this. Picture two mechanics. The first hands back your keys and says, "She's fine." The second hands you a job sheet: brakes checked, tyres checked, oil changed, exhaust not inspected because the ramp was broken. The second is the professional, because she's told you where her opinion stops.
 
-Plenty of expert opinions reach you like the first mechanic's. "My therapist says you're the problem." "This video says he's a covert narcissist."
+Plenty of expert opinions reach you like the first mechanic's, with no job sheet attached. "My therapist says you're the problem." "This video says he's a covert narcissist."
 
-Most of us have quoted a podcast at someone mid-argument. If you have ever doubted what you saw in your own kitchen because a professional's opinion pointed the other way, you were extending the trust a qualification is meant to earn, and the doubt did not mean you were wrong.
+Most of us have quoted a podcast at someone mid-argument. And if you've ever doubted what you saw in your own kitchen because a professional's opinion pointed the other way, that's very human. You were giving the trust a qualification is meant to earn, and the doubt didn't mean you were wrong.
 
 ## Can a therapist tell if someone is a narcissist?
 
-Only if they've worked with that person over time, and only for what they're trained to spot. A therapist can't assess a person they've never met, and they see a client only as that client presents. A diagnosis wouldn't answer your real question anyway, which is what this person does to you. Behaviour answers that.
+Only if they've worked with that person over time, and only for what they're trained to spot. A therapist can't assess a person they've never met, and even with a client they only see what that client brings into the room. A diagnosis wouldn't answer your real question anyway. What you want to know is what this person does to you, and behaviour answers that.
 
 ::: ask
 Ask yourself: what did this person actually see, and who told them?
@@ -22,7 +22,7 @@ Ask yourself: what did this person actually see, and who told them?
 
 ## The job sheet
 
-Before any professional opinion gets the final word, run it through six questions. They work on a psychiatrist, a couples counsellor, a social worker, a life coach on social media, and the chatbot you pasted his texts into at 1am.
+So what do you do with an opinion that has landed on you? Before it gets the final word, run it through six questions. They work on a psychiatrist, a couples counsellor, a social worker, a life coach on social media, and the chatbot you pasted his texts into at 1am.
 
 ::: check The second-opinion checklist
 ☐ **What did they see?** Who was in the room, for how long, telling whose story?
@@ -33,29 +33,29 @@ Before any professional opinion gets the final word, run it through six question
 ☐ **Did they say where it stops?** Good professionals do, unasked.
 :::
 
-A court reporter writes for the court. A chatbot works for whoever is typing and can lean toward agreeing with them, so the 1am version often agrees with you.
+Two of those need a quick note. A court reporter writes for the court. A chatbot works for whoever is typing and can lean toward agreeing with them, so the 1am version often agrees with you.
 
-If an opinion passes all six, give it real weight. Trained eyes catch things yours miss, and a good professional has seen many relationships shaped like yours. If it fails several, you're holding a mechanic's "she's fine."
+None of this is about distrusting experts. If an opinion passes all six, give it real weight. Trained eyes catch things yours miss, and a good professional has seen many relationships shaped like yours. If it fails several, you're holding a mechanic's "she's fine."
 
 ## Four places it goes wrong
 
 ### The therapist who met one of you
 
-Individual therapy can be one of the most useful things a person does, which is exactly why it gets quoted. A therapist hears their client's account for fifty minutes a week, and a careful one won't hand down findings about someone who has never been in the room. So when it lands as "my therapist agrees you're controlling," a professional heard a story, your partner summarised it, and the summary arrived mid-argument. That is where summaries go to get edited. That's [a secondhand account](ch:secondhand-accounts) with a certificate stapled to it.
+Individual therapy can be one of the most useful things a person does, which is exactly why it gets quoted. A therapist hears their client's account for fifty minutes a week, and a careful one won't hand down findings about someone who has never been in the room. So when it lands as "my therapist agrees you're controlling," here's what actually happened. A professional heard a story, your partner summarised it, and the summary arrived mid-argument. That is where summaries go to get edited. That's [a secondhand account](ch:secondhand-accounts) with a certificate stapled to it.
 
-Therapy vocabulary swung as a club has a Pattern Decoder page: [weaponised therapy-speak](/playbook/weaponized-therapy-speak). Your own therapist has heard your version, and quoting them at your partner is the same move with the arrows reversed.
+Therapy words used as a club have a Pattern Decoder page: [weaponised therapy-speak](/playbook/weaponized-therapy-speak). Your own therapist has heard your version, so quoting them at your partner is the same move with the arrows reversed.
 
 ### Couples counselling with a controlling partner
 
-Couples counselling with a controlling partner is often a bad idea, and many domestic abuse services advise against it. It assumes two people who can both speak freely in the room and both go home safely afterwards. Where there's control, neither holds, and the room becomes a place where honesty gets collected for later.
+Couples counselling with a controlling partner is often a bad idea, and many domestic abuse services advise against it. Here's why. It assumes two people who can both speak freely in the room and both go home safely afterwards. Where there's control, neither holds, and the room becomes a place where honesty gets collected for later.
 
 The US National Domestic Violence Hotline says it doesn't encourage anyone in an abusive relationship to go to counselling with their partner: counselling can't fix unequal power, what you say can be used against you later, and the counsellor may side with the partner who presents better.
 
 Battered Women's Support Services in Canada makes the same point: abuse is a pattern of control, and in an abusive relationship couples therapy can be dangerous as well as ineffective.
 
-One question does a lot of the work. *Would I say the true thing in that room, knowing who drives me home?* If the answer is no, the counsellor is working from an edited script, and their opinion is an opinion about the edit.
+If you only ask one thing, ask this. *Would I say the true thing in that room, knowing who drives me home?* If the answer is no, the counsellor is working from an edited script, so their opinion is really an opinion about the edit.
 
-A careful couples counsellor sees each partner alone first, and asks directly about fear. If yours never did, the job sheet has a large blank on it. If you're afraid, start with help for you alone: an individual counsellor who knows this area, or the domestic abuse service where you live. If refusing couples counselling isn't safe, tell that service before you answer. [When you both say victim](ch:when-you-both-say-victim) has the fear test.
+So what does a careful one do? A careful couples counsellor sees each partner alone first, and asks directly about fear. If yours never did, the job sheet has a large blank on it, and that's no failing of yours. If you're afraid, start with help for you alone: an individual counsellor who knows this area, or the domestic abuse service where you live. If refusing couples counselling isn't safe, tell that service before you answer. [When you both say victim](ch:when-you-both-say-victim) has the fear test.
 
 ### The diagnosis from a distance
 
@@ -65,20 +65,20 @@ Psychiatry has a rule about the famous version of this. In 1973 the American Psy
 
 If a psychiatrist isn't supposed to diagnose a senator from a press conference, a friend can't diagnose your boyfriend from a voice note. [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon) covers the labels, and a label thrown as a verdict has its own Decoder page: [trash-can diagnosis](/playbook/accountability-evasion-via-diagnosis-trash-can-diagnosis).
 
-You never needed the diagnosis. What he does, how often, and what happens when you say no will carry every decision you have to make, and [Assessment is not decision](ch:assessment-is-not-decision) explains why you need even less to leave.
+You never needed the diagnosis. What he does, how often, and what happens when you say no is what your decisions can rest on, and [Assessment is not decision](ch:assessment-is-not-decision) explains why you need even less to leave.
 
 ### The court report
 
-Family court reports, welfare reports, custody evaluations: the names change by country. A professional meets each parent, maybe the children, reads what they're given, and recommends. A calm, charming parent interviews well. A frightened one who has learned to play everything down can look just as composed, and a report can't always tell the two apart.
+Family court reports, welfare reports, custody evaluations: the names change by country, but the shape is the same. A professional meets each parent, maybe the children, reads what they're given, and recommends. A calm, charming parent interviews well. A frightened one who has learned to play everything down can look just as composed, and a report can't always tell the two apart.
 
 Courts have missed abuse. In 2020 a panel commissioned by the Ministry of Justice in England and Wales, with Rosemary Hunter, Mandy Burton and Liz Trinder as its lead authors, gathered more than 1,200 responses.
 
 The evidence described domestic abuse being minimised in children's cases, and courts putting undue priority on contact with the other parent.
-If a report gets you wrong, the top rung of [What is evidence](ch:what-is-evidence) applies: records beat adjectives. Answer it through a lawyer, with dates and documents. [Family court, honestly](/longafter/family-court-honestly) in The Long After covers what helps.
+If a report gets you wrong, here's where to lean. The top rung of [What is evidence](ch:what-is-evidence) applies: records beat adjectives. Answer it through a lawyer, with dates and documents. [Family court, honestly](/longafter/family-court-honestly) in The Long After covers what helps.
 
 ## What a good expert sounds like
 
-Careful language is what competence sounds like here. [Certainty is the tell](ch:certainty-is-the-tell) explains why the confident version should worry you more.
+It sounds odd, but careful language is what competence sounds like here. [Certainty is the tell](ch:certainty-is-the-tell) explains why the confident version should worry you more.
 
 ::: compare The mechanic's "she's fine", and the job sheet
 | Sounds sure, covers less | Sounds careful, covers more |
@@ -125,7 +125,7 @@ The new counsellor's first question is, "Is there anything you can't say in fron
 :::
 
 ::: warn If someone uses an expert, or this chapter, on you
-No professional has to agree with you before you're allowed to protect yourself: if you're afraid, you don't need a diagnosis or a report first, so go to [When weighing stops](ch:when-weighing-stops). If someone hands you a professional's opinion, or this chapter, to wave away what you saw, ask what that professional saw. One who saw you alone and is worried for your safety has passed the checklist: reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+No professional has to agree with you before you're allowed to protect yourself. If you're afraid, you don't need a diagnosis or a report first, so go to [When weighing stops](ch:when-weighing-stops). If someone hands you a professional's opinion, or this chapter, to wave away what you saw, ask what that professional saw. One who saw you alone and is worried for your safety has passed the checklist: reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 :::
 
 ::: bridge longafter:finding-a-therapist-who-understands-this
@@ -153,13 +153,13 @@ short: To help a friend weigh a relationship that might be toxic, ask questions 
 ---
 You will be handed other people's situations: a friend at the kitchen table, a sister on the phone at eleven at night, a colleague who opens with "Can I ask you something odd?"
 
-The instinct is to supply the verdict. You've read a book about this, you have opinions, and they've just described someone who checks the mileage on her car. Resist it.
+The instinct is to supply the verdict. You've read a book about this, you have opinions, and they've just described someone who checks the mileage on her car. That instinct comes from caring, but hold off.
 
-Picture your friend standing on a chair with their head through an attic hatch, in the dark. You're below, holding the flashlight. Your job is to put the light where they point and keep it steady.
+Here's a picture to keep in mind. Your friend is standing on a chair with their head through an attic hatch, in the dark. You're below, holding the flashlight. Your job is to put the light where they point and keep it steady.
 
 ## What do I say to a friend in a toxic relationship?
 
-Ask before you tell. "What happened, exactly?" "How often?" "What happened when you told them how it landed?" "What do you want?" Then listen without adding adjectives. Say you're worried if you are, and that you're staying either way. Your friend needs a clearer view of their own situation, and a verdict from you blocks it.
+Ask before you tell. "What happened, exactly?" "How often?" "What happened when you told them how it landed?" "What do you want?" Then listen without adding adjectives. Say you're worried if you are, and that you're staying either way. What your friend needs is a clearer view of their own situation, and a verdict from you gets in the way of that.
 
 ::: ask
 Ask yourself: am I about to ask a question or hand over a verdict?
@@ -167,13 +167,15 @@ Ask yourself: am I about to ask a question or hand over a verdict?
 
 ## Why your verdict fails
 
+Even a kind verdict has costs, and there are four of them. None of them mean you did anything wrong by caring.
+
 **It ends the conversation.** The moment you say "that's abuse" or "he sounds fine to me," your friend stops thinking and starts reacting to your sentence.
 
-**It's your judgement on their evidence.** You have one side, compressed, from someone inside it, and people confidently issue findings from it every day, usually over a second glass of wine.
+**It's your judgement on their evidence.** You've heard one side, squashed into a few sentences, from someone who's inside it. People hand down confident findings from that every day, usually over a second glass of wine.
 
-**It transfers the conclusion.** If they leave because you said so, the decision belongs to you, and it can collapse the first time the other person is charming again.
+**It transfers the conclusion.** If they leave because you said so, the decision belongs to you, not to them, and it can collapse the first time the other person is charming again.
 
-**It costs them the way back to you.** If you told them to leave and they stayed, they can't tell you what happened next. Some people vanish from their support at exactly the moment they most need it.
+**It costs them the way back to you.** If you told them to leave and they stayed, they can't easily tell you what happened next. Some people drop out of sight of their support at exactly the moment they most need it.
 
 ## Two ways to drop the flashlight
 
@@ -181,7 +183,7 @@ Ask yourself: am I about to ask a question or hand over a verdict?
 
 The escalator swings the flashlight around the attic yelling "Rat! That's a rat! It's definitely a rat!" Being the most outraged person in the room feels like loyalty. It's rarely the most useful thing on offer.
 
-Escalation makes the situation harder to describe honestly. Your friend starts editing what they tell you so as not to set you off. It makes going back shameful, so if they stay, you lose them. And it puts your feelings into a room that already had plenty.
+Here's why that backfires. Escalation makes the situation harder to describe honestly. Your friend starts editing what they tell you so as not to set you off. It makes going back feel shameful, so if they stay, you may lose them. And it puts your feelings into a room that already had plenty.
 
 It's also how a friend who knows the partner from one wedding ends up casting him as a villain in a film only they've seen.
 
@@ -189,9 +191,9 @@ It's also how a friend who knows the partner from one wedding ends up casting hi
 
 The minimiser switches the flashlight off. "There's nothing up there. Every couple argues. Are you sure you're not reading into it?"
 
-People minimise because they like the partner, because the couple is a fixture at every birthday, and because the truth would be inconvenient. Sometimes they're right, and nothing is up there. If you have been either kind of friend, it was most likely fear of losing them or fear for them, and it can be done differently next time.
+People minimise because they like the partner, because the couple is a fixture at every birthday, and because the truth would be inconvenient. Sometimes they're right, and nothing is up there. If you've been either kind of friend, you're in good company. It was most likely fear of losing them or fear for them, and it can be done differently next time.
 
-But a minimiser teaches your friend that bringing it to you costs more than keeping quiet. The Pattern Decoder calls that [minimization](/playbook/minimization).
+But the trouble is that a minimiser teaches your friend that bringing it to you costs more than keeping quiet. The Pattern Decoder calls that [minimization](/playbook/minimization).
 
 ::: pull
 Between *"That's disgusting, you have to leave"* and *"Oh, he doesn't mean it"* sits *"That sounds hard. Tell me more about what happened."* It holds more weight than either.
@@ -210,7 +212,7 @@ Between *"That's disgusting, you have to leave"* and *"Oh, he doesn't mean it"* 
 **You:** What do you want?
 :::
 
-What each one does:
+Here's what each question is doing for you:
 
 - **"What happened, exactly?"** Then stay there. Most of the work is getting from interpretation to events. "Horrible" is a verdict. "He told my sister I was unstable" is an event.
 - **"How often?"** These are the [pattern questions](ch:one-thing-is-not-a-pattern), asked gently.
@@ -221,7 +223,7 @@ What each one does:
 
 ## When they ask for the verdict
 
-Sooner or later they'll ask you straight. You can be honest without taking the decision off them.
+Sooner or later they'll ask you straight, and that can feel like a trap. You can be honest without taking the decision off them.
 
 ::: script When they want you to decide
 **If they say:** Do you think my partner's abusive?
@@ -234,17 +236,17 @@ Sooner or later they'll ask you straight. You can be honest without taking the d
 
 If what they've described includes violence, threats or fear, don't use these lines. Go to the warning further down.
 
-[Assessment is not decision](ch:assessment-is-not-decision) is worth handing over at this point. It's the chapter that tells someone they don't need a verdict to act, and don't need to act to have a view.
+[Assessment is not decision](ch:assessment-is-not-decision) is worth handing over at this point. It's the chapter that tells someone they don't need a verdict before they act, and that they can hold a view without having to act.
 
 ## Should I tell my friend to leave?
 
-Usually not in those words: a decision only holds if it's theirs. Say what worries you, ask what they want, and stay. The exception is danger: if there's violence, a threat or fear, say plainly that you're frightened for them and help them get safe.
+Usually not in those words, because a decision only holds if it's theirs. Say what worries you, ask what they want, and stay. The exception is danger: if there's violence, a threat or fear, say plainly that you're frightened for them and help them get safe.
 
 ## If they go back
 
 People often go back, sometimes more than once. Keep the door open anyway, and don't make them earn their way back through it. The friend who can still be called can be the reason the next attempt works. [If you go back](/longafter/if-you-go-back) in The Long After is written for them, without judgement, if they want it.
 
-The same rules hold if the "relationship" is a group: a church, a team, a coach with a following. Don't argue doctrine. Keep the relationship warm and ask questions they can answer privately. [Weighing a group](ch:weighing-a-group) has the one that matters most.
+All of this works the same way if the "relationship" is a group: a church, a team, a coach with a following. Don't argue doctrine. Keep the relationship warm and ask questions they can answer privately. [Weighing a group](ch:weighing-a-group) has the one that matters most.
 
 ## Steady, fierce or switched off
 
@@ -293,7 +295,7 @@ Sometimes the request comes from the other side. Your friend's husband takes you
 ::: warn When to stop calibrating
 If what they're describing includes violence or a threat of it, a child at risk, being cut off from people who could help, leaving being made difficult, dangerous or impossible, or fear that is physical rather than analytical, **you stop being a calibration partner and become a person who helps them get safe.**
 
-Say plainly that you're worried, that this isn't normal, and that you'll help; this isn't the moment for three explanations. Know where to find the domestic abuse service where they live: [Find help](/longafter/find-help) shows where to look, and some services will also talk to a worried friend. Threats meant to frighten them have a Decoder page, [intimidation](/playbook/intimidation), but they don't need the name to get help. [When weighing stops](ch:when-weighing-stops) has the rest.
+Say plainly that you're worried, that this isn't normal, and that you'll help. This isn't the moment for three explanations. Know where to find the domestic abuse service where they live: [Find help](/longafter/find-help) shows where to look, and some services will also talk to a worried friend. Threats meant to frighten them have a Decoder page, [intimidation](/playbook/intimidation), but they don't need the name to get help. [When weighing stops](ch:when-weighing-stops) has the rest.
 
 Then keep the door open, whatever they do next.
 :::
@@ -322,13 +324,13 @@ There are two quick fixes, and both are bad. You can pull the battery and walk i
 
 ## Is it normal to see red flags everywhere after a toxic relationship?
 
-Yes. Your alarm was set in a room where suspicion was correct, and it's still firing at that room's rate. That's an honest reading from the wrong room, and it can be reset. It doesn't make every alarm false: fear of someone who has actually threatened you is a reading. If you have ever cancelled a good dinner because the kindness felt wrong, that was an alarm doing the job it was trained to do, by someone else.
+Yes, and it makes sense. Your alarm was set in a room where suspicion was correct, and it's still firing at that room's rate. That's an honest reading from the wrong room, and it can be reset. That doesn't make every alarm false. Fear of someone who has actually threatened you is a real reading. If you've ever cancelled a good dinner because the kindness felt wrong, you weren't being silly. That was an alarm doing the job it was trained to do, by someone else.
 
-Why it was set that high is covered elsewhere. [Most people, most days](ch:most-people-most-days) explains the two rooms, and [Your detector has a history](ch:your-detector-has-a-history) digs up whose voice the alarm is using. The body's side of it, the startle and the scanning, is in [What your nervous system is doing](/longafter/what-your-nervous-system-is-doing) in The Long After.
+If you're wondering why it was set so high, other chapters cover that. [Most people, most days](ch:most-people-most-days) explains the two rooms, and [Your detector has a history](ch:your-detector-has-a-history) digs up whose voice the alarm is using. The body's side of it, the startle and the scanning, is in [What your nervous system is doing](/longafter/what-your-nervous-system-is-doing) in The Long After.
 
 ## How do I stop seeing red flags everywhere after a toxic relationship?
 
-Sort them instead of trying to stop them. Write each one down, name exactly what set it off, and ask whether it's a resemblance or a behaviour. Then extend small trusts and record how people respond. Over weeks, the resemblance alarms often quieten while the real ones keep ringing.
+Sort them instead of trying to stop them. Write each one down, name exactly what set it off, and ask whether it's a resemblance or a behaviour. Then give small bits of trust and write down how people respond. Over weeks, the resemblance alarms often quieten while the real ones keep ringing.
 
 ::: ask
 Ask yourself: did they do something, or do they just remind me of someone who did?
@@ -336,7 +338,7 @@ Ask yourself: did they do something, or do they just remind me of someone who di
 
 ## The recalibration plan
 
-It runs for twelve weeks, in four stages. Treat the weeks as a practice schedule, never a recovery deadline. Some people need a month for each stage.
+So what do you do with all that? Here's a plan. It runs for twelve weeks, in four stages. Treat the weeks as a practice schedule, never a recovery deadline. Some people need a month for each stage.
 
 ::: compare Twelve weeks, four stages
 | Weeks | What you do | What you're finding out |
@@ -361,17 +363,17 @@ Go back through each entry and ask three questions.
 - **Which room am I in?** A new manager asking where you were at ten is ordinary behaviour in the wide room, the everyday world. Your ex asking was behaviour from the local room, where suspicion was correct.
 - **Whose voice is this?** If the alarm sounds exactly like the old relationship, mark it.
 
-Plenty of entries turn out to be resemblance, which is cheap. Behaviour is what costs.
+Plenty of entries turn out to be resemblance, and that's good news, because resemblance is cheap to deal with. Behaviour is what costs.
 
 ### Weeks 5 to 8: small trusts, small tests
 
-Now, with people you've no reason to fear, extend things you can afford to lose. Lend a book. Accept a ride. Tell a new friend something small and true. Say no to a minor plan and notice what it costs; [Weighing someone new](ch:weighing-someone-new) has the timeline for dating. Write the results in the log. "Said I couldn't do Saturday. She said 'next time' and meant it." Those lines matter more than the alarms, because they're the alarm being told it was wrong, with evidence.
+Now start giving a little trust to people you've no reason to fear, in ways you can afford to lose. Lend a book. Accept a ride. Tell a new friend something small and true. Say no to a minor plan and notice what it costs; [Weighing someone new](ch:weighing-someone-new) has the timeline for dating. Write the results in the log. "Said I couldn't do Saturday. She said 'next time' and meant it." Those lines matter more than the alarms, because each one is the alarm being told it was wrong, with evidence.
 
 ### Weeks 9 to 12: test the alarm
 
 Read the whole log in one sitting. Look for two things.
 
-First, the ratio. How many alarms were resemblance, and how many were behaviour? Many people find the first group shrinking, slowly. Some don't, and that's information too: it may be time for help, which is what [Finding a therapist who understands this](/longafter/finding-a-therapist-who-understands-this) is for.
+First, the ratio. How many alarms were resemblance, and how many were behaviour? Many people find the first group shrinking, slowly. Some don't, and that's not a failure. It's information: it may be time for help, which is what [Finding a therapist who understands this](/longafter/finding-a-therapist-who-understands-this) is for.
 
 Second, and this is the point: did the real alarms still ring? If someone in those twelve weeks made a cruel joke, pushed past a no, or got cold when you saw your friends, and you noticed, your alarm works. You turned the volume down and kept the circuit live. That's the whole job.
 
@@ -387,7 +389,7 @@ If you share children, a home, a business or a court case, the contact may not s
 
 The year after leaving is when the alarm is loudest, and also when people most want it gone. Someone very charming arrives, and the relief of finally not suspecting anyone feels like healing. A coach or a forum arrives with an explanation for everything, and the relief feels like clarity.
 
-[Certainty is the tell](ch:certainty-is-the-tell) covers why that moment is when a quick answer is most tempting. Being "done with all that" is the battery out of the alarm: a big early rush in a new relationship still deserves a look, and the Decoder's page on [love bombing](/playbook/love-bombing) describes the version to watch for.
+[Certainty is the tell](ch:certainty-is-the-tell) covers why that moment is when a quick answer is most tempting. Being "done with all that" is the battery coming out of the alarm. A big early rush in a new relationship still deserves a look, and the Decoder's page on [love bombing](/playbook/love-bombing) describes the version to watch for.
 
 ## Resemblance, behaviour, or the ex's room
 
@@ -447,9 +449,9 @@ question: When should I stop trying to work out what's happening and just get sa
 seo: Scared of your partner? When to stop and get safe
 short: Stop weighing and get safe if there's been violence or the threat of it, a child is at risk, you're cut off from help, leaving is made difficult or dangerous, or you're physically scared of your partner or anyone. You don't need proof, whatever you're told. In danger, call your local emergency number. Otherwise, contact your local domestic abuse service.
 ---
-Everything in this book assumes you have room to think. This chapter is about the conditions where you don't, and where thinking is the wrong activity. If you are reading with one ear listening for a door or a car, you can read quickly, and you can stop at any point and act.
+Everything in this book assumes you have room to think. This chapter is about the conditions where you don't, and where thinking is the wrong thing to be doing. If you are reading with one ear listening for a door or a car, you can read quickly, and you can stop at any point and act.
 
-It appeared as rule three in [This book in the wrong hands](ch:this-book-in-the-wrong-hands). It appears again here, at full strength, because you now have a book's worth of tools and might otherwise use them somewhere they don't belong.
+It appeared as rule three in [This book in the wrong hands](ch:this-book-in-the-wrong-hands). It appears again here, at full strength, because you now have a whole book's worth of tools, and we don't want you using them somewhere they don't fit.
 
 ::: warn danger Weighing stops entirely here
 - **There has been violence, or a threat of it.** Including toward property, pets, children, or themselves, used as leverage.
@@ -475,7 +477,7 @@ There are three things to do instead, in this order.
 
 **Distance first, when you can get to it safely.** Physical separation, even for a night. Almost everything else is easier from somewhere else, and not much is easier from the inside. If leaving itself looks dangerous, the domestic abuse service will help you plan it.
 
-**One person outside who knows.** You want them for the fact of someone knowing, not for advice. [Isolation](/playbook/isolation) is the mechanism, and one person who knows starts to break it. Tell them plainly, including the parts that sound exaggerated.
+**One person outside who knows.** What matters is that someone knows, not that they give advice. [Isolation](/playbook/isolation) is the mechanism, and one person who knows starts to break it. Tell them plainly, including the parts that sound exaggerated.
 
 **People whose job this is.** Domestic abuse services, child protection, legal aid, and their equivalents wherever you are. They exist in many countries. Many are free, they have heard this before, and they won't be shocked. They also know things about money, housing, immigration and legal options that no book can tell you, because those answers are local, and they can advise on them before you decide who else to contact.
 
@@ -497,9 +499,9 @@ Threats to report you to the authorities over something small, or to use your vi
 
 ## Why the tools stop here
 
-Every tool in this book slows you down, and slowness is exactly the wrong property in these conditions.
+Every tool in this book slows you down, and slowing down is exactly the wrong thing in these conditions.
 
-Three explanations, patterns over months, waiting for a second instance, the honest admission that you can't read intent: each one is right in peacetime, and each one costs time you may not have. A method that produces good judgement at the price of a delay is a bad trade when the delay is the danger.
+Think of what this book has taught you: giving three explanations, looking for patterns over months, waiting for a second instance, admitting honestly that you can't read intent. Each one is right in peacetime, and each one costs time you may not have. A method that gives good judgement but makes you wait is a bad trade when the waiting is the danger.
 
 That includes the tests. [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) is the gate. If any line of this chapter is true, no test in this book applies to you.
 
@@ -509,7 +511,7 @@ In these conditions, acting on an incomplete read is discernment working correct
 
 ## Say the conditions without looking
 
-Cover the top of this page. Here are the five conditions. Check that you could name each one.
+Cover the top of this page. Here are the five conditions. See whether you could name each one.
 
 ::: check The five conditions
 ☐ Violence, or a threat of it, toward anyone or anything, including pets, property, children, or themselves, used as leverage.
@@ -543,7 +545,7 @@ She leaves the notebook behind. The adviser tells her what, if anything, to phot
 
 Many people in these situations say the danger was only part of what kept them in place. The rest was a standard they held themselves to: the sense that they weren't allowed to act until they could prove it, justify it, or explain it to someone else's satisfaction.
 
-If you spent months or years weighing, writing and waiting, that was a careful mind trying to be fair, and it was never a failure; this page is where being fair stops being your job. So here is the sentence, one more time. It outranks everything else in this book.
+If you spent months or years weighing, writing and waiting, that was a careful mind trying to be fair, and it was never a failure. This page is where being fair stops being your job. So here is the sentence, one more time. It outranks everything else in this book.
 
 ::: pull
 **You do not owe anyone certainty before you protect yourself.** Not them, not your family, not a court, not a friend, and not this book.
@@ -577,7 +579,7 @@ short: To admit you were wrong about someone, tell the people who heard your fir
 ---
 A verdict about a person travels. It goes to your sister, your group chat, your mother, the friend who tells everyone everything. When your view changes, the verdict keeps travelling without you, because nobody announced the update.
 
-Picture a station announcement. "Passengers for the 5:42 to the airport: this train will now leave from platform nine." It gives the old information, the new information and what to do about it. Nobody explains the signalling fault or asks the passengers to say it's all right. Then everyone moves to platform nine.
+Think of it like this. Picture a station announcement. "Passengers for the 5:42 to the airport: this train will now leave from platform nine." It gives the old information, the new information and what to do about it. Nobody explains the signalling fault or asks the passengers to say it's all right. Then everyone moves to platform nine.
 
 ## How do I tell people I was wrong about someone?
 
@@ -607,11 +609,11 @@ This is the most common one. Use the same volume as the original: a verdict deli
 **You:** I was. I was also wrong. That's all.
 :::
 
-You don't need to explain how you came to think it. The explanation is where people sneak the original opinion back in. "In fairness, she does have a resting face" undoes the whole announcement.
+You don't need to explain how you came to think it, and it's safer not to. The explanation is where people sneak the original opinion back in. "In fairness, she does have a resting face" undoes the whole announcement.
 
 ### "You were right"
 
-This one is harder, because it costs pride instead of time. A friend warned you about someone, you defended them, maybe you went quiet on the friend for a while. Now you know. You defended them out of loyalty, and loyalty gave a bad answer this time without being a bad thing.
+This one is harder, because it costs pride instead of time. A friend warned you about someone, you defended them, maybe you went quiet on the friend for a while. Now you know. There's no shame in how you got here: you defended them out of loyalty, and loyalty gave a bad answer this time without being a bad thing.
 
 {safe}
 
@@ -621,13 +623,13 @@ This one is harder, because it costs pride instead of time. A friend warned you 
 **You:** Me too. Thank you for still being here.
 :::
 
-Short is kinder here as well. They don't need the full account of how bad it got unless they ask, or a grade of yourself as an idiot. The point is that they stop wondering whether they lost you for telling the truth.
+Short is kinder here as well. They don't need the full account of how bad it got unless they ask, and they don't need you to call yourself an idiot. The point is that they stop wondering whether they lost you for telling the truth.
 
 ### "I was right after all"
 
 Sometimes the update runs the other way. You raised a worry, people said you were overreacting, you half believed them, and now it's confirmed. The temptation is a victory lap, and most of us would like one. Don't take it. Say what's changed, and put the attention where it belongs.
 
-Ask her what you're free to share first. Her story is hers.
+Before you say anything, ask her what you're free to share. Her story is hers.
 
 ::: script When the worry turned out to be true
 **You:** I said last spring I was worried about how Uncle Martin treats Aunt Jen. Some of you thought I was overreacting. She's left him, and she's told me some of what happened. I'm not saying this to be right. I'm saying it because she'll need people, and I'd like us to be those people.
@@ -635,7 +637,7 @@ Ask her what you're free to share first. Her story is hers.
 
 ### "I've changed my mind about staying, or going"
 
-Maybe you told everyone you were leaving and then didn't, or told everyone it was fine and now you're leaving. People who change their minds about a relationship often go silent, because they can't face the friends who heard version one. That silence costs more than the announcement would.
+Maybe you told everyone you were leaving and then didn't, or told everyone it was fine and now you're leaving. People who change their minds about a relationship often go silent, because it's hard to face the friends who heard version one. That silence usually costs more than the announcement would.
 
 ::: script When your decision has changed
 **You:** I know I said I was done with him. We're giving it another go. I'm not asking anyone to agree. I'd just rather tell you than have you hear it.
@@ -653,7 +655,7 @@ Maybe you told everyone you were leaving and then didn't, or told everyone it wa
 
 ## When someone updates you
 
-Sometimes you're on the platform. Your sister finally says she was wrong to take your ex's side. A friend admits she thought you were exaggerating.
+Sometimes you're the one on the platform, hearing the announcement. Your sister finally says she was wrong to take your ex's side. A friend admits she thought you were exaggerating.
 
 Take it. You can say thank you without saying it didn't hurt, and you don't have to rebuild everything that afternoon. What helps nobody is making them crawl, because you'll teach them to keep their next update to themselves.
 
@@ -709,11 +711,11 @@ Everyone who gets this far is carrying the same question.
 
 *If I can never really be certain about anyone, if impressions aren't evidence, if intent can't be read, if my own instrument is bent and the tests take months, how am I ever supposed to trust another person again?*
 
-The answer is that you were never doing it the way you think you were. If you flinch when a text arrives, you are exactly where a careful person would be after what you have been through.
+The answer may sound odd, so let's slow down: you were never doing it the way you think you were. And if you flinch when a text arrives, that's no flaw. You're exactly where a careful person would be after what you've been through.
 
 ## Trust was never a verdict
 
-People imagine trust as a conclusion, reached, and then relaxed into. The certainty that needs doesn't exist. What people do instead, including everyone you know with good relationships, is extend trust in increments, notice what happens, and revise.
+People imagine trust as a conclusion: you reach it, and then you relax into it. But the certainty that needs doesn't exist. What people do instead, including everyone you know with good relationships, is give trust a little at a time, notice what happens, and revise.
 
 ::: pull
 Trust is a **practice**: give a little, notice, give a little more. Nobody has proof, and everybody manages anyway.
@@ -744,12 +746,12 @@ Here's a staircase for a new person you've no reason to fear: a friend, a partne
 | 6. The soft parts | Your history, your fears, what hurt you. | Does it ever come back to you as a weapon? |
 :::
 
-Steps three and four are the ones people skip, because they're uncomfortable, and they're where the three signals show up. Can things be named ([The naming test](ch:the-naming-test))? Does repair happen ([Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit))? Does a no cost you ([The cost of "no"](ch:the-cost-of-no))? Those cover most of what matters, and none of them needs you to read anyone's mind.
+Steps three and four are the ones people skip, because they're uncomfortable. They're also where the three signals show up, so here they are as questions. Can things be named ([The naming test](ch:the-naming-test))? Does repair happen ([Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit))? Does a no cost you ([The cost of "no"](ch:the-cost-of-no))? Those three cover most of what matters, and none of them needs you to read anyone's mind.
 
 ## Rules for the stairs
 
 - **Start with what you can afford to lose.** Small confidences, small reliances. These are the ordinary increments every friendship is built from, and they happen to be information too.
-- **Match the stakes to the evidence.** Six months of good behaviour earns six months' worth of trust. That sounds cold, and it's simply proportion. You already do it with money.
+- **Match the stakes to the evidence.** Six months of good behaviour earns six months' worth of trust. That sounds cold, but it's simply proportion. You already do it with money.
 - **Revise in both directions.** Up as well as down. A reader who downgrades everyone, whatever they do, is bracing, and calling it weighing.
 - **A creak isn't a collapse.** One forgotten promise, owned and repaired, is a step that held under strain. That's better news than a step that's never been tested.
 - **Plan on being wrong sometimes.** You will be wrong, more than once, over a life. Everything else on this list stands on that.
@@ -762,7 +764,7 @@ Not in the sense of certainty, and you never needed to. People with good relatio
 
 Calibration, from [the first chapter](ch:you-learned-to-see-this-is-how-you-learn-to-weigh), means matching how sure you are to how often you're right. It can't stop you being deceived, because nothing does, and any book claiming otherwise should be checked against [Certainty is the tell](ch:certainty-is-the-tell).
 
-Its job is to make trust affordable. A person with no way to weigh has two strategies, and both are terrible: trust everyone and keep getting hurt, or trust nobody and be safe and alone. If you once trusted fast and paid for it, nobody had taught you the steps, and nobody learns the steps without a fall or two.
+Its job is to make trust affordable. A person with no way to weigh has two strategies, and both are terrible: trust everyone and keep getting hurt, or trust nobody and be safe and alone. If you once trusted fast and paid for it, that wasn't a flaw in you. Nobody had taught you the steps, and nobody learns the steps without a fall or two.
 
 Someone who can weigh has a third option. They can extend trust early, because they'll notice. They can be wrong on a Tuesday and correct by Friday. They can risk being close to people, because being wrong is no longer catastrophic. It's recoverable.
 
@@ -799,7 +801,7 @@ Gloria checks her calendar, and says yes.
 :::
 
 ::: warn Steps are for people who've passed the gate
-This staircase is for people you have no reason to fear, and is never a reason to climb back toward someone who hurt you, threatened you, or frightened you: if that's where you are, go to [When weighing stops](ch:when-weighing-stops). Anyone who demands you skip steps ("If you loved me you'd trust me") is telling you how they treat a no. If someone hands you this chapter to argue that you owe them trust, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+This staircase is for people you have no reason to fear, and is never a reason to climb back toward someone who hurt you, threatened you, or frightened you. If that's where you are, go to [When weighing stops](ch:when-weighing-stops). Anyone who demands you skip steps ("If you loved me you'd trust me") is telling you how they treat a no. If someone hands you this chapter to argue that you owe them trust, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 :::
 
 ::: bridge longafter:trust-as-a-practice
@@ -808,7 +810,7 @@ If trust was used against you, [Trust as a practice](/longafter/trust-as-a-pract
 
 ## What this was for
 
-The rest of this library taught you to recognise something that had been happening to you without a name. That was necessary, and it wasn't enough. Recognition on its own can produce a person who sees the machinery everywhere and can't get close to anyone, which can end up as the same [isolation](/playbook/isolation), chosen this time. The point of learning to weigh is to stop having to see through everyone.
+The rest of this library taught you to recognise something that had been happening to you without a name. That mattered, but it wasn't enough on its own. Recognition can leave you seeing the machinery everywhere and unable to get close to anyone, which can end up as the same [isolation](/playbook/isolation), chosen this time. The point of learning to weigh is to stop having to see through everyone.
 
 You can put the instrument down now. It'll be there when you need it, for the days when something starts to feel wrong, and a person who runs it all the time isn't safer, only further away. If you're afraid of someone, none of this applies: keep the alarm on and go to [When weighing stops](ch:when-weighing-stops).
 
