@@ -253,3 +253,18 @@ footer .credits{font-size:.95rem;color:var(--ink2)}
 @media (prefers-reduced-motion:reduce){::view-transition-group(kitcard){animation-duration:.01s}}
 @media print{.kitd{display:none!important}}
 [data-discreet] .kitd{box-shadow:none}
+
+/* v5.6: Movement V as the comp's full interlude: a giant V behind a larger mirror plate; a paper proof sheet lifts off the plate as it scrolls in (scroll-driven, where supported). Decorative only; no new words. */
+.path>li.interlude:nth-child(5)>details>summary{display:block;position:relative;padding:0 0 4px;min-height:0;padding-top:clamp(190px,58vw,300px)}
+.path>li.interlude:nth-child(5)>details>summary>*{position:relative;z-index:3}
+.path>li.interlude:nth-child(5) .il-n{position:absolute;z-index:1;left:-.03em;top:-4px;min-width:0;padding:0;border:0;pointer-events:none;font-size:0}
+.path>li.interlude:nth-child(5) .il-n::before{content:"V";display:block;font:400 clamp(11rem,50vw,17rem)/.78 var(--display);color:var(--verm);opacity:.9}
+.path>li.interlude:nth-child(5)>details>summary::after{display:block;position:absolute;z-index:2;right:2px;top:clamp(54px,17vw,92px);width:min(66%,340px);height:auto;aspect-ratio:800/597;box-shadow:0 22px 34px -22px rgba(0,0,0,.7),0 4px 10px -4px rgba(0,0,0,.35)}
+@supports (animation-timeline:view()){
+.path>li.interlude:nth-child(5)>details>summary::before{content:"";position:absolute;z-index:2;right:2px;top:clamp(54px,17vw,92px);width:min(66%,340px);aspect-ratio:800/597;background:var(--card,#f0e6cc);background-image:var(--tex,none);background-size:500px;transform-origin:100% 0;transform:rotate(2deg);box-shadow:0 10px 20px -10px rgba(0,0,0,.5);pointer-events:none;animation:v8lift linear both;animation-timeline:view();animation-range:entry 20% cover 42%}
+@keyframes v8lift{from{transform:rotate(2deg);opacity:1}to{transform:rotate(-24deg) translate(12%,-46%);opacity:0}}
+}
+@media (prefers-reduced-motion:reduce){.path>li.interlude:nth-child(5)>details>summary::before{display:none}}
+@media (forced-colors:active){.path>li.interlude:nth-child(5) .il-n::before{color:CanvasText}.path>li.interlude:nth-child(5)>details>summary::before{display:none}}
+@media print{.path>li.interlude:nth-child(5) .il-n::before,.path>li.interlude:nth-child(5)>details>summary::before{display:none}.path>li.interlude:nth-child(5)>details>summary{padding-top:0}}
+[data-discreet] .path>li.interlude:nth-child(5) .il-n::before,[data-discreet] .path>li.interlude:nth-child(5)>details>summary::before{display:none}[data-discreet] .path>li.interlude:nth-child(5)>details>summary{padding-top:0}

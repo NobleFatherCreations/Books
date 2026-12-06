@@ -8,23 +8,23 @@ Every alarm was installed by somebody. Yours went in during a stretch of your li
 
 It is still tuned to that room.
 
-Calibration, as [the first chapter](ch:you-learned-to-see-this-is-how-you-learn-to-weigh) defined it, means an alarm that goes off about as often as there's something there. Every alarm gets calibrated somewhere, and this is where you dig up yours.
+Remember calibration from [the first chapter](ch:you-learned-to-see-this-is-how-you-learn-to-weigh)? It means an alarm that goes off about as often as there's something there. Every alarm gets calibrated somewhere, and in this chapter we dig up where yours was.
 
-Nothing in you broke. A person who learns, at nine or nineteen or thirty-four, that a particular silence comes before shouting grows a fast, very reliable alarm for that silence, and it may have kept you safe for years. The trouble is that it doesn't know the danger is over, and it doesn't check ID.
+Nothing in you broke. If you learned, at nine or nineteen or thirty-four, that a particular silence comes before shouting, you grew a fast, very reliable alarm for that silence, and it may have kept you safe for years. The trouble is that it doesn't know the danger is over, and it doesn't check ID.
 
 ## What is hypervigilance?
 
-Hypervigilance is a threat alarm with the threshold turned down and the speed turned up. You scan faces and messages for danger without deciding to, and in relationships you read a partner's tone before their words. Clinicians list it among the symptoms of PTSD, but having it doesn't mean you have PTSD.
+Hypervigilance is a threat alarm with the threshold turned down and the speed turned up. In plain terms, you scan faces and messages for danger without deciding to, and you read a partner's tone before their words. Clinicians list it among the symptoms of PTSD, but having it doesn't mean you have PTSD.
 
-It tends to grow wherever danger was real and hard to predict. It fires on *resemblance* rather than evidence, because in the place that built it there was no time to gather evidence. So the system learned to act on the first two notes of the song.
+It tends to grow wherever danger was real and hard to predict. It fires on *resemblance* rather than evidence. Here's why: in the place that built it there was no time to gather evidence. So the system learned to act on the first two notes of the song.
 
 Now it fires on anyone who hits those two notes: a similar build, a similar kind of silence, someone who pauses before answering the way your father did.
 
-The alarm is real, and it's reporting something true. What it reports is *this resembles the thing that hurt me.* That's information about your history. It isn't yet information about the person in front of you.
+The alarm is real, and it's reporting something true. Here's the thing to hold onto: what it reports is *this resembles the thing that hurt me.* That's information about your history. It isn't yet information about the person in front of you.
 
 ## The dig
 
-Treat the alarm like an archaeologist treats a find: work out which layer it came out of before you decide what it means. There are usually three, and in each you ask the same question.
+Think of it like this. Treat the alarm like an archaeologist treats a find: work out which layer it came out of before you decide what it means. There are usually three, and in each you ask the same question.
 
 ::: ask
 Ask yourself: whose voice does this alarm sound like?
@@ -34,17 +34,17 @@ Ask it literally. You can usually answer in seconds, and the answer is rarely th
 
 ### Layer one: the room you grew up in
 
-This is the deepest layer and the oldest tuning. Here you learned what anger sounded like before it arrived, what a closed door meant, and which questions were safe to ask. These alarms often land in the body before they become a thought: a drop in the stomach, a sudden urge to be very helpful. Tone, volume or a sigh in the next room sets them off now.
+This is the deepest layer and the oldest tuning. Here you learned what anger sounded like before it arrived, what a closed door meant, and which questions were safe to ask. You may notice these alarms in your body before you have a thought: a drop in the stomach, a sudden urge to be very helpful. Tone, volume or a sigh in the next room sets them off now.
 
 If the voice is your mother's and you're forty-one, in a meeting about quarterly targets, the alarm is filing its report from 1994.
 
 ### Layer two: the worst relationship
 
-The middle layer is tuned to one person, very precisely. You learned their warning signs the way you learn which stair creaks, and a lot of it is still good.
+The middle layer is tuned to one person, very precisely. You learned their warning signs the way you learn which stair creaks, and a lot of that learning is still good.
 
-This layer holds a second setting people don't expect, which is relief. If someone hurt you and then came back warm, your system learned that their return felt like safety. That's the hook in [hoovering](/playbook/hoovering-relief-bait): the person who set the alarm off turns up offering to switch it off. The relief is real. It still isn't evidence that anything changed.
+This layer holds a second setting people don't expect, and it's relief. Say someone hurt you and then came back warm. Your system learned that their return felt like safety. That's the hook in [hoovering](/playbook/hoovering-relief-bait): the person who set the alarm off turns up offering to switch it off. The relief is real. It still isn't evidence that anything changed.
 
-If the voice is your ex's and the person in front of you is a new date who checked his phone once, the alarm may be reading from the old file. If he keeps doing what your ex did, that's behaviour, not resemblance.
+If the voice is your ex's and the person in front of you is a new date who checked his phone once, the alarm may be reading from the old file. That doesn't make you foolish for noticing. If he keeps doing what your ex did, that's behaviour, not resemblance.
 
 ### Layer three: the internet
 
@@ -52,24 +52,24 @@ This is the newest layer, and the only one you installed yourself, at 1am, one v
 
 Now it fires on "phrases narcissists use" that turn out to be phrases everyone uses, like "I'm tired" and "Can we talk about this later?" You've said both this week.
 
-The internet gave a lot of people the words for what happened to them. It also hands out other people's alarms for free. If the honest answer to "whose voice?" is an account with two million followers that has never met your partner, that's a layer-three alarm, and the easiest to turn down: you can stop feeding it.
+The internet gave a lot of people the words for what happened to them. It also hands out other people's alarms for free. If the honest answer to "whose voice?" is an account with two million followers that has never met your partner, that's a layer-three alarm, and it's the easiest layer to turn down, because you can stop feeding it.
 
 ## Two more questions for the dig
 
-Is it trauma or a real red flag? Often both, and the feeling can't tell you, because both arrive with the same certainty. A trauma-tuned alarm points at resemblance. A red flag shows up in behaviour you could describe to a stranger, and [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) sorts it. The next chapter gives you a ten-minute test for whether there's anything present-tense to sort.
+Is it trauma or a real red flag? Often both, and the feeling alone can't tell you, because both arrive with the same certainty. Here's the difference. A trauma-tuned alarm points at resemblance. A red flag shows up in behaviour you could describe to a stranger, and [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) helps you sort it. The next chapter gives you a ten-minute test for whether there's anything present-tense to sort.
 
-Once you have the voice, ask two more.
+Once you have the voice, there are two more questions to ask.
 
 1. *What era does this belong to?* If the feeling comes with a decade attached, a kitchen, a song, a smell, the alarm is coming from an old layer.
-2. *Am I responding to the size of this event, or to the size of the thing it reminds me of?* This one does the sorting: a mismatch can mean you're reading history rather than the present, unless this event is one more in a pattern you can describe. [When people say you're overreacting](ch:when-people-say-youre-overreacting) has the full size check.
+2. *Am I responding to the size of this event, or to the size of the thing it reminds me of?* This one does the sorting. If the two don't match, you may be reading history rather than the present, unless this event is one more in a pattern you can describe. [When people say you're overreacting](ch:when-people-say-youre-overreacting) has the full size check.
 
 ## Your alarm is often right
 
 Calling your alarm wrong would be the same move the people who hurt you made, in kinder language.
 
-Hypervigilance can be *right*. People who grew up reading a dangerous adult can become very alert to small signals, because they had to. A very sensitive instrument is excellent at detection and prone to false alarms.
+Hypervigilance can be *right*. People who grew up reading a dangerous adult can become very alert to small signals, because they had to. Here's the catch: a very sensitive instrument is excellent at detection and also prone to false alarms.
 
-So treat its output as a first reading. Let it tell you *look here*. Don't let it tell you *you already know*. Your history is yours to dig through, privately, by choice. If it feels heavy, go slowly or with a trauma-informed therapist. If the person you're worried about says your alarm is only your trauma talking, that is the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) warns about.
+So what do you do with it? Treat its output as a first reading. Let it tell you *look here*. Don't let it tell you *you already know*. Your history is yours to dig through, privately, by choice. If it feels heavy, go slowly or with a trauma-informed therapist. If the person you're worried about says your alarm is only your trauma talking, that is the move [This book in the wrong hands](ch:this-book-in-the-wrong-hands) warns about.
 
 ## The one place it stays in charge
 
@@ -134,19 +134,19 @@ You do not need to justify a decision that costs you an inconvenience when the o
 
 Your gut is a pattern detector with a grudge, and sometimes the grudge is against exactly the right person.
 
-It can't be dismissed either: dismissing it is how people get talked back into houses they had already correctly decided to leave. So take it seriously first, then sort it.
+You can't just dismiss it either, because dismissing it is how people get talked back into houses they had already correctly decided to leave. So take it seriously first, then sort it.
 
 ## Why the gut deserves respect
 
-Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and fast. Intuition earns trust where situations repeat and you've had feedback on your guesses; it earns much less with a stranger or a new situation, which is when you most want it.
+Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and fast. There's one catch. Intuition earns trust where situations repeat and you've had feedback on your guesses. With a stranger or a new situation it earns much less, and that's exactly when you most want it.
 
 Almost everyone has overridden that signal to be polite, and sometimes it costs a lot. If you have, that's understandable: you were trying to be fair.
 
 ## What is a smoke-alarm reading?
 
-A smoke-alarm reading is a gut feeling that arrives as certainty but won't unpack into specifics. You reach for details and find only atmosphere: "something about him," "bad energy," "I just knew." Often it has fired on resemblance, the alarm from [the last chapter](ch:your-detector-has-a-history), rather than on anything this person did, but not always, and from the inside you can't tell which. Present-tense signals and old resemblance feel identical.
+A smoke-alarm reading is a gut feeling that arrives as certainty but won't unpack into specifics. You reach for details and find only atmosphere: "something about him," "bad energy," "I just knew." Often it has fired on resemblance, the alarm from [the last chapter](ch:your-detector-has-a-history), rather than on anything this person did. Not always, though, and from the inside you can't tell which. That's the problem: present-tense signals and old resemblance feel identical.
 
-[Chapter one](ch:you-learned-to-see-this-is-how-you-learn-to-weigh) split one evening into what happened and what it resembled. A camera records only what was said or done, and a **sensor** reading is a feeling with camera facts behind it: things a camera would have caught, in the present tense.
+[Chapter one](ch:you-learned-to-see-this-is-how-you-learn-to-weigh) split one evening into what happened and what it resembled. Picture a camera in the room. It records only what was said or done, and a **sensor** reading is a feeling with camera facts behind it: things a camera would have caught, in the present tense.
 
 ## The ten-minute test
 
@@ -160,9 +160,9 @@ A **sensor** reading unpacks into camera facts, and they sound like this: *he an
 
 What you've stopped doing counts too, because a camera would have recorded it: *I stopped bringing things up. I rehearse a sentence before I say it. I read his mood before I speak.* Your own shrinking is a camera fact.
 
-A **smoke alarm** reading resists unpacking, and the camera test is hard on vibes: "he had a dark energy" becomes "he wore a black jacket and didn't laugh at my joke." That still counts for something: it's a reading about how you felt, and you treat it as one.
+A **smoke alarm** reading resists unpacking. The camera test is hard on vibes: "he had a dark energy" becomes "he wore a black jacket and didn't laugh at my joke." That still counts for something. It's a reading about how you felt, so treat it as exactly that.
 
-Being unable to put a feeling into words is common, after trauma, in a second language, and when the details have been trained out of you, and it doesn't make the feeling false. If you get only atmosphere, the response is caution and a second person, not dismissal.
+If you can't put the feeling into words, you're in good company. It's common after trauma, in a second language, and when the details have been trained out of you, and it doesn't make the feeling false. If you get only atmosphere, the response is caution and a second person, not dismissal.
 
 ::: tree What did ten minutes give you?
 - If you're frightened for your safety, or there's been a threat → Skip the test. Leave with a plan, decline, or get somewhere safe; if you share a home, talk to a service first. Go to [When weighing stops](ch:when-weighing-stops).
@@ -172,7 +172,7 @@ Being unable to put a feeling into words is common, after trauma, in a second la
 - If you got a loop of "what if" that every answer feeds → That may be anxiety rather than your gut. [Gut feeling or anxiety](ch:gut-feeling-or-anxiety) has the table.
 :::
 
-These tests are aids, and a worried mind can bend them, finding camera facts for a fear it already holds or none for a danger it can't yet name. If tone is hard for you to read, camera facts help most. Go through your list with one person you trust before you act on it.
+These tests are aids, and a worried mind can bend them, finding camera facts for a fear it already holds or none for a danger it can't yet name. If tone is hard for you to read, camera facts help most. Either way, go through your list with one person you trust before you act on it.
 
 ## Camera fact or smoke alarm? Sort seven real ones
 
@@ -194,7 +194,7 @@ Trust it enough to look at what changed, and not enough to convict. A gut pickin
 
 A change like that is a reason to ask. It is never a reason to check their phone, follow them or go through their things. That is control, and a new passcode can be someone protecting themselves.
 
-Reading someone's accounts, playlists or messages at 2am for signs of a secret life doesn't answer the question. It feeds it. See [The state you're judging from](ch:the-state-youre-judging-from) and [The file that builds itself](ch:the-file-that-builds-itself).
+Reading someone's accounts, playlists or messages at 2am for signs of a secret life is tempting, and it's understandable. It doesn't answer the question, though. It feeds it. See [The state you're judging from](ch:the-state-youre-judging-from) and [The file that builds itself](ch:the-file-that-builds-itself).
 
 ## When the gut was right
 
@@ -218,7 +218,7 @@ Liking him was no mistake: warmth can be real and still sit beside a request for
 
 Dread you can't explain is still worth acting on **for safety**. If you can't name why you don't want to get in the car, don't get in the car. The same goes for going home.
 
-The distinction is between *protecting yourself*, which needs no evidence at all, and *concluding something about a person*, which does. You can decline the ride and hold the question open. Those aren't in conflict, and confusing them is why people either ignore their instincts or convict on them.
+Here's the difference. *Protecting yourself* needs no evidence at all. *Concluding something about a person* does. You can decline the ride and hold the question open. Those aren't in conflict, and confusing them is why people either ignore their instincts or convict on them.
 
 ## Say it back
 
@@ -283,7 +283,7 @@ Start with the "what an answer does" column and read down. A real signal gets *m
 
 You can, with one adjustment. Anxiety makes your alarm fire more often, so a feeling alone counts for less and specifics count for more. If you can name what you'd point to, weigh it like anyone would. If you can't, let the feeling make you careful, not certain.
 
-There's research on the trap. In a 1995 study, Arnoud Arntz and colleagues found that people with anxiety disorders inferred danger from their own anxious feelings as well as from the facts, while people without them went by the facts. They called it ex-consequentia reasoning: *I feel afraid, so there must be something to be afraid of.* Your fear is a reading about you. Treat it as one, and go and find the facts about them, unless you're afraid of them: then act first.
+There's research on the trap. In a 1995 study, Arnoud Arntz and colleagues found that people with anxiety disorders inferred danger from their own anxious feelings as well as from the facts, while people without them went by the facts. They called it ex-consequentia reasoning: *I feel afraid, so there must be something to be afraid of.* Your fear is real, and it's a reading about you. Treat it as one, and go and find the facts about them. The exception is if you're afraid of them: then act first.
 
 Having anxiety doesn't make you wrong. Anxious people get lied to, cheated on and controlled like everyone else, and a person who wants to control you will find your anxiety very convenient. "That's just your anxiety," used to close down a specific question, is something the Pattern Decoder calls [trash-can diagnosis](/playbook/accountability-evasion-via-diagnosis-trash-can-diagnosis).
 
@@ -291,15 +291,15 @@ Having anxiety doesn't make you wrong. Anxious people get lied to, cheated on an
 
 OCD-type doubt is about certainty itself. It asks whether you *really* love them, *really* trust them, or are *really* sure, and no answer counts for long. Checking and reassurance feel like they should help, and instead the doubt comes back hungrier. A gut feeling settles when it gets a real answer. Only a clinician can tell you whether it's OCD.
 
-Researchers have a name for the relationship version: Guy Doron and colleagues describe relationship obsessive-compulsive disorder (ROCD) as obsessive doubts centred on a partner or the relationship, with habits such as monitoring your own feelings and seeking reassurance.
+Researchers have a name for the relationship version. Guy Doron and colleagues describe relationship obsessive-compulsive disorder (ROCD) as obsessive doubts centred on a partner or the relationship, along with habits such as monitoring your own feelings and seeking reassurance.
 
-That matters for how you use this book. Most of it says *gather more information*. If what you've got is OCD-type doubt, more checking usually feeds it, which is why a therapist who knows OCD is a better next step than another chapter.
+Here's why that matters for how you use this book. Most of it says *gather more information*. If what you've got is OCD-type doubt, more checking usually feeds it, which is why a therapist who knows OCD is a better next step than another chapter.
 
 ## Is it intuition or attachment anxiety?
 
-Attachment panic fires on distance: a slow reply, a quiet evening, vague plans. It asks for contact, and contact calms it until the next gap. Intuition fires on behaviour, such as a story that changed or a promise that broke, and it stays put after they text back. If a reply fixes the feeling, the feeling was about the gap. Gaps used as punishment are different: that's a behaviour you can describe.
+Attachment panic fires on distance: a slow reply, a quiet evening, vague plans. It asks for contact, and contact calms it until the next gap. Intuition fires on behaviour, such as a story that changed or a promise that broke, and it stays put after they text back. If a reply fixes the feeling, then the feeling was about the gap. Gaps used as punishment are a different matter, because that's a behaviour you can describe.
 
-You've probably reread a short text for longer than it deserved. That was attachment panic. If you've ever pushed someone away by asking for one more reassurance, it makes sense: the feeling was trying to close a gap that hurt. What reply speed can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
+You've probably reread a short text for longer than it deserved. That was attachment panic, and it's a very human thing to do. If you've ever pushed someone away by asking for one more reassurance, that makes sense: the feeling was trying to close a gap that hurt. What reply speed can and can't tell you is in [Reading a text message](ch:reading-a-text-message).
 
 ## Is it intuition or trauma?
 
@@ -309,7 +309,7 @@ The full dig, layer by layer, is in [Your detector has a history](ch:your-detect
 
 ## Is it anxiety or manipulation?
 
-It can be both, and each can feed the other. Anxiety reads threat into ordinary things. Manipulation makes ordinary-looking things threatening on purpose, and living with it makes most people anxious. So skip the question of which one it is. Note what the other person did, in specifics, in your head or where only you can reach it, and notice whether it keeps happening. If you're afraid for your safety, it doesn't matter which of the five feelings it is.
+It can be both, and each can feed the other. Anxiety reads threat into ordinary things. Manipulation makes ordinary-looking things threatening on purpose, and living with it makes most people anxious. So you don't have to settle which one it is. Instead, note what the other person did, in specifics, in your head or where only you can reach it, and notice whether it keeps happening. If you're afraid for your safety, it doesn't matter which of the five feelings it is.
 
 ## The table at midnight
 
@@ -372,15 +372,15 @@ Picture two rulers held side by side. One measures the event. The other measures
 
 ## Ruler one: the event
 
-Place it on [the gradient](ch:the-gradient), the seven-position dial from rude to abusive. A forgotten call sits near the left end; reading your private messages sits well to the right. Be honest in both directions. The dial runs three tests: did it shrink your freedom, does it keep happening, and what happened when you named it?
+Start by placing it on [the gradient](ch:the-gradient), the seven-position dial from rude to abusive. A forgotten call sits near the left end, and reading your private messages sits well to the right. Be honest in both directions. The dial uses three tests: did it shrink your freedom, does it keep happening, and what happened when you named it?
 
 ## Ruler two: your reaction
 
-Split the reaction in two: your feeling and your action get measured separately.
+Split the reaction in two, because your feeling and your action get measured separately.
 
-Feelings don't have to be proportionate. You can feel furious about a mug left on the counter, and that's allowed. Actions have to be sized: what you said, how loudly, what you did, and for how long. "Overreacting" is only a fair word for actions.
+Feelings don't have to be proportionate. You can feel furious about a mug left on the counter, and that's allowed. Actions are different. They have to be sized: what you said, how loudly, what you did, and for how long. "Overreacting" is only a fair word for actions.
 
-Then add history. A big reaction to a small event can be the right size for the fortieth time. If so, say the fortieth time out loud, because the other person can only see tonight's mug. If the history is older than this relationship, [Your detector has a history](ch:your-detector-has-a-history) helps.
+Then add history. That matters, because a big reaction to a small event can be the right size for the fortieth time. If so, say the fortieth time out loud, because the other person can only see tonight's mug. If the history is older than this relationship, [Your detector has a history](ch:your-detector-has-a-history) helps.
 
 ## Then check who's holding the rulers
 
@@ -409,17 +409,17 @@ Ask yourself: if I list only what I said and did, does it fit the size of what h
 
 People who were told for years that they overreact start shrinking things before anyone else can: "It's fine, she only reads my messages when she's stressed." By the time they describe it, the event has been pre-measured down to nothing. After years of being told you're too much, making it small first can feel like the only safe way to say it.
 
-If that's you, use the friend test from the tree. Your friend's partner reading their messages whenever they're stressed is not something you'd call fine.
+If that's you, there's nothing wrong with you. It's a habit with a reason behind it. Use the friend test from the tree. Your friend's partner reading their messages whenever they're stressed is not something you'd call fine.
 
 ## How do I know if I'm overreacting in a relationship?
 
-Ask whether your actions matched where the event sits on the gradient, whether you're reacting to one time or a pattern, and who is telling you you're overreacting. The same two rulers work at work and with family. [Weighing a boss](ch:weighing-a-boss) and [Weighing family](ch:weighing-family) apply them to those rooms.
+Ask three things. Did your actions match where the event sits on the gradient? Are you reacting to one time or a pattern? And who is telling you you're overreacting? The same two rulers work at work and with family. [Weighing a boss](ch:weighing-a-boss) and [Weighing family](ch:weighing-family) apply them to those rooms.
 
 ## Why do people say "you're overreacting"?
 
 Sometimes because your reaction honestly looked too big. Sometimes because it works: it moves the conversation from what they did to how you responded. If the original thing never gets discussed, "you're overreacting" is a tactic.
 
-When you're told you're overreacting, you can agree to look at your reaction and still keep the original topic on the table.
+When you're told you're overreacting, you can agree to look at your reaction and still keep the original topic on the table. Here's how that can sound.
 
 {safe}
 
@@ -513,7 +513,7 @@ question: What biases affect how I judge people, and how do I check for them?
 seo: Cognitive biases in relationships: 8 to check in yourself
 short: Cognitive biases in relationships are the mental shortcuts people judge each other through: blaming character over circumstance, reading hostility into accidents, letting one trait colour everything, weighting bad over good. These cognitive biases push toward suspicion of decent people and toward excuses for harmful ones. You can't switch them off, but each has a quick counter-move. Check them.
 ---
-Your brain judges people with shortcuts. They're fast, they're usually fine, and they go wrong in predictable directions. You aren't special: everyone has them, including everyone who has ever written a book about them. This one included.
+Your brain judges people with shortcuts. They're fast, they're usually fine, and they go wrong in predictable directions. You're in good company: everyone has them, including everyone who has ever written a book about them. This one included.
 
 Here's a field guide, like a birdwatcher's except every bird lives in your head. Each card has the name, what it does, how it looks in the wild, and one move that checks it.
 
@@ -561,7 +561,7 @@ In a 1980 study, Kenneth Dodge had boys hear that a peer had ruined their work, 
 
 In 1977, Richard Nisbett and Timothy Wilson showed students one of two videos of the same lecturer, acting either warm or cold. Students who saw him warm found his accent appealing; students who saw him cold found it irritating. They didn't know their overall impression was doing it.
 
-The halo is a controlling person's best friend: concerns about how they treat you get answered with how much everyone loves them, a move the Pattern Decoder calls [halo effect exploitation](/playbook/halo-effect-exploitation).
+The halo is a controlling person's best friend. Your concerns about how they treat you get answered with how much everyone loves them. The Pattern Decoder calls that move [halo effect exploitation](/playbook/halo-effect-exploitation).
 
 ### 4. Negativity bias
 
@@ -619,11 +619,11 @@ Geraldine Downey and Scott Feldman, in 1996, described people high in rejection 
 
 ## Can bias make me miss abuse?
 
-Yes. People think of bias as the thing that makes you paranoid, but several of these push toward excuses. The halo turns a charming partner's cruelty into banter. Motivated reasoning protects a relationship you've invested years in. Hindsight bias then blames you for not seeing it sooner. Before you correct for a bias, check which direction it's pushing you.
+Yes. People think of bias as the thing that makes you paranoid, but several of these push the other way, toward excuses. Here's how that works. The halo turns a charming partner's cruelty into banter. Motivated reasoning protects a relationship you've invested years in. Hindsight bias then blames you for not seeing it sooner. Before you correct for a bias, check which direction it's pushing you.
 
-If one of them once led you to excuse someone who didn't deserve it, that is what brains do under strain.
+If one of them once led you to excuse someone who didn't deserve it, please go easy on yourself. That is what brains do under strain.
 
-Everyone has all eight, including the person telling you you're biased. If someone uses this chapter to wave away something you've seen, ask which bias and which counter-move, then run it yourself; if it's the person you're worried about, see [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+Everyone has all eight, including the person telling you you're biased. If someone uses this chapter to wave away something you've seen, ask which bias and which counter-move, then run it yourself. If it's the person you're worried about, see [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
 ## Three cards on a Tuesday
 
