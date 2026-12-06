@@ -8,17 +8,17 @@ Week three. They know your coffee order. They've met your dog on video. They've 
 
 You're delighted. You're also reading this at 1am, phone dimmed against your chest, and neither the delight nor the reading needs an apology.
 
-Both are allowed. What you can know in the first ninety days is less than you'd like. What you can notice is more than you think.
+Both are allowed. Here's the honest bit: what you can know in the first ninety days is less than you'd like. What you can notice is more than you think.
 
 ## What you can't know yet
 
 You can't know who they are in a month. Everyone is on their best behaviour early on, including you. They haven't met your "I'm fine" yet, and you haven't met their opinions about parking. Most of us have said "I don't normally do this" on a date we were very much normally doing.
 
-So the whole-person verdict is off the table. A pattern needs weeks to show itself, and you don't have the weeks yet ([One thing is not a pattern](ch:one-thing-is-not-a-pattern) counts them). Most new people are also ordinary, which is less exciting than the threads suggest ([Most people, most days](ch:most-people-most-days) explains why that matters).
+So a verdict on the whole person is off the table for now. A pattern needs weeks to show itself, and you don't have those weeks yet ([One thing is not a pattern](ch:one-thing-is-not-a-pattern) counts them). Most new people are also ordinary, which is less exciting than the threads suggest ([Most people, most days](ch:most-people-most-days) explains why that matters).
 
 ## What you can know: the dual-control car
 
-Picture a driving-school car with two sets of pedals: the learner drives, and the instructor has a brake on the passenger side. A new relationship is that car with both of you in it. Either of you can drive fast. The thing to notice is whether your brake still works.
+Think of it like this. Picture a driving-school car with two sets of pedals: the learner drives, and the instructor has a brake on the passenger side. A new relationship is that car with both of you in it. Either of you can drive fast. What matters is whether your brake still works.
 
 - **Enthusiasm** drives fast, and slows down when you press your brake. They might be a bit disappointed, but they still slow down.
 - **Love bombing** drives fast, and treats your brake as a fault. It argues with the pedal, sulks about the pedal, or puts its foot down harder.
@@ -42,7 +42,7 @@ Ask yourself: have I actually pressed the brake yet, or only worried about it at
 
 "I've never felt this way about anyone" in week two is either true or a line, and both versions sound the same. The line version is identical on everyone it's used on, like a mail merge with your name typed in.
 
-The Pattern Decoder files the pieces separately: [love bombing](/playbook/love-bombing) itself, [future faking](/playbook/future-faking) for the cottage in March, [premature exclusivity](/playbook/premature-exclusivity) for "delete the apps, I already have", and [mirroring on demand](/playbook/mirroring-on-demand) for the person who loves every one of your favourite bands. The last stage, where the warmth is withdrawn once you're attached, is the [idealise, devalue, discard cycle](/playbook/idealize-devalue-discard-cycle).
+If you'd like names for the pieces, the Pattern Decoder files them separately: [love bombing](/playbook/love-bombing) itself, [future faking](/playbook/future-faking) for the cottage in March, [premature exclusivity](/playbook/premature-exclusivity) for "delete the apps, I already have", and [mirroring on demand](/playbook/mirroring-on-demand) for the person who loves every one of your favourite bands. The last stage, where the warmth is withdrawn once you're attached, is the [idealise, devalue, discard cycle](/playbook/idealize-devalue-discard-cycle).
 
 ## The first ninety days
 
@@ -50,7 +50,7 @@ Here is what's ordinary, what to notice and when to press the brake, stage by st
 
 **Week one.** Ordinary: lots of questions, some nerves, a slightly edited version of their life. Worth noticing: how they talk about exes ([Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker) has that one), and how they treat the waiter. Press the brake if: they want a promise of exclusivity before a second date. If they push after you say no to anything physical, you're past braking: see the warning further down.
 
-**Month one.** Ordinary: plans for the next few weeks, meeting a friend or two, your first small disagreement. Worth noticing: the first no, in either direction. Press the brake if: they're planning years ahead, asking you to drop friends or apps, or sharing something enormous on date two and then expecting your secrets in return. The Decoder calls that last one [premature vulnerability](/playbook/premature-vulnerability-trauma-dumping), and it leaves you owing a secret.
+**Month one.** Ordinary: plans for the next few weeks, meeting a friend or two, your first small disagreement. Worth noticing: the first no, in either direction. Press the brake if: they're planning years ahead, asking you to drop friends or apps, or sharing something enormous on date two and then expecting your secrets in return. The Decoder calls that last one [premature vulnerability](/playbook/premature-vulnerability-trauma-dumping), and the trouble is that it leaves you feeling you owe a secret back.
 
 **Month three.** Ordinary: less performance on both sides. Worth noticing: what happens to the warmth when you have a life of your own that week. Press the brake if: you've started adapting in advance, checking their mood before you mention plans. That's the climate from [Conflict or control](ch:conflict-or-control), arriving early.
 
@@ -58,17 +58,17 @@ Here is what's ordinary, what to notice and when to press the brake, stage by st
 
 Friendships get love bombed too. The new friend who calls you their best friend after one weekend, wants every evening, tells you a huge secret in hour two and gets oddly cold about your older friends is running the same pattern without the flowers.
 
-The communication researcher Jeffrey Hall estimated how much time it takes to make a friend. Roughly 50 hours together takes you from acquaintance to casual friend, about 90 to friend, and more than 200 to close friend. Those are averages, measured on friendship, and people vary. Still, someone calling you their best friend after a weekend has skipped about 190 hours of the course and is asking for the certificate.
+Here's a useful yardstick. The communication researcher Jeffrey Hall estimated how much time it takes to make a friend. Roughly 50 hours together moves you from acquaintance to casual friend, about 90 hours to friend, and more than 200 to close friend. Those are averages, measured on friendship, and people vary. Still, someone calling you their best friend after a weekend has skipped about 190 hours of the course and is asking for the certificate.
 
 ## Is it love bombing, or am I just not used to being treated well?
 
-Sometimes the second. If your last relationship was cold, ordinary kindness can feel suspicious, and your alarm calls it love bombing. What makes something love bombing is what it does to your freedom. How nice it feels doesn't come into it. Kindness that respects your pace is kindness. Kindness that needs you to keep up is pressure. And if you've said no to something and they argued with it, that wasn't your history talking. That was the brake.
+Sometimes it is the second, and that's nothing to feel silly about. If your last relationship was cold, ordinary kindness can feel suspicious, and your alarm calls it love bombing. What makes something love bombing is what it does to your freedom. How nice it feels doesn't come into it. Kindness that respects your pace is kindness. Kindness that needs you to keep up is pressure. And if you've said no to something and they argued with it, that wasn't your history talking. That was the brake.
 
 [Your detector has a history](ch:your-detector-has-a-history) covers alarms built in an old relationship, and so does the Long After chapter in the bridge below. [The gut: sensor or smoke alarm?](ch:the-gut-sensor-or-smoke-alarm) and [Gut feeling or anxiety?](ch:gut-feeling-or-anxiety) tell a sensor reading from early-dating panic.
 
 ## Press the brake on purpose
 
-You don't need to invent a test. Early dating hands you dozens of natural brakes: a night you're busy, a weekend you're not ready for, a topic you'd rather not discuss yet. Use a real one.
+So how do you actually find out? You don't need to invent a test. Early dating hands you dozens of natural brakes: a night you're busy, a weekend you're not ready for, a topic you'd rather not discuss yet. Use a real one.
 
 Say it once, warmly, and without a speech. Then notice the next few days. [The cost of "no"](ch:the-cost-of-no) has the price list (temperature, access, framing), and it works on someone you've known for a month as well as on someone you've known for ten years.
 
@@ -148,11 +148,11 @@ Every family has a seating plan nobody wrote down, and everyone knows exactly wh
 
 Picture one long table on a holiday. You arrived forty minutes ago and already feel about fourteen. You're thirty-eight, you manage a team of twelve, and you've caught yourself sulking in your childhood bedroom under a poster of a band you now deny liking.
 
-Families are the hardest people to weigh. Your detector was built in this house, so the house reads as normal. Leaving costs more. And every one of them can say the sentence that ends arguments: "We're your family." So weigh the table one chair at a time.
+Families are the hardest people to weigh, and here's why. Your detector was built in this house, so the house reads as normal. Leaving costs more. And every one of them can say the sentence that ends arguments: "We're your family." So let's weigh the table one chair at a time.
 
 ## Am I overreacting about my parents?
 
-Maybe. Check the size (does your reaction match what they did today, or what they've done for twenty years?) and the price. If a no costs a sulk, they're difficult. If it costs money, access, or your siblings' goodwill, it's control.
+Maybe, and it's fair to ask. Check two things. First, the size: does your reaction match what they did today, or what they've done for twenty years? Second, the price. If a no costs a sulk, they're difficult. If it costs money, access, or your siblings' goodwill, it's control.
 
 [When people say you're overreacting](ch:when-people-say-youre-overreacting) has the full size-match. With family the second ruler matters more, because "you're overreacting" is often the family's way of closing a subject that's been closed since 1997.
 
@@ -160,7 +160,7 @@ Maybe. Check the size (does your reaction match what they did today, or what the
 
 He asks whether you're "still doing the website thing" as if it were a phase. He has strong views on the gravy. He's told the same story about the time the car broke down since you were nine, and he's asleep by eight.
 
-Weigh him with the three tests from [the gradient](ch:the-gradient). Freedom: does anything shrink? No. You do the website thing, he grumbles, and nothing else happens. Repetition: it happens every year. Response: you told him once, years ago, that the job comments got to you. He grumbled, then toned it down for a month or two.
+Let's weigh him with the three tests from [the gradient](ch:the-gradient). Freedom: does anything shrink? No. You do the website thing, he grumbles, and nothing else happens. Repetition: it happens every year. Response: you told him once, years ago, that the job comments got to you. He grumbled, then toned it down for a month or two.
 
 **Difficult.** He costs you an evening and some patience.
 
@@ -186,7 +186,7 @@ Run the audience test first ([Is it you, or is it everyone?](ch:is-it-you-or-is-
 
 **A minimiser.** He smooths things over, in a house where peace was expensive. That still costs you, and you're allowed to say so. He doesn't hold anything over you, though, and he may be scared of the same thing you are.
 
-Families hand out roles, and the roles outlast childhood. One child gets to be the good one, which the Decoder calls [golden child elevation](/playbook/golden-child-elevation). Another gets blamed for everything, which is [scapegoating](/playbook/scapegoating). A third ends up looking after the adults, which is [parentification](/playbook/parentification). Siblings in different roles grew up in different families under the same roof, which is why you can describe the same childhood and disagree about everything.
+It helps to know that families hand out roles, and the roles outlast childhood. One child gets to be the good one, which the Decoder calls [golden child elevation](/playbook/golden-child-elevation). Another gets blamed for everything, which is [scapegoating](/playbook/scapegoating). A third ends up looking after the adults, which is [parentification](/playbook/parentification). Siblings in different roles grew up in different families under the same roof, which is why you can describe the same childhood and disagree about everything.
 
 ## Chair four: your grandmother
 
@@ -198,21 +198,21 @@ Weigh it with [Difference is not malice](ch:difference-is-not-malice). She has n
 
 ## Chair five: you
 
-You arrived with a script. You're braced for your mother before she's said anything, and you snapped at your dad about the gravy. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you. If you have ever driven home convinced you were the unreasonable one, that conviction may well have been learned in this house.
+This chair isn't about blame, just honesty. You arrived with a script. You're braced for your mother before she's said anything, and you snapped at your dad about the gravy. Some of what happens at this table is you, reacting to the family you had at fourteen instead of the one in front of you. If you have ever driven home convinced you were the unreasonable one, that conviction may well have been learned in this house.
 
-That doesn't cancel anything above. Your mother's prices are real. But [Your detector has a history](ch:your-detector-has-a-history), and this is the room it was built in, so check it here, except that fear of what they'd actually do is information, not history.
+That doesn't cancel anything above. Your mother's prices are real. But [Your detector has a history](ch:your-detector-has-a-history), and this is the room it was built in, so it's worth checking here. One exception: fear of what they'd actually do is information, not history.
 
 ## Am I the toxic one in my family?
 
-Check the same way you checked them. What does your no cost other people? Do relatives adapt around your moods, or rehearse before telling you things? Are you like this with everyone, or only at home? Being the one who finally objects doesn't make you toxic. Charging people for their choices would.
+That's a fair question, and asking it is a good sign. Check the same way you checked them. What does your no cost other people? Do relatives adapt around your moods, or rehearse before telling you things? Are you like this with everyone, or only at home? Being the one who finally objects doesn't make you toxic. Charging people for their choices would.
 
 [Am I the one doing it?](ch:am-i-the-one-doing-it) asks the questions properly.
 
 ## Is my parent controlling or just difficult?
 
-Difficult parents criticise, nag and sulk, but your choices stay yours. Controlling parents need to approve them: your no gets punished, they reach into your adult life (money, keys, partner, children), and other relatives deliver the message. Disapproval is allowed. Punishment is the line.
+Difficult parents criticise, nag and sulk, but your choices stay yours. Controlling parents need to approve them. Your no gets punished, they reach into your adult life (money, keys, partner, children), and other relatives carry the message. Disapproval is allowed. Punishment is the line.
 
-Add power. A parent who holds your deposit, your childcare, your visa sponsorship or your inheritance, or whose care you depend on, can make an ordinary request work as an order. [Power changes the meaning](ch:power-changes-the-meaning) shows how.
+There's one more thing to weigh: power. A parent who holds your deposit, your childcare, your visa sponsorship or your inheritance, or whose care you depend on, can make an ordinary request work as an order. [Power changes the meaning](ch:power-changes-the-meaning) shows how.
 
 ## Am I overreacting by stepping back from my parents?
 
@@ -232,7 +232,7 @@ Before you scroll up: difficult, controlling, or something else?
 
 ## Saying no to family
 
-Family arguments are hard to win because nobody's arguing about the thing. You're arguing about whether you love them. So keep the sentence about the plan, and keep the love out of the bargaining.
+Family arguments are hard to win because nobody's really arguing about the thing. It turns into an argument about whether you love them. So keep the sentence about the plan, and keep the love out of the bargaining.
 
 {safe}
 
@@ -246,7 +246,7 @@ Family arguments are hard to win because nobody's arguing about the thing. You'r
 **You:** "I know. I'm grateful. The twenty-eighth."
 :::
 
-Say the plan, say it again, and don't add reasons. Each reason is something new to argue with. Then notice the week.
+Say the plan, say it again, and don't add reasons, because each reason is something new to argue with. Then notice the week.
 
 A controlling parent can borrow this chapter ("You said yourself I'm just difficult"), but what a no costs decides the chair, and who says the word first decides nothing. And "you're controlling" can shut down any opinion at all; if someone uses this chapter to tell you your family's prices are in your head, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
@@ -317,9 +317,9 @@ Score your manager from 1 to 5 on each line, with one dated example each. If you
 | 6. Your exit | Can you take leave, transfer or get a reference? | They're disorganised about the forms | Leaving is made frightening: a hint about your reference, a threat to your visa or your next job |
 :::
 
-Now look at where the low scores sit.
+Now for the useful part: look at where the low scores sit.
 
-Lines 1 to 3 measure whether someone can manage. Lines 4 to 6 measure whether they're managing you: your no, your voice, your way out. Plenty of decent people score 2 on clarity. A boss who scores low on 4, 5 and 6 has stopped being bad at the work and started being good at controlling you.
+Lines 1 to 3 measure whether someone can manage. Lines 4 to 6 measure whether they're managing you: your no, your voice, your way out. Plenty of decent people score 2 on clarity. Here's what that tells you. A boss who scores low on 4, 5 and 6 has stopped being bad at the work and started being good at controlling you.
 
 A manager can borrow this chapter ("I'm just disorganised"), but disorganised managers don't punish nos, and the review is scored on examples, not on how they describe themselves. If anyone uses it to tell you your low scores are imagined, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
@@ -343,7 +343,7 @@ The useful word there is *sustained*. A manager who snaps at you once in a terri
 
 ## Is my boss trying to get me to quit?
 
-Sometimes. Look for several signs at once: targets that move only for you, sudden criticism after years of good reviews, being left out of meetings and emails, and a formal improvement plan nobody could pass. One of these is a bad patch. Several at once, starting after you objected to something, is a pattern worth documenting today, somewhere your employer can't see.
+Sometimes. Look for several signs at once: targets that move only for you, sudden criticism after years of good reviews, being left out of meetings and emails, and a formal improvement plan nobody could pass. Any one of these alone is just a bad patch. Several at once, starting after you objected to something, is a pattern worth documenting today, somewhere your employer can't see.
 
 The Decoder calls the slow version being [managed out through exhaustion](/playbook/managed-out-through-exhaustion). At Will has a chapter on [the improvement plan that is a termination](/atwill/the-improvement-plan-that-is-a-termination).
 
@@ -423,11 +423,11 @@ You know their ex's new partner's name, her job, and the name of her dog. Meanwh
 
 At this point you're a podcast they call into.
 
-Is it a hard season, or is it who they are? Draw the ledger and find out.
+So is it a hard season, or is it who they are? Let's draw the ledger and find out.
 
 ## Is my friend using me?
 
-Maybe, or maybe they're in a hard season. Look past now. In a hard season the giving runs one way for a while, there's a cause you can name, and small returns still happen. A one-sided friendship runs one way in the good times too. Ask for something small back, and notice what happens.
+Maybe, or maybe they're in a hard season. The way to tell is to look past now. In a hard season the giving runs one way for a while, there's a cause you can name, and small returns still happen. A one-sided friendship runs one way in the good times too. So ask for something small back, and notice what happens.
 
 ## The ledger
 
@@ -435,7 +435,7 @@ Everyone says friends don't keep score. Everyone also knows exactly who hasn't b
 
 A ledger isn't petty if you do it honestly, and honest means both columns. That's the difference from the rigged file in [The file that builds itself](ch:the-file-that-builds-itself): a rigged file only collects evidence against someone, and a ledger records what they gave too.
 
-Draw two columns: **what I gave**, **what I got**. Then draw it twice.
+Draw two columns: **what I gave**, **what I got**. Then draw it twice, for two different seasons.
 
 - **Season one** is now.
 - **Season two** is another time: a stretch when their life was fine, or better still, a stretch when *yours* wasn't.
@@ -474,7 +474,7 @@ The friend version of [the cost of "no"](ch:the-cost-of-no) has two halves.
 
 **Say a small no.** "I can't do tonight, I'm wiped." A friend in a hard season is disappointed and finds another way through the evening. A one-sided friend makes you pay for it: coldness, a guilt speech, or a message to someone else about how you've changed.
 
-**Ask for a small thing.** "Can you come with me to look at an apartment on Saturday?" A friend in a hard season says yes, or says "I can't this week, but I owe you," and means it. They're suddenly busy, every time. Skip this half if they're in a crisis right now.
+**Ask for a small thing.** "Can you come with me to look at an apartment on Saturday?" A friend in a hard season says yes, or says "I can't this week, but I owe you," and means it. A one-sided friend is suddenly busy, every time. Skip this half if they're in a crisis right now.
 
 Neither half needs a confrontation. Life provides both within two weeks.
 
@@ -500,7 +500,7 @@ Pulling back when you're empty doesn't make you a bad friend. It makes you a fri
 
 ## The ledger has a mirror
 
-Run it on yourself. Is there a friend whose ledger with you has tipped one way for a long time? Did you notice?
+Now run it on yourself, gently. Is there a friend whose ledger with you has tipped one way for a long time? Did you notice?
 
 Being the one in the long season isn't a failing. Leaving a hard stretch, especially an abusive relationship, can take years, and the friends who carried you may be tired. Saying so to them is a kind of repair. [Am I the one doing it?](ch:am-i-the-one-doing-it) has the wider self-check.
 
@@ -603,9 +603,9 @@ The healthy pack stays about the same size. The high-demand one keeps growing, a
 
 ## Can you leave and still be spoken to?
 
-If yes, it's probably not using belonging as a lock, however demanding it is; what it asks of your money and time still counts. If leaving means old friends go silent and your name stops being said, the group is using belonging as a lock.
+If yes, it's probably not using belonging as a lock, however demanding it is. What it asks of your money and time still counts, so weigh that separately. If leaving means old friends go silent and your name stops being said, the group is using belonging as a lock.
 
-In a healthy group, leaving is a change of schedule. In a high-demand group, leaving is treated as betrayal, and the punishment is the whole social world you built inside it. The Pattern Decoder calls it [ostracism](/playbook/ostracism). If you stayed longer than you now think you should have, you wanted belonging and found it; the price was set by the group, not by your wanting.
+In a healthy group, leaving is a change of schedule. In a high-demand group, leaving is treated as betrayal, and the punishment is the whole social world you built inside it. The Pattern Decoder calls it [ostracism](/playbook/ostracism). If you stayed longer than you now think you should have, you wanted belonging and found it. The price was set by the group, not by your wanting.
 
 You can often answer the question without leaving. Think of the last three people who left. Are they still spoken to? Are they spoken *about*? In what tone?
 
@@ -634,7 +634,7 @@ A rowing club that trains at 5am is demanding, and that's allowed. What separate
 
 Usually it's a business, but some run like a high-demand group. Weigh it the same way: what it asks in month twelve, and whether you're still spoken to after you stop selling. The US Federal Trade Commission says most people who join legitimate MLMs make little or no money, and some lose money.
 
-Look for the particular shape. Your friends and family become your market. Buying stock becomes the price of staying "active". Doubts get called negativity or a "poverty mindset". And the money you've already put in becomes the reason to put in more, which the Decoder calls [sunk cost exploitation](/playbook/sunk-cost-exploitation).
+Here's the shape to look for. Your friends and family become your market. Buying stock becomes the price of staying "active". Doubts get called negativity or a "poverty mindset". And the money you've already put in becomes the reason to put in more, which the Decoder calls [sunk cost exploitation](/playbook/sunk-cost-exploitation).
 
 ## Twelve months in
 
@@ -670,7 +670,7 @@ Before you scroll up: what does each one tell you?
 
 ## How to help someone in a group like this
 
-Don't attack the group. Arguments about the teaching can push people further in, because the group may have warned them that outsiders would say exactly that. Keep the relationship warm and the door open. Ask questions they can answer privately: "What would happen if you took a month off?" [Helping someone else weigh](ch:helping-someone-else-weigh) has the scripts.
+Don't attack the group, even when it's tempting. Arguments about the teaching can push people further in, because the group may have warned them that outsiders would say exactly that. Keep the relationship warm and the door open. Ask questions they can answer privately: "What would happen if you took a month off?" [Helping someone else weigh](ch:helping-someone-else-weigh) has the scripts.
 
 A group can borrow this chapter ("The door's open, look"), but the door is measured by who still speaks to you afterwards, and the four letters ask about control, not belief. If anyone uses it to tell you your doubts are the problem, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
