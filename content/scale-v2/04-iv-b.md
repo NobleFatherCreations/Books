@@ -27,9 +27,9 @@ The columns are the seats. The rows are what the pattern usually means.
 ::: compare The audience test
 | If it's… | In public, with you | In private, with you | With other people |
 |---|---|---|---|
-| Personality | Brusque | Brusque | Brusque with waiters, colleagues and his own mother too |
-| Intimacy | Warm, slightly managed | Shorter, more tired, less polite | Shorter with everyone close (siblings, parents, best friend), polite with acquaintances |
-| Targeting | Warm, attentive, jokes about how lucky they are | Cold, cutting, contemptuous | Easy and generous with everyone, including the people closest to them |
+| Personality | He's brusque | He's brusque | He's brusque with waiters, colleagues and his own mother too |
+| Intimacy | They're warm, but a little managed | They're shorter, more tired and less polite | They're shorter with everyone close (siblings, parents, best friend) and polite with acquaintances |
+| Targeting | They're warm and attentive, and joke about how lucky they are | They're cold, cutting and contemptuous | They're easy and generous with everyone, including the people closest to them |
 :::
 
 The bottom row has a Pattern Decoder page: [Dr Jekyll and Mr Hyde](/playbook/performative-public-affection-dr-jekyll-and-mr-hyde) (performative public affection), where public warmth is so convincing that your friends would never believe the private version.
@@ -58,7 +58,7 @@ Don't read their messages, track their location or recruit people into watching 
 
 Some behaviour really is saved for one relationship without being malicious. People are shorter with the ones they trust most, because they've stopped performing: endlessly patient at work and snappish at home, because home is the one place they stop managing themselves. You're nicer to the delivery driver than to whoever you live with. That's a real problem, and worth raising, but it isn't targeting.
 
-The question that separates them is **whether it tracks closeness or tracks being watched.** Worse specifically when nobody is watching, and switched off the moment a witness appears, is about being seen.
+The question that separates them is **whether it tracks closeness or tracks being watched.** If it's worse specifically when nobody is watching, and switches off the moment a witness appears, it's about being seen.
 
 ::: scene
 *Made up, but you've met these people.*
@@ -86,7 +86,7 @@ Cover the answers. Personality, intimacy or targeting?
 - He mocks your accent at home, and goes quiet mid-sentence when his sister walks in. || That's targeting. A behaviour that pauses when observed can be controlled.
 - Everyone you've dated for ten years has "turned out" cold with you and only you. || Turn the test around. You're the common factor, so [check the mirror](ch:am-i-the-one-doing-it) before the verdict.
 - He's snappish with you, his mother and his best friend, and polite with everyone else. Witnesses make no difference. || That's intimacy. Closeness wears down his manners. Worth raising, and a different problem from targeting.
-- Charming at the party, cold the moment the car doors shut. What do you ask yourself? || Would this still be happening if someone walked in right now? Then look at the other two columns.
+- He's charming at the party and cold the moment the car doors shut. What do you ask yourself? || Would this still be happening if someone walked in right now? Then look at the other two columns.
 - She's warm to you at dinner parties and silent and cold the moment the front door closes. With her friends she's warm all the time. || That's targeting. It's only you, and only when unwatched.
 :::
 
@@ -129,13 +129,13 @@ Now hand the card to four different people and let each of them say it to you.
 ::: compare The swap
 | Who says it | What saying no would cost you | What the sentence actually is |
 |---|---|---|
-| A friend who's moving apartments | A bit of guilt, and you help next time | A request |
-| A partner who controls the household money | The grocery money arrives late, with a speech about who pays for everything | An instruction, with a smile on it |
-| Your manager | Fewer shifts on the next schedule, and a cooler reference | An instruction you can't prove was one |
-| Your landlord, about letting a buyer view the apartment | Your lease renewal, which is to say your home | Whatever he wants to call it |
+| A friend who's moving apartments | You feel a bit guilty, and you help next time | It's a request |
+| A partner who controls the household money | The grocery money arrives late, with a speech about who pays for everything | It's an instruction, with a smile on it |
+| Your manager | You get fewer shifts on the next schedule, and a cooler reference | It's an instruction you can't prove was one |
+| Your landlord, about letting a buyer view the apartment | You risk your lease renewal, which is to say your home | It's whatever he wants to call it |
 :::
 
-The same fourteen words, read in the same tone. Four different sentences.
+It's the same fourteen words, said in the same tone, and it's four different sentences.
 
 ::: ask
 Ask yourself: what would a no cost here, and who would pay it?
@@ -215,11 +215,11 @@ If running the map on yourself was uncomfortable, [Power you didn't notice holdi
 Cover the answers. What has power turned each sentence into?
 
 ::: sort
-- Your manager: "Totally up to you whether you come to the Saturday training." || A request on paper, an instruction in practice, if skipping it would show on your review.
-- Your landlord, asking a third time whether you'd "consider" the higher rent early. || Persistence from someone who controls your home. The third ask is pressure.
-- A partner who holds all the money goes quiet after you buy a coat. || Silence you have to decode, from someone who controls what you need. Notice what happens to the money next.
+- Your manager: "Totally up to you whether you come to the Saturday training." || It's a request on paper and an instruction in practice, if skipping it would show on your review.
+- Your landlord, asking a third time whether you'd "consider" the higher rent early. || That's persistence from someone who controls your home. The third ask is pressure.
+- A partner who holds all the money goes quiet after you buy a coat. || That's silence you have to decode, from someone who controls what you need. Notice what happens to the money next.
 - Your roommate pays the rent on time and asks you, for the second time, to keep the noise down after eleven. You want to wave it off. What do you ask yourself? || What would a no cost here, and who would pay it? Here, nobody holds much over anybody. It's a request, and a fair one.
-- You, texting your intern at 10pm: "only if you're free!" || A request from you, an instruction to them. Run the map on yourself.
+- You, texting your intern at 10pm: "only if you're free!" || It's a request from you and an instruction to them. Run the map on yourself.
 :::
 
 ## Bad person, or just how it works here
@@ -271,11 +271,11 @@ Read across. The left column is what you saw, and how it can read. The right col
 |---|---|---|
 | Says the hard thing straight away. Can read as brutal, aggressive | In plenty of families and cultures, directness is respect: you tell the truth to people you take seriously | "Is that a decision, or are you thinking out loud?" |
 | Hints, softens, never says a flat no. Can read as evasive, manipulative | In many cultures a flat no is rude, and the no lives in the hint | "If this were a no, would you tell me straight out?" |
-| A flat face and voice. Can read as cold, hiding something | Common in many autistic people, and in people raised in undemonstrative homes | "I can't tell how you feel about this. Can you say?" |
-| Little eye contact. Can read as shifty, lying | Respect in some cultures, comfort for many autistic people, shyness for others | None. Eye contact tells you nothing about honesty |
-| Answers the question you asked, not the one you meant. Can read as obtuse, dodging | Literal processing, common in autistic people and in anyone speaking a second language | Ask the question you actually mean |
-| Short, blunt messages. Can read as rude, annoyed | A second language, where softeners ("would you possibly mind") are the hardest part to learn | "Are we okay?" once, then notice the next few weeks (one good answer isn't proof, because controlling partners adapt convincingly) |
-| Replies two days later. Can read as punishing you | A different generation or a different life, where messages are more like letters than conversation | "Is two days normal for you, or was it this message?" |
+| A flat face and voice. Can read as cold, hiding something | This is common in many autistic people, and in people raised in undemonstrative homes | "I can't tell how you feel about this. Can you say?" |
+| Little eye contact. Can read as shifty, lying | It can be respect in some cultures, comfort for many autistic people, and shyness for others | There's nothing to ask. Eye contact tells you nothing about honesty |
+| Answers the question you asked, not the one you meant. Can read as obtuse, dodging | They may be processing literally, which is common in autistic people and in anyone speaking a second language | Ask the question you actually mean |
+| Short, blunt messages. Can read as rude, annoyed | They may be writing in a second language, where softeners ("would you possibly mind") are the hardest part to learn | "Are we okay?" once, then notice the next few weeks (one good answer isn't proof, because controlling partners adapt convincingly) |
+| Replies two days later. Can read as punishing you | They may be from a different generation or a different life, where messages are more like letters than conversation | "Is two days normal for you, or was it this message?" |
 | Talks over you, loudly, at dinner. Can read as aggressive, dismissive | In plenty of families, overlapping talk is enthusiasm and silence would be the insult | "Do you want me to fight for the floor, or wait?" |
 | Never says thank you for small things, or says it constantly. Can read as arrogant, or fake | Gratitude and apology norms vary hugely; in some homes you only thank guests | "Does thanking you feel formal to you?" |
 | Keeps score of every penny, or never notices the bill. Can read as tight and controlling, or careless and using you | Money habits are class and family habits. Growing up with little or with plenty both leave marks. Not if the money is controlled, hidden or used to punish: that is [financial control](/playbook/financial-control) | "How did money work in your house?" |
@@ -332,11 +332,11 @@ Difference is not a shield. "That's just how we do things here" is a defence use
 Cover the answers, then decide.
 
 ::: sort
-- He replies a day late to everything, says that's how he is with everyone, and turns up on Sunday exactly as promised. || Difference. It explained itself, and he keeps his word.
-- "In my family we say what we think," after calling your work stupid in front of your friends, every time. You've stopped mentioning work. || Control wearing directness. Your moves shrank.
-- His family talks over each other at dinner and you leave feeling shouted at. || Probably difference. Ask how he'd like you to join in.
+- He replies a day late to everything, says that's how he is with everyone, and turns up on Sunday exactly as promised. || That's difference. It explained itself, and he keeps his word.
+- "In my family we say what we think," after calling your work stupid in front of your friends, every time. You've stopped mentioning work. || That's control wearing directness. Your moves shrank.
+- His family talks over each other at dinner and you leave feeling shouted at. || That's probably difference. Ask how he'd like you to join in.
 - Your new colleague's emails have no greeting and no sign-off, and you've decided she dislikes you. What do you ask yourself? || What rule did I assume she was breaking? Then ask her about her usual, once.
-- "In my family, partners don't see friends without asking first." || A rule about your life. Difference describes their own behaviour. A rule governs yours. [A boundary or a rule](ch:a-boundary-or-a-rule) sorts it.
+- "In my family, partners don't see friends without asking first." || That's a rule about your life. Difference describes their own behaviour. A rule governs yours. [A boundary or a rule](ch:a-boundary-or-a-rule) sorts it.
 :::
 
 ::: try Try it this week
@@ -411,11 +411,11 @@ Then trace your own complaint through the chart.
 
 With an institution, you frequently don't have to guess at all.
 
-- **Filed accounts.** Where the money comes from and where it goes.
-- **Registers and filings.** Who is in charge, who else they're connected to, how long they've been there.
-- **Court rulings and orders.** What courts and regulators have already found.
-- **Inquiries and reports.** Often thousands of pages of testimony, already gathered and published.
-- **Their own published policies.** Which you can hold up against what happened to you. That's frequently the fastest route to a finding.
+- **Filed accounts.** They show where the money comes from and where it goes.
+- **Registers and filings.** They show who is in charge, who else they're connected to and how long they've been there.
+- **Court rulings and orders.** They record what courts and regulators have already found.
+- **Inquiries and reports.** These are often thousands of pages of testimony, already gathered and published.
+- **Their own published policies.** You can hold these up against what happened to you, and that's frequently the fastest route to a finding.
 
 This is under-used because people don't know the documents exist. A letter that quotes an organisation's own complaints policy back to it, with the dates it missed, reads very differently on their side from a letter about how upset you are. Both are true. One of them has page numbers.
 
@@ -436,7 +436,7 @@ Sometimes, when your interests and the organisation's line up. HR's job is to pr
 ::: scene
 *Made up, but you've met these people.*
 
-Carol uses a wheelchair and lives on the fourth floor. The elevator has broken five times since spring, and when it's down she can't leave: no shopping, no physical therapy, no work. She's reported it each time. Every call handler is lovely. One says, "I'm so sorry, I'll escalate that personally."
+Carol uses a wheelchair and lives on the fourth floor. The elevator has broken five times since spring, and when it's down she can't leave: she can't shop, get to physical therapy or go to work. She's reported it each time. Every call handler is lovely. One says, "I'm so sorry, I'll escalate that personally."
 
 She stops asking whether her landlord cares, and draws the chart.
 
@@ -460,10 +460,10 @@ She writes one letter, quoting their own policy, listing the five dates she was 
 Cover the answers. Which of the five chart questions does each fact answer?
 
 ::: sort
-- They publish an independent safeguarding review every year, including the bad bits. || What is disclosed without being asked. Expensive, so it means something.
+- They publish an independent safeguarding review every year, including the bad bits. || That answers what is disclosed without being asked. It's expensive, so it means something.
 - Your gym has charged you twice for four months, and every person on the phone is lovely about it. What do you ask yourself? || What happened to the last person who complained? Then check where complaints go on the chart.
-- All three people who complained last year have since left. || What happens to people who raise things. The most revealing answer on the page.
-- Every decision is made "by the committee", and nobody can tell you who's on it. || Who decides. An unaccountable process.
+- All three people who complained last year have since left. || That answers what happens to people who raise things. It's the most revealing answer on the page.
+- Every decision is made "by the committee", and nobody can tell you who's on it. || That answers who decides, and the answer is an unaccountable process.
 :::
 
 ::: warn When an institution uses this chapter
@@ -520,7 +520,7 @@ Sometimes the reaction is engineered. Pressure is applied steadily until somethi
 
 Four questions. Answer each one about both of you, with recent, specific examples, not general impressions.
 
-**1. Who is afraid of whom?** Anger is cheap. Both people in a bad relationship get angry. Fear is different: it changes what you do. Fear of what the other person will do when you say something, not fear that they'll leave.
+**1. Who is afraid of whom?** Anger is cheap. Both people in a bad relationship get angry. Fear is different: it changes what you do. You're looking for fear of what the other person will do when you say something, not fear that they'll leave.
 
 **2. Who adapts in advance?** Who rehearses, edits, times their news for a good mood, checks the face before speaking? Who has stopped doing things to avoid a reaction? That's the climate described in [Conflict or control](ch:conflict-or-control), and it's usually the clearest answer on the page.
 
@@ -546,11 +546,11 @@ A controlling partner can borrow every line of this chapter ("I'm the one who's 
 
 ## Is it mutual abuse if we both do it?
 
-Usually not, though sometimes yes. "We both do it" often counts incidents instead of reading the pattern: one person controlled for months, the other snapped twice, and the snaps get counted the same. If one person is afraid and adapting and the other isn't, it isn't mutual, whatever the incident count says.
+Usually it isn't, though sometimes it is. "We both do it" often counts incidents instead of reading the pattern: one person controlled for months, the other snapped twice, and the snaps get counted the same. If one person is afraid and adapting and the other isn't, it isn't mutual, whatever the incident count says.
 
 Michael Johnson's typology, covered in [Conflict or control](ch:conflict-or-control), has a name for violence used against a controlling partner: violent resistance. And when Suzanne Swan and David Snow studied 108 women who had all used physical violence against a male partner in the previous six months, they classed about a third of them as victims rather than aggressors.
 
-That study was about women, but men are controlled and provoked into reacting too, and the reaction gets used against them the same way. "Mutual abuse" is a tidy phrase that lets friends stay neutral, and for the person doing the controlling it turns a clear pattern into a fog that is nobody's fault in particular.
+That study was about women, but men are controlled and provoked into reacting too, and the reaction gets used against them the same way. "Mutual abuse" is a tidy phrase that lets friends stay neutral. For the person doing the controlling, it turns a clear pattern into a fog that is nobody's fault in particular.
 
 ## When it really is both
 
@@ -564,7 +564,7 @@ But many domestic abuse services, including the US National Domestic Violence Ho
 
 ## Am I the toxic one or the victim?
 
-Possibly some of both, and one doesn't cancel the other. If you're the one who is afraid, adapting and paying for every no, a reaction you're ashamed of doesn't make you the abuser. If they're afraid of you, adapt around you and pay for their nos, being provoked doesn't make you the victim.
+It may be some of both, and one doesn't cancel the other. If you're the one who is afraid, adapting and paying for every no, a reaction you're ashamed of doesn't make you the abuser. If they're afraid of you, adapt around you and pay for their nos, being provoked doesn't make you the victim.
 
 ### If you snapped
 
@@ -610,9 +610,9 @@ Cover the answers. What does the fear test tell you?
 
 ::: sort
 - She shouted at him last night. He went out with his friends as planned, came home late and slept well. || A shout happened. Fear didn't. Look at the pattern, not the night.
-- He hasn't told her about his promotion yet. He's waiting for a good week. || Adapting in advance. That's the climate.
+- He hasn't told her about his promotion yet. He's waiting for a good week. || That's adapting in advance, and that's the climate.
 - You're both saying "you're the abuser", and you want a fair way to tell. What do you ask yourself? || Which of us listens for the other's key? Then answer the other three questions about both of you.
-- "I'm scared of you," he says, and checks her phone every night. || Claimed fear with no adaptation. The phone-checking is the finding.
+- "I'm scared of you," he says, and checks her phone every night. || That's claimed fear with no adaptation. The phone-checking is the finding.
 - She pushed past him when he stood in the doorway to stop her leaving the room. || Being blocked from leaving is a safety issue. Don't weigh it as a fair fight. Go to [When weighing stops](ch:when-weighing-stops).
 :::
 
