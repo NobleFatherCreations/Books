@@ -1,5 +1,9 @@
 # MEMORY — read this first, every session
 
+> **CREDIT AUDIT, ALL BOOKS (2026-12-06): report `docs/CREDIT-AUDIT-REPORT.md`, scanner `python3 scripts/credit-scan.py`
+> (detail `docs/CREDIT-SCAN.md`).** RED: Fractal, Fractal², Feminine, Festie Bible, Sacred Divide, Playground Protectors.
+> AMBER: Festie Codex, Fracture, Loop, Weighing, Long After, Silence, At Will, Repair. GREEN: Slow Take, Root, Listening Room.
+> Nothing fixed yet; awaiting owner go-ahead. Note: single-file books hold chapters in JS strings; scans must not drop <script>.
 > **DECODER v22 (2026-12-06): every credit names a person; the guide's own 162 names say "Name given by the Pattern Decoder (Noble Father Creations)" + research (never "coined by").** LIVE, deploy 6b14b86c5e422a36e5fd2fc9; v21 deploy 6b14b5a8edc2df98d04fa5db. **v21: source credits.** Dr Lisa A. Fontes wrote that "perspecticide" was used
 > without crediting Evan Stark. Owner rule (binding, all books): **every tactic, term or framework credits its source, visibly,
 > right under its name.** Register `content/decoder-v20/attributions.tsv` (367/367: related 162, concept 114, coined 43,
