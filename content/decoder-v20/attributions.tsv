@@ -1,0 +1,150 @@
+# Pattern Decoder attribution register (draft 2026-12-06; owner review needed before anything ships).
+# One line per tactic or pattern whose NAME or CONCEPT comes from a known person or work.
+# Format: Exact decoder name | kind | credit line shown under the tactic name | confidence
+#   kind: coined   = the term itself was coined by this person or work
+#         concept  = the idea comes from this research; the decoder may use its own name for it
+#         framework= the tactic appears in a published framework (Biderman, Lifton, Duluth, Evans, Gottman, Hassan, Forward)
+#   confidence: ok = well documented; verify = check the citation before publishing
+# Any decoder name NOT listed here is reported by the audit as "descriptive" (a plain-language name used in this guide).
+# Run: python3 scripts/decoder-attribution-audit.py
+
+Perspecticide | coined | Term coined by Evan Stark, Coercive Control (2007); developed by Lisa A. Fontes, Invisible Chains (2015) | ok
+Gaslighting | coined | Named after Patrick Hamilton's play Gas Light (1938); clinical use since the 1960s; see Robin Stern, The Gaslight Effect (2007) | ok
+DARVO (Deny, Attack, Reverse Victim & Offender) | coined | Term coined by Jennifer J. Freyd (1997) | ok
+FOG (Fear, Obligation, Guilt) | coined | Term coined by Susan Forward and Donna Frazier, Emotional Blackmail (1997) | ok
+Emotional Blackmail | coined | Term from Susan Forward and Donna Frazier, Emotional Blackmail (1997) | ok
+Emotional Blackmail via Self-Harm Threats | framework | Described by Susan Forward and Donna Frazier, Emotional Blackmail (1997), as "self-punisher" threats | ok
+Trauma Bonding | coined | Concept from Donald Dutton and Susan Painter, traumatic bonding research (1981) | ok
+Learned Helplessness Installation | concept | Learned helplessness: Martin Seligman and Steven Maier (1967) | ok
+Love Bombing | coined | Term first used of 1970s cult recruitment (Unification Church); see Margaret Singer, Cults in Our Midst (1995) | verify
+Forced Teaming | coined | Term coined by Gavin de Becker, The Gift of Fear (1997) | ok
+Commitment Traps / Foot-in-the-Door | concept | Foot-in-the-door: Jonathan Freedman and Scott Fraser (1966) | ok
+Door-in-the-Face | concept | Robert Cialdini and colleagues (1975) | ok
+That's-Not-All | concept | Jerry Burger (1986) | ok
+Legitimizing Paltry Contributions | concept | Robert Cialdini and David Schroeder (1976), "even a penny will help" | ok
+Disrupt-Then-Reframe | concept | Barbara Price Davis and Eric Knowles (1999) | ok
+Anchoring | concept | Amos Tversky and Daniel Kahneman (1974) | ok
+Halo Effect Exploitation | concept | Halo effect: Edward Thorndike (1920) | ok
+Confirmation Bias Exploitation | concept | Confirmation bias: Peter Wason (1960) | ok
+Sunk Cost Exploitation | concept | Sunk cost effect: Hal Arkes and Catherine Blumer (1985) | ok
+Manufactured Scarcity | concept | Scarcity principle: Robert Cialdini, Influence (1984) | ok
+False Consensus / Social Proof Pressure | concept | Social proof: Robert Cialdini, Influence (1984); false consensus effect: Lee Ross, David Greene and Pamela House (1977) | ok
+Favor Debt | concept | Reciprocity principle: Robert Cialdini, Influence (1984) | ok
+Intermittent Reinforcement / Push-Pull | concept | Intermittent reinforcement: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957) | ok
+Behavioral Conditioning | concept | Operant conditioning: B. F. Skinner (1938) | ok
+Extinction Bursts | concept | Extinction burst: behavioural research following B. F. Skinner (1938) | ok
+Negative Reinforcement Traps | concept | Negative reinforcement: B. F. Skinner (1938) | ok
+Double Binds | coined | Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956) | ok
+Contempt | framework | One of the "Four Horsemen" in John Gottman's research, Why Marriages Succeed or Fail (1994) | ok
+Stonewalling | framework | One of the "Four Horsemen" in John Gottman's research, Why Marriages Succeed or Fail (1994) | ok
+Thought-Stopping Clichés | coined | Term coined by Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Loaded Language | framework | "Loading the language": Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Mystical Manipulation | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Sacred Science | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Doctrine Over Person | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Dispensing of Existence | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Milieu Control | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Demand for Purity | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Forced Confession / Self-Criticism Rituals | framework | "Cult of confession": Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Behavior Control | framework | Steven Hassan's BITE model, Combating Cult Mind Control (1988) | ok
+Information Control | framework | Steven Hassan's BITE model, Combating Cult Mind Control (1988) | ok
+Thought Control | framework | Steven Hassan's BITE model, Combating Cult Mind Control (1988) | ok
+Emotion Control | framework | Steven Hassan's BITE model, Combating Cult Mind Control (1988) | ok
+Phobia Indoctrination / Catastrophizing | coined | "Phobia indoctrination": Steven Hassan, Combating Cult Mind Control (1988) | ok
+Omnipresence / Demonstrating Omnipotence | framework | Albert Biderman's Chart of Coercion (1957) | ok
+Enforcing Trivial Demands | framework | Albert Biderman's Chart of Coercion (1957) | ok
+Narrative Monopoly | framework | "Monopolization of perception": Albert Biderman's Chart of Coercion (1957) | ok
+Ritualized Exhaustion | framework | "Induced debility and exhaustion": Albert Biderman's Chart of Coercion (1957) | ok
+Sleep Deprivation | framework | "Induced debility and exhaustion": Albert Biderman's Chart of Coercion (1957) | ok
+Humiliation Rituals | framework | "Degradation": Albert Biderman's Chart of Coercion (1957) | ok
+Isolation | framework | Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (Domestic Abuse Intervention Project, 1984) | ok
+Intimidation | framework | Duluth Power and Control Wheel (Domestic Abuse Intervention Project, 1984) | ok
+Children as Leverage | framework | "Using children": Duluth Power and Control Wheel (Domestic Abuse Intervention Project, 1984) | ok
+Financial Control | concept | Economic abuse: Duluth Power and Control Wheel (1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008) | ok
+Micromanagement | concept | "Micro-regulation of everyday life": Evan Stark, Coercive Control (2007) | ok
+Countering | framework | Patricia Evans, The Verbally Abusive Relationship (1992) | ok
+Withholding / Silent Treatment | concept | "Withholding": Patricia Evans (1992); silent treatment research: Kipling Williams, Ostracism (2001) | ok
+Name-Calling Disguised as Humor | framework | "Abuse disguised as jokes": Patricia Evans, The Verbally Abusive Relationship (1992) | ok
+Ostracism | concept | Kipling Williams, Ostracism: The Power of Silence (2001) | ok
+Emotional Invalidation | concept | "Invalidating environment": Marsha Linehan, Cognitive-Behavioral Treatment of Borderline Personality Disorder (1993) | ok
+Triangulation | concept | Murray Bowen, family systems theory (1966; Family Therapy in Clinical Practice, 1978) | ok
+Parentification | coined | Ivan Boszormenyi-Nagy and Geraldine Spark, Invisible Loyalties (1973) | ok
+Enmeshment | coined | Salvador Minuchin, Families and Family Therapy (1974) | ok
+Splitting | concept | From psychoanalytic theory (Melanie Klein, 1946; Otto Kernberg, 1975) | ok
+Projection | concept | From Sigmund Freud's psychoanalytic theory | ok
+Mobbing | coined | Workplace mobbing: Heinz Leymann (1990) | ok
+Kafka Trapping | coined | Term coined by Eric S. Raymond (2010) | verify
+Burden of Proof Shifting / Sealioning | coined | "Sealioning": David Malki's Wondermark comic (2014) | ok
+Gish Gallop / Firehose of Falsehood | coined | "Gish gallop": Eugenie Scott (1994); "firehose of falsehood": Christopher Paul and Miriam Matthews, RAND (2016) | ok
+Motte-and-Bailey | coined | Term coined by Nicholas Shackel (2005) | ok
+Normalization / Overton Window Manipulation | coined | Overton window: Joseph Overton, Mackinac Center (1990s) | ok
+Astroturfing / Sock Puppets | coined | "Astroturfing": US Senator Lloyd Bentsen (1985) | ok
+Manufactured Consent | coined | Edward Herman and Noam Chomsky, Manufacturing Consent (1988), after Walter Lippmann, Public Opinion (1922) | ok
+Parasocial Manipulation Engineering | concept | Parasocial interaction: Donald Horton and Richard Wohl (1956) | ok
+Diffusion of Responsibility | concept | John Darley and Bibb Latané (1968) | ok
+Moral Disengagement | coined | Albert Bandura (1986; 1999) | ok
+Moral Licensing / Strategic Philanthropy | concept | Moral licensing: Benoît Monin and Dale Miller (2001) | ok
+Victim Blaming | coined | William Ryan, Blaming the Victim (1971) | ok
+Willful Blindness as Complicity | concept | Legal doctrine; see Margaret Heffernan, Willful Blindness (2011) | ok
+Repetition as Truth | concept | Illusory truth effect: Lynn Hasher, David Goldstein and Thomas Toppino (1977) | ok
+Priming / Narrative Seeding | concept | Priming: David Meyer and Roger Schvaneveldt (1971) | ok
+Reverse Psychology | concept | Psychological reactance: Jack Brehm (1966) | ok
+Pacing and Leading | concept | From neuro-linguistic programming: Richard Bandler and John Grinder (1975), after Milton Erickson | ok
+Mirroring-on-Demand | concept | Chameleon effect: Tanya Chartrand and John Bargh (1999) | ok
+Charismatic Authority Dependence | concept | Charismatic authority: Max Weber, Economy and Society (1922) | ok
+Authority Worship | concept | Obedience research: Stanley Milgram (1963) | ok
+Tokenism | concept | Rosabeth Moss Kanter, Men and Women of the Corporation (1977) | ok
+Forced Continuity | coined | One of the "dark patterns" named by Harry Brignull (2010) | ok
+Bait and Switch | concept | Long-standing consumer-law term; also one of Harry Brignull's "dark patterns" (2010) | ok
+Dark Patterns (AI-Adaptive) | coined | "Dark patterns": Harry Brignull (2010) | ok
+Catfishing | coined | From the documentary Catfish (2010) | ok
+Social Engineering | concept | Security usage popularized by Kevin Mitnick, The Art of Deception (2002) | ok
+Negging | coined | Term from the pickup-artist community, popularized by Neil Strauss, The Game (2005) | ok
+Context Collapse | coined | Alice Marwick and danah boyd (2011) | ok
+Intimate Image Abuse | concept | "Image-based sexual abuse": Clare McGlynn and Erika Rackley (2017) | ok
+Reproductive Coercion | concept | Elizabeth Miller and colleagues (2010) | ok
+Coerced Debt | coined | Angela Littwin (2012) | ok
+Debt Bondage | concept | Defined in the UN Supplementary Convention on the Abolition of Slavery (1956) | ok
+Document Confiscation | concept | A recognized human-trafficking indicator (International Labour Organization) | ok
+Legal Abuse | concept | "Paper abuse": Susan Miller and Nicole Smolter (2011) | verify
+Maternal Gatekeeping | coined | Sarah Allen and Alan Hawkins (1999) | ok
+Competitive Victimhood | concept | Masi Noor and colleagues (2012) | ok
+Objectification | concept | Objectification theory: Barbara Fredrickson and Tomi-Ann Roberts (1997); Martha Nussbaum (1995) | ok
+Dehumanization | concept | Nick Haslam (2006) | ok
+Stigma Marking | concept | Erving Goffman, Stigma (1963) | ok
+Exoticization | concept | Related to Edward Said, Orientalism (1978) | ok
+Conditional Love | concept | "Conditions of worth": Carl Rogers (1959) | ok
+Institutional Betrayal | coined | Carly Parnitzke Smith and Jennifer J. Freyd (2013) | ok
+Institutional Capture | concept | Regulatory capture: George Stigler (1971) | ok
+Information Cascades | coined | Sushil Bikhchandani, David Hirshleifer and Ivo Welch (1992) | ok
+Computational Propaganda | coined | Samuel Woolley and Philip Howard, Oxford Internet Institute (2017) | ok
+Pig Butchering (Long-Con Digital Fraud) | coined | Translation of the Chinese fraud term "sha zhu pan"; see Global Anti-Scam Organization reporting | verify
+Strategic Deception (Denial & Deception / D&D) | concept | Intelligence-studies term; see Roy Godson and James Wirtz, Strategic Denial and Deception (2002) | ok
+Group Consolidation / Chilling Effect | concept | "Chilling effect": US legal doctrine (Justice Brennan, Lamont v. Postmaster General, 1965) | verify
+Fawning | coined | Fawn response: Pete Walker, Complex PTSD: From Surviving to Thriving (2013) | ok
+Ambient Abuse / Atmosphere Control | coined | "Ambient abuse": Sam Vaknin (early 2000s) | verify
+Pity Plays | coined | "Pity play": Martha Stout, The Sociopath Next Door (2005) | ok
+Orbiting | coined | Term coined by Anna Iovine (2018) | verify
+Whataboutism | concept | A form of the classical tu quoque fallacy; "whataboutery" first recorded in Northern Ireland (1974) | verify
+False Dilemma | concept | Classical logical fallacy | ok
+False Equivalence | concept | Classical logical fallacy | ok
+False Authority | concept | Classical logical fallacy (appeal to authority) | ok
+Dog Whistling / Coded Signaling | concept | See Ian Haney López, Dog Whistle Politics (2014) | ok
+Stochastic Harassment Direction | concept | Adapted from "stochastic terrorism" (term from 2011 online writing; later studied by researchers) | verify
+Limited Hangout | coined | US intelligence jargon made public during Watergate (1973) | verify
+Smart-Home Coercion | concept | Reported by Nellie Bowles, New York Times (2018); studied by University College London's Gender and IoT project (2018) | verify
+Grooming Through Praise | concept | Grooming research: Samantha Craven, Sarah Brown and Elizabeth Gilchrist (2006) | ok
+Gatekeeper Grooming | concept | Grooming research: Samantha Craven, Sarah Brown and Elizabeth Gilchrist (2006) | ok
+Scapegoating | concept | René Girard, The Scapegoat (1982); also family systems theory | ok
+Golden Child Elevation | concept | Family-role theory: Virginia Satir and family systems research | verify
+Frame Control / False Framing | concept | Related to Erving Goffman, Frame Analysis (1974) | ok
+Weaponized Inclusion / Strategic Containment | concept | Related to "co-optation": Philip Selznick, TVA and the Grass Roots (1949) | verify
+Echo Chamber Construction | concept | Kathleen Hall Jamieson and Joseph Cappella, Echo Chamber (2008) | ok
+Data Harvesting | concept | Shoshana Zuboff, The Age of Surveillance Capitalism (2019) | ok
+Predictive Tracking | concept | Shoshana Zuboff, The Age of Surveillance Capitalism (2019) | ok
+Cognitive Overload | concept | Cognitive load theory: John Sweller (1988) | ok
+Toxic Positivity / Weaponized Optimism | concept | Related to "spiritual bypassing": John Welwood (1984) | ok
+Self-Gaslighting | concept | Extends gaslighting (see Robin Stern, The Gaslight Effect, 2007) | ok
+Idealize-Devalue-Discard Cycle | concept | Related to the cycle of violence: Lenore Walker, The Battered Woman (1979) | ok
+Minimization | framework | "Minimizing, denying and blaming": Duluth Power and Control Wheel (1984) | ok
+Blame-Shifting | framework | "Minimizing, denying and blaming": Duluth Power and Control Wheel (1984) | ok
