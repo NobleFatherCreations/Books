@@ -12,7 +12,7 @@ Both are allowed. What you can know in the first ninety days is less than you'd 
 
 ## What you can't know yet
 
-You can't know who they are. Not in a month. Everyone is on their best behaviour early on, including you. They haven't met your "I'm fine" yet, and you haven't met their opinions about parking. Most of us have said "I don't normally do this" on a date we were very much normally doing.
+You can't know who they are in a month. Everyone is on their best behaviour early on, including you. They haven't met your "I'm fine" yet, and you haven't met their opinions about parking. Most of us have said "I don't normally do this" on a date we were very much normally doing.
 
 So the whole-person verdict is off the table. A pattern needs weeks to show itself, and you don't have the weeks yet ([One thing is not a pattern](ch:one-thing-is-not-a-pattern) counts them). Most new people are also ordinary, which is less exciting than the threads suggest ([Most people, most days](ch:most-people-most-days) explains why that matters).
 
@@ -32,12 +32,12 @@ Ask yourself: have I actually pressed the brake yet, or only worried about it at
 ::: compare Enthusiasm or love bombing
 | | Enthusiasm | Love bombing |
 |---|---|---|
-| What it's about | You, specifically. Your actual stories, your odd job, your sister's name | A script that would fit anyone: "soulmate", "never felt this way", "you're different" |
-| The future | Next weekend, maybe a gig next month | Moving in, holidays, children, all before you've seen their kitchen |
-| When you slow it down | "Fair enough." Still there next week | Hurt, a speech, ten messages, or bigger gestures |
-| Gifts and favours | Easy to say no to, nothing owed | Arrive with a weight attached, and come up later |
-| Your friends and plans | Wants to meet them. Fine when you're busy | Wants you to themselves, or wins your friends over before you've decided |
-| Month three | Warmth settles into something ordinary | Warmth turns conditional, on when you comply and off when you don't |
+| What it's about | It's about you, specifically: your actual stories, your odd job, your sister's name | It's a script that would fit anyone: "soulmate", "never felt this way", "you're different" |
+| The future | They plan next weekend, maybe a gig next month | They talk about moving in, holidays and children before you've seen their kitchen |
+| When you slow it down | "Fair enough." They're still there next week | They get hurt, give a speech, send ten messages or make bigger gestures |
+| Gifts and favours | They're easy to say no to, and nothing is owed | They arrive with a weight attached and come up again later |
+| Your friends and plans | They want to meet them and are fine when you're busy | They want you to themselves, or win your friends over before you've decided |
+| Month three | The warmth settles into something ordinary | The warmth turns conditional: on when you comply and off when you don't |
 :::
 
 "I've never felt this way about anyone" in week two is either true or a line, and both versions sound the same. The line version is identical on everyone it's used on, like a mail merge with your name typed in.
@@ -117,9 +117,9 @@ Answer first, then tap.
 ::: sort
 - They take your "weekends only" well, and keep taking it well. || The brake works, so far. That's most of what month one can tell you.
 - It's week four, they're planning March, and you're reading about love bombing at 1am. What do you ask yourself? || Have I actually pressed the brake yet, or only worried about it at 1am? Then press it once, kindly.
-- In month one, what can you actually weigh? || The pace, and what happens to it when you press the brake.
-- A new friend calls you their best friend after one weekend. || Fast. Probably about 190 hours early. Notice how they take your other friends.
-- What separates enthusiasm from love bombing? || What the attention does when you ask for less of it. Enthusiasm adjusts. Love bombing argues, sulks or speeds up.
+- In month one, what can you actually weigh? || You can weigh the pace, and what happens to it when you press the brake.
+- A new friend calls you their best friend after one weekend. || That's fast, probably about 190 hours early. Notice how they take your other friends.
+- What separates enthusiasm from love bombing? || It's what the attention does when you ask for less of it. Enthusiasm adjusts. Love bombing argues, sulks or speeds up.
 :::
 
 ::: bridge longafter:dating-when-youre-ready-and-when-youre-not
@@ -160,7 +160,7 @@ Maybe. Check the size (does your reaction match what they did today, or what the
 
 He asks whether you're "still doing the website thing" as if it were a phase. He has strong views on the gravy. He's told the same story about the time the car broke down since you were nine, and he's asleep by eight.
 
-Weigh him with the three tests from [the gradient](ch:the-gradient). Freedom: does anything shrink? No. You do the website thing, he grumbles, and nothing else happens. Repetition: every year. Response: you told him once, years ago, that the job comments got to you. He grumbled, then toned it down for a month or two.
+Weigh him with the three tests from [the gradient](ch:the-gradient). Freedom: does anything shrink? No. You do the website thing, he grumbles, and nothing else happens. Repetition: it happens every year. Response: you told him once, years ago, that the job comments got to you. He grumbled, then toned it down for a month or two.
 
 **Difficult.** He costs you an evening and some patience.
 
@@ -224,8 +224,8 @@ Before you scroll up: difficult, controlling, or something else?
 
 ::: sort
 - A relative calls to say your mother is "devastated" and you should apologise. || Possibly proxy recruitment, if your mother sent it. The message has a sender, so any answer goes to the sender.
-- Your grandfather makes old-fashioned comments and drops them when you change the subject. || Difference. He controls nothing you need.
-- Your mother stops speaking to you for six weeks after you spend a holiday elsewhere. || Controlling. That's the price of a no.
+- Your grandfather makes old-fashioned comments and drops them when you change the subject. || That's difference. He controls nothing you need.
+- Your mother stops speaking to you for six weeks after you spend a holiday elsewhere. || That's controlling. That's the price of a no.
 - You snap at everyone within an hour of arriving, before anyone has said anything. || Check chair five. Your detector was built in this house.
 - You've told your parents you're not staying the whole week, and you're bracing for the reaction. What do you ask yourself? || When I say no to them, do I get a sigh or a bill?
 :::
@@ -362,11 +362,11 @@ Priti's lines 1 and 2 score low, and her lines 4 to 6 are fine. She has a bad bo
 Before you scroll up: which line does each one score?
 
 ::: sort
-- You declined unpaid Saturday work and your next schedule cut your hours. || Line 4, your no. That's a price.
-- No one has told you what a good month looks like. || Line 1, clarity. Bad management, unless it's kept vague on purpose.
+- You declined unpaid Saturday work and your next schedule cut your hours. || That's line 4, your no. That's a price.
+- No one has told you what a good month looks like. || That's line 1, clarity. It's bad management, unless it's kept vague on purpose.
 - Your manager asks if you can "just cover" another weekend, and you can't tell whether it's a question. What do you ask yourself? || What did my last no to this person cost me?
-- You mentioned a problem to a colleague, and your manager said "I hear you've been talking about me." || Line 5, your voice. Notice what happens next.
-- Your manager presented your analysis to the director as theirs. || Line 3, credit. Bad if careless, worse if it happens every time.
+- You mentioned a problem to a colleague, and your manager said "I hear you've been talking about me." || That's line 5, your voice. Notice what happens next.
+- Your manager presented your analysis to the director as theirs. || That's line 3, credit. It's bad if careless and worse if it happens every time.
 :::
 
 ## Six lines, scored
@@ -451,12 +451,12 @@ Ask yourself: when my life was the hard one, did they show up?
 ::: compare The two ledgers
 | | A hard season | One-sided |
 |---|---|---|
-| The cause | You can name it: a death, a breakup, illness, a job lost, a new baby | Always a crisis. A new one arrives as the last one ends |
+| The cause | You can name it: a death, a breakup, illness, a job lost, a new baby | There's always a crisis. A new one arrives as the last one ends |
 | They know | "Sorry, I'm all me at the moment" | It doesn't occur to them, or it's your job |
-| Small returns | Still happen: a text on your interview day, a card in the middle of their chaos | Only when they want the next thing |
-| Your good news | Heard, even if briefly | Ignored, topped, or turned back to them |
+| Small returns | They still happen: a text on your interview day, a card in the middle of their chaos | They only happen when they want the next thing |
+| Your good news | They hear it, even if briefly | They ignore it, top it or turn it back to themselves |
 | When you're out of capacity | They manage, or ask someone else | They sulk, or tell others you've abandoned them |
-| When it ends | The ledger tips back. "Your turn" | It doesn't end |
+| When it ends | The ledger tips back, and they say "Your turn" | It doesn't end |
 | Season two | They were there when yours was hard | They weren't, or they turned up for the gossip |
 :::
 
@@ -527,11 +527,11 @@ Maureen talks for two hours about her grandson's driving test.
 Before you scroll up: a hard season, or one-sided?
 
 ::: sort
-- When your relationship ended, she turned up with soup and stayed until midnight. || Season two, in her favour. Put it in the ledger.
+- When your relationship ended, she turned up with soup and stayed until midnight. || That's season two, in her favour. Put it in the ledger.
 - He only gets in touch when he needs the van, and he's been fine for two years. || Maybe one-sided, but two facts aren't a ledger. Draw season two before you decide.
 - Your friend has called every night for a month and you're starting to resent it. What do you ask yourself? || When my life was the hard one, did they show up?
-- He's been grieving for eight months and you're starting to feel tired. || Still a season. Grief runs on its own clock. Say what you can give, and keep giving that.
-- You said you couldn't talk tonight and she told your group chat you've "gone cold on her." || The cost of no. Notice whether it happens again.
+- He's been grieving for eight months and you're starting to feel tired. || It's still a season. Grief runs on its own clock. Say what you can give, and keep giving that.
+- You said you couldn't talk tonight and she told your group chat you've "gone cold on her." || That's the cost of no. Notice whether it happens again.
 :::
 
 ::: warn When the ledger closes
@@ -661,11 +661,11 @@ Shauna says yes.
 Before you scroll up: what does each one tell you?
 
 ::: sort
-- It was wonderful in month one. || Tells you almost nothing. Ask what it asks in month twelve.
-- The group's leader wants to approve who you date. || Behaviour control. Permission for major decisions.
+- It was wonderful in month one. || That tells you almost nothing. Ask what it asks in month twelve.
+- The group's leader wants to approve who you date. || That's behaviour control, which includes needing permission for major decisions.
 - You've been going for a year and you're wondering about taking a break. What do you ask yourself? || If I stopped going tomorrow, who would still speak to me?
-- Your team trains five days a week, and the coach shrugged when someone quit. || Demanding, with an open exit. That alone is allowed.
-- What are the four letters in Hassan's BITE model? || Behaviour, Information, Thought and Emotional control. One author's model of how groups control members. Use it for questions.
+- Your team trains five days a week, and the coach shrugged when someone quit. || That's demanding, with an open exit. That alone is allowed.
+- What are the four letters in Hassan's BITE model? || Behaviour, Information, Thought and Emotional control. It's one author's model of how groups control members, so use it for questions.
 :::
 
 ## How to help someone in a group like this
