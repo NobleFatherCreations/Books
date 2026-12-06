@@ -6,15 +6,15 @@ short: If they're nice to everyone but you, run three checks: how they treat oth
 ---
 Who else gets this version of them?
 
-You've probably been told "that's just how he is". Fine. Then why is he a delight at his sister's birthday, a charmer with your friends, and only like this with you, in the car, on the way home?
+You've probably been told "that's just how he is". Fine, let's take that seriously for a moment. If it's true, why is he a delight at his sister's birthday, a charmer with your friends, and only like this with you, in the car, on the way home?
 
-Picture a stage. Personality plays the same show to a full house and an empty one. Strategy checks the seats before it starts. Closeness wears down everyone's manners, so worse with everyone close is about intimacy. Worse only with you, only in private, and gone the moment someone walks in, is targeting.
+Think of it like a stage. Personality plays the same show to a full house and an empty one. Strategy checks the seats before it starts. Closeness wears down everyone's manners, so someone who is worse with everyone close to them is showing intimacy. Someone who is worse only with you, only in private, and fine the moment anyone walks in, is targeting.
 
 ## Personality is the same show every night
 
-A man who is brusque with waiters, colleagues, his mother and you is brusque. That may be unpleasant to live with, and it's no excuse if it shrinks your choices. A man who is warm with everyone and cutting only with you, only when nobody else is present, is targeting you.
+Take a man who is brusque with waiters, colleagues, his mother and you. He's brusque, full stop. That may be unpleasant to live with, and it's no excuse if it shrinks your choices. Now take a man who is warm with everyone and cutting only with you, only when nobody else is present. That's targeting you.
 
-Personality is expensive to switch on and off. A genuine short temper rarely waits politely for the in-laws to leave. Strategy is selective: it turns up where it's useful and disappears where it would cost something. "That's just how he is" has no answer to the plain observation that it's how he is with nobody else.
+Here's the clue. Personality is expensive to switch on and off. A genuine short temper rarely waits politely for the in-laws to leave. Strategy is selective: it turns up where it's useful and disappears where it would cost something. So "that's just how he is" has no answer to the plain fact that he isn't like this with anybody else.
 
 ::: ask
 Ask yourself: would this still be happening if someone walked in right now?
@@ -22,7 +22,7 @@ Ask yourself: would this still be happening if someone walked in right now?
 
 ## Three readings, one table
 
-The columns are the seats. The rows are what the pattern usually means.
+Here's the whole idea on one page. The columns are the seats. The rows are what the pattern usually means.
 
 ::: compare The audience test
 | If it's… | In public, with you | In private, with you | With other people |
@@ -40,11 +40,11 @@ The bottom row has a Pattern Decoder page: [Dr Jekyll and Mr Hyde](/playbook/per
 - **Across witnesses.** Does it change when someone else is in the room? A behaviour that reliably pauses when observed is telling you it can be controlled.
 - **Across stakes.** Does it appear only where they want something from you, or only when you've asked for something from them?
 
-You need all three. One friend saying "he's lovely with me" answers the first question and none of the others.
+You need all three, because each one covers what the others miss. One friend saying "he's lovely with me" answers the first question and none of the others.
 
 ## What if everyone is difficult with me?
 
-Then turn the test around. If every partner, roommate, boss and friend has turned out to be the problem, the one thing they share is you. That might be bad luck, a detector tuned to one kind of person ([Your detector has a history](ch:your-detector-has-a-history)), or it might be your own habits: [Am I the one doing it?](ch:am-i-the-one-doing-it) checks. Being treated badly more than once doesn't mean you caused it.
+Then turn the test around, gently. If every partner, roommate, boss and friend has turned out to be the problem, the one thing they share is you. That sounds blunt, so let's be kind about it. It might be bad luck, a detector tuned to one kind of person ([Your detector has a history](ch:your-detector-has-a-history)), or it might be your own habits: [Am I the one doing it?](ch:am-i-the-one-doing-it) checks. Being treated badly more than once doesn't mean you caused it.
 
 ## How to gather this without building a surveillance operation
 
@@ -56,9 +56,9 @@ Don't read their messages, track their location or recruit people into watching 
 
 ## Intimacy, or an audience?
 
-Some behaviour really is saved for one relationship without being malicious. People are shorter with the ones they trust most, because they've stopped performing: endlessly patient at work and snappish at home, because home is the one place they stop managing themselves. You're nicer to the delivery driver than to whoever you live with. That's a real problem, and worth raising, but it isn't targeting.
+Some behaviour really is saved for one relationship without being malicious. People are often shorter with the ones they trust most, because they've stopped performing. Think of someone endlessly patient at work and snappish at home, because home is the one place they stop managing themselves. Most of us are nicer to the delivery driver than to whoever we live with. That's a real problem, and worth raising, but it isn't targeting.
 
-The question that separates them is **whether it tracks closeness or tracks being watched.** If it's worse specifically when nobody is watching, and switches off the moment a witness appears, it's about being seen.
+So how do you tell the two apart? The question that separates them is **whether it tracks closeness or tracks being watched.** If it's worse specifically when nobody is watching, and switches off the moment a witness appears, it's about being seen.
 
 ::: scene
 *Made up, but you've met these people.*
@@ -92,7 +92,7 @@ Cover the answers. Personality, intimacy or targeting?
 
 ## If someone turns the audience test on you
 
-The test can be borrowed. "Everyone thinks you're the problem" sounds like an audience test, but check who counted the votes: if the "everyone" is people the other person briefed first, that's a [smear campaign](/playbook/smear-campaigns) with a hand-picked sample. And "I'm only like this with you because you provoke me" is the targeting pattern describing itself ([When you both say you're the victim](ch:when-you-both-say-victim) takes that line apart; see also [This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
+The test can be borrowed, so here's what that looks like. "Everyone thinks you're the problem" sounds like an audience test, but check who counted the votes: if the "everyone" is people the other person briefed first, that's a [smear campaign](/playbook/smear-campaigns) with a hand-picked sample. And "I'm only like this with you because you provoke me" is the targeting pattern describing itself ([When you both say you're the victim](ch:when-you-both-say-victim) takes that line apart; see also [This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
 
 The test is for working out what's happening, not a reason to stay longer while you collect results. If you're afraid of them, stop collecting and go to [When weighing stops](ch:when-weighing-stops).
 
@@ -135,7 +135,7 @@ Now hand the card to four different people and let each of them say it to you.
 | Your landlord, about letting a buyer view the apartment | You risk your lease renewal, which is to say your home | It's whatever he wants to call it |
 :::
 
-It's the same fourteen words, said in the same tone, and it's four different sentences.
+It's the same fourteen words, said in the same tone, and it's four different sentences. What changed is what a no would cost you.
 
 ::: ask
 Ask yourself: what would a no cost here, and who would pay it?
@@ -143,11 +143,11 @@ Ask yourself: what would a no cost here, and who would pay it?
 
 ## What is power?
 
-Power, in this book, means who can take what from whom, and how easily: money, housing, a job, a visa, the children, a reputation, a community you can't leave, physical size, being the person others believe. Whoever could cost the other more holds more power, whether or not they ever use it. It changes what words mean even when it's never used, because the person with less of it is always doing the arithmetic.
+Power, in this book, means who can take what from whom, and how easily: money, housing, a job, a visa, the children, a reputation, a community you can't leave, physical size, being the person others believe. Whoever could cost the other more holds more power, whether or not they ever use it. That's why it changes what words mean even when it's never used: the person with less of it is always doing the arithmetic.
 
 ## Map it before you judge the words
 
-Most people never do this out loud, and the person with less power has usually done it already, twice, in the shower. The five questions are our own tool, not a research finding. Keep them in your head, or somewhere the other person can't see.
+So what do you do with that? You draw a quick map of who holds what. Most people never do it out loud, and the person with less power has usually done it already, twice, in the shower. The five questions are our own tool, not a research finding. Keep them in your head, or somewhere the other person can't see.
 
 - What can they take away from me?
 - What can I take away from them?
@@ -155,22 +155,24 @@ Most people never do this out loud, and the person with less power has usually d
 - Who can end it more easily?
 - Who else would take their side, and who would take mine? Whose version would be believed?
 
-The answers don't decide the case. They decide how much the same behaviour means. Add the quiet ones: whose name is on the lease, who can drive, who has family nearby, who knows the passwords, who has somewhere else to sleep tonight.
+The answers don't decide the case. They tell you how heavy the same behaviour is. Then add the quieter, practical ones: whose name is on the lease, who can drive, who has family nearby, who knows the passwords, who has somewhere else to sleep tonight.
 
 ## What power does to ordinary behaviour
 
+Here's how it shows up in everyday life.
+
 - **Requests become instructions.** A boss saying "no pressure" has not removed the pressure. They've removed their name from it: [plausible deniability](/playbook/plausible-deniability).
 - **Persistence becomes coercion.** Asking three times is asking three times, from a peer. From someone who controls something you need, the third ask isn't a question.
-- **Silence becomes a message.** The less powerful interpret it, and assume the worst, because the worst is the safe guess. A hint about what might happen is [intimidation](/playbook/intimidation) even when nothing is said outright.
+- **Silence becomes a message.** The person with less power tries to read it, and assumes the worst, because the worst is the safe guess. A hint about what might happen is [intimidation](/playbook/intimidation) even when nothing is said outright.
 - **Jokes become policy.** If the head of the department jokes that holidays are for the weak, nobody books a holiday.
 - **Consent becomes unreadable.** Agreement from someone who can't afford to refuse tells you nothing about what they wanted. That includes sex: if you said yes to avoid a price, a sexual violence service will listen.
 - **Small complaints become big weapons.** Someone with access to formal channels can turn a minor disagreement into a warning, a report or a legal letter: [administrative escalation](/playbook/administrative-escalation).
 
 ## The view from the top is worse
 
-People with more power tend to see it less. In a 2003 review in *Psychological Review*, the psychologists Dacher Keltner, Deborah Gruenfeld and Cameron Anderson argued that having less power makes people more alert to threat and to the people above them, while having more makes people less attentive to what others think and want.
+People with more power tend to see it less. That may sound odd, so here's the idea. In a 2003 review in *Psychological Review*, the psychologists Dacher Keltner, Deborah Gruenfeld and Cameron Anderson argued that having less power makes people more alert to threat and to the people above them, while having more makes people less attentive to what others think and want.
 
-That research supports the psychology of power, not the map. The person with more power may not have noticed there's a map, and a person who is fully aware of it and does it anyway is making a choice.
+Keep in mind that the research supports the psychology of power, not the map. The person with more power may not have noticed there's a map, and a person who is fully aware of it and does it anyway is making a choice.
 
 ## Can I really say no to my boss?
 
@@ -184,11 +186,11 @@ For power at work in detail, [Where the power actually sits](/atwill/where-the-p
 
 ## Is it controlling if my partner earns all the money?
 
-Not on its own. It becomes control when the money is used to decide for you: an allowance you have to justify, spending checked line by line, access cut off after a disagreement. Ask: what happens to the money when you say no to something? If the honest answer frightens you, the Decoder's page on [financial control](/playbook/financial-control) describes the pattern, and [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) comes before any experiment.
+Not on its own. It becomes control when the money is used to decide for you: an allowance you have to justify, spending checked line by line, access cut off after a disagreement. The question to ask is what happens to the money when you say no to something. If the honest answer frightens you, the Decoder's page on [financial control](/playbook/financial-control) describes the pattern, and [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) comes before any experiment.
 
 ## Run the map in both directions
 
-This is the half readers skip. A map that only ever raises the bar for the people above you is just a way of collecting grievances. You hold power somewhere: over a report, a student, a younger sibling, a renter in your spare room, a partner who depends on your income, a child. There your bad mood is a passing weather event to you and the permanent climate to them, your casual preference is an instruction, and your "I'm fine" is something they'll spend two days decoding.
+This is the half readers skip, and it keeps the whole thing fair. A map that only ever raises the bar for the people above you is just a way of collecting grievances. Almost everyone holds power somewhere, and so do you: over a report, a student, a younger sibling, a renter in your spare room, a partner who depends on your income, a child. There your bad mood is a passing weather event to you and the permanent climate to them, your casual preference is an instruction, and your "I'm fine" is something they'll spend two days decoding.
 
 Finding that out can sting, and it doesn't make you cruel. What you do next is the part that counts.
 
@@ -230,9 +232,9 @@ Unaccountable power doesn't need malice to produce harm reliably. It only needs 
 
 That dissolves a question people waste years on: *are they a bad person, or is this just how it works here?* Often the honest answer is the second, and it changes nothing about whether it's harming you. If a partner is controlling you, you don't have to decide which.
 
-For an individual, the remedy is a conversation. For a structure, it's accountability: someone who can compel an answer, a route of appeal, a record. A new boss announcing a fresh start doesn't count: that's an [accountability reset](/playbook/accountability-reset). Structures get their own chapter, [Institutions weigh differently](ch:institutions-weigh-differently).
+So what do you do about it? For an individual, the remedy is a conversation. For a structure, it's accountability: someone who can compel an answer, a route of appeal, a record. A new boss announcing a fresh start doesn't count: that's an [accountability reset](/playbook/accountability-reset). Structures get their own chapter, [Institutions weigh differently](ch:institutions-weigh-differently).
 
-A controlling person can claim the map backwards: "You have all the power here. You could leave me any time." Power is measured by what each person can actually take from the other, not by who feels powerless, so run the map with a friend who has no stake in the answer ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
+There's one twist to watch for. A controlling person can claim the map backwards: "You have all the power here. You could leave me any time." Power is measured by what each person can actually take from the other, not by who feels powerless, so run the map with a friend who has no stake in the answer ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
 
 ::: try Try it today
 Take the sentence that's bothering you. In your head or where only you can reach it, note who said it and answer the five map questions in one line each. Then reread the sentence as if a friend with nothing over you had said it. If your reaction drops, the weight came from power. You're allowed to count it.
@@ -256,11 +258,11 @@ short: Red flag or just different? Many things that feel like red flags are diff
 Difference is a doubt tool, built for honest confusion. If you're afraid of someone, stop translating and go to [When weighing stops](ch:when-weighing-stops).
 :::
 
-You carry a rulebook for how people are supposed to behave. You never signed it, and you enforce it like a nightclub bouncer. Your family wrote most of it, and your region, class, generation, neurology and first language added chapters.
+You carry a rulebook for how people are supposed to behave. You never signed it, and all of us enforce it like nightclub bouncers. Your family wrote most of it, and your region, class, generation, neurology and first language added chapters.
 
-Because it's the only one you've lived inside, it feels like a plain description of normal, which is exactly why anyone breaking it seems to be doing it on purpose. If you've carried a hurt for days over a silence that turned out to be a habit, you were reading with the only rulebook you had.
+Because it's the only one you've lived inside, it feels like a plain description of normal. That's exactly why anyone who breaks it seems to be doing it on purpose. If you've carried a hurt for days over a silence that turned out to be a habit, you were reading with the only rulebook you had.
 
-So this chapter is a phrasebook. Behaviour has dialects, and a lot of what reads as cold, rude or evasive is someone speaking theirs. The aim is one extra question, not doubting what you felt. Often it's a difference: ask about their usual way before you ask about the incident. A difference explains itself and adjusts where it can. A red flag stays the same, or gets defended, after you've asked. ([The two errors](ch:the-two-errors-and-what-they-actually-cost) covers what a false positive costs.)
+So this chapter is a phrasebook. Behaviour has dialects, and a lot of what reads as cold, rude or evasive is someone speaking theirs. The aim is one extra question, not doubting what you felt. Often it turns out to be a difference, so ask about their usual way before you ask about the incident. Here's how you tell the two apart. A difference explains itself and adjusts where it can. A red flag stays the same, or gets defended, after you've asked. ([The two errors](ch:the-two-errors-and-what-they-actually-cost) covers what a false positive costs.)
 
 ## The phrasebook
 
@@ -285,7 +287,7 @@ Eye contact gets treated as a lie detector and it has never worked: [Can you tel
 
 ## Misreading runs both ways
 
-When an autistic person and a non-autistic person misread each other, the usual story says the autistic person got it wrong. The sociologist Damian Milton argued in 2012 that the misunderstanding runs in both directions, and called it the double empathy problem. The same logic holds across any two dialects: if you find someone impossible to read, there's a fair chance they find you just as baffling. The Decoder's page for the version where one dialect is marked correct and every other graded down is [cultural penalty](/playbook/cultural-penalty).
+When an autistic person and a non-autistic person misread each other, the usual story says the autistic person got it wrong. The sociologist Damian Milton argued in 2012 that the misunderstanding runs in both directions, and called it the double empathy problem. The same logic holds across any two dialects: if you find someone impossible to read, there's a fair chance they find you just as baffling. The Decoder has a page on what happens when one dialect is marked correct and every other is graded down: [cultural penalty](/playbook/cultural-penalty).
 
 ::: pull
 The question that catches this: **does my read depend on an unstated assumption about how people are supposed to behave?** If so, check the assumption before it hardens into a verdict.
@@ -295,7 +297,7 @@ The question that catches this: **does my read depend on an unstated assumption 
 
 Ask about the usual, before the incident, and without accusation. "Do you usually take a while to reply, or was this about my message?" "When you say it like that, do you mean it as a decision or as thinking out loud?"
 
-Many norm mismatches dissolve on contact with a direct question, one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks, and two decent people spend a decade building cases against each other over a late reply and a missing thank-you. If you left because you were afraid, that was not a mismatch.
+Here's the good news. Many norm mismatches dissolve on contact with a direct question, one of the few genuinely cheerful facts in this book. They survive for years only because nobody asks, and two decent people spend a decade building cases against each other over a late reply and a missing thank-you. If you left because you were afraid, that was not a mismatch.
 
 Apologies are a good example: how often people say sorry is a family norm. A [non-apology](/playbook/non-apology-apologies) that puts the fault in your feelings is a different thing, and it shows up in any dialect.
 
@@ -325,7 +327,7 @@ Asking is the first half of the test. The second half is what happens after you'
 Ask yourself: what rule did I assume they were breaking?
 :::
 
-Difference is not a shield. "That's just how we do things here" is a defence used to protect real harm, and if someone hands you this chapter to explain away what they did to you, that is the move to notice ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)). The line is the one from [The gradient](ch:the-gradient): does this **differ from your expectations**, or does it **reduce the moves available to you**? Control is control in any dialect, and no tradition, diagnosis or generation converts one into the other.
+Difference is not a shield. "That's just how we do things here" is a defence used to protect real harm, and if someone hands you this chapter to explain away what they did to you, that is the move to notice ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)). So here's the line to hold onto, the one from [The gradient](ch:the-gradient): does this **differ from your expectations**, or does it **reduce the moves available to you**? Control is control in any dialect, and no tradition, diagnosis or generation converts one into the other.
 
 ## Sort it: difference or control
 
@@ -365,11 +367,11 @@ Here are three beliefs to drop before you start.
 - **Myth:** Their policy says they take concerns seriously, so they do. / **True:** The policy tells you what they want to be seen to reward. What happened to the last three people who raised a concern tells you what they actually reward.
 :::
 
-Institutions need different instruments from the ones for weighing a person. Use the person tools on an organisation and you go wrong in both directions: enraged at a machine that was never thinking about you, or reassured by individuals who are kind inside a structure that isn't. If a place you trusted let you down, the hurt is real, and these tools help you aim it at the structure that earned it.
+An institution needs different tools from the ones you'd use on a person. Use the person tools on an organisation and you can go wrong in both directions: enraged at a machine that was never thinking about you, or reassured by individuals who are kind inside a structure that isn't. If a place you trusted let you down, the hurt is real, and these tools help you aim it at the structure that earned it.
 
 ## There is no mind to read
 
-An institution has no intent. It has hundreds or thousands of people, most of whom mean well, working inside incentives that produce an outcome none of them chose. "Did they mean to hurt me?" has no answer, because there is no *they*. So swap motive for incentive.
+That may sound odd, so let's slow down. An institution has no intent. It has hundreds or thousands of people, most of whom mean well, working inside incentives that produce an outcome none of them chose. "Did they mean to hurt me?" has no answer, because there is no *they*. So ask about incentive instead of motive.
 
 ::: pull
 **What does this structure reward, and what does it protect?** The website says what it values. The last three complaints show what it rewards.
@@ -383,13 +385,13 @@ Ask yourself: what happened to the last person who complained?
 
 ## Why did nobody do anything when I reported it?
 
-Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none. Ask where your report went, who could act on it, and what acting would have cost them. If you've wondered whether you reported it badly or too late, that question points at you when it should point at the chain. If what happened to you was abuse, a specialist service can support you while you decide what to do: [Find help](/longafter/find-help).
+Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none. So look at the chain instead. Where did your report go, who could act on it, and what would acting have cost them? If you've wondered whether you reported it badly or too late, that's an understandable worry, and it points at you when it should point at the chain. If what happened to you was abuse, a specialist service can support you while you decide what to do: [Find help](/longafter/find-help).
 
 The psychologists Carly Smith and Jennifer Freyd gave this a name in 2014: **institutional betrayal**, an institution harming the people who depend on it, including by failing to respond well when someone reports it. Their work treats the institution's response as a harm of its own, on top of whatever happened first. The Pattern Decoder's page is [institutional betrayal](/playbook/institutional-betrayal).
 
 ## Draw the org chart
 
-Every organisation will hand you its org chart. Draw your own instead, and add the three lines nobody prints: where the money comes from, where complaints go, and who can fire the top box. Then ask five questions of the drawing.
+So how do you actually weigh a structure? You draw it. Every organisation will hand you its org chart. Draw your own instead, and add the three lines nobody prints: where the money comes from, where complaints go, and who can fire the top box. Then ask five questions of the drawing.
 
 1. **Who decides?** Named people, or an unaccountable process?
 2. **Who audits?** Is anyone outside allowed to look, and do they publish what they find?
@@ -409,7 +411,7 @@ Then trace your own complaint through the chart.
 
 ## Institutions leave paper
 
-With an institution, you frequently don't have to guess at all.
+Here's some good news. With an institution, you frequently don't have to guess at all.
 
 - **Filed accounts.** They show where the money comes from and where it goes.
 - **Registers and filings.** They show who is in charge, who else they're connected to and how long they've been there.
@@ -425,7 +427,7 @@ For religious institutions in depth, [The Sacred Divide](/faith) weighs 34 faith
 
 ## Is HR on my side?
 
-Sometimes, when your interests and the organisation's line up. HR's job is to protect the organisation, so a complaint that creates legal risk can get real attention, and one that carries none may get a warm meeting and very little else. Keep your own copies of everything.
+Sometimes, when your interests and the organisation's line up. HR's job is to protect the organisation. So a complaint that creates legal risk can get real attention, while one that carries none may get a warm meeting and very little else. Keep your own copies of everything.
 
 ::: bridge atwill:hr-is-not-your-friend
 [HR is not your friend](/atwill/hr-is-not-your-friend) in At Will covers when HR's interests and yours line up, when they don't, and what not to say in the meeting.
@@ -500,7 +502,7 @@ If either of you has hit, choked, shoved, restrained or threatened the other, or
 
 Picture a key turning in the front door.
 
-In some homes, nobody notices. In others, one person hears it and something changes in their body. They check the kitchen, put the phone face down, rehearse the opening line, read the face in the hallway before they say hello. Pay attention to the person who listens for the key. Who shouted loudest last Tuesday tells you much less.
+In some homes, nobody notices. In others, one person hears it and something changes in their body. They check the kitchen, put the phone face down, rehearse the opening line, read the face in the hallway before they say hello. Here's why that matters: pay attention to the person who listens for the key. Who shouted loudest last Tuesday tells you much less.
 
 ::: ask
 Ask yourself: which of us listens for the other's key?
@@ -508,7 +510,7 @@ Ask yourself: which of us listens for the other's key?
 
 ## What is reactive abuse?
 
-Reactive abuse is a survivors' and support workers' term, not a diagnosis. It describes what happens when someone controlled or provoked for a long time finally reacts, by screaming, swearing, shoving or throwing something, and the controlling person then holds up that reaction as proof that the victim is the abuser, or that the abuse is mutual. The name is clumsy, because the reaction is the one part that isn't the pattern. This book uses it because it's the word people search for.
+Reactive abuse is a survivors' and support workers' term, not a diagnosis. It describes what happens when someone controlled or provoked for a long time finally reacts, by screaming, swearing, shoving or throwing something. The controlling person then holds up that reaction as proof that the victim is the abuser, or that the abuse is mutual. The name is clumsy, because the reaction is the one part that isn't the pattern. This book uses it because it's the word people search for.
 
 Sometimes the reaction is engineered. Pressure is applied steadily until something gives, and that moment becomes the official story. The hour before it disappears. The Pattern Decoder calls this [baiting](/playbook/baiting). The finish can be [DARVO](/playbook/darvo): deny, attack, and reverse victim and offender, so the person who was pushed for an hour becomes the person who "attacked" in front of everyone.
 
@@ -518,7 +520,7 @@ Sometimes the reaction is engineered. Pressure is applied steadily until somethi
 
 ## The fear test
 
-Four questions. Answer each one about both of you, with recent, specific examples, not general impressions.
+Here's a way through that doesn't depend on who tells the story best. It's four questions. Answer each one about both of you, with recent, specific examples, not general impressions.
 
 **1. Who is afraid of whom?** Anger is cheap. Both people in a bad relationship get angry. Fear is different: it changes what you do. You're looking for fear of what the other person will do when you say something, not fear that they'll leave.
 
@@ -530,7 +532,7 @@ Four questions. Answer each one about both of you, with recent, specific example
 
 Fear shows up as behaviour. Anyone can say "I'm scared of you." Fear you can see is adaptation: a person who is afraid of you changes what they do. If someone says they're afraid but still does whatever they like while you're the one who stopped seeing your friends, the word "afraid" is doing a job. The reverse isn't a rule, though: some frightened people hide it well. If you're afraid, believe your own fear.
 
-A controlling partner can borrow every line of this chapter ("I'm the one who's afraid of you"), so answer the test with behaviour over months, not with whoever says "afraid" first, and if someone uses it to convince you that you're the abuser, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+A controlling partner can borrow every line of this chapter ("I'm the one who's afraid of you"). So answer the test with behaviour over months, not with whoever says "afraid" first. And if someone uses it to convince you that you're the abuser, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
 ::: compare One-sided, or genuinely mutual?
 | | A one-sided pattern with a reaction | Genuinely mutual |
@@ -546,7 +548,7 @@ A controlling partner can borrow every line of this chapter ("I'm the one who's 
 
 ## Is it mutual abuse if we both do it?
 
-Usually it isn't, though sometimes it is. "We both do it" often counts incidents instead of reading the pattern: one person controlled for months, the other snapped twice, and the snaps get counted the same. If one person is afraid and adapting and the other isn't, it isn't mutual, whatever the incident count says.
+Usually it isn't, though sometimes it is. "We both do it" often counts incidents instead of reading the pattern. Say one person was controlled for months and the other snapped twice. On a simple count, it looks even. If one person is afraid and adapting and the other isn't, it isn't mutual, whatever the incident count says.
 
 Michael Johnson's typology, covered in [Conflict or control](ch:conflict-or-control), has a name for violence used against a controlling partner: violent resistance. And when Suzanne Swan and David Snow studied 108 women who had all used physical violence against a male partner in the previous six months, they classed about a third of them as victims rather than aggressors.
 
@@ -564,11 +566,11 @@ But many domestic abuse services, including the US National Domestic Violence Ho
 
 ## Am I the toxic one or the victim?
 
-It may be some of both, and one doesn't cancel the other. If you're the one who is afraid, adapting and paying for every no, a reaction you're ashamed of doesn't make you the abuser. If they're afraid of you, adapt around you and pay for their nos, being provoked doesn't make you the victim.
+It may be some of both, and one doesn't cancel the other. If you're the one who is afraid, adapting and paying for every no, a reaction you're ashamed of doesn't make you the abuser. If it's the other way round, and they're the one who is afraid of you, adapts around you and pays for their nos, then being provoked doesn't make you the victim.
 
 ### If you snapped
 
-If you screamed, threw something, or pushed back after months of pressure, you are not "the abuser" because of that moment. The fear test is about the pattern, and the pattern may be pointing the other way. It's still yours to own, as something you don't want to happen again, for your own sake as much as theirs. When you feel it coming, leave the room if you safely can. Afterwards, write down what happened, plainly, while it's fresh, somewhere only you can reach: [what is evidence](ch:what-is-evidence) shows how.
+If you screamed, threw something, or pushed back after months of pressure, that one moment does not make you "the abuser". That's a hard thing to carry, so hold onto this. The fear test is about the pattern, and the pattern may be pointing the other way. It's still yours to own, as something you don't want to happen again, for your own sake as much as theirs. When you feel it coming, leave the room if you safely can. Afterwards, write down what happened, plainly, while it's fresh, somewhere only you can reach: [what is evidence](ch:what-is-evidence) shows how.
 
 ::: bridge silence:if-you-have-done-both
 If you recognise yourself on both sides, [If you have done both](/silence/if-you-have-done-both) in The Silence starts from one line: being harmed does not erase harm done. It sets out which book to use for which part, and in what order.
@@ -576,7 +578,7 @@ If you recognise yourself on both sides, [If you have done both](/silence/if-you
 
 ### If you're reading this to prove you're the victim
 
-Then read the fear test as if the other person were answering it, because they are. If your partner listens for your key, rehearses before speaking to you, and pays for their nos, then being provoked or shouted at once doesn't change what the test found. Your hurt can be real and the pattern can still be yours. You can start from there. [Am I the one doing it?](ch:am-i-the-one-doing-it) is the honest self-check, and [When you're the one accused](ch:when-youre-the-one-accused) shows how to hear an accusation without collapsing or counter-attacking.
+Then try something that may feel odd: read the fear test as if the other person were answering it, because they are. If your partner listens for your key, rehearses before speaking to you, and pays for their nos, then being provoked or shouted at once doesn't change what the test found. Your hurt can be real and the pattern can still be yours. You can start from there. [Am I the one doing it?](ch:am-i-the-one-doing-it) is the honest self-check, and [When you're the one accused](ch:when-youre-the-one-accused) shows how to hear an accusation without collapsing or counter-attacking.
 
 ::: bridge repair:the-difference-and-why-its-practical
 "I only did it because they pushed me" can be a cause or an excuse. [The difference, and why it's practical](/repair/the-difference-and-why-its-practical) in Repair shows how to tell, by what the sentence leads you to do next.
