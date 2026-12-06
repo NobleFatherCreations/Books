@@ -8,27 +8,27 @@ Ask your brother who broke the greenhouse window in 1998. Then stand well back.
 
 Two of you were there. Two of you are certain. One of you is wrong, and neither of you is lying.
 
-"I don't remember it that way" is one of the most ordinary sentences two people can say to each other. It's also the sentence gaslighting wears to work, and if you've lived with the second kind, hearing the first can make the floor tilt. You can tell them apart, and you start by being a witness yourself.
+"I don't remember it that way" is one of the most ordinary sentences two people can say to each other. It's also the sentence gaslighting wears to work, and if you've lived with the second kind, hearing the first can make the floor tilt. You can tell them apart. The way in is to be a witness yourself, so let's start there.
 
 ## The two-witness exercise
 
-Picture two honest witnesses to the same small event, giving statements in separate rooms. They don't match. The interesting part is what each does next.
+Think of it like this. Picture two honest witnesses to the same small event, giving statements in separate rooms. They don't match. The interesting part is what each does next.
 
-Try it. Pick one shared memory that you and someone else tell differently and write your version in three lines, somewhere only you can reach. Usually the split is in the details: the day, the order, who said which line. The core tends to survive.
+Try it yourself. Pick one shared memory that you and someone else tell differently, and write your version in three lines, somewhere only you can reach. Usually the split is in the details: the day, the order, who said which line. The core tends to survive.
 
 ## How memory rebuilds itself
 
-Memory doesn't keep a recording. It keeps pieces, and rebuilds the event each time you recall it, filling the gaps with what you expected and what you've learned since. Two honest people at the same dinner routinely leave with different dinners. What happens after the disagreement is where the information is.
+Here's the surprising part. Memory doesn't keep a recording. It keeps pieces, and rebuilds the event each time you recall it, filling the gaps with what you expected and what you've learned since. Two honest people at the same dinner routinely leave with different dinners. So the disagreement itself tells you little. What happens after it is where the information is.
 
-In 1932 the psychologist Frederic Bartlett had people retell stories and pass them along. Details fell out, and the stories bent towards what the tellers already knew. They settled into more familiar shapes. He concluded that remembering is rebuilding. Each recall puts the event back together from parts.
+Here's an old example. In 1932 the psychologist Frederic Bartlett had people retell stories and pass them along. Details fell out, and the stories bent towards what the tellers already knew. They settled into more familiar shapes. He concluded that remembering is rebuilding: each recall puts the event back together from parts.
 
 In 1974 Elizabeth Loftus and John Palmer showed students a film of a car crash, then asked how fast the cars were going when they "hit" or "smashed into" each other. A week later, 32% of the "smashed" group said they'd seen broken glass, against 14% of the "hit" group. The film had no broken glass in it.
 
 One verb put broken glass into a crash. Now think what ten years of retelling has done to the Christmas your family still argues about.
 
-And feeling sure tells you very little. The day after the September 11 attacks, Jennifer Talarico and David Rubin recorded students' memories of hearing the news, plus an ordinary memory from the same week. Retested later, both had drifted at about the same rate, but confidence in the ordinary memory fell while confidence in the September 11 memory stayed high. Vivid felt accurate. It was no more accurate than Tuesday's lunch.
+And here's the part that catches people out: feeling sure tells you very little. The day after the September 11 attacks, Jennifer Talarico and David Rubin recorded students' memories of hearing the news, plus an ordinary memory from the same week. Retested later, both had drifted at about the same rate, but confidence in the ordinary memory fell while confidence in the September 11 memory stayed high. Vivid felt accurate. It was no more accurate than Tuesday's lunch.
 
-So you misremember, they misremember too, and how sure either of you feels settles nothing. A memory disagreement can only be settled by checking, or left open. Which of those the other person reaches for tells you whether you're in a disagreement or in something else.
+So what does that leave us with? You misremember, they misremember too, and how sure either of you feels settles nothing. A memory disagreement can only be settled by checking, or left open. Which of those the other person reaches for tells you whether you're in an ordinary disagreement or in something else.
 
 ## Gaslighting or just remembering differently?
 
@@ -44,9 +44,9 @@ So you misremember, they misremember too, and how sure either of you feels settl
 | Afterwards | They shrug or laugh, and sometimes say "fair, you're right" | You feel less sure of yourself, and you apologise |
 :::
 
-Three rows do most of the work.
+You don't need every row. Three of them do most of the work.
 
-**Which way the errors fall.** Honest memory errors are scattered: over a year they favour you sometimes and them sometimes. When they always hit the same target, their convenience, you're no longer looking at sloppiness. A dozen disputed memories that all lean one way is a pattern, and [One thing is not a pattern](ch:one-thing-is-not-a-pattern) shows how to count it.
+**Which way the errors fall.** Honest memory errors are scattered: over a year they favour you sometimes and them sometimes. When the errors always land on the same target, their convenience, that's no longer sloppiness. A dozen disputed memories that all lean one way is a pattern, and [One thing is not a pattern](ch:one-thing-is-not-a-pattern) shows how to count it.
 
 **What gets attacked.** "I don't think that's right" is a claim about a memory. "You're crazy, you should see someone" is a claim about you. Somebody who honestly remembers it differently has no need to diagnose you. When naming the pattern gets you "you're the one gaslighting me by saying that," the Pattern Decoder calls it [meta-gaslighting](/playbook/meta-gaslighting).
 
@@ -58,7 +58,7 @@ Ask yourself: are we arguing about what happened, or about which of us is the pr
 
 ## Am I being gaslighted, or do I just have a bad memory?
 
-Possibly both. You can be wrong about a detail and still be gaslit about the pattern. Don't settle it inside one argument: write disputed moments down on the day, somewhere only you can reach, and after a few weeks look at which way the corrections fall. A truly bad memory is bad at everything. It doesn't specialise in losing only the conversations where the other person promised to do something.
+Possibly both, and that's okay. You can be wrong about a detail and still be gaslit about the pattern. Don't try to settle it inside one argument. Instead, write disputed moments down on the day, somewhere only you can reach, and after a few weeks look at which way the corrections fall. A truly bad memory is bad at everything. It doesn't specialise in losing only the conversations where the other person promised to do something.
 
 ::: warn If you've been told your memory is the problem
 This chapter isn't asking you to doubt yourself more. The memory research applies to everyone, including the person insisting you're the one who gets things wrong, so keep your own record and trust it over anyone's insistence ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
@@ -68,7 +68,7 @@ If reflexive self-doubt has outlasted the person who planted it, the Decoder cal
 
 ## Write it down the same day
 
-Memory rebuilds. Paper doesn't. The cheapest protection against honest drift and against gaslighting is the same: a note made the same day. Write down the date, what was said in the closest words you can manage, who was there, and what happened next.
+So what do you do with all this? Memory rebuilds. Paper doesn't. The cheapest protection against honest drift and against gaslighting is the same one: a note made the same day. Write down the date, what was said in the closest words you can manage, who was there, and what happened next.
 
 A record helps whichever way it turns out. If you've been misremembering, it shows you, privately. If you haven't, it holds steady on the evenings when your confidence doesn't. Keep it somewhere nobody else can reach, because a record found by the wrong person can cost you more than it protects.
 
@@ -121,7 +121,7 @@ Before you tap, decide which side of the table each one sits on.
 
 ## If you're the one saying "that never happened"
 
-Run the same table on yourself. Do your corrections always land your way? When they bring up an old text, are you curious or annoyed? When did you last say "fair, you're right"? People who would never set out to gaslight anyone can still slide into winning every memory argument by being louder and surer. That usually comes from not wanting to be the one who got it wrong. It's an ordinary fear, and a habit you can change. [Am I the one doing it?](ch:am-i-the-one-doing-it) has the full mirror.
+This one can feel uncomfortable, and that's fine. Run the same table on yourself. Do your corrections always land your way? When they bring up an old text, are you curious or annoyed? When did you last say "fair, you're right"? People who would never set out to gaslight anyone can still slide into winning every memory argument by being louder and surer. That usually comes from not wanting to be the one who got it wrong. It's an ordinary fear, and a habit you can change. [Am I the one doing it?](ch:am-i-the-one-doing-it) has the full mirror.
 
 ## When the record was the problem
 
@@ -151,7 +151,7 @@ If you apologised for things you couldn't remember agreeing to, that doubt was n
 Next time a memory dispute comes up, write it down the same day, somewhere only you can reach: the date, the words as close as you can get them, who was there. Add one line for how it ended. After four or five entries, read them back and ask two questions. Which way did the corrections fall? And what happened when a record came up? It takes about three minutes an entry.
 :::
 
-A record is the best answer to a memory fight, until it comes with the edges cut off: [Screenshots and what they leave out](ch:screenshots-and-what-they-leave-out).
+A record is the best answer to a memory fight, until it comes with the edges cut off. That's the next chapter: [Screenshots and what they leave out](ch:screenshots-and-what-they-leave-out).
 
 ## Sources
 
@@ -167,9 +167,9 @@ short: A genuine screenshot can be used as proof of what's inside its frame and 
 ---
 Almost nobody screenshots the bit where they were wrong. And if a cropped message has ever left you shaking, the shaking was real even when the frame wasn't.
 
-A screenshot is a photograph of a conversation, taken by someone who was in it, cropped by the same person, and sent to someone they'd like on their side. Every step is a choice, and the picture can still be completely genuine. A real screenshot misleads you at the edges.
+A screenshot is a photograph of a conversation, taken by someone who was in it, cropped by the same person, and sent to someone they'd like on their side. Every step is a choice, and the picture can still be completely genuine. So a real screenshot can still mislead you, and it does it at the edges.
 
-Of what's inside the frame, a genuine one is a record, the top rung in [What is evidence](ch:what-is-evidence): it's proof of a fragment, so ask for the rest.
+What's inside the frame, if it's genuine, is a record, the top rung in [What is evidence](ch:what-is-evidence). But it's proof of a fragment, so ask for the rest.
 
 ## One conversation, cropped three ways
 
@@ -186,7 +186,7 @@ Here's a whole conversation between two roommates, Imogen and Dex, on a Thursday
 9. **Imogen:** you didn't, I checked
 10. **Dex:** wow ok. you're unbelievable
 
-Now crop it.
+Now let's crop it, the way someone might.
 
 **Crop one: lines 3 to 5.** Dex sends this to a friend. It shows a roommate who keeps stealing food, admits it, and has pushed him to breaking point. The joke on line 6 is gone.
 
@@ -194,7 +194,7 @@ Now crop it.
 
 **Crop three: line 10 alone.** "wow ok. you're unbelievable", with Dex's name at the top. Posted in a group chat, it's all anyone needs to decide Dex is a bully.
 
-Every crop is genuine. Nobody edited a pixel. Each one produces a different verdict, and to its reader that verdict would feel like seeing the evidence first-hand. Whether Dex paid the forty has its answer in a banking app. Nobody screenshotted that.
+Every crop is genuine. Nobody edited a pixel. Here's why that matters: each one produces a different verdict, and to its reader that verdict would feel like seeing the evidence first-hand. Whether Dex paid the forty has its answer in a banking app. Nobody screenshotted that.
 
 ::: ask
 Ask yourself: if this were my screenshot, what would I want shown above and below it?
@@ -202,7 +202,7 @@ Ask yourself: if this were my screenshot, what would I want shown above and belo
 
 ## The four edges and the hand
 
-Picture a screenshot as a photo under glass, with four edges, held in somebody's hand.
+Think of a screenshot as a photo under glass, with four edges, held in somebody's hand. Each one is a question you can ask.
 
 **The top edge: what came before.** It's the message that provoked the reply, or the joke it was answering. A screenshot that starts mid-conversation started there for a reason.
 
@@ -222,15 +222,15 @@ If you're thinking of recording someone yourself, the rules on recording people 
 
 ## How to tell if it's fake or AI-made
 
-Mostly you can't tell by looking, so stop squinting at fonts. Find the source. Ask to see the conversation on the original phone, scrolled up and down. Compare it with your own copy of the thread if you were in it. See whether names, times and dates fit what you know. If someone won't show the original, weigh the screenshot as a rumour with a picture attached. A threat aimed at you is different: keep it and get help.
+Mostly you can't tell by looking, so you can stop squinting at fonts. Find the source instead. Ask to see the conversation on the original phone, scrolled up and down. Compare it with your own copy of the thread if you were in it. See whether names, times and dates fit what you know. If someone won't show the original, weigh the screenshot as a rumour with a picture attached. A threat aimed at you is different: keep it and get help.
 
-A wrong font or an impossible timestamp will catch a lazy fake. A careful one won't have either. The same goes for AI-made images, video and voices, and you're probably worse at spotting them than you think: judge by where it came from. Where did it first appear? Can you reach the person shown by another route? A call in a relative's voice asking for money gets a hang-up and a call back on their usual number.
+A wrong font or an impossible timestamp will catch a lazy fake. A careful one won't have either. The same goes for AI-made images, video and voices, and you're probably worse at spotting them than you think, like most of us. So judge by where it came from. Where did it first appear? Can you reach the person shown by another route? A call in a relative's voice asking for money gets a hang-up and a call back on their usual number.
 
-In 2021, Nils Köbis, Barbora Doležalová and Ivan Soraperra showed 210 people a mix of real videos and deepfakes. They did only a little better than chance, leaned towards "it's real" when a video was fake, and thought they'd done better than they had. Warnings and payment for right answers didn't help. That's the face-reading problem from [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying) again, with better graphics. The cloned-voice version has its own Decoder page, [AI voice cloning](/playbook/ai-voice-cloning).
+Here's some evidence for that. In 2021, Nils Köbis, Barbora Doležalová and Ivan Soraperra showed 210 people a mix of real videos and deepfakes. They did only a little better than chance, leaned towards "it's real" when a video was fake, and thought they'd done better than they had. Warnings and payment for right answers didn't help. That's the face-reading problem from [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying) again, with better graphics. The cloned-voice version has its own Decoder page, [AI voice cloning](/playbook/ai-voice-cloning).
 
 ## When real evidence gets called fake
 
-Fakes have a second cost. Once everyone knows fakes are possible, anyone caught on a real recording can say it's fake. In 2019 the law professors Bobby Chesney and Danielle Citron called this the liar's dividend.
+Fakes have a second cost, and it's a sneaky one. Once everyone knows fakes are possible, anyone caught on a real recording can say it's fake. In 2019 the law professors Bobby Chesney and Danielle Citron called this the liar's dividend.
 
 In a relationship it sounds like "you could have faked that", said about a text you've had for months. It's the newest form of "that never happened", and [I don't remember it that way](ch:i-dont-remember-it-that-way) shows how to tell it from honest doubt. An honest person asks to see the original. A person cashing the liar's dividend wants the record thrown out.
 
@@ -240,7 +240,7 @@ In a relationship it sounds like "you could have faked that", said about a text 
 
 ## The frame check
 
-Name the four edges and the hand from memory, then check against the list. It works for the next screenshot, recording or video someone hands you.
+Try naming the four edges and the hand from memory, then check yourself against the list. It works for the next screenshot, recording or video someone hands you.
 
 ::: check
 ☐ Top edge: what came before the first line?
@@ -302,7 +302,7 @@ short: Should you believe what people tell you about your partner? Provisionally
 ---
 Most judgements you make about people are made on information someone else supplied. You have never watched the thing. You have watched someone tell you about the thing.
 
-You can't stop hearing about people secondhand, and you wouldn't want to. A secondhand account is anything you know about a person because someone else told you: a friend's story about your partner, your mother's report of what your brother said. You're weighing two things at once, what happened and the person telling you. It's the riskiest kind of evidence, and the most common.
+You can't stop hearing about people secondhand, and you wouldn't want to. So let's name it. A secondhand account is anything you know about a person because someone else told you: a friend's story about your partner, your mother's report of what your brother said. Here's why that makes it tricky: you're weighing two things at once, what happened and the person telling you. It's the riskiest kind of evidence, and the most common.
 
 ## The telephone game, played at a barbecue
 
@@ -326,7 +326,7 @@ Ask yourself: who actually saw this, and what do they want me to do with it?
 
 ## What happens to a story in transit
 
-Five things happen, and honest people do all of them.
+Five things tend to happen to a story on the way, and honest people do all of them without meaning to.
 
 - **Compression.** Six months becomes four sentences, and the sentences are the peaks.
 - **Context stripping.** What came before is gone, especially if the teller contributed to it.
@@ -334,11 +334,11 @@ Five things happen, and honest people do all of them.
 - **Adjective substitution.** "He said no" becomes "he refused, coldly." The interpretation travels attached to the fact and arrives looking like part of it.
 - **Audience shaping.** The story is told differently to you than to someone else, because the teller knows what you'll find convincing. Gethin told Hattie the version Hattie would enjoy.
 
-Audience shaping also changes the teller. In 2005, Gerald Echterhoff, Tory Higgins and Stephan Groll had people describe a man to a listener who either liked or disliked him. People tilted their descriptions to suit the listener, and afterwards their own memory of him had tilted the same way.
+Audience shaping doesn't only change the story. It also changes the teller. In 2005, Gerald Echterhoff, Tory Higgins and Stephan Groll had people describe a man to a listener who either liked or disliked him. People tilted their descriptions to suit the listener, and afterwards their own memory of him had tilted the same way.
 
 ## Told to you, or shaped for you
 
-Here are some signs that a story is being positioned for you:
+So how do you tell when a story has been shaped for you? Here are some signs:
 
 - It arrives with the conclusion already attached, and the conclusion matters more to the teller than the events.
 - Asking for specifics gets you more *adjectives*.
@@ -358,10 +358,10 @@ Coercion is done in private, on purpose, so often nobody else saw it and nothing
 
 ## How to weigh an account without discounting it
 
-Believe an account provisionally, in proportion to who saw it and what the teller gains. Demanding proof won't work, because the truest accounts often have none. Use only what you can learn without spying, and look for the qualities that track truthfulness.
+So what do you do instead? Believe an account provisionally, in proportion to who saw it and what the teller gains. Demanding proof won't work, because the truest accounts often have none. Use only what you can learn without spying, and look for these qualities, which tend to go with truthfulness.
 
 - **Specificity.** Real accounts contain odd, undramatic detail: the wrong day of the week, what was on the counter. Constructed accounts tend to be smoother.
-- **Consistency without rigidity.** Truthful retellings vary in wording while holding the core. Word-perfect repetition is as notable as contradiction.
+- **Consistency without rigidity.** Truthful retellings vary in wording while holding the core. Word-perfect repetition deserves as much notice as contradiction.
 - **Cost to the teller.** Accounts that include the teller's own poor behaviour, or that are told reluctantly, carry more weight.
 - **Proportion.** Does the emotional weight match the events, in either direction? Flat or patchy delivery of something enormous is common after frightening events, and it isn't a red flag.
 
@@ -427,7 +427,7 @@ He tells her about the apartment, and stays on the line a little longer.
 
 ## When you're the messenger
 
-You're a hop too. If you've passed on something you only half saw, you were most likely worried and wanting to help. When you pass something on, say whether you saw it or heard it, give the words rather than the adjectives, and tell it the way you'd tell it to the person it's about. If someone is struggling to weigh what they've been told, [Helping someone else weigh](ch:helping-someone-else-weigh) has better questions than "I always knew he was like that."
+You're a hop too, and that's nothing to feel bad about. If you've passed on something you only half saw, you were most likely worried and wanting to help. When you pass something on, say whether you saw it or heard it, give the words rather than the adjectives, and tell it the way you'd tell it to the person it's about. If someone is struggling to weigh what they've been told, [Helping someone else weigh](ch:helping-someone-else-weigh) has better questions than "I always knew he was like that."
 
 If you've got two people telling you opposite stories about each other, each casting themselves as the one wronged, [When you both say victim](ch:when-you-both-say-victim) has the test that usually separates them.
 
@@ -452,7 +452,7 @@ short: Can you judge someone from a video? The act sometimes, the person rarely.
 ---
 At some point this year you held a firm opinion about a man in a parking lot in a country you've never visited. He reached you through a feed, picked by a machine that gets paid when you react and earns nothing when you get him right.
 
-Sometimes you can judge the act on screen. You can rarely judge the person. Ask whether context could change what you're seeing: for tone, reactions and one bad moment it nearly always could, and for a documented act or on-the-record statement it often can't.
+Sometimes you can judge the act on screen. You can rarely judge the person. Here's the question that helps: could context change what you're seeing? For tone, reactions and one bad moment it nearly always could, and for a documented act or on-the-record statement it often can't.
 
 ## What a clip leaves out
 
@@ -471,7 +471,7 @@ Ask yourself: could anything before or after these eight seconds change what I'm
 
 A friend telling you a story is one teller with one angle. A feed is a sorting machine that ranks what you see partly by what people react to, and people react to outrage.
 
-In 2021, Steve Rathje, Jay Van Bavel and Sander van der Linden studied about 2.7 million posts by news outlets and US politicians on Facebook and Twitter. Each word about the opposing political side raised the odds of a post being shared by about 67%. Negative words and moral-emotional words raised the odds too, by less.
+Here's how that plays out. In 2021, Steve Rathje, Jay Van Bavel and Sander van der Linden studied about 2.7 million posts by news outlets and US politicians on Facebook and Twitter. Each word about the opposing political side raised the odds of a post being shared by about 67%. Negative words and moral-emotional words raised the odds too, by less.
 
 So what reaches you is a stream tuned towards the examples most likely to make you certain and angry. A random slice of the world would be a lot more boring, and a lot more accurate.
 
@@ -520,7 +520,7 @@ You can't weigh a stranger's apology through a screen, because the part that cou
 
 **Judgements about strangers stay provisional, and stay private.**
 
-You're allowed to have a reaction. You're not obliged to publish it, forward it, or add to a pile. If you've posted one you wish you hadn't, that was a quick reaction to something designed to provoke it.
+You're allowed to have a reaction. You're not obliged to publish it, forward it, or add to a pile. If you've posted one you wish you hadn't, you're in good company. It was a quick reaction to something designed to provoke it.
 
 Ten thousand people each adding one small comment is how a [pile-on](/playbook/pile-ons-brigading) works, and none of them feels responsible. The correction reaches a fraction of the people who saw the first version, a gap the Decoder calls the [uncorrected record](/playbook/uncorrected-record).
 
