@@ -284,6 +284,11 @@ It usually gets shorter, and much harder to argue with. If it now feels *too wea
 
 Motive is one thing people try to read off a face. The other is whether it's lying: [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying)
 
+## Sources
+
+- Freyd, J. J. (1997). Violations of power, adaptive blindness, and betrayal trauma theory. *Feminism & Psychology*, 7(1), 22–32. https://doi.org/10.1177/0959353597071004
+- Harsey, S. J., Zurbriggen, E. L., & Freyd, J. J. (2017). Perpetrator responses to victim confrontation: DARVO and victim self-blame. *Journal of Aggression, Maltreatment & Trauma*, 26(6), 644–663. https://doi.org/10.1080/10926771.2017.1320777
+
 === can-you-tell-when-someone-is-lying
 title: Can you tell when someone is lying?
 question: How can I tell if someone is lying to me?

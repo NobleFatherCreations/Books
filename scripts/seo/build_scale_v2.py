@@ -1165,7 +1165,7 @@ def core_index():
             f'<section class="sec" id="toolbox" aria-labelledby="t-h"><h2 id="t-h">Toolbox</h2><p class="lede">Things to keep, print or screenshot.</p>{tools_list()}</section>'
             f'<section class="sec" id="who" aria-labelledby="who-h"><h2 id="who-h">About the author</h2>{about_author(heading=False)}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
-            '<p class="lede">v5.6 · 6 December 2026. The chapters now read more like a friend talking you through the ideas, in plainer words and full sentences. The kit opens as a small sheet from the cover, and Movement V has its own opener. '
+            '<p class="lede">v5.6 · 6 December 2026. The chapters now read more like a friend talking you through the ideas, in plainer words and full sentences. The kit opens as a small sheet from the cover, and Movement V has its own opener. Every researcher the book names is now credited in a Sources list, including the originators of DARVO, the BITE model and concept creep. '
             'v5 · 1 December 2026. A new design for the whole book. '
             'v4 · 21 November 2026. Every chapter got its own page, a contents page, links to the matching patterns in the '
             'Pattern Decoder, and new cover art. v3 · 1 September 2026. The list of other books was brought up to date. '

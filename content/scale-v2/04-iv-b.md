@@ -630,3 +630,5 @@ If the fear test pointed even partly at you, the honest next step is the mirror,
 - Johnson, M. P. (2008). *A typology of domestic violence: Intimate terrorism, violent resistance, and situational couple violence*. Northeastern University Press.
 - National Domestic Violence Hotline (n.d.). *Should I go to couples therapy with my abusive partner?* https://www.thehotline.org/resources/should-i-go-to-couples-therapy-with-my-abusive-partner/
 - Swan, S. C., & Snow, D. L. (2002). A typology of women's use of violence in intimate relationships. *Violence Against Women*, 8(3), 286–319. https://doi.org/10.1177/10778010222183071
+- Freyd, J. J. (1997). Violations of power, adaptive blindness, and betrayal trauma theory. *Feminism & Psychology*, 7(1), 22–32. https://doi.org/10.1177/0959353597071004
+

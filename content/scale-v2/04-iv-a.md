@@ -316,6 +316,11 @@ Write the sentence first, in a note only you can open: act, then effect, under 3
 
 An apology is good, and also not the end of the test, because apologies have forgeries: [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit).
 
+## Sources
+
+- Freyd, J. J. (1997). Violations of power, adaptive blindness, and betrayal trauma theory. *Feminism & Psychology*, 7(1), 22–32. https://doi.org/10.1177/0959353597071004
+- Harsey, S. J., Zurbriggen, E. L., & Freyd, J. J. (2017). Perpetrator responses to victim confrontation: DARVO and victim self-blame. *Journal of Aggression, Maltreatment & Trauma*, 26(6), 644–663. https://doi.org/10.1080/10926771.2017.1320777
+
 === repair-and-apologys-counterfeit
 title: Repair, and apology’s counterfeit
 question: How do I know if an apology is real or just words?

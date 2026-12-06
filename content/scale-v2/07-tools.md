@@ -298,6 +298,11 @@ These are short answers to the questions people really ask, and the chapter behi
 
 **How do I trust again after being manipulated?** Do it in steps you can afford to lose, with someone you've no reason to fear. Rely on someone for something small, share something minor, say a small no, and notice each time. Climb when it holds and step back when it doesn't. Notice three signals: can things be named, does repair happen, what does a no cost. [Read more](ch:trust-as-a-skill-you-rebuild)
 
+## Sources
+
+- Bond, C. F., Jr., & DePaulo, B. M. (2006). Accuracy of deception judgments. *Personality and Social Psychology Review*, 10(3), 214–234. https://pubmed.ncbi.nlm.nih.gov/16859438/
+- Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? *Journal of Personality and Social Psychology*, 89, 925–936. https://pubmed.ncbi.nlm.nih.gov/16393025/ https://doi.org/10.1037/0022-3514.89.6.925
+
 === a-to-z
 title: A to Z
 question: What do terms like base rate, false positive, DARVO and coercive control mean?
@@ -425,6 +430,13 @@ Plain definitions, as this book uses the words. The nine tools are here too, in 
 **Weaponised therapy-speak.** It's using psychological terms to win, end or dodge a conversation instead of describing what happened. If it can't be said in plain words, it's a label and not a finding. [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon) · Decoder: [Weaponized therapy-speak](/playbook/weaponized-therapy-speak)
 
 **Windows and walls.** Windows are reversible decisions you can open when you're only leaning that way. Walls stay knocked through, so they deserve more evidence, more preparation, or both. If a step could put you in danger, plan it with a domestic abuse service first. [Assessment is not decision](ch:assessment-is-not-decision)
+
+## Sources
+
+- Hassan, S. (1988). *Combatting Cult Mind Control*. Park Street Press.
+- Hassan, S. A. (2020). *The BITE Model of Authoritarian Control: Undue Influence, Thought Reform, Brainwashing, Mind Control, Trafficking and the Law* (Doctoral dissertation). Fielding Graduate University. https://freedomofmind.com/wp-content/uploads/2021/01/Dr-Hassan-Dissertation-Published.pdf
+- Haslam, N. (2016). Concept creep: Psychology's expanding concepts of harm and pathology. *Psychological Inquiry*, 27(1), 1–17. https://doi.org/10.1080/1047840X.2016.1082418
+- Stark, E. (2007). *Coercive control: How men entrap women in personal life*. Oxford University Press.
 
 === weighing-sheet
 title: The weighing sheet
