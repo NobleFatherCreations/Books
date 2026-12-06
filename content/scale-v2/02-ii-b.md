@@ -10,7 +10,7 @@ You worked out what happened months ago. And every night you're still building t
 
 ## Why can't I stop thinking about what happened?
 
-It's often because the thinking is protecting you from the loss. Investigating feels active and useful. Grief feels like falling. So the mind keeps the case open, because an open case means you never have to feel that it's over. If you already know what happened and still can't stop, suspect grief.
+It's often because the thinking is protecting you from the loss. Investigating feels active and useful. Grief feels like falling. So the mind keeps the case open, because an open case means you never have to feel that it's over. So if you already know what happened and still can't stop, grief is worth suspecting.
 
 ## The swap
 
@@ -20,13 +20,13 @@ Grief is too big to take in all at once. Analysis comes in small pieces. So the 
 
 And it works. Analysis is absorbing and feels like progress, and **it postpones the feeling indefinitely.** It's very hard to cry while cross-referencing a bank statement, which is part of why the cross-referencing goes on.
 
-Grief researchers have studied a version of this. In 2007, Margaret Stroebe and colleagues proposed that rumination after a death can work as avoidance: a way of not facing the painful reality of the loss. Their work is about bereavement; the shape fits any loss where the mind prefers *why* to *gone*.
+Grief researchers have studied a version of this, and it may sound familiar. In 2007, Margaret Stroebe and colleagues proposed that rumination after a death can work as avoidance: a way of not facing the painful reality of the loss. Their work is about bereavement, but the shape fits any loss where the mind would rather ask *why* than face *gone*.
 
 ::: ask
 Ask yourself: if I found the missing piece tonight, what would change tomorrow?
 :::
 
-A real investigation wants to finish. This one would be ruined by finishing, because a conclusion would end the activity that's keeping the grief out. If that has been you, it makes sense. A mind that keeps the case open isn't ready yet to be alone with the loss, and the case was the only company it could find.
+Here's the difference. A real investigation wants to finish. This one would be ruined by finishing, because a conclusion would end the activity that's keeping the grief out. If that has been you, it makes sense, and you're not failing at anything. A mind that keeps the case open isn't ready yet to be alone with the loss, and the case was the only company it could find.
 
 ## A letter from the wall
 
@@ -47,7 +47,7 @@ The case
 
 ## Am I grieving or still figuring it out?
 
-You can't tell by the amount of analysis; some people need many months to understand what was done to them. Tell by what it *does*: whether it moves you toward a conclusion or keeps one away. If it's over and you're safe, tick what's true.
+You can't tell by the amount of analysis, because some people need many months to understand what was done to them. So look at what it *does*: whether it moves you toward a conclusion or keeps one away. If it's over and you're safe, tick what's true.
 
 ::: check The tells
 ☐ New evidence only ever adds. Nothing counts the other way, and nothing is enough.
@@ -58,7 +58,7 @@ You can't tell by the amount of analysis; some people need many months to unders
 ☐ It happens mostly at night, alone, long after you meant to stop.
 :::
 
-If you tick two or more, the wall is probably doing a second job. The last one gets its own chapter: [The state you're judging from](ch:the-state-youre-judging-from).
+If you tick two or more, the wall is probably doing a second job, and that's understandable, not a failing. The last tell, the night-time one, gets its own chapter: [The state you're judging from](ch:the-state-youre-judging-from).
 
 ## When the investigating is the right job
 
@@ -70,19 +70,19 @@ If you're collecting what happened because you need it for your safety or for th
 
 ## Why a grieving mind can't weigh
 
-A mind in this state can't weigh evidence, and it hears every attempt at weighing as an attack.
+Here's why this matters for the rest of the book. A mind in this state can't weigh evidence, and it hears every attempt at weighing as an attack.
 
-Ask someone in case mode to consider another explanation and what they hear is *you're trying to take this from me*. They're half right: the case is doing a job nothing else is doing.
+Ask someone in case mode to consider another explanation and what they hear is *you're trying to take this from me*. That isn't stubbornness. They're half right: the case is doing a job nothing else is doing.
 
-[The discipline of three explanations](ch:the-discipline-of-three-explanations) will later ask for three explanations for anything that worries you. That drill is close to impossible while the case is holding up the roof; if your mind flatly refuses to produce a neutral reading, this chapter is probably why.
+[The discipline of three explanations](ch:the-discipline-of-three-explanations) will later ask for three explanations for anything that worries you. That drill is close to impossible while the case is holding up the roof. So if your mind flatly refuses to come up with a neutral reading, this chapter is probably why, and it's nothing to beat yourself up about.
 
 ## What to do instead
 
-"Stop analysing" is useless advice. You'd be pulling a wall out from under something heavy.
+"Stop analysing" is useless advice, however kindly it's meant. You'd be pulling a wall out from under something heavy.
 
-Put something else under the loss first. Grief needs a real container: a person who will sit with it, a therapist, a ritual, one evening a week when you deliberately don't open the folder. The analysis loosens on its own once it isn't the only thing standing between you and the loss. If it feels unbearable, or you have thoughts of harming yourself, call a crisis line or your doctor today.
+Put something else under the loss first. Grief needs somewhere real to go: a person who will sit with it, a therapist, a ritual, one evening a week when you deliberately don't open the folder. The analysis loosens on its own once it isn't the only thing standing between you and the loss. If it feels unbearable, or you have thoughts of harming yourself, call a crisis line or your doctor today.
 
-Margaret Stroebe and Henk Schut's dual process model describes healthy grieving as a back-and-forth. People face the loss, then turn away from it toward ordinary life, work and new things, then face it again. Turning away is part of coping, in doses. The trouble starts when one mode is the only mode, and for the person at the wall, the case has become the turning away.
+Here's a useful idea from Margaret Stroebe and Henk Schut. Their dual process model describes healthy grieving as a back-and-forth. People face the loss, then turn away from it toward ordinary life, work and new things, then face it again. Turning away is part of coping, in doses. The trouble starts when one mode is the only mode. For the person at the wall, the case has become the turning away.
 
 ## The spreadsheet
 
@@ -119,7 +119,7 @@ If what's under the wall is grief for someone who hurt you, and nobody around yo
 Say the sentence underneath the case out loud, in whatever form is true. *I lost something.* *I loved them and it wasn't what I thought.* *I gave that place twenty years.* Notice whether the urge to explain or add evidence arrives within seconds. That urge is the swap happening. Watching it is the whole exercise, and you don't have to do anything else about it today.
 :::
 
-None of this makes what happened smaller. The harm can be entirely real and the analysis can still be doing a second job. A revelation does one more strange thing to the past, which is rewrite every memory overnight, and [The retrospective rewrite](ch:the-retrospective-rewrite) shows how to check which rewrites were right.
+None of this makes what happened smaller. The harm can be entirely real and the analysis can still be doing a second job. A revelation does one more strange thing to the past: it rewrites every memory overnight. [The retrospective rewrite](ch:the-retrospective-rewrite) shows how to check which rewrites were right.
 
 ## Sources
 
@@ -148,27 +148,27 @@ This is a cousin of [Grief in the costume of analysis](ch:grief-in-the-costume-o
 
 ## Was the whole relationship a lie?
 
-Probably not all of it, and you don't have to decide in one go. Concealment means some memories really do need new captions, because you finally have the missing facts. Other moments were exactly what they seemed. Go through specific memories one at a time and ask which ones the new fact actually reaches. Leave the rest alone.
+Probably not all of it, and you don't have to decide in one go. Concealment means some memories really do need new captions, because you finally have the missing facts. Other moments were exactly what they seemed. So go through memories one at a time and ask which ones the new fact actually reaches. The rest can stay as they were.
 
 ## Why every caption changes at once
 
-The mind struggles to hold two incompatible readings of a long shared history, so it picks one and applies it backwards to everything. It does that fast and without asking you.
+Here's why. The mind struggles to hold two incompatible readings of a long shared history, so it picks one and applies it backwards to everything. It does that fast, and it doesn't ask you first.
 
-And it feels like discovery: the rewritten past arrives as *what was really going on the whole time*, and the old captions as proof you were naive. The red pen has the editorial standards of a tabloid: one confirmed fact and the whole decade gets a headline.
+And it feels like discovery: the rewritten past arrives as *what was really going on the whole time*, and the old captions as proof you were naive. You weren't. You were working with what you knew then. The red pen has the editorial standards of a tabloid: one confirmed fact and the whole decade gets a headline.
 
 Part of this is [hindsight bias](ch:the-biases-in-everyone), which makes outcomes look obvious once you know them. Part of it is that memory rebuilds itself every time you recall it, which [I don't remember it that way](ch:i-dont-remember-it-that-way) covers properly.
 
 ## What the red pen gets right
 
-It gets a great deal right. Concealment means your original captions were written with missing information, and correcting them is catching up on the facts. If someone ran a deception for a decade, rereading the decade that way is accuracy. If part of you keeps asking how you missed it, concealment works by being missed.
+It gets a great deal right. Concealment means your original captions were written with missing information, and correcting them is catching up on the facts. If someone ran a deception for a decade, rereading the decade that way is accuracy. If part of you keeps asking how you missed it, go gently: concealment works by being missed.
 
-Your revision is right as far as it reaches. The trouble is that the mind, left to itself, applies it far beyond that reach.
+Your revision is right as far as it reaches. The trouble is that the mind, left to itself, stretches it far beyond that.
 
 ## What the total overwrite costs
 
 It takes the good with it. And the good was often real.
 
-A person can hide something enormous and still have laughed with you, properly, on a Tuesday in 2016. An institution can cover up serious harm and still have been the place where you learned to sing. These don't need resolving. They're what people and institutions are like.
+A person can hide something enormous and still have laughed with you, properly, on a Tuesday in 2016. An institution can cover up serious harm and still have been the place where you learned to sing. Both things can be true at once, and they don't need resolving. That's what people and institutions are like.
 
 ::: pull
 When the overwrite erases them, you lose twice: once to what was done, and once to **the twenty years you are no longer allowed to have had.**
@@ -210,7 +210,7 @@ She puts the birthday photo back on the fridge, under the magnet from Lisbon.
 
 After you leave, the red pen can switch sides. Lonely evenings recaption the album in soft focus: the holidays, the in-jokes, the way he was with your mother. The fights fade to grey. Suddenly it was mostly good, and maybe you overreacted.
 
-That rewrite is just as total, and just as unsorted. It's also exactly what [hoovering](/playbook/hoovering-relief-bait) works with, when someone gets back in touch at the moment the album looks its best. Run the same three captions. A good memory that's still true doesn't cancel a bad one that's still true.
+That rewrite is just as total, and just as unsorted. It's also exactly what [hoovering](/playbook/hoovering-relief-bait) works with, when someone gets back in touch at the moment the album looks its best. So what do you do with that? Run the same three captions. A good memory that's still true doesn't cancel a bad one that's still true.
 
 ## When someone else holds the pen
 
@@ -240,7 +240,7 @@ If the rewrite has left you doubting your memory itself, asking whether you're m
 Open your camera roll and pick three photos from the years in question: single moments, like one dinner or one car ride. Under each, write one caption (in a note only you can open, or in your head): still true, needs revising, or can't know. Stop at three. Three is enough to break the rewrite-everything reflex, and the rest can wait until you've slept.
 :::
 
-The finished position sounds like this: *That person did real harm, and that Tuesday was genuinely good.* If the rewriting mostly happens in the small hours, the problem may be the hour as much as the album, and [The state you're judging from](ch:the-state-youre-judging-from) is the checklist for that.
+Where you're heading sounds like this: *That person did real harm, and that Tuesday was genuinely good.* If the rewriting mostly happens in the small hours, the problem may be the hour as much as the album, and [The state you're judging from](ch:the-state-youre-judging-from) is the checklist for that.
 
 === the-state-youre-judging-from
 title: The state you’re judging from
@@ -269,21 +269,21 @@ Before you reach any conclusion about a person, run this.
 ☐ It's late at night.
 :::
 
-If you have no ticks, you're cleared to weigh. With one or two, weigh and hold the result loosely. With three or more, hold the verdict and decide in daylight. Frightened of what they might do? That isn't a tick. Skip the list and go to [When weighing stops](ch:when-weighing-stops).
+Here's how to read it. If you have no ticks, you're cleared to weigh. With one or two, weigh, but hold the result loosely. With three or more, hold the verdict and decide in daylight. One exception: if you're frightened of what they might do, that isn't a tick. Skip the list and go to [When weighing stops](ch:when-weighing-stops).
 
 ::: ask
 Ask yourself: would I let a friend in this exact state decide anything tonight?
 :::
 
-Night-time thinking still carries information, but it arrives with the same certainty as daylight thinking. That's the dangerous combination. Your brain at 2am is a rolling news channel with one story and no fact-checkers.
+Night-time thinking still carries information. The catch is that it arrives with the same certainty as daylight thinking. That's the dangerous combination. Your brain at 2am is a rolling news channel with one story and no fact-checkers.
 
 Anything genuinely urgent at 2am is a safety matter, and safety doesn't need a verdict. It needs an exit. If you're in danger, go straight to [When weighing stops](ch:when-weighing-stops).
 
 ## Can lack of sleep make you paranoid?
 
-It can make you read threat where there isn't any. Sleep-deprived brains react more strongly to upsetting things and read faces worse, so ambiguous moments tip toward hostile. That doesn't mean your worry is wrong; it means a tired reading counts for less and should be checked again after a proper night's sleep.
+It can make you read threat where there isn't any. Sleep-deprived brains react more strongly to upsetting things and read faces worse, so ambiguous moments tip toward hostile. That doesn't mean your worry is wrong. It means a tired reading counts for less, so check it again after a proper night's sleep.
 
-Matthew Walker's sleep lab at Berkeley has measured this. In a 2007 study led by Seung-Schik Yoo, people kept awake for about 35 hours showed roughly 60% more amygdala reaction to upsetting pictures than people who'd slept, and their amygdala, the brain's threat detector, was less connected to the part of the frontal cortex that reins it in.
+Matthew Walker's sleep lab at Berkeley has measured this. In a 2007 study led by Seung-Schik Yoo, people kept awake for about 35 hours showed roughly 60% more amygdala reaction to upsetting pictures than people who'd slept. The amygdala is the brain's threat detector, and in the tired group it was less connected to the part of the frontal cortex that reins it in.
 
 A 2010 study from the same lab, led by Els van der Helm, found that sleep-deprived people were worse at recognising anger and happiness in faces. After a bad night your alarm is louder, your brake weaker, and your face-reading worse.
 
@@ -297,11 +297,11 @@ In a 2019 study, Jennifer MacCormack and Kristen Lindquist found that hungry peo
 
 Fear does more than colour judgement. It completes patterns from partial information, which is the exact failure this book is about. A frightened brain sees two dots and draws the whole picture, because in real danger, waiting for the third dot gets people hurt.
 
-That's why fear gets a line here and also the final say elsewhere. If the fear is about your safety, stop weighing and act. If it's fear of losing them or of being wrong, it bends your reading, so wait.
+That's why fear gets a line on this list, and why it also gets the final say in other chapters. If the fear is about your safety, stop weighing and act. If it's fear of losing them or of being wrong, it bends your reading, so wait.
 
 ### How long have you been in this?
 
-That means reading old messages, scrolling their profile or rereading the thread. My rough line is forty minutes. Past that, you've stopped gathering and started marinating.
+Count any time spent reading old messages, scrolling their profile or rereading the thread. My rough line is forty minutes. Past that, you've stopped gathering and started marinating.
 
 ### What time is it?
 
@@ -309,9 +309,9 @@ After midnight, don't reach any verdicts. Write it down where only you can reach
 
 ## Isolation, specifically
 
-Other people are the correction. They don't have to be wiser than you. Saying a conclusion out loud to someone outside your head forces it through language, and a surprising number of certainties don't survive the trip.
+Here's why this one matters so much. Other people are the correction. They don't have to be wiser than you. Saying a conclusion out loud to someone outside your head forces it through language, and a surprising number of certainties don't survive the trip.
 
-Take that away and judgement runs in a closed loop: every pass raises your confidence and none raises your accuracy. This is why controlling partners and cults work to cut people off: a lone person also **loses the mechanism that would have caught it.** The Pattern Decoder has the page on [isolation](/playbook/isolation).
+Take that away and judgement runs in a closed loop: every pass raises your confidence and none raises your accuracy. That's why controlling partners and cults work to cut people off. A lone person also **loses the mechanism that would have caught it.** The Pattern Decoder has the page on [isolation](/playbook/isolation).
 
 ## The reverse reading
 
@@ -363,7 +363,7 @@ If you can't sleep since leaving someone, and the nights are where everything ge
 Set a phone reminder for 11pm that says "Lights out." When it goes off, anything you're chewing on about a person goes into one note, in one line (a note only you can open, or just your head), and the phone goes across the room. Tomorrow at eleven, read the note. If it's still true, act on it. If it reads like 2am wrote it, delete it.
 :::
 
-The checklist tells you when the instrument is off. Some people's instrument was never set right in the first place, because they never saw a healthy relationship up close, and [The reference sample](ch:the-reference-sample) gives you one to measure against.
+The checklist tells you when the instrument is off. For some people it was never set right in the first place, because they never saw a healthy relationship up close. If that's you, [The reference sample](ch:the-reference-sample) gives you one to measure against.
 
 ## Sources
 
@@ -381,15 +381,15 @@ A kitchen scale gets checked with a test weight: a lump of metal you know is exa
 
 Every judgement in this book is a weighing against something: more than normal, worse than usual, outside the range. You can't answer any of those without a known weight to check against.
 
-Many readers of this library don't have one. If you grew up checking the mood in the hall before you took your coat off, that's the scale you've weighed on ever since. It was the only scale in the house, it was set honestly by someone trying to stay safe, and it can be adjusted.
+Many readers of this library don't have one. If you grew up checking the mood in the hall before you took your coat off, that's the scale you've weighed on ever since, and there's nothing wrong with you for that. It was the only scale in the house, it was set honestly by someone trying to stay safe, and it can be adjusted.
 
 ## What is a reference sample?
 
-A reference sample is your working picture of ordinary, decent relationships: how often people argue, how they make up, what normal disappointment looks like. You weigh every relationship against it, usually without noticing. If yours was built in a controlling home or relationship, it's the wrong weight: ordinary friction reads as danger and real danger reads as friction. So here's a baseline. It's deliberately unromantic.
+A reference sample is your working picture of ordinary, decent relationships: how often people argue, how they make up, what normal disappointment looks like. You weigh every relationship against it, usually without noticing. If yours was built in a controlling home or relationship, it's the wrong weight. Ordinary friction reads as danger, and real danger reads as friction. So here's a baseline to borrow. It's deliberately unromantic.
 
 ## What does a healthy relationship actually look like?
 
-It looks messier than most people expect. Healthy couples argue, disappoint each other, get defensive when tired, and carry problems they never solve. What sets them apart is what happens next: either person can raise a problem, someone repairs it, saying no doesn't cost you your standing, and nobody's world is getting smaller.
+It looks messier than most people expect. Healthy couples argue, disappoint each other, get defensive when tired, and carry problems they never solve. What sets them apart is what happens next. Either person can raise a problem. Someone repairs it. Saying no doesn't cost you your standing, and nobody's world is getting smaller.
 
 ## Four myths about healthy relationships
 
@@ -404,18 +404,18 @@ Everyone is sometimes unfair to the people closest to them, too. How often, and 
 
 ## Is it normal to argue in a healthy relationship?
 
-The relationship researcher John Gottman, who spent decades observing couples in his lab, reports in *The Seven Principles for Making Marriage Work* (with Nan Silver, 1999) that 69% of couples' conflicts are what he calls perpetual problems. These come from lasting differences in personality or needs, and they never get solved. The couples who do well keep a dialogue going about them instead of getting stuck.
+Yes, it's normal. The relationship researcher John Gottman, who spent decades observing couples in his lab, reports in *The Seven Principles for Making Marriage Work* (with Nan Silver, 1999) that 69% of couples' conflicts are what he calls perpetual problems. These come from lasting differences in personality or needs, and they never get solved. The couples who do well keep a dialogue going about them instead of getting stuck.
 
 A couple that never argues might be two very easygoing people. It might also be one person who has learned not to start anything. [Conflict or control](ch:conflict-or-control) is how you tell storms from climate.
 
 ## The four marks that do tell them apart
 
-Four marks tell them apart, and none of them is the absence of trouble. They're our own, built on the base-rate idea of weighing against what's ordinary; Gottman's work supports the points about perpetual problems and repair, not the list.
+Here are four marks, and none of them is the absence of trouble. They're our own, built on the base-rate idea of weighing against what's ordinary. Gottman's work supports the points about perpetual problems and repair, but not the list itself.
 
-1. **Things can be named.** You can raise a problem and have the problem be the subject, instead of your tone or your past. That's [the naming test](ch:the-naming-test).
-2. **Repair happens.** Perfect apologies aren't the standard; adjustment over the following weeks is. Watch for counterfeits: [non-apologies](/playbook/non-apology-apologies) that apologise for how you feel, and warm reunions that change nothing, which is how [hoovering](/playbook/hoovering-relief-bait) works. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) has the full forgery check.
+1. **Things can be named.** You can raise a problem and the problem is what gets talked about, not your tone or your past. That's [the naming test](ch:the-naming-test).
+2. **Repair happens.** A perfect apology isn't the standard. Adjustment over the following weeks is. Watch for counterfeits: [non-apologies](/playbook/non-apology-apologies) that apologise for how you feel, and warm reunions that change nothing, which is how [hoovering](/playbook/hoovering-relief-bait) works. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) has the full forgery check.
 3. **"No" is survivable.** Refusing something costs some disappointment, and never your standing. That's [the cost of "no"](ch:the-cost-of-no).
-4. **Your freedom isn't shrinking.** Over a year, the moves open to you (friendships, money, going places, having opinions) stay the same or grow, setting aside illness or age, which aren't anyone's doing.
+4. **Your freedom isn't shrinking.** Over a year, the things you're free to do (friendships, money, going places, having opinions) stay the same or grow. Illness and age don't count here, because they aren't anyone's doing.
 
 Every one of those marks is about the morning after, and none of them is about the argument.
 
@@ -434,7 +434,7 @@ Ask yourself: am I weighing the argument, or the morning after it?
 | A week later you've both mostly forgotten. | A week later you're still managing their mood. |
 :::
 
-The myths describe ordinary trouble; the four marks decide. A relationship can have every ordinary problem on this page and still fail all four, and "every couple argues" doesn't answer whether you're afraid, whether you can say no, or whether your world is shrinking. If the argument included a threat, or you're afraid for your safety, don't wait for the morning: go to [When weighing stops](ch:when-weighing-stops). If someone uses this chapter to prove your relationship is normal, see [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+The myths describe ordinary trouble, and the four marks are what decide. A relationship can have every ordinary problem on this page and still fail all four. "Every couple argues" doesn't tell you whether you're afraid, whether you can say no, or whether your world is shrinking. If the argument included a threat, or you're afraid for your safety, don't wait for the morning: go to [When weighing stops](ch:when-weighing-stops). If someone uses this chapter to prove your relationship is normal, see [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
 ## A sulk, weighed
 
@@ -471,7 +471,7 @@ Sort each one before you tap. Trouble tells you little by itself. The aftermath 
 
 You can't install a different childhood. You can gather evidence.
 
-Fiction is a poor sample: stories compress years into incidents and demand a resolution, and relationship content online is edited by the people in it. Real relationships are mostly logistics and low-grade negotiation, broken up by ordinary disappointment. A reader who grades a partner against a screenplay will find the partner lacking every time.
+Fiction is a poor sample. Stories compress years into incidents and demand a resolution, and relationship content online is edited by the people in it. Real relationships are mostly logistics and low-grade negotiation, broken up by ordinary disappointment. A reader who grades a partner against a screenplay will find the partner lacking every time.
 
 People are a better sample, if you ask them the right question.
 
@@ -479,7 +479,7 @@ People are a better sample, if you ask them the right question.
 Ask two or three people whose relationships you think are decent: "How often do you two argue? What about? How does it usually end?" Plenty of people answer honestly, and the answers can be a surprise: there are more arguments than you'd guess, about pettier things, and plenty of it never gets settled. That surprise is the recalibration. Do it three times and you have a better starting point than you had last week.
 :::
 
-That's the end of the instrument. You know where your alarm was tuned, what bends it, and what it should be checked against. Next comes what it's measuring, starting with the question of what counts as evidence at all, in [What is evidence](ch:what-is-evidence).
+That's the end of the instrument. You now know where your alarm was tuned, what bends it, and what to check it against. Next we look at what it's measuring, starting with what counts as evidence at all, in [What is evidence](ch:what-is-evidence).
 
 ## Sources
 
