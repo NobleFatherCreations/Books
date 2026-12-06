@@ -20,13 +20,13 @@ That sounds severe. Feelings are real, and they're often the first correct signa
 
 Picture a ladder in a courtroom. Each rung holds more weight than the one below it. You can stand on any of them. You just need to know which one your feet are on. The order is our own practical ranking, not a measured scale.
 
-**Rung one, at the top: the record.** Messages, emails, recordings, documents, dates, amounts, things other people witnessed. It exists outside your memory and outside your interpretation. It's the only rung that survives contact with someone who disputes it.
+**Rung one, at the top: the record.** That means messages, emails, recordings, documents, dates, amounts and things other people witnessed. It exists outside your memory and outside your interpretation. It's the only rung that survives contact with someone who disputes it.
 
-**Rung two: the observation.** What you saw and heard yourself, held in your memory. This is real evidence, and it's the rung most human judgement runs on. It wobbles, because memory is partly rebuilt each time you recall an event. [I don't remember it that way](ch:i-dont-remember-it-that-way) covers how.
+**Rung two: the observation.** It's what you saw and heard yourself, held in your memory. This is real evidence, and it's the rung most human judgement runs on. It wobbles, because memory is partly rebuilt each time you recall an event. [I don't remember it that way](ch:i-dont-remember-it-that-way) covers how.
 
 **Rung three: the inference.** What you concluded from what you saw. "He did it to make me look stupid." "She's losing interest." An inference is a feeling that has put on a suit and learned to talk like a lawyer. It's still a conclusion, and conclusions can be argued with forever.
 
-**Rung four, at the bottom: the feeling.** What it was like. The atmosphere. What you sensed. [The gut chapter](ch:the-gut-sensor-or-smoke-alarm) showed that this can be real pattern-matching running below language. It's also a reading of *you reading them*, and it can't hold a verdict up on its own.
+**Rung four, at the bottom: the feeling.** It's what it was like, the atmosphere and what you sensed. [The gut chapter](ch:the-gut-sensor-or-smoke-alarm) showed that this can be real pattern-matching running below language. It's also a reading of *you reading them*, and it can't hold a verdict up on its own.
 
 ::: tool EVIDENCE LADDER
 Use this when you're sure what they did, and you're about to raise it with them.
@@ -52,7 +52,7 @@ This is also why [gaslighting](/playbook/gaslighting) aims at rung two. It tells
 The quickest way to find your rung is to ask what a camera would have caught.
 
 ::: try The camera test
-Take the event and write the version, in a note only you can open, a camera would have recorded. No adjectives about mood and no motives: strike "dismissively", "coldly" and "deliberately". Only what a lens and a microphone would have captured.
+Take the event and write the version, in a note only you can open, a camera would have recorded. Leave out adjectives about mood and motives: strike "dismissively", "coldly" and "deliberately". Write only what a lens and a microphone would have captured.
 
 Then read both versions side by side.
 :::
@@ -77,17 +77,17 @@ You never need to climb this ladder before you protect yourself: fear is enough 
 
 ## Put it on a rung
 
-Eight things people offer as evidence. Name the rung before you tap.
+Here are eight things people offer as evidence. Name the rung before you tap.
 
 ::: sort
-- A text from him that says "I never said I'd pay you back." || A record, because it exists outside your head. (Whether it's the whole conversation is another question, covered in [Screenshots and what they leave out](ch:screenshots-and-what-they-leave-out).)
-- "He rolled his eyes when I mentioned my promotion." || An observation. You saw it yourself, but it's only one instance.
-- "The room went cold when I walked in." || A feeling. What did people actually do? Stop talking? Leave? That would be an observation.
-- "My sister saw him grab my arm at the party." || A second observation, which works almost like a record. Her memory rebuilds too, but two memories that agree are much harder to dispute.
-- "She's been distant for a month." || An inference dressed up as an observation. What did she actually do? Cancel three plans? Stop asking about your day? Those are observations.
+- A text from him that says "I never said I'd pay you back." || That's a record, because it exists outside your head. (Whether it's the whole conversation is another question, covered in [Screenshots and what they leave out](ch:screenshots-and-what-they-leave-out).)
+- "He rolled his eyes when I mentioned my promotion." || That's an observation. You saw it yourself, but it's only one instance.
+- "The room went cold when I walked in." || That's a feeling. What did people actually do? Did they stop talking or leave? That would be an observation.
+- "My sister saw him grab my arm at the party." || That's a second observation, and it works almost like a record. Her memory rebuilds too, but two memories that agree are much harder to dispute.
+- "She's been distant for a month." || That's an inference dressed up as an observation. What did she actually do? Did she cancel three plans, or stop asking about your day? Those are observations.
 - You're certain what he did, and you're about to say it to his face. What do you ask yourself first? || Which rung is this on: a record, something I saw, something I concluded, or something I felt? Then say it from the highest rung you have.
-- "I just know he's lying." || A feeling. It might be right. [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying) has the bad news about how well anyone can tell.
-- "He deleted the thread before he handed me his phone." || An observation. You watched it happen, so hold on to the date.
+- "I just know he's lying." || That's a feeling. It might be right. [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying) has the bad news about how well anyone can tell.
+- "He deleted the thread before he handed me his phone." || That's an observation. You watched it happen, so hold on to the date.
 :::
 
 "She's been distant" feels like something you saw. It's a summary you wrote.
@@ -183,7 +183,7 @@ One incident usually tells you little about a person, so if your reaction is siz
 
 Noor's roommate asks why she keeps changing before she goes out. Noor says her girlfriend, Tash, "sometimes" comments on what she wears. Then she fills in the form, because "sometimes" won't fit in the first blank.
 
-For how often, she goes back through her messages and finds nine comments in six weeks. For how long, since the spring, so about five months.
+For how often, she goes back through her messages and finds nine comments in six weeks. For how long, it has been since the spring, so about five months.
 
 For whether it's getting worse, it started as "You're wearing that?", by July Tash was asking for a photo before Noor left, and now Tash sulks if Noor goes out at all. For what changed when she named it, in June Noor told Tash the comments made her feel like she couldn't dress herself, and Tash said she was too sensitive. The photo requests started the following week.
 
@@ -194,7 +194,7 @@ She shows the form to her roommate, then to her oldest friend. On Friday she goe
 
 ## Am I seeing a pattern that isn't there?
 
-You might be, if the pattern appeared after one event sent you searching the past for matches. Everyone builds patterns backwards. The check: would you have listed those moments last week, before this happened? If not, you may have built the pattern rather than found it.
+You might be, if the pattern appeared after one event sent you searching the past for matches. Everyone builds patterns backwards. Here's the check: would you have listed those moments last week, before this happened? If not, you may have built the pattern rather than found it.
 
 Memory is a very cooperative witness. Ask it for six examples and it'll find eight. That establishes only that you searched.
 
@@ -270,10 +270,10 @@ Gina's note filled itself. Suspicion does that, and if you've kept a note like h
 
 Here's one person's week, read through two lenses.
 
-- He's warm and attentive on Monday. *Innocent:* he's in a good mood. *Suspicious:* [love bombing](/playbook/love-bombing), or covering something.
-- He's distant on Wednesday. *Innocent:* hard day. *Suspicious:* withdrawal as punishment.
-- He apologises quickly on Thursday. *Innocent:* he was wrong and said so. *Suspicious:* managing me, closing the subject, a [non-apology](/playbook/non-apology-apologies) with better manners.
-- He doesn't apologise on Friday. *Suspicious:* no accountability.
+- He's warm and attentive on Monday. *Innocent:* he's in a good mood. *Suspicious:* it's [love bombing](/playbook/love-bombing), or he's covering something.
+- He's distant on Wednesday. *Innocent:* he had a hard day. *Suspicious:* he's withdrawing as punishment.
+- He apologises quickly on Thursday. *Innocent:* he was wrong and said so. *Suspicious:* he's managing me and closing the subject, and it's a [non-apology](/playbook/non-apology-apologies) with better manners.
+- He doesn't apologise on Friday. *Suspicious:* he takes no accountability.
 - He remembers your friend's name. *Suspicious:* he pays close attention to my relationships.
 - He forgets your friend's name. *Suspicious:* he doesn't care about my relationships.
 
@@ -312,10 +312,10 @@ If you're keeping a record somewhere only you can reach, and for a serious situa
 ::: compare The two-column log
 | Against | For (the acquittals) |
 |---|---|
-| Mon: cancelled dinner, said work ran late. | Tue: drove forty minutes to bring me the charger I'd left at his mother's. |
-| Wed: snapped when I asked about money. | Wed, later: came back and said "sorry, that was about my day, not you." |
-| Fri: phone face down all evening. | Sat: told my dad the truth about the dent in the car, which cost him. |
-| Sun: said he "didn't want to talk about it." | Sun: I said I didn't want to go to his friend's, and he went alone, no sulk. |
+| Mon: he cancelled dinner and said work ran late. | Tue: he drove forty minutes to bring me the charger I'd left at his mother's. |
+| Wed: he snapped when I asked about money. | Wed, later: he came back and said "sorry, that was about my day, not you." |
+| Fri: he kept his phone face down all evening. | Sat: he told my dad the truth about the dent in the car, which cost him. |
+| Sun: he said he "didn't want to talk about it." | Sun: I said I didn't want to go to his friend's, and he went alone, no sulk. |
 :::
 
 The acquittals column takes things like these, whenever they happen:
@@ -331,7 +331,7 @@ If weeks pass and the right-hand column stays empty while you're honestly lookin
 
 **Nothing is ever in their favour.** Every new fact strengthens the case and none weakens it. Real people are inconsistent.
 
-**You're fetching rather than noticing.** Re-reading old messages, comparing timelines, scrolling back to 2019 at 1am. Fetching always succeeds. So does typing "is my husband secretly" into a search bar.
+**You're fetching rather than noticing.** That looks like re-reading old messages, comparing timelines and scrolling back to 2019 at 1am. Fetching always succeeds. So does typing "is my husband secretly" into a search bar.
 
 ## The honest complication
 
@@ -346,11 +346,11 @@ The opposite machine exists too. Some files empty themselves: every broken promi
 Before you tap, decide where each entry goes, or whether the file is rigged.
 
 ::: sort
-- She was distant on Wednesday, and you filed it as "punishing me" before you asked. || Rung three, an inference, filed as a fact. What did she actually do?
+- She was distant on Wednesday, and you filed it as "punishing me" before you asked. || That's rung three: an inference filed as a fact. What did she actually do?
 - She made you tea without being asked, and you wrote "buttering me up." || The file is rigged. That was an acquittal filed as a charge, unless kindness only ever arrives after harm.
-- He accepted your "no" to his work party without sulking. || Acquittals column. A no with no price is one of the strongest entries it can hold.
+- He accepted your "no" to his work party without sulking. || That goes in the acquittals column. A no with no price is one of the strongest entries it can hold.
 - You notice you've filed something nice they did as a sign of guilt. What do you ask yourself? || What would they have to do to land in the other column? If the answer is "nothing", the file is rigged.
-- Every entry this month is on the left, and you've been honestly looking for the right. || A real finding. Take it to [One thing is not a pattern](ch:one-thing-is-not-a-pattern) and count it.
+- Every entry this month is on the left, and you've been honestly looking for the right. || That's a real finding. Take it to [One thing is not a pattern](ch:one-thing-is-not-a-pattern) and count it.
 :::
 
 ::: try Try it this week
@@ -384,7 +384,7 @@ Ask yourself: what's the hostile reading, the neutral one, the one about me, and
 
 One explanation is a conclusion that arrived already formed.
 
-Two explanations leaves you trapped: either he's manipulating you or you're losing your mind. That's a false choice, and people who've been lied to before fall into it all the time. It's also a choice someone [gaslighting](/playbook/gaslighting) you would be delighted to offer.
+Two explanations leave you trapped: either he's manipulating you or you're losing your mind. That's a false choice, and people who've been lied to before fall into it all the time. It's also a choice someone [gaslighting](/playbook/gaslighting) you would be delighted to offer.
 
 Three forces you to generate. The third slot, the one about you or the circumstances, is the one everyone skips, and it's very often where the answer is. Maybe the text was fine, and they were in a hurry.
 
@@ -455,7 +455,7 @@ Dev runs the drill on his lunch break.
 
 His hostile explanation is that Kayla is driving a wedge between him and Jamal. The neutral one is that Jamal said it and Kayla cares. The third is that Jamal said something milder, and it grew on the way home. What would tell them apart? Asking Jamal, and finding out whether Kayla has done this before.
 
-She has. Last year it was his sister, supposedly calling Dev "a lot". Dev never asked. He believed it fast, because it sounded like what he feared people thought of him.
+She has. Last year it was his sister, who supposedly called Dev "a lot". Dev never asked. He believed it fast, because it sounded like what he feared people thought of him.
 
 This time he asks Jamal, who is baffled. He wasn't at that party. He was at his grandmother's eightieth, and there are photos.
 

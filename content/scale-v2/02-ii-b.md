@@ -10,11 +10,11 @@ You worked out what happened months ago. And every night you're still building t
 
 ## Why can't I stop thinking about what happened?
 
-Often because the thinking is protecting you from the loss. Investigating feels active and useful. Grief feels like falling. So the mind keeps the case open, because an open case means you never have to feel that it's over. If you already know what happened and still can't stop, suspect grief.
+It's often because the thinking is protecting you from the loss. Investigating feels active and useful. Grief feels like falling. So the mind keeps the case open, because an open case means you never have to feel that it's over. If you already know what happened and still can't stop, suspect grief.
 
 ## The swap
 
-Something ended, or was revealed, or turned out never to have been what you thought. Underneath it is a loss. A person, a marriage, a community, a version of your own history, a future you had already spent years living in your head.
+Something ended, or was revealed, or turned out never to have been what you thought. Underneath it is a loss. It might be a person, a marriage, a community, a version of your own history, a future you had already spent years living in your head.
 
 Grief is too big to take in all at once. Analysis comes in small pieces. So the mind offers a substitution: instead of feeling the loss, *build the case*. Reread the messages, rebuild the timeline, find the tell in the 2019 photo, name the tactics, explain it completely until it makes sense.
 
@@ -58,7 +58,7 @@ You can't tell by the amount of analysis; some people need many months to unders
 ☐ It happens mostly at night, alone, long after you meant to stop.
 :::
 
-Two or more ticks and the wall is probably doing a second job. The last one gets its own chapter: [The state you're judging from](ch:the-state-youre-judging-from).
+If you tick two or more, the wall is probably doing a second job. The last one gets its own chapter: [The state you're judging from](ch:the-state-youre-judging-from).
 
 ## When the investigating is the right job
 
@@ -108,7 +108,7 @@ Cover the page and answer before you tap.
 - What does new evidence do in a grieving case? || It only ever adds. Nothing counts the other way, and nothing is enough.
 - You already know what happened, and you're still opening the folder every night. What do you ask yourself? || If I found the missing piece tonight, what would change tomorrow?
 - Why doesn't "just stop analysing" work? || The analysis is holding something up. Put something else under the loss first.
-- When is investigating the right job? || When the record has a use outside your head: safety, police, a court.
+- When is investigating the right job? || When the record has a use outside your head, such as your safety, the police or a court.
 :::
 
 ::: bridge longafter:the-grief-nobody-will-let-you-have
@@ -132,7 +132,7 @@ question: Now that I know the truth, was any of it real?
 seo: Was the whole relationship a lie? Sorting your memories
 short: After a betrayal comes out, the whole relationship can feel like a lie, and the mind rewrites every memory at once: the holiday was cover, the kindness was strategy. Some of that is accurate, because you finally have the missing facts. A total overwrite isn't. Sort memories one at a time into still true, needs revising and can't know.
 ---
-Picture the album. Every photo from those years, in order. The holiday, the apartment with the bad heater, the birthday where the cake collapsed and everyone ate it off the plate anyway.
+Picture the album. It has every photo from those years, in order. There's the holiday, the apartment with the bad heater, and the birthday where the cake collapsed and everyone ate it off the plate anyway.
 
 Then something comes out. A confession, a document, a diagnosis, a pattern you finally see. And overnight someone goes through the whole album with a red pen and rewrites every caption.
 
@@ -140,7 +140,7 @@ Then something comes out. A confession, a document, a diagnosis, a pattern you f
 
 If you've scrolled back through four years of photos at 3am, zooming in on a barbecue photo to see whether he looked guilty, you've met the red pen.
 
-Some of what it writes is accurate and necessary. Some of it quietly takes things it had no right to, and almost nobody warns you about that part.
+Some of what it writes is accurate and necessary. Some of it quietly takes things it had no right to. Almost nobody warns you about that part.
 
 ::: aside
 This is a cousin of [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis). That chapter was about a case that never closes. This one is about a past that gets rewritten all at once.
@@ -152,7 +152,7 @@ Probably not all of it, and you don't have to decide in one go. Concealment mean
 
 ## Why every caption changes at once
 
-The mind struggles to hold two incompatible readings of a long shared history, so it picks one and applies it backwards to everything, fast and without asking you.
+The mind struggles to hold two incompatible readings of a long shared history, so it picks one and applies it backwards to everything. It does that fast and without asking you.
 
 And it feels like discovery: the rewritten past arrives as *what was really going on the whole time*, and the old captions as proof you were naive. The red pen has the editorial standards of a tabloid: one confirmed fact and the whole decade gets a headline.
 
@@ -160,7 +160,7 @@ Part of this is [hindsight bias](ch:the-biases-in-everyone), which makes outcome
 
 ## What the red pen gets right
 
-A great deal. Concealment means your original captions were written with missing information, and correcting them is catching up on the facts. If someone ran a deception for a decade, rereading the decade that way is accuracy. If part of you keeps asking how you missed it, concealment works by being missed.
+It gets a great deal right. Concealment means your original captions were written with missing information, and correcting them is catching up on the facts. If someone ran a deception for a decade, rereading the decade that way is accuracy. If part of you keeps asking how you missed it, concealment works by being missed.
 
 Your revision is right as far as it reaches. The trouble is that the mind, left to itself, applies it far beyond that reach.
 
@@ -201,7 +201,7 @@ The first is their daughter's first birthday, six years ago, before any of it st
 
 The second is the "surprise" Lisbon weekend, three years ago, that he said he'd saved for months to pay for. He hadn't. It went on the loan. *Needs revising*, and she's exact about it: the trip happened, and the saving didn't.
 
-The third is Ian holding her hand at the hospital scan last spring. Was he thinking about the debt? Was he scared? She has no way of knowing, *Can't know.* The caption stays "He held my hand."
+The third is Ian holding her hand at the hospital scan last spring. Was he thinking about the debt? Was he scared? She has no way of knowing. *Can't know.* The caption stays "He held my hand."
 
 She puts the birthday photo back on the fridge, under the magnet from Lisbon.
 :::
@@ -225,11 +225,11 @@ That rewrite is just as total, and just as unsorted. It's also exactly what [hoo
 Five memories from five different albums. Give each one a caption before you tap.
 
 ::: sort
-- He cried at your dad's funeral. || Can't know, most likely. Nothing you've learned reaches it, and nothing will settle it. Leave it unsorted.
-- He said he'd never been happier, the week you got engaged. He was seeing someone else at the time. || Needs revising, and partly can't know. You know what he was hiding. You can't know what he felt.
+- He cried at your dad's funeral. || That's a can't know, most likely. Nothing you've learned reaches it, and nothing will settle it. Leave it unsorted.
+- He said he'd never been happier, the week you got engaged. He was seeing someone else at the time. || That needs revising, and partly it's a can't know. You know what he was hiding. You can't know what he felt.
 - It's 3am, the truth came out yesterday, and you're recaptioning a whole decade. What do you ask yourself? || Which part of this memory does the new fact actually touch? Then do one photo, not the album.
-- The church paid your mother's rent when she was ill. Its leaders hid abuse for years. || Still true. An institution can hide harm and still have paid the rent. Both go in the album.
-- He worked late every Thursday that year. The affair was on Thursdays. || Needs revising. The new fact lands right on it.
+- The church paid your mother's rent when she was ill. Its leaders hid abuse for years. || That's still true. An institution can hide harm and still have paid the rent. Both go in the album.
+- He worked late every Thursday that year. The affair was on Thursdays. || That needs revising. The new fact lands right on it.
 :::
 
 ::: bridge longafter:memory
@@ -248,7 +248,7 @@ question: Why does everything about them seem worse at night, or when I'm exhaus
 seo: Why does everything feel worse at night? Judging tired
 short: Everything feels worse at night because judgement is done by a body, and its state changes the result. Sleep loss, hunger, fear, isolation and hours of scrolling all push readings toward threat while feeling just as certain. Run a six-line check before any verdict. If one person reliably leaves you exhausted or cut off, that's data about them.
 ---
-Quick check before you read on. When did you last eat, and what time is it?
+Here's a quick check before you read on. When did you last eat, and what time is it?
 
 If the answers are "lunch, yesterday" and "2.14am," this chapter is for you, right now. Put the verdict down. You can pick it up again in daylight.
 
@@ -269,13 +269,13 @@ Before you reach any conclusion about a person, run this.
 ☐ It's late at night.
 :::
 
-No ticks: you're cleared to weigh. One or two: weigh, and hold the result loosely. Three or more: hold the verdict, and decide in daylight. Frightened of what they might do? That isn't a tick. Skip the list and go to [When weighing stops](ch:when-weighing-stops).
+If you have no ticks, you're cleared to weigh. With one or two, weigh and hold the result loosely. With three or more, hold the verdict and decide in daylight. Frightened of what they might do? That isn't a tick. Skip the list and go to [When weighing stops](ch:when-weighing-stops).
 
 ::: ask
 Ask yourself: would I let a friend in this exact state decide anything tonight?
 :::
 
-Night-time thinking still carries information, but it arrives with the same certainty as daylight thinking, which is the dangerous combination. Your brain at 2am is a rolling news channel with one story and no fact-checkers.
+Night-time thinking still carries information, but it arrives with the same certainty as daylight thinking. That's the dangerous combination. Your brain at 2am is a rolling news channel with one story and no fact-checkers.
 
 Anything genuinely urgent at 2am is a safety matter, and safety doesn't need a verdict. It needs an exit. If you're in danger, go straight to [When weighing stops](ch:when-weighing-stops).
 
@@ -301,11 +301,11 @@ That's why fear gets a line here and also the final say elsewhere. If the fear i
 
 ### How long have you been in this?
 
-Reading old messages, scrolling their profile, rereading the thread. My rough line is forty minutes. Past that, you've stopped gathering and started marinating.
+That means reading old messages, scrolling their profile or rereading the thread. My rough line is forty minutes. Past that, you've stopped gathering and started marinating.
 
 ### What time is it?
 
-After midnight, no verdicts. Write it down where only you can reach it, put the phone across the room, and decide tomorrow at eleven. If it was true at 2am, it'll survive until eleven.
+After midnight, don't reach any verdicts. Write it down where only you can reach it, put the phone across the room, and decide tomorrow at eleven. If it was true at 2am, it'll survive until eleven.
 
 ## Isolation, specifically
 
@@ -328,7 +328,7 @@ Compare "I'm exhausted this month because of work" with "I'm exhausted every tim
 
 Every Sunday, Marcus comes home from Leah's apartment with his shoulders up around his ears.
 
-He runs the checklist on Sunday mornings, in her bathroom, on his phone, with the tap running so she won't hear him typing. He has slept four hours, three weekends running, he hasn't told anyone, and the "talks" start around midnight and end near three.
+He runs the checklist on Sunday mornings, in her bathroom, on his phone, with the tap running so she won't hear him typing. He has slept four hours, three weekends running. He hasn't told anyone, and the "talks" start around midnight and end near three.
 
 The talks are always about him. A look he gave her friend. Why he's "gone distant." By 3am he's apologising for things he can't name, because quiet is what gets the night over with.
 
@@ -350,9 +350,9 @@ Six lines, the reason each one is there, and the question to ask. Answer before 
 ::: sort
 - What's the reverse reading? || If one person or place reliably puts ticks on this list, that's data about them.
 - It's 1am, you're on hour two of their profile, and you're sure. What do you ask yourself? || Would I let a friend in this exact state decide anything tonight?
-- Why does being alone with it matter most? || Nobody outside your head to hear it out loud, so confidence climbs and accuracy doesn't.
+- Why does being alone with it matter most? || There's nobody outside your head to hear it out loud, so confidence climbs and accuracy doesn't.
 - Why is sleep on the list? || Sleep loss turns the brain's threat alarm up and its brake down. Ambiguous things read as hostile.
-- Why is fear on the list? || Fear completes patterns from partial information. Unless it's about safety, then it wins and you act.
+- Why is fear on the list? || Fear completes patterns from partial information. If it's about safety, though, it wins and you act.
 :::
 
 ::: bridge longafter:sleep
@@ -427,7 +427,7 @@ Ask yourself: am I weighing the argument, or the morning after it?
 ::: compare The morning after the same argument
 | Healthy aftermath | Worrying aftermath |
 |---|---|
-| Someone brings it up again, calmer. | Nobody may bring it up again, or only one person may. |
+| Someone brings it up again, and they're calmer. | Nobody may bring it up again, or only one person may. |
 | The apology names what happened. | The apology names how you took it. |
 | Something changes, even a small thing. | Nothing changes, or a new rule appears for you. |
 | You can still say no to the next thing. | You're more careful about the next thing. |
@@ -447,7 +447,7 @@ Her old test weight says this is day one of a week. She's drafting an apology lo
 
 Next morning Tom brings her a coffee, and her shoulders drop. "I was snippy last night. I was embarrassed in front of Gemma. Can we put dinners in the shared calendar?"
 
-Named: yes. Repaired: yes, with a change attached. Is no survivable? Tom has never frightened her, so she tries it, half joking. "I hate shared calendars."
+He named it, and he repaired it with a change attached. Is no survivable? Tom has never frightened her, so she tries it, half joking. "I hate shared calendars."
 
 He laughs and suggests a note on the fridge.
 
@@ -459,12 +459,12 @@ A month later the note is still on the fridge, and nobody has mentioned the dinn
 Sort each one before you tap. Trouble tells you little by itself. The aftermath tells you more.
 
 ::: sort
-- You've stopped seeing two friends because it causes arguments. || Aftermath, and a serious one. Your freedom is shrinking.
+- You've stopped seeing two friends because it causes arguments. || That's aftermath, and a serious one. Your freedom is shrinking.
 - Name the four marks. || Things can be named. Repair happens. "No" is survivable. Your freedom isn't shrinking.
-- When you said you were hurt, they told you you're too sensitive. || Aftermath, and a bad one. The problem got swapped for your reaction.
+- When you said you were hurt, they told you you're too sensitive. || That's aftermath, and a bad one. The problem got swapped for your reaction.
 - He went quiet after an argument and you're already drafting a three-page apology. What do you ask yourself? || Am I weighing the argument, or the morning after it? Wait for the morning, then grade that.
-- You turned down their family's Christmas and they sulked for an afternoon. || Aftermath, and survivable. Some disappointment, no lasting price. Notice whether it grows.
-- After the argument, they came back the next day and said what they'd got wrong. || Aftermath, and a good one. Something got repaired.
+- You turned down their family's Christmas and they sulked for an afternoon. || That's aftermath, and it's survivable. There's some disappointment but no lasting price. Notice whether it grows.
+- After the argument, they came back the next day and said what they'd got wrong. || That's aftermath, and a good one. Something got repaired.
 :::
 
 ## Building a sample if you don't have one
@@ -476,7 +476,7 @@ Fiction is a poor sample: stories compress years into incidents and demand a res
 People are a better sample, if you ask them the right question.
 
 ::: try Try the awkward question this week
-Ask two or three people whose relationships you think are decent: "How often do you two argue? What about? How does it usually end?" Plenty of people answer honestly, and the answers can be a surprise: more arguments than you'd guess, about pettier things, and plenty of it never settled. That surprise is the recalibration. Do it three times and you have a better starting point than you had last week.
+Ask two or three people whose relationships you think are decent: "How often do you two argue? What about? How does it usually end?" Plenty of people answer honestly, and the answers can be a surprise: there are more arguments than you'd guess, about pettier things, and plenty of it never gets settled. That surprise is the recalibration. Do it three times and you have a better starting point than you had last week.
 :::
 
 That's the end of the instrument. You know where your alarm was tuned, what bends it, and what it should be checked against. Next comes what it's measuring, starting with the question of what counts as evidence at all, in [What is evidence](ch:what-is-evidence).
