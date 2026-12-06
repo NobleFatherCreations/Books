@@ -673,10 +673,16 @@ def kit_fan():
             f'<div class="ic8 back b1" aria-hidden="true"><span class="bk-name">{html.escape(n2)}</span></div><div class="ic8 back b2" aria-hidden="true"><span class="bk-name">{html.escape(n3)}</span></div></div>')
 
 
+def kit_dialog(lis):
+    """v8: the dialog the kit card opens (the same nine chips as the list above it, the existing lede and the link to the kit page; no new book words)."""
+    return (f'<dialog class="kitd" id="kitd" aria-labelledby="kitd-h"><form method="dialog"><button class="kd-x" type="submit">{ST["close"]}</button></form>'
+            f'<h2 id="kitd-h">{ST["tools_h"]}</h2><p class="lede">{ST["tools_lede"]}</p><ul class="chips tags">{lis}</ul><p><a class="more" href="{BASE}/field-card">{ST["kit_page"]}</a></p></dialog>')
+
+
 def tools_strip():
     lis = "".join(f'<li><a href="{BASE}/{s}">{html.escape(n)}</a></li>' for n, s in TOOL_CHIPS)
     return (f'<section class="sec" aria-labelledby="tl-h"><h2 id="tl-h">Nine tools to keep</h2>'
-            f'<p class="lede">Each one is a moment and a question. They are all on one page, <a href="{BASE}/field-card">the kit</a>.</p>{kit_fan() if V8 else ""}<ul class="chips tags">{lis}</ul></section>')
+            f'<p class="lede">Each one is a moment and a question. They are all on one page, <a href="{BASE}/field-card">the kit</a>.</p>{kit_fan() if V8 else ""}<ul class="chips tags">{lis}</ul>{kit_dialog(lis) if V8 else ""}</section>')
 
 
 def contents_list():
@@ -1128,7 +1134,7 @@ def v8_cover():
     s = re.sub(r'<p class="tagline">(.*?)</p>\s*<p class="lede">(.*?)</p>', r'<p class="lede q"><span class="tagline">\1</span> \2</p>', s, 1, flags=re.S)
     s = s.replace('<span>Lift the tissue</span>', f'<span>{ST["lift"]}</span>').replace('id="liftBtn"', f'id="liftBtn" data-up="{ST["lift"]}" data-dn="{ST["lower"]}"')
     defs = '<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="impressl" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale=".9"/></filter></svg>'
-    return defs + s + f'<script defer src="{BASE}/f/cover.js?v={ASSET_V}"></script>'
+    return defs + s + f'<script defer src="{BASE}/f/cover.js?v={ASSET_V}"></script><script defer src="{BASE}/f/kitd.js?v={ASSET_V}"></script>'
 
 
 def core_index():
@@ -1375,6 +1381,7 @@ def main():
         for pn in ("pan-evidence.webp", "pan-heart-ash.webp", "pan-heart.webp"):
             (OUT / "f" / pn).write_bytes((ROOT / "design/scale-v8/assets/comp" / pn).read_bytes())
         (OUT / "f" / "cover.js").write_text(_min_js((ROOT / "design/scale-v8/book/cover.js").read_text()))
+        (OUT / "f" / "kitd.js").write_text(_min_js((ROOT / "design/scale-v8/book/kitd.js").read_text()))
     for ff in (["literata-roman-400-700.woff2", "bricolage-500-800.woff2"] if CORE else FONT_FILES):
         (OUT / "f" / ff).write_bytes((ROOT / "tools/fonts/web-scale" / ff).read_bytes())
     S.write(OUT / "index.html", index_html())

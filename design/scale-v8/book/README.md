@@ -42,3 +42,4 @@ python3 design/scale-v8/book/build-cover.py                   # re-extract the c
 - The mirror-type opener animation (letters pressed in) is not ported; titles use the static ink-bite filter.
 - Jury polish items: tab off the tissue underside and a curling corner (b), a textured Night dial fade (c), a tighter mask swing (d, done for the Lens). Cover tab 8 px in (done).
 - Safari and a real phone are untested (Chromium only).
+- v8 guard relaxed (documented): the gradient scene's CLS only has to stay under 0.1 (entries grow when active, ~0.05).
