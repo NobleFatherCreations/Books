@@ -73,7 +73,7 @@ So treat its output as a first reading. Let it tell you *look here*. Don't let i
 
 ## The one place it stays in charge
 
-Safety. If the alarm says *get out of this room*, get out and do the dig afterwards from somewhere else. This is rule three from [Chapter two](ch:this-book-in-the-wrong-hands); calibrating doesn't weaken it. If you're in danger now, go to [When weighing stops](ch:when-weighing-stops).
+That place is safety. If the alarm says *get out of this room*, get out and do the dig afterwards from somewhere else. This is rule three from [Chapter two](ch:this-book-in-the-wrong-hands); calibrating doesn't weaken it. If you're in danger now, go to [When weighing stops](ch:when-weighing-stops).
 
 ## A dig on a second date
 
@@ -99,9 +99,9 @@ Cover the page. Name the three layers and the question you ask in each before yo
 
 ::: sort
 - The size question? || Am I reacting to this event, or to the thing it reminds me of?
-- The newest layer? || The internet. Somebody else's alarm, installed at 1am.
-- Your chest locks because someone said one word in a tone you know. What do you ask yourself? || Whose voice does this alarm sound like? Then: which era, and what size?
-- The middle layer? || The worst relationship. Tuned to one person's warning signs, and to the relief when they came back warm.
+- The newest layer? || It's the internet. It's somebody else's alarm, installed at 1am.
+- Your chest locks because someone said one word in a tone you know. What do you ask yourself? || Whose voice does this alarm sound like? Then I ask which era it belongs to, and what size it is.
+- The middle layer? || It's the worst relationship. It's tuned to one person's warning signs, and to the relief when they came back warm.
 :::
 
 ::: bridge longafter:the-trauma-bond
@@ -156,7 +156,7 @@ Ask yourself: can I name what set it off, in things a camera would have caught?
 
 Give the feeling ten minutes and a piece of paper. Write down only what a camera would have recorded. Mood words and adjectives about energy don't count.
 
-A **sensor** reading unpacks into camera facts, and they sound like this: *he answered a question I didn't ask. She looked at her phone when I mentioned the money. His story about Tuesday doesn't fit what he said on Sunday. Everyone at that table went quiet when he walked in.* Specifics. Present tense.
+A **sensor** reading unpacks into camera facts, and they sound like this: *he answered a question I didn't ask. She looked at her phone when I mentioned the money. His story about Tuesday doesn't fit what he said on Sunday. Everyone at that table went quiet when he walked in.* These are specifics, in the present tense.
 
 What you've stopped doing counts too, because a camera would have recorded it: *I stopped bringing things up. I rehearse a sentence before I say it. I read his mood before I speak.* Your own shrinking is a camera fact.
 
@@ -166,9 +166,9 @@ Being unable to put a feeling into words is common, after trauma, in a second la
 
 ::: tree What did ten minutes give you?
 - If you're frightened for your safety, or there's been a threat → Skip the test. Leave with a plan, decline, or get somewhere safe; if you share a home, talk to a service first. Go to [When weighing stops](ch:when-weighing-stops).
-- If you wrote down specific camera facts that repeat → Sensor reading. You've got something to weigh. Take it to [What is evidence?](ch:what-is-evidence) and [One thing is not a pattern](ch:one-thing-is-not-a-pattern).
-- If you wrote down one or two that haven't repeated → Partial reading. Keep the list, notice whether it repeats, and tell one person you trust. One thing isn't a pattern yet.
-- If you got only atmosphere → Smoke alarm. Be careful and talk to one person you trust. Ask whose voice it is before you conclude anything about them.
+- If you wrote down specific camera facts that repeat → That's a sensor reading. You've got something to weigh. Take it to [What is evidence?](ch:what-is-evidence) and [One thing is not a pattern](ch:one-thing-is-not-a-pattern).
+- If you wrote down one or two that haven't repeated → That's a partial reading. Keep the list, notice whether it repeats, and tell one person you trust. One thing isn't a pattern yet.
+- If you got only atmosphere → That's a smoke alarm. Be careful and talk to one person you trust. Ask whose voice it is before you conclude anything about them.
 - If you got a loop of "what if" that every answer feeds → That may be anxiety rather than your gut. [Gut feeling or anxiety](ch:gut-feeling-or-anxiety) has the table.
 :::
 
@@ -179,13 +179,13 @@ These tests are aids, and a worried mind can bend them, finding camera facts for
 Decide before you tap.
 
 ::: sort
-- "He answered a question I didn't ask." || Camera fact. Specific, present tense, and a camera would have caught it. One instance, so it isn't a pattern yet.
-- "Something about her energy was off." || Smoke alarm, for now. Run the camera test. What did she actually do?
-- "His story about Tuesday doesn't match what he said on Sunday." || Camera fact. If it matters, ask him about it. Asking is how you find out, and searching his things isn't.
-- "I just know he's cheating." || Smoke alarm, unless you can list what changed. New gym hours, or a name that came up a lot and then stopped, can be camera facts, and the response is to ask. They aren't permission to check his phone, and a new passcode can be someone staying safe.
-- "I felt sick the moment I met her." || Either. Spend the ten minutes. If nothing comes, it's an alarm, which doesn't make it false. Keep your distance and tell someone.
-- "The group felt weirdly perfect." || Not yet a camera fact. Ask what made it perfect. Everyone agreeing with the leader, or three people asking for your number in the first hour, are camera facts. [Weighing a group](ch:weighing-a-group) takes it from there.
-- "I stopped bringing things up with him." || Camera fact. Your own shrinking is something a camera would have recorded. If you're doing it to avoid his reaction, that matters; see the box at the top.
+- "He answered a question I didn't ask." || That's a camera fact. It's specific, in the present tense, and a camera would have caught it. It's one instance, so it isn't a pattern yet.
+- "Something about her energy was off." || That's a smoke alarm, for now. Run the camera test and ask what she actually did.
+- "His story about Tuesday doesn't match what he said on Sunday." || That's a camera fact. If it matters, ask him about it. Asking is how you find out, and searching his things isn't.
+- "I just know he's cheating." || That's a smoke alarm, unless you can list what changed. New gym hours, or a name that came up a lot and then stopped, can be camera facts, and the response is to ask. They aren't permission to check his phone, and a new passcode can be someone staying safe.
+- "I felt sick the moment I met her." || It could be either. Spend the ten minutes. If nothing comes, it's an alarm, which doesn't make it false. Keep your distance and tell someone.
+- "The group felt weirdly perfect." || That's not yet a camera fact. Ask what made it perfect. Everyone agreeing with the leader, or three people asking for your number in the first hour, are camera facts. [Weighing a group](ch:weighing-a-group) takes it from there.
+- "I stopped bringing things up with him." || That's a camera fact. Your own shrinking is something a camera would have recorded. If you're doing it to avoid his reaction, that matters; see the box at the top.
 :::
 
 ## Should I trust my gut about cheating?
@@ -205,7 +205,7 @@ Five weeks in, Nadia's gut says something is off about Chris. Her friends love h
 
 One: he has given her three different reasons why he's between apartments. Two: when she asked what he does at work, he talked for five minutes about his boss and never said. Three: he has asked to borrow money twice, three hundred for a deposit and then a hundred and fifty "till Friday."
 
-A sensor reading. She doesn't accuse him of anything. She says no to the loan and asks for his new landlord's name, so she can help with the move.
+It's a sensor reading. She doesn't accuse him of anything. She says no to the loan and asks for his new landlord's name, so she can help with the move.
 
 He goes cold. Then he says she obviously doesn't trust him after everything he's shared with her, and that his ex was exactly the same. The loan is back on the table, and the conversation is now about her loyalty. Had he frightened her, she would have stopped there.
 
@@ -225,10 +225,10 @@ The distinction is between *protecting yourself*, which needs no evidence at all
 Cover the page and answer first.
 
 ::: sort
-- What counts as a camera fact? || Something said or done, including what you've stopped doing or saying. Mood words don't count.
-- When does unexplained dread win anyway? || Safety. Protecting yourself needs no evidence. Concluding something about a person does.
+- What counts as a camera fact? || It's something said or done, including what you've stopped doing or saying. Mood words don't count.
+- When does unexplained dread win anyway? || When it's about safety. Protecting yourself needs no evidence, but concluding something about a person does.
 - You've just met someone and "something's off." What do you ask yourself? || Can I name what set it off, in things a camera would have caught?
-- How long do you give the feeling? || Ten minutes and a piece of paper.
+- How long do you give the feeling? || I give it ten minutes and a piece of paper.
 :::
 
 ::: try Try it next time the feeling arrives
@@ -270,11 +270,11 @@ Five different things can arrive sounding like "my gut says." Here they are by t
 ::: compare Five feelings that all say "something's wrong"
 | Feeling | Sounds like | What an answer does | Where it points |
 |---|---|---|---|
-| Intuition | "He changed the subject when I asked about Friday." Specific: a camera could catch it. | Settles it, or sharpens it into one clear question. | Outward, at something they did. |
-| Anxiety | "Something bad is going to happen. I don't know what." Vague, and the topic drifts. | Calms it briefly. Then it needs another. | Inward and forward, at "what if." |
-| OCD-type doubt | "But do I *really* love him? How can I be sure?" Specific, about certainty itself. | Feeds it. Each answer needs checking again. | Inward, at your own feelings or whether things are "right." |
-| Trauma alarm | "This is exactly like before." Specific about the past, vague about now. | Very little. It's matching an old pattern. | Backward, at someone who isn't here. |
-| Attachment panic | "They haven't replied. They're pulling away." Specific about distance, vague about meaning. | Calms it when contact comes back, until the next gap. | At the gap between you. |
+| Intuition | "He changed the subject when I asked about Friday." It's specific: a camera could catch it. | It settles it, or sharpens it into one clear question. | It points outward, at something they did. |
+| Anxiety | "Something bad is going to happen. I don't know what." It's vague, and the topic drifts. | It calms it briefly, then needs another. | It points inward and forward, at "what if." |
+| OCD-type doubt | "But do I *really* love him? How can I be sure?" It's specific, about certainty itself. | It feeds the doubt, and each answer needs checking again. | It points inward, at your own feelings or whether things are "right." |
+| Trauma alarm | "This is exactly like before." It's specific about the past and vague about now. | It does very little, because it's matching an old pattern. | It points backward, at someone who isn't here. |
+| Attachment panic | "They haven't replied. They're pulling away." It's specific about distance and vague about meaning. | It calms when contact comes back, until the next gap. | It points at the gap between you. |
 :::
 
 Start with the "what an answer does" column and read down. A real signal gets *more useful* when it meets a fact. The other four either ignore the fact or eat it and ask for seconds.
@@ -335,10 +335,10 @@ Name the source before you tap.
 
 ::: sort
 - You've texted "you ok?", got an answer, and now you're rereading the answer. What do you ask yourself? || When I got an answer, did the feeling settle, or ask for another one?
-- "I've asked him three times if he's still into me, and each yes helps for about an hour." || Anxiety or attachment panic. Reassurance that wears off fast is the tell.
-- "She said she was at her sister's, but her sister posted from Spain that night." || Intuition, with a fact attached. Specific, outward, nameable.
-- "What if I don't really love him and I'm only scared of being alone? I need to be sure." || OCD-type doubt. The question is about certainty itself. A therapist who knows OCD is the right person to take it to.
-- "He raised one eyebrow exactly like my dad did before he exploded." || Trauma alarm. That's resemblance. Ask whose voice it is.
+- "I've asked him three times if he's still into me, and each yes helps for about an hour." || That's anxiety or attachment panic. Reassurance that wears off fast is the tell.
+- "She said she was at her sister's, but her sister posted from Spain that night." || That's intuition, with a fact attached. It's specific, outward and nameable.
+- "What if I don't really love him and I'm only scared of being alone? I need to be sure." || That's OCD-type doubt. The question is about certainty itself. A therapist who knows OCD is the right person to take it to.
+- "He raised one eyebrow exactly like my dad did before he exploded." || That's a trauma alarm. It's resemblance, so ask whose voice it is.
 :::
 
 ::: bridge longafter:finding-a-therapist-who-understands-this
@@ -387,7 +387,7 @@ Then add history. A big reaction to a small event can be the right size for the 
 The same measurement means different things depending on who takes it.
 
 - **The person who did it.** They have a reason to want a short ruler for the event and a long one for your reaction. Their verdict counts, but it counts least.
-- **Someone with no stake.** A friend who likes you both, a sibling who wasn't there. Their read is worth the most.
+- **Someone with no stake.** That might be a friend who likes you both or a sibling who wasn't there. Their read is worth the most.
 - **You, at 2am.** Everything measures bigger at 2am. [The state you're judging from](ch:the-state-youre-judging-from) explains why.
 - **The group chat.** It will tell you you're *under*-reacting to a missed call. It's casting a drama, and your partner just got the villain's part.
 
@@ -450,13 +450,13 @@ If someone hands you this chapter, or the tree above, to prove you're overreacti
 
 Imani finds her journal in the wrong drawer, open at last week. She asks Joel about it. He says he flicked through it, "barely," and asks why she's being so dramatic. For a moment she almost apologises.
 
-She measures. The event: he read her private journal, well right of the middle of the dial. Her reaction: she cried, said she felt violated, and slept at her friend Rachel's. Big, but the sizes match. Who's measuring? Joel, the person who did it.
+She measures. The event is that he read her private journal, well right of the middle of the dial. Her reaction was that she cried, said she felt violated, and slept at her friend Rachel's. That's big, but the sizes match. And who's measuring? Joel, the person who did it.
 
 The next morning she comes back calm, though her hands are not quite steady, and says it in one sentence: "Reading my journal crossed a line, and I need it not to happen again."
 
 Joel says she's hysterical. Then he says he never read it, she must have left it open herself, and maybe she should see someone about how paranoid she's getting.
 
-Three moves in two minutes. "Barely" became "never." Her reaction became the topic, and then her mind did. Minimization first, then gaslighting.
+Three moves in two minutes. "Barely" became "never." Her reaction became the topic, and then her mind did. It was minimization first, then gaslighting.
 
 She tells Rachel both versions of his story, with the times.
 :::
@@ -496,8 +496,8 @@ Wes calls inside a minute. "Oh no. Oh, Dan. Drinks are on me Friday. The first t
 ## Measure it again, without looking
 
 ::: sort
-- When is "you're overreacting" a tactic? || When it comes from the person who did it, every time, and the conversation never gets back to what happened.
-- What does the second ruler measure, and what's the split? || Your reaction, in actions. Feelings don't have to be proportionate. Actions do.
+- When is "you're overreacting" a tactic? || It's a tactic when it comes from the person who did it, every time, and the conversation never gets back to what happened.
+- What does the second ruler measure, and what's the split? || It measures your reaction, in actions. Feelings don't have to be proportionate, but actions do.
 - Someone says you're overreacting and you're not sure they're wrong. What do you ask yourself? || If I list only what I said and did, does it fit the size of what happened?
 :::
 
@@ -632,7 +632,7 @@ Everyone has all eight, including the person telling you you're biased. If someo
 
 Theo's manager, Ruth, sends emails like "Need this by 3." and "See me." By week two, with his stomach dropping each time her name lands in his inbox, Theo has decided she dislikes him and is asking an old colleague if her team is hiring.
 
-He runs three cards. Hostile attribution: what would innocent emails look like? Exactly like these. Fundamental attribution error: what would make a decent person write like that? Back-to-back meetings. Negativity bias: he counts. Eleven curt emails. Also, she put his name on the update to the director and asked how his son's operation went.
+He runs three cards. Hostile attribution: what would innocent emails look like? They'd look exactly like these. Fundamental attribution error: what would make a decent person write like that? Back-to-back meetings would. Negativity bias: he counts. There are eleven curt emails. Also, she put his name on the update to the director and asked how his son's operation went.
 
 On Thursday he mentions the emails. Ruth looks horrified. "God, I write them in the elevator. I'll add a hello."
 
