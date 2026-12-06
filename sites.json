@@ -736,8 +736,13 @@
         "deployed": true,
         "deployedAt": "2026-08-05"
       },
-      "version": "v5",
+      "version": "v5.6",
       "changelog": [
+        {
+          "date": "2026-12-06",
+          "version": "v5.6",
+          "summary": "The chapters read more like a friend talking you through the ideas: plainer words, full sentences, short connecting lines (about 700 edits across all 14 sources, no safety wording or links changed, no new facts). The kit opens as a small sheet from the cover. Movement V on the contents page has its own opener (a large red V, a larger mirror plate, a paper proof sheet that lifts off as you scroll, none under reduced motion). 178 checks pass; the text baseline was regenerated, so the text gate guards future drift only. Not read through by a person after the edits."
+        },
         {
           "date": "2026-12-01",
           "version": "v5",
