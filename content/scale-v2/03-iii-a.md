@@ -14,11 +14,11 @@ Here's the standard the rest of this part runs on.
 **Evidence is what was said, done, written, or observable.** What it felt like, what it meant, and what you guessed about the mind behind it are all real. They sit lower down.
 :::
 
-That sounds severe. Feelings are real, and they're often the first correct signal you get. They're evidence about a different subject, which is you.
+That sounds severe, so let's slow down. Feelings are real, and they're often the first correct signal you get. They're evidence about a different subject, which is you.
 
 ## The courtroom ladder
 
-Picture a ladder in a courtroom. Each rung holds more weight than the one below it. You can stand on any of them. You just need to know which one your feet are on. The order is our own practical ranking, not a measured scale.
+Think of it like this. Picture a ladder in a courtroom. Each rung holds more weight than the one below it. You can stand on any of them. You just need to know which one your feet are on. The order is our own practical ranking, not a measured scale.
 
 **Rung one, at the top: the record.** That means messages, emails, recordings, documents, dates, amounts and things other people witnessed. It exists outside your memory and outside your interpretation. It's the only rung that survives contact with someone who disputes it.
 
@@ -33,17 +33,17 @@ Use this when you're sure what they did, and you're about to raise it with them.
 Ask yourself: is this a record, something I saw, something I concluded, or something I felt?
 :::
 
-None of these rungs is forbidden. The failure is not knowing which one you're standing on, then defending a rung-four feeling as though it were a rung-one record.
+None of these rungs is forbidden. The trouble starts when we forget which one we're standing on and defend a rung-four feeling as though it were a rung-one record.
 
 ## Why the inference rung causes most fights
 
-Most arguments about people happen on rung three, and that's why they never end.
+Most arguments about people happen on rung three, and that's why they never end. Here's what that looks like.
 
 "You did that to embarrass me" is an inference about someone's intent. They can deny it all night, and there's no way to settle it, because neither of you can open their skull. "You told the story about my driving test twice in front of your boss" is an observation. It's much harder to deny, and if they do deny it, you've learned something more useful.
 
-You've almost certainly told someone they did something on purpose when they were just bad at it. That's often hurt looking for a reason, because an explanation is easier to carry than a sting with no cause.
+Most of us have told someone they did something on purpose when they were just bad at it. That's often hurt looking for a reason, because an explanation is easier to carry than a sting with no cause.
 
-So when you raise something that is safe to raise, raise it from the highest rung you have. Say what happened. Keep the inference for later, or for yourself. Why intent is a trap in its own right is in [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap).
+So what do you do with all this? When you raise something that is safe to raise, raise it from the highest rung you have. Say what happened. Keep the inference for later, or for yourself. Why intent is a trap in its own right is in [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap).
 
 This is also why [gaslighting](/playbook/gaslighting) aims at rung two. It tells you that what you saw and heard didn't happen. If your observations get knocked out, only the record is left standing.
 
@@ -52,7 +52,7 @@ This is also why [gaslighting](/playbook/gaslighting) aims at rung two. It tells
 The quickest way to find your rung is to ask what a camera would have caught.
 
 ::: try The camera test
-Take the event and write the version, in a note only you can open, a camera would have recorded. Leave out adjectives about mood and motives: strike "dismissively", "coldly" and "deliberately". Write only what a lens and a microphone would have captured.
+Pick one event. In a note only you can open, write the version a camera would have recorded. Leave out words about mood and motive: strike "dismissively", "coldly" and "deliberately". Write only what a lens and a microphone would have caught.
 
 Then read both versions side by side.
 :::
@@ -63,13 +63,13 @@ Two things can happen, and both are useful.
 
 Sometimes the case evaporates. What survives the translation is *he said he would call and did not call*, and the rest was interpretation stacked on top. That's worth finding out before you say something you can't take back.
 
-Sometimes the camera version is *worse*. Stripped of your habit of softening, what's left is a plain run of acts you've been explaining away for two years. People inside long coercive situations often find this version hard to read, because it removes the interpretation that was making it survivable.
+Sometimes the camera version is *worse*. Stripped of the softening that helped you cope, what's left can be a plain run of acts you've been explaining away for two years. That's no failing in you. People inside long coercive situations often find this version hard to read, because it removes the interpretation that was making it survivable.
 
 ## Are feelings evidence?
 
 Yes, about you. A feeling tells you something landed and mattered. It can't tell you what the other person did or meant, so it's a good reason to open an investigation and a poor reason to close one.
 
-And feelings are permanently authoritative about one thing, which is what you want. You don't need rung-one evidence to decide you don't enjoy someone's company or don't want to go. That's rule one from [This book in the wrong hands](ch:this-book-in-the-wrong-hands) in everyday use: you don't need proof to protect yourself or to choose for yourself.
+There's one thing your feelings always have the final word on, and that's what you want. You don't need rung-one evidence to decide you don't enjoy someone's company or don't want to go. That's rule one from [This book in the wrong hands](ch:this-book-in-the-wrong-hands) in everyday use: you don't need proof to protect yourself or to choose for yourself.
 
 ::: warn Safety doesn't need the ladder
 You never need to climb this ladder before you protect yourself: fear is enough to leave a room, a date or a house, and if you're in danger, skip it and go to [When weighing stops](ch:when-weighing-stops). Having no record doesn't make what you saw count for less, because coercion is usually done where nobody is recording.
@@ -136,9 +136,9 @@ Here's a form. Fill it in about the thing that's bothering you before you read a
 It happened **___ times**, over **___ months**. It is **growing / stable / shrinking**. When I named it, what changed was **___**.
 :::
 
-Most people get stuck on the first blank, because "constantly" won't fit in it. Some get stuck on the last, because they've never said it out loud. Both are findings.
+Most people get stuck on the first blank, because "constantly" won't fit in it. Some get stuck on the last, because they've never said it out loud. Both are findings, and neither means you've done it wrong.
 
-Almost any single behaviour fits a manipulator, and it fits an ordinary person having an ordinary week. Staring harder at the one instance won't change that. Meaning lives in the pattern, and the four blanks are how you measure one.
+Here's why one incident can't settle it. Almost any single behaviour fits a manipulator, and it fits an ordinary person having an ordinary week. Staring harder at the one instance won't change that. Meaning lives in the pattern, and the four blanks are how you measure one.
 
 ::: ask
 Ask yourself: have I actually counted this, or have I just felt it a lot?
@@ -156,7 +156,7 @@ Over what span of time? Six weeks of withdrawal during a bereavement and six yea
 
 ## Blank three: is it getting worse
 
-Is it growing, in how often it happens, how severe it is, or how much of your life it reaches? Escalation is the blank that most justifies acting before you're certain. The first question on the Danger Assessment, a tool developed by the nursing researcher Jacquelyn Campbell and used by many services, asks whether physical violence has increased in severity or frequency over the past year.
+Is it growing, in how often it happens, how severe it is, or how much of your life it reaches? Escalation is the blank that most justifies acting before you're certain, so this is the one to take seriously. The first question on the Danger Assessment, a tool developed by the nursing researcher Jacquelyn Campbell and used by many services, asks whether physical violence has increased in severity or frequency over the past year.
 
 If what's escalating is threats, [intimidation](/playbook/intimidation) or anything physical, stop filling in forms and go to [When weighing stops](ch:when-weighing-stops).
 
@@ -164,9 +164,9 @@ If what's escalating is threats, [intimidation](/playbook/intimidation) or anyth
 
 This is usually the decisive one. Nearly everything on the left of [the gradient](ch:the-gradient) improves, at least partly, once it's raised. People who didn't realise they were doing something often stop, or try to.
 
-Behaviour that continues unchanged after being clearly named has told you what it is. So has behaviour that gets worse, that punishes you for naming it, or that answers with "that never happened" about something that did, which is where [gaslighting](/playbook/gaslighting) starts. [The naming test](ch:the-naming-test) is built entirely on this blank, and [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) comes first if naming it could cost you.
+So how do you read the answer? Behaviour that continues unchanged after being clearly named has told you what it is. So has behaviour that gets worse, that punishes you for naming it, or that answers with "that never happened" about something that did, which is where [gaslighting](/playbook/gaslighting) starts. [The naming test](ch:the-naming-test) is built entirely on this blank, and [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) comes first if naming it could cost you.
 
-If you've never named it, the blank stays empty. Counting feels safer than saying.
+If you've never named it, the blank stays empty. Counting feels safer than saying, and that's understandable.
 
 ::: pull
 A single event is an **observation**. Four blanks turn it into a **finding**. Most arguments about people are two observations being fought over as though they were findings.
@@ -183,9 +183,9 @@ One incident usually tells you little about a person, so if your reaction is siz
 
 Noor's roommate asks why she keeps changing before she goes out. Noor says her girlfriend, Tash, "sometimes" comments on what she wears. Then she fills in the form, because "sometimes" won't fit in the first blank.
 
-For how often, she goes back through her messages and finds nine comments in six weeks. For how long, it has been since the spring, so about five months.
+How often? She goes back through her messages and finds nine comments in six weeks. How long? Since the spring, so about five months.
 
-For whether it's getting worse, it started as "You're wearing that?", by July Tash was asking for a photo before Noor left, and now Tash sulks if Noor goes out at all. For what changed when she named it, in June Noor told Tash the comments made her feel like she couldn't dress herself, and Tash said she was too sensitive. The photo requests started the following week.
+Is it getting worse? It started as "You're wearing that?", by July Tash was asking for a photo before Noor left, and now Tash sulks if Noor goes out at all. What changed when she named it? In June Noor told Tash the comments made her feel like she couldn't dress herself, and Tash said she was too sensitive. The photo requests started the following week.
 
 All four answers point the same way, and that is the shape of control. The photo requests are [monitoring](/playbook/monitoring-surveillance), and naming them made them worse.
 
@@ -206,7 +206,7 @@ Some single acts are conclusive on their own.
 Physical violence or a credible threat of it. Any sexual act obtained through coercion, pressure, or incapacity. Harm to a child. A deception large enough to change the shape of your life: a hidden family, hidden debt in your name, hidden legal jeopardy. Once is a finding. If any of these has happened, you are not in a weighing situation: go to [When weighing stops](ch:when-weighing-stops).
 :::
 
-Hidden debt in your name has its own Pattern Decoder page, [financial control](/playbook/financial-control). The form is never the price of leaving: you don't need a pattern to end a relationship, quit a job or walk out of a conversation, and if someone quotes "one thing isn't a pattern" at you to keep you in place, rule one in [This book in the wrong hands](ch:this-book-in-the-wrong-hands) is your answer.
+Hidden debt in your name has its own Pattern Decoder page, [financial control](/playbook/financial-control). The form is never the price of leaving. You don't need a pattern to end a relationship, quit a job or walk out of a conversation. And if someone quotes "one thing isn't a pattern" at you to keep you in place, rule one in [This book in the wrong hands](ch:this-book-in-the-wrong-hands) is your answer.
 
 ## Fill it in from memory
 
@@ -240,7 +240,7 @@ question: Why does everything they do seem to prove I'm right about them?
 seo: Confirmation bias in relationships: the file that lies
 short: Confirmation bias in relationships is the habit of seeking and reading evidence in ways that favour what you already believe. Once someone is under suspicion, everything they do gets filed against them, kindness included. A file where every entry confirms is useless. Keep both columns, and ask whether you looked for the other one at all.
 ---
-Why does everything they do seem to prove you right? Usually because of something you've started doing. Watch one week of it.
+Why does everything they do seem to prove you right? Usually because of something that happens once we start to suspect someone. Here's one week of it.
 
 ::: scene
 *Made up, but you've met these people.*
@@ -285,13 +285,13 @@ Even sitting quietly in a chair all weekend would go in the file, under [stonewa
 
 ## What is confirmation bias?
 
-Confirmation bias is the habit of looking for, noticing and interpreting evidence in ways that favour what you already believe. Once you suspect someone, you notice what fits, explain away what doesn't, and ask questions that can only confirm. Certainty rises with every entry. Accuracy doesn't move.
+Confirmation bias sounds technical, but it's simple: it's the habit of looking for, noticing and reading evidence in ways that favour what you already believe. Once you suspect someone, you notice what fits, explain away what doesn't, and ask questions that can only confirm. Certainty rises with every entry. Accuracy doesn't move.
 
 The psychologist Raymond Nickerson, in a 1998 review, stressed that people do it without meaning to treat evidence unfairly, and often without knowing. From the inside it feels like finally seeing clearly. [The biases in everyone](ch:the-biases-in-everyone) covers the brain's other defaults.
 
 ## Confirmation bias in relationships
 
-In a relationship it starts the day you suspect your partner of something. The file does three jobs at once, and the research has caught it doing each one.
+In a relationship it starts the day you suspect your partner of something. The file does three jobs at once, and the research has caught it doing each one. Let's take them in turn.
 
 **It files what fits and loses what doesn't.** The kind evening slides out of memory. The sharp sentence gets a tab.
 
@@ -299,7 +299,7 @@ In a relationship it starts the day you suspect your partner of something. The f
 
 **It manufactures its own evidence.** In 1978, Mark Snyder and William Swann asked people to find out whether someone was an extravert. They mostly chose questions that would confirm it, and the people they interviewed came across as more outgoing as a result. Paying them for accuracy didn't stop it.
 
-That last one matters in a kitchen. If you question a partner the way a detective questions a suspect, you'll get guarded, defensive answers. Guarded and defensive is exactly what a guilty person looks like.
+That last one matters in a kitchen. If we question a partner the way a detective questions a suspect, we'll get guarded, defensive answers. Guarded and defensive is exactly what a guilty person looks like.
 
 ::: ask
 Ask yourself: what would they have to do to land in the other column?
@@ -325,7 +325,7 @@ The acquittals column takes things like these, whenever they happen:
 - A time they accepted a "no" without charging for it.
 - A time you were wrong about them.
 
-If weeks pass and the right-hand column stays empty while you're honestly looking for it, that's a finding, and a stronger one than any single entry on the left. A file holding only hits can't tell a manipulator from an ordinary person you've come to suspect, because it would look the same in both cases. The acquittals column is what lets the file say anything at all.
+If weeks pass and the right-hand column stays empty while you're honestly looking for it, that's a finding, and a stronger one than any single entry on the left. Here's why the second column matters. A file holding only hits can't tell a manipulator from an ordinary person you've come to suspect, because it would look the same in both cases. The acquittals column is what lets the file say anything at all.
 
 ## Two tells that the file has taken over
 
@@ -335,7 +335,7 @@ If weeks pass and the right-hand column stays empty while you're honestly lookin
 
 ## The honest complication
 
-Sometimes the file is one-sided because the person is one-sided. A reader trained to doubt themselves will use this chapter to keep excusing them.
+Sometimes the file is one-sided because the person is one-sided. If you've learned to doubt yourself, it's easy to use this chapter to keep excusing them.
 
 So ask *did I look?* A file with an empty acquittals column after months of honest attention is evidence. One you never opened just shows you what you already believed. And if the person you're worried about says your concerns are "just confirmation bias", ask what's in their other column ([This book in the wrong hands](ch:this-book-in-the-wrong-hands) covers this move). If you're frightened of them, you don't need the columns: go to [When weighing stops](ch:when-weighing-stops).
 
@@ -357,7 +357,7 @@ Before you tap, decide where each entry goes, or whether the file is rigged.
 Open a note only you can open, with two columns, Against and For. For seven days, add an entry only when something arrives on its own: no scrolling back, no checking. At the end of the week, count each column. If the For column is empty, ask yourself honestly whether you were looking for it. Then decide what the count tells you.
 :::
 
-A two-column file tells you what happened. It doesn't tell you why. For any single thing that bothers you, the next step is to produce more than one explanation for it, and [The discipline of three explanations](ch:the-discipline-of-three-explanations) is the drill.
+A two-column file tells you what happened. It doesn't tell you why. For any single thing that bothers you, the next step is to come up with more than one explanation for it, and [The discipline of three explanations](ch:the-discipline-of-three-explanations) is the drill.
 
 ## Sources
 
@@ -371,7 +371,7 @@ question: How do I stop jumping to the worst explanation, without talking myself
 seo: Is it me or am I being manipulated? Three explanations
 short: Before you settle on whether it's you or you're being manipulated, write three explanations that fit the same facts: one hostile, one neutral, and one about you or the situation. Then ask what you could observe that would tell them apart. It takes ninety seconds, slows you down when you're upset, and sometimes confirms the hostile one.
 ---
-This is the drill for the moment you've already decided why they did it. Nobody picks the worst explanation on purpose. It arrives while your heart is still going fast, and the drill slows you down without pretending the worry isn't real. It takes about ninety seconds and it's deliberately mechanical: it can still help when you're upset, because it slows you down.
+This is the drill for the moment you've already decided why they did it. Nobody picks the worst explanation on purpose. It arrives while your heart is still going fast, and the drill slows you down without pretending the worry isn't real. It takes about ninety seconds and it's deliberately mechanical, so you can still use it when you're upset.
 
 Write three explanations that fit the same facts: one hostile, one neutral, one that involves you or the situation. Then ask what would tell them apart.
 
@@ -386,9 +386,9 @@ One explanation is a conclusion that arrived already formed.
 
 Two explanations leave you trapped: either he's manipulating you or you're losing your mind. That's a false choice, and people who've been lied to before fall into it all the time. It's also a choice someone [gaslighting](/playbook/gaslighting) you would be delighted to offer.
 
-Three forces you to generate. The third slot, the one about you or the circumstances, is the one everyone skips, and it's very often where the answer is. Maybe the text was fine, and they were in a hurry.
+Three makes you stretch a little. The third slot, the one about you or the circumstances, is the one everyone skips, and it's very often where the answer is. Maybe the text was fine, and they were in a hurry.
 
-In 1995, Edward Hirt and Keith Markman found that explaining any plausible alternative outcome reduced the bias that comes from explaining only one. Explaining an unlikely alternative didn't help. So your neutral explanation has to be one a reasonable person would believe. If it needs an identical twin, a dead phone and a solar flare, you've written fan fiction. The drill itself is our practical aid, not a tested method.
+In 1995, Edward Hirt and Keith Markman found that explaining any plausible alternative outcome reduced the bias that comes from explaining only one. Explaining an unlikely alternative didn't help. So what does that mean for you? Your neutral explanation has to be one a reasonable person would believe. If it needs an identical twin, a dead phone and a solar flare, you've written fan fiction. The drill itself is our practical aid, not a tested method.
 
 ## The drill
 
@@ -438,7 +438,7 @@ Look at the fourth line in each round. Every one is something you could see, cou
 
 ## What if the worst explanation is right?
 
-Then the drill has done its job. It finds out in either direction. Often the hostile explanation is plainly the best of the three: it fits more facts, survives the test that tells them apart, and the neutral versions need more and more heroic assumptions. You now hold the conclusion with evidence behind it instead of dread.
+Then the drill has done its job. It's built to find the answer, whichever way it points. Often the hostile explanation is plainly the best of the three: it fits more facts, survives the test that tells them apart, and the neutral versions need more and more heroic assumptions. You now hold the conclusion with evidence behind it instead of dread.
 
 ::: pull
 Discernment means believing the best-**supported** thing about people, including when the best-supported thing is bad.
