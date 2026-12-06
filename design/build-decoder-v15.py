@@ -32,9 +32,10 @@ import decoder_v20  # noqa: E402  (standard list of 335, v20)
 _spec = importlib.util.spec_from_file_location("v10", os.path.join(HERE, "build-decoder-v10.py"))
 v10 = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(v10)
 
-VERSION = "v21"
+VERSION = "v22"
 DATE = "2026-12-06"
 UPDATES = [
+    "<strong>A name on every credit (v22).</strong> Every source credit now names a person: the researcher, author or creator behind the term or the research. Where the guide chose its own plain-language name for a tactic, the credit says so (\"Name given by the Pattern Decoder\") and then names the published research the tactic draws on. Tapping a part in a tactic's index now highlights it straight away.",
     "<strong>Every tactic credits its source (v21).</strong> Right under each tactic's name you now see where it comes from: who coined the term, which published research or framework it draws on, or, where the name was written for this guide, the closest research behind it. All the credits are listed together on a new Sources page. Each one was checked against published sources.",
     "<strong>The standard list (v20).</strong> The guide now holds 335 single tactics, one entry for each distinct move, with 110 new ones added. Where two entries described the same move they are now one, under its standard name, and every old name still finds it in search and at its old address. Gaslighting, DARVO, FOG, Trauma Bonding and the other big names are now marked as patterns, each showing the single tactics it is made of, and they keep their pages. Every tactic now shows its stage (Idealize to Replace) and its standard number, and lists the chapters in the books where it comes up.",
     "<strong>One scroll, no map (v19).</strong> Each tactic is now one page you scroll down, with a slim index at the top that jumps to its four parts: Is this it?, Understand, What to do and Go deeper. The four tabs, the step bar and the swipe are gone. The map of dots and lines is gone too: Browse lists the ten lines and every tactic in plain rows, and search sits on the first page. Colour is quieter to begin with (Vivid is in Settings), the top and bottom bars are frosted so the page slides under them, and the bottom bar slides away while you read down and returns when you scroll up.",

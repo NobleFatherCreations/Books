@@ -1,11 +1,11 @@
 # MEMORY — read this first, every session
 
-> **DECODER v21 IS LIVE (2026-12-06, deploy 6b14b5a8edc2df98d04fa5db): source credits.** Dr Lisa A. Fontes wrote that "perspecticide" was used
+> **DECODER v22 (2026-12-06): every credit names a person; the guide's own 162 names say "Name given by the Pattern Decoder (Noble Father Creations)" + research (never "coined by").** v21 deploy 6b14b5a8edc2df98d04fa5db. **v21: source credits.** Dr Lisa A. Fontes wrote that "perspecticide" was used
 > without crediting Evan Stark. Owner rule (binding, all books): **every tactic, term or framework credits its source, visibly,
 > right under its name.** Register `content/decoder-v20/attributions.tsv` (367/367: related 162, concept 114, coined 43,
 > framework 29, origin 19; never claim coinage for the guide's own names, use "related"). `design/decoder_v20.py attach_credits`
 > stops the build if any entry lacks one. Audit `python3 scripts/decoder-attribution-audit.py` -> docs/DECODER-ATTRIBUTION-AUDIT.md.
-> New page /playbook/sources. Suite 105/106 (section-tap flake). Next: audit the other books for credits.
+> New page /playbook/sources. Suite 106/106 (section-tap fixed in v22: tapped section marked at once). Next: audit the other books for credits.
 > **v19 IS LIVE (2026-10-27, deploy 6ae0da00e86b4d164b8a4f3f; replaced v18 6ae0a61aff2b9cdb5d09a3c4).** Owner asked for single scroll,
 > no tabs/clutter, no "tracks with circles", Apple feel, then a final design + SEO audit and "make it live". Repo and live are
 > byte-identical (`node scripts/verify-deployed.mjs playbook`). Suite 106 checks (`node scripts/decoder-verify.js

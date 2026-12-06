@@ -359,8 +359,8 @@ def sources_page(by, line_of, house, beacon):
     groups = [("coined", "Terms coined by a named person or work", "The name itself comes from this person or work."),
               ("framework", "Items in a published framework", "The tactic is a named part of a published list, such as Biderman's Chart of Coercion or Lifton's eight themes."),
               ("concept", "Concepts from published research", "The idea comes from this research, though the guide may use its own name for it."),
-              ("origin", "Popular terms with a known history", "No single person coined these. The credit gives the documented history of the term."),
-              ("related", "Names made for this guide", "These plain-language names were written for the Pattern Decoder. The credit points to the closest published research. It does not claim that person used this name.")]
+              ("origin", "Popular terms with a known history", "No single person coined these. The credit gives the documented history of the term and names the research that studies it."),
+              ("related", "Names given by the Pattern Decoder", "Noble Father Creations chose these plain-language names for the guide. We chose the label, but we do not claim to be the first to use these words. Each credit also names the published research the tactic draws on. Those researchers studied the behaviour; they did not use this name.")]
     ents = sorted(by.values(), key=lambda e: e["n"].lower())
     body = ('<main class="view"><nav class="crumbs" aria-label="You are here"><a href="/playbook">Pattern Decoder</a></nav><h1>Sources and credits</h1>'
             '<p class="lede">Every tactic in the Pattern Decoder credits its source right under its name. This page lists all %d in one place. '
@@ -427,7 +427,7 @@ def write_site(out_dir, app_html, entries, lines, house, beacon, logo_data_uri, 
     shutil.copyfile(os.path.join(font_dir, "og.png"), os.path.join(out_dir, "f", "og.png"))
     nsingle = sum(1 for e in entries if not e.get("pt"))
     with open(os.path.join(out_dir, "llms.txt"), "w", encoding="utf-8") as fh:
-        fh.write(llms_txt(lines, nsingle).replace("## The ten lines", "- [Patterns](%s/patterns): Gaslighting, DARVO, FOG and other famous names, each broken into the single tactics it is made of\n\n## The ten lines" % SITE, 1))
+        fh.write(llms_txt(lines, nsingle).replace("## The ten lines", "- [Patterns](%s/patterns): Gaslighting, DARVO, FOG and other famous names, each broken into the single tactics it is made of\n- [Sources and credits](%s/sources): who coined each term and the published research behind every tactic\n\n## The ten lines" % (SITE, SITE), 1))
     pages = {"index.html": app_html,
              "tactics.html": index_page(lines, by, nsingle, house, beacon),
              "patterns.html": patterns_page(by, line_of, house, beacon),

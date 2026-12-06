@@ -124,7 +124,7 @@
       "codename": "decoder",
       "slug": "playbook",
       "title": "The Pattern Decoder",
-      "tagline": "310 tactics · put a name to what is happening",
+      "tagline": "335 tactics · put a name to what is happening",
       "url": "https://noblefathercreations.com/playbook",
       "netlifySite": "noblepatterns",
       "netlifySiteId": "8b3d5fdf-49e5-46eb-bb53-97d69039a44e",
@@ -134,8 +134,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v21",
+      "version": "v22",
       "changelog": [
+        {
+          "date": "2026-12-06",
+          "version": "v22",
+          "summary": "Every credit names a person. The 162 names the guide chose itself now read 'Name given by the Pattern Decoder (Noble Father Creations)' and then the published research (never 'coined by'). Popular terms with no single coiner (Hoovering, Bread-crumbing, Doxxing, Word Salad and others) now also name the researchers who study them; the Duluth Wheel credits Ellen Pence and colleagues; Catfish credits its directors. Tapping a section in a tactic's index highlights it at once (and the old flaky test now passes, 106/106). Sources page added to llms.txt."
+        },
         {
           "date": "2026-12-06",
           "version": "v21",

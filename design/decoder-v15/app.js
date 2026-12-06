@@ -387,13 +387,16 @@ function viewStation(e,stepArg){
   '</article>');
 }
 /* One scroll, four sections. The sticky index jumps to a section and follows the reader down the page. */
-let SEC_JUMP=null, SECNAV=null;
-function jumpSec(n){ const s=document.getElementById("sec-"+n); if(!s) return; if(SPK.on) speakStop(); hap(6); s.scrollIntoView({block:"start",behavior:motionOK()?"smooth":"auto"}); }
+let SEC_JUMP=null, SECNAV=null, SEC_HOLD=0;
+/* a tapped section is marked at once and held while the smooth scroll travels, so the index does not flick through the sections in between */
+function jumpSec(n){ const s=document.getElementById("sec-"+n); if(!s) return; if(SPK.on) speakStop(); hap(6); SEC_HOLD=Date.now()+1600; markSec(+n); s.scrollIntoView({block:"start",behavior:motionOK()?"smooth":"auto"}); }
+function markSec(cur){ if(SECNAV) $$("[data-sec]",SECNAV).forEach((b,i)=>{ if(i===cur) b.setAttribute("aria-current","true"); else b.removeAttribute("aria-current"); }); }
 function secSpy(){
   const on=$(".station")&&SECNAV&&document.contains(SECNAV); if(!on){ document.body.classList.remove("reading"); return; }
+  if(Date.now()<SEC_HOLD){ document.body.classList.toggle("reading",!UP); return; }
   const edge=SECNAV.getBoundingClientRect().bottom+24; let cur=-1;   /* a section counts as current once its top is just under the index */
   $$(".panelx").forEach((s,i)=>{ if(s.getBoundingClientRect().top<=edge) cur=i; });
-  $$("[data-sec]",SECNAV).forEach((b,i)=>{ if(i===cur) b.setAttribute("aria-current","true"); else b.removeAttribute("aria-current"); });
+  markSec(cur);
   /* reading down: the sign bar steps aside; scrolling up brings it back */
   document.body.classList.toggle("reading",cur>=0&&!UP);
 }

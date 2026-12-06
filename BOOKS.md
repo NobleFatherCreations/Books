@@ -235,7 +235,7 @@ index.
 
 ## playbook — The Pattern Decoder **[confirmed: source now in repo, 2026-10-18]**
 
-**2026-12-06: v21 LIVE (deploy 6b14b5a8edc2df98d04fa5db): every one of the 367 tactics and patterns shows "Source" and its credit under the name, plus a /playbook/sources page.** Register `content/decoder-v20/attributions.tsv`; the build refuses an entry with no credit. Rule for every book: a coined term or named framework is credited where it appears.
+**2026-12-06: v22 adds a person's name to every credit and "Name given by the Pattern Decoder" on the 162 own-name tactics. v21 LIVE (deploy 6b14b5a8edc2df98d04fa5db): every one of the 367 tactics and patterns shows "Source" and its credit under the name, plus a /playbook/sources page.** Register `content/decoder-v20/attributions.tsv`; the build refuses an entry with no credit. Rule for every book: a coined term or named framework is credited where it appears.
 
 **Current live (2026-10-27): v16 = v15 "Wayfinding", made findable.** Owner dropped the privacy shield for SEO and AI discovery: no `noindex`, descriptive titles, named addresses, plus a plain page per tactic at `/playbook/<slug>`, per line, an index and sitemaps. Publish dir `instruments/playbook/site/`. See `docs/DECODER-SEO.md`.
 
