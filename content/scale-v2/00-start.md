@@ -33,49 +33,49 @@ Every route uses the same spine: [the dial](ch:the-gradient), which asks how far
 
 Fights are normal, loud ones included, if they're about something specific, they pass, and you can both still argue back. It's different if you've started editing yourself before you speak and your life is quietly getting smaller. These three chapters tell the two apart. The third is a test, so read [Before you test](ch:before-you-test-is-testing-safe) before you run it.
 
-1. [Conflict or control](ch:conflict-or-control): bad weather that blows over, or a climate you've started dressing for.
-2. [One thing is not a pattern](ch:one-thing-is-not-a-pattern): the four questions that decide whether a bad night counts as evidence or gets let go.
-3. [The cost of "no"](ch:the-cost-of-no): refuse something small, then see what it costs you.
+1. [Conflict or control](ch:conflict-or-control): it tells you whether it's bad weather that blows over or a climate you've started dressing for.
+2. [One thing is not a pattern](ch:one-thing-is-not-a-pattern): it gives you four questions that decide whether a bad night counts as evidence or gets let go.
+3. [The cost of "no"](ch:the-cost-of-no): you refuse something small, then see what it costs you.
 
 ## Is it love bombing, or are they just keen?
 
 Early on there isn't enough of the person to weigh, but you can weigh the pace, and what happens to it when you slow things down. Someone who's keen lets you set the speed. Someone who's love bombing needs you to keep up.
 
-1. [Weighing someone new](ch:weighing-someone-new): what you can know in the first ninety days, and what happens when you touch the brake.
-2. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker): which pile each worry belongs in.
-3. [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm): whether your gut is reporting something or remembering someone.
+1. [Weighing someone new](ch:weighing-someone-new): it covers what you can know in the first ninety days, and what happens when you touch the brake.
+2. [Red flag, flaw or dealbreaker](ch:red-flag-flaw-or-dealbreaker): it helps you decide which pile each worry belongs in.
+3. [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm): it asks whether your gut is reporting something or remembering someone.
 
 ## Am I overreacting about my family?
 
 Maybe, and there's a way to weigh it. A difficult relative costs you an evening, and you go home still yourself. A controlling one costs you decisions: your money, partner or plans need their sign-off, and saying no gets punished. Weigh each person separately, and measure your reaction as carefully as theirs, even while the table says you're too sensitive.
 
-1. [Weighing your own family](ch:weighing-family): one dinner table, every chair weighed on its own, yours included.
-2. [When people say you're overreacting](ch:when-people-say-youre-overreacting): measure the event and your reaction with separate rulers, then ask who's holding them.
-3. [A boundary, or a rule for someone else](ch:a-boundary-or-a-rule): which sentences govern your own behaviour and which try to govern theirs.
+1. [Weighing your own family](ch:weighing-family): you weigh one dinner table, with every chair weighed on its own, yours included.
+2. [When people say you're overreacting](ch:when-people-say-youre-overreacting): you measure the event and your reaction with separate rulers, then ask who's holding them.
+3. [A boundary, or a rule for someone else](ch:a-boundary-or-a-rule): it shows which sentences govern your own behaviour and which try to govern theirs.
 
 ## Is my friend using me?
 
 Look at two seasons of the friendship. In a hard season the giving tips one way for a reason you can name, and it tips back later. Using you stays one-sided even when their life is fine. Check the boring causes first, then ask for something small and see what comes back.
 
-1. [Weighing a friend](ch:weighing-a-friend): the two-season ledger of give and take.
-2. [The boring explanations](ch:the-boring-explanations): tired, broke, grieving or just bad at texting, all checked first.
-3. [The naming test](ch:the-naming-test): say what happened and how it landed, then notice what they do with it.
+1. [Weighing a friend](ch:weighing-a-friend): it's the two-season ledger of give and take.
+2. [The boring explanations](ch:the-boring-explanations): you check tired, broke, grieving and just bad at texting first.
+3. [The naming test](ch:the-naming-test): you say what happened and how it landed, then notice what they do with it.
 
 ## Is it my boss, or the whole place?
 
 Often both, and it helps to know which part is which. Power changes what the same words mean, because refusing your boss costs more than refusing a friend. A group or workplace can also be built to keep you there, whatever anyone in it intends. These chapters separate a bad manager from a bad system.
 
-1. [Weighing a boss](ch:weighing-a-boss) or [Weighing a group](ch:weighing-a-group), whichever it is.
-2. [Power changes the meaning](ch:power-changes-the-meaning): the same sentence from a peer, a partner, a boss and a landlord.
+1. [Weighing a boss](ch:weighing-a-boss) or [Weighing a group](ch:weighing-a-group). Read whichever one fits.
+2. [Power changes the meaning](ch:power-changes-the-meaning): it takes the same sentence from a peer, a partner, a boss and a landlord.
 3. [Institutions weigh differently](ch:institutions-weigh-differently): a system has no mind to read, so ask what it rewards and who it protects.
 
 ## Am I the problem?
 
 Asking is a decent sign, and it isn't proof either way. You need an honest look at your own behaviour, plus a check on who has been holding the mirror.
 
-1. [Am I the one doing it?](ch:am-i-the-one-doing-it): the dashcam, eight questions about what you actually did, as a camera would have recorded it.
-2. [When you both say you're the victim](ch:when-you-both-say-victim): count the fear, meaning who is afraid of whom and who adapts in advance.
-3. [Being wrong well](ch:being-wrong-well): what to do if the mirror shows you something.
+1. [Am I the one doing it?](ch:am-i-the-one-doing-it): it's the dashcam, with eight questions about what you actually did, as a camera would have recorded it.
+2. [When you both say you're the victim](ch:when-you-both-say-victim): you count the fear, meaning who is afraid of whom and who adapts in advance.
+3. [Being wrong well](ch:being-wrong-well): it covers what to do if the mirror shows you something.
 
 ## Not on the list?
 
@@ -87,7 +87,7 @@ Asking is a decent sign, and it isn't proof either way. You need an honest look 
 
 ## No time?
 
-Read [The 60-second weigh](ch:the-60-second-weigh), the whole method on one screen, then screenshot [the kit](ch:field-card): the nine tools on one page, looked up by what's happening to you. To know what this book will and won't do first, read [How to use this book](ch:how-to-use-this-book).
+Read [The 60-second weigh](ch:the-60-second-weigh), the whole method on one screen, then screenshot [the kit](ch:field-card): it has the nine tools on one page, and you look one up by what's happening to you. To know what this book will and won't do first, read [How to use this book](ch:how-to-use-this-book).
 
 === how-to-use-this-book
 title: How to use this book
@@ -133,7 +133,7 @@ Every chapter stands on its own, so start wherever you are. The headings use the
 
 - **A tool, or a question.** Nine chapters carry a tool card: a name, the moment it's for ("When…"), and a question to ask yourself on the spot. Planning what you'll do when a moment arrives makes you likelier to do it. The other chapters carry one "Ask yourself" line, about you about half the time.
 - **Tap to reveal.** Some chapters ask you to sort, place or name things before you see the answer. Answer in your head, then tap. Pulling an answer out of your own memory makes it stick better than reading it again.
-- **Made-up examples.** Short cases with invented people and everyday detail. In some, the person gets the method wrong and catches it. A few stop before the answer, because real life does that too.
+- **Made-up examples.** The cases are short, with invented people and everyday detail. In some, the person gets the method wrong and catches it. A few stop before the answer, because real life does that too.
 - **One thing to try.** Most chapters end with a small action, usually under five minutes. Nobody is marking it.
 - **What to read next.** The last paragraph points to the chapter that usually comes next for someone in your place.
 
@@ -141,7 +141,7 @@ The Toolbox at the back holds [the kit](ch:field-card), the nine tools on one pa
 
 ## Who is it for?
 
-Anyone trying to read a person and not wanting to get it wrong: someone in a relationship that confuses them, someone dating again whose alarm now goes off at a late reply, someone whose friends have all reached a verdict, someone who wonders if they're the problem, which gets a fair chapter.
+This book is for anyone who is trying to read a person and doesn't want to get it wrong, such as someone in a relationship that confuses them, someone dating again whose alarm now goes off at a late reply, someone whose friends have all reached a verdict, someone who wonders if they're the problem, which gets a fair chapter.
 
 It's for people of every gender and age, in relationships of every kind. The examples switch on purpose: men get controlled in them, parents and housemates and people past sixty weigh in them, and plenty have no partner in the story at all.
 
@@ -149,15 +149,15 @@ It's for people of every gender and age, in relationships of every kind. The exa
 
 The Weighing is the method. These books go deep on one situation each.
 
-- [The Long After](/longafter): for when you've left and it didn't stop.
-- [The Silence](/silence): for men in coercive relationships, written without the softening.
-- [The Repair](/repair): for the person who did the harm and wants to change for real.
-- [At Will](/atwill): for the job that has started to feel like a trap.
-- [The Slow Take](/slowtake): for adult children who think someone is taking an older parent's money.
-- [The Loop](/loop): for the apps and algorithms that learn you and steer what you see.
-- [The Sovereign Divine Feminine](/feminine): for women inside or leaving a manipulative relationship.
-- [The Sacred Divide](/faith): for weighing a religious group, with 34 traditions held to one standard.
-- [The Pattern Decoder](/playbook): hundreds of named tactics, one page each, for when you need the word for what's happening.
+- [The Long After](/longafter): it's for when you've left and it didn't stop.
+- [The Silence](/silence): it's for men in coercive relationships, and it's written without the softening.
+- [The Repair](/repair): it's for the person who did the harm and wants to change for real.
+- [At Will](/atwill): it's for the job that has started to feel like a trap.
+- [The Slow Take](/slowtake): it's for adult children who think someone is taking an older parent's money.
+- [The Loop](/loop): it's for the apps and algorithms that learn you and steer what you see.
+- [The Sovereign Divine Feminine](/feminine): it's for women inside or leaving a manipulative relationship.
+- [The Sacred Divide](/faith): it's for weighing a religious group, and it holds 34 traditions to one standard.
+- [The Pattern Decoder](/playbook): it has hundreds of named tactics, one page each, for when you need the word for what's happening.
 
 Go to [What are you trying to weigh?](ch:what-are-you-trying-to-weigh) and pick the situation that sounds like yours.
 
