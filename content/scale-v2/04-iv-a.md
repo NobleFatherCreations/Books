@@ -49,9 +49,9 @@ Testing is for uncertainty. If you already know, the tests have nothing to add a
 
 **Violence, or a threat of it.** This includes harm to property, to pets, to children, and threats to hurt themselves used as leverage. If someone has used force or threatened it, provoking a reaction to see what happens is a gamble with your body. Stop here.
 
-**What happened the last time you refused.** Not what you imagine. What happened. If the honest answer includes rage, punishment or a price that frightened you, the test has already been run and you have the result. [The cost of "no"](ch:the-cost-of-no) describes that test. You don't need to run it again.
+**What happened the last time you refused.** Go by what actually happened, not what you imagine. If the honest answer includes rage, punishment or a price that frightened you, the test has already been run and you have the result. [The cost of "no"](ch:the-cost-of-no) describes that test. You don't need to run it again.
 
-**What they control.** Your home, your money, your job, your visa or residency status, your access to your children, your standing in a community you can't easily leave. Dependency turns a small experiment into a large gamble, because someone who holds the things you need can make a refusal very expensive very fast. The Pattern Decoder has pages on [financial control](/playbook/financial-control) and on [legal and administrative threats](/playbook/legal-administrative-threats), such as threats about a visa.
+**What they control.** This means your home, your money, your job, your visa or residency status, your access to your children, or your standing in a community you can't easily leave. Dependency turns a small experiment into a large gamble, because someone who holds the things you need can make a refusal very expensive very fast. The Pattern Decoder has pages on [financial control](/playbook/financial-control) and on [legal and administrative threats](/playbook/legal-administrative-threats), such as threats about a visa.
 
 Pulling away from a controlling partner can itself be a dangerous time. A study led by the nursing researcher Jacquelyn Campbell, across eleven US cities, compared women killed by a partner with abused women who survived. Separation was linked to higher risk, especially when the partner was controlling. So was an earlier threat with a weapon. This is why domestic abuse services help people plan the leaving itself, and why no test in this book is a substitute for that plan.
 
@@ -110,7 +110,7 @@ If you also had your sentence ready, and have only now seen what it might cost, 
 ## If the check is clear: testing without escalating
 
 ::: aside
-Worth running first: [The state you're judging from](ch:the-state-youre-judging-from), the pre-flight check. That one asks whether *you* are fit to judge right now. It's a different question from whether testing is safe, and this part of the book needs both answered.
+Run this first: [The state you're judging from](ch:the-state-youre-judging-from), the pre-flight check. That one asks whether *you* are fit to judge right now. It's a different question from whether testing is safe, and this part of the book needs both answered.
 :::
 
 If every line of the gate is clear, three rules keep the tests proportionate.
@@ -124,13 +124,13 @@ If every line of the gate is clear, three rules keep the tests proportionate.
 ::: compare The tests in this part, at a glance
 | Test | What you do | Healthy signal | Coercive signal |
 |---|---|---|---|
-| [The naming test](ch:the-naming-test) | Describe the behaviour plainly, then notice what the response does. | Engages with the content: disputes facts, apologises, argues the specifics. The subject stays available. | Attacks the act of naming itself. Your memory, character, mental health or loyalty becomes the subject. |
-| [Repair](ch:repair-and-apologys-counterfeit) | Notice what happens after harm, not the harm itself. | Specific acknowledgement, no conditions or counter-charges, changed behaviour over time. | Vague apology, bundled counter-charges, no lasting change. |
-| [The cost of "no"](ch:the-cost-of-no) | Refuse something small and reasonable. Notice the price over the following days. | The refusal is absorbed, with no lasting cost. | Temperature drop, access changes, reframing, escalated cost, or the refusal brought back later as a debt. |
-| [Targeting](ch:is-it-you-or-is-it-everyone) | Compare the behaviour across people, witnesses and stakes. | The same whether or not anyone is watching. | Worse only in private, only with you, only unobserved. The selectivity is the evidence. |
-| [Power](ch:power-changes-the-meaning) | Map who can take what from whom before judging the words. | Ordinary weight: answerable, refusable, revisable. | Requests work as instructions. Persistence becomes coercion. Silence has to be decoded under threat. |
+| [The naming test](ch:the-naming-test) | Describe the behaviour plainly, then notice what the response does. | They engage with the content: they dispute facts, apologise or argue the specifics. The subject stays available. | They attack the act of naming itself. Your memory, character, mental health or loyalty becomes the subject. |
+| [Repair](ch:repair-and-apologys-counterfeit) | Notice what happens after harm, not the harm itself. | They acknowledge the specific harm, with no conditions or counter-charges, and their behaviour changes over time. | The apology is vague, comes with counter-charges, and nothing lasting changes. |
+| [The cost of "no"](ch:the-cost-of-no) | Refuse something small and reasonable. Notice the price over the following days. | The refusal is absorbed, with no lasting cost. | The mood turns cold, access changes, your no is reframed, the cost escalates, or the refusal comes back later as a debt. |
+| [Targeting](ch:is-it-you-or-is-it-everyone) | Compare the behaviour across people, witnesses and stakes. | They behave the same whether or not anyone is watching. | They are worse only in private, only with you and only when unobserved. The selectivity is the evidence. |
+| [Power](ch:power-changes-the-meaning) | Map who can take what from whom before judging the words. | Requests carry ordinary weight: you can answer them, refuse them or revisit them. | Requests work as instructions. Persistence becomes coercion. Silence has to be decoded under threat. |
 | [Norm difference](ch:difference-is-not-malice) | Ask directly about the norm, not the incident, before concluding intent. | The mismatch dissolves after a plain, non-accusatory question. | "That's just how I am" is used afterwards to shield behaviour that shrinks your choices. |
-| [Institutions](ch:institutions-weigh-differently) | Ask what the structure rewards and protects, not what it intends. | Outside audit, voluntary disclosure, named people accountable, complaints acted on. | People who raise concerns are sidelined. Nobody outside can look. Policy and practice diverge. |
+| [Institutions](ch:institutions-weigh-differently) | Ask what the structure rewards and protects, not what it intends. | There is outside audit and voluntary disclosure, named people are accountable, and complaints are acted on. | People who raise concerns are sidelined. Nobody outside can look. Policy and practice diverge. |
 :::
 
 ## Say the gate without looking
@@ -144,7 +144,7 @@ Cover the top of this page. Before any test, the gate asks about seven things. H
 - What do they… || Control: home, money, job, visa, children, community.
 - You're about to say no to them, just to see what they'll do. What do you ask yourself? || Is it safe to find out? If any line of the gate is true, it isn't. Don't test.
 - Is a child… || At risk. Any worry about a child's safety counts.
-- What happened when you… || Last refused them something. What actually happened, not what you imagine.
+- What happened when you… || Last refused them something. Go by what actually happened, not what you imagine.
 - Are they cutting you… || Off from help, or making leaving hard or dangerous.
 - And if any answer is yes? || Don't test. Get help, and plan any leaving with a domestic abuse service first.
 :::
@@ -354,28 +354,28 @@ Each of these looks enough like repair to end the conversation, and ending the c
 
 **The apology that is an accusation.** "I'm sorry you feel that way," and its cousin "I'm sorry you took it like that," a [non-apology](/playbook/non-apology-apologies). The grammar apologises. The content puts the fault in your perception. Sometimes it's a person who never learned a better script, so tell them it didn't land and notice the second attempt. A real apologiser tries again. A forger gets annoyed that you said so.
 
-**The transaction.** Delivered to buy the end of the subject. "Okay, sorry. Can we drop it now?" You can feel the timer running.
+**The transaction.** It's delivered to buy the end of the subject. "Okay, sorry. Can we drop it now?" You can feel the timer running.
 
-**The fast apology that changes nothing.** Immediate, fluent, and identical to the last four, because it costs nothing and buys quiet. The Decoder files these under [apologies without repair](/playbook/apologies-without-repair).
+**The fast apology that changes nothing.** It's immediate, fluent and identical to the last four, because it costs nothing and buys quiet. The Decoder files these under [apologies without repair](/playbook/apologies-without-repair).
 
-**The grand repentance.** Enormous, tearful, sometimes truly felt, with a speech and flowers. It wipes everything before and declares the pattern over, and it often resumes within weeks, on a clean ledger. Size predicts nothing. The Decoder calls the wipe an [accountability reset](/playbook/accountability-reset), and when it arrives just as you were pulling away, [relief bait](/playbook/hoovering-relief-bait).
+**The grand repentance.** It's enormous and tearful, sometimes truly felt, with a speech and flowers. It wipes everything before and declares the pattern over. The pattern often resumes within weeks, on a clean ledger. Size predicts nothing. The Decoder calls the wipe an [accountability reset](/playbook/accountability-reset), and when it arrives just as you were pulling away, [relief bait](/playbook/hoovering-relief-bait).
 
 **The self-flagellation.** They collapse so completely that you end up comforting them, and the original harm disappears. If they talk about harming themselves, that is a separate matter: take it seriously and call a crisis line or emergency services. Notice who is being consoled at the end: [martyrdom display](/playbook/martyrdom-display).
 
-**The apology for the wrong thing.** A sincere apology for something next door to the problem, while the actual matter goes unaddressed. "Sorry I was late," when the problem was what he said when he arrived.
+**The apology for the wrong thing.** It's a sincere apology for something next door to the problem, while the actual matter goes unaddressed. "Sorry I was late," when the problem was what he said when he arrived.
 
 ## Hold each one up to the light
 
 Cover the answers. Real, or which counterfeit?
 
 ::: sort
-- "I'm sorry you took it that way." || The accusation. It apologises for your perception.
-- "Fine, sorry, okay? Are we done?" || The transaction. Paying to end the subject.
-- Sobbing: "I'm the worst. I don't know why you even stay with me." || The self-flagellation. You're about to spend the evening consoling them.
+- "I'm sorry you took it that way." || That's the accusation. It apologises for your perception.
+- "Fine, sorry, okay? Are we done?" || That's the transaction. They are paying to end the subject.
+- Sobbing: "I'm the worst. I don't know why you even stay with me." || That's the self-flagellation. You're about to spend the evening consoling them.
 - He's just said sorry, and you can't tell whether it means anything. What do you ask yourself? || What does this apology want from me? A real one wants nothing.
-- A three-page letter, a weekend away, and "I'm a completely different person now." The second time this year. || The grand repentance. Big show, clean ledger, same pattern.
-- "Sorry I was late." The problem was what he said when he got there. || The wrong thing. Sincere, and beside the point.
-- "I told your mother about the job before you were ready. That was yours to share, and I won't do it again." || Real. Specific, owned, says what changes, asks for nothing. Now notice the next six weeks.
+- A three-page letter, a weekend away, and "I'm a completely different person now." The second time this year. || That's the grand repentance. It's a big show, a clean ledger and the same pattern.
+- "Sorry I was late." The problem was what he said when he got there. || That's the wrong thing. It's sincere, and beside the point.
+- "I told your mother about the job before you were ready. That was yours to share, and I won't do it again." || It's real. It's specific, owned, says what changes and asks for nothing. Now notice the next six weeks.
 :::
 
 ## Why does my partner apologise but never change?
@@ -456,11 +456,11 @@ short: The cost of no is what happens after you refuse. With most people it's a 
 ---
 {safe}
 
-You already know what a no costs with most people in your life. Your best friend: "boo." Your mother: a long sigh down the phone. You've just never written the prices down.
+You already know what a no costs with most people in your life. Your best friend says "boo." Your mother gives a long sigh down the phone. You've just never written the prices down.
 
 Every no you say has a price on it. In most relationships the prices are cheap and printed on the front: a sigh, a "shame," maybe a sulky evening.
 
-In a healthy one the cost is small and brief, then nothing. Controlling relationships are often described as running a different shop, where nothing is printed and the bill turns up days later, deniably, in colder weather, things you rely on getting harder, and your character on trial. The price list below is ours, drawn from how such relationships are commonly described. It isn't a measured scale.
+In a healthy one the cost is small and brief, then nothing. Controlling relationships are often described as running a different shop, where nothing is printed and the bill turns up days later, deniably. It comes as colder weather, things you rely on getting harder, or your character on trial. The price list below is ours, drawn from how such relationships are commonly described. It isn't a measured scale.
 
 This test is only for situations that passed [Before you test: is testing safe?](ch:before-you-test-is-testing-safe). If refusing has ever been met with violence, threats or a punishment you were afraid of, don't refuse something to see what happens. You already know the price: go to [When weighing stops](ch:when-weighing-stops).
 
@@ -471,12 +471,12 @@ People expect a no to be punished with an argument, so they watch for one. Coerc
 ::: compare The price list
 | What gets charged | Ordinary disappointment | A coercive price |
 |---|---|---|
-| Temperature | A sulky evening, back to normal by breakfast. | Cool for days. "I'm fine," and the chill stays. |
+| Temperature | A sulky evening, then things are back to normal by breakfast. | They stay cool for days. They say "I'm fine," and the chill stays. |
 | Access | Nothing you rely on changes. | Something gets harder: the car ride, the money, the flexibility, the help. |
-| Framing | "Shame, I'd have liked that." | Your no becomes evidence about you. Selfish. Difficult. Not who you used to be. |
-| The ask | Accepted, or asked once more, nicely. | Comes back bigger, or tied to something else, until refusing costs more than agreeing would have. |
+| Framing | "Shame, I'd have liked that." | Your no becomes evidence about you: you're selfish, you're difficult, you're not who you used to be. |
+| The ask | It's accepted, or they ask once more, nicely. | It comes back bigger, or tied to something else, until refusing costs more than agreeing would have. |
 | Other people | Nobody else hears about it. | Others somehow know, and their view of you has shifted before you said a word. |
-| Memory | Forgotten. | Brought back months later as a debt. |
+| Memory | It's forgotten. | It's brought back months later as a debt. |
 :::
 
 Each line of the coercive column has a Pattern Decoder page.
@@ -495,7 +495,7 @@ Ask yourself: what did my last small no cost, and for how long?
 
 ## What happens when you say no to a controlling person?
 
-Sometimes a scene. More often a price paid later, and deniably. Being charged for every small no is a pattern commonly described as control: [Conflict or control](ch:conflict-or-control) explains why, since control is measured by how much room you have left to refuse. If a scene you'd fear is possible, don't test: that's the gate.
+Sometimes there's a scene. More often you pay a price later, and deniably. Being charged for every small no is a pattern commonly described as control: [Conflict or control](ch:conflict-or-control) explains why, since control is measured by how much room you have left to refuse. If a scene you'd fear is possible, don't test: that's the gate.
 
 ## Choosing the no
 
@@ -532,13 +532,13 @@ Alicia's alarm was set by her last relationship: [Your detector has a history](c
 Cover the answers. Which line of the price list is this, or is it ordinary disappointment?
 
 ::: sort
-- He's quiet for an evening, then normal and joking by breakfast. || Ordinary disappointment. The price was paid and gone overnight.
-- "I'm fine." Four days of one-word answers. || Temperature. Deniable, and long.
-- After you skip her sister's party, she suddenly "needs the car" on the days you work. || Access. Something you rely on just got harder.
+- He's quiet for an evening, then normal and joking by breakfast. || That's ordinary disappointment. The price was paid and gone overnight.
+- "I'm fine." Four days of one-word answers. || That's temperature. It's deniable, and it lasts.
+- After you skip her sister's party, she suddenly "needs the car" on the days you work. || That's access. Something you rely on just got harder.
 - You want to turn down Sunday lunch at his parents', and you're already drafting three reasons. What do you ask yourself? || What did my last small no cost, and for how long? If the gate is clear, say it with no reasons attached.
-- His mother texts to ask why you're "making things so hard for him." || Other people. The story reached them before you said a word.
-- She asks once more the next day, nicely, and accepts the second no. || Ordinary. Asking twice isn't a price.
-- The weekend away you declined comes back as two weeks abroad, half-booked already, "for us." || The ask, escalated. Refusing now costs more than agreeing would have.
+- His mother texts to ask why you're "making things so hard for him." || That's other people. The story reached them before you said a word.
+- She asks once more the next day, nicely, and accepts the second no. || That's ordinary. Asking twice isn't a price.
+- The weekend away you declined comes back as two weeks abroad, half-booked already, "for us." || That's the ask, escalated. Refusing now costs more than agreeing would have.
 :::
 
 ::: warn When "no" gets borrowed
