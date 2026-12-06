@@ -4,14 +4,14 @@ question: Do I need proof it's manipulation before I'm allowed to leave or pull 
 seo: Do I need proof to leave? Assessment vs decision
 short: No. Whether something is manipulation and what you'll do about it are separate questions with separate standards. The first needs evidence. The second needs only what you want, what you can bear and what it costs. "I don't want this" is a complete reason to leave or step back. Proof is only needed to accuse.
 ---
-Two questions get welded together constantly, and plenty of people stay stuck on the weld.
+Two questions get welded together constantly, and plenty of people stay stuck on the weld. Let's pull them apart.
 
 - **Is this manipulation?** That's a question about what's true.
 - **What am I going to do?** That's a question about what you want.
 
-Assessment is not decision. They have different standards and different evidence, and neither one decides the other.
+Assessment is not decision. That sounds odd, so here's what it means: the two questions need different kinds of evidence, and neither one settles the other.
 
-Picture a thermometer and a thermostat on the same wall. The thermometer reads the room. The thermostat is the bit you set. They sit side by side, they look alike, and people treat them as one machine. Nobody waits for the thermometer to say forty degrees before they're allowed to open a window. You open it because you're hot.
+Think of it like this. Picture a thermometer and a thermostat on the same wall. The thermometer reads the room. The thermostat is the bit you set. They sit side by side, they look alike, and people treat them as one machine. Nobody waits for the thermometer to say forty degrees before they're allowed to open a window. You open it because you're hot.
 
 ## Do I need proof to leave a relationship?
 
@@ -31,9 +31,9 @@ The first sentence is the thermometer, the second is the thermostat. The trap is
 
 ## The trap
 
-People believe they must first *establish* harm in order to be *entitled* to act on it. So they build a case. They gather, they wait for a clearer instance, they hold on through another year because the evidence isn't conclusive yet, and they aren't the sort of person who would leave over something they couldn't prove.
+Many people believe they must first *establish* harm before they're *entitled* to act on it. So they build a case. They gather evidence and wait for a clearer example. They hold on through another year because it isn't conclusive yet, and because they aren't the sort of person who would leave over something they couldn't prove.
 
-The case is being built for a tribunal that doesn't exist, and the judge you're waiting for is you, on the day you finally feel sure enough. For many people that day doesn't come. If you stayed another year because you wanted to be fair to them, that was a kind instinct pointed the wrong way, and the year was not a failure of yours.
+The trouble is that the case is being built for a tribunal that doesn't exist. The judge you're waiting for is you, on the day you finally feel sure enough. For many people that day doesn't come. If you stayed another year because you wanted to be fair to them, that was a kind instinct pointed the wrong way, and the year was not a failure of yours.
 
 ::: ask
 Ask yourself: am I waiting for proof, or for permission?
@@ -47,34 +47,34 @@ That's rule one from [This book in the wrong hands](ch:this-book-in-the-wrong-ha
 
 ## Proof is for accusations
 
-The decision sentence has a limit, and it runs the other way. You need no evidence to leave, step back, see someone less or say no, or to ask a service for help.
+So when does evidence matter? Not for the decision sentence. You need no evidence to leave, step back, see someone less, say no, or ask a service for help.
 
 You do need evidence to *accuse*: to tell their family they're abusive, to post about them, to tell your friends what kind of person they are. Telling someone what happened to you isn't accusing anyone. Ending something is about your life. An accusation is about theirs.
-"I'm done" needs no proof. "He's an abuser" needs some. People get this backwards in both directions. They won't leave without a verdict, and they'll announce a verdict they haven't got.
+"I'm done" needs no proof. "He's an abuser" needs some. Plenty of people get this backwards in both directions: they won't leave without a verdict, and they'll announce a verdict they haven't got.
 
 ## The four combinations, all legitimate
 
-**Sure it's harmful, and you leave.** This is the case people picture.
+**Sure it's harmful, and you leave.** This is the case people picture, and it's only one of four fair ones.
 
-**Sure it's harmful, and you stay, for now.** The reasons might be children, money, timing, immigration, a plan that isn't ready, or love, which is a real reason even when it isn't a sufficient one. Staying with your eyes open is a different situation from staying because you can't see. It has a plan attached, a threshold that would change it, and someone outside who knows.
+**Sure it's harmful, and you stay, for now.** The reasons might be children, money, timing, immigration, a plan that isn't ready, or love, which is a real reason even when it isn't a sufficient one. Staying with your eyes open is different from staying because you can't see. It comes with a plan, a point at which you'd change your mind, and someone outside who knows.
 
-**Unsure, and you leave.** That's entirely permitted. Plenty of relationships end without a finding of wrongdoing. They end because someone had enough.
+**Unsure, and you leave.** That's entirely permitted. Plenty of relationships end without anyone proving wrongdoing. They end because someone had enough.
 
-**Unsure, and you stay.** That's the ordinary condition of most human relationships, and it isn't a failure to reach a conclusion.
+**Unsure, and you stay.** That's how most human relationships are most of the time, and it isn't a failure to reach a conclusion.
 
-The same goes for "is this person bad, or is this just how the situation works?" If a partner is controlling you, you don't need to decide which before you act.
+The same goes for "is this person bad, or is this just how the situation works?" You don't need to settle that one either. If a partner is controlling you, you can act before you decide which it is.
 
 ## How to decide when you're not sure
 
-Plenty of real decisions get made in the middle of the scale, at 40 or 60 per cent. Three ideas do most of the work.
+Plenty of real decisions get made in the middle of the scale, at 40 or 60 per cent. So what do you do there? Three ideas do most of the work.
 
 ### Windows and walls
 
-Some decisions are windows. You open one, it's too cold, you shut it again. Examples are a weekend at your sister's, muting the group chat, seeing a counsellor on your own, opening a bank account in your name, skipping one family dinner, or saying no to one thing and noticing what it costs.
+Some decisions are windows. You open one, it's too cold, you shut it again. Think of a weekend at your sister's, muting the group chat, seeing a counsellor on your own, opening a bank account in your name, skipping one family dinner, or saying no to one thing and noticing what it costs.
 
-Some decisions are walls. Once one's knocked through, it stays knocked through. Examples are telling the whole family at the wedding, posting about it, moving in together, signing a joint mortgage, having a baby, or quitting with nothing lined up.
+Some decisions are walls. Once one's knocked through, it stays knocked through. Think of telling the whole family at the wedding, posting about it, moving in together, signing a joint mortgage, having a baby, or quitting with nothing lined up.
 
-Windows can be opened when you're only leaning that way, if opening them is safe. Walls deserve more evidence, or more preparation, or both. Plenty of people get them the wrong way around. They treat a weekend at their sister's like emigrating, and sign a joint mortgage like it's a library book.
+So here's the rule of thumb. Windows can be opened when you're only leaning that way, if opening them is safe. Walls deserve more evidence, or more preparation, or both. Plenty of people get them the wrong way around. They treat a weekend at their sister's like emigrating, and sign a joint mortgage like it's a library book.
 
 Waiting belongs on the list too. Another year of waiting for the thermometer is a decision with a price, like the others. Sometimes it's the right price. Just know you're paying it.
 
@@ -90,7 +90,7 @@ Only experiment where [Before you test: is testing safe?](ch:before-you-test-is-
 
 ### Proportional response
 
-Size the response to two things: how sure you are, and what it costs to be wrong. [The two errors](ch:the-two-errors-and-what-they-actually-cost) gave you the price tags.
+Here's how to size your response. Look at two things: how sure you are, and what it costs if you're wrong. [The two errors](ch:the-two-errors-and-what-they-actually-cost) gave you the price tags.
 
 ::: tree
 - If you're not very sure and being wrong costs little → Notice what happens, note what you see with dates where only you can reach it, and keep living. A note beats a theory.
@@ -151,34 +151,34 @@ short: When you'll never know the truth, because the person is gone, would lie, 
 ---
 Suppose the answer arrived tonight. It comes as an envelope on the doormat: *Yes, he meant it.* Or *No, she never did.* What would you do differently tomorrow?
 
-Plenty of people, asked honestly, say: nothing much. The apartment stays the apartment. The divorce stays done. The friend stays gone. The question stopped needing information a while ago. It's doing some other job.
+Plenty of people, asked honestly, say: nothing much. The apartment stays the apartment. The divorce stays done. The friend stays gone. The question stopped needing information a while ago. It's doing some other job, and we'll get to what.
 
-Picture a browser tab you opened two years ago and never closed. You've stopped seeing it, and every so often something starts playing audio and you can't find which tab it is. Closing it doesn't delete the page. You can open it again if anything new is ever published. Nearly nothing ever is.
+Picture a browser tab you opened two years ago and never closed. You've stopped seeing it, and every so often something starts playing audio and you can't find which tab it is. Closing it doesn't delete the page. You can open it again if anything new is ever published. Nearly nothing ever is. An old question you can't answer works just like that tab.
 
 ## How do you get closure when you'll never know?
 
-Stop trying to settle the question, and settle your position instead. Say "I don't know, and here's how I'm going to live anyway," then write down, where only you can reach it, what that means in behaviour: what you'll stop checking, who you'll stop asking, which explanation you'll act on. Closure is something you do.
+Stop trying to settle the question, and settle your position instead. Say "I don't know, and here's how I'm going to live anyway." Then write down, where only you can reach it, what that means in behaviour: what you'll stop checking, who you'll stop asking, and which explanation you'll act on. Closure is something you do, not something that arrives.
 
 ## The questions that never resolve
 
-Some questions never close. The person is dead, or gone, or would lie if asked. The records don't exist. The only two people who know are you and someone who will never tell you.
+Some questions never close. Maybe the person is dead, or gone, or would lie if asked. Maybe the records don't exist, or the only two people who know are you and someone who will never tell you.
 
-The usual ones:
+Here are the usual ones:
 
 - *Did he ever love me, or was it all an act?*
 - *Was she cheating the whole time, or only at the end?*
 - *Did my dad know what he was doing to us?*
 - *Would it have been different if I'd left sooner?*
 
-The rest of this book can help with the edges of these. The core of each lives inside another person's head, or inside a version of events that never happened.
+The rest of this book can help with the edges of these questions. The core of each lives inside another person's head, or inside a version of events that never happened. That core is what this chapter is about.
 
 ## Why the tab stays open
 
-The information rarely turns up, and the question keeps going anyway, because it is doing something.
+If no new information turns up, why does the question keep going? Because it is doing something for you.
 
-An unresolved question keeps a relationship alive. As long as *did he ever mean it?* stays open, he's still a live presence: still being consulted, still being argued with, still taking up a chair in the room. Closing the question means letting the person actually leave, which is a loss, which is [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis).
+First, an unresolved question keeps a relationship alive. As long as *did he ever mean it?* stays open, he's still a live presence: still being consulted, still being argued with, still taking up a chair in the room. Closing the question means letting the person actually leave. That is a loss, and [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis) is about exactly that.
 
-It also protects you from a verdict you don't want. If you never conclude, you never have to accept either *it was real and I lost it* or *it wasn't real and I gave it fifteen years*. Both are unbearable in different ways, so the mind holds the question open indefinitely, and calls it thoroughness. If you have kept one open for years, you were shielding yourself from a loss too large to hold all at once. Nothing about that was foolish.
+Second, it protects you from a verdict you don't want. If you never conclude, you never have to accept either *it was real and I lost it* or *it wasn't real and I gave it fifteen years*. Both are unbearable in different ways, so the mind keeps the question open and calls it thoroughness. If you have kept one open for years, you were shielding yourself from a loss too large to hold all at once. Nothing about that was foolish.
 
 ::: pull
 When no one can answer, the demand for certainty is often a form of attachment. Ask what would have to be true for you to stop needing to know. The answer is rarely a fact.
@@ -208,14 +208,14 @@ Your position is the part you can settle. The sentence is short. *"I don't know,
 
 Say it about the specific question. Then write the second half as behaviour rather than feeling. *I'm not going to contact him. I'm going to assume the middle explanation and act on it. I'm not going to relitigate this with my sister.*
 
-The middle explanation is the one that needs nobody to be a saint or a monster. He meant some of it and not the rest. You won't know it's true. You'll know it's livable. If what you do know points to a harsher explanation, act on that one. The middle is a default for a question that's over, not a duty.
+What's the middle explanation? It's the one that needs nobody to be a saint or a monster. Say he meant some of it and not the rest. You won't know it's true. You'll know it's livable. If what you do know points to a harsher explanation, act on that one. The middle is a default for a question that's over, not a duty.
 ::: aside
 See also: [The Loop](https://noblefathercreations.com/loop), which cites this vocabulary by name.
 :::
 
 ## The vocabulary of the middle
 
-The middle register is where nearly all adult judgement actually lives:
+Here's the vocabulary for that middle, because nearly all adult judgement actually lives there:
 
 - *Probably.* More likely than not, and I'm acting on it.
 - *Plausibly.* It fits, but so do other things.
@@ -290,11 +290,11 @@ Ask yourself: did I write the call down before I knew how it ended?
 
 ## What is a track record?
 
-A track record is a written list of the calls you've made about people: what you concluded, how sure you were, what would have proved you wrong, and what actually happened. It measures whether your confidence matches reality, which differs from being right in general. Without one, memory quietly edits old calls to fit how things turned out.
+A track record is a written list of the calls you've made about people. For each one you note what you concluded, how sure you were, what would have proved you wrong, and what actually happened. It measures whether your confidence matches reality, which isn't the same as being right in general. Without one, memory quietly edits old calls to fit how things turned out.
 
-Calibration means checking predictions against outcomes: was your *confidence* right? A person who's certain and correct half the time is badly calibrated. A person who says "probably" and is right about seventy per cent of the time is very well calibrated.
+Calibration is a fancy word for a simple check. Do your predictions match the outcomes, and was your *confidence* right? A person who's certain and correct half the time is badly calibrated. A person who says "probably" and is right about seventy per cent of the time is very well calibrated.
 
-Experts don't get this for free. Philip Tetlock spent years collecting forecasts from political experts and found them seriously overconfident: events they called near-certain failed to happen far more often than near-certain allows. In the forecasting tournament that came later, Barbara Mellers, Tetlock and colleagues found that training in probability, working in teams, and grouping the best forecasters together all improved accuracy.
+Experts don't get this for free. Philip Tetlock spent years collecting forecasts from political experts and found them seriously overconfident: events they called near-certain failed to happen far more often than near-certain allows. The good news came in the forecasting tournament that followed. Barbara Mellers, Tetlock and colleagues found that training in probability, working in teams, and grouping the best forecasters together all improved accuracy.
 
 ## The three lines
 
@@ -304,13 +304,13 @@ Whenever you reach a real conclusion about someone, write three lines.
 - **How sure:** give a rough percentage. A guess is fine, and the guess is the point.
 - **What would show me wrong:** write one thing you could actually observe.
 
-Months later, add a fourth line: **what actually happened.** That's the whole system, our own practical aid and not a tested instrument. There's a printable version in [Your track record sheet](ch:track-record-sheet).
+Months later, add a fourth line: **what actually happened.** That's the whole system. It's our own practical aid, not a tested instrument. There's a printable version in [Your track record sheet](ch:track-record-sheet).
 
-Keep it private and boring, with no more detail about anyone else than you need to remember what you thought. If you live with someone who reads your phone or your notebooks, keep it where they can't reach, or in initials, or don't keep it yet. Your safety outranks your data.
+Keep it private and boring. Write no more about anyone else than you need to remember what you thought. If you live with someone who reads your phone or your notebooks, keep it where they can't reach, or in initials, or don't keep it yet. Your safety outranks your data.
 
 ## A year of entries
 
-This is a track record after it has had time to fill in. It has five calls about one person, over about twelve months.
+This is a track record after it has had time to fill in. Here are five calls made by one person over about twelve months.
 
 ::: compare One year of calls
 | The call | How sure | What would show me wrong | What happened |
@@ -322,7 +322,7 @@ This is a track record after it has had time to fill in. It has five calls about
 | My aunt's comments about my weight are deliberate. | 65% | She stops when I ask her directly. | She did it again at Easter, then told my mother I'm oversensitive. **Right.** |
 :::
 
-Now read down the last column, because that's where the tilt lives. This person runs hot on people who annoy her in small ways: the curt manager, the roommate and his shelf. She runs soft on charm. Her family reads are good. None of that was visible from inside any single call.
+Now read down the last column, because that's where the tilt lives. A tilt is the direction your judgement tends to lean. This person runs hot on people who annoy her in small ways: the curt manager, the roommate and his shelf. She runs soft on charm. Her family reads are good. None of that was visible from inside any single call.
 
 ## What you may find
 
@@ -344,7 +344,7 @@ Move the argument out of your head and onto a page only you can reach. Write eac
 
 ## Two ways to misuse it
 
-**As a scorecard for self-punishment.** The entries where you were wrong are the valuable ones, because they carry new information. A record that only makes you feel bad is probably being read wrong.
+**As a scorecard for self-punishment.** The entries where you were wrong are the valuable ones, because they carry new information. If your record only makes you feel bad, you're probably reading it the wrong way, and it's fine to put it down for a while.
 
 **As a reason to distrust yourself.** Plenty of people find they're right more often than they feared, and some find their first read beat the one they argued themselves into.
 
@@ -406,7 +406,7 @@ short: Certainty as a tell means treating total clarity as a warning sign. It is
 ---
 This catches people who've just done everything right. If that's you, the clarity you feel was earned the hard way, and nobody is asking you to give it up, only to look at what it is holding.
 
-Someone leaves a coercive relationship, or a controlling church, or a family that was rewriting reality on them. They've learned to see. They arrive on the other side carrying one enormous, correct realisation: *I was lied to, comprehensively, for years, and everyone around me went along with it.*
+Here's how it often goes. Someone leaves a coercive relationship, or a controlling church, or a family that was rewriting reality on them. They've learned to see. They arrive on the other side carrying one enormous, correct realisation: *I was lied to, comprehensively, for years, and everyone around me went along with it.*
 
 ::: pull
 **That person is now a prime target for the next big explanation.**
@@ -414,25 +414,25 @@ Someone leaves a coercive relationship, or a controlling church, or a family tha
 
 ## Why
 
-Because they have three things at once that few people have together. They've **lost a total explanation of the world**. They're **certain that appearances hide something**. And they're **isolated** from the people who used to correct them, often because the last system made sure of it. The Pattern Decoder's page on [isolation](/playbook/isolation) shows how that's done.
+Because three things are true of them at once, and few people have all three. They've **lost a total explanation of the world**. They're **certain that appearances hide something**. And they're **isolated** from the people who used to correct them, often because the last system made sure of it. The Pattern Decoder's page on [isolation](/playbook/isolation) shows how that's done.
 
-Any framework offering a new total explanation is landing on prepared ground. It doesn't have to be true. It only has to explain everything and welcome them.
+So any framework offering a new total explanation lands on prepared ground. It doesn't have to be true. It only has to explain everything and welcome them.
 
-The social psychologist Michael Hogg has built a theory around a version of this. His uncertainty-identity theory proposes that when people feel uncertain about who they are, after social upheaval or a personal upheaval, they're drawn to groups with a clear, distinctive identity, firm rules for how to behave, and strong, directive leaders.
+The social psychologist Michael Hogg has built a theory around a version of this. His uncertainty-identity theory proposes that when people feel unsure who they are, after a social or personal upheaval, they're drawn to groups with a clear, distinctive identity, firm rules for how to behave, and strong, directive leaders.
 
-This is how someone who escapes a high-control church can join a high-control political movement, and how someone who correctly spotted one manipulator can decide everyone is one, which is the same blindness pointed the other way.
+This is how someone who escapes a high-control church can end up in a high-control political movement. It's also how someone who correctly spotted one manipulator can decide everyone is one, which is the same shape of mistake pointed the other way.
 
-Picture a funnel. Whatever you pour in at the top, the same thing comes out of the spout. A job loss, a rude waiter, a sister who doesn't text back, an election: pour it in, and out comes *narcissists*, or *the elites*, or *women these days*, or *the system*. A good explanation works like a sieve. Some things go through, some don't, and some get stuck and make you think. A funnel never gets stuck, which is how you know you're holding one.
+Here's a way to feel the difference. Picture a funnel. Whatever you pour in at the top, the same thing comes out of the spout. A job loss, a rude waiter, a sister who doesn't text back, an election: pour it in, and out comes *narcissists*, or *the elites*, or *women these days*, or *the system*. A good explanation works like a sieve. Some things go through, some don't, and some get stuck and make you think. A funnel never gets stuck, which is how you know you're holding one.
 
 ## What does it mean that certainty is the tell?
 
-It means treating a sudden, total sense of clarity as information about your own state before you treat it as information about the world. The feeling of being certain rises with repetition, relief and belonging just as easily as with evidence. So when everything suddenly makes sense, check how the explanation is built before you ask whether it's right.
+It means that when you suddenly feel total clarity, you first treat it as information about your own state, and only then as information about the world. The feeling of being certain rises with repetition, relief and belonging just as easily as with evidence. So when everything suddenly makes sense, check how the explanation is built before you ask whether it's right.
 
 Certainty is a feeling, and a poor gauge. In a classic set of studies, Baruch Fischhoff, Paul Slovic and Sarah Lichtenstein asked people general-knowledge questions and had them rate how sure they were. Answers people called completely certain were wrong roughly 15 to 30 per cent of the time. Philip Tetlock found something similar in experts: the ones organised around one big idea, the hedgehogs, forecast worse than the foxes who juggled many smaller ones.
 
 ## The five-point shape check
 
-Arguing about content is endless, and each new framework will out-argue you on its own terms. So skip the content.
+Arguing about content is endless, and each new framework will out-argue you on its own terms. So skip the content and look at the shape.
 
 ::: pull
 Don't ask **is this true?** Ask **what shape is this?**
@@ -466,7 +466,7 @@ Here it is on three things a person might meet in the year after they get out: a
 | 5. Certainty outrunning evidence? | Level Two starts Friday. | Every week brings a darker thread. | It tells you to slow down. |
 :::
 
-The first two fail all five. Both also open with something true. You *are* exhausted. Divorce *can* be brutal. That's how a pitch gets past your guard.
+The first two fail all five. Notice that both also open with something true. You *are* exhausted. Divorce *can* be brutal. That's how a pitch gets past your guard.
 
 ::: bridge silence:the-manosphere-will-offer-to-help
 If you're a man coming out of something like this, [The manosphere will offer to help](/silence/the-manosphere-will-offer-to-help) in The Silence is written for you. It starts with what that world will get right, because every pitch that works opens with something accurate.
@@ -476,7 +476,7 @@ If you're a man coming out of something like this, [The manosphere will offer to
 
 Run the five points on this book too. It doesn't explain everything: [When you can't ever know](ch:when-you-cant-ever-know) admits that some things never resolve. It states what would change its mind, in [The limits of this instrument](ch:limits), and expects to be wrong about individual readers. Disagreeing with it may just mean the book is wrong.
 
-If you ever notice these chapters producing the feeling of total clarity, that you now understand people and the fog has lifted for good, that feeling is what this chapter warns about, and it doesn't become safe because the framework is this one.
+If you ever notice these chapters giving you a feeling of total clarity, as if you now understand people and the fog has lifted for good, that is the feeling this chapter warns about. It doesn't become safe just because the framework is this one.
 
 ::: pull
 When your own certainty starts climbing, **slow down.** It works on every framework, this book's included, long after you've forgotten the tests.
@@ -496,7 +496,7 @@ Before you look: which point of the shape check does each line fail? Some fail m
 
 ## Is it paranoia if you're right?
 
-Being right once doesn't make the method sound. A paranoid method is one in which everything confirms and nothing could ever disconfirm. A fear built on what someone actually did is not that method. You can be right about one person while running a method that will be wrong about the next ten. So check how you reached the conclusion, and whether anything could have changed it, as well as where you landed.
+Being right once doesn't make the method sound. A method is paranoid when everything confirms it and nothing could ever count against it. A fear built on what someone actually did is not that method. You can be right about one person while running a method that will be wrong about the next ten. So check how you reached the conclusion, and whether anything could have changed it, as well as where you landed.
 
 A man who calls every new neighbour a criminal will eventually be right about one. Nobody should hire him as a detective. [The file that builds itself](ch:the-file-that-builds-itself) shows how a method that can't lose produces conclusions that feel exactly like findings.
 
@@ -552,19 +552,19 @@ short: Yes, a manipulative person can change, but rarely fast and never because 
 ---
 Yes, people can change. Plenty of the people who promise to, don't. Both are true, and you need both, because either one on its own will hurt you.
 
-"People never change" is a funnel. It explains every ex and lets you stop looking. "He's changed completely" (or she has) is a funnel too, usually poured on the third night of a very good apology. The calendar is the only thing that sorts them.
+"People never change" is a funnel. It explains every ex and lets you stop looking. "He's changed completely" (or she has) is a funnel too, usually poured on the third night of a very good apology. So how do you tell which is true? The calendar is the only thing that sorts them.
 
-Picture a home makeover show. The reveal comes with cushions plumped, a candle lit and the family crying in the doorway. Nobody films the same house in February, after three months of cold weather, when you find out whether the furnace was fixed or only painted.
+Picture a home makeover show. The reveal comes with cushions plumped, a candle lit and the family crying in the doorway. Nobody films the same house in February, after three months of cold weather, when you find out whether the furnace was fixed or only painted. Change works the same way. The reveal tells you little, and February tells you a lot.
 
 ## What the research says, briefly
 
-Personality isn't set in stone. Brent Roberts and colleagues reviewed 207 studies of people going through an intervention, mostly therapy, lasting about 24 weeks on average. Personality traits measurably shifted, emotional stability most of all, and the changes held at follow-up.
+The encouraging part first: personality isn't set in stone. Brent Roberts and colleagues reviewed 207 studies of people going through an intervention, mostly therapy, lasting about 24 weeks on average. Personality traits measurably shifted, emotional stability most of all, and the changes held at follow-up.
 
-Change in people who abuse a partner is slower, harder and less common. Julia Babcock and colleagues reviewed treatment programmes for men who were violent to their partners and found small effects: a woman whose partner went through a programme was about five per cent less likely to be assaulted again than if he'd only been arrested.
+The picture is harder for people who abuse a partner. Change is slower, harder and less common. Julia Babcock and colleagues reviewed treatment programmes for men who were violent to their partners and found small effects: a woman whose partner went through a programme was about five per cent less likely to be assaulted again than if he'd only been arrested.
 
 The most detailed UK study asked the women themselves. In Project Mirabal, Liz Kelly and Nicole Westmarland followed men through perpetrator programmes for a year. In the women's reports, physical and sexual violence fell sharply, while the everyday abuse (belittling, intimidation, controlling behaviour) improved less than the violence did.
 
-So the headline behaviour can stop while the shape underneath stays put. Notice what your no costs: [The cost of "no"](ch:the-cost-of-no) has the price list.
+So the headline behaviour can stop while the shape underneath stays put. That's why it helps to notice what your no costs: [The cost of "no"](ch:the-cost-of-no) has the price list.
 
 ## The before-and-after audit
 
@@ -578,7 +578,7 @@ Real and performed change tend to look different at one, six and twelve months. 
 | **Month 12** | It's boring. The change has stopped being an event. You've stopped noticing because there's nothing to notice. It held through a bad month: a job loss, an illness, Christmas. | They're back at the start, or the cycle has gone around again. "I changed for you and you're still punishing me." They give a new apology, word for word the old one. |
 :::
 
-The month-one counterfeit has Pattern Decoder pages. Promises of a future that never gets built are [future faking](/playbook/future-faking). Sudden sweetness just as you pull away is [relief bait](/playbook/hoovering-relief-bait). "That's all in the past now" is an [accountability reset](/playbook/accountability-reset). And if the whole thing runs on a loop, warm then cold then warm again, that's the [idealise-devalue-discard cycle](/playbook/idealize-devalue-discard-cycle).
+If you want names for the month-one counterfeits, the Pattern Decoder has pages on them. Promises of a future that never gets built are [future faking](/playbook/future-faking). Sudden sweetness just as you pull away is [relief bait](/playbook/hoovering-relief-bait). "That's all in the past now" is an [accountability reset](/playbook/accountability-reset). And if the whole thing runs on a loop, warm then cold then warm again, that's the [idealise-devalue-discard cycle](/playbook/idealize-devalue-discard-cycle).
 
 ::: ask
 Ask yourself: is this change happening when nobody's watching?
@@ -588,11 +588,11 @@ Ask yourself: is this change happening when nobody's watching?
 
 Almost anyone can be on their best behaviour for two weeks. It's called a first date. What's hard to fake is the same change through a bad week, an argument they didn't win, a no they didn't like, and a long stretch where nobody's watching. Those conditions take months to come around.
 
-The test that matters most is the situation that used to set it off. If he controlled the money, notice the month an unexpected bill arrives. If she sulked whenever you saw your friends, notice the weekend away with them.
+So what should you watch for? The situation that used to set it off. That's the test that matters most. If he controlled the money, notice the month an unexpected bill arrives. If she sulked whenever you saw your friends, notice the weekend away with them.
 
 ## Whose project it is
 
-Real change has an owner, and it's them. If you're the one booking their therapy, reminding them of their goals and grading their apologies, the change has become your project, and it will last exactly as long as you keep running it.
+Real change has an owner, and it's them. If you're the one booking their therapy, reminding them of their goals and grading their apologies, the change has become your project, and it will last exactly as long as you keep running it. That's an easy thing to slip into, and a tiring one.
 
 Even if every bit of the change is genuine, you're allowed to decide it came too late for you. Their growth belongs to them, and the invoice never arrives. [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit) calls this "no bill."
 
