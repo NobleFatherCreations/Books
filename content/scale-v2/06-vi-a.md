@@ -143,6 +143,12 @@ Write the two sentences about whatever is on your mind, where only you can reach
 
 Sometimes the first sentence never fills in, however long you wait, because nobody who's left can or will tell you. That's the next chapter: [When you can't ever know](ch:when-you-cant-ever-know).
 
+::: pull
+*Proof is for "what is it", and "what now" is for you.*
+
+*Two questions, two standards, so give each its due.*
+:::
+
 === when-you-cant-ever-know
 title: When you can’t ever know
 question: How do I get closure when I'll never know the truth about what happened?
@@ -271,6 +277,12 @@ Pick the one question you keep reopening. Write *"I don't know, and here's how I
 
 A closed question can still teach you something, as long as you wrote down what you thought before you stopped asking. The next chapter shows how: [Scoring your own past calls](ch:scoring-your-own-past-calls).
 
+::: pull
+*When the truth can't be found, find your own ground.*
+
+*"I don't know, and here's how I'll live" is sound.*
+:::
+
 === scoring-your-own-past-calls
 title: Scoring your own past calls
 question: How do I stop second-guessing myself and find out whether my judgement about people is any good?
@@ -392,6 +404,12 @@ Write your first entry, where only you can reach it: one call about someone you'
 :::
 
 When you read your entries back, look hard at the ones marked 95 or 100. Feeling certain is the thing this book trusts least, for reasons the next chapter sets out: [Certainty is the tell](ch:certainty-is-the-tell).
+
+::: pull
+*Write the call, how sure, and what would prove you wrong.*
+
+*Check back in months, and your track record grows strong.*
+:::
 
 ## Sources
 
@@ -538,6 +556,12 @@ Pick the belief you've grown most certain of in the last six months, about a per
 
 Two of the most popular funnels in this whole subject are "people never change" and "he's changed completely." The next chapter checks both against a calendar: [Can people change?](ch:can-people-change)
 
+::: pull
+*Feeling totally sure is a tell.*
+
+*Slow down, and test it well.*
+:::
+
 ## Sources
 
 - Fischhoff, B., Slovic, P., & Lichtenstein, S. (1977). Knowing with certainty: The appropriateness of extreme confidence. *Journal of Experimental Psychology: Human Perception and Performance*, 3(4), 552–564. https://doi.org/10.1037/0096-1523.3.4.552
@@ -679,6 +703,12 @@ Write one line, where only you can reach it: *If this change were real, what spe
 :::
 
 Sometimes the evidence of change arrives with a stamp on it: "My therapist says I've made huge progress." What a professional opinion can and can't tell you is next: [Weighing an expert](ch:weighing-an-expert).
+
+::: pull
+*Promises are quick, and change is slow.*
+
+*Months of cost, unwatched, is how you'll know.*
+:::
 
 ## Sources
 

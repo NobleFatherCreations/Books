@@ -106,6 +106,12 @@ Draw three columns, in your head or where only you can reach it: in public, in p
 
 Next, who's holding what: [Power changes the meaning](ch:power-changes-the-meaning).
 
+::: pull
+*Same to all? That's just their style.*
+
+*Only to you? Look a little longer, a while.*
+:::
+
 === power-changes-the-meaning
 title: Power changes the meaning
 question: Why does the same comment feel so different coming from my boss, my landlord or my partner?
@@ -242,6 +248,12 @@ Take the sentence that's bothering you. In your head or where only you can reach
 
 Power explains why the same words can weigh more. Difference explains why innocent words can read as hostile at all: [Difference is not malice](ch:difference-is-not-malice).
 
+::: pull
+*The same words weigh more when power is not shared.*
+
+*Ask who can take what, and how much you're spared.*
+:::
+
 ## Sources
 
 - Keltner, D., Gruenfeld, D. H., & Anderson, C. (2003). Power, approach, and inhibition. *Psychological Review*, 110(2), 265–284. https://doi.org/10.1037/0033-295X.110.2.265
@@ -348,6 +360,12 @@ Pick the behaviour of theirs that bothers you most. Write down the rule you assu
 :::
 
 Next, a rulebook with no single author, the kind schools, churches and employers run on: [Institutions weigh differently](ch:institutions-weigh-differently).
+
+::: pull
+*Not every odd habit is a threat or a plot.*
+
+*Some people are just different, and malice they're not.*
+:::
 
 ## Sources
 
@@ -479,6 +497,12 @@ Find the institution's complaints policy online, and the name of whoever regulat
 :::
 
 Couples have two minds, and sometimes both claim to be the injured party: [When you both say you're the victim](ch:when-you-both-say-victim).
+
+::: pull
+*An institution has no single mind.*
+
+*Ask what it rewards and who is left behind.*
+:::
 
 ## Sources
 
@@ -623,6 +647,12 @@ Write the four questions, in your head or where only you can reach it. Answer ea
 :::
 
 If the fear test pointed even partly at you, the honest next step is the mirror, asked properly and in the second person: [Am I the one doing it?](ch:am-i-the-one-doing-it)
+
+::: pull
+*Not who was louder. Who's afraid of whom?*
+
+*Who can say no, and who's shrinking the room?*
+:::
 
 ## Sources
 

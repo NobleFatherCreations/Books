@@ -145,6 +145,12 @@ Take the thing that's bothering you and go down the countdown from ten to one. T
 
 Whether hurt counts if they didn't mean it is the next question: [Intent, impact and the mind-reading trap](ch:intent-impact-and-the-mind-reading-trap).
 
+::: pull
+*Tired, distracted, busy, or sore:*
+
+*check the boring causes before you keep score.*
+:::
+
 === intent-impact-and-the-mind-reading-trap
 title: Intent, impact, and the mind-reading trap
 question: Does it matter what they meant, if what they did hurt me?
@@ -284,6 +290,12 @@ It usually gets shorter, and much harder to argue with. If it now feels *too wea
 
 Motive is one thing people try to read off a face. The other is whether it's lying: [Can you tell when someone is lying?](ch:can-you-tell-when-someone-is-lying)
 
+::: pull
+*You know the impact; the intent's in their head.*
+
+*So say what it did, and leave the mind-reading unsaid.*
+:::
+
 ## Sources
 
 - Freyd, J. J. (1997). Violations of power, adaptive blindness, and betrayal trauma theory. *Feminism & Psychology*, 7(1), 22–32. https://doi.org/10.1177/0959353597071004
@@ -415,6 +427,12 @@ Write down, in a note only you can open, the one thing you suspect someone is ly
 :::
 
 A lot of lies, and a lot more imagined ones, arrive by text. [Reading a text message](ch:reading-a-text-message) is about what a message can and can't tell you.
+
+::: pull
+*Faces won't tell you who's lying, it's true.*
+
+*Check the details you can check, then you'll know what to do.*
+:::
 
 ## Sources
 
@@ -591,6 +609,12 @@ Before you reply, write the three readings, in your head or in a note only you c
 :::
 
 A crop can make a message mean almost anything: [Screenshots and what they leave out](ch:screenshots-and-what-they-leave-out).
+
+::: pull
+*A text has no face, no voice, no tone.*
+
+*So don't fill the gap with a worst guess alone.*
+:::
 
 ## Sources
 

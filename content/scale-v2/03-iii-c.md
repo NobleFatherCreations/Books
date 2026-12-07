@@ -153,6 +153,12 @@ Next time a memory dispute comes up, write it down the same day, somewhere only 
 
 A record is the best answer to a memory fight, until it comes with the edges cut off. That's the next chapter: [Screenshots and what they leave out](ch:screenshots-and-what-they-leave-out).
 
+::: pull
+*Two honest memories can differ, that's so.*
+
+*The pattern is whose way the corrections always go.*
+:::
+
 ## Sources
 
 - Bartlett, F. C. (1932). *Remembering: A Study in Experimental and Social Psychology*. Cambridge University Press. https://doi.org/10.1017/CBO9780511759185
@@ -288,6 +294,12 @@ Take the last screenshot someone sent you about another person. In your head or 
 :::
 
 Most of what you hear about people doesn't even come with pixels: [Secondhand accounts](ch:secondhand-accounts).
+
+::: pull
+*A screenshot proves what's inside the frame.*
+
+*Not before, not after, not why it came.*
+:::
 
 ## Sources
 
@@ -439,6 +451,12 @@ Before you react, ask one question: "Did you see that yourself?" If not, ask who
 
 Stories about strangers arrive as clips, picked by a machine: [Judging strangers through screens](ch:judging-strangers-through-screens).
 
+::: pull
+*A story passed on gets shorter and bends.*
+
+*Ask who saw it, and what happened before it ends.*
+:::
+
 ## Sources
 
 - Bartlett, F. C. (1932). *Remembering: A Study in Experimental and Social Psychology*. Cambridge University Press. https://doi.org/10.1017/CBO9780511759185
@@ -559,6 +577,12 @@ Next time a clip about a stranger makes you want to comment, share or forward it
 :::
 
 That's the end of the evidence. The next movement is about tests that tell people apart, and its first page is a gate rather than a test. [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) comes before every one of them.
+
+::: pull
+*A clip is a few chosen seconds, not the whole day.*
+
+*Ask what's outside it before you have your say.*
+:::
 
 ## Sources
 

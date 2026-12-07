@@ -1032,7 +1032,7 @@ def core_doc(*, title, desc, url, ld, main, part, kind, quiet=False, robots=None
     kb = 0
     for _ in range(4):
         out = page.replace(KB_MARK, str(kb))
-        n = round(len(out.encode()) / 1024)
+        n = int(len(out.encode()) / 1024 + 0.5)
         if n == kb:
             break
         kb = n

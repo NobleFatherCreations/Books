@@ -163,6 +163,12 @@ To talk to someone, contact the domestic abuse service where you live. [Find hel
 
 If there is danger, go to [When weighing stops](ch:when-weighing-stops). If every line of the gate was clear, the first test is [The naming test](ch:the-naming-test). A clear gate doesn't mean you're safe; if anything else worries you, stop.
 
+::: pull
+*If there's been violence or threat, don't test.*
+
+*Get safe first, and plan with help that knows best.*
+:::
+
 ## Sources
 
 - Campbell, J. C., Webster, D., Koziol-McLain, J., Block, C., Campbell, D., Curry, M. A., Gary, F., Glass, N., McFarlane, J., Sachs, C., Sharps, P., Ulrich, Y., Wilt, S. A., Manganello, J., Xu, X., Schollenberger, J., Frye, V., & Laughon, K. (2003). Risk factors for femicide in abusive relationships: Results from a multisite case control study. *American Journal of Public Health*, 93(7), 1089–1097. https://doi.org/10.2105/ajph.93.7.1089
@@ -316,6 +322,12 @@ Write the sentence first, in a note only you can open: act, then effect, under 3
 
 An apology is good, and also not the end of the test, because apologies have forgeries: [Repair, and apology's counterfeit](ch:repair-and-apologys-counterfeit).
 
+::: pull
+*Say what they did and how it landed on you,*
+
+*then stop, and notice what they do.*
+:::
+
 ## Sources
 
 - Freyd, J. J. (1997). Violations of power, adaptive blindness, and betrayal trauma theory. *Feminism & Psychology*, 7(1), 22–32. https://doi.org/10.1177/0959353597071004
@@ -449,6 +461,12 @@ Note the date and one sentence, in a note only you can open: *what specifically 
 
 Next, what happens after you refuse something: [The cost of "no"](ch:the-cost-of-no).
 
+::: pull
+*A real apology names it and asks nothing back,*
+
+*then the change holds, week after week, on track.*
+:::
+
 ## Sources
 
 - Lewicki, R. J., Polin, B., & Lount, R. B. (2016). An exploration of the structure of effective apologies. *Negotiation and Conflict Management Research*, 9(2), 177–196. https://doi.org/10.34891/9awp-8644
@@ -569,3 +587,10 @@ If the gate was clear, pick one trivial no and say it once, with no reasons atta
 :::
 
 A price that only you pay, and only when nobody is watching, is its own kind of evidence: [Is it you, or is it everyone?](ch:is-it-you-or-is-it-everyone)
+
+::: pull
+*With most people a no costs little, then it's gone.*
+
+*With control, the price keeps lasting on and on.*
+:::
+

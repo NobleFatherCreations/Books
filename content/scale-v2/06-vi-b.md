@@ -138,6 +138,12 @@ Take one professional opinion that's been sitting on you. Write the six question
 
 Sometimes you're the one being treated as the expert: a friend at your kitchen table, asking what you think. That's the next chapter: [Helping someone else weigh](ch:helping-someone-else-weigh).
 
+::: pull
+*A verdict is only as wide as the view.*
+
+*Ask what they saw, and who they saw, too.*
+:::
+
 ## Sources
 
 - Battered Women's Support Services. (2024, April 6). *Couples counselling is not the answer if your partner is abusive*. https://www.bwss.org/couples_counselling/
@@ -310,6 +316,12 @@ Think of one person who's brought you a situation lately. Send them one line, or
 
 Sometimes the friend at the table is you, a year after leaving, wondering why your alarm now goes off at everything. That's the next chapter: [Weighing after you've left](ch:weighing-after-youve-left).
 
+::: pull
+*Ask, don't tell, when you help a friend weigh.*
+
+*"What do you want?" keeps the door open all the way.*
+:::
+
 === weighing-after-youve-left
 title: Weighing after you’ve left
 question: I left a controlling relationship and now I see red flags everywhere. How do I trust my own judgement again?
@@ -443,6 +455,12 @@ Open a note on your phone, somewhere only you can open it, and title it "Alarms.
 
 Sometimes the alarm isn't miscalibrated at all. If what's setting it off is violence, a threat or fear for your safety, the next chapter is the one that applies: [When weighing stops](ch:when-weighing-stops).
 
+::: pull
+*Your alarm still rings for the room you left.*
+
+*Don't switch it off; just check each ring, and rest.*
+:::
+
 === when-weighing-stops
 title: When weighing stops
 question: When should I stop trying to work out what's happening and just get safe?
@@ -566,6 +584,12 @@ If you have left, or are getting ready to, [A safety plan for after you've left]
 In danger, call your local emergency number. To talk to someone, contact the domestic abuse service where you live: [Find help](/longafter/find-help) shows where to look. You don't need to be sure, and you don't need to have decided anything.
 
 If you're safe, and reading on, the next chapter is about telling people when your view of someone has changed: [Changing your mind out loud](ch:changing-your-mind-out-loud).
+
+::: pull
+*If there's danger, stop weighing and get safe.*
+
+*No proof is needed, and no need to wait.*
+:::
 
 ## Sources
 
@@ -701,6 +725,12 @@ Think of one verdict you've told people and no longer hold, or one warning someo
 
 Being able to say "I was wrong" in public is what makes the last skill in this book affordable: trusting people without needing to be right the first time. [Trust as a skill you rebuild](ch:trust-as-a-skill-you-rebuild).
 
+::: pull
+*Say what you said and what you think now, and keep it brief.*
+
+*No reply needed; it's a plain relief.*
+:::
+
 === trust-as-a-skill-you-rebuild
 title: Trust as a skill you rebuild
 question: If I can never be certain about anyone, how am I supposed to trust people again?
@@ -823,3 +853,10 @@ Pick one person you'd like to trust a little more. Choose one step you can affor
 :::
 
 For the difficult days, the method fits on one screen in [The 60-second weigh](ch:the-60-second-weigh), and every tool in this book sits on [The kit](ch:field-card). Keep the card on your phone, if no one else checks it.
+
+::: pull
+*Small trust you can lose, then see how it goes.*
+
+*Climb if it holds, and step back if it shows.*
+:::
+

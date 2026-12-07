@@ -124,6 +124,12 @@ Take the thing you're most sure about this week and write it, in a note only you
 
 Your four lines are about one moment. One moment rarely settles anything about a person, and [One thing is not a pattern](ch:one-thing-is-not-a-pattern) shows how to tell when you've got more than one.
 
+::: pull
+*Record, observe, infer, feel: four rungs on the stair.*
+
+*Know which one you're on before you declare.*
+:::
+
 === one-thing-is-not-a-pattern
 title: One thing is not a pattern
 question: Is this a one-off, or is it a pattern?
@@ -229,6 +235,12 @@ Take your current concern and fill in the four blanks in a note only you can ope
 :::
 
 Once you suspect someone, the evidence starts arriving on its own. [The file that builds itself](ch:the-file-that-builds-itself) shows how.
+
+::: pull
+*A single act can fit a dozen tales.*
+
+*A pattern needs four answers, and the fourth one tells.*
+:::
 
 ## Sources
 
@@ -359,6 +371,12 @@ Open a note only you can open, with two columns, Against and For. For seven days
 
 A two-column file tells you what happened. It doesn't tell you why. For any single thing that bothers you, the next step is to come up with more than one explanation for it, and [The discipline of three explanations](ch:the-discipline-of-three-explanations) is the drill.
 
+::: pull
+*A file that keeps only the bad is not a case.*
+
+*Put the kind things in too, or it's just a chase.*
+:::
+
 ## Sources
 
 - Lord, C. G., Ross, L., & Lepper, M. R. (1979). Biased assimilation and attitude polarization: The effects of prior theories on subsequently considered evidence. *Journal of Personality and Social Psychology*, 37(11), 2098–2109. https://doi.org/10.1037/0022-3514.37.11.2098
@@ -485,6 +503,12 @@ Pick one thing someone did this week that bothered you. Set a timer for ninety s
 :::
 
 Run honestly, and when you aren't afraid of them, the neutral explanation often wins, and it's usually something dull. [The boring explanations](ch:the-boring-explanations) counts down the most common ones.
+
+::: pull
+*Write one hostile, one neutral, one about you.*
+
+*Then ask what you could see that would tell which is true.*
+:::
 
 ## Sources
 

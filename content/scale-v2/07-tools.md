@@ -56,6 +56,12 @@ Then write the call down, privately, with a date, before you know how it ends, s
 
 If someone hands you this page to prove you're overreacting, that's [rule two](ch:this-book-in-the-wrong-hands). Close it.
 
+::: pull
+*Danger first, then weigh the rest.*
+
+*A minute of method will serve you best.*
+:::
+
 === field-card
 title: The kit
 question: What are the book's tools, and which one do I need right now?

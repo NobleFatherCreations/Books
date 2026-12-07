@@ -134,6 +134,12 @@ Pick one real thing you'd like slower: a weekend, a label, a nightly call. Write
 
 Someone new comes with no history, which is why you watch the brake. Your family comes with all of it: [Weighing your own family](ch:weighing-family).
 
+::: pull
+*Too early for a record, so weigh the pace.*
+
+*Slow it down and see what takes its place.*
+:::
+
 ## Sources
 
 - Hall, J. A. (2019). How many hours does it take to make a friend? *Journal of Social and Personal Relationships*, 36(4), 1278–1296. https://doi.org/10.1177/0265407518761225
@@ -290,6 +296,12 @@ Choose one small no you'll say: leaving at nine, skipping one event, not discuss
 
 Family holds your history. A boss holds your rent, and the weighing changes when someone can take your income away: [Weighing a boss](ch:weighing-a-boss).
 
+::: pull
+*Difficult costs you an evening. Controlling costs you you.*
+
+*Weigh what's taken, and that will see you through.*
+:::
+
 === weighing-a-boss
 title: Weighing a boss
 question: Is my boss just bad at managing, or is this something worse?
@@ -406,6 +418,12 @@ Score your manager on the six lines, 1 to 5, with one dated example each. Skip a
 :::
 
 A boss pays you, so the power is easy to see. A friend doesn't, which makes their ledger harder to read: [Weighing a friend](ch:weighing-a-friend).
+
+::: pull
+*A bad boss is bad at the job; a toxic one is good at control.*
+
+*Watch what it costs you to speak, and who pays the toll.*
+:::
 
 ## Sources
 
@@ -552,6 +570,12 @@ Draw the ledger on one page: two columns, two seasons, three entries in each box
 
 One friend is a ledger. A whole group is harder to read, because it can make leaving cost you everyone at once: [Weighing a group](ch:weighing-a-group).
 
+::: pull
+*A friend can lean on you through a storm.*
+
+*A ledger that never tips back isn't the norm.*
+:::
+
 === weighing-a-group
 title: Weighing a group
 question: Is this group a healthy community, or is it something more controlling?
@@ -695,6 +719,12 @@ Write two short lists, in your head or where only you can reach them: what the g
 :::
 
 You've now weighed partners, strangers, family, bosses, friends and groups. One person has been at every one of those tables, and the next part of the book turns the instrument on them: [Am I the one doing it?](ch:am-i-the-one-doing-it)
+
+::: pull
+*Month one gave you welcome; now it asks for more.*
+
+*Compare the two, and look at what's in store.*
+:::
 
 ## Sources
 

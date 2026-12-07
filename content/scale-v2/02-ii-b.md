@@ -121,6 +121,12 @@ Say the sentence underneath the case out loud, in whatever form is true. *I lost
 
 None of this makes what happened smaller. The harm can be entirely real and the analysis can still be doing a second job. A revelation does one more strange thing to the past: it rewrites every memory overnight. [The retrospective rewrite](ch:the-retrospective-rewrite) shows how to check which rewrites were right.
 
+::: pull
+*Analysis feels busy, and grief feels slow,*
+
+*so the mind swaps one for the other, and won't let go.*
+:::
+
 ## Sources
 
 - Stroebe, M., & Schut, H. (1999). The dual process model of coping with bereavement: Rationale and description. *Death Studies*, 23(3), 197–224. https://doi.org/10.1080/074811899201046
@@ -241,6 +247,12 @@ Open your camera roll and pick three photos from the years in question: single m
 :::
 
 Where you're heading sounds like this: *That person did real harm, and that Tuesday was genuinely good.* If the rewriting mostly happens in the small hours, the problem may be the hour as much as the album, and [The state you're judging from](ch:the-state-youre-judging-from) is the checklist for that.
+
+::: pull
+*A betrayal doesn't make every memory a lie.*
+
+*Sort what you now know from what you can't verify.*
+:::
 
 === the-state-youre-judging-from
 title: The state you’re judging from
@@ -365,6 +377,12 @@ Set a phone reminder for 11pm that says "Lights out." When it goes off, anything
 
 The checklist tells you when the instrument is off. For some people it was never set right in the first place, because they never saw a healthy relationship up close. If that's you, [The reference sample](ch:the-reference-sample) gives you one to measure against.
 
+::: pull
+*Tired, hungry, scared or alone,*
+
+*wait to judge until you're out of that zone.*
+:::
+
 ## Sources
 
 - MacCormack, J. K., & Lindquist, K. A. (2019). Feeling hangry? When hunger is conceptualized as emotion. *Emotion*, 19(2), 301–319. https://doi.org/10.1037/emo0000422
@@ -480,6 +498,12 @@ Ask two or three people whose relationships you think are decent: "How often do 
 :::
 
 That's the end of the instrument. You now know where your alarm was tuned, what bends it, and what to check it against. Next we look at what it's measuring, starting with what counts as evidence at all, in [What is evidence](ch:what-is-evidence).
+
+::: pull
+*Healthy doesn't mean no fight:*
+
+*it means you name it, repair it, and no is alright.*
+:::
 
 ## Sources
 

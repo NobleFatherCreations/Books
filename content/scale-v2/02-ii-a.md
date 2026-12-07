@@ -114,6 +114,12 @@ When the alarm goes off, note three words before you do anything else, in your h
 
 Knowing where the alarm came from tells you whose voice it's using. It doesn't tell you whether there's smoke in this room right now, and for that you need [The gut: sensor or smoke alarm](ch:the-gut-sensor-or-smoke-alarm).
 
+::: pull
+*Your alarm was tuned in a room long ago,*
+
+*so ask whose voice it hears, and what you know.*
+:::
+
 ## Sources
 
 - American Psychiatric Association (2013). *Diagnostic and Statistical Manual of Mental Disorders* (5th ed.). American Psychiatric Publishing. (Hypervigilance is listed under PTSD criterion E.)
@@ -237,6 +243,12 @@ Set a ten-minute timer and write only what a camera would have recorded, includi
 
 Sometimes ten minutes gives you neither specifics nor quiet, only a loop of what-ifs that every answer feeds. That's often not your gut at all, and [Gut feeling or anxiety](ch:gut-feeling-or-anxiety) shows how to tell.
 
+::: pull
+*Gut is the first look, never the final say.*
+
+*If it can't name the details, hold the verdict away.*
+:::
+
 ## Sources
 
 - Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. *American Psychologist*, 64(6), 515–526. https://doi.org/10.1037/a0016755
@@ -352,6 +364,12 @@ Next time the feeling hits, name the one fact that would settle it, in your head
 :::
 
 Sometimes the doubt doesn't start inside you at all. Somebody else hands it to you, in three words, and [When people say you're overreacting](ch:when-people-say-youre-overreacting) is how you check whether they're right.
+
+::: pull
+*A gut feeling points, and settles when you know.*
+
+*Anxiety loops and keeps asking, "Are you sure though?"*
+:::
 
 ## Sources
 
@@ -507,6 +525,12 @@ Take the last time someone said you were overreacting. Write three lines, kept w
 
 Even with both rulers in hand, your brain leans on the measurement. Everyone's does, in the same predictable ways, and those defaults are mapped in [The biases in everyone](ch:the-biases-in-everyone).
 
+::: pull
+*Size the event, then size your reaction.*
+
+*If they match, there's no overreaction.*
+:::
+
 === the-biases-in-everyone
 title: The biases in everyone
 question: What biases affect how I judge people, and how do I check for them?
@@ -657,6 +681,12 @@ Pick one judgement you made about someone this week. Run it past two cards from 
 :::
 
 Biases bend a judgement. Sometimes the whole investigation exists for a different reason, which is to keep a loss at arm's length, and that's [Grief in the costume of analysis](ch:grief-in-the-costume-of-analysis).
+
+::: pull
+*Everyone's mind takes shortcuts to judge.*
+
+*Know your own before you hold a grudge.*
+:::
 
 ## Sources
 

@@ -89,6 +89,12 @@ Asking is a decent sign, though it isn't proof either way. What helps is an hone
 
 Read [The 60-second weigh](ch:the-60-second-weigh), the whole method on one screen, then screenshot [the kit](ch:field-card). It has the nine tools on one page, and you look one up by what's happening to you. If you'd like to know what this book will and won't do first, read [How to use this book](ch:how-to-use-this-book).
 
+::: pull
+*Start with the person on your mind.*
+
+*Read their three chapters in order, and you'll find.*
+:::
+
 === how-to-use-this-book
 title: How to use this book
 question: What is The Weighing, and what won't it do?
