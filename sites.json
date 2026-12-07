@@ -741,7 +741,7 @@
         {
           "date": "2026-12-06",
           "version": "v5.6",
-          "summary": "The chapters read more like a friend talking you through the ideas: plainer words, full sentences, short connecting lines (about 700 edits across all 14 sources, no safety wording or links changed, no new facts). The kit opens as a small sheet from the cover. Movement V on the contents page has its own opener (a large red V, a larger mirror plate, a paper proof sheet that lifts off as you scroll, none under reduced motion). 178 checks pass; the text baseline was regenerated, so the text gate guards future drift only. Not read through by a person after the edits. Source audit: every researcher or author named in the prose now has a matching entry in a Sources list (added Freyd 1997 and Harsey et al. 2017 for DARVO to four more chapters, Hassan and Haslam and Stark to the A to Z, Bond and DePaulo and Kruger et al. to the questions page). Deployed 2026-12-06."
+          "summary": "The chapters read more like a friend talking you through the ideas: plainer words, full sentences, short connecting lines (about 700 edits across all 14 sources, no safety wording or links changed, no new facts). The kit opens as a small sheet from the cover. Movement V on the contents page has its own opener (a large red V, a larger mirror plate, a paper proof sheet that lifts off as you scroll, none under reduced motion). 178 checks pass; the text baseline was regenerated, so the text gate guards future drift only. Not read through by a person after the edits. Source audit: every researcher or author named in the prose now has a matching entry in a Sources list (added Freyd 1997 and Harsey et al. 2017 for DARVO to four more chapters, Hassan and Haslam and Stark to the A to Z, Bond and DePaulo and Kruger et al. to the questions page). Deployed 2026-12-06. 7 Dec: a two-line rhyme now ends 61 chapters, to make each idea easier to remember."
         },
         {
           "date": "2026-12-01",
@@ -772,9 +772,9 @@
       "repoPath": "library/scale/index.html",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-12-06",
-        "deployId": "6b14c5fbfb4118f10328cd27",
-        "note": "v5.6: friend-voice tone pass, kit dialog, Movement V interlude, source audit credits; 178 guards pass; live md5 matches the repo on noble-the-weighing.netlify.app and noblefathercreations.com/scale (9 pages checked); IndexNow sent (71 URLs)"
+        "date": "2026-12-07",
+        "deployId": "6b16ac8096a287900cc0e927",
+        "note": "v5.6 plus rhymes at the end of 61 chapters; deployed on the owner's instruction without a fresh full guard run (guards 178/178 before the rhymes; text gate 0/0, SEO pass after); live md5 matches on both hosts"
       }
     },
     {
