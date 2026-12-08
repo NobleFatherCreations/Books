@@ -107,7 +107,7 @@ And I won't.
 
 The people who need this most have the least. Their money's controlled. Their time isn't theirs. Somebody checks their phone. You don't put a paywall between a person and the way out, and you don't make them sign up to get their own mind back.
 
-So there's no price, no login, no email list, no ads and nothing tracking you. The books, the Decoder and the videos are open to anyone, for good.
+So there's no price, no login, no email list, no ads and nothing that tracks you personally: visits are only counted, anonymously, with no cookies. The books, the Decoder and the videos are open to anyone, for good.
 
 (There's a tip link somewhere on this site with my Venmo and Cash App, if something here helped and you want to say thanks. I honestly couldn't tell you where it is. Spirit's teaching me to let myself receive. Still working on it.)
 

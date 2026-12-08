@@ -80,7 +80,7 @@ def llms(sites):
     for b in BOOKS_WITH_PAGES:
         if b in JS_BOOKS:
             jb_h = S.read(S.ROOT / "library" / b / "index.html")
-            desc = re.search(r'<meta name="description" content="([^"]*)"', jb_h).group(1)
+            desc = jb.BOOKS[b].get("summary") or re.search(r'<meta name="description" content="([^"]*)"', jb_h).group(1)
         else:
             desc = importlib.import_module(f"build_{b}").BOOK["description"]
         cont = f"{S.DOMAIN}/{b}/contents" if b != "faith" else f"{S.DOMAIN}/faith"

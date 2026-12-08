@@ -322,7 +322,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 
 ### Homepage (hub) — live matches repo (v19, 8 Dec check)
 - Live check 8 Dec: MATCH 0/1; Netlify 2026-11-23 `6b03e3e761`; cover = MATCH (live = HEAD)
-- [ ] Privacy wording ("nothing tracking you") vs beacon; `llms.txt` repeated-tagline lines for 6 books.
+- [x] Privacy wording ("nothing tracking you") vs beacon; `llms.txt` repeated-tagline lines for 6 books. Fixed 8 Dec in the repo, not deployed: the about text (homepage and /about) now says "nothing that tracks you personally: visits are only counted, anonymously, with no cookies", and `llms.txt` takes each one-page book's summary instead of its repeated meta description. `llms.txt` also picks up the chapter summaries of the books built today, so deploy the homepage after those books. og.png kept (no browser to redraw it); fonts reused (no fontTools).
 - [ ] `scripts/verify-hub.mjs` still encodes the old layout.
 - Deploys only on your words "deploy the homepage".
 
