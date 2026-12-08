@@ -68,7 +68,7 @@ seals and music go last.** One release round per book (a–f above), definition 
   4. [x] The Fracture (v6 → v6.1 built 8 Dec, not deployed)
   5. [x] Playground Protectors (v6 → v6.1 built 8 Dec, not deployed; owner items open below)
   6. [x] The Sovereign Divine Feminine (v6 → v6.1 built 8 Dec, not deployed; owner items open below)
-  7. [ ] The Festie Codex (v15; credits AMBER)
+  7. [x] The Festie Codex (v15 → v15.1 built 8 Dec, not deployed; owner items open below)
 - **Tier C: mature books behind live**
   8. [ ] The Sacred Divide (v6; credits RED)
   9. [ ] The Festie Bible (v11; credits RED)
@@ -260,11 +260,12 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 
 ### The Festie Codex
 - Live check 8 Dec: MATCH 0/66; Netlify 2026-11-23 `6b03b71fcb`; cover = MATCH (live = HEAD)
-- [ ] Credits: 14 Tier A (several partly credited), 22 Tier B [credit audit].
+- [x] Credits: 14 Tier A (several partly credited), 22 Tier B [credit audit]. 8 Dec, v15.1 built (not deployed): inline in the Tapers' Sections (halo effect, FAE, moral licensing, post-traumatic growth) + a 25-entry "Terms the book borrows" list in A Note on Methodology. Concern trolling and orbiting left uncredited (origin not confirmed; "orbiting" uses are literal). PLUR credited as "usually traced to Frankie Bones" [YOU: check the wording you want].
+- [x] Readability: 8 Dec split 390 paragraphs over 90 words at sentence breaks; 37 single long sentences remain.
 - [ ] 14 MB — make a light/offline version.
 - [ ] Decorative gate text read badly by screen readers; help line on the gate.
 - [ ] Music starts only on first tap.
-- [ ] Licence/contact; harm-reduction check; cite researchers accurately.
+- [~] Licence/contact: licence already on; 8 Dec added corrections email. Still open: harm-reduction check; cite researchers accurately (the author's confession itself flags Tapers' claims that are his observations, not the thinkers' findings).
 
 ### The Pattern Decoder — live v22 (6 Dec), repo v23 built 8 Dec
 - Live check 8 Dec: DRIFT 493/493; Netlify 2026-12-06 `6b14b86c5e`; cover = live = 2026-12-06 47384eeaa "Decoder v22: a person named on every credit, 'Name given by the Patter" — 6 later commit(s) on HEAD changed it

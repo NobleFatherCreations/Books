@@ -503,8 +503,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v15",
+      "version": "v15.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v15.1",
+          "summary": "Built, not deployed: Tapers' Sections credit Thorndike, Ross, Monin and Miller, Tedeschi and Calhoun; A Note on Methodology lists 25 borrowed terms and who first named them; corrections address on the copyright page; 390 paragraphs over 90 words split at sentence breaks."
+        },
         {
           "date": "2026-11-08",
           "version": "v15",
