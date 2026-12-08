@@ -1,6 +1,6 @@
 # MASTER FIX FILE — Noble Father Creations
 
-**The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08, after all 18 GitHub
+**The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
 branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live page was byte-checked.
 
 ## Why the data kept going stale (what was found on 8 Dec)
@@ -35,19 +35,37 @@ branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live pag
 
 ## THE PLAN (in order)
 
-**Step 1 — GitHub housekeeping (needs your yes; 5 minutes)**
-- [ ] [YOU] Make one permanent branch the default (recommended: create `main` from `claude/hopeful-brahmagupta-yzhqr6`, set it as default in GitHub → Settings → Branches). Then every new session starts from up-to-date work.
-- [ ] [YOU] Delete the 18 old `claude/*` branches on GitHub. All their commits are now in this branch; nothing is lost. I can do this on your word.
-- [ ] From then on: each session merges its branch back into `main` before it ends (step 5 above).
+**Step 1 — GitHub and registry housekeeping**
+- [x] 2026-12-08 All 18 Books branches merged; `main` created on GitHub from the merged work (this also revives sessions that were based on the deleted `main`).
+- [ ] [YOU] **Set `main` as the default branch** (GitHub → NobleFatherCreations/Books → Settings → General → Default branch → switch to `main`). Sessions can't change repo settings (proxy refuses). Until then, start each new session by asking it to use `main`.
+- [ ] Do **not** delete old branches (sessions based on them can't reopen — the screenshot of 8 Dec).
+- [ ] [YOU] Archive the Wookbook and Castings repos on GitHub (Settings → Archive). Both are superseded by Books; Castings is byte-identical to `workshop/casting/`. Their leftover work is listed in `docs/handoff-2026-12-08/01-BRANCH-AND-REPO-AUDIT.md`.
+- [ ] [YOU] **Noble Codex source is in no repo** (rosepantheon, noble-codex-hub; branch never pushed). Create a repo for it (or say "put it in Books under other/") before that session's container is gone.
+- [ ] Add the unregistered Netlify sites to `sites.json` (rosepantheon, noble-codex-hub, fractal2-corporate, noble-nfc-guide as the /nfc backend) and back-fill missing deploy ids from `status/netlify-current.json`.
+- [ ] Review `archive/from-wookbook-main-2026-10-27/` (96 files that never reached Books): keep the verify scripts and Codex packets if useful, else leave archived.
 
 **Step 2 — Ship what is already fixed (one round, sites named by you)**
 Each is rebuild → quick check → deploy → `record-deploy.py`. Sizes are small; most are a menu-count change.
-- [ ] Pattern Decoder v23: credits (live) + deeper pages, routes, share cards, llms links (built 8 Dec). Run its suite first (`node scripts/decoder-verify.js`).
+- [ ] Pattern Decoder v23: credits (live) + the 23 Nov deeper pages, routes, share cards and llms links that the 6 Dec deploy silently replaced (built 8 Dec). Run `node scripts/decoder-verify.js instruments/playbook/site/index.html` (expect 107/107), then `make-decoder-cards.js` + rebuild per `docs/DECODER-V21-PLAN.md`.
 - [ ] The 310→335 group: Silence, Repair, At Will, Slow Take, Sacred Divide, Festie Bible (all pages differ live; repo is current).
 - [ ] The 349/25→335/34 group: Root, Listening Room, Portals, Seals, NFC guide (NFC also restores the missing beacon).
 - [ ] Loop (48 of 49 pages differ) and Fractal (20 of 56 differ): read the diff first. Unknown what is waiting.
 - [ ] `/fractal/entertainment` is DOWN (404): decide redeploy or remove from `sites.json`.
 - Already MATCH, no deploy needed: Homepage, Weighing, Long After, Feminine, Children, Festie Codex (wook), Fracture, Casting.
+
+
+**Built but never deployed (decide each: ship, park, or drop)**
+- [ ] Fractal² Entertainment (`library/fractal2/site/fractal2/entertainment`, built 10–13 Nov) — replaces the 404ing `/fractal/entertainment`.
+- [ ] Fractal² intro: live at fractal-entertainment.netlify.app/fractal2 (v14), but the `noblefathercreations.com/fractal2` proxy is not wired.
+- [ ] Fractal² Corporate chains: live only at fractal2-corporate.netlify.app (not on the domain).
+- [ ] Fractal² composites v3 (The Paper Child, The Calling Trap, Five machines one school): drafts for your review, not built.
+- [ ] Fractal² film plates (owner's custom plates, 16 Nov): not wired in.
+- [ ] "Why I Wrote This" draft (13 Nov), Fractal² mission statement drafts 1–2: for your review.
+- [ ] Old superseded candidates in `library/_undeployed/` (Sacred Divide v4/v5 candidates, offline edition) and `instruments/playbook/_undeployed/v15`: safe to leave; never deploy them.
+
+**Blocked questions other sessions left you**
+- [ ] [YOU] Does Discreet mode change the tab title to "Reading"? (MCP and skills setup, 23 Nov)
+- [ ] [YOU] Resume the Fractal² Universal rebuild? (13 Nov)
 
 **Step 3 — Credits (from the 6 Dec credit audit, `docs/CREDIT-AUDIT-REPORT.md`)**
 - [ ] Fractal, Fractal² and Sacred Divide templates read the Decoder's credit register (`content/decoder-v20/attributions.tsv`), giving one Source line per tactic. Clears most gaps in one change.
@@ -82,6 +100,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 ## By site
 
 ### The Weighing — live, v5.6 + rhymes
+- Live check 8 Dec: MATCH 0/73; Netlify 2026-12-07 `6b16ac8096`; cover = MATCH (live = HEAD)
 - [ ] Credits: 2 Tier A terms not credited where used, 6 Tier B to credit once [credit audit].
 - [ ] Nobody has read the 7 Dec tone edits or the 61 rhymes yet — owner read pending.
 - [ ] Test on real Safari / real phone.
@@ -95,42 +114,49 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Meta description and `llms.txt` line repeat the tagline.
 
 ### The Long After
+- Live check 8 Dec: MATCH 0/102; Netlify 2026-11-23 `6b0461fd63`; cover = MATCH (live = HEAD)
 - [ ] Credits: "coercive control" without Evan Stark [credit audit].
 - [ ] Wisconsin legal wording to review [FG].
 - [ ] Where records are stored, stalking after leaving, children as messengers — add short notes [FG].
 - [ ] Sources/credits check.
 
 ### The Silence
+- Live check 8 Dec: DRIFT 48/48; Netlify 2026-11-21 `6b020540d5`; cover = live = 2026-11-21 1269ada6e "Book pages: new covers, full seal menu everywhere, no-analytics line r" — 1 later commit(s) on HEAD changed it
 - [ ] Credits: "coercive control" without Evan Stark [credit audit].
 - [ ] Live says 310 tactics [REDEPLOY]. Meta description repeats tagline.
 - [ ] Sources for the male-victim statistics; route to 1in6 / MaleSurvivor; add comparison with women's experiences [FG].
 - [ ] Licence line, contact email, corrections, professionals link, help line.
 
 ### The Repair
+- Live check 8 Dec: DRIFT 50/50; Netlify 2026-11-21 `6b0205404c`; cover = live = 2026-11-21 1269ada6e "Book pages: new covers, full seal menu everywhere, no-analytics line r" — 1 later commit(s) on HEAD changed it
 - [ ] Credits: "coercive control" without Evan Stark; 1 Tier B [credit audit].
 - [ ] Live says 310 [REDEPLOY]. Meta description repeats tagline.
 - [ ] Add a danger line and 988; no advice that involves contacting the person you harmed; certified-program line; WACDVIP reference [FG].
 - [ ] Sources list.
 
 ### At Will
+- Live check 8 Dec: DRIFT 49/49; Netlify 2026-11-21 `6b0205409e`; cover = live = 2026-11-21 1269ada6e "Book pages: new covers, full seal menu everywhere, no-analytics line r" — 1 later commit(s) on HEAD changed it
 - [ ] Credits: "coercive control" without Evan Stark; 1 Tier B [credit audit].
 - [ ] Live says 310 [REDEPLOY]. Meta repeats tagline.
 - [ ] Danger routing; reading grade 9; "ask a lawyer" wording; warning about documenting on work devices [FG].
 - [ ] Sources list.
 
 ### The Slow Take
+- Live check 8 Dec: DRIFT 47/47; Netlify 2026-11-21 `6b02055655`; cover = live = 2026-11-21 1269ada6e "Book pages: new covers, full seal menu everywhere, no-analytics line r" — 1 later commit(s) on HEAD changed it
 - [ ] Credits: clean on Tier A; 2 Tier B to credit once [credit audit].
 - [ ] Live says 310 [REDEPLOY]. Meta repeats tagline.
 - [ ] APS/ADRC routing; reading grade 9; autonomy wording; large-print option [FG].
 - [ ] Sources list.
 
 ### The Loop
+- Live check 8 Dec: DRIFT 48/49; Netlify 2026-11-21 `6b020556dd`; cover = MATCH (live = HEAD)
 - [ ] Credits: 3 Tier A, 7 Tier B [credit audit].
 - [ ] Meta repeats tagline.
 - [ ] Sextortion routing (Take It Down, CCRI); source the algorithm and mental-health claims; teen reading level [FG].
 - [ ] Licence line. Must keep refusing gamification/tracking.
 
 ### The Fracture
+- Live check 8 Dec: MATCH 0/15; Netlify 2026-11-23 `6b03b74224`; cover = MATCH (live = HEAD)
 - [ ] Credits: 6 Tier A, 14 Tier B [credit audit].
 - [ ] ~89k words of real-world claims need a sourcing pass.
 - [ ] Decide political tone.
@@ -138,6 +164,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] No living people in titles or summaries.
 
 ### The Fractal and Fractal²
+- Live check 8 Dec: DRIFT 20/56; Netlify 2026-11-23 `6b03b7368c`; cover = MATCH (live = HEAD)
 - [ ] Credits: Fractal 46 Tier A / 33 Tier B; Fractal² 39 / 23. Fix through the template reading `attributions.tsv` [credit audit].
 - [ ] 26 sector pages have swapped definitions.
 - [ ] 30 vs 26 sectors and 2,700 vs 2,340 examples disagree.
@@ -147,17 +174,20 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Fractal² v6 vs v5 decision and real-phone test.
 
 ### The Sacred Divide
+- Live check 8 Dec: DRIFT 35/35; Netlify 2026-11-09 `6af11c0223`; cover = live = 2026-11-08 ae779b088 "The Sacred Divide v6 (built, not deployed): search and share tags, str" — 2 later commit(s) on HEAD changed it
 - [ ] Credits: 9 Tier A, repeated on all 35 pages (the 25-tactic grid template); 17 Tier B [credit audit].
 - [ ] Live says 310 [REDEPLOY].
 - [ ] Help line at the top; explain the "–" cells; every grade needs a source and an "as of" date; homepage privacy wording must match.
 
 ### The Sovereign Divine Feminine
+- Live check 8 Dec: MATCH 0/48; Netlify 2026-11-23 `6b03b6deae`; cover = MATCH (live = HEAD)
 - [ ] Credits: 21 Tier A, 15 Tier B. No originator is named anywhere (Stark, Freyd, de Becker, Hassan, Lifton, Siegel, Walker) [credit audit].
 - [ ] Help line, licence line, 4.5 MB, reading grade 10.
 - [ ] Reword the mirror-scene confrontation; define who "woman" means here; add a line for secular readers.
 - [ ] Define SOVEREIGN terms on its pages.
 
 ### Playground Protectors (children's book)
+- Live check 8 Dec: MATCH 0/37; Netlify 2026-11-23 `6b03b6ea22`; cover = MATCH (live = HEAD)
 - [ ] Credits: 6 Tier A incl. "tricky people" (125 uses; widely credited to Pattie Fitzgerald, Safely Ever After: confirm, then credit) [credit audit].
 - [ ] Leave button and help line.
 - [ ] 56k words / 4.3 MB.
@@ -166,12 +196,14 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Sources list.
 
 ### The Festie Bible
+- Live check 8 Dec: DRIFT 293/293; Netlify 2026-11-09 `6af11b8a64`; cover = live = 2026-11-08 33a7b5fb5 "Free wins: IndexNow key file + post-deploy ping script; every chapter/" — 2 later commit(s) on HEAD changed it
 - [ ] Credits: 10 Tier A, 13 Tier B [credit audit].
 - [ ] Live says 310 [REDEPLOY].
 - [ ] Guides are inside page code; give each a plain page or PDF.
 - [ ] 2.8 MB; sources.
 
 ### The Festie Codex
+- Live check 8 Dec: MATCH 0/66; Netlify 2026-11-23 `6b03b71fcb`; cover = MATCH (live = HEAD)
 - [ ] Credits: 14 Tier A (several partly credited), 22 Tier B [credit audit].
 - [ ] 14 MB — make a light/offline version.
 - [ ] Decorative gate text read badly by screen readers; help line on the gate.
@@ -179,6 +211,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Licence/contact; harm-reduction check; cite researchers accurately.
 
 ### The Pattern Decoder — live v22 (6 Dec), repo v23 built 8 Dec
+- Live check 8 Dec: DRIFT 493/493; Netlify 2026-12-06 `6b14b86c5e`; cover = live = 2026-12-06 47384eeaa "Decoder v22: a person named on every credit, 'Name given by the Patter" — 6 later commit(s) on HEAD changed it
 - [ ] Deploy v23 (Plan step 2). Live v22 still says 310 in one place.
 - [x] 2026-12-06 Credits on all 367 tactics/patterns (v21/v22, live).
 - [ ] 3.9 MB: lazy-load.
@@ -187,12 +220,15 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] "Does not track" wording vs the beacon.
 
 ### The Root
+- Live check 8 Dec: DRIFT 1/1; Netlify 2026-09-01 `6a9737be38`; cover = live = 2026-09-01 43a255e79 "Sync repo to match live for the 9 older projects that had drifted" — 3 later commit(s) on HEAD changed it
 - [ ] Credits: clean [credit audit].
 - [ ] Live says 349/25 [REDEPLOY].
 - [ ] Disclaimer plus 988 line; 2.9 MB; no-confront check; personal drafts storage.
 - [ ] No SEO tags yet.
 
 ### The Listening Room
+- Note: the 21 Nov Netlify deploy (v5) uploaded the 176 songs only; the page is the 1 Sept version on purpose. Not a revert.
+- Live check 8 Dec: DRIFT 1/1; Netlify 2026-11-21 `6b01a8f340`; cover = live = 2026-09-01 43a255e79 "Sync repo to match live for the 9 older projects that had drifted" — 3 later commit(s) on HEAD changed it
 - [ ] Credits: 1 Tier B [credit audit].
 - [ ] Live says 349/25 [REDEPLOY].
 - [ ] Content notes on abuse/self-harm songs; privacy wording vs counter.
@@ -200,19 +236,23 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] No SEO tags yet.
 
 ### Portals
+- Live check 8 Dec: DRIFT 1/1; Netlify 2026-09-04 `6a9b3aa355`; cover = live = 2026-09-04 53d6d3635 "Make the NFC guide easy to find: top of the hub, THE HOUSE drawer, dir" — 2 later commit(s) on HEAD changed it
 - [ ] Live says 349/25 [REDEPLOY].
 - [ ] No meta description.
 - [ ] CPSIA adults-only line; check material claims; advise locking the NFC chip.
 
 ### NFC guide (`/nfc`)
+- Live check 8 Dec: DRIFT 2/2; Netlify 2026-09-04 `6a9b3a8bec`; cover = live = 2026-09-04 53d6d3635 "Make the NFC guide easy to find: top of the hub, THE HOUSE drawer, dir" — 3 later commit(s) on HEAD changed it
 - [ ] Live says 349/25 [REDEPLOY].
 - [ ] Live page has no Cloudflare beacon; repo copy has it [LIVE] [REDEPLOY].
 - [ ] Dual-use tracking note; teach tag locking and your own redirect in the beginner recipes; licence line.
 
 ### Seals
+- Live check 8 Dec: DRIFT 1/1; Netlify 2026-09-04 `6a9b3abaef`; cover = live = 2026-09-04 53d6d3635 "Make the NFC guide easy to find: top of the hub, THE HOUSE drawer, dir" — 2 later commit(s) on HEAD changed it
 - [ ] Live says 349/25 [REDEPLOY].
 
 ### Homepage (hub) — live matches repo (v19, 8 Dec check)
+- Live check 8 Dec: MATCH 0/1; Netlify 2026-11-23 `6b03e3e761`; cover = MATCH (live = HEAD)
 - [ ] Privacy wording ("nothing tracking you") vs beacon; `llms.txt` repeated-tagline lines for 6 books.
 - [ ] `scripts/verify-hub.mjs` still encodes the old layout.
 - Deploys only on your words "deploy the homepage".

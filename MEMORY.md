@@ -5340,3 +5340,10 @@ Owner said "deploy so I can navigate it". New Netlify site `fractal2-corporate` 
 
 ## 2026-12-08 — All branches merged; one master fix file
 All 18 GitHub branches merged into claude/hopeful-brahmagupta-yzhqr6 (10 held unmerged work). Big finds: Decoder v21/v22 credits were LIVE (deploy 6b14b86c5e422a36e5fd2fc9, 6 Dec) from claude/zealous-hopper-g8rq5d and had replaced the 23 Nov Decoder rebuild; both merged and rebuilt as v23 (built, not deployed). Homepage "Who made this" (live since 23 Nov, branch modest-keller) was missing here; after merge, hub = MATCH live. Sacred Divide v5 branch merged as superseded. GitHub default branch is still the 27 Oct wookbook-castings branch: new sessions start stale until the owner sets a new default. docs/OPEN-ITEMS.md is now the MASTER FIX FILE (why data went stale, 3-file system, session routine, 7-step plan, per-site lines incl. credit audit). New: scripts/record-deploy.py; live-status.py reports stranded branches.
+
+## 2026-12-08 (later) — Full audit of every branch, repo, session and Netlify site; handoff zip
+- Books: `main` recreated on GitHub from the merged work (sessions based on the old deleted `main` could not start — owner's screenshot). Default branch must be switched to `main` by the owner (proxy refuses repo settings).
+- Wookbook: 96 files from its main never reached Books → imported to `archive/from-wookbook-main-2026-10-27/`. 3 Wookbook branches left (July standalone redesigns, Aug nav, find-skills): superseded. Castings main = Books workshop/casting byte for byte; Viktoryia video branch left there. Recommend archiving both repos.
+- Netlify: 30 sites; current deploy ids in `status/netlify-current.json`. Unregistered: rosepantheon, noble-codex-hub (Noble Codex — source in no repo; at risk), fractal2-corporate, noble-nfc-guide.
+- Reverted-on-live found: Decoder 23 Nov work overwritten by 6 Dec deploy (fixed in v23 build). Listening Room 21 Nov deploy = audio only (not a revert).
+- New: `scripts/live-lineage.py` → `docs/LIVE-LINEAGE.md`. Package: `docs/handoff-2026-12-08/` (+ zip). Lessons consolidated in its 03 file.
