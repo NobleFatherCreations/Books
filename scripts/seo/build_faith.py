@@ -11,6 +11,7 @@ moved. This step adds, idempotently (every tag carries data-seo / data-seo-block
 ALWAYS run after scripts/sacred-divide-site.py (sites.json buildCommand says so), or a rebuild drops it.
 Run: python3 scripts/seo/build_faith.py
 """
+import html
 import re
 import shutil
 import sys
@@ -23,7 +24,7 @@ from bs4 import BeautifulSoup
 OUT = S.ROOT / "library/faith"
 CONTACT = "dapperdadnfc@gmail.com"
 BOOK = {
-    "slug": "faith", "title": "The Sacred Divide", "version": "v6",
+    "slug": "faith", "title": "The Sacred Divide", "version": "v6.1",
     "fonts": ["Codex Display", "Newsreader"],
     "theme": {"scheme": "dark", "bg": "#141010", "fg": "#ECE4D6", "fg2": "#BCB1A0", "panel": "#1E1817",
               "line": "#2E2624", "glow": "#33231a", "acc": "#C9A35B", "accink": "#141010",
@@ -47,12 +48,47 @@ NOTICE_INDEX = f"""<section id="notice" data-seo-block style="max-width:44rem;ma
 <h2 id="h-notice" style="font:600 1.25rem/1.3 'Codex Display',Georgia,serif;color:#ECE4D6;margin:0 0 12px">About this record</h2>
 <p style="margin:0 0 12px">The Sacred Divide describes how institutions are organized and what they teach and practise, using cited sources on every page. It is about institutions, not the faith or worth of the people in them, and it is not legal, medical or religious advice. If you are in danger, contact emergency services; each page lists help lines.</p>
 <p style="margin:0 0 12px">Every page lists its sources and its own corrections. If you find an error, write to <a href="mailto:{CONTACT}" style="color:#C9A35B">{CONTACT}</a> and it will be reviewed and corrected.</p>
+<p style="margin:0 0 12px">Privacy facts: no ads, no cookies, no accounts, nothing you read is stored. The only thing counted is an anonymous page visit (Cloudflare Web Analytics).</p>
+<p style="margin:0 0 12px">Where the names come from: the thirty techniques draw on named research, and each technique's entry on a tradition page says where its name comes from. "Coercive control" is Evan Stark's term (<i>Coercive Control</i>, 2007).</p>
 <p style="margin:0">{S.LICENSE_LINE}</p>
 </section>"""
 PAGE_FOOT = (f'<aside data-seo-block style="max-width:44rem;margin:48px auto 120px;padding:24px 16px 0;border-top:1px solid #2E2624;'
              f'color:#BCB1A0;font:400 .9375rem/1.6 \'Newsreader\',Georgia,serif"><p style="margin:0 0 8px">By Shae Stovell · Updated '
              f'<time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time> · Free to read</p><p style="margin:0 0 8px">{BOOK["notice_short"]} '
-             f'<a href="/faith#notice" style="color:#C9A35B">Full notice</a>.</p><p style="margin:0">{S.LICENSE_LINE}</p></aside>')
+             f'<a href="/faith#notice" style="color:#C9A35B">Full notice</a>.</p><p style="margin:0 0 8px">Found an error? Write to '
+             f'<a href="mailto:{CONTACT}" style="color:#C9A35B">{CONTACT}</a>. No ads, no cookies, no accounts; only an anonymous '
+             f'page visit is counted.</p><p style="margin:0">{S.LICENSE_LINE}</p></aside>')
+# Where each technique's name comes from (one short line under the name, on every tradition page). From the Pattern
+# Decoder's credit register (content/decoder-v20/attributions.tsv); techniques with no known originator get no line.
+NAMED_BY = {
+    1: "Term traced to 1970s Unification Church recruiting; described by Margaret Singer, <i>Cults in Our Midst</i> (1995).",
+    2: "Name used in this record. Related research: reciprocity, Robert Cialdini, <i>Influence</i> (1984).",
+    3: "A popular term from writing on narcissistic abuse; no single documented originator.",
+    4: "A popular term from abuse-recovery writing, after the Hoover vacuum; no single documented originator.",
+    5: "Idealization and devaluation: Otto Kernberg (1975).",
+    6: "Named after Patrick Hamilton's play <i>Gas Light</i> (1938).",
+    7: "Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956).",
+    8: "Charles Ferster and B. F. Skinner, <i>Schedules of Reinforcement</i> (1957).",
+    11: "From Sigmund Freud's psychoanalytic theory.",
+    12: "Term coined by Jennifer J. Freyd (1997).",
+    14: "Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (1984).",
+    15: "Murray Bowen, family systems theory (1966).",
+    16: "A popular term from abuse-recovery writing, after the winged monkeys in L. Frank Baum's <i>The Wonderful Wizard of Oz</i> (1900).",
+    17: "Name used in this record. Related research: attacks on reputation in Heinz Leymann's mobbing research (1990).",
+    18: "Stonewalling is one of John Gottman's \"Four Horsemen\" (<i>Why Marriages Succeed or Fail</i>, 1994).",
+    19: "Edward Herman and Noam Chomsky, <i>Manufacturing Consent</i> (1988), after Walter Lippmann, <i>Public Opinion</i> (1922).",
+    20: "Traumatic bonding: Donald Dutton and Susan Painter (1981).",
+    21: "Martin Seligman and Steven Maier (1967).",
+    24: "Name used in this record. Related research: perspecticide, Evan Stark (2007) and Lisa A. Fontes, <i>Invisible Chains</i> (2015).",
+    25: "Term coined by the psychologist John Welwood (1984).",
+    26: "Economic abuse: the Duluth Power and Control Wheel (1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008).",
+    30: "US covert-action doctrine, National Security Council directive NSC 10/2 (1948).",
+}
+NB_STYLE = 'margin:0 0 12px;font-size:.875rem;line-height:1.5;color:#BCB1A0'
+DASH_KEY = ('<p data-seo-block style="margin:-8px 0 24px;font-size:.875rem;line-height:1.5;color:#BCB1A0">'
+            'A dash (—) in a table means there is nothing to record in that column.</p>')
+STARK = ('<p data-seo-block style="' + NB_STYLE + '">"Coercive control" is Evan Stark\'s term '
+         '(<i>Coercive Control</i>, 2007).</p>')
 TAG = re.compile(r'[ \t]*<(?:meta|link)\b[^>]*\bdata-seo\b[^>]*>\n?|[ \t]*<script type="application/ld\+json" data-seo>.*?</script>\n?|'
                  r'\n?<(section|aside) id="notice" data-seo-block.*?</\1>|\n?<aside data-seo-block.*?</aside>|<p data-seo-block[^>]*>.*?</p>', re.S)
 
@@ -76,6 +112,56 @@ def heading_ids(h):
             return m.group(0)
         return f'<{tag}{attrs} id="{S.slugify(re.sub("<[^>]+>", "", inner), 50)}">{inner}</{tag}>'
     return re.sub(r"<(h[23])(\s[^>]*)?>(.*?)</\1>", fix, h, flags=re.S)
+
+
+def credits(h):
+    """Name origins under each technique, the coercive-control credit in the techniques intro, and a key under
+    every table that uses a dash. Idempotent: every inserted paragraph carries data-seo-block (TAG strips them)."""
+    h = re.sub(r'(<h4 id="t-(\d+)">[^<]*</h4>)', lambda m: m.group(1) + (
+        f'<p data-seo-block class="named-by" style="{NB_STYLE}">Where the name comes from: {NAMED_BY[int(m.group(2))]}</p>'
+        if int(m.group(2)) in NAMED_BY else ""), h)
+    h = re.sub(r'(<p>A fixed checklist of thirty influence and control patterns from research on coercive control.*?</p>)',
+               lambda m: m.group(1) + STARK, h, count=1, flags=re.S)
+    return re.sub(r'(<table>(?:(?!</table>).)*<td>—</td>(?:(?!</table>).)*</table></div>)', lambda m: m.group(1) + DASH_KEY,
+                  h, flags=re.S)
+
+
+# Readability (Book Flow V4: no paragraph over 90 words). The generator's text is split at the sentence boundary
+# nearest the middle. Idempotent: a split paragraph is already under the limit.
+ABBR = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|Inc|Co|Corp|Ltd|No|U\.S|U\.K|e\.g|i\.e|etc|al|approx|Gen|Sen|Rep|Gov|Prof)|\b[A-Z])\.$")
+
+
+def _wc(s):
+    return len(html.unescape(re.sub(r"<[^>]+>", "", s)).split())
+
+
+def _split(inner):
+    total = _wc(inner)
+    if total <= 90:
+        return [inner]
+    best = None
+    for m in re.finditer(r'[.?!][”’"]?(?= [“"A-Z0-9$])', inner):
+        end, before = m.end(), inner[:m.end()]
+        if ABBR.search(before[:m.start() + 1]) or before.count("<") != before.count(">"):
+            continue
+        if len(re.findall(r"<(?!/)(?!br)[a-z]", before)) != len(re.findall(r"</[a-z]", before)):
+            continue
+        a = _wc(before)
+        if a >= 20 and total - a >= 20 and (best is None or abs(2 * a - total) < best[0]):
+            best = (abs(2 * a - total), end)
+    if not best:
+        return [inner]
+    return _split(inner[:best[1]].strip()) + _split(inner[best[1]:].strip())
+
+
+def split_long(h):
+    b = h.find("<body")
+    parts = re.split(r"(<script\b.*?</script>|<style\b.*?</style>)", h[b:], flags=re.S)
+    def rep(m):
+        bits = _split(m.group(2))
+        return "".join(f"<p{m.group(1)}>{x}</p>" for x in bits) if len(bits) > 1 else m.group(0)
+    return h[:b] + "".join(x if x.startswith(("<script", "<style")) else
+                           re.sub(r"<p((?:\s+class=\"[^\"]*\")?)>(.*?)</p>", rep, x, flags=re.S) for x in parts)
 
 
 def main():
@@ -108,6 +194,7 @@ def main():
         h = set_title_desc(h, title, desc)
         h = h.replace("</head>", head_block(title, desc, url, ld, "article") + "</head>", 1)
         h = heading_ids(h)
+        h = split_long(credits(h))
         if aka:
             h = re.sub(r"(<h1[^>]*>.*?</h1>)", lambda m: m.group(1) + '<p data-seo-block style="margin:8px 0 16px;font-size:.875rem;'
                        'line-height:1.5;color:#BCB1A0">Also known as: ' + S.esc(", ".join(aka)) + "</p>", h, count=1, flags=re.S)
@@ -128,6 +215,11 @@ def main():
     v6 = ('<span class="ver">v6 — 2026-11-08</span><ul><li>Each tradition page now tells search engines and AI assistants '
           'exactly what it is, with a share card, so people looking for this can find it.</li><li>Added a notice on what this '
           'record is and is not, a corrections address, and the free licence (credit required, no selling).</li></ul>\n')
+    v61 = ('<span class="ver">v6.1 — 2026-12-08</span><ul><li>Each technique now says where its name comes from, with the '
+           'researchers who named it.</li><li>Tables explain what a dash means, long paragraphs are split for easier reading, '
+           'and every page carries the corrections address and the privacy facts.</li></ul>\n')
+    if "v6.1 — 2026-12-08" not in h:
+        h = h.replace('<span class="ver">v6 — 2026-11-08</span>', v61 + '<span class="ver">v6 — 2026-11-08</span>', 1)
     if "v6 — 2026-11-08" not in h:
         h = h.replace('<span class="ver">v5 — 2026-10-27</span>', v6 + '<span class="ver">v5 — 2026-10-27</span>', 1)
     S.write(idx, h)

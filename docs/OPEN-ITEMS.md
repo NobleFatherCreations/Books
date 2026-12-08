@@ -70,7 +70,7 @@ seals and music go last.** One release round per book (a–f above), definition 
   6. [x] The Sovereign Divine Feminine (v6 → v6.1 built 8 Dec, not deployed; owner items open below)
   7. [x] The Festie Codex (v15 → v15.1 built 8 Dec, not deployed; owner items open below)
 - **Tier C: mature books behind live**
-  8. [ ] The Sacred Divide (v6; credits RED)
+  8. [x] The Sacred Divide (v6 → v6.1 built 8 Dec, not deployed; waits on "deploy faith")
   9. [ ] The Festie Bible (v11; credits RED)
   10. [ ] The Repair (v4; not being remade, so it gets a normal full round)
   11. [ ] The Fractal (v4; read the live diff first; credits RED) — Fractal² stays its own track (see "Built but never deployed")
@@ -230,7 +230,10 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - Live check 8 Dec: DRIFT 35/35; Netlify 2026-11-09 `6af11c0223`; cover = live = 2026-11-08 ae779b088 "The Sacred Divide v6 (built, not deployed): search and share tags, str" — 2 later commit(s) on HEAD changed it
 - [ ] Credits: 9 Tier A, repeated on all 35 pages (the 25-tactic grid template); 17 Tier B [credit audit].
 - [ ] Live says 310 [REDEPLOY].
-- [ ] Help line at the top; explain the "–" cells; every grade needs a source and an "as of" date; homepage privacy wording must match.
+- [x] 2026-12-08 v6.1 (built, not deployed): name origin under 22 of the 30 techniques on all 34 pages (from `content/decoder-v20/attributions.tsv`), Evan Stark credit for coercive control, a key under every table with a dash, corrections address and privacy facts on every page, 53 long paragraphs split. All done in `scripts/seo/build_faith.py` (idempotent) because `sacred-divide-site.py` needs fontTools and markdown, which this container lacks. Move the splits into the source text on the next full rebuild.
+- [ ] [YOU] Help line on the first screen (each page already has Quick exit and lists help lines lower down): design call, same question as Fracture.
+- [ ] Every grade needs a source and an "as of" date: research work, not done (8 Dec). Today 8 single-sentence paragraphs remain over 90 words.
+- [ ] og image not regenerated (no browser here): regenerate on the deploy machine.
 
 ### The Sovereign Divine Feminine
 - Live check 8 Dec: MATCH 0/48; Netlify 2026-11-23 `6b03b6deae`; cover = MATCH (live = HEAD)
