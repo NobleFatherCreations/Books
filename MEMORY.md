@@ -5318,3 +5318,22 @@ rules and the search → verify → present → ask → install workflow. Read i
 
 ## 2026-11-21 — Fractal² Corporate chains deployed (standalone)
 Owner said "deploy so I can navigate it". New Netlify site `fractal2-corporate` (siteId c336cd65-b9aa-4c4f-b6ef-da033f5fab11), live at https://fractal2-corporate.netlify.app/fractal2/corporate. Only the Corporate pages + chains fonts were deployed (not hub.html, film.html or entertainment, which other sessions own). `/fractal2/hub` (the brand link) redirects to the Corporate landing on this site. Not yet on noblefathercreations.com: needs `/fractal2/*` proxy rules in the hub `_redirects` and a hub redeploy, with owner yes. Redeploy = rebuild (`design/chains/build.py corp`), stage the same folder shape, Netlify deploy-site with that siteId.
+## 2026-11-20 — TikTok book deck (video of every book)
+- Owner sent the Theria catalogue PDF and asked for a TikTok slide video of the books with the Theria material taken out. Order: Pattern Decoder, women's books (Sovereign Divine Feminine, then The Long After), Playground Protectors, Festie Codex (wook), Festie Bible, Fractal, Fracture, Sacred Divide, then Silence, Repair, At Will, Slow Take, Loop, Weighing, and The Root last. Books only: no music, no workshop.
+- Owner rules for this deck: each book opens with one slide of the full cover at book size (2:3, NOT 9:16); info slides respect TikTok margins; do NOT condense or cut descriptions, add more slides instead; every book must say what it is, what makes it unique, and who it is for.
+- New covers made with Artlist (Nano Banana Pro, 2:3, 1,120 credits, approved by the owner) for 7 books that had plain covers: Decoder, Long After, Silence, Repair, At Will, Slow Take, Root. Each carries the title and "SHAE STOVELL" at the bottom. In `content/tiktok-deck/covers/`. The others are taken from the PDF (`covers-existing/`, about 600 px wide, upscaled).
+- Build: `python3 content/tiktok-deck/build.py` (text in `books.py`, verbatim from the PDF; Playwright paginates to fit, then ffmpeg). Output `content/tiktok-deck/out/` (full video plus one MP4 per book; git-ignored).
+- v2 (same day): owner rejected v1 (13 Decoder slides, PDF text pasted). Rule now: each book is a short highlight / book description, 5-7 slides (cover, hook card, 4-5 highlights; Fractal may have more), covering what it is, what's inside, what makes it different, and who it's for, written to catch attention. Intro = 4 cards (body of work, audiences, how they help, 100% free, donations welcome but never required); outro = 1 card. Decoder is 335 tactics + 32 patterns, 21 fields per entry (the live v20 data); the cover was edited in Artlist from 310 to 335 (160 credits). There is no donation link on the site yet.
+- (later, same day) **Book cover registry: `content/tiktok-deck/covers.json`.** This is the single list of the current cover image for all 15 books plus The Root, in deck order. Each entry has the URL, path, size, source and Artlist generation ID; `replaced` points to the old image.
+  - **New Artlist covers (Nano Banana Pro, 1696×2528, 2:3, "SHAE STOVELL" at the bottom), in `content/tiktok-deck/covers/`:** Pattern Decoder (now says 335), The Long After, The Silence, The Repair, At Will, The Slow Take, The Loop, The Weighing, The Root.
+  - **Owner's existing covers (from the catalogue PDF, about 600 px wide), in `covers-existing/`:** The Sovereign Divine Feminine, Playground Protectors, The Festie Codex, The Festie Bible, The Fractal, The Fracture, The Sacred Divide. Swap in high-res originals if the owner has them.
+  - **Old images:** in `covers-replaced/`.
+  - **Download bundle:** `content/tiktok-deck/out/noble-father-book-covers.zip` (git-ignored; rebuild from covers.json).
+  - **Artlist credits used today:** 1,600 (7 + 2 covers, plus 1 edit).
+- **TikTok deck final state:**
+  - A 7:30 video on a 96 BPM bar grid (1 bar = 2.5 s): angel opener, 4 intro cards, About the Author (owner's bio: "Some of these I wrote as a father. All of them I wrote for the Father." plus the three reasons), 16 books, outro card, then the 12 s film and the gold signature.
+  - Suno files are in `content/tiktok-deck/suno/`:
+    - `main.txt`, 4,823 chars: Intro to Verse 12 (The Silence).
+    - `extend.txt`, 2,400 chars: from 4:50.
+    - `SUNO.md`: style, exclude, settings and the sync table.
+  - The owner also asked for a separate one-minute comic ending song in Motown doo-wop style. It was given in chat only, not as a file.

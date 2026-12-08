@@ -64,3 +64,8 @@ See `docs/design-catalogue/templates/OWNER-TASTE.md` for the table to fill; add 
 - Ambition: bold (scroll-driven chapter scenes, canvas or WebGL dial and cover, view transitions, kinetic type in chosen moments), under a small weight budget; reduced motion always designed.
 - References: experimental, art-object, Awwwards-calibre. (Safety, accessibility floors, frozen words, self-contained architecture still apply.)
 - Process failures named by the owner: design skills were run as checkers instead of idea generators; options were written without running them through the skills; "done" was measured as nothing failing. Fix: coverage ledger (every catalogue section), per-skill idea sheets, synthesis, build, steelman, critic told to find missing additions.
+## 2026-11-20: TikTok book deck (what the owner taught)
+- Slides should read as marketing book descriptions, not pasted catalogue text. Use 5–7 slides per book. Show a real example from inside the book when one exists. Always say what makes it unique and who it is for.
+- Brand logo on every slide. Make the website link large. No "1 / 5" slide counters.
+- Covers at book size (2:3), with complexity and a clear statement, and "SHAE STOVELL" at the bottom. Never generic stock-style images.
+- Donations: Cash App $shaestovell, Venmo @noblefather. Always say "welcome, never required".

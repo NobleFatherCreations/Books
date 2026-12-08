@@ -485,3 +485,8 @@ Look: THE GAUGE PLATE (see content/scale-v2/review/DESIGN-FINAL-PHONE.md). Built
 
 ## The Weighing (scale) design, v5, 2026-12-01
 Look: the final comp, built into every page (supersedes THE GAUGE PLATE). `SKIN=v8`; source design/scale-v8/book/ (README there has the page-type map). Ultra display and Crimson Pro text on aged-paper (Paper) or obsidian (Night) grounds with a vermilion ledger margin rule; home page opens on the tissue-guard cover plate (liftable); labelled-card system for the short answer and every block; brand-figure Lens on the 5 quiz-slip chapters; a plate per movement on the contents; pressed-type titles; quiet/crisis pages function-first (no texture, filters or motion, larger text, Find help first); discreet mode is plain. Safety = Function Only: Lens, Show both, Find help, Leave, trauma-informed wording all kept.
+
+## Covers (2026-11-20)
+The current cover for every book is listed in `content/tiktok-deck/covers.json`; use it before guessing a filename.
+- **New Artlist covers (2:3, high-res):** Decoder, Long After, Silence, Repair, At Will, Slow Take, Loop, Weighing, Root.
+- **Owner's existing covers (low-res):** Feminine, Children, Festie Codex, Festie Bible, Fractal, Fracture, Sacred Divide.
