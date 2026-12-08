@@ -293,6 +293,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Credits: clean [credit audit].
 - [ ] Live says 349/25 [REDEPLOY].
 - [ ] Disclaimer plus 988 line; 2.9 MB; no-confront check; personal drafts storage.
+  - Checked 8 Dec: the personal-drafts storage is already disclosed on the page ("This gets saved on your device… it'll ask you first"; "Everything above stays only in this browser"). The 988 line is US-only, so where to put which help line is your call; no SEO builder exists for The Root yet.
 - [ ] No SEO tags yet.
 
 ### The Listening Room
