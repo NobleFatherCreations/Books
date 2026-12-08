@@ -208,11 +208,13 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 
 ### The Fracture
 - Live check 8 Dec: MATCH 0/15; Netlify 2026-11-23 `6b03b74224`; cover = MATCH (live = HEAD)
-- [ ] Credits: 6 Tier A, 14 Tier B [credit audit].
-- [ ] ~89k words of real-world claims need a sourcing pass.
-- [ ] Decide political tone.
-- [ ] Help line; contact email already visible.
-- [ ] No living people in titles or summaries.
+- [x] Credits: 6 Tier A, 14 Tier B [credit audit]. 8 Dec, v6.1 built (not deployed): credited at the defining uses + "Terms and who coined them" list in the sources. Left on purpose: related-book blurbs (coercive control, dark patterns), list mentions in Ep 7, the Sarah's Tuesday scene.
+- [ ] ~89k words of real-world claims need a sourcing pass (Episodes 9 and 10 still have no source lists).
+- [ ] Decide political tone [YOU].
+- [~] Help line: 8 Dec added a 988 line to the legal notice; a first-screen line on the cover is a design choice for Shae [YOU]. Contact email already visible.
+- [x] No living people in titles or summaries: checked 8 Dec, none in episode titles or taglines.
+- [x] Readability: 8 Dec split 80 paragraphs over 90 words at sentence breaks; 2 single long sentences remain.
+- [ ] Before deploy: og.png was not regenerated (no browser here, text unchanged) and fonts were reused, not re-subset (fontTools missing); browser checks not run.
 
 ### The Fractal and Fractal²
 - Live check 8 Dec: DRIFT 20/56; Netlify 2026-11-23 `6b03b7368c`; cover = MATCH (live = HEAD)

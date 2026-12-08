@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 
 OUT = S.ROOT / "library/fracture"
 BOOK = {
-    "slug": "fracture", "contents_eyebrow": "Free to read · 12 episodes and a companion story", "title": "The Fracture", "version": "v6",
+    "slug": "fracture", "contents_eyebrow": "Free to read · 12 episodes and a companion story", "title": "The Fracture", "version": "v6.1",
     "fonts": ["Fraunces", "Crimson Text"],
     "theme": {"fs": "1.25rem", "scheme": "dark", "bg": "#05060B", "fg": "#ECE6D9", "fg2": "#B6AF9E", "panel": "#0E1322",
               "line": "#1B2132", "glow": "#2a1418", "acc": "#E6C570", "accink": "#05060B",
@@ -107,6 +107,12 @@ def patch_index(h, chs):
              'clearer wording about the anonymous visit counter, and a corrections address in the legal notice.</p>')
     if "v6 &middot; November 8, 2026" not in h:
         h = h.replace('<h2>Updates</h2>\n', '<h2>Updates</h2>\n  ' + entry + "\n", 1)
+    entry61 = ('<p><b>v6.1 &middot; December 8, 2026.</b> The people who first named the terms the series '
+               'borrows, such as moral injury, emotional labor, cognitive dissonance and fight or flight, are now '
+               'credited where those terms are explained, and the sources end with a list of terms and who coined '
+               'them.</p>')
+    if "v6.1 &middot; December 8, 2026" not in h:
+        h = h.replace('<h2>Updates</h2>\n', '<h2>Updates</h2>\n  ' + entry61 + "\n", 1)
     return h
 
 

@@ -653,8 +653,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v6",
+      "version": "v6.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v6.1",
+          "summary": "Built, not deployed: originators credited where coined terms are explained (Shay/Litz, Hochschild, Festinger, Cannon, Freudenberger, Horton and Wohl), a terms-and-who-coined-them list ends the sources, 80 paragraphs over 90 words split at sentence breaks, and a 988 line in the legal notice."
+        },
         {
           "date": "2026-11-08",
           "version": "v6",
