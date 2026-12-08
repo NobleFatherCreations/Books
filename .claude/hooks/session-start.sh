@@ -12,6 +12,8 @@ echo "📖 Checking project context files..."
 [ -f "$PROJECT_DIR/MEMORY.md" ] && echo "✓ MEMORY.md (cross-session memory)" || echo "⚠ MEMORY.md not found"
 [ -f "$PROJECT_DIR/BOOKS.md" ] && echo "✓ BOOKS.md (book reference)" || echo "⚠ BOOKS.md not found"
 
+echo "🔎 find-skills is installed (.claude/skills/find-skills). STANDING RULE: at the start of every coding thread, invoke the find-skills skill via the Skill tool, and use it whenever a task might be served by an installable skill (npx skills find <query>)."
+
 echo "export CLAUDE_PROJECT_DIR=\"$PROJECT_DIR\"" >> "${CLAUDE_ENV_FILE:-.env}"
 # Sequential Thinking MCP at user scope, so it is there whatever folder a chat opens in. A server added here
 # takes effect when the session next starts or resumes; the environment setup script does the same before the

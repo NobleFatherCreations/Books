@@ -5189,3 +5189,12 @@ Still open: kit card dialog with morph (kit card links to the kit page), full Mo
 
 ## 2026-12-08 — One live-truth page and one open-items list
 Stale data kept coming from many dated lists. Now: `scripts/live-status.py` fetches every page of every site in sites.json (about 2,200 pages, ~1 min), compares byte for byte with the repo, reads live counts/meta/version/beacon, and writes `docs/STATUS.md` + `status/live-status.json` (generated, never hand-edit). Pending work lives only in `docs/OPEN-ITEMS.md` (checkbox per fix, per site); MASTER-BOOK-AUDIT, EVERY-LITTLE-FIX (renamed to OPEN-ITEMS) and handoff 03 marked superseded. CLAUDE.md now says run it first every session. First run: MATCH on feminine, children, wook, fracture, scale, longafter, casting; DRIFT on hub, playbook, shadowroot, fractal (20/56), loop, faith (Sacred Divide), music, festival, silence, atwill, repair, slowtake, portals, seals, nfcguide; DOWN fractal-entertainment. New finding: live /nfc has no Cloudflare beacon (repo does).
+## 2026-10-22 — find-skills installed and made universal
+`vercel-labs/skills@find-skills` is installed (copy, not symlink) at `.claude/skills/find-skills/` in Wookbook,
+Books and Castings, pinned in `skills-lock.json`. It loads every coding thread via three layers: a standing rule
+in `CLAUDE.md`, the `SessionStart` hook (`.claude/hooks/session-start.sh`) which prints the instruction, and the
+skill itself being in `.claude/skills/`. Installing found skills still needs the user's go-ahead. The user should
+never have to retype the `npx skills add` command; if the folder is missing, restore with
+`npx skills add vercel-labs/skills@find-skills -a claude-code --copy -y`.
+**Usage guidance added 2026-10-22:** `CLAUDE.md` → "Using find-skills effectively" holds the when-to-use / when-not-to-use
+rules and the search → verify → present → ask → install workflow. Read it before using the skill.
