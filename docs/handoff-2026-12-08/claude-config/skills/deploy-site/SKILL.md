@@ -8,6 +8,9 @@ description: Deploy one Noble Father Creations site to Netlify safely, with ever
 **Approval:** only the owner's words "deploy <site>" approve a deploy, and only for the site named. The homepage only on
 "deploy the homepage". A shared part (menu, counts, catalogue) changing many sites: list them and ask about each by name.
 
+0. **Full round first (owner rule, 8 Dec).** Open the book's section in `docs/OPEN-ITEMS.md` (the router gives the line)
+   plus Step 2's a–f list. Every open line for this book must be done, or the owner has said in words to leave it for later.
+   If any remain, list them and ask; do not deploy a count-only or menu-only fix.
 1. **Current state.** `python3 scripts/live-status.py --only <slug>` → read the site's line in `docs/STATUS.md`.
    `python3 scripts/live-lineage.py` → what is live must be older than (an ancestor of) what you ship. If live has work the
    repo lacks (it happened: Decoder 6 Dec), stop and tell the owner.

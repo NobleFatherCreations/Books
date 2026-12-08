@@ -48,15 +48,21 @@ Details and owner steps: `docs/TOKEN-AND-RECALL-SYSTEM.md`. Owner: switch off un
 - [ ] Add the unregistered Netlify sites to `sites.json` (rosepantheon, noble-codex-hub, fractal2-corporate, noble-nfc-guide as the /nfc backend) and back-fill missing deploy ids from `status/netlify-current.json`.
 - [ ] Review `archive/from-wookbook-main-2026-10-27/` (96 files that never reached Books): keep the verify scripts and Codex packets if useful, else leave archived.
 
-**Step 2 — Ship what is already fixed (one round, sites named by you)**
-Each is rebuild → quick check → deploy → `record-deploy.py`. Sizes are small; most are a menu-count change.
-- [ ] Pattern Decoder v23: credits (live) + the 23 Nov deeper pages, routes, share cards and llms links that the 6 Dec deploy silently replaced (built 8 Dec). Run `node scripts/decoder-verify.js instruments/playbook/site/index.html` (expect 107/107), then `make-decoder-cards.js` + rebuild per `docs/DECODER-V21-PLAN.md`.
-- [ ] The 310→335 group: Silence, Repair, At Will, Slow Take, Sacred Divide, Festie Bible (all pages differ live; repo is current).
-- [ ] The 349/25→335/34 group: Root, Listening Room, Portals, Seals, NFC guide (NFC also restores the missing beacon).
-- [ ] Loop (48 of 49 pages differ) and Fractal (20 of 56 differ): read the diff first. Unknown what is waiting.
-- [ ] `/fractal/entertainment` is DOWN (404): decide redeploy or remove from `sites.json`.
-- Already MATCH, no deploy needed: Homepage, Weighing, Long After, Feminine, Children, Festie Codex (wook), Fracture, Casting.
-
+**Step 2 — One release round per book: ALL its fixes first, then ONE deploy** (owner, 8 Dec)
+No book is deployed with only the count/menu fix. For each book, in this order, do every open line in its section below
+and the shared fixes, then gate, then deploy once (skill `deploy-site`) when the owner says "deploy <book>":
+  a. shared facts (335 tactics / 34 traditions / names) — already fixed in the repo for most;
+  b. credits (Step 3 lines for that book: first-use credit, "Terms and who coined them");
+  c. build-script fixes (Step 4: meta description, privacy line, licence, contact, corrections, professionals link);
+  d. safety and legal wording ([FG] lines);
+  e. sources list, page weight, SEO (Step 6 lines);
+  f. version + changelog + on-page Updates note; beacon (`visit-counter.py --all`); the book's guard; 375/1440 screenshots.
+Steps 3–6 below are therefore done book by book inside these rounds (shared build-script fixes once, then reused).
+Suggested order (behind on live, smallest first): Silence, Repair, At Will, Slow Take → Root, Listening Room, Shop,
+Press, NFC guide → Sacred Divide, Festie Bible → Loop, Fractal (read the live diff first) → Pattern Decoder v23
+(restores the 23 Nov work live lost; credits already complete; still check its SEO/sources lines).
+- [ ] `/fractal/entertainment` is DOWN (404): decide redeploy, replace with Fractal² Entertainment, or remove from `sites.json`.
+- Already MATCH (no deploy unless their own open lines get done): Homepage, Weighing, Long After, Feminine, Children, Festie Codex, Fracture, Casting.
 
 **Built but never deployed (decide each: ship, park, or drop)**
 - [ ] Fractal² Entertainment (`library/fractal2/site/fractal2/entertainment`, built 10–13 Nov) — replaces the 404ing `/fractal/entertainment`.
@@ -66,6 +72,19 @@ Each is rebuild → quick check → deploy → `record-deploy.py`. Sizes are sma
 - [ ] Fractal² film plates (owner's custom plates, 16 Nov): not wired in.
 - [ ] "Why I Wrote This" draft (13 Nov), Fractal² mission statement drafts 1–2: for your review.
 - [ ] Old superseded candidates in `library/_undeployed/` (Sacred Divide v4/v5 candidates, offline edition) and `instruments/playbook/_undeployed/v15`: safe to leave; never deploy them.
+
+**Branch and archive content check (8 Dec, second pass)**
+- [x] Every commit on every Books branch is in `main` (0 missing). Built output conflicts were rebuilt from source.
+- [x] Wookbook files that never reached Books (96, in `archive/from-wookbook-main-2026-10-27/`) checked for content the books lack:
+  prose extracts (children, feminine, festival, fracture, loop) are copies OF the books (76–98% of sentences found in them) → nothing to add.
+  `codex-final/packets` (55) are the writing prompts for the Decoder entries; the finished entries are already in Books
+  (`content/codex-final/`, built into the Decoder; renamed/merged tactics such as Breadcrumbing and Ambient Abuse found) → nothing to add.
+  The verify/snapshot scripts are tools, not content → keep in archive; reuse if needed.
+- [ ] [YOU] Not compared page by page (judged superseded by date and description): Wookbook branch `impeccable-skill-setup-e7tlwl`
+  (July "standalone" redesigns of 11 books, design only, no new text found in commit messages) and `continue-jxslgw` (Aug nav).
+  Say "review the July redesigns" if you want a side-by-side for ideas.
+- [ ] [YOU] Drafts merged from branches but not in any book yet, for your yes/no: Fractal² composites v3 (The Paper Child,
+  The Calling Trap, Five machines one school), "Why I Wrote This", Fractal² mission statements (listed above under "Built but never deployed").
 
 **Blocked questions other sessions left you**
 - [ ] [YOU] Does Discreet mode change the tab title to "Reading"? (MCP and skills setup, 23 Nov)

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08 00:52 UTC",
+ "checked": "2026-12-08 01:14 UTC",
  "quick": false,
  "sites": [
   {
@@ -631,7 +631,6 @@
    "pagesChecked": 56,
    "pagesDiffer": [],
    "pagesMissingLive": [
-    "media-and-information.html (error: URLError)",
     "sectors/ent/og-src/stage-control.html (404)",
     "sectors/ent/og-src/home.html (404)",
     "sectors/ent/og-src/family-exit-prevention-and-entrapment.html (404)",
@@ -1269,6 +1268,7 @@
    "pagesDiffer": [
     "where-to-check.html",
     "documentation-starting-today.html",
+    "the-regulator.html",
     "legal-advice-with-no-money.html",
     "what-this-book-might-have-wrong.html",
     "what-a-good-workplace-actually-looks-like.html",
@@ -1316,9 +1316,7 @@
     "the-peer-who-enforces.html",
     "surveillance.html"
    ],
-   "pagesMissingLive": [
-    "the-regulator.html (error: TimeoutError)"
-   ],
+   "pagesMissingLive": [],
    "description": "At Will: The coercive workplace. At Will: The coercive workplace. At Will: The coercive workplace. At Will: The coercive workplace. At Will: The coercive\u2026",
    "pageVersion": null,
    "tactics": [

@@ -34,7 +34,7 @@ Five causes of stale or conflicting data (detail in `OPEN-ITEMS.md` → "Why the
 4. **Tagged:** `[YOU]` = only the owner can do it; `[FG]` = from the Field Guide (safety/legal wording); Credits lines from
    the credit audit.
 5. **Ordered into a plan** by risk and dependency: 1 housekeeping (so nothing else goes stale) → 2 ship what's already
-   fixed (cheap, visible) → 3 credits → 4 build-script fixes touching every book → 5 safety/legal wording → 6 sources,
+   fixed (now: one full release round per book — all fixes, then one deploy) → 3 credits → 4 build-script fixes touching every book → 5 safety/legal wording → 6 sources,
    weight, SEO → 7 owner decisions.
 6. **Old lists retired:** each got a "superseded, see OPEN-ITEMS" banner; they stay as evidence only.
 Result: 138 open items, 1 file.
