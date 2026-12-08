@@ -19,7 +19,7 @@ import seo_common as S
 OUT = S.ROOT / "library/fractal"
 CONTACT = "dapperdadnfc@gmail.com"
 BOOK = {
-    "slug": "fractal", "contents_eyebrow": "Free to read · 8 essays and 26 sectors", "title": "The Fractal", "version": "v4",
+    "slug": "fractal", "contents_eyebrow": "Free to read · 8 essays and 26 sectors", "title": "The Fractal", "version": "v4.1",
     "fonts": ["Fraunces", "Spectral"],
     "theme": {"scheme": "dark", "bg": "#0A0B11", "fg": "#E7E5EE", "fg2": "#A9AAC0", "panel": "#141625",
               "line": "#1F2236", "glow": "#2a1d3d", "acc": "#E5A93C", "accink": "#0A0B11",
@@ -49,6 +49,31 @@ NOTICE_HTML = f"""<section class="fx-notice" id="notice" style="max-width:40rem;
 <p style="margin:0 0 12px"><b>What this is.</b> The Fractal is educational commentary and analysis. It describes how one pattern of manipulation can show up in a person, an institution and a society. Its examples illustrate patterns; they are not accusations that any particular person, organization or institution has done any particular thing.</p>
 <p style="margin:0 0 12px"><b>Opinion and interpretation.</b> The framings, comparisons and conclusions are the author&rsquo;s perspective. Where the book refers to real events, it draws on what has been publicly reported.</p>
 <p style="margin:0 0 12px"><b>Not advice.</b> Nothing here is legal, medical, psychological, financial or religious advice, or a diagnosis of anyone. If you are in danger, contact emergency services.</p>
+<p style="margin:0 0 12px"><b>Privacy facts.</b> No ads, no cookies, no accounts. Your place, text size and progress are kept only in this browser on your device. Only an anonymous page visit is counted, through Cloudflare Web Analytics.</p>
+<p style="margin:0 0 6px"><b>Terms and who coined them.</b> Each of the thirty techniques carries its own line saying where the name comes from. Other named ideas in the book:</p>
+<ul style="margin:0 0 12px;padding-left:1.2em">
+<li>Coercive control: the sociologist Evan Stark, <i>Coercive Control</i> (2007).</li>
+<li>Stockholm syndrome: named after a 1973 bank siege in Stockholm; the name is credited to the psychiatrist Nils Bejerot.</li>
+<li>Moral injury: the psychiatrist Jonathan Shay, <i>Achilles in Vietnam</i> (1994).</li>
+<li>Dorsal vagal shutdown: from Stephen Porges&rsquo;s polyvagal theory (1990s), which other researchers dispute.</li>
+<li>Fawn response: a term popularised by the therapist Pete Walker.</li>
+<li>Cognitive dissonance: the psychologist Leon Festinger (1957).</li>
+<li>Broken windows policing: after James Q. Wilson and George Kelling, &ldquo;Broken Windows&rdquo;, <i>The Atlantic</i> (1982).</li>
+<li>Regulatory capture: the economist George Stigler (1971).</li>
+<li>Planned obsolescence: popularised by Bernard London&rsquo;s 1932 pamphlet.</li>
+</ul>
+<p style="margin:0 0 6px"><b>Earlier work on the same ground.</b> Others mapped parts of this pattern before. These are good places to check the book&rsquo;s claims against:</p>
+<ul style="margin:0 0 12px;padding-left:1.2em">
+<li>Albert Biderman, Chart of Coercion (1957).</li>
+<li>Paulo Freire, <i>Pedagogy of the Oppressed</i> (1968).</li>
+<li>Ivan Illich, <i>Deschooling Society</i> (1971) and <i>Medical Nemesis</i> (1975).</li>
+<li>Jack D. Forbes, <i>Columbus and Other Cannibals</i> (1979).</li>
+<li>Donald Dutton and Susan Painter on traumatic bonding (1981).</li>
+<li>Judith Herman, <i>Trauma and Recovery</i> (1992).</li>
+<li>Walter Wink, <i>Engaging the Powers</i> (1992).</li>
+<li>Evan Stark, <i>Coercive Control</i> (2007).</li>
+<li>Miranda Fricker, <i>Epistemic Injustice</i> (2007).</li>
+</ul>
 <p style="margin:0 0 12px"><b>Corrections.</b> If you find a factual error, write to <a href="mailto:{CONTACT}" style="color:#E5A93C">{CONTACT}</a> and it will be reviewed and corrected.</p>
 <p style="margin:0">{S.LICENSE_LINE} <a href="/fractal/contents" style="color:#E5A93C">Read it chapter by chapter</a>.</p>
 {{CHAPTER_LINKS}}
@@ -99,12 +124,15 @@ def render_sector(sec, data):
         out.append(f"<h2>Stage {s['n']}: {S.esc(s['name'])}</h2><p><em>{S.esc(s['fn'])}</em></p>")
         for t in by_stage[sk]:
             ess = data["essence"].get(str(t["num"]), "")
+            nb = data.get("namedBy", {}).get(str(t["num"]), "")
             out.append(f"<h3>{int(t['num']):02d} · {S.esc(t['name'])}</h3>")
             if ess:
                 out.append(f"<p><em>{S.esc(ess)}</em></p>")
-            out.append(f"<p><strong>Individual.</strong> {S.esc(t['ind'])}</p>"
-                       f"<p><strong>Institutional.</strong> {S.esc(t['inst'])}</p>"
-                       f"<p><strong>Civilizational.</strong> {S.esc(t['civ'])}</p>")
+            if nb:
+                out.append(f'<p class="named-by"><small>Where the name comes from: {S.esc(nb)}</small></p>')
+            for key, lab in (("ind", "Individual"), ("inst", "Institutional"), ("civ", "Civilizational")):
+                ps = [p.strip() for p in re.split(r"\n\s*\n", t[key]) if p.strip()]
+                out.append(f"<p><strong>{lab}.</strong> {S.esc(ps[0])}</p>" + "".join(f"<p>{S.esc(p)}</p>" for p in ps[1:]))
     return "\n".join(out)
 
 
@@ -169,6 +197,12 @@ def patch_index(h, chs):
     assert anchor in h, "fractal: updates heading not found"
     if "v4 &middot; November 8, 2026" not in h:
         h = h.replace(anchor, anchor + "          " + entry + "\n", 1)
+    entry41 = ('<p class="ch-p"><b>v4.1 &middot; December 8, 2026.</b> Each of the thirty techniques now says where its '
+               'name comes from, and the notice lists who coined the other named ideas and earlier work on the same ground. '
+               'Fixed two techniques whose one-line summaries were swapped (Spiritual Bypassing and Financial Control). '
+               'Long paragraphs are broken up for easier reading, and the notice now states the privacy facts.</p>')
+    if "v4.1 &middot; December 8, 2026" not in h:
+        h = h.replace(anchor, anchor + "          " + entry41 + "\n", 1)
     i = h.find('<div id="nf-chrome"')
     links = "".join(f'<li><a href="/{BOOK["slug"]}/{c["slug"]}" style="color:inherit">{S.esc(c["title"])}</a></li>'
                     for c in chs if (BOOK["slug"] != "festival" or c["eyebrow"].startswith("Guide for")))

@@ -73,7 +73,7 @@ seals and music go last.** One release round per book (a–f above), definition 
   8. [x] The Sacred Divide (v6 → v6.1 built 8 Dec, not deployed; waits on "deploy faith")
   9. [x] The Festie Bible (v11 → v11.1 built 8 Dec, not deployed; waits on "deploy festival")
   10. [x] The Repair (v4 → v4.1 built 8 Dec, not deployed; waits on "deploy repair")
-  11. [ ] The Fractal (v4; read the live diff first; credits RED) — Fractal² stays its own track (see "Built but never deployed")
+  11. [x] The Fractal (v4 → v4.1 built 8 Dec, not deployed; waits on "deploy fractal"; owner items open below) — Fractal² stays its own track (see "Built but never deployed")
 - **Tier D: full remakes on `docs/BOOK-FLOW-V4.md`, one book at a time, no interim deploys**
   12. [ ] The Silence (outline ready; also builds the shared Step 0 tooling) — *assumed to be the "another"; swap with Repair if not*
   13. [ ] At Will  14. [ ] The Slow Take  15. [ ] The Loop
@@ -220,7 +220,10 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 ### The Fractal and Fractal²
 - Live check 8 Dec: DRIFT 20/56; Netlify 2026-11-23 `6b03b7368c`; cover = MATCH (live = HEAD)
 - [ ] Credits: Fractal 46 Tier A / 33 Tier B; Fractal² 39 / 23. Fix through the template reading `attributions.tsv` [credit audit].
-- [ ] 26 sector pages have swapped definitions.
+- [x] 26 sector pages have swapped definitions. Fixed 8 Dec in v4.1: the one-line summaries for 25 Spiritual Bypassing and 26 Financial Control were swapped in the book's data; now matched.
+- [x] 2026-12-08 v4.1 (built, not deployed): "Where the name comes from" under 22 of the 30 techniques in the app and on every sector page (same lines as Sacred Divide, from `attributions.tsv`); notice gains privacy facts (the book keeps place, text size and progress in the browser: now disclosed), a "Terms and who coined them" list (coercive control, Stockholm syndrome, moral injury, polyvagal marked as disputed, fawn, cognitive dissonance, broken windows, regulatory capture, planned obsolescence) and an "Earlier work on the same ground" list (Biderman, Freire, Illich, Forbes, Dutton and Painter, Herman, Wink, Stark, Fricker). Long paragraphs split in the book's data: 190 essay blocks, 30 narratives, 25 scale entries; the app now shows narrative and scale paragraphs separately (`paras()`, renderer checked in node, not in a browser). Left as written: 101 scale entries and 3 essay blocks that are each one long sentence, and every "had a gate installed" callout.
+- [ ] [YOU] The 101 one-sentence scale entries over 90 words are the book's cumulative style. Split them by hand, or leave?
+- [ ] verify_seo reports 1,905 failures, all in `library/fractal/sectors/ent/` (the old Entertainment build), the same before and after v4.1. They clear when that folder's fate is decided (see the 404 item).
 - [ ] 30 vs 26 sectors and 2,700 vs 2,340 examples disagree.
 - [ ] Zero outside sources; "by design" contradiction; Mirror numbering; absolutes to soften.
 - [ ] 7.8 MB; help line; "pattern, not cult" wording; check citations.

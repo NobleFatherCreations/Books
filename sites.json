@@ -618,8 +618,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v4",
+      "version": "v4.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v4.1",
+          "summary": "Where each technique's name comes from; terms and earlier-work lists; privacy facts; fixed the swapped Spiritual Bypassing / Financial Control summaries; long paragraphs split (built, not deployed)"
+        },
         {
           "date": "2026-11-08",
           "version": "v4",
