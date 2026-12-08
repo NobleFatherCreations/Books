@@ -1,3 +1,5 @@
+> **Superseded (2026-12-08).** Pending work now lives only in `docs/OPEN-ITEMS.md`; live state only in `docs/STATUS.md` (run `python3 scripts/live-status.py`). This file is a historical snapshot.
+
 # Master book audit, 7 December 2026
 
 What is still to fix in each of the 17 books and tools, in five areas: SEO, source credits, the rhyme change, an always-available exit button, and the "no ads, no tracking, no anything" claim for grants.

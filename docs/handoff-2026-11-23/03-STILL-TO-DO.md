@@ -1,3 +1,5 @@
+> **Superseded (2026-12-08).** Pending work now lives only in `docs/OPEN-ITEMS.md`; live state only in `docs/STATUS.md` (run `python3 scripts/live-status.py`). This file is a historical snapshot.
+
 # Still to do (as of 2026-11-23)
 
 ## A. The owner's decisions (ask in one message, early)

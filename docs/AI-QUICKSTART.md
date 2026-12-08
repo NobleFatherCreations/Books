@@ -1,3 +1,5 @@
+> **Live state here may be stale.** Run `python3 scripts/live-status.py` and read `docs/STATUS.md` for what is live now; pending work is in `docs/OPEN-ITEMS.md`.
+
 > **2026-11-23: this page is out of date. Read `docs/handoff-2026-11-23/00-START-HERE.md` instead.**
 
 > **Fractal² intro / design system: read `docs/FABLE-HANDOFF.md` section 0 first** (v9 is live since 2026-11-12), then `docs/DESIGN-SYSTEM-FIELD-REPORT.md`.

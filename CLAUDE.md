@@ -1,5 +1,7 @@
 # Noble Father Creations — Standing Rules
 
+**EVERY SESSION, BEFORE ANYTHING ELSE: run `python3 scripts/live-status.py` (about 1 minute) and read `docs/STATUS.md`.** That generated page is the only source for what is live (repo vs live byte check on every page, live counts, meta descriptions, beacon). Pending work lives only in `docs/OPEN-ITEMS.md`. Every other note, handoff, audit or MEMORY line is a dated snapshot: where it disagrees with STATUS.md about live state, STATUS.md wins; where it lists work, check OPEN-ITEMS.md. New findings go into OPEN-ITEMS.md, never a new list. After any deploy, re-run with `--only <slug>` and tick what it fixed.
+
 **Continuing The Weighing (scale)? Read `docs/HANDOFF-WEIGHING-2026-11-24.md` first, then `docs/AUDIT-WEIGHING-2026-11-24.md`** (skill-by-skill recheck, fixes, order of work): writing finished and frozen; next is Phase 4 design.
 
 **Starting the next book (or any book rewrite/redesign)? Read `docs/BOOK-FLOW-V3.md` first**: the proven start-to-finish flow from The Long After v6.
