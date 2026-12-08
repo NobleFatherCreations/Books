@@ -14,7 +14,7 @@ Per site:  MATCH   every repo page is byte-identical to live
            DOWN    the cover page did not load
 --quick checks the cover page only. Read-only: it never deploys or edits a page.
 """
-import argparse, datetime, hashlib, json, os, re, sys, urllib.request, urllib.error
+import argparse, datetime, hashlib, json, os, re, subprocess, sys, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -132,6 +132,20 @@ def urlpath_is_cover(path, t):
     return t["files"].get(path) == "/"
 
 
+def stranded_branches():
+    """Remote branches holding commits this branch does not have: work that will be lost or go stale."""
+    sh = lambda *a: subprocess.run(a, cwd=ROOT, capture_output=True, text=True).stdout
+    sh("git", "fetch", "-q", "origin")
+    out = []
+    for b in sh("git", "branch", "-r").split():
+        if "->" in b or b == "origin/HEAD" or not b.startswith("origin/"):
+            continue
+        n = sh("git", "rev-list", "--count", "HEAD.." + b).strip()
+        if n and n != "0":
+            out.append((b, int(n), sh("git", "log", "-1", "--format=%cs %s", b).strip()[:110]))
+    return out
+
+
 def write(rows, quick):
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     (ROOT / "status").mkdir(exist_ok=True)
@@ -154,6 +168,10 @@ def write(rows, quick):
             L.append("")
     L += ["DRIFT means repo and live differ. Usually the repo has unshipped fixes (it needs a redeploy you name),",
           "but it can also mean someone deployed from somewhere else. Check `sites.json` → changelog before deploying."]
+    sb = stranded_branches()
+    L += ["", "## Branches with work this branch does not have", ""]
+    L += [f"- `{b}`: {n} commit(s), last: {s}. Merge it (`git merge {b}`) before trusting anything above." for b, n, s in sb] or \
+         ["None. Every branch on GitHub is merged into this one."]
     (ROOT / "docs/STATUS.md").write_text("\n".join(L) + "\n")
 
 

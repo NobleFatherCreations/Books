@@ -282,19 +282,10 @@
       "repoPath": "instruments/playbook/site",
       "dataSource": "content/playbook-data.json",
       "lastDeploy": {
-<<<<<<< HEAD
         "date": "2026-12-06",
         "version": "v22",
         "deployId": "6b14b86c5e422a36e5fd2fc9",
         "note": "Deployed from branch claude/zealous-hopper-g8rq5d (credits). That deploy did NOT include the Nov 23 v21 rebuild + share cards (deploy 6b03cf36587e5ba42a90e549 was replaced). Both merged 2026-12-08 as v23, built, not deployed."
-=======
-        "date": "2026-11-23",
-        "version": "v19",
-        "deployId": "6b03aef75e6558b18ffa36fb",
-        "method": "netlify MCP deploy-site -> npx @netlify/mcp from a staging copy of instruments/playbook/site (328 files, 15 MB)",
-        "verified": "verify-deployed: 322 files identical to live; llms.txt linked in head and footer of app and plain pages (curl); suite 107/107",
-        "replaced": "v19 deploy 6ae0da00e86b4d164b8a4f3f"
->>>>>>> origin/claude/intelligent-turing-9z46ea
       },
       "openItems": [
         {
