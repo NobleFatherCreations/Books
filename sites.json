@@ -447,8 +447,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v6",
+      "version": "v6.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v6.1",
+          "summary": "Built, not deployed: Grown-Up Corners credit the people behind borrowed ideas (Fitzgerald for tricky people, Hamilton, Singer, Gottman, Skinner, Darley and Latane, Hassan, Siegel), negging re-attributed to pickup-artist guides, a where-these-ideas-come-from list in Resources, a corrections address on the back page, 3 long paragraphs split."
+        },
         {
           "date": "2026-11-08",
           "version": "v6",

@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 
 OUT = S.ROOT / "library/children"
 BOOK = {
-    "slug": "children", "contents_eyebrow": "Free to read · 28 missions and the toolkit", "title": "Playground Protectors", "version": "v6",
+    "slug": "children", "contents_eyebrow": "Free to read · 28 missions and the toolkit", "title": "Playground Protectors", "version": "v6.1",
     "alternateName": "Shaela's Complete Guide to Tricky People, Power-Ups, and Real Friendships",
     "fonts": ["Baloo 2", "Nunito"],
     "theme": {"scheme": "light", "bg": "#FFFEFA", "fg": "#221A4A", "fg2": "#4A4470", "panel": "#FFF7E8",
@@ -255,6 +255,11 @@ def patch_index(h, chs):
              'wording is clearer.</p>')
     if "v6 · November 8, 2026" not in h:
         h = h.replace('<div class="plate-tag">UPDATES</div>', '<div class="plate-tag">UPDATES</div> ' + entry, 1)
+    entry61 = ('<p><b>v6.1 · December 8, 2026.</b> The Grown-Up Corners now name the people behind the ideas they borrow, '
+               'including Pattie Fitzgerald, who coined “tricky people”. Resources has a new list of where these ideas come '
+               'from, and the back page has an address for corrections.</p>')
+    if "v6.1 · December 8, 2026" not in h:
+        h = h.replace('<div class="plate-tag">UPDATES</div>', '<div class="plate-tag">UPDATES</div> ' + entry61, 1)
     return h
 
 

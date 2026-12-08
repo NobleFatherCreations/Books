@@ -65,8 +65,8 @@ seals and music go last.** One release round per book (a–f above), definition 
   2. [ ] The Weighing (live v5.6 = repo; 11 open lines incl. comp gaps + credits AMBER)
 - **Tier B: mature books that match live**
   3. [ ] Pattern Decoder v23 (every book links to it; credits complete; restores the 23 Nov work live lost)
-  4. [ ] The Fracture (v6)
-  5. [ ] Playground Protectors (v6; children: safety lines first; credits RED)
+  4. [x] The Fracture (v6 → v6.1 built 8 Dec, not deployed)
+  5. [x] Playground Protectors (v6 → v6.1 built 8 Dec, not deployed; owner items open below)
   6. [ ] The Sovereign Divine Feminine (v6; credits RED)
   7. [ ] The Festie Codex (v15; credits AMBER)
 - **Tier C: mature books behind live**
@@ -241,12 +241,13 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 
 ### Playground Protectors (children's book)
 - Live check 8 Dec: MATCH 0/37; Netlify 2026-11-23 `6b03b6ea22`; cover = MATCH (live = HEAD)
-- [ ] Credits: 6 Tier A incl. "tricky people" (125 uses; widely credited to Pattie Fitzgerald, Safely Ever After: confirm, then credit) [credit audit].
-- [ ] Leave button and help line.
+- [x] Credits: 6 Tier A incl. "tricky people" [credit audit]. 8 Dec, v6.1 built (not deployed): Fitzgerald confirmed (SheKnows: "The term tricky person was coined by Pattie Fitzgerald") and credited in the grown-ups' note; Grown-Up Corners credit Hamilton, Singer, Gottman, Skinner, Darley and Latané, Hassan, Siegel; "negging" re-attributed from "psychologists" to pickup-artist guides (Strauss).
+- [~] Leave button and help line: Childhelp line already in the notice and Resources. A Leave (quick-exit) button is a design addition [YOU: yes/no, picked by picture].
 - [ ] 56k words / 4.3 MB.
-- [ ] "Shaela" — confirm no real child is identifiable.
-- [ ] No scene where a child confronts an adult; check body-safety terms.
-- [ ] Sources list.
+- [ ] "Shaela" — confirm no real child is identifiable [YOU]. The author note says the book was written for his daughter.
+- [ ] No scene where a child confronts an adult [YOU/read-through]. Body-safety terms: the book has none (it covers social manipulation, not body safety); whether to add any is [YOU].
+- [x] Sources list: 8 Dec "Where these ideas come from" card added to Resources (10 entries). Corrections email added to the back page.
+- [ ] Copyright page still says "All rights reserved" next to the CC licence line: wording depends on the licence decision [YOU].
 
 ### The Festie Bible
 - Live check 8 Dec: DRIFT 293/293; Netlify 2026-11-09 `6af11b8a64`; cover = live = 2026-11-08 33a7b5fb5 "Free wins: IndexNow key file + post-deploy ping script; every chapter/" — 2 later commit(s) on HEAD changed it
