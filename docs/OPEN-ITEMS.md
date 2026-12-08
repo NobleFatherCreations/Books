@@ -177,6 +177,9 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Live says 310 tactics [REDEPLOY]. Meta description repeats tagline.
 - [ ] Sources for the male-victim statistics; route to 1in6 / MaleSurvivor; add comparison with women's experiences [FG].
 - [ ] Licence line, contact email, corrections, professionals link, help line.
+- [x] 2026-12-08 remake prep, no text changed: Phase 1 move into `content/silence-v2/` (46 chapters, 7 parts; every word of the live book is there, checked by word count against the page's own data) and Phase 2 baseline reports there (READABILITY, MESO, TAXONOMY, WORKLIST). Baseline: 11,164 words; 1 paragraph over 90 words, 18 at 61–90; 14 chapters over their reading grade; 7 legal claims naming no place; 0 Decoder links; no chapter ends with a link onward. `book.json` is a draft holding only what measuring needs.
+- [ ] Phase 1 gate (the moved book builds and matches the live text) waits on Step 0's generic builder, which is not built yet.
+- [ ] [YOU] Phase 0 intake (up to 4 questions: depth, voice, example-story label, deploy scope), then approve the outline in `docs/handoff-2026-11-23/05-NEXT-BOOK-PLAN.md` before any rewriting starts.
 
 ### The Repair
 - Live check 8 Dec: DRIFT 50/50; Netlify 2026-11-21 `6b0205404c`; cover = live = 2026-11-21 1269ada6e "Book pages: new covers, full seal menu everywhere, no-analytics line r" — 1 later commit(s) on HEAD changed it

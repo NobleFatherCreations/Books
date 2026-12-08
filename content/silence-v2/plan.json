@@ -1,0 +1,704 @@
+{
+ "parts": [
+  {
+   "id": "i",
+   "title": "Why nobody asked",
+   "blurb": "The gap, stated once. And the two things most likely to derail you before chapter seven — being recruited, or being told this doesn’t count.",
+   "chapters": [
+    "nobody-asked-and-you-noticed",
+    "the-numbers-honestly",
+    "why-this-sits-beside-the-book-for-women-not-instead-of-it",
+    "the-three-doors-that-were-closed",
+    "what-youll-be-accused-of-for-reading-this",
+    "the-manosphere-will-offer-to-help"
+   ]
+  },
+  {
+   "id": "ii",
+   "title": "What it looks like when it’s you",
+   "blurb": "The same injury the rest of this library describes, arriving in a body nobody expects to be carrying it.",
+   "chapters": [
+    "the-fog",
+    "being-managed",
+    "money",
+    "your-friends-one-at-a-time",
+    "sex-as-currency",
+    "the-children-as-leverage",
+    "being-provoked-into-being-the-bad-one",
+    "the-thing-you-cant-say-without-sounding-like-a-monster"
+   ]
+  },
+  {
+   "id": "iii",
+   "title": "The machinery",
+   "blurb": "Reversal, threats, violence, and the specific gauntlet a man walks through the systems that are supposed to help.",
+   "chapters": [
+    "the-reversal",
+    "threats-about-the-children",
+    "the-police-call",
+    "violence-youre-not-allowed-to-name",
+    "your-job-and-your-reputation",
+    "immigration-visas-and-status",
+    "your-own-family-taking-her-side",
+    "systems-abuse"
+   ]
+  },
+  {
+   "id": "iv",
+   "title": "Why you haven’t said anything",
+   "blurb": "Shame, size, and disbelief — and what each one is actually made of, specifically, for you.",
+   "chapters": [
+    "shame-specifically",
+    "i-could-have-stopped-it",
+    "the-friend-who-laughed",
+    "the-service-that-turned-you-away",
+    "being-bigger",
+    "being-told-youre-the-statistic",
+    "what-silence-has-actually-cost-you"
+   ]
+  },
+  {
+   "id": "v",
+   "title": "What is actually available",
+   "blurb": "Real help exists. Here is how to find it, document for it, and use it — and one chapter to hand to a friend.",
+   "chapters": [
+    "what-help-exists",
+    "what-to-document-starting-today",
+    "the-legal-picture-honestly",
+    "money-and-housing",
+    "if-there-are-children",
+    "telling-one-person",
+    "what-a-good-friend-does"
+   ]
+  },
+  {
+   "id": "vi",
+   "title": "The mirror",
+   "blurb": "The Weighing’s standard, applied without softening, because this book cannot become a shield for the wrong reader.",
+   "chapters": [
+    "am-i-the-one-doing-it",
+    "when-both-people-are-doing-it",
+    "the-honest-complication",
+    "if-you-have-done-both"
+   ]
+  },
+  {
+   "id": "vii",
+   "title": "Out and after",
+   "blurb": "Leaving, the first six months, and what comes after — landing on the thing most of you actually came for.",
+   "chapters": [
+    "leaving",
+    "the-first-six-months",
+    "the-friends-you-lost",
+    "your-body-afterwards",
+    "being-a-father-from-here",
+    "what-you-can-still-have"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "slug": "nobody-asked-and-you-noticed",
+   "part": "i",
+   "n": 1,
+   "title": "Nobody asked, and you noticed",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "hoovering-relief-bait",
+    "legal-administrative-threats"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-numbers-honestly",
+   "part": "i",
+   "n": 2,
+   "title": "The numbers, honestly",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "minimization",
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "why-this-sits-beside-the-book-for-women-not-instead-of-it",
+   "part": "i",
+   "n": 3,
+   "title": "Why this sits beside the book for women, not instead of it",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-three-doors-that-were-closed",
+   "part": "i",
+   "n": 4,
+   "title": "The three doors that were closed",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-youll-be-accused-of-for-reading-this",
+   "part": "i",
+   "n": 5,
+   "title": "What you’ll be accused of for reading this",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-manosphere-will-offer-to-help",
+   "part": "i",
+   "n": 6,
+   "title": "The manosphere will offer to help",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-fog",
+   "part": "ii",
+   "n": 7,
+   "title": "The fog",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "being-managed",
+   "part": "ii",
+   "n": 8,
+   "title": "Being managed",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "money",
+   "part": "ii",
+   "n": 9,
+   "title": "Money",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "financial-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "your-friends-one-at-a-time",
+   "part": "ii",
+   "n": 10,
+   "title": "Your friends, one at a time",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "sex-as-currency",
+   "part": "ii",
+   "n": 11,
+   "title": "Sex as currency",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-children-as-leverage",
+   "part": "ii",
+   "n": 12,
+   "title": "The children as leverage",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "children-as-leverage",
+    "intimidation",
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "being-provoked-into-being-the-bad-one",
+   "part": "ii",
+   "n": 13,
+   "title": "Being provoked into being the bad one",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-thing-you-cant-say-without-sounding-like-a-monster",
+   "part": "ii",
+   "n": 14,
+   "title": "The thing you can’t say without sounding like a monster",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-reversal",
+   "part": "iii",
+   "n": 15,
+   "title": "The reversal",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-administrative-threats",
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "threats-about-the-children",
+   "part": "iii",
+   "n": 16,
+   "title": "Threats about the children",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation",
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-police-call",
+   "part": "iii",
+   "n": 17,
+   "title": "The police call",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-administrative-threats",
+    "legal-abuse",
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "violence-youre-not-allowed-to-name",
+   "part": "iii",
+   "n": 18,
+   "title": "Violence you’re not allowed to name",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "your-job-and-your-reputation",
+   "part": "iii",
+   "n": 19,
+   "title": "Your job and your reputation",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "smear-campaigns",
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "immigration-visas-and-status",
+   "part": "iii",
+   "n": 20,
+   "title": "Immigration, visas, and status",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "your-own-family-taking-her-side",
+   "part": "iii",
+   "n": 21,
+   "title": "Your own family, taking her side",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "hoovering-relief-bait",
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "systems-abuse",
+   "part": "iii",
+   "n": 22,
+   "title": "Systems abuse",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "administrative-escalation",
+    "legal-abuse",
+    "legal-administrative-threats"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "shame-specifically",
+   "part": "iv",
+   "n": 23,
+   "title": "Shame, specifically",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "i-could-have-stopped-it",
+   "part": "iv",
+   "n": 24,
+   "title": "“I could have stopped it”",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-friend-who-laughed",
+   "part": "iv",
+   "n": 25,
+   "title": "The friend who laughed",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-service-that-turned-you-away",
+   "part": "iv",
+   "n": 26,
+   "title": "The service that turned you away",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "being-bigger",
+   "part": "iv",
+   "n": 27,
+   "title": "Being bigger",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "being-told-youre-the-statistic",
+   "part": "iv",
+   "n": 28,
+   "title": "Being told you’re the statistic",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-silence-has-actually-cost-you",
+   "part": "iv",
+   "n": 29,
+   "title": "What silence has actually cost you",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "sleep-deprivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-help-exists",
+   "part": "v",
+   "n": 30,
+   "title": "What help exists",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse",
+    "legal-administrative-threats"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-to-document-starting-today",
+   "part": "v",
+   "n": 31,
+   "title": "What to document, starting today",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "monitoring-surveillance",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-legal-picture-honestly",
+   "part": "v",
+   "n": 32,
+   "title": "The legal picture, honestly",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse",
+    "legal-administrative-threats",
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "money-and-housing",
+   "part": "v",
+   "n": 33,
+   "title": "Money and housing",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "administrative-escalation",
+    "sleep-deprivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "if-there-are-children",
+   "part": "v",
+   "n": 34,
+   "title": "If there are children",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "telling-one-person",
+   "part": "v",
+   "n": 35,
+   "title": "Telling one person",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-a-good-friend-does",
+   "part": "v",
+   "n": 36,
+   "title": "What a good friend does",
+   "minutes": 5,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "am-i-the-one-doing-it",
+   "part": "vi",
+   "n": 37,
+   "title": "Am I the one doing it?",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation",
+    "gaslighting",
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-both-people-are-doing-it",
+   "part": "vi",
+   "n": 38,
+   "title": "When both people are doing it",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-honest-complication",
+   "part": "vi",
+   "n": 39,
+   "title": "The honest complication",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "if-you-have-done-both",
+   "part": "vi",
+   "n": 40,
+   "title": "If you have done both",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "leaving",
+   "part": "vii",
+   "n": 41,
+   "title": "Leaving",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "administrative-escalation",
+    "legal-abuse",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-first-six-months",
+   "part": "vii",
+   "n": 42,
+   "title": "The first six months",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse",
+    "administrative-escalation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-friends-you-lost",
+   "part": "vii",
+   "n": 43,
+   "title": "The friends you lost",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "hoovering-relief-bait"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "your-body-afterwards",
+   "part": "vii",
+   "n": 44,
+   "title": "Your body afterwards",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation",
+    "sleep-deprivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "being-a-father-from-here",
+   "part": "vii",
+   "n": 45,
+   "title": "Being a father from here",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "administrative-escalation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-you-can-still-have",
+   "part": "vii",
+   "n": 46,
+   "title": "What you can still have",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  }
+ ]
+}
