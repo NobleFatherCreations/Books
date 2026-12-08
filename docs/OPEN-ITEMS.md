@@ -67,7 +67,7 @@ seals and music go last.** One release round per book (a–f above), definition 
   3. [ ] Pattern Decoder v23 (every book links to it; credits complete; restores the 23 Nov work live lost)
   4. [x] The Fracture (v6 → v6.1 built 8 Dec, not deployed)
   5. [x] Playground Protectors (v6 → v6.1 built 8 Dec, not deployed; owner items open below)
-  6. [ ] The Sovereign Divine Feminine (v6; credits RED)
+  6. [x] The Sovereign Divine Feminine (v6 → v6.1 built 8 Dec, not deployed; owner items open below)
   7. [ ] The Festie Codex (v15; credits AMBER)
 - **Tier C: mature books behind live**
   8. [ ] The Sacred Divide (v6; credits RED)
@@ -234,8 +234,10 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 
 ### The Sovereign Divine Feminine
 - Live check 8 Dec: MATCH 0/48; Netlify 2026-11-23 `6b03b6deae`; cover = MATCH (live = HEAD)
-- [ ] Credits: 21 Tier A, 15 Tier B. No originator is named anywhere (Stark, Freyd, de Becker, Hassan, Lifton, Siegel, Walker) [credit audit].
-- [ ] Help line, licence line, 4.5 MB, reading grade 10.
+- [x] Credits: 21 Tier A, 15 Tier B [credit audit]. 8 Dec, v6.1 built (not deployed): a "Where the names come from" line after the mission in 20 chapters + "Terms and who coined them" (27 entries) at the end of Appendix C. Maternal gatekeeping credited with a note that the book widens Allen and Hawkins' meaning.
+- [x] FOUND 8 Dec and fixed in v6.1: the live copyright panel shows the unfilled template line "Copyright (c) [Year] [Author Name]. All rights reserved." (the v6 build's regex never matched it). Now the licence line + corrections email.
+- [x] FOUND 8 Dec and fixed: six chapter openings (Ch 7, 13, 15, 28, 31, 36) and Ch 33's were split mid-sentence into a bullet; rejoined.
+- [~] Help line: 8 Dec added US DV hotline (1-800-799-7233, text START to 88788) and 988 to Safety First. Licence line: done (above). Still open: 4.5 MB, reading grade 10.
 - [ ] Reword the mirror-scene confrontation; define who "woman" means here; add a line for secular readers.
 - [ ] Define SOVEREIGN terms on its pages.
 

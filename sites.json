@@ -402,8 +402,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v6",
+      "version": "v6.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v6.1",
+          "summary": "Built, not deployed: chapters name who coined the tactics they teach (Stark, Freyd, de Becker, Forward, Hassan, Lifton, Walker and others) plus a terms list in Appendix C; the copyright panel's unfilled [Year] [Author Name] template line replaced with the licence and a corrections address; US DV hotline and 988 in Safety First; six chapter openings split mid-sentence rejoined."
+        },
         {
           "date": "2026-11-08",
           "version": "v6",
