@@ -268,7 +268,8 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] 3.9 MB: lazy-load.
 - [ ] Open items: real-device frame rate, daylight theme, print stylesheet, screen-reader pass, clinical read of safety scripts (`docs/DECODER-REVIEW-CHECKLIST.md`), human read of auto-bolding and the 58 quote entries, Astra font lacks + and %, stale DESIGN.md, add `scripts/verify-decoder.mjs`.
 - [ ] [YOU] Skim the 55 new "Also called" names in `content/decoder-v21/aliases.json`.
-- [ ] "Does not track" wording vs the beacon.
+- [x] 2026-12-08 Privacy note already said the page counts anonymous visits; it now names the counter (Cloudflare Web Analytics, no cookie). Licence (rel="license") and a corrections email added to the guide's About view and the "How this guide is made" page. Rebuilt v23 (still not deployed); only 8 built files changed; source check 69/69, attribution register 0 errors.
+- [x] 2026-12-08 Repo v23 says 335 everywhere (manifest check 0 disagreements); the live "310" goes when v23 ships.
 
 ### The Root
 - Live check 8 Dec: DRIFT 1/1; Netlify 2026-09-01 `6a9737be38`; cover = live = 2026-09-01 43a255e79 "Sync repo to match live for the 9 older projects that had drifted" — 3 later commit(s) on HEAD changed it

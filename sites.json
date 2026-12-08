@@ -155,8 +155,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v22",
+      "version": "v23",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v23",
+          "summary": "v23 (built 8 Dec, not deployed): on top of the deeper pages and checked sources, the privacy note names the one anonymous visit counter (Cloudflare Web Analytics, no cookie); the guide's About view and 'How this guide is made' page show the CC BY-NC-ND 4.0 licence and an email address for corrections. NOT yet deployed."
+        },
         {
           "date": "2026-12-08",
           "version": "v23 (built, not deployed)",

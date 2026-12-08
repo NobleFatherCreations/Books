@@ -417,7 +417,7 @@ ABOUT = """<main class="view"><nav class="crumbs" aria-label="You are here"><a h
 <ul><li><b>Research:</b> a study, review or academic book about the tactic.</li><li><b>Where the name comes from:</b> the work that first named it.</li><li><b>Popular book:</b> a widely read book that describes it.</li></ul>
 <p>Many tactics have no source listed. Some are everyday terms with little formal study, and some have not been checked yet. A missing source is not a claim that no research exists.</p></section>
 <section class="blk"><h2>Safety</h2><p>Entries that can involve danger open with a safety note and a link to helplines by country. A green Leave button on every page, or pressing Escape twice, switches straight to a weather page. Nothing you type or tick is sent anywhere, and nothing is stored unless you turn saving on.</p></section>
-<section class="blk"><h2>Updates and licence</h2><p>Each page shows the date it last changed. The guide's version history is in the guide under Settings. It is by Shae Stovell (Noble Father Creations), free to share with credit under CC BY-NC-ND 4.0: no selling and no edited copies.</p></section>
+<section class="blk"><h2>Updates, corrections and licence</h2><p>Each page shows the date it last changed. The guide's version history is in the guide under Settings. It is by Shae Stovell (Noble Father Creations), free to share with credit under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a>: no selling and no edited copies.</p><p>Spotted an error, or a source that does not say what an entry says? Email dapperdadnfc@gmail.com. Corrections are made, dated and listed in the version history.</p></section>
 </main>"""
 
 
