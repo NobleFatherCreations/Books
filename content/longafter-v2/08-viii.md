@@ -17,7 +17,7 @@ Hypervigilance is a state of constant alert: scanning for danger, and reacting f
 - a racing heart, tight chest, shallow breathing
 - trouble sleeping. See [Sleep](ch:sleep).
 - feeling numb or shut down, which is the other side of the same system
-- going along with people to keep the peace, sometimes called fawning
+- going along with people to keep the peace, sometimes called fawning, a term from the therapist Pete Walker
 
 If you nodded at most of those, yep. You're in very ordinary company.
 
@@ -29,7 +29,7 @@ It retrains slowly, through lots of small, repeated experiences of real safety. 
 > Your body did its job well for a long time, and it's still doing it.
 
 ## Why do I feel spaced out or detached?
-That's often dissociation. Many people who lived with coercive control describe it: feeling far away, numb, as if you're watching yourself, losing chunks of time, or the world looking flat and unreal.
+That's often dissociation. Many people who lived with coercive control (Evan Stark's term for a pattern of control) describe it: feeling far away, numb, as if you're watching yourself, losing chunks of time, or the world looking flat and unreal.
 
 It's a survival response. When you couldn't fight or leave, your mind found a way to step back. After leaving, it can keep happening, especially when something reminds you of them.
 
@@ -549,7 +549,7 @@ short: A good therapist for trauma bond recovery and abuse understands coercive 
 ---
 You finally book the appointment, sit down, and try to explain. Then the therapist asks what you did to make them so angry. Cue the long walk to the bus stop, feeling worse than when you arrived.
 
-Not every therapist understands coercive control. A good one can help you loosen the trauma bond, settle your nervous system and rebuild trust in yourself. A poor fit can make you feel worse, or even take your ex's side.
+Not every therapist understands coercive control, the pattern of domination the sociologist Evan Stark named. A good one can help you loosen the trauma bond, settle your nervous system and rebuild trust in yourself. A poor fit can make you feel worse, or even take your ex's side.
 
 ## What should I look for in a therapist?
 - **Experience with domestic abuse and coercive control,** not just relationship problems.
