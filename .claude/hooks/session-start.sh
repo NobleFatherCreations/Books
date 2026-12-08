@@ -26,6 +26,10 @@ fi
 
 # Book index (.cache/library.db, git-ignored): refresh in the background so the hook never waits (full build ~2 min, refresh <5 s).
 mkdir -p "$PROJECT_DIR/.cache"
+"$PROJECT_DIR/scripts/autosync.sh" start </dev/null || true
 nohup python3 "$PROJECT_DIR/scripts/lib_index.py" > "$PROJECT_DIR/.cache/index.log" 2>&1 &
+# Live check of every site (~1 min, network) -> docs/STATUS.md, in the background.
+nohup python3 "$PROJECT_DIR/scripts/live-status.py" > "$PROJECT_DIR/.cache/live-status.log" 2>&1 &
+echo "🌐 docs/STATUS.md is being refreshed from the live sites (ready in ~1 min; log .cache/live-status.log)."
 echo "📚 Find things in the books, sources and notes with: python3 scripts/lib_query.py \"<words>\" (skill: book-recall). Live state: docs/STATUS.md. Work list: docs/OPEN-ITEMS.md."
 echo "✓ Session initialized"

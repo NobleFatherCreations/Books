@@ -23,6 +23,7 @@ learned, and the exact order of work. Read the files in order. Don't start from 
 | `BOOK-FLOW-V3.md`, `FAILURE-LOG-WEIGHING-V8.md`, `PROBLEMS-AND-FIXES-2026-11-23.md`, `CREDIT-AUDIT-REPORT.md` | Source documents the lessons and plan came from |
 
 ## Session routine (every session)
+**Steps 1, 2 and 6 now run automatically (hooks; see `docs/TOKEN-AND-RECALL-SYSTEM.md` §0). Check the hook messages and `docs/STATUS.md`.**
 Finding a fact in a book, source or note: query `scripts/lib_query.py` first, never open MEMORY.md or a built page whole (see `docs/TOKEN-AND-RECALL-SYSTEM.md`).
 1. `git fetch origin && git checkout main && git merge --ff-only origin/main` (or merge your branch into it).
 2. `python3 scripts/live-status.py` (≈1 min, all ~2,200 pages) → read `docs/STATUS.md`. Stranded branch listed? Merge it first.

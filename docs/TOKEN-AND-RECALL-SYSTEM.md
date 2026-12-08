@@ -1,5 +1,20 @@
 # Token and recall system (built 2026-12-08)
 
+## 0. What now happens automatically (no command needed)
+| When | What | Where |
+|---|---|---|
+| Session starts | Brings `main`'s newest work into the branch (only if clean); refreshes the book index; re-checks every live site → `docs/STATUS.md` (~1 min, background) | `.claude/hooks/session-start.sh`, `scripts/autosync.sh start` |
+| You send a message naming a book or saying deploy/design/credits/find | A ≤1 KB card: live state, open-item count and line, build command, must-read doc, which skill to use | `scripts/prompt_router.py` (UserPromptSubmit) |
+| Claude edits a .md/.html | That file is re-indexed | `.claude/hooks/reindex.sh` |
+| Claude finishes a turn | Commits everything, pushes the branch, merges into `main` and pushes it if it merges cleanly; a conflict makes Claude fix it (once) | `scripts/autosync.sh stop` |
+| You say "deploy X" | Skill `deploy-site`: lineage check → build → beacon → checks → version → staged deploy → live md5 → record | `.claude/skills/deploy-site` |
+| You say "wrap up" / done | Skill `session-wrap`: OPEN-ITEMS, MEMORY entry, plain summary | `.claude/skills/session-wrap` |
+| Any lookup | Skill `book-recall` → `lib_query.py` | `.claude/skills/book-recall` |
+Safe commands (index, status, verify scripts, git read/commit/merge) are pre-approved; deploys always ask; force-push,
+branch deletion and `reset --hard` are blocked. The impeccable design hook is now quiet on clean files and skips docs,
+sources and built output (it had been adding ~2 KB to edits of built pages). Off switch for auto-git: create `.claude/autosync-off`.
+
+
 Goal: every session starts current, spends few tokens getting oriented, and can find any detail in any book without
 opening whole files. This file records what was measured, what was built, what was checked in the pasted advice, and
 what only the owner can do.
@@ -67,7 +82,7 @@ live, plus stranded-branch check), `docs/OPEN-ITEMS.md` (only work list), `recor
 | `outputStyle: Concise`, `includeGitInstructions: false`, `disableBundledSkills` | Small gains, real costs | Not set: git instructions protect branch rules; bundled skills include ones the handoff uses. |
 | `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE`, `ENABLE_TOOL_SEARCH=auto:5` | Unverified values | Not set. Tool search is already on (deferred tools in every session). |
 | `model: opusplan` | Owner's choice of cost vs quality | Not set in the repo; pick per session with `/model`. |
-| Stop hook that auto-commits and pushes to `main` | **Rejected** | Parallel sessions would push half-finished work over each other, and the harness rule is "push only to the session branch". Replaced by the reminder hook plus the session routine (merge into `main` deliberately at the end). |
+| Stop hook that auto-commits and pushes to `main` | **Adopted with guards (owner asked for automation)** | Commits + pushes the session branch every turn; merges into `main` only when the merge is clean, in a separate worktree, never forced; a conflict is handed back to Claude once, then reported. `main` is the starting point for new sessions, not what is live (deploys are separate), so a clean merge of in-progress work is safe. |
 | RTK (token-compressing shell proxy) | Rejected for now | Third-party binary wrapping every command; unvetted. Our own scripts already print short output. |
 | Repo consolidation + archive folder | Done earlier on 8 Dec | Wookbook files imported to `archive/`; Wookbook and Castings to be archived on GitHub (owner). |
 | TAXONOMY.yaml IDs + link validator + pre-commit | Exists in parts | `site_manifest.json` + `manifest-check.py` hold shared facts; Long After has `TAXONOMY.md`. No new layer. |
@@ -76,8 +91,7 @@ live, plus stranded-branch check), `docs/OPEN-ITEMS.md` (only work list), `recor
 
 ## 4. Answers to the direct questions
 
-- **Auto-push vs local commit?** Commit locally often; push the session branch at the end; merge into `main`
-  deliberately. Never auto-push to `main`.
+- **Auto-push vs local commit?** Now automatic: every turn end commits, pushes, and merges into `main` when clean.
 - **Where do the books live?** In this repo only: `library/` (books), `instruments/`, `workshop/`, `hub/`;
   `sites.json` → `repoPath` maps each live URL to its folder.
 - **Your wife working on it too:** add her GitHub account as a collaborator on `NobleFatherCreations/Books`, she connects
