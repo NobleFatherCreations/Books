@@ -60,7 +60,7 @@ It usually starts small: the phone in another room, their number blocked, a box 
 - **Tell the story straight.** Write down what happened, plainly, in order. Read it when the good memories crowd in.
 - **Name the pull.** "This is the bond, not a sign." Saying it puts a little room between you and the feeling.
 - **Replace the comfort.** The relationship met some needs, even badly. Find other places for them: friends, routine, rest, things you enjoy.
-- **Support.** A therapist who understands coercive control can help, especially if the bond keeps pulling you back. See [Finding a therapist who understands this](ch:finding-a-therapist-who-understands-this).
+- **Support.** A therapist who understands coercive control (Evan Stark's term for a pattern of control) can help, especially if the bond keeps pulling you back. See [Finding a therapist who understands this](ch:finding-a-therapist-who-understands-this).
 - **Patience with yourself.** You're unlearning something your body learned very well.
 
 ## How long does a trauma bond last?
@@ -76,7 +76,7 @@ You can have loved them and also be trauma bonded to them. The two often sit tog
 ## Is a trauma bond the same as Stockholm syndrome?
 They're related, but they aren't the same thing.
 
-"Stockholm syndrome" comes from a bank siege in Stockholm in 1973. Some of the hostages defended their captors afterwards, and a psychiatrist advising the police gave the reaction a name. It describes a bond with a captor during a short, extreme ordeal.
+"Stockholm syndrome" comes from a bank siege in Stockholm in 1973. Some of the hostages defended their captors afterwards, and Nils Bejerot, a psychiatrist advising the police, gave the reaction a name. It describes a bond with a captor during a short, extreme ordeal.
 
 A trauma bond grows over months or years inside a relationship you chose, with real warmth mixed into the harm. That's why it can feel like love and not like fear.
 

@@ -239,7 +239,37 @@ The Long After is written by Shae Stovell as part of a free library. Every chapt
 [What this book might have wrong](ch:what-this-book-might-have-wrong) collects the weak spots in one place, and [Every source in this book](ch:all-sources) lists all of them together.
 
 ## Is it private?
-Nothing you do here is saved. You don't make an account, and nothing tracks what you read. The **Leave** button at the top clears the page instantly. If someone might check your phone, a private window helps, and [Surveillance and technology](ch:surveillance-and-technology) explains the rest.
+Nothing you do here is saved on your device. There are no ads, no cookies and no account. One anonymous visit counter (Cloudflare Web Analytics) counts how many times pages are opened; it sets no cookie and records nothing about you. Nothing else is loaded from anywhere else.
+
+The **Leave** button at the top clears the page instantly. If someone might check your phone, a private window helps, and [Surveillance and technology](ch:surveillance-and-technology) explains the rest.
+
+## Who do I contact about a mistake?
+Email dapperdadnfc@gmail.com, especially about a legal note or a helpline number. Corrections are made, dated and listed in the book's updates.
+
+## Terms and who coined them
+Many words in this book were first named by researchers and writers. Each chapter credits them where they come up. Here they are in one place:
+
+- **Coercive control:** the sociologist Evan Stark, *Coercive Control* (2007).
+- **DARVO:** the psychologist Jennifer Freyd (1997).
+- **Trauma bond (traumatic bonding):** Donald Dutton and Susan Painter (1981).
+- **Intermittent reinforcement:** Charles Ferster and B. F. Skinner (1957).
+- **Gaslighting:** after Patrick Hamilton's play *Gas Light* (1938).
+- **Love bombing:** 1970s cult recruitment, described by the psychologist Margaret Singer.
+- **Emotional blackmail:** Susan Forward and Donna Frazier (1997).
+- **Parentification:** the family therapists Ivan Boszormenyi-Nagy and Geraldine Spark (1973).
+- **Coerced debt:** the law professor Angela Littwin (2012).
+- **Stockholm syndrome:** the psychiatrist Nils Bejerot (1973).
+- **Complex PTSD:** the psychiatrist Judith Herman (1992).
+- **Fawn response:** the therapist Pete Walker.
+- **Post-traumatic growth:** the psychologists Richard Tedeschi and Lawrence Calhoun (1996).
+- **Stonewalling:** one of John Gottman's "four horsemen."
+- **Power and Control Wheel:** Ellen Pence and colleagues, Domestic Abuse Intervention Programs, Duluth (1984).
+- **BIFF:** the lawyer and therapist Bill Eddy.
+- **Legal abuse syndrome:** made popular by the family therapist Karin Huffer (1995).
+- **Grey rock:** a blogger called Skylar (2012).
+- **Hoovering, flying monkeys, breadcrumbing, future faking:** popular terms with no single coiner. Gavin de Becker's "unsolicited promise" in *The Gift of Fear* (1997) describes future faking.
+
+If a credit here is wrong or missing, please email dapperdadnfc@gmail.com.
 
 ## How do I share it safely?
 You can send any page to someone by copying its address. Each chapter has its own.

@@ -419,21 +419,21 @@ These are the post-separation abuse terms people search for, explained plainly. 
 
 **Blame-shifting.** Making you responsible for what they did. [Guilt and shame](ch:guilt-and-shame); Decoder: [Blame-Shifting](/playbook/blame-shifting).
 
-**Breadcrumbing.** Giving just enough attention to keep you hoping, like a like or a late-night "thinking of you," with nothing behind it. [Hoovering](ch:hoovering); Decoder: [Bread-crumbing](/playbook/bread-crumbing).
+**Breadcrumbing.** Giving just enough attention to keep you hoping, like a like or a late-night "thinking of you," with nothing behind it. Dating slang with no single coiner. [Hoovering](ch:hoovering); Decoder: [Bread-crumbing](/playbook/bread-crumbing).
 
 **Cafcass.** The service in England that advises family courts about children, often by writing a report. [Family court, honestly](ch:family-court-honestly).
 
 **Clare's Law.** The Domestic Violence Disclosure Scheme in England and Wales, which lets you ask the police whether someone has a history of abuse. Scotland and parts of Australia have similar schemes. [Police and reporting](ch:police-and-reporting).
 
-**Coerced debt.** Debt in your name that you didn't freely agree to. [Money as the channel](ch:money-as-the-channel); Decoder: [Coerced Debt](/playbook/coerced-debt).
+**Coerced debt.** Debt in your name that you didn't freely agree to. The law professor Angela Littwin named it in 2012. [Money as the channel](ch:money-as-the-channel); Decoder: [Coerced Debt](/playbook/coerced-debt).
 
-**Coercive control.** A pattern of behaviour that takes away someone's freedom bit by bit. Think threats, monitoring, isolation, control of money and rules about daily life. It can happen with or without physical violence, and it's a crime in some places. [What post-separation abuse is](ch:what-is-post-separation-abuse); Decoder: [Coercive Control](/playbook/route-coercive-control).
+**Coercive control.** A pattern of behaviour that takes away someone's freedom bit by bit. Think threats, monitoring, isolation, control of money and rules about daily life. It can happen with or without physical violence, and it's a crime in some places. The sociologist Evan Stark gave it this name in *Coercive Control* (2007). [What post-separation abuse is](ch:what-is-post-separation-abuse); Decoder: [Coercive Control](/playbook/route-coercive-control).
 
 **Collect and Pay.** The UK Child Maintenance Service option where the service collects payments, so you don't deal with the other parent directly. [Money as the channel](ch:money-as-the-channel).
 
-**Complex PTSD.** A recognised condition linked to prolonged trauma, with lasting effects on emotions, self-worth and relationships. [What your nervous system is doing](ch:what-your-nervous-system-is-doing).
+**Complex PTSD.** A recognised condition linked to prolonged trauma, with lasting effects on emotions, self-worth and relationships. The psychiatrist Judith Herman proposed it in 1992. [What your nervous system is doing](ch:what-your-nervous-system-is-doing).
 
-**DARVO.** Deny, attack, reverse victim and offender. Someone called out on their behaviour denies it, attacks the person who raised it, then casts themselves as the real victim. [When they say you're the abuser](ch:when-they-say-youre-the-abuser); Decoder: [DARVO](/playbook/darvo).
+**DARVO.** Deny, attack, reverse victim and offender. Someone called out on their behaviour denies it, attacks the person who raised it, then casts themselves as the real victim. The psychologist Jennifer Freyd named it in 1997. [When they say you're the abuser](ch:when-they-say-youre-the-abuser); Decoder: [DARVO](/playbook/darvo).
 
 **DASH.** A checklist many UK services use to assess the risk of serious harm. [Why it often gets worse first](ch:why-it-often-gets-worse-first).
 
@@ -447,15 +447,15 @@ These are the post-separation abuse terms people search for, explained plainly. 
 
 **Fact-finding hearing.** A family court hearing that decides whether disputed allegations, such as abuse, happened, before deciding arrangements for children. [When they say you're the abuser](ch:when-they-say-youre-the-abuser).
 
-**Fawning.** Going along with someone to keep the peace, a survival response. [What your nervous system is doing](ch:what-your-nervous-system-is-doing); Decoder: [Fawning](/playbook/fawning).
+**Fawning.** Going along with someone to keep the peace, a survival response. The therapist Pete Walker named the fawn response. [What your nervous system is doing](ch:what-your-nervous-system-is-doing); Decoder: [Fawning](/playbook/fawning).
 
 **Flying monkeys.** Friends, relatives or colleagues who end up doing an abusive person's work: passing on messages, gathering information about you, or applying pressure. The name comes from *The Wizard of Oz*. [Your family and mutual friends](ch:your-family-and-mutual-friends); Decoder: [Flying Monkeys / Proxy Recruitment](/playbook/flying-monkeys-proxy-recruitment).
 
-**Future faking.** Big promises about the future, like moving, marriage or a baby, to pull you in or back. [Hoovering](ch:hoovering); Decoder: [Future Faking](/playbook/future-faking).
+**Future faking.** Big promises about the future, like moving, marriage or a baby, to pull you in or back. A popular term with no single coiner. [Hoovering](ch:hoovering); Decoder: [Future Faking](/playbook/future-faking).
 
-**Gaslighting.** Making you doubt your own memory, perception or sanity, so their version of events wins. [Memory, and doubting yourself](ch:memory); Decoder: [Gaslighting](/playbook/gaslighting).
+**Gaslighting.** Making you doubt your own memory, perception or sanity, so their version of events wins. Named after Patrick Hamilton's 1938 play *Gas Light*. [Memory, and doubting yourself](ch:memory); Decoder: [Gaslighting](/playbook/gaslighting).
 
-**Grey rock.** Making yourself as dull as a grey rock to someone who feeds on your reactions. Replies are short, flat, polite and factual, with nothing for them to grab. [Grey rock and written-only contact](ch:grey-rock-and-written-only-contact).
+**Grey rock.** Making yourself as dull as a grey rock to someone who feeds on your reactions. Replies are short, flat, polite and factual, with nothing for them to grab. A blogger called Skylar named it in 2012. [Grey rock and written-only contact](ch:grey-rock-and-written-only-contact).
 
 **Guardian ad litem.** In the US, a person appointed to represent a child's interests in a court case; a custody evaluator plays a similar role. [Family court, honestly](ch:family-court-honestly).
 
@@ -467,7 +467,7 @@ These are the post-separation abuse terms people search for, explained plainly. 
 
 **IDVA.** Independent Domestic Violence Adviser: a UK specialist who supports people at higher risk and works with agencies for them. [Where to find the right body](ch:where-to-find-the-right-body).
 
-**Intermittent reinforcement.** Warmth that comes and goes unpredictably, mixed with cruelty. It builds a stronger bond than steady kindness would. [The trauma bond](ch:the-trauma-bond); Decoder: [Intermittent Reinforcement / Push-Pull](/playbook/intermittent-reinforcement-push-pull) (hot and cold).
+**Intermittent reinforcement.** Warmth that comes and goes unpredictably, mixed with cruelty. It builds a stronger bond than steady kindness would. The idea comes from Charles Ferster and B. F. Skinner's research on reward schedules (1957). [The trauma bond](ch:the-trauma-bond); Decoder: [Intermittent Reinforcement / Push-Pull](/playbook/intermittent-reinforcement-push-pull) (hot and cold).
 
 **Intimate image abuse.** Sharing, or threatening to share, intimate images without consent. [Intimate images and online threats](ch:intimate-images-and-online-threats); Decoder: [Intimate Image Abuse](/playbook/intimate-image-abuse).
 
@@ -479,7 +479,7 @@ These are the post-separation abuse terms people search for, explained plainly. 
 
 **Litigation abuse.** Using the courts to harass, control or wear down a former partner, often with repeated applications, delays and false allegations. In many places, courts can act once they see the pattern. [Systems abuse and litigation abuse](ch:systems-abuse); Decoder: [Legal Abuse](/playbook/legal-abuse) (litigation abuse).
 
-**Love bombing.** Floods of attention, gifts and affection, very fast, early on or when they come back. [Dating, when you're ready and when you're not](ch:dating-when-youre-ready-and-when-youre-not); Decoder: [Love Bombing](/playbook/love-bombing).
+**Love bombing.** Floods of attention, gifts and affection, very fast, early on or when they come back. The term goes back to 1970s cult recruitment, described by the psychologist Margaret Singer. [Dating, when you're ready and when you're not](ch:dating-when-youre-ready-and-when-youre-not); Decoder: [Love Bombing](/playbook/love-bombing).
 
 **MARAC.** A UK meeting where police, health, housing and support services plan together for someone at high risk. [Why it often gets worse first](ch:why-it-often-gets-worse-first).
 
@@ -505,7 +505,7 @@ These are the post-separation abuse terms people search for, explained plainly. 
 
 **Post-separation abuse.** When a former partner keeps trying to control, frighten or punish you after the relationship has ended, through the children, money, the courts, technology or other people. [What post-separation abuse is](ch:what-is-post-separation-abuse).
 
-**Power and Control Wheel.** A 1984 diagram from Duluth, Minnesota, showing the everyday tactics of control as spokes around physical violence; post-separation versions exist. [What post-separation abuse is](ch:what-is-post-separation-abuse).
+**Power and Control Wheel.** A 1984 diagram by Ellen Pence and colleagues at the Domestic Abuse Intervention Programs in Duluth, Minnesota, showing the everyday tactics of control as spokes around physical violence; post-separation versions exist. [What post-separation abuse is](ch:what-is-post-separation-abuse).
 
 **Prohibited steps order.** A court order in England and Wales that stops a parent doing something, such as taking a child abroad. [Moving, passports and travel with children](ch:moving-passports-and-travel-with-children).
 
@@ -529,13 +529,13 @@ These are the post-separation abuse terms people search for, explained plainly. 
 
 **Stalkerware.** Software hidden on a phone to report what you do. [Surveillance and technology](ch:surveillance-and-technology).
 
-**Stockholm syndrome.** A bond with a captor, named after a 1973 bank siege. Related to a trauma bond, but not the same. [The trauma bond](ch:the-trauma-bond).
+**Stockholm syndrome.** A bond with a captor, named by the psychiatrist Nils Bejerot after a 1973 bank siege. Related to a trauma bond, but not the same. [The trauma bond](ch:the-trauma-bond).
 
-**Stonewalling.** Refusing to engage, as a tactic. [Grey rock and written-only contact](ch:grey-rock-and-written-only-contact); Decoder: [Stonewalling](/playbook/stonewalling).
+**Stonewalling.** Refusing to engage, as a tactic. One of the relationship researcher John Gottman's "four horsemen." [Grey rock and written-only contact](ch:grey-rock-and-written-only-contact); Decoder: [Stonewalling](/playbook/stonewalling).
 
 **StopNCII.** A free tool that helps block intimate images from being shared, without uploading them. [Intimate images and online threats](ch:intimate-images-and-online-threats).
 
-**Trauma bond.** A strong emotional attachment to someone who hurts you, built when the harm comes in cycles with warmth in between. [The trauma bond](ch:the-trauma-bond); Decoder: [Trauma Bonding](/playbook/trauma-bonding).
+**Trauma bond.** A strong emotional attachment to someone who hurts you, built when the harm comes in cycles with warmth in between. Donald Dutton and Susan Painter described traumatic bonding in 1981. [The trauma bond](ch:the-trauma-bond); Decoder: [Trauma Bonding](/playbook/trauma-bonding).
 
 **Triangulation.** Bringing a third person in to unsettle you or make you compete. [The new partner](ch:the-new-partner); Decoder: [Triangulation](/playbook/triangulation).
 
@@ -553,7 +553,7 @@ These are the post-separation abuse questions people ask most, usually typed int
 
 **What is post-separation abuse?** When a former partner keeps trying to control, frighten or punish you after the relationship has ended, through the children, money, the courts, technology or other people. [Read more](ch:what-is-post-separation-abuse).
 
-**Is post-separation abuse a crime?** Some of it is, depending on where you live. Threats, stalking and breaking a court order are crimes almost everywhere, and coercive control itself is a crime in a growing number of places. [Read more](ch:what-is-post-separation-abuse).
+**Is post-separation abuse a crime?** Some of it is, depending on where you live. Threats, stalking and breaking a court order are crimes almost everywhere, and coercive control, the pattern Evan Stark named, is itself a crime in a growing number of places. [Read more](ch:what-is-post-separation-abuse).
 
 **Does post-separation abuse ever end?** For many people it fades or stops. For some it carries on in a smaller form for years. [Read more](ch:when-it-stops).
 
@@ -563,13 +563,13 @@ These are the post-separation abuse questions people ask most, usually typed int
 
 **Will my ex come back?** Many do, at least once. You don't owe them a reply. [Read more](ch:hoovering).
 
-**What is the difference between hoovering and breadcrumbing?** Hoovering pulls you back into contact. Breadcrumbing gives you just enough attention to keep you hoping. [Read more](ch:hoovering).
+**What is the difference between hoovering and breadcrumbing?** Hoovering pulls you back into contact. Breadcrumbing gives you just enough attention to keep you hoping. Both are popular terms; researchers such as Raúl Navarro have studied breadcrumbing. [Read more](ch:hoovering).
 
 **What is a trauma bond?** A strong emotional attachment to someone who hurts you, built when the harm comes in cycles with warmth in between. [Read more](ch:the-trauma-bond).
 
 **How long does a trauma bond last?** There's no reliable number. For most people the pull weakens once contact stops, and it fades in waves, flaring up on anniversaries. [Read more](ch:the-trauma-bond).
 
-**Is a trauma bond the same as Stockholm syndrome?** They're related but different. Stockholm syndrome describes a short ordeal with a captor; a trauma bond grows inside a relationship. [Read more](ch:the-trauma-bond).
+**Is a trauma bond the same as Stockholm syndrome?** They're related but different. Stockholm syndrome, named by the psychiatrist Nils Bejerot after a 1973 bank siege, describes a short ordeal with a captor; a trauma bond grows inside a relationship. [Read more](ch:the-trauma-bond).
 
 **What are examples of trauma bonding?** Relief after cruelty that feels like love, defending them to friends, and unblocking them the same night you blocked them. [Read more](ch:the-trauma-bond).
 
@@ -585,7 +585,7 @@ These are the post-separation abuse questions people ask most, usually typed int
 
 **Do I have to take a co-parenting class?** Sometimes. Many courts send separating parents on a course. If there was abuse, tell the court and ask to attend separately or online. [Read more](ch:co-parenting-or-parallel-parenting).
 
-**What is the grey rock method?** Short, flat, polite, factual replies that give them nothing to react to. It doesn't suit every situation. [Read more](ch:grey-rock-and-written-only-contact).
+**What is the grey rock method?** Short, flat, polite, factual replies that give them nothing to react to. The name comes from a 2012 blog post by a writer called Skylar. It doesn't suit every situation. [Read more](ch:grey-rock-and-written-only-contact).
 
 **Should I respond to my ex?** Only when a message needs an answer: the children, court, or money with a deadline. [Read more](ch:messages-you-dont-have-to-answer).
 
@@ -662,7 +662,7 @@ The book is free to read and share under a Creative Commons licence (CC BY-NC-ND
 Stovell, S. (2026). *The Long After: What happens once you've left* (2nd ed.). Noble Father Creations. noblefathercreations.com/longafter
 
 ## Corrections
-Spotted an error, especially in the legal notes or helpline numbers? Please report it through the Noble Father Creations homepage. Corrections are made and dated.
+Spotted an error, especially in the legal notes or helpline numbers? Email dapperdadnfc@gmail.com. Corrections are made, dated and listed in the book's updates.
 
 ## Using it in sessions and groups
 - Share one chapter at a time, matched to what the person is facing.

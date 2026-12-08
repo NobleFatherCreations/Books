@@ -30,7 +30,7 @@ BOOKS = [  # (slug, title, globs)  live copies only; _undeployed is skipped
     ("scale", "The Weighing", ["library/scale/index.html"]),
     ("faith", "The Sacred Divide", ["library/faith/**/*.html"]),
     ("festival", "The Festie Bible", ["library/festival/**/*.html"]),
-    ("longafter", "The Long After", ["library/longafter/index.html"]),
+    ("longafter", "The Long After", ["library/longafter/**/*.html"]),  # multi-page since v5 (Nov 2026); index.html alone missed 101 pages
     ("silence", "The Silence", ["library/silence/index.html"]),
     ("atwill", "At Will", ["library/atwill/index.html"]),
     ("repair", "The Repair", ["library/repair/index.html"]),
@@ -269,7 +269,8 @@ SKIP_FINDING = re.compile(r"^(?:the |a |an |this |that |its |his |her |their |ou
 
 def text_of(path):
     t = open(path, encoding="utf-8", errors="ignore").read()
-    t = re.sub(r"(?is)<(style|svg|noscript)\b.*?</\1>", " ", t)   # scripts kept: several books hold their chapters in JS strings
+    t = re.sub(r"(?is)<(style|svg|noscript)\b.*?</\1>", " ", t)
+    t = re.sub(r"(?is)<script[^>]*application/ld\+json[^>]*>.*?</script>", " ", t)   # search-engine metadata: not where readers meet a term   # scripts kept: several books hold their chapters in JS strings
     t = t.replace("\\u2019", "\u2019").replace("\\u2014", "\u2014").replace("\\n", " ").replace("\\'", "'").replace('\\"', '"')
     t = re.sub(r"data:[a-z/+.-]+;base64,[A-Za-z0-9+/=]+", " ", t)
     t = re.sub(r"(?s)<!--.*?-->", " ", t)

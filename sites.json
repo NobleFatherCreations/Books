@@ -1013,8 +1013,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v6",
+      "version": "v6.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v6.1",
+          "summary": "Release round to the Book Flow v4 review checklist: coined terms credited where readers meet them (coercive control/Stark, DARVO/Freyd, grey rock/Skylar, coerced debt/Littwin, parentification, Stockholm syndrome, fawning, post-traumatic growth, emotional blackmail, future faking, breadcrumbing) in 30 chapters, credits on 15 A to Z entries, a 'Terms and who coined them' list in How to use this book; privacy note corrected (it said nothing tracks you; now names the anonymous Cloudflare counter); contact and corrections email. Built and checked; NOT yet deployed."
+        },
         {
           "date": "2026-11-23",
           "version": "v6",

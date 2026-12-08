@@ -27,7 +27,7 @@ These are the patterns parents and researchers describe most often.
 
 **Through the courts.** Applications to change arrangements, often over and over. See [Systems abuse and litigation abuse](ch:systems-abuse) and [Divorce and separation proceedings](ch:divorce-and-separation-proceedings).
 
-The Decoder names the core moves: [Children as Leverage](/playbook/children-as-leverage), [Triangulation](/playbook/triangulation) (when a child is put between you), and [Parentification](/playbook/parentification) (when a child is made to carry an adult's feelings).
+The Decoder names the core moves: [Children as Leverage](/playbook/children-as-leverage), [Triangulation](/playbook/triangulation) (when a child is put between you), and [Parentification](/playbook/parentification) (when a child is made to carry an adult's feelings, a term from the family therapists Ivan Boszormenyi-Nagy and Geraldine Spark).
 
 > The tactic is built to provoke you. The children are watching what you do next.
 
@@ -35,7 +35,9 @@ The Decoder names the core moves: [Children as Leverage](/playbook/children-as-l
 Plenty of co-parents are hard work. Late, disorganised, allergic to answering emails. That's maddening, but it isn't abuse. The difference is pattern and purpose. Ask whether the trouble keeps landing where it hurts you most, and whether it carries on even when it costs the children. [Abuse, or a hard breakup?](ch:abuse-or-a-hard-breakup) has a fair test.
 
 ## What does this do to children?
-Research on coercive control finds that children are affected directly. They're never only bystanders. Children can become anxious, withdrawn, angry or clingy. Some feel they have to look after a parent. Some start repeating things that are plainly someone else's words. [How children react, and what helps them](ch:how-children-react) covers the signs by age and what helps.
+Research on coercive control (Evan Stark's term for a pattern of control) finds that children are affected directly. They're never only bystanders.
+
+Children can become anxious, withdrawn, angry or clingy. Some feel they have to look after a parent. Some start repeating things that are plainly someone else's words. [How children react, and what helps them](ch:how-children-react) covers the signs by age and what helps.
 
 ## What should I do?
 **Protect the children first, and the argument last.** Matching hostility, or using the children to carry messages or gather information back, harms them in the same way, whoever started it.
@@ -166,7 +168,7 @@ It's recognised more and more. In England and Wales, economic abuse is part of t
 The common forms:
 
 - **Child support** paid late, short, or only after endless chasing, especially when you need it most.
-- **Debts in your name** that you didn't agree to, known as coerced debt. Loans, credit cards, phone contracts, utility bills.
+- **Debts in your name** that you didn't agree to, known as coerced debt, a term from the law professor Angela Littwin. Loans, credit cards, phone contracts, utility bills.
 - **Joint accounts and loans** emptied, or used to run up new debt you're both liable for.
 - **Hidden income or assets**, especially before a financial settlement. See [Divorce and separation proceedings](ch:divorce-and-separation-proceedings).
 - **A shared home used as a hostage:** refusing to sell, refusing to buy you out, letting the mortgage fall behind.

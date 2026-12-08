@@ -155,7 +155,7 @@ These are the forms people describe most often. Most arrive as a text, a voicema
 
 **The third person.** A mutual friend, their mother, your child: "They miss you so much." See [Your family and mutual friends](ch:your-family-and-mutual-friends).
 
-**The future.** "Let's start again. We'll move, get married, have the baby." The Decoder calls this [future faking](/playbook/future-faking).
+**The future.** "Let's start again. We'll move, get married, have the baby." The Decoder calls this [future faking](/playbook/future-faking). Nobody coined that name; Gavin de Becker warns about the same move, the "unsolicited promise," in *The Gift of Fear*.
 
 **The charm offensive.** Flowers, gifts, attention, compliments, the person you first fell for. The Decoder calls this [love bombing](/playbook/love-bombing).
 
@@ -173,7 +173,7 @@ Often, yes. Whatever label fits the person, coming back after silence is one of 
 
 ## Hoovering, breadcrumbing and ghosting: what's the difference?
 - **Hoovering** is an attempt to pull you back into contact after you've left, or after they've gone quiet. The aim is to make you reachable again.
-- **Breadcrumbing** is giving just enough attention to keep you hoping: a like, a late-night "thinking of you," with nothing behind it.
+- **Breadcrumbing** is giving just enough attention to keep you hoping: a like, a late-night "thinking of you," with nothing behind it. The word is dating slang with no single coiner; researchers such as Raúl Navarro have since studied it.
 - **Ghosting** is cutting off all contact without a word.
 
 After an abusive relationship these often come as a cycle. They go silent, which hurts. Then a crumb arrives. Then, when the silence hasn't worked, a full hoover. Knowing the cycle helps you see the next step coming.
@@ -338,7 +338,7 @@ It isn't a legal or clinical term. A reaction still counts, and it isn't automat
 ## Why would my ex say I'm the abuser?
 Because it works. Accusing the other person first is a common move in post-separation abuse:
 
-- **DARVO:** deny, attack, reverse victim and offender. The person who did harm denies it, attacks your credibility, and claims to be the victim. See the Decoder's [DARVO](/playbook/darvo).
+- **DARVO:** deny, attack, reverse victim and offender, a pattern the psychologist Jennifer Freyd named in 1997. The person who did harm denies it, attacks your credibility, and claims to be the victim. See the Decoder's [DARVO](/playbook/darvo).
 - **Getting in first.** A complaint made early can shape how professionals see everything that follows. The Decoder covers this in [preemptive accusation](/playbook/preemptive-accusation-complaint-weaponization).
 - **False reports** to the police, child services, your employer, a licensing body or your landlord. See the Decoder's [false reports](/playbook/false-reports).
 - **Counter-applications** for a protective order, often filed after you filed yours. How these work depends on where you live.
@@ -412,7 +412,7 @@ Men who are abused often meet a quick assumption that they must be the aggressor
 Being falsely accused can leave a mark even once it's resolved. You may feel watched or doubted for a long time. It helps to name the injury: you were harmed twice, once by the abuse and once by the accusation. Let trust in institutions come back at its own pace, and lean on the people who believed you.
 
 ## How do I cope with being called the abuser?
-Being accused of the thing that was done to you can feel like losing your mind. Hold on to your record, and to one or two people who know the truth. A therapist who understands coercive control can help too. See [Finding a therapist who understands this](ch:finding-a-therapist-who-understands-this).
+Being accused of the thing that was done to you can feel like losing your mind. Hold on to your record, and to one or two people who know the truth. A therapist who understands coercive control (Evan Stark's term for a pattern of control) can help too. See [Finding a therapist who understands this](ch:finding-a-therapist-who-understands-this).
 
 *The Sovereign Divine Feminine* lists false reports to employers, licensing boards, child services and the police among the forms of [post-separation control](/feminine/post-separation-control#core-concept).
 
