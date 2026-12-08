@@ -1,0 +1,148 @@
+{
+  "description": "Noble Father Creations: session routine, book index refresh, stranded-work reminder, design checks",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/session-start.sh",
+            "timeout": 30,
+            "statusMessage": "Initializing project context"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ ! -f \"${CLAUDE_PROJECT_DIR}/.claude/skills/impeccable/scripts/hook.mjs\" ] || node \"${CLAUDE_PROJECT_DIR}/.claude/skills/impeccable/scripts/hook.mjs\"",
+            "timeout": 5,
+            "statusMessage": "Checking UI changes"
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/reindex.sh",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ ! -f \"${CLAUDE_PROJECT_DIR}/.claude/skills/impeccable/scripts/hook.mjs\" ] || node \"${CLAUDE_PROJECT_DIR}/.claude/skills/impeccable/scripts/hook.mjs\"",
+            "timeout": 30,
+            "statusMessage": "Design deep pass"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/autosync.sh stop",
+            "timeout": 90,
+            "statusMessage": "Saving to GitHub"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/scripts/prompt_router.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "example-skills@anthropic-agent-skills": true,
+    "document-skills@anthropic-agent-skills": true,
+    "design@knowledge-work-plugins": true,
+    "axe-accessibility@deque": true
+  },
+  "extraKnownMarketplaces": {
+    "anthropic-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
+      }
+    },
+    "knowledge-work-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/knowledge-work-plugins"
+      }
+    },
+    "deque": {
+      "source": {
+        "source": "github",
+        "repo": "dequelabs/axe-accessibility"
+      }
+    }
+  },
+  "enabledMcpjsonServers": [
+    "sequential-thinking"
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git branch:*)",
+      "Bash(git commit:*)",
+      "Bash(git diff:*)",
+      "Bash(git fetch:*)",
+      "Bash(git log:*)",
+      "Bash(git merge:*)",
+      "Bash(git push -u origin claude/:*)",
+      "Bash(git push origin HEAD\\:main)",
+      "Bash(git show:*)",
+      "Bash(git status:*)",
+      "Bash(grep:*)",
+      "Bash(head:*)",
+      "Bash(ls:*)",
+      "Bash(node scripts/decoder-verify.js:*)",
+      "Bash(node scripts/verify-book.js:*)",
+      "Bash(node scripts/verify-deployed.mjs:*)",
+      "Bash(python3 scripts/credit-scan.py:*)",
+      "Bash(python3 scripts/lib_index.py:*)",
+      "Bash(python3 scripts/lib_query.py:*)",
+      "Bash(python3 scripts/live-lineage.py:*)",
+      "Bash(python3 scripts/live-status.py:*)",
+      "Bash(python3 scripts/manifest-check.py:*)",
+      "Bash(python3 scripts/visit-counter.py:*)",
+      "Bash(rg:*)",
+      "Bash(scripts/autosync.sh:*)",
+      "Bash(tail:*)",
+      "Bash(wc:*)"
+    ],
+    "ask": [
+      "Bash(npx @netlify/mcp:*)",
+      "Bash(npx netlify:*)",
+      "Bash(netlify deploy:*)",
+      "mcp__Netlify__netlify-deploy-services-updater"
+    ],
+    "deny": [
+      "Read(./.cache/**)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push origin --delete:*)",
+      "Bash(git branch -D:*)",
+      "Bash(git reset --hard:*)"
+    ]
+  }
+}

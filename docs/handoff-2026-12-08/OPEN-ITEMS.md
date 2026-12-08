@@ -25,13 +25,13 @@ branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live pag
 | `docs/OPEN-ITEMS.md` (this) | Everything still to fix, and the plan | Hand-kept; tick lines off |
 | `sites.json` | Versions, changelogs, last deploy (ID, commit, branch) | `scripts/record-deploy.py` + changelog entries |
 
-## Session routine (every session, 2 minutes)
-1. `git fetch origin && git merge origin/<default branch>`. Then `python3 scripts/live-status.py`. Read `docs/STATUS.md`.
-   If it lists a stranded branch, merge it first.
-2. Pick work from this file. Don't start from a handoff or audit doc.
-3. Fix in the repo, build, gate, commit, push.
-4. Deploy only the site you name. Then `python3 scripts/record-deploy.py <slug> <deployId> "<summary>"`, tick the lines here, commit, push.
-5. Before ending: push, and make sure `STATUS.md` shows no stranded branch.
+## Session routine (automatic since 8 Dec; see `docs/TOKEN-AND-RECALL-SYSTEM.md` §0)
+1. Session start (hook): merges `origin/main`, refreshes the book index, re-runs `live-status.py` → read `docs/STATUS.md` after ~1 min.
+   If it lists a stranded branch or the hook says "did not merge cleanly", fix that first.
+2. Pick work from this file. Don't start from a handoff or audit doc. Look things up with `python3 scripts/lib_query.py`.
+3. Fix in the repo (source, never built output), build, gate.
+4. Deploy only the site the owner names (skill `deploy-site`; ends with `record-deploy.py` and ticking lines here).
+5. Turn end (hook): commit, push branch, merge into `main` when clean. Session end: skill `session-wrap`.
 
 ## Token and recall system (8 Dec, done)
 Book index + `lib_query.py` + `book-recall` skill + hooks; CLAUDE.md slimmed with rules moved verbatim to `.claude/rules/`.

@@ -13,7 +13,10 @@ learned, and the exact order of work. Read the files in order. Don't start from 
 ## Files in this package (read in this order)
 | File | What |
 |---|---|
+| `README-FIRST.md` | Owner's step-by-step |
 | `00-START-HERE.md` | This: routine, tools per step, binding rules, self-audit checklist |
+| `05-HOW-THIS-WAS-BUILT.md` | How the fix list was gathered, merged and audited |
+| `TOKEN-AND-RECALL-SYSTEM.md` | Automatic hooks, skills, book index, token savings |
 | `OPEN-ITEMS.md` | **The master fix file.** Why data went stale, the plan (steps 1–7), every per-site fix with a live-check line |
 | `01-BRANCH-AND-REPO-AUDIT.md` | Every branch in Books/Wookbook/Castings, every session's branch, what was merged, imported or left, what is at risk |
 | `02-LIVE-VS-REPO.md` | Per site: Netlify deploy date/id, repo-vs-live page diff, which commit live came from; unregistered Netlify sites |
@@ -70,4 +73,5 @@ Project subagents: `.claude/agents/` (16). Project skills: `.claude/skills/`. Di
 - [x] Every live page byte-compared with the repo; live cover pages traced to their commit (reverted-on-live case found: Decoder 23 Nov work).
 - [x] `_undeployed` folders, "built, not deployed" commits and ledger notes swept into OPEN-ITEMS.
 - [x] Lessons from Long After, Weighing (v8 failure log, v5.6 round), Decoder and fleet consolidated.
+- [x] Automation and token system built and tested (hooks, router, auto-git, book index, deploy-site/session-wrap/book-recall skills).
 - [ ] Not covered: the Fantasy repo (novel, out of scope); content of claude.ai artifacts (links only); real-phone/Safari tests (need a device); owner decisions.
