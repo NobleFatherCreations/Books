@@ -25,315 +25,795 @@
 <meta name="twitter:image:alt" content="The Weighing by Shae Stovell, free to read">
 <link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
 <link rel="sitemap" type="application/xml" href="/scale/sitemap.xml">
-<meta name="theme-color" content="#E9DEC6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1B1714" media="(prefers-color-scheme: dark)">
-<link rel="preload" href="/scale/f/ultra-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/scale/f/crimson-pro-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script>(function(){
-var d=document.documentElement,q=new URLSearchParams(location.search);
-d.className+=' js';
-['theme','size','space','contrast'].forEach(function(k){var v=q.get(k);if(v)d.setAttribute('data-'+k,v)});
-if(q.has('steps'))d.className+=' steps';
-if(q.has('discreet')){d.setAttribute('data-discreet','');document.title='Notes'}
-var t=d.getAttribute('data-theme');
-if(t){document.querySelectorAll('meta[name=theme-color]').forEach(function(m){m.removeAttribute('media');m.content=t=='night'?'#1B1714':'#E9DEC6'})}
-})();</script>
+<meta name="theme-color" content="#111214">
+<link rel="preload" href="/scale/f/publicsans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/scale/f/bricolage-500-800.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className+=' js'</script>
+<style>@font-face{font-family:'Public Sans';font-weight:100 900;font-style:normal;font-display:swap;src:url(/scale/f/publicsans-var.woff2) format('woff2')}@font-face{font-family:'Public Sans';font-weight:100 900;font-style:italic;font-display:swap;src:url(/scale/f/publicsans-italic-var.woff2) format('woff2')}@font-face{font-family:'Bricolage';font-weight:500 800;font-style:normal;font-display:swap;src:url(/scale/f/bricolage-500-800.woff2) format('woff2')}@font-face{font-family:'PS-fallback';src:local('Arial'),local('Helvetica'),local('Liberation Sans');size-adjust:104%;ascent-override:95%;descent-override:24%}@font-face{font-family:'BG-fallback';src:local('Arial Black'),local('Arial Bold'),local('Liberation Sans Bold');size-adjust:92%;ascent-override:100%;descent-override:26%}
+:root{color-scheme:dark;--night:#110e19;--panel:#1a1527;--panel2:#221c33;--fg:#efe9f4;--fg2:#bdb3cc;--line:#2f2842;
+--disp:'Fraunces',Georgia,serif;--body:'Fraunces',Georgia,serif;--sans:var(--body)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--night);color:var(--fg);font:400 1.15rem/1.68 var(--body);text-rendering:optimizeLegibility}
+a{color:var(--acc);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:12px 16px;z-index:10000}.skip:focus{left:8px;top:8px}
+.bar{position:sticky;top:0;z-index:9000;display:flex;align-items:center;gap:6px;padding:6px 88px 6px 12px;min-height:60px;
+background:rgba(17,14,25,.94);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line);font-family:var(--sans)}
+.bar .home{font:400 1.2rem/1 var(--disp);color:var(--fg);text-decoration:none;margin-right:auto;padding:12px 4px;white-space:nowrap}
+.bar a.b,.bar button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 12px;border-radius:8px;
+border:1px solid var(--line);background:transparent;color:var(--fg);font:600 .95rem/1 var(--sans);text-decoration:none;cursor:pointer}
+.bar .leave{background:#7a2730;border-color:#a33a45;color:#fff;min-width:84px}
+.bar .leave:hover{background:#962f3a}
+.nf-seal{top:8px!important;bottom:auto!important;right:10px!important;width:46px!important;height:46px!important;font-size:15px!important}
+.sky{background:linear-gradient(180deg,var(--s1),var(--s2));position:relative;padding:28px 16px 64px;overflow:hidden}
+.sky::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--acc),transparent);opacity:.7}
+.sky::before{content:"";position:absolute;left:50%;bottom:-48px;width:calc(360px + var(--dawn) * 900px);max-width:180vw;height:96px;transform:translateX(-50%);
+background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 45%,transparent),transparent);opacity:calc(.3 + var(--dawn) * .6);pointer-events:none}
+.sky .in,.wrap{max-width:44rem;margin:0 auto;position:relative}
+.loc{font:italic 400 .98rem/1.4 var(--sans);color:#f5ecef;margin:0 0 12px}
+.loc a{color:inherit;display:inline-block;padding:13px 0;margin:-13px 0}
+h1{font:400 clamp(2.1rem,1.5rem + 3vw,3.1rem)/1.1 var(--disp);margin:0 0 12px;color:#fff;text-wrap:balance}
+.q{font-style:italic;color:#f1e9ee;margin:0;font-size:1.15rem;max-width:36rem}
+main{padding:0 16px 64px}
+.short{max-width:44rem;margin:-18px auto 32px;position:relative;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--acc);
+border-radius:12px;padding:16px 20px}
+.short .lab{font:700 .78rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
+.short p{margin:0;font-size:1.2rem;line-height:1.6}
+article{max-width:44rem;margin:0 auto}
+article h2{font:400 1.65rem/1.25 var(--disp);margin:2.2em 0 .5em;color:#fff;text-wrap:balance;scroll-margin-top:76px}
+article h3{font:700 1.15rem/1.3 var(--body);margin:1.6em 0 .4em}
+article p,article li{max-width:66ch}
+article p{margin:0 0 1em}
+article ul,article ol{padding-left:1.3em;margin:0 0 1.2em}article li{margin:.35em 0}
+ul.checks{list-style:none;padding:0}ul.checks li{margin:0;border-bottom:1px solid var(--line)}
+blockquote{margin:1.6em 0;padding:0}
+blockquote.pull{border-left:3px solid var(--acc);padding:4px 0 4px 20px;font:italic 400 1.3rem/1.5 var(--body);color:#fff}
+blockquote.pull p{margin:0 0 .5em}
+blockquote.say{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+blockquote.say p{margin:.3em 0}blockquote.say strong{color:var(--acc);font-family:var(--sans);font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+.tbl{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font:700 .85rem/1.3 var(--sans);letter-spacing:.03em;color:var(--fg2);background:var(--panel)}
+details.sources{max-width:44rem;margin:2.5em auto 0;border-top:1px solid var(--line);padding-top:12px;font-size:1rem}
+details.sources summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 1rem/1 var(--sans);color:var(--fg2)}
+details.sources ul{color:var(--fg2);padding-left:1.2em}details.sources li{margin:.4em 0}
+.next{max-width:44rem;margin:40px auto 0}
+.next h2{font:700 .8rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--fg2);margin:0 0 12px}
+.next ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.next a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--fg);background:var(--panel)}
+.next a small{display:block;color:var(--fg2);font:600 .78rem/1.3 var(--sans);letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.next a:hover{border-color:var(--acc)}
+.byline{max-width:44rem;margin:32px auto 8px;font-size:.88rem;color:var(--fg2)}
+.notice{max-width:44rem;margin:-16px auto 28px;font-size:.92rem;color:var(--fg2)}
+footer{border-top:1px solid var(--line);padding:28px 16px 96px;font-size:.95rem;color:var(--fg2)}
+footer .wrap p{margin:0 0 10px}footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}footer nav a{display:inline-flex;min-height:44px;align-items:center}
+/* home */
+.cover{display:flex;flex-direction:column;align-items:center;text-align:center;padding:36px 16px 44px}
+.cover img{width:min(44vw,200px);height:auto;border-radius:4px;box-shadow:0 22px 50px rgba(0,0,0,.45);margin:0 0 24px}
+.cover .q{margin:0 auto}
+.safe{position:relative;max-width:44rem;margin:-14px auto 28px;background:#2a1520;border:1px solid #6d2a36;border-radius:12px;padding:14px 18px;font-size:1.02rem}
+.safe a{color:#ffd6c8;font-weight:700}
+.sec{max-width:44rem;margin:0 auto 44px}
+.sec>h2{font:400 1.8rem/1.2 var(--disp);color:#fff;margin:0 0 6px}
+.sec>p.lede{color:var(--fg2);margin:0 0 18px}
+.where{display:grid;grid-template-columns:1fr;gap:10px;list-style:none;margin:0;padding:0}
+@media (min-width:620px){.where{grid-template-columns:1fr 1fr}}
+.where a{display:flex;align-items:center;min-height:56px;padding:12px 16px;border-radius:12px;background:var(--panel);border:1px solid var(--line);
+color:var(--fg);text-decoration:none;font:600 1.05rem/1.3 var(--sans)}
+@media (hover:hover) and (pointer:fine){.where a:hover{border-color:var(--acc)}}
+details.more{margin-top:10px}details.more summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600;color:var(--acc)}details.more summary::before{content:"▸";margin-right:10px;transition:transform .2s var(--ease-out)}details.more[open] summary::before{transform:rotate(90deg)}details.more .where{margin-top:8px}
+form.find{display:flex;gap:8px}form.find input{flex:1;min-width:0;min-height:48px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:#0c0a13;color:var(--fg);font:1.05rem var(--sans)}
+form.find button{min-height:48px;padding:0 18px;border-radius:8px;border:0;background:var(--acc);color:#1a1020;font:700 1rem var(--sans);cursor:pointer}
+.path{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+.path::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,#3a2346,#a27d76)}
+.path>li{position:relative;margin:0 0 26px}
+.path>li::before{content:"";position:absolute;left:-24px;top:10px;width:14px;height:14px;border-radius:50%;background:var(--pa);box-shadow:0 0 0 4px var(--night)}
+.path h3{font:400 1.4rem/1.25 var(--disp);margin:0 0 2px;color:#fff}.path h3 small{display:block;font:700 .75rem/1.4 var(--sans);letter-spacing:.08em;color:var(--pa)}
+.path ol{list-style:none;margin:8px 0 0;padding:0}.path ol li{border-top:1px solid var(--line)}
+.path ol a{display:block;padding:10px 0;text-decoration:none;color:var(--fg)}.path ol a span{color:var(--fg2);font-size:.95rem;display:block}
+.path ol a b{font-weight:600}
+.results{list-style:none;padding:0;margin:20px 0 0}.results li{border-top:1px solid var(--line)}.results a{display:block;padding:12px 0;text-decoration:none;color:var(--fg)}
+.results a span{display:block;color:var(--fg2);font-size:.95rem}
+@media (max-width:420px){body{font-size:1.1rem}.bar .home{font-size:1.05rem}.bar a.b{padding:0 9px}}
+details.sources summary::before{content:"▸";display:inline-block;margin-right:10px;transition:transform .2s var(--ease-out)}details.sources[open] summary::before{transform:rotate(90deg)}
+:root{--ease-out:cubic-bezier(.23,1,.32,1)}
+a,.bar a.b,.bar button,.where a,.next a,.find button{transition:color .2s ease,background-color .2s ease,border-color .2s ease,transform .16s var(--ease-out)}
+.bar a.b:active,.bar button:not(.leave):active,.where a:active,.next a:active,.find button:active{transform:scale(.97)}
+.callnow{list-style:none;margin:16px 0 24px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.callnow a{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 14px;border-radius:12px;background:#7a2730;border:1px solid #a33a45;color:#fff;text-decoration:none;font-size:.95rem;line-height:1.25}.callnow b{font-size:1.5rem}
+a.tel{white-space:nowrap;font-weight:700;display:inline-block;padding:6px 2px;margin:-6px 0}
+@media (prefers-reduced-motion:reduce){*{transition-property:color,background-color,border-color!important}}
+@media print{.sky::before{display:none}.notice,.byline,th,td,.lede{color:#333!important}article a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em}.bar,.nf-seal,#nf-chrome,.next,footer nav,.skip{display:none!important}body{background:#fff;color:#000}.sky{background:none;color:#000}h1,.q,article h2,.loc{color:#000}a{color:#000}.short,blockquote.say{background:#fff;border-color:#999}}
+
+/* v6: the hour on every page (sky band, horizon rules, accent edges) */
+.bar{border-bottom-color:transparent}
+.bar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;pointer-events:none;background:linear-gradient(90deg,var(--s1),var(--s2) 22%,var(--acc) 50%,var(--s2) 78%,var(--s1))}
+.sky{background:linear-gradient(180deg,var(--s1) 0%,var(--s2) 78%,color-mix(in srgb,var(--s2) 78%,var(--acc)) 100%)}
+article>h2::before,.blk-sheet>h2::before{content:"";display:block;height:1px;margin:0 0 1.1em;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--acc) 80%,transparent) 50%,transparent)}
+.blk-sheet>h2:first-of-type::before{display:none}
+article .blk{margin:2.5rem 0;position:relative}
+article .blk h2{font:400 1.45rem/1.25 var(--disp);color:#fff;margin:0 0 .5em;scroll-margin-top:76px}
+article .blk>:last-child{margin-bottom:0}
+.blk-action::before,.blk-scene::before,.blk-sheet::before{display:block;font-family:var(--sans);font-size:1rem;line-height:1.2;font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:700;margin:0 0 10px}
+/* action: an index card with a hand-drawn circle */
+article .blk-action{background-color:#2a2232;border-top:3px solid var(--acc);border-radius:4px 4px 12px 12px;padding:18px 20px 20px;
+box-shadow:0 18px 32px -18px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.04)}
+.blk-action::before{content:"One small step";color:var(--acc)}
+article .blk-action h2{position:relative;padding-left:42px}
+article .blk-action h2::before{content:"";position:absolute;left:2px;top:.1em;width:26px;height:26px;border:2px solid var(--acc);
+border-radius:54% 44% 57% 43% / 46% 56% 44% 54%;transform:rotate(-9deg);box-shadow:1px 1px 0 0 color-mix(in srgb,var(--acc) 35%,transparent)}
+article .blk-action p{color:#f3edf6;background:linear-gradient(180deg,transparent calc(1lh - 5px),rgba(239,233,244,.11) calc(1lh - 5px),rgba(239,233,244,.11) calc(1lh - 4px),transparent calc(1lh - 4px)) 0 0/100% 1lh repeat-y}
+/* decoder: two voices as chat bubbles, Copy on the reply */
+article .blk-decoder{background:#1c1727;border:1px solid color-mix(in srgb,var(--acc) 30%,#2c2539);border-radius:20px;padding:16px 14px}
+.dv-p{display:flex;flex-direction:column;gap:12px}
+article .dv{margin:0;max-width:none}
+.dv-l,.dv-t{display:block}
+.dv-say{align-self:flex-start;max-width:90%;background:#2e2839;border-radius:20px 20px 20px 6px;padding:12px 16px}
+.dv-why{align-self:stretch;color:var(--fg2);font-style:italic;padding:0 10px 0 14px;border-left:2px solid #3b3349;margin:2px 8px!important}
+.dv-why a{color:var(--acc)}
+.dv-reply{align-self:flex-end;max-width:90%;display:flex;flex-direction:column;background:var(--acc);color:#1c1322;border-radius:20px 20px 6px 20px;padding:12px 16px 10px}
+.dv-l{font-family:var(--sans);font-size:1rem;line-height:1.3;font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:700;color:var(--fg2);margin:0 0 2px}
+.dv-reply .dv-l{color:#4a2733}
+.dv-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 4px}.dv-h .dv-l{margin:0}
+.dv-copy{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;cursor:pointer;font:600 1rem/1 var(--sans);
+flex:none;padding:0 16px;border-radius:999px;border:1px solid rgba(28,19,34,.45);background:rgba(28,19,34,.07);color:#1c1322}
+.dv-copy::before{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20width%3D%2714%27%20height%3D%2714%27%20x%3D%278%27%20y%3D%278%27%20rx%3D%272%27%20ry%3D%272%27%2F%3E%3Cpath%20d%3D%27M4%2016c-1.1%200-2-.9-2-2V4c0-1.1.9-2%202-2h10c1.1%200%202%20.9%202%202%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20width%3D%2714%27%20height%3D%2714%27%20x%3D%278%27%20y%3D%278%27%20rx%3D%272%27%20ry%3D%272%27%2F%3E%3Cpath%20d%3D%27M4%2016c-1.1%200-2-.9-2-2V4c0-1.1.9-2%202-2h10c1.1%200%202%20.9%202%202%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;}
+.dv-copy:hover{background:rgba(28,19,34,.16)}
+.dv-copy:focus-visible{outline-color:#1c1322}
+/* honest: recessed, private, a small lamp */
+article .blk-honest{background:radial-gradient(110% 70% at 100% 0%,color-mix(in srgb,var(--acc) 15%,transparent),transparent 62%),#0b0911;
+border-radius:20px;padding:22px 20px;box-shadow:inset 0 4px 14px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,255,255,.035)}
+.blk-honest::before{content:"";position:absolute;right:18px;top:20px;width:26px;height:26px;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%2012v6%27%2F%3E%3Cpath%20d%3D%27M4.077%2010.615A1%201%200%200%200%205%2012h14a1%201%200%200%200%20.923-1.385l-3.077-7.384A2%202%200%200%200%2015%202H9a2%202%200%200%200-1.846%201.23Z%27%2F%3E%3Cpath%20d%3D%27M8%2020a2%202%200%200%201%202-2h4a2%202%200%200%201%202%202v1a1%201%200%200%201-1%201H9a1%201%200%200%201-1-1z%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%2012v6%27%2F%3E%3Cpath%20d%3D%27M4.077%2010.615A1%201%200%200%200%205%2012h14a1%201%200%200%200%20.923-1.385l-3.077-7.384A2%202%200%200%200%2015%202H9a2%202%200%200%200-1.846%201.23Z%27%2F%3E%3Cpath%20d%3D%27M8%2020a2%202%200%200%201%202-2h4a2%202%200%200%201%202%202v1a1%201%200%200%201-1%201H9a1%201%200%200%201-1-1z%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;}
+article .blk-honest h2{padding-right:40px}
+article .blk-honest p:first-of-type{color:var(--fg2)}
+/* scene: a softer paper tone, in italics */
+article .blk-scene{background:#251f2e;border:1px solid #362e43;border-left:3px solid color-mix(in srgb,var(--acc) 55%,#362e43);border-radius:4px 16px 16px 16px;padding:18px 20px 20px}
+.blk-scene::before{content:"A made-up story";color:#d8cde4}
+article .blk-scene p{font-style:italic;color:#e9e2f0}
+article .blk-scene p:first-of-type{color:var(--fg2)}
+/* bridge: a signpost */
+article .blk-bridge{border-top:1px dashed #3d3550;border-bottom:1px dashed #3d3550;padding:16px 0 16px 46px}
+.blk-bridge::before{content:"";position:absolute;left:4px;top:18px;width:28px;height:28px;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%2013v8%27%2F%3E%3Cpath%20d%3D%27M12%203v3%27%2F%3E%3Cpath%20d%3D%27M2.354%2010.354a1.207%201.207%200%200%201%200-1.708l2.06-2.06A2%202%200%200%201%205.828%206h12.344a2%202%200%200%201%201.414.586l2.06%202.06a1.207%201.207%200%200%201%200%201.708l-2.06%202.06a2%202%200%200%201-1.414.586H5.828a2%202%200%200%201-1.414-.586z%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%2013v8%27%2F%3E%3Cpath%20d%3D%27M12%203v3%27%2F%3E%3Cpath%20d%3D%27M2.354%2010.354a1.207%201.207%200%200%201%200-1.708l2.06-2.06A2%202%200%200%201%205.828%206h12.344a2%202%200%200%201%201.414.586l2.06%202.06a1.207%201.207%200%200%201%200%201.708l-2.06%202.06a2%202%200%200%201-1.414.586H5.828a2%202%200%200%201-1.414-.586z%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;}
+article .blk-bridge a{font-size:1.12em;font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:700;white-space:nowrap}
+article .blk-bridge a::after{content:"";display:inline-block;width:18px;height:18px;margin-left:6px;vertical-align:-3px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M5%2012h14%27%2F%3E%3Cpath%20d%3D%27m12%205%207%207-7%207%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M5%2012h14%27%2F%3E%3Cpath%20d%3D%27m12%205%207%207-7%207%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;}
+/* sheet: cut along the dashes */
+article .blk-sheet{border:2px dashed color-mix(in srgb,var(--fg2) 55%,transparent);border-radius:8px;padding:18px 18px 12px;background:#16121e}
+.blk-sheet::before{content:"Printable sheet";color:var(--fg2);padding-left:30px;min-height:22px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27%23bdb3cc%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M6%2018H4a2%202%200%200%201-2-2v-5a2%202%200%200%201%202-2h16a2%202%200%200%201%202%202v5a2%202%200%200%201-2%202h-2%27%2F%3E%3Cpath%20d%3D%27M6%209V3a1%201%200%200%201%201-1h10a1%201%200%200%201%201%201v6%27%2F%3E%3Crect%20x%3D%276%27%20y%3D%2714%27%20width%3D%2712%27%20height%3D%278%27%20rx%3D%271%27%2F%3E%3C%2Fsvg%3E") left center/22px no-repeat}
+.blk-sheet::after{content:"";position:absolute;right:28px;top:-14px;width:28px;height:26px;background:var(--night) url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27%23bdb3cc%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Ccircle%20cx%3D%276%27%20cy%3D%276%27%20r%3D%273%27%2F%3E%3Cpath%20d%3D%27M8.12%208.12%2012%2012%27%2F%3E%3Cpath%20d%3D%27M20%204%208.12%2015.88%27%2F%3E%3Ccircle%20cx%3D%276%27%20cy%3D%2718%27%20r%3D%273%27%2F%3E%3Cpath%20d%3D%27M14.8%2014.8%2020%2020%27%2F%3E%3C%2Fsvg%3E") center/22px no-repeat}
+article .blk-sheet h2{font-size:1.3rem;margin:1.3em 0 .3em}
+article .blk-sheet h2:first-of-type{margin-top:.2em}
+article .blk-sheet ul.checks li{border-bottom-color:#2d2639}
+/* checklists: real checkboxes, ticks live in memory only (nothing stored, reset on reload) */
+ul.checks label{display:flex;align-items:flex-start;gap:12px;min-height:44px;padding:10px 0;cursor:pointer}
+ul.checks input{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;margin:.2em 0 0;border:2px solid var(--acc);border-radius:5px;background:transparent;cursor:pointer;display:grid;place-content:center}
+ul.checks input:checked{background:var(--acc) url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27%231c1322%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M20%206%209%2017l-5-5%27%2F%3E%3C%2Fsvg%3E") center/16px no-repeat}
+/* shell */
+[hidden]{display:none!important}
+html:not(.js) [data-js]{display:none!important}
+button{font-family:var(--sans)}
+details:not([open])>:not(summary){display:none}
+/* compact chapter header: byline on one line where it fits, then one row of controls (44px tall) */
+.by{font-size:.9rem;line-height:1.45;color:#f1e9ee;margin:10px 0 0}
+.sky:has(.hrow){padding-bottom:44px}
+.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0}.hrow .tools,.hrow .otp{margin:0}.otp[open]{flex-basis:100%;order:2}.by a{color:#fff;display:inline-block;padding:10px 0;margin:-10px 0}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:12px 0 0}
+.mode{display:inline-flex;padding:3px;border-radius:999px;background:rgba(10,8,16,.55);border:1px solid rgba(255,255,255,.14)}
+.mode button,.disc{min-height:44px;padding:0 14px;border-radius:999px;border:0;background:none;color:#f1e9ee;font:600 1rem/1 var(--sans);cursor:pointer}
+.mode button[aria-pressed=true]{background:var(--acc);color:#1c1322}
+.disc{border:1px solid rgba(255,255,255,.22);background:rgba(10,8,16,.4)}.disc[aria-pressed=true]{background:#f1e9ee;color:#1c1322}
+.otp{margin:12px 0 0;background:rgba(10,8,16,.55);border:1px solid rgba(255,255,255,.14);border-radius:12px;font-size:1rem}
+.otp summary{cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:600;color:#fff}
+.otp summary::before{content:"▸";margin-right:10px;transition:transform .2s var(--ease-out)}.otp[open] summary::before{transform:rotate(90deg)}
+.otp ol{margin:0;padding:0 14px 8px;list-style:none}.otp a{display:block;padding:10px 0;color:#f1e9ee;border-top:1px solid rgba(255,255,255,.1);text-decoration:none}
+.prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:9600;pointer-events:none}.prog i{display:block;height:100%;background:var(--acc);transform:scaleX(0);transform-origin:0 50%}
+.end{max-width:44rem;margin:40px auto 0;padding-top:20px;border-top:1px solid var(--line);font-size:1rem;color:var(--fg2)}
+.end p{margin:0 0 8px}.end a{display:inline-block;padding:10px 0;margin:-10px 0}
+.share button{min-height:44px;padding:0 4px;border:0;background:none;color:var(--acc);font:600 1rem/1 var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+footer .disc{color:var(--fg2);margin-top:8px}
+.rail,.dock .leave{font-family:var(--sans)}
+.rail{display:none}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:8999;display:grid;grid-template-columns:auto auto 1fr;align-items:end;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));
+background:var(--night);border-top:1px solid var(--line)}
+.dock a,.dock button{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);
+color:var(--fg);font:600 .95rem/1.1 var(--sans);white-space:nowrap;text-decoration:none;text-align:center;cursor:pointer}
+.dock button[aria-pressed=true]{background:var(--acc);color:#1c1322;border-color:var(--acc)}
+.dock [data-mode-toggle]{min-width:8.4em}.dock .leave{min-height:56px;background:#7a2730;border-color:#a33a45;color:#fff;font-size:1.1rem}
+body:has(.dock) footer{padding-bottom:120px}
+@media (max-width:1099px){.tools .mode{display:none}}
+@media (min-width:1100px){.dock{display:none}.otp{display:none}
+.rail{display:flex;flex-direction:column;gap:6px;position:fixed;z-index:50;top:84px;right:calc(50% + 22rem + 24px);width:min(240px,calc(50vw - 22rem - 40px));max-height:calc(100vh - 100px);overflow:auto;
+padding:14px;background:rgba(17,14,25,.94);border:1px solid var(--line);border-radius:14px;font-size:.95rem;line-height:1.35}
+.rail p{margin:0}.rail .r-loc a{color:var(--acc);display:inline;padding:0;margin:0}.rail .r-t{font:400 1.2rem/1.2 var(--disp);color:#fff;margin:4px 0 6px}
+.rail ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.rail ol a{display:block;padding:9px 0;color:var(--fg2);text-decoration:none;border-bottom:1px solid var(--line)}
+.rail ol a:hover{color:#fff}
+.rail .leave{position:sticky;bottom:0;flex:none;box-shadow:0 -12px 12px rgba(17,14,25,.94);margin-top:10px;min-height:52px;border-radius:12px;background:#7a2730;border:1px solid #a33a45;color:#fff;font:600 1.1rem/1 var(--sans);cursor:pointer}}
+/* Just the steps: keep the short answer, the step, the decoder, safety links, lists and tables */
+.steps article>:not(.blk-action):not(.blk-decoder):not(ul):not(ol):not(.tbl):not(h2:has(+ul,+ol,+.tbl)):not(p:has(a.tel,a[href$="/if-youre-not-safe-right-now"],a[href$="/find-help"],a[href$="/when-its-more-than-aftermath"])),
+.steps details.sources{display:none}
+@media print{@page{margin:14mm}html{background:#fff;color-scheme:light}.sky{background:none!important;padding-bottom:16px}.sky .loc,.sky .q,.by{color:#000!important}footer,.end,.end a{color:#333!important}.short{margin-top:8px}.prog,.rail,.dock,.tools,.otp,.share,.dv-copy,.bar::after,footer .disc{display:none!important}
+article>h2::before{background:#999}article .blk-sheet{border-color:#000;background:none;break-before:page;break-after:page}.blk-sheet::after{background-color:#fff}
+.blk-sheet::before{color:#000}article .blk-sheet ul.checks li{border-bottom-color:#999;break-inside:avoid}
+ul.checks input{background:none!important;border-color:#000!important}
+article .blk-action,article .blk-scene,article .blk-honest,article .blk-decoder{background:none;box-shadow:none;border:1px solid #999;break-inside:avoid}
+.dv-say,.dv-reply{background:#eee;color:#000}.dv-l,.dv-why,article .blk p,article .blk h2,.by,.by a{color:#000!important}}
+article .blk-warn{border:1.5px solid var(--accent,#ffd23f);border-radius:12px;padding:14px 18px;background:rgba(255,210,63,.07)}article .blk-warn.blk-danger{border-color:#e0605a;background:rgba(224,96,90,.10)}article .blk-warn .blk-k{font-weight:700;margin-top:0}article .blk-warn p:last-child{margin-bottom:0}.aboutauthor{max-width:44rem;margin:2.2em auto 0;padding-top:12px;border-top:1px solid var(--line)}.aboutauthor h2{margin-top:0}.results li.nomatch{display:block}.results li.nomatch a{display:inline;padding:0;font:inherit;min-height:0}.sfn{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}article .blk-bridge a{white-space:normal}article .blk-sheet p,article .blk-sheet li{overflow-wrap:anywhere}
+/* ===== The Weighing v5.1, look B "Plain Speech" (S-44 gov-grade clarity + S-46 big-sans), owner pick 2026-11-24 ===== */
+html:root{--night:#111214;--panel:#1b1c1f;--panel2:#222327;--fg:#f4f4f2;--fg2:#b8b8b2;--line:#34363a;--acc:#ffd23f;
+--disp:'Bricolage','BG-fallback',system-ui,sans-serif;--body:'Public Sans','PS-fallback',system-ui,sans-serif;--sans:var(--body)}
+html{scroll-padding-top:72px;scroll-padding-bottom:104px}
+body{font:400 1.14rem/1.62 var(--body)}
+a{color:var(--fg);text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px}a:hover{color:var(--acc)}
+.bar{background:rgba(17,18,20,.95)}
+.bar .home{font:800 1.15rem/1 var(--disp);letter-spacing:-.02em}
+.sky{background:var(--night)!important}.sky::before{display:none}
+.sky::after{background:var(--line);opacity:1}
+.loc{font:700 .8rem/1.4 var(--body)!important;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)!important}
+.loc a{text-decoration-color:transparent}
+h1{font:800 clamp(2.6rem,1.6rem + 6vw,5rem)/.98 var(--disp)!important;letter-spacing:-.03em}
+.q{font-style:normal;font-size:1.2rem;color:var(--fg2)}
+article h2,.sec>h2{font:800 clamp(1.6rem,1.1rem + 2.6vw,2.3rem)/1.05 var(--disp)!important;letter-spacing:-.025em}
+.path h3{font:800 1.5rem/1.1 var(--disp)}
+.short{background:var(--panel);border:0;border-left:6px solid var(--acc);border-radius:0}
+.short .lab{color:var(--acc)}
+.short p{font-size:1.22rem}
+/* the signature move: the gradient as a ramp */
+article .blk-gradient ul{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+article .blk-gradient li{position:relative;margin:0;padding:44px 2px 0;font:700 .7rem/1.2 var(--body);text-align:center}
+article .blk-gradient li::before{content:"";position:absolute;top:0;left:0;right:0;height:34px;background:var(--acc);opacity:calc(.18 + var(--i,0) * .137)}
+article .blk-gradient li:nth-child(2){--i:1}article .blk-gradient li:nth-child(3){--i:2}article .blk-gradient li:nth-child(4){--i:3}
+article .blk-gradient li:nth-child(5){--i:4}article .blk-gradient li:nth-child(6){--i:5}article .blk-gradient li:nth-child(7){--i:6}
+@media (max-width:560px){article .blk-gradient ul{grid-template-columns:1fr}
+ article .blk-gradient li{padding:12px 14px 12px 64px;text-align:left;font-size:1rem}
+ article .blk-gradient li::before{right:auto;width:48px;height:100%}}
+@media print{article .blk-gradient li::before{background:#000}}
+/* retention: tool card (8 core chapters) and self-check */
+article .blk-tool{background:var(--acc);color:#111;border:0;border-radius:0;padding:22px}
+article .blk-tool .blk-k{font:800 1.6rem/1.05 var(--disp);letter-spacing:-.02em;color:#111;margin:0 0 8px;text-transform:none}
+article .blk-tool p{color:#111;margin:0}article .blk-tool .when{display:block;font-weight:500}
+article .blk-tool .ask{font-weight:800;font-size:1.15rem;margin-top:10px}
+article .blk-tool::before{display:none}
+article .blk-ask{background:none;border:2px solid var(--fg);border-radius:0;padding:14px 18px}
+article .blk-ask p{margin:0}article .blk-ask .ask{font-weight:800}
+article .blk-scene{background:var(--panel);border:0;border-radius:0}
+/* recall quizzes in batches of four (script) */
+ul.sort{list-style:none;padding-left:0}
+.sort li.batch-hidden{display:none}
+.sort-more{margin:8px 0 0;min-height:44px;padding:0 18px;border:0;border-radius:0;background:var(--acc);color:#111;font:800 1rem/1 var(--body);cursor:pointer}
+/* contents: movement cards (script wraps each movement in <details>) */
+.path>li>details{border-top:2px solid var(--fg);padding:18px 0}
+.path>li>details>summary{display:grid;grid-template-columns:1fr auto;gap:6px;cursor:pointer;list-style:none;font:800 1.6rem/1.05 var(--disp);letter-spacing:-.02em}
+.path>li>details>summary::-webkit-details-marker{display:none}
+.path>li>details>summary small{grid-column:1/-1;color:var(--acc)}
+.path .cnt{font:600 .8rem var(--body);color:var(--fg2);letter-spacing:0;align-self:end}
+/* cover: type first */
+.sky .cover{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.sky .cover h1{order:-2;margin:8px 0 12px!important;text-align:left}
+.sky .cover .q{order:-1;text-align:left;font-size:1.15rem;margin:0 0 24px}
+.sky .cover img{width:min(48vw,220px);height:auto;align-self:flex-end;margin:0;border-left:6px solid var(--acc)}
+form.find button{background:var(--acc);color:#111;border-radius:0}form.find input{border-radius:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.path>li{--pa:var(--acc)!important}
+
+/* ===== design pass 2026-11-30 (words frozen): cover moment, header hides on scroll, kit cards, find-help action ===== */
+.sky .cover{align-items:center;text-align:center}
+.sky .cover h1,.sky .cover .q{text-align:center}
+.sky .cover h1::after{content:"";display:block;height:6px;margin:16px auto 0;width:min(72%,280px);border-radius:3px;
+ background:linear-gradient(90deg,#86b58a 0 14.28%,#b4c46c 0 28.56%,#e0c85a 0 42.84%,#eaa84f 0 57.12%,#e5804a 0 71.4%,#d9574a 0 85.68%,#a52a3a 0)}
+.sky .cover img{width:min(48vw,210px);height:auto;align-self:center;margin:8px 0 0;border-left:0;border-radius:6px;box-shadow:0 24px 48px rgba(0,0,0,.5)}
+.bar{transition:transform .25s ease}body.bar-hide .bar{transform:translateY(-110%)}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+.findhelp{margin:0 0 14px}.findhelp a{display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--acc);color:#111;font:800 1.1rem/1 var(--disp);border-radius:8px;text-decoration:none}
+.findhelp a:hover,.findhelp a:focus-visible{background:#fff;color:#111}
+.kc-grid{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0 26px}
+.kc{margin:0;padding:12px 14px;border:2px solid var(--fg);border-radius:6px;background:var(--panel);display:grid;gap:4px}
+.kc strong{font:800 1.05rem/1.2 var(--disp);letter-spacing:.02em}.kc strong a{text-decoration:none}.kc strong a:hover{color:var(--acc)}
+.kc .when{font-size:.98rem;line-height:1.4;color:var(--fg2)}
+.kc .ask{font-size:1rem;font-weight:600;line-height:1.4;border-top:1px solid var(--line);padding-top:6px;margin-top:2px}
+@media (min-width:760px){.kc-grid{grid-template-columns:repeat(3,1fr)}}
+@media print{.kit-extra{display:none!important}.kc-grid{grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
+ .kc{break-inside:avoid;padding:5px 7px;border-width:1px;border-color:#000;background:#fff;color:#000}.kc strong{font-size:9.5pt}
+ .kc .when,.kc .ask{font-size:8.5pt;line-height:1.3;color:#000;border-color:#999}.kc strong a{color:#000}.findhelp{display:none}}
+@media print{body:has(.kc-grid) :is(.short,.dec,.next,.end,.notice,details.sources,.otp,.by,.share){display:none!important}
+ body:has(.kc-grid) .sky{padding:0!important}body:has(.kc-grid) h1{font-size:20pt!important;margin:0 0 6px!important}
+ body:has(.kc-grid) h2{font-size:12pt!important;margin:8px 0 4px!important}body:has(.kc-grid) h3{font-size:10pt!important;margin:6px 0 3px!important}
+ body:has(.kc-grid) .blk{margin:6px 0!important;padding:6px 8px!important;font-size:8.5pt!important}body:has(.kc-grid) .blk li,body:has(.kc-grid) .blk p{margin:2px 0!important;line-height:1.25!important}
+ body:has(.kc-grid) main{font-size:9pt!important}}
+@media print{@page{margin:10mm}body:has(.kc-grid) .blk-check li,body:has(.kc-grid) .blk-check label{padding:1px 0!important;min-height:0!important;margin:0!important;gap:6px!important;line-height:1.2!important}
+ body:has(.kc-grid) .blk-check input{width:10px!important;height:10px!important;min-width:0!important;margin:0!important}
+ body:has(.kc-grid) .blk-check .blk-k,body:has(.kc-grid) main>p:first-child{display:none!important}body:has(.kc-grid) footer p{font-size:7pt!important;margin:2px 0!important}}
+@media print{body:has(.kc-grid){font-size:10pt!important;line-height:1.3!important}body:has(.kc-grid) .sky .loc,body:has(.kc-grid) .sky .q{display:none!important}
+ body:has(.kc-grid) .kc{padding:4px 6px!important}body:has(.kc-grid) .kc .when,body:has(.kc-grid) .kc .ask{font-size:8pt!important;line-height:1.2!important;margin:0!important;padding-top:2px!important}
+ body:has(.kc-grid) .kc-grid{gap:5px!important}body:has(.kc-grid) .blk-check li{font-size:8.5pt!important}}
+@media print{body:has(.kc-grid) .blk-check ul{columns:2;column-gap:14px}body:has(.kc-grid) .blk-check li{break-inside:avoid}}
+@media print{body:has(.kc-grid) footer,body:has(.kc-grid) footer .wrap{padding:2px 0!important;margin:0!important}body:has(.kc-grid) main{padding-bottom:0!important}body:has(.kc-grid) .sky{margin:0!important}
+ body:has(.kc-grid) h2{margin:5px 0 2px!important}body:has(.kc-grid) h1{font-size:18pt!important}}
+
+/* ===== critic fixes 2026-11-30 ===== */
+/* the shared catalogue seal: no idle pulse on this book, and it leaves with the header so it never sits on the text */
+.nf-seal{animation:none!important}
+.nf-seal{transition:transform .25s ease,opacity .2s ease}body.bar-hide .nf-seal{transform:translateY(-150%)!important;opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.nf-seal{transition:none}}
+/* header on phones: smaller wordmark and padding so Search, Help and Leave never touch it */
+@media (max-width:440px){.bar{gap:4px;padding:6px 66px 6px 8px}.bar .home{font-size:.95rem;padding:12px 2px}.bar a.b,.bar button{padding:0 7px;font-size:.88rem;min-width:44px}.bar .leave{min-width:68px}}
+/* safety = red: the badge matches the danger boxes and Leave; yellow stays for emphasis */
+.safe-tag{border-color:#e0605a;color:#ffd6d0}.safe-tag svg{color:#e0605a}.safe-tag:hover,.safe-tag:focus-visible{background:#e0605a;color:#fff}.safe-tag:hover svg,.safe-tag:focus-visible svg{color:#fff}
+/* find help: sits in the text column, never over the side rail; and lives in the dock on the crisis page */
+.findhelp{max-width:44rem;margin-left:auto;margin-right:auto}
+.dock a.dock-help{background:var(--acc);color:#111;border-color:var(--acc);font-weight:800;min-width:8.4em}
+/* the signature ramp is one accent in seven steps (same on the cover, the kit and the gradient chapter), never below 3:1 on the ground */
+.sky .cover h1::after{background:linear-gradient(90deg,#7a5f1a 0 14.28%,#917220 0 28.56%,#a98626 0 42.84%,#c19a2c 0 57.12%,#d9ae34 0 71.4%,#f0c23b 0 85.68%,#ffd23f 0)}
+body:has(.kc-grid) .sky h1::after{content:"";display:block;height:6px;margin:14px 0 0;width:min(72%,280px);border-radius:3px;background:linear-gradient(90deg,#7a5f1a 0 14.28%,#917220 0 28.56%,#a98626 0 42.84%,#c19a2c 0 57.12%,#d9ae34 0 71.4%,#f0c23b 0 85.68%,#ffd23f 0)}
+article .blk-gradient li::before{opacity:calc(.5 + var(--i,0) * .083)}
+@media (max-width:560px){article .blk-gradient ul::before{content:"";display:block;grid-column:1;height:18px;border-radius:3px;margin-bottom:10px;background:linear-gradient(90deg,#7a5f1a 0 14.28%,#917220 0 28.56%,#a98626 0 42.84%,#c19a2c 0 57.12%,#d9ae34 0 71.4%,#f0c23b 0 85.68%,#ffd23f 0)}}
+/* cover: a way in above the fold */
+.cover .cta{margin:18px 0 6px}.cover .cta a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--acc);color:#111;font:800 1.1rem/1 var(--disp);border-radius:8px;text-decoration:none}
+.cover .cta a:hover,.cover .cta a:focus-visible{background:#fff}
+.sky .cover img{width:min(40vw,170px)}
+/* labels that tell you what to do are the most visible text in their box */
+article .blk:not(.blk-tool):not(.blk-warn) .blk-k{font:800 1rem/1.3 var(--body);letter-spacing:0;color:var(--acc);margin:0 0 8px}
+/* tables on phones keep readable columns and scroll sideways */
+.tbl table{min-width:34rem}
+/* print: links black, no dark bands even with background graphics on */
+@media print{html,body{background:#fff!important;color:#000!important}.sky,.sky *{background:#fff!important;color:#000!important}.sky::before,.sky::after{display:none!important}a,a:visited{color:#000!important;text-decoration:underline!important}.kc{background:#fff!important}.nf-seal{display:none!important}}
+/* ===== skills pass 2026-11-30: impeccable detector, better-accessibility, refactoring-ui ===== */
+/* no thick accent edge on a rounded card; the action block keeps a left rule instead */
+article .blk-action{border-top:0;border-left:4px solid var(--acc);border-radius:6px}
+.path>li>details{border-radius:0}
+/* people who ask for more contrast or no transparency get an opaque header and firmer borders */
+@media (prefers-contrast:more){.bar{background:#111214}.kc,.blk-warn,.blk-check,.blk-tool{border-width:2px}.safe-tag{border-width:2px}:root{--fg2:#dcdcd6;--line:#6a6d72}}
+@media (prefers-reduced-transparency:reduce){.bar,.dock{background:#111214;-webkit-backdrop-filter:none;backdrop-filter:none}}
+/* forced colours (Windows high contrast): keep every box, badge, card and the ramp visible with system colours */
+@media (forced-colors:active){.kc,.blk-warn,.blk-check,.blk-tool,.blk-ask,.short,.safe-tag,.findhelp a,.cover .cta a,.bar a.b,.bar button,.dock a,.dock button{border:2px solid CanvasText;forced-color-adjust:none;background:Canvas;color:CanvasText}
+ .findhelp a,.cover .cta a{background:ButtonFace;color:ButtonText}
+ article .blk-gradient li::before{background:Highlight;opacity:1}.sky .cover h1::after,body:has(.kc-grid) .sky h1::after{background:Highlight;forced-color-adjust:none}
+ a:focus-visible,button:focus-visible{outline:3px solid Highlight}}
+/* web-design-guidelines: no double-tap zoom delay on controls, tap highlight chosen on purpose */
+a,button,summary,label,input,select,textarea,[role=button]{touch-action:manipulation}
+html{-webkit-tap-highlight-color:rgba(255,210,63,.18)}
+/* ===== design enhancements 2026-11-30 (words frozen) ===== */
+/* 1. Where you are in the book: six ticks in the dial's yellow ramp, the current movement lit. Used on every chapter and on the contents. */
+.mv{display:flex;gap:4px;margin:12px 0 2px}
+.mv i{display:block;width:30px;height:6px;border-radius:3px;background:#2c2e33}
+.mv i.on{background:#917220}.mv i:nth-child(2).on{background:#a98626}.mv i:nth-child(3).on{background:#c19a2c}.mv i:nth-child(4).on{background:#d9ae34}.mv i:nth-child(5).on{background:#f0c23b}.mv i:nth-child(6).on{background:#ffd23f}
+.mv i.now{background:#ffd23f;box-shadow:0 0 0 2px var(--night),0 0 0 3px #ffd23f}
+.path>li>.mv{margin:2px 0 14px}
+@media (prefers-reduced-motion:no-preference){.sky .mv i{transform-origin:left;animation:mvfill .45s cubic-bezier(.23,1,.32,1) both;animation-delay:calc(var(--i) * 55ms)}@keyframes mvfill{from{transform:scaleX(0);opacity:0}to{transform:none;opacity:1}}}
+/* 2. The nine tools are one object: a tag with a punched hole and a perforated line between the moment and the question. Same on the page and in the kit. */
+article .blk-tool{background:var(--panel);color:var(--fg);border:2px solid var(--acc);border-radius:6px;padding:22px 64px 20px 22px;position:relative}
+article .blk-tool::before{display:block!important;content:"";position:absolute;top:16px;right:16px;width:18px;height:18px;border-radius:50%;background:var(--night);border:2px solid var(--acc)}
+article .blk-tool .blk-k{color:var(--acc);margin:0 0 8px}
+article .blk-tool p,article .blk-tool .when{color:var(--fg2)}
+article .blk-tool .ask{color:var(--fg);border-top:2px dashed rgba(255,210,63,.55);padding-top:12px;margin-top:12px}
+.kc{position:relative;padding-right:46px}
+.kc::after{content:"";position:absolute;top:12px;right:12px;width:14px;height:14px;border-radius:50%;background:var(--night);border:2px solid var(--fg)}
+.kc .ask{border-top:2px dashed var(--line)}
+@media print{.kc::after,article .blk-tool::before{border-color:#000;background:#fff}.kc .ask{border-top:1px dashed #666}}
+/* 3. The safety gate answers when you tick a line: the stop box fills, and a status line says what to do. No motion under reduced motion. */
+.blk-danger{transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease}
+.blk-danger.is-on{background:rgba(224,96,90,.2);border-color:#ff6b61;box-shadow:0 0 0 4px rgba(224,96,90,.28)}
+.gate-live{margin:10px 0 0;font-weight:800;color:#ffd6d0}.gate-live:empty{display:none}
+@media (prefers-reduced-motion:reduce){.blk-danger{transition:none}}
+/* 4. Tap-to-reveal answers open smoothly where the browser supports it (progressive enhancement), and the marker turns. */
+.sort details{interpolate-size:allow-keywords}
+.sort details::details-content{height:0;overflow:clip;transition:height .2s cubic-bezier(.23,1,.32,1),content-visibility .2s allow-discrete}
+.sort details[open]::details-content{height:auto}
+.sort summary::marker{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){.sort details::details-content{transition:none}}
+/* 5. Type: balanced headings, no widows, a larger first answer, tabular figures, a firmer heading rhythm. */
+article p,article li{text-wrap:pretty}
+.short p:not(.lab){font-size:1.22rem;line-height:1.55}
+article h2{font-size:clamp(1.65rem,5.6vw,2.15rem);line-height:1.1;letter-spacing:-.02em;margin-top:2.6em}
+.mv,.kc,table,.sort summary{font-variant-numeric:tabular-nums}
+.sky .mv{margin:12px 0 14px}
+/* ===== design v5.2 (2026-11-30): The Weighing is for anyone who wants to test their discernment, not only for people in crisis. ===== */
+/* cover: type-led, two columns on a wide screen, a way in and a way to search, then situations and tools */
+.sky .cover h1{font-size:clamp(3rem,13vw,5.6rem);line-height:.95;letter-spacing:-.035em}
+.sky .cover .q{max-width:34rem;font-size:1.2rem;color:var(--fg2)}
+.cover .cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 6px}
+.cover .cta a.alt{background:transparent;color:var(--fg);border:2px solid var(--fg)}
+.cover .cta a.alt:hover,.cover .cta a.alt:focus-visible{background:var(--fg);color:#111}
+@media (min-width:900px){.sky .cover{flex-direction:row;align-items:center;justify-content:space-between;gap:56px;text-align:left;max-width:60rem;margin:0 auto;padding-top:56px;padding-bottom:56px}
+ .sky .cover h1,.sky .cover .q{text-align:left}.sky .cover .cover-text{flex:1}.cover .cta{justify-content:flex-start}
+ .sky .cover img{width:240px;order:2;flex:none}.sky .cover h1::after{margin-left:0}}
+.chips{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--line);border-radius:8px;text-decoration:none;color:var(--fg);font-weight:700;background:var(--panel);transition:border-color .2s ease,background-color .2s ease}
+.chips.big a{min-height:56px;font:800 1.15rem/1 var(--disp);padding:0 22px;border-color:var(--fg)}
+.chips.tags a{border-color:var(--acc);color:var(--acc);position:relative;padding-right:34px}
+.chips.tags a::after{content:"";position:absolute;right:12px;top:50%;margin-top:-5px;width:10px;height:10px;border-radius:50%;border:2px solid var(--acc)}
+@media (hover:hover) and (pointer:fine){.chips a:hover{border-color:var(--acc);background:#1f2023;color:#fff}.chips.tags a:hover{background:rgba(255,210,63,.1)}}
+/* chapter opener: a large number in the ramp, like a book */
+.sky .chno{display:block;font:800 clamp(3.4rem,15vw,5.2rem)/.85 var(--disp);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px var(--acc);margin:6px 0 4px}
+@media (forced-colors:active){.sky .chno{color:CanvasText;-webkit-text-stroke:0}}
+/* reading progress: the dial's ramp */
+.prog i{background:linear-gradient(90deg,#7a5f1a,#917220,#a98626,#c19a2c,#d9ae34,#f0c23b,#ffd23f)!important}
+/* "Next" is a big card with an arrow */
+.next a{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px;border:2px solid var(--line);border-radius:8px;font-weight:700;font-size:1.1rem}
+.next a::after{content:"\2192";font-weight:800;color:var(--acc);flex:none}
+@media (hover:hover) and (pointer:fine){.next a:hover{border-color:var(--acc);background:#1f2023}}
+/* tools you can take with you */
+.copycard{margin-top:14px;min-height:44px;padding:0 16px;border:2px solid var(--acc);border-radius:8px;background:transparent;color:var(--acc);font:800 .95rem/1 var(--body);cursor:pointer}
+.copycard:hover,.copycard:focus-visible{background:var(--acc);color:#111}
+article .blk-tool .copycard{position:static}
+@media print{.copycard,.chips,.sort-count{display:none!important}}
+/* quizzes count what you've checked */
+.sort-count{margin:0 0 8px;font-weight:800;color:var(--acc)}.sort-count:empty{display:none}
+/* page-to-page cross-fade where the browser supports it; the header stays put */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
+.bar{view-transition-name:bar}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+/* Leave stays one tap away but stops shouting: the header button is an outline, the dock keeps the solid one */
+.bar .leave{background:transparent;border:2px solid #a33a45;color:#ffc9ce}
+.bar .leave:hover{background:#7a2730;color:#fff}
+/* the danger notice is a calm panel with a rule, not an alarm */
+p.safe{background:var(--panel);border:1px solid var(--line);border-left:4px solid #e0605a;border-radius:6px;color:var(--fg)}
+p.safe a{color:#ffd6d0}
+@media (max-width:899px){.cover .cta{flex-wrap:nowrap}.cover .cta a{padding:0 18px;min-height:48px;font-size:1rem}.sky .cover{padding-top:20px;padding-bottom:20px}.sky .cover img{width:min(34vw,128px);margin-top:14px}.sky .cover .q{font-size:1.1rem}}
+:root{--s1:#1a1712;--s2:#3a3122;--acc:#d8b46a;--dawn:0.0}</style>
 <style id="nf-chrome-css">
+/* ============ Noble Father shared chrome — design tokens ============ */
 :root{
---nf-ink:#141019; --nf-ink-2:#0E0A14; --nf-panel:#1B1522; --nf-panel-2:#241B2E;
---nf-bone:#ECE4D6; --nf-bone-dim:#BCB1A0; --nf-muted:#8A8071;
---nf-brass:#C9A35B; --nf-brass-bright:#E8C879;
---nf-wax:#B23A33; --nf-wax-bright:#DC5A4D; --nf-wax-deep:#8E2B26;
---nf-line:rgba(201,163,91,.16);
---nf-ease:cubic-bezier(.2,.7,.2,1);
---nf-display:var(--serif,Georgia,serif);
---nf-mono:var(--mono,ui-monospace,monospace);
+  --nf-ink:#141019; --nf-ink-2:#0E0A14; --nf-panel:#1B1522; --nf-panel-2:#241B2E;
+  --nf-bone:#ECE4D6; --nf-bone-dim:#BCB1A0; --nf-muted:#8A8071;
+  --nf-brass:#C9A35B; --nf-brass-bright:#E8C879;
+  --nf-wax:#B23A33; --nf-wax-bright:#DC5A4D; --nf-wax-deep:#8E2B26;
+  --nf-line:rgba(201,163,91,.16);
+  --nf-ease:cubic-bezier(.2,.7,.2,1);
+  --nf-display:var(--serif,Georgia,serif);
+  --nf-mono:var(--mono,ui-monospace,monospace);
 }
 .nf-chrome,.nf-chrome *{margin:0;padding:0;box-sizing:border-box}
+
+/* ---- cross-document view transitions: the wax seal holds still while the
+   page changes around it. Browsers without support fall back to the veil. ---- */
 @view-transition{navigation:auto}
 @media (prefers-reduced-motion: no-preference){
-::view-transition-old(root){animation:nf-vt-out 190ms cubic-bezier(.5,0,.9,.6) both}
-::view-transition-new(root){animation:nf-vt-in 380ms cubic-bezier(.2,.7,.2,1) both}
-@keyframes nf-vt-out{to{opacity:0;transform:scale(.994);filter:blur(3px)}}
-@keyframes nf-vt-in{from{opacity:0;transform:scale(1.006);filter:blur(4px)}}
+  ::view-transition-old(root){animation:nf-vt-out 190ms cubic-bezier(.5,0,.9,.6) both}
+  ::view-transition-new(root){animation:nf-vt-in 380ms cubic-bezier(.2,.7,.2,1) both}
+  @keyframes nf-vt-out{to{opacity:0;transform:scale(.994);filter:blur(3px)}}
+  @keyframes nf-vt-in{from{opacity:0;transform:scale(1.006);filter:blur(4px)}}
 }
 @media (prefers-reduced-motion: reduce){
-::view-transition-old(root),::view-transition-new(root){animation:none}
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
 }
 .nf-seal{view-transition-name:nf-seal}
+
+/* ---- shared motion utilities (driven by data attributes) ---- */
 .nf-ch{display:inline-block;white-space:pre}
 @media (prefers-reduced-motion: no-preference){
-[data-nf-split] .nf-ch{opacity:0;transform:translateY(.42em) rotateX(-38deg);
-transform-origin:50% 100%;
-animation:nf-ch-in 620ms cubic-bezier(.16,1,.3,1) both;
-animation-delay:calc(var(--i)*26ms + var(--d,0ms))}
-@keyframes nf-ch-in{to{opacity:1;transform:none}}
-[data-nf-split].nf-replay .nf-ch{animation:none;opacity:0;transform:translateY(.42em)}
+  [data-nf-split] .nf-ch{opacity:0;transform:translateY(.42em) rotateX(-38deg);
+    transform-origin:50% 100%;
+    animation:nf-ch-in 620ms cubic-bezier(.16,1,.3,1) both;
+    animation-delay:calc(var(--i)*26ms + var(--d,0ms))}
+  @keyframes nf-ch-in{to{opacity:1;transform:none}}
+  [data-nf-split].nf-replay .nf-ch{animation:none;opacity:0;transform:translateY(.42em)}
 }
+
+/* gold-leaf: light travels across the letterforms rather than sitting still */
 @media (prefers-reduced-motion: no-preference){
-.nf-leaf{background-size:280% 100%;animation:nf-leaf 7s ease-in-out infinite}
-@keyframes nf-leaf{0%,100%{background-position:14% 50%}50%{background-position:86% 50%}}
+  .nf-leaf{background-size:280% 100%;animation:nf-leaf 7s ease-in-out infinite}
+  @keyframes nf-leaf{0%,100%{background-position:14% 50%}50%{background-position:86% 50%}}
 }
 .nf-veil{position:fixed;inset:0;z-index:9990;pointer-events:none;opacity:0;
-background:
-radial-gradient(120% 90% at 50% 108%, rgba(217,150,74,.14), transparent 55%),
-var(--nf-ink-2);
-animation:nf-veil-in 420ms var(--nf-ease) both}
+  background:
+    radial-gradient(120% 90% at 50% 108%, rgba(217,150,74,.14), transparent 55%),
+    var(--nf-ink-2);
+  animation:nf-veil-in 420ms var(--nf-ease) both}
 @keyframes nf-veil-in{from{opacity:1}to{opacity:0}}
 .nf-veil.nf-veil-out{animation:none;opacity:1;transition:opacity 180ms cubic-bezier(.5,0,.9,.6)}
+
+/* ---- bookmark ribbon: reading progress as a strip of gilding ---- */
 .nf-ribbon{position:fixed;top:0;left:0;right:0;height:2px;z-index:9945;
-transform-origin:0 50%;transform:scaleX(0);
-background:linear-gradient(90deg,#8E6B2F,#E8C879 60%,#C9A35B);
-box-shadow:0 0 8px rgba(232,200,121,.45)}
+  transform-origin:0 50%;transform:scaleX(0);
+  background:linear-gradient(90deg,#8E6B2F,#E8C879 60%,#C9A35B);
+  box-shadow:0 0 8px rgba(232,200,121,.45)}
+
+/* ---- scroll-reveal (JS-gated; nothing hides without the engine) ---- */
 .nf-r{opacity:0;transform:translateY(14px);filter:blur(6px);
-transition:opacity .64s cubic-bezier(.16,1,.3,1),transform .64s cubic-bezier(.16,1,.3,1),
-filter .64s cubic-bezier(.16,1,.3,1);transition-delay:var(--nf-d,0s)}
+  transition:opacity .64s cubic-bezier(.16,1,.3,1),transform .64s cubic-bezier(.16,1,.3,1),
+  filter .64s cubic-bezier(.16,1,.3,1);transition-delay:var(--nf-d,0s)}
 .nf-r.nf-pop{transform:translateY(12px) scale(.965);filter:none}
 .nf-r.nf-in{opacity:1;transform:none;filter:none}
+
+/* ---- the seal ---- */
 .nf-seal{position:fixed;right:18px;bottom:18px;z-index:9950;width:56px;height:56px;
-border-radius:50%;border:none;cursor:pointer;
-font-family:var(--nf-display);font-weight:600;font-size:19px;letter-spacing:.02em;
-color:#F2E6D2;text-shadow:0 -1px 1px rgba(0,0,0,.45),0 1px 1px rgba(255,255,255,.12);
-background:radial-gradient(circle at 34% 28%,var(--nf-wax-bright),var(--nf-wax) 52%,var(--nf-wax-deep) 100%);
-box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
-0 0 0 3px rgba(178,58,51,.28),0 6px 18px rgba(0,0,0,.55);
-transition:transform 180ms var(--nf-ease),box-shadow 180ms var(--nf-ease)}
+  border-radius:50%;border:none;cursor:pointer;
+  font-family:var(--nf-display);font-weight:600;font-size:19px;letter-spacing:.02em;
+  color:#F2E6D2;text-shadow:0 -1px 1px rgba(0,0,0,.45),0 1px 1px rgba(255,255,255,.12);
+  background:radial-gradient(circle at 34% 28%,var(--nf-wax-bright),var(--nf-wax) 52%,var(--nf-wax-deep) 100%);
+  box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
+    0 0 0 3px rgba(178,58,51,.28),0 6px 18px rgba(0,0,0,.55);
+  transition:transform 180ms var(--nf-ease),box-shadow 180ms var(--nf-ease)}
 .nf-seal:hover{transform:translateY(-2px) rotate(-4deg);
-box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
-0 0 0 3px rgba(178,58,51,.34),0 8px 22px rgba(0,0,0,.6),0 0 24px rgba(232,200,121,.28)}
+  box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
+    0 0 0 3px rgba(178,58,51,.34),0 8px 22px rgba(0,0,0,.6),0 0 24px rgba(232,200,121,.28)}
 .nf-seal:active{transform:scale(.92);transition-duration:90ms}
 .nf-seal:focus-visible{outline:2px solid var(--nf-brass);outline-offset:3px}
 .nf-seal[aria-expanded="true"]{transform:scale(.92);opacity:0;pointer-events:none;transition-duration:140ms}
 @media (prefers-reduced-motion: no-preference){
-.nf-seal{animation:nf-sealidle 7s ease-in-out infinite}
-@keyframes nf-sealidle{
-0%,100%{box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
-0 0 0 3px rgba(178,58,51,.28),0 6px 18px rgba(0,0,0,.55)}
-50%{box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
-0 0 0 3px rgba(178,58,51,.3),0 6px 18px rgba(0,0,0,.55),0 0 22px rgba(232,200,121,.22)}}
+  .nf-seal{animation:nf-sealidle 7s ease-in-out infinite}
+  @keyframes nf-sealidle{
+    0%,100%{box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
+      0 0 0 3px rgba(178,58,51,.28),0 6px 18px rgba(0,0,0,.55)}
+    50%{box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
+      0 0 0 3px rgba(178,58,51,.3),0 6px 18px rgba(0,0,0,.55),0 0 22px rgba(232,200,121,.22)}}
 }
+
+/* ---- scrim + leather catalogue panel ---- */
 .nf-scrim{position:fixed;inset:0;background:rgba(10,7,13,.58);backdrop-filter:blur(5px);
--webkit-backdrop-filter:blur(5px);z-index:9960;opacity:0;pointer-events:none;
-transition:opacity 140ms var(--nf-ease)}
+  -webkit-backdrop-filter:blur(5px);z-index:9960;opacity:0;pointer-events:none;
+  transition:opacity 140ms var(--nf-ease)}
 .nf-open .nf-scrim{opacity:1;pointer-events:auto;transition-duration:220ms}
 .nf-panel{position:fixed;top:0;right:0;bottom:0;width:min(408px,100vw);z-index:9970;
-display:flex;flex-direction:column;
-background:linear-gradient(164deg,#1E1726,#141019 55%,#0E0A14),
-url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
-box-shadow:inset 1px 0 0 rgba(236,228,214,.05),-32px 0 64px rgba(0,0,0,.5);
-transform:translateX(103%);visibility:hidden;
-transition:transform 160ms cubic-bezier(.5,0,.9,.6),visibility 0s 160ms}
+  display:flex;flex-direction:column;
+  background:linear-gradient(164deg,#1E1726,#141019 55%,#0E0A14),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+  box-shadow:inset 1px 0 0 rgba(236,228,214,.05),-32px 0 64px rgba(0,0,0,.5);
+  transform:translateX(103%);visibility:hidden;
+  transition:transform 160ms cubic-bezier(.5,0,.9,.6),visibility 0s 160ms}
 .nf-panel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
-background:linear-gradient(180deg,#E8C879,#8E6B2F 28%,#C9A35B 55%,#E8C879 78%,#7A5A28);
-opacity:.85}
+  background:linear-gradient(180deg,#E8C879,#8E6B2F 28%,#C9A35B 55%,#E8C879 78%,#7A5A28);
+  opacity:.85}
 .nf-panel::after{content:"";position:absolute;inset:9px;pointer-events:none;
-border:1px dashed rgba(201,163,91,.13);border-radius:2px}
+  border:1px dashed rgba(201,163,91,.13);border-radius:2px}
 .nf-open .nf-panel{transform:translateX(0);visibility:visible;
-transition:transform 270ms var(--nf-ease),visibility 0s}
+  transition:transform 270ms var(--nf-ease),visibility 0s}
 @media(max-width:560px){
-.nf-panel{width:100vw;transform:translateY(103%)}
-.nf-panel::before{left:0;right:0;top:0;bottom:auto;width:auto;height:3px;
-background:linear-gradient(90deg,#E8C879,#8E6B2F 28%,#C9A35B 55%,#E8C879 78%,#7A5A28)}
-.nf-open .nf-panel{transform:translateY(0)}
+  .nf-panel{width:100vw;transform:translateY(103%)}
+  .nf-panel::before{left:0;right:0;top:0;bottom:auto;width:auto;height:3px;
+    background:linear-gradient(90deg,#E8C879,#8E6B2F 28%,#C9A35B 55%,#E8C879 78%,#7A5A28)}
+  .nf-open .nf-panel{transform:translateY(0)}
 }
 .nf-panel-head{display:flex;align-items:flex-start;justify-content:space-between;
-padding:26px 26px 18px;border-bottom:1px solid var(--nf-line)}
+  padding:26px 26px 18px;border-bottom:1px solid var(--nf-line)}
 .nf-eyebrow{font-family:var(--nf-mono);font-size:10px;letter-spacing:.3em;
-text-transform:uppercase;color:var(--nf-brass);margin-bottom:8px}
+  text-transform:uppercase;color:var(--nf-brass);margin-bottom:8px}
 .nf-panel-title{font-family:var(--nf-display);font-size:27px;font-weight:500;
-color:var(--nf-bone);line-height:1.1}
+  color:var(--nf-bone);line-height:1.1}
 .nf-close{background:none;border:1px solid rgba(201,163,91,.3);color:var(--nf-bone-dim);
-width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:17px;line-height:1;
-flex-shrink:0;margin-left:12px;transition:color 140ms,border-color 140ms,transform 140ms var(--nf-ease)}
+  width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:17px;line-height:1;
+  flex-shrink:0;margin-left:12px;transition:color 140ms,border-color 140ms,transform 140ms var(--nf-ease)}
 .nf-close:hover{color:var(--nf-brass-bright);border-color:var(--nf-brass);transform:rotate(90deg)}
 .nf-close:focus-visible{outline:2px solid var(--nf-brass);outline-offset:2px}
 .nf-toc{list-style:none;overflow-y:auto;flex:1;padding:10px 26px 18px;overscroll-behavior:contain}
 .nf-row{border-bottom:1px solid rgba(201,163,91,.12)}
 .nf-row a{display:grid;grid-template-columns:12px 34px 1fr auto;grid-template-rows:auto auto;
-align-items:baseline;column-gap:9px;padding:13px 2px;text-decoration:none;
-transition:transform 160ms var(--nf-ease),background 160ms var(--nf-ease)}
+  align-items:baseline;column-gap:9px;padding:13px 2px;text-decoration:none;
+  transition:transform 160ms var(--nf-ease),background 160ms var(--nf-ease)}
 .nf-row a:hover{transform:translateX(4px)}
 .nf-dot{grid-row:1/3;align-self:center;width:5px;height:5px;border-radius:50%;
-background:var(--va,#C9A35B);opacity:.55;box-shadow:0 0 7px var(--va,#C9A35B);
-transition:opacity 160ms,transform 160ms var(--nf-ease)}
+  background:var(--va,#C9A35B);opacity:.55;box-shadow:0 0 7px var(--va,#C9A35B);
+  transition:opacity 160ms,transform 160ms var(--nf-ease)}
 .nf-row a:hover .nf-dot{opacity:1;transform:scale(1.35)}
 .nf-row a:focus-visible{outline:2px solid var(--nf-brass);outline-offset:-2px;border-radius:4px}
 .nf-num{grid-row:1/3;font-family:var(--nf-mono);font-size:11px;color:var(--nf-muted);
-transition:color 160ms,text-shadow 160ms}
+  transition:color 160ms,text-shadow 160ms}
 .nf-row a:hover .nf-num{color:var(--nf-brass);text-shadow:0 0 12px rgba(232,200,121,.5)}
 .nf-vol{font-family:var(--nf-display);font-size:16.5px;font-weight:500;color:var(--nf-bone);
-transition:color 160ms}
+  transition:color 160ms}
 .nf-row a:hover .nf-vol{color:var(--nf-brass-bright)}
 .nf-desc{grid-column:3/5;font-size:11.5px;color:var(--nf-muted);letter-spacing:.02em;
-font-family:system-ui,-apple-system,sans-serif}
+  font-family:system-ui,-apple-system,sans-serif}
 .nf-ext{grid-column:4;font-size:11px;color:var(--nf-muted)}
 .nf-row.nf-here .nf-vol{color:var(--nf-brass)}
 .nf-row.nf-here .nf-num{color:var(--nf-wax-bright)}
 .nf-here-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-left:7px;
-background:radial-gradient(circle at 35% 30%,var(--nf-wax-bright),var(--nf-wax-deep));
-box-shadow:0 0 8px rgba(220,90,77,.6);vertical-align:baseline}
+  background:radial-gradient(circle at 35% 30%,var(--nf-wax-bright),var(--nf-wax-deep));
+  box-shadow:0 0 8px rgba(220,90,77,.6);vertical-align:baseline}
 .nf-panel-foot{padding:14px 26px 20px;border-top:1px solid var(--nf-line);
-font-family:var(--nf-display);font-style:italic;font-size:12.5px;color:var(--nf-muted)}
+  font-family:var(--nf-display);font-style:italic;font-size:12.5px;color:var(--nf-muted)}
 .nf-open .nf-row{opacity:0;transform:translateY(9px);
-animation:nf-rise 210ms var(--nf-ease) both;animation-delay:calc(var(--nf-i)*20ms + 60ms)}
+  animation:nf-rise 210ms var(--nf-ease) both;animation-delay:calc(var(--nf-i)*20ms + 60ms)}
 @keyframes nf-rise{to{opacity:1;transform:translateY(0)}}
+
 @media(prefers-reduced-motion:reduce){
-.nf-veil{animation:none;opacity:0}
-.nf-veil.nf-veil-out{transition:none}
-.nf-seal,.nf-seal:hover,.nf-close:hover,.nf-row a,.nf-row a:hover{transition:none;transform:none}
-.nf-panel,.nf-open .nf-panel{transition:transform 0s,visibility 0s}
-.nf-scrim,.nf-open .nf-scrim{transition:none}
-.nf-open .nf-row{animation:none;opacity:1;transform:none}
+  .nf-veil{animation:none;opacity:0}
+  .nf-veil.nf-veil-out{transition:none}
+  .nf-seal,.nf-seal:hover,.nf-close:hover,.nf-row a,.nf-row a:hover{transition:none;transform:none}
+  .nf-panel,.nf-open .nf-panel{transition:transform 0s,visibility 0s}
+  .nf-scrim,.nf-open .nf-scrim{transition:none}
+  .nf-open .nf-row{animation:none;opacity:1;transform:none}
 }
 </style>
-<style>@font-face{font-family:Literata;font-weight:400 700;font-style:normal;font-display:swap;src:url(/scale/f/literata-roman-400-700.woff2) format('woff2')}@font-face{font-family:Bricolage;font-weight:500 800;font-style:normal;font-display:swap;src:url(/scale/f/bricolage-500-800.woff2) format('woff2')}@font-face{font-family:LF-g;src:local(Georgia);size-adjust:101%;ascent-override:116.5%;descent-override:30.5%;line-gap-override:0%}@font-face{font-family:LF-t;src:local('Times New Roman'),local('Liberation Serif'),local(Times);size-adjust:118.7%;ascent-override:99.2%;descent-override:25.9%;line-gap-override:0%}@font-face{font-family:BF;src:local(Arial),local('Liberation Sans'),local(Helvetica);size-adjust:99%;ascent-override:93.9%;descent-override:27.3%;line-gap-override:0%}</style>
-<link rel="stylesheet" href="/scale/f/core.css?v=ef402af7">
 </head>
-<body data-page="simple">
-<div id="pg"><a class="skip" href="#text">Skip to the text</a>
-<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="impressl" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale=".9"/></filter></svg><main id="text" class="cw"><header class="opener"><p class="o-loc"><a href="/scale">The Weighing</a></p><div class="o-row"><p class="o-set" data-js><button type="button" data-sheet="sh-set"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg><span>Display</span></button></p></div><h1 class="o-title" id="top">Search</h1></header><div class="wrap"><form class="find" action="/scale/search" method="get" role="search" onsubmit="return false"><label class="skip" for="sq">Search the book</label><input id="sq" name="q" type="search" placeholder="Type it the way you’d say it" autocomplete="off"><button type="button" id="sb">Search</button></form><p class="lede">Nothing you type is sent anywhere or saved.</p><ul class="results" id="res" aria-live="polite"></ul><script>var I=[];function n(s){return s.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9 ]+/g,' ')}function go(){var q=n(document.getElementById('sq').value).split(' ').filter(function(w){return w.length>2});var r=document.getElementById('res');r.innerHTML='';if(!q.length)return;var sc=I.map(function(x){var t=n(x.t),k=n(x.k+' '+x.q),a=n(x.a),s=0;q.forEach(function(w){if(t.indexOf(w)>-1)s+=5;if(k.indexOf(w)>-1)s+=3;if(a.indexOf(w)>-1)s+=1;});return [s,x]}).filter(function(p){return p[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,12);if(!sc.length){r.innerHTML='<li class="nomatch">No match. Try other words, or see <a href="/scale/contents">every chapter</a>.</li>';return}sc.forEach(function(p){var x=p[1],li=document.createElement('li'),a=document.createElement('a');a.href='/scale/'+x.s;a.textContent=x.t;var sp=document.createElement('span');sp.textContent=x.q;a.appendChild(sp);li.appendChild(a);r.appendChild(li)})}document.getElementById('sb').onclick=go;document.getElementById('sq').oninput=go;function ld(){var u=new URLSearchParams(location.search).get('q');if(u){document.getElementById('sq').value=u;go()}}fetch('/scale/f/search.json?v=ef402af7').then(function(r){return r.json()}).then(function(j){I=j;ld()})</script></div></main>
-<footer><div class="wrap"><p>&copy; 2026 Shae Stovell &middot; Free forever. Share it freely with credit, under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a> (no selling, no edited copies).</p><p>A thinking tool, not a diagnosis, legal or therapeutic advice. If you are in danger, contact your local emergency services. <a href="/scale/limits">What this book can’t do</a>.</p><nav aria-label="More"><a href="/scale/contents">Every chapter</a><a href="/scale/search">Search</a><a href="/about">Who made this</a></nav><details class="fmore"><summary>More places</summary><nav aria-label="More places"><a href="/scale">The Weighing, home</a><a href="/scale/all">The whole book on one page</a><a href="/scale/sources">Sources</a><a href="/playbook">The Pattern Decoder</a><a href="/topics">All topics</a><a href="/">Noble Father Creations</a></nav></details><p class="fbtn" data-js><button type="button" data-sheet="sh-set">Display</button><button type="button" data-sheet="sh-kb">Keyboard help</button></p><details class="colo"><summary>This page weighs 30 KB</summary><div class="receipt"><h2>How this page was made</h2><dl><dt>This page</dt><dd>30 KB</dd><dt>Style and script (shared, kept for the next page)</dt><dd>110 KB</dd><dt>Fonts</dt><dd>Ultra, Crimson Pro, UnifrakturMaguntia 138 KB</dd><dt>Hosts contacted</dt><dd>none, except an anonymous visit counter (no cookies, nothing about you)</dd><dt>Data stored on your device</dt><dd>none</dd><dt>Generated at build</dt><dd>2026-12-07</dd></dl><p>Everything here resets when you reload the page.</p></div></details></div></footer></div>
-
-<nav class="rail" aria-label="Main"><a class="rb back" href="/scale/contents" data-back><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M12 19l-7-7 7-7"/></svg><span>Back</span></a><a class="rb" href="/scale/contents" data-sheet="sh-contents"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Contents</span></a><a class="rb help" href="/scale/when-weighing-stops"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.9 4.9 4.3 4.3M14.8 14.8l4.3 4.3M14.8 9.2l4.3-4.3M4.9 19.1l4.3-4.3"/></svg><span>Find help</span></a><a class="rb leave" href="about:blank" data-leave aria-label="Leave this page now"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg><span>Leave</span></a></nav>
-<div class="nf-chrome" data-nf-page="silence" id="nf-chrome"><div aria-hidden="true" class="nf-veil"></div><button aria-controls="nf-panel" aria-expanded="false" aria-label="NF: open the Catalogue of Noble Father Creations" class="nf-seal" type="button">NF</button><div aria-hidden="true" class="nf-scrim"></div><nav aria-hidden="true" aria-label="The Catalogue" class="nf-panel" id="nf-panel"><div class="nf-panel-head"><div><div class="nf-eyebrow">Noble Father Creations</div><h2 class="nf-panel-title">The Catalogue</h2></div><button aria-label="Close the Catalogue" class="nf-close" type="button">✕</button></div><ul class="nf-toc"><li class="nf-row" style="--nf-i:0"><a href="https://noblefathercreations.com/loop"><span aria-hidden="true" class="nf-dot" style="--va:#6E93B5"></span><span class="nf-num">I</span><span class="nf-vol">The Loop</span><span class="nf-desc">The machine that learns you</span></a></li><li class="nf-row" style="--nf-i:1"><a href="https://noblefathercreations.com/press"><span aria-hidden="true" class="nf-dot" style="--va:#E8C879"></span><span class="nf-num">II</span><span class="nf-vol">The Press</span><span class="nf-desc">Real wax, a voice inside</span></a></li><li class="nf-row" style="--nf-i:2"><a href="https://noblefathercreations.com/portals"><span aria-hidden="true" class="nf-dot" style="--va:#7FD9D4"></span><span class="nf-num">III</span><span class="nf-vol">The Portals</span><span class="nf-desc">Strontium glow, no battery</span></a></li><li class="nf-row" style="--nf-i:3"><a href="https://noblefathercreations.com/shadowroot"><span aria-hidden="true" class="nf-dot" style="--va:#D9964A"></span><span class="nf-num">IV</span><span class="nf-vol">The Root</span><span class="nf-desc">A shadow work practice</span></a></li><li class="nf-row nf-here" style="--nf-i:4"><a  href="https://noblefathercreations.com/scale"><span aria-hidden="true" class="nf-dot" style="--va:#9B8FA8"></span><span class="nf-num">V</span><span class="nf-vol">The Weighing<span aria-hidden="true" class="nf-here-dot"></span></span><span class="nf-desc">How to be right about people</span></a></li><li class="nf-row" style="--nf-i:5"><a href="https://noblefathercreations.com/faith"><span aria-hidden="true" class="nf-dot" style="--va:#C29A52"></span><span class="nf-num">VI</span><span class="nf-vol">The Sacred Divide</span><span class="nf-desc">Honor the faith, name the machinery</span></a></li><li class="nf-row" style="--nf-i:6"><a href="https://noblefathercreations.com/fractal"><span aria-hidden="true" class="nf-dot" style="--va:#E5A93C"></span><span class="nf-num">VII</span><span class="nf-vol">The Fractal</span><span class="nf-desc">One pattern runs the world</span></a></li><li class="nf-row" style="--nf-i:7"><a href="https://noblefathercreations.com/fracture"><span aria-hidden="true" class="nf-dot" style="--va:#C9A35B"></span><span class="nf-num">VIII</span><span class="nf-vol">The Fracture</span><span class="nf-desc">The reading edition</span></a></li><li class="nf-row" style="--nf-i:8"><a href="https://noblefathercreations.com/feminine"><span aria-hidden="true" class="nf-dot" style="--va:#C85F7E"></span><span class="nf-num">IX</span><span class="nf-vol">The Sovereign Divine Feminine</span><span class="nf-desc">A field guide</span></a></li><li class="nf-row" style="--nf-i:9"><a href="https://noblefathercreations.com/children"><span aria-hidden="true" class="nf-dot" style="--va:#FFC23D"></span><span class="nf-num">X</span><span class="nf-vol">Playground Protectors</span><span class="nf-desc">Shaela’s guide for brave kids</span></a></li><li class="nf-row" style="--nf-i:10"><a href="https://noblefathercreations.com/wook"><span aria-hidden="true" class="nf-dot" style="--va:#D8FF3D"></span><span class="nf-num">XI</span><span class="nf-vol">The Festie Codex</span><span class="nf-desc">The gate — attendee’s cut</span></a></li><li class="nf-row" style="--nf-i:11"><a href="https://noblefathercreations.com/playbook"><span aria-hidden="true" class="nf-dot" style="--va:#8A8071"></span><span class="nf-num">XII</span><span class="nf-vol">The Pattern Decoder</span><span class="nf-desc">335 tactics, decoded</span></a></li><li class="nf-row" style="--nf-i:12"><a href="https://noblefathercreations.com/music"><span aria-hidden="true" class="nf-dot" style="--va:#C9A24A"></span><span class="nf-num">XIII</span><span class="nf-vol">The Listening Room</span><span class="nf-desc">Free to stream</span></a></li><li class="nf-row" style="--nf-i:13"><a href="https://noblefathercreations.com/festival"><span aria-hidden="true" class="nf-dot" style="--va:#E8C879"></span><span class="nf-num">XIV</span><span class="nf-vol">The Festie Bible</span><span class="nf-desc">Twelve guides for the festival world</span></a></li><li class="nf-row" style="--nf-i:14"><a href="https://noblefathercreations.com/resin"><span aria-hidden="true" class="nf-dot" style="--va:#7FD6C2"></span><span class="nf-num">XV</span><span class="nf-vol">The Casting</span><span class="nf-desc">Eco-resin, hand-painted</span></a></li><li class="nf-row" style="--nf-i:15"><a href="https://noblefathercreations.com/longafter"><span aria-hidden="true" class="nf-dot" style="--va:#D9846A"></span><span class="nf-num">XVI</span><span class="nf-vol">The Long After</span><span class="nf-desc">What happens once you’ve left</span></a></li><li class="nf-row" style="--nf-i:16"><a href="https://noblefathercreations.com/silence"><span aria-hidden="true" class="nf-dot" style="--va:#93A7B8"></span><span class="nf-num">XVII</span><span class="nf-vol">The Silence</span><span class="nf-desc">For men nobody thought to ask</span></a></li><li class="nf-row" style="--nf-i:17"><a href="https://noblefathercreations.com/atwill"><span aria-hidden="true" class="nf-dot" style="--va:#C98A2E"></span><span class="nf-num">XVIII</span><span class="nf-vol">At Will</span><span class="nf-desc">The coercive workplace</span></a></li><li class="nf-row" style="--nf-i:18"><a href="https://noblefathercreations.com/repair"><span aria-hidden="true" class="nf-dot" style="--va:#A8474F"></span><span class="nf-num">XIX</span><span class="nf-vol">The Repair</span><span class="nf-desc">For the person on the other side of it</span></a></li><li class="nf-row" style="--nf-i:19"><a href="https://noblefathercreations.com/slowtake"><span aria-hidden="true" class="nf-dot" style="--va:#B99A3F"></span><span class="nf-num">XX</span><span class="nf-vol">The Slow Take</span><span class="nf-desc">Coercion in later life</span></a></li><li class="nf-row" style="--nf-i:20"><a href="https://noblefathercreations.com/nfc/"><span aria-hidden="true" class="nf-dot" style="--va:#C9A35B"></span><span class="nf-num">XXI</span><span class="nf-vol">How to Program NFC Tags</span><span class="nf-desc">139 recipes, iPhone &amp; Android</span></a></li></ul><div class="nf-panel-foot">Bound by hand in the study — twenty-one volumes &amp; counting.</div></nav></div>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<header class="bar"><a class="home" href="/scale">The Weighing</a><a class="b" href="/scale/search">Search</a><a class="b" href="/scale/when-weighing-stops">Help</a><button class="leave" type="button" data-leave aria-label="Leave this page now">Leave</button></header>
+<div class="sky" role="region" aria-label="Title"><div class="in"><p class="loc"><a href="/scale">The Weighing</a></p><h1 id="top">Search</h1></div></div><main id="text"><div class="wrap" style="padding-top:24px"><form class="find" action="/scale/search" method="get" role="search" onsubmit="return false"><label class="skip" for="sq">Search the book</label><input id="sq" name="q" type="search" placeholder="Type it the way you’d say it" autocomplete="off"><button type="button" id="sb">Search</button></form><p class="lede" style="color:var(--fg2)">Nothing you type is sent anywhere or saved.</p><ul class="results" id="res" aria-live="polite"></ul><script>var I=[{"s": "what-are-you-trying-to-weigh", "t": "What are you trying to weigh?", "q": "Something feels off about someone. Where do I start?", "k": "is it manipulation am I being manipulated manipulation or normal In danger right now? Four safety lines, said once Is this normal in my relationship? Is it love bombing, or are they just keen? Am I overreacting about my family? Is my friend using me? Is it my boss, or the whole place? Am I the problem? Not on the list? No time?", "a": "Is it manipulation, or a bad week? Start with the person on your mind. Pick the situation below that sounds like yours (a partner, someone new, family, a friend, a boss or group, or yourself) and read its three chapters in order. In danger right now? Skip all of it and go to the safety page first."}, {"s": "how-to-use-this-book", "t": "How to use this book", "q": "What is The Weighing, and what won't it do?", "k": "the weighing book free book on manipulation how to use the weighing What is The Weighing? Three promises Three refusals How do the chapters work? Who is it for? Who do I contact about a mistake? Terms and who coined them The rest of the library Sources", "a": "The Weighing is a free book about being right about people: how to tell manipulation from a bad day without missing the real thing. Read any chapter on its own. It stores nothing about you, gives no verdicts about people it hasn't met, and never argues you into staying somewhere unsafe."}, {"s": "you-learned-to-see-this-is-how-you-learn-to-weigh", "t": "You learned to see. This is how you learn to weigh.", "q": "Why do I see manipulation everywhere now, and how do I know when it's real?", "k": "seeing manipulation everywhere what is calibration am I paranoid or being manipulated Why do I see manipulation everywhere now? The same evening, twice What is calibration? Is it bad to be suspicious of everyone? Before you scroll on What this book will do, and what it won't", "a": "You're seeing manipulation everywhere because detection asks whether something resembles a tactic, and once you know the names, nearly everything does. Weighing asks whether that tactic is the best explanation for what actually happened. Resemblance proves very little. Calibration is the second half of the skill: making how sure you feel match how often you're right."}, {"s": "this-book-in-the-wrong-hands", "t": "This book in the wrong hands", "q": "What if someone uses a book like this to make me doubt myself?", "k": "someone using therapy language against me do I need proof to leave told I'm overreacting Why does this chapter come second? What if someone uses this book against me? Do I need proof before I leave? What Rule two looks like in a kitchen Why the floor has to come this early A test you can run on this book Say the rules without looking If you need help now", "a": "Every argument in a book about calibration is also an abuser's line against you: you're overreacting, it's your past, maybe there's another explanation. So three rules come first. You don't owe anyone certainty before you protect yourself. Someone using this book, or therapy language, to make you doubt what you said about them is evidence. In danger, act first."}, {"s": "the-two-errors-and-what-they-actually-cost", "t": "The two errors, and what they actually cost", "q": "What's worse, missing manipulation or seeing it where it isn't?", "k": "false positive vs false negative in relationships missing red flags am I being paranoid in my relationship What is a false negative? What is a false positive? The two receipts Which is worse: missing it or imagining it? Pricing it for real Quick check before you go Sources", "a": "You can be wrong about a person in two directions. A false negative misses real manipulation. A false positive calls ordinary failure manipulation. Neither is always worse. With a partner, a history of harm and things getting worse, missing it costs most. With a friend or colleague and no history, inventing it does. Price both mistakes."}, {"s": "most-people-most-days", "t": "Most people, most days", "q": "How do I know if what's happening is normal, or if it's just this relationship?", "k": "what is a base rate can't trust anyone after a toxic relationship how do I know if this is normal What is a base rate? The two rooms Why can't I trust anyone after a toxic relationship? What a detector does without base rates Carry two numbers The room in practice Sources", "a": "A base rate is how often something is true of people before you know what this person is like. Most bad moments have boring causes, so a suspicion has to beat those first. But base rates are local. Inside a controlling home, group or workplace, manipulation really is more common. Name the room first."}, {"s": "the-gradient", "t": "The gradient", "q": "Was that rude, or was it abuse? How do I tell the difference?", "k": "rude or abusive difference between rude and abusive is it abuse or just rude What is the gradient? Rude or abusive? The difference Place these eight before you read on The three tests that move a behaviour right Am I making this bigger than it is? Turning it down too far The dial in a real week Say it back", "a": "Rude or abusive? Most hurtful behaviour is neither fine nor abuse. The gradient has seven positions: rude, thoughtless, inconsiderate, unkind, harmful, controlling, abusive. Three tests move a behaviour to the right: whether your freedom shrinks, whether it repeats, and what happens when you name it. Place it accurately and you can answer it without burning the word abuse."}, {"s": "red-flag-flaw-or-dealbreaker", "t": "Red flag, flaw or dealbreaker", "q": "Is this a red flag, or just a flaw I'd be silly to worry about?", "k": "red flag vs flaw red flag vs dealbreaker what is considered a red flag Red flag or just a flaw? Red flag vs dealbreaker What is considered a red flag? Eleven things to sort Red flags move, and so do flaws The bins on a Friday Before you sort anything else", "a": "Red flag vs flaw: a flaw costs you patience and predicts nothing worse. A red flag predicts harm, usually to your freedom, honesty or safety, because of what it grows into. A dealbreaker is anything you won't live with, for your own reasons. Red flags are about them. Dealbreakers are about you, and need no evidence."}, {"s": "conflict-or-control", "t": "Conflict or control", "q": "Is this just normal fighting, or is it controlling or abusive?", "k": "toxic relationship or coercive control normal fighting or abuse what is coercive control Is it a toxic relationship or coercive control? What researchers found when they split the two What is coercive control? Normal fighting or abuse? The freedom test What about when we both shout? A quiet house Say the maps back Sources", "a": "Toxic relationship or coercive control? Ordinary conflict, even the loud kind, is weather: storms about specific things that pass, with both people free to argue back. Coercive control is climate: one person adapting constantly to avoid the other's reaction while their freedom shrinks. Ask who is afraid, who adapts, and what you've stopped doing."}, {"s": "a-boundary-or-a-rule", "t": "A boundary, or a rule for someone else", "q": "Is my partner setting boundaries, or are they controlling me?", "k": "boundaries vs control is my partner setting boundaries or controlling me boundary or rule Boundaries vs control Is my partner setting boundaries, or controlling me? Circle the subject: eight sentences The page of exceptions Before you go on Saying a real boundary When the red pen points at you", "a": "Boundaries vs control: a boundary governs your own behaviour, what you'll do, accept or leave. A rule tries to control someone else's: who they see, what they wear, where they go. A quick test is grammar: a boundary's subject is \"I,\" a rule's is \"you.\" The real test is whose behaviour it governs."}, {"s": "your-detector-has-a-history", "t": "Your detector has a history", "q": "Why do I react so strongly to things that remind me of someone who hurt me?", "k": "is it trauma or a red flag hypervigilance in relationships why do I overreact to small things What is hypervigilance? The dig Two more questions for the dig Your alarm is often right The one place it stays in charge A dig on a second date Dig it up again Sources", "a": "Is it trauma or a red flag? Your alarm for danger was tuned in a specific room, by a specific person, when reading them right kept you safe. It still fires on anything that resembles them. Ask whose voice the alarm sounds like, which era it belongs to, and whether your reaction matches the size of the event."}, {"s": "the-gut-sensor-or-smoke-alarm", "t": "The gut: sensor or smoke alarm", "q": "Should I trust my gut feeling about someone?", "k": "should you trust your gut trust your gut about cheating gut feeling about someone Why the gut deserves respect What is a smoke-alarm reading? The ten-minute test Camera fact or smoke alarm? Sort seven real ones Should I trust my gut about cheating? When the gut was right The exception that outranks the test Say it back Sources", "a": "You should trust your gut as a first reading, never as a verdict. A sensor reading unpacks into specifics a camera would have caught. A smoke-alarm reading often won't unpack, because it fired on resemblance to something old, though a feeling you can't explain is not automatically false. Give the feeling ten minutes and a piece of paper. Either way, you never need evidence to protect yourself."}, {"s": "gut-feeling-or-anxiety", "t": "Gut feeling or anxiety", "q": "How do I know if it's my gut telling me something, or just my anxiety?", "k": "gut feeling or anxiety trusting your gut when you have anxiety gut feeling or OCD Before the table The symptom table Trusting your gut when you have anxiety Is it my gut or my OCD? Is it intuition or attachment anxiety? Is it intuition or trauma? Is it anxiety or manipulation? The table at midnight Name the source Sources", "a": "Gut feeling or anxiety? A gut feeling points at something specific outside you, and it settles or sharpens when you get information. Anxiety is vaguer, loops back to you, and wants another answer every time it gets one. OCD doubt, trauma alarms and attachment panic have their own tells. Having anxiety doesn't make you wrong. Intuition informs. Anxiety interrogates."}, {"s": "when-people-say-youre-overreacting", "t": "When people say you\u2019re overreacting", "q": "Am I overreacting, or are they making me think I am?", "k": "am I overreacting am I overreacting in a relationship you're overreacting manipulation Ruler one: the event Ruler two: your reaction Then check who's holding the rulers Three honest outcomes The outcome nobody mentions: under-reacting How do I know if I'm overreacting in a relationship? Why do people say \"you're overreacting\"? When the rulers matched When the rulers didn't Measure it again, without looking", "a": "Am I overreacting? Measure two things: how big the event was, and how big your reaction was in what you said and did. If they match, you aren't overreacting. If your reaction is bigger, check whether it's carrying a pattern or your past. Then ask who's measuring. \"You're overreacting\" from the person who did it, every time, is a tactic."}, {"s": "the-biases-in-everyone", "t": "The biases in everyone", "q": "What biases affect how I judge people, and how do I check for them?", "k": "cognitive biases in relationships fundamental attribution error hostile attribution bias What are cognitive biases in relationships? The field guide Can bias make me miss abuse? Three cards on a Tuesday Name the bias Sources", "a": "Cognitive biases in relationships are the mental shortcuts people judge each other through: blaming character over circumstance, reading hostility into accidents, letting one trait colour everything, weighting bad over good. These cognitive biases push toward suspicion of decent people and toward excuses for harmful ones. You can't switch them off, but each has a quick counter-move. Check them."}, {"s": "grief-in-the-costume-of-analysis", "t": "Grief in the costume of analysis", "q": "Why can't I stop analysing what happened, even though I already know?", "k": "can't stop thinking about what happened overthinking after a breakup grief after betrayal Why can't I stop thinking about what happened? The swap A letter from the wall Am I grieving or still figuring it out? When the investigating is the right job Why a grieving mind can't weigh What to do instead The spreadsheet Say it back Sources", "a": "If you can't stop thinking about what happened even though you understand it, the investigation may be doing a second job: holding a loss at arm's length. Analysis feels productive and grief doesn't, so the mind swaps one for the other. The tell is a case that never closes and doesn't want to."}, {"s": "the-retrospective-rewrite", "t": "The retrospective rewrite", "q": "Now that I know the truth, was any of it real?", "k": "was the whole relationship a lie were the good times real memories after infidelity Was the whole relationship a lie? Why every caption changes at once What the red pen gets right What the total overwrite costs Three captions The album on the kitchen table The rewrite runs the other way, too When someone else holds the pen Caption these", "a": "After a betrayal comes out, the whole relationship can feel like a lie, and the mind rewrites every memory at once: the holiday was cover, the kindness was strategy. Some of that is accurate, because you finally have the missing facts. A total overwrite isn't. Sort memories one at a time into still true, needs revising and can't know."}, {"s": "the-state-youre-judging-from", "t": "The state you\u2019re judging from", "q": "Why does everything about them seem worse at night, or when I'm exhausted?", "k": "why does everything feel worse at night lack of sleep paranoia overthinking at night The pre-flight check Can lack of sleep make you paranoid? The other five lines Isolation, specifically The reverse reading The Sunday notes Run the check from memory Sources", "a": "Everything feels worse at night because judgement is done by a body, and its state changes the result. Sleep loss, hunger, fear, isolation and hours of scrolling all push readings toward threat while feeling just as certain. Run a six-line check before any verdict. If one person reliably leaves you exhausted or cut off, that's data about them."}, {"s": "the-reference-sample", "t": "The reference sample", "q": "What does a healthy relationship actually look like?", "k": "what does a healthy relationship look like is it normal to argue in a relationship healthy relationship signs What is a reference sample? What does a healthy relationship actually look like? Four myths about healthy relationships Is it normal to argue in a healthy relationship? The four marks that do tell them apart A sulk, weighed Trouble or aftermath? Building a sample if you don't have one Sources", "a": "What does a healthy relationship look like? Messier than you'd think: arguments, disappointments, defensiveness and problems that never get solved. What sets it apart is the aftermath: problems can be named, repair happens, \"no\" is survivable, and nobody's freedom is shrinking. If your baseline came from a controlling home or relationship, borrow a better one."}, {"s": "what-is-evidence", "t": "What is evidence", "q": "How do I know if what I have is real evidence, or just a feeling?", "k": "what counts as evidence are feelings evidence how to prove emotional abuse The courtroom ladder Why the inference rung causes most fights The camera test Are feelings evidence? Put it on a rung The ladder at a birthday party", "a": "What counts as evidence about a person sits on four rungs. A record exists outside your head. An observation is what you saw and heard. An inference is what you concluded from it. A feeling is what it was like. All four count. Only the top two can carry a verdict, and none is needed to protect yourself."}, {"s": "one-thing-is-not-a-pattern", "t": "One thing is not a pattern", "q": "Is this a one-off, or is it a pattern?", "k": "is it a pattern one-off or pattern am I overreacting to one thing Blank one: how often Blank two: how long Blank three: is it getting worse Blank four: what changed when you named it Am I overreacting to one thing they did? The form, filled in Am I seeing a pattern that isn't there? The exception, stated plainly Fill it in from memory Sources", "a": "One incident fits almost any explanation. A pattern needs four answers: how often it happens, over how long, whether it's getting worse, and what changed when you named it. That last answer usually decides it. Some acts need no pattern at all: violence, sexual coercion, harm to a child, or a deception that changed your life."}, {"s": "the-file-that-builds-itself", "t": "The file that builds itself", "q": "Why does everything they do seem to prove I'm right about them?", "k": "confirmation bias in relationships what is confirmation bias am I being paranoid about my partner The same week, twice What is confirmation bias? Confirmation bias in relationships The counter-discipline: keep the acquittals Two tells that the file has taken over The honest complication Sort the entries Sources", "a": "Confirmation bias in relationships is the habit of seeking and reading evidence in ways that favour what you already believe. Once someone is under suspicion, everything they do gets filed against them, kindness included. A file where every entry confirms is useless. Keep both columns, and ask whether you looked for the other one at all."}, {"s": "the-discipline-of-three-explanations", "t": "The discipline of three explanations", "q": "How do I stop jumping to the worst explanation, without talking myself out of the right one?", "k": "is it me or am I being manipulated three explanations exercise how to stop assuming the worst Why three, and why those three The drill The question that does the work What if the worst explanation is right? The drill, run for real When you can't come up with three Sources", "a": "Before you settle on whether it's you or you're being manipulated, write three explanations that fit the same facts: one hostile, one neutral, and one about you or the situation. Then ask what you could observe that would tell them apart. It takes ninety seconds, slows you down when you're upset, and sometimes confirms the hostile one."}, {"s": "the-boring-explanations", "t": "The boring explanations", "q": "Is this manipulation, or are they just tired, stressed or bad at this?", "k": "manipulation or just tired red flag or normal manipulative or bad at communicating The countdown The economy test The boring-fix test Some behaviour has no boring version Red flag, or just bad at communicating? What it costs when you get it wrong The countdown, run for real Find the boring cause", "a": "Manipulation or just tired? Often tired. Most behaviour that looks like a tactic has a cheaper cause: thoughtlessness, exhaustion, distraction, mismatched expectations, logistics, a body having a bad day. Manipulation takes upkeep, though habit makes control cheap too. Consider the boring causes first, then try the boring fix. Tiredness improves with sleep. A tactic carries on rested."}, {"s": "intent-impact-and-the-mind-reading-trap", "t": "Intent, impact, and the mind-reading trap", "q": "Does it matter what they meant, if what they did hurt me?", "k": "intent vs impact does intent matter mind reading in relationships The three boxes The mind-reading trap Impact stands on its own Saying it out loud Does intent matter at all? When you're the one who didn't mean it When impact gets used as a trump card The three boxes at a family lunch Draw the boxes from memory Sources", "a": "Intent vs impact: intent is what someone meant, and impact is what their action did to you. You know the impact. You rarely know the intent, because it lives in their head, and arguing about it hands them the one subject only they can speak to. You don't need to prove intent to ask for a change."}, {"s": "can-you-tell-when-someone-is-lying", "t": "Can you tell when someone is lying?", "q": "How can I tell if someone is lying to me?", "k": "how to tell if someone is lying lying over text body language of lying The myths What actually works How to tell if someone is lying over text Is my partner lying about cheating? Sort the myths from the methods Reading the neck, then the payslip When the liar has read this too Sources", "a": "How to tell if someone is lying: mostly, not from their face. Across 206 studies, people judged lies and truths correctly about 54% of the time, barely above a coin toss. Eye contact, fidgeting and eye direction tell you almost nothing. What works is slower: specific detail, core facts that hold or move over time, the record, and other people."}, {"s": "reading-a-text-message", "t": "Reading a text message", "q": "What does this text actually mean, and am I reading too much into it?", "k": "what does this text mean left on read meaning reply speed meaning You're worse at this than you feel Six messages, three readings each Things that tell you almost nothing What a text can tell you Reply speed, and lying over text The period at the end Read these without scissors Sources", "a": "What does this text mean? Usually less than you think. A text strips the face, voice and timing that carry most of the tone, so your brain fills them in, often with your worst guess. In one set of studies, people read written tone right about 56% of the time while feeling 90% sure. Ask what you'd need to know."}, {"s": "i-dont-remember-it-that-way", "t": "\u201cI don\u2019t remember it that way\u201d", "q": "Are they gaslighting me, or do we just remember it differently?", "k": "gaslighting or remembering differently is it normal to remember things differently am I being gaslighted The two-witness exercise How memory rebuilds itself Gaslighting or just remembering differently? Am I being gaslighted, or do I just have a bad memory? Write it down the same day The sofa, settled Sort them: witness or prosecutor If you're the one saying \"that never happened\" When the record was the problem Sources", "a": "Gaslighting or just remembering differently? Memory rebuilds itself each time you recall it, so two honest people often remember the same evening differently. Gaslighting is a pattern: the corrections always land in their favour, they attack your mind instead of your memory, and your records become the problem. An honest disagreement can survive a look at the record. Gaslighting fights it."}, {"s": "screenshots-and-what-they-leave-out", "t": "Screenshots, and what they leave out", "q": "Can I trust a screenshot, a recording or a video someone shows me?", "k": "can a screenshot be used as proof how to tell if a screenshot is fake is it AI or real One conversation, cropped three ways The four edges and the hand Recordings have edges too How to tell if it's fake or AI-made When real evidence gets called fake The frame check Keeping your own screenshots The crop, caught Sources", "a": "A genuine screenshot can be used as proof of what's inside its frame and nothing else. It can't show what came before, what came after, the phone call in between, or why someone chose that slice. Edits and AI fakes are now cheap, and people can't reliably spot them by eye. Ask for the whole thread, and check the source."}, {"s": "secondhand-accounts", "t": "Secondhand accounts", "q": "How much should I believe what someone tells me about another person?", "k": "should I believe what people tell me about my partner secondhand information hearsay in relationships The telephone game, played at a barbecue What happens to a story in transit Told to you, or shaped for you How to weigh an account without discounting it Name the distortion The questions to ask the messenger The account from the parking lot When you're the messenger Sources", "a": "Should you believe what people tell you about your partner? Provisionally. Stories change in transit, even between honest people: they shrink, lose context, pick up adjectives and bend towards their audience. Ask who saw it and what the teller wants. Act protectively where someone's safety is at stake, and keep the verdict open until you've heard more."}, {"s": "judging-strangers-through-screens", "t": "Judging strangers through screens", "q": "Can I judge someone from a clip, a thread or a viral video?", "k": "can you judge someone from a video viral video context should I share this clip What a clip leaves out The sample is curated against you The clip test The honest exception Sort them: could context change it Apologies on camera The rule The draft that stayed a draft If the clip is about you Sources", "a": "Can you judge someone from a video? The act sometimes, the person rarely. A clip is the most shareable seconds of a life, chosen for a reason and spread by systems that reward outrage. Ask whether context could change what you're seeing. For tone and reactions it nearly always could. For documented acts and on-the-record statements, it often can't."}, {"s": "before-you-test-is-testing-safe", "t": "Before you test: is testing safe?", "q": "Is it safe to test whether someone is controlling me?", "k": "is it safe to confront a controlling partner testing a controlling partner scared of my partner's reaction Is it safe to confront a controlling partner? Why the tests need a gate What each line of the gate is asking Do I have to be sure it's abuse before I get help? If the check says stop If someone uses these tests on you The gate, used If the check is clear: testing without escalating Say the gate without looking If you ticked a line Sources", "a": "Is it safe to confront a controlling partner? Not always. Naming something or refusing a request adds friction, and a dangerous person may answer it with harm. Run the safety gate: violence or threats, punished refusals, what they control, being cut off from help, physical fear, a child at risk, nowhere safe to go. One yes means don't test."}, {"s": "the-naming-test", "t": "The naming test", "q": "How do I bring something up and tell whether they're manipulating me?", "k": "how to call out manipulation is getting defensive a sign of guilt what is the naming test Step 1: Set the conditions Step 2: How to call out manipulation in one sentence Step 3: Say it, then stop talking Step 4: Notice the shape Is getting defensive a sign of guilt? Step 5: Read the result Step 6: Run it again in a few weeks The protocol, run twice Sort the replies Sources", "a": "The naming test is how to call out manipulation. Say what someone did and what it did to you, with no diagnosis and no guess at motive. Then stop talking and notice. Staying on the subject, even badly, is a good sign. Moving it onto you is a warning sign. One reply is a clue, not a verdict. Weeks later, see whether you can raise it again."}, {"s": "repair-and-apologys-counterfeit", "t": "Repair, and apology\u2019s counterfeit", "q": "How do I know if an apology is real or just words?", "k": "real apology vs fake apology is sorry you feel that way an apology why does my partner apologise but never change The four security features The six counterfeits Hold each one up to the light Why does my partner apologise but never change? How do I wait without just putting up with it? A forgery, then the real thing Why repair tells you more than the fight Do I have to forgive someone who apologised properly? Sources", "a": "Real apology vs fake apology: a real one names the specific thing, comes without conditions or counter-charges, and asks for nothing back. Then behaviour changes and stays changed for weeks. Fakes copy the words: sorry you feel that way, the tearful reset, the apology that ends with you comforting them. Look again in six weeks."}, {"s": "the-cost-of-no", "t": "The cost of \u201cno\u201d", "q": "What happens when I say no to them, and what does it tell me?", "k": "what happens when you say no to a controlling person why am I scared to say no to my partner cost of saying no The price list What happens when you say no to a controlling person? Choosing the no Notice how long the price lasts The price list, used Name the price Why do I feel scared to say no to my partner?", "a": "The cost of no is what happens after you refuse. With most people it's a little disappointment, then it's gone. When you say no to a controlling person, the price is quieter and lasts: the temperature drops, things you rely on get harder, and your no becomes proof you're selfish. Refuse something small, and notice the price over the following weeks."}, {"s": "is-it-you-or-is-it-everyone", "t": "Is it you, or is it everyone?", "q": "Why are they lovely to everyone else and only like this with me?", "k": "nice to everyone but me is it me or them acts different in public Personality is the same show every night Three readings, one table Three questions that fill in the table What if everyone is difficult with me? How to gather this without building a surveillance operation Intimacy, or an audience? Sort the readings If someone turns the audience test on you", "a": "If they're nice to everyone but you, run three checks: how they treat other people, whether witnesses change it, and what's at stake. The same with everyone is personality. Worse with everyone close is about intimacy. Only with you, only when nobody's watching, and gone the moment someone walks in, means it's aimed at you."}, {"s": "power-changes-the-meaning", "t": "Power changes the meaning", "q": "Why does the same comment feel so different coming from my boss, my landlord or my partner?", "k": "power imbalance in relationships can I say no to my boss financial power in relationships What is power? Map it before you judge the words What power does to ordinary behaviour The view from the top is worse Can I really say no to my boss? Is it controlling if my partner earns all the money? Run the map in both directions Say what power did Bad person, or just how it works here Sources", "a": "Power is who can take what from whom, and any power imbalance in relationships changes what words mean. The same sentence from a friend and from someone who controls your money, home, job or visa is not the same sentence, because refusing costs different amounts. Before judging the words, map what each of you could take from the other."}, {"s": "difference-is-not-malice", "t": "Difference is not malice", "q": "Are they being rude or cold on purpose, or do they just do things differently?", "k": "red flag or just different cultural differences in relationships autism misunderstood as rude The phrasebook Misreading runs both ways How to check Check the aftermath Sort it: difference or control Sources", "a": "Red flag or just different? Many things that feel like red flags are different norms: how direct people are, how much shows on their face, reply speed, apologies and money. Culture, neurotype, class, generation and language all set them. Ask about their usual way first, then notice the aftermath. Difference never excuses control."}, {"s": "institutions-weigh-differently", "t": "Institutions weigh differently", "q": "How do I judge a school, church, employer or organisation that treated me badly?", "k": "institutional betrayal nobody did anything when I reported it is HR on my side There is no mind to read Why did nobody do anything when I reported it? Draw the org chart Institutions leave paper Is HR on my side? The paper trail, used Two errors to avoid Sort the questions Sources", "a": "Institutional betrayal is hard to judge because an institution has no single mind, so \"did they mean to hurt me?\" has no answer. Ask what the structure rewards and protects instead. Who decides? Who audits? Who can remove the people at the top? What happened to the last three people who complained? Institutions leave paper, so check the records."}, {"s": "when-you-both-say-victim", "t": "When you both say you\u2019re the victim", "q": "We both say the other one is abusive. How do I know if I'm the toxic one or the victim?", "k": "reactive abuse mutual abuse am I the toxic one or the victim Who listens for the key? What is reactive abuse? The fear test Is it mutual abuse if we both do it? When it really is both Am I the toxic one or the victim? The fear test, used Run the test on these Sources", "a": "When both people say they're the victim, don't count who shouted. Ask who is afraid of whom, who adapts in advance, who can say no, and who tells the story afterwards. Reactive abuse is when someone controlled for a long time snaps, and the snap is used against them. Mutual abuse exists, but the label often hides a one-sided pattern."}, {"s": "weighing-someone-new", "t": "Weighing someone new", "q": "Is this new person just keen, or is this love bombing?", "k": "love bombing or genuine interest how fast is too fast in a new relationship trusting your gut when dating What you can't know yet What you can know: the dual-control car The first ninety days The same thing, with a new friend Is it love bombing, or am I just not used to being treated well? Press the brake on purpose Fast, and maybe fine Before you scroll back up Sources", "a": "In the first months you have almost no record, so don't try to weigh the whole person. Weigh the pace, and what happens to it when you slow things down. Genuine interest can be fast and still lets you set the speed. Love bombing is fast and needs you to keep up. Slow it one notch and see what happens."}, {"s": "weighing-family", "t": "Weighing your own family", "q": "Am I overreacting about my parents, or are they actually controlling?", "k": "am I overreacting about my parents is my parent controlling stepping back from parents Am I overreacting about my parents? Chair one: your dad Chair two: your mother Chair three: your brother Chair four: your grandmother Chair five: you Am I the toxic one in my family? Is my parent controlling or just difficult? Am I overreacting by stepping back from my parents? The table, sorted Saying no to family The cost of no, at home If home isn't safe Older parents, and other books", "a": "To tell if you're overreacting about your parents, look at what it costs. Difficult family costs you an evening: the comment, the sigh, the old argument, and then you go home still yourself. Controlling family costs you yourself: your money, partner, friends or plans need their approval, and saying no gets punished. Weigh each person separately."}, {"s": "weighing-a-boss", "t": "Weighing a boss", "q": "Is my boss just bad at managing, or is this something worse?", "k": "bad boss vs toxic boss is my boss trying to get me to quit am I overreacting at work The performance review, reversed One bad day isn't the finding Two tests at work Is my boss trying to get me to quit? Am I overreacting at work? A bad boss, briefly Fill in the review Six lines, scored When it's more than a bad job More on work Sources", "a": "A bad boss is bad at the job: disorganised, moody, unclear, sometimes unfair, and it usually lands on the whole team. A toxic boss is good at controlling you. They control what you can say, who you can talk to and what it costs to refuse, complain or leave, and it lands hardest on whoever objects. Review them on six lines."}, {"s": "weighing-a-friend", "t": "Weighing a friend", "q": "Is my friend just going through a hard time, or are they using me?", "k": "one-sided friendship is my friend using me how to tell a friend I can't be their therapist Is my friend using me? The ledger Hard season or using? Ask for something small back How do I tell a friend I can't be their therapist? Is it a toxic friendship, or am I a bad friend for pulling back? The ledger has a mirror Two seasons, read Season or pattern? If you're the one leaning", "a": "Every friendship runs a ledger of give and take. In a hard season it tips one way for a while, and that's what friends are for. A one-sided friendship is a ledger that never tips back, even when their life is fine. Look at two seasons of the friendship, then ask for something small back and notice what happens."}, {"s": "weighing-a-group", "t": "Weighing a group", "q": "Is this group a healthy community, or is it something more controlling?", "k": "signs of a high-demand group is it a cult what is the BITE model What a group believes is none of this chapter's business Month one: two welcome packs Month twelve: what it asks now Can you leave and still be spoken to? What is the BITE model? Demanding or high-demand? Is an MLM a cult? Twelve months in Open the pack again How to help someone in a group like this When a group is a danger Faith groups and online groups Sources", "a": "The signs of a high-demand group build slowly. It asks for more each year, more time, money, obedience and distance from outside friends, until leaving costs you everyone. Compare what it gave you in month one with what it asks in month twelve. Then ask the clearest question there is: can you leave and still be spoken to?"}, {"s": "am-i-the-one-doing-it", "t": "Am I the one doing it?", "q": "Am I the toxic one? How do I know if I'm the problem in my relationship?", "k": "am I the toxic one how do I know if I'm being toxic am I the problem in my relationship Am I the toxic one? The mirror interview Reading what you found How do I know if I'm being toxic? What if I'm both the one hurting and the one hurt? The mirror, used twice Sort the evidence What to do with what you find Who's holding the mirror? Sources", "a": "To find out whether you're the toxic one, judge yourself the way you'd judge anyone else, on what you did rather than what you meant. Ask what people have stopped raising with you, what your no costs them, and what you do when cornered. Most people find a habit or two. Instant, total guilt is a warning sign too."}, {"s": "the-vocabulary-as-a-weapon", "t": "The vocabulary as a weapon", "q": "Am I using words like narcissist, gaslighting and boundaries to win arguments?", "k": "weaponized therapy speak therapy speak examples is it gaslighting or disagreement What is weaponised therapy-speak? What a clinical word does to an argument The traps, one by one The translation exercise Is it gaslighting, or just a disagreement? The translation, used When they're the right words When the vocabulary is aimed at you Sources", "a": "Therapy-speak becomes weaponised when a clinical word replaces a description. Narcissist, gaslighting, toxic and boundary arrive with borrowed authority and no burden of proof, so they end arguments instead of settling them. The fix is translation: say what happened in plain words you could point to. If you can't, what you have is a label."}, {"s": "who-benefits-from-your-verdict", "t": "Who benefits from your verdict", "q": "My friends and family all have opinions about my relationship. Whose should I trust?", "k": "should I listen to my friends about my relationship group polarization a neutral opinion on my relationship Should I listen to my friends about my relationship? The stakeholder map Why am I more sure every time I talk about it? One person with no stake Survivor communities, carefully Name the stake When the map has only one name on it The stakeholder map, used The floor Sources", "a": "You should listen to friends about your relationship, and notice that everyone helping you weigh it has a stake in your conclusion: friends who never liked them, family who want peace, a new partner, even a therapist working only from your account. Certainty that rises with every conversation, with no new facts, is applause. Find one person with no stake."}, {"s": "when-youre-the-one-accused", "t": "When you\u2019re the one accused", "q": "Someone has accused me of being manipulative, toxic or abusive. What do I do now?", "k": "accused of being abusive falsely accused of manipulation someone says I'm gaslighting them The first hour: sign for it Does getting defensive make me look guilty? The first day: open it at the table The first week: write the return note What if I'm falsely accused of manipulation? How do I respond when someone says I'm gaslighting them? Sign, defend, collapse or attack? The plan, used twice Sources", "a": "When you're accused of being manipulative, toxic or abusive, don't defend yourself in the first hour. Say you've heard it, and write down exactly what was said. Over the next day, weigh it with the tools you'd use on anyone: specific acts, how often, what happened when named. Own what's true. Don't collapse, and don't counter-accuse."}, {"s": "being-wrong-well", "t": "Being wrong well", "q": "I accused someone of something and I was wrong. How do I put it right?", "k": "how to apologize for wrongly accusing someone partly wrong apology taking back an accusation How do I apologise for wrongly accusing someone? The four moves The script What if I was only partly wrong? Grade the corrections Does being wrong once mean I can't trust my judgement? Being wrong well, used When someone wants you to keep withdrawing", "a": "To apologise for wrongly accusing someone, name exactly what you accused them of, withdraw it with no \"but\", skip the big show of guilt, and let them take as long as they need. If you were only partly wrong, say both halves: what really hurt you, and what you inflated. Then be reliable for a while, without being asked."}, {"s": "assessment-is-not-decision", "t": "Assessment is not decision", "q": "Do I need proof it's manipulation before I'm allowed to leave or pull back?", "k": "do I need proof to leave leaving without proof of abuse deciding when unsure about a relationship Do I need proof to leave a relationship? The two sentences The trap Proof is for accusations The four combinations, all legitimate How to decide when you're not sure The two sentences, used Welded or separate", "a": "No. Whether something is manipulation and what you'll do about it are separate questions with separate standards. The first needs evidence. The second needs only what you want, what you can bear and what it costs. \"I don't want this\" is a complete reason to leave or step back. Proof is only needed to accuse."}, {"s": "when-you-cant-ever-know", "t": "When you can\u2019t ever know", "q": "How do I get closure when I'll never know the truth about what happened?", "k": "closure when you'll never know the truth closure without an apology moving on without answers How do you get closure when you'll never know? The questions that never resolve Why the tab stays open Check it's really closed Closing without a verdict The vocabulary of the middle Pick the word Can you get closure without an apology? Closing the tab, used The relief", "a": "When you'll never know the truth, because the person is gone, would lie, or the only record is memory, closure comes from settling your own position instead. Say \"I don't know, and here's how I'm going to live anyway,\" then write down what you'll stop searching for and which explanation you'll act on. Reopen it if real news arrives."}, {"s": "scoring-your-own-past-calls", "t": "Scoring your own past calls", "q": "How do I stop second-guessing myself and find out whether my judgement about people is any good?", "k": "how to stop second-guessing yourself track record of your judgement trust my judgement again What is a track record? The three lines A year of entries What you may find How do I stop second-guessing myself? Two ways to misuse it The hardest part Fix the slip The three lines, used The floor Sources", "a": "To stop second-guessing yourself about people, keep a track record. Each time you reach a real conclusion, write the call, how sure you are, and what would prove you wrong. Months later, add what happened. After ten entries your record may show a tilt, where you run hot and where you run soft, and you can adjust a little for it."}, {"s": "certainty-is-the-tell", "t": "Certainty is the tell", "q": "Why am I suddenly so sure about everything? Am I seeing clearly, or being pulled into something new?", "k": "is it paranoia if you're right certainty as a red flag leaving one cult and joining another Why What does it mean that certainty is the tell? The five-point shape check The check, run three times Apply it to this book Spot the funnel Is it paranoia if you're right? The funnel, used The other funnel Sources", "a": "Certainty as a tell means treating total clarity as a warning sign. It isn't paranoia, and you're probably right about what you escaped. But people who've just left one controlling belief system are prime recruits for the next. Ask the shape of the explanation: does it explain everything, survive every fact, punish doubt, split the world clean, and grow surer faster than the evidence?"}, {"s": "can-people-change", "t": "Can people change?", "q": "Can a manipulative person really change? Should I give them a second chance?", "k": "can a manipulative person change should I give him a second chance signs of real change What the research says, briefly The before-and-after audit Why it takes months Whose project it is Should I give them a second chance? Real or performed The audit, used twice Sources", "a": "Yes, a manipulative person can change, but rarely fast and never because they promised. Real change is specific behaviour that holds for months, especially when it costs them and nobody is watching. Performed change is big, early and fluent, then fades. Judge it at one, six and twelve months. Whether to give a second chance is your call alone."}, {"s": "weighing-an-expert", "t": "Weighing an expert", "q": "A therapist, a couples counsellor, a court report or someone online has given an opinion about us. How much should it count?", "k": "couples counselling with a controlling partner can a therapist diagnose a narcissist diagnosing someone online Can a therapist tell if someone is a narcissist? The job sheet Four places it goes wrong What a good expert sounds like Run the job sheet The job sheet, used Sources", "a": "Give a professional opinion the weight of what the professional actually saw. A therapist who has met only one of you, couples counselling with a controlling partner, a stranger diagnosing online, a report written after two interviews: each saw a slice. Ask what they saw, what they're trained to spot and whose account they heard."}, {"s": "helping-someone-else-weigh", "t": "Helping someone else weigh", "q": "My friend thinks they might be in a manipulative relationship. What do I say?", "k": "how to help a friend in a toxic relationship what to say to a friend in an abusive relationship should I tell my friend to leave What do I say to a friend in a toxic relationship? Why your verdict fails Two ways to drop the flashlight The questions that hold the light When they ask for the verdict Should I tell my friend to leave? If they go back Steady, fierce or switched off The flashlight, held When the person asking for help is the one doing it The exception, without ambiguity", "a": "To help a friend weigh a relationship that might be toxic, ask questions instead of handing over a verdict. \"What do you want?\" does more than \"Leave him.\" Stay steady, keep your outrage out of the room, and keep the door open whatever they decide. If there's violence, a threat or fear, stop weighing and help them get safe."}, {"s": "weighing-after-youve-left", "t": "Weighing after you\u2019ve left", "q": "I left a controlling relationship and now I see red flags everywhere. How do I trust my own judgement again?", "k": "seeing red flags everywhere after a toxic relationship hypervigilance after a toxic relationship trusting your judgement after abuse Is it normal to see red flags everywhere after a toxic relationship? How do I stop seeing red flags everywhere after a toxic relationship? The recalibration plan The room where it stays on full The other mistake: pulling the battery Resemblance, behaviour, or the ex's room The plan, used", "a": "Seeing red flags everywhere after a toxic or controlling relationship is normal, because your alarm is still set for the room you left. Don't switch it off, and don't obey every ring. Log what sets it off, name the specifics, ask which room you're in and notice small things, over weeks. Keep it at full volume for the ex."}, {"s": "when-weighing-stops", "t": "When weighing stops", "q": "When should I stop trying to work out what's happening and just get safe?", "k": "what to do if you're scared of your partner is it abuse if he hasn't hit me when to leave an abusive relationship What should I do if I'm scared of my partner? What to do instead of weighing Is it abuse if they've never hit me? Why the tools stop here Say the conditions without looking Weighing stops, in practice The sentence to keep Help, now Sources", "a": "Stop weighing and get safe if there's been violence or the threat of it, a child is at risk, you're cut off from help, leaving is made difficult or dangerous, or you're physically scared of your partner or anyone. You don't need proof, whatever you're told. In danger, call your local emergency number. Otherwise, contact your local domestic abuse service."}, {"s": "changing-your-mind-out-loud", "t": "Changing your mind out loud", "q": "How do I tell people I was wrong about someone, or tell a friend they were right?", "k": "how to admit you were wrong about someone telling a friend they were right about your partner correcting what you told people How do I tell people I was wrong about someone? Why bother The four announcements What you don't owe When someone updates you Grade the announcement The announcement, used", "a": "To admit you were wrong about someone, tell the people who heard your first verdict, briefly: what you said, what you think now, and that you don't need a reply. Telling a friend \"you were right about him\" works the same way. Keep it short, skip the backstory and self-punishment, and never retract something true because someone pushes you to."}, {"s": "trust-as-a-skill-you-rebuild", "t": "Trust as a skill you rebuild", "q": "If I can never be certain about anyone, how am I supposed to trust people again?", "k": "how to trust again after being manipulated rebuilding trust after abuse can you trust someone completely Trust was never a verdict How do I trust again after being manipulated? The staircase Rules for the stairs Can you ever trust someone 100%? What weighing is for Climb or step back The staircase, used What this was for", "a": "After being manipulated, you trust again the way people with good relationships do: in steps, with someone you've no reason to fear. Extend small things you can afford to lose, notice what happens, then climb or step back. Look for three signals: can things be named, does repair happen, what does a no cost. Weighing won't stop you being wrong. It makes being wrong survivable."}, {"s": "the-60-second-weigh", "t": "The 60-second weigh", "q": "Is there a quick way to work out whether what's happening is manipulation?", "k": "how to tell if you're being manipulated quick manipulation check is this manipulation checklist 0. The floor: is anyone in danger? 1. Name the room 2. Pick a notch on DIAL 3. Climb EVIDENCE LADDER 4. Write THREE EXPLANATIONS 5. Use AFTERMATH CHECK 6. Open SAFE TO FIND OUT? before any test 7. Run one test, if the gate is clear 8. Turn DASHCAM on yourself 9. Two sentences, then TRACK RECORD", "a": "How to tell if you're being manipulated, in about a minute, on one screen: a way to weigh it, not a verdict. Check for danger first, and if it's there, stop and act. Then use the book's nine tools: the dial, the evidence ladder, three explanations, the aftermath check, the safe-to-find-out check, the one-sentence check, the cost of refusing, the dashcam and the track record. End with two sentences kept apart."}, {"s": "field-card", "t": "The kit", "q": "What are the book's tools, and which one do I need right now?", "k": "manipulation or normal checklist the weighing field card printable manipulation checklist The floor The safety gate The nine tools, by what's happening to you Every question, by movement", "a": "The kit is the book's field card: a one-page manipulation or normal checklist. It holds the three floor rules, the seven-line safety gate and nine tools, each with a \"When\" line and one question, looked up by what's happening to you. Screenshot it if your phone is private. Below it sits every chapter's question, by movement."}, {"s": "questions-people-ask", "t": "Questions people ask", "q": "What are the most common questions about telling manipulation from normal behaviour?", "k": "questions about manipulation manipulation FAQ am I being manipulated questions Is it me? Normal, flaw, or something worse? Lies, texts and memory Bringing it up Deciding, and after Sources", "a": "Short, straight answers to the questions people actually type about manipulation at 2am: am I overreacting, am I the toxic one, is it anxiety or manipulation, red flag or flaw, are they lying, can they change, do I need proof to leave. Each answer links to the chapter that does the full job."}, {"s": "a-to-z", "t": "A to Z", "q": "What do terms like base rate, false positive, DARVO and coercive control mean?", "k": "manipulation terms glossary calibration glossary relationship terms A to Z A to F G to N O to W Sources", "a": "A glossary of every working term in The Weighing, manipulation terms included, in one or two plain sentences: base rate, calibration, the dial, the kit, false positives and negatives, confirmation bias, reactive abuse, coercive control, DARVO, love bombing and more. Each one links to its chapter, and to the Pattern Decoder where it has a page."}, {"s": "weighing-sheet", "t": "The weighing sheet", "q": "Is there a worksheet to help me think through whether someone is manipulating me?", "k": "relationship worksheet printable manipulation worksheet the weighing sheet Stop here first What happened The two-sided question Three explanations The four pattern blanks Two sentences, kept apart How to use it", "a": "A printable worksheet that walks one situation in a relationship through the whole method: the danger check, the two-sided question, three explanations, the four pattern blanks, and two separate sentences for what you believe and what you'll do. Print it only if you can keep it private, and fill it in by hand."}, {"s": "track-record-sheet", "t": "Your track record sheet", "q": "How do I keep track of whether my judgement about people is any good?", "k": "judgement journal template decision journal track record sheet Entry 1 \u00b7 date ________ Entry 2 \u00b7 date ________ Entry 3 \u00b7 date ________ Entry 4 \u00b7 date ________ Entry 5 \u00b7 date ________ Entry 6 \u00b7 date ________ Entry 7 \u00b7 date ________ Entry 8 \u00b7 date ________ Entry 9 \u00b7 date ________ Entry 10 \u00b7 date ________ My tilt, after ten entries How to read your tilt", "a": "A printable judgement journal template for your calls about people, and the sheet behind TRACK RECORD. Each entry is three lines written at the time (the call, how sure you are, what would show you wrong) and a fourth added months later: what actually happened. After ten entries, read down the last column to find your tilt."}, {"s": "limits", "t": "The limits of this instrument", "q": "What can't this book tell me, and where could it be wrong?", "k": "limits of self-help books what this book can't do the weighing limits What this book cannot do Where it is most likely to fail What would change this book's mind What this book is confident about", "a": "Self-help books have limits, and this one names its own. It can't tell you whether a specific person is manipulating you, make you safe, or diagnose anyone. It's most likely to fail someone inside a coercive situation. It also lists where it could be wrong and the findings that would change its mind."}];function n(s){return s.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9 ]+/g,' ')}function go(){var q=n(document.getElementById('sq').value).split(' ').filter(function(w){return w.length>2});var r=document.getElementById('res');r.innerHTML='';if(!q.length)return;var sc=I.map(function(x){var t=n(x.t),k=n(x.k+' '+x.q),a=n(x.a),s=0;q.forEach(function(w){if(t.indexOf(w)>-1)s+=5;if(k.indexOf(w)>-1)s+=3;if(a.indexOf(w)>-1)s+=1;});return [s,x]}).filter(function(p){return p[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,12);if(!sc.length){r.innerHTML='<li class="nomatch">No match. Try other words, or see <a href="/scale/contents">every chapter</a>.</li>';return}sc.forEach(function(p){var x=p[1],li=document.createElement('li'),a=document.createElement('a');a.href='/scale/'+x.s;a.textContent=x.t;var sp=document.createElement('span');sp.textContent=x.q;a.appendChild(sp);li.appendChild(a);r.appendChild(li)})}document.getElementById('sb').onclick=go;document.getElementById('sq').oninput=go;var u=new URLSearchParams(location.search).get('q');if(u){document.getElementById('sq').value=u;go()}</script></div></main>
+<footer><div class="wrap"><p>&copy; 2026 Shae Stovell &middot; Free forever. Share it freely with credit, under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a> (no selling, no edited copies).</p><p>A thinking tool, not a diagnosis, legal or therapeutic advice. If you are in danger, contact your local emergency services. <a href="/scale/limits">What this book can’t do</a>.</p><nav aria-label="More"><a href="/scale">The Weighing</a><a href="/scale/contents">Every chapter</a><a href="/scale/search">Search</a><a href="/scale/all">The whole book on one page</a><a href="/scale/sources">Sources</a><a href="/playbook">The Pattern Decoder</a><a href="/topics">All topics</a><a href="/about">Who made this</a><a href="/">Noble Father Creations</a></nav><button class="disc" type="button" data-discreet aria-pressed="false" data-js>Discreet mode</button></div></footer>
+<div class="nf-chrome" data-nf-page="silence" id="nf-chrome"><div aria-hidden="true" class="nf-veil"></div><button aria-controls="nf-panel" aria-expanded="false" aria-label="Open the Catalogue — Noble Father Creations" class="nf-seal" type="button">NF</button><div aria-hidden="true" class="nf-scrim"></div><nav aria-hidden="true" aria-label="The Catalogue" class="nf-panel" id="nf-panel"><div class="nf-panel-head"><div><div class="nf-eyebrow">Noble Father Creations</div><h2 class="nf-panel-title">The Catalogue</h2></div><button aria-label="Close the Catalogue" class="nf-close" type="button">✕</button></div><ul class="nf-toc"><li class="nf-row" style="--nf-i:0"><a href="https://noblefathercreations.com/loop"><span class="nf-dot" style="--va:#6E93B5" aria-hidden="true"></span><span class="nf-num">I</span><span class="nf-vol">The Loop</span><span class="nf-desc">The machine that learns you</span></a></li><li class="nf-row" style="--nf-i:1"><a href="https://noblefathercreations.com/press"><span class="nf-dot" style="--va:#E8C879" aria-hidden="true"></span><span class="nf-num">II</span><span class="nf-vol">The Press</span><span class="nf-desc">Real wax, a voice inside</span></a></li><li class="nf-row" style="--nf-i:2"><a href="https://noblefathercreations.com/portals"><span class="nf-dot" style="--va:#7FD9D4" aria-hidden="true"></span><span class="nf-num">III</span><span class="nf-vol">The Portals</span><span class="nf-desc">Strontium glow, no battery</span></a></li><li class="nf-row" style="--nf-i:3"><a href="https://noblefathercreations.com/shadowroot"><span class="nf-dot" style="--va:#D9964A" aria-hidden="true"></span><span class="nf-num">IV</span><span class="nf-vol">The Root</span><span class="nf-desc">A shadow work practice</span></a></li><li class="nf-row nf-here" style="--nf-i:4"><a href="https://noblefathercreations.com/scale" aria-current="page"><span class="nf-dot" style="--va:#9B8FA8" aria-hidden="true"></span><span class="nf-num">V</span><span class="nf-vol">The Weighing<span class="nf-here-dot" aria-hidden="true"></span></span><span class="nf-desc">How to be right about people</span></a></li><li class="nf-row" style="--nf-i:5"><a href="https://noblefathercreations.com/faith"><span class="nf-dot" style="--va:#C29A52" aria-hidden="true"></span><span class="nf-num">VI</span><span class="nf-vol">The Sacred Divide</span><span class="nf-desc">Honor the faith, name the machinery</span></a></li><li class="nf-row" style="--nf-i:6"><a href="https://noblefathercreations.com/fractal"><span class="nf-dot" style="--va:#E5A93C" aria-hidden="true"></span><span class="nf-num">VII</span><span class="nf-vol">The Fractal</span><span class="nf-desc">One pattern runs the world</span></a></li><li class="nf-row" style="--nf-i:7"><a href="https://noblefathercreations.com/fracture"><span class="nf-dot" style="--va:#C9A35B" aria-hidden="true"></span><span class="nf-num">VIII</span><span class="nf-vol">The Fracture</span><span class="nf-desc">The reading edition</span></a></li><li class="nf-row" style="--nf-i:8"><a href="https://noblefathercreations.com/feminine"><span class="nf-dot" style="--va:#C85F7E" aria-hidden="true"></span><span class="nf-num">IX</span><span class="nf-vol">The Sovereign Divine Feminine</span><span class="nf-desc">A field guide</span></a></li><li class="nf-row" style="--nf-i:9"><a href="https://noblefathercreations.com/children"><span class="nf-dot" style="--va:#FFC23D" aria-hidden="true"></span><span class="nf-num">X</span><span class="nf-vol">Playground Protectors</span><span class="nf-desc">Shaela&#8217;s guide for brave kids</span></a></li><li class="nf-row" style="--nf-i:10"><a href="https://noblefathercreations.com/wook"><span class="nf-dot" style="--va:#D8FF3D" aria-hidden="true"></span><span class="nf-num">XI</span><span class="nf-vol">The Festie Codex</span><span class="nf-desc">The gate &mdash; attendee&#8217;s cut</span></a></li><li class="nf-row" style="--nf-i:11"><a href="https://noblefathercreations.com/playbook"><span class="nf-dot" style="--va:#8A8071" aria-hidden="true"></span><span class="nf-num">XII</span><span class="nf-vol">The Pattern Decoder</span><span class="nf-desc">335 tactics, decoded</span></a></li><li class="nf-row" style="--nf-i:12"><a href="https://noblefathercreations.com/music"><span class="nf-dot" style="--va:#C9A24A" aria-hidden="true"></span><span class="nf-num">XIII</span><span class="nf-vol">The Listening Room</span><span class="nf-desc">Free to stream</span></a></li><li class="nf-row" style="--nf-i:13"><a href="https://noblefathercreations.com/festival"><span class="nf-dot" style="--va:#E8C879" aria-hidden="true"></span><span class="nf-num">XIV</span><span class="nf-vol">The Festie Bible</span><span class="nf-desc">Twelve guides for the festival world</span></a></li><li class="nf-row" style="--nf-i:14"><a href="https://noblefathercreations.com/resin"><span class="nf-dot" style="--va:#7FD6C2" aria-hidden="true"></span><span class="nf-num">XV</span><span class="nf-vol">The Casting</span><span class="nf-desc">Eco-resin, hand-painted</span></a></li><li class="nf-row" style="--nf-i:15"><a href="https://noblefathercreations.com/longafter"><span class="nf-dot" style="--va:#D9846A" aria-hidden="true"></span><span class="nf-num">XVI</span><span class="nf-vol">The Long After</span><span class="nf-desc">What happens once you&#8217;ve left</span></a></li><li class="nf-row" style="--nf-i:16"><a href="https://noblefathercreations.com/silence"><span class="nf-dot" style="--va:#93A7B8" aria-hidden="true"></span><span class="nf-num">XVII</span><span class="nf-vol">The Silence</span><span class="nf-desc">For men nobody thought to ask</span></a></li><li class="nf-row" style="--nf-i:17"><a href="https://noblefathercreations.com/atwill"><span class="nf-dot" style="--va:#C98A2E" aria-hidden="true"></span><span class="nf-num">XVIII</span><span class="nf-vol">At Will</span><span class="nf-desc">The coercive workplace</span></a></li><li class="nf-row" style="--nf-i:18"><a href="https://noblefathercreations.com/repair"><span class="nf-dot" style="--va:#A8474F" aria-hidden="true"></span><span class="nf-num">XIX</span><span class="nf-vol">The Repair</span><span class="nf-desc">For the person on the other side of it</span></a></li><li class="nf-row" style="--nf-i:19"><a href="https://noblefathercreations.com/slowtake"><span class="nf-dot" style="--va:#B99A3F" aria-hidden="true"></span><span class="nf-num">XX</span><span class="nf-vol">The Slow Take</span><span class="nf-desc">Coercion in later life</span></a></li><li class="nf-row" style="--nf-i:20"><a href="https://noblefathercreations.com/nfc/"><span class="nf-dot" style="--va:#C9A35B" aria-hidden="true"></span><span class="nf-num">XXI</span><span class="nf-vol">How to Program NFC Tags</span><span class="nf-desc">139 recipes, iPhone &amp; Android</span></a></li></ul><div class="nf-panel-foot">Bound by hand in the study &mdash; twenty-one volumes &amp; counting.</div></nav></div>
 <script id="nf-chrome-js">
 (function(){
-var root=document.getElementById('nf-chrome');if(!root)return;
-var seal=root.querySelector('.nf-seal'),scrim=root.querySelector('.nf-scrim'),
-panel=root.querySelector('.nf-panel'),close=root.querySelector('.nf-close');
-var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function open(){root.classList.add('nf-open');seal.setAttribute('aria-expanded','true');
-panel.removeAttribute('aria-hidden');close.focus({preventScroll:true})}
-function shut(){root.classList.remove('nf-open');seal.setAttribute('aria-expanded','false');
-panel.setAttribute('aria-hidden','true');seal.focus({preventScroll:true})}
-seal.addEventListener('click',open);
-close.addEventListener('click',shut);
-scrim.addEventListener('click',shut);
-document.addEventListener('keydown',function(e){
-if(e.key==='Escape'&&root.classList.contains('nf-open')){
-e.preventDefault();e.stopImmediatePropagation();shut();return}
-if(!root.classList.contains('nf-open'))return;
-if(e.key==='ArrowDown'||e.key==='ArrowUp'){
-var links=[].slice.call(panel.querySelectorAll('.nf-row a'));
-var i=links.indexOf(document.activeElement);
-var next=e.key==='ArrowDown'?(i+1)%links.length:(i-1+links.length)%links.length;
-links[next].focus();e.preventDefault();e.stopImmediatePropagation();
-}},true);
-var ribbon=root.querySelector('.nf-ribbon');
-if(ribbon&&!reduced){
-var tick=false;
-function prog(){
-var d=document.documentElement;
-var max=d.scrollHeight-innerHeight;
-ribbon.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';
-tick=false;
-}
-addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(prog)}},
-{passive:true});
-prog();
-}
-var cfg=root.getAttribute('data-nf-reveal');
-if(cfg&&!reduced&&'IntersectionObserver' in window){
-try{cfg=JSON.parse(cfg)}catch(_){cfg=null}
-if(cfg){
-var targets=[];
-cfg.forEach(function(pair){
-document.querySelectorAll(pair[0]).forEach(function(el){
-if(el.closest('.nf-chrome'))return;
-var r=el.getBoundingClientRect();
-if(r.top<innerHeight*.86)return;          // already on screen: leave it
-if(el.offsetHeight>innerHeight*1.1)return; // whole-chapter blocks reveal per-child, not wholesale
-el.classList.add('nf-r');
-if(pair[1]==='pop')el.classList.add('nf-pop');
-targets.push(el);
-});
-});
-var seen=0;
-function show(el){
-if(el.classList.contains('nf-in'))return;
-el.style.setProperty('--nf-d',(Math.min(seen++%4,3)*70)+'ms');
-el.classList.add('nf-in');
-io.unobserve(el);
-targets=targets.filter(function(t){return t!==el});
-setTimeout(function(){el.classList.remove('nf-r','nf-pop','nf-in');
-el.style.removeProperty('--nf-d')},1400);
-}
-var io=new IntersectionObserver(function(entries){
-entries.forEach(function(en){if(en.isIntersecting)show(en.target)});
-},{rootMargin:'0px 0px -6% 0px',threshold:0});
-targets.forEach(function(el){io.observe(el)});
-var sTick=false;
-addEventListener('scroll',function(){
-if(sTick||!targets.length)return;sTick=true;
-requestAnimationFrame(function(){
-targets.slice().forEach(function(el){
-if(el.getBoundingClientRect().top<innerHeight*.94)show(el);
-});
-sTick=false;
-});
-},{passive:true});
-}
-}
-window.NFsplit=function(el){
-if(!el||el.dataset.nfSplitDone)return;
-var text=el.textContent, frag=document.createDocumentFragment(), i=0;
-text.split('').forEach(function(c){
-var s=document.createElement('span');
-s.className='nf-ch';s.textContent=c;
-s.style.setProperty('--i',i++);
-frag.appendChild(s);
-});
-el.textContent='';el.appendChild(frag);
-el.dataset.nfSplitDone='1';
-el.setAttribute('aria-label',text);
-};
-window.NFreplay=function(el){
-if(!el)return;
-el.classList.add('nf-replay');
-void el.offsetWidth;                 // force reflow so the animation restarts
-el.classList.remove('nf-replay');
-};
-if(!reduced)document.querySelectorAll('[data-nf-split]').forEach(window.NFsplit);
-if(!reduced&&'IntersectionObserver' in window){
-var cio=new IntersectionObserver(function(es){
-es.forEach(function(en){
-if(!en.isIntersecting)return;
-var el=en.target, raw=el.textContent.trim(), to=parseInt(raw,10);
-cio.unobserve(el);
-if(isNaN(to))return;
-var t0=null, dur=900;
-function step(ts){
-if(!t0)t0=ts;
-var p=Math.min(1,(ts-t0)/dur);
-el.textContent=Math.round(to*(1-Math.pow(1-p,3)));
-if(p<1)requestAnimationFrame(step);else el.textContent=raw;
-}
-requestAnimationFrame(step);
-});
-},{threshold:.6});
-document.querySelectorAll('[data-nf-count]').forEach(function(el){cio.observe(el)});
-}
-var veil=root.querySelector('.nf-veil');
-var nativeVT = !!document.startViewTransition &&
-CSS.supports('view-transition-name','nf-seal');
-document.addEventListener('click',function(e){
-if(nativeVT||reduced||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
-var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
-if(!a||a.target==='_blank')return;
-var href=a.getAttribute('href');
-if(!href||href.charAt(0)==='#'||/^(mailto|tel|javascript):/.test(href))return;
-var u;try{u=new URL(a.href,location.href)}catch(_){return}
-if(u.origin!==location.origin)return;
-if(u.pathname===location.pathname&&u.hash)return;
-e.preventDefault();
-veil.classList.add('nf-veil-out');
-setTimeout(function(){location.href=a.href},190);
-},true);
-window.addEventListener('pageshow',function(e){
-if(e.persisted)veil.classList.remove('nf-veil-out')});
+  var root=document.getElementById('nf-chrome');if(!root)return;
+  var seal=root.querySelector('.nf-seal'),scrim=root.querySelector('.nf-scrim'),
+      panel=root.querySelector('.nf-panel'),close=root.querySelector('.nf-close');
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function open(){root.classList.add('nf-open');seal.setAttribute('aria-expanded','true');
+    panel.removeAttribute('aria-hidden');close.focus({preventScroll:true})}
+  function shut(){root.classList.remove('nf-open');seal.setAttribute('aria-expanded','false');
+    panel.setAttribute('aria-hidden','true');seal.focus({preventScroll:true})}
+  seal.addEventListener('click',open);
+  close.addEventListener('click',shut);
+  scrim.addEventListener('click',shut);
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&root.classList.contains('nf-open')){
+      /* This book binds Escape to its emergency exit, which blanks the page.
+         Closing the catalogue must not also do that -- capture phase plus
+         stopImmediatePropagation keeps Escape from reaching that handler. */
+      e.preventDefault();e.stopImmediatePropagation();shut();return}
+    if(!root.classList.contains('nf-open'))return;
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+      var links=[].slice.call(panel.querySelectorAll('.nf-row a'));
+      var i=links.indexOf(document.activeElement);
+      var next=e.key==='ArrowDown'?(i+1)%links.length:(i-1+links.length)%links.length;
+      links[next].focus();e.preventDefault();e.stopImmediatePropagation();
+    }},true);
+  // bookmark ribbon — reading progress as a strip of gilding
+  var ribbon=root.querySelector('.nf-ribbon');
+  if(ribbon&&!reduced){
+    var tick=false;
+    function prog(){
+      var d=document.documentElement;
+      var max=d.scrollHeight-innerHeight;
+      ribbon.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';
+      tick=false;
+    }
+    addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(prog)}},
+      {passive:true});
+    prog();
+  }
+  // scroll-reveal engine — hides nothing unless it is running
+  var cfg=root.getAttribute('data-nf-reveal');
+  if(cfg&&!reduced&&'IntersectionObserver' in window){
+    try{cfg=JSON.parse(cfg)}catch(_){cfg=null}
+    if(cfg){
+      var targets=[];
+      cfg.forEach(function(pair){
+        document.querySelectorAll(pair[0]).forEach(function(el){
+          if(el.closest('.nf-chrome'))return;
+          var r=el.getBoundingClientRect();
+          if(r.top<innerHeight*.86)return;          // already on screen: leave it
+          if(el.offsetHeight>innerHeight*1.1)return; // whole-chapter blocks reveal per-child, not wholesale
+          el.classList.add('nf-r');
+          if(pair[1]==='pop')el.classList.add('nf-pop');
+          targets.push(el);
+        });
+      });
+      var seen=0;
+      function show(el){
+        if(el.classList.contains('nf-in'))return;
+        el.style.setProperty('--nf-d',(Math.min(seen++%4,3)*70)+'ms');
+        el.classList.add('nf-in');
+        io.unobserve(el);
+        targets=targets.filter(function(t){return t!==el});
+        setTimeout(function(){el.classList.remove('nf-r','nf-pop','nf-in');
+          el.style.removeProperty('--nf-d')},1400);
+      }
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(en){if(en.isIntersecting)show(en.target)});
+      },{rootMargin:'0px 0px -6% 0px',threshold:0});
+      targets.forEach(function(el){io.observe(el)});
+      // sweep fallback: anything scrolled to (or past) always reveals
+      var sTick=false;
+      addEventListener('scroll',function(){
+        if(sTick||!targets.length)return;sTick=true;
+        requestAnimationFrame(function(){
+          targets.slice().forEach(function(el){
+            if(el.getBoundingClientRect().top<innerHeight*.94)show(el);
+          });
+          sTick=false;
+        });
+      },{passive:true});
+    }
+  }
+  /* ---- shared motion utilities ---- */
+  // split into letters so headlines can arrive a character at a time
+  window.NFsplit=function(el){
+    if(!el||el.dataset.nfSplitDone)return;
+    var text=el.textContent, frag=document.createDocumentFragment(), i=0;
+    text.split('').forEach(function(c){
+      var s=document.createElement('span');
+      s.className='nf-ch';s.textContent=c;
+      s.style.setProperty('--i',i++);
+      frag.appendChild(s);
+    });
+    el.textContent='';el.appendChild(frag);
+    el.dataset.nfSplitDone='1';
+    el.setAttribute('aria-label',text);
+  };
+  window.NFreplay=function(el){
+    if(!el)return;
+    el.classList.add('nf-replay');
+    void el.offsetWidth;                 // force reflow so the animation restarts
+    el.classList.remove('nf-replay');
+  };
+  if(!reduced)document.querySelectorAll('[data-nf-split]').forEach(window.NFsplit);
+
+  // numerals that count up when they first come into view
+  if(!reduced&&'IntersectionObserver' in window){
+    var cio=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(!en.isIntersecting)return;
+        var el=en.target, raw=el.textContent.trim(), to=parseInt(raw,10);
+        cio.unobserve(el);
+        if(isNaN(to))return;
+        var t0=null, dur=900;
+        function step(ts){
+          if(!t0)t0=ts;
+          var p=Math.min(1,(ts-t0)/dur);
+          el.textContent=Math.round(to*(1-Math.pow(1-p,3)));
+          if(p<1)requestAnimationFrame(step);else el.textContent=raw;
+        }
+        requestAnimationFrame(step);
+      });
+    },{threshold:.6});
+    document.querySelectorAll('[data-nf-count]').forEach(function(el){cio.observe(el)});
+  }
+
+  // ink-veil exit: internal same-origin links leave through the dark.
+  // Where the browser does real cross-document view transitions, stand down
+  // and let it morph instead — the seal stays put across the navigation.
+  var veil=root.querySelector('.nf-veil');
+  var nativeVT = !!document.startViewTransition &&
+                 CSS.supports('view-transition-name','nf-seal');
+  document.addEventListener('click',function(e){
+    if(nativeVT||reduced||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
+    var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
+    if(!a||a.target==='_blank')return;
+    var href=a.getAttribute('href');
+    if(!href||href.charAt(0)==='#'||/^(mailto|tel|javascript):/.test(href))return;
+    var u;try{u=new URL(a.href,location.href)}catch(_){return}
+    if(u.origin!==location.origin)return;
+    if(u.pathname===location.pathname&&u.hash)return;
+    e.preventDefault();
+    veil.classList.add('nf-veil-out');
+    setTimeout(function(){location.href=a.href},190);
+  },true);
+  window.addEventListener('pageshow',function(e){
+    if(e.persisted)veil.classList.remove('nf-veil-out')});
 })();
 </script>
-<script defer src="/scale/f/core.js?v=ef402af7"></script><script defer src="/scale/f/themer.js?v=ef402af7"></script>
+<script>
+(function(){var O={"1": "you-learned-to-see-this-is-how-you-learn-to-weigh", "2": "this-book-in-the-wrong-hands", "3": "the-two-errors-and-what-they-actually-cost", "4": "most-people-most-days", "5": "the-gradient", "6": "your-detector-has-a-history", "7": "the-gut-sensor-or-smoke-alarm", "8": "grief-in-the-costume-of-analysis", "9": "the-retrospective-rewrite", "10": "the-state-youre-judging-from", "11": "the-reference-sample", "12": "what-is-evidence", "13": "one-thing-is-not-a-pattern", "14": "the-file-that-builds-itself", "15": "the-discipline-of-three-explanations", "16": "the-boring-explanations", "17": "intent-impact-and-the-mind-reading-trap", "18": "secondhand-accounts", "19": "judging-strangers-through-screens", "20": "before-you-test-is-testing-safe", "21": "the-naming-test", "22": "repair-and-apologys-counterfeit", "23": "the-cost-of-no", "24": "is-it-you-or-is-it-everyone", "25": "power-changes-the-meaning", "26": "difference-is-not-malice", "27": "institutions-weigh-differently", "28": "am-i-the-one-doing-it", "29": "the-vocabulary-as-a-weapon", "30": "who-benefits-from-your-verdict", "31": "being-wrong-well", "32": "assessment-is-not-decision", "33": "when-you-cant-ever-know", "34": "scoring-your-own-past-calls", "35": "certainty-is-the-tell", "36": "helping-someone-else-weigh", "37": "when-weighing-stops", "38": "trust-as-a-skill-you-rebuild"},R={"card": "field-card", "limits": "limits"},h=location.hash,m;
+if((m=h.match(/^#\/c\/(\d+)/))&&O[m[1]])location.replace('/scale/'+O[m[1]]);
+else if((m=h.match(/^#\/(\w+)/))&&R[m[1]])location.replace('/scale/'+R[m[1]]);
+var D=document,H=D.documentElement,$$=function(q){return D.querySelectorAll(q)};
+function leave(){try{document.title='New Tab';document.body.innerHTML='';}catch(e){}location.replace('about:blank');}
+D.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-leave]');if(t){e.preventDefault();leave();}});
+addEventListener('beforeprint',function(){$$('details').forEach(function(d){d.open=true})});
+var esc=0;D.addEventListener('keydown',function(e){if(e.key!=='Escape'||D.querySelector('.nf-open,[data-nf-open]'))return;
+var n=Date.now();if(n-esc<1500)leave();else esc=n;});
+/* nothing below stores anything: every setting lives in memory and resets on reload */
+function steps(on){H.classList.toggle('steps',on);$$('[data-mode]').forEach(function(b){b.setAttribute('aria-pressed',String((b.dataset.mode==='steps')===on))});
+$$('[data-mode-toggle]').forEach(function(b){b.setAttribute('aria-pressed',String(on));b.textContent=on?'Full read':'Just the steps'});}
+$$('[data-mode]').forEach(function(b){b.onclick=function(){steps(b.dataset.mode==='steps')}});
+$$('[data-mode-toggle]').forEach(function(b){b.onclick=function(){steps(!H.classList.contains('steps'))}});
+var title0=D.title,disc=false,fav=null;$$('[data-discreet]').forEach(function(b){b.onclick=function(){disc=!disc;D.title=disc?'Reading':title0;
+if(disc){fav=D.createElement('link');fav.rel='icon';fav.href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%23888%22/%3E%3C/svg%3E';D.head.appendChild(fav)}
+else if(fav){D.head.removeChild(fav);fav=null}$$('[data-discreet]').forEach(function(x){x.setAttribute('aria-pressed',String(disc))});}});
+function flash(b,t,t0){b.textContent=t;clearTimeout(b._t);b._t=setTimeout(function(){b.textContent=t0},2000)}
+$$('.dv-copy').forEach(function(b){if(!navigator.clipboard){b.hidden=true;return}b.onclick=function(){
+var x=b.closest('.dv').querySelector('.dv-t').textContent.trim(),q=x.match(/\u201c[^\u201d]+\u201d/g);if(q)x=q.map(function(s){return s.slice(1,-1)}).join(' ');
+navigator.clipboard.writeText(x).then(function(){flash(b,'Copied','Copy')})}});
+$$('[data-share]').forEach(function(b){b.onclick=function(){var u=location.href.split('#')[0];
+if(navigator.share)navigator.share({title:D.title,url:u}).catch(function(){});
+else if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){flash(b,'Link copied','Share this page')});}});
+var bar=D.querySelector('.prog i');if(bar){var f=0;addEventListener('scroll',function(){if(f)return;f=requestAnimationFrame(function(){f=0;
+var d=H.scrollHeight-innerHeight;bar.style.transform='scaleX('+(d>0?Math.min(1,scrollY/d):0)+')'})},{passive:true});}
+})();
+</script><script>(function(){function txt(e){return e.textContent.replace(/\s+/g," ").trim()}
+document.querySelectorAll(".blk-tool").forEach(function(c){var b=document.createElement("button");b.type="button";b.className="copycard";b.textContent="Copy this card";b.addEventListener("click",function(){var n=c.querySelector(".blk-k"),w=c.querySelector(".when"),a=c.querySelector(".ask");var s=[n&&txt(n),w&&txt(w),a&&txt(a)].filter(Boolean).join("\n");var done=function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy this card"},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,function(){})}});c.appendChild(b)});
+document.querySelectorAll("ul.sort").forEach(function(u){var all=u.querySelectorAll("details");if(all.length<3)return;var s=document.createElement("p");s.className="sort-count";s.setAttribute("role","status");s.setAttribute("aria-live","polite");u.parentNode.insertBefore(s,u);var upd=function(){var n=u.querySelectorAll("details[open]").length;s.textContent=n?n+" of "+all.length+" checked":""};all.forEach(function(d){d.addEventListener("toggle",upd)})})})();</script><script>(function(){document.querySelectorAll(".blk-check").forEach(function(b){var box=b.nextElementSibling;if(!box||!box.classList.contains("blk-danger"))return;var l=document.createElement("p");l.className="gate-live";l.setAttribute("role","status");b.appendChild(l);b.addEventListener("change",function(){var on=b.querySelector("input:checked");box.classList.toggle("is-on",!!on);l.textContent=on?"You ticked a line. Don’t test. Read the box below.":""})})})();</script><script>(function(){var y=0,q=false;function on(){var c=window.scrollY;if(c>140&&c>y+6)document.body.classList.add("bar-hide");else if(c<y-6||c<=140)document.body.classList.remove("bar-hide");y=c;q=false}
+addEventListener("scroll",function(){if(!q){q=true;requestAnimationFrame(on)}},{passive:true});
+document.addEventListener("focusin",function(e){if(e.target.closest&&e.target.closest(".bar"))document.body.classList.remove("bar-hide")})})();</script><script>(function(){
+document.querySelectorAll('ol.path>li[id^="part-"]').forEach(function(li){var h=li.querySelector('h3'),ol=li.querySelector('ol');if(!h||!ol)return;
+var d=document.createElement('details'),s=document.createElement('summary');s.innerHTML=h.innerHTML+'<span class="cnt">'+ol.children.length+' chapters</span>';
+d.id=h.id;h.removeAttribute('id');d.appendChild(s);d.appendChild(ol);h.replaceWith(d);if(location.hash==='#'+li.id)d.open=true;});
+document.querySelectorAll('ul.sort').forEach(function(ul){var it=[].slice.call(ul.children);if(it.length<=5)return;
+it.forEach(function(li,i){if(i>=4)li.classList.add('batch-hidden');});var b=document.createElement('button');b.type='button';b.className='sort-more';
+function l(){var n=ul.querySelectorAll('.batch-hidden').length;b.textContent=n?('Show '+Math.min(4,n)+' more'+(n>4?' ('+n+' left)':'')):'';b.hidden=!n;}
+b.addEventListener('click',function(){[].slice.call(ul.querySelectorAll('.batch-hidden'),0,4).forEach(function(li){li.classList.remove('batch-hidden');});l();});ul.after(b);l();});
+window.addEventListener('beforeprint',function(){document.querySelectorAll('.batch-hidden').forEach(function(li){li.classList.remove('batch-hidden');});document.querySelectorAll('.path details').forEach(function(d){d.open=true;});});
+})();</script>
 <script defer type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c8d1aea530814aea8c7a92baa2accef3"}'></script>
 </body>
 </html>

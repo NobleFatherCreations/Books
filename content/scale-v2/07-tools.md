@@ -341,13 +341,13 @@ Plain definitions, as this book uses the words. The nine tools are here too, in 
 
 **Concept creep.** This is the psychologist Nick Haslam's term for words like abuse, bullying and trauma widening over time to cover milder experiences than they first described. [The vocabulary as a weapon](ch:the-vocabulary-as-a-weapon)
 
-**Confirmation bias.** It's the habit of looking for and interpreting evidence in ways that favour what you already believe. [The file that builds itself](ch:the-file-that-builds-itself) · Decoder, for the reverse, where someone feeds your hopeful reading: [Confirmation bias exploitation](/playbook/confirmation-bias-exploitation)
+**Confirmation bias.** It's the habit of looking for and interpreting evidence in ways that favour what you already believe. Peter Wason's experiments in 1960 first showed it. [The file that builds itself](ch:the-file-that-builds-itself) · Decoder, for the reverse, where someone feeds your hopeful reading: [Confirmation bias exploitation](/playbook/confirmation-bias-exploitation)
 
 **Cost of no.** What happens to you after you refuse someone something reasonable. In a healthy relationship it's small and brief. In a controlling one it's a price paid later. Keeping count is COST OF REFUSING. [The cost of "no"](ch:the-cost-of-no) · Decoder: [Punishment of boundaries](/playbook/punishment-of-boundaries)
 
 **COST OF REFUSING.** The tool for the cost of no. Before you refuse, ask what your last small no cost and for how long, then privately note what this one costs. [The cost of "no"](ch:the-cost-of-no)
 
-**DARVO.** Deny, attack, and reverse victim and offender: the person who was named ends up cast as the one who was wronged. Some denials are true, though one that leaves the namer apologising is the pattern. [When you both say you're the victim](ch:when-you-both-say-victim) · Decoder: [DARVO](/playbook/darvo)
+**DARVO.** Deny, attack, and reverse victim and offender: the person who was named ends up cast as the one who was wronged. Some denials are true, though one that leaves the namer apologising is the pattern. The psychologist Jennifer Freyd named it in 1997. [When you both say you're the victim](ch:when-you-both-say-victim) · Decoder: [DARVO](/playbook/darvo)
 
 **DASHCAM.** The tool for judging your own behaviour. Describe what you did the way a camera would record it, then ask what the footage would show with the sound off. [Am I the one doing it?](ch:am-i-the-one-doing-it)
 
@@ -371,17 +371,17 @@ Plain definitions, as this book uses the words. The nine tools are here too, in 
 
 ## G to N
 
-**Gaslighting.** A pattern of making someone doubt their memory and their sanity over time, with corrections that always favour the gaslighter. One disagreement about a memory is two memories, and that isn't gaslighting. [I don't remember it that way](ch:i-dont-remember-it-that-way) · Decoder: [Gaslighting](/playbook/gaslighting)
+**Gaslighting.** A pattern of making someone doubt their memory and their sanity over time, with corrections that always favour the gaslighter. One disagreement about a memory is two memories, and that isn't gaslighting. The word comes from Patrick Hamilton's 1938 play *Gas Light*. [I don't remember it that way](ch:i-dont-remember-it-that-way) · Decoder: [Gaslighting](/playbook/gaslighting)
 
 **The gradient.** The chapter and the scale behind DIAL: seven positions for hurtful behaviour, from rude to abusive. The three tests are separate. [The gradient](ch:the-gradient)
 
 **Group polarisation.** People who already lean one way end up further that way after discussing it together, which is why certainty can rise in a group chat with no new facts. [Who benefits from your verdict?](ch:who-benefits-from-your-verdict)
 
-**Halo effect.** One strong good trait colours everything else about a person, so a charming partner's cruelty gets read as banter. [The biases in everyone](ch:the-biases-in-everyone) · Decoder: [Halo effect exploitation](/playbook/halo-effect-exploitation)
+**Halo effect.** One strong good trait colours everything else about a person, so a charming partner's cruelty gets read as banter. Edward Thorndike named it in 1920. [The biases in everyone](ch:the-biases-in-everyone) · Decoder: [Halo effect exploitation](/playbook/halo-effect-exploitation)
 
-**Hindsight bias.** Outcomes look obvious once you know them, so old calls get edited to fit what happened. [The biases in everyone](ch:the-biases-in-everyone)
+**Hindsight bias.** Outcomes look obvious once you know them, so old calls get edited to fit what happened. Baruch Fischhoff first measured it in 1975. [The biases in everyone](ch:the-biases-in-everyone)
 
-**Hostile attribution bias.** You read hostility into accidents and ambiguous acts. "She didn't hold the door. She wanted it to hit me." [The biases in everyone](ch:the-biases-in-everyone)
+**Hostile attribution bias.** You read hostility into accidents and ambiguous acts. "She didn't hold the door. She wanted it to hit me." Kenneth Dodge studied it in children in 1980. [The biases in everyone](ch:the-biases-in-everyone)
 
 **Hypervigilance.** It's a threat alarm with the threshold turned down, usually built where danger was real and hard to predict. It's prone to false alarms, and often right. [Your detector has a history](ch:your-detector-has-a-history)
 
@@ -391,7 +391,7 @@ Plain definitions, as this book uses the words. The nine tools are here too, in 
 
 **Local base rate.** It's how common something is in this particular room, as opposed to among people in general. Inside a controlling home, group or workplace the odds start higher. [Most people, most days](ch:most-people-most-days)
 
-**Love bombing.** Fast, intense attention that argues with your pace, sulks or speeds up when you ask for less. It's defined by what it does to your freedom, however nice it feels. [Weighing someone new](ch:weighing-someone-new) · Decoder: [Love bombing](/playbook/love-bombing)
+**Love bombing.** Fast, intense attention that argues with your pace, sulks or speeds up when you ask for less. It's defined by what it does to your freedom, however nice it feels. The term comes from 1970s cult recruitment; the psychologist Margaret Singer described it. [Weighing someone new](ch:weighing-someone-new) · Decoder: [Love bombing](/playbook/love-bombing)
 
 **Motivated reasoning.** You reach the conclusion you need and find reasons afterwards, often to protect a relationship you've invested years in. [The biases in everyone](ch:the-biases-in-everyone)
 
@@ -399,7 +399,7 @@ Plain definitions, as this book uses the words. The nine tools are here too, in 
 
 **Naming test.** Describing what someone did and its effect on you in one plain sentence, with no diagnosis or motive, then stopping and noticing. Engaging with the subject is a good sign. Moving it onto you, again and again, is a flag. [The naming test](ch:the-naming-test)
 
-**Negativity bias.** You weight one bad moment over many good ones. [The biases in everyone](ch:the-biases-in-everyone)
+**Negativity bias.** You weight one bad moment over many good ones. Roy Baumeister and colleagues summed up the research in 2001 as "bad is stronger than good." [The biases in everyone](ch:the-biases-in-everyone)
 
 ## O to W
 
@@ -439,10 +439,18 @@ Plain definitions, as this book uses the words. The nine tools are here too, in 
 
 ## Sources
 
+- Baumeister, R. F., Bratslavsky, E., Finkenauer, C., & Vohs, K. D. (2001). Bad is stronger than good. *Review of General Psychology*, 5(4), 323–370. https://doi.org/10.1037/1089-2680.5.4.323
+- Dodge, K. A. (1980). Social cognition and children's aggressive behavior. *Child Development*, 51(1), 162–170. https://doi.org/10.2307/1129603
+- Fischhoff, B. (1975). Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. *Journal of Experimental Psychology: Human Perception and Performance*, 1(3), 288–299. https://doi.org/10.1037/0096-1523.1.3.288
+- Freyd, J. J. (1997). Violations of power, adaptive blindness, and betrayal trauma theory. *Feminism & Psychology*, 7(1), 22–32. https://doi.org/10.1177/0959353597071004
+- Hamilton, P. (1938). *Gas Light* [Play]. First staged in London, 1938.
+- Haslam, N. (2016). Concept creep: Psychology's expanding concepts of harm and pathology. *Psychological Inquiry*, 27(1), 1–17. https://doi.org/10.1080/1047840X.2016.1082418
 - Hassan, S. (1988). *Combatting Cult Mind Control*. Park Street Press.
 - Hassan, S. A. (2020). *The BITE Model of Authoritarian Control: Undue Influence, Thought Reform, Brainwashing, Mind Control, Trafficking and the Law* (Doctoral dissertation). Fielding Graduate University. https://freedomofmind.com/wp-content/uploads/2021/01/Dr-Hassan-Dissertation-Published.pdf
-- Haslam, N. (2016). Concept creep: Psychology's expanding concepts of harm and pathology. *Psychological Inquiry*, 27(1), 1–17. https://doi.org/10.1080/1047840X.2016.1082418
+- Singer, M. T., with Lalich, J. (1995). *Cults in our midst*. Jossey-Bass.
 - Stark, E. (2007). *Coercive control: How men entrap women in personal life*. Oxford University Press.
+- Thorndike, E. L. (1920). A constant error in psychological ratings. *Journal of Applied Psychology*, 4(1), 25–29. https://doi.org/10.1037/h0071663
+- Wason, P. C. (1960). On the failure to eliminate hypotheses in a conceptual task. *Quarterly Journal of Experimental Psychology*, 12(3), 129–140. https://doi.org/10.1080/17470216008416717
 
 === weighing-sheet
 title: The weighing sheet

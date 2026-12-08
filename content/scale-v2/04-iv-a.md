@@ -397,7 +397,9 @@ Cover the answers. Real, or which counterfeit?
 
 ## Why does my partner apologise but never change?
 
-Because the apology is doing a different job. For some people it ends the discomfort of being in trouble, and it works, so nothing pushes them to change. For others, change is truly hard and they keep failing at it. The weeks after tell you which. Sorries are free, so count the changed behaviour instead. If you've accepted the quick sorry more than once, that was hope doing what hope does, and there's nothing foolish in it. [Can people change?](ch:can-people-change) covers what real change looks like at one, six and twelve months.
+Because the apology is doing a different job. For some people it ends the discomfort of being in trouble, and it works, so nothing pushes them to change. For others, change is truly hard and they keep failing at it. The weeks after tell you which. Sorries are free, so count the changed behaviour instead.
+
+If you've accepted the quick sorry more than once, that was hope doing what hope does, and there's nothing foolish in it. [Can people change?](ch:can-people-change) covers what real change looks like at one, six and twelve months.
 
 ## How do I wait without just putting up with it?
 

@@ -144,7 +144,7 @@ You can't just dismiss it either, because dismissing it is how people get talked
 
 ## Why the gut deserves respect
 
-Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and fast. There's one catch. Intuition earns trust where situations repeat and you've had feedback on your guesses. With a stranger or a new situation it earns much less, and that's exactly when you most want it.
+Intuition is your brain adding up small things below the level you notice: timing, small mismatches between what was said and how, the half-beat too long before an answer. The processing is real, and fast. There's one catch, and two psychologists who usually disagree about intuition, Daniel Kahneman and Gary Klein, agreed on it in 2009: intuition earns trust where situations repeat and you've had feedback on your guesses. With a stranger or a new situation it earns much less, and that's exactly when you most want it.
 
 Almost everyone has overridden that signal to be polite, and sometimes it costs a lot. If you have, that's understandable: you were trying to be fair.
 
@@ -545,7 +545,7 @@ Here's a field guide, like a birdwatcher's except every bird lives in your head.
 
 Cognitive biases in relationships are the predictable ways a normal brain misjudges people. They push both ways: toward suspicion of decent people and toward excuses for harmful ones.
 
-The best known, confirmation bias, has its own chapter: [The file that builds itself](ch:the-file-that-builds-itself). The eight below are the ones that turn up when you're weighing a person.
+The best known, confirmation bias, first shown in Peter Wason's experiments in 1960, has its own chapter: [The file that builds itself](ch:the-file-that-builds-itself). The eight below are the ones that turn up when you're weighing a person.
 
 Most of them share one cheap check, and it works best pointed at yourself.
 
@@ -583,7 +583,7 @@ In a 1980 study, Kenneth Dodge had boys hear that a peer had ruined their work, 
 
 **Counter-move:** Judge the behaviour as if a stranger had done it.
 
-In 1977, Richard Nisbett and Timothy Wilson showed students one of two videos of the same lecturer, acting either warm or cold. Students who saw him warm found his accent appealing; students who saw him cold found it irritating. They didn't know their overall impression was doing it.
+In 1977, Richard Nisbett and Timothy Wilson showed students one of two videos of the same lecturer, acting either warm or cold. Students who saw him warm found his accent appealing; students who saw him cold found it irritating. They didn't know their overall impression was doing it. The psychologist Edward Thorndike had named the halo effect in 1920.
 
 The halo is a controlling person's best friend. Your concerns about how they treat you get answered with how much everyone loves them. The Pattern Decoder calls that move [halo effect exploitation](/playbook/halo-effect-exploitation).
 
@@ -698,3 +698,5 @@ Biases bend a judgement. Sometimes the whole investigation exists for a differen
 - Kunda, Z. (1990). The case for motivated reasoning. *Psychological Bulletin*, 108(3), 480–498. https://doi.org/10.1037/0033-2909.108.3.480
 - Nisbett, R. E., & Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments. *Journal of Personality and Social Psychology*, 35(4), 250–256. https://doi.org/10.1037/0022-3514.35.4.250
 - Ross, L. (1977). The intuitive psychologist and his shortcomings: Distortions in the attribution process. In L. Berkowitz (Ed.), *Advances in Experimental Social Psychology* (Vol. 10, pp. 173–220). Academic Press. https://doi.org/10.1016/S0065-2601(08)60357-3
+- Thorndike, E. L. (1920). A constant error in psychological ratings. *Journal of Applied Psychology*, 4(1), 25–29. https://doi.org/10.1037/h0071663
+- Wason, P. C. (1960). On the failure to eliminate hypotheses in a conceptual task. *Quarterly Journal of Experimental Psychology*, 12(3), 129–140. https://doi.org/10.1080/17470216008416717

@@ -196,7 +196,9 @@ Not on its own. It becomes control when the money is used to decide for you: an 
 
 ## Run the map in both directions
 
-This is the half readers skip, and it keeps the whole thing fair. A map that only ever raises the bar for the people above you is just a way of collecting grievances. Almost everyone holds power somewhere, and so do you: over a report, a student, a younger sibling, a renter in your spare room, a partner who depends on your income, a child. There your bad mood is a passing weather event to you and the permanent climate to them, your casual preference is an instruction, and your "I'm fine" is something they'll spend two days decoding.
+This is the half readers skip, and it keeps the whole thing fair. A map that only ever raises the bar for the people above you is just a way of collecting grievances.
+
+Almost everyone holds power somewhere, and so do you: over a report, a student, a younger sibling, a renter in your spare room, a partner who depends on your income, a child. There your bad mood is a passing weather event to you and the permanent climate to them, your casual preference is an instruction, and your "I'm fine" is something they'll spend two days decoding.
 
 Finding that out can sting, and it doesn't make you cruel. What you do next is the part that counts.
 
@@ -274,7 +276,9 @@ You carry a rulebook for how people are supposed to behave. You never signed it,
 
 Because it's the only one you've lived inside, it feels like a plain description of normal. That's exactly why anyone who breaks it seems to be doing it on purpose. If you've carried a hurt for days over a silence that turned out to be a habit, you were reading with the only rulebook you had.
 
-So this chapter is a phrasebook. Behaviour has dialects, and a lot of what reads as cold, rude or evasive is someone speaking theirs. The aim is one extra question, not doubting what you felt. Often it turns out to be a difference, so ask about their usual way before you ask about the incident. Here's how you tell the two apart. A difference explains itself and adjusts where it can. A red flag stays the same, or gets defended, after you've asked. ([The two errors](ch:the-two-errors-and-what-they-actually-cost) covers what a false positive costs.)
+So this chapter is a phrasebook. Behaviour has dialects, and a lot of what reads as cold, rude or evasive is someone speaking theirs. The aim is one extra question, not doubting what you felt. Often it turns out to be a difference, so ask about their usual way before you ask about the incident.
+
+Here's how you tell the two apart. A difference explains itself and adjusts where it can. A red flag stays the same, or gets defended, after you've asked. ([The two errors](ch:the-two-errors-and-what-they-actually-cost) covers what a false positive costs.)
 
 ## The phrasebook
 
@@ -339,7 +343,9 @@ Asking is the first half of the test. The second half is what happens after you'
 Ask yourself: what rule did I assume they were breaking?
 :::
 
-Difference is not a shield. "That's just how we do things here" is a defence used to protect real harm, and if someone hands you this chapter to explain away what they did to you, that is the move to notice ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)). So here's the line to hold onto, the one from [The gradient](ch:the-gradient): does this **differ from your expectations**, or does it **reduce the moves available to you**? Control is control in any dialect, and no tradition, diagnosis or generation converts one into the other.
+Difference is not a shield. "That's just how we do things here" is a defence used to protect real harm, and if someone hands you this chapter to explain away what they did to you, that is the move to notice ([This book in the wrong hands](ch:this-book-in-the-wrong-hands)).
+
+So here's the line to hold onto, the one from [The gradient](ch:the-gradient): does this **differ from your expectations**, or does it **reduce the moves available to you**? Control is control in any dialect, and no tradition, diagnosis or generation converts one into the other.
 
 ## Sort it: difference or control
 
@@ -403,7 +409,9 @@ Ask yourself: what happened to the last person who complained?
 
 ## Why did nobody do anything when I reported it?
 
-Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none. So look at the chain instead. Where did your report go, who could act on it, and what would acting have cost them? If you've wondered whether you reported it badly or too late, that's an understandable worry, and it points at you when it should point at the chain. If what happened to you was abuse, a specialist service can support you while you decide what to do: [Find help](/longafter/find-help).
+Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none. So look at the chain instead. Where did your report go, who could act on it, and what would acting have cost them?
+
+If you've wondered whether you reported it badly or too late, that's an understandable worry, and it points at you when it should point at the chain. If what happened to you was abuse, a specialist service can support you while you decide what to do: [Find help](/longafter/find-help).
 
 The psychologists Carly Smith and Jennifer Freyd gave this a name in 2014: **institutional betrayal**, an institution harming the people who depend on it, including by failing to respond well when someone reports it. Their work treats the institution's response as a harm of its own, on top of whatever happened first. The Pattern Decoder's page is [institutional betrayal](/playbook/institutional-betrayal).
 
@@ -594,7 +602,9 @@ It may be some of both, and one doesn't cancel the other. If you're the one who 
 
 ### If you snapped
 
-If you screamed, threw something, or pushed back after months of pressure, that one moment does not make you "the abuser". That's a hard thing to carry, so hold onto this. The fear test is about the pattern, and the pattern may be pointing the other way. It's still yours to own, as something you don't want to happen again, for your own sake as much as theirs. When you feel it coming, leave the room if you safely can. Afterwards, write down what happened, plainly, while it's fresh, somewhere only you can reach: [what is evidence](ch:what-is-evidence) shows how.
+If you screamed, threw something, or pushed back after months of pressure, that one moment does not make you "the abuser". That's a hard thing to carry, so hold onto this. The fear test is about the pattern, and the pattern may be pointing the other way.
+
+It's still yours to own, as something you don't want to happen again, for your own sake as much as theirs. When you feel it coming, leave the room if you safely can. Afterwards, write down what happened, plainly, while it's fresh, somewhere only you can reach: [what is evidence](ch:what-is-evidence) shows how.
 
 ::: bridge silence:if-you-have-done-both
 If you recognise yourself on both sides, [If you have done both](/silence/if-you-have-done-both) in The Silence starts from one line: being harmed does not erase harm done. It sets out which book to use for which part, and in what order.
@@ -602,7 +612,9 @@ If you recognise yourself on both sides, [If you have done both](/silence/if-you
 
 ### If you're reading this to prove you're the victim
 
-Then try something that may feel odd: read the fear test as if the other person were answering it, because they are. If your partner listens for your key, rehearses before speaking to you, and pays for their nos, then being provoked or shouted at once doesn't change what the test found. Your hurt can be real and the pattern can still be yours. You can start from there. [Am I the one doing it?](ch:am-i-the-one-doing-it) is the honest self-check, and [When you're the one accused](ch:when-youre-the-one-accused) shows how to hear an accusation without collapsing or counter-attacking.
+Then try something that may feel odd: read the fear test as if the other person were answering it, because they are. If your partner listens for your key, rehearses before speaking to you, and pays for their nos, then being provoked or shouted at once doesn't change what the test found. Your hurt can be real and the pattern can still be yours.
+
+You can start from there. [Am I the one doing it?](ch:am-i-the-one-doing-it) is the honest self-check, and [When you're the one accused](ch:when-youre-the-one-accused) shows how to hear an accusation without collapsing or counter-attacking.
 
 ::: bridge repair:the-difference-and-why-its-practical
 "I only did it because they pushed me" can be a cause or an excuse. [The difference, and why it's practical](/repair/the-difference-and-why-its-practical) in Repair shows how to tell, by what the sentence leads you to do next.

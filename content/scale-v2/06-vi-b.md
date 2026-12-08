@@ -26,7 +26,7 @@ So what do you do with an opinion that has landed on you? Before it gets the fin
 
 ::: check The second-opinion checklist
 ☐ **What did they see?** Who was in the room, for how long, telling whose story?
-☐ **What are they trained to spot?** Coercive control is a specialism.
+☐ **What are they trained to spot?** Coercive control, the pattern Evan Stark named, is a specialism.
 ☐ **Who is their client?** Your partner's therapist works for your partner.
 ☐ **What didn't they have?** The messages, the statements, you on your own.
 ☐ **Did it reach you directly?** Or as someone's summary of a room you weren't in?
@@ -41,7 +41,9 @@ None of this is about distrusting experts. If an opinion passes all six, give it
 
 ### The therapist who met one of you
 
-Individual therapy can be one of the most useful things a person does, which is exactly why it gets quoted. A therapist hears their client's account for fifty minutes a week, and a careful one won't hand down findings about someone who has never been in the room. So when it lands as "my therapist agrees you're controlling," here's what actually happened. A professional heard a story, your partner summarised it, and the summary arrived mid-argument. That is where summaries go to get edited. That's [a secondhand account](ch:secondhand-accounts) with a certificate stapled to it.
+Individual therapy can be one of the most useful things a person does, which is exactly why it gets quoted. A therapist hears their client's account for fifty minutes a week, and a careful one won't hand down findings about someone who has never been in the room.
+
+So when it lands as "my therapist agrees you're controlling," here's what actually happened. A professional heard a story, your partner summarised it, and the summary arrived mid-argument. That is where summaries go to get edited. That's [a secondhand account](ch:secondhand-accounts) with a certificate stapled to it.
 
 Therapy words used as a club have a Pattern Decoder page: [weaponised therapy-speak](/playbook/weaponized-therapy-speak). Your own therapist has heard your version, so quoting them at your partner is the same move with the arrows reversed.
 
@@ -150,6 +152,7 @@ Sometimes you're the one being treated as the expert: a friend at your kitchen t
 - Hunter, R., Burton, M., & Trinder, L. (2020). *Assessing risk of harm to children and parents in private law children cases: Final report*. Ministry of Justice. https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/895173/assessing-risk-harm-children-parents-pl-childrens-cases-report_.pdf
 - Kroll, J., & Pouncey, C. (2016). The ethics of APA's Goldwater Rule. *Journal of the American Academy of Psychiatry and the Law*, 44(2), 226–235. https://jaapl.org/content/44/2/226
 - National Domestic Violence Hotline. (n.d., last modified 2022). *Should I go to couples therapy with my abusive partner?* https://www.thehotline.org/resources/should-i-go-to-couples-therapy-with-my-abusive-partner/
+- Stark, E. (2007). *Coercive control: How men entrap women in personal life*. Oxford University Press.
 
 === helping-someone-else-weigh
 title: Helping someone else weigh
@@ -294,7 +297,9 @@ The bill comes. Lauren photographs the receipt and sends it. Maria asks if she w
 
 ## When the person asking for help is the one doing it
 
-Sometimes the request comes from the other side. Your friend's husband takes you aside: she's been "paranoid lately," could you help her see sense? That's a request to carry their verdict to her, dressed as concern. The Decoder calls it [flying monkeys](/playbook/flying-monkeys-proxy-recruitment). You can decline politely, and you can tell her, privately and only where it's safe, that you were asked. If someone hands you this chapter to recruit you as a calm voice for their side, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
+Sometimes the request comes from the other side. Your friend's husband takes you aside: she's been "paranoid lately," could you help her see sense? That's a request to carry their verdict to her, dressed as concern. The Decoder calls it [flying monkeys](/playbook/flying-monkeys-proxy-recruitment), a name survivors borrowed from the winged monkeys in *The Wizard of Oz*.
+
+You can decline politely, and you can tell her, privately and only where it's safe, that you were asked. If someone hands you this chapter to recruit you as a calm voice for their side, reread [This book in the wrong hands](ch:this-book-in-the-wrong-hands).
 
 ## The exception, without ambiguity
 
@@ -379,7 +384,9 @@ Plenty of entries turn out to be resemblance, and that's good news, because rese
 
 ### Weeks 5 to 8: small trusts, small tests
 
-Now start giving a little trust to people you've no reason to fear, in ways you can afford to lose. Lend a book. Accept a ride. Tell a new friend something small and true. Say no to a minor plan and notice what it costs; [Weighing someone new](ch:weighing-someone-new) has the timeline for dating. Write the results in the log. "Said I couldn't do Saturday. She said 'next time' and meant it." Those lines matter more than the alarms, because each one is the alarm being told it was wrong, with evidence.
+Now start giving a little trust to people you've no reason to fear, in ways you can afford to lose. Lend a book. Accept a ride. Tell a new friend something small and true. Say no to a minor plan and notice what it costs; [Weighing someone new](ch:weighing-someone-new) has the timeline for dating.
+
+Write the results in the log. "Said I couldn't do Saturday. She said 'next time' and meant it." Those lines matter more than the alarms, because each one is the alarm being told it was wrong, with evidence.
 
 ### Weeks 9 to 12: test the alarm
 

@@ -297,7 +297,7 @@ Even sitting quietly in a chair all weekend would go in the file, under [stonewa
 
 ## What is confirmation bias?
 
-Confirmation bias sounds technical, but it's simple: it's the habit of looking for, noticing and reading evidence in ways that favour what you already believe. Once you suspect someone, you notice what fits, explain away what doesn't, and ask questions that can only confirm. Certainty rises with every entry. Accuracy doesn't move.
+Confirmation bias sounds technical, but it's simple: it's the habit of looking for, noticing and reading evidence in ways that favour what you already believe. Once you suspect someone, you notice what fits, explain away what doesn't, and ask questions that can only confirm. Certainty rises with every entry. Accuracy doesn't move. The psychologist Peter Wason's experiments in 1960 were the first to show it in a lab.
 
 The psychologist Raymond Nickerson, in a 1998 review, stressed that people do it without meaning to treat evidence unfairly, and often without knowing. From the inside it feels like finally seeing clearly. [The biases in everyone](ch:the-biases-in-everyone) covers the brain's other defaults.
 
@@ -382,6 +382,7 @@ A two-column file tells you what happened. It doesn't tell you why. For any sing
 - Lord, C. G., Ross, L., & Lepper, M. R. (1979). Biased assimilation and attitude polarization: The effects of prior theories on subsequently considered evidence. *Journal of Personality and Social Psychology*, 37(11), 2098–2109. https://doi.org/10.1037/0022-3514.37.11.2098
 - Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology*, 2(2), 175–220. https://doi.org/10.1037/1089-2680.2.2.175
 - Snyder, M., & Swann, W. B., Jr. (1978). Hypothesis-testing processes in social interaction. *Journal of Personality and Social Psychology*, 36(11), 1202–1212. https://doi.org/10.1037/0022-3514.36.11.1202
+- Wason, P. C. (1960). On the failure to eliminate hypotheses in a conceptual task. *Quarterly Journal of Experimental Psychology*, 12(3), 129–140. https://doi.org/10.1080/17470216008416717
 
 === the-discipline-of-three-explanations
 title: The discipline of three explanations

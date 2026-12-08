@@ -753,8 +753,13 @@
         "deployed": true,
         "deployedAt": "2026-08-05"
       },
-      "version": "v5.6",
+      "version": "v5.7",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v5.7",
+          "summary": "Credits: the people behind the terms the book explains are named where each term is explained (gaslighting from Hamilton's Gas Light, confirmation bias and Wason, halo effect and Thorndike, love bombing and Singer, flying monkeys and Oz, coercive control and Stark), on 8 A to Z entries, and in a new 'Terms and who coined them' list in How to use this book, with matching Sources. Kahneman and Klein (2009) now tied to its claim in the gut-sensor chapter. 'It won't track you' now names the anonymous Cloudflare counter; a corrections email added. 12 paragraphs over 90 words split (the 7 Dec edits had left 11). credit-scan.py now scans every Weighing page. Built and checked (fast pipeline); browser checks not run (no Chromium in this session). NOT yet deployed."
+        },
         {
           "date": "2026-12-06",
           "version": "v5.6",

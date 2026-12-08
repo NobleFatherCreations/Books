@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-next="/scale/when-you-both-say-victim">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -25,184 +25,605 @@
 <meta name="twitter:image:alt" content="The Weighing by Shae Stovell, free to read">
 <link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
 <link rel="sitemap" type="application/xml" href="/scale/sitemap.xml">
-<meta name="theme-color" content="#E9DEC6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1B1714" media="(prefers-color-scheme: dark)">
-<link rel="preload" href="/scale/f/ultra-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/scale/f/crimson-pro-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="prefetch" href="/scale/when-you-both-say-victim">
-<script>(function(){
-var d=document.documentElement,q=new URLSearchParams(location.search);
-d.className+=' js';
-['theme','size','space','contrast'].forEach(function(k){var v=q.get(k);if(v)d.setAttribute('data-'+k,v)});
-if(q.has('steps'))d.className+=' steps';
-if(q.has('discreet')){d.setAttribute('data-discreet','');document.title='Notes'}
-var t=d.getAttribute('data-theme');
-if(t){document.querySelectorAll('meta[name=theme-color]').forEach(function(m){m.removeAttribute('media');m.content=t=='night'?'#1B1714':'#E9DEC6'})}
-})();</script>
-<script>(function(){
-var d=document.documentElement;
-var nx=d.getAttribute('data-next');
-if(nx&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
-addEventListener('pageswap',function(e){try{d.classList.remove('vt-back');var a=e.activation;if(e.viewTransition&&a&&a.entry&&new URL(a.entry.url).pathname===nx)d.classList.add('vt-fwd')}catch(x){}});
-addEventListener('pagereveal',function(e){try{var a=navigation.activation;if(e.viewTransition&&a&&a.navigationType==='traverse'&&a.from&&new URL(a.from.url).pathname===nx){d.classList.add('vt-back');e.viewTransition.finished.then(function(){d.classList.remove('vt-back')},function(){d.classList.remove('vt-back')})}}catch(x){}})}
-})();</script>
+<meta name="theme-color" content="#111214">
+<link rel="preload" href="/scale/f/publicsans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/scale/f/bricolage-500-800.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className+=' js'</script>
+<style>@font-face{font-family:'Public Sans';font-weight:100 900;font-style:normal;font-display:swap;src:url(/scale/f/publicsans-var.woff2) format('woff2')}@font-face{font-family:'Public Sans';font-weight:100 900;font-style:italic;font-display:swap;src:url(/scale/f/publicsans-italic-var.woff2) format('woff2')}@font-face{font-family:'Bricolage';font-weight:500 800;font-style:normal;font-display:swap;src:url(/scale/f/bricolage-500-800.woff2) format('woff2')}@font-face{font-family:'PS-fallback';src:local('Arial'),local('Helvetica'),local('Liberation Sans');size-adjust:104%;ascent-override:95%;descent-override:24%}@font-face{font-family:'BG-fallback';src:local('Arial Black'),local('Arial Bold'),local('Liberation Sans Bold');size-adjust:92%;ascent-override:100%;descent-override:26%}
+:root{color-scheme:dark;--night:#110e19;--panel:#1a1527;--panel2:#221c33;--fg:#efe9f4;--fg2:#bdb3cc;--line:#2f2842;
+--disp:'Fraunces',Georgia,serif;--body:'Fraunces',Georgia,serif;--sans:var(--body)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--night);color:var(--fg);font:400 1.15rem/1.68 var(--body);text-rendering:optimizeLegibility}
+a{color:var(--acc);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:12px 16px;z-index:10000}.skip:focus{left:8px;top:8px}
+.bar{position:sticky;top:0;z-index:9000;display:flex;align-items:center;gap:6px;padding:6px 88px 6px 12px;min-height:60px;
+background:rgba(17,14,25,.94);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line);font-family:var(--sans)}
+.bar .home{font:400 1.2rem/1 var(--disp);color:var(--fg);text-decoration:none;margin-right:auto;padding:12px 4px;white-space:nowrap}
+.bar a.b,.bar button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 12px;border-radius:8px;
+border:1px solid var(--line);background:transparent;color:var(--fg);font:600 .95rem/1 var(--sans);text-decoration:none;cursor:pointer}
+.bar .leave{background:#7a2730;border-color:#a33a45;color:#fff;min-width:84px}
+.bar .leave:hover{background:#962f3a}
+.nf-seal{top:8px!important;bottom:auto!important;right:10px!important;width:46px!important;height:46px!important;font-size:15px!important}
+.sky{background:linear-gradient(180deg,var(--s1),var(--s2));position:relative;padding:28px 16px 64px;overflow:hidden}
+.sky::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--acc),transparent);opacity:.7}
+.sky::before{content:"";position:absolute;left:50%;bottom:-48px;width:calc(360px + var(--dawn) * 900px);max-width:180vw;height:96px;transform:translateX(-50%);
+background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 45%,transparent),transparent);opacity:calc(.3 + var(--dawn) * .6);pointer-events:none}
+.sky .in,.wrap{max-width:44rem;margin:0 auto;position:relative}
+.loc{font:italic 400 .98rem/1.4 var(--sans);color:#f5ecef;margin:0 0 12px}
+.loc a{color:inherit;display:inline-block;padding:13px 0;margin:-13px 0}
+h1{font:400 clamp(2.1rem,1.5rem + 3vw,3.1rem)/1.1 var(--disp);margin:0 0 12px;color:#fff;text-wrap:balance}
+.q{font-style:italic;color:#f1e9ee;margin:0;font-size:1.15rem;max-width:36rem}
+main{padding:0 16px 64px}
+.short{max-width:44rem;margin:-18px auto 32px;position:relative;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--acc);
+border-radius:12px;padding:16px 20px}
+.short .lab{font:700 .78rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
+.short p{margin:0;font-size:1.2rem;line-height:1.6}
+article{max-width:44rem;margin:0 auto}
+article h2{font:400 1.65rem/1.25 var(--disp);margin:2.2em 0 .5em;color:#fff;text-wrap:balance;scroll-margin-top:76px}
+article h3{font:700 1.15rem/1.3 var(--body);margin:1.6em 0 .4em}
+article p,article li{max-width:66ch}
+article p{margin:0 0 1em}
+article ul,article ol{padding-left:1.3em;margin:0 0 1.2em}article li{margin:.35em 0}
+ul.checks{list-style:none;padding:0}ul.checks li{margin:0;border-bottom:1px solid var(--line)}
+blockquote{margin:1.6em 0;padding:0}
+blockquote.pull{border-left:3px solid var(--acc);padding:4px 0 4px 20px;font:italic 400 1.3rem/1.5 var(--body);color:#fff}
+blockquote.pull p{margin:0 0 .5em}
+blockquote.say{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+blockquote.say p{margin:.3em 0}blockquote.say strong{color:var(--acc);font-family:var(--sans);font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+.tbl{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font:700 .85rem/1.3 var(--sans);letter-spacing:.03em;color:var(--fg2);background:var(--panel)}
+details.sources{max-width:44rem;margin:2.5em auto 0;border-top:1px solid var(--line);padding-top:12px;font-size:1rem}
+details.sources summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 1rem/1 var(--sans);color:var(--fg2)}
+details.sources ul{color:var(--fg2);padding-left:1.2em}details.sources li{margin:.4em 0}
+.next{max-width:44rem;margin:40px auto 0}
+.next h2{font:700 .8rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--fg2);margin:0 0 12px}
+.next ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.next a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--fg);background:var(--panel)}
+.next a small{display:block;color:var(--fg2);font:600 .78rem/1.3 var(--sans);letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.next a:hover{border-color:var(--acc)}
+.byline{max-width:44rem;margin:32px auto 8px;font-size:.88rem;color:var(--fg2)}
+.notice{max-width:44rem;margin:-16px auto 28px;font-size:.92rem;color:var(--fg2)}
+footer{border-top:1px solid var(--line);padding:28px 16px 96px;font-size:.95rem;color:var(--fg2)}
+footer .wrap p{margin:0 0 10px}footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}footer nav a{display:inline-flex;min-height:44px;align-items:center}
+/* home */
+.cover{display:flex;flex-direction:column;align-items:center;text-align:center;padding:36px 16px 44px}
+.cover img{width:min(44vw,200px);height:auto;border-radius:4px;box-shadow:0 22px 50px rgba(0,0,0,.45);margin:0 0 24px}
+.cover .q{margin:0 auto}
+.safe{position:relative;max-width:44rem;margin:-14px auto 28px;background:#2a1520;border:1px solid #6d2a36;border-radius:12px;padding:14px 18px;font-size:1.02rem}
+.safe a{color:#ffd6c8;font-weight:700}
+.sec{max-width:44rem;margin:0 auto 44px}
+.sec>h2{font:400 1.8rem/1.2 var(--disp);color:#fff;margin:0 0 6px}
+.sec>p.lede{color:var(--fg2);margin:0 0 18px}
+.where{display:grid;grid-template-columns:1fr;gap:10px;list-style:none;margin:0;padding:0}
+@media (min-width:620px){.where{grid-template-columns:1fr 1fr}}
+.where a{display:flex;align-items:center;min-height:56px;padding:12px 16px;border-radius:12px;background:var(--panel);border:1px solid var(--line);
+color:var(--fg);text-decoration:none;font:600 1.05rem/1.3 var(--sans)}
+@media (hover:hover) and (pointer:fine){.where a:hover{border-color:var(--acc)}}
+details.more{margin-top:10px}details.more summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600;color:var(--acc)}details.more summary::before{content:"▸";margin-right:10px;transition:transform .2s var(--ease-out)}details.more[open] summary::before{transform:rotate(90deg)}details.more .where{margin-top:8px}
+form.find{display:flex;gap:8px}form.find input{flex:1;min-width:0;min-height:48px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:#0c0a13;color:var(--fg);font:1.05rem var(--sans)}
+form.find button{min-height:48px;padding:0 18px;border-radius:8px;border:0;background:var(--acc);color:#1a1020;font:700 1rem var(--sans);cursor:pointer}
+.path{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+.path::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,#3a2346,#a27d76)}
+.path>li{position:relative;margin:0 0 26px}
+.path>li::before{content:"";position:absolute;left:-24px;top:10px;width:14px;height:14px;border-radius:50%;background:var(--pa);box-shadow:0 0 0 4px var(--night)}
+.path h3{font:400 1.4rem/1.25 var(--disp);margin:0 0 2px;color:#fff}.path h3 small{display:block;font:700 .75rem/1.4 var(--sans);letter-spacing:.08em;color:var(--pa)}
+.path ol{list-style:none;margin:8px 0 0;padding:0}.path ol li{border-top:1px solid var(--line)}
+.path ol a{display:block;padding:10px 0;text-decoration:none;color:var(--fg)}.path ol a span{color:var(--fg2);font-size:.95rem;display:block}
+.path ol a b{font-weight:600}
+.results{list-style:none;padding:0;margin:20px 0 0}.results li{border-top:1px solid var(--line)}.results a{display:block;padding:12px 0;text-decoration:none;color:var(--fg)}
+.results a span{display:block;color:var(--fg2);font-size:.95rem}
+@media (max-width:420px){body{font-size:1.1rem}.bar .home{font-size:1.05rem}.bar a.b{padding:0 9px}}
+details.sources summary::before{content:"▸";display:inline-block;margin-right:10px;transition:transform .2s var(--ease-out)}details.sources[open] summary::before{transform:rotate(90deg)}
+:root{--ease-out:cubic-bezier(.23,1,.32,1)}
+a,.bar a.b,.bar button,.where a,.next a,.find button{transition:color .2s ease,background-color .2s ease,border-color .2s ease,transform .16s var(--ease-out)}
+.bar a.b:active,.bar button:not(.leave):active,.where a:active,.next a:active,.find button:active{transform:scale(.97)}
+.callnow{list-style:none;margin:16px 0 24px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.callnow a{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 14px;border-radius:12px;background:#7a2730;border:1px solid #a33a45;color:#fff;text-decoration:none;font-size:.95rem;line-height:1.25}.callnow b{font-size:1.5rem}
+a.tel{white-space:nowrap;font-weight:700;display:inline-block;padding:6px 2px;margin:-6px 0}
+@media (prefers-reduced-motion:reduce){*{transition-property:color,background-color,border-color!important}}
+@media print{.sky::before{display:none}.notice,.byline,th,td,.lede{color:#333!important}article a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em}.bar,.nf-seal,#nf-chrome,.next,footer nav,.skip{display:none!important}body{background:#fff;color:#000}.sky{background:none;color:#000}h1,.q,article h2,.loc{color:#000}a{color:#000}.short,blockquote.say{background:#fff;border-color:#999}}
+
+/* v6: the hour on every page (sky band, horizon rules, accent edges) */
+.bar{border-bottom-color:transparent}
+.bar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;pointer-events:none;background:linear-gradient(90deg,var(--s1),var(--s2) 22%,var(--acc) 50%,var(--s2) 78%,var(--s1))}
+.sky{background:linear-gradient(180deg,var(--s1) 0%,var(--s2) 78%,color-mix(in srgb,var(--s2) 78%,var(--acc)) 100%)}
+article>h2::before,.blk-sheet>h2::before{content:"";display:block;height:1px;margin:0 0 1.1em;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--acc) 80%,transparent) 50%,transparent)}
+.blk-sheet>h2:first-of-type::before{display:none}
+article .blk{margin:2.5rem 0;position:relative}
+article .blk h2{font:400 1.45rem/1.25 var(--disp);color:#fff;margin:0 0 .5em;scroll-margin-top:76px}
+article .blk>:last-child{margin-bottom:0}
+.blk-action::before,.blk-scene::before,.blk-sheet::before{display:block;font-family:var(--sans);font-size:1rem;line-height:1.2;font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:700;margin:0 0 10px}
+/* action: an index card with a hand-drawn circle */
+article .blk-action{background-color:#2a2232;border-top:3px solid var(--acc);border-radius:4px 4px 12px 12px;padding:18px 20px 20px;
+box-shadow:0 18px 32px -18px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.04)}
+.blk-action::before{content:"One small step";color:var(--acc)}
+article .blk-action h2{position:relative;padding-left:42px}
+article .blk-action h2::before{content:"";position:absolute;left:2px;top:.1em;width:26px;height:26px;border:2px solid var(--acc);
+border-radius:54% 44% 57% 43% / 46% 56% 44% 54%;transform:rotate(-9deg);box-shadow:1px 1px 0 0 color-mix(in srgb,var(--acc) 35%,transparent)}
+article .blk-action p{color:#f3edf6;background:linear-gradient(180deg,transparent calc(1lh - 5px),rgba(239,233,244,.11) calc(1lh - 5px),rgba(239,233,244,.11) calc(1lh - 4px),transparent calc(1lh - 4px)) 0 0/100% 1lh repeat-y}
+/* decoder: two voices as chat bubbles, Copy on the reply */
+article .blk-decoder{background:#1c1727;border:1px solid color-mix(in srgb,var(--acc) 30%,#2c2539);border-radius:20px;padding:16px 14px}
+.dv-p{display:flex;flex-direction:column;gap:12px}
+article .dv{margin:0;max-width:none}
+.dv-l,.dv-t{display:block}
+.dv-say{align-self:flex-start;max-width:90%;background:#2e2839;border-radius:20px 20px 20px 6px;padding:12px 16px}
+.dv-why{align-self:stretch;color:var(--fg2);font-style:italic;padding:0 10px 0 14px;border-left:2px solid #3b3349;margin:2px 8px!important}
+.dv-why a{color:var(--acc)}
+.dv-reply{align-self:flex-end;max-width:90%;display:flex;flex-direction:column;background:var(--acc);color:#1c1322;border-radius:20px 20px 6px 20px;padding:12px 16px 10px}
+.dv-l{font-family:var(--sans);font-size:1rem;line-height:1.3;font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:700;color:var(--fg2);margin:0 0 2px}
+.dv-reply .dv-l{color:#4a2733}
+.dv-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 4px}.dv-h .dv-l{margin:0}
+.dv-copy{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;cursor:pointer;font:600 1rem/1 var(--sans);
+flex:none;padding:0 16px;border-radius:999px;border:1px solid rgba(28,19,34,.45);background:rgba(28,19,34,.07);color:#1c1322}
+.dv-copy::before{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20width%3D%2714%27%20height%3D%2714%27%20x%3D%278%27%20y%3D%278%27%20rx%3D%272%27%20ry%3D%272%27%2F%3E%3Cpath%20d%3D%27M4%2016c-1.1%200-2-.9-2-2V4c0-1.1.9-2%202-2h10c1.1%200%202%20.9%202%202%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20width%3D%2714%27%20height%3D%2714%27%20x%3D%278%27%20y%3D%278%27%20rx%3D%272%27%20ry%3D%272%27%2F%3E%3Cpath%20d%3D%27M4%2016c-1.1%200-2-.9-2-2V4c0-1.1.9-2%202-2h10c1.1%200%202%20.9%202%202%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;}
+.dv-copy:hover{background:rgba(28,19,34,.16)}
+.dv-copy:focus-visible{outline-color:#1c1322}
+/* honest: recessed, private, a small lamp */
+article .blk-honest{background:radial-gradient(110% 70% at 100% 0%,color-mix(in srgb,var(--acc) 15%,transparent),transparent 62%),#0b0911;
+border-radius:20px;padding:22px 20px;box-shadow:inset 0 4px 14px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,255,255,.035)}
+.blk-honest::before{content:"";position:absolute;right:18px;top:20px;width:26px;height:26px;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%2012v6%27%2F%3E%3Cpath%20d%3D%27M4.077%2010.615A1%201%200%200%200%205%2012h14a1%201%200%200%200%20.923-1.385l-3.077-7.384A2%202%200%200%200%2015%202H9a2%202%200%200%200-1.846%201.23Z%27%2F%3E%3Cpath%20d%3D%27M8%2020a2%202%200%200%201%202-2h4a2%202%200%200%201%202%202v1a1%201%200%200%201-1%201H9a1%201%200%200%201-1-1z%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%2012v6%27%2F%3E%3Cpath%20d%3D%27M4.077%2010.615A1%201%200%200%200%205%2012h14a1%201%200%200%200%20.923-1.385l-3.077-7.384A2%202%200%200%200%2015%202H9a2%202%200%200%200-1.846%201.23Z%27%2F%3E%3Cpath%20d%3D%27M8%2020a2%202%200%200%201%202-2h4a2%202%200%200%201%202%202v1a1%201%200%200%201-1%201H9a1%201%200%200%201-1-1z%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;}
+article .blk-honest h2{padding-right:40px}
+article .blk-honest p:first-of-type{color:var(--fg2)}
+/* scene: a softer paper tone, in italics */
+article .blk-scene{background:#251f2e;border:1px solid #362e43;border-left:3px solid color-mix(in srgb,var(--acc) 55%,#362e43);border-radius:4px 16px 16px 16px;padding:18px 20px 20px}
+.blk-scene::before{content:"A made-up story";color:#d8cde4}
+article .blk-scene p{font-style:italic;color:#e9e2f0}
+article .blk-scene p:first-of-type{color:var(--fg2)}
+/* bridge: a signpost */
+article .blk-bridge{border-top:1px dashed #3d3550;border-bottom:1px dashed #3d3550;padding:16px 0 16px 46px}
+.blk-bridge::before{content:"";position:absolute;left:4px;top:18px;width:28px;height:28px;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%2013v8%27%2F%3E%3Cpath%20d%3D%27M12%203v3%27%2F%3E%3Cpath%20d%3D%27M2.354%2010.354a1.207%201.207%200%200%201%200-1.708l2.06-2.06A2%202%200%200%201%205.828%206h12.344a2%202%200%200%201%201.414.586l2.06%202.06a1.207%201.207%200%200%201%200%201.708l-2.06%202.06a2%202%200%200%201-1.414.586H5.828a2%202%200%200%201-1.414-.586z%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%2013v8%27%2F%3E%3Cpath%20d%3D%27M12%203v3%27%2F%3E%3Cpath%20d%3D%27M2.354%2010.354a1.207%201.207%200%200%201%200-1.708l2.06-2.06A2%202%200%200%201%205.828%206h12.344a2%202%200%200%201%201.414.586l2.06%202.06a1.207%201.207%200%200%201%200%201.708l-2.06%202.06a2%202%200%200%201-1.414.586H5.828a2%202%200%200%201-1.414-.586z%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;}
+article .blk-bridge a{font-size:1.12em;font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:700;white-space:nowrap}
+article .blk-bridge a::after{content:"";display:inline-block;width:18px;height:18px;margin-left:6px;vertical-align:-3px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M5%2012h14%27%2F%3E%3Cpath%20d%3D%27m12%205%207%207-7%207%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M5%2012h14%27%2F%3E%3Cpath%20d%3D%27m12%205%207%207-7%207%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;}
+/* sheet: cut along the dashes */
+article .blk-sheet{border:2px dashed color-mix(in srgb,var(--fg2) 55%,transparent);border-radius:8px;padding:18px 18px 12px;background:#16121e}
+.blk-sheet::before{content:"Printable sheet";color:var(--fg2);padding-left:30px;min-height:22px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27%23bdb3cc%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M6%2018H4a2%202%200%200%201-2-2v-5a2%202%200%200%201%202-2h16a2%202%200%200%201%202%202v5a2%202%200%200%201-2%202h-2%27%2F%3E%3Cpath%20d%3D%27M6%209V3a1%201%200%200%201%201-1h10a1%201%200%200%201%201%201v6%27%2F%3E%3Crect%20x%3D%276%27%20y%3D%2714%27%20width%3D%2712%27%20height%3D%278%27%20rx%3D%271%27%2F%3E%3C%2Fsvg%3E") left center/22px no-repeat}
+.blk-sheet::after{content:"";position:absolute;right:28px;top:-14px;width:28px;height:26px;background:var(--night) url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27%23bdb3cc%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Ccircle%20cx%3D%276%27%20cy%3D%276%27%20r%3D%273%27%2F%3E%3Cpath%20d%3D%27M8.12%208.12%2012%2012%27%2F%3E%3Cpath%20d%3D%27M20%204%208.12%2015.88%27%2F%3E%3Ccircle%20cx%3D%276%27%20cy%3D%2718%27%20r%3D%273%27%2F%3E%3Cpath%20d%3D%27M14.8%2014.8%2020%2020%27%2F%3E%3C%2Fsvg%3E") center/22px no-repeat}
+article .blk-sheet h2{font-size:1.3rem;margin:1.3em 0 .3em}
+article .blk-sheet h2:first-of-type{margin-top:.2em}
+article .blk-sheet ul.checks li{border-bottom-color:#2d2639}
+/* checklists: real checkboxes, ticks live in memory only (nothing stored, reset on reload) */
+ul.checks label{display:flex;align-items:flex-start;gap:12px;min-height:44px;padding:10px 0;cursor:pointer}
+ul.checks input{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;margin:.2em 0 0;border:2px solid var(--acc);border-radius:5px;background:transparent;cursor:pointer;display:grid;place-content:center}
+ul.checks input:checked{background:var(--acc) url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27%231c1322%27%20stroke-width%3D%271.75%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M20%206%209%2017l-5-5%27%2F%3E%3C%2Fsvg%3E") center/16px no-repeat}
+/* shell */
+[hidden]{display:none!important}
+html:not(.js) [data-js]{display:none!important}
+button{font-family:var(--sans)}
+details:not([open])>:not(summary){display:none}
+/* compact chapter header: byline on one line where it fits, then one row of controls (44px tall) */
+.by{font-size:.9rem;line-height:1.45;color:#f1e9ee;margin:10px 0 0}
+.sky:has(.hrow){padding-bottom:44px}
+.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0}.hrow .tools,.hrow .otp{margin:0}.otp[open]{flex-basis:100%;order:2}.by a{color:#fff;display:inline-block;padding:10px 0;margin:-10px 0}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:12px 0 0}
+.mode{display:inline-flex;padding:3px;border-radius:999px;background:rgba(10,8,16,.55);border:1px solid rgba(255,255,255,.14)}
+.mode button,.disc{min-height:44px;padding:0 14px;border-radius:999px;border:0;background:none;color:#f1e9ee;font:600 1rem/1 var(--sans);cursor:pointer}
+.mode button[aria-pressed=true]{background:var(--acc);color:#1c1322}
+.disc{border:1px solid rgba(255,255,255,.22);background:rgba(10,8,16,.4)}.disc[aria-pressed=true]{background:#f1e9ee;color:#1c1322}
+.otp{margin:12px 0 0;background:rgba(10,8,16,.55);border:1px solid rgba(255,255,255,.14);border-radius:12px;font-size:1rem}
+.otp summary{cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:600;color:#fff}
+.otp summary::before{content:"▸";margin-right:10px;transition:transform .2s var(--ease-out)}.otp[open] summary::before{transform:rotate(90deg)}
+.otp ol{margin:0;padding:0 14px 8px;list-style:none}.otp a{display:block;padding:10px 0;color:#f1e9ee;border-top:1px solid rgba(255,255,255,.1);text-decoration:none}
+.prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:9600;pointer-events:none}.prog i{display:block;height:100%;background:var(--acc);transform:scaleX(0);transform-origin:0 50%}
+.end{max-width:44rem;margin:40px auto 0;padding-top:20px;border-top:1px solid var(--line);font-size:1rem;color:var(--fg2)}
+.end p{margin:0 0 8px}.end a{display:inline-block;padding:10px 0;margin:-10px 0}
+.share button{min-height:44px;padding:0 4px;border:0;background:none;color:var(--acc);font:600 1rem/1 var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+footer .disc{color:var(--fg2);margin-top:8px}
+.rail,.dock .leave{font-family:var(--sans)}
+.rail{display:none}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:8999;display:grid;grid-template-columns:auto auto 1fr;align-items:end;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));
+background:var(--night);border-top:1px solid var(--line)}
+.dock a,.dock button{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);
+color:var(--fg);font:600 .95rem/1.1 var(--sans);white-space:nowrap;text-decoration:none;text-align:center;cursor:pointer}
+.dock button[aria-pressed=true]{background:var(--acc);color:#1c1322;border-color:var(--acc)}
+.dock [data-mode-toggle]{min-width:8.4em}.dock .leave{min-height:56px;background:#7a2730;border-color:#a33a45;color:#fff;font-size:1.1rem}
+body:has(.dock) footer{padding-bottom:120px}
+@media (max-width:1099px){.tools .mode{display:none}}
+@media (min-width:1100px){.dock{display:none}.otp{display:none}
+.rail{display:flex;flex-direction:column;gap:6px;position:fixed;z-index:50;top:84px;right:calc(50% + 22rem + 24px);width:min(240px,calc(50vw - 22rem - 40px));max-height:calc(100vh - 100px);overflow:auto;
+padding:14px;background:rgba(17,14,25,.94);border:1px solid var(--line);border-radius:14px;font-size:.95rem;line-height:1.35}
+.rail p{margin:0}.rail .r-loc a{color:var(--acc);display:inline;padding:0;margin:0}.rail .r-t{font:400 1.2rem/1.2 var(--disp);color:#fff;margin:4px 0 6px}
+.rail ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.rail ol a{display:block;padding:9px 0;color:var(--fg2);text-decoration:none;border-bottom:1px solid var(--line)}
+.rail ol a:hover{color:#fff}
+.rail .leave{position:sticky;bottom:0;flex:none;box-shadow:0 -12px 12px rgba(17,14,25,.94);margin-top:10px;min-height:52px;border-radius:12px;background:#7a2730;border:1px solid #a33a45;color:#fff;font:600 1.1rem/1 var(--sans);cursor:pointer}}
+/* Just the steps: keep the short answer, the step, the decoder, safety links, lists and tables */
+.steps article>:not(.blk-action):not(.blk-decoder):not(ul):not(ol):not(.tbl):not(h2:has(+ul,+ol,+.tbl)):not(p:has(a.tel,a[href$="/if-youre-not-safe-right-now"],a[href$="/find-help"],a[href$="/when-its-more-than-aftermath"])),
+.steps details.sources{display:none}
+@media print{@page{margin:14mm}html{background:#fff;color-scheme:light}.sky{background:none!important;padding-bottom:16px}.sky .loc,.sky .q,.by{color:#000!important}footer,.end,.end a{color:#333!important}.short{margin-top:8px}.prog,.rail,.dock,.tools,.otp,.share,.dv-copy,.bar::after,footer .disc{display:none!important}
+article>h2::before{background:#999}article .blk-sheet{border-color:#000;background:none;break-before:page;break-after:page}.blk-sheet::after{background-color:#fff}
+.blk-sheet::before{color:#000}article .blk-sheet ul.checks li{border-bottom-color:#999;break-inside:avoid}
+ul.checks input{background:none!important;border-color:#000!important}
+article .blk-action,article .blk-scene,article .blk-honest,article .blk-decoder{background:none;box-shadow:none;border:1px solid #999;break-inside:avoid}
+.dv-say,.dv-reply{background:#eee;color:#000}.dv-l,.dv-why,article .blk p,article .blk h2,.by,.by a{color:#000!important}}
+article .blk-warn{border:1.5px solid var(--accent,#ffd23f);border-radius:12px;padding:14px 18px;background:rgba(255,210,63,.07)}article .blk-warn.blk-danger{border-color:#e0605a;background:rgba(224,96,90,.10)}article .blk-warn .blk-k{font-weight:700;margin-top:0}article .blk-warn p:last-child{margin-bottom:0}.aboutauthor{max-width:44rem;margin:2.2em auto 0;padding-top:12px;border-top:1px solid var(--line)}.aboutauthor h2{margin-top:0}.results li.nomatch{display:block}.results li.nomatch a{display:inline;padding:0;font:inherit;min-height:0}.sfn{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}article .blk-bridge a{white-space:normal}article .blk-sheet p,article .blk-sheet li{overflow-wrap:anywhere}
+/* ===== The Weighing v5.1, look B "Plain Speech" (S-44 gov-grade clarity + S-46 big-sans), owner pick 2026-11-24 ===== */
+html:root{--night:#111214;--panel:#1b1c1f;--panel2:#222327;--fg:#f4f4f2;--fg2:#b8b8b2;--line:#34363a;--acc:#ffd23f;
+--disp:'Bricolage','BG-fallback',system-ui,sans-serif;--body:'Public Sans','PS-fallback',system-ui,sans-serif;--sans:var(--body)}
+html{scroll-padding-top:72px;scroll-padding-bottom:104px}
+body{font:400 1.14rem/1.62 var(--body)}
+a{color:var(--fg);text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px}a:hover{color:var(--acc)}
+.bar{background:rgba(17,18,20,.95)}
+.bar .home{font:800 1.15rem/1 var(--disp);letter-spacing:-.02em}
+.sky{background:var(--night)!important}.sky::before{display:none}
+.sky::after{background:var(--line);opacity:1}
+.loc{font:700 .8rem/1.4 var(--body)!important;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)!important}
+.loc a{text-decoration-color:transparent}
+h1{font:800 clamp(2.6rem,1.6rem + 6vw,5rem)/.98 var(--disp)!important;letter-spacing:-.03em}
+.q{font-style:normal;font-size:1.2rem;color:var(--fg2)}
+article h2,.sec>h2{font:800 clamp(1.6rem,1.1rem + 2.6vw,2.3rem)/1.05 var(--disp)!important;letter-spacing:-.025em}
+.path h3{font:800 1.5rem/1.1 var(--disp)}
+.short{background:var(--panel);border:0;border-left:6px solid var(--acc);border-radius:0}
+.short .lab{color:var(--acc)}
+.short p{font-size:1.22rem}
+/* the signature move: the gradient as a ramp */
+article .blk-gradient ul{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+article .blk-gradient li{position:relative;margin:0;padding:44px 2px 0;font:700 .7rem/1.2 var(--body);text-align:center}
+article .blk-gradient li::before{content:"";position:absolute;top:0;left:0;right:0;height:34px;background:var(--acc);opacity:calc(.18 + var(--i,0) * .137)}
+article .blk-gradient li:nth-child(2){--i:1}article .blk-gradient li:nth-child(3){--i:2}article .blk-gradient li:nth-child(4){--i:3}
+article .blk-gradient li:nth-child(5){--i:4}article .blk-gradient li:nth-child(6){--i:5}article .blk-gradient li:nth-child(7){--i:6}
+@media (max-width:560px){article .blk-gradient ul{grid-template-columns:1fr}
+ article .blk-gradient li{padding:12px 14px 12px 64px;text-align:left;font-size:1rem}
+ article .blk-gradient li::before{right:auto;width:48px;height:100%}}
+@media print{article .blk-gradient li::before{background:#000}}
+/* retention: tool card (8 core chapters) and self-check */
+article .blk-tool{background:var(--acc);color:#111;border:0;border-radius:0;padding:22px}
+article .blk-tool .blk-k{font:800 1.6rem/1.05 var(--disp);letter-spacing:-.02em;color:#111;margin:0 0 8px;text-transform:none}
+article .blk-tool p{color:#111;margin:0}article .blk-tool .when{display:block;font-weight:500}
+article .blk-tool .ask{font-weight:800;font-size:1.15rem;margin-top:10px}
+article .blk-tool::before{display:none}
+article .blk-ask{background:none;border:2px solid var(--fg);border-radius:0;padding:14px 18px}
+article .blk-ask p{margin:0}article .blk-ask .ask{font-weight:800}
+article .blk-scene{background:var(--panel);border:0;border-radius:0}
+/* recall quizzes in batches of four (script) */
+ul.sort{list-style:none;padding-left:0}
+.sort li.batch-hidden{display:none}
+.sort-more{margin:8px 0 0;min-height:44px;padding:0 18px;border:0;border-radius:0;background:var(--acc);color:#111;font:800 1rem/1 var(--body);cursor:pointer}
+/* contents: movement cards (script wraps each movement in <details>) */
+.path>li>details{border-top:2px solid var(--fg);padding:18px 0}
+.path>li>details>summary{display:grid;grid-template-columns:1fr auto;gap:6px;cursor:pointer;list-style:none;font:800 1.6rem/1.05 var(--disp);letter-spacing:-.02em}
+.path>li>details>summary::-webkit-details-marker{display:none}
+.path>li>details>summary small{grid-column:1/-1;color:var(--acc)}
+.path .cnt{font:600 .8rem var(--body);color:var(--fg2);letter-spacing:0;align-self:end}
+/* cover: type first */
+.sky .cover{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.sky .cover h1{order:-2;margin:8px 0 12px!important;text-align:left}
+.sky .cover .q{order:-1;text-align:left;font-size:1.15rem;margin:0 0 24px}
+.sky .cover img{width:min(48vw,220px);height:auto;align-self:flex-end;margin:0;border-left:6px solid var(--acc)}
+form.find button{background:var(--acc);color:#111;border-radius:0}form.find input{border-radius:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.path>li{--pa:var(--acc)!important}
+
+/* ===== design pass 2026-11-30 (words frozen): cover moment, header hides on scroll, kit cards, find-help action ===== */
+.sky .cover{align-items:center;text-align:center}
+.sky .cover h1,.sky .cover .q{text-align:center}
+.sky .cover h1::after{content:"";display:block;height:6px;margin:16px auto 0;width:min(72%,280px);border-radius:3px;
+ background:linear-gradient(90deg,#86b58a 0 14.28%,#b4c46c 0 28.56%,#e0c85a 0 42.84%,#eaa84f 0 57.12%,#e5804a 0 71.4%,#d9574a 0 85.68%,#a52a3a 0)}
+.sky .cover img{width:min(48vw,210px);height:auto;align-self:center;margin:8px 0 0;border-left:0;border-radius:6px;box-shadow:0 24px 48px rgba(0,0,0,.5)}
+.bar{transition:transform .25s ease}body.bar-hide .bar{transform:translateY(-110%)}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+.findhelp{margin:0 0 14px}.findhelp a{display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--acc);color:#111;font:800 1.1rem/1 var(--disp);border-radius:8px;text-decoration:none}
+.findhelp a:hover,.findhelp a:focus-visible{background:#fff;color:#111}
+.kc-grid{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0 26px}
+.kc{margin:0;padding:12px 14px;border:2px solid var(--fg);border-radius:6px;background:var(--panel);display:grid;gap:4px}
+.kc strong{font:800 1.05rem/1.2 var(--disp);letter-spacing:.02em}.kc strong a{text-decoration:none}.kc strong a:hover{color:var(--acc)}
+.kc .when{font-size:.98rem;line-height:1.4;color:var(--fg2)}
+.kc .ask{font-size:1rem;font-weight:600;line-height:1.4;border-top:1px solid var(--line);padding-top:6px;margin-top:2px}
+@media (min-width:760px){.kc-grid{grid-template-columns:repeat(3,1fr)}}
+@media print{.kit-extra{display:none!important}.kc-grid{grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
+ .kc{break-inside:avoid;padding:5px 7px;border-width:1px;border-color:#000;background:#fff;color:#000}.kc strong{font-size:9.5pt}
+ .kc .when,.kc .ask{font-size:8.5pt;line-height:1.3;color:#000;border-color:#999}.kc strong a{color:#000}.findhelp{display:none}}
+@media print{body:has(.kc-grid) :is(.short,.dec,.next,.end,.notice,details.sources,.otp,.by,.share){display:none!important}
+ body:has(.kc-grid) .sky{padding:0!important}body:has(.kc-grid) h1{font-size:20pt!important;margin:0 0 6px!important}
+ body:has(.kc-grid) h2{font-size:12pt!important;margin:8px 0 4px!important}body:has(.kc-grid) h3{font-size:10pt!important;margin:6px 0 3px!important}
+ body:has(.kc-grid) .blk{margin:6px 0!important;padding:6px 8px!important;font-size:8.5pt!important}body:has(.kc-grid) .blk li,body:has(.kc-grid) .blk p{margin:2px 0!important;line-height:1.25!important}
+ body:has(.kc-grid) main{font-size:9pt!important}}
+@media print{@page{margin:10mm}body:has(.kc-grid) .blk-check li,body:has(.kc-grid) .blk-check label{padding:1px 0!important;min-height:0!important;margin:0!important;gap:6px!important;line-height:1.2!important}
+ body:has(.kc-grid) .blk-check input{width:10px!important;height:10px!important;min-width:0!important;margin:0!important}
+ body:has(.kc-grid) .blk-check .blk-k,body:has(.kc-grid) main>p:first-child{display:none!important}body:has(.kc-grid) footer p{font-size:7pt!important;margin:2px 0!important}}
+@media print{body:has(.kc-grid){font-size:10pt!important;line-height:1.3!important}body:has(.kc-grid) .sky .loc,body:has(.kc-grid) .sky .q{display:none!important}
+ body:has(.kc-grid) .kc{padding:4px 6px!important}body:has(.kc-grid) .kc .when,body:has(.kc-grid) .kc .ask{font-size:8pt!important;line-height:1.2!important;margin:0!important;padding-top:2px!important}
+ body:has(.kc-grid) .kc-grid{gap:5px!important}body:has(.kc-grid) .blk-check li{font-size:8.5pt!important}}
+@media print{body:has(.kc-grid) .blk-check ul{columns:2;column-gap:14px}body:has(.kc-grid) .blk-check li{break-inside:avoid}}
+@media print{body:has(.kc-grid) footer,body:has(.kc-grid) footer .wrap{padding:2px 0!important;margin:0!important}body:has(.kc-grid) main{padding-bottom:0!important}body:has(.kc-grid) .sky{margin:0!important}
+ body:has(.kc-grid) h2{margin:5px 0 2px!important}body:has(.kc-grid) h1{font-size:18pt!important}}
+
+/* ===== critic fixes 2026-11-30 ===== */
+/* the shared catalogue seal: no idle pulse on this book, and it leaves with the header so it never sits on the text */
+.nf-seal{animation:none!important}
+.nf-seal{transition:transform .25s ease,opacity .2s ease}body.bar-hide .nf-seal{transform:translateY(-150%)!important;opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.nf-seal{transition:none}}
+/* header on phones: smaller wordmark and padding so Search, Help and Leave never touch it */
+@media (max-width:440px){.bar{gap:4px;padding:6px 66px 6px 8px}.bar .home{font-size:.95rem;padding:12px 2px}.bar a.b,.bar button{padding:0 7px;font-size:.88rem;min-width:44px}.bar .leave{min-width:68px}}
+/* safety = red: the badge matches the danger boxes and Leave; yellow stays for emphasis */
+.safe-tag{border-color:#e0605a;color:#ffd6d0}.safe-tag svg{color:#e0605a}.safe-tag:hover,.safe-tag:focus-visible{background:#e0605a;color:#fff}.safe-tag:hover svg,.safe-tag:focus-visible svg{color:#fff}
+/* find help: sits in the text column, never over the side rail; and lives in the dock on the crisis page */
+.findhelp{max-width:44rem;margin-left:auto;margin-right:auto}
+.dock a.dock-help{background:var(--acc);color:#111;border-color:var(--acc);font-weight:800;min-width:8.4em}
+/* the signature ramp is one accent in seven steps (same on the cover, the kit and the gradient chapter), never below 3:1 on the ground */
+.sky .cover h1::after{background:linear-gradient(90deg,#7a5f1a 0 14.28%,#917220 0 28.56%,#a98626 0 42.84%,#c19a2c 0 57.12%,#d9ae34 0 71.4%,#f0c23b 0 85.68%,#ffd23f 0)}
+body:has(.kc-grid) .sky h1::after{content:"";display:block;height:6px;margin:14px 0 0;width:min(72%,280px);border-radius:3px;background:linear-gradient(90deg,#7a5f1a 0 14.28%,#917220 0 28.56%,#a98626 0 42.84%,#c19a2c 0 57.12%,#d9ae34 0 71.4%,#f0c23b 0 85.68%,#ffd23f 0)}
+article .blk-gradient li::before{opacity:calc(.5 + var(--i,0) * .083)}
+@media (max-width:560px){article .blk-gradient ul::before{content:"";display:block;grid-column:1;height:18px;border-radius:3px;margin-bottom:10px;background:linear-gradient(90deg,#7a5f1a 0 14.28%,#917220 0 28.56%,#a98626 0 42.84%,#c19a2c 0 57.12%,#d9ae34 0 71.4%,#f0c23b 0 85.68%,#ffd23f 0)}}
+/* cover: a way in above the fold */
+.cover .cta{margin:18px 0 6px}.cover .cta a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--acc);color:#111;font:800 1.1rem/1 var(--disp);border-radius:8px;text-decoration:none}
+.cover .cta a:hover,.cover .cta a:focus-visible{background:#fff}
+.sky .cover img{width:min(40vw,170px)}
+/* labels that tell you what to do are the most visible text in their box */
+article .blk:not(.blk-tool):not(.blk-warn) .blk-k{font:800 1rem/1.3 var(--body);letter-spacing:0;color:var(--acc);margin:0 0 8px}
+/* tables on phones keep readable columns and scroll sideways */
+.tbl table{min-width:34rem}
+/* print: links black, no dark bands even with background graphics on */
+@media print{html,body{background:#fff!important;color:#000!important}.sky,.sky *{background:#fff!important;color:#000!important}.sky::before,.sky::after{display:none!important}a,a:visited{color:#000!important;text-decoration:underline!important}.kc{background:#fff!important}.nf-seal{display:none!important}}
+/* ===== skills pass 2026-11-30: impeccable detector, better-accessibility, refactoring-ui ===== */
+/* no thick accent edge on a rounded card; the action block keeps a left rule instead */
+article .blk-action{border-top:0;border-left:4px solid var(--acc);border-radius:6px}
+.path>li>details{border-radius:0}
+/* people who ask for more contrast or no transparency get an opaque header and firmer borders */
+@media (prefers-contrast:more){.bar{background:#111214}.kc,.blk-warn,.blk-check,.blk-tool{border-width:2px}.safe-tag{border-width:2px}:root{--fg2:#dcdcd6;--line:#6a6d72}}
+@media (prefers-reduced-transparency:reduce){.bar,.dock{background:#111214;-webkit-backdrop-filter:none;backdrop-filter:none}}
+/* forced colours (Windows high contrast): keep every box, badge, card and the ramp visible with system colours */
+@media (forced-colors:active){.kc,.blk-warn,.blk-check,.blk-tool,.blk-ask,.short,.safe-tag,.findhelp a,.cover .cta a,.bar a.b,.bar button,.dock a,.dock button{border:2px solid CanvasText;forced-color-adjust:none;background:Canvas;color:CanvasText}
+ .findhelp a,.cover .cta a{background:ButtonFace;color:ButtonText}
+ article .blk-gradient li::before{background:Highlight;opacity:1}.sky .cover h1::after,body:has(.kc-grid) .sky h1::after{background:Highlight;forced-color-adjust:none}
+ a:focus-visible,button:focus-visible{outline:3px solid Highlight}}
+/* web-design-guidelines: no double-tap zoom delay on controls, tap highlight chosen on purpose */
+a,button,summary,label,input,select,textarea,[role=button]{touch-action:manipulation}
+html{-webkit-tap-highlight-color:rgba(255,210,63,.18)}
+/* ===== design enhancements 2026-11-30 (words frozen) ===== */
+/* 1. Where you are in the book: six ticks in the dial's yellow ramp, the current movement lit. Used on every chapter and on the contents. */
+.mv{display:flex;gap:4px;margin:12px 0 2px}
+.mv i{display:block;width:30px;height:6px;border-radius:3px;background:#2c2e33}
+.mv i.on{background:#917220}.mv i:nth-child(2).on{background:#a98626}.mv i:nth-child(3).on{background:#c19a2c}.mv i:nth-child(4).on{background:#d9ae34}.mv i:nth-child(5).on{background:#f0c23b}.mv i:nth-child(6).on{background:#ffd23f}
+.mv i.now{background:#ffd23f;box-shadow:0 0 0 2px var(--night),0 0 0 3px #ffd23f}
+.path>li>.mv{margin:2px 0 14px}
+@media (prefers-reduced-motion:no-preference){.sky .mv i{transform-origin:left;animation:mvfill .45s cubic-bezier(.23,1,.32,1) both;animation-delay:calc(var(--i) * 55ms)}@keyframes mvfill{from{transform:scaleX(0);opacity:0}to{transform:none;opacity:1}}}
+/* 2. The nine tools are one object: a tag with a punched hole and a perforated line between the moment and the question. Same on the page and in the kit. */
+article .blk-tool{background:var(--panel);color:var(--fg);border:2px solid var(--acc);border-radius:6px;padding:22px 64px 20px 22px;position:relative}
+article .blk-tool::before{display:block!important;content:"";position:absolute;top:16px;right:16px;width:18px;height:18px;border-radius:50%;background:var(--night);border:2px solid var(--acc)}
+article .blk-tool .blk-k{color:var(--acc);margin:0 0 8px}
+article .blk-tool p,article .blk-tool .when{color:var(--fg2)}
+article .blk-tool .ask{color:var(--fg);border-top:2px dashed rgba(255,210,63,.55);padding-top:12px;margin-top:12px}
+.kc{position:relative;padding-right:46px}
+.kc::after{content:"";position:absolute;top:12px;right:12px;width:14px;height:14px;border-radius:50%;background:var(--night);border:2px solid var(--fg)}
+.kc .ask{border-top:2px dashed var(--line)}
+@media print{.kc::after,article .blk-tool::before{border-color:#000;background:#fff}.kc .ask{border-top:1px dashed #666}}
+/* 3. The safety gate answers when you tick a line: the stop box fills, and a status line says what to do. No motion under reduced motion. */
+.blk-danger{transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease}
+.blk-danger.is-on{background:rgba(224,96,90,.2);border-color:#ff6b61;box-shadow:0 0 0 4px rgba(224,96,90,.28)}
+.gate-live{margin:10px 0 0;font-weight:800;color:#ffd6d0}.gate-live:empty{display:none}
+@media (prefers-reduced-motion:reduce){.blk-danger{transition:none}}
+/* 4. Tap-to-reveal answers open smoothly where the browser supports it (progressive enhancement), and the marker turns. */
+.sort details{interpolate-size:allow-keywords}
+.sort details::details-content{height:0;overflow:clip;transition:height .2s cubic-bezier(.23,1,.32,1),content-visibility .2s allow-discrete}
+.sort details[open]::details-content{height:auto}
+.sort summary::marker{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){.sort details::details-content{transition:none}}
+/* 5. Type: balanced headings, no widows, a larger first answer, tabular figures, a firmer heading rhythm. */
+article p,article li{text-wrap:pretty}
+.short p:not(.lab){font-size:1.22rem;line-height:1.55}
+article h2{font-size:clamp(1.65rem,5.6vw,2.15rem);line-height:1.1;letter-spacing:-.02em;margin-top:2.6em}
+.mv,.kc,table,.sort summary{font-variant-numeric:tabular-nums}
+.sky .mv{margin:12px 0 14px}
+/* ===== design v5.2 (2026-11-30): The Weighing is for anyone who wants to test their discernment, not only for people in crisis. ===== */
+/* cover: type-led, two columns on a wide screen, a way in and a way to search, then situations and tools */
+.sky .cover h1{font-size:clamp(3rem,13vw,5.6rem);line-height:.95;letter-spacing:-.035em}
+.sky .cover .q{max-width:34rem;font-size:1.2rem;color:var(--fg2)}
+.cover .cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 6px}
+.cover .cta a.alt{background:transparent;color:var(--fg);border:2px solid var(--fg)}
+.cover .cta a.alt:hover,.cover .cta a.alt:focus-visible{background:var(--fg);color:#111}
+@media (min-width:900px){.sky .cover{flex-direction:row;align-items:center;justify-content:space-between;gap:56px;text-align:left;max-width:60rem;margin:0 auto;padding-top:56px;padding-bottom:56px}
+ .sky .cover h1,.sky .cover .q{text-align:left}.sky .cover .cover-text{flex:1}.cover .cta{justify-content:flex-start}
+ .sky .cover img{width:240px;order:2;flex:none}.sky .cover h1::after{margin-left:0}}
+.chips{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--line);border-radius:8px;text-decoration:none;color:var(--fg);font-weight:700;background:var(--panel);transition:border-color .2s ease,background-color .2s ease}
+.chips.big a{min-height:56px;font:800 1.15rem/1 var(--disp);padding:0 22px;border-color:var(--fg)}
+.chips.tags a{border-color:var(--acc);color:var(--acc);position:relative;padding-right:34px}
+.chips.tags a::after{content:"";position:absolute;right:12px;top:50%;margin-top:-5px;width:10px;height:10px;border-radius:50%;border:2px solid var(--acc)}
+@media (hover:hover) and (pointer:fine){.chips a:hover{border-color:var(--acc);background:#1f2023;color:#fff}.chips.tags a:hover{background:rgba(255,210,63,.1)}}
+/* chapter opener: a large number in the ramp, like a book */
+.sky .chno{display:block;font:800 clamp(3.4rem,15vw,5.2rem)/.85 var(--disp);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px var(--acc);margin:6px 0 4px}
+@media (forced-colors:active){.sky .chno{color:CanvasText;-webkit-text-stroke:0}}
+/* reading progress: the dial's ramp */
+.prog i{background:linear-gradient(90deg,#7a5f1a,#917220,#a98626,#c19a2c,#d9ae34,#f0c23b,#ffd23f)!important}
+/* "Next" is a big card with an arrow */
+.next a{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px;border:2px solid var(--line);border-radius:8px;font-weight:700;font-size:1.1rem}
+.next a::after{content:"\2192";font-weight:800;color:var(--acc);flex:none}
+@media (hover:hover) and (pointer:fine){.next a:hover{border-color:var(--acc);background:#1f2023}}
+/* tools you can take with you */
+.copycard{margin-top:14px;min-height:44px;padding:0 16px;border:2px solid var(--acc);border-radius:8px;background:transparent;color:var(--acc);font:800 .95rem/1 var(--body);cursor:pointer}
+.copycard:hover,.copycard:focus-visible{background:var(--acc);color:#111}
+article .blk-tool .copycard{position:static}
+@media print{.copycard,.chips,.sort-count{display:none!important}}
+/* quizzes count what you've checked */
+.sort-count{margin:0 0 8px;font-weight:800;color:var(--acc)}.sort-count:empty{display:none}
+/* page-to-page cross-fade where the browser supports it; the header stays put */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
+.bar{view-transition-name:bar}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+/* Leave stays one tap away but stops shouting: the header button is an outline, the dock keeps the solid one */
+.bar .leave{background:transparent;border:2px solid #a33a45;color:#ffc9ce}
+.bar .leave:hover{background:#7a2730;color:#fff}
+/* the danger notice is a calm panel with a rule, not an alarm */
+p.safe{background:var(--panel);border:1px solid var(--line);border-left:4px solid #e0605a;border-radius:6px;color:var(--fg)}
+p.safe a{color:#ffd6d0}
+@media (max-width:899px){.cover .cta{flex-wrap:nowrap}.cover .cta a{padding:0 18px;min-height:48px;font-size:1rem}.sky .cover{padding-top:20px;padding-bottom:20px}.sky .cover img{width:min(34vw,128px);margin-top:14px}.sky .cover .q{font-size:1.1rem}}
+:root{--s1:#17170f;--s2:#3b3521;--acc:#d6bf78;--dawn:0.5}</style>
 <style id="nf-chrome-css">
+/* ============ Noble Father shared chrome — design tokens ============ */
 :root{
---nf-ink:#141019; --nf-ink-2:#0E0A14; --nf-panel:#1B1522; --nf-panel-2:#241B2E;
---nf-bone:#ECE4D6; --nf-bone-dim:#BCB1A0; --nf-muted:#8A8071;
---nf-brass:#C9A35B; --nf-brass-bright:#E8C879;
---nf-wax:#B23A33; --nf-wax-bright:#DC5A4D; --nf-wax-deep:#8E2B26;
---nf-line:rgba(201,163,91,.16);
---nf-ease:cubic-bezier(.2,.7,.2,1);
---nf-display:var(--serif,Georgia,serif);
---nf-mono:var(--mono,ui-monospace,monospace);
+  --nf-ink:#141019; --nf-ink-2:#0E0A14; --nf-panel:#1B1522; --nf-panel-2:#241B2E;
+  --nf-bone:#ECE4D6; --nf-bone-dim:#BCB1A0; --nf-muted:#8A8071;
+  --nf-brass:#C9A35B; --nf-brass-bright:#E8C879;
+  --nf-wax:#B23A33; --nf-wax-bright:#DC5A4D; --nf-wax-deep:#8E2B26;
+  --nf-line:rgba(201,163,91,.16);
+  --nf-ease:cubic-bezier(.2,.7,.2,1);
+  --nf-display:var(--serif,Georgia,serif);
+  --nf-mono:var(--mono,ui-monospace,monospace);
 }
 .nf-chrome,.nf-chrome *{margin:0;padding:0;box-sizing:border-box}
+
+/* ---- cross-document view transitions: the wax seal holds still while the
+   page changes around it. Browsers without support fall back to the veil. ---- */
 @view-transition{navigation:auto}
 @media (prefers-reduced-motion: no-preference){
-::view-transition-old(root){animation:nf-vt-out 190ms cubic-bezier(.5,0,.9,.6) both}
-::view-transition-new(root){animation:nf-vt-in 380ms cubic-bezier(.2,.7,.2,1) both}
-@keyframes nf-vt-out{to{opacity:0;transform:scale(.994);filter:blur(3px)}}
-@keyframes nf-vt-in{from{opacity:0;transform:scale(1.006);filter:blur(4px)}}
+  ::view-transition-old(root){animation:nf-vt-out 190ms cubic-bezier(.5,0,.9,.6) both}
+  ::view-transition-new(root){animation:nf-vt-in 380ms cubic-bezier(.2,.7,.2,1) both}
+  @keyframes nf-vt-out{to{opacity:0;transform:scale(.994);filter:blur(3px)}}
+  @keyframes nf-vt-in{from{opacity:0;transform:scale(1.006);filter:blur(4px)}}
 }
 @media (prefers-reduced-motion: reduce){
-::view-transition-old(root),::view-transition-new(root){animation:none}
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
 }
 .nf-seal{view-transition-name:nf-seal}
+
+/* ---- shared motion utilities (driven by data attributes) ---- */
 .nf-ch{display:inline-block;white-space:pre}
 @media (prefers-reduced-motion: no-preference){
-[data-nf-split] .nf-ch{opacity:0;transform:translateY(.42em) rotateX(-38deg);
-transform-origin:50% 100%;
-animation:nf-ch-in 620ms cubic-bezier(.16,1,.3,1) both;
-animation-delay:calc(var(--i)*26ms + var(--d,0ms))}
-@keyframes nf-ch-in{to{opacity:1;transform:none}}
-[data-nf-split].nf-replay .nf-ch{animation:none;opacity:0;transform:translateY(.42em)}
+  [data-nf-split] .nf-ch{opacity:0;transform:translateY(.42em) rotateX(-38deg);
+    transform-origin:50% 100%;
+    animation:nf-ch-in 620ms cubic-bezier(.16,1,.3,1) both;
+    animation-delay:calc(var(--i)*26ms + var(--d,0ms))}
+  @keyframes nf-ch-in{to{opacity:1;transform:none}}
+  [data-nf-split].nf-replay .nf-ch{animation:none;opacity:0;transform:translateY(.42em)}
 }
+
+/* gold-leaf: light travels across the letterforms rather than sitting still */
 @media (prefers-reduced-motion: no-preference){
-.nf-leaf{background-size:280% 100%;animation:nf-leaf 7s ease-in-out infinite}
-@keyframes nf-leaf{0%,100%{background-position:14% 50%}50%{background-position:86% 50%}}
+  .nf-leaf{background-size:280% 100%;animation:nf-leaf 7s ease-in-out infinite}
+  @keyframes nf-leaf{0%,100%{background-position:14% 50%}50%{background-position:86% 50%}}
 }
 .nf-veil{position:fixed;inset:0;z-index:9990;pointer-events:none;opacity:0;
-background:
-radial-gradient(120% 90% at 50% 108%, rgba(217,150,74,.14), transparent 55%),
-var(--nf-ink-2);
-animation:nf-veil-in 420ms var(--nf-ease) both}
+  background:
+    radial-gradient(120% 90% at 50% 108%, rgba(217,150,74,.14), transparent 55%),
+    var(--nf-ink-2);
+  animation:nf-veil-in 420ms var(--nf-ease) both}
 @keyframes nf-veil-in{from{opacity:1}to{opacity:0}}
 .nf-veil.nf-veil-out{animation:none;opacity:1;transition:opacity 180ms cubic-bezier(.5,0,.9,.6)}
+
+/* ---- bookmark ribbon: reading progress as a strip of gilding ---- */
 .nf-ribbon{position:fixed;top:0;left:0;right:0;height:2px;z-index:9945;
-transform-origin:0 50%;transform:scaleX(0);
-background:linear-gradient(90deg,#8E6B2F,#E8C879 60%,#C9A35B);
-box-shadow:0 0 8px rgba(232,200,121,.45)}
+  transform-origin:0 50%;transform:scaleX(0);
+  background:linear-gradient(90deg,#8E6B2F,#E8C879 60%,#C9A35B);
+  box-shadow:0 0 8px rgba(232,200,121,.45)}
+
+/* ---- scroll-reveal (JS-gated; nothing hides without the engine) ---- */
 .nf-r{opacity:0;transform:translateY(14px);filter:blur(6px);
-transition:opacity .64s cubic-bezier(.16,1,.3,1),transform .64s cubic-bezier(.16,1,.3,1),
-filter .64s cubic-bezier(.16,1,.3,1);transition-delay:var(--nf-d,0s)}
+  transition:opacity .64s cubic-bezier(.16,1,.3,1),transform .64s cubic-bezier(.16,1,.3,1),
+  filter .64s cubic-bezier(.16,1,.3,1);transition-delay:var(--nf-d,0s)}
 .nf-r.nf-pop{transform:translateY(12px) scale(.965);filter:none}
 .nf-r.nf-in{opacity:1;transform:none;filter:none}
+
+/* ---- the seal ---- */
 .nf-seal{position:fixed;right:18px;bottom:18px;z-index:9950;width:56px;height:56px;
-border-radius:50%;border:none;cursor:pointer;
-font-family:var(--nf-display);font-weight:600;font-size:19px;letter-spacing:.02em;
-color:#F2E6D2;text-shadow:0 -1px 1px rgba(0,0,0,.45),0 1px 1px rgba(255,255,255,.12);
-background:radial-gradient(circle at 34% 28%,var(--nf-wax-bright),var(--nf-wax) 52%,var(--nf-wax-deep) 100%);
-box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
-0 0 0 3px rgba(178,58,51,.28),0 6px 18px rgba(0,0,0,.55);
-transition:transform 180ms var(--nf-ease),box-shadow 180ms var(--nf-ease)}
+  border-radius:50%;border:none;cursor:pointer;
+  font-family:var(--nf-display);font-weight:600;font-size:19px;letter-spacing:.02em;
+  color:#F2E6D2;text-shadow:0 -1px 1px rgba(0,0,0,.45),0 1px 1px rgba(255,255,255,.12);
+  background:radial-gradient(circle at 34% 28%,var(--nf-wax-bright),var(--nf-wax) 52%,var(--nf-wax-deep) 100%);
+  box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
+    0 0 0 3px rgba(178,58,51,.28),0 6px 18px rgba(0,0,0,.55);
+  transition:transform 180ms var(--nf-ease),box-shadow 180ms var(--nf-ease)}
 .nf-seal:hover{transform:translateY(-2px) rotate(-4deg);
-box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
-0 0 0 3px rgba(178,58,51,.34),0 8px 22px rgba(0,0,0,.6),0 0 24px rgba(232,200,121,.28)}
+  box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
+    0 0 0 3px rgba(178,58,51,.34),0 8px 22px rgba(0,0,0,.6),0 0 24px rgba(232,200,121,.28)}
 .nf-seal:active{transform:scale(.92);transition-duration:90ms}
 .nf-seal:focus-visible{outline:2px solid var(--nf-brass);outline-offset:3px}
 .nf-seal[aria-expanded="true"]{transform:scale(.92);opacity:0;pointer-events:none;transition-duration:140ms}
 @media (prefers-reduced-motion: no-preference){
-.nf-seal{animation:nf-sealidle 7s ease-in-out infinite}
-@keyframes nf-sealidle{
-0%,100%{box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
-0 0 0 3px rgba(178,58,51,.28),0 6px 18px rgba(0,0,0,.55)}
-50%{box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
-0 0 0 3px rgba(178,58,51,.3),0 6px 18px rgba(0,0,0,.55),0 0 22px rgba(232,200,121,.22)}}
+  .nf-seal{animation:nf-sealidle 7s ease-in-out infinite}
+  @keyframes nf-sealidle{
+    0%,100%{box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
+      0 0 0 3px rgba(178,58,51,.28),0 6px 18px rgba(0,0,0,.55)}
+    50%{box-shadow:inset 0 2px 3px rgba(255,255,255,.22),inset 0 -3px 5px rgba(0,0,0,.35),
+      0 0 0 3px rgba(178,58,51,.3),0 6px 18px rgba(0,0,0,.55),0 0 22px rgba(232,200,121,.22)}}
 }
+
+/* ---- scrim + leather catalogue panel ---- */
 .nf-scrim{position:fixed;inset:0;background:rgba(10,7,13,.58);backdrop-filter:blur(5px);
--webkit-backdrop-filter:blur(5px);z-index:9960;opacity:0;pointer-events:none;
-transition:opacity 140ms var(--nf-ease)}
+  -webkit-backdrop-filter:blur(5px);z-index:9960;opacity:0;pointer-events:none;
+  transition:opacity 140ms var(--nf-ease)}
 .nf-open .nf-scrim{opacity:1;pointer-events:auto;transition-duration:220ms}
 .nf-panel{position:fixed;top:0;right:0;bottom:0;width:min(408px,100vw);z-index:9970;
-display:flex;flex-direction:column;
-background:linear-gradient(164deg,#1E1726,#141019 55%,#0E0A14),
-url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
-box-shadow:inset 1px 0 0 rgba(236,228,214,.05),-32px 0 64px rgba(0,0,0,.5);
-transform:translateX(103%);visibility:hidden;
-transition:transform 160ms cubic-bezier(.5,0,.9,.6),visibility 0s 160ms}
+  display:flex;flex-direction:column;
+  background:linear-gradient(164deg,#1E1726,#141019 55%,#0E0A14),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+  box-shadow:inset 1px 0 0 rgba(236,228,214,.05),-32px 0 64px rgba(0,0,0,.5);
+  transform:translateX(103%);visibility:hidden;
+  transition:transform 160ms cubic-bezier(.5,0,.9,.6),visibility 0s 160ms}
 .nf-panel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
-background:linear-gradient(180deg,#E8C879,#8E6B2F 28%,#C9A35B 55%,#E8C879 78%,#7A5A28);
-opacity:.85}
+  background:linear-gradient(180deg,#E8C879,#8E6B2F 28%,#C9A35B 55%,#E8C879 78%,#7A5A28);
+  opacity:.85}
 .nf-panel::after{content:"";position:absolute;inset:9px;pointer-events:none;
-border:1px dashed rgba(201,163,91,.13);border-radius:2px}
+  border:1px dashed rgba(201,163,91,.13);border-radius:2px}
 .nf-open .nf-panel{transform:translateX(0);visibility:visible;
-transition:transform 270ms var(--nf-ease),visibility 0s}
+  transition:transform 270ms var(--nf-ease),visibility 0s}
 @media(max-width:560px){
-.nf-panel{width:100vw;transform:translateY(103%)}
-.nf-panel::before{left:0;right:0;top:0;bottom:auto;width:auto;height:3px;
-background:linear-gradient(90deg,#E8C879,#8E6B2F 28%,#C9A35B 55%,#E8C879 78%,#7A5A28)}
-.nf-open .nf-panel{transform:translateY(0)}
+  .nf-panel{width:100vw;transform:translateY(103%)}
+  .nf-panel::before{left:0;right:0;top:0;bottom:auto;width:auto;height:3px;
+    background:linear-gradient(90deg,#E8C879,#8E6B2F 28%,#C9A35B 55%,#E8C879 78%,#7A5A28)}
+  .nf-open .nf-panel{transform:translateY(0)}
 }
 .nf-panel-head{display:flex;align-items:flex-start;justify-content:space-between;
-padding:26px 26px 18px;border-bottom:1px solid var(--nf-line)}
+  padding:26px 26px 18px;border-bottom:1px solid var(--nf-line)}
 .nf-eyebrow{font-family:var(--nf-mono);font-size:10px;letter-spacing:.3em;
-text-transform:uppercase;color:var(--nf-brass);margin-bottom:8px}
+  text-transform:uppercase;color:var(--nf-brass);margin-bottom:8px}
 .nf-panel-title{font-family:var(--nf-display);font-size:27px;font-weight:500;
-color:var(--nf-bone);line-height:1.1}
+  color:var(--nf-bone);line-height:1.1}
 .nf-close{background:none;border:1px solid rgba(201,163,91,.3);color:var(--nf-bone-dim);
-width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:17px;line-height:1;
-flex-shrink:0;margin-left:12px;transition:color 140ms,border-color 140ms,transform 140ms var(--nf-ease)}
+  width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:17px;line-height:1;
+  flex-shrink:0;margin-left:12px;transition:color 140ms,border-color 140ms,transform 140ms var(--nf-ease)}
 .nf-close:hover{color:var(--nf-brass-bright);border-color:var(--nf-brass);transform:rotate(90deg)}
 .nf-close:focus-visible{outline:2px solid var(--nf-brass);outline-offset:2px}
 .nf-toc{list-style:none;overflow-y:auto;flex:1;padding:10px 26px 18px;overscroll-behavior:contain}
 .nf-row{border-bottom:1px solid rgba(201,163,91,.12)}
 .nf-row a{display:grid;grid-template-columns:12px 34px 1fr auto;grid-template-rows:auto auto;
-align-items:baseline;column-gap:9px;padding:13px 2px;text-decoration:none;
-transition:transform 160ms var(--nf-ease),background 160ms var(--nf-ease)}
+  align-items:baseline;column-gap:9px;padding:13px 2px;text-decoration:none;
+  transition:transform 160ms var(--nf-ease),background 160ms var(--nf-ease)}
 .nf-row a:hover{transform:translateX(4px)}
 .nf-dot{grid-row:1/3;align-self:center;width:5px;height:5px;border-radius:50%;
-background:var(--va,#C9A35B);opacity:.55;box-shadow:0 0 7px var(--va,#C9A35B);
-transition:opacity 160ms,transform 160ms var(--nf-ease)}
+  background:var(--va,#C9A35B);opacity:.55;box-shadow:0 0 7px var(--va,#C9A35B);
+  transition:opacity 160ms,transform 160ms var(--nf-ease)}
 .nf-row a:hover .nf-dot{opacity:1;transform:scale(1.35)}
 .nf-row a:focus-visible{outline:2px solid var(--nf-brass);outline-offset:-2px;border-radius:4px}
 .nf-num{grid-row:1/3;font-family:var(--nf-mono);font-size:11px;color:var(--nf-muted);
-transition:color 160ms,text-shadow 160ms}
+  transition:color 160ms,text-shadow 160ms}
 .nf-row a:hover .nf-num{color:var(--nf-brass);text-shadow:0 0 12px rgba(232,200,121,.5)}
 .nf-vol{font-family:var(--nf-display);font-size:16.5px;font-weight:500;color:var(--nf-bone);
-transition:color 160ms}
+  transition:color 160ms}
 .nf-row a:hover .nf-vol{color:var(--nf-brass-bright)}
 .nf-desc{grid-column:3/5;font-size:11.5px;color:var(--nf-muted);letter-spacing:.02em;
-font-family:system-ui,-apple-system,sans-serif}
+  font-family:system-ui,-apple-system,sans-serif}
 .nf-ext{grid-column:4;font-size:11px;color:var(--nf-muted)}
 .nf-row.nf-here .nf-vol{color:var(--nf-brass)}
 .nf-row.nf-here .nf-num{color:var(--nf-wax-bright)}
 .nf-here-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-left:7px;
-background:radial-gradient(circle at 35% 30%,var(--nf-wax-bright),var(--nf-wax-deep));
-box-shadow:0 0 8px rgba(220,90,77,.6);vertical-align:baseline}
+  background:radial-gradient(circle at 35% 30%,var(--nf-wax-bright),var(--nf-wax-deep));
+  box-shadow:0 0 8px rgba(220,90,77,.6);vertical-align:baseline}
 .nf-panel-foot{padding:14px 26px 20px;border-top:1px solid var(--nf-line);
-font-family:var(--nf-display);font-style:italic;font-size:12.5px;color:var(--nf-muted)}
+  font-family:var(--nf-display);font-style:italic;font-size:12.5px;color:var(--nf-muted)}
 .nf-open .nf-row{opacity:0;transform:translateY(9px);
-animation:nf-rise 210ms var(--nf-ease) both;animation-delay:calc(var(--nf-i)*20ms + 60ms)}
+  animation:nf-rise 210ms var(--nf-ease) both;animation-delay:calc(var(--nf-i)*20ms + 60ms)}
 @keyframes nf-rise{to{opacity:1;transform:translateY(0)}}
+
 @media(prefers-reduced-motion:reduce){
-.nf-veil{animation:none;opacity:0}
-.nf-veil.nf-veil-out{transition:none}
-.nf-seal,.nf-seal:hover,.nf-close:hover,.nf-row a,.nf-row a:hover{transition:none;transform:none}
-.nf-panel,.nf-open .nf-panel{transition:transform 0s,visibility 0s}
-.nf-scrim,.nf-open .nf-scrim{transition:none}
-.nf-open .nf-row{animation:none;opacity:1;transform:none}
+  .nf-veil{animation:none;opacity:0}
+  .nf-veil.nf-veil-out{transition:none}
+  .nf-seal,.nf-seal:hover,.nf-close:hover,.nf-row a,.nf-row a:hover{transition:none;transform:none}
+  .nf-panel,.nf-open .nf-panel{transition:transform 0s,visibility 0s}
+  .nf-scrim,.nf-open .nf-scrim{transition:none}
+  .nf-open .nf-row{animation:none;opacity:1;transform:none}
 }
 </style>
-<style>@font-face{font-family:Literata;font-weight:400 700;font-style:normal;font-display:swap;src:url(/scale/f/literata-roman-400-700.woff2) format('woff2')}@font-face{font-family:Bricolage;font-weight:500 800;font-style:normal;font-display:swap;src:url(/scale/f/bricolage-500-800.woff2) format('woff2')}@font-face{font-family:LF-g;src:local(Georgia);size-adjust:101%;ascent-override:116.5%;descent-override:30.5%;line-gap-override:0%}@font-face{font-family:LF-t;src:local('Times New Roman'),local('Liberation Serif'),local(Times);size-adjust:118.7%;ascent-override:99.2%;descent-override:25.9%;line-gap-override:0%}@font-face{font-family:BF;src:local(Arial),local('Liberation Sans'),local(Helvetica);size-adjust:99%;ascent-override:93.9%;descent-override:27.3%;line-gap-override:0%}</style>
-<link rel="stylesheet" href="/scale/f/core.css?v=ef402af7">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://noblefathercreations.com/scale/institutions-weigh-differently","url":"https://noblefathercreations.com/scale/institutions-weigh-differently","name":"Institutional betrayal: how to judge what a system rewards","description":"Institutional betrayal is hard to judge because an institution has no single mind, so \"did they mean to hurt me?\" has no answer.","inLanguage":"en","isPartOf":{"@id":"https://noblefathercreations.com/scale#book"},"breadcrumb":{"@id":"https://noblefathercreations.com/scale/institutions-weigh-differently#crumbs"},"datePublished":"2026-11-22","dateModified":"2026-12-07","author":{"@id":"https://noblefathercreations.com/#shae"},"isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by-nc-nd/4.0/","primaryImageOfPage":"https://noblefathercreations.com/scale/og.png","mainEntity":{"@id":"https://noblefathercreations.com/scale/institutions-weigh-differently#chapter"}},{"@type":"Chapter","@id":"https://noblefathercreations.com/scale/institutions-weigh-differently#chapter","name":"Institutions weigh differently","position":39,"url":"https://noblefathercreations.com/scale/institutions-weigh-differently","isPartOf":{"@id":"https://noblefathercreations.com/scale#book"},"author":{"@id":"https://noblefathercreations.com/#shae"},"inLanguage":"en","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by-nc-nd/4.0/","description":"Institutional betrayal is hard to judge because an institution has no single mind, so \"did they mean to hurt me?\" has no answer. Ask what the structure rewards and protects instead. Who decides? Who audits? Who can remove the people at the top? What happened to the last three people who complained? Institutions leave paper, so check the records.","abstract":"Institutional betrayal is hard to judge because an institution has no single mind, so \"did they mean to hurt me?\" has no answer. Ask what the structure rewards and protects instead. Who decides? Who audits? Who can remove the people at the top? What happened to the last three people who complained? Institutions leave paper, so check the records.","keywords":"institutional betrayal, nobody did anything when I reported it, is HR on my side","alternateName":["nobody did anything when I reported it","is HR on my side"],"citation":["Smith, C. P., & Freyd, J. J. (2014). Institutional betrayal. American Psychologist, 69(6), 575–587. https://doi.org/10.1037/a0037564"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Noble Father Creations","item":"https://noblefathercreations.com/"},{"@type":"ListItem","position":2,"name":"The Weighing","item":"https://noblefathercreations.com/scale"},{"@type":"ListItem","position":3,"name":"Movement IV: The tests that work","item":"https://noblefathercreations.com/scale#part-iv"},{"@type":"ListItem","position":4,"name":"Institutions weigh differently","item":"https://noblefathercreations.com/scale/institutions-weigh-differently"}],"@id":"https://noblefathercreations.com/scale/institutions-weigh-differently#crumbs"},{"@type":"Book","@id":"https://noblefathercreations.com/scale#book","name":"The Weighing","url":"https://noblefathercreations.com/scale","author":{"@id":"https://noblefathercreations.com/#shae"},"publisher":{"@id":"https://noblefathercreations.com/#org"},"copyrightHolder":{"@id":"https://noblefathercreations.com/#shae"},"copyrightYear":2026,"inLanguage":"en","bookFormat":"https://schema.org/EBook","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by-nc-nd/4.0/","image":"https://noblefathercreations.com/scale/og.png","description":"A free book on how to be right about people: telling manipulation from ordinary conflict, weighing evidence, checking your own read, and trusting again.","version":"v5","dateModified":"2026-12-07","genre":["Psychology","Critical thinking","Self-help"],"keywords":"is it manipulation, am I being manipulated, am I overreacting, red flag or normal, gut feeling or anxiety, healthy conflict vs abuse, free book","about":[{"@type":"Thing","name":"Discernment"},{"@type":"Thing","name":"Manipulation"},{"@type":"Thing","name":"Cognitive bias"},{"@type":"Thing","name":"Evidence"},{"@type":"Thing","name":"Healthy conflict"},{"@type":"Thing","name":"Coercive control"},{"@type":"Thing","name":"Recognising abuse"},{"@type":"Thing","name":"Trust"}],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://noblefathercreations.com/scale"}},{"@type":"Person","@id":"https://noblefathercreations.com/#shae","name":"Shae Stovell","alternateName":"Dapper Dad","url":"https://noblefathercreations.com/","sameAs":["https://www.tiktok.com/@noblefathercreatorsource"],"worksFor":{"@id":"https://noblefathercreations.com/#org"}},{"@type":"Organization","@id":"https://noblefathercreations.com/#org","name":"Noble Father Creations","url":"https://noblefathercreations.com/","founder":{"@id":"https://noblefathercreations.com/#shae"},"sameAs":["https://www.tiktok.com/@noblefathercreatorsource"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://noblefathercreations.com/scale/institutions-weigh-differently","url":"https://noblefathercreations.com/scale/institutions-weigh-differently","name":"Institutional betrayal: how to judge what a system rewards","description":"Institutional betrayal is hard to judge because an institution has no single mind, so \"did they mean to hurt me?\" has no answer.","inLanguage":"en","isPartOf":{"@id":"https://noblefathercreations.com/scale#book"},"breadcrumb":{"@id":"https://noblefathercreations.com/scale/institutions-weigh-differently#crumbs"},"datePublished":"2026-11-22","dateModified":"2026-12-08","author":{"@id":"https://noblefathercreations.com/#shae"},"isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by-nc-nd/4.0/","primaryImageOfPage":"https://noblefathercreations.com/scale/og.png","mainEntity":{"@id":"https://noblefathercreations.com/scale/institutions-weigh-differently#chapter"}},{"@type":"Chapter","@id":"https://noblefathercreations.com/scale/institutions-weigh-differently#chapter","name":"Institutions weigh differently","position":39,"url":"https://noblefathercreations.com/scale/institutions-weigh-differently","isPartOf":{"@id":"https://noblefathercreations.com/scale#book"},"author":{"@id":"https://noblefathercreations.com/#shae"},"inLanguage":"en","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by-nc-nd/4.0/","description":"Institutional betrayal is hard to judge because an institution has no single mind, so \"did they mean to hurt me?\" has no answer. Ask what the structure rewards and protects instead. Who decides? Who audits? Who can remove the people at the top? What happened to the last three people who complained? Institutions leave paper, so check the records.","abstract":"Institutional betrayal is hard to judge because an institution has no single mind, so \"did they mean to hurt me?\" has no answer. Ask what the structure rewards and protects instead. Who decides? Who audits? Who can remove the people at the top? What happened to the last three people who complained? Institutions leave paper, so check the records.","keywords":"institutional betrayal, nobody did anything when I reported it, is HR on my side","alternateName":["nobody did anything when I reported it","is HR on my side"],"citation":["Smith, C. P., & Freyd, J. J. (2014). Institutional betrayal. American Psychologist, 69(6), 575–587. https://doi.org/10.1037/a0037564"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Noble Father Creations","item":"https://noblefathercreations.com/"},{"@type":"ListItem","position":2,"name":"The Weighing","item":"https://noblefathercreations.com/scale"},{"@type":"ListItem","position":3,"name":"Movement IV: The tests that work","item":"https://noblefathercreations.com/scale#part-iv"},{"@type":"ListItem","position":4,"name":"Institutions weigh differently","item":"https://noblefathercreations.com/scale/institutions-weigh-differently"}],"@id":"https://noblefathercreations.com/scale/institutions-weigh-differently#crumbs"},{"@type":"Book","@id":"https://noblefathercreations.com/scale#book","name":"The Weighing","url":"https://noblefathercreations.com/scale","author":{"@id":"https://noblefathercreations.com/#shae"},"publisher":{"@id":"https://noblefathercreations.com/#org"},"copyrightHolder":{"@id":"https://noblefathercreations.com/#shae"},"copyrightYear":2026,"inLanguage":"en","bookFormat":"https://schema.org/EBook","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by-nc-nd/4.0/","image":"https://noblefathercreations.com/scale/og.png","description":"A free book on how to be right about people: telling manipulation from ordinary conflict, weighing evidence, checking your own read, and trusting again.","version":"v5.7","dateModified":"2026-12-08","genre":["Psychology","Critical thinking","Self-help"],"keywords":"is it manipulation, am I being manipulated, am I overreacting, red flag or normal, gut feeling or anxiety, healthy conflict vs abuse, free book","about":[{"@type":"Thing","name":"Discernment"},{"@type":"Thing","name":"Manipulation"},{"@type":"Thing","name":"Cognitive bias"},{"@type":"Thing","name":"Evidence"},{"@type":"Thing","name":"Healthy conflict"},{"@type":"Thing","name":"Coercive control"},{"@type":"Thing","name":"Recognising abuse"},{"@type":"Thing","name":"Trust"}],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://noblefathercreations.com/scale"}},{"@type":"Person","@id":"https://noblefathercreations.com/#shae","name":"Shae Stovell","alternateName":["Dapper Dad","dapperdad_nfc"],"url":"https://noblefathercreations.com/about","jobTitle":"Author and maker","description":"Father of four and founder of Noble Father Creations. Writes free books and tools on manipulation, coercive control and staying safe, including the Pattern Decoder.","knowsAbout":["manipulation","coercive control","narcissistic abuse","gaslighting","post-separation abuse","spiritual abuse","festival safety","NFC technology","resin art"],"sameAs":["https://www.instagram.com/dapperdad_nfc/","https://www.threads.net/@dapperdad_nfc","https://www.tiktok.com/@noblefathercreatorsource"],"worksFor":{"@id":"https://noblefathercreations.com/#org"}},{"@type":"Organization","@id":"https://noblefathercreations.com/#org","name":"Noble Father Creations","url":"https://noblefathercreations.com/","logo":"https://noblefathercreations.com/og.png","founder":{"@id":"https://noblefathercreations.com/#shae"},"sameAs":["https://www.instagram.com/dapperdad_nfc/","https://www.threads.net/@dapperdad_nfc","https://www.tiktok.com/@noblefathercreatorsource"]}]}</script>
 </head>
-<body data-page="chapter" data-part=iv>
-<div id="pg"><a class="skip" href="#text">Skip to the text</a>
-<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="impressl" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale=".9"/></filter></svg><main id="text" class="cw"><header class="opener"><p class="o-loc"><a href="/scale/contents#part-iv">Movement 4 of 6</a> · chapter 8 of 14</p><div class="o-row"><span class="mv" role="img" aria-label="Movement 4 of 6"><i></i><i></i><i></i><i class=now></i><i></i><i></i></span><p class="o-set" data-js><button type="button" data-sheet="sh-set"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg><span>Display</span></button></p></div><span class="o-num" aria-hidden="true">8</span><div class="imp"><h1 class="o-title" id="top">Institutions weigh differently</h1><div class="stick" aria-hidden="true" data-t="Institutions weigh differently"><span class="stick-type"></span><span class="stick-ink"></span></div><span class="roller" aria-hidden="true"></span><span class="platen" aria-hidden="true"></span></div><p class="q">How do I judge a school, church, employer or organisation that treated me badly?</p><p class="by">By <a href="/about">Shae Stovell</a> · Last reviewed <time datetime="2026-12-07">7 December 2026</time><span class="dot"> · </span><span class="nw">8 min read</span></p></header><section class="short" aria-label="The short answer"><p class="lab">The short answer</p><p>Institutional betrayal is hard to judge because an institution has no single mind, so “did they mean to hurt me?” has no answer. Ask what the structure rewards and protects instead. Who decides? Who audits? Who can remove the people at the top? What happened to the last three people who complained? Institutions leave paper, so check the records.</p></section>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<header class="bar"><a class="home" href="/scale">The Weighing</a><a class="b" href="/scale/search">Search</a><a class="b" href="/scale/when-weighing-stops">Help</a><button class="leave" type="button" data-leave aria-label="Leave this page now">Leave</button></header>
+<div class="prog" aria-hidden="true"><i></i></div><nav class="rail" aria-label="This chapter"><p class="r-loc"><a href="/scale#part-iv">Movement IV: The tests that work</a>, chapter 8 of 14</p><p class="r-t">Institutions weigh differently</p><ol><li><a href="#there-is-no-mind-to-read">There is no mind to read</a></li><li><a href="#why-did-nobody-do-anything-when-i-reported-it">Why did nobody do anything when I reported it?</a></li><li><a href="#draw-the-org-chart">Draw the org chart</a></li><li><a href="#institutions-leave-paper">Institutions leave paper</a></li><li><a href="#is-hr-on-my-side">Is HR on my side?</a></li><li><a href="#the-paper-trail-used">The paper trail, used</a></li><li><a href="#two-errors-to-avoid">Two errors to avoid</a></li><li><a href="#sort-the-questions">Sort the questions</a></li><li><a href="#dec-h">Name the pattern in the Pattern Decoder</a></li></ol><button class="leave" type="button" data-leave>Leave</button></nav><nav class="dock" aria-label="Quick actions"><button type="button" data-mode-toggle aria-pressed="false" data-js>Just the steps</button><a href="/scale/contents">Contents</a><button class="leave" type="button" data-leave>Leave</button></nav>
+<div class="sky" role="region" aria-label="Title"><div class="in"><p class="loc"><a href="/scale#part-iv">Movement IV: The tests that work</a>, chapter 8 of 14</p><span class="mv" style="--n:4" role="img" aria-label="Movement 4 of 6"><i class="on" style="--i:1"></i><i class="on" style="--i:2"></i><i class="on" style="--i:3"></i><i class="on now" style="--i:4"></i><i class="" style="--i:5"></i><i class="" style="--i:6"></i></span><span class="chno" aria-hidden="true">08</span><h1 id="top">Institutions weigh differently</h1><p class="q">How do I judge a school, church, employer or organisation that treated me badly?</p><p class="by">By <a href="/about">Shae Stovell</a> · Last reviewed <time datetime="2026-12-08">December 8, 2026</time> · <span style="white-space:nowrap">8 min read</span></p><div class="hrow"><div class="tools" data-js><div class="mode" role="group" aria-label="How much to show"><button type="button" data-mode="full" aria-pressed="true">Full read</button><button type="button" data-mode="steps" aria-pressed="false">Just the steps</button></div><button class="disc" type="button" data-discreet aria-pressed="false">Discreet mode</button></div><details class="otp"><summary>On this page</summary><ol><li><a href="#there-is-no-mind-to-read">There is no mind to read</a></li><li><a href="#why-did-nobody-do-anything-when-i-reported-it">Why did nobody do anything when I reported it?</a></li><li><a href="#draw-the-org-chart">Draw the org chart</a></li><li><a href="#institutions-leave-paper">Institutions leave paper</a></li><li><a href="#is-hr-on-my-side">Is HR on my side?</a></li><li><a href="#the-paper-trail-used">The paper trail, used</a></li><li><a href="#two-errors-to-avoid">Two errors to avoid</a></li><li><a href="#sort-the-questions">Sort the questions</a></li><li><a href="#dec-h">Name the pattern in the Pattern Decoder</a></li></ol></details></div></div></div>
+<main id="text"><section class="short" aria-label="The short answer"><p class="lab">The short answer</p><p>Institutional betrayal is hard to judge because an institution has no single mind, so “did they mean to hurt me?” has no answer. Ask what the structure rewards and protects instead. Who decides? Who audits? Who can remove the people at the top? What happened to the last three people who complained? Institutions leave paper, so check the records.</p></section>
 <p class="notice">A thinking tool, not a diagnosis, legal or therapeutic advice. If you are in danger, contact your local emergency services. <a href="/scale/how-to-use-this-book">Full notice</a>.</p>
-<article><p class="ini">Here are three beliefs to drop before you start.</p>
+<article><p>Here are three beliefs to drop before you start.</p>
 <div class="blk blk-myth">
 <ul><li><strong>Myth:</strong> If the people are kind, the place is safe. / <strong>True:</strong> Kind people inside a bad structure still produce bad outcomes. Judging an institution by the person in front of you is like judging the weather by the person handing you an umbrella.</li><li><strong>Myth:</strong> Something this consistent must have been planned. / <strong>True:</strong> A lot of institutional harm is ordinary self-protection, compounding. Nobody needs to coordinate for the result to be the same every time.</li><li><strong>Myth:</strong> Their policy says they take concerns seriously, so they do. / <strong>True:</strong> The policy tells you what they want to be seen to reward. What happened to the last three people who raised a concern tells you what they actually reward.</li></ul>
 </div>
@@ -217,7 +638,8 @@ animation:nf-rise 210ms var(--nf-ease) both;animation-delay:calc(var(--nf-i)*20m
 <p class="ask">Ask yourself: what happened to the last person who complained?</p>
 </div>
 <h2 id="why-did-nobody-do-anything-when-i-reported-it">Why did nobody do anything when I reported it?</h2>
-<p>Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none. So look at the chain instead. Where did your report go, who could act on it, and what would acting have cost them? If you’ve wondered whether you reported it badly or too late, that’s an understandable worry, and it points at you when it should point at the chain. If what happened to you was abuse, a specialist service can support you while you decide what to do: <a href="/longafter/find-help">Find help</a>.</p>
+<p>Usually because the structure rewarded doing nothing. The people you told may have been kind, but they sat inside a chain where acting carried risk and waiting carried none. So look at the chain instead. Where did your report go, who could act on it, and what would acting have cost them?</p>
+<p>If you’ve wondered whether you reported it badly or too late, that’s an understandable worry, and it points at you when it should point at the chain. If what happened to you was abuse, a specialist service can support you while you decide what to do: <a href="/longafter/find-help">Find help</a>.</p>
 <p>The psychologists Carly Smith and Jennifer Freyd gave this a name in 2014: <strong>institutional betrayal</strong>, an institution harming the people who depend on it, including by failing to respond well when someone reports it. Their work treats the institution’s response as a harm of its own, on top of whatever happened first. The Pattern Decoder’s page is <a href="/playbook/institutional-betrayal">institutional betrayal</a>.</p>
 <h2 id="draw-the-org-chart">Draw the org chart</h2>
 <p>So how do you actually weigh a structure? You draw it. Every organisation will hand you its org chart. Draw your own instead, and add the three lines nobody prints: where the money comes from, where complaints go, and who can fire the top box. Then ask five questions of the drawing.</p>
@@ -268,149 +690,202 @@ animation:nf-rise 210ms var(--nf-ease) both;animation-delay:calc(var(--nf-i)*20m
 <p><em>An institution has no single mind.</em></p>
 <p><em>Ask what it rewards and who is left behind.</em></p>
 </div>
-<section class="dec" aria-labelledby="dec-h"><h2 id="dec-h">Name the pattern in the Pattern Decoder</h2><ul><li><a href="/playbook/performance-framework-manipulation">Performance Framework Manipulation</a></li><li><a href="/playbook/institutional-betrayal">Institutional Betrayal</a></li><li><a href="/playbook/legal-administrative-threats">Legal / Administrative Threats</a></li><li><a href="/playbook/administrative-escalation">Administrative Escalation</a></li><li><a href="/playbook">Every pattern in the Pattern Decoder</a></li></ul></section></article><details class="sources"><summary>Sources for this page</summary><ul><li>Smith, C. P., &amp; Freyd, J. J. (2014). Institutional betrayal. <em>American Psychologist</em>, 69(6), 575–587. https://doi.org/10.1037/a0037564</li></ul><p><a href="/scale/sources">Every source in the book, in one list</a></p></details><nav class="next" aria-labelledby="nx-h"><h2 id="nx-h">Next, if this is you</h2><ul><li><a class="stub" href="/scale/when-you-both-say-victim"><span class="st-top"><small>Next</small><span class="st-num" aria-hidden="true" data-n="9"></span><span class="st-title">When you both say you’re the victim</span></span><span class="st-cut" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="/scale/when-weighing-stops"><small>Related</small>When weighing stops</a></li><li><a href="/scale/this-book-in-the-wrong-hands"><small>Related</small>This book in the wrong hands</a></li></ul></nav><aside class="end" aria-label="Who made this"><p>Made by Shae Stovell, a father who needed this map and couldn&#x27;t find one. <a href="/about">Who made this →</a></p><p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p></aside></main>
-<footer><div class="wrap"><p>&copy; 2026 Shae Stovell &middot; Free forever. Share it freely with credit, under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a> (no selling, no edited copies).</p><p>A thinking tool, not a diagnosis, legal or therapeutic advice. If you are in danger, contact your local emergency services. <a href="/scale/limits">What this book can’t do</a>.</p><nav aria-label="More"><a href="/scale/contents">Every chapter</a><a href="/scale/search">Search</a><a href="/about">Who made this</a></nav><details class="fmore"><summary>More places</summary><nav aria-label="More places"><a href="/scale">The Weighing, home</a><a href="/scale/all">The whole book on one page</a><a href="/scale/sources">Sources</a><a href="/playbook">The Pattern Decoder</a><a href="/topics">All topics</a><a href="/">Noble Father Creations</a></nav></details><p class="fbtn" data-js><button type="button" data-sheet="sh-set">Display</button><button type="button" data-sheet="sh-kb">Keyboard help</button></p><details class="colo"><summary>This page weighs 50 KB</summary><div class="receipt"><h2>How this page was made</h2><dl><dt>This page</dt><dd>50 KB</dd><dt>Style and script (shared, kept for the next page)</dt><dd>110 KB</dd><dt>Fonts</dt><dd>Ultra, Crimson Pro, UnifrakturMaguntia 138 KB</dd><dt>Hosts contacted</dt><dd>none, except an anonymous visit counter (no cookies, nothing about you)</dd><dt>Data stored on your device</dt><dd>none</dd><dt>Generated at build</dt><dd>2026-12-07</dd></dl><p>Everything here resets when you reload the page.</p></div></details></div></footer></div>
-
-<nav class="rail" aria-label="Main"><a class="rb back" href="/scale/contents" data-back><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M12 19l-7-7 7-7"/></svg><span>Back</span></a><a class="rb" href="/scale/contents" data-sheet="sh-contents"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Contents</span></a><a class="rb help" href="/scale/when-weighing-stops"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.9 4.9 4.3 4.3M14.8 14.8l4.3 4.3M14.8 9.2l4.3-4.3M4.9 19.1l4.3-4.3"/></svg><span>Find help</span></a><a class="rb leave" href="about:blank" data-leave aria-label="Leave this page now"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg><span>Leave</span></a></nav>
-<div class="nf-chrome" data-nf-page="silence" id="nf-chrome"><div aria-hidden="true" class="nf-veil"></div><button aria-controls="nf-panel" aria-expanded="false" aria-label="NF: open the Catalogue of Noble Father Creations" class="nf-seal" type="button">NF</button><div aria-hidden="true" class="nf-scrim"></div><nav aria-hidden="true" aria-label="The Catalogue" class="nf-panel" id="nf-panel"><div class="nf-panel-head"><div><div class="nf-eyebrow">Noble Father Creations</div><h2 class="nf-panel-title">The Catalogue</h2></div><button aria-label="Close the Catalogue" class="nf-close" type="button">✕</button></div><ul class="nf-toc"><li class="nf-row" style="--nf-i:0"><a href="https://noblefathercreations.com/loop"><span aria-hidden="true" class="nf-dot" style="--va:#6E93B5"></span><span class="nf-num">I</span><span class="nf-vol">The Loop</span><span class="nf-desc">The machine that learns you</span></a></li><li class="nf-row" style="--nf-i:1"><a href="https://noblefathercreations.com/press"><span aria-hidden="true" class="nf-dot" style="--va:#E8C879"></span><span class="nf-num">II</span><span class="nf-vol">The Press</span><span class="nf-desc">Real wax, a voice inside</span></a></li><li class="nf-row" style="--nf-i:2"><a href="https://noblefathercreations.com/portals"><span aria-hidden="true" class="nf-dot" style="--va:#7FD9D4"></span><span class="nf-num">III</span><span class="nf-vol">The Portals</span><span class="nf-desc">Strontium glow, no battery</span></a></li><li class="nf-row" style="--nf-i:3"><a href="https://noblefathercreations.com/shadowroot"><span aria-hidden="true" class="nf-dot" style="--va:#D9964A"></span><span class="nf-num">IV</span><span class="nf-vol">The Root</span><span class="nf-desc">A shadow work practice</span></a></li><li class="nf-row nf-here" style="--nf-i:4"><a  href="https://noblefathercreations.com/scale"><span aria-hidden="true" class="nf-dot" style="--va:#9B8FA8"></span><span class="nf-num">V</span><span class="nf-vol">The Weighing<span aria-hidden="true" class="nf-here-dot"></span></span><span class="nf-desc">How to be right about people</span></a></li><li class="nf-row" style="--nf-i:5"><a href="https://noblefathercreations.com/faith"><span aria-hidden="true" class="nf-dot" style="--va:#C29A52"></span><span class="nf-num">VI</span><span class="nf-vol">The Sacred Divide</span><span class="nf-desc">Honor the faith, name the machinery</span></a></li><li class="nf-row" style="--nf-i:6"><a href="https://noblefathercreations.com/fractal"><span aria-hidden="true" class="nf-dot" style="--va:#E5A93C"></span><span class="nf-num">VII</span><span class="nf-vol">The Fractal</span><span class="nf-desc">One pattern runs the world</span></a></li><li class="nf-row" style="--nf-i:7"><a href="https://noblefathercreations.com/fracture"><span aria-hidden="true" class="nf-dot" style="--va:#C9A35B"></span><span class="nf-num">VIII</span><span class="nf-vol">The Fracture</span><span class="nf-desc">The reading edition</span></a></li><li class="nf-row" style="--nf-i:8"><a href="https://noblefathercreations.com/feminine"><span aria-hidden="true" class="nf-dot" style="--va:#C85F7E"></span><span class="nf-num">IX</span><span class="nf-vol">The Sovereign Divine Feminine</span><span class="nf-desc">A field guide</span></a></li><li class="nf-row" style="--nf-i:9"><a href="https://noblefathercreations.com/children"><span aria-hidden="true" class="nf-dot" style="--va:#FFC23D"></span><span class="nf-num">X</span><span class="nf-vol">Playground Protectors</span><span class="nf-desc">Shaela’s guide for brave kids</span></a></li><li class="nf-row" style="--nf-i:10"><a href="https://noblefathercreations.com/wook"><span aria-hidden="true" class="nf-dot" style="--va:#D8FF3D"></span><span class="nf-num">XI</span><span class="nf-vol">The Festie Codex</span><span class="nf-desc">The gate — attendee’s cut</span></a></li><li class="nf-row" style="--nf-i:11"><a href="https://noblefathercreations.com/playbook"><span aria-hidden="true" class="nf-dot" style="--va:#8A8071"></span><span class="nf-num">XII</span><span class="nf-vol">The Pattern Decoder</span><span class="nf-desc">335 tactics, decoded</span></a></li><li class="nf-row" style="--nf-i:12"><a href="https://noblefathercreations.com/music"><span aria-hidden="true" class="nf-dot" style="--va:#C9A24A"></span><span class="nf-num">XIII</span><span class="nf-vol">The Listening Room</span><span class="nf-desc">Free to stream</span></a></li><li class="nf-row" style="--nf-i:13"><a href="https://noblefathercreations.com/festival"><span aria-hidden="true" class="nf-dot" style="--va:#E8C879"></span><span class="nf-num">XIV</span><span class="nf-vol">The Festie Bible</span><span class="nf-desc">Twelve guides for the festival world</span></a></li><li class="nf-row" style="--nf-i:14"><a href="https://noblefathercreations.com/resin"><span aria-hidden="true" class="nf-dot" style="--va:#7FD6C2"></span><span class="nf-num">XV</span><span class="nf-vol">The Casting</span><span class="nf-desc">Eco-resin, hand-painted</span></a></li><li class="nf-row" style="--nf-i:15"><a href="https://noblefathercreations.com/longafter"><span aria-hidden="true" class="nf-dot" style="--va:#D9846A"></span><span class="nf-num">XVI</span><span class="nf-vol">The Long After</span><span class="nf-desc">What happens once you’ve left</span></a></li><li class="nf-row" style="--nf-i:16"><a href="https://noblefathercreations.com/silence"><span aria-hidden="true" class="nf-dot" style="--va:#93A7B8"></span><span class="nf-num">XVII</span><span class="nf-vol">The Silence</span><span class="nf-desc">For men nobody thought to ask</span></a></li><li class="nf-row" style="--nf-i:17"><a href="https://noblefathercreations.com/atwill"><span aria-hidden="true" class="nf-dot" style="--va:#C98A2E"></span><span class="nf-num">XVIII</span><span class="nf-vol">At Will</span><span class="nf-desc">The coercive workplace</span></a></li><li class="nf-row" style="--nf-i:18"><a href="https://noblefathercreations.com/repair"><span aria-hidden="true" class="nf-dot" style="--va:#A8474F"></span><span class="nf-num">XIX</span><span class="nf-vol">The Repair</span><span class="nf-desc">For the person on the other side of it</span></a></li><li class="nf-row" style="--nf-i:19"><a href="https://noblefathercreations.com/slowtake"><span aria-hidden="true" class="nf-dot" style="--va:#B99A3F"></span><span class="nf-num">XX</span><span class="nf-vol">The Slow Take</span><span class="nf-desc">Coercion in later life</span></a></li><li class="nf-row" style="--nf-i:20"><a href="https://noblefathercreations.com/nfc/"><span aria-hidden="true" class="nf-dot" style="--va:#C9A35B"></span><span class="nf-num">XXI</span><span class="nf-vol">How to Program NFC Tags</span><span class="nf-desc">139 recipes, iPhone &amp; Android</span></a></li></ul><div class="nf-panel-foot">Bound by hand in the study — twenty-one volumes &amp; counting.</div></nav></div>
+<section class="dec" aria-labelledby="dec-h"><h2 id="dec-h">Name the pattern in the Pattern Decoder</h2><ul><li><a href="/playbook/performance-framework-manipulation">Performance Framework Manipulation</a></li><li><a href="/playbook/institutional-betrayal">Institutional Betrayal</a></li><li><a href="/playbook/legal-administrative-threats">Legal / Administrative Threats</a></li><li><a href="/playbook/administrative-escalation">Administrative Escalation</a></li><li><a href="/playbook">Every pattern in the Pattern Decoder</a></li></ul></section></article><details class="sources"><summary>Sources for this page</summary><ul><li>Smith, C. P., &amp; Freyd, J. J. (2014). Institutional betrayal. <em>American Psychologist</em>, 69(6), 575–587. https://doi.org/10.1037/a0037564</li></ul><p><a href="/scale/sources">Every source in the book, in one list</a></p></details><nav class="next" aria-labelledby="nx-h"><h2 id="nx-h">Next, if this is you</h2><ul><li><a href="/scale/when-you-both-say-victim"><small>Next</small>When you both say you’re the victim</a></li><li><a href="/scale/when-weighing-stops"><small>Related</small>When weighing stops</a></li><li><a href="/scale/this-book-in-the-wrong-hands"><small>Related</small>This book in the wrong hands</a></li></ul></nav><aside class="end" aria-label="Who made this"><p>Made by Shae Stovell, a father who needed this map and couldn&#x27;t find one. <a href="/about">Who made this →</a></p><p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p></aside></main>
+<footer><div class="wrap"><p>&copy; 2026 Shae Stovell &middot; Free forever. Share it freely with credit, under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a> (no selling, no edited copies).</p><p>A thinking tool, not a diagnosis, legal or therapeutic advice. If you are in danger, contact your local emergency services. <a href="/scale/limits">What this book can’t do</a>.</p><nav aria-label="More"><a href="/scale">The Weighing</a><a href="/scale/contents">Every chapter</a><a href="/scale/search">Search</a><a href="/scale/all">The whole book on one page</a><a href="/scale/sources">Sources</a><a href="/playbook">The Pattern Decoder</a><a href="/topics">All topics</a><a href="/about">Who made this</a><a href="/">Noble Father Creations</a></nav><button class="disc" type="button" data-discreet aria-pressed="false" data-js>Discreet mode</button></div></footer>
+<div class="nf-chrome" data-nf-page="silence" id="nf-chrome"><div aria-hidden="true" class="nf-veil"></div><button aria-controls="nf-panel" aria-expanded="false" aria-label="Open the Catalogue — Noble Father Creations" class="nf-seal" type="button">NF</button><div aria-hidden="true" class="nf-scrim"></div><nav aria-hidden="true" aria-label="The Catalogue" class="nf-panel" id="nf-panel"><div class="nf-panel-head"><div><div class="nf-eyebrow">Noble Father Creations</div><h2 class="nf-panel-title">The Catalogue</h2></div><button aria-label="Close the Catalogue" class="nf-close" type="button">✕</button></div><ul class="nf-toc"><li class="nf-row" style="--nf-i:0"><a href="https://noblefathercreations.com/loop"><span class="nf-dot" style="--va:#6E93B5" aria-hidden="true"></span><span class="nf-num">I</span><span class="nf-vol">The Loop</span><span class="nf-desc">The machine that learns you</span></a></li><li class="nf-row" style="--nf-i:1"><a href="https://noblefathercreations.com/press"><span class="nf-dot" style="--va:#E8C879" aria-hidden="true"></span><span class="nf-num">II</span><span class="nf-vol">The Press</span><span class="nf-desc">Real wax, a voice inside</span></a></li><li class="nf-row" style="--nf-i:2"><a href="https://noblefathercreations.com/portals"><span class="nf-dot" style="--va:#7FD9D4" aria-hidden="true"></span><span class="nf-num">III</span><span class="nf-vol">The Portals</span><span class="nf-desc">Strontium glow, no battery</span></a></li><li class="nf-row" style="--nf-i:3"><a href="https://noblefathercreations.com/shadowroot"><span class="nf-dot" style="--va:#D9964A" aria-hidden="true"></span><span class="nf-num">IV</span><span class="nf-vol">The Root</span><span class="nf-desc">A shadow work practice</span></a></li><li class="nf-row nf-here" style="--nf-i:4"><a href="https://noblefathercreations.com/scale" aria-current="page"><span class="nf-dot" style="--va:#9B8FA8" aria-hidden="true"></span><span class="nf-num">V</span><span class="nf-vol">The Weighing<span class="nf-here-dot" aria-hidden="true"></span></span><span class="nf-desc">How to be right about people</span></a></li><li class="nf-row" style="--nf-i:5"><a href="https://noblefathercreations.com/faith"><span class="nf-dot" style="--va:#C29A52" aria-hidden="true"></span><span class="nf-num">VI</span><span class="nf-vol">The Sacred Divide</span><span class="nf-desc">Honor the faith, name the machinery</span></a></li><li class="nf-row" style="--nf-i:6"><a href="https://noblefathercreations.com/fractal"><span class="nf-dot" style="--va:#E5A93C" aria-hidden="true"></span><span class="nf-num">VII</span><span class="nf-vol">The Fractal</span><span class="nf-desc">One pattern runs the world</span></a></li><li class="nf-row" style="--nf-i:7"><a href="https://noblefathercreations.com/fracture"><span class="nf-dot" style="--va:#C9A35B" aria-hidden="true"></span><span class="nf-num">VIII</span><span class="nf-vol">The Fracture</span><span class="nf-desc">The reading edition</span></a></li><li class="nf-row" style="--nf-i:8"><a href="https://noblefathercreations.com/feminine"><span class="nf-dot" style="--va:#C85F7E" aria-hidden="true"></span><span class="nf-num">IX</span><span class="nf-vol">The Sovereign Divine Feminine</span><span class="nf-desc">A field guide</span></a></li><li class="nf-row" style="--nf-i:9"><a href="https://noblefathercreations.com/children"><span class="nf-dot" style="--va:#FFC23D" aria-hidden="true"></span><span class="nf-num">X</span><span class="nf-vol">Playground Protectors</span><span class="nf-desc">Shaela&#8217;s guide for brave kids</span></a></li><li class="nf-row" style="--nf-i:10"><a href="https://noblefathercreations.com/wook"><span class="nf-dot" style="--va:#D8FF3D" aria-hidden="true"></span><span class="nf-num">XI</span><span class="nf-vol">The Festie Codex</span><span class="nf-desc">The gate &mdash; attendee&#8217;s cut</span></a></li><li class="nf-row" style="--nf-i:11"><a href="https://noblefathercreations.com/playbook"><span class="nf-dot" style="--va:#8A8071" aria-hidden="true"></span><span class="nf-num">XII</span><span class="nf-vol">The Pattern Decoder</span><span class="nf-desc">335 tactics, decoded</span></a></li><li class="nf-row" style="--nf-i:12"><a href="https://noblefathercreations.com/music"><span class="nf-dot" style="--va:#C9A24A" aria-hidden="true"></span><span class="nf-num">XIII</span><span class="nf-vol">The Listening Room</span><span class="nf-desc">Free to stream</span></a></li><li class="nf-row" style="--nf-i:13"><a href="https://noblefathercreations.com/festival"><span class="nf-dot" style="--va:#E8C879" aria-hidden="true"></span><span class="nf-num">XIV</span><span class="nf-vol">The Festie Bible</span><span class="nf-desc">Twelve guides for the festival world</span></a></li><li class="nf-row" style="--nf-i:14"><a href="https://noblefathercreations.com/resin"><span class="nf-dot" style="--va:#7FD6C2" aria-hidden="true"></span><span class="nf-num">XV</span><span class="nf-vol">The Casting</span><span class="nf-desc">Eco-resin, hand-painted</span></a></li><li class="nf-row" style="--nf-i:15"><a href="https://noblefathercreations.com/longafter"><span class="nf-dot" style="--va:#D9846A" aria-hidden="true"></span><span class="nf-num">XVI</span><span class="nf-vol">The Long After</span><span class="nf-desc">What happens once you&#8217;ve left</span></a></li><li class="nf-row" style="--nf-i:16"><a href="https://noblefathercreations.com/silence"><span class="nf-dot" style="--va:#93A7B8" aria-hidden="true"></span><span class="nf-num">XVII</span><span class="nf-vol">The Silence</span><span class="nf-desc">For men nobody thought to ask</span></a></li><li class="nf-row" style="--nf-i:17"><a href="https://noblefathercreations.com/atwill"><span class="nf-dot" style="--va:#C98A2E" aria-hidden="true"></span><span class="nf-num">XVIII</span><span class="nf-vol">At Will</span><span class="nf-desc">The coercive workplace</span></a></li><li class="nf-row" style="--nf-i:18"><a href="https://noblefathercreations.com/repair"><span class="nf-dot" style="--va:#A8474F" aria-hidden="true"></span><span class="nf-num">XIX</span><span class="nf-vol">The Repair</span><span class="nf-desc">For the person on the other side of it</span></a></li><li class="nf-row" style="--nf-i:19"><a href="https://noblefathercreations.com/slowtake"><span class="nf-dot" style="--va:#B99A3F" aria-hidden="true"></span><span class="nf-num">XX</span><span class="nf-vol">The Slow Take</span><span class="nf-desc">Coercion in later life</span></a></li><li class="nf-row" style="--nf-i:20"><a href="https://noblefathercreations.com/nfc/"><span class="nf-dot" style="--va:#C9A35B" aria-hidden="true"></span><span class="nf-num">XXI</span><span class="nf-vol">How to Program NFC Tags</span><span class="nf-desc">139 recipes, iPhone &amp; Android</span></a></li></ul><div class="nf-panel-foot">Bound by hand in the study &mdash; twenty-one volumes &amp; counting.</div></nav></div>
 <script id="nf-chrome-js">
 (function(){
-var root=document.getElementById('nf-chrome');if(!root)return;
-var seal=root.querySelector('.nf-seal'),scrim=root.querySelector('.nf-scrim'),
-panel=root.querySelector('.nf-panel'),close=root.querySelector('.nf-close');
-var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function open(){root.classList.add('nf-open');seal.setAttribute('aria-expanded','true');
-panel.removeAttribute('aria-hidden');close.focus({preventScroll:true})}
-function shut(){root.classList.remove('nf-open');seal.setAttribute('aria-expanded','false');
-panel.setAttribute('aria-hidden','true');seal.focus({preventScroll:true})}
-seal.addEventListener('click',open);
-close.addEventListener('click',shut);
-scrim.addEventListener('click',shut);
-document.addEventListener('keydown',function(e){
-if(e.key==='Escape'&&root.classList.contains('nf-open')){
-e.preventDefault();e.stopImmediatePropagation();shut();return}
-if(!root.classList.contains('nf-open'))return;
-if(e.key==='ArrowDown'||e.key==='ArrowUp'){
-var links=[].slice.call(panel.querySelectorAll('.nf-row a'));
-var i=links.indexOf(document.activeElement);
-var next=e.key==='ArrowDown'?(i+1)%links.length:(i-1+links.length)%links.length;
-links[next].focus();e.preventDefault();e.stopImmediatePropagation();
-}},true);
-var ribbon=root.querySelector('.nf-ribbon');
-if(ribbon&&!reduced){
-var tick=false;
-function prog(){
-var d=document.documentElement;
-var max=d.scrollHeight-innerHeight;
-ribbon.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';
-tick=false;
-}
-addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(prog)}},
-{passive:true});
-prog();
-}
-var cfg=root.getAttribute('data-nf-reveal');
-if(cfg&&!reduced&&'IntersectionObserver' in window){
-try{cfg=JSON.parse(cfg)}catch(_){cfg=null}
-if(cfg){
-var targets=[];
-cfg.forEach(function(pair){
-document.querySelectorAll(pair[0]).forEach(function(el){
-if(el.closest('.nf-chrome'))return;
-var r=el.getBoundingClientRect();
-if(r.top<innerHeight*.86)return;          // already on screen: leave it
-if(el.offsetHeight>innerHeight*1.1)return; // whole-chapter blocks reveal per-child, not wholesale
-el.classList.add('nf-r');
-if(pair[1]==='pop')el.classList.add('nf-pop');
-targets.push(el);
-});
-});
-var seen=0;
-function show(el){
-if(el.classList.contains('nf-in'))return;
-el.style.setProperty('--nf-d',(Math.min(seen++%4,3)*70)+'ms');
-el.classList.add('nf-in');
-io.unobserve(el);
-targets=targets.filter(function(t){return t!==el});
-setTimeout(function(){el.classList.remove('nf-r','nf-pop','nf-in');
-el.style.removeProperty('--nf-d')},1400);
-}
-var io=new IntersectionObserver(function(entries){
-entries.forEach(function(en){if(en.isIntersecting)show(en.target)});
-},{rootMargin:'0px 0px -6% 0px',threshold:0});
-targets.forEach(function(el){io.observe(el)});
-var sTick=false;
-addEventListener('scroll',function(){
-if(sTick||!targets.length)return;sTick=true;
-requestAnimationFrame(function(){
-targets.slice().forEach(function(el){
-if(el.getBoundingClientRect().top<innerHeight*.94)show(el);
-});
-sTick=false;
-});
-},{passive:true});
-}
-}
-window.NFsplit=function(el){
-if(!el||el.dataset.nfSplitDone)return;
-var text=el.textContent, frag=document.createDocumentFragment(), i=0;
-text.split('').forEach(function(c){
-var s=document.createElement('span');
-s.className='nf-ch';s.textContent=c;
-s.style.setProperty('--i',i++);
-frag.appendChild(s);
-});
-el.textContent='';el.appendChild(frag);
-el.dataset.nfSplitDone='1';
-el.setAttribute('aria-label',text);
-};
-window.NFreplay=function(el){
-if(!el)return;
-el.classList.add('nf-replay');
-void el.offsetWidth;                 // force reflow so the animation restarts
-el.classList.remove('nf-replay');
-};
-if(!reduced)document.querySelectorAll('[data-nf-split]').forEach(window.NFsplit);
-if(!reduced&&'IntersectionObserver' in window){
-var cio=new IntersectionObserver(function(es){
-es.forEach(function(en){
-if(!en.isIntersecting)return;
-var el=en.target, raw=el.textContent.trim(), to=parseInt(raw,10);
-cio.unobserve(el);
-if(isNaN(to))return;
-var t0=null, dur=900;
-function step(ts){
-if(!t0)t0=ts;
-var p=Math.min(1,(ts-t0)/dur);
-el.textContent=Math.round(to*(1-Math.pow(1-p,3)));
-if(p<1)requestAnimationFrame(step);else el.textContent=raw;
-}
-requestAnimationFrame(step);
-});
-},{threshold:.6});
-document.querySelectorAll('[data-nf-count]').forEach(function(el){cio.observe(el)});
-}
-var veil=root.querySelector('.nf-veil');
-var nativeVT = !!document.startViewTransition &&
-CSS.supports('view-transition-name','nf-seal');
-document.addEventListener('click',function(e){
-if(nativeVT||reduced||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
-var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
-if(!a||a.target==='_blank')return;
-var href=a.getAttribute('href');
-if(!href||href.charAt(0)==='#'||/^(mailto|tel|javascript):/.test(href))return;
-var u;try{u=new URL(a.href,location.href)}catch(_){return}
-if(u.origin!==location.origin)return;
-if(u.pathname===location.pathname&&u.hash)return;
-e.preventDefault();
-veil.classList.add('nf-veil-out');
-setTimeout(function(){location.href=a.href},190);
-},true);
-window.addEventListener('pageshow',function(e){
-if(e.persisted)veil.classList.remove('nf-veil-out')});
+  var root=document.getElementById('nf-chrome');if(!root)return;
+  var seal=root.querySelector('.nf-seal'),scrim=root.querySelector('.nf-scrim'),
+      panel=root.querySelector('.nf-panel'),close=root.querySelector('.nf-close');
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function open(){root.classList.add('nf-open');seal.setAttribute('aria-expanded','true');
+    panel.removeAttribute('aria-hidden');close.focus({preventScroll:true})}
+  function shut(){root.classList.remove('nf-open');seal.setAttribute('aria-expanded','false');
+    panel.setAttribute('aria-hidden','true');seal.focus({preventScroll:true})}
+  seal.addEventListener('click',open);
+  close.addEventListener('click',shut);
+  scrim.addEventListener('click',shut);
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&root.classList.contains('nf-open')){
+      /* This book binds Escape to its emergency exit, which blanks the page.
+         Closing the catalogue must not also do that -- capture phase plus
+         stopImmediatePropagation keeps Escape from reaching that handler. */
+      e.preventDefault();e.stopImmediatePropagation();shut();return}
+    if(!root.classList.contains('nf-open'))return;
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+      var links=[].slice.call(panel.querySelectorAll('.nf-row a'));
+      var i=links.indexOf(document.activeElement);
+      var next=e.key==='ArrowDown'?(i+1)%links.length:(i-1+links.length)%links.length;
+      links[next].focus();e.preventDefault();e.stopImmediatePropagation();
+    }},true);
+  // bookmark ribbon — reading progress as a strip of gilding
+  var ribbon=root.querySelector('.nf-ribbon');
+  if(ribbon&&!reduced){
+    var tick=false;
+    function prog(){
+      var d=document.documentElement;
+      var max=d.scrollHeight-innerHeight;
+      ribbon.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';
+      tick=false;
+    }
+    addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(prog)}},
+      {passive:true});
+    prog();
+  }
+  // scroll-reveal engine — hides nothing unless it is running
+  var cfg=root.getAttribute('data-nf-reveal');
+  if(cfg&&!reduced&&'IntersectionObserver' in window){
+    try{cfg=JSON.parse(cfg)}catch(_){cfg=null}
+    if(cfg){
+      var targets=[];
+      cfg.forEach(function(pair){
+        document.querySelectorAll(pair[0]).forEach(function(el){
+          if(el.closest('.nf-chrome'))return;
+          var r=el.getBoundingClientRect();
+          if(r.top<innerHeight*.86)return;          // already on screen: leave it
+          if(el.offsetHeight>innerHeight*1.1)return; // whole-chapter blocks reveal per-child, not wholesale
+          el.classList.add('nf-r');
+          if(pair[1]==='pop')el.classList.add('nf-pop');
+          targets.push(el);
+        });
+      });
+      var seen=0;
+      function show(el){
+        if(el.classList.contains('nf-in'))return;
+        el.style.setProperty('--nf-d',(Math.min(seen++%4,3)*70)+'ms');
+        el.classList.add('nf-in');
+        io.unobserve(el);
+        targets=targets.filter(function(t){return t!==el});
+        setTimeout(function(){el.classList.remove('nf-r','nf-pop','nf-in');
+          el.style.removeProperty('--nf-d')},1400);
+      }
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(en){if(en.isIntersecting)show(en.target)});
+      },{rootMargin:'0px 0px -6% 0px',threshold:0});
+      targets.forEach(function(el){io.observe(el)});
+      // sweep fallback: anything scrolled to (or past) always reveals
+      var sTick=false;
+      addEventListener('scroll',function(){
+        if(sTick||!targets.length)return;sTick=true;
+        requestAnimationFrame(function(){
+          targets.slice().forEach(function(el){
+            if(el.getBoundingClientRect().top<innerHeight*.94)show(el);
+          });
+          sTick=false;
+        });
+      },{passive:true});
+    }
+  }
+  /* ---- shared motion utilities ---- */
+  // split into letters so headlines can arrive a character at a time
+  window.NFsplit=function(el){
+    if(!el||el.dataset.nfSplitDone)return;
+    var text=el.textContent, frag=document.createDocumentFragment(), i=0;
+    text.split('').forEach(function(c){
+      var s=document.createElement('span');
+      s.className='nf-ch';s.textContent=c;
+      s.style.setProperty('--i',i++);
+      frag.appendChild(s);
+    });
+    el.textContent='';el.appendChild(frag);
+    el.dataset.nfSplitDone='1';
+    el.setAttribute('aria-label',text);
+  };
+  window.NFreplay=function(el){
+    if(!el)return;
+    el.classList.add('nf-replay');
+    void el.offsetWidth;                 // force reflow so the animation restarts
+    el.classList.remove('nf-replay');
+  };
+  if(!reduced)document.querySelectorAll('[data-nf-split]').forEach(window.NFsplit);
+
+  // numerals that count up when they first come into view
+  if(!reduced&&'IntersectionObserver' in window){
+    var cio=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(!en.isIntersecting)return;
+        var el=en.target, raw=el.textContent.trim(), to=parseInt(raw,10);
+        cio.unobserve(el);
+        if(isNaN(to))return;
+        var t0=null, dur=900;
+        function step(ts){
+          if(!t0)t0=ts;
+          var p=Math.min(1,(ts-t0)/dur);
+          el.textContent=Math.round(to*(1-Math.pow(1-p,3)));
+          if(p<1)requestAnimationFrame(step);else el.textContent=raw;
+        }
+        requestAnimationFrame(step);
+      });
+    },{threshold:.6});
+    document.querySelectorAll('[data-nf-count]').forEach(function(el){cio.observe(el)});
+  }
+
+  // ink-veil exit: internal same-origin links leave through the dark.
+  // Where the browser does real cross-document view transitions, stand down
+  // and let it morph instead — the seal stays put across the navigation.
+  var veil=root.querySelector('.nf-veil');
+  var nativeVT = !!document.startViewTransition &&
+                 CSS.supports('view-transition-name','nf-seal');
+  document.addEventListener('click',function(e){
+    if(nativeVT||reduced||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
+    var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
+    if(!a||a.target==='_blank')return;
+    var href=a.getAttribute('href');
+    if(!href||href.charAt(0)==='#'||/^(mailto|tel|javascript):/.test(href))return;
+    var u;try{u=new URL(a.href,location.href)}catch(_){return}
+    if(u.origin!==location.origin)return;
+    if(u.pathname===location.pathname&&u.hash)return;
+    e.preventDefault();
+    veil.classList.add('nf-veil-out');
+    setTimeout(function(){location.href=a.href},190);
+  },true);
+  window.addEventListener('pageshow',function(e){
+    if(e.persisted)veil.classList.remove('nf-veil-out')});
 })();
 </script>
-<script defer src="/scale/f/core.js?v=ef402af7"></script><script defer src="/scale/f/opener.js?v=ef402af7"></script><script defer src="/scale/f/themer.js?v=ef402af7"></script>
+<script>
+(function(){var O={"1": "you-learned-to-see-this-is-how-you-learn-to-weigh", "2": "this-book-in-the-wrong-hands", "3": "the-two-errors-and-what-they-actually-cost", "4": "most-people-most-days", "5": "the-gradient", "6": "your-detector-has-a-history", "7": "the-gut-sensor-or-smoke-alarm", "8": "grief-in-the-costume-of-analysis", "9": "the-retrospective-rewrite", "10": "the-state-youre-judging-from", "11": "the-reference-sample", "12": "what-is-evidence", "13": "one-thing-is-not-a-pattern", "14": "the-file-that-builds-itself", "15": "the-discipline-of-three-explanations", "16": "the-boring-explanations", "17": "intent-impact-and-the-mind-reading-trap", "18": "secondhand-accounts", "19": "judging-strangers-through-screens", "20": "before-you-test-is-testing-safe", "21": "the-naming-test", "22": "repair-and-apologys-counterfeit", "23": "the-cost-of-no", "24": "is-it-you-or-is-it-everyone", "25": "power-changes-the-meaning", "26": "difference-is-not-malice", "27": "institutions-weigh-differently", "28": "am-i-the-one-doing-it", "29": "the-vocabulary-as-a-weapon", "30": "who-benefits-from-your-verdict", "31": "being-wrong-well", "32": "assessment-is-not-decision", "33": "when-you-cant-ever-know", "34": "scoring-your-own-past-calls", "35": "certainty-is-the-tell", "36": "helping-someone-else-weigh", "37": "when-weighing-stops", "38": "trust-as-a-skill-you-rebuild"},R={"card": "field-card", "limits": "limits"},h=location.hash,m;
+if((m=h.match(/^#\/c\/(\d+)/))&&O[m[1]])location.replace('/scale/'+O[m[1]]);
+else if((m=h.match(/^#\/(\w+)/))&&R[m[1]])location.replace('/scale/'+R[m[1]]);
+var D=document,H=D.documentElement,$$=function(q){return D.querySelectorAll(q)};
+function leave(){try{document.title='New Tab';document.body.innerHTML='';}catch(e){}location.replace('about:blank');}
+D.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-leave]');if(t){e.preventDefault();leave();}});
+addEventListener('beforeprint',function(){$$('details').forEach(function(d){d.open=true})});
+var esc=0;D.addEventListener('keydown',function(e){if(e.key!=='Escape'||D.querySelector('.nf-open,[data-nf-open]'))return;
+var n=Date.now();if(n-esc<1500)leave();else esc=n;});
+/* nothing below stores anything: every setting lives in memory and resets on reload */
+function steps(on){H.classList.toggle('steps',on);$$('[data-mode]').forEach(function(b){b.setAttribute('aria-pressed',String((b.dataset.mode==='steps')===on))});
+$$('[data-mode-toggle]').forEach(function(b){b.setAttribute('aria-pressed',String(on));b.textContent=on?'Full read':'Just the steps'});}
+$$('[data-mode]').forEach(function(b){b.onclick=function(){steps(b.dataset.mode==='steps')}});
+$$('[data-mode-toggle]').forEach(function(b){b.onclick=function(){steps(!H.classList.contains('steps'))}});
+var title0=D.title,disc=false,fav=null;$$('[data-discreet]').forEach(function(b){b.onclick=function(){disc=!disc;D.title=disc?'Reading':title0;
+if(disc){fav=D.createElement('link');fav.rel='icon';fav.href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%23888%22/%3E%3C/svg%3E';D.head.appendChild(fav)}
+else if(fav){D.head.removeChild(fav);fav=null}$$('[data-discreet]').forEach(function(x){x.setAttribute('aria-pressed',String(disc))});}});
+function flash(b,t,t0){b.textContent=t;clearTimeout(b._t);b._t=setTimeout(function(){b.textContent=t0},2000)}
+$$('.dv-copy').forEach(function(b){if(!navigator.clipboard){b.hidden=true;return}b.onclick=function(){
+var x=b.closest('.dv').querySelector('.dv-t').textContent.trim(),q=x.match(/\u201c[^\u201d]+\u201d/g);if(q)x=q.map(function(s){return s.slice(1,-1)}).join(' ');
+navigator.clipboard.writeText(x).then(function(){flash(b,'Copied','Copy')})}});
+$$('[data-share]').forEach(function(b){b.onclick=function(){var u=location.href.split('#')[0];
+if(navigator.share)navigator.share({title:D.title,url:u}).catch(function(){});
+else if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){flash(b,'Link copied','Share this page')});}});
+var bar=D.querySelector('.prog i');if(bar){var f=0;addEventListener('scroll',function(){if(f)return;f=requestAnimationFrame(function(){f=0;
+var d=H.scrollHeight-innerHeight;bar.style.transform='scaleX('+(d>0?Math.min(1,scrollY/d):0)+')'})},{passive:true});}
+})();
+</script><script>(function(){function txt(e){return e.textContent.replace(/\s+/g," ").trim()}
+document.querySelectorAll(".blk-tool").forEach(function(c){var b=document.createElement("button");b.type="button";b.className="copycard";b.textContent="Copy this card";b.addEventListener("click",function(){var n=c.querySelector(".blk-k"),w=c.querySelector(".when"),a=c.querySelector(".ask");var s=[n&&txt(n),w&&txt(w),a&&txt(a)].filter(Boolean).join("\n");var done=function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy this card"},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,function(){})}});c.appendChild(b)});
+document.querySelectorAll("ul.sort").forEach(function(u){var all=u.querySelectorAll("details");if(all.length<3)return;var s=document.createElement("p");s.className="sort-count";s.setAttribute("role","status");s.setAttribute("aria-live","polite");u.parentNode.insertBefore(s,u);var upd=function(){var n=u.querySelectorAll("details[open]").length;s.textContent=n?n+" of "+all.length+" checked":""};all.forEach(function(d){d.addEventListener("toggle",upd)})})})();</script><script>(function(){document.querySelectorAll(".blk-check").forEach(function(b){var box=b.nextElementSibling;if(!box||!box.classList.contains("blk-danger"))return;var l=document.createElement("p");l.className="gate-live";l.setAttribute("role","status");b.appendChild(l);b.addEventListener("change",function(){var on=b.querySelector("input:checked");box.classList.toggle("is-on",!!on);l.textContent=on?"You ticked a line. Don’t test. Read the box below.":""})})})();</script><script>(function(){var y=0,q=false;function on(){var c=window.scrollY;if(c>140&&c>y+6)document.body.classList.add("bar-hide");else if(c<y-6||c<=140)document.body.classList.remove("bar-hide");y=c;q=false}
+addEventListener("scroll",function(){if(!q){q=true;requestAnimationFrame(on)}},{passive:true});
+document.addEventListener("focusin",function(e){if(e.target.closest&&e.target.closest(".bar"))document.body.classList.remove("bar-hide")})})();</script><script>(function(){
+document.querySelectorAll('ol.path>li[id^="part-"]').forEach(function(li){var h=li.querySelector('h3'),ol=li.querySelector('ol');if(!h||!ol)return;
+var d=document.createElement('details'),s=document.createElement('summary');s.innerHTML=h.innerHTML+'<span class="cnt">'+ol.children.length+' chapters</span>';
+d.id=h.id;h.removeAttribute('id');d.appendChild(s);d.appendChild(ol);h.replaceWith(d);if(location.hash==='#'+li.id)d.open=true;});
+document.querySelectorAll('ul.sort').forEach(function(ul){var it=[].slice.call(ul.children);if(it.length<=5)return;
+it.forEach(function(li,i){if(i>=4)li.classList.add('batch-hidden');});var b=document.createElement('button');b.type='button';b.className='sort-more';
+function l(){var n=ul.querySelectorAll('.batch-hidden').length;b.textContent=n?('Show '+Math.min(4,n)+' more'+(n>4?' ('+n+' left)':'')):'';b.hidden=!n;}
+b.addEventListener('click',function(){[].slice.call(ul.querySelectorAll('.batch-hidden'),0,4).forEach(function(li){li.classList.remove('batch-hidden');});l();});ul.after(b);l();});
+window.addEventListener('beforeprint',function(){document.querySelectorAll('.batch-hidden').forEach(function(li){li.classList.remove('batch-hidden');});document.querySelectorAll('.path details').forEach(function(d){d.open=true;});});
+})();</script>
 <script defer type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c8d1aea530814aea8c7a92baa2accef3"}'></script>
 </body>
 </html>

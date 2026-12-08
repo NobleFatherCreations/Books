@@ -23,7 +23,7 @@ Think of it like this. Picture a driving-school car with two sets of pedals: the
 - **Enthusiasm** drives fast, and slows down when you press your brake. They might be a bit disappointed, but they still slow down.
 - **Love bombing** drives fast, and treats your brake as a fault. It argues with the pedal, sulks about the pedal, or puts its foot down harder.
 
-That's why pace on its own proves nothing. Lots of decent people are fast. What tells you something is the speed after you've pressed the brake.
+That's why pace on its own proves nothing. Lots of decent people are fast. What tells you something is the speed after you've pressed the brake. (The term comes from 1970s cult recruitment; the psychologist Margaret Singer described the tactic in *Cults in Our Midst*.)
 
 ::: ask
 Ask yourself: have I actually pressed the brake yet, or only worried about it at 1am?
@@ -143,6 +143,7 @@ Someone new comes with no history, which is why you watch the brake. Your family
 ## Sources
 
 - Hall, J. A. (2019). How many hours does it take to make a friend? *Journal of Social and Personal Relationships*, 36(4), 1278–1296. https://doi.org/10.1177/0265407518761225
+- Singer, M. T., with Lalich, J. (1995). *Cults in our midst*. Jossey-Bass.
 
 === weighing-family
 title: Weighing your own family

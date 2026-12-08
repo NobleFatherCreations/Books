@@ -27,7 +27,7 @@ BOOKS = [  # (slug, title, globs)  live copies only; _undeployed is skipped
     ("fractal", "The Fractal", ["library/fractal/**/*.html"]),
     ("fractal2", "Fractal²", ["library/fractal2/**/*.html"]),
     ("loop", "The Loop", ["library/loop/index.html"]),
-    ("scale", "The Weighing", ["library/scale/index.html"]),
+    ("scale", "The Weighing", ["library/scale/**/*.html"]),  # multi-page since v5 (Dec 2026); index.html alone missed 72 pages
     ("faith", "The Sacred Divide", ["library/faith/**/*.html"]),
     ("festival", "The Festie Bible", ["library/festival/**/*.html"]),
     ("longafter", "The Long After", ["library/longafter/**/*.html"]),  # multi-page since v5 (Nov 2026); index.html alone missed 101 pages

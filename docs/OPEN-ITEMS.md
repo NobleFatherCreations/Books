@@ -144,19 +144,22 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 ## By site
 
 ### The Weighing — live, v5.6 + rhymes
-- [ ] `scripts/credit-scan.py` still scans only `library/scale/index.html` (2,313 words) though the book is multi-page: point it at `library/scale/**/*.html` in the Weighing round, as done for Long After on 8 Dec.
+- [x] 2026-12-08 `scripts/credit-scan.py` still scans only `library/scale/index.html` (2,313 words) though the book is multi-page: point it at `library/scale/**/*.html` in the Weighing round, as done for Long After on 8 Dec.
 - Live check 8 Dec: MATCH 0/73; Netlify 2026-12-07 `6b16ac8096`; cover = MATCH (live = HEAD)
-- [ ] Credits: 2 Tier A terms not credited where used, 6 Tier B to credit once [credit audit].
+- [x] 2026-12-08 (v5.7, built, not deployed) Credits: a scan of all 73 pages found more than the 6 Dec audit. Now credited where each term is explained (gaslighting, confirmation bias, halo effect, love bombing, flying monkeys, coercive control), on 8 A to Z entries, and in a new "Terms and who coined them" list (How to use this book), with matching Sources. Tier A terms still flagged are only Pattern Decoder link labels (the Decoder page carries the credit).
 - [ ] Nobody has read the 7 Dec tone edits or the 61 rhymes yet — owner read pending.
 - [ ] Test on real Safari / real phone.
-- [ ] Swan and Snow figure to check.
-- [ ] Orphan references: Kahneman and Klein 2009 not tied to a chapter.
-- [ ] Credit the origin of "gaslighting".
-- [ ] Soften or source a few soft claims; check the DOIs in FACTS-TO-CHECK.
-- [ ] Person JSON-LD missing `url`.
-- [ ] Misuse line ("don't use this to diagnose people") and ~600-word first screen [FG].
+- [x] 2026-12-08 Swan and Snow figure checked: 108 women, violence in the previous six months, about a third classed as victims (NCJRS abstract). Matches the text.
+- [x] 2026-12-08 Kahneman and Klein 2009 now named at its claim in the-gut-sensor-or-smoke-alarm.
+- [x] 2026-12-08 Gaslighting credited to Hamilton's *Gas Light* (1938) in i-dont-remember-it-that-way and the A to Z.
+- [ ] Soften or source a few soft claims; check the DOIs in FACTS-TO-CHECK. (8 Dec: every FACTS-TO-CHECK item is marked resolved; doi.org is blocked from this session, so DOIs were not re-resolved.)
+- [x] 2026-12-08 Person JSON-LD has `url` (shared schema).
+- [ ] Misuse line ("don't use this to diagnose people") and ~600-word first screen [FG]. (8 Dec: misuse lines exist: footer "A thinking tool, not a diagnosis", How to use "It won't give verdicts about people it hasn't met", and This book in the wrong hands. First-screen length needs a browser check.)
 - [ ] `scripts/book/voice-check.py` is stale (flags tool cards); text gate only guards future drift.
-- [ ] Meta description and `llms.txt` line repeat the tagline.
+- [x] 2026-12-08 The book's own meta description and llms.txt are fine. The broken line is in `hub/llms.txt` (The Weighing's tagline repeated); `build_site.py` llms() regenerates it from the current index: fix in the homepage round.
+
+- [ ] Readability report: most chapters now end on the 7 Dec rhyme couplet (a `::: pull` block), so the handoff check reads 6/68 (was 67/68). The handoff paragraph is still there, just before the rhyme. Owner read of the rhymes decides.
+- [ ] Browser gates for v5.7 (screenshots, axe, perf): not run on 8 Dec (no Chromium). Run `bash scripts/scale-pipeline.sh` before deploy.
 
 ### The Long After
 - Live check 8 Dec: MATCH 0/102; Netlify 2026-11-23 `6b0461fd63`; cover = MATCH (live = HEAD)

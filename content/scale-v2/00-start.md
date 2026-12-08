@@ -107,7 +107,9 @@ Most of us were handed one of two settings. Some people trust everyone until it 
 
 ## What is The Weighing?
 
-The Weighing is a free book on judging people accurately. It teaches you to weigh what someone did against a few things: how common it is, how often it happens, what changes when you name it and who has the power. Here is how that works. The spine is the dial (how far along the scale a behaviour sits), plus three tests: freedom (is your life getting smaller?), repetition (does it keep happening?) and response (what do they do when you name it?). The goal is fewer mistakes in both directions.
+The Weighing is a free book on judging people accurately. It teaches you to weigh what someone did against a few things: how common it is, how often it happens, what changes when you name it and who has the power.
+
+Here is how that works. The spine is the dial (how far along the scale a behaviour sits), plus three tests: freedom (is your life getting smaller?), repetition (does it keep happening?) and response (what do they do when you name it?). The goal is fewer mistakes in both directions.
 
 It's built for the moment you need it: a text you can't read, a fight you can't size, the 2am search for "covert narcissist signs".
 
@@ -123,7 +125,9 @@ The findings in this book come from published research, and each chapter names i
 
 ## Three refusals
 
-**It won't track you.** Nothing you read or tap is stored. There are no streaks or progress bars, and you never make an account. The **Leave** button at the top blanks the page at once. One thing to know: if someone checks your phone, a private window hides your history but not what's on your screen.
+**It won't track you.** Nothing you read or tap is stored on your device. There are no ads, cookies, streaks or progress bars, and you never make an account. One anonymous visit counter (Cloudflare Web Analytics) counts page loads; it sets no cookie and records nothing about you.
+
+The **Leave** button at the top blanks the page at once. One thing to know: if someone checks your phone, a private window hides your history but not what's on your screen.
 
 **It won't give verdicts about people it hasn't met.** It can't tell you your partner is a narcissist, and neither can the stranger in the comments who has seen one screenshot. What it can do is help you weigh what you've actually seen, and decide what you'll do about it.
 
@@ -151,6 +155,34 @@ This book is for anyone who is trying to read a person and doesn't want to get i
 
 It's for people of every gender and age, in relationships of every kind. The examples switch on purpose: men get controlled in them, parents and housemates and people past sixty weigh in them, and plenty have no partner in the story at all.
 
+## Who do I contact about a mistake?
+
+Spotted an error, a wrong number or a source that doesn't say what the book says it does? Email dapperdadnfc@gmail.com. Corrections are made, dated and listed in the book's updates.
+
+## Terms and who coined them
+
+This book borrows words from researchers and writers. Here's who they came from. The tools (the dial, the gradient, the three tests, the kit) are this book's own.
+
+- **Coercive control:** the sociologist Evan Stark (2007).
+- **DARVO:** the psychologist Jennifer Freyd (1997).
+- **Institutional betrayal:** Carly Parnitzke Smith and Jennifer Freyd (2014).
+- **BITE model:** Steven Hassan (1988).
+- **Concept creep:** the psychologist Nick Haslam (2016).
+- **Gaslighting:** from Patrick Hamilton's play *Gas Light* (1938).
+- **Love bombing:** from 1970s cult recruitment, described by the psychologist Margaret Singer (1995).
+- **Flying monkeys:** survivors' slang, after the winged monkeys in *The Wizard of Oz*.
+- **Reactive abuse:** a survivors' and support workers' term, not a diagnosis.
+- **Stonewalling:** one of the warning signs in John Gottman's marriage research.
+- **Confirmation bias:** first shown in Peter Wason's experiments (1960).
+- **Fundamental attribution error:** named by the psychologist Lee Ross (1977).
+- **Halo effect:** named by Edward Thorndike (1920).
+- **Hindsight bias:** first measured by Baruch Fischhoff (1975).
+- **Hostile attribution bias:** studied by Kenneth Dodge (1980).
+- **Negativity bias:** summed up as "bad is stronger than good" by Roy Baumeister and colleagues (2001).
+- **Motivated reasoning:** set out by the psychologist Ziva Kunda (1990).
+- **Rejection sensitivity:** Geraldine Downey and Scott Feldman (1996).
+- **If-then plans (implementation intentions):** the psychologist Peter Gollwitzer.
+
 ## The rest of the library
 
 The Weighing is the method. These books go deep on one situation each.
@@ -169,5 +201,21 @@ Go to [What are you trying to weigh?](ch:what-are-you-trying-to-weigh) and pick 
 
 ## Sources
 
+- Baumeister, R. F., Bratslavsky, E., Finkenauer, C., & Vohs, K. D. (2001). Bad is stronger than good. *Review of General Psychology*, 5(4), 323–370. https://doi.org/10.1037/1089-2680.5.4.323
+- Dodge, K. A. (1980). Social cognition and children's aggressive behavior. *Child Development*, 51(1), 162–170. https://doi.org/10.2307/1129603
+- Downey, G., & Feldman, S. I. (1996). Implications of rejection sensitivity for intimate relationships. *Journal of Personality and Social Psychology*, 70(6), 1327–1343. https://doi.org/10.1037/0022-3514.70.6.1327
+- Fischhoff, B. (1975). Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. *Journal of Experimental Psychology: Human Perception and Performance*, 1(3), 288–299. https://doi.org/10.1037/0096-1523.1.3.288
+- Freyd, J. J. (1997). Violations of power, adaptive blindness, and betrayal trauma theory. *Feminism & Psychology*, 7(1), 22–32. https://doi.org/10.1177/0959353597071004
 - Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. *Advances in Experimental Social Psychology*, 38, 69–119. https://doi.org/10.1016/S0065-2601(06)38002-1
+- Gottman, J. M., & Silver, N. (1999). *The seven principles for making marriage work*. Crown Publishers.
+- Hamilton, P. (1938). *Gas Light* [Play]. First staged in London, 1938.
+- Haslam, N. (2016). Concept creep: Psychology's expanding concepts of harm and pathology. *Psychological Inquiry*, 27(1), 1–17. https://doi.org/10.1080/1047840X.2016.1082418
+- Hassan, S. (1988). *Combatting Cult Mind Control*. Park Street Press.
+- Kunda, Z. (1990). The case for motivated reasoning. *Psychological Bulletin*, 108(3), 480–498. https://doi.org/10.1037/0033-2909.108.3.480
 - Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science*, 17(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x
+- Ross, L. (1977). The intuitive psychologist and his shortcomings: Distortions in the attribution process. In L. Berkowitz (Ed.), *Advances in Experimental Social Psychology* (Vol. 10, pp. 173–220). Academic Press. https://doi.org/10.1016/S0065-2601(08)60357-3
+- Singer, M. T., with Lalich, J. (1995). *Cults in our midst*. Jossey-Bass.
+- Smith, C. P., & Freyd, J. J. (2014). Institutional betrayal. *American Psychologist*, 69(6), 575–587. https://doi.org/10.1037/a0037564
+- Stark, E. (2007). *Coercive control: How men entrap women in personal life*. Oxford University Press.
+- Thorndike, E. L. (1920). A constant error in psychological ratings. *Journal of Applied Psychology*, 4(1), 25–29. https://doi.org/10.1037/h0071663
+- Wason, P. C. (1960). On the failure to eliminate hypotheses in a conceptual task. *Quarterly Journal of Experimental Psychology*, 12(3), 129–140. https://doi.org/10.1080/17470216008416717

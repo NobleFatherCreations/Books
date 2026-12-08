@@ -8,7 +8,7 @@ Ask your brother who broke the greenhouse window in 1998. Then stand well back.
 
 Two of you were there. Two of you are certain. One of you is wrong, and neither of you is lying.
 
-"I don't remember it that way" is one of the most ordinary sentences two people can say to each other. It's also the sentence gaslighting wears to work, and if you've lived with the second kind, hearing the first can make the floor tilt. You can tell them apart. The way in is to be a witness yourself, so let's start there.
+"I don't remember it that way" is one of the most ordinary sentences two people can say to each other. It's also the sentence gaslighting wears to work, and if you've lived with the second kind, hearing the first can make the floor tilt. (The word comes from Patrick Hamilton's 1938 play *Gas Light*, in which a husband sets out to convince his wife she is losing her mind.) You can tell them apart. The way in is to be a witness yourself, so let's start there.
 
 ## The two-witness exercise
 
@@ -121,7 +121,9 @@ Before you tap, decide which side of the table each one sits on.
 
 ## If you're the one saying "that never happened"
 
-This one can feel uncomfortable, and that's fine. Run the same table on yourself. Do your corrections always land your way? When they bring up an old text, are you curious or annoyed? When did you last say "fair, you're right"? People who would never set out to gaslight anyone can still slide into winning every memory argument by being louder and surer. That usually comes from not wanting to be the one who got it wrong. It's an ordinary fear, and a habit you can change. [Am I the one doing it?](ch:am-i-the-one-doing-it) has the full mirror.
+This one can feel uncomfortable, and that's fine. Run the same table on yourself. Do your corrections always land your way? When they bring up an old text, are you curious or annoyed? When did you last say "fair, you're right"?
+
+People who would never set out to gaslight anyone can still slide into winning every memory argument by being louder and surer. That usually comes from not wanting to be the one who got it wrong. It's an ordinary fear, and a habit you can change. [Am I the one doing it?](ch:am-i-the-one-doing-it) has the full mirror.
 
 ## When the record was the problem
 
@@ -162,6 +164,7 @@ A record is the best answer to a memory fight, until it comes with the edges cut
 ## Sources
 
 - Bartlett, F. C. (1932). *Remembering: A Study in Experimental and Social Psychology*. Cambridge University Press. https://doi.org/10.1017/CBO9780511759185
+- Hamilton, P. (1938). *Gas Light* [Play]. First staged in London, 1938.
 - Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. *Journal of Verbal Learning and Verbal Behavior*, 13(5), 585–589. https://doi.org/10.1016/s0022-5371(74)80011-3
 - Talarico, J. M., & Rubin, D. C. (2003). Confidence, not consistency, characterizes flashbulb memories. *Psychological Science*, 14(5), 455–461. https://doi.org/10.1111/1467-9280.02453
 
