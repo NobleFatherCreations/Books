@@ -1,0 +1,379 @@
+# Pattern Decoder attribution register (draft 2026-12-06; owner review needed before anything ships).
+# One line per tactic or pattern whose NAME or CONCEPT comes from a known person or work.
+# Format: Exact decoder name | kind | credit line shown under the tactic name | confidence
+#   kind: coined   = the term itself was coined by this person or work
+#         concept  = the idea comes from this research; the decoder may use its own name for it
+#         framework= the tactic appears in a published framework (Biderman, Lifton, Duluth, Evans, Gottman, Hassan, Forward)
+#   confidence: ok = well documented; verify = check the citation before publishing
+# Any decoder name NOT listed here is reported by the audit as "descriptive" (a plain-language name used in this guide).
+# Run: python3 scripts/decoder-attribution-audit.py
+
+Perspecticide | coined | Term coined by Evan Stark, Coercive Control (2007); developed by Lisa A. Fontes, Invisible Chains (2015) | ok
+Gaslighting | coined | Named after Patrick Hamilton's play Gas Light (1938); clinical use since the 1960s; see Robin Stern, The Gaslight Effect (2007) | ok
+DARVO (Deny, Attack, Reverse Victim & Offender) | coined | Term coined by Jennifer J. Freyd (1997) | ok
+FOG (Fear, Obligation, Guilt) | coined | Term coined by Susan Forward and Donna Frazier, Emotional Blackmail (1997) | ok
+Emotional Blackmail | coined | Term from Susan Forward and Donna Frazier, Emotional Blackmail (1997) | ok
+Emotional Blackmail via Self-Harm Threats | framework | Described by Susan Forward and Donna Frazier, Emotional Blackmail (1997), as "self-punisher" threats | ok
+Trauma Bonding | coined | Concept from Donald Dutton and Susan Painter, traumatic bonding research (1981) | ok
+Learned Helplessness Installation | concept | Learned helplessness: Martin Seligman and Steven Maier (1967) | ok
+Love Bombing | coined | Term traced to 1970s recruitment by the Unification Church; described by Margaret Singer, Cults in Our Midst (1995) | ok
+Forced Teaming | coined | Term coined by Gavin de Becker, The Gift of Fear (1997) | ok
+Commitment Traps / Foot-in-the-Door | concept | Foot-in-the-door: Jonathan Freedman and Scott Fraser (1966) | ok
+Door-in-the-Face | concept | Robert Cialdini and colleagues (1975) | ok
+That's-Not-All | concept | Jerry Burger (1986) | ok
+Legitimizing Paltry Contributions | concept | Robert Cialdini and David Schroeder (1976), "even a penny will help" | ok
+Disrupt-Then-Reframe | concept | Barbara Price Davis and Eric Knowles (1999) | ok
+Anchoring | concept | Amos Tversky and Daniel Kahneman (1974) | ok
+Halo Effect Exploitation | concept | Halo effect: Edward Thorndike (1920) | ok
+Confirmation Bias Exploitation | concept | Confirmation bias: Peter Wason (1960) | ok
+Sunk Cost Exploitation | concept | Sunk cost effect: Hal Arkes and Catherine Blumer (1985) | ok
+Manufactured Scarcity | concept | Scarcity principle: Robert Cialdini, Influence (1984) | ok
+False Consensus / Social Proof Pressure | concept | Social proof: Robert Cialdini, Influence (1984); false consensus effect: Lee Ross, David Greene and Pamela House (1977) | ok
+Favor Debt | concept | Reciprocity principle: Robert Cialdini, Influence (1984) | ok
+Intermittent Reinforcement / Push-Pull | concept | Intermittent reinforcement: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957) | ok
+Behavioral Conditioning | concept | Operant conditioning: B. F. Skinner (1938) | ok
+Extinction Bursts | concept | Extinction burst: behavioural research following B. F. Skinner (1938) | ok
+Negative Reinforcement Traps | concept | Negative reinforcement: B. F. Skinner (1938) | ok
+Double Binds | coined | Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956) | ok
+Contempt | framework | One of the "Four Horsemen" in John Gottman's research, Why Marriages Succeed or Fail (1994) | ok
+Stonewalling | framework | One of the "Four Horsemen" in John Gottman's research, Why Marriages Succeed or Fail (1994) | ok
+Thought-Stopping Clichés | coined | Term coined by Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Loaded Language | framework | "Loading the language": Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Mystical Manipulation | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Sacred Science | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Doctrine Over Person | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Dispensing of Existence | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Milieu Control | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Demand for Purity | framework | Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Forced Confession / Self-Criticism Rituals | framework | "Cult of confession": Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Behavior Control | framework | Steven Hassan's BITE model, Combating Cult Mind Control (1988) | ok
+Information Control | framework | Steven Hassan's BITE model, Combating Cult Mind Control (1988) | ok
+Thought Control | framework | Steven Hassan's BITE model, Combating Cult Mind Control (1988) | ok
+Emotion Control | framework | Steven Hassan's BITE model, Combating Cult Mind Control (1988) | ok
+Phobia Indoctrination / Catastrophizing | coined | "Phobia indoctrination": Steven Hassan, Combating Cult Mind Control (1988) | ok
+Omnipresence / Demonstrating Omnipotence | framework | Albert Biderman's Chart of Coercion (1957) | ok
+Enforcing Trivial Demands | framework | Albert Biderman's Chart of Coercion (1957) | ok
+Narrative Monopoly | framework | "Monopolization of perception": Albert Biderman's Chart of Coercion (1957) | ok
+Ritualized Exhaustion | framework | "Induced debility and exhaustion": Albert Biderman's Chart of Coercion (1957) | ok
+Sleep Deprivation | framework | "Induced debility and exhaustion": Albert Biderman's Chart of Coercion (1957) | ok
+Humiliation Rituals | framework | "Degradation": Albert Biderman's Chart of Coercion (1957) | ok
+Isolation | framework | Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (Ellen Pence and colleagues, Domestic Abuse Intervention Project, 1984) | ok
+Intimidation | framework | Duluth Power and Control Wheel (Ellen Pence and colleagues, Domestic Abuse Intervention Project, 1984) | ok
+Children as Leverage | framework | "Using children": Duluth Power and Control Wheel (Ellen Pence and colleagues, Domestic Abuse Intervention Project, 1984) | ok
+Financial Control | concept | Economic abuse: Duluth Power and Control Wheel (Ellen Pence and colleagues, 1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008) | ok
+Micromanagement | concept | Micro-regulation of everyday life: Evan Stark, Coercive Control (2007) | ok
+Countering | framework | Patricia Evans, The Verbally Abusive Relationship (1992) | ok
+Withholding / Silent Treatment | concept | "Withholding": Patricia Evans (1992); silent treatment research: Kipling Williams, Ostracism (2001) | ok
+Name-Calling Disguised as Humor | framework | "Abuse disguised as jokes": Patricia Evans, The Verbally Abusive Relationship (1992) | ok
+Ostracism | concept | Kipling Williams, Ostracism: The Power of Silence (2001) | ok
+Emotional Invalidation | concept | "Invalidating environment": Marsha Linehan, Cognitive-Behavioral Treatment of Borderline Personality Disorder (1993) | ok
+Triangulation | concept | Murray Bowen, family systems theory (1966; Family Therapy in Clinical Practice, 1978) | ok
+Parentification | coined | Ivan Boszormenyi-Nagy and Geraldine Spark, Invisible Loyalties (1973) | ok
+Enmeshment | coined | Salvador Minuchin, Families and Family Therapy (1974) | ok
+Splitting | concept | From psychoanalytic theory (Melanie Klein, 1946; Otto Kernberg, 1975) | ok
+Projection | concept | From Sigmund Freud's psychoanalytic theory | ok
+Mobbing | coined | Workplace mobbing: Heinz Leymann (1990) | ok
+Kafka Trapping | coined | "Kafkatrapping": term coined by Eric S. Raymond (2010), after Franz Kafka's The Trial | ok
+Burden of Proof Shifting / Sealioning | coined | "Sealioning": David Malki's Wondermark comic (2014) | ok
+Gish Gallop / Firehose of Falsehood | coined | "Gish gallop": Eugenie Scott (1994); "firehose of falsehood": Christopher Paul and Miriam Matthews, RAND (2016) | ok
+Motte-and-Bailey | coined | Term coined by Nicholas Shackel (2005) | ok
+Normalization / Overton Window Manipulation | coined | Overton window: developed by Joseph Overton, Mackinac Center (mid-1990s); named after him by Joseph Lehman | ok
+Astroturfing / Sock Puppets | coined | "Astroturfing": political use popularized by US Senator Lloyd Bentsen (1985) | ok
+Manufactured Consent | coined | Edward Herman and Noam Chomsky, Manufacturing Consent (1988), after Walter Lippmann, Public Opinion (1922) | ok
+Parasocial Manipulation Engineering | concept | Parasocial interaction: Donald Horton and Richard Wohl (1956) | ok
+Diffusion of Responsibility | concept | John Darley and Bibb Latané (1968) | ok
+Moral Disengagement | coined | Albert Bandura (1986; 1999) | ok
+Moral Licensing / Strategic Philanthropy | concept | Moral licensing: Benoît Monin and Dale Miller (2001) | ok
+Victim Blaming | coined | William Ryan, Blaming the Victim (1971) | ok
+Willful Blindness as Complicity | concept | Legal doctrine; see Margaret Heffernan, Willful Blindness (2011) | ok
+Repetition as Truth | concept | Illusory truth effect: Lynn Hasher, David Goldstein and Thomas Toppino (1977) | ok
+Priming / Narrative Seeding | concept | Priming: David Meyer and Roger Schvaneveldt (1971) | ok
+Reverse Psychology | concept | Psychological reactance: Jack Brehm (1966) | ok
+Pacing and Leading | concept | From neuro-linguistic programming: Richard Bandler and John Grinder (1975), after Milton Erickson | ok
+Mirroring-on-Demand | concept | Chameleon effect: Tanya Chartrand and John Bargh (1999) | ok
+Charismatic Authority Dependence | concept | Charismatic authority: Max Weber, Economy and Society (1922) | ok
+Authority Worship | concept | Obedience research: Stanley Milgram (1963) | ok
+Tokenism | concept | Rosabeth Moss Kanter, Men and Women of the Corporation (1977) | ok
+Forced Continuity | coined | One of the "dark patterns" named by Harry Brignull (2010) | ok
+Bait and Switch | concept | Long-standing consumer-law term; also one of Harry Brignull's "dark patterns" (2010) | ok
+Dark Patterns (AI-Adaptive) | coined | "Dark patterns": Harry Brignull (2010) | ok
+Catfishing | coined | From the documentary Catfish (2010), directed by Henry Joost and Ariel Schulman | ok
+Social Engineering | concept | Security usage popularized by Kevin Mitnick, The Art of Deception (2002) | ok
+Negging | coined | Term from the pickup-artist community (Erik von Markovik, "Mystery"); popularized by Neil Strauss, The Game (2005) | ok
+Context Collapse | coined | Alice Marwick and danah boyd (2011) | ok
+Intimate Image Abuse | concept | "Image-based sexual abuse": Clare McGlynn and Erika Rackley (2017) | ok
+Reproductive Coercion | concept | Elizabeth Miller and colleagues (2010) | ok
+Coerced Debt | coined | Angela Littwin (2012) | ok
+Debt Bondage | concept | Defined in the UN Supplementary Convention on the Abolition of Slavery (1956) | ok
+Document Confiscation | concept | A recognized human-trafficking indicator (International Labour Organization) | ok
+Legal Abuse | concept | "Paper abuse": Susan Miller and Nicole Smolter, Violence Against Women (2011); "legal systems abuse": Heather Douglas (2017) | ok
+Maternal Gatekeeping | coined | Sarah Allen and Alan Hawkins (1999) | ok
+Competitive Victimhood | concept | Masi Noor and colleagues (2012) | ok
+Objectification | concept | Objectification theory: Barbara Fredrickson and Tomi-Ann Roberts (1997); Martha Nussbaum (1995) | ok
+Dehumanization | concept | Nick Haslam (2006) | ok
+Stigma Marking | concept | Erving Goffman, Stigma (1963) | ok
+Exoticization | concept | Related to Edward Said, Orientalism (1978) | ok
+Conditional Love | concept | "Conditions of worth": Carl Rogers (1959) | ok
+Institutional Betrayal | coined | Concept from Jennifer J. Freyd; Carly Parnitzke Smith and Jennifer J. Freyd, Journal of Traumatic Stress (2013) | ok
+Institutional Capture | concept | Regulatory capture: George Stigler (1971) | ok
+Information Cascades | coined | Sushil Bikhchandani, David Hirshleifer and Ivo Welch (1992) | ok
+Computational Propaganda | coined | Term coined by Samuel Woolley and Philip N. Howard, Oxford Internet Institute (2016-2017) | ok
+Pig Butchering (Long-Con Digital Fraud) | coined | Translation of the Chinese scam term "sha zhu pan"; see Whittaker, Lazarus and Corcoran, Journal of Economic Criminology (2024) | ok
+Strategic Deception (Denial & Deception / D&D) | concept | Intelligence-studies term; see Roy Godson and James Wirtz (eds.), Strategic Denial and Deception (2002) | ok
+Group Consolidation / Chilling Effect | concept | "Chilling effect": Justice Felix Frankfurter, Wieman v. Updegraff (1952) | ok
+Fawning | coined | Fawn response: term coined by Pete Walker (2003); Complex PTSD: From Surviving to Thriving (2013) | ok
+Ambient Abuse / Atmosphere Control | coined | "Ambient abuse": term popularized by Sam Vaknin in writing on narcissistic abuse (2000s) | ok
+Pity Plays | coined | "Pity play": Martha Stout, The Sociopath Next Door (2005) | ok
+Orbiting | coined | Term coined by Anna Iovine, Man Repeller (2018) | ok
+Whataboutism | coined | "Whataboutery": first recorded in Northern Ireland, Sean O'Conaill's letter and John Healy's column, The Irish Times (1974); a form of the tu quoque fallacy | ok
+False Dilemma | concept | Classical logical fallacy; see Douglas Walton, Informal Logic: A Handbook for Critical Argumentation (1989) | ok
+False Equivalence | concept | Classical logical fallacy; see Douglas Walton, Informal Logic: A Handbook for Critical Argumentation (1989) | ok
+False Authority | concept | Classical logical fallacy (appeal to authority), named "argumentum ad verecundiam" by John Locke, An Essay Concerning Human Understanding (1690) | ok
+Dog Whistling / Coded Signaling | concept | See Ian Haney López, Dog Whistle Politics (2014) | ok
+Stochastic Harassment Direction | concept | Adapted from "stochastic terrorism" (Gordon Woo, 2002; redefined by the blogger G2geek, Daily Kos, 2011) | ok
+Limited Hangout | coined | US intelligence jargon (described by former CIA officer Victor Marchetti); made public in the Watergate tapes (1973) | ok
+Smart-Home Coercion | concept | Reported by Nellie Bowles, New York Times (2018); tech-abuse research by Leonie Tanczer, University College London | ok
+Grooming Through Praise | concept | Grooming research: Samantha Craven, Sarah Brown and Elizabeth Gilchrist (2006) | ok
+Gatekeeper Grooming | concept | Grooming research: Samantha Craven, Sarah Brown and Elizabeth Gilchrist (2006) | ok
+Scapegoating | concept | René Girard, The Scapegoat (1982); also family systems theory | ok
+Golden Child Elevation | concept | Related to family-role research: Sharon Wegscheider-Cruse, Another Chance (1981) | ok
+Frame Control / False Framing | concept | Related to Erving Goffman, Frame Analysis (1974) | ok
+Weaponized Inclusion / Strategic Containment | concept | Related to "co-optation": Philip Selznick, TVA and the Grass Roots (1949) | ok
+Echo Chamber Construction | concept | Kathleen Hall Jamieson and Joseph Cappella, Echo Chamber (2008) | ok
+Data Harvesting | concept | Shoshana Zuboff, The Age of Surveillance Capitalism (2019) | ok
+Predictive Tracking | concept | Shoshana Zuboff, The Age of Surveillance Capitalism (2019) | ok
+Cognitive Overload | concept | Cognitive load theory: John Sweller (1988) | ok
+Toxic Positivity / Weaponized Optimism | concept | Related to "spiritual bypassing": John Welwood (1984) | ok
+Self-Gaslighting | concept | Extends gaslighting (see Robin Stern, The Gaslight Effect, 2007) | ok
+Idealize-Devalue-Discard Cycle | concept | Related to the cycle of violence: Lenore Walker, The Battered Woman (1979) | ok
+Minimization | framework | "Minimizing, denying and blaming": Duluth Power and Control Wheel (Ellen Pence and colleagues, 1984) | ok
+Blame-Shifting | framework | "Minimizing, denying and blaming": Duluth Power and Control Wheel (Ellen Pence and colleagues, 1984) | ok
+Loan-Sharking Gifts | framework | "Loan sharking": one of Gavin de Becker's survival signals, The Gift of Fear (1997) | ok
+# --- researched 2026-12-06 (descriptive pass). kind "origin" = popular term, documented origin, no single coiner; "related" = closest published research.
+Future Faking | origin | Popular term from writing on narcissistic abuse; no single documented originator. Related: "unsolicited promises" in Gavin de Becker, The Gift of Fear (1997) | ok
+Hoovering / Relief Bait | origin | Popular term from the abuse-recovery community, after the Hoover vacuum; no single documented originator. Related research: intermittent reinforcement, Charles Ferster and B. F. Skinner (1957); traumatic bonding, Donald Dutton and Susan Painter (1981) | ok
+Flying Monkeys / Proxy Recruitment | origin | Popular term from the abuse-recovery community, after the winged monkeys in L. Frank Baum's The Wonderful Wizard of Oz (1900) | ok
+Bread-crumbing | origin | Dating term in use since about 2010 (Merriam-Webster); no single documented originator. Studied by Raquel Navarro, Elena Larrañaga, Santiago Yubero and Beatriz Víllora (2020) | ok
+Weaponized Incompetence | origin | "Strategic incompetence": Jared Sandberg, Wall Street Journal (2007); "weaponized incompetence" popularized by Laura Danger (2021). Related: "skilled incompetence", Chris Argyris, Harvard Business Review (1986) | ok
+Tone Policing | origin | Term from US activist writing (early 2010s); widely spread by the Robot Hugs comic, Everyday Feminism (2015) | ok
+Concern Trolling / Shame-as-Governance | origin | "Concern troll": online slang since 2005; defined in print by Ana Marie Cox, Time (2006) | ok
+Just Asking Questions | origin | "Just asking questions" (JAQ): label from early-2000s internet forums for a long-standing pseudoskeptical tactic. Related research: "incrimination through innuendo", Daniel Wegner and colleagues (1981) | ok
+Ambiguity as Weapon / Strategic Ambiguity | concept | "Strategic ambiguity": Eric Eisenberg, Communication Monographs (1984) | ok
+Premature Vulnerability / Trauma Dumping | origin | "Trauma dumping": online term since 2017-2018, viral in 2021; colloquial, not clinical. Related research: co-rumination, Amanda Rose (2002) | ok
+Malicious Compliance | origin | Long-standing workplace term (also "malicious obedience"); no single documented originator. Related research: counterproductive work behaviour, Suzy Fox and Paul Spector (2005) | ok
+Plausible Deniability | origin | US covert-action doctrine (National Security Council directive NSC 10/2, 1948); examined by the Church Committee, chaired by Senator Frank Church (1975) | ok
+Post-Truth Epistemic Manipulation | coined | "Post-truth": Steve Tesich, "A Government of Lies," The Nation (1992); Oxford Word of the Year (2016) | ok
+Pseudo-Profundity / Intellectual Intimidation | concept | "Pseudo-profound bullshit": Gordon Pennycook and colleagues, Judgment and Decision Making (2015) | ok
+Semantic Erosion / Meaning Dilution | related | Name given by the Pattern Decoder (Noble Father Creations). Related: "concept creep", Nick Haslam, Psychological Inquiry (2016) | ok
+Self-Fulfilling Prediction | concept | "Self-fulfilling prophecy": term coined by Robert K. Merton, Antioch Review (1948) | ok
+Solution Theater | concept | Adapted from "security theater": Bruce Schneier, Beyond Fear (2003) | ok
+Interruption Patterns | concept | Don Zimmerman and Candace West, "Sex Roles, Interruptions and Silences in Conversation" (1975) | ok
+Gatekeeping | concept | Gatekeeper theory: Kurt Lewin (1943; Human Relations, 1947) | ok
+Credibility Theft | concept | "Testimonial injustice": Miranda Fricker, Epistemic Injustice (2007) | ok
+Experience Erasure | concept | "Hermeneutical injustice": Miranda Fricker, Epistemic Injustice (2007) | ok
+Emotional Contamination | concept | "Emotional contagion": Elaine Hatfield, John Cacioppo and Richard Rapson, Emotional Contagion (1993) | ok
+Emotional Flooding | concept | "Flooding" (diffuse physiological arousal): John Gottman's couples research (1993-1994) | ok
+Anchoring to Peak Moments | concept | Peak-end rule: Barbara Fredrickson and Daniel Kahneman (1993) | ok
+Front-Person Exposure | concept | Related: the "glass cliff", Michelle Ryan and Alex Haslam, British Journal of Management (2005) | ok
+Rescuer Positioning | concept | The rescuer role in Stephen Karpman's drama triangle, Transactional Analysis Bulletin (1968) | ok
+The Rescue Hook | concept | The rescuer role in Stephen Karpman's drama triangle, Transactional Analysis Bulletin (1968) | ok
+Target Selection | concept | Victim-selection research: B. Grayson and M. I. Stein, "Attracting Assault," Journal of Communication (1981) | ok
+Gamified Compulsion | concept | Natasha Dow Schüll, Addiction by Design (2012); variable rewards after Ferster and Skinner (1957) | ok
+Black-Box Decisions | concept | Frank Pasquale, The Black Box Society (2015) | ok
+Buried Consent | concept | Jonathan Obar and Anne Oeldorf-Hirsch, "The Biggest Lie on the Internet," Information, Communication and Society (2018) | ok
+Silence as Policy | concept | "Organizational silence": Elizabeth Wolfe Morrison and Frances Milliken, Academy of Management Review (2000) | ok
+Silence Installation | concept | Related: "organizational silence", Elizabeth Wolfe Morrison and Frances Milliken (2000) | ok
+Values-Fit Pretext | concept | Related: Lauren Rivera, "Hiring as Cultural Matching," American Sociological Review (2012) | ok
+Metric-Mission Substitution | concept | Goodhart's law (Charles Goodhart, 1975; phrased by Marilyn Strathern, 1997) and Campbell's law (Donald Campbell, 1979) | ok
+Metric Masking | concept | Related: Goodhart's law (Charles Goodhart, 1975) and Campbell's law (Donald Campbell, 1979) | ok
+Legal / Administrative Threats | concept | Related: "SLAPP" (strategic lawsuits against public participation), Penelope Canan and George Pring, Social Problems (1988) | ok
+Individualization of Systemic Issues | concept | "Personal troubles" vs "public issues": C. Wright Mills, The Sociological Imagination (1959) | ok
+Language Laundering | concept | Related: George Orwell, "Politics and the English Language" (1946), on political euphemism | ok
+Ambient Sexual Threat | concept | "Continuum of sexual violence": Liz Kelly, Surviving Sexual Violence (1988) | ok
+"I Know Best" Paternalism / Velvet Glove Control | concept | Mary Jackman, The Velvet Glove: Paternalism and Conflict in Gender, Class, and Race Relations (1994) | ok
+Pseudo-Consultation | concept | "Consultation" and "placation" as tokenism: Sherry Arnstein, "A Ladder of Citizen Participation" (1969) | ok
+Harm to Pets or Property | concept | Frank Ascione, research on animal cruelty in partner abuse, Journal of Emotional Abuse (1998) | ok
+Labeling as Identity Warfare | concept | Labeling theory: Howard Becker, Outsiders (1963) | ok
+"Polite Hostile" Environments | concept | Related: "microaggressions", Derald Wing Sue and colleagues, American Psychologist (2007) | ok
+Ghosting as Control | concept | Leah LeFebvre and colleagues, "Ghosting in Emerging Adults' Romantic Relationships," Imagination, Cognition and Personality (2019) | ok
+Guilt-Tripping | concept | Roy Baumeister, Arlene Stillwell and Todd Heatherton, "Guilt: An Interpersonal Approach," Psychological Bulletin (1994) | ok
+Doxxing | origin | From hacker slang "dropping docs" (1980s-1990s); widely used since Gamergate (2014). See David M. Douglas, "Doxing: a conceptual analysis", Ethics and Information Technology (2016) | ok
+Honey Trapping | coined | "Honey trap": term popularized by John le Carré, Tinker Tailor Soldier Spy (1974); the practice is far older | ok
+Moral Outrage as Weapon | concept | Molly Crockett, "Moral Outrage in the Digital Age," Nature Human Behaviour (2017) | ok
+Moral Framing | concept | Moral reframing: Matthew Feinberg and Robb Willer, Personality and Social Psychology Bulletin (2015) | ok
+Retroactive Justification | concept | Self-justification after the fact: Leon Festinger, A Theory of Cognitive Dissonance (1957) | ok
+Swatting | origin | Named after police SWAT teams; term in documented official use by the FBI since 2008. Related research: online harassment campaigns, Danielle Keats Citron, Hate Crimes in Cyberspace (2014) | ok
+Controlled Opposition | origin | Concept discussed in histories of Soviet-era political strategy; no single documented originator (the popular Lenin quote is unverified). Related research: reflexive control, Timothy L. Thomas (2004) | ok
+Information Laundering | coined | Adam Klein, "Slipping Racism into the Mainstream: A Theory of Information Laundering," Communication Theory (2012) | ok
+False Flag Operations | origin | From naval warfare: ships flying another nation's flag to hide their identity before attacking. Related research: Thomas Rid, Active Measures (2020) | ok
+Moving Goalposts | origin | Sports idiom in print since at least 1932; a recognized informal fallacy; see Douglas Walton, Informal Logic: A Handbook for Critical Argumentation (1989) | ok
+Non-Apology Apologies | concept | Related: Aaron Lazare, On Apology (2004), on failed and pseudo-apologies | ok
+Apologies Without Repair | concept | Related: Aaron Lazare, On Apology (2004), on reparation as part of a real apology | ok
+Word Salad | origin | Psychiatric term (first recorded 1904, Merriam-Webster) for incoherent speech, later used of evasive talk. Related research: loosened associations, Eugen Bleuler (1911); evasive answers ("paltering"), Todd Rogers and colleagues (2017) | ok
+Lying | concept | Sissela Bok, Lying: Moral Choice in Public and Private Life (1978) | ok
+Collective Punishment | concept | Prohibited in Article 33 of the Fourth Geneva Convention (1949) | ok
+Surveillance | concept | Michel Foucault, Discipline and Punish (1975), on Jeremy Bentham's panopticon; Albert Biderman's Chart of Coercion (1957) | ok
+# --- "related" = the decoder's own plain-language name; the line points to the closest published research, never claims that person coined it.
+Manufactured Destiny | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Monica Whitty, "The Scammers Persuasive Techniques Model," British Journal of Criminology (2013) | ok
+Manufactured Intimacy | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Monica Whitty, "The Scammers Persuasive Techniques Model," British Journal of Criminology (2013) | ok
+Premature Exclusivity | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Monica Whitty, "The Scammers Persuasive Techniques Model" (2013); "unsolicited promises", Gavin de Becker, The Gift of Fear (1997) | ok
+Platform Migration | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Monica Whitty, "The Scammers Persuasive Techniques Model," British Journal of Criminology (2013) | ok
+Pedestal Ploy / The Exception Script | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: idealization and devaluation, Otto Kernberg (1975); "charm and niceness", Gavin de Becker, The Gift of Fear (1997) | ok
+Exclusive Meaning | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "sacred science" and "mystical manipulation", Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961) | ok
+Identity Hooking | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Steven Hassan's BITE model, Combating Cult Mind Control (1988); Robert Jay Lifton (1961) | ok
+Weaponized Generosity in Public | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: reciprocity, Robert Cialdini, Influence (1984); "loan sharking", Gavin de Becker (1997) | ok
+Performative Public Affection / Dr. Jekyll and Mr. Hyde | related | Name given by the Pattern Decoder (Noble Father Creations). Name from Robert Louis Stevenson, Strange Case of Dr Jekyll and Mr Hyde (1886). Related research: Lundy Bancroft, Why Does He Do That? (2002) | ok
+Credential-Costuming | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: authority cues such as titles and clothing, Robert Cialdini, Influence (1984) | ok
+"We're Family" Erasure | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Lewis Coser, Greedy Institutions: Patterns of Undivided Commitment (1974) | ok
+Performative Allyship / False Solidarity | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: tokenism, Rosabeth Moss Kanter, Men and Women of the Corporation (1977) | ok
+Premature Trust Extraction | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "forced teaming" to win premature trust, Gavin de Becker, The Gift of Fear (1997) | ok
+Identity Auditing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: grooming, Samantha Craven, Sarah Brown and Elizabeth Gilchrist, Journal of Sexual Aggression (2006) | ok
+Performative Reception | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Manufactured Urgency | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: scarcity and time pressure, Robert Cialdini, Influence (1984) | ok
+Obligation Hooks | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: FOG (fear, obligation, guilt), Susan Forward and Donna Frazier, Emotional Blackmail (1997); reciprocity, Cialdini (1984) | ok
+Duty Scripts | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: FOG (fear, obligation, guilt), Susan Forward and Donna Frazier, Emotional Blackmail (1997) | ok
+Obligation Contracts | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: FOG (fear, obligation, guilt), Susan Forward and Donna Frazier, Emotional Blackmail (1997) | ok
+Demand for Gratitude | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: reciprocity, Robert Cialdini, Influence (1984); FOG, Susan Forward (1997) | ok
+Martyrdom Display | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: FOG (fear, obligation, guilt), Susan Forward and Donna Frazier (1997); guilt induction, Baumeister, Stillwell and Heatherton (1994) | ok
+Guilt Legacy | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "invisible loyalties", Ivan Boszormenyi-Nagy and Geraldine Spark, Invisible Loyalties (1973) | ok
+Emotional Hostage-Taking | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Susan Forward and Donna Frazier, Emotional Blackmail (1997) | ok
+Golden Bars | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: economic abuse, Adrienne Adams and colleagues, Scale of Economic Abuse (2008) | ok
+Financial Enmeshment | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: economic abuse, Adrienne Adams and colleagues (2008); coerced debt, Angela Littwin (2012) | ok
+Financial Dependence by Design | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: economic abuse, Adrienne Adams and colleagues, Violence Against Women (2008) | ok
+Boundary Testing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "refusing to hear no", Gavin de Becker, The Gift of Fear (1997); grooming, Craven, Brown and Gilchrist (2006) | ok
+Punishment of Boundaries | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "refusing to hear no", Gavin de Becker, The Gift of Fear (1997) | ok
+"Sacred Duty" Manipulation / Mission Framing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Robert Jay Lifton (1961); Lewis Coser, Greedy Institutions (1974) | ok
+Agent of Influence Operations | related | Name given by the Pattern Decoder (Noble Father Creations). Intelligence term. Related research: Thomas Rid, Active Measures (2020) | ok
+Cyber Manipulation Operations (CMOs) | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Thomas Rid, Active Measures (2020) | ok
+Algorithmic Targeting of Vulnerable Populations | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Daniel Susser, Beate Roessler and Helen Nissenbaum, "Online Manipulation," Georgetown Law Technology Review (2019) | ok
+Algorithmic Manipulation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Daniel Susser, Beate Roessler and Helen Nissenbaum, "Online Manipulation" (2019); Shoshana Zuboff (2019) | ok
+Biometric Exploitation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Shoshana Zuboff, The Age of Surveillance Capitalism (2019) | ok
+Data Onward Sharing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Shoshana Zuboff, The Age of Surveillance Capitalism (2019) | ok
+Immersive Manipulation (VR/AR) | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Daniel Susser, Beate Roessler and Helen Nissenbaum, "Online Manipulation" (2019) | ok
+Emotional Parasitism | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Patricia Evans, The Verbally Abusive Relationship (1992), on "withholding" | ok
+Vulnerability Weaponization | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Evan Stark, Coercive Control (2007) | ok
+Shared Secret Binding | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: secrecy in grooming, Samantha Craven, Sarah Brown and Elizabeth Gilchrist (2006) | ok
+Bait Disclosure | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: grooming, Samantha Craven, Sarah Brown and Elizabeth Gilchrist, Journal of Sexual Aggression (2006) | ok
+Loyalty Testing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Steven Hassan's BITE model (1988); Lewis Coser, Greedy Institutions (1974) | ok
+Loyalty Binds | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Ivan Boszormenyi-Nagy and Geraldine Spark, Invisible Loyalties (1973) | ok
+Crisis Bonding | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: misattribution of arousal, Donald Dutton and Arthur Aron (1974); traumatic bonding, Dutton and Painter (1981) | ok
+Deniable Authorization | related | Name given by the Pattern Decoder (Noble Father Creations). Related: the doctrine of plausible deniability (US National Security Council, 1948; Church Committee, 1975) | ok
+Reputation Braiding | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: halo effect, Edward Thorndike (1920) | ok
+Pocketing | origin | Dating slang (late 2010s); no single documented originator. Related research: isolation in the Duluth Power and Control Wheel (Ellen Pence and colleagues, 1984) | ok
+Persistent Nagging | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: the demand/withdraw pattern, Andrew Christensen and Christopher Heavey (1990) | ok
+Shame Installation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "demand for purity", Robert Jay Lifton (1961) | ok
+Baiting | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: DARVO, Jennifer J. Freyd (1997) | ok
+Comparative Devaluation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: abusive supervision, Bennett Tepper, Academy of Management Journal (2000) | ok
+Time Theft | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Evan Stark, Coercive Control (2007) | ok
+Strategic Apathy / Weaponized Indifference | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "withholding", Patricia Evans, The Verbally Abusive Relationship (1992) | ok
+Credit Theft | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: the Matilda effect, Margaret Rossiter, Social Studies of Science (1993) | ok
+Credit Laundering | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: the Matthew effect, Robert K. Merton (1968); the Matilda effect, Margaret Rossiter (1993) | ok
+Contribution Erasure | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: the Matilda effect, Margaret Rossiter, Social Studies of Science (1993) | ok
+Impossible Metrics | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: abusive supervision, Bennett Tepper (2000); petty tyranny, Blake Ashforth, Human Relations (1994) | ok
+Performance Framework Manipulation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Lauren Rivera, "Hiring as Cultural Matching" (2012); Goodhart's law (1975) | ok
+Performance Monitoring | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Shoshana Zuboff, The Age of Surveillance Capitalism (2019); Biderman's Chart of Coercion (1957) | ok
+"You've Changed" | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Lisa A. Fontes, Invisible Chains (2015) | ok
+Cultural Penalty | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: microaggressions, Derald Wing Sue and colleagues (2007); epistemic injustice, Miranda Fricker (2007) | ok
+Unwritten Rules | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: the "hidden curriculum", Philip Jackson, Life in Classrooms (1968) | ok
+Participation Penalty | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Smith and Freyd (2014); organizational silence, Morrison and Milliken (2000) | ok
+Identity-Based Isolation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: tokenism, Rosabeth Moss Kanter (1977); microaggressions, Sue and colleagues (2007) | ok
+Role Reversal Traps | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: DARVO, Jennifer J. Freyd (1997) | ok
+Preemptive Accusation / Complaint Weaponization | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: DARVO, Jennifer J. Freyd (1997) | ok
+Blame Discard | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: DARVO, Jennifer J. Freyd (1997) | ok
+Weaponized Therapy-Speak | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "concept creep", Nick Haslam, Psychological Inquiry (2016) | ok
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Smith and Freyd (2014); "concept creep", Haslam (2016) | ok
+Authority Hijack | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: testimonial injustice, Miranda Fricker, Epistemic Injustice (2007) | ok
+Deflection | related | Name given by the Pattern Decoder (Noble Father Creations). Related: the red herring, a classical informal fallacy; see Douglas Walton, Informal Logic: A Handbook for Critical Argumentation (1989) | ok
+Contradiction Stacking | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: DARVO (deny, attack), Jennifer J. Freyd (1997) | ok
+Semantic Traps | related | Name given by the Pattern Decoder (Noble Father Creations). Related: equivocation, a classical informal fallacy (Aristotle, Sophistical Refutations) | ok
+Gotcha Framing | related | Name given by the Pattern Decoder (Noble Father Creations). Related: the loaded question, a classical informal fallacy; see Douglas Walton, Informal Logic: A Handbook for Critical Argumentation (1989) | ok
+Pseudo-Logic | related | Name given by the Pattern Decoder (Noble Father Creations). Related: classical informal fallacies, from Aristotle, Sophistical Refutations | ok
+Exaggeration | related | Name given by the Pattern Decoder (Noble Father Creations). Related: "always" and "never" as criticism, John Gottman, Why Marriages Succeed or Fail (1994) | ok
+Feigned Ignorance | related | Name given by the Pattern Decoder (Noble Father Creations). Related: "strategic incompetence", Jared Sandberg, Wall Street Journal (2007) | ok
+Counterfeit Calm | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Paige Sweet, "The Sociology of Gaslighting," American Sociological Review (2019) | ok
+Meta-Gaslighting | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Paige Sweet, "The Sociology of Gaslighting," American Sociological Review (2019) | ok
+Lying by Omission / Gaslighting by Omission | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Sissela Bok, Lying (1978); Paige Sweet, "The Sociology of Gaslighting" (2019) | ok
+Revisionist History | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Robin Stern, The Gaslight Effect (2007); Paige Sweet (2019) | ok
+Identity Erosion | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: perspecticide, Evan Stark (2007) and Lisa A. Fontes, Invisible Chains (2015) | ok
+Emotional Sequencing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: intermittent reinforcement, Ferster and Skinner (1957); Biderman's "occasional indulgences" (1957) | ok
+Half-Truth Framing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: misleading content, Claire Wardle and Hossein Derakhshan, Information Disorder, Council of Europe (2017) | ok
+Strategic Leaking | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "malinformation", Claire Wardle and Hossein Derakhshan, Information Disorder (2017) | ok
+Context Poisoning | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Claire Wardle and Hossein Derakhshan, Information Disorder, Council of Europe (2017) | ok
+Abstraction Escalation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Eric Eisenberg, "Ambiguity as Strategy in Organizational Communication" (1984) | ok
+Agent Erasure | related | Name given by the Pattern Decoder (Noble Father Creations). Related: the "past exonerative" tense ("mistakes were made"), term by political analyst William Schneider (1991) | ok
+Captive Expertise | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: regulatory capture, George Stigler (1971) | ok
+Done-Deal Framing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Sherry Arnstein, "A Ladder of Citizen Participation" (1969) | ok
+Policy as Proof | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Smear Campaigns | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "attacks on reputation" in Heinz Leymann's mobbing research (1990) | ok
+Reputation Hijacking | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "attacks on reputation" in Heinz Leymann's mobbing research (1990) | ok
+Silent Coalitions | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: workplace mobbing, Heinz Leymann (1990); ostracism, Kipling Williams (2001) | ok
+Pile-Ons / Brigading | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Alice Marwick, "Morally Motivated Networked Harassment," Social Media + Society (2021) | ok
+Coordinated Reporting | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Alice Marwick, "Morally Motivated Networked Harassment," Social Media + Society (2021) | ok
+Divide and Conquer | origin | Ancient strategy (Latin "divide et impera"). Related research: isolation, Biderman's Chart of Coercion (1957) | ok
+Compartmentalization | related | Name given by the Pattern Decoder (Noble Father Creations). Intelligence "need to know" practice. Related research: Roy Godson and James Wirtz (eds.), Strategic Denial and Deception (2002) | ok
+Social Mapping | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: grooming the environment, Craven, Brown and Gilchrist (2006); isolation, Evan Stark (2007) | ok
+Support System Exhaustion | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: isolation, Evan Stark, Coercive Control (2007) | ok
+Incident Siloing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Paper-Trail Traps | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: workplace mobbing, Heinz Leymann (1990); workplace bullying, Einarsen, Hoel, Zapf and Cooper (2003) | ok
+HR Shielding | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Process Exhaustion | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Smith and Freyd (2014); "legal systems abuse", Heather Douglas (2017) | ok
+Vague Allegations with High Consequences | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: workplace bullying, Einarsen, Hoel, Zapf and Cooper (2003) | ok
+Confidentiality as Weapon | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd (2014) | ok
+Resource Sabotage / Sabotaging Success | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: work-related bullying, Einarsen, Hoel, Zapf and Cooper (2003); abusive supervision, Tepper (2000) | ok
+Administrative Escalation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: workplace mobbing, Heinz Leymann (1990); institutional betrayal, Smith and Freyd (2014) | ok
+"Managed Out" Through Exhaustion | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: workplace mobbing, Heinz Leymann, Violence and Victims (1990) | ok
+False Reports | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "paper abuse", Susan Miller and Nicole Smolter (2011); workplace mobbing, Leymann (1990) | ok
+Location Tracking | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Diana Freed and colleagues, "A Stalker's Paradise," CHI (2018); Delanie Woodlock, Violence Against Women (2017) | ok
+Device Access Demands | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Diana Freed and colleagues, "A Stalker's Paradise": How Intimate Partner Abusers Exploit Technology, CHI (2018) | ok
+Account Control | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Diana Freed and colleagues, "A Stalker's Paradise," CHI (2018) | ok
+Response-Time Policing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Delanie Woodlock, "The Abuse of Technology in Domestic Violence and Stalking" (2017); Evan Stark (2007) | ok
+Forged Screenshots / Edited Evidence | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Robert Chesney and Danielle Citron, "Deep Fakes," California Law Review (2019) | ok
+AI Voice Cloning | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Robert Chesney and Danielle Citron, "Deep Fakes," California Law Review (2019) | ok
+Sexual Coercion | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Evan Stark, Coercive Control (2007); Liz Kelly, Surviving Sexual Violence (1988) | ok
+Strategic Chaos / Crisis Manufacturing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Evan Stark, Coercive Control (2007); Biderman's "induced debility" (1957) | ok
+Time Control | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: micro-regulation of everyday life, Evan Stark, Coercive Control (2007) | ok
+Mobility Control | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Evan Stark, Coercive Control (2007); isolation in the Duluth Power and Control Wheel (Ellen Pence and colleagues, 1984) | ok
+Body Autonomy Violations | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: micro-regulation of everyday life, Evan Stark, Coercive Control (2007) | ok
+Role Assignment | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: family roles, Sharon Wegscheider-Cruse (1981); Karpman's drama triangle (1968) | ok
+Forced Dependency | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Evan Stark, Coercive Control (2007); Biderman's Chart of Coercion (1957) | ok
+Controlled Communication | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "milieu control", Robert Jay Lifton (1961); information control, Steven Hassan (1988) | ok
+Rage as Regulation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: intimidation, Duluth Power and Control Wheel (Ellen Pence and colleagues, 1984) | ok
+Fear Installation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: threats, Biderman's Chart of Coercion (1957); "phobia indoctrination", Steven Hassan (1988) | ok
+Managed Perception | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Erving Goffman, The Presentation of Self in Everyday Life (1959) | ok
+Punishment by Proxy | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "using children" and threats, Duluth Power and Control Wheel (Ellen Pence and colleagues, 1984) | ok
+Ultimatums | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: coercion and threats, Duluth Power and Control Wheel (Ellen Pence and colleagues, 1984) | ok
+Overcorrection Demands | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "demand for purity" and "cult of confession", Robert Jay Lifton (1961) | ok
+Blackmail / Leverage Exploitation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Susan Forward and Donna Frazier, Emotional Blackmail (1997) | ok
+Interrogation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Albert Biderman's Chart of Coercion (1957) | ok
+Moving-in-Silence | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Evan Stark, Coercive Control (2007) | ok
+Choice Restriction | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Evan Stark, Coercive Control (2007); Daniel Susser and colleagues, "Online Manipulation" (2019) | ok
+Arbitrary Authority | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: petty tyranny, Blake Ashforth, Human Relations (1994) | ok
+Celebration as Cover | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Lewis Coser, Greedy Institutions (1974) | ok
+Closed-Loop Appeals | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Development Subordination | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Lewis Coser, Greedy Institutions (1974) | ok
+Initiative Churn | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Goodhart's law (1975) and Campbell's law (1979) | ok
+Labor Extraction | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: the International Labour Organization's indicators of forced labour; Lewis Coser, Greedy Institutions (1974) | ok
+Liability Reframing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Motivation Displacement | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Edward Deci on rewards and intrinsic motivation (1971) | ok
+Strategic Delay | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Smith and Freyd (2014); "legal systems abuse", Heather Douglas (2017) | ok
+Strategic Timing | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Claire Wardle and Hossein Derakhshan, Information Disorder (2017) | ok
+Structural Underfunding | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Status Threats | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: coercion and threats, Duluth Power and Control Wheel (Ellen Pence and colleagues, 1984); Evan Stark (2007) | ok
+Forced Forgiveness / Weaponized Forgiveness | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Aaron Lazare, On Apology (2004) | ok
+Aftercare Control | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: paternalism, Mary Jackman, The Velvet Glove (1994) | ok
+Public Exposure | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: "degradation", Biderman's Chart of Coercion (1957) | ok
+Sudden Devaluation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: idealization and devaluation, Otto Kernberg (1975); cycle of violence, Lenore Walker (1979) | ok
+Replacement Display | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: triangulation, Murray Bowen (1978); idealization and devaluation, Otto Kernberg (1975) | ok
+Managed Exit | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Manufactured Closure | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Aaron Lazare, On Apology (2004); institutional betrayal, Smith and Freyd (2014) | ok
+Paid Silence | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: organizational silence, Morrison and Milliken (2000); institutional betrayal, Smith and Freyd (2014) | ok
+Punitive Transfer | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Record Erasure | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Uncorrected Record | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: illusory truth effect, Hasher, Goldstein and Toppino (1977) | ok
+Visible Impunity | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Infantilization | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: paternalism, Mary Jackman, The Velvet Glove (1994) | ok
+Health Sabotage | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Evan Stark, Coercive Control (2007); Biderman's "induced debility" (1957) | ok
+Accountability Reset | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: institutional betrayal, Carly Parnitzke Smith and Jennifer J. Freyd, American Psychologist (2014) | ok
+Internalized Conditioning | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: Steven Hassan's BITE model (1988); operant conditioning, B. F. Skinner (1938) | ok
+Approval Addiction Cultivation | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: intermittent reinforcement, Ferster and Skinner (1957); "conditions of worth", Carl Rogers (1959) | ok
+Pre-Punishment | related | Name given by the Pattern Decoder (Noble Father Creations). Related research: the chilling effect; organizational silence, Morrison and Milliken (2000) | ok

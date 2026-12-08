@@ -139,7 +139,7 @@
       "codename": "decoder",
       "slug": "playbook",
       "title": "The Pattern Decoder",
-      "tagline": "310 tactics · put a name to what is happening",
+      "tagline": "335 tactics · put a name to what is happening",
       "url": "https://noblefathercreations.com/playbook",
       "netlifySite": "noblepatterns",
       "netlifySiteId": "8b3d5fdf-49e5-46eb-bb53-97d69039a44e",
@@ -149,12 +149,22 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v21",
+      "version": "v22",
       "changelog": [
         {
-          "date": "2026-11-23",
+          "date": "2026-12-08",
+          "version": "v23 (built, not deployed)",
+          "summary": "The Nov 23 rebuild (originally numbered v21 on another branch) merged on top of the live v22 credits. Built, not yet deployed (deploys with The Long After, the hub and the books on the owner's words). Plain pages now show all 21 parts of every entry (what it is not, ordinary explanations, false alarms, more worrying if, pattern over time, how it works, impact, repair and boundary checks); answer box with key signs; tactics link up to their patterns and to 109 new route pages; 'Research behind this' on 86 entries from 69 sources each verified against Crossref or Open Library and labelled; five more books in 'Where this comes up' with one row per book and the rest folded; 121 book links point straight at current addresses; 55 more 'Also called' names; safety boxes link to helplines by country; per-page share cards; real per-page dates; llms.txt lists every entry and llms-full.txt added; FAQ and citation structured data; About page; 404 page; titles kept under 60 characters."
+        },
+        {
+          "date": "2026-12-06",
+          "version": "v22",
+          "summary": "Every credit names a person. The 162 names the guide chose itself now read 'Name given by the Pattern Decoder (Noble Father Creations)' and then the published research (never 'coined by'). Popular terms with no single coiner (Hoovering, Bread-crumbing, Doxxing, Word Salad and others) now also name the researchers who study them; the Duluth Wheel credits Ellen Pence and colleagues; Catfish credits its directors. Tapping a section in a tactic's index highlights it at once (and the old flaky test now passes, 106/106). Sources page added to llms.txt."
+        },
+        {
+          "date": "2026-12-06",
           "version": "v21",
-          "summary": "Built, not yet deployed (deploys with The Long After, the hub and the books on the owner's words). Plain pages now show all 21 parts of every entry (what it is not, ordinary explanations, false alarms, more worrying if, pattern over time, how it works, impact, repair and boundary checks); answer box with key signs; tactics link up to their patterns and to 109 new route pages; 'Research behind this' on 86 entries from 69 sources each verified against Crossref or Open Library and labelled; five more books in 'Where this comes up' with one row per book and the rest folded; 121 book links point straight at current addresses; 55 more 'Also called' names; safety boxes link to helplines by country; per-page share cards; real per-page dates; llms.txt lists every entry and llms-full.txt added; FAQ and citation structured data; About page; 404 page; titles kept under 60 characters."
+          "summary": "Every tactic and pattern (367) credits its source under its name: coined terms name the person or work (Perspecticide: Evan Stark, Coercive Control, 2007; developed by Lisa A. Fontes, Invisible Chains, 2015), framework items name the framework, concepts name the research, popular terms give their documented origin, and the guide's own names point to the closest research without claiming coinage. New /playbook/sources page lists all 367. Register content/decoder-v20/attributions.tsv; the build refuses to ship a tactic with no credit; audit scripts/decoder-attribution-audit.py."
         },
         {
           "date": "2026-11-09",
@@ -266,9 +276,10 @@
       "repoPath": "instruments/playbook/site",
       "dataSource": "content/playbook-data.json",
       "lastDeploy": {
-        "date": "2026-11-23",
-        "deployId": "6b03cf36587e5ba42a90e549",
-        "note": "v21 + cards: whole brand header as background, lettering faded on the left"
+        "date": "2026-12-06",
+        "version": "v22",
+        "deployId": "6b14b86c5e422a36e5fd2fc9",
+        "note": "Deployed from branch claude/zealous-hopper-g8rq5d (credits). That deploy did NOT include the Nov 23 v21 rebuild + share cards (deploy 6b03cf36587e5ba42a90e549 was replaced). Both merged 2026-12-08 as v23, built, not deployed."
       },
       "openItems": [
         {

@@ -159,6 +159,31 @@ def transform(entries, recipes, aliases, narrow, common):
     return new_entries, by, new_recipes, new_aliases, new_narrow, new_common, redirects
 
 
+CREDIT_LABEL = {"coined": "Term from", "framework": "From", "concept": "Concept from", "origin": "Origin", "related": "Related research"}
+
+
+def attach_credits(entries):
+    """Put the source credit on every entry from content/decoder-v20/attributions.tsv (owner rule, 2026-12-06:
+    every tactic credits its source right under its name). Gate: the build stops if any entry has no credit."""
+    reg = {}
+    for line in open(os.path.join(SRC, "attributions.tsv"), encoding="utf-8"):
+        if line.strip() and not line.startswith("#"):
+            name, kind, text, _ = [p.strip() for p in line.split(" | ")]
+            reg[name] = {"k": kind, "t": text}
+    patterns = load("playbook_patterns.json")
+    alias = {live: k for k, v in patterns.items() for live in v.get("live_entries", [])}
+    missing = []
+    for e in entries:
+        c = reg.get(e["n"]) or reg.get(alias.get(e["n"], ""))
+        if not c:
+            missing.append(e["n"])
+            continue
+        e["cr"] = c
+    if missing:
+        raise SystemExit("ATTRIBUTION GATE: no source credit for %d entries: %s\nAdd them to content/decoder-v20/attributions.tsv"
+                         % (len(missing), ", ".join(missing)))
+
+
 def book_mentions(redirects):
     """{decoder slug: [(book, chapter title, url, score)]} from the links the books' chapter pages already carry.
     score ranks a book's chapters for one tactic: the tactic's address linked more often, and the chapter title naming it, rank higher."""
