@@ -960,8 +960,13 @@
         "found": false,
         "checkedAt": "2026-08-10"
       },
-      "version": "v11",
+      "version": "v11.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v11.1",
+          "summary": "Built, not deployed: who first named each idea, credited where each guide explains it (29 places across 21 guides); a Terms and who coined them list and privacy facts in the notice; 293 long passages split into paragraphs (book and pages render a blank line as a new paragraph); 18 single long sentences remain. og image not regenerated (no browser here)."
+        },
         {
           "date": "2026-11-08",
           "version": "v11",

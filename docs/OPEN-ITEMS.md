@@ -71,7 +71,7 @@ seals and music go last.** One release round per book (a–f above), definition 
   7. [x] The Festie Codex (v15 → v15.1 built 8 Dec, not deployed; owner items open below)
 - **Tier C: mature books behind live**
   8. [x] The Sacred Divide (v6 → v6.1 built 8 Dec, not deployed; waits on "deploy faith")
-  9. [ ] The Festie Bible (v11; credits RED)
+  9. [x] The Festie Bible (v11 → v11.1 built 8 Dec, not deployed; waits on "deploy festival")
   10. [ ] The Repair (v4; not being remade, so it gets a normal full round)
   11. [ ] The Fractal (v4; read the live diff first; credits RED) — Fractal² stays its own track (see "Built but never deployed")
 - **Tier D: full remakes on `docs/BOOK-FLOW-V4.md`, one book at a time, no interim deploys**
@@ -256,7 +256,8 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 
 ### The Festie Bible
 - Live check 8 Dec: DRIFT 293/293; Netlify 2026-11-09 `6af11b8a64`; cover = live = 2026-11-08 33a7b5fb5 "Free wins: IndexNow key file + post-deploy ping script; every chapter/" — 2 later commit(s) on HEAD changed it
-- [ ] Credits: 10 Tier A, 13 Tier B [credit audit].
+- [x] 2026-12-08 v11.1 (built, not deployed): credits at the defining use in each guide (love bombing, coercive control in 5 guides, forced teaming, BITE, bystander effect, PLUR, testimonial injustice, social proof, parasocial, emotional labor, burnout, cognitive load, gaslighting, intermittent reinforcement, traumatic bonding), a Terms and who coined them list and privacy facts in the notice, 293 long passages split (the app's new `paras()` and the build's `paras()` turn a blank line into a new paragraph). Left uncredited as passing uses: radical acceptance, culture of silence, flow state, ego dissolution, peak experience. Tone policing hedged (no single coiner).
+- [ ] Browser check of the app's scenario view after the `paras()` change (no Chromium here; node syntax check passed). og image not regenerated.
 - [ ] Live says 310 [REDEPLOY].
 - [ ] Guides are inside page code; give each a plain page or PDF.
 - [ ] 2.8 MB; sources.
