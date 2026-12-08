@@ -40,6 +40,7 @@ BOOKS = {
                   "litigation abuse", "custody abuse", "abuse recovery", "free book"],
         related=[("feminine", "The Sovereign Divine Feminine", "A field guide to coercive control in relationships"), DEC, ROOT_]),
     "silence": dict(
+        summary="For men experiencing abuse and coercive control, including fathers cut off from their children.",
         title="The Silence", sub="For men nobody thought to ask",
         theme=theme("#14171A", "#DEE1E4", "#878E96", "#1B1F23", "#2E343A", "#D65F53"),
         index_title="The Silence: Men in Abusive Relationships (Free Book)",
@@ -50,6 +51,8 @@ BOOKS = {
                   "men in abusive relationships", "narcissistic abuse men", "free book"],
         related=[("feminine", "The Sovereign Divine Feminine", "A field guide to coercive control in relationships"), DEC, ("longafter", "The Long After", "What happens once you've left")]),
     "repair": dict(
+        summary="For people who have caused harm in a relationship and want to stop and make real repair.",
+        version="v4.1",
         title="The Repair", sub="For the person on the other side of it",
         theme=theme("#161615", "#E5E2DA", "#918D85", "#1D1D1B", "#33322F", "#C29A52"),
         index_title="The Repair: How to Stop Being Controlling (Free Book)",
@@ -60,6 +63,7 @@ BOOKS = {
                   "change controlling behavior", "emotional abuse", "free book"],
         related=[DEC, ("scale", "The Weighing", "How to be right about people"), ROOT_]),
     "atwill": dict(
+        summary="Coercive control at work: how it shows up, what managers may not require, and what to do.",
         title="At Will", sub="The coercive workplace",
         theme=theme("#12151A", "#DDE2E6", "#828A92", "#181C22", "#2A3038", "#D9A03E"),
         index_title="At Will: Workplace Bullying and Gaslighting (Free Book)",
@@ -70,6 +74,7 @@ BOOKS = {
                   "hostile work environment", "free book"],
         related=[DEC, ("fracture", "The Fracture", "Who received fifty trillion dollars, and how"), ("scale", "The Weighing", "How to be right about people")]),
     "slowtake": dict(
+        summary="Financial and emotional coercion of older people: warning signs, guardianship, adult protective services and what helps.",
         title="The Slow Take", sub="Coercion in later life",
         theme=theme("#171510", "#E6DFCB", "#9C927A", "#1E1B14", "#39331F", "#CFA847"),
         index_title="The Slow Take: Elder Abuse and Financial Exploitation",
@@ -80,6 +85,7 @@ BOOKS = {
                   "financial exploitation of elderly", "romance scam elderly", "free book"],
         related=[DEC, ("fractal", "The Fractal", "One manipulation pattern at every scale"), ROOT_]),
     "loop": dict(
+        summary="How attention technology learns and steers its users, and how to step back out.",
         title="The Loop", sub="The machine that learns you", fonts=["Fraunces"],
         theme=theme("#0E1116", "#E4E8ED", "#8C95A2", "#161B22", "#252D38", "#7FB2E8", FRA, FRA),
         index_title="The Loop: Algorithmic Manipulation and Dark Patterns",
@@ -109,7 +115,9 @@ def extract(index):
 
 def book_meta(slug, h):
     b = dict(BOOKS[slug])
-    desc = re.search(r'<meta name="description" content="([^"]*)"', h).group(1)
+    # summary (docs/SUBMISSION-PACKETS.md §3) where set: reading the page's own description back made it repeat the
+    # tagline on every rebuild (8 Dec 2026 audit)
+    desc = b.get("summary") or re.search(r'<meta name="description" content="([^"]*)"', h).group(1)
     desc = re.sub(r"\s*Free, offline,.*$", "", desc).strip()
     b.update(slug=slug, version=b.get("version", "v4"), fonts=b.get("fonts", ["BookDisplay", "BookSerif"]),
              description=f"{desc} Free to read, by {S.AUTHOR}.",

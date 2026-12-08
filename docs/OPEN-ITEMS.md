@@ -72,7 +72,7 @@ seals and music go last.** One release round per book (a–f above), definition 
 - **Tier C: mature books behind live**
   8. [x] The Sacred Divide (v6 → v6.1 built 8 Dec, not deployed; waits on "deploy faith")
   9. [x] The Festie Bible (v11 → v11.1 built 8 Dec, not deployed; waits on "deploy festival")
-  10. [ ] The Repair (v4; not being remade, so it gets a normal full round)
+  10. [x] The Repair (v4 → v4.1 built 8 Dec, not deployed; waits on "deploy repair")
   11. [ ] The Fractal (v4; read the live diff first; credits RED) — Fractal² stays its own track (see "Built but never deployed")
 - **Tier D: full remakes on `docs/BOOK-FLOW-V4.md`, one book at a time, no interim deploys**
   12. [ ] The Silence (outline ready; also builds the shared Step 0 tooling) — *assumed to be the "another"; swap with Repair if not*
@@ -180,10 +180,11 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 
 ### The Repair
 - Live check 8 Dec: DRIFT 50/50; Netlify 2026-11-21 `6b0205404c`; cover = live = 2026-11-21 1269ada6e "Book pages: new covers, full seal menu everywhere, no-analytics line r" — 1 later commit(s) on HEAD changed it
-- [ ] Credits: "coercive control" without Evan Stark; 1 Tier B [credit audit].
-- [ ] Live says 310 [REDEPLOY]. Meta description repeats tagline.
-- [ ] Add a danger line and 988; no advice that involves contacting the person you harmed; certified-program line; WACDVIP reference [FG].
-- [ ] Sources list.
+- [x] 2026-12-08 v4.1 (built, not deployed): Evan Stark credit; certified-programme line in ch36 (country-neutral); "Where these come from" sources on the limits page (Campbell 2003, Stith 2000, van der Helm 2010, Marlatt and Gordon 1985, Babcock 2004); corrections, privacy facts and licence there (plain text: the book's qa.js forbids external links); meta description fixed in `build_jsbook.py` (new `summary` per book for Silence, Repair, At Will, Slow Take, Loop; reading the page's own description back made it grow on every rebuild). qa.js and verify_seo pass.
+- [ ] [YOU] 988 and 911: the book deliberately names no country's numbers ("has no way of knowing which country you are in"). Add US numbers alongside, or keep it country-neutral?
+- [ ] [YOU] Ch38 explains how to deliver an apology; the Field Guide asks for no advice that involves contacting the person harmed. Ch29 and ch39 already say the decision is theirs. Reword ch38, or keep?
+- [ ] [YOU] "WACDVIP reference" from the Field Guide: the Field Guide itself isn't in the repo and I couldn't confirm which body this is. Say which, or send the note.
+- [ ] Ch43 "a consistent finding across the fields that study behaviour change" is still uncited (needs research). Live says 310 [REDEPLOY].
 
 ### At Will
 - Live check 8 Dec: DRIFT 49/49; Netlify 2026-11-21 `6b0205409e`; cover = live = 2026-11-21 1269ada6e "Book pages: new covers, full seal menu everywhere, no-analytics line r" — 1 later commit(s) on HEAD changed it

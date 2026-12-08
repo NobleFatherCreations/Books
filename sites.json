@@ -1234,8 +1234,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v4",
+      "version": "v4.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v4.1",
+          "summary": "Built, not deployed: sources for the well-evidenced points (Campbell 2003, Stith 2000, van der Helm 2010, Marlatt and Gordon 1985, Babcock 2004); coercive control credited to Evan Stark; a line on checking whether a programme is certified; corrections address, privacy facts and licence on the limits page; meta description no longer repeats the tagline (build_jsbook summary). og image not regenerated (no browser here)."
+        },
         {
           "date": "2026-11-21",
           "version": "v4",
