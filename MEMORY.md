@@ -5337,3 +5337,6 @@ Owner said "deploy so I can navigate it". New Netlify site `fractal2-corporate` 
     - `extend.txt`, 2,400 chars: from 4:50.
     - `SUNO.md`: style, exclude, settings and the sync table.
   - The owner also asked for a separate one-minute comic ending song in Motown doo-wop style. It was given in chat only, not as a file.
+
+## 2026-12-08 — All branches merged; one master fix file
+All 18 GitHub branches merged into claude/hopeful-brahmagupta-yzhqr6 (10 held unmerged work). Big finds: Decoder v21/v22 credits were LIVE (deploy 6b14b86c5e422a36e5fd2fc9, 6 Dec) from claude/zealous-hopper-g8rq5d and had replaced the 23 Nov Decoder rebuild; both merged and rebuilt as v23 (built, not deployed). Homepage "Who made this" (live since 23 Nov, branch modest-keller) was missing here; after merge, hub = MATCH live. Sacred Divide v5 branch merged as superseded. GitHub default branch is still the 27 Oct wookbook-castings branch: new sessions start stale until the owner sets a new default. docs/OPEN-ITEMS.md is now the MASTER FIX FILE (why data went stale, 3-file system, session routine, 7-step plan, per-site lines incl. credit audit). New: scripts/record-deploy.py; live-status.py reports stranded branches.

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08 00:02 UTC",
+ "checked": "2026-12-08 00:12 UTC",
  "quick": false,
  "sites": [
   {
@@ -8,11 +8,9 @@
    "url": "https://noblefathercreations.com",
    "repo": "hub",
    "ledgerVersion": "v19",
-   "state": "DRIFT",
+   "state": "MATCH",
    "pagesChecked": 1,
-   "pagesDiffer": [
-    "catalogue-redesign.html"
-   ],
+   "pagesDiffer": [],
    "pagesMissingLive": [],
    "description": "Free books and a Pattern Decoder on manipulation, narcissistic abuse, gaslighting and coercive control. Name the pattern, take a safe next step.",
    "pageVersion": null,
@@ -28,9 +26,9 @@
    "title": "Pattern Decoder: 335 Manipulation and Control Tactics, Explained in Plain Words",
    "url": "https://noblefathercreations.com/playbook",
    "repo": "instruments/playbook/site",
-   "ledgerVersion": "v21",
+   "ledgerVersion": "v22",
    "state": "DRIFT",
-   "pagesChecked": 492,
+   "pagesChecked": 493,
    "pagesDiffer": [
     "confirmation-bias-exploitation.html",
     "post-truth-epistemic-manipulation.html",
@@ -316,6 +314,7 @@
     "echo-chamber-construction.html",
     "metric-masking.html",
     "pseudo-logic.html",
+    "sources.html",
     "pocketing.html",
     "boundary-testing.html",
     "doxxing.html",

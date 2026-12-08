@@ -1,3 +1,5 @@
+> **Work items from this report now live in `docs/OPEN-ITEMS.md`** (Plan step 3 and the Credits line under each site). This report stays as the evidence.
+
 # Credit audit: every book (2026-12-06)
 
 Prompted by Dr Lisa A. Fontes: "perspecticide" was used without crediting Evan Stark. Owner rule: a coined term,
