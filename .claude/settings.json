@@ -1,5 +1,5 @@
 {
-  "description": "Wookbook project configuration: session initialization + design quality checks",
+  "description": "Noble Father Creations: session routine, book index refresh, stranded-work reminder, design checks",
   "hooks": {
     "SessionStart": [
       {
@@ -24,6 +24,16 @@
             "statusMessage": "Checking UI changes"
           }
         ]
+      },
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/reindex.sh",
+            "timeout": 20
+          }
+        ]
       }
     ],
     "Stop": [
@@ -34,6 +44,15 @@
             "command": "[ ! -f \"${CLAUDE_PROJECT_DIR}/.claude/skills/impeccable/scripts/hook.mjs\" ] || node \"${CLAUDE_PROJECT_DIR}/.claude/skills/impeccable/scripts/hook.mjs\"",
             "timeout": 30,
             "statusMessage": "Design deep pass"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/stop-check.sh",
+            "timeout": 10
           }
         ]
       }
@@ -67,5 +86,14 @@
   },
   "enabledMcpjsonServers": [
     "sequential-thinking"
-  ]
+  ],
+  "permissions": {
+    "deny": [
+      "Read(./.cache/**)"
+    ],
+    "allow": [
+      "Bash(python3 scripts/lib_query.py:*)",
+      "Bash(python3 scripts/lib_index.py:*)"
+    ]
+  }
 }

@@ -33,6 +33,10 @@ branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live pag
 4. Deploy only the site you name. Then `python3 scripts/record-deploy.py <slug> <deployId> "<summary>"`, tick the lines here, commit, push.
 5. Before ending: push, and make sure `STATUS.md` shows no stranded branch.
 
+## Token and recall system (8 Dec, done)
+Book index + `lib_query.py` + `book-recall` skill + hooks; CLAUDE.md slimmed with rules moved verbatim to `.claude/rules/`.
+Details and owner steps: `docs/TOKEN-AND-RECALL-SYSTEM.md`. Owner: switch off unused claude.ai connectors per session.
+
 ## THE PLAN (in order)
 
 **Step 1 — GitHub and registry housekeeping**

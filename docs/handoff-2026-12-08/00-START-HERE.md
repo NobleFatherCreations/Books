@@ -23,6 +23,7 @@ learned, and the exact order of work. Read the files in order. Don't start from 
 | `BOOK-FLOW-V3.md`, `FAILURE-LOG-WEIGHING-V8.md`, `PROBLEMS-AND-FIXES-2026-11-23.md`, `CREDIT-AUDIT-REPORT.md` | Source documents the lessons and plan came from |
 
 ## Session routine (every session)
+Finding a fact in a book, source or note: query `scripts/lib_query.py` first, never open MEMORY.md or a built page whole (see `docs/TOKEN-AND-RECALL-SYSTEM.md`).
 1. `git fetch origin && git checkout main && git merge --ff-only origin/main` (or merge your branch into it).
 2. `python3 scripts/live-status.py` (≈1 min, all ~2,200 pages) → read `docs/STATUS.md`. Stranded branch listed? Merge it first.
 3. `python3 scripts/live-lineage.py` before any deploy → live must be older than (an ancestor of) what you ship.
@@ -35,7 +36,7 @@ Load a skill with the Skill tool by name. MCP tools load with ToolSearch (`selec
 
 | Plan step | Skills | MCP / tools | Scripts |
 |---|---|---|---|
-| Every session | — | `claude-code-remote`: `list_sessions`, `get_session` (check other sessions' branches), `list_events` (ask for summaries, never reasoning) ; `Netlify`: `netlify-project-services-reader` (get-projects / get-project → current deploy id) | `live-status.py`, `live-lineage.py`, `record-deploy.py` |
+| Every session | `book-recall` (find anything: `python3 scripts/lib_query.py`) | `claude-code-remote`: `list_sessions`, `get_session` (check other sessions' branches), `list_events` (ask for summaries, never reasoning) ; `Netlify`: `netlify-project-services-reader` (get-projects / get-project → current deploy id) | `live-status.py`, `live-lineage.py`, `record-deploy.py` |
 | Planning anything multi-step | `grill-me` (planning interview), `ponytail` (simplest path) | `sequential-thinking` MCP (auto mode sometimes blocks it; carry on without) ; Plan agent | — |
 | 1 Housekeeping | `site-architecture` (registry/IA) | `claude-code-remote`: `list_repos`, `add_repo` (read Wookbook/Castings); Netlify readers | `git` |
 | 2 Ship what's fixed | `webapp-testing`, `run` | Netlify `deploy-site` (→ npx command from a staging copy) ; Playwright MCP for 375/1440 checks | per-book build script, `visit-counter.py --all`, `decoder-verify.js`, `verify_seo.py <slug>`, `indexnow.py <slug>` |

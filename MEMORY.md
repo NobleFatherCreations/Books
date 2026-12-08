@@ -1,4 +1,4 @@
-# MEMORY — read this first, every session
+# MEMORY — dated cross-session log. Do NOT read whole (~110k tokens): `tail -n 80 MEMORY.md` for the newest, `python3 scripts/lib_query.py "<words>" --kind notes` for the rest.
 
 > **CREDIT AUDIT, ALL BOOKS (2026-12-06): report `docs/CREDIT-AUDIT-REPORT.md`, scanner `python3 scripts/credit-scan.py`
 > (detail `docs/CREDIT-SCAN.md`).** RED: Fractal, Fractal², Feminine, Festie Bible, Sacred Divide, Playground Protectors.
@@ -5347,3 +5347,12 @@ All 18 GitHub branches merged into claude/hopeful-brahmagupta-yzhqr6 (10 held un
 - Netlify: 30 sites; current deploy ids in `status/netlify-current.json`. Unregistered: rosepantheon, noble-codex-hub (Noble Codex — source in no repo; at risk), fractal2-corporate, noble-nfc-guide.
 - Reverted-on-live found: Decoder 23 Nov work overwritten by 6 Dec deploy (fixed in v23 build). Listening Room 21 Nov deploy = audio only (not a revert).
 - New: `scripts/live-lineage.py` → `docs/LIVE-LINEAGE.md`. Package: `docs/handoff-2026-12-08/` (+ zip). Lessons consolidated in its 03 file.
+
+## 2026-12-08 (later) — Token and recall system
+Built `scripts/lib_index.py` (SQLite FTS5 index of every book page, source with line numbers, note, and the 335 Decoder
+tactics with credits → `.cache/library.db`, git-ignored) and `scripts/lib_query.py` (search, --where, --concept, --edit).
+Skill `book-recall`. Hooks: session start refreshes the index in the background; edits re-index the file; Stop reminds
+about uncommitted/unpushed work (never pushes). CLAUDE.md 345 → 217 lines; homepage brief and design/versioning rules
+moved verbatim to `.claude/rules/` (path-scoped). MEMORY.md must not be read whole any more. 7 manual skills set to
+`disable-model-invocation`. Broken Higgsfield removed from .mcp.json. Pasted advice checked: `.claudeignore` and
+`$CLAUDE_FILE_PATH` do not exist; auto-push to main rejected. See `docs/TOKEN-AND-RECALL-SYSTEM.md`.

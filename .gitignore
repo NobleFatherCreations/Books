@@ -61,3 +61,4 @@ design/scale-v5/r3/*/*/sync-*.jpg
 design/scale-v5/r3/*/*/*.png
 exports/fractal2-film/*.mp4
 design/fractal2/film/audio/*.wav
+.cache/
