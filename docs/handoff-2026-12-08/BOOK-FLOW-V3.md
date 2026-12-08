@@ -1,3 +1,5 @@
+> **Superseded on 2026-12-08 by `docs/BOOK-FLOW-V4.md`** (adds The Weighing's lessons, the shared engine plan and the definition of done). Kept as the Long After record.
+
 # Book flow v3: start to finish (proven on The Long After v6, 2026-11-23)
 
 The Long After went from audit to live v6 in one session, using this flow. Run the next book the same way. The recommended next book is **The Silence** (reasons in `docs/handoff-2026-11-23/05-NEXT-BOOK-PLAN.md`). The runners-up, in order, are At Will, The Repair and The Slow Take.

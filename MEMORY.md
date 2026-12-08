@@ -5356,3 +5356,12 @@ about uncommitted/unpushed work (never pushes). CLAUDE.md 345 → 217 lines; hom
 moved verbatim to `.claude/rules/` (path-scoped). MEMORY.md must not be read whole any more. 7 manual skills set to
 `disable-model-invocation`. Broken Higgsfield removed from .mcp.json. Pasted advice checked: `.claudeignore` and
 `$CLAUDE_FILE_PATH` do not exist; auto-push to main rejected. See `docs/TOKEN-AND-RECALL-SYSTEM.md`.
+
+## 2026-12-08 (later) — Priority reorder + Book Flow v4
+Owner: At Will, Loop, Slow Take and one more (assumed The Silence; Repair if not) get the full expanded remake like Long
+After/Weighing; art, casting, seals and music go last; books first for professional review. OPEN-ITEMS Step 2 now in
+tiers A–E (most complete first: Long After, Weighing, Decoder v23, Fracture, Playground, Feminine, Codex, Sacred Divide,
+Festie Bible, Repair, Fractal; remakes Silence → At Will → Slow Take → Loop; then Root, homepage, music, shop, press,
+casting, NFC). New `docs/BOOK-FLOW-V4.md`: 5-layer architecture, phases with gates, definition of done, lessons→gates,
+Step 0 shared tooling (generic build_book.py proven on Long After, pipeline.sh --book, shared guards) to build with The Silence.
+Wookbook archive checked: prose files are copies of the books; codex packets are Decoder prompts (finished text already in Books).

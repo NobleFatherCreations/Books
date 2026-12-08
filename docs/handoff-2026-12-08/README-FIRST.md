@@ -41,5 +41,6 @@ The same files are in the repo at `docs/handoff-2026-12-08/` (branch `main`).
 | `01-BRANCH-AND-REPO-AUDIT.md` | Every branch, repo, session: what it held, where it went |
 | `02-LIVE-VS-REPO.md`, `STATUS.md`, `LIVE-LINEAGE.md` | Live state on 8 Dec (snapshots; regenerated automatically each session) |
 | `03-LESSONS-LEARNED.md` | Every mistake that cost time, as rules |
+| `BOOK-FLOW-V4.md` | **The expansion architecture** for remakes and expansions (Long After + Weighing combined) and the remake order |
 | `04-REFERENCES.md` | Where everything lives |
 | `scripts/`, `claude-config/` | Copies of the tools, skills, hooks and settings (the live copies are in the repo) |

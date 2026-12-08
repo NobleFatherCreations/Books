@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08 01:14 UTC",
+ "checked": "2026-12-08 01:28 UTC",
  "quick": false,
  "sites": [
   {
@@ -168,7 +168,6 @@
     "overcorrection-demands.html",
     "comparative-devaluation.html",
     "time-control.html",
-    "body-autonomy-violations.html",
     "concern-trolling-shame-as-governance.html",
     "role-assignment.html",
     "limited-hangout.html",
@@ -448,6 +447,7 @@
     "route-obedience-training.html (404)",
     "route-the-bridge-burner.html (404)",
     "route-coercive-control.html (404)",
+    "body-autonomy-violations.html (error: TimeoutError)",
     "route-the-identity-lock.html (404)",
     "404.html (404)",
     "route-emotional-castration.html (404)",

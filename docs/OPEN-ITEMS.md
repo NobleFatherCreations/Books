@@ -58,9 +58,30 @@ and the shared fixes, then gate, then deploy once (skill `deploy-site`) when the
   e. sources list, page weight, SEO (Step 6 lines);
   f. version + changelog + on-page Updates note; beacon (`visit-counter.py --all`); the book's guard; 375/1440 screenshots.
 Steps 3–6 below are therefore done book by book inside these rounds (shared build-script fixes once, then reused).
-Suggested order (behind on live, smallest first): Silence, Repair, At Will, Slow Take → Root, Listening Room, Shop,
-Press, NFC guide → Sacred Divide, Festie Bible → Loop, Fractal (read the live diff first) → Pattern Decoder v23
-(restores the 23 Nov work live lost; credits already complete; still check its SEO/sources lines).
+**Priority order (owner, 8 Dec): most complete works first; four short books get the full remake; art, casting,
+seals and music go last.** One release round per book (a–f above), definition of done = `docs/BOOK-FLOW-V4.md` §4.
+- **Tier A: finished flagships, polish to professional-review standard (no redesign)**
+  1. [ ] The Long After (live v6 = repo; 4 open lines + credits AMBER + Step 4 build fixes)
+  2. [ ] The Weighing (live v5.6 = repo; 11 open lines incl. comp gaps + credits AMBER)
+- **Tier B: mature books that match live**
+  3. [ ] Pattern Decoder v23 (every book links to it; credits complete; restores the 23 Nov work live lost)
+  4. [ ] The Fracture (v6)
+  5. [ ] Playground Protectors (v6; children: safety lines first; credits RED)
+  6. [ ] The Sovereign Divine Feminine (v6; credits RED)
+  7. [ ] The Festie Codex (v15; credits AMBER)
+- **Tier C: mature books behind live**
+  8. [ ] The Sacred Divide (v6; credits RED)
+  9. [ ] The Festie Bible (v11; credits RED)
+  10. [ ] The Repair (v4; not being remade, so it gets a normal full round)
+  11. [ ] The Fractal (v4; read the live diff first; credits RED) — Fractal² stays its own track (see "Built but never deployed")
+- **Tier D: full remakes on `docs/BOOK-FLOW-V4.md`, one book at a time, no interim deploys**
+  12. [ ] The Silence (outline ready; also builds the shared Step 0 tooling) — *assumed to be the "another"; swap with Repair if not*
+  13. [ ] At Will  14. [ ] The Slow Take  15. [ ] The Loop
+  - [ ] [YOU] Their live pages say 310 tactics and repeat the tagline as description until remade. Fine to leave? If a
+    Field Guide [FG] safety line on one of them is a real risk, approve a safety-only patch for that book.
+- **Tier E: tools, homepage, then secondary work last**
+  16. [ ] The Root  17. [ ] Homepage (counts/links refreshed once Tiers A–B ship; deploys only on "deploy the homepage")
+  18. [ ] Listening Room (music)  19. [ ] Shop (Portals)  20. [ ] Press (Seals)  21. [ ] The Casting  22. [ ] NFC guide
 - [ ] `/fractal/entertainment` is DOWN (404): decide redeploy, replace with Fractal² Entertainment, or remove from `sites.json`.
 - Already MATCH (no deploy unless their own open lines get done): Homepage, Weighing, Long After, Feminine, Children, Festie Codex, Fracture, Casting.
 

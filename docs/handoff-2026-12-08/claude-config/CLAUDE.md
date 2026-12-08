@@ -6,7 +6,7 @@
 
 **Continuing The Weighing (scale)? Read `docs/HANDOFF-WEIGHING-2026-11-24.md` first, then `docs/AUDIT-WEIGHING-2026-11-24.md`** (skill-by-skill recheck, fixes, order of work): writing finished and frozen; next is Phase 4 design.
 
-**Starting the next book (or any book rewrite/redesign)? Read `docs/BOOK-FLOW-V3.md` first**: the proven start-to-finish flow from The Long After v6.
+**Starting the next book, a remake or any book expansion/redesign? Read `docs/BOOK-FLOW-V4.md` first**: the architecture and flow combining The Long After v6 and The Weighing v5.6 (layers, phases with gates, definition of done, lessons→gates, remake order: Silence, At Will, Slow Take, Loop). `docs/BOOK-FLOW-V3.md` is its predecessor.
 
 **Older handoff (23 Nov, superseded by 8 Dec for live state and work items): `docs/handoff-2026-11-23/00-START-HERE.md`** (opening prompt, skills to load, binding deploy/rebuild lessons, what's left, Long After finish order, next book, About-the-author plan).
 
