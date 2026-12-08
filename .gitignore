@@ -59,3 +59,5 @@ design/scale-v5/r3/*/*/[0-9]*.jpg
 design/scale-v5/r3/*/*/[0-9]*.json
 design/scale-v5/r3/*/*/sync-*.jpg
 design/scale-v5/r3/*/*/*.png
+exports/fractal2-film/*.mp4
+design/fractal2/film/audio/*.wav

@@ -488,3 +488,26 @@ OWNER DECISION needed (the only legitimate stop): see the final message of the s
 Round 7: fresh critic, 58 frames (28 phone, 28 desktop, 2 opening) + the script. Scores above; verdict "no", with five specific weaknesses. All five were fixed and re-read in frame walks (phone 72 frames, desktop 16). Nine script lines were hedged or cut on the critic's fresh-reader notes (list in `STORY-DECISION.md` section 9).
 A second critic round was dispatched on the fixed build and died on the session usage cap before reporting, so **the deployed build is NOT scored and `design-exit.mjs` fails for it** (current build sha `c9b0e7a909be`). The owner had instructed "push live" in the same message that set the task, so it was deployed; the gap is recorded here rather than hidden. Next model: run `node scripts/capture-critic-set.mjs <url> <dir> "#begin" 28`, one fresh critic with the prompt in this session's style (frame name for every claim), record the round, then `design-exit.mjs`.
 Critic suggestions deliberately NOT taken: strip lettering from the original art (it is the owner's artwork); change the owner's fixed counts or the phrases "original frequency", "I am still looking", and the descent list.
+
+## Film milestone 1 (entry, launch, sections 1-2), 2026-11-16. Critic: impeccable-finish-reviewer, from frames.
+| | Hierarchy | Type | Space | Craft | Distinct | Feeling | Phone | Legibility | Continuity |
+|---|---|---|---|---|---|---|---|---|---|
+| Round 1 | 3 | 3 | 2 | 3 | 3 | 2 | 3 | 3 | 3 |
+| Round 2 | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 4 | 3 (not judgeable from stills) |
+Round 2 fixes applied after scoring, NOT re-scored: slow push through section 1; sweep light rides the ring gutters, dimmer; desktop tour kept clear of the caption column; caption sizes closer together with breaks that avoid ending on small words; larger footer on a darker band; launch hole widened.
+Left open: section 1 is still one light for a minute (critic: "stock lens-flare star"); ring words overlapping inside the art itself (the art is a raster; cannot be re-set here); continuity can only be judged in motion (MP4 preview).
+
+## Film sections 3-11 and hub, 2026-11-16. Critic: impeccable-finish-reviewer, from frames (one round, fixes not yet applied).
+| Hierarchy | Type | Space | Craft | Distinct | Feeling | Phone | Legibility | Continuity |
+|---|---|---|---|---|---|---|---|---|
+| 3 | 3 | 2 | 3 | 4 | 2 | 3 | 2 | 3 |
+Top fixes named: (1) 870-1050 s is one dim ring and light for about three minutes: the chain needs to be gold links at 35-40% of the width, one per named belief, and the map art lifted or removed; (2) the held table of thirty pairs is 13 px: show six at a time at 22 px or more; (3) table 3 words cross the ring and the map lettering, "becomes" is tiny, and the stage word is missing from some frames; (4) words in the fall pile on each other and run under the caption; (5) marker labels collide and are 10 px; (6) desktop: captions touch the ring at two points, the window's light is cut off near the caption column.
+Weakest section: 11, from 870 to 1050 s. Hub: a CSS gradient stands in for the map art, numerals about 6 px on phones, body face differs from the film.
+
+## Film round 3 (whole film and hub), 2026-11-16. Critic: impeccable-finish-reviewer, from frames. Scores are for the build BEFORE the fixes below.
+| | Hierarchy | Type | Space | Craft | Distinct | Feeling | Phone | Legibility | Continuity |
+|---|---|---|---|---|---|---|---|---|---|
+| Sections 1-2 | 4 | 4 | 3 | 4 | 3 | 4 | 4 | 4 | 3 |
+| Sections 3-11 | 3 | 4 | 3 | 4 | 4 | 3 | 3 | 3 | 3 |
+| Hub | 3 | 4 | 3 | 3 | 3 | 2 | 4 | 4 | not judged |
+Fixed after scoring, NOT re-scored: the ending (rooms light one by one and stay lit, the whole map turns, the last line stays, "Enter the map" reachable by seek and on playback); the dark ground leads every caption; constellation labels and table 6 out of the caption's place; combination names clear of the map; portrait recomposed (ring to the screen edges, larger chain, tall three-across window, 12 px block labels); depth in section 1 (three star layers moving against the light); hub status line, in-place pair cards, no kicker, grain and glow, list rows update the card. One finding was a mid-fade moment (470.0 s), proved with frames at 471.5 and 472.5 s; the underlying cause (words before the dark ground) was fixed anyway.
