@@ -1,6 +1,6 @@
 # MASTER FIX FILE — Noble Father Creations
 
-**The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
+**Readable per-book version, in priority order: `docs/FINAL-FIX-PLAN.md`.** The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
 branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live page was byte-checked.
 
 ## Why the data kept going stale (what was found on 8 Dec)

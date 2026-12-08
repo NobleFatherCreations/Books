@@ -35,7 +35,8 @@ The same files are in the repo at `docs/handoff-2026-12-08/` (branch `main`).
 |---|---|
 | `README-FIRST.md` | This page |
 | `00-START-HERE.md` | For Claude: routine, which skills/tools per step, binding rules |
-| `OPEN-ITEMS.md` | **The fix list and plan** (138 open items, steps 1–7, per-site sections) |
+| `FINAL-FIX-PLAN.md` | **Every fix, per book, in order (read this)** |
+| `OPEN-ITEMS.md` | **The working fix ledger** (138 open items, steps 1–7, per-site sections) |
 | `05-HOW-THIS-WAS-BUILT.md` | How everything was gathered, merged, and audited |
 | `TOKEN-AND-RECALL-SYSTEM.md` | What runs automatically, token savings, verdicts on the outside advice |
 | `01-BRANCH-AND-REPO-AUDIT.md` | Every branch, repo, session: what it held, where it went |

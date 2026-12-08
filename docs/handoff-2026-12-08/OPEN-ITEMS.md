@@ -1,6 +1,6 @@
 # MASTER FIX FILE — Noble Father Creations
 
-**The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
+**Readable per-book version, in priority order: `docs/FINAL-FIX-PLAN.md`.** The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
 branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live page was byte-checked.
 
 ## Why the data kept going stale (what was found on 8 Dec)
@@ -144,6 +144,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 ## By site
 
 ### The Weighing — live, v5.6 + rhymes
+- [ ] `scripts/credit-scan.py` still scans only `library/scale/index.html` (2,313 words) though the book is multi-page: point it at `library/scale/**/*.html` in the Weighing round, as done for Long After on 8 Dec.
 - Live check 8 Dec: MATCH 0/73; Netlify 2026-12-07 `6b16ac8096`; cover = MATCH (live = HEAD)
 - [ ] Credits: 2 Tier A terms not credited where used, 6 Tier B to credit once [credit audit].
 - [ ] Nobody has read the 7 Dec tone edits or the 61 rhymes yet — owner read pending.
@@ -159,10 +160,12 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 
 ### The Long After
 - Live check 8 Dec: MATCH 0/102; Netlify 2026-11-23 `6b0461fd63`; cover = MATCH (live = HEAD)
-- [ ] Credits: "coercive control" without Evan Stark [credit audit].
-- [ ] Wisconsin legal wording to review [FG].
-- [ ] Where records are stored, stalking after leaving, children as messengers — add short notes [FG].
-- [ ] Sources/credits check.
+- [x] 2026-12-08 Credits (v6.1, built, not deployed): the 6 Dec audit scanned only index.html; a scan of all 102 pages found 13 coined terms uncredited. Now credited at the defining use in 30 chapters, on 15 A to Z entries, and in a new "Terms and who coined them" list (How to use this book). `credit-scan.py` now scans every Long After page and ignores JSON-LD; 0 Tier A terms uncredited; later repeats, link labels, the search page and source titles still show as "partly".
+- [x] 2026-12-08 Privacy note corrected ("nothing tracks what you read" → names the anonymous Cloudflare counter, no cookies, nothing stored; storage checked: none). Contact and corrections email (dapperdadnfc@gmail.com) in How to use this book and For professionals.
+- [x] 2026-12-08 [FG] records storage, stalking after leaving, children as messengers: already covered in v6 (The record → "Keeping it safe"; "Stalking and harassment after a breakup"; "Children as the channel"). The book has no Wisconsin-specific wording left to review (0 mentions); the FG line predates v6.
+- [x] 2026-12-08 Sources: 263 sources, every chapter lists its own; `longafter-sources.py` clean.
+- [ ] Browser gates for v6.1 (375/1440 screenshots, axe, perf, first-screen help line at 390 px): not run on 8 Dec because the session had no Chromium. Run `bash scripts/longafter-pipeline.sh` before deploy.
+- [ ] 2 SEO warnings (not failures): 5 "Read more" anchors on questions-people-ask; 2 keywords not in first 100 words.
 
 ### The Silence
 - Live check 8 Dec: DRIFT 48/48; Netlify 2026-11-21 `6b020540d5`; cover = live = 2026-11-21 1269ada6e "Book pages: new covers, full seal menu everywhere, no-analytics line r" — 1 later commit(s) on HEAD changed it
