@@ -22,6 +22,8 @@ Things the Phase 3.5 audits must clear before content freeze. Writers' unverifie
 - Fixed: diffusion of responsibility now credited to Darley and Latané (1968) at its first use in 04-iv-b.
 - Tier A still uncredited, to verify and credit at first use (needs web search): breadcrumbing (02-ii-a, the scanner names Navarro: confirm who coined it before crediting anyone), tone policing (04-iv-a, the scanner names the Robot Hugs comic, 2015: confirm).
 - Tier B to credit in terms-and-who-coined-them or at first use: flying monkeys (Baum's Oz, as a metaphor), emotional labor (Arlie Hochschild, 1983), psychological safety (Amy Edmondson, 1999; William Kahn, 1990), social proof (Robert Cialdini, 1984), fractal (Mandelbrot: the book's own Fractal framework is the owner's, say so), and the "partly" ones: gaslighting (play 1938, film 1944; Robin Stern), DARVO (Freyd 1997) at every chapter that uses it, burnout (Freudenberger 1974; Maslach), mobbing (Leymann).
+- [x] 08-viii (10 Dec 2026): credited in terms-and-who-coined-them after web checks: breadcrumbing (Merriam-Webster, first known use c. 2010, no coiner: written as origin unclear; Navarro NOT credited, no source found), tone policing (origin unclear; Robot Hugs comic 2015 named only as helping it spread), flying monkeys (Baum's Oz and the 1939 film; pop-psychology coiner unknown), social proof (Cialdini 1984), fractal (Mandelbrot 1975; the library's Fractal framework marked as the author's own), psychological safety (Kahn 1990; Edmondson 1999), gaslighting (Hamilton 1938, films 1940/1944; Sweet 2019), DARVO (Freyd 1997), burnout (Freudenberger 1974; Maslach and Jackson 1981), mobbing (Leymann 1990). Still open: first-use credits in the earlier chapters for breadcrumbing (recognition-instead-of-pay) and tone policing (the-peer-who-enforces) appear only as Decoder labels; Robin Stern for gaslighting not verified or placed.
+- [ ] Emotional labor (Hochschild 1983) is not used anywhere in content/atwill-v2/0*.md, so it was not credited. Add the credit only if a chapter starts using the term.
 
 ## From the 06-vi-a pass (2026-12-10)
 - [ ] EEOC quorum and its January 2026 votes are sourced to law-firm write-ups; confirm on eeoc.gov at freeze.
@@ -31,3 +33,12 @@ Things the Phase 3.5 audits must clear before content freeze. Writers' unverifie
 - [x] EEOC charge counts reconciled (05-v-a, 05-v-c, 06-vi-a all FY2026).
 - [ ] 06-vi-b whistleblowing: OSHA FY2023 counts (3,649 decided, 509 settled, 23 merit) were read by a fetch tool from a table; recheck against whistleblowers.gov at freeze.
 - [ ] 07-vii: Greenberg (1987) as originator of "organizational justice" confirmed only via Wikipedia; check the paper at the sources pass. Colorado pay-range rules left out (state pages wouldn't load).
+
+## From the 08-viii pass (2026-12-10)
+- [ ] One term = one meaning: "toxic" is one rung of the ladder in toxic-or-illegal but means "any bad workplace" elsewhere. Pick one and fix every use.
+- [ ] "Hostile work environment" is used as the legal term only; check no chapter uses it loosely.
+- [ ] EEOC figures: 02-ii-b and 08-viii cite FY2024 while 05-v-a, 05-v-c and 06-vi-a cite FY2026. Align on FY2026.
+- [ ] Wage and Hour Division data URL appears in two forms; use one.
+- [ ] Breadcrumbing, tone policing, flying monkeys appear as Decoder labels with no first-use credit; credit or say origin unclear at first use (glossary marks them "origin unclear").
+- [ ] Greenberg 1987 and Argyris 1960 verified only via Wikipedia.
+- [ ] Decoder (separate product): its Micromanagement page is defined as software-driven management, which doesn't fit its name. Logged in OPEN-ITEMS for the Decoder.

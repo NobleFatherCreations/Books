@@ -297,3 +297,51 @@ Not verified, so left out or stated generally:
 - Whether any federal rule bars private employers from asking salary history: not confirmed on an official page; the chapter says only "no single national rule for private employers" as of December 2026. Recheck.
 - DOL Wage and Hour enforcement-data search tool: couldn't confirm its current address; not mentioned.
 - Recovery timelines after a toxic job: no source found; the chapter says there's no standard timeline.
+
+## 08-viii (2026-12-10)
+
+Facts used in am-i-the-manager-doing-this, the-good-manager-in-a-bad-system, what-this-book-might-have-wrong, terms-and-who-coined-them and what-changes-at-scale:
+- Steele (1988), self-affirmation theory, Advances in Experimental Social Psychology 21, 261-302: https://www.doi.org/10.1016/S0065-2601(08)60229-4 (volume and pages confirmed via the reference list of Sherman and Hartson 2011: https://labs.psych.ucsb.edu/sherman/david/sites/labs.psych.ucsb.edu.sherman.david/files/pubs/sherman_hartson_2011.pdf). Findings as summarized: values-unrelated affirmation lowers defensiveness; weaker when people know the purpose (EBSCO): https://ebsco.com/research-starters/psychology/self-affirmation-theory
+- Galinsky, Magee, Inesi and Gruenfeld (2006), Psychological Science 17(12) 1068-1074: high-power participants almost three times as likely to draw a self-oriented E; power also linked to less accounting for others' knowledge and less accurate emotion reading; lab studies with primed power: https://www.kellogg.northwestern.edu/faculty/research/detail/2006/power-and-perspectives-not-taken ; APS release: https://www.psychologicalscience.org/news/releases/study-gives-us-a-new-perspective-on-the-powerful.html
+- Gallup (Harter and Adkins, April 8, 2015): managers account for at least 70% of variance in team engagement: https://www.gallup.com/workplace/236570/managers-account-variance-team-engagement.aspx
+- Gallup (Harter and Pendell, 2025): global manager engagement fell from 27% to 22% (callback from 04-iv-a): https://www.gallup.com/workplace/659279/global-engagement-falters-managers-under-strain.aspx
+- FLSA employer definition, 29 U.S.C. 203(d), "any person acting directly or indirectly in the interest of an employer": https://www.law.cornell.edu/uscode/text/29/203 ; individual manager liability, e.g. Foday v. Air Check (N.D. Ill. 2018), SHRM: https://www.shrm.org/topics-tools/employment-law-compliance/court-explains-personal-liability-exposure-flsa (also https://www.wardandsmith.com/article/but-im-not-the-employer-personal-liability-of-officers-managers-supervisors-and-shareholders-under-wage-and-hour-laws)
+- EEOC: "refusing to follow orders that would result in discrimination" is protected activity: https://www.eeoc.gov/laws/guidance/small-business-fact-sheet-retaliation-and-related-issues
+- NLRB: supervisors mostly excluded; one punished for refusing to break the NLRA may be protected: https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/are-you-covered
+- At-will in every state but Montana (NCSL): https://www.ncsl.org/labor-and-employment/at-will-employment-overview
+- Moral injury: Jonathan Shay, Psychoanalytic Psychology 31(2) 182-191 (2014), definition (betrayal of what's right, by someone with legitimate authority, in a high-stakes situation); first presented 1991, developed in Achilles in Vietnam (1994): https://www.penncerl.org/wp-content/uploads/2022/01/4602-moralinjuryshayexcerptpdf.pdf
+- Autor, Donohue and Schwab (2006), REStat 88(2) 211-231 / NBER WP 9425: implied-contract exception reduced state employment-to-population by about 0.8-1.6 points; no robust effect of the public-policy or good-faith exceptions: https://www.nber.org/papers/w9425 ; https://econpapers.repec.org/RePEc:tpr:restat:v:88:y:2006:i:2:p:211-231
+- EEOC FY2024: retaliation 47.8% of charges, the most common basis (callback from 02-ii-b): https://www.eeoc.gov/data/enforcement-and-litigation-statistics-0 . NOTE: other chapters now use FY2026 figures; align at freeze.
+- EPI 2017 (Cooper and Kroeger): 2.4 million workers, about $8 billion a year, minimum wage violations, ten most populous states: https://www.epi.org/publication/employers-steal-billions-from-workers-paychecks-each-year/
+- Non-compete rule set aside and removed February 2026 (callback from 03-iii-a; FTC press release cited there).
+- Meritor Savings Bank v. Vinson, 477 U.S. 57 (June 19, 1986): https://www.govinfo.gov/content/pkg/USREPORTS-477/pdf/USREPORTS-477-57.pdf
+- Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act, Pub. L. 117-90, approved March 3, 2022: https://www.congress.gov/117/plaws/publ90/PLAW-117publ90.htm
+- Speak Out Act, Pub. L. 117-224, approved December 7, 2022: https://www.congress.gov/117/plaws/publ224/PLAW-117publ224.htm
+- Shift Project fair workweek fact sheet (July 2026): 10 laws, Oregon plus 9 cities: https://shift.hks.harvard.edu/wp-content/uploads/2026/07/fww_factsheet_report_final.pdf
+- Seattle Secure Scheduling Year 2 evaluation (Harknett, Schneider and Irwin, Feb 2021): 2 weeks' notice 46.3% to 57.0% (comparison 46.7% to 47.3%); good sleep 30.3% to 40.5%; material hardship 59.0% to 52.5%: https://shift.hks.harvard.edu/wp-content/uploads/2021/02/Seattle-Year-2-Evaluation.pdf
+- BLS Union Members 2025: union median weekly $1,404 vs $1,174 nonunion: https://www.bls.gov/news.release/union2.nr0.htm ; membership 10.0% (private 5.9%; 2025 figures are 11-month averages after the October shutdown): https://www.bls.gov/opub/ted/2026/union-membership-rate-10-0-percent-in-2025.htm
+- Gallup August 1-20, 2025: 68% approve of unions: https://news.gallup.com/poll/694472/labor-union-approval-relatively-steady.aspx
+- WHD FY2025: $259 million for 176,957 workers (callback): https://www.dol.gov/agencies/whd/data
+- Non-compete state list (CA, MN, ND, OK; WY since July 1, 2025): callback from 03-iii-a.
+- BLS ATUS 2025, 8.1 hours (callback from 01-i-a).
+- Schneider and Harknett 2019 (callback from 04-iv-b). The Shift Project URL used across the book reads ".../onsequences-of-..." (missing "c"); a web search returns that exact address as the live page, so it was kept.
+
+Coinage sources (terms chapter), new in this pass; the rest are logged in TERMS-NOTES.md:
+- At-will origin (Wood 1877), disputed: Morriss, Missouri Law Review 59 (1994): https://scholarship.law.tamu.edu/facscholar/166 ; https://en.wikipedia.org/wiki/At-will_employment
+- Breadcrumbing, c. 2010, no coiner: https://www.merriam-webster.com/dictionary/breadcrumbing
+- Tone policing, no known coiner; Robot Hugs comic for Everyday Feminism, Dec 7, 2015: https://en.wikipedia.org/wiki/Tone_policing
+- Social proof, Cialdini, Influence (1984): https://en.wikipedia.org/wiki/Social_proof ; https://news.wpcarey.asu.edu/20070103-gentle-science-persuasion-part-three-social-proof
+- Fractal, Mandelbrot 1975: https://www.etymonline.com/word/fractal
+- Flying monkeys, Baum/1939 film, no known coiner: https://psychologytoday.com/gb/blog/understanding-narcissism/201909/understanding-the-terms-narcissism
+- Quiet quitting: Bryan Creely TikTok (March 2022) vs a 2009 claim, disputed: https://ebsco.com/research-starters/social-sciences-and-humanities/quiet-quitting
+- Psychological contract, Argyris 1960 (Wikipedia only; recheck): https://en.wikipedia.org/wiki/Psychological_contract ; Rousseau 1989: https://www.doi.org/10.1007/BF01384942
+- Job lock, term predates Madrian (Holtz-Eakin 1993): https://en.wikipedia.org/wiki/Job_lock
+- Wage theft, Kim Bobo, Wage Theft in America (2009): https://libcat.library.tamu.edu/Record/in00002420490
+- Charismatic authority, Weber, Economy and Society (1922): https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-156
+
+Not verified, so left out:
+- Gallup 2026 union approval figure (seen only in a news summary; Gallup page failed to load).
+- Any national count of how performance improvement plans end (none found; the chapter says so).
+- Claims that scheduling laws or unions cut hours or jobs (no verified figure; the chapter calls the evidence young).
+- Robin Stern as a gaslighting credit (not checked).
+- Recheck at the sources pass: Greenberg 1987 and Argyris 1960 via Wikipedia only; Cialdini 1984 via Wikipedia and ASU; Netflix keeper test page (jobs.netflix.com/culture) not re-fetched this pass.

@@ -126,3 +126,20 @@ Writers append each named idea, its originator and year, with the source. These 
 - Psychological contract (callback): Denise Rousseau (1989), first credited in were-a-family.
 - Red flag, offer letter, salary history ban, pay transparency, "went fine" list: plain terms or the book's own labels. Not credited to a person.
 - Decoder page names used as labels only: Love Bombing, Manufactured Urgency, Bait and Switch, Self-Gaslighting Induction, Hoovering / Relief Bait, Toxic Positivity / Weaponized Optimism, Pseudo-Consultation, Solution Theater.
+
+## 08-viii
+- Self-affirmation: Claude M. Steele, "The psychology of self-affirmation", Advances in Experimental Social Psychology 21, 261-302 (1988). Credited in am-i-the-manager-doing-this. https://www.doi.org/10.1016/S0065-2601(08)60229-4
+- Moral injury: Jonathan Shay; first presented 1991, developed in *Achilles in Vietnam* (1994), defined in Psychoanalytic Psychology 31(2) 182-191 (2014). Shay writes he "apparently" coined it in mental health. Credited in the-good-manager-in-a-bad-system. https://www.penncerl.org/wp-content/uploads/2022/01/4602-moralinjuryshayexcerptpdf.pdf
+- At-will employment: Horace Gray Wood, *Master and Servant* (1877), "Wood's rule". DISPUTED: Andrew P. Morriss, Missouri Law Review 59 (1994), and others question whether his cited cases support it. https://scholarship.law.tamu.edu/facscholar/166
+- Breadcrumbing: Merriam-Webster gives first known use c. 2010, from Hansel and Gretel. ORIGIN UNCLEAR; no coiner credited (the scanner's "Navarro" not confirmed). https://www.merriam-webster.com/dictionary/breadcrumbing
+- Tone policing: ORIGIN UNCLEAR. In US activist use by the mid-2010s; Robot Hugs comic for Everyday Feminism (Dec 7, 2015) helped spread it. https://en.wikipedia.org/wiki/Tone_policing
+- Social proof: Robert Cialdini, *Influence* (1984). https://en.wikipedia.org/wiki/Social_proof
+- Flying monkeys: from L. Frank Baum's Oz and the 1939 film; the pop-psychology coiner is unknown (ORIGIN UNCLEAR). https://psychologytoday.com/gb/blog/understanding-narcissism/201909/understanding-the-terms-narcissism
+- Fractal: Benoit Mandelbrot, 1975, from Latin fractus. The library's Fractal framework is the author's own. https://www.etymonline.com/word/fractal
+- Quiet quitting: DISPUTED (Bryan Creely's TikTok, March 2022, spread by Zaid Khan; a 2009 claim by Mark Boldger). Quiet firing: ORIGIN UNCLEAR. https://ebsco.com/research-starters/social-sciences-and-humanities/quiet-quitting
+- Wage theft: ORIGIN UNCLEAR; Kim Bobo, *Wage Theft in America* (The New Press, 2009) named as helping spread it. https://libcat.library.tamu.edu/Record/in00002420490
+- Job lock: ORIGIN UNCLEAR; in use by 1993 (Holtz-Eakin, "Job-Lock: An Impediment to Labor Mobility?"), before Madrian 1994. https://en.wikipedia.org/wiki/Job_lock
+- Psychological contract: the terms page now credits Argyris (1960) for an early form, alongside Rousseau (1989) for the modern definition. Argyris confirmed only via Wikipedia; recheck. https://en.wikipedia.org/wiki/Psychological_contract
+- Charismatic authority: dated to *Economy and Society* (1922). https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-156
+- Book's own labels listed as such on the terms page: coercive workplace, after-hours leash, loyalty debt, runway plan; the naming test credited to The Weighing.
+- Two-meaning flag: "toxic" is one rung of the ladder in a-bad-job-versus-a-coercive-one (yelling, sarcasm, favorites) but works as an umbrella for any bad workplace elsewhere (toxic-or-illegal, keywords, 07-vii "toxic job"). "Hostile work environment" is legal-only in this book, but everyday use is wider. The Decoder's Micromanagement page is defined as software-driven management, an odd fit for its name.
