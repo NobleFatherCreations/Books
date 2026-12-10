@@ -710,8 +710,14 @@
    "title": "What help exists",
    "minutes": 8,
    "keyword": "help for male domestic violence victims",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "where can men get help for domestic abuse",
+    "male domestic violence resources",
+    "domestic violence help for men near me"
+   ],
+   "decoder": [
+    "institutional-betrayal"
+   ],
    "heavy": false
   },
   {
@@ -721,8 +727,15 @@
    "title": "Calling a hotline as a man",
    "minutes": 8,
    "keyword": "domestic violence hotline for men",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "does the domestic violence hotline help men",
+    "national domestic violence hotline for men",
+    "turned away by domestic violence program"
+   ],
+   "decoder": [
+    "credibility-theft",
+    "institutional-betrayal"
+   ],
    "heavy": false
   },
   {
@@ -732,8 +745,14 @@
    "title": "Shelters for men, and their real limits",
    "minutes": 6,
    "keyword": "domestic violence shelters for men",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "are there shelters for men",
+    "male domestic violence shelter near me",
+    "do domestic violence shelters take men"
+   ],
+   "decoder": [
+    "learned-helplessness"
+   ],
    "heavy": false,
    "new": true
   },
@@ -744,8 +763,15 @@
    "title": "Talking to a doctor or a therapist",
    "minutes": 6,
    "keyword": "tell my doctor about domestic abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "therapist for male abuse victims",
+    "couples counseling with abusive partner",
+    "is domestic abuse confidential with doctor"
+   ],
+   "decoder": [
+    "weaponized-therapy-speak",
+    "accountability-evasion-via-diagnosis-trash-can-diagnosis"
+   ],
    "heavy": false,
    "new": true
   },

@@ -25,3 +25,9 @@
 - [ ] Hines and Douglas 2010: Table 1 (56.5% still with partner, about 171) vs text (189 had not left); check which the book uses and word it safely.
 - [ ] Citation details missing: Dutton and Painter 1981 volume and pages; Rusbult and Martz 1995 volume, Martz's first name.
 - [ ] Trauma bond: why-you-stay is its home in this book; link The Long After's chapter if it fits.
+
+## From 04-iv-a (2026-12-10)
+- [ ] Domestic Abuse Helpline for Men and Women: site blocked here, left out; check it still operates and add if so.
+- [ ] MenHealing: only a 2025 event listing read; chapter tells readers to check its site.
+- [ ] Consider adding the Hotline's Deaf line (ASL by videophone, 1-855-812-1001) to the brief's safety lines after verifying it.
+- [ ] loveisrespect age range 13-26 per its site: make every mention match.

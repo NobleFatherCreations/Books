@@ -69,3 +69,14 @@ Writers append each named idea, its originator and year, with the source. These 
 - PTSD: clinical term glossed in plain words (first glossed in the-three-doors-that-were-closed); not a coinage.
 - Intimate terrorism: appears only in source titles (Hines and Douglas 2010, 2011); not used, defined or credited in the text.
 - Decoder page names used as labels only: Minimization, Experience Erasure, Intermittent Reinforcement / Push-Pull, Hoovering / Relief Bait, Trauma Bonding, Sunk Cost Exploitation, Silence Installation, Sleep Deprivation.
+
+## 04-iv-a
+
+- Help-seeking stages (recognizing the problem, deciding to seek help, choosing whom to ask; not a coinage, the SI4 principle): Belle Liang, Lisa Goodman, Pratyusha Tummala-Narra and Sarah Weintraub, American Journal of Community Psychology 36:71-84 (2005). Chapter: what-help-exists. https://link.springer.com/doi/10.1007/s10464-005-6233-6
+- Comparable services: statutory and regulatory term (34 U.S.C. 12291(b)(13)(B); 45 CFR 1370.5), defined in the chapter from the OJP Office for Civil Rights FAQ (April 9, 2014). Not a coinage. Chapter: shelters-for-men (home). https://justice.gov/archives/ovw/file/29386/download
+- Domestic violence program; domestic violence hotline; domestic violence shelter: plain service terms defined in the book's own words (homes: what-help-exists, the-service-that-turned-you-away, shelters-for-men); not coinages.
+- Mandated reporting: legal term, defined in general terms from Child Welfare Information Gateway and Futures Without Violence; not a coinage. Chapter: talking-to-a-doctor-or-therapist (home). https://www.childwelfare.gov/topics/responding/reporting/mandated/
+- Duty to warn: legal duty traced to Tarasoff v. Regents of the University of California (Cal. 1976), via NCSL (2022); credited to the case, not a coiner. Chapter: talking-to-a-doctor-or-therapist. https://www.ncsl.org/health/mental-health-professionals-duty-to-warn
+- Institutional betrayal: linked to its home (the-three-doors-that-were-closed, Freyd); not re-credited here. Chapters: what-help-exists, the-service-that-turned-you-away.
+- Family Justice Center: model and name as used by Alliance for HOPE International; coiner not verified, none credited. Chapter: what-help-exists. https://www.allianceforhope.org/family-justice-center-alliance
+- Decoder page names used as labels only: Institutional Betrayal, Credibility Theft, Learned Helplessness, Weaponized Therapy-Speak, Accountability Evasion via Diagnosis / Trash-Can Diagnosis.
