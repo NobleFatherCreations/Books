@@ -85,3 +85,12 @@ Writers append each named idea, its originator and year, with the source. These 
 - Psychological contract (callback): Denise Rousseau (1989), first credited in were-a-family.
 - Incentive stock option, vesting: tax and plan terms (26 U.S.C. 422). Not credited to a person.
 - Decoder page names used as labels only: Charismatic Authority Dependence, Future Faking, Accountability Evasion via Diagnosis / Trash-Can Diagnosis, Rage as Regulation, Idealize-Devalue-Discard Cycle, DARVO, Blame-Shifting, Unwritten Rules, Tone Policing, Flying Monkeys / Proxy Recruitment, False Consensus / Social Proof Pressure.
+
+## 04-iv-b
+
+- Campbell's law: Donald T. Campbell, "Assessing the Impact of Planned Social Change", Occasional Paper 8, Public Affairs Center, Dartmouth College (1976); reprinted Journal of MultiDisciplinary Evaluation 7(15) (2011). The name "Campbell's law" came later; the chapter credits the idea to Campbell's 1976 paper. https://jmde.journals.publicknowledgeproject.org/index.php/jmde_1/article/view/297
+- Normalization of deviance: Diane Vaughan, *The Challenger Launch Decision* (University of Chicago Press, 1996). https://www.press.uchicago.edu/ucp/books/book/chicago/C/bo22781921.html
+- Shareholder primacy (idea): the chapter links it to Milton Friedman, "The Social Responsibility of Business Is to Increase Its Profits", New York Times Magazine, September 13, 1970. Friedman didn't coin "shareholder primacy"; the chapter says "often called". https://www.pagecentertraining.psu.edu/assets/images/course-content/Lesson_One_Reading_Friedman_(1970)_The_Social_Responsibility_of_Business_is_to_Increase_its_Profits.pdf
+- Leveraged buyout, private equity, partial plan termination, integrated enterprise, tip credit, disparate impact: legal, tax and finance terms (CRS R47053; IRS; EEOC Compliance Manual section 2; FLSA; 42 U.S.C. 2000e-2(k)). Not credited to a person.
+- Systemic workplace harm: plan keyword, used descriptively. Not credited to a person.
+- Decoder page names used as labels only: Ambient Sexual Threat, Minimization, Golden Child Elevation, "We're Family" Erasure, Structural Underfunding, Metric-Mission Substitution, Diffusion of Responsibility, Individualization of Systemic Issues.

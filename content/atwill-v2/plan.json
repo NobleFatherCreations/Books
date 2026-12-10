@@ -954,8 +954,15 @@
    "title": "When it’s the customer",
    "minutes": 6,
    "keyword": "harassment by customers",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "customer sexual harassment at work",
+    "what to do when a customer harasses you",
+    "employer liability for customer harassment"
+   ],
+   "decoder": [
+    "ambient-sexual-threat",
+    "minimization"
+   ],
    "heavy": false,
    "new": true
   },
@@ -966,8 +973,15 @@
    "title": "Small companies and family businesses",
    "minutes": 6,
    "keyword": "small business employee rights",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "does title vii apply to small businesses",
+    "how many employees for fmla",
+    "working for a family business"
+   ],
+   "decoder": [
+    "golden-child-elevation",
+    "we-re-family-erasure"
+   ],
    "heavy": false,
    "new": true
   },
@@ -978,8 +992,14 @@
    "title": "The board and the money behind it",
    "minutes": 6,
    "keyword": "private equity layoffs",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what happens to employees when private equity buys a company",
+    "company sold what happens to my job",
+    "private equity nursing homes staffing"
+   ],
+   "decoder": [
+    "structural-underfunding"
+   ],
    "heavy": false
   },
   {
@@ -989,11 +1009,16 @@
    "title": "Nobody",
    "minutes": 6,
    "keyword": "systemic workplace harm",
-   "keywords2": [],
+   "keywords2": [
+    "systemic issues at work",
+    "when the system is the problem at work",
+    "unpredictable work schedules health"
+   ],
    "decoder": [
-    "administrative-escalation",
     "minimization",
-    "algorithmic-manipulation"
+    "metric-mission-substitution",
+    "diffusion-of-responsibility",
+    "individualization-of-systemic-issues"
    ],
    "heavy": false
   },

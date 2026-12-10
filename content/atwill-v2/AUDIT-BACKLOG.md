@@ -13,3 +13,4 @@ Things the Phase 3.5 audits must clear before content freeze. Writers' unverifie
 - when-your-visa-depends-on-the-job: recheck the H-1B 60-day grace period (DHS repeal proposed 11 Sep 2026) the week before freeze and before every redeploy.
 - the-manager-who-is-also-trapped: Hoobler & Brass 2006 is sourced to a university newsletter page; replace with the APA/Journal of Applied Psychology record in the sources pass. Plan keyword "bad manager under pressure" reads stiffly; reconsider in the SEO pass.
 - is-my-boss-a-narcissist: EEOC harassment page carried a "being revised" banner; recheck before freeze.
+- 04-iv-b: Davis et al. and Gupta et al. private-equity figures came from summaries (nber.org down); read the papers in the sources pass. Bivens v. Zep cert-denial date needs the Supreme Court docket. Disparate-impact enforcement status sourced to a law firm; recheck.
