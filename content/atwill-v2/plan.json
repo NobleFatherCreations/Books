@@ -193,7 +193,10 @@
    "title": "Most of your waking life happens here",
    "minutes": 6,
    "keyword": "coercive workplace",
-   "keywords2": [],
+   "keywords2": [
+    "signs of a coercive workplace",
+    "is my job controlling me"
+   ],
    "decoder": [
     "isolation",
     "algorithmic-manipulation"
@@ -207,7 +210,11 @@
    "title": "What “at will” actually means",
    "minutes": 6,
    "keyword": "what does at will employment mean",
-   "keywords2": [],
+   "keywords2": [
+    "can I be fired for no reason",
+    "at will employment exceptions",
+    "is Montana an at will state"
+   ],
    "decoder": [
     "legal-administrative-threats"
    ],
@@ -221,7 +228,10 @@
    "title": "“We’re a family”",
    "minutes": 7,
    "keyword": "we're a family workplace red flag",
-   "keywords2": [],
+   "keywords2": [
+    "we're a family company meaning",
+    "toxic workplace family culture"
+   ],
    "decoder": [],
    "heavy": false
   },
@@ -232,7 +242,10 @@
    "title": "Where the power actually sits",
    "minutes": 7,
    "keyword": "power imbalance at work",
-   "keywords2": [],
+   "keywords2": [
+    "boss abusing power at work",
+    "workplace power dynamics"
+   ],
    "decoder": [
     "plausible-deniability"
    ],

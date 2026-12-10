@@ -21,6 +21,14 @@ Their smartest, warmest friend: the one who has had a terrible boss, read the ac
 - Never preachy or therapist-speak: no "it's important to", "you've got this", "you are valid", "self-care journey", "hold space".
 - Options, not orders: explain the cost of each route; the reader decides.
 
+## 2b. Notes from the pilot (01-i-a, 10 Dec)
+
+- The pilot is the bar: `content/atwill-v2/01-i-a.md` (read `what-at-will-actually-means` before you start). Clean, sourced, grade 6-7, short sections.
+- Lean a little further into friend-talk inside legal lists: a plain aside after a dry rule ("Yes, even if the handbook says otherwise") keeps a list readable. Never at the cost of accuracy.
+- The examples in this brief (the 9:47pm Slack message, the "family" email in layoff week, the pizza party) are illustrations of the register. Don't reuse them; find your own.
+- An exercise that asks the reader to think goes in `::: sheet` or a section; the `::: try` stays a physical step.
+- Facts already established in an earlier file (for example the EEOC 180/300-day deadline) can be stated briefly and linked to their home chapter rather than re-explained.
+
 ## 3. How every chapter is built (the psychology, made visible)
 
 The exact shape varies by chapter (open with a scene, a question, a myth, or a tool), and no two chapters in a row may open the same way. But each chapter contains:
