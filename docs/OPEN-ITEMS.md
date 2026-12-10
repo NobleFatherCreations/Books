@@ -374,3 +374,10 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Phase 2.5: `COVERAGE-MAP.md` and `EXPANSION-OUTLINE.md` (83 chapters, 9 parts, 12 named principles) wait on the owner's approval.
 - [ ] Before writing: a skin for At Will (`design/atwill-v1/skin.py`) so `build_book.py atwill` replaces the old one-page build; search-demand seeds (Ubersuggest, Search Console) not reachable here.
 
+
+## The Silence remake (Book Flow V4, 10 Dec, nothing deployed)
+- [x] All 81 chapters written (19 files), audit fix pass (69 items), independent review (77 claims; `content/silence-v2/REVIEW-2026-12-10.md`), its 17 items closed, content frozen (decision SI15). Built draft: `library/_undeployed/silence-v5` (85 pages).
+- [ ] Owner: look at two rendered chapters (one heavy, one ordinary) and confirm the scene label "Not a real person. A real pattern." (outline gate D). Changing the label means one pass over book.json `scene_line` and every scene.
+- [ ] Browser checks before deploy (no Chromium here): 375/1440 screenshots, axe, overflow, reduced motion, perf, print, the Leave button and Escape twice.
+- [ ] At release: recheck Trans Lifeline hours and closures, USCIS VAWA and U visa pages, EO 14168 litigation status; the two blocked items (Domestic Abuse Helpline for Men and Women, still left out; Kjaervik and Bushman abstract); sites.json version and changelog.
+- [ ] Share card: the number was repainted to "81 chapters" without a browser; re-render properly with `make_og` when Chromium is available.

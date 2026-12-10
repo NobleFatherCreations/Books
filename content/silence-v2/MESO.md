@@ -181,7 +181,7 @@ No number settles whether this is hap…
 
 ### the-numbers-honestly → what-youll-be-accused-of-for-reading-this
 
-> **ends:** …Knowing the numbers won't stop people from judging you for reading this. What you'll be accused of for reading this covers what they may say, and what you can say back.
+> **ends:** …Knowing the numbers won't stop people from judging you for reading this. What they may say, and what you can say back, is in What you'll be accused of for reading this.
 >
 > **next opens:** When you tell someone, you may hear one of three things: "this is men's rights stuff," "you're making excuses," or "you're probably the real problem."
 Each one is common, and each has a short, calm reply.
@@ -190,7 +190,7 @@ Today, w…
 
 ### what-youll-be-accused-of-for-reading-this → the-manosphere-will-offer-to-help
 
-> **ends:** …The first accusation has something real behind it. The manosphere will offer to help explains what it is, and why it may find you.
+> **ends:** …The first accusation has something real behind it. What it is, and why it may find you, is the subject of The manosphere will offer to help.
 >
 > **next opens:** If you talk about this, someone will offer you a place that finally seems to get it. Often that's an online men's space.
 It will open with something true. What matters is what comes after.
@@ -215,7 +215,7 @@ As of December 202…
 
 ### coercive-control-named → being-cut-down
 
-> **ends:** …The rules usually come with words that make you smaller; Being cut down covers the insults, the rages and the silence.
+> **ends:** …The rules usually come with words that make you smaller, and Being cut down takes on the insults, the rages and the silence.
 >
 > **next opens:** Constant put-downs, mockery in front of others, rages and days of silence are emotional abuse when they form a pattern that leaves you careful, quiet and smaller.
 Insults aimed at your manhood are a common lever. They work partly because they're so hard to repeat to anyone.
@@ -231,7 +231,7 @@ One note written the same day beats a year of replaying the a…
 
 ### the-fog → being-managed
 
-> **ends:** …The fog often comes with a growing list of rules about where you can go and who you can see; Being managed covers how that list grows.
+> **ends:** …The fog often comes with a growing list of rules about where you can go and who you can see. Being managed traces how that list grows.
 >
 > **next opens:** "She likes to know where I am" can be care. It's control when the check-ins are required, being late means trouble, and the rules keep growing.
 Watch what a no costs you: a mood, a fight, days of silence.
@@ -240,14 +240,14 @@ This week, keep a private tally…
 
 ### being-managed → your-phone-your-location-your-accounts
 
-> **ends:** …A lot of managing now runs through a phone; Your phone, your location, your accounts covers tracking, passwords and checking your devices without tipping anyone off.
+> **ends:** …A lot of managing now runs through a phone. Tracking, passwords and checking your devices quietly are all in Your phone, your location, your accounts.
 >
 > **next opens:** If your partner knows things you never told them, your phone or one of your accounts may be how. Most tracking runs on access they already have: a shared password, a family plan, a location app.
 Don't rip it all out at once. A sudden change can be noticed, and some partners get more dangerous when t…
 
 ### your-phone-your-location-your-accounts → money
 
-> **ends:** …Watching where you go and controlling what you spend often run together; Money covers allowances, scrutiny and debt in your name.
+> **ends:** …Watching where you go and controlling what you spend often run together. Money deals with allowances, scrutiny and debt in your name.
 >
 > **next opens:** Financial abuse is control through money: your income, your spending, debts in your name, or whether you can work at all.
 It doesn't depend on how much you earn. The breadwinner and the stay-at-home dad can both be on the wrong end of it.
@@ -264,7 +264,7 @@ Today, …
 
 ### your-friends-one-at-a-time → sex-as-currency
 
-> **ends:** …Control can reach into the bedroom too; Sex as currency covers sex withheld, demanded and used to keep you in line.
+> **ends:** …Control can reach into the bedroom too. Sex as currency is about sex withheld, demanded and used to keep you in line.
 >
 > **next opens:** If you're in danger right now, call 911. Then see If you're not safe right now for what to do while you wait.
 Sex used as a reward, a punishment or a price is control. Unwanted sex after you were worn down, lied to or threatened is what the CDC calls sexual coercion.
@@ -280,7 +280,7 @@ A medical exam is free to you under federal rules, a…
 
 ### when-it-was-sexual-assault → violence-youre-not-allowed-to-name
 
-> **ends:** …Sexual violence often comes alongside other kinds; Violence you're not allowed to name covers being hit, choked or threatened.
+> **ends:** …Sexual violence often comes alongside other kinds, and Violence you're not allowed to name deals with being hit, choked or threatened.
 >
 > **next opens:** If you're in danger right now, call 911. If you're not safe right now is the page for tonight.
 Being hit, slapped, kicked, bitten or having things thrown at you by a partner is domestic violence. No mark does not mean no harm.
@@ -288,7 +288,7 @@ A hand or arm on your throat is the most serious warning sign there is. G…
 
 ### violence-youre-not-allowed-to-name → if-they-threaten-to-hurt-themselves
 
-> **ends:** …Some partners don't threaten you at all. They threaten themselves. If they threaten to hurt themselves covers what to do then.
+> **ends:** …Some partners don't threaten you at all. They threaten themselves. Then go to If they threaten to hurt themselves.
 >
 > **next opens:** If you're in danger right now, call 911. And if you think your partner may hurt themselves right now, call 911 for them too. If you're not safe right now is there for you too.
 Not that urgent, but you're scared for them? Call or text 988. You can call about someone else.
@@ -308,7 +308,7 @@ Leaving before you react takes away what the incident needs. It costs something,
 >
 > **next opens:** A threat to take the kids is one of the strongest ways to keep a father quiet, and it works even when it's empty.
 It often comes with two quieter moves: kids used as messengers, and your parenting run down in front of them.
-Custody is decided under state law. Texas and California, for example, bar j…
+Custody is decided under state law. Texas, for example, bars judges from fav…
 
 ### the-children-as-leverage → the-three-doors-that-were-closed
 
@@ -414,7 +414,7 @@ Keep it off any device or…
 
 ### what-to-document-starting-today → money-and-housing
 
-> **ends:** …A record helps most when you also have somewhere to go. Money and housing covers the practical floor: accounts, credit, documents and a place to live.
+> **ends:** …A record helps most when you also have somewhere to go. Money and housing handles the practical floor: accounts, credit, documents and a place to live.
 >
 > **next opens:** Tonight's question is only where you'll sleep. A friend, family, or a domestic violence program can usually answer it.
 Next comes money only you control: an account at a different bank, your pay going there, statements that don't come to the house.
@@ -471,7 +471,7 @@ C…
 
 ### if-a-protective-order-is-filed-against-you → false-allegations-honestly
 
-> **ends:** …If what the papers say didn't happen, False allegations, honestly covers how to answer without making it worse.
+> **ends:** …If what the papers say didn't happen, False allegations, honestly shows how to answer without making it worse.
 >
 > **next opens:** False allegations happen. So does real abuse that never gets reported. No research can tell you which is more common, and you don't need it to.
 A threat is something to log. A filing or a report is something to answer through a lawyer.
@@ -487,7 +487,7 @@ Keep one record, organized by filing, and keep it up in quiet months …
 
 ### systems-abuse → threats-about-the-children
 
-> **ends:** …When the filings are about the kids, Threats about the children covers what a parent can and can't do.
+> **ends:** …When the filings are about the kids, Threats about the children sets out what a parent can and can't do.
 >
 > **next opens:** A threat to take the kids is worth writing down every time, whether or not it's a bluff.
 Under the uniform law New York and other states use, custody cases usually stay in the children's home state, where they've lived for the last six months.
@@ -529,12 +529,12 @@ Today, decide…
 
 ### the-friend-who-laughed → your-own-family-taking-her-side
 
-> **ends:** …If the person who doubted you was family, When your own family takes your partner's side covers that harder version.
+> **ends:** …If the person who doubted you was family, When your own family takes your partner's side is about that harder version.
 >
 > **next opens:** Families often side with an abusive partner. Many abusive partners are charming in public and tell their version first.
 Your family's view is not proof of what happens at home.
-You don't have to win them over now. Protect yourself, keep your record, and stay close to anyone who still listens.
-Today,…
+For now, protect yourself, keep your record, and stay close to anyone who still listens.
+Today, write down one relative who…
 
 ### your-own-family-taking-her-side → your-job-and-your-reputation
 
@@ -627,7 +627,7 @@ Sociologist Michael Johnson sorted partner violence into three kinds. Only one i
 
 ### when-both-people-are-doing-it → when-you-hit-back
 
-> **ends:** …If a fight has already turned physical and you hit back, When you hit back covers what to do next.
+> **ends:** …If a fight has already turned physical and you hit back, read When you hit back next.
 >
 > **next opens:** If you're in danger right now, call 911. If you're not safe right now has the steps for tonight.
 Stopping harm, lashing out and getting even are three different things. Self-defense law is state law, and only a lawyer can tell you how it applies.
@@ -660,7 +660,7 @@ Most leaving advice was written with a woman…
 
 ### leaving → the-first-six-months
 
-> **ends:** …Leaving is the start of a stretch with its own surprises. The first six months covers what tends to come next.
+> **ends:** …Leaving is the start of a stretch with its own surprises. The first six months is about what tends to come next.
 >
 > **next opens:** Missing someone who hurt you is common. It means you lost something real, and it says nothing about whether leaving was right.
 Expect the first months to be messy: forms, money, awkward questions, bad dates on the calendar.
@@ -668,7 +668,7 @@ The urge to go back often peaks when your ex reaches out with warmth. Decide…
 
 ### the-first-six-months → when-leaving-doesnt-end-it
 
-> **ends:** …When missing them turns into them refusing to let you go, When leaving doesn't end it covers what to do.
+> **ends:** …When missing them turns into them refusing to let you go, read When leaving doesn't end it.
 >
 > **next opens:** If you're in danger right now, call 911. Then open If you're not safe right now.
 For some people, abuse keeps going after the breakup: messages, showing up, tracking, the kids, the courts, stories told to your boss and your family.
@@ -684,14 +684,14 @@ Don't move out and leave the children behind, or take them with you, without tal
 
 ### if-there-are-children → custody-as-a-father
 
-> **ends:** …When you're ready for the court side, Custody as a father covers what judges weigh and how to prepare.
+> **ends:** …When you're ready for the court side, Custody as a father goes through what judges weigh and how to prepare.
 >
 > **next opens:** Fathers can and do get custody. Judges decide by the children's best interests under state law, and the state laws checked here list family violence as a factor.
 In Arizona and Louisiana, a parent found to have committed domestic violence faces a legal presumption against custody, as of December 202…
 
 ### custody-as-a-father → co-parenting-with-someone-who-abused-you
 
-> **ends:** …Once there's an order, the day-to-day starts. Co-parenting with someone who abused you covers how to run it with as little contact as possible.
+> **ends:** …Once there's an order, the day-to-day starts. Running it with as little contact as possible is the subject of Co-parenting with someone who abused you.
 >
 > **next opens:** With an ex who controlled or hurt you, the usual co-parenting advice (talk often, decide together) can keep the control going. Parallel parenting cuts contact to the minimum.
 Keep contact in writing, short and about the kids. A co-parenting app or a separate email can hold it.
