@@ -31,3 +31,8 @@
 - [ ] MenHealing: only a 2025 event listing read; chapter tells readers to check its site.
 - [ ] Consider adding the Hotline's Deaf line (ASL by videophone, 1-855-812-1001) to the brief's safety lines after verifying it.
 - [ ] loveisrespect age range 13-26 per its site: make every mention match.
+
+## From 04-iv-b (2026-12-10)
+- [ ] VAWA housing: the statement that protections aren't limited to women rests on HUD Notice H 2017-05; confirm it's in force (or cite the VAWA statute's gender-neutral language, 34 U.S.C. 12491).
+- [ ] Recording law: only Florida, Massachusetts and Washington named (verified); California and Pennsylvania sites unreachable.
+- [ ] Benefits (TANF, SNAP) left to 211 and Hotline advocates; consider one verified line at the audit pass.

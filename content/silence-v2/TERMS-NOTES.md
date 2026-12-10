@@ -80,3 +80,14 @@ Writers append each named idea, its originator and year, with the source. These 
 - Institutional betrayal: linked to its home (the-three-doors-that-were-closed, Freyd); not re-credited here. Chapters: what-help-exists, the-service-that-turned-you-away.
 - Family Justice Center: model and name as used by Alliance for HOPE International; coiner not verified, none credited. Chapter: what-help-exists. https://www.allianceforhope.org/family-justice-center-alliance
 - Decoder page names used as labels only: Institutional Betrayal, Credibility Theft, Learned Helplessness, Weaponized Therapy-Speak, Accountability Evasion via Diagnosis / Trash-Can Diagnosis.
+
+## 04-iv-b
+
+- Implementation intentions: Peter M. Gollwitzer (1993), European Review of Social Psychology 4:141-185; meta-analysis Gollwitzer and Paschal Sheeran (2006), Advances in Experimental Social Psychology 38:69-119 (94 studies). Credited via the National Cancer Institute's construct page. Chapter: your-safety-plan. https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions
+- Safety plan: service term, defined in the book's own words and quoted from the Hotline; not a coinage. Chapter: your-safety-plan (home). https://thehotline.org/what-is-a-safety-plan/
+- Go-bag: plain term as used by love is respect; not a coinage. Chapter: your-safety-plan. https://www.loveisrespect.org/content/how-to-make-a-go-bag/
+- Domestic abuse log: the book's own term, defined in its own words; not a coinage. Chapter: what-to-document-starting-today (home).
+- One-party and all-party consent: legal terms for recording laws, described from 18 U.S.C. 2511 and the Florida, Massachusetts and Washington statutes; not coinages. Chapter: what-to-document-starting-today (home).
+- VAWA housing protections, covered housing program, lease bifurcation, emergency transfer, self-certification: statutory and HUD terms (34 U.S.C. 12491; 24 CFR 5.2005; HUD forms 5380, 5382, 5383); not coinages. Chapter: money-and-housing (home). https://www.hud.gov/VAWA
+- Address confidentiality program: state program term as the Hotline uses it; not a coinage. Chapters: your-safety-plan, money-and-housing.
+- Decoder page names used as labels only: Location Tracking, Harm to Pets or Property, Intimidation, Gaslighting, Forged Screenshots / Edited Evidence, Financial Dependence by Design, Document Confiscation.

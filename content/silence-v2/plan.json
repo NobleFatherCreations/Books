@@ -782,8 +782,16 @@
    "title": "Your safety plan",
    "minutes": 6,
    "keyword": "safety plan for men",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "domestic violence safety plan",
+    "how to make a safety plan to leave",
+    "go bag for leaving abusive relationship"
+   ],
+   "decoder": [
+    "location-tracking",
+    "harm-to-pets-or-property",
+    "intimidation"
+   ],
    "heavy": true,
    "new": true
   },
@@ -794,8 +802,15 @@
    "title": "What to document, starting today",
    "minutes": 9,
    "keyword": "how to document domestic abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to document abuse for court",
+    "can I record my wife without her knowing",
+    "domestic abuse log template"
+   ],
+   "decoder": [
+    "gaslighting",
+    "forged-screenshots-edited-evidence"
+   ],
    "heavy": false
   },
   {
@@ -805,8 +820,15 @@
    "title": "Money and housing",
    "minutes": 8,
    "keyword": "where to go leaving an abusive wife",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "leaving abusive wife with no money",
+    "VAWA housing protections for men",
+    "break lease domestic violence"
+   ],
+   "decoder": [
+    "financial-dependence-by-design",
+    "document-confiscation"
+   ],
    "heavy": false
   },
   {
