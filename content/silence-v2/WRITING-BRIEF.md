@@ -32,6 +32,14 @@ Plain, direct, low-literary (the book's design argument is subtraction and its o
 - Options, not orders (reactance): say what each route costs and let him choose. Never "you must leave".
 - **US spelling and US words** throughout: behavior, organization, minimize, lawyer (not solicitor), doctor (not GP), shelter (not refuge), emergency room. The v4 text is British in places; convert as you rewrite.
 
+## 2b. Notes from the pilot (02-ii-a, 10 Dec)
+
+- The pilot is the bar: `content/silence-v2/02-ii-a.md` (read `is-this-abuse` before you start). Four plain questions, a scene per chapter, every figure on its source, grade 6-7.
+- **One home chapter per statistic.** Each NISVS figure lives in one chapter; elsewhere state it briefly in different words or link to its home (usually [The numbers, honestly](ch:the-numbers-honestly)). Vary how a citation is worded, or the book-wide repeat check fires.
+- **Neutral partner words outside scenes and quotes** ("your partner's mood", "the in-laws"). "Wife" and "girlfriend" belong in `short:`, `seo:` and headings only where searchers type them.
+- **When a source was built around women** (Stark's coercive control, the Duluth wheel), say so plainly in one sentence, then show that the CDC asks men the same questions. No hedge, no complaint.
+- Name the state when you state a state law, dated "as of December 2026", read on the legislature's own site; name at most the states you verified one by one.
+
 ## 3. How every chapter is built (the psychology, made visible)
 
 The shape for each chapter is set in the outline (scenario, question, myth, tool); no two chapters in a row open the same way. Each chapter contains:
