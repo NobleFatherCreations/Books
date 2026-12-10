@@ -1,0 +1,31 @@
+{
+  "_note": "Draft, 10 Dec 2026: only what Phase 1 and Phase 2 (measure) need. Shapes, concepts, voice and bridges wait on the owner's Phase 0 answers and the approved outline. Owner answers 10 Dec: best-friend voice, US only (federal plus state pointers), full coverage, psych-led design.",
+  "slug": "atwill",
+  "title": "At Will",
+  "source": "content/atwill-v2",
+  "plan": "plan.json",
+  "countries": [
+    "US"
+  ],
+  "shapes_allowed": [
+    "scenario",
+    "question",
+    "myth",
+    "tool"
+  ],
+  "chapter_class": {
+    "crisis": "heavy",
+    "legal_parts": []
+  },
+  "gate": {
+    "para_warn": 60,
+    "para_fail": 90,
+    "anchor_every": 350,
+    "grade_max": {
+      "crisis": 8,
+      "default": 9,
+      "legal": 11
+    }
+  },
+  "concepts": {}
+}

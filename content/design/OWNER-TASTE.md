@@ -69,3 +69,12 @@ See `docs/design-catalogue/templates/OWNER-TASTE.md` for the table to fill; add 
 - Brand logo on every slide. Make the website link large. No "1 / 5" slide counters.
 - Covers at book size (2:3), with complexity and a clear statement, and "SHAE STOVELL" at the bottom. Never generic stock-style images.
 - Donations: Cash App $shaestovell, Venmo @noblefather. Always say "welcome, never required".
+
+## 2026-12-10 (At Will, Phase 0 intake)
+- Order: "Begin rebuilding the full books on the list now before we deploy everything at will and keen book first" (read as At Will first).
+- Answers, verbatim: "Best friend - US - full coverage - and use psychological principles to best design the way to write the book so it lands and helps people as best as possible"
+  - Voice: A, best friend (the Long After voice: a friend sending useful info, light humour where it fits; none next to safety content).
+  - Places: US only, federal law plus pointers to state law. Every legal line names federal or the state rule it means.
+  - Depth: full coverage, no word target (the Weighing rule).
+  - Design the writing around named psychological principles so it lands and helps; the outline names the principles used.
+- Example-story label: not answered; draft options for the owner to pick at content freeze.

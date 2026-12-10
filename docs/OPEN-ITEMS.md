@@ -359,3 +359,11 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - Done: `scripts/book/build_book.py <slug>` is the shared engine; each book supplies a skin (`design/<book>/skin.py`, named in `content/<slug>-v2/book.json` under "build"). Proven on The Long After: `bash scripts/book/build-proof.sh longafter` gives 108 files identical to the old builder.
 - Done: `bash scripts/book/pipeline.sh --book <slug> [--fast]` runs content audit, manifest, reports, build, beacon, SEO, seal menu and a credit gate (`credit-scan.py --book <slug> --gate`). Passes on The Long After.
 - Open: the browser guards (screenshots, axe, overflow, reduced motion) are stage 7 of the pipeline and are skipped where no Chromium exists; run the full pipeline on a machine with Chromium before any deploy.
+
+## At Will remake (Book Flow V4, started 10 Dec, nothing deployed)
+- [x] Phase 0 intake: best-friend voice, US only, full coverage, psych-led writing (OWNER-TASTE.md 2026-12-10). Example label: owner picks from 4 options at content freeze.
+- [x] Phase 1: moved into `content/atwill-v2/` word for word (47 chapters, 7 parts; every word checked against the page's own data).
+- [x] Phase 2 baseline: 9,299 words; 39 chapters over grade; 15 paragraphs at 61-90 words; 4 place-less legal claims; 0 Decoder links; 0 handoffs.
+- [ ] Phase 2.5: `COVERAGE-MAP.md` and `EXPANSION-OUTLINE.md` (83 chapters, 9 parts, 12 named principles) wait on the owner's approval.
+- [ ] Before writing: a skin for At Will (`design/atwill-v1/skin.py`) so `build_book.py atwill` replaces the old one-page build; search-demand seeds (Ubersuggest, Search Console) not reachable here.
+
