@@ -71,3 +71,17 @@ Writers append each named idea, its originator and year, with the source. These 
 - Service letter, blacklisting: statutory terms (Missouri RSMo 290.140; California Labor Code 1050; Texas Labor Code 52.031).
 - Grace period, compelling circumstances EAD, nonproductive time, T visa, U visa: DHS/USCIS/DOL regulatory terms.
 - Decoder page names used as labels only: Buried Consent, Language Laundering, Labor Extraction, Micromanagement, Black-Box Decisions, Guilt-Tripping, Monitoring & Surveillance, Location Tracking, Status Threats, Legal / Administrative Threats, Document Confiscation, Debt Bondage, Smear Campaigns.
+
+## 04-iv-a
+
+- Charismatic authority: Max Weber, *Economy and Society* (published 1922); the chapter cites an Open Yale Courses lecture on Weber and gives no year. https://oyc.yale.edu/node/1793
+- Narcissistic personality disorder: diagnostic term, American Psychiatric Association, DSM-5-TR (2022). Not credited to a person.
+- Goldwater Rule: American Psychiatric Association ethics principle (1973; reaffirmed 2017). Named for Barry Goldwater after the 1964 election; the chapter describes the rule without the name.
+- DARVO (deny, attack, and reverse victim and offender): Jennifer J. Freyd, Feminism & Psychology 7, 22-32 (1997). https://scholarsbank.uoregon.edu/xmlui/bitstream/handle/1794/63/defineDARVO.htm
+- Abusive supervision: Bennett J. Tepper, "Consequences of abusive supervision", Academy of Management Journal 43, 178-190 (2000). https://fisher.osu.edu/people/tepper.15/cv
+- Displaced aggression ("kick the dog") at work: as framed by Jenny M. Hoobler and Daniel J. Brass, Journal of Applied Psychology 91(5), 1125-1133 (2006). Displaced aggression is an older psychology term; the chapter credits only their use. https://academicnewsletter.sufe.edu.cn/info/372339
+- Concertive control: Phillip K. Tompkins and George Cheney (1985), as cited by James R. Barker, "Tightening the Iron Cage", Administrative Science Quarterly 38(3), 408-437 (1993).
+- Workplace incivility: Lynne M. Andersson and Christine M. Pearson, Academy of Management Review (1999). https://academicnewsletter.sufe.edu.cn/info/368012
+- Psychological contract (callback): Denise Rousseau (1989), first credited in were-a-family.
+- Incentive stock option, vesting: tax and plan terms (26 U.S.C. 422). Not credited to a person.
+- Decoder page names used as labels only: Charismatic Authority Dependence, Future Faking, Accountability Evasion via Diagnosis / Trash-Can Diagnosis, Rage as Regulation, Idealize-Devalue-Discard Cycle, DARVO, Blame-Shifting, Unwritten Rules, Tone Policing, Flying Monkeys / Proxy Recruitment, False Consensus / Social Proof Pressure.

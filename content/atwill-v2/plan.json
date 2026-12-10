@@ -878,8 +878,15 @@
    "title": "The founder",
    "minutes": 6,
    "keyword": "toxic founder",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "startup founder red flags",
+    "is startup equity worth it",
+    "working for a startup founder"
+   ],
+   "decoder": [
+    "charismatic-authority-dependence",
+    "future-faking"
+   ],
    "heavy": false
   },
   {
@@ -889,8 +896,17 @@
    "title": "Is my boss a narcissist?",
    "minutes": 6,
    "keyword": "narcissistic boss",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "signs your boss is a narcissist",
+    "how to deal with a narcissistic boss",
+    "narcissistic manager"
+   ],
+   "decoder": [
+    "accountability-evasion-via-diagnosis-trash-can-diagnosis",
+    "rage-as-regulation",
+    "idealize-devalue-discard-cycle",
+    "darvo"
+   ],
    "heavy": false,
    "new": true
   },
@@ -901,8 +917,14 @@
    "title": "The manager who is also trapped",
    "minutes": 6,
    "keyword": "bad manager under pressure",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "manager under pressure from upper management",
+    "middle manager squeezed",
+    "manager blames corporate"
+   ],
+   "decoder": [
+    "blame-shifting"
+   ],
    "heavy": false
   },
   {
@@ -912,9 +934,16 @@
    "title": "The peer who enforces",
    "minutes": 6,
    "keyword": "toxic coworker",
-   "keywords2": [],
+   "keywords2": [
+    "coworker reporting me to boss",
+    "coworker policing me",
+    "tattletale coworker"
+   ],
    "decoder": [
-    "unwritten-rules"
+    "unwritten-rules",
+    "tone-policing",
+    "flying-monkeys-proxy-recruitment",
+    "false-consensus-social-proof-pressure"
    ],
    "heavy": false
   },
