@@ -1279,10 +1279,14 @@
    "title": "Documentation, starting today",
    "minutes": 8,
    "keyword": "how to document workplace harassment",
-   "keywords2": [],
+   "keywords2": [
+    "how to document harassment at work",
+    "documenting a hostile work environment",
+    "how to keep a work journal for HR"
+   ],
    "decoder": [
     "gaslighting",
-    "performance-framework-manipulation"
+    "record-erasure"
    ],
    "heavy": false
   },
@@ -1293,9 +1297,14 @@
    "title": "Raising it internally",
    "minutes": 8,
    "keyword": "how to complain to HR",
-   "keywords2": [],
+   "keywords2": [
+    "how to write a complaint to HR",
+    "how to report a manager to HR",
+    "can I be fired for complaining to HR"
+   ],
    "decoder": [
-    "performance-framework-manipulation"
+    "performance-framework-manipulation",
+    "tone-policing"
    ],
    "heavy": false
   },
@@ -1306,8 +1315,15 @@
    "title": "The grievance",
    "minutes": 7,
    "keyword": "filing a grievance",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to file a union grievance",
+    "grievance procedure at work",
+    "what happens after filing a grievance"
+   ],
+   "decoder": [
+    "process-exhaustion",
+    "strategic-delay"
+   ],
    "heavy": false
   },
   {
@@ -1317,8 +1333,14 @@
    "title": "Collective action",
    "minutes": 7,
    "keyword": "how to start a union",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to unionize your workplace",
+    "protected concerted activity",
+    "can I be fired for talking about a union"
+   ],
+   "decoder": [
+    "divide-and-conquer"
+   ],
    "heavy": false
   },
   {
@@ -1328,8 +1350,14 @@
    "title": "The regulator",
    "minutes": 7,
    "keyword": "Department of Labor complaint",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to file a wage complaint",
+    "report unpaid wages to labor board",
+    "wage and hour complaint"
+   ],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
    "heavy": false
   },
   {
@@ -1339,8 +1367,14 @@
    "title": "Filing an EEOC charge",
    "minutes": 6,
    "keyword": "how to file an EEOC complaint",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "EEOC charge process",
+    "EEOC right to sue letter",
+    "how long does an EEOC investigation take"
+   ],
+   "decoder": [
+    "fear-installation"
+   ],
    "heavy": false,
    "new": true
   },

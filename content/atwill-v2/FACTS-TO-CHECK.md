@@ -188,3 +188,39 @@ Not verified or carried over (check before freeze):
 - DOL's newest UI law comparison is the 2023 edition (statelaws.asp lists no newer one); the chapter dates every count and state example "in DOL's 2023 comparison". Waiting-week list and appeal days may have changed since; recheck against each state.
 - Carried over from earlier files, not reopened here: OSHA 800-321-6742 and the 30-day whistleblower deadline and name-withheld option (05-v-b); WHD complaint confidentiality and the Massachusetts AG Fair Labor Hotline (03-iii-b); Montana good-cause rule and one-year limit, WARN 60 days (01-i-a); Minnesota "inability or incapacity" (02-ii-b); National Human Trafficking Hotline wording (03-iii-b).
 - Left out as unverified: a national count of states requiring final pay by the next payday, the 1941 Wisconsin case name, which states require employers to hand out unemployment notices at separation, and an end date for the pandemic gig-worker program.
+
+## 06-vi-a (written 2026-12-10)
+Facts used, each with the page it was verified at (opened 10 Dec 2026; some through the fetch tool's stored copy dated Oct-Dec 2026):
+- WHD: info to have ready (name, address, phone; company name, location, phone; manager/owner; type of work; how and when paid); pay stubs and personal hour records helpful; services free and confidential; regardless of immigration status: https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/HowToFileAComplaint-eng.pdf
+- WHD: 1-866-487-9243; complaints confidential (name, nature, existence may not be disclosed); no retaliation for filing or cooperating; investigation steps (initial conference and tour, private employee interviews, records review, final conference, back wages requested): https://www.dol.gov/agencies/whd/contact/complaints
+- WHD FY2025: $259 million+ in back wages for 176,957 workers, $1,465 average: https://www.dol.gov/agencies/whd/data
+- FLSA back wages 2 years, 3 if willful (carried from 05-v-c's verified page): https://www.dol.gov/general/topic/wages/backpay
+- FLSA retaliation: oral or written complaints protected; most courts protect internal complaints: https://www.dol.gov/agencies/whd/fact-sheets/77a-flsa-prohibiting-retaliation
+- California wage claims: 3 years for minimum wage, overtime, meal/rest breaks, sick leave, deductions; investigation, settlement conference, hearing; all workers regardless of immigration status: https://www.dir.ca.gov/dlse/HowToFileWageClaim.htm
+- California personnel file 30 calendar days after written request; payroll records 21 days: https://www.dir.ca.gov/dlse/FAQ_RightToInspectPersonnelFiles.htm
+- 18 U.S.C. 2511(2)(d) one-party consent: https://www.law.cornell.edu/uscode/text/18/2511
+- OSHA complaint routes; confidential; signed complaint more likely to bring an on-site inspection: https://www.osha.gov/workers/file-complaint
+- OSH Act 11(c) 30-day deadline: https://www.whistleblowers.gov/statutes/oshact ; injury-reporting retaliation bar 29 CFR 1904.35 (carried from 05-v-b, not reopened)
+- EEOC protected activity: telling a supervisor or manager about discrimination incl. harassment; reasonable belief; no legal terms needed; lower evaluation as an example; participation protected "under all circumstances": https://www.eeoc.gov/retaliation
+- EEOC deadlines 180/300; age 300 only with state law and state agency; online inquiry and steps; 53 offices; hours 8:00-4:30; no charges by phone; unsigned letter can't be investigated; 60-days-or-fewer instructions; dual filing: https://www.eeoc.gov/how-file-charge-employment-discrimination
+- "Submitting an online inquiry is not the same as filing a charge"; confidential intake interview: https://www.eeoc.gov/field-office/birmingham/charge
+- Internal/union grievance, arbitration and mediation generally don't extend the EEOC deadline; can run alongside; weekends/holidays count, next business day; harassment from last incident; federal 45 days: https://www.eeoc.gov/time-limits-filing-charge
+- Notice to employer within 10 days; mediation usually under 3 months; position statement and 30-day reply; investigation about 10 months on average; outcomes: https://www.eeoc.gov/what-you-can-expect-after-you-file-charge ; mediation free, voluntary, enforceable agreement: https://www.eeoc.gov/mediation
+- Right to sue: 90 days set by law; must issue on request after 180 days; ADEA 60 days after charge, no later than 90 days after told investigation concluded; EPA 2/3 years without a charge: https://www.eeoc.gov/filing-lawsuit
+- EEOC FY2026: 270,871 inquiries (most since 2001); 99,486 charges: https://www.eeoc.gov/newsroom/eeoc-releases-fiscal-year-2026-agency-financial-report
+- EEOC quorum lost Jan 2025, restored Oct 7, 2025 (Panuccio confirmed): Holland & Knight, https://www.hklaw.com/en/insights/publications/2025/12/back-in-business-eeocs-restored-quorum-explained ; Chair Lucas; Jan 21, 2026 vote requiring Commission approval of every new lawsuit; Jan 22, 2026 harassment guidance rescinded: Morgan Lewis, https://www.morganlewis.com/pubs/2026/03/full-quorum-at-the-eeoc-brings-increased-activity (law firm sources, not EEOC pages)
+- NLRB concerted activity examples, one worker acting for others, limits (egregiously offensive, knowingly false and malicious, disparaging products): https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/concerted-activity
+- NLRA exclusions: https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/are-you-covered
+- Election petition needs 30% support; decided by majority of votes cast; voluntary recognition on majority showing such as cards: https://www.nlrb.gov/about-nlrb/what-we-do/conduct-elections
+- 8(a)(1) examples (threats, coercive questioning, promises, spying or impression of it, confining union talk): https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/interfering-with-employee-rights-section-7-8a1
+- NLRB quorum restored Dec 2025 (Murphy and Mayer confirmed 53-43; Wilcox firing): HR Dive, https://www.hrdive.com/news/nlrb-nominees-confirmed-quorum-restored/808540/ ; Board issuing decisions Nov 2026 (Chairman Murphy, Members Prouty, Mayer, Macy): https://www.nlrb.gov/cases-decisions/weekly-summaries-decisions/summary-of-nlrb-decisions-for-week-of-november-9-13-2026
+- NLRB charge generally within six months; 1-844-762-6572 (carried from 05-v-c's verified page): https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/how-to-enforce-your-rights-0
+- Duty of fair representation covers members and nonmembers; grievances; can't refuse for criticizing officials or non-membership: https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/right-to-fair-representation
+- Vaca v. Sipes (1967): "arbitrary, discriminatory, or in bad faith"; no absolute right to arbitration: https://www.govinfo.gov/content/pkg/USREPORTS-386/pdf/USREPORTS-386-171.pdf
+- BLS 2025: union median weekly $1,404 vs $1,174 nonunion; 1.8 million nonmembers covered by contracts: https://www.bls.gov/news.release/union2.nr0.htm
+
+Not verified, so left out or stated generally (recheck before freeze):
+- Cemex (2023) status: the chapter says only that the 2023 rules "have been challenged in court since" (search results on Sixth Circuit 2026 ruling; no court or NLRB page opened). Moving area.
+- Gallup 2026 union approval figures: Gallup pages returned server errors; not used.
+- How long WHD investigations take: no official figure found; chapter says "often months".
+- Arbitration agreements don't bar EEOC charges: stated by link to 03-iii-a, not reopened.

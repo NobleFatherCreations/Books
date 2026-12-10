@@ -104,3 +104,8 @@ Writers append each named idea, its originator and year, with the source. These 
 ## 05-v-b
 - Serious health condition, intermittent leave, reasonable accommodation, interactive process, undue hardship, predictable assessments, general duty clause, imminent danger, one-party consent, all-party consent, no-fault, exclusive remedy: legal terms (DOL; EEOC; OSHA; 18 U.S.C. 2511; state statutes; SSA). Not credited to a person.
 - Decoder page names used as labels only: Process Exhaustion, Reproductive Coercion, Minimization, Participation Penalty, Paper-Trail Traps.
+
+## 06-vi-a
+- The naming test: the owner's own concept from *The Weighing* (this library, scale); credited in raising-it-internally as "the naming test from The Weighing" with a bridge to /scale/the-naming-test. Not credited to an outside person.
+- Protected activity, concerted activity (protected concerted activity), duty of fair representation, Weingarten rights (callback), position statement, Notice of Right to Sue, dual filing, voluntary recognition, showing of interest: legal and agency terms (EEOC; NLRA; NLRB; *Vaca v. Sipes*, 1967). Not credited to a person.
+- Decoder page names used as labels only: Gaslighting, Record Erasure, Tone Policing, Performance Framework Manipulation, Process Exhaustion, Strategic Delay, Divide and Conquer, Legal / Administrative Threats, Fear Installation.
