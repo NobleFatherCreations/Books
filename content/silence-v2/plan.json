@@ -1348,8 +1348,14 @@
    "title": "Leaving",
    "minutes": 8,
    "keyword": "how to leave an abusive wife",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to leave an abusive relationship safely",
+    "leaving an abusive wife",
+    "is leaving the most dangerous time"
+   ],
+   "decoder": [
+    "financial-dependence-by-design"
+   ],
    "heavy": true
   },
   {
@@ -1359,8 +1365,15 @@
    "title": "The first six months",
    "minutes": 8,
    "keyword": "missing abusive ex",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "why do I miss my abuser",
+    "urge to go back to abusive ex",
+    "hoovering after breakup"
+   ],
+   "decoder": [
+    "trauma-bonding",
+    "hoovering-relief-bait"
+   ],
    "heavy": false
   },
   {
@@ -1370,8 +1383,15 @@
    "title": "When leaving doesn't end it",
    "minutes": 6,
    "keyword": "ex won't stop harassing me",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "post-separation abuse",
+    "ex wife stalking me",
+    "federal stalking law"
+   ],
+   "decoder": [
+    "location-tracking",
+    "smear-campaigns"
+   ],
    "heavy": true,
    "new": true
   },
@@ -1382,8 +1402,14 @@
    "title": "If there are children",
    "minutes": 8,
    "keyword": "leaving an abusive wife with kids",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "leaving abusive marriage with children",
+    "involvement log for custody",
+    "emergency custody order"
+   ],
+   "decoder": [
+    "children-as-leverage"
+   ],
    "heavy": false
   },
   {

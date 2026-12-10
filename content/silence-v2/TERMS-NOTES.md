@@ -157,3 +157,13 @@ Writers append each named idea, its originator and year, with the source. These 
 - Battering Intervention and Prevention Programs (BIPP): the Hotline's term; written as "intervention program". Chapters: am-i-the-one-doing-it, if-you-have-done-both.
 - Shame versus guilt: used (acts, not labels) via a link to shame-specifically; not re-credited.
 - Decoder page names used as labels only: Behavior Control, Intimidation, Gaslighting, DARVO, False Equivalence, Whataboutism, Baiting, Rage as Regulation, Minimization.
+
+## 09-ix-a
+
+- Hoovering: popular term from the abuse-recovery community, after the Hoover vacuum; no single documented originator (per the Pattern Decoder's own source note); written as "nobody is on record as coining it". Chapter: the-first-six-months (home); referred to in when-leaving-doesnt-end-it without the name. Decoder page /playbook/hoovering-relief-bait (instruments/playbook/site/hoovering-relief-bait.html)
+- Post-separation abuse: defined as a concept by Kathryn J. Spearman, Jennifer L. Hardesty and Jacquelyn Campbell, "Post-separation abuse: A concept analysis," Journal of Advanced Nursing 79(4) (online 2022). The phrase was in use before this paper; the paper is credited for the definition, not as the coiner. Chapter: when-leaving-doesnt-end-it (home). https://pmc.ncbi.nlm.nih.gov/articles/PMC9701248
+- Stalking: legal term; OVW definition and 18 U.S.C. 2261A quoted; not a coinage. Chapter: when-leaving-doesnt-end-it.
+- Trauma bond: linked to its home (why-you-stay, Dutton and Painter 1981), not re-credited. Chapter: the-first-six-months.
+- Involvement log: the book's own name for a dated record of parenting time (carried from v4); no coiner. Chapter: if-there-are-children (home).
+- Narrative campaign: the outline's plain phrase for a smear campaign after separation; no coiner; Decoder page name Smear Campaigns used as a label. Chapter: when-leaving-doesnt-end-it.
+- Decoder page names used as labels only: Financial Dependence by Design, Exit Prevention Architecture (route), Trauma Bonding, Hoovering / Relief Bait, Location Tracking, Smear Campaigns, Children as Leverage.

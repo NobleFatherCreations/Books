@@ -77,3 +77,8 @@
 - [ ] Brief §5 lacks a line for the Hotline's help for people worried about their own behavior; am-i-the-one-doing-it gives the bare number. Decide on a single wording.
 - [ ] "reactive abuse" keyword kept on being-provoked-into-being-the-bad-one only (removed from when-you-hit-back's keywords2 to avoid two pages competing).
 - [ ] Old "chapter forty" reference now points to if-you-have-done-both (The Repair has no "being both" page).
+
+## From 09-ix-a (2026-12-10)
+- [ ] why-you-stay quotes the Hotline as "leaving is often the most dangerous period of time"; its 50 Obstacles page reads "most unsafe time for a victim". Recheck the exact quote and source page.
+- [ ] Scene label line is matched exactly by the audit; if the owner picks another label at freeze, change it everywhere in one pass (book.json scene_line + all chapters).
+- [ ] No figure for men's risk at separation exists; chapter says so; Campbell 2003 framed as a study of women.
