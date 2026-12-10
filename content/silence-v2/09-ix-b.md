@@ -14,95 +14,59 @@ short: Fathers do get custody, and no national figure shows how often they win w
 
 "Don't bother. Fathers never get custody."
 
-You may have heard it from your partner, from a cousin who went through a divorce years ago, or from your own head at 3am. It works because it ends the conversation before you've looked anything up. So look it up here, with the numbers that exist and the gaps where they don't.
+You may have heard it from your partner, a cousin who went through a divorce years ago, or your own head at 3am. It ends the conversation before you've looked anything up, so look it up here.
 
 ## Is it true that fathers never get custody?
 
 No. In the Census Bureau's 2018 survey, one in five custodial parents in the US (20.1 percent) were fathers. That counts which parent the children lived with when the survey asked. It doesn't count who won in court, and it includes families that never saw a judge.
 
-There is no good national figure for how often fathers win when they ask a court for custody. Courts don't report their outcomes into one national count. If someone quotes a confident number either way, ask where it came from. I couldn't find a national source for one.
+No good national figure shows how often fathers win when they ask a court for custody, because courts don't report outcomes into one count. If someone quotes a confident number either way, ask where it came from.
 
-One state did measure the trend. Researchers at the University of Wisconsin found that half of the state's divorces filed in 2010 ended with shared placement of the children, compared with 12 percent of those filed in 1989. Their report says how common shared placement is nationally has not been well documented.
-
-Arrangements in that state moved toward shared time over two decades. Your own odds depend on your state's law and on your record, and you can work on the second one starting tonight.
+One state did measure the trend. University of Wisconsin researchers found that half of the state's divorces filed in 2010 ended in shared placement of the children, against 12 percent of those filed in 1989.
 
 ## What does "best interests of the child" mean?
 
-"Best interests of the child" is the standard state custody laws use to decide where children live and who makes decisions for them. The judge asks which arrangement is best for this child, using factors set by state law. The lists differ by state, and most cover bonds, stability, health, safety and each parent's track record.
+"Best interests of the child" is the standard state custody laws use to decide where children live and who makes decisions for them. The judge applies factors set by state law. The lists differ, and most cover bonds, stability, health, safety and each parent's track record.
 
 Some states also say in writing that a parent's sex can't count for or against them. [The children as leverage](ch:the-children-as-leverage) quotes the Texas version.
 
-## What do judges look at?
-
-Two state laws give a feel for it. These lists were read on each legislature's own site, as of December 2026.
-
-### Michigan
-
-Michigan's Child Custody Act lists the factors a court must weigh. Among them:
-
-- The love, affection and emotional ties between each parent and the child.
-- Each parent's capacity to give love, guidance and education, and to provide food, clothing and medical care.
-- How long the child has lived in a stable home, and the value of keeping that going.
-- Each parent's mental and physical health.
-- The child's home, school and community record.
-- The child's reasonable preference, if the court thinks the child is old enough.
-- Each parent's willingness to encourage a close relationship with the other parent.
-- Domestic violence, "regardless of whether the violence was directed against or witnessed by the child."
-
-### Arizona
-
-Arizona's list overlaps with Michigan's and adds a few that matter here:
-
-- Which parent is more likely to allow the child "frequent, meaningful and continuing contact" with the other parent.
-- Whether a parent misled the court to cause delay, run up costs or win an advantage.
-- Whether there has been domestic violence or child abuse.
-- Whether a parent used coercion or pressure to get the other parent to agree to a custody or parenting time arrangement.
-
-New York's custody law is covered in [Threats about the children](ch:threats-about-the-children). For your own state, [The legal picture, honestly](ch:the-legal-picture-honestly) shows where to find the statute.
-
 ## Does my partner's abuse of me count?
 
-In Michigan and Arizona, yes, in writing. Michigan's factor covers violence whether or not it was aimed at the child or seen by the child. Arizona's law says the court "shall consider domestic violence" as contrary to a child's best interests.
+In the two state laws read for this chapter on each legislature's own site, as of December 2026, yes, in writing.
 
-Both laws also protect a parent who acts to keep himself or the children safe. In Michigan, the court may not count against you a reasonable step to protect a child or yourself from domestic violence by the other parent. Arizona's contact factor doesn't apply when a parent is acting in good faith to protect the child from domestic violence.
+**Michigan.** Domestic violence is its own custody factor, factor (k), "regardless of whether the violence was directed against or witnessed by the child." Factor (j) weighs each parent's support for the child's bond with the other parent, and under that factor the court may not count against you a reasonable step to protect a child or yourself from domestic violence by the other parent.
 
-That matters if you left, kept the kids away from a dangerous moment, or asked for supervised time. Write down why you did it, with the date, while it's fresh.
+**Arizona.** The court "shall consider domestic violence" as contrary to a child's best interests. Its factors also ask whether a parent used coercion to get an agreement, and which parent is more likely to allow "frequent, meaningful and continuing contact." That contact factor doesn't apply to a parent acting in good faith to protect the child from domestic violence.
+
+If you left, kept the kids away from a dangerous moment, or asked for supervised time, write down why, with the date, while it's fresh.
+
+For New York, see [Threats about the children](ch:threats-about-the-children). For your own state, [The legal picture, honestly](ch:the-legal-picture-honestly) shows where to find the statute.
 
 ## Which states presume against custody for an abusive parent?
 
-Some states go further than a factor on a list. They start from a presumption, a legal starting point the abusive parent has to overcome. Two that were checked one by one:
+Some states start from a presumption, a legal starting point the abusive parent has to overcome. Two were checked one by one:
 
-**Arizona.** A law signed in June 2026 rewrote the rule. If the court finds a parent committed domestic violence, there is a "mandatory rebuttable presumption" that giving that parent legal decision-making or parenting time is against the child's best interests. Coercive control counts among the acts a court weighs.
+**Arizona.** Under a law signed in June 2026, a court finding that a parent committed domestic violence creates a "mandatory rebuttable presumption" against giving that parent legal decision-making or parenting time. Coercive control counts among the acts a court weighs. To get sole or joint decision-making, that parent must overcome the presumption by clear and convincing evidence, and a program certificate alone isn't proof of change.
 
-The Arizona court may not call the violence mutual unless both parents lacked justification to a similar degree and caused similar injury. A certificate from a program, on its own, isn't proof of change. To be given sole or joint decision-making, the parent has to overcome the presumption by clear and convincing evidence.
+The Arizona court may not call the violence mutual unless both parents lacked justification to a similar degree and caused similar injury. If an officer treated you as the aggressor, get that record straight with a lawyer. [If you call and end up investigated](ch:the-reversal) explains how that happens.
 
 **Louisiana.** State law presumes that a parent with "a history of perpetrating family violence" shall not be awarded sole or joint custody. A history can mean one incident that caused serious bodily injury, or more than one incident.
 
-Other states have their own versions, and some have none. I've only named the two I read on the legislature's own site. A family lawyer or a court self-help center can tell you yours.
-
-These rules follow the court's finding, whichever parent it's about. If an officer treated you as the aggressor, Arizona's wording on mutual violence is one reason to get that record straight with a lawyer. [If you call and end up investigated](ch:the-reversal) covers how that happens.
+Other states have their own versions, and some have none. A family lawyer or court self-help center can tell you yours.
 
 This is general information, not legal advice.
 
 ## Who are the guardian ad litem and the custody evaluator?
 
-Two kinds of people may be brought in to look at your family for the judge.
+A **guardian ad litem** speaks for the child's interests. Under Minnesota law, as of December 2026, a judge may appoint one in a custody case, and must when there's reason to believe the child is a victim of abuse or neglect at home.
 
-### The guardian ad litem
+The guardian reviews documents, sees the child at home, interviews each parent and others, and writes a report with recommendations.
 
-A guardian ad litem speaks for the child's interests in the case. Under Minnesota law, as of December 2026, a judge may appoint one in a custody case, and must appoint one when there's reason to believe the child is a victim of abuse or neglect at home.
+A **custody evaluator** is usually a psychologist or other mental health professional. In California, the courts say the evaluator may meet each parent and the child, visit your home, talk to teachers and doctors, and read school, medical and police records, then recommend a parenting plan. It usually takes at least two months, and parents usually pay a fee.
 
-The Minnesota guardian investigates on their own. They review documents, see the child at home, interview each parent and others who know the family, and write a report with recommendations.
+Where there's domestic violence, California's courts say you can ask for separate interviews and give the evaluator copies of any restraining orders. You should get the report at least 10 days before a hearing, and you can ask for a hearing if you disagree with it.
 
-### The custody evaluator
-
-A custody evaluator is usually a psychologist or other mental health professional. California's courts describe it this way: the evaluator may meet each parent and the child, visit your home, talk to teachers and doctors, and read school, medical and police records.
-
-The evaluator then writes a report with a recommended parenting plan. In California this usually takes at least two months, and parents usually pay a fee.
-
-If there's domestic violence, California's courts say you can ask for separate interviews and give the evaluator copies of any restraining orders. If you have a hearing date, you should get the report at least 10 days before it. If you disagree with it, you can ask for a hearing and explain why.
-
-### How to talk to them
+With either one:
 
 - Start with your kids: their school, their friends, what bedtime looks like at your place.
 - Describe what your partner did, with dates, in plain words. Leave out labels like "psycho" or "narcissist."
@@ -111,25 +75,21 @@ If there's domestic violence, California's courts say you can ask for separate i
 
 ## Do I have to go to mediation with my abuser?
 
-Many courts send parents to mediation first. Where abuse is part of the story, the rules change in some states.
+Many courts send parents to mediation first. In Minnesota, as of December 2026, if the court finds probable cause that one parent, or a child, was physically or sexually abused by the other parent, it may not send the parents to mediation or any process that has them meet without their lawyers.
 
-In Minnesota, as of December 2026, if the court finds probable cause that one parent, or a child, was physically or sexually abused by the other parent, the court may not send the parents to mediation or any process that has them meet without their lawyers present.
+In California, if there's a restraining order or an accusation of domestic violence, you have the right to meet the court mediator separately and to bring a support person. The same court page warns that the mediator could still tell the other parent what you say.
 
-In California, the courts say you'll likely meet a court mediator in a custody case. If there's a restraining order, or one parent accuses the other of domestic violence, you have the right to meet the mediator separately, and you can bring a support person.
-
-The same page warns that the mediator could still tell the other parent what you say.
-
-Tell the court's family services office about the abuse before the first session, and ask what screening and separate meetings they offer.
+Before the first session, tell the court's family services office about the abuse and ask what screening and separate meetings they offer.
 
 ## What if my partner is a man?
 
-The custody test is the same: the children's best interests, under the same state factors. For two fathers, the question that can come first is whether both of you are legal parents.
+The custody test is the same. For two fathers, the question that can come first is whether both of you are legal parents.
 
-GLAD Law, which works on LGBTQ legal rights, says a birth certificate does not by itself establish parentage. It recommends a court judgment, such as an adoption or a judgment of parentage, which it says will be recognized in all states.
+GLAD Law, which works on LGBTQ legal rights, says a birth certificate does not by itself establish parentage. It recommends a court judgment, such as an adoption or a judgment of parentage, which it says all states will recognize.
 
-Marriage helps, but it notes that a few trial courts have ruled that a non-genetic parent in a marriage was not a legal parent.
+Marriage helps, but GLAD Law notes that a few trial courts have ruled a non-genetic married parent was not a legal parent.
 
-If you're the dad without a genetic link and nothing has been done in court, see a family lawyer before the separation goes further. [If your partner is a man](ch:if-your-partner-is-a-man) covers the rest of what changes.
+If you're the dad without a genetic link and nothing has been done in court, see a family lawyer before the separation goes further. [If your partner is a man](ch:if-your-partner-is-a-man) goes through the rest of what changes.
 
 ::: decoder
 **They say:** "Go ahead and file. No judge gives a father the kids, and I'll make sure you pay for trying."
@@ -140,7 +100,7 @@ If you're the dad without a genetic link and nothing has been done in court, see
 ::: scene
 *Not a real person. A real pattern.*
 
-Wade is 37 and works on the ore docks in Duluth, Minnesota. His son Tanner is six. The guardian ad litem, a retired teacher named Mrs. Lindqvist, is coming to his apartment at four.
+The guardian ad litem, a retired teacher named Mrs. Lindqvist, is coming to Wade's apartment at four. His son Tanner is six. Wade is 37 and works on the ore docks in Duluth, Minnesota.
 
 At 3:30 he puts Tanner's drawings back on the fridge. He sets the green folder on the kitchen table: his involvement log, the school pickup emails, and the dated page about the night Kelly threw the lamp.
 
@@ -151,7 +111,7 @@ Then she sits at the table with Wade. "Tell me about a normal Tuesday," she says
 
 ## Where do I get help?
 
-You don't have to do this alone, and you don't have to have money first. A family law clinic, a legal aid office or a court self-help center can explain your state's factors and forms. [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) covers each route and what to ask in a first meeting.
+You don't need money first. A family law clinic, a legal aid office or a court self-help center can explain your state's factors and forms. Each route, and what to ask in a first meeting, is in [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money).
 
 ## What if I lose this round?
 
@@ -159,7 +119,7 @@ A bad ruling can feel like losing your kids for good. It usually isn't the last 
 
 Some nights after a ruling are very hard. If you're thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline). Your kids need their dad next month and next year, and a counselor can help you get through tonight.
 
-[Drinking, numbing and the 3am thoughts](ch:drinking-numbing-and-the-3am-thoughts) covers the nights after.
+For the nights after, read [Drinking, numbing and the 3am thoughts](ch:drinking-numbing-and-the-3am-thoughts).
 
 ## Cover the page and answer first
 
@@ -175,10 +135,10 @@ The Long After looks at how family courts handle coercive control, and where the
 :::
 
 ::: try Your state's list
-If you have three private minutes today, then search your state's name plus "best interests of the child statute," open the legislature's page, and save it to a private email or note. Under it, write one line of proof for each factor you can already show.
+Search your state's name plus "best interests of the child statute," open the legislature's page, and save it to a private email or note. Under it, write one line of proof for each factor you can already show.
 :::
 
-Once there's an order, the day-to-day starts. [Co-parenting with someone who abused you](ch:co-parenting-with-someone-who-abused-you) covers how to run it with as little contact as possible.
+Once there's an order, the day-to-day starts. Running it with as little contact as possible is the subject of [Co-parenting with someone who abused you](ch:co-parenting-with-someone-who-abused-you).
 
 ## Sources
 
@@ -258,7 +218,7 @@ Some courts order parents to use one. The Friend of the Court office in Manistee
 
 An app can also be used against you. The National Network to End Domestic Violence's Safety Net project warns that shared schedules and contact details in these apps can be misused to stalk or harass, and that a phone with stalkerware on it can expose your account.
 
-The Safety Net project suggests turning off location settings when you're not using them, using two-step sign-in where the app offers it, and planning with a domestic violence advocate before you start using an app a court requires. [Your phone, your location, your accounts](ch:your-phone-your-location-your-accounts) covers checking your phone.
+The Safety Net project suggests turning off location settings when you're not using them, using two-step sign-in where the app offers it, and planning with a domestic violence advocate before you start using an app a court requires. To check your phone, see [Your phone, your location, your accounts](ch:your-phone-your-location-your-accounts).
 
 ## Where should handovers happen?
 
@@ -292,7 +252,7 @@ This is general information, not legal advice.
 
 Your kids will notice the cold handovers. That's fine. What hurts them is being made the channel. Don't ask them what happens at the other house. Don't send messages home with them, even "tell your mom the check's in the mail" or "tell your dad practice moved."
 
-If they carry a message to you, take the weight off: "Thanks, buddy. I'll sort that out with your mom. You don't have to carry grown-up stuff." [Being a father from here](ch:being-a-father-from-here) covers what to say at each age.
+If they carry a message to you, take the weight off: "Thanks, buddy. I'll sort that out with your mom. You don't have to carry grown-up stuff." What to say at each age is in [Being a father from here](ch:being-a-father-from-here).
 
 ## Cover the page and answer first
 
@@ -471,7 +431,7 @@ short: Helping kids after domestic abuse comes down to steady things done often:
 ::: scene
 *Not a real person. A real pattern.*
 
-Kwame is 35 and repairs elevators in Washington, DC. Every Tuesday and Thursday he picks up his son Jayden, who is ten, from after-school care at 5:45. Tonight it's tacos, because it's Tuesday.
+Every Tuesday and Thursday at 5:45, Kwame picks up his son Jayden, who is ten, from after-school care. Tonight it's tacos, because it's Tuesday. Kwame is 35 and repairs elevators in Washington, DC.
 
 Halfway through the second taco, Jayden asks, "Is it my fault you and Mom don't live together?"
 
@@ -511,7 +471,7 @@ Watch for the quieter version too: leaning on your child for comfort. A ten-year
 
 Family therapists Ivan Boszormenyi-Nagy and Geraldine Spark wrote about this in 1973 as parentification, and the Decoder uses the same name: [Parentification](/playbook/parentification). Take your worries to an adult: a friend, a counselor, a group.
 
-[The children as leverage](ch:the-children-as-leverage) covers what to say when the messages come from the other side.
+When the messages come from the other side, [The children as leverage](ch:the-children-as-leverage) has words to use.
 
 ## What if I'm angry at their mom or dad?
 
@@ -557,7 +517,7 @@ If your child is in danger at this moment, call 911. Childhelp National Child Ab
 
 Your kids need the same things: a steady home with you, no messages to carry, the truth at their level. They may also get questions at school about having two dads, or about a dad who now lives in another house. A short answer they can repeat helps: "I have two dads. They don't live together anymore."
 
-If you're the dad without a genetic link, make sure your legal parentage is secured before anything else goes to court. [Custody as a father](ch:custody-as-a-father) covers why, and [If your partner is a man](ch:if-your-partner-is-a-man) covers the rest.
+If you're the dad without a genetic link, make sure your legal parentage is secured before anything else goes to court. [Custody as a father](ch:custody-as-a-father) explains why, and [If your partner is a man](ch:if-your-partner-is-a-man) has the rest.
 
 ::: decoder
 **They say:** "Jayden told me you made him feel bad about my new boyfriend. Stop putting him in the middle."

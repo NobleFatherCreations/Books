@@ -90,7 +90,7 @@ This is general information, not legal advice.
 
 Federal law sets a few floors. Nearly everything else, including arrest, protective orders, divorce, custody and recording, is state law, and it changes.
 
-Arizona rewrote its custody rule for parents found to have committed domestic violence in 2026, as [Custody as a father](ch:custody-as-a-father) explains. A federal court threw out the 2024 Title IX rules for schools in January 2025, which [Teen boys and young men](ch:teen-boys-and-young-men) covers.
+Arizona rewrote its custody rule for parents found to have committed domestic violence in 2026, as [Custody as a father](ch:custody-as-a-father) explains. A federal court threw out the 2024 Title IX rules for schools in January 2025, as [Teen boys and young men](ch:teen-boys-and-young-men) explains.
 
 Some state statutes couldn't be read on the legislature's own site while this book was written, so the chapters name only the states that were checked one by one. A state that isn't named may still have a law on the point.
 

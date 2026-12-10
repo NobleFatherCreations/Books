@@ -50,7 +50,7 @@ Skip the debate about numbers. Move the conversation to what happened, in the pl
 
 - **To family or a friend:** "You may be right about men in general. I'm talking about what happened on the 12th, when she locked me out and threw my keys in the yard."
 - **To a counselor, advocate or doctor:** "I understand that's the usual pattern. Can I tell you what happened, with dates, and you can tell me what you think after?"
-- **To an officer:** stick to what happened tonight, in order, and what you did. [The police call](ch:the-police-call) covers what to say and what to have ready.
+- **To an officer:** stick to what happened tonight, in order, and what you did. What to say and what to have ready are in [The police call](ch:the-police-call).
 
 If your partner is the one saying it ("Who's going to believe a man?"), you don't owe a reply. Write the date and the words in your log. A threat about who will be believed is part of the record.
 
@@ -183,7 +183,7 @@ The Decoder's [Sunk Cost Exploitation](/playbook/sunk-cost-exploitation) page co
 
 The kids came first on the list, and for good reason. You may stay to be there between them and a bad night, or because you've been told you'll never see them again if you go.
 
-That threat is often bigger than the reality. [The children as leverage](ch:the-children-as-leverage) covers how it gets used, and [Custody as a father](ch:custody-as-a-father) covers how custody is actually decided. Knowing the second can take some of the force out of the first.
+That threat is often bigger than the reality. [The children as leverage](ch:the-children-as-leverage) shows how it gets used, and [Custody as a father](ch:custody-as-a-father) explains how custody is actually decided. Knowing the second can take some of the force out of the first.
 
 ## What if she says she can't cope without me?
 
@@ -195,7 +195,7 @@ A threat like that needs to be taken seriously, and handed to people trained for
 
 For many men, yes. Of the men in the study weighing whether to leave, 24.2 percent feared she would kill him or someone he loved. The Hotline says that "leaving is often the most dangerous period of time for survivors of abuse."
 
-That fear is a reason to plan, and a plan helps whether you go or stay. [Your safety plan](ch:your-safety-plan) walks through one, and [Leaving](ch:leaving) covers how to do it as safely as possible when the time comes. If you're afraid you'd be the one arrested, [the chapter on being treated as the suspect](ch:the-reversal) deals with that fear.
+That fear is a reason to plan, and a plan helps whether you go or stay. [Your safety plan](ch:your-safety-plan) walks through one, and [Leaving](ch:leaving) is about doing it as safely as possible when the time comes. If you're afraid you'd be the one arrested, [the chapter on being treated as the suspect](ch:the-reversal) deals with that fear.
 
 ## Am I weak for staying?
 
@@ -212,7 +212,7 @@ Last Sunday she threw the TV remote at his head and locked him out on the porch 
 
 Renee sits down beside him and says quietly that she's been awful lately and she's going to do better. She squeezes his hand.
 
-He turns the phone face down. Later, in the truck, he opens the listing again and moves the viewing to next week.
+Later, in the truck, he opens the listing again and moves the viewing to next week.
 :::
 
 ## Cover the page and answer first
@@ -257,7 +257,7 @@ short: Staying silent about abuse costs more than it looks from inside. Research
 - Silence feels safe because it avoids a hard conversation tonight. Its costs come slowly: sleep, health, friends, work, money and help you never got.
 - In studies of US men, partner abuse goes with poorer health, depression and heavier drinking. Being cut off from people adds its own strain.
 - None of this is a diagnosis. It's a list of things worth checking, and most of them can get better with help.
-- Today, fill in the ledger below and keep it where your partner won't look.
+- Today, fill in the ledger below and keep it with your log.
 :::
 
 This chapter is a ledger. It won't tell you to speak up, and it won't tell you how you feel. It gives you a way to count what keeping quiet has cost, so you can decide what to do with the total.
@@ -294,7 +294,7 @@ Being on edge, replaying the worst nights, jumping at a car door or a tone of vo
 
 In a 2011 study of men who looked for help after violence from a female partner, Denise Hines and Emily Douglas found that 57.9 percent of the men facing the most controlling abuse scored above the cutoff on a PTSD screening checklist. A screen isn't a diagnosis. It shows how common these symptoms are among men in your spot.
 
-They're also treatable. The US Department of Veterans Affairs' National Center for PTSD puts it in three words, "PTSD treatment works," and says there are several options. That page is written for anyone who has been through trauma. [Talking to a doctor or a therapist](ch:talking-to-a-doctor-or-therapist) covers how to bring it up.
+They're also treatable. The US Department of Veterans Affairs' National Center for PTSD puts it in three words, "PTSD treatment works," and says there are several options. That page is written for anyone who has been through trauma. For how to bring it up, see [Talking to a doctor or a therapist](ch:talking-to-a-doctor-or-therapist).
 
 ## What has keeping it to myself done to my friendships?
 
@@ -308,7 +308,7 @@ This cost can be won back, and you can start small. One person who knows changes
 
 Count the late mornings after a night of fighting, the days you called in, the calls you took in the parking lot, and the raise you didn't chase because you couldn't take on anything more. Count the money you can't account for, the card you didn't open, the debt that isn't yours.
 
-The CDC asks men about missed work among the effects of partner violence. [The numbers, honestly](ch:the-numbers-honestly) explains what that survey counts.
+The CDC asks men about missed work among the effects of partner violence. What that survey counts is spelled out in [The numbers, honestly](ch:the-numbers-honestly).
 
 ## Has silence protected me from anything?
 
@@ -318,13 +318,15 @@ Ending the silence doesn't have to mean telling everyone. It can mean one friend
 
 ## What if some nights have gone darker than tired?
 
-If you're thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline). You can also chat with them online. Thoughts like that are a sign of how much you've been carrying alone, and the people on that line are there to talk them through with you. [Drinking, numbing and the 3am thoughts](ch:drinking-numbing-and-the-3am-thoughts) covers those nights.
+If you're thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline). You can also chat with them online. Thoughts like that are a sign of how much you've been carrying alone, and the people on that line are there to talk them through with you.
+
+Those nights have their own chapter, [Drinking, numbing and the 3am thoughts](ch:drinking-numbing-and-the-3am-thoughts).
 
 ## Does writing it down help?
 
 It can. In psychologist James Pennebaker's studies, people wrote about a hard experience for 15 to 30 minutes a day, three to five days in a row. Many went to the doctor less often in the months after. His 1997 review also says results vary, and some studies found no change in mood.
 
-The ledger is a smaller job. It turns a weight you carry everywhere into a page you can hold, and it shows which costs you can start winning back. Keep it where your log goes, somewhere your partner won't look.
+The ledger is a smaller job. It turns a weight you carry everywhere into a page you can hold, and it shows which costs you can start winning back. Keep it where your log goes.
 
 ::: sheet The ledger
 - **How long:** when it started, roughly, and when it got worse.
@@ -344,9 +346,8 @@ The blood pressure cuff tightens twice before the nurse writes the number down. 
 
 "Work," he says. Greg is in the waiting room, scrolling.
 
-In the car, while Greg runs into the pharmacy, Paul turns over the visit summary and writes on the back. Four hours. Stopped seeing Marty. Skipped the reunion. Then, smaller, near the bottom: "Tell her about Greg."
+In the car, while Greg runs into the pharmacy, Paul opens the notes app on his phone and types. Four hours. Stopped seeing Marty. Skipped the reunion. Then, at the bottom: "Tell her about Greg."
 
-He folds it into the glovebox, under the registration.
 :::
 
 ## Cover the page and answer first

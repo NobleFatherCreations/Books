@@ -45,7 +45,7 @@ You can also text START to that number or use the chat on its site, at any hour.
 
 StrongHearts says its advocates "do not request or record the contact's identification and/or address." If you belong to a tribe, they can talk through tribal services where you live.
 
-Under federal law, a tribal court has "full civil jurisdiction to issue and enforce protection orders" in matters within its authority. Other states and tribes must enforce a valid order as if it were their own (18 U.S.C. 2265). [Protective orders for men](ch:protective-orders-for-men) covers how orders work.
+Under federal law, a tribal court has "full civil jurisdiction to issue and enforce protection orders" in matters within its authority. Other states and tribes must enforce a valid order as if it were their own (18 U.S.C. 2265). How orders work is laid out in [Protective orders for men](ch:protective-orders-for-men).
 
 ## How do I find help in my own town?
 
@@ -62,7 +62,7 @@ Alliance for HOPE International keeps a directory of these centers you can searc
 
 ## Is there anything just for men?
 
-A little, and most of it is for men who were sexually abused or assaulted, as children or as adults. For some men that's part of what a partner did. [When it was sexual assault](ch:when-it-was-sexual-assault) covers that.
+A little, and most of it is for men who were sexually abused or assaulted, as children or as adults. For some men that's part of what a partner did. That has its own chapter, [When it was sexual assault](ch:when-it-was-sexual-assault).
 
 - **1in6**, a program of Zero Abuse Project, runs free weekly online groups for men 18 and older. They're text-based peer support led by a counselor, with at most ten men in a group. It says plainly that it is "peer support, not therapy or a crisis service," and it sends men who want one-to-one support to RAINN. RAINN's National Sexual Assault Hotline: 1-800-656-4673.
 - **MenHealing** runs in-person weekend retreats, called Weekends of Recovery, for men 18 and older who were sexually abused as children or assaulted as adults. Its 2025 weekend in Oregon was its 103rd. Check its site for current dates.
@@ -88,7 +88,7 @@ Walk away if a group sells you coaching in the first week, says "they don't want
 
 They're part of the map too.
 
-- **A lawyer.** Legal aid, domestic violence legal services and law school clinics can be free. [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) covers where to look.
+- **A lawyer.** Legal aid, domestic violence legal services and law school clinics can be free. [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) lists where to look.
 - **A doctor.** A regular appointment can be one of the quietest places to start, and what you say goes in your record. The chapter on [doctors and therapists](ch:talking-to-a-doctor-or-therapist) goes through what to say and what stays private.
 - **A counselor.** The Hotline notes that domestic violence programs often offer free individual counseling. Ask when you call.
 
@@ -105,11 +105,11 @@ If you're reading a list of places to call, you've done the first two. This chap
 ::: scene
 *Not a real person. A real pattern.*
 
-Wesley is 52 and drives a propane truck out of Gallup, New Mexico, to ranches that don't show up on most maps. He's parked at a gas station on the highway with a burrito from the warmer. Loretta told him this morning not to expect dinner at home.
+Wesley is parked at a gas station on the highway with a burrito from the warmer. Loretta told him this morning not to expect dinner at home. He's 52 and drives a propane truck out of Gallup, New Mexico, to ranches that don't show up on most maps.
 
 Everybody at the chapter house knows his family, which is why he's never said a word there.
 
-On the back of a delivery ticket he's copied three numbers from a list on his phone. He circles the one that says Native, types START, and sends it before he can talk himself out of it. Then he props the phone on the dash, screen up, and unwraps the burrito.
+He's copied three numbers from a list on his phone. He circles the one that says Native, types START, and sends it before he can talk himself out of it. Then he props the phone on the dash, screen up, and unwraps the burrito.
 :::
 
 ## Cover the page and answer first
@@ -122,7 +122,7 @@ On the back of a delivery ticket he's copied three numbers from a list on his ph
 :::
 
 ::: try Your nearest door
-If you can search safely in the next three minutes, then type your ZIP code into the Hotline's local directory or DomesticShelters.org. Write the nearest program's name and number on paper, with "What do you offer men?" under it, and put it in your wallet. If your phone isn't safe, then do it on a work or library computer.
+When you can search safely, type your ZIP code into the Hotline's local directory or DomesticShelters.org. Write the nearest program's name and number on paper, with "What do you offer men?" under it, and put it in your wallet. If your phone isn't safe, then do it on a work or library computer.
 :::
 
 Before you call, [Calling a hotline as a man](ch:the-service-that-turned-you-away) walks through what happens on the line, and what to do if a program says no.
@@ -162,13 +162,13 @@ short: Yes. The National Domestic Violence Hotline, the main domestic violence h
 ::: scene
 *Not a real person. A real pattern.*
 
-Andre is 27 and works the line at a barbecue place in Charlotte. On his break he calls a program he found online, standing by the dumpsters with his apron still on.
+On his break Andre calls a program he found online, standing by the dumpsters behind the barbecue place in Charlotte where he works the line, his apron still on. He's 27.
 
 The woman who answers is kind about it. "I'm sorry, sir. Our services here are for women."
 
 He has a sentence ready, written on an order ticket. "I understand. What do you offer men, and who should I call?" She puts him on hold. When she comes back she has a name at another program, and a number.
 
-He writes both on the ticket, under the date. Then he goes back in. Marcus texts twice before the dinner rush.
+He writes both down, under the date. Then he goes back in. Marcus texts twice before the dinner rush.
 :::
 
 You might be about to make your first call, or you might have made one already that went badly. Either way, the call can be planned. You can know what happens on the line, what to say first, and what to do when the answer is no.
@@ -232,7 +232,7 @@ Stay calm and stay on the line. Local programs differ from county to county, and
 
 Write down the date, the time, the program, the name and what they said. Then call or text the National Domestic Violence Hotline and tell them a local program turned you away. Finding another option is part of what its advocates do.
 
-A closed door from a service meant to help can feel worse than one from a friend. The Decoder's [Institutional Betrayal](/playbook/institutional-betrayal) page describes that second injury. It isn't a verdict on you.
+A closed door from a service meant to help can feel worse than one from a friend. The Decoder's [Institutional Betrayal](/playbook/institutional-betrayal) page describes that second injury.
 
 ## How do I complain without starting a fight?
 
@@ -252,7 +252,7 @@ You can file online through civilrights.justice.gov, or by mail to the Office fo
 
 Programs funded under the federal Family Violence Prevention and Services Act must provide comparable services to victims regardless of sex, "including male victims" (45 CFR 1370.5). Complaints of sex discrimination in programs funded by the Department of Health and Human Services go to its Office for Civil Rights, through its online portal.
 
-You may not know who funds a program. You can ask it, or ask your state coalition. [The chapter on shelters](ch:shelters-for-men) explains what these rules require.
+You may not know who funds a program. You can ask it, or ask your state coalition. What these rules require is spelled out in [the chapter on shelters](ch:shelters-for-men).
 
 ::: sheet A short complaint
 - **To:** the program's director, or the person who handles complaints
@@ -378,7 +378,7 @@ For the first weeks after you leave, including money, accounts and federal housi
 
 Ask straight away: "Can you house me with my children?" Ask whether a hotel stay covers them, how long it lasts, and whether there's help with school and childcare.
 
-Leaving with children can raise custody questions. [If there are children](ch:if-there-are-children) covers the order of steps, starting with their safety.
+Leaving with children can raise custody questions. [If there are children](ch:if-there-are-children) gives the order of steps, starting with their safety.
 
 ## What about my dog?
 
@@ -399,7 +399,7 @@ Ask that too. DomesticShelters.org lets you filter its listings for programs tha
 ::: scene
 *Not a real person. A real pattern.*
 
-Sung-min is 34 and repairs furnaces in Fort Wayne, Indiana. It's 11:40 on a Thursday, and he's in his work van in a grocery store lot with the engine running. His daughter June, who is six, is asleep under his jacket in the back.
+It's 11:40 on a Thursday, and Sung-min is in his work van in a grocery store lot with the engine running. His daughter June, who is six, is asleep under his jacket in the back. He's 34 and repairs furnaces in Fort Wayne, Indiana.
 
 The advocate on the phone, Paulette, says their shelter takes women and children only. Then she says they can put him and June in a hotel by the interstate for three nights, and she'll call him at nine tomorrow.
 
@@ -487,7 +487,7 @@ These laws are state laws, and they differ. Some states require everyone to repo
 
 If you're unsure, ask before you start: "Before I tell you something, can you tell me what you'd have to report?" A good clinician will answer plainly. [The legal picture, honestly](ch:the-legal-picture-honestly) shows how to look up your own state's rules.
 
-If your children are being hurt, a report may be the right outcome, and a doctor can help you through it. [The children as leverage](ch:the-children-as-leverage) covers that ground.
+If your children are being hurt, a report may be the right outcome, and a doctor can help you through it. For that ground, see [The children as leverage](ch:the-children-as-leverage).
 
 ## Is a therapist different?
 
@@ -542,7 +542,7 @@ If your partner pushes for joint sessions, you can say you'd like to see someone
 ::: scene
 *Not a real person. A real pattern.*
 
-Marcos is 40 and works nights as a nurse at a hospital in Hartford, Connecticut. He's in the parking garage forty minutes before his shift, phone propped on the steering wheel, for a video intake with a counselor from a program across town.
+Forty minutes before his night shift, Marcos is in the hospital parking garage with his phone propped on the steering wheel, for a video intake with a counselor from a program across town. He's 40 and works as a nurse in Hartford, Connecticut.
 
 He has three questions typed in his notes. He reads the first one out loud: "Have you worked with men whose wife hurts them?"
 

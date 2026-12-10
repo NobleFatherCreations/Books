@@ -48,7 +48,7 @@ A code word works the same way by phone or text. Pick an ordinary phrase, such a
 
 Put it in the plan as a fact. Where it's kept, whether it's loaded, and who has the key all shape where your safe spot should be. The Hotline's advice is to keep weapons locked away and as hard to reach as you safely can, and to pick safe spots away from them.
 
-Your partner's access to a gun is one of the signs that should weigh most in any plan. [Violence you're not allowed to name](ch:violence-youre-not-allowed-to-name) explains why. The Hotline notes that in many states a protective order can require an abusive partner to give up their guns. [Protective orders for men](ch:protective-orders-for-men) covers how those orders work where you live.
+Your partner's access to a gun is one of the signs that should weigh most in any plan. [Violence you're not allowed to name](ch:violence-youre-not-allowed-to-name) explains why. The Hotline notes that in many states a protective order can require an abusive partner to give up their guns. How those orders work where you live is in [Protective orders for men](ch:protective-orders-for-men).
 
 ## What goes in a go-bag?
 
@@ -82,7 +82,7 @@ The Hotline's guidance on planning with children is practical, and it fits a fat
 
 If the kids will be alone with your partner on visits, make a separate plan with them if they're old enough: how to reach a phone, who to call, how to leave.
 
-For handoffs, the Hotline suggests a public place, such as a store, rather than either home, and bringing someone with you. [The children as leverage](ch:the-children-as-leverage) covers threats that run through the kids.
+For handoffs, the Hotline suggests a public place, such as a store, rather than either home, and bringing someone with you. For threats that run through the kids, turn to [The children as leverage](ch:the-children-as-leverage).
 
 ## What about pets?
 
@@ -96,7 +96,7 @@ The Animal Welfare Institute keeps a state-by-state map of shelters and programs
 
 Only what helps, and only if you're comfortable. Multnomah County in Oregon suggests that an employee in this position talk to a supervisor and human resources about schedules, exits and parking, and ask that it stay confidential. A recent photo of your partner given to security means the front desk knows who not to let in.
 
-If your partner calls work all day or shows up there, that goes in your log. [Your job and your reputation](ch:your-job-and-your-reputation) covers what to say to a boss.
+If your partner calls work all day or shows up there, that goes in your log. For what to say to a boss, see [Your job and your reputation](ch:your-job-and-your-reputation).
 
 ## What changes after I leave?
 
@@ -132,7 +132,7 @@ The Decoder's [Intimidation](/playbook/intimidation) page lists what threats aft
 ::: scene
 *Not a real person. A real pattern.*
 
-Walt is 66, a retired electrician in Hot Springs, Arkansas. On Tuesday mornings he takes Biscuit to the dog park, and Darlene doesn't come.
+On Tuesday mornings Walt takes Biscuit to the dog park, and Darlene doesn't come. He's 66, a retired electrician in Hot Springs, Arkansas.
 
 At the library on the way, he prints one page and fills it in at a study table with a golf pencil. Room with a way out: the laundry room, off the carport. Pets: Ruth next door. He leaves the gun line blank, then writes "hall closet, top shelf, her key."
 
@@ -195,7 +195,7 @@ A log fixes that. It takes five minutes, most nights there's nothing to write, a
 
 A domestic abuse log is a private, dated record of what your partner did, written as soon after each incident as you safely can. It sets down facts: when and where, the words used, injuries or damage, who was there, and what you did next. Kept steadily, it shows a pattern that no single incident can.
 
-The National Domestic Violence Hotline says documentation can give you "proof of your partner's behavior if you ever need it." It also helps you. When your memory starts to doubt itself, the log is there to check against. The Decoder's [Gaslighting](/playbook/gaslighting) page explains why that doubt tends to grow, and [The fog](ch:the-fog) covers what it does to you.
+The National Domestic Violence Hotline says documentation can give you "proof of your partner's behavior if you ever need it." It also helps you. When your memory starts to doubt itself, the log is there to check against. The Decoder's [Gaslighting](/playbook/gaslighting) page explains why that doubt tends to grow, and [The fog](ch:the-fog) is about what it does to you.
 
 ## What should I write down?
 
@@ -216,7 +216,7 @@ The Hotline also suggests noting statements made before, during and after an inc
 - **Photos.** Injuries, damage, a hole in the wall. Take them the same day if you can, and again a few days later as bruises change.
 - **Messages.** The Hotline suggests printing texts, emails and call logs with the sender, date and time showing, or photographing the screen so the contact, date and time are in the picture. Screenshot social media posts too, including threats and admissions.
 - **Voicemails.** Save or record them, and note the date and time.
-- **Medical visits.** A doctor's note is a dated record made by someone else. The Hotline suggests getting care even with no visible injury, especially after any choking or strangling. [Talking to a doctor or a therapist](ch:talking-to-a-doctor-or-therapist) covers what to say so it goes in your chart.
+- **Medical visits.** A doctor's note is a dated record made by someone else. The Hotline suggests getting care even with no visible injury, especially after any choking or strangling. What to say so it goes in your chart is in [Talking to a doctor or a therapist](ch:talking-to-a-doctor-or-therapist).
 - **Police reports.** If you call, write down the report number and the officer's name.
 
 ## What do courts look for?
@@ -225,7 +225,7 @@ This is general information, not legal advice.
 
 Evidence rules differ by state, and a lawyer will know yours. In general terms, WomensLaw, a national legal-information site, lists what can count in most states: your own testimony and your witnesses', medical and police reports, photos of injuries and damage, recordings of 911 calls, and a personal log or calendar kept as the abuse happened.
 
-The same site adds that evidence has to bear on the question the judge is deciding, so a pile of unrelated grievances doesn't help. And your own testimony is evidence too, so having few papers doesn't mean you have no case. [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) covers how to get help with yours.
+The same site adds that evidence has to bear on the question the judge is deciding, so a pile of unrelated grievances doesn't help. And your own testimony is evidence too, so having few papers doesn't mean you have no case. For help with yours, see [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money).
 
 A log is strongest when its entries were made close to the time, are specific, run steadily over months, and match a photo, a message or a witness where you have one.
 
@@ -285,7 +285,7 @@ Some steps can turn your record into a case against you.
 ::: scene
 *Not a real person. A real pattern.*
 
-Isaiah is 37, a dental hygienist in Jackson, Mississippi. At 12:15 he eats his sandwich in the staff break room with a spiral notebook open beside it, the kind he buys for the kids' school lists.
+At 12:15 Isaiah eats his sandwich in the staff break room with a spiral notebook open beside it, the kind he buys for the kids' school lists. He's 37 and a dental hygienist in Jackson, Mississippi.
 
 He writes "Thurs Oct 2, 10:50pm, hallway." Then Calvin's words, in quotes, the way he heard them: "Go ahead and leave. See who believes you." Then the bathroom door, cracked at the latch.
 
@@ -311,7 +311,7 @@ The Weighing has a chapter on how screenshots can mislead, whoever takes them. [
 If you get five minutes with a device or notebook your partner never touches, then write one entry for the last thing that happened: the date, the time, the words in quotes. Next time something happens, write it down the same day, even if it's one line.
 :::
 
-A record helps most when you also have somewhere to go. [Money and housing](ch:money-and-housing) covers the practical floor: accounts, credit, documents and a place to live.
+A record helps most when you also have somewhere to go. [Money and housing](ch:money-and-housing) handles the practical floor: accounts, credit, documents and a place to live.
 
 ## Sources
 
@@ -339,7 +339,7 @@ short: When leaving an abusive wife or partner, where to go first is any safe be
 ::: scene
 *Not a real person. A real pattern.*
 
-Rafael is 33 and runs a landscaping crew out of Pueblo, Colorado. It's 7:30 on a Monday, and he's at the credit union in his work boots before the first job.
+It's 7:30 on a Monday, and Rafael is at the credit union in his work boots before the first job. He's 33 and runs a landscaping crew out of Pueblo, Colorado.
 
 The teller asks for a mailing address. He gives his brother's, on the east side. She asks if he wants paper statements. He says no, and asks whether the debit card can go to his brother's too.
 
@@ -354,7 +354,7 @@ Fear of having nowhere to go keeps a lot of men in place. That fear is reasonabl
 
 Start with the people you know: family, a friend, someone from work or church who'd give you a couch for a week. A short stay is enough to think clearly.
 
-If there's no one, call a domestic violence program. Many can arrange a safe place, often a hotel stay or a bed at a partner shelter, even if they don't house men on site. [Shelters for men, and their real limits](ch:shelters-for-men) explains what to ask for.
+If there's no one, call a domestic violence program. Many can arrange a safe place, often a hotel stay or a bed at a partner shelter, even if they don't house men on site. For what to ask for, read [Shelters for men, and their real limits](ch:shelters-for-men).
 
 The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788.
 
@@ -372,7 +372,7 @@ A few habits keep it private:
 
 If you're still at home, the Hotline suggests setting money aside, or asking someone you trust to hold it. NNEDV also suggests deciding ahead of time what you'd do if your savings were found.
 
-Joint accounts are harder. Moving shared money can come up later in a divorce. NNEDV advises keeping records of how you spend any joint funds you take, and a lawyer can tell you what's safe where you live. [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) covers free help.
+Joint accounts are harder. Moving shared money can come up later in a divorce. NNEDV advises keeping records of how you spend any joint funds you take, and a lawyer can tell you what's safe where you live. [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) lists the free help.
 
 ## What about my credit and debts in my name?
 
@@ -472,7 +472,7 @@ The Long After has a full chapter on rebuilding money after an abusive relations
 :::
 
 ::: try Two beds and a keeper
-If you have three minutes alone today, then write on paper two places you could sleep tonight and the name of one person who'd hold some cash or your papers for you. Keep it with your safety plan. If you can't think of anyone, then put the Hotline's number on the list instead.
+On paper, write two places you could sleep tonight and the name of one person who'd hold some cash or your papers for you. Keep it with your safety plan. If you can't think of anyone, then put the Hotline's number on the list instead.
 :::
 
 When you're ready to look at police, protective orders and court, [The legal picture, honestly](ch:the-legal-picture-honestly) starts with how US law on abuse works and where to check your own state's rules.

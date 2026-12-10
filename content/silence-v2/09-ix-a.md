@@ -40,17 +40,17 @@ The steps for leaving are the same for anyone. What changes is what the world ar
 
 ### The bed for tonight
 
-Most leaving advice points to a shelter. Many shelters were built around women and children. [Shelters for men](ch:shelters-for-men) covers which ones take men and how to ask. A Hotline advocate can connect you with local options, and [Money and housing](ch:money-and-housing) covers the first 30 days.
+Most leaving advice points to a shelter. Many shelters were built around women and children. Which ones take men, and how to ask, is in [Shelters for men](ch:shelters-for-men). A Hotline advocate can connect you with local options, and [Money and housing](ch:money-and-housing) covers the first 30 days.
 
 ### The kids
 
 Standard advice assumes the parent leaving takes the children. For a father, taking them and leaving without them both carry risks. Taking children away from the other parent can count as a crime under some states' laws, and moving out without them can shape what a judge later sees as the children's normal life.
 
-Talk to a family lawyer before you do either, unless you're in danger right now. [Threats about the children](ch:threats-about-the-children) covers the law behind both, and [If there are children](ch:if-there-are-children) covers the order to do things in.
+Talk to a family lawyer before you do either, unless you're in danger right now. [Threats about the children](ch:threats-about-the-children) explains the law behind both, and [If there are children](ch:if-there-are-children) gives the order to do things in.
 
 ### The police
 
-If it turns ugly while you're packing, an officer may see the bigger man as the threat. That's one reason to leave when your partner is out, and to keep your log. [Treated as the suspect](ch:the-reversal) covers what to do if it happens.
+If it turns ugly while you're packing, an officer may see the bigger man as the threat. That's one reason to leave when your partner is out, and to keep your log. If it happens, read [Treated as the suspect](ch:the-reversal).
 
 Some police departments will stand by while you collect your things. In Albuquerque, New Mexico, for example, the city's police page describes a "Keep the Peace" standby of about 15 minutes for essential personal items, requested through non-emergency dispatch. It says a protective order is preferred there but not required.
 
@@ -62,7 +62,7 @@ Advice to "lean on your support network" assumes you have one. Many men find the
 
 ### The push to "just go"
 
-You'll hear it from friends: you're a man, walk out. That ignores the kids, the money, the fear and the love. [Why you stay](ch:why-you-stay) covers all of that. You can leave on your own timetable, with a plan.
+You'll hear it from friends: you're a man, walk out. That ignores the kids, the money, the fear and the love. [Why you stay](ch:why-you-stay) gets into all of it. You can leave on your own timetable, with a plan.
 
 ## When is the safest time to go?
 
@@ -80,7 +80,7 @@ You don't owe your partner a face-to-face announcement. Some men tell their part
 
 Your go-bag list is in [Your safety plan](ch:your-safety-plan). These are the things men often forget:
 
-- **Your log** and any photos of injuries or damage. [What to document, starting today](ch:what-to-document-starting-today) covers both.
+- **Your log** and any photos of injuries or damage. Both are in [What to document, starting today](ch:what-to-document-starting-today).
 - **Proof that you're a hands-on parent**: school emails, the pediatrician's portal login, sports schedules, photos.
 - **Money records**: recent pay stubs, bank and credit card statements, the last tax return.
 - **Anything that could disappear**: passports, birth certificates, Social Security cards, titles, a will.
@@ -106,7 +106,7 @@ The Decoder's [Exit Prevention Architecture](/playbook/route-exit-prevention-arc
 
 Leaving can take the house, the daily routine and bedtime with your kids all at once. Some nights that's heavier than anything that came before. If you're thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline). Nights like that do pass, and you don't have to sit through one alone.
 
-[Drinking, numbing and the 3am thoughts](ch:drinking-numbing-and-the-3am-thoughts) covers the nights after.
+For the nights after, there's [Drinking, numbing and the 3am thoughts](ch:drinking-numbing-and-the-3am-thoughts).
 
 ## Who can help me plan it?
 
@@ -139,7 +139,7 @@ They load the duffel, Ahmad's tools, his winter gear and the box of his father's
 If your partner is out of the house today, then take three minutes to photograph your driver's license, passport, birth certificate and Social Security card, and send the photos to an email account your partner doesn't know about. Once they're sent, delete them from the phone's camera roll and from its recently deleted folder.
 :::
 
-Leaving is the start of a stretch with its own surprises. [The first six months](ch:the-first-six-months) covers what tends to come next.
+Leaving is the start of a stretch with its own surprises. [The first six months](ch:the-first-six-months) is about what tends to come next.
 
 ## Sources
 
@@ -203,7 +203,7 @@ Missing them and being right to leave can both be true on the same night.
 
 Slower and more tiring than you expect. A new address means changing it everywhere: the bank, your job, the insurance, the car registration. There may be court dates, a lease, a split of the furniture and the phone plan, and a new schedule with the kids.
 
-Do one thing a day and cross it off. [Money and housing](ch:money-and-housing) covers the accounts and the credit, and [If there are children](ch:if-there-are-children) covers the kids.
+Do one thing a day and cross it off. [Money and housing](ch:money-and-housing) handles the accounts and the credit, and [If there are children](ch:if-there-are-children) the kids.
 
 ## What do I tell people?
 
@@ -211,7 +211,7 @@ You'll explain it too much to some people and too little to others before you fi
 
 For coworkers, neighbors and the guy at the gym: "We split up in March. I'd rather not go into it, but I'm doing all right."
 
-For the people closer in: "It wasn't a good relationship for me. I'm glad I'm out, and some days are still hard." That's enough. Anyone who needs more can ask, and you can decide then. [Telling one person](ch:telling-one-person) covers the fuller version.
+For the people closer in: "It wasn't a good relationship for me. I'm glad I'm out, and some days are still hard." That's enough. Anyone who needs more can ask, and you can decide then. The fuller version is in [Telling one person](ch:telling-one-person).
 
 ## Why do certain dates hit so hard?
 
@@ -241,7 +241,7 @@ If you do go back, you haven't failed, and nothing in this book stops applying t
 
 Grief comes in waves and slowly thins out. Watch for signs that it's turning into something heavier: weeks of not sleeping, jumping at every phone buzz, drinking to get through the evening, or not wanting to be here.
 
-[Your body afterwards](ch:your-body-afterwards) covers the on-edge feeling. The nights that get dark have their own chapter, [Drinking, numbing and the 3am thoughts](ch:drinking-numbing-and-the-3am-thoughts).
+That on-edge feeling has its own chapter, [Your body afterwards](ch:your-body-afterwards). The nights that get dark have their own chapter, [Drinking, numbing and the 3am thoughts](ch:drinking-numbing-and-the-3am-thoughts).
 
 If your ex won't stop contacting you, or keeps showing up, that's a different problem from missing them, and it has its own steps.
 
@@ -262,7 +262,7 @@ The Long After has a whole chapter on grieving a relationship people think you s
 If you're still up at nine tonight, then open your phone's calendar and add the three dates you're dreading in the next six months: a birthday, a holiday, the day you left. On each one, write one plan and one person's name.
 :::
 
-When missing them turns into them refusing to let you go, [When leaving doesn't end it](ch:when-leaving-doesnt-end-it) covers what to do.
+When missing them turns into them refusing to let you go, read [When leaving doesn't end it](ch:when-leaving-doesnt-end-it).
 
 ## Sources
 
@@ -301,8 +301,8 @@ They say most of the research they drew on looked at men abusing the mothers of 
 - **Turning up.** At your work, your gym, your new place, the kids' practice.
 - **Tracking.** Knowing where you've been without being told, through a shared account, an app, or a tracker in the car. The Decoder covers it as [Location Tracking](/playbook/location-tracking).
 - **The courts and agencies.** Filing after filing, or reports to police or child protection. [Systems abuse](ch:systems-abuse) covers that one.
-- **The kids.** Late handoffs, canceled weekends, messages passed through them. [The children as leverage](ch:the-children-as-leverage) covers the pattern.
-- **The warm pull back.** Apologies and promises that alternate with threats. [The first six months](ch:the-first-six-months) covers that part.
+- **The kids.** Late handoffs, canceled weekends, messages passed through them. See [The children as leverage](ch:the-children-as-leverage).
+- **The warm pull back.** Apologies and promises that alternate with threats. [The first six months](ch:the-first-six-months) deals with that part.
 
 ## What is stalking under federal law?
 
@@ -334,7 +334,7 @@ The Decoder calls it [Smear Campaigns](/playbook/smear-campaigns). Arguing point
 
 To family or friends: "I know you've heard some things. I won't argue about it. If you have a question, ask me."
 
-To a boss: "My ex and I have separated, and it isn't friendly. If anyone calls about me, I'd like to know." [Your job and your reputation](ch:your-job-and-your-reputation) covers work in more detail.
+To a boss: "My ex and I have separated, and it isn't friendly. If anyone calls about me, I'd like to know." Work gets more room in [Your job and your reputation](ch:your-job-and-your-reputation).
 
 ::: decoder
 **They say:** "Everyone knows what you really are. Wait until your boss hears."
@@ -360,7 +360,7 @@ SPARC warns that a log could end up in front of the person stalking you, in cour
 - **Reported to:** name, agency, badge or report number
 :::
 
-Save texts and voicemails somewhere off your phone as well, where your ex can't reach them. [What to document, starting today](ch:what-to-document-starting-today) covers storage.
+Save texts and voicemails somewhere off your phone as well, where your ex can't reach them. Where to keep it safely is part of [What to document, starting today](ch:what-to-document-starting-today).
 
 If you think your phone or car is being tracked, read [Your phone, your location, your accounts](ch:your-phone-your-location-your-accounts) before you remove anything, because the person watching may notice.
 
@@ -372,19 +372,19 @@ If a court where you live has given you a protective order, a contact that break
 
 ## When do I go back to court?
 
-This is general information, not legal advice, and the rules depend on your state. These are the usual reasons to go back:
+The rules depend on your state. These are the usual reasons to go back:
 
-- **To get an order.** If the harassment or stalking meets your state's test, you can ask for a protective order. [Protective orders for men](ch:protective-orders-for-men) covers how, and what filing costs.
+- **To get an order.** If the harassment or stalking meets your state's test, you can ask for a protective order. How to file, and what it costs, is spelled out in [Protective orders for men](ch:protective-orders-for-men).
 - **To enforce one.** Under federal law, a valid order from one state is enforceable in the others (18 U.S.C. 2265), and under 18 U.S.C. 2262 it's a federal crime to cross state lines to violate one.
 - **To keep one in place.** Orders expire. In California, you must ask to renew a domestic violence restraining order before it ends, starting as early as three months before. There's no fee, and the judge can extend it for five or more years.
-- **For the kids.** If handoffs or schedules keep being used against you, a family court in your state can change the order. [Custody as a father](ch:custody-as-a-father) covers how.
+- **For the kids.** If handoffs or schedules keep being used against you, a family court in your state can change the order. [Custody as a father](ch:custody-as-a-father) walks through how.
 
 If money is the obstacle to any of these, start with [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money). The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788. An advocate can help you plan for safety while the court side moves.
 
 ::: scene
 *Not a real person. A real pattern.*
 
-Luke is 29 and works as a lineman for the power company in Charleston, West Virginia. He moved out of Kristen's place in August. It's November, and her white Equinox is in the lot across from the yard again when his crew comes in at 4:45.
+It's November, and Kristen's white Equinox is in the lot across from the yard again when Luke's crew comes in at 4:45. He moved out of her place in August. He's 29 and works as a lineman for the power company in Charleston, West Virginia.
 
 He doesn't walk over. He takes a photo through the truck window with the plate and the time showing, then opens the notes app where he keeps the log. "Mon Nov 10, 4:47pm, across from the yard. Fourth time this month. Photo saved. Tony saw it."
 
@@ -447,25 +447,25 @@ When there are kids, the instinct is to fight for everything at once: full custo
 
 Because a court case filed in a panic, from a friend's couch, with no records and no settled place for the kids to sleep, asks a judge to bet on a plan you haven't lived yet. Plenty of parents can say what they'll do. A judge can weigh what you've been doing.
 
-Safety first, stability second, then the legal fight. Each one makes the next one stronger.
+Safety first, stability second, then the legal fight.
 
 ## Step one: are the kids safe?
 
 If a child is in danger right now, call 911.
 
-If they're safe today but things at home are frightening, the children's part of [your safety plan](ch:your-safety-plan) covers what to teach them, where they go and who they call. The National Domestic Violence Hotline's advice is to reassure children that their job is to stay safe, not to protect you.
+If they're safe today but things at home are frightening, the children's part of [your safety plan](ch:your-safety-plan) sets out what to teach them, where they go and who they call. The National Domestic Violence Hotline's advice is to reassure children that their job is to stay safe, not to protect you.
 
 Courts can act fast where safety is at stake. In California, for example, a parent can ask a family court judge for an emergency custody order when there's an immediate danger of serious harm to the child, or an immediate risk the child will be taken out of California.
 
 The judge may decide that day or the next business day, and the order lasts until a hearing.
 
-California's domestic violence restraining orders can include custody orders too. Other states have their own versions of both. [Protective orders for men](ch:protective-orders-for-men) covers how those orders work where you live.
+California's domestic violence restraining orders can include custody orders too. Other states have their own versions of both. How those orders work where you live is in [Protective orders for men](ch:protective-orders-for-men).
 
 ## Can I leave the house without the kids?
 
 Not without legal advice first, unless you're in danger right now. Moving out without them can shape what a court later sees as the children's normal life, and taking them can bring problems of its own under state law.
 
-[Threats about the children](ch:threats-about-the-children) covers both, including what a New York judge may weigh if you move out and the children stay behind. A family law clinic or legal aid office in your state can tell you how it's handled there.
+[Threats about the children](ch:threats-about-the-children) deals with both, including what a New York judge may weigh if you move out and the children stay behind. A family law clinic or legal aid office in your state can tell you how it's handled there.
 
 ## Step two: what does stability look like?
 
@@ -473,13 +473,13 @@ Somewhere the kids can sleep at your place, even if it's a mattress in a one-bed
 
 None of that needs a court order. It needs you, the same way, week after week.
 
-Keep the kids out of the middle. Don't ask them what happens at the other house, and don't send messages through them. [Being a father from here](ch:being-a-father-from-here) covers how to talk with them at each age.
+Keep the kids out of the middle. Don't ask them what happens at the other house, and don't send messages through them. [Being a father from here](ch:being-a-father-from-here) has words for each age.
 
 ## What is the involvement log?
 
 The involvement log is a dated record of your ordinary, ongoing time with your children: school runs, practices, doctor's visits, homework, bedtimes, the calls you answered. It's written as things happen, not rebuilt from memory later. Kept steadily, it shows a lawyer, and maybe a judge, what kind of parent you already are.
 
-It sits beside the log of what your partner does, not inside it. [What to document, starting today](ch:what-to-document-starting-today) covers that one. Keep them separate, so each tells one story.
+It sits beside the log of what your partner does, not inside it. That one is in [What to document, starting today](ch:what-to-document-starting-today). Keep them separate, so each tells one story.
 
 ::: sheet The involvement log
 - **Date:**
@@ -526,10 +526,10 @@ On Monday he emails his lawyer the photo, the new lease, and scans of the green 
 :::
 
 ::: try The first entry
-Tonight, before bed, write the first line of your involvement log: today's date and the last thing you did with or for your kids. Put the notebook or note somewhere your partner won't look.
+Tonight, before bed, write the first line of your involvement log: today's date and the last thing you did with or for your kids. Keep it with the rest of your records.
 :::
 
-When you're ready for the court side, [Custody as a father](ch:custody-as-a-father) covers what judges weigh and how to prepare.
+When you're ready for the court side, [Custody as a father](ch:custody-as-a-father) goes through what judges weigh and how to prepare.
 
 ## Sources
 

@@ -9,7 +9,7 @@ short: Abused men are not believed often enough, but the record is better than t
 - Plenty of men have been laughed at, turned away or treated as the abuser when they asked for help. That says more about what the listener assumed than about what you said.
 - In a study of 302 US men, family, friends, therapists and doctors helped most often. Hotlines, domestic violence programs and police helped least, at the time.
 - A closed door is information about that door. There are others.
-- Today, save the National Domestic Violence Hotline's number in your phone under a plain name.
+- Today, save the National Domestic Violence Hotline's number in your phone.
 :::
 
 Most men who reach out try the same three doors: someone close, a domestic violence service, and the police. This chapter is a map of those doors, drawn from what happened when researchers asked men who had tried them. Use it to pick the next door and to know what may be waiting behind it.
@@ -34,7 +34,7 @@ Researchers Emily Douglas and Denise Hines surveyed 302 men from 45 states betwe
 
 Read it with its limits. The men were found online and through a men's helpline, so their accounts couldn't be checked. Most were white and well educated. They were men who sought help, so they aren't every man. And the survey is more than fifteen years old.
 
-If your partner is a man, the doors are much the same. [If your partner is a man](ch:if-your-partner-is-a-man) covers what's different.
+If your partner is a man, the doors are much the same. [If your partner is a man](ch:if-your-partner-is-a-man) picks up what's different.
 
 ## Door one: someone close
 
@@ -42,7 +42,7 @@ This was the door men used most. In the study, 84.9 percent turned to family, fr
 
 Two doors men often forget did well too. Of the men who saw a therapist or counselor, 70.6 percent found it helpful. Only 18.1 percent saw a doctor about the violence, but 78.4 percent of them found the doctor helpful.
 
-The friend who laughs is real, and [The friend who laughed](ch:the-friend-who-laughed) is about that moment. He was one person. [Telling one person](ch:telling-one-person) covers how to pick the next one, and [Talking to a doctor or a therapist](ch:talking-to-a-doctor-or-therapist) covers those two doors.
+The friend who laughs is real, and [The friend who laughed](ch:the-friend-who-laughed) is about that moment. He was one person. [Telling one person](ch:telling-one-person) helps you pick the next one, and [Talking to a doctor or a therapist](ch:talking-to-a-doctor-or-therapist) takes those two doors.
 
 ## Door two: a hotline or a domestic violence program
 
@@ -58,7 +58,7 @@ The paper's Table 3 gives higher figures for the first two (78.3 and 63.9 percen
 
 A service that fails the people it exists for causes a second injury. Psychologist Jennifer Freyd has called this institutional betrayal since 2008, and the Pattern Decoder's [Institutional Betrayal](/playbook/institutional-betrayal) page lists what it's made of.
 
-Things have moved since 2009. The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788. Some local programs are still set up mainly for women callers. That's a gap that needs more help built. [Calling a hotline as a man](ch:the-service-that-turned-you-away) covers how to get through, and what to do if a program turns you away.
+Things have moved since 2009. The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788. Some local programs are still set up mainly for women callers. That's a gap that needs more help built. [Calling a hotline as a man](ch:the-service-that-turned-you-away) explains how to get through, and what to do if a program turns you away.
 
 ## Door three: the police
 
@@ -88,7 +88,7 @@ Make a short list now, while things are calm, so you aren't choosing under press
 
 ::: sheet Your door list
 - **Someone close.** One name. One sentence you'll say. [The thing you can't say without sounding like a monster](ch:the-thing-you-cant-say-without-sounding-like-a-monster) has scripts.
-- **A line.** The Hotline, by phone or text, saved under a plain name.
+- **A line.** The Hotline, by phone or text, saved in your phone.
 - **A doctor or counselor.** The next appointment you already have counts.
 - **A lawyer.** [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money).
 - **The police.** For danger right now, 911.
@@ -98,9 +98,9 @@ Make a short list now, while things are calm, so you aren't choosing under press
 ::: scene
 *Not a real person. A real pattern.*
 
-Hector is 39 and delivers mail in Portland, Maine. Three years ago he called a program he found online, and the woman who answered asked what he'd done to make Nicole that angry. He said "never mind" and hung up.
+Three years ago Hector called a program he found online, and the woman who answered asked what he'd done to make Nicole that angry. He said "never mind" and hung up.
 
-Today he's parked behind a laundromat on Forest Avenue at lunch. He opens the Hotline's chat and types: "My wife hits me. I'm a man. Is this the right place?"
+Now he's 39 and still delivers mail in Portland, Maine. Today he's parked behind a laundromat on Forest Avenue at lunch. He opens the Hotline's chat and types: "My wife hits me. I'm a man. Is this the right place?"
 
 He watches the three dots. He has twenty-two minutes left on his break and half the route still in the back.
 :::
@@ -115,7 +115,7 @@ He watches the three dots. He has twenty-two minutes left on his break and half 
 :::
 
 ::: try Save the number
-Save the Hotline's number in your phone under a plain name, like a business you'd call anyway, and put "text START to 88788" in the notes field. If the next door you try closes, then write down the date and who it was, and try the next door on your list within a week.
+Save the Hotline's number in your phone, with "text START to 88788" in the notes field. [Your phone, your location, your accounts](ch:your-phone-your-location-your-accounts) shows how to keep it from standing out. If the next door you try closes, then write down the date and who it was, and try the next door on your list within a week.
 :::
 
 Much of what keeps men from trying another door is shame, and [Shame, specifically](ch:shame-specifically) takes it apart.
@@ -178,7 +178,7 @@ Guilt has its place. If you did something in a fight you regret, that's an act, 
 
 ## Why does asking for help feel so expensive?
 
-Because men are taught a price list. As [The numbers, honestly](ch:the-numbers-honestly) mentions, psychologists Michael Addis and James Mahalik found that men ask for help more readily with problems they believe other men have too.
+Because men are taught a price list. Psychologists Michael Addis and James Mahalik found that men ask for help more readily with problems they believe other men have too.
 
 Their 2003 review found a second cost. Men are less likely to seek help when the problem feels central to who they are. Many men also worry that others will look down on a man who can't "tough it out" alone, as the American Psychological Association's magazine reported in a piece on their work.
 
@@ -203,9 +203,9 @@ Three things help, and none of them is waiting for the feeling to pass.
 ::: scene
 *Not a real person. A real pattern.*
 
-Terrell is 33 and works for the fire department in Shreveport, Louisiana. At shift change, a guy on his crew points at the scratch on his neck and grins. "Jamal's got claws, huh?"
+At shift change, a guy on Terrell's crew points at the scratch on his neck and grins. "Jamal's got claws, huh?"
 
-Everybody laughs. Terrell laughs too, a second late.
+Everybody at the Shreveport, Louisiana, firehouse laughs. Terrell, 33, laughs too, a second late.
 
 In the truck bay he opens the notes app where he tracks his overtime. He types the line that's been sitting under everything for a year: "If I can't handle this at home, what good am I here."
 
@@ -264,8 +264,6 @@ Because you had reasons, and they were good ones. Most men in this spot can name
 
 **Fear of becoming someone.** Maybe you grew up with a man who used his hands. Maybe you just know who you want to be. Holding back kept you from becoming that person, even for a few seconds.
 
-Each one is a real reason. None of them is weakness.
-
 ## What is self-blame?
 
 Self-blame is holding yourself responsible for something that was done to you. Psychologist Ronnie Janoff-Bulman split it in two in 1979. Blaming what you did ("I should have left sooner") can feel useful, because it suggests you had control. Blaming who you are ("I'm weak") attacks your character and gives you nothing to change.
@@ -292,9 +290,9 @@ Walking away is usually the strongest move you have, even though it can feel lik
 
 ## What if I did fight back?
 
-Then you have a different question, and it has its own chapter. [When you hit back](ch:when-you-hit-back) covers what to do afterward, and what to do if it's turning into a pattern.
+Then you have a different question, and it has its own chapter. What to do afterward, and what to do if it's turning into a pattern, is in [When you hit back](ch:when-you-hit-back).
 
-If what you feel is guilt about something you did, that's about an act, and acts can be owned and changed. [Shame, specifically](ch:shame-specifically) explains the difference.
+If what you feel is guilt about something you did, that's about an act, and acts can be owned and changed. [Shame, specifically](ch:shame-specifically) draws the line between them.
 
 ::: decoder
 **They say:** "Why didn't you just grab her wrists? You're a grown man."
@@ -305,7 +303,7 @@ If what you feel is guilt about something you did, that's about an act, and acts
 ::: scene
 *Not a real person. A real pattern.*
 
-Ray is 68 and retired from a machine shop in Grand Rapids, Michigan. At physical therapy on Tuesday, the therapist asks how his shoulder got worse. Ray says he slept on it wrong.
+At physical therapy on Tuesday, the therapist asks Ray how his shoulder got worse. He says he slept on it wrong. He's 68 and retired from a machine shop in Grand Rapids, Michigan.
 
 What he thinks about is Saturday. Linda shouting about the checkbook. The coffee mug coming at him. His own hand coming up and stopping halfway.
 
@@ -352,7 +350,7 @@ short: Yes. A woman can abuse a bigger man, and so can a smaller man. Abuse runs
 ::: scene
 *Not a real person. A real pattern.*
 
-Kyle is 34, six foot four, and welds for a trailer company in Rapid City, South Dakota. Amber is five foot one. At the bar after shift, his buddy Travis shakes his head. "You've got a hundred pounds on her, man. Just don't let her."
+"You've got a hundred pounds on her, man," Travis says at the bar after shift, shaking his head. "Just don't let her." Kyle is 34 and six foot four, and he welds for a trailer company in Rapid City, South Dakota. Amber is five foot one.
 
 Kyle nods. He doesn't mention the cast-iron pan that hit the cabinet by his head in March. Or that Amber has told him twice, calmly, that if he ever touches her she'll call 911 and everyone will believe her.
 
@@ -380,13 +378,13 @@ Yes, and common. Researchers led by Denise Hines studied 190 men who called a na
 
 In a later study of men who had sought help, one wrote, "I am still scared all the time."
 
-Fear is a reasonable response to someone who throws things, attacks when you're asleep, or holds a phone call to 911 over you. Your size doesn't cancel any of that.
+Fear is a reasonable response to someone who throws things, attacks when you're asleep, or holds a phone call to 911 over you.
 
 ## Why does everyone keep saying "but you're bigger"?
 
 Because they picture a fair fight, and in a fair fight size usually wins. Abuse is rarely set up as a fair fight. Most people who say it mean well, and their picture is wrong.
 
-It does real harm, though. A 2019 review of studies of male victims found that men who are bigger, or seen as stronger, than their partner can feel that nobody would believe them. That keeps a lot of men quiet. [The three doors that were closed](ch:the-three-doors-that-were-closed) covers what happens when they speak anyway.
+It does real harm, though. A 2019 review of studies of male victims found that men who are bigger, or seen as stronger, than their partner can feel that nobody would believe them. That keeps a lot of men quiet. What happens when they speak anyway is the subject of [The three doors that were closed](ch:the-three-doors-that-were-closed).
 
 ## What if I defend myself?
 
@@ -402,7 +400,7 @@ States also differ on stepping away first. As of December 2026, the National Con
 
 Here is where size comes in. Anyone reviewing what happened, an officer at the door tonight or a judge later, will see the size difference first. Force that would be an even match between equals can look like far more than the threat called for.
 
-Officers in many states are also told to work out who the primary or predominant aggressor was. [The chapter on being investigated after you call](ch:the-reversal) covers how that works.
+Officers in many states are also told to work out who the primary or predominant aggressor was. How that works is laid out in [the chapter on being investigated after you call](ch:the-reversal).
 
 So leaving is usually the move with the fewest risks. Don't force your way past a partner blocking a door; go to another room instead. If you've already used force, [When you hit back](ch:when-you-hit-back) and [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) are your next pages. If you're in danger right now, call 911.
 
@@ -419,7 +417,7 @@ You don't need to argue it for long. Most people who raise it haven't thought it
 - "Size doesn't decide who's afraid. If you want to know what's going on, ask me what happens at home."
 - "I'm not trying to win a fight. I'm trying to stay out of one."
 
-If the person keeps pushing, you can stop there. You've said what's true.
+If the person keeps pushing, you can stop there.
 
 ## Cover the page and answer first
 

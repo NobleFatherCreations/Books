@@ -53,7 +53,7 @@ Threats to expose you are what the Pattern Decoder calls [Public Exposure](/play
 
 ## Will the police take it seriously?
 
-They should, and some won't. An officer may see two men and decide it was a fight between equals, or arrest you both. A large US study of police records from 2000 found that same-sex couples were more likely to have both partners arrested. [If you call and end up investigated](ch:the-reversal) covers that study and what lowers your risk.
+They should, and some won't. An officer may see two men and decide it was a fight between equals, or arrest you both. A large US study of police records from 2000 found that same-sex couples were more likely to have both partners arrested. That study, and what lowers your risk, are in [If you call and end up investigated](ch:the-reversal).
 
 If you call, say the relationship and the fear plainly: "He's my boyfriend. I'm afraid of him. He threw a chair at me tonight." Saying who is afraid of whom helps an officer see where the danger is. [The police call](ch:the-police-call) walks through the steps.
 
@@ -80,7 +80,7 @@ Many cities have an LGBTQ+ community center. CenterLink keeps a list of its memb
 ::: scene
 *Not a real person. A real pattern.*
 
-Dominic is 34 and an electrician's apprentice in El Paso, Texas. His crew thinks he lives with a roommate. On Friday, Shane holds up Dominic's phone with the crew's group chat open.
+On Friday, Shane holds up Dominic's phone with the crew's group chat open. Dominic is 34 and an electrician's apprentice in El Paso, Texas, and his crew thinks he lives with a roommate.
 
 "One message," Shane says. "I'll tell them what you are. Then we'll see who drives you to work."
 
@@ -158,7 +158,7 @@ Hiding or wrecking your hormones is what the Pattern Decoder calls [Health Sabot
 ::: decoder
 **They say:** "Leave and I'll send your old photos to your whole family."
 **What it's doing:** Holding your history over you so leaving feels too costly. See [Public Exposure](/playbook/public-exposure).
-**A reply you could send:** You can skip replying. Write down the date and the exact words, and keep them somewhere your partner can't reach.
+**A reply you could send:** You can skip replying. Write down the date and the exact words, and add them to your log.
 :::
 
 ## Am I the only one?
@@ -175,7 +175,7 @@ Write it down: what went missing, when, and anything said about it. It belongs i
 
 Tell the clinic or doctor who prescribes your hormones what happened. You don't have to give every detail. "My partner has been hiding my medication" is enough to start, and they may be able to help with a refill or a safer way to keep your supply. [Talking to a doctor or a therapist](ch:talking-to-a-doctor-or-therapist) has words for that talk.
 
-If you can, keep a spare binder or a few days' supply somewhere your partner doesn't go, like a locker at work or a friend's place.
+If you can, keep a spare binder or a few days' supply at work or at a friend's place.
 
 ## Will a hotline or shelter help me?
 
@@ -191,7 +191,7 @@ But a January 2025 executive order, Executive Order 14168, told federal agencies
 
 The same order says it must be carried out consistent with existing law, and the VAWA rule is still in the statute. How programs handle the two together varies, and it may still be changing.
 
-So ask on the phone, before you go: "I'm a trans man. Where would you house me, and who would know I'm trans?" A program that can't place you may still pay for a hotel or find a safe bed. What programs often offer men instead is in [Shelters for men, and their real limits](ch:shelters-for-men).
+So ask on the phone, before you go: "I'm a trans man. Where would you house me, and who would know I'm trans?" A program that can't place you may still pay for a hotel or find a safe bed. [Shelters for men, and their real limits](ch:shelters-for-men) lists what programs often offer men instead.
 
 ::: scene
 *Not a real person. A real pattern.*
@@ -248,7 +248,7 @@ short: It can be. An older man with an abusive wife or husband gets the same tes
 ::: scene
 *Not a real person. A real pattern.*
 
-Earl is 73 and retired from a steel plant in Birmingham, Alabama. He has been married to Bernice for 46 years. She has always kept the checkbook. When he wants a haircut, he asks her for twenty dollars.
+When Earl wants a haircut, he asks Bernice for twenty dollars. She has always kept the checkbook. They've been married 46 years, and he's 73 and retired from a steel plant in Birmingham, Alabama.
 
 At the barbershop on Saturday, Roy asks if he's coming to the fish fry at church.
 
@@ -339,7 +339,7 @@ If your grown children are starting to name what they've seen, The Slow Take was
 :::
 
 ::: try One card
-If you have three minutes alone today, then write three numbers on an index card: your bank's number from the back of your card, your doctor's office, and the Eldercare Locator, 1-800-677-1116. Keep it in your wallet behind your license.
+Write three numbers on an index card today: your bank's number from the back of your card, your doctor's office, and the Eldercare Locator, 1-800-677-1116. Keep it in your wallet behind your license.
 :::
 
 If your partner is also the one who helps you dress, bathe or get to appointments, [When your partner is also your carer](ch:disabled-men) is the next page.

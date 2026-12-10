@@ -62,6 +62,8 @@ The National Domestic Violence Hotline says the same about Apple's Safety Check 
 
 **Change passwords from the safer device only.** NNEDV advises against signing in to a changed account from a phone you think is being watched, since that can hand over the new password too. A new email address your partner doesn't know about is a simple place to keep anything private.
 
+**Save help numbers so they don't stand out.** If your partner reads your contacts, save the Hotline, a lawyer or a counselor under a plain name, like a coworker's first name or a business you'd call anyway, and put the real name in the notes field. If your phone gets checked line by line, keep the numbers on a card in your wallet or work bag instead.
+
 ## When is it time to cut access?
 
 When you have a plan for what happens next. That could be the day you leave, or a day when you're somewhere safe and can handle a reaction. [Your safety plan](ch:your-safety-plan) helps you pick that moment.
@@ -95,7 +97,7 @@ If you are 18 or older, were an adult when the image was taken, and still have i
 ::: scene
 *Not a real person. A real pattern.*
 
-Huy is 38 and works as a pharmacy tech in Sacramento. On Thursday, his wife, Jess, asked how the birria was. He'd eaten at the taco truck by the freeway on his break and told no one.
+On Thursday, Huy's wife, Jess, asked how the birria was. He'd eaten at the taco truck by the freeway on his break and told no one. He's 38 and works as a pharmacy tech in Sacramento.
 
 On Monday he spends his lunch at the public library two blocks from work. He signs in to his Google account on a library computer and finds the device list.
 
@@ -121,7 +123,7 @@ The Long After has a full checklist for going through a phone and every account,
 If you get three minutes on a device your partner has never used, then sign in to your Google or Apple account and write every device listed on a piece of paper, with today's date. Don't remove anything yet. Keep the paper with your log.
 :::
 
-Watching where you go and controlling what you spend often run together; [Money](ch:money) covers allowances, scrutiny and debt in your name.
+Watching where you go and controlling what you spend often run together. [Money](ch:money) deals with allowances, scrutiny and debt in your name.
 
 ## Sources
 
@@ -153,7 +155,7 @@ short: When a wife or partner controls all the money, it becomes financial abuse
 ::: scene
 *Not a real person. A real pattern.*
 
-Elijah is 36 and stays home with their daughter in Tulsa. Robert runs a physical therapy practice and handles the money. Every Monday he loads sixty dollars onto a prepaid card for gas and groceries.
+Every Monday Robert loads sixty dollars onto a prepaid card for gas and groceries. He runs a physical therapy practice and handles the money. Elijah, 36, stays home with their daughter in Tulsa.
 
 On Sunday nights Elijah lays the receipts on the kitchen island. Robert reads each one. Last week it was the four dollars for a coffee at the park.
 
@@ -249,7 +251,7 @@ None of this requires you to be broke. A man earning six figures can be living o
 :::
 
 ::: try The account list
-If you have three minutes alone this week, then write down every account you know is in your name: bank, cards, loans, phone, car. Keep the list with your log. When you pull your free credit report, check it against the list.
+Write down every account you know is in your name: bank, cards, loans, phone, car. Keep the list with your log. When you pull your free credit report, check it against the list.
 :::
 
 Money is one way a world gets smaller. [Your friends, one at a time](ch:your-friends-one-at-a-time) covers another, the people who stopped coming around.
@@ -332,7 +334,7 @@ Usually, yes, if you start small. A short message costs little and doesn't need 
 
 If your partner reads your phone, send it from a work email or call from your car on the way home. One reply is a start.
 
-[Telling one person](ch:telling-one-person) covers what to say if you decide to tell someone more. Rebuilding a whole circle comes later, and [The friends you lost](ch:the-friends-you-lost) is about that.
+If you decide to tell someone more, [Telling one person](ch:telling-one-person) has words to start with. Rebuilding a whole circle comes later, and [The friends you lost](ch:the-friends-you-lost) is about that.
 
 ::: decoder
 **They say:** "He's never liked me. If you really cared about us, you wouldn't need him."
@@ -343,13 +345,13 @@ If your partner reads your phone, send it from a work email or call from your ca
 ::: scene
 *Not a real person. A real pattern.*
 
-Kevin is 52 and adjusts insurance claims in Raleigh. For fifteen years he played cards on Thursdays with the same four guys from his old church league.
+For fifteen years Kevin played cards on Thursdays with the same four guys from his old church league. He's 52 and adjusts insurance claims in Raleigh.
 
 Denise never said he couldn't go. Thursdays were just the nights she had migraines, or the dog needed the vet, or she brought up Ray's divorce and what kind of men Ray spent his time with.
 
 Last week Ray texted a photo of the card table at his house. Four chairs, and a fifth pushed in. "Seat's still open."
 
-Kevin types three replies and deletes each one. He sends a thumbs-up, then puts the phone face down on the arm of the couch.
+Kevin types three replies and deletes each one. He sends a thumbs-up.
 :::
 
 ## Cover the page and answer first
@@ -362,10 +364,10 @@ Kevin types three replies and deletes each one. He sends a thumbs-up, then puts 
 :::
 
 ::: try Five names
-If you get two minutes alone today, then write down five people who used to be around, with the last month you saw each one. Put the paper with your log. If one name makes you want to reach out, put a star next to it.
+Write down five people who used to be around, with the last month you saw each one. Put the paper with your log. If one name makes you want to reach out, put a star next to it.
 :::
 
-Control can reach into the bedroom too; [Sex as currency](ch:sex-as-currency) covers sex withheld, demanded and used to keep you in line.
+Control can reach into the bedroom too. [Sex as currency](ch:sex-as-currency) is about sex withheld, demanded and used to keep you in line.
 
 ## Sources
 
@@ -532,7 +534,7 @@ RAINN says you can stop, pause or skip any step of the exam at any time. You can
 
 No to both, in most cases. Under federal law (34 U.S.C. 10449, part of the Violence Against Women Act), states that take certain federal grants must make these exams free to the victim, whether or not he reports to police or cooperates with them. RAINN says you should not be charged for the exam.
 
-Whether to report is your choice. Having the exam keeps evidence in case you decide later. [The police call](ch:the-police-call) covers what reporting is like, and [Protective orders for men](ch:protective-orders-for-men) covers asking a court to keep your partner away.
+Whether to report is your choice. Having the exam keeps evidence in case you decide later. [The police call](ch:the-police-call) describes what reporting is like, and [Protective orders for men](ch:protective-orders-for-men) explains asking a court to keep your partner away.
 
 ## Can a man really be raped by his wife or girlfriend?
 
@@ -581,7 +583,7 @@ States also use different names (rape, sexual assault, sexual battery) and defin
 ::: scene
 *Not a real person. A real pattern.*
 
-Owen is 22 and studies civil engineering in Tucson. It's 9:40 on a Saturday morning. He's in his car in a hospital parking lot, still in yesterday's clothes.
+It's 9:40 on a Saturday morning, and Owen is in his car in a hospital parking lot, still in yesterday's clothes. He's 22 and studies civil engineering in Tucson.
 
 Tyler has texted twice already, both times like nothing happened. Owen hasn't answered.
 
@@ -607,7 +609,7 @@ The Long After has a chapter for later, when the first days are behind you. [If 
 If it happened in the last three days, then put 1-800-656-4673 in your phone now and call to ask for the nearest place that does exams. If it was longer ago, write the date and one line about it in your log instead.
 :::
 
-Sexual violence often comes alongside other kinds; [Violence you're not allowed to name](ch:violence-youre-not-allowed-to-name) covers being hit, choked or threatened.
+Sexual violence often comes alongside other kinds, and [Violence you're not allowed to name](ch:violence-youre-not-allowed-to-name) deals with being hit, choked or threatened.
 
 ## Sources
 

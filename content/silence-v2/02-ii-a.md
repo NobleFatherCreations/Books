@@ -56,7 +56,7 @@ Look at what you do before anything has happened. Do you rehearse texts before s
 
 ### What happens when you raise it?
 
-In an ordinary relationship, raising a problem gets an argument, maybe a sulk, and then some change. In an abusive one, raising it gets you punished, mocked, or turned around until you're the one apologizing. [Being provoked into being the bad one](ch:being-provoked-into-being-the-bad-one) covers that turnaround.
+In an ordinary relationship, raising a problem gets an argument, maybe a sulk, and then some change. In an abusive one, raising it gets you punished, mocked, or turned around until you're the one apologizing. That turnaround has its own chapter, [Being provoked into being the bad one](ch:being-provoked-into-being-the-bad-one).
 
 ## How do I read my answers?
 
@@ -94,9 +94,9 @@ He reads the note once, deletes it, and starts the car, saying the bit about the
 
 You don't have to be sure before you call anyone. The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788. Its advocates can talk through whether what's happening is abuse, and you decide what happens next.
 
-If you're in danger right now, call 911. [If you're not safe right now](ch:if-youre-not-safe-right-now) covers the next ten minutes.
+If you're in danger right now, call 911. [If you're not safe right now](ch:if-youre-not-safe-right-now) is built for the next ten minutes.
 
-If calling a line feels like too much, start smaller. [Telling one person](ch:telling-one-person) covers who to pick and what to say.
+If calling a line feels like too much, start smaller. When you're ready to say it out loud, [Telling one person](ch:telling-one-person) helps with who and what.
 
 ## Cover the page and answer first
 
@@ -112,7 +112,7 @@ The Weighing has a full chapter on the line between a stormy relationship and a 
 :::
 
 ::: try The four answers
-If you get three private minutes today, then write the four questions on paper and one honest line under each, with today's date at the top. Keep it somewhere your partner won't look, like a work locker or the glovebox manual. In a month, answer again without reading the first sheet, then compare.
+Write the four questions on paper and one honest line under each, with today's date at the top. Tuck the sheet inside the glovebox manual or a bag your partner doesn't open. In a month, answer again without reading the first sheet, then compare.
 :::
 
 If your answers keep pointing at control, [Coercive control, named](ch:coercive-control-named) gives the pattern its proper name and shows how it works.
@@ -161,7 +161,7 @@ The CDC's latest national survey, run in 2023 and 2024, asked men about coercive
 
 - 10.6 percent had a partner try to keep them from seeing or talking to family or friends.
 - 9.6 percent had a partner destroy something important to them.
-- 7.7 percent had a partner threaten to hurt themselves or die by suicide because they were upset with them. [If they threaten to hurt themselves](ch:if-they-threaten-to-hurt-themselves) covers what to do.
+- 7.7 percent had a partner threaten to hurt themselves or die by suicide because they were upset with them. Read [If they threaten to hurt themselves](ch:if-they-threaten-to-hurt-themselves) for what to do.
 - 4.6 percent had a partner threaten to physically harm them.
 
 The survey doesn't say whether those partners were women or men. The CDC also warns against comparing this round with its earlier surveys, because the method changed.
@@ -202,13 +202,12 @@ In a state that recognizes it, a pattern can matter even when no single incident
 ::: scene
 *Not a real person. A real pattern.*
 
-Tom is 61 and retired from the power company, outside a town in Iowa with one stoplight. Sharon keeps the debit card. She says it's easier since she does the books.
+Sharon keeps the debit card. She says it's easier since she does the books. Tom is 61, retired from the power company, and lives with her outside a town in Iowa with one stoplight.
 
 His fishing buddy Gary stopped calling last spring. Sharon said Gary's wife had heard something Tom said at the Legion, and Tom never found out what.
 
-On Tuesday he's at the co-op and realizes he forgot to text when he left the house. He texts now. Then he takes a feed receipt off the dash and writes on the back: text when you leave, text when you get there. Don't call Gary. Ask before anything over twenty dollars.
+On Tuesday he's at the co-op and realizes he forgot to text when he left the house. He texts now. Then he borrows the counter pad and writes: text when you leave, text when you get there. Don't call Gary. Ask before anything over twenty dollars.
 
-He reads it twice, folds it, and puts it in his wallet behind his fishing license.
 :::
 
 ## Cover the page and answer first
@@ -221,10 +220,10 @@ He reads it twice, folds it, and puts it in his wallet behind his fishing licens
 :::
 
 ::: try Three rules
-If you get two minutes alone today, then write down three rules you follow at home that you never agreed to, with the month you first remember each one. Put the paper somewhere only you go, like a work locker or the bottom of a tackle box.
+Write down three rules you follow at home that you never agreed to, with the month you first remember each one. Put the paper at the bottom of a tackle box, or wherever else is only yours.
 :::
 
-The rules usually come with words that make you smaller; [Being cut down](ch:being-cut-down) covers the insults, the rages and the silence.
+The rules usually come with words that make you smaller, and [Being cut down](ch:being-cut-down) takes on the insults, the rages and the silence.
 
 ## Sources
 
@@ -304,7 +303,7 @@ The National Domestic Violence Hotline names one reason men stay quiet about it:
 
 They also come with a built-in gag. To tell a friend, you have to repeat, out loud, that you were called less than a man. Many men decide it isn't worth it, and the insult goes unanswered and unrecorded. [Shame, specifically](ch:shame-specifically) looks at that feeling and why it lies.
 
-If anyone around you has said "you're twice her size, just ignore it," they've answered a question you didn't ask. Size doesn't stop words from working.
+If anyone around you has said "you're twice her size, just ignore it," they've answered a question you didn't ask.
 
 ## Am I just too sensitive?
 
@@ -405,7 +404,7 @@ Nobody is looking for it in you. Friends who would spot the pattern at once in a
 
 One man who rang a helpline for abused men, quoted in a 2007 study, put it in ten words: "She convinces me that I am wrong all the time."
 
-So the usual advice, "just leave if it's that bad," assumes a clarity you may not have yet. It's hard to act on a read of reality you no longer trust. Getting the read back comes first.
+So the usual advice, "just leave if it's that bad," assumes a clarity you may not have yet. It's hard to act on a read of reality you no longer trust.
 
 ## Is it gaslighting, or do we just remember it differently?
 
@@ -441,9 +440,9 @@ You won't argue your way out. You build a record that doesn't change when someon
 ::: scene
 *Not a real person. A real pattern.*
 
-Miguel is 47 and fixes city buses in Albuquerque. Teresa is furious that nobody picked up Sofia from practice, and says he promised.
+Teresa is furious that nobody picked up Sofia from practice, and says Miguel promised. He's 47 and fixes city buses in Albuquerque, and he doesn't remember promising.
 
-He doesn't remember promising. He remembers Teresa saying she'd get her. He stands in the kitchen running it back and starts to apologize, because maybe he did say it, and he's been forgetting things lately.
+He remembers Teresa saying she'd get her. He stands in the kitchen running it back and starts to apologize, because maybe he did say it, and he's been forgetting things lately.
 
 In the bathroom he scrolls his texts to Thursday. 4:12 p.m., from Teresa: "I'll get Sofi, you get the cake."
 
@@ -467,7 +466,7 @@ If you still can't tell whether it's gaslighting or two honest memories, The Wei
 If your phone is in your hand right now, then set a daily reminder with a dull label, like "check tire pressure." When it goes off, write two lines in your log: what happened today, and what was said. If your partner checks your phone, use paper kept at work instead. Setting it takes a minute.
 :::
 
-The fog often comes with a growing list of rules about where you can go and who you can see; [Being managed](ch:being-managed) covers how that list grows.
+The fog often comes with a growing list of rules about where you can go and who you can see. [Being managed](ch:being-managed) traces how that list grows.
 
 ## Sources
 
@@ -508,7 +507,7 @@ In its national survey for 2023/2024, the CDC found that 13.9 percent of men had
 
 **Time that has to be applied for.** A night out gets requested, justified, and approved or refused depending on the mood that day. See [Time Control](/playbook/time-control).
 
-**Money for gas.** Cash handed out like an allowance, receipts checked, cards you aren't allowed to carry. In the CDC survey, 4.8 percent of men said a partner kept them from having their own money. [Money](ch:money) covers this in full.
+**Money for gas.** Cash handed out like an allowance, receipts checked, cards you aren't allowed to carry. In the CDC survey, 4.8 percent of men said a partner kept them from having their own money. [Money](ch:money) goes through the whole of it.
 
 **Where you can go.** The car keys kept in your partner's bag, the location app that gets checked, the trip to see your brother that never quite gets approved. See [Mobility Control](/playbook/mobility-control).
 
@@ -574,7 +573,7 @@ The Weighing gives four tests for telling a one-off from a pattern: how often, o
 If you have to ask permission for anything this week, then make a small mark on a card you keep in your wallet, with the day beside it. Each mark takes five seconds. On Sunday, count them.
 :::
 
-A lot of managing now runs through a phone; [Your phone, your location, your accounts](ch:your-phone-your-location-your-accounts) covers tracking, passwords and checking your devices without tipping anyone off.
+A lot of managing now runs through a phone. Tracking, passwords and checking your devices quietly are all in [Your phone, your location, your accounts](ch:your-phone-your-location-your-accounts).
 
 ## Sources
 

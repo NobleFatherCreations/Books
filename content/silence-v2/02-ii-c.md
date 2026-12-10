@@ -44,7 +44,7 @@ The survey doesn't say whether those partners were women or men. [The numbers, h
 
 Most men in this spot can name the reasons, even if they've never said them out loud.
 
-**You're afraid of what happens if you touch your partner at all.** Even a hand up to block can become the only thing anyone sees. [If you call and end up investigated](ch:the-reversal) covers how police decide who the aggressor was.
+**You're afraid of what happens if you touch your partner at all.** Even a hand up to block can become the only thing anyone sees. How police decide who the aggressor was is in [If you call and end up investigated](ch:the-reversal).
 
 **You're afraid of hurting them by accident.** So you take it, and wait for it to stop.
 
@@ -83,13 +83,13 @@ If there is a gun in the house, put that fact in your plan. [Your safety plan](c
 
 Violence also works through things. A partner who throws your phone at the wall, punches the door beside your head, breaks your tools or blocks the doorway is showing you what could happen next. The Decoder calls that [Intimidation](/playbook/intimidation).
 
-Hurting or threatening a pet does the same job. The Decoder's [Harm to Pets or Property](/playbook/harm-to-pets-or-property) page lists the forms it takes. In many states, a protective order can cover your pets as well as you, and [Your safety plan](ch:your-safety-plan) includes them.
+Hurting or threatening a pet does the same job. The Decoder's [Harm to Pets or Property](/playbook/harm-to-pets-or-property) page lists the forms it takes. In many states, a protective order can cover your pets as well as you, and your safety plan can include them.
 
 ## What do I do while it's happening?
 
 **Get out of reach if you can.** Leave the room or the house with your keys and phone. Know where the kids are.
 
-**Don't hit back if you can get away instead.** You wouldn't deserve blame for defending yourself. A blow back still changes how the night gets told, usually against you. [When you hit back](ch:when-you-hit-back) covers what to do if it already happened.
+**Don't hit back if you can get away instead.** You wouldn't deserve blame for defending yourself. A blow back still changes how the night gets told, usually against you. If it already happened, read [When you hit back](ch:when-you-hit-back).
 
 **Call 911 if you're afraid of what comes next.** You can call from outside, from a neighbor's, or from the car.
 
@@ -103,7 +103,7 @@ Hurting or threatening a pet does the same job. The Decoder's [Harm to Pets or P
 
 **Take photos.** The Hotline says to record injuries "no matter how small," and to photograph damage to the room. If a bruise comes up later, photograph it again that day.
 
-**Write it down.** Date, time, what was said and done, and who was there. Keep it where your partner won't look; [What to document, starting today](ch:what-to-document-starting-today) has ways to do that.
+**Write it down.** Date, time, what was said and done, and who was there. [What to document, starting today](ch:what-to-document-starting-today) shows where to keep it.
 
 **Decide about police in your own time.** [The police call](ch:the-police-call) walks through what happens when you report.
 
@@ -128,7 +128,7 @@ The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or te
 Take one photo now of any mark, however faint, and send it to an address your partner can't open, like your work email. If there's no mark, send yourself one line instead: the date, and what happened. If it happens again, then do the same that night.
 :::
 
-Some partners don't threaten you at all. They threaten themselves. [If they threaten to hurt themselves](ch:if-they-threaten-to-hurt-themselves) covers what to do then.
+Some partners don't threaten you at all. They threaten themselves. Then go to [If they threaten to hurt themselves](ch:if-they-threaten-to-hurt-themselves).
 
 ## Sources
 
@@ -282,7 +282,7 @@ short: Reactive abuse is the name people use when someone being abused finally r
 ::: scene
 *Not a real person. A real pattern.*
 
-Cole is 28 and works at a feed store outside Billings, Montana. It's 10:15 on a weeknight, and Brittany has followed him from the kitchen to the garage, listing what he's done wrong since March.
+It's 10:15 on a weeknight, and Brittany has followed Cole from the kitchen to the garage, listing what he's done wrong since March. He's 28 and works at a feed store outside Billings, Montana.
 
 Her phone is in her hand, held a little low. He has seen that before.
 
@@ -346,7 +346,7 @@ Write down what happened while it's fresh: the time it started, what was said, w
 
 A message to someone else, like Cole's text to his brother, gives you a time stamp you didn't write yourself. If you did raise your voice or slam something, write that down too. A log that includes your own worst moment is easier to believe than one that doesn't.
 
-[What to document, starting today](ch:what-to-document-starting-today) covers keeping that record, and when state law lets you record your partner.
+Keeping that record, and when state law lets you record your partner, are in [What to document, starting today](ch:what-to-document-starting-today).
 
 ::: decoder
 **They say:** "Look at you. You're scary. I'm calling your mother so she knows what you're really like."
@@ -395,7 +395,7 @@ short: When a wife or partner threatens to take the kids if you leave, the threa
 
 "Leave, and you'll never see them again. Nobody believes fathers anyway."
 
-If you have kids, this is probably the fear you carry closest, and it deserves to be taken as seriously as it feels. It's also a sentence built to stop you thinking past it. So this chapter takes it apart.
+If you have kids, this is probably the fear you carry closest, and it deserves to be taken as seriously as it feels. It's also a sentence built to stop you thinking past it.
 
 ## What does the threat sound like?
 
@@ -408,7 +408,7 @@ It comes in a few versions:
 
 The partner making it can be their mother or their other father. In a study of men who called a helpline for male victims, a partner threatening to take the children was common; [Coercive control, named](ch:coercive-control-named) has the figure.
 
-Whether a partner can really move the kids or cut you off is a legal question. [Threats about the children](ch:threats-about-the-children) covers which threats are real, which are bluffs, and what a parent can do without a court order.
+Whether a partner can really move the kids or cut you off is a legal question. [Threats about the children](ch:threats-about-the-children) sorts which threats are real and which are bluffs, and what a parent can do without a court order.
 
 ## What is using children as leverage?
 
@@ -472,13 +472,13 @@ Childhelp National Child Abuse Hotline: 1-800-422-4453. It's for anyone worried 
 ::: scene
 *Not a real person. A real pattern.*
 
-Sanjay is 42 and tests software for an insurance company in Edison, New Jersey. At breakfast, his daughter Anika, who is nine, says, "Mom says you don't really want to come to my recital."
+"Mom says you don't really want to come to my recital," Anika says at breakfast. She's nine. Her father, Sanjay, is 42.
 
-Priya is at the sink with her back to the table. Last month she told him that if he moved out, he'd see Anika "on holidays, maybe."
+Priya is at the sink with her back to the table. Last month she told Sanjay that if he moved out, he'd see Anika "on holidays, maybe."
 
 "I'll be there," he tells Anika. "Third row."
 
-At lunch he emails Ms. Okafor, the music teacher, and asks for the recital date and time. She writes back by two o'clock. He puts it in his work calendar and sets two reminders.
+At lunch, at the insurance company in Edison, New Jersey, where he tests software, he emails Ms. Okafor, the music teacher, and asks for the recital date and time. She writes back by two o'clock. He puts it in his work calendar and sets two reminders.
 :::
 
 ## Cover the page and answer first

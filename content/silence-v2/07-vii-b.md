@@ -9,7 +9,7 @@ short: A male victim of military domestic abuse can go to the Family Advocacy Pr
 - The Family Advocacy Program (FAP) on your installation helps victims of domestic abuse, and that includes men.
 - A restricted report gets you an advocate, counseling and a safety plan, and your command and the military police aren't told.
 - Telling your chain of command first can take the restricted option off the table, so talk to an advocate or a chaplain before you talk to your boss.
-- Today, look up your installation's domestic abuse victim advocate and save the number under a dull name.
+- Today, look up your installation's domestic abuse victim advocate and save the number in your phone.
 :::
 
 "If I report this, I'm done." If you're in uniform and being abused at home, you've probably thought some version of that. You picture the first sergeant's face, a flag in your record, your clearance, your next evaluation, the guys in your shop finding out.
@@ -79,7 +79,9 @@ Because of guns. Under federal law, anyone convicted of a misdemeanor crime of d
 
 The usual exception for weapons the government issues does not apply to this one (18 U.S.C. 925(a)(1)).
 
-A Marine Corps legal notice from 2005 says a qualifying court-martial conviction counts too, and that a Marine who can't carry a rifle will likely be separated. [If you were the one arrested](ch:if-you-were-the-one-arrested) covers how the rule works and the 2022 change for dating partners.
+Some military convictions count as well. The Defense Department's own form for this ban, DD Form 2760, leaves out summary court-martial convictions and nonjudicial punishment under Article 15.
+
+A 2024 Marine Corps bulletin applies the ban to special and general court-martial convictions and bars issuing government weapons to a Marine who has one. What that means for your career is a question for a defense counsel. How the rule works, and the 2022 change for dating partners, are in [If you were the one arrested](ch:if-you-were-the-one-arrested).
 
 That's why a false or twisted report can scare you into silence. A partner who says "I'll tell your commander you hit me" knows exactly what's at stake. [If you call and end up investigated](ch:the-reversal) shows what lowers the risk of being read as the aggressor.
 
@@ -93,7 +95,7 @@ That's why a false or twisted report can scare you into silence. A partner who s
 
 Then you're likely a civilian spouse, and FAP still serves you. A restricted report is open to you if you're married and can get military medical care. Because your partner is the service member, an unrestricted report goes to your partner's command.
 
-A military protective order is issued by a commander and works only when the abuser is on active duty. It can order your partner to stay away from you. A civilian protective order from a state court is a separate option, and [Protective orders for men](ch:protective-orders-for-men) covers it. Military OneSource says an unrestricted report lets you seek either kind.
+A military protective order is issued by a commander and works only when the abuser is on active duty. It can order your partner to stay away from you. A civilian protective order from a state court is a separate option, explained in [Protective orders for men](ch:protective-orders-for-men). Military OneSource says an unrestricted report lets you seek either kind.
 
 ## Is there help after I get out?
 
@@ -135,7 +137,7 @@ The Fractal looks at how control works inside rank, orders and security culture.
 :::
 
 ::: try The advocate's number
-If you get three minutes alone today, then open the domestic abuse victim advocate locator on Military OneSource, find the advocate for your installation and save the number in your phone under a dull name like "Base Gym." If your phone gets checked, keep it on a slip of paper in your wallet instead.
+If you get three minutes alone today, then open the domestic abuse victim advocate locator on Military OneSource, find the advocate for your installation and save the number in your phone. If your phone gets checked, keep it on a slip of paper in your wallet instead.
 :::
 
 When you're ready to plan for the guns, the car keys and a place to sleep, [Your safety plan](ch:your-safety-plan) walks through it.
@@ -154,7 +156,8 @@ When you're ready to plan for the guns, the car keys and a place to sleep, [Your
 - 18 U.S.C. 925(a)(1), exceptions. Office of the Law Revision Counsel, uscode.house.gov. https://uscode.house.gov/us/usc/t18/s925/
 - 18 U.S. Code § 922(g), unlawful acts. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/18/922
 - *Congressional Record*, Senate, September 12, 1996 (Amendment No. 5241, Senator Lautenberg). govinfo.gov. https://www.govinfo.gov/content/pkg/CREC-1996-09-12/html/CREC-1996-09-12-pt1-PgS10377.htm
-- Headquarters Marine Corps, *Lautenberg Amendment has serious ramifications for Marines* (April 29, 2005). hqmc.marines.mil. https://www.hqmc.marines.mil/News/Article/Article/551779/lautenberg-amendment-has-serious-ramifications-for-marines/
+- Department of Defense, *DD Form 2760, Qualification to Possess Firearms or Ammunition*. hanscom.af.mil. https://www.hanscom.af.mil/Portals/57/DD%20Form%202760.pdf
+- Headquarters Marine Corps, *MCBul 5810, Criminal Justice Information (CJI) Reporting Requirements and Guidance* (May 22, 2024). marines.mil. https://www.marines.mil/Portals/1/Publications/MCBul%205810%20DTD%2022%20MAY%202024%20(SECURED).pdf
 - Veterans Crisis Line. veteranscrisisline.net. https://www.veteranscrisisline.net/
 - Department of Veterans Affairs, *Intimate Partner Violence Assistance Program* (updated October 5, 2026). socialwork.va.gov. https://www.socialwork.va.gov/IPV/Index.asp
 
@@ -169,7 +172,7 @@ short: If your wife threatens immigration to keep you in line, US rules treat th
 - Using your visa, your green card or your papers to control you is abuse. US immigration rules list threats of deportation as a form of extreme cruelty.
 - Several federal routes let an abused man apply on his own, without his partner knowing: the VAWA self-petition, the battered spouse waiver, the U visa and the T visa.
 - Under federal law, immigration officials can't rule you deportable on your abuser's word alone.
-- Today, photograph your passport, visa, green card and any immigration papers, and keep the photos somewhere your partner can't reach.
+- Today, photograph your passport, visa, green card and any immigration papers, and email them to an account only you can open.
 :::
 
 ::: scene
@@ -202,7 +205,9 @@ Federal law still adds a check at some of those places, covered below. Nobody ca
 
 ## What is a VAWA self-petition?
 
-A VAWA self-petition is a way for someone abused by a US citizen or green card holder spouse, parent or adult child to apply for a green card on his own. The abuser doesn't sign anything, isn't told and plays no part. It's filed on Form I-360 with US Citizenship and Immigration Services (USCIS), and there's no fee.
+A VAWA self-petition is a way to apply for a green card on your own. It's for someone abused by a spouse or parent who is a US citizen or green card holder, or by a son or daughter who is a US citizen.
+
+The abuser doesn't sign anything, isn't told and plays no part. It's filed on Form I-360 with US Citizenship and Immigration Services (USCIS), and there's no fee.
 
 The law's name has "women" in it, but its rules are written for any spouse. WomensLaw, a national legal information site, says plainly that abused men can file.
 
@@ -308,10 +313,11 @@ Every route in this chapter runs on evidence, and [What to document, starting to
 - U.S. Citizenship and Immigration Services, *Policy Manual, Volume 3, Part D, Chapter 2: Eligibility Requirements and Evidence*. uscis.gov. https://www.uscis.gov/policy-manual/volume-3-part-d-chapter-2
 - WomensLaw.org, *Can men qualify for VAWA self-petitioning?* (laws current as of December 17, 2025). National Network to End Domestic Violence. https://www.womenslaw.org/node/73759
 - U.S. Citizenship and Immigration Services, *Removing Conditions on Permanent Residence Based on Marriage*. uscis.gov. https://www.uscis.gov/green-card/after-we-grant-your-green-card/conditional-permanent-residence/removing-conditions-on-permanent-residence-based-on-marriage
-- 8 CFR 106.2, USCIS fees (amended April 29, 2026). eCFR. https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-106/section-106.2
+- 8 CFR 106.2, USCIS fees (last amended July 28, 2026). eCFR. https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-106/section-106.2
 - 8 U.S. Code § 1101(a)(15)(T) and (U). Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/8/1101
 - 8 CFR 214.14, alien victims of certain qualifying criminal activity. eCFR. https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.14
 - U.S. Citizenship and Immigration Services, *I-918, Petition for U Nonimmigrant Status*. uscis.gov. https://www.uscis.gov/I-918
+- U.S. Citizenship and Immigration Services, *Green Card for VAWA Self-Petitioner*. uscis.gov. https://uscis.gov/green-card/green-card-vawa-self-petitioner
 - U.S. Citizenship and Immigration Services, *I-765V, Application for Employment Authorization for Abused Nonimmigrant Spouse*. uscis.gov. https://www.uscis.gov/i-765v
 - 8 U.S. Code § 1367, penalties for disclosure of information. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/8/1367
 - 8 U.S. Code § 1229(e), certification of compliance with restrictions on disclosure. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/8/1229
@@ -335,7 +341,7 @@ short: No. When a girlfriend or boyfriend checks your phone, demands your passwo
 - Checking your phone, demanding your passwords and hitting you are signs of dating abuse. It happens to guys too.
 - You are not in trouble for telling someone. Telling is how this gets better.
 - Your school has to respond when it learns about dating violence, and it can't punish you for reporting it.
-- Today, save the love is respect number in your phone under a name nobody would look twice at.
+- Today, save the love is respect number in your phone.
 :::
 
 No, it isn't normal, even if it happens to a lot of guys.
@@ -428,7 +434,7 @@ If you're in danger right now, call 911.
 ::: scene
 *Not a real person. A real pattern.*
 
-Mason is 16 and works weekends at a car wash in Dayton, Ohio. On Saturday night he's at Chloe's house watching a movie when his phone buzzes. It's his friend Jaylen.
+On Saturday night Mason is at Chloe's house watching a movie when his phone buzzes. It's his friend Jaylen. Mason is 16 and works weekends at a car wash in Dayton, Ohio.
 
 Chloe grabs the phone. "Who's Jaylen? Why does she text you at night?"
 

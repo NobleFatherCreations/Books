@@ -148,7 +148,7 @@ At the hospital, use the word: "My partner strangled me." [Violence you're not a
 - **Stay out of the room it's in.** Don't head toward it, even to move it.
 - **If a gun is pointed at you,** the Hotline's advice is to move slowly, if you can, to a spot where a shot would not carry on toward your children. Get away when you safely can.
 
-Afterward, put the gun into your safety plan as a fact you plan around. The Hotline notes that a protective order can, in many states, require an abusive partner to hand over their guns. [Protective orders for men](ch:protective-orders-for-men) covers how that works.
+Afterward, put the gun into your safety plan as a fact you plan around. The Hotline notes that a protective order can, in many states, require an abusive partner to hand over their guns. For how that works, see [Protective orders for men](ch:protective-orders-for-men).
 
 Intimidation with a weapon, or with anything else, has a name in the Pattern Decoder: [Intimidation](/playbook/intimidation).
 
@@ -163,7 +163,7 @@ Intimidation with a weapon, or with anything else, has a name in the Pattern Dec
 **Plan for the next bad night.** [Your safety plan](ch:your-safety-plan) is a page you fill in and print: your way out, the car, the kids, the gun, one person who knows your code word.
 
 ::: try Keys and phone
-If you're still in the house tonight, then right now put your car keys and your phone in your pocket and keep them there until morning. Then save the Hotline's number in your contacts under a plain name, like a coworker's first name.
+If you're still in the house tonight, then right now put your car keys and your phone in your pocket and keep them there until morning. Then save the Hotline's number in your contacts under a name that won't stand out.
 :::
 
 When tonight is over, make the plan that gets you through the next one: [Your safety plan](ch:your-safety-plan).
@@ -207,7 +207,7 @@ Some chapters are written for men the usual picture leaves out: [men with male p
 
 It's also for the friend, brother or father who is worried about him. [What a good friend does](ch:what-a-good-friend-does) is meant to be forwarded to him.
 
-You don't have to be sure it's abuse before you read. Working that out is what the first chapters are for.
+Read first and decide later whether it's abuse. Working that out is what the first chapters are for.
 
 ## Do I have to read it in order?
 
@@ -283,7 +283,7 @@ An anonymous counter, Cloudflare Web Analytics, tallies page visits. Cloudflare 
 
 **Private or incognito browsing** keeps your history off the device. Google's help pages for Chrome note that bookmarks you add and files you download still stay, so skip both if someone checks your phone.
 
-If you think someone may be watching your phone itself, [Your phone, your location, your accounts](ch:your-phone-your-location-your-accounts) covers checking it without tipping them off.
+If you think someone may be watching your phone itself, [Your phone, your location, your accounts](ch:your-phone-your-location-your-accounts) shows how to check it without tipping them off.
 
 ## How do I report a mistake?
 
@@ -370,15 +370,15 @@ Use a private or incognito window if someone else checks your phone.
 ::: scene
 *Not a real person. A real pattern.*
 
-Kieran is 37 and stocks shelves overnight at a supermarket in Leeds. On his 4am break he reads a page about protective orders and stops at the words "in California." He closes the tab.
+On his 4am break, Kieran reads a page about protective orders and stops at the words "in California." He closes the tab. He's 37 and stocks shelves overnight at a supermarket in Leeds.
 
 Then he takes a delivery sheet from the stack by the kettle and writes the date on the back, and one line about Sunday. Dean threw the remote at the wall, then said that if Kieran told his mum, he'd tell her Kieran started it.
 
-He folds the sheet into his locker, behind his spare shirt, and goes back to the dairy aisle.
+Then he goes back to the dairy aisle.
 :::
 
 ::: try Save your line
-If you're outside the US, then save your country's line from this page in your phone now, under a plain name like a coworker's first name. Check its hours while you're there, so you know when someone will pick up.
+If you're outside the US, then save your country's line from this page in your phone now. Check its hours while you're there, so you know when someone will pick up.
 :::
 
 When you're ready, start with the part that works anywhere: [Is this abuse, or a bad relationship?](ch:is-this-abuse)

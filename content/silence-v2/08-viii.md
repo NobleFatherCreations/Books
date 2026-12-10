@@ -63,19 +63,19 @@ Look at the fear questions first. If your partner is afraid of you, and the cont
 
 Name the acts, and leave the labels alone. "I read her texts and I punched the cabinet" is something you can stop doing. "I'm a monster" gives you nowhere to go. [Shame, specifically](ch:shame-specifically) explains why that difference matters for changing.
 
-A yes or two with no fear behind it may mean a hard relationship, or two people who both fight badly. [When both people are doing it](ch:when-both-people-are-doing-it) covers that.
+A yes or two with no fear behind it may mean a hard relationship, or two people who both fight badly. That has its own chapter, [When both people are doing it](ch:when-both-people-are-doing-it).
 
 ## Why can't I just grade this myself?
 
 You're a witness in your own case. Everyone remembers their own reasons better than their partner's fear. That doesn't make you a liar. It makes your memory one source, and you need others.
 
-Check your answers against something outside your head. Old texts. Your log, if you keep one. What friends stopped saying around you. Then ask one person you trust to look at your answers with you, someone who will tell you the truth. [Telling one person](ch:telling-one-person) covers how to pick them.
+Check your answers against something outside your head. Old texts. Your log, if you keep one. What friends stopped saying around you. Then ask one person you trust to look at your answers with you, someone who will tell you the truth. For how to pick them, see [Telling one person](ch:telling-one-person).
 
 ## What if some of my answers are yes?
 
-Then you have work to do, and it doesn't cancel anything that's being done to you. Both stay true at once. [If you have done both](ch:if-you-have-done-both) covers how to work on the two together.
+Then you have work to do, and it doesn't cancel anything that's being done to you. Both stay true at once. Working on the two together is the subject of [If you have done both](ch:if-you-have-done-both).
 
-You don't have to start alone. The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788.
+You can start with one call. The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788.
 
 It also takes calls from people worried about their own behavior. Its advocates can help you calm a situation down, talk through warning signs, and sometimes find a local intervention program, and it says contacts are free, confidential and free of judgment.
 
@@ -85,7 +85,7 @@ Then you've done something useful. You took the accusation seriously, checked it
 
 Keep the sheet with your log. If the accusation reaches a counselor, a lawyer or a court, specific answers about who is afraid and who adapts carry more weight than "I'm not like that."
 
-[What to document, starting today](ch:what-to-document-starting-today) shows how to keep the record, and [If you call and end up investigated](ch:the-reversal) covers what happens when the story gets turned around.
+[What to document, starting today](ch:what-to-document-starting-today) shows how to keep the record, and [If you call and end up investigated](ch:the-reversal) is for when the story gets turned around.
 
 ::: decoder
 **They say:** "You're the abuser here, not me."
@@ -96,7 +96,7 @@ Keep the sheet with your log. If the accusation reaches a counselor, a lawyer or
 ::: scene
 *Not a real person. A real pattern.*
 
-Glen is 45 and runs a hardware store in Providence, Rhode Island. After closing on Wednesday he sits at the counter with a legal pad. Last night Renata said, "You scare me," after he slammed the cabinet. He'd told her she was being dramatic.
+"You scare me," Renata said last night, after Glen slammed the cabinet. He told her she was being dramatic. After closing on Wednesday he sits at the counter of the hardware store he runs in Providence, Rhode Island, with a legal pad. He's 45.
 
 At the top of the pad he writes, "Being fair." Then he starts down the questions.
 
@@ -119,7 +119,7 @@ The Repair, the library's book for people who've controlled a partner, has a qui
 :::
 
 ::: try The first two answers
-If you get three private minutes today, then write one thing you care about at the top of a sheet, and answer questions one and two under it, with the date. Keep the sheet wherever you keep your log. Come back to the other eight when you can do them honestly.
+Write one thing you care about at the top of a sheet, then answer questions one and two under it, with the date. Keep the sheet wherever you keep your log. Come back to the other eight when you can do them honestly.
 :::
 
 If your answers say you both fight, and you can't tell who is afraid of whom, [When both people are doing it](ch:when-both-people-are-doing-it) is the next page.
@@ -201,7 +201,7 @@ Put your own acts in it too. A log with only your partner's side gets read as a 
 
 If neither of you is afraid and fights still turn physical, it still has to stop. Both of you can get hurt, and children in the house take it in. Start by getting help on your own, before anything joint.
 
-The National Domestic Violence Hotline doesn't encourage couples counseling where there's abuse, because a partner can use what's said in sessions later and counseling can't fix an unequal balance of power. [Talking to a doctor or therapist](ch:talking-to-a-doctor-or-therapist) covers how to find someone for yourself.
+The National Domestic Violence Hotline doesn't encourage couples counseling where there's abuse, because a partner can use what's said in sessions later and counseling can't fix an unequal balance of power. Finding someone for yourself is in [Talking to a doctor or therapist](ch:talking-to-a-doctor-or-therapist).
 
 ## Can I decide on my own that it's mutual?
 
@@ -241,10 +241,10 @@ The Weighing has a whole chapter on two people who both say they're the victim. 
 :::
 
 ::: try Two columns
-If you get three minutes alone today, then write two columns on paper or in a note: what you do to avoid your partner's reaction, and what they do to avoid yours. Date it. Don't edit it to look fair. Read it again in a week.
+Draw two columns on paper or in a note today: what you do to avoid your partner's reaction, and what they do to avoid yours. Date it. Don't edit it to look fair. Read it again in a week.
 :::
 
-If a fight has already turned physical and you hit back, [When you hit back](ch:when-you-hit-back) covers what to do next.
+If a fight has already turned physical and you hit back, read [When you hit back](ch:when-you-hit-back) next.
 
 ## Sources
 
@@ -294,9 +294,9 @@ This is general information, not legal advice. This page can't tell you whether 
 
 One act doesn't make a pattern. The National Domestic Violence Hotline says plainly that defending yourself from an abusive partner is not abuse. If you shoved someone off you to get away, that's defending yourself.
 
-If you hit back harder than you needed to, or went after your partner once it was over, that's something you did, and it's yours to own. Owning an act is different from deciding you're a bad man. An act can be stopped. [Shame, specifically](ch:shame-specifically) explains why that matters.
+If you hit back harder than you needed to, or went after your partner once it was over, that's something you did, and it's yours to own. Owning an act is different from deciding you're a bad man. An act can be stopped. Why that matters is the subject of [Shame, specifically](ch:shame-specifically).
 
-If hitting back is becoming how fights end, that's a pattern, and it needs work of its own. [If you have done both](ch:if-you-have-done-both) covers it.
+If hitting back is becoming how fights end, that's a pattern, and it needs work of its own. That's what [If you have done both](ch:if-you-have-done-both) is for.
 
 ## What do I do right now?
 
@@ -327,7 +327,7 @@ Be calm and show your injuries. Under federal law you can stay silent and ask fo
 
 Officers in many states are told to work out who the primary or predominant aggressor was. The same chapter covers how that works.
 
-[If you were the one arrested](ch:if-you-were-the-one-arrested) covers the days after an arrest. [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) shows where to start if you can't pay.
+The days after an arrest are in [If you were the one arrested](ch:if-you-were-the-one-arrested). [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) shows where to start if you can't pay.
 
 ## How do I get out before the next time?
 
@@ -348,9 +348,9 @@ If you notice that hitting back is how you calm yourself down, the Decoder's [Ra
 ::: scene
 *Not a real person. A real pattern.*
 
-Desmond is 32 and works as an X-ray tech at a hospital in Chicago. At 11:40 on a Saturday, Simone has him backed against the bedroom dresser, one hand twisted in his collar, the other scratching at his face.
+At 11:40 on a Saturday, Simone has Desmond backed against the bedroom dresser, one hand twisted in his collar, the other scratching at his face.
 
-He shoves her off. She stumbles back onto the bed.
+He shoves her off. She stumbles back onto the bed. He's 32 and works as an X-ray tech at a hospital in Chicago.
 
 He takes his keys from the dresser and drives to his cousin's apartment in Pilsen. On the couch, he types it out in his notes app. The hour of shouting first. Then, "I shoved her off me with both hands. She fell on the bed." He photographs the scratches on his cheek.
 
@@ -410,7 +410,7 @@ The name comes from the research itself. "Symmetry" means the rates come out abo
 
 ## Where does the "about equal" finding come from?
 
-From surveys that ask people to tick off specific acts. Sociologist Murray Straus published the Conflict Tactics Scales in 1979, a checklist of things done during conflict, from yelling to slapping to using a weapon. [The numbers, honestly](ch:the-numbers-honestly) explains how that kind of survey works.
+From surveys that ask people to tick off specific acts. Sociologist Murray Straus published the Conflict Tactics Scales in 1979, a checklist of things done during conflict, from yelling to slapping to using a weapon. How that kind of survey works is spelled out in [The numbers, honestly](ch:the-numbers-honestly).
 
 In 2000, psychologist John Archer pooled 82 such studies. He found women were slightly more likely than men to report one or more acts of physical aggression against a partner. He also found men were more likely to cause injuries that needed medical care.
 
@@ -451,7 +451,7 @@ Some things most researchers on both sides would accept:
 - Men face particular barriers to being believed and getting help. The National Domestic Violence Hotline names some of them.
 - Serious injury from a partner shows up more often for women in the data.
 
-Where services for men are thin, that's a gap to fill with more help. [What help exists](ch:what-help-exists) covers what's there now. Why this book sits beside the library's book for women has [its own chapter](ch:why-this-sits-beside-the-book-for-women-not-instead-of-it).
+Where services for men are thin, that's a gap to fill with more help. [What help exists](ch:what-help-exists) lists what's there now. Why this book sits beside the library's book for women has [its own chapter](ch:why-this-sits-beside-the-book-for-women-not-instead-of-it).
 
 ## What does this mean for me?
 
@@ -528,7 +528,7 @@ The same goes the other way. If your partner says your shove means nothing they 
 
 ## Which do I work on first?
 
-Safety first, for everyone. If anyone could be seriously hurt in the next few days, deal with that before anything else. [If you're not safe right now](ch:if-youre-not-safe-right-now) covers your side of it.
+Safety first, for everyone. If anyone could be seriously hurt in the next few days, deal with that before anything else. For your side of it, go to [If you're not safe right now](ch:if-youre-not-safe-right-now).
 
 After that, both, in parallel. For what's being done to you, this book still applies, fully. For what you've done, The Repair is the library's book. It says stopping comes first, completely, before apologies or amends, because an apology while the behavior is still going on sets the other person up to be hurt again.
 
@@ -538,17 +538,17 @@ Working on one doesn't have to wait until you've finished the other.
 
 It means the behavior ends. Cutting back doesn't count, and neither does a promise. The checking, the intimidating, the grabbing, whatever was yours, stops.
 
-That usually needs a plan for the moment when you're most likely to do it. For most men that's one rehearsed move: leaving the room before it happens. [When you hit back](ch:when-you-hit-back) covers building that exit.
+That usually needs a plan for the moment when you're most likely to do it. For most men that's one rehearsed move: leaving the room before it happens. [When you hit back](ch:when-you-hit-back) helps you build that exit.
 
 ## Who can help with both sides?
 
-A counselor you see on your own, if you tell them both halves. A counselor who hears only what's done to you will help with that half. One who hears only what you've done will help with the other. [Talking to a doctor or therapist](ch:talking-to-a-doctor-or-therapist) covers finding one.
+A counselor you see on your own, if you tell them both halves. A counselor who hears only what's done to you will help with that half. One who hears only what you've done will help with the other. For finding one, see [Talking to a doctor or therapist](ch:talking-to-a-doctor-or-therapist).
 
 The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788. Its advocates also talk with people worried about their own behavior, and may help you find a local intervention program. You can tell them both sides in one call.
 
 ## What if I'm in court over one side?
 
-Tell your lawyer all of it, both sides, including what you'd rather leave out. A lawyer who's surprised in court can't help you. [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) covers where to start.
+Tell your lawyer all of it, both sides, including what you'd rather leave out. A lawyer who's surprised in court can't help you. Start with [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money).
 
 Don't turn this book's words into weapons in that case, or The Repair's either. Terms like "reactive abuse" or "DARVO" thrown across a courtroom can sound like a script.
 
