@@ -1222,9 +1222,16 @@
    "title": "If you’re dismissed",
    "minutes": 8,
    "keyword": "what to do after being fired",
-   "keywords2": [],
+   "keywords2": [
+    "just got fired what now",
+    "final paycheck laws by state",
+    "fired without a reason",
+    "what to do after a layoff"
+   ],
    "decoder": [
-    "performance-framework-manipulation"
+    "performance-framework-manipulation",
+    "managed-exit",
+    "values-fit-pretext"
    ],
    "heavy": false
   },
@@ -1235,8 +1242,16 @@
    "title": "Unemployment benefits",
    "minutes": 6,
    "keyword": "can I get unemployment if I was fired",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to file for unemployment",
+    "can I get unemployment if I quit",
+    "unemployment appeal",
+    "does severance affect unemployment"
+   ],
+   "decoder": [
+    "legal-administrative-threats",
+    "process-exhaustion"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1247,8 +1262,14 @@
    "title": "Where to check",
    "minutes": 7,
    "keyword": "where to file a complaint against an employer",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "report employer to labor board",
+    "state labor department complaint",
+    "who to call about workplace rights"
+   ],
+   "decoder": [
+    "closed-loop-appeals"
+   ],
    "heavy": false
   },
   {

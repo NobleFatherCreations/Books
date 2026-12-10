@@ -149,3 +149,42 @@ Writers append here anything they could not verify on an official source. Each l
 - health-and-safety: "OSHA counts threats and verbal abuse as workplace violence" paraphrases OSHA's workplace violence page. California's workplace violence plan carried from when-its-the-customer.
 - hurt-at-work: "most states bar firing for filing a workers' comp claim" carried from 01-i-a. NY Advocate for Injured Workers and Texas OIEC named from page titles only.
 - Illinois 720 ILCS 5/14-2 read from a stored, undated copy of the ILGA page.
+
+## 05-v-c (written 2026-12-10)
+Facts used, each with the page it was verified at (all opened 10 Dec 2026, some via the fetch tool's stored copy dated Oct-Dec 2026):
+- Federal law doesn't require immediate final pay; contact WHD or state labor dept once payday passes: https://www.dol.gov/general/topic/wages/lastpaycheck
+- FLSA back pay: 2 years, 3 if willful: https://www.dol.gov/general/topic/wages/backpay
+- FLSA doesn't require pay for time not worked, such as vacations: https://www.dol.gov/general/topic/workhours/vacation_leave
+- California final pay (immediately if discharged, incl. accrued vacation; 72 hours if quit without notice; waiting-time penalty up to 30 days): https://www.dir.ca.gov/dlse/FAQ_Paydays.htm
+- Texas final pay (6 calendar days if discharged or laid off; next regular payday if quit): https://efte.twc.texas.gov/final_pay.html
+- Minnesota 181.933 (request within 15 working days, answer within 10 working days): https://www.revisor.mn.gov/statutes/cite/181.933
+- Missouri 290.140 service letter (corporation, 7+ employees, 90 days' service, certified mail citing the statute, within a year, 45 days to answer): https://revisor.mo.gov/main/OneSection.aspx?section=290.140
+- COBRA (20+ employees, 18 months, gross-misconduct exception, 60-day election from the later date, 45 days to first payment, 102%): https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers
+- Spouse-plan special enrollment within 30 days; Summary Plan Description and benefit statement; EBSA 1-866-444-3272: https://www.dol.gov/agencies/ebsa/workers-and-families/protecting-retirement-and-health-benefits-after-job-loss
+- Marketplace special enrollment 60 days before or after losing coverage: https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/
+- EEOC 180/300 days; internal routes don't extend the deadline; other forums can run at the same time: https://www.eeoc.gov/time-limits-filing-charge
+- Federal employees: EEO counselor within 45 days: https://www.eeoc.gov/federal-sector/contacting-eeo-counselor
+- NLRB charge generally within six months; 1-844-762-NLRB: https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/how-to-enforce-your-rights-0
+- UI is a joint federal-state program; "no fault of their own" means lack of work in most states; base period first four of last five quarters; file in the state where you worked, online, phone or in person; first payment generally 2-3 weeks; Extended Benefits: https://www.dol.gov/general/topic/unemployment-insurance
+- Weekly claims, week ending Nov 28, 2026: 182,427 unadjusted initial claims; insured unemployment 1,505,466 unadjusted (week ending Nov 21): https://www.dol.gov/ui/data.pdf (release of Dec 3, 2026)
+- Alternative base period (many states), waiting week in most states with CT, DE, GA, IA, MD, MI, NJ, WY having none, 26-week cap in most states, all states disregard some earnings (partial benefits), 13 states with dependents' allowances: https://oui.doleta.gov/unemploy/pdf/uilawcompar/2023/monetary.pdf
+- All states disqualify quits without good cause; many limit to work-connected good cause; quit disqualification lasts until re-employed; domestic-violence and spouse-relocation provisions; North Carolina has none of the personal good-cause provisions; 1941 Wisconsin misconduct standard ("willful or wanton disregard"); attendance additions; gross misconduct; able, available, actively seeking each week; refusal of suitable work; deductible income (wages in lieu of notice, dismissal payments, vacation and holiday pay; pensions by federal law): https://oui.doleta.gov/unemploy/pdf/uilawcompar/2023/nonmonetary.pdf
+- First-level appeal deadlines 7 to 30 days; CA, IL, NY 30; OH, PA 21; FL 20; GA 15; TX 14: https://oui.doleta.gov/unemploy/pdf/uilawcompar/2023/appeals.pdf
+- Weekly or biweekly certification reporting work search, earnings and availability: https://www.dol.gov/agencies/eta/ui-modernization/initial-application/weekly-certification
+- California misconduct (inefficiency, inability, isolated ordinary negligence and good-faith errors aren't misconduct; burden on employer or EDD): https://edd.ca.gov/en/UIBDG/Misconduct_MC_5
+- California UI appeal: 30 days; keep certifying while appeal is pending; ALJ: https://edd.ca.gov/en/unemployment/appeals/
+- New York severance rule (30-day rule; at or above max benefit rate; file anyway): https://dol.ny.gov/unemployment/dismissalseverance-pay-and-pensions
+- UI taxable, Form 1099-G: https://www.irs.gov/taxtopics/tc418 ; W-4V 10% withholding, given to the payer: https://www.irs.gov/pub/irs-pdf/fw4v.pdf
+- State labor offices list and WHD 1-866-487-9243: https://www.dol.gov/agencies/whd/state/contacts
+- EEOC 1-800-669-4000 and Public Portal: https://www.eeoc.gov/filing-charge-discrimination ; FEPAs and dual filing: https://www.eeoc.gov/fair-employment-practices-agencies-fepas-and-dual-filing
+- EEOC about 270,000 inquiries a year leading to about 90,000 new charges (FY2025 AFR): https://www.eeoc.gov/fiscal-year-2025-agency-financial-report
+- DOJ IER: citizenship/national origin in hiring, firing, recruitment; 180 days; 1-800-255-7688: https://www.justice.gov/crt/filing-an-IER-Charge
+- OSHA: 22 state plans covering private and public workers (21 states plus Puerto Rico); 7 public-only (CT, IL, ME, MA, NJ, NY, VI): https://www.osha.gov/stateplans
+- State workers' comp officials directory: https://www.dol.gov/agencies/owcp/wc
+- NYC DCWP enforces Protected Time Off, Fair Workweek, delivery worker pay; file at nyc.gov/workers or 311; confidentiality; no immigration-status questions: https://www.nyc.gov/site/dca/workers/workersrights/know-your-worker-rights.page
+
+Not verified or carried over (check before freeze):
+- CareerOneStop finder: www.careeronestop.org blocks automated fetching; its content was read on the cloudfront.careeronestop.org mirror of the same path. Confirm the www URL resolves.
+- DOL's newest UI law comparison is the 2023 edition (statelaws.asp lists no newer one); the chapter dates every count and state example "in DOL's 2023 comparison". Waiting-week list and appeal days may have changed since; recheck against each state.
+- Carried over from earlier files, not reopened here: OSHA 800-321-6742 and the 30-day whistleblower deadline and name-withheld option (05-v-b); WHD complaint confidentiality and the Massachusetts AG Fair Labor Hotline (03-iii-b); Montana good-cause rule and one-year limit, WARN 60 days (01-i-a); Minnesota "inability or incapacity" (02-ii-b); National Human Trafficking Hotline wording (03-iii-b).
+- Left out as unverified: a national count of states requiring final pay by the next payday, the 1941 Wisconsin case name, which states require employers to hand out unemployment notices at separation, and an end date for the pandemic gig-worker program.
