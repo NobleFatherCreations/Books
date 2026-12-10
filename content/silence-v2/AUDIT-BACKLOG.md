@@ -90,3 +90,8 @@
 - [ ] Census custody figure uses the 2018 report (2022 PDF failed); recheck.
 - [ ] parental-alienation-honestly needs the AUDIT 6 hand read (with the-numbers-honestly, false-allegations-honestly, the-honest-complication).
 - [ ] custody-as-a-father is 2,316 words, above the usual range; check at review whether it should trim.
+
+## From 10-x (2026-12-10)
+- [ ] Kjærvik and Bushman (venting meta-analysis) figures come from Ohio State's news release; confirm on the journal abstract.
+- [ ] SAMHSA National Helpline page dated June 2023 (24/7, referrals only); recheck at freeze.
+- [ ] Crisis Text Line not used (not in the §5 table); decide whether to add a verified line.

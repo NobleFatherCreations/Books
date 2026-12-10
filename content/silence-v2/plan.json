@@ -1493,8 +1493,14 @@
    "title": "Anger: where to put it",
    "minutes": 6,
    "keyword": "angry at abusive ex",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "anger after an abusive relationship",
+    "how to let go of anger at my ex",
+    "does venting anger help"
+   ],
+   "decoder": [
+    "moral-outrage-as-weapon"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1505,8 +1511,14 @@
    "title": "Drinking, numbing and the 3am thoughts",
    "minutes": 6,
    "keyword": "drinking after abusive relationship",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "drinking too much after divorce",
+    "waking up at 3am after drinking",
+    "SAMHSA helpline for alcohol"
+   ],
+   "decoder": [
+    "sleep-deprivation"
+   ],
    "heavy": true,
    "new": true
   },
@@ -1517,8 +1529,14 @@
    "title": "Your body afterwards",
    "minutes": 7,
    "keyword": "always on edge after abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "hypervigilance after abusive relationship",
+    "jumpy and can't sleep after a breakup",
+    "PTSD symptoms in men after abuse"
+   ],
+   "decoder": [
+    "fear-installation"
+   ],
    "heavy": false
   },
   {
@@ -1528,8 +1546,14 @@
    "title": "The friends you lost",
    "minutes": 7,
    "keyword": "making friends after an abusive relationship",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "no friends after divorce man",
+    "how to make friends as an adult man",
+    "reconnecting with old friends after divorce"
+   ],
+   "decoder": [
+    "isolation"
+   ],
    "heavy": false
   },
   {
@@ -1539,8 +1563,17 @@
    "title": "Dating again",
    "minutes": 6,
    "keyword": "dating after an abusive marriage",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "dating after narcissistic abuse man",
+    "red flags vs trauma triggers dating",
+    "when to tell a new partner about abuse",
+    "gay dating after an abusive relationship"
+   ],
+   "decoder": [
+    "love-bombing",
+    "idealize-devalue-discard-cycle",
+    "premature-trust-extraction"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1551,8 +1584,14 @@
    "title": "What you can still have",
    "minutes": 7,
    "keyword": "life after an abusive relationship",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "does it get better after abuse",
+    "healing after an abusive marriage man",
+    "life after divorce from an abusive wife"
+   ],
+   "decoder": [
+    "minimization"
+   ],
    "heavy": false
   },
   {

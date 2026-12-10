@@ -181,3 +181,16 @@ Writers append each named idea, its originator and year, with the source. These 
 - Consistency (for a child between two homes): defined in the book's own words from AAP advice; not a coinage. Chapter: being-a-father-from-here (home).
 - Involvement log: linked to its home (if-there-are-children), not re-defined.
 - Decoder page names used as labels only: Children as Leverage, Legal Abuse, Triangulation, Loyalty Binds, Parentification. Parentification is credited on its Decoder page to Boszormenyi-Nagy and Spark (1973); the chapter uses it only as the Decoder's name.
+
+## 10-x
+
+- Fight-or-flight response: credited to physiologist Walter B. Cannon's description of the body's emergency response, *Bodily Changes in Pain, Hunger, Fear and Rage* (1915), via Brown and Fee (2002) and Britannica; NIMH's wording used. Not credited as first use of the exact phrase. Chapter: your-body-afterwards. https://pmc.ncbi.nlm.nih.gov/articles/PMC1447286/
+- Hypervigilance: clinical descriptive term, defined in the book's own words (home your-body-afterwards), with the VA's "feeling on edge or keyed up (also called hyperarousal)". Not a coinage. https://www.ptsd.va.gov/understand/what/ptsd_basics.asp
+- Safety planning intervention: Barbara Stanley and Gregory K. Brown, Cognitive and Behavioral Practice 19:256-264 (2012); SAMHSA's six-step version on 988lifeline.org. Chapter: drinking-numbing-and-the-3am-thoughts. https://www.rcpsych.ac.uk/docs/default-source/improving-care/nccmh/suicide-prevention/monthly-clinic/safety-planning-intervention_stanley_brown-2012.pdf
+- Catharsis (venting) versus arousal-reducing activities (not a coinage; research finding): Sophie L. Kjærvik and Brad J. Bushman, Clinical Psychology Review (2024). Chapter: anger-where-to-put-it. https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/
+- Heavy drinking (men): NIAAA definition, quoted. Chapter: drinking-numbing-and-the-3am-thoughts. https://www.niaaa.nih.gov/alcohols-effects-health/alcohol-drinking-patterns
+- Cognitive Processing Therapy, Prolonged Exposure, EMDR, CBT, CBT-I: treatment names used as the VA uses them; not credited as coinages. Chapters: your-body-afterwards, anger-where-to-put-it. https://www.ptsd.va.gov/understand/what/ptsd_basics.asp
+- Hours to make a friend (not a coinage; research finding): Jeffrey A. Hall, J Social and Personal Relationships (2018 online). Chapter: the-friends-you-lost. https://journals.sagepub.com/doi/10.1177/0265407518761225
+- Numbing; red flag versus old alarm; getting better: the book's own plain terms, defined in its own words (homes: drinking-numbing-and-the-3am-thoughts, dating-again, what-you-can-still-have); not coinages.
+- Masculine norms and help seeking (SI4): Addis and Mahalik (2003), linked to its home (shame-specifically); cited again in your-body-afterwards.
+- Decoder page names used as labels only: Moral Outrage as Weapon, Sleep Deprivation, Fear Installation, Isolation, Love Bombing, Idealize-Devalue-Discard Cycle, Premature Trust Extraction, Minimization.
