@@ -258,7 +258,11 @@
    "title": "Passion as a wage discount",
    "minutes": 7,
    "keyword": "passion exploitation at work",
-   "keywords2": [],
+   "keywords2": [
+    "do what you love exploitation",
+    "nonprofit underpaid staff",
+    "teacher pay penalty"
+   ],
    "decoder": [],
    "heavy": false
   },
@@ -269,7 +273,11 @@
    "title": "A bad job versus a coercive one",
    "minutes": 8,
    "keyword": "bad job or toxic workplace",
-   "keywords2": [],
+   "keywords2": [
+    "bad boss vs toxic boss",
+    "signs of a toxic workplace",
+    "is my job toxic"
+   ],
    "decoder": [
     "manufactured-urgency",
     "performance-framework-manipulation"
@@ -283,7 +291,11 @@
    "title": "Toxic or illegal?",
    "minutes": 6,
    "keyword": "is a toxic work environment illegal",
-   "keywords2": [],
+   "keywords2": [
+    "hostile work environment definition",
+    "is workplace bullying illegal",
+    "what makes a work environment hostile"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
@@ -295,7 +307,11 @@
    "title": "Why it’s so hard to leave",
    "minutes": 6,
    "keyword": "why can't I quit my toxic job",
-   "keywords2": [],
+   "keywords2": [
+    "job lock health insurance",
+    "afraid to quit my job",
+    "can I get unemployment if I quit"
+   ],
    "decoder": [
     "route-the-sunk-cost-prison"
    ],

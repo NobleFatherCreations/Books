@@ -37,7 +37,7 @@ The exact shape varies by chapter (open with a scene, a question, a myth, or a t
    - `title:` keep the title given in the file.
    - `question:` the question a real person types into search, in their words.
    - `seo:` a page title of 60 characters or fewer that holds the plan keyword.
-   - `short:` 40-60 words (the audit allows 35-70) that answer the question plainly, read well quoted alone (search snippets and AI assistants lift this), and contain the plan keyword exactly.
+   - `short:` 40-60 words (the audit allows 35-70) that answer the question plainly, read well quoted alone (search snippets and AI assistants lift this), and contain every content word of the plan keyword (any order and natural phrasing; the exact phrase isn't required).
 2. **`::: summary`** is the first thing in the body (stress narrows attention). Heading `## The two-minute version`, then 3 to 5 short lines: the answer, then the one thing to do. Bullets are fine here.
 3. **Question headings** in the reader's words ("Can they fire me for this?", "What do I say to HR?"), one idea per section, paragraphs under 60 words (90 is a hard fail).
 4. **A definition home** for the chapter's main concept: one plain, quotable 40-60 word definition straight under a question heading ("What is a performance improvement plan?").
@@ -61,7 +61,7 @@ Other blocks you may use: `::: sheet` (a printable list: documentation log, agen
 
 ## 4. Law and facts (hard rules)
 
-1. **US only, and every legal line names its place**: "federal law", "under the FLSA", "in most states", "in California". If a rule depends on the state and you can't list them, say so and send the reader to [Where to check](ch:where-to-check). The audit fails any legal sentence with no place.
+1. **US only, and every legal line names its place**: "federal law", "under the FLSA", "in most states", "in California". Naming the place once in a section (its heading or first lines) covers the rest of that section; don't repeat "under federal law" in every sentence. If a rule depends on the state and you can't list them, say so and send the reader to [Where to check](ch:where-to-check). The audit fails any legal sentence with no place.
 2. **Verify every legal claim and every number on the official source today**, with WebSearch and WebFetch. Note the thresholds (employee counts, days, dollar amounts) exactly as the source gives them. Rules that changed in 2023-2025 (non-competes and the FTC rule, NLRB decisions, the overtime salary threshold, the contractor test, captive-audience meetings, severance confidentiality) must say "as of December 2026" or equivalent and come from the current official page.
 3. **Never invent** a fact, statistic, case, quote, study, hotline or URL. If you can't verify something, leave it out, or say plainly that it varies, and add a line to `content/atwill-v2/FACTS-TO-CHECK.md` (append under a heading with your file name).
 4. **Not legal advice**: say "this is general information" once where it matters (Part V), not in every chapter; point to free help (ch:legal-advice-with-no-money) where a reader needs a lawyer.

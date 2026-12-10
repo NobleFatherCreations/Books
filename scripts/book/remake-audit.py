@@ -76,8 +76,11 @@ def check(slug, meta, body, plan, cfg, slugs, last_slug):
     if meta.get("short") and not 35 <= sw <= 70:
         F.append(f"short is {sw} words (35-70)")
     kw = c.get("keyword", "")
-    if kw and kw.lower().replace("’", "'") not in meta.get("short", "").lower().replace("’", "'"):
-        F.append(f"short lacks keyword '{kw}'")
+    stop = {"a", "an", "the", "of", "to", "in", "at", "my", "is", "for", "on", "and", "or", "i", "if", "can", "what", "how", "do", "does", "your", "you", "was", "be"}
+    sh = re.findall(r"[a-z0-9]+", meta.get("short", "").lower().replace("’", "'").replace("'", ""))
+    need = [w for w in re.findall(r"[a-z0-9]+", kw.lower().replace("'", "")) if w not in stop]
+    if kw and not all(any(x == w or x.startswith(w) or w.startswith(x) and len(x) > 3 for x in sh) for w in need):
+        F.append(f"short lacks the words of keyword '{kw}'")   # every content word of the keyword, any order (pilot feedback: exact phrases read stiffly)
     fences = re.findall(r"^:::(.*)$", body, re.M)
     kinds = [f.strip().split(" ")[0] for f in fences if f.strip()]
     if len([f for f in fences if f.strip()]) != len([f for f in fences if not f.strip()]):
@@ -110,13 +113,25 @@ def check(slug, meta, body, plan, cfg, slugs, last_slug):
     mb = main_body(body)
     bl = blocks(mb)
     legal, place = re.compile(cfg.get("legal_regex", LEGAL_DEFAULT), re.I), re.compile(cfg.get("place_regex", PLACE_DEFAULT))
-    for kind, t in bl:
+    sec_place, cur = {}, 0   # a legal line passes if its own H2 section names the place (writers' feedback: no "under federal law" in every sentence)
+    for i, (kind, t) in enumerate(bl):
+        if kind == "heading" and t.startswith("## "):
+            cur = i
+        sec_place.setdefault(cur, False)
+        if place.search(t):
+            sec_place[cur] = True
+    secs, cur = [], 0
+    for i, (kind, t) in enumerate(bl):
+        if kind == "heading" and t.startswith("## "):
+            cur = i
+        secs.append(cur)
+    for i, (kind, t) in enumerate(bl):
         n = len(words(t))
         if kind == "para" and n > 90:
             F.append(f"paragraph of {n} words")
         elif kind == "para" and n > 60:
             W.append(f"paragraph of {n} words")
-        if kind in ("para", "label", "list") and legal.search(t) and not place.search(t):
+        if kind in ("para", "label", "list") and legal.search(t) and not place.search(t) and not sec_place.get(secs[i]):
             F.append("legal claim with no place: " + re.sub(r"\s+", " ", plain(t))[:110])
     g = grade("\n".join(t for k, t in bl if k != "heading"))
     gmax = cfg["grade_max"].get(c["part"], cfg["grade_max"]["default"])
