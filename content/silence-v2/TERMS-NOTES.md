@@ -91,3 +91,14 @@ Writers append each named idea, its originator and year, with the source. These 
 - VAWA housing protections, covered housing program, lease bifurcation, emergency transfer, self-certification: statutory and HUD terms (34 U.S.C. 12491; 24 CFR 5.2005; HUD forms 5380, 5382, 5383); not coinages. Chapter: money-and-housing (home). https://www.hud.gov/VAWA
 - Address confidentiality program: state program term as the Hotline uses it; not a coinage. Chapters: your-safety-plan, money-and-housing.
 - Decoder page names used as labels only: Location Tracking, Harm to Pets or Property, Intimidation, Gaslighting, Forged Screenshots / Edited Evidence, Financial Dependence by Design, Document Confiscation.
+
+## 05-v-a
+
+- Primary aggressor, primary physical aggressor, predominant aggressor: statutory terms, not coinages; used as each state uses them (Wisconsin "predominant aggressor", Wis. Stat. 968.075(1)(e); New York and Iowa "primary physical aggressor", CPL 140.10(4)(c), Iowa Code 236.12(3)). Home: the-reversal (defined there). https://docs.legis.wisconsin.gov/statutes/statutes/968/075 ; https://www.nysenate.gov/legislation/laws/CPL/140.10 ; https://www.legis.iowa.gov/docs/code/236.12.pdf
+- Mandatory, preferred and discretionary arrest; dual arrest: research and statutory terms as described in Hirschel et al. (2007), NIJ NCJ 218355. Home: the-reversal. https://www.ojp.gov/pdffiles1/nij/grants/218355.pdf
+- No-contact order: legal term, defined in plain words; home if-you-were-the-one-arrested (Seattle Municipal Court FAQ). https://seattle.gov/courts/programs-and-services/specialized-courts/domestic-violence-intervention-project/dv-no-contact-order-faqs-
+- Protective order (umbrella term), with restraining order (California) and order of protection (New York) as state names; home protective-orders-for-men. Criminal case versus civil protective-order case: home the-legal-picture-honestly.
+- Full faith and credit (18 U.S.C. 2265): federal statutory term. Chapters: the-legal-picture-honestly, protective-orders-for-men.
+- DARVO: linked to its home (being-provoked-into-being-the-bad-one, Freyd 1997); not re-credited here. Chapter: the-reversal.
+- Batterer intervention program: program name used by NIJ; not a coinage. Chapter: if-you-were-the-one-arrested.
+- Decoder page names used as labels only: Legal Abuse, Legal / Administrative Threats, DARVO, False Reports.

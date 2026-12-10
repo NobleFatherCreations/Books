@@ -36,3 +36,11 @@
 - [ ] VAWA housing: the statement that protections aren't limited to women rests on HUD Notice H 2017-05; confirm it's in force (or cite the VAWA statute's gender-neutral language, 34 U.S.C. 12491).
 - [ ] Recording law: only Florida, Massachusetts and Washington named (verified); California and Pennsylvania sites unreachable.
 - [ ] Benefits (TANF, SNAP) left to 211 and Hotline advocates; consider one verified line at the audit pass.
+
+## From 05-v-a (2026-12-10)
+- [ ] "Men can file in every state" (outline) not verified for all 50; chapter quotes WomensLaw and names only states read. Keep it that way or verify.
+- [ ] Wisconsin 968.075 read from a stored copy missing some subsections; text says "among other factors". Confirm on docs.legis.wisconsin.gov.
+- [ ] California arrest law, Washington, Wisconsin 813.12, Oregon (only a mirror) not stated; consider adding once the legislature sites are reachable.
+- [ ] No count of mandatory-arrest or primary-aggressor states stated; fine unless a sourced count is found.
+- [ ] USCIS U visa page unreachable; any U visa line needs checking against uscis.gov.
+- [ ] Same-sex dual-arrest percentages left out (denominator unclear).

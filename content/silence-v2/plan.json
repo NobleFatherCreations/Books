@@ -838,8 +838,14 @@
    "title": "The legal picture, honestly",
    "minutes": 8,
    "keyword": "male domestic violence victim rights",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "domestic violence laws in my state",
+    "can men get protective orders",
+    "rights of male domestic abuse victims"
+   ],
+   "decoder": [
+    "legal-abuse"
+   ],
    "heavy": false
   },
   {
@@ -849,8 +855,14 @@
    "title": "The police call",
    "minutes": 9,
    "keyword": "call the police on my wife",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "should I call the police on my abusive wife",
+    "what happens when you call police for domestic violence",
+    "calling 911 on my husband"
+   ],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
    "heavy": true
   },
   {
@@ -860,8 +872,15 @@
    "title": "If you call and end up investigated",
    "minutes": 9,
    "keyword": "arrested after calling police domestic violence",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "will I get arrested if I call the police on my wife",
+    "primary aggressor law",
+    "dual arrest domestic violence"
+   ],
+   "decoder": [
+    "darvo",
+    "false-reports"
+   ],
    "heavy": true
   },
   {
@@ -871,8 +890,14 @@
    "title": "If you were the one arrested",
    "minutes": 6,
    "keyword": "arrested for domestic violence what happens next",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "arrested for domestic violence first time",
+    "no contact order domestic violence",
+    "domestic violence charge public defender"
+   ],
+   "decoder": [
+    "false-reports"
+   ],
    "heavy": true,
    "new": true
   },
@@ -883,8 +908,14 @@
    "title": "Protective orders for men",
    "minutes": 6,
    "keyword": "can a man get a restraining order against his wife",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can a man get a restraining order against a woman",
+    "how to get a protective order",
+    "order of protection against husband"
+   ],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
    "heavy": true,
    "new": true
   },
