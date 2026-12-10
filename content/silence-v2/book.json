@@ -150,5 +150,10 @@
     "except": []
    }
   ]
+ },
+ "build": {
+  "skin": "design/silence-v1/skin.py",
+  "version": "v5",
+  "out": "library/_undeployed/silence-v5"
  }
 }

@@ -173,6 +173,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Licence: v6.1 carries CC BY-NC-ND 4.0 on all 101 pages (footer link already has rel="license"). The Dec 6 Reach, Review and Funding Plan recommends CC BY-NC-SA 4.0 so schools and OER libraries can adapt it. Owner decides before the v6.1 deploy; asked 8 Dec.
 
 ### The Silence
+- [ ] 2026-12-10 v5 remake (content/silence-v2, design/silence-v1): engine writes one theme-color, so dark-mode phones get a light status bar; add a dark theme-color meta (media query) in the engine for all remakes.
 - Live check 8 Dec: DRIFT 48/48; Netlify 2026-11-21 `6b020540d5`; cover = live = 2026-11-21 1269ada6e "Book pages: new covers, full seal menu everywhere, no-analytics line r" — 1 later commit(s) on HEAD changed it
 - [ ] Credits: "coercive control" without Evan Stark [credit audit].
 - [ ] Live says 310 tactics [REDEPLOY]. Meta description repeats tagline.

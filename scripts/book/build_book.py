@@ -110,13 +110,20 @@ def loc_line(c):
     if c["part"] == "tools":
         return f'<a href="{BASE}#toolbox">Toolbox</a>'
     p = PARTS[c["part"]]
-    return f'<a href="{BASE}#part-{c["part"]}">Part {ROMAN[c["part"]]}: {html.escape(p["title"])}</a>, chapter {c["n"]} of {len(p["chapters"])}'
+    k = p["chapters"].index(c["slug"]) + 1   # position within the part (plans that number chapters across the whole book still read right)
+    head = f'{part_label(c["part"])}: {html.escape(p["title"])}' if c["part"] in ROMAN else html.escape(p["title"])
+    return f'<a href="{BASE}#part-{c["part"]}">{head}</a>, chapter {k} of {len(p["chapters"])}'
+
+
+def part_label(pid):
+    """'Part IV', or just the part's title for an unnumbered part such as a remake's "back" (back of the book)."""
+    return f"Part {ROMAN[pid]}" if pid in ROMAN else "Back of the book"
 
 
 def crumbs(c, url):
     trail = [("Noble Father Creations", S.DOMAIN + "/"), (K.BOOK["title"], URL)]
     if c["part"] not in ("start", "tools"):
-        trail.append((f"Part {ROMAN[c['part']]}: {PARTS[c['part']]['title']}", f"{URL}#part-{c['part']}"))
+        trail.append((f"{part_label(c['part'])}: {PARTS[c['part']]['title']}" if c['part'] in ROMAN else PARTS[c['part']]['title'], f"{URL}#part-{c['part']}"))
     trail.append((c["title"], url))
     return S.crumbs_ld(trail)
 
@@ -211,7 +218,7 @@ def contents_list():
     out = ['<ol class="path">']
     for pid in [p["id"] for p in PLAN["parts"] if p["id"] not in ("start", "tools")]:
         p = PARTS[pid]
-        out.append(f'<li id="part-{pid}" style="--pa:{K.part_accent(pid)}"><h3 id="ph-{pid}"><small>PART {ROMAN[pid]}</small>{html.escape(p["title"])}</h3><ol>')
+        out.append(f'<li id="part-{pid}" style="--pa:{K.part_accent(pid)}"><h3 id="ph-{pid}"><small>{"PART " + ROMAN[pid] if pid in ROMAN else ""}</small>{html.escape(p["title"])}</h3><ol>')
         for s in p["chapters"]:
             c = CH[s]
             out.append(f'<li><a href="{BASE}/{s}"><b>{html.escape(c["title"])}</b><span>{html.escape(smart(META[s]["question"]))}</span></a></li>')
