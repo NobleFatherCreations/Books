@@ -38,10 +38,25 @@ step "1b reports (not a gate)"; for r in readability meso taxonomy; do python3 s
 step "2 build";      python3 scripts/book/build_book.py "$SLUG"
 # (no nf-catalogue-sweep here: it rewrites every book's files; the seal-menu stage below checks this book's menu)
 step "3 beacon";     python3 scripts/visit-counter.py --all | tail -1   # --all skips redirect stubs
-step "4 SEO";        python3 scripts/seo/verify_seo.py "$SLUG" | tail -2
+step "4 SEO"
+BUILD_OUT="$(cfg out)"
+if [[ -n "$BUILD_OUT" ]]; then   # a remake builds to its own folder (book.json build.out): check that build, not the live copy
+  python3 -c "
+import sys,pathlib; sys.path.insert(0,'scripts/seo'); import verify_seo as v
+p,s=v.check_book('$SLUG', pathlib.Path('$BUILD_OUT').resolve())
+print(f'== $SLUG ($BUILD_OUT): {len(s)} pages'); [print('  x',x) for x in p]; print('  all findability checks pass' if not p else ''); sys.exit(1 if p else 0)"
+else python3 scripts/seo/verify_seo.py "$SLUG" | tail -2; fi
 python3 scripts/decoder-relink.py --check || { echo "book links point at old Decoder addresses: run python3 scripts/decoder-relink.py"; exit 1; }
 step "5 seal menu";  python3 scripts/audit-seal-nav.py | tail -2
-step "6 credits";    python3 scripts/credit-scan.py --book "$SLUG" --gate | tail -2
+step "6 credits"
+if [[ -n "$BUILD_OUT" ]]; then   # remake: scan the source chapters (credit-scan's own globs point at the live copy)
+  python3 -c "
+import importlib.util,sys,io,contextlib
+spec=importlib.util.spec_from_file_location('cs','scripts/credit-scan.py'); cs=importlib.util.module_from_spec(spec); sys.argv=['x']; spec.loader.exec_module(cs)
+with contextlib.redirect_stdout(io.StringIO()): r=cs.scan([('$SLUG','$SLUG',['$SRC/[0-9][0-9]-*.md'])])['$SLUG']
+bad=[k.split('|')[0] for k,x in r['terms'].items() if x['tier']=='A' and x['status']=='UNCREDITED']
+print('credit gate (source chapters):', 'FAILED: '+', '.join(bad) if bad else 'passed'); sys.exit(1 if bad else 0)"
+else python3 scripts/credit-scan.py --book "$SLUG" --gate | tail -2; fi
 [[ $FAST == 1 ]] && { echo; echo "fast run complete (browser checks skipped)"; exit 0; }
 
 step "7 browser checks"
