@@ -69,5 +69,10 @@
       "if work has you thinking about not being here, call or text 988 (the 988 suicide & crisis lifeline)"
     ]
   },
-  "label": "Made up. You've worked with them."
+  "label": "Made up. You've worked with them.",
+  "build": {
+    "skin": "design/atwill-v1/skin.py",
+    "version": "v5",
+    "out": "library/_undeployed/atwill-v5"
+  }
 }

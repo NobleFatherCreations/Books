@@ -48,6 +48,9 @@
   "46": "what-this-book-might-have-wrong",
   "47": "what-changes-at-scale"
  },
- "card": "field-card",
- "limits": "limits"
+ "routes": {
+  "card": "documentation-starting-today",
+  "limits": "what-this-book-might-have-wrong"
+ },
+ "_note": "v4 hash routes #/card (the field card, now the documentation chapter's sheet) and #/limits; restructured 10 Dec 2026 for build_book.py"
 }

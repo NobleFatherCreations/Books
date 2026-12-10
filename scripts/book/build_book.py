@@ -295,12 +295,19 @@ def redirect_html(to):
 def main(argv):
     global HOUSE
     args = [a for a in argv if not a.startswith("--")]
-    assert args, "usage: build_book.py <slug> [--og]"
+    assert args, "usage: build_book.py <slug> [--og] [--preview]"
     setup(args[0])
     chs = SH.parse(SRC)
     missing = [s for s in ORDER if s not in chs]
     assert not missing, f"unwritten pages: {missing}"
+    thin = [s for s in ORDER if not all(chs[s]["meta"].get(k) for k in ("seo", "question", "short"))]
+    if thin and "--preview" not in argv:
+        raise SystemExit(f"pages missing seo/question/short: {thin[:8]}{' ...' if len(thin) > 8 else ''} (use --preview to build a draft anyway)")
     for s in ORDER:
+        if "--preview" in argv:   # a draft build while chapters are still being written: never deploy one
+            m = chs[s]["meta"]
+            m.setdefault("seo", CH[s]["title"]); m.setdefault("question", ""); m.setdefault("short", CH[s]["title"])
+            CH[s].setdefault("keywords2", [])
         META[s] = chs[s]["meta"]; META_BODY[s] = chs[s]["body"]
     HOUSE = SH.house(SLUG)
     keep = {"index.html", "contents.html", "search.html", "all.html", "AUDIT.md", "DESIGN-STATE.md", "qa.js"} | set(getattr(K, "KEEP", ()))
