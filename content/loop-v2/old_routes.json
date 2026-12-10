@@ -48,6 +48,9 @@
   "46": "helping-someone-else",
   "47": "what-actually-works-and-what-is-coming"
  },
- "card": "field-card",
- "limits": "limits"
+ "routes": {
+  "card": "where-are-you-right-now",
+  "limits": "what-this-book-might-be-wrong-about"
+ },
+ "_note": "v4 hash routes #/card and #/limits; restructured 10 Dec 2026 for build_book.py"
 }

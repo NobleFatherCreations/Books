@@ -1,12 +1,23 @@
 {
  "parts": [
   {
+   "id": "start",
+   "title": "Start here",
+   "blurb": "Find what brought you here, get help fast if someone is in danger, and see how this book works (it tracks nothing).",
+   "chapters": [
+    "where-are-you-right-now",
+    "if-its-happening-right-now",
+    "how-to-use-this-book"
+   ]
+  },
+  {
    "id": "i",
    "title": "The machine that has no motive",
-   "blurb": "Why this is different in kind from every other manipulation in this library — and why there is no villain to confront.",
+   "blurb": "How ranking and recommendation systems work, plainly: a machine with a target and no motive.",
    "chapters": [
     "you-are-reading-this-on-it",
     "nobody-designed-this",
+    "how-a-feed-decides",
     "the-asymmetry",
     "what-it-optimises-for",
     "the-eight-stages-ported"
@@ -15,26 +26,28 @@
   {
    "id": "ii",
    "title": "The mechanics",
-   "blurb": "The specific machinery, named. Everything here was tested against millions of people and kept because it won.",
+   "blurb": "Infinite scroll, autoplay, notifications, streaks, likes and variable rewards: the mechanics, one by one.",
    "chapters": [
     "variable-reward",
     "the-removal-of-stopping-cues",
     "the-interrupt",
-    "dark-patterns-the-interface-as-adversary",
     "manufactured-obligation",
     "the-numbers",
     "outrage-as-fuel",
-    "ranking-is-an-argument"
+    "ranking-is-an-argument",
+    "dark-patterns-the-interface-as-adversary",
+    "subscription-traps-and-click-to-cancel"
    ]
   },
   {
    "id": "iii",
    "title": "The economy",
-   "blurb": "Who pays, who is paid, and what is actually being sold. Follow the money and the design decisions stop being mysterious.",
+   "blurb": "Ad auctions, data brokers, tracking and profiles: the economy that pays for the loop.",
    "chapters": [
     "you-are-not-the-customer",
     "the-auction-in-two-hundred-milliseconds",
     "what-it-knows-and-what-it-infers",
+    "data-brokers",
     "the-consent-that-isnt",
     "the-desperation-premium",
     "where-the-money-actually-goes"
@@ -43,49 +56,80 @@
   {
    "id": "iv",
    "title": "The machine in other rooms",
-   "blurb": "This is not a social-media problem. The same machinery schedules your shifts, prices your groceries, and ranks your dates.",
+   "blurb": "The same machinery in shopping, betting, dating, news and work.",
    "chapters": [
     "algorithmic-management",
     "the-gambling-convergence",
-    "optimised-against-your-success",
+    "sports-betting-in-your-pocket",
+    "prediction-markets-and-sweepstakes-casinos",
     "the-manufactured-want",
-    "politics-honestly"
+    "buy-now-pay-later",
+    "optimised-against-your-success"
    ]
   },
   {
    "id": "v",
    "title": "What it does to belief",
-   "blurb": "Manufactured agreement, the pipeline, the collapse of evidence — and an honest account of where the research is contested.",
+   "blurb": "Feeds, belief, misinformation and the pipeline: what the evidence does and doesn't show.",
    "chapters": [
     "manufactured-consensus",
     "the-bubble-honestly",
+    "politics-honestly",
     "the-pipeline",
     "nothing-is-true",
-    "synthetic-evidence"
+    "synthetic-evidence",
+    "checking-before-you-share"
    ]
   },
   {
    "id": "vi",
-   "title": "What it does to you",
-   "blurb": "Comparison at industrial scale, the performed self, the loss of unwatched life, and machines built to be exactly what you want.",
+   "title": "The new loop: ai chatbots and feeds",
+   "blurb": "Chatbots that agree with you, companion apps and AI-made feeds: the new loop.",
    "chapters": [
-    "engineered-inadequacy",
-    "the-performed-self",
-    "the-loss-of-unobserved-life",
-    "attention-debt",
-    "parasocial-capture",
     "synthetic-intimacy",
-    "preference-created"
+    "the-chatbot-that-agrees-with-you",
+    "the-chatbot-at-2am",
+    "the-feed-that-writes-itself"
    ]
   },
   {
    "id": "vii",
+   "title": "What it does to you",
+   "blurb": "Attention, sleep, mood and time: what the loop does to you, without the panic.",
+   "chapters": [
+    "engineered-inadequacy",
+    "self-harm-content-and-the-feed",
+    "the-performed-self",
+    "the-loss-of-unobserved-life",
+    "attention-debt",
+    "is-it-addiction",
+    "parasocial-capture",
+    "preference-created"
+   ]
+  },
+  {
+   "id": "viii",
+   "title": "Kids and teens",
+   "blurb": "Kids and teens: the research, phones, apps, controls and the law.",
+   "chapters": [
+    "what-the-research-shows-about-teens",
+    "a-first-phone",
+    "is-this-app-safe-for-my-kid",
+    "parental-controls-that-help",
+    "a-family-tech-agreement",
+    "kids-online-and-the-law",
+    "sextortion-and-image-threats"
+   ]
+  },
+  {
+   "id": "ix",
    "title": "The counter",
-   "blurb": "What actually works, starting from the admission that you cannot out-willpower an optimiser.",
+   "blurb": "Settings, friction, phone setup, family agreements and collective levers: the counter.",
    "chapters": [
     "what-good-design-looks-like",
     "why-just-delete-it-fails",
     "changing-the-optimisation-target",
+    "your-phone-set-up-on-purpose",
     "friction-deliberately",
     "withdrawal-honestly",
     "rebuilding-attention-and-appetite",
@@ -93,204 +137,246 @@
    ]
   },
   {
-   "id": "viii",
+   "id": "x",
+   "title": "Your data, back",
+   "blurb": "Privacy requests, opt-outs, data brokers and complaints: taking your data back.",
+   "chapters": [
+    "privacy-rights-requests",
+    "getting-off-data-broker-lists",
+    "complaints-that-get-read"
+   ]
+  },
+  {
+   "id": "xi",
    "title": "The ledger",
-   "blurb": "What this book might have wrong, how to help someone else, and what has to happen at a scale larger than you.",
+   "blurb": "What this machine changes at scale, and the honest look at your own part in it.",
    "chapters": [
     "the-algorithm-as-scapegoat",
-    "what-this-book-might-be-wrong-about",
     "helping-someone-else",
     "what-actually-works-and-what-is-coming"
+   ]
+  },
+  {
+   "id": "back",
+   "title": "Back of the book",
+   "blurb": "What this book might be wrong about, and the terms it uses and who coined them.",
+   "chapters": [
+    "what-this-book-might-be-wrong-about",
+    "terms-and-who-coined-them"
    ]
   }
  ],
  "chapters": [
   {
+   "slug": "where-are-you-right-now",
+   "part": "start",
+   "n": 1,
+   "title": "Where are you right now?",
+   "minutes": 6,
+   "keyword": "phone is taking over my life",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "if-its-happening-right-now",
+   "part": "start",
+   "n": 2,
+   "title": "If it's happening right now",
+   "minutes": 6,
+   "keyword": "someone threatening to post my nudes",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "how-to-use-this-book",
+   "part": "start",
+   "n": 3,
+   "title": "How to use this book",
+   "minutes": 6,
+   "keyword": "how algorithms manipulate you",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "you-are-reading-this-on-it",
    "part": "i",
-   "n": 1,
+   "n": 4,
    "title": "You are reading this on it",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "why can't I stop checking my phone",
    "keywords2": [],
-   "decoder": [
-    "isolation",
-    "hoovering-relief-bait"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "nobody-designed-this",
    "part": "i",
-   "n": 2,
+   "n": 5,
    "title": "Nobody designed this",
    "minutes": 10,
-   "keyword": "",
+   "keyword": "are apps designed to be addictive",
    "keywords2": [],
-   "decoder": [
-    "algorithmic-manipulation",
-    "hoovering-relief-bait",
-    "gaslighting"
-   ],
+   "decoder": [],
    "heavy": false
+  },
+  {
+   "slug": "how-a-feed-decides",
+   "part": "i",
+   "n": 6,
+   "title": "How a feed decides",
+   "minutes": 6,
+   "keyword": "how does the algorithm work",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "the-asymmetry",
    "part": "i",
-   "n": 3,
+   "n": 7,
    "title": "The asymmetry",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "algorithm knows me better than I know myself",
    "keywords2": [],
-   "decoder": [
-    "gaslighting",
-    "sleep-deprivation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "what-it-optimises-for",
    "part": "i",
-   "n": 4,
-   "title": "What it optimises for",
+   "n": 8,
+   "title": "What it optimizes for",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "why social media keeps you scrolling",
    "keywords2": [],
-   "decoder": [
-    "legal-administrative-threats"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-eight-stages-ported",
    "part": "i",
-   "n": 5,
+   "n": 9,
    "title": "The eight stages, ported",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "why apps get worse over time",
    "keywords2": [],
-   "decoder": [
-    "isolation",
-    "algorithmic-manipulation",
-    "dark-patterns-ai-adaptive"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "variable-reward",
    "part": "ii",
-   "n": 6,
+   "n": 10,
    "title": "Variable reward",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "variable reward social media",
    "keywords2": [],
-   "decoder": [
-    "algorithmic-manipulation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-removal-of-stopping-cues",
    "part": "ii",
-   "n": 7,
+   "n": 11,
    "title": "The removal of stopping cues",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "how to stop doomscrolling",
    "keywords2": [],
-   "decoder": [
-    "algorithmic-manipulation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-interrupt",
    "part": "ii",
-   "n": 8,
+   "n": 12,
    "title": "The interrupt",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "turn off phone notifications",
    "keywords2": [],
-   "decoder": [
-    "hoovering-relief-bait"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "dark-patterns-the-interface-as-adversary",
-   "part": "ii",
-   "n": 9,
-   "title": "Dark patterns: the interface as adversary",
-   "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "guilt-tripping",
-    "cognitive-overload",
-    "manufactured-scarcity",
-    "dark-patterns-ai-adaptive"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "manufactured-obligation",
    "part": "ii",
-   "n": 10,
+   "n": 13,
    "title": "Manufactured obligation",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "snapchat streaks",
    "keywords2": [],
-   "decoder": [
-    "intimidation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-numbers",
    "part": "ii",
-   "n": 11,
+   "n": 14,
    "title": "The numbers",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "why likes matter",
    "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "outrage-as-fuel",
    "part": "ii",
-   "n": 12,
+   "n": 15,
    "title": "Outrage as fuel",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "why is social media so negative",
    "keywords2": [],
-   "decoder": [
-    "moral-outrage-as-weapon",
-    "contempt"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "ranking-is-an-argument",
    "part": "ii",
-   "n": 13,
+   "n": 16,
    "title": "Ranking is an argument",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "are search results biased",
    "keywords2": [],
-   "decoder": [
-    "algorithmic-manipulation"
-   ],
+   "decoder": [],
    "heavy": false
+  },
+  {
+   "slug": "dark-patterns-the-interface-as-adversary",
+   "part": "ii",
+   "n": 17,
+   "title": "Dark patterns: the interface as adversary",
+   "minutes": 9,
+   "keyword": "what are dark patterns",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "subscription-traps-and-click-to-cancel",
+   "part": "ii",
+   "n": 18,
+   "title": "Subscription traps and click to cancel",
+   "minutes": 6,
+   "keyword": "can't cancel subscription",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "you-are-not-the-customer",
    "part": "iii",
-   "n": 14,
+   "n": 19,
    "title": "You are not the customer",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "if you're not paying you're the product",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -298,10 +384,10 @@
   {
    "slug": "the-auction-in-two-hundred-milliseconds",
    "part": "iii",
-   "n": 15,
+   "n": 20,
    "title": "The auction in two hundred milliseconds",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "how real-time bidding works",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -309,357 +395,601 @@
   {
    "slug": "what-it-knows-and-what-it-infers",
    "part": "iii",
-   "n": 16,
+   "n": 21,
    "title": "What it knows, and what it infers",
    "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "monitoring-surveillance",
-    "sleep-deprivation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-consent-that-isnt",
-   "part": "iii",
-   "n": 17,
-   "title": "The consent that isn’t",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "dark-patterns-ai-adaptive"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-desperation-premium",
-   "part": "iii",
-   "n": 18,
-   "title": "The desperation premium",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "intimidation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "where-the-money-actually-goes",
-   "part": "iii",
-   "n": 19,
-   "title": "Where the money actually goes",
-   "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "moral-outrage-as-weapon"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "algorithmic-management",
-   "part": "iv",
-   "n": 20,
-   "title": "Algorithmic management",
-   "minutes": 10,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "micromanagement",
-    "algorithmic-manipulation",
-    "isolation",
-    "gaslighting"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-gambling-convergence",
-   "part": "iv",
-   "n": 21,
-   "title": "The gambling convergence",
-   "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "manufactured-scarcity"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "optimised-against-your-success",
-   "part": "iv",
-   "n": 22,
-   "title": "Optimised against your success",
-   "minutes": 8,
-   "keyword": "",
+   "keyword": "is my phone listening to me",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
-   "slug": "the-manufactured-want",
-   "part": "iv",
-   "n": 23,
-   "title": "The manufactured want",
-   "minutes": 8,
-   "keyword": "",
+   "slug": "data-brokers",
+   "part": "iii",
+   "n": 22,
+   "title": "Data brokers",
+   "minutes": 6,
+   "keyword": "what do data brokers know about me",
    "keywords2": [],
-   "decoder": [
-    "manufactured-urgency",
-    "dark-patterns-ai-adaptive",
-    "algorithmic-manipulation"
-   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-consent-that-isnt",
+   "part": "iii",
+   "n": 23,
+   "title": "The consent that isn't",
+   "minutes": 8,
+   "keyword": "do I have to accept cookies",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
-   "slug": "politics-honestly",
-   "part": "iv",
+   "slug": "the-desperation-premium",
+   "part": "iii",
    "n": 24,
-   "title": "Politics, honestly",
-   "minutes": 10,
-   "keyword": "",
+   "title": "The desperation premium",
+   "minutes": 8,
+   "keyword": "personalized pricing",
    "keywords2": [],
-   "decoder": [
-    "manufactured-scarcity",
-    "algorithmic-manipulation",
-    "behavior-control"
-   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "where-the-money-actually-goes",
+   "part": "iii",
+   "n": 25,
+   "title": "Where the money actually goes",
+   "minutes": 9,
+   "keyword": "how much do creators make",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "algorithmic-management",
+   "part": "iv",
+   "n": 26,
+   "title": "Algorithmic management",
+   "minutes": 10,
+   "keyword": "can an app fire you",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-gambling-convergence",
+   "part": "iv",
+   "n": 27,
+   "title": "The gambling convergence",
+   "minutes": 9,
+   "keyword": "are loot boxes gambling",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "sports-betting-in-your-pocket",
+   "part": "iv",
+   "n": 28,
+   "title": "Sports betting in your pocket",
+   "minutes": 6,
+   "keyword": "sports betting apps designed to make you lose",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "prediction-markets-and-sweepstakes-casinos",
+   "part": "iv",
+   "n": 29,
+   "title": "Prediction markets and sweepstakes casinos",
+   "minutes": 6,
+   "keyword": "are prediction markets gambling",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-manufactured-want",
+   "part": "iv",
+   "n": 30,
+   "title": "The manufactured want",
+   "minutes": 8,
+   "keyword": "stop impulse buying online",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "buy-now-pay-later",
+   "part": "iv",
+   "n": 31,
+   "title": "Buy now, pay later",
+   "minutes": 6,
+   "keyword": "buy now pay later risks",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "optimised-against-your-success",
+   "part": "iv",
+   "n": 32,
+   "title": "Optimized against your success",
+   "minutes": 8,
+   "keyword": "are dating apps designed to keep you single",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "manufactured-consensus",
    "part": "v",
-   "n": 25,
+   "n": 33,
    "title": "Manufactured consensus",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "how to tell if an account is a bot",
    "keywords2": [],
-   "decoder": [
-    "pile-ons-brigading",
-    "algorithmic-manipulation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-bubble-honestly",
    "part": "v",
-   "n": 26,
+   "n": 34,
    "title": "The bubble, honestly",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "are filter bubbles real",
    "keywords2": [],
-   "decoder": [
-    "algorithmic-manipulation"
-   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "politics-honestly",
+   "part": "v",
+   "n": 35,
+   "title": "Politics, honestly",
+   "minutes": 10,
+   "keyword": "does social media influence elections",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-pipeline",
    "part": "v",
-   "n": 27,
+   "n": 36,
    "title": "The pipeline",
    "minutes": 10,
-   "keyword": "",
+   "keyword": "how people get radicalized online",
    "keywords2": [],
-   "decoder": [
-    "algorithmic-manipulation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "nothing-is-true",
    "part": "v",
-   "n": 28,
+   "n": 37,
    "title": "Nothing is true",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "how to know what's true online",
    "keywords2": [],
-   "decoder": [
-    "administrative-escalation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "synthetic-evidence",
    "part": "v",
-   "n": 29,
+   "n": 38,
    "title": "Synthetic evidence",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "how to tell if a video is AI",
    "keywords2": [],
-   "decoder": [
-    "forged-screenshots-edited-evidence",
-    "accountability-reset",
-    "administrative-escalation"
-   ],
+   "decoder": [],
    "heavy": false
+  },
+  {
+   "slug": "checking-before-you-share",
+   "part": "v",
+   "n": 39,
+   "title": "Checking before you share",
+   "minutes": 6,
+   "keyword": "how to tell if something online is fake",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "synthetic-intimacy",
+   "part": "vi",
+   "n": 40,
+   "title": "Synthetic intimacy",
+   "minutes": 11,
+   "keyword": "AI girlfriend healthy",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-chatbot-that-agrees-with-you",
+   "part": "vi",
+   "n": 41,
+   "title": "The chatbot that agrees with you",
+   "minutes": 6,
+   "keyword": "why does ChatGPT always agree with me",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-chatbot-at-2am",
+   "part": "vi",
+   "n": 42,
+   "title": "The chatbot at 2 a.m.",
+   "minutes": 6,
+   "keyword": "is it safe for teens to talk to AI chatbots",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "the-feed-that-writes-itself",
+   "part": "vi",
+   "n": 43,
+   "title": "The feed that writes itself",
+   "minutes": 6,
+   "keyword": "why is my feed full of AI videos",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "engineered-inadequacy",
-   "part": "vi",
-   "n": 30,
+   "part": "vii",
+   "n": 44,
    "title": "Engineered inadequacy",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "is social media bad for mental health",
    "keywords2": [],
-   "decoder": [
-    "algorithmic-manipulation",
-    "administrative-escalation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
+   "slug": "self-harm-content-and-the-feed",
+   "part": "vii",
+   "n": 45,
+   "title": "Self-harm content and the feed",
+   "minutes": 6,
+   "keyword": "self-harm videos on my teen's feed",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
    "slug": "the-performed-self",
-   "part": "vi",
-   "n": 31,
+   "part": "vii",
+   "n": 46,
    "title": "The performed self",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "care what people think online",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-loss-of-unobserved-life",
-   "part": "vi",
-   "n": 32,
+   "part": "vii",
+   "n": 47,
    "title": "The loss of unobserved life",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "should I track my teenager's location",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "attention-debt",
-   "part": "vi",
-   "n": 33,
+   "part": "vii",
+   "n": 48,
    "title": "Attention debt",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "are attention spans getting shorter",
    "keywords2": [],
-   "decoder": [
-    "hoovering-relief-bait"
-   ],
+   "decoder": [],
    "heavy": false
+  },
+  {
+   "slug": "is-it-addiction",
+   "part": "vii",
+   "n": 49,
+   "title": "Is it addiction?",
+   "minutes": 6,
+   "keyword": "is social media addictive",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "parasocial-capture",
-   "part": "vi",
-   "n": 34,
+   "part": "vii",
+   "n": 50,
    "title": "Parasocial capture",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "what is a parasocial relationship",
    "keywords2": [],
-   "decoder": [
-    "algorithmic-manipulation",
-    "isolation",
-    "guilt-tripping"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "synthetic-intimacy",
-   "part": "vi",
-   "n": 35,
-   "title": "Synthetic intimacy",
-   "minutes": 11,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation",
-    "gaslighting"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "preference-created",
-   "part": "vi",
-   "n": 36,
+   "part": "vii",
+   "n": 51,
    "title": "Preference, created",
    "minutes": 10,
-   "keyword": "",
+   "keyword": "does the algorithm change what you like",
    "keywords2": [],
-   "decoder": [
-    "isolation",
-    "algorithmic-manipulation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
+   "slug": "what-the-research-shows-about-teens",
+   "part": "viii",
+   "n": 52,
+   "title": "What the research shows about teens",
+   "minutes": 6,
+   "keyword": "is social media bad for teenagers",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "a-first-phone",
+   "part": "viii",
+   "n": 53,
+   "title": "A first phone",
+   "minutes": 6,
+   "keyword": "what age should a kid get a phone",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "is-this-app-safe-for-my-kid",
+   "part": "viii",
+   "n": 54,
+   "title": "Is this app safe for my kid?",
+   "minutes": 6,
+   "keyword": "is this app safe for kids",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "parental-controls-that-help",
+   "part": "viii",
+   "n": 55,
+   "title": "Parental controls that help",
+   "minutes": 6,
+   "keyword": "best parental controls for teens",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "a-family-tech-agreement",
+   "part": "viii",
+   "n": 56,
+   "title": "A family tech agreement",
+   "minutes": 6,
+   "keyword": "family phone contract",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "kids-online-and-the-law",
+   "part": "viii",
+   "n": 57,
+   "title": "Kids online and the law",
+   "minutes": 6,
+   "keyword": "social media law kids under 13",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "sextortion-and-image-threats",
+   "part": "viii",
+   "n": 58,
+   "title": "Sextortion and image threats",
+   "minutes": 6,
+   "keyword": "my son is being sextorted",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
    "slug": "what-good-design-looks-like",
-   "part": "vii",
-   "n": 37,
+   "part": "ix",
+   "n": 59,
    "title": "What good design looks like",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "what does humane technology look like",
    "keywords2": [],
-   "decoder": [
-    "manufactured-urgency",
-    "hoovering-relief-bait",
-    "dark-patterns-ai-adaptive"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "why-just-delete-it-fails",
-   "part": "vii",
-   "n": 38,
-   "title": "Why “just delete it” fails",
+   "part": "ix",
+   "n": 60,
+   "title": "Why \"just delete it\" fails",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "should I delete social media",
    "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "changing-the-optimisation-target",
-   "part": "vii",
-   "n": 39,
-   "title": "Changing the optimisation target",
+   "part": "ix",
+   "n": 61,
+   "title": "Changing the optimization target",
    "minutes": 10,
-   "keyword": "",
+   "keyword": "how to reset your algorithm",
    "keywords2": [],
-   "decoder": [
-    "algorithmic-manipulation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
+   "slug": "your-phone-set-up-on-purpose",
+   "part": "ix",
+   "n": 62,
+   "title": "Your phone, set up on purpose",
+   "minutes": 6,
+   "keyword": "make my phone less addictive",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "friction-deliberately",
-   "part": "vii",
-   "n": 40,
+   "part": "ix",
+   "n": 63,
    "title": "Friction, deliberately",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "how to use my phone less",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "withdrawal-honestly",
-   "part": "vii",
-   "n": 41,
+   "part": "ix",
+   "n": 64,
    "title": "Withdrawal, honestly",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "what happens when you quit social media",
    "keywords2": [],
-   "decoder": [
-    "sleep-deprivation",
-    "accountability-reset"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "rebuilding-attention-and-appetite",
-   "part": "vii",
-   "n": 42,
+   "part": "ix",
+   "n": 65,
    "title": "Rebuilding attention and appetite",
+   "minutes": 9,
+   "keyword": "get my attention span back",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "using-it-on-purpose",
+   "part": "ix",
+   "n": 66,
+   "title": "Using it on purpose",
+   "minutes": 8,
+   "keyword": "use social media in a healthy way",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "privacy-rights-requests",
+   "part": "x",
+   "n": 67,
+   "title": "Privacy rights requests",
+   "minutes": 6,
+   "keyword": "make a company delete my data",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "getting-off-data-broker-lists",
+   "part": "x",
+   "n": 68,
+   "title": "Getting off data broker lists",
+   "minutes": 6,
+   "keyword": "remove my information from people-search sites",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "complaints-that-get-read",
+   "part": "x",
+   "n": 69,
+   "title": "Complaints that get read",
+   "minutes": 6,
+   "keyword": "report a company to the FTC",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-algorithm-as-scapegoat",
+   "part": "xi",
+   "n": 70,
+   "title": "The algorithm as scapegoat",
+   "minutes": 9,
+   "keyword": "is it the algorithm's fault",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "helping-someone-else",
+   "part": "xi",
+   "n": 71,
+   "title": "Helping someone else",
+   "minutes": 10,
+   "keyword": "help someone addicted to their phone",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-actually-works-and-what-is-coming",
+   "part": "xi",
+   "n": 72,
+   "title": "What actually works, and what is coming",
+   "minutes": 10,
+   "keyword": "can big tech be regulated",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-this-book-might-be-wrong-about",
+   "part": "back",
+   "n": 73,
+   "title": "What this book might be wrong about",
    "minutes": 9,
    "keyword": "",
    "keywords2": [],
@@ -667,79 +997,16 @@
    "heavy": false
   },
   {
-   "slug": "using-it-on-purpose",
-   "part": "vii",
-   "n": 43,
-   "title": "Using it on purpose",
-   "minutes": 8,
-   "keyword": "",
+   "slug": "terms-and-who-coined-them",
+   "part": "back",
+   "n": 74,
+   "title": "Terms and who coined them",
+   "minutes": 6,
+   "keyword": "who coined dark patterns",
    "keywords2": [],
-   "decoder": [
-    "isolation",
-    "accountability-reset",
-    "algorithmic-manipulation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-algorithm-as-scapegoat",
-   "part": "viii",
-   "n": 44,
-   "title": "The algorithm as scapegoat",
-   "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "dark-patterns-ai-adaptive",
-    "algorithmic-manipulation",
-    "administrative-escalation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "what-this-book-might-be-wrong-about",
-   "part": "viii",
-   "n": 45,
-   "title": "What this book might be wrong about",
-   "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "micromanagement",
-    "dark-patterns-ai-adaptive",
-    "behavior-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "helping-someone-else",
-   "part": "viii",
-   "n": 46,
-   "title": "Helping someone else",
-   "minutes": 10,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "monitoring-surveillance",
-    "sleep-deprivation",
-    "algorithmic-manipulation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "what-actually-works-and-what-is-coming",
-   "part": "viii",
-   "n": 47,
-   "title": "What actually works, and what is coming",
-   "minutes": 10,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "manufactured-urgency",
-    "legal-abuse",
-    "dark-patterns-ai-adaptive"
-   ],
-   "heavy": false
+   "decoder": [],
+   "heavy": false,
+   "new": true
   }
  ]
 }

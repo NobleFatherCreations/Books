@@ -47,8 +47,8 @@
   "45": "when-they-die-and-the-fight-begins"
  },
  "routes": {
-  "card": "documentation",
+  "card": "where-are-you-right-now",
   "limits": "what-this-book-might-have-wrong"
  },
- "_note": "v4 hash routes #/card (the field card, now the documentation chapter's record sheet) and #/limits; restructured 10 Dec 2026 for build_book.py"
+ "_note": "v4 hash routes #/card (the field card; its best lines now end the where-are-you-right-now router, per EXPANSION-OUTLINE.md) and #/limits; restructured 10 Dec 2026 for build_book.py"
 }

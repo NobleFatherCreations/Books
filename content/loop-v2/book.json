@@ -1,31 +1,193 @@
 {
-  "_note": "Draft, 10 Dec 2026: only what Phase 1 and Phase 2 (measure) need; remake config follows the intake decisions in docs/REMAKES-DECISION-LOG.md.",
-  "slug": "loop",
-  "title": "The Loop",
-  "source": "content/loop-v2",
-  "plan": "plan.json",
-  "countries": [
-    "US"
-  ],
-  "shapes_allowed": [
-    "scenario",
-    "question",
-    "myth",
-    "tool"
-  ],
-  "chapter_class": {
-    "crisis": "heavy",
-    "legal_parts": []
+ "_note": "Remake config, 10 Dec 2026: intake decisions LO1-LO7 in docs/REMAKES-DECISION-LOG.md; outline in EXPANSION-OUTLINE.md.",
+ "slug": "loop",
+ "title": "The Loop",
+ "source": "content/loop-v2",
+ "plan": "plan.json",
+ "countries": [
+  "US",
+  "EU",
+  "UK"
+ ],
+ "shapes_allowed": [
+  "scenario",
+  "question",
+  "myth",
+  "tool"
+ ],
+ "chapter_class": {
+  "crisis": "heavy",
+  "legal_parts": [
+   "x"
+  ]
+ },
+ "gate": {
+  "para_warn": 60,
+  "para_fail": 90,
+  "anchor_every": 350,
+  "grade_max": {
+   "crisis": 8,
+   "default": 9,
+   "legal": 11
+  }
+ },
+ "concepts": {},
+ "remake": {
+  "scene_line": "*Invented person. Real mechanics.*",
+  "safety_slug": "if-its-happening-right-now",
+  "grade_max": {
+   "default": 10,
+   "start": 8,
+   "viii": 9,
+   "back": 10
   },
-  "gate": {
-    "para_warn": 60,
-    "para_fail": 90,
-    "anchor_every": 350,
-    "grade_max": {
-      "crisis": 8,
-      "default": 9,
-      "legal": 11
-    }
+  "last_slug": "what-actually-works-and-what-is-coming",
+  "exempt": {
+   "where-are-you-right-now": [
+    "sort",
+    "sources"
+   ],
+   "if-its-happening-right-now": [
+    "sort"
+   ],
+   "how-to-use-this-book": [
+    "sort"
+   ],
+   "what-this-book-might-be-wrong-about": [
+    "sort"
+   ],
+   "terms-and-who-coined-them": [
+    "summary",
+    "try",
+    "sort",
+    "handoff"
+   ]
   },
-  "concepts": {}
+  "repeat_ok": [
+   "invented person. real mechanics",
+   "if you or someone else is in danger right now, call 911",
+   "if you're thinking about not being here, call or text 988 (the 988 suicide & crisis lifeline)",
+   "if you're worried about someone else, you can call or text 988 for advice on how to help them",
+   "text home to 741741 to reach the crisis text line",
+   "the trevor project, for lgbtq+ young people: call 1-866-488-7386 or text start to 678-678",
+   "report a child being exploited online to the ncmec cybertipline at report.cybertip.org or 1-800-843-5678",
+   "if a nude or sexual image of you was taken when you were under 18, take it down (takeitdown.ncmec.org) can help get it removed from participating platforms without you uploading the image",
+   "stopncii. a free tool that helps block intimate images from being shared, without uploading them",
+   "the cyber civil rights initiative's image abuse helpline: 844-878-2274",
+   "report sextortion to the fbi at tips.fbi.gov or 1-800-call-fbi (1-800-225-5324)",
+   "report online fraud to the fbi's internet crime complaint center at ic3.gov",
+   "report scams to the federal trade commission at reportfraud.ftc.gov",
+   "the national problem gambling helpline: call or text 1-800-gambler",
+   "the national alliance for eating disorders helpline: 1-866-662-1235",
+   "the national domestic violence hotline: call 1-800-799-7233 or text start to 88788",
+   "veterans and service members can call 988 and press 1, or text 838255",
+   "this is general information, not legal advice"
+  ],
+  "legal_regex": "\\b(illegal|unlawful|against the law|is a crime|a federal crime|criminal charges?|the law (says|allows|requires|lets|protects|bars|bans|treats|gives)|legally|statutes?|regulators?|entitled to|your rights?|(a|the) right to (see|delete|deletion|opt out|access|correct|know|erasure|object|cancel)|(several|many|some|most|a few|other) (jurisdictions|countries)|varies by jurisdiction|requirements? that|is regulated|age-restricted|opt[- ]out rights?|(company|companies|app|apps|platform|platforms|site|sites|service|services|broker|brokers|operator|operators|sportsbooks?|exchanges?|lenders?|employers?|business|businesses|firms?|retailers?|advertisers?|stores?|schools?) (must|must not|may not|(has|have) to (stop|let|allow|offer|honou?r|delete|disclose|tell|give|provide|refund|notify|verify|check|get consent)|can't legally|cannot legally|(is|are) (not )?allowed to|(is|are) (not )?required to)|fined|a fine of|penalt(y|ies)|settled (with|for|in)|settlement|consent (decree|order)|banned (in|by|under)|vacated|enjoined|struck down|blocked (by|in) (a )?court|in force|takes effect|took effect|signed into law|lawsuits?|sued|class actions?|age[- ]verification laws?|requires? (age|parental) (verification|checks?|consent)|automatic[- ]renewal laws?)\\b",
+  "place_regex": "\\b(federal|Federal|state|states|State|States|statewide|US|U\\.S\\.|United States|nationwide|American|Congress|Supreme Court|Circuit|Alabama|Alaska|Arizona|Arkansas|California|Californian|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming|DC|District of Columbia|Puerto Rico|EU|European|Europe|UK|Britain|British|England|Scotland|Wales|Ireland|Irish|Canada|Canadian|Australia|Australian|Belgium|Netherlands|Italy|Italian|Brazil|FTC|FCC|CFPB|CFTC|SEC|FBI|IC3|NCMEC|Justice Department|attorneys? general|Attorneys? General|CPPA|Ofcom|ICO|CMA|FCA|ASA|Gambling Commission|eSafety|COPPA|ROSCA|FCRA|Fair Credit|Section 230|TAKE IT DOWN|KOSA|CCPA|CPRA|Delete Act|DROP|BIPA|GDPR|DSA|Digital Services Act|DMA|Digital Markets Act|AI Act|Platform Work Directive|Online Safety Act|Children's Code|DMCC|Local Law 144|Murphy v)\\b|ch:privacy-rights-requests|ch:kids-online-and-the-law|ch:complaints-that-get-read|ch:subscription-traps-and-click-to-cancel",
+  "flags": [
+   {
+    "re": "\\b(dopamine (hits?|rush|spikes?|fix|detox|loops?|fasting)|hits? of dopamine|floods? (your|the) brain with dopamine|rewires? (your|the|our|their|a) brains?|rewiring (your|the|our|their) brains?|hijacks? (your|the|our|their) brains?|brain hacking|hacks? (your|the|our|their) brains?)\\b",
+    "label": "LO5 pop-neuroscience (examine it in is-it-addiction; elsewhere describe the behaviour)",
+    "except": [
+     "is-it-addiction",
+     "what-this-book-might-be-wrong-about",
+     "terms-and-who-coined-them"
+    ]
+   },
+   {
+    "re": "\\b(rot(s|ting)? (your|their|our|kids'?|children's) brains?|brain ?rot|digital (heroin|crack|cocaine|drug)|electronic cocaine|screen zombies?|zombie generation|destroy(ed|ing)? a generation|lost generation|(phones|screens|social media) (are|is) the new (cigarettes|tobacco|smoking)|poisoning (our|their) (kids|children))\\b",
+    "label": "LO5 moral-panic phrasing (fine only where the book examines the panic)",
+    "except": [
+     "what-this-book-might-be-wrong-about",
+     "what-the-research-shows-about-teens",
+     "is-it-addiction",
+     "terms-and-who-coined-them"
+    ]
+   },
+   {
+    "re": "\\b(addict(ed|s)? to (your|their|his|her|my|our|the) (phones?|screens?|feeds?|apps?|social media)|(phone|screen|social media|internet|smartphone|tiktok|instagram) addicts?|(phone|screen|social media|internet|smartphone) addiction (is|causes|affects|has)|(is|are) (an )?addiction|addictive (by design|like a drug))\\b",
+    "label": "LO5 'addiction' used as a settled diagnosis (say compulsive or problematic use, or link is-it-addiction)",
+    "except": [
+     "is-it-addiction",
+     "what-this-book-might-be-wrong-about",
+     "terms-and-who-coined-them"
+    ],
+    "level": "warn"
+   },
+   {
+    "re": "\\b(you won't believe|keep reading to (find out|see)|read on to (find out|see)|come back tomorrow|don't miss the next|(\\d+|one|two|three|four|five|ten)% (done|read|complete|through)|chapters? left|you're (almost|halfway) (done|there|through)|share this (chapter|page|book)|keep your streak|don't break (your|the) streak)\\b",
+    "label": "LO5 a retention hook or tracking device in the book's own voice (fine only when describing an app's)",
+    "except": [
+     "manufactured-obligation",
+     "variable-reward",
+     "the-removal-of-stopping-cues",
+     "how-to-use-this-book",
+     "a-family-tech-agreement",
+     "terms-and-who-coined-them"
+    ]
+   },
+   {
+    "re": "\\b(social media (causes|caused) (depression|anxiety|the (teen )?mental health crisis)|phones (cause|caused) (depression|anxiety)|filter bubbles (trap|cause|are why)|(youtube|tiktok|the algorithm) radicali[sz]es (people|users|young men|kids|teens)|misinformation (decided|swung|won) the election)\\b",
+    "label": "contested claim stated as settled outside its home chapter",
+    "except": [
+     "the-bubble-honestly",
+     "politics-honestly",
+     "the-pipeline",
+     "engineered-inadequacy",
+     "what-the-research-shows-about-teens",
+     "is-it-addiction",
+     "what-this-book-might-be-wrong-about"
+    ]
+   },
+   {
+    "re": "\\bthe algorithm (wants|thinks|knows|decides|loves|hates|likes|is trying|is watching|feels|believes)\\b",
+    "label": "anthropomorphises the algorithm (describe what the system scores or predicts)",
+    "except": [
+     "nobody-designed-this",
+     "how-a-feed-decides",
+     "the-asymmetry"
+    ],
+    "level": "warn"
+   },
+   {
+    "re": "\\b(sentient|self-aware|conscious (ai|chatbot|machine)|knows you better than you know yourself|reads your mind|understands you completely)\\b",
+    "label": "AI or algorithm hype (state what the system actually does)",
+    "except": [
+     "the-asymmetry",
+     "synthetic-intimacy",
+     "the-chatbot-that-agrees-with-you"
+    ],
+    "level": "warn"
+   },
+   {
+    "re": "\\b(no self-control|lack of (self-control|willpower)|just put (it|the phone) down|weak-willed|you('re| are) (lazy|weak)|have some discipline)\\b",
+    "label": "blames the user (name the design instead)",
+    "except": [
+     "the-removal-of-stopping-cues",
+     "why-just-delete-it-fails"
+    ],
+    "level": "warn"
+   },
+   {
+    "re": "\\b(your|my|the) phone (is|was) (always )?listening\\b|\\bphones? listen(s|ing)? to (you|your conversations|everything)\\b",
+    "label": "'your phone is listening' outside the chapter that answers it",
+    "except": [
+     "what-it-knows-and-what-it-infers"
+    ],
+    "level": "warn"
+   },
+   {
+    "re": "\\b(committed suicide|commit suicide|successful suicide|failed suicide|suicide epidemic|completed suicide)\\b",
+    "label": "safe-messaging: say 'died by suicide' or 'took their own life'; no method detail",
+    "except": []
+   },
+   {
+    "re": "!",
+    "label": "exclamation mark (fine only inside a quoted app message or script)",
+    "except": [],
+    "level": "warn"
+   }
+  ]
+ }
 }
