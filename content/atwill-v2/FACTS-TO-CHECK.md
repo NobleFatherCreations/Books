@@ -266,3 +266,34 @@ Not verified, so left out or stated generally (recheck before freeze):
 - State off-duty-conduct laws that might protect job hunting (Colorado, New York etc.): left out; chapter says at-will rules in most states allow firing for it.
 - Which legal aid offices take employment cases, and other funding rules: stated generally.
 - OSHA whistleblower outcome data newer than FY2023: not found; chapter uses FY2023.
+
+## 07-vii (2026-12-10)
+
+Facts used, each with the page it was verified at (opened 10 Dec 2026; some through the fetch tool's stored copy):
+- EEOC: pre-employment inquiries limited to qualifications; race, sex, national origin, age, religion irrelevant; such questions "may be used as evidence of an employer's intent to discriminate unless ... justified by some business purpose"; pre-offer disability inquiries prohibited: https://www.eeoc.gov/prohibited-employment-policiespractices
+- ADA covers private employers with 15+ employees and state/local governments; no pre-offer questions likely to reveal a disability (medications, sick days, workers' comp history); may ask whether applicant can perform job tasks with or without accommodation: https://www.eeoc.gov/laws/guidance/job-applicants-and-ada
+- California Labor Code 432.3 (salary history, pay scale on request, 15+ post pay scale): carried from 06-vi-b, https://www.dir.ca.gov/dlse/California_Equal_Pay_Act.htm
+- New York State salary history ban effective January 6, 2020: https://dol.ny.gov/salary-historypay-equity
+- New York State pay transparency (Labor Law 194-b), businesses with four or more employees, pay range in postings: https://dol.ny.gov/pay-transparency ; effective September 6, 2023: https://dol.ny.gov/news/governor-hochul-announces-groundbreaking-statewide-pay-transparency-law-takes-effect
+- Washington: employers cannot seek salary history; 15+ employees must post wage scale or salary range and describe benefits: https://www.lni.wa.gov/workers-rights/wages/equal-pay-opportunities-act/
+- Illinois: since January 1, 2025, employers with 15+ employees must include pay scale and benefits in job postings: https://labor.illinois.gov/laws-rules/conmed/equal-pay-act-salary-transparency.html
+- OSHA Establishment Search: over 3 million inspections since 1972; search by name, state, date: https://www.osha.gov/help/establishment-search
+- Boswell, Boudreau and Tichy 2005, honeymoon-hangover effect, managers, JAP 90(5) 882-892: https://academicnewsletter.sufe.edu.cn/info/372396 and APA Monitor Dec 2005 (500+ high-level managers, five years): https://www.apa.org/monitor/dec05/workers
+- Maier and Seligman 2016, "The original theory got it backwards"; passivity the default, control learned; animal studies; Seligman and Maier 1967 original: https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136
+- EEOC 180 days, extended to 300 where a state or local agency enforces an equivalent law (age: state law and agency only): https://www.eeoc.gov/time-limits-filing-charge
+- 988 Lifeline: call or text, 24/7, free and confidential: https://988lifeline.org/
+- Edmondson 1999: "a shared belief that the team is safe for interpersonal risk taking"; 51 teams in a manufacturing company; ASQ 44(2) 350-383: https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf
+- Kahn 1990, AMJ 33(4) 692-724, psychological safety as showing oneself "without fear of negative consequences to self-image, status, or career": https://explore.psychsafety.com/n/kahn-1990/
+- Frazier et al. 2017 meta-analysis: 136 samples, 22,000+ individuals, nearly 5,000 groups; strongest links to learning behavior (.62) and information sharing (.52); common-method concern (about 13% of correlations from different sources); task performance .40 subjective vs .07 objective: https://digitalcommons.odu.edu/management_fac_pubs/13/ and https://core.ac.uk/download/217291252.pdf
+- Edmondson and Kerrissey (HBR May-June 2025): psychological safety does not mean being nice to avoid arguments or comfortable debates (as reported by Harvard Chan School, June 26, 2025): https://hsph.harvard.edu/news/debunking-misconceptions-about-workplace-psychological-safety/
+- Karasek 1979 (ASQ 24, 285-308): high demands plus low control linked to more exhaustion and sleep trouble; more control lowered strain (APA summary page, 2003): https://www.apa.org/research/action/control
+- Kivimäki et al. 2012 (Lancet 380:1491-97): 13 European cohorts, 197,473 participants; job strain HR 1.23 for CHD; attributable risk 3.4%, much smaller than smoking: https://pmc.ncbi.nlm.nih.gov/articles/PMC3486012
+- Greenberg 1987 introduced the concept of organizational justice, AMR 12(1) 9-22: verified only through Wikipedia (econbiz and scilit blocked the fetch). https://en.wikipedia.org/wiki/Organizational_justice ; recheck the journal record in the sources pass.
+- Elovainio, Kivimäki and Vahtera 2002 (AJPH 92(1) 105-108): 4,076 hospital employees, Finland; low procedural or relational justice linked to 1.2-1.9 times higher sickness absence; causality not established: https://pmc.ncbi.nlm.nih.gov/articles/PMC1447369
+- US Surgeon General's Framework for Workplace Mental Health and Well-Being (2022): five essentials (protection from harm, connection and community, work-life harmony, mattering at work, opportunity for growth), worker voice and equity at center; components quoted from the PDF: https://www.hhs.gov/surgeongeneral/reports-and-publications/workplace-well-being/ and https://www.hhs.gov/sites/default/files/workplace-mental-health-well-being.pdf
+
+Not verified, so left out or stated generally:
+- Colorado's pay-range and salary-history rules: CDLE pages failed to load; Colorado left out of the list.
+- Whether any federal rule bars private employers from asking salary history: not confirmed on an official page; the chapter says only "no single national rule for private employers" as of December 2026. Recheck.
+- DOL Wage and Hour enforcement-data search tool: couldn't confirm its current address; not mentioned.
+- Recovery timelines after a toxic job: no source found; the chapter says there's no standard timeline.

@@ -30,3 +30,4 @@ Things the Phase 3.5 audits must clear before content freeze. Writers' unverifie
 - [ ] Dept. of Labor state unemployment comparison is the 2023 edition; 01-i-b cites 2022. Align to the newest edition.
 - [x] EEOC charge counts reconciled (05-v-a, 05-v-c, 06-vi-a all FY2026).
 - [ ] 06-vi-b whistleblowing: OSHA FY2023 counts (3,649 decided, 509 settled, 23 merit) were read by a fetch tool from a table; recheck against whistleblowers.gov at freeze.
+- [ ] 07-vii: Greenberg (1987) as originator of "organizational justice" confirmed only via Wikipedia; check the paper at the sources pass. Colorado pay-range rules left out (state pages wouldn't load).

@@ -1497,8 +1497,16 @@
    "title": "Spotting it in the interview",
    "minutes": 6,
    "keyword": "toxic workplace red flags in interview",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "questions to ask in an interview to spot a toxic workplace",
+    "job offer red flags",
+    "what to look for in an offer letter"
+   ],
+   "decoder": [
+    "love-bombing",
+    "manufactured-urgency",
+    "bait-and-switch"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1509,8 +1517,15 @@
    "title": "After a toxic job",
    "minutes": 6,
    "keyword": "recovering from a toxic job",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "anxiety at new job after toxic job",
+    "how to trust a new boss after a bad one",
+    "toxic job trauma at new job"
+   ],
+   "decoder": [
+    "self-gaslighting-induction",
+    "hoovering-relief-bait"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1521,8 +1536,16 @@
    "title": "What a good workplace actually looks like",
    "minutes": 7,
    "keyword": "signs of a healthy workplace",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is psychological safety at work",
+    "what makes a good workplace",
+    "what does a healthy work environment look like"
+   ],
+   "decoder": [
+    "toxic-positivity-weaponized-optimism",
+    "pseudo-consultation",
+    "solution-theater"
+   ],
    "heavy": false
   },
   {

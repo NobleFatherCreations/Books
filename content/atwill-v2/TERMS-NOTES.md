@@ -116,3 +116,13 @@ Writers append each named idea, its originator and year, with the source. These 
 - Runway plan, forward-facing answer, case hour: the book's own plain-language labels (06-vi-b). Not credited to a person.
 - Contingency fee, qui tam, relator, filed under seal, protected disclosure, employee assistance program, resignation letter, counteroffer: legal and workplace terms (Florida Bar; 31 U.S.C. 3730; OSC; OPM). Not credited to a person.
 - Decoder page names used as labels only: Legal / Administrative Threats, Performance Framework Manipulation, Silence as Policy, Future Faking, Sunk Cost Exploitation, Loyalty Testing, Minimization, Self-Gaslighting Induction, Hoovering / Relief Bait.
+
+## 07-vii
+- Psychological safety: William A. Kahn, Academy of Management Journal 33(4), 692-724 (1990), individual level; Amy C. Edmondson, "Psychological Safety and Learning Behavior in Work Teams", Administrative Science Quarterly 44(2), 350-383 (1999), team level. Edmondson credited with the team definition; Kahn credited with the earlier use. https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf ; https://explore.psychsafety.com/n/kahn-1990/
+- Job demands and control (job strain): Robert Karasek, Administrative Science Quarterly 24, 285-308 (1979). https://www.apa.org/research/action/control
+- Organizational justice: Jerald Greenberg, "A Taxonomy of Organizational Justice Theories", Academy of Management Review 12(1), 9-22 (1987), credited as introducing the concept (source: Wikipedia; recheck). https://doi.org/10.5465/amr.1987.4306437
+- Honeymoon-hangover effect: Wendy R. Boswell, John W. Boudreau and Jaime Tichy, Journal of Applied Psychology 90(5), 882-892 (2005). https://doi.org/10.1037/0021-9010.90.5.882
+- Learned helplessness: Martin Seligman and Steven Maier (1967); revised by Maier and Seligman, Psychological Review 123(4), 349-367 (2016). https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136
+- Psychological contract (callback): Denise Rousseau (1989), first credited in were-a-family.
+- Red flag, offer letter, salary history ban, pay transparency, "went fine" list: plain terms or the book's own labels. Not credited to a person.
+- Decoder page names used as labels only: Love Bombing, Manufactured Urgency, Bait and Switch, Self-Gaslighting Induction, Hoovering / Relief Bait, Toxic Positivity / Weaponized Optimism, Pseudo-Consultation, Solution Theater.
