@@ -27,6 +27,8 @@ Their smartest, warmest friend: the one who has had a terrible boss, read the ac
 - Lean a little further into friend-talk inside legal lists: a plain aside after a dry rule ("Yes, even if the handbook says otherwise") keeps a list readable. Never at the cost of accuracy.
 - The examples in this brief (the 9:47pm Slack message, the "family" email in layoff week, the pizza party) are illustrations of the register. Don't reuse them; find your own.
 - An exercise that asks the reader to think goes in `::: sheet` or a section; the `::: try` stays a physical step.
+- **US spelling throughout** (favorite, labor, organize, behavior): it's a US book and US searches use it. Earlier files are being converted.
+- A question heading may repeat across chapters only if it truly fits; the repeat check counts headings, so vary them.
 - Facts already established in an earlier file (for example the EEOC 180/300-day deadline) can be stated briefly and linked to their home chapter rather than re-explained.
 
 ## 3. How every chapter is built (the psychology, made visible)

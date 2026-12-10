@@ -43,7 +43,7 @@ Every legal line in the book must name its place: "federal law", "in California"
 | **Gaslighting at work** ("that meeting never happened", rewritten instructions) **S** | G | **NEW gaslighting-at-work** |
 | **Bullying and mobbing** (no federal anti-bullying law; no US state has passed the Healthy Workplace Bill) **S** (verify) | G | **NEW bullying-and-mobbing** |
 | **Credit theft, blame and the scapegoat** | G | **NEW credit-theft-and-the-scapegoat** |
-| **Favourites and divide and conquer** | G | **NEW the-favourite-and-the-rest** |
+| **Favourites and divide and conquer** | G | **NEW the-favorite-and-the-rest** |
 | **Managed out**: quiet firing, stripped duties, bad shifts, exhaustion; constructive discharge as the legal idea **S** | T | **NEW being-managed-out** |
 | **Retaliation after you speak up** (federal test: would it dissuade a reasonable worker, Burlington Northern v. White, 2006) **S** | T | **NEW what-retaliation-looks-like** |
 | **The after-hours leash**: texts at night, unpaid on-call, "just a quick call"; for non-exempt workers this is paid work under federal law **S** | G | **NEW the-after-hours-leash** |

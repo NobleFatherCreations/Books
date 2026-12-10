@@ -19,3 +19,14 @@ Writers append here anything they could not verify on an official source. Each l
 - why-its-so-hard-to-leave: the unemployment voluntary-quit facts use DOL's 2022 Comparison of State UI Laws (newest edition opened); check for a 2025 edition.
 - why-its-so-hard-to-leave: "roughly $2,400 a month" is the writer's arithmetic from KFF's 2026 family premium ($28,303 x 1.02 / 12 = $2,406), not a KFF figure.
 - a-bad-job-versus-a-coercive-one: Evan Stark's book details (Oxford University Press, 2007, full title) are from the OJP/NCJRS abstract URL and title; the OUP page was not opened.
+
+## 02-ii-a (written 2026-12-10)
+
+- manufactured-urgency-as-a-permanent-state: *The Mere Urgency Effect*, Journal of Consumer Research 45(3), 673-690 (2018). Volume, issue and pages come from a journal index (unibo ACNP); co-authors (believed to be Yang Yang and Christopher K. Hsee) were not confirmed on an opened page, so the chapter says "Meng Zhu and colleagues". The OUP article page was not opened; the five-experiment description is from the Johns Hopkins Hub summary.
+- the-favorite-and-the-rest: the 2011 Georgetown McDonough favoritism survey (92 / 84 / 23 / 56 percent) is cited from Fortune and NBC News coverage; no Georgetown primary page or sample size was found. Replace with a primary source or cut before freeze.
+- the-favorite-and-the-rest: deliberately says nothing about favoritism toward a manager's romantic partner. The EEOC's 1990 sexual-favoritism guidance was superseded in April 2024, and the 2024 harassment guidance was withdrawn in January 2026, so there is no current EEOC position page to cite.
+- the-moving-target: Washington's warehouse quota law is cited from the 2023 session law (E2SHB 1762), not an L&I page; its coverage thresholds were not checked, so the chapter only says the state has its own law. New York's DOL page confirmed the 100 / 1,000 thresholds but not the written-quota details, so the chapter gives California's details only.
+- the-moving-target: "only about half of US employees strongly agree they know what's expected of them" is Gallup's wording on its 2026 page, with no exact percentage or survey year given.
+- recognition-instead-of-pay: the Bareket-Bojmel, Hochman and Ariely factory is described as "a high-tech factory" (Duke Scholars abstract). Press reports name Intel; not confirmed on the abstract, so not named.
+- recognition-instead-of-pay: pay-range-in-postings laws are named for Washington only (L&I page); the chapter says "other states have their own pay-range rules" without a list. The where-to-check writer may want a verified list.
+- isolation: the O'Reilly et al. finding that ostracism "predicted who had quit three years later" is from the IDEAS abstract (Study 3, one large organization); the full paper was not opened.

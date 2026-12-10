@@ -34,7 +34,7 @@
     "manufactured-urgency-as-a-permanent-state",
     "recognition-instead-of-pay",
     "isolation",
-    "the-favourite-and-the-rest",
+    "the-favorite-and-the-rest",
     "gaslighting-at-work",
     "the-performance-review-as-an-instrument",
     "the-improvement-plan-that-is-a-termination",
@@ -325,9 +325,13 @@
    "title": "The moving target",
    "minutes": 7,
    "keyword": "moving the goalposts at work",
-   "keywords2": [],
+   "keywords2": [
+    "boss keeps changing expectations",
+    "quota keeps increasing at work",
+    "promotion criteria keep changing"
+   ],
    "decoder": [
-    "isolation"
+    "moving-goalposts"
    ],
    "heavy": false
   },
@@ -338,7 +342,11 @@
    "title": "Manufactured urgency as a permanent state",
    "minutes": 7,
    "keyword": "false urgency at work",
-   "keywords2": [],
+   "keywords2": [
+    "everything is urgent at work",
+    "constant fire drills at work",
+    "working through lunch law"
+   ],
    "decoder": [
     "manufactured-urgency"
    ],
@@ -351,7 +359,11 @@
    "title": "Recognition instead of pay",
    "minutes": 6,
    "keyword": "recognition instead of a raise",
-   "keywords2": [],
+   "keywords2": [
+    "title change without a raise",
+    "more responsibility no raise",
+    "is employee gift card taxable"
+   ],
    "decoder": [],
    "heavy": false
   },
@@ -362,20 +374,28 @@
    "title": "Isolation",
    "minutes": 7,
    "keyword": "isolation at work",
-   "keywords2": [],
+   "keywords2": [
+    "excluded from meetings at work",
+    "being frozen out at work",
+    "transferred after complaining"
+   ],
    "decoder": [
     "isolation"
    ],
    "heavy": false
   },
   {
-   "slug": "the-favourite-and-the-rest",
+   "slug": "the-favorite-and-the-rest",
    "part": "ii",
    "n": 16,
-   "title": "The favourite and the rest",
+   "title": "The favorite and the rest",
    "minutes": 6,
    "keyword": "favoritism at work",
-   "keywords2": [],
+   "keywords2": [
+    "is favoritism illegal at work",
+    "boss has a favorite employee",
+    "unfair shift assignments"
+   ],
    "decoder": [
     "divide-and-conquer"
    ],
@@ -389,7 +409,11 @@
    "title": "Gaslighting at work",
    "minutes": 6,
    "keyword": "gaslighting at work",
-   "keywords2": [],
+   "keywords2": [
+    "boss denies saying something",
+    "signs of gaslighting at work",
+    "manager rewrites instructions"
+   ],
    "decoder": [
     "gaslighting"
    ],

@@ -60,7 +60,7 @@ New:
 - **gaslighting-at-work**: rewritten instructions, "that meeting never happened"; the fix is a written trail. Decoder: gaslighting.
 - **bullying-and-mobbing**: what it is, why US law rarely covers it, what still works. Decoder: mobbing.
 - **credit-theft-and-the-scapegoat**. Decoder: credit-theft, scapegoating.
-- **the-favourite-and-the-rest**: divide and conquer on a team. Decoder: divide-and-conquer.
+- **the-favorite-and-the-rest**: divide and conquer on a team. Decoder: divide-and-conquer.
 - **being-managed-out**: worse shifts, stripped duties, exhaustion; constructive discharge in one paragraph and why it's hard to prove. Decoder: managed-out-through-exhaustion.
 - **what-retaliation-looks-like**: after you speak up; the federal "reasonable worker" test; timing as evidence.
 - **the-after-hours-leash**: night texts and unpaid on-call; for hourly workers it's paid work under federal law.

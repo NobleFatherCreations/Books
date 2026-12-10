@@ -17,3 +17,12 @@ Writers append each named idea, its originator and year, with the source. These 
 - Job lock: measured by economist Brigitte C. Madrian, Quarterly Journal of Economics 109(1), 27-54 (1994). The chapter credits her measurement, not the coinage; who first used "job lock" was not verified. https://ideas.repec.org/p/nbr/nberwo/4476.html
 - Sunk cost effect: Hal R. Arkes and Catherine Blumer, "The psychology of sunk cost", Organizational Behavior and Human Decision Processes 35, 124-140 (1985). https://www.sciencedirect.com/science/article/abs/pii/0749597885900494
 - Toxic culture (as measured): Donald Sull, Charles Sull and Ben Zweig, MIT Sloan Management Review (2022). https://sloanreview.mit.edu/article/toxic-culture-is-driving-the-great-resignation/
+
+## 02-ii-a
+
+- Ratchet principle (targets set from past performance): the chapter credits Martin L. Weitzman's 1980 model, "The 'Ratchet Principle' and Performance Incentives", Bell Journal of Economics 11(1), 302-308. Weitzman puts the term in quotation marks as an existing planning term; who first used it was not verified. https://ideas.repec.org/a/rje/bellje/v11y1980ispringp302-308.html
+- Mere urgency effect: Meng Zhu and colleagues, Journal of Consumer Research 45(3), 673-690 (2018). https://hub.jhu.edu/2018/05/31/meeting-deadlines-time-management-behaviors
+- Gaslighting: from Patrick Hamilton's 1938 play *Gas Light* and its films (UK 1940, US 1944), per Britannica and Merriam-Webster (word of the year 2022). The sociological account the chapter uses is Paige L. Sweet, "The Sociology of Gaslighting", American Sociological Review 84(5), 851-875 (2019). https://www.merriam-webster.com/wordplay/word-of-the-year-2022
+- Workplace ostracism versus harassment (comparison study, not a coinage): Jane O'Reilly, Sandra L. Robinson, Jennifer L. Berdahl and Sara Banki, Organization Science 26(3), 774-793 (2015). https://ideas.repec.org/a/inm/ororsc/v26y2015i3p774-793.html
+- "Reasonable worker" retaliation test: US Supreme Court, Burlington Northern & Santa Fe Railway Co. v. White, 548 U.S. 53 (2006). https://www.law.cornell.edu/supct/html/05-259.ZO.html
+- Decoder page names used as labels only (not credited as coinages): Moving Goalposts, Performance Framework Manipulation, Manufactured Urgency, Bread-crumbing, The Reward Maze, Isolation, Ostracism, Divide and Conquer, Golden Child Elevation, Comparative Devaluation, Gaslighting, Meta-Gaslighting, Self-Gaslighting Induction.
