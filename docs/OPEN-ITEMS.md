@@ -328,7 +328,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - Deploys only on your words "deploy the homepage".
 
 ## Second gap audit (10 Dec, saved to main, nothing deployed)
-- [x] Credit scan re-run: UNCREDITED terms in the ready books fell from 87 to 36 (Long After and Repair now 0). Names added to each book's terms list; The Repair got its first list.
+- [x] Credit scan re-run: UNCREDITED terms in the ready books fell from 97 to 36 (Long After and Repair now 0). Names added to each book's terms list; The Repair got its first list.
 - [x] Fracture and Fractal "other books" cards: old netlify.app addresses → /wook, /feminine, /children, /fractal, /fracture; old title "How to Spot a Wook in Sheep's Clothing" → The Festie Codex; Fracture's card for The Fractal described a different book (advisory/dealmaking) → current description.
 - [x] Fractal tagline in sites.json and the seal-menu script said 29 sectors; the book has 26. Fixed (Loop's built menu still says 29: remake).
 - [ ] Left as is: Festie Codex audio and video play from wook-in-sheeps-clothing.netlify.app. Moving them to /wook/audio through the main-domain proxy can't be tested here; test after "deploy wook" before changing (also AUDIO_BASE/VIDEO_BASE in scripts/wook-add-songs.py, wook-add-soundtrack.py).
