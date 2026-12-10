@@ -100,3 +100,7 @@ Writers append each named idea, its originator and year, with the source. These 
 - Sexual harassment (the term): Lin Farley with Susan Meyer and Karen Sauvigne, Cornell, 1975; first public use in Farley's testimony to the New York City Commission on Human Rights (1975). Secondary source: History.com. https://www.history.com/articles/until-1975-sexual-harassment-was-the-menace-with-no-name
 - Quid pro quo, hostile environment, disparate impact, supervisor (Vance), undue hardship (Groff): legal terms (EEOC; US Supreme Court). Not credited to a person.
 - Decoder page names used as labels only: Buried Consent, Silence as Policy, Device Access Demands, Values-Fit Pretext, Ambient Sexual Threat, Sexual Coercion, Victim Blaming.
+
+## 05-v-b
+- Serious health condition, intermittent leave, reasonable accommodation, interactive process, undue hardship, predictable assessments, general duty clause, imminent danger, one-party consent, all-party consent, no-fault, exclusive remedy: legal terms (DOL; EEOC; OSHA; 18 U.S.C. 2511; state statutes; SSA). Not credited to a person.
+- Decoder page names used as labels only: Process Exhaustion, Reproductive Coercion, Minimization, Participation Penalty, Paper-Trail Traps.

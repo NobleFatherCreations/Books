@@ -137,3 +137,15 @@ Writers append here anything they could not verify on an official source. Each l
 - discrimination-and-harassment: CA and NY naming gender identity in state law was not reopened this session (stated from earlier chapters' sources). EEOC harassment page still carries a "being reviewed" banner.
 - sexual-harassment-at-work: Farley, Meyer and Sauvigne credit and the 1975 NYC testimony rest on History.com (secondary). A primary source (Farley's 1978 book *Sexual Shakedown*, or the NYT August 1975 article) would be better.
 - sexual-harassment-at-work: California 3-year CRD deadline and any-size coverage carried over from small-company-family-business's sources, not reopened here.
+
+## 05-v-b (written 2026-12-10)
+- can-i-record-at-work: *Stericycle* (Aug 2, 2023) standard is described from memory; only the case page (04-CA-137660) and the GC memo list were opened, the decision text was not (apps.nlrb.gov blocked). Whether the current Board has overruled or narrowed *Stericycle*, and the "new majority" line, were not confirmed on an NLRB page. GC 26-04 (Aug 26, 2026) was not opened. Recheck before freeze; moving area.
+- can-i-record-at-work: the nine all-party states were checked against their statutes (MD via the 2026 SB 661 fiscal note). Delaware, Michigan, Oregon, Connecticut and Nevada come from the RCFP guide only; RCFP's Missouri listing was left out as doubtful. "About a dozen states" in the summary rests on that count.
+- pregnancy-and-new-parents: EEOC's narrower PWFA rule (RIN 3046-AB36) was projected for November 2026; not found published as of the Ogletree post (Nov 4, 2026) or a Federal Register search. The Feb 2024 injunction covering Texas state agencies is left out. Recheck before freeze.
+- pregnancy-and-new-parents: PUMP Act year (2022) not seen on the DOL page itself.
+- sick-leave-family-leave-and-disability: paid sick leave count (18 states plus DC) is DOL's "as of December 2024"; newer laws (Alaska, Nebraska, and Missouri's repeal in 2025) make it stale. Missouri's 2024 voter-passed law is stated from general knowledge; the governor's release confirms the 2025 repeal. Connecticut expands to all employers Jan 1, 2027 (law firm source, not used in text).
+- sick-leave-family-leave-and-disability: Delaware and Minnesota Jan 1, 2026 start dates are from the official page titles and search snippets; Maine's May 1, 2026 from the Maine DOL news title. The ADA's 2008 broadening (ADAAA) is stated from general knowledge.
+- health-and-safety: Maryland (2024) and Nevada (2025) heat rules, and California indoor (2024), partly from Lockton (Sept 2026) plus the MOSH and Nevada pages. Heat-rule timeline is from the fall 2025 Unified Agenda; a 2026 edition was not opened.
+- health-and-safety: "OSHA counts threats and verbal abuse as workplace violence" paraphrases OSHA's workplace violence page. California's workplace violence plan carried from when-its-the-customer.
+- hurt-at-work: "most states bar firing for filing a workers' comp claim" carried from 01-i-a. NY Advocate for Injured Workers and Texas OIEC named from page titles only.
+- Illinois 720 ILCS 5/14-2 read from a stored, undated copy of the ILGA page.

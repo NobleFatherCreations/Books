@@ -1133,8 +1133,14 @@
    "title": "Sick leave, family leave and disability",
    "minutes": 6,
    "keyword": "FMLA leave",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "paid sick leave by state",
+    "ADA reasonable accommodation request",
+    "FMLA intermittent leave"
+   ],
+   "decoder": [
+    "process-exhaustion"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1145,8 +1151,14 @@
    "title": "Pregnancy and new parents at work",
    "minutes": 6,
    "keyword": "pregnancy rights at work",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "Pregnant Workers Fairness Act accommodations",
+    "PUMP Act break time",
+    "paternity leave rights"
+   ],
+   "decoder": [
+    "reproductive-coercion"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1157,8 +1169,14 @@
    "title": "Health and safety",
    "minutes": 7,
    "keyword": "OSHA complaint",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "right to refuse unsafe work",
+    "OSHA heat rule",
+    "report unsafe working conditions"
+   ],
+   "decoder": [
+    "minimization"
+   ],
    "heavy": false
   },
   {
@@ -1168,8 +1186,14 @@
    "title": "Hurt at work",
    "minutes": 6,
    "keyword": "workers compensation",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to report a work injury",
+    "workers comp retaliation",
+    "workers comp deadline"
+   ],
+   "decoder": [
+    "participation-penalty"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1180,8 +1204,14 @@
    "title": "Can I record at work?",
    "minutes": 6,
    "keyword": "can I record my boss",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "one-party consent states",
+    "is it legal to record a conversation at work",
+    "two-party consent states"
+   ],
+   "decoder": [
+    "paper-trail-traps"
+   ],
    "heavy": false,
    "new": true
   },
