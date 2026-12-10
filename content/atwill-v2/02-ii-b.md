@@ -176,7 +176,7 @@ Read the plan against this table. One mark in the right-hand column proves nothi
 | Can you measure the goals? | "Close 20 tickets a week" | "Show more ownership" |
 | Could a decent worker hit them in time? | Yes, with effort | Not even your best coworker could |
 | Does it name support? | Training, a mentor, weekly check-ins | Nothing, or "resources as needed" |
-| Do the check-ins happen? | On the calendar, and kept | Moved, cancelled, forgotten |
+| Do the check-ins happen? | On the calendar, and kept | Moved, canceled, forgotten |
 | Do the goals hold still? | Same goals at the end as the start | New ones appear once you get close |
 
 That last row is the Decoder's [Moving Goalposts](/playbook/moving-goalposts), compressed into thirty days. A plan that names a problem and then takes away the tools to fix it is [Resource Sabotage / Sabotaging Success](/playbook/resource-sabotage-sabotaging-success).
@@ -186,7 +186,7 @@ That last row is the Decoder's [Moving Goalposts](/playbook/moving-goalposts), c
 
 Bethany recruits nurses for a staffing agency. On December 1 her manager hands her a 30-day plan: twelve placements by December 31, and weekly check-ins every Monday.
 
-The hospitals she places with freeze hiring until January, the way they do every year. The first Monday check-in is cancelled for a budget meeting. The second is moved, then cancelled.
+The hospitals she places with freeze hiring until January, the way they do every year. The first Monday check-in is canceled for a budget meeting. The second is moved, then canceled.
 
 On December 19 she has nine placements. A new goal appears in the shared plan, "candidate satisfaction score of 4.5 or higher", with no survey attached.
 
@@ -216,7 +216,7 @@ Cover four things:
 - Date I sent my reply: ________ Reply received? ________
 :::
 
-Then, every week, send a two-line note after each check-in: what you did, what was agreed. If a check-in is cancelled, send the note anyway.
+Then, every week, send a two-line note after each check-in: what you did, what was agreed. If a check-in is canceled, send the note anyway.
 
 ## What if the plan came right after I complained or took leave?
 
@@ -241,7 +241,7 @@ Answer each one before you scroll.
 ::: sort
 - Does federal law require a PIP before someone is fired? || No. In most states an at-will employer can end the job before the plan finishes, unless a contract says otherwise.
 - What are the four things to put in a written reply to a PIP? || Thanks, questions that make vague goals measurable, a request for support and check-ins, and brief corrections of fact.
-- Name two signs a PIP is a paper exit. || Goals you can't measure or reach in time, no support, cancelled check-ins, or goals that change mid-plan.
+- Name two signs a PIP is a paper exit. || Goals you can't measure or reach in time, no support, canceled check-ins, or goals that change mid-plan.
 - Under Minnesota law, is poor work from inability a disqualifying misconduct for unemployment? || No, it's listed as not employment misconduct.
 :::
 
@@ -292,7 +292,7 @@ Look for several of these, landing close together:
 - **Your work walks away.** Your best accounts, your route or your project go to someone newer, "to spread the load".
 - **Your schedule gets worse.** The split shift, the overnight, the weekend rotation you'd been off for years. For hourly workers, fewer hours.
 - **You fall off the list.** Meeting invites, email threads, the group chat where things get decided.
-- **Your manager goes quiet.** Questions go unanswered, one-on-ones get cancelled, feedback stops.
+- **Your manager goes quiet.** Questions go unanswered, one-on-ones get canceled, feedback stops.
 - **You get watched.** Sudden attention to your start time, your breaks, your typos.
 - **Doors close.** Training denied, a promotion "paused", a raise "not in the budget this cycle".
 - **The fit talk.** "Maybe this role isn't the best fit for your strengths."

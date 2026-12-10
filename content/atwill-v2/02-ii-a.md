@@ -17,7 +17,7 @@ short: Moving the goalposts at work means the standard changes once you get clos
 
 Priya answers phones for a cable company's billing line. In January her team lead, Rob, tells her the target is an average call under nine minutes. By March she's at eight minutes forty. Rob sticks a gold star on her monitor.
 
-In April the scorecard changes. Handle time still counts, and now so does "save rate", the share of callers she talks out of cancelling. She gets that up too. In June a third column appears, a customer survey score, and her bonus is tied to all three.
+In April the scorecard changes. Handle time still counts, and now so does "save rate", the share of callers she talks out of canceling. She gets that up too. In June a third column appears, a customer survey score, and her bonus is tied to all three.
 
 Priya tapes the new scorecard to her cubicle wall, over the April one, which sits over the January one. The gold star is still stuck to the corner of her monitor.
 :::

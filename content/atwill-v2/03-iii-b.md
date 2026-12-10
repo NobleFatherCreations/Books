@@ -721,7 +721,7 @@ Write it down, word for word, with the date and time.
 Federal law takes these threats seriously. The EEOC lists threatening to make reports to authorities, "such as reporting immigration status", among actions that can be retaliation for raising discrimination. Federal forced-labor law makes it a crime to get someone's work through serious harm, threats of it, or "abuse or threatened abuse of law or legal process".
 
 ::: decoder
-**They say:** "Keep pushing about the pay and I'll make sure your visa gets cancelled."
+**They say:** "Keep pushing about the pay and I'll make sure your visa gets canceled."
 **What it's doing:** Using your immigration status as a lever to stop a legal complaint. See [Status Threats](/playbook/status-threats) and [Legal / Administrative Threats](/playbook/legal-administrative-threats).
 **A reply you could send:** "I want to keep this about my pay. I'll put my question in an email so we have it in writing."
 :::
