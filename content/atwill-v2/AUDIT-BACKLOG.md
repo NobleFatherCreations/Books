@@ -17,3 +17,8 @@ Things the Phase 3.5 audits must clear before content freeze. Writers' unverifie
 - Decoder: administrative-escalation was the outline's placeholder pick for several chapters and fits none (it means inflating a small concern into a formal one); removed from plan.json everywhere it wasn't linked.
 - 05-v-a: DOL state break tables are dated Jan 2023; pay-range state thresholds and Virginia's law need official pages; captive-audience law status (California's blocked) recheck before freeze.
 - can-i-record-at-work: Stericycle (2023) description and its current status are unverified (writer's search budget ran out); confirm on nlrb.gov in the fact pass. Paid sick leave state count (Dec 2024 source), PWFA rule status and heat-rule dates also need rechecking.
+
+## Credits scan of the source (10 Dec 2026, run on content/atwill-v2 with scripts/credit-scan.py's term list)
+- Fixed: diffusion of responsibility now credited to Darley and Latané (1968) at its first use in 04-iv-b.
+- Tier A still uncredited, to verify and credit at first use (needs web search): breadcrumbing (02-ii-a, the scanner names Navarro: confirm who coined it before crediting anyone), tone policing (04-iv-a, the scanner names the Robot Hugs comic, 2015: confirm).
+- Tier B to credit in terms-and-who-coined-them or at first use: flying monkeys (Baum's Oz, as a metaphor), emotional labor (Arlie Hochschild, 1983), psychological safety (Amy Edmondson, 1999; William Kahn, 1990), social proof (Robert Cialdini, 1984), fractal (Mandelbrot: the book's own Fractal framework is the owner's, say so), and the "partly" ones: gaslighting (play 1938, film 1944; Robin Stern), DARVO (Freyd 1997) at every chapter that uses it, burnout (Freudenberger 1974; Maslach), mobbing (Leymann).

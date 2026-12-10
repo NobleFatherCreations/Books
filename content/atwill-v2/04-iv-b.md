@@ -462,7 +462,7 @@ Often like a dull screen or a memo. Some common versions:
 - **A schedule built by software** to match a forecast, with hours that move every week.
 - **A metric that replaced the mission.** A clinic judged on visits per hour, a call center on call length. The Decoder calls this [Metric-Mission Substitution](/playbook/metric-mission-substitution).
 - **A staffing formula** set two levels up that never counts the hard nights.
-- **A decision split across so many people** that nobody owns it. See [Diffusion of Responsibility](/playbook/diffusion-of-responsibility).
+- **A decision split across so many people** that nobody owns it. Psychologists John Darley and Bibb Latané named this diffusion of responsibility in their 1968 studies of bystanders. See [Diffusion of Responsibility](/playbook/diffusion-of-responsibility).
 - **A structural problem handed back to you** as a personal one: "You need better time management," on a shift that's two people short. That's [Individualization of Systemic Issues](/playbook/individualization-of-systemic-issues).
 
 [Algorithmic management](ch:algorithmic-management) covers the software side in detail, and [The moving target](ch:the-moving-target) covers quotas that keep rising.
