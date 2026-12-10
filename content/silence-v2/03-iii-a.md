@@ -50,7 +50,9 @@ This door went worst. Of the men in the study, 23.4 percent called a domestic vi
 
 Among the callers asked for details, 63.9 percent were told, "We only help women." When men described their calls in their own words, 16.4 percent said hotline staff made fun of them.
 
-Local domestic violence programs were no better. In the paper's text, 49.9 percent of the men who went to one heard the same "only women" line, 40.2 percent were accused of being the batterer, and 15.2 percent said staff made fun of them.
+Local domestic violence programs did a little better on helpfulness (44.8 percent of the men who went found one helpful), but many men heard the same things.
+
+In the paper's text, 49.9 percent of the men who went to one heard the same "only women" line, 40.2 percent were accused of being the batterer, and 15.2 percent said staff made fun of them.
 
 The paper's Table 3 gives higher figures for the first two (78.3 and 63.9 percent) from a smaller count of men. Read either way, at least four in ten of the men who went to a program met each of those two responses.
 

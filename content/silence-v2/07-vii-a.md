@@ -187,7 +187,9 @@ If you're a young man, The Trevor Project, for LGBTQ+ young people: call 1-866-4
 
 Shelters are harder. Federal law bars VAWA-funded programs, the ones paid through the Violence Against Women Act's grants, from discriminating based on gender identity.
 
-But a January 2025 executive order, Executive Order 14168, told federal agencies to make sure spaces set aside for women or men are set by sex, not gender identity. How programs handle that varies, and it may still be changing.
+But a January 2025 executive order, Executive Order 14168, told federal agencies to make sure intimate spaces set aside for women or men are set by sex, not gender identity.
+
+The same order says it must be carried out consistent with existing law, and the VAWA rule is still in the statute. How programs handle the two together varies, and it may still be changing.
 
 So ask on the phone, before you go: "I'm a trans man. Where would you house me, and who would know I'm trans?" A program that can't place you may still pay for a hotel or find a safe bed. What programs often offer men instead is in [Shelters for men, and their real limits](ch:shelters-for-men).
 

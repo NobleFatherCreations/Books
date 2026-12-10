@@ -136,7 +136,7 @@ They load the duffel, Ahmad's tools, his winter gear and the box of his father's
 :::
 
 ::: try The papers on your phone
-If your partner is out of the house today, then take three minutes to photograph your driver's license, passport, birth certificate and Social Security card, and send the photos to an email account your partner doesn't know about. Delete them from the phone's camera roll once they're sent.
+If your partner is out of the house today, then take three minutes to photograph your driver's license, passport, birth certificate and Social Security card, and send the photos to an email account your partner doesn't know about. Once they're sent, delete them from the phone's camera roll and from its recently deleted folder.
 :::
 
 Leaving is the start of a stretch with its own surprises. [The first six months](ch:the-first-six-months) covers what tends to come next.

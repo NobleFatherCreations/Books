@@ -335,7 +335,7 @@ The rest of this book is written for the US. This page gives you your own countr
 
 - Emergency: 000.
 - 1800RESPECT: 1800 737 732. Open 24 hours. It says it supports everyone affected by domestic, family and sexual violence, including men.
-- MensLine Australia: 1300 78 99 78. Free and open 24 hours, for men, with counsellors who know family violence.
+- MensLine Australia: 1300 78 99 78. Free and open 24 hours, for men, with counselors who know family violence.
 - Lifeline: 13 11 14.
 
 ## Who do I call in Ireland?

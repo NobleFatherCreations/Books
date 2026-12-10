@@ -264,7 +264,7 @@ short: If you hit your wife back, or your husband or boyfriend, that one act doe
 ## The two-minute version
 - If you're in danger right now, call 911. [If you're not safe right now](ch:if-youre-not-safe-right-now) has the steps for tonight.
 - Stopping harm, lashing out and getting even are three different things. Self-defense law is state law, and only a lawyer can tell you how it applies.
-- Tonight: get out of the room, write down exactly what happened, including what you did, and talk about it to a lawyer before anyone else.
+- Tonight: get out of the room, write down exactly what happened for your lawyer, including what you did, and talk about it to a lawyer before anyone else.
 - Then plan how you'll get out before the next fight reaches that point.
 :::
 
@@ -309,13 +309,15 @@ The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or te
 
 ## What goes in my notes tonight?
 
-Write it tonight or first thing tomorrow, while it's fresh. What led up to it and for how long. What your partner did, word for word where you can. What you did, including the part you're not proud of. Where each of you was hurt. Who was there, and when you left.
+Write it tonight or first thing tomorrow, while it's fresh, and write it for your lawyer: put "For my lawyer" at the top.
 
-Photograph your own injuries with the date, and again when bruises show. Keep the notes somewhere your partner can't reach. [What to document, starting today](ch:what-to-document-starting-today) has the format.
+What led up to it and for how long. What your partner did, word for word where you can. What you did, including the part you're not proud of. Where each of you was hurt. Who was there, and when you left.
+
+Photograph your own injuries with the date, and again when bruises show. Keep the notes where your partner and everyone else can't reach them, and don't share them or post about the night. Ask the lawyer early how to keep them private. [What to document, starting today](ch:what-to-document-starting-today) has the format.
 
 ## Why put the bad part in?
 
-Because it's true, and because it's going to come out. If your partner calls the police or files for an order, your shove will be in their account. A record that already holds it, with the hour before it, is far stronger than one that pretends it didn't happen.
+Because it's true, and because it's going to come out. If your partner calls the police or files for an order, your shove will be in their account. A lawyer who knows about it from you, with the hour before it, can plan for it. One who first hears it from the other side can't.
 
 The truth also goes to your lawyer, all of it, including what makes you look worst. A lawyer can only defend the night that actually happened.
 
@@ -512,7 +514,7 @@ That's more common than either side of this library tends to admit. Studies of c
 
 Having done both means you've been on the receiving end of a partner's control, fear or violence, and have also, in this relationship or another, used control, fear or force yourself. Both facts stand. Neither one erases the other, and neither one gets to be the excuse for the other.
 
-It doesn't mean the two sides are equal. One person may still hold most of the power. It means you have work on both sides.
+The two sides needn't be equal, and one person may still hold most of the power. You still have work on both sides.
 
 ::: pull
 Being harmed doesn't erase harm you've done.
