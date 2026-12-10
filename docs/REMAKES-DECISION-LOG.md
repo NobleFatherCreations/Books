@@ -8,7 +8,7 @@ Every decision Claude made on the owner's behalf is listed here with its reason,
 | # | Decision | Why |
 |---|---|---|
 | S1 | Order: At Will, then The Silence, The Slow Take, The Loop. | Owner said At Will first; the rest follow BOOK-FLOW-V4 §7. |
-| S2 | Writing agents run one at a time, one source file (about five chapters) each, on the highest model offered. | CLAUDE.md dispatch rules; the Weighing showed big one-shot agents fail; owner asked for the highest-level agent. |
+| S2 | Writing agents run one at a time, one source file (about five chapters) each, on the highest model offered. The top model (Fable) returned "out of usage credits" on 10 Dec, so writing runs on Opus, the next tier. | CLAUDE.md dispatch rules; the Weighing showed big one-shot agents fail; owner asked for the highest-level agent. |
 | S3 | Every chapter follows the Weighing v5 chapter standard (question headings, scene, recall, try, handoff, Sources) with a shape chosen per chapter. | It is the strongest chapter format the owner has approved. |
 | S4 | Past mistakes are written into each brief as hard rules and checked by script (repetition, refrains, one term = one meaning, place-less law, credits, sources). | BOOK-FLOW-V4 §5 lessons; owner asked that previous mistakes not repeat. |
 | S5 | Browser-based checks (screenshots at 375 and 1440, axe, overflow, reduced motion) cannot run on this machine: there is no Chromium and installing one is barred. Design is built and checked structurally; the browser guards must run before any deploy. | CLAUDE.md: never run `playwright install`; owner rule on installs. |
@@ -21,3 +21,4 @@ Every decision Claude made on the owner's behalf is listed here with its reason,
 | A2 | Places: US only, federal first, then "in most states", then named states. | Owner, 10 Dec. |
 | A3 | Depth: full coverage, no word target; outline of 83 chapters in 9 parts. | Owner, 10 Dec ("full coverage"); outline in `content/atwill-v2/EXPANSION-OUTLINE.md`. |
 | A4 | Example-story label: "Made up. You've worked with them." | Shortest of the four drafts, reads in one glance at a phone, says both "invented" and "true to life"; the other three lean on a single job type (shifts, office, clocking in) and At Will spans all jobs. |
+| A5 | The pilot (01-i-a) is the quality bar; brief tuned after it: a little more friend-talk inside legal lists, don't reuse the brief's own examples, thinking exercises go in a printable sheet, facts already explained get a short line plus a link. | Read the pilot in full; it was accurate and clean but a touch formal in the legal lists. |
