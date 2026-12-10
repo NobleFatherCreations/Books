@@ -57,3 +57,17 @@ Writers append here anything they could not verify on an official source. Each l
 - the-one-who-left-and-was-erased: McLaren Macomb (2023) still applied as of June 2026 per Venable, with the Board signaling review; the chapter says only that the rules are "in flux as of December 2026" and defers to the-severance-agreement. That chapter's writer should state the current rule.
 - the-one-who-left-and-was-erased: "Why someone was let go ... are working conditions" applies the NLRB concerted-activity page's "working conditions" language to a coworker's discharge; no NLRB page saying so in those words was opened.
 - the-one-who-left-and-was-erased: ECI figures (46 / 64 / 49 percent, 2,845 US employees) are perceived retaliation, from ECI's 2024 U.S. Trends report on the 2023 GBES.
+
+## 03-iii-a (written 2026-12-10)
+
+- the-severance-agreement: McLaren Macomb stated as still Board law as of December 2026, applied again in Prime Communications (April 2026), with GC Carey asking the Board to overrule it and a Republican majority since Member Macy's August 2026 confirmation. Sources are law firm and NLRB-watcher posts (Franczek, NLRB Edge, Jeffer Mangels, the last dated Dec 3, 2026); no NLRB decision page was opened. Recheck before every redeploy.
+- non-competes: "A federal court in Texas set the rule aside in August 2024" (Ryan, LLC v. FTC). The August date is from general reporting; the Federal Register removal notice confirms the vacatur but its date was not checked against the court order itself.
+- non-competes: Minnesota's July 1, 2023 start date comes from SHRM and law firm summaries, not the statute page.
+- non-competes: "state courts usually ask whether the limits are reasonable" is a general statement with no single source cited.
+- non-competes / stay-or-pay: Washington 2026 threshold ($126,858.83), Illinois ($75,000 rising to $80,000 on Jan 1, 2027) and Massachusetts rules change on set schedules; recheck yearly.
+- stay-or-pay-clauses: Cornell 2020 "nearly 10 percent" figure is secondhand, as cited in the CFPB's July 2023 report (which cites Bloomberg). NNU 44.8 percent also as cited there.
+- stay-or-pay-clauses: California AB 1697 (delay to Jan 1, 2027, signed Sept 30, 2026) verified through Mayer Brown and SHRM only; leginfo.legislature.ca.gov could not be reached.
+- stay-or-pay-clauses: New York Trapped at Work effective date. Some law firms say February 13, 2027; the NY DOL page says December 19, 2026, which the chapter uses.
+- stay-or-pay-clauses: whether the FLSA "free and clear" rule (29 CFR 531.35) reaches a training repayment turns on facts; the chapter sends readers to DOL or their state labor department rather than saying it applies.
+- the-severance-agreement: "States treat severance differently when you apply for unemployment" is general; no state-by-state source was checked. Defers to unemployment-benefits.
+- the-severance-agreement: EEOC Q&A on waivers is dated 2009; a newer EEOC page was not found.

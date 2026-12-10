@@ -646,9 +646,15 @@
    "title": "HR is not your friend",
    "minutes": 8,
    "keyword": "is HR on my side",
-   "keywords2": [],
+   "keywords2": [
+    "does HR protect employees",
+    "is HR confidential"
+   ],
    "decoder": [
-    "performance-framework-manipulation"
+    "performance-framework-manipulation",
+    "hr-shielding",
+    "silence-as-policy",
+    "institutional-betrayal"
    ],
    "heavy": false
   },
@@ -659,8 +665,13 @@
    "title": "The NDA",
    "minutes": 7,
    "keyword": "employee NDA",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can an NDA stop me reporting harassment",
+    "confidentiality agreement employee rights"
+   ],
+   "decoder": [
+    "silence-as-policy"
+   ],
    "heavy": false
   },
   {
@@ -670,8 +681,13 @@
    "title": "Non-competes",
    "minutes": 7,
    "keyword": "non-compete agreement",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "are non-competes enforceable 2026",
+    "non-compete ban by state"
+   ],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
    "heavy": false
   },
   {
@@ -681,9 +697,12 @@
    "title": "The arbitration clause you signed",
    "minutes": 7,
    "keyword": "forced arbitration employment",
-   "keywords2": [],
+   "keywords2": [
+    "can I sue if I signed arbitration agreement",
+    "employment arbitration opt out"
+   ],
    "decoder": [
-    "legal-abuse"
+    "legal-administrative-threats"
    ],
    "heavy": false
   },
@@ -694,9 +713,13 @@
    "title": "Stay-or-pay clauses",
    "minutes": 6,
    "keyword": "training repayment agreement",
-   "keywords2": [],
+   "keywords2": [
+    "stay or pay clause",
+    "do I have to pay back sign-on bonus"
+   ],
    "decoder": [
-    "obligation-contracts"
+    "obligation-contracts",
+    "debt-bondage"
    ],
    "heavy": false,
    "new": true
@@ -708,8 +731,14 @@
    "title": "The severance agreement",
    "minutes": 6,
    "keyword": "severance agreement",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how long to sign severance agreement",
+    "negotiate severance package"
+   ],
+   "decoder": [
+    "paid-silence",
+    "managed-exit"
+   ],
    "heavy": false,
    "new": true
   },

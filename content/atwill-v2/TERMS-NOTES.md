@@ -51,3 +51,12 @@ Writers append each named idea, its originator and year, with the source. These 
 - Organizational silence: Elizabeth W. Morrison and Frances J. Milliken, Academy of Management Review 25(4), 706-725 (2000). https://academicnewsletter.sufe.edu.cn/info/367840
 - Predictability pay, fair workweek: statutory and policy terms (Oregon BOLI; The Shift Project's count). Not credited to a person.
 - Decoder page names used as labels only: Favor Debt, The Gratitude Prison, Identity Hooking, The Burnout Machine, Boundary Testing, Punishment of Boundaries, Mobbing, Mobbing (route), Pile-Ons / Brigading, Contribution Erasure, Narrative Monopoly.
+
+## 03-iii-a
+
+- Institutional betrayal: Carly Parnitzke Smith and Jennifer J. Freyd, "Institutional betrayal", American Psychologist 69(6), 575-584 (2014). Freyd used the term earlier in her betrayal trauma work; the chapter credits the 2014 paper. https://pure.psu.edu/en/publications/institutional-betrayal/
+- Weingarten rights: named after NLRB v. J. Weingarten, Inc., 420 U.S. 251 (1975). https://www.law.cornell.edu/supremecourt/text/420/251
+- TRAPs (training repayment agreement provisions): term as used in the CFPB's Issue Spotlight on employer-driven debt (July 2023); who coined it was not verified, so the chapter credits only the report's use. https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-consumer-risks-posed-by-employer-driven-debt/full-report/
+- Garden leave: statutory term in Massachusetts General Laws c.149, §24L ("garden leave clause"). Not credited to a person.
+- Stay-or-pay, forced arbitration, severance, non-disparagement: plain legal and policy terms. Not credited to a person.
+- Decoder page names used as labels only: HR Shielding, Silence as Policy, Institutional Betrayal, Systemic Entrapment, Legal / Administrative Threats, Debt Bondage, The Debt Prison, Paid Silence, Managed Exit.
