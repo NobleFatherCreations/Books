@@ -194,3 +194,9 @@ Writers append each named idea, its originator and year, with the source. These 
 - Numbing; red flag versus old alarm; getting better: the book's own plain terms, defined in its own words (homes: drinking-numbing-and-the-3am-thoughts, dating-again, what-you-can-still-have); not coinages.
 - Masculine norms and help seeking (SI4): Addis and Mahalik (2003), linked to its home (shame-specifically); cited again in your-body-afterwards.
 - Decoder page names used as labels only: Moral Outrage as Weapon, Sleep Deprivation, Fear Installation, Isolation, Love Bombing, Idealize-Devalue-Discard Cycle, Premature Trust Extraction, Minimization.
+
+## 11-back
+
+- terms-and-who-coined-them is the glossary built from every entry above. New checks in this pass: Dutton and Painter 1981, Victimology 6(1-4):139-155 (https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/traumatic-bonding); UCCJEA approved 1997 by NCCUSL (https://www.ojp.gov/ncjrs/virtual-library/abstracts/uniform-child-custody-jurisdiction-and-enforcement-act); NISVS launched 2010 (https://archive.cdc.gov/www_cdc_gov/media/releases/2011/p1214_sexual_violence.html); perspecticide credited as "used by Stark (2007), spread by Fontes (2015), first use not confirmed" (https://www.domesticshelters.org/articles/gaslighting/perspecticide-erased-by-your-partner); intimate terrorism credited to Johnson's 2008 book with his 1995 names, first use of the newer names not confirmed (Johnson and Ferraro 2000 abstract doesn't use them: https://experts.nau.edu/en/publications/research-on-domestic-violence-in-the-1990s-making-distinctions/).
+- Learned helplessness: Martin Seligman and Steven Maier (1967), revised 2016; used in the book only as the Decoder's page name (what-help-exists). https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136
+- what-this-book-might-have-wrong: no new terms; names Stark, the Duluth wheel and Johnson by link only.

@@ -1600,8 +1600,12 @@
    "n": 80,
    "title": "What this book might have wrong",
    "minutes": 6,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "is this book biased",
+   "keywords2": [
+    "male domestic violence victims research limits",
+    "book for abused men corrections",
+    "abused men research gaps"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
@@ -1613,8 +1617,27 @@
    "title": "Terms and who coined them",
    "minutes": 6,
    "keyword": "domestic abuse terms",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "who coined coercive control",
+    "DARVO meaning",
+    "domestic violence terms and definitions"
+   ],
+   "decoder": [
+    "gaslighting",
+    "coerced-debt",
+    "darvo",
+    "hoovering-relief-bait",
+    "institutional-betrayal",
+    "intermittent-reinforcement-push-pull",
+    "learned-helplessness",
+    "perspecticide",
+    "reproductive-coercion",
+    "sexual-coercion",
+    "sunk-cost-exploitation",
+    "trauma-bonding",
+    "flying-monkeys-proxy-recruitment",
+    "love-bombing"
+   ],
    "heavy": false,
    "new": true
   }

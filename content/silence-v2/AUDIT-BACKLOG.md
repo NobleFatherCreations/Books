@@ -95,3 +95,10 @@
 - [ ] Kjærvik and Bushman (venting meta-analysis) figures come from Ohio State's news release; confirm on the journal abstract.
 - [ ] SAMHSA National Helpline page dated June 2023 (24/7, referrals only); recheck at freeze.
 - [ ] Crisis Text Line not used (not in the §5 table); decide whether to add a verified line.
+
+## From 11-back (2026-12-10)
+- [ ] Dutton and Painter citation found: Victimology 6(1-4), 139-155. Add to 03-iii-b sources.
+- [ ] Arizona HB 2995: 09-ix-b cites Laws 2026 ch. 263 "approved June 22, 2026" (chaptered PDF); glossary says "in 2026". Consistent enough; confirm the chaptered PDF at freeze.
+- [ ] "Intimate terrorism" first use and "perspecticide" coiner unconfirmed; glossary says so.
+- [ ] outside-the-us still a stub (written with 00-start).
+- [x] Plan keyword for what-this-book-might-have-wrong was empty; set at accept.
