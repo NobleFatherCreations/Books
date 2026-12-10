@@ -22,3 +22,11 @@ Things the Phase 3.5 audits must clear before content freeze. Writers' unverifie
 - Fixed: diffusion of responsibility now credited to Darley and Latané (1968) at its first use in 04-iv-b.
 - Tier A still uncredited, to verify and credit at first use (needs web search): breadcrumbing (02-ii-a, the scanner names Navarro: confirm who coined it before crediting anyone), tone policing (04-iv-a, the scanner names the Robot Hugs comic, 2015: confirm).
 - Tier B to credit in terms-and-who-coined-them or at first use: flying monkeys (Baum's Oz, as a metaphor), emotional labor (Arlie Hochschild, 1983), psychological safety (Amy Edmondson, 1999; William Kahn, 1990), social proof (Robert Cialdini, 1984), fractal (Mandelbrot: the book's own Fractal framework is the owner's, say so), and the "partly" ones: gaslighting (play 1938, film 1944; Robin Stern), DARVO (Freyd 1997) at every chapter that uses it, burnout (Freudenberger 1974; Maslach), mobbing (Leymann).
+
+## From the 06-vi-a pass (2026-12-10)
+- [ ] EEOC quorum and its January 2026 votes are sourced to law-firm write-ups; confirm on eeoc.gov at freeze.
+- [ ] NLRB: Cemex (2023) current status kept general ("challenged in court"); recheck at freeze.
+- [ ] 05-v-c unemployment chapter quotes weekly claims for the week ending Nov 28, 2026: refresh or drop at freeze.
+- [ ] Dept. of Labor state unemployment comparison is the 2023 edition; 01-i-b cites 2022. Align to the newest edition.
+- [x] EEOC charge counts reconciled (05-v-a, 05-v-c, 06-vi-a all FY2026).
+- [ ] 06-vi-b whistleblowing: OSHA FY2023 counts (3,649 decided, 509 settled, 23 merit) were read by a fetch tool from a table; recheck against whistleblowers.gov at freeze.

@@ -1385,8 +1385,15 @@
    "title": "Legal advice with no money",
    "minutes": 7,
    "keyword": "free employment lawyer",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "free legal advice for employment",
+    "employment lawyer contingency fee",
+    "legal aid for workers",
+    "how to afford an employment lawyer"
+   ],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
    "heavy": false
   },
   {
@@ -1396,10 +1403,15 @@
    "title": "Whistleblowing",
    "minutes": 9,
    "keyword": "whistleblower protection",
-   "keywords2": [],
+   "keywords2": [
+    "whistleblower retaliation",
+    "how to report my employer anonymously",
+    "osha whistleblower complaint deadline",
+    "sec whistleblower program"
+   ],
    "decoder": [
     "performance-framework-manipulation",
-    "legal-abuse"
+    "silence-as-policy"
    ],
    "heavy": false
   },
@@ -1410,8 +1422,16 @@
    "title": "If you can’t leave yet",
    "minutes": 6,
    "keyword": "how to survive a toxic job",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "stuck in a toxic job",
+    "cant afford to quit my job",
+    "how to cope with a toxic job",
+    "plan to quit my job"
+   ],
+   "decoder": [
+    "future-faking",
+    "sunk-cost-exploitation"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1422,8 +1442,14 @@
    "title": "Job hunting while it’s happening",
    "minutes": 6,
    "keyword": "why are you leaving your current job answer",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "job hunting while employed",
+    "can I get fired for looking for another job",
+    "how to explain leaving a toxic job in an interview"
+   ],
+   "decoder": [
+    "loyalty-testing"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1434,8 +1460,16 @@
    "title": "Looking after yourself while you fight",
    "minutes": 6,
    "keyword": "toxic job affecting mental health",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to cope with a toxic workplace",
+    "is my eap confidential",
+    "work stress cant sleep",
+    "therapy for work stress"
+   ],
+   "decoder": [
+    "minimization",
+    "self-gaslighting-induction"
+   ],
    "heavy": true,
    "new": true
   },
@@ -1446,8 +1480,14 @@
    "title": "Leaving well",
    "minutes": 7,
    "keyword": "how to quit a toxic job",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "do I have to give two weeks notice",
+    "how to write a resignation letter",
+    "should I accept a counteroffer"
+   ],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
    "heavy": false
   },
   {

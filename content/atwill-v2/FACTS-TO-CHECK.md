@@ -224,3 +224,45 @@ Not verified, so left out or stated generally (recheck before freeze):
 - Gallup 2026 union approval figures: Gallup pages returned server errors; not used.
 - How long WHD investigations take: no official figure found; chapter says "often months".
 - Arbitration agreements don't bar EEOC charges: stated by link to 03-iii-a, not reopened.
+
+## 06-vi-b (written 2026-12-10)
+Facts used, each with the page it was verified at (opened 10 Dec 2026; some through the fetch tool's stored copy dated Oct-Dec 2026):
+- LSC funds 129 independent nonprofit legal aid organizations in every state, DC and territories; "Find legal aid" tool; LawHelp.org: https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help
+- LSC income limit 125% of poverty guidelines, effective Jan 26, 2026: $19,950 (1 person), $41,250 (4), 48 states and DC; 200% chart as reference for exceptions (45 CFR 1611.3-1611.5): https://www.govinfo.gov/content/pkg/FR-2026-01-26/html/2026-01431.htm
+- CFPB: contact a lawyer referral service through state or local bar; legal aid; ask about up-front fee and paying if you lose: https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-a-lawyer-en-1549/
+- California certified lawyer referral services: consultation at reduced or no fee: https://www.calbar.ca.gov/Public/Free-Legal-Information/Before-Selecting-an-Attorney/How-a-Certified-Lawyer-Referral-Service-Works
+- Florida Bar: contingency fee = part of recovery, no fee unless you win; costs may be owed even if you lose unless contract says otherwise; contract in writing, signed, stating percentage; caps in certain cases: https://www.floridabar.org/public/consumer/pamphlet003/
+- FLSA 216(b): court "shall" allow reasonable attorney's fee paid by defendant: https://www.law.cornell.edu/uscode/text/29/216
+- Title VII 2000e-5(k): court "may" allow prevailing party reasonable attorney's fee: https://www.law.cornell.edu/uscode/text/42/2000e-5
+- NELA: 3,400+ member lawyers, all 50 states and DC (JAN listing): https://AskJAN.org/resources/National-Employment-Lawyers-Association.cfm ; Find A Lawyer directory: https://nela.org/
+- UT Employment Rights Clinic: students represent low-income workers recovering unpaid wages: https://law.utexas.edu/clinics/employment-rights/
+- OSHA enforces 25 whistleblower statutes: 30 days (OSH Act 11(c), CAA, CERCLA, FWPCA, SDWA, SWDA, TSCA), 60 (ISCA), 90 (AHERA, AIR21, AMLA), 180 (ACA, CAARA, CFPA, CPSIA, ERA, FRSA, FSMA, MAP-21, NTSSA, PSIA, SOX, SPA, STAA, TFA); calendar days: https://whistleblowers.gov/sites/wb/files/2024-09/Whistleblower-Statutes-Summary-Chart.pdf ("more than 20 statutes": https://www.whistleblowers.gov/whistleblower_acts-desk_reference)
+- OSHA filing: online, letter by mail/fax/email, phone, in person; any language; no specific form; can't be anonymous; deadlines 30-180 days from when adverse action occurs and is communicated: https://www.whistleblowers.gov/complaint_page
+- OSHA FY2023: 3,649 determinations; 23 merit, 509 settled: https://www.whistleblowers.gov/factsheets_page/statistics/FY2023 (counts read from the table by the fetch tool; recheck the raw table, and look for FY2024-25 data)
+- SEC awards 10-30% when sanctions exceed $1 million: https://www.sec.gov/enforcement-litigation/whistleblower-program
+- Dodd-Frank retaliation protection only for those who report to the SEC (2018 Supreme Court decision), in writing, before the retaliation; Rule 21F-17(a): https://www.sec.gov/whistleblower/retaliation
+- Anonymous tip allowed; anonymous award claim needs an attorney; TCR portal or Form TCR by mail/fax: https://www.sec.gov/files/formtcr.pdf ; https://www.sec.gov/complaint/info_tipscomplaint.shtml
+- SEC FY2025: about 27,000 tips; more than $60 million to 48 whistleblowers: https://sec.gov/files/fy25-annual-whistleblower-report.pdf
+- False Claims Act: filed under seal at least 60 days; relator 15-25% if government proceeds, 25-30% if not; retaliation relief incl. reinstatement and double back pay; 3 years: https://www.law.cornell.edu/uscode/text/31/3730
+- DOJ FY2025: 1,297 qui tam suits filed, highest in a single year; recoveries over $6.8B: https://www.justice.gov/index%2Ephp/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025
+- Federal employees: protected disclosure categories; channels (supervisor, IG, OSC, Congress); classified info via IG or OSC; OSC complaint required before MSPB IRA appeal: https://oig.justice.gov/sites/default/files/2026-07/Your%20Rights%20When%20Reporting%20Wrongs%20v2026.pdf
+- Gollwitzer 1999, implementation intentions, abstract: https://www.socmot.uni-konstanz.de/sites/default/files/99_Gollwitzer_Implementation_Intentions.pdf
+- Fed SHED 2025: 55% had three months of expenses saved (callback to 01-i-a): https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm
+- FLSA: paid for all hours worked, including time "suffered or permitted" to work; overtime after 40: https://www.dol.gov/agencies/whd/compliance-assistance/handy-reference-guide-flsa
+- JOLTS: 3.3 million quits, October 2026 (released Dec 1, 2026): https://www.bls.gov/news.release/jolts.nr0.htm
+- APA 2023 Work in America: toxic vs not toxic, mental health fair/poor 58% vs 21%; intend to look for new job 58% vs 27%: https://www.apa.org/pubs/reports/work-in-america/2023-workplace-health-well-being
+- California Labor Code 432.3: no seeking salary history; pay scale on reasonable request; employers with 15+ post pay scale: https://www.dir.ca.gov/dlse/California_Equal_Pay_Act.htm
+- Sonnentag and Fritz 2007, four recovery experiences: https://kops.uni-konstanz.de/entities/publication/901f4299-e3f5-46af-99cb-a27bdd4bca71
+- CDC: 7+ hours for adults 18-60; consistent schedule, screens off 30 min before bed, no large meals/alcohol before bed, no afternoon/evening caffeine: https://www.cdc.gov/sleep/about/index.html
+- HRSA health centers: fees adjusted to income and family size; serve everyone even if they can't pay; mental health care, therapists and social workers on staff: https://bphc.hrsa.gov/about/what-is-a-health-center
+- OPM (federal EAPs): no disclosure without permission (42 CFR Part 2); exceptions suspected child abuse/neglect, threatened crime harming others or substantial property damage; signed release examples: https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/under-what-circumstances-can-information-about-me-be-disclosed-from-the-eap-without-my-permission/ and https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/im-afraid-that-if-i-go-to-the-employee-assistance-program-eap-for-help-my-supervisor-will-find-out-can-this-happen/
+- EEOC investigation about 10 months on average (carried from 06-vi-a): https://www.eeoc.gov/what-you-can-expect-after-you-file-charge
+- Final paycheck: no federal requirement to pay immediately; some states require it: https://www.dol.gov/general/topic/wages/lastpaycheck
+- OWBPA waivers: 21 days (45 in group programs), 7 days to revoke, written advice to consult attorney; waiver can't stop an EEOC charge: https://www.eeoc.gov/laws/guidance/qa-understanding-waivers-discrimination-claims-employee-severance-agreements
+
+Not verified, so left out or stated generally (recheck before freeze):
+- Private-sector EAP confidentiality rules (HIPAA/ERISA status varies by how the EAP is set up): chapter only tells readers to ask for the written policy; no legal claim made.
+- Typical contingency-fee percentages for employment cases: left out (only Florida's PI caps were seen).
+- State off-duty-conduct laws that might protect job hunting (Colorado, New York etc.): left out; chapter says at-will rules in most states allow firing for it.
+- Which legal aid offices take employment cases, and other funding rules: stated generally.
+- OSHA whistleblower outcome data newer than FY2023: not found; chapter uses FY2023.
