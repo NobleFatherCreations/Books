@@ -1,0 +1,685 @@
+{
+ "parts": [
+  {
+   "id": "i",
+   "title": "The setup",
+   "blurb": "Who this book is for, why later life is targeted, and the tension it holds without resolving: autonomy is real, and it is not the same thing as safety.",
+   "chapters": [
+    "this-is-written-for-the-son-or-the-daughter",
+    "why-later-life-is-targeted",
+    "capacity-and-the-fight-over-it",
+    "autonomy-is-not-safety",
+    "what-youll-get-wrong-first"
+   ]
+  },
+  {
+   "id": "ii",
+   "title": "What it looks like",
+   "blurb": "The recognition material — concrete, checkable signs, for an audience with different blind spots than any other book in this library.",
+   "chapters": [
+    "the-new-friend",
+    "the-isolating-child",
+    "the-phone-that-rings-at-the-same-time-every-day",
+    "romance-later",
+    "the-paperwork-that-appeared",
+    "the-will-that-changed",
+    "care-that-became-control",
+    "neglect-which-is-harder-to-see",
+    "when-its-exhaustion-rather-than-malice"
+   ]
+  },
+  {
+   "id": "iii",
+   "title": "Who does it",
+   "blurb": "Led with the hardest fact first: most of this is family.",
+   "chapters": [
+    "family-which-is-most-of-it",
+    "the-carer",
+    "the-professional",
+    "the-stranger-with-a-script",
+    "the-institution",
+    "the-spouse-when-its-always-been-like-this"
+   ]
+  },
+  {
+   "id": "iv",
+   "title": "The money",
+   "blurb": "Following it, the instruments that move it, and an honest account of what comes back once it’s gone.",
+   "chapters": [
+    "following-it",
+    "power-of-attorney",
+    "property-and-the-deed",
+    "pensions-and-equity-release",
+    "gifts-loans-and-the-line-between-them",
+    "what-to-freeze-first",
+    "when-money-has-already-gone"
+   ]
+  },
+  {
+   "id": "v",
+   "title": "The systems",
+   "blurb": "What exists, what it can actually compel, and its real limits — including the remedy that is itself frequently abused.",
+   "chapters": [
+    "capacity-assessments",
+    "guardianship-and-conservatorship",
+    "adult-protective-services",
+    "banks",
+    "care-home-complaints",
+    "when-police-are-the-right-call"
+   ]
+  },
+  {
+   "id": "vi",
+   "title": "Acting",
+   "blurb": "The hardest conversation in the book, the documentation, and the honest truth that the first attempt often doesn’t work.",
+   "chapters": [
+    "talking-to-your-parent-without-taking-their-dignity",
+    "talking-to-your-sibling",
+    "documentation",
+    "a-second-opinion-that-isnt-the-familys",
+    "when-the-intervention-fails",
+    "if-they-choose-to-stay",
+    "when-you-have-to-act-against-their-wishes",
+    "looking-after-yourself-in-this"
+   ]
+  },
+  {
+   "id": "vii",
+   "title": "The ledger",
+   "blurb": "The mirror, the reference sample, what this book might have wrong, and the fight that starts after they’re gone.",
+   "chapters": [
+    "am-i-the-one-benefiting",
+    "what-a-good-arrangement-actually-looks-like",
+    "what-this-book-might-have-wrong",
+    "when-they-die-and-the-fight-begins"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "slug": "this-is-written-for-the-son-or-the-daughter",
+   "part": "i",
+   "n": 1,
+   "title": "This is written for the son or the daughter",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "why-later-life-is-targeted",
+   "part": "i",
+   "n": 2,
+   "title": "Why later life is targeted",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "love-bombing"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "capacity-and-the-fight-over-it",
+   "part": "i",
+   "n": 3,
+   "title": "Capacity, and the fight over it",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "autonomy-is-not-safety",
+   "part": "i",
+   "n": 4,
+   "title": "Autonomy is not safety",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-youll-get-wrong-first",
+   "part": "i",
+   "n": 5,
+   "title": "What you’ll get wrong first",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-new-friend",
+   "part": "ii",
+   "n": 6,
+   "title": "The new friend",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-isolating-child",
+   "part": "ii",
+   "n": 7,
+   "title": "The isolating child",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-phone-that-rings-at-the-same-time-every-day",
+   "part": "ii",
+   "n": 8,
+   "title": "The phone that rings at the same time every day",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "romance-later",
+   "part": "ii",
+   "n": 9,
+   "title": "Romance, later",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-paperwork-that-appeared",
+   "part": "ii",
+   "n": 10,
+   "title": "The paperwork that appeared",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-will-that-changed",
+   "part": "ii",
+   "n": 11,
+   "title": "The will that changed",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "legal-abuse",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "care-that-became-control",
+   "part": "ii",
+   "n": 12,
+   "title": "Care that became control",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control",
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "neglect-which-is-harder-to-see",
+   "part": "ii",
+   "n": 13,
+   "title": "Neglect, which is harder to see",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-its-exhaustion-rather-than-malice",
+   "part": "ii",
+   "n": 14,
+   "title": "When it’s exhaustion rather than malice",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control",
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "family-which-is-most-of-it",
+   "part": "iii",
+   "n": 15,
+   "title": "Family, which is most of it",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation",
+    "love-bombing"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-carer",
+   "part": "iii",
+   "n": 16,
+   "title": "The carer",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control",
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-professional",
+   "part": "iii",
+   "n": 17,
+   "title": "The professional",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse",
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-stranger-with-a-script",
+   "part": "iii",
+   "n": 18,
+   "title": "The stranger with a script",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "love-bombing",
+    "isolation",
+    "administrative-escalation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-institution",
+   "part": "iii",
+   "n": 19,
+   "title": "The institution",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-spouse-when-its-always-been-like-this",
+   "part": "iii",
+   "n": 20,
+   "title": "The spouse, when it’s always been like this",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "following-it",
+   "part": "iv",
+   "n": 21,
+   "title": "Following it",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse",
+    "financial-control",
+    "legal-administrative-threats",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "power-of-attorney",
+   "part": "iv",
+   "n": 22,
+   "title": "Power of attorney",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "property-and-the-deed",
+   "part": "iv",
+   "n": 23,
+   "title": "Property and the deed",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "pensions-and-equity-release",
+   "part": "iv",
+   "n": 24,
+   "title": "Pensions and equity release",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "gifts-loans-and-the-line-between-them",
+   "part": "iv",
+   "n": 25,
+   "title": "Gifts, loans, and the line between them",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-to-freeze-first",
+   "part": "iv",
+   "n": 26,
+   "title": "What to freeze first",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-money-has-already-gone",
+   "part": "iv",
+   "n": 27,
+   "title": "When money has already gone",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "capacity-assessments",
+   "part": "v",
+   "n": 28,
+   "title": "Capacity assessments",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "guardianship-and-conservatorship",
+   "part": "v",
+   "n": 29,
+   "title": "Guardianship and conservatorship",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "adult-protective-services",
+   "part": "v",
+   "n": 30,
+   "title": "Adult protective services",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "banks",
+   "part": "v",
+   "n": 31,
+   "title": "Banks",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "care-home-complaints",
+   "part": "v",
+   "n": 32,
+   "title": "Care home complaints",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "when-police-are-the-right-call",
+   "part": "v",
+   "n": 33,
+   "title": "When police are the right call",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation",
+    "legal-administrative-threats",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "talking-to-your-parent-without-taking-their-dignity",
+   "part": "vi",
+   "n": 34,
+   "title": "Talking to your parent without taking their dignity",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "talking-to-your-sibling",
+   "part": "vi",
+   "n": 35,
+   "title": "Talking to your sibling",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "guilt-tripping"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "documentation",
+   "part": "vi",
+   "n": 36,
+   "title": "Documentation",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "monitoring-surveillance",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "a-second-opinion-that-isnt-the-familys",
+   "part": "vi",
+   "n": 37,
+   "title": "A second opinion that isn’t the family’s",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-the-intervention-fails",
+   "part": "vi",
+   "n": 38,
+   "title": "When the intervention fails",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "if-they-choose-to-stay",
+   "part": "vi",
+   "n": 39,
+   "title": "If they choose to stay",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation",
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-you-have-to-act-against-their-wishes",
+   "part": "vi",
+   "n": 40,
+   "title": "When you have to act against their wishes",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "looking-after-yourself-in-this",
+   "part": "vi",
+   "n": 41,
+   "title": "Looking after yourself in this",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "am-i-the-one-benefiting",
+   "part": "vii",
+   "n": 42,
+   "title": "Am I the one benefiting?",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-a-good-arrangement-actually-looks-like",
+   "part": "vii",
+   "n": 43,
+   "title": "What a good arrangement actually looks like",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-this-book-might-have-wrong",
+   "part": "vii",
+   "n": 44,
+   "title": "What this book might have wrong",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-they-die-and-the-fight-begins",
+   "part": "vii",
+   "n": 45,
+   "title": "When they die and the fight begins",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  }
+ ]
+}

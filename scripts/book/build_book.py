@@ -189,8 +189,8 @@ def page(slug, ch, pos):
            f'<a href="{MANIFEST["about_url"]}">Who made this →</a></p>'
            '<p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p></aside>'
            if slug not in K.CRISIS else "")
-    chrome = ('<div class="prog" aria-hidden="true"><i></i></div>'
-              f'<nav class="rail" aria-label="This chapter"><p class="r-loc">{loc_line(c)}</p><p class="r-t">{title_h}</p>'
+    chrome = (('<div class="prog" aria-hidden="true"><i></i></div>' if getattr(K, "PROGRESS", True) else "")   # a skin sets PROGRESS = False to drop the scroll bar (The Loop refuses progress mechanics)
+              + f'<nav class="rail" aria-label="This chapter"><p class="r-loc">{loc_line(c)}</p><p class="r-t">{title_h}</p>'
               + (f'<ol>{jump}</ol>' if h2s else "") +
               '<button class="leave" type="button" data-leave>Leave</button></nav>'
               '<nav class="dock" aria-label="Quick actions"><button type="button" data-mode-toggle aria-pressed="false" data-js>Just the steps</button>'

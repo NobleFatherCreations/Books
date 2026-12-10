@@ -1,0 +1,745 @@
+{
+ "parts": [
+  {
+   "id": "i",
+   "title": "The machine that has no motive",
+   "blurb": "Why this is different in kind from every other manipulation in this library — and why there is no villain to confront.",
+   "chapters": [
+    "you-are-reading-this-on-it",
+    "nobody-designed-this",
+    "the-asymmetry",
+    "what-it-optimises-for",
+    "the-eight-stages-ported"
+   ]
+  },
+  {
+   "id": "ii",
+   "title": "The mechanics",
+   "blurb": "The specific machinery, named. Everything here was tested against millions of people and kept because it won.",
+   "chapters": [
+    "variable-reward",
+    "the-removal-of-stopping-cues",
+    "the-interrupt",
+    "dark-patterns-the-interface-as-adversary",
+    "manufactured-obligation",
+    "the-numbers",
+    "outrage-as-fuel",
+    "ranking-is-an-argument"
+   ]
+  },
+  {
+   "id": "iii",
+   "title": "The economy",
+   "blurb": "Who pays, who is paid, and what is actually being sold. Follow the money and the design decisions stop being mysterious.",
+   "chapters": [
+    "you-are-not-the-customer",
+    "the-auction-in-two-hundred-milliseconds",
+    "what-it-knows-and-what-it-infers",
+    "the-consent-that-isnt",
+    "the-desperation-premium",
+    "where-the-money-actually-goes"
+   ]
+  },
+  {
+   "id": "iv",
+   "title": "The machine in other rooms",
+   "blurb": "This is not a social-media problem. The same machinery schedules your shifts, prices your groceries, and ranks your dates.",
+   "chapters": [
+    "algorithmic-management",
+    "the-gambling-convergence",
+    "optimised-against-your-success",
+    "the-manufactured-want",
+    "politics-honestly"
+   ]
+  },
+  {
+   "id": "v",
+   "title": "What it does to belief",
+   "blurb": "Manufactured agreement, the pipeline, the collapse of evidence — and an honest account of where the research is contested.",
+   "chapters": [
+    "manufactured-consensus",
+    "the-bubble-honestly",
+    "the-pipeline",
+    "nothing-is-true",
+    "synthetic-evidence"
+   ]
+  },
+  {
+   "id": "vi",
+   "title": "What it does to you",
+   "blurb": "Comparison at industrial scale, the performed self, the loss of unwatched life, and machines built to be exactly what you want.",
+   "chapters": [
+    "engineered-inadequacy",
+    "the-performed-self",
+    "the-loss-of-unobserved-life",
+    "attention-debt",
+    "parasocial-capture",
+    "synthetic-intimacy",
+    "preference-created"
+   ]
+  },
+  {
+   "id": "vii",
+   "title": "The counter",
+   "blurb": "What actually works, starting from the admission that you cannot out-willpower an optimiser.",
+   "chapters": [
+    "what-good-design-looks-like",
+    "why-just-delete-it-fails",
+    "changing-the-optimisation-target",
+    "friction-deliberately",
+    "withdrawal-honestly",
+    "rebuilding-attention-and-appetite",
+    "using-it-on-purpose"
+   ]
+  },
+  {
+   "id": "viii",
+   "title": "The ledger",
+   "blurb": "What this book might have wrong, how to help someone else, and what has to happen at a scale larger than you.",
+   "chapters": [
+    "the-algorithm-as-scapegoat",
+    "what-this-book-might-be-wrong-about",
+    "helping-someone-else",
+    "what-actually-works-and-what-is-coming"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "slug": "you-are-reading-this-on-it",
+   "part": "i",
+   "n": 1,
+   "title": "You are reading this on it",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "hoovering-relief-bait"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "nobody-designed-this",
+   "part": "i",
+   "n": 2,
+   "title": "Nobody designed this",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "algorithmic-manipulation",
+    "hoovering-relief-bait",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-asymmetry",
+   "part": "i",
+   "n": 3,
+   "title": "The asymmetry",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "gaslighting",
+    "sleep-deprivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-it-optimises-for",
+   "part": "i",
+   "n": 4,
+   "title": "What it optimises for",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-eight-stages-ported",
+   "part": "i",
+   "n": 5,
+   "title": "The eight stages, ported",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "algorithmic-manipulation",
+    "dark-patterns-ai-adaptive"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "variable-reward",
+   "part": "ii",
+   "n": 6,
+   "title": "Variable reward",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-removal-of-stopping-cues",
+   "part": "ii",
+   "n": 7,
+   "title": "The removal of stopping cues",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-interrupt",
+   "part": "ii",
+   "n": 8,
+   "title": "The interrupt",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "dark-patterns-the-interface-as-adversary",
+   "part": "ii",
+   "n": 9,
+   "title": "Dark patterns: the interface as adversary",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "guilt-tripping",
+    "cognitive-overload",
+    "manufactured-scarcity",
+    "dark-patterns-ai-adaptive"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "manufactured-obligation",
+   "part": "ii",
+   "n": 10,
+   "title": "Manufactured obligation",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-numbers",
+   "part": "ii",
+   "n": 11,
+   "title": "The numbers",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "outrage-as-fuel",
+   "part": "ii",
+   "n": 12,
+   "title": "Outrage as fuel",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "moral-outrage-as-weapon",
+    "contempt"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "ranking-is-an-argument",
+   "part": "ii",
+   "n": 13,
+   "title": "Ranking is an argument",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "you-are-not-the-customer",
+   "part": "iii",
+   "n": 14,
+   "title": "You are not the customer",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-auction-in-two-hundred-milliseconds",
+   "part": "iii",
+   "n": 15,
+   "title": "The auction in two hundred milliseconds",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-it-knows-and-what-it-infers",
+   "part": "iii",
+   "n": 16,
+   "title": "What it knows, and what it infers",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "monitoring-surveillance",
+    "sleep-deprivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-consent-that-isnt",
+   "part": "iii",
+   "n": 17,
+   "title": "The consent that isn’t",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "dark-patterns-ai-adaptive"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-desperation-premium",
+   "part": "iii",
+   "n": 18,
+   "title": "The desperation premium",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "where-the-money-actually-goes",
+   "part": "iii",
+   "n": 19,
+   "title": "Where the money actually goes",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "moral-outrage-as-weapon"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "algorithmic-management",
+   "part": "iv",
+   "n": 20,
+   "title": "Algorithmic management",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "micromanagement",
+    "algorithmic-manipulation",
+    "isolation",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-gambling-convergence",
+   "part": "iv",
+   "n": 21,
+   "title": "The gambling convergence",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "manufactured-scarcity"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "optimised-against-your-success",
+   "part": "iv",
+   "n": 22,
+   "title": "Optimised against your success",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-manufactured-want",
+   "part": "iv",
+   "n": 23,
+   "title": "The manufactured want",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "manufactured-urgency",
+    "dark-patterns-ai-adaptive",
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "politics-honestly",
+   "part": "iv",
+   "n": 24,
+   "title": "Politics, honestly",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "manufactured-scarcity",
+    "algorithmic-manipulation",
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "manufactured-consensus",
+   "part": "v",
+   "n": 25,
+   "title": "Manufactured consensus",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "pile-ons-brigading",
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-bubble-honestly",
+   "part": "v",
+   "n": 26,
+   "title": "The bubble, honestly",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-pipeline",
+   "part": "v",
+   "n": 27,
+   "title": "The pipeline",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "nothing-is-true",
+   "part": "v",
+   "n": 28,
+   "title": "Nothing is true",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "administrative-escalation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "synthetic-evidence",
+   "part": "v",
+   "n": 29,
+   "title": "Synthetic evidence",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "forged-screenshots-edited-evidence",
+    "accountability-reset",
+    "administrative-escalation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "engineered-inadequacy",
+   "part": "vi",
+   "n": 30,
+   "title": "Engineered inadequacy",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "algorithmic-manipulation",
+    "administrative-escalation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-performed-self",
+   "part": "vi",
+   "n": 31,
+   "title": "The performed self",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-loss-of-unobserved-life",
+   "part": "vi",
+   "n": 32,
+   "title": "The loss of unobserved life",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "attention-debt",
+   "part": "vi",
+   "n": 33,
+   "title": "Attention debt",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "parasocial-capture",
+   "part": "vi",
+   "n": 34,
+   "title": "Parasocial capture",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "algorithmic-manipulation",
+    "isolation",
+    "guilt-tripping"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "synthetic-intimacy",
+   "part": "vi",
+   "n": 35,
+   "title": "Synthetic intimacy",
+   "minutes": 11,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "preference-created",
+   "part": "vi",
+   "n": 36,
+   "title": "Preference, created",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-good-design-looks-like",
+   "part": "vii",
+   "n": 37,
+   "title": "What good design looks like",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "manufactured-urgency",
+    "hoovering-relief-bait",
+    "dark-patterns-ai-adaptive"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "why-just-delete-it-fails",
+   "part": "vii",
+   "n": 38,
+   "title": "Why “just delete it” fails",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "changing-the-optimisation-target",
+   "part": "vii",
+   "n": 39,
+   "title": "Changing the optimisation target",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "friction-deliberately",
+   "part": "vii",
+   "n": 40,
+   "title": "Friction, deliberately",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "withdrawal-honestly",
+   "part": "vii",
+   "n": 41,
+   "title": "Withdrawal, honestly",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "sleep-deprivation",
+    "accountability-reset"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "rebuilding-attention-and-appetite",
+   "part": "vii",
+   "n": 42,
+   "title": "Rebuilding attention and appetite",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "using-it-on-purpose",
+   "part": "vii",
+   "n": 43,
+   "title": "Using it on purpose",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "accountability-reset",
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-algorithm-as-scapegoat",
+   "part": "viii",
+   "n": 44,
+   "title": "The algorithm as scapegoat",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "dark-patterns-ai-adaptive",
+    "algorithmic-manipulation",
+    "administrative-escalation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-this-book-might-be-wrong-about",
+   "part": "viii",
+   "n": 45,
+   "title": "What this book might be wrong about",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "micromanagement",
+    "dark-patterns-ai-adaptive",
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "helping-someone-else",
+   "part": "viii",
+   "n": 46,
+   "title": "Helping someone else",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "monitoring-surveillance",
+    "sleep-deprivation",
+    "algorithmic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-actually-works-and-what-is-coming",
+   "part": "viii",
+   "n": 47,
+   "title": "What actually works, and what is coming",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "manufactured-urgency",
+    "legal-abuse",
+    "dark-patterns-ai-adaptive"
+   ],
+   "heavy": false
+  }
+ ]
+}
