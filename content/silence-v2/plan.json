@@ -583,8 +583,15 @@
    "title": "The three doors that were closed",
    "minutes": 8,
    "keyword": "abused men not believed",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "no one believes male domestic violence victims",
+    "domestic violence hotline turned me away",
+    "police didn't believe me abused man"
+   ],
+   "decoder": [
+    "institutional-betrayal",
+    "credibility-theft"
+   ],
    "heavy": false
   },
   {
@@ -594,8 +601,14 @@
    "title": "Shame, specifically",
    "minutes": 7,
    "keyword": "ashamed my wife hits me",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "why don't men report domestic abuse",
+    "ashamed my girlfriend hits me",
+    "male victim shame"
+   ],
+   "decoder": [
+    "shame-installation"
+   ],
    "heavy": false
   },
   {
@@ -605,8 +618,14 @@
    "title": "“I could have stopped it”",
    "minutes": 8,
    "keyword": "why didn't I stop her",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "why didn't I fight back",
+    "I could have stopped her",
+    "why men don't hit back"
+   ],
+   "decoder": [
+    "victim-blaming"
+   ],
    "heavy": false
   },
   {
@@ -616,8 +635,15 @@
    "title": "Being bigger",
    "minutes": 6,
    "keyword": "can a woman abuse a bigger man",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can a smaller woman abuse a man",
+    "afraid of my wife",
+    "self defense against wife"
+   ],
+   "decoder": [
+    "fear-installation",
+    "behavior-control"
+   ],
    "heavy": false
   },
   {

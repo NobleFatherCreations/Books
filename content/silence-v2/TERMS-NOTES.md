@@ -43,3 +43,14 @@ Writers append each named idea, its originator and year, with the source. These 
 - Emotional blackmail through self-harm threats: described in the book's own words; love is respect's wording ("a form of emotional abuse") quoted. FOG/Emotional Blackmail (Forward and Frazier 1997) not invoked here. Chapter: if-they-threaten-to-hurt-themselves (home). https://www.loveisrespect.org/resources/what-to-do-if-your-partner-threatens-suicide/
 - Using children as leverage; children as messengers; being undermined as a parent: plain descriptive terms defined in the book's own words (home the-children-as-leverage); not coinages.
 - Decoder page names used as labels only: Intimidation, Harm to Pets or Property, Minimization, Emotional Blackmail via Self-Harm Threats, Guilt-Tripping, Baiting, Preemptive Accusation / Complaint Weaponization, DARVO, Children as Leverage, Loyalty Binds, Triangulation; routes The DARVO Cascade, The Weaponized Child.
+
+## 03-iii-a
+
+- Testimonial injustice (with identity prejudice): Miranda Fricker, *Epistemic Injustice: Power and the Ethics of Knowing* (Oxford University Press, 2007). Chapter: the-three-doors-that-were-closed (home). https://iep.utm.edu/epistemic-injustice/
+- Institutional betrayal: Jennifer J. Freyd, used in her talks from 2008 (earliest publication on her page: Platt, Barton and Freyd 2009). Chapter: the-three-doors-that-were-closed. https://dynamic.uoregon.edu/jjf/institutionalbetrayal/
+- Shame versus guilt (the SI4 principle): Helen Block Lewis (1971), developed by June Price Tangney; credited via Tangney, Stuewig and Mashek (2007). Chapter: shame-specifically (home). https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636
+- Masculine norms and help seeking (not a coinage; SI4 principle): Addis and Mahalik (2003). New here: the identity-centrality cost. Chapter: shame-specifically. https://commons.clarku.edu/faculty_psychology/119
+- Behavioral and characterological self-blame: Ronnie Janoff-Bulman (1979), JPSP 37(10):1798-1809. Chapter: i-could-have-stopped-it (home). https://doi.org/10.1037/0022-3514.37.10.1798
+- PTSD: clinical term, glossed in plain words; not credited as a coinage. Chapter: the-three-doors-that-were-closed.
+- Self-defense, duty to retreat, stand your ground, primary or predominant aggressor: legal terms, described in general terms from LII and NCSL; not coinages. Chapter: being-bigger. https://www.ncsl.org/civil-and-criminal-justice/self-defense-and-stand-your-ground
+- Decoder page names used as labels only: Institutional Betrayal, Credibility Theft, Shame Installation, Victim Blaming, Fear Installation, Behavior Control; route The Shame Spiral.

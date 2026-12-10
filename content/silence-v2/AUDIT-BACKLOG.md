@@ -16,3 +16,7 @@
 - [ ] California Family Code 3040(c) read on california.public.law (leginfo didn't load): confirm on leginfo.
 - [ ] "Reactive abuse": no reliable coiner found; glossary says origin unclear.
 - [x] 02-ii-b link text matched to the chapter title "Violence you're not allowed to name".
+
+## From 03-iii-a (2026-12-10)
+- [ ] Douglas and Hines (2011): the paper's text (132 men; 49.9% told "only women"; 40.2% accused) and its Table 3 (n=83; 78.3%; 63.9%) disagree. Book uses the text figures; consider saying "about half" and "about four in ten" with a note, or quoting the paper's own text. Home chapter is the-three-doors-that-were-closed; add a link from what-youll-be-accused-of-for-reading-this (01-i).
+- [ ] being-bigger: self-defense kept general (NCSL count of at least 31 stand-your-ground states, Wisconsin 939.48(1) as one example); outline line 209 said "lawyer, not the book": confirm the general version is right.
