@@ -167,3 +167,17 @@ Writers append each named idea, its originator and year, with the source. These 
 - Involvement log: the book's own name for a dated record of parenting time (carried from v4); no coiner. Chapter: if-there-are-children (home).
 - Narrative campaign: the outline's plain phrase for a smear campaign after separation; no coiner; Decoder page name Smear Campaigns used as a label. Chapter: when-leaving-doesnt-end-it.
 - Decoder page names used as labels only: Financial Dependence by Design, Exit Prevention Architecture (route), Trauma Bonding, Hoovering / Relief Bait, Location Tracking, Smear Campaigns, Children as Leverage.
+
+## 09-ix-b
+
+- Best interests of the child: the legal standard in state custody law (Michigan MCL 722.23, Arizona A.R.S. 25-403); not a coinage. Chapter: custody-as-a-father (home). https://capitol.legislature.mi.gov/documents/mcl/pdf/MCL-722-23.pdf
+- Rebuttable presumption (against custody after a DV finding): statutory term, Arizona A.R.S. 25-403.03 (2026) and Louisiana R.S. 9:364; not a coinage. Chapter: custody-as-a-father. https://www.azleg.gov/ars/25/00403-03.htm
+- Guardian ad litem; custody evaluator; legal decision-making; parenting time; shared placement; judgment of parentage: legal and court terms (Minnesota 518.165, California Courts, Arizona, Wisconsin IRP, GLAD Law); not coinages. Chapter: custody-as-a-father.
+- Parallel parenting: described with the Supreme Court of Ohio court guide's wording (2016, reprinted 2023); no coiner verified, none credited. Chapter: co-parenting-with-someone-who-abused-you (home). https://www.supremecourt.ohio.gov/docs/JCS/domesticViolence/publications/DVAllocationParentalRights.pdf
+- Supervised exchange; makeup parenting time; Friend of the Court: program and statutory terms (OVW Justice for Families; Michigan FOC Bureau); not coinages. Chapter: co-parenting-with-someone-who-abused-you.
+- Parental alienation syndrome: Richard A. Gardner, 1985 ("Recent Trends in Divorce and Custody Litigation," Academy Forum 29(2)), credited via Carol S. Bruch (2002) and the UN Special Rapporteur report A/HRC/53/36 (2023). Chapter: parental-alienation-honestly (home). https://law.ucdavis.edu/faculty/Bruch/files/bruch.pdf
+- Parental alienating behaviors: Jennifer J. Harman, Edward Kruk and Denise A. Hines, Psychological Bulletin 144(12) (2018), credited as their framing, not as a coinage. Chapter: parental-alienation-honestly. https://www.sciencedaily.com/releases/2018/11/181127171419.htm
+- "Pseudo-concept" (of parental alienation): the UN Special Rapporteur's word (Reem Alsalem, 2023), quoted. Chapter: parental-alienation-honestly. https://digitallibrary.un.org/record/4010556/files/A_HRC_53_36-EN.pdf
+- Consistency (for a child between two homes): defined in the book's own words from AAP advice; not a coinage. Chapter: being-a-father-from-here (home).
+- Involvement log: linked to its home (if-there-are-children), not re-defined.
+- Decoder page names used as labels only: Children as Leverage, Legal Abuse, Triangulation, Loyalty Binds, Parentification. Parentification is credited on its Decoder page to Boszormenyi-Nagy and Spark (1973); the chapter uses it only as the Decoder's name.

@@ -495,7 +495,7 @@ Write it the way you'd want a stranger to read it: plain facts, no opinions abou
 
 When the kids are safe, you have somewhere steady for them, and you have some weeks of records behind you. Sooner if your partner files first, threatens to move away with them, or starts cutting off your time. Any of those is a reason to call a lawyer that day.
 
-This is general information, not legal advice. Custody is decided under state law, by what's in the children's best interests, and each state lists its own factors. [Custody as a father](ch:custody-as-a-father) covers what judges look at, If you can't afford a lawyer, start with [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money).
+This is general information, not legal advice. Custody is decided under state law, by what's in the children's best interests, and each state lists its own factors. [Custody as a father](ch:custody-as-a-father) covers what judges look at. If you can't afford a lawyer, start with [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money).
 
 ::: decoder
 **They say:** "Fine, go. But the kids stay here, and you'll see them when I say so."

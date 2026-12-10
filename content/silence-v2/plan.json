@@ -1419,8 +1419,15 @@
    "title": "Custody as a father",
    "minutes": 6,
    "keyword": "custody from an abusive mother",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "do fathers get custody",
+    "custody domestic violence presumption",
+    "guardian ad litem custody"
+   ],
+   "decoder": [
+    "children-as-leverage",
+    "legal-abuse"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1431,8 +1438,15 @@
    "title": "Co-parenting with someone who abused you",
    "minutes": 6,
    "keyword": "co-parenting with an abusive ex",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "co-parenting with a narcissist",
+    "parallel parenting",
+    "co-parenting app court ordered"
+   ],
+   "decoder": [
+    "triangulation",
+    "loyalty-binds"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1443,8 +1457,14 @@
    "title": "Parental alienation, honestly",
    "minutes": 6,
    "keyword": "ex turning kids against me",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "parental alienation signs",
+    "is parental alienation real",
+    "child refuses to see father"
+   ],
+   "decoder": [
+    "loyalty-binds"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1455,8 +1475,15 @@
    "title": "Being a father from here",
    "minutes": 8,
    "keyword": "helping kids after domestic abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to explain divorce to kids",
+    "kids as messengers in divorce",
+    "talking to kids about domestic violence"
+   ],
+   "decoder": [
+    "parentification",
+    "triangulation"
+   ],
    "heavy": false
   },
   {

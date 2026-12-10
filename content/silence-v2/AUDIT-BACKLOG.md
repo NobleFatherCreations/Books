@@ -82,3 +82,11 @@
 - [ ] why-you-stay quotes the Hotline as "leaving is often the most dangerous period of time"; its 50 Obstacles page reads "most unsafe time for a victim". Recheck the exact quote and source page.
 - [ ] Scene label line is matched exactly by the audit; if the owner picks another label at freeze, change it everywhere in one pass (book.json scene_line + all chapters).
 - [ ] No figure for men's risk at separation exists; chapter says so; Campbell 2003 framed as a study of women.
+
+## From 09-ix-b (2026-12-10)
+- [x] 09-ix-a stray comma before "If you can't afford" fixed.
+- [ ] Miranda explained in both 05-v-a and 08-viii (when-you-hit-back): keep the home in 05-v-a, shorten 08-viii to a link.
+- [ ] Custody presumption: only Arizona (law of June 2026) and Louisiana named; California FC 3044 and Kayden's Law (VAWA 2022 Title XV) unverified.
+- [ ] Census custody figure uses the 2018 report (2022 PDF failed); recheck.
+- [ ] parental-alienation-honestly needs the AUDIT 6 hand read (with the-numbers-honestly, false-allegations-honestly, the-honest-complication).
+- [ ] custody-as-a-father is 2,316 words, above the usual range; check at review whether it should trim.
