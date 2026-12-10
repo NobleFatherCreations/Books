@@ -223,7 +223,7 @@ In fiscal year 2025, OSHA reached a decision in 3,248 whistleblower cases. In 69
 
 - **Write it down first.** Dates, what you saw, who was there, in a log you keep off work systems. [Documentation, starting today](ch:documentation-starting-today) has the method.
 - **Be careful with company documents.** Taking papers that aren't yours can give an employer a separate reason to punish you. Ask a lawyer first.
-- **Pick the channel on purpose.** Under some laws, only a report to a certain agency counts. Check before you send.
+- **Pick the channel with care.** Under some laws, only a report to a certain agency counts. Check before you send.
 - **Put the report in writing,** keep a copy, and note the date you sent it.
 - **Watch the clock** from the first sign of punishment, using the table above.
 
@@ -291,7 +291,7 @@ A runway plan is a written, dated plan for the months between deciding to leave 
 
 Because "someday" doesn't end. A date gives the bad weeks a finish line, and it tells you which tasks have to happen first.
 
-The plan also uses if-then steps on purpose. Psychologist Peter Gollwitzer called these implementation intentions, in a 1999 paper: you decide ahead of time "when this happens, I'll do that," and his research found such plans help people reach their goals. You'll see them all through this chapter.
+The plan also uses if-then steps. Psychologist Peter Gollwitzer called these implementation intentions, in a 1999 paper: you decide ahead of time "when this happens, I'll do that," and his research found such plans help people reach their goals. You'll see them all through this chapter.
 
 Why so much prep? [Why it's so hard to leave](ch:why-its-so-hard-to-leave) lists the ties: insurance, rent, a visa, a vesting date, the years you've put in. If you filled in its sheet, copy those dates across now.
 
@@ -351,7 +351,7 @@ When the pitch is about the past instead ("you've put in six years, don't throw 
 ::: scene
 *Made up. You've worked with them.*
 
-Monique takes calls for a cable company. Her daughter is on her insurance, and her shift lead has started timing her bathroom breaks out loud.
+Monique builds wiring harnesses on the line at an auto-parts plant. Her daughter is on her insurance, and her line lead has started timing her bathroom breaks out loud.
 
 On her break she turns over last week's schedule and writes on the back. Rent 1,150. Car 310. Lights 90. COBRA, she guesses, too much. Then a date in March, circled twice.
 
@@ -468,7 +468,7 @@ Other states and cities have their own rules, and some have none. [Your right to
 ::: scene
 *Made up. You've worked with them.*
 
-Ramón runs the night crew at a grocery distribution center. His phone interview for a day-shift lead job at a beverage company is set for his lunch break, so he takes it in his truck with the windows up.
+Ramón runs the night shift at a commercial bakery. His phone interview for a day-shift lead job at a beverage company is set for his lunch break, so he takes it in his truck with the windows up.
 
 "Why are you looking to leave?"
 
@@ -519,11 +519,11 @@ Searching while you're under pressure takes a lot out of you, and [Looking after
 title: Looking after yourself while you fight
 question: My toxic job is affecting my mental health. How do I cope while I deal with it?
 seo: Toxic job affecting your mental health? What helps
-short: If a toxic job is affecting your mental health, you have company: in an APA survey, 58 percent of workers in toxic workplaces rated their mental health fair or poor. Keep the fight to set hours, protect your sleep, lean on people outside work, and get care. An employee assistance program can help, with limits on privacy.
+short: If a toxic job is affecting your mental health, you have company, and there are ways to carry it. Keep the fight to set hours, protect your sleep, lean on people outside work, and get care. An employee assistance program can help, with limits on privacy.
 ---
 ::: summary
 ## The two-minute version
-- Feeling worse is a common reaction to being treated badly at work. In APA's 2023 survey, 58 percent of workers in toxic workplaces rated their mental health fair or poor.
+- Feeling worse is a common reaction to being treated badly at work.
 - Give the fight set hours, so it doesn't take every evening.
 - Protect sleep, keep people outside work close, and keep one thing in your week that has nothing to do with the job.
 - An employee assistance program (EAP) is usually free and mostly private, with exceptions. Ask what it shares with your employer before you start.
@@ -544,7 +544,7 @@ A complaint, a charge or a job search can take months. The EEOC says its investi
 
 Recovery is what lets your body and mind come back down after work. Psychologists Sabine Sonnentag and Charlotte Fritz, in a 2007 study, measured four parts of it: switching off mentally from work, relaxing, learning or mastering something unrelated, and having control over your own free time.
 
-All four get harder during a fight at work. That's why it helps to plan for them on purpose.
+All four get harder during a fight at work. That's why they're worth planning for.
 
 ## How do I keep the fight from taking every evening?
 
@@ -621,7 +621,7 @@ Have a go before you look.
 - What four parts of recovery did Sonnentag and Fritz measure? || Switching off mentally, relaxing, mastering something unrelated, and control over your free time.
 - How much sleep does the CDC recommend for adults 18 to 60? || 7 or more hours a night.
 - What should you ask an EAP before your first session? || What it shares with your employer, if anything, and when.
-- In APA's 2023 survey, what share of workers in toxic workplaces rated their mental health fair or poor? || 58 percent, against 21 percent of other workers.
+- Where does a 2 a.m. thought about the case go? || One line in the notebook by the bed, to deal with at case time.
 :::
 
 ::: try The case hour
@@ -659,7 +659,7 @@ short: How to quit a toxic job well: sort out money, insurance and your next ste
 
 It isn't, in an at-will job. Either side can end it at any time. [What "at will" actually means](ch:what-at-will-actually-means) sets out the rule. Two weeks is a courtesy that protects your reference, and in a toxic or coercive job you get to weigh what that reference is worth.
 
-The rule that matters more is the order you do things in.
+The order you do things in counts for more.
 
 ## Do I have to give notice?
 
@@ -729,13 +729,13 @@ The farewell email that reply-alls the whole company is its own genre. Keep your
 ::: scene
 *Made up. You've worked with them.*
 
-Bilal is a junior accountant at a property management firm. He has an offer, a start date and a resignation letter saved in his drafts.
+Bilal is a junior buyer at a restaurant-supply distributor. He has an offer, a start date and a resignation letter saved in his drafts.
 
 On Friday afternoon he forwards his last three pay stubs and his review to his personal email. Then he sends the letter.
 
 His manager calls him in within the hour. "Two weeks before quarter close? After we sponsored your certification?"
 
-"I know the timing is hard," Bilal says. "I've written up every account I handle. It's in the shared folder, sorted by due date."
+"I know the timing is hard," Bilal says. "I've written up every vendor I handle. It's in the shared folder, sorted by reorder date."
 :::
 
 ## Recall it
@@ -750,7 +750,7 @@ Check yourself before you go.
 :::
 
 ::: try Before the letter
-If you're about to resign, then today forward your last three pay stubs and your latest review to your personal email, and screenshot your benefits page showing when your coverage ends.
+If you're about to resign, then today forward your last three pay stubs and your latest review to your personal email (your own records, never company files), and screenshot your benefits page showing when your coverage ends.
 :::
 
 The next job is where this book goes next, starting with the warning signs you can catch early in [Spotting it in the interview](ch:spotting-it-in-the-interview).

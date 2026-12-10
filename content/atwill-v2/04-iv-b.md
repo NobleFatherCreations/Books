@@ -17,11 +17,11 @@ short: Harassment by customers, clients or patients still counts at work. Under 
 
 Lupe tends bar at a sports bar near the stadium. On game nights she makes most of her rent in tips.
 
-Gary comes in every Thursday, orders the same IPA and tips well. He also calls her "sweetheart", asks what time she gets off, and lately reaches across the bar to tuck her hair behind her ear.
+Doug comes in every Thursday, orders the same IPA and tips well. He also calls her "sweetheart", asks what time she gets off, and lately reaches across the bar to tuck her hair behind her ear.
 
-After the third time, she tells the manager, Wade. Wade half laughs. "Gary? He's harmless. He's been coming here since before you could drive."
+After the third time, she tells the manager, Wade. Wade half laughs. "Doug? He's harmless. He's been coming here since before you could drive."
 
-The next Thursday, Lupe asks the other bartender to take Gary's end of the bar. At last call she counts her tips. Forty-one dollars came from Gary. She folds those bills separately and puts them in her other pocket.
+The next Thursday, Lupe asks the other bartender to take Doug's end of the bar. At last call she counts her tips. Forty-one dollars came from Doug. She folds those bills separately and puts them in her other pocket.
 :::
 
 ## What counts as harassment by customers?
@@ -223,9 +223,9 @@ Favoring relatives isn't, by itself, one of the reasons federal anti-discriminat
 ::: scene
 *Made up. You've worked with them.*
 
-Yesenia runs the front counter and the books at a family tire and brake shop with nine people on payroll. The owner, Stan, started it in 1988. His son Danny runs the floor.
+Yesenia runs the office and dispatch at a family moving company with nine people on payroll. The owner, Stan, started it in 1988. His son Danny runs the crews.
 
-In March, Yesenia points out that Danny's hours sheet doesn't match the time clock for two of the techs. The next week, Danny puts her on every Friday close.
+In March, Yesenia points out that Danny's hours sheet doesn't match the time clock for two of the movers. The next week, Danny puts her on every Friday close.
 
 She takes it to Stan in his office, which is also where the coffee maker lives. Stan rubs his eyes. "He's going through a lot with the divorce. Can you two work it out? He's a good kid."
 
@@ -344,13 +344,13 @@ The announcement email will be very excited. Read it the way you'd read a used c
 ::: scene
 *Made up. You've worked with them.*
 
-Ingrid has been a vet tech at the same animal hospital for nine years. Last spring the owner, Dr. Patel, sold the practice to a group that's buying clinics across the state, backed by investors.
+Ingrid has been a medical assistant at the same dermatology practice for nine years. Last spring the owner, Dr. Patel, sold the practice to a group that's buying clinics across the state, backed by investors.
 
 Dr. Patel is still there. Her title is now medical director. In June, appointment slots drop from thirty minutes to twenty. A screen in the break room shows "revenue per visit" in green or red.
 
 When Ingrid asks Dr. Patel about the slots, Dr. Patel looks at the screen too. "I asked them the same thing," she says. "I got a slide deck."
 
-At 5:50, Ingrid is still in exam room two with a fourteen-year-old beagle named Pretzel. She stays until he lets her trim his nails.
+At 5:50, Ingrid is still in exam room two with an eighty-one-year-old man who brought a list of spots on an index card. She stays until Dr. Patel has looked at every one.
 :::
 
 ## Who can actually change it?

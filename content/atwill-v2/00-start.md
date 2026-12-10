@@ -448,13 +448,13 @@ The **Just the steps** button hides the explanations and leaves the two-minute v
 
 ## What are the made-up stories?
 
-Most chapters have a short scene, marked with this line: *Made up. You've worked with them.* Every person in them is invented. The jobs change on purpose (a line cook, a nurse, a delivery driver, a teacher, a warehouse picker, a developer), because this happens in every kind of work.
+Most chapters have a short scene, marked with this line: *Made up. You've worked with them.* Every person in them is invented. The jobs vary (a line cook, a nurse, a delivery driver, a teacher, a warehouse picker, a developer), because this happens in every kind of work.
 
 The scenes show a pattern without lecturing. They don't describe any real person or case.
 
 ## What are the "They say" boxes?
 
-Some chapters take a line you might hear at work and break it into three parts: what they say, what it's doing, and a reply you could send. The reply is calm on purpose, so you'd be fine with HR, a judge or an agency reading it later.
+Some chapters take a line you might hear at work and break it into three parts: what they say, what it's doing, and a reply you could send. The reply is calm, so you'd be fine with HR, a judge or an agency reading it later.
 
 The **Copy** button puts it on your clipboard. Change the words until they sound like you.
 

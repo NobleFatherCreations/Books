@@ -758,7 +758,7 @@ DHS notes that any one sign isn't proof. Several together are a reason to call.
 ## Who can I call?
 
 - If you're in danger right now, call 911.
-- **National Human Trafficking Hotline:** 1-888-373-7888 (TTY 711), or text 233733. It's confidential and open 24 hours a day. DHS describes it as not a law enforcement or immigration authority.
+- **National Human Trafficking Hotline:** 1-888-373-7888 (TTY 711), or text 233733. It's confidential and open 24 hours a day. DHS describes it as not a law enforcement or immigration authority. You choose what to share, and you may be able to stay anonymous. Staff are mandated reporters, though. If you give identifying details about someone 17 or younger who is being harmed, or anyone in immediate danger, they may report it to police or child protective services.
 - **Wage and Hour Division**, US Department of Labor: 1-866-487-9243, for pay, H-1B, H-2A and H-2B complaints. It enforces federal wage law regardless of immigration status.
 - If work has you thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline).
 
@@ -823,6 +823,7 @@ When you do move on, what your old employer says about you can follow you: [Refe
 - US Department of Labor, Wage and Hour Division, *U and T Visa Certifications*. https://dol.gov/agencies/whd/immigration/u-t-visa
 - US Department of Homeland Security, Blue Campaign, *What Is Human Trafficking?* (brochure, 2024). https://dhs.gov/sites/default/files/2024-07/240711_bc_what_is_human_trafficking_trifold_brochure_english.pdf
 - National Human Trafficking Hotline. https://humantraffickinghotline.org/en
+- National Human Trafficking Hotline, *Report Trafficking*. https://humantraffickinghotline.org/en/report-trafficking
 - US Department of Labor, Wage and Hour Division, *Fact Sheet #48: Application of U.S. Labor Laws to Immigrant Workers*. https://www.dol.gov/agencies/whd/fact-sheets/48-hoffman-plastics
 - Executive Office for Immigration Review, *Recognition and Accreditation Program: Frequently Asked Questions*. US Department of Justice. https://www.justice.gov/eoir/recognition-and-accreditation-program-frequently-asked-questions
 - Federal Trade Commission, *Avoiding Scams Against Immigrants*. https://www.consumer.ftc.gov/sites/www.consumer.ftc.gov/files/articles/pdf/800a-avoiding-scams-against-immigrants.pdf

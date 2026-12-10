@@ -309,6 +309,12 @@ Other states set pay floors or other limits, some only for doctors or other heal
 
 Where no statute decides it, state courts usually ask whether the limits are reasonable: how long, how far, which jobs, and whether the employer has a real interest to protect, like trade secrets or client relationships.
 
+## Why do employers want non-competes?
+
+To protect what they've paid for, they say: trade secrets, client relationships, and training a rival could hire away the week it's done. The training part has some support. Evan Starr's 2019 study, using Census survey data, found that going from no enforcement to an average state's enforcement went with about 14 percent more training, mostly paid for by employers.
+
+The same study found that shift went with about 4 percent lower hourly wages. And trade secrets have other protection, like the confidentiality clauses below.
+
 ## Does an unenforceable non-compete still work?
 
 Often, yes. In the 2021 study, employers used non-competes almost as often in states where courts won't enforce them as in states where they will.
@@ -366,6 +372,7 @@ A non-compete decides where you can work next. The clause that decides where a f
 
 - Evan P. Starr, J.J. Prescott and Norman D. Bishara, *Noncompete Agreements in the US Labor Force* (2021). Journal of Law and Economics 64(1). Chicago Unbound, University of Chicago. https://chicagounbound.uchicago.edu/jle/vol64/iss1/3
 - Evan P. Starr, J.J. Prescott and Norman D. Bishara, *Noncompete Agreements in the US Labor Force*, full text (2021). CORE. https://core.ac.uk/download/482077434.pdf
+- Evan Starr, *Consider This: Training, Wages, and the Enforceability of Covenants Not to Compete* (2019). ILR Review 72(4), 783-817. RePEc. https://ideas.repec.org/a/sae/ilrrev/v72y2019i4p783-817.html
 - J.J. Prescott and Evan P. Starr, *Subjective Beliefs about Contract Enforceability* (2024). Journal of Legal Studies 53(2). Chicago Unbound, University of Chicago. https://chicagounbound.uchicago.edu/jls/vol53/iss2/6
 - Federal Trade Commission, *Revision of the Negative Option Rule, Withdrawal of the CARS Rule, Removal of the Non-Compete Rule To Conform These Rules to Federal Court Decisions* (2026). Federal Register. https://www.federalregister.gov/documents/2026/02/12/2026-02866/revision-of-the-negative-option-rule-withdrawal-of-the-cars-rule-removal-of-the-non-compete-rule-to
 - Federal Trade Commission, *Federal Trade Commission Files to Accede to Vacatur of Non-Compete Clause Rule* (2025). https://www.ftc.gov/news-events/news/press-releases/2025/09/federal-trade-commission-files-accede-vacatur-non-compete-clause-rule

@@ -101,7 +101,7 @@ If the job you're offered isn't the job you interviewed for (different title, fe
 ::: scene
 *Made up. You've worked with them.*
 
-Desmond has eleven years in HVAC and an interview at a contractor two towns over. The owner meets him in the shop, between a van with its doors open and a stack of filters.
+Gloria has eleven years as a plumber and an interview at a contractor two towns over. The owner meets her in the shop, between a van with its doors open and a rack of copper pipe.
 
 "Commission only for the first ninety days," the owner says. "Our top guy cleared six figures last year."
 
@@ -109,7 +109,7 @@ Desmond has eleven years in HVAC and an interview at a contractor two towns over
 
 "We're not a big paperwork shop. Tell you what, I'll hold the spot till tonight."
 
-Desmond writes "commission only, 90 days, no paper" on the back of his parking stub. On the way out he nods to the tech loading the van. The tech's shirt still has the fold lines from the package.
+Gloria writes "commission only, 90 days, no paper" on the back of her parking stub. On the way out she nods to the tech loading the van. The tech's shirt still has the fold lines from the package.
 :::
 
 ::: bridge scale:red-flag-flaw-or-dealbreaker

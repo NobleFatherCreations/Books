@@ -85,7 +85,7 @@ Some favors are. A boss who held your job through a year of cancer treatment did
 You can repay a big favor in ways that end: years of good work, a long notice period, training your replacement properly, a thank-you you mean. Those are how adults settle a debt. Handing over your raises forever isn't on the list. [Leaving well](ch:leaving-well) covers the exit that keeps a good relationship intact.
 
 ::: bridge scale:the-cost-of-no
-When saying no to someone who helped you makes the temperature drop, The Weighing looks at that price and how to pay it on purpose, in [The cost of no](/scale/the-cost-of-no).
+When saying no to someone who helped you makes the temperature drop, The Weighing looks at that price and how to choose to pay it, in [The cost of no](/scale/the-cost-of-no).
 :::
 
 ## Recall it

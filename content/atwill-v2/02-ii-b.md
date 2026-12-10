@@ -147,7 +147,7 @@ short: A performance improvement plan, or PIP, is a written list of goals and a 
 - One move: reply in writing within a few days, asking for measurable goals, the support you'll get and a check-in schedule.
 :::
 
-So the meeting invite said "quick sync", and the document on the table says Performance Improvement Plan across the top. Your stomach dropped, and your mind went straight to rent.
+So the invite said "Chat re: workflow", and the document on the table says Performance Improvement Plan across the top. Your stomach dropped, and your mind went straight to rent.
 
 Breathe for a second. You have more moves than it feels like right now, and the first ones are small.
 
@@ -305,7 +305,7 @@ Sometimes the answer is fear. A firing right after a complaint can look like ret
 
 Sometimes it's money. If you quit, there's no severance conversation, and you may not be able to collect unemployment.
 
-And often it's a manager who can't bring themselves to have a hard conversation, so they make the job unpleasant and hope you'll solve it for them. [Nobody](ch:nobody) looks at harm like that, with no clear villain. It still lands on you, and it doesn't excuse a manager who's doing it on purpose.
+And often it's a manager who can't bring themselves to have a hard conversation, so they make the job unpleasant and hope you'll solve it for them. [Nobody](ch:nobody) looks at harm like that, with no clear villain. It still lands on you, and it doesn't excuse a manager who chooses to do it.
 
 ::: scene
 *Made up. You've worked with them.*
@@ -336,7 +336,7 @@ Constructive discharge is the legal name for a resignation that counts as a firi
 
 That bar is high, and it's hard to prove. A worse schedule or a dull assignment may not meet it. It also usually needs an underlying wrong, like discrimination or retaliation, to sue over.
 
-If you think you're there, talk to a lawyer before you resign. The deadline matters too: in a 2016 case, *Green v. Brennan*, the Supreme Court held that the clock on a constructive discharge claim starts when you give notice. [Legal advice with no money](ch:legal-advice-with-no-money) shows where to find free help.
+If you think you're there, talk to a lawyer before you resign. Watch the deadline too. In a 2016 case, *Green v. Brennan*, the Supreme Court held that the clock on a constructive discharge claim starts when you give notice. [Legal advice with no money](ch:legal-advice-with-no-money) shows where to find free help.
 
 ::: decoder
 **They say:** "We're just trying to find the right fit for your strengths."

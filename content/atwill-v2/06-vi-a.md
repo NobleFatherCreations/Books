@@ -16,11 +16,11 @@ short: How to document workplace harassment: write down each incident the same d
 ::: scene
 *Made up. You've worked with them.*
 
-Lorena runs the front desk at an urgent care clinic. In April her supervisor, Dale, leans over the counter and tells her she's "too old to learn the new system" and should "think about retiring." In June he writes her up for slow check-ins.
+Lorena runs the front desk at an urgent care clinic. In April her supervisor, Clint, leans over the counter and tells her she's "too old to learn the new system" and should "think about retiring." In June he writes her up for slow check-ins.
 
-At the meeting, the regional manager asks Dale about the April comment. Dale shakes his head. "I'd never say something like that."
+At the meeting, the regional manager asks Clint about the April comment. Clint shakes his head. "I'd never say something like that."
 
-Lorena opens the notes app on her phone. "April 9, 10:15 a.m., front desk. Dale: 'You're too old to learn the new system. Think about retiring.' Ana was at the next window." Eleven more entries follow it, each with a date.
+Lorena opens the notes app on her phone. "April 9, 10:15 a.m., front desk. Clint: 'You're too old to learn the new system. Think about retiring.' Ana was at the next window." Eleven more entries follow it, each with a date.
 
 The regional manager asks her to email them over.
 :::
@@ -204,13 +204,13 @@ The Weighing walks through the naming test step by step, including what differen
 ::: scene
 *Made up. You've worked with them.*
 
-Kevin is a pharmacy technician at a chain drugstore. Three times in March, the store manager tells him to clock out at 9 p.m. and "just finish the fill queue" before he leaves.
+Kevin details cars at a chain car wash. Three times in March, the site manager tells him to clock out at 6 p.m. and "just finish the last two in the bay" before he leaves.
 
 Kevin emails her on a Sunday. He lists the three dates, the times he actually left, and asks to be paid for the extra hours.
 
-On Tuesday she calls him into the stockroom. She doesn't mention the hours. "Corporate reads these, Kevin. Do you really want to be that guy?"
+On Tuesday she calls him into the supply room. She doesn't mention the hours. "Corporate reads these, Kevin. Do you really want to be that guy?"
 
-Back at the counter, he opens his notes app and types the time, the stockroom, and her exact words.
+Back at the vacuum station, he opens his notes app and types the time, the supply room, and her exact words.
 :::
 
 ## What does their reply tell me?
@@ -251,7 +251,7 @@ Answer these without scrolling up.
 :::
 
 ::: try The sent copy
-If you send a complaint from a work email account, then right after you hit send, forward that sent message to your personal email and add one line to your log: "Sent complaint about [topic] to [name], [date and time]." It takes a minute.
+If you send a complaint from a work email account, then right after you hit send, forward that sent message to your personal email (your own message only, not company files attached to it) and add one line to your log: "Sent complaint about [topic] to [name], [date and time]." It takes a minute.
 :::
 
 If you're in a union, or your company has a formal complaint process on paper, [The grievance](ch:the-grievance) is the next step.
@@ -344,14 +344,14 @@ Tamika drives the 14 crosstown for the city transit agency. On a Tuesday, dispat
 
 On Friday there's a lateness write-up in her box.
 
-Her steward, Luis, reads it in the break room and flips through the contract on his phone. "Discipline has to be for cause. Section 22. You've got ten working days from today."
+Her steward, Marcus, reads it in the break room and flips through the contract on his phone. "Discipline has to be for cause. Section 22. You've got ten working days from today."
 
 Tamika takes a picture of the write-up, then of the dispatch log taped by the door that shows the detour order. She starts the grievance on the back of a run sheet before her next pull-out.
 :::
 
 ## What if they keep stalling?
 
-Some grievances move slowly on purpose. Each step spawns another meeting, another form, another "we're still reviewing." The Decoder calls that [Process Exhaustion](/playbook/process-exhaustion).
+Some grievances are kept slow. Each step spawns another meeting, another form, another "we're still reviewing." The Decoder calls that [Process Exhaustion](/playbook/process-exhaustion).
 
 ::: decoder
 **They say:** "Let's hold off on the paperwork. I'll look into it after inventory."
@@ -485,13 +485,13 @@ Deliver it together if you can, and keep a copy. If the problem breaks a law, se
 ::: scene
 *Made up. You've worked with them.*
 
-Hector picks orders on the mezzanine of a distribution center. In July, the fans up there stop working and nobody comes to fix them. On the third day, Marisol from the next aisle sits down on a pallet, gray in the face.
+Hector picks orders on the mezzanine of a distribution center. In July, the fans up there stop working and nobody comes to fix them. On the third day, Lucía from the next aisle sits down on a pallet, gray in the face.
 
-At lunch, Hector, Marisol, Dev and Shirley write four sentences on a sheet of printer paper: the date the fans stopped, what happened to Marisol, and a request for the fans to be fixed by Friday. All four sign it.
+At lunch, Hector, Lucía, Paolo and Shirley write four sentences on a sheet of printer paper: the date the fans stopped, what happened to Lucía, and a request for the fans to be fixed by Friday. All four sign it.
 
 They walk it to the shift supervisor together. He reads it twice. "Who put you up to this?"
 
-Nobody answers. Marisol hands him a pen so he can write the date he got it.
+Nobody answers. Lucía hands him a pen so he can write the date he got it.
 :::
 
 ## Recall it
@@ -657,7 +657,7 @@ short: To file an EEOC complaint, start an inquiry on the EEOC Public Portal or 
 
 In fiscal year 2026, the EEOC logged 270,871 inquiries, the most since it started counting in 2001. In the same year, 99,486 people filed formal charges.
 
-Those two numbers measure different steps, and the difference matters to you. An inquiry starts the conversation. Only a signed charge counts toward your filing deadline.
+Those two numbers measure different steps. An inquiry starts the conversation. Only a signed charge counts toward your filing deadline.
 
 ## What is an EEOC charge?
 
@@ -706,7 +706,7 @@ You can also file with your state's civil rights agency. Where that agency share
 ::: scene
 *Made up. You've worked with them.*
 
-Samuel is 58 and has run the help desk at a regional hospital system for eleven years. In March his director tells him the team needs "fresh energy" and moves him to the night shift. In May his job goes to a man who graduated from college in 2021.
+Samuel is 58 and has run the help desk at a freight railroad's operations center for eleven years. In March his director tells him the team needs "fresh energy" and moves him to the night shift. In May his job goes to a man who graduated from college in 2021.
 
 Samuel does his intake interview by video from the kitchen table, his log open beside the laptop. The intake officer asks who replaced him and how old that person might be. Samuel reads her the name, the start date, and the graduation year from the man's public profile.
 

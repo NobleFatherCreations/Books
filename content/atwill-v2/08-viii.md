@@ -64,9 +64,9 @@ Then ask whether it used to sound different. A team that once argued and now nod
 ::: scene
 *Made up. You've worked with them.*
 
-Tomasz runs a drywall crew of nine on a hospital job. His first year as foreman, the crew argued with him every morning at the gang box: the order of the rooms, the mud, who got stuck on ceilings.
+Tomasz runs a drywall crew of nine on a new public library. His first year as foreman, the crew argued with him every morning at the gang box: the order of the rooms, the mud, who got stuck on ceilings.
 
-In March he docked Andre a half day for coming in late, in front of everyone, on a morning Andre's daughter was sick. Tomasz knew about the daughter. He was angry about a failed inspection.
+In March he docked Javi a half day for coming in late, in front of everyone, on a morning Javi's daughter was sick. Tomasz knew about the daughter. He was angry about a failed inspection.
 
 Nobody argues at the gang box now. Tomasz hands out the rooms and the crew nods. Last week a whole hallway went up in regular board where the drawings called for fire-rated, and two guys on the crew had noticed.
 
@@ -146,7 +146,7 @@ short: How to be a good manager in a toxic company: protect what you control (sc
 ::: scene
 *Made up. You've worked with them.*
 
-Mei-Lin manages seven engineers at a payments company. In November an email from the vice president's office says every team must rate its bottom 10 percent "below expectations" this cycle.
+Anjali manages seven engineers at a payments company. In November an email from the vice president's office says every team must rate its bottom 10 percent "below expectations" this cycle.
 
 Her team shipped everything on the roadmap. She rates them against the written criteria and puts nobody below the line.
 
@@ -155,7 +155,7 @@ In the calibration meeting, the corporate name for arguing over a bell curve in 
 That night she rereads the reviews of her two newest engineers. Then she opens her own resume and changes the date at the top.
 :::
 
-Mei-Lin can't change the curve. She still decides who hears what, and when, what goes in the record, and what she says to the engineer who takes the hit. Those calls are most of this chapter.
+Anjali can't change the curve. She still decides who hears what, and when, what goes in the record, and what she says to the engineer who takes the hit. Those calls are most of this chapter.
 
 ## What is a good manager in a bad system?
 
@@ -240,7 +240,7 @@ Answer these out loud, then check.
 :::
 
 ::: try Three calls on a card
-If you manage people under pressure from above, then tonight write three decisions that are fully yours this week on an index card or in your phone (who closes Friday, when you tell the team about the change, whose work you name in the update). Set a reminder for Friday to check that you made each one on purpose.
+If you manage people under pressure from above, then tonight write three decisions that are fully yours this week on an index card or in your phone (who closes Friday, when you tell the team about the change, whose work you name in the update). Set a reminder for Friday to check that you made each one yourself.
 :::
 
 This book has made a lot of claims by now, and the next chapter sorts them by how sure it is: [What this book might have wrong](ch:what-this-book-might-have-wrong).
@@ -275,7 +275,7 @@ This is general information, not legal advice. It's also the page where the book
 
 These claims rest on large studies, official data or the text of the law:
 
-- **Wage theft is common.** The Economic Policy Institute estimated in 2017 that 2.4 million workers in the ten most populous states lose about $8 billion a year to minimum wage violations alone. See [Wage theft in its ordinary forms](ch:wage-theft-in-its-ordinary-forms).
+- **Wage theft is common.** The federal wage agency alone won back more than $259 million for workers in fiscal year 2025. How big the whole problem is rests on estimates. The best known, from the Economic Policy Institute in 2017, used the government's Current Population Survey for 2013 to 2015 and put minimum wage violations alone at about $8 billion a year, taken from 2.4 million workers in the ten most populous states. See [Wage theft in its ordinary forms](ch:wage-theft-in-its-ordinary-forms).
 - **Retaliation tops the EEOC's list.** It was the most common claim in charges filed with the federal agency in fiscal year 2024, at 47.8 percent, as [What retaliation looks like](ch:what-retaliation-looks-like) reports.
 - **Unstable schedules hurt.** A 2019 study of US service workers by Daniel Schneider and Kristen Harknett linked unpredictable hours to psychological distress, poor sleep and unhappiness. See [Nobody](ch:nobody).
 - **Health insurance keeps people in jobs.** Brigitte Madrian's 1994 study measured the effect. See [Why it's so hard to leave](ch:why-its-so-hard-to-leave).
@@ -290,6 +290,7 @@ Here the research on US workplaces is thin, mixed or argued over, and the book h
 - **Whether psychological safety improves performance.** A 2017 review found the link nearly vanished when performance was measured objectively. See [What a good workplace actually looks like](ch:what-a-good-workplace-actually-looks-like).
 - **"Toxic culture" as a reason people quit.** The striking 10.4-times figure comes from one research team and one large set of online profiles and reviews. See [Toxic or illegal?](ch:toxic-or-illegal)
 - **Whether software management is built to control.** Much of the research is case studies of a few big platforms. The Decoder files the pattern under [Micromanagement](/playbook/micromanagement), and [Algorithmic management](ch:algorithmic-management) covers it.
+- **Whether non-competes do more harm than good.** Employers say they protect trade secrets, clients and the training they pay for. Evan Starr's 2019 study did find more employer-paid training where courts enforce them, alongside lower wages. The book gives more weight to the wage and job-mobility evidence. See [Non-competes](ch:non-competes).
 - **What private equity does to jobs.** The large studies show results that depend on the deal. See [The board and the money behind it](ch:the-board-and-the-money-behind-it).
 
 ## What is this book's own judgment?
@@ -319,7 +320,7 @@ Its answer is that a careless manager can do the same damage as a deliberate one
 
 That's why the book says to keep the log private, write facts instead of labels, and use it only if you need it. Keeping it still costs time and some peace of mind.
 
-**"This book only hears from workers."** Mostly true, on purpose. It's written for the person with less power. It does say what HR is good for in [HR is not your friend](ch:hr-is-not-your-friend), and two chapters speak to managers directly.
+**"This book only hears from workers."** Mostly true. It's written for the person with less power. It does say what HR is good for in [HR is not your friend](ch:hr-is-not-your-friend), and two chapters speak to managers directly.
 
 **"New laws and unions cost jobs."** A fair worry, and the evidence on many newer workplace laws is young. [What changes at scale](ch:what-changes-at-scale) gives the evidence the book relies on and says where it's thin.
 
@@ -349,6 +350,7 @@ The book also leans on dozens of named ideas, and the next page credits each one
 ## Sources
 
 - David H. Autor, John J. Donohue III and Stewart J. Schwab, *The Costs of Wrongful-Discharge Laws* (2006). Review of Economics and Statistics 88(2), 211-231. Working paper version: NBER Working Paper 9425 (2003). https://www.nber.org/papers/w9425
+- Evan Starr, *Consider This: Training, Wages, and the Enforceability of Covenants Not to Compete* (2019). ILR Review 72(4), 783-817. RePEc. https://ideas.repec.org/a/sae/ilrrev/v72y2019i4p783-817.html
 - David Cooper and Teresa Kroeger, *Employers steal billions from workers' paychecks each year* (2017). Economic Policy Institute. https://www.epi.org/publication/employers-steal-billions-from-workers-paychecks-each-year/
 - US Equal Employment Opportunity Commission, *Enforcement and Litigation Statistics*. https://www.eeoc.gov/data/enforcement-and-litigation-statistics-0
 - Daniel Schneider and Kristen Harknett, *Consequences of Routine Work-Schedule Instability for Worker Health and Well-Being* (2019). American Sociological Review 84(1), 82-114. The Shift Project, Harvard Kennedy School. https://shift.hks.harvard.edu/onsequences-of-routine-work-schedule-instability-for-worker-health-and-well-being

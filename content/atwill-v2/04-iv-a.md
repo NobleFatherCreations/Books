@@ -228,7 +228,7 @@ Nobody can promise you either way, and anyone who does is selling something.
 
 People do change. In a study that followed 237 people from age 18 to 41, Eunike Wetzel and colleagues found most became less narcissistic over those years. Only 3 percent grew more narcissistic overall. The Merck Manual notes that some forms of talk therapy can help people with the disorder.
 
-One detail from that study matters at work. Young adults higher in narcissism's leadership side were more likely to hold supervisory jobs at midlife, and being a supervisor was linked to that side shrinking less. A job that rewards the behavior may keep it going.
+In the same study, young adults higher in narcissism's leadership side were more likely to hold supervisory jobs at midlife, and being a supervisor was linked to that side shrinking less. A job that rewards the behavior may keep it going.
 
 Change is possible, and you can't build your rent around it. Plan for the boss you have this month.
 
