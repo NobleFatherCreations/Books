@@ -1256,8 +1256,17 @@
    "title": "Am I the one doing it?",
    "minutes": 8,
    "keyword": "am I the abuser",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "am I the abusive one",
+    "signs I am abusive to my partner",
+    "how to know if you're the abuser"
+   ],
+   "decoder": [
+    "behavior-control",
+    "intimidation",
+    "gaslighting",
+    "darvo"
+   ],
    "heavy": false
   },
   {
@@ -1267,8 +1276,15 @@
    "title": "When both people are doing it",
    "minutes": 8,
    "keyword": "mutual abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "mutual abuse in relationships",
+    "is mutual abuse real",
+    "both partners abusive"
+   ],
+   "decoder": [
+    "false-equivalence",
+    "whataboutism"
+   ],
    "heavy": false
   },
   {
@@ -1278,8 +1294,15 @@
    "title": "When you hit back",
    "minutes": 6,
    "keyword": "hit my wife back self-defense",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "hit my wife back am I the abuser",
+    "hit my wife in self-defense",
+    "I hit my girlfriend back"
+   ],
+   "decoder": [
+    "baiting",
+    "rage-as-regulation"
+   ],
    "heavy": true,
    "new": true
   },
@@ -1290,8 +1313,14 @@
    "title": "The honest complication",
    "minutes": 7,
    "keyword": "do women abuse men as much",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "gender symmetry domestic violence",
+    "are women as violent as men",
+    "conflict tactics scale criticism"
+   ],
+   "decoder": [
+    "false-equivalence"
+   ],
    "heavy": false
   },
   {
@@ -1301,8 +1330,15 @@
    "title": "If you have done both",
    "minutes": 8,
    "keyword": "abusive and being abused",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "abuser and victim at the same time",
+    "both abusive in a relationship",
+    "I was abused and I'm abusive"
+   ],
+   "decoder": [
+    "minimization",
+    "false-equivalence"
+   ],
    "heavy": false
   },
   {

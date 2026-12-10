@@ -143,3 +143,17 @@ Writers append each named idea, its originator and year, with the source. These 
 - Dating abuse: defined with love is respect's wording ("a pattern of behaviors used to gain or maintain power and control over a partner"); no coiner credited. Chapter: teen-boys-and-young-men (home). https://www.loveisrespect.org/resources/types-of-abuse/
 - Title IX; Title IX Coordinator; supportive measures; actual knowledge: federal statute and regulatory terms (34 CFR part 106, 2020 rules, recodified Sept 29, 2026). Not coinages. Chapter: teen-boys-and-young-men. https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-106/subpart-D/section-106.30
 - Decoder page names used as labels only (not credited as coinages): Legal / Administrative Threats, Status Threats, Document Confiscation, Device Access Demands, Love Bombing. "Love bombing" is used only as the Decoder's page name; no coiner verified, none credited.
+
+## 08-viii
+
+- Self-affirmation (theory): Claude M. Steele, 1988 (Advances in Experimental Social Psychology 21, 261-302); developed by Cohen and Sherman (2014, Annual Review of Psychology 65, 333-371); finding on lowered defensiveness credited via Sherman and Hartson (2011). Chapter: am-i-the-one-doing-it (home of the SI4 principle's use). https://labs.psych.ucsb.edu/sherman/david/sites/labs.psych.ucsb.edu.sherman.david/files/pubs/sherman_hartson_2011.pdf
+- DARVO: Jennifer J. Freyd, 1997; credited at first use in am-i-the-one-doing-it; home being-provoked-into-being-the-bad-one. https://www.jjfreyd.com/darvo
+- Intimate terrorism, violent resistance, situational couple violence (Johnson's typology): Michael P. Johnson, *A Typology of Domestic Violence* (Northeastern University Press, 2008). Chapter: when-both-people-are-doing-it (home); also the-honest-complication. https://muse.jhu.edu/book/15706
+- Common couple violence and patriarchal terrorism: Michael P. Johnson, 1995 (Journal of Marriage and the Family 57(2), 283-294), his earlier names for the two forms; described, not used as terms, in the-honest-complication. https://www.ojp.gov/ncjrs/virtual-library/abstracts/patriarchal-terrorism-and-common-couple-violence-two-forms-violence
+- Mutual abuse: popular term; no coiner; defined in the book's own words. Chapter: when-both-people-are-doing-it (home).
+- Gender symmetry (debate): research term from the family-violence survey literature; no single coiner verified, none credited. Conflict Tactics Scales credited to Murray A. Straus (1979); "the myth of sexual symmetry" credited to Dobash, Dobash, Wilson and Daly (1992). Chapter: the-honest-complication (home of the debate). https://cola.unh.edu/family-research-laboratory/bibliography-resources
+- Bidirectional violence: descriptive research term (Langhinrichsen-Rohling and others, 2012); written in plain words ("violence going both ways"), no coiner credited. Chapter: when-both-people-are-doing-it.
+- Reactive abuse: linked to its home (being-provoked-into-being-the-bad-one), not re-credited. Self-defense, retaliation: plain-language meanings, not coinages; legal meaning left to state law. Chapter: when-you-hit-back.
+- Battering Intervention and Prevention Programs (BIPP): the Hotline's term; written as "intervention program". Chapters: am-i-the-one-doing-it, if-you-have-done-both.
+- Shame versus guilt: used (acts, not labels) via a link to shame-specifically; not re-credited.
+- Decoder page names used as labels only: Behavior Control, Intimidation, Gaslighting, DARVO, False Equivalence, Whataboutism, Baiting, Rage as Regulation, Minimization.

@@ -71,3 +71,9 @@
 - [ ] Teen dating violence figure for boys uses CDC 2021 (6.7%); 2023 YRBS denominator unclear.
 - [ ] National Human Trafficking Hotline site now says "Operated by Compass Connections"; check any operator name in the book (04-iv-a too).
 - [ ] Grade 8 for teen-boys-and-young-men isn't enforced by the audit (part cap 10); it reads at 5.0, fine.
+
+## From 08-viii (2026-12-10)
+- [ ] Straus 2010 citation line: publisher page doesn't show the title; check at freeze.
+- [ ] Brief §5 lacks a line for the Hotline's help for people worried about their own behavior; am-i-the-one-doing-it gives the bare number. Decide on a single wording.
+- [ ] "reactive abuse" keyword kept on being-provoked-into-being-the-bad-one only (removed from when-you-hit-back's keywords2 to avoid two pages competing).
+- [ ] Old "chapter forty" reference now points to if-you-have-done-both (The Repair has no "being both" page).
