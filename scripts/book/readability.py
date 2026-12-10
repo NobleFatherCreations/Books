@@ -20,7 +20,9 @@ LEGAL = re.compile(r"\b(custody|injunction|protective orders?|protection orders?
 PLACE = re.compile(r"\b(UK|England|Wales|Scotland|Northern Ireland|Ireland|Irish|US|USA|United States|American|"
                    r"Canada|Canadian|Australia|Australian|New Zealand|state|states|province|territor\w+|countr\w+|"
                    r"where you live|your area|in some places|in many places|some places|many places|local|"
-                   r"jurisdiction|varies|vary|differ|everywhere|anywhere|most places)\b|ch:find-help|ch:where-to-find-the-right-body|ch:if-youre-not-safe",
+                   r"jurisdiction|varies|vary|differ|everywhere|anywhere|most places|"
+                   # 2026-12-10: US federal law and its agencies and statutes name a jurisdiction too (At Will is a US book)
+                   r"federal|FLSA|NLRA|NLRB|EEOC|OSHA|FMLA|ADA|ADEA|PWFA|Title VII|U\.S\.C\.|Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming|District of Columbia|D\.C\.)\b|ch:find-help|ch:where-to-find-the-right-body|ch:if-youre-not-safe",
                    re.I)
 
 

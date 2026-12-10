@@ -229,7 +229,7 @@ TERMS = {
     r"negging": "Strauss|Markovik|Mystery",
     r"catfish(?:ing|ed)?\b": "Schulman|Joost|Catfish \\(20",
     r"orbiting": "Iovine",
-    r"breadcrumbing|bread-crumbing": "Navarro",
+    r"breadcrumbing|bread-crumbing": "Navarro|Merriam-Webster|[Oo]rigin unclear",  # 2026-12-10: no source found for a Navarro coinage; an honest "origin unclear" or dictionary dating counts
     r"concern troll\w*": "Cox",
     r"tone policing": "Robot Hugs",
     r"computational propaganda": "Woolley|Howard",
