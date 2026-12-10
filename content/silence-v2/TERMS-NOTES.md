@@ -13,3 +13,13 @@ Writers append each named idea, its originator and year, with the source. These 
 - Substance use coercion: used as the US Department of Health and Human Services names it (ASPE and FYSB brief, 2020). Who coined it was not verified; the chapter credits HHS's use only. Chapter: being-managed. https://www.aspe.hhs.gov/sites/default/files/private/pdf/264166/Substance-Use-Coercion-Policy-Brief.pdf
 - Memory reconstruction study (not a coinage): Elizabeth Loftus and John Palmer (1974). Chapter: the-fog. https://bpb-us-e2.wpmucdn.com/faculty.sites.uci.edu/dist/c/571/files/2024/08/LoftusPalmer_ReconstructionAuto_JVLVB1974.pdf
 - Decoder page names used as labels only (not credited as coinages here): Behavior Control, Minimization, Isolation, Monitoring & Surveillance, Contempt, Name-Calling Disguised as Humor, Public Exposure, Rage as Regulation, Withholding / Silent Treatment, Revisionist History, Time Control, Mobility Control, Loyalty Testing; routes Coercive Control, Walking on Eggshells.
+
+## 01-i
+
+- Conflict Tactics Scales (CTS): Murray A. Straus, 1979 (Journal of Marriage and the Family 41(1):75-88). Chapter: the-numbers-honestly. https://cola.unh.edu/family-research-laboratory/bibliography-resources
+- Psychological reactance: Jack W. Brehm, *A Theory of Psychological Reactance* (Academic Press, 1966), via the Steindl et al. (2015) review. Chapter: the-manosphere-will-offer-to-help. https://pmc.ncbi.nlm.nih.gov/articles/PMC4675534
+- Masculine norms and help seeking (not a coinage; the SI4 principle): Michael E. Addis and James R. Mahalik (2003). Chapter: the-numbers-honestly. https://commons.clarku.edu/faculty_psychology/119
+- Manosphere: a general term for online men's-issues communities. No coiner or year verified, so none is credited; the chapter defines it in its own words and cites Ribeiro et al. (2021) for how the communities changed. Chapter: the-manosphere-will-offer-to-help (home). https://arxiv.org/abs/2001.07600v5
+- NISVS (National Intimate Partner and Sexual Violence Survey): CDC survey, defined in the-numbers-honestly (home). https://cdc.gov/nisvs/media/pdfs/intimatepartnerviolence-brief.pdf
+- National Crime Victimization Survey: Bureau of Justice Statistics. Chapter: the-numbers-honestly. https://bjs.ojp.gov/document/cv24.pdf
+- Decoder page names used as labels only: Silence Installation, Isolation, Competitive Victimhood, Minimization, Credibility Theft, Victim Blaming, Target Selection, Echo Chamber Construction.

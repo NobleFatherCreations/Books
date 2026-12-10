@@ -222,8 +222,15 @@
    "title": "Nobody asked, and you noticed",
    "minutes": 6,
    "keyword": "no help for abused men",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "help for abused men",
+    "help for men in abusive relationships",
+    "male domestic violence victims"
+   ],
+   "decoder": [
+    "silence-installation",
+    "isolation"
+   ],
    "heavy": false
   },
   {
@@ -233,8 +240,14 @@
    "title": "Why this sits beside the book for women, not instead of it",
    "minutes": 7,
    "keyword": "helping male victims women's services",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "domestic violence services for men",
+    "do domestic violence shelters help men",
+    "VAWA male victims"
+   ],
+   "decoder": [
+    "competitive-victimhood"
+   ],
    "heavy": false
   },
   {
@@ -244,8 +257,14 @@
    "title": "The numbers, honestly",
    "minutes": 8,
    "keyword": "how many men are victims of domestic violence",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how common is domestic violence against men",
+    "male domestic violence statistics",
+    "NISVS men"
+   ],
+   "decoder": [
+    "minimization"
+   ],
    "heavy": false
   },
   {
@@ -255,8 +274,14 @@
    "title": "What you’ll be accused of for reading this",
    "minutes": 6,
    "keyword": "male victims men's rights",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "no one believes male victims",
+    "men abused by women not believed"
+   ],
+   "decoder": [
+    "credibility-theft",
+    "victim-blaming"
+   ],
    "heavy": false
   },
   {
@@ -266,8 +291,15 @@
    "title": "The manosphere will offer to help",
    "minutes": 9,
    "keyword": "men's rights groups abused men",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is the manosphere",
+    "men's rights domestic violence",
+    "red pill marriage advice"
+   ],
+   "decoder": [
+    "target-selection",
+    "echo-chamber-construction"
+   ],
    "heavy": false
   },
   {
