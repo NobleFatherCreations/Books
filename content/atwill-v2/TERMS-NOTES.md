@@ -26,3 +26,14 @@ Writers append each named idea, its originator and year, with the source. These 
 - Workplace ostracism versus harassment (comparison study, not a coinage): Jane O'Reilly, Sandra L. Robinson, Jennifer L. Berdahl and Sara Banki, Organization Science 26(3), 774-793 (2015). https://ideas.repec.org/a/inm/ororsc/v26y2015i3p774-793.html
 - "Reasonable worker" retaliation test: US Supreme Court, Burlington Northern & Santa Fe Railway Co. v. White, 548 U.S. 53 (2006). https://www.law.cornell.edu/supct/html/05-259.ZO.html
 - Decoder page names used as labels only (not credited as coinages): Moving Goalposts, Performance Framework Manipulation, Manufactured Urgency, Bread-crumbing, The Reward Maze, Isolation, Ostracism, Divide and Conquer, Golden Child Elevation, Comparative Devaluation, Gaslighting, Meta-Gaslighting, Self-Gaslighting Induction.
+
+## 02-ii-b
+
+- Idiosyncratic rater effects: Steven E. Scullen, Michael K. Mount and Maynard Goff, "Understanding the latent structure of job performance ratings", Journal of Applied Psychology 85(6), 956-970 (2000). Credited as the study that measured and named the effect in the chapter; earlier uses of the phrase not checked. https://academicnewsletter.sufe.edu.cn/info/372766
+- Information asymmetry (asymmetric information): George A. Akerlof, "The Market for 'Lemons': Quality Uncertainty and the Market Mechanism", Quarterly Journal of Economics 84(3), 488-500 (1970); Nobel prize shared with A. Michael Spence and Joseph E. Stiglitz, 2001. Credited to Akerlof's paper as the founding analysis, not as first use of the words. https://www.nobelprize.org/prizes/economic-sciences/2001/summary/
+- Scapegoat: coined by William Tyndale in 1530 (translating Leviticus 16); figurative sense attested by 1824 (Online Etymology Dictionary). https://www.etymonline.com/word/scapegoat
+- Constructive discharge (federal standard): US Supreme Court, Pennsylvania State Police v. Suders, 542 U.S. 129 (2004); accrual rule from Green v. Brennan (2016). Legal doctrine, no single coiner. https://www.law.cornell.edu/supremecourt/text/03-95
+- "But-for" causation for Title VII retaliation: University of Texas Southwestern Medical Center v. Nassar (2013). https://www.law.cornell.edu/supremecourt/text/12-484
+- Quiet firing: popular term in use by 2022 (PBS NewsHour, 18 Oct 2022); originator unknown, not credited in the text.
+- Work made for hire: statutory term, Copyright Act (17 U.S.C. 101), per US Copyright Office Circular 30. https://www.copyright.gov/circs/circ30.pdf
+- Decoder page names used as labels only: Paper-Trail Traps, Managed Exit, Performance Framework Manipulation, Moving Goalposts, Resource Sabotage / Sabotaging Success, "Managed Out" Through Exhaustion, Punishment by Proxy, Silence as Policy, Gatekeeping, Information Control, Credit Theft, Credit Laundering, Scapegoating, The Scapegoat Machine.

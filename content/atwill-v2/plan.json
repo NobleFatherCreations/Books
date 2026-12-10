@@ -427,7 +427,11 @@
    "title": "The performance review as an instrument",
    "minutes": 8,
    "keyword": "unfair performance review",
-   "keywords2": [],
+   "keywords2": [
+    "how to respond to an unfair performance review",
+    "can I dispute my performance review",
+    "do I have to sign my performance review"
+   ],
    "decoder": [
     "managed-exit",
     "performance-framework-manipulation"
@@ -441,7 +445,11 @@
    "title": "The improvement plan that is a termination",
    "minutes": 8,
    "keyword": "performance improvement plan",
-   "keywords2": [],
+   "keywords2": [
+    "how to respond to a PIP",
+    "does a PIP mean I will be fired",
+    "should I sign a performance improvement plan"
+   ],
    "decoder": [
     "moving-goalposts"
    ],
@@ -454,7 +462,11 @@
    "title": "Being managed out",
    "minutes": 6,
    "keyword": "signs you are being managed out",
-   "keywords2": [],
+   "keywords2": [
+    "quiet firing signs",
+    "constructive discharge",
+    "being pushed out of my job"
+   ],
    "decoder": [
     "managed-out-through-exhaustion"
    ],
@@ -468,7 +480,11 @@
    "title": "What retaliation looks like",
    "minutes": 6,
    "keyword": "retaliation at work",
-   "keywords2": [],
+   "keywords2": [
+    "how to prove retaliation at work",
+    "is cutting my hours retaliation",
+    "retaliation after filing a complaint"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
@@ -480,7 +496,11 @@
    "title": "Information asymmetry",
    "minutes": 7,
    "keyword": "information withheld at work",
-   "keywords2": [],
+   "keywords2": [
+    "boss withholding information from me",
+    "right to see my personnel file",
+    "pay transparency laws"
+   ],
    "decoder": [],
    "heavy": false
   },
@@ -491,7 +511,11 @@
    "title": "Credit theft and the scapegoat",
    "minutes": 6,
    "keyword": "boss takes credit for my work",
-   "keywords2": [],
+   "keywords2": [
+    "coworker taking credit for my work",
+    "being scapegoated at work",
+    "how to get credit for your work"
+   ],
    "decoder": [
     "credit-theft",
     "scapegoating"
