@@ -29,7 +29,7 @@
 ## From 04-iv-a (2026-12-10)
 - [ ] Domestic Abuse Helpline for Men and Women: site blocked here, left out; check it still operates and add if so.
 - [ ] MenHealing: only a 2025 event listing read; chapter tells readers to check its site.
-- [ ] Consider adding the Hotline's Deaf line (ASL by videophone, 1-855-812-1001) to the brief's safety lines after verifying it.
+- [ ] Consider adding the Hotline's Deaf line (ASL by videophone, 1-855-812-1001) to the brief's safety lines (verified 10 Dec by the 07-vii-a pass).
 - [ ] loveisrespect age range 13-26 per its site: make every mention match.
 
 ## From 04-iv-b (2026-12-10)
