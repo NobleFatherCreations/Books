@@ -2,9 +2,6 @@
 title: What this book might be wrong about
 short: The history of technology panics, fairly told — and the specific findings that would falsify this book.
 ---
-::: aside
-Companion piece: [Appendix C](ch:limits) covers this same ground — chapter by chapter, with what would falsify the book’s own thesis.
-:::
 Books about new technology have a bad record, and this one owes you its own uncertainty rather than a confident finish.
 
 ## The history worth knowing

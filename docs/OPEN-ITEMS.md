@@ -213,6 +213,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Meta repeats tagline.
 - [ ] Sextortion routing (Take It Down, CCRI); source the algorithm and mental-health claims; teen reading level [FG].
 - [ ] Licence line. Must keep refusing gamification/tracking.
+- [ ] 2026-12-10 v5 skin (design/loop-v1): og.png in library/_undeployed/loop-v5 still says "47 chapters", remake it at freeze. Public Sans Italic ships as a 108 KB TTF (no woff2 converter here). The one-page book has 3 duplicate ids (engine). Engine needs: a switch to drop "chapter k of n" (BOOKS.md forbids a position counter; the skin only hides it on screen); decoder quote styling keyed only to "They say" (this book writes "It says", skin patches it); tap-to-call misses 844-878-2274, 1-800-GAMBLER and 678-678. No browser checks yet (screenshots, overflow, axe).
 
 ### The Fracture
 - Live check 8 Dec: MATCH 0/15; Netlify 2026-11-23 `6b03b74224`; cover = MATCH (live = HEAD)
