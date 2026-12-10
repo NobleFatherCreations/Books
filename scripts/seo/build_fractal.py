@@ -61,6 +61,29 @@ NOTICE_HTML = f"""<section class="fx-notice" id="notice" style="max-width:40rem;
 <li>Broken windows policing: after James Q. Wilson and George Kelling, &ldquo;Broken Windows&rdquo;, <i>The Atlantic</i> (1982).</li>
 <li>Regulatory capture: the economist George Stigler (1971).</li>
 <li>Planned obsolescence: popularised by Bernard London&rsquo;s 1932 pamphlet.</li>
+<li>Fight-or-flight: the physiologist Walter Cannon (1915).</li>
+<li><i>The Body Keeps the Score</i>: the psychiatrist Bessel van der Kolk&rsquo;s book (2014).</li>
+<li>Attention economy: Michael Goldhaber (1997), building on Herbert Simon&rsquo;s point (1971) that information consumes attention.</li>
+<li>Parasocial relationships: Donald Horton and Richard Wohl (1956).</li>
+<li>Loss aversion: Daniel Kahneman and Amos Tversky, prospect theory (1979).</li>
+<li>Peak experience: the psychologist Abraham Maslow (1964).</li>
+<li>Growth mindset: the psychologist Carol Dweck (2006).</li>
+<li>Emotional intelligence: Peter Salovey and John Mayer (1990); made popular by Daniel Goleman (1995).</li>
+<li>Burnout: the psychologist Herbert Freudenberger (1974); later measured by Christina Maslach.</li>
+<li>Emotional labor: the sociologist Arlie Hochschild, <i>The Managed Heart</i> (1983).</li>
+<li>Enmeshment: the family therapist Salvador Minuchin (1974).</li>
+<li>The shadow, as in shadow work: the psychiatrist Carl Jung.</li>
+<li>Restorative justice: the psychologist Albert Eglash (1958); developed by Howard Zehr, <i>Changing Lenses</i> (1990).</li>
+<li>Psychological safety: as used here, after Amy Edmondson&rsquo;s research on teams (1999).</li>
+<li>Cultural capital: the sociologist Pierre Bourdieu (1970s).</li>
+<li>Theory of mind: David Premack and Guy Woodruff (1978).</li>
+<li>Spiritual abuse: David Johnson and Jeff VanVonderen, <i>The Subtle Power of Spiritual Abuse</i> (1991).</li>
+<li>Astroturfing: coined by US Senator Lloyd Bentsen (1985).</li>
+<li>Computational propaganda: Samuel Woolley and Philip Howard (2010s).</li>
+<li>Post-truth: the playwright Steve Tesich (1992).</li>
+<li>Blaming the victim: the psychologist William Ryan, <i>Blaming the Victim</i> (1971).</li>
+<li>Pig butchering: a translation of <i>sha zhu pan</i>, the scammers&rsquo; own slang.</li>
+<li>Fractal: the mathematician Beno&icirc;t Mandelbrot (1975).</li>
 </ul>
 <p style="margin:0 0 6px"><b>Earlier work on the same ground.</b> Others mapped parts of this pattern before. These are good places to check the book&rsquo;s claims against:</p>
 <ul style="margin:0 0 12px;padding-left:1.2em">
@@ -200,9 +223,10 @@ def patch_index(h, chs):
     entry41 = ('<p class="ch-p"><b>v4.1 &middot; December 8, 2026.</b> Each of the thirty techniques now says where its '
                'name comes from, and the notice lists who coined the other named ideas and earlier work on the same ground. '
                'Fixed two techniques whose one-line summaries were swapped (Spiritual Bypassing and Financial Control). '
-               'Long paragraphs are broken up for easier reading, and the notice now states the privacy facts.</p>')
-    if "v4.1 &middot; December 8, 2026" not in h:
-        h = h.replace(anchor, anchor + "          " + entry41 + "\n", 1)
+               'Long paragraphs are broken up for easier reading, the notice now states the privacy facts, and the links to the other books '
+               'go to their main addresses and use The Festie Codex&rsquo;s current name.</p>')
+    h = re.sub(r' *<p class="ch-p"><b>v4\.1 &middot; December 8, 2026\.</b>.*?</p>\n', "", h, flags=re.S)  # rewrite, not stack
+    h = h.replace(anchor, anchor + "          " + entry41 + "\n", 1)
     i = h.find('<div id="nf-chrome"')
     links = "".join(f'<li><a href="/{BOOK["slug"]}/{c["slug"]}" style="color:inherit">{S.esc(c["title"])}</a></li>'
                     for c in chs if (BOOK["slug"] != "festival" or c["eyebrow"].startswith("Guide for")))

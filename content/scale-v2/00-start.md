@@ -182,6 +182,17 @@ This book borrows words from researchers and writers. Here's who they came from.
 - **Motivated reasoning:** set out by the psychologist Ziva Kunda (1990).
 - **Rejection sensitivity:** Geraldine Downey and Scott Feldman (1996).
 - **If-then plans (implementation intentions):** the psychologist Peter Gollwitzer.
+- **Trauma bond:** Donald Dutton and Susan Painter's "traumatic bonding" (1981), widened by Patrick Carnes in *The Betrayal Bond* (1997).
+- **Thought reform, loaded language and thought-terminating clichés:** the psychiatrist Robert Jay Lifton, *Thought Reform and the Psychology of Totalism* (1961).
+- **Attachment styles:** John Bowlby's attachment theory and Mary Ainsworth's research; the adult styles come from Cindy Hazan and Phillip Shaver (1987).
+- **Intermittent (variable) reinforcement:** Charles Ferster and B. F. Skinner (1957).
+- **Context collapse:** Alice Marwick and danah boyd (2011), building on Michael Wesch.
+- **Cognitive load:** the educational psychologist John Sweller (1988).
+- **I-statements:** the psychologist Thomas Gordon, *Parent Effectiveness Training* (1970).
+- **Parentification:** the family therapists Ivan Boszormenyi-Nagy and Geraldine Spark (1973).
+- **Negging:** made popular by Neil Strauss's *The Game* (2005).
+- **Catfishing:** from the documentary *Catfish* (2010), by Henry Joost and Ariel Schulman.
+- **Future faking, tone policing, pig butchering:** popular terms with no single coiner. Tone policing spread widely through a 2015 Robot Hugs comic, and pig butchering translates *sha zhu pan*, the scammers' own slang.
 
 ## The rest of the library
 

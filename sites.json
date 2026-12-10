@@ -407,7 +407,7 @@
         {
           "date": "2026-12-08",
           "version": "v6.1",
-          "summary": "Built, not deployed: chapters name who coined the tactics they teach (Stark, Freyd, de Becker, Forward, Hassan, Lifton, Walker and others) plus a terms list in Appendix C; the copyright panel's unfilled [Year] [Author Name] template line replaced with the licence and a corrections address; US DV hotline and 988 in Safety First; six chapter openings split mid-sentence rejoined."
+          "summary": "Built, not deployed: chapters name who coined the tactics they teach (Stark, Freyd, de Becker, Forward, Hassan, Lifton, Walker and others) plus a terms list in Appendix C; the copyright panel's unfilled [Year] [Author Name] template line replaced with the licence and a corrections address; US DV hotline and 988 in Safety First; six chapter openings split mid-sentence rejoined. Second audit (Dec 10): terms list adds burnout, enmeshment, groupthink and spiritual abuse."
         },
         {
           "date": "2026-11-08",
@@ -457,7 +457,7 @@
         {
           "date": "2026-12-08",
           "version": "v6.1",
-          "summary": "Built, not deployed: Grown-Up Corners credit the people behind borrowed ideas (Fitzgerald for tricky people, Hamilton, Singer, Gottman, Skinner, Darley and Latane, Hassan, Siegel), negging re-attributed to pickup-artist guides, a where-these-ideas-come-from list in Resources, a corrections address on the back page, 3 long paragraphs split."
+          "summary": "Built, not deployed: Grown-Up Corners credit the people behind borrowed ideas (Fitzgerald for tricky people, Hamilton, Singer, Gottman, Skinner, Darley and Latane, Hassan, Siegel), negging re-attributed to pickup-artist guides, a where-these-ideas-come-from list in Resources, a corrections address on the back page, 3 long paragraphs split. Second audit (Dec 10): Where these ideas come from adds catfishing (Catfish, 2010)."
         },
         {
           "date": "2026-11-08",
@@ -508,7 +508,7 @@
         {
           "date": "2026-12-08",
           "version": "v15.1",
-          "summary": "Built, not deployed: Tapers' Sections credit Thorndike, Ross, Monin and Miller, Tedeschi and Calhoun; A Note on Methodology lists 25 borrowed terms and who first named them; corrections address on the copyright page; 390 paragraphs over 90 words split at sentence breaks."
+          "summary": "Built, not deployed: Tapers' Sections credit Thorndike, Ross, Monin and Miller, Tedeschi and Calhoun; A Note on Methodology lists 25 borrowed terms and who first named them; corrections address on the copyright page; 390 paragraphs over 90 words split at sentence breaks. Second audit (Dec 10): methodology terms list adds burnout, cognitive load, concern trolling (hedged) and spiritual abuse."
         },
         {
           "date": "2026-11-08",
@@ -608,7 +608,7 @@
       "codename": "fractal",
       "slug": "fractal",
       "title": "The Fractal",
-      "tagline": "The architecture, 29 sectors wide",
+      "tagline": "The architecture, 26 sectors wide",
       "url": "https://noblefathercreations.com/fractal",
       "netlifySite": "thefractal",
       "netlifySiteId": "e94ed486-0392-4045-86c8-b9c3a26b911a",
@@ -623,7 +623,7 @@
         {
           "date": "2026-12-08",
           "version": "v4.1",
-          "summary": "Where each technique's name comes from; terms and earlier-work lists; privacy facts; fixed the swapped Spiritual Bypassing / Financial Control summaries; long paragraphs split (built, not deployed)"
+          "summary": "Where each technique's name comes from; terms and earlier-work lists; privacy facts; fixed the swapped Spiritual Bypassing / Financial Control summaries; long paragraphs split (built, not deployed) Second audit (Dec 10): notice adds 23 more credits (fight-or-flight to Mandelbrot); links to the other books use their main addresses and The Festie Codex's name."
         },
         {
           "date": "2026-11-08",
@@ -678,7 +678,7 @@
         {
           "date": "2026-12-08",
           "version": "v6.1",
-          "summary": "Built, not deployed: originators credited where coined terms are explained (Shay/Litz, Hochschild, Festinger, Cannon, Freudenberger, Horton and Wohl), a terms-and-who-coined-them list ends the sources, 80 paragraphs over 90 words split at sentence breaks, and a 988 line in the legal notice."
+          "summary": "Built, not deployed: originators credited where coined terms are explained (Shay/Litz, Hochschild, Festinger, Cannon, Freudenberger, Horton and Wohl), a terms-and-who-coined-them list ends the sources, 80 paragraphs over 90 words split at sentence breaks, and a 988 line in the legal notice. Second audit (Dec 10): terms list adds coercive control, fractal, learned helplessness and the shadow; book cards now link to /wook, /feminine, /children, /fractal (were old netlify.app addresses), use The Festie Codex's name and describe The Fractal correctly."
         },
         {
           "date": "2026-11-08",
@@ -788,7 +788,7 @@
         {
           "date": "2026-12-08",
           "version": "v5.7",
-          "summary": "Credits: the people behind the terms the book explains are named where each term is explained (gaslighting from Hamilton's Gas Light, confirmation bias and Wason, halo effect and Thorndike, love bombing and Singer, flying monkeys and Oz, coercive control and Stark), on 8 A to Z entries, and in a new 'Terms and who coined them' list in How to use this book, with matching Sources. Kahneman and Klein (2009) now tied to its claim in the gut-sensor chapter. 'It won't track you' now names the anonymous Cloudflare counter; a corrections email added. 12 paragraphs over 90 words split (the 7 Dec edits had left 11). credit-scan.py now scans every Weighing page. Built and checked (fast pipeline); browser checks not run (no Chromium in this session). NOT yet deployed."
+          "summary": "Credits: the people behind the terms the book explains are named where each term is explained (gaslighting from Hamilton's Gas Light, confirmation bias and Wason, halo effect and Thorndike, love bombing and Singer, flying monkeys and Oz, coercive control and Stark), on 8 A to Z entries, and in a new 'Terms and who coined them' list in How to use this book, with matching Sources. Kahneman and Klein (2009) now tied to its claim in the gut-sensor chapter. 'It won't track you' now names the anonymous Cloudflare counter; a corrections email added. 12 paragraphs over 90 words split (the 7 Dec edits had left 11). credit-scan.py now scans every Weighing page. Built and checked (fast pipeline); browser checks not run (no Chromium in this session). NOT yet deployed. Second audit (Dec 10): terms list adds trauma bond, Lifton's terms, attachment styles, intermittent reinforcement, context collapse, cognitive load, I-statements, parentification, negging, catfishing and three hedged popular terms."
         },
         {
           "date": "2026-12-06",
@@ -849,7 +849,7 @@
         {
           "date": "2026-12-08",
           "version": "v6.1",
-          "summary": "Built, not deployed: each of the 30 techniques says where its name comes from (22 credited, from the Decoder credit register); coercive control credited to Evan Stark; tables explain the dash; corrections address and privacy facts on every page; 53 long paragraphs split (8 single sentences remain). og image not regenerated (no browser here)."
+          "summary": "Built, not deployed: each of the 30 techniques says where its name comes from (22 credited, from the Decoder credit register); coercive control credited to Evan Stark; tables explain the dash; corrections address and privacy facts on every page; 53 long paragraphs split (8 single sentences remain). og image not regenerated (no browser here). Second audit (Dec 10): front-page notice names who coined seven more ideas the pages use (Festinger, Maslow, Freudenberger, Hochschild, Jung, Leary and colleagues, Hunter)."
         },
         {
           "date": "2026-11-08",
@@ -970,7 +970,7 @@
         {
           "date": "2026-12-08",
           "version": "v11.1",
-          "summary": "Built, not deployed: who first named each idea, credited where each guide explains it (29 places across 21 guides); a Terms and who coined them list and privacy facts in the notice; 293 long passages split into paragraphs (book and pages render a blank line as a new paragraph); 18 single long sentences remain. og image not regenerated (no browser here)."
+          "summary": "Built, not deployed: who first named each idea, credited where each guide explains it (29 places across 21 guides); a Terms and who coined them list and privacy facts in the notice; 293 long passages split into paragraphs (book and pages render a blank line as a new paragraph); 18 single long sentences remain. og image not regenerated (no browser here). Second audit (Dec 10): terms list adds flow, peak experience, ego dissolution, radical acceptance and culture of silence."
         },
         {
           "date": "2026-11-08",
@@ -1063,7 +1063,7 @@
         {
           "date": "2026-12-08",
           "version": "v6.1",
-          "summary": "Release round to the Book Flow v4 review checklist: coined terms credited where readers meet them (coercive control/Stark, DARVO/Freyd, grey rock/Skylar, coerced debt/Littwin, parentification, Stockholm syndrome, fawning, post-traumatic growth, emotional blackmail, future faking, breadcrumbing) in 30 chapters, credits on 15 A to Z entries, a 'Terms and who coined them' list in How to use this book; privacy note corrected (it said nothing tracks you; now names the anonymous Cloudflare counter); contact and corrections email. Built and checked; NOT yet deployed."
+          "summary": "Release round to the Book Flow v4 review checklist: coined terms credited where readers meet them (coercive control/Stark, DARVO/Freyd, grey rock/Skylar, coerced debt/Littwin, parentification, Stockholm syndrome, fawning, post-traumatic growth, emotional blackmail, future faking, breadcrumbing) in 30 chapters, credits on 15 A to Z entries, a 'Terms and who coined them' list in How to use this book; privacy note corrected (it said nothing tracks you; now names the anonymous Cloudflare counter); contact and corrections email. Built and checked; NOT yet deployed. Second audit (Dec 10): terms list adds enmeshment (Minuchin) and self-compassion (Neff)."
         },
         {
           "date": "2026-11-23",
@@ -1244,7 +1244,7 @@
         {
           "date": "2026-12-08",
           "version": "v4.1",
-          "summary": "Built, not deployed: sources for the well-evidenced points (Campbell 2003, Stith 2000, van der Helm 2010, Marlatt and Gordon 1985, Babcock 2004); coercive control credited to Evan Stark; a line on checking whether a programme is certified; corrections address, privacy facts and licence on the limits page; meta description no longer repeats the tagline (build_jsbook summary). og image not regenerated (no browser here)."
+          "summary": "Built, not deployed: sources for the well-evidenced points (Campbell 2003, Stith 2000, van der Helm 2010, Marlatt and Gordon 1985, Babcock 2004); coercive control credited to Evan Stark; a line on checking whether a programme is certified; corrections address, privacy facts and licence on the limits page; meta description no longer repeats the tagline (build_jsbook summary). og image not regenerated (no browser here). Second audit (Dec 10): limits page gains a short Terms and who coined them list (coercive control, emotional labour, gaslighting, abstinence violation effect)."
         },
         {
           "date": "2026-11-21",

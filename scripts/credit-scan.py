@@ -246,7 +246,7 @@ TERMS = {
 }
 
 # THE HOUSE menu and the catalogue (same on every page) is not the book's own text
-HOUSE = ["A shadow work practice", "Shadow work, guided", "shadow work practice", "One pattern runs the world", "The architecture, 29 sectors wide",
+HOUSE = ["A shadow work practice", "Shadow work, guided", "shadow work practice", "One pattern runs the world", "The architecture, 29 sectors wide", "The architecture, 26 sectors wide",
          "The Fractal", "THE FRACTAL", "Fractal\u00b2", "Fractal\u00b2", "The Root"]
 
 # Tier B: coined, but now everyday English. Credit once per book is good practice; not a must at every use.

@@ -50,6 +50,7 @@ NOTICE_INDEX = f"""<section id="notice" data-seo-block style="max-width:44rem;ma
 <p style="margin:0 0 12px">Every page lists its sources and its own corrections. If you find an error, write to <a href="mailto:{CONTACT}" style="color:#C9A35B">{CONTACT}</a> and it will be reviewed and corrected.</p>
 <p style="margin:0 0 12px">Privacy facts: no ads, no cookies, no accounts, nothing you read is stored. The only thing counted is an anonymous page visit (Cloudflare Web Analytics).</p>
 <p style="margin:0 0 12px">Where the names come from: the thirty techniques draw on named research, and each technique's entry on a tradition page says where its name comes from. "Coercive control" is Evan Stark's term (<i>Coercive Control</i>, 2007).</p>
+<p style="margin:0 0 12px">Other named ideas in these pages: cognitive dissonance, Leon Festinger (1957); peak experience, Abraham Maslow (1964); burnout, Herbert Freudenberger (1974); emotional labor, Arlie Hochschild (1983); the shadow, as in shadow work, Carl Jung; ego death, Timothy Leary, Ralph Metzner and Richard Alpert, <i>The Psychedelic Experience</i> (1964); brainwashing, the journalist Edward Hunter (1950).</p>
 <p style="margin:0">{S.LICENSE_LINE}</p>
 </section>"""
 PAGE_FOOT = (f'<aside data-seo-block style="max-width:44rem;margin:48px auto 120px;padding:24px 16px 0;border-top:1px solid #2E2624;'
@@ -216,7 +217,7 @@ def main():
           'exactly what it is, with a share card, so people looking for this can find it.</li><li>Added a notice on what this '
           'record is and is not, a corrections address, and the free licence (credit required, no selling).</li></ul>\n')
     v61 = ('<span class="ver">v6.1 — 2026-12-08</span><ul><li>Each technique now says where its name comes from, with the '
-           'researchers who named it.</li><li>Tables explain what a dash means, long paragraphs are split for easier reading, '
+           'researchers who named it, and the notice on the front page names who coined the other ideas these pages use.</li><li>Tables explain what a dash means, long paragraphs are split for easier reading, '
            'and every page carries the corrections address and the privacy facts.</li></ul>\n')
     if "v6.1 — 2026-12-08" not in h:
         h = h.replace('<span class="ver">v6 — 2026-11-08</span>', v61 + '<span class="ver">v6 — 2026-11-08</span>', 1)

@@ -18,7 +18,7 @@ GROUPS = [
         ("faith",     f"{SITE}/faith",     "The Sacred Divide", "Honor the faith &middot; name the machinery"),
         ("loop",      f"{SITE}/loop",      "The Loop", "The machine that learns you"),
         ("scale",     f"{SITE}/scale",     "The Weighing", "How to be right about people"),
-        ("fractal",   f"{SITE}/fractal",   "The Fractal", "The architecture, 29 sectors wide"),
+        ("fractal",   f"{SITE}/fractal",   "The Fractal", "The architecture, 26 sectors wide"),
         ("fracture",  f"{SITE}/fracture",  "The Fracture", "The wealth transfer &middot; 195 citations"),
         ("feminine",  f"{SITE}/feminine",  "The Sovereign Divine Feminine", "42 chapters &middot; recovery for women"),
         ("children",  f"{SITE}/children",  "Playground Protectors", "For kids &amp; their guardians"),

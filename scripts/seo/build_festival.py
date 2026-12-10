@@ -65,6 +65,11 @@ NOTICE_HTML = f"""<section id="notice" style="max-width:44rem;margin:48px auto 1
 <li>Psychological safety: as used here, after Amy Edmondson's research on teams (1999).</li>
 <li>PLUR (peace, love, unity, respect): usually traced to the early-1990s New York rave scene and DJ Frankie Bones.</li>
 <li>Tone policing: spread through online activist writing in the 2010s; no single coiner.</li>
+<li>Flow (the flow state): Mihaly Csikszentmihalyi, <i>Flow</i> (1990).</li>
+<li>Peak experience: Abraham Maslow (1964).</li>
+<li>Ego dissolution (ego death): 1960s psychedelic writing, notably Timothy Leary, Ralph Metzner and Richard Alpert, <i>The Psychedelic Experience</i> (1964).</li>
+<li>Radical acceptance: Marsha Linehan's dialectical behaviour therapy (1993); Tara Brach's book <i>Radical Acceptance</i> (2003) carried it further.</li>
+<li>Culture of silence: Paulo Freire, <i>Pedagogy of the Oppressed</i> (1968).</li>
 <li>Future faking and hoovering: popular terms from abuse-recovery writing, with no single documented originator.</li>
 </ul>
 <p style="margin:0">{S.LICENSE_LINE}</p>

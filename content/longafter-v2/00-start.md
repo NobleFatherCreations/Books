@@ -267,6 +267,8 @@ Many words in this book were first named by researchers and writers. Each chapte
 - **BIFF:** the lawyer and therapist Bill Eddy.
 - **Legal abuse syndrome:** made popular by the family therapist Karin Huffer (1995).
 - **Grey rock:** a blogger called Skylar (2012).
+- **Enmeshment:** the family therapist Salvador Minuchin, *Families and Family Therapy* (1974).
+- **Self-compassion:** the psychologist Kristin Neff (2003).
 - **Hoovering, flying monkeys, breadcrumbing, future faking:** popular terms with no single coiner. Gavin de Becker's "unsolicited promise" in *The Gift of Fear* (1997) describes future faking.
 
 If a credit here is wrong or missing, please email dapperdadnfc@gmail.com.
