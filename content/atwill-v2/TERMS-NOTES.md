@@ -143,3 +143,8 @@ Writers append each named idea, its originator and year, with the source. These 
 - Charismatic authority: dated to *Economy and Society* (1922). https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-156
 - Book's own labels listed as such on the terms page: coercive workplace, after-hours leash, loyalty debt, runway plan; the naming test credited to The Weighing.
 - Two-meaning flag: "toxic" is one rung of the ladder in a-bad-job-versus-a-coercive-one (yelling, sarcasm, favorites) but works as an umbrella for any bad workplace elsewhere (toxic-or-illegal, keywords, 07-vii "toxic job"). "Hostile work environment" is legal-only in this book, but everyday use is wider. The Decoder's Micromanagement page is defined as software-driven management, an odd fit for its name.
+
+## 00-start
+- Cue utilization (attention narrowing under emotional arousal): J. A. Easterbrook, Psychological Review 66(3), 183-201 (1959). Credited in how-to-use-this-book. https://pubmed.ncbi.nlm.nih.gov/13658305/
+- Testing effect / retrieval practice: Henry L. Roediger III and Jeffrey D. Karpicke, "Test-enhanced learning", Psychological Science 17(3), 249-255 (2006). Credited in how-to-use-this-book as a finding; the effect itself is older, so the terms page should not call them its coiners. https://pubmed.ncbi.nlm.nih.gov/16507066/
+- Implementation intentions: Peter M. Gollwitzer (1999), already listed; also credited in how-to-use-this-book.

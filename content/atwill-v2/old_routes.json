@@ -49,7 +49,7 @@
   "47": "what-changes-at-scale"
  },
  "routes": {
-  "card": "documentation-starting-today",
+  "card": "where-are-you-right-now",
   "limits": "what-this-book-might-have-wrong"
  },
  "_note": "v4 hash routes #/card (the field card, now the documentation chapter's sheet) and #/limits; restructured 10 Dec 2026 for build_book.py"

@@ -155,7 +155,12 @@
    "title": "Where are you right now?",
    "minutes": 6,
    "keyword": "what to do if your boss is treating you unfairly",
-   "keywords2": [],
+   "keywords2": [
+    "boss treating me unfairly",
+    "toxic boss what to do",
+    "rights at work",
+    "how to deal with a bad boss"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
@@ -167,9 +172,14 @@
    "title": "If you’re not safe at work",
    "minutes": 6,
    "keyword": "what to do if you feel unsafe at work",
-   "keywords2": [],
+   "keywords2": [
+    "threatened at work",
+    "workplace violence what to do",
+    "coworker stalking me",
+    "unsafe working conditions"
+   ],
    "decoder": [
-    "fear-installation"
+    "document-confiscation"
    ],
    "heavy": true,
    "new": true
@@ -181,8 +191,14 @@
    "title": "How to use this book",
    "minutes": 6,
    "keyword": "workplace rights guide",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "employee rights guide",
+    "free workplace rights book",
+    "toxic workplace guide"
+   ],
+   "decoder": [
+    "moving-goalposts"
+   ],
    "heavy": false,
    "new": true
   },

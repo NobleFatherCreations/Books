@@ -42,3 +42,6 @@ Things the Phase 3.5 audits must clear before content freeze. Writers' unverifie
 - [ ] Breadcrumbing, tone policing, flying monkeys appear as Decoder labels with no first-use credit; credit or say origin unclear at first use (glossary marks them "origin unclear").
 - [ ] Greenberg 1987 and Argyris 1960 verified only via Wikipedia.
 - [ ] Decoder (separate product): its Micromanagement page is defined as software-driven management, which doesn't fit its name. Logged in OPEN-ITEMS for the Decoder.
+- [ ] 00-start: VictimConnect weekday hours to confirm on victimconnect.org; text-to-911 left out (only a 2013 FCC page found).
+- [ ] Terms page: consider entries for Easterbrook (if the book relies on his at-will argument) and Roediger and Karpicke (retrieval practice, if named in the text).
+- [x] Old #/card route now lands on where-are-you-right-now (it ends with the book on one card); fear-installation dropped from the safety page's Decoder list (not linked).

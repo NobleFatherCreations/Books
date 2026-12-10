@@ -345,3 +345,32 @@ Not verified, so left out:
 - Claims that scheduling laws or unions cut hours or jobs (no verified figure; the chapter calls the evidence young).
 - Robin Stern as a gaslighting credit (not checked).
 - Recheck at the sources pass: Greenberg 1987 and Argyris 1960 via Wikipedia only; Cialdini 1984 via Wikipedia and ASU; Netflix keeper test page (jobs.netflix.com/culture) not re-fetched this pass.
+
+## 00-start (where-are-you-right-now, if-youre-not-safe-at-work, how-to-use-this-book), verified 10 Dec 2026
+
+Phone numbers and services, as of December 2026 (each checked on its official page today):
+- 911 for danger now; stalking: "If you are in immediate danger, call 911" (DOJ OVW): https://www.justice.gov/ovw/stalking
+- 988 Suicide & Crisis Lifeline: call or text 988, chat 988lifeline.org, 24/7, no payment or insurance information required, covers suicidal crisis and mental health distress, callers can seek help for a loved one (SAMHSA): https://www.samhsa.gov/resource/988/988-key-messages ; Spanish: press 2 or text AYUDA (FCC): https://www.fcc.gov/988-suicide-and-crisis-lifeline
+- National Human Trafficking Hotline 1-888-373-7888, text 233733, TTY 711, 24/7, interpreters by phone only; may report confidentially or anonymously; staff are mandated reporters for anyone 17 or under being harmed or anyone in immediate danger: https://humantraffickinghotline.org/en/report-trafficking
+- RAINN National Sexual Assault Hotline 800-656-4673 (800-656-HOPE), text HOPE to 64673, chat hotline.rainn.org/online, free, 24/7, English and Spanish, anonymous: https://rainn.org/help-and-healing/hotline/
+- National Domestic Violence Hotline 1-800-799-7233 (800-799-SAFE), text START to 88788: https://www.thehotline.org (page header)
+- VictimConnect Resource Center (National Center for Victims of Crime) 855-484-2846 (855-4-VICTIM), weekdays, phone/text/chat: DOJ OVW stalking page https://www.justice.gov/ovw/stalking and fact sheet https://victimconnect.org/wp-content/uploads/2025/12/VictimConnect-Fact-Sheet_5-6-21.pdf (weekday hours via the WomensLaw listing https://www.womenslaw.org/find-help/federal/stalking; recheck exact hours on victimconnect.org)
+- OSHA imminent danger: "Call (800) 321-OSHA immediately to report imminent dangers"; definition from OSH Act section 13(a): https://www.osha.gov/workers/danger
+- OSHA right to refuse (four conditions, stay at the worksite) and 30-day retaliation deadline: https://www.osha.gov/workers/right-to-refuse
+
+Other facts:
+- OSHA workplace violence definition; 2023: 5,283 fatal work injuries, 740 from violent acts, 458 homicides; no specific OSHA workplace violence standard: https://www.osha.gov/workplace-violence
+- California Labor Code 6401.9 (SB 553): written workplace violence prevention plan, enforceable July 1, 2024; anti-retaliation for reporting: https://www.dir.ca.gov/dosh/Workplace-Violence/General-Industry.html ("most California employers" is a summary; the statute's exemptions were not listed on the overview page, recheck against 6401.9 text)
+- Federal stalking definition (course of conduct, reasonable fear or substantial emotional distress): https://www.justice.gov/ovw/stalking
+- 18 U.S.C. 1592 (documents): https://www.law.cornell.edu/uscode/text/18/1592 ; 18 U.S.C. 1589 (forced labor): https://www.law.cornell.edu/uscode/text/18/1589
+- Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act, Pub. L. 117-90 (2022): https://www.congress.gov/bill/117th-congress/house-bill/4445
+- EEOC 180/300 days; internal routes don't pause it: https://www.eeoc.gov/time-limits-filing-charge
+- Card callbacks (verified in their home chapters): Montana only non-at-will state (NCSL); NLRA pay talk (NLRB); OWBPA 21 days for workers 40+ (29 U.S.C. 626(f)).
+- Cloudflare Web Analytics: "does not use any client-side state, such as cookies or localStorage, to collect usage metrics"; "We also don't 'fingerprint' individuals via their IP address, User Agent string, or any other data": https://www.cloudflare.com/web-analytics/
+- Easterbrook 1959 (Psychological Review 66(3) 183-201): https://pubmed.ncbi.nlm.nih.gov/13658305/ (page behind a browser check; title confirmed by search listing)
+- Roediger and Karpicke 2006 (Psychological Science 17(3) 249-255): https://pubmed.ncbi.nlm.nih.gov/16507066/
+- Gollwitzer 1999 (callback from 06-vi-b).
+
+Left out (not verified or out of date):
+- Text-to-911: the FCC consumer page found is a 2013 notice and the current FCC page failed to load, so the safety page says nothing about texting 911.
+- Whether every state offers a civil protective order against a non-partner stalker: not verified; the page says the rules depend on the state and points to police or an advocate.
