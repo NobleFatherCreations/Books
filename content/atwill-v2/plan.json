@@ -232,7 +232,10 @@
     "we're a family company meaning",
     "toxic workplace family culture"
    ],
-   "decoder": [],
+   "decoder": [
+    "loyalty-binds",
+    "we-re-family-erasure"
+   ],
    "heavy": false
   },
   {
@@ -263,7 +266,10 @@
     "nonprofit underpaid staff",
     "teacher pay penalty"
    ],
-   "decoder": [],
+   "decoder": [
+    "sacred-duty-manipulation-mission-framing",
+    "guilt-tripping"
+   ],
    "heavy": false
   },
   {
@@ -296,7 +302,10 @@
     "is workplace bullying illegal",
     "what makes a work environment hostile"
    ],
-   "decoder": [],
+   "decoder": [
+    "minimization",
+    "polite-hostile-environments"
+   ],
    "heavy": false,
    "new": true
   },
@@ -313,7 +322,8 @@
     "can I get unemployment if I quit"
    ],
    "decoder": [
-    "route-the-sunk-cost-prison"
+    "route-the-sunk-cost-prison",
+    "sunk-cost-exploitation"
    ],
    "heavy": false,
    "new": true
@@ -331,7 +341,8 @@
     "promotion criteria keep changing"
    ],
    "decoder": [
-    "moving-goalposts"
+    "moving-goalposts",
+    "performance-framework-manipulation"
    ],
    "heavy": false
   },
@@ -364,7 +375,9 @@
     "more responsibility no raise",
     "is employee gift card taxable"
    ],
-   "decoder": [],
+   "decoder": [
+    "bread-crumbing"
+   ],
    "heavy": false
   },
   {
@@ -380,7 +393,8 @@
     "transferred after complaining"
    ],
    "decoder": [
-    "isolation"
+    "isolation",
+    "ostracism"
    ],
    "heavy": false
   },
@@ -397,7 +411,9 @@
     "unfair shift assignments"
    ],
    "decoder": [
-    "divide-and-conquer"
+    "divide-and-conquer",
+    "golden-child-elevation",
+    "comparative-devaluation"
    ],
    "heavy": false,
    "new": true
@@ -415,7 +431,9 @@
     "manager rewrites instructions"
    ],
    "decoder": [
-    "gaslighting"
+    "gaslighting",
+    "meta-gaslighting",
+    "self-gaslighting-induction"
    ],
    "heavy": false,
    "new": true
@@ -434,7 +452,8 @@
    ],
    "decoder": [
     "managed-exit",
-    "performance-framework-manipulation"
+    "performance-framework-manipulation",
+    "paper-trail-traps"
    ],
    "heavy": false
   },
@@ -451,7 +470,8 @@
     "should I sign a performance improvement plan"
    ],
    "decoder": [
-    "moving-goalposts"
+    "moving-goalposts",
+    "resource-sabotage-sabotaging-success"
    ],
    "heavy": false
   },
@@ -485,7 +505,10 @@
     "is cutting my hours retaliation",
     "retaliation after filing a complaint"
    ],
-   "decoder": [],
+   "decoder": [
+    "punishment-by-proxy",
+    "silence-as-policy"
+   ],
    "heavy": false,
    "new": true
   },
@@ -501,7 +524,11 @@
     "right to see my personnel file",
     "pay transparency laws"
    ],
-   "decoder": [],
+   "decoder": [
+    "resource-sabotage-sabotaging-success",
+    "gatekeeping",
+    "information-control"
+   ],
    "heavy": false
   },
   {
@@ -518,7 +545,8 @@
    ],
    "decoder": [
     "credit-theft",
-    "scapegoating"
+    "scapegoating",
+    "credit-laundering"
    ],
    "heavy": false,
    "new": true
@@ -530,8 +558,13 @@
    "title": "The loyalty debt",
    "minutes": 6,
    "keyword": "loyalty to employer",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "employer guilt trips me for asking for a raise",
+    "is it disloyal to leave a job that helped you"
+   ],
+   "decoder": [
+    "favor-debt"
+   ],
    "heavy": false
   },
   {
@@ -541,8 +574,14 @@
    "title": "Overwork as identity",
    "minutes": 7,
    "keyword": "burnout at work",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "signs of burnout at work",
+    "can my employer force me to work overtime",
+    "mandatory overtime nurses"
+   ],
+   "decoder": [
+    "identity-hooking"
+   ],
    "heavy": false
   },
   {
@@ -552,8 +591,15 @@
    "title": "The after-hours leash",
    "minutes": 6,
    "keyword": "boss texting after hours",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "do I get paid for answering work texts after hours",
+    "is on call time paid",
+    "right to disconnect law US"
+   ],
+   "decoder": [
+    "boundary-testing",
+    "punishment-of-boundaries"
+   ],
    "heavy": false,
    "new": true
   },
@@ -564,9 +610,14 @@
    "title": "Bullying and mobbing",
    "minutes": 6,
    "keyword": "workplace bullying",
-   "keywords2": [],
+   "keywords2": [
+    "is workplace bullying illegal",
+    "workplace mobbing",
+    "what to do if coworkers gang up on you"
+   ],
    "decoder": [
-    "mobbing"
+    "mobbing",
+    "pile-ons-brigading"
    ],
    "heavy": false,
    "new": true
@@ -578,8 +629,14 @@
    "title": "The one who left and was erased",
    "minutes": 6,
    "keyword": "coworkers after you quit",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "why coworkers stop talking to you after you quit",
+    "can my employer stop me talking about a fired coworker"
+   ],
+   "decoder": [
+    "contribution-erasure",
+    "narrative-monopoly"
+   ],
    "heavy": false
   },
   {

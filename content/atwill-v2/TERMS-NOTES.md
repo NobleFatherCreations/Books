@@ -37,3 +37,17 @@ Writers append each named idea, its originator and year, with the source. These 
 - Quiet firing: popular term in use by 2022 (PBS NewsHour, 18 Oct 2022); originator unknown, not credited in the text.
 - Work made for hire: statutory term, Copyright Act (17 U.S.C. 101), per US Copyright Office Circular 30. https://www.copyright.gov/circs/circ30.pdf
 - Decoder page names used as labels only: Paper-Trail Traps, Managed Exit, Performance Framework Manipulation, Moving Goalposts, Resource Sabotage / Sabotaging Success, "Managed Out" Through Exhaustion, Punishment by Proxy, Silence as Policy, Gatekeeping, Information Control, Credit Theft, Credit Laundering, Scapegoating, The Scapegoat Machine.
+
+## 02-ii-c
+
+- Norm of reciprocity: Alvin W. Gouldner, "The Norm of Reciprocity: A Preliminary Statement", American Sociological Review 25(2), 161-178 (1960). Credited as the named statement of the idea. https://www.scilit.com/publications/f710d94ccbada432ed13cfe39b3f3663
+- Exit, voice and loyalty: Albert O. Hirschman, *Exit, Voice, and Loyalty* (Harvard University Press, 1970). https://casbs.stanford.edu/exit-voice-and-loyalty-responses-decline-firms-organizations-and-states
+- Loyalty exploitation ("vicious circle"): Matthew L. Stanley, Christopher B. Neck and Christopher P. Neck, Journal of Experimental Social Psychology 106, 104442 (2023). A finding, not a coinage. https://experts.azregents.edu/en/publications/loyal-workers-are-selectively-and-ironically-targeted-for-exploit/
+- Burnout ("staff burn-out"): Herbert J. Freudenberger, Journal of Social Issues 30(1), 159-165 (1974); measured by Christina Maslach and Susan E. Jackson, Maslach Burnout Inventory (1981); WHO ICD-11 definition as an "occupational phenomenon" (2019). The word existed in everyday use before 1974; the chapter credits Freudenberger's paper, not the first use of the word. https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
+- Six areas of worklife (workload, control, reward, community, fairness, values): Michael P. Leiter and Christina Maslach; the chapter cites their 2016 World Psychiatry review. https://pmc.ncbi.nlm.nih.gov/articles/4911781
+- Devotion to work schema (work devotion): Mary Blair-Loy, *Competing Devotions* (Harvard University Press, 2003). https://www.degruyterbrill.com/document/doi/10.4159/9780674021594/html
+- Workplace mobbing: Heinz Leymann, "Mobbing and psychological terror at workplaces", Violence and Victims 5(2), 119-126 (1990). The chapter credits his 1990 English paper; his earlier Swedish work and Konrad Lorenz's animal-behavior use of "mobbing" are not mentioned. https://pubmed.ncbi.nlm.nih.gov/2278952/
+- Abusive conduct (legal definition): California Government Code 12950.1, added by AB 2053 (2014). Statutory term.
+- Organizational silence: Elizabeth W. Morrison and Frances J. Milliken, Academy of Management Review 25(4), 706-725 (2000). https://academicnewsletter.sufe.edu.cn/info/367840
+- Predictability pay, fair workweek: statutory and policy terms (Oregon BOLI; The Shift Project's count). Not credited to a person.
+- Decoder page names used as labels only: Favor Debt, The Gratitude Prison, Identity Hooking, The Burnout Machine, Boundary Testing, Punishment of Boundaries, Mobbing, Mobbing (route), Pile-Ons / Brigading, Contribution Erasure, Narrative Monopoly.
