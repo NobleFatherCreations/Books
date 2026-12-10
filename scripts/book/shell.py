@@ -64,7 +64,7 @@ def smart(t):
 
 
 
-LONG_TEL = re.compile(r"(?<![\w-])(1-800-\d{3}-\d{4}|0\d{2,3}(?: \d{2,4}){2,3}|01 \d{3} \d{4}|1800 \d{3} \d{3}|13 11 14|116 123)(?![\w-])")
+LONG_TEL = re.compile(r"(?<![\w-])(1-8(?:00|33|44|55|66|77|88)-\d{3}-\d{4}|0\d{2,3}(?: \d{2,4}){2,3}|01 \d{3} \d{4}|1800 \d{3} \d{3}|13 11 14|116 123)(?![\w-])")
 SHORT_TEL = re.compile(r"(?<![\w.,-])(911|999|000|112|988|211)(?![\w-])")
 SMS = re.compile(r"text START to (88788)")
 
@@ -145,7 +145,7 @@ def md(body):
             rows = []
             while i < len(lines) and lines[i].startswith("|"):
                 rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")]); i += 1
-            head, body_rows = rows[0], [r for r in rows[1:] if not set("".join(r)) <= set("-: ")]
+            head, body_rows = rows[0], [r for r in rows[1:] if not ("-" in "".join(r) and set("".join(r)) <= set("-: "))]   # a blank row (a log to fill in on paper) is kept
             t = '<div class="tbl"><table><thead><tr>' + "".join(f"<th>{inline(c)}</th>" for c in head) + "</tr></thead><tbody>"
             t += "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in body_rows)
             out.append(t + "</tbody></table></div>"); continue

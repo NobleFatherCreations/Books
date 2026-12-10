@@ -174,5 +174,10 @@
     "level": "warn"
    }
   ]
+ },
+ "build": {
+  "skin": "design/slowtake-v1/skin.py",
+  "version": "v5",
+  "out": "library/_undeployed/slowtake-v5"
  }
 }
