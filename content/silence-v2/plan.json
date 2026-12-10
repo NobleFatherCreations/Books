@@ -1119,8 +1119,16 @@
    "title": "If your partner is a man",
    "minutes": 6,
    "keyword": "abusive boyfriend gay men",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "my boyfriend hits me",
+    "gay domestic violence help",
+    "same-sex domestic violence men",
+    "boyfriend threatening to out me"
+   ],
+   "decoder": [
+    "public-exposure",
+    "identity-based-isolation"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1131,8 +1139,16 @@
    "title": "If you're a trans man",
    "minutes": 6,
    "keyword": "trans man abusive partner",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "partner hiding my testosterone",
+    "trans domestic violence help",
+    "deadnaming as abuse"
+   ],
+   "decoder": [
+    "health-sabotage",
+    "body-autonomy-violations",
+    "public-exposure"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1143,8 +1159,15 @@
    "title": "Older men, long marriages",
    "minutes": 6,
    "keyword": "abusive wife older man",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "elderly man abused by wife",
+    "adult protective services for elderly man",
+    "spouse with dementia aggressive"
+   ],
+   "decoder": [
+    "financial-control",
+    "infantilization"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1155,8 +1178,16 @@
    "title": "When your partner is also your carer",
    "minutes": 6,
    "keyword": "caregiver partner abuse disabled man",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "disabled man abused by partner",
+    "caregiver abuse by spouse",
+    "deaf domestic violence hotline"
+   ],
+   "decoder": [
+    "health-sabotage",
+    "forced-dependency",
+    "body-autonomy-violations"
+   ],
    "heavy": false,
    "new": true
   },

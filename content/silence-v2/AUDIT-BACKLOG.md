@@ -55,3 +55,11 @@
 ## From 06-vi (2026-12-10)
 - [ ] California DV leave and Oregon ORS 659A.272 not stated (sites failed); job chapter names only IL, NY, WA. Fine as is; add if verified.
 - [ ] what-a-good-friend-does bridges to helping-someone-in-year-one, which is about after he's left; check the link framing reads right once Part IX is written.
+
+## From 07-vii-a (2026-12-10)
+- [ ] Brief resource table: add Alzheimer's Association 24/7 Helpline 1-800-272-3900 and Deaf Hotline 1-855-812-1001 (both verified).
+- [ ] NISVS 2013 sexual-orientation report: author order on CDC Stacks is Breiding, Chen, Walters; outline had it reversed. Use CDC order everywhere.
+- [ ] Trans Lifeline paused until 14 Dec 2026 (chapter gives regular hours and says check its site); recheck at freeze.
+- [ ] No national LGBTQ+ anti-violence line confirmed operating; NYC AVP left out.
+- [ ] No trans-men-specific partner-violence figure (2022 USTS early report lacks it); recheck if full report is out.
+- [ ] Executive Order 14168 vs VAWA gender-identity condition: hand-read trans-men for balance and accuracy at review.

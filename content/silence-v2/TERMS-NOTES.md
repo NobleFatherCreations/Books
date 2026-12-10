@@ -124,3 +124,11 @@ Writers append each named idea, its originator and year, with the source. These 
 - Testimonial injustice: Miranda Fricker, *Epistemic Injustice* (Oxford University Press, 2007), credited at first use in the-friend-who-laughed; home the-three-doors-that-were-closed. https://academic.oup.com/book/32817/chapter/274999955
 - Employee Assistance Program (EAP): described with OPM's wording (federal); not a coinage. Chapter: your-job-and-your-reputation. https://opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/
 - Decoder page names used as labels only (not credited as coinages): Minimization, Victim Blaming, Name-Calling Disguised as Humor, Flying Monkeys / Proxy Recruitment, Silent Coalitions, Smear Campaigns. "Flying monkeys" is used only as the Decoder's page name; no coiner verified, none credited.
+
+## 07-vii-a
+
+- No new coined terms. Plain descriptive phrases ("abuse aimed at being trans", "caregiver abuse by a partner", "outing", "deadnaming") are defined in the book's own words; no coiner credited. Chapters: trans-men, disabled-men, if-your-partner-is-a-man.
+- NISVS (CDC survey): defined at home in the-numbers-honestly; the 2010 orientation report (Walters, Chen and Breiding, 2013) credited by author in if-your-partner-is-a-man. https://stacks.cdc.gov/view/cdc/12362
+- US Transgender Survey: National Center for Transgender Equality survey (2015; 2022 round), credited by name in trans-men. https://transequality.org/sites/default/files/docs/usts/USTS-Full-Report-Dec17.pdf
+- Representative payee (Social Security Administration term); adult protective services (APS); Center for Independent Living; "social service center establishment" and "public accommodation" (ADA Title III regulatory terms, 28 CFR 36.104): official terms, not coinages. Chapters: disabled-men, older-men.
+- Decoder page names used as labels only (not credited as coinages): Public Exposure, Identity-Based Isolation, Health Sabotage, Body Autonomy Violations, Financial Control, Infantilization, Forced Dependency. Body Autonomy Violations was checked against its own page text (control of what someone wears, how they look, bathroom and food access, often justified by care), which matches the trans-men and disabled-men uses; it is not used for sexual violence.
