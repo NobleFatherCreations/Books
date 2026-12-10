@@ -1029,9 +1029,13 @@
    "title": "What to get in writing",
    "minutes": 7,
    "keyword": "employment offer letter",
-   "keywords2": [],
+   "keywords2": [
+    "what should an offer letter include",
+    "verbal job offer in writing",
+    "offer letter vs employment contract"
+   ],
    "decoder": [
-    "administrative-escalation"
+    "buried-consent"
    ],
    "heavy": false
   },
@@ -1042,7 +1046,11 @@
    "title": "Pay, hours and breaks",
    "minutes": 6,
    "keyword": "break laws by state",
-   "keywords2": [],
+   "keywords2": [
+    "do I get a lunch break by law",
+    "california meal break rules",
+    "how many hours can my employer make me work"
+   ],
    "decoder": [],
    "heavy": false
   },
@@ -1053,8 +1061,14 @@
    "title": "Your right to talk about pay",
    "minutes": 6,
    "keyword": "can I discuss my salary with coworkers",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is it illegal to discuss pay at work",
+    "pay transparency laws by state",
+    "can my employer fire me for discussing salary"
+   ],
+   "decoder": [
+    "silence-as-policy"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1065,8 +1079,14 @@
    "title": "What a manager may not require",
    "minutes": 7,
    "keyword": "what can my employer legally make me do",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can my employer make me take a polygraph",
+    "can my boss ask for my social media password",
+    "captive audience meeting law"
+   ],
+   "decoder": [
+    "device-access-demands"
+   ],
    "heavy": false
   },
   {
@@ -1076,8 +1096,14 @@
    "title": "Discrimination at work",
    "minutes": 8,
    "keyword": "workplace discrimination",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to prove discrimination at work",
+    "EEOC complaint deadline",
+    "protected classes in employment"
+   ],
+   "decoder": [
+    "values-fit-pretext"
+   ],
    "heavy": true
   },
   {
@@ -1087,9 +1113,15 @@
    "title": "Sexual harassment at work",
    "minutes": 6,
    "keyword": "sexual harassment at work",
-   "keywords2": [],
+   "keywords2": [
+    "how to report sexual harassment at work",
+    "quid pro quo harassment",
+    "sexual harassment statute of limitations"
+   ],
    "decoder": [
-    "ambient-sexual-threat"
+    "ambient-sexual-threat",
+    "sexual-coercion",
+    "victim-blaming"
    ],
    "heavy": true,
    "new": true
@@ -1162,7 +1194,6 @@
    "keyword": "what to do after being fired",
    "keywords2": [],
    "decoder": [
-    "administrative-escalation",
     "performance-framework-manipulation"
    ],
    "heavy": false

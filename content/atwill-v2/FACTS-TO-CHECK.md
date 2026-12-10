@@ -124,3 +124,16 @@ Writers append here anything they could not verify on an official source. Each l
 - nobody: Campbell's law sentence is paraphrased from the 2011 JMDE reprint of the 1976 Dartmouth occasional paper; the 1979 Evaluation and Program Planning version is not cited.
 - nobody: Schneider and Harknett (2019) sample size not stated on the Shift Project page; the chapter says "a large group of hourly service workers".
 - nobody: disparate impact. EEOC enforcement focus on intentional discrimination and the June 9, 2026 OLC opinion are from Ogletree (July 2026), not an EEOC page. The chapter says only that private claims remain. Recheck before freeze; this area is moving.
+
+## 05-v-a (written 2026-12-10)
+- hours-breaks-and-the-law-where-you-are: the DOL state meal-break and paid rest-break tables say "revised January 1, 2023". The chapter says so and sends readers to their state page. Recheck each state against its own labor department before freeze.
+- hours-breaks-and-the-law-where-you-are: minimum wage counts (30 states plus DC above $7.25, 13 at $7.25, seven with none or lower) are from the DOL state page updated July 1, 2026.
+- your-right-to-talk-about-pay: Virginia pay-range law (SB 215, effective July 1, 2026) confirmed only by law firms (Epstein Becker Green); the Virginia LIS page was not opened. Maryland, Hawaii, DC, Vermont and Minnesota thresholds were not opened, so the chapter gives no thresholds for them.
+- your-right-to-talk-about-pay: "Private-sector workers were much more likely to report it" rests on IWPR's 59.9% private-sector figure in the same 2021 release; public-sector percentage not stated there.
+- your-right-to-talk-about-pay: request-your-own-range claim (California, Maine, Massachusetts) from the state pages; California's comes from Labor Code 432.3. Recheck wording.
+- what-a-manager-may-not-require: NCSL's 27-state social media password count is on an undated page that mentions 2016. "At least 11 states" on microchips is SHRM (2021); Bloomberg and SHRM disagree on the year Indiana's law took effect, so the chapter gives none.
+- what-a-manager-may-not-require: captive-audience status. NLRB *Amazon.com Services* (Nov 2024) stands, but the general counsel moved on May 13, 2026 to overturn it (Mondaq report, not an NLRB page). California SB 399 enjoined, Ninth Circuit affirmed Oct 29, 2026. Recheck before freeze; moving area.
+- what-a-manager-may-not-require: Minnesota 181.531 cited by statute only; enactment year not stated.
+- discrimination-and-harassment: CA and NY naming gender identity in state law was not reopened this session (stated from earlier chapters' sources). EEOC harassment page still carries a "being reviewed" banner.
+- sexual-harassment-at-work: Farley, Meyer and Sauvigne credit and the 1975 NYC testimony rest on History.com (secondary). A primary source (Farley's 1978 book *Sexual Shakedown*, or the NYT August 1975 article) would be better.
+- sexual-harassment-at-work: California 3-year CRD deadline and any-size coverage carried over from small-company-family-business's sources, not reopened here.

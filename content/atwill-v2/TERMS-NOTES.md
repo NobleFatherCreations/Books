@@ -94,3 +94,9 @@ Writers append each named idea, its originator and year, with the source. These 
 - Leveraged buyout, private equity, partial plan termination, integrated enterprise, tip credit, disparate impact: legal, tax and finance terms (CRS R47053; IRS; EEOC Compliance Manual section 2; FLSA; 42 U.S.C. 2000e-2(k)). Not credited to a person.
 - Systemic workplace harm: plan keyword, used descriptively. Not credited to a person.
 - Decoder page names used as labels only: Ambient Sexual Threat, Minimization, Golden Child Elevation, "We're Family" Erasure, Structural Underfunding, Metric-Mission Substitution, Diffusion of Responsibility, Individualization of Systemic Issues.
+
+## 05-v-a
+- Intersectionality: Kimberlé W. Crenshaw, "Demarginalizing the Intersection of Race and Sex: A Black Feminist Critique of Antidiscrimination Doctrine, Feminist Theory and Antiracist Politics", University of Chicago Legal Forum 1989, 139 (1989). https://scholarship.law.columbia.edu/faculty_scholarship/3007
+- Sexual harassment (the term): Lin Farley with Susan Meyer and Karen Sauvigne, Cornell, 1975; first public use in Farley's testimony to the New York City Commission on Human Rights (1975). Secondary source: History.com. https://www.history.com/articles/until-1975-sexual-harassment-was-the-menace-with-no-name
+- Quid pro quo, hostile environment, disparate impact, supervisor (Vance), undue hardship (Groff): legal terms (EEOC; US Supreme Court). Not credited to a person.
+- Decoder page names used as labels only: Buried Consent, Silence as Policy, Device Access Demands, Values-Fit Pretext, Ambient Sexual Threat, Sexual Coercion, Victim Blaming.

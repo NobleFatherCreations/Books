@@ -14,3 +14,5 @@ Things the Phase 3.5 audits must clear before content freeze. Writers' unverifie
 - the-manager-who-is-also-trapped: Hoobler & Brass 2006 is sourced to a university newsletter page; replace with the APA/Journal of Applied Psychology record in the sources pass. Plan keyword "bad manager under pressure" reads stiffly; reconsider in the SEO pass.
 - is-my-boss-a-narcissist: EEOC harassment page carried a "being revised" banner; recheck before freeze.
 - 04-iv-b: Davis et al. and Gupta et al. private-equity figures came from summaries (nber.org down); read the papers in the sources pass. Bivens v. Zep cert-denial date needs the Supreme Court docket. Disparate-impact enforcement status sourced to a law firm; recheck.
+- Decoder: administrative-escalation was the outline's placeholder pick for several chapters and fits none (it means inflating a small concern into a formal one); removed from plan.json everywhere it wasn't linked.
+- 05-v-a: DOL state break tables are dated Jan 2023; pay-range state thresholds and Virginia's law need official pages; captive-audience law status (California's blocked) recheck before freeze.
