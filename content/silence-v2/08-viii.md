@@ -75,7 +75,9 @@ Check your answers against something outside your head. Old texts. Your log, if 
 
 Then you have work to do, and it doesn't cancel anything that's being done to you. Both stay true at once. [If you have done both](ch:if-you-have-done-both) covers how to work on the two together.
 
-You don't have to start alone. The National Domestic Violence Hotline also takes calls from people worried about their own behavior. Its advocates can help you calm a situation down, talk through warning signs, and sometimes find a local intervention program. It says contacts are free, confidential and free of judgment: 1-800-799-7233.
+You don't have to start alone. The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788.
+
+It also takes calls from people worried about their own behavior. Its advocates can help you calm a situation down, talk through warning signs, and sometimes find a local intervention program, and it says contacts are free, confidential and free of judgment.
 
 ## What if the honest answer is no?
 
@@ -250,6 +252,7 @@ If a fight has already turned physical and you hit back, [When you hit back](ch:
 - Office of Justice Programs, NCJRS abstract of Johnson (2008). https://ojp.gov/ncjrs/virtual-library/abstracts/typology-domestic-violence-intimate-terrorism-violent-resistance
 - Jennifer Langhinrichsen-Rohling, Tiffany A. Misra, Candice Selwyn and Martin L. Rohling, *Rates of Bidirectional Versus Unidirectional Intimate Partner Violence Across Samples, Sexual Orientations, and Race/Ethnicities: A Comprehensive Review* (2012). Partner Abuse 3(2), 199-230. https://connect.springerpub.com/content/sgrpa/3/2/199
 - National Domestic Violence Hotline, *Should I Go to Couples Therapy With My Abusive Partner?* (updated 2022). thehotline.org. https://www.thehotline.org/resources/should-i-go-to-couples-therapy-with-my-abusive-partner/
+- Merriam-Webster, *tu quoque* (Latin, "you too"). https://www.merriam-webster.com/dictionary/tu%20quoque
 
 === when-you-hit-back
 title: When you hit back
@@ -318,9 +321,9 @@ The truth also goes to your lawyer, all of it, including what makes you look wor
 
 ## What if the police come?
 
-Be calm and show your injuries. Under the US Constitution you have the right to stay silent and to ask for a lawyer, and the Supreme Court's 1966 ruling in *Miranda v. Arizona* is why officers must tell you so when they question someone in custody. If you do speak, don't lie.
+Be calm and show your injuries. Under federal law you can stay silent and ask for a lawyer, and [If you call and end up investigated](ch:the-reversal) explains those rights and how to use them. If you do speak, don't lie.
 
-Officers in many states are told to work out who the primary or predominant aggressor was. [If you call and end up investigated](ch:the-reversal) covers how that works.
+Officers in many states are told to work out who the primary or predominant aggressor was. The same chapter covers how that works.
 
 [If you were the one arrested](ch:if-you-were-the-one-arrested) covers the days after an arrest. [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) shows where to start if you can't pay.
 
@@ -375,7 +378,6 @@ If hitting back was one night in a longer story of being both hurt and hurtful, 
 
 - National Domestic Violence Hotline, *What Is Reactive Abuse?* (updated 2026). thehotline.org. https://www.thehotline.org/?p=5551
 - National Conference of State Legislatures, *Self Defense and Stand Your Ground* (updated 2025). ncsl.org. https://www.ncsl.org/civil-and-criminal-justice/self-defense-and-stand-your-ground
-- United States Courts, *Facts and Case Summary: Miranda v. Arizona* (1966). uscourts.gov. https://www.uscourts.gov/educational-resources/educational-activities/facts-and-case-summary-miranda-v-arizona
 - National Domestic Violence Hotline, *Men Can Be Victims of Abuse, Too* (updated 2025). thehotline.org. https://www.thehotline.org/resources/men-can-be-victims-of-abuse-too/
 
 === the-honest-complication
@@ -436,7 +438,7 @@ Each method catches something different and misses something else.
 - **Count fear,** and you catch control without violence, but you depend on people being willing to say they were afraid, which many men find hard.
 - **Count police and shelter cases,** and you see who reached those places, which isn't everyone.
 
-When the CDC counted partner violence that came with at least one impact, such as fear, concern for safety or injury, it found nearly 3 in 10 women and about 1 in 8 men. Each figure is real. Neither one answers the debate on its own.
+When the CDC counted only partner violence that came with at least one impact, such as fear, concern for safety or injury, women reported it at more than twice men's rate. [The numbers, honestly](ch:the-numbers-honestly) has both figures. Each is real, and neither answers the debate on its own.
 
 ## What is fairly settled?
 

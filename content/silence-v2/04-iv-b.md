@@ -388,7 +388,7 @@ The Decoder's [Financial Dependence by Design](/playbook/financial-dependence-by
 
 VAWA's housing protections are federal rules that stop many kinds of assisted housing from turning you away, evicting you, or ending your aid because you are a victim of domestic violence, dating violence, sexual assault or stalking. They also let you ask for a safer unit and have the abusive partner removed from the lease.
 
-They come from the Violence Against Women Act, and they don't depend on your sex. HUD's 2017 guidance to owners of its multifamily housing says it plainly: "VAWA protections are not limited to women."
+They come from the Violence Against Women Act, and they don't depend on your sex. HUD's VAWA page says "VAWA protects all survivors," and still lists its 2017 guidance to owners of its multifamily housing, which puts it plainly: "VAWA protections are not limited to women."
 
 ## Does VAWA cover my housing?
 

@@ -379,6 +379,8 @@ You're not the only one. In the CDC's 2021 survey of US high school students, 6.
 
 That's often how it works. Someone who is all over you at the start, with nonstop texts, gifts and "I've never felt like this," can make the bad days feel like your fault. The Pattern Decoder calls that early rush [Love Bombing](/playbook/love-bombing).
 
+The name goes back to at least the 1970s, when it was used about the recruiting style of the Unification Church; nobody knows who said it first.
+
 The good days are real, and so are the bad ones. Try counting how many times this month you've changed what you do so she won't get mad.
 
 ## Who can I tell?
@@ -464,3 +466,4 @@ When you're ready to tell someone, [Telling one person](ch:telling-one-person) h
 - U.S. Department of Education, *How to File a Discrimination Complaint with OCR* (reviewed August 26, 2025). ed.gov. https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr
 - National Center for Missing & Exploited Children, *Take It Down*. takeitdown.ncmec.org. https://takeitdown.ncmec.org/
 - The Trevor Project, *Get Help*. thetrevorproject.org. https://www.thetrevorproject.org/get-help/
+- Dictionary.com, *love bombing* (slang dictionary, on the term's use since at least the 1970s). https://www.dictionary.com/e/slang/love-bombing/

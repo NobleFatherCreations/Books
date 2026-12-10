@@ -30,7 +30,7 @@ Arrangements in that state moved toward shared time over two decades. Your own o
 
 "Best interests of the child" is the standard state custody laws use to decide where children live and who makes decisions for them. The judge asks which arrangement is best for this child, using factors set by state law. The lists differ by state, and most cover bonds, stability, health, safety and each parent's track record.
 
-Some states also say in writing that a parent's sex can't count for or against them. [The children as leverage](ch:the-children-as-leverage) quotes the Texas and California versions.
+Some states also say in writing that a parent's sex can't count for or against them. [The children as leverage](ch:the-children-as-leverage) quotes the Texas version.
 
 ## What do judges look at?
 
@@ -507,7 +507,9 @@ Keep the involvement log going while you do this. [If there are children](ch:if-
 
 Because it puts them in the fight. KidsHealth, the parenting site run by the children's health system Nemours, tells divorcing parents: "Even though it is tempting, don't use your kids as messengers." It also advises talking to the other parent directly about schedules and school, and not asking kids to report on the other house.
 
-Watch for the quieter version too: leaning on your child for comfort. A ten-year-old who becomes his dad's confidant, or his little brother's parent, is carrying an adult's load. Family therapists Ivan Boszormenyi-Nagy and Geraldine Spark wrote about this in 1973 as parentification, and the Decoder uses the same name: [Parentification](/playbook/parentification). Take your worries to an adult: a friend, a counselor, a group.
+Watch for the quieter version too: leaning on your child for comfort. A ten-year-old who becomes his dad's confidant, or his little brother's parent, is carrying an adult's load.
+
+Family therapists Ivan Boszormenyi-Nagy and Geraldine Spark wrote about this in 1973 as parentification, and the Decoder uses the same name: [Parentification](/playbook/parentification). Take your worries to an adult: a friend, a counselor, a group.
 
 [The children as leverage](ch:the-children-as-leverage) covers what to say when the messages come from the other side.
 
@@ -584,7 +586,7 @@ Being steady for your kids is easier when you know where your own anger is going
 
 ## Sources
 
-- Ivan Boszormenyi-Nagy and Geraldine M. Spark, *Invisible Loyalties: Reciprocity in Intergenerational Family Therapy* (Harper & Row, 1973; Routledge reissue). https://www.routledge.com/Invisible-Loyalties/Boszormenyi-Nagy/p/book/9781138004429
+- Ivan Boszormenyi-Nagy and Geraldine M. Spark, *Invisible Loyalties: Reciprocity in Intergenerational Family Therapy* (Harper & Row, 1973). Texas A&M University Libraries catalog record: https://libcat.library.tamu.edu/Record/in00000274210 ; Routledge reissue with its chapter on parentification: https://www.routledge.com/Invisible-Loyalties/Boszormenyi-Nagy/p/book/9781138004429
 - American Academy of Pediatrics, *How to Talk to Your Children about Divorce* (updated September 29, 2020), adapted from Kenneth R. Ginsburg and Martha M. Jablow, *Building Resilience in Children and Teens*. healthychildren.org. https://healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/How-to-Talk-to-Your-Children-about-Divorce.aspx
 - Nemours KidsHealth, *Tips for Divorcing Parents* (reviewed March 2023). kidshealth.org. https://kidshealth.org/en/parents/divorce.html
 - Childhelp, *Childhelp National Child Abuse Hotline*. childhelphotline.org. https://www.childhelphotline.org/

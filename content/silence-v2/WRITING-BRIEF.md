@@ -87,11 +87,11 @@ Use these exact sentences wherever the service appears. **Every number below is 
 | Service | The exact line | Where it goes |
 |---|---|---|
 | Emergency | "If you're in danger right now, call 911." | every heavy chapter's summary; if-youre-not-safe-right-now |
-| National Domestic Violence Hotline | "The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788." | if-youre-not-safe-right-now, what-help-exists, the-service-that-turned-you-away, your-safety-plan, and where a chapter sends him to call |
+| National Domestic Violence Hotline | "The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788." | if-youre-not-safe-right-now, what-help-exists, the-service-that-turned-you-away, your-safety-plan, and where a chapter sends him to call (in am-i-the-one-doing-it and if-you-have-done-both, followed by a plain sentence that it also takes calls from people worried about their own behavior) |
 | 988 | "If you're thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline)." | if-they-threaten-to-hurt-themselves, if-you-were-the-one-arrested, if-a-protective-order-is-filed-against-you, custody-as-a-father, leaving, drinking-numbing-and-the-3am-thoughts, if-youre-not-safe-right-now |
 | Veterans | "Veterans and service members can call 988 and press 1, or text 838255." | military-and-veterans; drinking-numbing-and-the-3am-thoughts |
 | RAINN | "RAINN's National Sexual Assault Hotline: 1-800-656-4673." | sex-as-currency, when-it-was-sexual-assault |
-| love is respect | "love is respect, for young people: call 1-866-331-9474 or text LOVEIS to 22522." (verify the age range it states) | teen-boys-and-young-men |
+| love is respect | "love is respect, for young people: call 1-866-331-9474 or text LOVEIS to 22522." (its site states ages 13 to 26; every mention says so) | teen-boys-and-young-men |
 | The Trevor Project | "The Trevor Project, for LGBTQ+ young people: call 1-866-488-7386 or text START to 678-678." | teen-boys-and-young-men, trans-men |
 | Trans Lifeline | "Trans Lifeline: 1-877-565-8860." | trans-men |
 | StrongHearts | "StrongHearts Native Helpline: 1-844-762-8483." | what-help-exists |
@@ -101,6 +101,8 @@ Use these exact sentences wherever the service appears. **Every number below is 
 | Military | "Military OneSource: 1-800-342-9647." | military-and-veterans |
 | Men-specific line | "Domestic Abuse Helpline for Men and Women: 1-888-743-5754." **Only if its site confirms it is operating and gives its hours; otherwise leave it out and log it in FACTS-TO-CHECK.** | what-help-exists, the-service-that-turned-you-away |
 | Child abuse | "Childhelp National Child Abuse Hotline: 1-800-422-4453." | the-children-as-leverage, being-a-father-from-here (only where a child is at risk) |
+| Deaf and hard of hearing | "The Deaf Hotline (ASL, by videophone): 1-855-812-1001." (verified 10 Dec 2026) | if-youre-not-safe-right-now, what-help-exists, disabled-men |
+| Dementia caregiving | "The Alzheimer's Association's 24/7 Helpline is 1-800-272-3900." (verified 10 Dec 2026) | older-men |
 
 Deaf and hard-of-hearing callers, LGBTQ+ anti-violence programs and outside-the-US lines: verify the current number and wording, add the line to this table in your report, and use only that wording.
 

@@ -32,7 +32,7 @@ Its page about men says plainly that "services for male victims do exist." When 
 
 Two other national lines serve particular readers:
 
-- love is respect, for young people: call 1-866-331-9474 or text LOVEIS to 22522. It's a program of the Hotline for people aged 13 to 26.
+- love is respect, for young people: call 1-866-331-9474 or text LOVEIS to 22522. It's a program of the Hotline for people ages 13 to 26.
 - The Deaf Hotline (ASL, by videophone): 1-855-812-1001. ADWAS runs it in partnership with the Hotline, around the clock.
 
 If you're in danger right now, call 911. The steps for tonight are in [If you're not safe right now](ch:if-youre-not-safe-right-now).

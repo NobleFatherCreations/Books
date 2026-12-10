@@ -24,11 +24,9 @@ The National Domestic Violence Hotline puts it in one line: domestic violence is
 
 ## Am I the only man asking this?
 
-No. In the CDC's 2023/2024 survey of US adults, 22.3 percent of men, nearly 27.3 million, said a partner had used psychological aggression against them at some point.
+No. The CDC's 2023/2024 survey of US adults found tens of millions of men who said a partner had insulted, humiliated, monitored or threatened them at some point, and millions who said a partner had been physically violent.
 
-In the survey's terms that means being insulted, humiliated or made fun of in front of others, or behavior meant to monitor, control or threaten them. And 13.7 percent of men reported physical violence by a partner.
-
-The CDC changed how it ran the survey for that round, so its newer figures shouldn't be set beside its older ones. [The numbers, honestly](ch:the-numbers-honestly) explains what surveys like this can and can't tell you.
+[The numbers, honestly](ch:the-numbers-honestly) gives the exact figures, with what each one counts and what surveys like this can't tell you.
 
 ## Every couple fights. So what's the difference?
 
@@ -129,7 +127,7 @@ If your answers keep pointing at control, [Coercive control, named](ch:coercive-
 title: Coercive control, named
 question: What is coercive control, and can it happen to a man?
 seo: Coercive control against men: what it is, US law
-short: Coercive control is a pattern of threats, watching, isolation and rules that slowly takes over a partner's daily life. It happens to men too: in the CDC's 2023/2024 survey, 19.5 percent of US men reported it from a partner. Several states now count it in protective-order or family law.
+short: Coercive control is a pattern of threats, watching, isolation and rules that slowly takes over a partner's daily life. It happens to men too: millions of US men reported it from a partner in the CDC's latest national survey. Several states now count it in protective-order or family law.
 ---
 ::: summary
 ## The two-minute version
@@ -159,7 +157,7 @@ Its makers say it describes that experience and isn't meant to cover every kind 
 
 ## How common is it for men?
 
-The CDC's latest national survey, run in 2023 and 2024, found that 19.5 percent of men, about 23.7 million, said a partner had used coercive control against them at some point. The survey defines it as behaviors meant to monitor, control or threaten a partner. Among the things men reported:
+The CDC's latest national survey, run in 2023 and 2024, asked men about coercive control, which it defines as behaviors meant to monitor, control or threaten a partner. [The numbers, honestly](ch:the-numbers-honestly) gives the overall figure. Among the specific things men reported:
 
 - 10.6 percent had a partner try to keep them from seeing or talking to family or friends.
 - 9.6 percent had a partner destroy something important to them.
@@ -190,9 +188,9 @@ This is general information, not legal advice.
 
 Under federal law, the Violence Against Women Act's definitions for victim-services grants count "a pattern of any other coercive behavior" used to gain or keep power and control, whether or not it is a crime (34 U.S.C. 12291). So a victim service funded through these grants can treat coercion as domestic violence even when nobody has been hit.
 
-Most US law on coercive control is state law. As of December 2026, here is what four states' own legislature sites show:
+Most US law on coercive control is state law. As of December 2026, here is what four states' own legislature or court sites show:
 
-- **California.** Since a 2020 change, its Family Code (section 6320) says the "disturbing the peace" that can support a domestic violence restraining order includes coercive control. Its examples include isolating you from friends and family, controlling your movements, communications or money, and reproductive coercion.
+- **California.** Its Family Code (section 6320) says the "disturbing the peace" that can support a domestic violence restraining order includes coercive control, as the state's judges' guide explains. Its examples include isolating you, controlling or monitoring your movements, communications or money, and reproductive coercion.
 - **Connecticut.** Since 2021, its family-relations law (section 46b-1) defines domestic violence to include coercive control, "a pattern of behavior that in purpose or effect unreasonably interferes with a person's free will and personal liberty."
 - **Hawaii.** Its protective-order law (section 586-1) counts coercive control as domestic abuse.
 - **Washington.** Its civil protection order law (RCW 7.105.010) includes coercive control in its definition of domestic violence.
@@ -237,7 +235,8 @@ The rules usually come with words that make you smaller; [Being cut down](ch:bei
 - Centers for Disease Control and Prevention, *The National Intimate Partner and Sexual Violence Survey: 2023/2024 Intimate Partner Violence Data Brief* (2026), Table 9. https://cdc.gov/nisvs/media/pdfs/intimatepartnerviolence-brief.pdf
 - Denise A. Hines, Jan Brown and Edward Dunning, *Characteristics of Callers to the Domestic Abuse Helpline for Men* (2007). Journal of Family Violence 22, 63-72. https://wordpress.clarku.edu/wp-content/uploads/sites/127/2012/01/Hines-Brown-and-Dunning-2007-DAHM.pdf
 - 34 U.S. Code § 12291(a)(12), definition of domestic violence. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/34/12291
-- California Family Code § 6320(c), as amended by SB 1141 (Chapter 248, Statutes of 2020). https://california.public.law/codes/family_code_section_6320 and https://legiscan.com/CA/bill/SB1141/2019
+- Judicial Council of California, *Judges Guide to Restraining Orders: Domestic Violence Restraining Orders* (October 2024), on Family Code § 6320(a) and (c). courts.ca.gov. https://courts.ca.gov/system/files/2024-10/DVRO-benchguide.pdf
+- California Family Code § 6320(c), as amended by SB 1141 (Chapter 248, Statutes of 2020). https://california.public.law/codes/family_code_section_6320
 - Connecticut General Assembly, *General Statutes Chapter 815, § 46b-1(b)* (Public Act 21-78). https://www.cga.ct.gov/2022/sup/chap_815.htm
 - Hawaii State Legislature, *Hawaii Revised Statutes § 586-1*. https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0586/HRS_0586-0001.htm
 - Washington State Legislature, *RCW 7.105.010*. https://app.leg.wa.gov/RCW/default.aspx?cite=7.105.010

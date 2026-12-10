@@ -158,6 +158,8 @@ Many words in this field have no single inventor. Where the first use is unknown
 
 **Fog, the.** This book's own word for losing trust in your memory and your read of what happened. It is a different idea from FOG, below, and the two are never linked. [The fog](ch:the-fog).
 
+**Flying monkeys.** People an abusive partner gets to carry pressure, messages or reports to you, often without knowing they're being used. A popular term named after the winged monkeys the Wicked Witch sends out in the 1939 film *The Wizard of Oz*. Who first used it for people is unclear. The Decoder's page is [Flying Monkeys / Proxy Recruitment](/playbook/flying-monkeys-proxy-recruitment). [When your own family takes your partner's side](ch:your-own-family-taking-her-side).
+
 **FOG.** Short for Fear, Obligation and Guilt, the pressures that keep someone giving in to emotional blackmail. Therapist Susan Forward and Donna Frazier named it in their 1997 book *Emotional Blackmail*. [The fog](ch:the-fog) mentions it only to keep the two apart.
 
 **Friendship recession.** The drop in how many close friends American men say they have. Daniel Cox of the Survey Center on American Life used the phrase in 2021. [Your friends, one at a time](ch:your-friends-one-at-a-time).
@@ -192,6 +194,8 @@ Many words in this field have no single inventor. Where the first use is unknown
 
 **Legal-administrative abuse, and legal and administrative aggression.** Using police, courts, child protection and other official systems against a partner. Emily Tilbrook, Alfred Allan and Greg Dear described it in a 2010 Australian study of male victims and called it legal-administrative abuse. US researchers Denise Hines, Emily Douglas and Joshua Berger built a way to measure it in 2015 and called it legal and administrative aggression. [Systems abuse](ch:systems-abuse).
 
+**Love bombing.** A rush of attention, gifts and big declarations early on that makes the bad days later feel like your fault. The term goes back to at least the 1970s, when it was used about the recruiting style of the Unification Church. Who said it first is unclear. The Decoder's page is [Love Bombing](/playbook/love-bombing). [Teen boys and young men](ch:teen-boys-and-young-men), [Dating again](ch:dating-again).
+
 ## M to P
 
 **Made to penetrate.** Being made, or someone trying to make you, sexually penetrate them without your consent, through force, threats, or while you were too drunk or drugged to agree. A category in the CDC's national survey, used with the CDC's own definition. [When it was sexual assault](ch:when-it-was-sexual-assault).
@@ -207,6 +211,8 @@ Many words in this field have no single inventor. Where the first use is unknown
 **Parallel parenting.** Raising children between two homes with as little direct contact between the parents as possible. Origin unclear: no coiner verified. The book uses the Supreme Court of Ohio's court guide for its description. [Co-parenting with someone who abused you](ch:co-parenting-with-someone-who-abused-you).
 
 **Parental alienation syndrome, and parental alienating behaviors.** The claim that one parent can turn a child against the other. Child psychiatrist Richard Gardner coined "parental alienation syndrome" in 1985. Psychologists Jennifer Harman, Edward Kruk and Denise Hines framed "parental alienating behaviors" as family violence in 2018. Disputed: a 2023 report by the UN Special Rapporteur on violence against women called parental alienation a pseudo-concept. [Parental alienation, honestly](ch:parental-alienation-honestly).
+
+**Parentification.** A child made into a parent's caretaker or confidant, carrying an adult's load. Family therapists Ivan Boszormenyi-Nagy and Geraldine Spark wrote about it in their 1973 book *Invisible Loyalties*. The Decoder's page is [Parentification](/playbook/parentification). [Being a father from here](ch:being-a-father-from-here).
 
 **Perspecticide.** Losing your own point of view under a partner's control, until you can't tell what you think until you know what they think. Evan Stark used the word in his 2007 book, and psychologist Lisa Aronson Fontes spread it in her 2015 book *Invisible Chains*. Who used it first isn't confirmed. The Decoder's page is [Perspecticide](/playbook/perspecticide). [The fog](ch:the-fog).
 
@@ -246,13 +252,13 @@ Many words in this field have no single inventor. Where the first use is unknown
 
 **Testimonial injustice.** Being believed less because of who you are, not because of what you said. Philosopher Miranda Fricker named it in her 2007 book *Epistemic Injustice*. [The three doors that were closed](ch:the-three-doors-that-were-closed).
 
-**Trauma bond.** A strong attachment to a partner who hurts you, built by a power gap and abuse that comes and goes with good times in between. Psychologists Donald Dutton and Susan Painter named it "traumatic bonding" in a 1981 paper in the journal *Victimology*, from studies of battered women. The Decoder's page is [Trauma Bonding](/playbook/trauma-bonding). [Why you stay](ch:why-you-stay).
+**Tu quoque, and whataboutism.** Answering a complaint by pointing at something the other person did. Tu quoque is Latin for "you too," an old name in logic for this retort; Merriam-Webster dates its first known use in English to 1614. Whataboutism is a newer word for the same move, and who first used it is disputed. The Decoder's page is [Whataboutism](/playbook/whataboutism). [When both people are doing it](ch:when-both-people-are-doing-it).
+
+**Trauma bond.** A strong attachment to a partner who hurts you, built by a power gap and abuse that comes and goes with good times in between. Psychologists Donald Dutton and Susan Painter named it "traumatic bonding" in a 1981 paper in the journal *Victimology* (volume 6, pages 139-155), from studies of battered women. The Decoder's page is [Trauma Bonding](/playbook/trauma-bonding). [Why you stay](ch:why-you-stay).
 
 **UCCJEA.** The Uniform Child-Custody Jurisdiction and Enforcement Act, a model law that decides which US state's courts hear a custody case, usually the child's home state. The National Conference of Commissioners on Uniform State Laws approved it in 1997 for states to adopt. [Threats about the children](ch:threats-about-the-children).
 
 **VAWA self-petition.** A way under federal immigration law for someone abused by a US citizen or green card holder spouse, parent or adult child to apply for a green card on his own, without the abuser's help or knowledge. A term from the Violence Against Women Act and US immigration rules, not a coinage. [Immigration, visas, and status](ch:immigration-visas-and-status).
-
-Two more Decoder labels appear in the book, both popular terms with no known coiner. [Flying Monkeys / Proxy Recruitment](/playbook/flying-monkeys-proxy-recruitment), for people who carry a partner's pressure to you, comes up in [What a good friend does](ch:what-a-good-friend-does). [Love Bombing](/playbook/love-bombing), for fast, intense attention early on, comes up in [Dating again](ch:dating-again).
 
 ## Sources
 
@@ -310,3 +316,7 @@ Two more Decoder labels appear in the book, both popular terms with no known coi
 - Office of Justice Programs, NCJRS abstract of Dutton and Painter, *Emotional Attachments in Abusive Relationships: A Test of Traumatic Bonding Theory* (1993). https://www.ojp.gov/ncjrs/virtual-library/abstracts/emotional-attachments-abusive-relationships-test-traumatic-bonding
 - Office of Justice Programs, NCJRS abstract, *Uniform Child Custody Jurisdiction and Enforcement Act* (approved 1997). https://www.ojp.gov/ncjrs/virtual-library/abstracts/uniform-child-custody-jurisdiction-and-enforcement-act
 - US Citizenship and Immigration Services, *Policy Manual, Volume 3, Part D, Chapter 2* (VAWA self-petitions). https://www.uscis.gov/policy-manual/volume-3-part-d-chapter-2
+- Christine Hammond, *Narcissists and Their Flying Monkeys* (2019). Psych Central. https://psychcentral.com/pro/exhausted-woman/2019/07/narcissists-and-their-flying-monkeys
+- Dictionary.com, *love bombing*. https://www.dictionary.com/e/slang/love-bombing/
+- Texas A&M University Libraries, catalog record for Ivan Boszormenyi-Nagy and Geraldine M. Spark, *Invisible Loyalties: Reciprocity in Intergenerational Family Therapy* (Harper & Row, 1973). https://libcat.library.tamu.edu/Record/in00000274210
+- Merriam-Webster, *tu quoque*. https://www.merriam-webster.com/dictionary/tu%20quoque

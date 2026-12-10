@@ -115,6 +115,7 @@ If your partner turns your being trans against you, [If you're a trans man](ch:t
 - National Domestic Violence Hotline, *Unique Challenges for HIV-Positive Survivors* (updated 2025). thehotline.org. https://www.thehotline.org/?p=1364
 - WomensLaw.org, *What forms of abuse are unique to LGBTQ victims?* National Network to End Domestic Violence. https://www.womenslaw.org/node/27047
 - Supreme Court of South Carolina, *Doe v. State*, Opinion No. 27728 (refiled November 17, 2017). Justia. https://law.justia.com/cases/south-carolina/supreme-court/2017/27728-0.html
+- South Carolina Attorney General, opinion letter to Solicitor Isaac McDuffie Stone III on *Doe v. State* (September 17, 2018). scag.gov. https://www.scag.gov/wp-content/uploads/2018/09/Stone-I.-OS-10297-FINAL-Opinion-9-17-2018-01781976xD2C78-01785663xD2C78.pdf
 - 34 U.S.C. 12291(b)(13), VAWA grant nondiscrimination condition. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/34/12291
 - CenterLink, *LGBTQ Community Center Member Directory*. lgbtqcenters.org. https://www.lgbtqcenters.org/LGBTCenters
 

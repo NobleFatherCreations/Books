@@ -389,7 +389,7 @@ short: When a wife or partner threatens to take the kids if you leave, the threa
 ## The two-minute version
 - A threat to take the kids is one of the strongest ways to keep a father quiet, and it works even when it's empty.
 - It often comes with two quieter moves: kids used as messengers, and your parenting run down in front of them.
-- Custody is decided under state law. Texas and California, for example, bar judges from favoring a parent because of sex.
+- Custody is decided under state law. Texas, for example, bars judges from favoring a parent because of sex.
 - Today, write down the threat in the exact words, with the date.
 :::
 
@@ -445,7 +445,7 @@ This is general information, not legal advice.
 
 Whether US family courts lean toward mothers is argued over, and this chapter won't settle it.
 
-The written law is checkable. In Texas, the court weighs each parent "without regard to... the sex of the party." In California, the court "shall not consider the sex" of a parent when deciding a child's best interest. How judges apply that varies by state and courtroom. [Custody as a father](ch:custody-as-a-father) goes into what courts look at.
+The written law is checkable. In Texas, as of December 2026, the court weighs each parent "without regard to... the sex of the party." Other states have their own wording, and how judges apply it varies by state and courtroom. [Custody as a father](ch:custody-as-a-father) goes into what courts look at.
 :::
 
 What doesn't vary is that a record helps. Notes on what you do with your kids, week after week, are something you can show a lawyer or a court.
@@ -487,7 +487,7 @@ At lunch he emails Ms. Okafor, the music teacher, and asks for the recital date 
 - A child hands you a message from the other parent. What can you say? || That's for me and Mom to sort out. You don't have to carry it.
 - Under FERPA, does a noncustodial parent have rights to school records? || Generally yes, unless a court order, state law or legal document says otherwise.
 - Why does a threat to take the kids work even when it's a bluff? || Because you can't afford to test it.
-- Name a state whose custody law bars favoring a parent because of sex. || Texas or California.
+- Name a state whose custody law bars favoring a parent because of sex. || Texas.
 :::
 
 ::: try The exact words
@@ -499,7 +499,6 @@ Threats like this are one of the reasons men stay quiet. [The three doors that w
 ## Sources
 
 - Texas Legislature, *Family Code Chapter 153, § 153.003, No Discrimination Based on Sex or Marital Status*. https://tcss.legis.texas.gov/resources/FA/htm/FA.153.htm
-- California Family Code § 3040(c). https://california.public.law/codes/family_code_section_3040
 - US Department of Education, Student Privacy Policy Office, *In the case of a divorce, do both parents have rights under FERPA?* (34 CFR § 99.4). https://studentprivacy.ed.gov/faq/case-divorce-do-both-parents-have-rights-under-ferpa
 - Childhelp, *Childhelp National Child Abuse Hotline*. childhelphotline.org. https://www.childhelphotline.org/
 - Denise A. Hines, Jan Brown and Edward Dunning, *Characteristics of Callers to the Domestic Abuse Helpline for Men* (2007). Journal of Family Violence 22, 63-72. https://wordpress.clarku.edu/wp-content/uploads/sites/127/2012/01/Hines-Brown-and-Dunning-2007-DAHM.pdf

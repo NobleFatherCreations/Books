@@ -52,6 +52,8 @@ Among the callers asked for details, 63.9 percent were told, "We only help women
 
 Local domestic violence programs were no better. In the paper's text, 49.9 percent of the men who went to one heard the same "only women" line, 40.2 percent were accused of being the batterer, and 15.2 percent said staff made fun of them.
 
+The paper's Table 3 gives higher figures for the first two (78.3 and 63.9 percent) from a smaller count of men. Read either way, at least four in ten of the men who went to a program met each of those two responses.
+
 A service that fails the people it exists for causes a second injury. Psychologist Jennifer Freyd has called this institutional betrayal since 2008, and the Pattern Decoder's [Institutional Betrayal](/playbook/institutional-betrayal) page lists what it's made of.
 
 Things have moved since 2009. The National Domestic Violence Hotline serves men too: call 1-800-799-7233 or text START to 88788. Some local programs are still set up mainly for women callers. That's a gap that needs more help built. [Calling a hotline as a man](ch:the-service-that-turned-you-away) covers how to get through, and what to do if a program turns you away.
@@ -254,7 +256,7 @@ It deserves to be taken apart, one piece at a time.
 
 Because you had reasons, and they were good ones. Most men in this spot can name at least one of these.
 
-**Fear of what happens next.** You knew that if police came, the bigger man standing over a partner could be the one leaving in the back of the car. In one US study, a third of men who called the police about a partner's violence said they were the one arrested. [The three doors that were closed](ch:the-three-doors-that-were-closed) has the details.
+**Fear of what happens next.** You knew that if police came, the bigger man standing over a partner could be the one leaving in the back of the car. In one US study of men who sought help, more of the men who called the police said they were arrested than said their partner was. [The three doors that were closed](ch:the-three-doors-that-were-closed) has the details.
 
 **Fear of hurting your partner.** You're stronger and you know it. Grabbing an arm to stop a slap can break a wrist or leave a bruise that tells the wrong story tomorrow.
 

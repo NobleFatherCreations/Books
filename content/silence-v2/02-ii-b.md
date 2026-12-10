@@ -216,9 +216,9 @@ Before you file anything, think about who will see it. Letters from creditors, a
 
 This is general information, not legal advice.
 
-It depends on the state. **California** passed a coerced-debt law in 2022 (SB 975, Chapter 989 of the Statutes of 2022) that covers debts taken on from July 1, 2023. A domestic violence survivor there can ask a court to declare that he isn't liable for a coerced debt.
+It depends on the state. **California** passed a coerced-debt law in 2022 (SB 975, Chapter 989 of the Statutes of 2022). As of December 2026, a survivor there can go to court to stop a creditor holding him personally liable for a coerced debt. The law covers newer debts, so ask a lawyer whether yours qualifies.
 
-Under that California law, he can also send the creditor a sworn statement with documents, such as a police report, an FTC identity theft report that names the debt as coerced, a court order, or a statement from a qualified professional. The creditor then has to pause collection while it reviews the claim.
+Under that California law, he can also send the creditor a sworn statement with documents that name the debt as coerced, such as a police report, an FTC identity theft report, a court order, or a letter from a qualified professional. The creditor then has to stop collecting while it reviews the claim.
 
 Other states handle this differently. Check yours through [The legal picture, honestly](ch:the-legal-picture-honestly), and get help from [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) if a creditor is already coming after you.
 
@@ -263,6 +263,7 @@ Money is one way a world gets smaller. [Your friends, one at a time](ch:your-fri
 - Federal Trade Commission, *Credit Freezes and Fraud Alerts* (2025). consumer.ftc.gov. https://consumer.ftc.gov/articles/what-know-about-credit-freezes-and-fraud-alerts
 - Federal Trade Commission, *IdentityTheft.gov*. https://www.identitytheft.gov/
 - California SB 975 (Chapter 989, Statutes of 2022), coerced debt, chaptered text. LegiScan. https://legiscan.com/CA/text/SB975/id/2609157
+- California Senate Judiciary Committee, *SB 975 bill analysis* (April 2022) and *SB 727 bill analysis* (2023), describing the coerced-debt law. sjud.senate.ca.gov. https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/sb_727_sjud_analysis.pdf
 
 === your-friends-one-at-a-time
 title: Your friends, one at a time
@@ -559,7 +560,7 @@ No. As RAINN puts it, a physical response during an assault is involuntary. An e
 
 This is general information, not legal advice.
 
-Yes. The National Domestic Violence Hotline says that as of July 5, 1993, marital rape is a crime in all fifty states. It also notes that some states still treat rape by a spouse differently from rape by anyone else, and some leave loopholes.
+Yes. Marital rape became a crime in all 50 states on July 5, 1993, as researcher Raquel Kennedy Bergen records in a 2006 research review. The National Domestic Violence Hotline adds that some states still treat rape by a spouse differently from rape by anyone else, and some leave loopholes.
 
 States also use different names (rape, sexual assault, sexual battery) and define them in different words. Time limits for bringing charges differ too. A local sexual assault program, a lawyer, or [The legal picture, honestly](ch:the-legal-picture-honestly) can tell you how your state reads.
 
@@ -617,4 +618,5 @@ Sexual violence often comes alongside other kinds; [Violence you're not allowed 
 - 34 U.S. Code § 10449, rape exam payments. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/34/10449
 - Centers for Disease Control and Prevention, *Preventing HIV with PEP*. cdc.gov. https://www.cdc.gov/hiv/prevention/pep.html
 - National Domestic Violence Hotline, *Marital Rape and Domestic Violence* (updated 2024). thehotline.org. https://www.thehotline.org/?p=2707
+- Raquel Kennedy Bergen, *Marital Rape: New Research and Directions* (2006). VAWnet, National Resource Center on Domestic Violence. NCJRS abstract: https://www.ojp.gov/ncjrs/virtual-library/abstracts/marital-rape-new-research-and-directions
 - 1in6, *Online support groups*. 1in6.org, a program of Zero Abuse Project. https://1in6.org/

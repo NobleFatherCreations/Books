@@ -24,7 +24,7 @@ The plan you already have does most of the work. [Your safety plan](ch:your-safe
 
 ## Why is leaving the dangerous part?
 
-Because control is slipping, and some partners will do a lot to get it back. The National Domestic Violence Hotline describes leaving as the most unsafe time for a victim. A partner who senses they're losing power, it says, will often act in dangerous ways to regain control.
+Because control is slipping, and some partners will do a lot to get it back. The National Domestic Violence Hotline puts it this way: "leaving is often the most dangerous period of time for survivors of abuse." On another page it says a partner who senses they're losing power will often act in dangerous ways to regain control.
 
 The best-known research on this was done with women. In a study across 11 US cities published in 2003, Jacquelyn Campbell and colleagues compared 220 women killed by a partner with 343 abused women who were not.
 
@@ -104,7 +104,7 @@ The Decoder's [Exit Prevention Architecture](/playbook/route-exit-prevention-arc
 
 ## What if leaving brings dark thoughts?
 
-Leaving can take the house, the daily routine and bedtime with your kids all at once. Some nights that's heavier than anything that came before. If you're thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline).
+Leaving can take the house, the daily routine and bedtime with your kids all at once. Some nights that's heavier than anything that came before. If you're thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline). Nights like that do pass, and you don't have to sit through one alone.
 
 [Drinking, numbing and the 3am thoughts](ch:drinking-numbing-and-the-3am-thoughts) covers the nights after.
 
@@ -143,6 +143,7 @@ Leaving is the start of a stretch with its own surprises. [The first six months]
 
 ## Sources
 
+- National Domestic Violence Hotline, *Why People Stay in an Abusive Relationship* (updated March 2025). thehotline.org. https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/
 - National Domestic Violence Hotline, *50 Obstacles to Leaving* (updated March 2025). thehotline.org. https://www.thehotline.org/?p=1403
 - Jacquelyn C. Campbell, Daniel Webster, Jane Koziol-McLain and others, *Risk Factors for Femicide in Abusive Relationships: Results From a Multisite Case Control Study* (2003). American Journal of Public Health 93(7), 1089-1097. https://pmc.ncbi.nlm.nih.gov/articles/PMC1447915
 - National Domestic Violence Hotline, *Preparing to Leave* (updated October 2024). thehotline.org. https://www.thehotline.org/resources/preparing-to-leave-2/

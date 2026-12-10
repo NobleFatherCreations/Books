@@ -26,9 +26,9 @@ Your situation doesn't need to be common to be real.
 
 Researchers argue about how men's and women's experiences compare, and the answer shifts with what a survey counts. [The numbers, honestly](ch:the-numbers-honestly) lays out that argument and the CDC's figures without picking a side. You don't need to settle it to be helped.
 
-What the evidence does settle is that men are on the receiving end in very large numbers. In the CDC's latest survey, more than 15 million US men reported each of these from a partner: psychological aggression, physical violence, and coercive control. That survey doesn't record whether the partner was a woman or a man.
+What the evidence does settle is that men are on the receiving end in very large numbers. The CDC's latest survey counts millions of US men reporting psychological aggression, physical violence and coercive control from a partner. That survey doesn't record whether the partner was a woman or a man.
 
-The National Domestic Violence Hotline puts it in one line: "Anyone can be a victim — or perpetrator — of domestic violence." That sentence works in both directions, and so does this book.
+The National Domestic Violence Hotline says plainly that anyone can be a victim of domestic violence, and anyone can be the one doing it. That works in both directions, and so does this book.
 
 ## Why can't a group number decide what happened to me?
 
@@ -129,7 +129,7 @@ People who have never been in it picture leaving as one decision, made once, on 
 
 For the same kinds of reasons anyone stays, plus a few that land harder on men.
 
-Researchers Denise Hines and Emily Douglas asked the 302 US men in their study, all of them hit by a female partner in the past year, why they hadn't left. The question went to the 178 men who were still there and had seriously thought about leaving.
+Researchers Denise Hines and Emily Douglas asked the 302 US men in their study, all of them hit by a female partner in the past year, why they hadn't left. By the paper's own count, 178 men who hadn't left yet had seriously thought about it, and those 178 answered.
 
 Here's what those men said kept them:
 
@@ -169,7 +169,7 @@ Because people hate to waste what they've already spent. Psychologists Hal Arkes
 
 Psychologist Caryl Rusbult's investment model, first tested in 1980, adds two more pieces. Commitment grows with how much you've put into a relationship, and it shrinks when the alternatives look better. Years, a house, the kids, a business, friends you share all count as investment. So does a picture of life alone that looks bleak.
 
-In 1995, Rusbult and her colleague J. M. Martz applied the model to women at a shelter. Women with poorer money options and bigger investments, such as being married, were more committed. Commitment predicted who went back. The same pressures sit on a man with a mortgage, two kids and a partner who controls the accounts.
+In 1995, Rusbult and her colleague John Martz applied the model to women at a shelter. Women with poorer money options and bigger investments, such as being married, were more committed. Commitment predicted who went back. The same pressures sit on a man with a mortgage, two kids and a partner who controls the accounts.
 
 The Decoder's [Sunk Cost Exploitation](/playbook/sunk-cost-exploitation) page covers the partner who uses it out loud.
 
@@ -237,14 +237,14 @@ Every one of those reasons has also kept you quiet. [What silence has actually c
 ## Sources
 
 - Denise A. Hines and Emily M. Douglas, *A Closer Look at Men Who Sustain Intimate Terrorism by Women* (2010). Partner Abuse 1(3), 286-313. https://pmc.ncbi.nlm.nih.gov/articles/PMC2913504
-- National Domestic Violence Hotline, *Why People Stay* (page updated 2025). thehotline.org. https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/
+- National Domestic Violence Hotline, *Why People Stay in an Abusive Relationship* (updated March 2025). thehotline.org. https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/
 - Charles B. Ferster and B. F. Skinner, *Schedules of Reinforcement* (1957). Appleton-Century-Crofts. https://search.worldcat.org/oclc/4596140
 - *Reinforcement Schedules*, in *Psychology of Learning*. Texas Wesleyan University (open textbook). https://txwes.pressbooks.pub/psychologyoflearningtxwes/chapter/06-3-reinforcement-schedules
-- Donald G. Dutton and Susan L. Painter, *Traumatic Bonding: The Development of Emotional Attachments in Battered Women and Other Relationships of Intermittent Abuse* (1981). Victimology: An International Journal. Described at https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/traumatic-bonding
+- Donald G. Dutton and Susan L. Painter, *Traumatic Bonding: The Development of Emotional Attachments in Battered Women and Other Relationships of Intermittent Abuse* (1981). Victimology: An International Journal 6(1-4), 139-155. Described at https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/traumatic-bonding
 - Donald G. Dutton and Susan Painter, *Emotional Attachments in Abusive Relationships: A Test of Traumatic Bonding Theory* (1993). Violence and Victims 8(2), 105-120. NCJRS abstract: https://www.ojp.gov/ncjrs/virtual-library/abstracts/emotional-attachments-abusive-relationships-test-traumatic-bonding
 - Hal R. Arkes and Catherine Blumer, *The Psychology of Sunk Cost* (1985). Organizational Behavior and Human Decision Processes 35, 124-140. https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf
 - Caryl E. Rusbult, *Commitment and Satisfaction in Romantic Associations: A Test of the Investment Model* (1980). Journal of Experimental Social Psychology 16, 172-186. https://faculty.wcas.northwestern.edu/eli-finkel/documents/6_Rusbult1980_JournalOfExperimentalSocialPsychology.pdf
-- Caryl E. Rusbult and J. M. Martz, *Remaining in an Abusive Relationship: An Investment Model Analysis of Nonvoluntary Dependence* (1995). Personality and Social Psychology Bulletin, 558-571. https://journals.sagepub.com/doi/10.1177/0146167295216002
+- Caryl E. Rusbult and John M. Martz, *Remaining in an Abusive Relationship: An Investment Model Analysis of Nonvoluntary Dependence* (1995). Personality and Social Psychology Bulletin 21(6), 558-571. https://journals.sagepub.com/doi/10.1177/0146167295216002
 
 === what-silence-has-actually-cost-you
 title: What silence has actually cost you
