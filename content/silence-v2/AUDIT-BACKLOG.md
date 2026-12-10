@@ -44,3 +44,10 @@
 - [ ] No count of mandatory-arrest or primary-aggressor states stated; fine unless a sourced count is found.
 - [ ] USCIS U visa page unreachable; any U visa line needs checking against uscis.gov.
 - [ ] Same-sex dual-arrest percentages left out (denominator unclear).
+
+## From 05-v-b (2026-12-10)
+- [ ] Two Washington citations not from the legislature or a court self-help page: State v. Dejarlais (1998, read on Justia) and the state legal aid site. Confirm on official sources.
+- [ ] 2016 Aggressive Behavior 42(4) paper: source line has no author names; add them.
+- [ ] LSC tool is titled "I Need Legal Help"; check the link used is the current address.
+- [ ] Texas statutes, Tennessee abusive civil action law, California Family Code 3044 and CCP 391, ABA pages: not verified (sites down); add if reachable at the audit pass.
+- [ ] finding-a-lawyer-with-no-money has no decoder links (field empty): decide whether one fits.

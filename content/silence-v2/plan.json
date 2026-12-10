@@ -926,8 +926,15 @@
    "title": "If a protective order is filed against you",
    "minutes": 6,
    "keyword": "served with a restraining order",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "false restraining order filed against me",
+    "what to do when served with a protective order",
+    "restraining order hearing what to bring"
+   ],
+   "decoder": [
+    "legal-abuse",
+    "vague-allegations-with-high-consequences"
+   ],
    "heavy": false,
    "new": true
   },
@@ -938,8 +945,16 @@
    "title": "False allegations, honestly",
    "minutes": 6,
    "keyword": "false domestic violence allegations",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "falsely accused of domestic violence",
+    "wife threatening false allegations",
+    "how to prove false domestic violence accusations"
+   ],
+   "decoder": [
+    "preemptive-accusation-complaint-weaponization",
+    "false-reports",
+    "smear-campaigns"
+   ],
    "heavy": false,
    "new": true
   },
@@ -950,8 +965,17 @@
    "title": "Systems abuse",
    "minutes": 8,
    "keyword": "ex keeps taking me to court",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "legal abuse by ex",
+    "vexatious litigant ex spouse",
+    "abusive litigation domestic violence"
+   ],
+   "decoder": [
+    "strategic-delay",
+    "process-exhaustion",
+    "administrative-escalation",
+    "legal-abuse"
+   ],
    "heavy": false
   },
   {
@@ -961,8 +985,15 @@
    "title": "Threats about the children",
    "minutes": 8,
    "keyword": "wife taking kids out of state",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can my wife move out of state with my child",
+    "wife threatening to take kids",
+    "parental kidnapping laws"
+   ],
+   "decoder": [
+    "children-as-leverage",
+    "ultimatums"
+   ],
    "heavy": false
   },
   {
@@ -972,7 +1003,11 @@
    "title": "Finding a lawyer with no money",
    "minutes": 6,
    "keyword": "free domestic violence lawyer",
-   "keywords2": [],
+   "keywords2": [
+    "free legal aid for domestic violence",
+    "free family lawyer near me",
+    "low cost custody lawyer"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true

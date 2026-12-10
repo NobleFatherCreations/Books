@@ -102,3 +102,18 @@ Writers append each named idea, its originator and year, with the source. These 
 - DARVO: linked to its home (being-provoked-into-being-the-bad-one, Freyd 1997); not re-credited here. Chapter: the-reversal.
 - Batterer intervention program: program name used by NIJ; not a coinage. Chapter: if-you-were-the-one-arrested.
 - Decoder page names used as labels only: Legal Abuse, Legal / Administrative Threats, DARVO, False Reports.
+
+## 05-v-b
+
+- Legal-administrative abuse: described and named in Emily Tilbrook, Alfred Allan and Greg Dear, *Intimate Partner Abuse of Men* (Edith Cowan University for the Men's Advisory Network, Perth, 2010); credited as "described it ... calling it", not as proven first use. Chapter: systems-abuse (home). https://www.ecu.edu.au/__data/assets/pdf_file/0007/685276/10_Tilbrook_Final-Report.pdf
+- Legal and administrative aggression: Denise A. Hines, Emily M. Douglas and Joshua L. Berger, Aggressive Behavior 41(4):295-309 (2015), the measure. Chapters: systems-abuse (home), false-allegations-honestly. https://vc.bridgew.edu/socialwork_fac/36
+- Abusive litigation: statutory term in Washington, chapter 26.51 RCW (2020 c 311); not a coinage. Chapter: systems-abuse. https://app.leg.wa.gov/RCW/default.aspx?cite=26.51
+- Vexatious litigator / vexatious conduct: Ohio statutory terms, R.C. 2323.52; not coinages. Chapter: systems-abuse. https://codes.ohio.gov/ohio-revised-code/section-2323.52
+- Home state; UCCJEA (Uniform Child-Custody Jurisdiction and Enforcement Act): uniform-law terms, explained via OJJDP (Hoff 2001) and New York DRL 75-A. Chapter: threats-about-the-children (home). https://www.ojp.gov/pdffiles1/ojjdp/189181.pdf
+- Custodial interference: New York statutory term (Penal Law 135.45, 135.50). Chapter: threats-about-the-children.
+- International parental kidnapping: federal crime, 18 U.S.C. 1204. Chapter: threats-about-the-children.
+- Children's Passport Issuance Alert Program: State Department program name. Chapter: threats-about-the-children.
+- Legal aid; limited scope representation ("unbundled" help); lawyer referral service; modest means program: service terms defined in the book's own words or from California Courts, LSC, the Florida Bar and the State Bar of Wisconsin; not coinages. Chapter: finding-a-lawyer-with-no-money (home).
+- Temporary restraining order; order of protection; family offense: state legal terms (California, New York); not coinages. Chapter: if-a-protective-order-is-filed-against-you.
+- DARVO: linked to its home (being-provoked-into-being-the-bad-one, Freyd 1997); not re-credited. Chapter: false-allegations-honestly.
+- Decoder page names used as labels only: Legal Abuse, Vague Allegations with High Consequences, Preemptive Accusation / Complaint Weaponization, False Reports, Smear Campaigns, Strategic Delay, Process Exhaustion, Administrative Escalation, Children as Leverage, Ultimatums.
