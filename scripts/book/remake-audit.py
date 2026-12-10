@@ -204,8 +204,10 @@ def main(argv):
         for s, v in sents:
             if not any(a in s for a in allow):
                 print(f"REPEAT sentence in {len(v)} chapters: '{s[:90]}' ({', '.join(sorted(v)[:4])}...)"); rep += 1
+        allow_words = [re.sub(r"[^a-z0-9' ]", " ", a).split() for a in allow]
         for s, v in grams[:40]:
-            if not any(a in s for a in allow):
+            # a 7-word run inside a required line (safety lines, scene label) is allowed
+            if not any(a in s or s in " ".join(w) for a, w in zip(allow, allow_words)):
                 print(f"repeat 7-word run in {len(v)} chapters: '{s}'")
     print(f"{written} chapters checked: {fails} failing, {warns} warnings" + (f", {rep} repeated sentences" if "--all" in argv else ""))
     sys.exit(1 if fails or rep else 0)
