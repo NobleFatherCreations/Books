@@ -284,6 +284,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [~] Licence/contact: licence already on; 8 Dec added corrections email. Still open: harm-reduction check; cite researchers accurately (the author's confession itself flags Tapers' claims that are his observations, not the thinkers' findings).
 
 ### The Pattern Decoder — live v22 (6 Dec), repo v23 built 8 Dec
+- [ ] 2026-12-10 (found writing At Will v5): the Micromanagement page is defined as software-driven management, which doesn't fit its name. Check the definition against its name and the books that link it.
 - Live check 8 Dec: DRIFT 493/493; Netlify 2026-12-06 `6b14b86c5e`; cover = live = 2026-12-06 47384eeaa "Decoder v22: a person named on every credit, 'Name given by the Patter" — 6 later commit(s) on HEAD changed it
 - [ ] Deploy v23 (Plan step 2). Live v22 still says 310 in one place.
 - [x] 2026-12-06 Credits on all 367 tactics/patterns (v21/v22, live).
