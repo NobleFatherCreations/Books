@@ -1,77 +1,98 @@
 {
  "parts": [
   {
+   "id": "start",
+   "title": "Start here",
+   "blurb": "Find your situation, act fast if money is moving right now, and see how this book works.",
+   "chapters": [
+    "where-are-you-right-now",
+    "if-its-happening-right-now",
+    "how-to-use-this-book",
+    "outside-the-us"
+   ]
+  },
+  {
    "id": "i",
-   "title": "The setup",
-   "blurb": "Who this book is for, why later life is targeted, and the tension it holds without resolving: autonomy is real, and it is not the same thing as safety.",
+   "title": "Why this happens",
+   "blurb": "Why later life is targeted, and why your parent's right to choose sits at the center of everything here.",
    "chapters": [
     "this-is-written-for-the-son-or-the-daughter",
     "why-later-life-is-targeted",
-    "capacity-and-the-fight-over-it",
     "autonomy-is-not-safety",
     "what-youll-get-wrong-first"
    ]
   },
   {
    "id": "ii",
-   "title": "What it looks like",
-   "blurb": "The recognition material — concrete, checkable signs, for an audience with different blind spots than any other book in this library.",
+   "title": "Scams by strangers",
+   "blurb": "Grandparent calls, impostors, romance and crypto scams: how strangers take money, and how they get paid.",
    "chapters": [
-    "the-new-friend",
-    "the-isolating-child",
+    "the-stranger-with-a-script",
+    "how-scammers-get-paid",
+    "the-grandparent-call",
+    "tech-support-and-the-bank-impostor",
+    "the-government-impostor",
+    "romance-scams",
+    "investment-and-crypto-scams",
     "the-phone-that-rings-at-the-same-time-every-day",
-    "romance-later",
-    "the-paperwork-that-appeared",
-    "the-will-that-changed",
-    "care-that-became-control",
-    "neglect-which-is-harder-to-see",
-    "when-its-exhaustion-rather-than-malice"
+    "when-your-parent-is-asked-to-move-money"
    ]
   },
   {
    "id": "iii",
-   "title": "Who does it",
-   "blurb": "Led with the hardest fact first: most of this is family.",
+   "title": "Family, friends and new romance",
+   "blurb": "When it's family, a new friend or a new partner, and how isolation sets it up.",
    "chapters": [
     "family-which-is-most-of-it",
-    "the-carer",
-    "the-professional",
-    "the-stranger-with-a-script",
-    "the-institution",
+    "isolation-is-the-setup",
+    "the-new-friend",
+    "the-isolating-child",
+    "romance-later",
     "the-spouse-when-its-always-been-like-this"
    ]
   },
   {
    "id": "iv",
-   "title": "The money",
-   "blurb": "Following it, the instruments that move it, and an honest account of what comes back once it’s gone.",
+   "title": "Caregivers, professionals and care homes",
+   "blurb": "Paid caregivers, exhausted family carers, professionals and nursing homes.",
    "chapters": [
-    "following-it",
-    "power-of-attorney",
-    "property-and-the-deed",
-    "pensions-and-equity-release",
-    "gifts-loans-and-the-line-between-them",
-    "what-to-freeze-first",
-    "when-money-has-already-gone"
+    "the-carer",
+    "care-that-became-control",
+    "when-its-exhaustion-rather-than-malice",
+    "neglect-which-is-harder-to-see",
+    "the-professional",
+    "the-institution"
    ]
   },
   {
    "id": "v",
-   "title": "The systems",
-   "blurb": "What exists, what it can actually compel, and its real limits — including the remedy that is itself frequently abused.",
+   "title": "The paper trail",
+   "blurb": "Wills, deeds, joint accounts, gifts and retirement money: the paper trail and what it can tell you.",
    "chapters": [
-    "capacity-assessments",
-    "guardianship-and-conservatorship",
-    "adult-protective-services",
-    "banks",
-    "care-home-complaints",
-    "when-police-are-the-right-call"
+    "the-paperwork-that-appeared",
+    "undue-influence",
+    "the-will-that-changed",
+    "property-and-the-deed",
+    "joint-accounts-and-beneficiary-changes",
+    "gifts-loans-and-the-line-between-them",
+    "pensions-and-equity-release"
    ]
   },
   {
    "id": "vi",
-   "title": "Acting",
-   "blurb": "The hardest conversation in the book, the documentation, and the honest truth that the first attempt often doesn’t work.",
+   "title": "Your parent's side",
+   "blurb": "Capacity, dementia, shame and loyalty to the scammer: what this looks like from your parent's side.",
+   "chapters": [
+    "capacity-and-the-fight-over-it",
+    "when-its-dementia-and-not-a-choice",
+    "why-they-defend-the-scammer",
+    "the-shame-that-hides-the-loss"
+   ]
+  },
+  {
+   "id": "vii",
+   "title": "The hard conversations",
+   "blurb": "Talking to your parent and your siblings without wrecking trust, and what to do when it doesn't work.",
    "chapters": [
     "talking-to-your-parent-without-taking-their-dignity",
     "talking-to-your-sibling",
@@ -79,58 +100,147 @@
     "a-second-opinion-that-isnt-the-familys",
     "when-the-intervention-fails",
     "if-they-choose-to-stay",
-    "when-you-have-to-act-against-their-wishes",
-    "looking-after-yourself-in-this"
+    "when-you-have-to-act-against-their-wishes"
    ]
   },
   {
-   "id": "vii",
+   "id": "viii",
+   "title": "Protecting the money",
+   "blurb": "Following the money, what to freeze first, banks, powers of attorney and recovery scams.",
+   "chapters": [
+    "following-it",
+    "what-to-freeze-first",
+    "protections-to-set-up-now",
+    "banks",
+    "power-of-attorney",
+    "when-the-power-of-attorney-is-abused",
+    "when-money-has-already-gone",
+    "recovery-scams"
+   ]
+  },
+  {
+   "id": "ix",
+   "title": "Who to call",
+   "blurb": "Adult Protective Services, police, scam reporting, the ombudsman and finding a lawyer, state by state.",
+   "chapters": [
+    "where-to-check",
+    "adult-protective-services",
+    "reporting-a-scam",
+    "when-police-are-the-right-call",
+    "care-home-complaints",
+    "finding-an-elder-law-attorney"
+   ]
+  },
+  {
+   "id": "x",
+   "title": "When someone else decides",
+   "blurb": "Capacity assessments, the alternatives to guardianship, guardianship itself and when it goes wrong.",
+   "chapters": [
+    "capacity-assessments",
+    "less-restrictive-alternatives",
+    "guardianship-and-conservatorship",
+    "when-guardianship-is-the-abuse",
+    "representative-payee-and-va-fiduciary"
+   ]
+  },
+  {
+   "id": "xi",
    "title": "The ledger",
-   "blurb": "The mirror, the reference sample, what this book might have wrong, and the fight that starts after they’re gone.",
+   "blurb": "The honest look in the mirror: who benefits, paying yourself as a caregiver, and being investigated.",
    "chapters": [
     "am-i-the-one-benefiting",
-    "what-a-good-arrangement-actually-looks-like",
+    "paying-a-family-caregiver",
+    "if-youre-the-one-being-investigated"
+   ]
+  },
+  {
+   "id": "xii",
+   "title": "You, and after",
+   "blurb": "Looking after yourself, life after it stops, the estate, and what a good arrangement looks like.",
+   "chapters": [
+    "looking-after-yourself-in-this",
+    "after-it-stops",
+    "when-they-die-and-the-fight-begins",
+    "what-a-good-arrangement-actually-looks-like"
+   ]
+  },
+  {
+   "id": "back",
+   "title": "Back of the book",
+   "blurb": "What this book might have wrong, and the terms it uses and who coined them.",
+   "chapters": [
     "what-this-book-might-have-wrong",
-    "when-they-die-and-the-fight-begins"
+    "terms-and-who-coined-them"
    ]
   }
  ],
  "chapters": [
   {
+   "slug": "where-are-you-right-now",
+   "part": "start",
+   "n": 1,
+   "title": "Where are you right now?",
+   "minutes": 6,
+   "keyword": "elderly parent being scammed what to do",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "if-its-happening-right-now",
+   "part": "start",
+   "n": 2,
+   "title": "If it's happening right now",
+   "minutes": 6,
+   "keyword": "parent being scammed right now",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "how-to-use-this-book",
+   "part": "start",
+   "n": 3,
+   "title": "How to use this book",
+   "minutes": 6,
+   "keyword": "elder financial abuse help for families",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "outside-the-us",
+   "part": "start",
+   "n": 4,
+   "title": "Outside the US",
+   "minutes": 6,
+   "keyword": "elder financial abuse help outside the US",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "this-is-written-for-the-son-or-the-daughter",
    "part": "i",
-   "n": 1,
+   "n": 5,
    "title": "This is written for the son or the daughter",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "worried about elderly parent's finances",
    "keywords2": [],
-   "decoder": [
-    "isolation",
-    "minimization"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "why-later-life-is-targeted",
    "part": "i",
-   "n": 2,
+   "n": 6,
    "title": "Why later life is targeted",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation",
-    "love-bombing"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "capacity-and-the-fight-over-it",
-   "part": "i",
-   "n": 3,
-   "title": "Capacity, and the fight over it",
-   "minutes": 8,
-   "keyword": "",
+   "keyword": "why are older people targeted by scammers",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -138,211 +248,183 @@
   {
    "slug": "autonomy-is-not-safety",
    "part": "i",
-   "n": 4,
+   "n": 7,
    "title": "Autonomy is not safety",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "elderly parent making bad financial decisions",
    "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "what-youll-get-wrong-first",
    "part": "i",
-   "n": 5,
-   "title": "What you’ll get wrong first",
+   "n": 8,
+   "title": "What you'll get wrong first",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "suspect elder financial abuse",
    "keywords2": [],
-   "decoder": [
-    "isolation",
-    "minimization"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
-   "slug": "the-new-friend",
+   "slug": "the-stranger-with-a-script",
    "part": "ii",
-   "n": 6,
-   "title": "The new friend",
+   "n": 9,
+   "title": "The stranger with a script",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "how scammers target the elderly",
    "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
-   "slug": "the-isolating-child",
+   "slug": "how-scammers-get-paid",
    "part": "ii",
-   "n": 7,
-   "title": "The isolating child",
-   "minutes": 7,
-   "keyword": "",
+   "n": 10,
+   "title": "How scammers get paid",
+   "minutes": 6,
+   "keyword": "gift card wire transfer scam elderly",
    "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
-   "heavy": false
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-grandparent-call",
+   "part": "ii",
+   "n": 11,
+   "title": "The grandparent call",
+   "minutes": 6,
+   "keyword": "grandparent scam",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "tech-support-and-the-bank-impostor",
+   "part": "ii",
+   "n": 12,
+   "title": "Tech support and the bank impostor",
+   "minutes": 6,
+   "keyword": "tech support scam elderly",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "the-government-impostor",
+   "part": "ii",
+   "n": 13,
+   "title": "The government impostor",
+   "minutes": 6,
+   "keyword": "social security impostor scam",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "romance-scams",
+   "part": "ii",
+   "n": 14,
+   "title": "Romance scams",
+   "minutes": 6,
+   "keyword": "elderly parent romance scam",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "investment-and-crypto-scams",
+   "part": "ii",
+   "n": 15,
+   "title": "Investment and crypto scams, including pig butchering",
+   "minutes": 6,
+   "keyword": "pig butchering crypto scam elderly",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "the-phone-that-rings-at-the-same-time-every-day",
    "part": "ii",
-   "n": 8,
+   "n": 16,
    "title": "The phone that rings at the same time every day",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "scammer keeps calling my parent",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "when-your-parent-is-asked-to-move-money",
+   "part": "ii",
+   "n": 17,
+   "title": "When your parent is asked to move money for someone",
+   "minutes": 6,
+   "keyword": "parent money mule scam",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "family-which-is-most-of-it",
+   "part": "iii",
+   "n": 18,
+   "title": "Family, which is much of it",
+   "minutes": 6,
+   "keyword": "family member stealing from elderly parent",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "isolation-is-the-setup",
+   "part": "iii",
+   "n": 19,
+   "title": "Isolation is the setup",
+   "minutes": 6,
+   "keyword": "isolating elderly parent",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-new-friend",
+   "part": "iii",
+   "n": 20,
+   "title": "The new friend",
+   "minutes": 7,
+   "keyword": "new friend taking advantage of elderly parent",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-isolating-child",
+   "part": "iii",
+   "n": 21,
+   "title": "The isolating child",
+   "minutes": 7,
+   "keyword": "sibling isolating elderly parent",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "romance-later",
-   "part": "ii",
-   "n": 9,
+   "part": "iii",
+   "n": 22,
    "title": "Romance, later",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-paperwork-that-appeared",
-   "part": "ii",
-   "n": 10,
-   "title": "The paperwork that appeared",
-   "minutes": 6,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
-   "heavy": false
-  },
-  {
-   "slug": "the-will-that-changed",
-   "part": "ii",
-   "n": 11,
-   "title": "The will that changed",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation",
-    "legal-abuse",
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "care-that-became-control",
-   "part": "ii",
-   "n": 12,
-   "title": "Care that became control",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "i-know-best-paternalism-velvet-glove-control",
-    "behavior-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "neglect-which-is-harder-to-see",
-   "part": "ii",
-   "n": 13,
-   "title": "Neglect, which is harder to see",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "when-its-exhaustion-rather-than-malice",
-   "part": "ii",
-   "n": 14,
-   "title": "When it’s exhaustion rather than malice",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "i-know-best-paternalism-velvet-glove-control",
-    "isolation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "family-which-is-most-of-it",
-   "part": "iii",
-   "n": 15,
-   "title": "Family, which is most of it",
-   "minutes": 6,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "intimidation",
-    "love-bombing"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-carer",
-   "part": "iii",
-   "n": 16,
-   "title": "The carer",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "i-know-best-paternalism-velvet-glove-control",
-    "intimidation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-professional",
-   "part": "iii",
-   "n": 17,
-   "title": "The professional",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "legal-abuse",
-    "algorithmic-manipulation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-stranger-with-a-script",
-   "part": "iii",
-   "n": 18,
-   "title": "The stranger with a script",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "love-bombing",
-    "isolation",
-    "administrative-escalation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-institution",
-   "part": "iii",
-   "n": 19,
-   "title": "The institution",
-   "minutes": 7,
-   "keyword": "",
+   "keyword": "elderly parent new partner money",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -350,304 +432,586 @@
   {
    "slug": "the-spouse-when-its-always-been-like-this",
    "part": "iii",
-   "n": 20,
-   "title": "The spouse, when it’s always been like this",
+   "n": 23,
+   "title": "The spouse, when it's always been like this",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "elderly spouse financial abuse",
    "keywords2": [],
-   "decoder": [
-    "intimidation"
-   ],
+   "decoder": [],
+   "heavy": true
+  },
+  {
+   "slug": "the-carer",
+   "part": "iv",
+   "n": 24,
+   "title": "The paid caregiver",
+   "minutes": 7,
+   "keyword": "caregiver stealing from elderly parent",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
-   "slug": "following-it",
+   "slug": "care-that-became-control",
    "part": "iv",
-   "n": 21,
-   "title": "Following it",
+   "n": 25,
+   "title": "Care that became control",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "controlling caregiver elderly",
    "keywords2": [],
-   "decoder": [
-    "legal-abuse",
-    "financial-control",
-    "legal-administrative-threats",
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
-   "slug": "power-of-attorney",
+   "slug": "when-its-exhaustion-rather-than-malice",
    "part": "iv",
-   "n": 22,
-   "title": "Power of attorney",
+   "n": 26,
+   "title": "When it's exhaustion rather than malice",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "caregiver burnout neglect",
    "keywords2": [],
-   "decoder": [
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "neglect-which-is-harder-to-see",
+   "part": "iv",
+   "n": 27,
+   "title": "Neglect, which is harder to see",
+   "minutes": 8,
+   "keyword": "signs of elder neglect",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true
+  },
+  {
+   "slug": "the-professional",
+   "part": "iv",
+   "n": 28,
+   "title": "The professional",
+   "minutes": 7,
+   "keyword": "financial advisor elder abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-institution",
+   "part": "iv",
+   "n": 29,
+   "title": "Nursing homes and assisted living",
+   "minutes": 7,
+   "keyword": "nursing home financial abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-paperwork-that-appeared",
+   "part": "v",
+   "n": 30,
+   "title": "The paperwork that appeared",
+   "minutes": 6,
+   "keyword": "elderly parent signed papers",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "undue-influence",
+   "part": "v",
+   "n": 31,
+   "title": "Undue influence",
+   "minutes": 6,
+   "keyword": "undue influence elderly",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-will-that-changed",
+   "part": "v",
+   "n": 32,
+   "title": "The will that changed",
+   "minutes": 7,
+   "keyword": "elderly parent changed will",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "property-and-the-deed",
-   "part": "iv",
-   "n": 23,
+   "part": "v",
+   "n": 33,
    "title": "Property and the deed",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "elderly parent deed transfer",
    "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "joint-accounts-and-beneficiary-changes",
+   "part": "v",
+   "n": 34,
+   "title": "Joint accounts and beneficiary changes",
+   "minutes": 6,
+   "keyword": "joint account elderly parent",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "gifts-loans-and-the-line-between-them",
+   "part": "v",
+   "n": 35,
+   "title": "Gifts, loans, and the line between them",
+   "minutes": 7,
+   "keyword": "elderly parent giving money away",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "pensions-and-equity-release",
-   "part": "iv",
-   "n": 24,
-   "title": "Pensions and equity release",
+   "part": "v",
+   "n": 36,
+   "title": "Reverse mortgages, annuities and retirement money",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "reverse mortgage scam elderly",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
-   "slug": "gifts-loans-and-the-line-between-them",
-   "part": "iv",
-   "n": 25,
-   "title": "Gifts, loans, and the line between them",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "what-to-freeze-first",
-   "part": "iv",
-   "n": 26,
-   "title": "What to freeze first",
-   "minutes": 6,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "when-money-has-already-gone",
-   "part": "iv",
-   "n": 27,
-   "title": "When money has already gone",
+   "slug": "capacity-and-the-fight-over-it",
+   "part": "vi",
+   "n": 37,
+   "title": "Capacity, and the fight over it",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "legal-abuse",
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "capacity-assessments",
-   "part": "v",
-   "n": 28,
-   "title": "Capacity assessments",
-   "minutes": 7,
-   "keyword": "",
+   "keyword": "mental capacity elderly parent",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
-   "slug": "guardianship-and-conservatorship",
-   "part": "v",
-   "n": 29,
-   "title": "Guardianship and conservatorship",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation",
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "adult-protective-services",
-   "part": "v",
-   "n": 30,
-   "title": "Adult protective services",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "minimization"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "banks",
-   "part": "v",
-   "n": 31,
-   "title": "Banks",
+   "slug": "when-its-dementia-and-not-a-choice",
+   "part": "vi",
+   "n": 38,
+   "title": "When it's dementia and not a choice",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "dementia financial abuse",
    "keywords2": [],
    "decoder": [],
-   "heavy": false
+   "heavy": false,
+   "new": true
   },
   {
-   "slug": "care-home-complaints",
-   "part": "v",
-   "n": 32,
-   "title": "Care home complaints",
+   "slug": "why-they-defend-the-scammer",
+   "part": "vi",
+   "n": 39,
+   "title": "Why they defend the scammer",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "parent defends scammer",
    "keywords2": [],
    "decoder": [],
-   "heavy": false
+   "heavy": false,
+   "new": true
   },
   {
-   "slug": "when-police-are-the-right-call",
-   "part": "v",
-   "n": 33,
-   "title": "When police are the right call",
-   "minutes": 7,
-   "keyword": "",
+   "slug": "the-shame-that-hides-the-loss",
+   "part": "vi",
+   "n": 40,
+   "title": "The shame that hides the loss",
+   "minutes": 6,
+   "keyword": "elderly scam victims ashamed",
    "keywords2": [],
-   "decoder": [
-    "intimidation",
-    "legal-administrative-threats",
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
-   "heavy": false
+   "decoder": [],
+   "heavy": true,
+   "new": true
   },
   {
    "slug": "talking-to-your-parent-without-taking-their-dignity",
-   "part": "vi",
-   "n": 34,
+   "part": "vii",
+   "n": 41,
    "title": "Talking to your parent without taking their dignity",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "talk to elderly parent about scam",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "talking-to-your-sibling",
-   "part": "vi",
-   "n": 35,
-   "title": "Talking to your sibling",
+   "part": "vii",
+   "n": 42,
+   "title": "Talking to your sibling, and when the family splits",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "siblings disagree elderly parent money",
    "keywords2": [],
-   "decoder": [
-    "guilt-tripping"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "documentation",
-   "part": "vi",
-   "n": 36,
+   "part": "vii",
+   "n": 43,
    "title": "Documentation",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "document elder financial abuse",
    "keywords2": [],
-   "decoder": [
-    "monitoring-surveillance",
-    "gaslighting"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "a-second-opinion-that-isnt-the-familys",
-   "part": "vi",
-   "n": 37,
-   "title": "A second opinion that isn’t the family’s",
+   "part": "vii",
+   "n": 44,
+   "title": "A second opinion that isn't the family's",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "second opinion elderly parent decisions",
    "keywords2": [],
-   "decoder": [
-    "legal-abuse"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "when-the-intervention-fails",
-   "part": "vi",
-   "n": 38,
+   "part": "vii",
+   "n": 45,
    "title": "When the intervention fails",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "elderly parent won't listen scam",
    "keywords2": [],
-   "decoder": [
-    "legal-abuse"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "if-they-choose-to-stay",
-   "part": "vi",
-   "n": 39,
+   "part": "vii",
+   "n": 46,
    "title": "If they choose to stay",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "parent won't stop sending money to scammer",
    "keywords2": [],
-   "decoder": [
-    "intimidation",
-    "isolation"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "when-you-have-to-act-against-their-wishes",
-   "part": "vi",
-   "n": 40,
+   "part": "vii",
+   "n": 47,
    "title": "When you have to act against their wishes",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "protect elderly parent against their will",
    "keywords2": [],
-   "decoder": [
-    "legal-administrative-threats"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
-   "slug": "looking-after-yourself-in-this",
-   "part": "vi",
-   "n": 41,
-   "title": "Looking after yourself in this",
-   "minutes": 6,
-   "keyword": "",
+   "slug": "following-it",
+   "part": "viii",
+   "n": 48,
+   "title": "Following the money",
+   "minutes": 7,
+   "keyword": "track elderly parent's money",
    "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
+   "decoder": [],
    "heavy": false
+  },
+  {
+   "slug": "what-to-freeze-first",
+   "part": "viii",
+   "n": 49,
+   "title": "What to freeze first",
+   "minutes": 6,
+   "keyword": "freeze elderly parent's accounts",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "protections-to-set-up-now",
+   "part": "viii",
+   "n": 50,
+   "title": "Protections to set up now, while your parent is well",
+   "minutes": 6,
+   "keyword": "protect elderly parent from scams",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "banks",
+   "part": "viii",
+   "n": 51,
+   "title": "Banks and brokers: what they can stop",
+   "minutes": 6,
+   "keyword": "can a bank stop elder financial abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "power-of-attorney",
+   "part": "viii",
+   "n": 52,
+   "title": "Power of attorney",
+   "minutes": 7,
+   "keyword": "power of attorney elderly parent",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "when-the-power-of-attorney-is-abused",
+   "part": "viii",
+   "n": 53,
+   "title": "When the power of attorney is abused",
+   "minutes": 6,
+   "keyword": "power of attorney abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "when-money-has-already-gone",
+   "part": "viii",
+   "n": 54,
+   "title": "When money has already gone",
+   "minutes": 8,
+   "keyword": "elderly parent lost money to scam",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true
+  },
+  {
+   "slug": "recovery-scams",
+   "part": "viii",
+   "n": 55,
+   "title": "Recovery scams",
+   "minutes": 6,
+   "keyword": "recovery scam",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "where-to-check",
+   "part": "ix",
+   "n": 56,
+   "title": "Where to check the rules in your parent's state",
+   "minutes": 6,
+   "keyword": "elder abuse laws by state",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "adult-protective-services",
+   "part": "ix",
+   "n": 57,
+   "title": "Adult Protective Services",
+   "minutes": 7,
+   "keyword": "adult protective services",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "reporting-a-scam",
+   "part": "ix",
+   "n": 58,
+   "title": "Reporting a scam, and where it goes",
+   "minutes": 6,
+   "keyword": "report elder fraud",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "when-police-are-the-right-call",
+   "part": "ix",
+   "n": 59,
+   "title": "When police are the right call",
+   "minutes": 7,
+   "keyword": "call police elder financial abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true
+  },
+  {
+   "slug": "care-home-complaints",
+   "part": "ix",
+   "n": 60,
+   "title": "Nursing home complaints and the long-term care ombudsman",
+   "minutes": 6,
+   "keyword": "nursing home complaint ombudsman",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "finding-an-elder-law-attorney",
+   "part": "ix",
+   "n": 61,
+   "title": "Finding an elder law attorney, including free help",
+   "minutes": 6,
+   "keyword": "elder law attorney",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "capacity-assessments",
+   "part": "x",
+   "n": 62,
+   "title": "Capacity assessments",
+   "minutes": 7,
+   "keyword": "capacity assessment elderly",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "less-restrictive-alternatives",
+   "part": "x",
+   "n": 63,
+   "title": "Less restrictive alternatives, and supported decision-making",
+   "minutes": 6,
+   "keyword": "alternatives to guardianship",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "guardianship-and-conservatorship",
+   "part": "x",
+   "n": 64,
+   "title": "Guardianship and conservatorship",
+   "minutes": 8,
+   "keyword": "guardianship vs conservatorship",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "when-guardianship-is-the-abuse",
+   "part": "x",
+   "n": 65,
+   "title": "When guardianship is the abuse",
+   "minutes": 6,
+   "keyword": "guardianship abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "representative-payee-and-va-fiduciary",
+   "part": "x",
+   "n": 66,
+   "title": "Representative payees and VA fiduciaries",
+   "minutes": 6,
+   "keyword": "social security representative payee",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "am-i-the-one-benefiting",
-   "part": "vii",
-   "n": 42,
+   "part": "xi",
+   "n": 67,
    "title": "Am I the one benefiting?",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "am I taking advantage of my parent",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "paying-a-family-caregiver",
+   "part": "xi",
+   "n": 68,
+   "title": "Paying yourself as the family caregiver",
+   "minutes": 6,
+   "keyword": "paying a family caregiver",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "if-youre-the-one-being-investigated",
+   "part": "xi",
+   "n": 69,
+   "title": "If you're the one being investigated",
+   "minutes": 6,
+   "keyword": "accused of elder financial abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "looking-after-yourself-in-this",
+   "part": "xii",
+   "n": 70,
+   "title": "Looking after yourself in this",
+   "minutes": 6,
+   "keyword": "caregiver stress adult child",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "after-it-stops",
+   "part": "xii",
+   "n": 71,
+   "title": "After it stops",
+   "minutes": 6,
+   "keyword": "after elder financial abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "when-they-die-and-the-fight-begins",
+   "part": "xii",
+   "n": 72,
+   "title": "When they die and the fight begins",
+   "minutes": 7,
+   "keyword": "siblings fighting over inheritance",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "what-a-good-arrangement-actually-looks-like",
-   "part": "vii",
-   "n": 43,
-   "title": "What a good arrangement actually looks like",
+   "part": "xii",
+   "n": 73,
+   "title": "What a good arrangement looks like",
+   "minutes": 7,
+   "keyword": "managing elderly parent's finances",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-this-book-might-have-wrong",
+   "part": "back",
+   "n": 74,
+   "title": "What this book might have wrong",
    "minutes": 7,
    "keyword": "",
    "keywords2": [],
@@ -655,31 +1019,16 @@
    "heavy": false
   },
   {
-   "slug": "what-this-book-might-have-wrong",
-   "part": "vii",
-   "n": 44,
-   "title": "What this book might have wrong",
-   "minutes": 7,
-   "keyword": "",
+   "slug": "terms-and-who-coined-them",
+   "part": "back",
+   "n": 75,
+   "title": "Terms and who coined them",
+   "minutes": 6,
+   "keyword": "elder abuse terms",
    "keywords2": [],
-   "decoder": [
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "when-they-die-and-the-fight-begins",
-   "part": "vii",
-   "n": 45,
-   "title": "When they die and the fight begins",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "legal-abuse",
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
-   "heavy": false
+   "decoder": [],
+   "heavy": false,
+   "new": true
   }
  ]
 }

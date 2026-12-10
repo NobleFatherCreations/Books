@@ -46,6 +46,9 @@
   "44": "what-this-book-might-have-wrong",
   "45": "when-they-die-and-the-fight-begins"
  },
- "card": "field-card",
- "limits": "limits"
+ "routes": {
+  "card": "documentation",
+  "limits": "what-this-book-might-have-wrong"
+ },
+ "_note": "v4 hash routes #/card (the field card, now the documentation chapter's record sheet) and #/limits; restructured 10 Dec 2026 for build_book.py"
 }

@@ -1,31 +1,178 @@
 {
-  "_note": "Draft, 10 Dec 2026: only what Phase 1 and Phase 2 (measure) need; remake config follows the intake decisions in docs/REMAKES-DECISION-LOG.md.",
-  "slug": "slowtake",
-  "title": "The Slow Take",
-  "source": "content/slowtake-v2",
-  "plan": "plan.json",
-  "countries": [
-    "US"
-  ],
-  "shapes_allowed": [
-    "scenario",
-    "question",
-    "myth",
-    "tool"
-  ],
-  "chapter_class": {
-    "crisis": "heavy",
-    "legal_parts": []
+ "_note": "Remake config, 10 Dec 2026: intake decisions ST1-ST7 in docs/REMAKES-DECISION-LOG.md; outline in EXPANSION-OUTLINE.md.",
+ "slug": "slowtake",
+ "title": "The Slow Take",
+ "source": "content/slowtake-v2",
+ "plan": "plan.json",
+ "countries": [
+  "US"
+ ],
+ "shapes_allowed": [
+  "scenario",
+  "question",
+  "myth",
+  "tool"
+ ],
+ "chapter_class": {
+  "crisis": "heavy",
+  "legal_parts": [
+   "ix",
+   "x"
+  ]
+ },
+ "gate": {
+  "para_warn": 60,
+  "para_fail": 90,
+  "anchor_every": 350,
+  "grade_max": {
+   "crisis": 8,
+   "default": 9,
+   "legal": 11
+  }
+ },
+ "concepts": {},
+ "remake": {
+  "scene_line": "*A made-up family. Close enough to help.*",
+  "safety_slug": "if-its-happening-right-now",
+  "grade_max": {
+   "default": 9,
+   "start": 8,
+   "v": 10,
+   "viii": 10,
+   "ix": 11,
+   "x": 11,
+   "back": 10
   },
-  "gate": {
-    "para_warn": 60,
-    "para_fail": 90,
-    "anchor_every": 350,
-    "grade_max": {
-      "crisis": 8,
-      "default": 9,
-      "legal": 11
-    }
+  "last_slug": "what-a-good-arrangement-actually-looks-like",
+  "exempt": {
+   "where-are-you-right-now": [
+    "sort",
+    "sources"
+   ],
+   "if-its-happening-right-now": [
+    "sort"
+   ],
+   "how-to-use-this-book": [
+    "sort",
+    "sources"
+   ],
+   "outside-the-us": [
+    "sort"
+   ],
+   "what-this-book-might-have-wrong": [
+    "sort"
+   ],
+   "terms-and-who-coined-them": [
+    "summary",
+    "try",
+    "sort",
+    "handoff"
+   ]
   },
-  "concepts": {}
+  "repeat_ok": [
+   "a made-up family. close enough to help",
+   "if someone is in danger right now, call 911",
+   "the national elder fraud hotline, run for the us justice department: call 1-833-fraud-11 (1-833-372-8311)",
+   "the eldercare locator connects you to local services for older adults, including adult protective services: call 1-800-677-1116",
+   "to report to adult protective services, use the national directory at napsa-now.org to find the office for the state where your parent lives",
+   "if you're thinking about not being here, call or text 988 (the 988 suicide & crisis lifeline)",
+   "report online fraud to the fbi's internet crime complaint center at ic3.gov",
+   "report scams to the federal trade commission at reportfraud.ftc.gov",
+   "report identity theft and get a recovery plan at identitytheft.gov",
+   "the national domestic violence hotline: call 1-800-799-7233 or text start to 88788",
+   "veterans and service members can call 988 and press 1, or text 838255",
+   "this is general information, not legal advice"
+  ],
+  "legal_regex": "\\b(illegal|unlawful|against the law|is a crime|a federal crime|criminal charges?|the law (says|allows|requires|lets|protects|bars|treats)|legally|statutes?|entitled to|your rights?|(their|his|her) rights|liable|liability|undue influence (is|means|requires)|(power of attorney|POA|agent|guardian|conservator|trustee|executor|personal representative|representative payee|fiduciary|joint owner|co-owner|bank|broker|firm|APS|Adult Protective Services|nursing home|facility|court|judge|police) (can|can't|cannot|may|may not|must|must not|has to|have to|is (not )?allowed to|is (not )?required to|is (not )?obligated to)|mandatory report\\w*|mandated reporters?|required to report|right of survivorship|look-?back (period|rule)|statute of limitations|felony|misdemeanor|restitution|protective orders?|restraining orders?|(temporary|transaction) holds?|Senior Safe Act|(file|contest|challenge) (a|the) will|(can|can't|cannot|may not|must) (legally )?(freeze|refund|reimburse|revoke|petition|sue|evict|inherit|contest))\\b",
+  "place_regex": "\\b(federal|Federal|state|states|State|States|statewide|US|U\\.S\\.|United States|nationwide|American|Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming|DC|District of Columbia|Puerto Rico|tribal|where your parent lives|county|city|SSA|Social Security|VA|Veterans Affairs|IRS|FTC|FBI|IC3|CFPB|FINRA|SEC|FDIC|Medicare|Medicaid|CMS|HUD|HECM|Regulation E|Regulation Best Interest|Senior Safe Act|Elder Justice Act|Older Americans Act|FMLA|Uniform Power of Attorney Act|Uniform Probate Code|Justice Department|UK|England|Scotland|Wales|Ireland|Canada|Australia)\\b|ch:where-to-check",
+  "flags": [
+   {
+    "re": "\\b(senile|senility|demented|doddering|second childhood|(losing|lost) (his|her|their) marbles|over the hill)\\b",
+    "label": "ST5 age treated as incapacity: an outdated or mocking word",
+    "except": [
+     "why-later-life-is-targeted"
+    ]
+   },
+   {
+    "re": "\\bthe elderly (can't|can not|cannot|don't|are|aren't|lack|struggle|always|never)\\b|\\bold people (are|can't|cannot|don't|always|never)\\b",
+    "label": "ST5 age treated as incapacity: a claim about older people as a group",
+    "except": [
+     "why-later-life-is-targeted",
+     "how-to-use-this-book"
+    ]
+   },
+   {
+    "re": "\\btoo old to (understand|know|manage|decide|handle|use)\\b|\\bat (his|her|their) age,? (she|he|they) (can't|cannot|shouldn't|doesn't|don't)\\b",
+    "label": "ST5 age treated as incapacity: age used as the reason",
+    "except": [
+     "why-later-life-is-targeted"
+    ]
+   },
+   {
+    "re": "\\b(take control of|take over (his|her|their|mom's|dad's) (money|finances|accounts|affairs|life)|for (his|her|their) own good|make them|make (him|her|mom|dad) (stop|sign|move|give|hand|accept)|force (him|her|them) to|get (him|her|them) declared|put (him|her|them) (in a home|away))\\b",
+    "label": "ST5 control language (outside the chapters that discuss it)",
+    "except": [
+     "autonomy-is-not-safety",
+     "what-youll-get-wrong-first",
+     "care-that-became-control",
+     "the-isolating-child",
+     "if-they-choose-to-stay",
+     "when-you-have-to-act-against-their-wishes",
+     "when-the-power-of-attorney-is-abused",
+     "less-restrictive-alternatives",
+     "guardianship-and-conservatorship",
+     "when-guardianship-is-the-abuse",
+     "am-i-the-one-benefiting"
+    ],
+    "level": "warn"
+   },
+   {
+    "re": "\\bthe elderly\\b|\\belderly (people|folks|persons)\\b|\\bsenior citizens?\\b",
+    "label": "group label for older adults (prefer 'your parent' or 'older adults'; fine in a quoted search phrase)",
+    "except": [],
+    "level": "warn"
+   },
+   {
+    "re": "\\b(gullible|naive|naïve|fell for (it|that|this|a|the)|should have known better|easy marks?)\\b",
+    "label": "blames the parent (name the scammer's lever instead)",
+    "except": [
+     "the-shame-that-hides-the-loss",
+     "why-they-defend-the-scammer"
+    ],
+    "level": "warn"
+   },
+   {
+    "re": "\\b(act now|limited time|before it's too late)\\b",
+    "label": "v4 AUDIT 5 urgency language (fine only inside a quoted scam script)",
+    "except": [],
+    "level": "warn"
+   },
+   {
+    "re": "!",
+    "label": "v4 AUDIT 5 exclamation mark (fine only inside a quoted script)",
+    "except": [],
+    "level": "warn"
+   },
+   {
+    "re": "\\b(dementia|alzheimer's) (patients?|sufferers?|victims?)\\b|\\bsuffering from (dementia|alzheimer's)\\b",
+    "label": "person-first dementia wording ('a person living with dementia')",
+    "except": [],
+    "level": "warn"
+   },
+   {
+    "re": "\\bmost (elder )?(financial )?(abuse|exploitation)\\b[^.]{0,30}\\b(is|are) (committed|done|carried out) by (family|relatives|strangers)\\b",
+    "label": "contested claim stated as settled outside its home chapter",
+    "except": [
+     "family-which-is-most-of-it",
+     "what-this-book-might-have-wrong"
+    ]
+   },
+   {
+    "re": "\\bmove (the|her|his|their|mom's|dad's) (money|savings|funds) (into|to) (your|my) (own )?(account|name)\\b",
+    "label": "advice that can itself be exploitation (and a Medicaid transfer): read by hand",
+    "except": [],
+    "level": "warn"
+   }
+  ]
+ }
 }
