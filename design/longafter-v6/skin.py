@@ -1,0 +1,324 @@
+"""The Long After's skin: everything about this book that is its own (look, cover, Help page, crisis numbers).
+
+Loaded by scripts/book/build_book.py, which runs this file with the engine's names already defined (BASE, URL, S, SH,
+html, re, ico, mask, CH, ORDER, PLAN, PARTS, META, META_BODY, frame, contents_list, tools_list, OUT), so the CSS and
+the cover page below are the v6 builder's own code, moved word for word out of scripts/seo/build_longafter_v2.py.
+Design: "Dusk to first light" (library/longafter/DESIGN-STATE.md 3.3 A). Text never lives here: words are in
+content/longafter-v2/.
+"""
+
+BOOK = {
+    "slug": "longafter", "title": "The Long After", "version": "v6.1",
+    "description": ("A free guide to life after leaving an abusive relationship: post-separation abuse, safety, contact, "
+                    "courts, children, feelings and rebuilding."),
+    "genre": ["Self-help", "Psychology", "Domestic abuse recovery"],
+    "about": ["Post-separation abuse", "Leaving an abusive relationship", "Coercive control", "Hoovering",
+              "Trauma bond", "Co-parenting with an abusive ex", "Litigation abuse", "Narcissistic abuse recovery"],
+    "keywords": ["post-separation abuse", "after leaving an abusive relationship", "hoovering", "trauma bond",
+                 "co-parenting with a narcissist", "grey rock", "litigation abuse", "free book"],
+    "notice_short": ("Information, not legal, medical or therapeutic advice. If you are in danger, contact your local "
+                     "emergency services."),
+}
+
+# Dusk to first light: [sky top, sky bottom, accent] per part. OKLCH steps: accent hue 32->88deg, lightness .72->.86 (coral to gold);
+# sky top hue 298->255, bottom 318->35. Every step keeps link and sky text at AA (design/longafter-v6/check-v6.mjs).
+
+# Dusk to first light: [sky top, sky bottom, accent] per part. OKLCH steps: accent hue 32->88deg, lightness .72->.86 (coral to gold);
+# sky top hue 298->255, bottom 318->35. Every step keeps link and sky text at AA (design/longafter-v6/check-v6.mjs).
+SKY = {
+    "start": ("#180b2c", "#3f1d49", "#e88572"), "i": ("#180b2c", "#3f1d49", "#e88572"),
+    "ii": ("#180e2f", "#452047", "#eb8c6f"), "iii": ("#181232", "#4c2245", "#ee926c"),
+    "iv": ("#181535", "#512543", "#f0996a"), "v": ("#181838", "#562740", "#f2a068"),
+    "vi": ("#181c3a", "#5b2b3e", "#f3a768"), "vii": ("#191f3c", "#602e3c", "#f3af68"),
+    "viii": ("#19223e", "#633239", "#f3b669"), "ix": ("#192640", "#673637", "#f3be6c"),
+    "x": ("#192942", "#6a3b36", "#f2c570"), "xi": ("#1a2c44", "#6c4034", "#f0cd74"),
+    "tools": ("#1d1a2a", "#36324a", "#e0b48e"),
+}
+
+CRISIS = {"if-youre-not-safe-right-now", "find-help", "when-its-more-than-aftermath"}   # byline only (06-ABOUT, rules)
+
+TEL_PAGES = {"if-youre-not-safe-right-now", "find-help", "the-card", "safety-plan-worksheet", "when-its-more-than-aftermath",
+             "pocket-card-words-you-can-use"}
+
+
+# ---------------------------------------------------------------- page frame (fonts and the base sheet)
+FONTS = (f"@font-face{{font-family:'BookDisplay';font-weight:400;font-style:normal;font-display:swap;src:url({BASE}/f/bookdisplay-400-normal.woff2) format('woff2')}}"
+         f"@font-face{{font-family:'BookSerif';font-weight:400 700;font-style:normal;font-display:swap;src:url({BASE}/f/bookserif-400-700-normal.woff2) format('woff2')}}"
+         f"@font-face{{font-family:'BookSerif';font-weight:400 700;font-style:italic;font-display:swap;src:url({BASE}/f/bookserif-400-700-italic.woff2) format('woff2')}}")
+
+CSS = """
+:root{color-scheme:dark;--night:#110e19;--panel:#1a1527;--panel2:#221c33;--fg:#efe9f4;--fg2:#bdb3cc;--line:#2f2842;
+--disp:'BookDisplay',serif;--body:'BookSerif',serif;--sans:var(--body)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--night);color:var(--fg);font:400 1.15rem/1.68 var(--body);text-rendering:optimizeLegibility}
+a{color:var(--acc);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:12px 16px;z-index:10000}.skip:focus{left:8px;top:8px}
+.bar{position:sticky;top:0;z-index:9000;display:flex;align-items:center;gap:6px;padding:6px 88px 6px 12px;min-height:60px;
+background:rgba(17,14,25,.94);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line);font-family:var(--sans)}
+.bar .home{font:400 1.2rem/1 var(--disp);color:var(--fg);text-decoration:none;margin-right:auto;padding:12px 4px;white-space:nowrap}
+.bar a.b,.bar button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 12px;border-radius:10px;
+border:1px solid var(--line);background:transparent;color:var(--fg);font:600 .95rem/1 var(--sans);text-decoration:none;cursor:pointer}
+.bar .leave{background:#7a2730;border-color:#a33a45;color:#fff;min-width:84px}
+.bar .leave:hover{background:#962f3a}
+.nf-seal{top:8px!important;bottom:auto!important;right:10px!important;width:46px!important;height:46px!important;font-size:15px!important}
+.sky{background:linear-gradient(180deg,var(--s1),var(--s2));position:relative;padding:28px 16px 64px;overflow:hidden}
+.sky::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--acc),transparent);opacity:.7}
+.sky::before{content:"";position:absolute;left:50%;bottom:-48px;width:calc(360px + var(--dawn) * 900px);max-width:180vw;height:96px;transform:translateX(-50%);
+background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 45%,transparent),transparent);opacity:calc(.3 + var(--dawn) * .6);pointer-events:none}
+.sky .in,.wrap{max-width:44rem;margin:0 auto;position:relative}
+.loc{font:italic 400 .98rem/1.4 var(--sans);color:#f5ecef;margin:0 0 12px}
+.loc a{color:inherit;display:inline-block;padding:13px 0;margin:-13px 0}
+h1{font:400 clamp(2.1rem,1.5rem + 3vw,3.1rem)/1.1 var(--disp);margin:0 0 12px;color:#fff;text-wrap:balance}
+.q{font-style:italic;color:#f1e9ee;margin:0;font-size:1.15rem;max-width:36rem}
+main{padding:0 16px 64px}
+.short{max-width:44rem;margin:-18px auto 32px;position:relative;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--acc);
+border-radius:12px;padding:16px 20px}
+.short .lab{font:700 .78rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
+.short p{margin:0;font-size:1.2rem;line-height:1.6}
+article{max-width:44rem;margin:0 auto}
+article h2{font:400 1.65rem/1.25 var(--disp);margin:2.2em 0 .5em;color:#fff;text-wrap:balance;scroll-margin-top:76px}
+article h3{font:700 1.15rem/1.3 var(--body);margin:1.6em 0 .4em}
+article p,article li{max-width:66ch}
+article p{margin:0 0 1em}
+article ul,article ol{padding-left:1.3em;margin:0 0 1.2em}article li{margin:.35em 0}
+ul.checks{list-style:none;padding:0}ul.checks li{margin:0;border-bottom:1px solid var(--line)}
+blockquote{margin:1.6em 0;padding:0}
+blockquote.pull{border-left:3px solid var(--acc);padding:4px 0 4px 20px;font:italic 400 1.3rem/1.5 var(--body);color:#fff}
+blockquote.pull p{margin:0 0 .5em}
+blockquote.say{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+blockquote.say p{margin:.3em 0}blockquote.say strong{color:var(--acc);font-family:var(--sans);font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+.tbl{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font:700 .85rem/1.3 var(--sans);letter-spacing:.03em;color:var(--fg2);background:var(--panel)}
+details.sources{max-width:44rem;margin:2.5em auto 0;border-top:1px solid var(--line);padding-top:12px;font-size:1rem}
+details.sources summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 1rem/1 var(--sans);color:var(--fg2)}
+details.sources ul{color:var(--fg2);padding-left:1.2em}details.sources li{margin:.4em 0}
+.next{max-width:44rem;margin:40px auto 0}
+.next h2{font:700 .8rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--fg2);margin:0 0 12px}
+.next ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.next a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--fg);background:var(--panel)}
+.next a small{display:block;color:var(--fg2);font:600 .78rem/1.3 var(--sans);letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.next a:hover{border-color:var(--acc)}
+.byline{max-width:44rem;margin:32px auto 8px;font-size:.88rem;color:var(--fg2)}
+.notice{max-width:44rem;margin:-16px auto 28px;font-size:.92rem;color:var(--fg2)}
+footer{border-top:1px solid var(--line);padding:28px 16px 96px;font-size:.95rem;color:var(--fg2)}
+footer .wrap p{margin:0 0 10px}footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}footer nav a{display:inline-flex;min-height:44px;align-items:center}
+/* home */
+.cover{display:flex;flex-direction:column;align-items:center;text-align:center;padding:36px 16px 44px}
+.cover img{width:min(44vw,200px);height:auto;border-radius:4px;box-shadow:0 22px 50px rgba(0,0,0,.45);margin:0 0 24px}
+.cover .q{margin:0 auto}
+.safe{position:relative;max-width:44rem;margin:-14px auto 28px;background:#2a1520;border:1px solid #6d2a36;border-radius:12px;padding:14px 18px;font-size:1.02rem}
+.safe a{color:#ffd6c8;font-weight:700}
+.sec{max-width:44rem;margin:0 auto 44px}
+.sec>h2{font:400 1.8rem/1.2 var(--disp);color:#fff;margin:0 0 6px}
+.sec>p.lede{color:var(--fg2);margin:0 0 18px}
+.where{display:grid;grid-template-columns:1fr;gap:10px;list-style:none;margin:0;padding:0}
+@media (min-width:620px){.where{grid-template-columns:1fr 1fr}}
+.where a{display:flex;align-items:center;min-height:56px;padding:12px 16px;border-radius:12px;background:var(--panel);border:1px solid var(--line);
+color:var(--fg);text-decoration:none;font:600 1.05rem/1.3 var(--sans)}
+@media (hover:hover) and (pointer:fine){.where a:hover{border-color:var(--acc)}}
+details.more{margin-top:10px}details.more summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600;color:var(--acc)}details.more summary::before{content:"▸";margin-right:10px;transition:transform .2s var(--ease-out)}details.more[open] summary::before{transform:rotate(90deg)}details.more .where{margin-top:8px}
+form.find{display:flex;gap:8px}form.find input{flex:1;min-width:0;min-height:48px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:#0c0a13;color:var(--fg);font:1.05rem var(--sans)}
+form.find button{min-height:48px;padding:0 18px;border-radius:10px;border:0;background:var(--acc);color:#1a1020;font:700 1rem var(--sans);cursor:pointer}
+.path{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+.path::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,#3a2346,#a27d76)}
+.path>li{position:relative;margin:0 0 26px}
+.path>li::before{content:"";position:absolute;left:-24px;top:10px;width:14px;height:14px;border-radius:50%;background:var(--pa);box-shadow:0 0 0 4px var(--night)}
+.path h3{font:400 1.4rem/1.25 var(--disp);margin:0 0 2px;color:#fff}.path h3 small{display:block;font:700 .75rem/1.4 var(--sans);letter-spacing:.08em;color:var(--pa)}
+.path ol{list-style:none;margin:8px 0 0;padding:0}.path ol li{border-top:1px solid var(--line)}
+.path ol a{display:block;padding:10px 0;text-decoration:none;color:var(--fg)}.path ol a span{color:var(--fg2);font-size:.95rem;display:block}
+.path ol a b{font-weight:600}
+.results{list-style:none;padding:0;margin:20px 0 0}.results li{border-top:1px solid var(--line)}.results a{display:block;padding:12px 0;text-decoration:none;color:var(--fg)}
+.results a span{display:block;color:var(--fg2);font-size:.95rem}
+@media (max-width:420px){body{font-size:1.1rem}.bar .home{font-size:1.05rem}.bar a.b{padding:0 9px}}
+details.sources summary::before{content:"▸";display:inline-block;margin-right:10px;transition:transform .2s var(--ease-out)}details.sources[open] summary::before{transform:rotate(90deg)}
+:root{--ease-out:cubic-bezier(.23,1,.32,1)}
+a,.bar a.b,.bar button,.where a,.next a,.find button{transition:color .2s ease,background-color .2s ease,border-color .2s ease,transform .16s var(--ease-out)}
+.bar a.b:active,.bar button:not(.leave):active,.where a:active,.next a:active,.find button:active{transform:scale(.97)}
+.callnow{list-style:none;margin:16px 0 24px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.callnow a{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 14px;border-radius:12px;background:#7a2730;border:1px solid #a33a45;color:#fff;text-decoration:none;font-size:.95rem;line-height:1.25}.callnow b{font-size:1.5rem}\na.tel{white-space:nowrap;font-weight:700;display:inline-block;padding:6px 2px;margin:-6px 0}
+@media (prefers-reduced-motion:reduce){*{transition-property:color,background-color,border-color!important}}
+@media print{.sky::before{display:none}.notice,.byline,th,td,.lede{color:#333!important}article a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em}.bar,.nf-seal,#nf-chrome,.next,footer nav,.skip{display:none!important}body{background:#fff;color:#000}.sky{background:none;color:#000}h1,.q,article h2,.loc{color:#000}a{color:#000}.short,blockquote.say{background:#fff;border-color:#999}}
+"""
+
+
+# ---------------------------------------------------------------- v6 design: A "Notes on the table" + C's cover tiles
+SC = "font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:700;"
+CSS += f"""
+/* v6: the hour on every page (sky band, horizon rules, accent edges) */
+.bar{{border-bottom-color:transparent}}
+.bar::after{{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;pointer-events:none;background:linear-gradient(90deg,var(--s1),var(--s2) 22%,var(--acc) 50%,var(--s2) 78%,var(--s1))}}
+.sky{{background:linear-gradient(180deg,var(--s1) 0%,var(--s2) 78%,color-mix(in srgb,var(--s2) 78%,var(--acc)) 100%)}}
+article>h2::before,.blk-sheet>h2::before{{content:"";display:block;height:1px;margin:0 0 1.1em;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--acc) 80%,transparent) 50%,transparent)}}
+.blk-sheet>h2:first-of-type::before{{display:none}}
+article .blk{{margin:2.5rem 0;position:relative}}
+article .blk h2{{font:400 1.45rem/1.25 var(--disp);color:#fff;margin:0 0 .5em;scroll-margin-top:76px}}
+article .blk>:last-child{{margin-bottom:0}}
+.blk-action::before,.blk-scene::before,.blk-sheet::before{{display:block;font-family:var(--sans);font-size:1rem;line-height:1.2;{SC}margin:0 0 10px}}
+/* action: an index card with a hand-drawn circle */
+article .blk-action{{background-color:#2a2232;border-top:3px solid var(--acc);border-radius:4px 4px 12px 12px;padding:18px 20px 20px;
+box-shadow:0 18px 32px -18px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.04)}}
+.blk-action::before{{content:"One small step";color:var(--acc)}}
+article .blk-action h2{{position:relative;padding-left:42px}}
+article .blk-action h2::before{{content:"";position:absolute;left:2px;top:.1em;width:26px;height:26px;border:2px solid var(--acc);
+border-radius:54% 44% 57% 43% / 46% 56% 44% 54%;transform:rotate(-9deg);box-shadow:1px 1px 0 0 color-mix(in srgb,var(--acc) 35%,transparent)}}
+article .blk-action p{{color:#f3edf6;background:linear-gradient(180deg,transparent calc(1lh - 5px),rgba(239,233,244,.11) calc(1lh - 5px),rgba(239,233,244,.11) calc(1lh - 4px),transparent calc(1lh - 4px)) 0 0/100% 1lh repeat-y}}
+/* decoder: two voices as chat bubbles, Copy on the reply */
+article .blk-decoder{{background:#1c1727;border:1px solid color-mix(in srgb,var(--acc) 30%,#2c2539);border-radius:20px;padding:16px 14px}}
+.dv-p{{display:flex;flex-direction:column;gap:12px}}
+article .dv{{margin:0;max-width:none}}
+.dv-l,.dv-t{{display:block}}
+.dv-say{{align-self:flex-start;max-width:90%;background:#2e2839;border-radius:20px 20px 20px 6px;padding:12px 16px}}
+.dv-why{{align-self:stretch;color:var(--fg2);font-style:italic;padding:0 10px 0 14px;border-left:2px solid #3b3349;margin:2px 8px!important}}
+.dv-why a{{color:var(--acc)}}
+.dv-reply{{align-self:flex-end;max-width:90%;display:flex;flex-direction:column;background:var(--acc);color:#1c1322;border-radius:20px 20px 6px 20px;padding:12px 16px 10px}}
+.dv-l{{font-family:var(--sans);font-size:1rem;line-height:1.3;{SC}color:var(--fg2);margin:0 0 2px}}
+.dv-reply .dv-l{{color:#4a2733}}
+.dv-h{{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 4px}}.dv-h .dv-l{{margin:0}}
+.dv-copy{{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;cursor:pointer;font:600 1rem/1 var(--sans);
+flex:none;padding:0 16px;border-radius:999px;border:1px solid rgba(28,19,34,.45);background:rgba(28,19,34,.07);color:#1c1322}}
+.dv-copy::before{{content:"";width:16px;height:16px;background:currentColor;{mask('copy')}}}
+.dv-copy:hover{{background:rgba(28,19,34,.16)}}
+.dv-copy:focus-visible{{outline-color:#1c1322}}
+/* honest: recessed, private, a small lamp */
+article .blk-honest{{background:radial-gradient(110% 70% at 100% 0%,color-mix(in srgb,var(--acc) 15%,transparent),transparent 62%),#0b0911;
+border-radius:20px;padding:22px 20px;box-shadow:inset 0 4px 14px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,255,255,.035)}}
+.blk-honest::before{{content:"";position:absolute;right:18px;top:20px;width:26px;height:26px;background:var(--acc);{mask('lamp')}}}
+article .blk-honest h2{{padding-right:40px}}
+article .blk-honest p:first-of-type{{color:var(--fg2)}}
+/* scene: a softer paper tone, in italics */
+article .blk-scene{{background:#251f2e;border:1px solid #362e43;border-left:3px solid color-mix(in srgb,var(--acc) 55%,#362e43);border-radius:4px 16px 16px 16px;padding:18px 20px 20px}}
+.blk-scene::before{{content:"A made-up story";color:#d8cde4}}
+article .blk-scene p{{font-style:italic;color:#e9e2f0}}
+article .blk-scene p:first-of-type{{color:var(--fg2)}}
+/* bridge: a signpost */
+article .blk-bridge{{border-top:1px dashed #3d3550;border-bottom:1px dashed #3d3550;padding:16px 0 16px 46px}}
+.blk-bridge::before{{content:"";position:absolute;left:4px;top:18px;width:28px;height:28px;background:var(--acc);{mask('signpost')}}}
+article .blk-bridge a{{font-size:1.12em;{SC}white-space:nowrap}}
+article .blk-bridge a::after{{content:"";display:inline-block;width:18px;height:18px;margin-left:6px;vertical-align:-3px;background:currentColor;{mask('arrow')}}}
+/* sheet: cut along the dashes */
+article .blk-sheet{{border:2px dashed color-mix(in srgb,var(--fg2) 55%,transparent);border-radius:10px;padding:18px 18px 12px;background:#16121e}}
+.blk-sheet::before{{content:"Printable sheet";color:var(--fg2);padding-left:30px;min-height:22px;background:{ico('printer', '#bdb3cc')} left center/22px no-repeat}}
+.blk-sheet::after{{content:"";position:absolute;right:28px;top:-14px;width:28px;height:26px;background:var(--night) {ico('scissors', '#bdb3cc')} center/22px no-repeat}}
+article .blk-sheet h2{{font-size:1.3rem;margin:1.3em 0 .3em}}
+article .blk-sheet h2:first-of-type{{margin-top:.2em}}
+article .blk-sheet ul.checks li{{border-bottom-color:#2d2639}}
+""" + SH.SHELL_CSS + f"""/* Just the steps: keep the short answer, the step, the decoder, safety links, lists and tables */
+.steps article>:not(.blk-action):not(.blk-decoder):not(ul):not(ol):not(.tbl):not(h2:has(+ul,+ol,+.tbl)):not(p:has(a.tel,a[href$="/if-youre-not-safe-right-now"],a[href$="/find-help"],a[href$="/when-its-more-than-aftermath"])),
+.steps details.sources{{display:none}}
+@media print{{@page{{margin:14mm}}html{{background:#fff;color-scheme:light}}.sky{{background:none!important;padding-bottom:16px}}.sky .loc,.sky .q,.by{{color:#000!important}}footer,.end,.end a{{color:#333!important}}.short{{margin-top:8px}}.prog,.rail,.dock,.tools,.otp,.share,.dv-copy,.bar::after,footer .disc{{display:none!important}}
+article>h2::before{{background:#999}}article .blk-sheet{{border-color:#000;background:none;break-before:page;break-after:page}}.blk-sheet::after{{background-color:#fff}}
+.blk-sheet::before{{color:#000}}article .blk-sheet ul.checks li{{border-bottom-color:#999;break-inside:avoid}}
+ul.checks input{{background:none!important;border-color:#000!important}}
+article .blk-action,article .blk-scene,article .blk-honest,article .blk-decoder{{background:none;box-shadow:none;border:1px solid #999;break-inside:avoid}}
+.dv-say,.dv-reply{{background:#eee;color:#000}}.dv-l,.dv-why,article .blk p,article .blk h2,.by,.by a{{color:#000!important}}}}
+"""
+
+COVER_CSS = "".join(f'.where.tiles a[href$="#{k}"]{{--ico:{ico(v)}}}' for k, v in {
+    "i-left-in-the-last-few-days": "door", "they-keep-contacting-me": "msg", "we-have-children-together": "users",
+    "theres-a-court-case": "scale", "i-dont-feel-safe": "shield", "i-cant-stop-thinking-about-them": "moon"}.items()) + f"""
+/* C's cover tiles: each choice a different hour of the night */
+.where.tiles li,.more .where li{{display:flex}}.where.tiles a,.more .where a{{flex:1}}
+.where.tiles{{grid-template-columns:1fr 1fr;gap:10px}}
+.where.tiles a{{flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;min-height:120px;padding:14px;
+border:1px solid rgba(255,255,255,.1);border-radius:18px;color:#fff;font-size:1.1rem;line-height:1.28;background:linear-gradient(165deg,var(--t2),var(--t1))}}
+.where.tiles a::before{{content:"";width:28px;height:28px;background:#fff;opacity:.92;-webkit-mask:var(--ico) center/contain no-repeat;mask:var(--ico) center/contain no-repeat}}
+.where.tiles li:nth-child(1) a{{--t1:#1b1430;--t2:#3a2346}}.where.tiles li:nth-child(2) a{{--t1:#171630;--t2:#3d2c57}}
+.where.tiles li:nth-child(3) a{{--t1:#141c36;--t2:#2e3c64}}.where.tiles li:nth-child(4) a{{--t1:#13203a;--t2:#2d4668}}
+.where.tiles li:nth-child(5) a{{--t1:#2a1520;--t2:#5a2633}}.where.tiles li:nth-child(6) a{{--t1:#1a2e48;--t2:#4b5068}}
+@media (hover:hover) and (pointer:fine){{.where.tiles a:hover{{border-color:var(--acc)}}}}
+.more .where{{grid-template-columns:1fr 1fr}}
+.more .where a{{min-height:64px;padding:10px 12px;font-size:1.1rem;line-height:1.28;border-radius:14px;background:linear-gradient(165deg,#2a2440,#1a1527)}}
+"""
+
+
+# ---------------------------------------------------------------- hooks the engine calls (scripts/book/build_book.py)
+OG_ALT = "The Long After by Shae Stovell, free to read"
+HELP_SLUG = "if-youre-not-safe-right-now"           # the Help button in the top bar
+ABOUT_SLUG = "how-to-use-this-book"                  # footer "What this book is and isn't" and every "Full notice" link
+ABOUT_LABEL = "What this book is and isn\u2019t"
+PRELOAD = ["bookserif-400-700-normal", "bookdisplay-400-normal", "bookserif-400-700-italic"]
+FAQ_SLUG = "questions-people-ask"
+TERMS_SLUG, TERMS_NAME = "a-to-z", "Post-separation abuse terms"
+PARTS_HEADING = ("the-eleven-parts", "The eleven parts")
+CONTENTS_DESC = "Every chapter of The Long After, a free guide to post-separation abuse, by part."
+KEEP = {"BOOK-MAP.md", "BOOK-MAP-v2.md"}       # notes kept in library/longafter beside the built pages
+
+
+def part_vars(part):
+    """(theme colour, the :root custom properties) for a page in this part: each part is a later hour of the night."""
+    s1, s2, acc = SKY.get(part, SKY["start"])
+    order = list(SKY)
+    dawn = round(max(0, order.index(part) - 1) / 11, 2) if part in order and part != "tools" else 0.1
+    return s1, f":root{{--s1:{s1};--s2:{s2};--acc:{acc};--dawn:{dawn}}}"
+
+
+def part_accent(pid):
+    return SKY[pid][2]
+
+
+def callnow(slug):
+    if slug != "if-youre-not-safe-right-now":
+        return ""
+    return ('<ul class="callnow" aria-label="Emergency numbers">'
+            + "".join(f'<li><a href="tel:{n}"><b>{n}</b> {w}</a></li>' for n, w in
+                      [("911", "US and Canada"), ("999", "UK"), ("000", "Australia"), ("112", "Ireland and Europe")])
+            + "</ul>")
+
+
+def where_items():
+    body = META_BODY["where-are-you-right-now"]
+    items = []
+    for sec in re.split(r"^## ", body, flags=re.M)[1:]:
+        head, _, rest = sec.partition("\n")
+        if not head.startswith("If you only have"):
+            items.append(head.strip())
+    return items
+
+
+def index_html():
+    graph = [dict(S.book_node(BOOK, [CH[s] for s in ORDER]), **{"mainEntityOfPage": URL}),
+             {"@type": "WebPage", "@id": URL, "url": URL, "name": "The Long After: Post-Separation Abuse After Leaving",
+              "description": BOOK["description"], "inLanguage": "en", "about": {"@id": URL + "#book"},
+              "dateModified": S.TODAY, "isAccessibleForFree": True, "license": S.LICENSE_URL}, S.PERSON, S.ORG]
+    wl = [f'<li><a href="{BASE}/where-are-you-right-now#{S.slugify(h, 60)}">{html.escape(h)}</a></li>' for h in where_items()]
+    where = '<ul class="where tiles">' + "".join(wl[:6]) + "</ul>" + ('<details class="more"><summary>More situations</summary><ul class="where">' + "".join(wl[6:]) + "</ul></details>" if len(wl) > 6 else "")
+    body = (f'<div class="sky" style="--s1:#120d22;--s2:#3d2448"><div class="cover">'
+            f'<img src="{BASE}/cover.webp" width="720" height="1073" alt="The Long After by Shae Stovell, book cover" fetchpriority="high">'
+            '<h1>The Long After</h1><p class="q">What happens once you\u2019ve left. A free guide to post-separation abuse, '
+            'safety, courts, children, feelings and rebuilding.</p></div></div>\n<main id="text">'
+            f'<p class="safe">Not safe right now? Call your emergency number. <a href="{BASE}/if-youre-not-safe-right-now">Where to get help today</a>. '
+            'The <b>Leave</b> button at the top clears this page instantly.</p>'
+            f'<section class="sec" aria-labelledby="w-h"><h2 id="w-h">Where are you right now?</h2>'
+            '<p class="lede">Pick the line that sounds most like today. It opens the chapters that matter most.</p>'
+            f'{where}</section>'
+            f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you\u2019d say it. Nothing you type leaves this page.</p>'
+            f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="skip" for="q">Search the book</label>'
+            '<input id="q" name="q" type="search" placeholder="he keeps texting my sister" autocomplete="off"><button type="submit">Search</button></form></section>'
+            f'<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
+            '<p class="lede">Eleven parts, from the first night to first light. Every chapter stands alone.</p>'
+            f'<ul class="where" style="margin-bottom:24px"><li><a href="{BASE}/how-to-use-this-book">How to use this book</a></li>'
+            f'<li><a href="{BASE}/if-youre-not-safe-right-now">If you\u2019re not safe right now</a></li></ul>{contents_list()}</section>'
+            f'<section class="sec" id="toolbox" aria-labelledby="t-h"><h2 id="t-h">Toolbox</h2><p class="lede">Things to print, copy or keep. Keep them somewhere private.</p>{tools_list()}</section>'
+            '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            '<p class="lede"><b>v6.1 \u00b7 8 December 2026.</b> The researchers and writers behind the terms this book uses are now credited where each term comes up, '
+            'with a list of who coined what in How to use this book. A clearer privacy note (one anonymous visit counter, no cookies, nothing saved on your device) '
+            'and an email address for corrections.</p>'
+            '<p class="lede">v6 \u00b7 23 November 2026. Every chapter rewritten to sound like a friend who has been there: shorter paragraphs, '
+            'one small step to take at the end of each chapter, replies you can copy, what to read next, and a note on where each law applies. '
+            'A new look where each part is a later hour of the night, a Just the steps view, printable sheets, a discreet mode and a Leave button always in reach.</p>'
+            '<p class="lede">v5 \u00b7 22 November 2026. Rewritten and greatly expanded: 83 chapters in eleven parts, a page for '
+            'where you are right now, a toolbox, search, sources on every page, links to the matching patterns in the Pattern Decoder, and tap-to-call help numbers.</p>'
+            '<p class="lede">v4 \u00b7 21 November 2026. Every chapter got its own page. v3 \u00b7 1 September 2026. Cover watermark updated. '
+            'v2 \u00b7 1 September 2026. First published.</p></section></main>')
+    return frame(title="The Long After: Post-Separation Abuse After Leaving", desc=BOOK["description"], url=URL,
+                 ld={"@context": "https://schema.org", "@graph": graph}, body=body, part="start", og_type="book", extra_css=COVER_CSS)
+
+
+def share_card():
+    """1200x630 share card in the book's own Dusk colours and fonts, with the author's logo and name (scripts/seo/seo_common.make_og)."""
+    n = sum(1 for c in PLAN["chapters"] if c["part"] not in ("start", "tools"))
+    card = {"slug": "longafter", "title": "The Long After", "fonts": ["bookdisplay", "bookserif"],
+            "theme": {"bg": "#1b1430", "fg": "#F4EEE6", "fg2": "#CBBFB6", "panel": "#241a3a", "glow": "#3a2346", "acc": "#e0957a",
+                      "disp": "'bookdisplay',Georgia,serif", "body": "'bookserif',Georgia,serif"}}
+    S.make_og(card, OUT, f"Free to read \u00b7 second edition \u00b7 {n} chapters", "What happens once you've left.")

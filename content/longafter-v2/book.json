@@ -168,5 +168,10 @@
         "slowtake:this-is-written-for-the-son-or-the-daughter": "if the person you are helping is an older parent"
       }
     }
+  },
+  "build": {
+    "skin": "design/longafter-v6/skin.py",
+    "engine": "scripts/book/build_book.py",
+    "content_audit": "python3 scripts/longafter-audit.py"
   }
 }

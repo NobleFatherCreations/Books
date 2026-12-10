@@ -341,12 +341,23 @@ def report(res):
 
 
 if __name__ == "__main__":
-    res = scan(BOOKS)
-    open(os.path.join(ROOT, "docs", "CREDIT-SCAN.md"), "w").write(report(res))
-    if "--json" in sys.argv:
+    # --book <slug>: scan one book and print only (the docs report is left as it is); --gate: exit 1 when a Tier A
+    # term is UNCREDITED in that book (scripts/book/pipeline.sh uses both)
+    one = sys.argv[sys.argv.index("--book") + 1] if "--book" in sys.argv else None
+    res = scan([b for b in BOOKS if b[0] == one] if one else BOOKS)
+    if one and not res:
+        raise SystemExit(f"credit-scan: no book {one!r} in BOOKS")
+    if not one:
+        open(os.path.join(ROOT, "docs", "CREDIT-SCAN.md"), "w").write(report(res))
+    if "--json" in sys.argv and not one:
         json.dump(res, open(os.path.join(ROOT, "docs", "credit-scan.json"), "w"), indent=1)
     for s, r in res.items():
         c = defaultdict(int)
         for v in r["terms"].values(): c[v["status"]] += 1
         a = [v for v in r["terms"].values() if v["tier"] == "A"]
         print("%-11s words %7d  terms %3d  credited %3d  partly %3d  elsewhere %3d  UNCREDITED %3d  | tier A not credited at use: %d" % (s, r["words"], len(r["terms"]), c["credited"], c["partly"], c["elsewhere"], c["UNCREDITED"], sum(v["status"] != "credited" for v in a)))
+    if one and "--gate" in sys.argv:
+        bad = [k.split("|")[0] for v in res.values() for k, x in v["terms"].items() if x["tier"] == "A" and x["status"] == "UNCREDITED"]
+        if bad:
+            print("credit gate FAILED: Tier A terms never credited:", ", ".join(bad)); sys.exit(1)
+        print("credit gate passed: every Tier A term is credited somewhere in the book")

@@ -353,3 +353,9 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 ## Done
 
 (Move ticked lines here with their date.)
+
+## Book Flow V4 Step 0 (10 Dec, saved to main, nothing deployed)
+
+- Done: `scripts/book/build_book.py <slug>` is the shared engine; each book supplies a skin (`design/<book>/skin.py`, named in `content/<slug>-v2/book.json` under "build"). Proven on The Long After: `bash scripts/book/build-proof.sh longafter` gives 108 files identical to the old builder.
+- Done: `bash scripts/book/pipeline.sh --book <slug> [--fast]` runs content audit, manifest, reports, build, beacon, SEO, seal menu and a credit gate (`credit-scan.py --book <slug> --gate`). Passes on The Long After.
+- Open: the browser guards (screenshots, axe, overflow, reduced motion) are stage 7 of the pipeline and are skipped where no Chromium exists; run the full pipeline on a machine with Chromium before any deploy.
