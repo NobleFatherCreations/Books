@@ -653,8 +653,15 @@
    "title": "Being told you’re the statistic",
    "minutes": 7,
    "keyword": "men are the abusers",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "told I'm the abuser because I'm a man",
+    "men are always the abusers",
+    "male domestic violence victim not believed"
+   ],
+   "decoder": [
+    "minimization",
+    "experience-erasure"
+   ],
    "heavy": false
   },
   {
@@ -664,8 +671,17 @@
    "title": "Why you stay",
    "minutes": 6,
    "keyword": "why can't I leave my abusive wife",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "why do men stay in abusive relationships",
+    "why can't I leave my abusive girlfriend",
+    "trauma bond with my wife"
+   ],
+   "decoder": [
+    "intermittent-reinforcement-push-pull",
+    "hoovering-relief-bait",
+    "trauma-bonding",
+    "sunk-cost-exploitation"
+   ],
    "heavy": false,
    "new": true
   },
@@ -676,8 +692,15 @@
    "title": "What silence has actually cost you",
    "minutes": 7,
    "keyword": "staying silent about abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "effects of emotional abuse on men",
+    "domestic abuse effects on men's health",
+    "men suffering in silence abuse"
+   ],
+   "decoder": [
+    "silence-installation",
+    "sleep-deprivation"
+   ],
    "heavy": false
   },
   {

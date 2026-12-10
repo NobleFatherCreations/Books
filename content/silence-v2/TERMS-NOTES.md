@@ -54,3 +54,18 @@ Writers append each named idea, its originator and year, with the source. These 
 - PTSD: clinical term, glossed in plain words; not credited as a coinage. Chapter: the-three-doors-that-were-closed.
 - Self-defense, duty to retreat, stand your ground, primary or predominant aggressor: legal terms, described in general terms from LII and NCSL; not coinages. Chapter: being-bigger. https://www.ncsl.org/civil-and-criminal-justice/self-defense-and-stand-your-ground
 - Decoder page names used as labels only: Institutional Betrayal, Credibility Theft, Shame Installation, Victim Blaming, Fear Installation, Behavior Control; route The Shame Spiral.
+
+## 03-iii-b
+
+- Base rate (not a coinage; statistics term): defined in plain words, home in The Weighing (/scale/most-people-most-days). Chapter: being-told-youre-the-statistic.
+- "Being told you're the statistic": the book's own phrase, defined in its own words (home being-told-youre-the-statistic); not a coinage.
+- DARVO: linked to its home (being-provoked-into-being-the-bad-one); not re-credited here.
+- Intermittent reinforcement: operant-conditioning term; credited to the reinforcement-schedule work of Charles B. Ferster and B. F. Skinner, *Schedules of Reinforcement* (Appleton-Century-Crofts, 1957), not as first use of the phrase. Chapter: why-you-stay. https://search.worldcat.org/oclc/4596140
+- Traumatic bonding / trauma bond: Donald G. Dutton and Susan L. Painter (1981), Victimology; tested in Dutton and Painter (1993), Violence and Victims 8(2):105-120. Built from studies of women; the chapter says so. Chapter: why-you-stay (home in this book; The Long After's the-trauma-bond is the sister home). https://www.ojp.gov/ncjrs/virtual-library/abstracts/emotional-attachments-abusive-relationships-test-traumatic-bonding
+- Sunk cost effect: Hal R. Arkes and Catherine Blumer, The Psychology of Sunk Cost, OBHDP 35:124-140 (1985). Credited for the research and name of the effect, not as first use of "sunk cost" (an older economics term). Chapter: why-you-stay. https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf
+- Investment model (of commitment): Caryl E. Rusbult, JESP 16:172-186 (1980); applied to abusive relationships by Rusbult and Martz (1995), PSPB, women at a shelter (the chapter says so). Chapter: why-you-stay. https://faculty.wcas.northwestern.edu/eli-finkel/documents/6_Rusbult1980_JournalOfExperimentalSocialPsychology.pdf
+- Expressive writing (not named as a term in the chapter): James W. Pennebaker's paradigm, credited via his 1997 Psychological Science review. Chapter: what-silence-has-actually-cost-you. https://www.amherst.edu/system/files/media/1253/Pennebaker%20%281997%29.pdf
+- Cost of silence: the book's own phrase, defined in its own words (home what-silence-has-actually-cost-you); not a coinage.
+- PTSD: clinical term glossed in plain words (first glossed in the-three-doors-that-were-closed); not a coinage.
+- Intimate terrorism: appears only in source titles (Hines and Douglas 2010, 2011); not used, defined or credited in the text.
+- Decoder page names used as labels only: Minimization, Experience Erasure, Intermittent Reinforcement / Push-Pull, Hoovering / Relief Bait, Trauma Bonding, Sunk Cost Exploitation, Silence Installation, Sleep Deprivation.
