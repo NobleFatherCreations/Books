@@ -506,8 +506,17 @@
    "title": "Violence you’re not allowed to name",
    "minutes": 8,
    "keyword": "wife hits me domestic violence",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "my wife hits me",
+    "girlfriend hits me",
+    "wife choked me",
+    "physical abuse by wife"
+   ],
+   "decoder": [
+    "intimidation",
+    "harm-to-pets-or-property",
+    "minimization"
+   ],
    "heavy": true
   },
   {
@@ -517,8 +526,15 @@
    "title": "If they threaten to hurt themselves",
    "minutes": 6,
    "keyword": "partner threatens suicide if I leave",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "wife threatens suicide if I leave",
+    "boyfriend threatens suicide if I leave",
+    "suicide threats as manipulation"
+   ],
+   "decoder": [
+    "emotional-blackmail-via-self-harm-threats",
+    "guilt-tripping"
+   ],
    "heavy": true,
    "new": true
   },
@@ -529,8 +545,16 @@
    "title": "Being provoked into being the bad one",
    "minutes": 8,
    "keyword": "reactive abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "DARVO",
+    "wife provokes me then plays victim",
+    "reactive abuse vs self defense"
+   ],
+   "decoder": [
+    "baiting",
+    "preemptive-accusation-complaint-weaponization",
+    "darvo"
+   ],
    "heavy": false
   },
   {
@@ -540,8 +564,16 @@
    "title": "The children as leverage",
    "minutes": 9,
    "keyword": "wife threatens to take kids",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "wife threatening to take my kids",
+    "using kids as messengers",
+    "wife says I'll never see my kids"
+   ],
+   "decoder": [
+    "children-as-leverage",
+    "loyalty-binds",
+    "triangulation"
+   ],
    "heavy": false
   },
   {

@@ -606,7 +606,7 @@ The Long After has a chapter for later, when the first days are behind you. [If 
 If it happened in the last three days, then put 1-800-656-4673 in your phone now and call to ask for the nearest place that does exams. If it was longer ago, write the date and one line about it in your log instead.
 :::
 
-Sexual violence often comes alongside other kinds; [The violence you're not allowed to name](ch:violence-youre-not-allowed-to-name) covers being hit, choked or threatened.
+Sexual violence often comes alongside other kinds; [Violence you're not allowed to name](ch:violence-youre-not-allowed-to-name) covers being hit, choked or threatened.
 
 ## Sources
 
