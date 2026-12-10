@@ -169,6 +169,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [x] 2026-12-08 Sources: 263 sources, every chapter lists its own; `longafter-sources.py` clean.
 - [ ] Browser gates for v6.1 (375/1440 screenshots, axe, perf, first-screen help line at 390 px): not run on 8 Dec because the session had no Chromium. Run `bash scripts/longafter-pipeline.sh` before deploy.
 - [ ] 2 SEO warnings (not failures): 5 "Read more" anchors on questions-people-ask; 2 keywords not in first 100 words.
+- [ ] 2026-12-10 Crisis-line name: find-help and two other pages say "988 Suicide and Crisis Lifeline"; the official name (and the wording At Will and The Silence remakes use) is "988 Suicide & Crisis Lifeline". Match it at the next Long After pass.
 - [ ] Licence: v6.1 carries CC BY-NC-ND 4.0 on all 101 pages (footer link already has rel="license"). The Dec 6 Reach, Review and Funding Plan recommends CC BY-NC-SA 4.0 so schools and OER libraries can adapt it. Owner decides before the v6.1 deploy; asked 8 Dec.
 
 ### The Silence

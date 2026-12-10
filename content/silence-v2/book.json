@@ -1,12 +1,154 @@
 {
-  "_note": "Draft, 8 Dec 2026: only what Phase 1 and Phase 2 (measure) need. Countries, shapes, concepts, voice and bridges wait on the owner's Phase 0 answers and the approved outline.",
-  "slug": "silence",
-  "title": "The Silence",
-  "source": "content/silence-v2",
-  "plan": "plan.json",
-  "countries": ["UK", "US", "IE", "CA", "AU"],
-  "shapes_allowed": ["scenario", "question", "myth", "tool"],
-  "chapter_class": {"crisis": "heavy", "legal_parts": []},
-  "gate": {"para_warn": 60, "para_fail": 90, "anchor_every": 350, "grade_max": {"crisis": 8, "default": 9, "legal": 11}},
-  "concepts": {}
+ "_note": "Remake config, 10 Dec 2026: intake decisions SI1-SI7 in docs/REMAKES-DECISION-LOG.md; outline in EXPANSION-OUTLINE.md.",
+ "slug": "silence",
+ "title": "The Silence",
+ "source": "content/silence-v2",
+ "plan": "plan.json",
+ "countries": [
+  "US"
+ ],
+ "shapes_allowed": [
+  "scenario",
+  "question",
+  "myth",
+  "tool"
+ ],
+ "chapter_class": {
+  "crisis": "heavy",
+  "legal_parts": []
+ },
+ "gate": {
+  "para_warn": 60,
+  "para_fail": 90,
+  "anchor_every": 350,
+  "grade_max": {
+   "crisis": 8,
+   "default": 9,
+   "legal": 11
+  }
+ },
+ "concepts": {},
+ "remake": {
+  "scene_line": "*Not a real person. A real pattern.*",
+  "safety_slug": "if-youre-not-safe-right-now",
+  "grade_max": {
+   "default": 9,
+   "start": 8,
+   "iv": 10,
+   "v": 11,
+   "vii": 10,
+   "back": 10
+  },
+  "last_slug": "what-you-can-still-have",
+  "exempt": {
+   "where-are-you-right-now": [
+    "sort",
+    "sources"
+   ],
+   "if-youre-not-safe-right-now": [
+    "sort"
+   ],
+   "how-to-use-this-book": [
+    "sort",
+    "sources"
+   ],
+   "outside-the-us": [
+    "sort"
+   ],
+   "what-this-book-might-have-wrong": [
+    "sort"
+   ],
+   "terms-and-who-coined-them": [
+    "summary",
+    "try",
+    "sort",
+    "handoff"
+   ]
+  },
+  "repeat_ok": [
+   "not a real person. a real pattern",
+   "if you're in danger right now",
+   "if you're in danger right now, call 911",
+   "the national domestic violence hotline serves men too: call 1-800-799-7233 or text start to 88788",
+   "if you're thinking about not being here, call or text 988 (the 988 suicide & crisis lifeline)",
+   "veterans and service members can call 988 and press 1, or text 838255",
+   "rainn's national sexual assault hotline: 1-800-656-4673",
+   "this is general information, not legal advice"
+  ],
+  "legal_regex": "\\b(illegal|unlawful|against the law|the law (says|allows|requires|lets|protects)|legally|statutes?|entitled to|your rights?|protective orders?|restraining orders?|orders? of protection|no-contact orders?|ex parte|mandatory arrest|(primary|predominant) aggressor|custody (law|order|rules?)|best interests? of the child|child support|felony|misdemeanor|self-defen[cs]e|(one|all|two)-party consent|wiretap|VAWA|U visa|T visa|self-petition|(can|can't|cannot|may not|must) (legally )?(arrest|record|evict|deport|take the (kids|children)))\\b",
+  "place_regex": "\\b(federal|state|states|State|States|statewide|US|U\\.S\\.|United States|nationwide|American|Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming|DC|VAWA|USCIS|Title IX|UCCJEA|ADA|HIPAA|tribal|where you live|city|county|UK|England|Scotland|Wales|Ireland|Canada|Australia)\\b|ch:the-legal-picture-honestly",
+  "flags": [
+   {
+    "re": "\\b(more|less|worse|better)\\s+than\\s+(women|she|wives|mothers)\\b",
+    "label": "AUDIT 6 comparative suffering",
+    "except": [
+     "why-this-sits-beside-the-book-for-women-not-instead-of-it"
+    ]
+   },
+   {
+    "re": "\\bwomen\\s+(?:get|receive|have|are given)\\b[^.]{0,60}\\b(?:and|but|while)\\b[^.]{0,60}\\bmen\\b",
+    "label": "AUDIT 6 zero-sum services framing",
+    "except": [
+     "why-this-sits-beside-the-book-for-women-not-instead-of-it"
+    ]
+   },
+   {
+    "re": "\\b(at the expense of|instead of|taken from|diverted from)\\s+(?:services for )?women\\b",
+    "label": "AUDIT 6 explicit zero-sum",
+    "except": [
+     "why-this-sits-beside-the-book-for-women-not-instead-of-it"
+    ]
+   },
+   {
+    "re": "\\b(?:nobody|no one) cares (?:about )?(?:when )?(?:a )?m(?:e|a)n\\b",
+    "label": "AUDIT 6 grievance rhetoric",
+    "except": [
+     "why-this-sits-beside-the-book-for-women-not-instead-of-it"
+    ]
+   },
+   {
+    "re": "\\bfeminis(?:m|ts?)\\b",
+    "label": "AUDIT 6 names the movement rather than the problem",
+    "except": [
+     "why-this-sits-beside-the-book-for-women-not-instead-of-it"
+    ]
+   },
+   {
+    "re": "\\bdouble standard\\b",
+    "label": "AUDIT 6 grievance framing",
+    "except": [
+     "why-this-sits-beside-the-book-for-women-not-instead-of-it"
+    ]
+   },
+   {
+    "re": "\\b(all|most) women\\b|\\bwomen (are|always|never|just) ",
+    "label": "manosphere test: a claim about women as a group",
+    "except": [
+     "why-this-sits-beside-the-book-for-women-not-instead-of-it",
+     "the-numbers-honestly",
+     "the-honest-complication",
+     "the-manosphere-will-offer-to-help"
+    ],
+    "level": "warn"
+   },
+   {
+    "re": "\\b(red ?pill|black ?pill|hypergam\\w*|awalt|alpha male|beta male|high-value man|misandr\\w*)\\b",
+    "label": "manosphere test: its vocabulary used outside the chapter about it",
+    "except": [
+     "the-manosphere-will-offer-to-help"
+    ],
+    "level": "warn"
+   },
+   {
+    "re": "\\bfalse (allegations|accusations|reports) are (common|rampant|everywhere|an epidemic)\\b",
+    "label": "unsupported prevalence claim",
+    "except": []
+   },
+   {
+    "re": "\\bwomen (lie|make (it|things) up)\\b",
+    "label": "manosphere test: women as liars",
+    "except": []
+   }
+  ]
+ }
 }

@@ -1,426 +1,520 @@
 {
  "parts": [
   {
+   "id": "start",
+   "title": "Start here",
+   "blurb": "Find your situation, get safe if you need to, and see how this book works.",
+   "chapters": [
+    "where-are-you-right-now",
+    "if-youre-not-safe-right-now",
+    "how-to-use-this-book",
+    "outside-the-us"
+   ]
+  },
+  {
    "id": "i",
    "title": "Why nobody asked",
-   "blurb": "The gap, stated once. And the two things most likely to derail you before chapter seven — being recruited, or being told this doesn’t count.",
+   "blurb": "Why men's abuse goes unasked about, where this book stands, and the honest numbers.",
    "chapters": [
     "nobody-asked-and-you-noticed",
-    "the-numbers-honestly",
     "why-this-sits-beside-the-book-for-women-not-instead-of-it",
-    "the-three-doors-that-were-closed",
+    "the-numbers-honestly",
     "what-youll-be-accused-of-for-reading-this",
     "the-manosphere-will-offer-to-help"
    ]
   },
   {
    "id": "ii",
-   "title": "What it looks like when it’s you",
-   "blurb": "The same injury the rest of this library describes, arriving in a body nobody expects to be carrying it.",
+   "title": "What it looks like",
+   "blurb": "What coercion and abuse look like when they're aimed at you: every form, named plainly.",
    "chapters": [
+    "is-this-abuse",
+    "coercive-control-named",
+    "being-cut-down",
     "the-fog",
     "being-managed",
+    "your-phone-your-location-your-accounts",
     "money",
     "your-friends-one-at-a-time",
     "sex-as-currency",
-    "the-children-as-leverage",
+    "when-it-was-sexual-assault",
+    "violence-youre-not-allowed-to-name",
+    "if-they-threaten-to-hurt-themselves",
     "being-provoked-into-being-the-bad-one",
-    "the-thing-you-cant-say-without-sounding-like-a-monster"
+    "the-children-as-leverage"
    ]
   },
   {
    "id": "iii",
-   "title": "The machinery",
-   "blurb": "Reversal, threats, violence, and the specific gauntlet a man walks through the systems that are supposed to help.",
+   "title": "Why you haven't said anything",
+   "blurb": "Shame, disbelief, size, the statistics and the good weeks: why men stay quiet, and why it isn't weakness.",
    "chapters": [
-    "the-reversal",
-    "threats-about-the-children",
-    "the-police-call",
-    "violence-youre-not-allowed-to-name",
-    "your-job-and-your-reputation",
-    "immigration-visas-and-status",
-    "your-own-family-taking-her-side",
-    "systems-abuse"
-   ]
-  },
-  {
-   "id": "iv",
-   "title": "Why you haven’t said anything",
-   "blurb": "Shame, size, and disbelief — and what each one is actually made of, specifically, for you.",
-   "chapters": [
+    "the-three-doors-that-were-closed",
     "shame-specifically",
     "i-could-have-stopped-it",
-    "the-friend-who-laughed",
-    "the-service-that-turned-you-away",
     "being-bigger",
     "being-told-youre-the-statistic",
+    "why-you-stay",
     "what-silence-has-actually-cost-you"
    ]
   },
   {
-   "id": "v",
-   "title": "What is actually available",
-   "blurb": "Real help exists. Here is how to find it, document for it, and use it — and one chapter to hand to a friend.",
+   "id": "iv",
+   "title": "Help and safety",
+   "blurb": "What help actually exists in the US, how to use it as a man, and a safety plan.",
    "chapters": [
     "what-help-exists",
+    "the-service-that-turned-you-away",
+    "shelters-for-men",
+    "talking-to-a-doctor-or-therapist",
+    "your-safety-plan",
     "what-to-document-starting-today",
+    "money-and-housing"
+   ]
+  },
+  {
+   "id": "v",
+   "title": "Police, courts and the law",
+   "blurb": "Police, arrest, protective orders, false allegations and custody: the US legal picture, state by state.",
+   "chapters": [
     "the-legal-picture-honestly",
-    "money-and-housing",
-    "if-there-are-children",
-    "telling-one-person",
-    "what-a-good-friend-does"
+    "the-police-call",
+    "the-reversal",
+    "if-you-were-the-one-arrested",
+    "protective-orders-for-men",
+    "if-a-protective-order-is-filed-against-you",
+    "false-allegations-honestly",
+    "systems-abuse",
+    "threats-about-the-children",
+    "finding-a-lawyer-with-no-money"
    ]
   },
   {
    "id": "vi",
+   "title": "The people around you",
+   "blurb": "Telling one person, the friend who laughed, family, work, and how to help a man you're worried about.",
+   "chapters": [
+    "telling-one-person",
+    "the-thing-you-cant-say-without-sounding-like-a-monster",
+    "the-friend-who-laughed",
+    "your-own-family-taking-her-side",
+    "your-job-and-your-reputation",
+    "what-a-good-friend-does"
+   ]
+  },
+  {
+   "id": "vii",
+   "title": "Men the usual picture leaves out",
+   "blurb": "Men with male partners, trans men, older and disabled men, service members, immigrants and teenagers.",
+   "chapters": [
+    "if-your-partner-is-a-man",
+    "trans-men",
+    "older-men",
+    "disabled-men",
+    "military-and-veterans",
+    "immigration-visas-and-status",
+    "teen-boys-and-young-men"
+   ]
+  },
+  {
+   "id": "viii",
    "title": "The mirror",
-   "blurb": "The Weighing’s standard, applied without softening, because this book cannot become a shield for the wrong reader.",
+   "blurb": "The honest look in the mirror, both ways, and what this book might have wrong.",
    "chapters": [
     "am-i-the-one-doing-it",
     "when-both-people-are-doing-it",
+    "when-you-hit-back",
     "the-honest-complication",
     "if-you-have-done-both"
    ]
   },
   {
-   "id": "vii",
-   "title": "Out and after",
-   "blurb": "Leaving, the first six months, and what comes after — landing on the thing most of you actually came for.",
+   "id": "ix",
+   "title": "Leaving and the children",
+   "blurb": "Leaving, custody as a father, co-parenting, and keeping the children out of the middle.",
    "chapters": [
     "leaving",
     "the-first-six-months",
-    "the-friends-you-lost",
+    "when-leaving-doesnt-end-it",
+    "if-there-are-children",
+    "custody-as-a-father",
+    "co-parenting-with-someone-who-abused-you",
+    "parental-alienation-honestly",
+    "being-a-father-from-here"
+   ]
+  },
+  {
+   "id": "x",
+   "title": "After",
+   "blurb": "Anger, drinking, sleep, trust and dating again: getting your life back.",
+   "chapters": [
+    "anger-where-to-put-it",
+    "drinking-numbing-and-the-3am-thoughts",
     "your-body-afterwards",
-    "being-a-father-from-here",
+    "the-friends-you-lost",
+    "dating-again",
     "what-you-can-still-have"
+   ]
+  },
+  {
+   "id": "back",
+   "title": "Back of the book",
+   "blurb": "The terms this book uses and who coined them.",
+   "chapters": [
+    "what-this-book-might-have-wrong",
+    "terms-and-who-coined-them"
    ]
   }
  ],
  "chapters": [
   {
-   "slug": "nobody-asked-and-you-noticed",
-   "part": "i",
+   "slug": "where-are-you-right-now",
+   "part": "start",
    "n": 1,
-   "title": "Nobody asked, and you noticed",
+   "title": "Where are you right now?",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "abused man where to start",
    "keywords2": [],
-   "decoder": [
-    "isolation",
-    "hoovering-relief-bait",
-    "legal-administrative-threats"
-   ],
-   "heavy": false
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
-   "slug": "the-numbers-honestly",
-   "part": "i",
+   "slug": "if-youre-not-safe-right-now",
+   "part": "start",
    "n": 2,
-   "title": "The numbers, honestly",
-   "minutes": 8,
-   "keyword": "",
+   "title": "If you're not safe right now",
+   "minutes": 6,
+   "keyword": "wife is violent what to do",
    "keywords2": [],
-   "decoder": [
-    "minimization",
-    "behavior-control"
-   ],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "how-to-use-this-book",
+   "part": "start",
+   "n": 3,
+   "title": "How to use this book",
+   "minutes": 6,
+   "keyword": "help for abused men",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "outside-the-us",
+   "part": "start",
+   "n": 4,
+   "title": "Outside the US",
+   "minutes": 6,
+   "keyword": "domestic abuse help for men outside the US",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "nobody-asked-and-you-noticed",
+   "part": "i",
+   "n": 5,
+   "title": "Nobody asked, and you noticed",
+   "minutes": 6,
+   "keyword": "no help for abused men",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "why-this-sits-beside-the-book-for-women-not-instead-of-it",
    "part": "i",
-   "n": 3,
+   "n": 6,
    "title": "Why this sits beside the book for women, not instead of it",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "helping male victims women's services",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-numbers-honestly",
+   "part": "i",
+   "n": 7,
+   "title": "The numbers, honestly",
+   "minutes": 8,
+   "keyword": "how many men are victims of domestic violence",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-youll-be-accused-of-for-reading-this",
+   "part": "i",
+   "n": 8,
+   "title": "What you’ll be accused of for reading this",
+   "minutes": 6,
+   "keyword": "male victims men's rights",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-manosphere-will-offer-to-help",
+   "part": "i",
+   "n": 9,
+   "title": "The manosphere will offer to help",
+   "minutes": 9,
+   "keyword": "men's rights groups abused men",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "is-this-abuse",
+   "part": "ii",
+   "n": 10,
+   "title": "Is this abuse, or a bad relationship?",
+   "minutes": 6,
+   "keyword": "am I in an abusive relationship man",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "coercive-control-named",
+   "part": "ii",
+   "n": 11,
+   "title": "Coercive control, named",
+   "minutes": 6,
+   "keyword": "coercive control men",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "being-cut-down",
+   "part": "ii",
+   "n": 12,
+   "title": "Being cut down",
+   "minutes": 6,
+   "keyword": "emotionally abusive wife",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-fog",
+   "part": "ii",
+   "n": 13,
+   "title": "The fog",
+   "minutes": 8,
+   "keyword": "wife gaslighting me",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "being-managed",
+   "part": "ii",
+   "n": 14,
+   "title": "Being managed",
+   "minutes": 8,
+   "keyword": "controlling wife",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "your-phone-your-location-your-accounts",
+   "part": "ii",
+   "n": 15,
+   "title": "Your phone, your location, your accounts",
+   "minutes": 6,
+   "keyword": "wife tracking my phone",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "money",
+   "part": "ii",
+   "n": 16,
+   "title": "Money",
+   "minutes": 8,
+   "keyword": "wife controls all the money",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "your-friends-one-at-a-time",
+   "part": "ii",
+   "n": 17,
+   "title": "Your friends, one at a time",
+   "minutes": 7,
+   "keyword": "wife isolating me from friends",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "sex-as-currency",
+   "part": "ii",
+   "n": 18,
+   "title": "Sex as currency",
+   "minutes": 8,
+   "keyword": "wife uses sex to control me",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true
+  },
+  {
+   "slug": "when-it-was-sexual-assault",
+   "part": "ii",
+   "n": 19,
+   "title": "When it was sexual assault",
+   "minutes": 6,
+   "keyword": "can a man be raped by a woman",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "violence-youre-not-allowed-to-name",
+   "part": "ii",
+   "n": 20,
+   "title": "Violence you’re not allowed to name",
+   "minutes": 8,
+   "keyword": "wife hits me domestic violence",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true
+  },
+  {
+   "slug": "if-they-threaten-to-hurt-themselves",
+   "part": "ii",
+   "n": 21,
+   "title": "If they threaten to hurt themselves",
+   "minutes": 6,
+   "keyword": "partner threatens suicide if I leave",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "being-provoked-into-being-the-bad-one",
+   "part": "ii",
+   "n": 22,
+   "title": "Being provoked into being the bad one",
+   "minutes": 8,
+   "keyword": "reactive abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-children-as-leverage",
+   "part": "ii",
+   "n": 23,
+   "title": "The children as leverage",
+   "minutes": 9,
+   "keyword": "wife threatens to take kids",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-three-doors-that-were-closed",
-   "part": "i",
-   "n": 4,
+   "part": "iii",
+   "n": 24,
    "title": "The three doors that were closed",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "legal-administrative-threats"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "what-youll-be-accused-of-for-reading-this",
-   "part": "i",
-   "n": 5,
-   "title": "What you’ll be accused of for reading this",
-   "minutes": 6,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "minimization"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-manosphere-will-offer-to-help",
-   "part": "i",
-   "n": 6,
-   "title": "The manosphere will offer to help",
-   "minutes": 9,
-   "keyword": "",
+   "keyword": "abused men not believed",
    "keywords2": [],
    "decoder": [],
-   "heavy": false
-  },
-  {
-   "slug": "the-fog",
-   "part": "ii",
-   "n": 7,
-   "title": "The fog",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "non-apology-apologies",
-    "gaslighting"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "being-managed",
-   "part": "ii",
-   "n": 8,
-   "title": "Being managed",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "intimidation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "money",
-   "part": "ii",
-   "n": 9,
-   "title": "Money",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "financial-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "your-friends-one-at-a-time",
-   "part": "ii",
-   "n": 10,
-   "title": "Your friends, one at a time",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "sex-as-currency",
-   "part": "ii",
-   "n": 11,
-   "title": "Sex as currency",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "intimidation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-children-as-leverage",
-   "part": "ii",
-   "n": 12,
-   "title": "The children as leverage",
-   "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "children-as-leverage",
-    "intimidation",
-    "legal-abuse"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "being-provoked-into-being-the-bad-one",
-   "part": "ii",
-   "n": 13,
-   "title": "Being provoked into being the bad one",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation",
-    "gaslighting"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-thing-you-cant-say-without-sounding-like-a-monster",
-   "part": "ii",
-   "n": 14,
-   "title": "The thing you can’t say without sounding like a monster",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "legal-abuse"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-reversal",
-   "part": "iii",
-   "n": 15,
-   "title": "The reversal",
-   "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "legal-administrative-threats",
-    "legal-abuse"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "threats-about-the-children",
-   "part": "iii",
-   "n": 16,
-   "title": "Threats about the children",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "intimidation",
-    "legal-abuse"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "the-police-call",
-   "part": "iii",
-   "n": 17,
-   "title": "The police call",
-   "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "legal-administrative-threats",
-    "legal-abuse",
-    "behavior-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "violence-youre-not-allowed-to-name",
-   "part": "iii",
-   "n": 18,
-   "title": "Violence you’re not allowed to name",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
-   "heavy": false
-  },
-  {
-   "slug": "your-job-and-your-reputation",
-   "part": "iii",
-   "n": 19,
-   "title": "Your job and your reputation",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "smear-campaigns",
-    "legal-abuse"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "immigration-visas-and-status",
-   "part": "iii",
-   "n": 20,
-   "title": "Immigration, visas, and status",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "intimidation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "your-own-family-taking-her-side",
-   "part": "iii",
-   "n": 21,
-   "title": "Your own family, taking her side",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "hoovering-relief-bait",
-    "minimization"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "systems-abuse",
-   "part": "iii",
-   "n": 22,
-   "title": "Systems abuse",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "administrative-escalation",
-    "legal-abuse",
-    "legal-administrative-threats"
-   ],
    "heavy": false
   },
   {
    "slug": "shame-specifically",
-   "part": "iv",
-   "n": 23,
+   "part": "iii",
+   "n": 25,
    "title": "Shame, specifically",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "ashamed my wife hits me",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "i-could-have-stopped-it",
-   "part": "iv",
-   "n": 24,
+   "part": "iii",
+   "n": 26,
    "title": "“I could have stopped it”",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "why didn't I stop her",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
-   "slug": "the-friend-who-laughed",
-   "part": "iv",
-   "n": 25,
-   "title": "The friend who laughed",
+   "slug": "being-bigger",
+   "part": "iii",
+   "n": 27,
+   "title": "Being bigger",
+   "minutes": 6,
+   "keyword": "can a woman abuse a bigger man",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "being-told-youre-the-statistic",
+   "part": "iii",
+   "n": 28,
+   "title": "Being told you’re the statistic",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "men are the abusers",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "why-you-stay",
+   "part": "iii",
+   "n": 29,
+   "title": "Why you stay",
+   "minutes": 6,
+   "keyword": "why can't I leave my abusive wife",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "what-silence-has-actually-cost-you",
+   "part": "iii",
+   "n": 30,
+   "title": "What silence has actually cost you",
+   "minutes": 7,
+   "keyword": "staying silent about abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-help-exists",
+   "part": "iv",
+   "n": 31,
+   "title": "What help exists",
+   "minutes": 8,
+   "keyword": "help for male domestic violence victims",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -428,277 +522,576 @@
   {
    "slug": "the-service-that-turned-you-away",
    "part": "iv",
-   "n": 26,
-   "title": "The service that turned you away",
+   "n": 32,
+   "title": "Calling a hotline as a man",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "non-apology-apologies"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "being-bigger",
-   "part": "iv",
-   "n": 27,
-   "title": "Being bigger",
-   "minutes": 6,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation",
-    "behavior-control"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "being-told-youre-the-statistic",
-   "part": "iv",
-   "n": 28,
-   "title": "Being told you’re the statistic",
-   "minutes": 7,
-   "keyword": "",
+   "keyword": "domestic violence hotline for men",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
-   "slug": "what-silence-has-actually-cost-you",
+   "slug": "shelters-for-men",
    "part": "iv",
-   "n": 29,
-   "title": "What silence has actually cost you",
-   "minutes": 7,
-   "keyword": "",
+   "n": 33,
+   "title": "Shelters for men, and their real limits",
+   "minutes": 6,
+   "keyword": "domestic violence shelters for men",
    "keywords2": [],
-   "decoder": [
-    "sleep-deprivation"
-   ],
-   "heavy": false
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
-   "slug": "what-help-exists",
-   "part": "v",
-   "n": 30,
-   "title": "What help exists",
-   "minutes": 8,
-   "keyword": "",
+   "slug": "talking-to-a-doctor-or-therapist",
+   "part": "iv",
+   "n": 34,
+   "title": "Talking to a doctor or a therapist",
+   "minutes": 6,
+   "keyword": "tell my doctor about domestic abuse",
    "keywords2": [],
-   "decoder": [
-    "legal-abuse",
-    "legal-administrative-threats"
-   ],
-   "heavy": false
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "your-safety-plan",
+   "part": "iv",
+   "n": 35,
+   "title": "Your safety plan",
+   "minutes": 6,
+   "keyword": "safety plan for men",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
   },
   {
    "slug": "what-to-document-starting-today",
-   "part": "v",
-   "n": 31,
+   "part": "iv",
+   "n": 36,
    "title": "What to document, starting today",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "how to document domestic abuse",
    "keywords2": [],
-   "decoder": [
-    "monitoring-surveillance",
-    "gaslighting"
-   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "money-and-housing",
+   "part": "iv",
+   "n": 37,
+   "title": "Money and housing",
+   "minutes": 8,
+   "keyword": "where to go leaving an abusive wife",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-legal-picture-honestly",
    "part": "v",
-   "n": 32,
+   "n": 38,
    "title": "The legal picture, honestly",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "male domestic violence victim rights",
    "keywords2": [],
-   "decoder": [
-    "legal-abuse",
-    "legal-administrative-threats",
-    "behavior-control"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
-   "slug": "money-and-housing",
+   "slug": "the-police-call",
    "part": "v",
-   "n": 33,
-   "title": "Money and housing",
-   "minutes": 8,
-   "keyword": "",
+   "n": 39,
+   "title": "The police call",
+   "minutes": 9,
+   "keyword": "call the police on my wife",
    "keywords2": [],
-   "decoder": [
-    "administrative-escalation",
-    "sleep-deprivation"
-   ],
+   "decoder": [],
+   "heavy": true
+  },
+  {
+   "slug": "the-reversal",
+   "part": "v",
+   "n": 40,
+   "title": "If you call and end up investigated",
+   "minutes": 9,
+   "keyword": "arrested after calling police domestic violence",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true
+  },
+  {
+   "slug": "if-you-were-the-one-arrested",
+   "part": "v",
+   "n": 41,
+   "title": "If you were the one arrested",
+   "minutes": 6,
+   "keyword": "arrested for domestic violence what happens next",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "protective-orders-for-men",
+   "part": "v",
+   "n": 42,
+   "title": "Protective orders for men",
+   "minutes": 6,
+   "keyword": "can a man get a restraining order against his wife",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "if-a-protective-order-is-filed-against-you",
+   "part": "v",
+   "n": 43,
+   "title": "If a protective order is filed against you",
+   "minutes": 6,
+   "keyword": "served with a restraining order",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "false-allegations-honestly",
+   "part": "v",
+   "n": 44,
+   "title": "False allegations, honestly",
+   "minutes": 6,
+   "keyword": "false domestic violence allegations",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "systems-abuse",
+   "part": "v",
+   "n": 45,
+   "title": "Systems abuse",
+   "minutes": 8,
+   "keyword": "ex keeps taking me to court",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
-   "slug": "if-there-are-children",
+   "slug": "threats-about-the-children",
    "part": "v",
-   "n": 34,
-   "title": "If there are children",
+   "n": 46,
+   "title": "Threats about the children",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "wife taking kids out of state",
    "keywords2": [],
-   "decoder": [
-    "legal-abuse",
-    "gaslighting"
-   ],
+   "decoder": [],
    "heavy": false
+  },
+  {
+   "slug": "finding-a-lawyer-with-no-money",
+   "part": "v",
+   "n": 47,
+   "title": "Finding a lawyer with no money",
+   "minutes": 6,
+   "keyword": "free domestic violence lawyer",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "telling-one-person",
-   "part": "v",
-   "n": 35,
+   "part": "vi",
+   "n": 48,
    "title": "Telling one person",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "how to tell someone I'm being abused",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-thing-you-cant-say-without-sounding-like-a-monster",
+   "part": "vi",
+   "n": 49,
+   "title": "The thing you can’t say without sounding like a monster",
+   "minutes": 8,
+   "keyword": "how to say my wife hits me",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-friend-who-laughed",
+   "part": "vi",
+   "n": 50,
+   "title": "The friend who laughed",
+   "minutes": 7,
+   "keyword": "friend laughed at me abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "your-own-family-taking-her-side",
+   "part": "vi",
+   "n": 51,
+   "title": "When your own family takes your partner's side",
+   "minutes": 7,
+   "keyword": "family takes abusive wife's side",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "your-job-and-your-reputation",
+   "part": "vi",
+   "n": 52,
+   "title": "Your job and your reputation",
+   "minutes": 7,
+   "keyword": "domestic violence and my job",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "what-a-good-friend-does",
-   "part": "v",
-   "n": 36,
+   "part": "vi",
+   "n": 53,
    "title": "What a good friend does",
    "minutes": 5,
-   "keyword": "",
+   "keyword": "help a man in an abusive relationship",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
+   "slug": "if-your-partner-is-a-man",
+   "part": "vii",
+   "n": 54,
+   "title": "If your partner is a man",
+   "minutes": 6,
+   "keyword": "abusive boyfriend gay men",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "trans-men",
+   "part": "vii",
+   "n": 55,
+   "title": "If you're a trans man",
+   "minutes": 6,
+   "keyword": "trans man abusive partner",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "older-men",
+   "part": "vii",
+   "n": 56,
+   "title": "Older men, long marriages",
+   "minutes": 6,
+   "keyword": "abusive wife older man",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "disabled-men",
+   "part": "vii",
+   "n": 57,
+   "title": "When your partner is also your carer",
+   "minutes": 6,
+   "keyword": "caregiver partner abuse disabled man",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "military-and-veterans",
+   "part": "vii",
+   "n": 58,
+   "title": "Military men and veterans",
+   "minutes": 6,
+   "keyword": "military domestic abuse male victim",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "immigration-visas-and-status",
+   "part": "vii",
+   "n": 59,
+   "title": "Immigration, visas, and status",
+   "minutes": 8,
+   "keyword": "wife threatens immigration",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "teen-boys-and-young-men",
+   "part": "vii",
+   "n": 60,
+   "title": "Teen boys and young men",
+   "minutes": 6,
+   "keyword": "abusive girlfriend teen boy",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "am-i-the-one-doing-it",
-   "part": "vi",
-   "n": 37,
+   "part": "viii",
+   "n": 61,
    "title": "Am I the one doing it?",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "am I the abuser",
    "keywords2": [],
-   "decoder": [
-    "intimidation",
-    "gaslighting",
-    "behavior-control"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "when-both-people-are-doing-it",
-   "part": "vi",
-   "n": 38,
+   "part": "viii",
+   "n": 62,
    "title": "When both people are doing it",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "mutual abuse",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
+   "slug": "when-you-hit-back",
+   "part": "viii",
+   "n": 63,
+   "title": "When you hit back",
+   "minutes": 6,
+   "keyword": "hit my wife back self-defense",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
    "slug": "the-honest-complication",
-   "part": "vi",
-   "n": 39,
+   "part": "viii",
+   "n": 64,
    "title": "The honest complication",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "do women abuse men as much",
    "keywords2": [],
-   "decoder": [
-    "behavior-control"
-   ],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "if-you-have-done-both",
-   "part": "vi",
-   "n": 40,
+   "part": "viii",
+   "n": 65,
    "title": "If you have done both",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "abusive and being abused",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
    "slug": "leaving",
-   "part": "vii",
-   "n": 41,
+   "part": "ix",
+   "n": 66,
    "title": "Leaving",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "how to leave an abusive wife",
    "keywords2": [],
-   "decoder": [
-    "administrative-escalation",
-    "legal-abuse",
-    "i-know-best-paternalism-velvet-glove-control"
-   ],
-   "heavy": false
+   "decoder": [],
+   "heavy": true
   },
   {
    "slug": "the-first-six-months",
-   "part": "vii",
-   "n": 42,
+   "part": "ix",
+   "n": 67,
    "title": "The first six months",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "missing abusive ex",
    "keywords2": [],
-   "decoder": [
-    "legal-abuse",
-    "administrative-escalation"
-   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "when-leaving-doesnt-end-it",
+   "part": "ix",
+   "n": 68,
+   "title": "When leaving doesn't end it",
+   "minutes": 6,
+   "keyword": "ex won't stop harassing me",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "if-there-are-children",
+   "part": "ix",
+   "n": 69,
+   "title": "If there are children",
+   "minutes": 8,
+   "keyword": "leaving an abusive wife with kids",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "custody-as-a-father",
+   "part": "ix",
+   "n": 70,
+   "title": "Custody as a father",
+   "minutes": 6,
+   "keyword": "custody from an abusive mother",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "co-parenting-with-someone-who-abused-you",
+   "part": "ix",
+   "n": 71,
+   "title": "Co-parenting with someone who abused you",
+   "minutes": 6,
+   "keyword": "co-parenting with an abusive ex",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "parental-alienation-honestly",
+   "part": "ix",
+   "n": 72,
+   "title": "Parental alienation, honestly",
+   "minutes": 6,
+   "keyword": "ex turning kids against me",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "being-a-father-from-here",
+   "part": "ix",
+   "n": 73,
+   "title": "Being a father from here",
+   "minutes": 8,
+   "keyword": "helping kids after domestic abuse",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "anger-where-to-put-it",
+   "part": "x",
+   "n": 74,
+   "title": "Anger: where to put it",
+   "minutes": 6,
+   "keyword": "angry at abusive ex",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "drinking-numbing-and-the-3am-thoughts",
+   "part": "x",
+   "n": 75,
+   "title": "Drinking, numbing and the 3am thoughts",
+   "minutes": 6,
+   "keyword": "drinking after abusive relationship",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "your-body-afterwards",
+   "part": "x",
+   "n": 76,
+   "title": "Your body afterwards",
+   "minutes": 7,
+   "keyword": "always on edge after abuse",
+   "keywords2": [],
+   "decoder": [],
    "heavy": false
   },
   {
    "slug": "the-friends-you-lost",
-   "part": "vii",
-   "n": 43,
+   "part": "x",
+   "n": 77,
    "title": "The friends you lost",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "isolation",
-    "hoovering-relief-bait"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "your-body-afterwards",
-   "part": "vii",
-   "n": 44,
-   "title": "Your body afterwards",
-   "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "intimidation",
-    "sleep-deprivation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "being-a-father-from-here",
-   "part": "vii",
-   "n": 45,
-   "title": "Being a father from here",
-   "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [
-    "administrative-escalation"
-   ],
-   "heavy": false
-  },
-  {
-   "slug": "what-you-can-still-have",
-   "part": "vii",
-   "n": 46,
-   "title": "What you can still have",
-   "minutes": 7,
-   "keyword": "",
+   "keyword": "making friends after an abusive relationship",
    "keywords2": [],
    "decoder": [],
    "heavy": false
+  },
+  {
+   "slug": "dating-again",
+   "part": "x",
+   "n": 78,
+   "title": "Dating again",
+   "minutes": 6,
+   "keyword": "dating after an abusive marriage",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "what-you-can-still-have",
+   "part": "x",
+   "n": 79,
+   "title": "What you can still have",
+   "minutes": 7,
+   "keyword": "life after an abusive relationship",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-this-book-might-have-wrong",
+   "part": "back",
+   "n": 80,
+   "title": "What this book might have wrong",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "terms-and-who-coined-them",
+   "part": "back",
+   "n": 81,
+   "title": "Terms and who coined them",
+   "minutes": 6,
+   "keyword": "domestic abuse terms",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   }
  ]
 }

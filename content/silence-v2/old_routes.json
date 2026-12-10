@@ -47,6 +47,9 @@
   "45": "being-a-father-from-here",
   "46": "what-you-can-still-have"
  },
- "card": "field-card",
- "limits": "limits"
+ "routes": {
+  "card": "your-safety-plan",
+  "limits": "what-this-book-might-have-wrong"
+ },
+ "_note": "v4 hash routes #/card (the field card, now the safety plan's printable sheet) and #/limits; restructured 10 Dec 2026 for build_book.py"
 }

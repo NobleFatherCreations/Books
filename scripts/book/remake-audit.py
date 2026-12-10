@@ -144,6 +144,12 @@ def check(slug, meta, body, plan, cfg, slugs, last_slug):
         m = re.search(b, low)
         if m:
             F.append(f"stock phrase: '{m.group(0)}'")
+    for rule in cfg.get("flags", []):   # book-specific phrasing the book was written to avoid (book.json remake.flags)
+        if slug in rule.get("except", []):
+            continue
+        m = re.search(rule["re"], plain(mb), re.I)
+        if m:   # "level": "warn" flags it for review without failing the chapter
+            (W if rule.get("level") == "warn" else F).append(f"{rule['label']}: '{m.group(0)}'")
     nw = max(1, len(words(mb)))
     dashes = mb.count("—") + mb.count(" – ")
     if dashes * 1000 / nw > 3:
