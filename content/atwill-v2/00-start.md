@@ -464,7 +464,7 @@ The middle part often links to the **Pattern Decoder**, this library's reference
 
 Near the end of most chapters, a few **check-yourself cards** ask a question and hide the answer until you tap. Try to answer first. Psychologists Henry Roediger and Jeffrey Karpicke found in 2006 that recalling something helps you keep it better than reading it again.
 
-Then comes **one small step**, written as an if-then plan: "If this happens, then do that." Psychologist Peter Gollwitzer called these implementation intentions in a 1999 paper, and his research found such plans help people follow through. Each step takes three minutes or less.
+Then comes **one small step**, written as an if-then plan: "If this happens, then do that." Psychologist Peter Gollwitzer named these implementation intentions in 1993, and his 1999 review of the research found such plans help people follow through. Each step takes three minutes or less.
 
 The last line points to the chapter that usually comes next for someone in your place.
 
@@ -510,5 +510,6 @@ To start at the beginning, read [Most of your waking life happens here](ch:most-
 
 - J. A. Easterbrook, *The effect of emotion on cue utilization and the organization of behavior* (1959). Psychological Review 66(3), 183-201. https://pubmed.ncbi.nlm.nih.gov/13658305/
 - Henry L. Roediger III and Jeffrey D. Karpicke, *Test-enhanced learning: Taking memory tests improves long-term retention* (2006). Psychological Science 17(3), 249-255. https://pubmed.ncbi.nlm.nih.gov/16507066/
+- Peter M. Gollwitzer, *Goal achievement: The role of intentions* (1993). European Review of Social Psychology 4, 141-185. University of Konstanz repository. https://kops.uni-konstanz.de/entities/publication/f2d833d5-63af-473b-9b0b-73c58e9f00c7
 - Peter M. Gollwitzer, *Implementation intentions: Strong effects of simple plans* (1999). American Psychologist 54, 493-503. https://www.socmot.uni-konstanz.de/sites/default/files/99_Gollwitzer_Implementation_Intentions.pdf
 - Cloudflare, *Web Analytics*. https://www.cloudflare.com/web-analytics/

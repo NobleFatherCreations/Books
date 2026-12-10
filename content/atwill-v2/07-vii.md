@@ -101,7 +101,7 @@ If the job you're offered isn't the job you interviewed for (different title, fe
 ::: scene
 *Made up. You've worked with them.*
 
-Darnell has eleven years in HVAC and an interview at a contractor two towns over. The owner meets him in the shop, between a van with its doors open and a stack of filters.
+Desmond has eleven years in HVAC and an interview at a contractor two towns over. The owner meets him in the shop, between a van with its doors open and a stack of filters.
 
 "Commission only for the first ninety days," the owner says. "Our top guy cleared six figures last year."
 
@@ -109,7 +109,7 @@ Darnell has eleven years in HVAC and an interview at a contractor two towns over
 
 "We're not a big paperwork shop. Tell you what, I'll hold the spot till tonight."
 
-Darnell writes "commission only, 90 days, no paper" on the back of his parking stub. On the way out he nods to the tech loading the van. The tech's shirt still has the fold lines from the package.
+Desmond writes "commission only, 90 days, no paper" on the back of his parking stub. On the way out he nods to the tech loading the van. The tech's shirt still has the fold lines from the package.
 :::
 
 ::: bridge scale:red-flag-flaw-or-dealbreaker
@@ -163,13 +163,13 @@ short: Recovering from a toxic job takes time, and feeling on edge at a new, dec
 ::: scene
 *Made up. You've worked with them.*
 
-Rosa's new manager at the credit union sends a message at 3:40 on a Thursday. "Got a minute before you leave?"
+Elena's new manager at the credit union sends a message at 3:40 on a Thursday. "Got a minute before you leave?"
 
-Rosa reads it twice. She opens her last three tasks to check for mistakes. She drafts an apology for the deposit report, which was fine. She thinks about what's in her car in case she doesn't come back to her desk.
+Elena reads it twice. She opens her last three tasks to check for mistakes. She drafts an apology for the deposit report, which was fine. She thinks about what's in her car in case she doesn't come back to her desk.
 
 The manager wants to know if she'd like to cover the Saturday branch for time and a half next month. "No pressure. Think about it."
 
-Rosa says she'll think about it. In the parking lot she sits with the engine off for a while.
+Elena says she'll think about it. In the parking lot she sits with the engine off for a while.
 :::
 
 ## Why am I still on edge at a good job?
@@ -384,7 +384,7 @@ Two cousins of this are worth knowing. One is asking for feedback after the deci
 ::: scene
 *Made up. You've worked with them.*
 
-Kwame drives a route for a linen delivery company. His last paycheck is short by a Saturday, four and a half hours.
+Obi drives a route for a linen delivery company. His last paycheck is short by a Saturday, four and a half hours.
 
 He shows the dispatcher his own notes on Monday morning. She pulls up the route log, frowns, and says, "You're right. Payroll missed the weekend sheet." She emails payroll while he's standing there and copies him.
 

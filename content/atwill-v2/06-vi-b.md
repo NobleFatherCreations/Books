@@ -351,13 +351,13 @@ When the pitch is about the past instead ("you've put in six years, don't throw 
 ::: scene
 *Made up. You've worked with them.*
 
-Tamika takes calls for a cable company. Her daughter is on her insurance, and her shift lead has started timing her bathroom breaks out loud.
+Monique takes calls for a cable company. Her daughter is on her insurance, and her shift lead has started timing her bathroom breaks out loud.
 
 On her break she turns over last week's schedule and writes on the back. Rent 1,150. Car 310. Lights 90. COBRA, she guesses, too much. Then a date in March, circled twice.
 
 Her lead walks past. "Planning a vacation?"
 
-"Something like that," Tamika says, and folds it into her badge holder.
+"Something like that," Monique says, and folds it into her badge holder.
 :::
 
 ## When is waiting the wrong call?
@@ -468,7 +468,7 @@ Other states and cities have their own rules, and some have none. [Your right to
 ::: scene
 *Made up. You've worked with them.*
 
-Hector runs the night crew at a grocery distribution center. His phone interview for a day-shift lead job at a beverage company is set for his lunch break, so he takes it in his truck with the windows up.
+Ramón runs the night crew at a grocery distribution center. His phone interview for a day-shift lead job at a beverage company is set for his lunch break, so he takes it in his truck with the windows up.
 
 "Why are you looking to leave?"
 
@@ -526,7 +526,7 @@ short: If a toxic job is affecting your mental health, you have company: in an A
 - Feeling worse is a common reaction to being treated badly at work. In APA's 2023 survey, 58 percent of workers in toxic workplaces rated their mental health fair or poor.
 - Give the fight set hours, so it doesn't take every evening.
 - Protect sleep, keep people outside work close, and keep one thing in your week that has nothing to do with the job.
-- An employee assistance program (EAP) is free and private, with legal exceptions. Ask what it shares with your employer before you start.
+- An employee assistance program (EAP) is usually free and mostly private, with exceptions. Ask what it shares with your employer before you start.
 - If work has you thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline).
 :::
 

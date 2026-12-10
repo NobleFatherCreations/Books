@@ -749,7 +749,7 @@ Labor trafficking means getting someone to work through force, fraud or coercion
 
 Signs listed by DHS's Blue Campaign include very long or unusual hours, being coached on what to say, someone else speaking for you, not being able to freely leave where you live, being cut off from family and friends, and going without food, sleep or medical care. Other warning signs:
 
-- **Your documents are held.** Under federal law (18 U.S.C. 1592), an employer or agent can't knowingly hold, destroy or confiscate a worker's passport, visa or other immigration documents. The Decoder calls this [Document Confiscation](/playbook/document-confiscation).
+- **Your documents are held.** Under federal law (18 U.S.C. 1592), knowingly holding, destroying or confiscating a worker's passport, visa or other immigration documents is a crime when it's done as part of trafficking or forced labor, or to keep the worker from leaving. The Decoder calls this [Document Confiscation](/playbook/document-confiscation).
 - **A debt that keeps growing.** Recruitment fees, housing, transport and "training" charged against your pay until you can't leave. That's [Debt Bondage](/playbook/debt-bondage); [Stay-or-pay clauses](ch:stay-or-pay-clauses) covers the milder legal versions.
 - **Threats about your status or your family.**
 

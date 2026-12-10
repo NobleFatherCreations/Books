@@ -425,7 +425,7 @@ Some words have no single inventor. Where the first use is unknown or argued ove
 
 **Idiosyncratic rater effect.** How much a performance rating reflects the rater instead of the person rated. Steven Scullen, Michael Mount and Maynard Goff measured it in 2000. [The performance review as an instrument](ch:the-performance-review-as-an-instrument).
 
-**Implementation intentions.** If-then plans: "If X happens, then I'll do Y." Psychologist Peter Gollwitzer described them in his research, summarized in a 1999 paper. [If you can't leave yet](ch:if-you-cant-leave-yet).
+**Implementation intentions.** If-then plans: "If X happens, then I'll do Y." Psychologist Peter Gollwitzer named them in 1993 and summarized the research in a 1999 paper. [If you can't leave yet](ch:if-you-cant-leave-yet).
 
 **Information asymmetry.** When one side of a deal knows much more than the other. Economist George Akerlof's 1970 paper on used cars is the founding analysis; he shared a Nobel prize for it in 2001. [Information asymmetry](ch:information-asymmetry).
 
@@ -532,6 +532,7 @@ The last chapter turns from words to what changes when enough people act on them
 - US Reports, *Meritor Savings Bank v. Vinson*, 477 U.S. 57 (1986). GovInfo. https://www.govinfo.gov/content/pkg/USREPORTS-477/pdf/USREPORTS-477-57.pdf
 - Legal Information Institute, *Harris v. Forklift Systems*, 510 U.S. 17 (1993). https://www.law.cornell.edu/supremecourt/text/510/17
 - Steven E. Scullen, Michael K. Mount and Maynard Goff, *Understanding the latent structure of job performance ratings* (2000). Journal of Applied Psychology 85(6), 956-970. https://academicnewsletter.sufe.edu.cn/info/372766
+- Peter M. Gollwitzer, *Goal achievement: The role of intentions* (1993). European Review of Social Psychology 4, 141-185. University of Konstanz repository. https://kops.uni-konstanz.de/entities/publication/f2d833d5-63af-473b-9b0b-73c58e9f00c7
 - Peter M. Gollwitzer, *Implementation intentions: Strong effects of simple plans* (1999). American Psychologist 54, 493-503. https://www.socmot.uni-konstanz.de/sites/default/files/99_Gollwitzer_Implementation_Intentions.pdf
 - The Nobel Prize, *The Prize in Economic Sciences 2001*. https://www.nobelprize.org/prizes/economic-sciences/2001/summary/
 - Carly Parnitzke Smith and Jennifer J. Freyd, *Institutional betrayal* (2014). American Psychologist 69(6), 575-584. https://pure.psu.edu/en/publications/institutional-betrayal/
@@ -578,7 +579,7 @@ The last chapter turns from words to what changes when enough people act on them
 title: What changes at scale
 question: How do you fix a toxic workplace culture when one person speaking up isn't enough?
 seo: How to fix toxic workplace culture, beyond one job
-short: How to fix toxic workplace culture? Inside one company, change what gets rewarded and protect the people who speak up. Across whole industries, the fixes that held came from many people pushing at once: organizing, new laws and enforcement. Your records protect you. The collective routes protect the next person too.
+short: How do you fix a toxic workplace culture? Inside one company, change what gets rewarded and protect the people who speak up. Across whole industries, the fixes that held came from many people pushing at once: organizing, new laws and enforcement. Your records protect you. The collective routes protect the next person too.
 ---
 ::: summary
 ## The two-minute version
