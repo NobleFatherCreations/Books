@@ -51,3 +51,7 @@
 - [ ] LSC tool is titled "I Need Legal Help"; check the link used is the current address.
 - [ ] Texas statutes, Tennessee abusive civil action law, California Family Code 3044 and CCP 391, ABA pages: not verified (sites down); add if reachable at the audit pass.
 - [ ] finding-a-lawyer-with-no-money has no decoder links (field empty): decide whether one fits.
+
+## From 06-vi (2026-12-10)
+- [ ] California DV leave and Oregon ORS 659A.272 not stated (sites failed); job chapter names only IL, NY, WA. Fine as is; add if verified.
+- [ ] what-a-good-friend-does bridges to helping-someone-in-year-one, which is about after he's left; check the link framing reads right once Part IX is written.

@@ -1019,7 +1019,11 @@
    "title": "Telling one person",
    "minutes": 7,
    "keyword": "how to tell someone I'm being abused",
-   "keywords2": [],
+   "keywords2": [
+    "how to tell someone you're being abused",
+    "telling a friend about domestic abuse",
+    "who to tell about abuse"
+   ],
    "decoder": [],
    "heavy": false
   },
@@ -1030,8 +1034,15 @@
    "title": "The thing you can’t say without sounding like a monster",
    "minutes": 8,
    "keyword": "how to say my wife hits me",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to tell someone my wife hits me",
+    "my husband hits me who do I tell",
+    "men afraid no one will believe abuse"
+   ],
+   "decoder": [
+    "minimization",
+    "victim-blaming"
+   ],
    "heavy": false
   },
   {
@@ -1041,8 +1052,14 @@
    "title": "The friend who laughed",
    "minutes": 7,
    "keyword": "friend laughed at me abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "no one believes me abused man",
+    "friend didn't believe me about abuse",
+    "told someone about abuse and they laughed"
+   ],
+   "decoder": [
+    "name-calling-disguised-as-humor"
+   ],
    "heavy": false
   },
   {
@@ -1052,8 +1069,15 @@
    "title": "When your own family takes your partner's side",
    "minutes": 7,
    "keyword": "family takes abusive wife's side",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "family sides with abusive spouse",
+    "abuser turned my family against me",
+    "in-laws believe my abusive wife"
+   ],
+   "decoder": [
+    "flying-monkeys-proxy-recruitment",
+    "silent-coalitions"
+   ],
    "heavy": false
   },
   {
@@ -1063,8 +1087,14 @@
    "title": "Your job and your reputation",
    "minutes": 7,
    "keyword": "domestic violence and my job",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can I be fired for being a domestic violence victim",
+    "domestic violence leave from work",
+    "does FMLA cover domestic violence"
+   ],
+   "decoder": [
+    "smear-campaigns"
+   ],
    "heavy": false
   },
   {
@@ -1074,7 +1104,11 @@
    "title": "What a good friend does",
    "minutes": 5,
    "keyword": "help a man in an abusive relationship",
-   "keywords2": [],
+   "keywords2": [
+    "how to help a friend in an abusive relationship",
+    "signs a male friend is being abused",
+    "what to say to a man who is abused"
+   ],
    "decoder": [],
    "heavy": false
   },

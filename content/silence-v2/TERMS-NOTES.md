@@ -117,3 +117,10 @@ Writers append each named idea, its originator and year, with the source. These 
 - Temporary restraining order; order of protection; family offense: state legal terms (California, New York); not coinages. Chapter: if-a-protective-order-is-filed-against-you.
 - DARVO: linked to its home (being-provoked-into-being-the-bad-one, Freyd 1997); not re-credited. Chapter: false-allegations-honestly.
 - Decoder page names used as labels only: Legal Abuse, Vague Allegations with High Consequences, Preemptive Accusation / Complaint Weaponization, False Reports, Smear Campaigns, Strategic Delay, Process Exhaustion, Administrative Escalation, Children as Leverage, Ultimatums.
+
+## 06-vi
+
+- DARVO: Jennifer J. Freyd, 1997 (Feminism & Psychology 7, 22-32), credited at first use in the-thing-you-cant-say-without-sounding-like-a-monster; home being-provoked-into-being-the-bad-one. https://www.jjfreyd.com/darvo
+- Testimonial injustice: Miranda Fricker, *Epistemic Injustice* (Oxford University Press, 2007), credited at first use in the-friend-who-laughed; home the-three-doors-that-were-closed. https://academic.oup.com/book/32817/chapter/274999955
+- Employee Assistance Program (EAP): described with OPM's wording (federal); not a coinage. Chapter: your-job-and-your-reputation. https://opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/
+- Decoder page names used as labels only (not credited as coinages): Minimization, Victim Blaming, Name-Calling Disguised as Humor, Flying Monkeys / Proxy Recruitment, Silent Coalitions, Smear Campaigns. "Flying monkeys" is used only as the Decoder's page name; no coiner verified, none credited.
