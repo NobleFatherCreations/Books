@@ -2,7 +2,7 @@
 title: Where are you right now?
 question: My boss is treating me unfairly. Where do I even start?
 seo: Boss treating you unfairly? Start here, by situation
-short: What to do if your boss is treating you unfairly depends on what's happening. Pick the situation below that's closest to yours, from being managed out to missing pay, harassment or retaliation, and go straight to the two or three chapters that help first. In danger right now? Call 911.
+short: What to do if your boss is treating you unfairly depends on what's happening. Pick the situation below that's closest to yours, from being managed out to missing pay, harassment or retaliation, and go straight to the two or three chapters that help first. If you're in danger right now, call 911.
 ---
 ::: summary
 ## The two-minute version
@@ -247,14 +247,14 @@ If anything on this page touched your safety, read the next page before any othe
 title: If you’re not safe at work
 question: I don't feel safe at work. What should I do right now?
 seo: Feel unsafe at work? What to do and who to call (US)
-short: If you feel unsafe at work because of threats, violence, stalking, assault, forced labor or a hazard that could hurt you today, get safe first. Call 911 if you're in danger. Call or text 988 if you're thinking about not being here. Call OSHA at 800-321-6742 to report an imminent danger.
+short: If you feel unsafe at work because of threats, violence, stalking, assault, forced labor or a hazard that could hurt you today, get safe first. If you're in danger right now, call 911. If work has you thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline). OSHA takes imminent-danger reports at 1-800-321-6742.
 ---
 ::: summary
 ## The two-minute version
 - If you're in danger right now, call 911.
 - If work has you thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline).
 - Threats, stalking, assault and forced labor are crimes as well as work problems. You can go to the police and still use every workplace route.
-- For a hazard that could kill or seriously hurt someone soon, call OSHA at 800-321-6742.
+- For a hazard that could kill or seriously hurt someone soon, call OSHA at 1-800-321-6742.
 - Get safe first. The paperwork can wait until you are.
 :::
 
@@ -301,7 +301,9 @@ That's stalking. Federal law describes stalking as a course of conduct aimed at 
 - **Don't engage.** Don't reply to their messages. If you say stop, say it once, in writing.
 - **Log every contact.** Date, time, place, what happened, and photos or screenshots.
 
-Ask the police or a victim advocate whether a court protective order is possible where you live. The rules depend on the state. The VictimConnect Resource Center, run by the National Center for Victims of Crime, can help you find a local advocate at 855-484-2846. It's open on weekdays, not around the clock.
+Ask the police or a victim advocate whether a court protective order is possible where you live. The rules depend on the state.
+
+The VictimConnect Resource Center, run by the National Center for Victims of Crime, can help you find a local advocate by call or text at 1-855-484-2846, or by chat on its website. Its website lists the current hours.
 
 If the person following you is a partner or an ex who turns up at your job, the National Domestic Violence Hotline is 1-800-799-7233, or text START to 88788.
 
@@ -315,7 +317,7 @@ If you're in danger right now, call 911.
 
 What happened is a crime, and it wasn't your fault. You can get medical care first and decide about police later. You can report to the police and to your employer, and one doesn't stop the other.
 
-RAINN's National Sexual Assault Hotline takes calls at 800-656-4673 (800-656-HOPE), or you can text HOPE to 64673. It's free and open 24 hours a day, in English and Spanish. You don't have to give your name.
+RAINN's National Sexual Assault Hotline takes calls at 1-800-656-4673 (1-800-656-HOPE), or you can text HOPE to 64673. It's free and open 24 hours a day, in English and Spanish. You don't have to give your name.
 
 When you're ready for the workplace side, [Sexual harassment at work](ch:sexual-harassment-at-work) covers reporting and the federal deadlines. Under a 2022 federal law, you can choose court over a forced arbitration clause for a sexual assault case. [The arbitration clause you signed](ch:the-arbitration-clause-you-signed) explains how.
 
@@ -338,7 +340,7 @@ The National Human Trafficking Hotline is 1-888-373-7888, or text 233733. It's o
 
 OSHA calls this imminent danger: a hazard that could reasonably be expected to cause death or serious physical harm right away, or before it could be fixed through normal channels.
 
-If someone is hurt or it's an emergency, call 911. To report an imminent danger, OSHA says to call 800-321-6742 (800-321-OSHA) immediately.
+If someone is hurt or it's an emergency, call 911. To report an imminent danger, OSHA says to call 1-800-321-6742 (1-800-321-OSHA) immediately.
 
 Federal law gives you only a narrow right to refuse the task. Your refusal is protected when all of these are true:
 
@@ -385,6 +387,7 @@ When you're safe and ready, start the record: [Documentation, starting today](ch
 - California Department of Industrial Relations, *Cal/OSHA Workplace Violence Prevention for General Industry* (Labor Code section 6401.9). https://www.dir.ca.gov/dosh/Workplace-Violence/General-Industry.html
 - US Department of Justice, Office on Violence Against Women, *Stalking*. https://www.justice.gov/ovw/stalking
 - National Center for Victims of Crime, *VictimConnect Resource Center Fact Sheet*. https://victimconnect.org/wp-content/uploads/2025/12/VictimConnect-Fact-Sheet_5-6-21.pdf
+- National Center for Victims of Crime, *VictimConnect: Get help* (checked December 10, 2026). https://victimconnect.org/get-help/
 - National Domestic Violence Hotline. https://www.thehotline.org
 - RAINN, *National Sexual Assault Hotline*. https://rainn.org/help-and-healing/hotline/
 - US Congress, *Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act of 2021* (Public Law 117-90, 2022). https://www.congress.gov/bill/117th-congress/house-bill/4445
@@ -414,7 +417,9 @@ You probably didn't arrive at chapter one. You arrived from a search, at a bad m
 
 ## What is At Will?
 
-At Will is a free book about the coercive workplace, written for US workers. A coercive workplace uses your need for the job (the paycheck, the insurance, sometimes a visa) to get things you wouldn't give freely. The book names those tactics, shows what federal and state law say about them, and gives you a next step.
+At Will is a free book about the coercive workplace, written for US workers. A coercive workplace, this book's own working term, uses your need for the job (the paycheck, the insurance, sometimes a visa) to get things you wouldn't give freely.
+
+The book names those tactics, shows what federal and state law say about them, and gives you a next step.
 
 It's also honest about the other side. A bad job isn't automatically a coercive one, and most toxic behavior is legal. [A bad job versus a coercive one](ch:a-bad-job-versus-a-coercive-one) has a ladder with four steps: bad boss, toxic, coercive and illegal. The book uses those words the same way all the way through.
 
@@ -473,7 +478,7 @@ Every chapter ends with its sources, listed plainly: the law, the agency page, t
 
 Work law changes, and it differs by state, county and city. Before you act on a legal line, open its source and check the date. [Where to check](ch:where-to-check) shows how to confirm the rule where you work. [What this book might have wrong](ch:what-this-book-might-have-wrong) sorts the book's claims into well evidenced, contested and the book's own judgment.
 
-Named ideas, like burnout or DARVO, are credited where they first appear and collected on the terms page, [Terms and who coined them](ch:terms-and-who-coined-them).
+Named ideas, like burnout or DARVO, are credited in the chapter that explains them and collected on the terms page, [Terms and who coined them](ch:terms-and-who-coined-them).
 
 ## Is this legal advice?
 

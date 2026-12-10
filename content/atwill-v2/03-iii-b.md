@@ -242,7 +242,7 @@ Answer, then slide your eyes right.
 If you're salaried and regularly work past 40 hours, then tonight open your calendar or notes and write what you did last week in rough blocks, like "6 to 8, truck; 11 to 1, register". Circle every block where you were managing people or budgets. If the circles are few, you've got a question for HR.
 :::
 
-Unpaid overtime is the best-known kind of wage theft, and it has company: [Wage theft in its ordinary forms](ch:wage-theft-in-its-ordinary-forms).
+Unpaid overtime is the best-known way pay goes missing, and it has company: [Wage theft in its ordinary forms](ch:wage-theft-in-its-ordinary-forms).
 
 ## Sources
 
@@ -279,7 +279,7 @@ Twelve minutes a shift, five shifts a week, at $16 an hour, is about $16 a week.
 
 Wage theft means an employer not paying wages a worker has legally earned. Under federal law and state law, that covers pay below minimum wage, unpaid overtime, unpaid work before or after a shift, tips taken from workers, illegal deductions and final paychecks that don't arrive. Some states also treat it as a crime.
 
-The word sounds dramatic, and on a normal day it rarely looks it.
+The word sounds dramatic, and on a normal day it rarely looks it. Nobody knows who first used it this way, and organizer Kim Bobo's 2009 book *Wage Theft in America* helped spread it.
 
 ## How common is wage theft?
 
@@ -376,7 +376,7 @@ Sometimes the hours are set, and the pay docked, by software rather than a super
 ## Sources
 
 - David Cooper and Teresa Kroeger, *Employers steal billions from workers' paychecks each year* (2017). Economic Policy Institute. https://www.epi.org/publication/employers-steal-billions-from-workers-paychecks-each-year/
-- US Department of Labor, Wage and Hour Division, *Data: back wages recovered, fiscal year 2025*. https://www.dol.gov/whd/data/
+- US Department of Labor, Wage and Hour Division, *Data* (fiscal year 2025 back wages). https://www.dol.gov/agencies/whd/data
 - Electronic Code of Federal Regulations, *29 CFR 785.48, Use of time clocks* (rounding). Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/cfr/text/29/785.48
 - Electronic Code of Federal Regulations, *29 CFR 785.19, Meal*. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/cfr/text/29/785.19
 - US Department of Labor, *Breaks and Meal Periods*. https://www.dol.gov/general/topic/workhours/breaks
@@ -388,6 +388,7 @@ Sometimes the hours are set, and the pay docked, by software rather than a super
 - US Congress, *29 U.S. Code § 216, Penalties*. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/29/216
 - US Congress, *29 U.S. Code § 255, Statute of limitations*. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/29/255
 - US Department of Labor, Wage and Hour Division, *Fact Sheet #77A: Prohibiting Retaliation Under the Fair Labor Standards Act* (2011). https://www.dol.gov/agencies/whd/fact-sheets/77a-flsa-prohibiting-retaliation
+- Texas A&M University Libraries, catalog record for Kimberley A. Bobo, *Wage Theft in America* (The New Press, 2009). https://libcat.library.tamu.edu/Record/in00002420490
 
 === algorithmic-management
 title: Algorithmic management

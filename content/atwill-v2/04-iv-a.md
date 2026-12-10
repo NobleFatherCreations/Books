@@ -22,6 +22,8 @@ None of that makes startups a scam. It means the promise that makes the long nig
 
 A toxic founder is a company founder whose vision, moods and personal standards become the only rules. Pay, hours, roles and limits are set by what the founder believes this week instead of by any policy. The founder can be sincere, even kind. The harm comes from having nothing in place that can check them.
 
+On the ladder in [A bad job versus a coercive one](ch:a-bad-job-versus-a-coercive-one), that usually starts as the toxic step, a tense and chaotic place for everyone. It turns coercive when the founder's moods start deciding one person's pay, hours or standing.
+
 That describes a structure. Whether your founder is a decent human is a separate question, and labels get their own chapter next: [Is my boss a narcissist?](ch:is-my-boss-a-narcissist)
 
 ## What does it look like day to day?
@@ -431,6 +433,8 @@ In this chapter, a toxic coworker is a peer with no authority over you who acts 
 
 That's different from a coworker who's simply unpleasant, and different from one who mentions a real safety problem once. The mark of the enforcer is the pattern: watching, reporting and correcting, aimed at people they have no say over.
 
+On the ladder in [A bad job versus a coercive one](ch:a-bad-job-versus-a-coercive-one), that's usually the toxic step, because a peer can make the room tense but rarely controls your pay or hours. It moves up to coercive when a manager starts acting on what they report.
+
 ## What does it look like?
 
 Usually small, which is why it's hard to raise. A few common forms:
@@ -440,6 +444,8 @@ Usually small, which is why it's hard to raise. A few common forms:
 - **Policing rules nobody wrote down.** Where you sit, how you answer the phone, who you eat lunch with. The Decoder calls these [Unwritten Rules](/playbook/unwritten-rules).
 - **Correcting your tone instead of your point.** That's [Tone Policing](/playbook/tone-policing).
 - **Carrying messages for someone else.** Passing on the boss's displeasure, or reporting back what you said. See [Flying Monkeys / Proxy Recruitment](/playbook/flying-monkeys-proxy-recruitment).
+
+Two of those labels are older than the Decoder. "Tone policing" spread in US activist circles by the mid-2010s, and who coined it is unclear. "Flying monkeys" borrows the winged monkeys from L. Frank Baum's Oz book and the 1939 film, and nobody knows who first used it for people.
 
 You're not the only one dealing with this. Christine Porath and Christine Pearson have polled US and Canadian workers about rude treatment since 1998.
 
@@ -483,6 +489,8 @@ Calm and direct usually beats both a fight and silence. Here are the moves, roug
 **What it's doing:** Claiming the group's backing for one person's complaint, so pushing back feels like taking on the whole team. See [False Consensus / Social Proof Pressure](/playbook/false-consensus-social-proof-pressure).
 **A reply you could send:** "Maybe. I'd still rather hear it from whoever has the problem. What's the issue? I'll sort it."
 :::
+
+Deciding what's right by watching what others do is called social proof, a term psychologist Robert Cialdini made widely known in his 1984 book *Influence*.
 
 ## When is it time to bring in a manager or HR?
 
@@ -535,3 +543,6 @@ Sometimes the person pushing you around isn't on the payroll at all. The next ch
 - Lynne M. Andersson and Christine M. Pearson, *Tit for tat? The spiraling effect of incivility in the workplace* (1999). Academy of Management Review 24, 452-471. Abstract as reproduced by the SUFE Academic Newsletter. https://academicnewsletter.sufe.edu.cn/info/368012
 - US Equal Employment Opportunity Commission, *Harassment*. https://www.eeoc.gov/harassment
 - National Labor Relations Board, *Your Rights to Discuss Wages*. https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/your-rights-to-discuss-wages
+- Wikipedia, *Tone policing*. https://en.wikipedia.org/wiki/Tone_policing
+- Elinor Greenberg, *Understanding the Terms of Narcissism* (2019). Psychology Today. https://psychologytoday.com/gb/blog/understanding-narcissism/201909/understanding-the-terms-narcissism
+- Encyclopedia.pub, *Informational Social Influence* (on Robert Cialdini, *Influence*, 1984). https://encyclopedia.pub/entry/36826

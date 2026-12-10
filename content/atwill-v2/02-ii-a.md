@@ -109,7 +109,7 @@ Pin it down. Each step costs little, and each one leaves something you can point
 Three or four rows of that sheet usually tell you whether you're looking at growth or a treadmill.
 
 ::: bridge fractal:corporate-and-workplace
-The Fractal traces how one cycle of build-up and letdown runs through corporate life, with the moving target as one of its thirty techniques. [Corporate and workplace](/fractal/corporate-and-workplace) shows where it sits in the larger pattern.
+The Fractal, another book in this library, traces how one cycle of build-up and letdown runs through corporate life, with the moving target as one of its thirty techniques. Its framework is the author's own; the word "fractal" was coined by mathematician Benoit Mandelbrot in 1975. [Corporate and workplace](/fractal/corporate-and-workplace) shows where it sits in the larger pattern.
 :::
 
 ## Recall it
@@ -140,6 +140,7 @@ When the target is a deadline instead of a number, and every deadline is an emer
 - California Labor Code section 2751 (commission contracts). Justia. https://law.justia.com/codes/california/code-lab/division-3/chapter-2/article-1/section-2751
 - US Equal Employment Opportunity Commission, *Retaliation*. https://www.eeoc.gov/retaliation
 - National Labor Relations Board, *Concerted Activity*. https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/concerted-activity
+- Online Etymology Dictionary, *fractal*. https://www.etymonline.com/word/fractal
 
 === manufactured-urgency-as-a-permanent-state
 title: Manufactured urgency as a permanent state
@@ -307,7 +308,7 @@ Watch when it turns up. Recognition becomes a substitute when it arrives on sche
 - **The visibility promise.** "Leadership sees what you're doing."
 - **The invented role.** "Culture champion", "safety ambassador", "mentor to the new hires". All real work, all unpaid.
 
-The Decoder calls the hope-keeping version [Bread-crumbing](/playbook/bread-crumbing): just enough attention to keep someone waiting, without the thing they're waiting for. When a whole reward system runs that way, it's [The Reward Maze](/playbook/route-the-reward-maze).
+The Decoder calls the hope-keeping version [Bread-crumbing](/playbook/bread-crumbing): just enough attention to keep someone waiting, without the thing they're waiting for. Outside work it's called breadcrumbing, dating slang that Merriam-Webster dates to around 2010, and nobody knows who coined it. When a whole reward system runs that way, it's [The Reward Maze](/playbook/route-the-reward-maze).
 
 ## Am I wrong to care about the money?
 
@@ -385,6 +386,7 @@ Before that meeting, it helps to know what you're allowed to ask your coworkers,
 - US Department of Labor, *News release on restoring the 2019 salary thresholds* (14 May 2026). https://www.dol.gov/newsroom/releases/whd/whd20260514
 - Washington State Department of Labor and Industries, *Equal Pay and Opportunities Act*. https://www.lni.wa.gov/workers-rights/wages/equal-pay-opportunities-act/
 - National Labor Relations Board, *Your Rights to Discuss Wages*. https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/your-rights-to-discuss-wages
+- Merriam-Webster, *Breadcrumbing*. https://www.merriam-webster.com/dictionary/breadcrumbing
 
 === isolation
 title: Isolation
@@ -551,7 +553,7 @@ The favorite often isn't the villain. Many didn't ask for it, and the spot can v
 Under federal law, usually not. Favoring a friend, a relative or a fishing buddy is legal in most private workplaces, unfair as it is. It can cross a legal line in three situations.
 
 - **It follows a protected trait.** If the favorites are all one race, sex, religion or age group, and the rest are passed over, that can be discrimination under Title VII (employers with 15 or more workers) or the age law (20 or more, for workers 40 and over). See [Discrimination and harassment](ch:discrimination-and-harassment).
-- **It's tied to sex.** Perks offered for going along with a manager's advances, or taken away for refusing, can be sexual harassment under federal law. See [Sexual harassment at work](ch:sexual-harassment-at-work).
+- **It's tied to sex.** Perks offered for going along with a manager's advances, or taken away for refusing, can be unlawful harassment based on sex under federal law. See [Sexual harassment at work](ch:sexual-harassment-at-work).
 - **It punishes a group complaint.** The National Labor Relations Act protects most private-sector workers who raise pay or conditions as a group. Handing the good shifts only to people who stayed out of a group complaint can cross that line. See [Collective action](ch:collective-action).
 
 States and cities often add protected traits and cover smaller employers. Check yours on [Where to check](ch:where-to-check).
@@ -672,7 +674,7 @@ That night Curtis buys a four-dollar notebook at the gas station, the kind with 
 
 Under the federal Fair Labor Standards Act, employers must keep records of the hours each non-exempt worker works each day and each week. Payroll records must be kept for at least three years, and time cards for two.
 
-Your own record of start times, end times and breaks can matter a lot if the official one comes up short. If hours keep disappearing from your pay, that's wage theft, and [Wage theft in its ordinary forms](ch:wage-theft-in-its-ordinary-forms) covers how to claim them.
+Your own record of start times, end times and breaks can matter a lot if the official one comes up short. If hours keep disappearing from your pay, that's money you're owed, and [Wage theft in its ordinary forms](ch:wage-theft-in-its-ordinary-forms) covers how to claim it.
 
 ## Can I record the conversation?
 

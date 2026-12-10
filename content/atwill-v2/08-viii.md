@@ -23,7 +23,9 @@ It seems to work best when the value is far from the threat, and a little less w
 
 A bad manager, in the sense this book cares about, is someone whose use of power makes people's work worse in ways they can't easily refuse: targets that shift, questions that get punished, hours that leak into nights, credit that stays upstairs. Most are careless rather than cruel. What counts is what happens to the people around you.
 
-[A bad job versus a coercive one](ch:a-bad-job-versus-a-coercive-one) uses a ladder with three rungs for people: a bad boss forgets things and fixes them when told, a toxic one makes the room tense, and a coercive one aims pressure at what someone needs, like their hours or their review.
+[A bad job versus a coercive one](ch:a-bad-job-versus-a-coercive-one) uses a four-step ladder. The first three describe how a boss behaves: a bad boss forgets things and fixes them when told, a toxic one makes the room tense, and a coercive one aims pressure at what someone needs, like their hours or their review.
+
+The fourth step, illegal under federal or state law, can sit alongside any of them.
 
 Most managers who open this chapter are on the first rung, at least on a good week.
 
@@ -457,13 +459,13 @@ Some words have no single inventor. Where the first use is unknown or argued ove
 
 **Normalization of deviance.** Small breaks from the rules becoming normal one at a time, until something fails. Sociologist Diane Vaughan named it in her 1996 book on the Challenger launch decision. [Nobody](ch:nobody).
 
-**Organizational justice.** Whether pay, decisions and treatment at work feel fair. Usually credited to Jerald Greenberg's 1987 paper. [What a good workplace actually looks like](ch:what-a-good-workplace-actually-looks-like).
+**Organizational justice.** Whether pay, decisions and treatment at work feel fair. Jerald Greenberg coined the umbrella term in a 1987 review. [What a good workplace actually looks like](ch:what-a-good-workplace-actually-looks-like).
 
 **Organizational silence.** People keeping quiet about problems at work because speaking up seems useless or risky. Elizabeth Morrison and Frances Milliken named it in 2000. [The one who left and was erased](ch:the-one-who-left-and-was-erased).
 
 **Passion exploitation.** Asking more of people, or paying them less, because they love the work. Jae Yun Kim, Troy Campbell, Steven Shepherd and Aaron Kay named and tested it in 2020. [Passion as a wage discount](ch:passion-as-a-wage-discount).
 
-**Psychological contract.** The unwritten deal you believe you have with an employer. Chris Argyris used an early form of the phrase in 1960, and Denise Rousseau gave the modern definition in 1989. [We're a family](ch:were-a-family).
+**Psychological contract.** The unwritten deal you believe you have with an employer. Chris Argyris used an early form of the phrase, "psychological work contract," in 1960, and Denise Rousseau gave the modern definition in 1989. [We're a family](ch:were-a-family).
 
 **Psychological safety.** A shared belief that the team is safe for speaking up and taking risks. William Kahn used the term for individuals in 1990, and Amy Edmondson defined it for teams in 1999. [What a good workplace actually looks like](ch:what-a-good-workplace-actually-looks-like).
 
@@ -489,13 +491,13 @@ Some words have no single inventor. Where the first use is unknown or argued ove
 
 **Six areas of worklife.** Workload, control, reward, community, fairness and values: where a mismatch between a person and a job shows up as burnout. From the work of Michael Leiter and Christina Maslach. [Overwork as identity](ch:overwork-as-identity).
 
-**Social proof.** Deciding what's right by watching what others do. Psychologist Robert Cialdini named it in his 1984 book *Influence*. The book uses it through the Decoder's page on [False Consensus / Social Proof Pressure](/playbook/false-consensus-social-proof-pressure). [The peer who enforces](ch:the-peer-who-enforces).
+**Social proof.** Deciding what's right by watching what others do. Psychologist Robert Cialdini made the term widely known in his 1984 book *Influence*. The book uses it through the Decoder's page on [False Consensus / Social Proof Pressure](/playbook/false-consensus-social-proof-pressure). [The peer who enforces](ch:the-peer-who-enforces).
 
 **Sunk cost effect.** Sticking with something because of what you've already put in. Hal Arkes and Catherine Blumer described it in 1985. [Why it's so hard to leave](ch:why-its-so-hard-to-leave).
 
 **Tone policing.** Answering how someone said something instead of what they said. Origin unclear: the term spread in US activist circles by the mid-2010s, helped by a 2015 comic by the artist Robot Hugs. The Decoder's page is [Tone Policing](/playbook/tone-policing). [The peer who enforces](ch:the-peer-who-enforces).
 
-**Toxic culture.** In everyday talk, whatever the speaker dislikes about a workplace. Donald Sull, Charles Sull and Ben Zweig measured it in 2022 as disrespect, exclusion and unethical behavior. [Toxic or illegal?](ch:toxic-or-illegal)
+**Toxic.** In this book, the second step of the ladder in [A bad job versus a coercive one](ch:a-bad-job-versus-a-coercive-one): a mean or chaotic culture (yelling, sarcasm, gossip, favorites, blame passed downhill) that isn't yet aimed at what you need. In everyday talk the word covers any workplace the speaker dislikes. Donald Sull, Charles Sull and Ben Zweig measured toxic culture in 2022 as disrespect, exclusion and unethical behavior. [Toxic or illegal?](ch:toxic-or-illegal)
 
 **TRAPs.** Training repayment agreement provisions: contracts that make you repay training costs if you leave early. The term as used by the federal Consumer Financial Protection Bureau in 2023. Origin unclear. [Stay-or-pay clauses](ch:stay-or-pay-clauses).
 
@@ -545,10 +547,11 @@ The last chapter turns from words to what changes when enough people act on them
 - Alvin W. Gouldner, *The Norm of Reciprocity* (1960). American Sociological Review 25(2), 161-178. https://www.scilit.com/publications/f710d94ccbada432ed13cfe39b3f3663
 - Diane Vaughan, *The Challenger Launch Decision* (1996). University of Chicago Press. https://www.press.uchicago.edu/ucp/books/book/chicago/C/bo22781921.html
 - Jerald Greenberg, *A Taxonomy of Organizational Justice Theories* (1987). Academy of Management Review 12(1), 9-22. https://doi.org/10.5465/amr.1987.4306437
+- Jason A. Colquitt, *Organizational Justice* (2012), book chapter calling Greenberg's 1987 review "the review that coined the 'organizational justice' term". University of Minnesota course reading. https://goal-lab.psych.umn.edu/orgpsych/readings/6.%20Organizational%20Justice/Colquitt%20(2012)%20Organizational%20Justice.pdf
 - Elizabeth W. Morrison and Frances J. Milliken, *Organizational Silence* (2000). Academy of Management Review 25(4), 706-725. https://academicnewsletter.sufe.edu.cn/info/367840
 - Jae Yun Kim, Troy H. Campbell, Steven Shepherd and Aaron C. Kay, *Understanding contemporary forms of exploitation* (2020). Journal of Personality and Social Psychology 118(1), 121-148. https://scholars.duke.edu/publication/1383997
 - Denise M. Rousseau, *Psychological and implied contracts in organizations* (1989). Employee Responsibilities and Rights Journal 2, 121-139. https://www.doi.org/10.1007/BF01384942
-- Wikipedia, *Psychological contract*. https://en.wikipedia.org/wiki/Psychological_contract
+- M. Rajalakshmi and B. Naresh, *Influence of psychological contract on workplace bullying* (2018), on Chris Argyris's 1960 "psychological work contract". Aggression and Violent Behavior, via ScienceDirect Topics. https://www.sciencedirect.com/topics/social-sciences/psychological-contract
 - Amy Edmondson, *Psychological Safety and Learning Behavior in Work Teams* (1999). Administrative Science Quarterly 44(2), 350-383. https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf
 - Psych Safety, *Kahn (1990)*. https://explore.psychsafety.com/n/kahn-1990/
 - EBSCO Research Starters, *Quiet quitting*. https://ebsco.com/research-starters/social-sciences-and-humanities/quiet-quitting
@@ -562,6 +565,7 @@ The last chapter turns from words to what changes when enough people act on them
 - Christina Maslach and Michael P. Leiter, *Understanding the burnout experience* (2016). World Psychiatry 15(2), 103-111. https://pmc.ncbi.nlm.nih.gov/articles/4911781
 - Arizona State University, W. P. Carey School of Business, *The gentle science of persuasion, part three: Social proof* (2007). https://news.wpcarey.asu.edu/20070103-gentle-science-persuasion-part-three-social-proof
 - Wikipedia, *Social proof*. https://en.wikipedia.org/wiki/Social_proof
+- Encyclopedia.pub, *Informational Social Influence* (on Robert Cialdini, *Influence*, 1984). https://encyclopedia.pub/entry/36826
 - Hal R. Arkes and Catherine Blumer, *The psychology of sunk cost* (1985). Organizational Behavior and Human Decision Processes 35, 124-140. https://www.sciencedirect.com/science/article/abs/pii/0749597885900494
 - Wikipedia, *Tone policing*. https://en.wikipedia.org/wiki/Tone_policing
 - Donald Sull, Charles Sull and Ben Zweig, *Toxic Culture Is Driving the Great Resignation* (2022). MIT Sloan Management Review. https://sloanreview.mit.edu/article/toxic-culture-is-driving-the-great-resignation/
@@ -618,7 +622,7 @@ The union membership rate was 10.0 percent, and 5.9 percent in the private secto
 
 **State laws on contracts.** California, Minnesota, North Dakota and Oklahoma void most non-competes, and Wyoming voids most signed since July 1, 2025, as [Non-competes](ch:non-competes) explains.
 
-**Enforcement.** The federal Wage and Hour Division got back over $259 million owed to 176,957 workers in fiscal year 2025. [The regulator](ch:the-regulator) explains how to file a complaint.
+**Enforcement.** The federal Wage and Hour Division gets back hundreds of millions of dollars in unpaid wages every year. [The regulator](ch:the-regulator) gives the latest figure and explains how to file a complaint.
 
 ## What changes culture inside one company?
 

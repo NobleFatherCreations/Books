@@ -211,7 +211,7 @@ If you're punished, you can complain to the Office of Special Counsel, and you h
 
 A remedy, usually after the damage. Retaliation is illegal under these federal laws, and it still happens. Proving it takes time and records.
 
-In fiscal year 2023, OSHA reached a decision in 3,649 whistleblower cases. In 509 of them the worker settled, and in 23 OSHA found the law had been broken. Those numbers are a reason to report the careful way, with records and a lawyer's view.
+In fiscal year 2025, OSHA reached a decision in 3,248 whistleblower cases. In 699 of them the worker settled, through OSHA or privately, and in 33 OSHA found the law had been broken. Those numbers are a reason to report the careful way, with records and a lawyer's view.
 
 ::: decoder
 **They say:** "Your numbers have been slipping for a while. This has nothing to do with the audit."
@@ -255,7 +255,7 @@ Reports can take months to resolve, and most people keep working while they wait
 - US Department of Labor, OSHA, *Whistleblower Statutes Summary Chart* (2024). whistleblowers.gov. https://whistleblowers.gov/sites/wb/files/2024-09/Whistleblower-Statutes-Summary-Chart.pdf
 - US Department of Labor, OSHA, *How to File a Whistleblower Complaint*. whistleblowers.gov. https://www.whistleblowers.gov/complaint_page
 - US Department of Labor, OSHA, *Whistleblower Statutes Summary Chart* (desk reference page). whistleblowers.gov. https://www.whistleblowers.gov/whistleblower_acts-desk_reference
-- US Department of Labor, OSHA, *Whistleblower Investigation Data, FY2018 to FY2023*. whistleblowers.gov. https://www.whistleblowers.gov/factsheets_page/statistics/FY2023
+- US Department of Labor, OSHA, *Whistleblower Investigation Data, FY2021 to FY2026*. whistleblowers.gov. https://www.whistleblowers.gov/factsheets_page/statistics/current-fiscal-year
 - US Securities and Exchange Commission, *Whistleblower Program*. SEC. https://www.sec.gov/enforcement-litigation/whistleblower-program
 - US Securities and Exchange Commission, *Whistleblower Protections*. SEC. https://www.sec.gov/whistleblower/retaliation
 - US Securities and Exchange Commission, *Form TCR: Tip, Complaint or Referral*. SEC. https://www.sec.gov/files/formtcr.pdf
@@ -657,7 +657,7 @@ short: How to quit a toxic job well: sort out money, insurance and your next ste
 
 "You have to give two weeks. It's the law."
 
-It isn't, in an at-will job. Either side can end it at any time. [What "at will" actually means](ch:what-at-will-actually-means) sets out the rule. Two weeks is a courtesy that protects your reference, and in a toxic job you get to weigh what that reference is worth.
+It isn't, in an at-will job. Either side can end it at any time. [What "at will" actually means](ch:what-at-will-actually-means) sets out the rule. Two weeks is a courtesy that protects your reference, and in a toxic or coercive job you get to weigh what that reference is worth.
 
 The rule that matters more is the order you do things in.
 

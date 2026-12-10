@@ -258,7 +258,7 @@ A PIP is sometimes the loud version of something quieter, and [Being managed out
 - US Equal Employment Opportunity Commission, *Enforcement Guidance on Retaliation and Related Issues* (2016). https://www.eeoc.gov/laws/guidance/enforcement-guidance-retaliation-and-related-issues
 - US Department of Labor, Wage and Hour Division, *Fact Sheet #77B: Protection for Individuals under the FMLA*. https://www.dol.gov/agencies/whd/fact-sheets/77b-fmla-protections
 - US Equal Employment Opportunity Commission, *Time Limits for Filing a Charge*. https://www.eeoc.gov/time-limits-filing-charge
-- US Department of Labor, Employment and Training Administration, *Comparison of State Unemployment Insurance Laws: Nonmonetary Eligibility*. https://oui.doleta.gov/unemploy/pdf/nonmonetary.htm
+- US Department of Labor, Employment and Training Administration, *Comparison of State Unemployment Insurance Laws 2023: Nonmonetary Eligibility* (2023). https://oui.doleta.gov/unemploy/pdf/uilawcompar/2023/nonmonetary.pdf
 - Minnesota Statutes, *Section 268.095, Disqualification provisions* (subdivision 6, employment misconduct defined). Office of the Revisor of Statutes. https://www.revisor.mn.gov/statutes/cite/268.095
 
 === being-managed-out
@@ -277,7 +277,7 @@ short: Being managed out means your employer makes the job worse until you quit:
 
 Some jobs end with a meeting and a cardboard box. Others end slowly, until you're the one typing the resignation email at the kitchen table and wondering why it feels like someone else wrote it.
 
-The slow kind has a few names. "Managed out" is the older one. By 2022, with "quiet quitting" all over the news, it had a newer one too: "quiet firing".
+The slow kind has a few names. "Managed out" is the older one. By 2022, with "quiet quitting" all over the news, it had a newer one too: "quiet firing". Nobody knows who coined "quiet firing", and where "quiet quitting" started is disputed.
 
 ## What does being managed out mean?
 
@@ -388,8 +388,9 @@ If the squeeze started right after you spoke up, [What retaliation looks like](c
 - National Labor Relations Board, *Interfering with employee rights (Section 7 & 8(a)(1))*. https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/interfering-with-employee-rights-section-7-8a1
 - Supreme Court of the United States, *Pennsylvania State Police v. Suders*, 542 U.S. 129 (2004). Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/supremecourt/text/03-95
 - Supreme Court of the United States, *Green v. Brennan*, 578 U.S. 547 (2016). Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/supremecourt/text/14-613
-- US Department of Labor, Employment and Training Administration, *Comparison of State Unemployment Insurance Laws: Nonmonetary Eligibility*. https://oui.doleta.gov/unemploy/pdf/nonmonetary.htm
+- US Department of Labor, Employment and Training Administration, *Comparison of State Unemployment Insurance Laws 2023: Nonmonetary Eligibility* (2023). https://oui.doleta.gov/unemploy/pdf/uilawcompar/2023/nonmonetary.pdf
 - US Department of Labor, *Severance Pay*. https://www.dol.gov/general/topic/wages/severancepay
+- EBSCO Research Starters, *Quiet quitting*. https://ebsco.com/research-starters/social-sciences-and-humanities/quiet-quitting
 
 === what-retaliation-looks-like
 title: What retaliation looks like

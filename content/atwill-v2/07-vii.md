@@ -184,6 +184,8 @@ None of this needs a diagnosis to be real, and this chapter won't give you one. 
 
 Recovering from a toxic job is the stretch after you leave when the habits that protected you at the old place slowly stand down. You stop bracing, stop over-explaining, and start trusting your own read of things again. It isn't a straight line. It usually moves forward in small, uneven steps, set by how the new place treats you.
 
+"Toxic" is the everyday word people search for. Everything here applies just as much after a coercive job, the step above toxic on the ladder in [A bad job versus a coercive one](ch:a-bad-job-versus-a-coercive-one).
+
 There's no standard timeline, and anyone who promises one is guessing. How long the old job lasted, how it ended, what's going on in the rest of your life and how decent the new place is all play a part.
 
 ::: bridge longafter:what-your-nervous-system-is-doing
@@ -252,7 +254,7 @@ And sometimes it's the story. If you replay the worst meetings on your drive hom
 
 If several weeks in you're still barely sleeping, dreading every shift, avoiding people, or drinking more to get through, tell a doctor or a therapist. You don't need a label to ask for help. A professional can tell you whether something more is going on, which a book can't.
 
-If work, old or new, has you thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline). It's free, confidential and open all day and night.
+If work has you thinking about not being here, call or text 988 (the 988 Suicide & Crisis Lifeline). That goes for the old job or the new one. It's free, confidential and open all day and night.
 
 If someone from the old job is threatening you or showing up where you are, go straight to [If you're not safe at work](ch:if-youre-not-safe-at-work). If you're in danger right now, call 911.
 
@@ -323,7 +325,7 @@ Edmondson and a colleague wrote in 2025 that it doesn't mean being nice to avoid
 
 The bigger health claims are real but modest. A 2012 analysis of about 197,000 workers in 13 European studies found job strain linked to about a 23 percent higher risk of heart disease. The authors judged the risk much smaller than smoking or inactivity.
 
-**Fair process.** Researchers call this organizational justice, a concept Jerald Greenberg introduced in a 1987 paper. It covers whether outcomes, the way decisions are made, and the way you're treated along the way feel fair. In a 2002 study of about 4,000 Finnish hospital workers, those who rated decision-making or their own treatment as unfair took more sick leave. The authors said causation still needed testing.
+**Fair process.** Researchers call this organizational justice, an umbrella term Jerald Greenberg coined in a 1987 review. It covers whether outcomes, the way decisions are made, and the way you're treated along the way feel fair. In a 2002 study of about 4,000 Finnish hospital workers, those who rated decision-making or their own treatment as unfair took more sick leave. The authors said causation still needed testing.
 
 ## What did the Surgeon General say about healthy workplaces?
 
@@ -421,5 +423,6 @@ The checklist points at managers as much as companies, and if you are one, [Am I
 - American Psychological Association, *Occupational Stress and Employee Control* (2003), on Robert Karasek, Administrative Science Quarterly 24, 285-308 (1979). https://www.apa.org/research/action/control
 - Mika Kivimäki and others, IPD-Work Consortium, *Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data* (2012). The Lancet 380(9852), 1491-1497. https://pmc.ncbi.nlm.nih.gov/articles/PMC3486012
 - Jerald Greenberg, *A Taxonomy of Organizational Justice Theories* (1987). Academy of Management Review 12(1), 9-22. https://doi.org/10.5465/amr.1987.4306437
+- Jason A. Colquitt, *Organizational Justice* (2012), book chapter on the term's history. University of Minnesota course reading. https://goal-lab.psych.umn.edu/orgpsych/readings/6.%20Organizational%20Justice/Colquitt%20(2012)%20Organizational%20Justice.pdf
 - Marko Elovainio, Mika Kivimäki and Jussi Vahtera, *Organizational justice: evidence of a new psychosocial predictor of health* (2002). American Journal of Public Health 92(1), 105-108. https://pmc.ncbi.nlm.nih.gov/articles/PMC1447369
 - Office of the US Surgeon General, *The US Surgeon General's Framework for Workplace Mental Health and Well-Being* (2022). US Department of Health and Human Services. https://www.hhs.gov/surgeongeneral/reports-and-publications/workplace-well-being/

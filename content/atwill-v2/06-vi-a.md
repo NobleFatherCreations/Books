@@ -446,7 +446,9 @@ Here's the usual path under federal law. A union organizer can walk you through 
 5. **Collect signed support.** With signatures from at least 30 percent of the group, you can petition the nearest NLRB regional office for an election. The election is decided by a majority of the votes cast.
 6. **Or ask for voluntary recognition.** An employer can recognize a union once it shows majority support, such as signed cards, without an NLRB election.
 
-Winning the election, or recognition, starts bargaining for a first contract. Federal rules on what happens when an employer breaks the law during a campaign changed in 2023 and have been challenged in court since, so ask an organizer or the NLRB regional office where they stand when you file.
+Winning the election, or recognition, starts bargaining for a first contract.
+
+Federal rules on what happens when an employer breaks the law during a campaign changed in 2023, in the NLRB's *Cemex* decision. As of December 2026 they're still being fought over in court (one federal appeals court rejected them in March 2026), so ask an organizer or the NLRB regional office where they stand when you file.
 
 ## Is the NLRB working right now?
 
@@ -518,6 +520,8 @@ When the fix has to come from outside the company, [The regulator](ch:the-regula
 - National Labor Relations Board, *Interfering with employee rights (Section 7 & 8(a)(1))*. https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/interfering-with-employee-rights-section-7-8a1
 - National Labor Relations Board, *How to Enforce Your Rights*. https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/how-to-enforce-your-rights-0
 - HR Dive, *Senate confirms NLRB nominees, restoring board quorum* (December 22, 2025). https://www.hrdive.com/news/nlrb-nominees-confirmed-quorum-restored/808540/
+- Morgan Lewis, *Sixth Circuit Rejects the NLRB's Cemex Bargaining Order Standard* (March 2026). https://www.morganlewis.com/pubs/2026/03/sixth-circuit-rejects-the-nlrbs-cemex-bargaining-order-standard
+- Supreme Court of the United States, docket No. 26-225, *Cemex Construction Materials Pacific, LLC v. NLRB* (petition denied October 19, 2026). https://www.supremecourt.gov/docket/docketfiles/html/public/26-225.html
 - National Labor Relations Board, *Summary of NLRB Decisions for Week of November 9-13, 2026*. https://www.nlrb.gov/cases-decisions/weekly-summaries-decisions/summary-of-nlrb-decisions-for-week-of-november-9-13-2026
 
 === the-regulator
@@ -736,7 +740,9 @@ Age claims under the ADEA work differently. You can sue 60 days after filing you
 
 ## Has the EEOC changed?
 
-Yes, in some ways, as of December 2026. The Commission went without a quorum from January 2025 until October 7, 2025, when the Senate confirmed Brittany Panuccio. Under Chair Andrea Lucas, the Commission voted in January 2026 to require its own approval for every new EEOC lawsuit, and withdrew its 2024 harassment guidance.
+Yes, in some ways, as of December 2026. The Commission went without a quorum from January 28, 2025, until the Senate confirmed Brittany Panuccio on October 7, 2025.
+
+Under Chair Andrea Lucas, the Commission voted 2 to 1 in January 2026 to require its own approval for almost every new EEOC lawsuit, and the next day withdrew its 2024 harassment guidance.
 
 The filing steps and deadlines on the EEOC's own pages haven't changed. If your claim involves gender identity, ask your state civil rights agency too, since many state laws name it directly, and [Discrimination at work](ch:discrimination-and-harassment) explains where federal law stands.
 
@@ -776,5 +782,7 @@ A free first call to a lawyer can tell you whether your deadline is 180 or 300 d
 - US Equal Employment Opportunity Commission, *Retaliation*. https://www.eeoc.gov/retaliation
 - US Equal Employment Opportunity Commission, *Fair Employment Practices Agencies (FEPAs) and Dual Filing*. https://www.eeoc.gov/fair-employment-practices-agencies-fepas-and-dual-filing
 - US Equal Employment Opportunity Commission, *EEOC Releases Fiscal Year 2026 Agency Financial Report* (November 16, 2026). https://www.eeoc.gov/newsroom/eeoc-releases-fiscal-year-2026-agency-financial-report
-- Holland & Knight, *Back in Business: EEOC's Restored Quorum Explained* (December 30, 2025). https://www.hklaw.com/en/insights/publications/2025/12/back-in-business-eeocs-restored-quorum-explained
-- Morgan Lewis, *Full Quorum at the EEOC Brings Increased Activity* (March 2026). https://www.morganlewis.com/pubs/2026/03/full-quorum-at-the-eeoc-brings-increased-activity
+- US Equal Employment Opportunity Commission, *The State of the EEOC: Frequently Asked Questions* (quorum lost January 28, 2025). https://www.eeoc.gov/wysk/state-eeoc-frequently-asked-questions
+- US Equal Employment Opportunity Commission, *Brittany Bull Panuccio Begins Tenure as EEOC Commissioner* (November 17, 2025). https://www.eeoc.gov/newsroom/brittany-bull-panuccio-begins-tenure-eeoc-commissioner
+- US Equal Employment Opportunity Commission, *Commission Votes: January 2026*. https://www.eeoc.gov/commission-votes-january-2026
+- US Equal Employment Opportunity Commission, *Resolution Concerning the Commission's Authority to Commence or Intervene in Litigation* (2026). https://www.eeoc.gov/resolution-concerning-commissions-authority-commence-or-intervene-litigation

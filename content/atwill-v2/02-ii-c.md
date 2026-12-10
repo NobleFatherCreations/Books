@@ -547,7 +547,7 @@ Usually for ordinary reasons. People are busy, awkward, unsure what's allowed, o
 
 Sometimes there's a reason on paper. A departing worker may have signed a severance agreement with confidentiality or non-disparagement terms, so even they may not be saying much. The federal rules on those clauses for private-sector workers are in flux as of December 2026, and [The severance agreement](ch:the-severance-agreement) covers where they stand.
 
-One federal limit is settled. Under the Speak Out Act of 2022, a nondisclosure or non-disparagement clause signed before a dispute arose can't be enforced in court to silence someone about sexual assault or sexual harassment.
+One federal limit is settled. Under the Speak Out Act of 2022, a nondisclosure or non-disparagement clause signed before a dispute arose can't be enforced in court to silence someone about sexual assault or sexual harassment. Lin Farley and her colleagues at Cornell settled on that second phrase in 1975.
 
 ## What does the silence tell everyone who stayed?
 
@@ -637,3 +637,4 @@ Erasure often runs through the people department, so Part III starts with a clea
 - Ethics and Compliance Initiative, *The State of Ethics and Compliance in the Workplace: U.S. Trends* (2024, from the 2023 Global Business Ethics Survey). https://www.ethics.org/wp-content/uploads/ECI-GBES-US-Trends-2024.pdf
 - OSHA Whistleblower Protection Program, *How to File a Whistleblower Complaint*. https://www.whistleblowers.gov/complaint_page
 - Legal Information Institute, Cornell Law School, *Defamation*. https://www.law.cornell.edu/wex/defamation
+- History.com, *Until 1975, "Sexual Harassment" Was the Menace With No Name*. https://www.history.com/articles/until-1975-sexual-harassment-was-the-menace-with-no-name
