@@ -410,8 +410,18 @@
    "title": "Your phone, your location, your accounts",
    "minutes": 6,
    "keyword": "wife tracking my phone",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to tell if my phone is being tracked",
+    "stalkerware on my phone",
+    "girlfriend threatening to post pictures"
+   ],
+   "decoder": [
+    "location-tracking",
+    "device-access-demands",
+    "account-control",
+    "smart-home-coercion",
+    "intimate-image-abuse"
+   ],
    "heavy": false,
    "new": true
   },
@@ -422,8 +432,16 @@
    "title": "Money",
    "minutes": 8,
    "keyword": "wife controls all the money",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "financial abuse by wife",
+    "she opened credit cards in my name",
+    "coerced debt"
+   ],
+   "decoder": [
+    "financial-control",
+    "moving-goalposts",
+    "coerced-debt"
+   ],
    "heavy": false
   },
   {
@@ -433,8 +451,15 @@
    "title": "Your friends, one at a time",
    "minutes": 7,
    "keyword": "wife isolating me from friends",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "wife isolating me from family",
+    "no friends since marriage",
+    "girlfriend won't let me see friends"
+   ],
+   "decoder": [
+    "isolation",
+    "ostracism"
+   ],
    "heavy": false
   },
   {
@@ -444,8 +469,15 @@
    "title": "Sex as currency",
    "minutes": 8,
    "keyword": "wife uses sex to control me",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "wife withholds sex as punishment",
+    "pressured into sex by girlfriend",
+    "reproductive coercion men"
+   ],
+   "decoder": [
+    "sexual-coercion",
+    "reproductive-coercion"
+   ],
    "heavy": true
   },
   {
@@ -455,8 +487,15 @@
    "title": "When it was sexual assault",
    "minutes": 6,
    "keyword": "can a man be raped by a woman",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can a man be raped by his wife",
+    "made to penetrate",
+    "girlfriend forced me to have sex"
+   ],
+   "decoder": [
+    "minimization",
+    "sexual-coercion"
+   ],
    "heavy": true,
    "new": true
   },

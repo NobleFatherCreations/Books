@@ -23,3 +23,13 @@ Writers append each named idea, its originator and year, with the source. These 
 - NISVS (National Intimate Partner and Sexual Violence Survey): CDC survey, defined in the-numbers-honestly (home). https://cdc.gov/nisvs/media/pdfs/intimatepartnerviolence-brief.pdf
 - National Crime Victimization Survey: Bureau of Justice Statistics. Chapter: the-numbers-honestly. https://bjs.ojp.gov/document/cv24.pdf
 - Decoder page names used as labels only: Silence Installation, Isolation, Competitive Victimhood, Minimization, Credibility Theft, Victim Blaming, Target Selection, Echo Chamber Construction.
+
+## 02-ii-b
+
+- Coerced debt: Angela K. Littwin, *Coerced Debt: The Role of Consumer Credit in Domestic Violence*, California Law Review 100:951 (2012); credited as the first study of the idea as a distinct concept (Adams, Littwin, Kennedy and Beeble 2025, who note Brewster 2003 described similar conduct without the term). Chapter: money (home). https://law.utexas.edu/faculty/uploads/publication_files/describing-coerced-debt.pdf
+- Sexual coercion; made to penetrate; contact sexual violence: CDC NISVS survey terms, used with the CDC's definitions (2023/2024 IPV Data Brief, 2026). Chapters: sex-as-currency (sexual coercion home), when-it-was-sexual-assault (made to penetrate home). https://cdc.gov/nisvs/media/pdfs/intimatepartnerviolence-brief.pdf
+- Reproductive coercion: used as CDC researchers measure it (Basile et al. 2019, NISVS 2010-2012). Who coined it was not verified; no coiner credited. Chapter: sex-as-currency. https://pmc.ncbi.nlm.nih.gov/articles/PMC7274854
+- Stalkerware: used as the Federal Trade Commission uses it ("also called spyware"); coiner not verified, none credited. Chapter: your-phone-your-location-your-accounts. https://consumer.ftc.gov/articles/stalkerware-what-know
+- Friendship recession: Daniel A. Cox, Survey Center on American Life (2021). Chapter: your-friends-one-at-a-time. https://www.americansurveycenter.org/commentary/american-men-suffer-a-friendship-recession/
+- Tech monitoring, isolation, financial abuse: plain descriptive terms defined in the book's own words (homes: your-phone-your-location-your-accounts, your-friends-one-at-a-time, money); not coinages.
+- Decoder page names used as labels only: Location Tracking, Device Access Demands, Account Control, Smart-Home Coercion, Intimate Image Abuse, Financial Control, Moving Goalposts, Coerced Debt, Isolation, Ostracism, Sexual Coercion, Reproductive Coercion, Minimization.

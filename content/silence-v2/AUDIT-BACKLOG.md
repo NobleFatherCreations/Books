@@ -5,3 +5,9 @@
 - [ ] VAWA 2013 nondiscrimination: stated briefly in the stance chapter; full home is shelters-for-men. Check they agree.
 - [ ] Pilot chapters (is-this-abuse, coercive-control-named) restate NISVS figures now homed in the-numbers-honestly: shorten to links where repeated.
 - [ ] "Manosphere": no reliable coiner found; glossary says origin unclear.
+
+## From 02-ii-b (2026-12-10)
+- [ ] California coerced-debt law read on LegiScan (leginfo didn't load): confirm on leginfo.legislature.ca.gov.
+- [ ] Marital-rape line rests on the Hotline's page: find a primary or legal-scholarship source, or keep it general.
+- [ ] Decoder: Body Autonomy Violations is institutional control of the body; don't list it for the sexual-violence chapters (writer used Sexual Coercion and Minimization).
+- [ ] Tool note: the 7-word repeat printout flags the Hotline line in every chapter (hyphenated number vs repeat_ok); not a gate, cosmetic.
