@@ -1198,8 +1198,15 @@
    "title": "Military men and veterans",
    "minutes": 6,
    "keyword": "military domestic abuse male victim",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "military family advocacy program",
+    "restricted report domestic abuse",
+    "military husband abused by wife",
+    "veteran domestic violence help"
+   ],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1210,8 +1217,16 @@
    "title": "Immigration, visas, and status",
    "minutes": 8,
    "keyword": "wife threatens immigration",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "VAWA for men",
+    "battered spouse waiver",
+    "wife threatening deportation",
+    "U visa domestic violence"
+   ],
+   "decoder": [
+    "status-threats",
+    "document-confiscation"
+   ],
    "heavy": false
   },
   {
@@ -1221,8 +1236,16 @@
    "title": "Teen boys and young men",
    "minutes": 6,
    "keyword": "abusive girlfriend teen boy",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "my girlfriend hits me",
+    "girlfriend checks my phone",
+    "teen dating abuse boys",
+    "Title IX dating violence"
+   ],
+   "decoder": [
+    "device-access-demands",
+    "love-bombing"
+   ],
    "heavy": false,
    "new": true
   },

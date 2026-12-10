@@ -63,3 +63,11 @@
 - [ ] No national LGBTQ+ anti-violence line confirmed operating; NYC AVP left out.
 - [ ] No trans-men-specific partner-violence figure (2022 USTS early report lacks it); recheck if full report is out.
 - [ ] Executive Order 14168 vs VAWA gender-identity condition: hand-read trans-men for balance and accuracy at review.
+
+## From 07-vii-b (2026-12-10)
+- [ ] USCIS U visa and scam pages still unreachable; U visa lines rest on the statute and eCFR, notario warning cites the FTC. Recheck uscis.gov at freeze.
+- [ ] 8 CFR 106.2 fee page read from an eCFR copy dated Aug 2026; recheck at freeze.
+- [ ] DoDI 6400.06 restricted-report exceptions not listed in full (fetch cut off); Lautenberg separation rule only from a 2005 USMC notice (not stated).
+- [ ] Teen dating violence figure for boys uses CDC 2021 (6.7%); 2023 YRBS denominator unclear.
+- [ ] National Human Trafficking Hotline site now says "Operated by Compass Connections"; check any operator name in the book (04-iv-a too).
+- [ ] Grade 8 for teen-boys-and-young-men isn't enforced by the audit (part cap 10); it reads at 5.0, fine.
