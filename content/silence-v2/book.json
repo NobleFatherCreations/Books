@@ -15,7 +15,9 @@
  ],
  "chapter_class": {
   "crisis": "heavy",
-  "legal_parts": []
+  "legal_parts": [
+   "v"
+  ]
  },
  "gate": {
   "para_warn": 60,

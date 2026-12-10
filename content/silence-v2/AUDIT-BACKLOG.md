@@ -107,3 +107,9 @@
 - [x] Deaf Hotline line added to book.json repeat_ok; part viii blurb no longer mentions the back-page chapter.
 - [ ] No Canadian national men's line confirmed; outside-the-us uses 211. sheltersafe.ca left out (women's shelters).
 - [ ] Long After find-help page tells US Deaf callers to search; could give 1-855-812-1001 (Long After is frozen; log in OPEN-ITEMS).
+
+## Book-wide checks after writing (2026-12-10)
+- [x] remake-audit --all --written: 81 chapters, 0 failing, 0 warnings, 0 repeated sentences.
+- [x] First full build (library/_undeployed/silence-v5): findability passes after the engine gave ### subheadings ids (Long After proof still 108/108 identical). Share card carried "46 chapters"; repainted to "81 chapters" (same face and colour).
+- [x] Credit gate: parentification (Boszormenyi-Nagy and Spark 1973) and whataboutism (tu quoque) credited; gate passes.
+- [ ] Tier B terms not credited: love bombing, flying monkeys, catfishing. Credit at first use (origins: love bombing, 1970s use around the Unification Church; flying monkeys, The Wizard of Oz, pop-psychology origin unclear; catfishing, the 2010 film Catfish) after checking, and add glossary entries for these plus parentification and tu quoque.

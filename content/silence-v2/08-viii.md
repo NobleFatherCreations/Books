@@ -185,7 +185,7 @@ Johnson built this mostly from research on violence against women, and he argues
 
 ## Why do people say "we both do it"?
 
-Sometimes because it's true. Sometimes because it's a way out. Whoever holds more power can turn a clear pattern into something that sounds even, so it becomes nobody's fault. The Decoder calls that move [False Equivalence](/playbook/false-equivalence), and its cousin [Whataboutism](/playbook/whataboutism) answers every complaint with an older one.
+Sometimes because it's true. Sometimes because it's a way out. Whoever holds more power can turn a clear pattern into something that sounds even, so it becomes nobody's fault. The Decoder calls that move [False Equivalence](/playbook/false-equivalence), and its cousin [Whataboutism](/playbook/whataboutism) answers every complaint with an older one. Logicians have an old Latin name for that dodge: tu quoque, "you too."
 
 Watch for it from either side, yourself included. A man who shoved his partner once in a year of being controlled is in a different place from a man who controls his partner and was shoved once.
 

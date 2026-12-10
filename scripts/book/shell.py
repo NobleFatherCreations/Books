@@ -125,8 +125,13 @@ def md(body):
                 hid += "-2"
             used.add(hid)
             out.append(f'<h2 id="{hid}">{inline(text)}</h2>'); i += 1; continue
-        if ln.startswith("### "):
-            out.append(f"<h3>{inline(ln[4:].strip())}</h3>"); i += 1; continue
+        if ln.startswith("### "):   # 2026-12-10: h3 gets an id too (citeable; the SEO check wants every heading addressable)
+            text = ln[4:].strip()
+            hid = S.slugify(text, 60)
+            while hid in used:
+                hid += "-2"
+            used.add(hid)
+            out.append(f'<h3 id="{hid}">{inline(text)}</h3>'); i += 1; continue
         if ln.startswith(">"):
             block = []
             while i < len(lines) and lines[i].startswith(">"):
