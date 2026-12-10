@@ -71,3 +71,19 @@ Writers append here anything they could not verify on an official source. Each l
 - stay-or-pay-clauses: whether the FLSA "free and clear" rule (29 CFR 531.35) reaches a training repayment turns on facts; the chapter sends readers to DOL or their state labor department rather than saying it applies.
 - the-severance-agreement: "States treat severance differently when you apply for unemployment" is general; no state-by-state source was checked. Defers to unemployment-benefits.
 - the-severance-agreement: EEOC Q&A on waivers is dated 2009; a newer EEOC page was not found.
+
+## 03-iii-b (written 2026-12-10)
+
+- when-your-visa-depends-on-the-job: DHS proposal to eliminate the 60-day grace period (FR Sep 11, 2026, doc 2026-18631; comments closed Nov 10, 2026) is stated as proposed and not in effect. No final rule found as of Dec 10, 2026 (federalregister.gov plus a Cozen O'Connor alert). Recheck before every redeploy; if final, rewrite the grace-period section, summary, short and recall line.
+- when-your-visa-depends-on-the-job: H-2A Fact Sheet 26 is dated 2010; the 2024 Farmworker Protection Rule's status was in flux in 2025-2026 (enforcement suspended, rescission proposed). The chapter states only long-standing H-2A protections and says "parts are in dispute". Recheck.
+- when-your-visa-depends-on-the-job: National Human Trafficking Hotline operator (Compass Connections, HHS-funded) changed recently; the number, text line and TTY were checked on humantraffickinghotline.org. Recheck yearly.
+- when-your-visa-depends-on-the-job: the $100,000 H-1B fee, DALE deferred action and AEWR figures were deliberately left out as too volatile.
+- contract-classification-and-the-gig-line: DOL's 2026 contractor rule takes effect Jan 22, 2027. After that date, change "takes effect" to "took effect" and recheck for litigation.
+- contract-classification-and-the-gig-line: Castellanos (Prop 22 upheld) dated July 2024 from search results; the opinion page was not read in full.
+- contract-classification-and-the-gig-line: "Form 8919 lets some misclassified workers pay only the employee share" is from general IRS guidance; the form page itself was not opened.
+- salaried-doesnt-mean-no-overtime: California, New York and Washington 2026 salary floors change every January; recheck yearly. $35,568 is the writer's own arithmetic ($684 x 52).
+- wage-theft-in-its-ordinary-forms: EPI 2017 estimates use 2013-2015 CPS data and cover minimum wage violations in the ten largest states only. The "$16 a week / $800 a year" example is the writer's own arithmetic.
+- algorithmic-management: Lee et al. (CHI 2015) credited as using the term; first coinage not confirmed. Minnesota TNC pay rates rise in 2027 ($1.33/mile, $0.32/minute); recheck. Seattle's city investigation power starts June 1, 2027.
+- surveillance: New York 52-c effective date (May 7, 2022) is from law firm sources. Connecticut PA 26-73 penalty amounts are from Ogletree, not the act text; the chapter states no Connecticut penalty. APA figures are correlations from one 2023 survey.
+- references-and-blacklisting: SHRM's "limited reference" description (2021) is descriptive, not a legal rule. No count of states with reference-immunity laws is given, on purpose.
+- safety line: the required line "If you're in danger right now, call 911." trips the book-wide 7-word repeat check ("you're in danger right now call 911"), because the repeat_ok entry starts with "if". Needs an owner decision on the allow list, not a rewrite.

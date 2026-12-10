@@ -60,3 +60,14 @@ Writers append each named idea, its originator and year, with the source. These 
 - Garden leave: statutory term in Massachusetts General Laws c.149, §24L ("garden leave clause"). Not credited to a person.
 - Stay-or-pay, forced arbitration, severance, non-disparagement: plain legal and policy terms. Not credited to a person.
 - Decoder page names used as labels only: HR Shielding, Silence as Policy, Institutional Betrayal, Systemic Entrapment, Legal / Administrative Threats, Debt Bondage, The Debt Prison, Paid Silence, Managed Exit.
+
+## 03-iii-b
+
+- Algorithmic management: used by Min Kyung Lee, Daniel Kusbit, Evan Metsky and Laura Dabbish in "Working with Machines", CHI 2015. First coinage not confirmed; the chapter credits their use only. https://minlee.ischool.utexas.edu/materials/Publication/2015-CHI_algorithmic_management.pdf
+- ABC test: statutory (California Labor Code 2775; Massachusetts G.L. c.149 §148B; New Jersey). Not credited to a person. Borello named after S.G. Borello & Sons v. Department of Industrial Relations (Cal. 1989), named only.
+- Economic reality test: DOL/court term for the FLSA contractor test. Not credited to a person.
+- Exempt, non-exempt, primary duty, highly compensated employee, salary basis: FLSA regulatory terms (29 CFR Part 541).
+- Wage theft: common policy term (EPI and DOL usage). Not credited to a person.
+- Service letter, blacklisting: statutory terms (Missouri RSMo 290.140; California Labor Code 1050; Texas Labor Code 52.031).
+- Grace period, compelling circumstances EAD, nonproductive time, T visa, U visa: DHS/USCIS/DOL regulatory terms.
+- Decoder page names used as labels only: Buried Consent, Language Laundering, Labor Extraction, Micromanagement, Black-Box Decisions, Guilt-Tripping, Monitoring & Surveillance, Location Tracking, Status Threats, Legal / Administrative Threats, Document Confiscation, Debt Bondage, Smear Campaigns.

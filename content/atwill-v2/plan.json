@@ -749,9 +749,13 @@
    "title": "Contract, classification, and the gig line",
    "minutes": 7,
    "keyword": "independent contractor vs employee",
-   "keywords2": [],
+   "keywords2": [
+    "misclassified as independent contractor",
+    "ABC test",
+    "1099 worker rights"
+   ],
    "decoder": [
-    "administrative-escalation"
+    "buried-consent"
    ],
    "heavy": false
   },
@@ -762,8 +766,14 @@
    "title": "Salaried doesn’t mean no overtime",
    "minutes": 6,
    "keyword": "salaried employee overtime",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "exempt vs non-exempt",
+    "overtime salary threshold 2026",
+    "assistant manager overtime"
+   ],
+   "decoder": [
+    "language-laundering"
+   ],
    "heavy": false,
    "new": true
   },
@@ -774,8 +784,14 @@
    "title": "Wage theft in its ordinary forms",
    "minutes": 7,
    "keyword": "wage theft",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "unpaid wages",
+    "off the clock work",
+    "meal break deduction"
+   ],
+   "decoder": [
+    "labor-extraction"
+   ],
    "heavy": false
   },
   {
@@ -785,10 +801,15 @@
    "title": "Algorithmic management",
    "minutes": 6,
    "keyword": "algorithmic management",
-   "keywords2": [],
+   "keywords2": [
+    "app deactivation appeal",
+    "warehouse quota law",
+    "gig worker deactivation"
+   ],
    "decoder": [
     "micromanagement",
-    "behavior-control"
+    "behavior-control",
+    "black-box-decisions"
    ],
    "heavy": false
   },
@@ -799,7 +820,11 @@
    "title": "Surveillance",
    "minutes": 7,
    "keyword": "employee monitoring",
-   "keywords2": [],
+   "keywords2": [
+    "is it legal for my employer to monitor me",
+    "workplace surveillance laws",
+    "employee monitoring notice"
+   ],
    "decoder": [
     "location-tracking",
     "monitoring-surveillance",
@@ -814,9 +839,16 @@
    "title": "When your visa depends on the job",
    "minutes": 6,
    "keyword": "H-1B worker rights",
-   "keywords2": [],
+   "keywords2": [
+    "H-1B laid off 60 days",
+    "H-1B benched without pay",
+    "labor trafficking signs"
+   ],
    "decoder": [
-    "legal-administrative-threats"
+    "legal-administrative-threats",
+    "status-threats",
+    "document-confiscation",
+    "debt-bondage"
    ],
    "heavy": true,
    "new": true
@@ -828,7 +860,11 @@
    "title": "References and blacklisting",
    "minutes": 6,
    "keyword": "what can a former employer say about you",
-   "keywords2": [],
+   "keywords2": [
+    "bad reference from former employer",
+    "employer blacklisting",
+    "service letter law"
+   ],
    "decoder": [
     "smear-campaigns"
    ],
