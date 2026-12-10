@@ -1,110 +1,198 @@
 {
  "parts": [
   {
+   "id": "start",
+   "title": "Start here",
+   "blurb": "Find your situation, get safe if you need to, and learn how this book works.",
+   "chapters": [
+    "where-are-you-right-now",
+    "if-youre-not-safe-at-work",
+    "how-to-use-this-book"
+   ]
+  },
+  {
    "id": "i",
    "title": "The frame",
-   "blurb": "Why work deserves the same scrutiny as any other room in this library — and the gradient that stops the rest of the book from over-reading an ordinary bad job.",
+   "blurb": "What “at will” really means, why work deserves the same scrutiny as any other room, and how to tell a bad job from a coercive one.",
    "chapters": [
     "most-of-your-waking-life-happens-here",
+    "what-at-will-actually-means",
     "were-a-family",
     "where-the-power-actually-sits",
     "passion-as-a-wage-discount",
-    "a-bad-job-versus-a-coercive-one"
+    "a-bad-job-versus-a-coercive-one",
+    "toxic-or-illegal",
+    "why-its-so-hard-to-leave"
    ]
   },
   {
    "id": "ii",
    "title": "The moves",
-   "blurb": "The Fractal’s eight-stage architecture, applied explicitly to a payslip.",
+   "blurb": "The Fractal’s eight-stage architecture, applied to a payslip: the tactics, what they look like on a Tuesday, and what to do.",
    "chapters": [
     "the-moving-target",
     "manufactured-urgency-as-a-permanent-state",
     "recognition-instead-of-pay",
     "isolation",
+    "the-favourite-and-the-rest",
+    "gaslighting-at-work",
     "the-performance-review-as-an-instrument",
     "the-improvement-plan-that-is-a-termination",
+    "being-managed-out",
+    "what-retaliation-looks-like",
     "information-asymmetry",
+    "credit-theft-and-the-scapegoat",
     "the-loyalty-debt",
     "overwork-as-identity",
+    "the-after-hours-leash",
+    "bullying-and-mobbing",
     "the-one-who-left-and-was-erased"
    ]
   },
   {
    "id": "iii",
    "title": "The machinery",
-   "blurb": "Contracts, NDAs, arbitration, algorithms, and surveillance — the instruments that make workplace power durable.",
+   "blurb": "Contracts, NDAs, arbitration, pay rules, algorithms and surveillance: the instruments that make workplace power last.",
    "chapters": [
     "hr-is-not-your-friend",
     "the-nda",
     "non-competes",
     "the-arbitration-clause-you-signed",
+    "stay-or-pay-clauses",
+    "the-severance-agreement",
     "contract-classification-and-the-gig-line",
+    "salaried-doesnt-mean-no-overtime",
+    "wage-theft-in-its-ordinary-forms",
     "algorithmic-management",
     "surveillance",
-    "wage-theft-in-its-ordinary-forms"
+    "when-your-visa-depends-on-the-job",
+    "references-and-blacklisting"
    ]
   },
   {
    "id": "iv",
    "title": "Who is doing it",
-   "blurb": "Positions in a structure, not villains — including the position where nobody chose this at all.",
+   "blurb": "Positions in a structure, not villains, including the position where nobody chose this at all.",
    "chapters": [
     "the-founder",
+    "is-my-boss-a-narcissist",
     "the-manager-who-is-also-trapped",
     "the-peer-who-enforces",
+    "when-its-the-customer",
+    "small-company-family-business",
     "the-board-and-the-money-behind-it",
     "nobody"
    ]
   },
   {
    "id": "v",
-   "title": "What you’re actually owed",
-   "blurb": "The floor, in categories rather than statutes, because the statutes are different wherever you are.",
+   "title": "What you’re owed",
+   "blurb": "The floor under US law: federal rules first, then where your state goes further.",
    "chapters": [
     "what-a-contract-should-contain",
     "hours-breaks-and-the-law-where-you-are",
+    "your-right-to-talk-about-pay",
     "what-a-manager-may-not-require",
     "discrimination-and-harassment",
+    "sexual-harassment-at-work",
+    "sick-leave-family-leave-and-disability",
+    "pregnancy-and-new-parents",
     "health-and-safety",
+    "hurt-at-work",
+    "can-i-record-at-work",
     "if-youre-dismissed",
+    "unemployment-benefits",
     "where-to-check"
    ]
   },
   {
    "id": "vi",
    "title": "Your options",
-   "blurb": "The actual sequence — documentation, internal routes, collective routes, external routes — not just “just quit.”",
+   "blurb": "The actual sequence: documentation, internal routes, collective routes, outside agencies and leaving well.",
    "chapters": [
     "documentation-starting-today",
     "raising-it-internally",
     "the-grievance",
     "collective-action",
     "the-regulator",
+    "filing-an-eeoc-charge",
     "legal-advice-with-no-money",
-    "leaving-well",
-    "whistleblowing"
+    "whistleblowing",
+    "if-you-cant-leave-yet",
+    "job-hunting-while-its-happening",
+    "looking-after-yourself-while-you-fight",
+    "leaving-well"
    ]
   },
   {
    "id": "vii",
+   "title": "After",
+   "blurb": "Spotting it before you sign, and getting your footing back at the next job.",
+   "chapters": [
+    "spotting-it-in-the-interview",
+    "after-a-toxic-job",
+    "what-a-good-workplace-actually-looks-like"
+   ]
+  },
+  {
+   "id": "viii",
    "title": "The ledger",
-   "blurb": "The mirror, the reference sample, what this book might have wrong, and what actually changes at scale.",
+   "blurb": "The mirror, the good manager in a bad system, what this book might have wrong, and what changes at scale.",
    "chapters": [
     "am-i-the-manager-doing-this",
-    "what-a-good-workplace-actually-looks-like",
+    "the-good-manager-in-a-bad-system",
     "what-this-book-might-have-wrong",
+    "terms-and-who-coined-them",
     "what-changes-at-scale"
    ]
   }
  ],
  "chapters": [
   {
+   "slug": "where-are-you-right-now",
+   "part": "start",
+   "n": 1,
+   "title": "Where are you right now?",
+   "minutes": 6,
+   "keyword": "what to do if your boss is treating you unfairly",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "if-youre-not-safe-at-work",
+   "part": "start",
+   "n": 2,
+   "title": "If you’re not safe at work",
+   "minutes": 6,
+   "keyword": "what to do if you feel unsafe at work",
+   "keywords2": [],
+   "decoder": [
+    "fear-installation"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "how-to-use-this-book",
+   "part": "start",
+   "n": 3,
+   "title": "How to use this book",
+   "minutes": 6,
+   "keyword": "workplace rights guide",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "most-of-your-waking-life-happens-here",
    "part": "i",
-   "n": 1,
+   "n": 4,
    "title": "Most of your waking life happens here",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "coercive workplace",
    "keywords2": [],
    "decoder": [
     "isolation",
@@ -113,12 +201,26 @@
    "heavy": false
   },
   {
+   "slug": "what-at-will-actually-means",
+   "part": "i",
+   "n": 5,
+   "title": "What “at will” actually means",
+   "minutes": 6,
+   "keyword": "what does at will employment mean",
+   "keywords2": [],
+   "decoder": [
+    "legal-administrative-threats"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "were-a-family",
    "part": "i",
-   "n": 2,
+   "n": 6,
    "title": "“We’re a family”",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "we're a family workplace red flag",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -126,10 +228,10 @@
   {
    "slug": "where-the-power-actually-sits",
    "part": "i",
-   "n": 3,
+   "n": 7,
    "title": "Where the power actually sits",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "power imbalance at work",
    "keywords2": [],
    "decoder": [
     "plausible-deniability"
@@ -139,10 +241,10 @@
   {
    "slug": "passion-as-a-wage-discount",
    "part": "i",
-   "n": 4,
+   "n": 8,
    "title": "Passion as a wage discount",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "passion exploitation at work",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -150,10 +252,10 @@
   {
    "slug": "a-bad-job-versus-a-coercive-one",
    "part": "i",
-   "n": 5,
+   "n": 9,
    "title": "A bad job versus a coercive one",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "bad job or toxic workplace",
    "keywords2": [],
    "decoder": [
     "manufactured-urgency",
@@ -162,12 +264,38 @@
    "heavy": false
   },
   {
+   "slug": "toxic-or-illegal",
+   "part": "i",
+   "n": 10,
+   "title": "Toxic or illegal?",
+   "minutes": 6,
+   "keyword": "is a toxic work environment illegal",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "why-its-so-hard-to-leave",
+   "part": "i",
+   "n": 11,
+   "title": "Why it’s so hard to leave",
+   "minutes": 6,
+   "keyword": "why can't I quit my toxic job",
+   "keywords2": [],
+   "decoder": [
+    "route-the-sunk-cost-prison"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "the-moving-target",
    "part": "ii",
-   "n": 6,
+   "n": 12,
    "title": "The moving target",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "moving the goalposts at work",
    "keywords2": [],
    "decoder": [
     "isolation"
@@ -177,10 +305,10 @@
   {
    "slug": "manufactured-urgency-as-a-permanent-state",
    "part": "ii",
-   "n": 7,
+   "n": 13,
    "title": "Manufactured urgency as a permanent state",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "false urgency at work",
    "keywords2": [],
    "decoder": [
     "manufactured-urgency"
@@ -190,10 +318,10 @@
   {
    "slug": "recognition-instead-of-pay",
    "part": "ii",
-   "n": 8,
+   "n": 14,
    "title": "Recognition instead of pay",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "recognition instead of a raise",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -201,10 +329,10 @@
   {
    "slug": "isolation",
    "part": "ii",
-   "n": 9,
+   "n": 15,
    "title": "Isolation",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "isolation at work",
    "keywords2": [],
    "decoder": [
     "isolation"
@@ -212,12 +340,40 @@
    "heavy": false
   },
   {
+   "slug": "the-favourite-and-the-rest",
+   "part": "ii",
+   "n": 16,
+   "title": "The favourite and the rest",
+   "minutes": 6,
+   "keyword": "favoritism at work",
+   "keywords2": [],
+   "decoder": [
+    "divide-and-conquer"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "gaslighting-at-work",
+   "part": "ii",
+   "n": 17,
+   "title": "Gaslighting at work",
+   "minutes": 6,
+   "keyword": "gaslighting at work",
+   "keywords2": [],
+   "decoder": [
+    "gaslighting"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "the-performance-review-as-an-instrument",
    "part": "ii",
-   "n": 10,
+   "n": 18,
    "title": "The performance review as an instrument",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "unfair performance review",
    "keywords2": [],
    "decoder": [
     "managed-exit",
@@ -228,10 +384,10 @@
   {
    "slug": "the-improvement-plan-that-is-a-termination",
    "part": "ii",
-   "n": 11,
+   "n": 19,
    "title": "The improvement plan that is a termination",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "performance improvement plan",
    "keywords2": [],
    "decoder": [
     "moving-goalposts"
@@ -239,23 +395,64 @@
    "heavy": false
   },
   {
+   "slug": "being-managed-out",
+   "part": "ii",
+   "n": 20,
+   "title": "Being managed out",
+   "minutes": 6,
+   "keyword": "signs you are being managed out",
+   "keywords2": [],
+   "decoder": [
+    "managed-out-through-exhaustion"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "what-retaliation-looks-like",
+   "part": "ii",
+   "n": 21,
+   "title": "What retaliation looks like",
+   "minutes": 6,
+   "keyword": "retaliation at work",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "information-asymmetry",
    "part": "ii",
-   "n": 12,
+   "n": 22,
    "title": "Information asymmetry",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "information withheld at work",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
+   "slug": "credit-theft-and-the-scapegoat",
+   "part": "ii",
+   "n": 23,
+   "title": "Credit theft and the scapegoat",
+   "minutes": 6,
+   "keyword": "boss takes credit for my work",
+   "keywords2": [],
+   "decoder": [
+    "credit-theft",
+    "scapegoating"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "the-loyalty-debt",
    "part": "ii",
-   "n": 13,
+   "n": 24,
    "title": "The loyalty debt",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "loyalty to employer",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -263,21 +460,47 @@
   {
    "slug": "overwork-as-identity",
    "part": "ii",
-   "n": 14,
+   "n": 25,
    "title": "Overwork as identity",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "burnout at work",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
+   "slug": "the-after-hours-leash",
+   "part": "ii",
+   "n": 26,
+   "title": "The after-hours leash",
+   "minutes": 6,
+   "keyword": "boss texting after hours",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "bullying-and-mobbing",
+   "part": "ii",
+   "n": 27,
+   "title": "Bullying and mobbing",
+   "minutes": 6,
+   "keyword": "workplace bullying",
+   "keywords2": [],
+   "decoder": [
+    "mobbing"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "the-one-who-left-and-was-erased",
    "part": "ii",
-   "n": 15,
+   "n": 28,
    "title": "The one who left and was erased",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "coworkers after you quit",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -285,10 +508,10 @@
   {
    "slug": "hr-is-not-your-friend",
    "part": "iii",
-   "n": 16,
+   "n": 29,
    "title": "HR is not your friend",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "is HR on my side",
    "keywords2": [],
    "decoder": [
     "performance-framework-manipulation"
@@ -298,10 +521,10 @@
   {
    "slug": "the-nda",
    "part": "iii",
-   "n": 17,
+   "n": 30,
    "title": "The NDA",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "employee NDA",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -309,10 +532,10 @@
   {
    "slug": "non-competes",
    "part": "iii",
-   "n": 18,
+   "n": 31,
    "title": "Non-competes",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "non-compete agreement",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -320,10 +543,10 @@
   {
    "slug": "the-arbitration-clause-you-signed",
    "part": "iii",
-   "n": 19,
+   "n": 32,
    "title": "The arbitration clause you signed",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "forced arbitration employment",
    "keywords2": [],
    "decoder": [
     "legal-abuse"
@@ -331,12 +554,38 @@
    "heavy": false
   },
   {
+   "slug": "stay-or-pay-clauses",
+   "part": "iii",
+   "n": 33,
+   "title": "Stay-or-pay clauses",
+   "minutes": 6,
+   "keyword": "training repayment agreement",
+   "keywords2": [],
+   "decoder": [
+    "obligation-contracts"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-severance-agreement",
+   "part": "iii",
+   "n": 34,
+   "title": "The severance agreement",
+   "minutes": 6,
+   "keyword": "severance agreement",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "contract-classification-and-the-gig-line",
    "part": "iii",
-   "n": 20,
+   "n": 35,
    "title": "Contract, classification, and the gig line",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "independent contractor vs employee",
    "keywords2": [],
    "decoder": [
     "administrative-escalation"
@@ -344,12 +593,35 @@
    "heavy": false
   },
   {
+   "slug": "salaried-doesnt-mean-no-overtime",
+   "part": "iii",
+   "n": 36,
+   "title": "Salaried doesn’t mean no overtime",
+   "minutes": 6,
+   "keyword": "salaried employee overtime",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "wage-theft-in-its-ordinary-forms",
+   "part": "iii",
+   "n": 37,
+   "title": "Wage theft in its ordinary forms",
+   "minutes": 7,
+   "keyword": "wage theft",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
    "slug": "algorithmic-management",
    "part": "iii",
-   "n": 21,
+   "n": 38,
    "title": "Algorithmic management",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "algorithmic management",
    "keywords2": [],
    "decoder": [
     "micromanagement",
@@ -360,10 +632,10 @@
   {
    "slug": "surveillance",
    "part": "iii",
-   "n": 22,
+   "n": 39,
    "title": "Surveillance",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "employee monitoring",
    "keywords2": [],
    "decoder": [
     "location-tracking",
@@ -373,34 +645,63 @@
    "heavy": false
   },
   {
-   "slug": "wage-theft-in-its-ordinary-forms",
+   "slug": "when-your-visa-depends-on-the-job",
    "part": "iii",
-   "n": 23,
-   "title": "Wage theft in its ordinary forms",
-   "minutes": 7,
-   "keyword": "",
+   "n": 40,
+   "title": "When your visa depends on the job",
+   "minutes": 6,
+   "keyword": "H-1B worker rights",
    "keywords2": [],
-   "decoder": [],
-   "heavy": false
+   "decoder": [
+    "legal-administrative-threats"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "references-and-blacklisting",
+   "part": "iii",
+   "n": 41,
+   "title": "References and blacklisting",
+   "minutes": 6,
+   "keyword": "what can a former employer say about you",
+   "keywords2": [],
+   "decoder": [
+    "smear-campaigns"
+   ],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "the-founder",
    "part": "iv",
-   "n": 24,
+   "n": 42,
    "title": "The founder",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "toxic founder",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
+   "slug": "is-my-boss-a-narcissist",
+   "part": "iv",
+   "n": 43,
+   "title": "Is my boss a narcissist?",
+   "minutes": 6,
+   "keyword": "narcissistic boss",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "the-manager-who-is-also-trapped",
    "part": "iv",
-   "n": 25,
+   "n": 44,
    "title": "The manager who is also trapped",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "bad manager under pressure",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -408,10 +709,10 @@
   {
    "slug": "the-peer-who-enforces",
    "part": "iv",
-   "n": 26,
+   "n": 45,
    "title": "The peer who enforces",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "toxic coworker",
    "keywords2": [],
    "decoder": [
     "unwritten-rules"
@@ -419,12 +720,36 @@
    "heavy": false
   },
   {
+   "slug": "when-its-the-customer",
+   "part": "iv",
+   "n": 46,
+   "title": "When it’s the customer",
+   "minutes": 6,
+   "keyword": "harassment by customers",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "small-company-family-business",
+   "part": "iv",
+   "n": 47,
+   "title": "Small companies and family businesses",
+   "minutes": 6,
+   "keyword": "small business employee rights",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "the-board-and-the-money-behind-it",
    "part": "iv",
-   "n": 27,
+   "n": 48,
    "title": "The board and the money behind it",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "private equity layoffs",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -432,10 +757,10 @@
   {
    "slug": "nobody",
    "part": "iv",
-   "n": 28,
+   "n": 49,
    "title": "Nobody",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "systemic workplace harm",
    "keywords2": [],
    "decoder": [
     "administrative-escalation",
@@ -447,10 +772,10 @@
   {
    "slug": "what-a-contract-should-contain",
    "part": "v",
-   "n": 29,
-   "title": "What a contract should contain",
+   "n": 50,
+   "title": "What to get in writing",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "employment offer letter",
    "keywords2": [],
    "decoder": [
     "administrative-escalation"
@@ -460,21 +785,33 @@
   {
    "slug": "hours-breaks-and-the-law-where-you-are",
    "part": "v",
-   "n": 30,
-   "title": "Hours, breaks, and the law where you are",
+   "n": 51,
+   "title": "Pay, hours and breaks",
    "minutes": 6,
-   "keyword": "",
+   "keyword": "break laws by state",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
+   "slug": "your-right-to-talk-about-pay",
+   "part": "v",
+   "n": 52,
+   "title": "Your right to talk about pay",
+   "minutes": 6,
+   "keyword": "can I discuss my salary with coworkers",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "what-a-manager-may-not-require",
    "part": "v",
-   "n": 31,
+   "n": 53,
    "title": "What a manager may not require",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "what can my employer legally make me do",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -482,32 +819,94 @@
   {
    "slug": "discrimination-and-harassment",
    "part": "v",
-   "n": 32,
-   "title": "Discrimination and harassment",
+   "n": 54,
+   "title": "Discrimination at work",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "workplace discrimination",
    "keywords2": [],
    "decoder": [],
-   "heavy": false
+   "heavy": true
+  },
+  {
+   "slug": "sexual-harassment-at-work",
+   "part": "v",
+   "n": 55,
+   "title": "Sexual harassment at work",
+   "minutes": 6,
+   "keyword": "sexual harassment at work",
+   "keywords2": [],
+   "decoder": [
+    "ambient-sexual-threat"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "sick-leave-family-leave-and-disability",
+   "part": "v",
+   "n": 56,
+   "title": "Sick leave, family leave and disability",
+   "minutes": 6,
+   "keyword": "FMLA leave",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "pregnancy-and-new-parents",
+   "part": "v",
+   "n": 57,
+   "title": "Pregnancy and new parents at work",
+   "minutes": 6,
+   "keyword": "pregnancy rights at work",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "health-and-safety",
    "part": "v",
-   "n": 33,
+   "n": 58,
    "title": "Health and safety",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "OSHA complaint",
    "keywords2": [],
    "decoder": [],
    "heavy": false
   },
   {
+   "slug": "hurt-at-work",
+   "part": "v",
+   "n": 59,
+   "title": "Hurt at work",
+   "minutes": 6,
+   "keyword": "workers compensation",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "can-i-record-at-work",
+   "part": "v",
+   "n": 60,
+   "title": "Can I record at work?",
+   "minutes": 6,
+   "keyword": "can I record my boss",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "if-youre-dismissed",
    "part": "v",
-   "n": 34,
+   "n": 61,
    "title": "If you’re dismissed",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "what to do after being fired",
    "keywords2": [],
    "decoder": [
     "administrative-escalation",
@@ -516,12 +915,24 @@
    "heavy": false
   },
   {
+   "slug": "unemployment-benefits",
+   "part": "v",
+   "n": 62,
+   "title": "Unemployment benefits",
+   "minutes": 6,
+   "keyword": "can I get unemployment if I was fired",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "where-to-check",
    "part": "v",
-   "n": 35,
+   "n": 63,
    "title": "Where to check",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "where to file a complaint against an employer",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -529,10 +940,10 @@
   {
    "slug": "documentation-starting-today",
    "part": "vi",
-   "n": 36,
+   "n": 64,
    "title": "Documentation, starting today",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "how to document workplace harassment",
    "keywords2": [],
    "decoder": [
     "gaslighting",
@@ -543,10 +954,10 @@
   {
    "slug": "raising-it-internally",
    "part": "vi",
-   "n": 37,
+   "n": 65,
    "title": "Raising it internally",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "how to complain to HR",
    "keywords2": [],
    "decoder": [
     "performance-framework-manipulation"
@@ -556,10 +967,10 @@
   {
    "slug": "the-grievance",
    "part": "vi",
-   "n": 38,
+   "n": 66,
    "title": "The grievance",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "filing a grievance",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -567,10 +978,10 @@
   {
    "slug": "collective-action",
    "part": "vi",
-   "n": 39,
+   "n": 67,
    "title": "Collective action",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "how to start a union",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -578,32 +989,33 @@
   {
    "slug": "the-regulator",
    "part": "vi",
-   "n": 40,
+   "n": 68,
    "title": "The regulator",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "Department of Labor complaint",
    "keywords2": [],
    "decoder": [],
    "heavy": false
+  },
+  {
+   "slug": "filing-an-eeoc-charge",
+   "part": "vi",
+   "n": 69,
+   "title": "Filing an EEOC charge",
+   "minutes": 6,
+   "keyword": "how to file an EEOC complaint",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "legal-advice-with-no-money",
    "part": "vi",
-   "n": 41,
+   "n": 70,
    "title": "Legal advice with no money",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
-   "heavy": false
-  },
-  {
-   "slug": "leaving-well",
-   "part": "vi",
-   "n": 42,
-   "title": "Leaving well",
-   "minutes": 7,
-   "keyword": "",
+   "keyword": "free employment lawyer",
    "keywords2": [],
    "decoder": [],
    "heavy": false
@@ -611,10 +1023,10 @@
   {
    "slug": "whistleblowing",
    "part": "vi",
-   "n": 43,
+   "n": 71,
    "title": "Whistleblowing",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "whistleblower protection",
    "keywords2": [],
    "decoder": [
     "performance-framework-manipulation",
@@ -623,12 +1035,94 @@
    "heavy": false
   },
   {
-   "slug": "am-i-the-manager-doing-this",
+   "slug": "if-you-cant-leave-yet",
+   "part": "vi",
+   "n": 72,
+   "title": "If you can’t leave yet",
+   "minutes": 6,
+   "keyword": "how to survive a toxic job",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "job-hunting-while-its-happening",
+   "part": "vi",
+   "n": 73,
+   "title": "Job hunting while it’s happening",
+   "minutes": 6,
+   "keyword": "why are you leaving your current job answer",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "looking-after-yourself-while-you-fight",
+   "part": "vi",
+   "n": 74,
+   "title": "Looking after yourself while you fight",
+   "minutes": 6,
+   "keyword": "toxic job affecting mental health",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "leaving-well",
+   "part": "vi",
+   "n": 75,
+   "title": "Leaving well",
+   "minutes": 7,
+   "keyword": "how to quit a toxic job",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "spotting-it-in-the-interview",
    "part": "vii",
-   "n": 44,
+   "n": 76,
+   "title": "Spotting it in the interview",
+   "minutes": 6,
+   "keyword": "toxic workplace red flags in interview",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "after-a-toxic-job",
+   "part": "vii",
+   "n": 77,
+   "title": "After a toxic job",
+   "minutes": 6,
+   "keyword": "recovering from a toxic job",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "what-a-good-workplace-actually-looks-like",
+   "part": "vii",
+   "n": 78,
+   "title": "What a good workplace actually looks like",
+   "minutes": 7,
+   "keyword": "signs of a healthy workplace",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "am-i-the-manager-doing-this",
+   "part": "viii",
+   "n": 79,
    "title": "Am I the manager doing this?",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "am I a bad manager",
    "keywords2": [],
    "decoder": [
     "isolation"
@@ -636,20 +1130,21 @@
    "heavy": false
   },
   {
-   "slug": "what-a-good-workplace-actually-looks-like",
-   "part": "vii",
-   "n": 45,
-   "title": "What a good workplace actually looks like",
-   "minutes": 7,
-   "keyword": "",
+   "slug": "the-good-manager-in-a-bad-system",
+   "part": "viii",
+   "n": 80,
+   "title": "The good manager in a bad system",
+   "minutes": 6,
+   "keyword": "how to be a good manager in a toxic company",
    "keywords2": [],
    "decoder": [],
-   "heavy": false
+   "heavy": false,
+   "new": true
   },
   {
    "slug": "what-this-book-might-have-wrong",
-   "part": "vii",
-   "n": 46,
+   "part": "viii",
+   "n": 81,
    "title": "What this book might have wrong",
    "minutes": 7,
    "keyword": "",
@@ -661,12 +1156,24 @@
    "heavy": false
   },
   {
+   "slug": "terms-and-who-coined-them",
+   "part": "viii",
+   "n": 82,
+   "title": "Terms and who coined them",
+   "minutes": 6,
+   "keyword": "workplace abuse terms",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
    "slug": "what-changes-at-scale",
-   "part": "vii",
-   "n": 47,
+   "part": "viii",
+   "n": 83,
    "title": "What changes at scale",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "how to fix toxic workplace culture",
    "keywords2": [],
    "decoder": [],
    "heavy": false

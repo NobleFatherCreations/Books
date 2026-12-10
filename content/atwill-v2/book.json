@@ -27,5 +27,43 @@
       "legal": 11
     }
   },
-  "concepts": {}
+  "concepts": {},
+  "remake": {
+    "scene_line": "*Made up. You've worked with them.*",
+    "safety_slug": "if-youre-not-safe-at-work",
+    "grade_max": {
+      "default": 9,
+      "start": 8,
+      "v": 11,
+      "iii": 10
+    },
+    "last_slug": "what-changes-at-scale",
+    "exempt": {
+      "where-are-you-right-now": [
+        "sort"
+      ],
+      "if-youre-not-safe-at-work": [
+        "sort"
+      ],
+      "how-to-use-this-book": [
+        "sort",
+        "sources"
+      ],
+      "terms-and-who-coined-them": [
+        "summary",
+        "try",
+        "sort",
+        "handoff"
+      ],
+      "what-this-book-might-have-wrong": [
+        "sort"
+      ]
+    },
+    "repeat_ok": [
+      "made up. you've worked with them",
+      "if you're in danger right now",
+      "this is not legal advice"
+    ]
+  },
+  "label": "Made up. You've worked with them."
 }
