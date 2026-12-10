@@ -119,7 +119,7 @@
   {
    "id": "viii",
    "title": "The mirror",
-   "blurb": "The honest look in the mirror, both ways, and what this book might have wrong.",
+   "blurb": "The honest look in the mirror, both ways: whether it's you, whether it's both of you, and what to do if you hit back.",
    "chapters": [
     "am-i-the-one-doing-it",
     "when-both-people-are-doing-it",
@@ -174,7 +174,11 @@
    "title": "Where are you right now?",
    "minutes": 6,
    "keyword": "abused man where to start",
-   "keywords2": [],
+   "keywords2": [
+    "abused by my wife where do I start",
+    "help for male domestic violence victims",
+    "what to do if my wife is abusive"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
@@ -186,8 +190,15 @@
    "title": "If you're not safe right now",
    "minutes": 6,
    "keyword": "wife is violent what to do",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "my wife hit me what do I do",
+    "domestic violence hotline for men",
+    "wife attacking me what to do",
+    "choked by my wife no marks"
+   ],
+   "decoder": [
+    "intimidation"
+   ],
    "heavy": true,
    "new": true
   },
@@ -198,8 +209,14 @@
    "title": "How to use this book",
    "minutes": 6,
    "keyword": "help for abused men",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "book for abused men",
+    "free guide for male abuse victims",
+    "is it abuse if I'm a man"
+   ],
+   "decoder": [
+    "minimization"
+   ],
    "heavy": false,
    "new": true
   },
@@ -210,7 +227,12 @@
    "title": "Outside the US",
    "minutes": 6,
    "keyword": "domestic abuse help for men outside the US",
-   "keywords2": [],
+   "keywords2": [
+    "male domestic abuse helpline UK",
+    "domestic abuse help for men Australia",
+    "men's domestic abuse helpline Ireland",
+    "abused men help Canada"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true

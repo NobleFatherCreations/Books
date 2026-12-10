@@ -73,7 +73,8 @@
    "if you're thinking about not being here, call or text 988 (the 988 suicide & crisis lifeline)",
    "veterans and service members can call 988 and press 1, or text 838255",
    "rainn's national sexual assault hotline: 1-800-656-4673",
-   "this is general information, not legal advice"
+   "this is general information, not legal advice",
+   "the deaf hotline (asl, by videophone): 1-855-812-1001"
   ],
   "legal_regex": "\\b(illegal|unlawful|against the law|the law (says|allows|requires|lets|protects)|legally|statutes?|entitled to|your rights?|protective orders?|restraining orders?|orders? of protection|no-contact orders?|ex parte|mandatory arrest|(primary|predominant) aggressor|custody (law|order|rules?)|best interests? of the child|child support|felony|misdemeanor|self-defen[cs]e|(one|all|two)-party consent|wiretap|VAWA|U visa|T visa|self-petition|(can|can't|cannot|may not|must) (legally )?(arrest|record|evict|deport|take the (kids|children)))\\b",
   "place_regex": "\\b(federal|state|states|State|States|statewide|US|U\\.S\\.|United States|nationwide|American|Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming|DC|VAWA|USCIS|Title IX|UCCJEA|ADA|HIPAA|tribal|where you live|city|county|UK|England|Scotland|Wales|Ireland|Canada|Australia)\\b|ch:the-legal-picture-honestly",

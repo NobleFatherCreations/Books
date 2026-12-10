@@ -102,3 +102,8 @@
 - [ ] "Intimate terrorism" first use and "perspecticide" coiner unconfirmed; glossary says so.
 - [ ] outside-the-us still a stub (written with 00-start).
 - [x] Plan keyword for what-this-book-might-have-wrong was empty; set at accept.
+
+## From 00-start (2026-12-10)
+- [x] Deaf Hotline line added to book.json repeat_ok; part viii blurb no longer mentions the back-page chapter.
+- [ ] No Canadian national men's line confirmed; outside-the-us uses 211. sheltersafe.ca left out (women's shelters).
+- [ ] Long After find-help page tells US Deaf callers to search; could give 1-855-812-1001 (Long After is frozen; log in OPEN-ITEMS).
