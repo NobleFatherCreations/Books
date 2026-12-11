@@ -463,3 +463,37 @@ All read on the official or primary page in December 2026. Nothing here was writ
 - Ross, Greene and House (1977) false consensus effect: considered for the second-opinion myth; groupthink fit better and is the only one used.
 - Daily money managers (AADMM) as an outside view: not checked; left out.
 - ACL's APS program page would not load; the 2024 rule fact sheet is the source instead.
+
+## 07-vii-b
+
+All read on the official or primary page in December 2026. Nothing here was written from memory. Lines reused from other files were rechecked on their own pages this month.
+
+### Lines and routes (rechecked)
+- National Elder Fraud Hotline 833-FRAUD-11 (833-372-8311), Mon-Fri 10 a.m.-6 p.m. ET; each caller gets a case manager as ongoing contact; English, Spanish and other languages: https://ovc.ojp.gov/program/elder-fraud-abuse/national-elder-fraud-hotline (if-they-choose-to-stay)
+- AARP Fraud Watch Network Helpline 877-908-3360, Mon-Fri 8 a.m.-8 p.m. ET; "Guide you if a loved one has been targeted"; this fetch did not show the "free to nonmembers" line (06-vi saw it): https://www.aarp.org/money/scams-fraud/helpline/ (when-the-intervention-fails)
+- National Domestic Violence Hotline 1.800.799.SAFE (7233), text START to 88788, 24/7/365: https://www.thehotline.org/ (if-they-choose-to-stay)
+- NAPSA directory: "Select the State or Territory in which you reside to find specific contact information": https://www.napsa-now.org/help-in-your-area/ (when-you-have-to-act-against-their-wishes)
+- IC3 FAQ: "You may also file on behalf of another person you believe has been affected by a cyber-enabled crime": https://www.ic3.gov/Home/FAQ (if-they-choose-to-stay)
+
+### when-the-intervention-fails
+- SAMHSA TIP 35, ch. 3 (updated 2019): "Remember that change is not a linear process for most people"; "Ambivalence about substance use and change is normal"; "there will inevitably be setbacks". Written for substance use counselors; the text says so: https://www.ncbi.nlm.nih.gov/books/NBK571068/
+
+### if-they-choose-to-stay
+- Robert Perske, "The Dignity of Risk and the Mentally Retarded", Mental Retardation 10(1), February 1972: "such overprotection endangers the retarded person's human dignity"; "there can be a dehumanizing indignity in safety!": https://www.mn.gov/mnddc/ada-legacy/pdf/The_Dignity_of_Risk.pdf
+- CFPB press release, Mar 23, 2016 (advisory and report for financial institutions): "offer age-friendly account features such as opt-in limits on cash withdrawals or geographic transactions", "alerts for specific account activity, and offer view-only access for authorized third parties", advance consent to share account information with a trusted relative or friend: https://www.consumerfinance.gov/about-us/newsroom/cfpb-issues-advisory-and-report-for-financial-institutions-on-preventing-elder-financial-abuse
+- FINRA investor bulletin on trusted contacts: like an emergency contact; firm may contact if it can't reach you or suspects exploitation; "does not give that person any authority to act on your behalf"; does not let them learn the account balance; not required: https://www.finra.org/investors/insights/trusted-contact
+- The separate "fun money" account and the $200 example are a family arrangement shown in a scene, not a bank product named by a source.
+
+### when-you-have-to-act-against-their-wishes
+- NCEA and NAPSRC, Fact Sheet: Adult Protective Services, What You Must Know (ACL-hosted, no date shown): right to self-determination; "victims have the right to decline protective services" unless "a qualified professional determines they are unable to make decisions for themselves"; involuntary intervention needs a psychologist or physician finding plus a judge who concurs; confusion or memory loss alone may not be enough; "use the least restrictive services first whenever possible"; "exhaust all other measures before seeking involuntary protective services"; anyone can report, "All states accept voluntary reports", reports can be anonymous; "some state laws protect the identity of the person making the report, others do not": https://pfs2.acl.gov/strapib/assets/APS_Fact_Sheet_bcdf42a748.pdf
+- West Virginia Code 39B-1-114 (Agent's duties): act "in accordance with the principal's reasonable expectations to the extent actually known by the agent" and otherwise in the principal's best interest; act in good faith; within scope; "Act loyally for the principal's benefit"; "Keep a record of all receipts, disbursements and transactions"; attempt to preserve the estate plan: https://code.wvlegislature.gov/pdf/39B-1-114
+- West Virginia Code 39B-1-101: "This chapter may be cited as the Uniform Power of Attorney Act": https://code.wvlegislature.gov/pdf/39B-1-101
+- DOJ Elder Justice Initiative, Guardianship: Less Restrictive Options (updated Sept 30, 2024): "Guardianship should be a last resort because it removes the individual's legal rights"; "should be used only when there are no suitable less restrictive options"; lists supported decision-making, advance directives, financial POA and trust, living trust, Social Security representative payee, court orders for specific actions: https://www.justice.gov/elderjustice/guardianship-less-restrictive-options
+
+### Left out
+- Stages of change (Prochaska and DiClemente): TIP 35 ch. 3 names the Stages of Change but not the developers or year; not credited, not named in the text.
+- Which states adopted the Uniform Power of Attorney Act besides West Virginia: Virginia's code page blocked fetching; not listed. ULC enactment map not opened.
+- Which states adopted UGCOPAA (2017): not checked; not mentioned (home is likely guardianship-and-conservatorship).
+- Whether APS in each state can arrange a capacity evaluation or seek emergency orders: varies; not stated beyond the fact sheet's general lines.
+- The FINRA rule numbers (4512, 2165): the bulletin gives none; left to protections-to-set-up-now and banks.
+- "Harm reduction" as a named public-health term: not used, to avoid an uncredited term.

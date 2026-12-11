@@ -99,3 +99,11 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Aging life care professional / geriatric care manager: Aging Life Care Association usage (formerly geriatric care management); no coiner. https://www.aginglifecare.org/ . Chapter: a-second-opinion-that-isnt-the-familys.
 - Stored Communications Act: common name for 18 U.S.C. 2701 et seq.; no coiner. Chapter: documentation.
 - Eldercare mediator / elder mediation: AARP usage; no coiner checked. Chapter: talking-to-your-sibling.
+
+## 07-vii-b
+- Dignity of risk: Robert Perske, 1972, Mental Retardation 10(1) (already logged under 01-i); credited again at first use. https://www.mn.gov/mnddc/ada-legacy/pdf/The_Dignity_of_Risk.pdf . Chapter: if-they-choose-to-stay.
+- The threshold (acting against a parent's wishes is justified only when a clinician or court finds they can't make the decision, or serious harm is happening now and keeps happening): this book (The Slow Take), kept from v4; definition home when-you-have-to-act-against-their-wishes; other chapters link it.
+- Least restrictive services / less restrictive options: used per the NCEA/NAPSRC APS fact sheet and DOJ Elder Justice Initiative (no single coiner checked). https://www.justice.gov/elderjustice/guardianship-less-restrictive-options . Chapter: when-you-have-to-act-against-their-wishes (home for the list stays less-restrictive-alternatives).
+- Uniform Power of Attorney Act: Uniform Law Commission model act (year not checked); West Virginia Code ch. 39B used as the example enactment. https://code.wvlegislature.gov/pdf/39B-1-101 . Chapter: when-you-have-to-act-against-their-wishes.
+- Trusted contact (FINRA sense): described, not defined (home: protections-to-set-up-now). https://www.finra.org/investors/insights/trusted-contact . Chapter: if-they-choose-to-stay.
+- Hoovering / Relief Bait, Silence Installation, Intimidation, Financial Dependence by Design, "I Know Best" Paternalism / Velvet Glove Control, The Benevolent Dictator (route): Pattern Decoder page names. Chapters: as linked.

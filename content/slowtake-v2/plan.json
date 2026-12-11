@@ -990,8 +990,15 @@
    "title": "When the intervention fails",
    "minutes": 6,
    "keyword": "elderly parent won't listen scam",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "parent won't believe they're being scammed",
+    "mom still talking to scammer after we warned her",
+    "second conversation with parent about scam"
+   ],
+   "decoder": [
+    "silence-installation",
+    "hoovering-relief-bait"
+   ],
    "heavy": false
   },
   {
@@ -1001,8 +1008,15 @@
    "title": "If they choose to stay",
    "minutes": 8,
    "keyword": "parent won't stop sending money to scammer",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "limit elderly parent's bank withdrawals",
+    "can I stop my mom from sending money to a scammer",
+    "dignity of risk elderly"
+   ],
+   "decoder": [
+    "intimidation",
+    "financial-dependence-by-design"
+   ],
    "heavy": false
   },
   {
@@ -1012,8 +1026,14 @@
    "title": "When you have to act against their wishes",
    "minutes": 8,
    "keyword": "protect elderly parent against their will",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can I take over my parent's finances",
+    "elderly parent refuses help what can I do",
+    "adult protective services against parent's wishes"
+   ],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
    "heavy": false
   },
   {
