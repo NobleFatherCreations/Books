@@ -77,6 +77,9 @@ Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its 
 - Names taken: Gus Pereira (New Bedford MA, aide Renee, daughter Cristina), Alma Fuentes (Milwaukee WI, Victor, Marisol), Wendell and Joyce Tate (Little Rock AR, son Reggie).
 - From 06-vi: homes: capacity-and-the-fight-over-it (capacity definition: DOJ 2022 capacity guide; California Probate Code 810/811); when-its-dementia-and-not-a-choice (Gresenz 2024 NY Fed credit problems before diagnosis; Boyle 2019 scam awareness; NIA normal aging vs dementia and treatable causes; Medicare cognitive assessment); the-shame-that-hides-the-loss (FINRA Foundation 2015: 47% blamed themselves, 50% ashamed; FTC 'only person at fault' line; NIMH on asking directly).
 - Names taken: Arthur Bell (Bangor ME, Phil, Celeste), Lupe and Frank Castillo (Pueblo CO, Ana), Murray Adler (Erie PA, Stan, Shira), Bettye and Vernon Coleman (Jackson MS).
+- From 07-vii-a: homes: documentation (what a record is; recording law: 18 U.S.C. 2511, California Penal Code 632; Stored Communications Act; Illinois camera act); talking-to-your-sibling (HIPAA sharing with family; AARP on mediator fees); a-second-opinion-that-isnt-the-familys (groupthink; ALCA certifications; the 2024 APS rule); talking-to-your-parent-without-taking-their-dignity (motivational interviewing: OARS, the righting reflex; I-messages).
+- Don't write 'the approach William Miller and Stephen Rollnick set out' again: it is in five chapters already. Credit motivational interviewing once in talking-to-your-parent-without-taking-their-dignity and link there.
+- Names taken: Nilda Rivera (Hartford CT, Yesenia, Esteban), Ike and Pauline Mahoney (Terre Haute IN, Brenda, Kyle), Norma Iverson (Rapid City SD, Lorna, Theo, Curt), Hollis Dorsey (Knoxville TN, Carla, Neil, Sharon, Dwayne, Ms. Avila). Also: Morales, Marla, Dot, Dr. Patel.
 
 ## 3. How every chapter is built (the psychology, made visible)
 
