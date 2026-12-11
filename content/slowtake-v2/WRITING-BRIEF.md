@@ -60,6 +60,9 @@ Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its 
 - Three near-identical FTC "more likely" lines tripped the 7-word repeat check: vary the wording, or give the line one home.
 - Scenes so far (do not reuse these names or towns): Bea and Walter Lindqvist (Bemidji MN), Earl Washington (Dundalk MD), Carol Haskins (Asheville NC), Raymond Begay (Window Rock AZ), Jim O'Rourke (Columbus OH). Keep one scene in five or so where the worry turns out wrong.
 - Decoder: "Authority Hijack" and "False Authority" do not mean borrowed authority; use Credential-Costuming for a borrowed title.
+- From 01-i: stat homes in why-later-life-is-targeted: the Elder Justice Act definition; SCF 2025 (75+ median net worth $504,900); National Academies (a quarter of people 65+ socially isolated); Sur/DeLiema 2021 on loneliness; Nicholas 2020 (missed bills up to six years before a dementia diagnosis); New York 2011 study (43.9 times underreporting); FTC 2025 cost estimate ($13.3B to $119.5B) and the 4.8% reporting figure. Link there; don't repeat them.
+- NCEA's 'solution to and a source of elder abuse' line and GAO-17-33 live in autonomy-is-not-safety; when-guardianship-is-the-abuse links back to that chapter for them. NCEA's 'no proof needed to report' line lives in what-youll-get-wrong-first.
+- More scene names and towns taken: Teresa Delgado (Las Cruces NM), Grace Okafor (Sacramento CA), Otis and Lorraine Baptiste (Lafayette LA), Linda Kowalski (Spokane WA).
 
 ## 3. How every chapter is built (the psychology, made visible)
 
