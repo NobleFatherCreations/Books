@@ -75,3 +75,40 @@ All read on the official page in December 2026. Moving figures are dated in the 
 - FTC cost estimate ($13.3B-$119.5B) and 4.8% reporting share: left for why-later-life-is-targeted.
 - IC3 recovery-scam figures for 60+ (2,529 complaints, $540.5M): left for recovery-scams.
 - AARP Fraud Watch Network Helpline 877-908-3360, Mon-Fri 8 a.m.-8 p.m. ET, free for non-members: verified but not used here.
+
+## 01-i
+
+All read on the official or primary page on 11 December 2026. Moving facts are dated "as of December 2026" in the text where they can change.
+
+### Lines and routes
+- National Elder Fraud Hotline 833-FRAUD-11 (833-372-8311), Mon-Fri 10 a.m.-6 p.m. ET; case managers help callers report and connect to resources; launched by DOJ March 2020, managed by OVC: https://ovc.ojp.gov/program/elder-fraud-abuse/national-elder-fraud-hotline (this-is-written-for-the-son-or-the-daughter)
+- Eldercare Locator 1-800-677-1116, "a public service of the Administration for Community Living"; call, text or chat; no hours listed on the site, so none given in the text: https://eldercare.acl.gov/ (this-is-written)
+- NAPSA state directory still at napsa-now.org ("Select the State or Territory in which you reside"); NAPSA does not investigate cases itself: https://www.napsa-now.org/help-in-your-area/ (what-youll-get-wrong-first)
+- NCEA: "You do not need proof of confirmed maltreatment to make a report."; 911 if in immediate danger; Eldercare Locator 1-800-677-1116: https://ncea.acl.gov/suspectabuse (what-youll-get-wrong-first)
+
+### why-later-life-is-targeted (new stat homes)
+- Elder Justice Act definitions: "elder" = 60 or older (42 U.S.C. 1397j(5)); "exploitation" quoted verbatim (1397j(8)); fiduciary includes trustee, guardian, conservator, executor, POA agent, representative payee (1397j(9)): https://www.law.cornell.edu/uscode/text/42/1397j
+- Elder Justice Act "Passed in 2010": https://acl.gov/about-acl/elder-justice-act
+- Federal Reserve, SCF 2025 (released Oct 9, 2026), Table 2, median net worth in 2025 dollars: under 35 $33.0K; 35-44 $155.6K; 45-54 $253.7K; 55-64 $411.9K; 65-74 $431.3K; 75+ $504.9K (highest): https://www.federalreserve.gov/publications/files/scf26.pdf
+- National Academies (2020): "Approximately one-quarter of community-dwelling Americans aged 65 and older are considered to be socially isolated": https://www.nationalacademies.org/news/health-care-system-underused-in-addressing-social-isolation-loneliness-among-seniors-says-new-report
+- Sur, DeLiema and Brown (2021), Rush MAP data: "consistently low levels of loneliness significantly reduce average scam susceptibility"; effects stronger for divorced, widowed, never married: https://mrdrc.isr.umich.edu/publication/contextual-and-social-predictors-of-scam-susceptibility-and-fraud-victimization/
+- Nicholas, Hsu, Langa, Bynum and others, JAMA Internal Medicine (online Nov 30, 2020): 81,364 Medicare beneficiaries in single-person households; missed payments as early as six years before a dementia diagnosis; subprime credit from 2.5 years before: https://isr.umich.edu/?p=2413
+- Under the Radar: New York State Elder Abuse Prevalence Study (May 2011), Table A, financial: documented 0.96 per 1,000, self-reported 42.1 per 1,000, ratio 43.9 (text says "nearly 44 times"); overall ratio nearly 24: https://a860-gpp.nyc.gov/downloads/tq57nt574?locale=en and https://www.ojp.gov/ncjrs/virtual-library/abstracts/under-radar-new-york-state-elder-abuse-prevalence-study
+- FTC Protecting Older Consumers 2025-2026: overall cost of fraud to older adults in 2025 "between $13.3 billion and $119.5 billion" (p. 2); low end assumes 100% of people losing $10,000+ reported (p. 33); high end assumes Sentinel holds 2.0% of losses under $1,000 and 6.7% of losses $1,000+ (p. 32); a mass-market fraud study cited: 4.8% reported to a government entity (combined with BBB) (p. 32): https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf
+
+### autonomy-is-not-safety
+- Perske, "The Dignity of Risk and the Mentally Retarded", Mental Retardation 10(1), Feb 1972; quote "there can be a dehumanizing indignity in safety": https://www.mn.gov/mnddc/ada-legacy/pdf/The_Dignity_of_Risk.pdf
+- Self-determination theory, Ryan and Deci, needs autonomy, competence, relatedness (APA): https://apa.org/research-practice/conduct-research/self-determination-theory ; Ryan and Deci 2000, Am Psychol 55(1): https://pubmed.ncbi.nlm.nih.gov/11392867/
+- Reactance: Brehm J. W. (1966), A theory of psychological reactance, Academic Press (cited in Steindl and others 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4675534 ; first name Jack from https://en.wikipedia.org/wiki/Reactance_theory (secondary; confirm on a primary source if possible)
+- NCEA: guardianship "a relationship created by state law"; terms vary by state (guardian personal and health, conservator financial); "both a solution to and a source of elder abuse": https://ncea.acl.gov/guardianshipandeldermistreatment
+- GAO-17-33 (Nov 2016): "The extent of elder abuse by guardians nationally is unknown": https://www.gao.gov/products/GAO-17-33
+
+### what-youll-get-wrong-first
+- Miller and Rollnick, Motivational Interviewing, 4th ed., Guilford, 2023 (hardcover Aug 21, 2023): https://www.guilford.com/books/Motivational-Interviewing-Fourth-Edition/William-R-Miller-Stephen-Rollnick/9781462552795
+
+### Left out
+- GAO-10-1046 (2010) "hundreds of allegations" figure: the GAO page gives no number; not used.
+- James, Boyle and Bennett (2014, Rush MAP, n=639): loneliness correlated with scam susceptibility only before adjustment (not significant in adjusted models). Not used, because it cuts against a simple loneliness claim; Sur and others (2021) used instead. Worth noting for why-they-defend-the-scammer.
+- Peterson and others (2014, JGIM; NY data): family 57.9% of financial exploitation perpetrators, adult children 24.6%, friends and neighbors 16.9%, paid home care aides 14.9%; past-year prevalence 2.7%, since 60 4.7%: https://pmc.ncbi.nlm.nih.gov/articles/PMC4242880 . Left for family-which-is-most-of-it (contested home).
+- Year motivational interviewing was first described (1983, Miller) not verified; text names only the 2023 edition.
+- "You don't need proof" wording appears on NCEA, not on NAPSA's directory page.

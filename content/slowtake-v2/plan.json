@@ -230,8 +230,15 @@
    "title": "This is written for the son or the daughter",
    "minutes": 6,
    "keyword": "worried about elderly parent's finances",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "signs elderly parent being taken advantage of",
+    "how to tell if my mom is being scammed",
+    "elderly parent financial exploitation warning signs"
+   ],
+   "decoder": [
+    "isolation",
+    "information-control"
+   ],
    "heavy": false
   },
   {
@@ -241,8 +248,16 @@
    "title": "Why later life is targeted",
    "minutes": 7,
    "keyword": "why are older people targeted by scammers",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "why are seniors targeted by scammers",
+    "what is elder financial exploitation",
+    "how common is elder financial abuse",
+    "lonely elderly parent scammed"
+   ],
+   "decoder": [
+    "target-selection",
+    "social-mapping"
+   ],
    "heavy": false
   },
   {
@@ -252,8 +267,15 @@
    "title": "Autonomy is not safety",
    "minutes": 8,
    "keyword": "elderly parent making bad financial decisions",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can I stop my parent from making bad financial decisions",
+    "elderly parent right to make bad decisions",
+    "dignity of risk older adults"
+   ],
+   "decoder": [
+    "choice-restriction",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
    "heavy": false
   },
   {
@@ -263,8 +285,15 @@
    "title": "What you'll get wrong first",
    "minutes": 6,
    "keyword": "suspect elder financial abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "should I confront my parent about a scam",
+    "how to talk to elderly parent about financial abuse",
+    "mom's boyfriend after her money what to do"
+   ],
+   "decoder": [
+    "divide-and-conquer",
+    "infantilization"
+   ],
    "heavy": false
   },
   {
