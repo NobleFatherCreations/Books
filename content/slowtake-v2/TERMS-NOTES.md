@@ -76,3 +76,15 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Registered index-linked annuity (RILA): SEC/Investor.gov term. Chapter: pensions-and-equity-release.
 - Pension advance: CFPB term. Chapter: pensions-and-equity-release.
 - Income-related monthly adjustment amount: SSA term (not named in text; described). Chapter: pensions-and-equity-release.
+
+## 06-vi
+- Capacity (decision-making capacity; clinical versus legal capacity; "capacity for what?"): this book's definition home is capacity-and-the-fight-over-it; wording follows the US DOJ Elder Justice Initiative, Elder Justice Decision-Making Capacity Symposium Resource Guide, 2022 (no single coiner; the four abilities model is credited there, not to a named author in the text). https://www.justice.gov/file/1525271/download . Chapter: capacity-and-the-fight-over-it.
+- Rebuttable presumption of capacity; "mere diagnosis" not sufficient: California Probate Code 810 and 811 (enactment year and act name not checked). https://california.public.law/codes/probate_code_section_810 . Chapter: capacity-and-the-fight-over-it.
+- Supported decision-making: named only, with a link to less-restrictive-alternatives (its home). Chapter: capacity-and-the-fight-over-it.
+- Mild cognitive impairment: clinical term, no coiner checked; used once from Boyle and others 2019. Chapter: when-its-dementia-and-not-a-choice.
+- Psychological reactance: Jack W. Brehm, 1966 (already logged under 01-i). Chapter: why-they-defend-the-scammer.
+- Socioemotional selectivity theory: Laura L. Carstensen (already logged under 01-i). Chapter: why-they-defend-the-scammer.
+- Sunk cost effect: Hal R. Arkes and Catherine Blumer, 1985 (already logged under 02-ii-b). Chapter: why-they-defend-the-scammer.
+- Commitment and consistency: Robert B. Cialdini, Influence, 1984 (already logged under 02-ii-a). Chapter: why-they-defend-the-scammer.
+- Motivational interviewing; elicit-provide-elicit shown as steps without the name: William R. Miller and Stephen Rollnick, 4th ed. 2023 (already logged under 01-i). Chapter: why-they-defend-the-scammer.
+- Shame versus guilt (shame judges the global self; guilt a specific behavior): Helen Block Lewis, 1971 (book title not checked), as cited by Tangney, Stuewig and Mashek, Annual Review of Psychology 58, 2007; research by June Price Tangney (with Ronda L. Dearing, Shame and Guilt, Guilford, 2002). https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636 . Chapter: the-shame-that-hides-the-loss.

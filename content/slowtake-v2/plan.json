@@ -839,8 +839,15 @@
    "title": "Capacity, and the fight over it",
    "minutes": 8,
    "keyword": "mental capacity elderly parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can my elderly parent make their own financial decisions",
+    "signs elderly parent cannot manage finances",
+    "who decides if a parent has capacity"
+   ],
+   "decoder": [
+    "labeling-as-identity-warfare",
+    "infantilization"
+   ],
    "heavy": false
   },
   {
@@ -850,8 +857,15 @@
    "title": "When it's dementia and not a choice",
    "minutes": 6,
    "keyword": "dementia financial abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "early signs of dementia money problems",
+    "dementia and paying bills",
+    "how to get elderly parent tested for dementia"
+   ],
+   "decoder": [
+    "gaslighting",
+    "cognitive-overload"
+   ],
    "heavy": false,
    "new": true
   },
@@ -862,8 +876,19 @@
    "title": "Why they defend the scammer",
    "minutes": 6,
    "keyword": "parent defends scammer",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to convince my mom she is being scammed",
+    "my dad won't believe it's a scam",
+    "elderly parent won't stop sending money to scammer"
+   ],
+   "decoder": [
+    "manufactured-intimacy",
+    "sunk-cost-exploitation",
+    "commitment-traps-foot-in-the-door",
+    "isolation",
+    "intermittent-reinforcement-push-pull",
+    "trauma-bonding"
+   ],
    "heavy": false,
    "new": true
   },
@@ -874,8 +899,15 @@
    "title": "The shame that hides the loss",
    "minutes": 6,
    "keyword": "elderly scam victims ashamed",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "my mom hid that she lost money to a scam",
+    "how to help a parent who was scammed",
+    "elderly scam victim depression"
+   ],
+   "decoder": [
+    "shame-installation",
+    "silence-installation"
+   ],
    "heavy": true,
    "new": true
   },
