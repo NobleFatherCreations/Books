@@ -36,3 +36,12 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Abuse in later life: National Clearinghouse on Abuse in Later Life (NCALL), definition (50+, ongoing trust-based relationship), via VAWnet; year of the definition not stated. https://vawnet.org/sc/what-distinguishes-abuse-later-life-elder-abuse . Chapter: the-spouse-when-its-always-been-like-this.
 - Elective share: long-standing US probate concept, no single coiner; Cornell LII. https://www.law.cornell.edu/wex/elective_share . Chapter: romance-later.
 - Socioemotional selectivity theory: Laura L. Carstensen (already logged under 01-i); referred to, not named, in the-new-friend.
+
+## 04-iv
+- The two questions (does your parent still decide; can they explain it in their own words): this book (The Slow Take), 2026; definition home care-that-became-control; other chapters link it.
+- Caregiver burden (the Zarit Burden Interview): Zarit, Reever and Bach-Peterson, 1980, The Gerontologist 20(6):649-655. https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/zarit . Chapter: when-its-exhaustion-rather-than-malice.
+- Motivational interviewing: William R. Miller and Stephen Rollnick (already logged under 01-i); 4th ed. 2023 cited. Chapter: care-that-became-control.
+- Supported decision-making: no single coiner checked; described per ACL blog (Walker and Bishop, 2015). https://acl.gov/news-and-events/acl-blog/preserving-right-self-determination-supported-decision-making . Chapter: care-that-became-control.
+- Regulation Best Interest: SEC, adopted June 5, 2019. https://www.sec.gov/newsroom/press-releases/2019-89 . Chapter: the-professional.
+- Neglect and self-neglect (federal sense): Elder Justice Act, 2010, 42 U.S.C. 1397j(16) and (18). https://www.law.cornell.edu/uscode/text/42/1397j . Chapter: neglect-which-is-harder-to-see.
+- Long-term care ombudsman: Older Americans Act program (ACL); rules at 45 CFR part 1324. https://acl.gov/ombudsman . Chapter: the-institution.

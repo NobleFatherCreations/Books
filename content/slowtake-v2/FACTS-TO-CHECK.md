@@ -213,3 +213,63 @@ All read on the official or primary page on 11 December 2026. No figure here was
 - How many states adopted the Uniform Premarital Agreement Act or use elective share statutes: no official count checked; text names Maine and Massachusetts as examples.
 - "Predatory marriage" (UK campaign term): not used.
 - Pew data on parents supporting adult children: not checked, not used.
+
+## 04-iv
+
+All read on the official or primary page on 11 December 2026 (some pages served from a stored copy dated 7-11 Dec 2026). No figure here was written from memory.
+
+### the-carer (new stat home: aide pay)
+- BLS OOH, Home Health and Personal Care Aides: median pay $35,800/yr, $17.21/hr (May 2025); 4,677,100 jobs (2025); +18% 2025-35 (growth not used): https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm
+- Family Caregiver Alliance, 10 Tips (updated Oct 2, 2026): ask agencies whether and how they background check; right to ask how the agency supervises; hiring directly makes you the employer, "solely responsible for oversight, hiring, firing": https://www.caregiver.org/resource/10-tips-for-hiring-in-home-help-through-an-agency/
+- HHS-OIG OEI-07-14-00131 (May 29, 2014): 41 of 51 jurisdictions (50 states + DC) required home health agencies to background check prospective employees. Dated; covers Medicare-type home health agencies only, not non-medical home care: https://oig.hhs.gov/reports/all/2014/state-requirements-for-conducting-background-checks-on-home-health-agency-employees/
+- IRS Pub. 926 (2026): household workers include health aides, caretakers, private nurses; SS and Medicare taxes apply at cash wages of $3,000 or more in 2026: https://www.irs.gov/publications/p926
+- Elder Justice Act, 42 U.S.C. 1397j(3) "caregiver" (paid or unpaid): https://www.law.cornell.edu/uscode/text/42/1397j (read; definition not quoted in text)
+
+### care-that-became-control
+- FinCEN FIN-2022-A002 red flag: caregiver "does not allow the older customer to speak for himself or herself" (as logged under 03-iii; reused): https://fincen.gov/sites/default/files/advisory/2022-06-15/FinCEN%20Advisory%20Elder%20Financial%20Exploitation%20FINAL%20508.pdf
+- ACL blog, Walker and Bishop, Jan 28, 2015: supported decision-making is "a process of working with the person to identify where help is needed" that "enables the person to make decisions based on his or her wants and preferences": https://acl.gov/news-and-events/acl-blog/preserving-right-self-determination-supported-decision-making
+
+### when-its-exhaustion-rather-than-malice (new stat home: family caregivers)
+- AARP press release, July 24, 2025 (Caregiving in the US 2025, AARP and NAC): 63 million, nearly 1 in 4 adults; +20 million 2015-2025; nearly 1 in 4 give 40+ hours/week; 1 in 5 fair or poor health; almost 40% say respite would help; 11.2 million receive some pay (not used): https://www.aarp.org/press/releases/2025-07-24-new-report-reveals-crisis-point-for-americas-63-million-family-caregivers.html
+- Zarit, Reever and Bach-Peterson 1980, The Gerontologist 20(6):649-655, doi 10.1093/geront/20.6.649; APA: "a popular caregiver self-report measure used by many aging agencies": https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/zarit
+- ACL NFCSP: established 2000, OAA section 371 (Title IIIE); counseling, support groups, training, respite, information, supplemental services; eligible: caregivers of people 60+ and of people of any age with Alzheimer's or related disorders (plus kinship groups, not used); Eldercare Locator as first step: https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program
+- ARCH National Respite Locator: contact state Lifespan Respite program first; listing "does not represent an endorsement"; ARCH does not check backgrounds: https://archrespite.org/caregiver-resources/respitelocator/
+- VA Caregiver Support Line 1-855-260-3274, Mon-Fri 8am-8pm ET: https://www.caregiver.va.gov/
+- Medicare hospice: covers stay when hospice team arranges inpatient respite; "You may pay 5% of the Medicare-approved amount for inpatient respite care"; the 5-day limit is not on this page (not used): https://www.medicare.gov/coverage/hospice-care
+
+### neglect-which-is-harder-to-see (new stat home: self-neglect and neglect shares)
+- Elder Justice Act 42 U.S.C. 1397j(16) neglect; (18) self-neglect (inability due to impairment or diminished capacity to perform essential self-care tasks, incl. food, clothing, shelter, medical care, managing own finances): https://www.law.cornell.edu/uscode/text/42/1397j
+- DOJ Elder Justice Initiative, Red Flags, neglect and abandonment list: https://www.justice.gov/elderjustice/red-flags-elder-abuse
+- ACL Adult Maltreatment Report 2023 (NAMRS FFY 2023): Exhibit 2.7, 51 states, 303,338 victims; self-neglect 197,956 (65.3%; Exhibit 5.4 gives 65.3% across 48 states); neglect 39,976 (13.2%); victim = client with one or more substantiated allegations; victims can have more than one type. Exhibit 2.8 dispositions (not used): https://pfs2.acl.gov/strapib/2023_Adult_Maltreatment_Report_8e4fcee5f2.pdf
+- NCEA/NAPSRC fact sheet (undated): "APS must always balance the duty to protect the safety of the vulnerable adult with the adult's right to self-determination"; victims may decline protective services unless a qualified professional determines they can't make their own decisions (paraphrased; full sentence over quote limit): https://pfs2.acl.gov/strapib/assets/APS_Fact_Sheet_bcdf42a748.pdf
+
+### the-professional
+- SEC press release 2019-89 (June 5, 2019): Reg BI, best interest when recommending, may not put own financial interests ahead; adviser fiduciary duty under the Advisers Act reaffirmed; Form CRS; compliance June 30, 2020: https://www.sec.gov/newsroom/press-releases/2019-89
+- Investor.gov Form CRS bulletin (Aug 6, 2020): contents; "How will you choose investments to recommend to me?"; "As a financial professional, do you have any disciplinary history?": https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/relationship-summaries-form-crs-or-form-adv-part-3-investor-bulletin
+- Investor.gov senior specialists: requirements "vary greatly"; some "relatively quick and easy to obtain, even for an individual with no relevant experience": https://www.investor.gov/additional-resources/retirement-toolkit/senior-specialists-designations
+- Investor.gov variable annuities: surrender charges higher early, decline over surrender period; free look "usually 10 to 30 days"; exchange may bring a new surrender period: https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities
+- NAIC: "Make sure the agent and insurance company are licensed in your state": https://content.naic.org/article/consumer-insight-how-choose-insurance-agent
+- NC Rule 1.8(c) (gift instruments): https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/10-119-client-lawyer-relationship/18-conflict-of-interest-current-clients-specific-rules/
+- Ohio SOS notary FAQ: "Do not proceed if the signer appears mentally incapable, under undue influence, or subject to coercion"; no notarization with a direct financial interest: https://www.ohiosos.gov/notary/become-a-notary-in-ohio/resources-and-frequently-asked-questions
+- FINRA complaint page: investigates complaints against brokerage firms and employees; sanctions fines, suspensions, bars; Senior Helpline 844-574-3577 Mon-Fri 9-5 ET: https://www.finra.org/investors/need-help/file-a-complaint
+- SEC TCR: https://www.sec.gov/tcr ; NASAA regulator directory: https://www.nasaa.org/contact-your-regulator/
+
+### the-institution (new stat home: assisted living regulated by states)
+- GAO-26-107884 (June 2026): assisted living "licensed and regulated at the state level"; "Unlike nursing homes, which are subject to extensive federal regulations"; "Medicare generally does not cover assisted living services or room and board": https://files.gao.gov/reports/GAO-26-107884/index.html
+- 42 CFR 483.15(a)(3): no third-party guarantee of payment as condition of admission, expedited admission or continued stay; may require a resident representative with legal access to income or resources to sign without personal financial liability: https://www.law.cornell.edu/cfr/text/42/483.15
+- 42 CFR 483.70(m): arbitration not a condition of admission or continued care; must state that; rescind within 30 calendar days; no limits on contacting officials, surveyors, ombudsman; 5-year retention: https://www.law.cornell.edu/cfr/text/42/483.70 ; CMS fact sheet July 16, 2019 (2016 ban repealed): https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-revision-requirements-long-term-care-facilities-arbitration-agreements
+- 42 CFR 483.10(f)(10) resident funds (no required deposit; over $100, $50 Medicaid, interest-bearing; quarterly statements; records on request; surety bond); (i)(1)(ii) reasonable care to protect property from loss or theft; (f)(4) visitors of choosing at time of choosing, (f)(4)(ii) immediate access for immediate family, subject to resident's consent; (j) grievances orally or in writing, anonymously, written decision: https://www.law.cornell.edu/cfr/text/42/483.10
+- 42 CFR 483.12: free from misappropriation of resident property; (c)(1) report within 2 hours (abuse or serious bodily injury) or 24 hours otherwise, to the administrator and state officials incl. the State Survey Agency and APS where state law gives jurisdiction: https://www.law.cornell.edu/cfr/text/42/483.12
+- ACL ombudsman: residents of nursing homes, board and care, assisted living; all states, DC, PR, Guam; find at theconsumervoice.org/get_help or 800-677-1116: https://acl.gov/ombudsman
+- 45 CFR 1324.19(b): ombudsman serves the resident; needs informed consent to investigate; determines resident's wishes; shall not report suspected abuse without consent, with exceptions in (b)(6)-(8): https://www.law.cornell.edu/cfr/text/45/1324.19
+- Medicare complaints page: file with the State Survey Agency, usually part of the state health department; 1-800-MEDICARE (1-800-633-4227) for its contact: https://www.medicare.gov/claims-appeals/file-a-complaint-grievance/filing-complaints-about-a-doctor-hospital-or-provider
+- CMS Five-Star: ratings for health inspections, staffing, quality measures on Care Compare; "No rating system can address all of the important considerations"; visit, use the State Ombudsman; a nearby home may be better than a higher-rated distant one: https://www.cms.gov/medicare/health-safety-standards/certification-compliance/five-star-quality-rating-system
+
+### Left out
+- CMS 2025 surveyor guidance on "responsible party" clauses (NCLC, Dec 16, 2024; effective April 28, 2025): no CMS primary page read; not used.
+- Whether long-term care ombudsman services are free and confidential: not stated on the ACL pages read; not used (the confidentiality point is covered only through 45 CFR 1324.19 consent rules).
+- Medicare hospice inpatient respite 5-day limit: not on the medicare.gov page; not used.
+- Federal nursing home minimum staffing rule (2024) and its status: not checked; not used.
+- Notary rules outside Ohio; state-by-state annuity free-look lengths; NAIC best-interest annuity model adoption count: not checked; text routes to where-to-check and pensions-and-equity-release.
+- Agency gift and loan policies; bonding and insurance of home care agencies: no source; kept only as questions to ask.
+- Pearlin's stress process model: not cited.

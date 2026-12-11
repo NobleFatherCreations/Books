@@ -597,8 +597,16 @@
    "title": "The paid caregiver",
    "minutes": 7,
    "keyword": "caregiver stealing from elderly parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "home health aide stole from my mother",
+    "signs a caregiver is stealing money",
+    "caregiver asking elderly parent for loans"
+   ],
+   "decoder": [
+    "favor-debt",
+    "rescuer-positioning",
+    "forced-dependency"
+   ],
    "heavy": false
   },
   {
@@ -608,8 +616,15 @@
    "title": "Care that became control",
    "minutes": 7,
    "keyword": "controlling caregiver elderly",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "caregiver won't let me talk to my mom",
+    "signs of a controlling caregiver",
+    "caregiver making decisions for elderly parent"
+   ],
+   "decoder": [
+    "infantilization",
+    "forced-dependency"
+   ],
    "heavy": false
   },
   {
@@ -619,8 +634,15 @@
    "title": "When it's exhaustion rather than malice",
    "minutes": 7,
    "keyword": "caregiver burnout neglect",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "sibling caregiver burnout what to do",
+    "respite care for family caregivers",
+    "how to help a burned out caregiver"
+   ],
+   "decoder": [
+    "martyrdom-display",
+    "support-system-exhaustion"
+   ],
    "heavy": false
   },
   {
@@ -630,8 +652,15 @@
    "title": "Neglect, which is harder to see",
    "minutes": 8,
    "keyword": "signs of elder neglect",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "elderly parent refuses help and living in filth",
+    "self-neglect in elderly parents",
+    "how to report elder neglect"
+   ],
+   "decoder": [
+    "health-sabotage",
+    "willful-blindness-as-complicity"
+   ],
    "heavy": true
   },
   {
@@ -641,8 +670,17 @@
    "title": "The professional",
    "minutes": 7,
    "keyword": "financial advisor elder abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is my parent's financial advisor a fiduciary",
+    "annuity sold to elderly parent",
+    "how to check a financial advisor"
+   ],
+   "decoder": [
+    "cognitive-overload",
+    "buried-consent",
+    "halo-effect-exploitation",
+    "manufactured-urgency"
+   ],
    "heavy": false
   },
   {
@@ -652,8 +690,15 @@
    "title": "Nursing homes and assisted living",
    "minutes": 7,
    "keyword": "nursing home financial abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "do I have to sign as responsible party nursing home",
+    "nursing home arbitration agreement",
+    "items missing from nursing home room"
+   ],
+   "decoder": [
+    "structural-underfunding",
+    "institutional-betrayal"
+   ],
    "heavy": false
   },
   {
