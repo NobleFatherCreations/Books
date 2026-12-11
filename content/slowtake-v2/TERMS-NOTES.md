@@ -17,3 +17,13 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Psychological reactance: Jack W. Brehm, 1966, A Theory of Psychological Reactance (Academic Press). https://pmc.ncbi.nlm.nih.gov/articles/PMC4675534 . Chapters: autonomy-is-not-safety, what-youll-get-wrong-first.
 - Motivational interviewing: William R. Miller and Stephen Rollnick; edition cited: 4th, 2023 (Guilford). https://www.guilford.com/books/Motivational-Interviewing-Fourth-Edition/William-R-Miller-Stephen-Rollnick/9781462552795 . Origin year not verified. Chapter: what-youll-get-wrong-first.
 - "Autonomy is not safety, and safety is not the only value": this book's stance (ST5); stated in full only in autonomy-is-not-safety (its one ::: pull).
+
+## 02-ii-b
+- Catfish / catfishing (fake online identity sense): from *Catfish*, a 2010 documentary film, per Merriam-Webster. https://www.merriam-webster.com/dictionary/catfish . Chapter: romance-scams.
+- Psychological reactance: Jack W. Brehm, 1966 (already logged under 01-i); credited again at first use. https://pmc.ncbi.nlm.nih.gov/articles/PMC4675534 . Chapter: romance-scams.
+- Motivational interviewing: William R. Miller and Stephen Rollnick, 4th ed. 2023 (already logged under 01-i). Chapter: romance-scams.
+- "Pig butchering": loose translation of the Chinese *sha zhu pan* (FinCEN FIN-2023-Alert005, Sept 8, 2023, https://www.fincen.gov/sites/default/files/shared/FinCEN_Alert_Pig_Butchering_FINAL_508c.pdf); coined by the fraudsters themselves (INTERPOL, 17 Dec 2024, https://www.interpol.int/News-and-Events/News/2024/INTERPOL-urges-end-to-Pig-Butchering-term-cites-harm-to-online-victims), which proposes "romance baiting" instead. Used once in prose. Chapter: investment-and-crypto-scams.
+- "Romance baiting": INTERPOL's proposed replacement term, 2024 (same source). Chapter: investment-and-crypto-scams.
+- Sunk cost effect: Hal R. Arkes and Catherine Blumer, 1985, Organizational Behavior and Human Decision Processes 35, 124-140. https://doi.org/10.1016/0749-5978(85)90049-4 . Chapter: investment-and-crypto-scams.
+- Operation Level Up: FBI initiative launched January 2024 (IC3 2025 report, p. 20). https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf . Chapter: investment-and-crypto-scams.
+- Money mule: definition home when-your-parent-is-asked-to-move-money; FBI and CFPB definitions (no single coiner). https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/money-mules . Chapter: when-your-parent-is-asked-to-move-money.

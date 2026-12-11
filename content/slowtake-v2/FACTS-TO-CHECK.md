@@ -112,3 +112,55 @@ All read on the official or primary page on 11 December 2026. Moving facts are d
 - Peterson and others (2014, JGIM; NY data): family 57.9% of financial exploitation perpetrators, adult children 24.6%, friends and neighbors 16.9%, paid home care aides 14.9%; past-year prevalence 2.7%, since 60 4.7%: https://pmc.ncbi.nlm.nih.gov/articles/PMC4242880 . Left for family-which-is-most-of-it (contested home).
 - Year motivational interviewing was first described (1983, Miller) not verified; text names only the 2023 edition.
 - "You don't need proof" wording appears on NCEA, not on NAPSA's directory page.
+
+## 02-ii-b
+
+All read on the official or primary page on 11 December 2026. No figure here was written from memory.
+
+### romance-scams
+- IC3 2025 report, 60+ Confidence/Romance: 10,188 complaints, $584,032,745 lost (pp. 45-46); Appendix B definition includes being tricked "to launder money or items to assist the perpetrator" (p. 59): https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf (also used in when-your-parent-is-asked-to-move-money)
+- FTC Protecting Older Consumers 2025-2026, p. 26: older adults 48% more likely than younger people to report a loss on a romance scam (controlling for population size). The report gives no data by sex, so the text gives none: https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf
+- FBI romance page: fake online identity to gain affection and trust; propose marriage, meeting never happens; "Go slowly and ask lots of questions"; wary of excuses not to meet; "Never send money to anyone you have only communicated with online or by phone"; wary of someone who isolates you from friends and family: https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/romance-scams (also phone chapter)
+- FTC romance page (modified Aug 13, 2026): can't meet because abroad, oil rig, military, international organization; asks for medical bills, ticket, visa, fees; crypto "getting started"; wire, gift cards, apps, crypto; "Never send money or gifts to a sweetheart you haven't met in person"; reverse image search; search job plus "scammer"; tell the site or app: https://consumer.ftc.gov/articles/what-know-about-romance-scams
+- FTC: faces can be faked on video calls (Nov 18, 2026): https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams
+- AARP Fraud Watch Network Helpline 877-908-3360, Mon-Fri 8 a.m.-8 p.m. ET; free, confidential online groups for people affected by fraud and loved ones (membership not stated on the page, so not mentioned): https://www.aarp.org/money/scams-fraud/helpline/
+- Catfish online sense "after Catfish (2010), a documentary film" (Merriam-Webster): https://www.merriam-webster.com/dictionary/catfish
+
+### investment-and-crypto-scams
+- FinCEN FIN-2023-Alert005 (Sept 8, 2023): "Sha Zhu Pan," a Chinese term that loosely translates to pig butchering; "fattening a hog before slaughter"; scammers "likely victims themselves of human and labor trafficking"; victims told to pay "purported taxes or early withdrawal fees": https://www.fincen.gov/sites/default/files/shared/FinCEN_Alert_Pig_Butchering_FINAL_508c.pdf
+- INTERPOL (17 Dec 2024): fraudsters coined the term; it dehumanizes and shames victims and discourages reporting; proposes "romance baiting": https://www.interpol.int/News-and-Events/News/2024/INTERPOL-urges-end-to-Pig-Butchering-term-cites-harm-to-online-victims
+- UN News (29 Aug 2023), OHCHR report: at least 120,000 people in Myanmar and 100,000 in Cambodia may be held and forced to run online scams: https://news.un.org/en/node/1140187
+- IC3 2025: crypto investment fraud the highest source of losses to Americans in 2025, $7.2B (p. 11), 61,559 complaints, $7.228B (p. 53); 60+: 13,685 complaints, $2,763,921,910 (p. 53); run by Southeast Asian criminal groups using trafficking victims as forced labor (p. 11); Operation Level Up, under "2025 Success Stories": 3,780 victims notified, 78% unaware (p. 20; year inferred from the heading). 60+ investment overall 16,926 complaints, $3.52B; crypto descriptor 42,271, $4.35B (not used).
+- FTC report: older adults "much less likely to report losing money on investment scams" than younger adults (p. 26); losses to investment scams far higher than any other type, up 42% in 2025 (pp. 2, 27); no dollar total in the text.
+- SEC Investor.gov, relationship investment scams: contact on social media, dating, networking, messaging apps; text pretending to be an old friend or a mistake; "pay more to cover fees or taxes"; "Never pay money to recover your investment or make an upfront payment to release funds"; stop communicating, send no more money: https://www.investor.gov/protect-your-investments/fraud/types-fraud/relationship-investment-scams
+- FINRA (May 28, 2025): rapport over days, weeks or months; small early withdrawals; "the gains are usually fake, and your money has likely gone directly to the scammer"; BrokerCheck to see if a promoter is or was registered: https://www.finra.org/investors/insights/pig-butchering-scams
+- Investor.gov search leads to IAPD or BrokerCheck: https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/check-out-your-investment-professional
+- NASAA regulator directory: https://www.nasaa.org/contact-your-regulator/
+- FINRA Securities Helpline for Seniors 844-57-HELPS (844-574-3577), Mon-Fri 9 a.m.-5 p.m. ET, toll-free: https://www.finra.org/investors/have-problem/helpline-seniors
+- SEC tips, complaints and referrals online: https://www.sec.gov/tcr
+- Arkes and Blumer 1985, sunk cost effect definition: https://doi.org/10.1016/0749-5978(85)90049-4
+
+### the-phone-that-rings-at-the-same-time-every-day
+- FTC call blocking: phone settings; carrier services (some free, some fee); apps (compare ratings and reviews); landline call-blocking device: https://consumer.ftc.gov/articles/how-block-unwanted-calls
+- Do Not Call Registry 1-888-382-1222 (TTY 1-866-290-4236), free, up to 31 days, won't stop scammers: https://consumer.ftc.gov/articles/national-do-not-call-registry-faqs
+- Apple: Silence Unknown Callers sends unknown numbers to voicemail; call screening asks reason for calling: https://support.apple.com/111106
+- Eldercare Locator aging network services: "Telephone Reassurance: Provides regular contact and safety check by trained volunteers ... who are homebound": https://eldercare.acl.gov/Public/About/Aging_Network/Services.aspx ; Eldercare Locator 1-800-677-1116, call or text, no hours given: https://eldercare.acl.gov/
+
+### when-your-parent-is-asked-to-move-money
+- FBI money mules: definition; unwitting, witting, complicit; "Acting as a money mule is illegal and punishable, even if you aren't aware you're committing a crime."; possible federal charges incl. mail, wire, bank fraud, money laundering, aggravated identity theft; personally liable for repaying losses; report to ic3.gov: https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/money-mules
+- CFPB definition and steps (stop contact, tell financial institution, consider changing accounts): https://www.consumerfinance.gov/ask-cfpb/what-is-a-money-mule-en-2108/
+- DOJ Money Mule Initiative: definition; recruited via job ads, sweepstakes, online relationships; actions "range from bringing prosecutions and filing civil actions to letters and interviews"; steps (stop contact, don't send money held, tell bank, consider changing accounts, report): https://www.justice.gov/civil/consumer-protection-branch/money-mule-initiative
+- ACL blog by Jackie Blaesi-Freed, DOJ Consumer Protection Branch (Dec 3, 2021): "Many individuals who serve as money mules are first victims of other scams, including romance fraud and lottery fraud": https://acl.gov/news-and-events/acl-blog/insight-international-fraud-what-are-money-mules-and-what-can-be-done
+- IC3 "Money Mules: A Financial Crisis" (2021; no date on page, discusses 2020 into 2021): risks incl. credit and "the inability to open bank accounts in the future"; "prison sentences, a fine or community service, even if unwitting"; stop, keep receipts and messages, notify bank, report: https://www.ic3.gov/Media/Y2021/PSA211203
+- FTC money mule alert (updated July 6, 2022): dating, work-at-home jobs, prizes; fake check "The bank will want you to repay it"; legal trouble possible: https://consumer.ftc.gov/consumer-alerts/2020/03/whats-money-mule-scam
+- FTC reshipping (Dec 3, 2025): "Reshipping goods is never a real job"; report at ReportFraud.ftc.gov and uspis.gov/report: https://consumer.ftc.gov/consumer-alerts/2025/12/can-you-unbox-signs-reshipping-scam
+- North Carolina Rule of Professional Conduct 1.8(f), third-party payment of fees (informed consent, no interference): https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/10-119-client-lawyer-relationship/18-conflict-of-interest-current-clients-specific-rules/ . The ABA Model Rule 1.8 page did not load (site outage), so the ABA text is unconfirmed; NC used as the named example.
+- National Elder Fraud Hotline 833-FRAUD-11 (833-372-8311), Mon-Fri 10 a.m.-6 p.m. ET, English, Spanish and other languages: https://ovc.ojp.gov/program/elder-fraud-abuse/national-elder-fraud-hotline
+
+### Left out
+- Romance and investment losses by sex: neither the FTC report nor the IC3 60+ tables checked give them; scenes show a father and a mother instead.
+- FTC: 23% of older adults' losses on social-media-started frauds went to romance scams, 56% to investment scams (p. 29): accurate but not needed.
+- That banks close accounts used to move fraud money: no official source found saying so; the text treats a closed account as a situation, not a rule.
+- FBI Baltimore field office line (410) 265-8080 (local, not national); FDIC OIG counterfeit savings bond mule scheme (narrow).
+- Operation Level Up suicide-intervention referrals (38): not used, for safe messaging.
+- Android call screening: no official Google page checked; the text names only the iPhone setting and the FTC's general advice.

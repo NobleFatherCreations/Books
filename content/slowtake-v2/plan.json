@@ -404,8 +404,17 @@
    "title": "Romance scams",
    "minutes": 6,
    "keyword": "elderly parent romance scam",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "mom in online romance scam",
+    "dad being catfished online",
+    "elderly parent sending money to online boyfriend"
+   ],
+   "decoder": [
+    "manufactured-intimacy",
+    "catfishing",
+    "future-faking",
+    "shared-secret-binding"
+   ],
    "heavy": true,
    "new": true
   },
@@ -416,8 +425,16 @@
    "title": "Investment and crypto scams, including pig butchering",
    "minutes": 6,
    "keyword": "pig butchering crypto scam elderly",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "pig butchering scam",
+    "crypto investment scam elderly parent",
+    "fake crypto trading app withdrawal fee"
+   ],
+   "decoder": [
+    "premature-trust-extraction",
+    "pig-butchering-long-con-digital-fraud",
+    "sunk-cost-exploitation"
+   ],
    "heavy": false,
    "new": true
   },
@@ -428,8 +445,15 @@
    "title": "The phone that rings at the same time every day",
    "minutes": 6,
    "keyword": "scammer keeps calling my parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "elderly parent on phone with scammer every day",
+    "how to block scam calls for elderly parent",
+    "scammer calling my mom daily"
+   ],
+   "decoder": [
+    "controlled-communication",
+    "monitoring-surveillance"
+   ],
    "heavy": false
   },
   {
@@ -439,8 +463,16 @@
    "title": "When your parent is asked to move money for someone",
    "minutes": 6,
    "keyword": "parent money mule scam",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "money mule romance scam",
+    "is being a money mule illegal",
+    "mom receiving money from scammer"
+   ],
+   "decoder": [
+    "commitment-traps-foot-in-the-door",
+    "deniable-authorization",
+    "manufactured-intimacy"
+   ],
    "heavy": true,
    "new": true
   },
