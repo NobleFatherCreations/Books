@@ -85,6 +85,8 @@ Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its 
 - From 08-viii-a: homes: protections-to-set-up-now (trusted contact definition; FINRA 4512 since 5 Feb 2018; SSA advance designation, up to three; Informed Delivery); what-to-freeze-first (2018 free-freeze law: on in one business day, off in one hour; fraud alerts one year and seven years; IRS IP PIN; SSA block access; weekly free credit reports); banks (Senior Safe Act; FINRA 2165 holds, up to 55 business days; Texas Finance Code ch. 281; NASAA model act, 'at least 35' states; SAR confidentiality); following-it (2024 interagency statement).
 - Names taken: Maureen Tully and Renata (Eugene OR, Siobhan), Arne Petersen (Fargo ND, Corey), Yolanda Mims (St. Louis, Desmond, Pearline), Ward and Elsie Albright (Cheyenne WY, Joanne).
 - The pause rule's full wording lives in the-stranger-with-a-script; elsewhere name it and link, don't spell it out.
+- From 08-viii-b: homes: when-money-has-already-gone (Regulation E limits and timelines, CFPB Q&A on tricked logins; IC3 Recovery Asset Team; DOJ 'chance of full recovery is very low'; Arizona ARS 46-456; tax-deduction rule); recovery-scams (IC3 2025 60+ recovery-scam figures; FBI alert I-072026-PSA; FTC rule: no fee until 7 business days after recovery); power-of-attorney (definition; CFPB's four agent duties; Washington RCW 11.125 examples); when-the-power-of-attorney-is-abused (who can demand records; revocation steps; California Penal Code 368(e)).
+- Names taken: Abdul and Samira Haddad (Dearborn MI, Leila, Nabil), Vivian Mabry (Pensacola FL, Gerald, Tamara), Lowell Jensen (Ogden UT, Kirsten), Lita Rojas (Henderson NV, Rubén, scammer Daniel Moore).
 
 ## 3. How every chapter is built (the psychology, made visible)
 
