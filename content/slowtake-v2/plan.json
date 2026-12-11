@@ -918,8 +918,14 @@
    "title": "Talking to your parent without taking their dignity",
    "minutes": 9,
    "keyword": "talk to elderly parent about scam",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to talk to elderly parent about money",
+    "how to tell my mom she is being scammed",
+    "talking to aging parents about finances"
+   ],
+   "decoder": [
+    "frame-control-false-framing"
+   ],
    "heavy": false
   },
   {
@@ -929,8 +935,15 @@
    "title": "Talking to your sibling, and when the family splits",
    "minutes": 7,
    "keyword": "siblings disagree elderly parent money",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "sibling taking advantage of elderly parent",
+    "family meeting about aging parents",
+    "elder mediation for siblings"
+   ],
+   "decoder": [
+    "scapegoating",
+    "divide-and-conquer"
+   ],
    "heavy": false
   },
   {
@@ -940,8 +953,16 @@
    "title": "Documentation",
    "minutes": 7,
    "keyword": "document elder financial abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to document elder abuse",
+    "is it legal to record my parent's phone calls",
+    "evidence of elder financial abuse"
+   ],
+   "decoder": [
+    "infantilization",
+    "revisionist-history",
+    "record-erasure"
+   ],
    "heavy": false
   },
   {
@@ -951,8 +972,15 @@
    "title": "A second opinion that isn't the family's",
    "minutes": 6,
    "keyword": "second opinion elderly parent decisions",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "geriatric care manager",
+    "geriatric assessment for elderly parent",
+    "who can evaluate my parent's decision making"
+   ],
+   "decoder": [
+    "infantilization",
+    "false-consensus-social-proof-pressure"
+   ],
    "heavy": false
   },
   {

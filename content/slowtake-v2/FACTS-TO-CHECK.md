@@ -418,3 +418,48 @@ All read on the official or primary page in December 2026. Nothing here was writ
 - Rush release "about twice the risk" figure: a press-release summary; the text gives no number.
 - Any figure on suicide risk after fraud losses: none checked; per safe messaging, none given.
 - The "five years" figure is NIA's summary of the Gresenz study; the NY Fed abstract says only "years prior".
+
+## 07-vii-a
+
+All read on the official or primary page in December 2026. Nothing here was written from memory. Lines reused from other files (napsa-now.org, Eldercare Locator) were rechecked by earlier files this month and used verbatim.
+
+### talking-to-your-parent-without-taking-their-dignity
+- SAMHSA TIP 35, Enhancing Motivation for Change in Substance Use Disorder Treatment (updated 2019), ch. 3 "Motivational Interviewing as a Counseling Style": OARS = open questions, affirming, reflective listening, summarizing; righting reflex "the natural impulse to jump into action and direct the client toward a specific change", directive style tends to produce sustain talk and discord; Elicit-Provide-Elicit (check interest / ask permission, give information neutrally in small pieces, ask for the person's understanding); cites "Miller and Rollnick's original (1991)": https://www.ncbi.nlm.nih.gov/books/NBK571068/
+- Miller and Rollnick, Motivational Interviewing, 4th ed. (Guilford, 2023): https://www.guilford.com/books/Motivational-Interviewing-Fourth-Edition/William-R-Miller-Stephen-Rollnick/9781462552795
+- Thomas Gordon named "I-Messages"; added to his model in P.E.T.: Parent Effectiveness Training (1970); parent program conceived 1962: https://www.gordontraining.com/thomas-gordon/origins-of-the-gordon-model/
+
+### talking-to-your-sibling
+- Family Caregiver Alliance FAQ (page modified Oct 2, 2026): a family meeting "can be the key"; suggests a mediator, social worker, geriatric care manager or other professional; Eldercare Locator connects to Area Agency on Aging family caregiver support programs; NAELA keeps a directory (and its attorneys "can also provide mediation services for families"); ALCA lists care managers, "typically paid out of pocket": https://www.caregiver.org/faq/my-family-members-disagree-about-how-to-care-for-our-relative-what-help-is-available/
+- FCA, Holding a Family Meeting (fact sheet, (c)2003, page modified Oct 2, 2026): written agenda sent ahead; decide whether to include the ill person; "I" messages ("I need..." not "You should..."); find the part you can agree with; neutral outside facilitator for divided families; write down what each person agreed to; "the meeting is not a one-time event": https://www.caregiver.org/print/56
+- AARP, How to Choose an Elder Mediator (no date shown): eldercare mediators help families resolve caregiving disputes; rates "can be as low as $175 an hour", "many mediators charge $250 to $350 an hour"; "There are no universally accepted credentials or professional standards for eldercare mediators"; ask about background, approach, confidentiality, fee: https://www.aarp.org/caregiving/financial-legal/how-to-choose-caregiver-mediator/
+- New York courts, Community Dispute Resolution Centers FAQ: services "at little or no cost"; family disputes among the types (elder disputes not named; used as one state's example only): https://ww2.nycourts.gov/ip/adr/faq.shtml
+- HHS HIPAA FAQ 488: provider may discuss information with family "if the patient agrees", or if the patient is present, able to decide and doesn't object: https://www.hhs.gov/hipaa/for-professionals/faq/488/does-hipaa-permit-a-doctor-to-discuss-a-patients-health-status-with-the-patients-family-and-friends/index.html
+- HHS OCR, HIPAA Privacy Rule and Sharing Information Related to Mental Health (Feb 20, 2014): "HIPAA in no way prevents health care providers from listening to family members or other caregivers who may have concerns about the health and well-being of the patient": https://www.hhs.gov/sites/default/files/ocr/privacy/hipaa/understanding/special/mhguidancepdf.pdf
+
+### documentation (definition home: the record)
+- NCEA, Suspect Abuse: "It is best practice for professionals to document suspicions and signs of abuse", including "behavioral changes, physical markers, and financial inconsistencies": https://ncea.acl.gov/suspectabuse
+- 18 U.S.C. 2511(2)(d): not unlawful for a person not acting under color of law to intercept a communication where that person is a party or one party has given prior consent, unless for a criminal or tortious purpose: https://www.law.cornell.edu/uscode/text/18/2511
+- California Penal Code 632(a): recording a confidential communication intentionally and "without the consent of all parties"; fine up to $2,500 per violation and/or up to one year in county jail (first offense); (c) defines confidential communication: https://california.public.law/codes/ca_penal_code_section_632
+- Reporters Committee for Freedom of the Press, Reporter's Recording Guide: a summary of each state's recording laws (no count of one-party vs all-party states given, so the text gives none): https://reporterscommittee.org/reporters-recording-guide
+- Illinois 210 ILCS 32/15 (Authorized Electronic Monitoring in Long-Term Care Facilities Act): resident or plenary guardian consents in writing on a Department form; roommate must consent in writing. Note: Public Act 104-0494 amended the Act recently; amendments not read; recheck before freeze: https://ilga.gov/legislation/ilcs/documents/021000320K15.htm
+- 18 U.S.C. 2701(a) (Stored Communications Act): intentionally accessing without authorization a facility through which an electronic communication service is provided, and thereby obtaining a communication in electronic storage, is punishable; (c)(2) exception for conduct authorized by a user for that user's own communications: https://www.law.cornell.edu/uscode/text/18/2701
+- "When a call crosses state lines, follow the stricter rule" is this book's caution, not a statement of which law applies.
+
+### a-second-opinion-that-isnt-the-familys
+- Britannica, Groupthink: members of small cohesive groups tend to accept a viewpoint even when they doubt it; Irving Janis, Victims of Groupthink (1972): https://www.britannica.com/science/groupthink
+- HealthinAging.org (Health in Aging Foundation, powered by the American Geriatrics Society): search by state for AGS-member geriatrics professionals; geriatricians "frequently provide the primary care for older adults"; suggested when an older person has considerable impairment and frailty or family caregivers are under significant strain: https://www.healthinaging.org/find-geriatrics-healthcare-professional
+- AAGP, About Geriatric Psychiatry: specialists in "the diagnosis, care, research about, and treatment of mental conditions affecting older adults"; member directory by state; "often you can find providers that offer virtual services": https://aagponline.org/families-caregivers/about-geriatric-psychiatry/
+- ALCA home page: Aging Life Care, "also known as geriatric care management"; professionals from varied backgrounds; Find an Aging Life Care Expert directory: https://www.aginglifecare.org/
+- ALCA Care Manager Certification: four certifications from three bodies (NACCM, CCMC, NASW); Advanced members "must hold at least one of the four certifications"; ALCA does not certify: https://www.aginglifecare.org/ALCAWEB/Education/Care_Manager_Certification/ALCAWEB/Education/Care_Manager_Certification.aspx
+- ACL, Final Rule: Establishing Adult Protective Services Regulations (fact sheet; released May 7, 2024; effective June 7, 2024; full compliance by May 8, 2028): APS programs "investigate reports of maltreatment; conduct case planning, monitoring, and evaluation", provide or refer to services; "The principles of self-determination are foundational"; "strong preference for least restrictive alternatives"; clients told their rights, which may include "the right to refuse to speak to APS": https://acl.gov/sites/default/files/2024-05/APS%20Regs%20-%20Long%20Fact%20sheet.pdf
+- Lawyer works for the parent even if a child pays: NC Rule 1.8(f) as the named example, following 02-ii-b and 04-iv (not refetched in this pass): https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/10-119-client-lawyer-relationship/18-conflict-of-interest-current-clients-specific-rules/
+
+### Left out
+- How many states require all-party consent to record: no official count read; the text says the rule varies and names California as one example.
+- Which states have nursing-home camera laws besides Illinois: not checked; Illinois given as one example.
+- Academy of Professional Family Mediators directory (named by AARP): not opened; not named in the text.
+- National Association for Community Mediation directory: not verified; New York's centers used as one example.
+- Origin year of motivational interviewing as a method (Miller's 1983 article): not checked; text uses the 1991 book per TIP 35.
+- Ross, Greene and House (1977) false consensus effect: considered for the second-opinion myth; groupthink fit better and is the only one used.
+- Daily money managers (AADMM) as an outside view: not checked; left out.
+- ACL's APS program page would not load; the 2024 rule fact sheet is the source instead.

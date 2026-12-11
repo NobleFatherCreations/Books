@@ -88,3 +88,14 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Commitment and consistency: Robert B. Cialdini, Influence, 1984 (already logged under 02-ii-a). Chapter: why-they-defend-the-scammer.
 - Motivational interviewing; elicit-provide-elicit shown as steps without the name: William R. Miller and Stephen Rollnick, 4th ed. 2023 (already logged under 01-i). Chapter: why-they-defend-the-scammer.
 - Shame versus guilt (shame judges the global self; guilt a specific behavior): Helen Block Lewis, 1971 (book title not checked), as cited by Tangney, Stuewig and Mashek, Annual Review of Psychology 58, 2007; research by June Price Tangney (with Ronda L. Dearing, Shame and Guilt, Guilford, 2002). https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636 . Chapter: the-shame-that-hides-the-loss.
+
+## 07-vii-a
+- Motivational interviewing: William R. Miller and Stephen Rollnick; first book 1991 (per SAMHSA TIP 35), 4th ed. 2023 (already logged under 01-i). Credited in talking-to-your-parent-without-taking-their-dignity with a new wording (not "the approach ... set out", which repeats book-wide).
+- OARS (open questions, affirmations, reflections, summaries): the acronym as used in SAMHSA, TIP 35, updated 2019, ch. 3. https://www.ncbi.nlm.nih.gov/books/NBK571068/ . Chapter: talking-to-your-parent-without-taking-their-dignity.
+- Righting reflex; discord; sustain talk (not named in text); elicit-provide-elicit: motivational interviewing terms (Miller and Rollnick), as defined in SAMHSA TIP 35 (2019), same URL. Chapter: talking-to-your-parent-without-taking-their-dignity.
+- I-message: Thomas Gordon; in P.E.T.: Parent Effectiveness Training, 1970. https://www.gordontraining.com/thomas-gordon/origins-of-the-gordon-model/ . Chapters: talking-to-your-parent-without-taking-their-dignity (credited), talking-to-your-sibling.
+- The record (four-line entry: when, what you directly observed, who was there, what changed): this book (The Slow Take), kept from v4; definition home documentation; other chapters link it.
+- Groupthink: Irving Janis, Victims of Groupthink, 1972. https://www.britannica.com/science/groupthink . Chapter: a-second-opinion-that-isnt-the-familys.
+- Aging life care professional / geriatric care manager: Aging Life Care Association usage (formerly geriatric care management); no coiner. https://www.aginglifecare.org/ . Chapter: a-second-opinion-that-isnt-the-familys.
+- Stored Communications Act: common name for 18 U.S.C. 2701 et seq.; no coiner. Chapter: documentation.
+- Eldercare mediator / elder mediation: AARP usage; no coiner checked. Chapter: talking-to-your-sibling.
