@@ -274,8 +274,18 @@
    "title": "The stranger with a script",
    "minutes": 7,
    "keyword": "how scammers target the elderly",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "common scams targeting seniors",
+    "how to protect elderly parents from scams",
+    "sweepstakes scam elderly parent"
+   ],
+   "decoder": [
+    "credential-costuming",
+    "manufactured-scarcity",
+    "information-control",
+    "social-engineering",
+    "infantilization"
+   ],
    "heavy": false
   },
   {
@@ -285,8 +295,15 @@
    "title": "How scammers get paid",
    "minutes": 6,
    "keyword": "gift card wire transfer scam elderly",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "gift card scam elderly",
+    "bitcoin ATM scam",
+    "scammer asked for gift cards"
+   ],
+   "decoder": [
+    "manufactured-urgency",
+    "done-deal-framing"
+   ],
    "heavy": false,
    "new": true
   },
@@ -297,8 +314,17 @@
    "title": "The grandparent call",
    "minutes": 6,
    "keyword": "grandparent scam",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "grandson in jail scam call",
+    "AI voice scam family emergency",
+    "family code word scam"
+   ],
+   "decoder": [
+    "credential-costuming",
+    "manufactured-urgency",
+    "ai-voice-cloning",
+    "shared-secret-binding"
+   ],
    "heavy": true,
    "new": true
   },
@@ -309,8 +335,16 @@
    "title": "Tech support and the bank impostor",
    "minutes": 6,
    "keyword": "tech support scam elderly",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "gave scammer remote access to computer",
+    "bank impersonation scam safe account",
+    "phantom hacker scam"
+   ],
+   "decoder": [
+    "account-control",
+    "credential-costuming",
+    "fear-installation"
+   ],
    "heavy": true,
    "new": true
   },
@@ -321,8 +355,16 @@
    "title": "The government impostor",
    "minutes": 6,
    "keyword": "social security impostor scam",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "social security scam call",
+    "IRS scam call",
+    "jury duty scam call"
+   ],
+   "decoder": [
+    "authority-worship",
+    "fear-installation",
+    "legal-administrative-threats"
+   ],
    "heavy": false,
    "new": true
   },
