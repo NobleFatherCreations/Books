@@ -70,6 +70,9 @@ Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its 
 - From 04-iv: stat homes: the-carer (BLS home health aide pay $17.21 an hour, May 2025); when-its-exhaustion-rather-than-malice (AARP/NAC 2025: 63 million family caregivers); neglect-which-is-harder-to-see (NAMRS FFY2023: self-neglect 65%, 197,956 of 303,338 victims; neglect 13%; the Elder Justice Act neglect definition); the-institution (GAO-26-107884: assisted living is state-regulated; 42 CFR 483.15 and 483.70(m)).
 - Names taken: Dolores Whitfield (Tucson AZ, caregiver Bernadette), Frankie Dumont and Ilse (Burlington VT), Ernest Boateng (Columbia SC), Irene Szabo (Hazard KY), Gene and Beverly Holloway (Tulsa OK), Thanh Nguyen (Garden Grove CA).
 - The §9 grep for 'carer' also matches the slug the-carer; ignore that hit. Write 'caregiver' in prose.
+- From 05-v-a: homes: undue-influence (definition; California WIC 15610.70; Sitkoff on freedom of disposition; Louisiana forced heirs; Maine's 60+/10% presumption; California Probate Code 21380/21384; Blum's IDEAL); the-will-that-changed (will-contest deadlines CA 120 days, TX 2 years; Ohio pre-death validation; no-contest clauses FL, CA); property-and-the-deed (FBI deed-fraud PSA I-061626-PSA; county fraud alerts, Cook and Pima; California's attorney's-fees rule for financial abuse).
+- Names taken: Miriam Feld (Cherry Hill NJ), Delbert Hanks (Grand Island NE), Evelyn Marsh (Savannah GA), Harold and Pearl Jenkins (Chicago, Chatham).
+- The ABA website has been offline since 24 Nov 2026: don't cite ABA pages; log any ABA fact in AUDIT-BACKLOG.md.
 
 ## 3. How every chapter is built (the psychology, made visible)
 
