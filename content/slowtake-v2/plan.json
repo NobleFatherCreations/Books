@@ -781,8 +781,15 @@
    "title": "Joint accounts and beneficiary changes",
    "minutes": 6,
    "keyword": "joint account elderly parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "caregiver added to elderly parent's bank account",
+    "joint account vs convenience signer",
+    "payable on death vs joint account",
+    "beneficiary changed on parent's account"
+   ],
+   "decoder": [
+    "financial-enmeshment"
+   ],
    "heavy": false,
    "new": true
   },
@@ -793,8 +800,16 @@
    "title": "Gifts, loans, and the line between them",
    "minutes": 7,
    "keyword": "elderly parent giving money away",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is it a gift or a loan elderly parent",
+    "medicaid look back gifts to family",
+    "family loan agreement parent",
+    "gift tax limit 2026"
+   ],
+   "decoder": [
+    "loan-sharking-gifts",
+    "favor-debt"
+   ],
    "heavy": false
   },
   {
@@ -804,8 +819,17 @@
    "title": "Reverse mortgages, annuities and retirement money",
    "minutes": 7,
    "keyword": "reverse mortgage scam elderly",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is a reverse mortgage a good idea for my parents",
+    "hecm counseling",
+    "annuity sold to elderly parent",
+    "pension advance scam"
+   ],
+   "decoder": [
+    "manufactured-urgency",
+    "cognitive-overload",
+    "half-truth-framing"
+   ],
    "heavy": false
   },
   {

@@ -320,3 +320,56 @@ All read on the official or primary page in December 2026 (statute text via Publ
 - Making Home Affordable line 1-888-995-HOPE from the FTC page (not checked as current; left out).
 - Year IDEAL was developed (Blum's page gives none; an unofficial mirror says 1990s).
 - Statutes of limitations for deed and elder-abuse claims: vary; the text sends readers to check now.
+
+## 05-v-b
+
+All read on the official or primary page in December 2026 (statute text via Public.Law or Cornell LII where noted). Each legal line in the text names its state or federal law.
+
+### joint-accounts-and-beneficiary-changes
+- CFPB Ask CFPB (financial planner and joint account): hiring help generally doesn't require adding someone to an account; joint accounts usually let all holders withdraw while alive and the survivor may keep the money; insisting on being added is a reason to question legitimacy; safer options named: convenience accounts, carefully written POAs, trusts; consult an attorney. https://www.consumerfinance.gov/ask-cfpb/a-financial-planner-offered-to-help-with-my-bill-paying-and-banking-but-said-the-only-way-she-or-she-could-help-is-if-i-opened-a-joint-account-with-both-of-our-names-on-it-is-this-true-en-1147/ (the "i-want-to-add-someone" URL now serves the same page).
+- Florida Statutes 655.80 (2026): convenience account in one individual's name; designated helpers may deposit, withdraw, write checks; only the principal changes helpers or terms; "All rights ... shall be those of the principal only." https://m.flsenate.gov/Statutes/655.80
+- California Probate Code 5301 (ownership in proportion to net contributions unless clear and convincing evidence; excess-withdrawal claim only by the living party or a conservator, guardian or agent; POD payee has no rights during lifetime), 5302 (survivorship), 5402 (institution may pay any party). https://california.public.law/codes/ca_prob_code_section_5301 ; https://california.public.law/codes/ca_prob_code_section_5302 ; https://california.public.law/codes/ca_prob_code_section_5402
+- Utah Legal Services, Joint Ownership of Bank Accounts (updated July 7, 2020): joint owner can spend the entire account; survivor gets all "even if your will says differently"; debt collectors may take money for a joint owner's debt; joint owner must agree to removal or the account is closed; recommends POD. https://www.utahlegalservices.org/node/65/joint-ownership-bank-accounts
+- FinCEN FIN-2022-A002 behavioral red flag: a new caretaker, relative or friend suddenly begins conducting financial transactions on the customer's behalf. https://fincen.gov/sites/default/files/advisory/2022-06-15/FinCEN%20Advisory%20Elder%20Financial%20Exploitation%20FINAL%20508.pdf
+- FINRA Investor Insights (Jan 17, 2023): most states have adopted the Uniform TOD Security Registration Act; a TOD "supersedes a will or trust"; designations take effect at death "and can no longer be changed". https://www.finra.org/investors/insights/plan-ahead-transfer-your-brokerage-account-assets-death
+- IRS, Retirement topics: Getting married and/or having children: "Most plans require a married participant to obtain his or her spouse's written consent to change beneficiaries." https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-getting-married-andor-having-children
+
+### gifts-loans-and-the-line-between-them (new stat homes: gift tax 2026; Medicaid look-back)
+- IRS Gift tax page (updated July 15, 2026): definition of a gift; "if you make an interest-free or reduced-interest loan, you may be making a gift". https://irs.gov/businesses/small-businesses-self-employed/gift-tax
+- IRS What's new, estate and gift tax (updated Dec 9, 2026): annual exclusion $19,000 for 2025 and 2026; basic exclusion amount $15,000,000 for 2026. https://irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax
+- IRS gift tax FAQs: donor generally responsible; gifts to spouse and tuition or medical expenses paid for someone generally not taxable. https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes
+- IRS Instructions for Form 709: file if gifts to one person (other than spouse) exceed the annual exclusion; due April 15 of the following year; required "whether or not any tax is ultimately due". https://www.irs.gov/instructions/i709
+- 42 U.S.C. 1396p(c): look-back 60 months for disposals on or after Feb 8, 2006; penalty months = uncompensated value divided by average monthly private-pay nursing facility cost in the state; penalty start is the later of the transfer month or the date the person is eligible and would be receiving institutional care; (c)(1)(I) loans and notes count unless actuarially sound, equal payments with no deferral or balloon, and no cancellation at lender's death; (c)(2) exceptions (spouse; blind or disabled child; home to a child who lived there two years and gave care; purpose other than qualifying). https://www.law.cornell.edu/uscode/text/42/1396p
+- Illinois Legal Aid Online (Dec 2026): state looks at transactions in the 60 months before applying. https://www.illinoislegalaid.org/legal-information/transferring-property-and-medicaid
+
+### pensions-and-equity-release (new stat homes: HECM limits; reverse mortgage ad study)
+- CFPB Ask CFPB reverse mortgage answers: "the title to your home remains in your name"; balance goes up over time; three business days to cancel after closing. https://consumerfinance.gov/ask-cfpb/reverse-mortgage-answers-en-224
+- CFPB guide "Considering a reverse mortgage? Proceed with caution" (dated 9/2022, file posted 2025): 62+; must pay taxes, insurance, repairs; foreclosure risk; co-borrower or eligible spouse may stay; others must move or repay; heirs never repay more than the home is worth; payout options; alternatives list; HUD counselor line. https://files.consumerfinance.gov/f/documents/cfpb_considering-a-reverse-mortgage_2025-12.pdf
+- CFPB press release June 4, 2015: about 60 homeowners 62+; some saw reverse mortgages as "a risk-free government benefit, and not a loan". https://www.consumerfinance.gov/about-us/newsroom/cfpb-study-finds-reverse-mortgage-advertisements-can-create-false-impressions/
+- FTC Reverse Mortgages (Aug 2022, modified Dec 2025): HECMs most common, HUD-insured; proprietary may have higher rates; counseling first; non-recourse; three business days to rescind; salespeople pushing annuities or LTC insurance; home-improvement sellers; "walk away" from pressure; complaint routes. https://consumer.ftc.gov/articles/reverse-mortgages
+- HUD HECM page: 62+, principal residence, owned outright or paid down; must meet a HECM counselor; counselor line (800) 569-4287. https://hud.gov/program_offices/housing/sfh/hecm/hecmabou
+- HUD No. 25-145 (Dec 11, 2025): HECM maximum claim amount $1,249,125 for case numbers on or after Jan 1, 2026. https://www.hud.gov/news/hud-no-25-145 ; HUD No. 26-103 (Dec 4, 2026): $1,283,100 from Jan 1, 2027. https://hud.gov/news/hud-no-26-103
+- HUD, Inheriting a Home Secured by an FHA-insured HECM (Sept 2019): heirs may repay, sell for at least 95% of appraised value as full satisfaction, or deed-in-lieu; 30 days with 90-day extensions (timing not used in text). https://www.hud.gov/sites/dfiles/SFH/documents/inheriting_hecm_09-23-19.pdf
+- 24 CFR 206.27(c)(2)(ii) (more than 12 consecutive months away for physical or mental illness, no other borrower in residence, due upon Commissioner approval); 206.41 (counseling for borrower and any non-borrowing spouse; independent counselor). https://www.ecfr.gov/current/title-24/subtitle-B/chapter-II/subchapter-B/part-206
+- 12 U.S.C. 1715z-20(d)(2)(B) (independent third-party counseling) and (o) (no required purchase of insurance, annuity or similar product, except customary title, hazard, flood). https://www.law.cornell.edu/uscode/text/12/1715z-20
+- HUD OIG Fraud Bulletin, Reverse Mortgage Schemes (April 10, 2013): lump-sum payout schemes, "can't miss" investments, finder-fee annuities; red flags. https://hudoig.gov/fraud-prevention/reverse-mortgage-schemes-fraud-bulletin
+- CFPB complaint line (855) 411-2372, TTY (855) 729-2372, 9 a.m. to 6 p.m. ET weekdays; mortgages listed. https://www.consumerfinance.gov/complaint/
+- Investor.gov Annuities: fixed and fixed indexed = insurance, state regulator; variable and RILAs = insurance and securities, registered with the SEC. https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/annuities
+- NAIC best-interest model (2020 revisions; page updated Feb 10, 2025): 48 states adopted. https://content.naic.org/insurance-topics/annuity-suitability-and-best-interest-standard ; state department list: https://content.naic.org/state-insurance-departments
+- California Insurance Code 10127.10: individual life and annuity contracts for a person 60+ must allow at least 30 days to return for a refund. https://california.public.law/codes/ca_ins_code_section_10127.10
+- CFPB pension advance page: cost "can be very high"; never give a creditor access to the benefits account; military pension advances on VA and DoD pensions illegal under federal law. https://www.consumerfinance.gov/ask-cfpb/i-was-offered-a-pension-advance-what-is-this-what-should-i-look-out-for-en-1715/
+- IRS RMD page (updated Dec 8, 2026): age 73; withdrawals included in taxable income. https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds
+- SSA Medicare premiums page: income-related monthly adjustment amount uses the tax return from two years earlier. https://www.ssa.gov/benefits/medicare/medicare-premiums.html
+- FINRA Senior Helpline 844-574-3577, weekdays 9 to 5 ET (rechecked). https://www.finra.org/investors/have-problem/helpline-seniors
+
+### Left out (unverified or better homed elsewhere)
+- HUD OIG hotline 1-800-347-3735 (verified on hudoig.gov/hotline) but its page does not name reverse mortgages; not used.
+- Heirs' 30-day deadline and extensions (HUD's 2019 guide only; may be outdated); not used.
+- HECM counseling fee and waivers: not on an official page read; not used.
+- Count of states that allow convenience or agency accounts; New York and other state convenience-account statutes: not checked.
+- Uniform Probate Code net-contribution rule adoption list: not checked; California used as the example.
+- Gift tax treatment of joint accounts (when adding a joint owner is a completed gift): not checked.
+- Below-market loan de minimis amounts and applicable federal rates (IRC 7872): not checked.
+- Whether any state offers a small de minimis exception to the Medicaid transfer penalty: not checked; text says the federal rule has no yearly allowance like the tax rule's.
+- Annuity free-look lengths outside California: not checked (the-professional gives Investor.gov's 10 to 30 days).
+- Pension lump-sum buyout offers (CFPB 2015 guide): not used.

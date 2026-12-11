@@ -59,3 +59,20 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Transfer-on-death deed: state statutes (Texas Estates Code ch. 114 used as the example); Uniform Real Property Transfer on Death Act exists but its enactment list was not checked. Chapter: property-and-the-deed.
 - No-contest clause; probable cause (California Probate Code 21311): Chapter: the-will-that-changed.
 - Testamentary capacity (California Probate Code 6100.5): Chapter: the-will-that-changed.
+
+## 05-v-b
+- Joint account with right of survivorship; payable-on-death (POD) account: long-standing banking and probate terms, no single coiner; California Probate Code 5301-5302 and 5402 used as the example statutes. https://california.public.law/codes/ca_prob_code_section_5302 . Chapter: joint-accounts-and-beneficiary-changes.
+- Convenience account: statutory term in Florida Statutes 655.80 (year of enactment not checked). https://m.flsenate.gov/Statutes/655.80 . Chapter: joint-accounts-and-beneficiary-changes. "Convenience signer" in the text is this book's plain-word label for the helper on such an account.
+- Transfer-on-death (TOD) registration: Uniform TOD Security Registration Act (Uniform Law Commission; year not checked), per FINRA 2023. https://www.finra.org/investors/insights/plan-ahead-transfer-your-brokerage-account-assets-death . Chapter: joint-accounts-and-beneficiary-changes.
+- Financial Enmeshment (Decoder page). Chapter: joint-accounts-and-beneficiary-changes.
+- Annual exclusion (gift tax); basic exclusion amount: IRS terms. https://irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax . Chapter: gifts-loans-and-the-line-between-them.
+- Medicaid look-back and transfer penalty: Social Security Act section 1917(c), 42 U.S.C. 1396p(c); 60-month look-back set by the Deficit Reduction Act of 2005 for transfers on or after Feb 8, 2006 (the statute's date checked; the Act's name not checked on a primary page). https://www.law.cornell.edu/uscode/text/42/1396p . Chapter: gifts-loans-and-the-line-between-them (home for the look-back; property-and-the-deed links here).
+- Motivational interviewing: William R. Miller and Stephen Rollnick (already logged under 01-i); 4th ed. 2023 cited. Chapter: gifts-loans-and-the-line-between-them.
+- Home Equity Conversion Mortgage (HECM): HUD/FHA program, 12 U.S.C. 1715z-20 (the program's 1987 start not checked). https://hud.gov/program_offices/housing/sfh/hecm/hecmabou . Chapter: pensions-and-equity-release.
+- Proprietary reverse mortgage; non-recourse: FTC usage. https://consumer.ftc.gov/articles/reverse-mortgages . Chapter: pensions-and-equity-release.
+- Equity release: UK name for a similar product; used once, only to explain. Chapter: pensions-and-equity-release.
+- Eligible non-borrowing spouse: HUD term, 24 CFR 206.27(c)(3). Chapter: pensions-and-equity-release (described, not named).
+- Best interest standard for annuities: NAIC Suitability in Annuity Transactions Model Regulation, 2020 revisions. https://content.naic.org/insurance-topics/annuity-suitability-and-best-interest-standard . Chapter: pensions-and-equity-release.
+- Registered index-linked annuity (RILA): SEC/Investor.gov term. Chapter: pensions-and-equity-release.
+- Pension advance: CFPB term. Chapter: pensions-and-equity-release.
+- Income-related monthly adjustment amount: SSA term (not named in text; described). Chapter: pensions-and-equity-release.
