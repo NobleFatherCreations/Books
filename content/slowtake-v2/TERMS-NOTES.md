@@ -107,3 +107,16 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Uniform Power of Attorney Act: Uniform Law Commission model act (year not checked); West Virginia Code ch. 39B used as the example enactment. https://code.wvlegislature.gov/pdf/39B-1-101 . Chapter: when-you-have-to-act-against-their-wishes.
 - Trusted contact (FINRA sense): described, not defined (home: protections-to-set-up-now). https://www.finra.org/investors/insights/trusted-contact . Chapter: if-they-choose-to-stay.
 - Hoovering / Relief Bait, Silence Installation, Intimidation, Financial Dependence by Design, "I Know Best" Paternalism / Velvet Glove Control, The Benevolent Dictator (route): Pattern Decoder page names. Chapters: as linked.
+
+## 08-viii-a
+- Trusted contact person: FINRA Rule 4512 term (amendments approved 2017, effective February 5, 2018; Regulatory Notice 17-11); no individual coiner. Definition home: protections-to-set-up-now. https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512 . "Emergency contact" proposed as an alternative term (SR-FINRA-2026-018, pending as of December 2026).
+- Specified adult (FINRA Rule 2165): 65 or older, or 18 or older with an impairment that keeps them from protecting their own interests. https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165 . Chapter: banks (described, not named).
+- Senior Safe Act: short title of section 303 of the Economic Growth, Regulatory Relief, and Consumer Protection Act (2018), codified at 12 U.S.C. 3423. Chapter: banks.
+- Security freeze / credit freeze; fraud alert; extended fraud alert; protected consumer: Fair Credit Reporting Act terms, 15 U.S.C. 1681c-1 (freezes free since the 2018 amendment, effective September 21, 2018). Chapter: what-to-freeze-first.
+- Identity Protection PIN (IP PIN): IRS program name. Chapter: what-to-freeze-first.
+- Advance designation (of a representative payee): Social Security program name. Chapter: protections-to-set-up-now (home for representative payee stays representative-payee-and-va-fiduciary).
+- Informed Delivery: US Postal Service product name. Chapter: protections-to-set-up-now.
+- Number Lock: Verizon product name, used as one carrier example. Chapter: what-to-freeze-first.
+- Suspicious Activity Report (SAR): Bank Secrecy Act filing to FinCEN; confidentiality at 31 U.S.C. 5318(g)(2). Chapter: banks.
+- NASAA Model Act to Protect Vulnerable Adults from Financial Exploitation: North American Securities Administrators Association, adopted January 2016. Chapter: banks.
+- Monitoring & Surveillance, Information Control, Account Control, Social Engineering, Policy as Proof, Closed-Loop Appeals: Pattern Decoder page names. Chapters: as linked.

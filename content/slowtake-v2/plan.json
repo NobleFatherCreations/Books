@@ -1043,8 +1043,15 @@
    "title": "Following the money",
    "minutes": 7,
    "keyword": "track elderly parent's money",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to monitor elderly parent's bank account",
+    "view only access to parent's bank account",
+    "managing elderly parent's finances from a distance"
+   ],
+   "decoder": [
+    "monitoring-surveillance",
+    "information-control"
+   ],
    "heavy": false
   },
   {
@@ -1054,8 +1061,14 @@
    "title": "What to freeze first",
    "minutes": 6,
    "keyword": "freeze elderly parent's accounts",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to freeze elderly parent's credit",
+    "someone opened a credit card in my elderly parent's name",
+    "credit freeze vs fraud alert"
+   ],
+   "decoder": [
+    "account-control"
+   ],
    "heavy": false
   },
   {
@@ -1065,8 +1078,14 @@
    "title": "Protections to set up now, while your parent is well",
    "minutes": 6,
    "keyword": "protect elderly parent from scams",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "trusted contact person",
+    "how to protect aging parents from financial scams",
+    "informed delivery for elderly parent"
+   ],
+   "decoder": [
+    "social-engineering"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1077,8 +1096,15 @@
    "title": "Banks and brokers: what they can stop",
    "minutes": 6,
    "keyword": "can a bank stop elder financial abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can a bank stop an elderly person from withdrawing money",
+    "senior safe act",
+    "finra rule 2165 temporary hold"
+   ],
+   "decoder": [
+    "policy-as-proof",
+    "closed-loop-appeals"
+   ],
    "heavy": false
   },
   {
