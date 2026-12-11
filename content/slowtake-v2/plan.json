@@ -1114,8 +1114,15 @@
    "title": "Power of attorney",
    "minutes": 7,
    "keyword": "power of attorney elderly parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to get power of attorney for elderly parent",
+    "durable power of attorney",
+    "power of attorney agent duties"
+   ],
+   "decoder": [
+    "deniable-authorization",
+    "financial-control"
+   ],
    "heavy": false
   },
   {
@@ -1125,8 +1132,16 @@
    "title": "When the power of attorney is abused",
    "minutes": 6,
    "keyword": "power of attorney abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "sibling abusing power of attorney",
+    "how to revoke power of attorney",
+    "power of attorney accounting request"
+   ],
+   "decoder": [
+    "financial-control",
+    "confidentiality-as-weapon",
+    "lying-by-omission-gaslighting-by-omission"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1137,8 +1152,15 @@
    "title": "When money has already gone",
    "minutes": 8,
    "keyword": "elderly parent lost money to scam",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can you get money back from a scammer",
+    "bank refund after scam",
+    "regulation e unauthorized transfer"
+   ],
+   "decoder": [
+    "shame-installation",
+    "sunk-cost-exploitation"
+   ],
    "heavy": true
   },
   {
@@ -1148,8 +1170,16 @@
    "title": "Recovery scams",
    "minutes": 6,
    "keyword": "recovery scam",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "fund recovery scam",
+    "fbi recovery scam warning",
+    "someone says they can recover my scam money"
+   ],
+   "decoder": [
+    "target-selection",
+    "credential-costuming",
+    "sunk-cost-exploitation"
+   ],
    "heavy": false,
    "new": true
   },

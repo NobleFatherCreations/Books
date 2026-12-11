@@ -120,3 +120,19 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Suspicious Activity Report (SAR): Bank Secrecy Act filing to FinCEN; confidentiality at 31 U.S.C. 5318(g)(2). Chapter: banks.
 - NASAA Model Act to Protect Vulnerable Adults from Financial Exploitation: North American Securities Administrators Association, adopted January 2016. Chapter: banks.
 - Monitoring & Surveillance, Information Control, Account Control, Social Engineering, Policy as Proof, Closed-Loop Appeals: Pattern Decoder page names. Chapters: as linked.
+
+## 08-viii-b
+- Power of attorney; principal; agent (attorney-in-fact): legal terms, no single coiner; plain definitions from CFPB/FDIC, Managing Someone Else's Money: Help for Agents Under a Power of Attorney (2022). https://files.consumerfinance.gov/f/documents/cfpb_msem_national_agents_guide.pdf . Definition home: power-of-attorney.
+- Durable, springing, limited power of attorney: common legal usage; durability default per Uniform Power of Attorney Act section 104 (NCCUSL, approved July 2006). https://www.sos.ms.gov/content/documents/pol_res/power%20of%20attorney/5upoaa_final_may08.pdf . Chapter: power-of-attorney.
+- Uniform Power of Attorney Act: National Conference of Commissioners on Uniform State Laws (Uniform Law Commission), 2006 (year now checked; was "not checked" under 07-vii-b). Washington enactment: ch. 11.125 RCW, 2016, effective Jan. 1, 2017. Chapters: power-of-attorney, when-the-power-of-attorney-is-abused.
+- Successor agent; coagent: UPOAA / RCW 11.125.110 terms. Chapter: power-of-attorney.
+- Revocation (of a power of attorney): legal term; steps per National Center on Law and Elder Rights, POA Revocations 101 (June 2024). https://pfs2.acl.gov/strapib/assets/POA_Revocations_101_Tip_Sheet_46b68fb09a.pdf . Chapter: when-the-power-of-attorney-is-abused.
+- Caretaker ("stands in a position of trust with" an elder): California Penal Code 368(i). Chapter: when-the-power-of-attorney-is-abused.
+- Unauthorized electronic fund transfer: Regulation E term, 12 CFR 1005.2(m) (implementing the Electronic Fund Transfer Act, 1978). Chapter: when-money-has-already-gone (Regulation E's home).
+- Recovery Asset Team; Financial Fraud Kill Chain: FBI IC3 program names (2025 Internet Crime Report). Chapter: when-money-has-already-gone.
+- Restitution: legal term; DOJ Victim Notification System description. Chapter: when-money-has-already-gone.
+- Tax Counseling for the Elderly (TCE): IRS program name (official name kept; audit warns on "the Elderly"). Chapter: when-money-has-already-gone.
+- Recovery scam; refund and recovery scam: FTC and FBI usage; no coiner. Definition home: recovery-scams.
+- Sucker list: scammers' own term as reported by the FTC, Refund and Recovery Scams. https://consumer.ftc.gov/articles/refund-and-recovery-scams . Chapter: recovery-scams.
+- Sunk cost effect: Hal R. Arkes and Catherine Blumer, 1985 (already logged under 02-ii-b); credited again with new wording. Chapter: recovery-scams.
+- Deniable Authorization, Financial Control, Confidentiality as Weapon, Lying by Omission / Gaslighting by Omission, Shame Installation, Sunk Cost Exploitation, Target Selection, Credential-Costuming, The Sunk Cost Prison (route): Pattern Decoder page names. Chapters: as linked.
