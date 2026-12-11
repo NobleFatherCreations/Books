@@ -47,6 +47,20 @@ Planning note (10 Dec): this brief and the outline were written without web acce
 | the council, local authority | the county, the Area Agency on Aging |
 | behaviour, organise, judgement, favour, recognise, unauthorised, programme | behavior, organize, judgment, favor, recognize, unauthorized, program |
 
+## 2b. Notes from the pilot (02-ii-a, 11 Dec 2026)
+
+Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its patterns.
+- Each statistic has one home chapter. Elsewhere, link to that chapter instead of repeating the figure.
+  - IC3 2025 Internet Crime Report, people 60+: 201,266 complaints, more than $7.7 billion lost, 59% more money than 2024 (home: the-stranger-with-a-script). The FBI press release says losses rose "37%"; that figure is the complaint growth. Use the report's own numbers.
+  - FTC 2025, people 60+: more than $3 billion reported (home: the-stranger-with-a-script).
+- The IC3 Elder Fraud Report PDF would not fetch; the annual report's 60+ section is the source for now.
+- National Elder Fraud Hotline: 1-833-FRAUD-11 (1-833-372-8311), Monday to Friday, 10 a.m. to 6 p.m. Eastern.
+- In heavy chapters, put the steps before the explanation.
+- List items without a closing period push the reading grade up: end each list item with a period.
+- Three near-identical FTC "more likely" lines tripped the 7-word repeat check: vary the wording, or give the line one home.
+- Scenes so far (do not reuse these names or towns): Bea and Walter Lindqvist (Bemidji MN), Earl Washington (Dundalk MD), Carol Haskins (Asheville NC), Raymond Begay (Window Rock AZ), Jim O'Rourke (Columbus OH). Keep one scene in five or so where the worry turns out wrong.
+- Decoder: "Authority Hijack" and "False Authority" do not mean borrowed authority; use Credential-Costuming for a borrowed title.
+
 ## 3. How every chapter is built (the psychology, made visible)
 
 The shape for each chapter is set in the outline (scenario, question, myth, tool); no two chapters in a row open the same way. Each chapter contains:
