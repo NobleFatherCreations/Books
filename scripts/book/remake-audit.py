@@ -208,7 +208,7 @@ def main(argv):
         sents, grams = book_wide(chs)
         allow = [a.lower() for a in cfg.get("repeat_ok", [])]
         for s, v in sents:
-            if not any(a in s for a in allow):
+            if not any(a in s or s in a for a in allow):   # 2026-12-11: a piece of an allowed line counts too (the splitter cuts at 'a.m.')
                 print(f"REPEAT sentence in {len(v)} chapters: '{s[:90]}' ({', '.join(sorted(v)[:4])}...)"); rep += 1
         allow_words = [re.sub(r"[^a-z0-9' ]", " ", a).split() for a in allow]
         for s, v in grams[:40]:

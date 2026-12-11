@@ -75,6 +75,8 @@ Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its 
 - The ABA website has been offline since 24 Nov 2026: don't cite ABA pages; log any ABA fact in AUDIT-BACKLOG.md.
 - From 05-v-b: homes: gifts-loans-and-the-line-between-them (2026 IRS annual exclusion $19,000, basic exclusion $15 million; Medicaid 60-month look-back and the loan test); pensions-and-equity-release (2026 HECM limit $1,249,125; CFPB 2015 reverse-mortgage ad study).
 - Names taken: Gus Pereira (New Bedford MA, aide Renee, daughter Cristina), Alma Fuentes (Milwaukee WI, Victor, Marisol), Wendell and Joyce Tate (Little Rock AR, son Reggie).
+- From 06-vi: homes: capacity-and-the-fight-over-it (capacity definition: DOJ 2022 capacity guide; California Probate Code 810/811); when-its-dementia-and-not-a-choice (Gresenz 2024 NY Fed credit problems before diagnosis; Boyle 2019 scam awareness; NIA normal aging vs dementia and treatable causes; Medicare cognitive assessment); the-shame-that-hides-the-loss (FINRA Foundation 2015: 47% blamed themselves, 50% ashamed; FTC 'only person at fault' line; NIMH on asking directly).
+- Names taken: Arthur Bell (Bangor ME, Phil, Celeste), Lupe and Frank Castillo (Pueblo CO, Ana), Murray Adler (Erie PA, Stan, Shira), Bettye and Vernon Coleman (Jackson MS).
 
 ## 3. How every chapter is built (the psychology, made visible)
 
