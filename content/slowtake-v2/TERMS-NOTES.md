@@ -27,3 +27,12 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Sunk cost effect: Hal R. Arkes and Catherine Blumer, 1985, Organizational Behavior and Human Decision Processes 35, 124-140. https://doi.org/10.1016/0749-5978(85)90049-4 . Chapter: investment-and-crypto-scams.
 - Operation Level Up: FBI initiative launched January 2024 (IC3 2025 report, p. 20). https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf . Chapter: investment-and-crypto-scams.
 - Money mule: definition home when-your-parent-is-asked-to-move-money; FBI and CFPB definitions (no single coiner). https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/money-mules . Chapter: when-your-parent-is-asked-to-move-money.
+
+## 03-iii
+- Isolation (this book's working definition): The Slow Take, 2026; definition home isolation-is-the-setup; other chapters link it. Grounded in FinCEN FIN-2022-A002 (2022) red flags and California Welf. & Inst. Code 15610.43. https://fincen.gov/sites/default/files/advisory/2022-06-15/FinCEN%20Advisory%20Elder%20Financial%20Exploitation%20FINAL%20508.pdf . Chapter: isolation-is-the-setup.
+- The access check (a one-page sheet): this book, 2026. Chapter: isolation-is-the-setup.
+- Elder theft versus elder scams: FinCEN Advisory FIN-2022-A002, June 15, 2022 ("theft ... by a trusted person"; "transfer of money to a stranger or imposter"). Same URL. Chapter: family-which-is-most-of-it.
+- Pure and hybrid financial exploitation; entitlement as a perpetrator rationale: Shelly L. Jackson and Thomas L. Hafemeister, 2011, NIJ NCJ 233613 (only the entitlement and "inherit anyway" findings used; the PFE/HFE terms are not used in text). https://www.ojp.gov/pdffiles1/nij/grants/233613.pdf . Chapter: family-which-is-most-of-it.
+- Abuse in later life: National Clearinghouse on Abuse in Later Life (NCALL), definition (50+, ongoing trust-based relationship), via VAWnet; year of the definition not stated. https://vawnet.org/sc/what-distinguishes-abuse-later-life-elder-abuse . Chapter: the-spouse-when-its-always-been-like-this.
+- Elective share: long-standing US probate concept, no single coiner; Cornell LII. https://www.law.cornell.edu/wex/elective_share . Chapter: romance-later.
+- Socioemotional selectivity theory: Laura L. Carstensen (already logged under 01-i); referred to, not named, in the-new-friend.

@@ -164,3 +164,52 @@ All read on the official or primary page on 11 December 2026. No figure here was
 - FBI Baltimore field office line (410) 265-8080 (local, not national); FDIC OIG counterfeit savings bond mule scheme (narrow).
 - Operation Level Up suicide-intervention referrals (38): not used, for safe messaging.
 - Android call screening: no official Google page checked; the text names only the iPhone setting and the FTC's general advice.
+
+## 03-iii
+
+All read on the official or primary page on 11 December 2026. No figure here was written from memory.
+
+### family-which-is-most-of-it (new stat homes)
+- ACL, *Adult Maltreatment Report 2023* (NAMRS, FFY 2023), Exhibit A.10 "Victim Maltreatment by Perpetrator Relationship", Exploitation column, 31 states, 15,940 perpetrators: child 21.7%, other relative 14.0%, grandchild 4.8%, sibling 2.7%, parent 2.2%, spouse 2.1%, domestic partner 0.8% (relatives summed: 48.3%), none (no kinship) 40.7%, unknown 10.1%. The "Exploitation" column appears to combine financial and non-specific exploitation (Exhibit 1.6 defines both); the text says "exploitation". Also: 81.9% of victims were 60+ (not used). Latest report found; namrs.acl.gov/data lists no years in its text: https://pfs2.acl.gov/strapib/2023_Adult_Maltreatment_Report_8e4fcee5f2.pdf
+- Peterson, Burnes, Caccamise and others, JGIM 2014 29(12): NY State, 4,156 cognitively intact adults 60+, data May-July 2009; of 195 with lifetime financial exploitation: family 57.9%, adult children 24.6%, friends/neighbors 16.9%, paid home care aides 14.9%: https://pmc.ncbi.nlm.nih.gov/articles/PMC4242880
+- Acierno and others, AJPH 2010 100(2): 5,777 respondents 60+, fieldwork Feb-Sept 2008; current financial abuse by a family member 5.2%: https://pmc.ncbi.nlm.nih.gov/articles/PMC2804623
+- FinCEN Financial Trend Analysis (released April 18, 2024): 155,415 BSA filings, June 15, 2022 to June 15, 2023, about $27B; scams about 80%, theft about 20% ("does not necessarily indicate that scams occur more often than theft"); adult children nearly 40% of theft cases (manual review); professional caregivers next; theft likely underreported: https://www.fincen.gov/sites/default/files/shared/FTA_Elder_Financial_Exploitation_508Final.pdf and https://www.fincen.gov/news/news-releases/fincen-issues-analysis-elder-financial-exploitation
+- Jackson and Hafemeister 2011, NIJ NCJ 233613, p. 31: perpetrators may feel entitled, entitled to compensation, or "believe that they will ultimately inherit or otherwise receive these assets anyway": https://www.ojp.gov/pdffiles1/nij/grants/233613.pdf
+- NCEA risk factors for perpetrators include "Financial dependence" and "Substance misuse"; victim risk "Limited social support"; protective "High levels of social support and embedded community networks"; "scant evidentiary support" for protective factors: https://ncea.acl.gov/riskfactorsandprotectivefactors (also isolation-is-the-setup)
+
+### isolation-is-the-setup
+- FinCEN Advisory FIN-2022-A002 (June 15, 2022): "Victims of EFE may have limited and irregular contact with others"; red flag: institution "unable to speak directly with the older customer, despite repeated attempts"; new caretaker, relative or friend suddenly conducting transactions; caregiver "does not allow the older customer to speak for himself or herself" (also the-new-friend): https://fincen.gov/sites/default/files/advisory/2022-06-15/FinCEN%20Advisory%20Elder%20Financial%20Exploitation%20FINAL%20508.pdf
+- USPS: after online identity verification, a "Move Validation letter to the address you're moving from": https://www.usps.com/manage/forward.htm
+
+### the-isolating-child
+- California Welf. & Inst. Code 15610.43(a): isolation includes (1) intentionally preventing receipt of mail or calls, (2) falsely telling a caller or visitor the person is absent or doesn't want to talk or meet, contrary to the person's express wishes, (3) false imprisonment, (4) physical restraint to prevent meeting visitors; (b) physician-instruction presumption; (c) reasonably perceived threat exception. Text via Public.Law (leginfo.legislature.ca.gov returned an error): https://california.public.law/codes/ca_welf_and_inst_code_section_15610.43
+- California elder abuse restraining order: abuse includes "isolating someone from friends or family"; elder = 65+; others who can ask: conservator or trustee, attorney or guardian ad litem, county APS: https://selfhelp.courts.ca.gov/EA-restraining-order
+- NCEA: "You do not need proof of confirmed maltreatment to make a report.": https://ncea.acl.gov/suspectabuse
+
+### romance-later
+- Massachusetts G.L. c.190B 2-301: spouse who married testator after the will takes no less than the intestate share, unless will made in contemplation of the marriage, says it is effective notwithstanding later marriage, or testator provided for spouse outside the will in lieu: https://www.mass.gov/info-details/mass-general-laws-c190b-ss-2-301
+- Cornell LII, elective share: exists "to prevent the disinheritance of a spouse"; traditional amount one third; enacted in separate property states; UPC "more complicated scheme": https://www.law.cornell.edu/wex/elective_share
+- IRS QJSA page: plans exempt from QJSA must "require the plan's death benefit be paid in full to the surviving spouse unless the spouse has consented to another beneficiary"; QJSA consent witnessed by plan representative or notary (not used in text): https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-qualified-joint-and-survivor-annuity
+- Maine 19-A ch. 21 (UPAA): 603 writing signed by both; 604 may cover disposition at death, wills, life insurance death benefit; 608(1) unenforceable if not voluntary, or unconscionable without fair disclosure (and no written waiver, and no adequate knowledge): https://legislature.maine.gov/statutes/19-a/title19-Ach21.pdf
+- SSA: "If you remarry after you reach age 60 (age 50 if you have a disability), your remarriage will not affect your eligibility" for survivors benefits: https://www.ssa.gov/benefits/survivors/ifyou.html ; may get benefits on new spouse's record, whichever is higher; divorced-spouse benefits generally stop on remarriage: https://www.ssa.gov/blog/en/posts/2024-08-22.html
+- NC Rule 1.8(f) (third-party payment) as the named example for "the lawyer works for your parent", following 02-ii-b: https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/10-119-client-lawyer-relationship/18-conflict-of-interest-current-clients-specific-rules/
+
+### the-spouse-when-its-always-been-like-this
+- National Domestic Violence Hotline 800-799-SAFE (7233), text START to 88788, 24/7/365; Deaf Hotline videophone 855-812-1001 (not used); ACL page lists TTY 1-800-787-3224 (not used, not on thehotline.org home page): https://www.thehotline.org/
+- Hotline financial abuse examples (allowance spent only on what partner needs, monitored spending, public assistance check withheld) and advice (private account or hidden cash, trusted person holds money, two-factor and alerts, copies of documents): https://www.thehotline.org/resources/financialabuse/
+- Hotline advocates help identify ways to assist a loved one; trusted presence; path to safety: https://www.thehotline.org/support-others/
+- NCALL via VAWnet: abuse in later life = willful abuse, neglect or financial exploitation of an adult 50+ by someone in an ongoing, trust-based relationship; IPV may have been present the whole relationship or emerge later: https://vawnet.org/sc/what-distinguishes-abuse-later-life-elder-abuse
+- ACL late life DV page: https://acl.gov/programs/protecting-rights-and-preventing-abuse/elder-justice/late-life-domestic-violence
+- NIA: "Most of the time, agitation and aggression happen for a reason"; triggers; safe distance; hide keys and weapons; "In an emergency, call 911 and explain that your loved one has dementia"; talk to a doctor: https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning
+- Alzheimer's Association 24/7 Helpline 800.272.3900, free, 200+ languages, relay 711: https://www.alz.org/help-support/resources/helpline
+- FTC: free weekly credit reports at AnnualCreditReport.com (program permanently extended); phone 1-877-322-8228 (not used): https://consumer.ftc.gov/articles/free-credit-reports
+- my Social Security: change address or direct deposit, print proof of benefits or tax forms, review earnings, estimate benefits: https://www.ssa.gov/myaccount/
+
+### Left out
+- NNEDV "financial abuse occurs in 99% of domestic violence cases" (cited on thehotline.org): methodology not checked; not used.
+- CFPB 2019 SAR spotlight: average loss about $50,000 when the older adult knew the suspect (2013-2017 SARs): accurate, but it pulls against FinCEN 2024's averages (theft $98,863 vs scams $129,483) without a like-for-like comparison; neither average used.
+- FinCEN 2024 average and median amounts: not used.
+- State "Peter Falk" guardian-visitation laws: no official list checked; text routes to where-to-check.
+- How many states adopted the Uniform Premarital Agreement Act or use elective share statutes: no official count checked; text names Maine and Massachusetts as examples.
+- "Predatory marriage" (UK campaign term): not used.
+- Pew data on parents supporting adult children: not checked, not used.

@@ -483,8 +483,16 @@
    "title": "Family, which is much of it",
    "minutes": 6,
    "keyword": "family member stealing from elderly parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "son stealing from elderly mother",
+    "sibling taking money from elderly parent",
+    "adult child living with parent taking money"
+   ],
+   "decoder": [
+    "financial-enmeshment",
+    "loan-sharking-gifts",
+    "guilt-tripping"
+   ],
    "heavy": false
   },
   {
@@ -494,8 +502,16 @@
    "title": "Isolation is the setup",
    "minutes": 6,
    "keyword": "isolating elderly parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "signs of elder isolation",
+    "someone keeping my mom from family",
+    "elderly parent cut off from family"
+   ],
+   "decoder": [
+    "isolation",
+    "information-control",
+    "gatekeeping"
+   ],
    "heavy": false,
    "new": true
   },
@@ -506,8 +522,16 @@
    "title": "The new friend",
    "minutes": 7,
    "keyword": "new friend taking advantage of elderly parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "new friend controlling elderly mother",
+    "elderly mom new friend on bank account",
+    "signs someone is grooming an elderly person"
+   ],
+   "decoder": [
+    "love-bombing",
+    "gatekeeper-grooming",
+    "rescuer-positioning"
+   ],
    "heavy": false
   },
   {
@@ -517,8 +541,16 @@
    "title": "The isolating child",
    "minutes": 7,
    "keyword": "sibling isolating elderly parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "sister won't let me see my mom",
+    "brother keeping dad from family",
+    "what to do when a sibling isolates a parent"
+   ],
+   "decoder": [
+    "gatekeeping",
+    "triangulation",
+    "flying-monkeys-proxy-recruitment"
+   ],
    "heavy": false
   },
   {
@@ -528,8 +560,15 @@
    "title": "Romance, later",
    "minutes": 8,
    "keyword": "elderly parent new partner money",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "elderly father marrying younger woman",
+    "prenup for second marriage later in life",
+    "does remarriage affect inheritance"
+   ],
+   "decoder": [
+    "premature-exclusivity",
+    "future-faking"
+   ],
    "heavy": false
   },
   {
@@ -539,8 +578,16 @@
    "title": "The spouse, when it's always been like this",
    "minutes": 7,
    "keyword": "elderly spouse financial abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "dad controls all my mom's money",
+    "financial abuse in elderly marriage",
+    "domestic violence older adults help"
+   ],
+   "decoder": [
+    "financial-control",
+    "financial-dependence-by-design",
+    "intimidation"
+   ],
    "heavy": true
   },
   {
