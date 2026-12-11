@@ -273,3 +273,50 @@ All read on the official or primary page on 11 December 2026 (some pages served 
 - Notary rules outside Ohio; state-by-state annuity free-look lengths; NAIC best-interest annuity model adoption count: not checked; text routes to where-to-check and pensions-and-equity-release.
 - Agency gift and loan policies; bonding and insurance of home care agencies: no source; kept only as questions to ask.
 - Pearlin's stress process model: not cited.
+
+## 05-v-a
+
+All read on the official or primary page in December 2026 (statute text via Public.Law where the legislature's own page would not load). Legal rules are dated "as of December 2026" in spirit; each names its state.
+
+### the-paperwork-that-appeared
+- Federal Truth in Lending right of rescission: three business days to cancel most non-purchase mortgages (refinance, home equity loan); notice must be in writing; up to three years if disclosures or the notice are missing. CFPB: https://www.consumerfinance.gov/ask-cfpb/what-is-a-right-of-rescission-en-186/
+- FTC: a rushed stack of mortgage relief papers can include one that transfers the deed; "If you transfer the deed, you're not likely to get it back"; transferring the deed does not transfer the mortgage. https://consumer.ftc.gov/articles/mortgage-relief-scams
+- FTC: free credit report from each bureau once a week at AnnualCreditReport.com (page dated June 2026). https://consumer.ftc.gov/articles/free-credit-reports
+
+### undue-influence (new stat-free definition home)
+- California WIC 15610.70 (AB 140, 2013; in force 2014): "excessive persuasion ... results in inequity"; four factors (vulnerability; apparent authority; actions or tactics; equity of result); (b) inequitable result alone not sufficient. https://california.public.law/codes/ca_welf_and_inst_code_section_15610.70 ; enrolled bill: https://www.leginfo.ca.gov/pub/13-14/bill/asm/ab_0101-0150/ab_140_bill_20130918_enrolled.htm ; Probate Code 86 adopts the definition and supplements common law.
+- Sitkoff 2014, 58 St. Louis U. L.J. 643: "A property owner may disinherit his or her blood relations, including children"; undue influence law protects freedom of disposition. https://dash.harvard.edu/bitstream/handle/1/15117785/Sitkoff_StLouis_2014.pdf
+- Louisiana Civil Code art. 1493: forced heirs are first-degree descendants 23 or younger, or of any age permanently unable to care for themselves or their estates. https://legis.la.gov/legis/law.aspx?d=108811
+- Plotkin, Spar and Horwitz 2016, JAAPL 44(3):344-351: case law excludes "mere appeals or arguments, or influence resulting from gratitude or affection"; "due influence"; some jurisdictions presume UI from a confidential relationship, shifting the burden. https://jaapl.org/content/44/3/344
+- Maine 33 MRSA 1021-1022 (Improvident Transfers of Title): 60+, dependent on others; real estate or a major transfer (10% or more of estate) for less than full consideration to a person in a confidential or fiduciary relationship is presumed the result of undue influence unless independent counsel represented the elder. https://legislature.maine.gov/statutes/33/title33sec1022.html ; https://autodiscover.legislature.maine.gov/statutes/33/title33ch20.pdf
+- California Probate Code 21380 (presumption for drafter, fiduciary transcriber, care custodian of a dependent adult within the caregiving period or 90 days either side; rebuttable only by clear and convincing evidence; conclusive for the drafter) and 21384 (Certificate of Independent Review). https://california.public.law/codes/ca_prob_code_section_21380 ; https://california.public.law/codes/ca_prob_code_section_21384
+- Bennett Blum, IDEAL (Isolation, Dependency, Emotional manipulation or exploitation of vulnerability, Acquiescence, Loss); "is not a legal standard". https://www.bennettblummd.com/articles/the-ideal-protocol-undue-influence-worksheet
+- Quinn, Nerenberg, Navarro and Wilber 2017, J Elder Abuse Negl 29(2-3):157-185, California Undue Influence Screening Tool built on the four factors; reliability and validity still to be tested. https://www.elderjusticecal.org/uploads/1/0/1/7/101741090/developing_an_undue_influence__screening_tool_for_adult_protective_services.pdf
+
+### the-will-that-changed
+- California Probate Code 6100.5 (capacity to make a will: nature of the act; nature and situation of property; relations to descendants, spouse, parents and those affected; delusions or hallucinations). https://california.public.law/codes/ca_prob_code_section_6100.5
+- North Carolina Rules of Professional Conduct 1.6(a) (confidentiality) and 1.14(b) (protective action, diminished capacity). https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/10-119-client-lawyer-relationship/16-confidentiality-of-information/ ; https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/10-119-client-lawyer-relationship/114-client-with-diminished-capacity/
+- California Probate Code 8200: custodian delivers the will to the superior court clerk within 30 days of learning of the death. https://california.public.law/codes/ca_prob_code_section_8200
+- Ohio Revised Code 5817.02: the testator alone may ask the probate court before death to declare the will valid, "subject only to subsequent revocation or modification". https://codes.ohio.gov/ohio-revised-code/section-5817.02
+- California Probate Code 8270(a): 120 days after admission to probate for an interested person not party to (or on notice of) an earlier contest. https://california.public.law/codes/probate_code_section_8270
+- California Probate Code 16061.8: 120 days after the trustee's notice, or 60 days after delivery of the trust terms if later. https://california.public.law/codes/ca_prob_code_section_16061.8
+- Texas Estates Code 256.204: two years after admission; forgery or fraud two years after discovery; incapacitated person two years after disability removed. https://texas.public.law/statutes/tex._est._code_section_256.204
+- Florida Statutes 732.517: penalty clause for contesting a will unenforceable. https://flsenate.gov/Laws/Statutes/2025/732.517
+- California Probate Code 21311(a)(1), (b): no-contest clause enforced against a direct contest only without probable cause; definition of probable cause. https://california.public.law/codes/ca_prob_code_section_21311
+
+### property-and-the-deed
+- FBI/IC3 PSA I-061626-PSA (June 16, 2026), parcel owner impersonation of vacant land: fake IDs from public records and breaches; agents and title companies; fictitious deed; accomplice attorney in another state; red flags (email/text/VoIP only, rushing, international wire, foreign notarization); check county recorder/deeds office/appraisal district/clerk alerts; review title insurance; report to IC3. https://www.ic3.gov/PSA/2026/PSA260616
+- Cook County Clerk, free Property Fraud Alert by PIN, "a notice of recordation, not a freeze on title"; Property Fraud Unit researches and coordinates law enforcement. https://www.cookcountyclerkil.gov/service/property-fraud-unit
+- Pima County Recorder, free name-based Fraud Notify email. https://recorder.pima.gov/FraudNotify
+- Cornell LII, quitclaim deed (no warranty of title); quiet title action (special proceeding to determine ownership). https://www.law.cornell.edu/wex/quitclaim_deed ; https://www.law.cornell.edu/wex/quiet_title_action
+- SMRLS Senior Law Project (LawHelpMN, updated March 2022): "You cannot simply remove or change a name once it is on a deed"; creditors, divorce, bankruptcy, need for co-owner's signature. https://www.lawhelpmn.org/node/3110
+- Texas Estates Code 114.052 (TOD deed always revocable), 114.054 (contract capacity; no TOD deed by power of attorney), 114.101 (no effect during life on right to transfer or encumber, homestead, tax exemptions, public assistance). https://texas.public.law/statutes/tex._est._code_section_114.101
+- California WIC 15610.27 (elder = 65+ residing in California), 15610.30(a)(3) (taking real or personal property by undue influence is financial abuse), 15657.5(a) (court shall award reasonable attorney's fees and costs when financial abuse proven). https://california.public.law/codes/ca_welf_and_inst_code_section_15610.30
+
+### Left out (unverified or better homed elsewhere)
+- A count of states with transfer-on-death deed statutes (ULC enactment page not reached); the text says "not every state allows these deeds".
+- SCAM model of undue influence (attributed to Bernatz in Nerenberg's materials; letters not verified on a primary source).
+- Restatement (Third) of Property section 8.3 wording (not freely available).
+- Making Home Affordable line 1-888-995-HOPE from the FTC page (not checked as current; left out).
+- Year IDEAL was developed (Blum's page gives none; an unofficial mirror says 1990s).
+- Statutes of limitations for deed and elder-abuse claims: vary; the text sends readers to check now.

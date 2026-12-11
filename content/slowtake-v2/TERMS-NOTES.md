@@ -45,3 +45,17 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Regulation Best Interest: SEC, adopted June 5, 2019. https://www.sec.gov/newsroom/press-releases/2019-89 . Chapter: the-professional.
 - Neglect and self-neglect (federal sense): Elder Justice Act, 2010, 42 U.S.C. 1397j(16) and (18). https://www.law.cornell.edu/uscode/text/42/1397j . Chapter: neglect-which-is-harder-to-see.
 - Long-term care ombudsman: Older Americans Act program (ACL); rules at 45 CFR part 1324. https://acl.gov/ombudsman . Chapter: the-institution.
+
+## 05-v-a
+- Undue influence (legal doctrine): no single coiner; state common law. Statutory definition used: California WIC 15610.70 (AB 140, 2013, in force 2014). https://california.public.law/codes/ca_welf_and_inst_code_section_15610.70 . Chapter: undue-influence (definition home); also the-will-that-changed, property-and-the-deed.
+- Freedom of disposition: Restatement (Third) of Property: Wills and Other Donative Transfers section 10.1 (2003), as discussed by Robert H. Sitkoff, 2014. https://dash.harvard.edu/bitstream/handle/1/15117785/Sitkoff_StLouis_2014.pdf . Chapter: undue-influence.
+- "Due influence": term used in case law, as described by Plotkin, Spar and Horwitz, 2016 (no originator checked). https://jaapl.org/content/44/3/344 . Chapter: undue-influence.
+- IDEAL framework (Isolation, Dependency, Emotional manipulation or exploitation of a weakness, Acquiescence, Loss): Bennett Blum, MD; year not stated on his site. https://www.bennettblummd.com/articles/the-ideal-protocol-undue-influence-worksheet . Chapter: undue-influence.
+- California Undue Influence Screening Tool (CUIST): Mary Joy Quinn, Lisa Nerenberg, Adria E. Navarro, Kathleen H. Wilber, 2017. https://www.elderjusticecal.org/uploads/1/0/1/7/101741090/developing_an_undue_influence__screening_tool_for_adult_protective_services.pdf . Chapter: undue-influence (described, not named).
+- Improvident Transfers of Title (Maine statutory presumption): Maine Revised Statutes Title 33, chapter 20. https://legislature.maine.gov/statutes/33/title33sec1022.html . Chapter: undue-influence.
+- Certificate of Independent Review: California Probate Code section 21384. https://california.public.law/codes/ca_prob_code_section_21384 . Chapter: undue-influence.
+- Motivational interviewing: William R. Miller and Stephen Rollnick (already logged under 01-i); 4th ed. 2023 cited. Chapter: the-paperwork-that-appeared.
+- Quitclaim deed; quiet title action: long-standing property-law terms, no single coiner; Cornell LII. Chapter: property-and-the-deed.
+- Transfer-on-death deed: state statutes (Texas Estates Code ch. 114 used as the example); Uniform Real Property Transfer on Death Act exists but its enactment list was not checked. Chapter: property-and-the-deed.
+- No-contest clause; probable cause (California Probate Code 21311): Chapter: the-will-that-changed.
+- Testamentary capacity (California Probate Code 6100.5): Chapter: the-will-that-changed.

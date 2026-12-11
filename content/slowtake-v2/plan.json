@@ -708,8 +708,15 @@
    "title": "The paperwork that appeared",
    "minutes": 6,
    "keyword": "elderly parent signed papers",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "elderly parent signed documents without understanding",
+    "how to ask parent about papers they signed",
+    "right to cancel home equity loan 3 days"
+   ],
+   "decoder": [
+    "lying-by-omission-gaslighting-by-omission",
+    "buried-consent"
+   ],
    "heavy": false
   },
   {
@@ -719,8 +726,15 @@
    "title": "Undue influence",
    "minutes": 6,
    "keyword": "undue influence elderly",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is undue influence",
+    "signs of undue influence elderly",
+    "undue influence vs persuasion"
+   ],
+   "decoder": [
+    "isolation",
+    "gatekeeper-grooming"
+   ],
    "heavy": false,
    "new": true
   },
@@ -731,8 +745,15 @@
    "title": "The will that changed",
    "minutes": 7,
    "keyword": "elderly parent changed will",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "contesting a will undue influence",
+    "deadline to contest a will",
+    "can my parent change their will"
+   ],
+   "decoder": [
+    "revisionist-history",
+    "gatekeeper-grooming"
+   ],
    "heavy": false
   },
   {
@@ -742,8 +763,15 @@
    "title": "Property and the deed",
    "minutes": 7,
    "keyword": "elderly parent deed transfer",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to check who owns a property county",
+    "quitclaim deed elderly parent",
+    "property fraud alert county"
+   ],
+   "decoder": [
+    "deniable-authorization",
+    "done-deal-framing"
+   ],
    "heavy": false
   },
   {
