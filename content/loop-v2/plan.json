@@ -1108,7 +1108,11 @@
    "title": "What the research shows about teens",
    "minutes": 6,
    "keyword": "is social media bad for teenagers",
-   "keywords2": [],
+   "keywords2": [
+    "does social media cause teen depression",
+    "anxious generation criticism",
+    "social media effects on teenage mental health"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
@@ -1120,8 +1124,15 @@
    "title": "A first phone",
    "minutes": 6,
    "keyword": "what age should a kid get a phone",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "best first phone for kids",
+    "wait until 8th pledge",
+    "should my 11 year old have a phone"
+   ],
+   "decoder": [
+    "gamified-compulsion",
+    "obligation-hooks"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1132,8 +1143,16 @@
    "title": "Is this app safe for my kid?",
    "minutes": 6,
    "keyword": "is this app safe for kids",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is roblox safe for kids",
+    "is discord safe for kids",
+    "signs of online grooming"
+   ],
+   "decoder": [
+    "gamified-compulsion",
+    "catfishing",
+    "grooming-through-praise"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1144,8 +1163,14 @@
    "title": "Parental controls that help",
    "minutes": 6,
    "keyword": "best parental controls for teens",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to set up screen time for a teenager",
+    "google family link for teens",
+    "how to see my child's messages"
+   ],
+   "decoder": [
+    "monitoring-surveillance"
+   ],
    "heavy": false,
    "new": true
   },

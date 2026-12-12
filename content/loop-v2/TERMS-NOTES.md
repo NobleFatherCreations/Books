@@ -177,3 +177,15 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Overton window | Joseph P. Overton, Mackinac Center (credited in the-pipeline) | mid-1990s | https://www.mackinac.org/OvertonWindow | preference-created |
 | Media multitasking (heavy media multitaskers) | Ophir, Nass and Wagner (measure) | 2009 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2747164/ | attention-debt |
 | Brain drain (phone presence) | Adrian Ward and colleagues | 2017 | https://www.journals.uchicago.edu/doi/10.1086/691462 | attention-debt (home is the-interrupt) |
+
+## 08-viii-a
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| The Great Rewiring (of childhood) | Jonathan Haidt, *The Anxious Generation* (quoted as "rapidly rewired childhood"; term not used as a heading) | 2024 | https://www.anxiousgeneration.com/book | what-the-research-shows-about-teens |
+| Windows of developmental sensitivity (to social media) | Amy Orben, Andrew Przybylski, Sarah-Jayne Blakemore, Rogier Kievit (described, phrase in Sources title) | 2022 | https://doi.org/10.1038/s41467-022-29296-3 | what-the-research-shows-about-teens |
+| Wait Until 8th pledge | Wait Until 8th (parent group) | not verified | https://www.waituntil8th.org/ | a-first-phone |
+| Grooming (online enticement) | generic term; tactics as listed by NCMEC | n/a | https://www.missingkids.org/theissues/onlineenticement | is-this-app-safe-for-my-kid |
+| The app safety check | this book's own tool | n/a | n/a | is-this-app-safe-for-my-kid (home) |
+| Parental mediation (restriction of peer-to-peer interaction; active co-use) | Sonia Livingstone and Ellen Helsper (findings described; "mediation" not used in text) | 2008 | https://eprints.lse.ac.uk/25723/ | parental-controls-that-help |
+| Stalkerware | no single coiner verified; FTC definition used | n/a | https://consumer.ftc.gov/articles/stalkerware-what-know | parental-controls-that-help |

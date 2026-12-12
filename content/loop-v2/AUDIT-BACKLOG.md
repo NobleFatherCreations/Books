@@ -14,3 +14,5 @@ Items the writers could not settle, closed in the audit fix pass.
 - [ ] Book-wide: the 7-word run "Cover the page and answer first. What did..." appears in 6 chapters; vary the first sort question's opening in the fix pass.
 - [ ] 07-vii-a: CCDH now redirects to counterharm.com ("Center for Countering Digital Harm"): text keeps the published name; confirm at freeze. Callback count: two unmarked variants here ("No one has to plan that pairing", "Nobody decides to become a narrower person") plus one in outrage-as-fuel: count all callbacks in the fix pass (limit 8 chapters).
 - [ ] 07-vii-b is-it-addiction: March 2026 social-media addiction verdict figures ($6M; Meta $4.2M, Google $1.8M; Google appealing) come only from Wikipedia: verify on a court or primary news source or soften; MDL 3047 and state AG case status unconfirmed (text says so).
+- [ ] Book-wide: plan.json 'minutes' are v4 estimates; recompute from word counts at freeze if the build shows them.
+- [ ] 08-viii-a: National Academies teen social media report dated 2024 on the publisher's page (outline said 2023): check other chapters use the same year.

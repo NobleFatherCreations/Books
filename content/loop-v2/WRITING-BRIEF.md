@@ -92,6 +92,8 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - The Decoder's Context Collapse page means hostile resurfacing of old remarks, not boyd's sense; link it only for that.
 - Names taken by 07-vii-b: Rhonda (55, cafeteria manager, Macon), Felipe (33, lineman near Bakersfield) and partner Andrea, Doreen (64, retired bank teller, Topeka), Jamal (23, student and tire-shop worker, Jackson MS).
 - is-it-addiction holds the diagnosis question (DSM-5-TR, ICD-11 gaming disorder) and the social-media addiction litigation; link it from Part VIII, don't restate.
+- Names taken by 08-viii-a: Luis (44, welder, Laredo) and daughter Valeria (15), Tamika (39, phlebotomist, Chattanooga) and son Andre (11), Darius (40, X-ray tech, Little Rock) and daughter Zoe (9), Shauna (45, home daycare, Anchorage) and son Kai (13).
+- The teen research debate (Haidt, Twenge, Odgers, Orben, Przybylski; Surgeon General 2023; National Academies, dated 2024) lives in what-the-research-shows-about-teens; parental controls and stalkerware in parental-controls-that-help.
 
 ## 3. How every chapter is built (the psychology, made visible)
 
