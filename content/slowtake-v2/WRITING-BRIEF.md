@@ -89,6 +89,8 @@ Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its 
 - Names taken: Abdul and Samira Haddad (Dearborn MI, Leila, Nabil), Vivian Mabry (Pensacola FL, Gerald, Tamara), Lowell Jensen (Ogden UT, Kirsten), Lita Rojas (Henderson NV, Rubén, scammer Daniel Moore).
 - From 09-ix: homes: care-home-complaints (ombudsman FY2025: 201,815 complaints, 73% resolved; inspection deadlines); adult-protective-services (response times under the 2024 federal APS rule); finding-an-elder-law-attorney (legal aid income limit 125%, $19,950 for one person in 2026); when-police-are-the-right-call (Florida 825.103; federal Elder Justice Coordinators); where-to-check (DOJ statute database).
 - Names taken: Lyle Prentiss (Manchester NH, Mira), Asha and Pradeep Mehta (Fairfax VA, Rohan), Clifford Hayes (Dover DE, Imani), Odessa Grant (Lansing MI, Darnell), Margo Tillery and Nan (Fairbanks AK, Eli).
+- From 10-x: homes: when-guardianship-is-the-abuse (GAO-10-1046; National Council on Disability's 1.3 million estimate); less-restrictive-alternatives (supported decision-making laws in 24 states and DC, Sept 2026; Lake v. Cameron); guardianship-and-conservatorship (Washington emergency rules; Alaska 120-day hearing); representative-payee-and-va-fiduciary (CRS FY2024 figures; 4% fee cap; 20 CFR 404.2041; 38 USC 6107); capacity-assessments (Financial Capacity Instrument; Lichtenberg scale).
+- Names taken: Lionel Pryor (Macon GA, Terrence, Simone), Inez Calloway (Green Bay WI, Jamal, Bernice), Kenji and Ruth Morimoto (Yakima WA, Glenn), Claudette Laurent (Orlando FL, Danielle), Delmar Hicks (Fayetteville NC, Kiana, Ray).
 
 ## 3. How every chapter is built (the psychology, made visible)
 

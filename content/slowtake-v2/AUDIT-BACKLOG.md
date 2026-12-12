@@ -10,3 +10,5 @@ Items the writers could not settle, for the audit fix pass.
 - Fix pass: the §5 Eldercare Locator line says 'including Adult Protective Services', but the 09-ix writer found no official page saying so. Verify, and reword book-wide if it doesn't hold.
 - Fix pass: CMS revised its complaint-inspection manual chapter in April 2026; recheck care-home-complaints deadlines.
 - Fix pass: proposed specialist lines to verify and add: Senior Medicare Patrol 877-808-2468; Social Security fraud reports oig.ssa.gov/report; US Postal Inspection Service 1-877-876-2455; 1-800-MEDICARE; Eldercare Locator hours.
+- Fix pass: VA fiduciary number: a VA FAQ PDF gives 1-888-401-0144, two VA pages give 888-407-0144 (used). Confirm.
+- Fix pass: 13-back.md has the v4 'majority family' claim and 'chapter twenty-nine' reference (13-back is still to be rewritten).
