@@ -184,3 +184,19 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Planning for diminished capacity: SEC Office of Investor Education and Assistance and CFPB Office for Older Americans, 2015 (updated 2026). https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-83 . Chapter: what-a-good-arrangement-actually-looks-like.
 - Reference sample: The Weighing's term (bridge only). Chapter: what-a-good-arrangement-actually-looks-like.
 - Support System Exhaustion, Hoovering / Relief Bait, Trauma Bonding (Decoder credits Dutton and Painter 1981), Revisionist History, Smear Campaigns, Information Control: Pattern Decoder page names. Chapters: as linked.
+
+## 13-back
+- terms-and-who-coined-them compiles every entry above; new or re-checked here:
+- Groupthink: William H. Whyte Jr., Fortune, March 1952; Irving Janis, theory, 1972. https://fortune.com/article/groupthink-fortune-1952 . (07-vii-a credited Janis only.)
+- Motivational interviewing: William R. Miller, 1983 (Behavioural Psychotherapy 11(2)); Miller and Rollnick first book 1991; 4th ed. 2023. https://www.cambridge.org/core/journals/behavioural-and-cognitive-psychotherapy/article/abs/motivational-interviewing-with-problem-drinkers/20AD43D18F0976A4DED33EC34FA0C952 . Chapters: both back chapters.
+- I-message: Thomas Gordon, from his parent classes (from 1962); in P.E.T., 1970. https://www.gordontraining.com/thomas-gordon/origins-of-the-gordon-model/
+- Shame versus guilt: Helen Block Lewis, Shame and Guilt in Neurosis (International Universities Press, 1971); book title now checked. https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/shame-and-guilt-in-neurosis-by-helen-block-lewis-international-universities-press-new-york-1971-pp-525-price-1500/D78BE2422FC60345F923EA0C6815036B
+- Elder abuse / "granny battering": no single coiner; G. R. Burston, BMJ, 1975. https://journalofethics.ama-assn.org/article/preventing-and-detecting-elder-mistreatment/2008-06
+- Traumatic bonding: Donald G. Dutton and Susan L. Painter, 1981, Victimology 6. https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/traumatic-bonding
+- Supported decision-making: Texas first state law, effective Sept 1, 2015. https://disabilityrightstx.org/?p=1428
+- Advance designation: Public Law 115-165, 2018. https://www.ssa.gov/legislation/legis_bulletin_042418.html
+- Adult Protective Services: first federal regulations, HHS/ACL, 2024. https://www.hhs.gov/about/news/2024/05/07/final-rule-establish-first-ever-regulations-adult-protective-services.html
+- Gaslighting: Patrick Hamilton, Gas Light (play, 1938); films 1940, 1944 (Merriam-Webster). https://www.merriam-webster.com/dictionary/gaslight
+- Implementation intentions: Gollwitzer 1993 (described), 1999 (summary). https://cancercontrol.cancer.gov/brp/constructs/implementation_intentions/ii5.html
+- Specified adult: FINRA Rule 2165, effective Feb 5, 2018. https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165
+- Labeling as Identity Warfare; "I Know Best" Paternalism / Velvet Glove Control: Pattern Decoder page names. Chapter: what-this-book-might-have-wrong.

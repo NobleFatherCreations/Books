@@ -1516,8 +1516,15 @@
    "title": "What this book might have wrong",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "elder financial abuse statistics accuracy",
+    "is elder fraud underreported",
+    "elder abuse autonomy vs protection"
+   ],
+   "decoder": [
+    "labeling-as-identity-warfare",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
    "heavy": false
   },
   {
@@ -1527,8 +1534,18 @@
    "title": "Terms and who coined them",
    "minutes": 6,
    "keyword": "elder abuse terms",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "undue influence definition",
+    "elder financial exploitation definition",
+    "pig butchering meaning",
+    "what is a trusted contact person"
+   ],
+   "decoder": [
+    "choice-restriction",
+    "gaslighting",
+    "sunk-cost-exploitation",
+    "trauma-bonding"
+   ],
    "heavy": false,
    "new": true
   }

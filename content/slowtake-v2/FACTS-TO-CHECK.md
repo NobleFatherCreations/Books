@@ -807,3 +807,37 @@ Every line below was read on the official or primary page in December 2026. Noth
 - A figure for anger or depression among family members of fraud victims: none verified; not stated.
 - Other states' abuser-inheritance statutes (Oregon, Arizona, Maryland and others are often cited): not verified; reader sent to where-to-check.
 - Probate mediation in states other than Connecticut: not verified; reader told to ask the court clerk.
+
+## 13-back
+
+### what-this-book-might-have-wrong
+- Burnes and others 2017 (AJPH 107(8)): 12 US population-based studies, 41,711 people; 1-year pooled fraud prevalence 5.4%; single-study range 1.8% to 13.6%; heterogeneity put down to methods, definitions and samples; authors say the true rate is likely higher: https://pmc.ncbi.nlm.nih.gov/articles/PMC5508139
+- NCEA/NAPSA brief, Mandated Reporting of Abuse of Older Adults and Adults with Disabilities (statute addendum current June 2020): Leigh Ann Davis (The Arc) quoted that mandated reporting "takes away the client's right to self-determination"; commenters questioned evidence that reporting reduces maltreatment: https://pfs2.acl.gov/strapib/assets/NCEA_NAPSA_Mandated_Report_Brief_915876f3dd.pdf
+- NCEA Research Brief: Mistreatment of Chinese Elders (revised March 2021): "culture shapes definitions of such abuse" (Dong 2014); norms that "emphasize group responsibility and sharing of financial resources with family members" (Chao and others 2020): https://pfs2.acl.gov/strapib/assets/NCEA_RB_Chinese_Elders_9c390e972f.pdf
+- WHO fact sheet Abuse of older people (15 June 2024): "Around 1 in 6 people 60 years and older experienced some form of abuse in community settings during the past year": https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people
+- William R. Miller, Motivational Interviewing with Problem Drinkers, Behavioural Psychotherapy 11(2), 1983: https://www.cambridge.org/core/journals/behavioural-and-cognitive-psychotherapy/article/abs/motivational-interviewing-with-problem-drinkers/20AD43D18F0976A4DED33EC34FA0C952
+- FINRA Rule 2165: specified adult 65+ or 18+ with impairment; adopted eff. Feb 5, 2018, amended eff. March 17, 2022: https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165
+- FTC cost range "high end about nine times its low end": derived from $13.3B and $119.5B (home: why-later-life-is-targeted); no new figure stated.
+- Correction route: "the Noble Father Creations homepage", matching At Will and Silence; no address given.
+
+### terms-and-who-coined-them
+- Groupthink: William H. Whyte Jr., Fortune, March 1952 (calls it "a coinage"); Janis 1972 (logged under 07-vii-a): https://fortune.com/article/groupthink-fortune-1952
+- Motivational interviewing: Miller 1983 (above); first Miller and Rollnick book 1991 per SAMHSA TIP 35 ("Miller and Rollnick's original (1991)"): https://www.ncbi.nlm.nih.gov/books/NBK571068/
+- I-message: Thomas Gordon, named in his early parent classes (program conceived 1962), added to P.E.T. (1970): https://www.gordontraining.com/thomas-gordon/origins-of-the-gordon-model/
+- Helen Block Lewis, Shame and Guilt in Neurosis, International Universities Press, 1971: https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/shame-and-guilt-in-neurosis-by-helen-block-lewis-international-universities-press-new-york-1971-pp-525-price-1500/D78BE2422FC60345F923EA0C6815036B
+- "Granny battering": 1975 BMJ case report/letter, Burston GR (AMA Journal of Ethics 2008, ref 1): https://journalofethics.ama-assn.org/article/preventing-and-detecting-elder-mistreatment/2008-06
+- Traumatic bonding: Dutton and Painter 1981, Victimology 6:139-155: https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/traumatic-bonding
+- Supported decision-making: Texas first state, effective Sept 1, 2015 (Disability Rights Texas, 9 March 2016): https://disabilityrightstx.org/?p=1428
+- Advance designation: Strengthening Protections for Social Security Beneficiaries Act of 2018, P.L. 115-165 (approved April 13, 2018): https://www.ssa.gov/legislation/legis_bulletin_042418.html
+- APS: HHS, first-ever federal regulations for APS (May 7, 2024): https://www.hhs.gov/about/news/2024/05/07/final-rule-establish-first-ever-regulations-adult-protective-services.html
+- Elder Justice Coordinator: 34 U.S.C. 21711(a)(1), Attorney General designates at least one AUSA in each federal judicial district: https://uscode.house.gov/us/usc/t34/s21711/
+- Gaslight: Patrick Hamilton play 1938; films 1940 and 1944; verb first known use 1953 (Merriam-Webster): https://www.merriam-webster.com/dictionary/gaslight
+- Implementation intentions: Gollwitzer 1993 chapter, summarized 1999 (NCI construct page): https://cancercontrol.cancer.gov/brp/constructs/implementation_intentions/ii5.html
+- Other entries reuse sources already verified and logged in TERMS-NOTES.md by earlier writers (Zarit 1980, Perske 1972, Doka 1989, Whitty and Buchanan 2016, Lake v. Cameron 1966, Marson 2000, Lichtenberg 2015, Cialdini 1984/2016, Brehm 1966, Deci and Ryan 1985, Carstensen 1992, Levy 2009, Pearlin 1990, Arkes and Blumer 1985, FINRA 4512, Senior Safe Act 2018, FCRA free freeze 2018, UPOAA 2006, Elder Justice Act 2010, EAPPA 2017, CA WIC 15610.70, WA RCW 11.84, pig butchering FinCEN 2023 and INTERPOL 2024, Phantom Hacker 2023).
+
+### Left out
+- Origin of "undue influence" as a doctrine (English equity courts): no official or primary source checked; written as "an old court doctrine with no single coiner".
+- Who coined "elder abuse": not found; only the 1975 "granny battering" letter is credited.
+- Representative payee program start year and HECM start year: not checked; no year given.
+- Hoovering (Decoder term) origin: not checked; not given an entry.
+- Mild cognitive impairment, testamentary capacity, quitclaim and transfer-on-death deeds: no entry (no coiner; legal or clinical terms covered in their chapters).
