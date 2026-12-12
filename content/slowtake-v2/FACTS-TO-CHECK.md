@@ -606,3 +606,68 @@ Every line below was read on the official or primary page in December 2026. Noth
 - Taxability of IRA or retirement withdrawals made to pay a scammer: not verified; left out.
 - Whether a US authorized-push-payment reimbursement rule exists: none found as of December 2026 (CFA, March 2026); recheck before freeze.
 - ABA Banking Journal November 2026 Reg E item: ABA site offline (redirect failed), not used.
+
+## 09-ix
+
+### Lines and routes (checked on official sites, December 2026)
+- National Elder Fraud Hotline: 833-FRAUD-11 / 833-372-8311; Monday-Friday, 10 a.m.-6 p.m. Eastern; 60+; one case manager per caller; English, Spanish and other languages; helps report at federal, state and local levels; warns that scammers impersonate the hotline and threaten lawsuits (page writes "833–FRAUD–11", §5 writes "1-833-FRAUD-11"): https://ovc.ojp.gov/program/stop-elder-fraud/providing-help-restoring-hope
+- APS directory: report to the state where the adult resides: https://www.napsa-now.org/help-in-your-area/ (some states show more than one number, e.g. WA, NY, PR)
+- Eldercare Locator 1-800-677-1116, weekdays 8 a.m.-9 p.m. Eastern; after hours gives a local agency number; TTY 711; eldercarelocator@USAging.org: https://eldercare.acl.gov/Public/About/Contact_Info/Index.aspx ; run by USAging, 600+ Area Agencies on Aging: https://usaging.org/eldercareloc (neither page names APS; §5 line says "including Adult Protective Services")
+- Senior Medicare Patrol 877-808-2468, Monday-Friday 9 a.m.-5:30 p.m. Eastern, ACL-funded (pilot wording, no §5 line): https://smpresource.org/smp-resource-center/
+- SSA: report Social Security scams to its OIG at oig.ssa.gov/report: https://www.ssa.gov/scam/ (OIG phone 1-800-269-0271 seen, not used)
+- USPIS mail fraud: uspis.gov/report or 1-877-876-2455; no hours listed: https://www.uspis.gov/report
+- 1-800-MEDICARE (1-800-633-4227) to find the state survey agency; Medicare page on reporting nursing home problems: https://www.medicare.gov/what-medicare-covers/what-part-a-covers/reporting-resolving-nursing-home-problems
+- FCC text-to-911: available only where the call center accepts texts; a text that can't go through gets an automatic bounce-back telling you to call or use relay: https://www.fcc.gov/consumers/guides/what-you-need-know-about-text-911
+- FINRA Senior Helpline, CFPB complaints, AARP Fraud Watch, IC3, ReportFraud.ftc.gov, IdentityTheft.gov, ombudsman locator (theconsumervoice.org/get_help): §5 lines word for word.
+
+### where-to-check
+- DOJ Elder Justice Initiative statute database: federal, state, territorial laws; 382 entries when checked; four categories (civil/criminal financial exploitation, civil/criminal elder abuse); laws "vary considerably": https://www.justice.gov/elderjustice/prosecutors/statutes
+- DOJ EJI: state attorney general offices handle contractor/handyman complaints: https://www.justice.gov/elderjustice/financial-exploitation-topics
+- Directories: NAAG Find My AG https://www.naag.org/find-my-ag/ ; NASAA Contact Your Regulator https://www.nasaa.org/contact-your-regulator/ ; NAIC state insurance departments (quote used) https://content.naic.org/state-insurance-departments ; Medicaid.gov state agencies https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip ; Law Library of Congress Guide to Law Online, states https://www.loc.gov/law/help/guide/states.php
+- ADRCs: unbiased information for all incomes; many reached through the Eldercare Locator: https://acl.gov/programs/aging-and-disability-networks/aging-and-disability-resource-centers
+- California courts self-help centers (example of court help desks; quote used): https://selfhelp.courts.ca.gov/court-basics/help-at-court
+- LawHelp.org run by Pro Bono Net with legal aid groups: https://www.lawhelp.org/
+- UPOAA sections 106-107 (a POA valid where executed; meaning and effect governed by the law of the state named, else where executed): https://www.sos.ms.gov/content/documents/pol_res/power%20of%20attorney/5upoaa_final_may08.pdf
+
+### adult-protective-services
+- NCEA/NAPSRC APS fact sheet: APS exists in every state by law; differs by state and county; most states serve vulnerable adults 18+, a few only 60+; nearly every state mandates some professions to report, some all citizens; reports can be anonymous; identity protection varies; adult has right to decline; involuntary action only by a judge's order; nursing home placement without consent "very unlikely"; most investigations need no involuntary intervention; case plan "with the client": https://pfs2.acl.gov/strapib/assets/APS_Fact_Sheet_bcdf42a748.pdf
+- 2024 APS final rule fact sheet: 24-hour response for immediate risk, 7 calendar days otherwise; two reporting methods available 24/7, one online; comply by May 8, 2028; alleged victim must consent to release of their information: https://acl.gov/sites/default/files/2024-05/APS%20Regs%20-%20Long%20Fact%20sheet.pdf ; 45 CFR 1324.402 (eCFR current as of Oct 7, 2026): https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-C/part-1324/subpart-D/section-1324.402
+
+### reporting-a-scam
+- IC3 FAQ: analysts review and may refer to federal, state, local or international law enforcement; "You will not hear from the IC3"; doesn't investigate; can file for someone else; keep originals, no attachments: https://www.ic3.gov/home/faq
+- FTC: reports go into Consumer Sentinel, searchable by law enforcement; used to spot patterns and build cases (August 2026 alert): https://consumer.ftc.gov/consumer-alerts/2026/08/did-you-spot-scam-heres-what-do-next
+- FTC (2017): most ID theft victims don't need a police report; Identity Theft Report from IdentityTheft.gov; police still suggested if you know the thief or a creditor insists: https://www.militaryconsumer.gov/blog/most-id-theft-victims-dont-need-police-report (old; recheck)
+
+### when-police-are-the-right-call
+- Florida Statutes 825.103: position of trust and confidence or business relationship; or knows/should know the person lacks capacity to consent; intent to temporarily or permanently deprive; $50,000+ first-degree felony, $10,000-$50,000 second, under $10,000 third: https://m.flsenate.gov/statutes/825.103
+- Indiana named alongside Florida as having elder/vulnerable-adult exploitation crimes: from the DOJ statute database (above).
+- 34 USC 21711: each US Attorney's office designates at least one Elder Justice Coordinator: https://uscode.house.gov/us/usc/t34/s21711/
+- COPS Dispatch, Nov 2017 (Faye Elkins): officer "might initially believe it to be a civil case"; investigator quoted on multidisciplinary teams: https://cops.usdoj.gov/html/dispatch/11-2017/teaming_up_to_fight_financial_abuse_of_older_adults.html
+
+### care-home-complaints
+- 42 CFR 483.10(f)(7) family groups; (g)(4)(i)(D) notice must state right to complain to the state survey agency about any suspected violation; (j) grievances "without discrimination or reprisal and without fear of discrimination or reprisal", "prompt efforts", posted contacts: https://www.law.cornell.edu/cfr/text/42/483.10
+- 42 CFR 488.406 remedies (directed plan of correction, in-service training, state monitoring, civil money penalties, denial of payment incl. new admissions, temporary management, termination, closure/transfer): https://www.law.cornell.edu/cfr/text/42/488.406
+- CMS State Operations Manual ch. 5, 5075.9 (Rev. 234, 09-12-25): IJ onsite within 3 business days; non-IJ high average 15, max 18 business days; medium 45 calendar days; low next survey: https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/som107c05.pdf . QSO-26-03-NH revised (Apr 3, 2026, effective Apr 30, 2026) revised ch. 5; its memo text names new IJ examples and off-site approval, not new timeframes; attachments not read: https://www.cms.gov/files/document/qso-26-03-nh-revised-2026-04-03.pdf
+- ACL ombudsman program: Older Americans Act Title VII; all states, DC, Puerto Rico, Guam; FY2025 201,815 complaints, 73% resolved or partly resolved: https://acl.gov/programs/Protecting-Rights-and-Preventing-Abuse/Long-Term-Care-Ombudsman-Program
+- 45 CFR 1324.19: resident consent before investigating or disclosing identity; exceptions when resident can't consent and has no representative: https://www.law.cornell.edu/cfr/text/45/1324.19
+- Consumer Voice: ombudsman services "free and confidential": https://theconsumervoice.org/wp-content/uploads/2025/04/Ombudsman-Fact-Sheet.pdf
+
+### finding-an-elder-law-attorney
+- ACL OAA summary: legal assistance for 60+ "without cost"; means testing prohibited; targeting greatest economic/social need; priority case types (income, health care, long-term care, nutrition, housing, utilities, protective services, defense of guardianship, abuse, neglect, age discrimination): https://pfs2.acl.gov/strapib/assets/OAA_Services_Ch_Summary_c1e78c11a8.pdf ; ~1,000 providers: https://acl.gov/programs/legal-help/legal-services-elderly-program
+- LSC: 129 organizations, 800+ offices: https://lsc.gov/quick-facts ; 45 CFR 1611.3(c)(1) 125% of poverty guidelines; 1611.5 exceptions to 200%; 2026 one-person 125% = $19,950 (48 states and DC): https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XVI/part-1611 ; finder: https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help
+- NAELA Find a Lawyer (ZIP and distance): https://naela.org/FindALawyer ; NAELA practice-area list as given in text
+- NAELA Aspirational Standards D: "the attorney's client is the mother even though the son is paying the attorney's fee"; payer not entitled to confidential information without written consent; meet the client alone: https://www.naela.org/Web/Members_Tab/Aspirational_Standards/Aspirational_Standards_Sections/standards.d.aspx
+- NELF: CELA; ABA House of Delegates approved NELF February 1995; practice, references, exam, 36 CLE hours in 3 years before applying; recertify at least every 5 years: https://www.nelf.org/mission
+- Minnesota Rule 1.8(f) third-party payment conditions (Jorgensen, 2005): https://lprb.mncourts.gov/articles/Articles/When%20a%20Friend%20or%20Relative%20Pays%20the%20Client's%20Legal%20Fee.pdf
+- Florida Bar, How to Hire a Lawyer: fixed/flat, hourly, contingent fees; don't assume a free consultation; fee arbitration an "informal, free service": https://www.floridabar.org/public/how-to-hire-a-lawyer/
+
+### Left out
+- Law school clinics as free help: no source checked.
+- How many bar associations run referral services: only the Florida Bar checked.
+- Typical elder law fees or retainers: no reliable source; none given.
+- ABA Model Rules (1.8(f), 1.14): ABA site offline; Minnesota rule used as the example.
+- State banking regulator directory (CSBS) for crypto ATM complaints: not checked.
+- Which state's law governs wills and deeds: not stated beyond UPOAA 106-107 for POAs; sent to a lawyer.
+- Mandated-reporter profession lists by state: vary; not listed.
+- Whether the April 2026 SOM chapter 5 revision changed complaint timeframes: attachments not read; text gives the timeframes without a date. Recheck before freeze.
+- SSA OIG phone and hours, USPIS hours: not used.

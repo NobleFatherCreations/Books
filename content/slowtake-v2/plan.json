@@ -1190,7 +1190,11 @@
    "title": "Where to check the rules in your parent's state",
    "minutes": 6,
    "keyword": "elder abuse laws by state",
-   "keywords2": [],
+   "keywords2": [
+    "elder abuse laws by state",
+    "state attorney general elder fraud",
+    "find state securities regulator"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
@@ -1202,8 +1206,16 @@
    "title": "Adult Protective Services",
    "minutes": 7,
    "keyword": "adult protective services",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what happens when you call aps",
+    "how to report elder financial abuse",
+    "can aps force someone into a nursing home"
+   ],
+   "decoder": [
+    "intimidation",
+    "diffusion-of-responsibility",
+    "minimization"
+   ],
    "heavy": false
   },
   {
@@ -1213,8 +1225,14 @@
    "title": "Reporting a scam, and where it goes",
    "minutes": 6,
    "keyword": "report elder fraud",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "where to report elder fraud",
+    "national elder fraud hotline",
+    "report scam to ic3"
+   ],
+   "decoder": [
+    "institutional-betrayal"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1225,8 +1243,15 @@
    "title": "When police are the right call",
    "minutes": 7,
    "keyword": "call police elder financial abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is elder financial abuse a crime",
+    "police say it's a civil matter",
+    "elder exploitation felony"
+   ],
+   "decoder": [
+    "legal-administrative-threats",
+    "intimidation"
+   ],
    "heavy": true
   },
   {
@@ -1236,8 +1261,15 @@
    "title": "Nursing home complaints and the long-term care ombudsman",
    "minutes": 6,
    "keyword": "nursing home complaint ombudsman",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to file a nursing home complaint",
+    "long-term care ombudsman",
+    "nursing home retaliation for complaints"
+   ],
+   "decoder": [
+    "closed-loop-appeals",
+    "institutional-betrayal"
+   ],
    "heavy": false
   },
   {
@@ -1247,8 +1279,14 @@
    "title": "Finding an elder law attorney, including free help",
    "minutes": 6,
    "keyword": "elder law attorney",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "free elder law attorney",
+    "legal aid for seniors",
+    "certified elder law attorney"
+   ],
+   "decoder": [
+    "process-exhaustion"
+   ],
    "heavy": false,
    "new": true
   },

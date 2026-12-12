@@ -136,3 +136,19 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Sucker list: scammers' own term as reported by the FTC, Refund and Recovery Scams. https://consumer.ftc.gov/articles/refund-and-recovery-scams . Chapter: recovery-scams.
 - Sunk cost effect: Hal R. Arkes and Catherine Blumer, 1985 (already logged under 02-ii-b); credited again with new wording. Chapter: recovery-scams.
 - Deniable Authorization, Financial Control, Confidentiality as Weapon, Lying by Omission / Gaslighting by Omission, Shame Installation, Sunk Cost Exploitation, Target Selection, Credential-Costuming, The Sunk Cost Prison (route): Pattern Decoder page names. Chapters: as linked.
+
+## 09-ix
+- Adult Protective Services; vulnerable adult: state-law terms; definitions per NCEA/NAPSRC fact sheet. https://pfs2.acl.gov/strapib/assets/APS_Fact_Sheet_bcdf42a748.pdf . Chapter: adult-protective-services.
+- Immediate risk (APS response): federal APS rule, 45 CFR 1324.402, ACL, 2024. https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-C/part-1324/subpart-D/section-1324.402 . Chapter: adult-protective-services.
+- Elder Justice Coordinator: Elder Abuse Prevention and Prosecution Act, 2017, 34 USC 21711. https://uscode.house.gov/us/usc/t34/s21711/ . Chapter: when-police-are-the-right-call.
+- Position of trust and confidence (exploitation): Florida Statutes 825.103. https://m.flsenate.gov/statutes/825.103 . Chapter: when-police-are-the-right-call.
+- Immediate jeopardy: CMS term, State Operations Manual ch. 5 (Rev. 234, 2025). https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/som107c05.pdf . Chapter: care-home-complaints.
+- State survey agency: CMS/Medicare term. https://www.medicare.gov/what-medicare-covers/what-part-a-covers/reporting-resolving-nursing-home-problems . Chapter: care-home-complaints.
+- Long-Term Care Ombudsman: Older Americans Act Title VII (program began 1972 as a demonstration; ACL). https://acl.gov/programs/Protecting-Rights-and-Preventing-Abuse/Long-Term-Care-Ombudsman-Program . Chapter: care-home-complaints (also the-institution).
+- Family council: 42 CFR 483.10(f)(7) ("family groups"). https://www.law.cornell.edu/cfr/text/42/483.10 . Chapter: care-home-complaints.
+- Certified Elder Law Attorney (CELA): National Elder Law Foundation; ABA approval as certifying body, 1995. https://www.nelf.org/mission . Chapter: finding-an-elder-law-attorney.
+- Means testing (prohibited for OAA legal services): Older Americans Act; ACL summary. https://pfs2.acl.gov/strapib/assets/OAA_Services_Ch_Summary_c1e78c11a8.pdf . Chapter: finding-an-elder-law-attorney.
+- Identity Theft Report: FTC term, IdentityTheft.gov. https://www.militaryconsumer.gov/blog/most-id-theft-victims-dont-need-police-report . Chapter: reporting-a-scam.
+- Consumer Sentinel Network: FTC database name. https://consumer.ftc.gov/consumer-alerts/2026/08/did-you-spot-scam-heres-what-do-next . Chapter: reporting-a-scam.
+- Uniform Power of Attorney Act sections 106-107 (governing law): Uniform Law Commission, 2006. https://www.sos.ms.gov/content/documents/pol_res/power%20of%20attorney/5upoaa_final_may08.pdf . Chapter: where-to-check.
+- Intimidation, Diffusion of Responsibility, Minimization, Institutional Betrayal, Legal / Administrative Threats, Closed-Loop Appeals, Process Exhaustion, Bureaucratic Violence (route): Pattern Decoder page names. Chapters: as linked.
