@@ -205,7 +205,7 @@ The Decoder calls the first of these [Individualization of Systemic Issues](/pla
 
 Several sets of cases in US courts argue that apps were built to be hard to stop. These are claims unless a court or jury says otherwise.
 
-**The states.** On October 24, 2023, 32 attorneys general, including New York's, sued Meta in federal court in the Northern District of California. Nine more filed in their own state courts, for 42 in all.
+**The states.** On October 24, 2023, New York's attorney general and 32 others sued Meta in federal court in the Northern District of California. Nine more filed in their own state courts, for 42 in all.
 
 They allege features such as recommendations, likes, constant alerts, appearance filters and infinite scroll were designed to hook young users, and that Meta collected data from children under 13 without parental consent under COPPA.
 
@@ -215,7 +215,7 @@ They allege features such as recommendations, likes, constant alerts, appearance
 
 On March 25, 2026, the jury found Meta and YouTube negligent in the design of their apps. NPR and ABC News both reported $3 million in compensatory damages and $3 million in punitive damages, with Meta responsible for 70% and YouTube's owner, Google, for 30%.
 
-ABC put that at $4.2 million and $1.8 million. Both companies said they would appeal. This book couldn't confirm, as of December 2026, where appeals stand or how later trials have gone.
+ABC put that at $4.2 million and $1.8 million. In June 2026, Judge Kuhl denied both companies' requests for a new trial, and in July both filed notices of appeal. As of December 2026, this book found no ruling on the appeals and couldn't confirm how later trials have gone.
 
 A verdict in one case decides that case. It doesn't make "social media addiction" a diagnosis.
 
@@ -278,6 +278,8 @@ Some of the pull comes from people you feel you know on the screen, which is the
 - CBS News, on the plaintiff's testimony in the Los Angeles trial (February 26, 2026). https://www.cbsnews.com/news/instagram-meta-youtube-social-media-trial-plaintiff-testifies-kgm/
 - NPR, *Jury finds Meta and Google negligent in social media harms trial* (March 25, 2026). https://www.npr.org/2026/03/25/nx-s1-5746125
 - ABC News (Elizabeth Schulze and Mason Leib), *Jury decides YouTube, Meta should pay $6 million in damages in landmark trial* (March 25, 2026), via AOL. https://www.aol.com/articles/jury-returns-verdict-meta-youtube-171148806.html
+- Insurance Journal (Associated Press), *Google and Meta Denied New Trial in Youth Social Media Addiction Case* (June 11, 2026). https://amp.insurancejournal.com/news/national/2026/06/11/873311.htm
+- Fortune, *YouTube appeals social media addiction verdict* (July 15, 2026). https://fortune.com/2026/07/15/youtube-appeals-social-media-addiction-verdict/
 - National Council on Problem Gambling, *National Problem Gambling Helpline* (checked December 2026). https://www.ncpgambling.org/
 
 === parasocial-capture

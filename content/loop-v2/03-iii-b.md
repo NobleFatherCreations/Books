@@ -217,11 +217,11 @@ As of December 2026, rules depend on the state, and they're new.
 |---|---|
 | New York | Since November 10, 2025, a price set by an algorithm using your personal data must carry the label "THIS PRICE WAS SET BY AN ALGORITHM USING YOUR PERSONAL DATA." The penalty is $1,000 per violation. |
 | Maryland | From October 1, 2026, large grocery stores and food delivery services can't use your personal data to set your price for most groceries. |
-| Connecticut | A 2026 law bars retailers and delivery services from surveillance pricing, with exceptions such as posted discounts and loyalty programs. It takes effect in 2027. |
+| Connecticut | A 2026 law bars retailers and delivery services from surveillance pricing, with exceptions such as posted discounts and loyalty programs. It takes effect July 1, 2027. |
 | New Jersey | A law signed July 23, 2026 bars retailers from using personal data to set individual prices on groceries and other necessities. It doesn't ban loyalty programs or discounts. |
 | California | The attorney general said in January 2026 that surveillance pricing may break the state's privacy law, and began checking retail, grocery and hotel businesses. |
 
-A retail trade group challenged New York's label law in federal court. Trade press reported in October 2025 that a federal judge dismissed the challenge; this book couldn't find the court record or confirm whether it was appealed.
+A retail trade group, the National Retail Federation, challenged New York's label law in federal court. A federal judge in Manhattan dismissed the challenge in October 2025. The group appealed, and the federal appeals court heard arguments in October 2026. As of December 2026, this book found no ruling.
 
 New York's legislature has also passed a broader ban, the One Fair Price Act. It reached the governor on December 11, 2026, and wasn't signed as of December 12.
 
@@ -272,6 +272,9 @@ The price you pay goes somewhere. [Where the money actually goes](ch:where-the-m
 - Retail Insight Network, *Court rejects retailers' bid to block New York surveillance pricing law* (October 10, 2025). https://www.retail-insight-network.com/news/court-rejects-retailers-bid-to-block-new-york-surveillance-pricing-law/
 - New York State Senate, *Assembly Bill A9349 (One Fair Price Act)*, status "Delivered to Governor" (checked December 12, 2026). https://www.nysenate.gov/legislation/bills/2025/A9349
 - Maryland General Assembly, *HB 895 (2026), Food Retailers and Third-Party Delivery Service Providers: Dynamic Pricing and Personal Data*, ch. 154. https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0895?ys=2026RS
+- New York State Office of the Attorney General, *Brief for Defendant-Appellee*, National Retail Federation v. James, No. 25-2818 (2d Cir., February 10, 2026), describing the October 2025 dismissal. https://epic.org/wp-content/uploads/2026/02/NRF-v-James-Br-for-Appellee.pdf
+- Bloomberg Law, *NY Algorithmic Pricing Law Case Draws Second Circuit Scrutiny* (October 19, 2026). https://news.bloomberglaw.com/litigation/ny-algorithmic-pricing-law-case-draws-second-circuit-scrutiny
+- Connecticut General Assembly, *Public Act No. 26-130* (HB 5563, 2026), section 11. https://prdext3.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00130-R00HB-05563-PA.PDF
 - Consumer Reports, *Statement on the signing of Connecticut's surveillance pricing bill into law* (HB 5563, 2026). https://advocacy.consumerreports.org/press_release/consumer-reports-statement-on-the-signing-of-connecticuts-surveillance-pricing-bill-into-law/
 - Future of Privacy Forum, *Third Time's the Charm: Connecticut Enacts Annual Privacy Update* (May 27, 2026), on HB 5563's pricing provisions. https://fpf.org/blog/third-times-the-charm-connecticut-enacts-annual-privacy-update/
 - Office of the Governor of New Jersey, press release on the Fair Price Protection Act (July 23, 2026). https://www.nj.gov/governor/news/2026/20260723a.shtml

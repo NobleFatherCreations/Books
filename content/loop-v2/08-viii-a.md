@@ -38,7 +38,7 @@ The steps at the end of this chapter are worth taking whichever side turns out r
 
 Every two years, the CDC's Youth Risk Behavior Survey asks US high school students whether they've had lasting feelings of sadness or hopelessness in the past year.
 
-The share who said yes was 30 percent in 2013 and 42 percent in 2021. In 2023 it was 40 percent. More than half of girls and more than three in five LGBTQ+ students said yes. The CDC called the change since 2021 "early signs that adolescent mental health is getting better."
+The share who said yes was 30 percent in 2013 and 42 percent in 2021. In 2023 it was 40 percent. More than half of girls and more than three in five LGBTQ+ students said yes. In the same report, the CDC said it was starting to see "early signs of improvement," with more work still to do.
 
 The argument is over what drove that rise, and how much phones and feeds explain.
 

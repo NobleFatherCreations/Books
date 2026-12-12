@@ -427,7 +427,7 @@ As of December 2026, the FTC says no claim is needed. Amazon is sending refunds 
 
 They go to US Prime members who joined through the challenged sign-up screens, or tried and failed to cancel online, between June 23, 2019 and June 23, 2025, and who used no more than 20 Prime benefits in any 12-month period.
 
-The FTC says it isn't contacting anyone about these refunds, and Amazon will never ask for money to send one.
+The FTC says it will never ask you to pay to get a refund, and Amazon will never ask for money to send one.
 
 On December 10, 2026, the FTC and five states (Florida, Maryland, North Carolina, Pennsylvania and Utah) announced a case against Rocket Money, an app sold as a way to save money on bills.
 
