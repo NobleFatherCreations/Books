@@ -1297,8 +1297,14 @@
    "title": "Capacity assessments",
    "minutes": 7,
    "keyword": "capacity assessment elderly",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to get a capacity evaluation for elderly parent",
+    "financial capacity assessment",
+    "neuropsychological evaluation elderly parent"
+   ],
+   "decoder": [
+    "labeling-as-identity-warfare"
+   ],
    "heavy": false
   },
   {
@@ -1308,8 +1314,15 @@
    "title": "Less restrictive alternatives, and supported decision-making",
    "minutes": 6,
    "keyword": "alternatives to guardianship",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "supported decision making",
+    "least restrictive alternative guardianship",
+    "supported decision making agreement"
+   ],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control",
+    "choice-restriction"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1320,8 +1333,14 @@
    "title": "Guardianship and conservatorship",
    "minutes": 8,
    "keyword": "guardianship vs conservatorship",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to get guardianship of elderly parent",
+    "conservatorship vs guardianship",
+    "emergency guardianship elderly parent"
+   ],
+   "decoder": [
+    "choice-restriction"
+   ],
    "heavy": false
   },
   {
@@ -1331,8 +1350,16 @@
    "title": "When guardianship is the abuse",
    "minutes": 6,
    "keyword": "guardianship abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to remove a guardian",
+    "report guardian abuse to court",
+    "restoration of rights guardianship"
+   ],
+   "decoder": [
+    "isolation",
+    "process-exhaustion",
+    "legal-abuse"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1343,8 +1370,14 @@
    "title": "Representative payees and VA fiduciaries",
    "minutes": 6,
    "keyword": "social security representative payee",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to become representative payee for my mother",
+    "VA fiduciary for elderly parent",
+    "report representative payee misuse"
+   ],
+   "decoder": [
+    "financial-control"
+   ],
    "heavy": false,
    "new": true
   },

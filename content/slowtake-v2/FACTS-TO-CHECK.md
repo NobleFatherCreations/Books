@@ -671,3 +671,64 @@ Every line below was read on the official or primary page in December 2026. Noth
 - Mandated-reporter profession lists by state: vary; not listed.
 - Whether the April 2026 SOM chapter 5 revision changed complaint timeframes: attachments not read; text gives the timeframes without a date. Recheck before freeze.
 - SSA OIG phone and hours, USPIS hours: not used.
+
+## 10-x
+
+### capacity-assessments
+- DOJ Elder Justice Decision-Making Capacity Symposium Resource Guide (2022): capacity judgment "should never be based on the outcome of a single test or tool" and "should not be based solely upon interviews or tests" (p.6); "no consensus" on most qualified professionals (p.8); referral letter "a critical piece", should state purpose and "the type of capacity (or capacities) at issue" (p.10); report on how capacity "can be maximized" (p.12); capacity may fluctuate, "requires repeated assessment" (fn 20); lists FCI and LFDRS, lawyers advised not to request one tool (pp.36-37): https://www.justice.gov/file/1525271/download
+- DOJ Guardianship Key Concepts (updated Feb 18, 2026): incapacity "a legal, not medical, finding": https://www.justice.gov/elderjustice/guardianship-key-concepts-and-resources
+- ABA/APA handbook for psychologists (2008): "limited order"; functional, decision-specific assessment: https://www.apa.org/pi/aging/programs/assessment/capacity-psychologist-handbook.pdf
+- Financial Capacity Instrument (Marson et al., 2000), nine domains incl. cash transactions, bill payment, bank statement, financial judgment (fraud), investment decision: https://pmc.ncbi.nlm.nih.gov/articles/PMC2838718
+- Lichtenberg Financial Decision Rating Scale (Lichtenberg, Stoltman, Ficker, Iris, Mast 2015), decision-specific, weighs context and undue influence: https://doi.org/10.1080/07317115.2014.970318
+
+### less-restrictive-alternatives
+- Lake v. Cameron, 364 F.2d 657 (D.C. Cir. 1966): Catherine Lake, about 60; alternatives named (ID card, home health aides, day care); "every effort should be made" to find a course "which appellant might be willing to accept": https://law.justia.com/cases/federal/appellate-courts/F2/364/657/316898
+- NCD 2018: "civil death"; most state laws require considering less restrictive options, courts do little to enforce: https://www.ncd.gov/2018/03/28/ncd-report-examines-civil-death-of-the-rights-of-people-with-disabilities-and-the-elderly-under-guardianships-calls-on-department-of-justice-to-ensure-full-and-fair-due-process-rights/
+- Kohn, Blumenthal & Campbell, 117 Penn St. L. Rev. 1111 (2013): "insufficient empirical evidence"; risk third parties assume "supporters have decisional power": https://www.pennstatelawreview.org/117/4%20Final/4-Kohn%20et%20al.%20(final)%20(rev2).pdf
+- RCW 11.130.265: no full guardianship if limited guardianship or "other less restrictive alternative" meets needs; "only those powers necessitated by the demonstrated needs and limitations": https://app.leg.wa.gov/RCW/default.aspx?cite=11.130.265
+- CA Probate Code 1800.3(b) "the least restrictive alternative needed"; (c) supports "including, but not limited to, supported decisionmaking agreements": https://california.public.law/codes/probate_code_section_1800.3
+- DOJ Less Restrictive Options (updated Sept 30, 2024): SDM description "to assist an individual to make and communicate to others decisions"; trust; rep payee "cannot manage other money or property owned by the beneficiary": https://www.justice.gov/elderjustice/guardianship-less-restrictive-options
+- Texas Estates Code 1357.052 (added 2015, HB 39 and SB 1881): relationship "is one of trust and confidence" and "does not undermine the decision-making authority": https://texas.public.law/statutes/tex._est._code_section_1357.052
+- Center for Public Representation chart (Sept 2026): 24 states and DC with SDM agreement laws: https://supporteddecisions.org/wp-content/uploads/2026/09/US-State-SDMA-Law-Chart-for-Posting-09182026.pdf
+- UGCOPAA "protective arrangements" (single-transaction orders): https://pfs2.acl.gov/strapib/assets/NCEA_Uniform_Act_Reform_d8a3e47421.pdf
+
+### guardianship-and-conservatorship
+- DOJ Key Concepts (Feb 2026): UGCOPAA guardian/conservator definitions; CA "conservator" for both; Louisiana "curator"; "any person" may petition; notice, lawyer, hearing rights; "clear and convincing evidence"; reports "periodically (usually annually)"; termination "to restore the person's rights": https://www.justice.gov/elderjustice/guardianship-key-concepts-and-resources
+- CA self-help, conservatorship of the person / of the estate: https://selfhelp.courts.ca.gov/conservatorships
+- RCW 11.130.285 (appointed lawyer at public expense if adult can't pay; adult may choose own); .305 (priority); .320 (emergency: clear and convincing, "substantial and irreparable harm", max 60 days + one 60-day extension, notice within 48 hours if without notice, hearing within 5 days); .335 (person-centered: "substantial weight to the adult's preferences, both expressed and historical"; can't revoke POA without court); .345 (reports yearly to every three years; copy to adult and notice parties within 14 days): https://app.leg.wa.gov/RCW/default.aspx?cite=11.130
+- Alaska Court System: hearing within 120 days of petition; jury right; court pays visitor; court pays expert if no insurance; bond: https://courts.alaska.gov/shc/guardian-conservator/guardian-process.htm
+
+### when-guardianship-is-the-abuse
+- GAO-10-1046 (2010): can't determine whether widespread; "hundreds of allegations" in 45 states and DC, 1990-2010; 20 closed cases, $5.4 million from 158 victims; 6 screening, 12 oversight, 11 communication failures; certification obtained with fictitious identities in four states (IL, NV, NY, NC); "cannot be projected": https://www.gao.gov/products/gao-10-1046
+- NCD 2018: 1.3 million under guardianship (estimate, no method given): URL as above
+- DOJ Mistreatment by Guardians (updated June 9, 2026): report to APS and law enforcement; "file a complaint or petition the court": https://www.justice.gov/elderjustice/mistreatment-and-abuse-guardians-and-other-fiduciaries
+- RCW 11.130.335 visitation limits and 14-day protection-order petition; .345 notice parties; .355 restoration (communication triggers hearing; prima facie; adult may choose lawyer; reasonable fees): https://app.leg.wa.gov/RCW/default.aspx?cite=11.130
+- Minnesota GCCP: any interested person may complain; investigates and reports to judge; can't remove or discipline: https://mncourts.gov/help-topics/guardianship/complaint-process
+- Texas JBCC (updated Nov 2, 2026): certified guardians only, no family guardians; no anonymous complaints; complainant identity not confidential: https://txcourts.gov/jbcc/compliance/complaint-initiation-investigations/
+
+### representative-payee-and-va-fiduciary
+- SSA payee FAQ: law requires payee for "all legally incompetent adults"; presumes adults can manage; SSA-11; "usually, you must complete the payee application with us face-to-face"; POA/joint account "do not give legal authority to negotiate and manage"; Treasury doesn't recognize POA; duties; titled account; "We never approve an individual to charge a fee"; annual report, some exempt: https://www.ssa.gov/payee/faqrep.htm
+- SSA bene.htm: 60-day appeal; different payee applies at office; live-with person usually selected; preference considered; advance designation: https://www.ssa.gov/payee/bene.htm
+- SSA faqbene.htm: "investigate all allegations of misuse"; new payee or direct payment; doctor's statement or court order to regain: https://www.ssa.gov/payee/faqbene.htm
+- SSA 1-800-772-1213, TTY 1-800-325-0778 (Pub. 05-10097, Feb 2025): https://ssa.gov/pubs/EN-05-10097.pdf
+- P&A reviews under the Strengthening Protections for Social Security Beneficiaries Act of 2018: https://www.ssa.gov/payee/reviews_by_Protection_and_Advocacy.htm
+- SSA OIG online report lists "misuse or fraud by a representative payee": https://oig.ssa.gov/report/
+- 20 CFR 404.2041 (eCFR current as of Dec 9, 2026): SSA repays for organizational payees or individuals with 15+ beneficiaries; otherwise only on SSA negligent failure; payee liable: https://www.ecfr.gov/current/title-20/chapter-III/part-404/subpart-U/section-404.2041
+- VA Fiduciary Program (updated Nov 19, 2026): VA benefits only; 60-day wait; decision review within 1 year; preference; background checks; field exam; fee "can't exceed 4%"; regain via written request + medical evidence to VA Fiduciary Intake Center, PO Box 5211, Janesville, WI 53547-5211: https://www.va.gov/resources/fiduciary-program/
+- VA Fiduciary line 888-407-0144: https://www.benefits.va.gov/FIDUCIARY/contact-us.asp and https://department.va.gov/vba/fiduciary
+- CRS IF13019 (June 2025): FY2024 101,155 beneficiaries, nearly $2.8 billion; family/friends generally serve; no fee for spouses, dependents, relatives: https://www.congress.gov/crs_external_products/IF/PDF/IF13019/IF13019.2.pdf
+- 38 USC 6107 as amended by P.L. 119-56 (Dec 12, 2025): VA "shall pay" misused benefits: https://www.law.cornell.edu/uscode/text/38/6107
+- VA OIG Hotline 1-800-488-8244, Mon/Tue/Wed/Fri 9:30 a.m.-3:30 p.m. ET, Thu 9:30 a.m.-1 p.m. ET: https://www.vaoig.gov/hotline
+- VA OIG alert (March 2024) warning signs: https://www.vaoig.gov/sites/default/files/document/2024-03/Alert%20-%20Protect%20Vulnerable%20Veterans%20from%20Fiduciary%20Theft%202024-03-18_0.pdf
+- Veterans Crisis Line 988 press 1, text 838255: https://www.veteranscrisisline.net/
+
+### Left out
+- April Parks Nevada guardianship case: state AG page blocked fetch; not used.
+- National guardianship costs or typical fees: no reliable source.
+- Texas as "first" SDM state: not verified; only "added 2015" stated.
+- UGCOPAA enactment list: NCEA summary undated count; not used.
+- SSA phone hours: SSA pages disagree (5:30 p.m. vs 7 p.m.); hours left out.
+- Whether a POA reaches VA benefits: not confirmed on a VA page; not stated.
+- Number of SSA representative payees: not used.
+- RCW 11.130.290 and .350 text: fetch blocked; not used.
+- Recheck: VA fiduciary FAQ PDF shows 1-888-401-0144; two VA pages show 888-407-0144 (used).

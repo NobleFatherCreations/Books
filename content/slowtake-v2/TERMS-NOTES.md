@@ -152,3 +152,15 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Consumer Sentinel Network: FTC database name. https://consumer.ftc.gov/consumer-alerts/2026/08/did-you-spot-scam-heres-what-do-next . Chapter: reporting-a-scam.
 - Uniform Power of Attorney Act sections 106-107 (governing law): Uniform Law Commission, 2006. https://www.sos.ms.gov/content/documents/pol_res/power%20of%20attorney/5upoaa_final_may08.pdf . Chapter: where-to-check.
 - Intimidation, Diffusion of Responsibility, Minimization, Institutional Betrayal, Legal / Administrative Threats, Closed-Loop Appeals, Process Exhaustion, Bureaucratic Violence (route): Pattern Decoder page names. Chapters: as linked.
+
+## 10-x
+- Least restrictive alternative: Lake v. Cameron, 364 F.2d 657 (D.C. Cir. 1966), Judge David Bazelon. https://law.justia.com/cases/federal/appellate-courts/F2/364/657/316898 . Chapter: less-restrictive-alternatives.
+- Supported decision-making: no single coiner; DOJ description; Texas Estates Code ch. 1357 (2015). https://www.justice.gov/elderjustice/guardianship-less-restrictive-options . Chapter: less-restrictive-alternatives.
+- Protective arrangements: Uniform Guardianship, Conservatorship, and Other Protective Arrangements Act, Uniform Law Commission, 2017. https://pfs2.acl.gov/strapib/assets/NCEA_Uniform_Act_Reform_d8a3e47421.pdf . Chapters: less-restrictive-alternatives, guardianship-and-conservatorship.
+- Person-centered plan: UGCOPAA, 2017; RCW 11.130.335. https://app.leg.wa.gov/RCW/default.aspx?cite=11.130.335 . Chapter: guardianship-and-conservatorship.
+- "Civil death" (of guardianship): National Council on Disability usage, 2018 (older legal term). https://www.ncd.gov/2018/03/28/ncd-report-examines-civil-death-of-the-rights-of-people-with-disabilities-and-the-elderly-under-guardianships-calls-on-department-of-justice-to-ensure-full-and-fair-due-process-rights/ . Chapters: less-restrictive-alternatives, guardianship-and-conservatorship.
+- Financial Capacity Instrument: Daniel Marson and colleagues, 2000. https://pmc.ncbi.nlm.nih.gov/articles/PMC2838718 . Chapter: capacity-assessments.
+- Lichtenberg Financial Decision Rating Scale: Peter Lichtenberg and colleagues, 2015. https://doi.org/10.1080/07317115.2014.970318 . Chapter: capacity-assessments.
+- Representative payee (definition home): Social Security Administration. https://www.ssa.gov/payee/faqrep.htm . Chapter: representative-payee-and-va-fiduciary.
+- VA fiduciary: Department of Veterans Affairs, 38 USC ch. 55. https://www.va.gov/resources/fiduciary-program/ . Chapter: representative-payee-and-va-fiduciary.
+- Labeling as Identity Warfare, "I Know Best" Paternalism / Velvet Glove Control, Choice Restriction, The Administrative Cage (route), Isolation, Process Exhaustion, Legal Abuse, The Total Institution (route), Financial Control: Pattern Decoder page names. Chapters: as linked.
