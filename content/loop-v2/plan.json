@@ -1493,7 +1493,11 @@
    "title": "What this book might be wrong about",
    "minutes": 9,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "is screen time panic overblown",
+    "history of technology moral panics",
+    "does social media really harm teens"
+   ],
    "decoder": [],
    "heavy": false
   },
@@ -1504,7 +1508,12 @@
    "title": "Terms and who coined them",
    "minutes": 6,
    "keyword": "who coined dark patterns",
-   "keywords2": [],
+   "keywords2": [
+    "who coined the term dark patterns",
+    "who coined enshittification",
+    "who coined filter bubble",
+    "attention economy origin"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
