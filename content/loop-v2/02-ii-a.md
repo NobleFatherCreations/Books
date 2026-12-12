@@ -350,7 +350,7 @@ Ray is 50 and installs heating and cooling systems in Spokane. His daughter, Kay
 
 At 11:40 one night, coming back from an emergency call, he sees the hourglass next to her name. He pulls into a grocery store lot and snaps the dashboard so the number lives another day.
 
-The next week the Streak breaks while he's on a roof. The app offers to restore it. He closes the app and calls her instead. They talk for twenty minutes about her chemistry lab and a roommate who microwaves fish.
+The next week the Streak breaks while he's on a roof. The app offers to restore it. He closes the app and calls her instead. She doesn't pick up. An hour later she sends him a snap of her lab goggles, and a new streak starts at 1.
 :::
 
 ## How can I tell a helpful streak from a hook?

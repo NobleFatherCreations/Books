@@ -83,6 +83,8 @@ They start over at the kitchen table with a blank sheet. Lila wants her phone in
 Lila adds a line of her own: no phones at dinner, for anyone. Theo starts to write "unless it's work," then crosses it out.
 
 Nadia writes the amnesty rule at the top and says it out loud. Lila asks if it counts for things that already happened. Nadia says yes.
+
+Two weeks later Theo's phone buzzes at dinner. It's his boss, and he takes it in the hallway. Lila watches him go. Nobody says anything.
 :::
 
 ## How do we keep it from turning into a fight?
@@ -233,7 +235,9 @@ In the UK, under the Online Safety Act, the child safety duties were fully in fo
 
 On December 8, 2026, the UK government laid draft regulations to keep under-16s off certain social media accounts. If Parliament approves them, providers must use "highly effective age assurance" so under-16s can't normally use those services with an account. Most of the duties would start on May 26, 2027.
 
-The draft exempts services whose main job is messaging or calls, gaming, music and podcasts, maps, shopping, reviews, professional networking, working on shared documents, reference, or education and health.
+Regulation 5 of the draft exempts services whose main job is calls or direct messaging, video games, music, audiobooks or podcasts, or maps.
+
+It also exempts services for selling goods or services, for sharing information about goods or services "such as reviews, technical support or advice", for professional networking, or for working together on software or documents. Online encyclopedias and services that support education or health are exempt too.
 
 ## What about the EU and Australia?
 
@@ -285,6 +289,7 @@ The law can't stop every threat. If someone is threatening your child over an im
 - Supreme Court of the United States, *Free Speech Coalition, Inc. v. Paxton*, No. 23-1122 (June 27, 2025). https://www.supremecourt.gov/opinions/24pdf/23-1122_3e04.pdf
 - UK Government, *Online Safety Act: explainer* (updated April 24, 2025). GOV.UK. https://www.gov.uk/government/publications/online-safety-act-explainer/online-safety-act-explainer
 - UK Government, *The Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027*, draft laid December 8, 2026. legislation.gov.uk. https://www.legislation.gov.uk/ukdsi/2027/9780348289893/contents
+- UK Government, same draft regulations, regulation 5, *Exempt services* (read December 12, 2026). legislation.gov.uk. https://www.legislation.gov.uk/ukdsi/2027/9780348289893/regulation/5
 - European Commission, *Commission publishes guidelines on the protection of minors* (July 14, 2025). https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors
 - eSafety Commissioner, *Social media age restrictions: FAQs* (checked December 2026). https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions/faqs
 - Australian Government, Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts, *Social media minimum age* (checked December 2026). https://www.infrastructure.gov.au/media-communications/internet/online-safety/social-media-minimum-age
@@ -360,9 +365,11 @@ In this book, "sextortion" means threats over images only. Other threats, such a
 
 ## How does financial sextortion usually work?
 
-The FBI has described the usual pattern. Someone, often using a fake account that looks like a girl, starts talking to a teenage boy, usually 14 to 17, though the FBI has interviewed victims as young as 10.
+The FBI has described the usual pattern. Someone, often using a fake account that looks like a girl, starts talking to a teenage boy, usually 14 to 17.
 
 They get him to send a photo or video. Then they threaten to send it to his friends and family unless he pays, often through a payment app.
+
+In its December 2022 alert, the FBI said it had interviewed victims as young as 10. As of December 2026, its sextortion page (updated September 10, 2026) says it has interviewed victims as young as 8.
 
 It's common and growing. NCMEC says it received more than 80,000 reports about sextortion in 2025, and an average of 137 reports of financial sextortion a day, 37 percent more than the year before. Many involve teenage boys.
 

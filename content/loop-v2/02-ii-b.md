@@ -23,7 +23,7 @@ Milli and colleagues (2025) found that Twitter's engagement ranking showed users
 
 But when Andrew Guess and colleagues (2023) moved consenting Facebook and Instagram users to time-ordered feeds for three months in 2020, people spent less time on the apps, and their political attitudes didn't change measurably.
 
-The steps in this chapter hold up whichever side turns out right. For the bigger question of feeds and politics, see [Politics, honestly](ch:politics-honestly).
+The steps in this chapter hold up whichever side turns out right. For the bigger question of feeds and politics, see [Feeds and elections](ch:politics-honestly).
 :::
 
 ## Are people online angrier now?

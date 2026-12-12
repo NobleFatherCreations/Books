@@ -100,6 +100,8 @@ He watches a few training clips to learn the moves. By June his feed is mostly m
 On a Sunday night he catches himself in the bathroom mirror, turning to check his side view the way the men in the clips do.
 
 The next morning, on his break, he unfollows six accounts and mutes three more. Then he searches for how to fix a leaking compression fitting and watches an old man in a garage explain it slowly.
+
+By Friday the app's suggested tab has found him new ones, filmed from the same low angles.
 :::
 
 ## Is it only about looks?
@@ -207,7 +209,9 @@ The coroner named depression as well as online content. Suicide-prevention guida
 
 Two outside groups set up accounts posing as 13-year-olds on TikTok and recorded what the feed served. Here is what each did, then what it found.
 
-**Center for Countering Digital Hate, December 2022.** Accounts in the US, UK, Canada and Australia paused briefly on videos about body image and mental health and liked them. Some had "loseweight" in their usernames. Suicide content was recommended within 2.6 minutes, and eating disorder content within 8 minutes. The accounts with "loseweight" names got 12 times as many self-harm and suicide videos as the others.
+**Center for Countering Digital Harm (then called the Center for Countering Digital Hate), December 2022.** Accounts in the US, UK, Canada and Australia paused briefly on videos about body image and mental health and liked them. Some had "loseweight" in their usernames.
+
+Suicide content was recommended within 2.6 minutes, and eating disorder content within 8 minutes. The accounts with "loseweight" names got 12 times as many self-harm and suicide videos as the others.
 
 **Amnesty International, November 2023.** More than 30 automated accounts posing as 13-year-olds in Kenya and the US, plus one hand-run account each in Kenya, the Philippines and the US. After 5 to 6 hours, almost 1 in 2 videos the automated accounts saw were about mental health and potentially harmful. For hand-run accounts that rewatched such videos, more than half the feed was about mental health struggles within 3 to 20 minutes.
 
@@ -282,7 +286,8 @@ The settings that back up that conversation are in [Parental controls that help]
 - Reporting on Suicide, *Recommendations for Reporting on Suicide* (checked December 2026). https://reportingonsuicide.org/recommendations/
 - Courts and Tribunals Judiciary, *Molly Russell: Prevention of Future Deaths Report*, ref. 2022-0315 (October 13, 2022). https://www.judiciary.uk/prevention-of-future-death-reports/molly-russell-prevention-of-future-deaths-report/
 - HM Coroner Andrew Walker, *Regulation 28 Report to Prevent Future Deaths: Molly Rose Russell* (2022). https://www.judiciary.uk/wp-content/uploads/2022/10/Molly-Russell-Prevention-of-future-deaths-report-2022-0315_Published.pdf
-- Center for Countering Digital Hate, *Deadly by Design* (December 15, 2022). https://counterhate.com/research/deadly-by-design/
+- Center for Countering Digital Harm (published under its former name, the Center for Countering Digital Hate), *Deadly by Design* (December 15, 2022). https://www.counterharm.com/research/deadly-by-design
+- Center for Countering Digital Harm, *About* (name change from the Center for Countering Digital Hate; read December 12, 2026). https://www.counterharm.com/about
 - Amnesty International, *TikTok risks pushing children towards harmful content* (November 7, 2023). https://www.amnesty.org/en/latest/news/2023/11/tiktok-risks-pushing-children-towards-harmful-content/
 - Meta, *New Protections to Give Teens More Age-Appropriate Experiences on Our Apps* (January 9, 2024). https://about.fb.com/news/2024/01/teen-protections-age-appropriate-experiences-on-our-apps/
 - Meta, *Introducing Instagram Teen Accounts* (September 17, 2024; updated June 11, 2025). https://about.fb.com/news/2024/09/instagram-teen-accounts/
@@ -460,7 +465,7 @@ That space is where people become someone.
 - **Being nobody in particular.** Existing without a role, an audience or a self-description you have to keep consistent.
 
 ::: pull
-Growth needs a workshop, a place where a person is allowed to be half-built with the door shut.
+In Stattin and Kerr's study, what parents knew came mostly from what their fourteen-year-olds chose to tell them.
 :::
 
 ## Isn't this just privacy?
@@ -534,6 +539,6 @@ What all this watching and checking does to your concentration is the subject of
 - Håkan Stattin and Margaret Kerr, *Parental Monitoring: A Reinterpretation* (2000). Child Development. https://api.crossref.org/works/10.1111/1467-8624.00210
 - Jonathon W. Penney, *Chilling Effects: Online Surveillance and Wikipedia Use* (2016). Berkeley Technology Law Journal. https://btlj.org/data/articles2016/vol31/31_1/0117_0182_Penney_ChillingEffects_WEB.pdf
 - Illinois General Assembly, *SB 1782, Public Act 103-0556* (2023; effective July 1, 2024). LegiScan. https://legiscan.com/IL/text/SB1782/2023
-- Federal Trade Commission, *Stalkerware: What To Know* (updated 2026). https://consumer.ftc.gov/articles/stalkerware-what-know
+- Federal Trade Commission, *Stalkerware: What To Know* (June 2026). https://consumer.ftc.gov/articles/stalkerware-what-know
 - National Domestic Violence Hotline (checked December 2026). https://www.thehotline.org/
 - Apple, *Personal Safety User Guide: Limit device and account access* (checked December 2026). https://support.apple.com/guide/personal-safety/how-safety-check-works-ipsb8deced49/web

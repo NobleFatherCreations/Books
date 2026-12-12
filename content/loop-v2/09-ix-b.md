@@ -19,7 +19,7 @@ Yusuf is 38 and inspects elevators in Minneapolis. Between buildings he sits in 
 
 He keeps the app. He logs out of it and moves it into a folder on his last screen. Getting in now takes a search and a password he has to look up.
 
-The first week he looks it up twice a day. In the third week, on most breaks, he gets as far as the search bar, stops, and opens the parts catalog he needed for the afternoon.
+The first week he looks it up twice a day. In the third week, on most breaks, he gets as far as the search bar, stops, and opens the parts catalog he needed for the afternoon. On the other breaks he types the password from memory.
 :::
 
 ## Why does one small step make a difference?
@@ -94,7 +94,7 @@ And if you take a step back out, typing the password and opening the app anyway,
 Pick the app you open most often without meaning to. Log out of it now, and say no if it offers to remember you. Then type one line into your notes: "If I'm asked for my password, then I ask myself what I came for."
 :::
 
-Using your phone less changes how evenings feel at first. [Withdrawal, honestly](ch:withdrawal-honestly) describes those first weeks.
+Using your phone less changes how evenings feel at first. [The first weeks of cutting back](ch:withdrawal-honestly) describes them.
 
 ## Sources
 
@@ -107,7 +107,7 @@ Using your phone less changes how evenings feel at first. [Withdrawal, honestly]
 - A. J. Holte, D. T. Giesen and F. R. Ferraro, *Color me calm: Grayscale phone setting reduces anxiety and problematic smartphone use* (2023). Current Psychology 42, 6778-6790. https://link.springer.com/doi/10.1007/s12144-021-02020-y
 
 === withdrawal-honestly
-title: Withdrawal, honestly
+title: The first weeks of cutting back
 question: What happens when you quit social media or cut way back?
 seo: What happens when you quit social media: the first weeks
 short: What happens when you quit social media? Many people reach for a phone that isn't there, feel restless and short-tempered, miss messages, and sometimes feel a real loss. Studies of breaks are mixed: some find people feel better, some find no change. No study gives a reliable timeline. If what surfaces is heavier than boredom, talk to someone.
@@ -172,6 +172,8 @@ Colleen is 50 and runs a laundromat in Bangor, Maine. Over a long weekend she ta
 On Wednesday she snaps at her husband, Rich, about the dishwasher, and apologizes before he's out of the kitchen. On Thursday the evening is very long. She repaints the hours sign for the laundromat's front window.
 
 On Sunday her niece texts to ask why Colleen hasn't liked the baby pictures. Colleen calls her instead, and they talk until the dryer buzzes.
+
+The baby pictures are only on the app. That night she puts it back on her phone to see them. At eleven she's still scrolling, long past the baby.
 :::
 
 ## What makes it easier?
@@ -183,7 +185,7 @@ On Sunday her niece texts to ask why Colleen hasn't liked the baby pictures. Col
 - **Cut back instead of stopping.** A smaller change can still help. [Engineered inadequacy](ch:engineered-inadequacy) describes an experiment where students limited apps rather than quitting them.
 
 ::: pull
-The habit was engineered. The hours it filled were yours, and missing them is real.
+Allcott's volunteers who left Facebook for four weeks spent more of that time offline with family and friends.
 :::
 
 ::: warn When it's more than a hard couple of weeks
@@ -385,7 +387,7 @@ Farah is 35 and runs the sound board for the morning show at a public radio stat
 
 At 5:40 a.m. she taps the shortcut to a private group of people with her condition. She reads the overnight posts, answers someone's question about a wrist brace, and saves a link about a clinic in Minneapolis.
 
-Below the group, the app's suggested videos start to load. She closes it and goes to set up the microphones.
+Below the group, the app's suggested videos start to load. She watches the first one, about a woman with the same disorder, and then the next. When she closes the app, she's six minutes behind on setting up the microphones.
 :::
 
 ## Doesn't this let the companies off the hook?

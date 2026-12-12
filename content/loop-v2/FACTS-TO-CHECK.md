@@ -1069,3 +1069,51 @@ Checked 12 Dec 2026 by web search and fetching the primary or official page (or,
 
 ### Left out or unverified (00-start)
 - A phone number for the UK Revenge Porn Helpline (not on its stored page); Lifeline's text line and Kids Help Phone chat hours (page conflicts); hours of 988's press-3 service; any official source for "screenshot" (from §5); a doxxing or swatting reporting route beyond 911 and local police.
+
+## Review fixes (REVIEW-2026-12-12 open items; read 12 Dec 2026)
+
+### self-harm-content-and-the-feed (07-vii-a)
+- Center for Countering Digital Harm: the group's About page says "we changed our name from the Center for Countering Digital Hate to the Center for Countering Digital Harm"; abbreviation still CCDH. https://www.counterharm.com/about
+- Deadly by Design report page lives at https://www.counterharm.com/research/deadly-by-design (15 December 2022; body text still says "Center for Countering Digital Hate"). Report title kept as published.
+
+### withdrawal-honestly (09-ix-b)
+- Drouin, Kaiser, Miller 2012 (DOI 10.1016/j.chb.2012.03.013): "Most (89%) of the 290 undergraduates in our sample had experienced phantom vibrations", "about once every two weeks, on average", "few found them bothersome". Read in the abstract as reproduced on a journal-index page (https://datalearner.com:8443/academic/journal-papers/0747-5632/volumes-and-issues/131/paper-detail/72849); the publisher page (linkinghub/ScienceDirect) returned no text, Crossref and Semantic Scholar carry no abstract. Text unchanged. (The review's ScienceDirect pii S0747563212000751 is wrong; the DOI resolves to S0747563212000799.)
+- Pull quote now from Allcott et al. 2020 (already sourced in the chapter).
+
+### nobody-designed-this (01-i)
+- hbr.org (Kohavi and Thomke, Sept 1 2017, Sept-Oct issue; paywalled after the opening): Bing ad headline idea "languished for more than six months"; revenue up 12%; more than $100 million a year in the US alone. https://hbr.org/2017/09/the-surprising-power-of-online-experiments
+- Kohavi, Tang and Xu 2020, chapter 1 (Cambridge excerpt): companies including Amazon, Facebook, Google, Microsoft "run thousands to tens of thousands of experiments every year"; "Bing runs over 10,000 experiments a year"; "Experiments with big impact are rare"; same Bing headline figures; Bing's OEC "weighs revenue against user-experience metrics, including Sessions per user", and in the headline test "user-experience metrics did not significantly degrade even though revenue increased dramatically". https://assets.cambridge.org/97811087/24265/excerpt/9781108724265_excerpt.pdf
+- NOT verified, removed from the text: HBR's company list for "more than 10,000 experiments annually" (only the fragment confirmed on exp-platform.com; the full article fetch was refused) and "only about 10 to 20 percent of experiments at Google and Bing produced positive results" (not on any page read). Summary, body and sort line now use the 2020 book figures.
+
+### how-a-feed-decides (01-i)
+- DSA: EDPB Guidelines 3/2025 on the interplay between the DSA and the GDPR, v2.0 (adopted 17 Sept 2026), section 2.5 "Recommender systems, Articles 27 and 38": Art. 27 transparency of main parameters and options; Art. 38 "at least one option for each of their recommender systems which is not based on profiling"; para. 2 and fn. 8: VLOP threshold "equal to or higher than 45 million" average monthly active recipients, Art. 33(1) and (4). https://www.edpb.europa.eu/system/files/2026-09/edpb_guidelines_202503_interplay-dsa-gdpr_v2_en.pdf
+- European Commission: "over 45 million users in the EU"; VLOPs must "provide an option in their recommender systems that is not based on user profiling". https://digital-strategy.ec.europa.eu/en/policies/dsa-vlops
+- EUR-Lex HTML and ELI pages returned recitals only (text cut before the articles). Text changed from "more than 45 million" to "45 million or more average monthly users (Article 33)".
+
+### what-it-optimises-for (01-i), new section "Don't big feeds measure more than time now?"
+- Goodrow (YouTube, Sept 15 2021): "Only videos that you rate highly with four or five stars are counted as valued watchtime"; "we've trained a machine learning model to predict potential survey responses for everyone"; likes, dislikes and shares inform satisfaction. https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/
+- Clegg (Meta, June 29 2023): predictions combined, "including some based on behavior and some based on user feedback received through surveys." https://about.fb.com/news/2023/06/how-ai-ranks-content-on-facebook-and-instagram/
+- Not published by either company (stated as unknown in the text): the weight given to survey predictions; how often a second metric stopped a change. Meta's Facebook Feed AI system card (updated Jun 24 2026) mentions no surveys.
+- Goodhart's law sources (also in terms-and-who-coined-them): Goodhart's paper was presented at the RBA Conference in Monetary Economics, Sydney, July 1975, and published in Papers in Monetary Economics vol. I (1976) (RBA bibliography https://www.rba.gov.au/publications/rdp/1990/9013/conference-volumes.html); reprinted in Monetary Theory and Practice (Macmillan 1984), pp. 91-121, https://doi.org/10.1007/978-1-349-17295-5_4. Strathern 1997, European Review 5(3) 305-321; reference list cites Hoskin (1996). STILL UNCHECKED on a primary page: the wording of Goodhart's quoted sentence in 01-i and Strathern's sentence (both pages paywalled); Wikipedia removed as a source.
+
+### how-to-use-this-book (00-start)
+- Roediger and Karpicke 2006 rechecked on PubMed: restudy won at 5 minutes; testing gave "substantially greater retention" at 2 days and 1 week. Text unchanged.
+
+### what-the-research-shows-about-teens (08-viii-a)
+- Orben, Przybylski, Blakemore, Kievit 2022 (Semantic Scholar record of the abstract; PMC8960761): longitudinal 17,409 aged 10-21, two UK datasets; windows 11-13 (females), 14-15 (males), 19 (both); lower life satisfaction predicted later higher use. Text unchanged; PMC link added.
+
+### parental-controls-that-help (08-viii-a)
+- Livingstone and Helsper 2008 abstract: "A national survey of 1511 children and 906 parents" (no country). The survey's own report, Livingstone and Bober, UK Children Go Online (July 2004), gives the same 1,511 (aged 9-19) and 906 parents, "using Random Location sampling across the UK", fieldwork 12 Jan to 7 Mar 2004. https://eprints.lse.ac.uk/395/1/UKCGOsurveyreport.pdf . Text now "a national UK survey ... done in 2004 and published in 2008".
+- FTC Stalkerware page displays "June 2026" (metadata modified Aug 10 2026); all three chapters now cite "June 2026". https://consumer.ftc.gov/articles/stalkerware-what-know
+
+### sextortion-and-image-threats (08-viii-b)
+- FBI sextortion page (updated Sept 10 2026): "The FBI has interviewed victims as young as 8". Added beside the Dec 2022 alert's "as young as 10". https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-scams-and-crimes/sextortion
+
+### kids-online-and-the-law (08-viii-b)
+- Draft Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027, regulation 5: exempt if primary function is voice/video calling or direct messaging; video games; music, audiobooks or podcasts; maps for navigation; "market or provide goods or services to other users"; "share information with other users about goods or services, such as reviews, technical support or advice"; professional networking or development; collaborating on software or written documents; an online encyclopaedia or similar directory; supporting education or health. https://www.legislation.gov.uk/ukdsi/2027/9780348289893/regulation/5
+
+### the-pipeline (05-v-a)
+- IC3 PSA I-030625-PSA: tells victims to retain all information and report to IC3 and NCMEC, mentions Take It Down and 911; it does not mention telling a trusted adult or screenshots. So "tell a trusted adult" was not added; the text now says the list is shorter and links if-its-happening-right-now first. https://ic3.gov/PSA/2025/PSA250306
+
+### data-brokers, getting-off-data-broker-lists, complaints-that-get-read (03-iii-a, 10-x)
+- privacy.ca.gov uses both names: "A website by the California Privacy Protection Agency" and "Brought to you by CalPrivacy", "About CalPrivacy". https://privacy.ca.gov/drop/

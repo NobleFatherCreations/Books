@@ -98,6 +98,8 @@ He heads for her room ready to take the phone. Then he remembers what else chang
 He asks what she does with all those hours. She shows him: a video call with Daniela that runs through dinner, and a lot of scrolling after Daniela hangs up.
 
 They keep the calls. The phone charges in the kitchen after eleven, and on Saturday he drives her to the robotics club she quit in eighth grade.
+
+She stays the whole two hours. In the truck she says the kids are nice but younger, and she doesn't want to go back. The calls with Daniela still run through dinner.
 :::
 
 ## What can I do, whichever side is right?
@@ -140,7 +142,7 @@ If the question in your house is whether to hand over a phone at all, [A first p
 - Candice L. Odgers and Michaeline R. Jensen, *Annual Research Review: Adolescent mental health in the digital age: facts, fears, and future directions* (2020). Journal of Child Psychology and Psychiatry 61(3), 336-348. https://doi.org/10.1111/jcpp.13190
 - Candice L. Odgers, *The great rewiring: is social media really behind an epidemic of teenage mental illness?* (2024). Nature 628, 29-30. https://doi.org/10.1038/d41586-024-00902-2
 - Oxford Internet Institute, *Technology use explains at most 0.4% of adolescent wellbeing* (2019), on Amy Orben and Andrew Przybylski in *Nature Human Behaviour*. https://www.oii.ox.ac.uk/news-events/technology-use-explains-at-most-0-4-of-adolescent-wellbeing-new-oxford-study-finds/
-- Amy Orben, Andrew K. Przybylski, Sarah-Jayne Blakemore and Rogier A. Kievit, *Windows of developmental sensitivity to social media* (2022). Nature Communications 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
+- Amy Orben, Andrew K. Przybylski, Sarah-Jayne Blakemore and Rogier A. Kievit, *Windows of developmental sensitivity to social media* (2022). Nature Communications 13, 1649. https://doi.org/10.1038/s41467-022-29296-3 (free text: https://pmc.ncbi.nlm.nih.gov/articles/PMC8960761/)
 - Office of the US Surgeon General, *Social Media and Youth Mental Health* (2023). US Department of Health and Human Services. https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf
 - National Academies of Sciences, Engineering, and Medicine, *Social Media and Adolescent Health* (2024), Summary. National Academies Press. https://nap.nationalacademies.org/read/27396/chapter/2
 - American Psychological Association, *Health Advisory on Social Media Use in Adolescence* (May 2023). https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
@@ -470,7 +472,7 @@ The controls worth the most limit who can reach your teen. Next come the ones th
 
 ## Which controls make a difference?
 
-The evidence is thinner than the marketing. In a national survey of 1,511 children and teens and 906 parents, published in 2008, Sonia Livingstone and Ellen Helsper found that parents who limited their teens' contact with other people online saw fewer risks. Other strategies, including going online together, weren't linked to fewer risks.
+The evidence is thinner than the marketing. In a national UK survey of 1,511 children and teens and 906 parents, done in 2004 and published in 2008, Sonia Livingstone and Ellen Helsper found that parents who limited their teens' contact with other people online saw fewer risks. Other strategies, including going online together, weren't linked to fewer risks.
 
 That study came before smartphones, so treat it as a pointer. It fits the rest of this part of the book: contact is where the serious harm starts.
 
@@ -587,6 +589,7 @@ Controls work best inside an agreement that binds the adults too: [A family tech
 ## Sources
 
 - Sonia Livingstone and Ellen J. Helsper, *Parental mediation and children's Internet use* (2008). Journal of Broadcasting & Electronic Media 52(4), 581-599. LSE Research Online. https://eprints.lse.ac.uk/25723/
+- Sonia Livingstone and Magdalena Bober, *UK Children Go Online: Surveying the experiences of young people and their parents* (2004), the survey's own report: 1,511 young people aged 9 to 19 and 906 parents, across the UK, January to March 2004. LSE Research Online. https://eprints.lse.ac.uk/395/1/UKCGOsurveyreport.pdf
 - American Psychological Association, *Health Advisory on Social Media Use in Adolescence* (May 2023). https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
 - Apple Support, *Set up parental controls to manage your child's iPhone or iPad* (October 26, 2026). https://support.apple.com/en-us/105121
 - Apple, *Personal Safety User Guide: Manage Family Sharing* (checked December 2026). https://support.apple.com/guide/personal-safety/manage-family-sharing-ips75b3b794f/web
@@ -597,5 +600,5 @@ Controls work best inside an agreement that binds the adults too: [A family tech
 - Snapchat, *Family Center* (checked December 2026). https://parents.snapchat.com/family-center?lang=en-US
 - Discord, *Family Center* (checked December 2026). https://discord.com/safety-family-center
 - YouTube, *YouTube for families* (checked December 2026). https://www.youtube.com/myfamily/
-- Federal Trade Commission, *Stalkerware: What To Know* (last modified August 10, 2026). https://consumer.ftc.gov/articles/stalkerware-what-know
+- Federal Trade Commission, *Stalkerware: What To Know* (June 2026). https://consumer.ftc.gov/articles/stalkerware-what-know
 - National Domestic Violence Hotline (checked December 2026). https://www.thehotline.org/

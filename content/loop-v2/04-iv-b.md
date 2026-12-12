@@ -341,7 +341,7 @@ Corinne is 44, a respiratory therapist in Rapid City, two years divorced. On a S
 
 She doesn't. She goes to her own matches instead. There are six, and four of them said hello weeks ago. She writes to the one who mentioned fly fishing and asks if he wants to get coffee Thursday.
 
-He says yes. She sets her phone on the counter and goes to find the boots she'll want if the coffee turns into a walk.
+He says yes. On Wednesday night he writes that something came up at work and asks for a rain check. She says sure, and opens the app to see who else has written.
 :::
 
 ## What has the FTC done about dating apps?

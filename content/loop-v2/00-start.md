@@ -29,7 +29,7 @@ Pick the line closest to what's going on. If two fit, start with the one that wo
 - **You can't stop checking it.** Read [You are reading this on it](ch:you-are-reading-this-on-it), [The interrupt](ch:the-interrupt) and [Your phone, set up on purpose](ch:your-phone-set-up-on-purpose).
 - **You lose an hour to scrolling and don't know where it went.** Read [The removal of stopping cues](ch:the-removal-of-stopping-cues), [Variable reward](ch:variable-reward) and [Friction, deliberately](ch:friction-deliberately).
 - **Your feed has turned angry, sad or strange.** Read [How a feed decides](ch:how-a-feed-decides), [Changing the optimization target](ch:changing-the-optimisation-target) and [Outrage as fuel](ch:outrage-as-fuel).
-- **You wonder if it's an addiction.** Read [Is it addiction?](ch:is-it-addiction), [Withdrawal, honestly](ch:withdrawal-honestly) and [Why "just delete it" fails](ch:why-just-delete-it-fails).
+- **You wonder if it's an addiction.** Read [Is it addiction?](ch:is-it-addiction), [The first weeks of cutting back](ch:withdrawal-honestly) and [Why "just delete it" fails](ch:why-just-delete-it-fails).
 - **You feel worse about yourself after you scroll.** Read [Engineered inadequacy](ch:engineered-inadequacy) and [The performed self](ch:the-performed-self).
 
 ## Is it your kid's or teen's phone?

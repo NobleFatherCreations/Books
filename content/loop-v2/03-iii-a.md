@@ -423,7 +423,7 @@ As of December 2026, these four states run registries, each on an official state
 
 | State | Who runs it | What it shows |
 |---|---|---|
-| California | The California Privacy Protection Agency (CalPrivacy) | A list of registered brokers you can filter by the kinds of data they collect |
+| California | The California Privacy Protection Agency, which calls itself CalPrivacy | A list of registered brokers you can filter by the kinds of data they collect |
 | Vermont | The Secretary of State | Brokers' annual registrations under Vermont's data broker law |
 | Texas | The Secretary of State | A search of registered brokers, with the kinds of data each handles and breaches it reported |
 | Oregon | The Division of Financial Regulation | Each registered broker's description of how to opt out |

@@ -60,7 +60,7 @@ Each of these chapters puts the argument in a box near the top, with sources fro
 | The claim | Where the book stands | Chapter |
 |---|---|---|
 | Feeds wall us into filter bubbles | The strong version isn't well supported. Studies of 2020 US election feeds found small or no effects on attitudes, and critics question how they were set up. | [The bubble, honestly](ch:the-bubble-honestly) |
-| Feeds shift politics | The mechanisms are documented. How much they move views or votes is unsettled. | [Politics, honestly](ch:politics-honestly) |
+| Feeds shift politics | The mechanisms are documented. How much they move views or votes is unsettled. | [Feeds and elections](ch:politics-honestly) |
 | YouTube leads people to extremes | Studies split. Some find a drift; others find most extreme viewing comes from subscriptions and outside links. | [The pipeline](ch:the-pipeline) |
 | Angry posts spread further | Often, but how strong and stable the effect is remains argued. | [Outrage as fuel](ch:outrage-as-fuel) |
 | Misinformation is everywhere | Researchers disagree about how much people see and what it does to them. | [Checking before you share](ch:checking-before-you-share) |
@@ -305,7 +305,9 @@ If a credit here is wrong or missing, the last section of [What this book might 
 - World Health Organization, *Gaming disorder: frequently asked questions* (checked December 2026). https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
 - American Psychiatric Association, *Internet Gaming* (reviewed January 2023; checked December 2026). https://www.psychiatry.org/patients-families/internet-gaming
 - Wesleyan University, *Zimmeck Spearheads Launch of Important Online Privacy Tool* (October 11, 2020). https://newsletter.blogs.wesleyan.edu/2020/10/11/zimmeck-spearheads-launch-of-important-online-privacy-tool
-- Charles A. E. Goodhart, *Problems of Monetary Management: The U.K. Experience* (1975). Papers in Monetary Economics, Reserve Bank of Australia. Citation and Strathern's 1997 wording as given in https://en.wikipedia.org/wiki/Goodhart%27s_law
+- Charles A. E. Goodhart, *Problems of Monetary Management: The U.K. Experience*, paper presented at the Reserve Bank of Australia's Conference in Monetary Economics, Sydney, July 1975; published in *Papers in Monetary Economics*, vol. I (1976). Listed in the Reserve Bank of Australia's bibliography of its conference volumes. https://www.rba.gov.au/publications/rdp/1990/9013/conference-volumes.html
+- Charles A. E. Goodhart, *Problems of Monetary Management: The UK Experience*, reprinted in *Monetary Theory and Practice: The UK Experience* (1984), 91-121. Macmillan. https://doi.org/10.1007/978-1-349-17295-5_4
+- Marilyn Strathern, *'Improving ratings': audit in the British University system* (1997). European Review 5(3), 305-321; it cites Keith Hoskin (1996). https://doi.org/10.1002/(SICI)1234-981X(199707)5:3%3C305::AID-EURO184%3E3.0.CO;2-4
 - Aumyo Hassan and Sarah J. Barber, *The effects of repetition frequency on the illusory truth effect* (2021), on Hasher, Goldstein and Toppino (1977). Cognitive Research: Principles and Implications 6, 38. https://pmc.ncbi.nlm.nih.gov/articles/PMC8116821
 - Peter M. Gollwitzer, *Implementation intentions: Strong effects of simple plans* (1999). American Psychologist 54(7), 493-503. https://doi.org/10.1037/0003-066X.54.7.493
 - Hugh E. Williams, *Ideas and invention (and the story of Bing's image search)* (2012). https://hughewilliams.com/2012/03/06/ideas-and-invention-and-the-story-of-bings-image-search/

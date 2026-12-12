@@ -84,6 +84,8 @@ Rhonda is 55 and manages a school cafeteria in Macon, Georgia. Her alarm goes of
 On Sunday she moves the charger to the kitchen counter and digs an old clock radio out of the hall closet.
 
 The first night she lies awake longer than she expected. By Thursday she's asleep with the lamp still on and a library book open on her chest.
+
+On Saturday she takes the phone back to bed to check the weather. It's after one when she turns off the lamp.
 :::
 
 ## What can I change?
@@ -191,7 +193,7 @@ The research above fits a plainer story. Rewards that arrive at unpredictable ti
 
 Not as the name says. The idea of a "dopamine fast" came from Cameron Sepah, a California psychiatrist. Writing for Harvard Health in 2020, Peter Grinspoon explained that avoiding stimulation doesn't lower your dopamine. Sepah himself said, "The title's not to be taken literally."
 
-What he meant was a method from cognitive behavioral therapy: time away from the things that pull at you, so you can notice the pull and pick simpler pleasures. That part can be useful, without the brain-chemistry label. [Withdrawal, honestly](ch:withdrawal-honestly) covers what a break is like.
+What he meant was a method from cognitive behavioral therapy: time away from the things that pull at you, so you can notice the pull and pick simpler pleasures. That part can be useful, without the brain-chemistry label. [The first weeks of cutting back](ch:withdrawal-honestly) covers what a break is like.
 
 ## Why do some researchers resist calling it addiction?
 

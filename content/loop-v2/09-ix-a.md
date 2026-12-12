@@ -184,7 +184,7 @@ Three approaches, each in its own chapter. None requires leaving anything, and e
 2. **Set up the device and put endings back.** [Your phone, set up on purpose](ch:your-phone-set-up-on-purpose) and [Friction, deliberately](ch:friction-deliberately) do this by hand.
 3. **Rebuild what got crowded out.** [Rebuilding attention and appetite](ch:rebuilding-attention-and-appetite) is the slowest and lasts longest.
 
-[Withdrawal, honestly](ch:withdrawal-honestly) describes what the second one feels like for the first weeks.
+[The first weeks of cutting back](ch:withdrawal-honestly) describes what the second one feels like.
 
 ## What if I do want to quit?
 
@@ -258,7 +258,7 @@ Shaping inputs also can't touch mechanics that work regardless of content. Infin
 
 ## Who decides what the feed chases?
 
-The company does. [What it optimizes for](ch:what-it-optimises-for) explains how a measurable stand-in, such as time spent, becomes the target, and how companies have changed it before. You shape the inputs. The target belongs to someone else.
+The company does. [What it optimizes for](ch:what-it-optimises-for) explains how a measurable stand-in, such as time spent, becomes the target, and how companies have changed it before. It also covers the surveys some feeds already use, and the weighting they don't publish. You shape the inputs. The target belongs to someone else.
 
 Changing the target is a different job, and it happens outside your phone. When a feed steers rather than serves, the Decoder calls it [Algorithmic Manipulation](/playbook/algorithmic-manipulation). Here is where outside pressure is pushing on it, as of December 2026.
 
