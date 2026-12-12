@@ -766,3 +766,44 @@ Every line below was read on the official or primary page in December 2026. Noth
 - Which states pay family caregivers through Medicaid self-direction: no verified list; sent to where-to-check and the Eldercare Locator.
 - Virginia 64.2-1622 gift authority (express grant, with a subsection H exception): too complex to state safely; left out.
 - Attorney-client confidentiality stated generally ("generally kept confidential"), no source cited; recheck if a citation is wanted.
+
+## 12-xii
+
+### looking-after-yourself-in-this
+- Pearlin, Mullan, Semple and Skaff (1990), The Gerontologist 30(5) 583-594, stress process of caregiving; secondary strains: family conflict, job-caregiving conflict, economic strain, role captivity (APA summary): https://www.apa.org/pi/about/publications/caregivers/practice-settings/assessment/tools/intrapsychic-strain (PubMed page would not load; recheck abstract)
+- FMLA (DOL Fact Sheet 28, revised March 2025): up to 12 workweeks job-protected unpaid leave in 12 months to care for a parent with a serious health condition; private employers with 50+ employees in 20+ workweeks, public agencies; 12 months, 1,250 hours, 50 employees within 75 miles; group health coverage continued; same or virtually identical job; intermittent when medically necessary: https://www.dol.gov/agencies/whd/fact-sheets/28-FMLA
+- FMLA "parent" excludes parents-in-law (Fact Sheet 28F, 2023): https://www.dol.gov/agencies/whd/fact-sheets/28f-fmla-qualifying-reasons
+- DOL Women's Bureau: "Thirteen states and the District of Columbia have laws that create paid family and medical leave programs" (page undated; dated "as of December 2026" in text): https://www.dol.gov/agencies/wb/featured-paid-leave
+- AARP Fraud Watch Network Helpline 877-908-3360, Mon-Fri 8-8 ET; free, confidential online groups "for you or your loved ones affected by fraud": https://www.aarp.org/money/scams-fraud/helpline/
+- Alzheimer's Association Helpline 800-272-3900, 24/7, open to caregivers, families and the public (relay 711): https://www.alz.org/help-support/resources/helpline
+- VA Caregiver Support Line 1-855-260-3274, Mon-Fri 8 a.m.-8 p.m. ET: https://www.caregiver.va.gov/
+- 988 Suicide & Crisis Lifeline: official name confirmed; call or text 988, chat; 24/7; free and confidential: https://988lifeline.org/
+- Veterans Crisis Line: dial 988 then press 1, text 838255; serves veterans, service members and "those who support them", families and friends: https://veteranscrisisline.net/
+- Safe messaging followed (no method detail, hope and help-seeking, 988 given): https://reportingonsuicide.org/recommendations/
+
+### after-it-stops
+- Whitty and Buchanan (2016), Criminology & Criminal Justice 16(2) 176-194: 20 interviewees (19 UK, 1 US), "double hit" of financial loss and loss of relationship; for most the relationship loss was more upsetting; many described it as a "death"; "second wave" after awareness: https://wrap.warwick.ac.uk/81382 and https://core.ac.uk/download/161109159.pdf
+- Kenneth Doka coined "disenfranchised grief" in 1989; loss "not openly acknowledged, socially mourned or publicly supported" (NPR 2021): https://www.npr.org/2021/06/02/1002446604/the-importance-of-mourning-losses-even-when-they-seem-small (primary: Doka, Disenfranchised Grief: Recognizing Hidden Sorrow, 1989; not fetched)
+- Sucker lists and recovery-scam figures: not restated; linked to recovery-scams.
+
+### when-they-die-and-the-fight-begins
+- California Courts self-help, formal probate: petition in county, personal representative appointed, notice, inventory (DE-160), notice to creditors (DE-157), report to court about a year after appointment, final account and distribution, "typically takes 9 to 18 months": https://selfhelp.courts.ca.gov/probate/formal-probate
+- Minnesota Office of Lawyers Professional Responsibility (Julie E. Bennett, 2009): lawyer represents the personal representative in fiduciary capacity, not the estate or beneficiaries: https://lprb.mncourts.gov/articles/Articles/You%20Do%20Not%20Represent%20the%20Estate.pdf
+- California Probate Code 16062(a): trustee accounts at least annually, at termination, on change of trustee, to each beneficiary to whom income or principal is required or authorized to be currently distributed: https://california.public.law/codes/ca_prob_code_section_16062
+- Virginia Code 64.2-1612(H): agent discloses receipts, disbursements, transactions on request of principal, guardian, conservator, other fiduciary, or after death the personal representative or successor in interest; 30 days or written explanation plus 30 more: https://law.lis.virginia.gov/vacode/64.2-1612/
+- California Probate Code 259: abuser deemed predeceased on clear and convincing proof of liability for physical abuse, neglect or financial abuse, bad faith, recklessness/oppression/fraud/malice, decedent substantially unable to manage finances or resist fraud or undue influence: https://california.public.law/codes/ca_prob_code_section_259 (recheck on leginfo)
+- Washington RCW 11.84.010 ("abuser": participant in willful and unlawful financial exploitation of a vulnerable adult) and 11.84.150 (conviction conclusive; otherwise superior court finding by clear, cogent and convincing evidence): https://lawfilesext.leg.wa.gov/Law/RCW/RCW%20%2011%20%20TITLE/RCW%20%2011%20.%2084%20%20CHAPTER/RCW%20%2011%20.%2084%20.010.htm ; https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2011%20%20TITLE/RCW%20%2011%20.%2084%20%20CHAPTER/RCW%20%2011%20.%2084%20.150.pdf
+- Illinois 755 ILCS 5/2-6.2(b): persons convicted of financial exploitation, abuse or neglect of an elderly person or person with a disability, or found civilly liable for financial exploitation by a preponderance, barred; exception on clear and convincing evidence the victim knew and later expressed or ratified intent; (f) court may reduce rather than eliminate: https://ilga.gov/legislation/ilcs/documents/075500050K2-6.2.htm
+- California WIC 15657.3(d): after death, the right to sue passes to the personal representative; if none, or if the representative refuses or the representative's family is accused, to intestate heirs, successor in interest or interested persons: https://california.public.law/codes/ca_welf_and_inst_code_section_15657.3
+- Connecticut Probate Court Mediation Program: voluntary, contested cases, most between family members, mediators current or retired probate judges, $350 a day or part: https://ctprobate.gov/probate-mediation
+- Will-contest deadlines and no-contest clauses: not restated; linked to the-will-that-changed.
+
+### what-a-good-arrangement-actually-looks-like
+- SEC and CFPB, Investor Bulletin and Consumer Advisory: Planning for Diminished Capacity and Illness (June 1, 2015; updated July 8, 2026): organize documents, trusted contacts, SSA advance designation, durable financial POA, involve a trusted person, keep current, speak up: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-83 ; CFPB version: https://www.consumerfinance.gov/consumer-tools/educator-tools/resources-for-older-adults/financial-security-as-you-age/planning-for-diminished-capacity-and-illness/
+
+### Left out
+- VictimConnect Resource Center (855-484-2846): site says 24/7 by phone, text and chat, but whether it serves family of financial-fraud victims wasn't stated; not used.
+- Paid family leave states: the DOL page gives a count, not a dated list; no states named.
+- A figure for anger or depression among family members of fraud victims: none verified; not stated.
+- Other states' abuser-inheritance statutes (Oregon, Arizona, Maryland and others are often cited): not verified; reader sent to where-to-check.
+- Probate mediation in states other than Connecticut: not verified; reader told to ask the court clerk.

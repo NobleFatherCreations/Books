@@ -1445,8 +1445,14 @@
    "title": "Looking after yourself in this",
    "minutes": 6,
    "keyword": "caregiver stress adult child",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to cope with parent being scammed",
+    "caregiver burnout adult child",
+    "FMLA leave to care for parent"
+   ],
+   "decoder": [
+    "support-system-exhaustion"
+   ],
    "heavy": false
   },
   {
@@ -1456,8 +1462,15 @@
    "title": "After it stops",
    "minutes": 6,
    "keyword": "after elder financial abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "mom misses the scammer",
+    "grieving a romance scammer",
+    "scammer contacting again after scam"
+   ],
+   "decoder": [
+    "hoovering-relief-bait",
+    "trauma-bonding"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1468,8 +1481,15 @@
    "title": "When they die and the fight begins",
    "minutes": 7,
    "keyword": "siblings fighting over inheritance",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "contesting a will undue influence",
+    "executor accounting to beneficiaries",
+    "can an abuser inherit from victim"
+   ],
+   "decoder": [
+    "revisionist-history",
+    "smear-campaigns"
+   ],
    "heavy": false
   },
   {
@@ -1479,8 +1499,14 @@
    "title": "What a good arrangement looks like",
    "minutes": 7,
    "keyword": "managing elderly parent's finances",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to help aging parent with finances",
+    "family meeting about parent's finances",
+    "healthy financial arrangement aging parent"
+   ],
+   "decoder": [
+    "information-control"
+   ],
    "heavy": false
   },
   {
