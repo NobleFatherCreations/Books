@@ -147,3 +147,14 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | AI slop | popularized by Simon Willison, crediting an earlier post on X | 2024 | https://simonwillison.net/2024/May/8/slop/ | the-feed-that-writes-itself (home) |
 | Engagement farm | generic industry term, no coiner credited | n/a | n/a | the-feed-that-writes-itself |
 | Identity discontinuity (AI companions) | Julian De Freitas and colleagues | 2024 | https://arxiv.org/abs/2412.14190v1 | synthetic-intimacy (described, term not used in text) |
+
+## 07-vii-a
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Social comparison (theory) | Leon Festinger | 1954 | https://api.crossref.org/works/10.1177/001872675400700202 | engineered-inadequacy |
+| Engineered inadequacy | this book's own chapter title (v4) | n/a | n/a | engineered-inadequacy |
+| Context collapse | Alice Marwick and danah boyd (study of Twitter users; boyd's earlier use not checked) | 2011 (online 2010) | https://api.crossref.org/works/10.1177/1461444810365313 | the-performed-self (home) |
+| Imagined audience | Alice Marwick and danah boyd (described, term used in passing) | 2011 | https://api.crossref.org/works/10.1177/1461444810365313 | the-performed-self |
+| Stalkerware | FTC consumer guidance uses the term; no coiner credited | n/a | https://consumer.ftc.gov/articles/stalkerware-what-know | the-loss-of-unobserved-life |
+| Crisis Resource Panel | YouTube's product name | n/a | https://support.google.com/youtube/answer/2802245?hl=en | self-harm-content-and-the-feed |

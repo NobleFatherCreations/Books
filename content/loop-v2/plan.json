@@ -958,8 +958,16 @@
    "title": "Engineered inadequacy",
    "minutes": 9,
    "keyword": "is social media bad for mental health",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "does social media cause depression",
+    "instagram and body image",
+    "social media comparison",
+    "quitting facebook mental health study"
+   ],
+   "decoder": [
+    "comparative-devaluation",
+    "shame-installation"
+   ],
    "heavy": false
   },
   {
@@ -969,8 +977,16 @@
    "title": "Self-harm content and the feed",
    "minutes": 6,
    "keyword": "self-harm videos on my teen's feed",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "self harm content on tiktok",
+    "how to report self harm on instagram",
+    "molly russell inquest",
+    "tiktok algorithm mental health teens"
+   ],
+   "decoder": [
+    "algorithmic-targeting-of-vulnerable-populations",
+    "echo-chamber-construction"
+   ],
    "heavy": true,
    "new": true
   },
@@ -981,8 +997,15 @@
    "title": "The performed self",
    "minutes": 9,
    "keyword": "care what people think online",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is context collapse",
+    "why do I care about likes",
+    "does posting ruin the moment"
+   ],
+   "decoder": [
+    "approval-addiction-cultivation",
+    "context-collapse"
+   ],
    "heavy": false
   },
   {
@@ -992,8 +1015,15 @@
    "title": "The loss of unobserved life",
    "minutes": 8,
    "keyword": "should I track my teenager's location",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "should parents track their kids location",
+    "stalkerware signs",
+    "illinois child influencer law"
+   ],
+   "decoder": [
+    "location-tracking",
+    "monitoring-surveillance"
+   ],
    "heavy": false
   },
   {

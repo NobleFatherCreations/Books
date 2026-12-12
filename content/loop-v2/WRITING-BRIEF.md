@@ -86,6 +86,10 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - Names taken by 06-vi: Walt (69, widowed pipefitter, Duluth), Dwayne (46, barbecue food truck, Louisville), Phil (48, delivery driver, Des Moines) and daughter June (14), Carmen (38, school payroll, San Antonio).
 - The instead-of question is defined in synthetic-intimacy; sycophancy in the-chatbot-that-agrees-with-you; chatbot lawsuits (Garcia, Raine), California SB 243, New York's companion law and Common Sense Media's 2025 teen survey live in the-chatbot-at-2am. OpenAI's Sora app was discontinued April 26 2026.
 - Don't open your first ::: sort question with 'What did' (7-word run with the heading across chapters).
+- Names taken by 07-vii-a: Alejandro (26, apprentice plumber, Reno), Denise (51, hospital unit clerk, Toledo) and grandson Jaylen (15), Kenji (35, claims adjuster, Sioux Falls) and daughter Hana (8), Gwen (47, roofing office, Lubbock) and son Cody.
+- 'Nobody designed this' callbacks: about 7 chapters already carry one (some reworded). Files 07-vii-b to 10-x use none; 11-xi and 12-back may keep one between them.
+- UK: Ofcom notes regulations laid 8 Dec 2026 on keeping under-16s off certain social media accounts; this belongs in kids-online-and-the-law (verify).
+- The Decoder's Context Collapse page means hostile resurfacing of old remarks, not boyd's sense; link it only for that.
 
 ## 3. How every chapter is built (the psychology, made visible)
 
