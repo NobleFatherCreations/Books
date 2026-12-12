@@ -294,10 +294,10 @@ Report online fraud to the FBI's Internet Crime Complaint Center at ic3.gov.
 ## Cover the page and answer first
 
 ::: sort
-- Who does your parent call first if they mailed cash? || The US Postal Inspection Service, 1-877-876-2455, which can sometimes intercept an undelivered package for a fee.
+- Which payment method carried the biggest total losses for older adults in 2025? || Bank transfers, followed by cryptocurrency, in the FTC's data.
 - Does any real business or agency ask to be paid in gift cards? || No. The FTC says none ever will.
 - What does your parent do if a courier is coming for cash or gold? || Hand nothing over, don't meet them, and call the police.
-- Which payment method carried the biggest total losses for older adults in 2025? || Bank transfers, followed by cryptocurrency, in the FTC's data.
+- Who does your parent call first if they mailed cash? || The US Postal Inspection Service, 1-877-876-2455, which can sometimes intercept an undelivered package for a fee.
 :::
 
 ::: try A card in the wallet
@@ -550,8 +550,8 @@ The Long After walks through checking a computer, a phone and every account for 
 ## Cover the page and answer first
 
 ::: sort
-- What three things does the FTC say no real bank fraud team will ask? || To move your money to protect it, to keep the call secret, or to read back a code the bank just texted you.
 - What's the first step after a scammer had remote access? || Disconnect the computer from the internet.
+- What three things does the FTC say no real bank fraud team will ask? || To move your money to protect it, to keep the call secret, or to read back a code the bank just texted you.
 - Does a real security pop-up ever give a phone number to call? || No. The FTC says real security warnings never ask you to call.
 - Where should new passwords be set? || On a different device the scammer never touched.
 :::
@@ -590,7 +590,7 @@ short: A Social Security impostor scam is a call, text or letter from someone po
 - Social Security says it will never tell you your number is suspended, threaten arrest, demand immediate payment or ask for gift cards or cash.
 - A caller who knows your parent's Social Security number has proved nothing. Personal details leak in data breaches.
 - The IRS usually writes first. Medicare doesn't call to sell anything. Courts usually contact people by mail.
-- To check, hang up and call the agency at a number from its own website. Report Social Security impostors at oig.ssa.gov/report.
+- To check, hang up and call the agency at a number from its own website. Report Social Security scams to Social Security's Office of the Inspector General at oig.ssa.gov/report.
 :::
 
 "They had her Social Security number, so it must be real."
@@ -687,10 +687,10 @@ For a fake court or jury call, the federal courts also suggest telling the clerk
 ## Cover the page and answer first
 
 ::: sort
-- How does the IRS usually contact someone the first time? || By mail, through the US Postal Service.
+- Will Social Security ever say your number is suspended? || No. The agency says it never will.
 - Does a caller who knows your parent's Social Security number prove the call is real? || No. Personal details leak in data breaches, and scammers use real employees' names too.
 - Where do you report someone pretending to be Social Security? || The Social Security Inspector General, at oig.ssa.gov/report.
-- Will Social Security ever say your number is suspended? || No. The agency says it never will.
+- How does the IRS usually contact someone the first time? || By mail, through the US Postal Service.
 :::
 
 ::: try Save the real numbers

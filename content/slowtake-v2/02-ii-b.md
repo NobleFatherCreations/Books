@@ -20,9 +20,9 @@ Hector Ruiz, 74, drove long-haul for thirty years and has lived alone in Abilene
 
 They have never met. Twice she has booked a flight to Texas. The first time a bank overseas froze her pay. The second time customs held her luggage and wanted $3,800.
 
-His son, Daniel, comes by to fix the printer and finds three wire transfer receipts in the tray, all to a name he doesn't know.
+His son, Mateo, comes by to fix the printer and finds three wire transfer receipts in the tray, all to a name he doesn't know.
 
-Daniel drives over that evening. Hector is at the kitchen table with his phone propped against the sugar bowl, reading Elena's latest message for the second time.
+Mateo drives over that evening. Hector is at the kitchen table with his phone propped against the sugar bowl, reading Elena's latest message for the second time.
 
 "She's coming in March," he says. "You'll like her."
 :::
@@ -135,8 +135,8 @@ Report scams to the Federal Trade Commission at ReportFraud.ftc.gov. The FTC als
 ## Cover the page and answer first
 
 ::: sort
-- Does a video call prove the person is real? || No. The FTC warns that faces can be faked on video calls.
 - Why might "he's not real" make things worse? || Psychological reactance: people defend a choice harder when someone tries to take it away.
+- Does a video call prove the person is real? || No. The FTC warns that faces can be faked on video calls.
 - What is the FBI's one rule for online relationships? || Never send money to anyone you have only talked to online or by phone.
 - What two searches does the FTC suggest? || A reverse image search of the profile photo, and the person's job plus the word "scammer".
 :::
@@ -554,9 +554,9 @@ They sit at her dining table and make two piles: deposit slips on the left, cryp
 ## Cover the page and answer first
 
 ::: sort
-- Can someone be charged as a money mule without knowing it was a crime? || The FBI says acting as a money mule is illegal even if you aren't aware you're committing a crime.
-- What is a money mule? || Someone who receives money or goods taken from fraud victims and moves them on for someone else.
 - Is reshipping packages a real job? || No. The FTC says reshipping goods is never a real job.
+- What is a money mule? || Someone who receives money or goods taken from fraud victims and moves them on for someone else.
+- Can someone be charged as a money mule without knowing it was a crime? || The FBI says acting as a money mule is illegal even if you aren't aware you're committing a crime.
 - What should your parent do with money they're still holding for the person? || Send nothing more. Tell the bank and report it.
 :::
 

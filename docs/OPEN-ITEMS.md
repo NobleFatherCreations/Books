@@ -381,3 +381,5 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Browser checks before deploy (no Chromium here): 375/1440 screenshots, axe, overflow, reduced motion, perf, print, the Leave button and Escape twice.
 - [ ] At release: recheck Trans Lifeline hours and closures, USCIS VAWA and U visa pages, EO 14168 litigation status; the two blocked items (Domestic Abuse Helpline for Men and Women, still left out; Kjaervik and Bushman abstract); sites.json version and changelog.
 - [ ] Share card: the number was repainted to "81 chapters" without a browser; re-render properly with `make_og` when Chromium is available.
+
+- The Long After: find-help says Hourglass (UK) is 'open day and night'; Hourglass's own site gives conflicting hours (Mon-Fri 9-5 on one page, 24/7 on others). Check and align (found 12 Dec 2026 by The Slow Take fix pass).

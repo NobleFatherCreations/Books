@@ -102,7 +102,7 @@ Abdul Haddad, 81, spent thirty-four years as an electrician at the plant. He and
 
 Their daughter, Leila, drives them to the lawyer's office on a Thursday. The lawyer asks Leila to wait in the lobby. She reads every magazine twice.
 
-Inside, Abdul and Samira each name the other as agent, and Leila as the backup. Samira adds one line herself. Whoever is acting sends a summary of the accounts to their son, Nabil, in Phoenix, every January.
+Inside, Abdul and Samira each name the other as agent, and Leila as the backup. Samira adds one line herself. Whoever is acting sends a summary of the accounts to their son, Nabil, in Houston, every January.
 
 That night Nabil calls his sister. "Why does she get to be the backup?"
 
@@ -114,9 +114,9 @@ He's quiet. Then he asks what time the summary usually comes.
 ## Cover the page and answer first
 
 ::: sort
-- Who can sign a power of attorney for your parent? || Only your parent, while they can understand what it does.
-- What are the agent's four basic duties, per the federal consumer bureau? || Act in your parent's best interest, manage carefully, keep money separate, keep records.
 - When does a power of attorney end? || When your parent cancels it or dies, and in some states when they become incapacitated, unless it's durable.
+- What are the agent's four basic duties, per the federal consumer bureau? || Act in your parent's best interest, manage carefully, keep money separate, keep records.
+- Who can sign a power of attorney for your parent? || Only your parent, while they can understand what it does.
 - Can an agent make gifts in Washington? || Only if the document expressly grants that power.
 :::
 
@@ -152,7 +152,7 @@ short: Power of attorney abuse is an agent using your parent's money for themsel
 
 Vivian Mabry, 84, has lived in the same brick house in Pensacola for fifty years. Her son, Gerald, lives ten minutes away and has held her power of attorney since her hip surgery.
 
-Her daughter, Tamara, visits from Atlanta in March and sees a checkbook register with no entries since October. Online, the account shows a transfer to Gerald of $1,200 every month, marked "reimbursement."
+Her daughter, Tamara, visits from Louisville in March and sees a checkbook register with no entries since October. Online, the account shows a transfer to Gerald of $1,200 every month, marked "reimbursement."
 
 Tamara asks her mother first, not Gerald. "Did you and Gerald agree on these?"
 

@@ -66,7 +66,7 @@ This is partly right. The research on missed bills before a dementia diagnosis m
 
 The book's answer is to act early in ways the parent agrees to, such as alerts, a trusted contact and a call to the bank's fraud team, and to report without waiting for proof. Those steps cost time and can strain trust. They don't promise that the money stays.
 
-**"It protects too much."** Here the objection comes from the other side. Reporting a competent adult to Adult Protective Services without asking them takes a decision out of their hands. Some disability advocates argue that mandated reporting "takes away the client's right to self-determination," a view recorded in the same National Center on Elder Abuse brief.
+**"It protects too much."** Here the objection comes from the other side. Reporting an adult who can still decide to Adult Protective Services without asking them takes a decision out of their hands. Some disability advocates argue that mandated reporting "takes away the client's right to self-determination," a view recorded in the same National Center on Elder Abuse brief.
 
 Bank holds and trusted contacts also lean on age. Under FINRA's rule, a brokerage firm can put a temporary hold on money leaving the account of any customer 65 or older it reasonably believes is being exploited.
 

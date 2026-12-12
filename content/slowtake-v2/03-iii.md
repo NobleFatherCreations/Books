@@ -100,7 +100,7 @@ Slowly, and in this order. Skip any step that doesn't fit.
 2. **Talk with your parent alone.** Ask before you tell. Start with how your parent is doing.
 3. **Talk with your sibling, if it's safe to.** Ask about the money as a question, once, without an audience. [Talking to your sibling](ch:talking-to-your-sibling) has the words.
 4. **Ask your parent about the bank's protections.** A trusted contact or account alerts can help without taking anything away from your parent. [Protections to set up now](ch:protections-to-set-up-now) lists the options.
-5. **Report it if money keeps going.** To report to Adult Protective Services, use the national directory at napsa-now.org to find the office for the state where your parent lives.
+5. **Report it if money keeps going.** [Adult Protective Services](ch:adult-protective-services) shows how to reach the office that covers your parent's county and what to have ready.
 
 If the relative holds a power of attorney, [When the power of attorney is abused](ch:when-the-power-of-attorney-is-abused) covers what an agent owes your parent.
 
@@ -129,8 +129,8 @@ If you're the one who holds the checkbook, the passwords or the spare key, [Am I
 ## Cover the page and answer first
 
 ::: sort
-- In bank reports to FinCEN, who was most often named in thefts by a trusted person? || Adult children, in nearly 40 percent.
 - Why do APS cases and fraud reports point to different people? || They count different things. APS sees cases someone reported to it, and fraud reports come from people who told an agency about a fraud.
+- In bank reports to FinCEN, who was most often named in thefts by a trusted person? || Adult children, in nearly 40 percent.
 - In APS exploitation cases in 2023, what share of the people found responsible were relatives? || 48.3 percent, with adult children the largest single group at 21.7 percent.
 - What did some exploiters in the 2011 federal study tell themselves? || That they would inherit the money anyway, or had earned it by helping.
 :::
@@ -154,7 +154,6 @@ Money taken by someone close usually follows a quieter change first: fewer peopl
 - Financial Crimes Enforcement Network, *FinCEN Issues Analysis on Elder Financial Exploitation* (2024). US Treasury. https://www.fincen.gov/news/news-releases/fincen-issues-analysis-elder-financial-exploitation
 - Shelly L. Jackson and Thomas L. Hafemeister, *Financial Abuse of Elderly People vs. Other Forms of Elder Abuse* (2011). National Institute of Justice, NCJ 233613. https://www.ojp.gov/pdffiles1/nij/grants/233613.pdf
 - National Center on Elder Abuse, *Risk Factors and Protective Factors*. Administration for Community Living. https://ncea.acl.gov/riskfactorsandprotectivefactors
-- National Adult Protective Services Association, *Get Help in Your Area*. https://www.napsa-now.org/help-in-your-area/
 
 === isolation-is-the-setup
 title: Isolation is the setup
@@ -263,15 +262,15 @@ They pick a time for a video call on Sundays. Tomás sets up the tablet.
 
 It can be. California, for example, names isolation in its elder abuse law. [The isolating child](ch:the-isolating-child) explains what that law covers. Other states use different words, and some none at all, so check [Where to check the rules in your parent's state](ch:where-to-check).
 
-Isolation with money going out is a reason to call APS. To report to Adult Protective Services, use the national directory at napsa-now.org to find the office for the state where your parent lives. What happens next is covered in [Adult Protective Services](ch:adult-protective-services).
+Isolation with money going out is a reason to call APS. [Adult Protective Services](ch:adult-protective-services) covers how to find your parent's local office and what happens after you call.
 
 ## Cover the page and answer first
 
 ::: sort
-- Can a worried family member isolate a parent? || Yes. Changing numbers, taking phones or blocking visitors without the parent deciding is isolation too.
+- Why does isolation usually come before the money? || The people around a parent are the ones who would notice. FinCEN warns banks that exploited people often have limited, irregular contact with others.
 - What does the Postal Service send when someone files a change of address online? || A Move Validation letter, to the old address.
 - What is the test for whether a quiet life is isolation? || Who decides. Your parent choosing a quieter life is different from someone narrowing it for them.
-- Why does isolation usually come before the money? || The people around a parent are the ones who would notice. FinCEN warns banks that exploited people often have limited, irregular contact with others.
+- Can a worried family member isolate a parent? || Yes. Changing numbers, taking phones or blocking visitors without the parent deciding is isolation too.
 :::
 
 ::: try Go around the gate
@@ -285,7 +284,6 @@ The person doing the narrowing is often someone new who arrived fast. [The new f
 - Financial Crimes Enforcement Network, *Advisory on Elder Financial Exploitation*, FIN-2022-A002 (2022). US Treasury. https://fincen.gov/sites/default/files/advisory/2022-06-15/FinCEN%20Advisory%20Elder%20Financial%20Exploitation%20FINAL%20508.pdf
 - National Center on Elder Abuse, *Risk Factors and Protective Factors*. Administration for Community Living. https://ncea.acl.gov/riskfactorsandprotectivefactors
 - US Postal Service, *Standard Forward Mail and Change of Address*. USPS. https://www.usps.com/manage/forward.htm
-- National Adult Protective Services Association, *Get Help in Your Area*. https://www.napsa-now.org/help-in-your-area/
 
 === the-new-friend
 title: The new friend
@@ -377,7 +375,7 @@ If she gets defensive, back off and come back to it another day. You're aiming t
 
 When the markers stack up and money is moving, start [the record](ch:documentation): dates, amounts, who said what. Ask your parent whether they'd like a trusted contact on their accounts. [Protections to set up now](ch:protections-to-set-up-now) explains what that is.
 
-When the friend is cutting your parent off and money is leaving, APS can look into it. To report to Adult Protective Services, use the national directory at napsa-now.org to find the office for the state where your parent lives. Bring your record to the call.
+When the friend is cutting your parent off and money is leaving, call Adult Protective Services where your parent lives. Bring your record to the call; [Adult Protective Services](ch:adult-protective-services) explains how to reach the right office.
 
 ## Cover the page and answer first
 
@@ -402,7 +400,6 @@ Sometimes the person managing access isn't new at all. [The isolating child](ch:
 
 - Financial Crimes Enforcement Network, *Advisory on Elder Financial Exploitation*, FIN-2022-A002 (2022). US Treasury. https://fincen.gov/sites/default/files/advisory/2022-06-15/FinCEN%20Advisory%20Elder%20Financial%20Exploitation%20FINAL%20508.pdf
 - Laura L. Carstensen, *Socioemotional Selectivity Theory: The Role of Perceived Endings in Human Motivation* (2021). The Gerontologist 61(8). https://pmc.ncbi.nlm.nih.gov/articles/PMC8599276
-- National Adult Protective Services Association, *Get Help in Your Area*. https://www.napsa-now.org/help-in-your-area/
 
 === the-isolating-child
 title: The isolating child
@@ -628,13 +625,13 @@ A lawyer your parent hires works for your parent, even if you drive them there. 
 
 Start [the record](ch:documentation), quietly: dates, accounts, papers, who was in the room. Keep visiting and keep being kind to the partner. If papers changed fast and the partner arranged them, read [Undue influence](ch:undue-influence) and [The paperwork that appeared](ch:the-paperwork-that-appeared).
 
-If money is being taken and your parent seems unable to see it or stop it, APS is the agency to call. To report to Adult Protective Services, use the national directory at napsa-now.org to find the office for the state where your parent lives. Have your record in front of you when you call.
+If money is being taken and your parent seems unable to see it or stop it, APS is the agency to call, with your record in front of you. [Adult Protective Services](ch:adult-protective-services) walks through the call.
 
 ## Cover the page and answer first
 
 ::: sort
-- Does remarriage after 60 end survivors benefits? || No. Social Security says remarrying after 60 (50 with a disability) won't affect eligibility for survivors benefits.
 - Is an age gap a warning sign on its own? || No. Speed of money, secrecy, pressure and growing isolation are the markers.
+- Does remarriage after 60 end survivors benefits? || No. Social Security says remarrying after 60 (50 with a disability) won't affect eligibility for survivors benefits.
 - What can happen to a 401(k) after a new marriage? || Under federal rules, many employer plans pay a surviving spouse unless that spouse consents to someone else.
 - How should you raise money questions? || With the couple, about the plan, leaving the partner's motives out of it.
 :::
@@ -755,9 +752,9 @@ If she says it's fine, believe her for today and keep the door open. Leaving, or
 ## Cover the page and answer first
 
 ::: sort
-- What does the National Institute on Aging advise if a parent with dementia becomes aggressive? || Stay at a safe distance until it stops, put away keys and anything dangerous, tell the doctor, and call 911 in an emergency, explaining the dementia.
-- Can partner abuse in later life be lifelong? || Yes. The National Clearinghouse on Abuse in Later Life says it may run through the whole marriage or begin as the couple ages.
 - Where can your parent check their credit report for free? || AnnualCreditReport.com, once a week from each bureau.
+- Can partner abuse in later life be lifelong? || Yes. The National Clearinghouse on Abuse in Later Life says it may run through the whole marriage or begin as the couple ages.
+- What does the National Institute on Aging advise if a parent with dementia becomes aggressive? || Stay at a safe distance until it stops, put away keys and anything dangerous, tell the doctor, and call 911 in an emergency, explaining the dementia.
 - Does the National Domestic Violence Hotline help family members? || Yes. Its advocates help family and friends find ways to support someone.
 :::
 

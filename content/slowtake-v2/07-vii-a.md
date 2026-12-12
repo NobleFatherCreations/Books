@@ -128,8 +128,8 @@ Yesenia laughs, and asks her to send one.
 ## Cover the page and answer first
 
 ::: sort
-- What does OARS stand for? || Open questions, affirmations, reflections and summaries.
 - If your parent shows you that you were wrong, what question should follow the apology? || "Next time something looks odd to me, how would you like me to ask?"
+- What does OARS stand for? || Open questions, affirmations, reflections and summaries.
 - What is the righting reflex? || The pull to jump in and steer someone toward a change. It tends to make people dig in.
 - What are the three steps of elicit, provide, elicit? || Ask permission, share one thing, then ask what your parent makes of it.
 :::
@@ -168,7 +168,7 @@ short: When siblings disagree about an elderly parent's money, they usually hold
 ::: scene
 *A made-up family. Close enough to help.*
 
-Ike Mahoney, 81, and his wife, Pauline, live ten minutes from their daughter Brenda in Terre Haute. Their son, Kyle, lives in Phoenix and watches their accounts online, with their permission.
+Ike Mahoney, 81, and his wife, Pauline, live ten minutes from their daughter Brenda in Terre Haute. Their son, Kyle, lives in Albuquerque and watches their accounts online, with their permission.
 
 In March Kyle sees four checks to Brenda in six weeks, $2,600 in all. He calls his sister. "What's going on with Mom and Dad's money?"
 
@@ -214,7 +214,7 @@ Don't argue about the label. Move the talk back to one decision and the facts.
 
 > "Maybe I am. I'd be glad to be wrong. Can we look at the last three statements together and see if anything still worries either of us?"
 
-If the answer is still no, ask once whether your parent would be willing to talk to someone outside the family. [A second opinion that isn't the family's](ch:a-second-opinion-that-isnt-the-familys) explains who that could be.
+If the answer is still no, ask once whether your parent would be willing to talk to someone outside the family. A doctor, a care manager or a faith leader might fit; [outside opinions](ch:a-second-opinion-that-isnt-the-familys) covers each.
 
 ## I'm the one doing the caregiving, and my brother is accusing me. What do I do?
 
@@ -222,7 +222,7 @@ Make the work visible before anyone asks. Keep receipts. Keep a simple log of wh
 
 If you're being paid, or paying yourself back, put it in writing with your parent's agreement. [Paying a family caregiver](ch:paying-a-family-caregiver) shows how families do it openly.
 
-Holding the checkbook, the passwords or the house key is power over your parent's life, however tired you are. [Am I the one benefiting?](ch:am-i-the-one-benefiting) is a private check to run on yourself, long before a sibling runs it for you.
+Paying the bills is power over your parent's life, however tired you are. If that's you, read [Am I the one benefiting?](ch:am-i-the-one-benefiting) alone before the family meeting, so you walk in knowing what your own records show.
 
 Already reported? [If you're the one being investigated](ch:if-youre-the-one-being-investigated) covers what comes next.
 
@@ -284,7 +284,7 @@ A mediator helps you talk. It doesn't decide your parent's affairs, and your par
 
 A talk may not settle it, and it can warn the person to cover their tracks. Keep the record, quietly. Talk with your parent alone. Ask an outside professional to look.
 
-If money keeps going, report it. To report to Adult Protective Services, use the national directory at napsa-now.org to find the office for the state where your parent lives.
+If money keeps going, report it, even if it's your sibling. [Adult Protective Services](ch:adult-protective-services) covers what a report starts and what it doesn't.
 
 [Family, which is much of it](ch:family-which-is-most-of-it) covers the warning signs and the order of steps. If your sibling holds a power of attorney, [When the power of attorney is abused](ch:when-the-power-of-attorney-is-abused) explains what an agent owes your parent.
 
@@ -388,7 +388,11 @@ The simplest lawful route is to ask. "Mom, do you mind if I record this call wit
 
 In a nursing home or assisted living, check the state's rules first. Some states have laws on cameras in residents' rooms.
 
-Illinois is one example. Under its Authorized Electronic Monitoring in Long-Term Care Facilities Act, the resident, or a guardian of the person with full authority, consents in writing on a state form. A roommate also has to consent in writing.
+Illinois is one example. Under its Authorized Electronic Monitoring in Long-Term Care Facilities Act, as of December 2026, the resident, or a guardian of the person with full authority, consents in writing on a state form. A roommate also has to consent in writing.
+
+In Illinois, if a doctor finds the resident can't understand the monitoring and the resident hasn't objected, someone on the act's list, such as a health care agent or a family member, can consent instead.
+
+An Illinois amendment that takes effect January 1, 2027, adds a step. Anyone other than a full guardian who signs for an adult resident must first ask the resident, with a staff member there, whether they want the camera.
 
 In your parent's own home, the home and the decision are theirs. Ask first. A hidden camera in an adult's home, put there by a worried child, is a step toward [Infantilization](/playbook/infantilization) at best, and it may break the law.
 
@@ -469,6 +473,7 @@ Notes help most when someone outside the family reads them: [A second opinion th
 - California Legislature, *Penal Code section 632*. Public.Law. https://california.public.law/codes/ca_penal_code_section_632
 - Reporters Committee for Freedom of the Press, *Reporter's Recording Guide*. https://reporterscommittee.org/reporters-recording-guide
 - Illinois General Assembly, *Authorized Electronic Monitoring in Long-Term Care Facilities Act*, 210 ILCS 32/15. ILGA.gov. https://ilga.gov/legislation/ilcs/documents/021000320K15.htm
+- Illinois General Assembly, *Public Act 104-0494* (HB4517; effective January 1, 2027), amending 210 ILCS 32. ILGA.gov. https://ilga.gov/Legislation/PublicActs/View/104-0494
 - US Code, Title 18, section 2701, *Unlawful access to stored communications*. Cornell Legal Information Institute. https://www.law.cornell.edu/uscode/text/18/2701
 
 === a-second-opinion-that-isnt-the-familys
@@ -525,7 +530,7 @@ State APS programs investigate reports that an adult is being mistreated, plan a
 
 In 2024 the federal Administration for Community Living issued the first federal rules for APS. They call self-determination "foundational", prefer the least restrictive option, and say workers should tell people their rights, which may include the right to refuse to speak to APS.
 
-So APS is an outside view, and your parent keeps a say in it. To report to Adult Protective Services, use the national directory at napsa-now.org to find the office for the state where your parent lives.
+So APS is an outside view, and your parent keeps a say in it. How to reach it is in [Adult Protective Services](ch:adult-protective-services).
 
 The Eldercare Locator connects you to local services for older adults, including Adult Protective Services: call 1-800-677-1116.
 

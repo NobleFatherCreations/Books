@@ -274,8 +274,8 @@ What to skip: checking their phone, asking "Is it him again?" every visit, or qu
 ## Cover the page and answer first
 
 ::: sort
-- What did Whitty and Buchanan call the two losses romance-scam victims described? || A "double hit": the money and the relationship.
 - Should a parent who reports an odd call lose the checkbook for it? || No. Agree out loud that reporting a call never costs them anything.
+- What did Whitty and Buchanan call the two losses romance-scam victims described? || A "double hit": the money and the relationship.
 - Who named disenfranchised grief, and when? || Kenneth Doka, in 1989.
 - What does the Decoder call a scammer's apologetic return? || Hoovering / Relief Bait.
 :::
@@ -395,7 +395,7 @@ If you're the one being asked:
 
 Booker Embry, a retired mail carrier, dies in February in Bowling Green, Kentucky, at 88. His daughter, Renita, lived ten minutes away and held his power of attorney for four years.
 
-After the funeral lunch, her brother, Lamont, flies home to Atlanta. That night he texts: "Where did Daddy's money go? There was $61,000 more in 2022."
+After the funeral lunch, her brother, Lamont, flies home to Cincinnati. That night he texts: "Where did Daddy's money go? There was $61,000 more in 2022."
 
 Renita doesn't answer that night.
 

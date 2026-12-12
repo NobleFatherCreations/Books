@@ -112,8 +112,8 @@ In the background, Renata asks who's on the phone, and whether Siobhan knows a g
 ## Cover the page and answer first
 
 ::: sort
-- Does a trusted contact on a bank account get to see the balance? || No. The 2024 federal statement says not unless the account holder separately allows it.
 - Name two ways your parent can let you see their account. || Going over statements together, alerts, view-only access, a trusted contact or a power of attorney.
+- Does a trusted contact on a bank account get to see the balance? || No. The 2024 federal statement says not unless the account holder separately allows it.
 - What does the Decoder call constant demands for access to someone's phone and accounts? || Monitoring & Surveillance.
 - What should you do with an odd line on a statement? || Ask your parent about it, calmly, and write down the answer and the date.
 :::
@@ -157,7 +157,7 @@ Work from the money that can leave fastest to the doors that open slowest. Your 
 5. **The phone number,** with an account PIN and a lock against moving the number.
 6. **The tax return,** with an IRS Identity Protection PIN.
 7. **Any power of attorney.** Check who holds it and whether it's being used within its terms. [Power of attorney](ch:power-of-attorney) explains what an agent may do.
-8. **A second opinion before any accusation.** [A second opinion that isn't the family's](ch:a-second-opinion-that-isnt-the-familys) lists who can give one.
+8. **A second opinion before any accusation.** [Getting a view from outside the family](ch:a-second-opinion-that-isnt-the-familys) lists who can give one.
 
 ## Why that order?
 

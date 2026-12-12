@@ -24,9 +24,9 @@ For three weeks, Gina called about the Red Sox and nothing else.
 
 In October Marisa needed $6,000 for "release taxes". Sal mentioned it, almost in passing, on a Sunday call.
 
-This time Gina didn't argue. "Would you do one thing before you send it? Ask Frank at the credit union what he thinks. You've known him thirty years."
+This time Gina didn't argue. "Would you do one thing before you send it? Ask Gil at the credit union what he thinks. You've known him thirty years."
 
-Sal grumbled. On Monday he went in. Frank had seen the same kind of letter four times that year, and said so.
+Sal grumbled. On Monday he went in. Gil had seen the same kind of letter four times that year, and said so.
 
 Sal didn't send the $6,000. He also didn't stop writing to Marisa. He told Gina he'd think about it for two weeks.
 :::
@@ -57,7 +57,7 @@ Change one thing, not everything. A repeat of the same talk, louder, tends to ge
 | How much you ask | "Stop talking to him." | "Would you check one thing first?" |
 | What you bring | Printouts and a verdict | Your [record](ch:documentation): dates and what you saw. |
 
-The smallest asks work best. One call back on a number your parent looks up, which is part of [the pause rule](ch:the-stranger-with-a-script). Two weeks with no payments. One outside person your parent picks. [A second opinion that isn't the family's](ch:a-second-opinion-that-isnt-the-familys) lists who that could be.
+The smallest asks work best. One call back on a number your parent looks up, which is part of [the pause rule](ch:the-stranger-with-a-script). Two weeks with no payments. One outside person your parent picks. [A view from outside the family](ch:a-second-opinion-that-isnt-the-familys) lists who that could be.
 
 Some parents would rather talk to a stranger who knows these scripts than to their own child. AARP's helpline offers to guide families when a loved one has been targeted.
 
@@ -115,9 +115,9 @@ If you think your parent can't follow the facts anymore, or the danger is seriou
 ## Cover the page and answer first
 
 ::: sort
-- What is a Decoder name for a scammer's warm pull back after a pause? || Hoovering / Relief Bait.
-- What should you change for a second try? || One thing: who says it, when, where, how much you ask, or what you bring.
 - Is a no after the first talk unusual? || No. It's the usual first result, and the talk still told your parent you noticed.
+- What should you change for a second try? || One thing: who says it, when, where, how much you ask, or what you bring.
+- What is a Decoder name for a scammer's warm pull back after a pause? || Hoovering / Relief Bait.
 - How do you raise it again without nagging? || Ask your parent how often you may bring it up, and keep calling about other things too.
 :::
 
@@ -329,7 +329,7 @@ Start at the top. Move down only when the step above can't meet the danger.
 1. **If someone is in danger right now, call 911.** A crime in progress, a threat, someone at the door for cash. [When police are the right call](ch:when-police-are-the-right-call) covers the rest.
 2. **Tell your parent what worries you and what you plan to do.** Even when they object, they hear it from you first.
 3. **Use what your parent already chose.** A power of attorney, a trusted contact, a doctor or lawyer they picked. Those choices carry their voice.
-4. **Ask for an assessment.** Ask your parent to see their doctor, and send the doctor your dated record. [A second opinion that isn't the family's](ch:a-second-opinion-that-isnt-the-familys) lists who else can look.
+4. **Ask for an assessment.** Ask your parent to see their doctor, and send the doctor your dated record. [Outside opinions](ch:a-second-opinion-that-isnt-the-familys) lists who else can look, from geriatricians to APS.
 5. **Tell the bank what you've seen.** The bank may not discuss the account with you, but it can listen and watch. [Banks and brokers: what they can stop](ch:banks) explains what it can do.
 6. **Report to Adult Protective Services.** To report to Adult Protective Services, use the national directory at napsa-now.org to find the office for the state where your parent lives.
 7. **Look at options short of a court.** [Less restrictive alternatives](ch:less-restrictive-alternatives) sets them out.
@@ -353,7 +353,7 @@ The agent must act in good faith, act loyally for the principal's benefit, and k
 
 So an agent follows what your parent would want, as far as you know it. Holding the power of attorney gives you a job to do for them, on their terms. [Power of attorney](ch:power-of-attorney) explains the document, and [When the power of attorney is abused](ch:when-the-power-of-attorney-is-abused) covers what goes wrong.
 
-Once acting puts your name on your parent's accounts, papers or passwords, take the private check in [Am I the one benefiting?](ch:am-i-the-one-benefiting) first.
+Once acting puts your name on your parent's accounts, papers or passwords, work through [Am I the one benefiting?](ch:am-i-the-one-benefiting) first, so the new access starts with clean records.
 
 ## Is guardianship the answer?
 
