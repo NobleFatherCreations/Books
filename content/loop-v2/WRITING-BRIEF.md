@@ -50,6 +50,18 @@ Planning note (10 Dec): this brief and the outline were written without web acce
 | "the Codex" | *The Sacred Divide* (owner's rule) |
 | "*Sovereign*" | *The Sovereign Divine Feminine*; no `/feminine/` links unless the owner says so |
 
+## 2b. Notes from the pilot (01-i, accepted 12 Dec 2026)
+
+The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decides` and `what-it-optimises-for` before writing. What it settled for every later file:
+- **Definition homes now written** (link, never redefine): recommendation system and ranking function (how-a-feed-decides); proxy, Goodhart's law (Goodhart 1975, Strathern's 1997 wording) and the money question (what-it-optimises-for); enshittification (Doctorow 2022, in the-eight-stages-ported); specification gaming and A/B testing (nobody-designed-this).
+- **Stat homes taken** (state once there, elsewhere link): Instagram feed's ~700 candidates and ~500 scored, YouTube's 70% drop on borderline videos, Section 230 and *Anderson v. TikTok* / *M.P. v. Meta* (how-a-feed-decides); Allcott, Gentzkow and Song's self-control experiment (you-are-reading-this-on-it); Kohavi's experiment counts and the Bing headline test, the Haugen documents and Meta's reply (nobody-designed-this); Youyou-Kosinski-Stillwell likes and Matz 2017 (the-asymmetry); YouTube's 2012 watch-time switch, Bursztyn et al. 2025 product market trap, Meta's Q3 2026 ad revenue (what-it-optimises-for). Facts and URLs are in FACTS-TO-CHECK.md under 01-i.
+- **Names and places taken:** Terrence (58, trucker, near Amarillo), Renata (29, product analyst, Columbus), Gloria (67, retired mail carrier, Dayton), Keisha (36, pharmacy tech, Baltimore), Tomás (31, yarn seller, Albuquerque). Pick other names, towns and jobs.
+- **Settings are described as the companies' own descriptions, dated, with the cost of each control** ("A reset throws out the good recommendations along with the bad"). Where a menu path couldn't be checked, the pilot says what to search for in the app's help pages; do the same.
+- **The recall heading** "Cover the page and answer first" is allowed to repeat (added to repeat_ok).
+- **"Nobody designed this" callbacks:** the pilot uses 2 of the book's 8. The v4 lines in 02-ii-b, 11-xi and 12-back are to be rewritten; keep the total at 8 or fewer.
+- **The Fractal's scope is "thirty systems"** (not v4's "twenty-nine").
+- **Not yet verified anywhere** (try again if your chapter needs it, or leave out): Pew's "almost constantly" online share; phone notification menu paths; Meta's off-Facebook activity path; v4's "day-seven retention" and "hundreds of times a day" claims.
+
 ## 3. How every chapter is built (the psychology, made visible)
 
 The shape for each chapter is set in the outline (scenario, question, myth, tool); no two chapters in a row open the same way. Each chapter contains:

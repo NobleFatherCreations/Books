@@ -210,8 +210,15 @@
    "title": "You are reading this on it",
    "minutes": 7,
    "keyword": "why can't I stop checking my phone",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can't stop checking phone",
+    "why do I keep checking my phone",
+    "phone checking habit"
+   ],
+   "decoder": [
+    "time-theft",
+    "interruption-patterns"
+   ],
    "heavy": false
   },
   {
@@ -221,8 +228,15 @@
    "title": "Nobody designed this",
    "minutes": 10,
    "keyword": "are apps designed to be addictive",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "are social media apps designed to be addictive",
+    "A/B testing on users",
+    "did Facebook know Instagram was harmful"
+   ],
+   "decoder": [
+    "black-box-decisions",
+    "metric-mission-substitution"
+   ],
    "heavy": false
   },
   {
@@ -232,8 +246,15 @@
    "title": "How a feed decides",
    "minutes": 6,
    "keyword": "how does the algorithm work",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how does the TikTok algorithm work",
+    "how does the Instagram algorithm work",
+    "how to reset Instagram recommendations"
+   ],
+   "decoder": [
+    "algorithmic-manipulation",
+    "predictive-tracking"
+   ],
    "heavy": false,
    "new": true
   },
@@ -244,8 +265,14 @@
    "title": "The asymmetry",
    "minutes": 8,
    "keyword": "algorithm knows me better than I know myself",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how much does the algorithm know about me",
+    "Facebook likes predict personality"
+   ],
+   "decoder": [
+    "algorithmic-targeting-of-vulnerable-populations",
+    "data-harvesting"
+   ],
    "heavy": false
   },
   {
@@ -255,8 +282,15 @@
    "title": "What it optimizes for",
    "minutes": 9,
    "keyword": "why social media keeps you scrolling",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "Goodhart's law",
+    "why is social media free",
+    "engagement metrics social media"
+   ],
+   "decoder": [
+    "impossible-metrics",
+    "metric-masking"
+   ],
    "heavy": false
   },
   {
@@ -266,8 +300,15 @@
    "title": "The eight stages, ported",
    "minutes": 9,
    "keyword": "why apps get worse over time",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "enshittification",
+    "why apps get worse",
+    "Cory Doctorow enshittification"
+   ],
+   "decoder": [
+    "love-bombing",
+    "idealize-devalue-discard-cycle"
+   ],
    "heavy": false
   },
   {
