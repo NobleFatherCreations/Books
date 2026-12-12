@@ -399,3 +399,15 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Tap-to-call: check 844-878-2274, 1-800-MY-RESET and 678-678 become tel: links once a browser can run.
 - [ ] Re-render og.png properly once make_og can run (it was repainted by hand from 47 to 74).
 - [ ] Public Sans Italic ships as a 108 KB TTF (no woff2 converter here); the one-page book has 3 duplicate ids (engine).
+
+## Design stage for the four v5 remakes (12 Dec 2026, not deployed)
+Record: each content/<slug>-v2/DESIGN-PASS.md and docs/DESIGN-STAGE-AUDIT-2026-12-12.md (its "needs a browser" lists are the checklist).
+- [ ] Browser checks on all four builds before any deploy (no Chromium here): 320/375/1440 px, light and dark, index, a chapter, contents, search, the safety page and all.html; reduced motion, forced colours, axe, console; Leave with scripts off; search with scripts off; Print this sheet in Chrome, Safari and Firefox; Copy with VoiceOver and TalkBack; page changes in Safari 16 and Firefox (no wait, flash or fade).
+- [ ] At Will: sheets typing, Copy and Clear/Undo on iOS and Android; dock and focus at 320 and 375 px.
+- [ ] The Silence: the whole-rest mark, Discreet mode, sheet labels in browsers without :has().
+- [ ] The Slow Take: the new paper beside The Loop's on a real screen; "Numbers on this page" on outside-the-us; 200% zoom on a tablet. Shared tel-link code turns "911" into a call link even in "the federal 911 office" (if-its-happening-right-now, when-police-are-the-right-call).
+- [ ] The Loop: step-through sticky bar above the dock and its announcements; the stop mark (panel, ring, focus after Remove); the specimen tray across iOS, Android and Windows fonts; safety tiles on a real phone; print-one cleans up only on afterprint (check iOS). Consider "doors" into where-are-you-right-now on the index.
+- [ ] Owner's calls (each made by me under the delegation, open to overturn): cover art moved to a small picture under Updates in all four; weather.gov as Leave's scripts-off target; The Silence keeps "Copy a reply"; one chapter count (every chapter page).
+- [ ] Polish once screenshots exist: spacing values off the 4/8 scale (33 to 60 per book), tabular figures in tables, dark Silence and dark Loop backgrounds only ΔE 2.8 apart.
+- [ ] The live Long After's index search box still puts typed words in the address (SEARCH_PRIVATE fixes it; turn it on when Long After is next rebuilt).
+

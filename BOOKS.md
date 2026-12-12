@@ -39,6 +39,8 @@ manipulation, engagement-mechanic design, ad auctions, dark patterns.
 sticky nav bar, own THE HOUSE tab (was the source of the original leak,
 fix ready in `library/loop/index.html`).
 
+**v5 design (12 Dec 2026, built to library/_undeployed/loop-v5, not deployed): "Under glass".** v4 palette, Fraunces and Public Sans; step-through demos of the machine, a stop mark the reader places, decoders as specimens; no progress bar, no position counter, no scroll reveal, nothing stored. Record: content/loop-v2/DESIGN-PASS.md, decision log LO18.
+
 **Explicit stance (its own text):** *"this book has no streaks, no
 progress bar, no completion percentage, no badge... no stored reading
 position."* This is the book's argument, not an oversight.
@@ -397,6 +399,8 @@ it clean.**
 is subtraction — no italic hero, no cards, a plain ruled list, tighter
 measure. Its brief asks for *less* literary, on purpose. Cool blue-grey.
 
+**v5 design (12 Dec 2026, built to library/_undeployed/silence-v5, not deployed): "Low voice".** Quiet slate, Source Serif 4, no capitals, the whole-rest as its one mark; situation doors, private sheet printing; no fill-in fields and no share button, so nothing the reader does can be found later. Record: content/silence-v2/DESIGN-PASS.md, decision log SI16.
+
 ## atwill — At Will **[confirmed, worked on directly]**
 
 *"The coercive workplace."* 47 chapters, 7 movements, ~9.5k words. Runs
@@ -412,6 +416,8 @@ car park before a shift."
 **Design:** Spectral. A working file: a rule under the masthead like a form
 header, movement titles underscored in full ink, chapters as filed rows.
 Orderly rather than cold. Navy/brass.
+
+**v5 design (12 Dec 2026, built to library/_undeployed/atwill-v5, not deployed): "Your copy".** Office paper and navy-black ink, a memo head on every chapter ("Re:" line), carbon-blue sheets for what the reader takes away; Spectral and IBM Plex Mono. Copy on scripts, fill-in sheets that save nothing. Record: content/atwill-v2/DESIGN-PASS.md, decision log A15.
 
 ## repair — The Repair **[confirmed, worked on directly]**
 
@@ -459,6 +465,8 @@ adult child scanning on a phone for what to do next is doing
 reference-manual reading, not linear reading. Chapters hang off a
 continuous vertical thread, because a record built entry by entry over
 months is what the book is asking for. Warm cream/olive/brass.
+
+**v5 design (12 Dec 2026, built to library/_undeployed/slowtake-v5, not deployed): "Safety paper".** Tinted cheque paper with a faint engraved band, Hanken Grotesk, brass thread, larger text on tablets; every number tap-to-call, "Numbers on this page" lists, situation links. Record: content/slowtake-v2/DESIGN-PASS.md, decision log ST15.
 
 ---
 
