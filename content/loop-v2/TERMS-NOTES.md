@@ -108,3 +108,17 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Rejection mind-set | Tila M. Pronk and Jaap J. A. Denissen | 2020 | https://research-portal.uu.nl/en/publications/a-rejection-mind-set-choice-overload-in-online-dating/ | optimised-against-your-success |
 | Pig butchering | translated scam-world term; FinCEN explains it as "fattening a hog before slaughter"; no single coiner verified | 2023 (FinCEN alert) | https://www.fincen.gov/news/news-releases/fincen-issues-alert-prevalent-virtual-currency-investment-scam-commonly-known | optimised-against-your-success |
 | "Designed to be deleted" | Hinge's own slogan | n/a | https://apps.apple.com/app/hinge/id595287172 | optimised-against-your-success |
+
+## 05-v-a
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Manufactured consensus | general usage; defined in this book; no single coiner verified | n/a | n/a | manufactured-consensus (home) |
+| Astroturfing | popularized by Sen. Lloyd Bentsen; earlier use found from 1972 | 1985 | https://wordhistories.net/2021/05/03/astroturf/ | manufactured-consensus |
+| Coordinated inauthentic behavior | Facebook/Meta (explained by Nathaniel Gleicher) | 2018 | https://about.fb.com/news/2018/12/inside-feed-coordinated-inauthentic-behavior/ | manufactured-consensus |
+| Breakout Scale | Ben Nimmo, Brookings (as cited by OpenAI); year not verified | n/a | https://openai.com/index/disrupting-deceptive-uses-of-AI-by-covert-influence-operations/ | manufactured-consensus |
+| Filter bubble | Eli Pariser | 2011 (book; term from about 2010) | https://www.penguinrandomhouse.com/books/309214 | the-bubble-honestly (home) |
+| Echo chamber | general usage; no single coiner verified | n/a | n/a | the-bubble-honestly |
+| "Break glass" measures | Meta's own term for temporary 2020 election feed changes | 2020 | https://www.umass.edu/news/article/team-led-umass-amherst-debunks-research-showing-facebooks-news-feed-algorithm-curbs | the-bubble-honestly |
+| Overton window | Joseph P. Overton, Mackinac Center | mid-1990s | https://www.mackinac.org/OvertonWindow | the-pipeline |
+| The shape test | this book's own tool | n/a | n/a | the-pipeline (home) |

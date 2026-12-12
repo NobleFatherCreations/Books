@@ -78,6 +78,9 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - The Part IV 'Four products, one shape' compare table is in prediction-markets-and-sweepstakes-casinos; don't add a second.
 - Names taken by 04-iv-b: Delia (court stenographer, Sacramento), Sione (line cook, Salt Lake City), Corinne (respiratory therapist, divorced, Rapid City).
 - The interval test is defined in the-manufactured-want; BNPL facts (CFPB rule and its withdrawal, NY law) live in buy-now-pay-later; the Match/FTC settlement lives in optimised-against-your-success.
+- Names taken by 05-v-a: Gabriel (49, hardware store, Billings), Imani (30, court interpreter, Durham), Earl (66, retired dairy farmer near Eau Claire) and his sister in Chippewa Falls, Lorena (42, hotel housekeeping supervisor, El Paso) and son Mateo (16).
+- The shape test is defined in the-pipeline; the 2023 Meta-academic election studies and their critiques live in the-bubble-honestly and politics-honestly; the FBI's 2025 violent-online-networks warning lives in the-pipeline. Link them.
+- The v4 Part V compare table was dropped (Part IV has the book's table).
 
 ## 3. How every chapter is built (the psychology, made visible)
 

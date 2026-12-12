@@ -747,8 +747,16 @@
    "title": "Manufactured consensus",
    "minutes": 8,
    "keyword": "how to tell if an account is a bot",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to spot fake accounts",
+    "what is astroturfing",
+    "coordinated inauthentic behavior"
+   ],
+   "decoder": [
+    "computational-propaganda",
+    "astroturfing-sock-puppets",
+    "false-consensus-social-proof-pressure"
+   ],
    "heavy": false
   },
   {
@@ -758,8 +766,15 @@
    "title": "The bubble, honestly",
    "minutes": 9,
    "keyword": "are filter bubbles real",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "filter bubble vs echo chamber",
+    "does the Facebook algorithm polarize people",
+    "2020 Facebook election studies"
+   ],
+   "decoder": [
+    "echo-chamber-construction",
+    "confirmation-bias-exploitation"
+   ],
    "heavy": false
   },
   {
@@ -769,8 +784,14 @@
    "title": "Politics, honestly",
    "minutes": 10,
    "keyword": "does social media influence elections",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "do political ads change votes",
+    "Meta Ad Library political ads",
+    "did Russian trolls affect the 2016 election"
+   ],
+   "decoder": [
+    "agent-of-influence-operations"
+   ],
    "heavy": false
   },
   {
@@ -780,8 +801,16 @@
    "title": "The pipeline",
    "minutes": 10,
    "keyword": "how people get radicalized online",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "YouTube rabbit hole",
+    "signs of online radicalization",
+    "how to help someone radicalized online"
+   ],
+   "decoder": [
+    "normalization-overton-window-manipulation",
+    "identity-hooking",
+    "just-asking-questions"
+   ],
    "heavy": false
   },
   {

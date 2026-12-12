@@ -395,3 +395,63 @@ All checked 11-12 Dec 2026 on the URLs given.
 - Romance-scam losses on dating apps specifically (no official breakout found); FTC Consumer Sentinel 2025 romance figure: not used.
 - Whether the Match FTC order was entered by the court: not confirmed.
 - Amazon 1-Click history; impulse-buying prevalence figures: not used.
+
+## 05-v-a (Part V: manufactured-consensus, the-bubble-honestly, politics-honestly, the-pipeline)
+
+All checked 12 December 2026 unless marked.
+
+### manufactured-consensus
+- Pew 2018: about 1.2M tweets (Jul 27 to Sep 11, 2017) linking 2,315 popular sites; suspected bots posted an estimated 66% of links; top 500 suspected bots 22% of news-site links vs top 500 humans about 6%. https://www.pewresearch.org/internet/2018/04/09/bots-in-the-twittersphere/
+- NY AG, May 6, 2021: more than 22M FCC net neutrality comments; nearly 18M fake; more than 8.5M fake anti-net-neutrality comments in real people's names via broadband-industry-funded campaign; 9.3M fake pro-net-neutrality comments with fictitious identities, mostly from one 19-year-old student using automated software; three lead generators (Fluent, Opt-Intelligence, React2Media) agreed to pay more than $4.4M. https://ag.ny.gov/press-release/2021/attorney-general-james-issues-report-detailing-millions-fake-comments-revealing
+- Astroturf: Sen. Lloyd Bentsen, 1985 (Washington Post, Aug 7, 1985), "A fellow from Texas can tell the difference between grass roots and Astro Turf"; earlier use 1972. https://wordhistories.net/2021/05/03/astroturf/
+- Meta Q4 2024 Adversarial Threat Report (Feb 2025): CIB definition "coordinated efforts to manipulate public debate for a strategic goal", fake accounts central; reporting since 2017; networks from Benin, Ghana, China; likely AI-generated profile photos. https://transparency.meta.com/sr/Q4-2024-Adversarial-threat-report
+- Meta, Aug 29, 2023: Spamouflage "largest known cross-platform covert influence operation in the world", more than 50 apps, struggled for authentic engagement; Doppelganger spoofed news outlets and government sites, thousands of domains blocked. https://about.fb.com/news/2023/08/raising-online-defenses/
+- Axios: 7,704 Facebook accounts, 954 Pages, 15 Groups, 15 Instagram accounts. https://www.axios.com/2023/08/30/meta-largest-influence-network-china
+- NPR: Doppelganger tied to two Russian firms sanctioned by the EU; limited engagement. https://www.npr.org/2023/08/29/1196117574/meta-says-chinese-russian-influence-operations-are-among-the-biggest-its-taken-d
+- Gleicher, Dec 6, 2018: CIB explained (term in use by 2018). https://about.fb.com/news/2018/12/inside-feed-coordinated-inauthentic-behavior/
+- OpenAI, May 30, 2024: five covert ops (Russia, China, Iran, Israel); replies to own posts for "the appearance of engagement"; none above 2 on Brookings Breakout Scale (1 to 6). https://openai.com/index/disrupting-deceptive-uses-of-AI-by-covert-influence-operations/
+- Zurich/Reddit r/changemyview 2025: more than 1,000 AI comments; personas incl. trauma counselor and rape victim; Reddit "improper and highly unethical"; accounts banned; researchers chose not to publish. https://www.nbcnews.com/news/rcna203597
+- Instagram About This Account: date joined, country, username changes; via the profile menu. https://about.instagram.com/blog/announcements/instagram-verification-and-authentication-tool-updates
+- X About this account (tap Joined date): country/region, join date, username changes; rollout Nov 21, 2025. https://www.techcrunch.com/2025/11/21/x-begins-rolling-out-the-about-this-account-feature-to-users-profiles/
+
+### the-bubble-honestly
+- Pariser, *The Filter Bubble* (Penguin, 2011). https://www.penguinrandomhouse.com/books/309214
+- Nyhan et al., Nature 2023: median like-minded 50.4%, cross-cutting 14.7%, 20.6% of users over 75%; 23,377 users Sept 24 to Dec 23, 2020; like-minded 53.7% to 36.2%; cross-cutting 20.7% to 27.9%; no measurable effects on eight attitude measures. https://www.nature.com/articles/s41586-023-06297-w
+- Guess et al., Science 381:404-408 (reshares removed): less political news incl. untrustworthy, fewer clicks, lower news knowledge, no detectable change in polarization or attitudes. https://csmapnyu.org/research/academic-research/reshares-on-social-media-amplify-political-news-but-do-not-detectably-affect-beliefs-or-opinions
+- González-Bailón et al., Science 381(6656):392-398: 208M US users; segregation high and rising from potential to exposed to engaged; conservative-only corner with most fact-checked misinformation. https://collaborate.princeton.edu/en/publications/asymmetric-ideological-segregation-in-exposure-to-political-news-/
+- Clegg, Jul 27, 2023: academics "were not paid by Meta"; designed with Meta researchers; "little evidence that key features of Meta's platforms alone cause harmful 'affective' polarization". https://about.fb.com/news/2023/07/research-social-media-impact-elections/
+- Wagner: "independence by permission is not independent at all"; academics declined to become temporary Meta employees, no raw data access. https://www.timeshighereducation.com/node/727411
+- Bagchi, Grabowicz, Menczer et al., Science eLetter Sept 2024: 63 "break glass" changes, early Nov 2020 to March 2021; misinformation views cut at least 24%. https://www.umass.edu/news/article/team-led-umass-amherst-debunks-research-showing-facebooks-news-feed-algorithm-curbs
+- Thorp: no correction, readers made aware; authors stand by findings, more limited than perceived. https://osome.iu.edu/research/blog/science-eletter-social-media-algorithms-can-curb-misinformation-but-do-they
+- Bakshy et al. 2015: about 10M US users; ranking cut cross-cutting news about 1 point, own clicks about 4; more than 20% of partisan friends from other party. https://www.aaas.org/news/science-users-are-main-filters-political-content-facebook
+
+### politics-honestly
+- Huszár et al., PNAS 2022: control of nearly 2M accounts on chronological timeline; mainstream right amplified more in 6 of 7 countries; US right-leaning news; far ends not more. https://pmc.ncbi.nlm.nih.gov/articles/PMC8740571
+- Allcott et al., AER 2020: 4-week deactivation before 2018 midterms lowered news knowledge and polarization, raised subjective well-being. https://www.aeaweb.org/articles?id=10.1257/aer.20190658
+- Allcott et al., PNAS 2024: 19,857 Facebook, 15,585 Instagram users; about 6 weeks vs 1 week; polarization effects small, not significant. https://pmc.ncbi.nlm.nih.gov/articles/PMC11126999
+- Coppock, Hill, Vavreck, Sci Adv 2020: 59 experiments, 49 ads, about 34,000 people; vote choice 0.7 points, not significant. https://pmc.ncbi.nlm.nih.gov/articles/PMC7467695
+- Kalla & Broockman, APSR 2018: 49 field experiments; average effect about zero. https://ideas.repec.org/a/cup/apsrev/v112y2018i01p148-166_00.html
+- Eady et al., Nat Commun 2023: 1,496 panel; 1% saw 70% of exposures; mostly strong Republicans; no meaningful link to attitudes, polarization or voting. https://www.nature.com/articles/s41467-022-35576-9
+- Boxell et al., PNAS 2017: 1996 to 2016 growth largest among 65+. https://pmc.ncbi.nlm.nih.gov/articles/PMC5635884
+- Boxell et al., REStat 2024: 12 OECD countries, about 4 decades; US largest rise; 6 fell. https://ideas.repec.org/a/tpr/restat/v106y2024i2p557-565.html
+- Meta Ad Library: social issue, election and political ads kept 7 years; spend, reach, payer (as of December 2026). https://transparency.meta.com/en-us/researchtools/ad-library-tools
+- EU TTPA applied Oct 10, 2025: labels (sponsor, election, amount, targeting); explicit separate consent for targeting; no profiling on special-category data; third-country sponsors barred 3 months before elections. https://commission.europa.eu/news-and-media/news/new-eu-rules-political-advertising-come-effect-2025-10-10_en
+- Meta ended political, electoral and social issue ads in EU from early Oct 2025 ("significant operational challenges and legal uncertainties"). https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/
+- Google, Nov 14, 2024: will stop political ads in EU before Oct 2025. https://blog.google/around-the-globe/google-europe/political-advertising-in-eu/
+
+### the-pipeline
+- Horta Ribeiro et al., FAT* 2020: 330,925 videos, 349 channels, 72M+ comments; users migrate milder to extreme; Alt-right reachable via channel recs only. https://arxiv.org/abs/1908.08313v3
+- Haroon et al., PNAS 2023: 100,000 sock puppets, five leanings, Up next 20 deep; problematic-channel share 1.2% at step 1 to 2.5% at step 10; slant shifts small; very-right got most congenial. https://pmc.ncbi.nlm.nih.gov/articles/PMC10723127/
+- Hosseinmardi et al., PNAS 2021: Nielsen desktop panel 309,813, 2016 to 2019; far-right small share; about 36% after another YouTube video, about 55% from external, homepage or search. https://pmc.ncbi.nlm.nih.gov/articles/PMC8364190
+- Chen et al., Sci Adv 2023: 1,181 people, Jul 21 to Dec 31, 2020; 1.7% did 80% of alternative-channel time, 0.6% of extremist; hostile sexism; views mostly from subscribers, about half from external links. https://pmc.ncbi.nlm.nih.gov/articles/PMC10468121
+- Overton window: Joseph P. Overton, Mackinac Center, mid-1990s. https://www.mackinac.org/OvertonWindow
+- FBI PSA I-030625-PSA, Mar 6, 2025: violent online networks; victims typically 10 to 17, some 9; target depression, eating disorders, suicidal ideation; coerce images, self-harm, animal cruelty; dox and swat threats; warning signs; report to FBI and NCMEC. https://ic3.gov/PSA/2025/PSA250306
+- Safety lines (CyberTipline, 988) used verbatim from WRITING-BRIEF §5.
+
+### Left out or unverified (05-v-a)
+- Varol et al. bot-share estimates; Meta's cumulative CIB takedown count; Brookings Breakout Scale's year.
+- Pages vs Groups segregation detail (González-Bailón); Huszár control-group start year; Allcott 2020 sample size and payment.
+- Haroon's 37% figure (ambiguous in source); dropped.
+- Instagram's current menu path beyond the 2018 post; whether X shows "About this account" in every country as of December 2026 (described generically and dated).
+- Facebook "Why am I seeing this ad"; FEC US online disclaimer rules; primary Reddit moderator post; Wagner's job title.
+- Science.org and PNAS pages blocked fetches; PMC, publisher summaries and university pages used instead.
