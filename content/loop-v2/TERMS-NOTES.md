@@ -15,3 +15,15 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Recommendation system; ranking function | generic terms, defined here | n/a | n/a | how-a-feed-decides (home) |
 | Proxy | generic term, defined here | n/a | n/a | what-it-optimises-for (home) |
 | The money question | this book's own tool | n/a | n/a | what-it-optimises-for (home) |
+
+## 02-ii-a
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Intermittent reinforcement; variable-ratio schedule | Charles B. Ferster and B. F. Skinner (reinforcement-schedule work; credited for the schedules, not first use of the phrase) | 1957 | https://search.worldcat.org/oclc/4596140 ; https://txwes.pressbooks.pub/psychologyoflearningtxwes/chapter/06-3-reinforcement-schedules | variable-reward (home) |
+| Pull-to-refresh | Loren Brichter (Tweetie) | late 2000s (year not confirmed) | https://www.fastcompany.com/3023421/why-the-pull-to-refresh-gesture-must-die ; https://en.wikipedia.org/wiki/Pull-to-refresh | variable-reward |
+| Stopping cue | generic term, defined here; popular credit unverified (do not cite Wansink) | n/a | n/a | the-removal-of-stopping-cues (home) |
+| Infinite scroll | disputed: Hugh Williams, Nick Craswell, Julie Farago (MSN Search image search, 2005; patent filed 2006); Aza Raskin also widely credited | 2005-2006 | https://hughewilliams.com/2012/03/06/ideas-and-invention-and-the-story-of-bings-image-search/ ; https://en.wikipedia.org/wiki/Infinite_scrolling | the-removal-of-stopping-cues |
+| Doomscrolling | no single coiner; Merriam-Webster entry added September 2023 | 2020 (M-W first known use) | https://www.merriam-webster.com/dictionary/doomscrolling | the-removal-of-stopping-cues |
+| Prospect theory; loss aversion | Daniel Kahneman and Amos Tversky (the 1979 paper shows losses weigh more; "loss aversion" named later) | 1979 | https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk | manufactured-obligation |
+| Manufactured obligation | this book's own term | n/a | n/a | manufactured-obligation (home; LO5 rationale) |
+| Social proof | Robert Cialdini made it widely known, *Influence* | 1984 | https://news.wpcarey.asu.edu/20070103-gentle-science-persuasion-part-three-social-proof | the-numbers |

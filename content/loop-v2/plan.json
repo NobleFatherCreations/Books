@@ -318,8 +318,15 @@
    "title": "Variable reward",
    "minutes": 8,
    "keyword": "variable reward social media",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "why do i keep checking my phone",
+    "intermittent reinforcement social media",
+    "pull to refresh slot machine"
+   ],
+   "decoder": [
+    "gamified-compulsion",
+    "intermittent-reinforcement-push-pull"
+   ],
    "heavy": false
   },
   {
@@ -329,8 +336,15 @@
    "title": "The removal of stopping cues",
    "minutes": 8,
    "keyword": "how to stop doomscrolling",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to stop scrolling at night",
+    "infinite scroll",
+    "how to turn off autoplay on youtube"
+   ],
+   "decoder": [
+    "time-theft",
+    "cognitive-overload"
+   ],
    "heavy": false
   },
   {
@@ -340,8 +354,15 @@
    "title": "The interrupt",
    "minutes": 7,
    "keyword": "turn off phone notifications",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "should i turn off notifications",
+    "how to turn off notifications on android",
+    "phone in another room study"
+   ],
+   "decoder": [
+    "persistent-nagging",
+    "interruption-patterns"
+   ],
    "heavy": false
   },
   {
@@ -351,8 +372,16 @@
    "title": "Manufactured obligation",
    "minutes": 8,
    "keyword": "snapchat streaks",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "why are snapchat streaks addictive",
+    "how to restore a snapchat streak",
+    "streak anxiety"
+   ],
+   "decoder": [
+    "sunk-cost-exploitation",
+    "obligation-hooks",
+    "gamified-compulsion"
+   ],
    "heavy": false
   },
   {
@@ -362,8 +391,15 @@
    "title": "The numbers",
    "minutes": 8,
    "keyword": "why likes matter",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to hide likes on instagram",
+    "hide view counts instagram",
+    "buying followers illegal"
+   ],
+   "decoder": [
+    "false-consensus-social-proof-pressure",
+    "approval-addiction-cultivation"
+   ],
    "heavy": false
   },
   {

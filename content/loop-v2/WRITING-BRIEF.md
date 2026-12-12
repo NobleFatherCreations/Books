@@ -61,6 +61,10 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - **"Nobody designed this" callbacks:** the pilot uses 2 of the book's 8. The v4 lines in 02-ii-b, 11-xi and 12-back are to be rewritten; keep the total at 8 or fewer.
 - **The Fractal's scope is "thirty systems"** (not v4's "twenty-nine").
 - **Not yet verified anywhere** (try again if your chapter needs it, or leave out): Pew's "almost constantly" online share; phone notification menu paths; Meta's off-Facebook activity path; v4's "day-seven retention" and "hundreds of times a day" claims.
+- Names taken by 02-ii-a: Marisol (24, nursing assistant, Tucson), Owen (52, band director, Knoxville), Lakshmi (47, salon owner, Raleigh), Ray (50, HVAC installer, Spokane) and daughter Kayla, Hannah (34, science teacher, Boise).
+- Infinite scroll's credit is disputed (Raskin is often credited; Hugh Williams' Microsoft team built a version in 2005): variable-reward/the-removal-of-stopping-cues say so; don't credit one person elsewhere.
+- The book's own no-streaks stance lives in manufactured-obligation; the visit-counter statement lives in how-to-use-this-book.
+- Spelling-grep false positives: 'analysts' and the EU 'programme' in an official title are fine.
 
 ## 3. How every chapter is built (the psychology, made visible)
 

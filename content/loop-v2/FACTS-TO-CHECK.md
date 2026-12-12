@@ -52,3 +52,48 @@ Each writer appends the facts it used, with URLs, under a heading for its file.
 
 ### Left out (could not verify this session)
 - Pew "almost constantly" online share; iPhone/Android notification menu paths (generic wording used); Instagram testing new posts on small audiences; Meta off-Facebook activity path; Gonzalez v. Google detail; TikTok Refresh exact menu path; social media MDL status (left to is-it-addiction); v4 claims "day-seven retention predicts everything" and "hundreds of times a day" (unsourced, dropped).
+
+## 02-ii-a (Part II: variable-reward, the-removal-of-stopping-cues, the-interrupt, manufactured-obligation, the-numbers)
+
+Checked 12 Dec 2026 by fetching each page (web search was unavailable this session, so every fact below comes from a fetched primary or official page; nothing was written from memory).
+
+### variable-reward
+- Ferster and Skinner, *Schedules of Reinforcement* (Appleton-Century-Crofts, 1957). https://search.worldcat.org/oclc/4596140
+- Variable-ratio schedules: highest response rates and greatest resistance to extinction; slot machines pay on variable-ratio schedules (textbook citing Ferster and Skinner 1957). https://txwes.pressbooks.pub/psychologyoflearningtxwes/chapter/06-3-reinforcement-schedules
+- Loren Brichter, pull-to-refresh, Tweetie; 2013 quote "The whole idea of manually refreshing anything is kind of a stupid idea." (Austin Carr, Fast Company, Dec 20 2013). https://www.fastcompany.com/3023421/why-the-pull-to-refresh-gesture-must-die ; Tweetie credit: https://en.wikipedia.org/wiki/Pull-to-refresh
+
+### the-removal-of-stopping-cues
+- Merriam-Webster definition of doomscrolling; added September 2023. https://www.merriam-webster.com/dictionary/doomscrolling ; https://www.merriam-webster.com/wordplay/doomsurfing-doomscrolling-words-were-watching
+- Infinite scroll credit disputed: Hugh Williams says he, Nick Craswell and Julie Farago built it into MSN Search image search in 2005 (post of March 6 2012); Wikipedia notes Microsoft's Feb 2006 patent filing and Raskin's 2019 claim. https://hughewilliams.com/2012/03/06/ideas-and-invention-and-the-story-of-bings-image-search/ ; https://en.wikipedia.org/wiki/Infinite_scrolling
+- YouTube Autoplay switch on the player (bottom on computer, top on mobile) and in Settings; off by default for ages 13-17; Shorts autoscroll "on by default for most users over 18". https://support.google.com/youtube/answer/6327615?hl=en
+- YouTube "Remind me to take a break" (Android path: profile picture, Settings, General); on by default 13-17, off for 18+. https://support.google.com/youtube/answer/9012523?hl=en
+
+### the-interrupt
+- Mark, González and Harris, CHI 2005: 24 information workers; 57.1% of working-sphere segments interrupted; 77.2% resumed same day, after an average of 25 min 26 sec, with 2.26 other working spheres in between. https://www.ics.uci.edu/~gmark/CHI2005.pdf
+- Mark, Gudith and Klocke, CHI 2008: 48 participants; interrupted people finished faster with no quality difference, but reported more stress, frustration, time pressure and effort. https://www.ics.uci.edu/~gmark/chi08-mark.pdf
+- Ward, Duke, Gneezy and Bos 2017, JACR 2(2): 520 and 275 undergraduates; desk worst, other room best on working memory; on/off didn't matter. https://www.journals.uchicago.edu/doi/10.1086/691462
+- Böttger, Poschik and Zierer 2023 meta-analysis, Behavioral Sciences 13(9) 751: 22 studies, 43 effects, g = -0.14 overall; memory significant, attention not; significant only in studies from Asia. https://www.mdpi.com/2076-328X/13/9/751
+- Android path: Settings, Notifications, App notifications; "Notification dot on app icon" toggle. https://support.google.com/android/answer/9079661?hl=en
+- iPhone: Settings, Notifications, then the app (Apple's page body didn't load; generic path only, as in 01-i). https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/ios
+
+### manufactured-obligation
+- Snapchat Streak definition, expiry, hourglass, restore "for a limited time only". https://help.snapchat.com/hc/en-us/articles/7012394193684-How-do-Streaks-work-and-when-do-they-expire
+- One free Streak Restore per person, then a price shown on device that varies by country. https://help.snapchat.com/hc/en-us/articles/13086861638676-How-much-does-it-cost-to-restore-a-Streak
+- Kahneman and Tversky, Prospect Theory, Econometrica 47(2) 263-292 (1979): value function steeper for losses than gains. https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk
+- TikTok Lite Rewards: launched in France and Spain April 2024; points for watching, liking, following, inviting friends; Commission concern over addictive effect and missing risk assessment; commitments made binding under DSA Article 71 on August 5 2024; permanent EU withdrawal. https://ec.europa.eu/commission/presscorner/detail/en/ip_24_4161 (full text via the presscorner documents API for IP/24/4161)
+
+### the-numbers
+- Meta, May 26 2021: everyone on Instagram and Facebook can hide like counts on others' posts and their own, including before sharing; test found it "beneficial for some and annoying to others". https://about.fb.com/news/2021/05/giving-people-more-control/
+- Instagram Help Center describes a setting to change whether you see total like and view counts (page description only; body is script-rendered). https://help.instagram.com/113355287252104
+- Sherman, Payton, Hernandez, Greenfield and Dapretto 2016, Psychological Science: teens more likely to like photos shown with many likes, neutral and risky. https://journals.sagepub.com/doi/10.1177/0956797616645673
+- FTC final rule announced Aug 14 2024; 16 CFR 465.8 bans selling or buying fake indicators of social media influence known or that should have been known to be fake, used to materially misrepresent influence for a commercial purpose; 89 FR 68077 (Aug 22 2024), effective 60 days after publication. https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials ; https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465
+- Social proof, Cialdini, *Influence* (1984), "made widely known" wording as in Silence. https://news.wpcarey.asu.edu/20070103-gentle-science-persuasion-part-three-social-proof
+
+### Left out or unverified (02-ii-a)
+- Brichter's later "slot machine" comments (Guardian 2017, site blocked); Aza Raskin's later comments on infinite scroll (BBC 2018, site blocked); who coined "stopping cue" (Adam Alter's Irresistible popularized it for tech, not verified; Wansink's food studies not cited, per brief).
+- Facebook's current (December 2026) like-count menu: not verified; the text says Meta's 2021 change covered Facebook and tells readers to search Facebook's help center.
+- Instagram's exact menu path for hiding counts (help page body did not load); text tells readers to search settings for "like counts".
+- Netflix autoplay settings path (help URL tried returned another article); text says to search a streaming service's help for "autoplay".
+- Screen Time (iPhone) and Digital Wellbeing (Android) named as feature names only, not fetched this session; paths left to your-phone-set-up-on-purpose.
+- The v4 claims "forty to a hundred" urges a day, "almost nobody restores anything", "each was tested against a version with an ending and won", "two posts differ by an order of magnitude", and the "recovery is many times longer" cost: all dropped as unsourced. Instagram's 2019 hidden-likes test start date: not in Meta's 2021 post; year left out.
+- Snapchat+ extra Streak Restores and any dollar price: not verified; left out.
