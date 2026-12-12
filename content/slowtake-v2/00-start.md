@@ -478,7 +478,7 @@ Odile Gagnon, 84, still does her own taxes in pencil. Colleen calls her. "Maman,
 
 Odile does. Colleen stays on the line while her mother reads the number off the back of her card and dials it on the kitchen phone. The bank's fraud team takes it from there.
 
-Afterward, Colleen looks up the Seniors Safety Line and adds it to the list on her mother's fridge, under the plumber.
+Afterward, Colleen looks up the Seniors Safety Line and reads it out. Odile adds it to the list on her fridge, under the plumber.
 :::
 
 ::: try Save the local lines

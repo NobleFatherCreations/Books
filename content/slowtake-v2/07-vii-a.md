@@ -376,7 +376,7 @@ For professionals, the National Center on Elder Abuse calls it best practice to 
 
 Check before you do. The rule varies by state.
 
-Under federal law, a person who is part of a conversation can usually record it, and so can anyone with one party's consent, as long as it isn't for a criminal or harmful purpose. Some states go further and require everyone's consent.
+Under federal law, a person who is part of a conversation can usually record it, and so can anyone with one party's consent, as long as it isn't done to commit a crime or a tort, a wrong someone could be sued for. Some states go further and require everyone's consent.
 
 California is one example. Its Penal Code section 632 makes it a crime to record a confidential conversation without the consent of all parties, with a fine of up to $2,500 for a first offense.
 
@@ -451,7 +451,7 @@ On the third Sunday, Theo shows his mother the page. Norma reads it twice, takes
 
 ::: sort
 - Where should you never keep the record? || On a shared device or any account the person you're worried about can reach.
-- Under federal law, can a person usually record a conversation they're part of? || Yes, unless it's for a criminal or harmful purpose. Some states, like California, require everyone's consent.
+- Under federal law, can a person usually record a conversation they're part of? || Yes, unless it's done to commit a crime or a tort. Some states, like California, require everyone's consent.
 - Why put your own mistakes in the log? || An honest record is believed. One where you never put a foot wrong reads like a case being built.
 - What are the four lines of an entry in the record? || When, what you directly observed, who was there, and what changed.
 :::

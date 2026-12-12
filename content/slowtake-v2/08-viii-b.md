@@ -349,7 +349,7 @@ Sometimes, and it's slow.
 
 **A civil suit** can work when you know who took the money and they have assets, such as a relative, a caregiver or a local business. Some states add extra remedies for older adults.
 
-In Arizona, a person in a position of trust who misuses a vulnerable adult's money can owe up to twice the actual damages plus attorney's fees, and can lose what they'd inherit from that person. California has its own rule on attorney's fees, explained in [Property and the deed](ch:property-and-the-deed).
+In Arizona, a person in a position of trust who misuses a vulnerable adult's money can owe the actual damages, plus up to twice that amount again, and attorney's fees. A court can also take away what they'd inherit from that person. California has its own rule on attorney's fees, explained in [Property and the deed](ch:property-and-the-deed).
 
 Claims have deadlines that vary by state, and some run out fast. If you're thinking about a suit, ask a lawyer about the deadline this month. [Finding an elder law attorney, including free help](ch:finding-an-elder-law-attorney) covers free help. This is general information, not legal advice.
 
@@ -474,7 +474,7 @@ The FTC lists the names scammers give the fee: a "retainer fee," "processing fee
 
 Common enough that the FBI counts it as its own category. Its 2025 Internet Crime Report counted 10,516 recovery scam complaints and $1.4 billion in losses across all ages.
 
-People 60 and older filed 2,529 of those complaints and reported $540,505,980 in losses. The report notes that some of those losses may come from the first scam that led to the recovery contact, so the second scam's share is smaller than the total.
+People 60 and older filed 2,529 of those complaints and reported $540,505,980 in losses. The report notes that some of those losses may come from the first scam that led to the recovery contact, so the second scam's share may be smaller than the total.
 
 It also notes a rise in complaints about scammers posing as government officials and recovery firms.
 
