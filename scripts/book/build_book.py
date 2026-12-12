@@ -75,6 +75,16 @@ def setup(slug):
 
 
 # ---------------------------------------------------------------- page frame
+def leave_ctl(named=False):
+    """The Leave control. A skin that sets LEAVE_HREF gets a real link, so Leave still leaves with scripts off
+    (scripts still blank the page first); without it, today's button."""
+    label = ' aria-label="Leave this page now"' if named else ""
+    href = getattr(K, "LEAVE_HREF", "")
+    if href:
+        return f'<a class="leave" href="{html.escape(href)}" data-leave rel="noreferrer"{label}>Leave</a>'
+    return f'<button class="leave" type="button" data-leave{label}>Leave</button>'
+
+
 def frame(*, title, desc, url, ld, body, part, robots=None, og_type="article", extra_css=""):
     theme, root_vars = K.part_vars(part)
     hc, hh, hj, beacon = HOUSE
@@ -90,10 +100,14 @@ def frame(*, title, desc, url, ld, body, part, robots=None, og_type="article", e
             "<script>document.documentElement.className+=' js'</script>\n"
             f"<style>{K.FONTS}{K.CSS}{extra_css}{root_vars}</style>\n{hc}\n"
             + (f'<script type="application/ld+json">{S.ld_json(ld)}</script>\n' if ld else "") + "</head>\n<body>\n"
+            + (f'<header class="bar">{leave_ctl(True)}<a class="skip" href="#text">Skip to the text</a>'   # LEAVE_FIRST: Leave is the first stop in the tab order
+               f'<a class="home" href="{BASE}">{title_txt}</a>'
+               f'<a class="b" href="{BASE}/search">Search</a><a class="b" href="{BASE}/{K.HELP_SLUG}">Help</a></header>\n'
+               if getattr(K, "LEAVE_FIRST", False) else
             '<a class="skip" href="#text">Skip to the text</a>\n'
             f'<header class="bar"><a class="home" href="{BASE}">{title_txt}</a>'
             f'<a class="b" href="{BASE}/search">Search</a><a class="b" href="{BASE}/{K.HELP_SLUG}">Help</a>'
-            '<button class="leave" type="button" data-leave aria-label="Leave this page now">Leave</button></header>\n'
+            f'{leave_ctl(True)}</header>\n')
             + body +
             f'\n<footer><div class="wrap"><p>{S.LICENSE_LINE}</p><p>{K.BOOK["notice_short"]} '
             f'<a href="{BASE}/{K.ABOUT_SLUG}">{K.ABOUT_LABEL}</a>.</p>'
@@ -101,7 +115,7 @@ def frame(*, title, desc, url, ld, body, part, robots=None, og_type="article", e
             f'<a href="{BASE}/search">Search</a><a href="{BASE}/all">The whole book on one page</a><a href="/playbook">The Pattern Decoder</a>'
             '<a href="/topics">All topics</a><a href="/">Noble Father Creations</a></nav>'
             '<button class="disc" type="button" data-discreet aria-pressed="false" data-js>Discreet mode</button></div></footer>\n'
-            + hh + "\n" + hj + "\n" + JS + "\n" + beacon + "\n</body>\n</html>\n")
+            + hh + "\n" + hj + "\n" + JS + "\n" + (K.EXTRA_JS + "\n" if getattr(K, "EXTRA_JS", "") else "") + beacon + "\n</body>\n</html>\n")
 
 
 def loc_line(c):
@@ -200,9 +214,9 @@ def page(slug, ch, pos):
     chrome = (('<div class="prog" aria-hidden="true"><i></i></div>' if getattr(K, "PROGRESS", True) else "")   # a skin sets PROGRESS = False to drop the scroll bar (The Loop refuses progress mechanics)
               + f'<nav class="rail" aria-label="This chapter"><p class="r-loc">{loc_line(c)}</p><p class="r-t">{title_h}</p>'
               + (f'<ol>{jump}</ol>' if h2s else "") +
-              '<button class="leave" type="button" data-leave>Leave</button></nav>'
+              leave_ctl() + '</nav>'
               '<nav class="dock" aria-label="Quick actions"><button type="button" data-mode-toggle aria-pressed="false" data-js>Just the steps</button>'
-              f'<a href="{BASE}/contents">Contents</a><button class="leave" type="button" data-leave>Leave</button></nav>\n')
+              f'<a href="{BASE}/contents">Contents</a>{leave_ctl()}</nav>\n')
     body = (f'{chrome}<div class="sky"><div class="in"><p class="loc">{loc_line(c)}</p>'
             f'<h1 id="top">{title_h}</h1><p class="q">{html.escape(smart(m["question"]))}</p>'
             f'<p class="by">By <a href="{MANIFEST["about_url"]}">{MANIFEST["author"]}</a> · Last reviewed <time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time> · <span style="white-space:nowrap">{mins} min read</span></p>'
