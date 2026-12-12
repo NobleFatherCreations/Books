@@ -91,6 +91,8 @@ Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its 
 - Names taken: Lyle Prentiss (Manchester NH, Mira), Asha and Pradeep Mehta (Fairfax VA, Rohan), Clifford Hayes (Dover DE, Imani), Odessa Grant (Lansing MI, Darnell), Margo Tillery and Nan (Fairbanks AK, Eli).
 - From 10-x: homes: when-guardianship-is-the-abuse (GAO-10-1046; National Council on Disability's 1.3 million estimate); less-restrictive-alternatives (supported decision-making laws in 24 states and DC, Sept 2026; Lake v. Cameron); guardianship-and-conservatorship (Washington emergency rules; Alaska 120-day hearing); representative-payee-and-va-fiduciary (CRS FY2024 figures; 4% fee cap; 20 CFR 404.2041; 38 USC 6107); capacity-assessments (Financial Capacity Instrument; Lichtenberg scale).
 - Names taken: Lionel Pryor (Macon GA, Terrence, Simone), Inez Calloway (Green Bay WI, Jamal, Bernice), Kenji and Ruth Morimoto (Yakima WA, Glenn), Claudette Laurent (Orlando FL, Danielle), Delmar Hicks (Fayetteville NC, Kiana, Ray).
+- From 11-xi: homes: paying-a-family-caregiver (personal care agreement definition; Georgia Medicaid contract rules; IRS Pub 926 threshold $3,000 in 2026; VA PCAFC eligibility; Virginia agent pay 64.2-1610); if-youre-the-one-being-investigated (Washington 30-day hearing and registry; 45 CFR 1324.406; Miranda; California Penal Code 135 and 136.1).
+- Names taken: Amos Whitaker (Joplin MO, Paula), Rosalind and Clyde Teague (Muncie IN, Wes, Hannah), Howard Ames (Chattanooga TN, Nate, Janelle).
 
 ## 3. How every chapter is built (the psychology, made visible)
 
