@@ -163,7 +163,7 @@ def page(slug, ch, pos):
     main, src = split_sources(ch["body"])
     body_html = md(main)
     if slug in K.TEL_PAGES:
-        body_html = telify(body_html)
+        body_html = getattr(K, "TELIFY", telify)(body_html)   # a skin may wrap telify to link more lines (The Loop: text lines, +1 numbers)
     callnow = K.callnow(slug)
     src_html = ""
     if src:
@@ -290,10 +290,13 @@ def all_html():
     for s in ORDER:
         c, mm = CH[s], META[s]
         main, _ = split_sources(META_BODY[s])
+        body = md(main)
+        if getattr(K, "TELIFY_ALL", False) and s in K.TEL_PAGES:   # a skin may make the one-page book's numbers tappable too
+            body = getattr(K, "TELIFY", telify)(body)
         parts.append(f'<section id="{s}"><h2 style="font:400 2rem/1.15 var(--disp);color:#fff;margin:2.4em 0 .2em">{html.escape(c["title"])}</h2>'
                      f'<p class="q" style="color:var(--fg2)">{html.escape(smart(mm["question"]))}</p>'
                      f'<div class="short" style="margin:16px 0"><p class="lab">The short answer</p><p>{(inline(mm["short"]))}</p></div>'
-                     f'<article>{_own_ids(md(main), s)}</article></section>')
+                     f'<article>{_own_ids(body, s)}</article></section>')
     toc = "<ol>" + "".join(f'<li><a href="#{s}">{html.escape(CH[s]["title"])}</a></li>' for s in ORDER) + "</ol>"
     inner = ('<p class="lede">The whole book on one page, for reading offline or printing. Save this page to keep it on your device. '
              f'Each chapter also has its own page with sources.</p><details><summary>Contents</summary>{toc}</details>' + "".join(parts))

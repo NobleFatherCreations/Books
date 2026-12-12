@@ -6,7 +6,10 @@ as written. Four papers per mode: the page, the panel (bar, rail, dock), the car
 list, cover safety line, On this page) and the glow (the still signal glow behind the title, at its brightest point).
 Thresholds: 4.5:1 for all text (body, secondary, labels, links, part inks, buttons, the numbers on the safety page,
 the paper-coloured label on a filled button); 3:1 for large text and for the edges a control needs to be seen (search
-field, Copy outline, Leave against the bar, the try card's brass rule, the sheet's cut line, the checkbox tick).
+field, step-button outline, Leave against the bar, the try card's brass rule, the sheet's cut line, the checkbox tick).
+Under glass (12 December 2026) adds the specimen tray: its fine hatch (--hatch) over the panel is decoration, but the
+"It says" label and anything that could slip off its pill are checked on the hatch too. Stepped lists dim the
+other steps to --fg2 (secondary text, checked on every paper). The stop mark's ring and the step buttons are part inks.
 Hairlines (--line) are decoration and not held to 3:1: every ruled thing also has a label or a heading.
 Also checks that the 13 part inks can be told apart (CIE76 delta-E >= 10 between any two, >= 15 between neighbours),
 reported as a failure like any other. Exit 1 on any failure.
@@ -80,7 +83,13 @@ for mode, P, i in (("light", LIGHT, 0), ("dark", DARK, 1)):
         check(f"{mode} search field / sheet edge on {pn}", P["fg2"], bg, 3)
         check(f"{mode} try card brass rule on {pn}", P["brass"], bg, 3)
         check(f"{mode} large title on {pn}", P["fg"], bg, 3)
-    for pid, inks in ACC.items():                       # Copy button hover: paper-coloured label on the part ink
+    check(f"{mode} specimen label on the tray hatch", P["fg2"], P["hatch"])
+    check(f"{mode} body text on the tray hatch", P["fg"], P["hatch"])
+    check(f"{mode} the app's words on the slip (card)", P["fg"], P["card"])
+    check(f"{mode} described slip (secondary on card)", P["fg2"], P["card"])
+    check(f"{mode} call tile edge (safety ink on card)", P["warm"], P["card"], 3)
+    check(f"{mode} step button edge, disabled (secondary on page)", P["fg2"], P["bg"], 3)
+    for pid, inks in ACC.items():                       # step / stop button hover: paper-coloured label on the part ink
         check(f"{mode} part {pid} hover label (paper on ink)", P["bg"], inks[i])
     check(f"{mode} white on Leave", "#ffffff", P["leave"])
     check(f"{mode} white on Leave hover", "#ffffff", LEAVE_HOVER)
