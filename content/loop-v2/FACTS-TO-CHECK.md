@@ -795,3 +795,54 @@ Checked 12 Dec 2026 by fetching the official or primary page (web search was exh
 - Utah's 2024 social media act (NetChoice v. Brown): Tenth Circuit argued Nov 20 2025, no ruling on the page; left out. California SB 976: status after Ninth Circuit Sept 2025 unclear; left out. Georgia, Tennessee, Arkansas, Nebraska, South Carolina, Louisiana NetChoice cases not checked.
 - Any age-check vendor data breach (none named). FBI's January 2024 financial sextortion figures (IC3 PSA page refused the fetcher). Official source for "screenshot" advice (the FBI and NCMEC pages read don't say it; NCMEC's report page asks for the username and a link). UK Protection of Children Codes' exact in-force date (Ofcom pages refused); text says "by summer 2025" per GOV.UK.
 - Reactance (Brehm), implementation intentions (Gollwitzer) and self-determination theory: not named in the text (DOI pages refused the fetcher).
+
+## 09-ix-a (Part IX: what-good-design-looks-like, why-just-delete-it-fails, changing-the-optimisation-target, your-phone-set-up-on-purpose)
+
+Checked 12 Dec 2026 by WebFetch (web search was exhausted for the session; Apple's iPhone User Guide pages served navigation only, so iPhone facts come from page titles, meta descriptions, the guide's table of contents, Apple's KB and newsroom).
+
+### what-good-design-looks-like
+- Instagram "You're All Caught Up" (July 2 2018): shown after every post from the past two days; older and seen posts still load beneath it. https://about.instagram.com/blog/announcements/introducing-youre-all-caught-up-in-feed
+- Instagram Teen Accounts (Sept 17 2024, updated Oct 22 2025): Sleep mode 10 PM-7 AM mutes notifications, auto-replies to DMs; reminder to leave after 60 minutes a day. https://about.fb.com/news/2024/09/instagram-teen-accounts/
+- TikTok 60-minute default daily limit for 13-17 (Family Pairing help; logged under 08-viii-a). https://support.tiktok.com/en/safety-hc/account-and-user-safety/family-pairing
+- Apple: "Apps submitted to the App Store that support account creation must also let people initiate deletion of their account within the app"; easy to find, usually in account settings; only offering deactivation "is insufficient". Effective date (June 30 2022) not on the page; not used. https://developer.apple.com/support/offering-account-deletion-in-your-app/
+- Apple app privacy details: product page shows data types, linked to user or used to track; developer self-reports and is "responsible for keeping your responses accurate"; no statement that Apple verifies. https://developer.apple.com/app-store/app-privacy-details/
+- EU TikTok proceedings opened Feb 19 2024 (minors, ad transparency, researcher data access, addictive design and harmful content). https://digital-strategy.ec.europa.eu/en/news/commission-opens-formal-proceedings-against-tiktok-under-digital-services-act
+
+### why-just-delete-it-fails
+- Pew Social Media Fact Sheet (Oct 19 2026; survey Jan 30-Jun 18 2026): US adults who ever use YouTube 84%, Facebook 70%, Instagram 51%, TikTok 37%, WhatsApp 33%, LinkedIn 31%. https://www.pewresearch.org/internet/fact-sheet/social-media/
+- Cal Newport, Digital Minimalism: Choosing a Focused Life in a Noisy World (2019); Deep Work: Rules for Focused Success in a Distracted World (2016). https://calnewport.com/writing/
+- Bursztyn et al. 2025 and Allcott-Gentzkow-Song 2022: linked to their homes (what-it-optimises-for, you-are-reading-this-on-it), not restated beyond one line each; deactivation experiment linked to engineered-inadequacy.
+
+### changing-the-optimisation-target
+- DSA obligations for VLOPs (Commission page): assess systemic risks incl. protection of minors and "mental and physical wellbeing"; mitigation may include changing design or recommender systems; independent audit at least once a year; a recommender option not based on profiling. https://digital-strategy.ec.europa.eu/en/policies/dsa-vlops
+- DSA fines up to 6% of worldwide annual turnover. https://digital-strategy.ec.europa.eu/en/policies/dsa-enforcement
+- TikTok preliminary finding, Feb 6 2026 (updated Feb 9): infinite scroll, autoplay, push notifications, highly personalised recommender; risk not adequately assessed; time tools "easy to dismiss and introduce limited friction"; suggested disabling infinite scroll over time, screen time breaks incl. at night, adapting recommender; "do not prejudge the outcome". https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
+- Meta (Instagram and Facebook) preliminary finding on addictive design, July 10 2026; same features. https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-addictive-design-instagram-and-facebook-breach-digital-services-act
+- X fined €120 million, Dec 5 2025, first DSA non-compliance decision (blue checkmark, ad repository, researcher data access). https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act
+- Fines and findings list (AliExpress €550M July 20 2026, Temu €200M May 28 2026; not used). https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses
+- NY SAFE for Kids Act, S7694A, signed June 20 2024 (Chapter 120): unlawful to provide an "addictive feed" to a covered user unless reasonable age determination or verifiable parental consent; effective 180 days after AG rules. https://www.nysenate.gov/legislation/bills/2023/S7694
+- NetChoice v. Bonta, 9th Cir. No. 25-2366, March 12 2026: affirmed injunction on data use restrictions §1798.99.31(b)(1)-(4) and dark patterns (b)(7) (vagueness); vacated rest; remanded coverage definition, age estimation, severability; DPIA requirement still enjoined from NetChoice I. https://netchoice.org/wp-content/uploads/2026/03/NetChoiice-v-Bonta-Ruling-Ninth-Circuit-March-12-2026.pdf ; case page lists nothing later (checked Dec 2026). https://netchoice.org/netchoice-v-bonta/
+- Multistate AG suit against Meta, Oct 24 2023: 32 AGs in federal suit plus 9 in state courts, 42 total per NY AG page (text says "more than 40"). https://ag.ny.gov/press-release/2023/attorney-general-james-and-multistate-coalition-sue-meta-harming-youth
+- UK DPA 2018 s.123 "Age-appropriate design code". https://www.legislation.gov.uk/ukpga/2018/12/section/123 ; ICO code foreword (page dated June 27 2025): 15 standards; "high privacy" by default; geolocation off by default; nudge techniques not to encourage unnecessary data or weaken privacy settings; covers apps, games, connected toys, websites likely to be accessed by children. https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/
+- GARM: formed 2019 after Christchurch livestream; WFA discontinued it Aug 9 2024 citing allegations that "misconstrue its purpose". https://wfanet.org/leadership/garm/about-garm
+
+### your-phone-set-up-on-purpose
+- Apple newsroom, June 7 2021 (iOS 15): notification summary "collects non-time-critical notifications for delivery at a more opportune time, such as in the morning and evening"; "Urgent messages will be delivered immediately"; Focus "filters notifications and apps based on what a user wants to focus on". https://www.apple.com/newsroom/2021/06/ios-15-brings-powerful-new-features-to-stay-connected-focus-explore-and-more/
+- Apple iPhone User Guide (iOS 27 is the newest version in the selector): titles "Summarize notifications and reduce interruptions with Apple Intelligence on iPhone"; "Set up a Focus"; "Turn your Sleep Focus on or off" (meta: use Control Center until next scheduled bedtime or wake up time); "Set up sleep"; "Find and use your apps in App Library"; "Lock or hide an app"; "Set Screen Time Schedules and Time Allowances in Screen Time on iPhone". https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios
+- Apple KB (Oct 26 2026): Screen Time Schedules and Time Allowances arrive with iOS 27 (child article). https://support.apple.com/en-us/108806
+- Apple accessibility: "Color Filters let you view the entire screen in grayscale" (Display settings & Text Size). https://www.apple.com/accessibility/vision/
+- Android Digital Wellbeing: Settings > Digital Wellbeing > App timers > Set timer; "the app closes and its icon dims"; reset at midnight; Focus mode with "Take a break"; Bedtime mode by schedule or "Turn on while charging", Grayscale, Dim the wallpaper, Dark theme, DND. https://support.google.com/android/answer/9346420?hl=en
+- Android Modes & DND: Settings > Modes > Do Not Disturb > Turn on now; notification filters; repeat callers twice in 15 minutes; some steps Android 14 and up. https://support.google.com/android/answer/9069335
+- Android notifications: Settings > Notifications > App notifications; touch and hold > Settings > All notifications; Notification dot on app icon; Notification cooldown ("minimizes sound interruptions and pop-ups ... too many notifications within a short time span"); no summary feature described. https://support.google.com/android/answer/9079661
+- Android color correction: Settings > Accessibility > Color & motion > Color correction > Grayscale. https://support.google.com/accessibility/android/answer/6151850?hl=en
+
+### Left out or unverified (09-ix-a)
+- iPhone menu paths for Focus, per-app notifications, badges, Scheduled Summary, Color Filters, Screen Time: guide bodies didn't load; text names features and points to Apple's guide. Whether iOS 27 still offers a non-AI "Scheduled Summary": not confirmed. Old names Downtime and App Limits: not confirmed, text says "older versions use other names".
+- Android home-screen icon removal without uninstalling: varies by maker; text says to check.
+- Grayscale research (any study of grayscale and phone use): not found without search; text makes no evidence claim.
+- Shareholder pressure (e.g., child-safety proposals at Meta's annual meetings): SEC EDGAR refused the fetcher; left out.
+- NY SAFE for Kids Act rulemaking status (proposed or final rules, effective date): not confirmed; text gives only the 180-day trigger.
+- California SB 976 (addictive feeds law) status; Maryland and Vermont kids codes: not checked; left out.
+- UK children's code in-force date (Sept 2 2020, conformance Sept 2 2021) and any court challenge: ICO site in maintenance on 12 Dec 2026; only "12-month transition" confirmed; left out.
+- Netflix "Are you still watching?" and autoplay-next-episode help pages: not confirmed; left out. Twitter's 2020 read-before-retweet prompt: not checked; left out.
+- "Network effects" (Katz and Shapiro 1985): JSTOR refused the fetcher; the idea is described without the term.

@@ -96,6 +96,9 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - The teen research debate (Haidt, Twenge, Odgers, Orben, Przybylski; Surgeon General 2023; National Academies, dated 2024) lives in what-the-research-shows-about-teens; parental controls and stalkerware in parental-controls-that-help.
 - Names taken by 08-viii-b: Nadia (41, tow dispatcher, Fort Wayne), husband Theo, daughter Lila (14); Ines (36, dental lab tech, Omaha) and son Mateus (11); Ruben (47, transmission shop, Omaha) and son Isaiah (16).
 - Kids' law (COPPA 2025 amendments, KOSA, state age-verification and app-store laws, UK and Australia) lives in kids-online-and-the-law; the sextortion steps live in sextortion-and-image-threats; if-its-happening-right-now repeats only the steps and lines.
+- Names taken by 09-ix-a: Odessa (34, home health aide, Hammond IN) and her son, Arjun (29, parcel-sort supervisor, Memphis) and his mother.
+- Phone settings live in your-phone-set-up-on-purpose (its ::: sheet). In iOS 27 Apple calls Screen Time limits 'Schedules' and 'Time Allowances' (Oct 2026); don't write 'Downtime' or 'App Limits' for iPhone without checking.
+- Outside pressure on the metric (DSA, design codes, AG suits) lives in changing-the-optimisation-target.
 
 ## 3. How every chapter is built (the psychology, made visible)
 

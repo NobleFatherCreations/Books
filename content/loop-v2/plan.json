@@ -1240,8 +1240,14 @@
    "title": "What good design looks like",
    "minutes": 8,
    "keyword": "what does humane technology look like",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "humane technology examples",
+    "ethical app design",
+    "apps that respect your time"
+   ],
+   "decoder": [
+    "metric-masking"
+   ],
    "heavy": false
   },
   {
@@ -1251,8 +1257,15 @@
    "title": "Why \"just delete it\" fails",
    "minutes": 8,
    "keyword": "should I delete social media",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "should I quit social media",
+    "quitting social media",
+    "is deleting social media worth it",
+    "digital minimalism"
+   ],
+   "decoder": [
+    "individualization-of-systemic-issues"
+   ],
    "heavy": false
   },
   {
@@ -1262,8 +1275,17 @@
    "title": "Changing the optimization target",
    "minutes": 10,
    "keyword": "how to reset your algorithm",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to reset instagram algorithm",
+    "how to reset tiktok algorithm",
+    "digital services act addictive design",
+    "SAFE for Kids Act"
+   ],
+   "decoder": [
+    "echo-chamber-construction",
+    "algorithmic-manipulation",
+    "metric-masking"
+   ],
    "heavy": false
   },
   {
@@ -1273,8 +1295,16 @@
    "title": "Your phone, set up on purpose",
    "minutes": 6,
    "keyword": "make my phone less addictive",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "grayscale phone",
+    "how to turn off notifications",
+    "digital wellbeing app timer",
+    "iphone focus mode"
+   ],
+   "decoder": [
+    "persistent-nagging",
+    "interruption-patterns"
+   ],
    "heavy": false,
    "new": true
   },

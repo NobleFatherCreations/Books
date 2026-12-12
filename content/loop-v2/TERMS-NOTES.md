@@ -199,3 +199,16 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Sextortion | no single coiner verified; NCMEC and FBI usage | n/a | https://www.missingkids.org/theissues/sextortion | sextortion-and-image-threats (home) |
 | Financial sextortion | FBI and NCMEC usage; no coiner verified | n/a | https://www.missingkids.org/gethelpnow/cybertipline/cybertiplinedata | sextortion-and-image-threats |
 | Highly effective age assurance | UK Online Safety Act 2023 / Ofcom term (quoted from the draft regulations) | 2023 | https://www.legislation.gov.uk/ukdsi/2027/9780348289893/note | kids-online-and-the-law |
+
+## 09-ix-a
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Digital minimalism | Cal Newport, *Digital Minimalism: Choosing a Focused Life in a Noisy World* | 2019 | https://calnewport.com/writing/ | why-just-delete-it-fails |
+| Deep work | Cal Newport, *Deep Work: Rules for Focused Success in a Distracted World* | 2016 | https://calnewport.com/writing/ | why-just-delete-it-fails |
+| Systemic risk (platform sense) | EU Digital Services Act (Regulation (EU) 2022/2065), Article 34 | 2022 | https://digital-strategy.ec.europa.eu/en/policies/dsa-vlops | changing-the-optimisation-target |
+| Addictive feed (legal sense) | New York SAFE for Kids Act (S7694A, Chapter 120 of 2024) | 2024 | https://www.nysenate.gov/legislation/bills/2023/S7694 | changing-the-optimisation-target |
+| Age-appropriate design code (children's code) | UK Data Protection Act 2018, s.123; ICO code | 2018 (Act) | https://www.legislation.gov.uk/ukpga/2018/12/section/123 | changing-the-optimisation-target |
+| Notification summary | Apple product name (iOS 15) | 2021 | https://www.apple.com/newsroom/2021/06/ios-15-brings-powerful-new-features-to-stay-connected-focus-explore-and-more/ | your-phone-set-up-on-purpose |
+| Focus (iPhone) | Apple product name (iOS 15) | 2021 | same as above | your-phone-set-up-on-purpose |
+| Digital Wellbeing | Google product name; no launch date verified | n/a | https://support.google.com/android/answer/9346420?hl=en | your-phone-set-up-on-purpose |
