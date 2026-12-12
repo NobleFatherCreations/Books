@@ -42,3 +42,17 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | The spread check | this book's own tool | n/a | n/a | outrage-as-fuel (home) |
 | The edited source | this book's own tool | n/a | n/a | ranking-is-an-argument (home) |
 | The one-second test | this book's own tool | n/a | n/a | dark-patterns-the-interface-as-adversary (home) |
+
+## 03-iii-a
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| "You're the product" (saying) | idea in Richard Serra and Carlota Fay Schoolman, *Television Delivers People* (1973); best-known wording blue_beetle (Andrew Lewis), MetaFilter | 1973; 2010 | https://quoteinvestigator.com/2017/07/16/product/ | you-are-not-the-customer |
+| Attention economy | idea from Herbert A. Simon ("a wealth of information creates a poverty of attention", 1971); term used by Michael Goldhaber (and Thomas Davenport) in the 1990s; no single coiner | 1971; 1997 | https://en.wikipedia.org/wiki/Attention_economy ; https://firstmonday.org/ojs/index.php/fm/article/view/519 | you-are-not-the-customer |
+| Surveillance capitalism | popularized by Shoshana Zuboff (2014 essay, 2015 article, 2019 book); Foster and McChesney used the phrase in 2014 with another meaning | 2014-2019 | https://en.wikipedia.org/wiki/Surveillance_capitalism | you-are-not-the-customer |
+| Real-time bidding (RTB); bid request; OpenRTB | industry terms; OpenRTB standard by IAB Tech Lab; no single coiner | n/a | https://raw.githubusercontent.com/InteractiveAdvertisingBureau/openrtb2.x/main/2.6.md | the-auction-in-two-hundred-milliseconds (home) |
+| Transparency and Consent Framework; TC String | IAB Europe | n/a | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0604 | the-auction-in-two-hundred-milliseconds |
+| Tracking pixel | industry term; FTC Office of Technology description | 2023 (FTC post) | https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2023/03/lurking-beneath-surface-hidden-impacts-pixel-tracking | what-it-knows-and-what-it-infers |
+| App Tracking Transparency | Apple | 2021 (iOS 14.5) | https://support.apple.com/en-us/102420 | what-it-knows-and-what-it-infers |
+| Declared versus inferred data | generic distinction, defined here | n/a | n/a | what-it-knows-and-what-it-infers (home) |
+| Data broker (state-law sense) | statutory term: Vermont 9 V.S.A. § 2430, California Delete Act, Texas, Oregon (HB 2052, 2023) | Vermont year not checked; Oregon 2023 | https://sos.vermont.gov/corporations/other-services/data-brokers/ ; https://cppa.ca.gov/data_broker_registry/ | data-brokers (home) |
+| DROP (Delete Request and Opt-out Platform) | California Privacy Protection Agency, under the Delete Act | 2026 | https://privacy.ca.gov/drop/ | data-brokers |

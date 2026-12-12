@@ -150,3 +150,62 @@ Checked 12 Dec 2026 by fetching each page (the shared web-search budget was used
 - Burton, Cruz and Hahn's first names; Milli's coauthors' first names: not shown on the pages read; surnames or initials used.
 - v4 claims dropped as unsourced: "the single most common pattern in consumer software" (hard to cancel), every pattern "tested against an honest version and won" (now framed as A/B testing or vendor tools, with the Princeton finding), "interfaces changed within months of the requirement", "people are credulous about search".
 - Meta's statement that news is a small share of Facebook feed, Reuters Institute Digital News Report, and the US v. Google search remedies: not fetched; not used.
+
+## 03-iii-a (Part III: you-are-not-the-customer, the-auction-in-two-hundred-milliseconds, what-it-knows-and-what-it-infers, data-brokers)
+
+Checked 12 December 2026 (web search budget was exhausted; every fact below was fetched from the URL given).
+
+### you-are-not-the-customer
+- blue_beetle (Andrew Lewis per profile), MetaFilter, Aug 26 2010: "If you are not paying for it, you're not the customer; you're the product being sold." https://www.metafilter.com/95152/Userdriven-discontent
+- Phrase history: Serra and Schoolman, *Television Delivers People* (1973), "You are the end product."; Usenet 1999; Tim O'Reilly shared Lewis's line Sept 2 2010. https://quoteinvestigator.com/2017/07/16/product/
+- Alphabet Q3 2026 (quarter ended Sept 30 2026): total revenues $127,577M; Google advertising $82,012M (Search & other 63,350; YouTube ads 11,207; Network 7,455). 8-K filed Oct 28 2026. https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm
+- Meta Q3 2026 ad revenue: linked to what-it-optimises-for, not restated.
+- Simon 1971 "a wealth of information creates a poverty of attention" (via Wikipedia; original book not fetched). https://en.wikipedia.org/wiki/Attention_economy
+- Goldhaber, *The attention economy and the Net*, First Monday 2(4), Apr 7 1997. https://firstmonday.org/ojs/index.php/fm/article/view/519
+- Zuboff popularized "surveillance capitalism": 2014 FAZ essay, 2015 JIT article, 2019 book (PublicAffairs). Wikipedia notes Foster and McChesney used the phrase in 2014 with another meaning. https://en.wikipedia.org/wiki/Surveillance_capitalism
+- Google My Ad Center: customize topics/brands; turning off personalized ads deletes customized topics. https://support.google.com/My-Ad-Center-Help/answer/12155656?hl=en
+
+### the-auction-in-two-hundred-milliseconds
+- Google Authorized Buyers: "Google waits 80 to 1000 ms for the bidder application to respond, depending on the format and auction type"; late bids excluded. Title's 200 ms softened to "a round number". https://developers.google.com/authorized-buyers/rtb/start
+- OpenRTB 2.6: tmax definition; device ifa "in the clear"; ip; geo "assumed to be the user's current location"; user keywords "keywords, interests, or intent"; data segments from multiple providers. https://raw.githubusercontent.com/InteractiveAdvertisingBureau/openrtb2.x/main/2.6.md
+- Bashir and Wilson, PoPETs 2018(4): 52 A&A companies observe at least 91% of an average user's browsing history under assumptions about RTB sharing. https://petsymposium.org/popets/2018/popets-2018-0033.php
+- FTC v. Mobilewalla (Dec 3 2024): collected data from RTB exchanges, retained bid-request data when it lost; first time FTC alleged this unfair; order bans collecting data from ad auctions for other purposes (proposed at the time). https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-takes-action-against-mobilewalla-collecting-selling-sensitive-location-data
+- US v. Google (ad tech), E.D. Va., liability ruling Apr 17 2025. https://www.justice.gov/opa/pr/department-justice-prevails-landmark-antitrust-case-against-google
+- Remedies trial opened Sept 22 2025 (plaintiffs' opening statement on DOJ case page). https://www.justice.gov/atr/case/us-and-plaintiff-states-v-google-llc-2023
+- CJEU C-604/22, IAB Europe, Mar 7 2024: TC String can be personal data; IAB Europe can be joint controller. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0604
+- Apple ATT since iOS 14.5; Settings > Privacy & Security > Tracking. https://support.apple.com/en-us/102420
+- Android advertising ID deletable; apps then receive zeros; Settings > Privacy > Ads. https://support.google.com/googleplay/android-developer/answer/6048248?hl=en
+
+### what-it-knows-and-what-it-infers
+- FTC proposed consent order with CMG Media Corp. (Federal Register May 28 2026): alleged the service "did not collect or use voice data", no consent, no geographic lists; $880,000; comment until June 29 2026. Final status not checked. https://www.federalregister.gov/documents/2026/05/28/2026-10548/cmg-media-corporation-analysis-of-proposed-consent-order-to-aid-public-comment
+- 404 Media reporting of the "Active Listening" pitch (Dec 2023; pitch deck Aug 2024): known only via Wikipedia's citations; 404 Media pages could not be fetched. https://en.wikipedia.org/wiki/Cox_Media_Group
+- FTC Office of Technology on tracking pixels (Mar 16 2023). https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2023/03/lurking-beneath-surface-hidden-impacts-pixel-tracking
+- FTC InMarket (Jan 18 2024): location via own apps and third-party apps using its SDK; nearly 2,000 segments. https://www.ftc.gov/news-events/news/press-releases/2024/01/ftc-order-will-ban-inmarket-selling-precise-consumer-location-data
+- FTC 2014 data broker report: nine brokers; three product types; one broker 3,000 segments for nearly every US consumer; "Expectant Parent", "Diabetes Interest", "Cholesterol Focus", "Urban Scramble". https://www.ftc.gov/system/files/documents/reports/data-brokers-call-transparency-accountability-report-federal-trade-commission-may-2014/140527databrokerreport.pdf
+- FTC GoodRx (Feb 1 2023): $1.5M civil penalty, first Health Breach Notification Rule action. https://www.ftc.gov/news-events/news/press-releases/2023/02/ftc-enforcement-action-bar-goodrx-sharing-consumers-sensitive-health-info-advertising
+- FTC BetterHelp (Mar 2 2023): $7.8M; questionnaire answers shared with Facebook, Snapchat, Criteo, Pinterest. https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook
+- Google, Oct 17 2025: Chrome will "maintain our current approach to offering users third-party cookie choice"; several Privacy Sandbox APIs retired. https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies
+- Youyou-Kosinski-Stillwell: linked to the-asymmetry, not restated.
+
+### data-brokers
+- California registry (CalPrivacy); DROP live Jan 1 2026; brokers must access DROP at least every 45 days from Aug 1 2026; "over 600 registered data brokers"; status may take up to 90 days. https://cppa.ca.gov/data_broker_registry/ ; https://privacy.ca.gov/drop/
+- CalPrivacy newsroom, Aug 25 2026: "Half a Million Californians Have Signed up for DROP" (headline read from the newsroom list; the article page redirect-looped). https://privacy.ca.gov/about-us/newsroom/
+- Vermont registry: 9 V.S.A. § 2430(4)(A) definition; annual registration Jan 1-31. https://sos.vermont.gov/corporations/other-services/data-brokers/
+- Texas: SOS registration for data brokers, $300 a year, annual renewal; public search including data kinds and breaches reported. https://www.sos.texas.gov/business/file-manage-search-a-regulated-registration
+- Oregon: HB 2052 (2023), ORS 646A.593; registration from Jan 1 2024; $600; opt-out narratives published. https://dfr.oregon.gov/business/licensing/data-broker-registry/Pages/index.aspx
+- FTC X-Mode/Outlogic (Jan 9 2024): clinics, places of worship, domestic abuse shelters; "first settlement with a data broker concerning the collection and sale of sensitive location information". https://www.ftc.gov/news-events/news/press-releases/2024/01/ftc-order-prohibits-data-broker-x-mode-social-outlogic-selling-sensitive-location-data
+- FTC Gravy Analytics/Venntel (Dec 3 2024): 17 billion signals daily from about a billion devices (company's claim). https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-takes-action-against-gravy-analytics-venntel-unlawfully-selling-location-data-tracking-consumers
+- FTC Mobilewalla (Dec 3 2024): segment from women who visited pregnancy centers. URL above.
+- FTC v. Kochava: filed Aug 29 2022; stipulated order filed June 26 2026 barring sale of sensitive location data without consent; case page "Pending" (updated June 26 2026). https://www.ftc.gov/legal-library/browse/cases-proceedings/ftc-v-kochava-inc
+- CFPB Regulation V data broker proposal (Fed. Reg. Dec 13 2024); withdrawn (Fed. Reg. May 15 2025), "not needed or appropriate at this time". https://www.federalregister.gov/documents/2024/12/13/2024-28690/protecting-americans-from-harmful-data-broker-practices-regulation-v ; https://www.federalregister.gov/documents/2025/05/15/2025-08644/protecting-americans-from-harmful-data-broker-practices-regulation-v-withdrawal-of-proposed-rule
+
+### Left out or unverified (03-iii-a)
+- Google ad-tech remedies outcome as of December 2026: DOJ case page (stored copy updated Dec 26 2025) lists no remedies opinion or final judgment; could not confirm any 2026 ruling. Chapter says only that a remedies trial began Sept 2025.
+- Belgian DPA Feb 2 2022 decision on IAB Europe (fine amount) and the Belgian Market Court's 2025 judgment: official pages not reachable; left out.
+- Ad fraud share: no figure used ("estimates disagree").
+- Fingerprinting: no official source fetched; left out of the tracking list.
+- Northeastern 2018 audio study (Pan et al.): page not reachable; left out.
+- FTC final approval of the Gravy/Mobilewalla, InMarket and CMG orders: not checked; text says "proposed" or "agreed".
+- California Delete Act statute text (Civ. Code 1798.99.80) and SB 923 (2026) details: leginfo not reachable; definition worded from CalPrivacy, Vermont, Texas and Oregon pages.
+- Texas statute chapter number (Bus. & Com. Code ch. 509) not confirmed on the statutes site (host blocked).
+- Federal PADFA (2024) on brokers and foreign adversaries: not checked; left out.

@@ -69,6 +69,8 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - The three tools defined in 02-ii-b (spread check, edited source, one-second test) are named and linked elsewhere, never restated. 'No villain' callbacks used so far: 3 of 8 (one in outrage-as-fuel, worded without the grep words).
 - Click-to-cancel as of December 2026: vacated by the Eighth Circuit in 2025; FTC reinstated its older negative-option rule Feb 12 2026 and took comment in March 2026; no new rule proposed. Home: subscription-traps-and-click-to-cancel; link it, don't restate.
 - Web search may be exhausted for your session; fetch official pages directly, and never write from memory.
+- Names taken by 03-iii-a: Wes (45, auto-detailer, wife Tasha, Wichita), Danielle (27, dental hygienist, Fresno), Curtis (44, wrestling coach, Lincoln), Yolanda (58, school-bus dispatcher, Tulsa).
+- data-brokers is the definition home for 'data broker' (state-law sense) and holds the state registry facts; getting-off-data-broker-lists gives the steps. what-it-knows-and-what-it-infers is home to tracking pixels and the 'is my phone listening' question.
 
 ## 3. How every chapter is built (the psychology, made visible)
 

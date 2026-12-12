@@ -485,8 +485,14 @@
    "title": "You are not the customer",
    "minutes": 8,
    "keyword": "if you're not paying you're the product",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "if it's free you are the product",
+    "how do free apps make money",
+    "who are social media's customers"
+   ],
+   "decoder": [
+    "labor-extraction"
+   ],
    "heavy": false
   },
   {
@@ -496,8 +502,15 @@
    "title": "The auction in two hundred milliseconds",
    "minutes": 8,
    "keyword": "how real-time bidding works",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is real-time bidding",
+    "what is a bid request",
+    "how do online ad auctions work"
+   ],
+   "decoder": [
+    "data-onward-sharing",
+    "algorithmic-targeting-of-vulnerable-populations"
+   ],
    "heavy": false
   },
   {
@@ -507,8 +520,15 @@
    "title": "What it knows, and what it infers",
    "minutes": 9,
    "keyword": "is my phone listening to me",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how do apps track you",
+    "what is a tracking pixel",
+    "why do I see ads for things I talked about"
+   ],
+   "decoder": [
+    "biometric-exploitation",
+    "predictive-tracking"
+   ],
    "heavy": false
   },
   {
@@ -518,8 +538,16 @@
    "title": "Data brokers",
    "minutes": 6,
    "keyword": "what do data brokers know about me",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is a data broker",
+    "data broker registry",
+    "California DROP data broker deletion"
+   ],
+   "decoder": [
+    "location-tracking",
+    "doxxing",
+    "data-onward-sharing"
+   ],
    "heavy": false,
    "new": true
   },
