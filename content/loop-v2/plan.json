@@ -878,8 +878,17 @@
    "title": "Synthetic intimacy",
    "minutes": 11,
    "keyword": "AI girlfriend healthy",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "are AI companions bad for you",
+    "AI boyfriend app",
+    "Replika",
+    "AI companion loneliness"
+   ],
+   "decoder": [
+    "mirroring-on-demand",
+    "isolation",
+    "manufactured-intimacy"
+   ],
    "heavy": false
   },
   {
@@ -889,8 +898,16 @@
    "title": "The chatbot that agrees with you",
    "minutes": 6,
    "keyword": "why does ChatGPT always agree with me",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "AI sycophancy",
+    "is my ChatGPT conversation private",
+    "ChatGPT too agreeable",
+    "how to stop ChatGPT training on my chats"
+   ],
+   "decoder": [
+    "confirmation-bias-exploitation",
+    "mirroring-on-demand"
+   ],
    "heavy": false,
    "new": true
   },
@@ -901,8 +918,16 @@
    "title": "The chatbot at 2 a.m.",
    "minutes": 6,
    "keyword": "is it safe for teens to talk to AI chatbots",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "Character AI lawsuit",
+    "AI chatbot teen safety",
+    "California companion chatbot law",
+    "ChatGPT parental controls"
+   ],
+   "decoder": [
+    "manufactured-intimacy",
+    "isolation"
+   ],
    "heavy": true,
    "new": true
   },
@@ -913,8 +938,16 @@
    "title": "The feed that writes itself",
    "minutes": 6,
    "keyword": "why is my feed full of AI videos",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is AI slop",
+    "how to see less AI content on TikTok",
+    "AI-generated video label",
+    "Google AI overviews fewer clicks"
+   ],
+   "decoder": [
+    "repetition-as-truth",
+    "cognitive-overload"
+   ],
    "heavy": false,
    "new": true
   },

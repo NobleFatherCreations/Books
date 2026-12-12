@@ -136,3 +136,14 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Community Notes (Birdwatch) | Twitter/X | 2021 | https://blog.x.com/en/product/introducing-birdwatch-a-community-based-approach-to-misinformation | checking-before-you-share |
 | Prebunking | no single coiner verified; study credited (Roozenbeek, van der Linden and others 2022) | n/a | https://pmc.ncbi.nlm.nih.gov/articles/PMC9401631 | checking-before-you-share |
 | Reverse image search | generic term, defined here | n/a | n/a | checking-before-you-share |
+
+## 06-vi
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| The instead-of question | this book's own tool | n/a | n/a | synthetic-intimacy (home) |
+| Companion chatbot (legal sense) | California SB 243 (Sen. Steve Padilla) | 2025 | https://legiscan.com/CA/text/SB243/2025 | synthetic-intimacy; the-chatbot-at-2am |
+| Sycophancy (in language models) | no single coiner verified; measured by Ethan Perez and others (2022), studied by Mrinank Sharma and others (2023) | 2022; 2023 | https://arxiv.org/abs/2212.09251 ; https://arxiv.org/abs/2310.13548 | the-chatbot-that-agrees-with-you (home) |
+| AI slop | popularized by Simon Willison, crediting an earlier post on X | 2024 | https://simonwillison.net/2024/May/8/slop/ | the-feed-that-writes-itself (home) |
+| Engagement farm | generic industry term, no coiner credited | n/a | n/a | the-feed-that-writes-itself |
+| Identity discontinuity (AI companions) | Julian De Freitas and colleagues | 2024 | https://arxiv.org/abs/2412.14190v1 | synthetic-intimacy (described, term not used in text) |

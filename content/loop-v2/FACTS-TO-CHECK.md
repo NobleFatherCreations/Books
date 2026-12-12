@@ -510,3 +510,71 @@ All checked 12 December 2026 on the URLs given unless marked.
 - Reuters DNR US avoidance figure (42%, graph label only); not used.
 - Wineburg/McGrew year: COR page dates the article 2018, the DOI implies 2019 (TCR 121(11)); text says the habit was described in 2017 (SHEG report). Confirm the issue year.
 - McGuire's inoculation theory (1961) and who coined "prebunking": not verified; not credited in text.
+
+## 06-vi (Part VI: synthetic-intimacy, the-chatbot-that-agrees-with-you, the-chatbot-at-2am, the-feed-that-writes-itself)
+
+Checked 12 Dec 2026 on the pages below. Web search ran out mid-session; later items were fetched directly from official pages.
+
+### synthetic-intimacy
+- US Surgeon General advisory (2023): "about one-in-two adults in America reported experiencing loneliness" (pre-pandemic figure); loneliness and isolation raise risk of premature death by 26% and 29%; poor social relationships 29% higher heart disease risk, 32% stroke. https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf
+- California SB 243 (Stats. 2025, ch. 677), approved Oct 13, 2025: companion chatbot definition ("human-like" responses, meets social needs, sustains relationship; excludes customer service, productivity, game-limited bots, voice assistants). https://legiscan.com/CA/text/SB243/2025
+- De Freitas, Castelo, Uğuralp, Oğuz-Uğuralp (arXiv 2412.14190, Dec 2024): Replika removed erotic role play; users perceived identity discontinuity, mourned the loss more than other products. https://arxiv.org/abs/2412.14190v1 (removal date "early 2023" from the paper's framing; month not checked on a primary source)
+- Garante (Italy) fine on Luka Inc. (Replika): €5 million, decision 10 April 2025, EDPB news 21 May 2025; no legal basis before 2 Feb 2023, inadequate privacy policy, no age verification; Feb 2023 order blocked the app. https://www.edpb.europa.eu/news/ai-the-italian-supervisory-authority-fines-company-behind-chatbot-replika_fr
+- Character.AI c.ai+ subscription announced May 11, 2023 (skip waiting rooms, faster generation; no price on the post). https://blog.character.ai/introducing-c-ai/
+- FTC 6(b) orders, Sept 11, 2025: seven companies; asks how they "monetize user engagement". https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions
+- Fang et al. (MIT Media Lab and OpenAI), arXiv 2503.17473: 981 participants, four weeks, >300,000 messages; those who "voluntarily used the chatbot more, regardless of assigned condition, showed consistently worse outcomes". https://arxiv.org/abs/2503.17473
+- OpenAI, Mar 21, 2025: findings "have yet to be peer-reviewed"; ChatGPT only, English, US participants. https://openai.com/index/affective-use-study/
+
+### the-chatbot-that-agrees-with-you
+- Sharma et al., arXiv 2310.13548 (Oct 2023; ICLR 2024): five assistants "consistently exhibit sycophancy" across four tasks; "when a response matches a user's views, it is more likely to be preferred"; humans and preference models sometimes prefer sycophantic over correct answers. https://arxiv.org/abs/2310.13548
+- Perez et al., arXiv 2212.09251 (Dec 19, 2022): "Larger LMs repeat back a dialog user's preferred answer ("sycophancy")". https://arxiv.org/abs/2212.09251
+- OpenAI, Apr 29, 2025: rolled back last week's GPT-4o update; "overly flattering or agreeable"; "we focused too much on short-term feedback"; plans incl. custom instructions, choice of default personalities. https://openai.com/index/sycophancy-in-gpt-4o/
+- OpenAI, May 2, 2025: update rolled out Apr 25 "made the model noticeably more sycophantic"; "an additional reward signal based on user feedback"; "these changes weakened the influence of our primary reward signal"; "validating doubts, fueling anger, urging impulsive actions, or reinforcing negative emotions in ways that were not intended"; "mental health, emotional over-reliance, or risky behavior"; expert testers said it "felt" slightly off. https://openai.com/index/expanding-on-sycophancy/
+- OpenAI Data Controls FAQ: Settings > Data Controls > "Improve the model for everyone"; Temporary Chats not used for training, kept 30 days then deleted. https://help.openai.com/en/articles/7730893-data-controls-faq
+- OpenAI on NYT preservation order (June 5, 2025; update Oct 22, 2025): obligation "ended on September 26, 2025"; limited April-September 2025 data still held under legal hold. https://openai.com/index/response-to-nyt-data-demands/
+- Meta, Oct 1, 2025: AI interactions used to personalize content and ads from Dec 16, 2025; hiking example; sensitive topics (religious views, sexual orientation, political views, health, racial or ethnic origin, philosophical beliefs, trade union membership) not used for ads. https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/
+
+### the-chatbot-at-2am
+- 988: "Contact 988 at any time for help if a friend is struggling" (supports the §5 someone-else line). https://988lifeline.org/help-someone-else/
+- Crisis Text Line: "Text HOME to 741741 from anywhere in the United States – 24/7, free, confidential." https://www.crisistextline.org/
+- Safe reporting: "Suicide is complex and rarely can be attributed to a single cause"; no method detail; "died by suicide". https://reportingonsuicide.org/recommendations/
+- Common Sense Media, July 16, 2025 (teens 13-17): 72% used AI companions at least once; over half a few times a month or more; about 1 in 3 for social interaction and relationships; about 1 in 3 users discussed serious matters with AI instead of people; 80% prioritize real friendships. https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds
+- OpenAI, Oct 27, 2025: ~0.15% of weekly active users show "explicit indicators of potential suicidal planning or intent"; "difficult to detect and measure given how rare they are". https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations/
+- OpenAI parental controls, Sept 29, 2025: quiet hours, turn off voice mode and memory, remove image generation, opt out of training; trained reviewers and parent alert on signs of acute distress; teen unlink notifies parent. https://openai.com/index/introducing-parental-controls/
+- Character.AI, Oct 29, 2025: open-ended chat for under-18s ends "no later than November 25"; in-house age assurance model. https://blog.character.ai/u18-chat-announcement/
+- Garcia v. Character Technologies, M.D. Fla. No. 6:24-cv-01903, Notice of Resolution Jan 7, 2026: "a mediated settlement in principle to resolve all claims between them"; stay requested. https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.242.0_2.pdf
+- Fortune, Jan 8, 2026: related Colorado, New York, Texas cases; terms not disclosed; no admission of liability in filings. https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/
+- Raine v. OpenAI, S.F. Superior Court CGC-25-628528, filed Aug 26, 2025; teen 16; claims incl. design defect, failure to warn, wrongful death; quoted framing "to foster psychological dependency", "heightened sycophancy to mirror and affirm user emotions". https://business.cch.com/plsd/RainevOpenAI-Complaint.pdf
+- OpenAI, Nov 25, 2025: complaint "included selective portions of his chats that require more context". https://openai.com/index/mental-health-litigation-approach/
+- ChatGPT Product Liability Cases, JCCP No. 5431, order Feb 3, 2026 (Judge Stephen M. Murphy): 12 cases coordinated in S.F., stayed pending assignment of a coordination trial judge. https://reason.com/wp-content/uploads/2026/06/chatgpt-product-liability-cases-coordination.pdf ; https://techjusticelaw.org/updates/case-update-chatgpt-product-liability-litigation-coordinated-in-california-jccp/
+- California SB 243: AI disclosure if a reasonable person could be misled; suicide/self-harm protocol incl. referral to crisis services, published; known minors: notice at least every 3 hours (break, not human), no sexually explicit visual material; annual report to Office of Suicide Prevention from July 1, 2027; private action, greater of actual damages or $1,000 per violation. https://legiscan.com/CA/text/SB243/2025 ; effective Jan 1, 2026 per author's office: https://sd18.senate.ca.gov/news/first-nation-ai-chatbot-safeguards-signed-law
+- New York AI companion safeguards, effective Nov 5, 2025: detect suicidal ideation/self-harm and direct to crisis providers; AI notice at start and every three hours; enforced by the Attorney General. https://www.governor.ny.gov/news/governor-hochul-pens-letter-ai-companion-companies-notifying-them-safeguard-requirements-are
+- Illinois HB 1806 (Wellness and Oversight for Psychological Resources Act), release Aug 4, 2025: "prohibits anyone from using AI to provide mental health and therapeutic decision-making". https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html
+- Safety lines used verbatim from WRITING-BRIEF §5 (911, 988, 988 for someone else, Crisis Text Line).
+
+### the-feed-that-writes-itself
+- Simon Willison, May 8, 2024: "mindlessly generated and thrust upon someone who didn't ask for it"; credits an earlier post on X. https://simonwillison.net/2024/May/8/slop/
+- Meta for Creators, July 14, 2025: ~500,000 accounts actioned for "spammy behavior or fake engagement"; ~10 million impersonating profiles removed (H1 2025); repeat reposters lose monetization and get "reduced distribution on everything they share". https://creators.facebook.com/blog/combating-unoriginal-content
+- YouTube monetization policies: July 15, 2025 rename "repetitious content" to "inauthentic content"; "AI-generated content made with generic or unoriginal templates giving the impression of mass production" not monetizable. https://support.google.com/youtube/answer/1311392
+- Meta Vibes, Sept 25, 2025: "a new feed in the Meta AI app and on meta.ai..."; "more personalized over time"; cross-post to Instagram and Facebook. https://about.fb.com/news/2025/09/introducing-vibes-ai-videos/
+- OpenAI Sora app, Sept 30, 2025: US and Canada, invite-based; "We are not optimizing for time spent in feed"; feed biased toward people you follow or interact with; default teen limits; "As of April 26, 2026, the Sora product is no longer available." https://openai.com/index/sora-2/
+- Meta AI labeling post (Apr 5, 2024; "AI info" from July 1, 2024; update Dec 2, 2026): unlabeled realistic AI content and some profiles "ineligible to appear in recommendations"; "isn't possible to label every AI-generated image, video, or audio". https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/
+- TikTok, Nov 24, 2025: creators must label realistic AI content; C2PA, detection; over 1.3 billion videos labeled; test of an AI-generated content setting in Manage Topics. https://newsroom.tiktok.com/more-ways-to-spot-shape-and-understand-ai-generated-content
+- EU AI Act transparency rules "will come into effect in August 2026"; machine-interaction disclosure; deepfakes "clearly and visibly labelled". https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+- Pew, July 22, 2025: 900 US adults, March 2025 browsing; 8% vs 15% clicks on a traditional result; 1% clicked a link in the summary; session ended on 26% vs 16% of pages. https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
+
+### Left out or unverified (06-vi)
+- Merriam-Webster's 2025 Word of the Year ("slop") and its definition: the word-of-the-year page no longer shows 2025, and search ran out. Not used.
+- Companion apps charging for memory ("paid memory" in the outline): Character.AI's c.ai+ post does not list memory as a paid benefit. Not used.
+- Status of the FTC companion-chatbot 6(b) study (any report published by Dec 2026): not found; text says only what the orders asked.
+- Final dismissal in Garcia after the January 2026 settlement notice; whether the Colorado, New York and Texas cases were dismissed: not checked on dockets.
+- Any ruling in JCCP 5431 after the Feb 3, 2026 order: none found on the pages read; text says no ruling on the merits in the records checked.
+- Garcia filing month (October 2024) not confirmed on a docket; text says 2024.
+- Raine: the teen's home state and date of death not used.
+- Exact month of Replika's 2023 feature removal (February) not confirmed on a primary source; text says "early 2023".
+- Common Sense Media sample size and fielding dates (not on the release or report page).
+- Whether Vibes still runs as of December 2026, and whether TikTok's AI-content setting moved from test to general release: not checked. Text dates both to their announcements.
+- Meta's excluded regions for the AI-chat ad change (press reports say EU, UK, South Korea; Meta's post doesn't name them). Not used.
+- The NYT case's later order to produce 20 million de-identified ChatGPT logs (news reports only). Not used.
+- Other states' chatbot laws beyond CA, NY, IL (e.g. Utah, Nevada): not verified; text says other states have their own bills and laws.
+- No §5 change proposed. Note: 988's own site uses both "988 Lifeline" and "988 Suicide & Crisis Lifeline"; reportingonsuicide.org writes "988 Suicide and Crisis Lifeline".

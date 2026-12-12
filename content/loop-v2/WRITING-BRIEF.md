@@ -83,6 +83,9 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - The v4 Part V compare table was dropped (Part IV has the book's table).
 - Names taken by 05-v-b: Neil (61, retired firefighter, Scranton), Pauline (71, retired librarian, Cedar Rapids) and grandson Eli, Ngozi (45, accountant, Houston).
 - The liar's dividend (Chesney and Citron) is defined in synthetic-evidence; lateral reading and SIFT live in checking-before-you-share; the TAKE IT DOWN Act's removal rules live in synthetic-evidence (sextortion-and-image-threats links it).
+- Names taken by 06-vi: Walt (69, widowed pipefitter, Duluth), Dwayne (46, barbecue food truck, Louisville), Phil (48, delivery driver, Des Moines) and daughter June (14), Carmen (38, school payroll, San Antonio).
+- The instead-of question is defined in synthetic-intimacy; sycophancy in the-chatbot-that-agrees-with-you; chatbot lawsuits (Garcia, Raine), California SB 243, New York's companion law and Common Sense Media's 2025 teen survey live in the-chatbot-at-2am. OpenAI's Sora app was discontinued April 26 2026.
+- Don't open your first ::: sort question with 'What did' (7-word run with the heading across chapters).
 
 ## 3. How every chapter is built (the psychology, made visible)
 
