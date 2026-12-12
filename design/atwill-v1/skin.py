@@ -138,7 +138,13 @@ border:1px solid var(--line);background:none;color:var(--fg);font:600 .95rem/1 v
 .bar .leave{order:3;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:76px;padding:0 14px;border-radius:4px;
 border:1px solid var(--leave);background:var(--leave);color:#fff;font:600 1rem/1 var(--sans);text-decoration:none;cursor:pointer}
 .bar .leave:hover{background:var(--leave-h);border-color:var(--leave-h)}
-.nf-seal{top:6px!important;bottom:auto!important;right:10px!important;width:44px!important;height:44px!important;font-size:14px!important;animation:none!important}
+/* the house seal, flat and still in the page's own ink: the glossy red wax seal sat right beside the red Leave, and
+   red here means safety and nothing else (design-stage audit, 12 Dec 2026) */
+.nf-seal{top:6px!important;bottom:auto!important;right:10px!important;width:44px!important;height:44px!important;animation:none!important;
+background:var(--bg)!important;border:1px solid var(--line)!important;color:var(--fg2)!important;box-shadow:none!important;text-shadow:none!important;
+transition:none!important;font:600 13px/1 var(--sans)!important;letter-spacing:.04em!important}
+.nf-seal:hover{transform:none!important;border-color:var(--fg2)!important;box-shadow:none!important;color:var(--fg)!important}
+.nf-seal:focus-visible{outline:3px solid var(--acc)!important;outline-offset:2px!important}
 @media (max-width:400px){.bar a.b[href$="/search"]{font-size:0;padding:0;width:44px}
 .bar a.b[href$="/search"]::before{content:"";width:20px;height:20px;background:currentColor;%M_SEARCH%}}
 @media (max-width:340px){.bar{gap:4px;padding-left:8px}.bar .home{font-size:1rem}.bar a.b{padding:0 8px}.bar .leave{min-width:64px;padding:0 10px}}
@@ -408,6 +414,13 @@ KEEP = {"BOOK-MAP.md"}
 # Weather Service, a page nobody looks twice at on a work screen (with scripts on, it blanks the page as before).
 LEAVE_HREF = "https://www.weather.gov/"
 LEAVE_FIRST = True
+# Engine switches added after this skin's pass (design-stage audit, 12 Dec 2026): a search note for scripts off, unique
+# heading ids on the one-page book (8 ids were shared, so its in-page links could jump to the wrong chapter), and
+# tappable numbers on the one-page book as on the chapter pages.
+SEARCH_NOSCRIPT = (f'Search needs JavaScript, which is off in this browser. Every chapter is listed on '
+                   f'<a href="{BASE}/contents">the contents page</a>, by part, with the question it answers.')
+ALL_UNIQUE_IDS = True
+TELIFY_ALL = True
 
 
 def part_vars(part):

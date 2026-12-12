@@ -242,6 +242,11 @@ animation:none!important;transition:none!important;font:650 13px/1 var(--body)!i
 .nf-seal:hover{transform:none!important;border-color:var(--fg2)!important;color:var(--fg)!important;box-shadow:none!important}
 .nf-seal:focus-visible{outline:2px solid var(--fg)!important;outline-offset:2px!important}
 .nf-veil,.nf-veil.nf-veil-out{opacity:0!important;animation:none!important;transition:none!important;background:var(--bg)!important}
+/* belt and braces (design-stage audit, 12 Dec 2026): the house script still carries a reading-progress ribbon and a
+   scroll reveal. Neither is placed in this book today; if a house edit ever places them, this book still shows no
+   progress strip and never holds text back for the scroll (LO5) */
+.nf-ribbon{display:none!important}
+.nf-r,.nf-r.nf-in,.nf-pop{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
 ::view-transition-old(root),::view-transition-new(root){animation:none!important}
 /* the title: the part's name, the title in Fraunces, the reader's question in their own plain words, a rule in the
    part's ink. In the dark it sits under the v4 signal glow, which does not move */

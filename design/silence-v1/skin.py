@@ -414,6 +414,7 @@ LEAVE_FIRST = True
 SEARCH_NOSCRIPT = (f'Search needs JavaScript, which is off in this browser. Every chapter is listed on '
                    f'<a href="{BASE}/contents">the contents page</a>, by part, with the question it answers.')
 ALL_UNIQUE_IDS = True
+TELIFY_ALL = True         # design-stage audit, 12 Dec 2026: the one-page book's hotline numbers were plain text
 
 
 def part_vars(part):
