@@ -558,8 +558,15 @@
    "title": "The consent that isn't",
    "minutes": 8,
    "keyword": "do I have to accept cookies",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "should I accept or reject cookies",
+    "what happens if I reject cookies",
+    "do I have to agree to terms and conditions"
+   ],
+   "decoder": [
+    "buried-consent",
+    "cognitive-overload"
+   ],
    "heavy": false
   },
   {
@@ -569,8 +576,15 @@
    "title": "The desperation premium",
    "minutes": 8,
    "keyword": "personalized pricing",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is surveillance pricing",
+    "do online stores charge different prices",
+    "why are prices different on my phone"
+   ],
+   "decoder": [
+    "algorithmic-targeting-of-vulnerable-populations",
+    "manufactured-urgency"
+   ],
    "heavy": false
   },
   {
@@ -580,8 +594,15 @@
    "title": "Where the money actually goes",
    "minutes": 9,
    "keyword": "how much do creators make",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how much does YouTube pay creators",
+    "YouTube revenue share percentage",
+    "Etsy and Amazon seller fees"
+   ],
+   "decoder": [
+    "metric-masking",
+    "labor-extraction"
+   ],
    "heavy": false
   },
   {

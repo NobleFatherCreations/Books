@@ -71,6 +71,8 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - Web search may be exhausted for your session; fetch official pages directly, and never write from memory.
 - Names taken by 03-iii-a: Wes (45, auto-detailer, wife Tasha, Wichita), Danielle (27, dental hygienist, Fresno), Curtis (44, wrestling coach, Lincoln), Yolanda (58, school-bus dispatcher, Tulsa).
 - data-brokers is the definition home for 'data broker' (state-law sense) and holds the state registry facts; getting-off-data-broker-lists gives the steps. what-it-knows-and-what-it-infers is home to tracking pixels and the 'is my phone listening' question.
+- Names taken by 03-iii-b: Victor (70, retired machinist, Allentown), Ana (41, vet-clinic front desk, Grand Rapids) and coworker Pete, Mai (37, sewing-machine repairer, Portland ME).
+- Surveillance pricing (FTC 2025 study, state laws) lives in the-desperation-premium; creator payouts and platform fees in where-the-money-actually-goes. Link, don't restate.
 
 ## 3. How every chapter is built (the psychology, made visible)
 
@@ -188,7 +190,7 @@ grep -nE "[Cc]hapter (one|two|three|four|five|six|seven|eight|nine|ten|eleven|tw
 grep -nE "optimis|behaviour|organis|recognis|colour|favour|programme|centre|analys|\brota\b|redundan|postcode|fortnight|\bthe Codex\b" content/loop-v2/<your-file>.md   # none (slugs inside ch: links are fine)
 grep -nE "[0-9]{3}-[0-9]{3}-[0-9]{4}" content/loop-v2/<your-file>.md   # only §5 lines and 555-01xx scene numbers
 grep -niE "localStorage|sessionStorage|progress|% (read|done)|of 74|chapters left|streak" content/loop-v2/<your-file>.md   # each hit is a description of an app, never the book's own device
-grep -n "nobody designed\|no villain" content/loop-v2/*.md | wc -l   # 8 chapters at most, book-wide
+grep -n "nobody designed\|no villain" content/loop-v2/[0-9]*.md | wc -l   # 8 chapters at most, book-wide
 ```
 Edit only your file, plus appends to `FACTS-TO-CHECK.md` and `TERMS-NOTES.md`. Don't build, commit, push or deploy.
 

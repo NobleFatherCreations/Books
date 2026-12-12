@@ -56,3 +56,22 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Declared versus inferred data | generic distinction, defined here | n/a | n/a | what-it-knows-and-what-it-infers (home) |
 | Data broker (state-law sense) | statutory term: Vermont 9 V.S.A. § 2430, California Delete Act, Texas, Oregon (HB 2052, 2023) | Vermont year not checked; Oregon 2023 | https://sos.vermont.gov/corporations/other-services/data-brokers/ ; https://cppa.ca.gov/data_broker_registry/ | data-brokers (home) |
 | DROP (Delete Request and Opt-out Platform) | California Privacy Protection Agency, under the Delete Act | 2026 | https://privacy.ca.gov/drop/ | data-brokers |
+
+## 03-iii-b
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Consent by exhaustion | this book's own term (v4 text) | n/a | n/a | the-consent-that-isnt (home) |
+| Default effect (organ donation demonstration) | Eric J. Johnson and Daniel G. Goldstein demonstrated it with organ donation; coiner of the general term not verified | 2003 | https://business.columbia.edu/press-release/cbs-press-releases/opt-out-best-plan-donors | the-consent-that-isnt |
+| Consent (GDPR definition) | EU GDPR Art. 4(11) | 2016 | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679 | the-consent-that-isnt |
+| Consent management platform (CMP) | industry term; studied by Nouwens et al. | 2020 (study) | https://arxiv.org/abs/2001.02479 | the-consent-that-isnt |
+| Consent or pay (pay or consent) | EU usage for Meta's ad model; no single coiner | 2023-2025 | https://digital-markets-act.ec.europa.eu/commission-finds-apple-and-meta-breach-digital-markets-act-2025-04-23_en | the-consent-that-isnt |
+| Notice and choice | US privacy-policy approach; generic term, coiner not verified | n/a | https://www.congress.gov/crs_external_products/LSB/PDF/LSB10839/LSB10839.1.pdf | the-consent-that-isnt |
+| Symmetry in choice | California CCPA regulations, 11 CCR 7004 | 2023 (regs) | https://www.cppa.ca.gov/pdf/enfadvisory202402.pdf | the-consent-that-isnt |
+| Surveillance pricing (also personalized pricing) | term used by the FTC in its 6(b) orders; no single coiner found | 2024 | https://www.ftc.gov/node/85959 | the-desperation-premium (home) |
+| Price steering; price discrimination (online measurement) | Hannak, Soeller, Lazer, Mislove and Wilson used both; "price discrimination" is an older economics term, coiner not verified | 2014 | https://news.northeastern.edu/2014/10/23/ecommerce-study | the-desperation-premium |
+| Loyalty penalty; price walking | UK usage (FCA) | 2021 (rules) | https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets | the-desperation-premium |
+| Desperation premium | this book's own term (chapter title) | n/a | n/a | the-desperation-premium |
+| Unknown delta | ISBA and PwC | 2020 | https://www.isba.org.uk/system/files/media/documents/2020-12/executive-summary-programmatic-supply-chain-transparency-study.pdf | where-the-money-actually-goes |
+| Made-for-advertising (MFA) sites | ad-industry term; used in the ANA study | 2023 | https://ana.net/content/show/id/pr-2023-06-programmaticstudy | where-the-money-actually-goes |
+| Demand-side platform; supply-side platform | ad-industry terms; no single coiner | n/a | https://www.isba.org.uk/system/files/media/documents/2020-12/executive-summary-programmatic-supply-chain-transparency-study.pdf | where-the-money-actually-goes |
+| Follow the ad dollar | this book's tool for the chapter (not one of the seven named tools) | n/a | n/a | where-the-money-actually-goes |

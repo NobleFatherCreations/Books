@@ -209,3 +209,59 @@ Checked 12 December 2026 (web search budget was exhausted; every fact below was 
 - California Delete Act statute text (Civ. Code 1798.99.80) and SB 923 (2026) details: leginfo not reachable; definition worded from CalPrivacy, Vermont, Texas and Oregon pages.
 - Texas statute chapter number (Bus. & Com. Code ch. 509) not confirmed on the statutes site (host blocked).
 - Federal PADFA (2024) on brokers and foreign adversaries: not checked; left out.
+
+## 03-iii-b (Part III: the-consent-that-isnt, the-desperation-premium, where-the-money-actually-goes)
+
+Checked 12 December 2026 (web search and fetch of the URLs given).
+
+### the-consent-that-isnt
+- Pew, May 15-21 2023, 5,101 US adults: 56% frequently click "agree" without reading; 69% see policies as "just something to get past"; 67% understand little or nothing about what companies do with data. https://www.pewresearch.org/internet/2023/10/18/how-americans-view-data-privacy/
+- McDonald and Cranor 2008, I/S 4(3): reading policies "approximately 201 hours a year" (conclusion; Table 7 point estimate is 244, the paper is inconsistent); $781B national opportunity cost (not used). https://www.technologylawdispatch.com/wp-content/uploads/sites/54/2013/02/Cranor_Formatted_Final1.pdf
+- Nouwens et al. 2020 (CHI): five most popular CMPs on top 10,000 UK sites (n=680); 11.8% meet minimal requirements; 40-participant field experiment; removing opt-out from first page +22-23 points; banner vs barrier no effect. https://arxiv.org/abs/2001.02479
+- Johnson and Goldstein 2003, Science 302:1338; Germany 12% vs Austria 99.98% (figures as reported by Columbia Business School; Science page not fetchable, PMC3458339 confirms the opt-in/opt-out gap in general terms). https://business.columbia.edu/press-release/cbs-press-releases/opt-out-best-plan-donors
+- GDPR Art. 4(11) consent definition; Art. 7(3) "as easy to withdraw as to give consent"; Recital 32 "Silence, pre-ticked boxes or inactivity". Wording read via gdpr-info.eu and EUR-Lex (Recital 32). https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+- CJEU Planet49, C-673/17, Oct 1 2019 (Press Release 125/19): active consent; pre-ticked box invalid; applies whether or not personal data; duration and third-party access must be disclosed. https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf
+- European Commission, Apr 23 2025: Meta breached DMA (no equivalent less-personal-data option in its consent-or-pay model); €200M fine. https://digital-markets-act.ec.europa.eu/commission-finds-apple-and-meta-breach-digital-markets-act-2025-04-23_en
+- European Commission, Dec 8 2025: Meta committed to offer EU users less personalised ads option from January 2026. https://digital-markets-act.ec.europa.eu/meta-commits-give-eu-users-choice-personalised-ads-under-digital-markets-act-2025-12-08_en
+- CRS LSB10839 (Oct 12 2022): "no single comprehensive federal law governing how companies gather and use consumer data"; FTC treats breaking privacy-policy promises as deceptive. https://www.congress.gov/crs_external_products/LSB/PDF/LSB10839/LSB10839.1.pdf
+- FTC commercial surveillance ANPR (Fed. Reg. Aug 22 2022): "individual consumer consent may be irrelevant". Outcome of that rulemaking not checked; chapter says only that the FTC asked. https://downloads.regulations.gov/FTC-2022-0053-0001/content.htm
+- CPPA Enforcement Advisory 2024-02 (Sept 4 2024): Civ. Code 1798.140(h) "agreement obtained through use of dark patterns does not constitute consent"; 11 CCR 7004(a)(2) symmetry; "Accept All"/"Decline All" example. https://www.cppa.ca.gov/pdf/enfadvisory202402.pdf
+- CPPA v. Honda settlement, Mar 12 2025: $632,500; alleged privacy management tool not symmetrical. https://www.cppa.ca.gov/announcements/2025/20250312.html
+- GPC and state opt-out rights: linked to privacy-rights-requests, not restated.
+
+### the-desperation-premium
+- Hannak et al., IMC 2014: 16 sites (10 retailers, 6 travel); personalization on 9; Orbitz/Cheaptickets member prices; Expedia/Hotels.com steering; most experiments found nothing. https://news.northeastern.edu/2014/10/23/ecommerce-study
+- FTC 6(b) orders to eight companies on surveillance pricing, July 23 2024. https://www.ftc.gov/node/85959
+- FTC staff research summaries, Jan 17 2025: six intermediaries; at least 250 clients; "frequently use people's personal information to set targeted, tailored prices"; "down to their mouse movements on a webpage"; cart data; baby thermometer hypothetical; "specific skin types and skin tones"; vote 3-2. https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer
+- Ferguson dissent (with Holyoak): "far from a comprehensive report". https://ftc.gov/system/files/ftc_gov/pdf/surveillance-pricing-6b-research-summaries-ferguson-dissent-final.pdf
+- FTC proposed enforcement policy statement on personalized pricing, Aug 19 2026, vote 2-0: undisclosed collection or use "could violate the FTC Act"; Ferguson: FTC lacks authority to ban it in all circumstances; comments extended to Sept 25 2026. Whether finalized after September not found. https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-seeks-comment-enforcement-policy-statement-regarding-personalized-pricing ; https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-extends-public-comment-proposed-policy-statement-regarding-personalized-pricing
+- Consumer Reports and Groundwork Collaborative Instacart test (Dec 2025): four cities; nearly three-quarters of items priced differently; up to 23%. https://www.consumerreports.org/media-room/press-releases/2025/12/new-report-exposes-instacarts-hidden-price-games/
+- Instacart, Dec 22 2025: ending all item price tests; tests "never based on supply or demand, personal data, demographics, or individual shopping behavior". https://company.instacart.com/updates/ending-item-price-tests-on-instacart
+- UK FCA (May 2021): renewal price no higher than new-customer price from Jan 1 2022; 6 million loyal policyholders would have saved £1.2bn in 2018. https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets
+- New York Algorithmic Pricing Disclosure Act (GBL 349-a): effective Nov 10 2025; label "THIS PRICE WAS SET BY AN ALGORITHM USING YOUR PERSONAL DATA"; $1,000 per violation; AG complaint form. https://ag.ny.gov/press-release/2025/attorney-general-james-warns-new-yorkers-about-algorithmic-pricing-new-law-takes
+- NRF v. James dismissed by Judge Rakoff (reported Oct 10 2025; trade press, not the court record). Appeal status as of Dec 2026 not confirmed (an appellee brief was filed Feb 2026). https://www.retail-insight-network.com/news/court-rejects-retailers-bid-to-block-new-york-surveillance-pricing-law/
+- New York One Fair Price Act (S8623B/A9349B): passed Senate June 4 2026; "Delivered to Governor" Dec 11 2026; not signed as of Dec 12 2026. One site (stateofsurveillance.org) wrongly reports a June 17 signing. https://www.nysenate.gov/legislation/bills/2025/A9349
+- Maryland HB 895 (2026), ch. 154, approved Apr 28 2026, effective Oct 1 2026; food retailers and third-party delivery providers. https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0895?ys=2026RS
+- Connecticut HB 5563 (PA 26-130): signed by Gov. Lamont (2026); retail sellers and delivery services; effective date differs by source (CR and Sidley: July 1 2027; FPF pre-signing: Feb 1 2027); chapter says "in 2027". cga.ct.gov unreachable. https://advocacy.consumerreports.org/press_release/consumer-reports-statement-on-the-signing-of-connecticuts-surveillance-pricing-bill-into-law/ ; https://fpf.org/blog/third-times-the-charm-connecticut-enacts-annual-privacy-update/
+- New Jersey Fair Price Protection Act: signed July 23 2026; groceries and other necessities; loyalty programs and discounts not banned; electronic shelf label moratorium (not used). Effective date per Sidley Aug 1 2027 (not on the governor's page; not used). https://www.nj.gov/governor/news/2026/20260723a.shtml
+- California AG, Jan 27 2026: surveillance pricing sweep (retail, grocery, hotel) under CCPA purpose limitation. https://oag.ca.gov/news/press-releases/data-privacy-day-attorney-general-bonta-focuses-surveillance-pricing-compliance
+
+### where-the-money-actually-goes
+- ISBA/PwC (May 6 2020): 15 advertisers, 12 agencies, 5 DSPs, 6 SSPs, 12 publishers; 12% of impressions matched; publishers 51% on average; unknown delta 15% (0-86%). https://www.isba.org.uk/system/files/media/documents/2020-12/executive-summary-programmatic-supply-chain-transparency-study.pdf
+- ANA first look (June 19 2023): $88B open-web programmatic; MFA 21% of impressions, 15% of spend. https://ana.net/content/show/id/pr-2023-06-programmaticstudy
+- ANA complete report (Dec 2023): "Only 36 cents of every dollar that enters a demand-side platform (DSP) effectively reaches the consumer"; $22B efficiency gains (not used). https://ana.net/programmatic
+- YouTube YPP eligibility: 1,000 subscribers with 4,000 qualified watch hours (12 months) or 10M qualified Shorts views (90 days). https://support.google.com/youtube/answer/72851?hl=en
+- YouTube partner earnings overview: 55% Watch Page ads; 45% of Shorts Creator Pool allocation; 70% memberships, Super Chat, Super Stickers, Super Thanks. https://support.google.com/youtube/answer/72902?hl=en
+- YouTube's impact page: "over $100 billion to creators, artists, and media companies" in past four years (page lists 2022-2025; press in Sept 2025 said since 2021). https://www.youtube.com/howyoutubeworks/youtubes-impact/
+- TikTok Creator Rewards Program launch (Mar 18 2024): 18+, 10K followers, 100K views in 30 days, videos over one minute; no pay rate published. Current (Dec 2026) thresholds not rechecked. https://newsroom.tiktok.com/introducing-the-new-creator-rewards-program?lang=en
+- Etsy fees: $0.20 listing; 6.5% transaction; offsite ads 15%, or 12% at $10,000+ sales in prior 365 days; processing varies by bank location (US rate not on that page). https://www.etsy.com/legal/fees/
+- Amazon selling fees: Professional $39.99/month; Individual $0.99/item; referral fees by category, 15% flat in 15 categories incl. Home and Kitchen, Toys and Games. https://sell.amazon.com/pricing
+- Amazon Q3 2026 (quarter ended Sept 30 2026): third-party seller services $46,492M (commissions, fulfillment and shipping fees); advertising services $19,637M (incl. sponsored ads to sellers); total net sales $201,944M. Read from the Business Wire copy of Amazon's release; the sec.gov exhibit not fetched. https://www.financialcontent.com/article/bizwire-2026-10-29-amazoncom-announces-third-quarter-results
+
+### Left out or unverified (03-iii-b)
+- Colorado governor's June 2 2026 veto of a surveillance pricing ban (law-firm report only): left out.
+- FTC Instacart probe reports and Delta/Fetcherr airline pricing claims: not checked; left out.
+- v4 claims that repeat visits, device type or late-night shopping raise prices: no verified study; left out (Hannak et al. found device-based steering on Home Depot and Travelocity results, not prices).
+- EDPB guidance on "reject all" on the first layer of cookie banners; UK PECR cookie rules: not checked; left out.
+- Apple App Store and Google Play commissions, Twitch, Patreon and Substack splits: not checked; left out.
+- A typical creator's earnings: no primary figure found; chapter says the platforms don't publish one.
