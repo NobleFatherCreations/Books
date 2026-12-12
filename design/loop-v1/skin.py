@@ -680,7 +680,7 @@ def index_html():
             f'<ul class="where">{start_list}</ul></section>'
             f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
             f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="skip" for="q">Search the book</label>'
-            '<input id="q" type="search" placeholder="why can’t I stop scrolling" autocomplete="off"><button type="submit">Search</button></form></section>'
+            '<input id="q" type="search" placeholder="why can’t I stop scrolling…" autocomplete="off" spellcheck="false"><button type="submit">Search</button></form></section>'
             f'<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
             f'<p class="lede">{nparts.capitalize()} parts, then the back of the book. Every chapter stands alone, with its sources.</p>'
             f'{contents_list()}</section>'
@@ -706,3 +706,5 @@ def index_html():
 
 SEARCH_PRIVATE = True     # 12 Dec design audit: the search box sends no words to a server (engine reads them after "#", then wipes them)
 COUNT_ALL = True          # 12 Dec design audit: one counting rule everywhere (contents, index, share card): every chapter page in the plan
+SEARCH_SEALED = True      # skills sweep, 12 Dec: the search page's box has no name (Enter with scripts off sends no words) and no spellcheck
+HOUSE_VEIL = False        # skills sweep, 12 Dec: the house's page-change veil is hidden here, so its 190ms wait on every link goes too

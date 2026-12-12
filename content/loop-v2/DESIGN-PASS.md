@@ -116,3 +116,24 @@ The HTML is about 1.2 KB larger gzipped (tools script and CSS). A chapter's firs
 7. Windows High Contrast; reduced motion (nothing moves).
 
 Suggested decision-log entry (LO18): Under glass adopted; reveal removed; cover moved to Updates (keep or drop); Copy off the decoder.
+
+## Skills sweep (12 December 2026)
+
+The Loop's pass named every skill, but four only in a catch-all row ("nothing beyond the rows above": pick-ui-library, prototype, ui-ux-pro-max, web-design-guidelines) and none of the seven impeccable commands below. Those were run now; the rest stand from the pass. The stance outranks every skill: nothing counts, scores, stores or nudges. No browser here. Rebuilt with `pipeline.sh --book loop --fast` (exit 0, "fast run complete"); contrast 368, 0 failures; check-build 78/78.
+
+| Skill | What it found | What changed (or why nothing) |
+|---|---|---|
+| web-design-guidelines | The Vercel checklist, fetched and run over 78 pages. Both search boxes had spellcheck on (an enhanced spellchecker sends typed words to its maker's servers); the search page's box carried `name="q"`, so Enter with scripts off put the words in the address and the server's log; placeholder without "…"; 9 tables without tabular figures; hover colour not gated (colour only) | `spellcheck="false"` on the index box; new engine switch `SEARCH_SEALED`; placeholder ends in "…". Tabular figures left for a browser check of Public Sans's subset |
+| ui-ux-pro-max | `--design-system` proposed a testimonials carousel and Google Fonts by CDN: rejected (a carousel is the feed's own grammar). Domain searches: focus not obscured (met: 88px top, 104px bottom), stepper patterns (its "step 2 of 7" is the count the stance refuses; the pass's "Step n of the list" stays) | Nothing |
+| pick-ui-library | No library, as expected: the step-through and stop mark are 4.9 KB of plain JS; motion or Sonner would add a dependency and motion the book refuses | None |
+| prototype | Would build three versions of "Pick a place to stop" (a list of sections, a mark dragged into the text, one button per heading) behind the picker; needs a browser | Not run |
+| review-animations, web-perf (re-run on the house script) | The skin hid the house veil, but the house still held every internal link 190ms in browsers without view transitions (older iPhones), behind a veil it never shows | New engine switch `HOUSE_VEIL = False` removes the wait |
+| impeccable shape | The brief exists (three directions with cases for and against); nobody to interview in this run | Read, not run |
+| impeccable onboard | First value: the safety note, Start here and the short answer. **Finding:** this book has a router chapter (where-are-you-right-now), as the other three do, but its index offers no doors into it; a reader is one tap further from their situation. Doors are an offer, not a nudge, so the stance would allow them; the pass chose a short cover | Nothing: the owner's or the next pass's call |
+| impeccable overdrive | Needs proposals, a pick and a browser; any spectacle would be the machine the book takes apart | No spectacle |
+| impeccable init | The repo's PRODUCT.md is the Pattern Decoder's; this book's truth is BOOKS.md and the decision log (LO entries) | Not written: needs the owner's answers |
+| impeccable document | DESIGN.md would duplicate the palette `check-contrast.py` reads from `skin.py` | Not written |
+| impeccable extract | Shared patterns listed in the audit. One difference found: The Loop's print-one cleans up only on `afterprint`, while the other three also clean up on the next tap, for browsers that skip `afterprint` | Listed, not extracted |
+| impeccable live | Needs a browser and a dev server | Not run |
+
+**Still needs a browser:** page changes in Safari 16 (no wait); a second, whole-page print after Print this sheet on iOS (the `afterprint` gap); search with scripts off.

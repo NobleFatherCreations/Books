@@ -51,11 +51,14 @@ BOOK = {
                      "If someone is in danger right now, call 911."),
 }
 
-# Paper and ink. "warm" is the one safety colour (rust): Leave, the call-now list, warnings. "thread", "brass" and
+# Paper and ink. The light paper was #edf1e9 until the skills sweep of 12 Dec 2026: only delta-E 3.0 from The Loop's
+# #f5f1e8, so the two read as one cream. #e4eedf is a truer cheque green, delta-E 6.3 from The Loop, 9.4 from The Silence
+# and 10.0 from At Will (check-contrast.py holds it there); panel, card, hairline and band moved with it.
+# "warm" is the one safety colour (rust): Leave, the call-now list, warnings. "thread", "brass" and
 # "guil" (the engraved band) are drawn lines and marks, never text; "brassink" is the brass that text may use.
-LIGHT = {"bg": "#edf1e9", "panel": "#e2e8de", "card": "#f8faf5", "fg": "#17211b", "fg2": "#44544a", "line": "#c3cfc0",
+LIGHT = {"bg": "#e4eedf", "panel": "#d9e4d4", "card": "#f4f9f0", "fg": "#17211b", "fg2": "#44544a", "line": "#bac8b6",
          "thread": "#b39a58", "brass": "#856a1d", "brassink": "#664f12", "warm": "#9a3322", "leave": "#9a3322",
-         "guil": "#bccbb8"}
+         "guil": "#b4c4af"}
 DARK = {"bg": "#111813", "panel": "#172019", "card": "#1c2620", "fg": "#e4ebe4", "fg2": "#a6b6aa", "line": "#2d3b32",
         "thread": "#62573a", "brass": "#cfad57", "brassink": "#d8b660", "warm": "#f29c82", "leave": "#c0482e",
         "guil": "#2c3a30"}
@@ -192,7 +195,6 @@ animation:none!important;transition:none!important;font:700 13px/1 var(--body)!i
 .nf-seal:focus-visible{outline:3px solid var(--fg)!important;outline-offset:2px!important}
 .nf-veil,.nf-veil.nf-veil-out{opacity:0!important;animation:none!important;transition:none!important}
 ::view-transition-old(root),::view-transition-new(root){animation:none!important}
-@media (prefers-reduced-motion:no-preference){::view-transition-new(root){animation:st-fade 160ms ease-out both!important}}
 @keyframes st-fade{from{opacity:0}to{opacity:1}}
 /* the title band: the part's ink as a rule, then the engraved band, then the location, title and the reader's question */
 .sky{--rule:var(--acc);padding:4px 16px 0;background:var(--panel);box-shadow:inset 0 4px 0 var(--rule);border-bottom:1px solid var(--line)}
@@ -610,7 +612,7 @@ def index_html():
             f'<ul class="where">{start_list}</ul></section>'
             '<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
             f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="sr" for="q">Search the book</label>'
-            '<input id="q" type="search" placeholder="mom sent money to a stranger" autocomplete="off"><button type="submit">Search</button></form></section>'
+            '<input id="q" type="search" placeholder="mom sent money to a stranger…" autocomplete="off" spellcheck="false"><button type="submit">Search</button></form></section>'
             '<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
             f'<p class="lede">{total} chapters: {words.get(n_start, n_start)} to start, {n_body} in {nparts} parts, then '
             f'{words.get(n_back, n_back)} at the back of the book. Every chapter stands alone, with its sources.</p>'
@@ -630,10 +632,11 @@ def index_html():
 
 def share_card():
     """1200x630 share card on the book's own paper and ink, set in Hanken Grotesk (the OFL variable file in
-    tools/fonts/hankengrotesk), with the engraved band and the brass thread. No red: red is the way out.
+    tools/fonts/hankengrotesk), with the brass thread. No red: red is the way out. No engraved band either (skills
+    sweep, 12 Dec 2026): seen alone in a message thread, where bank-impersonation texts also land, a card edged in
+    cheque engraving could pass for a bank notice; on the page the book's own chrome says what it is.
     Run by build_book.py slowtake --og."""
     from PIL import Image, ImageDraw, ImageFont
-    import math
     n = len(PLAN["chapters"])                       # 75: four to start, 69 in the parts, two at the back (as the index says)
     W, H, SS = 1200, 630, 2                         # drawn at twice the size, then reduced, for smooth lines
     im = Image.new("RGB", (W * SS, H * SS), LIGHT["bg"])
@@ -644,13 +647,8 @@ def share_card():
         f = ImageFont.truetype(ttf, px * SS)
         f.set_variation_by_axes([wght])
         return f
-    ink, ink2, guil, brass, thread = LIGHT["fg"], LIGHT["fg2"], LIGHT["guil"], LIGHT["brass"], LIGHT["thread"]
+    ink, ink2, brass, thread = LIGHT["fg"], LIGHT["fg2"], LIGHT["brass"], LIGHT["thread"]
     d.rectangle([0, 0, W * SS, 8 * SS], fill=ACC["start"][0])
-    for band_y in (26, H - 40):                     # the engraved band, top and foot, as on a cheque's edge
-        for amp, per, ph, off in ((6, 24, 0, 0), (6, 24, math.pi, 0), (3, 48, 0, -3), (3, 48, math.pi, 3)):
-            cy = band_y + off
-            pts = [(x * SS, (cy + amp * math.sin(2 * math.pi * x / per + ph)) * SS) for x in range(0, W + 1, 2)]
-            d.line(pts, fill=guil, width=int(1.4 * SS))
     x0 = 96                                          # the thread, with its nodes, down the left
     d.rectangle([(x0 - 1) * SS, 56 * SS, (x0 + 1) * SS, (H - 62) * SS], fill=thread)
     for y, kind in ((116, "dot"), (238, "ring"), (420, "diamond")):
@@ -675,3 +673,5 @@ def share_card():
 
 SEARCH_PRIVATE = True     # 12 Dec design audit: the search box sends no words to a server (engine reads them after "#", then wipes them)
 COUNT_ALL = True          # 12 Dec design audit: one counting rule everywhere (contents, index, share card): every chapter page in the plan
+SEARCH_SEALED = True      # skills sweep, 12 Dec: the search page's box has no name (Enter with scripts off sends no words) and no spellcheck
+HOUSE_VEIL = False        # skills sweep, 12 Dec: the house's page-change veil is hidden here, so its 190ms wait on every link goes too

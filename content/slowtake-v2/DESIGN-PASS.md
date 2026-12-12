@@ -117,3 +117,42 @@ Design only; text frozen (ST14). Built into `library/_undeployed/slowtake-v5`; n
 6. Leave and Escape twice; Leave with scripts off opens weather.gov.
 7. `$` and é in the ext font with no font swap jump; © in the system face.
 8. Tablet at 20px, 200% zoom, and the dark paper's part inks.
+
+## Skills sweep (12 December 2026)
+
+None of the skills below had been run on this book (only gsap-core was). Each was read and run now. The stance outranks every skill: this book must never look like a monitoring tool. No browser here, so every check is structural. Rebuilt with `pipeline.sh --book slowtake --fast` (exit 0, "fast run complete"), share card with `build_book.py slowtake --og`; contrast 187 checked, 0 failures; check-build 79/79.
+
+**The two objections from the design-stage audit.**
+1. *Light paper 3.0 from The Loop's.* Shifted: bg #edf1e9 to #e4eedf, with panel, card, line and guilloche moved by the same step. ΔE is now 6.3 from The Loop, 9.4 from The Silence, 10.0 from At Will, and `check-contrast.py` now fails the build if any of those drops below 5. All contrast pairs still pass. The share card was rebuilt with the new paper.
+2. *The bank-cheque engraving cue.* Weighed. In the page it is not misleading: a 12px band at about 1.4:1, never behind text, with no bank name, logo, sign-in or account field, on a page that is plainly a book. So it stays. On the share card it was a risk: a card that looks cheque-engraved lands in message threads, which is where bank-impersonation texts arrive, and out of context it could pass for a bank notice. Softened: the share card no longer draws the band; the thread and the paper carry it.
+
+| Skill | What it found | What changed (or why nothing) |
+|---|---|---|
+| refactoring-ui | Diagnostic 7 of 8: one accent (rust) kept for safety, hierarchy by weight, rows not cards. Gap: 50 of 143 px spacing values off the 4/8 scale. The paper was only 3.0 from The Loop's | Paper shifted (objection 1). Spacing not snapped: needs a screenshot |
+| taste-skill | Its hero entrance, hover lifts and dealt moments would read as a product dashboard, which is what this book must not look like. Copy-lint on the index: 0 FAIL, 0 WARN | Nothing: stance wins |
+| ui-ux-pro-max | `--design-system` proposed a testimonials carousel and Google Fonts by CDN: rejected. Domain searches: focus not obscured (met: 72px top, 88px bottom), trust signals for a scam topic (a sober page, no badges) | Nothing beyond the rows below |
+| ux-heuristics | Score 9 of 10. Doors are the reader's questions; numbers gathered; Leave first. Gap: the index example was a generic instruction, not the reader's own words | Placeholder now "mom sent money to a stranger…" |
+| web-accessibility | Passes structurally: labels, live regions, 48px targets, forced-colours fallbacks, focus ring in body ink, focus not obscured | Nothing |
+| web-design-guidelines | The Vercel checklist, fetched and run over 79 pages. Both search boxes had spellcheck on, and an enhanced spellchecker sends typed words to its maker's servers; the search page's box carried `name="q"`, so Enter with scripts off put the words (often a parent's name or a bank) in the address and the server's log | `spellcheck="false"` on the index box; new engine switch `SEARCH_SEALED` |
+| review-animations | Every page change ran a 160ms fade (a view transition), plus the house veil's 190ms wait in browsers without view transitions. A reader in a hurry, calling a bank, pays that on every tap; it adds nothing a monitoring-free book needs | Page fade removed (the keyframes stay for the recall answer); new engine switch `HOUSE_VEIL = False` drops the wait |
+| web-perf | No trace tools. Static: index 27.3 KB gzip; JSON-LD is most of the inline script; cover lazy at the foot. **Most useful finding:** the link wait above, the one avoidable delay on every page | Fixed with `HOUSE_VEIL` |
+| ponytail-review | Lean. Print-one, the live region and the font sync repeat across skins; moving them is an engine change | Nothing cut |
+| pick-ui-library | No library, as expected: the tools are small forms over existing HTML | None |
+| prototype | Would build three versions of the cover doors behind the picker; needs a browser | Not run |
+| webapp-testing | Needs Playwright and Chromium: Leave first, tel links on a phone, print-one in three engines, the paper beside The Loop's on a real screen | Not run. `node --check` passes on every inline script |
+| gsap-frameworks | No framework, no library (no-CDN rule) | Not used |
+| gsap-performance | Nothing moves at rest | Not used |
+| gsap-plugins | Text and SVG effects would make it a show | Not used |
+| gsap-react | No React | Not used |
+| gsap-scrolltrigger | Scroll-driven motion reads as a dashboard | Not used |
+| gsap-timeline | No sequenced motion | Not used |
+| gsap-utils | No library to use it with | Not used |
+| impeccable shape | The brief exists (three directions, steelman, scores); nobody to interview in this run | Read, not run |
+| impeccable onboard | First value is the doors and the numbers; How to use this book explains Leave. A tour would be one more thing on screen | Nothing |
+| impeccable overdrive | Needs proposals, a pick and a browser; spectacle would cut against the sober paper | No spectacle |
+| impeccable init | The repo's PRODUCT.md is the Pattern Decoder's; this book's truth is BOOKS.md and this file | Not written: needs the owner's answers |
+| impeccable document | DESIGN.md would duplicate the palette `check-contrast.py` reads from `skin.py` | Not written |
+| impeccable extract | Shared patterns listed in the audit; extraction is an engine change | Listed, not extracted |
+| impeccable live | Needs a browser and a dev server | Not run |
+
+**Still needs a browser:** the new paper beside The Loop's on a real screen in light mode; page changes in Safari 16 (no wait, no fade); the share card in a message preview.

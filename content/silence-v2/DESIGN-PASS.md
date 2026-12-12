@@ -125,3 +125,38 @@ No browser was run in this pass.
 - How the rest mark renders.
 - Discreet mode.
 - Owner's call: the cover moved to the foot of the index.
+
+## Skills sweep (12 December 2026)
+
+The design-stage audit found ten installed design skills and seven impeccable commands never run on this book. Each was read and run below. The stance outranks every skill: draw no eye, keep nothing typed or findable. No browser here, so every check is structural. Rebuilt with `pipeline.sh --book silence --fast` (exit 0, "fast run complete"); contrast 0 failures; check-build 85/85.
+
+| Skill | What it found | What changed (or why nothing) |
+|---|---|---|
+| refactoring-ui | Diagnostic 7 of 8 (score 9): greyscale is the design, one 34rem column, labels quieter than text, no shadows. Gap: 33 of 128 px spacing values off the 4/8 scale (14, 10, 6px inside controls) | Nothing: the compact bar at 350px was fitted by arithmetic; snap it with a screenshot |
+| taste-skill | Its rules (a hero entrance, photographs, hover lifts, a dealt moment per page) are the opposite of "draw no eye". Copy-lint on the index: 2 FAIL ("leverage"; virtue words 7 times), 1 WARN; every hit is in a chapter title or question ("The children as leverage" is literal) | Nothing: stance wins; text frozen |
+| ui-ux-pro-max | `--design-system` proposed a testimonials carousel and Google Fonts by CDN: rejected. Domain searches: focus not obscured (already met: scroll padding top 72px, bottom 88px), destructive actions (none here: nothing typed to lose) | Nothing beyond the rows below |
+| ux-heuristics | Score 9 of 10. Doors by situation, Leave first, print announced, search note with scripts off. The open item is the owner's: "Copy a reply" leaves the reply in clipboard history (audit decision 2) | Nothing; still the owner's call |
+| web-accessibility | Passes structurally: lang, labels, live region, 44px targets, Help on 85/85 pages, focus not obscured, forced-colours fallbacks. Hover colour changes are not gated to fine pointers (colour only, no motion) | Nothing |
+| web-design-guidelines | The Vercel checklist, fetched and run over 85 pages. **Most useful finding for this book:** both search boxes had spellcheck on, and an enhanced spellchecker (Chrome, Edge) sends what is typed to its maker's servers, under "Nothing you type leaves this page". The search page's own box also carried `name="q"`, so Enter with scripts off put his words in the address and the server's log. 7 "..." are quotation cuts inside chapter text | `spellcheck="false"` on the index box; new engine switch `SEARCH_SEALED` (search page box: no name, no spellcheck). The placeholder is an instruction, not an example, so it keeps no "…" |
+| review-animations | The pass had turned off the house's view-transition blur, but not its dark veil: in browsers without view transitions a near-black veil faded over the slate page on every link, and the link waited 190ms. A flash at each tap is what this book must not do. Press: 100ms scale .98, fine | Veil hidden; new engine switch `HOUSE_VEIL = False` drops the wait. Then **Approve** |
+| web-perf | No trace tools. Static: index 24.6 KB gzip, one 20 KB font preload, cover lazy at the foot, ext fonts on 7 pages only. The 190ms link wait was the one avoidable delay | Fixed with `HOUSE_VEIL` |
+| ponytail-review | Lean. Its print-one script and live region repeat in three or four skins; moving them is an engine change | Nothing cut |
+| pick-ui-library | No library, as expected: Print-alone and the Copy announcement are about 20 lines; the list's picks are React packages | None |
+| prototype | Would build three versions of the index doors (plain list, two columns, a single question that opens the six) behind the picker; needs a browser | Not run |
+| webapp-testing | Needs Playwright and Chromium: Leave first, print-alone in three engines, search with scripts off (no `?q=` now), the Copy announcement, 320 and 375px | Not run. `node --check` passes on every inline script |
+| gsap-frameworks | No framework, no library (no-CDN rule) | Not used |
+| gsap-performance | Nothing moves at rest | Not used |
+| gsap-plugins | Text and SVG effects would draw the eye | Not used |
+| gsap-react | No React | Not used |
+| gsap-scrolltrigger | Scroll-driven motion would draw the eye | Not used |
+| gsap-timeline | No sequenced motion | Not used |
+| gsap-utils | No library to use it with | Not used |
+| impeccable shape | The brief exists (three directions, a dropped fourth, steelman); nobody to interview in this run | Read, not run |
+| impeccable onboard | First value is the six doors and the short answer; How to use this book explains Leave and Escape. A tour would be one more thing on screen | Nothing |
+| impeccable overdrive | Needs proposals, the owner's pick and a browser. In this book "extraordinary" can only be invisible: instant Leave, instant page change, nothing kept | No spectacle; the veil fix is the invisible kind |
+| impeccable init | The repo's PRODUCT.md is the Pattern Decoder's; this book's truth is BOOKS.md and the decision log | Not written: needs the owner's answers |
+| impeccable document | DESIGN.md would duplicate the palette in `skin.py` that `check-contrast.py` reads | Not written |
+| impeccable extract | Shared patterns listed in the audit; extraction is an engine change | Listed, not extracted |
+| impeccable live | Needs a browser and a dev server | Not run |
+
+**Still needs a browser:** page changes in Safari 16 and Firefox (no flash, no wait); search with scripts off (Enter does nothing harmful); spellcheck underlines gone in both boxes.

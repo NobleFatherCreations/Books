@@ -268,9 +268,15 @@ def search_html():
     idx = [{"s": s, "t": CH[s]["title"], "q": META[s]["question"],
             "k": " ".join([CH[s]["keyword"]] + CH[s]["keywords2"] + re.findall(r"^## (.+)$", META_BODY[s], re.M)),
             "a": META[s]["short"]} for s in ORDER]
+    # SEARCH_SEALED (skin switch, off by default): the search page's own box gets no name, so pressing Enter with
+    # scripts off sends no words to the server (onsubmit only runs with scripts), and spellcheck is off, because a
+    # browser's enhanced spellchecker sends what is typed in a checked field to its maker's servers.
+    sealed = getattr(K, "SEARCH_SEALED", False)
     inner = (f'<form class="find" action="{BASE}/search" method="get" role="search" onsubmit="return false">'
-             '<label class="skip" for="sq">Search the book</label><input id="sq" name="q" type="search" placeholder="Type it the way you’d say it" autocomplete="off">'
-             '<button type="button" id="sb">Search</button></form><p class="lede" style="color:var(--fg2)">Nothing you type is sent anywhere or saved.</p>'
+             '<label class="skip" for="sq">Search the book</label>'
+             + ('<input id="sq" type="search" placeholder="Type it the way you’d say it" autocomplete="off" spellcheck="false">' if sealed else
+                '<input id="sq" name="q" type="search" placeholder="Type it the way you’d say it" autocomplete="off">')
+             + '<button type="button" id="sb">Search</button></form><p class="lede" style="color:var(--fg2)">Nothing you type is sent anywhere or saved.</p>'
              + (f'<noscript><p class="lede">{K.SEARCH_NOSCRIPT}</p></noscript>' if getattr(K, "SEARCH_NOSCRIPT", "") else "") +   # a skin names what to do when search can't run (scripts off)
              '<ul class="results" id="res" aria-live="polite"></ul>'
              f'<script>var I={json.dumps(idx)};'
@@ -355,7 +361,13 @@ def main(argv):
             CH[s].setdefault("keywords2", [])
         META[s] = chs[s]["meta"]; META_BODY[s] = chs[s]["body"]
     HOUSE = SH.house(SLUG)
-    keep = {"index.html", "contents.html", "search.html", "all.html", "AUDIT.md", "DESIGN-STATE.md", "qa.js"} | set(getattr(K, "KEEP", ()))
+    if not getattr(K, "HOUSE_VEIL", True):   # a skin that hides the house's page-change veil sets HOUSE_VEIL = False to drop
+        hc, hh, hj, beacon = HOUSE           # the veil's click handler too: in browsers without view transitions it holds
+        hj, n = re.subn(r"document\.addEventListener\('click',function\(e\)\{\s*if\(nativeVT\|\|reduced\|\|.*?\},true\);",
+                        "", hj, count=1, flags=re.S)   # every internal link 190ms behind a veil the skin never shows
+        assert n == 1, "HOUSE_VEIL: the house veil's click handler was not found; check scripts/book/shell.py house()"
+        HOUSE = (hc, hh, hj, beacon)
+    keep ={"index.html", "contents.html", "search.html", "all.html", "AUDIT.md", "DESIGN-STATE.md", "qa.js"} | set(getattr(K, "KEEP", ()))
     for i, s in enumerate(ORDER, 1):
         S.write(OUT / f"{s}.html", page(s, chs[s], i))
         keep.add(f"{s}.html")

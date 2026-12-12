@@ -121,3 +121,15 @@ The owner's claim was that every design skill was run and audited, the best vers
 3. **Covers:** all four moved the cover to the foot of the index or into Updates.
 4. **One chapter-count rule.** The Silence og says 81 and its index 77. The Slow Take index says 75 and contents 71. The Loop contents says 71 and its plan has 74. At Will says 80 and its plan has 83.
 5. **weather.gov** as the Leave target.
+
+## Skills sweep (12 December 2026, later the same day)
+
+**Gap closed.** Every skill this audit found missing was read and run on each book it was missed on, and recorded in a "Skills sweep" table at the foot of each book's DESIGN-PASS.md (content/atwill-v2, silence-v2, slowtake-v2, loop-v2). Skills that need a browser or an install (prototype, webapp-testing, impeccable live) were not run; each row says what they need. Nothing deployed.
+
+**Fixed in all four:** the search page's box sent typed words to the address bar and the server's log on Enter with scripts off, and both search boxes left spellcheck on (an enhanced spellchecker sends typed text off the device); the house veil held every link 190ms in browsers without view transitions. At Will also lost its view-transition blur and its dark veil, gained bottom scroll padding (focus not obscured by the dock) and an Undo after Clear. The Silence lost its dark veil flash. The Slow Take lost its page fade.
+
+**Slow Take objections.** Light paper moved to #e4eedf (ΔE 6.3 from The Loop, now checked by its check-contrast.py; the distinctness table above is a snapshot from before). The engraved band stays in the page (not misleading there) and is gone from the share card, where it could pass for a bank notice in a message thread.
+
+**Engine:** two new default-off skin switches in scripts/book/build_book.py, `SEARCH_SEALED` and `HOUSE_VEIL`, both set in the four skins. Proof: "PROOF OK: 108 files identical".
+
+**What remains:** a browser pass for each book (listed per book); spacing off the 4/8 scale in all four (33 to 60 values each), to snap with screenshots; The Loop's index has no doors into its router chapter, and its print-one cleans up only on `afterprint` (owner's or next pass's call); tabular figures in tables (At Will, The Loop) once the font subsets are checked for them; dark Silence and dark Loop grounds are still ΔE 2.8 apart; owner decisions unchanged (Silence "Copy a reply"); extract candidates (Leave styling, flat seal, veil override, live region, print-one, font sync, contrast-check scaffolding) for a later engine pass.

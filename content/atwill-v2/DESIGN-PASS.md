@@ -118,3 +118,38 @@ Also: the house seal idled on a loop; og.png said "47 chapters" (there are 80).
 - Forced colours, reduced motion, axe, and the console free of errors.
 - Leave with scripts off, landing on weather.gov. Owner decision: keep weather.gov, or pick another neutral page.
 - Search does nothing with scripts off (engine, pre-existing).
+
+## Skills sweep (12 December 2026)
+
+The design-stage audit found ten installed design skills and seven impeccable commands never run on this book. Each was read and run below; no browser here, so every check is structural. Skin `design/atwill-v1/skin.py`, rebuilt with `pipeline.sh --book atwill --fast` (exit 0, "fast run complete"); contrast 100/100; Silence's and Slow Take's check-build.py pass on all 87 pages.
+
+| Skill | What it found | What changed (or why nothing) |
+|---|---|---|
+| refactoring-ui | Diagnostic 7 of 8 rows (score 9): hierarchy reads in greyscale (memo head, carbon is the only fill), 66ch measure, labels quieter than values, one shadow (the cover). Gap: 60 of 145 px spacing values sit off the 4/8 scale (14, 18, 10, 6px inside controls and cards) | Nothing: the bar and control padding were fitted to 320 and 375px by arithmetic; snapping them needs a screenshot. Listed for the browser pass |
+| taste-skill | Built for company sites: a hero entrance, photographs, hover lifts and "dealt moments" on every page, which would make a memo look like a product page. Its copy-lint (Node, no browser) on the index: 1 FAIL, "actually" 5 times, every hit in a chapter title or question. Gate and perf scripts need Chrome | Nothing: the stance wins, and chapter text is frozen |
+| ui-ux-pro-max | `--design-system` for a crisis reading guide returned a testimonials carousel, Google Fonts by CDN and Lora/Raleway: rejected (no CDN, no carousel). Domain searches gave two usable rules: offset sticky UI with scroll-padding (WCAG 2.4.11, AA); confirm or undo a destructive action | Both became fixes (rows below) |
+| ux-heuristics | Score 8 of 10. Severity 3: **Clear** on a sheet wiped every field at one tap, with no undo (Nielsen 3 and 5), and what it wipes is the reader's evidence. Severity 1: the search placeholder gave no sign it was only an example | Clear now turns into **Undo clear** for 10 seconds; the words are held in the page's memory only, never stored. Placeholder ends in "…" |
+| web-accessibility | WCAG 2.4.11 Focus Not Obscured: below 1100px the fixed dock (about 72px) covers the foot of the screen, and At Will was the only one of the four with no `scroll-padding-bottom`, so a link reached by keyboard could sit under it. The rest passes structurally: lang, labels, live region, 44px targets, Help in the same place on 87/87 pages | `scroll-padding-bottom:88px` |
+| web-design-guidelines | The Vercel checklist, fetched and run over 87 pages. Search boxes and sheet fields had spellcheck on (an enhanced spellchecker sends what is typed to its maker's server, beside the line "Nothing you type leaves this page"); the search page's box carried `name="q"`, so Enter with scripts off put the words in the address and the server log; 9 tables without tabular figures; placeholder without "…" | `spellcheck="false"` on the index box and every sheet field; new engine switch `SEARCH_SEALED` (search page box: no name, no spellcheck); placeholder. Tabular figures not added: the Spectral subsets may not carry `tnum` (check in a browser) |
+| review-animations | **Block.** The house page change still ran here: 190ms blur-out on an ease-in curve, then a 380ms blur-in (over the 300ms budget), and where view transitions are missing a dark veil faded over the white paper while every link waited 190ms. That broke the pass's own "motion: none unasked". Press scale on full-width rows (situations, Next) moved their edges about 10px | Page changes are instant: view transitions off, veil hidden, and new engine switch `HOUSE_VEIL = False` drops the 190ms wait. Press scale kept on buttons only. Then **Approve**: 140ms press, 180ms answer fade, ease-out curve, all off under reduced motion |
+| web-perf | No trace tools. Static: index 26.8 KB gzip; 2 font preloads (27 KB); cover above the fold with `fetchpriority="high"`, width and height; 21.7 of the 38 KB inline script is structured data. The one measurable cost was the 190ms held on every internal link in older browsers (for example iPhones that stop at iOS 16) | Fixed with `HOUSE_VEIL` |
+| ponytail-review | Skin JS and CSS lean. `.sky:has(.hrow){padding-bottom:0}` looked dead but overrides the shell's 44px, so it stays. The only cut is cross-book: font sync, the live region and print-one are written four times (about 40 lines net if moved to the engine) | Nothing cut: that is an engine change for all four books (see the audit) |
+| pick-ui-library | No library, as expected: Copy, Fill in and Print are about 40 lines of plain JS; the list's picks (Sonner, base-ui, motion) are React packages and would break no-dependency, no-CDN | None |
+| prototype | Would build three versions of one piece (the sheet: fields in the text, a one-question-at-a-time form, print only) behind the picker in PICKER.md and compare them at full size; needs a page server and a browser | Not run |
+| webapp-testing | Needs Playwright and Chromium: serve the build with `with_server.py`, check Leave is the first Tab stop, Copy, Fill in, Clear then Undo, Print this sheet, screenshots at 375 and 1440px, no `pageerror` | Not run (no browser). `node --check` passes on every inline script |
+| gsap-frameworks | No framework, no library (no-CDN rule) | Not used |
+| gsap-performance | Nothing animates at rest | Not used |
+| gsap-plugins | No SVG morphs or text effects wanted in a memo | Not used |
+| gsap-react | No React | Not used |
+| gsap-scrolltrigger | No scroll-driven motion (and it would make the book feel like a game) | Not used |
+| gsap-timeline | No sequenced motion | Not used |
+| gsap-utils | No library to use it with | Not used |
+| impeccable shape | An interview, then a brief. The brief exists (three directions, steelman, pick); nobody to interview in this run | Read, not run |
+| impeccable onboard | First value is the short answer under every title and the "Where are you right now?" list at the top of the index; How to use this book is one tap away. No tour is wanted | Nothing |
+| impeccable overdrive | Needs 2 or 3 proposals, the owner's pick and browser iterations. "Extraordinary" here is invisible: Leave and page changes that never hesitate (done above) | No spectacle: At Will must not look like a game |
+| impeccable init | Writes PRODUCT.md after an interview. The repo's PRODUCT.md is the Pattern Decoder's; this book's product truth is in BOOKS.md and its decision log | Not written: it needs the owner's answers |
+| impeccable document | DESIGN.md would copy the palette that `skin.py` holds and `check-contrast.py` reads, and a second copy drifts | Not written; this file is the record |
+| impeccable extract | Seven patterns repeat across the four skins (listed in the audit). Extracting them is an engine change, and the house rule is never to apply a pattern uniformly | Listed, not extracted |
+| impeccable live | Needs a browser and a dev server for the overlay | Not run |
+
+**Still needs a browser:** Clear then Undo with VoiceOver (the label change and the announcement); a focused link near the dock at 768px; page changes in Safari 16 (no veil, no wait); the spacing snap.

@@ -122,7 +122,7 @@ CSS = """
 :root{color-scheme:light dark;%LIGHT%;--disp:'BookSerif',Georgia,serif;--body:'BookSerif',Georgia,serif;
 --mono:'BookMono',ui-monospace,Menlo,Consolas,monospace;--sans:var(--body);--ease-out:cubic-bezier(.23,1,.32,1);--col:44rem}
 @media (prefers-color-scheme:dark){:root{%DARK%}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:72px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:72px;scroll-padding-bottom:88px}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 1.125rem/1.62 var(--body);text-rendering:optimizeLegibility;font-kerning:normal}
 @media (min-width:700px){body{font-size:1.1875rem}}
 a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:.18em}a:hover{text-decoration-thickness:2px}
@@ -145,6 +145,9 @@ background:var(--bg)!important;border:1px solid var(--line)!important;color:var(
 transition:none!important;font:600 13px/1 var(--sans)!important;letter-spacing:.04em!important}
 .nf-seal:hover{transform:none!important;border-color:var(--fg2)!important;box-shadow:none!important;color:var(--fg)!important}
 .nf-seal:focus-visible{outline:3px solid var(--acc)!important;outline-offset:2px!important}
+/* page changes are instant: no house blur between pages, no dark veil over office paper (skills sweep, 12 Dec 2026) */
+.nf-veil,.nf-veil.nf-veil-out{opacity:0!important;animation:none!important;transition:none!important}
+::view-transition-old(root),::view-transition-new(root){animation:none!important}
 @media (max-width:400px){.bar a.b[href$="/search"]{font-size:0;padding:0;width:44px}
 .bar a.b[href$="/search"]::before{content:"";width:20px;height:20px;background:currentColor;%M_SEARCH%}}
 @media (max-width:340px){.bar{gap:4px;padding-left:8px}.bar .home{font-size:1rem}.bar a.b{padding:0 8px}.bar .leave{min-width:64px;padding:0 10px}}
@@ -299,7 +302,7 @@ html:has(.disc[aria-pressed=true]) .cover img{visibility:hidden}
 /* motion: only what the reader asks for, and none of it under reduced motion */
 @media (prefers-reduced-motion:no-preference){
 .bar a.b,.where a,.next a,.find button,.aw-b,.dv-copy,.dock a,.dock button{transition:background-color .2s ease,border-color .2s ease,color .2s ease,transform .14s var(--ease-out)}
-.bar a.b:active,.where a:active,.next a:active,.find button:active,.aw-b:active,.dv-copy:active,.dock a:active,.dock button:not(.leave):active{transform:scale(.97)}
+.bar a.b:active,.find button:active,.aw-b:active,.dv-copy:active,.dock a:active,.dock button:not(.leave):active{transform:scale(.97)}
 details.sources summary::before,details.more summary::before{transition:transform .2s var(--ease-out)}
 ul.sort details[open] p{animation:aw-in .18s var(--ease-out)}}
 @keyframes aw-in{from{opacity:0;transform:translateY(-3px)}}
@@ -386,7 +389,7 @@ D.querySelectorAll('.blk-sheet').forEach(function(sh){var lis=sh.querySelectorAl
 lis.forEach(function(li){var w=D.createTreeWalker(li,NodeFilter.SHOW_TEXT),n,list=[];while((n=w.nextNode()))if(/_{3,}/.test(n.nodeValue))list.push(n);
 list.forEach(function(t){var parts=t.nodeValue.split(/_{3,}/),f=D.createDocumentFragment();parts.forEach(function(p,i){f.appendChild(D.createTextNode(p));if(i<parts.length-1){
 var lab=(p.trim()||li.textContent.split('_')[0].trim()).replace(/^[-–\s]+/,'').replace(/[:.\s]+$/,'');
-var x=D.createElement('input');x.type='text';x.autocomplete='off';x.setAttribute('autocapitalize','sentences');x.setAttribute('aria-label',lab||'Your answer');f.appendChild(x)}});
+var x=D.createElement('input');x.type='text';x.autocomplete='off';x.spellcheck=false;x.setAttribute('autocapitalize','sentences');x.setAttribute('aria-label',lab||'Your answer');f.appendChild(x)}});
 t.parentNode.replaceChild(f,t)})});
 var note=D.createElement('p');note.className='aw-note';note.textContent='You can fill this in here. Nothing you type is saved or sent, and it clears when you close or reload the page.';
 var h=sh.querySelector('h2');sh.insertBefore(note,h?h.nextSibling:sh.firstChild);
@@ -395,7 +398,12 @@ function text(){var out=[];sh.querySelectorAll('h2,li').forEach(function(el){var
 s=s.replace(/\s+/g,' ').trim();if(s)out.push(el.tagName==='LI'?'- '+s:(out.length?'\n':'')+s)});return out.join('\n')}
 if(CB){var c=btn('Copy as text','aw-copy','Copy this sheet as text');c.onclick=function(){copy(text(),c,'Sheet copied. Paste it into your own email or notes, not a work account.')};a.appendChild(c)}
 var p=btn('Print this sheet','aw-print aw-quiet');p.onclick=function(){unprint();H.classList.add('print-one');sh.classList.add('printing');window.print()};a.appendChild(p);
-var r=btn('Clear','aw-quiet','Clear what you typed in this sheet');r.onclick=function(){sh.querySelectorAll('input').forEach(function(x){x.value=''});say('Sheet cleared.')};a.appendChild(r);
+var r=btn('Clear','aw-quiet','Clear what you typed in this sheet'),kept=null;
+function rest(){kept=null;r.textContent='Clear';r.setAttribute('aria-label','Clear what you typed in this sheet')}
+r.onclick=function(){var ins=sh.querySelectorAll('input');clearTimeout(r._u);
+if(kept){ins.forEach(function(x,i){x.value=kept[i]||''});rest();say('Sheet brought back.');return}
+kept=[].map.call(ins,function(x){return x.value});if(!kept.join(''))return rest();ins.forEach(function(x){x.value=''});
+r.textContent='Undo clear';r.setAttribute('aria-label','Undo clear');say('Sheet cleared. Undo clear brings it back for ten seconds.');r._u=setTimeout(rest,10000)};a.appendChild(r);
 sh.appendChild(a)});
 })();
 </script>"""
@@ -474,7 +482,7 @@ def index_html():
             f'{where}</section>'
             f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
             f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="skip" for="q">Search the book</label>'
-            '<input id="q" type="search" placeholder="my boss keeps changing my targets" autocomplete="off"><button type="submit">Search</button></form></section>'
+            '<input id="q" type="search" placeholder="my boss keeps changing my targets…" autocomplete="off" spellcheck="false"><button type="submit">Search</button></form></section>'
             f'<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
             f'<p class="lede">{len(PLAN["chapters"])} chapters: three to start, then {n} in eight parts. Every chapter stands alone, with sources and the law it rests on.</p>'
             f'<ul class="where" style="margin-bottom:28px"><li><a href="{BASE}/how-to-use-this-book">How to use this book</a></li>'
@@ -526,3 +534,5 @@ CSS = re.sub(r"\s*\n\s*", "", re.sub(r"/\*.*?\*/", "", CSS, flags=re.S))
 
 SEARCH_PRIVATE = True     # 12 Dec design audit: the search box sends no words to a server (engine reads them after "#", then wipes them)
 COUNT_ALL = True          # 12 Dec design audit: one counting rule everywhere (contents, index, share card): every chapter page in the plan
+SEARCH_SEALED = True      # skills sweep, 12 Dec: the search page's box has no name (Enter with scripts off sends no words) and no spellcheck
+HOUSE_VEIL = False        # skills sweep, 12 Dec: the house's page-change veil is hidden here, so its 190ms wait on every link goes too

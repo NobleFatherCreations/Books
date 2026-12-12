@@ -165,6 +165,7 @@ animation:none!important;transition:none!important;font:600 13px/1 var(--body)!i
 .nf-seal:hover{transform:none!important;border-color:var(--fg2)!important;box-shadow:none!important;color:var(--fg)!important}
 .nf-seal:focus-visible{outline:2px solid var(--fg)!important;outline-offset:2px!important}
 ::view-transition-old(root),::view-transition-new(root){animation:none!important}
+.nf-veil,.nf-veil.nf-veil-out{opacity:0!important;animation:none!important;transition:none!important}
 /* the title: a location line, the title at a speaking size, the reader's own question, then a rule with the rest under it */
 .sky{padding:32px 16px 0}
 .sky .in,.wrap{max-width:var(--col);margin:0 auto;position:relative}
@@ -481,7 +482,7 @@ def index_html():
             f'Not in the US? <a href="{BASE}/outside-the-us">Outside the US</a> has your country’s lines.</p></section>'
             f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
             f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="sr" for="q">Search the book</label>'
-            '<input id="q" type="search" placeholder="Type it the way you’d say it" autocomplete="off"><button type="submit">Search</button></form></section>'
+            '<input id="q" type="search" placeholder="Type it the way you’d say it" autocomplete="off" spellcheck="false"><button type="submit">Search</button></form></section>'
             f'<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
             f'<p class="lede">{len(PLAN["chapters"])} chapters: {words.get(len(PARTS["start"]["chapters"]), len(PARTS["start"]["chapters"]))} to start, {n} in {nparts} parts, then {words.get(n_back, n_back)} at the back of the book. '
             'Every chapter stands alone, with its sources.</p>'
@@ -532,3 +533,5 @@ def share_card():
 SEARCH_PRIVATE = True     # 12 Dec design audit: the search box sends no words to a server (engine reads them after "#", then wipes them)
 SHARE = False             # 12 Dec design audit: no "Share this page" (a copied or shared link naming the book can be found later)
 COUNT_ALL = True          # 12 Dec design audit: one counting rule everywhere (contents, index, share card): every chapter page in the plan
+SEARCH_SEALED = True      # skills sweep, 12 Dec: the search page's box has no name (Enter with scripts off sends no words) and no spellcheck
+HOUSE_VEIL = False        # skills sweep, 12 Dec: the house's page-change veil is hidden here, so its 190ms wait on every link goes too

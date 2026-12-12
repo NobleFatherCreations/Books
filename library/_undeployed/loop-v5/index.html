@@ -200,7 +200,7 @@
 <body>
 <header class="bar"><a class="leave" href="https://www.weather.gov/" data-leave rel="noreferrer" aria-label="Leave this page now">Leave</a><a class="skip" href="#text">Skip to the text</a><a class="home" href="/loop">The Loop</a><a class="b" href="/loop/search">Search</a><a class="b" href="/loop/if-its-happening-right-now">Help</a></header>
 <div class="sky" role="region" aria-label="Title"><div class="cover"><svg class="mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><path d='M35 22a13 13 0 11-4.2-9.6'/><path d='M31.5 3.5V13h-9.4'/><circle cx='22' cy='22' r='3.4' fill='black' stroke='none'/></svg><h1>The Loop</h1><p class="sub">The machine that learns you</p><p class="q">How feeds, apps and ad systems are built to hold your attention, what that does to you, and what you can change. Explained by how the machine works, not by how scary it is.</p><p class="stance">This book uses none of the tools it describes: no streaks, no progress bar, no badges, no saved place, nothing stored on your device.</p></div></div>
-<main id="text"><div class="safe" role="note" aria-label="If it’s urgent"><p>If you or someone else is in danger right now, call <a class="tel" href="tel:911">911</a>. If you’re thinking about not being here, call or text <a class="tel" href="tel:988">988</a>. If someone is threatening to share an image of you, or money is leaving your account right now, go to <a href="/loop/if-its-happening-right-now">If it’s happening right now</a>.</p><p>The <b>Leave</b> button at the top clears this page, and so does pressing Escape twice.</p></div><section class="sec" aria-labelledby="st-h"><h2 id="st-h">Start here</h2><p class="lede">No account and nothing to sign up for. The site counts visits anonymously; the book keeps no record of what you read.</p><ul class="where"><li><a href="/loop/where-are-you-right-now">Where are you right now?</a></li><li><a href="/loop/if-its-happening-right-now">If it&#x27;s happening right now</a></li><li><a href="/loop/how-to-use-this-book">How to use this book</a></li></ul></section><section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p><form class="find" action="/loop/search" method="get" role="search"><label class="skip" for="q">Search the book</label><input id="q" type="search" placeholder="why can’t I stop scrolling" autocomplete="off"><button type="submit">Search</button></form></section><section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2><p class="lede">Eleven parts, then the back of the book. Every chapter stands alone, with its sources.</p><ol class="path">
+<main id="text"><div class="safe" role="note" aria-label="If it’s urgent"><p>If you or someone else is in danger right now, call <a class="tel" href="tel:911">911</a>. If you’re thinking about not being here, call or text <a class="tel" href="tel:988">988</a>. If someone is threatening to share an image of you, or money is leaving your account right now, go to <a href="/loop/if-its-happening-right-now">If it’s happening right now</a>.</p><p>The <b>Leave</b> button at the top clears this page, and so does pressing Escape twice.</p></div><section class="sec" aria-labelledby="st-h"><h2 id="st-h">Start here</h2><p class="lede">No account and nothing to sign up for. The site counts visits anonymously; the book keeps no record of what you read.</p><ul class="where"><li><a href="/loop/where-are-you-right-now">Where are you right now?</a></li><li><a href="/loop/if-its-happening-right-now">If it&#x27;s happening right now</a></li><li><a href="/loop/how-to-use-this-book">How to use this book</a></li></ul></section><section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p><form class="find" action="/loop/search" method="get" role="search"><label class="skip" for="q">Search the book</label><input id="q" type="search" placeholder="why can’t I stop scrolling…" autocomplete="off" spellcheck="false"><button type="submit">Search</button></form></section><section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2><p class="lede">Eleven parts, then the back of the book. Every chapter stands alone, with its sources.</p><ol class="path">
 <li id="part-i" style="--pa:var(--a-i)"><h3 id="ph-i"><small>PART I</small>The machine that has no motive</h3><ol>
 <li><a href="/loop/you-are-reading-this-on-it"><b>You are reading this on it</b><span>Why can’t I stop checking my phone, even when I don’t want to?</span></a></li>
 <li><a href="/loop/nobody-designed-this"><b>Nobody designed this</b><span>Are apps designed to be addictive, or did they just turn out that way?</span></a></li>
@@ -433,19 +433,7 @@
   var veil=root.querySelector('.nf-veil');
   var nativeVT = !!document.startViewTransition &&
                  CSS.supports('view-transition-name','nf-seal');
-  document.addEventListener('click',function(e){
-    if(nativeVT||reduced||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
-    var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
-    if(!a||a.target==='_blank')return;
-    var href=a.getAttribute('href');
-    if(!href||href.charAt(0)==='#'||/^(mailto|tel|javascript):/.test(href))return;
-    var u;try{u=new URL(a.href,location.href)}catch(_){return}
-    if(u.origin!==location.origin)return;
-    if(u.pathname===location.pathname&&u.hash)return;
-    e.preventDefault();
-    veil.classList.add('nf-veil-out');
-    setTimeout(function(){location.href=a.href},190);
-  },true);
+  
   window.addEventListener('pageshow',function(e){
     if(e.persisted)veil.classList.remove('nf-veil-out')});
 })();

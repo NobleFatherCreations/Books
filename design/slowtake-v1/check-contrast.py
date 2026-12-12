@@ -71,5 +71,24 @@ for mode, P, i in (("light", LIGHT, 0), ("dark", DARK, 1)):
     else:
         check("dark checkbox tick (paper on ink, darkest part)", P["bg"], min((v[1] for v in ACC.values()), key=lum), 3)
 
+# Distinct papers (skills sweep, 12 Dec 2026): the light paper must read as its own paper beside its siblings', not
+# as one cream. CIE76 delta-E, read from each sibling's skin.py; 5 is the floor (The Loop's was 3.0 before the shift).
+def _lab(h):
+    h = h.lstrip("#"); c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    c = [x / 12.92 if x <= .04045 else ((x + .055) / 1.055) ** 2.4 for x in c]
+    xyz = ((c[0] * .4124 + c[1] * .3576 + c[2] * .1805) / .95047, c[0] * .2126 + c[1] * .7152 + c[2] * .0722,
+           (c[0] * .0193 + c[1] * .1192 + c[2] * .9505) / 1.08883)
+    f = [t ** (1 / 3) if t > .008856 else 7.787 * t + 16 / 116 for t in xyz]
+    return 116 * f[1] - 16, 500 * (f[0] - f[1]), 200 * (f[1] - f[2])
+
+
+for sib in ("loop", "silence", "atwill"):
+    st = ast.parse((Path(__file__).resolve().parents[1] / f"{sib}-v1/skin.py").read_text())
+    other = next(ast.literal_eval(a.value) for a in st.body if isinstance(a, ast.Assign)
+                 for t in a.targets if isinstance(t, ast.Name) and t.id == "LIGHT")["bg"]
+    de = sum((x - y) ** 2 for x, y in zip(_lab(LIGHT["bg"]), _lab(other))) ** .5
+    fail = de < 5; bad += fail; n += 1
+    print(f"{'light paper apart from ' + sib:52} {LIGHT['bg']} vs {other}: dE {de:5.1f} (need 5){'  FAIL' if fail else ''}")
+
 print(f"CHECKED: {n}  FAILURES: {bad}")
 sys.exit(1 if bad else 0)

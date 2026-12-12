@@ -389,19 +389,7 @@
   var veil=root.querySelector('.nf-veil');
   var nativeVT = !!document.startViewTransition &&
                  CSS.supports('view-transition-name','nf-seal');
-  document.addEventListener('click',function(e){
-    if(nativeVT||reduced||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
-    var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
-    if(!a||a.target==='_blank')return;
-    var href=a.getAttribute('href');
-    if(!href||href.charAt(0)==='#'||/^(mailto|tel|javascript):/.test(href))return;
-    var u;try{u=new URL(a.href,location.href)}catch(_){return}
-    if(u.origin!==location.origin)return;
-    if(u.pathname===location.pathname&&u.hash)return;
-    e.preventDefault();
-    veil.classList.add('nf-veil-out');
-    setTimeout(function(){location.href=a.href},190);
-  },true);
+  
   window.addEventListener('pageshow',function(e){
     if(e.persisted)veil.classList.remove('nf-veil-out')});
 })();
