@@ -112,7 +112,8 @@ def loc_line(c):
     p = PARTS[c["part"]]
     k = p["chapters"].index(c["slug"]) + 1   # position within the part (plans that number chapters across the whole book still read right)
     head = f'{part_label(c["part"])}: {html.escape(p["title"])}' if c["part"] in ROMAN else html.escape(p["title"])
-    return f'<a href="{BASE}#part-{c["part"]}">{head}</a>, chapter {k} of {len(p["chapters"])}'
+    pos = f', chapter {k} of {len(p["chapters"])}' if getattr(K, "POSITION", True) else ""   # a skin sets POSITION = False to drop "chapter k of n" (The Loop keeps no position counter)
+    return f'<a href="{BASE}#part-{c["part"]}">{head}</a>{pos}'
 
 
 def part_label(pid):

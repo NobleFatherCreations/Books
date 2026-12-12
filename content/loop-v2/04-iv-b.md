@@ -370,7 +370,7 @@ The pattern fits the design. When the next profile is always one swipe away, a f
 
 Scammers make profiles, match, and build trust over weeks. The FTC lists the signs: they want to move you off the app, they talk often but can't meet, and once trust is built they ask for money, or offer to help you invest in crypto or stocks.
 
-The investment version is often called "pig butchering," after fattening a hog before slaughter. FinCEN, the Treasury's financial crimes office, says these scams are run largely by criminal groups in Southeast Asia that use victims of labor trafficking to reach people.
+The investment version is often called "pig butchering," a translation of the Chinese scammers' own term, *sha zhu pan*: fatten the hog before the slaughter. FinCEN, the Treasury's financial crimes office, says these scams are run largely by criminal groups in Southeast Asia that use victims of labor trafficking to reach people.
 
 In 2023, the UN human rights office reported that at least 120,000 people in Myanmar and another 100,000 in Cambodia may be held and forced to run online scams.
 

@@ -390,3 +390,12 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Release rechecks: IRS IP PIN online downtime (to mid-January 2027); the CFA statement that no US rule refunds tricked payments; UK Report Fraud hours; Eldercare Locator hours.
 - [ ] Re-render og.png properly once make_og can run (it was repainted by hand from 45 to 75).
 - [ ] Shared engine: every book built by scripts/book/shell.py carries data-nf-page="silence" in the catalogue chrome (house() reads library/silence/index.html). Nothing reads the attribute, but set it per book next time Long After is rebuilt.
+
+## The Loop remake (frozen 12 Dec 2026, not deployed)
+- [ ] Browser checks (375/1440 px, console, overflow, reduced motion, light and dark) on library/_undeployed/loop-v5: Chromium isn't available in the writing session.
+- [ ] Owner's look at the scene label "Invented person. Real mechanics." and the two renamed titles ("The first weeks of cutting back", "Feeds and elections").
+- [ ] Owner's call on the visit-counter wording in how-to-use-this-book (LO9).
+- [ ] Release rechecks (fast-moving, dated "as of December 2026"): ReportFraud.ftc.gov live (proxy blocked it; a stored copy showed a funding-lapse notice); NY One Fair Price Act (A9349) signing; Rocket Money order signed by a judge; NY DFS BNPL rules; Massachusetts SJC on Kalshi and the other circuit cases; CFTC event-contract rule effective date; ad-tech remedies (only press coverage found, no court order); Match $14M order still proposed; Goodhart and Strathern quotes on a primary page (paywalled).
+- [ ] Tap-to-call: check 844-878-2274, 1-800-MY-RESET and 678-678 become tel: links once a browser can run.
+- [ ] Re-render og.png properly once make_og can run (it was repainted by hand from 47 to 74).
+- [ ] Public Sans Italic ships as a 108 KB TTF (no woff2 converter here); the one-page book has 3 duplicate ids (engine).

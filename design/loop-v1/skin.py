@@ -36,8 +36,8 @@ index.html) plus Public Sans Italic from tools/fonts/public-sans (TTF: no woff2 
 BOOK = {
     "slug": "loop", "title": "The Loop", "version": "v5",
     "published": "2026-08-05",          # the earliest dated release in sites.json (v2); v1's date was never recorded
-    "description": ("A free book on how feeds, apps and ad systems are built to hold attention: variable reward, dark "
-                    "patterns, data brokers, AI chatbots, kids and teens online, and what you can change."),
+    "description": ("A free book on how feeds, apps and ads are built to hold your attention: dark patterns, "
+                    "data brokers, AI chatbots, kids online, and what you can change."),
     "genre": ["Technology", "Psychology", "Media studies"],
     "about": ["Algorithmic manipulation", "Dark patterns", "Attention economy", "Recommendation algorithms",
               "Persuasive technology", "Surveillance advertising", "Data brokers", "Kids and teens online"],
@@ -399,6 +399,7 @@ CSS = (CSS + COVER_CSS).replace("%LIGHT%", _vars(LIGHT)).replace("%DARK%", _vars
 
 # ---------------------------------------------------------------- hooks the engine calls (scripts/book/build_book.py)
 PROGRESS = False          # LO5: no scroll progress bar (the engine drops div.prog)
+POSITION = False          # LO5: no "chapter k of n" position counter (the engine drops it from the location line)
 OG_ALT = "The Loop by Shae Stovell: the machine that learns you. A free book on how apps and feeds hold attention"
 HELP_SLUG = SAFETY
 ABOUT_SLUG = "how-to-use-this-book"
@@ -474,12 +475,12 @@ def index_html():
             f'<p class="lede">{nparts.capitalize()} parts, then the back of the book. Every chapter stands alone, with its sources.</p>'
             f'{contents_list()}</section>'
             '<section class="sec updates" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
-            f'<p class="lede"><b>v5 · December 2026.</b> The remake. The book is being rewritten for readers in the US, with EU '
+            f'<p class="lede"><b>v5 · December 2026.</b> The remake. The book is rewritten for readers in the US, with EU '
             f'and UK rules named where they are the ones platforms follow, and reorganized into {nparts} parts, growing from '
             f'47 chapters to {len(ORDER)} pages, with every old address kept. New parts cover AI chatbots and feeds, kids and '
             'teens, and getting your data back. Rebuilt chapters open with a two-minute version and end with one small step; '
             'fast-moving facts are dated. The questions at the end of a chapter show their answers with a tap and keep no '
-            'score. Same typefaces and colours, a light page as well as the dark one, and still nothing that counts, tracks '
+            'score. Same typefaces and colors, a light page as well as the dark one, and still nothing that counts, tracks '
             'or keeps score.</p>'
             '<p class="lede">v4 · 21 November 2026. Every chapter got its own page, with links to the matching patterns in '
             'the Pattern Decoder, and the book got its signed cover.</p>'
