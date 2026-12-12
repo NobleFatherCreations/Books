@@ -692,8 +692,15 @@
    "title": "The manufactured want",
    "minutes": 8,
    "keyword": "stop impulse buying online",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to spot fake reviews",
+    "do influencers have to disclose ads",
+    "ftc fake review rule"
+   ],
+   "decoder": [
+    "manufactured-scarcity",
+    "parasocial-manipulation-engineering"
+   ],
    "heavy": false
   },
   {
@@ -703,8 +710,14 @@
    "title": "Buy now, pay later",
    "minutes": 6,
    "keyword": "buy now pay later risks",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "does affirm report to credit bureaus",
+    "buy now pay later late fees",
+    "buy now pay later loan stacking"
+   ],
+   "decoder": [
+    "anchoring"
+   ],
    "heavy": false,
    "new": true
   },
@@ -715,8 +728,16 @@
    "title": "Optimized against your success",
    "minutes": 8,
    "keyword": "are dating apps designed to keep you single",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is tinder rigged",
+    "how to spot a romance scammer on hinge",
+    "match group ftc settlement"
+   ],
+   "decoder": [
+    "intermittent-reinforcement-push-pull",
+    "catfishing",
+    "pig-butchering-long-con-digital-fraud"
+   ],
    "heavy": false
   },
   {

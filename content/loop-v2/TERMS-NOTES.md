@@ -91,3 +91,20 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Self-exclusion | state gaming-regulator program term | n/a | https://gaming.ny.gov/voluntary-self-exclusion | sports-betting-in-your-pocket |
 | Event contract | CFTC term | n/a | https://www.cftc.gov/LearnandProtect/PredictionMarkets | prediction-markets-and-sweepstakes-casinos |
 | Dual-currency system (online sweepstakes game) | New York statute S5935 | 2025 | https://www.nysenate.gov/legislation/bills/2025/S5935 | prediction-markets-and-sweepstakes-casinos |
+
+## 04-iv-b
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| The interval test | this book's own tool | n/a | n/a | the-manufactured-want (home) |
+| Informed want; manufactured want | this book's own terms (v4 text) | n/a | n/a | the-manufactured-want |
+| Para-social interaction | Donald Horton and R. Richard Wohl | 1956 | https://www.proquest.com/docview/1301432096 | the-manufactured-want (credited at first use; home is parasocial-capture) |
+| Cooling-Off Rule | FTC rule name | n/a | https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help | the-manufactured-want |
+| Buy now, pay later (BNPL); pay-in-four | industry terms; CFPB definition ("a type of installment loan") | n/a | https://www.consumerfinance.gov/ask-cfpb/what-is-a-buy-now-pay-later-bnpl-loan-en-2119 | buy-now-pay-later (home) |
+| Loan stacking | industry and regulator usage (CFPB 2022 report); no single coiner found | 2022 (CFPB use) | https://www.consumerfinance.gov/about-us/newsroom/cfpb-study-details-the-rapid-growth-of-buy-now-pay-later-lending/ | buy-now-pay-later (home) |
+| Liquidity flypaper effect | Marco Di Maggio, Emily Williams, Justin Katz | 2022 | https://www.nber.org/papers/w30508 | buy-now-pay-later |
+| Deferred Payment Credit | UK FCA regulatory term for interest-free BNPL | 2026 (regulated from 15 July) | https://www.fca.org.uk/consumers/buy-now-pay-later | buy-now-pay-later |
+| Intermittent reinforcement | Charles B. Ferster and B. F. Skinner (credited as in 02-ii-a) | 1957 | source as logged for 02-ii-a (Schedules of Reinforcement); not re-fetched here | optimised-against-your-success (home is variable-reward) |
+| Rejection mind-set | Tila M. Pronk and Jaap J. A. Denissen | 2020 | https://research-portal.uu.nl/en/publications/a-rejection-mind-set-choice-overload-in-online-dating/ | optimised-against-your-success |
+| Pig butchering | translated scam-world term; FinCEN explains it as "fattening a hog before slaughter"; no single coiner verified | 2023 (FinCEN alert) | https://www.fincen.gov/news/news-releases/fincen-issues-alert-prevalent-virtual-currency-investment-scam-commonly-known | optimised-against-your-success |
+| "Designed to be deleted" | Hinge's own slogan | n/a | https://apps.apple.com/app/hinge/id595287172 | optimised-against-your-success |

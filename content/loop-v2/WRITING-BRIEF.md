@@ -76,6 +76,8 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - Problem gambling helpline is 1-800-MY-RESET (1-800-697-3738), see §5; 1-800-GAMBLER is explained once in sports-betting-in-your-pocket. Never print the old line as the national helpline.
 - Names taken by 04-iv-a: Rosa (46, order picker, Ontario CA), Marcus (27, forklift driver, Paterson NJ).
 - The Part IV 'Four products, one shape' compare table is in prediction-markets-and-sweepstakes-casinos; don't add a second.
+- Names taken by 04-iv-b: Delia (court stenographer, Sacramento), Sione (line cook, Salt Lake City), Corinne (respiratory therapist, divorced, Rapid City).
+- The interval test is defined in the-manufactured-want; BNPL facts (CFPB rule and its withdrawal, NY law) live in buy-now-pay-later; the Match/FTC settlement lives in optimised-against-your-success.
 
 ## 3. How every chapter is built (the psychology, made visible)
 
