@@ -16,3 +16,5 @@ Items the writers could not settle, for the audit fix pass.
 - Fix pass: the APS directory line (napsa-now.org) appears in 24 chapters; §5 places it in 4. Keep it where §5 says and where a chapter truly needs it; elsewhere link to adult-protective-services.
 - Fix pass: the sort-recall lead-in 'cover the page and answer first what' is in 14 chapters; vary it.
 - Fix pass: 'a second opinion that isn't the family's' link title in 13 chapters; vary the link text.
+- Decided (13-back): the back pages' references to the ledger (an objection's answer, a glossary entry) are reference, not ledger pointers; they don't count toward the pointer limit.
+- Fix pass: representative-payee-and-va-fiduciary links am-i-the-one-benefiting though not marked ledger; check the pointer count.
