@@ -182,7 +182,11 @@
    "title": "Where are you right now?",
    "minutes": 6,
    "keyword": "elderly parent being scammed what to do",
-   "keywords2": [],
+   "keywords2": [
+    "my mom is being scammed what do i do",
+    "who to call about elder financial abuse",
+    "worried about elderly parent finances"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
@@ -194,8 +198,15 @@
    "title": "If it's happening right now",
    "minutes": 6,
    "keyword": "parent being scammed right now",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "my dad is on the phone with a scammer",
+    "scammer sending courier to pick up cash",
+    "how to stop a wire transfer scam"
+   ],
+   "decoder": [
+    "fear-installation",
+    "manufactured-urgency"
+   ],
    "heavy": true,
    "new": true
   },
@@ -206,8 +217,13 @@
    "title": "How to use this book",
    "minutes": 6,
    "keyword": "elder financial abuse help for families",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "elder financial abuse guide for families",
+    "is my parent being exploited or am i overreacting"
+   ],
+   "decoder": [
+    "infantilization"
+   ],
    "heavy": false,
    "new": true
   },
@@ -218,7 +234,12 @@
    "title": "Outside the US",
    "minutes": 6,
    "keyword": "elder financial abuse help outside the US",
-   "keywords2": [],
+   "keywords2": [
+    "elderly parent scammed uk who to call",
+    "elder abuse helpline canada",
+    "elder abuse helpline australia",
+    "report elder financial abuse ireland"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true

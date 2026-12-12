@@ -200,3 +200,7 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Implementation intentions: Gollwitzer 1993 (described), 1999 (summary). https://cancercontrol.cancer.gov/brp/constructs/implementation_intentions/ii5.html
 - Specified adult: FINRA Rule 2165, effective Feb 5, 2018. https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165
 - Labeling as Identity Warfare; "I Know Best" Paternalism / Velvet Glove Control: Pattern Decoder page names. Chapter: what-this-book-might-have-wrong.
+
+## 00-start
+- No new coined terms. The start pages name the book's own tools (the pause rule, the two questions, the record, the threshold, the ledger) and link their home chapters, already logged above.
+- Pattern Decoder: this library's own reference (instruments/playbook), named in how-to-use-this-book; not an outside coinage.

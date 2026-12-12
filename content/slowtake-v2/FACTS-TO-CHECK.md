@@ -841,3 +841,54 @@ Every line below was read on the official or primary page in December 2026. Noth
 - Representative payee program start year and HECM start year: not checked; no year given.
 - Hoovering (Decoder term) origin: not checked; not given an entry.
 - Mild cognitive impairment, testamentary capacity, quitclaim and transfer-on-death deeds: no entry (no coiner; legal or clinical terms covered in their chapters).
+
+## 00-start
+
+All read on the official page in December 2026 (fetch dates 9-12 Dec). Nothing written from memory.
+
+### US lines and routes (where-are-you-right-now, if-its-happening-right-now)
+- National Elder Fraud Hotline 833-FRAUD-11 / 833-372-8311, Monday-Friday 10 a.m.-6 p.m. ET, case manager helps report; English, Spanish, other languages: https://ovc.ojp.gov/program/stop-elder-fraud/providing-help-restoring-hope
+- Eldercare Locator 1-800-677-1116, call or text; no hours on the home page: https://eldercare.acl.gov/
+- NAPSA state-by-state APS directory still at napsa-now.org; NAPSA doesn't investigate cases: https://www.napsa-now.org/help-in-your-area/
+- 911 calls "with few exceptions ... cannot be transferred to other towns, cities or states"; dial the 10-digit law enforcement number for the area where help is needed, usually on local police or sheriff websites (NEW home: if-its-happening-right-now): https://911.gov/calling-911/frequently-asked-questions
+- FTC what to do if scammed: gift card issuer at the number on the back, say a scammer tricked you, ask for refund; payment app reverse; crypto exchange or ATM operator; mailed cash USPIS: https://consumer.ftc.gov/articles/what-do-if-you-were-scammed
+- IC3 elder fraud: wire recall and hold harmless letter, act quickly; Elder Fraud Hotline helps file: https://www.ic3.gov/crimeinfo/elderfraud
+- FBI: "Never disclose your home address or agree to meet with unknown individuals to deliver cash or precious metals" (I-012924-PSA): https://www.ic3.gov/PSA/2024/PSA240129 ; courier PSA 2026 gives no police advice: https://www.ic3.gov/PSA/2026/PSA260615
+- FBI Buffalo (Sept 30, 2021): grandparent-scam calls should be reported "to their local police department"; couriers collect cash at the house: https://www.fbi.gov/contact-us/field-offices/buffalo/news/press-releases/fbi-buffalo-field-office-alerts-public-to-rise-in-grandparent-scams
+- CISA: "If you are on your home computer or a laptop, disconnect your computer from the internet": https://www.cisa.gov/news-events/news/recovering-viruses-worms-and-trojan-horses
+- National Domestic Violence Hotline 1.800.799.SAFE (7233), text START to 88788, 24/7/365: https://www.thehotline.org/
+- 988 Suicide & Crisis Lifeline: "Contact 988 at any time for help if a friend is struggling": https://988lifeline.org/help-someone-else/
+- Google Chrome Incognito: no record of sites visited after the session; downloads and bookmarks kept; employer, school, ISP may see activity: https://support.google.com/chrome/answer/95464
+- Leave button and Escape twice: from the book's own shell (scripts/book/shell.py, build_book.py), not an outside source.
+
+### Outside the US (outside-the-us)
+- UK Report Fraud replaced Action Fraud for England, Wales and Northern Ireland (published 4 Dec 2025); Scotland reports to Police Scotland on 101: https://www.reportfraud.police.uk/news/report-fraud-service-goes-live/
+- Report Fraud phone 0300 123 2040, Monday-Friday 8am-8pm: https://www.reportfraud.police.uk/guide-to-reporting/
+- UK 999 emergencies, 101 non-emergency: https://www.police.uk/pu/contact-us/
+- 159 connects to "more than 99% of the UK's retail bank current accounts"; "cannot be spoofed or impersonated": https://stopscamsuk.org.uk/159
+- Hourglass helpline 0808 808 8141, free, confidential; free text 078 6005 2906: https://www.wearehourglass.org/what-do-about-abuse . CONFLICT: that page says Monday-Friday 9am-5pm; the home and FAQ pages label it "247 Helpline". No hours given in the text. The Long After (12-tools) says Hourglass is "open day and night": owner to align.
+- Scotland: report concerns to the local authority, anonymously if wished (19 Feb 2026): https://www.gov.scot/news/adult-support-and-protection/
+- Wales: reports go to the local authority (Wales Safeguarding Procedures): https://safeguarding.wales/en/adu-i/adu-i-a2/a2-p5/
+- Northern Ireland: local HSC trust, "ask for the adult protection or safeguarding co-ordinator"; theft and fraud also to police: https://www.nidirect.gov.uk/articles/recognise-and-report-elder-abuse
+- Find your local council (postcode search): https://www.gov.uk/find-local-council
+- Samaritans 116 123, free, 24 hours: https://www.samaritans.org/
+- Canadian Anti-Fraud Centre 1-888-495-8501, Monday-Friday 10 am-4:45 pm ET; online reportcyberandfraud.canada.ca; "contact your local police as soon as possible" (page modified 2025-11-27): https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm
+- Canada 9-1-1; provincial lines incl. Ontario Seniors Safety Line 1-866-299-1011 (24/7, multilingual), BC Seniors Abuse and Information Line 1-866-437-1940 (page modified July 21, 2026): https://www.canada.ca/en/public-health/services/health-promotion/stop-family-violence/services.html
+- 9-8-8: Suicide Crisis Helpline, call or text, 24/7/365: https://988.ca/
+- Australia 000; Scamwatch: contact bank or card provider now to stop transactions; police report for cybercrime via cyber.gov.au: https://www.scamwatch.gov.au/report-a-scam
+- IDCARE individual helpline 1800 595 160: https://www.idcare.org/
+- 1800ELDERHelp (1800 353 374): free call, redirects to the state or territory elder abuse line; not a crisis service; hours vary: https://www.ag.gov.au/rights-and-protections/protecting-rights-older-australians
+- Lifeline 13 11 14, text 0477 13 11 14: https://www.lifeline.org.au/
+- Ireland 112 or 999; HSE Safeguarding and Protection Teams by region; HSE Live 1800 700 700, Mon-Fri 8am-8pm, Sat 9am-5pm: https://www2.hse.ie/complaints-feedback/report-a-concern-about-a-vulnerable-adult/
+- Ireland: tell bank or card provider immediately; "Report the incident to your local Garda station as a criminal matter": https://www.citizensinformation.ie/en/consumer/buying-digital-content-and-services/scams-and-fraud/ ; safeguarding teams in every region: https://www.citizensinformation.ie/en/birth-family-relationships/older-people/elder-abuse/
+- NZ Elder Abuse Response Service 0800 32 668 65, text 5032, free, confidential, 24 hours; 111 in danger: https://www.superseniors.msd.govt.nz/our-work/raising-awareness-of-elder-abuse/elder-abuse-response-service
+- NZ after a scam: contact bank immediately; Police 105: https://www.consumerprotection.govt.nz/general-help/scamwatch/scammed-take-action
+- NZ 1737, call or text, free, 24/7: https://1737.org.nz/
+
+### Left out
+- Garda fraud pages (garda.ie would not load: robots check failed); Citizens Information used instead.
+- Netsafe phone or text number: not shown on its home page; left out.
+- Australia "ReportCyber" by name and the 1300 CYBER1 hotline: cyber.gov.au would not load; the text says "a police report online through cyber.gov.au", as Scamwatch words it.
+- Quebec's elder abuse line and other provinces' numbers not on the canada.ca page: left out; the page is named as the list.
+- Hourglass hours (conflict above).
+- Whether a relative can file with IC3 on an older person's behalf: IC3's page doesn't say (home: if-they-choose-to-stay).
