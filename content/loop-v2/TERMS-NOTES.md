@@ -75,3 +75,19 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Made-for-advertising (MFA) sites | ad-industry term; used in the ANA study | 2023 | https://ana.net/content/show/id/pr-2023-06-programmaticstudy | where-the-money-actually-goes |
 | Demand-side platform; supply-side platform | ad-industry terms; no single coiner | n/a | https://www.isba.org.uk/system/files/media/documents/2020-12/executive-summary-programmatic-supply-chain-transparency-study.pdf | where-the-money-actually-goes |
 | Follow the ad dollar | this book's tool for the chapter (not one of the seven named tools) | n/a | n/a | where-the-money-actually-goes |
+
+## 04-iv-a
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Algorithmic management | Min Kyung Lee, Daniel Kusbit, Evan Metsky, Laura Dabbish | 2015 | https://minlee.ischool.utexas.edu/materials/Publication/2015-CHI_algorithmic_management.pdf | algorithmic-management |
+| Coercive control | Evan Stark (book title; concept developed earlier in the field) | 2007 | https://ojp.gov/ncjrs/virtual-library/abstracts/coercive-control-how-men-entrap-women-personal-life | algorithmic-management |
+| Deactivation | gig-platform term; used in Minnesota and Seattle rules | n/a | https://dli.mn.gov/tnc | algorithmic-management |
+| Bias audit | New York City Local Law 144 | 2021 (law); enforced 2023 | https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page | algorithmic-management |
+| Loot box | games-industry term; no single coiner | n/a | https://www.esrb.org/news/in-game-purchases-includes-random-items/ | the-gambling-convergence |
+| Near miss | gambling-research term; study cited is Clark et al. | 2009 (study) | https://pmc.ncbi.nlm.nih.gov/articles/PMC2658737 | the-gambling-convergence |
+| Whale | casino slang, used in Close et al. title | 2021 (study) | https://pureportal.bcu.ac.uk/en/publications/secondary-analysis-of-loot-box-data-are-high-spending-whales-weal/ | the-gambling-convergence |
+| Vig, vigorish; parlay | betting terms; no coiner | n/a | n/a | sports-betting-in-your-pocket |
+| Self-exclusion | state gaming-regulator program term | n/a | https://gaming.ny.gov/voluntary-self-exclusion | sports-betting-in-your-pocket |
+| Event contract | CFTC term | n/a | https://www.cftc.gov/LearnandProtect/PredictionMarkets | prediction-markets-and-sweepstakes-casinos |
+| Dual-currency system (online sweepstakes game) | New York statute S5935 | 2025 | https://www.nysenate.gov/legislation/bills/2025/S5935 | prediction-markets-and-sweepstakes-casinos |

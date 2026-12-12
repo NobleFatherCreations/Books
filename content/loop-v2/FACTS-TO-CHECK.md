@@ -265,3 +265,73 @@ Checked 12 December 2026 (web search and fetch of the URLs given).
 - EDPB guidance on "reject all" on the first layer of cookie banners; UK PECR cookie rules: not checked; left out.
 - Apple App Store and Google Play commissions, Twitch, Patreon and Substack splits: not checked; left out.
 - A typical creator's earnings: no primary figure found; chapter says the platforms don't publish one.
+
+## 04-iv-a (Part IV: algorithmic-management, the-gambling-convergence, sports-betting-in-your-pocket, prediction-markets-and-sweepstakes-casinos)
+
+### algorithmic-management
+- Lee, Kusbit, Metsky, Dabbish (CHI 2015) define algorithmic management as software algorithms that "assume managerial functions"; 21 drivers and 12 passengers interviewed. https://minlee.ischool.utexas.edu/materials/Publication/2015-CHI_algorithmic_management.pdf
+- Evan Stark, Coercive Control (2007), NCJ 218941; abstract: author is a forensic social worker; intimidation, isolation and control. https://ojp.gov/ncjrs/virtual-library/abstracts/coercive-control-how-men-entrap-women-personal-life
+- NYC Local Law 144: DCWP said it would enforce from July 5, 2023; bias audit within one year before use; public summary; notice 10 business days before use. https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page
+- Illinois HB 3773 amends the Human Rights Act from Jan 1, 2026: no AI use with discriminatory effect in hiring, promotion, discipline, discharge; no ZIP code as proxy; notice required. https://www.crowell.com/en/insights/client-alerts/artificial-intelligence-in-employment-update-illinois-requires-notice-and-prohibits-discriminatory-impact-in-use-of-ai
+- Mobley v. Workday (N.D. Cal.): May 16, 2025 Judge Rita Lin preliminarily certified nationwide ADEA collective (applicants 40+); Workday disputes. https://www.hklaw.com/en/insights/publications/2025/05/federal-court-allows-collective-action-lawsuit-over-alleged
+- Mobley: March 6, 2026 ruling that applicants can bring ADEA disparate-impact claims; amended complaint March 27, 2026; Workday denies. https://www.hrdive.com/news/workday-plaintiffs-submit-amended-complaint-reupping-physical-disability-and-state-law-bias-claims/814227/
+- California AB 701: from Jan 1, 2022; 100+ at one warehouse or 1,000+ statewide; written quota; no quota preventing meal/rest breaks or bathroom incl. travel time; request quota and last 90 days of work-speed data; 21 days to respond; rebuttable presumption of retaliation within 90 days. https://www.dir.ca.gov/dlse/FAQ_warehousequotas.htm
+- New York Warehouse Worker Protection Act: same thresholds; no discipline for undisclosed quotas or quotas without proper breaks; work-speed data for current and former employees. https://dol.ny.gov/warehouse-worker-protection-act
+- Minnesota TNC drivers: from Dec 1, 2024 written deactivation policy, written notice with reason, at least 30 days to appeal. https://dli.mn.gov/tnc
+- Seattle App-Based Worker Deactivation Rights Ordinance: effective Jan 1, 2025; policy, notice before most deactivations, records, challenge within 90 days of notice. https://www.seattle.gov/laborstandards/ordinances/app-based-worker-deactivation-rights-ordinance
+- Oregon predictive scheduling: retail/hospitality/food, 500+ employees worldwide, 14 days' notice, extra pay for changes. https://www.oregon.gov/boli/workers/pages/predictive-scheduling.aspx
+- EU Platform Work Directive 2024/2831 of 23 Oct 2024: human decision to restrict/suspend/terminate; explanation and human review; transposition by 2 Dec 2026. https://eur-lex.europa.eu/EN/legal-content/summary/working-conditions-in-platform-work.html
+- GDPR Article 22 (paraphrased, text not re-read). https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+
+### the-gambling-convergence
+- ESRB label "In-Game Purchases (Includes Random Items)", April 13, 2020. https://www.esrb.org/news/in-game-purchases-includes-random-items/
+- Clark et al. 2009, Neuron 61(3):481-490; 40 undergraduates (exp. 1); near misses less pleasant, increased desire to play only with personal control. https://pmc.ncbi.nlm.nih.gov/articles/PMC2658737
+- Close et al. 2021, Addictive Behaviors 117:106851; 7,771 buyers; ~5% ≈ half of loot box revenue; a third of them problem gamblers. https://pureportal.bcu.ac.uk/en/publications/secondary-analysis-of-loot-box-data-are-high-spending-whales-weal/ and https://www.plymouth.ac.uk/news/research-shows-links-between-loot-boxes-and-problem-gaming
+- Belgian Gaming Commission report (Naessens, April 2018): Overwatch, FIFA 18, CS:GO paid loot boxes are games of chance. https://www.skadden.com/-/media/files/publications/2019/08/video-gaming-egaming-law-update/fn12_onderzoeksrapportlootboxenengelspublicatie.pdf?la=en
+- Raad van State, 9 March 2022: FIFA packs not a standalone game of chance; Ksa penalty revoked. https://www.raadvanstate.nl/actueel/nieuws/@130206/dwangsom-onterecht-opgelegd-loot-boxes/
+- UK: 2022 conclusion that loot boxes don't meet Gambling Act 2005 definition; July 18, 2023 industry principles (under-18 consent, probability disclosures). https://www.gov.uk/guidance/loot-boxes-in-video-games-update-on-improvements-to-industry-led-protections
+- UK DCMS Dec 4, 2026 four-point plan (age assurance, risk awareness, information, monitoring and reporting). https://www.gov.uk/government/news/government-steps-up-industry-pressure-on-loot-box-protections
+- Australia from Sept 22, 2024: paid loot boxes minimum M; simulated gambling R 18+. https://www.classification.gov.au/about-us/media-and-news/news/new-classifications-for-gambling-content-video-games
+- Brazil Lei 15.211 of Sept 17, 2025, Art. 20 loot box ban in games aimed at or likely accessed by minors; in force March 17, 2026 (Art. 41-A as amended by Lei 15.352/2026). https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm
+- FTC/Epic Dec 19, 2022: $245M refunds (dark patterns, one-press charges incl. waking from sleep, locked accounts of disputers), $275M COPPA penalty. https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations
+- FTC/HoYoverse (Cognosphere) Jan 17, 2025: proposed order, $20M penalty, under-16 parental consent, odds and exchange-rate disclosure; "confusing virtual currency system". https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental
+- National Problem Gambling Helpline is 1-800-MY-RESET (1-800-697-3738), call/text/chat, 24/7, free, confidential, run by NCPG (announced Jan 29, 2026). https://www.ncpgambling.org/news/1-800-my-reset-announcement/
+- 1-800-GAMBLER run by the Council on Compulsive Gambling of New Jersey; free and confidential in NJ and much of the US. https://www.nj.gov/humanservices/dmhas/crisis/gambling
+
+### sports-betting-in-your-pocket
+- -110 arithmetic (52.4% break-even; ~4.5c hold; parlays ~9c, ~13c, ~17c; $10 three-leg at -110 pays ~$69.60 vs fair $80): computed, not sourced. Recheck math.
+- NY AG Feb 10, 2022: losing "risk-free" bet "becomes a credit that can only be used to gamble on the platform"; $1,000 bonus requiring "play through $25,000". https://ag.ny.gov/press-release/2022/consumer-alert-attorney-general-james-warns-new-yorkers-deceptive-online-sports
+- NCSL July 29, 2026: 39 states + DC allow sports betting; Colorado: no push/text soliciting bets or deposits, six deposits per 24h, no credit cards, no targeting under 21. https://www.ncsl.org/resources/details/how-state-policy-initiatives-can-reduce-problem-gambling
+- NCSL March 27, 2024: 27 states allowed online betting. https://www.ncsl.org/state-legislatures-news/details/sports-betting-on-the-rise-as-states-let-gamblers-wager-online
+- Murphy v. NCAA decided May 14, 2018. https://supreme.justia.com/cases/federal/us/584/16-476
+- Pew Oct 2, 2025 (July 8-Aug 3, 2025, n=9,916): 22% bet past year (19% in 2022); men under 30 36%; online 10% (6%); men under 30 online 21%; 47% of men under 30 say bad for society (22% in 2022). https://www.pewresearch.org/short-reads/2025/10/02/americans-increasingly-see-legal-sports-betting-as-a-bad-thing-for-society-and-sports/
+- Hollenbeck, Larsen, Proserpio, Management Science: ~7M consumers; credit scores -0.7 general access, ~-12 with online; more bankruptcies, collections, card and auto delinquencies. Publication year not shown on page; cited as "published online". https://pubsonline.informs.org/doi/10.1287/mnsc.2025.02515
+- NCPG/Vixio Sept 2024: self-exclusion and player-set limits in "a clear majority" of state rules; "no state has a law or regulation that makes deposit limits mandatory". https://ncpgambling.org/wp-content/uploads/2024/09/NCPG_Vixio-U.S.-States-Online-Sports-Betting-Regulations.pdf
+- NY Gaming Commission self-exclusion covers sports wagering and internet/account wagering. https://gaming.ny.gov/voluntary-self-exclusion
+
+### prediction-markets-and-sweepstakes-casinos
+- CFTC: event contracts "often based on yes-no scenarios"; fixed payout usually $1; 70-cent example; "taxes and fees may also affect a trader's return"; regulated since 2004. https://www.cftc.gov/LearnandProtect/PredictionMarkets
+- CFTC Release 9334-26, Dec 4, 2026: final rule amending Reg 40.11; contrary-to-public-interest contracts can't be listed; effective 60 days after FR publication. https://www.cftc.gov/pressroom/pressreleases/9334-26
+- Final rule text: "believes its jurisdiction is exclusive"; CEA "expressly preempts State laws that attempt to regulate the operation of, or transactions on, CFTC-registered exchanges"; "a significant increase in the number of event contracts listed". https://www.cftc.gov/media/15111/FinalRule_PredictionMarketsPublicIntDeterm120326/download
+- Kalshi BIO, Flaherty v. KalshiEX, No. 26-299, Dec 7, 2026: Third Circuit for Kalshi; Ninth: not swaps; Sixth: not swaps and no preemption; Fourth (Nov 18, 2026) split three ways; pending in 2nd, 7th, 8th, 10th Circuits and Massachusetts SJC; Kalshi asks Court to deny. https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
+- Third Circuit KalshiEX v. Flaherty, April 6, 2026, 2-1. https://www.hklaw.com/en/insights/publications/2026/04/federal-appeals-court-cftc-jurisdiction-over-sports-event-contracts
+- Place labels Ninth = Nevada, Sixth = Ohio and Tennessee, Fourth = Maryland: from earlier reading (case names Assad, Schuler/Orgel, Martin); the BIO itself doesn't name states. Recheck.
+- Massachusetts AG sued Kalshi Sept 2025; Jan 20, 2026 preliminary injunction (Suffolk Superior Court). https://www.mass.gov/news/ag-campbell-secures-court-order-that-will-block-kalshi-from-offering-unlawful-sports-wagers-in-massachusetts
+- Appeals Court single justice stayed the injunction Feb 17, 2026 pending appeal; Commonwealth sought SJC direct review. https://www.mass.gov/doc/commonwealth-of-massachusetts-v-kalshiex-llc-dar-30806/download
+- New York sued Kalshi, announced July 31, 2026 (allegations: unlicensed gambling, 18-20-year-olds can use it). https://ag.ny.gov/press-release/2026/governor-hochul-and-attorney-general-james-announce-new-york-has-sued-kalshi
+- NY AG Feb 2, 2026 alert: prediction markets "do not have the same consumer protections as regulated platforms"; no Gaming Commission oversight; "no guarantee of access to your funds". https://ag.ny.gov/press-release/2026/consumer-alert-and-industry-alert-attorney-general-james-warns-new-yorkers
+- NY AG Sept 9, 2026, VGW $8M (Chumba Casino, Global Poker, Luckyland Slots): sweeps coins obtained "the same way one might purchase chips in a casino", about one coin per dollar, in packages with other currency; VGW claimed free. https://ag.ny.gov/press-release/2026/attorney-general-james-secures-8-million-leading-operator-illegal-online
+- New York S5935 signed Dec 5, 2025, chap. 605; "dual-currency system" definition; fines $10,000-$100,000 per violation. https://www.nysenate.gov/legislation/bills/2025/S5935
+- New Jersey A-5447/S-4282 signed Aug 15, 2025, "Prohibits sweepstakes model of wagering". https://nj.gov/governor/news/news/562025/approved/20250815b.shtml
+- California AB 831, effective Jan 1, 2026, bans dual-currency online sweepstakes games simulating casino gambling (law-firm source; leginfo not reachable). https://fkks.com/passle-post/california-bans-online-sweepstakes-casinos/
+- Massachusetts Securities Division Robinhood consent order, Jan 2024: $7.5M; "Digital confetti raining down from the top of the screen after a customer's first trade"; scratch-off; Top Movers push notification; neither admits nor denies VI(A); confetti ended Mar 31, 2021, scratch-off Apr 5, 2021. https://www.sec.state.ma.us/divisions/securities/download/RH-Consent-Order.pdf
+
+### Left out or unverified (04-iv-a)
+- 1-800-GAMBLER text option: not stated on the NJ DHS page; the §5 helpline line in the brief is outdated (NCPG moved to 1-800-MY-RESET on Jan 29, 2026). Chapter uses the MY-RESET line.
+- Colorado AI Act (repealed and replaced in 2026): not checked; left out.
+- NY WWPA effective date; injury reduction program: not used.
+- Bank and card gambling blocks; VIP hosts; sportsbooks limiting winning accounts; regulator hold data on same-game parlays: not verified; left out.
+- Kalshi age rules beyond NY's allegation; Massachusetts SJC outcome; whether a judge approved the HoYoverse order: not confirmed; left out.
+- Other states' sweepstakes bans (e.g. Connecticut, Montana, Louisiana): not verified; chapter says the list is changing.
+- AGA mobile-betting state count and 2025 revenue: not used.
+- UK figures on how many children buy loot boxes: not used.

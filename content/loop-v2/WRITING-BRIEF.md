@@ -73,6 +73,9 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - data-brokers is the definition home for 'data broker' (state-law sense) and holds the state registry facts; getting-off-data-broker-lists gives the steps. what-it-knows-and-what-it-infers is home to tracking pixels and the 'is my phone listening' question.
 - Names taken by 03-iii-b: Victor (70, retired machinist, Allentown), Ana (41, vet-clinic front desk, Grand Rapids) and coworker Pete, Mai (37, sewing-machine repairer, Portland ME).
 - Surveillance pricing (FTC 2025 study, state laws) lives in the-desperation-premium; creator payouts and platform fees in where-the-money-actually-goes. Link, don't restate.
+- Problem gambling helpline is 1-800-MY-RESET (1-800-697-3738), see §5; 1-800-GAMBLER is explained once in sports-betting-in-your-pocket. Never print the old line as the national helpline.
+- Names taken by 04-iv-a: Rosa (46, order picker, Ontario CA), Marcus (27, forklift driver, Paterson NJ).
+- The Part IV 'Four products, one shape' compare table is in prediction-markets-and-sweepstakes-casinos; don't add a second.
 
 ## 3. How every chapter is built (the psychology, made visible)
 
@@ -134,7 +137,7 @@ Use these exact sentences wherever the service appears. **Every number and web a
 | FBI (sextortion) | "Report sextortion to the FBI at tips.fbi.gov or 1-800-CALL-FBI (1-800-225-5324)." (verify the FBI's current advice on where to report) | if-its-happening-right-now, sextortion-and-image-threats |
 | FBI IC3 | "Report online fraud to the FBI's Internet Crime Complaint Center at ic3.gov." (Slow Take's wording) | if-its-happening-right-now, optimised-against-your-success, complaints-that-get-read |
 | FTC | "Report scams to the Federal Trade Commission at ReportFraud.ftc.gov." (Slow Take's wording) | subscription-traps-and-click-to-cancel, the-manufactured-want, complaints-that-get-read |
-| Problem gambling | "The National Problem Gambling Helpline: call or text 1-800-GAMBLER." (verify the number, the text option and who runs it; an older number, 1-800-522-4700, may still appear on some sites) | if-its-happening-right-now, the-gambling-convergence, sports-betting-in-your-pocket, prediction-markets-and-sweepstakes-casinos, helping-someone-else |
+| Problem gambling | "The National Problem Gambling Helpline: call or text 1-800-MY-RESET (1-800-697-3738)." (verified 12 Dec 2026 on ncpgambling.org: NCPG adopted 1-800-MY-RESET on January 29, 2026; text and chat at 1800myreset.org; 1-800-GAMBLER is no longer NCPG's number and must not be used) | if-its-happening-right-now, the-gambling-convergence, sports-betting-in-your-pocket, prediction-markets-and-sweepstakes-casinos, helping-someone-else |
 | Eating disorders | "The National Alliance for Eating Disorders helpline: 1-866-662-1235." (verify; NEDA's former helpline is closed and must not be used) | engineered-inadequacy |
 | National Domestic Violence Hotline | "The National Domestic Violence Hotline: call 1-800-799-7233 or text START to 88788." (Slow Take's wording) | parental-controls-that-help (the stalkerware section), the-loss-of-unobserved-life |
 | Veterans | "Veterans and service members can call 988 and press 1, or text 838255." | if-its-happening-right-now |

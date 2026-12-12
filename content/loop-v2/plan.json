@@ -612,8 +612,17 @@
    "title": "Algorithmic management",
    "minutes": 10,
    "keyword": "can an app fire you",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "amazon warehouse quota law",
+    "uber driver deactivated appeal",
+    "ai rejected my job application"
+   ],
+   "decoder": [
+    "performance-monitoring",
+    "micromanagement",
+    "impossible-metrics",
+    "black-box-decisions"
+   ],
    "heavy": false
   },
   {
@@ -623,8 +632,17 @@
    "title": "The gambling convergence",
    "minutes": 9,
    "keyword": "are loot boxes gambling",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is a loot box",
+    "loot box laws by country",
+    "genshin impact ftc settlement"
+   ],
+   "decoder": [
+    "manufactured-scarcity",
+    "gamified-compulsion",
+    "intermittent-reinforcement-push-pull",
+    "sunk-cost-exploitation"
+   ],
    "heavy": false
   },
   {
@@ -634,8 +652,17 @@
    "title": "Sports betting in your pocket",
    "minutes": 6,
    "keyword": "sports betting apps designed to make you lose",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how do sportsbooks make money",
+    "are parlays a bad bet",
+    "gambling self exclusion by state",
+    "problem gambling helpline"
+   ],
+   "decoder": [
+    "sunk-cost-exploitation",
+    "manufactured-urgency",
+    "algorithmic-targeting-of-vulnerable-populations"
+   ],
    "heavy": false,
    "new": true
   },
@@ -646,8 +673,15 @@
    "title": "Prediction markets and sweepstakes casinos",
    "minutes": 6,
    "keyword": "are prediction markets gambling",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is kalshi legal in my state",
+    "are sweepstakes casinos legal",
+    "kalshi lawsuit states",
+    "is robinhood gambling"
+   ],
+   "decoder": [
+    "gamified-compulsion"
+   ],
    "heavy": false,
    "new": true
   },
