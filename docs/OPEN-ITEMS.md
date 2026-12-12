@@ -383,3 +383,10 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Share card: the number was repainted to "81 chapters" without a browser; re-render properly with `make_og` when Chromium is available.
 
 - The Long After: find-help says Hourglass (UK) is 'open day and night'; Hourglass's own site gives conflicting hours (Mon-Fri 9-5 on one page, 24/7 on others). Check and align (found 12 Dec 2026 by The Slow Take fix pass).
+
+## The Slow Take remake (frozen 12 Dec 2026, not deployed)
+- [ ] Browser checks (375/1440 px, console, overflow, reduced motion) on library/_undeployed/slowtake-v5: Chromium isn't available in the writing session.
+- [ ] Owner's look at the scene label "A made-up family. Close enough to help."
+- [ ] Release rechecks: IRS IP PIN online downtime (to mid-January 2027); the CFA statement that no US rule refunds tricked payments; UK Report Fraud hours; Eldercare Locator hours.
+- [ ] Re-render og.png properly once make_og can run (it was repainted by hand from 45 to 75).
+- [ ] Shared engine: every book built by scripts/book/shell.py carries data-nf-page="silence" in the catalogue chrome (house() reads library/silence/index.html). Nothing reads the attribute, but set it per book next time Long After is rebuilt.

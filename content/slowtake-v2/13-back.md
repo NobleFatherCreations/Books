@@ -197,6 +197,8 @@ Some words in this field get used loosely. In this book, each has one meaning:
 
 **Credit freeze (security freeze).** A lock on a credit report so new credit can't be opened in a person's name. The federal Fair Credit Reporting Act's term. Freezes have been free nationwide since September 21, 2018. [What to freeze first](ch:what-to-freeze-first).
 
+**Diffusion of responsibility.** When everyone who sees a problem assumes someone else will act, so no one does. John Darley and Bibb Latané described it in 1968. [Adult Protective Services](ch:adult-protective-services)
+
 **Dignity of risk.** The idea that a life with every risk removed loses something too. Robert Perske named it in 1972, writing about people with intellectual disabilities. [Autonomy is not safety](ch:autonomy-is-not-safety).
 
 **Disenfranchised grief.** Grief that other people don't recognize or allow, such as grief for a scammer who wasn't real. Kenneth Doka named it in 1989. [After it stops](ch:after-it-stops).
@@ -217,6 +219,10 @@ Some words in this field get used loosely. In this book, each has one meaning:
 
 **Financial Capacity Instrument.** A test of everyday money skills, from counting coins to understanding a bank statement. Daniel Marson and colleagues published it in 2000. [Capacity assessments](ch:capacity-assessments).
 
+**Foot-in-the-door.** A small yes that makes a bigger yes easier to get. Jonathan Freedman and Scott Fraser showed it in 1966. [When your parent is asked to move money](ch:when-your-parent-is-asked-to-move-money)
+
+**Future faking.** Promises about a shared future used to keep someone giving now. The phrase's origin is unclear; Gavin de Becker described the related "unsolicited promise" in *The Gift of Fear* (1997). [Romance scams](ch:romance-scams)
+
 **Gaslighting.** Making someone doubt their own memory or judgment on purpose. From Patrick Hamilton's 1938 play *Gas Light* and the films of 1940 and 1944, per Merriam-Webster. This book uses the Decoder's page on [Gaslighting](/playbook/gaslighting) only for someone exploiting a parent's memory gaps. [When it's dementia and not a choice](ch:when-its-dementia-and-not-a-choice).
 
 **Groupthink.** A group's drift toward agreement at the expense of clear thinking. William H. Whyte Jr. used the word in *Fortune* in March 1952, and psychologist Irving Janis built it into a theory in 1972. [A second opinion that isn't the family's](ch:a-second-opinion-that-isnt-the-familys).
@@ -232,6 +238,8 @@ Some words in this field get used loosely. In this book, each has one meaning:
 **Least restrictive alternative.** The rule that a court should use the option that takes away the fewest rights. Usually traced to *Lake v. Cameron* (1966), a federal appeals ruling written by Judge David Bazelon. [Less restrictive alternatives](ch:less-restrictive-alternatives).
 
 **Lichtenberg Financial Decision Rating Scale.** A structured interview about one specific money decision. Peter Lichtenberg and colleagues published it in 2015. [Capacity assessments](ch:capacity-assessments).
+
+**Institutional betrayal.** The harm done when an institution someone depends on fails to prevent abuse or to respond to it fairly. Carly Parnell Smith and Jennifer Freyd introduced the term in 2013. [The institution](ch:the-institution)
 
 **Long-term care ombudsman.** An advocate for people living in nursing homes and assisted living. A program of the federal Older Americans Act that began as a demonstration in 1972. [Nursing home complaints and the long-term care ombudsman](ch:care-home-complaints).
 

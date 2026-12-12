@@ -31,8 +31,8 @@ Fonts: the v4 subsets, copied and renamed for what they are (library/_undeployed
 BOOK = {
     "slug": "slowtake", "title": "The Slow Take", "version": "v5",
     "published": "2026-09-01",
-    "description": ("A free US guide for adult children worried about a parent's money: scams, exploitation by family "
-                    "or caregivers, what to say, who to call, and how to protect them without taking over."),
+    "description": ("A free US guide for adult children worried about a parent's money: scams, family and caregiver "
+                    "exploitation, what to say, who to call and how to help."),
     "genre": ["Self-help", "Aging and family", "Psychology"],
     "about": ["Elder financial exploitation", "Elder financial abuse", "Elder fraud", "Undue influence",
               "Romance scams", "Power of attorney", "Caregiver abuse", "Aging parents"],

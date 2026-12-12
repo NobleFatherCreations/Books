@@ -61,7 +61,7 @@ Because for your parent, most of it is real. The good-morning texts really arriv
 
 The scammer builds closeness fast, with early confessions and constant contact. The Decoder calls this [Manufactured Intimacy](/playbook/manufactured-intimacy). A borrowed face and a made-up life story are [Catfishing](/playbook/catfishing). That sense of the word comes from *Catfish*, a 2010 documentary about an online relationship with a family whose life stories were invented.
 
-The visit that keeps almost happening is [Future Faking](/playbook/future-faking). Each delay comes with a new cost, and the plans for March or Christmas give your parent something to hold on to.
+The visit that keeps almost happening is [Future Faking](/playbook/future-faking), the kind of "unsolicited promise" Gavin de Becker warns about in *The Gift of Fear* (1997). Each delay comes with a new cost, and the plans for March or Christmas give your parent something to hold on to.
 
 Warmth and trust are strengths in a life. [Why later life is targeted](ch:why-later-life-is-targeted) explains how scammers aim at them. The Decoder shows how the pieces fit together in [The Soulmate Fabrication](/playbook/route-the-soulmate-fabrication).
 
@@ -485,7 +485,7 @@ The requests start small and sound reasonable:
 
 The Justice Department says people also become mules after answering online job ads, or after being told they've won a sweepstakes. The FTC warns about reshipping "jobs" that send stolen goods to your parent's door and never pay. Its line is short: "Reshipping goods is never a real job."
 
-Each yes makes the next one harder to refuse, which the Decoder calls [Commitment Traps / Foot-in-the-Door](/playbook/commitment-traps-foot-in-the-door).
+Each yes makes the next one harder to refuse. Psychologists Jonathan Freedman and Scott Fraser showed this foot-in-the-door effect in 1966, and the Decoder covers it in [Commitment Traps / Foot-in-the-Door](/playbook/commitment-traps-foot-in-the-door).
 
 ## Could Mom get in trouble?
 
