@@ -189,3 +189,13 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | The app safety check | this book's own tool | n/a | n/a | is-this-app-safe-for-my-kid (home) |
 | Parental mediation (restriction of peer-to-peer interaction; active co-use) | Sonia Livingstone and Ellen Helsper (findings described; "mediation" not used in text) | 2008 | https://eprints.lse.ac.uk/25723/ | parental-controls-that-help |
 | Stalkerware | no single coiner verified; FTC definition used | n/a | https://consumer.ftc.gov/articles/stalkerware-what-know | parental-controls-that-help |
+
+## 08-viii-b
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Amnesty rule (family tech agreement) | this book's own term (named in a-first-phone, defined here) | n/a | n/a | a-family-tech-agreement (home) |
+| Family media plan | American Academy of Pediatrics (tool and advice) | not verified (page updated 2026) | https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx | a-family-tech-agreement |
+| Sextortion | no single coiner verified; NCMEC and FBI usage | n/a | https://www.missingkids.org/theissues/sextortion | sextortion-and-image-threats (home) |
+| Financial sextortion | FBI and NCMEC usage; no coiner verified | n/a | https://www.missingkids.org/gethelpnow/cybertipline/cybertiplinedata | sextortion-and-image-threats |
+| Highly effective age assurance | UK Online Safety Act 2023 / Ofcom term (quoted from the draft regulations) | 2023 | https://www.legislation.gov.uk/ukdsi/2027/9780348289893/note | kids-online-and-the-law |

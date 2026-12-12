@@ -16,3 +16,6 @@ Items the writers could not settle, closed in the audit fix pass.
 - [ ] 07-vii-b is-it-addiction: March 2026 social-media addiction verdict figures ($6M; Meta $4.2M, Google $1.8M; Google appealing) come only from Wikipedia: verify on a court or primary news source or soften; MDL 3047 and state AG case status unconfirmed (text says so).
 - [ ] Book-wide: plan.json 'minutes' are v4 estimates; recompute from word counts at freeze if the build shows them.
 - [ ] 08-viii-a: National Academies teen social media report dated 2024 on the publisher's page (outline said 2023): check other chapters use the same year.
+- [ ] 08-viii-b: Mississippi and Virginia appeal status, Texas law status (partly from challengers' case pages): recheck at freeze; KOSA status from congress.gov; Australia's penalty figure left out (two official pages disagree).
+- [x] decided: 988 press-3 LGBTQ+ youth option restored (988lifeline.org footer, checked 12 Dec 2026); §5 updated: Trevor line stays the LGBTQ+ line, one press-3 line allowed in if-its-happening-right-now.
+- [ ] Brief: kids-online-and-the-law passes at grade 9 (the audit caps Part VIII at 9); the brief's "grade 11" for it is overridden by the gate.

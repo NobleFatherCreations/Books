@@ -1181,8 +1181,14 @@
    "title": "A family tech agreement",
    "minutes": 6,
    "keyword": "family phone contract",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "screen time rules for teens",
+    "cell phone contract for kids",
+    "family media plan"
+   ],
+   "decoder": [
+    "obligation-contracts"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1193,8 +1199,16 @@
    "title": "Kids online and the law",
    "minutes": 6,
    "keyword": "social media law kids under 13",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "social media age verification law",
+    "is kosa a law",
+    "coppa rule 2025 changes",
+    "why is this app asking for my id"
+   ],
+   "decoder": [
+    "data-harvesting",
+    "biometric-exploitation"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1205,8 +1219,17 @@
    "title": "Sextortion and image threats",
    "minutes": 6,
    "keyword": "my son is being sextorted",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what to do if someone has your nudes",
+    "sextortion what to do",
+    "deepfake nudes of my daughter",
+    "take it down ncmec"
+   ],
+   "decoder": [
+    "manufactured-urgency",
+    "blackmail-leverage-exploitation",
+    "intimate-image-abuse"
+   ],
    "heavy": true,
    "new": true
   },
