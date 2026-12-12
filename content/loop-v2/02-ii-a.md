@@ -92,7 +92,7 @@ The refresh is one design choice. The other is a feed with no bottom, in [The re
 
 - Charles B. Ferster and B. F. Skinner, *Schedules of Reinforcement* (1957). Appleton-Century-Crofts. WorldCat record. https://search.worldcat.org/oclc/4596140
 - Jay Brown (course), *Psychology of Learning*, "06-3: Reinforcement Schedules" (citing Ferster and Skinner 1957). Texas Wesleyan University, Pressbooks. https://txwes.pressbooks.pub/psychologyoflearningtxwes/chapter/06-3-reinforcement-schedules
-- Austin Carr, *Why the Pull-to-Refresh Gesture Must Die* (2013). Fast Company. https://www.fastcompany.com/3023421/why-the-pull-to-refresh-gesture-must-die
+- Austin Carr, *Why the Pull-to-Refresh Gesture Must Die* (December 20, 2013). Fast Company. https://www.fastcompany.com/3023421/why-the-pull-to-refresh-gesture-must-die
 - Wikipedia, *Pull-to-refresh* (on Loren Brichter and Tweetie; checked December 2026). https://en.wikipedia.org/wiki/Pull-to-refresh
 
 === the-removal-of-stopping-cues
@@ -276,7 +276,7 @@ She reaches the end of the second stylist's hours and has to start the column ag
 
 Possibly, so plan for it. Put anything with real stakes (your bank, your child's school, your work's scheduling app) in the second pile. If you find you missed something that mattered, turn that one app back on. The sort is a setting you adjust, and you can adjust it any day.
 
-For the full setup (focus modes, alerts gathered at set times, a home screen without feeds), see [Your phone, set up on purpose](ch:your-phone-set-up-on-purpose).
+For the full setup (focus modes, ways to hold alerts until later, a home screen without feeds), see [Your phone, set up on purpose](ch:your-phone-set-up-on-purpose).
 
 ## Cover the page and answer first
 
@@ -446,7 +446,7 @@ Before feeds, saying something to a group got a response you could feel but not 
 - **It can be lost.** Follower counts go down, with no explanation and in public.
 - **It's public.** Nobody sees what you said without also seeing how it was received.
 
-Over months, what you post drifts toward what scored. From inside, that feels like finding your voice or learning what people like. Partly it is. You're also getting better at raising a number you didn't choose, the same process [Nobody designed this](ch:nobody-designed-this) describes inside a company. [The performed self](ch:the-performed-self) follows what that does to how people present themselves.
+Over months, what you post drifts toward what scored. From inside, that feels like finding your voice or learning what people like. Partly it is. You're also getting better at raising a number you didn't choose. [The performed self](ch:the-performed-self) follows what that does to how people present themselves.
 
 ## Why do other people's numbers sway me?
 

@@ -48,7 +48,7 @@ Facebook's own record shows how a weight can tilt this. Internal documents discl
 
 The company's data scientists found angry reactions were much more common on posts with misinformation and toxic content. Facebook cut the angry weight to four likes in 2018 and to zero in September 2020, where its spokesperson said it stayed.
 
-None of those steps needs anyone to want a meaner public. But [people chose the weights](ch:nobody-designed-this), people read the data about what the angry button tracked, and people decided how long to wait before changing it. A choice made one way can be made the other.
+None of those steps needs anyone to want a meaner public. But people chose the weights, as [Nobody designed this](ch:nobody-designed-this) explains, people read the data about what the angry button tracked, and people decided how long to wait before changing it. A choice made one way can be made the other.
 
 Creators learn from the counts too. A post that drew a pile-on gets copied, by its author and by everyone watching.
 
@@ -438,6 +438,7 @@ They alleged that people were steered into paid plans without meaning to join, a
 Some states have their own automatic-renewal laws, with rules federal law doesn't have.
 
 - **New York**: its General Business Law requires a simple way to cancel that is as easy as signing up, through the same medium you used to sign up. A business may not obstruct or unreasonably delay a cancellation.
+- **California**: its automatic-renewal law was amended, effective July 1, 2025. The attorney general says a business needs your express consent to the renewal terms, must send a yearly reminder, and must let you cancel online "at will" if you signed up online.
 - **Minnesota**: a 2024 law requires sellers to confirm the terms after you sign up, warn you before a material change, and send a yearly notice for continuous service that tells you how to end it.
 
 Your state attorney general's office handles consumer complaints, and [Complaints that get read](ch:complaints-that-get-read) shows how to write one. Report scams to the Federal Trade Commission at ReportFraud.ftc.gov.
@@ -478,5 +479,6 @@ Subscriptions are one way an app gets paid. Most of the apps on your phone get p
 - Apple Support, *If you want to cancel a subscription from Apple* (checked December 2026). https://support.apple.com/en-us/118428
 - Google Play Help, *Cancel, pause, or change a subscription on Google Play* (checked December 2026). https://support.google.com/googleplay/answer/7018481
 - New York State Senate, *General Business Law § 527-A* (revision of November 7, 2025). https://www.nysenate.gov/legislation/laws/GBS/527-A
+- California Attorney General, *Attorney General Bonta Issues Consumer Alert on California's Automatic Renewal Law* (September 4, 2025). https://oag.ca.gov/news/press-releases/attorney-general-bonta-issues-consumer-alert-california%E2%80%99s-automatic-renewal-law
 - Minnesota Revisor of Statutes, *Minnesota Statutes § 325G.57, Requirements for automatic renewal or continuous service* (2024 c 114). https://www.revisor.mn.gov/statutes/cite/325G.57
 - UK Department for Business and Trade, *Government response to consultation on the implementation of the new subscription contracts regime* (April 2, 2026). https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version

@@ -382,9 +382,9 @@ Cost: you'll see some things later, when you open the app. Apps will ask to turn
 
 ## Can my phone hold alerts until later?
 
-Yes, in different ways.
+Sometimes. It depends on the phone and its software.
 
-- **iPhone.** Apple added a notification summary in 2021, with iOS 15. Apple's announcement said it "collects non-time-critical notifications for delivery at a more opportune time, such as in the morning and evening," while "urgent messages will be delivered immediately". As of December 2026, Apple's guide covers summaries under "Summarize notifications and reduce interruptions", which uses Apple Intelligence.
+- **iPhone.** Apple added a notification summary in 2021, with iOS 15. Apple's announcement said it "collects non-time-critical notifications for delivery at a more opportune time, such as in the morning and evening," while "urgent messages will be delivered immediately". As of December 2026, Apple's guide covers summaries under "Summarize notifications and reduce interruptions", which uses Apple Intelligence, so it needs an iPhone that supports Apple Intelligence. If yours doesn't offer it, the Focus settings below are the other way to quiet an app for a stretch of the day.
 - **Android.** Google's notification help page doesn't describe a summary. It does describe Notification cooldown, under Settings, then Notifications. Google says it cuts sounds and pop-ups "when you get too many notifications within a short time span."
 
 Cost: a message you'd have liked to see now arrives in a batch.

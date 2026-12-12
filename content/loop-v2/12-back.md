@@ -88,7 +88,7 @@ These findings would weaken a chapter, or the book's main argument.
 
 1. **Products paid for once, with no ads and no renewals, drifting toward the same holding designs.** [The money question](ch:what-it-optimises-for) predicts they won't need to. If they do it anyway, the book's main explanation covers less than it claims.
 2. **Changing what a system is scored on failing to change what it does.** So far the record points the other way. When YouTube added watch time in 2012, its views fell at once. If changes like that stopped working, [Changing the optimization target](ch:changing-the-optimisation-target) would be pointing at the wrong lever.
-3. **The patterns turning out to be drawn up by hand rather than found by testing.** The book's account of how the machine came to be would need rewriting. The settings and steps wouldn't change.
+3. **The patterns turning out to be drawn up by hand rather than found by testing.** The account in [Nobody designed this](ch:nobody-designed-this) of how the machine came to be would need rewriting. The settings and steps wouldn't change.
 4. **Large, well-run trials finding no change in well-being when people cut back on comparison-heavy feeds.** [Engineered inadequacy](ch:engineered-inadequacy) would then be overstating a modest finding.
 5. **Settled evidence on teenagers, either way.** Part VIII was written to hold under both readings. If the strong harm case were confirmed, the case for waiting would firm up. If it were ruled out, that case would weaken, while the steps on strangers, image threats and sleep would still stand on their own evidence.
 
@@ -262,7 +262,9 @@ Some words have no single inventor. Where a chapter found the origin disputed, t
 
 **Surveillance pricing.** Setting the price one person sees from data about that person, also called personalized pricing. The FTC used the term when it ordered eight companies to hand over information on July 23, 2024. It names a practice rather than one person's coinage. [The desperation premium](ch:the-desperation-premium).
 
-## W to Y
+## V to Y
+
+**Valued watchtime.** YouTube's name for viewing that people rate highly, four or five stars out of five, which it counts instead of raw minutes. YouTube's vice president of engineering, Cristos Goodrow, described it in 2021. [What it optimizes for](ch:what-it-optimises-for).
 
 **Wanting and liking.** Two parts of reward: the pull toward something, and the pleasure when you get it. Kent Berridge and Terry Robinson separated them in 1998. [Is it addiction?](ch:is-it-addiction).
 
@@ -270,12 +272,21 @@ Some words have no single inventor. Where a chapter found the origin disputed, t
 
 ## Terms with no credited coiner
 
-Some words the book defines have no single known inventor, so they aren't listed above. Their chapters explain them: echo chamber in [The bubble, honestly](ch:the-bubble-honestly), doomscrolling in [The removal of stopping cues](ch:the-removal-of-stopping-cues), rage bait in [Outrage as fuel](ch:outrage-as-fuel), sycophancy in [The chatbot that agrees with you](ch:the-chatbot-that-agrees-with-you), data broker in [Data brokers](ch:data-brokers), and sextortion in [Sextortion and image threats](ch:sextortion-and-image-threats).
+Some words the book defines have no single known inventor, so they aren't listed above. Their chapters explain them:
+
+- A/B testing in [Nobody designed this](ch:nobody-designed-this)
+- Echo chamber in [The bubble, honestly](ch:the-bubble-honestly)
+- Doomscrolling in [The removal of stopping cues](ch:the-removal-of-stopping-cues)
+- Rage bait in [Outrage as fuel](ch:outrage-as-fuel)
+- Sycophancy in [The chatbot that agrees with you](ch:the-chatbot-that-agrees-with-you)
+- Data broker in [Data brokers](ch:data-brokers)
+- Sextortion in [Sextortion and image threats](ch:sextortion-and-image-threats)
 
 If a credit here is wrong or missing, the last section of [What this book might be wrong about](ch:what-this-book-might-be-wrong-about) says where to send it.
 
 ## Sources
 
+- Cristos Goodrow, YouTube, *On YouTube's recommendation system* (2021). https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/
 - Simon Willison, *Slop is the new name for unwanted AI-generated content* (May 8, 2024). https://simonwillison.net/2024/May/8/slop/
 - Min Kyung Lee, Daniel Kusbit, Evan Metsky and Laura Dabbish, *Working with Machines: The Impact of Algorithmic and Data-Driven Management on Human Workers* (2015). Proceedings of CHI 2015. https://minlee.ischool.utexas.edu/materials/Publication/2015-CHI_algorithmic_management.pdf
 - Pascal Tréguer, *'Astroturf': meanings and origin* (2021). Word Histories. https://wordhistories.net/2021/05/03/astroturf/

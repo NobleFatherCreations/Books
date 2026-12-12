@@ -371,7 +371,7 @@ The person may not have a real image at all. NCMEC says some blackmailers use st
 ::: scene
 *Invented person. Real mechanics.*
 
-Ruben is 47 and runs a transmission shop in Omaha. At 11:40 on a Tuesday night, his son Isaiah, 16, knocks on his bedroom door holding his phone. He can't get a sentence out.
+Ruben is 47 and runs a transmission shop in Springfield, Missouri. At 11:40 on a Tuesday night, his son Isaiah, 16, knocks on his bedroom door holding his phone. He can't get a sentence out.
 
 A girl from a school two towns over had been messaging him for a week. Tonight he sent a photo. Ten minutes later the messages changed: a list of his friends' names, copied from his account, and a demand for $400 through a payment app before midnight.
 
@@ -393,6 +393,8 @@ The steps are the same. "Nudify" apps turn an ordinary photo into a fake nude. N
 Under federal law, the TAKE IT DOWN Act makes it a crime to threaten to publish an intimate image, real or AI-made, to coerce or extort someone. For a fake image of a minor, the threat alone can bring up to 30 months in prison.
 
 The same law makes platforms remove reported images within 48 hours. [Synthetic evidence](ch:synthetic-evidence) explains how to file that request.
+
+As of December 2026, StopNCII's FAQ says an adult can hash a deepfake or synthetic nude image of themselves. Take It Down's site doesn't say whether it handles AI-made images, so use it anyway and report to the CyberTipline as well.
 
 If classmates made or shared the fake, tell the school too, alongside the reports above. The Decoder covers the wider pattern in [Intimate Image Abuse](/playbook/intimate-image-abuse).
 
@@ -437,6 +439,7 @@ Every line in this chapter, plus the ones for other emergencies, is on one page:
 - National Center for Missing & Exploited Children, *NetSmartz: Sextortion* (checked December 2026). https://www.missingkids.org/NetSmartz/Sextortion
 - National Center for Missing & Exploited Children, *Take It Down* (checked December 2026). https://takeitdown.ncmec.org/
 - StopNCII.org, operated by the Revenge Porn Helpline, part of SWGfL (checked December 2026). https://stopncii.org/
+- StopNCII.org, *FAQ*, on deepfake and synthetic images (checked December 12, 2026). https://stopncii.org/faq/
 - Cyber Civil Rights Initiative, *CCRI Crisis Helpline* (checked December 2026). https://cybercivilrights.org/ccri-crisis-helpline/
 - 988 Suicide & Crisis Lifeline (checked December 2026). https://988lifeline.org/
 - Public Law 119-12, *TAKE IT DOWN Act* (May 19, 2025). https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm

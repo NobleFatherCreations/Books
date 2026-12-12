@@ -330,7 +330,7 @@ The next morning he opens the same page. Nobody welcomes him back. The answer he
 
 ## Is this book anti-technology?
 
-No. Phones and feeds have done real good, and you're probably reading this on one. The book's subject is narrower. A system is given a number to raise, such as time spent, and left to test its way toward it. The book shows how that works and what you can change.
+No. Phones and feeds have done real good, and you're probably reading this on one. The book's subject is narrower: the systems that rank what you see to raise a number, such as time spent, how they work, and what you can change.
 
 It won't set you a screen-time target or tell you to delete anything. Where it suggests a setting, it says what that setting costs, like a missed message or a less useful feed. The choice stays yours. [You are reading this on it](ch:you-are-reading-this-on-it) makes the full case.
 

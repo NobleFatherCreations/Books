@@ -82,7 +82,7 @@ As of December 2026, the Alliance says licensed therapists who specialize in eat
 
 The feeling of falling short and the product that promises to fix it often arrive in the same session, minutes apart.
 
-No one has to plan that pairing. The tracking in [What it knows and what it infers](ch:what-it-knows-and-what-it-infers) notices who clicks on what, and [the auction](ch:the-auction-in-two-hundred-milliseconds) sells each view to whoever pays most for it. It's the devalue stage of [The eight stages, ported](ch:the-eight-stages-ported), run as a business.
+No one has to plan that pairing, for the reasons in [Nobody designed this](ch:nobody-designed-this). The tracking in [What it knows and what it infers](ch:what-it-knows-and-what-it-infers) notices who clicks on what, and [the auction](ch:the-auction-in-two-hundred-milliseconds) sells each view to whoever pays most for it. It's the devalue stage of [The eight stages, ported](ch:the-eight-stages-ported), run as a business.
 
 People still choose how far to take it.
 
@@ -336,7 +336,7 @@ People often notice this only when they leave the phone behind and feel the diff
 
 [The numbers](ch:the-numbers) showed how counts shape what people make. The same loop works on who people become.
 
-Some sides of you get a response. Others don't. Over years, the sides that get likes get more practice, more definition and more of your attention, and the others get less. Nobody decides to become a narrower person. The narrowing comes from a feedback loop that runs every day.
+Some sides of you get a response. Others don't. Over years, the sides that get likes get more practice, more definition and more of your attention, and the others get less. The narrowing comes from a feedback loop that runs every day, one like at a time.
 
 When the approval starts to feel like the point, the Decoder describes the pattern as [Approval Addiction Cultivation](/playbook/approval-addiction-cultivation).
 

@@ -77,7 +77,7 @@ That was an early ruling, not a finding that the claim is true. In March 2026 th
 
 ## What do the laws say about quotas and deactivation?
 
-As of December 2026, the US rules are state and city rules.
+As of December 2026, the US rules are state and city rules. This is general information, not legal advice.
 
 **Warehouse quotas in California.** Since January 1, 2022, California's law (AB 701) covers employers with 100 or more workers at one warehouse distribution center, or 1,000 or more across the state. Each worker gets a written description of every quota. A quota can't stop you taking meal or rest breaks or using the bathroom, and that includes the walk there.
 
@@ -219,9 +219,7 @@ Places have answered differently:
 
 The FTC has used US consumer protection law, case by case.
 
-In December 2022, Epic Games, the maker of *Fortnite*, agreed to pay $245 million in refunds over what the FTC called dark patterns. The FTC said a confusing button layout let players be charged with a single press, including while waking the game from sleep.
-
-It also said Epic locked the accounts of people who disputed charges with their card company. Epic agreed to a separate $275 million penalty over children's privacy.
+In December 2022, Epic Games, the maker of *Fortnite*, agreed to pay refunds over in-game charges the FTC said were driven by dark patterns, including a button layout that charged players with a single press. [Dark patterns](ch:dark-patterns-the-interface-as-adversary) has the amounts and the rest of that case.
 
 In January 2025, HoYoverse, the company behind *Genshin Impact*, agreed to a proposed order with a $20 million penalty. The FTC alleged it misled players, including children, about the odds of winning the rarest prizes.
 
@@ -266,7 +264,7 @@ If gaming more broadly feels out of control, a doctor is a reasonable person to 
 - What did the 2009 near-miss experiment find? || Near misses felt worse than clear losses but made people want to keep playing.
 - What has Brazil done about loot boxes? || Banned them in games aimed at or likely used by children and teenagers, from March 17, 2026.
 - What share of loot box buyers supplied about half the revenue in the 2021 Plymouth study? || About 5 percent.
-- What did the FTC's 2025 order require of Genshin Impact's maker for children under 16? || A parent's consent before they can buy loot boxes.
+- What did the FTC's 2025 proposed order require of Genshin Impact's maker for children under 16? || A parent's consent before they can buy loot boxes.
 :::
 
 ::: try Turn on purchase approval
@@ -378,6 +376,8 @@ Where sports betting became legal, average credit scores fell slightly, by 0.7 p
 
 An average tells you what happened across millions of people, not to any one of them. It's enough to show that easier betting, especially on a phone, costs some households a lot.
 
+If you bet, the cheapest protection for the rest of your money is a deposit limit, set in the app before a game starts; the tools below cover that and more.
+
 ## Is sports betting legal where I live?
 
 It depends on your state. In 2018, in *Murphy v. NCAA*, the Supreme Court struck down the federal law that had kept most states from allowing sports betting. Since then, states have decided for themselves.
@@ -471,7 +471,7 @@ The rule sets up a case-by-case review for contracts involving gaming and other 
 
 - **The Third Circuit (New Jersey)** ruled 2 to 1 in April 2026 that Kalshi was likely to win, and kept New Jersey from enforcing its gambling laws against it for now.
 - **The Ninth Circuit (Nevada)** held that sports contracts aren't swaps, the kind of contract federal law shields.
-- **The Sixth Circuit (Ohio and Tennessee)** ruled for the states.
+- **The Sixth Circuit (Ohio and Tennessee)** ruled for the states on September 25, 2026.
 - **The Fourth Circuit (Maryland)** split three ways on November 18, 2026. Two judges rejected Kalshi's case for different reasons, and one agreed with the Third Circuit.
 
 New Jersey has asked the Supreme Court to take the case (No. 26-299). On December 7, 2026, Kalshi asked the Court to turn it down for now. Appeals are pending in four other federal circuits and in state courts, including Massachusetts's highest court.
@@ -555,6 +555,9 @@ The pull that makes a bet feel urgent also works on things you can hold. [The ma
 - Commodity Futures Trading Commission, *Final Rule: Prediction Markets; Public Interest Determinations* (2026). https://www.cftc.gov/media/15111/FinalRule_PredictionMarketsPublicIntDeterm120326/download
 - KalshiEX LLC, *Brief in Opposition*, Flaherty v. KalshiEX LLC, No. 26-299, Supreme Court of the United States (December 7, 2026). https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
 - Holland & Knight, *Federal Appeals Court: CFTC Jurisdiction Over Sports Event Contracts Likely Exclusive* (April 2026), on *KalshiEX LLC v. Flaherty*, No. 25-1922 (3d Cir. April 6, 2026). https://www.hklaw.com/en/insights/publications/2026/04/federal-appeals-court-cftc-jurisdiction-over-sports-event-contracts
+- US Court of Appeals for the Sixth Circuit, *KalshiEX LLC v. Schuler*, Nos. 26-3196/5235 (September 25, 2026), posted by the Tennessee Attorney General. https://www.tn.gov/content/dam/tn/attorneygeneral/documents/pr/2026/pr26-39-opinion.pdf
+- US District Court for the District of Maryland, *KalshiEX LLC v. Martin*, No. 25-cv-1283 (memorandum opinion, August 1, 2025). GovInfo. https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_25-cv-01283/pdf/USCOURTS-mdd-1_25-cv-01283-0.pdf
+- The Daily Record, *Kalshi loses bid to prevent MD from policing prediction market* (November 18, 2026), on the Fourth Circuit ruling. https://thedailyrecord.com/2026/11/18/kalshi-loses-appeal-block-maryland-gaming-regulation/
 - Massachusetts Attorney General's Office, *AG Campbell Secures Court Order That Will Block Kalshi from Offering Unlawful Sports Wagers in Massachusetts* (January 20, 2026). https://www.mass.gov/news/ag-campbell-secures-court-order-that-will-block-kalshi-from-offering-unlawful-sports-wagers-in-massachusetts
 - Massachusetts Attorney General's Office, *Commonwealth's Application for Direct Appellate Review*, Commonwealth v. KalshiEX LLC, Appeals Court No. 2026-P-244 (February 27, 2026), describing the February 17, 2026 stay. https://www.mass.gov/doc/commonwealth-of-massachusetts-v-kalshiex-llc-dar-30806/download
 - New York State Office of the Attorney General, *Governor Hochul and Attorney General James Announce New York Has Sued Kalshi for Running Illegal Gambling Operation* (July 31, 2026). https://ag.ny.gov/press-release/2026/governor-hochul-and-attorney-general-james-announce-new-york-has-sued-kalshi

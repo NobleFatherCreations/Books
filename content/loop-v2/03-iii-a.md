@@ -156,7 +156,7 @@ In a 2018 study, Muhammad Ahmad Bashir and Christo Wilson at Northeastern Univer
 
 The FTC made the same point about one company. In December 2024 it alleged that Mobilewalla, a Georgia data broker, collected data from real-time bidding exchanges and kept the information in bid requests even when it didn't win. The FTC said it was the first time it had alleged that practice was unfair.
 
-Mobilewalla agreed to an order banning it from collecting consumer data from ad auctions for other purposes.
+In January 2025 the FTC finalized an order that bans Mobilewalla from collecting consumer data from ad auctions for any purpose other than taking part in them.
 
 The Decoder calls this pattern [Data Onward Sharing](/playbook/data-onward-sharing): data collected for one purpose, passed to others.
 
@@ -174,7 +174,9 @@ How fraud works is clearer. Software can fake visits, stack ads where no one can
 
 ## What have courts and regulators said?
 
-**In the US,** a federal judge in the Eastern District of Virginia ruled on April 17, 2025, in a case brought by the Justice Department and several states, that Google unlawfully monopolized open-web digital advertising markets. A separate trial on what Google must change began in September 2025. The Justice Department's case page lists the filings.
+**In the US,** a federal judge in the Eastern District of Virginia ruled on April 17, 2025, in a case brought by the Justice Department and several states, that Google unlawfully monopolized open-web digital advertising markets. A separate trial on what Google must change began in September 2025.
+
+On September 2, 2026, the judge ordered changes to how the business works instead of a breakup; [What actually works and what is coming](ch:what-actually-works-and-what-is-coming) follows the antitrust cases. The Justice Department's case page lists the filings.
 
 **In the EU,** many auctions carry a consent code under IAB Europe's Transparency and Consent Framework. On March 7, 2024, the EU's Court of Justice ruled under the GDPR that this code, called the TC String, can be personal data when it can be linked to something like an IP address.
 
@@ -218,6 +220,7 @@ The request describes your device. The interest segments in it come from somewhe
 - Google, *Authorized Buyers: Get started with real-time bidding* (checked December 2026). https://developers.google.com/authorized-buyers/rtb/start
 - Muhammad Ahmad Bashir and Christo Wilson, *Diffusion of User Tracking Data in the Online Advertising Ecosystem* (2018). Proceedings on Privacy Enhancing Technologies 2018(4). https://petsymposium.org/popets/2018/popets-2018-0033.php
 - Federal Trade Commission, *FTC Takes Action Against Mobilewalla for Collecting and Selling Sensitive Location Data* (December 3, 2024). https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-takes-action-against-mobilewalla-collecting-selling-sensitive-location-data
+- Federal Trade Commission, *FTC Finalizes Order Banning Mobilewalla from Selling Sensitive Location Data* (January 14, 2025). https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-finalizes-order-banning-mobilewalla-selling-sensitive-location-data
 - US Department of Justice, *Department of Justice Prevails in Landmark Antitrust Case Against Google* (April 17, 2025). https://www.justice.gov/opa/pr/department-justice-prevails-landmark-antitrust-case-against-google
 - US Department of Justice, *U.S. and Plaintiff States v. Google LLC [2023]* (case page, checked December 2026). https://www.justice.gov/atr/case/us-and-plaintiff-states-v-google-llc-2023
 - Court of Justice of the European Union, *IAB Europe v Gegevensbeschermingsautoriteit*, Case C-604/22 (March 7, 2024). EUR-Lex. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0604
@@ -252,9 +255,11 @@ He never searched for one. His brother did, that morning, from Curtis's couch, o
 He turns off the microphone for three apps that never needed it, then goes and rents the pressure washer.
 :::
 
-The best-known test of the listening story came from a marketer. In 2023 and 2024, news reports described a pitch from Cox Media Group (CMG) for ads targeted using conversations picked up by smart devices.
+The best-known test of the listening story came from a marketer. In December 2023 and August 2024, the news site 404 Media reported on a pitch from Cox Media Group (CMG) for ads targeted using conversations picked up by smart devices.
 
-In May 2026 the FTC published a proposed settlement with the company. The FTC alleged that the service "did not collect or use voice data", didn't get people's consent for it, and didn't build the local audience lists it promised. CMG agreed to pay $880,000. A settlement like this isn't a court finding.
+In May 2026 the FTC published a proposed settlement with the company, and it finalized the order on August 27, 2026.
+
+The FTC alleged that the service "did not collect or use voice data", didn't get people's consent for it, and didn't build the local audience lists it promised. CMG must pay $880,000. A settlement like this isn't a court finding.
 
 That doesn't prove no app has ever misused a microphone. It does mean the most famous claim that phones listen for ads didn't hold up. The ordinary tracking below explains most of these coincidences.
 
@@ -331,7 +336,9 @@ The segments in those profiles get bought and sold by companies you've never dea
 ## Sources
 
 - Federal Trade Commission, *CMG Media Corporation; Analysis of Proposed Consent Order To Aid Public Comment* (May 28, 2026). Federal Register. https://www.federalregister.gov/documents/2026/05/28/2026-10548/cmg-media-corporation-analysis-of-proposed-consent-order-to-aid-public-comment
-- *Cox Media Group* (on the 2023 and 2024 reporting of its "Active Listening" pitch). Wikipedia. https://en.wikipedia.org/wiki/Cox_Media_Group
+- Joseph Cox, *Marketing Company Claims That It Actually Is Listening to Your Phone and Smart Speakers to Target Ads* (December 14, 2023). 404 Media. https://www.404media.co/cmg-cox-media-actually-listening-to-phones-smartspeakers-for-ads-marketing/
+- Joseph Cox, *Here's the Pitch Deck for 'Active Listening' Ad Targeting* (August 26, 2024). 404 Media. https://www.404media.co/heres-the-pitch-deck-for-active-listening-ad-targeting/
+- Federal Trade Commission, *FTC Finalizes Orders with Cox Media Group, Two Other Firms Settling Charges They Deceived Customers About AI Listening* (August 27, 2026). https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-finalizes-orders-cox-media-group-two-other-firms-settling-charges-they-deceived-customers-about
 - FTC Office of Technology, *Lurking Beneath the Surface: Hidden Impacts of Pixel Tracking* (March 16, 2023). https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2023/03/lurking-beneath-surface-hidden-impacts-pixel-tracking
 - Federal Trade Commission, *FTC Order Will Ban InMarket from Selling Precise Consumer Location Data* (January 18, 2024). https://www.ftc.gov/news-events/news/press-releases/2024/01/ftc-order-will-ban-inmarket-selling-precise-consumer-location-data
 - Federal Trade Commission, *Data Brokers: A Call for Transparency and Accountability* (May 2014). https://www.ftc.gov/system/files/documents/reports/data-brokers-call-transparency-accountability-report-federal-trade-commission-may-2014/140527databrokerreport.pdf
@@ -389,13 +396,15 @@ The third result is a people-search site. It shows her age, her street, the apar
 She doesn't pay. She writes the site's name on a sticky note, then searches again with her old address, and adds two more names to the note.
 :::
 
+A search like Yolanda's is free and takes five minutes. [Getting off data broker lists](ch:getting-off-data-broker-lists) shows how to ask each site to remove you.
+
 ## What has the FTC done about location data?
 
 The FTC enforces the federal law against unfair and deceptive practices. Its recent data broker cases are about location.
 
 - **X-Mode Social and Outlogic, January 2024.** The FTC said the company sold location data that could track visits to medical and reproductive health clinics, places of worship and domestic abuse shelters. The FTC called the order its first settlement with a data broker over sensitive location data.
-- **InMarket, January 2024.** A proposed order would ban it from selling or licensing any precise location data.
-- **Gravy Analytics, its unit Venntel, and Mobilewalla, December 2024.** The FTC alleged they sold sensitive location data. Gravy claimed to process over 17 billion signals a day from about a billion phones. The FTC said Mobilewalla built an audience segment from women who visited pregnancy centers.
+- **InMarket, January 2024.** The FTC finalized the order in May 2024. It bans InMarket from selling, sharing or licensing any precise location data.
+- **Gravy Analytics, its unit Venntel, and Mobilewalla, December 2024.** The FTC alleged they sold sensitive location data. Gravy claimed to process over 17 billion signals a day from about a billion phones. The FTC said Mobilewalla built an audience segment from women who visited pregnancy centers. The FTC finalized both orders in January 2025.
 - **Kochava.** The FTC sued in August 2022. In June 2026 it filed an agreed order that would bar Kochava from selling sensitive location data without consent. As of December 2026, the FTC's case page lists the case as pending.
 
 These are the FTC's allegations, resolved by orders the companies agreed to, not by trials.
@@ -478,6 +487,9 @@ Brokers say you agreed to much of this. [The consent that isn't](ch:the-consent-
 - Federal Trade Commission, *FTC Order Will Ban InMarket from Selling Precise Consumer Location Data* (January 18, 2024). https://www.ftc.gov/news-events/news/press-releases/2024/01/ftc-order-will-ban-inmarket-selling-precise-consumer-location-data
 - Federal Trade Commission, *FTC Takes Action Against Gravy Analytics, Venntel for Unlawfully Selling Location Data Tracking Consumers* (December 3, 2024). https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-takes-action-against-gravy-analytics-venntel-unlawfully-selling-location-data-tracking-consumers
 - Federal Trade Commission, *FTC Takes Action Against Mobilewalla for Collecting and Selling Sensitive Location Data* (December 3, 2024). https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-takes-action-against-mobilewalla-collecting-selling-sensitive-location-data
+- Federal Trade Commission, *FTC Finalizes Order with InMarket Prohibiting It from Selling or Sharing Precise Location Data* (May 1, 2024). https://www.ftc.gov/news-events/news/press-releases/2024/05/ftc-finalizes-order-inmarket-prohibiting-it-selling-or-sharing-precise-location-data
+- Federal Trade Commission, *FTC Finalizes Order Prohibiting Gravy Analytics, Venntel from Selling Sensitive Location Data* (January 14, 2025). https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-finalizes-order-prohibiting-gravy-analytics-venntel-selling-sensitive-location-data
+- Federal Trade Commission, *FTC Finalizes Order Banning Mobilewalla from Selling Sensitive Location Data* (January 14, 2025). https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-finalizes-order-banning-mobilewalla-selling-sensitive-location-data
 - Federal Trade Commission, *FTC v. Kochava, Inc.* (case page, updated June 26, 2026). https://www.ftc.gov/legal-library/browse/cases-proceedings/ftc-v-kochava-inc
 - Consumer Financial Protection Bureau, *Protecting Americans From Harmful Data Broker Practices (Regulation V)* (December 13, 2024). Federal Register. https://www.federalregister.gov/documents/2024/12/13/2024-28690/protecting-americans-from-harmful-data-broker-practices-regulation-v
 - Consumer Financial Protection Bureau, *Protecting Americans From Harmful Data Broker Practices (Regulation V); Withdrawal of Proposed Rule* (May 15, 2025). Federal Register. https://www.federalregister.gov/documents/2025/05/15/2025-08644/protecting-americans-from-harmful-data-broker-practices-regulation-v-withdrawal-of-proposed-rule

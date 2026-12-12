@@ -213,7 +213,9 @@ They allege features such as recommendations, likes, constant alerts, appearance
 
 **The California trial.** In coordinated cases in Los Angeles County Superior Court, Judge Carolyn Kuhl refused on November 5, 2025, to end a young woman's case before trial. She wrote that the cause of the woman's harms was "a disputed factual question" for the jury. TikTok and Snap settled before trial.
 
-On March 25, 2026, the jury found Meta and YouTube negligent in the design of their apps. It awarded $6 million, $4.2 million against Meta and $1.8 million against Google, which owns YouTube. Google said it would appeal. This book couldn't confirm, as of December 2026, where appeals stand or how later trials have gone.
+On March 25, 2026, the jury found Meta and YouTube negligent in the design of their apps. NPR and ABC News both reported $3 million in compensatory damages and $3 million in punitive damages, with Meta responsible for 70% and YouTube's owner, Google, for 30%.
+
+ABC put that at $4.2 million and $1.8 million. Both companies said they would appeal. This book couldn't confirm, as of December 2026, where appeals stand or how later trials have gone.
 
 A verdict in one case decides that case. It doesn't make "social media addiction" a diagnosis.
 
@@ -249,7 +251,7 @@ If betting or gambling apps are part of it, gambling disorder is a recognized di
 ::: sort
 - Which behavioral addiction does the DSM-5-TR list? || Gambling disorder. Internet gaming disorder is a condition for further study.
 - What does dopamine track more closely: pleasure, or wanting and surprise? || Wanting and surprise.
-- What did the Los Angeles jury find in March 2026? || That Meta and YouTube were negligent in the design of their apps, with $6 million awarded.
+- What did the Los Angeles jury find in March 2026? || That Meta and YouTube were negligent in the design of their apps; NPR and ABC News reported $6 million in damages, half of it punitive.
 - What three features does the WHO use to define gaming disorder? || Trouble controlling it, giving it more and more priority, and continuing despite harm.
 :::
 
@@ -274,7 +276,8 @@ Some of the pull comes from people you feel you know on the screen, which is the
 - US District Court for the Northern District of California, *In re: Social Media Adolescent Addiction/Personal Injury Products Liability Litigation, MDL No. 3047* (checked December 2026). https://www.cand.uscourts.gov/in-re-social-media-adolescent-addiction-personal-injury-products-liability-litigation-mdl-no-3047/
 - Superior Court of California, County of Los Angeles, minute order denying summary judgment, JCCP 5255 (November 5, 2025). Courthouse News. https://www.courthousenews.com/wp-content/uploads/2025/11/social-media-lawsuits-kgm-motion-denied.pdf
 - CBS News, on the plaintiff's testimony in the Los Angeles trial (February 26, 2026). https://www.cbsnews.com/news/instagram-meta-youtube-social-media-trial-plaintiff-testifies-kgm/
-- Wikipedia, *K.G.M. v. Meta et al.* (on the March 25, 2026 verdict and damages, citing BBC and New York Times reports; checked December 2026). https://en.wikipedia.org/wiki/K.G.M._v._Meta_et_al.
+- NPR, *Jury finds Meta and Google negligent in social media harms trial* (March 25, 2026). https://www.npr.org/2026/03/25/nx-s1-5746125
+- ABC News (Elizabeth Schulze and Mason Leib), *Jury decides YouTube, Meta should pay $6 million in damages in landmark trial* (March 25, 2026), via AOL. https://www.aol.com/articles/jury-returns-verdict-meta-youtube-171148806.html
 - National Council on Problem Gambling, *National Problem Gambling Helpline* (checked December 2026). https://www.ncpgambling.org/
 
 === parasocial-capture

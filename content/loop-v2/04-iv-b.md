@@ -263,7 +263,7 @@ The Fractal, another book in this library, traces how one manipulation cycle run
 ## Cover the page and answer first
 
 ::: sort
-- What did the CFPB's 2024 interpretive rule say BNPL lenders were? || Credit card providers under the Truth in Lending Act. The CFPB withdrew the rule on May 12, 2025.
+- In its 2024 interpretive rule, what did the CFPB say BNPL lenders were? || Credit card providers under the Truth in Lending Act. The CFPB withdrew the rule on May 12, 2025.
 - About what share of BNPL borrowers had more than one loan at once in 2022, by the CFPB's count? || About 63 percent.
 - What late fee cap do New York's proposed rules set? || $8, unless the state approves a higher fee.
 - What is the "liquidity flypaper effect"? || Extra spending power offered at checkout "sticks where it hits", so people spend more.
@@ -316,7 +316,7 @@ There's no evidence that any company has a switch marked "prevent love". People 
 
 A subscription earns money for as long as you keep paying. A dating app exists to help you meet someone, and then you stop paying.
 
-Match Group, which owns Tinder, Hinge and other apps, says this itself. In its annual report for 2024, it told investors its results depend on "converting users into paying subscribers or in-app purchasers," and that its user base may shrink "if users find meaningful relationships on our platforms and no longer need to engage with our products."
+Match Group, which owns Tinder, Hinge and other apps, says this itself. In its annual report for 2024, it told investors its results depend on "converting users into paying subscribers or in-app purchasers," and that its user base may shrink when users "find meaningful relationships on our platforms and no longer need to engage with our products."
 
 That's an honest sentence, and the whole tension of the business is in it.
 
@@ -350,13 +350,13 @@ In 2019, the Federal Trade Commission sued Match Group. Part of its complaint al
 
 Other claims went on. In August 2025, the FTC announced a proposed order under which Match agreed to pay $14 million. The FTC had alleged that Match didn't properly disclose the conditions of its "six-month guarantee," locked people out of paid accounts after they disputed charges, and made cancelling hard.
 
-The order requires clear guarantee terms, no retaliation against people who dispute charges, and simple ways to cancel. [Subscription traps and click to cancel](ch:subscription-traps-and-click-to-cancel) covers how to stop a charge that won't stop.
+The proposed order requires clear guarantee terms, no retaliation against people who dispute charges, and simple ways to cancel. It becomes binding once a federal judge in Texas signs it; the FTC's page didn't say, as of December 2026, whether that had happened. [Subscription traps and click to cancel](ch:subscription-traps-and-click-to-cancel) covers how to stop a charge that won't stop.
 
 ## Are there lawsuits saying the apps are built to be addictive?
 
 Yes, and so far their claims are allegations. In February 2024, six users filed a proposed class action against Match Group in federal court in California, *Oksayan v. Match Group*. The complaint alleges that "Match intentionally designs the Platforms with addictive, game-like design features" and that Hinge's "designed to be deleted" slogan misrepresents the app.
 
-Match called the claims "preposterous." The court granted Match's request to send the claims to arbitration under the apps' terms of service, and paused the court case. No court has found that the apps are addictive. [Is it addiction?](ch:is-it-addiction) looks at what that word can and can't mean.
+Match called the claims "preposterous" and asked the court to send them to arbitration under the apps' terms of service. This book couldn't confirm from the court record, as of December 2026, how that request was decided. No court has found that the apps are addictive. [Is it addiction?](ch:is-it-addiction) looks at what that word can and can't mean.
 
 ## What does endless choice do to how people judge each other?
 
@@ -412,8 +412,8 @@ This chapter closes Part IV. [Prediction markets and sweepstakes casinos](ch:pre
 ## Cover the page and answer first
 
 ::: sort
-- What did Match Group's annual report say could shrink its user base? || Users finding meaningful relationships and no longer needing the products.
-- What did Match agree to in its 2025 FTC order? || To pay $14 million, state guarantee terms clearly, stop locking out people who dispute charges and make cancelling simple.
+- Which risk did Match Group's annual report say could shrink its user base? || Users finding meaningful relationships and no longer needing the products.
+- What did Match agree to in its 2025 proposed FTC order? || To pay $14 million, state guarantee terms clearly, stop locking out people who dispute charges and make cancelling simple.
 - What is the "rejection mind-set"? || In Pronk and Denissen's 2020 studies, people accepted fewer profiles the more they saw.
 - What's the clearest sign of a romance scam? || A request for money, gift cards or crypto from someone you haven't met in person.
 :::

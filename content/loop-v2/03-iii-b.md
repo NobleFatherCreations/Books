@@ -221,7 +221,9 @@ As of December 2026, rules depend on the state, and they're new.
 | New Jersey | A law signed July 23, 2026 bars retailers from using personal data to set individual prices on groceries and other necessities. It doesn't ban loyalty programs or discounts. |
 | California | The attorney general said in January 2026 that surveillance pricing may break the state's privacy law, and began checking retail, grocery and hotel businesses. |
 
-A retail trade group challenged New York's label law in federal court, and a judge dismissed the case in October 2025. New York's legislature has also passed a broader ban, the One Fair Price Act. It reached the governor on December 11, 2026, and wasn't signed as of December 12.
+A retail trade group challenged New York's label law in federal court. Trade press reported in October 2025 that a federal judge dismissed the challenge; this book couldn't find the court record or confirm whether it was appealed.
+
+New York's legislature has also passed a broader ban, the One Fair Price Act. It reached the governor on December 11, 2026, and wasn't signed as of December 12.
 
 If you see New York's label and think the law was broken, the state attorney general takes complaints online.
 
