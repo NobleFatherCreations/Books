@@ -164,3 +164,12 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 - Representative payee (definition home): Social Security Administration. https://www.ssa.gov/payee/faqrep.htm . Chapter: representative-payee-and-va-fiduciary.
 - VA fiduciary: Department of Veterans Affairs, 38 USC ch. 55. https://www.va.gov/resources/fiduciary-program/ . Chapter: representative-payee-and-va-fiduciary.
 - Labeling as Identity Warfare, "I Know Best" Paternalism / Velvet Glove Control, Choice Restriction, The Administrative Cage (route), Isolation, Process Exhaustion, Legal Abuse, The Total Institution (route), Financial Control: Pattern Decoder page names. Chapters: as linked.
+
+## 11-xi
+- Personal care agreement (also caregiver agreement, personal services contract, personal care contract): no single coiner; Medicaid policy term, e.g. Georgia Medicaid Manual 2349 (2020). https://pamms.dhs.ga.gov/dfcs/medicaid/2349/ . Chapter: paying-a-family-caregiver (definition home).
+- Household employee / household employer: IRS terms, Publication 926 (2026). https://www.irs.gov/publications/p926 . Chapter: paying-a-family-caregiver.
+- Self-directed services: CMS/Medicaid term. https://www.medicaid.gov/medicaid/long-term-services-supports/downloads/hcbs-key-components.pdf . Chapter: paying-a-family-caregiver.
+- Program of Comprehensive Assistance for Family Caregivers: VA program name. https://www.caregiver.va.gov/support/support_benefits.asp . Chapter: paying-a-family-caregiver.
+- Initial substantiated finding; vulnerable adult abuse registry: Washington APS terms, WAC 388-103. https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20388%20%20TITLE/WAC%20388%20-103%20%20CHAPTER/WAC%20388%20-103%20-0100.htm . Chapter: if-youre-the-one-being-investigated.
+- Miranda warnings: Miranda v. Arizona, 384 U.S. 436 (1966), US Supreme Court. https://constitution.congress.gov/browse/essay/amdt5-4-7-5/ALDE_00013690/ . Chapter: if-youre-the-one-being-investigated.
+- Rescuer Positioning, Moral Licensing / Strategic Philanthropy, Martyrdom Display, Demand for Gratitude, Preemptive Accusation / Complaint Weaponization, Vague Allegations with High Consequences: Pattern Decoder page names. ("Moral licensing" as a research term: Benoît Monin and Dale Miller, 2001; not used as a research claim because a 2024 replication did not find the effect: https://pmc.ncbi.nlm.nih.gov/articles/PMC12372676/ .) Chapters: as linked.

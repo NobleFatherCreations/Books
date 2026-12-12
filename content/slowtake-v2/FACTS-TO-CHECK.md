@@ -732,3 +732,37 @@ Every line below was read on the official or primary page in December 2026. Noth
 - Number of SSA representative payees: not used.
 - RCW 11.130.290 and .350 text: fetch blocked; not used.
 - Recheck: VA fiduciary FAQ PDF shows 1-888-401-0144; two VA pages show 888-407-0144 (used).
+
+## 11-xi
+
+### am-i-the-one-benefiting
+- CFPB/FDIC agents' guide (2022): "Keep receipts and notes, even for small expenses"; "Don't borrow, loan, or give Martina's money to yourself or others"; don't pay yourself for time as agent unless the POA or state law allows it; show fee reasonable: https://files.consumerfinance.gov/f/documents/cfpb_msem_national_agents_guide.pdf
+- Maine 33 MRSA 1022 presumption of undue influence lifted by independent counsel (verified in 05-v-a; restated without figures): https://legislature.maine.gov/statutes/33/title33sec1022.html
+- Relatives as a large share of exploitation cases: not restated; linked to family-which-is-most-of-it (stat home).
+
+### paying-a-family-caregiver
+- Georgia Medicaid Manual 2349 Personal Care Contracts (April 2020, MT-59): written, signed, dated, notarized; executed before services, not retroactive; type/frequency/hours; market rate; paid on rendering or within 30 days; caregiver can't be spouse or parent; representative who signs may not be a beneficiary; payments outside a valid contract are uncompensated transfers: https://pamms.dhs.ga.gov/dfcs/medicaid/2349/
+- IRS "Family caregivers and self-employment tax" (updated June 30, 2026): caregivers typically employees of the person cared for; compensation reported as income; W-2 if employee: https://www.irs.gov/businesses/small-businesses-self-employed/family-caregivers-and-self-employment-tax
+- IRS Publication 926 (2026): $3,000 cash wages to one household employee in 2026 triggers Social Security and Medicare withholding; Schedule H; W-2; wages to "your child who is under the age of 21" not counted: https://www.irs.gov/publications/p926
+- Virginia Code 64.2-1610 (Uniform Power of Attorney Act, ch. 16): agent entitled to reimbursement and "compensation that is reasonable under the circumstances" unless the POA provides otherwise: https://law.lis.virginia.gov/vacode/64.2-1610/ ; chapter name: https://law.lis.virginia.gov/vacode/title64.2/chapter16/
+- Medicaid.gov, Key Components of Self-Directed Services (undated, sources to 2021): most programs with a self-directed option "permit relatives of program participants to be paid direct service workers": https://www.medicaid.gov/medicaid/long-term-services-supports/downloads/hcbs-key-components.pdf
+- VA PCAFC (updated Oct 9, 2026): monthly stipend to primary caregiver; serious injury/illness in line of duty; rating 70% or more; in-person care for at least six continuous months: https://www.caregiver.va.gov/support/support_benefits.asp
+- Medicaid look-back months and penalty: not restated; linked to gifts-loans-and-the-line-between-them. Aide wage: linked to the-carer.
+
+### if-youre-the-one-being-investigated
+- 45 CFR 1324.406: state APS must set policies to coordinate with law enforcement agencies with jurisdiction over suspected crimes related to adult maltreatment: https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-C/part-1324/subpart-D/section-1324.406
+- Constitution Annotated, Miranda Requirements: warnings of right to silence, use as evidence, counsel, appointed counsel; questioning ceases when counsel requested (custody): https://constitution.congress.gov/browse/essay/amdt5-4-7-5/ALDE_00013690/
+- California Penal Code 135 (2025 code via Justia): destroying or concealing a record about to be produced in an authorized investigation is a misdemeanor: https://law.justia.com/codes/california/code-pen/part-1/title-7/chapter-6/section-135
+- California Penal Code 136.1(b) (2023 code via Justia): attempting to dissuade a victim or witness from reporting to law enforcement or assisting prosecution: https://law.justia.com/codes/california/code-pen/part-1/title-7/chapter-6/section-136-1 (official leginfo page would not load; recheck there)
+- 18 U.S.C. 1519 (up to 20 years) for federal investigations: https://www.law.cornell.edu/uscode/text/18/1519
+- WAC 388-103-0100 (effective July 1, 2021): hearing request must reach OAH by 5 p.m. on the 30th calendar day after mailing or personal service, whichever earlier; good cause doesn't extend: https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20388%20%20TITLE/WAC%20388%20-103%20%20CHAPTER/WAC%20388%20-103%20-0100.htm
+- WAC 388-103-0160, -0170, -0180 (2024 archive): unappealed finding final; name placed on vulnerable adult abuse registry; permanent except error, overturned on judicial review, or death: https://lawfilesext.leg.wa.gov/Law/WACArchive/2024/pdf/WAC%20388%20-103%20%20CHAPTER/WAC%20388%20-103%20%20COMBINEDCHAPTER.pdf (recheck against current WAC; apps.leg.wa.gov blocked fetch)
+- Virginia Code 64.2-1616: agent may resign by notice to the principal (and others if incapacitated): https://law.lis.virginia.gov/vacode/64.2-1616/
+
+### Left out
+- Moral licensing research (Monin and Miller 2001): a 2024 registered replication (Xiao and others, International Review of Social Psychology 37:10) found no consistent effect; used only as a Decoder page name, no research claim.
+- Federal appeal rights for people named in APS findings: the 2024 APS rule fact sheet does not address them; not stated.
+- A national figure for family caregiver pay rates or agency prices: none verified; reader told to call local agencies.
+- Which states pay family caregivers through Medicaid self-direction: no verified list; sent to where-to-check and the Eldercare Locator.
+- Virginia 64.2-1622 gift authority (express grant, with a subsection H exception): too complex to state safely; left out.
+- Attorney-client confidentiality stated generally ("generally kept confidential"), no source cited; recheck if a citation is wanted.

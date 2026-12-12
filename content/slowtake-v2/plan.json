@@ -1388,8 +1388,15 @@
    "title": "Am I the one benefiting?",
    "minutes": 8,
    "keyword": "am I taking advantage of my parent",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "am I taking advantage of my elderly parent",
+    "using elderly parent's money for myself",
+    "joint account with mom using her money"
+   ],
+   "decoder": [
+    "rescuer-positioning",
+    "moral-licensing-strategic-philanthropy"
+   ],
    "heavy": false
   },
   {
@@ -1399,8 +1406,16 @@
    "title": "Paying yourself as the family caregiver",
    "minutes": 6,
    "keyword": "paying a family caregiver",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "can I get paid for taking care of my mom",
+    "personal care agreement",
+    "caregiver agreement Medicaid",
+    "taxes on paying a family caregiver"
+   ],
+   "decoder": [
+    "martyrdom-display",
+    "demand-for-gratitude"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1411,8 +1426,15 @@
    "title": "If you're the one being investigated",
    "minutes": 6,
    "keyword": "accused of elder financial abuse",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "APS is investigating me for my mother",
+    "accused of elder abuse by sibling",
+    "what to do if APS contacts you"
+   ],
+   "decoder": [
+    "preemptive-accusation-complaint-weaponization",
+    "vague-allegations-with-high-consequences"
+   ],
    "heavy": false,
    "new": true
   },
