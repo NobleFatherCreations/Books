@@ -282,7 +282,7 @@ A mediator helps you talk. It doesn't decide your parent's affairs, and your par
 
 ## What if I think my sibling is taking money?
 
-A talk may not settle it, and it can warn the person to cover their tracks. Keep the record, quietly. Talk with your parent alone. Ask an outside professional to look.
+A talk may not settle it, and it can warn the person to cover their tracks. Keep the record. Talk with your parent alone. Ask an outside professional to look.
 
 If money keeps going, report it, even if it's your sibling. [Adult Protective Services](ch:adult-protective-services) covers what a report starts and what it doesn't.
 

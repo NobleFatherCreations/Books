@@ -515,7 +515,7 @@ Your parent doesn't have to admit anything to get out. They only have to check t
 ::: decoder
 **They say:** "We've recovered your money, but there's a release tax. If you don't pay by Friday, the funds go back to the Treasury."
 **What it's doing:** Using the first loss and a deadline to get a second payment. See [Sunk Cost Exploitation](/playbook/sunk-cost-exploitation).
-**A reply your parent could use:** "If you have my money, send it to my bank. I don't pay to get my own money back." (Then hang up.)
+**What your parent can do instead of replying:** nothing. They hang up or delete the message without answering, then report the contact at ic3.gov. A scammer who gets any reply, even an angry one, knows the line still works.
 :::
 
 ## What do we do when the offer comes?

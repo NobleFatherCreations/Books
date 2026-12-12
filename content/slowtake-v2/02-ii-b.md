@@ -33,7 +33,7 @@ Work through these with your parent where you can. Skip any that don't fit.
 
 1. **Stop the money that's moving now.** If a payment went out in the last day or two, call whoever moved it: the bank, the card company, the gift card company or the wire service. [How scammers get paid](ch:how-scammers-get-paid) has a table of who to call for each.
 2. **Don't open with the word "scam."** Ask about the person first. The sections below have words to use.
-3. **Write down what you already know:** amounts, dates, how the money went, the name and photos the person uses, and where they met. That's the start of [the record](ch:documentation).
+3. **Write down what you already know:** amounts, dates, how the money went, the name and photos the person uses, and where they met. [The record](ch:documentation) shows how to keep going from there.
 4. **If your parent has been asked to receive money or packages and send them on,** read [When your parent is asked to move money for someone](ch:when-your-parent-is-asked-to-move-money) today.
 5. **Report it, with your parent if you can.** The National Elder Fraud Hotline, run for the US Justice Department: call 1-833-FRAUD-11 (1-833-372-8311). Case managers there take calls on weekdays from 10 in the morning to 6 in the evening, Eastern time. Report online fraud to the FBI's Internet Crime Complaint Center at ic3.gov.
 

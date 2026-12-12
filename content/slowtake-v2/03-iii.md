@@ -26,7 +26,7 @@ Those counts come from people who reported a fraud to a federal agency. A son wh
 
 ## What do the different counts show?
 
-**Adult Protective Services cases.** The federal Administration for Community Living publishes national APS data. In its *Adult Maltreatment Report 2023*, 31 states reported how 15,940 people found responsible for exploitation were related to the person harmed.
+**Adult Protective Services cases.** The federal Administration for Community Living publishes national APS data. In its *Adult Maltreatment Report 2023*, 31 states reported how 15,940 people found responsible for exploitation were related to the person harmed. (The report's exploitation figures aren't limited to money.)
 
 Adult children were the largest group, at 21.7 percent. Other relatives were 14.0 percent, grandchildren 4.8 percent, siblings 2.7 percent, parents 2.2 percent, spouses 2.1 percent and partners 0.8 percent. Added up, relatives were 48.3 percent. People with no family tie were 40.7 percent, and 10.1 percent were unknown.
 
@@ -322,7 +322,7 @@ Psychologist Laura Carstensen's work on later life, which [Why later life is tar
 ## What are the four markers?
 
 1. **Speed into practical life.** Quick affection is ordinary. Quick insertion into the money, the medical appointments and the decisions is the marker.
-2. **Managing access.** The friend is there for every call and every visit, or answers the phone, or says "she's tired today" again and again. That's the start of [Isolation is the setup](ch:isolation-is-the-setup).
+2. **Managing access.** The friend is there for every call and every visit, or answers the phone, or says "she's tired today" again and again. [Isolation is the setup](ch:isolation-is-the-setup) explains where that pattern leads.
 3. **Digs at the family.** Remarks framed as concern that keep pushing your parent away from people who would notice something. "Your kids don't really visit, do they?"
 4. **Early money ties.** Added to accounts, named on paperwork, a new power of attorney, gifts or loans within weeks or months.
 

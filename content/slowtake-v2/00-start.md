@@ -416,7 +416,7 @@ Every line on this page was checked on the service's own website in December 202
 
 - **Emergency:** 999. For a non-emergency, call the police on 101.
 - **Your parent's bank:** call 159. It connects to most UK banks and can't be faked by a scammer, according to Stop Scams UK, which runs it.
-- **Fraud in England, Wales and Northern Ireland:** Report Fraud, the service that replaced Action Fraud. Report at reportfraud.police.uk or call 0300 123 2040, Monday to Friday, 8 a.m. to 8 p.m.
+- **Fraud in England, Wales and Northern Ireland:** Report Fraud, the service that replaced Action Fraud. Report at reportfraud.police.uk or call 0300 123 2040.
 - **Fraud in Scotland:** call Police Scotland on 101.
 - **Abuse of an older person, including money:** Hourglass, a charity that works with older people across the UK. Call 0808 808 8141, free and confidential, or text 078 6005 2906.
 - **Adult safeguarding:** in England, Scotland and Wales, contact your parent's local council and ask for adult social care or adult protection. In Northern Ireland, contact the local Health and Social Care Trust and ask for the adult protection or safeguarding coordinator.

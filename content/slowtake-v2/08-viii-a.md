@@ -47,7 +47,7 @@ Phrases that close the door: "Show me where the money went." "I just want to mak
 
 ## Why not just look quietly?
 
-The urge to look, quietly, without asking, makes sense. It's still the wrong move.
+The urge to look without asking makes sense. It's still the wrong move.
 
 Reading a parent's mail, logging in with a password they never gave you, or putting a tracker on their phone repeats, in a smaller way, the very loss of control you're trying to prevent. The Decoder calls a constant demand for access [Monitoring & Surveillance](/playbook/monitoring-surveillance), and the label doesn't change when the reason is kind.
 
