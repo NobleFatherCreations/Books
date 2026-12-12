@@ -13,3 +13,6 @@ Items the writers could not settle, for the audit fix pass.
 - Fix pass: VA fiduciary number: a VA FAQ PDF gives 1-888-401-0144, two VA pages give 888-407-0144 (used). Confirm.
 - Fix pass: 13-back.md has the v4 'majority family' claim and 'chapter twenty-nine' reference (13-back is still to be rewritten).
 - Fix pass: 11-xi cited California statutes via Justia and a 2024 WAC archive (official pages wouldn't fetch); recheck on the official sites.
+- Fix pass: the APS directory line (napsa-now.org) appears in 24 chapters; §5 places it in 4. Keep it where §5 says and where a chapter truly needs it; elsewhere link to adult-protective-services.
+- Fix pass: the sort-recall lead-in 'cover the page and answer first what' is in 14 chapters; vary it.
+- Fix pass: 'a second opinion that isn't the family's' link title in 13 chapters; vary the link text.

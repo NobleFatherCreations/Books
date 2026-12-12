@@ -93,6 +93,7 @@ Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its 
 - Names taken: Lionel Pryor (Macon GA, Terrence, Simone), Inez Calloway (Green Bay WI, Jamal, Bernice), Kenji and Ruth Morimoto (Yakima WA, Glenn), Claudette Laurent (Orlando FL, Danielle), Delmar Hicks (Fayetteville NC, Kiana, Ray).
 - From 11-xi: homes: paying-a-family-caregiver (personal care agreement definition; Georgia Medicaid contract rules; IRS Pub 926 threshold $3,000 in 2026; VA PCAFC eligibility; Virginia agent pay 64.2-1610); if-youre-the-one-being-investigated (Washington 30-day hearing and registry; 45 CFR 1324.406; Miranda; California Penal Code 135 and 136.1).
 - Names taken: Amos Whitaker (Joplin MO, Paula), Rosalind and Clyde Teague (Muncie IN, Wes, Hannah), Howard Ames (Chattanooga TN, Nate, Janelle).
+- From 12-xii: homes: looking-after-yourself-in-this (FMLA; DOL: 13 states plus DC with paid leave; Pearlin 1990); after-it-stops (Whitty and Buchanan 2016; Doka 1989 disenfranchised grief); when-they-die-and-the-fight-begins (CA Probate 259; WA RCW 11.84; IL 755 ILCS 5/2-6.2; CA WIC 15657.3(d); VA 64.2-1612(H); CA 16062; Connecticut probate mediation); what-a-good-arrangement-actually-looks-like (2015 SEC/CFPB diminished-capacity bulletin).
 
 ## 3. How every chapter is built (the psychology, made visible)
 
