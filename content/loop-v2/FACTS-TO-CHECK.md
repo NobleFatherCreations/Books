@@ -846,3 +846,43 @@ Checked 12 Dec 2026 by WebFetch (web search was exhausted for the session; Apple
 - UK children's code in-force date (Sept 2 2020, conformance Sept 2 2021) and any court challenge: ICO site in maintenance on 12 Dec 2026; only "12-month transition" confirmed; left out.
 - Netflix "Are you still watching?" and autoplay-next-episode help pages: not confirmed; left out. Twitter's 2020 read-before-retweet prompt: not checked; left out.
 - "Network effects" (Katz and Shapiro 1985): JSTOR refused the fetcher; the idea is described without the term.
+
+## 09-ix-b (Part IX: friction-deliberately, withdrawal-honestly, rebuilding-attention-and-appetite, using-it-on-purpose; checked 12 Dec 2026)
+
+### friction-deliberately
+- Wood, Quinn and Kashy 2002, JPSP 83(6) 1281-1297: two diary studies of Texas A&M undergraduates (70 and 209); habitual behavior (almost daily, same context) 35% (Study 1) and 43% (Study 2). https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/Wood.Quinn_.Kashy_.2002_Habits_in_everyday_life.pdf
+- Wood's Habit Lab (USC) studies "how adding 'friction' to a behavior will make it less likely to occur" (stated research focus, not a finding); habits broken by controlling cues. https://apa.org/monitor/2020/11/career-lab-habits
+- Wood, *Good Habits, Bad Habits* (book page; year 2019 from NPR interview Dec 11 2019). https://dornsife.usc.edu/wendy-wood/good-habits-bad-habits/ ; https://www.npr.org/2019/12/11/787160734/creatures-of-habit-how-habits-shape-who-we-are-and-who-we-become
+- Gollwitzer 1999, American Psychologist 54(7) 493-503: implementation intentions "delegate the control of goal-directed responses to anticipated situational cues". https://doi.org/10.1037/0003-066X.54.7.493
+- Gollwitzer and Sheeran 2006, Adv. Exp. Soc. Psych. 38, 69-119: 94 independent tests; medium-to-large effect d = .65 on goal attainment. https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f
+- Grüning, Riedel, Lorenz-Spreen 2023, PNAS 120(8) e2213114120: 10-second delay plus option to dismiss; 280 of 719 users analysed over 6 weeks; 36% of attempts dismissed; attempts fell 37%; actual openings fell 57%; no control group, self-selected, co-author created the app; online experiment (N=500): dismiss option strongest, friction added nothing beyond it. App described generically in text, named only in the Sources title. https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409/
+- Holte, Giesen, Ferraro 2023, Current Psychology 42, 6778-6790: 133 college students, 63 in grayscale condition; significant drop in screen time and anxiety (anxiety change may not be clinically significant); no change in depression. https://link.springer.com/doi/10.1007/s12144-021-02020-y
+
+### withdrawal-honestly
+- Drouin, Kaiser, Miller 2012, Computers in Human Behavior 28(4) 1490-1496: 290 undergraduates; 89% had felt phantom vibrations; about once every two weeks; few bothered. https://doi.org/10.1016/j.chb.2012.03.013 (abstract via https://datalearner.com:8443/academic/journal-papers/0747-5632/volumes-and-issues/131/paper-detail/72849 ; citation via Wikipedia)
+- Wilcockson, Osborne, Ellis 2019, Addictive Behaviors 99, 106013: 24-hour abstinence; "Only craving was affected"; mood and anxiety unchanged; authors argue heavy use doesn't meet addiction criteria. Sample size not given on the pages read ("small"). https://researchportal.bath.ac.uk/en/publications/digital-detox-the-effect-of-smartphone-abstinence-on-mood-anxiety/ ; https://lboro.ac.uk/news-events/news/2019/september/digital-detox
+- Allcott, Braghieri, Eichmeyer, Gentzkow 2020, AER 110(3) 629-76: deactivation 4 weeks before 2018 midterms increased offline activities (watching TV alone, socializing with family and friends) and "caused a large persistent reduction in post-experiment Facebook use". Well-being result is stated in engineered-inadequacy (linked, not restated). https://www.aeaweb.org/articles?id=10.1257/aer.20190658
+- Radtke and others 2022, Mobile Media & Communication 10(2) 190-215: k = 21 studies, N = 3,625, 12 RCTs; effects varied; some benefits, others "no effect or even negative consequences". https://refubium.fu-berlin.de/handle/fub188/38053
+- 988 Suicide & Crisis Lifeline: call or text 988; chat at chat.988lifeline.org; has a section for supporting a friend or loved one (checked 12 Dec 2026). https://988lifeline.org/
+- v4's "three weeks" timeline, "days two to six" irritability and "dozens of times a day" phantom reach: no source found; cut.
+
+### rebuilding-attention-and-appetite
+- Delgado, Vargas, Ackerman, Salmerón 2018, Educational Research Review 25, 23-38: 38 between- and 16 within-participant designs (54), 171,055 participants, studies 2000-2017; paper advantage g = -0.21; larger under time limits; informational texts, not narrative-only; grew over publication years. https://cris.haifa.ac.il/en/publications/dont-throw-away-your-printed-books-a-meta-analysis-on-the-effects/
+- Kaplan and Kaplan 1989, *The Experience of Nature* (Cambridge UP); Kaplan 1995, J. Environmental Psychology 15(3) 169-182. Via https://en.wikipedia.org/wiki/Attention_Restoration_Theory and https://deepblue.lib.umich.edu/handle/2027.42/150704
+- Berman, Jonides, Kaplan 2008, Psychological Science 19(12) 1207-1212: 50-55 minute, 2.8-mile walk, Ann Arbor arboretum vs downtown; backwards digit span 7.90 to 9.40 (nature) vs 7.90 to 8.40 (urban); 38 recruited. Read via a secondary copy (gwern.net) because PubMed showed a browser check. https://pubmed.ncbi.nlm.nih.gov/19121124/
+- Ohly and others 2016, J. Toxicol. Environ. Health B 19(7) 305-343: 31 studies; significant effects on 3 measures (digit span forward, backward, Trail Making B); other 10 meta-analyses no marked benefit. https://ore.exeter.ac.uk/repository/handle/10871/22927
+- Wilson and others 2014, Science 345(6192) 75-77: 6-15 minutes alone; 49.3% rated enjoyment at or below midpoint (Studies 1-6); Study 10, 15 minutes: 12 of 18 men and 6 of 24 women self-administered at least one shock after saying they'd pay to avoid it. https://pmc.ncbi.nlm.nih.gov/articles/PMC4330241/
+- v4's "fifteen minutes is common", "protect the mornings, capacity is front-loaded", "attention responds in weeks, appetite takes months" and boredom-creativity claim: no source found; cut or softened ("This book found no study that times either one").
+
+### using-it-on-purpose
+- FDA Voices, Dec 8 2026: rare disease "generally affecting fewer than 200,000 people in the United States" (FD&C Act); "30 million Americans have a rare disease". https://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework
+- Conniff, Smithsonian, March 2011: disturbances began in Nottingham March 11 1811, last in 1816; Luddites targeted manufacturers using machines to get around standard labor practices; Binfield: "They just wanted machines that made high-quality goods." https://www.smithsonianmag.com/history/what-the-luddites-really-fought-against-264412/
+- Eschner, Smithsonian, Feb 27 2017: 1812 bill made machine-breaking a capital crime; some Luddites executed after 1813 sentencings in Lancashire and York. https://www.smithsonianmag.com/smart-news/byron-was-one-few-prominent-defenders-luddites-180962248/ ; Act title (52 Geo 3 c 16, 1812) https://statutes.org.uk/site/the-statutes/nineteenth-century/1812-52-geo-3-c-16-the-frame-breaking-act/
+- Valkenburg, van Driel, Beyens 2022, New Media & Society 24(2) 530-549: 40 survey studies, 172 associations; "Most studies did not support the hypothesized associations". https://dare.uva.nl/id/84d4c237-0e0c-4453-9845-46de19d56ca7
+
+### Left out or unverified (09-ix-b)
+- First names for several co-authors (Quinn, Kashy, Sheeran, Grüning, Wilcockson's co-authors, Delgado, Ohly, Wilson, Berman, Valkenburg): Sources use initials as given by the publisher pages.
+- Wood and Neal 2007 and Thaler's "sludge" (Science 2018, 361:431): checked but not used; sludge would duplicate dark-patterns material.
+- Holte and Ferraro's earlier ~220-student grayscale study (UC news: "average reduction of 39 minutes"): title and journal not found; left out.
+- The Decoder route The Digital Cage (outline's suggestion for friction-deliberately) is about surveillance of a person; it doesn't fit the chapter and was not linked.
+- No statistics used for online work, family contact, witness video or disabled people's access; those lines are stated without numbers.

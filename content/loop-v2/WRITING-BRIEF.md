@@ -99,6 +99,8 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - Names taken by 09-ix-a: Odessa (34, home health aide, Hammond IN) and her son, Arjun (29, parcel-sort supervisor, Memphis) and his mother.
 - Phone settings live in your-phone-set-up-on-purpose (its ::: sheet). In iOS 27 Apple calls Screen Time limits 'Schedules' and 'Time Allowances' (Oct 2026); don't write 'Downtime' or 'App Limits' for iPhone without checking.
 - Outside pressure on the metric (DSA, design codes, AG suits) lives in changing-the-optimisation-target.
+- Names taken by 09-ix-b: Yusuf (38, elevator inspector, Minneapolis), Colleen (50, laundromat owner, Bangor) and husband Rich, Esperanza (61, crossing guard, Pueblo), Farah (35, radio sound engineer, Fargo).
+- Implementation intentions (Gollwitzer 1999) are credited and defined in friction-deliberately.
 
 ## 3. How every chapter is built (the psychology, made visible)
 

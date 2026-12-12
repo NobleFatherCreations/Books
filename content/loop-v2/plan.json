@@ -1315,8 +1315,15 @@
    "title": "Friction, deliberately",
    "minutes": 9,
    "keyword": "how to use my phone less",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to stop checking my phone",
+    "apps that make you wait before opening",
+    "implementation intentions examples",
+    "how to break phone habit"
+   ],
+   "decoder": [
+    "time-theft"
+   ],
    "heavy": false
   },
   {
@@ -1326,8 +1333,15 @@
    "title": "Withdrawal, honestly",
    "minutes": 8,
    "keyword": "what happens when you quit social media",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "social media detox effects",
+    "quitting social media first week",
+    "is phone withdrawal real"
+   ],
+   "decoder": [
+    "response-time-policing",
+    "intermittent-reinforcement-push-pull"
+   ],
    "heavy": false
   },
   {
@@ -1337,8 +1351,14 @@
    "title": "Rebuilding attention and appetite",
    "minutes": 9,
    "keyword": "get my attention span back",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to improve attention span",
+    "how to read books again",
+    "reading on paper vs screen"
+   ],
+   "decoder": [
+    "cognitive-overload"
+   ],
    "heavy": false
   },
   {
@@ -1348,7 +1368,11 @@
    "title": "Using it on purpose",
    "minutes": 8,
    "keyword": "use social media in a healthy way",
-   "keywords2": [],
+   "keywords2": [
+    "how to use social media mindfully",
+    "benefits of social media",
+    "what did the Luddites believe"
+   ],
    "decoder": [],
    "heavy": false
   },

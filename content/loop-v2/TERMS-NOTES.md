@@ -212,3 +212,17 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Notification summary | Apple product name (iOS 15) | 2021 | https://www.apple.com/newsroom/2021/06/ios-15-brings-powerful-new-features-to-stay-connected-focus-explore-and-more/ | your-phone-set-up-on-purpose |
 | Focus (iPhone) | Apple product name (iOS 15) | 2021 | same as above | your-phone-set-up-on-purpose |
 | Digital Wellbeing | Google product name; no launch date verified | n/a | https://support.google.com/android/answer/9346420?hl=en | your-phone-set-up-on-purpose |
+
+## 09-ix-b
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Implementation intention (if-then plan) | Peter M. Gollwitzer | 1999 | https://doi.org/10.1037/0003-066X.54.7.493 | friction-deliberately (home) |
+| Friction (habit sense: added effort that makes a behavior less likely) | Wendy Wood's Habit Lab, USC (research focus; no single coiner) | 2019 (book) | https://apa.org/monitor/2020/11/career-lab-habits | friction-deliberately |
+| Phantom vibrations | described by Michelle Drouin, Daren Kaiser and Daniel Miller (prevalence study); no coiner verified | 2012 | https://doi.org/10.1016/j.chb.2012.03.013 | withdrawal-honestly |
+| Digital detox (research sense) | no coiner verified; term as used in Radtke and others' review | 2022 | https://refubium.fu-berlin.de/handle/fub188/38053 | withdrawal-honestly |
+| Attention restoration theory | Rachel Kaplan and Stephen Kaplan, *The Experience of Nature* | 1989 | https://deepblue.lib.umich.edu/handle/2027.42/150704 | rebuilding-attention-and-appetite |
+| Appetite (for slow things) | this book's own term, kept from v4 | n/a | n/a | rebuilding-attention-and-appetite (home) |
+| Active versus passive social media use | hypothesis reviewed by Valkenburg, van Driel and Beyens (no single coiner verified) | 2022 (review) | https://dare.uva.nl/id/84d4c237-0e0c-4453-9845-46de19d56ca7 | using-it-on-purpose |
+| Luddite | after the 1811-1816 machine-breaking movement (origin of the name not checked) | 1811 | https://www.smithsonianmag.com/history/what-the-luddites-really-fought-against-264412/ | using-it-on-purpose |
+| Rare disease (US legal sense) | Federal Food, Drug and Cosmetic Act (as stated by FDA) | not verified (Orphan Drug Act year not checked) | https://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework | using-it-on-purpose |
