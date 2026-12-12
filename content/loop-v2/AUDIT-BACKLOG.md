@@ -1,3 +1,6 @@
 # Audit backlog: The Loop v5
 
 Items the writers could not settle, closed in the audit fix pass.
+- [ ] 02-ii-b subscription-traps: California automatic-renewal law (Bus. & Prof. Code 17600 ff., amended 2024) not verified (state site refused fetches); add if verifiable. Rocket Money FTC order (Dec 10 2026) was proposed, not signed: recheck at freeze.
+- [ ] 02-ii-b dark-patterns: EU DSA Article 25 not verified; UK CMA direct fining powers and drip-pricing ban not checked.
+- [ ] 02-ii-a: Brichter's "slot machine" remarks, coiner of "stopping cue", Facebook like-count menu and Instagram hide-likes path not verified.

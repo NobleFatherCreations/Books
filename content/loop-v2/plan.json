@@ -409,8 +409,15 @@
    "title": "Outrage as fuel",
    "minutes": 9,
    "keyword": "why is social media so negative",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what is rage bait",
+    "why does outrage spread on social media",
+    "why is facebook so angry"
+   ],
+   "decoder": [
+    "scapegoating",
+    "moral-outrage-as-weapon"
+   ],
    "heavy": false
   },
   {
@@ -420,8 +427,15 @@
    "title": "Ranking is an argument",
    "minutes": 8,
    "keyword": "are search results biased",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how does google rank search results",
+    "are google ai overviews accurate",
+    "is it bad to get news from social media"
+   ],
+   "decoder": [
+    "priming-narrative-seeding",
+    "information-control"
+   ],
    "heavy": false
   },
   {
@@ -431,8 +445,17 @@
    "title": "Dark patterns: the interface as adversary",
    "minutes": 9,
    "keyword": "what are dark patterns",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "dark patterns examples",
+    "what is confirmshaming",
+    "ftc dark patterns"
+   ],
+   "decoder": [
+    "bait-and-switch",
+    "manufactured-urgency",
+    "dark-patterns-ai-adaptive",
+    "shame-installation"
+   ],
    "heavy": false
   },
   {
@@ -442,8 +465,16 @@
    "title": "Subscription traps and click to cancel",
    "minutes": 6,
    "keyword": "can't cancel subscription",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "click to cancel rule",
+    "how to stop a recurring charge on my card",
+    "amazon prime ftc settlement refund"
+   ],
+   "decoder": [
+    "forced-continuity",
+    "managed-exit",
+    "buried-consent"
+   ],
    "heavy": false,
    "new": true
   },

@@ -27,3 +27,18 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Prospect theory; loss aversion | Daniel Kahneman and Amos Tversky (the 1979 paper shows losses weigh more; "loss aversion" named later) | 1979 | https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk | manufactured-obligation |
 | Manufactured obligation | this book's own term | n/a | n/a | manufactured-obligation (home; LO5 rationale) |
 | Social proof | Robert Cialdini made it widely known, *Influence* | 1984 | https://news.wpcarey.asu.edu/20070103-gentle-science-persuasion-part-three-social-proof | the-numbers |
+
+## 02-ii-b
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Dark patterns (also deceptive patterns, deceptive design) | Harry Brignull (FTC: "Coined in 2010 by user design specialist Harry Brignull"); renamed deceptive patterns on deceptive.design | 2010 | https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf ; https://www.deceptive.design/about-us | dark-patterns-the-interface-as-adversary (home) |
+| Confirmshaming | a type in Brignull's catalog; FTC 2022 definition; coiner not verified | n/a | https://www.deceptive.design/types | dark-patterns-the-interface-as-adversary |
+| Drip pricing | term used by the FTC staff report; coiner not verified | n/a | https://www.ftc.gov/reports/bringing-dark-patterns-light | dark-patterns-the-interface-as-adversary |
+| Rage bait | no single coiner; first recorded use on Usenet 2002; Oxford Word of the Year 2025 | 2002; 2025 | https://corp.oup.com/news/the-oxford-word-of-the-year-2025-is-rage-bait/ | outrage-as-fuel |
+| Moral contagion (moral-emotional language and spread) | William J. Brady and colleagues | 2017 | https://doi.org/10.1073/pnas.1618923114 | outrage-as-fuel |
+| Perception gap | More in Common | 2019 | https://perceptiongap.us/ | outrage-as-fuel |
+| Negative option (negative option feature) | FTC regulatory term, 16 CFR 310.2(w) | n/a | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.2 | subscription-traps-and-click-to-cancel (home) |
+| Click to cancel | FTC's name for its 2024 Negative Option Rule amendment | 2023-2024 | https://www.ftc.gov/legal-library/browse/rules/negative-option-rule | subscription-traps-and-click-to-cancel |
+| The spread check | this book's own tool | n/a | n/a | outrage-as-fuel (home) |
+| The edited source | this book's own tool | n/a | n/a | ranking-is-an-argument (home) |
+| The one-second test | this book's own tool | n/a | n/a | dark-patterns-the-interface-as-adversary (home) |

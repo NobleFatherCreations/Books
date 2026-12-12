@@ -65,6 +65,10 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - Infinite scroll's credit is disputed (Raskin is often credited; Hugh Williams' Microsoft team built a version in 2005): variable-reward/the-removal-of-stopping-cues say so; don't credit one person elsewhere.
 - The book's own no-streaks stance lives in manufactured-obligation; the visit-counter statement lives in how-to-use-this-book.
 - Spelling-grep false positives: 'analysts' and the EU 'programme' in an official title are fine.
+- Names taken by 02-ii-b: Darnell (41, bus driver, Milwaukee), Joel (38, electrician, Pittsburgh), Bernadette (63, church bookkeeper, Shreveport).
+- The three tools defined in 02-ii-b (spread check, edited source, one-second test) are named and linked elsewhere, never restated. 'No villain' callbacks used so far: 3 of 8 (one in outrage-as-fuel, worded without the grep words).
+- Click-to-cancel as of December 2026: vacated by the Eighth Circuit in 2025; FTC reinstated its older negative-option rule Feb 12 2026 and took comment in March 2026; no new rule proposed. Home: subscription-traps-and-click-to-cancel; link it, don't restate.
+- Web search may be exhausted for your session; fetch official pages directly, and never write from memory.
 
 ## 3. How every chapter is built (the psychology, made visible)
 
