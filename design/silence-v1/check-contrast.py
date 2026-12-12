@@ -45,7 +45,15 @@ for mode, P, i in (("light", LIGHT, 0), ("dark", DARK, 1)):
     for pid, inks in ACC.items():                       # Copy button hover: paper-coloured label on the part ink
         check(f"{mode} part {pid} hover label (paper on ink)", P["bg"], inks[i])
     check(f"{mode} white on Leave", "#ffffff", P["leave"])
-    check(f"{mode} white on Leave hover", "#ffffff", "#8e2c24")
+    check(f"{mode} white on Leave hover", "#ffffff", P["leave-h"])
+    check(f"{mode} Leave edge on page (UI)", P["leave"], P["bg"], 3)
+    check(f"{mode} Leave edge on panel (UI)", P["leave"], P["panel"], 3)
+    check(f"{mode} focus ring (ink) on page (UI)", P["fg"], P["bg"], 3)
+    check(f"{mode} safety hairlines on page (UI)", P["warm"], P["bg"], 3)
+    check(f"{mode} house seal letters (secondary ink)", P["fg2"], P["bg"])
+    check(f"{mode} search placeholder", P["fg2"], P["bg"])
+    for pid, inks in ACC.items():                       # the rest under each title and at each chapter's end
+        check(f"{mode} part {pid} rest mark (UI)", inks[i], P["bg"], 3)
     check(f"{mode} pressed toggle (paper on ink)", P["bg"], P["fg"])
     check(f"{mode} search button (paper on ink)", P["bg"], P["fg"])
     check(f"{mode} large title on page", P["fg"], P["bg"], 3)

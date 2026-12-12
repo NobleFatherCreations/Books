@@ -263,6 +263,7 @@ def search_html():
     inner = (f'<form class="find" action="{BASE}/search" method="get" role="search" onsubmit="return false">'
              '<label class="skip" for="sq">Search the book</label><input id="sq" name="q" type="search" placeholder="Type it the way you’d say it" autocomplete="off">'
              '<button type="button" id="sb">Search</button></form><p class="lede" style="color:var(--fg2)">Nothing you type is sent anywhere or saved.</p>'
+             + (f'<noscript><p class="lede">{K.SEARCH_NOSCRIPT}</p></noscript>' if getattr(K, "SEARCH_NOSCRIPT", "") else "") +   # a skin names what to do when search can't run (scripts off)
              '<ul class="results" id="res" aria-live="polite"></ul>'
              f'<script>var I={json.dumps(idx)};'
              "function n(s){return s.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9 ]+/g,' ')}"
@@ -275,6 +276,15 @@ def search_html():
     return simple("Search", f"Search {K.BOOK['title']}. Nothing you type leaves this page.", f"{URL}/search", inner, robots="noindex, follow")
 
 
+def _own_ids(h, s):
+    """On the one-page book, a skin that sets ALL_UNIQUE_IDS gets each chapter's heading ids (and the links to them)
+    prefixed with the chapter's slug, so two chapters' "Sources" or "The two-minute version" no longer share an id."""
+    if not getattr(K, "ALL_UNIQUE_IDS", False):
+        return h
+    return re.sub(r'(id|href)="#?([^"]+)"', lambda m: (f'id="{s}--{m.group(2)}"' if m.group(1) == "id" else
+                  f'href="#{s}--{m.group(2)}"' if m.group(0).startswith('href="#') else m.group(0)), h)
+
+
 def all_html():
     parts = []
     for s in ORDER:
@@ -283,7 +293,7 @@ def all_html():
         parts.append(f'<section id="{s}"><h2 style="font:400 2rem/1.15 var(--disp);color:#fff;margin:2.4em 0 .2em">{html.escape(c["title"])}</h2>'
                      f'<p class="q" style="color:var(--fg2)">{html.escape(smart(mm["question"]))}</p>'
                      f'<div class="short" style="margin:16px 0"><p class="lab">The short answer</p><p>{(inline(mm["short"]))}</p></div>'
-                     f'<article>{md(main)}</article></section>')
+                     f'<article>{_own_ids(md(main), s)}</article></section>')
     toc = "<ol>" + "".join(f'<li><a href="#{s}">{html.escape(CH[s]["title"])}</a></li>' for s in ORDER) + "</ol>"
     inner = ('<p class="lede">The whole book on one page, for reading offline or printing. Save this page to keep it on your device. '
              f'Each chapter also has its own page with sources.</p><details><summary>Contents</summary>{toc}</details>' + "".join(parts))
