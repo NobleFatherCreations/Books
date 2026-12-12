@@ -90,6 +90,8 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - 'Nobody designed this' callbacks: about 7 chapters already carry one (some reworded). Files 07-vii-b to 10-x use none; 11-xi and 12-back may keep one between them.
 - UK: Ofcom notes regulations laid 8 Dec 2026 on keeping under-16s off certain social media accounts; this belongs in kids-online-and-the-law (verify).
 - The Decoder's Context Collapse page means hostile resurfacing of old remarks, not boyd's sense; link it only for that.
+- Names taken by 07-vii-b: Rhonda (55, cafeteria manager, Macon), Felipe (33, lineman near Bakersfield) and partner Andrea, Doreen (64, retired bank teller, Topeka), Jamal (23, student and tire-shop worker, Jackson MS).
+- is-it-addiction holds the diagnosis question (DSM-5-TR, ICD-11 gaming disorder) and the social-media addiction litigation; link it from Part VIII, don't restate.
 
 ## 3. How every chapter is built (the psychology, made visible)
 

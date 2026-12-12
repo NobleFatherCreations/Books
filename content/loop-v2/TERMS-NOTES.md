@@ -158,3 +158,22 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Imagined audience | Alice Marwick and danah boyd (described, term used in passing) | 2011 | https://api.crossref.org/works/10.1177/1461444810365313 | the-performed-self |
 | Stalkerware | FTC consumer guidance uses the term; no coiner credited | n/a | https://consumer.ftc.gov/articles/stalkerware-what-know | the-loss-of-unobserved-life |
 | Crisis Resource Panel | YouTube's product name | n/a | https://support.google.com/youtube/answer/2802245?hl=en | self-harm-content-and-the-feed |
+
+## 07-vii-b
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Problematic use | general research term, no single coiner verified | n/a | n/a | is-it-addiction (home) |
+| Gaming disorder | World Health Organization, ICD-11 | 2019 (adopted); in effect 2022 | https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder | is-it-addiction |
+| Internet gaming disorder | American Psychiatric Association, DSM-5 (condition for further study) | 2013; kept in DSM-5-TR (2022) | https://www.psychiatry.org/patients-families/internet-gaming | is-it-addiction |
+| Reward prediction error (dopamine) | W. Schultz, P. Dayan, P. R. Montague | 1997 | https://doi.org/10.1126/science.275.5306.1593 | is-it-addiction |
+| "Wanting" vs "liking"; incentive salience | Kent Berridge and Terry Robinson | 1998 (dissociation proposed 1989 per their 2016 review) | https://pmc.ncbi.nlm.nih.gov/articles/PMC5171207/ | is-it-addiction |
+| Dopamine fasting | Cameron Sepah | not verified (Harvard Health, 2020) | https://www.health.harvard.edu/blog/dopamine-fasting-misunderstanding-science-spawns-a-maladaptive-fad-2020022618917 | is-it-addiction |
+| Overpathologizing everyday life | Joël Billieux and colleagues | 2015 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4627665/ | is-it-addiction |
+| Para-social interaction (parasocial relationship) | Donald Horton and R. Richard Wohl | 1956 | https://doi.org/10.1080/00332747.1956.11023049 | parasocial-capture (home) |
+| Mere exposure effect | R. Zajonc | 1968 | https://doi.org/10.1037/h0025848 | preference-created |
+| Algorithmic confounding | Allison Chaney, Brandon Stewart, Barbara Engelhardt (described, term not used in text) | 2017 (arXiv); 2018 | https://arxiv.org/abs/1710.11214 | preference-created |
+| Revealed preference | Paul Samuelson (credited in what-it-optimises-for; linked here) | 1938 | see 01-i | preference-created |
+| Overton window | Joseph P. Overton, Mackinac Center (credited in the-pipeline) | mid-1990s | https://www.mackinac.org/OvertonWindow | preference-created |
+| Media multitasking (heavy media multitaskers) | Ophir, Nass and Wagner (measure) | 2009 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2747164/ | attention-debt |
+| Brain drain (phone presence) | Adrian Ward and colleagues | 2017 | https://www.journals.uchicago.edu/doi/10.1086/691462 | attention-debt (home is the-interrupt) |

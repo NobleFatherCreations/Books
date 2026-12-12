@@ -634,3 +634,63 @@ Checked 12 Dec 2026. Web search was exhausted for the session; every item was fe
 - Snap Map location defaults and Ghost Mode: help pages refused. Not used.
 - Allcott et al. and Braghieri et al. sample sizes and effect sizes; NEDA helpline closure date (NEDA's get-help page no longer mentions a helpline; NEDA not named in text).
 - Goffman's front stage and back stage: not cited; no primary source reached.
+
+## 07-vii-b (Part VII: attention-debt, is-it-addiction, parasocial-capture, preference-created)
+
+Checked 12 Dec 2026. Web search was exhausted for this session; all facts below come from fetching the pages named.
+
+### attention-debt
+- Gloria Mark, APA *Speaking of Psychology* ep. 225 (Feb 2023): average time on one screen ~2.5 min (2004, stopwatches), 75 s (~2012), ~47 s in the last five or six years, median 40 s; leveled off; links switching with stress and errors. https://www.apa.org/news/podcasts/speaking-of-psychology/attention-spans
+- Lorenz-Spreen, Mønsted, Hövel, Lehmann, Nat. Commun. 10:1759 (2019): shortened periods of collective attention across decades of data; model: more content produced and consumed exhausts limited attention faster. https://doi.org/10.1038/s41467-019-09311-w
+- Bradbury, Adv. Physiol. Educ. 40(4):509-513 (2016): "the available primary data do not support the concept of a 10- to 15-min attention limit" (lectures). https://doi.org/10.1152/advan.00109.2016
+- Fortenbaugh et al., Psychol. Sci. 26(9) (2015): 10,430 people, TestMyBrain.org, ages 10-70, gradCPT; sustained attention ability peaks in early forties. https://pmc.ncbi.nlm.nih.gov/articles/PMC4567490/
+- Ruiz Pardo and Minda, Acta Psychologica 230 (2022): preregistered direct replication of Ward et al. 2017 Exp. 2; no difference between phone locations on either task. https://doi.org/10.1016/j.actpsy.2022.103717
+- Ophir, Nass, Wagner, PNAS 106(37) (2009): heavy media multitaskers (students) more susceptible to irrelevant stimuli, worse task switching. https://pmc.ncbi.nlm.nih.gov/articles/PMC2747164/
+- Wiradhany and Nieuwenstein, APP 79(8) (2017): two replications, 14 tests, 5 significant; meta-analysis of 39 effect sizes: weak association, nonsignificant after small-study correction. https://doi.org/10.3758/s13414-017-1408-4 (abstract read via api.semanticscholar.org)
+- Chang, Aeschbach, Duffy, Czeisler, PNAS (2014 online): light-emitting eReader vs print before bed: longer to fall asleep, less melatonin, later circadian timing, less next-morning alertness. https://doi.org/10.1073/pnas.1418490112
+- Duraccio et al., Sleep Health (2021): 167 people aged 18-24, 7 nights, Night Shift on/off/no phone: no significant differences overall; post hoc, among those averaging >6.8 h, no phone best. https://doi.org/10.1016/j.sleh.2021.03.005
+- Hjetland et al., Front. Psychiatry 16:1548273 (2025): SHOT2022, Norwegian students 18-28 (abstract n=45,202); each hour of screen use after going to bed: OR 1.59 for insomnia symptoms, ~24 min less sleep; no difference social media vs other; cross-sectional. https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1548273/full
+- Hale and Guan, Sleep Med. Rev. (2014): 67 studies 1999-early 2014; ~90% found adverse association (shorter sleep, delayed timing); causation not confirmed. https://doi.org/10.1016/j.smrv.2014.07.007
+- Ward et al. 2017 and Böttger et al. 2023: details in the-interrupt (02-ii-a), linked not restated.
+
+### is-it-addiction
+- APA, *Internet Gaming* (reviewed Jan 2023): IGD among conditions for further study in DSM-5-TR; nine proposed symptoms, five or more within a year; gambling disorder "the only behavioral addiction" in DSM-5-TR; IGD excludes general internet use, online gambling, social media and smartphone use. https://www.psychiatry.org/patients-families/internet-gaming
+- WHO gaming disorder FAQ: impaired control; increasing priority; continuation or escalation despite negative consequences; significant impairment; normally at least 12 months; "affects only a small proportion". https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
+- WHO, ICD-11 2022 release (11 Feb 2022): "ICD-11 is now officially in effect" (text says "in effect since 2022"). https://www.who.int/news/item/11-02-2022-icd-11-2022-release
+- Schultz, Dayan, Montague, Science 275 (1997): dopamine neurons' output "signals changes or errors in the predictions" of rewarding events. https://doi.org/10.1126/science.275.5306.1593
+- Berridge and Robinson, Brain Res. Rev. 28(3) (1998), title only (hedonic impact, incentive salience); Berridge and Robinson, Am. Psychol. 71(8) (2016): wanting vs liking; dopamine's role "seems restricted to 'wanting'". https://pmc.ncbi.nlm.nih.gov/articles/PMC5171207/
+- Grinspoon, Harvard Health, Feb 26 2020: dopamine fasting created by Cameron Sepah (CBT-based); a fast doesn't lower dopamine; Sepah: "The title's not to be taken literally." https://www.health.harvard.edu/blog/dopamine-fasting-misunderstanding-science-spawns-a-maladaptive-fad-2020022618917
+- Billieux et al., J. Behav. Addict. 4(3) (2015): "nearly all daily life activities might lead to a genuine addiction"; Argentine tango; fictional "Research Addiction". https://pmc.ncbi.nlm.nih.gov/articles/PMC4627665/
+- Kardefelt-Winther et al., Addiction 112(10) (2017): proposes an operational definition with exclusion criteria to avoid pathologizing common behaviours (Crossref abstract paraphrase; definition text not read). https://doi.org/10.1111/add.13763
+- NY AG, Oct 24 2023: 32 AGs in federal court (N.D. Cal.), 9 in state courts (FL, MA, MS, NH, OK, TN, UT, VT, DC), 42 total; allegations incl. "purposefully addict children and teens", features (algorithms, likes, alerts, filters, infinite scroll), COPPA. https://ag.ny.gov/press-release/2023/attorney-general-james-and-multistate-coalition-sue-meta-harming-youth
+- N.D. Cal. MDL 3047 page: defendants Meta, Instagram, Snap, TikTok, ByteDance, YouTube, Google, Alphabet; "designed to maximize screen time, which can encourage addictive behavior in adolescents." Page last entries 2023. https://www.cand.uscourts.gov/in-re-social-media-adolescent-addiction-personal-injury-products-liability-litigation-mdl-no-3047/
+- LA Superior Court minute order, Nov 5 2025 (Judge Carolyn B. Kuhl, JCCP 5255): summary judgment denied for Meta, YouTube/Google, ByteDance, Snap; "The cause of K.G.M.'s harms is a disputed factual question that must be resolved by the jury." https://www.courthousenews.com/wp-content/uploads/2025/11/social-media-lawsuits-kgm-motion-denied.pdf
+- CBS News, Feb 26 2026: K.G.M. testified; TikTok and Snap settled; Meta and YouTube remain. https://www.cbsnews.com/news/instagram-meta-youtube-social-media-trial-plaintiff-testifies-kgm/
+- Verdict Mar 25 2026: negligent design; $3M compensatory + $3M punitive = $6M; Meta $4.2M, Google $1.8M; "Google plans to appeal". SOURCE IS WIKIPEDIA (stored copy Sept 2026) citing BBC and NYT; both primary news pages were blocked to the fetcher. Re-check against a court record or wire report before freeze. https://en.wikipedia.org/wiki/K.G.M._v._Meta_et_al.
+- Problem gambling helpline line used verbatim from WRITING-BRIEF §5 (verified there 12 Dec 2026).
+
+### parasocial-capture
+- Horton and Wohl, Psychiatry 19(3):215-229 (1956), *Mass Communication and Para-Social Interaction: Observations on Intimacy at a Distance* (metadata only; text not read). https://doi.org/10.1080/00332747.1956.11023049
+- YouTube Help 7288782: "The more a viewer spends, the longer Super Chats or Super Stickers stay at the top of the chat feed"; creators receive 70% of Supers revenue confirmed by Google, after local sales tax and iOS App Store fees. https://support.google.com/youtube/answer/7288782?hl=en
+- YouTube Help 7277005: "Super Chat and Super Sticker voluntary payments are non-refundable"; charges visible at pay.google.com. https://support.google.com/youtube/answer/7277005?hl=en
+- YouTube Help 7636690: channel memberships, monthly payments, perks "badges, emoji, and other goods", members-only videos and live chats. https://support.google.com/youtube/answer/7636690?hl=en
+- FTC *Disclosures 101* (Nov 2019; modified Dec 3 2024): disclose financial, employment, personal or family relationship; free or discounted products count; "hard to miss"; "ad", "sponsored"; not only in profile or behind "MORE". https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers
+- Meta AI Studio, July 29 2024, US rollout; creator AIs "answer common DM questions and story replies"; replies "clearly labeled"; update Aug 10 2026: no new AI characters or edits, shift to Muse Spark, existing characters active. https://about.fb.com/news/2024/07/create-your-own-custom-ai-with-ai-studio/
+
+### preference-created
+- Zajonc, *Attitudinal effects of mere exposure* (1968), metadata only. https://doi.org/10.1037/h0025848
+- Montoya et al., Psychol. Bull. (2017): 268 curve estimates from 81 articles; inverted-U (positive slope, negative quadratic); for visual not auditory stimuli. https://doi.org/10.1037/bul0000085 (abstract via Europe PMC)
+- Salganik, Dodds, Watts, Science 311 (2006): 14,341 participants; social influence increased inequality and unpredictability; best songs rarely did poorly, worst rarely well. https://doi.org/10.1126/science.1121066
+- Chaney, Stewart, Engelhardt (arXiv 2017, RecSys 2018): algorithmic confounding homogenizes behavior without utility gain (simulation). https://arxiv.org/abs/1710.11214
+- Anderson et al., WWW 2020: >100M premium users, July 2019; algorithmic listening associated with reduced diversity; generalists up to 25 pp less likely to churn, up to 35 pp more likely to convert. https://www.cs.toronto.edu/~ashton/pubs/alg-effects-spotify-www2020.pdf
+- Hosseinmardi et al., PNAS 121(8) e2313377121 (Feb 2024): counterfactual bots; relying only on recommendations gives less partisan consumption; sidebar forgets partisan history within ~30 videos. https://doi.org/10.1073/pnas.2313377121
+
+### Left out or unverified (07-vii-b)
+- Microsoft Canada 2015 "attention spans" report: its old advertising.microsoft.com address now redirects to an unrelated Microsoft page; the report and its source for the 8-second/goldfish figure were not read. BBC's 2017 debunk was blocked. Text says the claim is "usually credited" to the report and that this book found no measuring study.
+- Hjetland 2025: abstract n=45,202 vs methods 45,654; text says "more than 45,000". Abstract wording for insomnia odds read as 59% (OR 1.59).
+- Chang et al. PNAS: participant count and effect sizes not read; year given as 2014 (online).
+- Kardefelt-Winther 2017 definition wording; Berridge and Robinson 1998 abstract: not read.
+- TikTok LIVE gifts, coins and diamonds; Twitch subscriptions and Bits: help pages refused the fetcher. Text says other apps sell gifts and subscriptions under their own names.
+- MDL 3047: school-district bellwether trials (reported for June 2026 in Oakland), any verdicts, and appeals of the March 2026 verdict: not confirmed; text says so.
+- State AG v. Meta case status after filing; New Mexico v. Meta: not checked.
+- v4 claims softened: "recovery from interruption is slow" (now linked to the-interrupt's measured abandonment figure); "anticipated interruption degrades focus" (now the brain-drain replication record); "sustained attention is a trainable capacity" (dropped, no source); "for isolated people it can be the most reliable social contact" (dropped); "most creators are decent people" (dropped).

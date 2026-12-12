@@ -1033,8 +1033,16 @@
    "title": "Attention debt",
    "minutes": 8,
    "keyword": "are attention spans getting shorter",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is the goldfish attention span real",
+    "does phone in bed affect sleep",
+    "phone in another room focus study",
+    "does night shift help sleep"
+   ],
+   "decoder": [
+    "cognitive-overload",
+    "time-theft"
+   ],
    "heavy": false
   },
   {
@@ -1044,8 +1052,16 @@
    "title": "Is it addiction?",
    "minutes": 6,
    "keyword": "is social media addictive",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "am i addicted to my phone",
+    "dopamine detox does it work",
+    "social media addiction lawsuit",
+    "is social media addiction a diagnosis"
+   ],
+   "decoder": [
+    "individualization-of-systemic-issues",
+    "gamified-compulsion"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1056,8 +1072,15 @@
    "title": "Parasocial capture",
    "minutes": 8,
    "keyword": "what is a parasocial relationship",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "parasocial relationship with a streamer",
+    "are super chats refundable",
+    "influencer disclosure rules ftc"
+   ],
+   "decoder": [
+    "parasocial-manipulation-engineering",
+    "manufactured-intimacy"
+   ],
    "heavy": false
   },
   {
@@ -1067,8 +1090,15 @@
    "title": "Preference, created",
    "minutes": 10,
    "keyword": "does the algorithm change what you like",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "does spotify narrow your music taste",
+    "mere exposure effect",
+    "how to break out of the algorithm"
+   ],
+   "decoder": [
+    "priming-narrative-seeding",
+    "normalization-overton-window-manipulation"
+   ],
    "heavy": false
   },
   {
