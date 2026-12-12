@@ -81,6 +81,8 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - Names taken by 05-v-a: Gabriel (49, hardware store, Billings), Imani (30, court interpreter, Durham), Earl (66, retired dairy farmer near Eau Claire) and his sister in Chippewa Falls, Lorena (42, hotel housekeeping supervisor, El Paso) and son Mateo (16).
 - The shape test is defined in the-pipeline; the 2023 Meta-academic election studies and their critiques live in the-bubble-honestly and politics-honestly; the FBI's 2025 violent-online-networks warning lives in the-pipeline. Link them.
 - The v4 Part V compare table was dropped (Part IV has the book's table).
+- Names taken by 05-v-b: Neil (61, retired firefighter, Scranton), Pauline (71, retired librarian, Cedar Rapids) and grandson Eli, Ngozi (45, accountant, Houston).
+- The liar's dividend (Chesney and Citron) is defined in synthetic-evidence; lateral reading and SIFT live in checking-before-you-share; the TAKE IT DOWN Act's removal rules live in synthetic-evidence (sextortion-and-image-threats links it).
 
 ## 3. How every chapter is built (the psychology, made visible)
 

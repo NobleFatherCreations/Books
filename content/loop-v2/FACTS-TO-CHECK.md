@@ -455,3 +455,58 @@ All checked 12 December 2026 unless marked.
 - Instagram's current menu path beyond the 2018 post; whether X shows "About this account" in every country as of December 2026 (described generically and dated).
 - Facebook "Why am I seeing this ad"; FEC US online disclaimer rules; primary Reddit moderator post; Wagner's job title.
 - Science.org and PNAS pages blocked fetches; PMC, publisher summaries and university pages used instead.
+
+## 05-v-b (Part V: nothing-is-true, synthetic-evidence, checking-before-you-share)
+
+All checked 12 December 2026 on the URLs given unless marked.
+
+### nothing-is-true
+- Paul and Matthews, RAND PE-198 (2016): four features "High-volume and multichannel"; "Rapid, continuous, and repetitive"; "Lacks commitment to objective reality"; "Lacks commitment to consistency"; "don't expect to counter the firehose of falsehood with the squirt gun of truth". https://www.rand.org/pubs/perspectives/PE198.html
+- Chesney and Citron, 107 Calif. L. Rev. 1753 (2019): "Hence what we call the liar's dividend: this dividend flows, perversely, in proportion to success in educating the public about the dangers of deep fakes." https://www.californialawreview.org/print/deep-fakes-a-looming-challenge-for-privacy-democracy-and-national-security ; page number from https://law.utexas.edu/faculty/publications/2019-deep-fakes-a-looming-challenge-for-privacy-democracy-and-national-security/
+- Pew, Feb 11, 2026 (3,560 US adults, Dec 8-14, 2025): 52% worn out by amount of news; 60% have reduced overall news intake at some point. https://www.pewresearch.org/journalism/2026/02/11/americans-complicated-relationship-with-news/
+- Reuters Institute DNR 2025 (48 markets, ~100,000 respondents, fieldwork Jan-Feb 2025): 40% sometimes or often avoid news across markets; 73% in the US worried about what is real and fake online (read via fetch tool; host blocked for direct download). https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2025-06/Digital_News-Report_2025.pdf
+- van der Meer, Hameleers, Ohme, Journalism Studies 24(6):803-823 (2023): experiment N=1,305; misinformation warnings lowered credibility of accurate news. https://refubium.fu-berlin.de/handle/fub188/39409
+- Altay, Berriche, Acerbi, Social Media + Society (2023), DOI 10.1177/20563051221150412: "enhancing trust in reliable sources should be a priority over fostering distrust in unreliable sources"; misinformation "0.15% of the American media diet" (citing earlier work). https://bura.brunel.ac.uk/bitstream/2438/23732/4/FullText.pdf
+
+### synthetic-evidence
+- Nightingale and Farid, PNAS 119(8) e2120481119 (2022): 315 participants, 48.2% accuracy; 219 with training/feedback, 59.0%; synthetic faces rated more trustworthy (4.82 vs 4.48). https://pmc.ncbi.nlm.nih.gov/articles/PMC8872790
+- Chandra et al., Deepfake-Eval-2024, arXiv 2503.02857 (v1 Mar 4, 2025; v5 May 27, 2026): 45 h video, 56.5 h audio, 1,975 images, 88 websites, 52 languages; open-source detector AUC down ~50% video, 48% audio, 45% images; commercial better but below human forensic analysts. https://arxiv.org/abs/2503.02857
+- C2PA founded Feb 22, 2021 by Adobe, Arm, BBC, Intel, Microsoft, Truepic. https://c2pa.org/c2pa-founding-press-release/
+- C2PA Explainer 2.4: provenance "cannot tell you whether the digital content is true, accurate or factual"; adding provenance optional; can be removed ("Yes it can"); soft bindings help recover. https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html ; https://c2pa.org/faqs/
+- Verify tool (contentcredentials.org/verify) inspects uploaded files; "No Content Credential" when none. Not linked in text (the address redirected to c2pa.org/verify and the fetch failed). https://opensource.contentauthenticity.org/docs/verify
+- TikTok, May 9, 2024: auto-labels AI-generated content from other platforms carrying Content Credentials; gradual; audio not yet. https://newsroom.tiktok.com/en-us/partnering-with-our-industry-to-advance-ai-transparency-and-literacy
+- FBI PSA I-120324-PSA, Dec 3, 2024: short audio clips of "a loved one's voice" in a crisis asking for money or ransom; "Create a secret word or phrase with your family to verify their identity"; visual tells list; hang up and call back. https://www.ic3.gov/PSA/2024/PSA241203
+- FTC alert Nov 18, 2026 (grandkid scams): slow down, call back, check with family; voice and video can be faked; wire, crypto, payment app, gift cards; act quickly if paid; ReportFraud.ftc.gov. https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams
+- FTC, fake emergencies page: "even if the caller said to keep it a secret"; "Some scammers use artificial intelligence (AI) to clone your loved one's voice." https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money
+- FCC, Feb 8, 2024: Declaratory Ruling; AI-generated voices "artificial" under TCPA; prior express written consent for telemarketing robocalls; state AGs get new tools. https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf
+- FCC finalized $6M forfeiture against the consultant (Sept 26, 2024), 3,000 spoofed calls, Jan 2024 New Hampshire primary, AI Biden voice urging voters to stay away; Lingo Telecom $1M settlement (Aug 2024). Read via CyberScoop; docs.fcc.gov fetches failed. https://cyberscoop.com/fcc-fine-joe-biden-deepfake-new-hampshire-robocall-steve-kramer/
+- FTC Impersonation of Government and Businesses Rule effective April 1, 2024; individual-impersonation amendment proposed Feb 2024, informal hearing announced Dec 19, 2024, no final rule on the FTC rule page as of Dec 2026; Sept 24, 2026 ANPRM concerns platforms' ad tools, not individuals. https://www.ftc.gov/news-events/news/press-releases/2024/04/ftc-announces-impersonation-rule-goes-effect-today ; https://search.ftc.gov/legal-library/browse/rules/impersonation-government-businesses-rule ; https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms
+- TAKE IT DOWN Act, Pub. L. 119-12, approved May 19, 2025: removal request needs signature, identification/location, good-faith statement, contact info (Sec. 3(a)(1)(B)); digital forgery penalties up to 2 years (adults), 3 years (minors). https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm
+- FTC, May 19, 2026: Section 3 enforcement starts; remove content and known identical copies within 48 hours of valid request; report at TakeItDown.ftc.gov; civil penalties $53,088 per violation; covers "digital forgeries". https://www.ftc.gov/business-guidance/blog/2026/05/take-it-down-act-enforcement-starts-now-what-know-about-ftc-tida ; https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act
+- Safety lines (FTC, IC3) used verbatim from WRITING-BRIEF §5.
+
+### checking-before-you-share
+- Pew, Feb 11, 2026: 29% very confident they'd know steps to check a news story's accuracy; 3% very confident about other people. https://www.pewresearch.org/journalism/2026/02/11/americans-complicated-relationship-with-news/
+- Stanford GSE, Oct 24, 2017 (SHEG report): 10 fact checkers, 10 PhD historians, 25 Stanford undergraduates; fact checkers read laterally, "arrived at more warranted conclusions in a fraction of the time"; historians and students fooled by logos, references, nonprofit URLs; AAP vs American College of Pediatricians task. https://ed.stanford.edu/news/stanford-scholars-observe-experts-see-how-they-evaluate-credibility-information-online
+- Wineburg and McGrew, Teachers College Record 121(11) (2019; DOI 10.1177/016146811912101102; COR page dated 2018). https://purl.stanford.edu/yk133ht8603 ; https://cor.inquirygroup.org/research/lateral-reading-and-the-nature-of-expertise
+- SHEG spun out of Stanford Jan 2024 as Digital Inquiry Group, independent nonprofit; free classroom materials. https://inquirygroup.org/history
+- Illusory truth effect first reported by Hasher et al. 1977; "prior knowledge does not shield one from the illusory truth effect" (Hassan and Barber 2021, citing Fazio et al. 2015). https://pmc.ncbi.nlm.nih.gov/articles/PMC8116821
+- Pennycook et al., Nature 592:590-595 (2021): veracity had little effect on sharing intentions but large effect on accuracy judgments; most say sharing only accurate news is important; Twitter field experiment 5,379 users, accuracy prompt raised quality of news shared. https://www.nature.com/articles/s41586-021-03344-2
+- Grinberg et al., Science 363(6425):374-378 (2019): more than 16,000 accounts linked to US voters; 1% exposed to 80% of fake news; 0.1% shared 80%. https://www.hks.harvard.edu/publications/fake-news-twitter-during-2016-us-presidential-election ; https://www.buffalo.edu/news/releases/2019/01/026.html
+- Ecker et al., "Why Misinformation Must Not Be Ignored", American Psychologist (online Dec 12, 2024): minimizing arguments "flawed"; more prevalent under broader definitions; shapes beliefs and behavior. https://research-information.bris.ac.uk/en/publications/why-misinformation-must-not-be-ignored/
+- Caulfield, SIFT (The Four Moves), Hapgood, June 19, 2019: Stop; Investigate the source; Find better coverage; Trace claims, quotes, and media to the original context. https://hapgood.us/2019/06/19/sift-the-four-moves/
+- Google Search Help: Chrome right-click "Search with Google Lens" opens sidebar; google.com Search by image icon, upload or paste link; iPhone Google app Lens icon, photo picker. https://support.google.com/websearch/answer/1325808?hl=en&co=GENIE.Platform%3DDesktop ; https://support.google.com/websearch/answer/1325808?hl=en&co=GENIE.Platform%3DiOS
+- X Birdwatch introduced Jan 25, 2021. https://blog.x.com/en/product/introducing-birdwatch-a-community-based-approach-to-misinformation
+- Meta, Jan 7, 2025: "We will end the current third party fact checking program in the United States"; Community Notes "require agreement between people with a range of perspectives". https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/
+- Roozenbeek et al., Sci Adv 8(34) eabo6254 (2022): YouTube field study, ~5.4M users shown videos over 15 days; recognition boost "about 5% on average"; techniques incl. emotional language, false dichotomies. https://pmc.ncbi.nlm.nih.gov/articles/PMC9401631
+- Modirrousta-Galian and Higham, JEP: General 152(9):2411-2437 (2023): Bad News and Go Viral! did not improve discrimination; more "false" responses overall. https://eprints.soton.ac.uk/475360/
+
+### Left out or unverified (05-v-b)
+- Kramer's New Hampshire criminal case outcome (not checked; consultant left unnamed in text).
+- FTC 2025 imposter/voice-clone loss figures; family-emergency scam counts (none found on the pages read).
+- Whether Take It Down or StopNCII accept AI-made images (neither site says); their §5 lines therefore not used in synthetic-evidence, which routes to the sextortion pages.
+- The C2PA Verify site address (redirect failed on fetch); named, not linked.
+- Exact Community Notes ranking rule on X (guide page returned no text); described only through Meta's own wording.
+- Reuters DNR US avoidance figure (42%, graph label only); not used.
+- Wineburg/McGrew year: COR page dates the article 2018, the DOI implies 2019 (TCR 121(11)); text says the habit was described in 2017 (SHEG report). Confirm the issue year.
+- McGuire's inoculation theory (1961) and who coined "prebunking": not verified; not credited in text.

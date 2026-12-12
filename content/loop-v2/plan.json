@@ -820,8 +820,15 @@
    "title": "Nothing is true",
    "minutes": 9,
    "keyword": "how to know what's true online",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "firehose of falsehood",
+    "news fatigue",
+    "how to know what sources to trust"
+   ],
+   "decoder": [
+    "gish-gallop-firehose-of-falsehood",
+    "post-truth-epistemic-manipulation"
+   ],
    "heavy": false
   },
   {
@@ -831,8 +838,16 @@
    "title": "Synthetic evidence",
    "minutes": 9,
    "keyword": "how to tell if a video is AI",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "AI voice cloning scam",
+    "liar's dividend",
+    "how to spot a deepfake",
+    "TAKE IT DOWN Act"
+   ],
+   "decoder": [
+    "ai-voice-cloning",
+    "forged-screenshots-edited-evidence"
+   ],
    "heavy": false
   },
   {
@@ -842,8 +857,17 @@
    "title": "Checking before you share",
    "minutes": 6,
    "keyword": "how to tell if something online is fake",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "lateral reading",
+    "SIFT method",
+    "how to reverse image search",
+    "how to fact check a photo"
+   ],
+   "decoder": [
+    "repetition-as-truth",
+    "information-laundering",
+    "information-cascades"
+   ],
    "heavy": false,
    "new": true
   },

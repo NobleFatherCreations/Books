@@ -122,3 +122,17 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | "Break glass" measures | Meta's own term for temporary 2020 election feed changes | 2020 | https://www.umass.edu/news/article/team-led-umass-amherst-debunks-research-showing-facebooks-news-feed-algorithm-curbs | the-bubble-honestly |
 | Overton window | Joseph P. Overton, Mackinac Center | mid-1990s | https://www.mackinac.org/OvertonWindow | the-pipeline |
 | The shape test | this book's own tool | n/a | n/a | the-pipeline (home) |
+
+## 05-v-b
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Firehose of falsehood | Christopher Paul and Miriam Matthews (RAND) | 2016 | https://www.rand.org/pubs/perspectives/PE198.html | nothing-is-true |
+| Liar's dividend | Bobby (Robert) Chesney and Danielle Citron | 2019 (SSRN draft 2018) | https://www.californialawreview.org/print/deep-fakes-a-looming-challenge-for-privacy-democracy-and-national-security | synthetic-evidence (home); credited in nothing-is-true |
+| Content Credentials; C2PA | Coalition for Content Provenance and Authenticity (Adobe, Arm, BBC, Intel, Microsoft, Truepic) | 2021 | https://c2pa.org/c2pa-founding-press-release/ | synthetic-evidence |
+| Lateral reading | Sam Wineburg and Sarah McGrew, Stanford History Education Group | 2017 (report); 2019 (TCR article) | https://ed.stanford.edu/news/stanford-scholars-observe-experts-see-how-they-evaluate-credibility-information-online | checking-before-you-share (home) |
+| SIFT | Mike Caulfield | 2019 | https://hapgood.us/2019/06/19/sift-the-four-moves/ | checking-before-you-share |
+| Illusory truth effect | Lynn Hasher, David Goldstein, Thomas Toppino (first shown; name later) | 1977 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8116821 | checking-before-you-share |
+| Community Notes (Birdwatch) | Twitter/X | 2021 | https://blog.x.com/en/product/introducing-birdwatch-a-community-based-approach-to-misinformation | checking-before-you-share |
+| Prebunking | no single coiner verified; study credited (Roozenbeek, van der Linden and others 2022) | n/a | https://pmc.ncbi.nlm.nih.gov/articles/PMC9401631 | checking-before-you-share |
+| Reverse image search | generic term, defined here | n/a | n/a | checking-before-you-share |
