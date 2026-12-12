@@ -5,8 +5,11 @@ Reads LIGHT, DARK, ACC and LEAVE_HOVER straight out of skin.py (no copied values
 written. Three papers per mode: the page, the panel (title band, bar, scene note, dock, recall answers) and the card
 (every block, the Leave-side buttons, the call-now list). Thresholds: 4.5:1 for all text (body, labels, links,
 buttons, the numbers on the safety page); 3:1 for large text and for the edge a control needs to be seen (search field,
-checkbox, Copy outline, the try card's brass edge, the sheet's cut line). The thread itself is decoration (every entry
-on it also has a heading or a label) and is not held to 3:1. Exit 1 on any failure.
+checkbox, Copy outline, the try card's brass edge, the warning's rust edge, the sheet's cut line, the focus ring, Leave's
+edge on the bar). The thread and the engraved band ("guil") are decoration (every entry on the thread also has a
+heading or a label; the band never sits behind text) and are not held to 3:1. Exit 1 on any failure.
+Design pass of 12 December 2026 ("Safety paper"): the bar is now on the page paper, the focus ring is in body ink,
+the warning is a rust hairline card, the seal is drawn in secondary ink on the card.
 """
 import ast
 import sys
@@ -48,11 +51,17 @@ for mode, P, i in (("light", LIGHT, 0), ("dark", DARK, 1)):
             check(f"{mode} part {pid} ink on {pn}", inks[i], bg)
         check(f"{mode} search field edge on {pn}", P["fg2"], bg, 3)
         check(f"{mode} try card brass edge on {pn}", P["brass"], bg, 3)
+        check(f"{mode} focus ring (body ink) on {pn}", P["fg"], bg, 3)
+        check(f"{mode} warning / urgent-note rust edge on {pn}", P["warm"], bg, 3)
     for pid, inks in ACC.items():                       # Copy button hover: paper-coloured label on the part ink
         check(f"{mode} part {pid} hover label (paper on ink)", P["bg"], inks[i])
     check(f"{mode} white on Leave", "#ffffff", P["leave"])
     check(f"{mode} white on Leave hover", "#ffffff", LEAVE_HOVER)
-    check(f"{mode} Leave edge on the bar (panel)", P["leave"], P["panel"], 3)
+    check(f"{mode} Leave edge on the bar (page)", P["leave"], P["bg"], 3)
+    check(f"{mode} Leave edge on the dock (panel)", P["leave"], P["panel"], 3)
+    check(f"{mode} Leave edge in the rail (card)", P["leave"], P["card"], 3)
+    check(f"{mode} house seal label on its card", P["fg2"], P["card"])
+    check(f"{mode} reply text (part ink label) on reply card", P["fg"], P["card"])
     check(f"{mode} pressed toggle (paper on ink)", P["bg"], P["fg"])
     check(f"{mode} search button (paper on ink)", P["bg"], P["fg"])
     check(f"{mode} large title on panel band", P["fg"], P["panel"], 3)
