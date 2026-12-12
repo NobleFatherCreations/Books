@@ -1440,8 +1440,14 @@
    "title": "The algorithm as scapegoat",
    "minutes": 9,
    "keyword": "is it the algorithm's fault",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is social media to blame",
+    "blaming the algorithm",
+    "does social media cause polarization"
+   ],
+   "decoder": [
+    "scapegoating"
+   ],
    "heavy": false
   },
   {
@@ -1451,8 +1457,15 @@
    "title": "Helping someone else",
    "minutes": 10,
    "keyword": "help someone addicted to their phone",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to talk to my teen about phone use",
+    "parent obsessed with conspiracy videos",
+    "how to help someone with a gambling problem"
+   ],
+   "decoder": [
+    "information-control",
+    "isolation"
+   ],
    "heavy": false
   },
   {
@@ -1462,8 +1475,15 @@
    "title": "What actually works, and what is coming",
    "minutes": 10,
    "keyword": "can big tech be regulated",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "big tech regulation 2026",
+    "social media laws 2026",
+    "Digital Fairness Act"
+   ],
+   "decoder": [
+    "individualization-of-systemic-issues",
+    "manufactured-consent"
+   ],
    "heavy": false
   },
   {

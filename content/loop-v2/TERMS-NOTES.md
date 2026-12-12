@@ -236,3 +236,12 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Data broker | legal term, defined in state registries; home is data-brokers | n/a | https://cppa.ca.gov/data_brokers/ | getting-off-data-broker-lists (uses, home in data-brokers) |
 | Delete Request and Opt-out Platform (DROP) | California Delete Act, run by CPPA | not verified here (see data-brokers) | https://privacy.ca.gov/drop/help-with-drop/ | getting-off-data-broker-lists |
 | Address confidentiality program (Safe at Home) | state programs; no single coiner | n/a | https://www.sos.mo.gov/business/SafeAtHome/AddressConfidentialityProgramsByState | getting-off-data-broker-lists |
+
+## 11-xi
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Psychological reactance | Jack W. Brehm (*A Theory of Psychological Reactance*) | 1966 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4675534 | helping-someone-else |
+| Motivational interviewing | William R. Miller (first clinical description; book with Stephen Rollnick 1991) | 1983 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2759607 | helping-someone-else |
+| Scapegoat / scapegoating | everyday word; origin not checked; Decoder entry Scapegoating | n/a | /playbook/scapegoating | the-algorithm-as-scapegoat |
+| Digital Fairness Act | European Commission proposal (2026/0356(COD)) | 2026 | https://www.europarl.europa.eu/legislative-train/package-consumer-protection/file-digital-fairness-act | what-actually-works-and-what-is-coming |

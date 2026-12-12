@@ -103,6 +103,7 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - Implementation intentions (Gollwitzer 1999) are credited and defined in friction-deliberately.
 - Names taken by 10-x: Tobias (57, beekeeper, near Charlottesville), Lucinda (39, hospice nurse, Tacoma), Calvin (36, school custodian, Columbia SC).
 - State privacy rights, GPC and the privacy request letter (::: sheet) live in privacy-rights-requests; DROP and opt-outs in getting-off-data-broker-lists; where to complain in complaints-that-get-read.
+- Names taken by 11-xi: Wendell (54, grain-elevator scale house, Hastings NE) and daughter Brianna (16), Hector (33, auto glass installer, Joliet) and brother Danny.
 
 ## 3. How every chapter is built (the psychology, made visible)
 
