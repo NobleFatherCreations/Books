@@ -166,7 +166,8 @@ def book_wide(chs):
     for slug, body in chs:
         mb = main_body(body)
         mb = re.sub(r"^\*Made up[^\n]*$", "", mb, flags=re.M)
-        for s in re.split(r"(?<=[.!?])\s+", plain(mb)):
+        # 2026-12-12: "a.m."/"p.m." are not sentence ends (link text like "The chatbot at 2 a.m." was split into a false repeat)
+        for s in re.split(r"(?<=[.!?])\s+", re.sub(r"\b([ap])\.m\.", r"\1m", plain(mb))):
             s = s.strip().lower()
             if len(s.split()) >= 5:
                 sent_at[s].add(slug)
@@ -206,7 +207,7 @@ def main(argv):
     rep = 0
     if "--all" in argv and chs:
         sents, grams = book_wide(chs)
-        allow = [a.lower() for a in cfg.get("repeat_ok", [])]
+        allow = [re.sub(r"\b([ap])\.m\.", r"\1m", a.lower()) for a in cfg.get("repeat_ok", [])]
         for s, v in sents:
             if not any(a in s or s in a for a in allow):   # 2026-12-11: a piece of an allowed line counts too (the splitter cuts at 'a.m.')
                 print(f"REPEAT sentence in {len(v)} chapters: '{s[:90]}' ({', '.join(sorted(v)[:4])}...)"); rep += 1
