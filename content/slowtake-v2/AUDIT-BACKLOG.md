@@ -7,3 +7,6 @@ Items the writers could not settle, for the audit fix pass.
 - Fix pass: recheck the IRS IP PIN online downtime (Nov 16 2026 to mid-January 2027) at release.
 - Freeze recheck: 'no US rule refunds payments a parent was tricked into making' rests on a Consumer Federation of America statement (March 2026); recheck.
 - Fix pass: 07-vii-b TERMS lists the Uniform Power of Attorney Act year as unchecked; it is 2006.
+- Fix pass: the §5 Eldercare Locator line says 'including Adult Protective Services', but the 09-ix writer found no official page saying so. Verify, and reword book-wide if it doesn't hold.
+- Fix pass: CMS revised its complaint-inspection manual chapter in April 2026; recheck care-home-complaints deadlines.
+- Fix pass: proposed specialist lines to verify and add: Senior Medicare Patrol 877-808-2468; Social Security fraud reports oig.ssa.gov/report; US Postal Inspection Service 1-877-876-2455; 1-800-MEDICARE; Eldercare Locator hours.

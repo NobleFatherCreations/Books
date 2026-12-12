@@ -87,6 +87,8 @@ Read content/slowtake-v2/02-ii-a.md before you write: it sets the bar. Keep its 
 - The pause rule's full wording lives in the-stranger-with-a-script; elsewhere name it and link, don't spell it out.
 - From 08-viii-b: homes: when-money-has-already-gone (Regulation E limits and timelines, CFPB Q&A on tricked logins; IC3 Recovery Asset Team; DOJ 'chance of full recovery is very low'; Arizona ARS 46-456; tax-deduction rule); recovery-scams (IC3 2025 60+ recovery-scam figures; FBI alert I-072026-PSA; FTC rule: no fee until 7 business days after recovery); power-of-attorney (definition; CFPB's four agent duties; Washington RCW 11.125 examples); when-the-power-of-attorney-is-abused (who can demand records; revocation steps; California Penal Code 368(e)).
 - Names taken: Abdul and Samira Haddad (Dearborn MI, Leila, Nabil), Vivian Mabry (Pensacola FL, Gerald, Tamara), Lowell Jensen (Ogden UT, Kirsten), Lita Rojas (Henderson NV, Rubén, scammer Daniel Moore).
+- From 09-ix: homes: care-home-complaints (ombudsman FY2025: 201,815 complaints, 73% resolved; inspection deadlines); adult-protective-services (response times under the 2024 federal APS rule); finding-an-elder-law-attorney (legal aid income limit 125%, $19,950 for one person in 2026); when-police-are-the-right-call (Florida 825.103; federal Elder Justice Coordinators); where-to-check (DOJ statute database).
+- Names taken: Lyle Prentiss (Manchester NH, Mira), Asha and Pradeep Mehta (Fairfax VA, Rohan), Clifford Hayes (Dover DE, Imani), Odessa Grant (Lansing MI, Darnell), Margo Tillery and Nan (Fairbanks AK, Eli).
 
 ## 3. How every chapter is built (the psychology, made visible)
 
