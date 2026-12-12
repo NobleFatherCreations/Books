@@ -474,13 +474,13 @@ def index_html():
             f'{where}</section>'
             f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
             f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="skip" for="q">Search the book</label>'
-            '<input id="q" name="q" type="search" placeholder="my boss keeps changing my targets" autocomplete="off"><button type="submit">Search</button></form></section>'
+            '<input id="q" type="search" placeholder="my boss keeps changing my targets" autocomplete="off"><button type="submit">Search</button></form></section>'
             f'<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
-            f'<p class="lede">{n} chapters in eight parts. Every chapter stands alone, with sources and the law it rests on.</p>'
+            f'<p class="lede">{len(PLAN["chapters"])} chapters: three to start, then {n} in eight parts. Every chapter stands alone, with sources and the law it rests on.</p>'
             f'<ul class="where" style="margin-bottom:28px"><li><a href="{BASE}/how-to-use-this-book">How to use this book</a></li>'
             f'<li><a href="{BASE}/if-youre-not-safe-at-work">If you’re not safe at work</a></li></ul>{contents_list()}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
-            f'<p class="lede"><b>v5 · December 2026.</b> Rewritten for US readers and greatly expanded: {n} chapters in eight parts, '
+            f'<p class="lede"><b>v5 · December 2026.</b> Rewritten for US readers and greatly expanded: {len(PLAN["chapters"])} chapters, {n} of them in eight parts, '
             'every legal line tied to federal law or a named state and checked against the official source, a two-minute version and one '
             'small plan at the top and end of each chapter, replies you can copy, check-yourself cards, sheets you can fill in on screen '
             'or print, links to the matching patterns in the Pattern Decoder, and a plainer look: office paper, with what you can send '
@@ -504,7 +504,7 @@ def share_card():
     body = ImageFont.truetype(str(fd / "spectral/Spectral-Regular.ttf"), 34)
     mono = ImageFont.truetype(str(fd / "ibmplexmono/IBMPlexMono-SemiBold.ttf"), 22)
     ink, ink2 = LIGHT["fg"], LIGHT["fg2"]
-    d.text((80, 70), f"Free to read. {n} chapters. US edition.", font=mono, fill=ink2)
+    d.text((80, 70), f"Free to read. {len(PLAN['chapters'])} chapters. US edition.", font=mono, fill=ink2)
     d.text((72, 118), "At Will", font=title, fill=ink)
     d.text((80, 300), "The coercive workplace", font=sub, fill=ink2)
     d.text((80, 372), "Re:  When your job uses your need for it", font=body, fill=ink)
@@ -523,3 +523,6 @@ def share_card():
 
 # comments stay in this file, not in every page
 CSS = re.sub(r"\s*\n\s*", "", re.sub(r"/\*.*?\*/", "", CSS, flags=re.S))
+
+SEARCH_PRIVATE = True     # 12 Dec design audit: the search box sends no words to a server (engine reads them after "#", then wipes them)
+COUNT_ALL = True          # 12 Dec design audit: one counting rule everywhere (contents, index, share card): every chapter page in the plan

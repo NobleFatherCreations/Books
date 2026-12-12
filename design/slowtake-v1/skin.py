@@ -610,7 +610,7 @@ def index_html():
             f'<ul class="where">{start_list}</ul></section>'
             '<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
             f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="sr" for="q">Search the book</label>'
-            '<input id="q" name="q" type="search" placeholder="mom sent money to a stranger" autocomplete="off"><button type="submit">Search</button></form></section>'
+            '<input id="q" type="search" placeholder="mom sent money to a stranger" autocomplete="off"><button type="submit">Search</button></form></section>'
             '<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
             f'<p class="lede">{total} chapters: {words.get(n_start, n_start)} to start, {n_body} in {nparts} parts, then '
             f'{words.get(n_back, n_back)} at the back of the book. Every chapter stands alone, with its sources.</p>'
@@ -672,3 +672,6 @@ def share_card():
     d.text(((W - 88) * SS - d.textlength(url, font=fu), 516 * SS), url, font=fu, fill=ink2)
     im = im.resize((W, H), Image.LANCZOS)
     im.quantize(colors=128, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).save(OUT / "og.png", optimize=True)
+
+SEARCH_PRIVATE = True     # 12 Dec design audit: the search box sends no words to a server (engine reads them after "#", then wipes them)
+COUNT_ALL = True          # 12 Dec design audit: one counting rule everywhere (contents, index, share card): every chapter page in the plan

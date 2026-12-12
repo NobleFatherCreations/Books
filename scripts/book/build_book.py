@@ -115,7 +115,7 @@ def frame(*, title, desc, url, ld, body, part, robots=None, og_type="article", e
             f'<a href="{BASE}/search">Search</a><a href="{BASE}/all">The whole book on one page</a><a href="/playbook">The Pattern Decoder</a>'
             '<a href="/topics">All topics</a><a href="/">Noble Father Creations</a></nav>'
             '<button class="disc" type="button" data-discreet aria-pressed="false" data-js>Discreet mode</button></div></footer>\n'
-            + hh + "\n" + hj + "\n" + JS + "\n" + (K.EXTRA_JS + "\n" if getattr(K, "EXTRA_JS", "") else "") + beacon + "\n</body>\n</html>\n")
+            + hh + "\n" + hj + "\n" + JS + "\n" + (K.EXTRA_JS + "\n" if getattr(K, "EXTRA_JS", "") else "") + (PRIVATE_SEARCH_JS + "\n" if getattr(K, "SEARCH_PRIVATE", False) else "") + beacon + "\n</body>\n</html>\n")
 
 
 def loc_line(c):
@@ -209,7 +209,8 @@ def page(slug, ch, pos):
     title_h = html.escape(smart(c["title"]))
     end = (f'<aside class="end" aria-label="Who made this"><p>{html.escape(MANIFEST["who_made_this"])} '
            f'<a href="{MANIFEST["about_url"]}">Who made this →</a></p>'
-           '<p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p></aside>'
+           + ('<p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p>'
+              if getattr(K, "SHARE", True) else "") + '</aside>'   # a skin sets SHARE = False to drop the share line (The Silence: a copied or shared link can be found later)
            if slug not in K.CRISIS else "")
     chrome = (('<div class="prog" aria-hidden="true"><i></i></div>' if getattr(K, "PROGRESS", True) else "")   # a skin sets PROGRESS = False to drop the scroll bar (The Loop refuses progress mechanics)
               + f'<nav class="rail" aria-label="This chapter"><p class="r-loc">{loc_line(c)}</p><p class="r-t">{title_h}</p>'
@@ -256,6 +257,13 @@ def simple(title, desc, url, inner, robots=None, part="start", ld=None):
     return frame(title=f"{plain(title)} · {t}", desc=desc, url=url, ld=ld, body=body, part=part, robots=robots)
 
 
+# SEARCH_PRIVATE (skin switch, off by default): a skin's own search box (input id="q", with no name, so a form sent
+# with scripts off carries no words) goes to the search page with the words after '#' instead of in '?q=': a fragment
+# is never sent to the server, and the search page wipes it from the address and history as soon as it reads it.
+PRIVATE_SEARCH_JS = ("<script>document.addEventListener('submit',function(e){var i=e.target.querySelector('#q');if(!i)return;"
+                     "e.preventDefault();var v=i.value.trim();location.href=e.target.action+(v?'#q='+encodeURIComponent(v):'')})</script>")
+
+
 def search_html():
     idx = [{"s": s, "t": CH[s]["title"], "q": META[s]["question"],
             "k": " ".join([CH[s]["keyword"]] + CH[s]["keywords2"] + re.findall(r"^## (.+)$", META_BODY[s], re.M)),
@@ -272,7 +280,9 @@ def search_html():
              f"if(!sc.length){{r.innerHTML='<li>No match. Try other words, or see <a href=\"{BASE}/{getattr(K, 'TERMS_SLUG', 'contents')}\">A to Z</a>.</li>';return}}"
              f"sc.forEach(function(p){{var x=p[1],li=document.createElement('li'),a=document.createElement('a');a.href='{BASE}/'+x.s;a.textContent=x.t;var sp=document.createElement('span');sp.textContent=x.q;a.appendChild(sp);li.appendChild(a);r.appendChild(li)}})}}"
              "document.getElementById('sb').onclick=go;document.getElementById('sq').oninput=go;"
-             "var u=new URLSearchParams(location.search).get('q');if(u){document.getElementById('sq').value=u;go()}</script>")
+             + ("var h=location.hash.match(/^#q=(.+)$/),u=h?decodeURIComponent(h[1]):null;if(h)history.replaceState(null,'',location.pathname);"   # SEARCH_PRIVATE: the words come after '#', so they never reach a server log, and are wiped from the address and history at once
+                if getattr(K, "SEARCH_PRIVATE", False) else "var u=new URLSearchParams(location.search).get('q');")
+             + "if(u){document.getElementById('sq').value=u;go()}</script>")
     return simple("Search", f"Search {K.BOOK['title']}. Nothing you type leaves this page.", f"{URL}/search", inner, robots="noindex, follow")
 
 
@@ -307,7 +317,7 @@ def contents_html():
     t = K.BOOK["title"]
     hid, htxt = K.PARTS_HEADING
     tools = f'<h2 id="toolbox">Toolbox</h2>{tools_list()}' if "tools" in PARTS else ""
-    inner = (f'<p class="lede">Every chapter of {t}, by part. {len([s for s in ORDER if CH[s]["part"] not in ("start","tools")])} chapters, free to read.</p>'
+    inner = (f'<p class="lede">Every chapter of {t}, by part. {len(ORDER) if getattr(K, "COUNT_ALL", False) else len([s for s in ORDER if CH[s]["part"] not in ("start","tools")])} chapters, free to read.</p>'
              f'<h2 id="{hid}" style="font:400 1.6rem/1.2 var(--disp);color:#fff">{htxt}</h2>{contents_list()}{tools}'
              f'<p class="notice" style="margin-top:28px">{K.BOOK["notice_short"]} <a href="{BASE}/{K.ABOUT_SLUG}">Full notice</a>.</p>')
     graph = [{"@type": "CollectionPage", "@id": URL + "/contents", "url": URL + "/contents", "name": f"{t}: Every Chapter",

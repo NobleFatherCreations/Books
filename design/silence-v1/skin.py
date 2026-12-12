@@ -459,7 +459,7 @@ def index_html():
     body_parts = [p["id"] for p in PLAN["parts"] if p["id"] not in ("start", "back", "tools")]
     n = sum(1 for c in PLAN["chapters"] if c["part"] in body_parts)
     n_back = len(PARTS["back"]["chapters"]) if "back" in PARTS else 0
-    words = {2: "two", 10: "ten", 11: "eleven", 12: "twelve", 9: "nine", 8: "eight"}
+    words = {2: "two", 3: "three", 4: "four", 10: "ten", 11: "eleven", 12: "twelve", 9: "nine", 8: "eight"}
     nparts = words.get(len(body_parts), str(len(body_parts)))
     graph = [dict(S.book_node(BOOK, [CH[s] for s in ORDER]), **{"mainEntityOfPage": URL}),
              {"@type": "WebPage", "@id": URL, "url": URL, "name": "The Silence: A Free Book for Men in Abusive Relationships (US)",
@@ -481,15 +481,15 @@ def index_html():
             f'Not in the US? <a href="{BASE}/outside-the-us">Outside the US</a> has your country’s lines.</p></section>'
             f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
             f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="sr" for="q">Search the book</label>'
-            '<input id="q" name="q" type="search" placeholder="Type it the way you’d say it" autocomplete="off"><button type="submit">Search</button></form></section>'
+            '<input id="q" type="search" placeholder="Type it the way you’d say it" autocomplete="off"><button type="submit">Search</button></form></section>'
             f'<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
-            f'<p class="lede">{n + n_back} chapters: {n} in {nparts} parts, then {words.get(n_back, n_back)} at the back of the book. '
+            f'<p class="lede">{len(PLAN["chapters"])} chapters: {words.get(len(PARTS["start"]["chapters"]), len(PARTS["start"]["chapters"]))} to start, {n} in {nparts} parts, then {words.get(n_back, n_back)} at the back of the book. '
             'Every chapter stands alone, with its sources.</p>'
             f'{contents_list()}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
             f'<figure class="art"><img src="{BASE}/cover.webp" width="720" height="1073" loading="lazy" decoding="async" '
             'alt="The Silence by Shae Stovell, book cover"></figure>'
-            f'<p class="lede"><b>v5 · December 2026.</b> Rewritten for US readers and expanded to {n + n_back} chapters: '
+            f'<p class="lede"><b>v5 · December 2026.</b> Rewritten for US readers and expanded to {len(PLAN["chapters"])} chapters: '
             'every legal line names federal law or the state it means, each chapter opens with a two-minute version and ends with '
             'one small step, replies you can copy, questions to check yourself, printable sheets, links to the matching patterns '
             'in the Pattern Decoder, and a light page as well as the dark one. The look is quieter still: smaller headlines, '
@@ -528,3 +528,7 @@ def share_card():
     fu = face(28, 600, 20)
     d.text((W - 88 - d.textlength(url, font=fu), 540), url, font=fu, fill=ink2)
     im.quantize(colors=64, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).save(OUT / "og.png", optimize=True)
+
+SEARCH_PRIVATE = True     # 12 Dec design audit: the search box sends no words to a server (engine reads them after "#", then wipes them)
+SHARE = False             # 12 Dec design audit: no "Share this page" (a copied or shared link naming the book can be found later)
+COUNT_ALL = True          # 12 Dec design audit: one counting rule everywhere (contents, index, share card): every chapter page in the plan
