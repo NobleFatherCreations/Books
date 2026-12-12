@@ -226,3 +226,13 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Active versus passive social media use | hypothesis reviewed by Valkenburg, van Driel and Beyens (no single coiner verified) | 2022 (review) | https://dare.uva.nl/id/84d4c237-0e0c-4453-9845-46de19d56ca7 | using-it-on-purpose |
 | Luddite | after the 1811-1816 machine-breaking movement (origin of the name not checked) | 1811 | https://www.smithsonianmag.com/history/what-the-luddites-really-fought-against-264412/ | using-it-on-purpose |
 | Rare disease (US legal sense) | Federal Food, Drug and Cosmetic Act (as stated by FDA) | not verified (Orphan Drug Act year not checked) | https://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework | using-it-on-purpose |
+
+## 10-x
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| Global Privacy Control (GPC) | Sebastian Zimmeck (Wesleyan) and Ashkan Soltani, with partners | 2020 | https://newsletter.blogs.wesleyan.edu/2020/10/11/zimmeck-spearheads-launch-of-important-online-privacy-tool ; https://www.w3.org/TR/2025/WD-gpc-20250916/ | privacy-rights-requests (home) |
+| Opt-out preference signal (universal opt-out) | legal term in state rules (CPPA, Colorado AG); no single coiner | n/a | https://coag.gov/opt-out/ | privacy-rights-requests |
+| Data broker | legal term, defined in state registries; home is data-brokers | n/a | https://cppa.ca.gov/data_brokers/ | getting-off-data-broker-lists (uses, home in data-brokers) |
+| Delete Request and Opt-out Platform (DROP) | California Delete Act, run by CPPA | not verified here (see data-brokers) | https://privacy.ca.gov/drop/help-with-drop/ | getting-off-data-broker-lists |
+| Address confidentiality program (Safe at Home) | state programs; no single coiner | n/a | https://www.sos.mo.gov/business/SafeAtHome/AddressConfidentialityProgramsByState | getting-off-data-broker-lists |

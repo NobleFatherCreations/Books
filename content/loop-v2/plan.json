@@ -1383,8 +1383,16 @@
    "title": "Privacy rights requests",
    "minutes": 6,
    "keyword": "make a company delete my data",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "CCPA delete request",
+    "what is Global Privacy Control",
+    "state privacy laws 2026",
+    "how to opt out of targeted ads"
+   ],
+   "decoder": [
+    "data-harvesting",
+    "buried-consent"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1395,8 +1403,15 @@
    "title": "Getting off data broker lists",
    "minutes": 6,
    "keyword": "remove my information from people-search sites",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to opt out of people search sites",
+    "California DROP data broker",
+    "are data removal services worth it"
+   ],
+   "decoder": [
+    "doxxing",
+    "data-onward-sharing"
+   ],
    "heavy": false,
    "new": true
   },
@@ -1407,8 +1422,14 @@
    "title": "Complaints that get read",
    "minutes": 6,
    "keyword": "report a company to the FTC",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "file a complaint with the attorney general",
+    "CFPB complaint",
+    "how to report an app"
+   ],
+   "decoder": [
+    "closed-loop-appeals"
+   ],
    "heavy": false,
    "new": true
   },

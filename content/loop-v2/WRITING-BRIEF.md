@@ -101,6 +101,8 @@ The pilot is the bar: `content/loop-v2/01-i.md`. Read at least `how-a-feed-decid
 - Outside pressure on the metric (DSA, design codes, AG suits) lives in changing-the-optimisation-target.
 - Names taken by 09-ix-b: Yusuf (38, elevator inspector, Minneapolis), Colleen (50, laundromat owner, Bangor) and husband Rich, Esperanza (61, crossing guard, Pueblo), Farah (35, radio sound engineer, Fargo).
 - Implementation intentions (Gollwitzer 1999) are credited and defined in friction-deliberately.
+- Names taken by 10-x: Tobias (57, beekeeper, near Charlottesville), Lucinda (39, hospice nurse, Tacoma), Calvin (36, school custodian, Columbia SC).
+- State privacy rights, GPC and the privacy request letter (::: sheet) live in privacy-rights-requests; DROP and opt-outs in getting-off-data-broker-lists; where to complain in complaints-that-get-read.
 
 ## 3. How every chapter is built (the psychology, made visible)
 

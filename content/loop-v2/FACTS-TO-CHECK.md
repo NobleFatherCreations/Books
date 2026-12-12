@@ -886,3 +886,73 @@ Checked 12 Dec 2026 by WebFetch (web search was exhausted for the session; Apple
 - Holte and Ferraro's earlier ~220-student grayscale study (UC news: "average reduction of 39 minutes"): title and journal not found; left out.
 - The Decoder route The Digital Cage (outline's suggestion for friction-deliberately) is about surveillance of a person; it doesn't fit the chapter and was not linked.
 - No statistics used for online work, family contact, witness video or disabled people's access; those lines are stated without numbers.
+
+## 10-x (Part X: privacy-rights-requests, getting-off-data-broker-lists, complaints-that-get-read)
+
+### privacy-rights-requests
+- 19 states with comprehensive privacy laws in force as of December 2026, with in-force dates, each from the state's AG or legislature:
+  - California Jan 1 2020, expanded Jan 1 2023: https://oag.ca.gov/privacy/ccpa and https://cppa.ca.gov/faq.html
+  - Virginia Jan 1 2023: https://www.oag.state.va.us/consumer-protection/files/tips-and-info/Virginia-Consumer-Data-Protection-Act-Summary-7-1-26.pdf
+  - Colorado Jul 1 2023: https://coag.gov/resources/colorado-privacy-act/
+  - Connecticut Jul 1 2023: https://portal.ct.gov/ag/sections/privacy/the-connecticut-data-privacy-act
+  - Utah Dec 31 2023: https://commerce.utah.gov/dcp/ucpa/
+  - Oregon Jul 1 2024: https://www.doj.state.or.us/consumer-protection/id-theft-data-breaches/privacy/
+  - Texas Jul 1 2024: https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-privacy-rights/texas-data-privacy-and-security-act
+  - Montana Oct 1 2024: https://archive.legmt.gov/content/Committees/Interim/2023-2024/Economic-Affairs/Meetings/May-2024/8.1-SB384-Memo.pdf
+  - Delaware Jan 1 2025: https://attorneygeneral.delaware.gov/fraud/personal-data-privacy-portal/frequently-asked-questions/
+  - Iowa Jan 1 2025: https://www.legis.iowa.gov/docs/publications/LGE/90/SF262.pdf
+  - Nebraska Jan 1 2025: https://protectthegoodlife.nebraska.gov/rights-consumers
+  - New Hampshire Jan 1 2025: https://www.doj.nh.gov/data-privacy-enforcement
+  - New Jersey January 2025 (365 days after approval Jan 16 2024): https://pub.njleg.state.nj.us/Bills/2022/PL23/266_.HTM
+  - Tennessee Jul 1 2025: https://www.tn.gov/attorneygeneral/news/2025/4/30/pr25-25.html
+  - Minnesota Jul 31 2025: https://www.ag.state.mn.us/Office/Communications/2026/12/10_Data-Privacy.asp
+  - Maryland Oct 1 2025: https://oag.maryland.gov/resources-info/Pages/data-privacy.aspx
+  - Indiana Jan 1 2026: https://www.in.gov/attorneygeneral/files/Indiana-Consumer-Data-Protection_Consumer-Bill-of-Rights_CDPCBOR.pdf
+  - Kentucky Jan 1 2026: https://www.ag.ky.gov/about/Office-Divisions/ODP/KCDPA/Pages/default.aspx
+  - Rhode Island Jan 1 2026: https://webserver.rilegislature.gov/PublicLaws/law24/law24453.htm
+- Coming later: Oklahoma Jan 1 2027 (https://www.okhouse.gov/posts/news-20260323_2); Vermont Jan 1 2028 (https://legislature.vermont.gov/statutes/section/09/061a/02415a).
+- Rights (access, correct, delete, portability, opt out of sale, targeted ads and profiling); Iowa and Utah have no right to correct; Iowa's clock is 90 days: Iowa SF 262 and Utah AG https://attorneygeneral.utah.gov/wp-content/uploads/2024/01/UCPA-FOR-CONSUMERS.pdf
+- Response clocks 45 days, extendable 45; California opt-outs honored within 15 business days: CPPA FAQ and VA summary above.
+- Appeals: 60 days to answer in VA, CT, IN, KY; 45 in DE: state pages above.
+- California authorized agent may file for you: https://cppa.ca.gov/faq.html
+- GPC: created by Sebastian Zimmeck (Wesleyan) and Ashkan Soltani, launched October 2020: https://newsletter.blogs.wesleyan.edu/2020/10/11/zimmeck-spearheads-launch-of-important-online-privacy-tool ; W3C Working Draft Sept 16 2025: https://www.w3.org/TR/2025/WD-gpc-20250916/ ; https://globalprivacycontrol.org/
+- GPC required: California (CPPA FAQ); Colorado from Jul 1 2024, the only recognized signal (https://coag.gov/opt-out/); Connecticut Jan 1 2025 (CT AG 2024 press release https://portal.ct.gov/ag/press-releases/2024-press-releases/tong-advises-connecticut-consumers-and-businesses-of-opt-out-rights-and-requirements); Montana by Jan 1 2025 (SB 384 memo); New Jersey within six months of its start (P.L. 2023 c.266); New Hampshire, Minnesota (NH DOJ, MN AG pages); Delaware and Oregon Jan 1 2026 (DE FAQ; Oregon DOJ Jan 28 2026 release https://www.doj.state.or.us/media-home/news-media-releases/oregon-doj-highlights-new-universal-opt-out-tool-on-data-privacy-day/).
+- CPPA, Oct 8 2025: California "one of a dozen" states requiring opt-out preference signals; Opt Me Out Act requires browsers to offer the signal from January 2027: https://cppa.ca.gov/announcements/2025/20251008_2.html
+- Dec 10 2026 joint GPC sweep by 8 state AGs plus CalPrivacy: MN AG page above.
+- Turning GPC on: Firefox setting path (https://support.mozilla.org/en-US/kb/global-privacy-control); Brave and DuckDuckGo on by default, Privacy Badger and DuckDuckGo extensions (globalprivacycontrol.org; Oregon DOJ handout https://www.doj.state.or.us/wp-content/uploads/2026/01/DOJ_Opt-Out-Handout_2026.pdf).
+- EU: one month, free, complain to the DPA: https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en
+- UK: requests free (https://www.legislation.gov.uk/eur/2016/679/article/12); since June 19 2026 organizations must acknowledge complaints within 30 days (https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/06/new-data-protection-complaints-law-now-in-force/).
+
+### getting-off-data-broker-lists
+- DROP (Delete Act): California residents only; identity verified through a state gateway; MAID/VIN optional; brokers must process every 45 days starting Aug 1 2026; 8-digit DROP ID; up to 90 days to see results; can file for someone else with permission: https://privacy.ca.gov/drop/help-with-drop/ and https://cppa.ca.gov/data_brokers/
+- State registries are linked to the data-brokers chapter; Oregon registry lists each broker's opt-out method: https://dfr.oregon.gov/business/licensing/data-broker-registry/Pages/index.aspx
+- Google "Results about you" lets you request removal of results showing phone, address, email: https://support.google.com/websearch/answer/12719076?hl=en
+- optoutprescreen.com: 5 years online, permanent by signed mailed form; phone number not printed (phone rule): https://consumer.ftc.gov/articles/how-stop-junk-mail
+- Consumer Reports and Tall Poppy 2024: 32 volunteers, 7 paid services, 13 people-search sites, 4 months; services removed about 35% of profiles; manual opt-outs removed 70% within a week: https://innovation.consumerreports.org/Data-Defense_-Evaluating-People-Search-Site-Removal-Services-.pdf and https://advocacy.consumerreports.org/press_release/consumer-reports-evaluation-of-people-search-site-removal-services-finds-that-they-are-largely-ineffective/
+- Address confidentiality programs in 44 states: https://www.sos.mo.gov/business/SafeAtHome/AddressConfidentialityProgramsByState ; California Safe at Home: https://www.sos.ca.gov/safeathome
+- New Jersey Daniel's Law covers covered persons' home addresses and phone numbers: https://danielslaw.nj.gov/FAQs.aspx
+- National Domestic Violence Hotline §5 line (1-800-799-7233, text START to 88788): WRITING-BRIEF §5 wording.
+
+### complaints-that-get-read
+- FTC: reports go into a database shared with law enforcement (Aug 28 2026 alert https://consumer.ftc.gov/consumer-alerts/2026/08/did-you-spot-scam-heres-what-do-next); FTC staff 2023: FTC "can't resolve cases for individuals"; Consumer Sentinel shared with about 2,800 agencies (as of 2023): https://consumer.ftc.gov/consumer-alerts/2023/04/reporting-fraud-101-protect-your-community-reporting-scams
+- CFPB forwards complaints to the company, which generally responds within 15 days: https://www.consumerfinance.gov/complaint/
+- FCC: informal billing/service complaints served on the provider, which has 30 days to respond; robocall complaints not resolved individually: https://consumercomplaints.fcc.gov/hc/en-us/articles/202752940-How-the-FCC-Handles-Your-Complaint
+- IC3: may not contact you; no attachments in the form; keep your evidence: https://www.ic3.gov/Home/FAQ
+- NAAG Find My AG covers 50 states, DC and 5 territories: https://www.naag.org/find-my-ag/
+- Kentucky 30-day cure period: KY AG page above. CPPA not required to act on every complaint: CPPA FAQ.
+- Connecticut AG enforcement report Apr 17 2025: a complaint about a cremation-services mailer led to an inquiry, cure notice and updated privacy notice; a supermarket's biometric software notice: https://portal.ct.gov/-/media/ag/press_releases/2025/updated-enforcement-report-pursuant-to-connecticut-data-privacy-act-conn-gen-stat--42515-et-seq.pdf
+- Apple refunds via reportaproblem.apple.com: https://support.apple.com/en-us/118223 ; Google Play refunds within 48 hours of purchase: https://support.google.com/googleplay/answer/15574897?hl=en
+- EU DSA: internal complaint, certified out-of-court settlement body, Digital Services Coordinator: https://digital-strategy.ec.europa.eu/en/factpages/user-rights-under-digital-services-act ; DPA must update you within 3 months: European Commission page above.
+- UK: ICO 30-day acknowledgment (ICO post above); Ofcom does not investigate individual complaints: https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/support ; ASA complaints: https://www.asa.org.uk/make-a-complaint.html
+
+### Left out or unverified (10-x)
+- Texas GPC requirement start date; Maryland and Nebraska GPC status: not confirmed on official pages, so not listed as GPC states.
+- Which 2026 Louisiana and Alabama privacy laws are comprehensive and when they start: not verified; not listed.
+- UK one-month SAR deadline (Art 12A page failed to load): UK clock not stated.
+- Exact month of the Consumer Reports study (2024 only); paid services not named.
+- DROP exemptions (for example FCRA and HIPAA data): not checked; not detailed.
+- Daniel's Law notice procedure: not used.
+- FTC's current number of partner agencies: only the 2023 staff figure exists; the chapter gives no number.
+- DMAchoice: left out (charges a fee).
+- ICO website was down for maintenance during checks; UK GDPR Art 77 shows as omitted from June 19 2026 by the Data (Use and Access) Act; the ICO post was used.
+- A stored copy of ReportFraud.ftc.gov showed a shutdown notice; the live FTC alert of Aug 28 2026 still names ReportFraud.
