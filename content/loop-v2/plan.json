@@ -83,7 +83,7 @@
   },
   {
    "id": "vi",
-   "title": "The new loop: ai chatbots and feeds",
+   "title": "The new loop: AI chatbots and feeds",
    "blurb": "Chatbots that agree with you, companion apps and AI-made feeds: the new loop.",
    "chapters": [
     "synthetic-intimacy",
@@ -174,7 +174,11 @@
    "title": "Where are you right now?",
    "minutes": 6,
    "keyword": "phone is taking over my life",
-   "keywords2": [],
+   "keywords2": [
+    "phone running my life",
+    "how to stop phone overuse",
+    "too much screen time where to start"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true
@@ -186,8 +190,16 @@
    "title": "If it's happening right now",
    "minutes": 6,
    "keyword": "someone threatening to post my nudes",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "sextortion what to do",
+    "someone threatening to leak my pictures",
+    "crisis hotline numbers"
+   ],
+   "decoder": [
+    "doxxing",
+    "blackmail-leverage-exploitation",
+    "intimate-image-abuse"
+   ],
    "heavy": true,
    "new": true
   },
@@ -198,7 +210,11 @@
    "title": "How to use this book",
    "minutes": 6,
    "keyword": "how algorithms manipulate you",
-   "keywords2": [],
+   "keywords2": [
+    "how apps manipulate you",
+    "free book about algorithms",
+    "how social media algorithms work"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true

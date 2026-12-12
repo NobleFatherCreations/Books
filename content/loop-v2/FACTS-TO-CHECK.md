@@ -1018,3 +1018,54 @@ Checked 12 Dec 2026 by web search and fetching the primary or official page (or,
 - Left out of the glossary as not credited to a coiner in any chapter: echo chamber, doomscrolling, rage bait, sycophancy, data broker, sextortion (listed by name under "Terms with no credited coiner"), and pig butchering, prebunking, problematic use, stopping cue, confirmshaming (folded into the dark pattern entry), drip pricing, A/B test, nudge, sludge, threat plus efficacy (outline list items with no credit in the chapters).
 - Left out as product or program names rather than concepts: Community Notes, Content Credentials, App Tracking Transparency, valued watchtime, Focus, Digital Wellbeing, DROP.
 - v4 lines dropped: "the optimisation-target thesis" as stated; "movement seven"; the "nobody designed" callback (removed per brief); "a finding several regulators have now established formally" (replaced by named FTC actions).
+
+## 00-start (Start here: where-are-you-right-now, if-its-happening-right-now, how-to-use-this-book; checked 12 Dec 2026)
+
+### where-are-you-right-now
+- Router only: no facts of its own. The seven tools on "the book on one card" are reworded from their homes (what-it-optimises-for, dark-patterns-the-interface-as-adversary, outrage-as-fuel, ranking-is-an-argument, the-manufactured-want, the-pipeline, synthetic-intimacy) so no 7-word run repeats.
+
+### if-its-happening-right-now (every §5 line, verbatim from WRITING-BRIEF §5; each service rechecked on its own site)
+- 988 Suicide & Crisis Lifeline: call, text, chat, 24/7; footer says the LGBTQ+ youth "Press 3 option" "has been restored". https://988lifeline.org/
+- 988 for someone else: "Contact 988 at any time for help if a friend is struggling." https://988lifeline.org/help-someone-else/
+- Veterans Crisis Line: "Dial 988 then Press 1", "Text 838255", 24/7; serves Veterans, service members, Guard and Reserve and those who support them. https://www.veteranscrisisline.net/
+- Crisis Text Line: "Text HOME to 741741 from anywhere in the United States", 24/7, free. https://www.crisistextline.org/
+- Trevor Project: 1-866-488-7386; text START to 678-678; 24/7; LGBTQ+ young people. https://www.thetrevorproject.org/get-help/
+- National Alliance for Eating Disorders: 866-662-1235; 9 am to 7 pm EST Monday to Friday; "not crisis services", in crisis call or text 988 or 911. https://www.allianceforeatingdisorders.com/
+- NCMEC CyberTipline: 1-800-843-5678, report.cybertip.org, 24/7; takes luring minors online for sexual purposes, abuse imagery, obscene material sent to minors, and more. https://www.missingkids.org/gethelpnow/cybertipline
+- Take It Down: images "taken when they were under the age of 18"; image "remains on your device and is not uploaded"; "public or unencrypted online platforms that have agreed to participate"; free. https://takeitdown.ncmec.org/
+- StopNCII: 18 or older when taken and now; hash made on device; free; operated by the Revenge Porn Helpline, part of SWGfL. https://stopncii.org/
+- CCRI: "844-878-CCRI (2274)", 24/7, US residents, covers sextortion; footer calls it the "CCRI Image Abuse Helpline". https://cybercivilrights.org/ccri-crisis-helpline/
+- FBI sextortion: report at tips.fbi.gov or 1-800-CALL-FBI; block the sender; go to a trusted adult or NCMEC; don't respond to anyone offering paid help. Page doesn't itself say "don't pay" or "keep evidence" (those steps follow NCMEC and §5). https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-scams-and-crimes/sextortion
+- FBI LA field office, Oct 27 2023: "Victims are typically males between the ages of 14 to 17, but any child can become a victim." https://www.fbi.gov/contact-us/field-offices/losangeles/news/fbi-issues-warning-about-the-increase-of-financial-sextortion-schemes-targeting-minors
+- FBI PSA I-030625-PSA (violent online networks; victims typically 10 to 17; report to FBI and NCMEC): as logged under 05-v-a. https://ic3.gov/PSA/2025/PSA250306
+- TAKE IT DOWN Act removal within 48 hours of a valid request, enforced from May 19 2026: as logged under 05-v-b. https://www.ftc.gov/business-guidance/blog/2026/05/take-it-down-act-enforcement-starts-now-what-know-about-ftc-tida
+- IC3: "the central hub for reporting cyber-enabled crime"; will never contact you directly for information or money; crimes against children go to NCMEC. https://www.ic3.gov/
+- FTC, What To Do if You Were Scammed (modified Aug 21 2026): card: report to issuer immediately, "Use the number on the back of your card or log in to your account online or through their app", ask for a refund; bank transfer and payment app: ask to reverse. https://consumer.ftc.gov/articles/what-do-if-you-were-scammed
+- ReportFraud.ftc.gov: stored copy still shows a government-shutdown notice (same as logged under 10-x); line kept per §5, FTC pages still name it.
+- FTC Stalkerware (June 2026; modified Aug 10 2026): "Taking any of these steps could tip off your abuser"; reach an advocate through the Hotline first; use a friend's or family member's device or a pay-as-you-go phone. https://consumer.ftc.gov/articles/stalkerware-what-know
+- 1-800-MY-RESET (1-800-697-3738): call or text, chat at 1800myreset.org, 24/7, confidential; for people worried about their own gambling and those "impacted by someone else's gambling". https://www.ncpgambling.org/help-treatment/who-can-contact-1-800-my-reset/
+- National Domestic Violence Hotline: 1.800.799.SAFE (7233), text START to 88788, 24/7. https://www.thehotline.org/
+- Leave button and Escape twice: engine code (scripts/book/shell.py; design/loop-v1/skin.py index text).
+- Outside the US:
+  - Childline UK 0800 1111, free ("Free counselling service for kids and young people"). https://www.childline.org.uk/
+  - Report Remove: "help young people under 18 in the UK to confidentially report sexual images and videos of themselves"; run by Childline and the IWF. https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/remove-nude-image-shared-online/
+  - Revenge Porn Helpline: adults 18+ in the UK; the stored page gives no phone number (email only on Fridays), so no number printed. https://revengepornhelpline.org.uk/
+  - Samaritans 116 123, free, 24 hours (UK page); Samaritans Ireland freephone 116 123, 24/7. https://www.samaritans.org/how-we-can-help/contact-samaritan/talk-us-phone/ ; https://www.samaritans.org/samaritans-ireland/about/
+  - Childline (ISPCC) 1800 66 66 66, free, 24 hours, "up to and including the age of 18"; no text number listed. https://www.ispcc.ie/childline/
+  - Ireland 112 and 999, both free. https://www.gov.ie/en/service/89da6-how-to-contact-emergency-services-in-ireland
+  - UK 999 (IOPC Silent Solution page). https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution
+  - Canada: "9-8-8: Suicide Crisis Helpline", call or text 9-8-8, 24/7. https://988.ca/
+  - Kids Help Phone: 1-800-668-6868; text CONNECT to 686868; 24/7. https://kidshelpphone.ca/
+  - Cybertip.ca: "Canada's national tipline for reporting the online sexual exploitation of children", run by the Canadian Centre for Child Protection; covers sextortion. https://www.cybertip.ca/en/
+  - Lifeline Australia 13 11 14, 24/7 (text 0477 13 11 14 not printed); 000 in danger. https://www.lifeline.org.au/131114
+  - Kids Helpline 1800 55 1800, 24/7, ages 5 to 25, free. https://kidshelpline.com.au/
+  - eSafety image-based abuse: report "no matter what your age"; can help get the image removed. https://www.esafety.gov.au/report/image-based-abuse
+  - Wording matched to The Long After (content/longafter-v2/00-start.md): "Australia: 000", "Ireland: 112 or 999", "United Kingdom and Ireland: Samaritans, 116 123", "Australia: Lifeline, 13 11 14"; LA's "United States and Canada: 911/call or text 988" split to Canada only here.
+
+### how-to-use-this-book
+- Cloudflare Web Analytics: "does not use any client-side state, such as cookies or localStorage, to collect usage metrics"; "We also don't 'fingerprint' individuals"; "we don't track individual users"; counts page views. https://www.cloudflare.com/web-analytics/ ; https://blog.cloudflare.com/privacy-first-web-analytics ; https://developers.cloudflare.com/web-analytics/about/
+- Roediger and Karpicke 2006, Psychological Science 17(3):249-255: testing led to better retention than restudying at 2 days and 1 week. https://pubmed.ncbi.nlm.nih.gov/16507066/
+- Book features described (Just the steps, Discreet mode "Reading" title, Leave, search that sends nothing, recall answers closed on reload, no stored state): design/loop-v1/skin.py and scripts/book/shell.py.
+
+### Left out or unverified (00-start)
+- A phone number for the UK Revenge Porn Helpline (not on its stored page); Lifeline's text line and Kids Help Phone chat hours (page conflicts); hours of 988's press-3 service; any official source for "screenshot" (from §5); a doxxing or swatting reporting route beyond 911 and local police.

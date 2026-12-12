@@ -253,3 +253,9 @@ Each writer logs term, coiner, year, source URL and chapter, under a heading for
 | Moral panic | Stanley Cohen, *Folk Devils and Moral Panics* (named the pattern; earlier uses of the words exist, and Jock Young used it around the same time) | 1972 | https://www.thebritishacademy.ac.uk/documents/476/02-garland.pdf ; https://en.wikipedia.org/wiki/Moral_panic | what-this-book-might-be-wrong-about (home) |
 | Sisyphean cycle (of technology panics) | Amy Orben | 2020 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7477771/ | what-this-book-might-be-wrong-about |
 | Glossary | terms-and-who-coined-them lists the credited terms from every file above, plus the seven named tools and four of the book's own terms (amnesty rule, app safety check, consent by exhaustion, manufactured obligation) and the eight stages (book's own inference) | n/a | as logged per file | terms-and-who-coined-them |
+
+## 00-start
+
+| Term | Coiner | Year | Source | Chapter |
+|---|---|---|---|---|
+| (none new) | The seven named tools are only listed and linked to their homes; the scene label is LO6; Roediger and Karpicke 2006 is cited as a finding, with no term named | n/a | https://pubmed.ncbi.nlm.nih.gov/16507066/ | how-to-use-this-book |
