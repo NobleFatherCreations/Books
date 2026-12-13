@@ -346,6 +346,13 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] Remaining UNCREDITED in ready books are by design: hedged popular terms (future faking, tone policing, concern trolling), catalogue chrome (dark patterns, tricky people), Decoder tactic names on Fractal's a-z page (credited on the Decoder's own pages), "deep work" and "orbiting" in ordinary use.
 - [ ] Deploy of faith must include /faith/pdf/*.pdf and /faith/codex (assembled from library/_undeployed/sacred-divide-v5/ per sites.json deployDir).
 
+## Owner's answers, round 1 (13 Dec 2026, Shae in the main chat: "1 a 2 a 3 a 4 a 5a")
+- Licence: keep CC BY-NC-ND 4.0 on every book (not share-alike). Playground's "All rights reserved" line to be reworded to match.
+- Corrections email: dapperdadnfc@gmail.com on every book.
+- Previews: each book goes on a private preview link (Netlify draft deploy, live site unchanged) for his phone check before it goes live.
+- Deploy order: The Long After, then the other ten ready books, then the four remakes, homepage last.
+- Remake calls kept: covers under Updates, weather.gov as Leave's scripts-off target, Silence keeps Copy a reply, one chapter count, Loop's renamed titles, the four scene labels, Loop visit-counter wording (LO9).
+
 ## Your decisions waiting (from the handoff)
 - [ ] [YOU] Facebook link (Instagram/Threads/TikTok are live on the homepage)
 - [ ] [YOU] Feedback box
