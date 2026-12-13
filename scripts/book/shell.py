@@ -302,5 +302,9 @@ var d=H.scrollHeight-innerHeight;bar.style.transform='scaleX('+(d>0?Math.min(1,s
 def house(slug):
     src = S.read(ROOT / "library/silence/index.html")
     css, chrome, js = S.house_parts(CAT.retoc(src, slug))
+    # house_parts strips the source page's "you are here" marks and re-serialises the drawer; put the canonical catalogue
+    # back (this book's row keeps aria-current="page", markup byte-identical to what nf-catalogue-sweep writes in the
+    # other books), and name this book, not The Silence whose copy the chrome is taken from (Long After pass, 13 Dec)
+    chrome = CAT.retoc(chrome, slug).replace('data-nf-page="silence"', f'data-nf-page="{slug}"', 1)
     return css, chrome, js, S.beacon(src)
 

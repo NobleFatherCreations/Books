@@ -169,9 +169,9 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [x] 2026-12-08 Sources: 263 sources, every chapter lists its own; `longafter-sources.py` clean.
 - [ ] Browser gates for v6.1 (375/1440 screenshots, axe, perf, first-screen help line at 390 px): not run on 8 Dec because the session had no Chromium. Run `bash scripts/longafter-pipeline.sh` before deploy.
 - [ ] 2 SEO warnings (not failures): 5 "Read more" anchors on questions-people-ask; 2 keywords not in first 100 words.
-- [ ] 2026-12-10 Next Long After build: the engine's tap-to-call now links every US toll-free prefix, so find-help will link love is respect (1-866-331-9474), a change from the live page. Expected; ship it with the next round.
-- [ ] 2026-12-10 Deaf callers: find-help tells US Deaf callers to search for a line; the National Domestic Violence Hotline's Deaf line (ASL by videophone, 1-855-812-1001) was verified 10 Dec by The Silence remake. Add it at the next Long After pass.
-- [ ] 2026-12-10 Crisis-line name: find-help and two other pages say "988 Suicide and Crisis Lifeline"; the official name (and the wording At Will and The Silence remakes use) is "988 Suicide & Crisis Lifeline". Match it at the next Long After pass.
+- [x] 2026-12-10 Next Long After build: the engine's tap-to-call now links every US toll-free prefix, so find-help will link love is respect (1-866-331-9474), a change from the live page. Expected; ship it with the next round. (done 13 Dec, Long After pass)
+- [x] 2026-12-10 Deaf callers: find-help tells US Deaf callers to search for a line; the National Domestic Violence Hotline's Deaf line (ASL by videophone, 1-855-812-1001) was verified 10 Dec by The Silence remake. Add it at the next Long After pass. (done 13 Dec, Long After pass)
+- [x] 2026-12-10 Crisis-line name: find-help and two other pages say "988 Suicide and Crisis Lifeline"; the official name (and the wording At Will and The Silence remakes use) is "988 Suicide & Crisis Lifeline". Match it at the next Long After pass. (done 13 Dec, Long After pass)
 - [ ] Licence: v6.1 carries CC BY-NC-ND 4.0 on all 101 pages (footer link already has rel="license"). The Dec 6 Reach, Review and Funding Plan recommends CC BY-NC-SA 4.0 so schools and OER libraries can adapt it. Owner decides before the v6.1 deploy; asked 8 Dec.
 
 ### The Silence
@@ -391,7 +391,7 @@ His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8
 ## Found in fix pass A (13 Dec 2026; details in docs/FIX-PASS-A-2026-12-13.md)
 - [ ] Festie Codex: Bunk Police is bfrp.com in the resource lists but bunkpolice.com on the Real Ones card; confirm which is current.
 - [x] Festie Codex: `<meta name="copyright">` still says "All rights reserved" while the book is CC BY-NC-ND 4.0. (done 13 Dec, pass B)
-- [ ] The Long After: its drawer still says "Twelve guides for the festival world" (kept byte-identical this pass); picks up "Twenty-one" at its next real pass.
+- [x] The Long After: its drawer still says "Twelve guides for the festival world" (kept byte-identical this pass); picks up "Twenty-one" at its next real pass. (done 13 Dec, Long After pass)
 - [x] The Fractal: contents page groups the 26 sectors under "The thirty sectors" (label in scripts/seo/build_fractal.py). Fixed 13 Dec: it now holds 29 sectors plus The Mirror as sector 30.
 - [ ] The Fractal: verify_seo fails on library/fractal/sectors/ent/ (Fractal² Entertainment files: sitemap and notice line), not on the book's own pages.
 - [ ] Festie Bible: festie-check reports page v11 vs data v10 and 11 vs 10 changelog entries (already so at HEAD); bring content/festie-bible-data.json up to v11.1.
@@ -400,7 +400,7 @@ His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8
 
 
 ## Found in fix pass B (13 Dec 2026; details in docs/FIX-PASS-B-2026-12-13.md)
-- [ ] The Long After: 96 meta descriptions still end in "…", and `what-this-book-is-not.html` has no h1. Both wait for its own pass (kept byte-identical; give its skin `WHOLE_DESC = True` and a `RELATED_LINE` then).
+- [x] The Long After: 96 meta descriptions still end in "…", and `what-this-book-is-not.html` has no h1. Both wait for its own pass (kept byte-identical; give its skin `WHOLE_DESC = True` and a `RELATED_LINE` then). (done 13 Dec, Long After pass)
 - [ ] The Root's share image is the 480x715 portrait cover (`/media/v18/shadowroot-480.webp`, card "summary"); a 1200x630 card belongs to the fresh share images item.
 - [ ] NFC guide is not in `sites.json`; its canonical `/nfc` comes from `hub/sitemap.xml`. Add an entry if sites.json should list it.
 - [ ] Generator-built chapter pages (Repair, Fracture, Fractal, Feminine, Children, Codex, Festie Bible) still carry a "Keep reading in the library" list on every page, besides the new one-line ending. Owner's call whether to keep both.
@@ -498,7 +498,7 @@ Details: `docs/FRACTAL-SECTORS-2026-12-13.md`; figures: `content/fractal/new-sec
 - [ ] Owner's look at the scene label "A made-up family. Close enough to help."
 - [ ] Release rechecks: IRS IP PIN online downtime (to mid-January 2027); the CFA statement that no US rule refunds tricked payments; UK Report Fraud hours; Eldercare Locator hours.
 - [ ] Re-render og.png properly once make_og can run (it was repainted by hand from 45 to 75).
-- [ ] Shared engine: every book built by scripts/book/shell.py carries data-nf-page="silence" in the catalogue chrome (house() reads library/silence/index.html). Nothing reads the attribute, but set it per book next time Long After is rebuilt.
+- [x] Shared engine: every book built by scripts/book/shell.py carries data-nf-page="silence" in the catalogue chrome (house() reads library/silence/index.html). Nothing reads the attribute, but set it per book next time Long After is rebuilt. (done 13 Dec, Long After pass)
 
 ## The Loop remake (frozen 12 Dec 2026, not deployed)
 - [ ] Browser checks (375/1440 px, console, overflow, reduced motion, light and dark) on library/_undeployed/loop-v5: Chromium isn't available in the writing session.
@@ -518,5 +518,11 @@ Record: each content/<slug>-v2/DESIGN-PASS.md and docs/DESIGN-STAGE-AUDIT-2026-1
 - [ ] The Loop: step-through sticky bar above the dock and its announcements; the stop mark (panel, ring, focus after Remove); the specimen tray across iOS, Android and Windows fonts; safety tiles on a real phone; print-one cleans up only on afterprint (check iOS). Consider "doors" into where-are-you-right-now on the index.
 - [ ] Owner's calls (each made by me under the delegation, open to overturn): cover art moved to a small picture under Updates in all four; weather.gov as Leave's scripts-off target; The Silence keeps "Copy a reply"; one chapter count (every chapter page).
 - [ ] Polish once screenshots exist: spacing values off the 4/8 scale (33 to 60 per book), tabular figures in tables, dark Silence and dark Loop backgrounds only ΔE 2.8 apart.
-- [ ] The live Long After's index search box still puts typed words in the address (SEARCH_PRIVATE fixes it; turn it on when Long After is next rebuilt).
+- [x] The live Long After's index search box still puts typed words in the address (SEARCH_PRIVATE fixes it; turn it on when Long After is next rebuilt). (done 13 Dec, Long After pass)
 
+
+## Found in the Long After pass (13 Dec 2026; details in docs/LONGAFTER-PASS-2026-12-13.md)
+- [ ] The Long After, at deploy: bump to v6.2 in sites.json and on the cover's Updates list (suggested line in the pass doc), then `record-deploy.py`. The repo build is no longer the live v6.1.
+- [ ] Engine drawer: `seo_common.house_parts` strips `aria-current="page"`, so every page built by `scripts/book/build_book.py` before 13 Dec has a drawer with no "you are here" mark (and `data-nf-page="silence"`). `shell.house()` now puts the canonical catalogue back; the four v5 remakes pick it up at their next build (expected diff: drawer markup on every page).
+- [ ] `build-proof.sh longafter` now fails by design (the engine is the only builder for The Long After); retire the proof or point it at a fixed snapshot.
+- [ ] `nf-catalogue-sweep.py --dry` reports drawer markup changes in children, feminine, festival, fractal, fracture, repair and wook (already so at HEAD before this pass; not touched).

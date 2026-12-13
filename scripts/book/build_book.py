@@ -183,8 +183,9 @@ def page(slug, ch, pos):
            + "".join(f'<li><a href="{BASE}/{t}"><small>{k}</small>{html.escape(CH[t]["title"])}</a></li>' for k, t in links)
            + "</ul></nav>")
     # whole sentences only, never cut with "…" (pass B, 13 Dec); a skin opts in with WHOLE_DESC = True
-    # (The Long After keeps its old clipped descriptions until its own pass, so build-proof stays byte-identical)
-    desc = (S.describe([inline(m["short"])], body_html,
+    # (every skin sets it now, The Long After since its own pass on 13 Dec; build-proof no longer matches the old builder)
+    # a chapter may give its own "desc:" header line where its short answer does not make a whole-sentence snippet
+    desc = (S.describe([inline(m.get("desc") or m["short"])], body_html,
                        tail=[f"From {K.BOOK['title']} by Shae Stovell, free to read online.", "Free to read online."])
             if getattr(K, "WHOLE_DESC", False) else S.clip(m["short"], 158))
     title = m["seo"]
@@ -217,8 +218,9 @@ def page(slug, ch, pos):
            + ('<p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p>'
               if getattr(K, "SHARE", True) else "") + '</aside>'   # a skin sets SHARE = False to drop the share line (The Silence: a copied or shared link can be found later)
            if slug not in K.CRISIS else "")
-    # the book's last page names two or three sibling books, once, as plain links (pass B, 13 Dec; a skin sets RELATED_LINE)
-    if slug == ORDER[-1] and getattr(K, "RELATED_LINE", ""):
+    # the book's last page names two or three sibling books, once, as plain links (pass B, 13 Dec; a skin sets RELATED_LINE;
+    # RELATED_SLUG puts it on another page, for a book whose last page in reading order is not its closing page)
+    if slug == getattr(K, "RELATED_SLUG", ORDER[-1]) and getattr(K, "RELATED_LINE", ""):
         end += f'<aside class="end related" aria-label="Other books by the author"><p>{K.RELATED_LINE}</p></aside>'
     chrome = (('<div class="prog" aria-hidden="true"><i></i></div>' if getattr(K, "PROGRESS", True) else "")   # a skin sets PROGRESS = False to drop the scroll bar (The Loop refuses progress mechanics)
               + f'<nav class="rail" aria-label="This chapter"><p class="r-loc">{loc_line(c)}</p><p class="r-t">{title_h}</p>'
@@ -344,10 +346,12 @@ def contents_html():
 
 
 def redirect_html(to):
+    """A retired address. One h1 like every other page, and the beacon (owner rule: every page; Long After pass, 13 Dec),
+    so the page is whole without a visit-counter run after the build."""
     u = f"{URL}/{to}"
     return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex, follow">'
             f'<link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0; url={BASE}/{to}"></head>'
-            f'<body><p>This page has moved: <a href="{BASE}/{to}">{BASE}/{to}</a></p></body></html>\n')
+            f'<body><h1>This page has moved</h1><p>Its new address: <a href="{BASE}/{to}">{BASE}/{to}</a></p>{HOUSE[3]}</body></html>\n')
 
 
 # ---------------------------------------------------------------- build

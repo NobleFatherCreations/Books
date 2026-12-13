@@ -708,7 +708,7 @@ Read down these pairs. A good seam hands the reader on; a dead end stops them.
 
 ### find-help → a-to-z (no onward link)
 
-> **ends:** …es domestic abuse help in British Sign Language. In the US, the National Domestic Violence Hotline has ways for Deaf people to reach it. Search "Deaf domestic violence hotline" for the latest details.
+> **ends:** … gives domestic abuse help in British Sign Language. In the US, the Deaf Hotline (ASL, by videophone) is 1-855-812-1001. It's open 24 hours a day and works with the National Domestic Violence Hotline.
 Young people: US love is respect, 1-866-331-9474, or text LOVEIS to 22522. UK Childline, 0800 1111.
 >
 > **next opens:** These are the post-separation abuse terms people search for, explained plainly. Did a word turn up in a message, a forum or a lawyer's letter? Look it up here, then follow the link.…

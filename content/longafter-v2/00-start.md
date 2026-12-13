@@ -84,6 +84,7 @@ Then put the phone down. The rest will still be here tomorrow.
 title: If you're not safe right now
 question: Where do I go for domestic abuse help today?
 seo: Domestic Abuse Help: Where to Go Right Now
+desc: If you are in danger now, call your emergency number. A domestic abuse helpline can talk you through what to do next, free and in confidence.
 short: If you are in danger now, call your emergency number. For domestic abuse help that isn't an emergency, a domestic abuse helpline can talk you through what to do next. They are free and confidential, and many are open all hours. You don't need to be sure it's serious enough to call.
 ---
 If someone is hurting you, threatening you, or outside your door, call your emergency number now. Nothing in this book matters more than that call.
@@ -165,7 +166,7 @@ When the danger has passed, make a plan for next time. [A safety plan for after 
 - National Domestic Violence Hotline (US): thehotline.org
 - National Domestic Abuse Helpline, run by Refuge (England): nationaldahelpline.org.uk
 - Police.uk: the Silent Solution (999, then 55)
-- 988 Suicide and Crisis Lifeline (US) and 988 Canada; Samaritans (UK and Ireland); Lifeline (Australia)
+- 988 Suicide & Crisis Lifeline (US) and 988 Canada; Samaritans (UK and Ireland); Lifeline (Australia)
 - 1800RESPECT (Australia); Women's Aid Ireland; Men's Aid Ireland; ShelterSafe (Canada)
 - emergencySMS service (Relay UK): registration by texting "register" to 999
 - FCC: text-to-911 availability; CRTC: Text with 9-1-1 for Deaf, hard of hearing and speech-impaired people (Canada)
@@ -234,7 +235,9 @@ People heal at different speeds, and your speed says nothing about how well you'
 **It will never describe ways to harm yourself.** If you're in crisis, [When it's more than aftermath](ch:when-its-more-than-aftermath) is written for you. You don't need to read anything else first.
 
 ## Who wrote it, and how is it checked?
-The Long After is written by Shae Stovell as part of a free library. Every chapter lists its sources. Where experts disagree, the chapter says so. Where the book is giving its own judgment, it says that too.
+The Long After is written by Shae Stovell, with help from AI, as part of a free library. How that worked, and what was checked: [noblefathercreations.com/about](/about). Formal reviews have been submitted and are pending.
+
+Every chapter lists its sources. Where experts disagree, the chapter says so. Where the book is giving its own judgment, it says that too.
 
 [What this book might have wrong](ch:what-this-book-might-have-wrong) collects the weak spots in one place, and [Every source in this book](ch:all-sources) lists all of them together.
 

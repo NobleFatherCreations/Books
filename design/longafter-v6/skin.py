@@ -16,8 +16,8 @@ BOOK = {
               "Trauma bond", "Co-parenting with an abusive ex", "Litigation abuse", "Narcissistic abuse recovery"],
     "keywords": ["post-separation abuse", "after leaving an abusive relationship", "hoovering", "trauma bond",
                  "co-parenting with a narcissist", "grey rock", "litigation abuse", "free book"],
-    "notice_short": ("Information, not legal, medical or therapeutic advice. If you are in danger, contact your local "
-                     "emergency services."),
+    "notice_short": ("Information, not legal, medical or therapeutic advice, and it doesn\u2019t replace help from a qualified "
+                     "professional. If you are in danger, contact your local emergency services."),
 }
 
 # Dusk to first light: [sky top, sky bottom, accent] per part. OKLCH steps: accent hue 32->88deg, lightness .72->.86 (coral to gold);
@@ -243,6 +243,17 @@ TERMS_SLUG, TERMS_NAME = "a-to-z", "Post-separation abuse terms"
 PARTS_HEADING = ("the-eleven-parts", "The eleven parts")
 CONTENTS_DESC = "Every chapter of The Long After, a free guide to post-separation abuse, by part."
 KEEP = {"BOOK-MAP.md", "BOOK-MAP-v2.md"}       # notes kept in library/longafter beside the built pages
+WHOLE_DESC = True   # Long After pass, 13 Dec: meta descriptions in whole sentences, never cut with "…" (pass B gave the other books this)
+HELP_FOOT = True    # Long After pass, 13 Dec (owner, round 4): one small help line (911, 988, the DV hotline) in every page's footer
+# Long After pass, 13 Dec: one line naming sibling books, plain links (no counters, nothing tracked), on the closing
+# chapter: the book's last page in reading order is the bibliography, so the line goes on "The long after" instead
+RELATED_SLUG = "the-long-after"
+RELATED_LINE = ('If this book helped, three others of mine go with it: <a href="https://noblefathercreations.com/feminine">The Sovereign Divine Feminine</a>, '
+                'for the relationship and the leaving, the part before this one; <a href="https://noblefathercreations.com/scale">The Weighing</a>, '
+                'for telling control from an ordinary rough patch; and <a href="https://noblefathercreations.com/playbook">the Pattern Decoder</a>, '
+                'which names hundreds of tactics, one page each.')
+SEARCH_PRIVATE = True   # Long After pass, 13 Dec: the cover's search box sends no words to a server (engine reads them after "#", then wipes them)
+SEARCH_SEALED = True    # the search page's own box has no name (Enter with scripts off sends no words) and no spellcheck
 
 
 def part_vars(part):
@@ -294,7 +305,7 @@ def index_html():
             f'{where}</section>'
             f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you\u2019d say it. Nothing you type leaves this page.</p>'
             f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="skip" for="q">Search the book</label>'
-            '<input id="q" name="q" type="search" placeholder="he keeps texting my sister" autocomplete="off"><button type="submit">Search</button></form></section>'
+            '<input id="q" type="search" placeholder="he keeps texting my sister" autocomplete="off" spellcheck="false"><button type="submit">Search</button></form></section>'
             f'<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
             '<p class="lede">Eleven parts, from the first night to first light. Every chapter stands alone.</p>'
             f'<ul class="where" style="margin-bottom:24px"><li><a href="{BASE}/how-to-use-this-book">How to use this book</a></li>'

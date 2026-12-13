@@ -291,6 +291,7 @@ More in [Words you can use](ch:words-you-can-use), [Messages you don't have to a
 title: The card
 question: The whole book on one screen: a post-separation abuse summary.
 seo: Post-Separation Abuse Summary: The Whole Book on One Card
+desc: The card puts post-separation abuse on one screen: what's happening, how to stay safe, how to handle contact, and how to look after yourself.
 short: A post-separation abuse summary on one screen: what's happening, how to stay safe, how to handle contact, how to use the systems, and how to look after yourself. Each line links to the chapter that explains it.
 ---
 This is the post-separation abuse summary: the whole book, one line at a time. Short on time, or on sleep? Read this, and tap the one line you need.
@@ -329,6 +330,7 @@ This is the post-separation abuse summary: the whole book, one line at a time. S
 title: Find help
 question: Domestic abuse help near me: numbers and the words to search.
 seo: Domestic Abuse Help Near Me: Numbers and Where to Look
+desc: Domestic abuse help near you is usually one phone call away. Here are the national helplines for the US, UK, Canada, Australia and Ireland.
 short: Domestic abuse help near you is usually one phone call away. Here are national helplines for the US, UK, Canada, Australia and Ireland, crisis lines, specialist services, and the exact words to search to find local help anywhere else.
 ---
 Domestic abuse help near me: start with your country's helpline below. You can call for advice even if you're not sure it "counts."
@@ -338,7 +340,7 @@ Domestic abuse help near me: start with your country's helpline below. You can c
 ## United States
 - Emergency: 911.
 - National Domestic Violence Hotline: 1-800-799-7233, or text START to 88788.
-- 988 Suicide and Crisis Lifeline: call or text 988.
+- 988 Suicide & Crisis Lifeline: call or text 988.
 - RAINN (sexual assault): 1-800-656-4673.
 - love is respect (young people): 1-866-331-9474, or text LOVEIS to 22522.
 - SAMHSA (drugs and alcohol): 1-800-662-4357.
@@ -397,18 +399,19 @@ Type one of these into a search box. Swap in your country or town.
 - **Men:** UK Men's Advice Line, 0808 801 0327. In the US, the National Domestic Violence Hotline helps everyone.
 - **LGBTQ+:** UK Galop, 0800 999 5428. Elsewhere, search "LGBTQ domestic violence [your area]."
 - **Older people:** UK Hourglass, 0808 808 8141. It's open day and night.
-- **Deaf people:** in the UK, SignHealth gives domestic abuse help in British Sign Language. In the US, the National Domestic Violence Hotline has ways for Deaf people to reach it. Search "Deaf domestic violence hotline" for the latest details.
+- **Deaf people:** in the UK, SignHealth gives domestic abuse help in British Sign Language. In the US, the Deaf Hotline (ASL, by videophone) is 1-855-812-1001. It's open 24 hours a day and works with the National Domestic Violence Hotline.
 - **Young people:** US love is respect, 1-866-331-9474, or text LOVEIS to 22522. UK Childline, 0800 1111.
 
 ## Sources
 - Women's Refuge NZ; Shine; Are You OK (New Zealand); GBV Command Centre (South Africa); Women Helpline 181 (India)
-- Hourglass; SignHealth; love is respect
+- Hourglass; SignHealth; love is respect; the Deaf Hotline (ADWAS with the National Domestic Violence Hotline)
 
 
 === a-to-z
 title: A to Z: the words, plainly
 question: What do these post-separation abuse terms mean?
 seo: Post-Separation Abuse Terms, A to Z
+desc: The post-separation abuse terms people search for, from address confidentiality to vexatious litigant, each explained in a line or two.
 short: The post-separation abuse terms people search for, from address confidentiality to vexatious litigant, each explained in a line or two, with a link to the chapter that covers it and, where there is one, the Pattern Decoder page.
 ---
 These are the post-separation abuse terms people search for, explained plainly. Did a word turn up in a message, a forum or a lawyer's letter? Look it up here, then follow the link.
@@ -657,8 +660,7 @@ The book is free to read and share under a Creative Commons licence (CC BY-NC-ND
 - No timelines for recovery, and no prescribed feelings.
 - Legal information as categories with country examples, never as advice.
 - Disputed areas are labelled as disputed. See [What this book might have wrong](ch:what-this-book-might-have-wrong).
-- These books were written by me with help from AI. How that worked, and what I checked: [noblefathercreations.com/about](/about).
-- Formal reviews have been submitted and are pending.
+- How AI helped write it, and where its formal reviews stand: [Who wrote it, and how is it checked?](ch:how-to-use-this-book#who-wrote-it-and-how-is-it-checked)
 
 ## How to cite it
 Stovell, S. (2026). *The Long After: What happens once you've left* (2nd ed.). Noble Father Creations. noblefathercreations.com/longafter
@@ -889,8 +891,8 @@ Research articles link to their DOI, a permanent address for the article, where 
 ## Services, organisations and tools
 - 18 U.S.C. § 2265 (full faith and credit for protection orders). Cited in: [Protective orders](ch:police-and-protective-orders).
 - 1800RESPECT (Australia); Women's Aid Ireland; Men's Aid Ireland; ShelterSafe (Canada). [Link](https://www.1800respect.org.au) Cited in: [If you're not safe right now](ch:if-youre-not-safe-right-now).
-- 988 Suicide and Crisis Lifeline (US) and 988 Canada; Samaritans (UK and Ireland); Lifeline (Australia). [Link](https://www.samaritans.org) Cited in: [If you're not safe right now](ch:if-youre-not-safe-right-now).
-- 988 Suicide and Crisis Lifeline (US) and 988 Canada; Samaritans (UK and Ireland); Lifeline (Australia). [Link](https://www.samaritans.org) Cited in: [When it's more than aftermath](ch:when-its-more-than-aftermath).
+- 988 Suicide & Crisis Lifeline (US) and 988 Canada; Samaritans (UK and Ireland); Lifeline (Australia). [Link](https://www.samaritans.org) Cited in: [If you're not safe right now](ch:if-youre-not-safe-right-now).
+- 988 Suicide & Crisis Lifeline (US) and 988 Canada; Samaritans (UK and Ireland); Lifeline (Australia). [Link](https://www.samaritans.org) Cited in: [When it's more than aftermath](ch:when-its-more-than-aftermath).
 - American Academy of Pediatrics: talking with children about divorce. Cited in: [Your children, and what to say](ch:your-children-and-what-to-say).
 - American Bar Association, Commission on Domestic and Sexual Violence: resources on divorce and abuse. Cited in: [Divorce and separation proceedings](ch:divorce-and-separation-proceedings).
 - Animal Welfare Institute (US): state laws allowing pets in protective orders. Cited in: [Pets and the things left behind](ch:pets-and-the-things-left-behind).
@@ -909,7 +911,7 @@ Research articles link to their DOI, a permanent address for the article, where 
 - Fair Work Ombudsman: family and domestic violence leave (Australia); Employment New Zealand: family violence leave. [Link](https://www.fairwork.gov.au) Cited in: [Work again](ch:work-again).
 - FCC: text-to-911 availability; CRTC: Text with 9-1-1 for Deaf, hard of hearing and speech-impaired people (Canada). Cited in: [If you're not safe right now](ch:if-youre-not-safe-right-now).
 - High Conflict Institute: BIFF Response method. Cited in: [Words you can use](ch:words-you-can-use).
-- Hourglass; SignHealth; love is respect. [Link](https://wearehourglass.org) Cited in: [Find help](ch:find-help).
+- Hourglass; SignHealth; love is respect; the Deaf Hotline (ADWAS with the National Domestic Violence Hotline). [Link](https://www.thehotline.org) Cited in: [Find help](ch:find-help).
 - Independent Office for Police Conduct (England and Wales): making a complaint. Cited in: [Police and reporting](ch:police-and-reporting).
 - Information Commissioner's Office (UK): the right to erasure. Cited in: [Your address, your records, your mail](ch:your-address-your-records-your-mail).
 - Legal Aid Agency: evidence requirements for private family law matters (England and Wales). Cited in: [Legal help with little or no money](ch:solicitors-legal-aid-and-no-money).

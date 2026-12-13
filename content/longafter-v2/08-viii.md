@@ -545,6 +545,7 @@ If the answer keeps coming back to the same old hurt, [Finding a therapist who u
 title: Finding a therapist who understands this
 question: How do I find a therapist for trauma bonding and abuse?
 seo: Therapist for Trauma Bond and Abuse Recovery: What to Look For
+desc: A good therapist for abuse understands coercive control and works in a trauma-informed way. Ask about their experience before you start.
 short: A good therapist for trauma bond recovery and abuse understands coercive control, works in a trauma-informed way, and can offer approaches with evidence behind them. Ask about their experience before you start. Low-cost options exist in most places, and couples counselling with your ex is the wrong tool.
 ---
 You finally book the appointment, sit down, and try to explain. Then the therapist asks what you did to make them so angry. Cue the long walk to the bus stop, feeling worse than when you arrived.
@@ -757,7 +758,7 @@ On the worst nights, you won't have to remember. You'll only have to read.
 When you're steadier, [Finding a therapist who understands this](ch:finding-a-therapist-who-understands-this) can help you find someone for the longer road.
 
 ## Sources
-- 988 Suicide and Crisis Lifeline (US) and 988 Canada; Samaritans (UK and Ireland); Lifeline (Australia).
+- 988 Suicide & Crisis Lifeline (US) and 988 Canada; Samaritans (UK and Ireland); Lifeline (Australia).
 - Devries, K. M., et al. (2013). Intimate partner violence and incident depressive symptoms and suicide attempts: A systematic review of longitudinal studies. *PLoS Medicine*, 10(5), e1001439.
 - World Health Organization (2017). *Preventing suicide: A resource for media professionals* (safe messaging).
 - Dazzi, T., et al. (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361–3363.
