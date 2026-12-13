@@ -422,7 +422,7 @@ If you think your VAWA rights were violated, you can file a complaint with HUD's
 
 This is general information, not legal advice.
 
-In many states, yes. A February 2024 compendium from the National Housing Law Project counted 40 states with laws that let survivors end a lease early, as of September 2023.
+In many states, yes. A February 2024 compendium from the National Housing Law Project counted 40 states with laws that let survivors end a lease early, as of September 2023. Since then, New Hampshire (2024) and Rhode Island (2026) have passed their own.
 
 These laws usually ask for proof, such as a protective order, a police report or a statement from a counselor or other qualified person. The details differ from state to state.
 
@@ -489,5 +489,7 @@ When you're ready to look at police, protective orders and court, [The legal pic
 - 34 U.S. Code § 12491, housing protections for victims of domestic violence, dating violence, sexual assault and stalking. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/uscode/text/34/12491
 - 24 CFR § 5.2005, VAWA protections. Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/cfr/text/24/5.2005
 - National Housing Law Project, *Housing Rights of Domestic Violence and Sexual Assault Survivors: A State and Local Law Compendium* (February 2024). nhlp.org. https://www.nhlp.org/wp-content/uploads/2024-NHLP-Compendium-of-Housing-Rights-for-DVS.pdf
+- Robbie Sequeira, Stateline, *Sununu signs bill giving tenant rights to domestic violence victims, part of national trend* (May 16, 2024), on New Hampshire's HB 261. nhpr.org. https://www.nhpr.org/nhpr-news-partner/2024-05-16/sununu-signs-bill-giving-tenant-rights-to-domestic-violence-victims-part-of-national-trend
+- Rhode Island General Assembly, press release on 2026-S 2291A and 2026-H 7199A, letting abuse survivors end a lease early (June 22, 2026). rilegislature.gov. https://www.rilegislature.gov/pressrelease/Lists/PressReleases/DispForm.aspx?ID=376754
 - Social Security Administration, *Replace your Social Security card*. ssa.gov. https://www.ssa.gov/number-card/replace-card
 - United Way Worldwide, *211*. 211.org. https://www.211.org/

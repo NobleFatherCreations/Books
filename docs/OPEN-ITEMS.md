@@ -429,6 +429,12 @@ His answer, verbatim: "1 add it to divine fem and repair 2 add a line that links
 - [ ] Sacred Divide: the PDF step of its buildCommand needs the Python `markdown` module, which this environment lacks; only build_faith.py was run. Rebuild the PDF where it is installed.
 - [ ] Leave button still missing on Codex, Festie Bible, Fracture, Fractal, The Root, NFC guide (his answer named only Feminine and Repair).
 
+## Found in the research pass (13 Dec 2026), owner's call
+- [ ] Fracture "Sarah's Tuesday": "Shame activation, measurable in the gut lining, 34 seconds after the mirror" has no source. Suggested rewrite in docs/RESEARCH-PASS-2026-12-13.md.
+- [ ] Sacred Divide tibetan-buddhism: "crazy wisdom has never once been used to explain..." Suggested: "in every case I found".
+- [ ] Festie Bible getting-home: "statistically the most dangerous part of a festival weekend". Suggested: "one of the most dangerous parts".
+- [ ] Unflagged claims noticed (Fractal "bliss point ... neurological target", Playground "three to five seconds" mirroring, "same brain regions as physical pain"): see the research doc.
+
 ## Your decisions waiting (from the handoff)
 - [ ] [YOU] Facebook link (Instagram/Threads/TikTok are live on the homepage)
 - [ ] [YOU] Feedback box
