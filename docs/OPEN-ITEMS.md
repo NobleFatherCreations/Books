@@ -237,7 +237,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [x] 2026-12-08 v4.1 (built, not deployed): "Where the name comes from" under 22 of the 30 techniques in the app and on every sector page (same lines as Sacred Divide, from `attributions.tsv`); notice gains privacy facts (the book keeps place, text size and progress in the browser: now disclosed), a "Terms and who coined them" list (coercive control, Stockholm syndrome, moral injury, polyvagal marked as disputed, fawn, cognitive dissonance, broken windows, regulatory capture, planned obsolescence) and an "Earlier work on the same ground" list (Biderman, Freire, Illich, Forbes, Dutton and Painter, Herman, Wink, Stark, Fricker). Long paragraphs split in the book's data: 190 essay blocks, 30 narratives, 25 scale entries; the app now shows narrative and scale paragraphs separately (`paras()`, renderer checked in node, not in a browser). Left as written: 101 scale entries and 3 essay blocks that are each one long sentence, and every "had a gate installed" callout.
 - [ ] [YOU] The 101 one-sentence scale entries over 90 words are the book's cumulative style. Split them by hand, or leave?
 - [ ] verify_seo reports 1,905 failures, all in `library/fractal/sectors/ent/` (the old Entertainment build), the same before and after v4.1. They clear when that folder's fate is decided (see the 404 item).
-- [ ] 30 vs 26 sectors and 2,700 vs 2,340 examples disagree.
+- [x] 30 vs 26 sectors and 2,700 vs 2,340 examples disagree. Fixed 13 Dec (repo only): thirty sectors everywhere, 2,640 examples (see "Fractal sectors (13 Dec)").
 - [ ] Zero outside sources; "by design" contradiction; Mirror numbering; absolutes to soften.
 - [ ] 7.8 MB; help line; "pattern, not cult" wording; check citations.
 - [ ] `/fractal/entertainment` and `/fractal2/entertainment` both return 404 [LIVE].
@@ -392,7 +392,7 @@ His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8
 - [ ] Festie Codex: Bunk Police is bfrp.com in the resource lists but bunkpolice.com on the Real Ones card; confirm which is current.
 - [x] Festie Codex: `<meta name="copyright">` still says "All rights reserved" while the book is CC BY-NC-ND 4.0. (done 13 Dec, pass B)
 - [ ] The Long After: its drawer still says "Twelve guides for the festival world" (kept byte-identical this pass); picks up "Twenty-one" at its next real pass.
-- [ ] The Fractal: contents page groups the 26 sectors under "The thirty sectors" (label in scripts/seo/build_fractal.py).
+- [x] The Fractal: contents page groups the 26 sectors under "The thirty sectors" (label in scripts/seo/build_fractal.py). Fixed 13 Dec: it now holds 29 sectors plus The Mirror as sector 30.
 - [ ] The Fractal: verify_seo fails on library/fractal/sectors/ent/ (Fractal² Entertainment files: sitemap and notice line), not on the book's own pages.
 - [ ] Festie Bible: festie-check reports page v11 vs data v10 and 11 vs 10 changelog entries (already so at HEAD); bring content/festie-bible-data.json up to v11.1.
 - [ ] Pattern Decoder: the 55 "also called" names are listed in the pass A doc for the owner's source check (not changed).
@@ -434,6 +434,22 @@ His answer, verbatim: "1 add it to divine fem and repair 2 add a line that links
 - [ ] Sacred Divide tibetan-buddhism: "crazy wisdom has never once been used to explain..." Suggested: "in every case I found".
 - [ ] Festie Bible getting-home: "statistically the most dangerous part of a festival weekend". Suggested: "one of the most dangerous parts".
 - [ ] Unflagged claims noticed (Fractal "bliss point ... neurological target", Playground "three to five seconds" mirroring, "same brain regions as physical pain"): see the research doc.
+
+## Fractal sectors (13 Dec)
+Details: `docs/FRACTAL-SECTORS-2026-12-13.md`; figures: `content/fractal/new-sectors-2026-12-13/FIGURES-APPLIED.md`. Repo only, not deployed.
+- [x] Technology (7), Dating, Sexuality & Romance (20) and Child Welfare, Foster Care & Adoption (21) written into the book's data from the staging JSON, with the book's technique names and stage grouping; 3 new plain pages, sitemap 36 to 39.
+- [x] 97 figure corrections applied in the staging JSON first (every WRONG/CLOSE row; the 4 K rows fetched and resolved); pre-correction copies kept as `*.script.json`.
+- [x] Intelligence & Surveillance removed everywhere (data, drawer, app, Grid, contents, Pattern list, tables, Origin's DISCARD line); sectors 22 to 30 renumbered 21 to 29; Immigration's "sector twenty-three" now "twenty-two".
+- [x] The Mirror is sector 30 (drawer, app card, Grid row, "Sector 30 of 30" kicker and eyebrow); contents "7 essays and 30 sectors"; every sector count says thirty; example total 2,640 (29 × 30 × 3 = 2,610 plus 30 in The Mirror).
+- [x] hub/llms.txt rebuilt (3 new Fractal chapter lines, "25 more parts of life"); hub/og.png restored; rest of the hub rebuild restored as noise.
+- [ ] [YOU] Can't-confirm figures kept with "by some estimates" (12 Technology, 13 Dating, 14 Child Welfare, plus 4 with no attribution left as written): find a source or drop each. List in the details doc.
+- [ ] [YOU] Staging safety notes (Child Welfare 1 to 3, Dating 1 to 2, Technology 1) not added, and no phone numbers added: decide whether any gentle note goes in.
+- [ ] [YOU] Spiritual Lens tables: Privacy row now maps to Technology (tables 1 and 6), and table 9 swaps the Surveillance row for "You · The Mirror". Approve or change.
+- [ ] [YOU] Stage grouping (his scripts: 08 under Devalue; 16 to 18 under Isolate in Dating and Child Welfare) and the Technology / Science & Academia overlap: owner's call (see SOURCE-CHECK.md).
+- [ ] [YOU] Secondary sources to firm up: Meta ARPU $68 (fourweekmba citing Meta), Tinder prices (Kiplinger 2026); Chapin Hall age-26 text says 36% vs 4%, its table says 23.5% vs 2.5%.
+- [ ] Closing-chapter kickers now read Chain I, Body II, Frequency III, while the app shows Body before Chain (order mismatch predates this pass).
+- [ ] sites.json tagline and The Loop's drawer (`scripts/nh-drawer-catalogue.py`, `library/loop/index.html`) still say "The architecture, 26 sectors wide"; og.png still says 26 sectors (no browser to redraw it). Change with the next deploy round.
+- [ ] Not live: The Fractal needs a deploy (with his go-ahead), a version bump and an Updates line for this change; check in a real browser (Grid Mirror row, drawer) first.
 
 ## Your decisions waiting (from the handoff)
 - [ ] [YOU] Facebook link (Instagram/Threads/TikTok are live on the homepage)

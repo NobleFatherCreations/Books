@@ -19,13 +19,13 @@ import seo_common as S
 OUT = S.ROOT / "library/fractal"
 CONTACT = "dapperdadnfc@gmail.com"
 BOOK = {
-    "slug": "fractal", "contents_eyebrow": "Free to read · 8 essays and 26 sectors", "title": "The Fractal", "version": "v4.1",
+    "slug": "fractal", "contents_eyebrow": "Free to read · 7 essays and 30 sectors", "title": "The Fractal", "version": "v4.1",
     "fonts": ["Fraunces", "Spectral"],
     "theme": {"scheme": "dark", "bg": "#0A0B11", "fg": "#E7E5EE", "fg2": "#A9AAC0", "panel": "#141625",
               "line": "#1F2236", "glow": "#2a1d3d", "acc": "#E5A93C", "accink": "#0A0B11",
               "disp": "'Fraunces',Georgia,serif", "body": "'Spectral',Georgia,serif"},
     "description": ("A free book on one manipulation cycle that runs at every scale: thirty techniques, from love "
-                    "bombing to learned helplessness, traced through religion, politics, healthcare, housing and 22 more "
+                    "bombing to learned helplessness, traced through religion, politics, healthcare, housing and 25 more "
                     "parts of life, in a person, an institution and a civilization."),
     "index_title": "The Fractal: How One Manipulation Pattern Runs the World (Free)",
     "index_desc": ("A free book tracing one manipulation cycle and its thirty techniques through religion, politics, "
@@ -170,9 +170,7 @@ def build(h):
         order.append(dict(kind="closing", src=c, title=c["title"], eyebrow=c.get("kicker", ""), lede=c.get("sub"),
                           movement="Before the thirty", slug=S.slugify(c["title"], 48)))
     n = 0
-    for sec in data["sectors"]:
-        if sec["slug"] == "surveillance":
-            continue          # the book exchanges this one out
+    for sec in data["sectors"]:   # 29 sectors; The Mirror (below) is the thirtieth (13 Dec)
         n += 1
         if not sec.get("techs"):
             continue          # the book marks it "in production"
@@ -250,7 +248,7 @@ def main():
     chs = build(h)
     S.write_book(BOOK, h, chs, OUT, RELATED)
     S.write(src, patch_index(h, chs))
-    S.make_og(BOOK, OUT, "Free to read · 30 techniques · 26 sectors", "One pattern. Every scale. Once you see it, you see it everywhere.")
+    S.make_og(BOOK, OUT, "Free to read · 30 techniques · 30 sectors", "One pattern. Every scale. Once you see it, you see it everywhere.")
     print(f"fractal: {len(chs)} pages")
     for c in chs:
         print(f"  {c['movement'][:20]:20} /fractal/{c['slug']:34} {len(S.plain(c['html']).split()):>6}w {len(c['heads']):>3}h  {c['seo_title'][:62]}")

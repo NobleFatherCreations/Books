@@ -14,7 +14,7 @@ Every book below has a contents page and one plain HTML page per chapter, so you
 - [The Sacred Divide](https://noblefathercreations.com/faith): A free, sourced record of how institutional power works inside 34 religious traditions, each held to the same standard: leadership, money, disclosure, what leaving costs, and 30 control techniques graded with evidence. Contents: https://noblefathercreations.com/faith
 - [Playground Protectors](https://noblefathercreations.com/children): A free illustrated book for kids ages 5 and up about tricky people: 28 missions that teach children to spot manipulation ("that didn't happen", guilt trips, secrets, exclusion), with Power-Ups to say and do, and notes for the grown-ups reading along. Contents: https://noblefathercreations.com/children/contents
 - [The Sovereign Divine Feminine](https://noblefathercreations.com/feminine): A free field guide to psychological manipulation for women: 42 chapters naming the tactics (DARVO, fog, credibility theft, the digital leash, post-separation control) with counter-moves, safety planning and identity repair. Contents: https://noblefathercreations.com/feminine/contents
-- [The Fractal](https://noblefathercreations.com/fractal): A free book on one manipulation cycle that runs at every scale: thirty techniques, from love bombing to learned helplessness, traced through religion, politics, healthcare, housing and 22 more parts of life, in a person, an institution and a civilization. Contents: https://noblefathercreations.com/fractal/contents
+- [The Fractal](https://noblefathercreations.com/fractal): A free book on one manipulation cycle that runs at every scale: thirty techniques, from love bombing to learned helplessness, traced through religion, politics, healthcare, housing and 25 more parts of life, in a person, an institution and a civilization. Contents: https://noblefathercreations.com/fractal/contents
 - [The Fracture](https://noblefathercreations.com/fracture): A free twelve-episode reading edition on where roughly $50 trillion went over 43 years: who received it, the 30 pipelines and six loops that move it, and what changes at every scale. 195 public-record sources. Contents: https://noblefathercreations.com/fracture/contents
 - [The Festie Codex](https://noblefathercreations.com/wook): A free field manual for the festival scene: 33 chapters on spotting manipulators, predators and coercive groups at festivals and raves, plus harm reduction, consent, drug-checking, bad trips, the next twelve hours after an assault, and recovery. Contents: https://noblefathercreations.com/wook/contents
 - [The Festie Bible](https://noblefathercreations.com/festival): Twenty-one free field guides to psychological safety at festivals, one for each corner of the scene: women, men, first-timers, sober, LGBTQ+, BIPOC, disabled, artists, vendors, crew, harm reduction and more. 270 scenarios with the tells, what is happening, and what to say. Contents: https://noblefathercreations.com/festival/contents
@@ -161,6 +161,7 @@ Every book below has a contents page and one plain HTML page per chapter, so you
 - [Education](https://noblefathercreations.com/fractal/education)
 - [Healthcare & Medicine](https://noblefathercreations.com/fractal/healthcare-and-medicine)
 - [Finance & Economics](https://noblefathercreations.com/fractal/finance-and-economics)
+- [Technology](https://noblefathercreations.com/fractal/technology)
 - [Family & Relationships](https://noblefathercreations.com/fractal/family-and-relationships)
 - [Legal & Justice System](https://noblefathercreations.com/fractal/legal-and-justice-system)
 - [Corporate & Workplace](https://noblefathercreations.com/fractal/corporate-and-workplace)
@@ -173,6 +174,8 @@ Every book below has a contents page and one plain HTML page per chapter, so you
 - [Science & Academia](https://noblefathercreations.com/fractal/science-and-academia)
 - [Non-Profit / NGO Industry](https://noblefathercreations.com/fractal/nonprofits-and-ngo-industry)
 - [Beauty, Fashion & Body Image](https://noblefathercreations.com/fractal/beauty-fashion-and-body-image)
+- [Dating, Sexuality & Romance](https://noblefathercreations.com/fractal/dating-sexuality-and-romance)
+- [Child Welfare, Foster Care & Adoption](https://noblefathercreations.com/fractal/child-welfare-foster-care-and-adoption)
 - [Aging, Death & End-of-Life](https://noblefathercreations.com/fractal/aging-death-and-end-of-life)
 - [Energy, Environment & Natural Resources](https://noblefathercreations.com/fractal/energy-environment-and-natural-resources)
 - [Transportation & Mobility](https://noblefathercreations.com/fractal/transportation-and-mobility)
