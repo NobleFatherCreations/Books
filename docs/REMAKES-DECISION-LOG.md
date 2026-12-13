@@ -102,3 +102,4 @@ Every decision Claude made on the owner's behalf is listed here with its reason,
 
 ## Owner's answers, 13 Dec 2026
 - **R1 (Shae, "1 a 2 a 3 a 4 a 5a").** Licence stays CC BY-NC-ND 4.0; corrections email shown on every book; private preview links before going live; deploy order Long After, the other ten, the four remakes, homepage last; every call I made on the four remakes kept (covers, Leave target, Copy a reply, one chapter count, Loop titles, scene labels, LO9 wording).
+- **R2 (Shae, 13 Dec).** Weighing rhymes: samples first. No first-screen help line on Fracture or Sacred Divide. Fracture tone kept. "Shaela" kept. Playground body-safety page yes, Leave button no. Feminine three edits yes. Codex harm-reduction and credit check yes. Sacred Divide grades: judgment line now, sources later. Repair 988/911 yes, ch38 reword yes, WACDVIP dropped (unknown to him, not confirmable). Fractal long entries kept; six defects checked against his disclaimers before any fix.

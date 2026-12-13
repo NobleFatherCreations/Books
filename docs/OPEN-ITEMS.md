@@ -353,6 +353,21 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - Deploy order: The Long After, then the other ten ready books, then the four remakes, homepage last.
 - Remake calls kept: covers under Updates, weather.gov as Leave's scripts-off target, Silence keeps Copy a reply, one chapter count, Loop's renamed titles, the four scene labels, Loop visit-counter wording (LO9).
 
+## Owner's answers, round 2 (13 Dec 2026, Shae in the main chat)
+His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8 a 9 b 10 a 11 a 12 no idea 13 a 14 check because I put disclaimers -"
+- [ ] The Weighing: send him a few rhyme samples (68 couplets in content/scale-v2) before deploy; he judges from those.
+- Fracture and Sacred Divide: no first-screen help line; it stays lower down (answered, closes the [YOU] lines).
+- Fracture political tone: keep as is ("it's all open public knowledge").
+- Playground "Shaela": invented name, keep.
+- [ ] Playground: add a short page pointing to body-safety resources. No Leave button (answered no). Reword "All rights reserved" to match CC BY-NC-ND.
+- [ ] Sovereign Divine Feminine: reword the mirror scene (no advised confrontation), define who "woman" means, add a line that the spiritual frame is optional.
+- [ ] Festie Codex: check the PLUR and harm-reduction lines and researcher credits; show him the changes.
+- [ ] Sacred Divide: add a line that the grades are the author's judgment as of December 2026; sourcing later.
+- [ ] The Repair: add US 988 and 911 beside the country-neutral help text; reword ch38 to deciding whether to apologise only, no contacting the person.
+- The Repair "WACDVIP": owner doesn't know; not found in any repo file or a web search (it came from a Field Guide note); the reference is dropped. The certified-programme line (v4.1) already covers the need.
+- The Fractal: 101 long one-sentence entries stay (book's style).
+- [ ] The Fractal six defects: check the book's own disclaimers first, then fix only what they don't already cover, and show him each change.
+
 ## Your decisions waiting (from the handoff)
 - [ ] [YOU] Facebook link (Instagram/Threads/TikTok are live on the homepage)
 - [ ] [YOU] Feedback box
