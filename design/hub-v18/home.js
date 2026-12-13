@@ -96,7 +96,7 @@
   };
   stillBtns.forEach(b => b.addEventListener('click', () => { buzz(6); setStill(!still); }));
   // any tap on a real control gets a quiet tick (sound only when Sound is on)
-  document.addEventListener('click', e => { if (e.target.closest('.chip, .btn, .pick, .bk a, .tool, .nav a, .menu-btn, .redo, .door-btn, .card a')) snd.play('tick'); });
+  document.addEventListener('click', e => { if (e.target.closest('.chip, .btn, .pick, .bk a, .tool, .nav a, .menu-btn, .redo, .card a')) snd.play('tick'); });
 
   /* ---------- Leave: one tap (or Esc twice) to a neutral page, replacing this one in history ---------- */
   const leave = () => { try { snd.kill(); document.querySelectorAll('audio').forEach(a => a.pause()); if (window.__nfAudio) window.__nfAudio.pause(); if (window.gsap) gsap.globalTimeline.pause(); } catch (e) {} try { document.body.style.visibility = 'hidden'; } catch (e) {} location.replace('https://www.google.com/search?q=weather'); };
@@ -187,49 +187,7 @@
   }));
   $('#redo').addEventListener('click', () => { const c = $('.chip[aria-pressed="true"]') || $('.chip'); $('#ask').scrollIntoView({ behavior: smooth(), block: 'center' }); c.focus({ preventScroll: true }); });
 
-  /* ---------- The bigger picture door ---------- */
-  const door = $('#door'), doorBtn = $('#door-btn');
-  const doorLbl = $('.lbl', doorBtn), leafs = $('.leafs', door);
-  let holdT = null, held = false, fromPointer = false;
-  const swing = () => {
-    if (!hasG || calm()) return;
-    leafs.style.height = $('.door-head', door).offsetHeight + 'px'; leafs.classList.add('is-on');
-    gsap.timeline({ onComplete: () => { leafs.classList.remove('is-on'); gsap.set('.door-l, .door-r, .door .burst', { clearProps: 'all' }); leafs.style.height = ''; } })
-      .fromTo('.door .burst', { opacity: 0, scaleX: 1 }, { opacity: 1, scaleX: 3, duration: .25, ease: 'power2.out' })
-      .to('.door-l', { rotateY: -96, duration: 1.15, ease: 'power2.inOut' }, .15)
-      .to('.door-r', { rotateY: 96, duration: 1.15, ease: 'power2.inOut' }, .15)
-      .to('.door .burst', { scaleX: 60, opacity: 0, duration: 1, ease: 'power2.out' }, .45);
-  };
-  const toggleDoor = () => {
-    const open = !door.hasAttribute('data-open'); snd.play('door'); buzz(open ? [10, 40, 16] : 8);
-    if (open) swing();
-    door.toggleAttribute('data-open', open);
-    doorBtn.setAttribute('aria-expanded', String(open));
-    doorLbl.textContent = open ? 'Close the bigger picture' : 'Open the bigger picture';
-    $('#door-body').inert = !open;
-    if (hasG && !calm()) gsap.to('.spines i', { rotate: open ? -14 : 0, opacity: open ? .35 : 1, duration: .45, stagger: .06, ease: 'power2.out' });
-    if (open && hasG && !calm()) gsap.from('#door-body .bk', { y: 24, rotate: -2, opacity: 0, duration: .55, stagger: .09, ease: 'power3.out', delay: .4, clearProps: 'all' });
-  };
-  const HOLD_S = .7;
-  doorBtn.addEventListener('pointerdown', e => {
-    if (e.button > 0) return; fromPointer = true;
-    if (door.hasAttribute('data-open')) return;   // closing is a plain tap
-    held = false; doorLbl.textContent = 'Keep holding';
-    const v = { h: 0 };
-    holdT = (hasG ? gsap.to(v, { h: 1, duration: HOLD_S, ease: 'none', onUpdate: () => doorBtn.style.setProperty('--h', v.h), onComplete: () => { held = true; doorBtn.style.setProperty('--h', 0); toggleDoor(); } }) : null);
-    if (!hasG) { held = true; toggleDoor(); }
-    buzz(5);
-  });
-  const endHold = () => {
-    if (holdT && !held) { holdT.kill(); doorBtn.style.setProperty('--h', 0); if (!door.hasAttribute('data-open')) doorLbl.textContent = 'Open the bigger picture'; }
-    holdT = null;
-  };
-  doorBtn.addEventListener('pointerup', endHold); doorBtn.addEventListener('pointerleave', endHold); doorBtn.addEventListener('pointercancel', endHold);
-  doorBtn.addEventListener('click', () => {
-    // a click that followed a pointer press was handled by the hold; keyboard and screen readers open straight away
-    if (fromPointer) { fromPointer = false; if (door.hasAttribute('data-open') && !held) toggleDoor(); held = false; return; }
-    toggleDoor();
-  });
+  /* The bigger picture: its three books show openly, like the other shelves (owner, 13 Dec 2026; the hold-to-open door is gone). */
   $$('.shelf .books').forEach(ul => ul.addEventListener('scrollend', () => { if (ul.scrollWidth > ul.clientWidth + 4) { buzz(4); snd.play('tick'); } }));
 
   /* ---------- Portals: strontium charges in light, then glows and fades in the dark ----------
@@ -407,6 +365,7 @@
   let taps = [];
   $('.glowline').addEventListener('pointerup', () => { const n = performance.now(); taps = taps.filter(t => n - t < 700); taps.push(n); if (taps.length >= 3) { taps = []; lightsOut(); } });
 
+  /* music:start (left out of the page while data.json music.hidden is true) */
   /* ---------- Music: every song can be found and played here; a small bar keeps it going while you read ---------- */
   const audio = new Audio(); audio.preload = 'none'; let cur = null; window.__nfAudio = audio;
   const fmt = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
@@ -444,6 +403,8 @@
     allBtn.textContent = open ? 'Show fewer songs' : `Show all ${D.songs.t.length} songs`;
     if (!open) $('#music').scrollIntoView({ behavior: smooth() });
   });
+
+  /* music:end */
 
   /* ---------- Where am I: nav marker + header turns to night in the Workshop ---------- */
   const navLinks = $$('.nav a'); const top = $('.top'), pill = $('.nav .pill');
@@ -559,7 +520,7 @@
     const motion = ctx.conditions.motion && !still, entrance = motion && firstBuild;
     const cleanups = [];
     if (entrance) {
-      // the opening montage: the logo figures are dealt one after another, then the four that stand for each door fly into place.
+      // the opening montage: the logo figures are dealt one after another, then the ones that stand for each door fly into place.
       // Under five seconds, any tap, scroll, key or focus skips straight to the doors.
       const doorsEl = $('.doors'), deckImgs = $$('.deck img'), tiles = $$('.door-t');
       // a slow phone that only gets here late has already painted the doors: never replay over them, just keep the doors
@@ -606,13 +567,13 @@
       // the title strip drifts in once on arrival (4 s, then it follows the scroll)
       gsap.from('.ribbon-track', { x: 220, duration: 4, ease: 'power2.out' });
       // shelf books arrive one at a time, once; hidden before the first paint of the shelf so they never blink
-      gsap.set('.shelf .bk', { opacity: 0, y: 28, rotate: -1.5 });
-      ScrollTrigger.batch('.shelf .bk', { start: 'top 92%', once: true,
+      gsap.set('.shelf .bk, .door .bk', { opacity: 0, y: 28, rotate: -1.5 });
+      ScrollTrigger.batch('.shelf .bk, .door .bk', { start: 'top 92%', once: true,
         onEnter: els => { gsap.to(els, { opacity: 1, y: 0, rotate: 0, duration: .6, stagger: .08, ease: 'power3.out', overwrite: true });
           gsap.fromTo(els.map(e => $('.glint', e)), { xPercent: -130 }, { xPercent: 130, duration: 1.1, stagger: .08, ease: 'power2.inOut', delay: .35 }); } });
     }
     if (entrance) {
-      const onFocus = e => { const bk = e.target.closest && e.target.closest('.shelf .bk'); if (bk) gsap.to(bk, { opacity: 1, y: 0, rotate: 0, duration: .2, overwrite: true }); };
+      const onFocus = e => { const bk = e.target.closest && e.target.closest('.shelf .bk, .door .bk'); if (bk) gsap.to(bk, { opacity: 1, y: 0, rotate: 0, duration: .2, overwrite: true }); };
       document.addEventListener('focusin', onFocus); cleanups.push(() => document.removeEventListener('focusin', onFocus));
     }
     if (motion) {
@@ -620,8 +581,6 @@
       // the title strip leans with scroll speed
       const sk = gsap.quickTo('.ribbon-track', 'skewX', { duration: .5, ease: 'power3.out' });
       ScrollTrigger.create({ trigger: document.body, start: 'top top', end: 'bottom bottom', onUpdate: st => sk(gsap.utils.clamp(-8, 8, st.getVelocity() / -300)) });
-      // the light under the door breathes three times when it comes into view
-      ScrollTrigger.create({ trigger: '#door', start: 'top 80%', once: true, onEnter: () => gsap.fromTo('.door .seam', { opacity: .35 }, { opacity: 1, duration: 1.2, yoyo: true, repeat: 5, ease: 'sine.inOut' }) });
       // the decoder scans its page once when it arrives, and again on hover
       const scan = () => gsap.fromTo('.tool .scan', { top: '0%', opacity: 1 }, { top: '100%', duration: 1.1, ease: 'power1.inOut', onComplete: () => gsap.set('.tool .scan', { opacity: 0 }) });
       ScrollTrigger.create({ trigger: '.tool-playbook', start: 'top 80%', once: true, onEnter: scan });

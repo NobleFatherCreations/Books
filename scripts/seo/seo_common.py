@@ -33,7 +33,8 @@ LICENSE_LINE = ("&copy; 2026 Shae Stovell &middot; Free forever. Share it freely
 TODAY = _dt.date.today().isoformat()
 TODAY_HUMAN = _dt.date.today().strftime("%B %-d, %Y")
 
-_SOCIAL = ["https://www.instagram.com/dapperdad_nfc/", "https://www.threads.net/@dapperdad_nfc", "https://www.tiktok.com/@noblefathercreatorsource"]
+_SOCIAL = ["https://www.instagram.com/dapperdad_nfc/", "https://www.threads.net/@dapperdad_nfc", "https://www.tiktok.com/@noblefathercreatorsource",
+           "https://www.facebook.com/share/17yiyiuK6P/"]
 PERSON = {"@type": "Person", "@id": DOMAIN + "/#shae", "name": AUTHOR, "alternateName": ["Dapper Dad", "dapperdad_nfc"],
           "url": DOMAIN + "/about", "jobTitle": "Author and maker",
           "description": "Father of four and founder of Noble Father Creations. Writes free books and tools on manipulation, "

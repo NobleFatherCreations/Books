@@ -2,12 +2,12 @@
 
 > Free books and tools by Shae Stovell for seeing manipulation, coercive control and power clearly, and for staying safe: field guides for women, kids, festival-goers and families, an investigation of where $50 trillion went, a sourced record of power inside 34 faiths, and the Pattern Decoder (335 named tactics and 32 patterns). Everything is free to read, offline-friendly, and licensed CC BY-NC-ND 4.0 (share with credit; no selling; no edited copies).
 
-Every book below has a contents page and one plain HTML page per chapter, so you can cite the exact chapter. Each page carries a short notice: these are educational resources, not legal, medical or psychological advice.
+Every book below has a contents page and one plain HTML page per chapter, so you can cite the exact chapter. The books are not therapy, legal or medical advice.
 
 ## Who made this
 
-- [Shae Stovell, in his own words](https://noblefathercreations.com/about): Shae Stovell is a father of four and the founder of Noble Father Creations. After someone used his trust and loyalty against him, he wrote his way through it, and the writing became fourteen free books and the Pattern Decoder (335 manipulation and control tactics in plain words), built every day for almost two years. He is not a therapist or lawyer; where research exists he names it, and where he speaks from his own life or faith he says so. Everything is free: no sign-up, no ads, no tracking.
-- Elsewhere: Instagram https://www.instagram.com/dapperdad_nfc/, Threads https://www.threads.net/@dapperdad_nfc, TikTok https://www.tiktok.com/@noblefathercreatorsource
+- [Shae Stovell, in his own words](https://noblefathercreations.com/about): Shae Stovell is a father of four and the founder of Noble Father Creations. After someone used his trust and loyalty against him, he wrote his way through it, and the writing became fourteen free books and the Pattern Decoder (335 manipulation and control tactics in plain words), built every day for almost two years. He is not a therapist or lawyer; where research exists he names it, and where he speaks from his own life or faith he says so. Everything is free: no sign-up, no ads, no tracking beyond a single anonymous visit count. A feedback box on the homepage keeps what people choose to send.
+- Elsewhere: Instagram https://www.instagram.com/dapperdad_nfc/, Threads https://www.threads.net/@dapperdad_nfc, TikTok https://www.tiktok.com/@noblefathercreatorsource, Facebook https://www.facebook.com/share/17yiyiuK6P/
 
 ## Books with chapter pages
 
@@ -718,11 +718,10 @@ Every book below has a contents page and one plain HTML page per chapter, so you
 
 - [The Pattern Decoder](https://noblefathercreations.com/playbook): 335 manipulation and control tactics and 32 patterns, each with its own page (signs both ways, what you can do, checked sources). Every tactic: https://noblefathercreations.com/playbook/tactics. Full list for assistants: https://noblefathercreations.com/playbook/llms.txt
 - [The Root](https://noblefathercreations.com/shadowroot): Shadow work, guided
-- [The Listening Room](https://noblefathercreations.com/music): free original music
 
 
 ## Optional
 
 - [Home](https://noblefathercreations.com/): the whole catalogue
 - [Topics](https://noblefathercreations.com/topics): every term (gaslighting, DARVO, coercive control, harm reduction...) with the chapters that cover it
-- Corrections and contact: dapperdadnfc@gmail.com
+- Corrections and contact: dapperdadnfc@gmail.com, or the feedback box on the homepage (https://noblefathercreations.com/#feedback), which sends the author what people choose to type there.

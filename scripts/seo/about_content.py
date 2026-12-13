@@ -3,7 +3,7 @@
 
 Edit content/about.md, never the output. Only the part after "## Full page" is published.
 Placeholders in the Markdown:
-  [tell me how it helped you]           -> a link to CONTACT (Instagram direct message)
+  [tell me how it helped you]           -> a link to CONTACT (the homepage feedback box)
   [the Noble Father Creations wordmark] -> the wordmark image
 """
 import html
@@ -15,14 +15,17 @@ SRC = ROOT / "content/about.md"
 INSTAGRAM = "https://www.instagram.com/dapperdad_nfc/"
 THREADS = "https://www.threads.net/@dapperdad_nfc"
 TIKTOK = "https://www.tiktok.com/@noblefathercreatorsource"
-CONTACT = TIKTOK   # owner 2026-11-23: feedback goes to TikTok (Facebook Messenger once the link is sent)
-SOCIAL = [("Instagram", INSTAGRAM, "@dapperdad_nfc"), ("Threads", THREADS, "@dapperdad_nfc"), ("TikTok", TIKTOK, "@noblefathercreatorsource")]
+FACEBOOK = "https://www.facebook.com/share/17yiyiuK6P/"   # owner's own contact block (13 Dec 2026), tracking parameter dropped
+EMAIL = "dapperdadnfc@gmail.com"   # corrections and contact (owner, round 1, 13 Dec 2026)
+CONTACT = "/#feedback"   # owner 13 Dec 2026: feedback goes to the homepage feedback box (was TikTok)
+SOCIAL = [("Instagram", INSTAGRAM, "@dapperdad_nfc"), ("Threads", THREADS, "@dapperdad_nfc"), ("TikTok", TIKTOK, "@noblefathercreatorsource"),
+          ("Facebook", FACEBOOK, "Noble Father Creations")]
 WORDMARK = '<img class="ab-wordmark" src="/media/v18/wordmark.webp" width="{w}" height="{h}" alt="Noble Father Creations" loading="lazy" decoding="async">'
 
 
 def _inline(s):
     s = html.escape(s, quote=False)
-    s = s.replace("[tell me how it helped you]", f'<a href="{CONTACT}" rel="noopener" target="_blank">tell me how it helped you</a>')
+    s = s.replace("[tell me how it helped you]", f'<a href="{CONTACT}">tell me how it helped you</a>')
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
     return s
@@ -68,7 +71,7 @@ def plain_summary():
             "loyalty against him, he wrote his way through it, and the writing became fourteen free books and the Pattern "
             "Decoder (335 manipulation and control tactics in plain words), built every day for almost two years. "
             "He is not a therapist or lawyer; where research exists he names it, and where he speaks from his own life or "
-            "faith he says so. Everything is free: no sign-up, no ads, no tracking.")
+            "faith he says so. Everything is free: no sign-up, no ads, no tracking beyond a single anonymous visit count. A feedback box on the homepage keeps what people choose to send.")
 
 
 if __name__ == "__main__":

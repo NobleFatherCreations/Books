@@ -48,8 +48,10 @@ def chrome_parts():
 ONPAGE = [("#welcome", "Where to go"), ("#start-here", "Start here"), ("#library", "The Library"), ("/playbook", "The Pattern Decoder"), ("/shadowroot", "The Root"),
           ("#music", "The Listening Room"), ("#art", "The Portals"), ("#guide", "NFC guide"), ("#about", "Who made this"), ("#support", "Support the work"), ("/topics", "Topics A to Z")]
 
-def chrome_html():
-    onpage = "".join(f'<li class="nf-row"><a href="{h}"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">{i:02d}</span><span class="nf-vol">{t}</span></a></li>' for i, (h, t) in enumerate(ONPAGE))
+def chrome_html(hide=()):
+    """hide: catalogue slugs left off the homepage (data.json music.hidden hides "music": its on-page row and its Catalogue row)."""
+    rows = [(h, t) for h, t in ONPAGE if not ("music" in hide and h == "#music")]
+    onpage = "".join(f'<li class="nf-row"><a href="{h}"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">{i:02d}</span><span class="nf-vol">{t}</span></a></li>' for i, (h, t) in enumerate(rows))
     return ('<div id="nf-chrome" class="nf-chrome" data-nf-page="home"><div class="nf-veil" aria-hidden="true"></div>'
             '<button class="nf-seal" type="button" aria-expanded="false" aria-controls="nf-panel" aria-label="Open the Catalogue — Noble Father Creations"><span class="nf-seal-mark" aria-hidden="true">NF</span></button>'
             '<div class="nf-scrim" aria-hidden="true"></div>'
@@ -57,7 +59,7 @@ def chrome_html():
             '<button class="nf-close" type="button" aria-label="Close the Catalogue">&#10005;</button></div>'
             f'<div class="nf-onpage"><p class="nf-eyebrow" style="padding:14px 26px 0">On this page</p><ul class="nf-toc nf-toc-page">{onpage}</ul></div>'
             '<p class="nf-eyebrow" style="padding:14px 26px 0">Every book and page</p>'
-            + CAT.toc("home") + f'<div class="nf-panel-foot">{CAT.FOOT}</div></nav></div>')
+            + CAT.toc("home", hide) + f'<div class="nf-panel-foot">{CAT.foot(hide)}</div></nav></div>')
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import about_content as AB   # the owner's bio, content/about.md
@@ -106,6 +108,11 @@ KNOB = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5l-4 5 4 5M13 5l
 
 def main():
     d = json.loads((SRC / "data.json").read_text())
+    # The Listening Room is hidden from the homepage for now (owner, 13 Dec 2026): no section, door, nav row, now-playing bar,
+    # footer link or player script. /music itself stays live. Set data.json music.hidden to false to bring it back.
+    show_music = not d["music"].get("hidden")
+    if not show_music:
+        d["doors"] = [dr for dr in d["doors"] if dr["href"] != "#music"]
     man = {t["file"]: t for t in json.loads((ROOT / "instruments/music/MANIFEST.json").read_text())["tracks"]}
 
     # images
@@ -194,7 +201,30 @@ def main():
               # the whole Listening Room catalogue, compact: [title, file, seconds, shelf index]; rows are built only when someone opens the list
               "songs": {"shelves": [sh["name"] for sh in MUSIC["shelves"]],
                         "t": [[t["title"], t["file"], round(t["duration"]), [sh["id"] for sh in MUSIC["shelves"]].index(t["shelf"])] for t in MUSIC["tracks"]]}}
+    if not show_music:
+        del client["songs"]
     nav = [("books", "#library", "Books"), ("decoder", "/playbook", "Pattern Decoder"), ("root", "/shadowroot", "The Root"), ("music", "#music", "Music"), ("art", "#art", "Art"), ("nfc", "#guide", "NFC guide")]
+    if not show_music:
+        nav = [x for x in nav if x[0] != "music"]
+    music_sec = f"""<section class="sec music" id="music" data-nav="music"><div class="wrap"><div class="music-head"><div><h2>The Listening Room</h2><p class="muted" style="margin-top:16px">Songs written and produced by Shae: call-outs, love songs, festival anthems.</p></div>
+{music_link}</div>
+<ul class="tracks">{tracks}</ul><button class="btn all-songs" id="all-btn" type="button" aria-expanded="false" aria-controls="all-songs">Show all {len(MUSIC["tracks"])} songs</button><div class="all-songs" id="all-songs" hidden></div><p class="note" id="music-note" role="status">{"" if live else E(d["music"]["note"])}</p></div></section>
+""" if show_music else ""
+    nowbar = f'<div class="nowbar" id="nowbar" hidden><button class="play" id="np-play" type="button" aria-label="Pause">{PAUSE}</button><span class="np-t"><span class="np-k">Now playing</span><b id="np-title"></b></span><button class="np-next" id="np-next" type="button" aria-label="Next song"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l8 6-8 6zM11 1h2v12h-2z"/></svg></button><span class="np-bar" aria-hidden="true"><i id="np-prog"></i></span></div>\n' if show_music else ""
+    music_foot = '<li><a href="/music">The Listening Room</a></li>' if show_music else ""
+    # feedback box (owner, 13 Dec 2026): Netlify Forms on this same site, plain HTML POST, works without JS
+    feedback = f"""<section class="feedback" id="feedback" aria-labelledby="feedback-title" data-night="1"><div class="wrap">
+<h2 id="feedback-title">Send me a note</h2>
+<p class="fb-why">For feedback, corrections, or to tell me something helped. What you type here is sent to me by email and kept by the site host.</p>
+<form class="fb-form" name="feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="feedback">
+<p class="vh" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<div><label for="fb-message">Your message</label><textarea id="fb-message" name="message" rows="6" required></textarea></div>
+<div><label for="fb-email">Your email (only if you want a reply)</label><input id="fb-email" type="email" name="email" autocomplete="email" inputmode="email"></div>
+<button class="btn" type="submit">Send</button>
+</form>
+<p class="fb-contact">Or email <a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a>.</p>
+</div></section>"""
     navhtml = "".join(f'<a href="{h}" data-nav="{k}">{t}</a>' for k, h, t in nav)
     sheet_links = "".join(f'<a href="{h}">{t}</a>' for k, h, t in nav) + '<a href="/topics">Topics A to Z</a><a href="#about">Who made this</a><a href="#support">Support the work</a>'
 
@@ -205,8 +235,7 @@ def main():
 <nav class="nav" aria-label="Sections"><span class="pill" aria-hidden="true"></span>{navhtml}</nav>
 <div class="top-actions"><button class="ico sw" id="sound-btn" type="button" aria-label="Sound" aria-pressed="false" title="Sound on or off (off until you turn it on)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><g class="on"><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></g><g class="off"><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></g></svg><span class="ico-w">Sound</span></button><button class="ico sw" id="still-btn" type="button" aria-label="Motion" aria-pressed="true" title="Moving effects on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="on"><path d="M12 3l1.8 4.9L19 9.7l-4.2 3.2 1.4 5.1L12 15.2 7.8 18l1.4-5.1L5 9.7l5.2-1.8z"/></g><g class="off"><circle cx="12" cy="12" r="9"/><line x1="10" x2="10" y1="15" y2="9"/><line x1="14" x2="14" y1="15" y2="9"/></g></svg><span class="ico-w">Motion</span></button><button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></svg><span class="menu-w">Menu</span></button>
 <a class="leave" href="https://www.google.com/search?q=weather" data-leave title="Leave this site now (or press Esc twice)">Leave now</a></div></div><span class="progress" aria-hidden="true"><i></i></span></header>
-<div class="nowbar" id="nowbar" hidden><button class="play" id="np-play" type="button" aria-label="Pause">{PAUSE}</button><span class="np-t"><span class="np-k">Now playing</span><b id="np-title"></b></span><button class="np-next" id="np-next" type="button" aria-label="Next song"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l8 6-8 6zM11 1h2v12h-2z"/></svg></button><span class="np-bar" aria-hidden="true"><i id="np-prog"></i></span></div>
-<div class="sheet" id="sheet" hidden><div class="sheet-panel" role="dialog" aria-modal="true" aria-label="Menu">{sheet_links}<button class="btn sheet-close" id="sheet-close" type="button">Close</button></div></div>
+{nowbar}<div class="sheet" id="sheet" hidden><div class="sheet-panel" role="dialog" aria-modal="true" aria-label="Menu">{sheet_links}<button class="btn sheet-close" id="sheet-close" type="button">Close</button></div></div>
 <div class="ribbon" aria-hidden="true"><div class="ribbon-track">{ribbon}</div></div>
 <main id="main">
 <section class="doors" id="welcome" aria-labelledby="welcome-title"><span class="anchor" id="top"></span><div class="wrap">
@@ -230,10 +259,9 @@ def main():
 <section class="sec" id="library" data-nav="books"><div class="wrap">
 <div class="sec-head"><h2>The library</h2><p class="muted">Fourteen free books. Find the shelf that sounds like your life; each one opens straight to the first chapter.</p></div>
 {shelves}
-<div class="door" id="door"><span class="leafs" aria-hidden="true"><span class="door-l"></span><span class="door-r"></span><span class="burst"></span></span><span class="seam" aria-hidden="true"></span><div class="door-head"><div class="spines" aria-hidden="true">{spines}</div>
-<div><h3>{E(d["bigger"]["name"])}</h3><p class="muted">{E(d["bigger"]["why"])}</p></div>
-<button class="btn hold" id="door-btn" type="button" aria-expanded="false" aria-controls="door-body"><svg class="ring" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg><span class="lbl">Open the bigger picture</span></button></div>
-<div class="door-body" id="door-body" inert><div><ul class="books" aria-label="The bigger picture">{bigger}</ul></div></div></div>
+<div class="door" id="door" data-open><div class="door-head"><div class="spines" aria-hidden="true">{spines}</div>
+<div><h3>{E(d["bigger"]["name"])}</h3><p class="muted">{E(d["bigger"]["why"])}</p></div></div>
+<div class="door-body" id="door-body"><div><ul class="books" aria-label="The bigger picture">{bigger}</ul></div></div></div>
 </div></section>
 
 <section class="sec" id="tools" data-nav="tools" style="padding-top:0"><span class="anchor" id="instruments"></span><div class="wrap">
@@ -241,10 +269,7 @@ def main():
 <div class="tools">{tools}</div>
 <div class="lookup" id="lookup"><h3>Look up a pattern</h3><p class="muted">What each one looks like, what it isn't, and a safe next step, in plain words.</p><ul class="lookups">{lookups}</ul><p class="lookup-more"><a href="/playbook">All 335 tactics in the Pattern Decoder</a><a href="/topics">Every topic, A to Z</a></p></div></div></section>
 
-<section class="sec music" id="music" data-nav="music"><div class="wrap"><div class="music-head"><div><h2>The Listening Room</h2><p class="muted" style="margin-top:16px">Songs written and produced by Shae: call-outs, love songs, festival anthems.</p></div>
-{music_link}</div>
-<ul class="tracks">{tracks}</ul><button class="btn all-songs" id="all-btn" type="button" aria-expanded="false" aria-controls="all-songs">Show all {len(MUSIC["tracks"])} songs</button><div class="all-songs" id="all-songs" hidden></div><p class="note" id="music-note" role="status">{"" if live else E(d["music"]["note"])}</p></div></section>
-
+{music_sec}
 <section class="threshold" id="art" data-nav="art" data-night="1"><span class="anchor" id="workshop"></span><span class="anchor" id="manifesto"></span><span class="burn" aria-hidden="true"></span><span class="stars" aria-hidden="true"></span><div class="wrap">
 <h2><span class="lit">Worn in the light.</span> <span class="glowline">Alive in the dark.</span></h2>
 <p class="muted">The Workshop: hand-poured resin pendants with a strontium glow and a chip inside that plays a song, a message or a memory when a phone touches it.</p></div></section>
@@ -262,12 +287,13 @@ def main():
 <section class="support" id="support" data-night="1"><div class="wrap"><div><h2 style="font-size:clamp(32px,2vw + 18px,48px)">Every book is free, and always will be.</h2>
 <p class="muted" style="margin-top:16px">If one found you at the right moment, you can leave something in the hat. Pay what you like, or nothing at all; it keeps the next one free for the next person.</p></div>
 <div class="pay">{pay}</div></div><span class="anchor" id="maker"></span></section>
+{feedback}
 </main>
 <footer><div class="wrap"><div><h2>Noble Father Creations</h2><p>Books, tools and art by</p><img class="sig" src="/media/v18/signature.png" width="220" height="64" alt="Shae Stovell" loading="lazy"><button class="btn up" id="up" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Back to the light</button></div>
 <div><h2>Books</h2><ul>{"".join(f'<li><a href="#shelf-{s["id"]}">{E(s["name"])}</a></li>' for s in d["shelves"])}<li><a href="#door">The bigger picture</a></li></ul></div>
-<div><h2>Tools and music</h2><ul><li><a href="/playbook">The Pattern Decoder</a></li><li><a href="/shadowroot">The Root</a></li><li><a href="/music">The Listening Room</a></li><li><a href="/topics">Topics A to Z</a></li></ul></div>
+<div><h2>{"Tools and music" if show_music else "Tools"}</h2><ul><li><a href="/playbook">The Pattern Decoder</a></li><li><a href="/shadowroot">The Root</a></li>{music_foot}<li><a href="/topics">Topics A to Z</a></li></ul></div>
 <div><h2>Art</h2><ul><li><a href="/portals">The Portals</a></li><li><a href="/nfc/">NFC guide</a></li><li><a href="{E(d["tiktok"])}" target="_blank" rel="noopener">TikTok</a></li><li><a href="#support">Support the work</a></li></ul></div>
-<div><h2>The maker</h2><ul><li><a href="/about">Who made this</a></li><li><a href="{E(AB.INSTAGRAM)}" target="_blank" rel="noopener me">Instagram</a></li><li><a href="{E(AB.THREADS)}" target="_blank" rel="noopener me">Threads</a></li></ul></div>
+<div><h2>The maker</h2><ul><li><a href="/about">Who made this</a></li><li><a href="{E(AB.INSTAGRAM)}" target="_blank" rel="noopener me">Instagram</a></li><li><a href="{E(AB.THREADS)}" target="_blank" rel="noopener me">Threads</a></li><li><a href="{E(AB.FACEBOOK)}" target="_blank" rel="noopener me">Facebook</a></li><li><a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a></li><li><a href="#feedback">Send a note</a></li></ul></div>
 <p class="legal">Every book is free to share under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>: credit the author, no selling, no changes.</p></div></footer>"""
 
     # signature as a light PNG for the footer
@@ -276,11 +302,15 @@ def main():
     rgba = rgba.crop(rgba.getbbox()); rgba.thumbnail((440, 160)); MEDIA.mkdir(parents=True, exist_ok=True); rgba.save(MEDIA / "signature.png", optimize=True)
     ink = Image.new("RGBA", rgba.size, (58, 44, 26, 0)); ink.putalpha(rgba.getchannel("A")); ink.save(MEDIA / "signature-ink.png", optimize=True)
 
-    body += chrome_html()
+    body += chrome_html(() if show_music else ("music",))
     chrome_css, chrome_js = chrome_parts()
     text = re.sub(r"<[^>]+>", " ", body) + json.dumps(client, ensure_ascii=False) + "Close the bigger picture Pause That song could not start"
     fontcss = subset_fonts(html.unescape(text))
     # GSAP core + only the plugins the page uses (all vendored in tools/vendor/gsap-3.13.0, free under the GSAP standard licence)
+    home_js = (SRC / "home.js").read_text()
+    if not show_music:   # the player script serves only the Listening Room section
+        home_js = re.sub(r"  /\* music:start .*?/\* music:end \*/\n", "", home_js, count=1, flags=re.S)
+        assert "music:start" not in home_js and "#nowbar" not in home_js, "music block not removed"
     gs = "\n".join((ROOT / f"tools/vendor/gsap-3.13.0/{p}.min.js").read_text() for p in ["gsap"] + GSAP_PLUGINS)
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -297,7 +327,7 @@ def main():
 {body}
 <script type="application/json" id="home-data">{json.dumps(client, ensure_ascii=False).replace("</", "<\\/")}</script>
 <script>{gs}</script>
-<script>{(SRC / "home.js").read_text()}</script>
+<script>{home_js}</script>
 <script id="nf-chrome-js">{chrome_js}</script>
 </body></html>
 """

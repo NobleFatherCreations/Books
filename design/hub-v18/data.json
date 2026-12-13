@@ -100,7 +100,7 @@
   {
    "slug": "festival",
    "title": "The Festie Bible",
-   "line": "Twelve guides for the festival world",
+   "line": "Twenty-one guides for the festival world",
    "cover": "06-festival.jpg",
    "shelf": "festival"
   },
@@ -190,6 +190,8 @@
   }
  ],
  "music": {
+  "hidden": true,
+  "hiddenNote": "Owner 13 Dec 2026: The Listening Room is hidden from the homepage for now (section, door, nav, footer, sitemap, llms.txt). Set hidden to false to bring it back; /music itself stays live.",
   "live": true,
   "note": "",
   "tracks": [

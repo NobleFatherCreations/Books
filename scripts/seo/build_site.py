@@ -21,7 +21,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import seo_common as S
 
 HUB = S.ROOT / "hub"
-FRACTAL_SECTORS = ["entertainment"]   # Fractal sector sites (design/fractal-sector), each its own Netlify site
+FRACTAL_SECTORS = []   # Fractal sector sites (design/fractal-sector). Empty: Fractal² Entertainment is not launching yet and
+                       # /fractal/entertainment/sitemap.xml does not answer (owner round 3 + audit, 13 Dec 2026); add "entertainment" back at launch.
+# Hidden from the hub pages for now (owner, 13 Dec 2026): The Listening Room. Follows design/hub-v18/data.json music.hidden,
+# which build_home.py also reads; /music itself stays live and keeps its own routing.
+HUB_HIDDEN = {"music"} if json.loads((S.ROOT / "design/hub-v18/data.json").read_text())["music"].get("hidden") else set()
+
+
+def on_hub(p):
+    """A sites.json project the hub pages list: on the domain (no Fractal² netlify.app addresses) and not hidden."""
+    return p["url"].startswith(S.DOMAIN + "/") and p["url"].rstrip("/").rsplit("/", 1)[-1] not in HUB_HIDDEN
 JS_BOOKS = ["longafter", "silence", "repair", "atwill", "slowtake", "loop", "scale"]   # round 2 (scripts/seo/build_jsbook.py)
 BOOKS_WITH_PAGES = ["faith", "children", "feminine", "fractal", "fracture", "wook", "festival"] + JS_BOOKS
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
@@ -67,7 +76,7 @@ def llms(sites):
              "went, a sourced record of power inside 34 faiths, and the Pattern Decoder (335 named tactics and 32 patterns). Everything is "
              "free to read, offline-friendly, and licensed CC BY-NC-ND 4.0 (share with credit; no selling; no edited copies).", "",
              "Every book below has a contents page and one plain HTML page per chapter, so you can cite the exact chapter. "
-             "Each page carries a short notice: these are educational resources, not legal, medical or psychological advice.", "",
+             "The books are not therapy, legal or medical advice.", "",
              "## Who made this", "",
              f"- [Shae Stovell, in his own words]({S.DOMAIN}/about): " + __import__("about_content").plain_summary(),
              "- Elsewhere: " + ", ".join(f"{n} {u}" for n, u, _ in __import__("about_content").SOCIAL), ""]
@@ -100,11 +109,14 @@ def llms(sites):
               f"- [The Pattern Decoder]({S.DOMAIN}/playbook): {count}, each with its own page "
               f"(signs both ways, what you can do, checked sources). Every tactic: {S.DOMAIN}/playbook/tactics. "
               f"Full list for assistants: {S.DOMAIN}/playbook/llms.txt",
-              f"- [The Root]({S.DOMAIN}/shadowroot): {by['shadowroot'].get('tagline', 'A shadow work practice')}",
-              f"- [The Listening Room]({S.DOMAIN}/music): free original music", ""]
+              f"- [The Root]({S.DOMAIN}/shadowroot): {by['shadowroot'].get('tagline', 'A shadow work practice')}"]
+    if "music" not in HUB_HIDDEN:
+        lines.append(f"- [The Listening Room]({S.DOMAIN}/music): free original music")
+    lines.append("")
     lines += ["", "## Optional", "", f"- [Home]({S.DOMAIN}/): the whole catalogue",
               f"- [Topics]({S.DOMAIN}/topics): every term (gaslighting, DARVO, coercive control, harm reduction...) with the chapters that cover it",
-              "- Corrections and contact: dapperdadnfc@gmail.com", ""]
+              "- Corrections and contact: dapperdadnfc@gmail.com, or the feedback box on the homepage "
+              f"({S.DOMAIN}/#feedback), which sends the author what people choose to type there.", ""]
     S.write(HUB / "llms.txt", "\n".join(lines))
     return len(lines)
 
@@ -120,7 +132,7 @@ def hub_head(sites):
     h = re.sub(r'[ \t]*<link\s+rel="canonical"[^>]*>\n?', "", h)
     h = re.sub(r'[ \t]*<meta\s+(?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*>\n?', "", h)
     items = []
-    for p in sites["projects"]:
+    for p in filter(on_hub, sites["projects"]):
         items.append({"@type": "ListItem", "position": len(items) + 1, "url": p["url"], "name": p["title"]})
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "@id": S.DOMAIN + "/#site", "url": S.DOMAIN + "/", "name": "Noble Father Creations",
@@ -129,7 +141,7 @@ def hub_head(sites):
          "about": [{"@type": "Thing", "name": x["label"], "url": S.DOMAIN + x["href"]} for x in json.loads((S.ROOT / "design/hub-v18/data.json").read_text())["lookups"]],
          "keywords": "manipulation, narcissistic abuse, gaslighting, coercive control, love bombing, trauma bonding, emotional abuse, DARVO, silent treatment",
          "hasPart": [{"@id": p["url"] + "#book"} if p["url"].rsplit("/", 1)[-1] in BOOKS_WITH_PAGES else {"@type": "CreativeWork", "name": p["title"], "url": p["url"]}
-                     for p in sites["projects"]]},
+                     for p in sites["projects"] if on_hub(p)]},
         {"@type": "CollectionPage", "@id": S.DOMAIN + "/", "url": S.DOMAIN + "/", "name": title, "description": desc,
          "isPartOf": {"@id": S.DOMAIN + "/#site"}, "dateModified": S.TODAY,
          "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}},
@@ -179,7 +191,7 @@ def seal_menu():
     import importlib.util
     spec = importlib.util.spec_from_file_location("nf_catalogue", S.ROOT / "scripts/nf-catalogue.py")
     cat = importlib.util.module_from_spec(spec); spec.loader.exec_module(cat)
-    return S.house_parts(cat.retoc(S.read(S.ROOT / "library/silence/index.html"), None))
+    return S.house_parts(cat.retoc(S.read(S.ROOT / "library/silence/index.html"), None, tuple(HUB_HIDDEN)))
 
 
 def topics():
@@ -268,6 +280,7 @@ strong,em{color:var(--paper)}strong{font-weight:650}
 .ab-wordmark{width:min(280px,70%);margin:24px 0 0}
 .social{list-style:none;margin:48px 0 0;padding:32px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px}
 .social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;color:var(--paper)}.social span{color:var(--muted);font-size:15px}
+.contact{margin:24px 0 0;color:var(--muted);font-size:17px}
 footer{max-width:40rem;margin:0 auto;padding:24px 16px 96px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}footer a{color:var(--muted)}"""
 
 
@@ -310,8 +323,11 @@ def about():
             '<header><div class="bar"><a href="/">&larr; Noble Father Creations</a><a class="leave" href="https://www.google.com/search?q=weather" onclick="location.replace(this.href);return false">Leave now</a></div>\n'
             '<div class="hero"><img src="/media/v18/brand-header-1600.webp" width="' + str(hero.width) + '" height="' + str(hero.height) + '" alt="Noble Father Creations: the hatted figure holding a glowing chip" fetchpriority="high"></div></header>\n'
             f'<main>\n<p class="eyebrow">Who made this</p>\n<h1>{S.esc(title_h1)}</h1>\n{body}\n'
-            f'<nav aria-label="Shae Stovell elsewhere"><ul class="social">{social}</ul></nav>\n</main>\n'
-            f'<footer><p>{S.LICENSE_LINE}</p><p><a href="/">All the free books</a> · <a href="/playbook">The Pattern Decoder</a> · <a href="/topics">Topics A to Z</a></p></footer>\n'
+            f'<nav aria-label="Shae Stovell elsewhere"><ul class="social">{social}</ul></nav>\n'
+            f'<p class="contact">Corrections and contact: <a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a>, or the <a href="/#feedback">feedback box</a> on the homepage.</p>\n</main>\n'
+            f'<footer><p>Last updated <time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time>.</p>'
+            f'<p>To cite this page: Stovell, S. (2026). <cite>Who made this</cite>. Noble Father Creations. {url}</p>'
+            f'<p>{S.LICENSE_LINE}</p><p><a href="/">All the free books</a> · <a href="/playbook">The Pattern Decoder</a> · <a href="/topics">Topics A to Z</a></p></footer>\n'
             + menu[1] + "\n" + menu[2] + '\n</body>\n</html>\n')
     S.write(HUB / "about.html", page)
 
