@@ -601,6 +601,9 @@ ALL_UNIQUE_IDS = True     # the one-page book: each chapter's heading ids carry 
 OG_ALT = "The Loop by Shae Stovell: the machine that learns you. A free book on how apps and feeds hold attention"
 HELP_SLUG = SAFETY
 ABOUT_SLUG = "how-to-use-this-book"
+WHOLE_DESC = True   # pass B, 13 Dec: meta descriptions in whole sentences, never cut with "…"
+# pass B, 13 Dec: one line on the last page naming sibling books, plain links (no counters, nothing tracked)
+RELATED_LINE = ('If this book was useful, two others of mine go with it: <a href="https://noblefathercreations.com/fracture">The Fracture</a>, on where the money ends up, and <a href="https://noblefathercreations.com/fractal">The Fractal</a>, on the same manipulation pattern at every scale.')
 ABOUT_LABEL = "How to use this book"
 PRELOAD = ["fraunces-normal-latin", "public-sans-normal-latin"]
 TERMS_SLUG, TERMS_NAME = "terms-and-who-coined-them", "Attention, algorithm and dark-pattern terms"

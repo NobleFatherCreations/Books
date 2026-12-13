@@ -181,7 +181,11 @@ def page(slug, ch, pos):
     nxt = ('<nav class="next" aria-labelledby="nx-h"><h2 id="nx-h">Next, if this is you</h2><ul>'
            + "".join(f'<li><a href="{BASE}/{t}"><small>{k}</small>{html.escape(CH[t]["title"])}</a></li>' for k, t in links)
            + "</ul></nav>")
-    desc = S.clip(m["short"], 158)
+    # whole sentences only, never cut with "…" (pass B, 13 Dec); a skin opts in with WHOLE_DESC = True
+    # (The Long After keeps its old clipped descriptions until its own pass, so build-proof stays byte-identical)
+    desc = (S.describe([inline(m["short"])], body_html,
+                       tail=[f"From {K.BOOK['title']} by Shae Stovell, free to read online.", "Free to read online."])
+            if getattr(K, "WHOLE_DESC", False) else S.clip(m["short"], 158))
     title = m["seo"]
     node = {"@type": "Chapter", "@id": url + "#chapter", "name": c["title"], "position": pos, "url": url,
             "isPartOf": {"@id": URL + "#book"}, "author": {"@id": S.PERSON["@id"]}, "inLanguage": "en",
@@ -212,6 +216,9 @@ def page(slug, ch, pos):
            + ('<p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p>'
               if getattr(K, "SHARE", True) else "") + '</aside>'   # a skin sets SHARE = False to drop the share line (The Silence: a copied or shared link can be found later)
            if slug not in K.CRISIS else "")
+    # the book's last page names two or three sibling books, once, as plain links (pass B, 13 Dec; a skin sets RELATED_LINE)
+    if slug == ORDER[-1] and getattr(K, "RELATED_LINE", ""):
+        end += f'<aside class="end related" aria-label="Other books by the author"><p>{K.RELATED_LINE}</p></aside>'
     chrome = (('<div class="prog" aria-hidden="true"><i></i></div>' if getattr(K, "PROGRESS", True) else "")   # a skin sets PROGRESS = False to drop the scroll bar (The Loop refuses progress mechanics)
               + f'<nav class="rail" aria-label="This chapter"><p class="r-loc">{loc_line(c)}</p><p class="r-t">{title_h}</p>'
               + (f'<ol>{jump}</ol>' if h2s else "") +

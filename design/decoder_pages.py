@@ -14,6 +14,19 @@ import json
 import os
 import re
 import shutil
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts", "seo"))
+from seo_common import describe  # noqa: E402  whole-sentence meta descriptions, never cut with "…" (pass B, 13 Dec)
+
+
+def meta_desc(*leads, tail=()):
+    """Whole-sentence description from the first lead whose own words reach 60 characters, then a tail sentence."""
+    for l in leads:
+        l = list(l) if isinstance(l, (list, tuple)) else [l]
+        if len(describe(l)) >= 60:
+            return describe(l, tail=tail)
+    return describe(list(leads[-1]) if isinstance(leads[-1], (list, tuple)) else [leads[-1]], tail=tail)
 
 SITE = "https://noblefathercreations.com/playbook"
 ORIGIN = "https://noblefathercreations.com"
@@ -282,7 +295,9 @@ def tactic_page(e, l, si, by, line_of, house, beacon):
     url = SITE + "/" + s
     pt = e.get("pt")
     title = page_title(n, pt)
-    desc = clip("What is " + n + "? " + f["short_definition"], 160)
+    desc = meta_desc(["What is " + n + "?", f["short_definition"]], [f["short_definition"]],
+                     [f.get("plain_language_summary") or ""], ["What is " + n + "?", f.get("plain_language_summary") or ""],
+                     tail=["Signs, examples and what you can do, in the free Pattern Decoder.", "Free, from the Pattern Decoder."])
     order = l["order"]
     prev = by[order[si - 1]] if si > 0 else None
     nxt = by[order[si + 1]] if si + 1 < len(order) else None
@@ -376,7 +391,16 @@ def route_page(r, by, line_of, house, beacon):
     url = SITE + "/route-" + r["s"]
     title = r["n"] + ": How the Tactics Combine" if len(r["n"]) <= 35 else r["n"] + ": Tactics in Order"
     if len(title) > 60: title = r["n"]
-    desc = clip(r["n"] + ": " + r["d"], 160)
+    steps_in = [m for m in r["c"] if m in by]
+    names = ""
+    for k in range(len(steps_in), 0, -1):    # as many of its tactics, by name, as fit in one sentence
+        names = "%s combines %s." % (r["n"], ", ".join(steps_in[:k - 1]) + (" and " if k > 1 else "") + steps_in[k - 1]
+                                                   if k == len(steps_in) else ", ".join(steps_in[:k]) + " and %d more" % (len(steps_in) - k))
+        if len(names) <= 120:
+            break
+    desc = meta_desc(r["n"] + ": " + r["d"], r["d"], "%s: %s." % (r["n"], r["d"].split(" \u2014 ")[0].rstrip(".")), names,
+                     tail=["The %d tactics in this sequence, in order, each with its own page." % len(r["c"]),
+                           "Each tactic in it has its own page."])
     steps = "".join('<li><a class="row" href="/playbook/%s" data-g="%s">%s<span><b>%s</b><small>%s</small></span></a></li>' % (
         by[m]["s"], by[m]["g"], bullet(line_of[by[m]["g"]], "sm"), H(m), H(clip(by[m]["f"]["short_definition"], 140))) for m in r["c"] if m in by)
     body = ('<main class="view"><nav class="crumbs" aria-label="You are here"><a href="/playbook">Pattern Decoder</a> \u203a <a href="/playbook/routes">Routes</a></nav>'
@@ -446,7 +470,8 @@ def not_found(lines, house, beacon):
 def line_page(l, by, house, beacon):
     url = SITE + "/line-" + l["k"]
     title = "%s: %d Tactics \u00b7 Pattern Decoder" % (l["label"], len(l["order"]))
-    desc = clip(l["blurb"], 160)
+    desc = meta_desc(l["blurb"], tail=["Each of its %d tactics has its own plain-words page." % len(l["order"]),
+                                       "Each tactic has its own plain-words page."])
     rows = "".join('<a class="row" href="/playbook/%s"><span class="code">%s</span><span><b>%s</b><small>%s</small></span></a>' % (
         by[n]["s"], code(l, i + 1), H(n), H(clip(by[n]["f"]["short_definition"], 140))) for i, n in enumerate(l["order"]))
     body = ('<main class="view" data-g="%s"><nav class="crumbs" aria-label="You are here"><a href="/playbook">Pattern Decoder</a> \u203a <a href="/playbook/tactics">Every tactic</a></nav>'
@@ -487,7 +512,7 @@ def patterns_page(by, line_of, house, beacon):
     url = SITE + "/patterns"
     pts = sorted((e for e in by.values() if e.get("pt")), key=lambda e: (e["pt"]["type"], e["n"].lower()))
     title = "Manipulation Patterns: Gaslighting, DARVO, FOG and More"
-    desc = clip("Gaslighting, DARVO, FOG, trauma bonding and %d more: each pattern broken down into the single tactics it is made of." % (len(pts) - 4), 160)
+    desc = meta_desc("Gaslighting, DARVO, FOG, trauma bonding and %d more: each pattern broken down into the single tactics it is made of." % (len(pts) - 4))
     groups = [("umbrella", "Umbrella names", "One name for a family of tactics."), ("built-in combo", "Combinations", "Several tactics used together, often in order."),
               ("effect", "Effects", "What can happen to a person over time. Not a move someone makes.")]
     body = '<main class="view"><nav class="crumbs" aria-label="You are here"><a href="/playbook">Pattern Decoder</a></nav><h1>Patterns</h1>' + \

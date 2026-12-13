@@ -403,6 +403,9 @@ a.appendChild(b);a.appendChild(n);sh.appendChild(a)});
 OG_ALT = "The Silence by Shae Stovell, a free book for men in coercive relationships"
 HELP_SLUG = SAFETY
 ABOUT_SLUG = "how-to-use-this-book"
+WHOLE_DESC = True   # pass B, 13 Dec: meta descriptions in whole sentences, never cut with "…"
+# pass B, 13 Dec: one line on the last page naming sibling books, plain links (no counters, nothing tracked)
+RELATED_LINE = ('Two other books of mine go with this one: <a href="https://noblefathercreations.com/longafter">The Long After</a>, for what happens once you have left, and <a href="https://noblefathercreations.com/scale">The Weighing</a>, for telling abuse from an ordinary bad stretch.')
 ABOUT_LABEL = "How to use this book"
 PRELOAD = ["bookserif-400-700-normal"]
 TERMS_SLUG, TERMS_NAME = "terms-and-who-coined-them", "Coercive control and abuse terms"

@@ -518,6 +518,9 @@ a.appendChild(b);a.appendChild(el('p',0,'Prints this sheet alone, with no book n
 OG_ALT = "The Slow Take by Shae Stovell, a free book for adult children worried about a parent's money"
 HELP_SLUG = SAFETY
 ABOUT_SLUG = "how-to-use-this-book"
+WHOLE_DESC = True   # pass B, 13 Dec: meta descriptions in whole sentences, never cut with "…"
+# pass B, 13 Dec: one line on the last page naming sibling books, plain links (no counters, nothing tracked)
+RELATED_LINE = ('Two other books of mine sit next to this one: <a href="https://noblefathercreations.com/loop">The Loop</a>, on the apps and screens built to steer people, and <a href="https://noblefathercreations.com/scale">The Weighing</a>, for telling manipulation from an ordinary family disagreement.')
 ABOUT_LABEL = "How to use this book"
 PRELOAD = ["hanken-grotesk-400-700-normal"]
 TERMS_SLUG, TERMS_NAME = "terms-and-who-coined-them", "Elder financial exploitation terms"

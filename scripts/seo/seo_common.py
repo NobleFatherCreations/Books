@@ -100,6 +100,132 @@ def first_sentences(text, n=158):
     return out if len(out) >= 60 else clip(t, n)
 
 
+# ---------------------------------------------------------------- meta descriptions (pass B, 13 Dec 2026)
+_ABBR = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|etc|No|Vol|pp|ch|Inc|Ltd|Co|Corp|approx|Prof|Rev|Gen|Sgt|Lt|Mt|ca)|"
+                   r"\b(?:[A-Za-z]\.){1,3}[A-Za-z]?)\.?$")
+_CONT = re.compile(r"^[“\"‘(]?(?:It|Its|It's|It’s|This|That|These|Those|They|Them|Their|He|She|His|Her|But|And|So|Or|Then|Which|"
+                   r"Also|Here|There|Both|Each|Such|Instead|Yet|Still|Otherwise|Even|Because|Nor)\b")
+_END = re.compile(r"[.!?][”\"’)\]]*$")
+
+
+def paragraphs(text):
+    """Sentences of an HTML fragment or plain string, grouped by paragraph (only <p> and <li> text when HTML)."""
+    if "<" in (text or "") and re.search(r"<(p|li)\b", text or ""):
+        soup = BeautifulSoup(text, "html.parser")
+        for bad in soup.select("h1,h2,h3,h4,h5,h6,figure,figcaption,nav,aside,details,table,script,style,button,blockquote"):
+            bad.decompose()
+        chunks = [("\x00" if el.name == "li" else "") + el.get_text(" ")
+                  for el in soup.find_all(["p", "li"]) if not el.find(["p", "li"])]
+    else:
+        chunks = [text or ""]
+    out = []
+    for ch in chunks:
+        li = ch.startswith("\x00")
+        t, start, para = plain(ch.lstrip("\x00")), 0, []
+        for m in re.finditer(r"[.!?]+[”\"’)\]]*\s+(?=[“\"‘(\[]?[A-Z0-9])", t):
+            head = t[start:m.end()].strip()
+            last = head[:-1].split(" ")[-1] if head.endswith(".") else ""
+            if last and _ABBR.search(last):
+                continue
+            para.append(head)
+            start = m.end()
+        if t[start:].strip():
+            para.append(t[start:].strip())
+        if li:      # a list item is used only when it is a full sentence of eight words or more
+            para = para[:1] if para and len(para[0].split()) >= 8 else []
+        if para:
+            out.append(para)
+    return out
+
+
+def sentences(text):
+    return [s for p in paragraphs(text) for s in p]
+
+
+def _ok_sentence(s, n, min_words=3):
+    return bool(12 <= len(s) <= n and _END.search(s) and not re.search(r"(…|\.\.\.)[”\"’)\]]*$", s)
+                and len(s.split()) >= min_words and s.count("“") == s.count("”") and s.count('"') % 2 == 0
+                and s.count("(") == s.count(")"))
+
+
+def describe(lead=(), body="", n=158, lo=118, tail=(), scan=8):
+    """Meta description made of whole sentences only (never cut mid-sentence, never ending in "…"), about lo..n chars.
+
+    lead: sentences written by the generator from the page's own facts (title, book, lede, short answer), tried first;
+    body: the page's own text (HTML or plain); its first `scan` paragraphs are tried in order;
+    tail: short whole sentences added only while the result is still under `lo` chars.
+    Each paragraph is used from its first sentence onward and left at the first sentence that does not fit, so no
+    sentence ever appears without the one it leans on; a paragraph that opens with "It", "This", "But"... is skipped."""
+    if isinstance(lead, str):
+        lead = [lead]
+    leads = []
+    for l in lead:
+        if l:
+            para = [s.strip().rstrip(":;,—– ") for p in paragraphs(l) for s in p]
+            leads.append([s if _END.search(s) else s + "." for s in para if s])
+    out = []
+
+    def size(xs):
+        return len(" ".join(xs))
+
+    def words(x):
+        return set(re.findall(r"[a-z’']{4,}", x.lower()))
+
+    def echoes(x):      # the body often restates the lead: skip a sentence that mostly repeats one already used
+        w = words(x)
+        return any(w and len(w & words(o)) >= 0.6 * len(w) for o in out)
+
+    def shorten(s, room):   # a sentence too long for the snippet keeps its main clause, before ":" ";" or " — "
+        for sep in (": ", "; ", " — ", " – "):
+            head = s.split(sep)[0].rstrip(",")
+            if head != s and len(head.split()) >= 8 and len(head) + 1 <= room:
+                return head + "."
+        return s
+
+    for para in leads:  # generator sentences: a misfit is skipped, but never a sentence that leans on it
+        skipped = False
+        for si, s in enumerate(para):
+            room = n - (size(out) + 1 if out else 0)
+            if si == 0 and len(s) > room:
+                s = shorten(s, room)
+            if skipped and (_CONT.match(s) or len(s.split()) < 6 or re.search(r"\b(it|its|this|that|these|those|they|them|their|he|she|his|her)\b",
+                                                         " ".join(s.lower().split()[:6]))):
+                break
+            if s in out or not _ok_sentence(s, n) or size(out + [s]) > n:
+                skipped = True
+                continue
+            out.append(s)
+
+    def add_tail():
+        for t in tail:
+            if size(out) >= lo:
+                break
+            if t not in out and size(out + [t]) <= n:
+                out.append(t)
+
+    if size(out) >= 90:  # a good lead plus the book line reads better than a body sentence out of its context
+        keep = list(out)
+        add_tail()
+        if size(out) >= lo:
+            return " ".join(out)
+        out[:] = keep
+    took = False
+    for para in paragraphs(body)[:scan]:
+        if size(out) >= lo or took:     # one paragraph of the page at most: sentences from far apart read as a list
+            break
+        before = len(out)
+        for si, s in enumerate(para):
+            if si == 0 and _CONT.match(s):
+                break
+            if (si and size(out) >= lo) or s in out or echoes(s) or not _ok_sentence(s, n, 6 if out else 4) \
+                    or size(out + [s]) > n:
+                break
+            out.append(s)
+        took = len(out) > before
+    add_tail()
+    return " ".join(out)
+
+
 def ld_json(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
@@ -588,7 +714,15 @@ def chapter_page(book, parts, chs, i, related):
     url = f"{DOMAIN}/{book['slug']}/{c['slug']}"
     burl = f"{DOMAIN}/{book['slug']}"
     title = fit_title(c.get("seo_title") or plain(c["title"]), book["title"])
-    desc = clip(c["plain"], 158) if c.get("plain") else (c.get("desc") or first_sentences(c.get("lede") or c["html"]))
+    tail = [f"From {book['title']} by {AUTHOR}, free to read online.", "Free to read online."]
+    # whole sentences only, never cut with "…" (pass B, 13 Dec): the owner's two plain sentences when they fit,
+    # else the generator's own description, else the lede and the chapter's opening
+    if c.get("meta_desc"):
+        desc = c["meta_desc"]
+    elif c.get("plain") and describe([c["plain"]]):
+        desc = describe([c["plain"]], c["html"], tail=tail)
+    else:
+        desc = c.get("desc") or describe([c.get("lede")], c["html"], tail=tail)
     crumbs = [("Noble Father Creations", DOMAIN + "/"), (book["title"], burl), (plain(c["title"]), url)]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en",
@@ -620,7 +754,9 @@ def chapter_page(book, parts, chs, i, related):
         pn += f'<a class="nx" href="/{book["slug"]}/{n["slug"]}" rel="next"><small>Next</small><b>{esc(smart(plain(n["title"])))}</b></a>'
     pn += "</nav>"
     rel = ""
-    if related:
+    # the book's own related-books line already closes its last page (pass B, 13 Dec): no second list under it
+    closes_with_line = i == len(chs) - 1 and re.search(r'(books|others) of mine|books by the same author', c["html"][-1500:])
+    if related and not closes_with_line:
         rel = ('<aside class="rel" aria-labelledby="rel-h"><h2 id="rel-h">Keep reading in the library</h2><ul class="list">'
                + "".join(f'<li><a href="/{s}"><b>{esc(t)}</b><small>{esc(d)}</small></a></li>' for s, t, d in related)
                + "</ul></aside>")
@@ -646,7 +782,12 @@ def contents_page(book, parts, chs):
     burl = f"{DOMAIN}/{book['slug']}"
     title = book.get("contents_title") or f"{book['title']}: Every Chapter, Free to Read"
     count = book.get("contents_count") or f"{len(chs)} {book.get('unit', 'chapters')}"   # e.g. "12 episodes and a companion story"
-    desc = clip(f"All {count} of {book['title']} by {AUTHOR}, free to read online. {book['description']}")
+    lead = f"All {count} of {book['title']} by {AUTHOR}, free to read online."
+    cands = [describe([lead, book["description"]]),          # whole sentences only (pass B, 13 Dec)
+             describe([book["description"]], tail=[f"All {count}, free to read online.", "Free to read online."]),
+             describe([book.get("index_desc", "")], tail=[f"All {count}, free to read online.", "Free to read online."]),
+             describe([lead])]
+    desc = book.get("contents_desc") or next((d for d in cands if len(d) >= 110), max(cands, key=len))
     crumbs = [("Noble Father Creations", DOMAIN + "/"), (book["title"], burl), ("Contents", url)]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en",
@@ -716,7 +857,8 @@ def inject_index(book, index_html, chs):
 
 
 def load_extra(slug):
-    """content/seo/<book>.json: {page-slug: {"plain": "two plain sentences", "aka": ["standard term", ...]}}.
+    """content/seo/<book>.json: {page-slug: {"plain": "two plain sentences", "aka": ["standard term", ...],
+    "desc": "optional meta description, whole sentences, 120 to 158 chars"}}.
     The only NEW words on chapter pages (owner-approved 2026-11-08); everything else is the book's own text."""
     f = ROOT / "content" / "seo" / f"{slug}.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
@@ -739,6 +881,8 @@ def write_book(book, index_html, chs, out_dir, related=None, extra_pages=()):
         e = extra.get(c["slug"], {})
         c.setdefault("plain", e.get("plain"))
         c.setdefault("aka", e.get("aka"))
+        if e.get("desc"):           # a hand-tightened meta description where the plain sentences run past 158 chars
+            c["meta_desc"] = e["desc"]
     names = []
     for i, c in enumerate(chs):
         write(out_dir / f"{c['slug']}.html", chapter_page(book, parts, chs, i, related or []))

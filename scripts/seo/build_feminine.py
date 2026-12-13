@@ -99,9 +99,9 @@ def build_chapters(h):
         mission = BeautifulSoup(c["raw"], "html.parser").select_one(".card-concept p:not(.c-tag)")
         c["lede"] = mission.get_text(" ", strip=True) if mission else None
         what = f"{c['eyebrow']}: " if c["eyebrow"].startswith("Chapter") else ""
-        c["desc"] = S.clip(f"{what}{c['lede'] or S.first_sentences(body, 150)}", 158)
-        if len(c["desc"]) < 70:
-            c["desc"] = S.clip(c["desc"] + " " + S.first_sentences(body, 120), 158)
+        c["desc"] = S.describe([c["lede"]], body,       # whole sentences only (pass B, 13 Dec)
+                               tail=[f"{what.rstrip(': ')} of The Sovereign Divine Feminine, free to read online." if what
+                                     else "From The Sovereign Divine Feminine, free to read online.", "Free to read online."])
         c["seo_title"] = c["title"]
         del c["raw"]
     return order

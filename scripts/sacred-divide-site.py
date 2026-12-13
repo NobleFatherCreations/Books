@@ -189,7 +189,7 @@ h4{font:600 14px/1.4 var(--serif);letter-spacing:.14em;text-transform:uppercase;
 .toc a:hover{color:var(--ink);background:var(--acc-soft)}
 .toc a[aria-current="true"]{color:var(--ink);background:var(--acc-soft)}
 .toc a[aria-current="true"] .n{color:var(--acc)}
-.rail h2{font:600 12px/1 var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--ink3);margin:0 0 16px 8px}
+.rail h2,.rail .rail-h{font:600 12px/1 var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--ink3);margin:0 0 16px 8px}
 main{min-width:0;padding-bottom:160px}
 .col{max-width:var(--measure)}
 
@@ -983,7 +983,7 @@ def religion_page(rid, fam_name, members, fnum, man_std, man_exp):
 <a class="qx" href="https://www.google.com/search?q=weather" rel="noreferrer" data-quick-exit title="Leaves this page at once (or press Escape twice)">Quick exit</a>
 <a class="btn" href="{pdf_href(rid)}" download aria-label="Download the {e(name)} PDF">{ICON["down"]}<span>PDF</span></a></header>
 <div class="wrap">
-<aside class="rail" aria-label="Sections on this page"><h2>On this page</h2><ol class="toc">{toc}</ol></aside>
+<aside class="rail" aria-label="Sections on this page"><p class="rail-h">On this page</p><ol class="toc">{toc}</ol></aside>
 <main id="main">
 <div class="hero col">{stamp}<div class="eyebrow">Family {fnum:02d} · {e(fam_name)}</div><h1>{e(name)}</h1>
 <p class="blurb">{e(blurb)}</p><div class="dl">{dl}</div>

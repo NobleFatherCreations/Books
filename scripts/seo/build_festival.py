@@ -74,8 +74,14 @@ NOTICE_HTML = f"""<section id="notice" style="max-width:44rem;margin:48px auto 1
 </ul>
 <p style="margin:0">{S.LICENSE_LINE}</p>
 {{CHAPTER_LINKS}}
+<p class="related" style="margin:16px 0 0">Two other books of mine go with these guides: <a href="https://noblefathercreations.com/wook" style="color:#E8C879">The Festie Codex</a>, the full field manual for the festival world, and <a href="https://noblefathercreations.com/scale" style="color:#E8C879">The Weighing</a>, for telling a harmful relationship from a rough one.</p>
 </section>"""
 
+
+
+def low(role):
+    """A guide's role for use inside a sentence: lower case, acronyms kept (BIPOC, LGBTQ+). Pass B, 13 Dec."""
+    return " ".join(w if w.rstrip("+") in ("BIPOC", "LGBTQ") else w.lower() for w in role.split())
 
 def data_of(h):
     m = re.search(r"FESTIE_DATA\s*=\s*", h)
@@ -114,8 +120,9 @@ def build(h):
                           aka=[f"festival safety for {g['role'].lower()}", f"{g['role'].lower()} at festivals"],
                           lede=g["intro"], movement=mv, html=body,
                           seo_title=S.fit_title(f"Festival Safety Guide for {role_tc}", "The Festie Bible"),
-                          desc=S.clip(f"A free festival safety guide for {g['role'].lower()}: {g['intro']} "
-                                      f"{len(g['scenarios'])} scenarios with the tells and what to say.", 158)))
+                          desc=S.describe([g["intro"]],      # whole sentences only (pass B, 13 Dec)
+                                          tail=[f"{len(g['scenarios'])} scenarios with the tells and what to say.",
+                                                f"A free festival safety guide for {low(g['role'])}.", "Free to read online."])))
         for i, s in enumerate(g["scenarios"]):
             hk = hook_title(s["hook"])
             tells = "".join(f"<li>{S.esc(t)}</li>" for t in s["tells"])
@@ -144,8 +151,9 @@ def build(h):
                               eyebrow=f"{g['acronym']} · {S.title_case(s['section'])} · {i + 1} of {len(g['scenarios'])}",
                               lede=s["archetype"], movement=mv, html=body,
                               seo_title=S.fit_title(seo, "Festie Bible"),
-                              desc=S.clip(f"{s['archetype']} ({clinical or s['section'].title()}), for {g['role'].lower()} "
-                                          f"at festivals: {S.first_sentences(s['who'], 100)}", 158)))
+                              desc=S.describe([f"{s['archetype']} ({clinical or s['section'].title()}), for {low(g['role'])} "
+                                               "at festivals.", s.get("who") or ""],      # whole sentences only (pass B, 13 Dec)
+                                              tail=["From The Festie Bible, free to read online.", "Free to read online."])))
     seen = {}
     for c in order:                              # the same hook in two guides: say whose guide it is
         seen.setdefault(c["seo_title"], []).append(c)

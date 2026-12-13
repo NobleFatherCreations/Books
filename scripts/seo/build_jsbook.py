@@ -121,7 +121,8 @@ def book_meta(slug, h):
     desc = re.sub(r"\s*Free, offline,.*$", "", desc).strip()
     b.update(slug=slug, version=b.get("version", "v4"), fonts=b.get("fonts", ["BookDisplay", "BookSerif"]),
              description=f"{desc} Free to read, by {S.AUTHOR}.",
-             index_desc=S.clip(f"{b['title']}: {b['sub']}. {desc} Free to read online, chapter by chapter.", 158),
+             index_desc=S.describe([f"{b['title']}: {b['sub']}.", desc],
+                                   tail=["Free to read online, chapter by chapter.", "Free to read online."]),
              notice_short=("Information and lived-pattern guidance, not legal, medical or therapeutic advice. "
                            "If you are in danger, contact local emergency services."),
              notice_href=f"/{slug}#/limits", unit="chapters",
@@ -269,7 +270,9 @@ def chapters(slug, data):
         body += block
         chs.append({"n": n, "slug": slugs[n], "title": title, "eyebrow": f"Chapter {n}", "movement": mv_of.get(n),
                     "lede": c.get("d"), "blurb": c.get("d"), "html": body, "heads": heads,
-                    "desc": S.clip(f"{c.get('d', '')} " + S.first_sentences(body, 200), 158),
+                    "desc": S.describe([c.get("d", "")], body,     # whole sentences only (pass B, 13 Dec)
+                                       tail=[f"Chapter {n} of {BOOKS[slug]['title']} by {S.AUTHOR}, free to read online.",
+                                             "Free to read online."]),
                     "seo_title": f"{title} · {BOOKS[slug]['title']}"})
     return chs
 

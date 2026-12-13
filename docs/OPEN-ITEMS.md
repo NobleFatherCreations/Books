@@ -269,7 +269,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] "Shaela" — confirm no real child is identifiable [YOU]. The author note says the book was written for his daughter.
 - [ ] No scene where a child confronts an adult [YOU/read-through]. Body-safety terms: the book has none (it covers social manipulation, not body safety); whether to add any is [YOU].
 - [x] Sources list: 8 Dec "Where these ideas come from" card added to Resources (10 entries). Corrections email added to the back page.
-- [ ] Copyright page still says "All rights reserved" next to the CC licence line: wording depends on the licence decision [YOU].
+- [x] Copyright page still says "All rights reserved" next to the CC licence line: wording depends on the licence decision [YOU]. (reworded in pass A; none left in the book, checked 13 Dec, pass B)
 
 ### The Festie Bible
 - Live check 8 Dec: DRIFT 293/293; Netlify 2026-11-09 `6af11b8a64`; cover = live = 2026-11-08 33a7b5fb5 "Free wins: IndexNow key file + post-deploy ping script; every chapter/" — 2 later commit(s) on HEAD changed it
@@ -380,23 +380,30 @@ His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8
 - [ ] Feedback box: owner wants one built; way to build it on a static site is his pick (asked 13 Dec).
 - [ ] About page: add an open, honest section on how Claude was used for safety, accuracy and pattern mapping, in his words; draft sent 13 Dec for his yes.
 - [ ] Fresh share images for every book (needs a browser session).
-- [ ] A short "related books" line at the end of each book.
+- [x] A short "related books" line at the end of each book. (done 13 Dec, pass B)
 - [x] Discreet mode: tab title changes to "Reading" while it is on. (already true in every book with discreet mode; 13 Dec, pass A)
 - Fractal² Universal rebuild and the July redesigns review: wait until the books are live.
 - [ ] Noble Codex source: put it in Books under other/, linked from nowhere (just for him). It lives only in the session that built it; that session has to push it.
 - Portals: not a shop yet; skip.
-- [ ] Full SEO on everything, including The Root and the NFC guide (no SEO tags yet).
+- [x] Full SEO on everything, including The Root and the NFC guide (no SEO tags yet). (done 13 Dec, pass B: Root and NFC guide tagged, cut descriptions fixed everywhere but The Long After, which waits for its own pass)
 - Answered 13 Dec: the big book still unfinished is Fractal² (691 pages; only Entertainment and Corporate finished; neither on the domain).
 
 ## Found in fix pass A (13 Dec 2026; details in docs/FIX-PASS-A-2026-12-13.md)
 - [ ] Festie Codex: Bunk Police is bfrp.com in the resource lists but bunkpolice.com on the Real Ones card; confirm which is current.
-- [ ] Festie Codex: `<meta name="copyright">` still says "All rights reserved" while the book is CC BY-NC-ND 4.0.
+- [x] Festie Codex: `<meta name="copyright">` still says "All rights reserved" while the book is CC BY-NC-ND 4.0. (done 13 Dec, pass B)
 - [ ] The Long After: its drawer still says "Twelve guides for the festival world" (kept byte-identical this pass); picks up "Twenty-one" at its next real pass.
 - [ ] The Fractal: contents page groups the 26 sectors under "The thirty sectors" (label in scripts/seo/build_fractal.py).
 - [ ] The Fractal: verify_seo fails on library/fractal/sectors/ent/ (Fractal² Entertainment files: sitemap and notice line), not on the book's own pages.
 - [ ] Festie Bible: festie-check reports page v11 vs data v10 and 11 vs 10 changelog entries (already so at HEAD); bring content/festie-bible-data.json up to v11.1.
 - [ ] Pattern Decoder: the 55 "also called" names are listed in the pass A doc for the owner's source check (not changed).
 - [ ] Share images: og.png not regenerated for any book this pass (no browser here).
+
+
+## Found in fix pass B (13 Dec 2026; details in docs/FIX-PASS-B-2026-12-13.md)
+- [ ] The Long After: 96 meta descriptions still end in "…", and `what-this-book-is-not.html` has no h1. Both wait for its own pass (kept byte-identical; give its skin `WHOLE_DESC = True` and a `RELATED_LINE` then).
+- [ ] The Root's share image is the 480x715 portrait cover (`/media/v18/shadowroot-480.webp`, card "summary"); a 1200x630 card belongs to the fresh share images item.
+- [ ] NFC guide is not in `sites.json`; its canonical `/nfc` comes from `hub/sitemap.xml`. Add an entry if sites.json should list it.
+- [ ] Generator-built chapter pages (Repair, Fracture, Fractal, Feminine, Children, Codex, Festie Bible) still carry a "Keep reading in the library" list on every page, besides the new one-line ending. Owner's call whether to keep both.
 
 ## Your decisions waiting (from the handoff)
 - [ ] [YOU] Facebook link (Instagram/Threads/TikTok are live on the homepage)

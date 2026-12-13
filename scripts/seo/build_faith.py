@@ -52,7 +52,8 @@ NOTICE_INDEX = f"""<section id="notice" data-seo-block style="max-width:44rem;ma
 <p style="margin:0 0 12px">Privacy facts: no ads, no cookies, no accounts, nothing you read is stored. The only thing counted is an anonymous page visit (Cloudflare Web Analytics).</p>
 <p style="margin:0 0 12px">Where the names come from: the thirty techniques draw on named research, and each technique's entry on a tradition page says where its name comes from. "Coercive control" is Evan Stark's term (<i>Coercive Control</i>, 2007).</p>
 <p style="margin:0 0 12px">Other named ideas in these pages: cognitive dissonance, Leon Festinger (1957); peak experience, Abraham Maslow (1964); burnout, Herbert Freudenberger (1974); emotional labor, Arlie Hochschild (1983); the shadow, as in shadow work, Carl Jung; ego death, Timothy Leary, Ralph Metzner and Richard Alpert, <i>The Psychedelic Experience</i> (1964); brainwashing, the journalist Edward Hunter (1950).</p>
-<p style="margin:0">{S.LICENSE_LINE}</p>
+<p style="margin:0 0 12px">{S.LICENSE_LINE}</p>
+<p class="related" style="margin:0">Two other books of mine go with this one: <a href="https://noblefathercreations.com/fractal" style="color:#C9A35B">The Fractal</a>, for the same pattern of control in every kind of institution, and <a href="https://noblefathercreations.com/scale" style="color:#C9A35B">The Weighing</a>, for checking a single relationship against the same standard.</p>
 </section>"""
 PAGE_FOOT = (f'<aside data-seo-block style="max-width:44rem;margin:48px auto 120px;padding:24px 16px 0;border-top:1px solid #2E2624;'
              f'color:#BCB1A0;font:400 .9375rem/1.6 \'Newsreader\',Georgia,serif"><p style="margin:0 0 8px">By Shae Stovell · Updated '
@@ -100,6 +101,13 @@ AS_H4_CSS = ('<style id="as-h4-css">h3.as-h4,.box.card h3.as-h4,.box.case h3.as-
              'letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:32px 0 8px;text-wrap:wrap}'
              '.box.hardq h3.as-h4{margin:24px 0 8px}.box.hardq h3.as-h4.ex{color:var(--ink2)}'
              '.contacts .contact h3.as-h4{font:400 24px/1.2 var(--display);text-transform:none;letter-spacing:0;color:#F6EFE4;margin:0}</style>')
+
+
+def rail_label(h):
+    """Pass B, 13 Dec: the side rail's "On this page" label came before the page's h1 as an h2, so the outline started
+    at h2. It becomes a plain label inside the rail's own landmark (aria-label "Sections on this page"), same look. Idempotent."""
+    h = re.sub(r'<h2(?: id="on-this-page")?>On this page</h2>', '<p class="rail-h">On this page</p>', h)
+    return h.replace(".rail h2{font:600 12px/1 var(--serif)", ".rail h2,.rail .rail-h{font:600 12px/1 var(--serif)", 1)
 
 
 def promote_h4(h):
@@ -230,8 +238,9 @@ def main():
         h = TAG.sub("", S.read(c["file"]))
         url = f"{burl}/{c['slug']}"
         title = S.fit_title(f"{c['title']}: How Institutional Power Works", BOOK["title"])
-        desc = S.clip(f"How institutional power works in {c['title']}: size, leadership, money, disclosure and what leaving "
-                      f"costs, held to one standard with every claim sourced. Free.", 158)
+        desc = S.describe([f"How institutional power works in {c['title']}: size, leadership, money, disclosure and what "
+                           "leaving costs."],     # whole sentences only (pass B, 13 Dec)
+                          tail=["The same standard for every tradition, with sources named.", "Free to read online."])
         crumbs = [("Noble Father Creations", S.DOMAIN + "/"), (BOOK["title"], burl), (c["title"], url)]
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "WebPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en",
@@ -245,7 +254,7 @@ def main():
             dict(S.crumbs_ld(crumbs), **{"@id": url + "#crumbs"}), S.book_node(BOOK), S.PERSON, S.ORG]}
         h = set_title_desc(h, title, desc)
         h = h.replace("</head>", head_block(title, desc, url, ld, "article") + "</head>", 1)
-        h = heading_ids(promote_h4(h))
+        h = heading_ids(promote_h4(rail_label(h)))
         h = split_long(credits(h))
         if aka:
             h = re.sub(r"(<h1[^>]*>.*?</h1>)", lambda m: m.group(1) + '<p data-seo-block style="margin:8px 0 16px;font-size:.875rem;'

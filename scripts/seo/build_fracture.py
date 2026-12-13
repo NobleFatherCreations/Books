@@ -83,8 +83,8 @@ def episodes(h):
         elif c["eyebrow"] in ("Episode 9", "Episode 10"):
             c["sources_html"] = ('<p>The book itself notes that sources are not yet attached to this episode. '
                                  '<a href="/fracture#sources">See the full source list for the series</a>.</p>')
-        c["desc"] = S.clip(f"{c['eyebrow']} of The Fracture, free to read: {c['tagline']} "
-                           + S.first_sentences(c["html"], 200), 158)
+        c["desc"] = S.describe([c["tagline"]], c["html"],      # whole sentences only (pass B, 13 Dec)
+                               tail=[f"{c['eyebrow']} of The Fracture, free to read online.", "Free to read online."])
         c["seo_title"] = f"{S.plain(c['title'])} · The Fracture"
         del c["sec"], c["prose"], c["src"]
     return chs

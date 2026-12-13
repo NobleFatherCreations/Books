@@ -381,6 +381,12 @@ def kit_cards(h):
 SAFE_SVG = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 1.5 15 14H1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6v3.6M8 11.6v.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>'
 
 
+# pass B, 13 Dec: one line on the last page naming two sibling books, plain links
+RELATED = ('<aside class="end related" aria-label="Other books by the author"><p>If this book helped, two others of mine go with it: '
+           '<a href="https://noblefathercreations.com/longafter">The Long After</a>, for what comes after you leave, and '
+           '<a href="https://noblefathercreations.com/repair">The Repair</a>, for anyone who has seen their own behaviour here and wants to change it.</p></aside>')
+
+
 def about_author(heading=True):
     """The short 'Who made this' text from content/about.md (owner 2026-11-30: About the author in the book, same as The Long After; text only, no photo, for shared screens)."""
     txt = (ROOT / "content/about.md").read_text()
@@ -557,7 +563,9 @@ def page(slug, ch, pos):
     nxt = ('<nav class="next" aria-labelledby="nx-h"><h2 id="nx-h">Next, if this is you</h2><ul>'
            + "".join((stub_tile(slug, k, t) if CORE else f'<li><a href="{BASE}/{t}"><small>{k}</small>{html.escape(CH[t]["title"])}</a></li>') for k, t in links)
            + "</ul></nav>")
-    desc = m.get("desc") or CH.get(c["slug"], {}).get("desc") or whole_sentences(m["short"], 158)
+    desc = (m.get("desc") or CH.get(c["slug"], {}).get("desc")      # whole sentences only, never cut (pass B, 13 Dec)
+            or S.describe([plain(md(m["short"]))], body_html,
+                          tail=["From The Weighing by Shae Stovell, free to read online.", "Free to read online."]))
     title = m["seo"]
     node = {"@type": "Chapter", "@id": url + "#chapter", "name": c["title"], "position": pos, "url": url,
             "isPartOf": {"@id": URL + "#book"}, "author": {"@id": S.PERSON["@id"]}, "inLanguage": "en",
@@ -586,7 +594,7 @@ def page(slug, ch, pos):
     end = (f'<aside class="end" aria-label="Who made this"><p>{html.escape(MANIFEST["who_made_this"])} '
            f'<a href="{MANIFEST["about_url"]}">Who made this \u2192</a></p>'
            '<p class="share" data-js>Know someone this would help? <button type="button" data-share>Share this page</button></p></aside>'
-           + (about_author() if slug == ORDER[-1] else "")
+           + (about_author() + RELATED if slug == ORDER[-1] else "")
            if slug not in CRISIS else "")
     if CORE:
         return core_chapter(dict(slug=slug, c=c, m=m, body_html=body_html, src_html=src_html, nxt=nxt, end=end, mins=mins, h2s=h2s,

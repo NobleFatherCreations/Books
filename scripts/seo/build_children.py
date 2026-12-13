@@ -104,12 +104,12 @@ def build(h):
             plain_sub = re.sub(r"^A Guide to (the )?", lambda m: "The " if m.group(1) else "", c["lede"]).strip()
             cand = f"{c['title']}: {plain_sub}"
             c["seo_title"] = cand if len(cand) <= 65 else c["title"]
-            c["desc"] = S.clip(f"{c['eyebrow']} of Playground Protectors, a free book for kids: {c['lede']}. "
-                               + S.first_sentences(body, 120), 158)
+            c["desc"] = S.describe([f"{c['eyebrow']} of Playground Protectors: {c['lede']}."], body,   # pass B, 13 Dec
+                                   tail=["A free book for kids and grown-ups.", "Free to read online."])
         else:
             c["seo_title"] = c["title"]
-            c["desc"] = S.clip(f"{c['title']}, from Playground Protectors, a free book for kids and grown-ups: "
-                               + (c["lede"] or S.first_sentences(body, 120)), 158)
+            c["desc"] = S.describe([c["lede"]], body,       # whole sentences only (pass B, 13 Dec)
+                                   tail=["From Playground Protectors, a free book for kids and grown-ups.", "Free to read online."])
         del c["raw"]
     return order
 

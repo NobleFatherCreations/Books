@@ -199,11 +199,15 @@ def build(h):
                           "institutional and societal scale.")
             cand = f"Manipulation in {c['src']['short']}: 30 Techniques"
             c["seo_title"] = S.fit_title(cand if len(cand) <= 65 else f"Manipulation in {c['src']['short']}", "The Fractal")
-            c["desc"] = S.clip(f"How love bombing, gaslighting and 28 more manipulation techniques run through "
-                               f"{c['src']['short'].lower()}, in a person, an institution and a society. Free, from The Fractal.", 158)
+            sl = c["src"]["short"].lower()       # whole sentences only (pass B, 13 Dec)
+            lead = (S.describe([f"How love bombing, gaslighting and 28 more manipulation techniques run through {sl}, "
+                                "in a person, an institution and a society."])
+                    or f"How 30 manipulation techniques run through {sl}, in a person, an institution and a society.")
+            c["desc"] = S.describe([lead], tail=["Free, from The Fractal."])
         else:
             c["seo_title"] = c["title"]
-            c["desc"] = S.clip(f"{c['title']}, from The Fractal (free): {c['lede'] or S.first_sentences(body, 120)}", 158)
+            c["desc"] = S.describe([c["lede"]], body, tail=[f"{S.plain(c['title'])}, from The Fractal, free to read online.",
+                                                            "From The Fractal, free to read online."])
         del c["src"]
     return order
 
