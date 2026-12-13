@@ -167,10 +167,11 @@
   {
    "id": "back",
    "title": "Back of the book",
-   "blurb": "What this book might have wrong, and the terms it uses and who coined them.",
+   "blurb": "What this book might have wrong, the terms it uses and who coined them, and a page for professionals.",
    "chapters": [
     "what-this-book-might-have-wrong",
-    "terms-and-who-coined-them"
+    "terms-and-who-coined-them",
+    "for-professionals"
    ]
   }
  ],
@@ -1567,6 +1568,22 @@
     "sunk-cost-exploitation",
     "trauma-bonding"
    ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "for-professionals",
+   "part": "back",
+   "n": 76,
+   "title": "For professionals",
+   "minutes": 3,
+   "keyword": "elder financial exploitation guide for professionals",
+   "keywords2": [
+    "elder abuse resource for APS workers",
+    "elder fraud handout for clinics",
+    "how to cite The Slow Take"
+   ],
+   "decoder": [],
    "heavy": false,
    "new": true
   }

@@ -305,7 +305,7 @@ It has twelve parts, plus a start and a back:
 - **Parts VII to X, what to do.** [The hard conversations](ch:talking-to-your-parent-without-taking-their-dignity), [protecting the money](ch:following-it), [who to call](ch:where-to-check), and [when someone else decides](ch:capacity-assessments).
 - **Part XI, the ledger.** [Am I the one benefiting?](ch:am-i-the-one-benefiting), a fair look at your own role.
 - **Part XII, you, and after.** [Looking after yourself](ch:looking-after-yourself-in-this) and what a good arrangement looks like.
-- **Back of the book.** [What this book might have wrong](ch:what-this-book-might-have-wrong), and the terms it uses with who coined them.
+- **Back of the book.** [What this book might have wrong](ch:what-this-book-might-have-wrong), the terms it uses with who coined them, and a page [for professionals](ch:for-professionals) who work with older adults and their families.
 
 ## What's in each chapter?
 
@@ -359,6 +359,10 @@ It can also be wrong, and it can be misused. A frightened family could use it to
 Stovell, S. (2026). *The Slow Take: Elder financial exploitation, for the adult child*. Noble Father Creations. noblefathercreations.com/slowtake
 
 To cite one chapter, put its title first and add its own address, which you'll find in the address bar.
+
+## How was this book written?
+
+This book was written by me with help from AI. How that worked, and what I checked: [noblefathercreations.com/about](/about). Formal reviews have been submitted and are pending.
 
 ## Is it safe to read this on a shared computer?
 

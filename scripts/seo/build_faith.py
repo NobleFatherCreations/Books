@@ -47,8 +47,9 @@ BOOK = {
 NOTICE_INDEX = f"""<section id="notice" data-seo-block style="max-width:44rem;margin:48px auto;padding:24px;border:1px solid #2E2624;border-radius:12px;color:#BCB1A0;font:400 1rem/1.6 'Newsreader',Georgia,serif">
 <h2 id="h-notice" style="font:600 1.25rem/1.3 'Codex Display',Georgia,serif;color:#ECE4D6;margin:0 0 12px">About this record</h2>
 <p style="margin:0 0 12px">The Sacred Divide describes how institutions are organized and what they teach and practise, using cited sources on every page. It is about institutions, not the faith or worth of the people in them, and it is not legal, medical or religious advice. If you are in danger, contact emergency services; each page lists help lines.</p>
-<p style="margin:0 0 12px">The evidence grades on each page are my own judgment as of December 2026, made from the sources listed there. They are not court findings or researchers' verdicts, and a source for each grade is still being added.</p>
+<p style="margin:0 0 12px">The evidence grades on each page are my own judgment as of December 2026, made from the sources listed there. They are not court findings or researchers' verdicts, and a source for each grade is still being added. These grades haven't been reviewed yet, and the institutions haven't been asked to reply.</p>
 <p style="margin:0 0 12px">Every page lists its sources and its own corrections. If you find an error, write to <a href="mailto:{CONTACT}" style="color:#C9A35B">{CONTACT}</a> and it will be reviewed and corrected.</p>
+<p style="margin:0 0 12px">{S.AI_LINE_BOOK.replace('<a href="/about">', '<a href="/about" style="color:#C9A35B">')} {S.REVIEW_LINE}</p>
 <p style="margin:0 0 12px">Privacy facts: no ads, no cookies, no accounts, nothing you read is stored. The only thing counted is an anonymous page visit (Cloudflare Web Analytics).</p>
 <p style="margin:0 0 12px">Where the names come from: the thirty techniques draw on named research, and each technique's entry on a tradition page says where its name comes from. "Coercive control" is Evan Stark's term (<i>Coercive Control</i>, 2007).</p>
 <p style="margin:0 0 12px">Other named ideas in these pages: cognitive dissonance, Leon Festinger (1957); peak experience, Abraham Maslow (1964); burnout, Herbert Freudenberger (1974); emotional labor, Arlie Hochschild (1983); the shadow, as in shadow work, Carl Jung; ego death, Timothy Leary, Ralph Metzner and Richard Alpert, <i>The Psychedelic Experience</i> (1964); brainwashing, the journalist Edward Hunter (1950).</p>
@@ -95,7 +96,8 @@ STARK = ('<p data-seo-block style="' + NB_STYLE + '">"Coercive control" is Evan 
 # Owner, round 2 (13 Dec): say plainly that the grades are the author's judgment, dated; sourcing each grade comes later.
 GRADES = ('<p data-seo-block style="' + NB_STYLE + '">Every grade on these pages is my own judgment as of December 2026, '
           'made from the sources listed on the page. A grade is not a court finding or a researcher\'s verdict, and a source '
-          'for each grade is still being added.</p>')
+          'for each grade is still being added. These grades haven\'t been reviewed yet, and the institutions haven\'t been '
+          'asked to reply.</p>')   # owner, round 4 (13 Dec 2026)
 # Audit 13 Dec: h4 straight under an h2 (no h3 between) is promoted to h3 and keeps its h4 look through these rules.
 AS_H4_CSS = ('<style id="as-h4-css">h3.as-h4,.box.card h3.as-h4,.box.case h3.as-h4{font:600 14px/1.4 var(--serif);'
              'letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:32px 0 8px;text-wrap:wrap}'

@@ -274,6 +274,7 @@ main{max-width:40rem;margin:0 auto;padding:48px 16px 96px}
 h1,h2,h3{font-family:'Gloock',Georgia,serif;font-weight:400;color:var(--paper);text-wrap:balance}
 h1{font-size:clamp(36px,2.8vw + 20px,60px);line-height:1.05;letter-spacing:-.015em;margin:0 0 48px}
 h2{font-size:clamp(26px,1.4vw + 16px,36px);line-height:1.15;margin:64px 0 24px}
+h3{font-size:clamp(21px,.7vw + 17px,26px);line-height:1.2;margin:48px 0 16px}
 p{margin:0 0 1.15em;text-wrap:pretty}ul{margin:0 0 1.15em;padding-left:1.2em}li{margin:0 0 .5em}li::marker{color:var(--brass)}
 strong,em{color:var(--paper)}strong{font-weight:650}
 .ab-rule{border:0;height:1px;margin:48px auto;width:96px;background:linear-gradient(90deg,transparent,var(--brass),transparent);opacity:.7}
@@ -281,17 +282,17 @@ strong,em{color:var(--paper)}strong{font-weight:650}
 .social{list-style:none;margin:48px 0 0;padding:32px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px}
 .social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;color:var(--paper)}.social span{color:var(--muted);font-size:15px}
 .contact{margin:24px 0 0;color:var(--muted);font-size:17px}
-footer{max-width:40rem;margin:0 auto;padding:24px 16px 96px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}footer a{color:var(--muted)}"""
+footer{max-width:40rem;margin:0 auto;padding:24px 16px 96px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}footer a{color:var(--muted)}footer .help{font-size:14px}"""
 
 
 def about():
     """/about: the owner's bio in full (content/about.md), with ProfilePage + Person schema. The homepage carries the same text."""
     import about_content as AB
     from PIL import Image
-    title_h1, body = AB.blocks()
+    title_h1, body = AB.blocks(about_page=True)
     media = HUB / "media/v18"
     wm = Image.open(media / "wordmark.webp")                      # written by build_home.py
-    body = body.replace("{WORDMARK}", AB.WORDMARK.format(w=wm.width, h=wm.height)).replace("<h3>", "<h2>").replace("</h3>", "</h2>")   # h1 here, so sections are h2
+    body = body.replace("{WORDMARK}", AB.WORDMARK.format(w=wm.width, h=wm.height)).replace("<h3>", "<h2>").replace("</h3>", "</h2>").replace("<h4>", "<h3>").replace("</h4>", "</h3>")   # h1 here, so sections are h2 and subheadings h3
     hero = Image.open(S.ROOT / "design/brand/noble-father-header.png").convert("RGB")
     hero.thumbnail((1600, 1600), Image.LANCZOS); hero.save(media / "brand-header-1600.webp", "WEBP", quality=82, method=6)
     url = f"{S.DOMAIN}/about"
@@ -327,7 +328,7 @@ def about():
             f'<p class="contact">Corrections and contact: <a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a>, or the <a href="/#feedback">feedback box</a> on the homepage.</p>\n</main>\n'
             f'<footer><p>Last updated <time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time>.</p>'
             f'<p>To cite this page: Stovell, S. (2026). <cite>Who made this</cite>. Noble Father Creations. {url}</p>'
-            f'<p>{S.LICENSE_LINE}</p><p><a href="/">All the free books</a> · <a href="/playbook">The Pattern Decoder</a> · <a href="/topics">Topics A to Z</a></p></footer>\n'
+            f'<p>{S.LICENSE_LINE}</p><p class="help">{S.HELP_LINE}</p><p><a href="/">All the free books</a> · <a href="/playbook">The Pattern Decoder</a> · <a href="/topics">Topics A to Z</a></p></footer>\n'
             + menu[1] + "\n" + menu[2] + '\n</body>\n</html>\n')
     S.write(HUB / "about.html", page)
 

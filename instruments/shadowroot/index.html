@@ -696,6 +696,7 @@ textarea,input[type=text]{transition:border-color .18s var(--nf-ease),box-shadow
 <footer class="rt-foot">
   <p>By <a href="/about" rel="author">Shae Stovell</a> &middot; Noble Father Creations</p>
   <p>The Root is a practice for reflection and support. It is not therapy or medical advice, and it does not replace help from a qualified professional.</p>
+  <p>This practice was written by me with help from AI. How that worked, and what I checked: <a href="/about">noblefathercreations.com/about</a>. Formal reviews have been submitted and are pending.</p>
   <p>&copy; 2026 Shae Stovell &middot; Free forever. Share it freely with credit, under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a> (no selling, no edited copies).</p>
 </footer>
 
@@ -838,6 +839,7 @@ const THEMES=[
   acts:["Name one small thing you felt today, specifically, out loud","Let yourself react to something today instead of managing the reaction","Notice the moment you go flat, and get curious instead of pushing through it"]},
  {k:"anger",words:/\banger\b|\bangry\b|\brage\b|resent|furious|can'?t (get|be) angry|not allowed to be (mad|angry)/i,
   ref:"the belief that your anger is more dangerous than whatever caused it",
+  pre:"If this brings up more than you can hold, stop here. You can come back any time.",
   cost:"This one costs the information anger carries. It's often the first honest signal that a boundary's been crossed — swallowing it doesn't stop the crossing, just the noticing.",
   deep:["Who taught you your anger was too much, or too dangerous, or not allowed?",
         "What is the anger actually protecting? What would happen if it got to speak first, just once?"],
@@ -968,6 +970,7 @@ function shell(eyebrow,question,bodyHtml,opts){
   var st=window.__rtStep||"";
   stage.innerHTML=`<div class="card rt-card" data-step="${st}">
     <p class="eyebrow rt-depth"><span class="rt-depth-mark" aria-hidden="true"></span>${esc(eyebrow)}</p>
+    ${opts.pre?`<p class="subtext rt-sub rt-pre">${esc(opts.pre)}</p>`:""}
     <h2 class="question rt-question">${question}</h2>
     ${opts.subtext?`<p class="subtext rt-sub">${opts.subtext}</p>`:""}
     ${bodyHtml}
@@ -1126,7 +1129,7 @@ function render(id,isBack){
     const key=id==="deep1"?"deep1":"deep2";
     shell(id==="deep1"?"Section 4 · Going deeper":"Still going deeper",th.deep[n],
       `<div class="field"><textarea id="dIn" placeholder="Take your time.">${esc(S[key])}</textarea></div>
-       ${actionsRow(`<button class="backlink" id="bD">← Back</button><button class="btn" id="goD" disabled>Continue</button>`)}`);
+       ${actionsRow(`<button class="backlink" id="bD">← Back</button><button class="btn" id="goD" disabled>Continue</button>`)}`,{pre:n===0?th.pre:""});
     const ta=document.getElementById("dIn"),goD=document.getElementById("goD");
     ta.addEventListener("input",()=>{S[key]=ta.value;goD.disabled=ta.value.trim().length<2});
     document.getElementById("bD").addEventListener("click",back);

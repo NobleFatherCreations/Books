@@ -657,6 +657,8 @@ The book is free to read and share under a Creative Commons licence (CC BY-NC-ND
 - No timelines for recovery, and no prescribed feelings.
 - Legal information as categories with country examples, never as advice.
 - Disputed areas are labelled as disputed. See [What this book might have wrong](ch:what-this-book-might-have-wrong).
+- These books were written by me with help from AI. How that worked, and what I checked: [noblefathercreations.com/about](/about).
+- Formal reviews have been submitted and are pending.
 
 ## How to cite it
 Stovell, S. (2026). *The Long After: What happens once you've left* (2nd ed.). Noble Father Creations. noblefathercreations.com/longafter

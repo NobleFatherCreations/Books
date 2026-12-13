@@ -63,6 +63,7 @@ def chrome_html(hide=()):
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import about_content as AB   # the owner's bio, content/about.md
+from seo_common import HELP_LINE   # owner, round 4 (13 Dec 2026): one small crisis line at the foot of the homepage
 
 MUSIC = json.loads((ROOT / "instruments/music/MANIFEST.json").read_text())
 
@@ -294,7 +295,8 @@ def main():
 <div><h2>{"Tools and music" if show_music else "Tools"}</h2><ul><li><a href="/playbook">The Pattern Decoder</a></li><li><a href="/shadowroot">The Root</a></li>{music_foot}<li><a href="/topics">Topics A to Z</a></li></ul></div>
 <div><h2>Art</h2><ul><li><a href="/portals">The Portals</a></li><li><a href="/nfc/">NFC guide</a></li><li><a href="{E(d["tiktok"])}" target="_blank" rel="noopener">TikTok</a></li><li><a href="#support">Support the work</a></li></ul></div>
 <div><h2>The maker</h2><ul><li><a href="/about">Who made this</a></li><li><a href="{E(AB.INSTAGRAM)}" target="_blank" rel="noopener me">Instagram</a></li><li><a href="{E(AB.THREADS)}" target="_blank" rel="noopener me">Threads</a></li><li><a href="{E(AB.FACEBOOK)}" target="_blank" rel="noopener me">Facebook</a></li><li><a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a></li><li><a href="#feedback">Send a note</a></li></ul></div>
-<p class="legal">Every book is free to share under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>: credit the author, no selling, no changes.</p></div></footer>"""
+<p class="legal">Every book is free to share under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>: credit the author, no selling, no changes.</p>
+<p class="legal help">{HELP_LINE}</p></div></footer>"""
 
     # signature as a light PNG for the footer
     sig = Image.open(ROOT / "tools/brand/signature-shae-stovell.png").convert("L")

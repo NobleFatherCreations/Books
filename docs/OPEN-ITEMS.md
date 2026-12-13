@@ -378,7 +378,7 @@ His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8
 - [ ] Decoder: check the 55 new "also called" names against sources myself; add a Leave button and private search.
 - [ ] Homepage: add Facebook (link from his contact block). TikTok (@noblefathercreatorsource), Instagram and Threads are already there.
 - [ ] Feedback box: owner wants one built; way to build it on a static site is his pick (asked 13 Dec).
-- [ ] About page: add an open, honest section on how Claude was used for safety, accuracy and pattern mapping, in his words; draft sent 13 Dec for his yes.
+- [x] About page: add an open, honest section on how Claude was used for safety, accuracy and pattern mapping, in his words; draft sent 13 Dec for his yes. (done 13 Dec, pass C: his section added to /about)
 - [ ] Fresh share images for every book (needs a browser session).
 - [x] A short "related books" line at the end of each book. (done 13 Dec, pass B)
 - [x] Discreet mode: tab title changes to "Reading" while it is on. (already true in every book with discreet mode; 13 Dec, pass A)
@@ -404,6 +404,30 @@ His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8
 - [ ] The Root's share image is the 480x715 portrait cover (`/media/v18/shadowroot-480.webp`, card "summary"); a 1200x630 card belongs to the fresh share images item.
 - [ ] NFC guide is not in `sites.json`; its canonical `/nfc` comes from `hub/sitemap.xml`. Add an entry if sites.json should list it.
 - [ ] Generator-built chapter pages (Repair, Fracture, Fractal, Feminine, Children, Codex, Festie Bible) still carry a "Keep reading in the library" list on every page, besides the new one-line ending. Owner's call whether to keep both.
+
+## Owner's answers, round 4 (13 Dec 2026, Shae in the main chat; details in docs/FIX-PASS-C-2026-12-13.md)
+His answer, verbatim: "1 add it to divine fem and repair 2 add a line that links to about page 3 say formal reviews submitted and pending 4 no need to soften 5 the site does have video links in the fractal but go ahead and reword 6 a but keep it at bottom of page or somewhere easy to spot but doesn't take up much room and only on some books where applicable not kids page and religion or fractal fracture 7 just me currently 8 a 9b 10a 11a 12a 13a 14a 15 book was written and hasn't been graded yet 16 a"
+- [x] 1. Leave button (Escape twice too, no history entry) on all 48 Feminine pages and its reading app, and on all 48 Repair chapter pages and contents. (done 13 Dec, pass C)
+- [x] 2 and 3. "Written by me with help from AI" line linking to /about, plus "Formal reviews have been submitted and are pending.", in every book: Weighing, Long After (For professionals), Feminine, Repair, Fracture, Fractal, Sacred Divide, Playground, Codex, Festie Bible, Pattern Decoder, the four v5 remakes, The Root and the NFC guide. (done 13 Dec, pass C)
+- [x] 4. Homepage overclaims and the Sacred Divide "every claim sourced" wording kept as they are. (answered)
+- [x] 5. Tip-jar line reworded on the homepage and /about; it now links to the tip jar. "and the videos" kept. (done 13 Dec, pass C)
+- [x] 6. Small crisis line (911, 988, NDVH, outside the US) at the foot of the homepage and /about, and in The Weighing, Repair, Feminine, Pattern Decoder and the four v5 remakes. Not on Playground, Sacred Divide, Fractal, Fracture, festival books, The Root or the NFC guide. (done 13 Dec, pass C)
+- [x] 7. About says "just me, Shae Stovell, for now". (done 13 Dec, pass C, in his section)
+- [x] 8. Festival credentials: no change. (answered)
+- [x] 9. Playground: no change. (answered)
+- [x] 10. Feminine: a care warning before "My phone and passwords are private" and the two other places the line appears. (done 13 Dec, pass C)
+- [x] 11. The Weighing (where the strings live): 911, 988 and NDVH inline after "Stop weighing and get safe"; "Everyone told me that's crazy" is now "Everyone told me that was impossible". The Long After only got item 2's line. (done 13 Dec, pass C)
+- [x] 12. Fractal: the DSM paragraph and the "I am bipolar" passage open with "In my view,"; "episode/series" wording is now chapter/book. (done 13 Dec, pass C)
+- [x] 13. Slow Take v5: a new For professionals page (APS, bank fraud teams, elder law attorneys, geriatric clinicians), linked from How to use this book. (done 13 Dec, pass C)
+- [x] 14. The Root: "If this brings up more than you can hold, stop here. You can come back any time." before the anger question. (done 13 Dec, pass C)
+- [x] 15. Sacred Divide: "These grades haven't been reviewed yet, and the institutions haven't been asked to reply." next to the author's-judgment line. (done 13 Dec, pass C)
+- [x] 16. "Wook", the drawer taglines and the homepage title kept. (answered)
+- [x] 17. About page: his "How these books were made" section added after his text, before the footer. (done 13 Dec, pass C)
+- [ ] None of pass C is live yet: Weighing, Repair, Feminine, Fracture, Fractal, Sacred Divide, Playground, Codex, Festie Bible, Decoder, The Root, NFC guide, homepage and /about all need a deploy (with his go-ahead).
+- [ ] The old live v4 copies of Loop, Silence, At Will and Slow Take (library/<slug>/) did not get the AI line or help line; the v5 remakes that replace them did.
+- [ ] Slow Take v5 share image still says "75 chapters" (now 76); redraw with a browser.
+- [ ] Sacred Divide: the PDF step of its buildCommand needs the Python `markdown` module, which this environment lacks; only build_faith.py was run. Rebuild the PDF where it is installed.
+- [ ] Leave button still missing on Codex, Festie Bible, Fracture, Fractal, The Root, NFC guide (his answer named only Feminine and Repair).
 
 ## Your decisions waiting (from the handoff)
 - [ ] [YOU] Facebook link (Instagram/Threads/TikTok are live on the homepage)

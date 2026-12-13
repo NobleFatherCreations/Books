@@ -395,6 +395,7 @@ def about_author(heading=True):
     body = "".join(f"<p>{inline(p)}</p>" for p in paras)
     h = '<h2 id="about-the-author">About the author</h2>' if heading else ""
     return (f'<div class="aboutauthor">{h}{body}'
+            f'<p>{S.AI_LINE_BOOK} {S.REVIEW_LINE}</p>'   # owner, round 4 (13 Dec 2026)
             f'<p><a href="{MANIFEST["about_url"]}">Read why, and who made this \u2192</a></p></div>')
 
 
@@ -725,7 +726,7 @@ def index_html():
             'weighing the evidence, checking your own read, and trusting again.</p><p class="cta"><a href="#sit-h">Start here</a><a class="alt" href="#s-h">Search the book</a></p></div>' +
             (dial_html(cover=True) if SKIN == 'd' else f'<img src="{BASE}/cover.webp" srcset="{BASE}/cover-360.webp 360w, {BASE}/cover.webp 720w" sizes="(max-width:600px) 40vw, 170px" width="720" height="1073" alt="The Weighing by Shae Stovell, book cover" fetchpriority="high">') +
             '</div></div>\n<main id="text">'
-            f'<p class="safe">In danger right now? Stop weighing and get safe. <a href="{BASE}/when-weighing-stops">When weighing stops</a>. '
+            f'<p class="safe">In danger right now? Stop weighing and get safe. Call <a href="tel:911">911</a>, call or text <a href="tel:988">988</a> for the 988 Suicide &amp; Crisis Lifeline, or call the National Domestic Violence Hotline at <a href="tel:18007997233">1-800-799-7233</a> (or text START to 88788). <a href="{BASE}/when-weighing-stops">When weighing stops</a>. '
             'The <b>Leave</b> button at the top clears this page instantly.</p>'
             + (dial_html() if SKIN == 'd' else '') + situations_html() + tools_strip() +
             (f'<section class="sec" aria-labelledby="w-h"><h2 id="w-h">Before you start</h2><ul class="where">{start}</ul></section>' if start else "") +
@@ -868,7 +869,7 @@ STRINGS = {
     "colo_none": "none", "colo_hosts_v": "none, except an anonymous visit counter (no cookies, nothing about you)",
     "colo_built": "Generated at build", "colo_reload": "Everything here resets when you reload the page.",
     "find_help_bar": "Find help", "gate_on": "You ticked a line. Don\u2019t test. Read the box below.",
-    "safe": "In danger right now? Stop weighing and get safe. <a href=\"{u}\">When weighing stops</a>. The <b>Leave</b> button at the bottom of the screen clears this page instantly.",
+    "safe": "In danger right now? Stop weighing and get safe. Call <a href=\"tel:911\">911</a>, call or text <a href=\"tel:988\">988</a> for the 988 Suicide &amp; Crisis Lifeline, or call the National Domestic Violence Hotline at <a href=\"tel:18007997233\">1-800-799-7233</a> (or text START to 88788). <a href=\"{u}\">When weighing stops</a>. The <b>Leave</b> button at the bottom of the screen clears this page instantly.",
     "movement_of": "Movement {n} of {t}", "chapter_of": "chapter {c} of {t}",
     # part 2: the lens slip (the only new interface words; every slip's two sentences are the book's own)
     "upd_v5": "v5 · 1 December 2026. A new look: heavier type on a paper or night ground, a cover under tissue that you can lift, a mask on the quiz lines that you lift away to read the plain version, a plate for each movement, and larger print everywhere. The words of the book did not change.",
@@ -1000,7 +1001,7 @@ def rail_html(kind, quiet):
 def footer_core(inline=False, home=False):
     mark = f'<img class="mark" src="{BASE}/f/brand-mark.webp" alt="" width="88" height="88" loading="lazy" decoding="async">' if (V8 and home) else ""
     cred = f'<p class="credits">{ST["credits"]}</p>' if (V8 and home) else ""
-    return (f'<footer><div class="wrap">{mark}<p>{S.LICENSE_LINE}</p>{cred}<p>{BOOK["notice_short"]} <a href="{BASE}/limits">What this book can’t do</a>.</p>'
+    return (f'<footer><div class="wrap">{mark}<p>{S.LICENSE_LINE}</p>{cred}<p>{BOOK["notice_short"]} <a href="{BASE}/limits">What this book can’t do</a>.</p><p class="help">{S.HELP_LINE}</p>'
             f'<nav aria-label="More"><a href="{BASE}/contents">Every chapter</a><a href="{BASE}/search">Search</a><a href="{MANIFEST["about_url"]}">Who made this</a></nav>'
             f'<details class="fmore"><summary>{ST["f_more"]}</summary><nav aria-label="{ST["f_more"]}"><a href="{BASE}">The Weighing, home</a><a href="{BASE}/all">The whole book on one page</a><a href="{BASE}/sources">Sources</a>'
             f'<a href="/playbook">The Pattern Decoder</a><a href="/topics">All topics</a><a href="/">Noble Father Creations</a></nav></details>'

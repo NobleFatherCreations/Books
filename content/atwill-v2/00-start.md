@@ -502,6 +502,10 @@ Stovell, S. (2026). *At Will: The coercive workplace, US edition*. Noble Father 
 
 To cite one chapter, put its title first and add its own address, which you'll find in the address bar.
 
+## How was this book written?
+
+This book was written by me with help from AI. How that worked, and what I checked: [noblefathercreations.com/about](/about). Formal reviews have been submitted and are pending.
+
 ## How do I report a mistake?
 
 Email dapperdadnfc@gmail.com. A wrong phone number, a changed law or a source that doesn't say what the book says are the most useful reports.

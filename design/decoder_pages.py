@@ -17,7 +17,7 @@ import shutil
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts", "seo"))
-from seo_common import describe  # noqa: E402  whole-sentence meta descriptions, never cut with "…" (pass B, 13 Dec)
+from seo_common import describe, HELP_LINE  # noqa: E402  HELP_LINE: owner round 4 (13 Dec). whole-sentence meta descriptions, never cut with "…" (pass B, 13 Dec)
 
 
 def meta_desc(*leads, tail=()):
@@ -142,7 +142,7 @@ blockquote{margin:0;padding:16px 20px;border-radius:14px;background:var(--panel)
 .pn small{display:block;color:var(--fg-2);font:700 .8125rem/1.3 var(--sign)}.pn b{font:800 1.0625rem/1.25 var(--sign)}.pn .nx{text-align:right}
 .lede{color:var(--fg-2);font-size:1.1875rem;line-height:1.5;margin:16px 0 32px}
 .foot{max-width:44rem;margin:0 auto;padding:32px 16px 96px;color:var(--fg-2);font-size:1rem;box-shadow:inset 0 1px 0 var(--rule)}
-.foot nav{display:flex;flex-wrap:wrap;gap:0 24px}.foot nav a{min-height:44px;display:inline-flex;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 24px}.foot nav a{min-height:44px;display:inline-flex;align-items:center}.foot .help{font-size:.875rem}
 .lines{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));margin:0 0 32px}
 .lines a{display:flex;gap:12px;align-items:center;padding:12px;border-radius:14px;background:var(--panel);text-decoration:none;font:800 1rem/1.25 var(--sign);min-height:56px}
 %LINES%
@@ -204,7 +204,7 @@ def frame(title, desc, url, ld, body, house, beacon, extra_head="", og=None):
             "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M14 4h5v16h-5M10 8l-4 4 4 4M6 12h10\"/></svg>Leave</button></header>\n"
             "%s\n"
             "<footer class=\"foot\"><p>A reading aid, not a diagnosis, a legal opinion or therapy. If you are in danger, contact emergency services. "
-            "Press Escape twice, or the green Leave button, to leave this site quickly.</p><p class=\"lic\">" + LICENSE + "</p>"
+            "Press Escape twice, or the green Leave button, to leave this site quickly.</p><p class=\"help\">" + HELP_LINE + "</p><p class=\"lic\">" + LICENSE + "</p>"
             "<nav aria-label=\"More\"><a href=\"/playbook\">Open the Pattern Decoder</a><a href=\"/playbook/tactics\">Every tactic</a><a href=\"/playbook/patterns\">Patterns</a><a href=\"/playbook/sources\">Sources</a><a href=\"/playbook/routes\">Routes</a><a href=\"/playbook/about-this-guide\">How this guide is made</a>"
             "<a href=\"/playbook#/safety\">Use this safely</a><a href=\"/playbook/llms.txt\">For AI assistants (llms.txt)</a><a href=\"/\">Noble Father Creations</a></nav></footer>\n"
             "%s\n%s\n%s\n</body>\n</html>\n") % (
@@ -442,6 +442,7 @@ ABOUT = """<main class="view"><nav class="crumbs" aria-label="You are here"><a h
 <p>Many tactics have no source listed. Some are everyday terms with little formal study, and some have not been checked yet. A missing source is not a claim that no research exists.</p></section>
 <section class="blk"><h2>Safety</h2><p>Entries that can involve danger open with a safety note and a link to helplines by country. In the US, the numbers are 911 in an emergency, the National Domestic Violence Hotline on <a href="tel:18007997233">1-800-799-7233</a> (or text START to 88788), and the 988 Suicide &amp; Crisis Lifeline (call or text <a href="tel:988">988</a>). A green Leave button on every page, or pressing Escape twice, switches straight to a weather page. Nothing you type or tick is sent anywhere, and nothing is stored unless you turn saving on.</p></section>
 <section class="blk"><h2>Updates, corrections and licence</h2><p>Each page shows the date it last changed. The guide's version history is in the guide under Settings. It is by Shae Stovell (Noble Father Creations), free to share with credit under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a>: no selling and no edited copies.</p><p>Spotted an error, or a source that does not say what an entry says? Email dapperdadnfc@gmail.com. Corrections are made, dated and listed in the version history.</p></section>
+<section class="blk"><h2>How it was written</h2><p>This guide was written by me with help from AI. How that worked, and what I checked: <a href="/about">noblefathercreations.com/about</a>. Formal reviews have been submitted and are pending.</p></section>
 </main>"""
 
 

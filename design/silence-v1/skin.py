@@ -405,6 +405,7 @@ HELP_SLUG = SAFETY
 ABOUT_SLUG = "how-to-use-this-book"
 WHOLE_DESC = True   # pass B, 13 Dec: meta descriptions in whole sentences, never cut with "…"
 # pass B, 13 Dec: one line on the last page naming sibling books, plain links (no counters, nothing tracked)
+HELP_FOOT = True   # owner, round 4 (13 Dec 2026): one small help line (911, 988, the DV hotline) in every page's footer
 RELATED_LINE = ('Two other books of mine go with this one: <a href="https://noblefathercreations.com/longafter">The Long After</a>, for what happens once you have left, and <a href="https://noblefathercreations.com/scale">The Weighing</a>, for telling abuse from an ordinary bad stretch.')
 ABOUT_LABEL = "How to use this book"
 PRELOAD = ["bookserif-400-700-normal"]

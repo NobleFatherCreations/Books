@@ -111,6 +111,7 @@ def frame(*, title, desc, url, ld, body, part, robots=None, og_type="article", e
             + body +
             f'\n<footer><div class="wrap"><p>{S.LICENSE_LINE}</p><p>{K.BOOK["notice_short"]} '
             f'<a href="{BASE}/{K.ABOUT_SLUG}">{K.ABOUT_LABEL}</a>.</p>'
+            + (f'<p class="help">{S.HELP_LINE}</p>' if getattr(K, "HELP_FOOT", False) else "") +   # owner, round 4 (13 Dec 2026): a skin opts in
             f'<nav aria-label="More"><a href="{BASE}">{title_txt}</a><a href="{BASE}/contents">Every chapter</a>'
             f'<a href="{BASE}/search">Search</a><a href="{BASE}/all">The whole book on one page</a><a href="/playbook">The Pattern Decoder</a>'
             '<a href="/topics">All topics</a><a href="/">Noble Father Creations</a></nav>'

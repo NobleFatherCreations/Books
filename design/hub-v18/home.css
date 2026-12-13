@@ -203,6 +203,7 @@ footer li a{display:inline-flex;align-items:center;min-height:44px;text-decorati
 footer li a:hover{color:var(--paper)}
 .sig{width:220px;margin:var(--s2) 0}
 .legal{grid-column:1/-1;border-top:1px solid var(--night-line);padding-top:var(--s3);font-size:15px}
+.legal.help{border-top:0;padding-top:0;margin-top:calc(-1 * var(--s4));font-size:14px}
 
 /* phone */
 @media (max-width:900px){

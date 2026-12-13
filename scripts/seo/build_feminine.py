@@ -36,6 +36,7 @@ BOOK = {
                      "harm, put safety first; in immediate danger, contact emergency services."),
     "notice_href": "/feminine#copyright",
     "unit": "chapters",
+    "leave": True, "help_foot": True,   # owner, round 4 (13 Dec 2026): Leave on every page, one small help line in the footer
 }
 RELATED = [("playbook", "The Pattern Decoder", "335 manipulation and control tactics, each with signs and what to do"),
            ("children", "Playground Protectors", "Shaela's guide for brave kids: tricky people, power and friendship"),

@@ -12,7 +12,7 @@ They almost did.
 
 I'm Shae. Father of four. I never meant to write a book. I wrote to stay sane and keep my family safe, and somewhere in that fire it turned into a calling: a map out, written for anyone who's been made to doubt their own mind.
 
-It's all free. No sign-up, no catch. Everyone told me that's crazy.
+It's all free. No sign-up, no catch. Everyone told me that was impossible.
 
 [Read why →]
 
@@ -109,7 +109,7 @@ The people who need this most have the least. Their money's controlled. Their ti
 
 So there's no price, no login, no email list, no ads and nothing that tracks you personally: visits are only counted, anonymously, with no cookies, and the feedback box keeps what you choose to type into it. The books, the Decoder and the videos are open to anyone, for good.
 
-(There's a tip link somewhere on this site with my Venmo and Cash App, if something here helped and you want to say thanks. I honestly couldn't tell you where it is. Spirit's teaching me to let myself receive. Still working on it.)
+(If something here helped and you want to say thanks, my Venmo and Cash App are in [the tip jar]. Every tip goes into keeping these books free for the next person who needs them. Spirit's teaching me to let myself receive. Still working on it.)
 
 I don't know you. I don't need anything from you.
 
@@ -144,3 +144,46 @@ And bonus points if you [tell me how it helped you]. Honestly, that would make m
 With love,
 **Shae Stovell**
 [the Noble Father Creations wordmark]
+
+## About page only
+
+<!-- owner, round 4 (13 Dec 2026): shown on /about after the signature, not on the homepage. His words; do not edit. -->
+
+---
+
+## How these books were made
+
+When I speak from my own experience in these books, I know my lens isn't everyone's. What happened to me is one story. The people reading these pages carry thousands of others, and abuse of the mind is too serious to get wrong.
+
+### Two years of making and remaking
+For almost two years I've written, torn down and rewritten these books, following each idea as far as I could take it. Most have been remade several times, and they're still growing.
+
+### Written together, with AI
+These books are a hybrid. The ideas, the patterns I lived through, the faith and the direction are mine. I wrote them with Claude, an AI made by Anthropic. I'd bring the outline, my notes and what a chapter needed to do, and it helped draft, rewrite and tighten until the words said what I meant. Then I read it, changed it, and decided what stays.
+
+I also used it as my hardest critic:
+- **Accuracy:** it checked claims against original research, the law and official pages. When something couldn't be confirmed, it told me, and the line was softened or cut.
+- **Credit:** it traced each term back to the person who first named it, so the people who did the hard thinking get their names on the page.
+- **Safety:** it checked help lines against their official pages, and read the books the way a frightened stranger at 3am would, looking for anything that could put someone in more danger.
+- **Pattern mapping:** it helped me see how the same tactics repeat in a marriage, a workplace, a church and a phone screen, and lay them out so you can see it too.
+
+To ensure accuracy, and the utmost integrity and safety for every reader, I could not have reached this level of auditing and insight without it.
+
+### Why everything is free
+I want these books to reach the person who can't afford a therapist, can't tell anyone, and is reading on a phone at 3am. So they're 100% free: no ads, no sign-up, no paywall, nothing to buy.
+
+AI is a big part of why that's possible. It let one father, without a publisher or a budget, build what usually takes a team: a Leave button that gets you off the page in one tap, a discreet mode, search that never puts your words in the address bar, help lines you can call with one touch, and pages that keep as little as possible on your phone. Those features matter most to people with the least privacy, so they cost nothing.
+
+### Who is behind this
+Noble Father Creations is just me, Shae Stovell, for now. It isn't a company or a nonprofit, and no one pays me to write these books.
+
+### What these books are, and aren't
+I'm not a therapist, a doctor or a lawyer. These books are not therapy, legal advice or a substitute for professional help. They're a map. Formal reviews have been submitted and are pending. If you're a professional and you'd take a look, I'd be grateful, and I'll credit you if you want to be named.
+
+### Using these books
+Every book is free to share under CC BY-NC-ND 4.0. You can print it, link it, and hand it out in a class, a clinic or a support group, as long as you credit me, don't sell it and don't change it. There's one anonymous visit counter, with no cookies, no accounts and no tracking of you.
+
+### Found a mistake?
+The story is mine. The faith is mine. The voice, and every choice about what these books say, is mine. If you find a mistake, that's mine too. Write to dapperdadnfc@gmail.com or use the feedback box on the homepage, and I'll fix it.
+
+If you're in danger right now, call 911, or call or text 988 for the 988 Suicide & Crisis Lifeline. In the US, the National Domestic Violence Hotline is 1-800-799-7233, or text START to 88788.

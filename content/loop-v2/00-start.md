@@ -410,6 +410,10 @@ Stovell, S. (2026). *The Loop: The machine that learns you*. Noble Father Creati
 
 To cite one chapter, put its title first and add its own address, which you'll find in the address bar.
 
+## How was this book written?
+
+This book was written by me with help from AI. How that worked, and what I checked: [noblefathercreations.com/about](/about). Formal reviews have been submitted and are pending.
+
 ## How do I report a mistake?
 
 A wrong number, a menu that has moved or a changed law is worth telling the author about. [What this book might be wrong about](ch:what-this-book-might-be-wrong-about) gives the address and what to include.

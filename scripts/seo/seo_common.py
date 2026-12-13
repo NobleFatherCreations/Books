@@ -30,6 +30,26 @@ LICENSE_URL = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 LICENSE_NAME = "CC BY-NC-ND 4.0"
 LICENSE_LINE = ("&copy; 2026 Shae Stovell &middot; Free forever. Share it freely with credit, under "
                 f'<a href="{LICENSE_URL}" rel="license">{LICENSE_NAME}</a> (no selling, no edited copies).')
+# owner, round 4 (13 Dec 2026): one plain line in every book on how it was written, beside "formal reviews pending"
+AI_LINE = ('These books were written by me with help from AI. How that worked, and what I checked: '
+           '<a href="/about">noblefathercreations.com/about</a>.')
+REVIEW_LINE = "Formal reviews have been submitted and are pending."
+AI_LINE_BOOK = AI_LINE.replace("These books were", "This book was")
+# owner, round 4 (13 Dec 2026): one small help line at the foot of the pages of books about abuse and safety
+HELP_LINE = ('In danger now? Call <a href="tel:911">911</a>. Crisis: call or text <a href="tel:988">988</a>. '
+             'Domestic violence: <a href="tel:18007997233">1-800-799-7233</a> or text START to 88788. '
+             'Outside the US, use your local emergency number.')
+# owner, round 4 (13 Dec 2026): a quick exit on every page of the books that ask for it (The Long After's pattern:
+# the button, or Escape twice, blanks the page and replaces it with a blank page, adding no history entry)
+LEAVE_CSS = (".cact{display:flex;align-items:center;gap:8px;flex:none}"
+             ".cbar .leave{display:inline-flex;align-items:center;min-height:44px;min-width:76px;justify-content:center;padding:0 16px;"
+             "border-radius:999px;border:1px solid #a33a45;background:#7a2730;color:#fff;font:600 .9375rem/1 var(--disp);cursor:pointer}"
+             ".cbar .leave:hover{background:#962f3a}@media (max-width:480px){.cbar .open{padding:0 12px}}@media print{.cbar .leave{display:none}}")
+LEAVE_BTN = '<button class="leave" type="button" data-leave aria-label="Leave this page now">Leave</button>'
+LEAVE_JS = ("<script>(function(){var D=document;function leave(){try{D.title='New Tab';D.body.innerHTML='';}catch(e){}location.replace('about:blank');}"
+            "D.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-leave]');if(t){e.preventDefault();leave();}});"
+            "var esc=0;D.addEventListener('keydown',function(e){if(e.key!=='Escape'||D.querySelector('.nf-open,[data-nf-open]'))return;"
+            "var n=Date.now();if(n-esc<1500)leave();else esc=n;});})();</script>")
 TODAY = _dt.date.today().isoformat()
 TODAY_HUMAN = _dt.date.today().strftime("%B %-d, %Y")
 
@@ -691,17 +711,19 @@ def frame(book, parts, *, title, desc, url, ld, body, image_alt):
             + head_tags(book, title, desc, url, f"{DOMAIN}/{book['slug']}/og.png", image_alt)
             + f'<meta name="theme-color" content="{book["theme"]["bg"]}">\n'
             + parts.get("preload", "") + "\n"
-            + f"<style>{parts['fonts']}\n{css}</style>\n{house_css}\n"
+            + f"<style>{parts['fonts']}\n{css}{LEAVE_CSS if book.get('leave') else ''}</style>\n{house_css}\n"
             + f'<script type="application/ld+json">{ld_json(ld)}</script>\n</head>\n<body>\n'
             + '<a class="cskip" href="#text">Skip to the text</a>\n'
             + f'<header class="cbar"><a class="bk" href="/{book["slug"]}/contents">{esc(book["title"])}</a>'
-            + f'<a class="open" href="/{book["slug"]}">Open the full book</a></header>\n'
+            + (f'<span class="cact"><a class="open" href="/{book["slug"]}">Open the full book</a>{LEAVE_BTN}</span></header>\n'
+               if book.get("leave") else f'<a class="open" href="/{book["slug"]}">Open the full book</a></header>\n')
             + body
             + f'\n<footer class="foot"><p>{LICENSE_LINE}</p>'
             + f'<p>{book["notice_short"]} <a href="{book["notice_href"]}">Read the full notice</a>.</p>'
+            + (f'<p class="help">{HELP_LINE}</p>' if book.get("help_foot") else "")
             + f'<nav aria-label="More"><a href="/{book["slug"]}/contents">Every chapter</a>'
             + f'<a href="/{book["slug"]}">The full book</a><a href="/topics">All topics</a><a href="/">Noble Father Creations</a></nav></footer>\n'
-            + house_html + "\n" + house_js + "\n" + parts["beacon"] + "\n</body>\n</html>\n")
+            + house_html + "\n" + house_js + "\n" + (LEAVE_JS + "\n" if book.get("leave") else "") + parts["beacon"] + "\n</body>\n</html>\n")
 
 
 # ---------------------------------------------------------------- chapter + contents pages

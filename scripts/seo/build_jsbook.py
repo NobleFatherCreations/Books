@@ -53,6 +53,7 @@ BOOKS = {
     "repair": dict(
         summary="For people who have caused harm in a relationship and want to stop and make real repair.",
         version="v4.1",
+        leave=True, help_foot=True,   # owner, round 4 (13 Dec 2026): Leave on every chapter page, one small help line in the footer
         title="The Repair", sub="For the person on the other side of it",
         theme=theme("#161615", "#E5E2DA", "#918D85", "#1D1D1B", "#33322F", "#C29A52"),
         index_title="The Repair: How to Stop Being Controlling (Free Book)",
