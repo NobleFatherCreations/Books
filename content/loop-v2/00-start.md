@@ -388,7 +388,7 @@ Nothing is scored. There's no count of right answers, and nothing you tap is sav
 
 Every chapter lists its sources at the bottom: the agency page, the law, the court record, the study. Where a platform describes its own settings, the book cites the platform's help page and dates it, because apps change their menus often. Facts that move, like laws and court cases, are dated "as of December 2026."
 
-Every legal line names its place: federal law, a named state, the EU or the UK. The chapters that give legal rules each say it once: this is general information, not legal advice.
+Every legal line names its place: federal law, a named state, the EU or the UK. The chapters that give legal rules each say it once: this is general information, not legal advice. The book isn't therapy or medical advice either, and it doesn't replace help from a qualified professional.
 
 On eight topics, researchers disagree in good faith. Those chapters open with a box that says who argues what, and their advice holds up either way. [What this book might be wrong about](ch:what-this-book-might-be-wrong-about) sorts the book's own claims by how strong the evidence is. Named ideas are credited to the people behind them in [Terms and who coined them](ch:terms-and-who-coined-them).
 
@@ -403,6 +403,12 @@ A book about the tricks that keep people scrolling would lose its argument if it
 ## Can I leave a page fast?
 
 The **Leave** button at the top clears the page and puts a blank one in its place. Pressing Escape twice does the same. **Discreet mode** changes the tab's title to "Reading" while the page is open.
+
+## How do I cite this book?
+
+Stovell, S. (2026). *The Loop: The machine that learns you*. Noble Father Creations. noblefathercreations.com/loop
+
+To cite one chapter, put its title first and add its own address, which you'll find in the address bar.
 
 ## How do I report a mistake?
 

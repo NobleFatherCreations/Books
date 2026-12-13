@@ -222,10 +222,10 @@ def main():
         err("counts", "'Section N of <number>' is hardcoded in the render path")
     if re.search(r"<h2>(Twelve|Thirteen|Fourteen|\d+) Guides\. One Community", page_src):
         err("counts", "the contents heading hardcodes the guide count")
-    m = re.search(r'<meta name="description" content="[^"]*\u2014 (\w+) guides, one community', page_src)
+    m = re.search(r'<meta name="description" content="[^"]*\u2014 ([\w-]+) guides, one community', page_src)
     if m and m.group(1).lower() != word:
         err("counts", f"meta description says '{m.group(1)}' guides, there are {n_guides}")
-    m = re.search(r'<span class="nf-desc">(\w+) guides for the festival world', page_src)
+    m = re.search(r'<span class="nf-desc">([\w-]+) guides for the festival world', page_src)
     if m and m.group(1).lower() != word:
         err("counts", f"THE HOUSE drawer row says '{m.group(1)}' guides, there are {n_guides}")
 

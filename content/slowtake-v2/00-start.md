@@ -348,10 +348,17 @@ Quite a lot, and it's better you hear it now:
 - **It can't tell you from a distance whether your parent is being exploited.** It can help you notice, write things down and ask.
 - **It can't judge your parent's capacity.** That belongs to a clinician or a court. You observe and record.
 - **It isn't legal advice.** A lawyer who knows the state where your parent lives can apply the law to your family. [Finding an elder law attorney](ch:finding-an-elder-law-attorney) explains whom that lawyer works for.
+- **It isn't therapy, medical or financial advice.** It's for education and support, and it doesn't replace help from a qualified professional.
 - **It can't promise what an agency, bank or police department will do.** It says what each one can do, and the rest is up to them.
 - **It can go out of date.** Phone numbers, dollar limits and rules move. Facts that change are dated "as of December 2026".
 
 It can also be wrong, and it can be misused. A frightened family could use it to overrule a parent who is fine. [What this book might have wrong](ch:what-this-book-might-have-wrong) sets out those risks in full.
+
+## How do I cite this book?
+
+Stovell, S. (2026). *The Slow Take: Elder financial exploitation, for the adult child*. Noble Father Creations. noblefathercreations.com/slowtake
+
+To cite one chapter, put its title first and add its own address, which you'll find in the address bar.
 
 ## Is it safe to read this on a shared computer?
 

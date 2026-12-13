@@ -36,7 +36,7 @@ BOOK = {
     "notice_href": "/wook#copyright",
     "unit": "chapters and appendices",
 }
-RELATED = [("festival", "The Festie Bible", "Twelve guides for staying safe and kind in the festival world"),
+RELATED = [("festival", "The Festie Bible", "Twenty-one guides for staying safe and kind in the festival world"),
            ("playbook", "The Pattern Decoder", "335 manipulation and control tactics, each with signs and what to do"),
            ("feminine", "The Sovereign Divine Feminine", "A field guide to manipulation tactics and counter-moves")]
 

@@ -134,7 +134,7 @@ A reader can still apply one state's rule to a parent in another, or act on a ru
 
 ## How do I report a mistake?
 
-Use the contact details on the Noble Father Creations homepage. A helpline number that no longer connects, a state law that changed, and a source that doesn't say what the book says it does are the reports that help most.
+Email dapperdadnfc@gmail.com. A helpline number that no longer connects, a state law that changed, and a source that doesn't say what the book says it does are the reports that help most.
 
 ::: try Check one date
 If you're about to act on a legal line in this book, then first open the official source listed at the bottom of that chapter and write its "last updated" date in your notes. If the page is gone or older than the book, call the office named in [Where to check](ch:where-to-check) before you act.

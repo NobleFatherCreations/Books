@@ -263,6 +263,8 @@ Every legal line names its place: "under federal law", "in most states", "in Cal
 
 This is general information, not legal advice. When you need a lawyer and can't pay one, [Finding a lawyer with no money](ch:finding-a-lawyer-with-no-money) lists free routes.
 
+It isn't therapy or medical advice either. The book is for education and support, and it doesn't replace help from a qualified professional. [What help exists](ch:what-help-exists) shows where to find one.
+
 The law in this book is US law. If you live somewhere else, [Outside the US](ch:outside-the-us) has your country's lines and the parts of the book that still apply.
 
 Named ideas, like coercive control or DARVO, are credited to the people who described them, and collected in [Terms and who coined them](ch:terms-and-who-coined-them). [What this book might have wrong](ch:what-this-book-might-have-wrong) says where the research is argued and what the book chose.
@@ -285,9 +287,15 @@ An anonymous counter, Cloudflare Web Analytics, tallies page visits. Cloudflare 
 
 If you think someone may be watching your phone itself, [Your phone, your location, your accounts](ch:your-phone-your-location-your-accounts) shows how to check it without tipping them off.
 
+## How do I cite this book?
+
+Stovell, S. (2026). *The Silence: For men in coercive relationships*. Noble Father Creations. noblefathercreations.com/silence
+
+To cite one chapter, put its title first and add its own address, which you'll find in the address bar.
+
 ## How do I report a mistake?
 
-Through the Noble Father Creations homepage. A wrong phone number, a changed law or a source that doesn't say what the book says are the most useful reports.
+Email dapperdadnfc@gmail.com. A wrong phone number, a changed law or a source that doesn't say what the book says are the most useful reports.
 
 ::: try Find the exit
 If anyone else uses this phone or computer, then close this tab and open the book again in a private or incognito window. Once it's open, find the Leave button at the top so you know where it is before you need it.

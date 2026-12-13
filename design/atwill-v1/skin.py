@@ -32,7 +32,8 @@ BOOK = {
     "keywords": ["toxic workplace", "workplace bullying", "gaslighting at work", "retaliation at work",
                  "at-will employment", "employee rights", "being managed out", "free book"],
     "notice_short": ("Legal information for the US, not legal advice. Laws change and differ by state: check the "
-                     "official source named on each page. If you're in danger right now, call 911."),
+                     "official source named on each page. It isn't therapy, medical or financial advice either, and it doesn't replace a qualified professional. "
+                     "If you're in danger right now, call 911."),
 }
 
 # ---------------------------------------------------------------- colour (checked by design/atwill-v1/check-contrast.py)

@@ -23,7 +23,7 @@ GROUPS = [
         ("feminine",  f"{SITE}/feminine",  "The Sovereign Divine Feminine", "42 chapters &middot; recovery for women"),
         ("children",  f"{SITE}/children",  "Playground Protectors", "For kids &amp; their guardians"),
         ("wook",      f"{SITE}/wook",      "The Festie Codex", "Festival &amp; field harm reduction"),
-        ("festival",  f"{SITE}/festival",  "The Festie Bible", "Twelve guides for the festival world"),
+        ("festival",  f"{SITE}/festival",  "The Festie Bible", "Twenty-one guides for the festival world"),
         ("longafter", f"{SITE}/longafter", "The Long After", "What happens once you&#8217;ve left"),
         ("silence",   f"{SITE}/silence",   "The Silence", "For men nobody thought to ask"),
         ("atwill",    f"{SITE}/atwill",    "At Will", "The coercive workplace"),

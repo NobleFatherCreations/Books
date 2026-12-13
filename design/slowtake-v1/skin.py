@@ -47,7 +47,7 @@ BOOK = {
               "Romance scams", "Power of attorney", "Caregiver abuse", "Aging parents"],
     "keywords": ["elderly parent being scammed", "elder financial abuse", "elder financial exploitation",
                  "undue influence", "power of attorney abuse", "romance scam elderly", "free book"],
-    "notice_short": ("This is general information, not legal advice. Laws differ by state. "
+    "notice_short": ("This is general information, not legal advice. It isn't financial or medical advice either, and it doesn't replace a qualified professional. Laws differ by state. "
                      "If someone is in danger right now, call 911."),
 }
 

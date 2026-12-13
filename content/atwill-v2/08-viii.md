@@ -339,7 +339,7 @@ A reader could still apply a rule from one state to a job in another, or act on 
 
 ## How do I report a mistake?
 
-Through the Noble Father Creations homepage. A wrong phone number, a changed law or a source that doesn't say what the book says it does are the most useful reports.
+Email dapperdadnfc@gmail.com. A wrong phone number, a changed law or a source that doesn't say what the book says it does are the most useful reports.
 
 ::: try The date check
 If you're about to act on a legal line in this book, then first tap the official source at the bottom of that chapter and write the page's "last updated" date next to your notes. If the page won't load or looks out of date, call the agency listed in [Where to check](ch:where-to-check) before you act.

@@ -43,7 +43,7 @@ BOOK = {
               "Persuasive technology", "Surveillance advertising", "Data brokers", "Kids and teens online"],
     "keywords": ["how algorithms manipulate you", "dark patterns", "why can't I stop scrolling", "attention economy",
                  "how does the algorithm work", "data brokers", "free book"],
-    "notice_short": ("This is general information, not legal advice. Laws differ by state and by country. "
+    "notice_short": ("This is general information, not legal advice. It isn't therapy or medical advice either, and it doesn't replace a qualified professional. Laws differ by state and by country. "
                      "If you or someone else is in danger right now, call 911."),
 }
 

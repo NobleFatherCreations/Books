@@ -35,7 +35,7 @@ BOOK = {
               "Abusive relationships", "Men's mental health"],
     "keywords": ["abused men", "male domestic abuse victim", "emotionally abusive wife", "coercive control men",
                  "men in abusive relationships", "domestic violence against men", "free book"],
-    "notice_short": ("This is general information, not legal advice. Laws differ by state. "
+    "notice_short": ("This is general information, not legal advice. It isn't therapy or medical advice either, and it doesn't replace a qualified professional. Laws differ by state. "
                      "If you're in danger right now, call 911."),
 }
 

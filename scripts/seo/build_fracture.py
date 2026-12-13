@@ -32,9 +32,10 @@ BOOK = {
     "keywords": ["where did the money go", "50 trillion transfer", "wealth inequality", "who owns America",
                  "economic extraction", "regulatory capture", "free book"],
     "notice_short": ("Analysis and commentary drawn from public records; the creator's interpretation, not "
-                     "investment, legal, financial or tax advice."),
+                     "investment, legal, financial, tax, medical or therapeutic advice."),
     "notice_href": "/fracture#notice",
     "unit": "episodes",
+    "contents_count": "12 episodes and the companion story",   # the 13th page is the companion story (audit 13 Dec)
 }
 RELATED = [("fractal", "The Fractal", "The where and the how: one manipulation pattern at every scale"),
            ("playbook", "The Pattern Decoder", "335 manipulation and control tactics, each with signs and what to do"),

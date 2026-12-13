@@ -269,7 +269,7 @@ CSS += "article .blk-warn{border:1.5px solid var(--accent,#ffd23f);border-radius
 CSS += ".aboutauthor{max-width:44rem;margin:2.2em auto 0;padding-top:12px;border-top:1px solid var(--line)}.aboutauthor h2{margin-top:0}.results li.nomatch{display:block}.results li.nomatch a{display:inline;padding:0;font:inherit;min-height:0}.sfn{margin:.9em 0}.safe-tag{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:3px 10px;border:1.5px solid var(--accent,#ffd23f);border-radius:999px;font:600 .85rem/1 var(--sans);color:var(--fg);text-decoration:none;background:transparent}.safe-tag:hover,.safe-tag:focus-visible{background:var(--accent,#ffd23f);color:#111}.srclist{padding-left:1.4em}.srclist li{margin:.7em 0}.srclist .cited{display:block;color:var(--fg2);font-size:.9rem}"
 CSS += "article .blk-bridge a{white-space:normal}article .blk-sheet p,article .blk-sheet li{overflow-wrap:anywhere}"
 CSS += (ROOT / "design/scale-v5/skin-b.css").read_text()   # v5.1 look B, Plain Speech (owner pick 2026-11-24)
-SKIN = os.environ.get("SKIN", "b")   # design options for review: a (Instrument), b (Plain Speech, current), c (Ledger), d (Dial), core (v7 Gauge Plate, design/scale-v7/)
+SKIN = os.environ.get("SKIN", "v8")   # live look since 1 Dec: v8 (default from 13 Dec; the v5.7 repo build had fallen back to b by mistake). Review options: a (Instrument), b (Plain Speech), c (Ledger), d (Dial), core (v7 Gauge Plate, design/scale-v7/)
 V8 = SKIN == "v8"
 CORE = SKIN in ("core", "v8")
 if SKIN not in ("b", "core", "v8"):

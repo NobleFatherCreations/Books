@@ -100,7 +100,7 @@ Phone lines change too. The book left out a men's helpline it couldn't confirm w
 
 ## How do I report a mistake?
 
-Through the Noble Father Creations homepage. The most useful reports are a phone number that no longer works, a law that has changed, or a source that doesn't say what the book says it does.
+Email dapperdadnfc@gmail.com. The most useful reports are a phone number that no longer works, a law that has changed, or a source that doesn't say what the book says it does.
 
 ::: try The date on the page
 If you're about to act on a legal line in this book, then first open the official source listed at the bottom of that chapter and write its "last updated" date in your notes. If the page is gone or older than the rule you're relying on, check your own state's version through [The legal picture, honestly](ch:the-legal-picture-honestly) before you act.

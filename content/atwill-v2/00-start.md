@@ -482,7 +482,7 @@ Named ideas, like burnout or DARVO, are credited in the chapter that explains th
 
 ## Is this legal advice?
 
-No. This book is general information, not legal advice, and it can't know your situation or your state's rules better than your state does.
+No. This book is general information, not legal advice, and it can't know your situation or your state's rules better than your state does. It isn't therapy, medical or financial advice either, and it doesn't replace help from a qualified professional.
 
 When you need a lawyer and can't pay one, [Legal advice with no money](ch:legal-advice-with-no-money) covers free and no-fee routes. Government agencies take complaints for free too, and [Where to check](ch:where-to-check) lists them.
 
@@ -496,9 +496,15 @@ The **Leave** button at the top blanks the page at once, and so does pressing Es
 
 On a work computer, a work phone or the company Wi-Fi, assume your employer can see what you visit. In most states, monitoring on work devices is allowed. Read this on your own phone, on your own data, on your own time. [Surveillance](ch:surveillance) explains what employers can see.
 
+## How do I cite this book?
+
+Stovell, S. (2026). *At Will: The coercive workplace, US edition*. Noble Father Creations. noblefathercreations.com/atwill
+
+To cite one chapter, put its title first and add its own address, which you'll find in the address bar.
+
 ## How do I report a mistake?
 
-Through the Noble Father Creations homepage. A wrong phone number, a changed law or a source that doesn't say what the book says are the most useful reports.
+Email dapperdadnfc@gmail.com. A wrong phone number, a changed law or a source that doesn't say what the book says are the most useful reports.
 
 ::: try Move it to your own phone
 If you're reading this on a work computer or a work phone, then close the tab now and open the book on your own phone instead, off the company Wi-Fi. Add it to your home screen so it's one tap away next time.

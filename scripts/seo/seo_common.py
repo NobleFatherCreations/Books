@@ -433,7 +433,13 @@ def make_og(book, out_dir, kicker, sub):
         t.write(page)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:630}});"
           f"await p.goto('file://{t.name}');await p.waitForTimeout(400);await p.screenshot({{path:'{out_dir / 'og.png'}'}});await b.close();}})();")
-    subprocess.run(["node", "-e", js], check=True, cwd=str(ROOT))
+    r = subprocess.run(["node", "-e", js], cwd=str(ROOT), capture_output=True, text=True)
+    if r.returncode != 0:
+        # no Chromium in this session (cloud sessions often lack it): keep the og.png already in the folder
+        if (out_dir / "og.png").exists():
+            print(f"  og.png kept (could not render a new one here: no browser): {out_dir / 'og.png'}")
+            return out_dir / "og.png"
+        raise subprocess.CalledProcessError(r.returncode, "node -e <og render>", r.stdout, r.stderr)
     return out_dir / "og.png"
 
 
@@ -639,7 +645,8 @@ def contents_page(book, parts, chs):
     url = f"{DOMAIN}/{book['slug']}/contents"
     burl = f"{DOMAIN}/{book['slug']}"
     title = book.get("contents_title") or f"{book['title']}: Every Chapter, Free to Read"
-    desc = clip(f"All {len(chs)} {book.get('unit', 'chapters')} of {book['title']} by {AUTHOR}, free to read online. {book['description']}")
+    count = book.get("contents_count") or f"{len(chs)} {book.get('unit', 'chapters')}"   # e.g. "12 episodes and a companion story"
+    desc = clip(f"All {count} of {book['title']} by {AUTHOR}, free to read online. {book['description']}")
     crumbs = [("Noble Father Creations", DOMAIN + "/"), (book["title"], burl), ("Contents", url)]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en",

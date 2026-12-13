@@ -47,6 +47,7 @@ BOOK = {
 NOTICE_INDEX = f"""<section id="notice" data-seo-block style="max-width:44rem;margin:48px auto;padding:24px;border:1px solid #2E2624;border-radius:12px;color:#BCB1A0;font:400 1rem/1.6 'Newsreader',Georgia,serif">
 <h2 id="h-notice" style="font:600 1.25rem/1.3 'Codex Display',Georgia,serif;color:#ECE4D6;margin:0 0 12px">About this record</h2>
 <p style="margin:0 0 12px">The Sacred Divide describes how institutions are organized and what they teach and practise, using cited sources on every page. It is about institutions, not the faith or worth of the people in them, and it is not legal, medical or religious advice. If you are in danger, contact emergency services; each page lists help lines.</p>
+<p style="margin:0 0 12px">The evidence grades on each page are my own judgment as of December 2026, made from the sources listed there. They are not court findings or researchers' verdicts, and a source for each grade is still being added.</p>
 <p style="margin:0 0 12px">Every page lists its sources and its own corrections. If you find an error, write to <a href="mailto:{CONTACT}" style="color:#C9A35B">{CONTACT}</a> and it will be reviewed and corrected.</p>
 <p style="margin:0 0 12px">Privacy facts: no ads, no cookies, no accounts, nothing you read is stored. The only thing counted is an anonymous page visit (Cloudflare Web Analytics).</p>
 <p style="margin:0 0 12px">Where the names come from: the thirty techniques draw on named research, and each technique's entry on a tradition page says where its name comes from. "Coercive control" is Evan Stark's term (<i>Coercive Control</i>, 2007).</p>
@@ -90,6 +91,56 @@ DASH_KEY = ('<p data-seo-block style="margin:-8px 0 24px;font-size:.875rem;line-
             'A dash (—) in a table means there is nothing to record in that column.</p>')
 STARK = ('<p data-seo-block style="' + NB_STYLE + '">"Coercive control" is Evan Stark\'s term '
          '(<i>Coercive Control</i>, 2007).</p>')
+# Owner, round 2 (13 Dec): say plainly that the grades are the author's judgment, dated; sourcing each grade comes later.
+GRADES = ('<p data-seo-block style="' + NB_STYLE + '">Every grade on these pages is my own judgment as of December 2026, '
+          'made from the sources listed on the page. A grade is not a court finding or a researcher\'s verdict, and a source '
+          'for each grade is still being added.</p>')
+# Audit 13 Dec: h4 straight under an h2 (no h3 between) is promoted to h3 and keeps its h4 look through these rules.
+AS_H4_CSS = ('<style id="as-h4-css">h3.as-h4,.box.card h3.as-h4,.box.case h3.as-h4{font:600 14px/1.4 var(--serif);'
+             'letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:32px 0 8px;text-wrap:wrap}'
+             '.box.hardq h3.as-h4{margin:24px 0 8px}.box.hardq h3.as-h4.ex{color:var(--ink2)}'
+             '.contacts .contact h3.as-h4{font:400 24px/1.2 var(--display);text-transform:none;letter-spacing:0;color:#F6EFE4;margin:0}</style>')
+
+
+def promote_h4(h):
+    """Promote every h4 whose section has no h3 above it (h2 -> h4 jump) to h3 class="as-h4". Idempotent."""
+    h = re.sub(r'<style id="as-h4-css">.*?</style>\n?', "", h, flags=re.S)
+    b = h.find("<body")
+    parts = re.split(r"(<script\b.*?</script>|<style\b.*?</style>)", h[b:], flags=re.S)
+    state = {"last": 0}
+    def walk(x):
+        def rep(m):
+            close, lvl, attrs = m.group(1), int(m.group(2)), m.group(3) or ""
+            if close:
+                return m.group(0)
+            if lvl == 4 and state["last"] == 2:
+                state["pending"] = state.get("pending", 0) + 1
+                if 'class="' in attrs:
+                    attrs = attrs.replace('class="', 'class="as-h4 ', 1)
+                else:
+                    attrs = ' class="as-h4"' + attrs
+                return f"<h3 data-p4{attrs}>"
+            if lvl in (1, 2, 3):
+                state["last"] = lvl
+            return m.group(0)
+        x = re.sub(r"<(/?)h([1-6])\b([^>]*)>", rep, x)
+        return x
+    out = []
+    for x in parts:
+        if x.startswith(("<script", "<style")):
+            out.append(x); continue
+        # close tags of promoted headings: an opening <h3 class="as-h4"...> is always followed by its own </h4>
+        x = walk(x)
+        x = re.sub(r'<h3 data-p4([^>]*)>((?:(?!</?h[1-6]\b).)*)</h4>', r"<h3\1>\2</h3>", x, flags=re.S)
+        assert "data-p4" not in x, "a promoted heading was not closed"
+
+        out.append(x)
+    h = h[:b] + "".join(out)
+    if 'class="as-h4' in h:
+        h = h.replace("</head>", AS_H4_CSS + "\n</head>", 1)
+    return h
+
+
 TAG = re.compile(r'[ \t]*<(?:meta|link)\b[^>]*\bdata-seo\b[^>]*>\n?|[ \t]*<script type="application/ld\+json" data-seo>.*?</script>\n?|'
                  r'\n?<(section|aside) id="notice" data-seo-block.*?</\1>|\n?<aside data-seo-block.*?</aside>|<p data-seo-block[^>]*>.*?</p>', re.S)
 
@@ -122,7 +173,7 @@ def credits(h):
         f'<p data-seo-block class="named-by" style="{NB_STYLE}">Where the name comes from: {NAMED_BY[int(m.group(2))]}</p>'
         if int(m.group(2)) in NAMED_BY else ""), h)
     h = re.sub(r'(<p>A fixed checklist of thirty influence and control patterns from research on coercive control.*?</p>)',
-               lambda m: m.group(1) + STARK, h, count=1, flags=re.S)
+               lambda m: m.group(1) + STARK + GRADES, h, count=1, flags=re.S)
     return re.sub(r'(<table>(?:(?!</table>).)*<td>—</td>(?:(?!</table>).)*</table></div>)', lambda m: m.group(1) + DASH_KEY,
                   h, flags=re.S)
 
@@ -194,7 +245,7 @@ def main():
             dict(S.crumbs_ld(crumbs), **{"@id": url + "#crumbs"}), S.book_node(BOOK), S.PERSON, S.ORG]}
         h = set_title_desc(h, title, desc)
         h = h.replace("</head>", head_block(title, desc, url, ld, "article") + "</head>", 1)
-        h = heading_ids(h)
+        h = heading_ids(promote_h4(h))
         h = split_long(credits(h))
         if aka:
             h = re.sub(r"(<h1[^>]*>.*?</h1>)", lambda m: m.group(1) + '<p data-seo-block style="margin:8px 0 16px;font-size:.875rem;'
@@ -229,6 +280,8 @@ def main():
     (tmp / "f").mkdir(parents=True, exist_ok=True)
     try:
         S.export_fonts(S.read(idx), tmp / "f", BOOK["fonts"])
+        if (OUT / "og.png").exists():          # kept as is when no browser can draw a new one (make_og)
+            shutil.copy(OUT / "og.png", tmp / "og.png")
         S.make_og(BOOK, tmp, "Free · 34 traditions · every claim sourced", "How institutional power works inside the world's faiths.")
         shutil.copy(tmp / "og.png", OUT / "og.png")
     finally:

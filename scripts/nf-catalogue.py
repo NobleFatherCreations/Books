@@ -45,7 +45,7 @@ CATALOGUE = [
     ("wook",       "The Festie Codex",              "The gate &mdash; attendee&#8217;s cut",   "#D8FF3D"),
     ("playbook",   "The Pattern Decoder",           "335 tactics, decoded",                    "#8A8071"),
     ("music",      "The Listening Room",            "Free to stream",                          "#C9A24A"),
-    ("festival",   "The Festie Bible",              "Twelve guides for the festival world",    "#E8C879"),
+    ("festival",   "The Festie Bible",              "Twenty-one guides for the festival world",    "#E8C879"),
     ("resin",      "The Casting",                   "Eco-resin, hand-painted",                 "#7FD6C2"),
     ("longafter",  "The Long After",                "What happens once you&#8217;ve left",     "#D9846A"),
     ("silence",    "The Silence",                   "For men nobody thought to ask",           "#93A7B8"),

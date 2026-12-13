@@ -280,8 +280,13 @@ def patch_index(book, h):
     mark = "<!-- nf-contents-link -->"
     h = re.sub(re.escape(mark) + r".*?" + re.escape(mark) + r"\n?", "", h, flags=re.S)
     # the page's one heading in the HTML itself (the cover's visible heading is drawn by the script); same words
-    link = (f'{mark}<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">'
-            f'{S.esc(book["title"])}: {S.esc(book["sub"])}</h1>\n<p class="nf-contents-link" style="text-align:center;margin:32px auto;padding:0 16px;font-size:16px">'
+    # the h1 goes first in <body>, ahead of the Catalogue drawer's own heading (audit 13 Dec: heading order)
+    hmark = "<!-- nf-h1 -->"
+    h = re.sub(re.escape(hmark) + r".*?" + re.escape(hmark) + r"\n?", "", h, flags=re.S)
+    h1 = (f'{hmark}<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">'
+          f'{S.esc(book["title"])}: {S.esc(book["sub"])}</h1>{hmark}\n')
+    h = re.sub(r"(<body[^>]*>\n?)", lambda m: m.group(1) + h1, h, count=1)
+    link = (f'{mark}<p class="nf-contents-link" style="text-align:center;margin:32px auto;padding:0 16px;font-size:16px">'
             f'<a href="/{book["slug"]}/contents" style="color:inherit">Read {S.esc(book["title"])} chapter by chapter</a>'
             f' &middot; <a href="/playbook" style="color:inherit">The Pattern Decoder</a></p>{mark}\n')
     ver = ('<span class="ver">v4 &middot; 21 November 2026 &mdash; Every chapter now also has its own page, so a search '
