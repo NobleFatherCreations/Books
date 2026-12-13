@@ -368,6 +368,26 @@ His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8
 - The Fractal: 101 long one-sentence entries stay (book's style).
 - [ ] The Fractal six defects: check the book's own disclaimers first, then fix only what they don't already cover, and show him each change.
 
+## Owner's answers, round 3 (13 Dec 2026, Shae in the main chat)
+- [ ] The Root: a not-therapy note only (no 988 added there).
+- [ ] Every book: a plain "not meant as professional help" disclaimer where one is missing (owner, 13 Dec).
+- [ ] Homepage: hide The Listening Room for now; show The Fractal, The Fracture and The Sacred Divide openly instead of behind the "Open the bigger picture" hold button. Check `.claude/rules/homepage.md` first.
+- [ ] NFC guide: add the CC BY-NC-ND licence line.
+- Fractal² Entertainment: not launching yet; keep it off the homepage (closes the /fractal/entertainment item for now).
+- Fractal² drafts: parked until the books are done.
+- [ ] Decoder: check the 55 new "also called" names against sources myself; add a Leave button and private search.
+- [ ] Homepage: add Facebook (link from his contact block). TikTok (@noblefathercreatorsource), Instagram and Threads are already there.
+- [ ] Feedback box: owner wants one built; way to build it on a static site is his pick (asked 13 Dec).
+- [ ] About page: add an open, honest section on how Claude was used for safety, accuracy and pattern mapping, in his words; draft sent 13 Dec for his yes.
+- [ ] Fresh share images for every book (needs a browser session).
+- [ ] A short "related books" line at the end of each book.
+- [ ] Discreet mode: tab title changes to "Reading" while it is on.
+- Fractal² Universal rebuild and the July redesigns review: wait until the books are live.
+- [ ] Noble Codex source: put it in Books under other/, linked from nowhere (just for him). It lives only in the session that built it; that session has to push it.
+- Portals: not a shop yet; skip.
+- [ ] Full SEO on everything, including The Root and the NFC guide (no SEO tags yet).
+- Answered 13 Dec: the big book still unfinished is Fractal² (691 pages; only Entertainment and Corporate finished; neither on the domain).
+
 ## Your decisions waiting (from the handoff)
 - [ ] [YOU] Facebook link (Instagram/Threads/TikTok are live on the homepage)
 - [ ] [YOU] Feedback box
