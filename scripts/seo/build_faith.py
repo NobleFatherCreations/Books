@@ -226,8 +226,19 @@ def split_long(h):
                            re.sub(r"<p((?:\s+class=\"[^\"]*\")?)>(.*?)</p>", rep, x, flags=re.S) for x in parts)
 
 
+def decoder_links(h, terms):
+    """Link the first mention of up to four Decoder tactic names in the page's main text (14 Dec 2026; every other
+    book except the children's already did). Idempotent: runs only on a page that has none yet (data-seo-term)."""
+    if "data-seo-term" in h or "<main" not in h:
+        return h
+    a, b = h.index(">", h.index("<main")) + 1, h.index("</main>")
+    inner = S.link_terms(h[a:b], terms, limit=4)
+    inner = re.sub(r'<a href="(/playbook/[^"]+)">', r'<a data-seo-term href="\1">', inner)
+    return h[:a] + inner + h[b:]
+
+
 def main():
-    pages = sorted(p for p in OUT.glob("*.html") if p.name != "index.html")
+    pages = sorted(p for p in OUT.glob("*.html") if p.name not in ("index.html", "codex.html"))   # codex: scripts/faith-codex.py
     chs = []
     for p in pages:
         h = S.read(p)
@@ -235,6 +246,7 @@ def main():
         chs.append({"slug": p.stem, "title": name, "file": p})
     burl = f"{S.DOMAIN}/faith"
     extra = S.load_extra("faith")
+    terms = S.decoder_terms()
     for i, c in enumerate(chs):
         aka = extra.get(c["slug"], {}).get("aka") or []
         h = TAG.sub("", S.read(c["file"]))
@@ -261,6 +273,7 @@ def main():
         if aka:
             h = re.sub(r"(<h1[^>]*>.*?</h1>)", lambda m: m.group(1) + '<p data-seo-block style="margin:8px 0 16px;font-size:.875rem;'
                        'line-height:1.5;color:#BCB1A0">Also known as: ' + S.esc(", ".join(aka)) + "</p>", h, count=1, flags=re.S)
+        h = decoder_links(h, terms)
         i_nf = h.find('<div id="nf-chrome"')
         h = h[:i_nf] + PAGE_FOOT + "\n" + h[i_nf:]
         S.write(c["file"], h)

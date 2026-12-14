@@ -48,9 +48,27 @@ def href(target):
 def inline(t):
     t = html.escape(smart(t), quote=False)
     t = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", lambda m: f'<a href="{html.escape(href(m.group(2)))}">{m.group(1)}</a>', t)
+    t = autolink(t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
     return t
+
+
+BARE_URL = re.compile(r'(?<![="\'>/\w])https?://[^\s<>"]+')
+
+
+def _url(m):
+    u, tail = m.group(0), ""
+    while u and (u[-1] in ".,;:!?" or (u[-1] == ")" and u.count("(") < u.count(")"))):
+        u, tail = u[:-1], u[-1] + tail
+    return f'<a href="{u}" rel="noopener">{u}</a>{tail}'
+
+
+def autolink(t):
+    """Bare web addresses in sources become links (they were plain text until 14 Dec 2026). Text already inside
+    a link is left alone. Addresses stay printed in full, so a printed page still carries them."""
+    parts = re.split(r"(<a [^>]*>.*?</a>)", t)
+    return "".join(x if x.startswith("<a ") else BARE_URL.sub(_url, x) for x in parts)
 
 
 def smart(t):
