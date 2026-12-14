@@ -13,6 +13,12 @@ s = (ROOT / "library/_undeployed/sacred-divide-v4-factchecked.html").read_text()
 s = re.sub(r"<!--.*?-->", "", s, flags=re.S)
 s = s.replace("<head>", '<head>\n<meta name="robots" content="noindex, follow">\n'
               '<link rel="canonical" href="https://noblefathercreations.com/faith">', 1)
+# corrections the book already carries (owner's 14 Dec choices), applied to the reference edition too
+FIXES = [("Note that crazy wisdom has never once been used to explain",
+          "Note that in every case I found, crazy wisdom was never used to explain")]
+for old, new in FIXES:
+    assert old in s, old
+    s = s.replace(old, new)
 assert 'name="robots"' in s
 (ROOT / "library/faith/codex.html").write_text(s)
 print("library/faith/codex.html written")
