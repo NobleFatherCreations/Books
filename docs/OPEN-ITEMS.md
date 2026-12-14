@@ -3,6 +3,10 @@
 **Readable per-book version, in priority order: `docs/FINAL-FIX-PLAN.md`.** The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
 branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live page was byte-checked.
 
+## Remake redesign prep (14 Dec)
+- [x] Engine hook `POST(kind, slug, html)` added to `build_book.py` (default off; At Will and Loop rebuild byte-identical) so a v2 skin can rebuild the shared chrome without engine edits. Shared brief: `docs/REMAKE-DESIGN-CORE.md`.
+- [ ] Owner decision, once for all books: "Last reviewed" prints the build date on every chapter (engine). Keep as build date, rename to "Built", or take a real per-chapter review date from the text.
+
 ## Post-deploy check (14 Dec, after the owner's deploy round) — current state, read this first
 Method: `live-status.py` (every page, live vs repo bytes), `release-check.py --all`, live-page searches, sites.json, share images.
 **Live and matching the repo (17 sites, all recorded in sites.json 14 Dec):** Long After v6.1, Weighing v5.7, Decoder v23,
