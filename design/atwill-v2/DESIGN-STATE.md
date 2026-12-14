@@ -1,0 +1,221 @@
+# At Will v2 (art-directed redesign): design state
+
+State on 14 Dec 2026: **Gate 1 done, stopped for the owner.** Nothing in the skin, `book.json` or `library/` has changed. This session works on At Will only.
+
+## Ground truth read
+- `CLAUDE.md`, `.claude/rules/book-design-and-versioning.md`, `content/design/OWNER-TASTE.md`, `content/atwill-v2/DESIGN-PASS.md`, decision A15 (`docs/REMAKES-DECISION-LOG.md`), `plan.json` (9 parts, 83 chapters), `book.json` (skin `design/atwill-v1/skin.py`, v5).
+- The branch was fast-forwarded to `origin/main` first (finish line, step 1).
+- Lesson from A15 kept: **a punch clock or time card used as the interface is out.** It is the tool of control the book describes. The time recorder may appear only as a documentary plate (Part III, "The machinery"), never as the UI.
+
+## Baseline looked at (not from code)
+`shots/baseline/contact-baseline.png`, 390x844, the live builds side by side: At Will index, At Will chapter, Long After, Loop, Silence, Slow Take.
+What it shows: all five share one bar (title at left, round Search, Help, red **Leave** pill, NF seal), a red-bordered safety box, a ruled "Where are you right now?" list with "→" rows, and a Leave dock at the bottom. With the titles hidden, At Will's index and The Silence are almost the same: white ground, serif, a rule, a red box. That skeleton is what has to go.
+
+## Skills used at this gate (one line each)
+| Skill | Idea it produced | Built? |
+|---|---|---|
+| design-director | Track "New": three directions, then one compared at phone size; at most four questions; hand-off is this one file | Gate 1 only |
+| frontend-design | Checked each plan against the five generated-look clusters: dropped mono labels, cream ground, "→" rows, middle-dot bylines; one bold thing per direction | Plan only |
+| taste-skill | Press states and no hover-only meaning; overruled where it says "not an art piece" (the owner's brief wins) | Gate 2 |
+| impeccable | Shape before building: each direction below has its concept, budget and stance risk written before any CSS | Gate 2 for critique |
+| gsap-core / scrolltrigger / timeline / performance | Scroll-scrubbed sheet lift (A), redaction wipe (B), press strike (C); transforms and opacity only; `matchMedia` for reduced motion. GSAP 3.13 is already vendored at `tools/vendor/gsap-3.13.0/` | Gate 2 |
+| emil-design-eng + apple-design | Signature drags are springs that can be interrupted mid-flight and follow the thumb 1:1, with rubber-banding past the limit; press scale 0.97 on buttons only | Gate 2 |
+| better-accessibility | Leave first in tab order in every direction; every signature works by keyboard (Space lifts the sheet) and with scripts off (static state shows everything) | Gate 2 |
+| web-perf | Art budget below: plates as AVIF/WebP with `<picture>`, lazy below the first screen, width and height set | Gate 2 |
+
+---
+
+## Three directions
+
+All three keep the safety contract (section "Safety contract" below) and meet AA in both themes (contrast measured, numbers below). Each replaces the shared skeleton: its own top, its own controls, its own Leave, its own mode switch.
+
+### A. Carbon copy (recommended)
+
+**Concept.** The book is your duplicate: every chapter is the top sheet of a triplicate form, and under it, in carbon blue, is the copy you keep.
+
+**Why it fits.** The book's one piece of advice that runs through all nine parts is "keep your own record". A carbon set is the physical object that means "a copy exists that they don't hold". It also passes a glance on a work screen: it looks like paperwork.
+
+**Budget.**
+- Lead style: stacked office forms (white top sheet, canary second sheet, carbon blue transfer). Perforated tear lines are the only rules.
+- Signature move: **Keep a copy.** At the end of each "Try this" block and each fill-in sheet, the white top sheet sits over its blue carbon duplicate. The thumb drags the top sheet up; the duplicate shows through in blue (the reader's own steps, in their words where a sheet was filled); release and it settles back on a spring, leaving a thin blue edge showing, so you can see a copy exists. Keyboard: focus the sheet, Space lifts it. Scripts off: the sheet is already lifted (carbon layer visible, static). Nothing is stored.
+- Type: **Public Sans** (the US Web Design System's face, the face of federal forms) at Black weight, set huge and tight for titles, as if struck through the stack; **Newsreader** for reading, optical sizes on. Both OFL, both in `tools/fonts/`.
+- Accent: carbon blue only. Red for safety only.
+- Effects per screen, at most three: sheet lift, carbon show-through, perforation tear.
+
+**Palette.**
+| Role | Light | Dark |
+|---|---|---|
+| Ground (top sheet) | #F5F6F2 (cool form white, not cream) | #121833 (carbon-paper navy) |
+| Ink | #16181F (16.3:1) | #E7E9F3 (14.4:1) |
+| Carbon blue | #1E3BB8 (8.2:1) | #8EA2FF (7.3:1) |
+| Canary (second sheet) | #F4E37C; ink on it 13.6:1, blue on it 6.8:1 | #E9D66A as text, 11.9:1 |
+| Safety red | #B3261E (6.0:1) | #FF8A80 (7.6:1) |
+
+**Phone wireframe, 390x844 (chapter).**
+```
++--------------------------------------+
+| At Will                  [copy 1/3]  |  <- form strip; no buttons up here
+|--------------------------------------|
+|                                      |
+|  BEING                               |  <- Public Sans Black, 64px,
+|  MANAGED                             |     words struck through the
+|  OUT                                 |     stack: faint blue ghost of
+|  ~~~~~~~~~~~ (blue ghost offset 2px) |     each word sits 2px below
+|                                      |
+|  What are the signs I'm being        |  <- the reader's question,
+|  managed out of my job?              |     Newsreader italic
+| - - - - - - - - - - - - - - - - - - -|  <- perforation
+|  Being managed out means your        |
+|  employer makes the job worse until  |
+|  you quit ...                        |
+|                                      |
+|  .----- Try this (top sheet) ------. |
+|  | Log each change with its date   | |
+|  |_________________________________| |
+|  |=== blue carbon edge (drag up) ==| |  <- signature
+|                                      |
+|                  .------------------.|
+| [ Leave ]        | Contents  Search ||  <- tear-off stub, bottom right;
+|                  | White Canary Grey||     modes are the three copies
++--------------------------------------+
+```
+Leave: a solid red sheet corner at the bottom left, under the thumb, first in tab order. The modes become the three copies of the form: **White** (full read), **Canary** (just the steps), **Grey** (Discreet). The top of the screen holds no controls.
+
+**Desktop, 1440x900.** The stack sits left of centre, measure 64ch; the carbon duplicate of the open chapter's steps runs down the right as a second sheet offset 24px, visibly underneath. No left rail card.
+
+**Motion plan.** Load: the title strikes once (opacity and a 2px blue offset settling to 0, 260ms), nothing else self-runs. Scroll (ScrollTrigger, scrubbed): the chapter head sheet slides up 12% as you leave it, showing a strip of carbon beneath. Signature: drag with a spring (stiffness about 380, damping about 32), rubber band past 60%. Reduced motion: the scrub stays, the drag stays (the reader starts it), the settle is instant, the title strike is off.
+
+**Discreet mode.** Every sheet turns plain white, the blue becomes ink, the title drops to 28px Public Sans Regular, plates are removed, the tab title becomes "Reading". It reads as an intranet policy page.
+
+**Stance risk.** Forms are also the employer's instrument (write-ups, PIPs). The design has to make clear the copy is the reader's, not HR's: the blue copy is always labelled as theirs, and no form numbers, case IDs or tick boxes appear anywhere.
+
+### B. Redacted
+
+**Concept.** The workplace speaks in documents that hide what they mean; this book lifts the black bar.
+
+**Budget.**
+- Lead style: legal and HR paper, redaction bars, a highlighter stroke, exhibit tabs on the right edge.
+- Signature move: **Lift the bar.** In each decoder ("what they say" against "what it means"), the meaning sits under a black redaction bar that the thumb wipes away left to right; a highlighter stroke follows the finger. Scripts off, reduced motion and screen readers: no bar at all, the text is plain.
+- Type: **Gloock** (heavy, high-contrast display serif, pressed) for titles; **Source Serif 4** for reading and UI.
+- Accent: highlighter #EEFF3A, used only as a stroke behind ink, never as text.
+- Effects per screen: redaction wipe, highlighter stroke, exhibit tabs.
+
+**Palette.** Light: paper #FBFBF9, ink #101010 (18.4:1), ink on highlighter 17.2:1, tab green #2F6B3A (6.2:1). Dark: #1C1F1A ground, text #ECECE6 (14.1:1), highlighter as text #DDF250 (13.4:1).
+
+**Phone wireframe.**
+```
++--------------------------------------+
+|[Leave]  ████████████████            |  <- Leave is a black bar, top left
+|                                      |
+|  Being managed out                   |  <- Gloock 52px
+|  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ highlighter          |
+|  Being managed out means ...         |
+|                                    |A|  <- exhibit tabs on the right
+|  They say:  "We're restructuring     |B|     edge, lower half (contents,
+|  your role."                         |C|     search, modes)
+|  It means: ██████████████████  <-wipe|
++--------------------------------------+
+```
+
+**Motion plan.** Wipe is driven by the finger (scrubbed timeline); headings get a highlighter stroke scrubbed on scroll. Reduced motion: strokes are drawn in place, no bars.
+
+**Discreet mode.** Bars, tabs and highlighter disappear: a plain memo.
+
+**Stance risk.** High. Hiding the meaning, even for a second, adds a step for a frightened reader, and black bars on a work screen look like something to hide. A legal-thriller costume. The black ground plus one bright accent is also close to a known generated look.
+
+### C. Broadside
+
+**Concept.** The rights you're owed, printed big enough to read from across the break room.
+
+**Budget.**
+- Lead style: two-colour wood-type letterpress (black and vermilion), slight misregistration, coarse halftone on plates.
+- Signature move: **The strike.** When a reader reaches a step, a press impression prints it onto the sheet (scroll-scrubbed: the type scales from 1.04 to 1 and the ink darkens, with a 1px red offset that settles).
+- Type: **League Gothic** at very large sizes for heads; **Crimson Text** for reading.
+- Accent: vermilion #C8211A (4.8:1 on the sheet, large text only). Safety moves to a black plate with white type (18.4:1), so red no longer means safety here.
+- Effects per screen: press strike, misregistration, halftone.
+
+**Palette.** Light: sheet #ECECE4, black #141414 (15.5:1). Dark: #22100E ground, text #F1E9E4 (15.3:1), red #FF6B5E (6.5:1).
+
+**Phone wireframe.**
+```
++--------------------------------------+
+| ███ LEAVE ███ (black plate, full row)|
+|  BEING MANAGED                       |  <- League Gothic 96px, red
+|  OUT                                 |     offset under black
+|  .................halftone plate..... |
+|  Step 1 struck into the sheet        |
+| [ Contents ][ Search ][ Steps only ] |  <- ticket row, bottom
++--------------------------------------+
+```
+
+**Discreet mode.** Wood type falls back to 18px Crimson Text, red goes, halftone plates go.
+
+**Stance risk.** High on two counts. It is loud on a work screen at full strength, so Discreet carries the whole safety load. And the book lays out several routes (documentation, internal, collective, outside agencies, leaving well); a union-poster look tells the reader which one to pick.
+
+### Seed set aside: Night Shift
+I did not develop it. A flickering fluorescent tube reads as horror or surveillance to a frightened reader, the empty-office-at-2 a.m. image makes overwork look romantic, and its plates would be Hine's photographs of children at work (see the sources below). Its one good idea, a light that steadies when the reader acts, conflicts with "nothing scored or counted".
+
+### Steelman and pick
+| | Fit to the book | Distinct from siblings | Work-screen safe | Signature worth remembering | Stance risk (5 = low) | Total |
+|---|---|---|---|---|---|---|
+| A Carbon copy | 5 | 5 | 5 | 5 | 4 | 24 |
+| B Redacted | 4 | 4 | 3 | 4 | 2 | 17 |
+| C Broadside | 3 | 5 | 2 | 4 | 2 | 16 |
+
+**Recommendation: A.** It is the only direction whose memorable move is the book's own advice. It is distinct from the siblings at a 390px crop: a white-and-canary stack with blue ghost type, Public Sans Black titles, no top bar buttons, a stub at the bottom right. None of the other four books has that silhouette. Gate 2 still builds all three comps, as the brief says.
+
+---
+
+## Five image prompts (Ideogram or Gemini)
+
+These are written for A, because B and C carry their pictures in type and in the public-domain sources. Every prompt shares one style token so the set looks like the work of one person. Paste the token at the start of each prompt.
+
+**Style token `AW-CARBON`:** *Photographic still life, shot straight down or at a low 15-degree angle on a medium-format camera, soft single-source light, shallow depth of field, real paper fibres and carbon grain visible at full size, restrained palette of cool form white #F5F6F2, carbon ultramarine #1E3BB8, canary yellow #F4E37C, ink #16181F; no people, no faces, no hands. No text, no letters, no numbers, no logos, no watermark, no legible writing of any kind; any marks on paper are abstract struck dashes only.*
+
+Make each prompt in four renders: light and dark, at **9:16 (1080x1920)** and **16:9 (2560x1440)**. File names: `design/atwill-v2/assets/<name>-{light,dark}-{9x16,16x9}.png`.
+
+1. **`hero-stack`: hero plate.** `AW-CARBON`. A three-part carbon form set (white top sheet, canary second sheet, a sheet of ultramarine carbon paper between them) lying slightly fanned on a plain desk surface; the top sheet's lower right corner is curled up to show the blue carbon impression underneath, made of abstract struck dashes in rows. Composition: the stack fills the lower 55% of the frame; the upper 45% is empty, even desk surface for the title (9:16). For 16:9: the stack sits in the right 50%, the left half is empty surface for the title. **Light:** north daylight from the upper left, white laminate desk #ECEEE8, soft long shadow. **Dark:** a single warm desk lamp from the right, a deep navy desk surface #121833, the carbon blue glowing slightly in the light, paper edges bright.
+
+2. **`carbon-sheet`: the signature object.** `AW-CARBON`. One sheet of used ultramarine carbon paper, lying flat, seen straight from above, with the ghost of struck marks (abstract dashes, reversed, no characters) and two soft creases. Isolated, edge to edge on flat colour for layering: **light** on flat #F5F6F2, **dark** on flat #121833. Even, shadowless light. 9:16: sheet fills the frame with 6% margin; 16:9: the sheet turned landscape, same margin.
+
+3. **`interlude-stamp`: chapter interlude, Part III "The machinery".** `AW-CARBON`. A plain wooden-handled rubber stamp caught a centimetre above a sheet of form white paper, its face blank (no characters), a fresh ultramarine impression of a plain rectangle beside it on the paper, an open ink pad at the edge. Composition: object in the lower third, the upper two thirds clear (9:16); object at right third, left two thirds clear (16:9). **Light:** cool daylight, crisp shadow. **Dark:** lamp-lit from below-right, navy ground #121833, the blue ink wet and catching light.
+
+4. **`interlude-folder`: chapter interlude, Part VI "Your options" (leaving well).** `AW-CARBON`. On the corner of an empty desk: a plain grey card folder, slightly open, holding a neat stack of blue carbon copies held with one rubber band, a set of keys beside it, a coat sleeve just entering the frame edge (fabric only, no person). Composition: objects low and left, the rest open and quiet (9:16); objects in the left third (16:9). **Light:** late-afternoon window light, long soft shadow, calm not bleak. **Dark:** dusk blue window light #121833 with one warm lamp spill on the folder.
+
+5. **`texture-flimsy`: texture.** `AW-CARBON`. A macro of thin onionskin copy paper (flimsy) with a faint, uneven ultramarine carbon transfer haze, no marks, no characters, seamless and tileable, flat even light, no vignette. **Light:** paper #F5F6F2 with blue haze at 6 to 10% strength. **Dark:** carbon-paper surface #121833 with fine lighter grain. 9:16 and 16:9 as tiles; also export a 1024x1024 tile if the tool allows.
+
+Art budget: the hero plus one interlude on a page, as AVIF at about 120 to 180 KB each for the phone crop, keeps a page under the 500 KB cap with room for the texture (about 20 KB).
+
+---
+
+## Five public-domain sources (verified today, 14 Dec 2026)
+
+Downloaded to `design/atwill-v2/assets/pd/` and logged in `ASSETS.md`. Each was checked at its source, not taken from the brief.
+
+1. **Bundy time recorder patents.** US 393,205 (W. L. Bundy, "Time Recorder", patented 20 Nov 1888) and US 671,125 (W. Le G. Bundy, "Time-Recorder", patented 2 Apr 1901). US patents are public domain. Google Patents pages answered 200; sheet 1 of each saved as a 200 dpi PNG. The 1901 sheet (a tall-case clock) is the stronger plate. Use: Part III, "The machinery", as a documentary plate only.
+2. **Lewis Hine, National Child Labor Committee collection, Library of Congress.** The LOC item JSON returns "No known restrictions on publication." Saved: "Whistle blows noon, Opelika Cotton Mill" (1914) and "Messengers at the main office, Postal Telegraph Co., ... turning in their uniforms at close of the day" (1910). **Flag:** almost every image in this collection is of a child at work. At Will is about adults, and putting real children's faces on it as decoration is a stance problem (question 2).
+3. **Public Domain Review, Hine's composite photographs (1913).** Page answers 200. These are LOC images in the same collection, so the rights line in item 2 covers them; nothing extra downloaded (same flag).
+4. **Taylor, *The Principles of Scientific Management*.** archive.org item `principlesofscie1911tayl`. Correction to the brief: the scan was contributed by the Harold B. Lee Library (Brigham Young University), not Prelinger, and the item carries no copyright flag. It is public domain anyway: published in the US in 1911 (this scan is the 1913 Harper printing). The book has no charts; the usable piece is the title page, saved at 200 dpi.
+5. **My fifth: William Hogarth, *The Fellow 'Prentices at their Looms*, Industry and Idleness, plate 1 (1747).** The Metropolitan Museum of Art, object 399838. Verified through the Met's own collection API: `isPublicDomain: true`, which is the Met's Open Access (CC0) flag; image `DP825269.jpg` downloaded and reduced to 2560px. Why it fits: a 1747 engraving about two apprentices under one master, one praised and one ruined. It is the oldest picture of "the job decides who you are". Use: Part IV, "Who is doing it".
+
+---
+
+## Safety contract (unchanged in every direction)
+Leave is the first tab stop on every page; with scripts it blanks and replaces the page (about:blank); without scripts it is a real link to weather.gov. Escape twice leaves. Discreet mode sets the tab title to "Reading". Search sends nothing (words after "#", wiped). Nothing stored. Help footer "In danger now? Call" on every page; numbers tap to call; nothing scored or counted; fill-in sheets save nothing. The safety page (`if-youre-not-safe-at-work`) stays art-light in every direction: no plate, no signature move, the three call tiles first.
+
+**Proposed new line for fill-in sheets (needs owner approval, text is frozen):** "Fill this in on your own phone, not a work computer or work phone."
+
+## Known defects to fix in the new skin (section 6 of the brief)
+- At 1440x800 the rail's last link sits under the rail's Leave block: A has no rail card, so this goes away; check in Gate 2 screenshots.
+- Cover at the top of the index against S9 ("covers stay at the foot"): question 4.
+- Second `theme-color` for dark with a media query: in the skin.
+- `©` and `✕` missing from the Spectral subsets: new fonts get every character the text uses checked against their cmap before Gate 2 comps.
+- "Last reviewed" on chapters is the build date, not a review date. That is the engine; flagged to the owner here, wording not changed.
+
+## Engine requests (none yet)
+None at Gate 1. If the stub-at-the-bottom layout needs the engine's bar markup moved, it will be written here as a default-off skin switch and the work will stop for the owner.
+
+## Not checked at this gate
+- No comp exists, so nothing new has been looked at in a browser; only the baseline sheet.
+- Fonts' character coverage, page weight and LCP: Gate 2.
+- The other three sessions' new designs: I can only compare against their current live builds.
