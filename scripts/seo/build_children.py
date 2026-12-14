@@ -197,6 +197,13 @@ def kid_page(path, c):
     art["class"] = "kid-mission"
     art.append(BeautifulSoup(S.give_heading_ids(str(kid))[0], "html.parser"))
     soup.find("article").replace_with(art)
+    # the mission's own "Next mission" button pointed at #chN, which only exists in the one-page index
+    nx = soup.select_one('a[rel="next"]')
+    for b in art.select("a.next-btn"):
+        if nx and nx.get("href"):
+            b["href"] = nx["href"]
+        else:
+            b.decompose()
     # the plain-words box becomes Shaela's speech bubble, right under the mission card
     plain = main.select_one("section.plain")
     if plain:

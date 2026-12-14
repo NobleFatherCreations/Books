@@ -147,7 +147,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [x] 2026-12-08 `scripts/credit-scan.py` still scans only `library/scale/index.html` (2,313 words) though the book is multi-page: point it at `library/scale/**/*.html` in the Weighing round, as done for Long After on 8 Dec.
 - Live check 8 Dec: MATCH 0/73; Netlify 2026-12-07 `6b16ac8096`; cover = MATCH (live = HEAD)
 - [x] 2026-12-08 (v5.7, built, not deployed) Credits: a scan of all 73 pages found more than the 6 Dec audit. Now credited where each term is explained (gaslighting, confirmation bias, halo effect, love bombing, flying monkeys, coercive control), on 8 A to Z entries, and in a new "Terms and who coined them" list (How to use this book), with matching Sources. Tier A terms still flagged are only Pattern Decoder link labels (the Decoder page carries the credit).
-- [ ] Nobody has read the 7 Dec tone edits or the 61 rhymes yet — owner read pending.
+- [x] Nobody has read the 7 Dec tone edits or the 61 rhymes yet — owner read pending. (rhyme samples read 13 Dec; owner chose 1a, the rhymes ship)
 - [ ] Test on real Safari / real phone.
 - [x] 2026-12-08 Swan and Snow figure checked: 108 women, violence in the previous six months, about a third classed as victims (NCJRS abstract). Matches the text.
 - [x] 2026-12-08 Kahneman and Klein 2009 now named at its claim in the-gut-sensor-or-smoke-alarm.
@@ -158,7 +158,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 - [ ] `scripts/book/voice-check.py` is stale (flags tool cards); text gate only guards future drift.
 - [x] 2026-12-08 The book's own meta description and llms.txt are fine. The broken line is in `hub/llms.txt` (The Weighing's tagline repeated); `build_site.py` llms() regenerates it from the current index: fix in the homepage round.
 
-- [ ] Readability report: most chapters now end on the 7 Dec rhyme couplet (a `::: pull` block), so the handoff check reads 6/68 (was 67/68). The handoff paragraph is still there, just before the rhyme. Owner read of the rhymes decides.
+- [x] Readability report: most chapters now end on the 7 Dec rhyme couplet (owner kept the rhymes, 13 Dec) (a `::: pull` block), so the handoff check reads 6/68 (was 67/68). The handoff paragraph is still there, just before the rhyme. Owner read of the rhymes decides.
 - [ ] Browser gates for v5.7 (screenshots, axe, perf): not run on 8 Dec (no Chromium). Run `bash scripts/scale-pipeline.sh` before deploy.
 
 ### The Long After
@@ -355,7 +355,7 @@ Meta descriptions, privacy facts line, licence, contact, corrections, profession
 
 ## Owner's answers, round 2 (13 Dec 2026, Shae in the main chat)
 His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8 a 9 b 10 a 11 a 12 no idea 13 a 14 check because I put disclaimers -"
-- [ ] The Weighing: send him a few rhyme samples (68 couplets in content/scale-v2) before deploy; he judges from those.
+- [x] The Weighing: send him a few rhyme samples (68 couplets in content/scale-v2) before deploy; he judges from those. (samples sent 13 Dec; owner answered 1a: the rhymes ship)
 - Fracture and Sacred Divide: no first-screen help line; it stays lower down (answered, closes the [YOU] lines).
 - Fracture political tone: keep as is ("it's all open public knowledge").
 - Playground "Shaela": invented name, keep.
