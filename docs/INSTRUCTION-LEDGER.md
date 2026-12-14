@@ -25,7 +25,7 @@ All of them, worst first: Not done, then Partly done, then Not verified, then He
 
 | Your words | Book or books | Proof / what is missing |
 |---|---|---|
-| Same message: "Design perfect psychological tone ... around this audience" | The Repair | No design work on the remake; it is held with the other remakes. |
+| Same message: "Design perfect psychological tone ... around this audience" | The Repair | No design work on the remake. You said on 14 Dec that Claude Code handles design, so it is not started here. |
 | Round 3, "15a": put the Noble Codex source in Books, just for me | Noble Codex | Nothing in other/ (only reaction-map). The notes say it lives only in the old session that built it. |
 | Round 3, "11": up-to-date share image | Homepage | The homepage share image (hub/og.png) was put back as it was, not redrawn. |
 | Round 1, "3a": a private preview link for each book | All books | No preview was made for any book. |
@@ -99,7 +99,7 @@ All of them, worst first: Not done, then Partly done, then Not verified, then He
 | Round 1, "4 a": The Long After goes first | The Long After | docs/STATUS.md (8 Dec) shows no deploy since; nothing from this round is live. |
 | "getting all books fixed and deployed one by one" (8 Dec) | The Weighing | No deploy since 8 Dec (docs/STATUS.md). |
 | "getting all books fixed and deployed one by one" (8 Dec) | Pattern Decoder | No deploy since 8 Dec. |
-| "getting all books fixed and deployed one by one" (8 Dec) | The Repair | Held by Claude on 14 Dec until you choose: remake first, or ship the fixed v4. |
+| "getting all books fixed and deployed one by one" (8 Dec) | The Repair | Held: you chose the remake (14 Dec). Nothing deploys until you review it and say "deploy The Repair". |
 | "getting all books fixed and deployed one by one" (8 Dec) | The Sovereign Divine Feminine | No deploy since 8 Dec. |
 | "getting all books fixed and deployed one by one" (8 Dec) | Playground Protectors | No deploy since 8 Dec. |
 | "getting all books fixed and deployed one by one" (8 Dec) | The Festie Codex | No deploy since 8 Dec. |
@@ -176,8 +176,8 @@ All of them, worst first: Not done, then Partly done, then Not verified, then He
 | Round 4, "1 add it to divine fem and repair" (Leave button) | The Repair | **Done** | Leave button on index.html and on 48 chapter pages plus contents. |
 | "why did you overlook the repair?" (14 Dec) | The Repair | **Partly done** | A remake was started only after you asked. It was the one book never remade. |
 | "start building the repair into its fullest best version ... for the reader who would read it (narcissists or manipulators) ... does not sugar coat anything" (14 Dec) | The Repair | **Partly done** | content/repair-v2 plans 91 chapters; 19 are written in the new voice so far (14 Dec) and the rest are being written file by file. The preview build library/_undeployed/repair-v5 has no email, AI or review line, help footer or not-professional line yet. Work is held. |
-| Same message: "Design perfect psychological tone ... around this audience" | The Repair | **Not done** | No design work on the remake; it is held with the other remakes. |
-| "getting all books fixed and deployed one by one" (8 Dec) | The Repair | **Held** | Held by Claude on 14 Dec until you choose: remake first, or ship the fixed v4. |
+| Same message: "Design perfect psychological tone ... around this audience" | The Repair | **Not done** | No design work on the remake. You said on 14 Dec that Claude Code handles design, so it is not started here. |
+| "getting all books fixed and deployed one by one" (8 Dec) | The Repair | **Held** | Held: you chose the remake (14 Dec). Nothing deploys until you review it and say "deploy The Repair". |
 
 #### The Sovereign Divine Feminine
 
