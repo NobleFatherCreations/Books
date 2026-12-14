@@ -329,12 +329,46 @@ def all_html():
     return simple("The whole book on one page", f"{K.BOOK['title']}, every chapter on one page.", f"{URL}/all", inner, robots="noindex, follow")
 
 
+def _src_key(t):
+    return re.sub(r"[^a-z0-9]+", " ", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t).lower()).strip()
+
+
+def sources_html():
+    """Every source in the book on one page, each with the chapters that cite it (14 Dec 2026; the pattern The Weighing
+    and The Long After already had). Web addresses are links (shell.autolink)."""
+    seen = {}
+    for s in ORDER:
+        _, src = split_sources(META_BODY[s])
+        for line in src.splitlines():
+            m = re.match(r"^\s*(?:[-*]|\d+\.)\s+(.*\S)\s*$", line)
+            if m:
+                e = seen.setdefault(_src_key(m.group(1)), [m.group(1), []])
+                if s not in e[1]:
+                    e[1].append(s)
+    items = sorted(seen.values(), key=lambda e: _src_key(e[0]))
+    t = K.BOOK["title"]
+    lis = "".join(f'<li>{inline(e[0])} <span class="cited">Cited in: '
+                  + ", ".join(f'<a href="{BASE}/{s}">{html.escape(CH[s]["title"])}</a>' for s in e[1]) + "</span></li>" for e in items)
+    inner = (f'<p class="lede">Every source named in the chapters of {html.escape(t)}, {len(items)} in all, in one list. '
+             'Each one says which chapters use it, and links to the original where it is online.</p>'
+             '<style>.srclist{padding-left:1.4em}.srclist li{margin:.8em 0}.srclist a{overflow-wrap:anywhere}'
+             '.srclist .cited{display:block;color:var(--fg2);font-size:.9em}</style>'
+             f'<ol class="srclist">{lis}</ol>'
+             f'<p class="notice" style="margin-top:28px">{K.BOOK["notice_short"]} <a href="{BASE}/{K.ABOUT_SLUG}">Full notice</a>.</p>')
+    graph = [{"@type": "CollectionPage", "@id": URL + "/sources", "url": URL + "/sources", "name": f"{t}: Sources",
+              "isPartOf": {"@id": URL + "#book"}, "inLanguage": "en", "dateModified": S.TODAY},
+             S.crumbs_ld([("Noble Father Creations", S.DOMAIN + "/"), (t, URL), ("Sources", URL + "/sources")]), S.PERSON, S.ORG]
+    return simple("Sources", f"Every source cited in {t}, {len(items)} in all, with links and the chapters that use each one.",
+                  URL + "/sources", inner, ld={"@context": "https://schema.org", "@graph": graph}), len(items)
+
+
 def contents_html():
     t = K.BOOK["title"]
     hid, htxt = K.PARTS_HEADING
     tools = f'<h2 id="toolbox">Toolbox</h2>{tools_list()}' if "tools" in PARTS else ""
     inner = (f'<p class="lede">Every chapter of {t}, by part. {len(ORDER) if getattr(K, "COUNT_ALL", False) else len([s for s in ORDER if CH[s]["part"] not in ("start","tools")])} chapters, free to read.</p>'
              f'<h2 id="{hid}" style="font:400 1.6rem/1.2 var(--disp);color:#fff">{htxt}</h2>{contents_list()}{tools}'
+             f'<p style="margin-top:28px"><a href="{BASE}/sources">Every source in the book, in one list</a></p>'
              f'<p class="notice" style="margin-top:28px">{K.BOOK["notice_short"]} <a href="{BASE}/{K.ABOUT_SLUG}">Full notice</a>.</p>')
     graph = [{"@type": "CollectionPage", "@id": URL + "/contents", "url": URL + "/contents", "name": f"{t}: Every Chapter",
               "isPartOf": {"@id": URL + "#book"}, "inLanguage": "en", "dateModified": S.TODAY,
@@ -379,7 +413,7 @@ def main(argv):
                         "", hj, count=1, flags=re.S)   # every internal link 190ms behind a veil the skin never shows
         assert n == 1, "HOUSE_VEIL: the house veil's click handler was not found; check scripts/book/shell.py house()"
         HOUSE = (hc, hh, hj, beacon)
-    keep ={"index.html", "contents.html", "search.html", "all.html", "AUDIT.md", "DESIGN-STATE.md", "qa.js"} | set(getattr(K, "KEEP", ()))
+    keep ={"index.html", "contents.html", "search.html", "all.html", "sources.html", "AUDIT.md", "DESIGN-STATE.md", "qa.js"} | set(getattr(K, "KEEP", ()))
     for i, s in enumerate(ORDER, 1):
         S.write(OUT / f"{s}.html", page(s, chs[s], i))
         keep.add(f"{s}.html")
@@ -389,15 +423,17 @@ def main(argv):
     S.write(OUT / "contents.html", contents_html())
     S.write(OUT / "search.html", search_html())
     S.write(OUT / "all.html", all_html())
+    src_page, n_src = sources_html()
+    S.write(OUT / "sources.html", src_page)
     stale = [f.name for f in OUT.glob("*.html") if f.name not in keep]
     for n in stale:
         (OUT / n).unlink()
-    urls = [URL, URL + "/contents"] + [f"{URL}/{s}" for s in ORDER]
+    urls = [URL, URL + "/contents", URL + "/sources"] + [f"{URL}/{s}" for s in ORDER]
     S.write(OUT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "".join(f"  <url><loc>{u}</loc><lastmod>{S.TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     if "--og" in argv and hasattr(K, "share_card"):
         K.share_card()
-    print(f"{SLUG} {K.BOOK['version']}: {len(ORDER)} pages + index, contents, search, all; {len(stale)} stale pages removed; sitemap {len(urls)} URLs")
+    print(f"{SLUG} {K.BOOK['version']}: {len(ORDER)} pages + index, contents, search, all, sources ({n_src}); {len(stale)} stale pages removed; sitemap {len(urls)} URLs")
 
 
 if __name__ == "__main__":
