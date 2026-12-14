@@ -24,7 +24,7 @@ from bs4 import BeautifulSoup
 OUT = S.ROOT / "library/faith"
 CONTACT = "dapperdadnfc@gmail.com"
 BOOK = {
-    "slug": "faith", "title": "The Sacred Divide", "version": "v6.1",
+    "slug": "faith", "title": "The Sacred Divide", "version": "v6.2",
     "fonts": ["Codex Display", "Newsreader"],
     "theme": {"scheme": "dark", "bg": "#141010", "fg": "#ECE4D6", "fg2": "#BCB1A0", "panel": "#1E1817",
               "line": "#2E2624", "glow": "#33231a", "acc": "#C9A35B", "accink": "#141010",
@@ -152,7 +152,9 @@ def promote_h4(h):
 
 
 TAG = re.compile(r'[ \t]*<(?:meta|link)\b[^>]*\bdata-seo\b[^>]*>\n?|[ \t]*<script type="application/ld\+json" data-seo>.*?</script>\n?|'
-                 r'\n?<(section|aside) id="notice" data-seo-block.*?</\1>|\n?<aside data-seo-block.*?</aside>|<p data-seo-block[^>]*>.*?</p>', re.S)
+                 r'\n?<(section|aside)\b[^>]*\bdata-seo-block\b[^>]*>.*?</\1>|<p\b[^>]*\bdata-seo-block\b[^>]*>.*?</p>', re.S)
+# (14 Dec) matches the marker in any attribute order and as data-seo-block="" too: decoder_links re-serializes <main>
+# with BeautifulSoup, which rewrote the bare marker, so a second run stacked a second copy of every credit line.
 
 
 def head_block(title, desc, url, ld, og_type):
@@ -294,6 +296,11 @@ def main():
     v61 = ('<span class="ver">v6.1 — 2026-12-08</span><ul><li>Each technique now says where its name comes from, with the '
            'researchers who named it, and the notice on the front page names who coined the other ideas these pages use.</li><li>Tables explain what a dash means, long paragraphs are split for easier reading, '
            'and every page carries the corrections address and the privacy facts.</li></ul>\n')
+    v62 = ('<span class="ver">v6.2 — 2026-12-14</span><ul><li>Where a page names a known control tactic, the first mention links '
+           'to its entry in the Pattern Decoder.</li><li>The earlier single-page reference edition is back at its address, with one '
+           'correction carried over, and a new share picture for links.</li></ul>\n')
+    if "v6.2 — 2026-12-14" not in h:
+        h = h.replace('<span class="ver">v6.1 — 2026-12-08</span>', v62 + '<span class="ver">v6.1 — 2026-12-08</span>', 1)
     if "v6.1 — 2026-12-08" not in h:
         h = h.replace('<span class="ver">v6 — 2026-11-08</span>', v61 + '<span class="ver">v6 — 2026-11-08</span>', 1)
     if "v6 — 2026-11-08" not in h:

@@ -26,7 +26,7 @@ from pathlib import Path as _Path
 from urllib.parse import quote as _quote
 
 BOOK = {
-    "slug": "silence", "title": "The Silence", "version": "v5",
+    "slug": "silence", "title": "The Silence", "version": "v5.1",
     "published": "2026-09-01",
     "description": ("A free US guide for men in coercive relationships: what abuse by a partner looks like, why it's so "
                     "hard to say, what help exists, the law, and what to do next."),
@@ -494,6 +494,7 @@ def index_html():
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
             f'<figure class="art"><img src="{BASE}/cover.webp" width="720" height="1073" loading="lazy" decoding="async" '
             'alt="The Silence by Shae Stovell, book cover"></figure>'
+            f'<p class="lede"><b>v5.1 · 14 December 2026.</b> Every web address in the sources is now a link, and a new <a href="{BASE}/sources">Sources</a> page lists every source in the book with the chapters that use it. A new share picture for links.</p>'
             f'<p class="lede"><b>v5 · December 2026.</b> Rewritten for US readers and expanded to {len(PLAN["chapters"])} chapters: '
             'every legal line names federal law or the state it means, each chapter opens with a two-minute version and ends with '
             'one small step, replies you can copy, questions to check yourself, printable sheets, links to the matching patterns '

@@ -17,7 +17,9 @@ Done in the repo (each needs "deploy <book>" to reach readers):
 - [ ] Researched sources still missing (claims need real citations, never invented): Feminine (none), Playground Protectors ("Grown-up corner" names Kipling Williams, Neff, Haidt without sources), Festie Bible (none). One book at a time.
 - [ ] Still unsourced live claims: "bliss point" (Fractal), "three to five seconds" (Playground), "same brain regions" (5 pages); Fracture has no 988 near the Instagram suicidal-ideation passage; Codex "concern troll" uncredited.
 - [ ] The Weighing: italic titles on the Sources page can show in a different face on a first visit (`font-display:optional` on Crimson Pro); check on a phone.
-- Redeploy list for this pass: silence, atwill, slowtake, loop, scale, faith, and every book for its new card (feminine, children, festival, wook, fractal, fracture, longafter, playbook).
+- [x] DEPLOYED 14 Dec (owner: "Only the 6"): silence v5.1, atwill v5.1, slowtake v5.1, loop v5.1, faith v6.2 (PDFs carried, /faith/codex live again), each MATCH after deploy. scale v5.8: pending its guard.
+- [ ] Still to deploy for the new share card only: feminine, children, festival, wook, fractal, fracture, longafter, playbook (owner chose "only the 6" this round).
+- [x] Bug caught before deploy: the Sacred Divide builder stacked a second credit line on rerun (BeautifulSoup rewrote its marker); fixed + release-check row.
 
 ## Remake redesign prep (14 Dec)
 - [x] Engine hook `POST(kind, slug, html)` added to `build_book.py` (default off; At Will and Loop rebuild byte-identical) so a v2 skin can rebuild the shared chrome without engine edits. Shared brief: `docs/REMAKE-DESIGN-CORE.md`.
