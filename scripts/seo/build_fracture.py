@@ -42,6 +42,18 @@ RELATED = [("fractal", "The Fractal", "The where and the how: one manipulation p
            ("loop", "The Loop", "The machine that learns you: algorithms, ad auctions and dark patterns")]
 
 
+
+# Links for the book's own citations (14 Dec 2026): each one found and checked (resolves, and matches the cited work) in
+# content/fracture-source-links.json. Citations without a checked link stay plain text; the citation words never change.
+import json as _json
+LINKS = {e["citation"]: e["url"] for e in _json.loads((S.ROOT / "content/fracture-source-links.json").read_text())
+         if e.get("url") and e.get("verified")}
+
+
+def _link(t):
+    u = LINKS.get(t)
+    return f' <a href="{S.esc(u)}" rel="noopener" style="overflow-wrap:anywhere">{S.esc(u)}</a>' if u else ""
+
 def episodes(h):
     soup = BeautifulSoup(h, "html.parser")
     secs = soup.select("section.ep")
@@ -77,9 +89,9 @@ def episodes(h):
         if c["src"] is not None:
             ol = c["src"].select_one("ol")
             items = [li.get_text(" ", strip=True) for li in ol.select("li")]
-            c["sources_html"] = ("<ol>" + "".join(f"<li><cite>{S.esc(t)}</cite></li>" for t in items) + "</ol>"
+            c["sources_html"] = ("<ol>" + "".join(f"<li><cite>{S.esc(t)}</cite>{_link(t)}</li>" for t in items) + "</ol>"
                                  f'<p><a href="/fracture#sources">All 195 sources for the series</a></p>')
-            c["citations"] = [{"@type": "CreativeWork", "name": S.clip(t, 200)} for t in items]
+            c["citations"] = [dict({"@type": "CreativeWork", "name": S.clip(t, 200)}, **({"url": LINKS[t]} if LINKS.get(t) else {})) for t in items]
         elif c["eyebrow"] in ("Episode 9", "Episode 10"):
             c["sources_html"] = ('<p>The book itself notes that sources are not yet attached to this episode. '
                                  '<a href="/fracture#sources">See the full source list for the series</a>.</p>')
