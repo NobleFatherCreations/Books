@@ -31,3 +31,10 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Sexual coercion** (survey definition): CDC National Intimate Partner and Sexual Violence Survey (NISVS); no single coiner checked. https://www.cdc.gov/nisvs/faq/ (sex-pressure-and-consent)
 - **Reproductive and sexual coercion** (clinical definition): American College of Obstetricians and Gynecologists, Committee Opinion 554, 2013. No originator of "reproductive coercion" verified; Miller and others (2010) used "reproductive control". https://www.obgyn.net/view/acog-recommends-screening-reproductive-coercion (sex-pressure-and-consent)
 - **Danger Assessment**: Jacquelyn C. Campbell (already logged under 02-ii-a). (threats-intimidation-and-violence)
+
+### 03-iii-a
+- **Mnemic neglect** (poorer recall of self-threatening feedback than the same feedback about another person): Constantine Sedikides and Jeffrey D. Green, first tested 2000 per their 2016 review (Sedikides, Green, Saunders, Skowronski and Zengel, European Review of Social Psychology 27(1), 2016). https://eprints.soton.ac.uk/392660 (the-inventory)
+- **Techniques of neutralization**: Gresham M. Sykes and David Matza, 1957, American Sociological Review 22(6):664-670. https://doi.org/10.2307/2089195 ; read via Copes and Maruna (2010) https://study.sagepub.com/system/files/Sykes,_Gresham_M.,_and_David_Matza_-_Techniques_of_Neutralization.pdf (the-ones-you-knew-about-at-the-time)
+- **Solomon's paradox** (wiser reasoning about others' problems than one's own) and **self-distancing** as its remedy: Igor Grossmann and Ethan Kross, 2014, Psychological Science 25(8). Self-distancing as a construct predates the paper (Kross and colleagues; originator and year not checked here). https://pubmed.ncbi.nlm.nih.gov/24916084/ (the-pattern-youd-name-instantly-in-someone-else)
+- **Danger Assessment**: Jacquelyn C. Campbell (already logged under 02-ii-a). (your-own-file)
+- Finding, not a coined term: intentions versus actions in self-assessment, Justin Kruger and Thomas Gilovich, 2004. https://pubmed.ncbi.nlm.nih.gov/15030624 (the-pattern-youd-name-instantly-in-someone-else)

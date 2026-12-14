@@ -640,8 +640,14 @@
    "title": "The inventory",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to take accountability for hurting someone",
+    "how to face what I did",
+    "write down what I did wrong"
+   ],
+   "decoder": [
+    "minimization"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -655,8 +661,14 @@
    "title": "The ones you knew about at the time",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "why do I do things I know are wrong",
+    "why do I hurt the people I love",
+    "techniques of neutralization"
+   ],
+   "decoder": [
+    "blame-shifting"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -670,7 +682,11 @@
    "title": "The ones you didn’t",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "intent vs impact",
+    "I didn't realize I was hurting her",
+    "how was I supposed to know"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -685,8 +701,14 @@
    "title": "The pattern you’d name instantly in someone else",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "would I call it abuse if a friend did it",
+    "how to see my own behavior objectively",
+    "Solomon's paradox"
+   ],
+   "decoder": [
+    "retroactive-justification"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -700,8 +722,15 @@
    "title": "Your own file",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "is my behavior a pattern",
+    "signs abuse is escalating",
+    "one bad fight or a pattern"
+   ],
+   "decoder": [
+    "punishment-of-boundaries",
+    "tone-policing"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
