@@ -102,3 +102,10 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Apparently irrelevant decisions** (also called seemingly irrelevant decisions): Marlatt and Gordon's relapse-prevention model, quoted from Larimer, Palmer and Marlatt, 1999. https://pmc.ncbi.nlm.nih.gov/articles/PMC6760427 (warning-signs-before-a-slip)
 - **Accountability partner**: everyday phrase, no coiner; used in who-has-to-know's short line and seo only, so it doesn't compete with the defined term "accountability" (what-accountability-means).
 - Decoder page names only, linked, no originator checked: Withholding / silent treatment, Stonewalling, Pity plays, Revisionist history, Flying monkeys / proxy recruitment, Minimization.
+
+### 09-ix
+- **Battering Intervention and Prevention Programs**: the Hotline's name for the programs; no coiner claimed. https://www.thehotline.org/?p=550 (finding-real-help)
+- **Intimate partner abuse education programs**: Massachusetts' official term (Department of Public Health). https://www.mass.gov/info-details/intimate-partner-abuse-education-program-services (finding-real-help)
+- **Duluth model**: Domestic Abuse Intervention Programs, Duluth (already logged; named again in batterer-intervention-programs).
+- **Twelve Steps**, step nine amends and its "except when to do so would injure them or others" exception: Alcoholics Anonymous; the steps first appeared in the book *Alcoholics Anonymous* (year not checked here). https://www.aa.org/the-twelve-steps (drinking-drugs-and-stopping)
+- Decoder page names only, linked, no originator checked: Weaponized therapy speak, Accountability reset, Malicious compliance, False equivalence.

@@ -1622,8 +1622,14 @@
    "title": "Finding real help",
    "minutes": 10,
    "keyword": "help for abusive men",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "help for abusers who want to change",
+    "how to stop being abusive",
+    "abusive behavior counseling near me"
+   ],
+   "decoder": [
+    "weaponized-therapy-speak"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1637,8 +1643,14 @@
    "title": "Batterer intervention programs",
    "minutes": 7,
    "keyword": "batterer intervention program",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "do batterer intervention programs work",
+    "what is a batterer intervention program",
+    "BIPP classes"
+   ],
+   "decoder": [
+    "accountability-reset"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1652,8 +1664,14 @@
    "title": "If a court sent you",
    "minutes": 7,
    "keyword": "court ordered domestic violence classes",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what happens if you don't complete batterers intervention program",
+    "52 week domestic violence class",
+    "court ordered domestic violence program requirements"
+   ],
+   "decoder": [
+    "malicious-compliance"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1667,9 +1685,14 @@
    "title": "Therapy: what helps and what makes it worse",
    "minutes": 7,
    "keyword": "couples counseling with an abusive partner",
-   "keywords2": [],
+   "keywords2": [
+    "couples therapy with an abusive partner",
+    "therapy for abusive behavior",
+    "should an abuser go to therapy"
+   ],
    "decoder": [
-    "weaponized-therapy-speak"
+    "weaponized-therapy-speak",
+    "false-equivalence"
    ],
    "heavy": false,
    "new": true,
@@ -1683,9 +1706,15 @@
    "n": 73,
    "title": "Drinking, drugs and stopping",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "alcohol and domestic violence",
+   "keywords2": [
+    "will getting sober stop the abuse",
+    "alcohol treatment and domestic violence",
+    "abusive when drunk"
+   ],
+   "decoder": [
+    "accountability-reset"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
