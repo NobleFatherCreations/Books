@@ -2041,9 +2041,16 @@
    "n": 89,
    "title": "For the person who was hurt",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "my ex says he's changed",
+   "keywords2": [
+    "my abuser says he is getting help",
+    "is my abusive ex really changing",
+    "ex using therapy words against me"
+   ],
+   "decoder": [
+    "weaponized-therapy-speak",
+    "darvo"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -2057,7 +2064,11 @@
    "title": "What this book might have wrong",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "do abuser programs work",
+    "can abusive people change research",
+    "evidence on domestic violence programs"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
@@ -2071,9 +2082,15 @@
    "n": 91,
    "title": "Terms and who coined them",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "who coined coercive control",
+   "keywords2": [
+    "who coined the term gaslighting",
+    "who coined DARVO",
+    "who coined emotional labor"
+   ],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",

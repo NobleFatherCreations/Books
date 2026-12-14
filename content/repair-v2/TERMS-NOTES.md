@@ -137,3 +137,9 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Exit one / exit two**: the book's own terms, defined in this-book-will-not-call-you-a-monster; used here as defined terms with a link (not-becoming-your-worst-month, what-you-can-still-be).
 - Findings, not coined terms: intention change versus behavior change (Thomas L. Webb and Paschal Sheeran, 2006) (the-people-who-use-this-book-as-a-shield); Bancroft's "vouchers" item, quoted from the Hotline reprint (not-becoming-your-worst-month).
 - Decoder page named and linked, originator not checked: Weaponized therapy speak (the-people-who-use-this-book-as-a-shield).
+
+### 12-back
+- terms-and-who-coined-them lists every entry above (01-i-a through 11-xi-b) with its hedge kept, grouped as control and abuse, how people explain what they did, change and help, and accountability and amends; Decoder-only names are listed as having no single coiner. No new coinages added.
+- **DARVO**: Jennifer J. Freyd, 1997 (re-checked on her page today: "introduced the term ... near the end of a 1997 publication"). https://www.jjfreyd.com/darvo (for-the-person-who-was-hurt)
+- **Weaponized therapy speak**: Decoder page name only, linked; no originator claimed (for-the-person-who-was-hurt).
+- **Moral licensing**: named in what-this-book-might-have-wrong only as a claim the book dropped (Xiao and others 2024 replication found no consistent effect); not credited as a term the book uses. https://pmc.ncbi.nlm.nih.gov/articles/PMC12372676/
