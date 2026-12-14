@@ -96,7 +96,7 @@ def patch_index(h, chs):
                   "anonymous visit counts through Cloudflare: no cookies, no personal data")
     lic = (f'<p class="foot-lic" style="font-size:.9375rem;line-height:1.6;opacity:.85;max-width:36rem;margin:24px auto 0">'
            f'{S.LICENSE_LINE} <a href="/fracture/contents">Read it episode by episode</a>.</p>')
-    h = re.sub(r'\n?<p class="foot-lic".*?</p>', "", h, flags=re.S)
+    h = re.sub(r'\n?[ \t]*<p class="foot-lic".*?</p>', "", h, flags=re.S)   # take the indent too, or each build adds a blank line (checklist pass, 13 Dec)
     h = h.replace('<p class="foot-mark">The Fracture</p>', '<p class="foot-mark">The Fracture</p>\n  ' + lic, 1)
     reply = ("Any individual or entity named may submit written response for consideration in companion materials.")
     contact = (reply + ' Corrections and responses: <a href="mailto:dapperdadnfc@gmail.com">dapperdadnfc@gmail.com</a>.')
