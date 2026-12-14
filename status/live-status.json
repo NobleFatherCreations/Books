@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14 04:14 UTC",
+ "checked": "2026-12-14 04:17 UTC",
  "quick": false,
  "sites": [
   {
@@ -562,7 +562,7 @@
    "title": "The Sovereign Divine Feminine: Free Guide to Manipulation Tactics",
    "url": "https://noblefathercreations.com/feminine",
    "repo": "library/feminine",
-   "ledgerVersion": "v6",
+   "ledgerVersion": "v6.1",
    "state": "MATCH",
    "pagesChecked": 48,
    "pagesDiffer": [],
@@ -581,7 +581,7 @@
    "title": "Playground Protectors: Free Kids&#x27; Book on Tricky People (Ages 5+)",
    "url": "https://noblefathercreations.com/children",
    "repo": "library/children",
-   "ledgerVersion": "v6",
+   "ledgerVersion": "v6.1",
    "state": "MATCH",
    "pagesChecked": 37,
    "pagesDiffer": [],
@@ -600,7 +600,7 @@
    "title": "The Festie Codex: Free Festival Safety &amp; Manipulation Guide",
    "url": "https://noblefathercreations.com/wook",
    "repo": "library/wook",
-   "ledgerVersion": "v15",
+   "ledgerVersion": "v15.1",
    "state": "MATCH",
    "pagesChecked": 66,
    "pagesDiffer": [],
@@ -659,7 +659,7 @@
    "title": "The Fracture: Who Received $50 Trillion (Free Book, 195 Sources)",
    "url": "https://noblefathercreations.com/fracture",
    "repo": "library/fracture",
-   "ledgerVersion": "v6",
+   "ledgerVersion": "v6.1",
    "state": "MATCH",
    "pagesChecked": 15,
    "pagesDiffer": [],
