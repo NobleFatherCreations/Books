@@ -1536,8 +1536,15 @@
    "title": "What to do with the urge",
    "minutes": 8,
    "keyword": "how to stop yelling at my wife",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to stop yelling at my husband",
+    "how to take a time out in an argument",
+    "how to walk away from an argument"
+   ],
+   "decoder": [
+    "withholding-silent-treatment",
+    "stonewalling"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1550,9 +1557,15 @@
    "n": 66,
    "title": "When you slip",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "relapse into old behavior",
+   "keywords2": [
+    "I yelled at my wife again",
+    "relapse prevention abusive behavior",
+    "abstinence violation effect"
+   ],
+   "decoder": [
+    "pity-plays"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1565,9 +1578,15 @@
    "n": 67,
    "title": "Warning signs before a slip",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "warning signs of relapse",
+   "keywords2": [
+    "signs of relapse in abusive relationship",
+    "relapse prevention plan anger",
+    "seemingly irrelevant decisions"
+   ],
+   "decoder": [
+    "revisionist-history"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1580,9 +1599,16 @@
    "n": 68,
    "title": "Who has to know",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "accountability partner",
+   "keywords2": [
+    "who to tell about abusing my partner",
+    "accountability partner for anger",
+    "should I tell my therapist I was abusive"
+   ],
+   "decoder": [
+    "flying-monkeys-proxy-recruitment",
+    "minimization"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",

@@ -92,3 +92,13 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Space for action**: used as one of Project Mirabal's indicators (Kelly and Westmarland, 2015); originator not confirmed, so the chapter attributes the phrase to the study only. https://safeguardingchildren.salford.gov.uk/media/1312/westmarland-project-mirabal.pdf (what-change-actually-takes)
 - **Situational strategies for self-control** (a review's framing, not a coined term here): Duckworth, Gendler and Gross, 2016. https://pmc.ncbi.nlm.nih.gov/articles/PMC4736542/ (removing-the-conditions)
 - Decoder page names only, linked, no originator checked: Apologies without repair, Accountability reset, Behavior control, Rage as regulation.
+
+### 08-viii-b
+- **Implementation intentions** (if-then plans): Peter M. Gollwitzer, 1999 (already logged under 04-iv-a; credited again at first use here); meta-analysis with Paschal Sheeran, 2006. https://www.socmot.uni-konstanz.de/sites/default/files/99_Gollwitzer_Implementation_Intentions.pdf ; https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f (what-to-do-with-the-urge)
+- **Flooding**: John M. Gottman (already logged under 08-viii-a; named here as "John Gottman's sense of the word"). (what-to-do-with-the-urge)
+- **Time out** (as taught in UK perpetrator programs; no coiner claimed): studied by Richard Wistow, Liz Kelly and Nicole Westmarland, 2017. https://durham-repository.worktribe.com/output/1393604 (what-to-do-with-the-urge, who-has-to-know)
+- **Abstinence violation effect**: G. Alan Marlatt and Judith R. Gordon; the chapter says they "wrote about" it in their 1985 book (Larimer and others cite Marlatt and Gordon 1980 and 1985; first use not confirmed). https://krimdok.uni-tuebingen.de/Record/27251005X ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6760427 (when-you-slip)
+- **Relapse prevention**, **lapse** versus **relapse**: Marlatt's cognitive-behavioral model, as summarized by Larimer, Palmer and Marlatt, 1999. https://pmc.ncbi.nlm.nih.gov/articles/PMC6760427 (when-you-slip, warning-signs-before-a-slip)
+- **Apparently irrelevant decisions** (also called seemingly irrelevant decisions): Marlatt and Gordon's relapse-prevention model, quoted from Larimer, Palmer and Marlatt, 1999. https://pmc.ncbi.nlm.nih.gov/articles/PMC6760427 (warning-signs-before-a-slip)
+- **Accountability partner**: everyday phrase, no coiner; used in who-has-to-know's short line and seo only, so it doesn't compete with the defined term "accountability" (what-accountability-means).
+- Decoder page names only, linked, no originator checked: Withholding / silent treatment, Stonewalling, Pity plays, Revisionist history, Flying monkeys / proxy recruitment, Minimization.
