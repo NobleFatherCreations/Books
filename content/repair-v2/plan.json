@@ -1897,10 +1897,15 @@
    "n": 82,
    "title": "Being wrong in public",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "reputation after abuse allegations",
+   "keywords2": [
+    "everyone knows I was abusive",
+    "will domestic violence show up on a background check",
+    "how to face people after abuse allegations"
+   ],
    "decoder": [
-    "smear-campaigns"
+    "smear-campaigns",
+    "legal-abuse"
    ],
    "heavy": false,
    "new": false,
@@ -1914,10 +1919,15 @@
    "n": 83,
    "title": "Telling the people in your life",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "should I tell my family I was abusive",
+   "keywords2": [
+    "how to tell my parents I was abusive",
+    "my family says I wasn't abusive",
+    "should I tell friends about my abusive past"
+   ],
    "decoder": [
-    "smear-campaigns"
+    "smear-campaigns",
+    "flying-monkeys-proxy-recruitment"
    ],
    "heavy": false,
    "new": true,
@@ -1932,8 +1942,15 @@
    "title": "Work and friendships",
    "minutes": 7,
    "keyword": "am I a toxic friend",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "am I a controlling boss",
+    "signs you are a toxic friend",
+    "abusive supervisor signs"
+   ],
+   "decoder": [
+    "credit-theft",
+    "scapegoating"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1946,8 +1963,12 @@
    "n": 85,
    "title": "New relationships, honestly",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "should I tell my new partner I was abusive",
+   "keywords2": [
+    "when to tell a new partner about past abuse",
+    "can abusers change with a new partner",
+    "dating after being abusive"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,

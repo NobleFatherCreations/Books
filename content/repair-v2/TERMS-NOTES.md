@@ -122,3 +122,10 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Bancroft's checklist of signs of change**: Lundy Bancroft, reprinted by the National Domestic Violence Hotline (page modified June 25, 2024); his book *Why Does He Do That?* (2002). The chapter says his work is about men who abuse women. https://www.thehotline.org/resources/is-change-possible-in-an-abuser/ (real-change-or-performed-change)
 - **Exit one / exit two**: the book's own terms, defined in this-book-will-not-call-you-a-monster; used as defined terms, not kickers (living-amends).
 - Decoder page names only, linked, originators not checked: Martyrdom display, Performative public affection (Dr. Jekyll and Mr. Hyde), Weaponized therapy speak, Future faking, Love bombing, Forced forgiveness / weaponized forgiveness.
+
+### 11-xi-a
+- **Context collapse**: Alice E. Marwick and danah boyd, "I tweet honestly, I tweet passionately", New Media & Society 13(1), 2011. The chapter says they "wrote about" it in 2011, not that they coined it: boyd's own post on how the term came about (December 20, 2013) was not readable beyond its opening, so first use is not confirmed. https://www.microsoft.com/en-us/research/?p=159874 (being-wrong-in-public)
+- **Male peer support**: Walter S. DeKeseredy, 1988 (Journal of Family Violence 3(1)); built around men and their male friends, and the chapters say so before applying it to any family or friend group. https://ojp.gov/ncjrs/virtual-library/abstracts/woman-abuse-dating-relationships-relevance-social-support-theory (telling-the-people-in-your-life, work-and-friendships)
+- **Abusive supervision**: Bennett J. Tepper, "Consequences of abusive supervision", Academy of Management Journal 43, 2000. https://fisher.osu.edu/people/tepper.15/cv (work-and-friendships)
+- **DARVO**: Jennifer Freyd, 1997 (already logged for the-sentences-you-use); named and linked here, not redefined (being-wrong-in-public).
+- Decoder page names only, linked, originators not checked: Smear campaigns, Legal abuse, Flying monkeys / proxy recruitment, Credit theft, Scapegoating.
