@@ -16,7 +16,7 @@ case "$slug" in atwill|silence|slowtake|loop) ;; *) echo "usage: promote.sh <atw
 src="library/_undeployed/$slug-v5"; dst="library/$slug"; cfg="content/$slug-v2/book.json"
 
 if [ -d "$src" ]; then
-  rsync -a --delete "$src/" "$dst/"
+  rm -rf "$dst" && mkdir -p "$dst" && cp -a "$src/." "$dst/"
 fi
 python3 - "$cfg" "$slug" <<'EOF'
 import re, sys

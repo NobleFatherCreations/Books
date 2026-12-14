@@ -227,6 +227,13 @@ def run(slug, folder):
         elif want == "every" and len(hit) < len(fs):
             miss = sorted(set(fs) - set(hit))
             fails.append(f"«{label}» missing on {len(miss)} of {len(fs)} page(s), e.g. {miss[0]}  [{why}]")
+    if slug == "hub":   # the homepage must describe the remakes that are actually in library/<slug>
+        llms = open("hub/llms.txt", encoding="utf-8").read()
+        for s in REMAKES:
+            v5 = os.path.exists(f"library/{s}/how-to-use-this-book.html")
+            listed = f"noblefathercreations.com/{s}/how-to-use-this-book" in llms
+            if v5 != listed:
+                fails.append(f"hub/llms.txt describes the {'v4' if v5 else 'v5'} {s} but library/{s} is {'v5' if v5 else 'v4'}: rebuild the homepage")
     dirty = subprocess.run(["git", "status", "--porcelain", "--", folder], capture_output=True, text=True).stdout.strip()
     if dirty:
         fails.append(f"uncommitted changes in {folder} ({len(dirty.splitlines())} files): commit the build before staging")

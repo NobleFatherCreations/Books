@@ -189,6 +189,19 @@ def main():
         rows.append(r)
         print(f"{r['state']:5}  {r['slug']:24} {len(r['pagesDiffer']) + len(r['pagesMissingLive'])}/{r['pagesChecked']}  "
               f"{'; '.join(r.get('problems', []))}", flush=True)
+    if rows and all(r["state"] == "DOWN" for r in rows):
+        # Every site unreachable means THIS machine cannot see the web (a blocked network), not that the sites are down.
+        # Writing it would replace the last real check with a false "all DOWN".
+        print("every site unreachable from here: docs/STATUS.md left as it was (run from a session whose network allows the sites)")
+        return 3
+    if only:   # keep the other sites' rows from the last full check
+        try:
+            old = json.load(open(ROOT / "status/live-status.json"))["sites"]
+            mine = {r["slug"] for r in rows}
+            rows = [r if r["slug"] not in mine else next(x for x in rows if x["slug"] == r["slug"]) for r in old] + \
+                   [r for r in rows if r["slug"] not in {o["slug"] for o in old}]
+        except (OSError, KeyError, ValueError):
+            pass
     write(rows, a.quick)
     print("wrote docs/STATUS.md and status/live-status.json")
 
