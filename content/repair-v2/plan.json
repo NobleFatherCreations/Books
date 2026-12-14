@@ -387,9 +387,14 @@
    "title": "The two performances",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "I keep apologizing but nothing changes",
+    "why do my apologies not work",
+    "apologizing to my partner over and over"
+   ],
    "decoder": [
-    "non-apology-apologies"
+    "non-apology-apologies",
+    "apologies-without-repair"
    ],
    "heavy": false,
    "new": false,
@@ -404,8 +409,15 @@
    "title": "The honesty floor",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to take responsibility for hurting someone",
+    "how to admit I was wrong to my partner",
+    "intent vs impact in relationships"
+   ],
+   "decoder": [
+    "minimization",
+    "revisionist-history"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -419,7 +431,10 @@
    "title": "Who this is not for",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "how to prove I'm not abusive",
+    "books for abusive partners who want to change"
+   ],
    "decoder": [
     "weaponized-therapy-speak"
    ],
@@ -436,9 +451,14 @@
    "title": "What changes and what doesn’t",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "will my ex come back if I change",
+    "can an abusive person change",
+    "if I change will she come back"
+   ],
    "decoder": [
-    "future-faking"
+    "future-faking",
+    "hoovering-relief-bait"
    ],
    "heavy": false,
    "new": false,
