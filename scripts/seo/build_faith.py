@@ -152,7 +152,9 @@ def promote_h4(h):
 
 
 TAG = re.compile(r'[ \t]*<(?:meta|link)\b[^>]*\bdata-seo\b[^>]*>\n?|[ \t]*<script type="application/ld\+json" data-seo>.*?</script>\n?|'
-                 r'\n?<(section|aside) id="notice" data-seo-block.*?</\1>|\n?<aside data-seo-block.*?</aside>|<p data-seo-block[^>]*>.*?</p>', re.S)
+                 r'\n?<(section|aside)\b[^>]*\bdata-seo-block\b[^>]*>.*?</\1>|<p\b[^>]*\bdata-seo-block\b[^>]*>.*?</p>', re.S)
+# (14 Dec) matches the marker in any attribute order and as data-seo-block="" too: decoder_links re-serializes <main>
+# with BeautifulSoup, which rewrote the bare marker, so a second run stacked a second copy of every credit line.
 
 
 def head_block(title, desc, url, ld, og_type):
