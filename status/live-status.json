@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14 08:20 UTC",
+ "checked": "2026-12-14 08:31 UTC",
  "quick": false,
  "sites": [
   {
@@ -162,7 +162,7 @@
    "title": "The Fracture: Who Received $50 Trillion (Free Book, 195 Sources)",
    "url": "https://noblefathercreations.com/fracture",
    "repo": "library/fracture",
-   "ledgerVersion": "v6.1",
+   "ledgerVersion": "v6.2",
    "state": "MATCH",
    "pagesChecked": 15,
    "pagesDiffer": [],
@@ -200,13 +200,13 @@
    "title": "The Weighing: Is It Manipulation or Ordinary Conflict?",
    "url": "https://noblefathercreations.com/scale",
    "repo": "library/scale",
-   "ledgerVersion": "v5.7",
+   "ledgerVersion": "v5.8",
    "state": "MATCH",
    "pagesChecked": 73,
    "pagesDiffer": [],
    "pagesMissingLive": [],
    "description": "A free book on how to be right about people: telling manipulation from ordinary conflict, weighing evidence, checking your own read, and trusting again.",
-   "pageVersion": "v5.7",
+   "pageVersion": "v5.8",
    "tactics": [
     335
    ],

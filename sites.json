@@ -708,8 +708,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v6.1",
+      "version": "v6.2",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v6.2",
+          "summary": "138 of 195 sources on the episode pages link to the original (each checked); new share card in The Long After design."
+        },
         {
           "date": "2026-12-08",
           "version": "v6.1",
@@ -745,11 +750,11 @@
       "section": "library",
       "lastDeploy": {
         "date": "2026-12-14",
-        "version": "v6.1",
-        "deployId": "6b1f6db0dd22c58276823b7e",
-        "commit": "ac2e2942b",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
+        "version": "v6.2",
+        "deployId": "6b1fa858f7fb6fa9139bc5bf",
+        "commit": "9233d982c",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v6.2: 138 sources linked, new share card"
       }
     },
     {
@@ -881,11 +886,11 @@
       "section": "library",
       "lastDeploy": {
         "date": "2026-12-14",
-        "version": "v5.7",
-        "deployId": "6b1f6e15757fc673dd4734b6",
-        "commit": "1e4f44f94",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
+        "version": "v5.8",
+        "deployId": "6b1fa94522fb7c2448536b44",
+        "commit": "b4b33be72",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.8: sources linked, Sources page fits phones, new share card (59 chapters)"
       }
     },
     {
