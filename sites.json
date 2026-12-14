@@ -10,8 +10,13 @@
     "deploySource": "cli",
     "localSource": "hub/catalogue-redesign.html",
     "localSourceNote": "This is the first verified live deploy of the redesigned 'collected works' hub. A 2026-08-02 review package claimed the catalogue hub redesign was already deployed, but it did NOT byte-match live content at the time -- treat this 2026-08-05 deploy as the true first release.",
-    "version": "v19",
+    "version": "v20",
     "changelog": [
+      {
+        "date": "2026-12-14",
+        "version": "v20",
+        "summary": "Help line in the footer, tip-jar wording, About page section on how the books were made, contact and citation on About, menu and sitemap current."
+      },
       {
         "date": "2026-11-23",
         "version": "v19",
@@ -133,9 +138,12 @@
     ],
     "buildCommand": "python3 scripts/seo/build_home.py && python3 scripts/seo/build_site.py && python3 scripts/visit-counter.py hub/catalogue-redesign.html hub/topics.html hub/about.html",
     "lastDeploy": {
-      "id": "6b03e3e761fefb54341ba587",
-      "date": "2026-11-23",
-      "note": "Who made this: full bio on the homepage and /about; Person schema with Instagram/Threads/TikTok; llms.txt + sitemap; feedback link to TikTok. Byte-identical live; IndexNow 200."
+      "date": "2026-12-14",
+      "version": "v20",
+      "deployId": "6b1f6fedeff3ed2c6f445cf4",
+      "commit": "f3b7631f0",
+      "branch": "claude/keen-cori-4y85ei",
+      "note": "v20: help line, About section, v5 remakes listed in llms.txt/sitemap; live = repo (Netlify rewrites only the feedback form tag)"
     },
     "visitCounter": "Homepage only. Function /api/visits (hub/netlify/functions/visits.mjs) needs Netlify env var CF_API_TOKEN (saved by the owner as CF_API_TOKEN1; the function reads either) (Functions scope). scripts/visit-counter.py adds the counter to the homepage and the Cloudflare beacon to any page missing it; it is chained in buildCommand.",
     "buildNote": "v19 (2026-11-21, deployed): build ONLY with buildCommand (build_site.py writes the SEO head). build_site.py rewrites hub/og.png; restore with git checkout if the card is not meant to change. Test: node scripts/verify-hub.mjs http://127.0.0.1:8765/"
@@ -287,10 +295,12 @@
       "repoPath": "instruments/playbook/site",
       "dataSource": "content/playbook-data.json",
       "lastDeploy": {
-        "date": "2026-12-06",
-        "version": "v22",
-        "deployId": "6b14b86c5e422a36e5fd2fc9",
-        "note": "Deployed from branch claude/zealous-hopper-g8rq5d (credits). That deploy did NOT include the Nov 23 v21 rebuild + share cards (deploy 6b03cf36587e5ba42a90e549 was replaced). Both merged 2026-12-08 as v23, built, not deployed."
+        "date": "2026-12-14",
+        "version": "v23",
+        "deployId": "6b1f6eaf2311d317c581ea27",
+        "commit": "9df3bbee8",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round; every live page md5 = repo"
       },
       "openItems": [
         {
@@ -369,8 +379,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v2",
+      "version": "v3",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v3",
+          "summary": "Fixes from the 13 Dec audit: heading, author and licence, not-therapy note, pause line before the deep questions, search and share tags, how it was written; menu counts current."
+        },
         {
           "date": "2026-09-01",
           "version": "v2",
@@ -386,6 +401,14 @@
       "repoPath": "instruments/shadowroot/index.html",
       "pendingDeploy": {
         "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
+      },
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v3",
+        "deployId": "6b1f6d04372747c6c9707beb",
+        "commit": "eabb4c4c9",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: audit fixes; menu counts; live md5 = repo"
       }
     },
     {
@@ -433,9 +456,12 @@
       "repoPath": "library/feminine/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-23",
-        "deployId": "6b03b6deaeb5b4f2eadf3b4c",
-        "note": "direct Decoder links (121 across 5 books) + menu count 335"
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6d7921a6b88799afd5ed",
+        "commit": "ac2e2942b",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
       }
     },
     {
@@ -483,9 +509,12 @@
       "repoPath": "library/children/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-23",
-        "deployId": "6b03b6ea228437162c3fc7e3",
-        "note": "menu count 335 and related line; owner confirmed keep (2026-11-23)"
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6d86c7d33477a9c9d6fc",
+        "commit": "ac2e2942b",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
       }
     },
     {
@@ -599,9 +628,12 @@
       "liveVerifiedNote": "Deployed via netlify-deploy-services-updater deploy-site + the returned one-shot proxy command, run from library/wook/. Live bytes (md5, 71a7871f...) confirmed identical to library/wook/index.html, both directly against the Netlify site URL and through the noblefathercreations.com/wook proxy path (200, 14,119,027 bytes all three). v14 patch note text and the rewritten Chapter 32 Save (the 'THEY FEEL SAFER THAN THEY ARE' line) both confirmed present on the live page. This field records what is actually live; 'version' records what has been built.",
       "reviewInProgress": "Full chapter-by-chapter review under content/wook-audits/wook-full-review-plan.md complete, including pass D2. v10 deployed 2026-09-15; see changelog.",
       "lastDeploy": {
-        "date": "2026-11-23",
-        "deployId": "6b03b71fcb96c6ed3d945aa2",
-        "note": "direct Decoder links (121 across 5 books) + menu count 335"
+        "date": "2026-12-14",
+        "version": "v15.1",
+        "deployId": "6b1f6d9efd904aa8a813936b",
+        "commit": "ac2e2942b",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
       }
     },
     {
@@ -649,9 +681,12 @@
       "repoPath": "library/fractal/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-23",
-        "deployId": "6b03b7368c50e003878f7473",
-        "note": "direct Decoder links (121 across 5 books) + menu count 335"
+        "date": "2026-12-14",
+        "version": "v4.1",
+        "deployId": "6b1f6e2bb1e8cb53b44168a9",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       }
     },
     {
@@ -709,9 +744,12 @@
       "repoPath": "library/fracture/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-23",
-        "deployId": "6b03b74224201276e70a9d58",
-        "note": "direct Decoder links (121 across 5 books) + menu count 335"
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6db0dd22c58276823b7e",
+        "commit": "ac2e2942b",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
       }
     },
     {
@@ -733,8 +771,13 @@
         "deployed": true,
         "deployedAt": "2026-08-05"
       },
-      "version": "v4",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (74 chapters): plain answers first, how feeds and apps steer you and how to step back, sources on every chapter, Leave on every page, private search, nothing tracked. Design pass still to come."
+        },
         {
           "date": "2026-11-21",
           "version": "v4",
@@ -759,9 +802,12 @@
       "repoPath": "library/loop/index.html",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b020556dd37297349afaad2",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-14",
+        "version": "v5",
+        "deployId": "6b1f6fb133c9a5bd3dc3c3e3",
+        "commit": "2bcc6a690",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "v5 content live (design pass to come); every live page md5 = repo"
       }
     },
     {
@@ -824,9 +870,12 @@
       "repoPath": "library/scale/index.html",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-12-07",
-        "deployId": "6b16ac8096a287900cc0e927",
-        "note": "v5.6 plus rhymes at the end of 61 chapters; deployed on the owner's instruction without a fresh full guard run (guards 178/178 before the rhymes; text gate 0/0, SEO pass after); live md5 matches on both hosts"
+        "date": "2026-12-14",
+        "version": "v5.7",
+        "deployId": "6b1f6e15757fc673dd4734b6",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       }
     },
     {
@@ -893,9 +942,12 @@
         "note": "Never shipped. Superseded 2026-09-28 by the one-page-per-tradition redesign. Carried over from its owner decisions: the anonymous Cloudflare visit counter, and truthful privacy wording. Not carried over: the on-device section saver (the redesign keeps its state in the URL instead of storage)."
       },
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11c02233ad861dc5cea34",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6ec82711c231a9b4947c",
+        "commit": "9df3bbee8",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round; every live page md5 = repo; the 34 live PDFs re-uploaded unchanged"
       }
     },
     {
@@ -917,8 +969,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v5",
+      "version": "v6",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v6",
+          "summary": "Menu counts current (335 tactics, 34 traditions)."
+        },
         {
           "date": "2026-11-21",
           "version": "v5",
@@ -1033,9 +1090,12 @@
       "liveVersion": "v11",
       "liveVerifiedAt": "2026-09-17",
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11b8a64d52a983cca7517",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v11.1",
+        "deployId": "6b1f6e39c1b41cc37415a489",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       }
     },
     {
@@ -1099,9 +1159,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-the-long-after.netlify.app/",
       "lastDeploy": {
-        "date": "2026-11-23",
-        "deployId": "6b0461fd63d6756ab403bce1",
-        "note": "v6: best-friend rewrite of all 97 pages + Notes-on-the-table design and book shell. Live md5 = repo on 6 key pages (netlify + domain). IndexNow 99 URLs (200 x3)."
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6e1d85c2652628b98312",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       },
       "workInProgress": {
         "what": "Expansion to roughly double (owner, 2026-11-22): outline every chapter, write part by part, then voice audit, no-AI-slop, steelman, fact check, pipeline; design only after the writing is audited; deploy only on the owner's words.",
@@ -1131,8 +1194,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v4",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (81 chapters): plain answers first, help that takes men seriously, sources on every chapter, Leave on every page, private search, discreet mode. Design pass still to come."
+        },
         {
           "date": "2026-11-21",
           "version": "v4",
@@ -1156,13 +1224,13 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-the-silence.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
-      },
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b020540d5591ebb8a02a305",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-14",
+        "version": "v5",
+        "deployId": "6b1f6fa149036912b14ab993",
+        "commit": "2bcc6a690",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "v5 content live (design pass to come); every live page md5 = repo"
       }
     },
     {
@@ -1185,8 +1253,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v4",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (83 chapters): plain answers first, state-by-state notes, sources on every chapter, Leave on every page, private search, discreet mode. Design pass still to come."
+        },
         {
           "date": "2026-11-21",
           "version": "v4",
@@ -1210,13 +1283,13 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-at-will.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
-      },
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b0205409eb968a19f725ddc",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-14",
+        "version": "v5",
+        "deployId": "6b1f6f952de24f62394ac008",
+        "commit": "2bcc6a690",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "v5 content live (design pass to come); every live page md5 = repo"
       }
     },
     {
@@ -1298,8 +1371,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v4",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (76 chapters): plain answers first, what to freeze and who to call, a page for professionals, sources on every chapter, Leave on every page, private search. Design pass still to come."
+        },
         {
           "date": "2026-11-21",
           "version": "v4",
@@ -1323,13 +1401,13 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-the-slow-take.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
-      },
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b02055655c9fd1cfa79459f",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-14",
+        "version": "v5",
+        "deployId": "6b1f6fa9e7158852b7fe91be",
+        "commit": "2bcc6a690",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "v5 content live (design pass to come); every live page md5 = repo"
       }
     },
     {
@@ -1489,8 +1567,13 @@
         "hub"
       ],
       "houseTab": "Carries the full 20-volume nf-chrome drawer, installed by scripts/nfcguide-chrome.py. Deliberately asymmetric: the guide links out to all twenty, but is NOT added to their drawers -- only the hub features it. Do not add it to scripts/nf-catalogue.py without being asked.",
-      "version": "v2",
+      "version": "v3",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v3",
+          "summary": "139 recipes everywhere, licence, search and share tags, 404 description, how it was written; analytics beacon."
+        },
         {
           "date": "2026-09-04",
           "version": "v2",
@@ -1501,7 +1584,14 @@
           "version": "v1",
           "summary": "First release. The complete guide to programming an NFC tag with the free NFC Tools app -- 139 searchable recipes for iPhone and Android, the five steps every one of them shares, how to pick a tag, and twelve real failure modes with what fixes each. Brought onto the house typefaces and colours so it matches the rest of the site, given the catalogue drawer that reaches every other project, and had every placeholder link filled in -- fourteen of them, including the share card and the sitemap, which would all have shipped dead. Also fixed two bugs in its own page: scrolling quickly to the bottom could leave whole blocks of cards permanently invisible on the way back up, and the app screenshots disappeared for anyone who reached it without the trailing slash on the address."
         }
-      ]
+      ],
+      "netlifySiteId": "d0ad7450-3016-4389-8111-65783369677c",
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v3",
+        "deployId": "6b1f6ed5e9b3fbd5c9b964a5",
+        "note": "14 Dec round; live md5 = repo"
+      }
     }
   ],
   "otherLiveSites": [

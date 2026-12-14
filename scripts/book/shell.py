@@ -300,7 +300,7 @@ var d=H.scrollHeight-innerHeight;bar.style.transform='scaleX('+(d>0?Math.min(1,s
 
 
 def house(slug):
-    src = S.read(ROOT / "library/silence/index.html")
+    src = S.read(ROOT / "scripts/book/house-template.html")   # the drawer/house chrome; a frozen copy of the v4 Silence page, so promoting a remake into library/silence cannot break every build (14 Dec)
     css, chrome, js = S.house_parts(CAT.retoc(src, slug))
     # house_parts strips the source page's "you are here" marks and re-serialises the drawer; put the canonical catalogue
     # back (this book's row keeps aria-current="page", markup byte-identical to what nf-catalogue-sweep writes in the
