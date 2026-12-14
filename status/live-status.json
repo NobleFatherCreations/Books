@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08 06:12 UTC",
+ "checked": "2026-12-14 04:14 UTC",
  "quick": false,
  "sites": [
   {
@@ -540,29 +540,22 @@
   },
   {
    "slug": "shadowroot",
-   "title": "The Root \u2014 a shadow work practice",
+   "title": "The Root: A Free Guided Shadow Work Practice",
    "url": "https://noblefathercreations.com/shadowroot",
    "repo": "instruments/shadowroot",
-   "ledgerVersion": "v2",
-   "state": "DRIFT",
+   "ledgerVersion": "v3",
+   "state": "MATCH",
    "pagesChecked": 1,
-   "pagesDiffer": [
-    "index.html"
-   ],
+   "pagesDiffer": [],
    "pagesMissingLive": [],
    "description": "A single guided practice: follow one reaction down to the belief underneath it, where it came from, and one true thing to do about it.",
    "pageVersion": null,
    "tactics": [
-    349
+    335
    ],
-   "traditions": [
-    25
-   ],
+   "traditions": [],
    "beacon": true,
-   "problems": [
-    "says 349 tactics (should be 335)",
-    "says 25 traditions (should be 34)"
-   ]
+   "problems": []
   },
   {
    "slug": "feminine",
