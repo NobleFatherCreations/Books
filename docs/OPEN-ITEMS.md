@@ -19,6 +19,10 @@ Done in the repo (each needs "deploy <book>" to reach readers):
 - [ ] The Weighing: italic titles on the Sources page can show in a different face on a first visit (`font-display:optional` on Crimson Pro); check on a phone.
 - Redeploy list for this pass: silence, atwill, slowtake, loop, scale, faith, and every book for its new card (feminine, children, festival, wook, fractal, fracture, longafter, playbook).
 
+## Remake redesign prep (14 Dec)
+- [x] Engine hook `POST(kind, slug, html)` added to `build_book.py` (default off; At Will and Loop rebuild byte-identical) so a v2 skin can rebuild the shared chrome without engine edits. Shared brief: `docs/REMAKE-DESIGN-CORE.md`.
+- [ ] Owner decision, once for all books: "Last reviewed" prints the build date on every chapter (engine). Keep as build date, rename to "Built", or take a real per-chapter review date from the text.
+
 ## Post-deploy check (14 Dec, after the owner's deploy round) — current state, read this first
 Method: `live-status.py` (every page, live vs repo bytes), `release-check.py --all`, live-page searches, sites.json, share images.
 **Live and matching the repo (17 sites, all recorded in sites.json 14 Dec):** Long After v6.1, Weighing v5.7, Decoder v23,

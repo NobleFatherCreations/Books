@@ -38,3 +38,9 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Solomon's paradox** (wiser reasoning about others' problems than one's own) and **self-distancing** as its remedy: Igor Grossmann and Ethan Kross, 2014, Psychological Science 25(8). Self-distancing as a construct predates the paper (Kross and colleagues; originator and year not checked here). https://pubmed.ncbi.nlm.nih.gov/24916084/ (the-pattern-youd-name-instantly-in-someone-else)
 - **Danger Assessment**: Jacquelyn C. Campbell (already logged under 02-ii-a). (your-own-file)
 - Finding, not a coined term: intentions versus actions in self-assessment, Justin Kruger and Thomas Gilovich, 2004. https://pubmed.ncbi.nlm.nih.gov/15030624 (the-pattern-youd-name-instantly-in-someone-else)
+
+### 03-iii-b
+- **Chilling effect** (withholding complaints from a partner who has power over you): M. E. Roloff and D. H. Cloven, 1990, in D. D. Cahn (ed.), Intimates in Conflict; tested in Cloven and Roloff, Communication Monographs 60, 1993. https://pure.psu.edu/en/publications/the-chilling-effect-in-interpersonal-relationships-the-reluctance/ ; https://doi.org/10.1080/03637759309376309 (who-has-stopped-raising-things-with-you). Sources read give initials only; first names not checked, so the chapter uses surnames.
+- **Motivational interviewing**: William R. Miller, first described 1983 (Behavioural Psychotherapy 11:147-172), developed with Stephen Rollnick (4th ed., 2023). https://pmc.ncbi.nlm.nih.gov/articles/PMC2759607 (the-sentences-you-use)
+- **DARVO** (Deny, Attack, and Reverse Victim and Offender): Jennifer J. Freyd, 1997, Feminism & Psychology 7(1):22-32. https://www.jjfreyd.com/darvo (the-sentences-you-use)
+- Findings, not coined terms: apology and promise effects on trust (Schweitzer, Hershey and Bradlow, 2006); six components of an apology (Lewicki, Polin and Lount, 2016) (what-your-apologies-have-actually-been-for).
