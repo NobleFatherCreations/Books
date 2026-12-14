@@ -380,15 +380,16 @@ def main(argv):
         assert n == 1, "HOUSE_VEIL: the house veil's click handler was not found; check scripts/book/shell.py house()"
         HOUSE = (hc, hh, hj, beacon)
     keep ={"index.html", "contents.html", "search.html", "all.html", "AUDIT.md", "DESIGN-STATE.md", "qa.js"} | set(getattr(K, "KEEP", ()))
+    POST = getattr(K, "POST", None) or (lambda kind, slug, h: h)   # skin hook, default off: reshape a built page's chrome (top bar, rail, dock, block order); the words must survive (text-diff gate)
     for i, s in enumerate(ORDER, 1):
-        S.write(OUT / f"{s}.html", page(s, chs[s], i))
+        S.write(OUT / f"{s}.html", POST("chapter", s, page(s, chs[s], i)))
         keep.add(f"{s}.html")
     for old, new in PLAN.get("old_redirects", {}).items():
         S.write(OUT / f"{old}.html", redirect_html(new)); keep.add(f"{old}.html")
     S.write(OUT / "index.html", K.index_html())
-    S.write(OUT / "contents.html", contents_html())
-    S.write(OUT / "search.html", search_html())
-    S.write(OUT / "all.html", all_html())
+    S.write(OUT / "contents.html", POST("contents", "contents", contents_html()))
+    S.write(OUT / "search.html", POST("search", "search", search_html()))
+    S.write(OUT / "all.html", POST("all", "all", all_html()))
     stale = [f.name for f in OUT.glob("*.html") if f.name not in keep]
     for n in stale:
         (OUT / n).unlink()
