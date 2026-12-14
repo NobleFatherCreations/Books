@@ -5,6 +5,9 @@ The Long After v6 (one session, audit → live, 23 Nov) and The Weighing v5 → 
 178 guards, 1–7 Dec), plus their failure logs and handoffs. Every rule below exists because one of them cost time.
 Next books on this flow: **The Silence, At Will, The Slow Take, The Loop** (order and reasons: section 7).
 
+
+**Design phase gate (added 2026-12-14, from At Will):** run all 17 passes in `docs/design/SKILL-PASSES.md` and pass `python3 scripts/design-ledger-check.py`; read and extend `docs/design/FIX-LOG.md`.
+
 ---
 
 ## 1. What the two rebuilds proved

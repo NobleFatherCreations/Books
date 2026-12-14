@@ -78,3 +78,10 @@ See `docs/design-catalogue/templates/OWNER-TASTE.md` for the table to fill; add 
   - Depth: full coverage, no word target (the Weighing rule).
   - Design the writing around named psychological principles so it lands and helps; the outline names the principles used.
 - Example-story label: not answered; draft options for the owner to pick at content freeze.
+
+## 2026-12-14 (At Will v2, design round 3: what the owner taught)
+- "Fonts are generic": Public Sans + Newsreader read as defaults. Always render 2–3 pairings as one specimen image and pick by picture; never ship a face on the generic list (`scripts/design-ledger-check.py`).
+- "Haven't seen you run any of the skill passes when all should be": every skill runs, every book, as an idea generator, with a visible ledger row (`docs/design/SKILL-PASSES.md`).
+- "Nothing ever should look generic ever": every visual and UI aspect (links, buttons, markers, focus, selection, icons, progress, search, footer, tables, motion, dark, discreet) gets its own idea from the book's world. Copying another book's answer is also generic.
+- "Continue logging every fix for future designs": `docs/design/FIX-LOG.md`, in the same commit as the fix.
+- A 3D tilt on a sheet of text smears it on a phone: text stays flat; depth comes from offset sheets and shadows.

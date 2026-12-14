@@ -36,7 +36,7 @@ N2. References: open the matching set in `references/shots/` plus five live awar
 N3. Coverage in ten minutes, not an afternoon: scan `06-master-names-bible.md` headings and write USE / NOT for the ten categories that matter to this job. Skip the rest.
 N4. Three directions as phone hero comps side by side; the owner picks by picture.
 N5. Then R2-R6.
-N6. Skills to invoke, and when: `impeccable` (shape before building; critique after), `emil-design-eng` + `apple-design` (motion and touch details, after mechanics pass), `frontend-design` (type and colour decisions), `better-accessibility` (before the first deploy), `web-perf` (before the first deploy), `no-ai-slop` / `copy-editing` (any words we wrote). Record in one line what each changed. A skill that changed nothing was not worth a round: do not re-run it.
+N6. Skills: run **every** pass in `docs/design/SKILL-PASSES.md` (17, in its order) as an idea generator, not a checker: ideas first, then apply, rebuild, read the screenshot. One row per pass in the design's `DESIGN-STATE.md` `## Skill ledger`, plus the `## Every aspect` sheet (no aspect left at a default). `python3 scripts/design-ledger-check.py <design dir>` must print LEDGER CHECK PASS before the owner sees anything. Read `docs/design/FIX-LOG.md` before building; add every fix a future book could repeat. (Added 2026-12-14: At Will shipped generic fonts and skipped passes until the owner caught it.)
 N7. Polish releases are separate from fix releases, and each polish item is checked by the gate before the next is added.
 N8. Hand-off: one `DESIGN-STATE.md` per project (state, choices, scores, open items). Do not create more documents.
 

@@ -124,7 +124,7 @@ a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:.2em;back
 @media (prefers-reduced-motion:no-preference){a{transition:background-size .22s var(--ease-out)}}
 :is(.stub,.where,.next,.path,.results,.callnow,.loc,.bar,footer nav) a{background-image:none}
 :focus-visible{outline:2.5px dashed var(--acc);outline-offset:3px;border-radius:0}
-::selection{background:var(--canary);color:var(--on-canary)}
+a,button,summary,label{-webkit-tap-highlight-color:rgba(242,223,114,.45)}.stub a,.stub summary,.tray button,.bar .leave{-webkit-tap-highlight-color:transparent}::selection{background:var(--canary);color:var(--on-canary)}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 .skip{position:absolute;left:-999px;top:0;background:var(--sheet);color:var(--fg);padding:12px 16px;z-index:10000;border:2px solid var(--acc);font:650 1rem var(--sans)}.skip:focus{left:8px;top:8px}
 /* ---------------------------------------------------------------- the frame: nothing at the top but the title strip */
@@ -155,7 +155,7 @@ color:var(--on-canary);text-decoration:none;font:650 .8125rem/1 var(--sans);lett
 .stub .st-help i{%M_LIFE%}.stub .st-find i{%M_SEARCH%}.stub .st-toc i{%M_LIST%}.stub .st-read i{%M_LAYERS%}
 .stub>a+a,.stub>a+details{border-left:1px dashed rgba(22,24,31,.35)}
 .stub a:focus-visible,.stub summary:focus-visible{outline:2.5px dashed var(--on-canary);outline-offset:-6px}
-.stub details[open]>summary{background:rgba(22,24,31,.1)}
+.stub details[open]>summary{background:rgba(22,24,31,.1)}.stub>a[aria-current]{background:rgba(22,24,31,.1);box-shadow:inset 0 -4px 0 var(--on-canary)}
 /* the ways to read: three copies of the form, fanned above the stub */
 .tray{position:absolute;right:0;bottom:calc(var(--stub-h) + 10px);width:min(320px,calc(100vw - 16px));display:grid;gap:0;padding:0;filter:none}
 .tray button{position:relative;display:flex;align-items:center;gap:12px;min-height:56px;padding:0 16px;margin:0 0 -1px;border:1px solid var(--fg);
@@ -240,7 +240,7 @@ footer .disc[aria-pressed=true]{background:var(--fg)!important;color:var(--bg)!i
 /* the safety page: call or text before anything else, no art, no stamped type */
 .aw-crisis h1{font:900 clamp(2.25rem,1.8rem + 2vw,3rem)/1 var(--disp);text-shadow:none;animation:none}
 .aw-crisis .q{font-style:normal}.aw-crisis .by span:last-child{display:none}
-@media (max-width:599px){.aw-crisis .callnow{grid-template-columns:1fr}.aw-crisis .callnow a{flex-direction:row;align-items:center;gap:14px;min-height:64px}}
+@media (max-width:599px){.aw-crisis .callnow{grid-template-columns:1fr}.aw-crisis .callnow a{flex-direction:row;justify-content:flex-start;align-items:center;gap:16px;min-height:64px}.aw-crisis .callnow b{flex:none;min-width:3.2ch}}
 .callnow{list-style:none;max-width:var(--col);margin:24px auto 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:8px}
 .callnow a{display:flex;flex-direction:column;justify-content:center;min-height:72px;padding:10px 14px;background:var(--leave);color:#fff;text-decoration:none;font:650 .95rem/1.3 var(--sans)}
 .callnow b{font:900 1.75rem/1.05 var(--sans)}
@@ -416,7 +416,7 @@ h1{animation:aw-strike .36s cubic-bezier(.23,1,.32,1) both}
 .aw-b,.dv-copy,.stub>a,.stub summary,.tray button,.bar .leave{transition:background-color .18s ease,color .18s ease,transform .16s var(--ease-out)}
 .stub>a:active,.stub summary:active,.tray button:active{transform:scale(.97)}
 details.sources summary::before,details.more summary::before{transition:transform .2s var(--ease-out)}
-ul.sort details[open] p{animation:aw-in .18s var(--ease-out)}
+ul.sort details[open] p{animation:aw-in .18s var(--ease-out)}.otp[open] ol{animation:aw-in .18s var(--ease-out)}
 .tray{transform-origin:100% 100%}.stub details[open] .tray button{animation:aw-fan .2s var(--ease-out) both}.stub details[open] .tray button:nth-child(2){animation-delay:.03s}.stub details[open] .tray button:nth-child(3){animation-delay:.06s}}
 @keyframes aw-strike{from{text-shadow:0 0 0 transparent}}
 @keyframes aw-in{from{opacity:0;transform:translateY(-3px)}}
@@ -426,7 +426,7 @@ ul.sort details[open] p{animation:aw-in .18s var(--ease-out)}
 .plate img{animation:aw-settle linear both;animation-timeline:view();animation-range:entry 0% cover 45%}}
 @keyframes aw-liftaway{to{transform:translateY(-18px) rotate(-.8deg);opacity:.55}}
 @keyframes aw-settle{from{transform:translateY(28px) rotate(1.4deg);box-shadow:0 0 0 var(--canary)}}
-@media (prefers-reduced-motion:reduce){h1,.tray button,ul.sort details p{animation:none!important}.aw-slot,.aw-under{transition:none!important}*{transition-duration:0s!important}}
+@media (prefers-reduced-motion:reduce){h1,.tray button,ul.sort details p,.otp ol{animation:none!important}.aw-slot,.aw-under{transition:none!important}*{transition-property:color,background-color,border-color,opacity!important}}
 @media (forced-colors:active){.bar .leave,.stub{forced-color-adjust:none;border:2px solid CanvasText}
 .stub i,.dv-copy::before,.aw-copy::before,.aw-print::before,.blk-bridge::before,.nf-close::before{forced-color-adjust:none;background:CanvasText}}
 @media print{@page{margin:14mm}html{background:#fff;color-scheme:light}body{background:#fff;color:#000;font-size:11.5pt;padding:0}
@@ -451,7 +451,7 @@ COVER_CSS = """
 .hero .sub{font:italic 400 1.3rem/1.35 var(--body);color:var(--fg);margin:0;max-width:20rem}
 @media (max-width:899px){.hero{min-height:0}.plate-hero{position:static;order:2}.plate-hero img{height:auto;aspect-ratio:4/3;object-position:50% 72%}.hero .in{padding:32px 20px 20px}}
 @media (min-width:900px){.hero{min-height:min(86vh,56.25vw)}.plate-hero img{object-position:100% 50%}
-.hero .in{max-width:1240px;padding:15vh 48px 48px}.hero .sub{font-size:1.6rem;max-width:26rem}}
+.hero .in{max-width:1240px;padding:15vh 48px 48px}body:has(.hero) .bar .home{max-width:1240px;padding-left:48px}.hero .sub{font-size:1.6rem;max-width:26rem}}
 .lead{max-width:var(--col);margin:28px auto 0}
 .lead .q{font-style:normal;font-size:1.25rem;line-height:1.5;margin:0 0 24px;max-width:none}
 .safe{max-width:var(--col);margin:0 auto 44px;background:var(--safebg);border:2px solid var(--safe);padding:14px 16px;font-size:1rem}
@@ -676,6 +676,11 @@ def POST(kind, slug, h):
     h, n = re.subn(r'<header class="bar">(<a class="leave"[^>]*>Leave</a>)(<a class="skip"[^>]*>[^<]*</a>)(<a class="home"[^>]*>[^<]*</a>).*?</header>',
                    lambda m: f'<header class="bar">{m.group(1)}{m.group(2)}{m.group(3)}{_stub(kind == "chapter")}</header>', h, count=1, flags=re.S)
     assert n == 1, f"POST: no bar on {slug}"
+    # you are here: the stub marks its own page (Nielsen: recognition; Krug: trunk test)
+    here = {"st-help": slug == HELP_SLUG, "st-find": kind == "search", "st-toc": kind == "contents"}
+    for cls, on in here.items():
+        if on:
+            h = h.replace(f'<a class="{cls}" href=', f'<a class="{cls}" aria-current="page" href=', 1)
     h = re.sub(r'<nav class="rail".*?</nav>', "", h, count=1, flags=re.S)
     h = re.sub(r'<nav class="dock".*?</nav>', "", h, count=1, flags=re.S)
     h = re.sub(r'<div class="tools" data-js><div class="mode".*?</div><button class="disc"[^>]*>Discreet mode</button></div>', "", h, count=1, flags=re.S)

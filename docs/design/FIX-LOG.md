@@ -1,0 +1,32 @@
+# Design fix log (every book, append-only)
+
+One row per fix that a future book could repeat. Newest round at the top. Each row: what broke, the
+cause, the fix, and the guard that now catches it. Read this before starting any book design; add to it
+in the same commit as the fix. (Per-design detail stays in that design's `REGRESSIONS.md`.)
+
+## At Will v2: 2026-12-13 to 2026-12-14
+
+| # | What broke | Cause | Fix | Guard |
+|---|---|---|---|---|
+| 1 | Fonts looked generic (owner, from a phone) | Picked "safe" faces (Public Sans + Newsreader) without a specimen | Rendered 3 pairings as one image; chose Bricolage condensed + Fraunces; static WOFF2 instances via `make-fonts.py` | `# FACE` lines + generic list in `check-faults.js`; ledger check |
+| 2 | Skill passes never visibly ran (owner) | Skills used as checkers at the end | `docs/design/SKILL-PASSES.md`: 17 passes as idea generators, ledger rows | `scripts/design-ledger-check.py` |
+| 3 | Keep a copy text smeared and squashed | 3D hinge (`rotateX` 64°) applied to a text sheet | Flat mechanism: grid `0fr→1fr` slot, carbon slides out | `check-faults.js` fails on any text element tilted >10° |
+| 4 | Tray invisible and unclickable | Stub's perforation `mask` clipped its absolutely-positioned child | Paper and mask moved to `.stub::before`; `isolation:isolate` | Interaction test opens the tray and clicks an item |
+| 5 | Drag release jumped | Animated from the CSS target, not the on-screen value | WAAPI from the current computed height/transform | `interact.js` saves mid-drag + released frames |
+| 6 | Hidden carbon still "overlapped" text in the gate | Off-screen geometry still laid out | `visibility:hidden` while closed (delayed so it fades out first) | `design-gates.mjs` text-over-text |
+| 7 | Cover title on top of the picture on phones | Absolute hero art at every width | ≤899px: art in flow under the title, 4:3, art-directed crop | Gate on cover at phone profile |
+| 8 | 195px (200% zoom on phone): stub, copy buttons, sort grid, cover-foot, `a.tel`, long URLs, title overflowed | Fixed widths and `nowrap` | ≤299px block: stacked stub, `overflow-wrap:anywhere`, wrapping tel, single column | Overflow probe at 195/320/360/390/1440 |
+| 9 | CLS 0.0046 | The italic question face swapped in late | Preload `awserif-400i` | Throttled perf script (CLS ≤ 0.002) |
+| 10 | axe: label-content-name mismatch (seal, copy button) | aria-label didn't contain the visible text | Labels start with the visible words | axe both themes |
+| 11 | Escape didn't close the tray | No handler | Escape closes open `details`, returns focus to the summary | `interact.js` |
+| 12 | Tally "/" marker leaked onto summary lists (two markers) | Global `ul>li::marker` | `::marker{content:none}` on lists with their own markers | Screenshot of the summary block |
+| 13 | Red used for decoration | Red accent on notebook scenes | Red reserved for safety (Leave, help rule) | impeccable critique; noted in SKILL-PASSES |
+| 14 | Safety page too busy | Same art and gadgets as chapters | `aw-crisis` body class: quiet h1, no ghost, no Keep a copy, single-column call tiles | Gate on the safety page |
+| 15 | NF seal sat over text when scrolling | Fixed position | Absolute: it scrolls away | Gate on chapter scroll |
+| 16 | Cover brand mark misaligned with the title on desktop (x=364 vs 148) | Bar used the chapter column width on the cover | `body:has(.hero) .bar .home` takes the hero width and padding | refactoring-ui pass, screenshot |
+| 17 | Preview checks failed for no reason | Preview server dies on every worker restart | Restart it before any browser check | Note in the design's DESIGN-STATE |
+| 18 | Safety call tiles didn't read as one set (911 centred, 988 left) | `justify-content:center` survived into the phone row layout | Left-aligned rows, fixed-width number column | cognitive-design pass; screenshot of `.callnow` |
+| 19 | Stub never showed where you are; Help on the safety page linked to itself | No current-page state | `aria-current="page"` added in POST, pressed look with an under-rule | ux-heuristics trunk test; grep count in the build |
+| 20 | Android grey-blue tap flash | `-webkit-tap-highlight-color` never set | Canary on prose links; transparent where press feedback exists | web-design-guidelines pass |
+| 21 | Reduced motion also killed colour and press feedback | Blanket `*{transition-duration:0s}` | Keep colour/background/border/opacity transitions; drop movement only | improve-animations pass |
+| 22 | "On this page" list snapped open | No transition on the `details` body | Reuse `aw-in` .18s; off under reduced motion | find-animation-opportunities pass |

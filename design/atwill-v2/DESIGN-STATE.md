@@ -251,3 +251,65 @@ Bug found and fixed: the stub's perforation mask was clipping the Read tray (it 
 
 Still open: Gate 3 critic, LCP/weight measurement, axe run, pointing book.json at this skin, pipeline, hub
 rebuild, release-check. Not deployed.
+
+---
+
+## Round 3 (2026-12-14): fonts, skill passes, every aspect
+
+Owner: "Fonts are generic - haven't seen you run any of the skill passes when all should be", then "Ensure every
+skill runs so the next 3 books don't skip what you did … nothing ever should look generic ever".
+Process now binding for every book: `docs/design/SKILL-PASSES.md`; fixes logged in `docs/design/FIX-LOG.md`;
+`python3 scripts/design-ledger-check.py design/atwill-v2` must print LEDGER CHECK PASS.
+
+Type is now Bricolage Grotesque condensed (display, opsz 72, wght 800, wdth 77) + Fraunces (reading, opsz 14,
+SOFT 0; WONK italic for the reader's questions), picked from a three-pairing specimen. Static WOFF2 instances
+from `make-fonts.py`, 16–23 KB each.
+
+## Skill ledger
+
+| Skill | Date | Idea it produced | What changed |
+|---|---|---|---|
+| design-director | 2026-12-14 | Fix track: every owner report becomes a failing check first | `REGRESSIONS.md` rows 1–3; `check-faults.js` (generic faces, text tilt); design gate on 5 pages |
+| impeccable (shape) | 2026-12-13 | Concept "Carbon copy": the reader keeps a copy of everything; signature move = the carbon under each sheet | Direction A comps; section sheets, carbon ghost on headings, Keep a copy mechanism |
+| frontend-design | 2026-12-14 | Three pairings rendered as one specimen (Bricolage+Fraunces, Gloock+Bricolage, Fraunces Black+Bricolage); stamped condensed headers vs a soft reading serif | Picked A; `make-fonts.py`; FONTS/`# FACE` lines in `skin.py`; share card faces |
+| taste-skill | 2026-12-14 | One link look and one button look for the whole book, each from the paper world | Canary highlighter links; key buttons with a 3px hard shadow; slash tally markers; dashed focus; canary selection; perforated progress tape; stamp labels; form-line search |
+| refactoring-ui | 2026-12-14 | Score 9/10: cover brand mark sat at x=364 while the title sat at x=148 (alignment row) | `body:has(.hero) .bar .home` takes the hero width and padding; now 10/10 on the diagnostic |
+| cognitive-design | 2026-12-14 | Gestalt similarity: the three call tiles must read as one set with a column of numbers to scan | `.aw-crisis .callnow a` left-aligned, `b` min-width 3.2ch; 911/988/988 in one column (screenshot read) |
+| ux-heuristics | 2026-12-14 | Trunk test: the stub never said where you are; Help on the safety page pointed at itself | POST adds `aria-current="page"` to Help/Search/Contents on their own pages; pressed look with an under-rule |
+| web-design-guidelines | 2026-12-14 | Default grey-blue tap flash on Android breaks the paper world | Canary tap highlight on prose links; transparent where the stub/Leave already give press feedback |
+| emil-design-eng | 2026-12-14 | Nothing self-running except one strike; press .16s; tray 200 ms from its corner | `aw-strike` text-shadow only (no opacity); `aw-fan` origin 100% 100%; Keep a copy flat slide-out |
+| apple-design | 2026-12-14 | Drag follows the finger 1:1 with rubber-band; release uses velocity; animate from the on-screen value | Keep a copy drag: threshold 8px, `rb()`, v>0.11 opens, WAAPI handoff 200 ms |
+| find-animation-opportunities | 2026-12-14 | "On this page" list snapped open (state indication, occasional). Rejected: Leave, call tiles, stub nav, section entrances | `.otp[open] ol` uses `aw-in` .18s; off under reduced motion |
+| improve-animations | 2026-12-14 | Reduced motion zeroed every transition, killing colour/press feedback (gentler, not zero). Kept: h1 strike (no opacity), grid-row slot (interruptible), 200 ms tray | Reduce block now keeps colour/background/border/opacity transitions, drops movement |
+| impeccable (critique) | 2026-12-14 | Fresh critique + detector: seal over text, red used decoratively, narrow stub, busy safety page, tall hero | Seal scrolls away; red only for safety; 440px stub; `aw-crisis` quiet page; shorter hero; Discreet as a checkbox |
+| better-accessibility | 2026-12-14 | axe WCAG 2.2 AA both themes found two name mismatches; Escape did not close the tray | Seal and copy-button aria-labels; Escape handler returns focus; 195px zoom fixes |
+| web-perf | 2026-12-14 | CLS 0.0046 came from the italic question face swapping in late | Preload `awserif-400i`; LCP 0.86–1.51 s, CLS 0–0.002 throttled |
+| copy-editing | 2026-12-14 | UI words only (book text frozen): "Read" was ambiguous next to the text; copy status lacked the next step | "View"; Leave line on the cover; "Copied, with today's date. Paste it into notes on your own phone." |
+| no-ai-slop | 2026-12-14 | n/a: no reader-facing prose written this round (book text frozen; UI labels went through copy-editing) | none |
+
+## Every aspect
+
+| Aspect | Generic tell avoided | At Will |
+|---|---|---|
+| Display face | safe grotesque | Bricolage Grotesque condensed, opsz 72, 800 |
+| Reading face | Newsreader/Georgia | Fraunces opsz 14, SOFT 0; WONK italic questions |
+| Headings | bigger + bold | Stamped header with a carbon-blue ghost offset; blue bar + canary mark on h2 |
+| Section containers | rounded cards | White sheet with one sheet showing beneath |
+| Links | underline only | Canary highlighter that draws in on hover |
+| Buttons | soft pill | Key with 3px hard shadow; presses down |
+| List markers | bullet | Blue slash tally; numbers only for real sequences |
+| Focus ring | blue glow | 2.5px dashed accent rule |
+| Selection | browser blue | Canary |
+| Icons | raw Lucide | Drawn: handset, page under magnifier, tabbed card, fanned copies |
+| Progress bar | thin line | Perforated tape |
+| Quote / callout | left border | Folded corner, accent rule |
+| Examples / scenes | grey box | Lined notebook paper, rotated stamp |
+| Tables | zebra | Carbon-shaded heads |
+| Search field | rounded input | Form line, italic hint, key button |
+| Footer | link strip | Receipt with a torn edge; red rule on the help line |
+| Drop cap / first line | none | Struck Fraunces 900 capital, canary offset |
+| Paper / ground | flat colour | Grain tile per theme |
+| Cover moment | gradient | Full-bleed carbon-pad art, title stamped over it |
+| Motion | fade-up everywhere | One strike; tray fan; press; drag physics; scroll-linked plates |
+| Dark theme | inverted greys | Carbon navy with its own canary and grain |
+| Discreet / print | ignored | Plain dull document: art, shadows, rotation, marks off |
