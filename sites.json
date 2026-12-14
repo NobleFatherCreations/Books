@@ -676,9 +676,12 @@
       "repoPath": "library/fractal/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-23",
-        "deployId": "6b03b7368c50e003878f7473",
-        "note": "direct Decoder links (121 across 5 books) + menu count 335"
+        "date": "2026-12-14",
+        "version": "v4.1",
+        "deployId": "6b1f6e2bb1e8cb53b44168a9",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       }
     },
     {
@@ -854,9 +857,12 @@
       "repoPath": "library/scale/index.html",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-12-07",
-        "deployId": "6b16ac8096a287900cc0e927",
-        "note": "v5.6 plus rhymes at the end of 61 chapters; deployed on the owner's instruction without a fresh full guard run (guards 178/178 before the rhymes; text gate 0/0, SEO pass after); live md5 matches on both hosts"
+        "date": "2026-12-14",
+        "version": "v5.7",
+        "deployId": "6b1f6e15757fc673dd4734b6",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       }
     },
     {
@@ -1068,9 +1074,12 @@
       "liveVersion": "v11",
       "liveVerifiedAt": "2026-09-17",
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11b8a64d52a983cca7517",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v11.1",
+        "deployId": "6b1f6e39c1b41cc37415a489",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       }
     },
     {
@@ -1134,9 +1143,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-the-long-after.netlify.app/",
       "lastDeploy": {
-        "date": "2026-11-23",
-        "deployId": "6b0461fd63d6756ab403bce1",
-        "note": "v6: best-friend rewrite of all 97 pages + Notes-on-the-table design and book shell. Live md5 = repo on 6 key pages (netlify + domain). IndexNow 99 URLs (200 x3)."
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6e1d85c2652628b98312",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       },
       "workInProgress": {
         "what": "Expansion to roughly double (owner, 2026-11-22): outline every chapter, write part by part, then voice audit, no-AI-slop, steelman, fact check, pipeline; design only after the writing is audited; deploy only on the owner's words.",
