@@ -799,9 +799,12 @@
       "repoPath": "library/loop/index.html",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b020556dd37297349afaad2",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-14",
+        "version": "v5",
+        "deployId": "6b1f6fb133c9a5bd3dc3c3e3",
+        "commit": "2bcc6a690",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "v5 content live (design pass to come); every live page md5 = repo"
       }
     },
     {
@@ -1219,9 +1222,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-the-silence.netlify.app/",
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b020540d5591ebb8a02a305",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-14",
+        "version": "v5",
+        "deployId": "6b1f6fa149036912b14ab993",
+        "commit": "2bcc6a690",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "v5 content live (design pass to come); every live page md5 = repo"
       }
     },
     {
@@ -1275,9 +1281,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-at-will.netlify.app/",
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b0205409eb968a19f725ddc",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-14",
+        "version": "v5",
+        "deployId": "6b1f6f952de24f62394ac008",
+        "commit": "2bcc6a690",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "v5 content live (design pass to come); every live page md5 = repo"
       }
     },
     {
@@ -1390,9 +1399,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-the-slow-take.netlify.app/",
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b02055655c9fd1cfa79459f",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-14",
+        "version": "v5",
+        "deployId": "6b1f6fa9e7158852b7fe91be",
+        "commit": "2bcc6a690",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "v5 content live (design pass to come); every live page md5 = repo"
       }
     },
     {
