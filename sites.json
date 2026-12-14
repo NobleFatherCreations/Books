@@ -292,10 +292,12 @@
       "repoPath": "instruments/playbook/site",
       "dataSource": "content/playbook-data.json",
       "lastDeploy": {
-        "date": "2026-12-06",
-        "version": "v22",
-        "deployId": "6b14b86c5e422a36e5fd2fc9",
-        "note": "Deployed from branch claude/zealous-hopper-g8rq5d (credits). That deploy did NOT include the Nov 23 v21 rebuild + share cards (deploy 6b03cf36587e5ba42a90e549 was replaced). Both merged 2026-12-08 as v23, built, not deployed."
+        "date": "2026-12-14",
+        "version": "v23",
+        "deployId": "6b1f6eaf2311d317c581ea27",
+        "commit": "9df3bbee8",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round; every live page md5 = repo"
       },
       "openItems": [
         {
@@ -929,9 +931,12 @@
         "note": "Never shipped. Superseded 2026-09-28 by the one-page-per-tradition redesign. Carried over from its owner decisions: the anonymous Cloudflare visit counter, and truthful privacy wording. Not carried over: the on-device section saver (the redesign keeps its state in the URL instead of storage)."
       },
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11c02233ad861dc5cea34",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6ec82711c231a9b4947c",
+        "commit": "9df3bbee8",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round; every live page md5 = repo; the 34 live PDFs re-uploaded unchanged"
       }
     },
     {
@@ -1553,7 +1558,14 @@
           "version": "v1",
           "summary": "First release. The complete guide to programming an NFC tag with the free NFC Tools app -- 139 searchable recipes for iPhone and Android, the five steps every one of them shares, how to pick a tag, and twelve real failure modes with what fixes each. Brought onto the house typefaces and colours so it matches the rest of the site, given the catalogue drawer that reaches every other project, and had every placeholder link filled in -- fourteen of them, including the share card and the sitemap, which would all have shipped dead. Also fixed two bugs in its own page: scrolling quickly to the bottom could leave whole blocks of cards permanently invisible on the way back up, and the app screenshots disappeared for anyone who reached it without the trailing slash on the address."
         }
-      ]
+      ],
+      "netlifySiteId": "d0ad7450-3016-4389-8111-65783369677c",
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v3",
+        "deployId": "6b1f6ed5e9b3fbd5c9b964a5",
+        "note": "14 Dec round; live md5 = repo"
+      }
     }
   ],
   "otherLiveSites": [
