@@ -8,8 +8,10 @@ await lift.focus();await p.keyboard.press('Enter');await p.waitForTimeout(900);
 log('keep: expanded',await lift.getAttribute('aria-expanded'),'label',await lift.textContent());
 await p.screenshot({path:O+'keep-open.png'});
 // drag back closed
-const bb=await lift.boundingBox();await p.mouse.move(bb.x+bb.width/2,bb.y+bb.height/2);await p.mouse.down();await p.mouse.move(bb.x+bb.width/2,bb.y+bb.height/2+400,{steps:8});await p.mouse.up();await p.waitForTimeout(900);
-log('keep after drag: expanded',await lift.getAttribute('aria-expanded'));
+const bb=await lift.boundingBox();await p.mouse.move(bb.x+bb.width/2,bb.y+bb.height/2);await p.mouse.down();await p.mouse.move(bb.x+bb.width/2,bb.y+bb.height/2-300,{steps:8});await p.mouse.up();await p.waitForTimeout(900);
+log('keep after push-up: expanded',await lift.getAttribute('aria-expanded'));
+{const b2=await lift.boundingBox();await p.mouse.move(b2.x+b2.width/2,b2.y+b2.height/2);await p.mouse.down();await p.mouse.move(b2.x+b2.width/2,b2.y+b2.height/2+160,{steps:10});await p.screenshot({path:O+'keep-mid-drag.png'});await p.mouse.up();await p.waitForTimeout(600);
+log('keep after pull-down: expanded',await lift.getAttribute('aria-expanded'));await p.screenshot({path:O+'keep-dragged-open.png'});}
 // 2 first tab stop + storage
 await p.goto(U);await p.keyboard.press('Tab');log('first tab:',await p.evaluate(()=>document.activeElement.className+' '+document.activeElement.textContent));
 log('storage',await p.evaluate(()=>[localStorage.length,sessionStorage.length,document.cookie]));
