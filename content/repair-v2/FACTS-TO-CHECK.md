@@ -203,3 +203,21 @@ Left out or open:
 - "On average it takes seven attempts to leave": not used (no primary source checked).
 - Rusbult and Martz sample size and Coker relative risks: not given in the chapter.
 - Coker (2002) journal title confirmed as Journal of Women's Health & Gender-Based Medicine 11(5):465-476 on UKnowledge (https://uknowledge.uky.edu/crvaw_facpub/113); the UKY scholars page shortens it.
+
+### 05-v-b (what-they-owe-you, what-contact-costs-them, when-your-partner-is-also-hurting-you), checked 14 Dec 2026
+Verified on the source today:
+- McNulty (2011), PSPB 37(6):770-783: 72 newlywed couples, up to four assessments over four years; spouses more inclined to forgive had partners whose psychological and physical aggression stayed stable, less forgiving spouses' partners' aggression declined; correlational; "forgiveness is not a panacea". https://pmc.ncbi.nlm.nih.gov/articles/PMC4112745/
+- The Hotline's Bancroft checklist item "Not demanding credit for improvements they've made" (page modified June 25, 2024); quoted in what-changes-and-what-doesnt, only pointed to here. https://www.thehotline.org/resources/is-change-possible-in-an-abuser/
+- Stalking "a crime in all 50 states and at the federal level" (OJP Stalking Awareness overview, modified September 24, 2026; does not mention DC or territories, so the chapter says 50 states). https://www.ojp.gov/feature/stalking-awareness/overview
+- 18 U.S.C. 2261A(2): course of conduct using the mail, an interactive computer service or electronic communication service, with intent to harass or intimidate, that causes or would reasonably be expected to cause substantial emotional distress. https://www.law.cornell.edu/uscode/text/18/2261A
+- Violating a protective order can bring civil or criminal contempt or a misdemeanor or felony conviction; differs state to state (WomensLaw, no page date; copyright 2008-2025). https://www.womenslaw.org/laws/general/restraining-orders/what-happens-if-the-person-who-is-abusive-violates-order
+- Langhinrichsen-Rohling, Misra, Selwyn and Rohling (2012), Partner Abuse 3(2):199-230: 48 empirical studies; bidirectional violence common across all sample types, population-based to criminal justice. https://connect.springerpub.com/content/sgrpa/3/2/199 ; citation confirmed at https://domesticviolenceresearch.org/?p=88
+- Straus (2010), Partner Abuse 1(3):332-362: more than 200 studies found gender symmetry; most partner violence mutual; self-defense a small percentage. https://connect.springerpub.com/content/sgrpa/1/3/332
+- Dobash, Dobash, Wilson and Daly (1992), Social Problems 39(1):71-91: argues against symmetry in extent, severity, intent, motivation and consequences; CTS not valid. https://ojp.gov/ncjrs/virtual-library/abstracts/myth-sexual-symmetry-marital-violence (author names from The Silence's checked source list; the OJP page read today did not show them)
+- Johnson (2008): intimate terrorism "embedded in a general pattern of coercive control"; violent resistance as the violence of those "trying to cope with intimate terrorism"; situational couple violence from escalating specific conflicts. https://ojp.gov/ncjrs/virtual-library/abstracts/typology-domestic-violence-intimate-terrorism-violent-resistance
+- The Hotline does not encourage couples counseling in abusive relationships: can't fix the unequal power structure; what is shared can be used later (modified April 14, 2022). https://www.thehotline.org/resources/should-i-go-to-couples-therapy-with-my-abusive-partner/
+- The Hotline, "services for male victims do exist"; advocates help with safety planning and local resources (modified March 6, 2025). https://www.thehotline.org/resources/men-can-be-victims-of-abuse-too/
+Left out or open:
+- "Contact that breaks a protective order is a crime in every state": not verified as stated; the chapter says it can lead to contempt or criminal charges, penalty by state, and links protective-orders-and-no-contact-orders.
+- Rates of women's violence as self-defense (Swan and Snow and others): not used; no figure checked.
+- 18 U.S.C. 2262 (crossing state lines to violate an order): left to its home, protective-orders-and-no-contact-orders.

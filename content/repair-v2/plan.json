@@ -1152,7 +1152,11 @@
    "title": "What they owe you",
    "minutes": 6,
    "keyword": "how to get my wife to forgive me",
-   "keywords2": [],
+   "keywords2": [
+    "will she ever forgive me for being abusive",
+    "does my ex owe me a second chance",
+    "how to get forgiveness from someone you hurt"
+   ],
    "decoder": [
     "forced-forgiveness-weaponized-forgiveness"
    ],
@@ -1169,9 +1173,14 @@
    "title": "What contact costs them",
    "minutes": 7,
    "keyword": "how to get my ex back after being abusive",
-   "keywords2": [],
+   "keywords2": [
+    "why won't my ex talk to me",
+    "is it harassment to keep texting my ex",
+    "should i text my ex after being abusive"
+   ],
    "decoder": [
-    "hoovering-relief-bait"
+    "hoovering-relief-bait",
+    "flying-monkeys-proxy-recruitment"
    ],
    "heavy": false,
    "new": false,
@@ -1186,9 +1195,14 @@
    "title": "When your partner is also hurting you",
    "minutes": 7,
    "keyword": "mutual abuse",
-   "keywords2": [],
+   "keywords2": [
+    "my wife hits me but i'm abusive too",
+    "is it abuse if we both hit each other",
+    "what is violent resistance"
+   ],
    "decoder": [
-    "false-equivalence"
+    "false-equivalence",
+    "competitive-victimhood"
    ],
    "heavy": false,
    "new": true,

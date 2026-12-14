@@ -67,3 +67,9 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Gaslighting**: from Patrick Hamilton's play *Gas Light*, 1938; sociological account Paige L. Sweet, 2019. https://www.pbs.org/newshour/arts/gaslighting-is-merriam-websters-2022-word-of-the-year (what-you-took-that-isnt-obvious)
 - **Coercive control** (isolation as one of its tactics): Evan Stark, 2007 (already logged; credited again here, linked to its home). https://ojp.gov/ncjrs/virtual-library/abstracts/coercive-control-how-men-entrap-women-personal-life (what-you-took-that-isnt-obvious, the-people-you-isolated-them-from)
 - **Flying monkeys / proxy recruitment**: Decoder page name only, linked; originator not checked. (the-people-you-isolated-them-from)
+
+### 05-v-b
+- **Violent resistance** (fighting back against a partner's coercive control): Michael P. Johnson, *A Typology of Domestic Violence*, 2008 (earlier papers not checked). https://ojp.gov/ncjrs/virtual-library/abstracts/typology-domestic-violence-intimate-terrorism-violent-resistance (when-your-partner-is-also-hurting-you)
+- **Gender symmetry** (debate term, not coined here): Murray A. Straus, 2010, for the symmetry side; R. P. Dobash, R. E. Dobash, M. Wilson and M. Daly, "the myth of sexual symmetry", 1992, against. https://connect.springerpub.com/content/sgrpa/1/3/332 ; https://ojp.gov/ncjrs/virtual-library/abstracts/myth-sexual-symmetry-marital-violence (when-your-partner-is-also-hurting-you)
+- Findings, not coined terms: forgiveness and continued partner aggression (James K. McNulty, 2011) (what-they-owe-you); bidirectional partner violence across samples (Langhinrichsen-Rohling, Misra, Selwyn and Rohling, 2012) (when-your-partner-is-also-hurting-you).
+- Decoder page names only, linked, no originator checked: Forced forgiveness, Hoovering, Flying monkeys and proxy recruitment, False equivalence, Competitive victimhood.
