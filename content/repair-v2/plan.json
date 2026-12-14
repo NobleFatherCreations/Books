@@ -837,7 +837,11 @@
    "title": "The difference, and why it’s practical",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "is my childhood an excuse",
+    "explanation vs excuse for abuse",
+    "excuses for abusive behavior"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -852,7 +856,11 @@
    "title": "What you were taught",
    "minutes": 8,
    "keyword": "abusive because of my childhood",
-   "keywords2": [],
+   "keywords2": [
+    "abusive because of how I was raised",
+    "learned abusive behavior from parents",
+    "generational abuse cycle"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -867,8 +875,14 @@
    "title": "If you were hurt too",
    "minutes": 7,
    "keyword": "I was abused and now I'm abusive",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "abused as a child now abusive",
+    "childhood trauma and abusive behavior",
+    "adverse childhood experiences and abuse"
+   ],
+   "decoder": [
+    "competitive-victimhood"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -882,8 +896,14 @@
    "title": "Fear",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "fear of abandonment controlling",
+    "controlling behavior from fear",
+    "anxious attachment and control"
+   ],
+   "decoder": [
+    "monitoring-surveillance"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -897,7 +917,11 @@
    "title": "What you were getting",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "why do I keep being controlling",
+    "what abusers get out of abuse",
+    "payoff of controlling behavior"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -912,10 +936,15 @@
    "title": "What you believe you’re owed",
    "minutes": 7,
    "keyword": "why do I want to control my partner",
-   "keywords2": [],
+   "keywords2": [
+    "entitlement in relationships",
+    "why do abusers feel entitled",
+    "sense of entitlement and control"
+   ],
    "decoder": [
     "behavior-control",
-    "moving-goalposts"
+    "moving-goalposts",
+    "demand-for-gratitude"
    ],
    "heavy": false,
    "new": true,

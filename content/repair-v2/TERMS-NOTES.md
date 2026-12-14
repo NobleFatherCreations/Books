@@ -44,3 +44,10 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Motivational interviewing**: William R. Miller, first described 1983 (Behavioural Psychotherapy 11:147-172), developed with Stephen Rollnick (4th ed., 2023). https://pmc.ncbi.nlm.nih.gov/articles/PMC2759607 (the-sentences-you-use)
 - **DARVO** (Deny, Attack, and Reverse Victim and Offender): Jennifer J. Freyd, 1997, Feminism & Psychology 7(1):22-32. https://www.jjfreyd.com/darvo (the-sentences-you-use)
 - Findings, not coined terms: apology and promise effects on trust (Schweitzer, Hershey and Bradlow, 2006); six components of an apology (Lewicki, Polin and Lount, 2016) (what-your-apologies-have-actually-been-for).
+
+### 04-iv-a
+- **Implementation intentions** (if-then plans, "when X, I will Y"): Peter M. Gollwitzer, 1999 (American Psychologist 54:493-503); the term predates this review (earlier papers not checked). https://www.socmot.uni-konstanz.de/sites/default/files/99_Gollwitzer_Implementation_Intentions.pdf (the-difference-and-why-its-practical, what-you-were-taught, fear)
+- **Adverse childhood experiences (ACEs)**: the ACE Study, V. J. Felitti, R. F. Anda and colleagues, 1998 (Am J Prev Med 14(4):245-258); CDC definition. https://pubmed.ncbi.nlm.nih.gov/9635069/ ; https://www.cdc.gov/aces/about/ (if-you-were-hurt-too)
+- **Negative reinforcement**: textbook term from operant conditioning; originator not checked (cited via StatPearls, Scott, Jain and Cogburn, 2023). https://www.ncbi.nlm.nih.gov/books/NBK459285/ (what-you-were-getting)
+- **Entitlement as the core of abuse** (an argument, not a coined term): Lundy Bancroft, *Why Does He Do That?*, 2002. https://openlibrary.org/works/OL8076167W (what-you-believe-youre-owed)
+- Not coined terms, named only: cognitive processing therapy, prolonged exposure, trauma-focused CBT, EMDR (APA PTSD guideline, 2025) (if-you-were-hurt-too); "hurt people hurt people" quoted as the reader's saying, no originator claimed (if-you-were-hurt-too).
