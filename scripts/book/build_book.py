@@ -357,7 +357,7 @@ def sources_html():
              f'<p class="notice" style="margin-top:28px">{K.BOOK["notice_short"]} <a href="{BASE}/{K.ABOUT_SLUG}">Full notice</a>.</p>')
     graph = [{"@type": "CollectionPage", "@id": URL + "/sources", "url": URL + "/sources", "name": f"{t}: Sources",
               "isPartOf": {"@id": URL + "#book"}, "inLanguage": "en", "dateModified": S.TODAY},
-             S.crumbs_ld([("Noble Father Creations", S.DOMAIN + "/"), (t, URL), ("Sources", URL + "/sources")]), S.PERSON, S.ORG]
+             S.crumbs_ld([("Noble Father Creations", S.DOMAIN + "/"), (t, URL), ("Sources", URL + "/sources")]), S.book_node(K.BOOK), S.PERSON, S.ORG]
     return simple("Sources", f"Every source cited in {t}, {len(items)} in all, with links and the chapters that use each one.",
                   URL + "/sources", inner, ld={"@context": "https://schema.org", "@graph": graph}), len(items)
 

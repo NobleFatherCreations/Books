@@ -3,6 +3,22 @@
 **Readable per-book version, in priority order: `docs/FINAL-FIX-PLAN.md`.** The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
 branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live page was byte-checked.
 
+## Share cards, sources, links, SEO (14 Dec, second pass) — built, NOT deployed
+
+Done in the repo (each needs "deploy <book>" to reach readers):
+- [x] Share cards: all 13 live books + the Decoder redrawn in The Long After design (figure on the right, Dusk colours, its two faces), counts checked: `python3 scripts/make-share-cards.py`. The look lives in `seo_common.make_og`, so a builder that redraws its card keeps it. Fixed wrong counts on the old cards: Weighing said 38 (is 59), Fractal 26 sectors (is 30), Slow Take 75 (is 76).
+- [x] Sources are links: web addresses in sources were plain text in Silence, At Will, Slow Take, Loop and The Weighing; now links (`shell.autolink`). The Weighing's Sources page was 793px wide on a phone (live bug); fixed.
+- [x] Book-wide Sources page (every source, the chapters citing it, links) for Silence (499), At Will (646), Slow Take (535), Loop (705); linked from each Contents page and in each sitemap.
+- [x] Sacred Divide: Decoder links at first mention (136, max 4 per page, idempotent). Children's book left without them (standing "never").
+- [x] /faith/codex was a 404 live (the 14 Dec deploy left it out); now `library/faith/codex.html` via `scripts/faith-codex.py` (noindex, canonical to /faith, the owner's crazy-wisdom correction applied). It is the v4 text: other corrections made after v4 may be missing from it. Owner decision: keep it, or drop the link.
+- [x] verify_seo passes on every live book. Only the unpublished Fractal Entertainment draft under `library/fractal/sectors/ent/` fails (not live).
+- [x] Submissions: nothing required. Search Console verified + Bing imported (9 Nov); the live robots.txt lists all 16 sitemaps. After each deploy: `python3 scripts/seo/indexnow.py <book>`.
+- [ ] Fracture: 195 sources are full citations without links; verified links being gathered into `content/fracture-source-links.json` (then the builder renders them).
+- [ ] Researched sources still missing (claims need real citations, never invented): Feminine (none), Playground Protectors ("Grown-up corner" names Kipling Williams, Neff, Haidt without sources), Festie Bible (none). One book at a time.
+- [ ] Still unsourced live claims: "bliss point" (Fractal), "three to five seconds" (Playground), "same brain regions" (5 pages); Fracture has no 988 near the Instagram suicidal-ideation passage; Codex "concern troll" uncredited.
+- [ ] The Weighing: italic titles on the Sources page can show in a different face on a first visit (`font-display:optional` on Crimson Pro); check on a phone.
+- Redeploy list for this pass: silence, atwill, slowtake, loop, scale, faith, and every book for its new card (feminine, children, festival, wook, fractal, fracture, longafter, playbook).
+
 ## Post-deploy check (14 Dec, after the owner's deploy round) — current state, read this first
 Method: `live-status.py` (every page, live vs repo bytes), `release-check.py --all`, live-page searches, sites.json, share images.
 **Live and matching the repo (17 sites, all recorded in sites.json 14 Dec):** Long After v6.1, Weighing v5.7, Decoder v23,
