@@ -65,7 +65,7 @@ def smart(t):
 
 
 LONG_TEL = re.compile(r"(?<![\w-])(1-8(?:00|33|44|55|66|77|88)-\d{3}-\d{4}|0\d{2,3}(?: \d{2,4}){2,3}|01 \d{3} \d{4}|1800 \d{3} \d{3}|13 11 14|116 123)(?![\w-])")
-SHORT_TEL = re.compile(r"(?<![\w.,-])(911|999|000|112|988|211)(?![\w-])")
+SHORT_TEL = re.compile(r"(?<![\w.,-])(911|999|000|112|988|211)(?![\w-])(?!\s+(?:office|calls?)\b)")   # "the 911 office", "911 calls can't be transferred": prose about the service, not a number to tap
 SMS = re.compile(r"text START to (88788)")
 
 
