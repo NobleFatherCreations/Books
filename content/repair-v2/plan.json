@@ -959,9 +959,15 @@
    "title": "Power you didn’t notice holding",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "power imbalance in relationships",
+    "power dynamics in abusive relationships",
+    "financial power imbalance in marriage"
+   ],
    "decoder": [
-    "financial-control"
+    "financial-control",
+    "financial-dependence-by-design",
+    "document-confiscation"
    ],
    "heavy": false,
    "new": false,
@@ -976,9 +982,14 @@
    "title": "The story you told yourself while doing it",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "how abusers justify their behavior",
+    "moral disengagement examples",
+    "why do abusers think they are the victim"
+   ],
    "decoder": [
-    "revisionist-history"
+    "revisionist-history",
+    "moral-disengagement"
    ],
    "heavy": false,
    "new": false,
@@ -993,9 +1004,14 @@
    "title": "It’s not an anger problem",
    "minutes": 7,
    "keyword": "anger management for abusive husband",
-   "keywords2": [],
+   "keywords2": [
+    "do anger management classes work for domestic violence",
+    "anger management vs batterer intervention program",
+    "is abuse an anger problem"
+   ],
    "decoder": [
-    "rage-as-regulation"
+    "rage-as-regulation",
+    "performative-public-affection-dr-jekyll-and-mr-hyde"
    ],
    "heavy": false,
    "new": true,
@@ -1010,7 +1026,11 @@
    "title": "Substance, exhaustion, and the thing you were avoiding",
    "minutes": 9,
    "keyword": "I'm only abusive when I drink",
-   "keywords2": [],
+   "keywords2": [
+    "alcohol and domestic violence",
+    "abusive only when drunk",
+    "does alcohol cause abuse"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -1025,7 +1045,11 @@
    "title": "Whether you have a condition",
    "minutes": 10,
    "keyword": "can a narcissist change",
-   "keywords2": [],
+   "keywords2": [
+    "NPD treatment",
+    "can personality disorders be treated",
+    "ADHD and domestic violence"
+   ],
    "decoder": [
     "accountability-evasion-via-diagnosis-trash-can-diagnosis"
    ],
