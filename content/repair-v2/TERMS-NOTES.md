@@ -77,3 +77,11 @@ Writers append each named idea, its originator and year, with the source. These 
 ### 06-vi
 - No coined terms introduced. Legal terms used with their sources, not as coinages: ex parte (18 U.S.C. 2265(b)), credible threat (18 U.S.C. 922(g)(8); United States v. Rahimi, 2024), misdemeanor crime of domestic violence (18 U.S.C. 921(a)(33)).
 - Decoder page names only, linked, no originator checked: Hoovering, Love bombing, Emotional blackmail via self-harm threats, Blame shifting, Legal abuse, Guilt tripping, Intimidation; route: Exit prevention architecture.
+
+### 07-vii
+- **Children's Perception of Interparental Conflict Scale** (threat and self-blame appraisals): J. H. Grych, M. Seid and F. D. Fincham, 1992, Child Development 63:558-572; the appraisal framework is Grych and Fincham, 1990, Psychological Bulletin 108:267-290 (cited via Nigg and others, 2009, not read in the original). https://justiceresearch.dspacedirect.org/items/d75dfb44-cd08-4055-814a-e455bfd7cf9a/full ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2818811 (the-children-who-watched)
+- **Parallel parenting**: Frank Furstenberg, 1988 ("Good dads--bad dads", in A. Cherlin, ed., *The Changing American Family and Public Policy*); his 2011 letter says he believes he coined it. https://courts.ca.gov/sites/default/files/courts/default/2024-12/parallel_parenting_-_origin_of_the_term.pdf (co-parenting-after-youve-caused-harm)
+- **Post-Separation Power and Control wheel**: Domestic Abuse Intervention Programs, Duluth, Minnesota (year not shown on the PDF). https://theduluthmodel.org/wp-content/uploads/2021/10/Post-Separation-Power-and-Control.pdf (using-the-children)
+- **Caring Dads** (program, not a coined term): Katreena Scott, University of Toronto; manual 2006 per CEBC. https://www.cebc4cw.org/program/caring-dads-helping-fathers-value-their-children (what-your-children-need-from-you-now)
+- **Parentification**: named via the Decoder page only; originator not checked, so not credited in the chapter. (the-children-who-watched)
+- Decoder page names only, linked, no originator checked: Children as leverage, Triangulation, Interrogation, Smear campaigns, Role reversal traps, Legal abuse; route: The weaponized child.

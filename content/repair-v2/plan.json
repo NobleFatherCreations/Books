@@ -1323,7 +1323,11 @@
    "title": "The children who watched",
    "minutes": 9,
    "keyword": "effects of domestic violence on children",
-   "keywords2": [],
+   "keywords2": [
+    "how does domestic violence affect children",
+    "do kids remember parents fighting",
+    "effects of yelling in front of kids"
+   ],
    "decoder": [
     "parentification"
    ],
@@ -1340,10 +1344,16 @@
    "title": "Using the children",
    "minutes": 7,
    "keyword": "using kids against your ex",
-   "keywords2": [],
+   "keywords2": [
+    "using children as pawns in divorce",
+    "asking kids about the other parent",
+    "badmouthing the other parent to kids"
+   ],
    "decoder": [
     "children-as-leverage",
-    "triangulation"
+    "triangulation",
+    "interrogation",
+    "smear-campaigns"
    ],
    "heavy": false,
    "new": true,
@@ -1358,8 +1368,15 @@
    "title": "What your children need from you now",
    "minutes": 7,
    "keyword": "how to be a better father after domestic violence",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to repair my relationship with my kids after abuse",
+    "Caring Dads program",
+    "how to apologize to my kids for yelling"
+   ],
+   "decoder": [
+    "role-reversal-traps",
+    "legal-abuse"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1373,8 +1390,15 @@
    "title": "Co-parenting after you’ve caused harm",
    "minutes": 7,
    "keyword": "co-parenting after domestic violence",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "parallel parenting after domestic violence",
+    "court ordered co-parenting app",
+    "co-parenting with a protective order"
+   ],
+   "decoder": [
+    "children-as-leverage",
+    "legal-abuse"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1388,8 +1412,14 @@
    "title": "Supervised visitation and child protective services",
    "minutes": 7,
    "keyword": "supervised visitation domestic violence",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how long does supervised visitation last",
+    "supervised visitation rules for parents",
+    "what happens in a CPS investigation"
+   ],
+   "decoder": [
+    "interrogation"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1402,8 +1432,12 @@
    "n": 60,
    "title": "If your thoughts about a child worry you",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "worried about thoughts about a child",
+   "keywords2": [
+    "I'm attracted to children help",
+    "Stop It Now helpline",
+    "help for sexual thoughts about children"
+   ],
    "decoder": [],
    "heavy": true,
    "new": true,
