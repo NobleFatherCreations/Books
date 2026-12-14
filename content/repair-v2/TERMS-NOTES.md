@@ -23,3 +23,11 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Four Horsemen of the Apocalypse** (criticism, contempt, defensiveness, stonewalling): John Gottman, 1994, as credited in Gottman and Levenson (1999). https://bpl.studentorg.berkeley.edu/docs/60-Dysfunctional%20marital%20conflict99.pdf (contempt-insults-and-the-silent-treatment)
 - **Danger Assessment**: Jacquelyn C. Campbell (2003 version cited; year of the first version not checked). https://www.dangerassessment.org/ (jealousy-and-checking)
 - **Walking on eggshells**: everyday phrase, no coiner; linked to the Decoder route. (contempt-insults-and-the-silent-treatment)
+
+### 02-ii-b
+- **Economic abuse** (federal definition): 34 U.S.C. 12291(a)(13) (VAWA definitions; year added not confirmed). https://www.law.cornell.edu/uscode/text/34/12291 (money-and-control)
+- **Economic control** and **economic exploitation** (two factors of economic abuse): Adrienne E. Adams, Cris M. Sullivan, Deborah Bybee and Megan R. Greeson, Scale of Economic Abuse, 2008. https://ojp.gov/ncjrs/virtual-library/abstracts/development-scale-economic-abuse (money-and-control)
+- **Coerced debt**: Angela K. Littwin, 2012 (California Law Review 100:951); coinage stated by UT Law magazine, 2025. https://law.utexas.edu/magazine/2025/11/05/coerced-debt/ (money-and-control)
+- **Sexual coercion** (survey definition): CDC National Intimate Partner and Sexual Violence Survey (NISVS); no single coiner checked. https://www.cdc.gov/nisvs/faq/ (sex-pressure-and-consent)
+- **Reproductive and sexual coercion** (clinical definition): American College of Obstetricians and Gynecologists, Committee Opinion 554, 2013. No originator of "reproductive coercion" verified; Miller and others (2010) used "reproductive control". https://www.obgyn.net/view/acog-recommends-screening-reproductive-coercion (sex-pressure-and-consent)
+- **Danger Assessment**: Jacquelyn C. Campbell (already logged under 02-ii-a). (threats-intimidation-and-violence)

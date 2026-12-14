@@ -566,11 +566,18 @@
    "title": "Money and control",
    "minutes": 7,
    "keyword": "financial abuse signs",
-   "keywords2": [],
+   "keywords2": [
+    "am I financially controlling",
+    "signs of financial abuse in a marriage",
+    "coerced debt domestic violence",
+    "is controlling money abuse"
+   ],
    "decoder": [
     "financial-control",
     "account-control",
-    "coerced-debt"
+    "coerced-debt",
+    "resource-sabotage-sabotaging-success",
+    "financial-dependence-by-design"
    ],
    "heavy": false,
    "new": true,
@@ -585,7 +592,12 @@
    "title": "Sex, pressure and consent",
    "minutes": 7,
    "keyword": "is it rape if we're married",
-   "keywords2": [],
+   "keywords2": [
+    "is marital rape illegal",
+    "pressuring my wife for sex",
+    "what is sexual coercion in a relationship",
+    "reproductive coercion"
+   ],
    "decoder": [
     "sexual-coercion",
     "reproductive-coercion"
@@ -603,11 +615,17 @@
    "title": "Threats, intimidation and violence",
    "minutes": 7,
    "keyword": "I hit my girlfriend what do I do",
-   "keywords2": [],
+   "keywords2": [
+    "I hit my wife what do I do",
+    "I pushed my girlfriend",
+    "is punching walls abuse",
+    "strangulation domestic violence risk"
+   ],
    "decoder": [
     "intimidation",
     "harm-to-pets-or-property",
-    "fear-installation"
+    "fear-installation",
+    "emotional-blackmail-via-self-harm-threats"
    ],
    "heavy": true,
    "new": true,
