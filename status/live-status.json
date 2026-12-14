@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14 08:20 UTC",
+ "checked": "2026-12-14 08:27 UTC",
  "quick": false,
  "sites": [
   {
@@ -162,7 +162,7 @@
    "title": "The Fracture: Who Received $50 Trillion (Free Book, 195 Sources)",
    "url": "https://noblefathercreations.com/fracture",
    "repo": "library/fracture",
-   "ledgerVersion": "v6.1",
+   "ledgerVersion": "v6.2",
    "state": "MATCH",
    "pagesChecked": 15,
    "pagesDiffer": [],
