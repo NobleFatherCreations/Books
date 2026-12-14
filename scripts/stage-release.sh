@@ -26,4 +26,5 @@ if [ "$slug" = hub ]; then   # the homepage ships a file list, its page as index
 fi
 git archive HEAD "$dir" | tar -x -C "$stage" --strip-components="$(awk -F/ '{print NF}' <<<"$dir")"
 find "$stage" \( -name '*.md' -o -name 'qa.js' \) -delete
+find "$stage" -type d -name og-src -prune -exec rm -rf {} +   # share-image sources, never served
 echo "commit $(git rev-parse --short HEAD) of $dir staged at: $stage ($(find "$stage" -type f | wc -l) files)"

@@ -555,3 +555,9 @@ Full checklist of every recommended fix and its state: `docs/RELEASE-CHECK.md`.
 - [ ] The four remakes: run `promote.sh` after each redesign is picked. Until then the release check fails them by design: `library/<slug>` is still v4.
 - [ ] Deploy from a session whose network allows noblefathercreations.com, so the live checks can run.
 - [ ] Still open (from docs/RELEASE-CHECK.md): remake FAQ page, book-wide Sources page, For professionals page (At Will, Silence, Loop); full pipeline and browser gates on the remakes; share cards (Slow Take says 75); Fracture 988 beside the Instagram passage; three unsourced claims (Fractal bliss point, Playground x2); At Will rail tap-target overlap; drawer-close glyph missing in the remake fonts.
+
+## Deployed 14 Dec 2026 (all from committed files; every live page checked byte for byte against the repo)
+- [x] Live and matching: homepage v20, Pattern Decoder v23, The Root v3, Feminine v6.1, Playground v6.1, Codex v15.1, Fractal v4.1, Fracture v6.1, Weighing v5.7, Sacred Divide v6.1 (its 34 PDFs re-uploaded unchanged), Festie Bible v11.1, Long After v6.1, NFC guide v3, and At Will, The Silence, The Slow Take and The Loop v5 (new content; the design pass is still to come). No on-page Updates notes this round (owner, 14 Dec).
+- [ ] NOT deployed: The Listening Room (its 176 songs, about 1.26 GB, are not in the repo; a deploy from here would delete them; its only change is a menu count). The Repair (held for its own v5 remake). Fractal² and the shop sites (outside this round).
+- [ ] The v5 remakes now build into library/<slug> (promoted 14 Dec); the redesign sessions work there. The engine and the homepage builder take the drawer from scripts/book/house-template.html.
+- Deploys need the "Books deploy" environment (network: noblefathercreations.com, api.netlify.com, netlify-mcp.netlify.app) and NODE_USE_ENV_PROXY=1 for the Netlify upload.

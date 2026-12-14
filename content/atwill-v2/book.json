@@ -73,6 +73,6 @@
   "build": {
     "skin": "design/atwill-v1/skin.py",
     "version": "v5",
-    "out": "library/_undeployed/atwill-v5"
+    "out": "library/atwill"
   }
 }

@@ -191,7 +191,7 @@ def seal_menu():
     import importlib.util
     spec = importlib.util.spec_from_file_location("nf_catalogue", S.ROOT / "scripts/nf-catalogue.py")
     cat = importlib.util.module_from_spec(spec); spec.loader.exec_module(cat)
-    return S.house_parts(cat.retoc(S.read(S.ROOT / "library/silence/index.html"), None, tuple(HUB_HIDDEN)))
+    return S.house_parts(cat.retoc(S.read(S.ROOT / "scripts/book/house-template.html"), None, tuple(HUB_HIDDEN)))
 
 
 def topics():
