@@ -535,7 +535,7 @@ The Forty-A-Cap Reframe (moral licensing via pricing): The price is not the test
 - Test the batch your source gave you. Not because they lied. Because you don’t know what was above them.
 - WHERE TO GET TEST KITS
 - DanceSafe.org — kits available online and at festival booths
-- Bunk Police (bfrp.com) — comprehensive kit selection
+- Bunk Police (bunkpolice.com) — comprehensive kit selection
 - Reagent Base — various vendors available online
 - At the festival: DanceSafe booth, Bunk Police booth, some harm-reduction tables
 - Cost: approximately fifteen to forty dollars per kit. Refills available.

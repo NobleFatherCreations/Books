@@ -465,7 +465,7 @@ Because US states license sports betting and the federal government oversees fut
 
 **The federal position.** In a final rule approved on December 4, 2026, the CFTC said it believes its jurisdiction over these contracts is exclusive, and that federal law preempts state laws that try to regulate trading on registered exchanges.
 
-The rule sets up a case-by-case review for contracts involving gaming and other listed activities. A contract found "contrary to the public interest" can't be listed. The rule takes effect 60 days after publication.
+The rule sets up a case-by-case review for contracts involving gaming and other listed activities. A contract found "contrary to the public interest" can't be listed. The rule was published on December 9, 2026, and takes effect on February 8, 2027.
 
 **The federal courts.** As of December 2026, the appeals courts have split:
 
@@ -553,6 +553,7 @@ The pull that makes a bet feel urgent also works on things you can hold. [The ma
 - Commodity Futures Trading Commission, *Understanding Prediction Markets and Event Contracts*. https://www.cftc.gov/LearnandProtect/PredictionMarkets
 - Commodity Futures Trading Commission, *CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities*, Release No. 9334-26 (December 4, 2026). https://www.cftc.gov/pressroom/pressreleases/9334-26
 - Commodity Futures Trading Commission, *Final Rule: Prediction Markets; Public Interest Determinations* (2026). https://www.cftc.gov/media/15111/FinalRule_PredictionMarketsPublicIntDeterm120326/download
+- Federal Register, *Prediction Markets; Public Interest Determinations*, final rule, document 2026-25000 (December 9, 2026; effective February 8, 2027). https://www.federalregister.gov/d/2026-25000
 - KalshiEX LLC, *Brief in Opposition*, Flaherty v. KalshiEX LLC, No. 26-299, Supreme Court of the United States (December 7, 2026). https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf
 - Holland & Knight, *Federal Appeals Court: CFTC Jurisdiction Over Sports Event Contracts Likely Exclusive* (April 2026), on *KalshiEX LLC v. Flaherty*, No. 25-1922 (3d Cir. April 6, 2026). https://www.hklaw.com/en/insights/publications/2026/04/federal-appeals-court-cftc-jurisdiction-over-sports-event-contracts
 - US Court of Appeals for the Sixth Circuit, *KalshiEX LLC v. Schuler*, Nos. 26-3196/5235 (September 25, 2026), posted by the Tennessee Attorney General. https://www.tn.gov/content/dam/tn/attorneygeneral/documents/pr/2026/pr26-39-opinion.pdf

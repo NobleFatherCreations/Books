@@ -491,7 +491,14 @@ Details: `docs/FRACTAL-SECTORS-2026-12-13.md`; figures: `content/fractal/new-sec
 - [ ] At release: recheck Trans Lifeline hours and closures, USCIS VAWA and U visa pages, EO 14168 litigation status; the two blocked items (Domestic Abuse Helpline for Men and Women, still left out; Kjaervik and Bushman abstract); sites.json version and changelog.
 - [ ] Share card: the number was repainted to "81 chapters" without a browser; re-render properly with `make_og` when Chromium is available.
 
-- The Long After: find-help says Hourglass (UK) is 'open day and night'; Hourglass's own site gives conflicting hours (Mon-Fri 9-5 on one page, 24/7 on others). Check and align (found 12 Dec 2026 by The Slow Take fix pass).
+- [x] The Long After: find-help says Hourglass (UK) is 'open day and night'; Hourglass's own site gives conflicting hours (Mon-Fri 9-5 on one page, 24/7 on others). Check and align (found 12 Dec 2026 by The Slow Take fix pass). (14 Dec: the phone line is 24/7 on Hourglass's helpline and services pages; the book is right, no change. docs/LAST-CHECKS-2026-12-14.md)
+
+## Last checks, 14 Dec 2026 (docs/LAST-CHECKS-2026-12-14.md; repo only, not deployed)
+- [x] Festie Codex: bfrp.com is a parked domain for sale; the four mentions in library/wook/index.html now say bunkpolice.com (rebuilt). [ ] The video script content/wook-teleprompter/15-the-batch.md (and its post) still says bfrp.com: fix before filming.
+- [x] The Loop: CFTC event-contract rule date updated (published Dec 9, 2026, effective Feb 8, 2027). [ ] Owner: 03-iii-a's Google ad-tech line stops at the 2025 trial; 11-xi has the Sept 2026 outcome.
+- [x] Festie Bible: content/festie-bible-data.json brought up to the page's v11. [ ] At deploy: write v11.1 and v11.2 reader entries into it, set v11.2 in it, build_festival.py and sites.json, rebuild, festie-check --inline clean.
+- [ ] Owner: Decoder "also called" names: 3 wrong or misleading (vanity metrics, constructive dismissal, manterrupting) and 11 looser than the file's own rule; list in docs/LAST-CHECKS-2026-12-14.md section 3. Nothing deleted.
+- [ ] Festie Codex credit gate fails on "concern troll" never credited (same at HEAD b1324b2e).
 
 ## The Slow Take remake (frozen 12 Dec 2026, not deployed)
 - [ ] Browser checks (375/1440 px, console, overflow, reduced motion) on library/_undeployed/slowtake-v5: Chromium isn't available in the writing session.
