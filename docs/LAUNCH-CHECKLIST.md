@@ -8,18 +8,18 @@ Deploy order is the owner's (round 1), with one change suggested: The Fractal be
 
 | # | Book | Verdict | Version now live → propose |
 |---|---|---|---|
-| 1 | The Long After | READY AFTER the Hourglass hours check (find-help says "open day and night") and browser checks | v6 → **v6.2** |
-| 2 | The Weighing | BLOCKED BY the owner's read of the rhyme samples (his condition); then a new share image (says 38 chapters, book has 68) and the browser gates | v5.6 → **v5.8** |
-| 3 | Pattern Decoder | READY AFTER the 55 "also called" names are source-checked (owner, round 3) and The Fractal is live (or deploy without the new backlinks) | v22 → **v24** |
+| 1 | The Long After | READY AFTER browser checks (Hourglass 24/7 phone line confirmed 14 Dec) | v6 → **v6.2** |
+| 2 | The Weighing | READY AFTER a new share image (says 38 chapters, book has 68) and the browser gates | v5.6 → **v5.8** |
+| 3 | Pattern Decoder | READY AFTER The Fractal is live (or deploy without the new backlinks); also-called names checked 14 Dec, 3 wrong ones removed | v22 → **v24** |
 | 4 | The Repair | READY AFTER browser checks | v4 → **v4.2** |
 | 5 | The Sovereign Divine Feminine | READY AFTER browser checks | v6 → **v6.2** |
-| 6 | Playground Protectors | READY AFTER browser checks (dead "Next mission" button: fix recommended, not blocking) | v6 → **v6.2** |
-| 7 | The Festie Codex | READY AFTER the Bunk Police address is confirmed (bfrp.com vs bunkpolice.com) and browser checks | v15 → **v15.2** |
-| 8 | The Festie Bible | BLOCKED BY the owner's call on "statistically the most dangerous part of a festival weekend"; then the version data sync | v11 → **v11.2** |
-| 9 | The Fractal | BLOCKED BY the owner's sector calls (unconfirmed figures, tables, safety notes) and a new share image (says 26 sectors); ship without `sectors/ent/` | v4 → **v5** |
-| 10 | The Fracture | BLOCKED BY the owner's call on the Sarah's Tuesday "34 seconds… gut lining" line | v6 → **v6.2** |
-| 11 | The Sacred Divide | BLOCKED BY the owner's call on the "crazy wisdom has never once…" line; then PDFs rebuilt (needs Python `markdown`) and the deploy folder assembled | v6 → **v6.2** |
-| 12 | The Root | READY AFTER the corrections email is added (owner: every book; it has none) | v2 → **v3** |
+| 6 | Playground Protectors | READY AFTER browser checks (Next mission button fixed 14 Dec) | v6 → **v6.2** |
+| 7 | The Festie Codex | READY AFTER browser checks (Bunk Police link now bunkpolice.com, 14 Dec) | v15 → **v15.2** |
+| 8 | The Festie Bible | READY AFTER the version data sync at deploy (owner's call answered 14 Dec, line changed) | v11 → **v11.2** |
+| 9 | The Fractal | READY AFTER a new share image (says 26 sectors) (Spiritual Lens table 9's new Mirror row is the owner's to glance at, not blocking); ship without `sectors/ent/` (sector calls answered 14 Dec) | v4 → **v5** |
+| 10 | The Fracture | READY AFTER browser checks (line changed 14 Dec) | v6 → **v6.2** |
+| 11 | The Sacred Divide | READY AFTER the PDFs are rebuilt, the Updates entries fixed in the generator and the deploy folder assembled (line changed 14 Dec) | v6 → **v6.2** |
+| 12 | The Root | READY AFTER browser checks (corrections email added 14 Dec) | v2 → **v3** |
 | 13 | NFC guide (/nfc) | READY AFTER its netlify.toml CSP lets the beacon run and the "VERIFY BEFORE PUBLISHING" comment is removed; needs a sites.json entry to record the deploy | (no version) → **v1.1** |
 | 14 | At Will (remake) | READY AFTER release rechecks, browser checks | v4 → **v5** |
 | 15 | The Silence (remake) | READY AFTER release rechecks (Trans Lifeline hours, USCIS, EO 14168), browser checks, share image re-render | v4 → **v5** |
@@ -978,3 +978,7 @@ From every unticked line in docs/OPEN-ITEMS.md, checked against the built pages 
 - `library/_undeployed/atwill-v5/` (87 pages), `silence-v5/` (85), `slowtake-v5/` (80), `loop-v5/` (78) — drawer line only, from the expected rebuild.
 - `docs/LAUNCH-CHECKLIST.md` — this file.
 
+
+
+## Round 5 applied (14 Dec 2026)
+Owner answered all six with a. The Fracture, Sacred Divide and Festie Bible lines are changed in source and rebuilt (only the intended text and dates changed; date-only pages and fonts with unchanged character maps restored). The Fractal's Child Welfare and Dating sectors carry a short note before the narrative, in the reader and the plain pages. No other book changed.

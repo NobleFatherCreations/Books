@@ -610,7 +610,7 @@ Here's what to watch for.
 - A long motorway stretch in the early afternoon dip
 - “I'll stop if I feel tired”, which is not how microsleeps work
 
-Here's what's actually happening. The drive home is statistically the most dangerous part of a festival weekend and it gets no attention at all because the festival feels over. Three impairments stack: cumulative sleep debt from four nights in a tent, residual substances or a comedown, and in a large number of cases still being over the drink-drive limit the following morning. Fatigue impairment is comparable to alcohol impairment, and the microsleep is the specific killer — a few seconds of sleep that the driver does not know occurred.
+Here's what's actually happening. The drive home is one of the most dangerous parts of a festival weekend and it gets no attention at all because the festival feels over. Three impairments stack: cumulative sleep debt from four nights in a tent, residual substances or a comedown, and in a large number of cases still being over the drink-drive limit the following morning. Fatigue impairment is comparable to alcohol impairment, and the microsleep is the specific killer — a few seconds of sleep that the driver does not know occurred.
 
 > 🖼️ **[INSERT IMAGE HERE: `images/safe/check-card.png`]** — hold this on screen with the check question and letter typed in; you can shorten the spoken line below to just naming the check instead of reading the full quote if you want the runtime down.
 

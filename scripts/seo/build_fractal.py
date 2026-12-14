@@ -134,7 +134,10 @@ def render_sector(sec, data):
     stages = {s["key"]: s for s in data["stages"]}
     out = [f"<p><strong>Controls</strong> {S.esc(sec['controls'])}</p>",
            f"<p><strong>Captured</strong> <em>{S.esc(sec['impulse'])}</em></p>",
-           "<h2>The Narrative — from the inside</h2>"]
+           ]
+    if sec.get("note"):
+        out.append(f"<p role=\"note\"><em>{S.esc(sec['note'])}</em></p>")
+    out.append("<h2>The Narrative — from the inside</h2>")
     out += [f"<p>{S.esc(p.strip())}</p>" for p in re.split(r"\n\s*\n", sec["narrative"]) if p.strip()]
     by_stage = {}
     for t in sec["techs"]:

@@ -430,9 +430,9 @@ His answer, verbatim: "1 add it to divine fem and repair 2 add a line that links
 - [ ] Leave button still missing on Codex, Festie Bible, Fracture, Fractal, The Root, NFC guide (his answer named only Feminine and Repair).
 
 ## Found in the research pass (13 Dec 2026), owner's call
-- [ ] Fracture "Sarah's Tuesday": "Shame activation, measurable in the gut lining, 34 seconds after the mirror" has no source. Suggested rewrite in docs/RESEARCH-PASS-2026-12-13.md.
-- [ ] Sacred Divide tibetan-buddhism: "crazy wisdom has never once been used to explain..." Suggested: "in every case I found".
-- [ ] Festie Bible getting-home: "statistically the most dangerous part of a festival weekend". Suggested: "one of the most dangerous parts".
+- [x] (owner chose a, 14 Dec; applied) Fracture "Sarah's Tuesday": "Shame activation, measurable in the gut lining, 34 seconds after the mirror" has no source. Suggested rewrite in docs/RESEARCH-PASS-2026-12-13.md.
+- [x] (owner chose a, 14 Dec; applied) Sacred Divide tibetan-buddhism: "crazy wisdom has never once been used to explain..." Suggested: "in every case I found".
+- [x] (owner chose a, 14 Dec; applied) Festie Bible getting-home: "statistically the most dangerous part of a festival weekend". Suggested: "one of the most dangerous parts".
 - [ ] Unflagged claims noticed (Fractal "bliss point ... neurological target", Playground "three to five seconds" mirroring, "same brain regions as physical pain"): see the research doc.
 
 ## Fractal sectors (13 Dec)
@@ -442,8 +442,8 @@ Details: `docs/FRACTAL-SECTORS-2026-12-13.md`; figures: `content/fractal/new-sec
 - [x] Intelligence & Surveillance removed everywhere (data, drawer, app, Grid, contents, Pattern list, tables, Origin's DISCARD line); sectors 22 to 30 renumbered 21 to 29; Immigration's "sector twenty-three" now "twenty-two".
 - [x] The Mirror is sector 30 (drawer, app card, Grid row, "Sector 30 of 30" kicker and eyebrow); contents "7 essays and 30 sectors"; every sector count says thirty; example total 2,640 (29 × 30 × 3 = 2,610 plus 30 in The Mirror).
 - [x] hub/llms.txt rebuilt (3 new Fractal chapter lines, "25 more parts of life"); hub/og.png restored; rest of the hub rebuild restored as noise.
-- [ ] [YOU] Can't-confirm figures kept with "by some estimates" (12 Technology, 13 Dating, 14 Child Welfare, plus 4 with no attribution left as written): find a source or drop each. List in the details doc.
-- [ ] [YOU] Staging safety notes (Child Welfare 1 to 3, Dating 1 to 2, Technology 1) not added, and no phone numbers added: decide whether any gentle note goes in.
+- [x] (owner chose a, 14 Dec: keep) Can't-confirm figures kept with "by some estimates" (12 Technology, 13 Dating, 14 Child Welfare, plus 4 with no attribution left as written): find a source or drop each. List in the details doc.
+- [x] (owner chose a, 14 Dec: Child Welfare and Dating notes added in the reader and plain pages, no numbers) Staging safety notes (Child Welfare 1 to 3, Dating 1 to 2, Technology 1) not added, and no phone numbers added: decide whether any gentle note goes in.
 - [ ] [YOU] Spiritual Lens tables: Privacy row now maps to Technology (tables 1 and 6), and table 9 swaps the Surveillance row for "You · The Mirror". Approve or change.
 - [ ] [YOU] Stage grouping (his scripts: 08 under Devalue; 16 to 18 under Isolate in Dating and Child Welfare) and the Technology / Science & Academia overlap: owner's call (see SOURCE-CHECK.md).
 - [ ] [YOU] Secondary sources to firm up: Meta ARPU $68 (fourweekmba citing Meta), Tinder prices (Kiplinger 2026); Chapin Hall age-26 text says 36% vs 4%, its table says 23.5% vs 2.5%.
@@ -533,3 +533,8 @@ Record: each content/<slug>-v2/DESIGN-PASS.md and docs/DESIGN-STAGE-AUDIT-2026-1
 - [ ] Engine drawer: `seo_common.house_parts` strips `aria-current="page"`, so every page built by `scripts/book/build_book.py` before 13 Dec has a drawer with no "you are here" mark (and `data-nf-page="silence"`). `shell.house()` now puts the canonical catalogue back; the four v5 remakes pick it up at their next build (expected diff: drawer markup on every page).
 - [ ] `build-proof.sh longafter` now fails by design (the engine is the only builder for The Long After); retire the proof or point it at a fixed snapshot.
 - [ ] `nf-catalogue-sweep.py --dry` reports drawer markup changes in children, feminine, festival, fractal, fracture, repair and wook (already so at HEAD before this pass; not touched).
+
+## Round 5 (14 Dec 2026): owner answered "All a"
+- Applied: the Fracture, Sacred Divide and Festie Bible rewrites; Fractal unconfirmed figures kept with "by some estimates"; Fractal safety notes (Child Welfare, Dating) added as `note` in the sector data, shown by `renderSector` and `scripts/seo/build_fractal.py`; Intermittent Reinforcement stays under Confuse.
+- [ ] AT DEPLOY (faith): the Sacred Divide generator does not carry the on-page "v6.1 — 2026-12-08" Updates entry; a full rebuild drops it from library/faith/index.html (14 Dec rebuild: index.html restored from HEAD). Put the v6.1 and v6.2 entries into the generator's Updates source before the deploy rebuild.
+- `markdown` (Python) installed 14 Dec, so the Sacred Divide PDFs can now be built at deploy.

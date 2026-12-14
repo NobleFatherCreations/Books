@@ -9521,7 +9521,7 @@ Buddhism entered Tibet from the 7th century; monastic mass-institutionalization 
 
 **expired:** It became a retroactive justification with no limiting principle. Any conduct — sexual, financial, violent — can be reclassified after the fact as teaching. A doctrine that can excuse anything explains nothing.
 
-**benefitsNow:** The teacher, exclusively. Note that crazy wisdom has never once been used to explain a teacher giving away his own money.
+**benefitsNow:** The teacher, exclusively. Note that in every case I found, crazy wisdom was never used to explain a teacher giving away his own money.
 
 **mechanism:** Consort practice as access to students' bodies
 

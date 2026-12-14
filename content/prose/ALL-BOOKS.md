@@ -21376,7 +21376,7 @@ The phone is an Apple, the operating system is Apple, and the apps scrolling pas
 Cortisol spike: +34%. Heart rate: 71 → 94. Jaw: clenched. Breath: held.
 By 6:32 she’s standing in the bathroom, and she picks up the cleanser and pauses for a moment, because somewhere underneath she knows that her mother never used any of this, and her grandmother certainly didn’t, but the bottle is already in her hand the way it has been every morning since she was 13 years old.
 So she goes through the ritual—cleanser, toner, serum, moisturizer, eye cream, SPF, concealer, foundation, mascara—and when she looks at herself in the mirror at the end of it, the thought arrives the way it arrives every morning, which is not quite. She’s been told that and sold that several thousand times a day since she was a little girl, first by L’Oréal and then by Estée Lauder and LVMH, by Procter and Gamble and Unilever, by an industry that spent a hundred years teaching her that her body was wrong so it could sell her the cure. She has never, in her entire adult life, looked in a mirror and thought enough.
-Shoulders rise. Dopamine drops. Shame activation—measurable in the gut lining, 34 seconds after the mirror.
+Shoulders rise. Something in her drops. Shame, and she feels it in her stomach before she has a word for it.
 She doesn’t notice.
 By 6:45 she’s downstairs in the kitchen turning up the thermostat, and the furnace clicks on, and she thinks about the $387 electric bill that came last month from a utility company that was quietly acquired by a private equity consortium back in 2019, a consortium that shares the same three asset managers as almost everything else she’ll touch today.
 She makes coffee from a supply chain run by three global commodity traders she’s never heard of, and she eats a Nature Valley bar that’s the texture of damp cardboard and tastes like birthday cake, 23 grams of sugar consumed standing at the counter in four bites, made by General Mills, designed to make her crash by 10:15. Then she takes her supplements—vitamin D, probiotic, magnesium, collagen, a $127 a month she started spending two years ago when her hair started falling out and her doctor just shrugged. Most of those brands are owned by Nestlé or Unilever or some private equity roll-up, but she doesn’t know that.
@@ -35657,7 +35657,7 @@ Buddhism entered Tibet from the 7th century; monastic mass-institutionalization 
 
 **expired:** It became a retroactive justification with no limiting principle. Any conduct — sexual, financial, violent — can be reclassified after the fact as teaching. A doctrine that can excuse anything explains nothing.
 
-**benefitsNow:** The teacher, exclusively. Note that crazy wisdom has never once been used to explain a teacher giving away his own money.
+**benefitsNow:** The teacher, exclusively. Note that in every case I found, crazy wisdom was never used to explain a teacher giving away his own money.
 
 **mechanism:** Consort practice as access to students' bodies
 

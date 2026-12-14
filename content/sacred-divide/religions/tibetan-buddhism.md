@@ -346,7 +346,7 @@ Sources for this section: [3]
 
 **Why that reason expired.** It became a retroactive justification with no limiting principle. Any conduct — sexual, financial, violent — can be reclassified after the fact as teaching. A doctrine that can excuse anything explains nothing.
 
-**Who benefits now.** The teacher benefits, exclusively. Note that crazy wisdom has never once been used to explain a teacher giving away his own money.
+**Who benefits now.** The teacher benefits, exclusively. Note that in every case I found, crazy wisdom was never used to explain a teacher giving away his own money.
 :::
 
 ::: card
