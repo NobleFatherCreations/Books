@@ -62,6 +62,7 @@ ROWS = {
         ("**/*.html", "Every grade on these pages is my own judgment", "has", "Fix pass A"),
         ("**/*.html", "These grades haven't been reviewed yet", "has", "Fix pass C item 15"),
         ("**/*.html", "has never once been used", "none", "Round 5: crazy wisdom line"),
+        ("*.html", r"re:Where the name comes from: ((?:[^<]|<i>|</i>)+)</p><p[^>]*>Where the name comes from: \1</p>", "none", "14 Dec: no credit line printed twice (builder rerun)"),
         ("index.html", "with help from AI", "has", "Fix pass C item 2"),
     ],
     "children": [
