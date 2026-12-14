@@ -109,3 +109,10 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Duluth model**: Domestic Abuse Intervention Programs, Duluth (already logged; named again in batterer-intervention-programs).
 - **Twelve Steps**, step nine amends and its "except when to do so would injure them or others" exception: Alcoholics Anonymous; the steps first appeared in the book *Alcoholics Anonymous* (year not checked here). https://www.aa.org/the-twelve-steps (drinking-drugs-and-stopping)
 - Decoder page names only, linked, no originator checked: Weaponized therapy speak, Accountability reset, Malicious compliance, False equivalence.
+
+### 10-x-a
+- **Invitations to responsibility** (invitational practice with men who have been violent): Alan Jenkins, *Invitations to Responsibility*, Dulwich Centre Publications, 1990; "self-confrontation, rather than relying on external confrontation" is his 1998 wording, quoted in Wendt and others (ANROWS, 2019). https://libcat.simmons.edu/Record/b1228459 ; https://d2rn9gno7zhxqg.cloudfront.net/wp-content/uploads/2019/10/21033725/PI.17.12-Wendt-Invitational-Narrative-Therapies-ANROWS-Research-Report.pdf (what-accountability-means)
+- **The four parts of accountability** (self-reflection, apologizing, repair, behavior change): Mia Mingus, Leaving Evidence, December 18, 2019. https://leavingevidence.wordpress.com/2019/12/18/how-to-give-a-good-apology-part-1-the-four-parts-of-accountability/ (what-accountability-means, what-an-apology-is-for)
+- Book's own definitions, no coiner: apology, amends, accountability and repair (definition home: what-accountability-means). Mingus's "repair" includes amends; this book separates them and says so.
+- Program names, not coined terms: Inmate Apology Bank (Pennsylvania Office of the Victim Advocate); Victim Offender Mediation/Dialogue (Texas Department of Criminal Justice) (when-amends-would-harm-them).
+- Decoder page names only, linked, originators not checked: Accountability reset, Weaponized therapy speak, Non-apology apologies (Decoder credits Aaron Lazare, *On Apology*, 2004, as related), Hoovering.

@@ -1728,9 +1728,14 @@
    "title": "What accountability means",
    "minutes": 7,
    "keyword": "how to take accountability",
-   "keywords2": [],
+   "keywords2": [
+    "how to take accountability for hurting someone",
+    "what does accountability mean in a relationship",
+    "taking accountability for emotional abuse"
+   ],
    "decoder": [
-    "accountability-reset"
+    "accountability-reset",
+    "weaponized-therapy-speak"
    ],
    "heavy": false,
    "new": true,
@@ -1745,7 +1750,11 @@
    "title": "What an apology is for",
    "minutes": 8,
    "keyword": "how to apologize to someone you hurt",
-   "keywords2": [],
+   "keywords2": [
+    "how to apologize to your partner",
+    "how to give a sincere apology",
+    "what to say in an apology"
+   ],
    "decoder": [
     "non-apology-apologies"
    ],
@@ -1761,9 +1770,15 @@
    "n": 76,
    "title": "When amends would harm them",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "should I reach out to apologize",
+   "keywords2": [
+    "should I apologize to my ex",
+    "should I contact my ex to apologize",
+    "making amends when they want no contact"
+   ],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1776,8 +1791,12 @@
    "n": 77,
    "title": "The letter you don’t send",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "unsent apology letter",
+   "keywords2": [
+    "unsent letter to ex",
+    "writing a letter you don't send",
+    "apology letter to ex"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
