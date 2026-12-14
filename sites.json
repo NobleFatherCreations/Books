@@ -808,11 +808,11 @@
       "section": "library",
       "lastDeploy": {
         "date": "2026-12-14",
-        "version": "v5",
-        "deployId": "6b1f6fb133c9a5bd3dc3c3e3",
-        "commit": "2bcc6a690",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "v5 content live (design pass to come); every live page md5 = repo"
+        "version": "v5.1",
+        "deployId": "6b1fa69735303c7642b979a8",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.1: sources are links, Sources page (705), new share card"
       }
     },
     {
@@ -958,11 +958,11 @@
       },
       "lastDeploy": {
         "date": "2026-12-14",
-        "version": "v6.1",
-        "deployId": "6b1f6ec82711c231a9b4947c",
-        "commit": "9df3bbee8",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round; every live page md5 = repo; the 34 live PDFs re-uploaded unchanged"
+        "version": "v6.2",
+        "deployId": "6b1fa6c243588c4374710076",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v6.2: Decoder links at first mention, /faith/codex restored (was 404), PDFs kept, new share card"
       }
     },
     {
@@ -1246,11 +1246,11 @@
       "netlifyUrl": "https://noble-the-silence.netlify.app/",
       "lastDeploy": {
         "date": "2026-12-14",
-        "version": "v5",
-        "deployId": "6b1f6fa149036912b14ab993",
-        "commit": "2bcc6a690",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "v5 content live (design pass to come); every live page md5 = repo"
+        "version": "v5.1",
+        "deployId": "6b1fa62c93d1daa4d9f2c04d",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.1: sources are links, Sources page (499), new share card"
       }
     },
     {
@@ -1310,11 +1310,11 @@
       "netlifyUrl": "https://noble-at-will.netlify.app/",
       "lastDeploy": {
         "date": "2026-12-14",
-        "version": "v5",
-        "deployId": "6b1f6f952de24f62394ac008",
-        "commit": "2bcc6a690",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "v5 content live (design pass to come); every live page md5 = repo"
+        "version": "v5.1",
+        "deployId": "6b1fa64d348d334568c3d9d9",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.1: sources are links, Sources page (646), new share card"
       }
     },
     {
@@ -1433,11 +1433,11 @@
       "netlifyUrl": "https://noble-the-slow-take.netlify.app/",
       "lastDeploy": {
         "date": "2026-12-14",
-        "version": "v5",
-        "deployId": "6b1f6fa9e7158852b7fe91be",
-        "commit": "2bcc6a690",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "v5 content live (design pass to come); every live page md5 = repo"
+        "version": "v5.1",
+        "deployId": "6b1fa67cd1367a9d4e9bc488",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.1: sources are links, Sources page (535), new share card"
       }
     },
     {
