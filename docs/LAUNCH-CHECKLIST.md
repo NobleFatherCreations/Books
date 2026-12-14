@@ -982,3 +982,7 @@ From every unticked line in docs/OPEN-ITEMS.md, checked against the built pages 
 
 ## Round 5 applied (14 Dec 2026)
 Owner answered all six with a. The Fracture, Sacred Divide and Festie Bible lines are changed in source and rebuilt (only the intended text and dates changed; date-only pages and fonts with unchanged character maps restored). The Fractal's Child Welfare and Dating sectors carry a short note before the narrative, in the reader and the plain pages. No other book changed.
+
+
+## Remakes held (14 Dec 2026)
+At Will, The Silence, The Slow Take and The Loop are HELD from deploy: their design did not go through the owner's Visual-First, Skill-Driven Art Direction Protocol (content/scale-v2/review/GATE1-ART-DIRECTION.md). Each is redone on that protocol: Gate 1 (3 art directions, 5 image prompts, 5 public-domain assets, stop for the owner's images), Gate 2 (3 comps with Playwright screenshots at 390x844 and 1440x900, light and dark, owner picks), Gate 3 (jury scores 9+ on all four metrics, technique ledger). The Repair follows the same protocol.
