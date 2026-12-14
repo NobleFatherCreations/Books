@@ -45,7 +45,15 @@ Direct, plain, adult. Never contemptuous and never soothing (RP3). The person wh
 
 ## 2b. Notes from the pilot
 
-Repair pilot (01-i-a): **to add once it is accepted.** Until then, these notes from the Silence pilot (02-ii-a, 10 Dec) apply here too:
+Repair pilot (01-i-a), accepted 14 Dec. It is the voice bar: read its am-i-a-narcissist chapter before writing. What it got right, and the fixes for everyone after it:
+- **The register:** answer first ("Maybe. Nothing you can read online will settle it."), then the checkable acts with dates, then the exit closed in both directions ("If the word doesn't fit you clinically, that clears nothing. The birthday still happened."). Short sentences, no adjectives about the reader, no comfort, no sneer.
+- **Decoder blocks for this reader** are "You say / What it's doing / What you could say instead", and the instead line is usually shorter and ends with stopping talking.
+- **Vary the sort heading.** "Cover the page and answer first" and any other fixed heading trips the book-wide repeat check; write a fresh heading per chapter (for example "Test yourself first", "Before you move on", "Check what stuck").
+- **Moral licensing is not a settled effect** (a 2024 registered replication found no consistent effect). Don't cite it. The book's own position stands without it: relief is the failure, credit goes to behavior only.
+- **Privacy wording:** the pages carry an analytics beacon, so never write "no record that you visited". Say what is true: the book keeps no account, no sign-in and nothing you type; your browser history does record the visit, so use a private window if that matters.
+- **The Hotline's page for people worried about their own behavior:** use the address the pilot used and verify it again.
+
+These notes from the Silence pilot (02-ii-a, 10 Dec) apply here too:
 - **One home chapter per statistic and per definition.** Each figure lives in one chapter; elsewhere state it briefly in different words or link its home. Vary how a citation is worded, or the book-wide repeat check fires.
 - **Neutral partner words outside scenes and quotes.** "Wife" and "girlfriend" belong in `short:`, `seo:` and headings only where searchers type them.
 - **When a source was built around one gender** (Stark's coercive control, the Duluth wheel, Bancroft), say so in one sentence and apply the idea to any reader.

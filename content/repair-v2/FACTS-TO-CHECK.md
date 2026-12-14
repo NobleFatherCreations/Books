@@ -4,3 +4,19 @@
 - Search demand in COVERAGE-MAP.md is estimated (S6): the S marks and Q phrasings need real search seeds before keywords2 is filled in plan.json.
 
 ## Writers' entries
+
+### 01-i-a (pilot: you-looked-it-up, this-book-will-not-call-you-a-monster, am-i-abusive, am-i-a-narcissist), checked 14 Dec 2026
+Verified on the source today:
+- Stages of change, "contemplation": Prochaska and DiClemente, J Consult Clin Psychol 51(3):390-395 (1983). https://pubmed.ncbi.nlm.nih.gov/6863699/
+- "It is not unusual for some patients to spend years in the contemplation stage": Zimmerman, Olsen and Bosworth, Am Fam Physician 61(5):1409-1416 (2000). https://www.aafp.org/pubs/afp/issues/2000/0301/p1409.html
+- Shame (global self) versus guilt (specific behavior), credited to Helen Block Lewis (1971); shame tied to denying, hiding, blaming; guilt to confession, apology, repair: Tangney, Stuewig and Mashek, Annu Rev Psychol 58:345-372 (2007). https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/ ; Lewis, *Shame and Guilt in Neurosis* (1971), International Universities Press. https://openlibrary.org/books/OL32971796M
+- DOJ Office on Violence Against Women definition of domestic violence (quoted) and its forms (physical, sexual, emotional, economic, psychological, technological) with examples. https://www.justice.gov/ovw/domestic-violence
+- CDC definition of psychological aggression (quoted); page last reviewed August 19, 2026. https://www.cdc.gov/intimate-partner-violence/about/index.html
+- Michael P. Johnson, *A Typology of Domestic Violence* (2008), Northeastern University Press: situational couple violence (from escalating specific disagreements) versus intimate terrorism ("embedded in a general pattern of coercive control"), the latter in heterosexual relationships perpetrated almost entirely by men. https://muse.jhu.edu/book/15706 ; https://ojp.gov/ncjrs/virtual-library/abstracts/typology-domestic-violence-intimate-terrorism-violent-resistance
+- The Hotline's "Help for Abusive Partners": advocates 24/7; its self-check includes believing a partner needs your permission to go out, work, study or see others. https://www.thehotline.org/?p=550 (canonical address not confirmed; /resources/help-for-abusive-partners/ did not load)
+- NPD in DSM-5-TR: persistent/pervasive pattern of grandiosity, need for admiration, lack of empathy; 5 or more of 9 criteria; onset by early adulthood; present in a variety of contexts; "Diagnosis is by clinical criteria": Merck Manual Professional (Zimmerman, reviewed Sept 2023, updated Jan 2026) https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd ; Caligor, Levy and Yeomans, Am J Psychiatry 172(5):415-422 (2015) https://psychiatryonline.org/doi/10.1176/appi.ajp.2014.14060723
+Left out:
+- NPD prevalence (Merck: median 1.6% across 5 studies): left to whether-you-have-a-condition (one home per statistic).
+- CDC NISVS lifetime IPV figures: not needed in am-i-abusive; a home chapter should take them if used.
+- Moral self-licensing (Merritt, Effron and Monin 2010), named in EXPANSION-OUTLINE section A: not used. A registered replication of Monin and Miller (2001) found no consistent effect, and bias-corrected meta-analytic estimates run from small to zero (Xiao and others, International Review of Social Psychology 37, 2024, https://pmc.ncbi.nlm.nih.gov/articles/PMC12372676/). "Relief is the failure" is stated as the book's view. The outline's citation should be revised.
+- Site claim in you-looked-it-up, "the only thing counted is an anonymous page visit": taken from the v4 About text (V4-APPENDICES.md B); confirm against the deployed beacon before freeze.

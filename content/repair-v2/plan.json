@@ -304,7 +304,11 @@
    "title": "You looked it up",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "I think I'm the problem in my relationship",
+    "why do I hurt the people I love",
+    "how do I know if I'm abusive"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -319,7 +323,11 @@
    "title": "This book will not call you a monster",
    "minutes": 8,
    "keyword": "am I a bad person",
-   "keywords2": [],
+   "keywords2": [
+    "am I a monster",
+    "I feel like a monster for hurting my partner",
+    "am I a bad person for what I did"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -334,7 +342,12 @@
    "title": "Am I abusive?",
    "minutes": 7,
    "keyword": "am I abusive",
-   "keywords2": [],
+   "keywords2": [
+    "am I the toxic one in my relationship",
+    "signs you are the abuser",
+    "am I abusive if I never hit her",
+    "am I abusive quiz"
+   ],
    "decoder": [
     "behavior-control",
     "minimization"
@@ -352,9 +365,14 @@
    "title": "Am I a narcissist?",
    "minutes": 7,
    "keyword": "am I a narcissist",
-   "keywords2": [],
+   "keywords2": [
+    "my wife says I'm a narcissist",
+    "my girlfriend called me a narcissist",
+    "how do I know if I'm a narcissist"
+   ],
    "decoder": [
-    "accountability-evasion-via-diagnosis-trash-can-diagnosis"
+    "accountability-evasion-via-diagnosis-trash-can-diagnosis",
+    "weaponized-therapy-speak"
    ],
    "heavy": false,
    "new": true,
