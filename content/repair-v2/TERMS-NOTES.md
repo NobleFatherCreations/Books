@@ -129,3 +129,11 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Abusive supervision**: Bennett J. Tepper, "Consequences of abusive supervision", Academy of Management Journal 43, 2000. https://fisher.osu.edu/people/tepper.15/cv (work-and-friendships)
 - **DARVO**: Jennifer Freyd, 1997 (already logged for the-sentences-you-use); named and linked here, not redefined (being-wrong-in-public).
 - Decoder page names only, linked, originators not checked: Smear campaigns, Legal abuse, Flying monkeys / proxy recruitment, Credit theft, Scapegoating.
+
+### 11-xi-b
+- **Temporal self-appraisal** (finding, not used as a named term in the chapter): people judge distant past selves more harshly than present ones; Anne E. Wilson and Michael Ross, "From chump to champ", Journal of Personality and Social Psychology 80(4), 2001 (the theory name's first use not checked). https://pubmed.ncbi.nlm.nih.gov/11316222/ (not-becoming-your-worst-month)
+- **Pseudo self-forgiveness**: used and tested by Michael Wenzel, Lydia Woodyatt and Kathryn Hedrick, European Journal of Social Psychology 42(5), 2012; the chapter says they "call" it this, not that they coined it (earliest use not checked). https://research.monash.edu/en/publications/no-genuine-self-forgiveness-without-accepting-responsibility-valu/ (what-you-can-still-be)
+- **Shame versus guilt**: Helen Block Lewis, 1971; Tangney and colleagues, 2007 (already logged under 01-i-a); cited here via Tangney, Stuewig and Mashek (2007) only (what-you-can-still-be).
+- **Exit one / exit two**: the book's own terms, defined in this-book-will-not-call-you-a-monster; used here as defined terms with a link (not-becoming-your-worst-month, what-you-can-still-be).
+- Findings, not coined terms: intention change versus behavior change (Thomas L. Webb and Paschal Sheeran, 2006) (the-people-who-use-this-book-as-a-shield); Bancroft's "vouchers" item, quoted from the Hotline reprint (not-becoming-your-worst-month).
+- Decoder page named and linked, originator not checked: Weaponized therapy speak (the-people-who-use-this-book-as-a-shield).
