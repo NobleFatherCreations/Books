@@ -886,11 +886,11 @@
       "section": "library",
       "lastDeploy": {
         "date": "2026-12-14",
-        "version": "v5.7",
-        "deployId": "6b1f6e15757fc673dd4734b6",
-        "commit": "1e4f44f94",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
+        "version": "v5.8",
+        "deployId": "6b1fa94522fb7c2448536b44",
+        "commit": "b4b33be72",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.8: sources linked, Sources page fits phones, new share card (59 chapters)"
       }
     },
     {
