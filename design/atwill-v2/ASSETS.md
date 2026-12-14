@@ -12,3 +12,10 @@
 Not downloaded: Public Domain Review's Hine composites (https://publicdomainreview.org/collection/lewis-hine-s-composite-photographs-of-child-labourers-1913). Same LOC collection and rights line, same stance flag.
 
 Generated art (owner to make from the prompts in `DESIGN-STATE.md`): `hero-stack`, `carbon-sheet`, `interlude-stamp`, `interlude-folder`, `texture-flimsy`, each `-{light,dark}-{9x16,16x9}.png`. Log the tool (Ideogram or Gemini), the date and the prompt token `AW-CARBON` here when they arrive.
+
+## Generated art (Artlist, Nano Banana Pro, 14 Dec 2026, style token AW-CARBON)
+Owner's Artlist account, folder "At Will"; 9 generations, 1,440 credits. Masters in `assets/gen/` (WebP q90):
+hero-stack light/dark 9:16 and 16:9; interlude-stamp light/dark 9:16; interlude-folder light/dark 9:16. The light
+9:16 hero is an Artlist edit of the first result that removed garbled embossed lettering. The light 16:9 was cooled
+toward #ECEEE8 locally. No people, no logos, no text. Crops in `art/` are made by `make-art.py`.
+`art/grain-l.png`, `art/grain-d.png`: 192px noise tiles generated locally with PIL (seed 7), about 5 KB each.

@@ -1,0 +1,740 @@
+"""At Will's skin, v2 "Carbon copy" (design/atwill-v2/DESIGN-STATE.md, 14 Dec 2026).
+
+Loaded by scripts/book/build_book.py, which runs this file with the engine's names already defined (BASE, URL, S, SH,
+html, re, ico, mask, CH, ORDER, PLAN, PARTS, META, META_BODY, frame, contents_list, tools_list, OUT, ROOT).
+Text never lives here: words are in content/atwill-v2/. The few words below are control labels and the cover's lines.
+
+The idea: the book is your duplicate. Every page is the top sheet of a form; under it, in carbon blue, is the copy you
+keep. The book's one piece of advice that runs through all nine parts is "keep your own record".
+  - Type: Public Sans (the US Web Design System's face, the face of federal forms) at 900 for titles, set huge and
+    tight with a carbon-blue ghost struck 2px under each letter; Newsreader for reading. One accent: carbon blue.
+    Red means safety and nothing else.
+  - No buttons at the top. Leave is a red sheet corner at the bottom left, under the thumb, and first in the tab
+    order. Help, Search, Contents and the ways to read sit on a canary tear-off stub at the bottom right.
+  - The ways to read are the copies of the form: white (full read), canary (just the steps), grey (Discreet).
+  - Signature: "Keep a copy". Every "Try this" block is a top sheet over its carbon. Drag its tab up (or press it) and
+    the sheet folds back on a spring; underneath is your copy, stamped with today's date, with a Copy button.
+    Scripts off: the carbon edge shows, the text is all there. Nothing is stored.
+  - Plates (generated, design/atwill-v2/ASSETS.md): the hero stack on the cover page and one interlude at the end of
+    each chapter, cut per breakpoint and theme. None on the safety page. None in Discreet mode.
+Engine untouched: the bar, rail, dock and mode pills are reshaped by POST (the engine's default-off skin hook).
+"""
+import shutil as _shutil
+from datetime import date as _date
+from pathlib import Path as _Path
+from urllib.parse import quote as _quote
+
+BOOK = {
+    "slug": "atwill", "title": "At Will", "version": "v5",
+    "published": "2026-09-01",
+    "description": ("A free guide to the coercive workplace for US workers: the tactics, what's legal and what isn't, "
+                    "your rights by state, and what to do next."),
+    "genre": ["Self-help", "Work", "Employment rights"],
+    "about": ["Coercive workplace", "Workplace bullying", "Gaslighting at work", "Retaliation", "Wage theft",
+              "At-will employment", "Employee rights", "Toxic workplace"],
+    "keywords": ["toxic workplace", "workplace bullying", "gaslighting at work", "retaliation at work",
+                 "at-will employment", "employee rights", "being managed out", "free book"],
+    "notice_short": ("Legal information for the US, not legal advice. Laws change and differ by state: check the "
+                     "official source named on each page. It isn't therapy, medical or financial advice either, and it doesn't replace a qualified professional. "
+                     "If you're in danger right now, call 911."),
+}
+
+# ---------------------------------------------------------------- colour (every text pair AA in both themes; DESIGN-STATE.md)
+# bg = the desk/page, sheet = a top sheet, carbon = the copy you keep, canary = the second sheet (the stub, the summary),
+# acc = carbon-blue ink, ghost = the struck offset under titles, safe = the one safety red.
+LIGHT = {"bg": "#f3f4ef", "sheet": "#ffffff", "fg": "#16181f", "fg2": "#50566a", "line": "#cdd1c7", "acc": "#1e3bb8",
+         "on-acc": "#ffffff", "carbon": "#e3e8fa", "carbon-line": "#b3bfec", "canary": "#f2df72", "canary-soft": "#fbf3c8",
+         "on-canary": "#16181f", "ghost": "rgba(30,59,184,.30)", "safe": "#b3261e", "safebg": "#fbeceb", "leave": "#b3261e",
+         "leave-h": "#921d17", "grey": "#d9dbd6"}
+DARK = {"bg": "#121833", "sheet": "#1a2245", "fg": "#e7e9f3", "fg2": "#a9b0c8", "line": "#2e3866", "acc": "#97a9ff",
+        "on-acc": "#121833", "carbon": "#1f2a5c", "carbon-line": "#3a4a8c", "canary": "#e3cf63", "canary-soft": "#272c4a",
+        "on-canary": "#121833", "ghost": "rgba(151,169,255,.30)", "safe": "#ff8a80", "safebg": "#2d1a26", "leave": "#c2372e",
+        "leave-h": "#a82e26", "grey": "#3a405a"}
+
+CRISIS = {"if-youre-not-safe-at-work"}                                  # no byline, no share line, no plate
+TEL_PAGES = {"if-youre-not-safe-at-work", "where-to-check", "where-are-you-right-now", "legal-advice-with-no-money",
+             "looking-after-yourself-while-you-fight", "when-your-visa-depends-on-the-job"}
+
+# ---------------------------------------------------------------- fonts and plates (copied into the build, never fetched)
+HERE = _Path(__file__).parent
+FONT_FILES = ["awsans-900", "awsans-650", "awserif-400", "awserif-400i", "awserif-600", "awglyph"]
+ART_FILES = sorted(p.name for p in (HERE / "art").glob("*.*"))
+
+
+def _sync(src_dir, dest, want):
+    dest.mkdir(parents=True, exist_ok=True)
+    for name in want:
+        s, d = src_dir / name, dest / name
+        if not d.exists() or d.read_bytes() != s.read_bytes():
+            _shutil.copyfile(s, d)
+    for old in dest.iterdir():
+        if old.is_file() and old.name not in want:
+            old.unlink()
+
+
+_sync(HERE / "f", OUT / "f", {f + ".woff2" for f in FONT_FILES})
+_sync(HERE / "art", OUT / "art", set(ART_FILES))
+
+
+def _face(fam, weight, style, file, rng=None):
+    return (f"@font-face{{font-family:'{fam}';font-weight:{weight};font-style:{style};font-display:swap;"
+            f"src:url({BASE}/f/{file}.woff2) format('woff2')" + (f";unicode-range:{rng}" if rng else "") + "}")
+
+
+FONTS = "".join([
+    _face("AWSans", 900, "normal", "awsans-900"), _face("AWSans", 650, "normal", "awsans-650"),
+    _face("AWSerif", 400, "normal", "awserif-400"), _face("AWSerif", 400, "italic", "awserif-400i"),
+    _face("AWSerif", 600, "normal", "awserif-600"),
+    # the two glyphs neither family draws (the engine's "→" and the "▸" marker), from Spectral, by range only
+    _face("AWGlyph", 400, "normal", "awglyph", "U+2192,U+25B8"), _face("AWGlyph", 600, "normal", "awglyph", "U+2192,U+25B8"),
+])
+PRELOAD = ["awsans-900", "awserif-400"]
+
+# ---------------------------------------------------------------- icons (Lucide, drawn as masks so they take the ink)
+_SEARCH = '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>'
+# Lucide paths the engine's icon set doesn't carry (tools/lucide-icons-lucide/icons/*.svg, ISC licence)
+_LIST = '<path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/>'
+_LAYERS = ('<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/>'
+           '<path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/>'
+           '<path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/>')
+_LIFE = ('<circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/>'
+         '<path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/>')
+_X = '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>'
+
+
+def _mask_svg(paths):
+    svg = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' "
+           f"stroke-linecap='round' stroke-linejoin='round'>{paths.replace(chr(34), chr(39))}</svg>")
+    return 'url("data:image/svg+xml,' + _quote(svg, safe="") + '")'
+
+
+def _vars(d):
+    return ";".join(f"--{k}:{v}" for k, v in d.items())
+
+
+CSS = """
+:root{color-scheme:light dark;%LIGHT%;--disp:'AWSans','AWGlyph',system-ui,sans-serif;--sans:'AWSans','AWGlyph',system-ui,sans-serif;
+--body:'AWSerif','AWGlyph',Georgia,serif;--mono:var(--sans);--ease-out:cubic-bezier(.23,1,.32,1);--col:42rem;--stub-h:60px}
+@media (prefers-color-scheme:dark){:root{%DARK%}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:24px;scroll-padding-bottom:96px}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.125rem/1.62 var(--body);text-rendering:optimizeLegibility;font-kerning:normal;
+font-variant-numeric:lining-nums;padding-bottom:calc(var(--stub-h) + 24px + env(safe-area-inset-bottom))}
+@media (min-width:700px){body{font-size:1.1875rem}}
+a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:.18em}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:2px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:0;background:var(--sheet);color:var(--fg);padding:12px 16px;z-index:10000;border:2px solid var(--acc);font:650 1rem var(--sans)}.skip:focus{left:8px;top:8px}
+/* ---------------------------------------------------------------- the frame: nothing at the top but the title strip */
+.bar{display:contents}
+.bar .home{display:flex;align-items:center;min-height:56px;max-width:calc(var(--col) + 40px);margin:0 auto;padding:6px 64px 0 20px;
+font:900 1.0625rem/1 var(--disp);letter-spacing:-.01em;color:var(--fg);text-decoration:none}
+.bar .home::before{content:"";flex:none;width:14px;height:18px;margin-right:10px;background:var(--sheet);box-shadow:3px 3px 0 var(--acc);border:1px solid var(--fg)}
+/* Leave: a red sheet corner, bottom left, under the thumb (first stop in the tab order) */
+.bar .leave{position:fixed;z-index:9100;left:8px;bottom:calc(8px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;
+height:var(--stub-h);min-width:96px;padding:0 18px 0 16px;background:var(--leave);color:#fff;font:900 1.125rem/1 var(--sans);letter-spacing:.005em;text-decoration:none;
+clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%);cursor:pointer}
+.bar .leave::after{content:"";position:absolute;right:0;top:0;width:14px;height:14px;background:linear-gradient(225deg,transparent 50%,rgba(0,0,0,.28) 50%)}
+.bar .leave:hover{background:var(--leave-h)}
+.bar .leave:focus-visible{outline-offset:-5px;outline-color:#fff}
+/* the desk under the tear-off: page text never shows between Leave and the stub */
+body::after{content:"";position:fixed;left:0;right:0;bottom:0;z-index:8990;pointer-events:none;height:calc(var(--stub-h) + 16px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 78%,transparent)}
+/* the stub: canary tear-off, perforated along its left edge */
+.stub{position:fixed;z-index:9000;right:8px;left:112px;bottom:calc(8px + env(safe-area-inset-bottom));height:var(--stub-h);display:flex;align-items:stretch;
+color:var(--on-canary);isolation:isolate}
+/* the paper and its perforation sit on a layer of their own, so the mask never clips the tray above the stub */
+.stub::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--canary);
+-webkit-mask:radial-gradient(circle at 0 6px,transparent 3.2px,#000 3.6px) 0 0/100% 12px repeat-y;mask:radial-gradient(circle at 0 6px,transparent 3.2px,#000 3.6px) 0 0/100% 12px repeat-y}
+.stub>a,.stub>details>summary{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:44px;padding:6px 2px 4px;
+color:var(--on-canary);text-decoration:none;font:650 .8125rem/1 var(--sans);letter-spacing:.005em;cursor:pointer;list-style:none}
+.stub>details{flex:1 1 0;display:flex}.stub>details>summary{width:100%}
+.stub>details>summary::-webkit-details-marker{display:none}
+.stub i{display:block;width:22px;height:22px;background:currentColor}
+.stub .st-help i{%M_LIFE%}.stub .st-find i{%M_SEARCH%}.stub .st-toc i{%M_LIST%}.stub .st-read i{%M_LAYERS%}
+.stub>a+a,.stub>a+details{border-left:1px dashed rgba(22,24,31,.35)}
+.stub a:focus-visible,.stub summary:focus-visible{outline:3px solid var(--on-canary);outline-offset:-5px}
+.stub details[open]>summary{background:rgba(22,24,31,.1)}
+/* the ways to read: three copies of the form, fanned above the stub */
+.tray{position:absolute;right:0;bottom:calc(var(--stub-h) + 10px);width:min(320px,calc(100vw - 16px));display:grid;gap:0;padding:0;filter:none}
+.tray button{position:relative;display:flex;align-items:center;gap:12px;min-height:56px;padding:0 16px;margin:0 0 -1px;border:1px solid var(--fg);
+background:var(--sheet);color:var(--fg);font:650 1rem/1.2 var(--sans);text-align:left;cursor:pointer}
+.tray button:first-child{margin-right:16px}
+.tray button:nth-child(2){background:var(--canary);color:var(--on-canary);margin-left:8px;margin-right:8px}
+.tray button:nth-child(3){background:var(--grey);margin-left:16px}
+.tray button:only-child{margin:0}
+@media (max-width:359px){.bar .leave{min-width:80px;padding:0 12px}.stub{left:96px}.stub>a,.stub>details>summary{font-size:.6875rem}}
+.tray button::after{content:"";margin-left:auto;width:20px;height:20px;border:2px solid currentColor;border-radius:50%}
+.tray button[aria-pressed=true]::after{background:currentColor;box-shadow:inset 0 0 0 3px var(--sheet)}
+.tray button:nth-child(2)[aria-pressed=true]::after{box-shadow:inset 0 0 0 3px var(--canary)}
+.tray button:nth-child(3)[aria-pressed=true]::after{box-shadow:inset 0 0 0 3px var(--grey)}
+/* the house seal: a carbon-blue ink stamp, top right, still */
+.nf-seal{top:6px!important;bottom:auto!important;right:10px!important;width:44px!important;height:44px!important;animation:none!important;
+background:transparent!important;border:2px solid var(--acc)!important;color:var(--acc)!important;box-shadow:none!important;text-shadow:none!important;
+transition:none!important;font:900 13px/1 var(--sans)!important;letter-spacing:.02em!important;transform:rotate(-8deg)!important}
+.nf-seal:hover{color:var(--fg)!important;border-color:var(--fg)!important}
+.nf-seal:focus-visible{outline:3px solid var(--acc)!important;outline-offset:2px!important}
+.nf-close{font-size:0!important;min-width:44px!important;min-height:44px!important}.nf-close::before{content:"";display:block;width:20px;height:20px;margin:auto;background:currentColor;%M_X%}
+.nf-veil,.nf-veil.nf-veil-out{opacity:0!important;animation:none!important;transition:none!important}
+::view-transition-old(root),::view-transition-new(root){animation:none!important}
+.prog{height:3px!important}.prog i{background:var(--acc)!important}
+/* ---------------------------------------------------------------- the head: the top sheet, struck in heavy type */
+.sky{position:relative;background:var(--bg);color:var(--fg);padding:16px 20px 0}
+.sky .in,.wrap{max-width:var(--col);margin:0 auto;position:relative}
+.sky .in::after{content:"";display:block;height:6px;margin-top:18px;background:radial-gradient(circle at 3px 3px,var(--fg2) 1.4px,transparent 1.9px) 0 0/10px 6px repeat-x}
+.loc{margin:0 0 10px;font:italic 400 1rem/1.45 var(--body);color:var(--fg2)}
+.loc a{color:var(--fg);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;margin:-12px 0;font-style:normal;font:650 .9375rem/1.2 var(--sans)}
+.loc a:hover{text-decoration:underline}
+h1{font:900 clamp(2.6rem,1.35rem + 5.4vw,5rem)/.94 var(--disp);letter-spacing:-.035em;margin:0 0 16px;color:var(--fg);text-wrap:balance;
+text-shadow:.045em .05em 0 var(--ghost);overflow-wrap:break-word;hyphens:manual}
+.q{margin:0;font:italic 400 1.25rem/1.45 var(--body);color:var(--fg);max-width:34rem}
+.by{color:var(--fg2)!important;font:400 .9375rem/1.5 var(--body)!important;margin:14px 0 0!important;display:flex;flex-wrap:wrap;column-gap:18px}
+.by a{color:var(--fg)!important}
+.hrow{margin:12px 0 0!important}.sky:has(.hrow){padding-bottom:0}
+.otp{background:transparent!important;border:0!important;border-radius:0!important;margin:0!important;font-size:1rem}
+.otp summary{color:var(--acc)!important;padding:0!important;font:650 1rem/1 var(--sans)!important;min-height:44px;display:inline-flex!important}
+.otp summary::before{content:""!important;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);margin:0 12px 0 2px!important}
+.otp[open] summary::before{transform:rotate(45deg)}
+.otp ol{padding:0 0 8px!important;counter-reset:o}.otp a{color:var(--fg)!important;border-top:1px solid var(--line)!important;font:400 1rem/1.35 var(--body)}
+main{padding:0 20px 56px}
+/* the short answer: a top sheet with the canary copy under it */
+.short{max-width:var(--col);margin:22px auto 18px;background:var(--sheet);padding:18px 18px 20px;border:1px solid var(--fg);box-shadow:6px 6px 0 var(--canary),6px 6px 0 1px var(--fg)}
+.short .lab{margin:0 0 6px;font:650 .9375rem/1.3 var(--sans);color:var(--acc)}
+.short p{margin:0;font-size:1.25rem;line-height:1.5}
+.notice{max-width:var(--col);margin:26px auto 36px;font-size:.875rem;line-height:1.5;color:var(--fg2)}
+article{max-width:var(--col);margin:0 auto}
+article p,article li{max-width:66ch}article p{margin:0 0 1em}
+article h2{font:900 clamp(1.5rem,1.2rem + 1.2vw,1.875rem)/1.12 var(--disp);letter-spacing:-.02em;margin:2.1em 0 .55em;color:var(--fg);text-wrap:balance;scroll-margin-top:24px}
+article h3{font:650 1.15rem/1.3 var(--sans);margin:1.6em 0 .4em}
+article ul,article ol{padding-left:1.25em;margin:0 0 1.2em}article li{margin:.35em 0}
+article ol>li::marker{font:650 .9em var(--sans);color:var(--acc)}article ul>li::marker{color:var(--acc)}
+.tbl{overflow-x:auto;margin:1.6em 0;border-top:3px solid var(--fg);border-bottom:1px solid var(--fg)}
+table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.45;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}
+th{font:650 .875rem/1.35 var(--sans);color:var(--fg)}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+details.sources{max-width:var(--col);margin:3em auto 0;border-top:3px solid var(--fg);padding-top:4px;font-size:.95rem}
+.wrap>details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:12px;font:650 1rem var(--sans);color:var(--acc)}
+details.sources summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:12px;font:650 1rem/1.3 var(--sans);color:var(--fg)}
+details.sources summary::before,details.more summary::before,.wrap>details>summary::before{content:"";flex:none;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg)}
+details.sources[open] summary::before,details.more[open] summary::before,.wrap>details[open]>summary::before{transform:rotate(45deg)}
+details.sources ul{color:var(--fg2);padding-left:1.2em}details.sources li{margin:.5em 0;overflow-wrap:anywhere}
+.next{max-width:var(--col);margin:48px auto 0}
+.next h2{font:900 1.375rem/1.15 var(--disp);letter-spacing:-.015em;color:var(--fg);margin:0 0 10px}
+.next ul{list-style:none;margin:0;padding:0}
+.next li+li{margin-top:-1px}
+.next a{display:block;padding:14px 16px;text-decoration:none;color:var(--fg);background:var(--sheet);border:1px solid var(--fg);font:650 1.0625rem/1.3 var(--sans)}
+.next li:nth-child(2) a{margin-left:6px}.next li:nth-child(3) a{margin-left:12px}
+.next a small{display:block;font:italic 400 .9375rem/1.3 var(--body);color:var(--fg2);margin-bottom:4px}
+.end{border-top:0!important}.end a{color:var(--acc)}
+footer{padding:32px 20px 40px;font-size:.9375rem;color:var(--fg2);background:var(--bg);border-top:6px solid transparent;
+border-image:radial-gradient(circle at 3px 3px,var(--fg2) 1.4px,transparent 1.9px) 0 0 100% 0/6px 0 0 0 round}
+footer a{color:var(--fg)}footer .wrap p{margin:0 0 10px}footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}footer nav a{display:inline-flex;min-height:44px;align-items:center}
+footer .disc{background:transparent!important;border:1px solid var(--fg2)!important;color:var(--fg)!important;border-radius:0!important;font:650 .9375rem/1 var(--sans)!important}
+footer .disc[aria-pressed=true]{background:var(--fg)!important;color:var(--bg)!important}
+/* the safety page: call or text before anything else, no art */
+.callnow{list-style:none;max-width:var(--col);margin:24px auto 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:8px}
+.callnow a{display:flex;flex-direction:column;justify-content:center;min-height:72px;padding:10px 14px;background:var(--leave);color:#fff;text-decoration:none;font:650 .95rem/1.3 var(--sans)}
+.callnow b{font:900 1.75rem/1.05 var(--sans)}
+a.tel{white-space:nowrap;font-weight:600;display:inline-block;padding:6px 2px;margin:-6px 0}
+/* tools: Copy, Print, Clear */
+.dv-copy,.aw-b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;padding:0 14px;flex:none;
+border:1.5px solid var(--acc);background:var(--sheet);color:var(--acc);font:650 .95rem/1 var(--sans);cursor:pointer}
+.dv-copy::before,.aw-copy::before{content:"";width:16px;height:16px;background:currentColor;%M_COPY%}
+.aw-print::before{content:"";width:16px;height:16px;background:currentColor;%M_PRINTER%}
+.dv-copy:hover,.aw-b:hover{background:var(--acc);color:var(--on-acc)}
+.aw-b.aw-quiet{border-color:var(--fg2);color:var(--fg)}
+.aw-acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}
+.aw-note,.aw-own{font:400 .9375rem/1.45 var(--body);color:var(--fg2);margin:0 0 12px}
+.aw-own{font-weight:600;color:var(--fg)}
+.slot{color:var(--acc);font-weight:600;border-bottom:1.5px dotted var(--acc);padding:0 1px}
+""" + SH.SHELL_CSS + """
+.rail,.dock{display:none!important}
+ul.checks input:checked{background:var(--acc) %I_CHECK% center/16px no-repeat!important}
+/* ---------------------------------------------------------------- blocks */
+article .blk{margin:2.6rem 0;position:relative}
+article .blk h2{font:900 1.375rem/1.15 var(--disp);letter-spacing:-.015em;margin:0 0 .5em;scroll-margin-top:24px}
+article .blk>:last-child{margin-bottom:0}
+/* the two-minute version: the canary second sheet */
+article .blk-summary{margin-top:0;padding:16px 18px 6px;background:var(--canary-soft);border-top:3px solid var(--fg)}
+article .blk-summary h2{font:650 1rem/1.3 var(--sans);letter-spacing:0;color:var(--fg);margin:0 0 6px}
+article .blk-summary ul{list-style:none;padding:0;margin:0 0 .6em}
+article .blk-summary li{position:relative;padding-left:1.3em;margin:.55em 0}
+article .blk-summary li::before{content:"";position:absolute;left:0;top:.78em;width:.7em;height:2px;background:var(--fg)}
+article .blk-summary li.aw-move{background:var(--carbon);color:var(--fg);padding:10px 12px 10px 1.9em;font-weight:600;box-shadow:3px 3px 0 var(--acc)}
+article .blk-summary li.aw-move::before{left:.6em;top:1.38em;background:var(--acc)}
+/* a scene: someone else's page, set in from a carbon hairline */
+article .blk-scene{padding:2px 0 2px 20px;border-left:2px solid var(--carbon-line)}
+article .blk-scene p:first-of-type{font:650 .875rem/1.4 var(--sans);color:var(--fg2);margin-bottom:.6em}
+article .blk-scene p:first-of-type em{font-style:normal}
+/* the decoder: three fields; the reply is the reader's carbon */
+article .blk-decoder{border-top:3px solid var(--fg);border-bottom:1px solid var(--fg);padding:4px 0 10px}
+.dv-p{display:block}
+article .dv{margin:0;max-width:none;padding:12px 0;display:grid;gap:4px}
+article .dv-why{border-top:1px dashed var(--line)}
+.dv-l{font:650 .875rem/1.5 var(--sans);color:var(--fg2)}
+.dv-say .dv-t{font-style:italic}
+article .dv-reply{background:var(--carbon);padding:12px 14px;margin-top:4px;box-shadow:4px 4px 0 var(--acc)}
+.dv-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+@media (min-width:640px){article .dv{grid-template-columns:10.5rem 1fr;column-gap:18px}article .dv-l{padding-top:.2em}
+.dv-h{flex-direction:column;align-items:flex-start;justify-content:flex-start}}
+/* messages to send (every blockquote in this book is one): the reader's carbon, with Copy */
+article blockquote{margin:1.8em 0;padding:16px 18px;background:var(--carbon);font-size:1.0625rem;line-height:1.6;max-width:none;box-shadow:5px 5px 0 var(--acc)}
+article blockquote p{margin:0 0 .7em;max-width:62ch}article blockquote p:last-of-type{margin-bottom:0}
+blockquote .aw-acts{margin-top:12px;padding-top:12px;border-top:1px dashed var(--carbon-line)}
+/* check yourself */
+article .blk-sort{border-top:3px solid var(--fg)}
+ul.sort{list-style:none;margin:0;padding:0;counter-reset:q}
+ul.sort li{counter-increment:q;border-bottom:1px solid var(--line);margin:0;max-width:none}
+ul.sort summary{cursor:pointer;display:grid;grid-template-columns:1.6em 1fr auto;gap:10px;align-items:baseline;min-height:48px;padding:12px 0;font:650 1.0625rem/1.35 var(--sans)}
+ul.sort summary::before{content:counter(q);font:900 1rem/1 var(--sans);color:var(--acc)}
+ul.sort summary::after{content:"Show";font:650 .875rem/1 var(--sans);color:var(--acc);padding:8px 10px;border:1.5px solid var(--acc)}
+ul.sort details[open] summary::after{content:"Hide"}
+ul.sort details p{margin:0 0 14px 2.4em;padding:10px 12px;background:var(--carbon)}
+/* ---------------------------------------------------------------- Keep a copy: the top sheet over its carbon */
+article .blk-try{background:var(--sheet);border:1px solid var(--fg);padding:16px 18px 18px;box-shadow:0 9px 0 -1px var(--acc),0 9px 0 0 var(--fg);margin-bottom:3.2rem}
+.blk-try::before{content:"Try this: " attr(data-arg);display:block;font:900 1.125rem/1.25 var(--disp);letter-spacing:-.01em;color:var(--fg);margin:0 0 8px}
+.js article .blk-try.aw-kc{background:none;border:0;padding:0;box-shadow:none}
+.js article .blk-try.aw-kc::before{display:none}
+.aw-kc{perspective:1100px}
+.aw-under{position:absolute;inset:0 0 0 0;background:var(--carbon);color:var(--acc);padding:16px 18px 18px;display:flex;flex-direction:column;justify-content:flex-end;
+border:1px solid var(--acc);box-shadow:0 9px 0 -1px var(--acc)}
+.aw-under .aw-ghost{flex:1;overflow:hidden;font:400 1rem/1.5 var(--body);opacity:.75;text-shadow:.6px .4px 0 currentColor;margin:0 0 10px}
+.aw-under .aw-ghost b{display:block;font:900 1.125rem/1.25 var(--disp);margin:0 0 6px}
+.aw-stamp{align-self:flex-start;margin:0 0 10px;padding:6px 10px;border:2.5px solid var(--acc);color:var(--acc);font:900 .9375rem/1.1 var(--sans);transform:rotate(-3deg);letter-spacing:.01em}
+.aw-under .aw-acts{margin:0}
+.aw-top{position:relative;z-index:1;background:var(--sheet);border:1px solid var(--fg);padding:16px 18px 0;transform-origin:50% 0;will-change:transform;backface-visibility:hidden}
+.aw-top>.aw-h{display:block;font:900 1.125rem/1.25 var(--disp);letter-spacing:-.01em;margin:0 0 8px}
+.aw-top>p:last-of-type{margin-bottom:0}
+.aw-lift{display:flex;align-items:center;justify-content:center;gap:10px;width:calc(100% + 36px);margin:14px -18px 0;min-height:48px;border:0;border-top:1px dashed var(--fg2);
+background:var(--sheet);color:var(--acc);font:650 1rem/1 var(--sans);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.aw-lift::before{content:"";width:28px;height:4px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+.aw-lift:active{cursor:grabbing}
+.aw-kc.aw-open .aw-top{pointer-events:none}.aw-kc.aw-open .aw-lift{pointer-events:auto}
+/* a warning, said plainly in the one safety red */
+article .blk-warn{background:var(--safebg);border:2px solid var(--safe);padding:14px 18px}
+.blk-warn::before{content:attr(data-arg);display:block;font:900 1.0625rem/1.3 var(--sans);color:var(--safe);margin:0 0 8px}
+/* another book in the library */
+article .blk-bridge{padding:14px 0 14px 40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.blk-bridge::before{content:"";position:absolute;left:2px;top:18px;width:24px;height:24px;background:var(--acc);%M_SIGNPOST%}
+article .blk-bridge p{font-size:1rem}
+/* a sheet: cut along the perforation; filled in on screen with scripts, printed blank without */
+article .blk-sheet{padding:20px 18px 16px;background:var(--sheet);border:1px solid var(--fg);box-shadow:6px 6px 0 var(--carbon),6px 6px 0 1px var(--acc)}
+article .blk-sheet::before{content:"";position:absolute;left:0;right:0;top:-10px;height:6px;background:radial-gradient(circle at 3px 3px,var(--fg2) 1.4px,transparent 1.9px) 0 0/10px 6px repeat-x}
+article .blk-sheet h2{margin:1.1em 0 .3em}article .blk-sheet h2:first-of-type{margin-top:.1em}
+article .blk-sheet ul{list-style:none;padding:0;margin:0 0 .6em}
+article .blk-sheet li{line-height:1.9;padding:6px 0;margin:0;max-width:none;border-bottom:1px solid var(--line)}
+.blk-sheet input{font:400 1rem/1.4 var(--body);color:var(--fg);background:var(--carbon);border:0;border-bottom:2px solid var(--acc);border-radius:0;
+padding:8px 10px;min-height:44px;width:min(100%,17em);margin:2px 6px 2px 0;vertical-align:middle}
+/* the interlude at a chapter's end: a plate, cut for the phone and for the desk */
+.plate{max-width:var(--col);margin:56px auto 0;position:relative}
+.plate picture,.plate img{display:block;width:100%;height:auto}
+.plate img{aspect-ratio:4/5;object-fit:cover;box-shadow:8px 8px 0 var(--canary)}
+@media (min-width:900px){.plate{max-width:min(var(--col),26rem);margin-left:auto;margin-right:auto}.plate img{aspect-ratio:9/16}}
+/* Just the steps */
+.steps :is(article,.aw-sec)>:not(.aw-sec):not(.blk-summary):not(.blk-try):not(.blk-decoder):not(.blk-warn):not(.blk-sheet):not(blockquote):not(p:has(+blockquote)):not(ul):not(ol):not(.tbl):not(h2:has(+ul,+ol,+.tbl,+blockquote)):not(p:has(a.tel,a[href$="/if-youre-not-safe-at-work"],a[href$="/where-to-check"])),
+.steps details.sources,.steps .plate{display:none}
+/* ---------------------------------------------------------------- the paper: grain on the desk, each section its own sheet */
+html{background:var(--bg) url(/atwill/art/grain-l.png) 0 0/192px}
+@media (prefers-color-scheme:dark){html{background-image:url(/atwill/art/grain-d.png)}}
+body{background:transparent}.sky,.hero,footer{background:transparent}
+body::after{background:linear-gradient(to top,var(--bg) 78%,transparent)}
+article .aw-sec{position:relative;margin:2.75rem -8px 0;padding:8px 16px 22px;background:var(--sheet);border:1px solid var(--line);
+box-shadow:4px 4px 0 -1px var(--sheet),4px 4px 0 0 var(--line),8px 8px 0 -1px var(--sheet),8px 8px 0 0 var(--line)}
+@media (min-width:700px){article .aw-sec{margin:3.25rem -28px 0;padding:12px 28px 28px}}
+article .aw-sec>h2{margin-top:.9em}
+article .aw-sec>h2::before{content:"";display:block;width:36px;height:5px;margin:0 0 14px;background:var(--acc);box-shadow:4px 4px 0 var(--canary)}
+article .aw-sec>:last-child{margin-bottom:0}
+article .aw-sec .blk-sheet{margin-left:0;margin-right:6px}
+/* the first line of a chapter: a struck capital */
+article:not(.aw-plain)>.blk-summary+p::first-letter{float:left;font:900 3.4em/.8 var(--disp);color:var(--acc);margin:.08em .1em 0 -.02em;text-shadow:.05em .05em 0 var(--canary)}
+/* bold lead-ins: a highlighter pass */
+article li>strong:first-child,article p>strong:first-child:not(.dv-l){background:linear-gradient(100deg,transparent 0 .2em,var(--hl) .3em calc(100% - .3em),transparent calc(100% - .15em)) 0 72%/100% 46% no-repeat;
+-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .15em;margin:0 -.15em}
+:root{--hl:rgba(242,223,114,.75)}@media (prefers-color-scheme:dark){:root{--hl:rgba(227,207,99,.34)}}
+/* messages to send: a folded corner */
+article blockquote{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);box-shadow:none;border-left:5px solid var(--acc);position:relative}
+article blockquote::before{content:"";position:absolute;right:0;top:0;width:22px;height:22px;background:linear-gradient(225deg,transparent 50%,var(--carbon-line) 50%)}
+/* a made-up scene: a page from someone's notebook, its label stamped on */
+article .blk-scene{padding:14px 18px 10px 22px;border-left:0;background:var(--sheet) repeating-linear-gradient(transparent 0 calc(1.62em - 1px),var(--carbon) calc(1.62em - 1px) 1.62em) 0 14px;
+box-shadow:inset 3px 0 0 var(--safe),0 0 0 1px var(--line)}
+article .aw-sec .blk-scene{box-shadow:inset 3px 0 0 var(--safe),0 0 0 1px var(--line),5px 5px 0 var(--carbon)}
+article .blk-scene p:first-of-type{display:inline-block;padding:4px 10px;border:2px solid var(--acc);color:var(--acc);transform:rotate(-2deg);margin:2px 0 12px}
+/* tables: shaded heads */
+th{background:var(--carbon);padding-left:10px}td:first-child{padding-left:10px}
+/* footer: the receipt torn off the bottom */
+footer{padding-top:40px}
+footer .wrap{background:var(--sheet);padding:28px 20px 24px;max-width:calc(var(--col) + 40px);border:1px solid var(--line);border-top:0;
+-webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50% 0/16px 100%;mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50% 0/16px 100%}
+footer .help{border-left:4px solid var(--safe);padding:6px 0 6px 12px;color:var(--fg)}
+/* the stub on a wide screen: a tear-off, not a toolbar */
+@media (min-width:900px){.stub{right:auto;width:440px}}
+html:has([data-discreet][aria-pressed=true]){background-image:none;--hl:transparent}
+html:has([data-discreet][aria-pressed=true]) :is(article .aw-sec,footer .wrap){box-shadow:none!important;-webkit-mask:none;mask:none}
+html:has([data-discreet][aria-pressed=true]) article .aw-sec>h2::before{display:none}
+html:has([data-discreet][aria-pressed=true]) article>.blk-summary+p::first-letter{float:none;font:inherit;color:inherit;text-shadow:none;margin:0}
+html:has([data-discreet][aria-pressed=true]) article .blk-scene p:first-of-type{transform:none}
+html:has([data-discreet][aria-pressed=true]) article .blk-scene{background-image:none}
+/* Discreet mode: a plain grey document. No plates, no carbon, no heavy type, no canary; the tab reads "Reading" */
+html:has([data-discreet][aria-pressed=true]){--bg:#fff;--sheet:#fff;--carbon:#f2f2f2;--carbon-line:#ccc;--canary:#e8e8e8;--canary-soft:#f6f6f6;--acc:#2b4a8a;--ghost:transparent;--fg:#222;--fg2:#555;--leave:#555;--leave-h:#333;--grey:#e8e8e8}
+@media (prefers-color-scheme:dark){html:has([data-discreet][aria-pressed=true]){--bg:#1e1f22;--sheet:#1e1f22;--carbon:#2a2b2f;--carbon-line:#444;--canary:#2f3034;--canary-soft:#26272b;--acc:#9fb3e6;--fg:#e2e2e2;--fg2:#a8a8a8;--on-canary:#e2e2e2;--leave:#4a4b50;--leave-h:#5a5b60;--grey:#3a3b40}}
+html:has([data-discreet][aria-pressed=true]) h1{font:600 1.5rem/1.25 var(--sans)!important;letter-spacing:0!important;text-shadow:none!important}
+html:has([data-discreet][aria-pressed=true]) :is(.plate,.plate-hero,.cover-foot img){display:none!important}
+html:has([data-discreet][aria-pressed=true]) :is(.short,.next a,blockquote,.dv-reply,.blk-try,.blk-sheet,li.aw-move,.aw-under){box-shadow:none!important}
+html:has([data-discreet][aria-pressed=true]) .stub::before{-webkit-mask:none;mask:none;border:1px solid var(--fg2)}
+html:has([data-discreet][aria-pressed=true]) .hero{min-height:0!important;padding-top:24px!important}
+html:has([data-discreet][aria-pressed=true]) .bar .home::before,html:has([data-discreet][aria-pressed=true]) .aw-stamp{display:none}
+/* the one-page book and the contents page */
+#the-parts,#text section>h2{color:var(--fg)!important}
+/* motion: one strike when a title lands, a spring on Keep a copy, a lift as the head scrolls away. Under reduced
+   motion the strike and the spring's overshoot go; scroll-linked motion and dragging stay (the reader drives them). */
+@media (prefers-reduced-motion:no-preference){
+h1{animation:aw-strike .42s cubic-bezier(.2,1.4,.3,1) both}
+.aw-b,.dv-copy,.stub>a,.stub summary,.tray button,.bar .leave{transition:background-color .18s ease,color .18s ease,transform .14s var(--ease-out)}
+.aw-b:active,.dv-copy:active,.stub>a:active,.stub summary:active,.tray button:active{transform:scale(.97)}
+details.sources summary::before,details.more summary::before{transition:transform .2s var(--ease-out)}
+ul.sort details[open] p{animation:aw-in .18s var(--ease-out)}
+.stub details[open] .tray button{animation:aw-fan .26s cubic-bezier(.2,1.3,.35,1) both}.stub details[open] .tray button:nth-child(2){animation-delay:.03s}.stub details[open] .tray button:nth-child(3){animation-delay:.06s}}
+@keyframes aw-strike{0%{transform:translateY(-.08em);text-shadow:0 0 0 transparent;opacity:.0}35%{opacity:1}}
+@keyframes aw-in{from{opacity:0;transform:translateY(-3px)}}
+@keyframes aw-fan{from{opacity:0;transform:translateY(18px)}}
+@supports (animation-timeline:view()){
+.sky .in{animation:aw-liftaway linear both;animation-timeline:view();animation-range:exit 10% exit 100%}
+.plate img{animation:aw-settle linear both;animation-timeline:view();animation-range:entry 0% cover 45%}}
+@keyframes aw-liftaway{to{transform:translateY(-18px) rotate(-.8deg);opacity:.55}}
+@keyframes aw-settle{from{transform:translateY(28px) rotate(1.4deg);box-shadow:0 0 0 var(--canary)}}
+@media (prefers-reduced-motion:reduce){h1,.tray button,ul.sort details p{animation:none!important}*{transition-duration:0s!important}}
+@media (forced-colors:active){.bar .leave,.stub{forced-color-adjust:none;border:2px solid CanvasText}
+.stub i,.dv-copy::before,.aw-copy::before,.aw-print::before,.blk-bridge::before,.nf-close::before{forced-color-adjust:none;background:CanvasText}}
+@media print{@page{margin:14mm}html{background:#fff;color-scheme:light}body{background:#fff;color:#000;font-size:11.5pt;padding:0}
+.bar,.stub,.nf-seal,#nf-chrome,.next,footer nav,.skip,.prog,.rail,.dock,.hrow,.share,.dv-copy,.aw-acts,footer .disc,.plate,.plate-hero,.aw-under,.aw-lift{display:none!important}
+.aw-sec{box-shadow:none!important;border:0!important;margin:0!important;padding:0!important}footer .wrap{-webkit-mask:none!important;mask:none!important}html{background:#fff!important}.sky{padding:0}.sky .in::after{background:none;border-top:1pt dashed #000;height:0}h1{text-shadow:none;font-size:22pt;animation:none}
+.loc,.loc a,.q,.by,h1{color:#000!important}a{color:#000}article a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em;overflow-wrap:anywhere}
+article blockquote,article .dv-reply,article .blk-try,article .blk-sheet,article .blk-summary,article .blk-summary li.aw-move,.short,.aw-top{background:none!important;box-shadow:none!important;border-color:#000!important;transform:none!important}
+article .blk-sheet{break-before:page;break-after:page}article .blk{break-inside:avoid}ul.sort details p{display:block!important}
+.blk-sheet input{border:0;border-bottom:1px solid #000;background:none;color:#000}
+html.print-one .sky,html.print-one footer,html.print-one main>:not(article),html.print-one :is(article,.aw-sec)>:not(.printing):not(:has(.printing)){display:none!important}
+html.print-one .printing{break-before:auto;break-after:auto}}
+"""
+
+COVER_CSS = """
+/* the cover page: the stack on the desk, the title struck into the empty half */
+.hero{position:relative;padding:0;min-height:min(74svh,700px);display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden;background:var(--bg)}
+.plate-hero{position:absolute;inset:0;z-index:0;margin:0}
+.plate-hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
+.hero .in{position:relative;z-index:1;width:100%;max-width:calc(var(--col) + 40px);margin:0 auto;padding:64px 20px 24px}
+.hero .in::after{display:none}
+.hero h1{font-size:clamp(4.5rem,2.6rem + 9vw,9.5rem);line-height:.82;letter-spacing:-.055em;margin:0 0 14px;text-shadow:.04em .045em 0 var(--ghost)}
+.hero .sub{font:italic 400 1.3rem/1.35 var(--body);color:var(--fg);margin:0;max-width:20rem}
+@media (min-width:900px){.hero{min-height:min(86vh,56.25vw)}.plate-hero img{object-position:100% 50%}
+.hero .in{max-width:1240px;padding:15vh 48px 48px}.hero .sub{font-size:1.6rem;max-width:26rem}}
+.lead{max-width:var(--col);margin:28px auto 0}
+.lead .q{font-style:normal;font-size:1.25rem;line-height:1.5;margin:0 0 24px;max-width:none}
+.safe{max-width:var(--col);margin:0 auto 44px;background:var(--safebg);border:2px solid var(--safe);padding:14px 16px;font-size:1rem}
+.safe a{color:var(--safe);font-weight:600}
+.sec{max-width:var(--col);margin:0 auto 64px}
+.sec>h2,.wrap>h2{font:900 clamp(2rem,1.5rem + 2.2vw,3rem)/.98 var(--disp);letter-spacing:-.035em;color:var(--fg);margin:0 0 10px;scroll-margin-top:24px;text-shadow:.04em .05em 0 var(--ghost)}
+.lede{color:var(--fg2);margin:0 0 18px}
+.where{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0}
+@media (min-width:620px){.where.tiles{grid-template-columns:1fr 1fr;column-gap:16px}}
+.where li{margin:0 0 -1px}
+.where a{display:flex;align-items:center;gap:14px;min-height:60px;padding:12px 16px;background:var(--sheet);border:1px solid var(--fg);color:var(--fg);text-decoration:none;font:650 1.0625rem/1.3 var(--sans)}
+.where a::before{content:"";flex:none;width:16px;height:3px;background:var(--acc)}
+@media (hover:hover) and (pointer:fine){.where a:hover{background:var(--carbon)}}
+.where a:active{background:var(--carbon)}
+details.more{margin-top:10px}details.more summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:12px;font:650 1rem var(--sans);color:var(--acc)}
+form.find{display:flex;gap:0}
+form.find input{flex:1;min-width:0;min-height:56px;padding:0 14px;border-radius:0;border:1.5px solid var(--fg);border-right:0;background:var(--sheet);color:var(--fg);font:1.0625rem var(--body)}
+form.find button{min-height:56px;padding:0 20px;border-radius:0;border:1.5px solid var(--fg);background:var(--fg);color:var(--bg);font:650 1rem var(--sans);cursor:pointer}
+.path{list-style:none;margin:0;padding:0}.path>li{margin:0 0 44px}
+.path h3{display:flex;align-items:baseline;gap:12px;font:900 1.5rem/1.1 var(--disp);letter-spacing:-.02em;margin:0;padding:0 0 10px;border-bottom:3px solid var(--fg)}
+.path h3 small{flex:none;font:900 1rem/1 var(--sans);color:var(--acc)}
+.path ol{list-style:none;margin:0;padding:0;counter-reset:c}.path ol li{counter-increment:c;border-bottom:1px solid var(--line)}
+.path ol a{display:grid;grid-template-columns:2.2em 1fr;column-gap:8px;padding:12px 0;text-decoration:none;color:var(--fg)}
+.path ol a::before{content:counter(c);grid-row:1 / span 2;font:900 1.0625rem/1.45 var(--sans);color:var(--acc)}
+.path ol a b{font:650 1.0625rem/1.35 var(--sans)}.path ol a span{color:var(--fg2);font-size:.95rem;line-height:1.45}
+@media (hover:hover) and (pointer:fine){.path ol a:hover b{text-decoration:underline}}
+.results{list-style:none;padding:0;margin:20px 0 0;border-top:3px solid var(--fg)}.results li{border-bottom:1px solid var(--line)}
+.results a{display:block;padding:12px 0;text-decoration:none;color:var(--fg);font:650 1.0625rem/1.3 var(--sans)}
+.results a span{display:block;color:var(--fg2);font:400 .95rem/1.45 var(--body)}
+.cover-foot{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:end}
+.cover-foot img{width:clamp(96px,28vw,180px);height:auto;box-shadow:6px 6px 0 var(--canary)}
+"""
+_ICON_URLS = {"search": _mask_svg(_SEARCH), "copy": ico("copy"), "printer": ico("printer"), "signpost": ico("signpost"),
+              "list": _mask_svg(_LIST), "layers": _mask_svg(_LAYERS), "life": _mask_svg(_LIFE), "x": _mask_svg(_X)}
+CSS = (CSS + COVER_CSS).replace("%LIGHT%", _vars(LIGHT) + ";" + ";".join(f"--m-{k}:{v}" for k, v in _ICON_URLS.items())) \
+    .replace("%DARK%", _vars(DARK)).replace("%I_CHECK%", ico("check", "#ffffff"))
+for _k in _ICON_URLS:
+    CSS = CSS.replace(f"%M_{_k.upper()}%", f"-webkit-mask:var(--m-{_k}) center/contain no-repeat;mask:var(--m-{_k}) center/contain no-repeat;")
+
+# ---------------------------------------------------------------- the reader's copy: scripts that only add tools, never hide text
+# Nothing here stores anything: what is typed into a sheet lives in the page until it is closed, reloaded or Left.
+EXTRA_JS = r"""<script>
+(function(){var D=document;if(!D.querySelectorAll||!('forEach' in NodeList.prototype))return;
+var live=D.createElement('p');live.className='sr';live.setAttribute('role','status');D.body.appendChild(live);
+function say(t){live.textContent='';setTimeout(function(){live.textContent=t},60)}
+var CB=!!(navigator.clipboard&&window.isSecureContext);
+function btn(label,cls,name){var b=D.createElement('button');b.type='button';b.className='aw-b '+cls;b.textContent=label;if(name)b.setAttribute('aria-label',name);return b}
+function flash(b,t){var t0=b.textContent;b.textContent=t;clearTimeout(b._t);b._t=setTimeout(function(){b.textContent=t0},2000)}
+function copy(text,b,msg){navigator.clipboard.writeText(text).then(function(){flash(b,'Copied');say(msg)},function(){say('Copy did not work here. Select the text and copy it by hand.')})}
+function slots(root){var w=D.createTreeWalker(root,NodeFilter.SHOW_TEXT),n,list=[],re=/\[[^\]\n]{1,80}\]/;while((n=w.nextNode()))if(re.test(n.nodeValue))list.push(n);
+list.forEach(function(t){var f=D.createDocumentFragment(),s=t.nodeValue,g=/\[[^\]\n]{1,80}\]/g,i=0,m;
+while((m=g.exec(s))){f.appendChild(D.createTextNode(s.slice(i,m.index)));var e=D.createElement('span');e.className='slot';e.textContent=m[0];f.appendChild(e);i=g.lastIndex}
+f.appendChild(D.createTextNode(s.slice(i)));t.parentNode.replaceChild(f,t)})}
+D.querySelectorAll('.blk-summary li:last-child').forEach(function(li){if(/^One move:/.test(li.textContent.trim()))li.classList.add('aw-move')});
+D.querySelectorAll('.dv-reply .dv-t').forEach(slots);
+D.querySelectorAll('article blockquote').forEach(function(q){slots(q);if(!CB)return;
+var b=btn('Copy','aw-copy','Copy this message'),a=D.createElement('div');a.className='aw-acts';a.appendChild(b);q.appendChild(a);
+b.onclick=function(){var t=[].map.call(q.querySelectorAll('p'),function(p){return p.textContent.trim().replace(/^“([\s\S]*)”$/,'$1')}).join('\n\n');
+copy(t,b,'Message copied. Fill in the parts in brackets before you send it.')}});
+var H=D.documentElement;function unprint(){H.classList.remove('print-one');D.querySelectorAll('.printing').forEach(function(x){x.classList.remove('printing')})}
+addEventListener('afterprint',unprint);D.addEventListener('pointerdown',function(){if(H.classList.contains('print-one'))unprint()});
+D.querySelectorAll('.blk-sheet').forEach(function(sh){var lis=sh.querySelectorAll('li');if(!lis.length)return;
+lis.forEach(function(li){var w=D.createTreeWalker(li,NodeFilter.SHOW_TEXT),n,list=[];while((n=w.nextNode()))if(/_{3,}/.test(n.nodeValue))list.push(n);
+list.forEach(function(t){var parts=t.nodeValue.split(/_{3,}/),f=D.createDocumentFragment();parts.forEach(function(p,i){f.appendChild(D.createTextNode(p));if(i<parts.length-1){
+var lab=(p.trim()||li.textContent.split('_')[0].trim()).replace(/^[-–\s]+/,'').replace(/[:.\s]+$/,'');
+var x=D.createElement('input');x.type='text';x.autocomplete='off';x.spellcheck=false;x.setAttribute('autocapitalize','sentences');x.setAttribute('aria-label',lab||'Your answer');f.appendChild(x)}});
+t.parentNode.replaceChild(f,t)})});
+var note=D.createElement('p');note.className='aw-note';note.textContent='You can fill this in here. Nothing you type is saved or sent, and it clears when you close or reload the page.';
+var own=sh.querySelector('.aw-own'),h=sh.querySelector('h2');sh.insertBefore(note,own?own.nextSibling:(h?h.nextSibling:sh.firstChild));
+var a=D.createElement('div');a.className='aw-acts';
+function text(){var out=[];sh.querySelectorAll('h2,li').forEach(function(el){var s='';(function walk(n){if(n.nodeType===3)s+=n.nodeValue;else if(n.tagName==='INPUT')s+=(n.value.trim()||'________');else for(var c=n.firstChild;c;c=c.nextSibling)walk(c)})(el);
+s=s.replace(/\s+/g,' ').trim();if(s)out.push(el.tagName==='LI'?'- '+s:(out.length?'\n':'')+s)});return out.join('\n')}
+if(CB){var c=btn('Copy as text','aw-copy','Copy this sheet as text');c.onclick=function(){copy(text(),c,'Sheet copied. Paste it into your own email or notes, not a work account.')};a.appendChild(c)}
+var p=btn('Print this sheet','aw-print aw-quiet');p.onclick=function(){unprint();H.classList.add('print-one');sh.classList.add('printing');window.print()};a.appendChild(p);
+var r=btn('Clear','aw-quiet','Clear what you typed in this sheet'),kept=null;
+function rest(){kept=null;r.textContent='Clear';r.setAttribute('aria-label','Clear what you typed in this sheet')}
+r.onclick=function(){var ins=sh.querySelectorAll('input');clearTimeout(r._u);
+if(kept){ins.forEach(function(x,i){x.value=kept[i]||''});rest();say('Sheet brought back.');return}
+kept=[].map.call(ins,function(x){return x.value});if(!kept.join(''))return rest();ins.forEach(function(x){x.value=''});
+r.textContent='Undo clear';r.setAttribute('aria-label','Undo clear');say('Sheet cleared. Undo clear brings it back for ten seconds.');r._u=setTimeout(rest,10000)};a.appendChild(r);
+sh.appendChild(a)});
+/* Keep a copy. The "Try this" block becomes a top sheet over its carbon: drag the tab up (or press it) and the sheet
+   folds back on a spring; under it is the reader's copy, stamped with today's date, with a Copy button. Nothing stored. */
+var RM=matchMedia('(prefers-reduced-motion: reduce)');
+var today=new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+D.querySelectorAll('article .blk-try').forEach(function(bk,ix){var arg=bk.getAttribute('data-arg')||'';
+var top=D.createElement('div');top.className='aw-top';var hd=D.createElement('span');hd.className='aw-h';hd.textContent='Try this: '+arg;top.appendChild(hd);
+while(bk.firstChild)top.appendChild(bk.firstChild);
+var under=D.createElement('div');under.className='aw-under';under.id='aw-copy-'+ix;
+var ghost=D.createElement('div');ghost.className='aw-ghost';ghost.setAttribute('aria-hidden','true');var gb=D.createElement('b');gb.textContent='Try this: '+arg;ghost.appendChild(gb);
+[].forEach.call(top.querySelectorAll('p'),function(p){var q=D.createElement('p');q.textContent=p.textContent;q.style.margin='0 0 .5em';ghost.appendChild(q)});
+var st=D.createElement('p');st.className='aw-stamp';st.textContent='Your copy, '+today;
+under.appendChild(ghost);under.appendChild(st);
+if(CB){var acts=D.createElement('div');acts.className='aw-acts';var cb=btn('Copy this step','aw-copy');
+cb.onclick=function(){copy('Try this: '+arg+'\n'+[].map.call(top.querySelectorAll('p'),function(p){return p.textContent.trim()}).join('\n')+'\n('+today+')',cb,'Step copied with today’s date. Paste it into your own notes.')};
+acts.appendChild(cb);under.appendChild(acts)}
+var lift=D.createElement('button');lift.type='button';lift.className='aw-lift';lift.textContent='Keep a copy';lift.setAttribute('aria-expanded','false');lift.setAttribute('aria-controls',under.id);
+top.appendChild(lift);bk.classList.add('aw-kc');bk.appendChild(under);bk.appendChild(top);under.inert=true;
+var x=0,v=0,target=0,raf=0,drag=null,MAX=.86;
+function paint(){top.style.transform=x>0.001?'rotateX('+(x*74).toFixed(2)+'deg)':'';}
+function step(t0){var last=t0;function f(t){var dt=Math.min(.032,(t-last)/1000);last=t;var a=-380*(x-target)-30*v;v+=a*dt;x+=v*dt;
+if(Math.abs(v)<.002&&Math.abs(x-target)<.001){x=target;v=0;paint();raf=0;return}paint();raf=requestAnimationFrame(f)}raf=requestAnimationFrame(f)}
+function settle(open){target=open?MAX:0;lift.setAttribute('aria-expanded',String(open));bk.classList.toggle('aw-open',open);under.inert=!open;lift.textContent=open?'Put the sheet back':'Keep a copy';
+if(open)say('Your copy is showing, stamped with today’s date.');
+cancelAnimationFrame(raf);raf=0;if(RM.matches){x=target;v=0;paint()}else step(performance.now())}
+lift.addEventListener('click',function(e){if(drag&&drag.moved){e.preventDefault();return}settle(target===0)});
+lift.addEventListener('pointerdown',function(e){drag={y:e.clientY,x0:x,h:top.offsetHeight||200,moved:false};cancelAnimationFrame(raf);raf=0;v=0;lift.setPointerCapture(e.pointerId)});
+lift.addEventListener('pointermove',function(e){if(!drag)return;var dy=drag.y-e.clientY;if(Math.abs(dy)>6)drag.moved=true;if(!drag.moved)return;
+var p=drag.x0+dy/drag.h;if(p>MAX)p=MAX+(p-MAX)*.25;if(p<0)p=p*.25;x=p;paint();drag.lastV=dy});
+function end(){if(!drag)return;var moved=drag.moved;var open=x>.33;var d=drag;setTimeout(function(){drag=null},0);if(moved)settle(open)}
+lift.addEventListener('pointerup',end);lift.addEventListener('pointercancel',end)});
+})();
+</script>"""
+
+# ---------------------------------------------------------------- hooks the engine calls (scripts/book/build_book.py)
+OG_ALT = "At Will by Shae Stovell, a free guide to the coercive workplace"
+HELP_SLUG = "if-youre-not-safe-at-work"
+ABOUT_SLUG = "how-to-use-this-book"
+WHOLE_DESC = True
+HELP_FOOT = True
+RELATED_LINE = ('If this book was useful, two others of mine sit next to it: <a href="https://noblefathercreations.com/scale">The Weighing</a>, for telling a bad boss from a controlling one, and <a href="https://noblefathercreations.com/fracture">The Fracture</a>, for the bigger money story behind the job.')
+ABOUT_LABEL = "How to use this book"
+TERMS_SLUG, TERMS_NAME = "terms-and-who-coined-them", "Workplace coercion terms"
+PARTS_HEADING = ("the-parts", "The eight parts")
+CONTENTS_DESC = "Every chapter of At Will, a free US guide to the coercive workplace, by part."
+KEEP = {"BOOK-MAP.md"}
+LEAVE_HREF = "https://www.weather.gov/"
+LEAVE_FIRST = True
+SEARCH_NOSCRIPT = (f'Search needs JavaScript, which is off in this browser. Every chapter is listed on '
+                   f'<a href="{BASE}/contents">the contents page</a>, by part, with the question it answers.')
+ALL_UNIQUE_IDS = True
+TELIFY_ALL = True
+PROGRESS = True
+
+
+def part_vars(part):
+    """(theme colour, :root properties). The dark theme-color is added by POST with a media query."""
+    return LIGHT["bg"], ""
+
+
+def part_accent(pid):
+    return LIGHT["acc"]
+
+
+def callnow(slug):
+    if slug != "if-youre-not-safe-at-work":
+        return ""
+    return ('<ul class="callnow" aria-label="Call or text now">'
+            + "".join(f'<li><a href="{h}"><b>{d}</b> {w}</a></li>' for h, d, w in
+                      [("tel:911", "911", "Danger right now"), ("tel:988", "988", "Call: thinking about not being here"),
+                       ("sms:988", "988", "Text: thinking about not being here")])
+            + "</ul>")
+
+
+# ---------------------------------------------------------------- the frame, reshaped (POST)
+# Which interlude closes a chapter, by part: the stamp for the parts about what is done to you, the folder for the
+# parts about what you do next, the stack for the frame and the floor. The safety page gets none.
+PLATE_BY_PART = {"start": "folder", "i": "stamp", "ii": "stamp", "iii": "stamp", "iv": "stamp",
+                 "v": "folder", "vi": "folder", "vii": "folder", "viii": "folder", "tools": "folder"}
+OWN_DEVICE = "Fill this in on your own phone, not a work computer or work phone."   # owner-approved line, 14 Dec 2026
+
+
+def _pic(name, phone, tall, w, h, cls="plate", lazy=True):
+    a = f"{BASE}/art/{name}"
+    src = lambda kind, theme: f"{a}-{kind}-{theme}"
+    return (f'<figure class="{cls}" aria-hidden="true"><picture>'
+            f'<source media="(min-width:900px) and (prefers-color-scheme:dark)" srcset="{src(tall, "dark")}.avif" type="image/avif">'
+            f'<source media="(min-width:900px) and (prefers-color-scheme:dark)" srcset="{src(tall, "dark")}.webp" type="image/webp">'
+            f'<source media="(min-width:900px)" srcset="{src(tall, "light")}.avif" type="image/avif">'
+            f'<source media="(min-width:900px)" srcset="{src(tall, "light")}.webp" type="image/webp">'
+            f'<source media="(prefers-color-scheme:dark)" srcset="{src(phone, "dark")}.avif" type="image/avif">'
+            f'<source media="(prefers-color-scheme:dark)" srcset="{src(phone, "dark")}.webp" type="image/webp">'
+            f'<source srcset="{src(phone, "light")}.avif" type="image/avif">'
+            f'<img src="{src(phone, "light")}.webp" width="{w}" height="{h}" alt=""'
+            + (' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high" decoding="async"') + '></picture></figure>')
+
+
+def _stub(chapter):
+    modes = ('<button type="button" data-mode="full" aria-pressed="true">Full read</button>'
+             '<button type="button" data-mode="steps" aria-pressed="false">Just the steps</button>') if chapter else ""
+    return (f'<nav class="stub" aria-label="This book">'
+            f'<a class="st-help" href="{BASE}/{HELP_SLUG}"><i aria-hidden="true"></i>Help</a>'
+            f'<a class="st-find" href="{BASE}/search"><i aria-hidden="true"></i>Search</a>'
+            f'<a class="st-toc" href="{BASE}/contents"><i aria-hidden="true"></i>Contents</a>'
+            f'<details class="st-read" data-js><summary><i aria-hidden="true"></i>Read</summary>'
+            f'<div class="tray" role="group" aria-label="How to read this page">{modes}'
+            f'<button type="button" data-discreet aria-pressed="false">Discreet mode</button></div></details></nav>')
+
+
+def _sheets(h):
+    a0 = h.find("<article>"); a1 = h.find("</article>", a0)
+    if a0 < 0 or a1 < 0:
+        return h
+    body = h[a0 + 9:a1]
+    depth, cuts = 0, []
+    for m in re.finditer(r'<(/?)(div|details|section|figure)\b[^>]*>|<h2\b', body):
+        if m.group(0) == "<h2":
+            if depth == 0:
+                cuts.append(m.start())
+        else:
+            depth += -1 if m.group(1) else 1
+    if not cuts:
+        return h
+    parts = [body[:cuts[0]]]
+    for i, c in enumerate(cuts):
+        end = cuts[i + 1] if i + 1 < len(cuts) else len(body)
+        parts.append(f'<section class="aw-sec">{body[c:end].rstrip()}</section>\n')
+    return h[:a0 + 9] + "".join(parts) + h[a1:]
+
+
+def POST(kind, slug, h):
+    # top: Leave (first), skip link, the title strip; bottom: the stub. Rail and dock go; the head's mode pills go.
+    h, n = re.subn(r'<header class="bar">(<a class="leave"[^>]*>Leave</a>)(<a class="skip"[^>]*>[^<]*</a>)(<a class="home"[^>]*>[^<]*</a>).*?</header>',
+                   lambda m: f'<header class="bar">{m.group(1)}{m.group(2)}{m.group(3)}{_stub(kind == "chapter")}</header>', h, count=1, flags=re.S)
+    assert n == 1, f"POST: no bar on {slug}"
+    h = re.sub(r'<nav class="rail".*?</nav>', "", h, count=1, flags=re.S)
+    h = re.sub(r'<nav class="dock".*?</nav>', "", h, count=1, flags=re.S)
+    h = re.sub(r'<div class="tools" data-js><div class="mode".*?</div><button class="disc"[^>]*>Discreet mode</button></div>', "", h, count=1, flags=re.S)
+    # the byline is three fields, not a dotted string
+    h = re.sub(r'<p class="by">(.*?)</p>', lambda m: '<p class="by">' + "".join(f"<span>{x}</span>" for x in m.group(1).split(" · ")) + "</p>", h, count=1, flags=re.S)
+    # two theme colours
+    h = re.sub(r'<meta name="theme-color" content="[^"]*">',
+               f'<meta name="theme-color" content="{LIGHT["bg"]}" media="(prefers-color-scheme: light)">'
+               f'<meta name="theme-color" content="{DARK["bg"]}" media="(prefers-color-scheme: dark)">', h, count=1)
+    # the owner-approved line at the top of every fill-in sheet (scripts or not)
+    h = h.replace('<div class="blk blk-sheet">', f'<div class="blk blk-sheet">\n<p class="aw-own">{OWN_DEVICE}</p>')
+    if kind == "chapter" and slug in CRISIS:
+        h = h.replace("<article>", '<article class="aw-plain">', 1)
+    # each top-level h2 of a chapter and everything to the next one sits on its own sheet (markup only, no words)
+    if kind == "chapter" and slug not in CRISIS:
+        h = _sheets(h)
+    # the interlude plate at the end of a chapter (none on the safety page)
+    if kind == "chapter" and slug not in CRISIS:
+        art = PLATE_BY_PART.get(CH[slug]["part"], "folder")
+        h = h.replace("</article>", "</article>" + _pic(art, "phone", "tall", 720, 900), 1)
+    return h
+
+
+def where_items():
+    body = META_BODY.get("where-are-you-right-now", "")
+    out = []
+    for sec in re.split(r"^## ", body, flags=re.M)[1:]:
+        head = sec.partition("\n")[0].strip()
+        if head and not head.lower().startswith(("if you only have", "the two-minute", "sources")):
+            out.append(head)
+    return out
+
+
+def index_html():
+    n = sum(1 for c in PLAN["chapters"] if c["part"] not in ("start", "tools"))
+    graph = [dict(S.book_node(BOOK, [CH[s] for s in ORDER]), **{"mainEntityOfPage": URL}),
+             {"@type": "WebPage", "@id": URL, "url": URL, "name": "At Will: A Free Guide to the Coercive Workplace (US)",
+              "description": BOOK["description"], "inLanguage": "en", "about": {"@id": URL + "#book"},
+              "dateModified": S.TODAY, "isAccessibleForFree": True, "license": S.LICENSE_URL}, S.PERSON, S.ORG]
+    wl = [f'<li><a href="{BASE}/where-are-you-right-now#{S.slugify(h, 60)}">{html.escape(h)}</a></li>' for h in where_items()]
+    where = ('<ul class="where tiles">' + "".join(wl[:8]) + "</ul>"
+             + ('<details class="more"><summary>More situations</summary><ul class="where">' + "".join(wl[8:]) + "</ul></details>" if len(wl) > 8 else ""))
+    hero = (f'<div class="sky hero">' + _pic("hero", "phone", "wide", 720, 1280, cls="plate-hero", lazy=False)
+            + '<div class="in"><h1>At Will</h1><p class="sub">The coercive workplace, US edition</p></div></div>\n')
+    body = (hero + '<main id="text"><div class="lead">'
+            '<p class="q">When your job uses your need for it against you. A free guide to the tactics, the law in your state '
+            'and what to do next.</p>'
+            f'<p class="safe">If you’re in danger right now, call 911. If work has you thinking about not being here, call or text 988. '
+            f'<a href="{BASE}/if-youre-not-safe-at-work">If you’re not safe at work</a>. The <b>Leave</b> button clears this page.</p></div>'
+            f'<section class="sec" aria-labelledby="w-h"><h2 id="w-h">Where are you right now?</h2>'
+            '<p class="lede">Pick the line closest to this week. It opens the chapters that matter first.</p>'
+            f'{where}</section>'
+            f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'
+            f'<form class="find" action="{BASE}/search" method="get" role="search"><label class="skip" for="q">Search the book</label>'
+            '<input id="q" type="search" placeholder="my boss keeps changing my targets…" autocomplete="off" spellcheck="false"><button type="submit">Search</button></form></section>'
+            f'<section class="sec" id="contents" aria-labelledby="c-h"><h2 id="c-h">Contents</h2>'
+            f'<p class="lede">{len(PLAN["chapters"])} chapters: three to start, then {n} in eight parts. Every chapter stands alone, with sources and the law it rests on.</p>'
+            f'<ul class="where" style="margin-bottom:32px"><li><a href="{BASE}/how-to-use-this-book">How to use this book</a></li>'
+            f'<li><a href="{BASE}/if-youre-not-safe-at-work">If you’re not safe at work</a></li></ul>{contents_list()}</section>'
+            '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            f'<div class="cover-foot"><img src="{BASE}/cover.webp" width="720" height="1073" alt="At Will by Shae Stovell, book cover" loading="lazy" decoding="async"><div>'
+            f'<p class="lede"><b>v5, December 2026.</b> Rewritten for US readers and greatly expanded: {len(PLAN["chapters"])} chapters, {n} of them in eight parts, '
+            'every legal line tied to federal law or a named state and checked against the official source, a two-minute version and one '
+            'small plan at the top and end of each chapter, replies you can copy, check-yourself cards, sheets you can fill in on screen '
+            'or print, and links to the matching patterns in the Pattern Decoder.</p>'
+            '<p class="lede">v4 and earlier, 2026. The first editions, written for readers in any country.</p></div></div></section></main>')
+    page = frame(title="At Will: A Free Guide to the Coercive Workplace (US)", desc=BOOK["description"], url=URL,
+                 ld={"@context": "https://schema.org", "@graph": graph}, body=body, part="start", og_type="book")
+    return POST("index", "index", page)
+
+
+def share_card():
+    """1200x630 share card: the dark stack plate with the title struck over its empty half (Pillow, OFL fonts)."""
+    from PIL import Image, ImageDraw, ImageFont
+    W, H = 1200, 630
+    im = Image.open(HERE / "assets/gen/hero-stack-dark-16x9.webp").convert("RGB").resize((1120, 625))
+    card = Image.new("RGB", (W, H), DARK["bg"]); card.paste(im, (W - 1120 + 40, 3))
+    d = ImageDraw.Draw(card)
+    fd = ROOT / "tools/fonts"
+    title = ImageFont.truetype(str(fd / "public-sans/PublicSans[wght].ttf"), 150); title.set_variation_by_axes([900])
+    sub = ImageFont.truetype(str(fd / "newsreader/Newsreader-Italic[opsz,wght].ttf"), 44); sub.set_variation_by_axes([400, 36])
+    small = ImageFont.truetype(str(fd / "public-sans/PublicSans[wght].ttf"), 26); small.set_variation_by_axes([650])
+    d.text((76, 128), "At Will", font=title, fill="#3a4a8c")
+    d.text((70, 122), "At Will", font=title, fill=DARK["fg"])
+    d.text((76, 320), "The coercive workplace,", font=sub, fill=DARK["fg"])
+    d.text((76, 372), "US edition", font=sub, fill=DARK["fg"])
+    d.text((76, 520), "Free to read. noblefathercreations.com/atwill", font=small, fill=DARK["fg2"])
+    card.save(OUT / "og.png", optimize=True)
+
+
+# comments stay in this file, not in every page
+CSS = re.sub(r"\s*\n\s*", "", re.sub(r"/\*.*?\*/", "", CSS, flags=re.S))
+
+SEARCH_PRIVATE = True
+COUNT_ALL = True
+SEARCH_SEALED = True
+HOUSE_VEIL = False

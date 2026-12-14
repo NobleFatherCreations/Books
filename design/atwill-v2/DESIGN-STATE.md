@@ -219,3 +219,35 @@ None at Gate 1. If the stub-at-the-bottom layout needs the engine's bar markup m
 - No comp exists, so nothing new has been looked at in a browser; only the baseline sheet.
 - Fonts' character coverage, page weight and LCP: Gate 2.
 - The other three sessions' new designs: I can only compare against their current live builds.
+
+## 14 Dec 2026, later: owner go-ahead and the build
+
+Owner (no comps were viewable, so no pick from images): "go ahead with your recommendations". Taken as: direction A
+Carbon copy; the Hine child-labour photographs dropped; the own-device line added to every fill-in sheet; the cover at
+the foot of the index (S9). Then: "I want little visual enhancements that stand out and look good all through the book".
+
+Built in `skin.py` (preview only: `python3 design/atwill-v2/build-preview.py` → `preview/atwill/`, git-ignored;
+`book.json` still points at v1):
+- Art: 9 Artlist / Nano Banana Pro images, 1,440 credits (see ASSETS.md), cut by `make-art.py` into AVIF + WebP
+  phone (9:16 / 4:5) and desk (16:9 / 9:16) crops, 10–56 KB each; light and dark sets.
+- Type: Public Sans 900/650 (display, controls), Newsreader 400/400i/600 (reading), Spectral SemiBold for → ▸ only.
+  Every character in the text checked against the cmaps; ✕ is drawn with a CSS mask.
+- Frame: Leave is a red sheet corner bottom-left (first tab stop); Help, Search, Contents, Read on a canary tear-off
+  stub; Read fans three sheets (Full read, Just the steps, Discreet mode). Compact 440px stub on wide screens.
+- Enhancements (second request): paper grain on the desk (two 5 KB tiles); each chapter section on its own sheet
+  with two sheets showing under it (markup only, `_sheets()` in POST); a blue-and-canary section mark over each
+  heading; a struck drop capital on the first paragraph (not on the safety page); highlighter strokes behind bold
+  lead-ins; a folded corner on every message to copy; made-up scenes on lined notebook paper with a stamped label;
+  shaded table heads; the footer as a receipt with a torn edge and a red rule on the help line.
+- Keep a copy: each Try this is a top sheet with a carbon under it; drag the tab or press it to lift; spring.
+
+Checks run (screenshots read, not inferred): 390/360/1440, light and dark, index, chapter, safety, contents:
+overflow 0, page errors none. Interactions (`interact.js`): Keep a copy opens by keyboard and closes by drag;
+first tab stop is Leave; Leave goes to about:blank; Discreet sets the title to "Reading" and greys the page
+(plates, grain, marks, drop cap and highlighter off); storage 0/0/no cookie; reduced motion dark has nothing stuck
+at opacity 0; no-JS Leave is weather.gov and Try this shows as a plain sheet; 320px (200% zoom) no overflow, stub
+labels fit. Book words: article text of all 84 pages identical to the v1 build apart from the own-device line.
+Bug found and fixed: the stub's perforation mask was clipping the Read tray (it was invisible); moved to ::before.
+
+Still open: Gate 3 critic, LCP/weight measurement, axe run, pointing book.json at this skin, pipeline, hub
+rebuild, release-check. Not deployed.
