@@ -768,8 +768,13 @@
         "deployed": true,
         "deployedAt": "2026-08-05"
       },
-      "version": "v4",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (74 chapters): plain answers first, how feeds and apps steer you and how to step back, sources on every chapter, Leave on every page, private search, nothing tracked. Design pass still to come."
+        },
         {
           "date": "2026-11-21",
           "version": "v4",
@@ -1183,8 +1188,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v4",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (81 chapters): plain answers first, help that takes men seriously, sources on every chapter, Leave on every page, private search, discreet mode. Design pass still to come."
+        },
         {
           "date": "2026-11-21",
           "version": "v4",
@@ -1208,9 +1218,6 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-the-silence.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
-      },
       "lastDeploy": {
         "date": "2026-11-21",
         "deployId": "6b020540d5591ebb8a02a305",
@@ -1237,8 +1244,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v4",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (83 chapters): plain answers first, state-by-state notes, sources on every chapter, Leave on every page, private search, discreet mode. Design pass still to come."
+        },
         {
           "date": "2026-11-21",
           "version": "v4",
@@ -1262,9 +1274,6 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-at-will.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
-      },
       "lastDeploy": {
         "date": "2026-11-21",
         "deployId": "6b0205409eb968a19f725ddc",
@@ -1350,8 +1359,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v4",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (76 chapters): plain answers first, what to freeze and who to call, a page for professionals, sources on every chapter, Leave on every page, private search. Design pass still to come."
+        },
         {
           "date": "2026-11-21",
           "version": "v4",
@@ -1375,9 +1389,6 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-the-slow-take.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
-      },
       "lastDeploy": {
         "date": "2026-11-21",
         "deployId": "6b02055655c9fd1cfa79459f",
