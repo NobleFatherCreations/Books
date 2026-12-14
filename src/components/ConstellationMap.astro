@@ -1,0 +1,24 @@
+---
+// Static constellation: coordinates are precomputed in content/index/graph-coords.json. No runtime physics; filtering is CSS :has().
+import { graph, tomeInfo, chapters, url } from '../lib/data';
+const all = await chapters();
+const CL: Record<string, string> = Object.fromEntries(Object.entries(graph.clusters as Record<string, string>).map(([k, v]) => [v, k]));
+const LABEL: Record<string, string> = { analysis: 'Tactics and systems', recovery: 'Self and recovery', festival: 'Festival', faith_and_young: 'Faith and young readers' };
+const nodes: any[] = graph.nodes, pad = 80;
+const xs = nodes.map((n) => n.x), ys = nodes.map((n) => n.y);
+const x0 = Math.min(...xs) - pad, y0 = Math.min(...ys) - pad, w = Math.max(...xs) - x0 + pad, h = Math.max(...ys) - y0 + pad;
+const at = Object.fromEntries(nodes.map((n) => [n.id, n]));
+const href = (n: any) => { if (n.t === 'v') return `/tomes/${n.id}/`; const k = [...all.keys()].find((x) => x.startsWith('pattern-decoder/') && x.endsWith('-' + n.id)); return k && all.get(k).compiled ? url(k) : null; };
+const label = (n: any) => (n.t === 'v' ? tomeInfo[n.id]?.title : n.id.replace(/-/g, ' '));
+---
+<section class="constellation reveal analytic" aria-label="Knowledge constellation">
+  <fieldset class="filters"><legend class="eyebrow" style="margin-bottom:8px">Filter</legend>
+    <label><input type="radio" name="cl" value="all" checked /> All</label>
+    {Object.entries(LABEL).map(([k, t]) => <label><input type="radio" name="cl" value={k} /> {t}</label>)}
+  </fieldset>
+  <svg viewBox={`${x0} ${y0} ${w} ${h}`} role="group" aria-label="Volumes and the concepts that bridge them">
+    {(graph.edges as any[]).map(([a, b, wt]) => at[a] && at[b] && <line class="edge" x1={at[a].x} y1={at[a].y} x2={at[b].x} y2={at[b].y} stroke-width={Math.max(1, Math.min(6, Math.log10(wt + 1)))} />)}
+    {nodes.map((n) => { const k = CL[n.c], l = label(n), hr = href(n); const body = <><circle cx={n.x} cy={n.y} r={n.t === 'v' ? n.r : 5} fill={n.c} stroke="var(--surface)" /><text x={n.x + (n.t === 'v' ? n.r + 4 : 8)} y={n.y + 4}>{l}</text></>;
+      return hr ? <a class={`node k-${k} ${n.t === 'v' ? 'volume' : 'concept'}`} href={hr} aria-label={l}>{body}</a> : <g class={`node k-${k} ${n.t === 'v' ? 'volume' : 'concept'}`}><title>{l}</title>{body}</g>; })}
+  </svg>
+</section>

@@ -12,7 +12,13 @@ const errors = [], warnings = [];
 // ---- registry
 const SITE_OF = { 'pattern-decoder': 'playbook', 'sacred-divide': 'faith', 'festie-codex': 'wook', 'festie-bible': 'festival', 'sovereign-divine-feminine': 'feminine', 'playground-protectors': 'children' };
 const siteBySlug = Object.fromEntries(sites.projects.map((p) => [p.slug, p]));
-const volumes = cat.tomes.map((t) => { const s = siteBySlug[SITE_OF[t.slug] || t.slug]; if (!s) warnings.push(`volume ${t.slug}: no sites.json project (not live-registered)`); return { id: t.slug, title: t.title, roman: t.roman, chapters: t.chapters, words: t.words, url: s?.url || null, index: t.index }; });
+const UNDEPLOYED = { 'fractal-2': 'fractal2-intro' }; // intended routes come from sites.json undeployedRedesigns (read-only)
+const volumes = cat.tomes.map((t) => { const s = siteBySlug[SITE_OF[t.slug] || t.slug]; const base = { id: t.slug, title: t.title, roman: t.roman, chapters: t.chapters, words: t.words, index: t.index };
+  if (s) return { ...base, url: s.url, status: 'live' };
+  const u = (sites.undeployedRedesigns || []).find((x) => x.codename === UNDEPLOYED[t.slug]);
+  if (!u) { warnings.push(`volume ${t.slug}: no sites.json project or undeployed entry`); return { ...base, url: null, status: 'unregistered' }; }
+  const sub = (sites.undeployedRedesigns || []).find((x) => x.codename === 'fractal2-ent');
+  return { ...base, url: null, status: 'built-not-deployed', intended_url: u.intendedUrl, intended_routes: [u.intendedUrl, sub?.intendedUrl].filter(Boolean), source: u.repoPath, route_note: 'chapter pages: <intended_url>/entertainment/... ; proxy needs the owner\'s go-ahead (library/fractal2/redirects/HUB-RULES.txt)' }; });
 const siteRows = [];
 for (const [k, list] of [['projects', sites.projects], ['otherLiveSites', sites.otherLiveSites || []], ['craftBusiness', sites.craftBusiness || []]])
   for (const p of list) siteRows.push({ group: k, slug: p.slug || null, title: p.title, url: p.url || null, section: p.section || null, source: p.repoPath || p.localSource || null });
@@ -60,7 +66,7 @@ const PATHS = [
   { id: 'festival-grounding', title: 'Festival grounding', steps: [P('festie-codex', /Before We Roll/), P('festie-codex', /Yes Is a Sober Word/), P('festie-codex', /The Group Chat/), P('festie-codex', /Bad Trip Babysitter/), P('festie-codex', /Next Twelve Hours/), P('festie-codex', /Long Comedown/), P('festie-codex', /Re-Entry Window/)] },
   { id: 'sovereign-repair', title: 'Sovereign repair', steps: [P('sovereign-divine-feminine', /Sovereign Framework/), P('sovereign-divine-feminine', /Shame Installation/), P('sovereign-divine-feminine', /Credibility Theft/), P('longafter', /^Memory$/), P('longafter', /Anger, arriving late/), P('longafter', /Finding a therapist/), P('longafter', /Telling someone new/)] },
 ];
-const pathways = PATHS.map((p) => ({ id: p.id, title: p.title, pacing: 'One step per sitting. Any step can be skipped. Stop whenever you need to; nothing here is a test.', steps: p.steps.map((s, i) => { const c = tomeJ[s.tome]?.chapters.find((c) => s.re.test(c.title)); if (!c) { errors.push({ kind: 'pathway-step-unresolved', pathway: p.id, step: i + 1, tome: s.tome, pattern: String(s.re) }); return null; } return { step: i + 1, tome: s.tome, chapter: c.n, title: c.title, file: c.file, lines: c.lines }; }).filter(Boolean) }));
-W('pathways.json', { pathways });
+const pathways = PATHS.map((p) => ({ id: p.id, status: 'draft', title: p.title, pacing: 'One step per sitting. Any step can be skipped. Stop whenever you need to; nothing here is a test.', steps: p.steps.map((s, i) => { const c = tomeJ[s.tome]?.chapters.find((c) => s.re.test(c.title)); if (!c) { errors.push({ kind: 'pathway-step-unresolved', pathway: p.id, step: i + 1, tome: s.tome, pattern: String(s.re) }); return null; } return { step: i + 1, tome: s.tome, chapter: c.n, title: c.title, file: c.file, lines: c.lines }; }).filter(Boolean) }));
+W('pathways.json', { status: 'draft', note: 'gated until author review; do not surface to readers', pathways });
 W('link-errors.json', { errors, warnings });
 console.log(JSON.stringify({ entities: volumes.length + siteRows.length + reg.length, volumes: volumes.length, sites: siteRows.length, concepts: reg.length, rose_lotus: roseLotus.length, backlinks: nEdges, bridges: pairs.slice(0, 40).length + Math.min(60, conc.length), pathways: pathways.length, errors: errors.length, warnings: warnings.length }));

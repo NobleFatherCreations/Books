@@ -1,0 +1,18 @@
+---
+import CodexLayout from '../layouts/CodexLayout.astro';
+import ConstellationMap from '../components/ConstellationMap.astro';
+import { cat } from '../lib/data';
+---
+<CodexLayout title="The Codex">
+  <header class="reveal">
+    <p class="eyebrow">Noble Father Creations</p>
+    <h1>The Codex</h1>
+    <p class="meta" style="margin-top:16px">{cat.tomes.length} volumes. Free to read.</p>
+  </header>
+  <ConstellationMap />
+  <ul class="tome-list reveal">
+    {[...cat.tomes].sort((a: any, b: any) => 0).map((t: any) => (
+      <li><a href={`/tomes/${t.slug}/`}><span class="roman num eyebrow">{t.roman}</span><span>{t.title}</span><span class="meta num">{t.chapters} chapters</span></a></li>
+    ))}
+  </ul>
+</CodexLayout>

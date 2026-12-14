@@ -1,0 +1,19 @@
+---
+import CodexLayout from '../../../layouts/CodexLayout.astro';
+import { cat, chapters, url } from '../../../lib/data';
+export async function getStaticPaths() { return cat.tomes.map((t: any) => ({ params: { tome: t.slug }, props: { t } })); }
+const { t } = Astro.props;
+const list = [...(await chapters()).values()].filter((c) => c.entry.data.tome === t.slug);
+---
+<CodexLayout title={`${t.title}: contents`}>
+  <header class="reveal">
+    <p class="eyebrow"><span class="roman num">{t.roman}</span> &nbsp;Volume</p>
+    <h1>{t.title}</h1>
+    <p class="meta" style="margin-top:16px"><a href="/">All volumes</a> · <span class="num">{t.chapters}</span> chapters</p>
+  </header>
+  <ol class="chapter-list reveal">
+    {list.map((c) => c.compiled
+      ? <li><a href={url(c.entry.id)}>{c.entry.data.title}</a></li>
+      : <li class="off">{c.entry.data.title} <span class="meta">(too long for this reader)</span></li>)}
+  </ol>
+</CodexLayout>

@@ -47,3 +47,5 @@ Fractal2-intro-v9.zip
 # Regenerable by scripts/extract-codex.mjs and scripts/build-index.mjs (keeps the repo light on mobile)
 content/index/prose-lock.json
 content/index/cross-ref-map.yaml
+dist/
+.astro/

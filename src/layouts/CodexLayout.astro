@@ -1,0 +1,23 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import ActionDock from '../components/ActionDock.astro';
+import SmartCardDrawer from '../components/SmartCardDrawer.astro';
+import '../styles/theme.css';
+const { title, description = 'A free library on manipulation and coercive control.', terms = [] } = Astro.props as { title: string; description?: string; terms?: string[] };
+---
+<!doctype html>
+<html lang="en" data-atmosphere="obsidian">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex" />
+    <ClientRouter />
+  </head>
+  <body>
+    <main class="wrap" id="main"><slot /></main>
+    <SmartCardDrawer terms={terms} />
+    <ActionDock />
+  </body>
+</html>
