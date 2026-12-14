@@ -116,3 +116,9 @@ Writers append each named idea, its originator and year, with the source. These 
 - Book's own definitions, no coiner: apology, amends, accountability and repair (definition home: what-accountability-means). Mingus's "repair" includes amends; this book separates them and says so.
 - Program names, not coined terms: Inmate Apology Bank (Pennsylvania Office of the Victim Advocate); Victim Offender Mediation/Dialogue (Texas Department of Criminal Justice) (when-amends-would-harm-them).
 - Decoder page names only, linked, originators not checked: Accountability reset, Weaponized therapy speak, Non-apology apologies (Decoder credits Aaron Lazare, *On Apology*, 2004, as related), Hoovering.
+
+### 10-x-b
+- **Living amends**: addiction-recovery term for amends made by changed behavior when direct contact isn't safe or appropriate; coiner not found, so the chapter credits the usage to addiction recovery and quotes the Hazelden Betty Ford Foundation (Oct 9, 2025). https://hazeldenbettyford.org/articles/making-amends-addiction-recovery (living-amends)
+- **Bancroft's checklist of signs of change**: Lundy Bancroft, reprinted by the National Domestic Violence Hotline (page modified June 25, 2024); his book *Why Does He Do That?* (2002). The chapter says his work is about men who abuse women. https://www.thehotline.org/resources/is-change-possible-in-an-abuser/ (real-change-or-performed-change)
+- **Exit one / exit two**: the book's own terms, defined in this-book-will-not-call-you-a-monster; used as defined terms, not kickers (living-amends).
+- Decoder page names only, linked, originators not checked: Martyrdom display, Performative public affection (Dr. Jekyll and Mr. Hyde), Weaponized therapy speak, Future faking, Love bombing, Forced forgiveness / weaponized forgiveness.

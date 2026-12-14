@@ -1810,9 +1810,15 @@
    "n": 78,
    "title": "Living amends",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "living amends",
+   "keywords2": [
+    "what is a living amends",
+    "how to make amends without contact",
+    "making amends to someone you can't contact"
+   ],
+   "decoder": [
+    "martyrdom-display"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1826,11 +1832,16 @@
    "title": "Real change or performed change",
    "minutes": 7,
    "keyword": "signs an abuser is really changing",
-   "keywords2": [],
+   "keywords2": [
+    "how to show my wife I've changed",
+    "how to prove you've changed",
+    "signs of real change in an abusive partner"
+   ],
    "decoder": [
     "future-faking",
     "love-bombing",
-    "weaponized-therapy-speak"
+    "weaponized-therapy-speak",
+    "performative-public-affection-dr-jekyll-and-mr-hyde"
    ],
    "heavy": false,
    "new": true,
@@ -1844,9 +1855,15 @@
    "n": 80,
    "title": "If they never forgive you",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "how to live with what you did",
+   "keywords2": [
+    "what if they never forgive me",
+    "living with guilt after hurting someone",
+    "how to forgive yourself for abuse"
+   ],
+   "decoder": [
+    "forced-forgiveness-weaponized-forgiveness"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1859,8 +1876,12 @@
    "n": 81,
    "title": "If they do",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "forgiveness after abuse",
+   "keywords2": [
+    "they forgave me now what",
+    "forgiveness after emotional abuse",
+    "is it okay to get back together after abuse"
+   ],
    "decoder": [
     "forced-forgiveness-weaponized-forgiveness"
    ],
