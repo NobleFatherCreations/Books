@@ -708,8 +708,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v6.1",
+      "version": "v6.2",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v6.2",
+          "summary": "138 of 195 sources on the episode pages link to the original (each checked); new share card in The Long After design."
+        },
         {
           "date": "2026-12-08",
           "version": "v6.1",
