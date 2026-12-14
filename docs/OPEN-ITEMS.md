@@ -389,13 +389,13 @@ His words: "1a 2 b 3 it's all open public knowledge so keep it 4 a 5 a 6 b 7 a 8
 - Answered 13 Dec: the big book still unfinished is Fractal² (691 pages; only Entertainment and Corporate finished; neither on the domain).
 
 ## Found in fix pass A (13 Dec 2026; details in docs/FIX-PASS-A-2026-12-13.md)
-- [ ] Festie Codex: Bunk Police is bfrp.com in the resource lists but bunkpolice.com on the Real Ones card; confirm which is current.
+- [x] Festie Codex: Bunk Police is bfrp.com in the resource lists but bunkpolice.com on the Real Ones card; confirm which is current. (done 14 Dec, last checks: bunkpolice.com)
 - [x] Festie Codex: `<meta name="copyright">` still says "All rights reserved" while the book is CC BY-NC-ND 4.0. (done 13 Dec, pass B)
 - [x] The Long After: its drawer still says "Twelve guides for the festival world" (kept byte-identical this pass); picks up "Twenty-one" at its next real pass. (done 13 Dec, Long After pass)
 - [x] The Fractal: contents page groups the 26 sectors under "The thirty sectors" (label in scripts/seo/build_fractal.py). Fixed 13 Dec: it now holds 29 sectors plus The Mirror as sector 30.
 - [ ] The Fractal: verify_seo fails on library/fractal/sectors/ent/ (Fractal² Entertainment files: sitemap and notice line), not on the book's own pages.
 - [ ] Festie Bible: festie-check reports page v11 vs data v10 and 11 vs 10 changelog entries (already so at HEAD); bring content/festie-bible-data.json up to v11.1.
-- [ ] Pattern Decoder: the 55 "also called" names are listed in the pass A doc for the owner's source check (not changed).
+- [x] Pattern Decoder: the 55 "also called" names are listed in the pass A doc for the owner's source check (not changed). (checked 14 Dec; 3 removed and the Decoder rebuilt 14 Dec)
 - [ ] Share images: og.png not regenerated for any book this pass (no browser here).
 
 
@@ -455,7 +455,7 @@ Details: `docs/FRACTAL-SECTORS-2026-12-13.md`; figures: `content/fractal/new-sec
 - [ ] [YOU] Facebook link (Instagram/Threads/TikTok are live on the homepage)
 - [ ] [YOU] Feedback box
 - [x] 2026-11-23 `/about` page and "Who made this" (live).
-- [ ] [YOU] AI-use disclosure
+- [x] [YOU] AI-use disclosure (done 13 Dec, pass C)
 - [ ] [YOU] "Composite story" tag
 - [ ] [YOU] Share cards for 13 books
 - [ ] [YOU] Cross-links plan
@@ -494,7 +494,7 @@ Details: `docs/FRACTAL-SECTORS-2026-12-13.md`; figures: `content/fractal/new-sec
 - [x] The Long After: find-help says Hourglass (UK) is 'open day and night'; Hourglass's own site gives conflicting hours (Mon-Fri 9-5 on one page, 24/7 on others). Check and align (found 12 Dec 2026 by The Slow Take fix pass). (14 Dec: the phone line is 24/7 on Hourglass's helpline and services pages; the book is right, no change. docs/LAST-CHECKS-2026-12-14.md)
 
 ## Last checks, 14 Dec 2026 (docs/LAST-CHECKS-2026-12-14.md; repo only, not deployed)
-- [x] Festie Codex: bfrp.com is a parked domain for sale; the four mentions in library/wook/index.html now say bunkpolice.com (rebuilt). [ ] The video script content/wook-teleprompter/15-the-batch.md (and its post) still says bfrp.com: fix before filming.
+- [x] Festie Codex: bfrp.com is a parked domain for sale; the four mentions in library/wook/index.html now say bunkpolice.com (rebuilt). [x] The video script content/wook-teleprompter/15-the-batch.md no longer says bfrp.com (checked 14 Dec).
 - [x] The Loop: CFTC event-contract rule date updated (published Dec 9, 2026, effective Feb 8, 2027). [ ] Owner: 03-iii-a's Google ad-tech line stops at the 2025 trial; 11-xi has the Sept 2026 outcome.
 - [x] Festie Bible: content/festie-bible-data.json brought up to the page's v11. [ ] At deploy: write v11.1 and v11.2 reader entries into it, set v11.2 in it, build_festival.py and sites.json, rebuild, festie-check --inline clean.
 - [x] Decoder "also called" names checked 14 Dec (docs/LAST-CHECKS-2026-12-14.md section 3). The 3 wrong ones (vanity metrics, constructive dismissal, manterrupting) are removed from aliases.json; the deploy rebuild picks this up. The 11 looser ones are kept (owner may cut any).
@@ -530,7 +530,7 @@ Record: each content/<slug>-v2/DESIGN-PASS.md and docs/DESIGN-STAGE-AUDIT-2026-1
 
 ## Found in the Long After pass (13 Dec 2026; details in docs/LONGAFTER-PASS-2026-12-13.md)
 - [ ] The Long After, at deploy: bump to v6.2 in sites.json and on the cover's Updates list (suggested line in the pass doc), then `record-deploy.py`. The repo build is no longer the live v6.1.
-- [ ] Engine drawer: `seo_common.house_parts` strips `aria-current="page"`, so every page built by `scripts/book/build_book.py` before 13 Dec has a drawer with no "you are here" mark (and `data-nf-page="silence"`). `shell.house()` now puts the canonical catalogue back; the four v5 remakes pick it up at their next build (expected diff: drawer markup on every page).
+- [x] (done: all four v5 builds carry aria-current and their own data-nf-page, checked 14 Dec) Engine drawer: `seo_common.house_parts` strips `aria-current="page"`, so every page built by `scripts/book/build_book.py` before 13 Dec has a drawer with no "you are here" mark (and `data-nf-page="silence"`). `shell.house()` now puts the canonical catalogue back; the four v5 remakes pick it up at their next build (expected diff: drawer markup on every page).
 - [ ] `build-proof.sh longafter` now fails by design (the engine is the only builder for The Long After); retire the proof or point it at a fixed snapshot.
 - [ ] `nf-catalogue-sweep.py --dry` reports drawer markup changes in children, feminine, festival, fractal, fracture, repair and wook (already so at HEAD before this pass; not touched).
 
@@ -544,3 +544,14 @@ Record: each content/<slug>-v2/DESIGN-PASS.md and docs/DESIGN-STAGE-AUDIT-2026-1
 
 ## Remakes held for the design protocol (14 Dec 2026)
 - [ ] At Will, The Silence, The Slow Take, The Loop, The Repair: Gate 1, Gate 2 (needs a browser session), Gate 3 of the Visual-First protocol, then the owner picks by picture. No deploy before.
+
+## Release safeguards (14 Dec 2026): how a deploy is kept to the right, final version
+Full checklist of every recommended fix and its state: `docs/RELEASE-CHECK.md`.
+- [x] `scripts/release-check.py <slug>`: every fix from the 13-14 Dec audits and passes is a row, checked in the built pages of the folder that deploys. Blocks `_undeployed` paths and uncommitted builds. Step 4 of the deploy-site skill; never deploy on FAIL. A new fix adds its row in the same commit.
+- [x] `scripts/stage-release.sh <slug>`: the deploy uploads an exact copy of the committed files (homepage: index.html plus `_redirects`), with notes (`*.md`, `qa.js`) left out. Old v4 folders held AUDIT.md, BOOK-MAP.md and qa.js, which a plain copy would have served.
+- [x] `scripts/book/promote.sh <slug>`: moves a finished v5 remake into `library/<slug>`. Tested 14 Dec on a throwaway copy: Loop promoted, release check PASS, homepage rebuild then lists the v5 chapters.
+- [x] `scripts/live-status.py` no longer overwrites STATUS.md with "all DOWN" when the session cannot reach the web, and `--only` keeps the other sites' rows.
+- [x] Decoder rebuilt: the 3 wrong "also called" names are gone from the built site. Slow Take and Silence: "911 office" and "911 calls" are no longer tap-to-call links (engine fix in `shell.py`).
+- [ ] The four remakes: run `promote.sh` after each redesign is picked. Until then the release check fails them by design: `library/<slug>` is still v4.
+- [ ] Deploy from a session whose network allows noblefathercreations.com, so the live checks can run.
+- [ ] Still open (from docs/RELEASE-CHECK.md): remake FAQ page, book-wide Sources page, For professionals page (At Will, Silence, Loop); full pipeline and browser gates on the remakes; share cards (Slow Take says 75); Fracture 988 beside the Instagram passage; three unsourced claims (Fractal bliss point, Playground x2); At Will rail tap-target overlap; drawer-close glyph missing in the remake fonts.

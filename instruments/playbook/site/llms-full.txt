@@ -524,7 +524,6 @@ Signs it is probably something else:
 ## Interruption Patterns
 
 URL: https://noblefathercreations.com/playbook/interruption-patterns
-Also called: manterrupting
 
 In meetings or at the table, the same person keeps getting talked over, so their ideas land in pieces or not at all.
 
@@ -2663,7 +2662,7 @@ Signs it is probably something else:
 ## "Managed Out" Through Exhaustion
 
 URL: https://noblefathercreations.com/playbook/managed-out-through-exhaustion
-Also called: Discard by Degradation, Self-Exile Completion, constructive dismissal, quiet firing
+Also called: Discard by Degradation, Self-Exile Completion, quiet firing
 
 Your work, your say and your place at the table slip away bit by bit, until quitting starts to feel like your only choice.
 
@@ -3080,7 +3079,7 @@ Sources:
 ## Metric Masking
 
 URL: https://noblefathercreations.com/playbook/metric-masking
-Also called: Aggregate Reporting Substitution, Decontextualized Measurement, Visual Simplification, vanity metrics
+Also called: Aggregate Reporting Substitution, Decontextualized Measurement, Visual Simplification
 
 Metric Masking lets summary figures speak in place of the people they summarize. An average, a percentage, a green light on a dashboard or a satisfaction score is offered as the answer to a question about one person or one group.
 
