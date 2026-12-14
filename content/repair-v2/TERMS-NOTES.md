@@ -16,3 +16,10 @@ Writers append each named idea, its originator and year, with the source. These 
 - **"Mistakes were made" / self-justification** (phrase used as a book title, not coined by them): Carol Tavris and Elliot Aronson, 2007. https://news.ucsc.edu/2007/05/new-book-mistakes-were-made-but-not-by-me-explains-how-self-deception-dooms-marriages-starts-wars-and-promotes-a-culture-of-unaccountability/ (the-honesty-floor)
 - **Agentive language and blame** (finding, not a coined term): Caitlin Fausey and Lera Boroditsky, 2010. https://escholarship.org/content/qt1582p8r0/qt1582p8r0.pdf (the-honesty-floor)
 - **Hoovering** and **future faking**: popular terms with no single documented originator, per the Decoder's pages /playbook/hoovering-relief-bait and /playbook/future-faking (what-changes-and-what-doesnt)
+
+### 02-ii-a
+- **Coercive control** (definition home here): Evan Stark, *Coercive Control*, 2007; his own short definition quoted from 2015 Vermont testimony. https://legislature.vermont.gov/Documents/2016/WorkGroups/House%20Judiciary/Bills/H.103/Witness%20Testimony/H.103~Evan%20Stark~Testimony-Coercive%20Control~2-25-2015.pdf (coercive-control-from-the-inside)
+- **Power and Control Wheel** (the Duluth wheel): Domestic Abuse Intervention Project, Duluth, Minnesota; Ellen Pence, Coral McDonnell and Michael Paymar; 1982 per DAIP's development paper, 1984 per its FAQ. https://www.theduluthmodel.org/wp-content/uploads/2017/03/The-Development-of-the-Power-and-Control.pdf (coercive-control-from-the-inside)
+- **Four Horsemen of the Apocalypse** (criticism, contempt, defensiveness, stonewalling): John Gottman, 1994, as credited in Gottman and Levenson (1999). https://bpl.studentorg.berkeley.edu/docs/60-Dysfunctional%20marital%20conflict99.pdf (contempt-insults-and-the-silent-treatment)
+- **Danger Assessment**: Jacquelyn C. Campbell (2003 version cited; year of the first version not checked). https://www.dangerassessment.org/ (jealousy-and-checking)
+- **Walking on eggshells**: everyday phrase, no coiner; linked to the Decoder route. (contempt-insults-and-the-silent-treatment)
