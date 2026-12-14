@@ -1452,8 +1452,14 @@
    "title": "Stopping is not repair",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "I stopped hitting her is that enough",
+    "when to apologize after being abusive",
+    "is stopping abuse enough"
+   ],
+   "decoder": [
+    "apologies-without-repair"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1467,7 +1473,11 @@
    "title": "What change actually takes",
    "minutes": 7,
    "keyword": "can abusers change",
-   "keywords2": [],
+   "keywords2": [
+    "how long does it take for an abuser to change",
+    "do abusers ever really change",
+    "stages of change abuser"
+   ],
    "decoder": [
     "accountability-reset"
    ],
@@ -1484,8 +1494,14 @@
    "title": "Removing the conditions",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to stop abusive behavior",
+    "how to stop fighting with my partner at night",
+    "anger triggers in relationships"
+   ],
+   "decoder": [
+    "behavior-control"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1499,8 +1515,14 @@
    "title": "The moment before",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to stop yelling when angry",
+    "early warning signs of anger",
+    "emotional flooding during arguments"
+   ],
+   "decoder": [
+    "rage-as-regulation"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",

@@ -85,3 +85,10 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Caring Dads** (program, not a coined term): Katreena Scott, University of Toronto; manual 2006 per CEBC. https://www.cebc4cw.org/program/caring-dads-helping-fathers-value-their-children (what-your-children-need-from-you-now)
 - **Parentification**: named via the Decoder page only; originator not checked, so not credited in the chapter. (the-children-who-watched)
 - Decoder page names only, linked, no originator checked: Children as leverage, Triangulation, Interrogation, Smear campaigns, Role reversal traps, Legal abuse; route: The weaponized child.
+
+### 08-viii-a
+- **Stages of change / transtheoretical model** (contemplation, action, maintenance): James O. Prochaska and Carlo C. DiClemente, 1983 (already logged under 01-i-a; credited again at first use here). https://pubmed.ncbi.nlm.nih.gov/6863699/ ; stage lengths from Prochaska and Velicer, 1997. (what-change-actually-takes)
+- **Flooding** (emotional flooding in couple conflict): John M. Gottman, 1993 paper, Journal of Family Psychology 7(1):57-75; the chapter says Gottman "described" it in 1993, since first use was not confirmed. https://doi.org/10.1037/0893-3200.7.1.57 (the-moment-before)
+- **Space for action**: used as one of Project Mirabal's indicators (Kelly and Westmarland, 2015); originator not confirmed, so the chapter attributes the phrase to the study only. https://safeguardingchildren.salford.gov.uk/media/1312/westmarland-project-mirabal.pdf (what-change-actually-takes)
+- **Situational strategies for self-control** (a review's framing, not a coined term here): Duckworth, Gendler and Gross, 2016. https://pmc.ncbi.nlm.nih.gov/articles/PMC4736542/ (removing-the-conditions)
+- Decoder page names only, linked, no originator checked: Apologies without repair, Accountability reset, Behavior control, Rage as regulation.
