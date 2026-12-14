@@ -1,0 +1,719 @@
+{
+ "parts": [
+  {
+   "id": "i",
+   "title": "Before you decide what you are",
+   "blurb": "The frame and the floor. Two exits will present themselves early — monster, and fine — and both of them end the work while feeling like doing it.",
+   "chapters": [
+    "you-looked-it-up",
+    "this-book-will-not-call-you-a-monster",
+    "the-two-performances",
+    "the-honesty-floor",
+    "who-this-is-not-for",
+    "what-changes-and-what-doesnt"
+   ]
+  },
+  {
+   "id": "ii",
+   "title": "What you actually did",
+   "blurb": "Evidence before explanation. This is the movement most readers try to skip, and skipping it makes everything after it decorative.",
+   "chapters": [
+    "the-inventory",
+    "the-ones-you-knew-about-at-the-time",
+    "the-ones-you-didnt",
+    "the-pattern-youd-name-instantly-in-someone-else",
+    "your-own-file",
+    "who-has-stopped-raising-things-with-you",
+    "what-your-apologies-have-actually-been-for",
+    "the-cost-you-can-name-and-the-cost-you-cant"
+   ]
+  },
+  {
+   "id": "iii",
+   "title": "Why — causes, not excuses",
+   "blurb": "A cause tells you what to change. An excuse tells you not to. Same sentence, different function — and the test is what it produces next.",
+   "chapters": [
+    "the-difference-and-why-its-practical",
+    "what-you-were-taught",
+    "fear",
+    "what-you-were-getting",
+    "power-you-didnt-notice-holding",
+    "the-story-you-told-yourself-while-doing-it",
+    "substance-exhaustion-and-the-thing-you-were-avoiding",
+    "whether-you-have-a-condition"
+   ]
+  },
+  {
+   "id": "iv",
+   "title": "The people you did it to",
+   "blurb": "Twenty-two chapters of attention on yourself. This movement moves it, and does not move it back.",
+   "chapters": [
+    "what-it-was-like-on-the-other-side",
+    "why-they-stayed",
+    "what-you-took-that-isnt-obvious",
+    "the-children-who-watched",
+    "the-people-you-isolated-them-from",
+    "what-they-owe-you",
+    "what-contact-costs-them"
+   ]
+  },
+  {
+   "id": "v",
+   "title": "Stopping",
+   "blurb": "The actual intervention. Everything before this was preparation and everything after it is consequence.",
+   "chapters": [
+    "stopping-is-not-repair",
+    "removing-the-conditions",
+    "the-moment-before",
+    "what-to-do-with-the-urge",
+    "when-you-slip",
+    "who-has-to-know",
+    "finding-real-help",
+    "if-you-are-dangerous"
+   ]
+  },
+  {
+   "id": "vi",
+   "title": "Amends, properly",
+   "blurb": "Only reachable after V, and mostly about restraint. In a meaningful number of cases the correct amends is absence.",
+   "chapters": [
+    "what-an-apology-is-for",
+    "when-amends-would-harm-them",
+    "the-letter-you-dont-send",
+    "living-amends",
+    "if-they-never-forgive-you",
+    "if-they-do"
+   ]
+  },
+  {
+   "id": "vii",
+   "title": "The rest of your life",
+   "blurb": "Closing without redemption and without despair, because both of those are places to stop.",
+   "chapters": [
+    "being-wrong-in-public",
+    "new-relationships-honestly",
+    "not-becoming-your-worst-month",
+    "the-people-who-use-this-book-as-a-shield",
+    "what-you-can-still-be"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "slug": "you-looked-it-up",
+   "part": "i",
+   "n": 1,
+   "title": "You looked it up",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "this-book-will-not-call-you-a-monster",
+   "part": "i",
+   "n": 2,
+   "title": "This book will not call you a monster",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-two-performances",
+   "part": "i",
+   "n": 3,
+   "title": "The two performances",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-honesty-floor",
+   "part": "i",
+   "n": 4,
+   "title": "The honesty floor",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "agent-erasure",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "who-this-is-not-for",
+   "part": "i",
+   "n": 5,
+   "title": "Who this is not for",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "hoovering-relief-bait",
+    "legal-abuse",
+    "intimidation",
+    "behavior-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-changes-and-what-doesnt",
+   "part": "i",
+   "n": 6,
+   "title": "What changes and what doesn’t",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-inventory",
+   "part": "ii",
+   "n": 7,
+   "title": "The inventory",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-ones-you-knew-about-at-the-time",
+   "part": "ii",
+   "n": 8,
+   "title": "The ones you knew about at the time",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-ones-you-didnt",
+   "part": "ii",
+   "n": 9,
+   "title": "The ones you didn’t",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-pattern-youd-name-instantly-in-someone-else",
+   "part": "ii",
+   "n": 10,
+   "title": "The pattern you’d name instantly in someone else",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "your-own-file",
+   "part": "ii",
+   "n": 11,
+   "title": "Your own file",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "who-has-stopped-raising-things-with-you",
+   "part": "ii",
+   "n": 12,
+   "title": "Who has stopped raising things with you",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "interrogation",
+    "accountability-reset",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-your-apologies-have-actually-been-for",
+   "part": "ii",
+   "n": 13,
+   "title": "What your apologies have actually been for",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-cost-you-can-name-and-the-cost-you-cant",
+   "part": "ii",
+   "n": 14,
+   "title": "The cost you can name, and the cost you can’t",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-difference-and-why-its-practical",
+   "part": "iii",
+   "n": 15,
+   "title": "The difference, and why it’s practical",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-you-were-taught",
+   "part": "iii",
+   "n": 16,
+   "title": "What you were taught",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "fear",
+   "part": "iii",
+   "n": 17,
+   "title": "Fear",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-you-were-getting",
+   "part": "iii",
+   "n": 18,
+   "title": "What you were getting",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "power-you-didnt-notice-holding",
+   "part": "iii",
+   "n": 19,
+   "title": "Power you didn’t notice holding",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation",
+    "administrative-escalation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-story-you-told-yourself-while-doing-it",
+   "part": "iii",
+   "n": 20,
+   "title": "The story you told yourself while doing it",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "substance-exhaustion-and-the-thing-you-were-avoiding",
+   "part": "iii",
+   "n": 21,
+   "title": "Substance, exhaustion, and the thing you were avoiding",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "sleep-deprivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "whether-you-have-a-condition",
+   "part": "iii",
+   "n": 22,
+   "title": "Whether you have a condition",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-it-was-like-on-the-other-side",
+   "part": "iv",
+   "n": 23,
+   "title": "What it was like on the other side",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "why-they-stayed",
+   "part": "iv",
+   "n": 24,
+   "title": "Why they stayed",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "legal-abuse",
+    "non-apology-apologies",
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-you-took-that-isnt-obvious",
+   "part": "iv",
+   "n": 25,
+   "title": "What you took that isn’t obvious",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "gaslighting",
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-children-who-watched",
+   "part": "iv",
+   "n": 26,
+   "title": "The children who watched",
+   "minutes": 9,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-people-you-isolated-them-from",
+   "part": "iv",
+   "n": 27,
+   "title": "The people you isolated them from",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "isolation",
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-they-owe-you",
+   "part": "iv",
+   "n": 28,
+   "title": "What they owe you",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-contact-costs-them",
+   "part": "iv",
+   "n": 29,
+   "title": "What contact costs them",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies",
+    "legal-abuse",
+    "sleep-deprivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "stopping-is-not-repair",
+   "part": "v",
+   "n": 30,
+   "title": "Stopping is not repair",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "removing-the-conditions",
+   "part": "v",
+   "n": 31,
+   "title": "Removing the conditions",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "sleep-deprivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-moment-before",
+   "part": "v",
+   "n": 32,
+   "title": "The moment before",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-to-do-with-the-urge",
+   "part": "v",
+   "n": 33,
+   "title": "What to do with the urge",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-you-slip",
+   "part": "v",
+   "n": 34,
+   "title": "When you slip",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies",
+    "hoovering-relief-bait",
+    "sleep-deprivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "who-has-to-know",
+   "part": "v",
+   "n": 35,
+   "title": "Who has to know",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "accountability-reset"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "finding-real-help",
+   "part": "v",
+   "n": 36,
+   "title": "Finding real help",
+   "minutes": 10,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse",
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "if-you-are-dangerous",
+   "part": "v",
+   "n": 37,
+   "title": "If you are dangerous",
+   "minutes": 6,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "hoovering-relief-bait",
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-an-apology-is-for",
+   "part": "vi",
+   "n": 38,
+   "title": "What an apology is for",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-amends-would-harm-them",
+   "part": "vi",
+   "n": 39,
+   "title": "When amends would harm them",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-letter-you-dont-send",
+   "part": "vi",
+   "n": 40,
+   "title": "The letter you don’t send",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "living-amends",
+   "part": "vi",
+   "n": 41,
+   "title": "Living amends",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "accountability-reset"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "if-they-never-forgive-you",
+   "part": "vi",
+   "n": 42,
+   "title": "If they never forgive you",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "if-they-do",
+   "part": "vi",
+   "n": 43,
+   "title": "If they do",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "being-wrong-in-public",
+   "part": "vii",
+   "n": 44,
+   "title": "Being wrong in public",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "new-relationships-honestly",
+   "part": "vii",
+   "n": 45,
+   "title": "New relationships, honestly",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "not-becoming-your-worst-month",
+   "part": "vii",
+   "n": 46,
+   "title": "Not becoming your worst month",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [
+    "hoovering-relief-bait",
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-people-who-use-this-book-as-a-shield",
+   "part": "vii",
+   "n": 47,
+   "title": "The people who use this book as a shield",
+   "minutes": 8,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "what-you-can-still-be",
+   "part": "vii",
+   "n": 48,
+   "title": "What you can still be",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [],
+   "decoder": [],
+   "heavy": false
+  }
+ ]
+}

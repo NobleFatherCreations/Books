@@ -20,7 +20,7 @@ import glob, json, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
-REMAKES = ("atwill", "silence", "slowtake", "loop")
+REMAKES = ("atwill", "silence", "slowtake", "loop", "repair")   # repair: remade on book flow v4 from 14 Dec; held, like the others
 CUT_DESC = r're:<meta name="description" content="[^"]*…"'
 
 # Rows every book shares. A book can opt out of one by listing it in SKIP.
@@ -37,17 +37,7 @@ BOOK_COMMON = COMMON + [
 ]
 
 ROWS = {
-    "repair": [
-        ("*.html", "988 (call or text)", "has", "Fix pass A: Help lede names 911 and 988"),
-        ("index.html", "This chapter is not a guide to reaching them", "has", "Fix pass A: ch 38"),
-        ("*.html", "It is delivered and it is over", "none", "Fix pass A: ch 38"),
-        ("index.html", "BY-NC-ND", "has", "Fix pass A: licence in footer"),
-        ("*.html", "Two other books of mine sit beside this one", "has", "Fix pass B: related books"),
-        ("*.html", "Leave", "every", "Fix pass C item 1: Leave on every page"),
-        ("index.html", "with help from AI", "has", "Fix pass C item 2"),
-        ("index.html", "Formal reviews have been submitted and are pending", "has", "Fix pass C item 3"),
-        ("*.html", "88788", "has", "Fix pass C item 6: help line"),
-    ],
+    "repair": [],   # the v4.1 rows (pass A/B/C) retired 14 Dec: v4.1 will not ship; the v5 remake replaces it
     "fracture": [
         ("*.html", "the Suicide and Crisis Lifeline", "none", "Fix pass A"),
         ("*.html", "All 13 episodes", "none", "Fix pass A: 12 episodes"),

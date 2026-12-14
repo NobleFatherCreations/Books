@@ -12,7 +12,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 slug="${1:-}"
-case "$slug" in atwill|silence|slowtake|loop) ;; *) echo "usage: promote.sh <atwill|silence|slowtake|loop>"; exit 2;; esac
+case "$slug" in atwill|silence|slowtake|loop|repair) ;; *) echo "usage: promote.sh <atwill|silence|slowtake|loop|repair>"; exit 2;; esac
 src="library/_undeployed/$slug-v5"; dst="library/$slug"; cfg="content/$slug-v2/book.json"
 
 if [ -d "$src" ]; then

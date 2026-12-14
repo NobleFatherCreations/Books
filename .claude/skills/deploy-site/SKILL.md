@@ -14,7 +14,7 @@ description: Deploy one Noble Father Creations site to Netlify safely, with ever
 0b. **Can this session deploy?** It must reach noblefathercreations.com (live checks) and have the Netlify tools.
    If `live-status.py` prints "every site unreachable from here", stop: the network blocks the site and every live check
    below would be blind. Builds that subset fonts need `pip install fonttools brotli`.
-0c. **The four remakes (atwill, silence, slowtake, loop):** the deploy folder `library/<slug>` holds the OLD v4 until
+0c. **The remakes (atwill, silence, slowtake, loop, repair):** the deploy folder `library/<slug>` holds the OLD v4 until
    `bash scripts/book/promote.sh <slug>` has run (only after the book's design is picked and built). The release check
    below fails until then. After promoting, commit and rebuild the homepage (step 2 for `hub`) so llms.txt and the sitemap
    describe v5.

@@ -539,6 +539,12 @@ Record: each content/<slug>-v2/DESIGN-PASS.md and docs/DESIGN-STAGE-AUDIT-2026-1
 - [ ] AT DEPLOY (faith): the Sacred Divide generator does not carry the on-page "v6.1 — 2026-12-08" Updates entry; a full rebuild drops it from library/faith/index.html (14 Dec rebuild: index.html restored from HEAD). Put the v6.1 and v6.2 entries into the generator's Updates source before the deploy rebuild.
 - `markdown` (Python) installed 14 Dec, so the Sacred Divide PDFs can now be built at deploy.
 
+## The Repair held (14 Dec 2026)
+- [ ] The Repair (v4.1, 48 chapters) is the one sibling of the four remakes (Silence, At Will, Slow Take, Loop) that was never remade on book flow v4; BOOK-FLOW-V4 §6 deferred it to a normal release round and nobody raised it again. Owner flagged it 14 Dec. Hold its deploy until he decides: remake it on book flow v4 (keep its stance; do not soften chapters 2, 5 and 47) or ship the fixed v4.2 and remake later.
+
+## Remakes held for the design protocol (14 Dec 2026)
+- [ ] At Will, The Silence, The Slow Take, The Loop, The Repair: Gate 1, Gate 2 (needs a browser session), Gate 3 of the Visual-First protocol, then the owner picks by picture. No deploy before.
+
 ## Release safeguards (14 Dec 2026): how a deploy is kept to the right, final version
 Full checklist of every recommended fix and its state: `docs/RELEASE-CHECK.md`.
 - [x] `scripts/release-check.py <slug>`: every fix from the 13-14 Dec audits and passes is a row, checked in the built pages of the folder that deploys. Blocks `_undeployed` paths and uncommitted builds. Step 4 of the deploy-site skill; never deploy on FAIL. A new fix adds its row in the same commit.
