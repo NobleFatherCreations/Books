@@ -3,6 +3,25 @@
 **Readable per-book version, in priority order: `docs/FINAL-FIX-PLAN.md`.** The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
 branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live page was byte-checked.
 
+## Post-deploy check (14 Dec, after the owner's deploy round) — current state, read this first
+Method: `live-status.py` (every page, live vs repo bytes), `release-check.py --all`, live-page searches, sites.json, share images.
+**Live and matching the repo (17 sites, all recorded in sites.json 14 Dec):** Long After v6.1, Weighing v5.7, Decoder v23,
+Feminine v6.1, Playground v6.1, Festie Codex v15.1, Fracture v6.1, Sacred Divide v6.1, Festie Bible v11.1, Fractal v4.1,
+Root v3, NFC guide, At Will v5, Silence v5, Slow Take v5, Loop v5 (remakes: content only, design pass still to come), Casting.
+Homepage matches (only difference: Netlify rewrites the feedback form tag). Fractal differences are unpublished build files only.
+**Not deployed (still old on live):** The Repair (remake in progress; live says 310, description repeats title),
+Listening Room, Shop, Press (all say 349/25, Shop and Press have no description). `/fractal/entertainment` still down.
+**Still open after the round:**
+- [ ] No Leave button: **Playground Protectors (children's book)**, Festie Codex, Festie Bible, Fracture, Fractal, Root, NFC guide. [YOU] say which get one (only Feminine and Repair were approved).
+- [ ] Share images wrong: Weighing says 38 chapters (has 68), Fractal says 26 sectors (has 30), Slow Take says 75 (has 76).
+- [ ] Unsourced claims still live: Fractal "bliss point" (3 pages), Playground "three to five seconds" (2), "same brain regions as physical pain" (5).
+- [ ] Fracture: no 988 next to the Instagram suicidal-ideation passage.
+- [ ] Festie Codex: "concern troll" uncredited (4 pages).
+- [ ] Remakes (At Will, Silence, Slow Take, Loop) lack BOOK-FLOW-V4 §4 items: FAQ page with FAQPage schema (0 of 4), book-wide Sources page (0 of 4), For professionals page (only Slow Take); browser/axe pipeline never run (At Will: 4 tap-target failures); design protocol (Gate 1) not done; font glyphs (✕, →) missing; Loop share markup hidden by CSS only.
+- [ ] Silence: dahmw.org and Kjærvik/Bushman sources still blocked; At Will sheets lack the work-device sentence.
+- [ ] [YOU] owner items from docs/RELEASE-CHECK.md: Long After title and licence (ND vs SA), Loop ad-tech line date, Slow Take Hourglass hours, Fractal Spiritual Lens tables, "Keep reading" list, decisions list.
+- [ ] Repair fails release-check (no "How do I cite" yet; v5 not finished) — expected mid-remake.
+
 ## Why the data kept going stale (what was found on 8 Dec)
 1. **Work was stranded on side branches.** Every session gets its own branch. 10 of 18 branches held work that never came
    back. The worst: the Decoder's credit work (v21/v22) was deployed live on 6 Dec from a branch nobody else could see.

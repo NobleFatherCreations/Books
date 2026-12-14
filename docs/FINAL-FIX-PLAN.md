@@ -12,6 +12,8 @@ A book never ships with only part of its fixes. "Ready for professional review" 
 Legend: **[YOU]** only the owner can do or decide · [FG] Field Guide safety item · [LIVE] wrong on the live site now ·
 ✅ already done
 
+> **14 Dec:** most of this plan has now shipped. The current state and what is still open are in `docs/OPEN-ITEMS.md` → "Post-deploy check (14 Dec)".
+
 ---
 
 ## Part 0. Do these first (once)
