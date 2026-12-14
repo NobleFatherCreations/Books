@@ -30,3 +30,4 @@ in the same commit as the fix. (Per-design detail stays in that design's `REGRES
 | 20 | Android grey-blue tap flash | `-webkit-tap-highlight-color` never set | Canary on prose links; transparent where press feedback exists | web-design-guidelines pass |
 | 21 | Reduced motion also killed colour and press feedback | Blanket `*{transition-duration:0s}` | Keep colour/background/border/opacity transitions; drop movement only | improve-animations pass |
 | 22 | "On this page" list snapped open | No transition on the `details` body | Reuse `aw-in` .18s; off under reduced motion | find-animation-opportunities pass |
+| 23 | Dark highlighter behind bold lead-ins read as a strike-through at a glance | Band at 46% height across the x-height, olive at .34 alpha on navy | Dark only: 26% band at the baseline, .42 alpha | Gate contact sheet, safety page phone-dark (thumbnail read) |

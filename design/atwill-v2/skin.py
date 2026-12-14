@@ -372,7 +372,7 @@ article:not(.aw-plain)>.blk-summary+p::first-letter{float:left;font:900 3.7em/.7
 /* bold lead-ins: a highlighter pass */
 article li>strong:first-child,article p>strong:first-child:not(.dv-l){background:linear-gradient(100deg,transparent 0 .2em,var(--hl) .3em calc(100% - .3em),transparent calc(100% - .15em)) 0 72%/100% 46% no-repeat;
 -webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .15em;margin:0 -.15em}
-:root{--hl:rgba(242,223,114,.75)}@media (prefers-color-scheme:dark){:root{--hl:rgba(227,207,99,.34)}}
+:root{--hl:rgba(242,223,114,.75)}@media (prefers-color-scheme:dark){:root{--hl:rgba(227,207,99,.42)}article li>strong:first-child,article p>strong:first-child:not(.dv-l){background-position:0 96%;background-size:100% 26%}}
 /* messages to send: a folded corner */
 article blockquote{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);box-shadow:none;border-left:5px solid var(--acc);position:relative}
 article blockquote::before{content:"";position:absolute;right:0;top:0;width:22px;height:22px;background:linear-gradient(225deg,transparent 50%,var(--carbon-line) 50%)}
