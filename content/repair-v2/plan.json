@@ -744,8 +744,16 @@
    "title": "Who has stopped raising things with you",
    "minutes": 8,
    "keyword": "my wife doesn't talk to me anymore",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "my partner stopped talking to me",
+    "why did my wife stop talking to me",
+    "partner afraid to bring things up",
+    "chilling effect relationship"
+   ],
+   "decoder": [
+    "silence-installation",
+    "punishment-of-boundaries"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -759,7 +767,11 @@
    "title": "What your apologies have actually been for",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "keep apologizing but nothing changes",
+    "why do i keep apologizing and doing it again",
+    "apologizing but not changing behavior"
+   ],
    "decoder": [
     "non-apology-apologies",
     "apologies-without-repair"
@@ -777,13 +789,19 @@
    "title": "The sentences you use",
    "minutes": 7,
    "keyword": "abusers' excuses",
-   "keywords2": [],
+   "keywords2": [
+    "am i making excuses",
+    "am i minimizing",
+    "what is darvo",
+    "excuses abusers make"
+   ],
    "decoder": [
     "minimization",
     "blame-shifting",
     "darvo",
     "whataboutism",
-    "gaslighting"
+    "gaslighting",
+    "weaponized-therapy-speak"
    ],
    "heavy": false,
    "new": true,
@@ -798,8 +816,14 @@
    "title": "The cost you can name, and the cost you can’t",
    "minutes": 9,
    "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "effects of emotional abuse on a partner",
+    "how emotional abuse affects someone long term",
+    "cost of domestic violence"
+   ],
+   "decoder": [
+    "perspecticide"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
