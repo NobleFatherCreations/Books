@@ -11,7 +11,7 @@ Deploy order is the owner's (round 1), with one change suggested: The Fractal be
 | 1 | The Long After | READY AFTER browser checks (Hourglass 24/7 phone line confirmed 14 Dec) | v6 → **v6.2** |
 | 2 | The Weighing | READY AFTER a new share image (says 38 chapters, book has 68) and the browser gates | v5.6 → **v5.8** |
 | 3 | Pattern Decoder | READY AFTER The Fractal is live (or deploy without the new backlinks); also-called names checked 14 Dec, 3 wrong ones removed | v22 → **v24** |
-| 4 | The Repair | READY AFTER browser checks | v4 → **v4.2** |
+| 4 | The Repair | HELD (14 Dec): still the first-generation v4 book; the four sibling books were remade on book flow v4 and this one never was (BOOK-FLOW-V4 §6 deferred it). Owner deciding whether to remake it first | v4 → **v4.2** |
 | 5 | The Sovereign Divine Feminine | READY AFTER browser checks | v6 → **v6.2** |
 | 6 | Playground Protectors | READY AFTER browser checks (Next mission button fixed 14 Dec) | v6 → **v6.2** |
 | 7 | The Festie Codex | READY AFTER browser checks (Bunk Police link now bunkpolice.com, 14 Dec) | v15 → **v15.2** |

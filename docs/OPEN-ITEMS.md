@@ -538,3 +538,6 @@ Record: each content/<slug>-v2/DESIGN-PASS.md and docs/DESIGN-STAGE-AUDIT-2026-1
 - Applied: the Fracture, Sacred Divide and Festie Bible rewrites; Fractal unconfirmed figures kept with "by some estimates"; Fractal safety notes (Child Welfare, Dating) added as `note` in the sector data, shown by `renderSector` and `scripts/seo/build_fractal.py`; Intermittent Reinforcement stays under Confuse.
 - [ ] AT DEPLOY (faith): the Sacred Divide generator does not carry the on-page "v6.1 — 2026-12-08" Updates entry; a full rebuild drops it from library/faith/index.html (14 Dec rebuild: index.html restored from HEAD). Put the v6.1 and v6.2 entries into the generator's Updates source before the deploy rebuild.
 - `markdown` (Python) installed 14 Dec, so the Sacred Divide PDFs can now be built at deploy.
+
+## The Repair held (14 Dec 2026)
+- [ ] The Repair (v4.1, 48 chapters) is the one sibling of the four remakes (Silence, At Will, Slow Take, Loop) that was never remade on book flow v4; BOOK-FLOW-V4 §6 deferred it to a normal release round and nobody raised it again. Owner flagged it 14 Dec. Hold its deploy until he decides: remake it on book flow v4 (keep its stance; do not soften chapters 2, 5 and 47) or ship the fixed v4.2 and remake later.
