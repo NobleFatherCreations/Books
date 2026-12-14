@@ -542,7 +542,7 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:%(bg)s;c
 background:radial-gradient(120%% 90%% at 85%% 0%%,%(glow)s 0%%,transparent 60%%),%(bg)s;border-bottom:12px solid %(acc)s}
 .k{font:600 24px/1.2 %(disp)s;letter-spacing:.14em;text-transform:uppercase;color:%(acc)s}
 h1{font:600 %(size)spx/1.02 %(disp)s;margin:0;letter-spacing:-.01em;max-width:540px;position:relative}
-p{font:400 34px/1.3 %(body)s;margin:32px 0 0;color:%(fg2)s;max-width:500px;position:relative}
+p{font:400 34px/1.3 %(body)s;margin:32px 0 0;color:%(fg2)s;max-width:430px;position:relative;text-wrap:balance}
 .fig{position:absolute;inset:0;width:1200px;height:630px;object-fit:cover}
 .veil{position:absolute;inset:0;background:linear-gradient(0deg,%(veil1)s 0%%,%(veil2)s 16%%,transparent 34%%),linear-gradient(90deg,%(veil1)s 0%%,%(veil1)s 40%%,%(veil2)s 52%%,transparent 64%%)}
 .k,.f,h1,p{position:relative;z-index:1}
@@ -550,6 +550,11 @@ p{font:400 34px/1.3 %(body)s;margin:32px 0 0;color:%(fg2)s;max-width:500px;posit
 .f{flex-direction:column;align-items:flex-start;gap:8px}.f span{display:flex}
 </style></head><body><div class="c">%(logo)s<div class="veil"></div><div class="k">%(kicker)s</div><div><h1>%(title)s</h1><p>%(sub)s</p></div>
 <div class="f"><span><span>Shae Stovell &middot; Noble Father Creations</span></span><b>noblefathercreations.com/%(slug)s</b></div></div></body></html>"""
+
+
+LA_CARD = {"fonts": ["bookdisplay", "bookserif"],
+           "theme": {"bg": "#1b1430", "fg": "#F4EEE6", "fg2": "#CBBFB6", "panel": "#241a3a", "glow": "#3a2346", "acc": "#e0957a",
+                     "disp": "'bookdisplay',Georgia,serif", "body": "'bookserif',Georgia,serif"}}
 
 
 def _rgba(hexcol, a):
@@ -560,8 +565,11 @@ def make_og(book, out_dir, kicker, sub):
     """1200x630 share card in the book's own colours and display face (rendered by Playwright)."""
     import subprocess, tempfile
     out_dir = Path(out_dir)
+    # Owner, 14 Dec 2026: every share card looks like The Long After's (its Dusk colours and two faces, the
+    # Noble Father figure on the right). Only the words change per book; a builder's own theme is ignored.
+    book = dict(book, fonts=LA_CARD["fonts"], theme=LA_CARD["theme"])
     fonts = []
-    for f in sorted((out_dir / "f").glob("*.woff2")):
+    for f in sorted((ROOT / "library/longafter/f").glob("*.woff2")):
         fam = book["fonts"][0] if f.name.startswith(slugify(book["fonts"][0])) else (book["fonts"][1] if len(book["fonts"]) > 1 and f.name.startswith(slugify(book["fonts"][1])) else None)
         if fam:
             w = "1 999" if "1-999" in f.name else re.search(r"-(\d+)-", f.name).group(1) if re.search(r"-(\d+)-", f.name) else "400"
@@ -572,7 +580,7 @@ def make_og(book, out_dir, kicker, sub):
     size = 120 if len(title) <= 14 else 96 if len(title) <= 22 else 80
     page = OG_HTML % dict(fonts="\n".join(fonts), bg=th["bg"], fg=th["fg"], fg2=th["fg2"], acc=th["acc"],
                           glow=th.get("glow", th["panel"]), disp=th["disp"], body=th["body"], size=size,
-                          kicker=esc(kicker), title=esc(title), sub=esc(sub), slug=book["slug"],
+                          kicker=esc(kicker), title=esc(title), sub=esc(sub), slug=book.get("path", book["slug"]),
                           logo='<img class="fig" src="%s" alt="">' % (ROOT / "design/brand/card-bg-1200x630.jpg").as_uri(),
                           veil1=_rgba(th["bg"], .9), veil2=_rgba(th["bg"], .62))
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as t:
