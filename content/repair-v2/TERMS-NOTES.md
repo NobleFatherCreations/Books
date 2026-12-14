@@ -73,3 +73,7 @@ Writers append each named idea, its originator and year, with the source. These 
 - **Gender symmetry** (debate term, not coined here): Murray A. Straus, 2010, for the symmetry side; R. P. Dobash, R. E. Dobash, M. Wilson and M. Daly, "the myth of sexual symmetry", 1992, against. https://connect.springerpub.com/content/sgrpa/1/3/332 ; https://ojp.gov/ncjrs/virtual-library/abstracts/myth-sexual-symmetry-marital-violence (when-your-partner-is-also-hurting-you)
 - Findings, not coined terms: forgiveness and continued partner aggression (James K. McNulty, 2011) (what-they-owe-you); bidirectional partner violence across samples (Langhinrichsen-Rohling, Misra, Selwyn and Rohling, 2012) (when-your-partner-is-also-hurting-you).
 - Decoder page names only, linked, no originator checked: Forced forgiveness, Hoovering, Flying monkeys and proxy recruitment, False equivalence, Competitive victimhood.
+
+### 06-vi
+- No coined terms introduced. Legal terms used with their sources, not as coinages: ex parte (18 U.S.C. 2265(b)), credible threat (18 U.S.C. 922(g)(8); United States v. Rahimi, 2024), misdemeanor crime of domestic violence (18 U.S.C. 921(a)(33)).
+- Decoder page names only, linked, no originator checked: Hoovering, Love bombing, Emotional blackmail via self-harm threats, Blame shifting, Legal abuse, Guilt tripping, Intimidation; route: Exit prevention architecture.

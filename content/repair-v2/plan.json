@@ -1217,7 +1217,11 @@
    "title": "When they leave",
    "minutes": 7,
    "keyword": "she left me because I was abusive",
-   "keywords2": [],
+   "keywords2": [
+    "my wife left me because I was abusive",
+    "how to get my wife back after being abusive",
+    "she left me and I can't stop texting her"
+   ],
    "decoder": [
     "hoovering-relief-bait",
     "love-bombing",
@@ -1236,9 +1240,14 @@
    "title": "Protective orders and no-contact orders",
    "minutes": 7,
    "keyword": "served with a restraining order what do I do",
-   "keywords2": [],
+   "keywords2": [
+    "what happens if you violate a restraining order",
+    "can I text her back if I have a restraining order",
+    "temporary restraining order hearing"
+   ],
    "decoder": [
-    "legal-abuse"
+    "legal-abuse",
+    "blame-shifting"
    ],
    "heavy": true,
    "new": true,
@@ -1253,8 +1262,14 @@
    "title": "If you were arrested",
    "minutes": 7,
    "keyword": "arrested for domestic violence first time",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what happens after a domestic violence arrest",
+    "no contact order after domestic violence arrest",
+    "do I need a lawyer for a domestic violence misdemeanor"
+   ],
+   "decoder": [
+    "guilt-tripping"
+   ],
    "heavy": true,
    "new": true,
    "status": "new",
@@ -1268,8 +1283,14 @@
    "title": "Firearms and what the law requires",
    "minutes": 7,
    "keyword": "do I have to give up my guns restraining order",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "domestic violence misdemeanor gun ban",
+    "can you own a gun with a protective order",
+    "United States v. Rahimi"
+   ],
+   "decoder": [
+    "intimidation"
+   ],
    "heavy": true,
    "new": true,
    "status": "new",
@@ -1283,7 +1304,11 @@
    "title": "The legal picture",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "domestic violence laws by state",
+    "free lawyer for a restraining order hearing",
+    "how to find legal aid near me"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
