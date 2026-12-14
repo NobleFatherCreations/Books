@@ -1,0 +1,165 @@
+---
+tome: "pattern-decoder"
+roman_numeral: "I"
+chapter: 231
+title: "Mobbing"
+slug: "mobbing"
+source_html: "instruments/playbook/site/mobbing.html"
+word_count: 1127
+key_concepts: ["What is Mobbing?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
+media_cue: null
+---
+
+# Mobbing
+
+A group ganging up on one person
+
+Station 14 of 22 on the Turning people against you line.
+
+Code P 14Pattern
+
+## What is Mobbing?
+
+A group keeps picking on one person over weeks or months. Every attempt to raise it gets treated as more proof that the person is the problem.
+
+### It can sound like
+
+- Everyone has noticed it, not just me.
+
+- You’re being very sensitive. No one is out to get you.
+
+- We’ve had several people raise concerns about you. (with no names and no examples)
+
+Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+
+## A pattern, not a single move
+
+Mobbing is a combination of tactics used together. It is made of these tactics:
+
+OstracismA person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
+
+Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+
+Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+
+## Signs it might be this
+
+- The same small group appears across many different incidents over months.
+
+- Complaints about you are vague and secondhand, with no dates, examples or names.
+
+- When you raise one concern, it is answered with a new complaint.
+
+- Colleagues are friendly one-on-one but cold in groups, or say privately that they cannot be seen backing you.
+
+- Your work is checked or measured more closely than that of others in the same role.
+
+## Signs it is probably something else
+
+- Each complaint is specific, dated and describes something you recognize doing.
+
+- The people involved do not know one another or have no contact.
+
+- Feedback is offered to your face with a chance to respond and improve.
+
+- It was a few weeks around a crisis and has eased.
+
+- Others in the same role get similar scrutiny.
+
+- Concerns are put to you directly, with specifics and a chance to answer.
+
+- The people involved change over time and the tension fades.
+
+- A neutral party who reviewed the situation found separate causes for each incident.
+
+## Questions to ask yourself
+
+- Can I name specific incidents, with dates and who was involved each time?
+
+- Are the same people showing up across them, or different people each time?
+
+- When I raised a concern, did anything change, or did a new complaint appear?
+
+- Would a neutral colleague, shown my notes, see a pattern or separate disagreements?
+
+- Is any of the criticism accurate, and have I been given a fair chance to address it?
+
+## What it is
+
+Mobbing is a term from workplace research. It means a group repeatedly turns on one person.
+
+This can happen through gossip, exclusion, belittling remarks, withheld information, hostile jokes and unusual scrutiny. One cold shoulder or tense meeting is not mobbing.
+
+What marks it is duration and breadth. Several people take part over months, often without ever agreeing to.
+
+The person’s efforts to address it are often read as proof there was a problem. The cost can be a job, a role or standing in a community.
+
+## Why it matters
+
+Attempts to address it get absorbed as further evidence. So the ordinary responses open to someone under sustained group pressure often make things worse.
+
+Over months the person can lose work, references or standing. Their account is doubted because so many people seem to disagree.
+
+## How it shows up
+
+- Repeated hostile behavior from several people toward one person, across many separate occasions.
+
+- A mix of small acts, such as eye-rolls, being talked over, and rumors. Others are jokes at the person’s expense, being left off messages, and unusual scrutiny of their work.
+
+- Common in workplaces, schools, teams, congregations and volunteer groups, where people depend on one another.
+
+- Frequently escalates when the person objects, because the objection becomes the next thing to criticize.
+
+- Can include people who joined in only because others already had, and some who privately feel uneasy.
+
+## What you can do
+
+Pick what fits. You do not owe anyone a confrontation.
+
+### Words you could use
+
+> “Could we put each concern about me in writing, with an example and a date, and have someone neutral sit in on our next conversation? I can respond to specifics, but I can’t respond to a feeling that everyone shares.”
+
+### Ask about it gently
+
+Ask one colleague you trust to describe what they see: ‘Have you noticed a change in how people deal with me? I’d like an honest read.’
+
+### Set a clear limit
+
+Ask that concerns be given to you in writing, with an example and a date, so you can answer each one directly.
+
+### Step back
+
+Reduce one-on-one time with the people most involved and keep communication in writing. Work out any change of team or role privately with an advocate first, and keep it quiet until it is settled.
+
+### Get support
+
+Keep a dated log of incidents, with who was present. Share it with an employment advocate, union representative or counselor who can read it with fresh eyes.
+
+### At work, school or with services
+
+Ask HR or a neutral manager for a meeting with a note-taker, bring your log, and request that the process be documented. A third party in the room changes what can be said.
+
+## Using this label fairly
+
+- Calling one hard season of friction mobbing can turn ordinary disagreement or fair feedback into a campaign story. That makes it harder to hear what is accurate.
+
+- Using the word against a group of people who each raised a real concern treats honest feedback as persecution.
+
+## How it differs from look-alikes
+
+Flying Monkeys are people enlisted by one person to pressure or monitor you. Mobbing can happen with no organizer at all, only many people pushing the same way.
+
+Triangulation routes messages through a third party, but a mob acts directly. A Polite Hostile Environment penalizes truth-telling from everyone, and mobbing singles out one person for months of building pressure.
+
+Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+
+TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+
+“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+
+ScapegoatingBlame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
+
+Pile-Ons / BrigadingMany people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
+
+OstracismA person is left out of invitations, conversations, decisions or information until they end up on the outside of their…

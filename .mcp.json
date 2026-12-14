@@ -23,6 +23,19 @@
         "HF_API_KEY": "",
         "HF_SECRET": ""
       }
+    },
+    "jcodemunch": {
+      "command": "uvx",
+      "args": [
+        "jcodemunch-mcp==1.108.541"
+      ]
+    },
+    "context-mode": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "context-mode@2.2.20"
+      ]
     }
   }
 }
