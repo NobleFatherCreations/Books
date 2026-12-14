@@ -497,7 +497,7 @@ Details: `docs/FRACTAL-SECTORS-2026-12-13.md`; figures: `content/fractal/new-sec
 - [x] Festie Codex: bfrp.com is a parked domain for sale; the four mentions in library/wook/index.html now say bunkpolice.com (rebuilt). [ ] The video script content/wook-teleprompter/15-the-batch.md (and its post) still says bfrp.com: fix before filming.
 - [x] The Loop: CFTC event-contract rule date updated (published Dec 9, 2026, effective Feb 8, 2027). [ ] Owner: 03-iii-a's Google ad-tech line stops at the 2025 trial; 11-xi has the Sept 2026 outcome.
 - [x] Festie Bible: content/festie-bible-data.json brought up to the page's v11. [ ] At deploy: write v11.1 and v11.2 reader entries into it, set v11.2 in it, build_festival.py and sites.json, rebuild, festie-check --inline clean.
-- [ ] Owner: Decoder "also called" names: 3 wrong or misleading (vanity metrics, constructive dismissal, manterrupting) and 11 looser than the file's own rule; list in docs/LAST-CHECKS-2026-12-14.md section 3. Nothing deleted.
+- [x] Decoder "also called" names checked 14 Dec (docs/LAST-CHECKS-2026-12-14.md section 3). The 3 wrong ones (vanity metrics, constructive dismissal, manterrupting) are removed from aliases.json; the deploy rebuild picks this up. The 11 looser ones are kept (owner may cut any).
 - [ ] Festie Codex credit gate fails on "concern troll" never credited (same at HEAD b1324b2e).
 
 ## The Slow Take remake (frozen 12 Dec 2026, not deployed)
