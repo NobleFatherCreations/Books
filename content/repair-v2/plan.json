@@ -1066,7 +1066,11 @@
    "title": "What it was like on the other side",
    "minutes": 9,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "how did my behavior affect my partner",
+    "what is it like living with an abusive partner",
+    "walking on eggshells around my partner"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -1081,10 +1085,15 @@
    "title": "Why they stayed",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "why do people stay in abusive relationships",
+    "why did she stay if I was abusive",
+    "why didn't she just leave"
+   ],
    "decoder": [
     "loyalty-binds",
-    "fear-installation"
+    "fear-installation",
+    "trauma-bonding"
    ],
    "heavy": false,
    "new": false,
@@ -1099,9 +1108,14 @@
    "title": "What you took that isn’t obvious",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "long term effects of gaslighting",
+    "what is perspecticide",
+    "my partner doesn't trust her own judgment anymore"
+   ],
    "decoder": [
-    "perspecticide"
+    "perspecticide",
+    "gaslighting"
    ],
    "heavy": false,
    "new": false,
@@ -1116,9 +1130,14 @@
    "title": "The people you isolated them from",
    "minutes": 8,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "am I isolating my partner",
+    "signs of isolation in a relationship",
+    "is isolating your partner abuse"
+   ],
    "decoder": [
-    "isolation"
+    "isolation",
+    "flying-monkeys-proxy-recruitment"
    ],
    "heavy": false,
    "new": false,
