@@ -342,11 +342,20 @@ def credits():
             if "," in term or len(term) > 80 or not text(c).strip():
                 continue
             out.append((term, clean_inline(c.strip()), b, "Terms and who coined them", u))
-    h = S.read(LIB / "scale/how-to-use-this-book.html")
-    blk = h[h.find('id="terms-and-who-coined-them"'):]
+    for b in ("scale", "longafter"):
+        h = S.read(LIB / f"{b}/how-to-use-this-book.html")
+        blk = h[h.find('id="terms-and-who-coined-them"'):]
+        blk = blk[:blk.find("</ul>")]
+        for term, c in re.findall(r"<li><strong>(.*?):</strong>\s*(.*?)</li>", blk, re.S):
+            out.append((text(term), clean_inline(c), b, "How to use this book", f"/{b}/how-to-use-this-book#terms-and-who-coined-them"))
+    # The Festie Bible: "Terms and who coined them" on its front page (plain "Term: credit" lines).
+    h = S.read(LIB / "festival/index.html")
+    blk = h[h.find(">Terms and who coined them<"):]
     blk = blk[:blk.find("</ul>")]
-    for term, c in re.findall(r"<li><strong>(.*?):</strong>\s*(.*?)</li>", blk, re.S):
-        out.append((text(term), clean_inline(c), "scale", "How to use this book", "/scale/how-to-use-this-book#terms-and-who-coined-them"))
+    for li in re.findall(r"<li>(.*?)</li>", blk, re.S):
+        if ":" in li:
+            term, c = li.split(":", 1)
+            out.append((text(term), clean_inline(c.strip()), "festival", "Terms and who coined them", "/festival"))
     # The Fracture: "Terms and who coined them" in its front-page source list.
     h = S.read(LIB / "fracture/index.html")
     m = re.search(r'<ul class="terms-list">(.*?)</ul>', h, re.S)
@@ -578,8 +587,8 @@ def build(write=True):
     books_w = sorted({b for e in ents for b in e["cites"]}, key=lambda b: NAMES[b])
     books_c = sorted({b for e in terms for c in e["credits"].values() for b in c["where"]}, key=lambda b: NAMES[b])
     opts = "".join(f'<option value="{b}">{NAMES[b]}</option>' for b in sorted(set(books_w) | set(books_c), key=lambda b: NAMES[b]))
-    credit_only = [b for b in ("fractal", "feminine", "wook", "children") if b not in books_w]
-    no_list = ["festival"]
+    credit_only = [b for b in ("fractal", "feminine", "wook", "children", "festival") if b not in books_w]
+    no_list = []
 
     url = f"{S.DOMAIN}/sources"
     title = "Sources: Every Book’s Research in One List"
@@ -607,7 +616,7 @@ def build(write=True):
             f'<b>{len(terms):,}</b> named ideas, each linked to the chapters that use it. When two books cite the same work, it appears once.</p>\n'
             '<div class="note"><p><strong>Spotted a mistake?</strong> If a source is wrong, misattributed or stretched past what it says, '
             'write to <a href="mailto:dapperdadnfc@gmail.com">dapperdadnfc@gmail.com</a>. Corrections are made in the book and appear here the next time this page is built.</p>'
-            f'<p>Full bibliographies: {nl(books_w)}. Credits for named ideas only: {nl(credit_only)}. No source list: {nl(no_list)}.</p></div>\n'
+            f'<p>Full bibliographies: {nl(books_w)}. Credits for named ideas only: {nl(credit_only)}.' + (f' No source list: {nl(no_list)}.' if no_list else '') + '</p></div>\n'
             '<div class="tools" role="search"><label class="sr" for="q">Search every source</label>'
             '<div class="row"><input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Search a name, term or journal">'
             f'<select id="bk" aria-label="Show one book"><option value="">All books</option>{opts}</select></div>'
@@ -701,10 +710,25 @@ def check():
         if gone:
             bad += 1
             print(f"cited links in {d.name} missing from the page: {len(gone)} {sorted(gone)[:4]}")
+    # Every book folder is either read here or excluded with a reason; every book with a terms list has credits on the page.
+    for d in sorted(LIB.iterdir()):
+        if d.is_dir() and not d.name.startswith("_") and d.name not in NAMES and d.name not in NOT_ON_DOMAIN:
+            bad += 1
+            print(f"book folder not read and not excluded: {d.name}")
+    got = defaultdict(int)
+    for c in crows:
+        got[c[2]] += 1
+    for b in NAMES:
+        d = LIB / b
+        if b != "playbook" and d.exists() and any(re.search(r">\s*Terms and who coined them\s*<", S.read(f)) for f in d.glob("*.html")) and not got[b]:
+            bad += 1
+            print(f"{NAMES[b]} has a 'Terms and who coined them' list but no credits on the page")
     return not lost and not miss and not bad
 
 
 # DOIs mistyped in a book itself (logged in OPEN-ITEMS for the owner); the correct DOI is on the page.
+# Book folders deliberately not read, with the reason (the check fails on any other unread folder).
+NOT_ON_DOMAIN = {"fractal2": "Fractal² is not on noblefathercreations.com yet (/fractal2 is 404 live); add it when it is."}
 KNOWN_BOOK_DOI_TYPOS = {"10.1007/978-1-349-17295-54"}   # loop what-it-optimises-for JSON-LD; real: 10.1007/978-1-349-17295-5
 
 # Names and terms whose coverage is checked book by book against the books' own pages. Add any name the owner
