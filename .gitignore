@@ -62,3 +62,14 @@ design/scale-v5/r3/*/*/*.png
 exports/fractal2-film/*.mp4
 design/fractal2/film/audio/*.wav
 .cache/
+
+# Regenerable by scripts/extract-codex.mjs and scripts/build-index.mjs (keeps the repo light on mobile)
+content/index/prose-lock.json
+content/index/cross-ref-map.yaml
+dist/
+.astro/
+
+# Heavy video stays out of Git and out of deploys (R2 + PUBLIC_MEDIA_CDN_URL). Files already tracked in exports/, hub/ and library/ are untouched.
+*.mp4
+content/tiktok-deck/out/
+staging/print/

@@ -1,0 +1,51 @@
+---
+// Static constellation: coordinates are precomputed in content/index/graph-coords.json. No runtime physics; filtering is CSS :has().
+import { graph, tomeInfo, chapters, url, bridges, B } from '../lib/data';
+const all = await chapters();
+const CL: Record<string, string> = Object.fromEntries(Object.entries(graph.clusters as Record<string, string>).map(([k, v]) => [v, k]));
+const LABEL: Record<string, string> = { analysis: 'Tactics and systems', recovery: 'Self and recovery', festival: 'Festival', faith_and_young: 'Faith and young readers' };
+const nodes: any[] = graph.nodes, pad = 80;
+const xs = nodes.map((n) => n.x), ys = nodes.map((n) => n.y);
+const x0 = Math.min(...xs) - pad, y0 = Math.min(...ys) - pad, w = Math.max(...xs) - x0 + pad, h = Math.max(...ys) - y0 + pad;
+const at = Object.fromEntries(nodes.map((n) => [n.id, n]));
+const href = (n: any) => { if (n.t === 'v') return `${B}/${n.id}/`; const k = [...all.keys()].find((x) => x.startsWith('pattern-decoder/') && x.endsWith('-' + n.id)); return k && all.get(k).compiled ? url(k) : null; };
+const CON: Record<string, any> = Object.fromEntries((bridges.concepts as any[]).map((c) => [c.id, c]));
+const sub = (n: any) => { if (n.t === 'v') { const t = tomeInfo[n.id]; return `Volume ${t.roman}, ${t.chapters} chapters`; } const c = CON[n.id]; return c ? `Appears in ${c.tomes.length} volumes, among them ${c.tomes.slice(0, 3).map((x: string) => tomeInfo[x]?.title).join(', ')}` : 'Concept in the Pattern Decoder'; };
+const label = (n: any) => (n.t === 'v' ? tomeInfo[n.id]?.title : n.id.replace(/-/g, ' '));
+---
+<section class="constellation reveal analytic" aria-label="Knowledge constellation">
+  <fieldset class="filters"><legend class="eyebrow" style="margin-bottom:8px">Filter</legend>
+    <label><input type="radio" name="cl" value="all" checked /> All</label>
+    {Object.entries(LABEL).map(([k, t]) => <label><input type="radio" name="cl" value={k} /> {t}</label>)}
+  </fieldset>
+  <div class="cm-tools" hidden>
+    <input type="search" class="cm-q" placeholder="Find a concept or volume" aria-label="Find a concept or volume on the map" autocomplete="off" />
+    <button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="0" aria-label="Reset the map">Reset</button>
+  </div>
+  <svg data-vb={`${x0} ${y0} ${w} ${h}`} viewBox={`${x0} ${y0} ${w} ${h}`} role="group" aria-label="Volumes and the concepts that bridge them"><g class="zg">
+    {(graph.edges as any[]).map(([a, b, wt]) => at[a] && at[b] && <line class="edge" x1={at[a].x} y1={at[a].y} x2={at[b].x} y2={at[b].y} stroke-width={Math.max(1, Math.min(6, Math.log10(wt + 1)))} />)}
+    {nodes.map((n) => { const k = CL[n.c], l = label(n), hr = href(n); const body = <><circle cx={n.x} cy={n.y} r={n.t === 'v' ? n.r : 5} fill={n.c} stroke="var(--surface)" /><text x={n.x + (n.t === 'v' ? n.r + 4 : 8)} y={n.y + 4}>{l}</text></>;
+      return hr ? <a class={`node k-${k} ${n.t === 'v' ? 'volume' : 'concept'}`} href={hr} aria-label={l} data-l={l} data-s={sub(n)}>{body}</a> : <g class={`node k-${k} ${n.t === 'v' ? 'volume' : 'concept'}`} data-l={l} data-s={sub(n)}><title>{l}</title>{body}</g>; })}
+  </g></svg>
+  <div class="cm-card" role="dialog" aria-label="Preview" hidden><strong class="cm-t"></strong><p class="meta cm-s"></p><div class="cm-a"><a class="cm-o" href={`${B}/`}>Open</a> <button type="button" class="cm-x">Close</button></div></div>
+</section>
+<script is:inline>
+(function(){var R=document.querySelector('.constellation');if(!R)return;var S=R.querySelector('svg'),G=R.querySelector('.zg'),T=R.querySelector('.cm-tools'),C=R.querySelector('.cm-card'),Q=R.querySelector('.cm-q');
+var v=S.dataset.vb.split(' ').map(Number),k=1,tx=0,ty=0,P={},d0=0,k0=1,moved=0;T.hidden=false;
+function ap(){var mx=v[2]*(k-1)/k,my=v[3]*(k-1)/k;tx=Math.max(-mx,Math.min(mx,tx));ty=Math.max(-my,Math.min(my,ty));
+ var cx=v[0]+v[2]/2,cy=v[1]+v[3]/2;G.setAttribute('transform','translate('+(cx+tx)+' '+(cy+ty)+') scale('+k+') translate('+(-cx)+' '+(-cy)+')');S.classList.toggle('zoomed',k>1.02);R.classList.toggle('z',k>1.5);}
+function zm(f){k=Math.max(1,Math.min(6,k*f));if(k==1){tx=ty=0}ap();}
+T.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var z=b.dataset.z;if(z==='in')zm(1.5);else if(z==='out')zm(1/1.5);else{k=1;tx=ty=0;ap();}});
+S.addEventListener('wheel',function(e){if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();zm(e.deltaY<0?1.15:1/1.15);},{passive:false});
+function dist(){var a=Object.values(P);return Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]);}
+S.addEventListener('pointerdown',function(e){P[e.pointerId]=[e.clientX,e.clientY];moved=0;if(Object.keys(P).length==2){d0=dist();k0=k;}});
+S.addEventListener('pointermove',function(e){var p=P[e.pointerId];if(!p)return;var n=Object.keys(P).length,u=v[2]/S.getBoundingClientRect().width;
+ if(n==2){P[e.pointerId]=[e.clientX,e.clientY];k=Math.max(1,Math.min(6,k0*dist()/d0));moved=9;ap();return;}
+ var dx=e.clientX-p[0],dy=e.clientY-p[1];moved+=Math.abs(dx)+Math.abs(dy);if(k>1.02&&moved>6){tx+=dx*u/k;ty+=dy*u/k;ap();}P[e.pointerId]=[e.clientX,e.clientY];});
+function up(e){delete P[e.pointerId];}S.addEventListener('pointerup',up);S.addEventListener('pointercancel',up);S.addEventListener('pointerleave',up);
+function show(n){C.querySelector('.cm-t').textContent=n.dataset.l;C.querySelector('.cm-s').textContent=n.dataset.s;var o=C.querySelector('.cm-o');if(n.getAttribute('href')){o.href=n.getAttribute('href');o.hidden=false;}else o.hidden=true;C.hidden=false;C.querySelector('.cm-x').focus({preventScroll:true});}
+S.addEventListener('click',function(e){var n=e.target.closest('.node');if(!n)return;e.preventDefault();if(moved>6)return;show(n);});
+C.querySelector('.cm-x').addEventListener('click',function(){C.hidden=true;});
+Q.addEventListener('input',function(){var q=Q.value.trim().toLowerCase(),h=0;R.classList.toggle('q',q.length>0);R.querySelectorAll('.node').forEach(function(n){var m=q&&n.dataset.l.toLowerCase().indexOf(q)>-1;n.classList.toggle('hit',!!m);if(m)h++;});});
+})();
+</script>

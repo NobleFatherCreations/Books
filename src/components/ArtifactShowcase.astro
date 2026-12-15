@@ -1,0 +1,39 @@
+---
+// Guide artifact cards: pointer/tilt shimmer in --gold-foil (paused while off-screen, off under reduced motion) and a before/after-style comparison slider.
+import { B } from '../lib/data';
+import report from '../../content/index/asset-report.json';
+const guides = [...new Set((report.rows as any[]).map((r) => r[0]))];
+const W = (g: string, k: string) => ({ avif: `${B}/media/art/${g}-${k}-720.avif`, webp: `${B}/media/art/${g}-${k}-720.webp`, a360: `${B}/media/art/${g}-${k}-360.avif`, w360: `${B}/media/art/${g}-${k}-360.webp` });
+const title = (g: string) => g.charAt(0).toUpperCase() + g.slice(1);
+const pic = (g: string, k: string, alt: string, lazy = true) => { const s = W(g, k); return { ...s, alt, lazy }; };
+---
+<section class="showcase" aria-label="Guide artifact cards">
+  {guides.map((g) => { const c = pic(g, 'cover', `${title(g)} guide cover card`), t = pic(g, 'tells-card', `${title(g)} guide: the tells card`), k = pic(g, 'check-card', `${title(g)} guide: the check card`); return (
+    <article class="art">
+      <div class="tilt" data-tilt>
+        <picture><source type="image/avif" srcset={`${c.a360} 360w, ${c.avif} 720w`} sizes="(min-width: 48rem) 240px, 45vw" /><source type="image/webp" srcset={`${c.w360} 360w, ${c.webp} 720w`} sizes="(min-width: 48rem) 240px, 45vw" /><img src={c.webp} alt={c.alt} width="360" height="640" loading="lazy" decoding="async" /></picture>
+      </div>
+      <h3>{title(g)}</h3>
+      <details class="cmp">
+        <summary>Compare the tells and the check</summary>
+        <div class="cmp-box" style="--p:50%">
+          <picture><source type="image/avif" srcset={t.avif} /><img src={t.webp} alt={t.alt} width="360" height="640" loading="lazy" decoding="async" /></picture>
+          <picture class="top"><source type="image/avif" srcset={k.avif} /><img src={k.webp} alt={k.alt} width="360" height="640" loading="lazy" decoding="async" /></picture>
+          <input type="range" min="0" max="100" value="50" aria-label={`Reveal the check card over the tells card, ${title(g)}`} data-cmp />
+        </div>
+      </details>
+    </article>); })}
+</section>
+<script>
+  // Shimmer only runs while a card is on screen; reduced motion gets a static highlight (no tilt, no pointer tracking).
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('live', e.isIntersecting)));
+  document.querySelectorAll('[data-tilt]').forEach((el) => io.observe(el));
+  document.addEventListener('pointermove', (e) => {
+    const el = (e.target as HTMLElement).closest?.('[data-tilt].live') as HTMLElement | null; if (!el || calm.matches) return;
+    const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    el.style.setProperty('--mx', x * 100 + '%'); el.style.setProperty('--my', y * 100 + '%'); el.style.setProperty('--ry', (x - 0.5) * 10 + 'deg'); el.style.setProperty('--rx', (0.5 - y) * 10 + 'deg');
+  });
+  document.addEventListener('pointerout', (e) => { const el = (e.target as HTMLElement).closest?.('[data-tilt]') as HTMLElement | null; if (el) for (const p of ['--rx', '--ry']) el.style.removeProperty(p); });
+  document.addEventListener('input', (e) => { const i = e.target as HTMLInputElement; if (i.matches('[data-cmp]')) (i.parentElement as HTMLElement).style.setProperty('--p', i.value + '%'); });
+</script>

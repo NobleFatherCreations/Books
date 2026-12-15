@@ -13,6 +13,43 @@
         "-y",
         "@modelcontextprotocol/server-sequential-thinking@2.0.0"
       ]
+    },
+    "higgsfield": {
+      "command": "python",
+      "args": [
+        "tools/geopopos-higgsfield_ai_mcp/src/higgsfield_mcp/server.py"
+      ],
+      "env": {
+        "HF_API_KEY": "",
+        "HF_SECRET": ""
+      }
+    },
+    "jcodemunch": {
+      "command": "uvx",
+      "args": [
+        "jcodemunch-mcp==1.108.541"
+      ]
+    },
+    "context-mode": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "context-mode@2.2.20"
+      ]
+    },
+    "mcpdoc": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "mcpdoc==0.0.10",
+        "--with",
+        "mcp<2",
+        "mcpdoc",
+        "--urls",
+        "Codex:public/llms.txt",
+        "--transport",
+        "stdio"
+      ]
     }
   }
 }

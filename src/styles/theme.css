@@ -1,0 +1,175 @@
+/* Codex theme spine. Native custom properties, no framework. Extends .claude/skills/design-director/CODEX-TOKENS.md.
+   Atmospheres: Obsidian Gallery (default), Dusk, Warm Parchment. 8px grid. Two type families only. */
+@layer reset, tokens, atmosphere, base, layout, components, a11y;
+
+@layer reset {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body, h1, h2, h3, h4, p, ul, blockquote, figure { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  button, input { font: inherit; color: inherit; }
+  img, svg { display: block; max-width: 100%; }
+}
+
+@layer tokens {
+  :root {
+    --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 40px; --s6: 48px; --s8: 64px; --s12: 96px;
+    --font-read: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --font-ui: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --step--1: clamp(.78rem, .76rem + .1vw, .85rem);
+    --step-0: clamp(1.06rem, 1rem + .3vw, 1.2rem);
+    --step-2: clamp(1.5rem, 1.2rem + 1.4vw, 2.2rem);
+    --step-4: clamp(2.5rem, 1.6rem + 4vw, 4.75rem);
+    --measure: 65ch; --ease: cubic-bezier(.2, .7, .2, 1); --dur: .25s;
+    --radius: 8px;
+  }
+}
+
+/* Each atmosphere sets the same names. --gold-foil is decorative only (borders, specular hover);
+   --gold-ink is the readable gold and is checked against --bg and --surface by scripts/check-contrast.mjs. */
+@layer atmosphere {
+  :root, :root[data-atmosphere="obsidian"] {
+    color-scheme: dark;
+    --bg: #0c0b0a; --surface: #161411; --raise: #1f1c17; --line: #2f2a23;
+    --text: #ece5d8; --muted: #a99f8c;
+    --gold-foil: #c9a24b; --gold-ink: #dfbc68; --focus: #f0d48a;
+    --specular: rgb(255 236 180 / .22);
+  }
+  :root[data-atmosphere="dusk"] {
+    color-scheme: dark;
+    --bg: #12162a; --surface: #1a2036; --raise: #232a45; --line: #2f3757;
+    --text: #e8e5f0; --muted: #aeabc4;
+    --gold-foil: #c9a95f; --gold-ink: #e3c47c; --focus: #f2d994;
+    --specular: rgb(255 232 170 / .2);
+  }
+  :root[data-atmosphere="parchment"] {
+    color-scheme: light;
+    --bg: #f3ead8; --surface: #ebdfc5; --raise: #e3d4b3; --line: #cdbb94;
+    --text: #2a2118; --muted: #56493a;
+    --gold-foil: #b8923a; --gold-ink: #6e4f0c; --focus: #6e4f0c;
+    --specular: rgb(110 79 12 / .18);
+  }
+}
+
+@layer base {
+  html { background: var(--bg); }
+  body {
+    min-height: 100vh; background-color: var(--bg); color: var(--text);
+    font: 400 var(--step-0)/1.7 var(--font-read);
+    /* obsidian micro-grain: one tiny inline SVG tile, no request */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+    background-blend-mode: soft-light;
+  }
+  a { color: var(--gold-ink); text-decoration-thickness: 1px; text-underline-offset: .2em; transition: color var(--dur) var(--ease); }
+  a:hover { color: var(--text); }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+  h1, h2, h3 { font-weight: 500; line-height: 1.15; text-wrap: balance; }
+  h1 { font-size: var(--step-4); letter-spacing: -.01em; }
+  h2 { font-size: var(--step-2); margin-top: var(--s6); }
+  h3 { font-size: 1.2em; margin-top: var(--s4); }
+  p, li, blockquote { max-width: var(--measure); }
+  .eyebrow { font: 600 var(--step--1)/1 var(--font-ui); letter-spacing: .3em; text-transform: uppercase; color: var(--gold-ink); }
+  .num, .roman { font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1; }
+}
+
+@layer layout {
+  .wrap { width: min(100% - var(--s4), 78rem); margin-inline: auto; padding-block: var(--s6) 296px; }
+  @media (min-width: 48rem) { .wrap { padding-bottom: calc(var(--s12) + 64px); } }
+  .page { display: grid; gap: var(--s4); grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 70rem) {
+    .page.has-notes { grid-template-columns: minmax(0, var(--measure)) 17rem; justify-content: center; column-gap: var(--s8); }
+  }
+  .prose > * + *, .prose section > * + * { margin-top: var(--s2); }
+  /* long chapters: sections off-screen are skipped by layout and paint until scrolled near */
+  .cv { content-visibility: auto; contain-intrinsic-size: auto 800px; }
+  .prose ul { padding-left: var(--s3); list-style: disc; }
+  .prose li + li { margin-top: var(--s1); }
+  .prose blockquote { border-left: 2px solid var(--gold-foil); padding-left: var(--s2); color: var(--muted); }
+  .lede-row { display: flex; gap: var(--s2); align-items: baseline; flex-wrap: wrap; }
+}
+
+@layer components {
+  .reveal { transition: opacity .5s var(--ease), translate .5s var(--ease); }
+  @starting-style { .reveal { opacity: 0; translate: 0 var(--s2); } }
+
+  .tome-list { display: grid; gap: var(--s1); margin-top: var(--s4); }
+  .tome-list a { display: grid; grid-template-columns: 5ch 1fr auto; gap: var(--s2); align-items: baseline; padding: var(--s2); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); text-decoration: none; transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
+  .tome-list a:hover { border-color: var(--gold-foil); box-shadow: inset 0 1px 0 var(--specular); }
+  .chapter-list { display: grid; gap: var(--s1); margin-top: var(--s3); list-style: none; padding: 0; counter-reset: ch; }
+  .chapter-list li { counter-increment: ch; display: grid; grid-template-columns: 5ch 1fr; gap: var(--s2); align-items: baseline; padding: var(--s2); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  .chapter-list li::before { content: counter(ch); font: var(--step--1)/1 var(--font-ui); font-variant-numeric: tabular-nums; color: var(--muted); }
+  .chapter-list li:has(a:hover) { border-color: var(--gold-foil); box-shadow: inset 0 1px 0 var(--specular); }
+  .chapter-list li.off { color: var(--muted); border-style: dashed; }
+  .meta { color: var(--muted); font: var(--step--1)/1.4 var(--font-ui); }
+
+  .term { all: unset; cursor: pointer; border-bottom: 1px dotted var(--gold-ink); transition: background var(--dur) var(--ease); }
+  .term:hover, .term:focus-visible { background: var(--specular); }
+  .term:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+  .pager { display: flex; justify-content: space-between; gap: var(--s2); margin-top: var(--s6); font: var(--step--1)/1.4 var(--font-ui); }
+
+  .grounding { display: none; border: 1px solid var(--gold-foil); border-radius: var(--radius); padding: var(--s3); background: var(--surface); }
+  .grounding p { margin-top: var(--s1); }
+
+  /* sidenotes (desktop) / drawer (mobile) */
+  .bridge { font: var(--step--1)/1.5 var(--font-ui); color: var(--muted); border-top: 1px solid var(--line); padding-top: var(--s2); }
+  .bridge summary { cursor: pointer; list-style: none; color: var(--text); padding-block: var(--s1); min-height: 44px; display: flex; align-items: center; }
+  .bridge summary::-webkit-details-marker { display: none; }
+  .bridge li { margin-top: var(--s1); }
+  @media (min-width: 70rem) { .bridge { position: sticky; top: var(--s4); align-self: start; border-top: 0; border-left: 1px solid var(--line); padding: 0 0 0 var(--s2); } .bridge summary { pointer-events: none; min-height: 0; } }
+
+  /* thumb-arc dock */
+  .dock { position: fixed; right: var(--s2); bottom: calc(var(--s2) + env(safe-area-inset-bottom)); width: 232px; height: 232px; z-index: 40; pointer-events: none; }
+  .dock button { --r: 168px; position: absolute; right: 0; bottom: 0; width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--gold-foil); background: var(--raise); color: var(--text); display: grid; place-items: center; cursor: pointer; pointer-events: auto; font: 600 .66rem/1 var(--font-ui); letter-spacing: .04em; text-transform: uppercase; transition: box-shadow var(--dur) var(--ease), background var(--dur) var(--ease); translate: calc(cos(var(--a)) * var(--r) * -1) calc(sin(var(--a)) * var(--r) * -1); }
+  .dock button:hover { box-shadow: 0 0 0 3px var(--specular); }
+  .dock button[aria-pressed="true"] { background: var(--gold-ink); color: var(--bg); }
+  .dock .exit { --r: 0px; width: 60px; height: 60px; border-color: var(--text); font-weight: 700; }
+  @media (min-width: 48rem) { .dock { right: 50%; translate: 50% 0; width: auto; height: auto; display: flex; gap: var(--s1); padding: var(--s1); border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); pointer-events: auto; } .dock button { position: static; translate: none; width: auto; min-width: 52px; padding-inline: var(--s2); border-radius: 999px; } .dock .exit { width: auto; height: 52px; } }
+
+  .audiobar { position: fixed; left: var(--s2); bottom: calc(var(--s2) + env(safe-area-inset-bottom)); z-index: 39; max-width: calc(100% - 232px - var(--s4)); font: var(--step--1)/1.3 var(--font-ui); color: var(--muted); background: var(--raise); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s1); }
+  .audiobar audio { width: 100%; height: 36px; }
+  @media (min-width: 48rem) { .audiobar { max-width: 22rem; } }
+
+  dialog { color: var(--text); background: var(--surface); border: 1px solid var(--gold-foil); border-radius: var(--radius); padding: var(--s3); max-width: min(34rem, calc(100% - var(--s4))); }
+  dialog::backdrop { background: rgb(0 0 0 / .55); }
+  dialog.sheet { margin: auto auto 0; width: 100%; max-width: 40rem; border-radius: var(--radius) var(--radius) 0 0; max-height: 80vh; overflow: auto; transition: translate .3s var(--ease), opacity .3s var(--ease), display .3s allow-discrete, overlay .3s allow-discrete; }
+  @starting-style { dialog.sheet[open] { translate: 0 100%; opacity: 0; } }
+  dialog input { width: 100%; padding: var(--s1) var(--s2); background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); }
+  dialog .row { display: flex; justify-content: space-between; gap: var(--s2); align-items: baseline; margin-bottom: var(--s2); }
+  dialog .sf { justify-content: flex-start; } dialog select { flex: 1 1 0; min-width: 0; width: 50%; min-height: 40px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); padding: 0 var(--s1); }
+  article > header > h1 { margin-top: 16px; } .prose { margin-top: 32px; } .bridge .eyebrow { margin-top: 16px; }
+  dialog ul { margin-top: var(--s2); list-style: none; padding: 0; }
+  dialog li + li { margin-top: var(--s1); }
+  dialog .x { background: none; border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s1) var(--s2); cursor: pointer; min-height: 44px; }
+
+  /* support band */
+  .support { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); margin-top: var(--s8); padding: var(--s3); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); font: var(--step--1)/1.5 var(--font-ui); color: var(--muted); }
+  .support-links { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); }
+  .support a { min-height: 24px; }
+}
+
+/* Calm / Triage: softer, quieter, one thing at a time. The grounding step (if the chapter has one) comes first. */
+@layer a11y {
+  :root[data-calm] body { font-size: calc(var(--step-0) * 1.06); line-height: 1.85; }
+  :root[data-calm] .wrap { max-width: 44rem; }
+  :root[data-calm] .page.has-notes { display: block; }
+  :root[data-calm] :is(.bridge, .constellation, .audiobar, .analytic, .pager) { display: none; }
+  :root[data-calm] .grounding { display: block; }
+  :root[data-calm] .reveal { transition: none; }
+  :root[data-calm] h1 { font-size: var(--step-2); }
+
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--dur); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
+    ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  }
+  @media (forced-colors: active) {
+    body { background-image: none; }
+    a, .term { color: LinkText; }
+    .term { border-bottom: 1px solid LinkText; }
+    .support { border: 1px solid CanvasText; }
+    .dock button, dialog, .audiobar, .tome-list a, .chapter-list li, .grounding { border: 1px solid CanvasText; }
+    .dock button[aria-pressed="true"] { background: Highlight; color: HighlightText; forced-color-adjust: none; }
+    :focus-visible { outline-color: Highlight; }
+  }
+}

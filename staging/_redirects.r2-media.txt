@@ -1,0 +1,3 @@
+# Paste into the deploy _redirects ONLY after replacing <PUBLIC_MEDIA_CDN_URL> with the real bucket host.
+/media/intro.mp4  <PUBLIC_MEDIA_CDN_URL>/video/intro.mp4  301
+/wook/video/companion.mp4  <PUBLIC_MEDIA_CDN_URL>/video/companion.mp4  301

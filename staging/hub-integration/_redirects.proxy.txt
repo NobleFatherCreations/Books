@@ -1,0 +1,3 @@
+# The Codex reading shell is its own Netlify site, proxied at /tomes like every other project. Exact rule plus the paired splat.
+/tomes      https://<SHELL_NETLIFY_SITE>.netlify.app/             200
+/tomes/*    https://<SHELL_NETLIFY_SITE>.netlify.app/:splat       200
