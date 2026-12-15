@@ -71,7 +71,19 @@ def works():
             urls = re.findall(r'<a href="(https?://[^"]+)"', body)
             body = re.sub(r'\s*<a href="https?://[^"]+"[^>]*>.*?</a>', "", body)
             refs = re.findall(r'<a href="(/[^"]+)">(.*?)</a>', cited)
-            out.append((b, clean_inline(body), urls[0] if urls else None, [(text(t), u) for u, t in refs]))
+            out.append((b, clean_inline(body), urls or None, [(text(t), u) for u, t in refs]))
+    # Pattern Decoder: each tactic page's "Research behind this" list.
+    for f in sorted((S.ROOT / "instruments/playbook/site").glob("*.html")):
+        h = S.read(f)
+        m = re.search(r'<h2>Research behind this</h2>.*?<ul class="src">(.*?)</ul>', h, re.S)
+        if not m:
+            continue
+        page = (chapter_title(h), f"/playbook/{f.stem}")
+        for li in re.findall(r"<li>(.*?)</li>", m.group(1), re.S):
+            urls = re.findall(r'<a href="(https?://[^"]+)"', li)
+            body = re.sub(r'<span class="lab">.*?</span>', "", li)
+            body = re.sub(r'\s*<a href="https?://[^"]+"[^>]*>.*?</a>', "", body)
+            out.append(("playbook", clean_inline(body), urls or None, [page]))
     # The Long After: all-sources.html, plain li with "Cited in:".
     h = S.read(LIB / "longafter/all-sources.html")
     for li in re.findall(r"<li>(.*?)</li>", h, re.S):
@@ -81,15 +93,52 @@ def works():
         urls = re.findall(r'<a href="(https?://[^"]+)"', body)
         body = re.sub(r'\s*<a href="https?://[^"]+"[^>]*>.*?</a>', "", body)
         refs = re.findall(r'<a href="(/[^"]+)">(.*?)</a>', cited)
-        out.append(("longafter", clean_inline(body), urls[0] if urls else None, [(text(t), u) for u, t in refs]))
+        out.append(("longafter", clean_inline(body), urls or None, [(text(t), u) for u, t in refs]))
+    # The Long After: every chapter's own "Sources for this page" list too (its all-sources page missed a few).
+    for f in sorted((LIB / "longafter").glob("*.html")):
+        if f.name in SKIP:
+            continue
+        h = S.read(f)
+        m = re.search(r"Sources for this page</(?:h2|summary)>(.*?)</(?:details|section)>", h, re.S)
+        if not m:
+            continue
+        page = (chapter_title(h), f"/longafter/{f.stem}")
+        for li in re.findall(r"<li>(.*?)</li>", m.group(1), re.S):
+            urls = re.findall(r'<a href="(https?://[^"]+)"', li)
+            body = re.sub(r'\s*<a href="https?://[^"]+"[^>]*>.*?</a>', "", li)
+            out.append(("longafter", clean_inline(body), urls or None, [page]))
     # The Fracture: <cite> on each episode page, its verified link right after.
     for f in sorted((LIB / "fracture").glob("*.html")):
         if f.name in SKIP:
             continue
         h = S.read(f)
         page = (chapter_title(h), f"/fracture/{f.stem}")
-        for c, u in re.findall(r'<cite>(.*?)</cite>(?:\s*<a href="(https?://[^"]+)")?', h, re.S):
+        for c, u in re.findall(r'<cite>(.*?)</cite>(?:\s*<a href="(https?://[^"]+)")?', h, re.S):   # one link per cite
             out.append(("fracture", clean_inline(c), u or None, [page]))
+    # The Fracture: the full "Sources & Citations" list on its front page (holds a few sources no episode page shows).
+    h = S.read(LIB / "fracture/index.html")
+    sec = h[h.find('id="sources"'):]
+    sec = sec[:sec.find("</section>")]
+    for gid, ept, body in re.findall(r'<div class="src-group" id="([^"]+)"><p class="src-ep">.*?<span class="src-ep-t">(.*?)</span>.*?</p>(.*?)</ol>', sec, re.S):
+        if "coined" in ept:
+            continue   # the terms list is read in credits()
+        for li in re.findall(r"<li[^>]*>(.*?)</li>", body, re.S):
+            urls = re.findall(r'<a[^>]*href="(https?://[^"]+)"', li)
+            li = re.sub(r'\s*<a[^>]*href="https?://[^"]+"[^>]*>.*?</a>', "", li)
+            out.append(("fracture", clean_inline(li), urls or None, [(text(ept), f"/fracture#{gid}")]))
+    # The Weighing: each chapter's own "Sources for this page" list too.
+    for f in sorted((LIB / "scale").glob("*.html")):
+        if f.name in SKIP:
+            continue
+        h = S.read(f)
+        m = re.search(r'<details class="sources">.*?<ul>(.*?)</ul>', h, re.S)
+        if not m:
+            continue
+        page = (chapter_title(h), f"/scale/{f.stem}")
+        for li in re.findall(r"<li>(.*?)</li>", m.group(1), re.S):
+            urls = re.findall(r'<a href="(https?://[^"]+)"', li)
+            body = re.sub(r'\s*<a href="https?://[^"]+"[^>]*>.*?</a>', "", li)
+            out.append(("scale", clean_inline(body), urls or None, [page]))
     # The Sacred Divide: each tradition page's #sources list.
     for f in sorted((LIB / "faith").glob("*.html")):
         if f.name in SKIP:
@@ -104,7 +153,7 @@ def works():
             urls = re.findall(r'<a[^>]*href="(https?://[^"]+)"', li)
             body = re.sub(r'\s*<a[^>]*href="https?://[^"]+"[^>]*>.*?</a>', "", li)
             body = re.sub(r"\s*[—–]\s*$", "", clean_inline(body))
-            out.append(("faith", body, urls[0] if urls else None, [page]))
+            out.append(("faith", body, urls or None, [page]))
     return out
 
 
@@ -156,7 +205,7 @@ def close(wa, wb):
 
 
 # Whose wording leads when books share a work: the formal reference styles first, annotated notes last.
-PRIORITY = ["scale", "longafter", "repair", "silence", "atwill", "slowtake", "loop", "faith", "fracture"]
+PRIORITY = ["scale", "longafter", "repair", "silence", "atwill", "slowtake", "loop", "playbook", "faith", "fracture"]
 SECONDARY = re.compile(r"\bciting\b|\(on |\babstract of\b|\breview of\b|\brecord for\b|\bcatalog record\b|\bsummary\b|\breviewed in\b|\bdefining\b", re.I)
 LAW = re.compile(r"U\.S\.C|U\.S\. Code|§|\bCode\b|\bStat\b|\bAct\b|C\.F\.R|\bCFR\b|v\. ", re.I)
 
@@ -185,6 +234,8 @@ def fuzzy(ents):
         if e["rank"] < hit["rank"]:
             hit["text"], hit["rank"] = e["text"], e["rank"]
         hit["url"] = hit["url"] or e["url"]
+        for k, v in e["urls"].items():
+            hit["urls"].setdefault(k, v)
         hit["texts"].update(e["texts"])
         for b, pages in e["cites"].items():
             for u, n in pages.items():
@@ -201,6 +252,8 @@ def merge(rows):
     COMMON.update(w for w, n in df.items() if n >= 25)
     ents, by_key, by_url = [], {}, {}
     for b, t, u, refs in rows:
+        ulist = u if isinstance(u, list) else ([u] if u else [])
+        u = ulist[0] if ulist else None
         doi = doi_in(t) or (norm_url(u) if u and "doi" in u.lower() else None)
         if SECONDARY.search(text(t)):
             doi = None
@@ -214,7 +267,7 @@ def merge(rows):
                       and yrs == set(re.findall(r"\b(1[89]\d\d|20[01]\d)\b", text(x["text"])))
                       and bool(SECONDARY.search(text(t))) == bool(SECONDARY.search(text(x["text"])))), None)
         if e is None:
-            e = {"text": t, "url": u, "cites": OrderedDict(), "texts": OrderedDict()}
+            e = {"text": t, "url": u, "cites": OrderedDict(), "texts": OrderedDict(), "urls": OrderedDict()}
             ents.append(e)
         if doi:
             by_key.setdefault(doi, e)
@@ -227,6 +280,8 @@ def merge(rows):
         rank = (PRIORITY.index(b), -len(text(t)))
         if "rank" not in e or rank < e["rank"]:
             e["text"], e["rank"] = t, rank
+        for x in ulist:
+            e["urls"].setdefault(norm_url(x), x)
         if u and not e["url"]:
             e["url"] = u
         for name, url in refs:
@@ -292,6 +347,12 @@ def credits():
     blk = blk[:blk.find("</ul>")]
     for term, c in re.findall(r"<li><strong>(.*?):</strong>\s*(.*?)</li>", blk, re.S):
         out.append((text(term), clean_inline(c), "scale", "How to use this book", "/scale/how-to-use-this-book#terms-and-who-coined-them"))
+    # The Fracture: "Terms and who coined them" in its front-page source list.
+    h = S.read(LIB / "fracture/index.html")
+    m = re.search(r'<ul class="terms-list">(.*?)</ul>', h, re.S)
+    if m:
+        for term, c in re.findall(r"<li><b>(.*?):</b>(.*?)</li>", m.group(1), re.S):
+            out.append((text(term), clean_inline(c), "fracture", "Terms and who coined them", "/fracture#terms"))
     # Playground Protectors: the "Where these ideas come from" card on its resources page.
     h = S.read(LIB / "children/resources.html")
     blk = h[h.find("Where these ideas come from"):]
@@ -488,8 +549,9 @@ def build(write=True):
             letters.append(L)
             lid = "w-" + (L.lower() if L != "#" else "num")
             body.append(f'<h3 class="letter" id="{lid}">{L}</h3><ol class="src">')
-        shown = re.sub(r"^https?://(www\.)?", "", e["url"]).rstrip("/") if e["url"] else ""
-        u = (f' <a class="u" href="{S.esc(e["url"])}" rel="noopener">{S.esc(shown)}</a>') if e["url"] else ""
+        urls = sorted(e["urls"].values(), key=lambda x: (0 if "doi.org" in x else 1))   # every link any book gives, DOI first
+        disp = lambda x: re.sub(r"^https?://(www\.)?", "", x).rstrip("/")
+        u = "".join(f' <a class="u" href="{S.esc(x)}" rel="noopener">{S.esc(disp(x))}</a>' for x in urls)
         na = len(e["alts"])
         alt = (f'<details class="alt"><summary>Also cited as ({na} other wording{"s" if na > 1 else ""})</summary>'
                + "<br>".join(e["alts"]) + "</details>") if e["alts"] else ""
@@ -578,7 +640,7 @@ def check():
     print("works rows by book:", dict(by), "total", len(rows), "-> merged", len(ents))
     print("credit rows:", len(crows), "-> terms", len(terms))
     links = set(re.findall(r'href="(/[^"#]+)"', page))
-    lost = [r for r in rows for _, u in r[3] if (f"/{r[0]}" if r[0] in NOT_LIVE_PAGES else u) not in links]
+    lost = [r for r in rows for _, u in r[3] if (f"/{r[0]}" if r[0] in NOT_LIVE_PAGES else u.split("#")[0]) not in links]
     print("chapter links missing from the page:", len(lost))
     print("rows with words missing from the page:", len(miss))
     for r in miss[:10]:
@@ -607,8 +669,43 @@ def check():
             bad += bool(gone)
         elif gone:          # a term used in a book that never credits where it comes from: a gap in the BOOK
             print(f"  note, term used without a credit in the book itself: {name}: {sorted(gone)}")
+    # Every DOI anywhere in any book or the Decoder must be on the page.
+    lowpage = page.lower()
+    dirs = [LIB / b for b in NAMES if b != "playbook"] + [S.ROOT / "instruments/playbook/site"]
+    for d in dirs:
+        if not d.exists():
+            continue
+        found = {m.rstrip(".,;)").lower() for f in d.glob("*.html") if f.name != "codex.html"
+                 for m in re.findall(r"(10\.\d{4,9}/[^\s\"<>&]+)", S.read(f))}
+        gone = sorted(x for x in found if x not in lowpage and x not in KNOWN_BOOK_DOI_TYPOS)
+        if gone:
+            bad += 1
+            print(f"DOIs in {d.name} missing from the page: {len(gone)} {gone[:4]}")
+    # Every link inside a dated citation (a list item with a year) in any book or the Decoder must be on the page.
+    # Same DOI or a trailing-slash difference counts as the same link. Help lines and social video links are not sources.
+    def key(u):
+        u = html.unescape(u).lower().rstrip("/")
+        m = re.search(r"(10\.\d{4,9}/\S+)", u)
+        return m.group(1) if m else u
+    have = {key(u) for u in re.findall(r'href="(https?://[^"]+)"', page)}
+    noise = ("noblefathercreations", "weather.gov", "tiktok.com", "facebook.com/share", "instagram.com")
+    for d in dirs:
+        if not d.exists():
+            continue
+        gone = set()
+        for f in d.glob("*.html"):
+            for li in re.findall(r"<li[^>]*>(.*?)</li>", S.read(f), re.S):
+                if re.search(r"\((?:19|20)\d\d[a-z]?\)|\b(?:19|20)\d\d\.", li):
+                    gone |= {u for u in re.findall(r'href="(https?://[^"]+)"', li)
+                             if not any(n in u for n in noise) and key(u) not in have}
+        if gone:
+            bad += 1
+            print(f"cited links in {d.name} missing from the page: {len(gone)} {sorted(gone)[:4]}")
     return not lost and not miss and not bad
 
+
+# DOIs mistyped in a book itself (logged in OPEN-ITEMS for the owner); the correct DOI is on the page.
+KNOWN_BOOK_DOI_TYPOS = {"10.1007/978-1-349-17295-54"}   # loop what-it-optimises-for JSON-LD; real: 10.1007/978-1-349-17295-5
 
 # Names and terms whose coverage is checked book by book against the books' own pages. Add any name the owner
 # is writing to or asks about.
