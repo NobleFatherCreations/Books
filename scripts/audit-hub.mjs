@@ -136,7 +136,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
     await p.goto(U + '/#feedback-title'); await wait(p, 500); ok(`[${T}] #feedback-title opens the note form`, await p.evaluate(() => document.querySelector('#feedback-more').open));
     await p.goto(U + '/#shelf-work'); await wait(p, 800); ok(`[${T}] #shelf-work lands on a visible shelf`, await p.evaluate(() => { const r = document.querySelector('#shelf-work').getBoundingClientRect(); return !document.querySelector('#shelf-work').hidden && r.height > 0 && r.top < innerHeight; }));
     // About text parity: every word of the original is still in the page
-    await p.goto(U + '/'); await wait(p, 800); await p.evaluate(() => { document.querySelector('#about-more').open = true; });
+    await p.goto(U + '/'); await wait(p, 800); await p.evaluate(() => { document.querySelector('#about-more').open = true; document.querySelector('#about').scrollIntoView(); }); await wait(p, 500);
     const aw = await p.evaluate(() => document.querySelector('#about').innerText.trim().split(/\s+/).length);
     const baseAbout = base.snap.aboutWords; ok(`[${T}] About text: no word lost (${baseAbout} words before)`, aw >= baseAbout && aw <= baseAbout + 6, `${aw} now (+Read/Show-less label)`);
     await ctx.close();
@@ -175,8 +175,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
   // (a) the request to Google is held open so we can read the page the instant it starts leaving; (b) a normal fast exit, then Back
   for (const how of ['Escape key', 'tap']) {
     { const { ctx } = await openCtx(browser, VPS[0]); let asked = ''; const p = await ctx.newPage();
-      // the request to Google is refused, so the page that tried to leave stays on screen: it must already be blank and untitled
-      await ctx.route(/^https:\/\/www\.google\.com\//, (r) => { asked = r.request().url(); r.abort(); });
+      // the request to Google is held for 4 s, so the page that is leaving is still on screen: it must already be blank and untitled
+      await ctx.route(/^https:\/\/www\.google\.com\//, (r) => { asked = r.request().url(); setTimeout(() => r.fulfill({ status: 200, contentType: 'text/html', body: '<title>g</title>' }).catch(() => {}), 4000); });
       await p.goto(U + '/'); await wait(p, 2500); const act = how === 'tap' ? p.click('#dock .leave', { noWaitAfter: true, timeout: 5000 }) : p.keyboard.press('Escape'); await wait(p, 1200); await act.catch(() => {});
       const mid = await p.evaluate(() => ({ t: document.title, v: document.documentElement.style.visibility }));
       const order = /document\.title = ''; document\.documentElement\.style\.visibility = 'hidden';[^\n]*location\.replace/.test(js);
