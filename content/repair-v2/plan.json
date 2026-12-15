@@ -276,7 +276,11 @@
    "title": "If someone handed you this book",
    "minutes": 7,
    "keyword": "my wife gave me a book about abusive men",
-   "keywords2": [],
+   "keywords2": [
+    "my wife sent me a book about abusive men",
+    "partner gave me a book about abuse",
+    "girlfriend gave me a book about abuse"
+   ],
    "decoder": [
     "weaponized-therapy-speak"
    ],
@@ -293,7 +297,11 @@
    "title": "How to use this book",
    "minutes": 7,
    "keyword": "",
-   "keywords2": [],
+   "keywords2": [
+    "book for people who are abusive",
+    "how to stop being abusive book",
+    "self help for abusive behavior"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
@@ -307,8 +315,13 @@
    "n": 7,
    "title": "Outside the US",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "help to stop being abusive uk",
+   "keywords2": [
+    "respect phoneline",
+    "men's referral service",
+    "perpetrator helpline uk",
+    "help for men who use violence"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
