@@ -268,7 +268,7 @@ def credits():
         if f.name in SKIP:
             continue
         h = S.read(f)
-        for m in re.finditer(r'<p class="named-by">(.*?)</p>', h, re.S):
+        for m in re.finditer(r'<p[^>]*>\s*(?:<small>)?\s*(Where the names? comes? from:.*?)</p>', h, re.S):
             c = re.sub(r"^\s*Where the names? comes? from:\s*", "", m.group(1))
             out.append((chapter_title(h), clean_inline(c), "feminine", chapter_title(h), f"/feminine/{f.stem}"))
     # "Terms and who coined them" pages in the remakes, and The Weighing's list in How to use this book.
@@ -358,6 +358,7 @@ ol.src>li{padding-left:24px;text-indent:-24px}ol.src>li>*{text-indent:0}
 .in{display:block;margin:8px 0 0;font-size:.875rem;line-height:1.55;color:var(--mut)}
 .in b{color:var(--paper);font-weight:600}.in a{color:var(--mut);text-decoration-color:var(--line2)}.in a:hover{color:var(--acc);text-decoration-color:currentColor}
 .alt{display:block;margin:8px 0 0;font-size:.875rem;line-height:1.55;color:var(--mut)}.alt i{font-style:normal;color:var(--fg)}
+.inb{display:block;margin:2px 0 4px;font-size:.875rem;color:var(--acc)}.found{margin:16px 0 0;padding:16px 20px;border:1px solid var(--line2);border-radius:12px;background:var(--raise);font-size:.9375rem;color:var(--mut)}.found b{color:var(--paper)}
 .terms .t{display:block;font-weight:650;font-size:1.0625rem;color:var(--paper)}
 .terms ul{list-style:none;margin:4px 0 0;padding:0}.terms ul li{margin:8px 0 0;padding-left:16px;border-left:1px solid var(--line2)}
 .brand{display:block;margin:0 -16px 24px;border-radius:0 0 16px 16px;overflow:hidden;background:#0a0e14}
@@ -410,6 +411,9 @@ heads.forEach(function(h){var e=h.nextElementSibling,any=false;[].forEach.call(e
 nT.textContent=fmt(t);nW.textContent=fmt(s);var f=w.length||b;[].forEach.call(document.querySelectorAll('.az'),function(z){z.hidden=!!f;});
 if(w.length&&shown.length<=400){var re=new RegExp(w.map(esc).join('|'),'gi');shown.forEach(function(li){mark(li,re);});}
 cnt.textContent=f?fmt(n)+' match'+(n==1?'':'es'):'';emp.hidden=!(f&&!n);
+var fd=document.getElementById('found'),seen={};if(w.length&&n){shown.forEach(function(li){li.getAttribute('data-b').split(' ').forEach(function(x){seen[x]=1;});});
+var names=[].slice.call(bk.options).filter(function(o){return o.value&&seen[o.value];}).map(function(o){return o.text;});
+fd.innerHTML='';var bb=document.createElement('b');bb.textContent='“'+q.value.trim()+'” appears in '+names.length+(names.length==1?' book':' books')+': ';fd.appendChild(bb);fd.appendChild(document.createTextNode(names.join(', ')+'.'));fd.hidden=false;}else fd.hidden=true;
 if(f&&!n)document.getElementById('eq').textContent=q.value.trim()||bk.options[bk.selectedIndex].text;}
 function fromHash(){var m=location.hash.match(/^#q=(.*)$/);if(m){q.value=decodeURIComponent(m[1].replace(/\+/g,' '));run();}}
 var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(function(){run();history.replaceState(null,'',q.value?'#q='+encodeURIComponent(q.value):location.pathname);},150);});
@@ -490,7 +494,8 @@ def build(write=True):
             tb.append(f'<h3 class="letter" id="n-{L.lower() if L != "#" else "num"}">{L}</h3><ol class="terms">')
         cl = "".join(f'<li>{c["text"]}{cites_html(c["where"])}</li>' for c in e["credits"].values())
         bs = sorted({b for c in e["credits"].values() for b in c["where"]})
-        tb.append(f'<li data-b="{" ".join(bs)}"><span class="t">{S.esc(e["term"])}</span><ul>{cl}</ul></li>')
+        inb = (f'<span class="inb">In {len(bs)}: ' + ", ".join(NAMES[b] for b in sorted(bs, key=lambda b: NAMES[b])) + "</span>") if len(bs) > 1 else ""
+        tb.append(f'<li data-b="{" ".join(bs)}"><span class="t">{S.esc(e["term"])}</span>{inb}<ul>{cl}</ul></li>')
     tb.append("</ol>")
     taz = "".join(f'<a href="#n-{L.lower() if L != "#" else "num"}">{L}</a>' for L in tletters)
 
@@ -532,6 +537,7 @@ def build(write=True):
             f'<select id="bk" aria-label="Show one book"><option value="">All books</option>{opts}</select></div>'
             '<p class="jump"><a href="#named">Who named what <span class="n" id="nT"></span></a><a href="#works">Works cited <span class="n" id="nW"></span></a>'
             '<span id="count" aria-live="polite"></span><span class="kbd" aria-hidden="true">/ to search</span></p></div>\n'
+            '<p class="found" id="found" aria-live="polite" hidden></p>\n'
             '<div class="empty" id="empty" hidden><p>Nothing matches <b id="eq"></b>. Try a surname or a single word. <button type="button" id="clr">Show everything</button></p></div>\n'
             '<h2 id="named">Who named what</h2>\n<p class="intro">The terms the books use, who coined or first described each one, and where it appears. '
             'Some ideas carry more than one credit because books word them differently.</p>\n'
