@@ -804,3 +804,7 @@ html[data-calm] .doors-cta .btn{min-height:56px;font-size:19px}
 .vh input,.vh textarea{font-size:16px}
 
 .lede>div{color:color-mix(in srgb,var(--paper) calc(var(--lit,1) * 100%),var(--muted))}
+
+/* below-the-fold sections are not laid out or painted until they near the screen; the size hints are their measured content heights, so the scroll height does not change */
+@media (max-width:767px){.about{content-visibility:auto;contain-intrinsic-size:auto 1069px}.support{content-visibility:auto;contain-intrinsic-size:auto 331px}.feedback{content-visibility:auto;contain-intrinsic-size:auto 48px}footer{content-visibility:auto;contain-intrinsic-size:auto 1011px}}
+@media (min-width:768px){.about{content-visibility:auto;contain-intrinsic-size:auto 903px}.support{content-visibility:auto;contain-intrinsic-size:auto 189px}.feedback{content-visibility:auto;contain-intrinsic-size:auto 48px}footer{content-visibility:auto;contain-intrinsic-size:auto 516px}}
