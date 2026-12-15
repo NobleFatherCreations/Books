@@ -5,7 +5,7 @@ chapter: 38
 title: "If you are dangerous"
 slug: "if-you-are-dangerous"
 source_html: "library/repair/index.html#BODIES[37]"
-word_count: 625
+word_count: 642
 key_concepts: ["The markers","What to do, in order","The two things that stop people doing this"]
 media_cue: null
 ---
@@ -44,9 +44,9 @@ One yes is enough to act on. Several is not a reason to read further; it is a re
 
 2 · Tell one person, now. The plain version: that you are worried about what you might do and you have left for the night. This is chapter thirty-five compressed into a single evening, and it is the step people skip.
 
-3 · If it is imminent, call emergency services. If you believe you might seriously hurt someone in the next hours, that is what the number is for, and calling it before rather than after is the entire difference. People do this. It is not unheard of and it is not treated as unheard of.
+3 · If it is imminent, call emergency services (911 in the US). If you believe you might seriously hurt someone in the next hours, that is what the number is for, and calling it before rather than after is the entire difference. People do this. It is not unheard of and it is not treated as unheard of.
 
-4 · If you are thinking about harming yourself: that is a medical emergency and it comes first, ahead of everything in this book. Emergency services, or a crisis line: most countries have one, they are free, they are answered by people who have taken this exact call many times, and you do not have to be in immediate danger to use one.
+4 · If you are thinking about harming yourself: that is a medical emergency and it comes first, ahead of everything in this book. Emergency services, or a crisis line (in the US, call or text 988 for the 988 Suicide & Crisis Lifeline): most countries have one, they are free, they are answered by people who have taken this exact call many times, and you do not have to be in immediate danger to use one.
 
 5 · Tomorrow, contact a service. A domestic-abuse organisation that runs perpetrator programmes, or your doctor. Say the plain sentence from chapter thirty-six.
 

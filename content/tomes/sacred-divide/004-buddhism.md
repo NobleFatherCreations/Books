@@ -5,7 +5,7 @@ chapter: 4
 title: "Buddhism"
 slug: "buddhism"
 source_html: "library/faith/buddhism.html"
-word_count: 18862
+word_count: 19288
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -94,7 +94,9 @@ Zazen (seated Zen meditation) at 5:30, forty minutes, and the first twenty are a
 
 Work practice: she scrubs the kitchen for two hours. She is a residential student, which means she pays a monthly fee and also works twenty hours a week, and she has never quite been able to say that sentence out loud to her sister without it sounding like something.
 
-At eleven she has dokusan, the private interview with the teacher. She raises, carefully, the thing about Peter — Peter who is a senior student and who put his hand on the back of a nineteen-year-old's neck at the summer sesshin (a multi-day silent retreat), twice, and who is on the board. The teacher listens with total attention and then says, gently, that she might look at where her reactivity is arising. She leaves the room and stands in the corridor and cannot locate what she is feeling, and then thinks that not being able to locate it is probably instructive.
+At eleven she has dokusan, the private interview with the teacher. She raises, carefully, the thing about Peter — Peter who is a senior student and who put his hand on the back of a nineteen-year-old's neck at the summer sesshin (a multi-day silent retreat), twice, and who is on the board.
+
+The teacher listens with total attention and then says, gently, that she might look at where her reactivity is arising. She leaves the room and stands in the corridor and cannot locate what she is feeling, and then thinks that not being able to locate it is probably instructive.
 
 Lunch is silent. She likes the silence. In the silence she notices that she has decided not to raise it again, and she notices that she reached this decision without any words being said to her, and she notices herself noticing, which is the trap she has never once found the edge of.
 
@@ -156,7 +158,9 @@ Buddhism has about 324 million adherents by Pew's 2020 count (Pew's 2012 report 
 
 Healthy practice here starts from the Vinaya's own accountability design, which provides public confession and expulsion rules for teachers 9. It includes centers that commissioned independent investigations of teacher misconduct, and engaged Buddhism (Buddhism applied to social and political questions), which confronts institutional complicity.
 
-Some of that standard is already on the record. Rigpa commissioned the independent Lewis Silkin investigation, whose report of August 2018 is cited on this page 6. Four women were ordained as bhikkhunis (fully ordained nuns) in Perth in 2009 13, and Dhammananda Bhikkhuni, ordained in Sri Lanka in 2003, became Thailand's first fully ordained Theravada nun 14. Thai authorities charged officials of the National Office of Buddhism with embezzling temple funds in 2018 5. Each is a place where the tradition met the standard this page applies, and each is recorded here as credit.
+Some of that standard is already on the record. Rigpa commissioned the independent Lewis Silkin investigation, whose report of August 2018 is cited on this page 6. Four women were ordained as bhikkhunis (fully ordained nuns) in Perth in 2009 13, and Dhammananda Bhikkhuni, ordained in Sri Lanka in 2003, became Thailand's first fully ordained Theravada nun 14.
+
+Thai authorities charged officials of the National Office of Buddhism with embezzling temple funds in 2018 5. Each is a place where the tradition met the standard this page applies, and each is recorded here as credit.
 
 Why this matters to you
 
@@ -412,7 +416,7 @@ Before you read
 
 Rules with a history. Each card asks the same three questions: what was this rule originally for, has that reason expired, and who benefits from the rule continuing anyway?
 
-#### Merit economics — giving as karmic purchase
+### Merit economics — giving as karmic purchase
 
 Origin. Dana was the material basis of a mendicant order that owned nothing; merit-transfer teaching developed as monasticism institutionalized under royal patronage. ACADEMIC SOURCE
 
@@ -422,7 +426,7 @@ Why that reason expired. Monasteries are now landholders and, in some countries,
 
 Who benefits now. Monastic hierarchies and temple administrations benefit, and in state-sangha countries so do the governments that appoint them.
 
-#### Ego and attachment as diagnostic categories
+### Ego and attachment as diagnostic categories
 
 Origin. It is core doctrine, ancient and philosophically serious, that craving and self-clinging are the roots of suffering. ACADEMIC SOURCE
 
@@ -432,7 +436,7 @@ Why that reason expired. It is weaponized when a teacher applies it to a student
 
 Who benefits now. Any teacher who would not survive scrutiny benefits. The doctrine was designed for you to use on yourself; its abuse is that someone else now uses it on you.
 
-#### Lapsed full ordination for women
+### Lapsed full ordination for women
 
 Origin. The bhikkhuni lineage lapsed in Theravada centuries ago, and the eight garudhammas (eight special rules for nuns) subordinate nuns to monks regardless of seniority. OFFICIAL POLICY
 
@@ -442,7 +446,7 @@ Why that reason expired. The Buddha ordained women. Revivals have occurred and a
 
 Who benefits now. Monastic hierarchies benefit, because they keep resources, seniority, and authority male. Nuns' institutions remain chronically underfunded. ACADEMIC SOURCE
 
-#### Funeral and memorial monopoly (Japan's danka system)
+### Funeral and memorial monopoly (Japan's danka system)
 
 Origin. In the Tokugawa era every household was compelled to register with a temple. ACADEMIC SOURCE
 
@@ -506,6 +510,10 @@ Before you read
 
 A fixed checklist of thirty influence and control patterns from research on coercive control and social psychology, applied here to institutions rather than to individual people. Every entry carries an evidence grade. The grade matters more than the name of the technique: Codified or Documented means there is a paper trail; Contested means the claim is disputed.
 
+"Coercive control" is Evan Stark's term (Coercive Control, 2007).
+
+Every grade on these pages is my own judgment as of December 2026, made from the sources listed on the page. A grade is not a court finding or a researcher's verdict, and a source for each grade is still being added. These grades haven't been reviewed yet, and the institutions haven't been asked to reply.
+
 Thirty named techniques from domestic-abuse and social-psychology research, applied to institutions, in the eight stages of the cycle. Each carries an evidence grade for this tradition.
 
 How the 30 techniques are established here
@@ -526,6 +534,8 @@ What it asks of you: You arrived in pain and were handed an explanation. Notice 
 
 #### 1 · Love Bombing
 
+Where the name comes from: Term traced to 1970s Unification Church recruiting; described by Margaret Singer, Cults in Our Midst (1995).
+
 Overwhelming affection on arrival to create emotional dependency before terms are revealed.
 
 How it shows here
@@ -543,6 +553,8 @@ The counter. A system can reduce some suffering while creating another kind. If 
 Evidence grade. Cultural Center and temple welcome is local practice; convert sanghas set their own tone with no oversight.
 
 #### 2 · Weaponized Generosity
+
+Where the name comes from: Name used in this record. Related research: reciprocity, Robert Cialdini, Influence (1984).
 
 Giving help that installs unspoken obligation.
 
@@ -572,6 +584,8 @@ What it asks of you: A goal with no definition cannot be reached, and a teacher 
 
 #### 3 · Future Faking
 
+Where the name comes from: A popular term from writing on narcissistic abuse; no single documented originator.
+
 Promising a future that keeps you invested but never has to arrive.
 
 How it shows here
@@ -593,6 +607,8 @@ The counter. Difficulty is not the problem. Unfalsifiability is. If every failur
 Evidence grade. Taught Enlightenment as an undefined and deferred goal is taught doctrine; retrieval framing is teacher practice.
 
 #### 4 · Hoovering
+
+Where the name comes from: A popular term from abuse-recovery writing, after the Hoover vacuum; no single documented originator.
 
 Pulling someone back after they've started to leave, through guilt, love, or fear.
 
@@ -624,6 +640,8 @@ What it asks of you: A standard where any objection proves you are not there yet
 
 #### 5 · Devaluation
 
+Where the name comes from: Idealization and devaluation: Otto Kernberg (1975).
+
 Reducing your sense of worth so you become dependent on the institution for identity.
 
 How it shows here
@@ -646,6 +664,8 @@ Evidence grade. Taught Suffering, craving, and ignorance as the member's conditi
 
 #### 6 · Gaslighting
 
+Where the name comes from: Named after Patrick Hamilton's play Gas Light (1938).
+
 Making you doubt your own experience so you trust the institution's interpretation instead.
 
 How it shows here
@@ -667,6 +687,8 @@ The counter. Self-examination is useful until it is used to silence accurate per
 Evidence grade. Cultural Reclassifying a student's complaint as ego is teacher practice, not doctrine — the Vinaya in fact prescribes the opposite. (sourced)
 
 #### 7 · Double Bind
+
+Where the name comes from: Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956).
 
 A trap where both options lead to compliance. No exit serves you.
 
@@ -693,6 +715,8 @@ Report misconduct and hear about your projections, your father issues, your inab
 What it asks of you: 'Crazy wisdom' (unconventional teacher behavior presented as teaching) is invoked to explain conduct that serves the teacher; this page records no case of it explaining a teacher doing something inconvenient to himself.
 
 #### 8 · Intermittent Reinforcement
+
+Where the name comes from: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957).
 
 Unpredictable reward that creates addictive emotional dependency.
 
@@ -748,6 +772,8 @@ Evidence grade. Cultural The entry describes how centers and teachers use terms 
 
 #### 11 · Projection
 
+Where the name comes from: From Sigmund Freud's psychoanalytic theory.
+
 Accusing the outside world of the exact thing the institution practices.
 
 How it shows here
@@ -767,6 +793,8 @@ The counter. That teaching becomes projection when aimed only at the less powerf
 Evidence grade. Cultural The entry describes teachers and sanghas who turn the teaching on ego and anger against critics while exempting themselves. That is behavior at individual centers.
 
 #### 12 · DARVO
+
+Where the name comes from: Term coined by Jennifer J. Freyd (1997).
 
 Deny the wrongdoing. Attack the person who raised it. Reverse victim and offender.
 
@@ -818,6 +846,8 @@ What it asks of you: If your teacher were wrong, who in your community is struct
 
 #### 14 · Isolation
 
+Where the name comes from: Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (1984).
+
 Shrinking your world until the only voices you hear are inside the system.
 
 How it shows here
@@ -839,6 +869,8 @@ The counter. Solitude is not the same as isolation. Practice becomes isolating w
 Evidence grade. Contested Community insularity varies from negligible in cultural Buddhism to substantial in residential convert centers.
 
 #### 15 · Triangulation
+
+Where the name comes from: Murray Bowen, family systems theory (1966).
 
 Inserting intermediaries between you and the thing you came for, so the institution is always in the middle.
 
@@ -872,6 +904,8 @@ What it asks of you: When your refusal to give is framed as spiritual immaturity
 
 #### 16 · Flying Monkeys
 
+Where the name comes from: A popular term from abuse-recovery writing, after the winged monkeys in L. Frank Baum's The Wonderful Wizard of Oz (1900).
+
 The community enforces the institution's norms without being asked — mobilized by culture, not memos.
 
 How it shows here
@@ -891,6 +925,8 @@ The counter. Help becomes FLYING MONKEY behavior when the group’s emotional ad
 Evidence grade. Cultural The phrases senior students use (“attached to anger,” “don't create division”) borrow taught vocabulary, but the entry describes what senior students do to a complainant, which is community practice.
 
 #### 17 · Smear Campaign
+
+Where the name comes from: Name used in this record. Related research: attacks on reputation in Heinz Leymann's mobbing research (1990).
 
 Rewriting your character after departure to protect the institution from the implications of your leaving.
 
@@ -912,6 +948,8 @@ Evidence grade. Cultural The labels used against critics (angry, attached, egoic
 
 #### 18 · Silent Treatment / Stonewalling
 
+Where the name comes from: Stonewalling is one of John Gottman's "Four Horsemen" (Why Marriages Succeed or Fail, 1994).
+
 Refusing to engage with legitimate questions in order to maintain control.
 
 How it shows here
@@ -931,6 +969,8 @@ The counter. Non-reactivity becomes stonewalling when it protects the teacher fr
 Evidence grade. Cultural Non-reactivity, careful speech and compassionate process are taught values, but the entry describes delaying action on a report, which is practice at individual centers.
 
 #### 19 · Manufactured Consent
+
+Where the name comes from: Edward Herman and Noam Chomsky, Manufacturing Consent (1988), after Walter Lippmann, Public Opinion (1922).
 
 Creating the appearance of choice when the conditions of choice were shaped before you could evaluate them.
 
@@ -952,6 +992,8 @@ Evidence grade. Cultural The entry draws on taught vocabulary (refusal and resis
 
 #### 20 · Trauma Bonding
 
+Where the name comes from: Traumatic bonding: Donald Dutton and Susan Painter (1981).
+
 The wound and the bandage come from the same hand.
 
 How it shows here
@@ -971,6 +1013,8 @@ The counter. Reducing suffering becomes TRAUMA BONDING when the method repeatedl
 Evidence grade. Cultural The diagnosis of suffering as craving, ego and attachment is taught, but the entry describes the bond formed when meditation, sangha and retreats are offered as the relief, which is practice at individual centers.
 
 #### 21 · Learned Helplessness
+
+Where the name comes from: Martin Seligman and Steven Maier (1967).
 
 Teaching you that your own judgment is unreliable until you stop trusting it entirely.
 
@@ -1032,6 +1076,8 @@ Evidence grade. Cultural The entry describes teachers treating students as spiri
 
 #### 24 · Identity Erosion
 
+Where the name comes from: Name used in this record. Related research: perspecticide, Evan Stark (2007) and Lisa A. Fontes, Invisible Chains (2015).
+
 Gradually replacing your identity with a role the institution provides, until you can't separate who you are from where you belong.
 
 How it shows here
@@ -1053,6 +1099,8 @@ The counter. Non-self becomes IDENTITY EROSION when it is used before a stable s
 Evidence grade. Cultural Non-self and the treatment of desire, anger and attachment as problems to transcend are taught doctrine, but the entry's claim is that the doctrine is applied to disable a student's protection, which is practice at individual centers.
 
 #### 25 · Spiritual Bypassing
+
+Where the name comes from: Term coined by the psychologist John Welwood (1984).
 
 Using spiritual language to avoid engaging with real pain, real questions, and real accountability.
 
@@ -1077,6 +1125,8 @@ The counter. Nonattachment becomes SPIRITUAL BYPASSING when it invalidates accur
 Evidence grade. Taught Attachment framing applied to grief and anger, taught widely in convert communities.
 
 #### 26 · Financial Control
+
+Where the name comes from: Economic abuse: the Duluth Power and Control Wheel (1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008).
 
 Extracting money through spiritual obligation while offering no transparency about where it goes.
 
@@ -1176,6 +1226,8 @@ Evidence grade. Cultural The entry describes centers filling a critic's place wi
 
 #### 30 · Plausible Deniability
 
+Where the name comes from: US covert-action doctrine, National Security Council directive NSC 10/2 (1948).
+
 The institution is never responsible, because the authority is attributed to the dharma, the lineage, or skillful means, none of which is available for cross-examination.
 
 How it shows here
@@ -1212,7 +1264,7 @@ How the techniques connect into cycles. A single practice can look harmless on i
 
 The seven loops below show how the practices connect, so that each step makes the next one easier and the last step feeds the first. The loops are analysis built from findings recorded elsewhere on this page PATTERN OBSERVED; each step names the section or technique where its fact is recorded.
 
-#### 1 · Money to Doctrine to Money
+### 1 · Money to Doctrine to Money
 
 Merit teaching converts your rebirth into a donation schedule, and it is taught by the institutions that receive the donations.
 
@@ -1236,7 +1288,7 @@ Where it could be broken, and by whom. It weakens wherever the money becomes vis
 
 An example from this page. Officials of Thailand's National Office of Buddhism were charged in 2018 with embezzling state funds meant for temples, and a former head of the office was sentenced to 94 years for fraud (sections 8 and 19).
 
-#### 2 · Fear to Dependence to Fear
+### 2 · Fear to Dependence to Fear
 
 Samsara and karmic consequence are installed as the diagnosis, and relief comes through practice supervised by the diagnosing teacher.
 
@@ -1260,7 +1312,7 @@ Where it could be broken, and by whom. It weakens where a student can test the t
 
 An example from this page. In the day described in section 2, Grace raises her concern about a senior student, and the teacher tells her gently that she might look at where her reactivity is arising.
 
-#### 3 · Children to Members to Children
+### 3 · Children to Members to Children
 
 Child ordination and temple registration attach identity before evaluation, and they are transmitted by household.
 
@@ -1284,7 +1336,7 @@ Where it could be broken, and by whom. It weakens where affiliation waits for th
 
 An example from this page. The Japanese funeral monopoly is the clearest case: families face very high fees and cannot easily change temples without abandoning their ancestors' graves (section 10).
 
-#### 4 · Aid to Legitimacy to Leverage to Aid
+### 4 · Aid to Legitimacy to Leverage to Aid
 
 State-aligned sangha bodies trade legitimacy for licensing and protection, and the licensing preserves the alignment.
 
@@ -1308,7 +1360,7 @@ Where it could be broken, and by whom. It weakens where courts and regulators ca
 
 An example from this page. The National Office of Buddhism administers Thailand's temple funds, and its former head was sentenced to 94 years for fraud (sections 19 and 22).
 
-#### 5 · Unpaid Labor to Assets to Power to More Labor
+### 5 · Unpaid Labor to Assets to Power to More Labor
 
 Work-exchange labor and merit donations build centres and temples that the practitioners never own.
 
@@ -1332,7 +1384,7 @@ Where it could be broken, and by whom. It weakens where labor is scheduled as la
 
 An example from this page. Grace in section 2 is a residential student who pays a monthly fee and also works twenty hours a week.
 
-#### 6 · Scandal to Removal to Reform Theatre to Continuity
+### 6 · Scandal to Removal to Reform Theatre to Continuity
 
 A teacher is removed, the lineage continues, the students who reported are gone, and the Vinaya still is not used.
 
@@ -1356,7 +1408,7 @@ Where it could be broken, and by whom. Section 20 names the change that would br
 
 An example from this page. The Charity Commission's inquiry found that Rigpa's former trustees had failed to act on what they knew (sections 8 and 19).
 
-#### 7 · Persecution to Solidarity to Insulation to Unaccountability
+### 7 · Persecution to Solidarity to Insulation to Unaccountability
 
 Colonial suppression and communist destruction were real. This page records no instance of either being cited against a critic, so the loop is a pattern observed, not a documented finding.
 
@@ -1742,11 +1794,11 @@ Question 1 of 6
 
 The Vinaya contains public confession and expulsion procedures for teacher misconduct. Ask your center why it did not use them.
 
-#### Why this is asked
+### Why this is asked
 
 The tradition wrote its own accountability system over two thousand years ago. The question asks why centers waited for outside investigators instead of using it.
 
-#### Example already on this page
+### Example already on this page
 
 The history section records that the Vinaya established public confession and expulsion rules around 400 BCE. It adds that what was missing "was anyone willing to apply it to the person it was written for."
 
@@ -1754,11 +1806,11 @@ Question 2 of 6
 
 If a complaint can always be reclassified as the complainant's ego, what evidence could ever establish that a teacher did something wrong?
 
-#### Why this is asked
+### Why this is asked
 
 If every complaint can be reframed as the complainant's own ego, then no evidence could ever establish misconduct. The question points out that the reframing makes the teacher unaccountable.
 
-#### Example already on this page
+### Example already on this page
 
 The forefront section calls this "a specific inversion": ideas about ego applied to a student's complaint by the teacher it concerns.
 
@@ -1766,11 +1818,11 @@ Question 3 of 6
 
 The Buddha ordained women. Ask the monk who says the lineage cannot be restored who benefits from it staying broken.
 
-#### Why this is asked
+### Why this is asked
 
 If the tradition's founder ordained women, the barrier is historical rather than doctrinal. The question asks who benefits from leaving the lineage broken.
 
-#### Example already on this page
+### Example already on this page
 
 The who-gets-hurt table lists nuns and female practitioners "denied full ordination, seniority, and resources," and the branches table records that full ordination of women is not recognized in Thailand.
 
@@ -1778,11 +1830,11 @@ Question 4 of 6
 
 Ask your center for its financial statements and its safeguarding policy. Note whether the request is treated as a spiritual failing.
 
-#### Why this is asked
+### Why this is asked
 
 Asking for a safeguarding policy is a normal request of any organization that hosts vulnerable people. The question asks you to notice whether it is treated as a spiritual failing.
 
-#### Example already on this page
+### Example already on this page
 
 The law table records the Charity Commission's 2020 finding that Rigpa's former trustees "had failed to act" 6, after an independent investigation found that its founder had abused students.
 
@@ -1790,11 +1842,11 @@ Question 5 of 6
 
 In your tradition's own analysis, who has more attachment — the student setting a boundary, or the teacher who needs the boundary gone?
 
-#### Why this is asked
+### Why this is asked
 
 The tradition's own analysis of attachment can be applied to both sides. The question asks who is more attached: the student setting a boundary, or the teacher who needs it gone.
 
-#### Example already on this page
+### Example already on this page
 
 The cases section records the Rigpa investigation into Sogyal Rinpoche's abuse of students. The forefront section notes that the objection is to a teacher applying ideas about ego to a student's complaint.
 
@@ -1802,11 +1854,11 @@ Question 6 of 6
 
 If giving improves your rebirth, ask why the beneficiary is always an institution that can be audited and rarely is.
 
-#### Why this is asked
+### Why this is asked
 
 Merit-making turns giving into a spiritual transaction. The question asks why the receiving institution so rarely shows where the gift went.
 
-#### Example already on this page
+### Example already on this page
 
 The cases section records that officials of Thailand's National Office of Buddhism were charged with embezzling temple funds, and that a former head was sentenced to 94 years for fraud 5.
 
@@ -1904,7 +1956,7 @@ Organizations that can help, each checked directly against its own site, with th
 
 Checked 2026-09-27.
 
-#### Faith to Faithless
+### Faith to Faithless
 
 People leaving high-control religion
 
@@ -1912,7 +1964,7 @@ UK
 
 0800 448 0748 (freephone; Monday 10:00–13:00, Wednesday 10:00–13:00, Thursday 16:00–19:00 UK time) 15
 
-#### Recovering from Religion
+### Recovering from Religion
 
 People questioning or leaving faith
 
@@ -1920,7 +1972,7 @@ US, Canada and online
 
 (844) 368-2848 16
 
-#### ICSA
+### ICSA
 
 Former members of high-control groups; families
 
@@ -1928,7 +1980,7 @@ International
 
 Via website 17
 
-#### NAPAC
+### NAPAC
 
 Adult survivors of childhood abuse
 

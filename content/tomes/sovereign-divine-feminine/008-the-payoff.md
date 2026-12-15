@@ -18,7 +18,7 @@ Also known as: cost of emotional abuse, what manipulators want, extraction
 
 This chapter ends the fog by naming the true economy of manipulation: extraction.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -262,7 +262,7 @@ Make sure it includes you.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

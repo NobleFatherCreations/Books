@@ -5,7 +5,7 @@ chapter: 37
 title: "Family Scripts"
 slug: "family-scripts"
 source_html: "library/feminine/family-scripts.html"
-word_count: 1302
+word_count: 1321
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: family scapegoat, enmeshment, toxic family, golden child
 
 This chapter teaches you how family systems weaponize love through guilt, obligation, and role-locking-so you stop interpreting “pressure” as love and start reading it as a script.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -73,6 +73,8 @@ On this page (21)
 ## The Mission
 
 This chapter teaches you how family systems weaponize love through guilt, obligation, and role-locking-so you stop interpreting “pressure” as love and start reading it as a script.
+
+Where the names come from: “Parentified” comes from the family therapists Ivan Boszormenyi-Nagy and Geraldine Spark (Invisible Loyalties, 1973).
 
 You will learn how to refuse the Duty Leash
 
@@ -410,7 +412,7 @@ Say “next” and I’ll do Chapter 37: Love Without Self- Abandonment (one cha
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

@@ -5,7 +5,7 @@ chapter: 13
 title: "THE BODY COPYCAT"
 slug: "the-body-copycat"
 source_html: "library/children/the-body-copycat.html"
-word_count: 1670
+word_count: 1680
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
@@ -24,7 +24,7 @@ For grown-ups, also known as: mirroring, copycat behavior, fake closeness
 
 Sometimes a person copies how you move and talk so you feel close to them fast. Copying is not the same as caring. Watch what they do over time.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -70,7 +70,7 @@ Uncomfortable (in this specific case) is what happens when you realize the safet
 
 The Body Copycat works through two mechanisms:
 
-Mirroring: Humans are neurologically wired to feel connection with people who reflect their behavior. When someone mirrors your posture, your gesture, your speech rhythm, your energy — your brain says this person is like me, which makes trust and comfort faster than any words could. Bryant does this on purpose. He’s studied it. He knows that three to five seconds after you make a gesture, mirroring it makes the person feel understood without knowing why.
+Mirroring: Humans are wired to feel connection with people who reflect their behavior (the psychologists Tanya Chartrand and John Bargh showed this in 1999). When someone mirrors your posture, your gesture, your speech rhythm, your energy — your brain says this person is like me, which makes trust and comfort faster than any words could. Bryant does this on purpose. He’s studied it. He knows that three to five seconds after you make a gesture, mirroring it makes the person feel understood without knowing why.
 
 Space Invasion: Once the mirroring has established comfort, a slow reduction of physical distance follows. Not dramatic enough to trigger discomfort — just enough to establish closeness that wasn’t fully earned.
 
@@ -202,6 +202,6 @@ Parent and child: Have you ever felt unusually comfortable with someone, quickly
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

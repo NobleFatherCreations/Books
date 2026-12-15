@@ -5,7 +5,7 @@ chapter: 20
 title: "THE UNFAIR CLUBHOUSE"
 slug: "the-unfair-clubhouse"
 source_html: "library/children/the-unfair-clubhouse.html"
-word_count: 1759
+word_count: 1763
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
@@ -24,7 +24,7 @@ For grown-ups, also known as: cliques, high-control groups, unfair group rules
 
 Some groups have unfair rules that say you can only belong if you obey. A good group lets you ask questions, have other friends, and say no.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -64,7 +64,7 @@ Tightness is what happens when a group’s rules start to feel less like structu
 
 The Unfair Clubhouse is what researchers call a high-control group — a group that uses belonging as leverage to control its members’ behavior, thinking, and access to information.
 
-It exists on a spectrum. At the mild end: a clique with entrance requirements and social gatekeeping. At the intense end: something closer to what psychologists call the BITE model — Behavior control, Information control, Thought control, Emotion control.
+It exists on a spectrum. At the mild end: a clique with entrance requirements and social gatekeeping. At the intense end: something closer to what the cult researcher Steven Hassan calls the BITE model — Behavior control, Information control, Thought control, Emotion control.
 
 Bryant’s study group sits somewhere in the middle of that spectrum. The BITE elements:
 
@@ -224,6 +224,6 @@ Parent and child: Have you ever been part of a group — at work, in a social se
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

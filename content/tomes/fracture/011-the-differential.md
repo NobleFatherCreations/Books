@@ -5,7 +5,7 @@ chapter: 11
 title: "The Differential"
 slug: "the-differential"
 source_html: "library/fracture/the-differential.html"
-word_count: 6620
+word_count: 6634
 key_concepts: ["In plain words","The Shape of the Differential","Black America and the Accumulated Architecture","Indigenous America and the Ongoing Structure","Latino and Latina Communities: The Labor That Feeds the Architecture","Asian American Communities: The Myth That Divides","Disabled Americans and the Default Exclusion","Women and the Uncompensated Labor"]
 media_cue: null
 ---
@@ -18,13 +18,13 @@ Also known as: racial wealth gap, inequality by race and gender, disproportionat
 
 Where the extraction lands hardest.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
 Episode 10 shows where the extraction lands hardest: how race, disability, age, gender and geography change who carries the cost.
 
-Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial or tax advice. Full notice.
+Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial, tax, medical or therapeutic advice. Full notice.
 
 On this page (15)
 
@@ -122,7 +122,7 @@ When racial apartheid became illegal, the architecture shifted. It extracted thr
 
 When women were excluded from the wage labor force, the architecture extracted through unpaid domestic labor, reproductive coercion, and legal subordination.
 
-When women entered the wage labor force, it continued to extract—through the wage gap, the maternal penalty, the second shift, and the capture of women into caring professions whose social value was systematically underpriced.
+When women entered the wage labor force, it continued to extract—through the wage gap, the maternal penalty, the second shift (Arlie Hochschild’s name for the unpaid housework waiting after a paid workday), and the capture of women into caring professions whose social value was systematically underpriced.
 
 The same pattern applies to every community I’ll walk today. The architecture adapts. The extraction shifts form. The underlying differential remains.
 
@@ -474,6 +474,6 @@ The book itself notes that sources are not yet attached to this episode. See the
 
 - The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Loop The machine that learns you: algorithms, ad auctions and dark patterns

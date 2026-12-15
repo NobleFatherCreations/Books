@@ -5,7 +5,7 @@ chapter: 22
 title: "DARVO"
 slug: "darvo"
 source_html: "library/feminine/darvo.html"
-word_count: 898
+word_count: 925
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Quick-Start","S — Spot — Name the tactic","D - Deny","A - Attack"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: DARVO, deny attack reverse victim and offender, blame shifting, p
 
 This chapter teaches you the most destabilizing accountability-escape sequence: DARVO.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -74,13 +74,15 @@ On this page (21)
 
 This chapter teaches you the most destabilizing accountability-escape sequence: DARVO.
 
+Where the names come from: The psychologist Jennifer Freyd named DARVO in 1997.
+
 You will learn to recognize it fast, stop trying to “win,” and protect yourself from the role reversal where you become the villain for naming harm.
 
 ### Mirror Scene
 
-You catch them.
+Maybe you catch them in something.
 
-Or you confront them.
+Maybe you finally name what happened, in a moment that felt safe enough to try.
 
 You say: “You lied.”
 
@@ -282,7 +284,7 @@ You do not have to stay inside a story where you are the villain for telling the
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

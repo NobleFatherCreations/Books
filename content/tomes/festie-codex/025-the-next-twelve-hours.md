@@ -18,7 +18,7 @@ Also known as: what to do after sexual assault, sexual assault at festivals, rap
 
 The One Chapter Written for After
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -188,11 +188,17 @@ Tonic Immobility · Fragmentation · The Disclosure Cost
 
 Short. This one is load-bearing, and then straight into the protocols.
 
-Tonic immobility is the involuntary freeze response — a temporary, reflexive paralysis observed across many species under inescapable threat, and documented in a large share of sexual assault survivors, with studies of acute-presenting patients commonly finding it in the majority. It is not consent, it is not compliance, and it is not something anyone chooses. It is a brainstem-level response that arrives without permission and very often cannot be overridden by any amount of will. This matters here for one reason above all others: “I didn’t fight” and “I didn’t say no” are the two sentences that keep people out of hospitals, and neither one means what the person saying it believes it means.
+Tonic immobility is the involuntary freeze response — a temporary, reflexive paralysis observed across many species under inescapable threat, and documented in a large share of sexual assault survivors, with studies of acute-presenting patients commonly finding it in the majority. It is not consent, it is not compliance, and it is not something anyone chooses.
 
-Fragmentation is the finding that memory encoded under extreme stress, intoxication, or both is frequently stored non-narratively — in sensory pieces, out of order, with gaps — and that this is the expected pattern rather than a sign that nothing happened or that the person is unreliable. Investigators trained in trauma-informed interviewing are taught to expect exactly this. The ordinary experience of it, from inside, is Frankie’s loop: a low ceiling, a pattern of light, a gap with things in it. The absence of a clean narrative is not a reason to disqualify yourself, and it is the most common single reason people disqualify themselves.
+It is a brainstem-level response that arrives without permission and very often cannot be overridden by any amount of will. This matters here for one reason above all others: “I didn’t fight” and “I didn’t say no” are the two sentences that keep people out of hospitals, and neither one means what the person saying it believes it means.
 
-The disclosure cost is the plainest of the three. Every study of reporting arrives in the same place: people weigh, rationally, what telling will cost them — being disbelieved, being investigated themselves, losing a community, losing a scene, losing a job, losing an immigration position, having their substance use become the subject. Those costs are real, they are unevenly distributed exactly as Chapter 14 described, and a chapter that told you to report would be pretending otherwise. So this one does not. It tells you how to keep the options open while you decide whether you want any of them.
+Fragmentation is the finding that memory encoded under extreme stress, intoxication, or both is frequently stored non-narratively — in sensory pieces, out of order, with gaps — and that this is the expected pattern rather than a sign that nothing happened or that the person is unreliable.
+
+Investigators trained in trauma-informed interviewing are taught to expect exactly this. The ordinary experience of it, from inside, is Frankie’s loop: a low ceiling, a pattern of light, a gap with things in it. The absence of a clean narrative is not a reason to disqualify yourself, and it is the most common single reason people disqualify themselves.
+
+The disclosure cost is the plainest of the three. Every study of reporting arrives in the same place: people weigh, rationally, what telling will cost them — being disbelieved, being investigated themselves, losing a community, losing a scene, losing a job, losing an immigration position, having their substance use become the subject.
+
+Those costs are real, they are unevenly distributed exactly as Chapter 14 described, and a chapter that told you to report would be pretending otherwise. So this one does not. It tells you how to keep the options open while you decide whether you want any of them.
 
 That is enough. Into the protocols.
 
@@ -228,7 +234,9 @@ A small number of things run out. They are medical and they are mechanical and t
 
 These windows are typical rather than universal — services, laws and timeframes vary by country, state and facility — so the operative instruction is not to memorize them but to call the hotline and ask what applies where you physically are, because they will know and it takes four minutes.
 
-Toxicology — the tightest clock, usually hours. If there is any chance you were given something, this is the window that closes first and fastest. Many substances used in drug-facilitated assault clear the body within roughly twelve to seventy-two hours, some far sooner, and a urine sample collected early is the only way to catch them. If you do one time-sensitive thing today, it is this. And note: standard hospital drug screens are not the same test — you have to say specifically that you may have been drugged so the right panel is run.
+Toxicology — the tightest clock, usually hours. If there is any chance you were given something, this is the window that closes first and fastest. Many substances used in drug-facilitated assault clear the body within roughly twelve to seventy-two hours, some far sooner, and a urine sample collected early is the only way to catch them.
+
+If you do one time-sensitive thing today, it is this. And note: standard hospital drug screens are not the same test — you have to say specifically that you may have been drugged so the right panel is run.
 
 Forensic evidence collection — commonly up to five days, sometimes seven. Sooner yields more, but “sooner” is a preference, not a cutoff, and people present on day four and still have evidence collected. Showering, changing, sleeping and eating do not disqualify you.
 
@@ -270,11 +278,15 @@ PROTOCOL 4 — THE FESTIVAL PROBLEM
 
 Everything above is harder at a festival, for reasons that are specific and worth naming one at a time, because each has a different fix.
 
-You were using, and you think that disqualifies you. It does not. Not medically — clinicians treat and collect regardless. Not legally, in the sense that being intoxicated is not consent in any jurisdiction, and incapacity is the basis of the offense rather than a defense against it. What is real is the fear, and the fear is doing more work than the law is. Tell the medical staff exactly what you took, because it affects your care and the toxicology panel they run, and because they are not there to investigate you. If you are worried about law enforcement specifically, that is a separate question with a separate answer: ask for the exam as a non-report, and ask the hotline about amnesty in that state before you go.
+You were using, and you think that disqualifies you. It does not. Not medically — clinicians treat and collect regardless. Not legally, in the sense that being intoxicated is not consent in any jurisdiction, and incapacity is the basis of the offense rather than a defense against it. What is real is the fear, and the fear is doing more work than the law is.
+
+Tell the medical staff exactly what you took, because it affects your care and the toxicology panel they run, and because they are not there to investigate you. If you are worried about law enforcement specifically, that is a separate question with a separate answer: ask for the exam as a non-report, and ask the hotline about amnesty in that state before you go.
 
 The hospital is ninety minutes away and may not have anyone trained. This is the single most common practical failure and it is entirely avoidable: call before you drive. The hotline, or the state coalition, will tell you which facility in that region actually has a SANE or SAFE examiner on shift. Driving to the nearest hospital is the intuitive move and it is frequently the wrong one — arriving somewhere with no trained examiner can mean a long wait, a transfer, or a worse exam.
 
-Your ride leaves Monday. Say it out loud to whoever is helping, early, because it is a solvable logistics problem and it silently drives enormous numbers of decisions. Options that exist: your ride leaves without you and you fly; you leave the festival now and the weekend is over; someone drives you home later; you stay one extra night in a motel near the hospital. Money is a real constraint and this is exactly what the “leave-early money” from Chapter 6 is for, and if there is none, victim compensation programs in many states reimburse travel and lodging related to a forensic exam.
+Your ride leaves Monday. Say it out loud to whoever is helping, early, because it is a solvable logistics problem and it silently drives enormous numbers of decisions. Options that exist: your ride leaves without you and you fly; you leave the festival now and the weekend is over; someone drives you home later; you stay one extra night in a motel near the hospital.
+
+Money is a real constraint and this is exactly what the “leave-early money” from Chapter 6 is for, and if there is none, victim compensation programs in many states reimburse travel and lodging related to a forensic exam.
 
 The festival’s incident report is not evidence collection and is not a police report. Telling festival staff is worth doing — it can get him removed, it creates a record across years, it triggers whatever safety response the event has — and it is the correct thing to do for the next person. But it does no medical or forensic work whatsoever, and a festival that takes your statement has not preserved anything. Do it in addition, not instead.
 
@@ -370,15 +382,21 @@ It is: change what you do from here. Ask. Out loud. Every time. Accept that aski
 
 Studio Debut — Woke The Whole Camp And Asked The Wrong Question First
 
-Twenty-two, and it is not the assailant — it is the friend. Wakes the whole camp. Asks what she took within the first four minutes, because it seems relevant and because they are frightened. Goes to find him at nine in the morning with two other people. Posts a story at eleven with no name in it that everybody decodes by noon. Deletes the group thread later that week “so it isn’t out there.” Every single action taken out of genuine love, at speed, by a person who has never been taught a single thing about this and is doing the only things that feel like doing something. The Studio Debut is the reason Protocol 5 exists, and it is the most common failure in this entire chapter, and it is committed almost exclusively by people who would take a bullet for the person they are harming.
+Twenty-two, and it is not the assailant — it is the friend. Wakes the whole camp. Asks what she took within the first four minutes, because it seems relevant and because they are frightened. Goes to find him at nine in the morning with two other people. Posts a story at eleven with no name in it that everybody decodes by noon. Deletes the group thread later that week “so it isn’t out there.”
+
+Every single action taken out of genuine love, at speed, by a person who has never been taught a single thing about this and is doing the only things that feel like doing something. The Studio Debut is the reason Protocol 5 exists, and it is the most common failure in this entire chapter, and it is committed almost exclusively by people who would take a bullet for the person they are harming.
 
 Live Album — An Email Address And A Clipboard At The Info Booth
 
-The event, at year fifteen. Has a reporting email address on the website. Takes a statement at the info booth on Sunday from a volunteer with no training who is also managing a lost-and-found queue. Files an incident report that preserves nothing, collects nothing, and starts no clock. Removes him, sometimes, if there is enough. Sends a sincere and genuinely well-meant email in October. Has no relationship with the hospital ninety minutes away, does not know whether it has a trained examiner on weekends, has never printed the state coalition’s number on anything, and would be astonished to learn that the single highest-value thing it could do costs about forty dollars and is a laminated card at the medical tent.
+The event, at year fifteen. Has a reporting email address on the website. Takes a statement at the info booth on Sunday from a volunteer with no training who is also managing a lost-and-found queue. Files an incident report that preserves nothing, collects nothing, and starts no clock. Removes him, sometimes, if there is enough. Sends a sincere and genuinely well-meant email in October.
+
+Has no relationship with the hospital ninety minutes away, does not know whether it has a trained examiner on weekends, has never printed the state coalition’s number on anything, and would be astonished to learn that the single highest-value thing it could do costs about forty dollars and is a laminated card at the medical tent.
 
 Greatest Hits Compilation — A Reporting Pathway Designed To End At Itself
 
-The rural hospital ninety minutes from three major festivals with no SANE-certified examiner on weekend shifts. The neighbouring county where the nearest trained examiner is fifty minutes further and nobody at the first desk knows it. The kits sitting untested in storage, in numbers that have been the subject of multi-year audits in multiple states. The prevention literature — thousands of pages of it, at every festival in the country, all of it about the before, almost none of it about the after. And a scene that will mobilize a hundred people to search a field for a missing friend, brilliantly, at 2 a.m., and has never once put the number for the state sexual assault coalition on the back of a wristband, where it would cost nothing and be there at 5:40 in the morning when the phone is at nine percent.
+The rural hospital ninety minutes from three major festivals with no SANE-certified examiner on weekend shifts. The neighbouring county where the nearest trained examiner is fifty minutes further and nobody at the first desk knows it. The kits sitting untested in storage, in numbers that have been the subject of multi-year audits in multiple states. The prevention literature — thousands of pages of it, at every festival in the country, all of it about the before, almost none of it about the after.
+
+And a scene that will mobilize a hundred people to search a field for a missing friend, brilliantly, at 2 a.m., and has never once put the number for the state sexual assault coalition on the back of a wristband, where it would cost nothing and be there at 5:40 in the morning when the phone is at nine percent.
 
 ## Tales From the Drive — The Save
 
@@ -404,7 +422,9 @@ Six minutes and forty seconds on the hotline, standing by the driver’s side do
 
 What she learns in six minutes and forty seconds:
 
-The county hospital fourteen miles away does not have a trained examiner on Sundays. The one in the next county over does, forty minutes in the other direction, and they have a nurse named Pet who works summer weekends specifically. A non-report exam is available in this state and the kit is stored under a number. Being intoxicated does not affect eligibility for anything. If there is a possibility he was given something, the toxicology window is the tightest thing on the board and they should go now rather than after breakfast.
+The county hospital fourteen miles away does not have a trained examiner on Sundays. The one in the next county over does, forty minutes in the other direction, and they have a nurse named Pet who works summer weekends specifically.
+
+A non-report exam is available in this state and the kit is stored under a number. Being intoxicated does not affect eligibility for anything. If there is a possibility he was given something, the toxicology window is the tightest thing on the board and they should go now rather than after breakfast.
 
 She also learns the thing that ends up mattering most, and it is a sentence rather than a fact: the person on the phone says, twice, that he does not have to decide anything today.
 
@@ -570,8 +590,8 @@ Chapter 21
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

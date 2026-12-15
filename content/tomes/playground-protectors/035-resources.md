@@ -5,8 +5,8 @@ chapter: 35
 title: "Resources"
 slug: "resources"
 source_html: "library/children/resources.html"
-word_count: 286
-key_concepts: ["In plain words","Keep reading in the library"]
+word_count: 502
+key_concepts: ["In plain words"]
 media_cue: null
 ---
 
@@ -36,6 +36,16 @@ National Domestic Violence Hotline: thehotline.org or 1-800-799-7233
 
 Childhelp National Child Abuse Hotline: 1-800-422-4453
 
+For body safety:
+
+This book is about social tricks, not body safety. Teaching a child the real names for their body parts, that their body belongs to them, and that no one should ever ask them to keep a secret about touch is its own lesson, and it is worth having on purpose.
+
+Darkness to Light: a national nonprofit that trains grown-ups to prevent, notice and respond to child sexual abuse.
+
+Childhelp National Child Abuse Hotline: 1-800-422-4453, for a grown-up with a worry and for a child who needs help.
+
+If a child is in danger right now, call 911.
+
 For mental health support:
 
 Your child's pediatrician can refer you to a child psychologist or therapist.
@@ -44,9 +54,37 @@ Child Mind Institute: childmind.org — free resources on children's mental heal
 
 Psychology Today therapist finder: psychologytoday.com/us/therapists
 
+Where these ideas come from:
+
+“Tricky people”: Pattie Fitzgerald, Safely Ever After (safelyeverafter.com).
+
+Gaslighting: from Patrick Hamilton’s play Gas Light (1938).
+
+Love bombing: Margaret Singer, Cults in Our Midst (1995).
+
+Stonewalling: John Gottman’s research on couples, in Why Marriages Succeed or Fail (1994).
+
+Intermittent reinforcement: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957).
+
+Social exclusion and pain: Naomi Eisenberger, Matthew Lieberman and Kipling Williams, “Does Rejection Hurt?”, Science (2003).
+
+The bystander effect: John Darley and Bibb Latané (1968).
+
+The BITE model: Steven Hassan, Combating Cult Mind Control (1988).
+
+“Name it to tame it”: Daniel Siegel and Tina Payne Bryson, The Whole-Brain Child (2011).
+
+“Negging”: popularized by Neil Strauss, The Game (2005).
+
+“Catfishing”: from the documentary Catfish (2010), by Henry Joost and Ariel Schulman.
+
 Continuing the conversation:
 
 The best thing you can do after reading this book is keep talking. Use the shared vocabulary. Ask the questions from the Level Up Together sections. Share your own stories. The book gave you the start. The relationship gives you the rest.
+
+For the grown-ups:
+
+Two other books of mine go with this one: The Weighing, for checking whether an adult relationship has turned into control, and The Loop, on the apps and games built to keep kids scrolling.
 
 For grown-ups, also known as: help for parents, bullying help, Childhelp, child abuse hotline
 
@@ -54,14 +92,6 @@ For grown-ups, also known as: help for parents, bullying help, Childhelp, child 
 
 For grown-ups: places to get more help for bullying, online safety, serious family situations, and children's mental health.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
-
-## Keep reading in the library
-
-- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
-
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
-
-- The Festie Bible Twelve guides for staying safe and kind in the festival world

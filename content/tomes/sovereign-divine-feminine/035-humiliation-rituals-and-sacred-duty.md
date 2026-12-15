@@ -5,7 +5,7 @@ chapter: 35
 title: "Humiliation Rituals & “Sacred Duty”"
 slug: "humiliation-rituals-and-sacred-duty"
 source_html: "library/feminine/humiliation-rituals-and-sacred-duty.html"
-word_count: 1022
+word_count: 1028
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -16,9 +16,9 @@ Chapter 33
 
 Also known as: spiritual abuse, humiliation, loyalty tests, hazing
 
-This chapter teaches you how abuse is disguised as “growth,”
+This chapter teaches you how abuse is disguised as “growth,” “training,” “truth,” “love,” “family,” or “mission.”
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -62,15 +62,7 @@ On this page (16)
 
 ## The Mission
 
-This chapter teaches you how abuse is disguised as “growth,”
-
-- “training,”
-
-- “truth,”
-
-- “love,”
-
-- “family,” or “mission.”
+This chapter teaches you how abuse is disguised as “growth,” “training,” “truth,” “love,” “family,” or “mission.”
 
 Humiliation rituals are designed to break dignity while recruiting you into believing you deserved it.
 
@@ -344,7 +336,7 @@ Growth does not require your disappearance.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

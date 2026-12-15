@@ -5,7 +5,7 @@ chapter: 5
 title: "Politics & Government"
 slug: "politics-and-government"
 source_html: "library/fractal/politics-and-government.html"
-word_count: 4980
+word_count: 5341
 key_concepts: ["In plain words","The Narrative — from the inside","Stage 1: Idealize","01 · Love Bombing","02 · Weaponized Generosity","Stage 2: Hook","03 · Future Faking","04 · Hoovering"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: political manipulation, propaganda, authoritarian tactics, politi
 
 How the pattern captures the impulse to organize collectively for the common good.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -52,7 +52,19 @@ Captured The impulse to organize collectively for the common good
 
 ## The Narrative — from the inside
 
-They show up at your door with a handshake and a promise. They look you in the eye and say they hear you. They say they understand what you've been going through — the bills, the fear, the feeling that no one in power gives a damn about your life. And for a moment you believe them because their voice cracks at the right time and their sleeves are rolled up and they brought their kids and they ate at the diner on Main Street instead of the hotel downtown. And something in you softens because you are so tired of feeling invisible and here is someone saying your name into a microphone. So you vote. You put the sign in your yard. You argue with your brother-in-law at Thanksgiving. You defend this person to strangers on the internet because they promised that things would change and you need things to change because you are drowning and this is the only hand being offered. And they win. And the confetti falls. And the speech is beautiful. And then nothing happens. Or something happens but it isn't what they promised. Or what they promised was never possible but no one told you that because the promise was never the point — the vote was the point. And now the calls go to voicemail. The town halls become scripted. The website has a contact form that sends an automated reply. And the thing you were drowning in — the bills, the fear, the invisibility — is still there. Exactly where it was. Except now it's worse because you spent your hope and got nothing back. And when you say "you lied to me" they don't deny it. They don't even hear it. They're already in a room you'll never enter, shaking hands with people whose names you'll never know, making deals that will shape your life without your knowledge or consent. And four years later they show up again. Same handshake. Same diner. Same promise. Different tie. And the worst part — the part that makes you sick — is that you'll probably vote again. Not because you believe them. Because the alternative is admitting that the whole thing was theater. And that admission costs more than you can afford. So you put the sign back in your yard. And the cycle begins again.
+They show up at your door with a handshake and a promise. They look you in the eye and say they hear you. They say they understand what you've been going through — the bills, the fear, the feeling that no one in power gives a damn about your life. And for a moment you believe them because their voice cracks at the right time and their sleeves are rolled up and they brought their kids and they ate at the diner on Main Street instead of the hotel downtown.
+
+And something in you softens because you are so tired of feeling invisible and here is someone saying your name into a microphone. So you vote. You put the sign in your yard. You argue with your brother-in-law at Thanksgiving.
+
+You defend this person to strangers on the internet because they promised that things would change and you need things to change because you are drowning and this is the only hand being offered. And they win. And the confetti falls. And the speech is beautiful. And then nothing happens. Or something happens but it isn't what they promised.
+
+Or what they promised was never possible but no one told you that because the promise was never the point — the vote was the point. And now the calls go to voicemail. The town halls become scripted. The website has a contact form that sends an automated reply.
+
+And the thing you were drowning in — the bills, the fear, the invisibility — is still there. Exactly where it was. Except now it's worse because you spent your hope and got nothing back. And when you say "you lied to me" they don't deny it. They don't even hear it.
+
+They're already in a room you'll never enter, shaking hands with people whose names you'll never know, making deals that will shape your life without your knowledge or consent. And four years later they show up again. Same handshake. Same diner. Same promise. Different tie.
+
+And the worst part — the part that makes you sick — is that you'll probably vote again. Not because you believe them. Because the alternative is admitting that the whole thing was theater. And that admission costs more than you can afford. So you put the sign back in your yard. And the cycle begins again.
 
 ## Stage 1: Idealize
 
@@ -61,6 +73,8 @@ Targeting
 ### 01 · Love Bombing
 
 Warmth delivered faster than trust can be earned.
+
+Where the name comes from: Term traced to 1970s Unification Church recruiting; described by Margaret Singer, Cults in Our Midst (1995).
 
 Individual. A candidate showers a community with promises, handshakes, personal visits, and manufactured intimacy — they remember your name, they hold your baby, they say your town matters to them personally.
 
@@ -71,6 +85,8 @@ Civilizational. Entire nations are sold on ideological utopias — the American 
 ### 02 · Weaponized Generosity
 
 A gift you can’t refuse, recorded on a ledger you never signed.
+
+Where the name comes from: Name used in this record. Related research: reciprocity, Robert Cialdini, Influence (1984).
 
 Individual. The politician attends your fundraiser, writes a letter of support for your community center, shows up at the hospital when your kid is sick — and the gesture is genuine enough to feel like friendship and strategic enough to function as debt, because the day you disagree publicly with their policy you will feel the weight of every favor they ever did for you and the disagreement will feel like ingratitude rather than citizenship.
 
@@ -86,6 +102,8 @@ Entrapment through investment
 
 A future vivid enough to keep you waiting, designed never to arrive.
 
+Where the name comes from: A popular term from writing on narcissistic abuse; no single documented originator.
+
 Individual. The candidate promises to fix healthcare, education, infrastructure, and wages — and none of it arrives, or it arrives so diluted that it no longer resembles what was promised.
 
 Institutional. Legislation is named after the solution it will never deliver — affordable care that isn't affordable, no child left behind while millions are, justice reform that reforms nothing.
@@ -95,6 +113,8 @@ Civilizational. Entire generations are promised that the next war will bring pea
 ### 04 · Hoovering
 
 The pull back in — nostalgia, guilt, and manufactured urgency about what you’ll lose.
+
+Where the name comes from: A popular term from abuse-recovery writing, after the Hoover vacuum; no single documented originator.
 
 Individual. The disengaged citizen is told they are needed — "your country needs you, your vote matters, your voice counts" — pulled back into participation through patriotic guilt.
 
@@ -110,6 +130,8 @@ Transfer of authority over your worth
 
 The praise that hooked you, slowly converted into the criticism that keeps you striving.
 
+Where the name comes from: Idealization and devaluation: Otto Kernberg (1975).
+
 Individual. The constituent who was courted during the campaign is ignored the moment the election is over — calls unanswered, emails unread, access denied.
 
 Institutional. Populations that dissent are labeled with language designed to strip them of legitimacy — deplorables, radicals, extremists, threats to democracy — the people who were essential become expendable the moment they stop being useful.
@@ -120,6 +142,8 @@ Civilizational. Entire demographics are systematically devalued through policy �
 
 Making you doubt your own memory until the system becomes your only source of truth.
 
+Where the name comes from: Named after Patrick Hamilton's play Gas Light (1938).
+
 Individual. A politician denies saying what they said — despite video evidence, transcripts, and public record — and their supporters are expected to override their own memory with the new version.
 
 Institutional. Government agencies deny events that citizens witnessed firsthand — crises are reclassified, death tolls are revised downward, footage is sealed, and official narratives replace lived experience.
@@ -129,6 +153,8 @@ Civilizational. Entire histories are rewritten — wars of aggression reframed a
 ### 07 · Double Bind
 
 Every available choice routed to the same punishment.
+
+Where the name comes from: Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956).
 
 Individual. The citizen is told to participate — vote, engage, speak up, be active — and then punished for every form of participation that challenges the structure — labeled radical for protesting, labeled apathetic for not protesting, labeled naive for trusting the system, labeled dangerous for questioning it — and every option leads to a judgment that reinforces the system's authority over the citizen's behavior.
 
@@ -143,6 +169,8 @@ Destruction of your inner compass
 ### 08 · Intermittent Reinforcement
 
 Reward and punishment on an unpredictable schedule — the chemistry of addiction.
+
+Where the name comes from: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957).
 
 Individual. The politician is accessible one week and unreachable the next — loyalty rewarded unpredictably, just enough responsiveness to maintain hope.
 
@@ -174,6 +202,8 @@ Civilizational. International agreements, treaties, and accords are masterpieces
 
 The system’s own behavior, pinned to your chest.
 
+Where the name comes from: From Sigmund Freud's psychoanalytic theory.
+
 Individual. The politician engaged in corruption accuses their opponent of corruption — and the accusation lands first, which means the truth sounds like a counter-accusation.
 
 Institutional. Administrations engaged in mass surveillance accuse citizens of being threats to national security — the entity doing the watching frames the watched as dangerous.
@@ -183,6 +213,8 @@ Civilizational. Empires that destabilized entire regions through intervention, e
 ### 12 · DARVO
 
 Deny it happened, attack the one who named it, swap victim and offender.
+
+Where the name comes from: Term coined by Jennifer J. Freyd (1997).
 
 Individual. A politician caught lying attacks the journalist who reported the lie — the press conference becomes a trial where the reporter is the defendant.
 
@@ -208,6 +240,8 @@ Elimination of comparison
 
 Cutting the lines to everyone who could tell you this isn’t normal.
 
+Where the name comes from: Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (1984).
+
 Individual. Whistleblowers are isolated from colleagues, stripped of security clearance, placed on administrative leave, and made professionally radioactive — the message is clear to anyone watching.
 
 Institutional. Nations are cut off from alliances through sanctions and trade restrictions presented as protection for the sanctioned nation — isolation disguised as medicine.
@@ -217,6 +251,8 @@ Civilizational. Populations are divided along party lines so precisely that neig
 ### 15 · Triangulation
 
 A third party inserted to carry the message the system wanted carried.
+
+Where the name comes from: Murray Bowen, family systems theory (1966).
 
 Individual. The politician privately tells each faction exactly what they want to hear — promising contradictory things to contradictory groups and relying on the fact that they will never be in the same room at the same time.
 
@@ -232,6 +268,8 @@ Harvesting
 
 Recruiting other people to enforce the system while it keeps clean hands.
 
+Where the name comes from: A popular term from abuse-recovery writing, after the winged monkeys in L. Frank Baum's The Wonderful Wizard of Oz (1900).
+
 Individual. Political operatives are deployed to discredit opponents through back channels, leaked documents, planted stories, and anonymous tips designed to destroy without fingerprints.
 
 Institutional. Media outlets aligned with political parties do the attacking so the politician's hands stay clean — the proxy says what the principal cannot say in public.
@@ -241,6 +279,8 @@ Civilizational. Intelligence agencies fund proxy wars, install puppet government
 ### 17 · Smear Campaign
 
 Poisoning your reputation in advance, so your testimony arrives pre-discredited.
+
+Where the name comes from: Name used in this record. Related research: attacks on reputation in Heinz Leymann's mobbing research (1990).
 
 Individual. Opposition research is leaked before elections — personal failures, old photographs, out-of-context quotes weaponized to destroy a reputation in a single news cycle.
 
@@ -252,6 +292,8 @@ Civilizational. Historical figures who threatened institutional power are retroa
 
 Silence weaponized — the refusal to engage, dressed as discipline.
 
+Where the name comes from: Stonewalling is one of John Gottman's "Four Horsemen" (Why Marriages Succeed or Fail, 1994).
+
 Individual. FOIA requests are denied, investigations are blocked, and "no comment" becomes the official position on everything the public has a right to know.
 
 Institutional. Congressional hearings become performances where officials refuse to answer direct questions — institutional silence performed publicly, accountability theater with no accountability.
@@ -261,6 +303,8 @@ Civilizational. Decades of citizen demands go unacknowledged — petitions ignor
 ### 19 · Manufactured Consent
 
 A vote whose outcome was decided before the question was asked.
+
+Where the name comes from: Edward Herman and Noam Chomsky, Manufacturing Consent (1988), after Walter Lippmann, Public Opinion (1922).
 
 Individual. You are given two options in every election — both preselected, both pre-funded, both operating within a range of acceptable deviation that the system defined before you entered the voting booth — and the act of choosing between them feels like democracy while the range of choices available to you was determined by entities you did not elect and processes you were not invited into.
 
@@ -272,6 +316,8 @@ Civilizational. The entire concept of public opinion is managed — media covera
 
 Pain and relief alternating until the source of the wound becomes the only cure.
 
+Where the name comes from: Traumatic bonding: Donald Dutton and Susan Painter (1981).
+
 Individual. Citizens are bonded to leaders through shared crisis — "we survived this together" — and the leader who failed to prevent the crisis receives credit for weathering it.
 
 Institutional. National identity is built on trauma narratives — wars, attacks, disasters, and near-misses becoming founding myths that bind the population to the state through emotional memory.
@@ -281,6 +327,8 @@ Civilizational. Entire civilizations are bonded to governance through centuries 
 ### 21 · Learned Helplessness
 
 Punishing every attempt to act until the body stops trying and calls it peace.
+
+Where the name comes from: Martin Seligman and Steven Maier (1967).
 
 Individual. The citizen who voted and saw nothing change, who protested and was ignored, who called their representative and reached a voicemail, who signed a petition and received an automated reply — that citizen eventually stops participating, not because they don't care but because every avenue of action was met with institutional indifference, and the nervous system learned that engagement produces no result, and the withdrawal that follows is not laziness but the body's logical response to a system that punished every attempt to interact with it.
 
@@ -312,6 +360,8 @@ Civilizational. The relationship between state and citizen in most democracies i
 
 Replacing who you were with a system-approved version of who you should be.
 
+Where the name comes from: Name used in this record. Related research: perspecticide, Evan Stark (2007) and Lisa A. Fontes, Invisible Chains (2015).
+
 Individual. Political opponents are stripped of everything — reputation, credibility, career, family privacy, personal safety — until the person is unrecognizable and the public cannot remember who they were before the machine processed them.
 
 Institutional. Citizens are reduced to party affiliation — individual identity replaced by political tribe, personal complexity flattened into a binary that serves the system but erases the human.
@@ -320,7 +370,9 @@ Civilizational. Entire cultures are compressed into political categories — bil
 
 ### 25 · Spiritual Bypassing
 
-Money and debt repurposed as a leash that makes leaving unaffordable.
+Spiritual or therapeutic language used to bypass your pain and dodge accountability.
+
+Where the name comes from: Term coined by the psychologist John Welwood (1984).
 
 Individual. The political leader invokes God, destiny, or national mythology to sidestep accountability — "God has a plan for this nation," "we are on the right side of history," "this is what the founders intended" — and the invocation converts a political failure into a spiritual narrative that cannot be challenged with evidence because it was never based on evidence.
 
@@ -330,7 +382,9 @@ Civilizational. "Manifest destiny," "the arc of the moral universe," "the invisi
 
 ### 26 · Financial Control
 
-Spiritual or therapeutic language used to bypass your pain and dodge accountability.
+Money and debt repurposed as a leash that makes leaving unaffordable.
+
+Where the name comes from: Economic abuse: the Duluth Power and Control Wheel (1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008).
 
 Individual. Campaign donors are given access, influence, and favorable policy — while citizens without financial resources are locked out of the rooms where their lives are being decided.
 
@@ -380,6 +434,8 @@ Civilizational. One empire replaces another across centuries — the flag change
 
 The harm structured so it can never be proven intentional. ‘It was God’s will.’
 
+Where the name comes from: US covert-action doctrine, National Security Council directive NSC 10/2 (1948).
+
 Individual. The politician's harmful impact is delivered through layers of abstraction — the policy was written by a staffer, approved by a committee, implemented by an agency, enforced by a contractor — and by the time the harm reaches the citizen the chain of causation is so long that no single person can be identified as responsible, and the politician who initiated the chain can truthfully say "I didn't do that" because the doing was distributed across a system designed to distribute it.
 
 Institutional. Government harm is structured through bureaucratic architecture that makes accountability impossible — forms that were filed, protocols that were followed, procedures that were technically correct even when the outcome was devastating — and the institution can point to the process as proof of its diligence even when the process produced the harm, because the process was designed to produce the outcome while protecting the institution from responsibility for it.
@@ -390,6 +446,6 @@ Civilizational. Plausible deniability is the defining feature of modern statecra
 
 - The Fracture The who: where roughly $50 trillion went, with 195 public-record sources
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

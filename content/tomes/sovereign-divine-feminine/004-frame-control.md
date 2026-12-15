@@ -18,7 +18,7 @@ Also known as: frame control, controlling the narrative, false premise
 
 This chapter teaches you to detect and defeat the single most important mechanism in manipulation: frame control.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -192,7 +192,7 @@ You can be loving and still refuse distortion.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

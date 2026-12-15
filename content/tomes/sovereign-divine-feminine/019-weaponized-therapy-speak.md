@@ -18,7 +18,7 @@ Also known as: weaponized therapy speak, therapy speak abuse, psychological jarg
 
 This chapter teaches you how psychological language gets weaponized to discredit your reality, reposition you as “the problem,” and grant the manipulator immunity- all while sounding enlightened.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -316,7 +316,7 @@ Your self-awareness is not a weapon anyone gets to use against you.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

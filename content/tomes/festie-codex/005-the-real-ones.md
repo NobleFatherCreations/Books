@@ -5,7 +5,7 @@ chapter: 5
 title: "The Real Ones"
 slug: "the-real-ones"
 source_html: "library/wook/the-real-ones.html"
-word_count: 939
+word_count: 938
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: harm reduction volunteers, festival heroes, DanceSafe, Zendo Proj
 
 Before we name a single Wook, we name the heroes.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -32,7 +32,7 @@ DANCESAFE
 
 EST. 1998 · THE BOOTH WITH THE FREE WATER
 
-The work: The OG harm-reduction booth crew of the U.S. scene. Since ’98 they’ve been posting up at raves and festivals with free water, earplugs, condoms, and zero judgment — plus drug checking so you know what’s actually in the thing before it’s in you. They’re the only nonprofit test-kit manufacturer in America, and they kicked off the lab-testing program that lives on today as DrugsData.
+The work: The OG harm-reduction booth crew of the U.S. scene. Since ’98 they’ve been posting up at raves and festivals with free water, earplugs, condoms, and zero judgment — plus drug checking so you know what’s actually in the thing before it’s in you. They sell drug-checking kits as a nonprofit, and they helped start the lab-testing program that lives on today as DrugsData.
 
 The fight: The RAVE Act made promoters terrified that letting them in counts as admitting drugs exist. They’ve been turned away, kicked out mid-festival, and treated like the problem while quietly being the cure — and they keep coming back, booth after booth, for over twenty-five years.
 
@@ -132,8 +132,8 @@ Find the booth. Learn the names. Tip the real ones. 💛
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

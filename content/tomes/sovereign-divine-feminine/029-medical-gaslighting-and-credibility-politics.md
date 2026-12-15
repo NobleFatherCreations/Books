@@ -5,7 +5,7 @@ chapter: 29
 title: "Medical Gaslighting & Credibility Politics"
 slug: "medical-gaslighting-and-credibility-politics"
 source_html: "library/feminine/medical-gaslighting-and-credibility-politics.html"
-word_count: 1243
+word_count: 1270
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: medical gaslighting, women's pain dismissed, patient advocacy
 
 This chapter teaches you how credibility theft shows up in medicine-especially for women-and how to advocate without collapsing into shame.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -67,6 +67,8 @@ On this page (18)
 ## The Mission
 
 This chapter teaches you how credibility theft shows up in medicine-especially for women-and how to advocate without collapsing into shame.
+
+Where the names come from: Gaslighting takes its name from Patrick Hamilton’s 1938 play Gas Light, in which a husband makes his wife doubt her own mind.
 
 The goal is not to “win” with a dismissive provider.
 
@@ -382,7 +384,7 @@ Confirmed: the previous output did move forward correctly by introducing Chapter
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

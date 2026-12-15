@@ -4,12 +4,13 @@ import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } fro
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), D = path.join(ROOT, 'dist');
 const sh = (c) => spawnSync('sh', ['-c', c], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28 });
 if (process.argv.includes('--build')) { const b = sh('npm run build'); if (b.status) { console.log(b.stdout.slice(-1500)); console.log('build failed'); process.exit(1); } }
+const TOTAL = fs.readdirSync(path.join(ROOT,'content/tomes'),{recursive:true}).filter((f)=>String(f).endsWith('.md')).length;
 const rows = []; const add = (name, ok, detail) => rows.push([name, ok, detail]);
 const have = fs.existsSync(path.join(D, 'index.html'));
 const newest = Math.max(...['src', 'public', 'scripts/build-seo.mjs', 'astro.config.mjs', 'netlify.toml'].flatMap((p) => { const f = path.join(ROOT, p); return fs.existsSync(f) ? (fs.statSync(f).isDirectory() ? walk(f) : [f]).map((x) => fs.statSync(x).mtimeMs) : []; }));
 const stale = have && fs.statSync(path.join(D, 'index.html')).mtimeMs < newest;
 
-{ const a = sh('node scripts/prose-hashes.mjs').stdout.trim().split('\n').pop(), m = a.match(/^PASS (\d+)/); add('Prose hashes', m && +m[1] === 1913, m ? `${m[1]} / 1913` : a); }
+{ const a = sh('node scripts/prose-hashes.mjs').stdout.trim().split('\n').pop(), m = a.match(/^PASS (\d+)/); add('Prose hashes', m && +m[1] === TOTAL, m ? `${m[1]} / ${TOTAL}` : a); }
 { if (!have || stale) add('Shell headroom', false, have ? 'dist is older than the source: run npm run build' : 'no dist: run npm run build');
   else { const r = sh('node scripts/check-build.mjs'); let j = null; try { j = JSON.parse(r.stdout.slice(0, r.stdout.lastIndexOf('}') + 1)); } catch {} add('Shell headroom', j && j.chapters_over_35kb_shell === 0 && j.max_chapter_shell_kb <= 35 && j.verbatim_mismatches === 0, j ? `max ${j.max_chapter_shell_kb} KB vs 35 KB limit` : 'check-build failed'); } }
 { const a = sh('node scripts/audit-mcp.mjs'); let j = null; try { j = JSON.parse(a.stdout.trim().split('\n').pop()); } catch {} add('MCP servers', j && j.ok.length === 6 && !Object.keys(j.disabled).length, j ? `${j.ok.length} / 6 runnable${Object.keys(j.disabled).length ? '; broken ' + Object.keys(j.disabled).join(',') : ''}` : 'audit failed'); }

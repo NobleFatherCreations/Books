@@ -5,7 +5,7 @@ chapter: 4
 title: "The Six Loops: How the Extraction Self-Sustains"
 slug: "the-six-loops"
 source_html: "library/fracture/the-six-loops.html"
-word_count: 7268
+word_count: 7286
 key_concepts: ["In plain words","Cold Open","Loop One — Money to Policy to Money","Loop Two — Attention Captured, Attention Monetized, Attention Recaptured","Loop Three — Debt Is the New Labor Discipline","Loop Four — Fear Sells, Fear Pays, Fear Makes More Fear","Loop Five — The Loop That Runs Through Your Body","Loop Six — Education Trains the Workforce That Education Is Captured to Serve"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Episode 4
 
 Also known as: self-reinforcing inequality, feedback loops in the economy, systemic inequality
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
 Episode 4 explains six feedback loops that keep the transfer of wealth going on its own, so that it continues even when individual actors change.
 
-Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial or tax advice. Full notice.
+Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial, tax, medical or therapeutic advice. Full notice.
 
 On this page (10)
 
@@ -60,7 +60,9 @@ Today I am going to show you something a map cannot show.
 
 I am going to show you time.
 
-Because there is a question a careful person asks after they have seen the tiers and the entities and the pipelines. The question is this: if the extraction is this widespread, if the concentration is this severe, if the damage is this visible, why does it never stop? Why does it never reach a ceiling? Why, when one scandal is exposed, does another one emerge the next week? Why, when a reform passes, does a new loophole appear in the next bill? Why, when a CEO resigns in disgrace, does the next one take the same chair and continue the same extraction?
+Because there is a question a careful person asks after they have seen the tiers and the entities and the pipelines. The question is this: if the extraction is this widespread, if the concentration is this severe, if the damage is this visible, why does it never stop?
+
+Why does it never reach a ceiling? Why, when one scandal is exposed, does another one emerge the next week? Why, when a reform passes, does a new loophole appear in the next bill? Why, when a CEO resigns in disgrace, does the next one take the same chair and continue the same extraction?
 
 The answer is that the architecture is not a structure.
 
@@ -176,7 +178,9 @@ This is not a failure of parenting. This is an industry that has spent trillions
 
 And yet you are told that if you just had better self-discipline, you would scroll less.
 
-The architecture of Loop Two is not a willpower problem. The architecture of Loop Two is built, maintained, and continuously refined by teams of behavioral psychologists, neuroscientists, and machine learning engineers whose explicit job is to defeat your self-discipline. They are not opposed to you as individuals—many of them are working under genuine moral distress about what they are building. But they are being paid enormous sums of money to make the platform more compelling than your ability to resist it. And they are succeeding. The metrics prove they are succeeding.
+The architecture of Loop Two is not a willpower problem. The architecture of Loop Two is built, maintained, and continuously refined by teams of behavioral psychologists, neuroscientists, and machine learning engineers whose explicit job is to defeat your self-discipline.
+
+They are not opposed to you as individuals—many of them are working under genuine moral distress about what they are building. But they are being paid enormous sums of money to make the platform more compelling than your ability to resist it. And they are succeeding. The metrics prove they are succeeding.
 
 The people inside the system who know best how it works are the ones who take their own children off the platforms they build. That fact has been documented in reporting across multiple outlets for over a decade.
 
@@ -196,7 +200,9 @@ Now here is what debt does, beyond the interest it generates.
 
 Debt creates compliance.
 
-A person with no debt can quit a job that abuses them. A person with a mortgage, a car payment, a credit card balance, student loans, and a child on the way cannot. A person with no debt can take a week off to care for a sick parent. A person in debt cannot. A person with no debt can refuse to sign a non-disclosure agreement, refuse to participate in an unethical project, refuse a wage cut, refuse overtime without pay. A person in debt becomes calculable—their behavior predictable by looking at their monthly obligations.
+A person with no debt can quit a job that abuses them. A person with a mortgage, a car payment, a credit card balance, student loans, and a child on the way cannot. A person with no debt can take a week off to care for a sick parent.
+
+A person in debt cannot. A person with no debt can refuse to sign a non-disclosure agreement, refuse to participate in an unethical project, refuse a wage cut, refuse overtime without pay. A person in debt becomes calculable—their behavior predictable by looking at their monthly obligations.
 
 The transformation of the American worker over the past four decades has been, in substantial part, a transformation from a worker with savings into a worker with debt. Wages stagnated. Costs rose. The gap was closed by borrowing. The borrowing created a behavioral predictability the employers and the political system have come to depend on.
 
@@ -340,7 +346,9 @@ Loop Six—the education system produces the workforce captured by the economic 
 
 Now look at what happens when someone tries to reform one of them in isolation.
 
-Suppose you reform healthcare. You pass single-payer. The private insurance industry is massively reduced. But Loop One is still running—the political infrastructure of the extraction is still in place and it spends the next decade rebuilding the private insurance sector under different names, through subsidiary businesses, through “choice” provisions, through regulatory capture of the new system. Loop Three is still running—student debt and medical debt are reduced, but mortgage debt, credit card debt, and auto debt continue. Loop Five is still running at the food-industry end—Americans still get sick at the same rates, and now the single-payer system is overwhelmed by a chronic disease burden it was not designed to handle.
+Suppose you reform healthcare. You pass single-payer. The private insurance industry is massively reduced. But Loop One is still running—the political infrastructure of the extraction is still in place and it spends the next decade rebuilding the private insurance sector under different names, through subsidiary businesses, through “choice” provisions, through regulatory capture of the new system.
+
+Loop Three is still running—student debt and medical debt are reduced, but mortgage debt, credit card debt, and auto debt continue. Loop Five is still running at the food-industry end—Americans still get sick at the same rates, and now the single-payer system is overwhelmed by a chronic disease burden it was not designed to handle.
 
 Suppose you reform education. You forgive student debt. You fund public universities. But Loop Two is still running—children are being raised on attention-capturing platforms that shape them before they reach kindergarten. Loop Four is still running—the fear economy is producing the anxiety that makes learning harder. Loop Six is not fully broken even with debt forgiven, because the workforce the education is preparing students to enter is still an extractive one.
 
@@ -384,7 +392,9 @@ The hardest thing about the loops is not that they exist.
 
 The hardest thing about the loops is that you are inside them, and the architecture has arranged it so that you run them. Not because you chose to. Because they were installed inside you before you were old enough to consent.
 
-Every loop I walked today has an external half and an internal half. Money buys policy—but the policy you accept, the framing you adopt, the candidates you find plausible, are shaped by media and advertising you consume. Data captures behavior—but you are the one opening the app. Debt creates dependence—but the purchases you make inside the debt, the lifestyle you maintain, the aspirations that required the debt in the first place, were cultivated in you over years. Fear produces consumption—but you are the one buying. Illness produces treatment—but you are the one eating the food and taking the pill. Education produces the workforce—but you are the one raising your child inside that system and preparing them for it.
+Every loop I walked today has an external half and an internal half. Money buys policy—but the policy you accept, the framing you adopt, the candidates you find plausible, are shaped by media and advertising you consume. Data captures behavior—but you are the one opening the app.
+
+Debt creates dependence—but the purchases you make inside the debt, the lifestyle you maintain, the aspirations that required the debt in the first place, were cultivated in you over years. Fear produces consumption—but you are the one buying. Illness produces treatment—but you are the one eating the food and taking the pill. Education produces the workforce—but you are the one raising your child inside that system and preparing them for it.
 
 You do not just live inside the loops.
 
@@ -392,7 +402,9 @@ You run them.
 
 You are not only the extracted. You are also, without ever having agreed to it, the enforcer.
 
-In Episode Five, before we look at that directly, I am going to take one step back. I am going to show you what the architecture says about itself. Because before you can examine your role inside it, you need to see clearly the language the architecture uses to describe its own operations—the corporate statements, the political rhetoric, the public positioning—held against the documented reality. You need to see that gap clearly, because it is the gap the architecture depends on. And seeing the gap is what prevents the dismissal that will follow, from your own family and friends, when you begin to describe what you are learning.
+In Episode Five, before we look at that directly, I am going to take one step back. I am going to show you what the architecture says about itself. Because before you can examine your role inside it, you need to see clearly the language the architecture uses to describe its own operations—the corporate statements, the political rhetoric, the public positioning—held against the documented reality.
+
+You need to see that gap clearly, because it is the gap the architecture depends on. And seeing the gap is what prevents the dismissal that will follow, from your own family and friends, when you begin to describe what you are learning.
 
 Episode Five is the rhetorical armor of this series. Episode Six is the cognitive tool—the chair versus the sitter. Episode Seven is where we turn the map inward and look at the enforcer roles installed inside your own life.
 
@@ -418,49 +430,49 @@ I will see you in Episode Five.
 
 ## Sources for this chapter
 
-- Citizens United v. Federal Election Commission, 558 U.S. 310 (2010). Referenced for the Supreme Court ruling removing limits on independent political spending.
+- Citizens United v. Federal Election Commission, 558 U.S. 310 (2010). Referenced for the Supreme Court ruling removing limits on independent political spending. https://www.govinfo.gov/content/pkg/USREPORTS-558/pdf/USREPORTS-558-310.pdf
 
 - OpenSecrets (Center for Responsive Politics), most recent federal election cycle data. Referenced for outside political spending totals exceeding $20 billion across federal elections since 2010, and for annual lobbying spending of approximately $4 billion.
 
-- Tax Cuts and Jobs Act of 2017, Public Law 115-97. And scoring from the Tax Policy Center and Congressional Budget Office. Referenced for the $1.9 trillion revenue reduction and distributional analysis.
+- Tax Cuts and Jobs Act of 2017, Public Law 115-97. And scoring from the Tax Policy Center and Congressional Budget Office. Referenced for the $1.9 trillion revenue reduction and distributional analysis. https://www.govinfo.gov/content/pkg/PLAW-115publ97/pdf/PLAW-115publ97.pdf
 
 - American Legislative Exchange Council (ALEC) and State Policy Network — documented in Mayer (2016), Skocpol & Hertel-Fernandez (2016), and ongoing reporting by the Center for Media and Democracy.Referenced for model legislation infrastructure.
 
 - eMarketer and GroupM, 2025 Global Advertising Forecasts. Referenced for global digital advertising revenue exceeding $700 billion.
 
-- Haugen, F. (2021). SEC disclosures and testimony before U.S. Senate Commerce Committee, October 5, 2021. Referenced for internal Meta/Instagram research on teen mental health.
+- Haugen, F. (2021). SEC disclosures and testimony before U.S. Senate Commerce Committee, October 5, 2021. Referenced for internal Meta/Instagram research on teen mental health. https://www.govinfo.gov/content/pkg/CHRG-117shrg54110/pdf/CHRG-117shrg54110.pdf
 
 - Nielsen Total Audience Report, most recent edition. Referenced for U.S. adult screen time averaging over 7 hours per day.
 
-- Common Sense Media, Common Sense Census: Media Use by Tweens and Teens, most recent edition.Referenced for adolescent screen time averaging over 9 hours per day.
+- Common Sense Media, Common Sense Census: Media Use by Tweens and Teens, most recent edition.Referenced for adolescent screen time averaging over 9 hours per day. https://www.commonsensemedia.org/research/the-common-sense-census-media-use-by-tweens-and-teens-2021
 
-- Twenge, J. M. (2017). iGen. Atria. And Haidt, J. (2024). The Anxious Generation. Penguin Press. Referenced for rising adolescent mental health crises correlating with smartphone adoption.
+- Twenge, J. M. (2017). iGen. Atria. And Haidt, J. (2024). The Anxious Generation. Penguin Press. Referenced for rising adolescent mental health crises correlating with smartphone adoption. https://www.simonandschuster.com/books/iGen/Jean-M-Twenge/9781501151989
 
-- Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit, most recent release.Referenced for U.S. household debt exceeding $17 trillion, including mortgage, student, credit card, auto, and medical debt breakdowns.
+- Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit, most recent release.Referenced for U.S. household debt exceeding $17 trillion, including mortgage, student, credit card, auto, and medical debt breakdowns. https://www.newyorkfed.org/microeconomics/hhdc
 
-- Kaiser Family Foundation, medical debt analysis, most recent. Referenced for U.S. household medical debt exceeding $220 billion.
+- Kaiser Family Foundation, medical debt analysis, most recent. Referenced for U.S. household medical debt exceeding $220 billion. https://www.healthsystemtracker.org/brief/the-burden-of-medical-debt-in-the-united-states/
 
-- Federal Reserve Board, Survey of Consumer Finances, most recent release. Referenced for median household savings of approximately $8,000.
+- Federal Reserve Board, Survey of Consumer Finances, most recent release. Referenced for median household savings of approximately $8,000. https://www.federalreserve.gov/econres/scfindex.htm
 
-- Federal Reserve Board, Report on the Economic Well-Being of U.S. Households (SHED), most recent.Referenced for the share of Americans unable to cover a $400 emergency expense.
+- Federal Reserve Board, Report on the Economic Well-Being of U.S. Households (SHED), most recent.Referenced for the share of Americans unable to cover a $400 emergency expense. https://www.federalreserve.gov/consumerscommunities/shed.htm
 
-- U.S. Surgeon General, Dr. Vivek Murthy (May 2023). Our Epidemic of Loneliness and Isolation: The U.S. Surgeon General’s Advisory on the Healing Effects of Social Connection and Community.
+- U.S. Surgeon General, Dr. Vivek Murthy (May 2023). Our Epidemic of Loneliness and Isolation: The U.S. Surgeon General’s Advisory on the Healing Effects of Social Connection and Community. https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf
 
-- Putnam, R. (2000). Bowling Alone: The Collapse and Revival of American Community. Simon & Schuster.
+- Putnam, R. (2000). Bowling Alone: The Collapse and Revival of American Community. Simon & Schuster. https://www.simonandschuster.com/books/Bowling-Alone/Robert-D-Putnam/9780743219037
 
-- Centers for Disease Control and Prevention, National Center for Chronic Disease Prevention and Health Promotion. Referenced for chronic disease prevalence among U.S. adults.
+- Centers for Disease Control and Prevention, National Center for Chronic Disease Prevention and Health Promotion. Referenced for chronic disease prevalence among U.S. adults. https://www.cdc.gov/chronic-disease/
 
-- Hall, K. D., et al. (2019). Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain. Cell Metabolism, 30(1).
+- Hall, K. D., et al. (2019). Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain. Cell Metabolism, 30(1). https://doi.org/10.1016/j.cmet.2019.05.008
 
-- U.S. Centers for Medicare and Medicaid Services, National Health Expenditure Accounts, most recent.Referenced for U.S. prescription drug spending exceeding $600 billion.
+- U.S. Centers for Medicare and Medicaid Services, National Health Expenditure Accounts, most recent.Referenced for U.S. prescription drug spending exceeding $600 billion. https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data
 
-- National Center for Health Statistics, polypharmacy data, most recent. Referenced for approximately two-thirds of U.S. adults over 65 taking five or more prescription medications.
+- National Center for Health Statistics, polypharmacy data, most recent. Referenced for approximately two-thirds of U.S. adults over 65 taking five or more prescription medications. https://www.cdc.gov/nchs/hus/topics/rx-drug-use.htm
 
 - Bureau of Labor Statistics, College Graduate Employment Data, most recent release. Referenced for the share of recent college graduates in jobs historically not requiring a four-year degree.
 
 - Glass-Steagall Act (Banking Act of 1933), Public Law 73-66. And Gramm-Leach-Bliley Act (1999), Public Law 106-102. Referenced for the establishment and repeal of commercial/investment banking separation.
 
-- Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report. U.S. Government Printing Office.
+- Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report. U.S. Government Printing Office. https://www.govinfo.gov/app/details/GPO-FCIC
 
 - Carryover references from prior episodes — Price & Edwards (2020) RAND; Mayer (2016); Skocpol & Hertel-Fernandez (2016); Bebchuk & Hirst (2019); Kannan et al. (2023); Gupta et al. (2021); BlackRock, Vanguard, State Street corporate disclosures.
 
@@ -470,6 +482,6 @@ All 195 sources for the series
 
 - The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Loop The machine that learns you: algorithms, ad auctions and dark patterns

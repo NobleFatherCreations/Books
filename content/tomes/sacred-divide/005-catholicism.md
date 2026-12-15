@@ -5,7 +5,7 @@ chapter: 5
 title: "Catholicism"
 slug: "catholicism"
 source_html: "library/faith/catholicism.html"
-word_count: 21039
+word_count: 21479
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -82,7 +82,9 @@ Y Yes — established from a public source · P Partial — true of some parts o
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "A conclave whose every elector was appointed by a previous pope", and to who can remove its holder, "Nobody. Canon law provides no mechanism to remove a pope; even resignation must be his own free act". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay or a written removal procedure. It does find a public safeguarding policy, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "A conclave whose every elector was appointed by a previous pope", and to who can remove its holder, "Nobody. Canon law provides no mechanism to remove a pope; even resignation must be his own free act".
+
+Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay or a written removal procedure. It does find a public safeguarding policy, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -164,7 +166,9 @@ Healthy practice here looks like religious orders and parishes that keep open-bo
 
 The tradition has its own reform currents. The Second Vatican Council taught the dignity of conscience. Liberation theology asked the Church to take a "preferential option for the poor", measuring it by how it treats those with least. Survivor advocacy groups, among them SNAP (the Survivors Network of those Abused by Priests) and ECA (Ending Clergy Abuse), forced the inquiries the hierarchy resisted.
 
-Some of that standard is already on the record. The French bishops commissioned the CIASE report and let it be published in full 13. In 2019 the pontifical secret was lifted from abuse cases 3, and Vos estis lux mundi, a motu proprio (a law the pope issues on his own initiative) of the same year, set out reporting duties for clergy abuse and cover-up 2. Since 2021 the Holy See's property office (APSA) has published a balance sheet 6, and the Vatican bank has published annual reports since 2013 7. Each is a place where the institution met the standard this page applies, and each is recorded here as credit.
+Some of that standard is already on the record. The French bishops commissioned the CIASE report and let it be published in full 13. In 2019 the pontifical secret was lifted from abuse cases 3, and Vos estis lux mundi, a motu proprio (a law the pope issues on his own initiative) of the same year, set out reporting duties for clergy abuse and cover-up 2.
+
+Since 2021 the Holy See's property office (APSA) has published a balance sheet 6, and the Vatican bank has published annual reports since 2013 7. Each is a place where the institution met the standard this page applies, and each is recorded here as credit.
 
 Why this matters to you
 
@@ -350,6 +354,8 @@ Philippines | No divorce law — the only state besides Vatican City 23 | With n
 
 Vatican City / Holy See | A sovereign state with its own criminal court, and a UN observer 9 24 | "The First See is judged by no one" (canon 1404) 1
 
+A dash (—) in a table means there is nothing to record in that column.
+
 ### Who can compel an answer
 
 The only bodies that have ever compelled disclosure here are civil: national commissions of inquiry, grand juries, courts, and charity regulators where dioceses are registered charities. For anything involving a minor, the safeguarding authority and the police outrank every internal process, including canonical ones.
@@ -484,7 +490,7 @@ Before you read
 
 Rules with a history. Each card asks the same three questions: what was this rule originally for, has that reason expired, and who benefits from the rule continuing anyway?
 
-#### Sacramental monopoly
+### Sacramental monopoly
 
 Origin. Consolidated over the first millennium: valid ordination becomes the sole channel of forgiveness, communion, marriage, and last rites. ACADEMIC SOURCE
 
@@ -494,7 +500,7 @@ Why that reason expired. There is now a functioning state, universal literacy, a
 
 Who benefits now. The hierarchy, absolutely and by design. A monopoly on salvation is the most inelastic market in existence — you cannot shop elsewhere, and you cannot refuse to buy.
 
-#### Canonical secrecy in handling allegations
+### Canonical secrecy in handling allegations
 
 Origin. Canon law developed a parallel internal legal system across the medieval period, with confidentiality norms for sensitive proceedings. OFFICIAL POLICY
 
@@ -504,17 +510,19 @@ Why that reason expired. You live in a jurisdiction with police, mandatory repor
 
 Who benefits now. The institution's legal exposure and reputation. Not the children. Every inquiry reached that conclusion independently, on the Church's own documents.
 
-#### Clerical celibacy
+### Clerical celibacy
 
 Origin. Enforced in the Latin Church from the 11th–12th century reforms (Gregorian reform, Second Lateran Council 1139). OFFICIAL POLICY
 
 What it was for. Substantially about property: married priests produced heirs who inherited Church land. Celibacy kept the estate in the institution's hands.
 
-Why that reason expired. The property question is settled by modern corporate law. What remains is a structure that concentrates unmarried men with sacramental authority over families — a configuration that Australia's Royal Commission found had contributed to child sexual abuse when combined with other risk factors, and on which it asked the Holy See to consider voluntary celibacy for diocesan clergy 14. Other studies disagree: the John Jay study for the US bishops found celibacy was not a cause of the crisis 47. Eastern Catholic churches ordain married men, which proves it is discipline, not doctrine.
+Why that reason expired. The property question is settled by modern corporate law. What remains is a structure that concentrates unmarried men with sacramental authority over families — a configuration that Australia's Royal Commission found had contributed to child sexual abuse when combined with other risk factors, and on which it asked the Holy See to consider voluntary celibacy for diocesan clergy 14.
+
+Other studies disagree: the John Jay study for the US bishops found celibacy was not a cause of the crisis 47. Eastern Catholic churches ordain married men, which proves it is discipline, not doctrine.
 
 Who benefits now. The institution's asset base and its mobile, dependent, fully controllable workforce. A priest with no family has nowhere else to go.
 
-#### Annulment tribunals
+### Annulment tribunals
 
 Origin. Medieval canonical jurisdiction over marriage validity, when the Church was the only marriage registry in Europe. ACADEMIC SOURCE
 
@@ -580,6 +588,10 @@ Before you read
 
 A fixed checklist of thirty influence and control patterns from research on coercive control and social psychology, applied here to institutions rather than to individual people. Every entry carries an evidence grade. The grade matters more than the name of the technique: Codified or Documented means there is a paper trail; Contested means the claim is disputed.
 
+"Coercive control" is Evan Stark's term (Coercive Control, 2007).
+
+Every grade on these pages is my own judgment as of December 2026, made from the sources listed on the page. A grade is not a court finding or a researcher's verdict, and a source for each grade is still being added. These grades haven't been reviewed yet, and the institutions haven't been asked to reply.
+
 Thirty named techniques from domestic-abuse and social-psychology research, applied to institutions, in the eight stages of the cycle. Each carries an evidence grade for this tradition.
 
 How the 30 techniques are established here
@@ -600,6 +612,8 @@ What it asks of you: Beauty is real and it is also the thing that lowered your d
 
 #### 1 · Love Bombing
 
+Where the name comes from: Term traced to 1970s Unification Church recruiting; described by Margaret Singer, Cults in Our Midst (1995).
+
 Overwhelming affection on arrival to create emotional dependency before terms are revealed.
 
 How it shows here
@@ -617,6 +631,8 @@ The counter. The manipulation begins when the welcome is fused with dependency. 
 Evidence grade. Cultural Parish welcome is local practice; nothing in canon law governs it.
 
 #### 2 · Weaponized Generosity
+
+Where the name comes from: Name used in this record. Related research: reciprocity, Robert Cialdini, Influence (1984).
 
 Giving help that installs unspoken obligation.
 
@@ -646,6 +662,8 @@ What it asks of you: You were given an eternity that requires a middleman, and t
 
 #### 3 · Future Faking
 
+Where the name comes from: A popular term from writing on narcissistic abuse; no single documented originator.
+
 Promising a future that keeps you invested but never has to arrive.
 
 How it shows here
@@ -665,6 +683,8 @@ The counter. Mercy becomes leverage when the institution controls the channels. 
 Evidence grade. Codified The sacramental economy and eligibility for the rites are set out in published canon law.
 
 #### 4 · Hoovering
+
+Where the name comes from: A popular term from abuse-recovery writing, after the Hoover vacuum; no single documented originator.
 
 Pulling someone back after they've started to leave, through guilt, love, or fear.
 
@@ -694,6 +714,8 @@ What it asks of you: Notice the loop: the shame is manufactured by the same offi
 
 #### 5 · Devaluation
 
+Where the name comes from: Idealization and devaluation: Otto Kernberg (1975).
+
 Reducing your sense of worth so you become dependent on the institution for identity.
 
 How it shows here
@@ -714,6 +736,8 @@ Evidence grade. Codified Sin, confession, and the examination of conscience are 
 
 #### 6 · Gaslighting
 
+Where the name comes from: Named after Patrick Hamilton's play Gas Light (1938).
+
 Making you doubt your own experience so you trust the institution's interpretation instead.
 
 How it shows here
@@ -733,6 +757,8 @@ The counter. “Formed conscience” becomes gaslighting when the only valid con
 Evidence grade. Codified The teaching that conscience must be formed by Church teaching, and that a conscience can be in error, is published in the Catechism.
 
 #### 7 · Double Bind
+
+Where the name comes from: Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956).
 
 A trap where both options lead to compliance. No exit serves you.
 
@@ -759,6 +785,8 @@ Survivors were told they misremembered, that they should forgive, that scandal h
 What it asks of you: Read one inquiry report. Not a summary — the report. Then decide whether you were told the truth.
 
 #### 8 · Intermittent Reinforcement
+
+Where the name comes from: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957).
 
 Unpredictable reward that creates addictive emotional dependency.
 
@@ -814,6 +842,8 @@ Evidence grade. Cultural How doctrine is applied, firmly in one parish and flexi
 
 #### 11 · Projection
 
+Where the name comes from: From Sigmund Freud's psychoanalytic theory.
+
 Accusing the outside world of the exact thing the institution practices.
 
 How it shows here
@@ -833,6 +863,8 @@ The counter. Defending truth does not require reversing victim and offender. Whe
 Evidence grade. Documented National inquiries found, in the institution's own files, survivors treated as a threat to the Church's reputation while the harm itself was concealed.
 
 #### 12 · DARVO
+
+Where the name comes from: Term coined by Jennifer J. Freyd (1997).
 
 Deny the wrongdoing. Attack the person who raised it. Reverse victim and offender.
 
@@ -882,6 +914,8 @@ What it asks of you: If you needed absolution tonight, you would have to ask a s
 
 #### 14 · Isolation
 
+Where the name comes from: Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (1984).
+
 Shrinking your world until the only voices you hear are inside the system.
 
 How it shows here
@@ -901,6 +935,8 @@ The counter. Protecting truth does not require insulating people from criticism.
 Evidence grade. Reformed The Index of Forbidden Books, which formally regulated members' reading, was abolished in 1966 25. (sourced)
 
 #### 15 · Triangulation
+
+Where the name comes from: Murray Bowen, family systems theory (1966).
 
 Inserting intermediaries between you and the thing you came for, so the institution is always in the middle.
 
@@ -932,6 +968,8 @@ What it asks of you: The institution requires you to disclose your interior life
 
 #### 16 · Flying Monkeys
 
+Where the name comes from: A popular term from abuse-recovery writing, after the winged monkeys in L. Frank Baum's The Wonderful Wizard of Oz (1900).
+
 The community enforces the institution's norms without being asked — mobilized by culture, not memos.
 
 How it shows here
@@ -951,6 +989,8 @@ The counter. Encouragement becomes FLYING MONKEY behavior when multiple people a
 Evidence grade. Cultural The pressure comes from family and parish, not from any written rule; it appeals to published obligations (Sunday Mass, annual confession, the sacraments of initiation for children).
 
 #### 17 · Smear Campaign
+
+Where the name comes from: Name used in this record. Related research: attacks on reputation in Heinz Leymann's mobbing research (1990).
 
 Rewriting your character after departure to protect the institution from the implications of your leaving.
 
@@ -972,6 +1012,8 @@ Evidence grade. Documented National inquiries found survivors disbelieved and tr
 
 #### 18 · Silent Treatment / Stonewalling
 
+Where the name comes from: Stonewalling is one of John Gottman's "Four Horsemen" (Why Marriages Succeed or Fail, 1994).
+
 Refusing to engage with legitimate questions in order to maintain control.
 
 How it shows here
@@ -991,6 +1033,8 @@ The counter. Procedure becomes stonewalling when it protects hierarchy from dire
 Evidence grade. Documented Canonical confidentiality in abuse processing, established by the Australian Royal Commission, France's CIASE, and multiple U.S. grand juries 13 14 15. (sourced)
 
 #### 19 · Manufactured Consent
+
+Where the name comes from: Edward Herman and Noam Chomsky, Manufacturing Consent (1988), after Walter Lippmann, Public Opinion (1922).
 
 Creating the appearance of choice when the conditions of choice were shaped before you could evaluate them.
 
@@ -1012,6 +1056,8 @@ Evidence grade. Codified Infant baptism enrolls before consent; first confession
 
 #### 20 · Trauma Bonding
 
+Where the name comes from: Traumatic bonding: Donald Dutton and Susan Painter (1981).
+
 The wound and the bandage come from the same hand.
 
 How it shows here
@@ -1031,6 +1077,8 @@ The counter. Healing becomes TRAUMA BONDING when the institution controls both t
 Evidence grade. Codified The cycle rests on published doctrine: the Catechism defines mortal sin and requires confession to an ordained priest for its forgiveness.
 
 #### 21 · Learned Helplessness
+
+Where the name comes from: Martin Seligman and Steven Maier (1967).
 
 Teaching you that your own judgment is unreliable until you stop trusting it entirely.
 
@@ -1092,6 +1140,8 @@ Evidence grade. Codified Ordination reserved to men by canon law (can. 1024 1), 
 
 #### 24 · Identity Erosion
 
+Where the name comes from: Name used in this record. Related research: perspecticide, Evan Stark (2007) and Lisa A. Fontes, Invisible Chains (2015).
+
 Gradually replacing your identity with a role the institution provides, until you can't separate who you are from where you belong.
 
 How it shows here
@@ -1114,6 +1164,8 @@ Evidence grade. Codified The teaching on sexuality, marriage and conscience that
 
 #### 25 · Spiritual Bypassing
 
+Where the name comes from: Term coined by the psychologist John Welwood (1984).
+
 Using spiritual language to avoid engaging with real pain, real questions, and real accountability.
 
 How it shows here
@@ -1135,6 +1187,8 @@ The counter. Meaning becomes SPIRITUAL BYPASSING when it replaces repair. If suf
 Evidence grade. Documented Forgiveness pressure and internal handling instead of civil reporting, established across multiple national inquiries.
 
 #### 26 · Financial Control
+
+Where the name comes from: Economic abuse: the Duluth Power and Control Wheel (1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008).
 
 Extracting money through spiritual obligation while offering no transparency about where it goes.
 
@@ -1232,6 +1286,8 @@ Evidence grade. Cultural Parish life continuing without those who leave is obser
 
 #### 30 · Plausible Deniability
 
+Where the name comes from: US covert-action doctrine, National Security Council directive NSC 10/2 (1948).
+
 The institution is never responsible, because the authority is attributed to God — who isn't available for cross-examination.
 
 How it shows here
@@ -1268,7 +1324,7 @@ How the techniques connect into cycles. A single practice can look harmless on i
 
 The seven loops below show how the practices connect, so that each step makes the next one easier and the last step feeds the first. The loops are analysis built from findings recorded elsewhere on this page PATTERN OBSERVED; each step names the section where its fact is recorded.
 
-#### 1 · Money to Doctrine to Money
+### 1 · Money to Doctrine to Money
 
 Sacraments gate salvation, eligibility is set by the office that receives the offering, and the offering funds the seminary that trains the next confessor.
 
@@ -1292,7 +1348,7 @@ Where it could be broken, and by whom. It weakens wherever the money becomes vis
 
 An example from this page. Peter's Pence is given as papal charity. Part of it was invested, including in the London property at the centre of Cardinal Becciu's conviction, and reporting found that most of it goes to the Curia's running costs (sections 9 and 14).
 
-#### 2 · Fear to Dependence to Fear
+### 2 · Fear to Dependence to Fear
 
 Sin and hell are installed in childhood, absolution is available only through the ordained, and the debt regenerates by design.
 
@@ -1316,7 +1372,7 @@ Where it could be broken, and by whom. The loop needs all four parts, and it wea
 
 An example from this page. Technique 8 describes a scrupulous Catholic who finds confession a relief one week and is anxious again by Friday.
 
-#### 3 · Children to Members to Children
+### 3 · Children to Members to Children
 
 One of the largest school systems on earth forms children from age four, and their parents fund it.
 
@@ -1340,7 +1396,7 @@ Where it could be broken, and by whom. It weakens where enrolment waits for cons
 
 An example from this page. The composite day in section 2 shows it at small scale: Maria's son is at the Catholic school, "which is the good school, which costs what it costs".
 
-#### 4 · Aid to Legitimacy to Leverage to Aid
+### 4 · Aid to Legitimacy to Leverage to Aid
 
 Hospitals and relief work buy standing, standing sustains sovereignty and concordats, sovereignty shapes the law that protects the revenue.
 
@@ -1364,7 +1420,7 @@ Where it could be broken, and by whom. It weakens where governments set the cond
 
 An example from this page. Catholic hospital networks in secular healthcare systems decline to provide contraception, sterilization and, in some cases, emergency obstetric intervention, so Church doctrine sets the care available to non-Catholic patients with no other hospital within reach (section 16).
 
-#### 5 · Unpaid Labor to Assets to Power to More Labor
+### 5 · Unpaid Labor to Assets to Power to More Labor
 
 Sisters and volunteers built the institutions, the corporations sole hold the titles, and asset positions fund the litigation.
 
@@ -1388,7 +1444,7 @@ Where it could be broken, and by whom. It weakens where congregations keep contr
 
 An example from this page. Religious sisters gave decades of unpaid or nominally paid labour building assets they never controlled, and in old age many depended on congregational pensions that were never funded (section 17).
 
-#### 6 · Scandal to Removal to Reform Theatre to Continuity
+### 6 · Scandal to Removal to Reform Theatre to Continuity
 
 A priest is removed, a bishop retires with honors, the diocese continues, and the next case is already in a file somewhere.
 
@@ -1412,7 +1468,7 @@ Where it could be broken, and by whom. Section 20 names the change that would br
 
 An example from this page. In 2017 Marie Collins, a survivor serving on the Pontifical Commission for the Protection of Minors, resigned and called the Curia's lack of cooperation "shameful" (section 21).
 
-#### 7 · Persecution to Solidarity to Insulation to Unaccountability
+### 7 · Persecution to Solidarity to Insulation to Unaccountability
 
 Real anti-Catholic hostility, historic and current, is cited to reframe inquiry findings as persecution rather than evidence.
 
@@ -1832,11 +1888,11 @@ Question 1 of 6
 
 If there was nothing to hide, why did it take a government commission — not a synod, not a pope — to produce the documents?
 
-#### Why this is asked
+### Why this is asked
 
 "Nothing to hide" and "a government had to subpoena the documents" cannot both be true. An institution with nothing to hide does not need state power to produce its own records.
 
-#### Example already on this page
+### Example already on this page
 
 France's CIASE report, Australia's Royal Commission and U.S. grand juries each obtained internal Church documents through state authority. None of them began with a synod or a papal inquiry acting first.
 
@@ -1844,11 +1900,11 @@ Question 2 of 6
 
 Why was a priest credibly accused of abusing children moved to a new parish instead of handed to police, and why has Rome never removed a bishop, under a published rule, for doing the moving?
 
-#### Why this is asked
+### Why this is asked
 
 This question isolates one documented administrative decision, reassignment instead of reporting, and asks why the officials who made it, again and again, were not removed under any published rule.
 
-#### Example already on this page
+### Example already on this page
 
 The say-do table sets "Zero tolerance for abuse, since 2002" beside national inquiries whose own files documented transfers rather than reports, some of them after 2002.
 
@@ -1856,11 +1912,11 @@ Question 3 of 6
 
 The Church has a criminal court capable of convicting a cardinal of financial crimes. Why has it never used that court to convict a bishop of covering up abuse?
 
-#### Why this is asked
+### Why this is asked
 
 The Becciu conviction shows the capacity exists: a working criminal court inside the Vatican that can convict a cardinal. So not using it for cover-ups is a choice about priorities, not a limit of power.
 
-#### Example already on this page
+### Example already on this page
 
 Cardinal Becciu was convicted of financial crimes by the Vatican's own tribunal in 2023, the first cardinal tried there. A partial retrial began in 2026. No bishop has been convicted by that machinery for concealing abuse.
 
@@ -1868,11 +1924,11 @@ Question 4 of 6
 
 Why is a divorced woman denied communion while the man who transferred her daughter's abuser retired with honors?
 
-#### Why this is asked
+### Why this is asked
 
 The question pairs two outcomes to expose an inconsistency. A private choice, remarrying after divorce, carries a sacramental penalty. An institutional choice, moving a known abuser, has not carried an equivalent one.
 
-#### Example already on this page
+### Example already on this page
 
 The cost section records that the annulment system controls whether a remarriage is legitimate. The cases and inquiries on this page document the transfers.
 
@@ -1880,11 +1936,11 @@ Question 5 of 6
 
 If celibacy is spiritually necessary, why are married Eastern Catholic priests validly ordained? And if it is not necessary, what is it actually for?
 
-#### Why this is asked
+### Why this is asked
 
 This is a logic test. If a rule is spiritually necessary, there can be no valid exception. If there are valid exceptions, the rule is a discipline, which is a different and more honest thing to call it.
 
-#### Example already on this page
+### Example already on this page
 
 The branches section records that Eastern Catholic churches, in full communion with Rome, ordain married men. Their sacraments are recognized as valid.
 
@@ -1892,11 +1948,11 @@ Question 6 of 6
 
 You were taught that criticizing the Church harms the faith. Ask who benefits from you believing that the institution and God are the same thing.
 
-#### Why this is asked
+### Why this is asked
 
 When criticizing the institution is treated as betraying God, the cost of asking any question rises as high as it can go. The question asks you to separate the two.
 
-#### Example already on this page
+### Example already on this page
 
 The closing of this page's own questions section notes that millions of Catholics forced the inquiries and ran survivor networks while keeping their faith. The institution and the faith were separable for them.
 
@@ -1998,7 +2054,7 @@ Organizations that can help, each checked directly against its own site, with th
 
 Checked 2026-09-27.
 
-#### SNAP
+### SNAP
 
 Survivors of clergy abuse
 
@@ -2006,7 +2062,7 @@ US and international
 
 Via website 26
 
-#### One in Four
+### One in Four
 
 Adults abused in childhood, including by clergy
 
@@ -2014,7 +2070,7 @@ Ireland
 
 Via website 27
 
-#### NAPAC
+### NAPAC
 
 Adult survivors of childhood abuse
 
@@ -2022,7 +2078,7 @@ UK
 
 0808 801 0331, Mon–Thu 10am–9pm, Fri 10am–6pm, closed weekends 40
 
-#### Childhelp
+### Childhelp
 
 Child abuse, now or in the past
 
@@ -2030,7 +2086,7 @@ US
 
 1-800-422-4453, 24/7 41
 
-#### RAINN
+### RAINN
 
 Sexual assault
 
@@ -2038,7 +2094,7 @@ US
 
 1-800-656-4673, 24/7 42
 
-#### Recovering from Religion
+### Recovering from Religion
 
 People questioning or leaving faith
 
@@ -2046,7 +2102,7 @@ US, Canada and online
 
 (844) 368-2848 39
 
-#### Voice of the Faithful
+### Voice of the Faithful
 
 Catholics who are staying and pressing for reform
 

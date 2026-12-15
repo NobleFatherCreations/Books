@@ -5,7 +5,7 @@ chapter: 3
 title: "Baháʼí Faith"
 slug: "bahai"
 source_html: "library/faith/bahai.html"
-word_count: 18161
+word_count: 18587
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -310,7 +310,9 @@ Sources for this section: 1 2 3 8 9 17 18 19 20
 
 Why this matters to you
 
-The Universal House of Justice has nine members, elected every five years by the members of the national assemblies, and its membership is published. That is a real electoral structure, more than most pages in this book can show. Its decisions are held to be doctrinally guided, and women are ineligible by standing ruling. If you are a Bahá'í woman, you can vote in the elections at every level and can never be elected to the highest one. Has anyone ever explained that to you without pointing to the institution's own authority?
+The Universal House of Justice has nine members, elected every five years by the members of the national assemblies, and its membership is published. That is a real electoral structure, more than most pages in this book can show.
+
+Its decisions are held to be doctrinally guided, and women are ineligible by standing ruling. If you are a Bahá'í woman, you can vote in the elections at every level and can never be elected to the highest one. Has anyone ever explained that to you without pointing to the institution's own authority?
 
 Section 08 of 27
 
@@ -388,7 +390,7 @@ Before you read
 
 Rules with a history. Each card asks the same three questions: what was this rule originally for, has that reason expired, and who benefits from the rule continuing anyway?
 
-#### Covenant-breaker designation and required avoidance
+### Covenant-breaker designation and required avoidance
 
 Origin. The designation was established in the Faith's early succession disputes to prevent the schisms that fractured earlier religions. OFFICIAL POLICY
 
@@ -398,7 +400,7 @@ Why that reason expired. It works — the Faith is unusually unified. But the pr
 
 Who benefits now. The administrative order benefits, through its continuity and narrative control. The cost is paid by designated individuals and by their relatives, who must choose.
 
-#### Pre-publication review
+### Pre-publication review
 
 Origin. The review was instituted as the Faith spread, to prevent inaccurate representations while it was small and widely misunderstood. OFFICIAL POLICY
 
@@ -408,7 +410,7 @@ Why that reason expired. It is now an explicit, written requirement that members
 
 Who benefits now. The institutions benefit, through control of the historical narrative. Scholars have reported pressure and disenrollment episodes over critical historical work. ACADEMIC SOURCE / FORMER MEMBER TESTIMONY
 
-#### Exclusion of women from the Universal House of Justice
+### Exclusion of women from the Universal House of Justice
 
 Origin. The rule is stated in the authoritative texts, which give the reason as "a wisdom of the Lord God's, which will erelong be made manifest" 18, in a religion whose central social teaching is the equality of men and women. OFFICIAL POLICY
 
@@ -418,7 +420,7 @@ Why that reason expired. The Faith taught women's equality in 19th-century Iran,
 
 Who benefits now. Nothing identifiable benefits, materially. It is the cleanest example in the codex of a rule sustained purely because questioning it is out of bounds.
 
-#### Prohibition on partisan political involvement
+### Prohibition on partisan political involvement
 
 Origin. The prohibition was instituted to keep a global, multi-ethnic community from fracturing along national and factional lines. OFFICIAL POLICY
 
@@ -480,6 +482,10 @@ Before you read
 
 A fixed checklist of thirty influence and control patterns from research on coercive control and social psychology, applied here to institutions rather than to individual people. Every entry carries an evidence grade. The grade matters more than the name of the technique: Codified or Documented means there is a paper trail; Contested means the claim is disputed.
 
+"Coercive control" is Evan Stark's term (Coercive Control, 2007).
+
+Every grade on these pages is my own judgment as of December 2026, made from the sources listed on the page. A grade is not a court finding or a researcher's verdict, and a source for each grade is still being added. These grades haven't been reviewed yet, and the institutions haven't been asked to reply.
+
 Thirty named techniques from domestic-abuse and social-psychology research, applied to institutions, in the eight stages of the cycle. Each carries an evidence grade for this tradition.
 
 How the 30 techniques are established here
@@ -500,6 +506,8 @@ What it asks of you: Notice how little pressure you felt. Then ask what happens 
 
 #### 1 · Love Bombing
 
+Where the name comes from: Term traced to 1970s Unification Church recruiting; described by Margaret Singer, Cults in Our Midst (1995).
+
 Overwhelming affection on arrival to create emotional dependency before terms are revealed.
 
 How it shows here
@@ -517,6 +525,8 @@ The counter. “Independent investigation” is compromised when the acceptable 
 Evidence grade. Cultural Firesides and study circles are warm and locally run; the entry experience is among the gentlest here.
 
 #### 2 · Weaponized Generosity
+
+Where the name comes from: Name used in this record. Related research: reciprocity, Robert Cialdini, Influence (1984).
 
 Giving help that installs unspoken obligation.
 
@@ -546,6 +556,8 @@ What it asks of you: The promise here is unusually decent. The question is still
 
 #### 3 · Future Faking
 
+Where the name comes from: A popular term from writing on narcissistic abuse; no single documented originator.
+
 Promising a future that keeps you invested but never has to arrive.
 
 How it shows here
@@ -567,6 +579,8 @@ The counter. Noble goals can still function as future faking. If the promise of 
 Evidence grade. Taught World unity and the Faith's global plan are taught as the frame for service; retrieval for the ordinary lapsed is informal.
 
 #### 4 · Hoovering
+
+Where the name comes from: A popular term from abuse-recovery writing, after the Hoover vacuum; no single documented originator.
 
 Pulling someone back after they've started to leave, through guilt, love, or fear.
 
@@ -598,6 +612,8 @@ What it asks of you: 'Disunity' is a category that makes disagreement into a mor
 
 #### 5 · Devaluation
 
+Where the name comes from: Idealization and devaluation: Otto Kernberg (1975).
+
 Reducing your sense of worth so you become dependent on the institution for identity.
 
 How it shows here
@@ -620,6 +636,8 @@ Evidence grade. Taught Insufficiency is framed as disunity rather than depravity
 
 #### 6 · Gaslighting
 
+Where the name comes from: Named after Patrick Hamilton's play Gas Light (1938).
+
 Making you doubt your own experience so you trust the institution's interpretation instead.
 
 How it shows here
@@ -641,6 +659,8 @@ The counter. Consultation is not real if the conclusion must preserve institutio
 Evidence grade. Cultural The gaslighting described is a conversational pattern in community practice; pre-publication review is the policy background, but no document records the responses the entry describes.
 
 #### 7 · Double Bind
+
+Where the name comes from: Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956).
 
 A trap where both options lead to compliance. No exit serves you.
 
@@ -667,6 +687,8 @@ Persistent dissent is reframed as a threat to the Covenant. The subject becomes 
 What it asks of you: Watch for the moment the topic changes from what you said to what your saying it means about you.
 
 #### 8 · Intermittent Reinforcement
+
+Where the name comes from: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957).
 
 Unpredictable reward that creates addictive emotional dependency.
 
@@ -722,6 +744,8 @@ Evidence grade. Contested The entry is an interpretation of two published positi
 
 #### 11 · Projection
 
+Where the name comes from: From Sigmund Freud's psychoanalytic theory.
+
 Accusing the outside world of the exact thing the institution practices.
 
 How it shows here
@@ -741,6 +765,8 @@ The counter. Consultation becomes projection when criticism itself is defined as
 Evidence grade. Cultural Accusing critics of disunity is described as a pattern in practice, not as stated policy; the covenant doctrine is only the background to it.
 
 #### 12 · DARVO
+
+Where the name comes from: Term coined by Jennifer J. Freyd (1997).
 
 Deny the wrongdoing. Attack the person who raised it. Reverse victim and offender.
 
@@ -794,6 +820,8 @@ What it asks of you: If you disagreed with an institutional decision, what is th
 
 #### 14 · Isolation
 
+Where the name comes from: Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (1984).
+
 Shrinking your world until the only voices you hear are inside the system.
 
 How it shows here
@@ -815,6 +843,8 @@ The counter. Soft isolation is still isolation if dissent has nowhere safe to go
 Evidence grade. Contested Ordinary community life is service-oriented and open; the avoidance guidance applies only around designated dissent.
 
 #### 15 · Triangulation
+
+Where the name comes from: Murray Bowen, family systems theory (1966).
 
 Inserting intermediaries between you and the thing you came for, so the institution is always in the middle.
 
@@ -848,6 +878,8 @@ What it asks of you: A faith that teaches independent investigation of truth can
 
 #### 16 · Flying Monkeys
 
+Where the name comes from: A popular term from abuse-recovery writing, after the winged monkeys in L. Frank Baum's The Wonderful Wizard of Oz (1900).
+
 The community enforces the institution's norms without being asked — mobilized by culture, not memos.
 
 How it shows here
@@ -867,6 +899,8 @@ The counter. Consultation becomes FLYING MONKEY behavior when every person sent 
 Evidence grade. Cultural Community enforcement is informal and carried out by members, and no document directs it; the published guidance that members avoid a designated covenant-breaker is the background to it.
 
 #### 17 · Smear Campaign
+
+Where the name comes from: Name used in this record. Related research: attacks on reputation in Heinz Leymann's mobbing research (1990).
 
 Rewriting your character after departure to protect the institution from the implications of your leaving.
 
@@ -888,6 +922,8 @@ Evidence grade. Cultural The characterizing of critics described here is practic
 
 #### 18 · Silent Treatment / Stonewalling
 
+Where the name comes from: Stonewalling is one of John Gottman's "Four Horsemen" (Why Marriages Succeed or Fail, 1994).
+
 Refusing to engage with legitimate questions in order to maintain control.
 
 How it shows here
@@ -907,6 +943,8 @@ The counter. Consultation becomes stonewalling when it absorbs dissent without c
 Evidence grade. Cultural The redirection into consultation is described as a pattern in practice, and no document prescribes it; the published structure provides no appeal outside the institutions (sections 7 and 22).
 
 #### 19 · Manufactured Consent
+
+Where the name comes from: Edward Herman and Noam Chomsky, Manufacturing Consent (1988), after Walter Lippmann, Public Opinion (1922).
 
 Creating the appearance of choice when the conditions of choice were shaped before you could evaluate them.
 
@@ -928,6 +966,8 @@ Evidence grade. Cultural The account of how consent is shaped describes a sequen
 
 #### 20 · Trauma Bonding
 
+Where the name comes from: Traumatic bonding: Donald Dutton and Susan Painter (1981).
+
 The wound and the bandage come from the same hand.
 
 How it shows here
@@ -947,6 +987,8 @@ The counter. Unity becomes TRAUMA BONDING when dissent creates shame and service
 Evidence grade. Cultural Trauma bonding is described as a pattern in practice, with no document behind it.
 
 #### 21 · Learned Helplessness
+
+Where the name comes from: Martin Seligman and Steven Maier (1967).
 
 Teaching you that your own judgment is unreliable until you stop trusting it entirely.
 
@@ -1008,6 +1050,8 @@ Evidence grade. Cultural Treating adult dissent as impatience or immaturity is d
 
 #### 24 · Identity Erosion
 
+Where the name comes from: Name used in this record. Related research: perspecticide, Evan Stark (2007) and Lisa A. Fontes, Invisible Chains (2015).
+
 Gradually replacing your identity with a role the institution provides, until you can't separate who you are from where you belong.
 
 How it shows here
@@ -1030,6 +1074,8 @@ Evidence grade. Cultural The absorption of identity into service is described as
 
 #### 25 · Spiritual Bypassing
 
+Where the name comes from: Term coined by the psychologist John Welwood (1984).
+
 Using spiritual language to avoid engaging with real pain, real questions, and real accountability.
 
 How it shows here
@@ -1051,6 +1097,8 @@ The counter. Unity becomes SPIRITUAL BYPASSING when it suppresses necessary conf
 Evidence grade. Cultural Bypassing through unity language is described as a pattern in practice; the covenant doctrine and the nonpartisanship rule are the background to it.
 
 #### 26 · Financial Control
+
+Where the name comes from: Economic abuse: the Duluth Power and Control Wheel (1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008).
 
 Extracting money through spiritual obligation while offering no transparency about where it goes.
 
@@ -1150,6 +1198,8 @@ Evidence grade. Cultural The replacement of departing members by new volunteers 
 
 #### 30 · Plausible Deniability
 
+Where the name comes from: US covert-action doctrine, National Security Council directive NSC 10/2 (1948).
+
 The institution is never responsible, because its decisions are held to be guided, and a guided body is not available for cross-examination.
 
 How it shows here
@@ -1186,7 +1236,7 @@ How the techniques connect into cycles. A single practice can look harmless on i
 
 The seven loops below show how the practices connect, so that each step makes the next one easier and the last step feeds the first. In this tradition several of them run weakly and one barely runs, which each card says. The loops are analysis built from findings recorded elsewhere on this page PATTERN OBSERVED; each step names the section where its fact is recorded.
 
-#### 1 · Money to Doctrine to Money
+### 1 · Money to Doctrine to Money
 
 Huqúqu'lláh and Fund contributions are member-only, which is a real safeguard, but no public source shows whether the accounting is member-facing.
 
@@ -1210,7 +1260,7 @@ Where it could be broken, and by whom. It weakens wherever the money becomes vis
 
 An example from this page. The UK national assembly's accounts are public. In the period to March 2025 it received £10.09m of its £10.73m income as donations and spent £10.81m (section 9) 11. No equivalent account of Huqúqu'lláh is recorded.
 
-#### 2 · Fear to Dependence to Fear
+### 2 · Fear to Dependence to Fear
 
 This loop barely runs here, because fear is not the mechanism.
 
@@ -1234,7 +1284,7 @@ Where it could be broken, and by whom. For the member who feels it, the loop bre
 
 An example from this page. Technique 20 describes a member who feels distress when dissent seems to threaten unity, then relief when they consult, soften, serve and return to institutional harmony.
 
-#### 3 · Children to Members to Children
+### 3 · Children to Members to Children
 
 Children's classes and junior youth programs are warm and voluntary, and declaration at fifteen is an explicit age of consent.
 
@@ -1258,7 +1308,7 @@ Where it could be broken, and by whom. It weakens where service remains voluntar
 
 An example from this page. Sepideh teaches a children's class of six, with a rug and songs about unity and the oneness of humanity, and believes every word (section 2).
 
-#### 4 · Aid to Legitimacy to Leverage to Aid
+### 4 · Aid to Legitimacy to Leverage to Aid
 
 Global service and interfaith work generate standing, but there is little corresponding legal privilege to convert it into.
 
@@ -1282,7 +1332,7 @@ Where it could be broken, and by whom. It is weak at the conversion step, and ch
 
 An example from this page. The UK national assembly files public accounts under charity law, the one place on this page where the Faith's standing meets a legal duty (sections 8 and 9) 11.
 
-#### 5 · Unpaid Labor to Assets to Power to More Labor
+### 5 · Unpaid Labor to Assets to Power to More Labor
 
 Members give substantial unpaid service and pioneering relocation, and the institutional plans direct both.
 
@@ -1306,7 +1356,7 @@ Where it could be broken, and by whom. It weakens where a member's limits are ac
 
 An example from this page. Assembly members serve without campaigning, unpaid, in genuine good faith, and see that there is no appeal above the system (section 18).
 
-#### 6 · Scandal to Removal to Reform Theatre to Continuity
+### 6 · Scandal to Removal to Reform Theatre to Continuity
 
 Dissent is handled by designation and removal from the rolls, not by public scandal, so there is nothing public to remove.
 
@@ -1330,7 +1380,7 @@ Where it could be broken, and by whom. Section 20 names the change: publication 
 
 An example from this page. Michael McKenny (1997), Alison Marshall (2000) and Sen McGlinn (2005) were removed from membership, and Juan Cole resigned in 1996 after being warned (section 19) 4 5 6 7.
 
-#### 7 · Persecution to Solidarity to Insulation to Unaccountability
+### 7 · Persecution to Solidarity to Insulation to Unaccountability
 
 Iranian persecution is real and severe, and it makes any internal criticism feel like punching down.
 
@@ -1718,11 +1768,11 @@ Question 1 of 6
 
 Your Faith teaches independent investigation of truth. Explain pre-publication review of members' writing about the Faith.
 
-#### Why this is asked
+### Why this is asked
 
 Independent investigation of truth is a core principle. Required pre-publication review limits what members can publish about the Faith. The question asks how the two fit together.
 
-#### Example already on this page
+### Example already on this page
 
 The say-do table sets "Independent investigation of truth is a core principle" beside the record: members must submit writing about the Faith for institutional review before publishing.
 
@@ -1730,11 +1780,11 @@ Question 2 of 6
 
 If a designated covenant-breaker's relatives are expected to avoid them, ask which teaching about unity asks a mother to hold apart from her son.
 
-#### Why this is asked
+### Why this is asked
 
 Unity is the Faith's highest value. The question asks whether unity that asks a mother to hold apart from her son is unity, or silence.
 
-#### Example already on this page
+### Example already on this page
 
 The glance table records that covenant-breaker designation means members are expected to avoid the person, relatives included.
 
@@ -1742,11 +1792,11 @@ Question 3 of 6
 
 Women's equality is central scripture. Ask an institution to explain the one exclusion without invoking its own authority.
 
-#### Why this is asked
+### Why this is asked
 
 If equality of the sexes is central scripture, the one exclusion needs a reason beyond the institution's authority. The question asks for that reason.
 
-#### Example already on this page
+### Example already on this page
 
 The glance table records that women are "ineligible by standing ruling" for the Universal House of Justice. The say-do table sets "Men and women are spiritually equal" beside that exclusion.
 
@@ -1754,11 +1804,11 @@ Question 4 of 6
 
 Ask for the accounting of Huqúqu'lláh. Note whether the question is answered or reframed as a spiritual matter.
 
-#### Why this is asked
+### Why this is asked
 
 A 19% obligation is a large financial commitment. The question asks for the accounts, and notices whether the request is answered or treated as a spiritual matter.
 
-#### Example already on this page
+### Example already on this page
 
 The glance table records that Huqúqu'lláh (19% on surplus wealth) is paid to the Faith's center. The law table records that the UK national assembly files public accounts 11.
 
@@ -1766,11 +1816,11 @@ Question 5 of 6
 
 A scholar publishes accurate history the institutions dislike. Describe the process by which he is heard rather than removed.
 
-#### Why this is asked
+### Why this is asked
 
 When a scholar publishes accurate history the institutions dislike, what happens next shows how dissent is handled. The question asks for a process of hearing, not removal.
 
-#### Example already on this page
+### Example already on this page
 
 The cases section records that Michael McKenny (1997), Alison Marshall (2000) and the scholar Sen McGlinn (2005) were removed from membership, with no appeal outside the institutions. The historian Juan Cole resigned in 1996 after being warned.
 
@@ -1778,11 +1828,11 @@ Question 6 of 6
 
 You were taught that unity is the highest value. Ask whether unity that asks members to avoid one another is unity or only silence.
 
-#### Why this is asked
+### Why this is asked
 
 Unity enforced by avoidance may look like unity from outside. The question asks whether it is unity or only silence.
 
-#### Example already on this page
+### Example already on this page
 
 The history section records disputes in the 1990s and 2000s over pre-publication review and academic freedom, in which "some scholars disenrolled or resign."
 
@@ -1882,7 +1932,7 @@ Organizations that can help, each checked directly against its own site, with th
 
 Checked 2026-10-03.
 
-#### Faith to Faithless
+### Faith to Faithless
 
 People leaving religion
 
@@ -1890,7 +1940,7 @@ UK
 
 0800 448 0748 (freephone; Monday 10:00–13:00, Wednesday 10:00–13:00, Thursday 16:00–19:00 UK time) 13
 
-#### Recovering from Religion
+### Recovering from Religion
 
 People questioning or leaving faith
 
@@ -1898,7 +1948,7 @@ US, Canada and online
 
 (844) 368-2848; the service says it tries to offer a 24-hour chat and call service; UK +44 20 3807 4583, Australia +61 2 8203 7137 14
 
-#### ICSA
+### ICSA
 
 Former members of high-control groups; families
 
@@ -1906,7 +1956,7 @@ International
 
 Contact is through its website 15
 
-#### Humanists at Risk
+### Humanists at Risk
 
 People persecuted for belief
 

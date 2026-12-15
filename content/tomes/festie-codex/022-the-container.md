@@ -18,7 +18,7 @@ Also known as: ceremony safety, psychedelic ceremony abuse, spiritual abuse, pla
 
 A Word That Means Safe Held Space and Also Means You Are Inside It
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -182,7 +182,9 @@ Most of it is, in the world this takes place in, considered good practice.
 
 What this chapter is actually about
 
-Chapter 16 was a man with a mason jar at a fire. This is the same mechanism with a lineage, an altar, an intake form, twenty-two paying participants, and a second appointment on the calendar. The chapter’s single claim is narrow and it is the whole thing: consent obtained before an altered state cannot cover what happens during it, and an entire industry has been built in the space where everyone agrees to pretend otherwise. Five Tracks. The first is about a yes that arrived at hour three. The last is about who owns the interpretation of your own experience afterward, and what they charge for it.
+Chapter 16 was a man with a mason jar at a fire. This is the same mechanism with a lineage, an altar, an intake form, twenty-two paying participants, and a second appointment on the calendar.
+
+The chapter’s single claim is narrow and it is the whole thing: consent obtained before an altered state cannot cover what happens during it, and an entire industry has been built in the space where everyone agrees to pretend otherwise. Five Tracks. The first is about a yes that arrived at hour three. The last is about who owns the interpretation of your own experience afterward, and what they charge for it.
 
 This chapter is also, and it needs saying up front, not an argument against this medicine or this work. The work is real. People are helped, substantially and durably, in properly run settings, and some of those settings are in domes on private land with rugs and a bell. The difference between those and this one is not mystical. It is four or five specific, boring, checkable things, and they are all listed below.
 
@@ -192,11 +194,17 @@ Capacity & Consent · Transference & The Dual Relationship · The Suggestibility
 
 Short. Then back into the dome.
 
-Capacity is the legal and clinical concept underneath every consent framework that exists: the ability to understand information, weigh it, and communicate a choice. Every medical and research ethics body treats capacity as something that can be diminished by intoxication, which is why surgical consent is obtained before sedation and never during it, and why no ethics board on earth would approve a protocol in which the administering researcher asks a peaking participant for permission to touch them. This is not a controversial position and it is not new. It is simply not applied in this setting, at all, anywhere, by anyone who is not choosing to.
+Capacity is the legal and clinical concept underneath every consent framework that exists: the ability to understand information, weigh it, and communicate a choice. Every medical and research ethics body treats capacity as something that can be diminished by intoxication, which is why surgical consent is obtained before sedation and never during it, and why no ethics board on earth would approve a protocol in which the administering researcher asks a peaking participant for permission to touch them.
 
-Transference is the psychoanalytic observation that people in a vulnerable, dependent state reliably develop intense feelings toward whoever is holding the frame, and that those feelings say more about the state than the person. The clinical professions built an entire rule structure around this — no dual relationships, no social or financial entanglement with clients, mandatory supervision, licensure boards you can complain to — not because therapists are worse people than facilitators, but because the position itself generates the risk. The ceremony world produces textbook transference at industrial scale and has adopted approximately none of the guardrails, because the guardrails were built by a profession it defines itself against.
+This is not a controversial position and it is not new. It is simply not applied in this setting, at all, anywhere, by anyone who is not choosing to.
 
-The suggestibility window is the finding that these states substantially increase openness to suggestion and to the interpretive frame provided by whoever is present. That is precisely why the work can help: a skilled, ethical guide can help a person hold a new frame that lasts for years. It is also why the identity of the interpreter is not a minor detail. Whoever narrates the experience in the first seventy-two hours has an influence over what it comes to mean that is very difficult to overstate and even more difficult to undo.
+Transference is the psychoanalytic observation that people in a vulnerable, dependent state reliably develop intense feelings toward whoever is holding the frame, and that those feelings say more about the state than the person.
+
+The clinical professions built an entire rule structure around this — no dual relationships, no social or financial entanglement with clients, mandatory supervision, licensure boards you can complain to — not because therapists are worse people than facilitators, but because the position itself generates the risk. The ceremony world produces textbook transference at industrial scale and has adopted approximately none of the guardrails, because the guardrails were built by a profession it defines itself against.
+
+The suggestibility window is the finding that these states substantially increase openness to suggestion and to the interpretive frame provided by whoever is present. That is precisely why the work can help: a skilled, ethical guide can help a person hold a new frame that lasts for years.
+
+It is also why the identity of the interpreter is not a minor detail. Whoever narrates the experience in the first seventy-two hours has an influence over what it comes to mean that is very difficult to overstate and even more difficult to undo.
 
 That is enough. Back into the dome.
 
@@ -460,7 +468,9 @@ Not “do I trust these people.” You do trust them, which is why you are going
 
 Every genuinely good space already has an answer to this and will tell you immediately: there is a sober staff member with a phone, there is a check-in call the next morning, participants are encouraged to tell someone where they are, there is an emergency contact on file that a human actually looks at.
 
-The read on confidentiality is the one worth internalizing now, before you need it, because it will be very hard to reason about later: confidentiality covers other participants’ material. It has never covered the conduct of the person running the room. Nobody will tell you that at 7:52 p.m. and you will feel, for months, like telling anyone is a betrayal. It is not. That feeling was installed, in a circle, before you drank anything, by a rule that was written for a good reason and works just as well for a bad one.
+The read on confidentiality is the one worth internalizing now, before you need it, because it will be very hard to reason about later: confidentiality covers other participants’ material. It has never covered the conduct of the person running the room. Nobody will tell you that at 7:52 p.m. and you will feel, for months, like telling anyone is a betrayal.
+
+It is not. That feeling was installed, in a circle, before you drank anything, by a rule that was written for a good reason and works just as well for a bad one.
 
 ### Counter-Drop — Run This: → The Daylight Contact
 
@@ -572,13 +582,17 @@ Amaru is not ambiguous and this section will not pretend he is. A man who admini
 
 But the number of readers who are Amaru is very small, and the number who have done some version of one of his moves is enormous, and that is the mirror.
 
-Have you ever held space for someone without any training at all? Sat with a friend through something big, at a festival or a living room, and made calls about their experience because you were the one who was there and somebody had to. Almost everyone in this scene has. Most of the time it goes fine. The question is whether you knew, at the time, that you were the only thing between that person and a bad outcome, and whether you had any plan at all if it had gone the other way.
+Have you ever held space for someone without any training at all? Sat with a friend through something big, at a festival or a living room, and made calls about their experience because you were the one who was there and somebody had to.
+
+Almost everyone in this scene has. Most of the time it goes fine. The question is whether you knew, at the time, that you were the only thing between that person and a bad outcome, and whether you had any plan at all if it had gone the other way.
 
 Have you handed someone a dose you did not measure, because measuring felt clinical, or because you knew your batch?
 
 Have you told someone what their experience meant? Not asked — told. “What that was really about was your father.” It feels like insight and it lands like installation, and a person at hour three has essentially no defense against it.
 
-Have you touched someone who was altered, because they seemed to want it? This is the one. This is the one that is not about domes at all. At a festival, at 3 a.m., in a tent, on a couch — someone deep in something, warm, open, saying yes, and every part of it feeling mutual and lovely. The word they gave you was not a sober word. This book said that in Chapter 5 and it has been saying it ever since, and it is much easier to apply to a man in a dome with feathers than to a night you remember fondly.
+Have you touched someone who was altered, because they seemed to want it? This is the one. This is the one that is not about domes at all. At a festival, at 3 a.m., in a tent, on a couch — someone deep in something, warm, open, saying yes, and every part of it feeling mutual and lovely.
+
+The word they gave you was not a sober word. This book said that in Chapter 5 and it has been saying it ever since, and it is much easier to apply to a man in a dome with feathers than to a night you remember fondly.
 
 Have you offered someone something — a place to stay, a relationship, a role in a project, a price — in the first hours after they came down, when they were still open? Chapter 4 named that as the Comedown Glue and this chapter’s version merely added a calendar link.
 
@@ -590,15 +604,21 @@ The fix for that is not to be more trustworthy. It is to go get someone who can 
 
 Studio Debut — Came Back Changed. Started Pouring.
 
-Twenty-six. Came back from a retreat genuinely changed — the change is real, it lasted, his family noticed — and started sitting with friends in his living room, four at a time, with a batch he bought from someone he met there. No training. No second adult. No plan for a psychiatric emergency and no awareness that one is a category of thing that happens. He has started saying “the medicine knows,” because he heard it said and it is true in the way that things are true at the moment you first hear them. He has begun, without deciding to, being the person who tells his friends what their nights meant. He is not exploiting anybody. He is one bad evening away from a situation he has no capacity to manage, and the only reason it has not happened yet is that it has not happened yet.
+Twenty-six. Came back from a retreat genuinely changed — the change is real, it lasted, his family noticed — and started sitting with friends in his living room, four at a time, with a batch he bought from someone he met there. No training. No second adult. No plan for a psychiatric emergency and no awareness that one is a category of thing that happens.
+
+He has started saying “the medicine knows,” because he heard it said and it is true in the way that things are true at the moment you first hear them. He has begun, without deciding to, being the person who tells his friends what their nights meant. He is not exploiting anybody. He is one bad evening away from a situation he has no capacity to manage, and the only reason it has not happened yet is that it has not happened yet.
 
 Live Album — Twelve Years, Elders He Will Not Name, Valley Unspecified
 
-Amaru. Twelve years of an apprenticeship with elders he will not name, in a valley he will not specify, with a lineage that has produced exactly one practitioner. Twenty-two participants at four hundred dollars. Two holders who answer to him. A basket of phones by the door and agreements spoken at 7:52 p.m. that are each individually defensible. Pours with intention rather than with a scale. Offers a second cup at ninety minutes with a sentence that routes the decision to the person least able to make it. Puts his hands on people at hour three and asks first, every single time, because he is careful. Books integration at the door at one-fifty. Has never been reported, has no licensing body that could receive a report, and would pass any vetting process that currently exists anywhere in this industry, because none exists.
+Amaru. Twelve years of an apprenticeship with elders he will not name, in a valley he will not specify, with a lineage that has produced exactly one practitioner. Twenty-two participants at four hundred dollars. Two holders who answer to him. A basket of phones by the door and agreements spoken at 7:52 p.m. that are each individually defensible. Pours with intention rather than with a scale.
+
+Offers a second cup at ninety minutes with a sentence that routes the decision to the person least able to make it. Puts his hands on people at hour three and asks first, every single time, because he is careful. Books integration at the door at one-fifty. Has never been reported, has no licensing body that could receive a report, and would pass any vetting process that currently exists anywhere in this industry, because none exists.
 
 Greatest Hits Compilation — A Permissive Jurisdiction, A Price List, An NDA
 
-The retreat center in a permissive jurisdiction with a price list, an NDA in the intake packet, and a two-week advanced training that produces certified facilitators who have themselves sat four times. The nine-day certification program. The festival that books ceremony programming onto its own property and thereby lends it forty years of institutional credibility without performing a single check, because no check exists to perform. The entire field, which has grown into a substantial industry, in which the administration of powerful psychoactive compounds to strangers by unlicensed individuals is governed by nothing at all — no board, no registry, no grievance process, no insurer, no revocable credential — and in which the primary mechanism preventing harm is that most of the people doing it are decent, which is the same mechanism that was preventing harm before every other profession on earth decided it was not enough.
+The retreat center in a permissive jurisdiction with a price list, an NDA in the intake packet, and a two-week advanced training that produces certified facilitators who have themselves sat four times. The nine-day certification program. The festival that books ceremony programming onto its own property and thereby lends it forty years of institutional credibility without performing a single check, because no check exists to perform.
+
+The entire field, which has grown into a substantial industry, in which the administration of powerful psychoactive compounds to strangers by unlicensed individuals is governed by nothing at all — no board, no registry, no grievance process, no insurer, no revocable credential — and in which the primary mechanism preventing harm is that most of the people doing it are decent, which is the same mechanism that was preventing harm before every other profession on earth decided it was not enough.
 
 ## Tales From the Dome — The Save
 
@@ -610,7 +630,9 @@ She had read about ceremony work extensively and had noticed something while rea
 
 So she wrote to both.
 
-Wren wrote: “Hi! Excited about this and I have a few practical questions before I book. 1) Can you send me your written touch policy? 2) For clarity, my consent for physical contact during ceremony is no, for the whole ceremony — and I won’t be able to change that during, so if I seem to ask in the moment, the answer is still no. 3) What’s the dose and is it the same for everyone? 4) Who else is facilitating and what’s their training? 5) If I have a concern afterward, who do I raise it with besides you? Thanks so much 🙏”
+Wren wrote: “Hi! Excited about this and I have a few practical questions before I book. 1) Can you send me your written touch policy? 2) For clarity, my consent for physical contact during ceremony is no, for the whole ceremony — and I won’t be able to change that during, so if I seem to ask in the moment, the answer is still no.
+
+3) What’s the dose and is it the same for everyone? 4) Who else is facilitating and what’s their training? 5) If I have a concern afterward, who do I raise it with besides you? Thanks so much 🙏”
 
 Five sentences. Nine minutes to write. She sent it to two places.
 
@@ -624,7 +646,9 @@ She did not book.
 
 The second reply took nine minutes. It was from a woman named Bell.
 
-It contained: a PDF, two pages, titled TOUCH AND CONSENT POLICY, with a default of no touch and a description of the three specific circumstances in which a facilitator would place a hand on a participant and what they would say first. A dose range in grams with a note that it is adjusted for weight and experience and that first-timers start low. The names and training of the two other facilitators, one of whom remains completely sober for the entire ceremony and does nothing else. The name and email of a person on their ethics referral list who has no financial relationship with them. And one additional line that Wren did not ask for:
+It contained: a PDF, two pages, titled TOUCH AND CONSENT POLICY, with a default of no touch and a description of the three specific circumstances in which a facilitator would place a hand on a participant and what they would say first. A dose range in grams with a note that it is adjusted for weight and experience and that first-timers start low.
+
+The names and training of the two other facilitators, one of whom remains completely sober for the entire ceremony and does nothing else. The name and email of a person on their ethics referral list who has no financial relationship with them. And one additional line that Wren did not ask for:
 
 Bell wrote: “Thank you for the no — I’ve added it to your file and I’ll read it back to you in front of the group before we start, so that everyone in the room including you knows it’s there.”
 
@@ -776,8 +800,8 @@ Chapter 18
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

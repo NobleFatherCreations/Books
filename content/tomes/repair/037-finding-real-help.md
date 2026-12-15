@@ -5,7 +5,7 @@ chapter: 37
 title: "Finding real help"
 slug: "finding-real-help"
 source_html: "library/repair/index.html#BODIES[36]"
-word_count: 620
+word_count: 638
 key_concepts: ["Why some therapy makes this worse","What to look for instead","What to ask a prospective clinician","What a good one will refuse to do"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ A process that makes you feel understood about this, without measuring what chan
 
 ### What to look for instead
 
-- Behaviour-change programmes for abusive behaviour. The dedicated version of this work. They exist in most countries, many are free or low-cost, and many take self-referrals. You do not need a court order.
+- Behaviour-change programmes for abusive behaviour. The dedicated version of this work. They exist in most countries, many are free or low-cost, and many take self-referrals. You do not need a court order. Where programmes are certified or approved by the state or a professional body, ask whether this one is.
 
 - Group formats. Uncomfortable and effective, for one reason: a room of people who use the same justifications will not accept yours. It is the only setting where the narration in chapter twenty gets challenged in real time by people who recognise it.
 

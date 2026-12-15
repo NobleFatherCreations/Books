@@ -5,7 +5,7 @@ chapter: 10
 title: "THE COMPARISON TRAP"
 slug: "the-comparison-trap"
 source_html: "library/children/the-comparison-trap.html"
-word_count: 1597
+word_count: 1610
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
@@ -24,7 +24,7 @@ For grown-ups, also known as: comparison, backhanded compliments, put-downs
 
 Sometimes a person compares you to others to make you feel small. You are not a contest. You can be proud of you.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -174,7 +174,7 @@ Red The comparisons are being used to humiliate you in front of groups, or they�
 
 ## GROWN-UP CORNER
 
-The backhanded compliment — what psychologists sometimes call “negging” in its more deliberate form — is used in adult contexts to establish social hierarchy and undermine confidence while maintaining plausible deniability. “I was just saying you’re good!” is technically true and functionally misleading at the same time.
+The backhanded compliment — what pickup-artist guides of the 2000s called “negging” in its more deliberate form, a word made famous by Neil Strauss’s The Game (2005) — is used in adult contexts to establish social hierarchy and undermine confidence while maintaining plausible deniability. “I was just saying you’re good!” is technically true and functionally misleading at the same time.
 
 Bryant is a child who has discovered that maintaining others in a state of “almost enough” is a form of social power. He may have learned this at home, from media, or by observation. The skill Shaela is developing — the ability to separate what she knows about her own work from what someone else’s comparison says about it — is the foundation of what psychologists call self-referencing: evaluating yourself by your own standard rather than someone else’s scale.
 
@@ -202,6 +202,6 @@ Parent and child: Has anyone ever said something nice to you that somehow made y
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

@@ -18,7 +18,7 @@ Also known as: festival safety for build crew & installation, build crew & insta
 
 You are on site two weeks before anyone else and you leave after the lights go. This guide is for the part of the festival nobody photographs.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 Field guides for awareness and harm reduction, not medical, legal or mental-health advice. Scenarios are illustrative. In immediate danger, contact emergency services; in crisis, call or text 988. Full notice.
 
@@ -84,6 +84,6 @@ You are on site two weeks before anyone else and you leave after the lights go. 
 
 - The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

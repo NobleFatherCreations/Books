@@ -5,19 +5,19 @@
    "n": 1,
    "name": "Prose lock",
    "ok": true,
-   "detail": "1913 / 1913 hashes, 1913 / 1913 files"
+   "detail": "2398 / 2398 hashes, 2398 / 2398 files"
   },
   {
    "n": 2,
    "name": "Shell budget",
    "ok": true,
-   "detail": "max shell 34.9 KB (<35), fractal-2 contents 7.6 KB (<15), 1913 chapters verbatim"
+   "detail": "max shell 34.9 KB (<35), fractal-2 contents 7.6 KB (<15), 2398 chapters verbatim"
   },
   {
    "n": 3,
    "name": "Links & redirects",
    "ok": true,
-   "detail": "1937 pages, 0 broken links, 0 orphans, 1082 redirects (0 problems), 0 placeholders in dist, hub/shell reconcile ok",
+   "detail": "2422 pages, 0 broken links, 0 orphans, 1084 redirects (0 problems), 0 placeholders in dist, hub/shell reconcile ok",
    "extra": {
     "broken": [],
     "orphans": [],
@@ -35,19 +35,19 @@
    "n": 5,
    "name": "Offline & search",
    "ok": true,
-   "detail": "pagefind 1913 pages; search ok; offline chapter; offline search + badge; 0 console errors"
+   "detail": "pagefind 2397 pages (+1 noindex redirect stub); search ok; offline chapter; offline search + badge; 0 console errors"
   },
   {
    "n": 6,
    "name": "SEO & schema",
    "ok": true,
-   "detail": "1937 canonicals, JSON-LD {\"Chapter\":1913,\"Book\":17,\"WebSite\":1,\"DefinedTerm\":379}; sitemap 1933 URLs; llms.txt 2188 B"
+   "detail": "2422 canonicals, JSON-LD {\"Chapter\":2398,\"Book\":17,\"WebSite\":1,\"DefinedTerm\":492}; sitemap 2418 URLs; llms.txt 2188 B"
   },
   {
    "n": 7,
    "name": "Draft & media hygiene",
    "ok": true,
-   "detail": "drafts excluded; 9 tracked mp4 unchanged, 0 new"
+   "detail": "drafts excluded; 11 tracked mp4 vs base, 0 new"
   },
   {
    "n": 8,

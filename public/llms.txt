@@ -9,20 +9,20 @@
 - Each volume page lists its chapters; each chapter URL is /tomes/<volume>/<NNN-slug>/
 
 ## Volumes
-- [At Will](https://noblefathercreations.com/tomes/atwill/): 48 chapters
+- [At Will](https://noblefathercreations.com/tomes/atwill/): 85 chapters
 - [The Festie Bible](https://noblefathercreations.com/tomes/festie-bible/): 291 chapters
 - [The Festie Codex](https://noblefathercreations.com/tomes/festie-codex/): 64 chapters
-- [The Fractal](https://noblefathercreations.com/tomes/fractal/): 34 chapters
-- [The Fractal 2](https://noblefathercreations.com/tomes/fractal-2/): 519 chapters
+- [The Fractal](https://noblefathercreations.com/tomes/fractal/): 37 chapters
+- [The Fractal 2](https://noblefathercreations.com/tomes/fractal-2/): 670 chapters
 - [The Fractal: Entertainment & Music Industry](https://noblefathercreations.com/tomes/fractal-entertainment/): 174 chapters
 - [The Fracture](https://noblefathercreations.com/tomes/fracture/): 13 chapters
-- [The Long After](https://noblefathercreations.com/tomes/longafter/): 46 chapters
-- [The Loop](https://noblefathercreations.com/tomes/loop/): 48 chapters
-- [The Pattern Decoder](https://noblefathercreations.com/tomes/pattern-decoder/): 379 chapters
+- [The Long After](https://noblefathercreations.com/tomes/longafter/): 99 chapters
+- [The Loop](https://noblefathercreations.com/tomes/loop/): 76 chapters
+- [The Pattern Decoder](https://noblefathercreations.com/tomes/pattern-decoder/): 492 chapters
 - [Playground Protectors](https://noblefathercreations.com/tomes/playground-protectors/): 35 chapters
 - [The Repair](https://noblefathercreations.com/tomes/repair/): 49 chapters
-- [The Sacred Divide](https://noblefathercreations.com/tomes/sacred-divide/): 35 chapters
-- [The Weighing](https://noblefathercreations.com/tomes/scale/): 39 chapters
-- [The Silence](https://noblefathercreations.com/tomes/silence/): 47 chapters
-- [The Slow Take](https://noblefathercreations.com/tomes/slowtake/): 46 chapters
+- [The Sacred Divide](https://noblefathercreations.com/tomes/sacred-divide/): 36 chapters
+- [The Weighing](https://noblefathercreations.com/tomes/scale/): 70 chapters
+- [The Silence](https://noblefathercreations.com/tomes/silence/): 83 chapters
+- [The Slow Take](https://noblefathercreations.com/tomes/slowtake/): 78 chapters
 - [The Sovereign Divine Feminine](https://noblefathercreations.com/tomes/sovereign-divine-feminine/): 46 chapters

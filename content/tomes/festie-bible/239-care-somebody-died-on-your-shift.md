@@ -18,7 +18,7 @@ Also known as: Critical Incident Stress, Post-Fatality Response
 
 The Critical Incident And The Weeks After It
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -96,6 +96,6 @@ Back to the C.A.R.E. guide · Open this scenario in the book
 
 - The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -5,7 +5,7 @@ chapter: 16
 title: "The Cognitive Cage"
 slug: "the-cognitive-cage"
 source_html: "library/feminine/the-cognitive-cage.html"
-word_count: 1015
+word_count: 1031
 key_concepts: ["In plain words","The Mission","Fracture Point","Core Concept","S — Spot — Name the tactic","O — Orient — Return to facts & pattern","V — Validate — Your feelings are data","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: cognitive biases and manipulation, people pleasing, social condit
 
 This chapter teaches you how manipulators exploit predictable thinking shortcuts-especially the ones women are socially trained into-so you stop mistaking a mind trap for truth.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -69,6 +69,8 @@ On this page (19)
 ## The Mission
 
 This chapter teaches you how manipulators exploit predictable thinking shortcuts-especially the ones women are socially trained into-so you stop mistaking a mind trap for truth.
+
+Where the names come from: Social proof is the psychologist Robert Cialdini’s term, from Influence (1984).
 
 Mirror Scene You feel proud.
 
@@ -288,7 +290,7 @@ You need a loyal relationship with your own reality.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

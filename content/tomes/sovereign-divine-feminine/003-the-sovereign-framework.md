@@ -18,7 +18,7 @@ Also known as: how to respond to manipulation, emotional regulation, boundaries 
 
 This chapter gives you a single, repeatable operating system you can run when you’re triggered, confused, or being pulled into a false frame.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -454,7 +454,7 @@ You will not shrink anymore.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

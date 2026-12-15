@@ -18,7 +18,7 @@ Also known as: bystander intervention, being an ally, upstander
 
 This chapter teaches you how to enlist and become safe bystander power-without escalating danger, without becoming a target, and without requiring you to “prove” your pain.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -412,7 +412,7 @@ You do not have to fight alone-and you do not have to leave other women alone in
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

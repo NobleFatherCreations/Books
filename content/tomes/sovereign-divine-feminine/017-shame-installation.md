@@ -5,7 +5,7 @@ chapter: 17
 title: "Shame Installation"
 slug: "shame-installation"
 source_html: "library/feminine/shame-installation.html"
-word_count: 846
+word_count: 861
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -16,9 +16,9 @@ Chapter 15
 
 Also known as: shaming, emotional abuse, toxic shame
 
-This chapter teaches you how manipulation turns
+This chapter teaches you how manipulation turns incidents into identity wounds-and how to heal by rewriting the meaning you absorbed about yourself.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -70,9 +70,7 @@ On this page (20)
 
 ## The Mission
 
-This chapter teaches you how manipulation turns
-
-- incidents into identity wounds-and how to heal by rewriting the meaning you absorbed about yourself.
+This chapter teaches you how manipulation turns incidents into identity wounds-and how to heal by rewriting the meaning you absorbed about yourself.
 
 ### Mirror Scene
 
@@ -286,7 +284,7 @@ You are what you survived-and what you choose now.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

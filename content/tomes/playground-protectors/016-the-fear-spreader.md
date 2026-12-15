@@ -5,7 +5,7 @@ chapter: 16
 title: "THE FEAR SPREADER"
 slug: "the-fear-spreader"
 source_html: "library/children/the-fear-spreader.html"
-word_count: 1788
+word_count: 1811
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
@@ -24,7 +24,7 @@ For grown-ups, also known as: intimidation, threats, scare tactics
 
 Sometimes a person scares you so you will stay quiet or do what they say. Being scared is a sign to tell a grown-up you trust right away.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -192,9 +192,9 @@ Red The threats are exactly, physical, or involve harm to you, your family, or y
 
 ## GROWN-UP CORNER
 
-Fear-based manipulation — using predicted consequences to suppress action — is one of the most effective silencing tools in peer dynamics, and it maps directly to what researchers call the “bystander effect”: the more social cost is attached to intervention, the less likely any individual is to act, even when they know something is wrong.
+Fear-based manipulation — using predicted consequences to suppress action — is one of the most effective silencing tools in peer dynamics, and it maps directly to what the psychologists John Darley and Bibb Latané named the “bystander effect” in the 1960s: the more social cost is attached to intervention, the less likely any individual is to act, even when they know something is wrong.
 
-Children who are taught to evaluate fear-based predictions (is this a fact or a scare tactic?) and to distinguish between fear and reason (I’m scared AND I know what the right thing is) develop what psychologists call moral courage — the ability to act according to values under social pressure. This is one of the rarest and most valuable qualities a person can carry into adulthood.
+Children who are taught to evaluate fear-based predictions (is this a fact or a scare tactic?) and to distinguish between fear and reason (I’m scared AND I know what the right thing is) develop what psychologists call moral courage — the ability to act according to values under social pressure. (The Power-Up’s name borrows “name it to tame it” from the psychiatrist Daniel Siegel.) This is one of the rarest and most valuable qualities a person can carry into adulthood.
 
 It’s also worth noting: children who use threats to silence others are almost always children who have experienced silence being used against them. This is a learned tool. Understanding this doesn’t change Shaela’s situation — but it’s context worth having.
 
@@ -220,6 +220,6 @@ Parent and child: Has fear ever stopped you from doing something you knew was ri
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

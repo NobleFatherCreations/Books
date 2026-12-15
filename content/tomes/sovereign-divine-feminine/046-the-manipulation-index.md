@@ -5,7 +5,7 @@ chapter: 46
 title: "Appendix C — The Manipulation Index"
 slug: "the-manipulation-index"
 source_html: "library/feminine/the-manipulation-index.html"
-word_count: 2504
+word_count: 2862
 key_concepts: ["In plain words","PART 1 - PLAIN LANGUAGE","PART 2 - PLAIN LANGUAGE","PART 3 - PLAIN LANGUAGE","PART 4 - REVERSE TRANSLATOR (SYSTEM SPEAK → PLAIN ENGLISH)","PART 5 - TEMPLATES YOU CAN COPY/PASTE","PART 6 - COMMON MISTAKES (AND HOW TO FIX THEM)","Keep reading in the library"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Appendix
 
 Also known as: list of manipulation tactics, manipulation glossary, types of emotional abuse
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -419,6 +419,8 @@ I verify identity early.”
 J2.
 
 Privacy boundary (passwords/location)
+
+A word of care: Saying a line like this to a partner who checks your phone can make things more dangerous. If you are not safe, skip the line and go to your safety plan, or call the hotline first: 1-800-799-7233, or text START to 88788.
 
 - “My passwords are private.”
 
@@ -874,9 +876,75 @@ You don’t need to become colder to be taken seriously.
 
 You need language that protects your reality in systems that reward documentation over emotion.
 
+Terms and who coined them
+
+This guide borrows these names from the people who first described them.
+
+- Burnout: Herbert Freudenberger (1974); later measured by Christina Maslach.
+
+- Coercive control: Evan Stark, Coercive Control (2007).
+
+- Context collapse: danah boyd and Alice Marwick (2011).
+
+- DARVO: Jennifer Freyd (1997).
+
+- Double bind: Gregory Bateson and colleagues (1956).
+
+- Emotional labor: Arlie Hochschild, The Managed Heart (1983).
+
+- Enmeshment: Salvador Minuchin, Families and Family Therapy (1974).
+
+- Fawn response: Pete Walker, Complex PTSD: From Surviving to Thriving (2013).
+
+- Flying monkeys: from The Wizard of Oz (L. Frank Baum, 1900).
+
+- FOG and emotional blackmail: Susan Forward with Donna Frazier, Emotional Blackmail (1997).
+
+- Forced teaming: Gavin de Becker, The Gift of Fear (1997).
+
+- Future faking: an informal survivor-community term; de Becker’s unsolicited promise in The Gift of Fear (1997) is its cousin.
+
+- Gaslighting: from Patrick Hamilton’s play Gas Light (1938).
+
+- Gray rock: a mental-health blogger writing as Skylar (2012).
+
+- Groupthink: William Whyte (1952); developed by Irving Janis (1972).
+
+- Intermittent reinforcement: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957).
+
+- Love bombing: described by Margaret Singer, Cults in Our Midst (1995).
+
+- Maternal gatekeeping: Sarah Allen and Alan Hawkins (1999), who used it for mothers limiting fathers’ involvement.
+
+- Moral licensing: Benoît Monin and Dale Miller (2001).
+
+- Parentification: Ivan Boszormenyi-Nagy and Geraldine Spark, Invisible Loyalties (1973).
+
+- Repair attempts: John Gottman’s research on couples.
+
+- Sealioning: David Malki, Wondermark (2014).
+
+- Social proof: Robert Cialdini, Influence (1984).
+
+- Spiritual abuse: David Johnson and Jeff VanVonderen, The Subtle Power of Spiritual Abuse (1991).
+
+- The BITE model: Steven Hassan.
+
+- Thought-terminating clichés and loaded language: Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961).
+
+- Tone policing: activist usage by the mid-2010s; spread by a 2015 Robot Hugs comic.
+
+- Traumatic bonding: Donald Dutton and Susan Painter (1981).
+
+- Whataboutery: the Irish journalist John Healy, The Irish Times (1974).
+
+- Window of tolerance: Daniel Siegel, The Developing Mind (1999).
+
+- Word salad: borrowed from psychiatry.
+
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

@@ -5,7 +5,7 @@ chapter: 20
 title: "The Batch"
 slug: "the-batch"
 source_html: "library/wook/the-batch.html"
-word_count: 9375
+word_count: 9385
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","My Guy","Track 01: The Not-Really-a-Dealer"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: drug checking, drug testing kits, harm reduction, fentanyl testin
 
 Testing, Sourcing, and the Night Your Name Goes Around
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -72,7 +72,9 @@ The cold open
 
 I’m not a dealer.
 
-I want to be clear about that before anything else, because the word dealer has a specific set of associations that do not apply to me and I am not going to let those associations land on a situation that is, when described accurately, something different. I am a guy who knows a guy. I am a guy who has friends who want to have a good time and who happen to live in a city where the prices are higher and the quality is worse and who are going to be at this festival and who I am helping out. That is not dealing. That is friendship with logistical awareness.
+I want to be clear about that before anything else, because the word dealer has a specific set of associations that do not apply to me and I am not going to let those associations land on a situation that is, when described accurately, something different. I am a guy who knows a guy.
+
+I am a guy who has friends who want to have a good time and who happen to live in a city where the prices are higher and the quality is worse and who are going to be at this festival and who I am helping out. That is not dealing. That is friendship with logistical awareness.
 
 My name is —
 
@@ -88,7 +90,9 @@ I marked it up to forty a cap.
 
 This is the part where I want to be careful about how I explain it, because the explanation matters.
 
-The markup covers: my risk, my time, my fronted capital, my gas, the two hundred dollars my festival ticket cost that I am not asking anyone to share, the three text conversations I have had with my source this week managing the logistics of this transaction. Forty a cap is not gouging. Forty a cap is fair. You would pay sixty in the city and you would not know the person you were paying sixty and you would not have the two-year relationship I have with my source as a quality guarantee. Forty a cap is me absorbing the risk and passing the savings forward. The markup is the market being rational.
+The markup covers: my risk, my time, my fronted capital, my gas, the two hundred dollars my festival ticket cost that I am not asking anyone to share, the three text conversations I have had with my source this week managing the logistics of this transaction. Forty a cap is not gouging. Forty a cap is fair.
+
+You would pay sixty in the city and you would not know the person you were paying sixty and you would not have the two-year relationship I have with my source as a quality guarantee. Forty a cap is me absorbing the risk and passing the savings forward. The markup is the market being rational.
 
 I have said this, or a version of this, to myself approximately eleven times since Thursday morning. The repetition is not a sign that I am unconvinced. It is a sign that I am thorough.
 
@@ -110,7 +114,9 @@ I just need to move some before tonight.
 
 It is Saturday at 2:07 p.m. when the first text comes.
 
-It is from Deon. Deon is twenty-three and he is at this festival because I told him it was the right festival to start with and I have been right about that every year for four years and he trusts my recommendations. He is a friend of a friend who became a friend and he came because I said it would be good and I gave him one of the eighty caps at cost, which is to say I gave him one at what I paid my source, because Deon is a friend and not a customer and there is a difference.
+It is from Deon. Deon is twenty-three and he is at this festival because I told him it was the right festival to start with and I have been right about that every year for four years and he trusts my recommendations.
+
+He is a friend of a friend who became a friend and he came because I said it would be good and I gave him one of the eighty caps at cost, which is to say I gave him one at what I paid my source, because Deon is a friend and not a customer and there is a difference.
 
 The text says: Bro something’s wrong with Maddie.
 
@@ -186,7 +192,9 @@ I did not know she was the kind of girl who took molly.
 
 I did not know anything about her situation tonight except that she is nineteen and unconscious and somebody gave the medical tent my name as the person whose cap she took.
 
-Two Rangers and a Bunk Police volunteer show up at my tent at 3:47 p.m. The volunteer has a kind face. The kind face has been doing this for a long time. The kind face has seen many situations like this one and has learned, through repetition, the specific expression that communicates I am not here to punish you, I am here to get the information that might help the person in the medical tent, and the speed at which you give me that information is the only variable that still has meaningful effect on what happens next.
+Two Rangers and a Bunk Police volunteer show up at my tent at 3:47 p.m. The volunteer has a kind face. The kind face has been doing this for a long time.
+
+The kind face has seen many situations like this one and has learned, through repetition, the specific expression that communicates I am not here to punish you, I am here to get the information that might help the person in the medical tent, and the speed at which you give me that information is the only variable that still has meaningful effect on what happens next.
 
 I tell them what I know. Which is: I do not know what was in it. I do not know what my source cut it with. I did not test it. I have the source’s number. I give them the number.
 
@@ -222,7 +230,9 @@ That calculation is the Wook.
 
 What this chapter is actually about
 
-This chapter is about self-deception as the manipulation turned inward — the place where the Wook pattern runs against the self rather than against a target. The five Tracks are not moves deployed against strangers. They are moves deployed against the self’s own capacity to accurately assess risk. The “I’m not really a dealer” identity laundering, the “my guy is solid” trust transitivity, the “I’ll test it Sunday” deferral, the “forty a cap is fair” moral licensing — these are not threats. They are reasoning errors made in conditions of motivated cognition, which is a fancy phrase for: your brain constructed the version of the situation that let you keep doing what you were already doing. The chapter is about how to see through your own version of the situation before the batch provides the correction.
+This chapter is about self-deception as the manipulation turned inward — the place where the Wook pattern runs against the self rather than against a target. The five Tracks are not moves deployed against strangers. They are moves deployed against the self’s own capacity to accurately assess risk. The “I’m not really a dealer” identity laundering, the “my guy is solid” trust transitivity, the “I’ll test it Sunday” deferral, the “forty a cap is fair” moral licensing — these are not threats.
+
+They are reasoning errors made in conditions of motivated cognition, which is a fancy phrase for: your brain constructed the version of the situation that let you keep doing what you were already doing. The chapter is about how to see through your own version of the situation before the batch provides the correction.
 
 ### The Tapers’ Section
 
@@ -232,7 +242,7 @@ Quick theory. Then the practical content.
 
 Supply chain accountability is the principle that everyone in the distribution chain of a substance bears partial accountability for the harm downstream. The source, the mid-level, the person who fronts a few for friends — all of them are nodes in the chain, and the chain produces outcomes at the end of it regardless of how the nodes feel about their role. This is not a legal analysis. It is a harm-reduction framework. In harm-reduction terms: you are accountable for what you distribute, regardless of what you call yourself.
 
-Moral licensing is the psychological phenomenon where one positive self-perception licenses a subsequent failure of care. I am generous, therefore my product is good. I have been doing this for two years without incident, therefore this instance will also be without incident. The good history becomes the permission slip for the next decision. The license is not valid. The license is also very convincing to the person holding it.
+Moral licensing, named by the psychologists Benoît Monin and Dale Miller (2001), is the psychological phenomenon where one positive self-perception licenses a subsequent failure of care. I am generous, therefore my product is good. I have been doing this for two years without incident, therefore this instance will also be without incident. The good history becomes the permission slip for the next decision. The license is not valid. The license is also very convincing to the person holding it.
 
 The test-kit imperative is not a suggestion in harm-reduction practice. It is the baseline. No batch, no matter how solid the source, no matter how long the relationship, no matter how inconvenient the moment, is safe to distribute without testing. Not because sources lie — because chemistry is unpredictable, because the supply chain above your source has unknown links, because fentanyl contamination has reached substrates that were previously considered clean. Because the test takes three minutes. Because the girl in the Santa hat takes the rest of your life.
 
@@ -322,7 +332,9 @@ Your source is solid. You have two years of evidence. Nothing bad has happened i
 
 This is the trust transitivity error. It treats the source’s historical track record as evidence about the current batch, when the current batch is a separate object with its own contents that your source’s history cannot speak to. Your source’s two-year record is real data about your source’s two-year period. It is not data about the batch you received on Thursday.
 
-The reason it is not data: your source has a supply chain. Your source’s supply chain has unknown links above it. The chemistry of a batch can change based on factors that have nothing to do with your source’s intentions or character. Fentanyl contamination has been documented in MDMA, cocaine, methamphetamine, heroin, counterfeit pills, and multiple other substances that were previously considered clean. The contamination often comes from above the source in the chain — from the synthesis, the cutting, the pressing — and it is invisible to your source unless your source tests, which your source may not do for the same reasons you don’t: because the source’s source has been solid, and the chain of trust extends upward without interruption until the batch provides the interruption.
+The reason it is not data: your source has a supply chain. Your source’s supply chain has unknown links above it. The chemistry of a batch can change based on factors that have nothing to do with your source’s intentions or character. Fentanyl contamination has been documented in MDMA, cocaine, methamphetamine, heroin, counterfeit pills, and multiple other substances that were previously considered clean.
+
+The contamination often comes from above the source in the chain — from the synthesis, the cutting, the pressing — and it is invisible to your source unless your source tests, which your source may not do for the same reasons you don’t: because the source’s source has been solid, and the chain of trust extends upward without interruption until the batch provides the interruption.
 
 The My Guy Is Solid is not evidence about the batch. It is evidence about your relationship. Both are real. One of them is useful for predicting today’s product. That one is the test.
 
@@ -436,7 +448,9 @@ He cannot recall the screenshot.
 
 This is the no-recall problem. Information distributed through informal social networks cannot be centrally removed. Every attempt to delete it from one location does not remove it from the locations it has already reached. Every send multiplies the locations it has reached. The cascade is exponential and it is irreversible and the only variables that were available to affect it were the variables that existed before the batch was distributed.
 
-The Screenshot Drop is not a punishment imposed by the scene. It is a function of how information travels in peer networks. It is also, in this specific instance, the correct function. The information “don’t take anything from [name], the batch is involved in a medical emergency” is harm-reduction information of the highest urgency. The people sending the screenshot are doing the right thing. The problem is that they are doing the right thing with his name in it, and his name is there because he did not do the right thing first.
+The Screenshot Drop is not a punishment imposed by the scene. It is a function of how information travels in peer networks. It is also, in this specific instance, the correct function. The information “don’t take anything from [name], the batch is involved in a medical emergency” is harm-reduction information of the highest urgency.
+
+The people sending the screenshot are doing the right thing. The problem is that they are doing the right thing with his name in it, and his name is there because he did not do the right thing first.
 
 ### The Read
 
@@ -552,7 +566,9 @@ That is the only honor this chapter can offer her.
 
 Studio Debut — Fronted Two Hundred Dollars. Skipped The Kit.
 
-Twenty-one, first festival, fronting two hundred dollars to bring enough for their close group of six people. Has not yet heard the phrase “good source for two years.” Has a source they found through a mutual friend at a house show. The source seems fine. They bring enough for six. They test zero caps because testing feels like it implies doubt and they do not want to doubt their friend’s friend. Nobody gets hurt. This is the Studio Debut: the version where the skips don’t produce consequences yet, which teaches the brain that the skips are fine, which is the lesson that makes the Live Album possible.
+Twenty-one, first festival, fronting two hundred dollars to bring enough for their close group of six people. Has not yet heard the phrase “good source for two years.” Has a source they found through a mutual friend at a house show. The source seems fine. They bring enough for six.
+
+They test zero caps because testing feels like it implies doubt and they do not want to doubt their friend’s friend. Nobody gets hurt. This is the Studio Debut: the version where the skips don’t produce consequences yet, which teaches the brain that the skips are fine, which is the lesson that makes the Live Album possible.
 
 Live Album — The Skips Haven’t Cost Anything. Yet.
 
@@ -560,7 +576,9 @@ Him. Twenty-seven. Good tent. Two years. Eighty caps. Forty a cap. The Bunk Poli
 
 Greatest Hits Compilation — A Supply Chain That Tests Nothing And Sells Everything
 
-The supply chain. The pressing operation two levels above the source that does not test for fentanyl cross-contamination because testing costs money and the batch ships on a schedule and the distributor at the bottom of the chain has a two-year relationship with the person above them and trusts the relationship as a quality guarantee. The pressing operation that is responsible for the batch that produced the Santa hat. The pressing operation that has been solid for two years and will be solid for two more and will produce one more bad batch and that batch will also have names in it. The Greatest Hits Compilation is not a person at a festival. It is the infrastructure that makes the My Guy Is Solid a fiction at the bottom of a supply chain that has never introduced itself.
+The supply chain. The pressing operation two levels above the source that does not test for fentanyl cross-contamination because testing costs money and the batch ships on a schedule and the distributor at the bottom of the chain has a two-year relationship with the person above them and trusts the relationship as a quality guarantee. The pressing operation that is responsible for the batch that produced the Santa hat.
+
+The pressing operation that has been solid for two years and will be solid for two more and will produce one more bad batch and that batch will also have names in it. The Greatest Hits Compilation is not a person at a festival. It is the infrastructure that makes the My Guy Is Solid a fiction at the bottom of a supply chain that has never introduced itself.
 
 ## Tales From the Camp Network — The Save
 
@@ -578,7 +596,9 @@ Sam does not flinch. He has his phone out. He has a photo of the test result, ti
 
 She has her own strips. She tests one unit herself, in front of him. Purple-black. Two lines. She keeps the strip. She photographs it. She buys four caps.
 
-This is the watermelon moment. Not in the emotional register of some other chapters — smaller, more ordinary. Standing at the edge of the water station, phone out, photographing a test strip that has produced the result that means “not today, not this.” The feeling in her chest when the strip develops correctly is not relief in the dramatic sense. It is the small, specific satisfaction of a system working the way systems are supposed to work — of having built the protocol and run it and received the correct output.
+This is the watermelon moment. Not in the emotional register of some other chapters — smaller, more ordinary. Standing at the edge of the water station, phone out, photographing a test strip that has produced the result that means “not today, not this.”
+
+The feeling in her chest when the strip develops correctly is not relief in the dramatic sense. It is the small, specific satisfaction of a system working the way systems are supposed to work — of having built the protocol and run it and received the correct output.
 
 She puts the strip photo in a folder on her phone labeled “testing.” The folder has photographs going back two years. Every test she has run. Every result. Every festival.
 
@@ -630,7 +650,7 @@ The Forty-A-Cap Reframe (moral licensing via pricing): The price is not the test
 
 ### Safety Appendix — Chapter 15
 
-Screenshot this. The kit pays for itself once.MARQUIS + FENTANYL STRIP PROTOCOL — EVERY BATCH, EVERY TIMEMarquis Reagent (MDMA/MDA/MDEA)Procedure:1. Place a tiny amount (a few milligrams — the size of a match head) on the white test surface of the kit.2. Add one to two drops of Marquis reagent.3. Observe the color change over ninety seconds.Results:Purple to black: consistent with MDMA/MDA/MDEA. Not a guarantee of purity or dose, but indicates the primary compound is likely present.Orange to brown: likely amphetamine or methamphetamine.No reaction or unexpected color: unknown compound. Do not distribute.Fentanyl Test Strips (every substance, every time)Procedure:1. Dissolve a small amount of the substance in water (approximately one-quarter teaspoon per cap or equivalent).2. Dip the strip in the water for fifteen seconds.3. Lay flat and read at two to five minutes.Results:ONE line: fentanyl detected. Do not distribute or consume. Destroy the batch.TWO lines: fentanyl not detected at the strip’s sensitivity threshold. Note: does not rule out all fentanyl analogs.IMPORTANT: A negative fentanyl test does not mean the substance is safe. It means fentanyl was not detected at this strip’s sensitivity level. Run the Marquis and the fentanyl strip together, every time.THE RECALL PLAY — IF THE BATCH GOES BADThe ten-minute window:Minutes 0–2: Contact every person who received supply from you. Text, call, find in person. “Stop. Don’t take anything you got from me. There may be something wrong with the batch. Go to the medical tent or harm-reduction tent if you feel anything unusual.”Minutes 2–5: Stop all distribution. Do not sell or give another unit regardless of prior commitments.Minutes 5–7: Contact the medical tent or harm-reduction team directly. “I think I may have distributed something causing harm. I want to help.” Give them everything: substance form, estimated dose, time of distribution, how many units.Minutes 7–10: Destroy the remaining supply.After 10 minutes: Cooperate fully with medical and harm-reduction personnel. Give your source’s contact information. Give buyer contact information. The priority is the people in the medical tent.WHY “GOOD SOURCE FOR TWO YEARS” IS NOT A TESTSupply chains for controlled substances pass through multiple hands between synthesis and sale. At any step in that chain, cross-contamination with fentanyl or other adulterants can occur without the person above or below knowing. A source who has been reliable for two years has a two-year track record on their portion of the chain. They have no visibility into what happened above them.The fentanyl contamination wave that began in earnest in the early 2020s has reached every class of illegal substance. There is no substrate that has not had contaminated batches documented. There is no source track record long enough to substitute for a test.Test the batch your source gave you. Not because they lied. Because you don’t know what was above them.WHERE TO GET TEST KITSDanceSafe.org — kits available online and at festival boothsBunk Police (bfrp.com) — comprehensive kit selectionReagent Base — various vendors available onlineAt the festival: DanceSafe booth, Bunk Police booth, some harm-reduction tablesCost: approximately fifteen to forty dollars per kit. Refills available.
+Screenshot this. The kit pays for itself once.MARQUIS + FENTANYL STRIP PROTOCOL — EVERY BATCH, EVERY TIMEMarquis Reagent (MDMA/MDA/MDEA)Procedure:1. Place a tiny amount (a few milligrams — the size of a match head) on the white test surface of the kit.2. Add one to two drops of Marquis reagent.3. Observe the color change over ninety seconds.Results:Purple to black: consistent with MDMA/MDA/MDEA. Not a guarantee of purity or dose, but indicates the primary compound is likely present.Orange to brown: likely amphetamine or methamphetamine.No reaction or unexpected color: unknown compound. Do not distribute.Fentanyl Test Strips (every substance, every time)Procedure:1. Dissolve a small amount of the substance in water (approximately one-quarter teaspoon per cap or equivalent).2. Dip the strip in the water for fifteen seconds.3. Lay flat and read at two to five minutes.Results:ONE line: fentanyl detected. Do not distribute or consume. Destroy the batch.TWO lines: fentanyl not detected at the strip’s sensitivity threshold. Note: does not rule out all fentanyl analogs.IMPORTANT: A negative fentanyl test does not mean the substance is safe. It means fentanyl was not detected at this strip’s sensitivity level. Run the Marquis and the fentanyl strip together, every time.THE RECALL PLAY — IF THE BATCH GOES BADThe ten-minute window:Minutes 0–2: Contact every person who received supply from you. Text, call, find in person. “Stop. Don’t take anything you got from me. There may be something wrong with the batch. Go to the medical tent or harm-reduction tent if you feel anything unusual.”Minutes 2–5: Stop all distribution. Do not sell or give another unit regardless of prior commitments.Minutes 5–7: Contact the medical tent or harm-reduction team directly. “I think I may have distributed something causing harm. I want to help.” Give them everything: substance form, estimated dose, time of distribution, how many units.Minutes 7–10: Destroy the remaining supply.After 10 minutes: Cooperate fully with medical and harm-reduction personnel. Give your source’s contact information. Give buyer contact information. The priority is the people in the medical tent.WHY “GOOD SOURCE FOR TWO YEARS” IS NOT A TESTSupply chains for controlled substances pass through multiple hands between synthesis and sale. At any step in that chain, cross-contamination with fentanyl or other adulterants can occur without the person above or below knowing. A source who has been reliable for two years has a two-year track record on their portion of the chain. They have no visibility into what happened above them.The fentanyl contamination wave that began in earnest in the early 2020s has reached every class of illegal substance. There is no substrate that has not had contaminated batches documented. There is no source track record long enough to substitute for a test.Test the batch your source gave you. Not because they lied. Because you don’t know what was above them.WHERE TO GET TEST KITSDanceSafe.org — kits available online and at festival boothsBunk Police (bunkpolice.com) — comprehensive kit selectionReagent Base — various vendors available onlineAt the festival: DanceSafe booth, Bunk Police booth, some harm-reduction tablesCost: approximately fifteen to forty dollars per kit. Refills available.
 
 ## The Soundcheck
 
@@ -710,8 +730,8 @@ He tested nothing and his name is in the screenshot. Chapter 16 is a man at the 
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

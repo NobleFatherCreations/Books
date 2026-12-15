@@ -5,7 +5,7 @@ chapter: 6
 title: "Who this is not for"
 slug: "who-this-is-not-for"
 source_html: "library/repair/index.html#BODIES[5]"
-word_count: 709
+word_count: 714
 key_concepts: ["If you are here to be absolved","If you are building a defence","If someone sent you","If you are here to find out you’re not that bad","Who it is for"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ There is a hearing coming — a court, a family meeting, a conversation with her
 
 This book will make you better at that, which is the reason to stop.
 
-A person who can describe coercive control accurately, name their own patterns fluently, and reference the work they are doing is substantially more effective in a contested hearing than one who cannot — regardless of whether anything has changed. That is a real risk this book carries and there is no way to write it that removes it.
+A person who can describe coercive control (the sociologist Evan Stark’s term) accurately, name their own patterns fluently, and reference the work they are doing is substantially more effective in a contested hearing than one who cannot — regardless of whether anything has changed. That is a real risk this book carries and there is no way to write it that removes it.
 
 What to do instead: get a lawyer for the hearing, and come back when it is over and there is nothing to win.
 

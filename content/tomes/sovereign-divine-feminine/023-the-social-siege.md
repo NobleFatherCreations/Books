@@ -5,7 +5,7 @@ chapter: 23
 title: "The Social Siege"
 slug: "the-social-siege"
 source_html: "library/feminine/the-social-siege.html"
-word_count: 1301
+word_count: 1330
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: smear campaign, flying monkeys, social bullying
 
 This chapter teaches you how manipulators turn groups into weapons-so you stop trying to “clear your name” in a system designed to keep you defending yourself forever.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -69,6 +69,8 @@ On this page (19)
 ## The Mission
 
 This chapter teaches you how manipulators turn groups into weapons-so you stop trying to “clear your name” in a system designed to keep you defending yourself forever.
+
+Where the names come from: “Flying monkeys” comes from the winged monkeys the witch sends in The Wizard of Oz (L. Frank Baum’s 1900 book and the 1939 film).
 
 ### Mirror Scene
 
@@ -352,7 +354,7 @@ You need to be loyal to your own reality.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

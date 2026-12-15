@@ -18,7 +18,7 @@ Also known as: workplace bullying, workplace gaslighting, toxic boss, constructi
 
 This chapter teaches you how workplace manipulation differs from personal manipulation: it often hides inside “professionalism,” politics, and paper.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -438,7 +438,7 @@ Your success is not something you need to apologize for.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

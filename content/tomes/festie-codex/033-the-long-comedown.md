@@ -5,7 +5,7 @@ chapter: 33
 title: "The Long Comedown"
 slug: "the-long-comedown"
 source_html: "library/wook/the-long-comedown.html"
-word_count: 10538
+word_count: 10537
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Installed Voice","Track 01: The 3 A.M. Encore"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: post-festival recovery, comedown, trauma recovery
 
 Recovery, the 3 A.M. Encore, and Re-Entry
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -80,7 +80,9 @@ This is not unusual. The forty-one minutes is the specific window between when h
 
 The encore is a voice.
 
-The voice is the problem, and the problem with naming it is that it sounds like her voice. Not like his voice — she knows what his voice sounds like from the outside, the particular warm register of it, the way he could say her name in a way that made her feel like the name was specifically his to say, like he had a deed on it. That voice she has blocked in every medium. That voice is at a festival somewhere in a different state, doing what it does, because the scene does not run out of people for that voice to talk to and the state he moved to has several events on the calendar and his wristband is already purchased.
+The voice is the problem, and the problem with naming it is that it sounds like her voice. Not like his voice — she knows what his voice sounds like from the outside, the particular warm register of it, the way he could say her name in a way that made her feel like the name was specifically his to say, like he had a deed on it.
+
+That voice she has blocked in every medium. That voice is at a festival somewhere in a different state, doing what it does, because the scene does not run out of people for that voice to talk to and the state he moved to has several events on the calendar and his wristband is already purchased.
 
 No, the voice that runs the encore is the installed version. The version that learned his interpretive framework and now applies it to her from the inside. The version that says: you needed too much. You overreacted to what was honestly a beautiful experience for both of you. You are the kind of person who cannot hold space for complexity. You are the kind of person who turns intensity into injury. You are the kind of person who—
 
@@ -98,7 +100,9 @@ He is gone — left the scene, blocked everywhere, moved cities with the efficie
 
 Her body aches in places that are not the dance.
 
-In her jaw, specifically, which she has been clenching in sleep. In her sternum, where the holding has been happening — the specific held quality of a body that is waiting for something to be resolved and has been waiting for four weeks and has started expressing the waiting through the sternum, which is apparently a location where unresolved things accumulate. In the band of muscle between her shoulder blades that holds the shape of being touched without consent, which is not a metaphor. The muscle holds the shape. She learned this in a body scan during a meditation class she attended three weeks ago partly because the meditation class was free and partly because the alternative was being in the apartment with the encore and the gray ceiling.
+In her jaw, specifically, which she has been clenching in sleep. In her sternum, where the holding has been happening — the specific held quality of a body that is waiting for something to be resolved and has been waiting for four weeks and has started expressing the waiting through the sternum, which is apparently a location where unresolved things accumulate.
+
+In the band of muscle between her shoulder blades that holds the shape of being touched without consent, which is not a metaphor. The muscle holds the shape. She learned this in a body scan during a meditation class she attended three weeks ago partly because the meditation class was free and partly because the alternative was being in the apartment with the encore and the gray ceiling.
 
 Her therapist’s earliest available appointment was in eleven days when she called.
 
@@ -110,7 +114,9 @@ Two days feels extremely far away at three-fourteen in the morning.
 
 The friend group is splintering.
 
-This is the word she uses. Not broken — splintering, which is more accurate to the process, which is not a clean break but a gradual separation along lines of social pressure. Two of the six have sided with him in the slow quiet way of people who have decided that his version of events is the version they can afford to hold, possibly because he controls their access to certain camps and certain shows and possibly because his version is easier to hold than her version, which requires them to have been in proximity to something they did not see and should have seen.
+This is the word she uses. Not broken — splintering, which is more accurate to the process, which is not a clean break but a gradual separation along lines of social pressure.
+
+Two of the six have sided with him in the slow quiet way of people who have decided that his version of events is the version they can afford to hold, possibly because he controls their access to certain camps and certain shows and possibly because his version is easier to hold than her version, which requires them to have been in proximity to something they did not see and should have seen.
 
 The two who stayed have been checking in. One sends a voice note every three days — not asking for a report, not asking her to explain anything, just: “Hey, I’ve been thinking about you. I hope you ate something good today. I don’t need you to respond.” The other shows up physically, which is the act that costs the most and means the most, with soup sometimes and sometimes just her presence, sitting in the apartment that has the gray ceiling.
 
@@ -122,7 +128,9 @@ Not the only comforting fact. Just: one of them.
 
 She has been doing the things.
 
-The things are: texting the crisis line three times since the festival, which connects her to someone who is calm and unhurried in the way of people specifically trained to be calm and unhurried at three a.m. and which has, each time, helped the encore run down faster. Finding the RAINN hotline number and putting it in her phone as a contact under “resources” in the same note as the Zendo number and the SMART Recovery number and the number for the local DV advocacy organization and the NAMI helpline. Not because she is certain any of them are right for her situation specifically, but because having them in the phone at three a.m. means the research was done at noon and noon-brain is a better researcher than three-a.m.-brain.
+The things are: texting the crisis line three times since the festival, which connects her to someone who is calm and unhurried in the way of people specifically trained to be calm and unhurried at three a.m. and which has, each time, helped the encore run down faster.
+
+Finding the RAINN hotline number and putting it in her phone as a contact under “resources” in the same note as the Zendo number and the SMART Recovery number and the number for the local DV advocacy organization and the NAMI helpline. Not because she is certain any of them are right for her situation specifically, but because having them in the phone at three a.m. means the research was done at noon and noon-brain is a better researcher than three-a.m.-brain.
 
 She has been doing the re-entry wobble work, which is not a clinical term for anything, just the name she has given to the specific practice of being in the gray apartment without making the gray apartment a verdict on her whole life. The gray apartment is a gray apartment. It is not evidence of failure. It is where she lives right now while the other thing resolves. The other thing resolving has a timeline that is not three weeks. She knows this.
 
@@ -168,11 +176,17 @@ Trauma · Re-Entry · The Long Tail
 
 Brief. The chapter has enough weight. The theory is just the frame.
 
-Trauma in the contemporary clinical understanding is not one event — it is the nervous system’s response to an experience that overwhelmed its capacity to process and integrate. The overwhelm can be acute (one event) or cumulative (many smaller events over time in a context of reduced autonomy). What El did in the bus is one kind. What the warm forty-five-minute man at the bass stage did is another kind. What the Lantern Family’s daily governance did over three years is a third kind. All three of them produce, in varying configurations, the aftermath that this chapter covers: the three a.m. voice, the fragmented memory, the body holding shapes, the social network reorganizing around whose story is easier to hold.
+Trauma in the contemporary clinical understanding is not one event — it is the nervous system’s response to an experience that overwhelmed its capacity to process and integrate. The overwhelm can be acute (one event) or cumulative (many smaller events over time in a context of reduced autonomy). What El did in the bus is one kind.
 
-Re-entry is the term harm-reduction and psychedelic therapy communities use for the transition back to default-world functioning after an intense altered state or an intense experience. The same concept applies to exiting a high-control relationship or community: the default world feels wrong, the new frame has not yet been constructed, the old frame has been broken, and the nervous system is in the liminal space between them. The liminal space is uncomfortable. It has a known trajectory. It resolves over time. The timeline is longer than you want it to be.
+What the warm forty-five-minute man at the bass stage did is another kind. What the Lantern Family’s daily governance did over three years is a third kind. All three of them produce, in varying configurations, the aftermath that this chapter covers: the three a.m. voice, the fragmented memory, the body holding shapes, the social network reorganizing around whose story is easier to hold.
 
-The long tail is the clinical observation that the aftermath of complex trauma does not run on a linear timeline, does not resolve evenly, and does not respect the social expectations around “being over it” that the people around you may be applying. The long tail means: six months out, something that sounds like a lyric from the playlist you had that weekend activates the encore. Nine months out, someone has his laugh and your sternum goes before your brain catches up. The long tail is not evidence that you are broken. It is evidence that the nervous system encoded what happened in the body and the body resolves it in its own sequence, not yours.
+Re-entry is the term harm-reduction and psychedelic therapy communities use for the transition back to default-world functioning after an intense altered state or an intense experience.
+
+The same concept applies to exiting a high-control relationship or community: the default world feels wrong, the new frame has not yet been constructed, the old frame has been broken, and the nervous system is in the liminal space between them. The liminal space is uncomfortable. It has a known trajectory. It resolves over time. The timeline is longer than you want it to be.
+
+The long tail is the clinical observation that the aftermath of complex trauma does not run on a linear timeline, does not resolve evenly, and does not respect the social expectations around “being over it” that the people around you may be applying. The long tail means: six months out, something that sounds like a lyric from the playlist you had that weekend activates the encore.
+
+Nine months out, someone has his laugh and your sternum goes before your brain catches up. The long tail is not evidence that you are broken. It is evidence that the nervous system encoded what happened in the body and the body resolves it in its own sequence, not yours.
 
 You are in. There is soup. We begin.
 
@@ -310,7 +324,9 @@ The incident report that the witness cannot complete because the shock affected 
 
 The friend group doesn’t split evenly. It doesn’t split dramatically. It splits along the gradient of social cost — who can afford to believe you, who cannot, who has enough of their own situation entangled with his that your disclosure puts them in a position they have not chosen to be in.
 
-The two who stayed chose the more expensive path. The two who sided with him chose the less expensive path. This is not necessarily about who knows you better or who loves you more. It is about who has enough standing in their own life to absorb the social cost of your disclosure. That calculus is theirs, not yours. The people who side with him are not necessarily choosing him over you — some of them are choosing their own access to the camp, to the show, to the supply line, to the belonging, to the social capital they’ve accumulated over years of careful scene navigation. They are not choosing you, but they are not always choosing him in the full sense of the phrase either. They are choosing their situation. That does not make it less expensive for you.
+The two who stayed chose the more expensive path. The two who sided with him chose the less expensive path. This is not necessarily about who knows you better or who loves you more. It is about who has enough standing in their own life to absorb the social cost of your disclosure. That calculus is theirs, not yours.
+
+The people who side with him are not necessarily choosing him over you — some of them are choosing their own access to the camp, to the show, to the supply line, to the belonging, to the social capital they’ve accumulated over years of careful scene navigation. They are not choosing you, but they are not always choosing him in the full sense of the phrase either. They are choosing their situation. That does not make it less expensive for you.
 
 ### The Read
 
@@ -358,7 +374,9 @@ The workplace disclosure. The team after the HR complaint. Who still eats lunch 
 
 The camp was real.
 
-The camp was not only the Wook. The camp was the people — the ones you love and the ones who are still there, including some of the ones who sided with him not because they chose him but because the camp is the structure of their social world and they did not know how to choose otherwise. The camp was the traditions — the specific way the kitchen ran, the specific lighting configuration during the burn, the Saturday afters, the particular quality of the Sunday morning when everyone was exhausted and the magic had settled into the bones.
+The camp was not only the Wook. The camp was the people — the ones you love and the ones who are still there, including some of the ones who sided with him not because they chose him but because the camp is the structure of their social world and they did not know how to choose otherwise.
+
+The camp was the traditions — the specific way the kitchen ran, the specific lighting configuration during the burn, the Saturday afters, the particular quality of the Sunday morning when everyone was exhausted and the magic had settled into the bones.
 
 The Phantom Limb is the loss of all of that along with the loss of him. The two are not separable in the nervous system even though they should be logically separable. He was the problem. The camp was the context. The context was real. The loss of the context lands like the loss of a limb — the nervous system keeps reaching for it, expecting it to be there, and finding absence where a familiar shape used to be.
 
@@ -416,7 +434,9 @@ The default world feels wrong.
 
 Not slightly off. Wrong in the specific way of a frequency mismatch — like being a subwoofer in a room that was built for a different kind of sound. The fluorescent lights. The grocery store music. The specific quality of being in a body that is at a desk in an office when the festival is over and the body is still trying to run the festival’s operating system on the default world’s hardware.
 
-The Re-Entry Wobble is the reintegration distress that follows any high-intensity experience. It has a normal version that passes in two weeks. It has a complicated version that is part of the aftermath of harm — where the high-intensity experience was not only the festival but also the situation, and the default world has become the place where the Encore runs and the Triage is happening and the body holds shapes and the wobble is not just “I miss the festival” but “I do not know who I am in this room.”
+The Re-Entry Wobble is the reintegration distress that follows any high-intensity experience. It has a normal version that passes in two weeks.
+
+It has a complicated version that is part of the aftermath of harm — where the high-intensity experience was not only the festival but also the situation, and the default world has become the place where the Encore runs and the Triage is happening and the body holds shapes and the wobble is not just “I miss the festival” but “I do not know who I am in this room.”
 
 The Wobble is also the specific disorientation of having had your interpretive framework actively managed for a period of time and now being in a context where the management has stopped but the installed framework is still running. The default world is not labeled by the installed framework. The installed framework tries to label it anyway. The mismatch is the Wobble.
 
@@ -522,7 +542,9 @@ The week after a major project completes, the production wraps, the wedding week
 
 It is not at a festival when it happens.
 
-It is in the cereal aisle of the grocery store when a song starts playing from the store’s ambient playlist. The song was on a set from that weekend. The song does not know it was on that set. The song is just playing in the grocery store because an algorithm decided it was the right tempo for Tuesday afternoon shopping. But the body — the body that encoded what happened in somatic fragments and sensory impressions and emotional tones — the body receives the song before the brain has made any decisions about the song.
+It is in the cereal aisle of the grocery store when a song starts playing from the store’s ambient playlist. The song was on a set from that weekend. The song does not know it was on that set.
+
+The song is just playing in the grocery store because an algorithm decided it was the right tempo for Tuesday afternoon shopping. But the body — the body that encoded what happened in somatic fragments and sensory impressions and emotional tones — the body receives the song before the brain has made any decisions about the song.
 
 The sternum goes. The jaw goes. The band of muscle between the shoulder blades does the thing. The body is back at the festival before the mind has finished reading the cereal box.
 
@@ -606,15 +628,21 @@ You know what yours are.
 
 Studio Debut — Did The Math In Week Four And Went Quiet
 
-The friend group member at year one who sided with the Wook in the Triage because the cost of not siding was too high and the full information was not available. Did not know they were contributing to the Encore. Did not know their provisional alignment would show up in the chapter. Didn’t know the chapter existed. The Studio Debut is not the Wook of this chapter. The Studio Debut is every person who made the social cost calculation in week four and chose the less expensive path and carried that choice quietly. Some of them will shift as the information becomes available. Some will not. The Studio Debut has enough information now to choose differently.
+The friend group member at year one who sided with the Wook in the Triage because the cost of not siding was too high and the full information was not available. Did not know they were contributing to the Encore. Did not know their provisional alignment would show up in the chapter. Didn’t know the chapter existed.
+
+The Studio Debut is not the Wook of this chapter. The Studio Debut is every person who made the social cost calculation in week four and chose the less expensive path and carried that choice quietly. Some of them will shift as the information becomes available. Some will not. The Studio Debut has enough information now to choose differently.
 
 Live Album — The Friend Group, Reorganized Without A Vote
 
-The person who moved cities. Who left the installed framework running. Who is at a festival in a different state right now, wristband already purchased, warm and competent and doing what they do. The Live Album is not here for this chapter. That is the point. The Live Album does not have a three-fourteen a.m. The Live Album is the thing the chapter is written about, not the chapter’s reader. The chapter’s reader is on the couch with the soup. The Live Album is elsewhere, and that is the Live Album’s crime.
+The person who moved cities. Who left the installed framework running. Who is at a festival in a different state right now, wristband already purchased, warm and competent and doing what they do. The Live Album is not here for this chapter. That is the point.
+
+The Live Album does not have a three-fourteen a.m. The Live Album is the thing the chapter is written about, not the chapter’s reader. The chapter’s reader is on the couch with the soup. The Live Album is elsewhere, and that is the Live Album’s crime.
 
 Greatest Hits Compilation — A Scene That Files Its Casualties Under Drama
 
-The festival circuit and the scene culture that has not yet built the infrastructure to reduce the distance between the incident and the resource. The scene that has RAINN in its harm-reduction materials but has not integrated crisis support for the long tail. The community that holds someone well for the first seventy-two hours and then does not know what to do at week four. The community that has good information about acute harm and limited information about the Encore and the Triage and the Spillover in the cereal aisle. The Greatest Hits Compilation is the scene’s gap. The chapter is the scene building toward closing it.
+The festival circuit and the scene culture that has not yet built the infrastructure to reduce the distance between the incident and the resource. The scene that has RAINN in its harm-reduction materials but has not integrated crisis support for the long tail.
+
+The community that holds someone well for the first seventy-two hours and then does not know what to do at week four. The community that has good information about acute harm and limited information about the Encore and the Triage and the Spillover in the cereal aisle. The Greatest Hits Compilation is the scene’s gap. The chapter is the scene building toward closing it.
 
 ## Tales From the Apartment — The Save
 
@@ -698,7 +726,7 @@ The timeline is longer than you want. It is survivable. This is known.
 
 ### Resources Appendix — Chapter 28
 
-The actual list. Real, verified, available. Screenshot this.CRISIS LINES — AVAILABLE NOW, ANY HOURCrisis Text Line: Text HOME to 741741. Text-based, responsive, available 24/7. No call required.988 Suicide and Crisis Lifeline: Call or text 988. Also available 24/7. Not only for suicidal crisis — for any mental health crisis, including the three a.m. encore.RAINN (Rape, Abuse & Incest National Network): 1-800-656-4673. Online chat at rainn.org. For sexual assault and related harm.National Domestic Violence Hotline: 1-800-799-7233. Text START to 88788. For intimate partner abuse including coercive control situations.THERAPY — FINDING SOMEONE WHO UNDERSTANDSAsk for: trauma-informed, EMDR-trained, somatic therapy background, coercive control experience, festival or music scene experience if available.Psychology Today’s therapist finder allows filtering by specialty. Coercive control is a searchable specialty.Open Path Collective: reduced-cost therapy for lower income situations.RAINN’s referral network: specifically for sexual trauma.POST-FESTIVAL SPECIFIC SUPPORTMAPS (Multidisciplinary Association for Psychedelic Studies): MAPS.org — for adverse psychedelic experiences and integration support.Zendo Project: Zendoproject.org — psychedelic peer support and integration resources.Fireside Project: 62-FIRESIDE (623-473-7433) — psychedelic support line.THE FIVE-SENSE GROUND — ON ONE INDEX CARDFive things you can see. Four things you can touch. Three things you can hear. Two things you can smell. One thing you can taste.Name each one specifically.Put the card in your phone notes. Title it something boring: “To-do list. Grocery list. Mileage.”Available at three a.m. without research.WHAT TO TELL THE THERAPIST IN WEEK ONE“I had an experience at a festival involving [coercive control / sexual harm / substance-facilitated harm / group dynamics]. I am experiencing [the three a.m. voice / fragmented memory / body aches in specific locations / friend group splintering / difficulty returning to normal life]. I want trauma-informed work specifically. I may need EMDR or somatic processing rather than purely talk therapy.”That is the first session’s roadmap. You do not need more than that to begin.THE TIMELINEThe nervous system’s recalibration after complex trauma:Weeks one to four: acute aftermath. The Encore is loudest. The Triage is happening. The Wobble is most intense.Months two to six: processing phase. The Encore softens. The Spillover is frequent but decreasing. The active base is becoming clearer.Months six to twelve: integration. The Spillover is occasional. The Phantom Limb sensation diminishes. The active base is established.Year two and beyond: the long tail. Occasional Spillover, particularly in scene contexts. Continued but manageable.This timeline is not a prescription. It is the average. Yours may be faster. Yours may be slower. The direction is known. The landing is on the other side.
+The actual list. Real, verified, available. Screenshot this.CRISIS LINES — AVAILABLE NOW, ANY HOURCrisis Text Line: Text HOME to 741741. Text-based, responsive, available 24/7. No call required.988 Suicide & Crisis Lifeline: Call or text 988. Also available 24/7. Not only for suicidal crisis — for any mental health crisis, including the three a.m. encore.RAINN (Rape, Abuse & Incest National Network): 1-800-656-4673. Online chat at rainn.org. For sexual assault and related harm.National Domestic Violence Hotline: 1-800-799-7233. Text START to 88788. For intimate partner abuse including coercive control situations.THERAPY — FINDING SOMEONE WHO UNDERSTANDSAsk for: trauma-informed, EMDR-trained, somatic therapy background, coercive control experience, festival or music scene experience if available.Psychology Today’s therapist finder allows filtering by specialty. Coercive control is a searchable specialty.Open Path Collective: reduced-cost therapy for lower income situations.RAINN’s referral network: specifically for sexual trauma.POST-FESTIVAL SPECIFIC SUPPORTMAPS (Multidisciplinary Association for Psychedelic Studies): MAPS.org — for adverse psychedelic experiences and integration support.Zendo Project: Zendoproject.org — psychedelic peer support and integration resources.Fireside Project: 62-FIRESIDE (623-473-7433) — psychedelic support line.THE FIVE-SENSE GROUND — ON ONE INDEX CARDFive things you can see. Four things you can touch. Three things you can hear. Two things you can smell. One thing you can taste.Name each one specifically.Put the card in your phone notes. Title it something boring: “To-do list. Grocery list. Mileage.”Available at three a.m. without research.WHAT TO TELL THE THERAPIST IN WEEK ONE“I had an experience at a festival involving [coercive control / sexual harm / substance-facilitated harm / group dynamics]. I am experiencing [the three a.m. voice / fragmented memory / body aches in specific locations / friend group splintering / difficulty returning to normal life]. I want trauma-informed work specifically. I may need EMDR or somatic processing rather than purely talk therapy.”That is the first session’s roadmap. You do not need more than that to begin.THE TIMELINEThe nervous system’s recalibration after complex trauma:Weeks one to four: acute aftermath. The Encore is loudest. The Triage is happening. The Wobble is most intense.Months two to six: processing phase. The Encore softens. The Spillover is frequent but decreasing. The active base is becoming clearer.Months six to twelve: integration. The Spillover is occasional. The Phantom Limb sensation diminishes. The active base is established.Year two and beyond: the long tail. Occasional Spillover, particularly in scene contexts. Continued but manageable.This timeline is not a prescription. It is the average. Yours may be faster. Yours may be slower. The direction is known. The landing is on the other side.
 
 ## The Soundcheck
 
@@ -792,8 +820,8 @@ The five-sense ground works. Chapter 29 is the chapter where the camp elder who 
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

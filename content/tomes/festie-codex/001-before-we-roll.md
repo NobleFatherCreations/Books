@@ -18,7 +18,7 @@ Also known as: festival community, festival culture, PLUR
 
 A note from the PLURth Angel
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -30,7 +30,9 @@ I want to start with what this book is not.
 
 This book is not an argument that the scene is broken.
 
-The scene is not broken. The scene is one of the few places left in Western default-world culture where adults can genuinely lose themselves in community, in bass, in dust, in the specific beauty of sixty thousand people who don’t know each other agreeing, wordlessly, to care for each other for four days. Where your government name is optional and your handmade costume is enough and the worst social currency you can carry is irony. Where someone will walk you to the medical tent at three a.m. who has known you for eleven minutes and mean it like a lifelong friend.
+The scene is not broken. The scene is one of the few places left in Western default-world culture where adults can genuinely lose themselves in community, in bass, in dust, in the specific beauty of sixty thousand people who don’t know each other agreeing, wordlessly, to care for each other for four days.
+
+Where your government name is optional and your handmade costume is enough and the worst social currency you can carry is irony. Where someone will walk you to the medical tent at three a.m. who has known you for eleven minutes and mean it like a lifelong friend.
 
 I have been in the scene for fifteen years. I have run stages. I have slept in the dust. I have driven through the night to make it to a set that I have thought about for four months and which delivered in the specific way that only music can deliver — not intellectually, not narratively, but in the body, in the chest, in the place that does not have language and does not need it.
 
@@ -38,7 +40,9 @@ I love the magic.
 
 This book is about what eats it.
 
-Not everything in the scene is what it presents itself as. The community’s warmth — which is real, genuinely real — is also a door, and certain people have learned to open it professionally. They have learned to identify the specific hungers that bring people to festivals: the hunger for belonging, for transformation, for connection uncomplicated by the default world’s metrics of achievement and status and what you do for a living. They have learned to present themselves as the food for those hungers. And by the time you realize the meal has a price you did not agree to, you are already inside the transaction.
+Not everything in the scene is what it presents itself as. The community’s warmth — which is real, genuinely real — is also a door, and certain people have learned to open it professionally.
+
+They have learned to identify the specific hungers that bring people to festivals: the hunger for belonging, for transformation, for connection uncomplicated by the default world’s metrics of achievement and status and what you do for a living. They have learned to present themselves as the food for those hungers. And by the time you realize the meal has a price you did not agree to, you are already inside the transaction.
 
 This book calls these people Wooks.
 
@@ -106,8 +110,8 @@ Eight days after a festival that was, honestly, extraordinary
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

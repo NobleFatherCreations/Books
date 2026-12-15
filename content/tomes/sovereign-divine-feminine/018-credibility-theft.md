@@ -5,7 +5,7 @@ chapter: 18
 title: "Credibility Theft"
 slug: "credibility-theft"
 source_html: "library/feminine/credibility-theft.html"
-word_count: 1162
+word_count: 1189
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: gaslighting, tone policing, "you're too emotional", discrediting
 
 This chapter teaches you the most common credibility attack used against women: turning your emotional response into “evidence” that your reality cannot be trusted-so your boundaries dissolve and their behavior remains unaccountable.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -69,6 +69,8 @@ On this page (19)
 ## The Mission
 
 This chapter teaches you the most common credibility attack used against women: turning your emotional response into “evidence” that your reality cannot be trusted-so your boundaries dissolve and their behavior remains unaccountable.
+
+Where the names come from: “Tone policing” was in wide use in activist circles by the mid-2010s and spread further through a 2015 comic by Robot Hugs.
 
 ### Mirror Scene
 
@@ -358,7 +360,7 @@ And your awakening is not negotiable.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

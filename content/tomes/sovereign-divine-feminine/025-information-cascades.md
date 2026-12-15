@@ -5,7 +5,7 @@ chapter: 25
 title: "Information Cascades"
 slug: "information-cascades"
 source_html: "library/feminine/information-cascades.html"
-word_count: 1183
+word_count: 1201
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: information cascade, groupthink, rumor spreading
 
 This chapter teaches you how narratives become “truth” in groups-without evidence-and how manipulators use moral status to protect themselves from accountability.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -75,6 +75,8 @@ On this page (22)
 ## The Mission
 
 This chapter teaches you how narratives become “truth” in groups-without evidence-and how manipulators use moral status to protect themselves from accountability.
+
+Where the names come from: Moral licensing was named by the psychologists Benoît Monin and Dale Miller (2001).
 
 ### Mirror Scene
 
@@ -374,7 +376,7 @@ Love-centered means you refuse to harm yourself-or other women-by participating 
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

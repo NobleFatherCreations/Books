@@ -5,7 +5,7 @@ chapter: 24
 title: "Ostracism & Silent Coalitions"
 slug: "ostracism-and-silent-coalitions"
 source_html: "library/feminine/ostracism-and-silent-coalitions.html"
-word_count: 1223
+word_count: 1224
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","V — Validate — Your feelings are data"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: ostracism, social exclusion, freezing someone out, relational agg
 
 This chapter teaches you to recognize exclusion as a control tactic-especially in workplaces, families, and female social ecosystems-so you stop interpreting ostracism as “proof you’re unworthy,” and start treating it as information about the system.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -80,7 +80,7 @@ Inside jokes form in rooms you aren’t invited into.
 
 When you walk up, the laughter drops half a degree.
 
-If you confront it, you’re told: “We’re just busy.”
+If you ask about it, you’re told: “We’re just busy.”
 
 - “You’re reading into it.”
 
@@ -356,7 +356,7 @@ Do not trade either for a seat in a room that requires you to disappear.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

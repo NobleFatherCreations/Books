@@ -6,7 +6,7 @@ title: "THE PROTECTOR’S POWER-UPS"
 slug: "the-protectors-power-ups"
 source_html: "library/children/the-protectors-power-ups.html"
 word_count: 2204
-key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","WHAT THIS CHAPTER IS","TRAFFIC LIGHT","GROWN-UP CORNER","YOUR QUEST!","LEVEL UP TOGETHER"]
+key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","WHAT THIS CHAPTER IS","THE COMPLETE DEFENSE ARRAY","LAYER ONE: PERCEPTION","LAYER TWO: RESPONSE","LAYER THREE: RECOVERY"]
 media_cue: null
 ---
 
@@ -24,7 +24,7 @@ For grown-ups, also known as: coping skills, assertiveness for kids, what to say
 
 All your Power-Ups in one place: the things you can say and do when a trick happens. Practice them, so they are ready when you need them.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -72,9 +72,9 @@ Layer Three: THE RECOVERY LAYER — Power-Ups for healing.
 
 What do I do after? How do I rebuild? How do I stay whole?
 
-#### THE COMPLETE DEFENSE ARRAY
+### THE COMPLETE DEFENSE ARRAY
 
-#### LAYER ONE: PERCEPTION
+### LAYER ONE: PERCEPTION
 
 ⚡ TRUTH LOCK (Chapter 1)
 
@@ -116,7 +116,7 @@ When to use it: Before sharing personal information or moving to private channel
 
 Activation: “Can we video call? Can I verify you through a shared friend?”
 
-#### LAYER TWO: RESPONSE
+### LAYER TWO: RESPONSE
 
 ⚡ INNER GPS (Chapter 11)
 
@@ -190,7 +190,7 @@ When to use it: Any time someone is invading your personal space and not stoppin
 
 Activation: “I need more space, please.” Said once, clearly, with no apology.
 
-#### LAYER THREE: RECOVERY
+### LAYER THREE: RECOVERY
 
 ⚡ FRIEND MODE ACTIVATED (Chapter 22)
 
@@ -232,7 +232,7 @@ When to use it: Level 3 situations where engagement is producing harm. Online si
 
 Activation: Stop engaging. Limit contact to necessary only. Tell a trusted adult. Document if needed.
 
-#### THE THREE-MOVE EMERGENCY SEQUENCE
+### THE THREE-MOVE EMERGENCY SEQUENCE
 
 When something happens and you’re not sure which Power-Up to use:
 
@@ -310,6 +310,6 @@ Parent and child: Read through the Power-Up list together. For each one, your ch
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

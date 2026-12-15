@@ -5,7 +5,7 @@ chapter: 30
 title: "Digital Phantoms"
 slug: "digital-phantoms"
 source_html: "library/feminine/digital-phantoms.html"
-word_count: 1221
+word_count: 1256
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -16,9 +16,9 @@ Chapter 28
 
 Also known as: catfishing, romance scams, online dating manipulation
 
-This chapter teaches you how manipulation operates
+This chapter teaches you how manipulation operates when the “person” is partly a performance: curated profiles, manufactured credibility, engineered intimacy, and pressure delivered through screens.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -62,9 +62,9 @@ On this page (16)
 
 ## The Mission
 
-This chapter teaches you how manipulation operates
+This chapter teaches you how manipulation operates when the “person” is partly a performance: curated profiles, manufactured credibility, engineered intimacy, and pressure delivered through screens.
 
-- when the “person” is partly a performance: curated profiles, manufactured credibility, engineered intimacy, and pressure delivered through screens.
+Where the names come from: Catfishing takes its name from the 2010 documentary Catfish, about Nev Schulman.
 
 You will learn to verify identity, protect your nervous system from digital acceleration, and stop confusing access to you with entitlement to you.
 
@@ -370,7 +370,7 @@ Your kindness does not require open access to you.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

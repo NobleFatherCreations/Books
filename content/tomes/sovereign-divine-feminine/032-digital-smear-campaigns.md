@@ -5,7 +5,7 @@ chapter: 32
 title: "Digital Smear Campaigns"
 slug: "digital-smear-campaigns"
 source_html: "library/feminine/digital-smear-campaigns.html"
-word_count: 1378
+word_count: 1396
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","V — Validate — Your feelings are data"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: online harassment, cyber smear campaign, doxxing
 
 This chapter teaches you how social warfare changes online: it becomes faster, louder, and more anonymous.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -67,6 +67,8 @@ On this page (18)
 ## The Mission
 
 This chapter teaches you how social warfare changes online: it becomes faster, louder, and more anonymous.
+
+Where the names come from: Context collapse was named by the researchers danah boyd and Alice Marwick (2011).
 
 The goal of a digital smear is not to prove you wrong.
 
@@ -416,7 +418,7 @@ You owe yourself protection.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

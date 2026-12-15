@@ -5,7 +5,7 @@ chapter: 49
 title: "What you can still be"
 slug: "what-you-can-still-be"
 source_html: "library/repair/index.html#BODIES[48]"
-word_count: 451
+word_count: 490
 key_concepts: ["What is actually available","What you can be","The last thing"]
 media_cue: null
 ---
@@ -45,3 +45,5 @@ If you are still here, you have already done something unusual, and it still doe
 It is done in a kitchen, on a Thursday, in eighteen months, when something has gone wrong and you are tired and the sentence from chapter eight arrives on time — and you put your coat on and go out for half an hour instead.
 
 Nobody will see it. They will just have an ordinary evening.
+
+Two other books of mine sit beside this one: The Weighing, which measures a relationship by the same standard this book uses, and The Root, a guided practice for looking at the parts of yourself you would rather not.

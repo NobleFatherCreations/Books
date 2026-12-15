@@ -18,7 +18,7 @@ Also known as: institutional abuse, bureaucratic harassment, paper trail
 
 This chapter teaches you how control scales when a manipulator can hide behind “process.”
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -478,7 +478,7 @@ You are not “too much” for refusing to be quietly erased by a system that mi
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

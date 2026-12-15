@@ -5,7 +5,7 @@ chapter: 2
 title: "Anglicanism"
 slug: "anglicanism"
 source_html: "library/faith/anglicanism.html"
-word_count: 14331
+word_count: 14785
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The strongest objection, answered","What healthy looks like here","History"]
 media_cue: null
 ---
@@ -144,7 +144,9 @@ Before you read
 
 What genuinely works in Anglicanism, stated first and separately from any critique. That is a standing rule of this book: no tradition is reduced to its worst documented moments. Anything criticized later is measured against the best of what is described here.
 
-About 85 million people in the Anglican Communion worldwide, in 42 member churches (provinces) 33. The figure counts affiliates; active attendance is far lower (in England, 1.009 million regular worshippers in 2024 10). The Church of England is the mother church and the established church of England (the church recognized in law as the national church). It is known for a liturgy shared through the Book of Common Prayer, for bishops in apostolic succession (an unbroken line of ordination traced back to the apostles), for synodical government (government by elected councils of bishops, clergy and laity), and for holding catholic and protestant traditions in one body.
+About 85 million people in the Anglican Communion worldwide, in 42 member churches (provinces) 33. The figure counts affiliates; active attendance is far lower (in England, 1.009 million regular worshippers in 2024 10). The Church of England is the mother church and the established church of England (the church recognized in law as the national church).
+
+It is known for a liturgy shared through the Book of Common Prayer, for bishops in apostolic succession (an unbroken line of ordination traced back to the apostles), for synodical government (government by elected councils of bishops, clergy and laity), and for holding catholic and protestant traditions in one body.
 
 - The church is governed by elected synods (church councils) that include a House of Laity, the elected lay members. This is some of the most democratic church governance in this book.
 
@@ -450,6 +452,10 @@ Before you read
 
 A fixed checklist of thirty influence and control patterns from research on coercive control and social psychology, applied here to institutions rather than to individual people. Every entry carries an evidence grade. The grade matters more than the name of the technique: Codified or Documented means there is a paper trail; Contested means the claim is disputed.
 
+"Coercive control" is Evan Stark's term (Coercive Control, 2007).
+
+Every grade on these pages is my own judgment as of December 2026, made from the sources listed on the page. A grade is not a court finding or a researcher's verdict, and a source for each grade is still being added. These grades haven't been reviewed yet, and the institutions haven't been asked to reply.
+
 Thirty named techniques from domestic-abuse and social-psychology research, applied to institutions, in the eight stages of the cycle. Each carries an evidence grade for this tradition.
 
 How the 30 techniques are established here
@@ -470,6 +476,8 @@ What it asks of you: Warmth is real. Who organized the space it happened in?
 
 #### 1 · Love Bombing
 
+Where the name comes from: Term traced to 1970s Unification Church recruiting; described by Margaret Singer, Cults in Our Midst (1995).
+
 Overwhelming affection on arrival to create emotional dependency before terms are revealed.
 
 How it shows here
@@ -483,6 +491,8 @@ The counter. Where it happens, check whether it survives disagreement.
 Evidence grade. Contested Present in some evangelical outreach and absent from most parishes, so the grade is split by tradition.
 
 #### 2 · Weaponized Generosity
+
+Where the name comes from: Name used in this record. Related research: reciprocity, Robert Cialdini, Influence (1984).
 
 Giving help that installs unspoken obligation.
 
@@ -506,6 +516,8 @@ What it asks of you: The vocation is real. The licence is revocable.
 
 #### 3 · Future Faking
 
+Where the name comes from: A popular term from writing on narcissistic abuse; no single documented originator.
+
 Promising a future that keeps you invested but never has to arrive.
 
 How it shows here
@@ -519,6 +531,8 @@ The counter. Hope is not the issue; the revocable licence is.
 Evidence grade. Taught Eternal life is taught; the revocable clergy licence is set out under Common Tenure.
 
 #### 4 · Hoovering
+
+Where the name comes from: A popular term from abuse-recovery writing, after the Hoover vacuum; no single documented originator.
 
 Pulling someone back after they've started to leave, through guilt, love, or fear.
 
@@ -542,6 +556,8 @@ What it asks of you: Who is blamed for the numbers?
 
 #### 5 · Devaluation
 
+Where the name comes from: Idealization and devaluation: Otto Kernberg (1975).
+
 Reducing your sense of worth so you become dependent on the institution for identity.
 
 How it shows here
@@ -556,6 +572,8 @@ Evidence grade. Contested Some traditions within the church use this language an
 
 #### 6 · Gaslighting
 
+Where the name comes from: Named after Patrick Hamilton's play Gas Light (1938).
+
 Making you doubt your own experience so you trust the institution's interpretation instead.
 
 How it shows here
@@ -569,6 +587,8 @@ The counter. The reports say what the victims were told.
 Evidence grade. Contested The inquiry's finding 1 supports the first part; the rest of the technique is not documented on this page.
 
 #### 7 · Double Bind
+
+Where the name comes from: Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956).
 
 A trap where both options lead to compliance. No exit serves you.
 
@@ -591,6 +611,8 @@ Survivors reporting abuse were met with process, delay and reputation management
 What it asks of you: Was the process for them, or for the institution?
 
 #### 8 · Intermittent Reinforcement
+
+Where the name comes from: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957).
 
 Unpredictable reward that creates addictive emotional dependency.
 
@@ -634,6 +656,8 @@ Evidence grade. Taught Breadth of doctrine is the church's own teaching about it
 
 #### 11 · Projection
 
+Where the name comes from: From Sigmund Freud's psychoanalytic theory.
+
 Accusing the outside world of the exact thing the institution practices.
 
 How it shows here
@@ -647,6 +671,8 @@ The counter. Record who was answered, and when.
 Evidence grade. Cultural How critics are described is a pattern in church responses, not a rule.
 
 #### 12 · DARVO
+
+Where the name comes from: Term coined by Jennifer J. Freyd (1997).
 
 Deny the wrongdoing. Attack the person who raised it. Reverse victim and offender.
 
@@ -684,6 +710,8 @@ What it asks of you: Who could a child tell?
 
 #### 14 · Isolation
 
+Where the name comes from: Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (1984).
+
 Shrinking your world until the only voices you hear are inside the system.
 
 How it shows here
@@ -697,6 +725,8 @@ The counter. Who could a child tell?
 Evidence grade. Contested Closed camp and choir settings are historical; whether they isolated children is disputed.
 
 #### 15 · Triangulation
+
+Where the name comes from: Murray Bowen, family systems theory (1966).
 
 Inserting intermediaries between you and the thing you came for, so the institution is always in the middle.
 
@@ -720,6 +750,8 @@ What it asks of you: Who holds the title to the building your volunteers maintai
 
 #### 16 · Flying Monkeys
 
+Where the name comes from: A popular term from abuse-recovery writing, after the winged monkeys in L. Frank Baum's The Wonderful Wizard of Oz (1900).
+
 The community enforces the institution's norms without being asked — mobilized by culture, not memos.
 
 How it shows here
@@ -733,6 +765,8 @@ The counter. Loyalty should not decide the case.
 Evidence grade. Cultural Congregational loyalty to accused clergy is reported, and weak as a pattern here.
 
 #### 17 · Smear Campaign
+
+Where the name comes from: Name used in this record. Related research: attacks on reputation in Heinz Leymann's mobbing research (1990).
 
 Rewriting your character after departure to protect the institution from the implications of your leaving.
 
@@ -748,6 +782,8 @@ Evidence grade. Documented The national inquiry recorded the failure and the dis
 
 #### 18 · Silent Treatment / Stonewalling
 
+Where the name comes from: Stonewalling is one of John Gottman's "Four Horsemen" (Why Marriages Succeed or Fail, 1994).
+
 Refusing to engage with legitimate questions in order to maintain control.
 
 How it shows here
@@ -761,6 +797,8 @@ The counter. Delay is itself a finding.
 Evidence grade. Documented The national inquiry recorded the slow response 1.
 
 #### 19 · Manufactured Consent
+
+Where the name comes from: Edward Herman and Noam Chomsky, Manufacturing Consent (1988), after Walter Lippmann, Public Opinion (1922).
 
 Creating the appearance of choice when the conditions of choice were shaped before you could evaluate them.
 
@@ -776,6 +814,8 @@ Evidence grade. Codified The Declaration of Assent is a written requirement, and
 
 #### 20 · Trauma Bonding
 
+Where the name comes from: Traumatic bonding: Donald Dutton and Susan Painter (1981).
+
 The wound and the bandage come from the same hand.
 
 How it shows here
@@ -785,6 +825,8 @@ How it shows here
 Evidence grade. Ungraded Not yet researched for this tradition.
 
 #### 21 · Learned Helplessness
+
+Where the name comes from: Martin Seligman and Steven Maier (1967).
 
 Teaching you that your own judgment is unreliable until you stop trusting it entirely.
 
@@ -828,6 +870,8 @@ Evidence grade. Cultural Deference is a reported culture, weak as a pattern here
 
 #### 24 · Identity Erosion
 
+Where the name comes from: Name used in this record. Related research: perspecticide, Evan Stark (2007) and Lisa A. Fontes, Invisible Chains (2015).
+
 Gradually replacing your identity with a role the institution provides, until you can't separate who you are from where you belong.
 
 How it shows here
@@ -842,6 +886,8 @@ Evidence grade. Contested Whether clergy identity is fused with the post is disp
 
 #### 25 · Spiritual Bypassing
 
+Where the name comes from: Term coined by the psychologist John Welwood (1984).
+
 Using spiritual language to avoid engaging with real pain, real questions, and real accountability.
 
 How it shows here
@@ -855,6 +901,8 @@ The counter. Forgiveness is not a safeguarding outcome.
 Evidence grade. Documented The national inquiry recorded evidence of pressure to forgive 1.
 
 #### 26 · Financial Control
+
+Where the name comes from: Economic abuse: the Duluth Power and Control Wheel (1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008).
 
 Extracting money through spiritual obligation while offering no transparency about where it goes.
 
@@ -928,6 +976,8 @@ Evidence grade. Cultural Merging benefices and re-advertising posts is ordinary 
 
 #### 30 · Plausible Deniability
 
+Where the name comes from: US covert-action doctrine, National Security Council directive NSC 10/2 (1948).
+
 The institution is never responsible, because the authority is attributed to God — who isn't available for cross-examination.
 
 How it shows here
@@ -954,7 +1004,7 @@ How the techniques connect into cycles. A single practice can look harmless on i
 
 The seven loops below show how the practices connect, so that each step makes the next one easier and the last step feeds the first. Several are weak here, and each card says so. The loops are analysis built from findings recorded elsewhere on this page PATTERN OBSERVED; each step names the section or technique where its fact is recorded.
 
-#### 1 · Money
+### 1 · Money
 
 The money loop is weak here. Giving is voluntary, and the parish share is the pressure point.
 
@@ -978,7 +1028,7 @@ Where it could be broken, and by whom. It weakens where a diocese publishes the 
 
 An example from this page. In section 2, Clare's six parishes owe more than they raised last year, and the parish share letter mentions "sustainable patterns of ministry", which everybody knows means merging with the next benefice.
 
-#### 2 · Fear
+### 2 · Fear
 
 The fear loop is weak for most members. It is strong in some conservative evangelical settings, where hell and purity are taught.
 
@@ -1002,7 +1052,7 @@ Where it could be broken, and by whom. It weakens where camps and youth settings
 
 An example from this page. In section 2, Clare thinks about the boy from her own university years who went to those camps. The Makin Review examined the church's handling of a barrister's abuse of boys and young men connected to church camps (section 19).
 
-#### 3 · Children
+### 3 · Children
 
 Church schools and choirs recruit families before children can consent.
 
@@ -1026,7 +1076,7 @@ Where it could be broken, and by whom. It weakens where admissions criteria do n
 
 An example from this page. The ledger of exit in section 15 records worship-based admissions beside the official denial: "Most places are open to all."
 
-#### 4 · Aid
+### 4 · Aid
 
 Civic standing, earned through schools, sustains establishment privilege.
 
@@ -1050,7 +1100,7 @@ Where it could be broken, and by whom. It weakens where Parliament decides the q
 
 An example from this page. Section 10 records that establishment now buys seats in Parliament, a coronation and civic presence for a minority institution.
 
-#### 5 · Labor
+### 5 · Labor
 
 Volunteers maintain buildings the diocese holds.
 
@@ -1074,7 +1124,7 @@ Where it could be broken, and by whom. It weakens where a parish is shown publis
 
 An example from this page. In section 2, a churchwarden wants the roof fixed and the parish share cut, and asks whether the vicarage could be sold.
 
-#### 6 · Scandal
+### 6 · Scandal
 
 An archbishop resigns and a review is published, and the structural question of independent oversight is deferred. The Independent Safeguarding Board was disbanded in 2023 16, Model 3 (the external scrutiny model) was endorsed in 2025, and an independent charity was approved in 2026 8.
 
@@ -1098,7 +1148,7 @@ Where it could be broken, and by whom. Section 20 names the change that would br
 
 An example from this page. Jasvinder Sanghera, a dismissed member of the Independent Safeguarding Board, told Synod: "We were too independent. We did our job too well." (section 21).
 
-#### 7 · Persecution
+### 7 · Persecution
 
 The persecution loop is largely absent in England.
 
@@ -1213,6 +1263,8 @@ Volunteer enforcement | Low | —
 Sacred secrecy | High (historically) | Reviews found deference and reputation management protected abusers.
 
 Exit cost denial | Low | Exit costs for laity are genuinely minimal.
+
+A dash (—) in a table means there is nothing to record in that column.
 
 Why this matters to you
 
@@ -1356,6 +1408,8 @@ Slavery-links research published, with a fund | Church Commissioners | 2023 | Th
 
 Canadian apology for residential schools | Anglican Church of Canada | 1993 | It came within survivors' lifetimes.
 
+A dash (—) in a table means there is nothing to record in that column.
+
 ### What would change this page
 
 Statutory, fully independent safeguarding oversight would revise the page's central finding.
@@ -1464,11 +1518,11 @@ Question 1 of 6
 
 Two independent reviews found the church protected its reputation before children. What has structurally changed, and who is independent of the church in that structure now?
 
-#### Why this is asked
+### Why this is asked
 
 An institution's structure, rather than its sincerity, is what decides the next case. The question asks whether anyone outside the church now sits inside the safeguarding system.
 
-#### Example already on this page
+### Example already on this page
 
 The say-do table sets "Safeguarding is our highest priority" beside IICSA's finding 1 that the church's culture put its reputation first, and the Makin Review's finding 3 that senior leaders knew and did not act.
 
@@ -1476,11 +1530,11 @@ Question 2 of 6
 
 Why was the Independent Safeguarding Board disbanded in 2023, and what replaced it?
 
-#### Why this is asked
+### Why this is asked
 
 Disbanding an independent board is a structural choice. The question asks what took its place, and whether the replacement is as independent as the thing that was removed.
 
-#### Example already on this page
+### Example already on this page
 
 The say-do table records that the Independent Safeguarding Board was disbanded and its members dismissed in June 2023 16. A new independent charity was approved only in February 2026 8.
 
@@ -1488,11 +1542,11 @@ Question 3 of 6
 
 Why does a priest's home depend on the same licence a bishop can withdraw?
 
-#### Why this is asked
+### Why this is asked
 
 When a priest's home depends on the same licence a bishop can withdraw, disagreeing with the bishop can cost a family its house. The question asks whether that is a fair basis for honest speech inside a church.
 
-#### Example already on this page
+### Example already on this page
 
 The law table records that clergy housing and income depend on the bishop's licence, and that a licence was refused after a same-sex marriage (Pemberton v Inwood, 2018) 14.
 
@@ -1500,11 +1554,11 @@ Question 4 of 6
 
 The Commissioners traced part of the endowment to the slave trade and accepted a target of £1bn, to be raised with others. Who decides how much of it comes from the endowment, and who it reaches?
 
-#### Why this is asked
+### Why this is asked
 
 A fund to address a history of slavery is a real step. The question is about process: who sets the amount and decides who benefits, and whether the descendants of those harmed have any say.
 
-#### Example already on this page
+### Example already on this page
 
 The money section records the Grant Thornton research linking Queen Anne's Bounty to the South Sea Company, the £100m fund announced in 2023 6, and an oversight group's call in 2024 for a £1bn target, to be pursued in partnership with others, which the Commissioners accepted 7.
 
@@ -1512,11 +1566,11 @@ Question 5 of 6
 
 Why do twenty-six bishops of a minority church sit in a national legislature?
 
-#### Why this is asked
+### Why this is asked
 
 Unelected seats in a legislature are a question for every citizen, not only for church members. The question asks whether a minority church should have a standing vote on everyone's law.
 
-#### Example already on this page
+### Example already on this page
 
 The law table records that 26 bishops sit in the House of Lords 25. The structure table lists them as "Lords Spiritual" who vote on national law.
 
@@ -1524,11 +1578,11 @@ Question 6 of 6
 
 If a parish can formally decline a woman bishop's oversight, what does her consecration mean in practice?
 
-#### Why this is asked
+### Why this is asked
 
 Consecrating women as bishops while letting parishes decline their oversight creates two classes of bishop. The question asks what equality means when it can be opted out of.
 
-#### Example already on this page
+### Example already on this page
 
 The reach section records that the 2014 "five guiding principles" let a parish request male-only oversight, so that a woman's ministry can be formally declined.
 
@@ -1628,7 +1682,7 @@ Organizations that can help, each checked directly against its own site, with th
 
 Checked 2026-09-27.
 
-#### NAPAC
+### NAPAC
 
 Adult survivors of childhood abuse
 
@@ -1636,7 +1690,7 @@ UK
 
 0808 801 0331 27
 
-#### Faith to Faithless
+### Faith to Faithless
 
 People leaving religion
 
@@ -1644,7 +1698,7 @@ UK
 
 0800 448 0748 (freephone; Monday 10:00–13:00, Wednesday 10:00–13:00, Thursday 16:00–19:00 UK time) 28
 
-#### SNAP
+### SNAP
 
 Survivors of clergy abuse, across churches
 
@@ -1652,7 +1706,7 @@ International
 
 Via website 29
 
-#### Recovering from Religion
+### Recovering from Religion
 
 People questioning or leaving faith
 

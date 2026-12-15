@@ -24,7 +24,7 @@ For grown-ups, also known as: book review for kids, recap
 
 You made it to the end! This is a look back at everything you learned, and all the ways you can keep being a Playground Protector.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -88,7 +88,9 @@ And you have the four building blocks for real friendship: Kindness, Trust, Cele
 
 What does a Playground Protector actually do?
 
-They notice. They name what they notice. They respond with the right tool. They stay steady when things are uncertain. They go direct when information is being filtered. They protect their own memory, their own feelings, their own choices. They give kindness without a receipt. They say something when something is wrong. They build friendships with all four bricks. They put down what they are ready to put down and hold on to what they are not yet ready to release. They trust their INNER GPS. They run COURAGE SURGE when the right thing is scary.
+They notice. They name what they notice. They respond with the right tool. They stay steady when things are uncertain. They go direct when information is being filtered. They protect their own memory, their own feelings, their own choices. They give kindness without a receipt.
+
+They say something when something is wrong. They build friendships with all four bricks. They put down what they are ready to put down and hold on to what they are not yet ready to release. They trust their INNER GPS. They run COURAGE SURGE when the right thing is scary.
 
 And when they get confused — which still happens, because it always happens to everyone — they take one breath, name what is happening, and pick one Power-Up. Not the perfect one. Just one. Any one. And they go from there.
 
@@ -214,7 +216,9 @@ Red Something is happening right now that is not safe — to you or someone you 
 
 You have now read twenty-eight chapters of a children’s book about psychological manipulation and relational protection. Some of it — perhaps more than you expected — was about your own life too.
 
-This chapter is an invitation: carry the conversation forward. The vocabulary you built together — the Power-Ups, the Trickster Levels, the Feeling Words, the Traffic Light — does not belong only to the book. It belongs to your relationship with your child now. Use it. When something happens at school, ask: “Which Power-Up would you use?” When you see your child navigating something difficult, name what you see: “That looks like the Pattern Scanner in action.” When you see them do something brave — especially the small moves, the one-sentence moves, the quiet BRAVE VOICE moments — name it: “That was BRAVE VOICE. I saw it.”
+This chapter is an invitation: carry the conversation forward. The vocabulary you built together — the Power-Ups, the Trickster Levels, the Feeling Words, the Traffic Light — does not belong only to the book. It belongs to your relationship with your child now. Use it. When something happens at school, ask: “Which Power-Up would you use?”
+
+When you see your child navigating something difficult, name what you see: “That looks like the Pattern Scanner in action.” When you see them do something brave — especially the small moves, the one-sentence moves, the quiet BRAVE VOICE moments — name it: “That was BRAVE VOICE. I saw it.”
 
 And when you encounter the same patterns in your own adult life — which you will, because these patterns do not stop at graduation — tell your child about it. Tell them you ran into a Blame Game situation at work. Tell them you recognized the Hot-and-Cold cycle in an adult relationship and used Steady Sunshine. Tell them you used COURAGE SURGE when something needed to be said and the scared thing was very loud.
 
@@ -256,6 +260,6 @@ That conversation is what the book was for.
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

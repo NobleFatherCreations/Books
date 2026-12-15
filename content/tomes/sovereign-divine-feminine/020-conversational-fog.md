@@ -5,7 +5,7 @@ chapter: 20
 title: "Conversational FOG"
 slug: "conversational-fog"
 source_html: "library/feminine/conversational-fog.html"
-word_count: 1112
+word_count: 1166
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: word salad, moving the goalposts, circular arguments, stonewallin
 
 This chapter teaches you how manipulators use language to exhaust you, confuse you, and relocate the conversation until you surrender-not because they’re right, but because you’re tired.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -67,6 +67,8 @@ On this page (18)
 ## The Mission
 
 This chapter teaches you how manipulators use language to exhaust you, confuse you, and relocate the conversation until you surrender-not because they’re right, but because you’re tired.
+
+Where the names come from: Whataboutery was first used by the Irish journalist John Healy in The Irish Times in 1974. Sealioning comes from David Malki’s webcomic Wondermark (2014). The double bind was named by the anthropologist Gregory Bateson and colleagues (1956). Word salad is borrowed from psychiatry, where it described badly disordered speech.
 
 ### Mirror Scene
 
@@ -338,7 +340,7 @@ You are allowed to pause, to end it, and to return only to what is real.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

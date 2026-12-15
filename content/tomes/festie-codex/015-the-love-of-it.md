@@ -18,7 +18,7 @@ Also known as: volunteer exploitation, work for exposure, festival workers' righ
 
 The Economy That Runs on People Who Would Do It Anyway
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -184,7 +184,9 @@ All you have to do is find people who love something, and then let them.
 
 What this chapter is actually about
 
-Chapter 9 was the vendor being skimmed at the front of the house. This is the other half of the same economy: the three hundred people behind the fence who build the thing, run the thing, and strike the thing, and who are paid in admission to it. This chapter is the hardest one in the book to write fairly, because unlike every other chapter here, the mechanism does not require a predator. It requires only love, a budget, and the absence of anyone asking what an hour is worth. Five Tracks. The first is about what a ticket is actually worth per hour. The last is about why the person who wants to leave cannot, and it has nothing to do with money.
+Chapter 9 was the vendor being skimmed at the front of the house. This is the other half of the same economy: the three hundred people behind the fence who build the thing, run the thing, and strike the thing, and who are paid in admission to it. This chapter is the hardest one in the book to write fairly, because unlike every other chapter here, the mechanism does not require a predator.
+
+It requires only love, a budget, and the absence of anyone asking what an hour is worth. Five Tracks. The first is about what a ticket is actually worth per hour. The last is about why the person who wants to leave cannot, and it has nothing to do with money.
 
 ### The Tapers’ Section
 
@@ -192,7 +194,9 @@ Misclassification · Hobby-Job Exploitation · The Devotion Discount
 
 Fast. Then back to the yard.
 
-Worker misclassification is the oldest instrument in this file and it is not specific to festivals — it is the practice of taking labor that functions as employment and filing it under a category with fewer obligations. The tests regulators actually apply are unglamorous and largely consistent across jurisdictions: who controls when and how the work is done, whether the work is integral to the business, whether the worker can realistically refuse a task, whether they supply their own tools, and whether they could profit or lose on the engagement. A person told where to be, when to be there, what to do, and how to do it, performing work without which the event cannot open, is doing the thing every one of those tests is looking for. The word on the lanyard does not change the answer. The word on the lanyard is the whole strategy.
+Worker misclassification is the oldest instrument in this file and it is not specific to festivals — it is the practice of taking labor that functions as employment and filing it under a category with fewer obligations. The tests regulators actually apply are unglamorous and largely consistent across jurisdictions: who controls when and how the work is done, whether the work is integral to the business, whether the worker can realistically refuse a task, whether they supply their own tools, and whether they could profit or lose on the engagement.
+
+A person told where to be, when to be there, what to do, and how to do it, performing work without which the event cannot open, is doing the thing every one of those tests is looking for. The word on the lanyard does not change the answer. The word on the lanyard is the whole strategy.
 
 Hobby-job exploitation is the research finding that people who describe their work as a passion are consistently offered less money, asked to work more hours, and viewed by others as needing compensation less — not because they are worth less, but because the enjoyment is read as part of the payment. It has been measured repeatedly across creative and care industries and it produces a bleak little equation: the more visibly you love the work, the less anyone believes you should be paid for it.
 
@@ -268,7 +272,9 @@ Step 5 — Write the number in your phone. Next year, when the hours go up and t
 
 ### Vibe Check
 
-Volunteering is good. Mutual aid is good. Small events with no money that are built by the people who attend them are one of the most beautiful things this culture does, and a hundred-person renegade in the woods where everyone digs the trench together is not exploiting anyone. The line is not “unpaid work is wrong.” The line is whether the event is small and broke or large and choosing, and you can tell which by asking how many people at the top are paid, and how much, and by whether anyone will answer.
+Volunteering is good. Mutual aid is good. Small events with no money that are built by the people who attend them are one of the most beautiful things this culture does, and a hundred-person renegade in the woods where everyone digs the trench together is not exploiting anyone.
+
+The line is not “unpaid work is wrong.” The line is whether the event is small and broke or large and choosing, and you can tell which by asking how many people at the top are paid, and how much, and by whether anyone will answer.
 
 ### Mirror Set
 
@@ -562,7 +568,9 @@ Touring Artists: Your version is the crew, the label, the management and the fri
 
 ### Runs in Every Direction
 
-The November Cliff holds the forty-year-old rigger whose whole address book is this event, the young woman whose first real belonging was this crew and who will not risk it over a schedule, the queer kid for whom this is the first place that was ever safe and who will accept a great deal to keep it, the trans elder who built the department and cannot imagine being outside it, and the guy everyone calls a lifer as though it were a compliment. Total immersion is not a character flaw and it is not gendered. It is just the condition in which nobody can afford to say anything.
+The November Cliff holds the forty-year-old rigger whose whole address book is this event, the young woman whose first real belonging was this crew and who will not risk it over a schedule, the queer kid for whom this is the first place that was ever safe and who will accept a great deal to keep it, the trans elder who built the department and cannot imagine being outside it, and the guy everyone calls a lifer as though it were a compliment.
+
+Total immersion is not a character flaw and it is not gendered. It is just the condition in which nobody can afford to say anything.
 
 ### Sober Tuesday
 
@@ -594,15 +602,21 @@ The gap is always absorbed by somebody. The only question the mirror asks is whe
 
 Studio Debut — One Shift, One Wristband, Genuinely A Good Deal
 
-Twenty. Signs up for one six-hour shift handing out wristbands at a gate, in exchange for a weekend pass, and it is — genuinely, mathematically, unambiguously — the best deal anyone has ever offered him. Six hours for a three-hundred-dollar ticket is sixty dollars an hour and he would have paid to be there. He tells everyone about it. He is completely right. The Studio Debut is not being exploited at all, and that is the important part: the arrangement is excellent at one shift, which is why nobody ever examines it again as it scales to sixty hours and a radio and a role with a title.
+Twenty. Signs up for one six-hour shift handing out wristbands at a gate, in exchange for a weekend pass, and it is — genuinely, mathematically, unambiguously — the best deal anyone has ever offered him. Six hours for a three-hundred-dollar ticket is sixty dollars an hour and he would have paid to be there.
+
+He tells everyone about it. He is completely right. The Studio Debut is not being exploited at all, and that is the important part: the arrangement is excellent at one shift, which is why nobody ever examines it again as it scales to sixty hours and a radio and a role with a title.
 
 Live Album — Eight Hundred Hours. Sixty Of Them Paid.
 
-Year six. CORE TEAM in a different color. Roughly eight hundred hours across the year, of which about sixty are compensated in admission and the rest are compensated in being the person who knows where the ballast went. Has a radio, a set of keys, forty people who call, and a role that would cost between thirty and sixty thousand dollars to fill with an employee. Is structurally load-bearing and structurally free, and arrived there so gradually that there was never a meeting where anyone decided it. Cannot ask to be paid, because at this point asking is not a negotiation, it is a threat — which means the person with the most leverage in the entire organization is the one who feels least able to use it.
+Year six. CORE TEAM in a different color. Roughly eight hundred hours across the year, of which about sixty are compensated in admission and the rest are compensated in being the person who knows where the ballast went. Has a radio, a set of keys, forty people who call, and a role that would cost between thirty and sixty thousand dollars to fill with an employee.
+
+Is structurally load-bearing and structurally free, and arrived there so gradually that there was never a meeting where anyone decided it. Cannot ask to be paid, because at this point asking is not a negotiation, it is a threat — which means the person with the most leverage in the entire organization is the one who feels least able to use it.
 
 Greatest Hits Compilation — An Industry Built On The Word Family And A Laminate
 
-The production budget with three hundred volunteers and forty contractors whose work overlaps by about eighty percent, where the difference between the two categories was decided in February by someone balancing a spreadsheet and not by anything either group actually does on site. The event whose entire medical response is staffed by people classified as guests. The nonprofit with a public 990 that nobody on the crew has ever opened, four minutes of reading that would answer every question they have been told is impolite to ask. And the industry-wide arrangement in which the single largest line item on any festival’s books is the one that does not appear on them: the labor of people who would have come anyway, converted into a subsidy, and described to them as belonging.
+The production budget with three hundred volunteers and forty contractors whose work overlaps by about eighty percent, where the difference between the two categories was decided in February by someone balancing a spreadsheet and not by anything either group actually does on site. The event whose entire medical response is staffed by people classified as guests.
+
+The nonprofit with a public 990 that nobody on the crew has ever opened, four minutes of reading that would answer every question they have been told is impolite to ask. And the industry-wide arrangement in which the single largest line item on any festival’s books is the one that does not appear on them: the labor of people who would have come anyway, converted into a subsidy, and described to them as belonging.
 
 ## Tales From the Load-In — The Save
 
@@ -774,8 +788,8 @@ Chapter 11
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -5,7 +5,7 @@ chapter: 2
 title: "The 30-Minute Rescue"
 slug: "the-30-minute-rescue"
 source_html: "library/feminine/the-30-minute-rescue.html"
-word_count: 622
+word_count: 709
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Emergency Quickstart
 
 Also known as: safety planning, leaving an abusive relationship, emergency plan, domestic abuse help
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -150,6 +150,8 @@ In these situations, your primary tools are:
 
 - exit logistics
 
+In immediate danger, call 911 in the United States, or your local emergency number anywhere else. For private help with a safety plan, the National Domestic Violence Hotline answers at any hour on 1-800-799-7233, or text START to 88788.
+
 0.3 THE 12 MOST COMMON TACTICS (1 COUNTER- LINE EACH)
 
 - 1. Tone Policing
@@ -208,6 +210,8 @@ In these situations, your primary tools are:
 
 - 12. Digital Leash
 
+- A word of care: Before you use this line: saying it to a partner who checks your phone can make things more dangerous. If you are not safe, skip the line and go to your safety plan, or call the hotline first: 1-800-799-7233, or text START to 88788.
+
 - Counter-line: “My phone and passwords are private.”
 
 0.4 TWO-MINUTE BODY RESET (BEFORE YOU READ ANYTHING ELSE)
@@ -232,7 +236,7 @@ Name: 5 things you see
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

@@ -18,7 +18,7 @@ Also known as: accountability, how to apologize, self-reflection
 
 The Full Accountability Set
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -60,7 +60,9 @@ His name is David Reyes and he has been in the scene for fourteen years and he r
 
 He is reading this book in a camp chair in his backyard on a Sunday afternoon in September.
 
-He has been reading it since July. Not straight through. In the way you read a book that you know is going to be good and that you are also slightly afraid of, which means you pick it up for two chapters and put it down for a week and then pick it up again and then put it down because a chapter landed somewhere you needed it to not land. He has been reading it the way you eat something that is simultaneously too good and too hot — in careful bites, with time between them for the temperature to become manageable.
+He has been reading it since July. Not straight through. In the way you read a book that you know is going to be good and that you are also slightly afraid of, which means you pick it up for two chapters and put it down for a week and then pick it up again and then put it down because a chapter landed somewhere you needed it to not land.
+
+He has been reading it the way you eat something that is simultaneously too good and too hot — in careful bites, with time between them for the temperature to become manageable.
 
 He is in Chapter 29 now.
 
@@ -84,7 +86,9 @@ The name is Mira.
 
 He remembers it.
 
-He has been telling himself he doesn’t quite remember it because “doesn’t quite remember it” is the specific internal formulation that has allowed him to file the situation in the category labeled “things that need revisiting but not today” for two years without revisiting them. The category is a real category. He has visited it occasionally. He has approached the edge of it and determined that the contents are not in a state to be engaged with productively and backed away. He has done this approximately eight times in two years.
+He has been telling himself he doesn’t quite remember it because “doesn’t quite remember it” is the specific internal formulation that has allowed him to file the situation in the category labeled “things that need revisiting but not today” for two years without revisiting them.
+
+The category is a real category. He has visited it occasionally. He has approached the edge of it and determined that the contents are not in a state to be engaged with productively and backed away. He has done this approximately eight times in two years.
 
 He remembers the name.
 
@@ -516,8 +520,8 @@ The manager who attended the DEI training, learned the vocabulary, stopped sayin
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

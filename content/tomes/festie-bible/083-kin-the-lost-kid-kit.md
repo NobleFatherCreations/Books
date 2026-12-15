@@ -18,7 +18,7 @@ Also known as: Child Safety Preparation, Lost Child Protocol
 
 Ten Minutes On Thursday That You Will Never Regret
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -96,6 +96,6 @@ Back to the K.I.N. guide · Open this scenario in the book
 
 - The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

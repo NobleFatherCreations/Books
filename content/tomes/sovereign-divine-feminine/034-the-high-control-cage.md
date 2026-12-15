@@ -5,7 +5,7 @@ chapter: 34
 title: "The High-Control Cage"
 slug: "the-high-control-cage"
 source_html: "library/feminine/the-high-control-cage.html"
-word_count: 1323
+word_count: 1367
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","B - Behavior Control","I — Information Control — Build your exits","T - Thought Control"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: coercive control, high-control group, cult tactics
 
 This chapter teaches you to recognize when you are no longer dealing with “a hard relationship” or “a stressful job,” but a totalizing control system.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -81,6 +81,8 @@ On this page (25)
 ## The Mission
 
 This chapter teaches you to recognize when you are no longer dealing with “a hard relationship” or “a stressful job,” but a totalizing control system.
+
+Where the names come from: The BITE model is the cult researcher Steven Hassan’s. Thought-stopping clichés and loaded language come from the psychiatrist Robert Jay Lifton’s Thought Reform and the Psychology of Totalism (1961), where he called them thought-terminating clichés and “loading the language.”
 
 A High-Control Cage is built to make leaving feel impossible-logistically, socially, psychologically, and spiritually.
 
@@ -418,7 +420,7 @@ You need a plan-and your own loyalty.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

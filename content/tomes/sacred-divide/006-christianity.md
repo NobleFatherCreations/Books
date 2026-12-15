@@ -5,7 +5,7 @@ chapter: 6
 title: "Christianity"
 slug: "christianity"
 source_html: "library/faith/christianity.html"
-word_count: 21080
+word_count: 21520
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -306,6 +306,8 @@ Archbishop of Canterbury (Anglican Communion) | Sarah Mullally was confirmed in 
 
 Independent Protestant churches | Nobody sits above the congregation. | — | The vacancy is not freedom: in an independent church, the only court above the pastor may be a board the pastor appointed.
 
+A dash (—) in a table means there is nothing to record in that column.
+
 Two failure modes, side by side: thrones nobody can remove, and pulpits nobody above can review. Both are answered by the same question — who can say no to this office, and when did they last do it?
 
 ### Who holds what
@@ -462,7 +464,7 @@ Before you read
 
 Rules with a history. Each card asks the same three questions: what was this rule originally for, has that reason expired, and who benefits from the rule continuing anyway?
 
-#### Hell as an instrument of compliance
+### Hell as an instrument of compliance
 
 Origin. Eternal conscious torment took its recognizable shape between the 2nd and 5th centuries, and Augustine's City of God (book 21) argues for it at length 33. ACADEMIC SOURCE
 
@@ -472,7 +474,7 @@ Why that reason expired. You live under courts, contracts, and cameras. The soci
 
 Who benefits now. Anyone who needs your attendance and your money more than they need your consent benefits. So does the pastor whose salary depends on giving units, and the institution whose retention rate depends on your fear that leaving is fatal.
 
-#### Tithing as covenant obligation
+### Tithing as covenant obligation
 
 Origin. Israelite tithes supported a landless priestly tribe and a physical temple in a mainly agrarian economy without state welfare; Deuteronomy 14:24–26 even lets the tithe be turned into silver and spent at the sanctuary 31. ACADEMIC SOURCE
 
@@ -482,7 +484,7 @@ Why that reason expired. There is no Levitical tribe (the priestly tribe of Levi
 
 Who benefits now. Senior pastors benefit when their compensation is set by boards they appointed. So do denominational headquarters funded by assessments, and publishers and media arms selling into a captive audience. You are asked to fund all of it on faith, and denied the books.
 
-#### 'Touch not the Lord's anointed' — leader immunity
+### 'Touch not the Lord's anointed' — leader immunity
 
 Origin. A phrase from Psalm 105:15, where it protects the patriarchs, and from David's refusal to harm Saul, 'the Lord's anointed' (1 Samuel 24:6), generalized into a rule protecting clergy from criticism 30. ACADEMIC SOURCE
 
@@ -492,7 +494,7 @@ Why that reason expired. Your pastor is not a divinely appointed monarch and a c
 
 Who benefits now. Any leader who would not survive scrutiny benefits. The rule's entire utility is that it converts an accusation into a sin — which means the more serious the accusation, the more effectively it fires.
 
-#### Wifely submission and male headship
+### Wifely submission and male headship
 
 Origin. The teaching comes from first-century household codes (the lists of duties for husbands, wives, children and slaves in several New Testament letters), which reflected Greco-Roman patriarchal structure and were later read as timeless command (Colossians 3:18–4:1; Ephesians 5:22–6:9; 1 Peter 2:18–3:7) 32. ACADEMIC SOURCE
 
@@ -556,6 +558,10 @@ Before you read
 
 A fixed checklist of thirty influence and control patterns from research on coercive control and social psychology, applied here to institutions rather than to individual people. Every entry carries an evidence grade. The grade matters more than the name of the technique: Codified or Documented means there is a paper trail; Contested means the claim is disputed.
 
+"Coercive control" is Evan Stark's term (Coercive Control, 2007).
+
+Every grade on these pages is my own judgment as of December 2026, made from the sources listed on the page. A grade is not a court finding or a researcher's verdict, and a source for each grade is still being added. These grades haven't been reviewed yet, and the institutions haven't been asked to reply.
+
 Thirty named techniques from domestic-abuse and social-psychology research, applied to institutions, in the eight stages of the cycle. Each carries an evidence grade for this tradition.
 
 How the 30 techniques are established here
@@ -576,6 +582,8 @@ What it asks of you: Ask yourself when you learned the cost. Was it before or af
 
 #### 1 · Love Bombing
 
+Where the name comes from: Term traced to 1970s Unification Church recruiting; described by Margaret Singer, Cults in Our Midst (1995).
+
 Overwhelming affection on arrival to create emotional dependency before terms are revealed.
 
 How it shows here
@@ -593,6 +601,8 @@ The counter. Real love does not need an onboarding pipeline. If the warmth stays
 Evidence grade. Cultural No denomination mandates how newcomers are welcomed; intensity is congregational culture, which is why it cannot be attributed upward.
 
 #### 2 · Weaponized Generosity
+
+Where the name comes from: Name used in this record. Related research: reciprocity, Robert Cialdini, Influence (1984).
 
 Giving help that installs unspoken obligation.
 
@@ -622,6 +632,8 @@ What it asks of you: Every reward you were promised is scheduled for after the o
 
 #### 3 · Future Faking
 
+Where the name comes from: A popular term from writing on narcissistic abuse; no single documented originator.
+
 Promising a future that keeps you invested but never has to arrive.
 
 How it shows here
@@ -641,6 +653,8 @@ The counter. Hope becomes future faking when it is used to keep people compliant
 Evidence grade. Taught Heaven as the reward for enduring present suffering is taught from the pulpit and in published material; no rule imposes it.
 
 #### 4 · Hoovering
+
+Where the name comes from: A popular term from abuse-recovery writing, after the Hoover vacuum; no single documented originator.
 
 Pulling someone back after they've started to leave, through guilt, love, or fear.
 
@@ -670,6 +684,8 @@ What it asks of you: Notice that you have never once been told you have arrived.
 
 #### 5 · Devaluation
 
+Where the name comes from: Idealization and devaluation: Otto Kernberg (1975).
+
 Reducing your sense of worth so you become dependent on the institution for identity.
 
 How it shows here
@@ -690,6 +706,8 @@ Evidence grade. Taught Human depravity and the unreliability of the heart are ta
 
 #### 6 · Gaslighting
 
+Where the name comes from: Named after Patrick Hamilton's play Gas Light (1938).
+
 Making you doubt your own experience so you trust the institution's interpretation instead.
 
 How it shows here
@@ -709,6 +727,8 @@ The counter. Humility is not the same as self-erasure. If every moral alarm is d
 Evidence grade. Documented The Guidepost report (section 19) records survivors being told that the convention's structure made a list impossible while one was kept 8, an official account set against what survivors knew. The replies quoted in the bullets (bitterness, spiritual attack, 'lean not on your own understanding') are taught from the pulpit and in counsel; no written rule directs them. (sourced)
 
 #### 7 · Double Bind
+
+Where the name comes from: Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956).
 
 A trap where both options lead to compliance. No exit serves you.
 
@@ -735,6 +755,8 @@ You raise a concern and become the problem. You are called divisive, bitter, pri
 What it asks of you: When you last raised something real, did anyone answer the substance? Or did the conversation become about your heart?
 
 #### 8 · Intermittent Reinforcement
+
+Where the name comes from: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957).
 
 Unpredictable reward that creates addictive emotional dependency.
 
@@ -790,6 +812,8 @@ Evidence grade. Taught The open uses of 'God's will', and the warning that a lac
 
 #### 11 · Projection
 
+Where the name comes from: From Sigmund Freud's psychoanalytic theory.
+
 Accusing the outside world of the exact thing the institution practices.
 
 How it shows here
@@ -809,6 +833,8 @@ The counter. Unity is not silence. If the institution wounds people and then cal
 Evidence grade. Cultural Accusing critics and wounded members of the division, pride and fear the institution itself produces is observed practice, not policy, and cannot be attributed to any single body.
 
 #### 12 · DARVO
+
+Where the name comes from: Term coined by Jennifer J. Freyd (1997).
 
 Deny the wrongdoing. Attack the person who raised it. Reverse victim and offender.
 
@@ -858,6 +884,8 @@ What it asks of you: Count how many of your relationships would survive your lea
 
 #### 14 · Isolation
 
+Where the name comes from: Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (1984).
+
 Shrinking your world until the only voices you hear are inside the system.
 
 How it shows here
@@ -877,6 +905,8 @@ The counter. Discernment becomes isolation when the institution gets to define e
 Evidence grade. Taught Separation from the world is scriptural teaching applied at congregational discretion, with no denominational rule requiring it.
 
 #### 15 · Triangulation
+
+Where the name comes from: Murray Bowen, family systems theory (1966).
 
 Inserting intermediaries between you and the thing you came for, so the institution is always in the middle.
 
@@ -908,6 +938,8 @@ What it asks of you: Add up what you have given in money and unpaid hours over t
 
 #### 16 · Flying Monkeys
 
+Where the name comes from: A popular term from abuse-recovery writing, after the winged monkeys in L. Frank Baum's The Wonderful Wizard of Oz (1900).
+
 The community enforces the institution's norms without being asked — mobilized by culture, not memos.
 
 How it shows here
@@ -927,6 +959,8 @@ The counter. Care listens before it corrects. FLYING MONKEYS arrive with a concl
 Evidence grade. Cultural Members pressing a critic or survivor to return, forgive and stop talking is congregational practice with no written rule; only the idea of pursuing the wandering sheep is taught.
 
 #### 17 · Smear Campaign
+
+Where the name comes from: Name used in this record. Related research: attacks on reputation in Heinz Leymann's mobbing research (1990).
 
 Rewriting your character after departure to protect the institution from the implications of your leaving.
 
@@ -948,6 +982,8 @@ Evidence grade. Taught The labels applied to critics and survivors (bitter, divi
 
 #### 18 · Silent Treatment / Stonewalling
 
+Where the name comes from: Stonewalling is one of John Gottman's "Four Horsemen" (Why Marriages Succeed or Fail, 1994).
+
 Refusing to engage with legitimate questions in order to maintain control.
 
 How it shows here
@@ -967,6 +1003,8 @@ The counter. Confidentiality protects victims. Stonewalling protects institution
 Evidence grade. Documented The Makin Review (section 19) records the Church of England failing to act on abuse by John Smyth for decades 6. The same silence in congregations, with complaints met by 'looking into it', is practice that no document records. (sourced)
 
 #### 19 · Manufactured Consent
+
+Where the name comes from: Edward Herman and Noam Chomsky, Manufacturing Consent (1988), after Walter Lippmann, Public Opinion (1922).
 
 Creating the appearance of choice when the conditions of choice were shaped before you could evaluate them.
 
@@ -988,6 +1026,8 @@ Evidence grade. Taught The teaching that shapes these choices (hell, sacrifice, 
 
 #### 20 · Trauma Bonding
 
+Where the name comes from: Traumatic bonding: Donald Dutton and Susan Painter (1981).
+
 The wound and the bandage come from the same hand.
 
 How it shows here
@@ -1007,6 +1047,8 @@ The counter. Grace becomes TRAUMA BONDING when the institution manufactures the 
 Evidence grade. Taught Hell is taught to children alongside divine love, in curricula and from the platform, across most of the conservative tradition.
 
 #### 21 · Learned Helplessness
+
+Where the name comes from: Martin Seligman and Steven Maier (1967).
 
 Teaching you that your own judgment is unreliable until you stop trusting it entirely.
 
@@ -1068,6 +1110,8 @@ Evidence grade. Cultural Shepherd-and-flock vocabulary is scriptural; whether it
 
 #### 24 · Identity Erosion
 
+Where the name comes from: Name used in this record. Related research: perspecticide, Evan Stark (2007) and Lisa A. Fontes, Invisible Chains (2015).
+
 Gradually replacing your identity with a role the institution provides, until you can't separate who you are from where you belong.
 
 How it shows here
@@ -1090,6 +1134,8 @@ Evidence grade. Taught The replacement identities (sinner, servant, disciple, th
 
 #### 25 · Spiritual Bypassing
 
+Where the name comes from: Term coined by the psychologist John Welwood (1984).
+
 Using spiritual language to avoid engaging with real pain, real questions, and real accountability.
 
 How it shows here
@@ -1111,6 +1157,8 @@ The counter. Forgiveness becomes SPIRITUAL BYPASSING when it arrives before trut
 Evidence grade. Taught The phrases used to meet harm with forgiveness and hope ('forgive seventy times seven', 'God will use it for good') are taught from the pulpit and in counsel; no written rule directs their use.
 
 #### 26 · Financial Control
+
+Where the name comes from: Economic abuse: the Duluth Power and Control Wheel (1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008).
 
 Extracting money through spiritual obligation while offering no transparency about where it goes.
 
@@ -1210,6 +1258,8 @@ Evidence grade. Cultural Filling a departed member's roles quickly is congregati
 
 #### 30 · Plausible Deniability
 
+Where the name comes from: US covert-action doctrine, National Security Council directive NSC 10/2 (1948).
+
 The institution is never responsible, because the authority is attributed to God — who isn't available for cross-examination.
 
 How it shows here
@@ -1246,7 +1296,7 @@ How the techniques connect into cycles. A single practice can look harmless on i
 
 The seven loops below show how the practices connect, so that each step makes the next one easier and the last step feeds the first. The loops are analysis built from findings recorded elsewhere on this page PATTERN OBSERVED; each step names the section or technique where its fact is recorded.
 
-#### 1 · Money to Doctrine to Money
+### 1 · Money to Doctrine to Money
 
 Tithing is taught as a covenant obligation, the office that receives it interprets it, and the money pays the salaries of those who go on teaching it.
 
@@ -1270,7 +1320,7 @@ Where it could be broken, and by whom. It weakens wherever accounts are publishe
 
 An example from this page. In section 2, Dana's tithe envelope holds two hundred and forty dollars, "which is ten percent, which is also the car insurance".
 
-#### 2 · Fear to Dependence to Fear
+### 2 · Fear to Dependence to Fear
 
 Hell is taught to children, relief comes from the same pulpit, and parents formed this way pass the teaching on to their own children.
 
@@ -1294,7 +1344,7 @@ Where it could be broken, and by whom. It weakens where a child meets the teachi
 
 An example from this page. In section 2, Dana's eleven-year-old daughter asks whether her grandfather is in hell and understands from the answer "that the answer is yes and that asking again is not permitted".
 
-#### 3 · Children to Members to Children
+### 3 · Children to Members to Children
 
 Baptism, youth programmes and church schools shape adults who then give, volunteer and bring their own children to the same rites.
 
@@ -1318,7 +1368,7 @@ Where it could be broken, and by whom. It weakens where commitment waits until a
 
 An example from this page. Technique 19 describes a teenager who "chooses" baptism after years of hell teaching, altar calls, youth-camp emotion and family expectation.
 
-#### 4 · Aid to Legitimacy to Leverage to Aid
+### 4 · Aid to Legitimacy to Leverage to Aid
 
 Faith-based aid and development organizations buy public standing, standing sustains the disclosure exemption, and the exemption raises the revenue.
 
@@ -1342,7 +1392,7 @@ Where it could be broken, and by whom. It weakens where donors and governments r
 
 An example from this page. openDemocracy's 2020 investigation found legal and legislative campaigns against LGBTQ rights and reproductive access funded from the US in African, Eastern European and Latin American countries, framed as family support (section 16).
 
-#### 5 · Unpaid Labor to Assets to Power to More Labor
+### 5 · Unpaid Labor to Assets to Power to More Labor
 
 Volunteers give unpaid hours, the institution holds what those hours help build, and when a volunteer leaves the role is refilled.
 
@@ -1366,7 +1416,7 @@ Where it could be broken, and by whom. It weakens where a volunteer can say no w
 
 An example from this page. Technique 28 describes a volunteer who gave years of unpaid labor and was removed from ministry after raising concerns.
 
-#### 6 · Scandal to Removal to Reform Theatre to Continuity
+### 6 · Scandal to Removal to Reform Theatre to Continuity
 
 A founder-pastor falls, the church is renamed or dissolved, and, as this page predicts without a source, the same network platforms him again within three years.
 
@@ -1390,7 +1440,7 @@ Where it could be broken, and by whom. Section 7 names the question that would b
 
 An example from this page. Mars Hill Church in Seattle, with some 15 locations, dissolved in 2014 after its founder resigned, and "no body above the founder had existed to act sooner" (section 19).
 
-#### 7 · Persecution to Solidarity to Insulation to Unaccountability
+### 7 · Persecution to Solidarity to Insulation to Unaccountability
 
 Persecution narratives are preached as spiritual danger, and questions about money, abuse or leadership are then recast as attacks on the faith.
 
@@ -1792,11 +1842,11 @@ Question 1 of 6
 
 If there is nothing to hide, why is your church exempt from the financial disclosure that almost every other charity in the country must file — and why has your leadership never volunteered it anyway?
 
-#### Why this is asked
+### Why this is asked
 
 Churches are exempt from filing disclosures that almost every other charity has to file. So the only way members will ever see the accounts is if the church volunteers them. The question asks why so few churches do, when "nothing to hide" costs nothing to prove.
 
-#### Example already on this page
+### Example already on this page
 
 The say-do table sets "We have nothing to hide" beside the record: the sector retains the broadest exemption from public financial disclosure in U.S. law (§6033).
 
@@ -1804,11 +1854,11 @@ Question 2 of 6
 
 Why does the man who preaches sacrificial giving decline to publish his own compensation?
 
-#### Why this is asked
+### Why this is asked
 
 Preaching sacrificial giving puts a cost on the congregation. Publishing the preacher's own pay is the only way to show that the sacrifice is shared. The question is about consistency, not about the size of the salary.
 
-#### Example already on this page
+### Example already on this page
 
 The scorecard marks Pay as N: no public source anywhere establishes what leaders are paid. The money section also records that clergy housing allowances are tax-free under IRC §107.
 
@@ -1816,11 +1866,11 @@ Question 3 of 6
 
 When an allegation was made against someone on staff, who investigated it? Was it anyone who did not report to the accused?
 
-#### Why this is asked
+### Why this is asked
 
 An investigation run by someone who reports to the accused is not independent, whatever its conclusions. This question checks structure, not honesty. Who could the investigator afford to find against?
 
-#### Example already on this page
+### Example already on this page
 
 The cases section records that Southern Baptist executive staff kept a private list of accused ministers for years while telling survivors that such a list was structurally impossible. It took an independent firm, Guidepost Solutions in 2022, to find it. It also records two founders whose misconduct was confirmed only after they had left or died.
 
@@ -1828,11 +1878,11 @@ Question 4 of 6
 
 Why is a rule about honoring leadership always invoked at the exact moment leadership is being questioned, and never at any other time?
 
-#### Why this is asked
+### Why this is asked
 
 A rule invoked only when leaders are criticized works as a shield, not as a teaching. The question asks you to notice when the rule is used, rather than argue about whether it is scriptural.
 
-#### Example already on this page
+### Example already on this page
 
 The reach section records that critics and former members are pre-labeled as bitter, deceived or spiritually attacked. That discounts their testimony before anyone has heard it.
 
@@ -1840,11 +1890,11 @@ Question 5 of 6
 
 If leaving is genuinely free, name one person who left and kept every relationship they had. Then name one who lost most of them.
 
-#### Why this is asked
+### Why this is asked
 
 "You're free to leave" is only true if leaving costs something bearable. Asking for two real names turns a slogan into a test anyone can run in their own congregation.
 
-#### Example already on this page
+### Example already on this page
 
 The cost section's ledger lists family and community loss as "Often" documented. In high-control congregations it adds formal shunning and discipline announcements.
 
@@ -1852,11 +1902,11 @@ Question 6 of 6
 
 You were taught that doubt is dangerous. Ask who is endangered by it — your soul, or the budget?
 
-#### Why this is asked
+### Why this is asked
 
 Doubt threatens beliefs, but it also threatens attendance and giving. The question separates the two, so that a member can ask which one is actually being protected when doubt is discouraged.
 
-#### Example already on this page
+### Example already on this page
 
 The say-do table records that "giving is between you and God," while attendance and giving are tracked, and eligibility for leadership roles often depends on both.
 
@@ -1950,7 +2000,7 @@ Organizations that can help, each checked directly against its own site, with th
 
 Checked 2026-09-27.
 
-#### Recovering from Religion
+### Recovering from Religion
 
 People questioning or leaving faith
 
@@ -1958,7 +2008,7 @@ US, Canada and online
 
 (844) 368-2848 21
 
-#### Faith to Faithless
+### Faith to Faithless
 
 People leaving high-control religion
 
@@ -1966,7 +2016,7 @@ UK
 
 0800 448 0748 (freephone; Monday 10:00–13:00, Wednesday 10:00–13:00, Thursday 16:00–19:00 UK time) 22
 
-#### ICSA
+### ICSA
 
 Former members of high-control groups; families
 
@@ -1974,7 +2024,7 @@ International
 
 Via website 23
 
-#### SNAP
+### SNAP
 
 Survivors of clergy abuse, across churches
 
@@ -1982,7 +2032,7 @@ US and international
 
 Via website 24
 
-#### NAPAC
+### NAPAC
 
 Adult survivors of childhood abuse
 
@@ -1990,7 +2040,7 @@ UK
 
 0808 801 0331 25
 
-#### Childhelp
+### Childhelp
 
 Child abuse
 
@@ -1998,7 +2048,7 @@ US
 
 1-800-422-4453 26
 
-#### RAINN
+### RAINN
 
 Sexual assault
 

@@ -5,7 +5,7 @@ chapter: 41
 title: "Discernment Repair"
 slug: "discernment-repair"
 source_html: "library/feminine/discernment-repair.html"
-word_count: 1397
+word_count: 1416
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: hypervigilance, trusting yourself again, recovery from gaslightin
 
 This chapter teaches you how to rebuild trust in your perception after manipulation-without swinging into paranoia.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -73,6 +73,8 @@ On this page (21)
 ## The Mission
 
 This chapter teaches you how to rebuild trust in your perception after manipulation-without swinging into paranoia.
+
+Where the names come from: The window of tolerance is the psychiatrist Daniel Siegel’s term (The Developing Mind, 1999).
 
 Manipulation trains two equally painful states: naïveté (trusting too fast) and hypervigilance (trusting no
 
@@ -430,7 +432,7 @@ Say “Next” and I will write Chapter 40: Repair Templates (What Accountabilit
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

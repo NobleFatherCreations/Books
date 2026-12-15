@@ -18,7 +18,7 @@ Also known as: consent and intoxication, capacity to consent, drug-facilitated s
 
 Capacity, Consent, and the Peak Pickpocket
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -76,7 +76,9 @@ The cold open
 
 I bring an eight-ball to every party.
 
-Not to sell. That’s the first thing I want you to understand. I’m not a dealer. I have a real job. I lease commercial property in three neighborhoods in Los Angeles, which is a job that does not require I explain myself to anyone, and I have done it long enough that I am comfortable, and comfortable means I can afford to be generous. I can afford the eight-ball. I can afford the festival ticket, the proper hotel forty minutes from the site because I am thirty-eight and I am not sleeping in a tent anymore, I have earned the right to sleep in a bed. I can afford to be the person at the party who says here, take some, which is — I want you to understand this — genuinely what I am. I am generous. I have always been this person. This is not a strategy. This is a personality trait.
+Not to sell. That’s the first thing I want you to understand. I’m not a dealer. I have a real job. I lease commercial property in three neighborhoods in Los Angeles, which is a job that does not require I explain myself to anyone, and I have done it long enough that I am comfortable, and comfortable means I can afford to be generous. I can afford the eight-ball.
+
+I can afford the festival ticket, the proper hotel forty minutes from the site because I am thirty-eight and I am not sleeping in a tent anymore, I have earned the right to sleep in a bed. I can afford to be the person at the party who says here, take some, which is — I want you to understand this — genuinely what I am. I am generous. I have always been this person. This is not a strategy. This is a personality trait.
 
 That is what I tell myself driving down from the hotel at nine p.m. This is who I am. I am generous. I like parties. I like music. I like people who are open. I am a person who is drawn to people who are open and I want to facilitate their openness and the eight-ball is how I do that. Nothing sinister. Just chemistry. Just a man who has good stuff and likes to share.
 
@@ -84,13 +86,17 @@ I clock the room in about forty-five seconds.
 
 Three hundred people in a converted warehouse space east of the arts district. The ceiling is three stories of raw rebar and it does something beautiful with the fog machines — the fog collects at the top and makes the lights look like they’re underwater. I’ve been at enough of these to know which vantage point gives you the full room. I go there first. I always go there first.
 
-Of those three hundred people, I am interested in maybe forty. Not in the way that sounds — not all at once, not necessarily that way at all. Just: forty is the number that passes the basic read. Open face. Here for the music. Young enough to be enthusiastic, not so young I am not doing that. Alone or with one friend, which is the good number, big groups are logistics. Came for real, not for the Instagram story, you can tell by whether they face the stage or face the crowd. Someone in the room at the full-length mirror.
+Of those three hundred people, I am interested in maybe forty. Not in the way that sounds — not all at once, not necessarily that way at all. Just: forty is the number that passes the basic read. Open face. Here for the music.
+
+Young enough to be enthusiastic, not so young I am not doing that. Alone or with one friend, which is the good number, big groups are logistics. Came for real, not for the Instagram story, you can tell by whether they face the stage or face the crowd. Someone in the room at the full-length mirror.
 
 Of those forty, maybe ten tonight. That’s the work.
 
 I see her at eleven-fifteen.
 
-Black mesh top. Glitter on the collarbones. Earrings that came from a festival vendor, the kind where you can tell by the weight. She does not know anybody — you can read this by the way she navigates, the particular caution of someone who has not yet mapped the social terrain, who has not yet located the friendly node in the room that makes everything else relax. She came with someone. That someone is not here. She has checked her phone three times in eight minutes, which is the signal, which is the window. She is almost ready to recalibrate and leave. She is thirty seconds from leaving.
+Black mesh top. Glitter on the collarbones. Earrings that came from a festival vendor, the kind where you can tell by the weight. She does not know anybody — you can read this by the way she navigates, the particular caution of someone who has not yet mapped the social terrain, who has not yet located the friendly node in the room that makes everything else relax.
+
+She came with someone. That someone is not here. She has checked her phone three times in eight minutes, which is the signal, which is the window. She is almost ready to recalibrate and leave. She is thirty seconds from leaving.
 
 That’s my window. The almost-leaving. I know exactly what almost-leaving looks like and I know it doesn’t close the same way a fully-leaving does.
 
@@ -100,7 +106,9 @@ I never approach first. First approach is too visible, too obviously directional
 
 She drifts over. Of course she does. They always drift.
 
-I make space. I do not make a production of making space. I just: open the geometry of the group slightly, the way you open a door by stepping to the side rather than turning the handle, and she comes in. I am warm. Not flirty. Not obviously anything. I am the older brother who knows the DJ, which is a character I have been playing since I was twenty-four and which I have gotten very good at. The older brother who knows the DJ is not a threat. The older brother who knows the DJ is a resource.
+I make space. I do not make a production of making space. I just: open the geometry of the group slightly, the way you open a door by stepping to the side rather than turning the handle, and she comes in. I am warm. Not flirty. Not obviously anything.
+
+I am the older brother who knows the DJ, which is a character I have been playing since I was twenty-four and which I have gotten very good at. The older brother who knows the DJ is not a threat. The older brother who knows the DJ is a resource.
 
 I pull out the bag without asking. This is important. Asking makes it a decision. Not asking makes it a gift. I bump the two girls first — friends first, always friends first, this is the structure, watch how it works — and then I look at mesh-top and I shrug.
 
@@ -186,7 +194,11 @@ That is every chapter.
 
 What this chapter is actually about
 
-This chapter is about how Wooks weaponize altered states. Not about whether you alter your state — that is your business, full stop, no lecture forthcoming. This chapter is about the moment someone decides your altered state is a door into your body, your wallet, your phone, your camp, or your week. We are covering seven tracks a Wook runs around capacity, and we are building four tools you keep regardless of where you fall on the substance spectrum: The Capacity Spectrum, the Bystander Interruption Kit, the Morning-After Reckoning, and the one sentence that is the whole chapter condensed to a line you can use at two a.m. with a bag in your face. Yes is a sober word. The part of you that can still see the exit has to be the part that answers. If that part is not running, the answer is not a yes yet.
+This chapter is about how Wooks weaponize altered states. Not about whether you alter your state — that is your business, full stop, no lecture forthcoming. This chapter is about the moment someone decides your altered state is a door into your body, your wallet, your phone, your camp, or your week.
+
+We are covering seven tracks a Wook runs around capacity, and we are building four tools you keep regardless of where you fall on the substance spectrum: The Capacity Spectrum, the Bystander Interruption Kit, the Morning-After Reckoning, and the one sentence that is the whole chapter condensed to a line you can use at two a.m. with a bag in your face.
+
+Yes is a sober word. The part of you that can still see the exit has to be the part that answers. If that part is not running, the answer is not a yes yet.
 
 ### The Tapers’ Section
 
@@ -194,9 +206,13 @@ Harm Reduction · Capacity Theory · DanceSafe Lineage
 
 A little theory. Then back to the dust.
 
-Harm reduction is the idea that people will use substances regardless of moralizing, so the goal is keeping them as safe as possible. Test kits. Hydration. Cool-down spaces. Trusted information. Accurate dosing. Drug interaction awareness. Crisis support without punishment or criminalization. In scene language: Zendo Project, DanceSafe, Wharf Rats, the medical tent, the psychedelic peer support volunteer with a clipboard and a fanny pack with stickers and Narcan in it. These organizations have been building the language this chapter uses for decades. We are not inventing it. We are translating it into the register of the PLURth Angel at four a.m. with a flashlight under the chin.
+Harm reduction is the idea that people will use substances regardless of moralizing, so the goal is keeping them as safe as possible. Test kits. Hydration. Cool-down spaces. Trusted information. Accurate dosing. Drug interaction awareness. Crisis support without punishment or criminalization.
 
-Capacity theory is the legal and ethical idea that consent requires a person who can understand, weigh, and freely choose. A person who is blackout, unconscious, dissociated, at psychedelic peak, in physical crisis, or inside a coercive emotional frame cannot give meaningful consent regardless of what their body or mouth does. In scene language: a body shape is not a yes. A nod is not a yes. A sure through chattering teeth is not a yes. A laugh is not a yes. Gratitude is not a yes. Being alone with someone in a kitchen at three-thirty a.m. is not a yes.
+In scene language: Zendo Project, DanceSafe, Wharf Rats, the medical tent, the psychedelic peer support volunteer with a clipboard and a fanny pack with stickers and Narcan in it. These organizations have been building the language this chapter uses for decades. We are not inventing it. We are translating it into the register of the PLURth Angel at four a.m. with a flashlight under the chin.
+
+Capacity theory is the legal and ethical idea that consent requires a person who can understand, weigh, and freely choose. A person who is blackout, unconscious, dissociated, at psychedelic peak, in physical crisis, or inside a coercive emotional frame cannot give meaningful consent regardless of what their body or mouth does.
+
+In scene language: a body shape is not a yes. A nod is not a yes. A sure through chattering teeth is not a yes. A laugh is not a yes. Gratitude is not a yes. Being alone with someone in a kitchen at three-thirty a.m. is not a yes.
 
 The DanceSafe and Zendo lineage also gives us this: a capacity-aware crew tests their substances, sets a dose plan, has a sober anchor, agrees on check-ins, and treats consent as something that must be re-asked when the chemistry shifts. A capacity-disrespecting Wook treats your altered state as a green light, your we already started as a contract, and your blackout as a mystery instead of a crime.
 
@@ -466,7 +482,9 @@ This is when they call.
 
 “Last night was so incredible.” “I’ve never felt that kind of connection.” “You were so present, so open.” “We had such a deep moment — I keep thinking about it.” “That’s wild, you seemed so into everything.”
 
-The Come-Down Rewrite is when someone else interprets the night for you while your brain is still rebooting. The interpretation is always slightly — sometimes massively — favorable to them. The corners they round are the corners you would have wanted to keep. The parts they describe as “incredible” are the parts your fragmentary memory cannot fully confirm or deny. And because humans default to the first coherent version of an unclear event — because the brain hates ambiguity and reaches for narrative resolution — the version they give you has a high chance of becoming yours.
+The Come-Down Rewrite is when someone else interprets the night for you while your brain is still rebooting. The interpretation is always slightly — sometimes massively — favorable to them. The corners they round are the corners you would have wanted to keep.
+
+The parts they describe as “incredible” are the parts your fragmentary memory cannot fully confirm or deny. And because humans default to the first coherent version of an unclear event — because the brain hates ambiguity and reaches for narrative resolution — the version they give you has a high chance of becoming yours.
 
 If you challenge it, you are confused. Or ungrateful. Or “stuck in your head.” Or “letting the come-down color something beautiful.”
 
@@ -710,15 +728,21 @@ You are allowed to have been this person and to not be this person anymore. The 
 
 Studio Debut — Brought Gummies. Liked Being The Gummies Guy.
 
-Twenty-three, brought a tin of gummies to the festival because being the person with gummies felt good and generous and true. Has not yet thought about dosing. Has not yet thought about whether the person they handed one to has a stated plan. Has not yet connected “she was so into everything after the gummies” to the gummies. The harm is not intentional. The pattern is forming in the same way all patterns form: through reinforcement. Generosity produced closeness. Closeness produced access. Access felt like connection. Connection felt like validation. The tin comes back to the next festival slightly more targeted. Studio Debut does not have a manifesto. It barely has a theory. It is just: the thing that worked.
+Twenty-three, brought a tin of gummies to the festival because being the person with gummies felt good and generous and true. Has not yet thought about dosing. Has not yet thought about whether the person they handed one to has a stated plan. Has not yet connected “she was so into everything after the gummies” to the gummies.
+
+The harm is not intentional. The pattern is forming in the same way all patterns form: through reinforcement. Generosity produced closeness. Closeness produced access. Access felt like connection. Connection felt like validation. The tin comes back to the next festival slightly more targeted. Studio Debut does not have a manifesto. It barely has a theory. It is just: the thing that worked.
 
 Live Album — The Eight-Ball, The Framing, The Kitchen Sentence
 
-Him. Thirty-eight. The eight-ball, the framing conversation, the you’re so nice sentence he is farming, the kitchen at three-thirty, the hand on the knee. He has done this enough that the strategy and the warmth are indistinguishable — not because he is performing warmth but because the warmth has been refined in service of the strategy for long enough that the strategy IS the warmth now. He genuinely likes parties. He genuinely enjoys people. The eight-ball is how he operationalizes the enjoyment. He will not, barring something extraordinary, stop. The internal accounting will not let him. I sleep so great is not a lie he is telling himself. It is a conclusion he has genuinely reached through a cognitive architecture built to protect him from the alternative.
+Him. Thirty-eight. The eight-ball, the framing conversation, the you’re so nice sentence he is farming, the kitchen at three-thirty, the hand on the knee. He has done this enough that the strategy and the warmth are indistinguishable — not because he is performing warmth but because the warmth has been refined in service of the strategy for long enough that the strategy IS the warmth now.
+
+He genuinely likes parties. He genuinely enjoys people. The eight-ball is how he operationalizes the enjoyment. He will not, barring something extraordinary, stop. The internal accounting will not let him. I sleep so great is not a lie he is telling himself. It is a conclusion he has genuinely reached through a cognitive architecture built to protect him from the alternative.
 
 Greatest Hits Compilation — An Industry Where The Dosing Is The Business Model
 
-The festival where the “inclusive ceremony experience” has no dose protocol, no written consent framework, no secondary witness, and a facilitator whose only accountability is internal. The after-party circuit where the host is known for “getting everyone comfortable” and has been for fifteen years and the story about what “comfortable” means is held in a whisper network that has never made it to the announcement. The retreat economy where the pre-screening interview exists to identify “readiness” and readiness is defined as openness to the facilitator’s specific version of the container. The Greatest Hits Compilation has a website. The website has beautiful photos. The consent section of the website is one paragraph. It was written by a lawyer.
+The festival where the “inclusive ceremony experience” has no dose protocol, no written consent framework, no secondary witness, and a facilitator whose only accountability is internal. The after-party circuit where the host is known for “getting everyone comfortable” and has been for fifteen years and the story about what “comfortable” means is held in a whisper network that has never made it to the announcement.
+
+The retreat economy where the pre-screening interview exists to identify “readiness” and readiness is defined as openness to the facilitator’s specific version of the container. The Greatest Hits Compilation has a website. The website has beautiful photos. The consent section of the website is one paragraph. It was written by a lawyer.
 
 ## Tales From the Warehouse — The Save
 
@@ -772,7 +796,9 @@ I say the back room has better sound isolation.
 
 She says: “The sound is the point.” And then, without adjustment or performance, she turns back toward the stage.
 
-At two a.m. a woman in a green jacket arrives next to Kezia and they hug and the green jacket woman looks at me and gives me a single long read and says “hey” in the tone that carries the word “I see you” inside it. The anchor. Kezia introduces me by name. The anchor knows my name already. That is the tell — Kezia texted my name at some point in the evening, which means someone outside this building has a record of where she is and who she is with.
+At two a.m. a woman in a green jacket arrives next to Kezia and they hug and the green jacket woman looks at me and gives me a single long read and says “hey” in the tone that carries the word “I see you” inside it.
+
+The anchor. Kezia introduces me by name. The anchor knows my name already. That is the tell — Kezia texted my name at some point in the evening, which means someone outside this building has a record of where she is and who she is with.
 
 By two-thirty I am at the bar talking to someone else.
 
@@ -920,8 +946,8 @@ You have brought everything through the gate — the Trifecta, the twelve levers
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

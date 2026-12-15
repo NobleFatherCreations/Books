@@ -18,7 +18,7 @@ Also known as: dealer manipulation, drug dependency control, coercion by supplie
 
 When Your Source Owns You
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -74,11 +74,15 @@ The cold open
 
 The DanceSafe pin is on my snapback.
 
-Not ironically. I want to be clear about that because the word ironically will occur to some people and I need them to understand that the word does not apply. I support DanceSafe. I read their materials. I update my Telegram harm-reduction FAQ after every festival based on what I observe at the medical tents, which is more field research than most of the people at DanceSafe’s informational table have ever done, with respect to those people, who are doing genuinely important work. I have Narcan in the Sprinter. Three units, not one. The Narcan is real. The pin is real. I am, by any meaningful operational metric, running one of the most harm-reduction-aware supply operations in the western US festival circuit.
+Not ironically. I want to be clear about that because the word ironically will occur to some people and I need them to understand that the word does not apply. I support DanceSafe. I read their materials. I update my Telegram harm-reduction FAQ after every festival based on what I observe at the medical tents, which is more field research than most of the people at DanceSafe’s informational table have ever done, with respect to those people, who are doing genuinely important work.
+
+I have Narcan in the Sprinter. Three units, not one. The Narcan is real. The pin is real. I am, by any meaningful operational metric, running one of the most harm-reduction-aware supply operations in the western US festival circuit.
 
 My name is Wedge.
 
-I am forty-seven. I have been doing this for nineteen years. My Sprinter is a 2022 high-roof cargo, custom interior, two locking compartments, refrigeration unit I installed myself because temperature stability matters for pressed pills and also because I bring very good cheese and the cheese deserves the same respect as the product. The Sprinter is clean in every sense of the word. It does not smell like what you would expect it to smell like. It smells like sandalwood car air freshener and the specific clean-chemical smell of the food-safe containers I use for storage, which I ordered from a restaurant supply company and which are, incidentally, NSF-certified, which is a certification that applies to food safety and which I find provides a certain aesthetic coherence to the operation.
+I am forty-seven. I have been doing this for nineteen years. My Sprinter is a 2022 high-roof cargo, custom interior, two locking compartments, refrigeration unit I installed myself because temperature stability matters for pressed pills and also because I bring very good cheese and the cheese deserves the same respect as the product. The Sprinter is clean in every sense of the word.
+
+It does not smell like what you would expect it to smell like. It smells like sandalwood car air freshener and the specific clean-chemical smell of the food-safe containers I use for storage, which I ordered from a restaurant supply company and which are, incidentally, NSF-certified, which is a certification that applies to food safety and which I find provides a certain aesthetic coherence to the operation.
 
 It is 3:12 p.m. on Friday at a 40,000-person bass weekend in the Mojave.
 
@@ -86,7 +90,9 @@ My Telegram has been firing since eleven a.m.
 
 The accounting, as of 3:12 p.m.:
 
-Sixty-eight grams pressed molly. MDMA content verified via Marquis, fentanyl negative, pressed at a trusted lab on the West Coast, consistent yield across the batch. I test everything I move. I test it with the proper kits, I photograph the results, I keep the photos in a folder organized by batch number and date. If something were to go wrong — and in nineteen years, my product has not been the cause of a serious adverse event, which is a record I protect with genuine professional pride — I would have documentation. The documentation is part of the operation. The documentation is part of being one of the good ones.
+Sixty-eight grams pressed molly. MDMA content verified via Marquis, fentanyl negative, pressed at a trusted lab on the West Coast, consistent yield across the batch. I test everything I move. I test it with the proper kits, I photograph the results, I keep the photos in a folder organized by batch number and date.
+
+If something were to go wrong — and in nineteen years, my product has not been the cause of a serious adverse event, which is a record I protect with genuine professional pride — I would have documentation. The documentation is part of the operation. The documentation is part of being one of the good ones.
 
 Twenty-two grams clean K. Same protocol. Tested. Verified. I communicate the harm-reduction guidance with this one specifically because ketamine has dose-dependency concerns that MDMA does not, and I provide accurate dosing information per transaction. Not because I am legally required to. Because it is right, and because customers who are not in the medical tent are return customers, and return customers are good business, and good business and harm reduction are, in my operation, the same thing. People think these values are in tension. In my operation they are identical.
 
@@ -106,7 +112,9 @@ I know it is cut.
 
 The ratio is safe, in my assessment, based on my nineteen years of experience and my specific knowledge of these four customers’ histories. I am not guessing. I have data. I have used this ratio before with customers at similar tolerance profiles. Nothing bad has happened.
 
-I have not disclosed this to them because disclosure would require an explanation that would damage the relationship, and the relationship is what the long game runs on, and the long game is why I am still here at forty-seven with a perfect adverse event record and an operation that has survived nineteen years of the festival circuit. Disclosure would be, in a practical sense, self-defeating. The four customers would be upset not because of harm — the ratio is safe — but because of the framing. The framing would damage trust. The trust is the product, as much as the K.
+I have not disclosed this to them because disclosure would require an explanation that would damage the relationship, and the relationship is what the long game runs on, and the long game is why I am still here at forty-seven with a perfect adverse event record and an operation that has survived nineteen years of the festival circuit.
+
+Disclosure would be, in a practical sense, self-defeating. The four customers would be upset not because of harm — the ratio is safe — but because of the framing. The framing would damage trust. The trust is the product, as much as the K.
 
 I have made a professional calculation.
 
@@ -116,17 +124,23 @@ This is one of them.
 
 At 4:08 p.m. I take a smoke break outside the Sprinter.
 
-I do not smoke. I take smoke breaks anyway because the smoke-break posture — outside, cigarette or vape in hand, slightly looking at nothing — is the universal signal for I am not conducting business right now, I am just a person standing outside a van. The smoke break is the visible inactivity that makes the invisible activity easier. I have a vape that I use for this purpose. It produces a vapor that smells like mango and contains zero nicotine. I am one of the good ones in this respect also.
+I do not smoke. I take smoke breaks anyway because the smoke-break posture — outside, cigarette or vape in hand, slightly looking at nothing — is the universal signal for I am not conducting business right now, I am just a person standing outside a van.
+
+The smoke break is the visible inactivity that makes the invisible activity easier. I have a vape that I use for this purpose. It produces a vapor that smells like mango and contains zero nicotine. I am one of the good ones in this respect also.
 
 Two women in their mid-twenties are sitting on beanbags fifteen feet from me. They are talking about someone they encountered last night. The description they are giving, in the specific warm-indignant tone of people recounting something that did not reach the level of reportable harm but that left a residue, is of a man who offered them something, would not take their first no, kept moving closer, suggested he had a “private spot” where they could “really talk.”
 
 This is not me. My operation does not involve proximity pressure. If someone says no to what I’m offering, I note it as a preference and move on. I do not push. Pushing is amateur. Pushing is how you get flagged.
 
-The description continues. The man was last seen near the art installations on the east side, they say. He has a specific look — they describe the look. I know the look. I know the person. He is one of three freelance operators I track as displacement risk in the Mojave circuit. He is, of all the freelance operators I track, the most visible and the most problematic. He operates without the discretion that nineteen years of professional practice produces. He makes scenes. He leaves residue. He is the reason harm-reduction organizations associate supply with predation, which creates a cultural environment that is bad for everyone including me.
+The description continues. The man was last seen near the art installations on the east side, they say. He has a specific look — they describe the look. I know the look. I know the person. He is one of three freelance operators I track as displacement risk in the Mojave circuit.
+
+He is, of all the freelance operators I track, the most visible and the most problematic. He operates without the discretion that nineteen years of professional practice produces. He makes scenes. He leaves residue. He is the reason harm-reduction organizations associate supply with predation, which creates a cultural environment that is bad for everyone including me.
 
 I take out my phone.
 
-I have a photo of him from an event last summer, taken when he did not know I was taking it, which I have been keeping in a folder labeled “competitors - general” for exactly this kind of situation. I have the parking location of his vehicle. I have the plate number. I have, because I maintain a reasonably thorough operational intelligence function, the number of a festival safety contact I have cultivated over three years of mutual professional courtesy — I tip them when I see something, they do not look too carefully at the Sprinter.
+I have a photo of him from an event last summer, taken when he did not know I was taking it, which I have been keeping in a folder labeled “competitors - general” for exactly this kind of situation. I have the parking location of his vehicle.
+
+I have the plate number. I have, because I maintain a reasonably thorough operational intelligence function, the number of a festival safety contact I have cultivated over three years of mutual professional courtesy — I tip them when I see something, they do not look too carefully at the Sprinter.
 
 I compose a message. I am not reporting a competitor. I am not protecting market share. I am providing safety information about a documented predatory actor to festival safety personnel who have the authority and the means to act on it. These two things are simultaneous and they are not in conflict. They are, in my accounting of this moment, the same thing.
 
@@ -150,7 +164,9 @@ Here is what the chapter needs to say about Wedge before it says anything else:
 
 Everything in his ledger is true.
 
-The Narcan is real. The testing is real. The documentation is real. The harm-reduction FAQ is real and it is actually good and several people have cited it in their own event materials. The competitor he reported is genuinely predatory and is genuinely better off removed from this festival. The nineteen-year adverse-event-free record is real. The professional pride he takes in the operation is genuine. By the standards of most supply operations in most festival contexts, Wedge is running a materially safer, more harm-reduction-conscious, more operationally disciplined business than the alternatives.
+The Narcan is real. The testing is real. The documentation is real. The harm-reduction FAQ is real and it is actually good and several people have cited it in their own event materials. The competitor he reported is genuinely predatory and is genuinely better off removed from this festival.
+
+The nineteen-year adverse-event-free record is real. The professional pride he takes in the operation is genuine. By the standards of most supply operations in most festival contexts, Wedge is running a materially safer, more harm-reduction-conscious, more operationally disciplined business than the alternatives.
 
 None of that is the point.
 
@@ -188,7 +204,9 @@ And he is building you a cage.
 
 What this chapter is actually about
 
-This chapter is the last of the safety-primary chapters and the hardest one, because its subject — the operator who is mostly good and uses the mostly-good as cover for the predatory 5% — is the Wook the scene least wants to name. Naming the freelance-operator-in-the-beige-approach-RV is easy. Naming the nineteen-year veteran with the Narcan and the documentation and the competitor tip-off costs the scene something it would rather not give up. Six Tracks. The first one is about how the free first bump makes you feel known and safe. The last one is about how the tour bus becomes a rolling dependency economy. Both are the same architecture: warmth and access engineered into a bond that turns out to have a price.
+This chapter is the last of the safety-primary chapters and the hardest one, because its subject — the operator who is mostly good and uses the mostly-good as cover for the predatory 5% — is the Wook the scene least wants to name. Naming the freelance-operator-in-the-beige-approach-RV is easy. Naming the nineteen-year veteran with the Narcan and the documentation and the competitor tip-off costs the scene something it would rather not give up.
+
+Six Tracks. The first one is about how the free first bump makes you feel known and safe. The last one is about how the tour bus becomes a rolling dependency economy. Both are the same architecture: warmth and access engineered into a bond that turns out to have a price.
 
 ### The Tapers’ Section
 
@@ -196,9 +214,13 @@ Dependency Economics · The Coverage Problem · Harm Reduction As Cover
 
 Fast theory. Then the six Tracks.
 
-Dependency economics is not unique to drug supply relationships. Any relationship in which one party controls access to something the other party wants and cannot easily obtain elsewhere produces structural dependency, and structural dependency produces leverage. The supply relationship crystallizes this because the thing being supplied is both physically addictive in some cases and deeply socially embedded in festival culture in all cases. Wedge’s dependency is not chemically constructed in most cases. It is socially constructed: through warmth, reliability, competitive pricing, the sense of being known and cared for, and the specific social cost of switching to an unknown vendor in a world where unknown vendors carry risk.
+Dependency economics is not unique to drug supply relationships. Any relationship in which one party controls access to something the other party wants and cannot easily obtain elsewhere produces structural dependency, and structural dependency produces leverage. The supply relationship crystallizes this because the thing being supplied is both physically addictive in some cases and deeply socially embedded in festival culture in all cases.
 
-The coverage problem is why harm reduction has not made the Wedge invisible. Harm reduction covers legitimate safety practices — testing, dosing, information, crisis support. It does not cover the supply relationship’s internal dynamics: who knows what about the substance, who is managing the dependency, what is being disclosed versus withheld. A perfectly harm-reduction-compliant supply relationship can still be exploitative if the disclosure is incomplete and the dependency is engineered. Wedge passes every publicly visible harm-reduction standard. The coverage problem is that the standard is visible and the dependency architecture is not.
+Wedge’s dependency is not chemically constructed in most cases. It is socially constructed: through warmth, reliability, competitive pricing, the sense of being known and cared for, and the specific social cost of switching to an unknown vendor in a world where unknown vendors carry risk.
+
+The coverage problem is why harm reduction has not made the Wedge invisible. Harm reduction covers legitimate safety practices — testing, dosing, information, crisis support. It does not cover the supply relationship’s internal dynamics: who knows what about the substance, who is managing the dependency, what is being disclosed versus withheld.
+
+A perfectly harm-reduction-compliant supply relationship can still be exploitative if the disclosure is incomplete and the dependency is engineered. Wedge passes every publicly visible harm-reduction standard. The coverage problem is that the standard is visible and the dependency architecture is not.
 
 Harm reduction as cover is the chapter’s central dark irony: the safety vocabulary that exists to protect people is also the most effective camouflage available to a sophisticated operator, because the operator who uses the vocabulary correctly is functionally indistinguishable from the operator who uses it genuinely, until you are in the test-kit gap or the dependency and cannot get out.
 
@@ -238,7 +260,9 @@ Not a sample — a gift. The first one is always framed as a gift because a gift
 
 The gift is not random. The gift is targeted. Wedge does not offer the free first bump to everyone. He offers it to people who have the profile — regular festival attendance, the right camp associations, the social standing that makes a return customer valuable. Not the broke first-timer. Not the one-off. The person who will come back, who will tell friends, who will become a node in the supply network’s social graph. The free first bump is a marketing expense with a specific target demographic.
 
-It is also — and this is the thing the chapter needs to sit with — usually genuinely good. The first bump is the tested, undiluted, accurately represented product. Wedge gives you the best version first because the best version is what you are going to remember when you come back. The first bump is the advertisement and the benchmark. When you come back and it’s “almost as good” — which it will be, eventually, as the relationship deepens and the professional calculations compound — you will attribute the slight difference to your tolerance rather than to Wedge’s margin management.
+It is also — and this is the thing the chapter needs to sit with — usually genuinely good. The first bump is the tested, undiluted, accurately represented product. Wedge gives you the best version first because the best version is what you are going to remember when you come back.
+
+The first bump is the advertisement and the benchmark. When you come back and it’s “almost as good” — which it will be, eventually, as the relationship deepens and the professional calculations compound — you will attribute the slight difference to your tolerance rather than to Wedge’s margin management.
 
 ### The Read
 
@@ -452,7 +476,9 @@ The Plug Romance is the supply relationship repurposed as romantic leverage, whe
 
 The Track is when the supply is the leverage. When the warmer nights come after the warmer access. When the colder response follows the declined invitation. When the question “is this person interested in me or in what I can provide them” has the answer “both, and the both is structural.”
 
-The Plug Romance is the Covert Facilitator from Chapter 1 applied to a supply relationship: the help that is real and that turns into a claim, where the claim is not money but intimacy. The intimacy is a form of the supply. The supply is a form of the intimacy. The chapter needs to say clearly that access to substances is not a form of consent to a romantic relationship, and that using supply access to create the conditions for romantic pursuit is coercive regardless of how warmly it is executed.
+The Plug Romance is the Covert Facilitator from Chapter 1 applied to a supply relationship: the help that is real and that turns into a claim, where the claim is not money but intimacy. The intimacy is a form of the supply.
+
+The supply is a form of the intimacy. The chapter needs to say clearly that access to substances is not a form of consent to a romantic relationship, and that using supply access to create the conditions for romantic pursuit is coercive regardless of how warmly it is executed.
 
 ### The Read
 
@@ -498,7 +524,9 @@ The manager whose “management style” involves taking the high-potential empl
 
 You are two events into a five-event run.
 
-You are in someone else’s vehicle. Your supply for the next three events is in Wedge’s Sprinter. Your financial arrangement with Wedge involves a credit structure that makes sense at event one and becomes significantly more complicated by event three when the credit has accumulated to a level that the event-four cash flow will not cleanly cover. You are in a city two hundred miles from your default home base. Your alternative sources have not been cultivated because the first two events with Wedge were good and the first two events with Wedge were the only data you thought you needed.
+You are in someone else’s vehicle. Your supply for the next three events is in Wedge’s Sprinter. Your financial arrangement with Wedge involves a credit structure that makes sense at event one and becomes significantly more complicated by event three when the credit has accumulated to a level that the event-four cash flow will not cleanly cover.
+
+You are in a city two hundred miles from your default home base. Your alternative sources have not been cultivated because the first two events with Wedge were good and the first two events with Wedge were the only data you thought you needed.
 
 This is the Tour-Bus Captivity. It is the Sunk Cost Swamp applied to logistics, run at the specific scale of a multi-day touring scenario where the dependency becomes load-bearing before you realize it is load-bearing. The captivity does not require a locked door. It requires: being two events in, having supply in someone else’s vehicle, owing money that is easier to settle by continuing the relationship than by disrupting it, and having no alternative source cultivated.
 
@@ -580,15 +608,21 @@ Do they?
 
 Studio Debut — One Free Thing, Gesturing Toward Fourteen Grams
 
-Twenty-four, bringing enough for their friend group on a two-event run. Has offered one free thing and noted that it produced loyalty. Has not yet constructed this as a system. Has extended credit once because it felt wrong to make a friend settle up at the event and the credit is still outstanding and this has created a slight change in the dynamic that they are filing as “it got weird” rather than “I built a dependency and now the dependency is managing me.” The Studio Debut doesn’t know it is the Studio Debut. It thinks it is just being a good friend. The fourteen grams doesn’t exist yet. The fourteen grams is being gestured toward.
+Twenty-four, bringing enough for their friend group on a two-event run. Has offered one free thing and noted that it produced loyalty. Has not yet constructed this as a system. Has extended credit once because it felt wrong to make a friend settle up at the event and the credit is still outstanding and this has created a slight change in the dynamic that they are filing as “it got weird” rather than “I built a dependency and now the dependency is managing me.”
+
+The Studio Debut doesn’t know it is the Studio Debut. It thinks it is just being a good friend. The fourteen grams doesn’t exist yet. The fourteen grams is being gestured toward.
 
 Live Album — I Got You, Says The Supplier, Meaning Every Word
 
-Wedge. The documentation. The Narcan. The DanceSafe pin. The nineteen years. The tested batch. The real harm-reduction FAQ. And the cut K for the four high-trust returning customers whose tolerance has climbed, which Wedge does not think of as deception because Wedge has a professional calculation that he genuinely believes serves their interests, which is the most dangerous version of this chapter because the genuine belief is real and it is wrong simultaneously. The Live Album is the most coherent self-narrative in the entire Wook Discog. It has receipts. The receipts are almost all correct. The four customers don’t know which four grams they are.
+Wedge. The documentation. The Narcan. The DanceSafe pin. The nineteen years. The tested batch. The real harm-reduction FAQ. And the cut K for the four high-trust returning customers whose tolerance has climbed, which Wedge does not think of as deception because Wedge has a professional calculation that he genuinely believes serves their interests, which is the most dangerous version of this chapter because the genuine belief is real and it is wrong simultaneously.
+
+The Live Album is the most coherent self-narrative in the entire Wook Discog. It has receipts. The receipts are almost all correct. The four customers don’t know which four grams they are.
 
 Greatest Hits Compilation — Dependency, Bundled Into The Tour Routing
 
-The pharmaceutical company that runs genuinely beneficial products, funds genuinely important research, employs genuinely excellent scientists, and simultaneously hides the negative trial data, extends patents through minor reformulations, cultivates doctor-dependency relationships, and builds a sales culture that treats the fourteen-grams-of-cut-K decision as a standard business practice rather than a disclosure failure. The Greatest Hits Compilation is not in a Sprinter. It is in a building with a lobby. It has a DanceSafe pin the size of a building and four customers the size of a patient population and the harm-reduction FAQ is a television commercial that runs between the news and the weather. The commercial is real. The undisclosed trial data is also real. Both things fit in the same building.
+The pharmaceutical company that runs genuinely beneficial products, funds genuinely important research, employs genuinely excellent scientists, and simultaneously hides the negative trial data, extends patents through minor reformulations, cultivates doctor-dependency relationships, and builds a sales culture that treats the fourteen-grams-of-cut-K decision as a standard business practice rather than a disclosure failure. The Greatest Hits Compilation is not in a Sprinter.
+
+It is in a building with a lobby. It has a DanceSafe pin the size of a building and four customers the size of a patient population and the harm-reduction FAQ is a television commercial that runs between the news and the weather. The commercial is real. The undisclosed trial data is also real. Both things fit in the same building.
 
 ## Tales From the Mojave Weekend — The Save
 
@@ -600,13 +634,17 @@ The product has been good. The service has been good. Wedge texts back fast, is 
 
 Kai is twenty-nine. He has been attending festivals for six years. He has read enough about supply relationships to have a working theoretical model of dependency architecture. He has not applied the model to Wedge specifically because Wedge specifically has never triggered the model’s detection threshold.
 
-This is the watermelon moment: not a dramatic one, not in the chest, but in the head, on the Thursday before event four, when Kai is doing the pre-event prep and realizes, running through the logistics, that he does not currently have a second source. He has been meaning to cultivate one since event two. He has not done it. Wedge’s availability has made it easy to not do it. The “I got you” has been doing its job and its job has been, partly, preventing Kai from developing the redundancy that the Own-Source Discipline requires.
+This is the watermelon moment: not a dramatic one, not in the chest, but in the head, on the Thursday before event four, when Kai is doing the pre-event prep and realizes, running through the logistics, that he does not currently have a second source.
+
+He has been meaning to cultivate one since event two. He has not done it. Wedge’s availability has made it easy to not do it. The “I got you” has been doing its job and its job has been, partly, preventing Kai from developing the redundancy that the Own-Source Discipline requires.
 
 He is not in a crisis. He is in a slowly accumulating dependency that has not yet cost him anything.
 
 He does the audit.
 
-He goes through the Regular Source Audit protocol from Track 2. Three months of transactions. Quality: consistent. Disclosure: apparently complete. The apparently is what he notices on the way through. He has been trusting apparently rather than verified. He has been accepting Wedge’s disclosures as accurate because Wedge’s previous disclosures have been accurate and his own testing has confirmed them. Except for the last event, when he didn’t run his own test because he was running late and Wedge had photos of the test results, and Kai accepted the photos as sufficient.
+He goes through the Regular Source Audit protocol from Track 2. Three months of transactions. Quality: consistent. Disclosure: apparently complete. The apparently is what he notices on the way through. He has been trusting apparently rather than verified.
+
+He has been accepting Wedge’s disclosures as accurate because Wedge’s previous disclosures have been accurate and his own testing has confirmed them. Except for the last event, when he didn’t run his own test because he was running late and Wedge had photos of the test results, and Kai accepted the photos as sufficient.
 
 The photos are from a different batch.
 
@@ -748,8 +786,8 @@ Wedge is one of the best ones at being one of the good ones, and that is exactly
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

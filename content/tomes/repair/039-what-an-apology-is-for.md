@@ -5,7 +5,7 @@ chapter: 39
 title: "What an apology is for"
 slug: "what-an-apology-is-for"
 source_html: "library/repair/index.html#BODIES[38]"
-word_count: 571
+word_count: 692
 key_concepts: ["What an apology is","The four components","What is not in it","What is left","Before any of this"]
 media_cue: null
 ---
@@ -13,6 +13,8 @@ media_cue: null
 # What an apology is for
 
 You are here after movement five, which means the behaviour has stopped for a duration long enough to have been tested. If it has not, this chapter is chapter three and you should go back.
+
+This chapter is not a guide to reaching them. It is for one decision only: whether you have an apology at all, and what one would have to be if you did. Whether they ever hear it is not yours to decide. Chapter thirty-nine, and what they have asked for, decide that.
 
 ### What an apology is
 
@@ -40,13 +42,13 @@ Everything you learned about where it came from, what you were frightened of, wh
 
 No description of your suffering. Not how hard this has been, not how much you have thought about it, not what it cost you to say. Every one of those is a bid for the response in chapter three.
 
-No request. Not for forgiveness, not for a reply, not for a conversation. It is delivered and it is over.
+No request. Not for forgiveness, not for a reply, not for a conversation. If it ever exists anywhere outside your own head, it asks for nothing.
 
 ### What is left
 
 Very little, which is correct. A working apology is usually three or four sentences and takes under a minute, and most people find it almost unbearably short, because the parts that have been removed were the parts that made it feel like enough.
 
-The test, before saying it
+The test, for deciding whether you have one
 
 - Is there a “but”, anywhere, in any form?
 
@@ -61,3 +63,5 @@ The last one is the honest one. You probably are. That is not disqualifying: wan
 ### Before any of this
 
 Chapter thirty-nine. There is a real possibility that the correct action here is to say nothing at all, permanently, and that chapter is not a formality.
+
+Nothing in this chapter is a reason to contact them. If they have asked for no contact, or a court has ordered it, the decision has already been made, and it is not reopened by having found the right words. An apology they did not ask for, arriving through a door they did not open, is contact, whatever it says.

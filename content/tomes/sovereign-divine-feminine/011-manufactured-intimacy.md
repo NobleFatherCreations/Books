@@ -5,7 +5,7 @@ chapter: 11
 title: "Manufactured Intimacy"
 slug: "manufactured-intimacy"
 source_html: "library/feminine/manufactured-intimacy.html"
-word_count: 1309
+word_count: 1330
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — what to listen for","O — Orient — what's actually happening"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: love bombing, mirroring, trauma dumping, fake intimacy
 
 This chapter teaches you how manipulators create a synthetic sense of closeness-fast-so you feel bonded before you have evidence of character.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -69,6 +69,8 @@ On this page (19)
 ## The Mission
 
 This chapter teaches you how manipulators create a synthetic sense of closeness-fast-so you feel bonded before you have evidence of character.
+
+Where the names come from: Forced teaming is the security expert Gavin de Becker’s term, from The Gift of Fear (1997).
 
 Manufactured intimacy is not connection.
 
@@ -372,7 +374,7 @@ The woman who is easy to love is not the woman who is easy to rush.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

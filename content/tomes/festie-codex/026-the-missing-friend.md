@@ -18,7 +18,7 @@ Also known as: missing person at a festival, lost friend at festival, festival s
 
 When Someone Disappears and You Don’t Know Her Last Name
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -72,7 +72,9 @@ The cold open
 
 It is 1:47 a.m. and Jess has been gone for approximately four hours and nobody in the group can remember her last name.
 
-This is going to be a sentence that takes a moment to fully absorb, so sit with it: a group of four people, three of whom have known Jess for three years, one of whom has known her for four, are currently standing in a circle around a picnic table at a four-day festival in Oregon trying to construct, from memory, a last name. Any last name. Her last name. The last name that appears on her driver’s license, her medical insurance card, her emergency contact form if she had ever filled one out, her Venmo which is just @jess with a cloud emoji, her group chat contact name which is Jess 🪐 because she once said she was a Saturn person and somehow the ring planet made it into the contact name permanently.
+This is going to be a sentence that takes a moment to fully absorb, so sit with it: a group of four people, three of whom have known Jess for three years, one of whom has known her for four, are currently standing in a circle around a picnic table at a four-day festival in Oregon trying to construct, from memory, a last name. Any last name.
+
+Her last name. The last name that appears on her driver’s license, her medical insurance card, her emergency contact form if she had ever filled one out, her Venmo which is just @jess with a cloud emoji, her group chat contact name which is Jess 🪐 because she once said she was a Saturn person and somehow the ring planet made it into the contact name permanently.
 
 The group chat itself is named jess + the dirtbags and has been since 2022, which means the group chat is named after her, which means Jess is the most prominent member of the group, which makes it additionally extraordinary that nobody knows her last name.
 
@@ -90,7 +92,9 @@ Oliver says: “It’s on her Venmo somewhere, right? No, wait — her Venmo is 
 
 He checked.
 
-He has been checking his phone every four to seven minutes since 11 p.m. when the meet-up spot by the big oak near family camp produced nothing. Since then he has called twice. Both went straight to voicemail. The voicemail says: “Hey! Sorry I missed you — I’ll call you back when I can! If it’s urgent leave a message! If it’s not, maybe texts better!” The exclamation points are doing a lot of load-bearing work in terms of making Jess sound like a person who is fine, who is having a good time somewhere, who will call back when she can.
+He has been checking his phone every four to seven minutes since 11 p.m. when the meet-up spot by the big oak near family camp produced nothing. Since then he has called twice. Both went straight to voicemail. The voicemail says: “Hey! Sorry I missed you — I’ll call you back when I can!
+
+If it’s urgent leave a message! If it’s not, maybe texts better!” The exclamation points are doing a lot of load-bearing work in terms of making Jess sound like a person who is fine, who is having a good time somewhere, who will call back when she can.
 
 Oliver is not convinced.
 
@@ -152,7 +156,9 @@ Jess is fine.
 
 The chapter is going to tell you this now, rather than at the end, because the chapter’s subject is not the question of what happened to Jess — the chapter’s subject is what happened to the group, and specifically what the group did not do in the car on the way up that it is now paying for at 1:47 a.m.
 
-Jess is, at this moment, asleep in a stranger’s tent at the back of family camp. Her phone died at 9:14 p.m. because she found a charger but it belonged to someone who needed it back, so she got maybe thirty percent and then it died again. She was tired in the way you get tired at 9 p.m. on day two of a four-day festival when the adrenaline of day one has metabolized and your body is doing the math on what it has cost and the math is not great. She walked back toward camp, found a tent with its flap open, saw a sleeping bag, sat down for just a minute, and was asleep within four minutes in the way that sleep takes over when the body decides it is done waiting for permission.
+Jess is, at this moment, asleep in a stranger’s tent at the back of family camp. Her phone died at 9:14 p.m. because she found a charger but it belonged to someone who needed it back, so she got maybe thirty percent and then it died again.
+
+She was tired in the way you get tired at 9 p.m. on day two of a four-day festival when the adrenaline of day one has metabolized and your body is doing the math on what it has cost and the math is not great. She walked back toward camp, found a tent with its flap open, saw a sleeping bag, sat down for just a minute, and was asleep within four minutes in the way that sleep takes over when the body decides it is done waiting for permission.
 
 The tent belongs to a seventy-one-year-old retired English teacher named Marlene.
 
@@ -210,7 +216,9 @@ The chapter’s discernment hook is not about a Wook.
 
 There is no Wook in this chapter’s cold open. Jess is fine. Marlene is lovely. The night ended with chamomile and a conversation about what it means to show up for something you love.
 
-The Wook in Chapter 21 is the cultural pressure that made the fifteen-minute meeting in the car feel like overkill. The Wook is the “we’ll find each other” lie that the scene has been telling itself for decades, the specific optimistic delusion that festival magic will handle logistics the way festival magic handles everything else. The Wook is chill, it’ll be fine, we always find each other — said by people who have always found each other, in the same way the guy at the batch said his source was solid, in the same way Jordan assumed the friend-of-a-friend was fine, in the same way Nadia took the bag because probably nothing.
+The Wook in Chapter 21 is the cultural pressure that made the fifteen-minute meeting in the car feel like overkill. The Wook is the “we’ll find each other” lie that the scene has been telling itself for decades, the specific optimistic delusion that festival magic will handle logistics the way festival magic handles everything else.
+
+The Wook is chill, it’ll be fine, we always find each other — said by people who have always found each other, in the same way the guy at the batch said his source was solid, in the same way Jordan assumed the friend-of-a-friend was fine, in the same way Nadia took the bag because probably nothing.
 
 The Wook in this chapter is the preparation that did not happen.
 
@@ -226,7 +234,11 @@ This chapter teaches the preparation that happens instead.
 
 What this chapter is actually about
 
-This chapter is not about a single Wook doing a single bad thing. It is about a collective vulnerability — the gap between the warmth of the scene and the operational infrastructure that would protect the scene’s people inside the warmth. The five Tracks are the five failure points that produced the four hours at 1:47 a.m.: the “we’ll find each other” plan that wasn’t, the real-name vacuum that left them searching for Jess Something, the dead phone that took the group’s only connection point offline, the four-hour threshold that nobody knew about, and the briefing they skipped in the car because they were excited and it would be fine. The chapter then gives you the briefing. It is fifteen minutes long. Sister Lou has been running it for eleven years without a missing-friend incident.
+This chapter is not about a single Wook doing a single bad thing. It is about a collective vulnerability — the gap between the warmth of the scene and the operational infrastructure that would protect the scene’s people inside the warmth.
+
+The five Tracks are the five failure points that produced the four hours at 1:47 a.m.: the “we’ll find each other” plan that wasn’t, the real-name vacuum that left them searching for Jess Something, the dead phone that took the group’s only connection point offline, the four-hour threshold that nobody knew about, and the briefing they skipped in the car because they were excited and it would be fine.
+
+The chapter then gives you the briefing. It is fifteen minutes long. Sister Lou has been running it for eleven years without a missing-friend incident.
 
 ### The Tapers’ Section
 
@@ -234,7 +246,9 @@ Coordination Failure · Search and Rescue Protocol · The Planning Fallacy
 
 Fast theory. Then the checklist that actually matters.
 
-Coordination failure is the term for situations where the collective outcome is worse than any individual’s intentions — where everyone loves Jess and nobody has her last name. It is produced not by neglect but by the assumption that prior successful coordination predicts future coordination, without accounting for the specific new conditions under which the future coordination will be attempted. In festival language: we always find each other is a true statement about past events. It is not a plan for future events. It is especially not a plan for a future event in which Jess’s phone is dead and the description of the last person who saw her is “tall, beard.”
+Coordination failure is the term for situations where the collective outcome is worse than any individual’s intentions — where everyone loves Jess and nobody has her last name. It is produced not by neglect but by the assumption that prior successful coordination predicts future coordination, without accounting for the specific new conditions under which the future coordination will be attempted.
+
+In festival language: we always find each other is a true statement about past events. It is not a plan for future events. It is especially not a plan for a future event in which Jess’s phone is dead and the description of the last person who saw her is “tall, beard.”
 
 Wilderness search and rescue protocols exist because losing track of people in large outdoor environments has a solved set of initial response steps that dramatically improve outcomes. The four-hour escalation protocol in this chapter’s Safety Appendix is derived from those protocols, adapted for festival-specific contexts where the difference between “Jess is asleep in a stranger’s tent” and “Jess is in the medical tent with a number she cannot give you” can hinge entirely on the information you have at 1:47 a.m.
 
@@ -270,13 +284,17 @@ Habitat: the tailgate, before doors. Cost: fifteen minutes. Cost of skipping it:
 
 The plan is: we’ll find each other.
 
-This plan has the remarkable feature of being unkillable by logic because it has worked before. At two previous festivals, the group has dispersed, phones have been inconsistently checked, the meet-up spot has been loosely interpreted, and everyone has found each other — sometimes hours later, sometimes with minor drama, always eventually. The “always eventually” is the plan’s evidence base and the plan’s fatal flaw simultaneously, because “always eventually” is a statement about the past that is being used to govern the future in conditions that may differ from the past in exactly one critical variable.
+This plan has the remarkable feature of being unkillable by logic because it has worked before. At two previous festivals, the group has dispersed, phones have been inconsistently checked, the meet-up spot has been loosely interpreted, and everyone has found each other — sometimes hours later, sometimes with minor drama, always eventually.
+
+The “always eventually” is the plan’s evidence base and the plan’s fatal flaw simultaneously, because “always eventually” is a statement about the past that is being used to govern the future in conditions that may differ from the past in exactly one critical variable.
 
 The critical variable is: what happens when Jess’s phone dies at 9:14 p.m. on day two of a four-day festival in a 65,000-person venue with limited cell service and a coordination plan that runs entirely on phone contact.
 
 We’ll find each other is a plan the way I’ll know it when I see it is a job description. It sounds like a plan. It has a confidence that passes for a plan. It produces the social conditions in which asking for a real plan feels like bringing a spreadsheet to a poetry reading.
 
-The scene has done a remarkable job of coding preparation as uncool. “We’ll find each other” sounds like trust and flow and festival magic. “Okay so our meet-up spot is the large oak tree by family camp every four hours and the code word is ‘where’s my charger’ and everyone say your government name out loud right now” sounds like your dad is in charge of the group chat. Your dad’s version produces a Jess who gets found at 9:31 p.m. instead of a Jess who Oliver cries about at 6:28 a.m.
+The scene has done a remarkable job of coding preparation as uncool. “We’ll find each other” sounds like trust and flow and festival magic.
+
+“Okay so our meet-up spot is the large oak tree by family camp every four hours and the code word is ‘where’s my charger’ and everyone say your government name out loud right now” sounds like your dad is in charge of the group chat. Your dad’s version produces a Jess who gets found at 9:31 p.m. instead of a Jess who Oliver cries about at 6:28 a.m.
 
 ### The Read
 
@@ -484,7 +502,9 @@ Step 5 — If the festival safety desk produces nothing and you have now crossed
 
 ### Vibe Check
 
-Most four-hour missing-friend situations resolve in exactly the way Jess’s did — the person is asleep, or phone-dead, or lost in the magic of a particular set, and they show up fine at the meet-up spot at the four-hour mark looking well-rested and confused about why everyone is emotional. This is the desired outcome. The escalation protocol exists for the situations that don’t resolve this way. Running the protocol when it turns out to be unnecessary costs you thirty minutes. Not running the protocol when it was necessary costs considerably more.
+Most four-hour missing-friend situations resolve in exactly the way Jess’s did — the person is asleep, or phone-dead, or lost in the magic of a particular set, and they show up fine at the meet-up spot at the four-hour mark looking well-rested and confused about why everyone is emotional.
+
+This is the desired outcome. The escalation protocol exists for the situations that don’t resolve this way. Running the protocol when it turns out to be unnecessary costs you thirty minutes. Not running the protocol when it was necessary costs considerably more.
 
 ### Mirror Set
 
@@ -612,7 +632,9 @@ Not a person. A decade of successful “we’ll find each other” iterations th
 
 Greatest Hits Compilation — Forty Thousand People And Not One Real Name
 
-The festival that provides no explicit missing-person protocol to its attendees, no safety infrastructure briefing at entry, no emergency contact collection at registration, and no intervention at the two-hour mark when a person who is in the medical tent cannot be identified because the group at the festival safety desk has a scene name and a cloud emoji Venmo. The Greatest Hits Compilation is not one festival. It is every festival that has decided that providing safety information would dampen the vibe, and that the vibe is worth more than the four-hour search. The Greatest Hits Compilation is also, occasionally, the festival where Jess is not fine. That festival exists. The protocol exists to make it less likely.
+The festival that provides no explicit missing-person protocol to its attendees, no safety infrastructure briefing at entry, no emergency contact collection at registration, and no intervention at the two-hour mark when a person who is in the medical tent cannot be identified because the group at the festival safety desk has a scene name and a cloud emoji Venmo.
+
+The Greatest Hits Compilation is not one festival. It is every festival that has decided that providing safety information would dampen the vibe, and that the vibe is worth more than the four-hour search. The Greatest Hits Compilation is also, occasionally, the festival where Jess is not fine. That festival exists. The protocol exists to make it less likely.
 
 ## Tales From the Gate — The Save
 
@@ -642,7 +664,9 @@ Real names. ICE contacts. Meet-up spot — the big eucalyptus by the south entra
 
 Wristband photos: “Everyone photograph your wristband and send it to the group chat right now. The pictures will look very boring. This is correct. The boring picture is a good picture.”
 
-This is the watermelon moment. Rosa, photographing her wristband and sending it to the group chat, looks at the photo of the plastic band with its number and barcode, and feels something that she will not fully name until later — the particular quality of having done a thing that turns out to be exactly the right thing in advance of needing it, like finding the receipt you were going to need, or backing up the files, or putting the first aid kit in the car before the trip. The feeling is small. It is structural. It is the feeling of preparation, which is different from the feeling of safety but which is the prerequisite for it.
+This is the watermelon moment. Rosa, photographing her wristband and sending it to the group chat, looks at the photo of the plastic band with its number and barcode, and feels something that she will not fully name until later — the particular quality of having done a thing that turns out to be exactly the right thing in advance of needing it, like finding the receipt you were going to need, or backing up the files, or putting the first aid kit in the car before the trip.
+
+The feeling is small. It is structural. It is the feeling of preparation, which is different from the feeling of safety but which is the prerequisite for it.
 
 They get to the festival.
 
@@ -776,8 +800,8 @@ Jess’s last name is Okonkwo and Marlene makes extraordinary chamomile. Chapter
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

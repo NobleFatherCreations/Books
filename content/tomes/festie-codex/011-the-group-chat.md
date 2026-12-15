@@ -18,7 +18,7 @@ Also known as: online grooming, festival group chats, pre-event grooming
 
 He Was Already Your Friend Before You Parked
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -86,7 +86,9 @@ Eleven minutes.
 
 Eleven minutes is how long it takes.
 
-The first reply is from a woman named Court who says welcome and that the Thursday line is fine if you come before two. The second is a guy posting a link to the official camping map with no other text, which is the Facebook-group equivalent of pointing. The third reply is four paragraphs long, and it is the one that matters, and the account it comes from has a profile picture of a man in his late thirties on a ridge at what is unmistakably golden hour, arms out, wearing a shearling vest in a climate that did not call for a shearling vest.
+The first reply is from a woman named Court who says welcome and that the Thursday line is fine if you come before two. The second is a guy posting a link to the official camping map with no other text, which is the Facebook-group equivalent of pointing.
+
+The third reply is four paragraphs long, and it is the one that matters, and the account it comes from has a profile picture of a man in his late thirties on a ridge at what is unmistakably golden hour, arms out, wearing a shearling vest in a climate that did not call for a shearling vest.
 
 His name on the account is Sundog.
 
@@ -106,7 +108,9 @@ Here is what Thea does not know, because there is no mechanism in a Facebook gro
 
 Sundog has answered four hundred and six questions in this group since 2019.
 
-He has answered them correctly. He has answered them kindly. He has never once posted a photo of himself at the festival with other people, though he has posted many photos of the festival itself — the stage in fog, the art in daylight, a dog in a bandana that belongs to someone else. He has never been reported. He has never had a conflict in the comments. Twice he has stepped in when someone was being rude to a first-timer and said something calm and de-escalating, and both times a moderator thanked him publicly.
+He has answered them correctly. He has answered them kindly. He has never once posted a photo of himself at the festival with other people, though he has posted many photos of the festival itself — the stage in fog, the art in daylight, a dog in a bandana that belongs to someone else.
+
+He has never been reported. He has never had a conflict in the comments. Twice he has stepped in when someone was being rude to a first-timer and said something calm and de-escalating, and both times a moderator thanked him publicly.
 
 He is, by every metric the group is capable of measuring, the single best member of this community.
 
@@ -154,7 +158,9 @@ May 20: the ride. Of course the ride. He is driving down from Olympia, he passes
 
 Two other people do not exist. There is no rig. There is a 2016 Tacoma with a shell.
 
-She says yes, and then — and this is the part worth watching closely, because this is the part that everyone who has never been in it does not believe — she says yes and then tells her friends about it with enthusiasm, because she is not being deceived into a car with a stranger. She is getting a ride with Sundog. Sundog, who has been in her phone since March. Sundog, who knows about Gus. Sundog, who sent the playlist and was right about the canopy and once talked her out of buying a bad sleeping pad.
+She says yes, and then — and this is the part worth watching closely, because this is the part that everyone who has never been in it does not believe — she says yes and then tells her friends about it with enthusiasm, because she is not being deceived into a car with a stranger.
+
+She is getting a ride with Sundog. Sundog, who has been in her phone since March. Sundog, who knows about Gus. Sundog, who sent the playlist and was right about the canopy and once talked her out of buying a bad sleeping pad.
 
 Her friend Bea, on the phone, asks the question that friends ask.
 
@@ -166,7 +172,9 @@ Hold that sentence up to the light.
 
 Everyone knows him.
 
-Four thousand one hundred people have seen his name. Zero of them have been in a room with him. He has a reputation that is one hundred percent constructed from public text and zero percent constructed from anybody’s actual experience of his conduct. There is no one to call. There is no camp he has been part of for six years. There is no woman who toured with him in 2021 who could tell you a thing. There is a posting history, and a posting history is not a reference, and the scene has not yet built the reflex that tells the difference.
+Four thousand one hundred people have seen his name. Zero of them have been in a room with him. He has a reputation that is one hundred percent constructed from public text and zero percent constructed from anybody’s actual experience of his conduct. There is no one to call.
+
+There is no camp he has been part of for six years. There is no woman who toured with him in 2021 who could tell you a thing. There is a posting history, and a posting history is not a reference, and the scene has not yet built the reflex that tells the difference.
 
 She gets in the truck on a Wednesday at 6:15 a.m.
 
@@ -210,7 +218,9 @@ There is no moment. There is an architecture, and it was finished in March.
 
 What this chapter is actually about
 
-This chapter is about the eleven weeks before the festival, which is where a growing share of festival predation now actually happens, and which no festival’s safety infrastructure covers because it does not occur on festival grounds, on festival dates, or under any festival’s authority. The gate is not the front door anymore. The group is. Five Tracks. The first one is about how visible helpfulness in a public thread manufactures a reputation out of nothing. The last one is about how the thing you posted in April becomes the thing he knows about you in June, and why that asymmetry feels like closeness.
+This chapter is about the eleven weeks before the festival, which is where a growing share of festival predation now actually happens, and which no festival’s safety infrastructure covers because it does not occur on festival grounds, on festival dates, or under any festival’s authority. The gate is not the front door anymore.
+
+The group is. Five Tracks. The first one is about how visible helpfulness in a public thread manufactures a reputation out of nothing. The last one is about how the thing you posted in April becomes the thing he knows about you in June, and why that asymmetry feels like closeness.
 
 ### The Tapers’ Section
 
@@ -222,7 +232,9 @@ Parasocial relationship formation was named by Horton and Wohl in 1956 to descri
 
 Mere exposure is Zajonc: familiarity alone increases liking, with no positive experience required, and the effect is strongest when the exposures are low-stakes and repeated. Four hundred and six helpful comments is four hundred and six exposures. The liking arrives on schedule. It arrives before any of the things that are supposed to earn it.
 
-The disclosure asymmetry is the one with no famous name attached, which is why it gets missed. Over eleven weeks Thea disclosed: her city, her job stress, her dog’s name and age, her car, her breakup, her sleep problems, her budget, and the fact that she was arriving alone. Over eleven weeks Sundog disclosed: opinions about canopies. Both parties experienced the conversation as mutual, because volume felt like reciprocity — he typed as much as she did. He simply never typed anything about himself. Ask, after any long correspondence, not how much did we talk but what do I actually know. The answer is frequently: a road name and a truck.
+The disclosure asymmetry is the one with no famous name attached, which is why it gets missed. Over eleven weeks Thea disclosed: her city, her job stress, her dog’s name and age, her car, her breakup, her sleep problems, her budget, and the fact that she was arriving alone. Over eleven weeks Sundog disclosed: opinions about canopies.
+
+Both parties experienced the conversation as mutual, because volume felt like reciprocity — he typed as much as she did. He simply never typed anything about himself. Ask, after any long correspondence, not how much did we talk but what do I actually know. The answer is frequently: a road name and a truck.
 
 That is enough. Now the thread.
 
@@ -314,7 +326,9 @@ Parents & Partners: If someone you love says “I’m going with a friend from t
 
 ### Runs in Every Direction
 
-The Helpful One is the guy with four hundred answered questions, the camp mom in the group who adopts every solo woman arriving and expects total loyalty by Saturday, the nonbinary mod who leverages nine years of moderation goodwill into access nobody feels able to refuse, the beloved femme organizer whose DMs land differently because she built the group, and the queer scene elder whose welcome is genuinely life-changing for some people and a leash for others. Public usefulness is not gendered and it is not a character reference. It is a resume for a job nobody checked.
+The Helpful One is the guy with four hundred answered questions, the camp mom in the group who adopts every solo woman arriving and expects total loyalty by Saturday, the nonbinary mod who leverages nine years of moderation goodwill into access nobody feels able to refuse, the beloved femme organizer whose DMs land differently because she built the group, and the queer scene elder whose welcome is genuinely life-changing for some people and a leash for others.
+
+Public usefulness is not gendered and it is not a character reference. It is a resume for a job nobody checked.
 
 ### Sober Tuesday
 
@@ -590,7 +604,9 @@ Sundog is not ambiguous. A man who runs a seven-year reputation-building operati
 
 But almost nobody reading this is Sundog, and the chapter has other mirrors, and these ones are close to home.
 
-Have you ever been the one who knew everything in the group — the person who answers the gate question, who has the map, who knows which vendor is still there — and noticed that it felt good? Not sexually, not predatorily. Just good. The specific pleasure of being the veteran, of being asked, of being the one who knows. That pleasure is real and it is not a crime and it is also the exact fuel the Helpful One runs on, and the only difference between you and him is what you have ever done with the standing it produced.
+Have you ever been the one who knew everything in the group — the person who answers the gate question, who has the map, who knows which vendor is still there — and noticed that it felt good? Not sexually, not predatorily. Just good.
+
+The specific pleasure of being the veteran, of being asked, of being the one who knows. That pleasure is real and it is not a crime and it is also the exact fuel the Helpful One runs on, and the only difference between you and him is what you have ever done with the standing it produced.
 
 Have you ever let a first-timer arrive with you as their only connection, and not introduced them to anyone else all weekend, and told yourself it was because you were busy?
 
@@ -606,15 +622,21 @@ The scene’s warmth is not the problem. The scene’s warmth is the point. But 
 
 Studio Debut — Nineteen, One Regional Under His Belt, Somehow A Mod
 
-Nineteen. In a Discord for a regional event he has been to exactly once. Discovers, without any plan at all, that answering other people’s questions accurately gets him invited to things — a carpool, a camp, a spot on someone’s couch the night before. He is not lying. The answers are good. He has simply noticed, in the casual empirical way that teenagers notice what works, that information is a currency and that he has some. He has not yet connected it to anything. He has not yet moved anyone to a second app. He has one habit forming that he would not describe as a habit: he screenshots things people say about themselves. Not for any reason. He just does.
+Nineteen. In a Discord for a regional event he has been to exactly once. Discovers, without any plan at all, that answering other people’s questions accurately gets him invited to things — a carpool, a camp, a spot on someone’s couch the night before. He is not lying. The answers are good.
+
+He has simply noticed, in the casual empirical way that teenagers notice what works, that information is a currency and that he has some. He has not yet connected it to anything. He has not yet moved anyone to a second app. He has one habit forming that he would not describe as a habit: he screenshots things people say about themselves. Not for any reason. He just does.
 
 Live Album — Four Hundred Answered Questions, Zero Reports
 
-Sundog. Kevin Aubry. Thirty-nine. Seven years, four hundred and six answered questions, zero reports, two public commendations from moderators. Eleven weeks is his standard runway and he runs three or four in parallel every season, which costs him roughly four hours a week of pleasant evening texting and is, by any honest accounting of effort-to-result, the most efficient thing he does. The Live Album genuinely enjoys the helping. That is not a cover story he tells himself — he likes being useful, he is good at it, and the liking is what makes it sustainable for seven years in a way that a cold operation would not be. The rot is not that the helpfulness is fake. The rot is what it is a runway for.
+Sundog. Kevin Aubry. Thirty-nine. Seven years, four hundred and six answered questions, zero reports, two public commendations from moderators. Eleven weeks is his standard runway and he runs three or four in parallel every season, which costs him roughly four hours a week of pleasant evening texting and is, by any honest accounting of effort-to-result, the most efficient thing he does.
+
+The Live Album genuinely enjoys the helping. That is not a cover story he tells himself — he likes being useful, he is good at it, and the liking is what makes it sustainable for seven years in a way that a cold operation would not be. The rot is not that the helpfulness is fake. The rot is what it is a runway for.
 
 Greatest Hits Compilation — Every Server With A Welcome Channel And No Admin
 
-The festival that links its official “find a camp, find a ride” group from its own homepage, sends every ticket buyer into it, and has no relationship with it whatsoever — no vetting, no staff presence, no reporting pathway, no mention of it in the safety materials, and no acknowledgment anywhere that the event’s single largest predatory surface is a Facebook group it drives forty thousand people toward and does not run. The volunteer moderators have tools designed to remove slurs from comment threads and no visibility into a single direct message. The greatest hits compilation is an entire industry that moved its front door onto a platform it does not control, told nobody, and kept printing the same six safety rules from 2004 on the back of the wristband.
+The festival that links its official “find a camp, find a ride” group from its own homepage, sends every ticket buyer into it, and has no relationship with it whatsoever — no vetting, no staff presence, no reporting pathway, no mention of it in the safety materials, and no acknowledgment anywhere that the event’s single largest predatory surface is a Facebook group it drives forty thousand people toward and does not run.
+
+The volunteer moderators have tools designed to remove slurs from comment threads and no visibility into a single direct message. The greatest hits compilation is an entire industry that moved its front door onto a platform it does not control, told nobody, and kept printing the same six safety rules from 2004 on the back of the wristband.
 
 ## Tales From the Thread — The Save
 
@@ -730,7 +752,9 @@ Zero slang. Just the true thing.
 
 The group chat is one of the best things that has happened to this culture.
 
-That is the honest starting point and it should not be buried at the bottom of a chapter about its failure mode. Before these groups existed, showing up alone meant showing up alone — no camp, no ride, no one to eat with, and a real chance of spending four days at the most communal event of your life feeling entirely outside it. The groups fixed that. People who would never have found each other now arrive with somewhere to be. Disabled attendees coordinate access in them. Sober people find each other in them. Whole camps that have run for a decade were assembled by strangers in an April thread.
+That is the honest starting point and it should not be buried at the bottom of a chapter about its failure mode. Before these groups existed, showing up alone meant showing up alone — no camp, no ride, no one to eat with, and a real chance of spending four days at the most communal event of your life feeling entirely outside it.
+
+The groups fixed that. People who would never have found each other now arrive with somewhere to be. Disabled attendees coordinate access in them. Sober people find each other in them. Whole camps that have run for a decade were assembled by strangers in an April thread.
 
 The thing that makes them work is the same thing that makes them dangerous, and there is no version of this where you get one without the other. They work because people are generous to strangers there. That is it. That is the whole mechanism. Generosity to strangers, at scale, with no vetting, because vetting would kill the thing that makes it valuable.
 
@@ -778,8 +802,8 @@ Chapter 7
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

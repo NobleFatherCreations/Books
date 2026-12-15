@@ -5,7 +5,7 @@ chapter: 1
 title: "Ahmadiyya"
 slug: "ahmadiyya"
 source_html: "library/faith/ahmadiyya.html"
-word_count: 14797
+word_count: 15265
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The strongest objection, answered","What healthy looks like here","History"]
 media_cue: null
 ---
@@ -172,7 +172,9 @@ Before you read
 
 A dated timeline and a few moments where the direction changed. Dates matter because they show that most rules had a beginning. A rule that began in a particular year, for a particular reason, is a rule that can be examined, and sometimes retired.
 
-Founded in British India when Mirza Ghulam Ahmad (1835–1908) took the pledge of allegiance (bayʿa) from followers in 1889, claiming to be the Promised Messiah and Mahdi (the divinely guided figure many Muslims expect in the last days). After his death a caliphate (Khilafat) was established. In 1914 it split into the majority Qadian community and the smaller Lahore Ahmadiyya Movement, which rejects the caliphate 20. After Partition, headquarters moved to Rabwah (now Chenab Nagar), Pakistan. After 1984 criminal laws made practice there near-impossible, the Khalifa moved to London; on 15 April 2019 headquarters moved to Islamabad, Tilford, Surrey 10.
+Founded in British India when Mirza Ghulam Ahmad (1835–1908) took the pledge of allegiance (bayʿa) from followers in 1889, claiming to be the Promised Messiah and Mahdi (the divinely guided figure many Muslims expect in the last days). After his death a caliphate (Khilafat) was established.
+
+In 1914 it split into the majority Qadian community and the smaller Lahore Ahmadiyya Movement, which rejects the caliphate 20. After Partition, headquarters moved to Rabwah (now Chenab Nagar), Pakistan. After 1984 criminal laws made practice there near-impossible, the Khalifa moved to London; on 15 April 2019 headquarters moved to Islamabad, Tilford, Surrey 10.
 
 ### Timeline
 
@@ -207,6 +209,8 @@ Date | Event | Reading
 2019 | The headquarters moves to Islamabad, Tilford, Surrey (15 April) 10 | —
 
 May 2025 | In Pakistan, Dr Sheik Mahmood is shot dead in Sargodha (16 May), and Tahir Mahmood dies after being assaulted by a mob at a Karachi court hearing following his arrest for offering Friday prayers (12 May) 34 | The killing did not end in 2010. GOVERNMENT REPORT
+
+A dash (—) in a table means there is nothing to record in that column.
 
 ### Moments in the room
 
@@ -438,6 +442,10 @@ Before you read
 
 A fixed checklist of thirty influence and control patterns from research on coercive control and social psychology, applied here to institutions rather than to individual people. Every entry carries an evidence grade. The grade matters more than the name of the technique: Codified or Documented means there is a paper trail; Contested means the claim is disputed.
 
+"Coercive control" is Evan Stark's term (Coercive Control, 2007).
+
+Every grade on these pages is my own judgment as of December 2026, made from the sources listed on the page. A grade is not a court finding or a researcher's verdict, and a source for each grade is still being added. These grades haven't been reviewed yet, and the institutions haven't been asked to reply.
+
 Thirty named techniques from domestic-abuse and social-psychology research, applied to institutions, in the eight stages of the cycle. Each carries an evidence grade for this tradition.
 
 How the 30 techniques are established here
@@ -458,6 +466,8 @@ What it asks of you: Were you welcomed, or recruited into a structure?
 
 #### 1 · Love Bombing
 
+Where the name comes from: Term traced to 1970s Unification Church recruiting; described by Margaret Singer, Cults in Our Midst (1995).
+
 Overwhelming affection on arrival to create emotional dependency before terms are revealed.
 
 How it shows here
@@ -471,6 +481,8 @@ The counter. Warmth is not the issue; whether it survives the first unpaid chand
 Evidence grade. Cultural The welcome is ordinary community practice; no written rule ties it to later contributions.
 
 #### 2 · Weaponized Generosity
+
+Where the name comes from: Name used in this record. Related research: reciprocity, Robert Cialdini, Influence (1984).
 
 Giving help that installs unspoken obligation.
 
@@ -494,6 +506,8 @@ What it asks of you: The reward is scheduled after the only point you could chec
 
 #### 3 · Future Faking
 
+Where the name comes from: A popular term from writing on narcissistic abuse; no single documented originator.
+
 Promising a future that keeps you invested but never has to arrive.
 
 How it shows here
@@ -507,6 +521,8 @@ The counter. The reward is unverifiable, and the contribution is monthly.
 Evidence grade. Taught Leaders promise these rewards in sermons and teaching; the promise itself is not a written contract.
 
 #### 4 · Hoovering
+
+Where the name comes from: A popular term from abuse-recovery writing, after the Hoover vacuum; no single documented originator.
 
 Pulling someone back after they've started to leave, through guilt, love, or fear.
 
@@ -530,6 +546,8 @@ What it asks of you: Who decided what enough looks like?
 
 #### 5 · Devaluation
 
+Where the name comes from: Idealization and devaluation: Otto Kernberg (1975).
+
 Reducing your sense of worth so you become dependent on the institution for identity.
 
 How it shows here
@@ -544,6 +562,8 @@ Evidence grade. Taught Leaders name weak sacrifice as spiritual failure in teach
 
 #### 6 · Gaslighting
 
+Where the name comes from: Named after Patrick Hamilton's play Gas Light (1938).
+
 Making you doubt your own experience so you trust the institution's interpretation instead.
 
 How it shows here
@@ -557,6 +577,8 @@ The counter. Treating every question as a symptom means no question is ever answ
 Evidence grade. Cultural Recasting doubt as weak faith or enemy influence is reported by members; no document sets it out.
 
 #### 7 · Double Bind
+
+Where the name comes from: Gregory Bateson, Don Jackson, Jay Haley and John Weakland (1956).
 
 A trap where both options lead to compliance. No exit serves you.
 
@@ -579,6 +601,8 @@ Question the system and be told you are weakening a persecuted community in fron
 What it asks of you: Your question is recast as disloyalty to people being killed.
 
 #### 8 · Intermittent Reinforcement
+
+Where the name comes from: Charles Ferster and B. F. Skinner, Schedules of Reinforcement (1957).
 
 Unpredictable reward that creates addictive emotional dependency.
 
@@ -622,6 +646,8 @@ Evidence grade. Codified The community's own finance guide states both rules on 
 
 #### 11 · Projection
 
+Where the name comes from: From Sigmund Freud's psychoanalytic theory.
+
 Accusing the outside world of the exact thing the institution practices.
 
 How it shows here
@@ -635,6 +661,8 @@ The counter. Motive does not answer the question asked.
 Evidence grade. Cultural How critics are described is a pattern in community talk, with no rule behind it.
 
 #### 12 · DARVO
+
+Where the name comes from: Term coined by Jennifer J. Freyd (1997).
 
 Deny the wrongdoing. Attack the person who raised it. Reverse victim and offender.
 
@@ -672,6 +700,8 @@ What it asks of you: Where would you take a doubt that isn't inside the system?
 
 #### 14 · Isolation
 
+Where the name comes from: Albert Biderman's Chart of Coercion (1957); the Duluth Power and Control Wheel (1984).
+
 Shrinking your world until the only voices you hear are inside the system.
 
 How it shows here
@@ -685,6 +715,8 @@ The counter. A world with no exit route is a wall.
 Evidence grade. Cultural The restriction on women marrying outside the community is taught 11; the rest is community life.
 
 #### 15 · Triangulation
+
+Where the name comes from: Murray Bowen, family systems theory (1966).
 
 Inserting intermediaries between you and the thing you came for, so the institution is always in the middle.
 
@@ -708,6 +740,8 @@ What it asks of you: Notice how precise the obligation is, and ask where the led
 
 #### 16 · Flying Monkeys
 
+Where the name comes from: A popular term from abuse-recovery writing, after the winged monkeys in L. Frank Baum's The Wonderful Wizard of Oz (1900).
+
 The community enforces the institution's norms without being asked — mobilized by culture, not memos.
 
 How it shows here
@@ -721,6 +755,8 @@ The counter. The institution never has to say a word.
 Evidence grade. Cultural Relatives carrying the pressure is reported by former members; no document instructs it.
 
 #### 17 · Smear Campaign
+
+Where the name comes from: Name used in this record. Related research: attacks on reputation in Heinz Leymann's mobbing research (1990).
 
 Rewriting your character after departure to protect the institution from the implications of your leaving.
 
@@ -736,6 +772,8 @@ Evidence grade. Taught The community's own writing frames critics as conspiracie
 
 #### 18 · Silent Treatment / Stonewalling
 
+Where the name comes from: Stonewalling is one of John Gottman's "Four Horsemen" (Why Marriages Succeed or Fail, 1994).
+
 Refusing to engage with legitimate questions in order to maintain control.
 
 How it shows here
@@ -749,6 +787,8 @@ The counter. That is the complaint.
 Evidence grade. Cultural Routing complaints back into the hierarchy is how the structure works in practice; no outside channel is published.
 
 #### 19 · Manufactured Consent
+
+Where the name comes from: Edward Herman and Noam Chomsky, Manufacturing Consent (1988), after Walter Lippmann, Public Opinion (1922).
 
 Creating the appearance of choice when the conditions of choice were shaped before you could evaluate them.
 
@@ -764,6 +804,8 @@ Evidence grade. Codified The pledge before birth and the reaffirmation at fiftee
 
 #### 20 · Trauma Bonding
 
+Where the name comes from: Traumatic bonding: Donald Dutton and Susan Painter (1981).
+
 The wound and the bandage come from the same hand.
 
 How it shows here
@@ -777,6 +819,8 @@ The counter. The bond is with each other, and the institution collects it.
 Evidence grade. Cultural The bond of shared grief is a pattern described by members, not a policy.
 
 #### 21 · Learned Helplessness
+
+Where the name comes from: Martin Seligman and Steven Maier (1967).
 
 Teaching you that your own judgment is unreliable until you stop trusting it entirely.
 
@@ -820,6 +864,8 @@ Evidence grade. Cultural Supervision of adults by office-bearers is reported pra
 
 #### 24 · Identity Erosion
 
+Where the name comes from: Name used in this record. Related research: perspecticide, Evan Stark (2007) and Lisa A. Fontes, Invisible Chains (2015).
+
 Gradually replacing your identity with a role the institution provides, until you can't separate who you are from where you belong.
 
 How it shows here
@@ -834,6 +880,8 @@ Evidence grade. Taught Leaders teach membership and sacrifice as identity; it is
 
 #### 25 · Spiritual Bypassing
 
+Where the name comes from: Term coined by the psychologist John Welwood (1984).
+
 Using spiritual language to avoid engaging with real pain, real questions, and real accountability.
 
 How it shows here
@@ -847,6 +895,8 @@ The counter. Patience asked only of the complainant is containment.
 Evidence grade. Cultural Answering grievances with calls for prayer is reported practice.
 
 #### 26 · Financial Control
+
+Where the name comes from: Economic abuse: the Duluth Power and Control Wheel (1984); Adrienne Adams and colleagues, Scale of Economic Abuse (2008).
 
 Extracting money through spiritual obligation while offering no transparency about where it goes.
 
@@ -920,6 +970,8 @@ Evidence grade. Cultural Replacement of volunteers is ordinary practice; nothing
 
 #### 30 · Plausible Deniability
 
+Where the name comes from: US covert-action doctrine, National Security Council directive NSC 10/2 (1948).
+
 The institution is never responsible, because the authority is attributed to God — who isn't available for cross-examination.
 
 How it shows here
@@ -946,7 +998,7 @@ How the techniques connect into cycles. A single practice can look harmless on i
 
 The seven loops below show how the practices connect, so that each step makes the next one easier and the last step feeds the first. The loops are analysis built from findings recorded elsewhere on this page PATTERN OBSERVED; each step names the section or technique where its fact is recorded. The techniques are set out in the table in section 12.
 
-#### 1 · Money
+### 1 · Money
 
 Chanda funds the missionaries and media who teach that chanda is the measure of faith.
 
@@ -970,7 +1022,7 @@ Where it could be broken, and by whom. It weakens wherever the money becomes vis
 
 An example from this page. In section 2, Nusrat sees a chanda figure estimated above what she now earns, drafts an email to correct it, deletes it, and decides to pay the higher figure.
 
-#### 2 · Fear
+### 2 · Fear
 
 Fear of losing God's favor and the Khalifa's prayers is relieved by renewed sacrifice, and children meet the same expectations from age seven.
 
@@ -994,7 +1046,7 @@ Where it could be broken, and by whom. It weakens where a member can name the le
 
 An example from this page. In section 2, Nusrat does not correct her chanda figure "because correcting it feels like asking for less", and that evening she watches the Friday sermon on obedience.
 
-#### 3 · Children
+### 3 · Children
 
 Waqf-e-Nau and auxiliary membership from age seven produce the next cohort of office-bearers.
 
@@ -1018,7 +1070,7 @@ Where it could be broken, and by whom. It weakens where a Waqf-e-Nau child who d
 
 An example from this page. Section 17 lists Waqf-e-Nau children among those who carry the most weight: a vocation assigned before birth, compounded by "parental standing tied to their choices".
 
-#### 4 · Aid
+### 4 · Aid
 
 Humanitarian work (Humanity First) earns genuine public standing, which can make the internal rules harder to question.
 
@@ -1042,7 +1094,7 @@ Where it could be broken, and by whom. It weakens where the standing and the rul
 
 An example from this page. Section 14 sets "Love for all, hatred for none" beside the boycott of former members that they report, and grades the gap as a pattern observed.
 
-#### 5 · Labor
+### 5 · Labor
 
 Volunteer duty is organized and recorded from age seven, and property and funds are administered centrally; this page records no figure for the property built.
 
@@ -1066,7 +1118,7 @@ Where it could be broken, and by whom. It weakens where volunteer duty can be de
 
 An example from this page. In section 2, Nusrat volunteered in March for the Jalsa registration desk and "has already been reminded twice".
 
-#### 6 · Scandal
+### 6 · Scandal
 
 No adjudicated internal scandal was found. A report of a 2022 Charity Commission inquiry after abuse allegations appears only on a former-member blog. It is not relied on here, because the Commission's own record of it has not been found. The steps below are built from the complaint routes this page records; none of them is a documented case.
 
@@ -1090,7 +1142,7 @@ Where it could be broken, and by whom. The UK safeguarding policy already refers
 
 An example from this page. Section 19 closes its list of cases with "Internal machinery: No case was found in the public record."
 
-#### 7 · Persecution
+### 7 · Persecution
 
 Real persecution converts internal criticism into betrayal. This is the loop that protects the other six.
 
@@ -1185,6 +1237,8 @@ Marriage | Yes 11 | Women may not marry out | "Marriage within the faith protect
 Housing (Rabwah) | Not found | No independent source was found for housing loss on leaving. | —
 
 Legal jeopardy | Yes — imposed by Pakistan, not the community 3 14 | Ordinance XX, the passport declaration and a separate electoral list impose it | (external: "Ahmadis are free to be non-Muslims.")
+
+A dash (—) in a table means there is nothing to record in that column.
 
 ### How the cost is denied
 
@@ -1344,6 +1398,8 @@ A published safeguarding policy refers criminal concerns to police and statutory
 
 No evidence of internal reform to the marriage or discipline rules was found. | — | — | —
 
+A dash (—) in a table means there is nothing to record in that column.
+
 ### What would change this page
 
 Published, audited worldwide accounts, and a written procedure for appeal against expulsion, would revise this page's findings on disclosure and exit.
@@ -1438,11 +1494,11 @@ Question 1 of 6
 
 You give a sixteenth of your income. In your country, can you read the audited accounts that show where it went? If not, why is that available in the UK but not to you?
 
-#### Why this is asked
+### Why this is asked
 
 A community that publishes UK accounts because the law requires it can publish elsewhere too. The question asks why a member in another country has less visibility than a member in Britain.
 
-#### Example already on this page
+### Example already on this page
 
 The money section records the Chanda Aam rate (one-sixteenth of income after tax) and the UK registered charities on the public register. It notes that "worldwide accounts are not published."
 
@@ -1450,11 +1506,11 @@ Question 2 of 6
 
 What is the written procedure by which a Khalifa could be removed? If there is none, who corrects the office when it is wrong?
 
-#### Why this is asked
+### Why this is asked
 
 Every office needs a way to be corrected. The question asks whether that route exists in writing, and if not, who corrects the Khalifa when he is wrong.
 
-#### Example already on this page
+### Example already on this page
 
 The scorecard marks Removal as N. The history section notes that the office was contested from its first transfer in 1914, when the Lahore group left rather than accept it.
 
@@ -1462,11 +1518,11 @@ Question 3 of 6
 
 Why may an Ahmadi man marry outside the faith with permission while an Ahmadi woman may not?
 
-#### Why this is asked
+### Why this is asked
 
 A rule that applies to women but not to men, on the same question, cannot be explained by the question itself. The question asks for the reason for the asymmetry.
 
-#### Example already on this page
+### Example already on this page
 
 The genealogy section concludes: "The asymmetry (men may, with permission; women may not) is not a survival rule. It is a control rule."
 
@@ -1474,11 +1530,11 @@ Question 4 of 6
 
 When someone is expelled, who decided, on what evidence, and could they reply?
 
-#### Why this is asked
+### Why this is asked
 
 Expulsion without a written appeal is a verdict without a hearing. The question asks for the process.
 
-#### Example already on this page
+### Example already on this page
 
 The precedent section records the page's own benchmark: "a written procedure for appeal against expulsion" would revise this page's findings on exit.
 
@@ -1486,11 +1542,11 @@ Question 5 of 6
 
 Your community has suffered some of the worst religious persecution of the modern era, and has answered it with dignity. Does that persecution make it wrong to ask the questions above?
 
-#### Why this is asked
+### Why this is asked
 
 The community's suffering is real and documented. The question asks whether that suffering puts its internal governance beyond fair questions. The page's answer is that it does not.
 
-#### Example already on this page
+### Example already on this page
 
 The history section records the 1953 riots, Ordinance XX in 1984 and the 2010 Lahore attacks that killed 94. The page also records the scorecard gaps.
 
@@ -1498,11 +1554,11 @@ Question 6 of 6
 
 If a child pledged to Waqf-e-Nau chooses another life at eighteen, what happens to them and their family's standing?
 
-#### Why this is asked
+### Why this is asked
 
 A vocation assigned before birth becomes a real choice only at adulthood. The question asks what that choice costs the child and the family.
 
-#### Example already on this page
+### Example already on this page
 
 The history section records that Waqf-e-Nau was launched on 3 April 1987, and that "children are pledged to lifelong service before birth." The who-gets-hurt table lists these children, with "parental standing tied to their choices."
 
@@ -1604,7 +1660,7 @@ Organizations that can help, each checked directly against its own site, with th
 
 Checked 2026-09-27.
 
-#### Faith to Faithless
+### Faith to Faithless
 
 People leaving high-control religion
 
@@ -1612,7 +1668,7 @@ UK
 
 0800 448 0748 (freephone; Monday 10:00–13:00, Wednesday 10:00–13:00, Thursday 16:00–19:00 UK time) 26
 
-#### Ex-Muslims of North America
+### Ex-Muslims of North America
 
 Local affiliate support groups (listed on its site)
 
@@ -1620,7 +1676,7 @@ US, Canada
 
 Online 27
 
-#### Muslim Women's Network Helpline
+### Muslim Women's Network Helpline
 
 Women facing abuse or family-law problems
 
@@ -1628,7 +1684,7 @@ UK
 
 0800 999 5786 (freephone; Mon–Fri 10am–4pm) 30
 
-#### Karma Nirvana
+### Karma Nirvana
 
 Honour-based abuse, forced marriage
 
@@ -1636,7 +1692,7 @@ UK
 
 0800 5999 247 (Mon–Fri 9am–5pm) 28
 
-#### Humanists at Risk
+### Humanists at Risk
 
 People prosecuted for blasphemy or apostasy
 

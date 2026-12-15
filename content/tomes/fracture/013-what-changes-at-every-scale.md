@@ -5,7 +5,7 @@ chapter: 13
 title: "What Changes at Every Scale: The Action Map"
 slug: "what-changes-at-every-scale"
 source_html: "library/fracture/what-changes-at-every-scale.html"
-word_count: 9450
+word_count: 9451
 key_concepts: ["In plain words","Cold Open","A Framework for Deciding Where to Act","The Individual Scale — What Changes Inside You and Your Household","The Relational Scale — What Changes in Your Existing Relationships","The Community Scale — What Changes in Your Neighborhood, Town, and City","The Municipal Tradition You Have Not Been Told About","The Civilizational Scale — What Changes at the National and Global Level"]
 media_cue: null
 ---
@@ -18,13 +18,13 @@ Also known as: how to fight inequality, economic justice actions, systemic chang
 
 The action map, at every scale.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
 Episode 12 is the action map: concrete steps at the level of a person, a household, a community and a country.
 
-Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial or tax advice. Full notice.
+Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial, tax, medical or therapeutic advice. Full notice.
 
 On this page (14)
 
@@ -84,7 +84,9 @@ And I am going to be honest with you about what works, what doesn’t, and what 
 
 Here is the organizing principle of this episode, which I want you to hold across everything that follows.
 
-The architecture is strong at certain scales and weak at others. It is enormously powerful at the scale of federal policy, global finance, and concentrated corporate ownership. It is considerably weaker at the scale of the household, the neighborhood, and the municipality. The architecture has deliberately convinced you that the only meaningful politics is the politics of the national election. That is the scale at which it is strongest. That is the scale at which your action produces the least return on effort. The scales at which your action produces the most return on effort are the scales the architecture has worked hardest to make feel trivial or apolitical—which is exactly why they are the scales that matter most.
+The architecture is strong at certain scales and weak at others. It is enormously powerful at the scale of federal policy, global finance, and concentrated corporate ownership. It is considerably weaker at the scale of the household, the neighborhood, and the municipality. The architecture has deliberately convinced you that the only meaningful politics is the politics of the national election.
+
+That is the scale at which it is strongest. That is the scale at which your action produces the least return on effort. The scales at which your action produces the most return on effort are the scales the architecture has worked hardest to make feel trivial or apolitical—which is exactly why they are the scales that matter most.
 
 Let’s begin.
 
@@ -100,7 +102,9 @@ Four factors shape that placement. I want you to hold them in mind as we walk th
 
 First—your capacity. What is the actual state of your life, your body, your finances, your obligations? A parent of young children who is struggling to pay rent does not have the same bandwidth as a semi-retired professional with adult children and paid-off housing. The pretense that everyone has the same capacity is itself an extraction—it shames the depleted for not doing more when their depletion is itself the result of the architecture. Your first responsibility is to understand, honestly, what you have to give without breaking yourself.
 
-Second—your leverage. Where, given your specific position, can your action produce outsized effect? A nurse has leverage inside the healthcare system that a lawyer does not. A lawyer has leverage inside the legal system that a nurse does not. A teacher has leverage inside the education system. A tenant has leverage inside the rental market. A small business owner has leverage that an employee does not. A parent has leverage inside the school district that a non-parent does not. Your leverage is not the same as anyone else’s. The question is where you specifically can act.
+Second—your leverage. Where, given your specific position, can your action produce outsized effect? A nurse has leverage inside the healthcare system that a lawyer does not. A lawyer has leverage inside the legal system that a nurse does not. A teacher has leverage inside the education system.
+
+A tenant has leverage inside the rental market. A small business owner has leverage that an employee does not. A parent has leverage inside the school district that a non-parent does not. Your leverage is not the same as anyone else’s. The question is where you specifically can act.
 
 Third—your sustainability. What work can you do that you can keep doing? Movements are built over decades, not weeks. The activist who burns out in two years has contributed less than the steady organizer who contributes for 40. The action that sustains you is better than the action that depletes you, even if the sustainable action looks less heroic. The architecture, as we saw in Episode Eight, is designed to exhaust you. Choosing work you can sustain is itself a form of resistance.
 
@@ -108,7 +112,9 @@ Fourth—your solidarity. Who are you working with? Individual action has limits
 
 These four factors—capacity, leverage, sustainability, solidarity—are the coordinates by which you should read the rest of this episode. As I walk through each scale, you will notice that some actions fit your coordinates and some do not. That is correct. I am not prescribing. I am mapping. Where you act is your decision. What I am responsible for is making sure you have an accurate map of the terrain.
 
-And one more thing. In Episode Ten, I walked you through the differential—the specific communities on whom the extraction lands hardest. That differential shapes action as well. A Black single mother in Mississippi has different capacity, different leverage, different sustainability requirements, and different solidarity infrastructure than a white retired engineer in suburban Minnesota. Both matter. Both have meaningful contributions to make. But the contributions are not identical, and the architecture’s insistence that everyone should be performing the same kind of activism is itself a way of obscuring that the most effective organizing is usually led by the people closest to the harm. As we walk the scales, I will name where this matters most.
+And one more thing. In Episode Ten, I walked you through the differential—the specific communities on whom the extraction lands hardest. That differential shapes action as well. A Black single mother in Mississippi has different capacity, different leverage, different sustainability requirements, and different solidarity infrastructure than a white retired engineer in suburban Minnesota. Both matter.
+
+Both have meaningful contributions to make. But the contributions are not identical, and the architecture’s insistence that everyone should be performing the same kind of activism is itself a way of obscuring that the most effective organizing is usually led by the people closest to the harm. As we walk the scales, I will name where this matters most.
 
 ## The Individual Scale — What Changes Inside You and Your Household
 
@@ -136,7 +142,9 @@ The third is financial defection.
 
 Here is one of the most underutilized leverage points at the individual scale—and one the architecture has worked hard to make feel boring, complicated, or impossible.
 
-Where is your money held? The average American household’s liquid savings and retirement accounts sit inside institutions that are substantially owned by the Tier One entities we mapped in Episode Two. Your checking account is at JPMorgan Chase, Bank of America, or Wells Fargo. Your retirement account is invested, through your employer’s plan, in index funds run by Vanguard, BlackRock, or State Street. Your credit card is issued by the same banks. Your mortgage, if you have one, was likely originated by one of them and sold into the same asset pools.
+Where is your money held? The average American household’s liquid savings and retirement accounts sit inside institutions that are substantially owned by the Tier One entities we mapped in Episode Two. Your checking account is at JPMorgan Chase, Bank of America, or Wells Fargo.
+
+Your retirement account is invested, through your employer’s plan, in index funds run by Vanguard, BlackRock, or State Street. Your credit card is issued by the same banks. Your mortgage, if you have one, was likely originated by one of them and sold into the same asset pools.
 
 You can move. Credit unions—member-owned financial cooperatives—now serve over 140 million Americans. Community development financial institutions serve historically excluded communities with intentional economic development mandates. Local community banks, while not immune to all concerns, typically behave very differently from the largest consolidated institutions. For retirement accounts, some employers now offer alternative fund options; where they do not, employee advocacy has begun to shift plan menus at major employers.
 
@@ -170,7 +178,9 @@ Four practices are worth naming.
 
 The first is truthful conversation with the people already in your life.
 
-Many of the relationships you have carry inside them an unspoken contract. The contract is that you will not introduce material that disrupts the existing frame. You will not tell your mother you do not think the career she chose for you is what you want. You will not tell your sibling you are questioning the religious or political tradition they are still inside. You will not tell your spouse you are no longer okay with the division of labor you have been carrying. You will not tell your best friend you think the way they are raising their children is hurting them.
+Many of the relationships you have carry inside them an unspoken contract. The contract is that you will not introduce material that disrupts the existing frame. You will not tell your mother you do not think the career she chose for you is what you want.
+
+You will not tell your sibling you are questioning the religious or political tradition they are still inside. You will not tell your spouse you are no longer okay with the division of labor you have been carrying. You will not tell your best friend you think the way they are raising their children is hurting them.
 
 The unspoken contract keeps the relationship frictionless at the cost of keeping the relationship surface-level.
 
@@ -220,11 +230,15 @@ This is the scale where, across the United States and globally, the most interes
 
 The first is municipal ownership and public options.
 
-A growing number of American municipalities have begun operating their own infrastructure in sectors that had been captured by private extraction. Municipal broadband, for instance. Over 600 municipalities in the United States now operate their own broadband networks. Chattanooga, Tennessee; Longmont, Colorado; Lafayette, Louisiana; Wilson, North Carolina; and hundreds of smaller communities have built fiber networks providing faster, cheaper, and more equitable internet service than the private providers they replaced. The savings to local households are substantial. The reduction in monopolistic extraction is significant. And these are not radical projects—they are municipal services, voted on and funded like any other local utility.
+A growing number of American municipalities have begun operating their own infrastructure in sectors that had been captured by private extraction. Municipal broadband, for instance. Over 600 municipalities in the United States now operate their own broadband networks.
+
+Chattanooga, Tennessee; Longmont, Colorado; Lafayette, Louisiana; Wilson, North Carolina; and hundreds of smaller communities have built fiber networks providing faster, cheaper, and more equitable internet service than the private providers they replaced. The savings to local households are substantial. The reduction in monopolistic extraction is significant. And these are not radical projects—they are municipal services, voted on and funded like any other local utility.
 
 Municipal electric utilities—a long-standing American tradition—continue to serve approximately 49 million Americans and consistently deliver lower costs than investor-owned utilities. The cities and towns operating them include major metropolitan areas such as Los Angeles, Seattle, and San Antonio. The model works. It has worked for over a century in many of these places.
 
-Public banking is now emerging. The Bank of North Dakota—a state-owned bank established in 1919—has operated continuously for over a century, providing lending capacity to local banks, supporting local businesses and farmers, and consistently returning revenue to the state rather than to distant shareholders. A growing movement to establish public banks in other states has produced active legislation and pilot programs in California, New York, New Jersey, Massachusetts, Washington, New Mexico, and elsewhere. The 2019 California Public Banking Act authorized municipal public banking in California and several California cities are in various stages of establishing public banks. Public banking is one of the most direct structural responses to the concentration we mapped in Episode Two.
+Public banking is now emerging. The Bank of North Dakota—a state-owned bank established in 1919—has operated continuously for over a century, providing lending capacity to local banks, supporting local businesses and farmers, and consistently returning revenue to the state rather than to distant shareholders.
+
+A growing movement to establish public banks in other states has produced active legislation and pilot programs in California, New York, New Jersey, Massachusetts, Washington, New Mexico, and elsewhere. The 2019 California Public Banking Act authorized municipal public banking in California and several California cities are in various stages of establishing public banks. Public banking is one of the most direct structural responses to the concentration we mapped in Episode Two.
 
 The second is the cooperative and solidarity economy.
 
@@ -234,7 +248,9 @@ Worker cooperatives—businesses owned and democratically governed by the worker
 
 The model matters because it directly restructures the relationship between labor and capital. In a worker cooperative, the workers are the owners. The surplus value they produce does not flow to absent shareholders. It is retained by the worker-owners or reinvested in the enterprise. The compensation ratio between the highest- and lowest-paid members is typically measured in single digits rather than in hundreds.
 
-The international models are larger. The Mondragón Corporation, the Basque Country cooperative federation founded in 1956, now employs over 80,000 worker-owners across multiple industries—manufacturing, retail, finance, education, and research. It is one of the largest cooperative federations in the world, and it has sustained itself, through multiple economic cycles, across seven decades. The Emilia-Romagna region of northern Italy has one of the highest densities of cooperatives globally, with cooperatives producing a substantial share of regional GDP. Quebec’s cooperative sector. The Indian coffee cooperatives and dairy cooperatives. The global cooperative movement, taken as a whole, represents hundreds of millions of members and trillions of dollars in economic activity.
+The international models are larger. The Mondragón Corporation, the Basque Country cooperative federation founded in 1956, now employs over 80,000 worker-owners across multiple industries—manufacturing, retail, finance, education, and research. It is one of the largest cooperative federations in the world, and it has sustained itself, through multiple economic cycles, across seven decades.
+
+The Emilia-Romagna region of northern Italy has one of the highest densities of cooperatives globally, with cooperatives producing a substantial share of regional GDP. Quebec’s cooperative sector. The Indian coffee cooperatives and dairy cooperatives. The global cooperative movement, taken as a whole, represents hundreds of millions of members and trillions of dollars in economic activity.
 
 At the community scale, the work is to identify, support, and in some cases initiate cooperative enterprises. Local cooperative development funds exist in many cities. State-level cooperative development legislation exists in some states. Federal tax treatment of cooperatives is generally favorable. The legal infrastructure is available. What is most often missing is local organizing capacity—which is exactly the thing the community scale is positioned to build.
 
@@ -242,7 +258,9 @@ The third is the community land trust and housing decommodification.
 
 Housing has become one of the central sites of extraction in the American economy. Private equity ownership of rental housing, institutional investor purchasing of single-family homes, the financialization of the housing market through real estate investment trusts—all of this has produced a housing crisis that operates, as we saw in Episode Four, as a massive debt loop funneling household wealth upward.
 
-The community land trust is one of the most developed structural responses. A community land trust is a nonprofit organization that owns land permanently and leases it, at nominal cost, to residents who own the homes built on that land. Because the land is permanently removed from speculative markets, the homes remain permanently affordable. Resale prices are capped at formulas tied to local income rather than to speculative market values. The benefits of home ownership—stability, equity-building, generational wealth—remain available to residents, while the extraction produced by speculative price inflation is removed.
+The community land trust is one of the most developed structural responses. A community land trust is a nonprofit organization that owns land permanently and leases it, at nominal cost, to residents who own the homes built on that land.
+
+Because the land is permanently removed from speculative markets, the homes remain permanently affordable. Resale prices are capped at formulas tied to local income rather than to speculative market values. The benefits of home ownership—stability, equity-building, generational wealth—remain available to residents, while the extraction produced by speculative price inflation is removed.
 
 There are over 300 community land trusts in the United States. The Dudley Street Neighborhood Initiative in Boston, the Sawmill Community Land Trust in Albuquerque, the Champlain Housing Trust in Vermont, and hundreds of others have demonstrated the model’s viability. Community land trusts are not a complete solution to the housing crisis. But they are one of the cleanest structural alternatives to the extractive housing model currently operating.
 
@@ -298,9 +316,13 @@ Six domains of civilizational-scale work are most consequential right now.
 
 The first is antitrust and corporate governance reform.
 
-We saw in Episode Eleven that the Progressive Era produced substantial antitrust enforcement and the dissolution of the great trusts of the Gilded Age. The equivalent work in our time would involve the systematic use of existing antitrust law—the Sherman Act, the Clayton Act, the Hart-Scott-Rodino Act—to break up the concentrations we mapped in Episodes Two and Three. It would involve restructuring corporate governance to require worker representation on boards, as Germany has done. It would involve restricting or eliminating dual-class share structures that give founder-oligarchs disproportionate voting power. It would involve structural separation of the largest technology platforms from the services and products sold on them. It would involve the breakup of the Big Three asset managers or the imposition of fiduciary rules that limit their voting power across competing companies in the same industry.
+We saw in Episode Eleven that the Progressive Era produced substantial antitrust enforcement and the dissolution of the great trusts of the Gilded Age. The equivalent work in our time would involve the systematic use of existing antitrust law—the Sherman Act, the Clayton Act, the Hart-Scott-Rodino Act—to break up the concentrations we mapped in Episodes Two and Three. It would involve restructuring corporate governance to require worker representation on boards, as Germany has done.
 
-This work has moved unevenly at the federal level. The Federal Trade Commission under Chair Lina Khan, from 2021 through early 2025, pursued an antitrust agenda that represented the most aggressive enforcement in decades. The Department of Justice antitrust division brought cases against Google, Meta, Amazon, Apple, and others. Under the current administration, the trajectory has shifted—some cases have been narrowed or withdrawn, leadership has changed, and enforcement priorities have moved away from the structural-reform framing. Some elements continue in modified form. The battle over antitrust will continue, and it matters enormously. Where federal enforcement slows, state attorneys general, private litigation, and international regulators—particularly in the European Union—continue to be active.
+It would involve restricting or eliminating dual-class share structures that give founder-oligarchs disproportionate voting power. It would involve structural separation of the largest technology platforms from the services and products sold on them. It would involve the breakup of the Big Three asset managers or the imposition of fiduciary rules that limit their voting power across competing companies in the same industry.
+
+This work has moved unevenly at the federal level. The Federal Trade Commission under Chair Lina Khan, from 2021 through early 2025, pursued an antitrust agenda that represented the most aggressive enforcement in decades. The Department of Justice antitrust division brought cases against Google, Meta, Amazon, Apple, and others.
+
+Under the current administration, the trajectory has shifted—some cases have been narrowed or withdrawn, leadership has changed, and enforcement priorities have moved away from the structural-reform framing. Some elements continue in modified form. The battle over antitrust will continue, and it matters enormously. Where federal enforcement slows, state attorneys general, private litigation, and international regulators—particularly in the European Union—continue to be active.
 
 The second is tax restructuring.
 
@@ -326,7 +348,9 @@ Social housing at the scale of Vienna, Singapore, or Helsinki, rather than the m
 
 The fifth is the climate and ecological transition.
 
-We have not dwelled extensively on climate in the preceding episodes—it has threaded through Episode Three’s sector analysis, Episode Four’s loops, and Episode Ten’s differential. The reason is not that climate is unimportant. It is, by most measures, the most consequential long-term issue facing the species. The reason is that the structural analysis of the preceding episodes applies directly to the climate situation. The fossil fuel industry is captured by the same Tier One we mapped. The political infrastructure preventing adequate response is the same political infrastructure we examined in Episode Four. The media failure to cover climate in proportion to its importance reflects the same media structure we examined in Episode Five.
+We have not dwelled extensively on climate in the preceding episodes—it has threaded through Episode Three’s sector analysis, Episode Four’s loops, and Episode Ten’s differential. The reason is not that climate is unimportant. It is, by most measures, the most consequential long-term issue facing the species. The reason is that the structural analysis of the preceding episodes applies directly to the climate situation.
+
+The fossil fuel industry is captured by the same Tier One we mapped. The political infrastructure preventing adequate response is the same political infrastructure we examined in Episode Four. The media failure to cover climate in proportion to its importance reflects the same media structure we examined in Episode Five.
 
 Civilizational-scale climate response requires: rapid transition of the energy system away from fossil fuels; restructuring of industrial agriculture; restructuring of transportation; massive public investment in climate adaptation; international coordination on financing for vulnerable countries; the retiring of specific assets—coal plants, oil fields, pipelines—whose continued operation the market would otherwise sustain for decades; and serious consideration of whether the growth-based economic model is compatible with ecological stability on a finite planet.
 
@@ -392,9 +416,13 @@ And across the 12 months, continue the individual-scale and relational-scale wor
 
 I want to return briefly to Episode Ten’s differential, because the action map has to fold in what we said there.
 
-If you are a member of one of the communities the extraction lands on hardest, the action at every scale is already shaped by what you are contending with. Your individual-scale work includes the specific somatic recovery required for the specific accumulated weight. Your relational-scale work often already includes mutual aid infrastructure that has sustained your community across generations. Your community-scale work is where much of the most important current organizing is happening—the Indigenous water protectors, the Black liberation movements, the immigrant rights organizations, the disability justice collectives, the trans and queer mutual aid networks. You know this better than I can describe it from outside. The action map at every scale, for you, is substantially a practice of extending, sustaining, and defending the lineages you are already inside of.
+If you are a member of one of the communities the extraction lands on hardest, the action at every scale is already shaped by what you are contending with. Your individual-scale work includes the specific somatic recovery required for the specific accumulated weight. Your relational-scale work often already includes mutual aid infrastructure that has sustained your community across generations.
 
-If you are not a member of one of those communities, your action at every scale has a specific additional dimension—the work of extending solidarity sideways rather than identifying upward. The individual-scale work includes listening to voices you have not listened to. The relational-scale work includes the difficult conversations inside your own community about why the architecture’s manufactured conflicts are false. The community-scale work includes showing up for organizing led by communities not your own, in supportive roles rather than leadership ones. The civilizational-scale work includes directing your contributions, your votes, and your political energy toward the policy changes whose primary beneficiaries would be the communities carrying the most extraction.
+Your community-scale work is where much of the most important current organizing is happening—the Indigenous water protectors, the Black liberation movements, the immigrant rights organizations, the disability justice collectives, the trans and queer mutual aid networks. You know this better than I can describe it from outside. The action map at every scale, for you, is substantially a practice of extending, sustaining, and defending the lineages you are already inside of.
+
+If you are not a member of one of those communities, your action at every scale has a specific additional dimension—the work of extending solidarity sideways rather than identifying upward. The individual-scale work includes listening to voices you have not listened to. The relational-scale work includes the difficult conversations inside your own community about why the architecture’s manufactured conflicts are false.
+
+The community-scale work includes showing up for organizing led by communities not your own, in supportive roles rather than leadership ones. The civilizational-scale work includes directing your contributions, your votes, and your political energy toward the policy changes whose primary beneficiaries would be the communities carrying the most extraction.
 
 The solidarity that is needed is cross-racial, cross-class, cross-regional, cross-generational. The architecture has spent enormous resources preventing that solidarity from forming. The solidarity, when it forms, is what the architecture cannot survive.
 
@@ -482,39 +510,41 @@ The architecture is not eternal. The architecture is current.
 
 And current things can be changed.
 
+Two other books of mine go with this one: The Fractal, for the same pattern at every scale, and The Loop, for the apps and feeds built to keep you inside it.
+
 ## Sources for this chapter
 
-- National Credit Union Administration, most recent annual report. Referenced for U.S. credit union membership exceeding 140 million.
+- National Credit Union Administration, most recent annual report. Referenced for U.S. credit union membership exceeding 140 million. https://ncua.gov/news/publication-search/annual-report/2025-annual-report
 
-- Bank of North Dakota annual reports. Referenced as the only state-owned public bank operating continuously since 1919.
+- Bank of North Dakota annual reports. Referenced as the only state-owned public bank operating continuously since 1919. https://bnd.nd.gov/bank-of-north-dakota-releases-2025-annual-report/
 
 - California Public Banking Act of 2019 (Assembly Bill 857). Referenced for enabling California municipal public banks.
 
-- Institute for Local Self-Reliance, Community Broadband Networks Initiative, most recent data. Referenced for the figure of over 600 municipalities operating their own broadband networks.
+- Institute for Local Self-Reliance, Community Broadband Networks Initiative, most recent data. Referenced for the figure of over 600 municipalities operating their own broadband networks. https://communitynets.org/
 
-- American Public Power Association, Public Power Statistical Report, most recent. Referenced for the approximately 49 million Americans served by municipal electric utilities.
+- American Public Power Association, Public Power Statistical Report, most recent. Referenced for the approximately 49 million Americans served by municipal electric utilities. https://www.publicpower.org/resource/public-power-statistical-report
 
-- U.S. Federation of Worker Cooperatives, State of the Sector Report, most recent. Referenced for the approximately 1,000 worker cooperatives operating in the United States.
+- U.S. Federation of Worker Cooperatives, State of the Sector Report, most recent. Referenced for the approximately 1,000 worker cooperatives operating in the United States. https://www.usworker.coop/blog/the-2025-state-of-the-sector-report-is-here/
 
-- Mondragón Corporation, most recent annual report. Referenced for over 80,000 worker-owners across the federation.
+- Mondragón Corporation, most recent annual report. Referenced for over 80,000 worker-owners across the federation. https://www.mondragon-corporation.com/en/anual-report/business-areas/
 
 - Grounded Solutions Network, Community Land Trust Survey, most recent. Referenced for over 300 community land trusts in the United States.
 
-- City of Vienna, Municipal Housing Authority (Wiener Wohnen). Referenced for Vienna’s social housing system serving over 60 percent of residents.
+- City of Vienna, Municipal Housing Authority (Wiener Wohnen). Referenced for Vienna’s social housing system serving over 60 percent of residents. https://www.wienerwohnen.at/
 
-- Participatory Budgeting Project, U.S. implementation data, most recent.
+- Participatory Budgeting Project, U.S. implementation data, most recent. https://www.participatorybudgeting.org/
 
-- FairVote, Ranked Choice Voting statistics, most recent.
+- FairVote, Ranked Choice Voting statistics, most recent. https://fairvote.org/resources/data-on-rcv/
 
-- Northwestern University Local News Initiative (2024). The State of Local News.
+- Northwestern University Local News Initiative (2024). The State of Local News. https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2024/report/
 
 - Stone, L. B. (2013). The Milwaukee Socialists: A Brief History. And historical studies of American municipal socialism.
 
-- Sherman Antitrust Act of 1890; Clayton Antitrust Act of 1914; Hart-Scott-Rodino Antitrust Improvements Act of 1976.
+- Sherman Antitrust Act of 1890; Clayton Antitrust Act of 1914; Hart-Scott-Rodino Antitrust Improvements Act of 1976. https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/antitrust-laws
 
 - Federal Trade Commission enforcement actions, 2021–2026.
 
-- OECD/G20 Inclusive Framework on Base Erosion and Profit Shifting, Two-Pillar Solution (2021), and subsequent implementation status.
+- OECD/G20 Inclusive Framework on Base Erosion and Profit Shifting, Two-Pillar Solution (2021), and subsequent implementation status. https://www.oecd.org/tax/beps/statement-on-a-two-pillar-solution-to-address-the-tax-challenges-arising-from-the-digitalisation-of-the-economy-october-2021.htm
 
 - Move to Amend and American Promise, state and municipal resolution counts, most recent.
 
@@ -522,16 +552,8 @@ And current things can be changed.
 
 - International Energy Agency (IEA) and Intergovernmental Panel on Climate Change (IPCC), most recent reports.
 
-- U.N. Human Development Report, most recent edition.
+- U.N. Human Development Report, most recent edition. https://hdr.undp.org/content/human-development-report-2023-24
 
 - Carryover references from prior episodes — particularly Episode 2 (Big Three ownership concentration and dynasty roster); Episode 3 (thirty-sector pipeline analysis); Episode 4 (Citizens United v. FEC; household debt data; loneliness advisory); Episode 7 (enforcer roles); Episode 9 (middle tiers analysis); Episode 10 (differential analysis); Episode 11 (Progressive Era, New Deal, civil rights legislation, Mondragón, Porto Alegre, Cooperation Jackson, labor revival); Bebchuk & Hirst (2019); Price & Edwards (2020); Mayer (2016).
 
 All 195 sources for the series
-
-## Keep reading in the library
-
-- The Fractal The where and the how: one manipulation pattern at every scale
-
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
-
-- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

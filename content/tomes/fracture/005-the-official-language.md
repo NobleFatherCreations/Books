@@ -5,7 +5,7 @@ chapter: 5
 title: "The Official Language: What They Say Versus What They Do"
 slug: "the-official-language"
 source_html: "library/fracture/the-official-language.html"
-word_count: 6670
+word_count: 6750
 key_concepts: ["In plain words","Cold Open","Case One — BlackRock and “Long-term Value”","Case Two — ExxonMobil and “We Knew”","Case Three — Purdue Pharma and “Less Than 1%”","Case Four — Meta and “Bringing the World Closer Together”","Case Five — Wells Fargo and “Ethics”","Case Six — Johnson & Johnson and “Family Values”"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Episode 5
 
 Also known as: corporate doublespeak, political spin, euphemism, public relations language
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
 Episode 5 compares what institutions say with what they do, translating common corporate and political language into its practical effect.
 
-Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial or tax advice. Full notice.
+Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial, tax, medical or therapeutic advice. Full notice.
 
 On this page (15)
 
@@ -82,7 +82,9 @@ Today, I am going to read that language back to you. Slowly. In its own words. A
 
 When I am done, you will have acquired a specific cognitive skill. You will be able, for the rest of your life, to listen to an institution describe itself and hear—underneath the description—the gap between the language and the reality. You will never hear a corporate sustainability report the same way again. You will never hear a billionaire’s philanthropic announcement the same way again. You will never hear a political speech about economic opportunity the same way again.
 
-This skill is the rhetorical armor you need before we go into Episodes Seven, Eight, and Nine—the most personal episodes in the series. Because when you begin to describe what you are learning to the people in your life, you will be met with the language. You will be told the companies are working on it. You will be told the Kochs give to cancer research. You will be told Gates is curing malaria. You will be told Musk is saving the planet. You will be told Bezos is funding journalism. You will be told BlackRock is committed to sustainability. You will be told Meta is protecting teens. You will be told the food industry is reformulating.
+This skill is the rhetorical armor you need before we go into Episodes Seven, Eight, and Nine—the most personal episodes in the series. Because when you begin to describe what you are learning to the people in your life, you will be met with the language. You will be told the companies are working on it.
+
+You will be told the Kochs give to cancer research. You will be told Gates is curing malaria. You will be told Musk is saving the planet. You will be told Bezos is funding journalism. You will be told BlackRock is committed to sustainability. You will be told Meta is protecting teens. You will be told the food industry is reformulating.
 
 All of those statements are true. In a narrow sense.
 
@@ -234,9 +236,9 @@ Documents released through litigation beginning in 2015 revealed that the compan
 
 The company continued marketing the talc products without disclosing the asbestos testing results. Women who used the products, including some who used them for decades from adolescence through motherhood, developed ovarian cancer and mesothelioma.
 
-By 2023, over 38,000 lawsuits had been filed against Johnson and Johnson related to talc-caused cancer. The company attempted, in 2021 and 2023, to isolate the talc liability in a subsidiary through a legal maneuver known as the “Texas two-step”—a corporate restructuring designed to place liability in a newly created shell company that would then file for bankruptcy, cutting off the claimants’ ability to recover from the parent company.
+By 2023, over 38,000 lawsuits had been filed against Johnson and Johnson related to talc-caused cancer. The company attempted, in 2021, 2023 and 2024, to isolate the talc liability in a subsidiary through a legal maneuver known as the “Texas two-step”—a corporate restructuring designed to place liability in a newly created shell company that would then file for bankruptcy, cutting off the claimants’ ability to recover from the parent company.
 
-The bankruptcy courts rejected the maneuver twice. Ongoing litigation continues as of 2026. The company has continued to publicly deny that its talc products caused cancer while offering settlement structures that would pay claimants a fraction of what juries have awarded in individual cases.
+The courts rejected the maneuver all three times, the last in March 2025. In July 2026 the company proposed a $5.5 billion settlement of about 76,000 remaining ovarian cancer claims, final only if 95 percent of claimants accept it. The company has continued to publicly deny that its talc products caused cancer while offering settlement structures that would pay claimants a fraction of what juries have awarded in individual cases.
 
 The credo in the lobby remains.
 
@@ -362,7 +364,9 @@ If the pattern is this consistent, if the gap is this documented, if the behavio
 
 There are three structural reasons.
 
-The first is that most people do not do the assembly. The individual cases are reported—often well reported—but in separate outlets, across separate time periods, with separate framings. A reader who follows the Wall Street Journal’sreporting on Purdue Pharma and the Los Angeles Times’s reporting on ExxonMobil and Frances Haugen’s disclosures at Facebook and the Boston Globe’s reporting on Steward Health Care has, theoretically, the raw material for seeing the pattern—but the assembly takes time, energy, and the specific intent to assemble. Most people, correctly, are too busy surviving to do the work.
+The first is that most people do not do the assembly. The individual cases are reported—often well reported—but in separate outlets, across separate time periods, with separate framings.
+
+A reader who follows the Wall Street Journal’sreporting on Purdue Pharma and the Los Angeles Times’s reporting on ExxonMobil and Frances Haugen’s disclosures at Facebook and the Boston Globe’s reporting on Steward Health Care has, theoretically, the raw material for seeing the pattern—but the assembly takes time, energy, and the specific intent to assemble. Most people, correctly, are too busy surviving to do the work.
 
 The second is that the institutions doing the assembly—serious investigative journalism outlets, academic researchers, documentary filmmakers, sustained public interest law organizations—are themselves under sustained financial pressure. Investigative journalism is expensive. Academic research is increasingly precarious. The platforms that would historically have sustained this work have been captured or defunded. The assembly requires resources that are, by structural design, being drained.
 
@@ -418,51 +422,51 @@ I will see you in Episode Six.
 
 ## Sources for this chapter
 
-- Fink, L. A Fundamental Reshaping of Finance. BlackRock CEO Letter, January 2020. And BlackRock CEO Letters, 2021–2025, all publicly archived at BlackRock.com.
+- Fink, L. A Fundamental Reshaping of Finance. BlackRock CEO Letter, January 2020. And BlackRock CEO Letters, 2021–2025, all publicly archived at BlackRock.com. https://www.blackrock.com/corporate/investor-relations/2020-larry-fink-ceo-letter
 
-- Majority Action. Climate in the Boardroom 2023: How Asset Manager Voting Shaped Corporate Climate Action.Annual report. Referenced for BlackRock’s 2023 climate proxy voting record.
+- Majority Action. Climate in the Boardroom 2023: How Asset Manager Voting Shaped Corporate Climate Action.Annual report. Referenced for BlackRock’s 2023 climate proxy voting record. https://www.majorityaction.us/reports#CITB-2023
 
 - Climate Action 100+. Membership records and public disclosures, 2017–2024. Referenced for BlackRock’s February 2024 withdrawal.
 
-- Supran, G., and Oreskes, N. (2017). Assessing ExxonMobil’s climate change communications (1977–2014).Environmental Research Letters, 12(8). And Supran, G., Rahmstorf, S., and Oreskes, N. (2023). Assessing ExxonMobil’s global warming projections. Science, 379(6628). Referenced for the documented gap between Exxon’s internal science and public communications.
+- Supran, G., and Oreskes, N. (2017). Assessing ExxonMobil’s climate change communications (1977–2014).Environmental Research Letters, 12(8). And Supran, G., Rahmstorf, S., and Oreskes, N. (2023). Assessing ExxonMobil’s global warming projections. Science, 379(6628). Referenced for the documented gap between Exxon’s internal science and public communications. https://doi.org/10.1088/1748-9326/aa815f
 
-- Inside Climate News investigative series “Exxon: The Road Not Taken” (2015–2016). Referenced for the release of Exxon’s internal climate research documents.
+- Inside Climate News investigative series “Exxon: The Road Not Taken” (2015–2016). Referenced for the release of Exxon’s internal climate research documents. https://insideclimatenews.org/content/exxon-the-road-not-taken
 
-- Keefe, P. R. (2021). Empire of Pain: The Secret History of the Sackler Dynasty. Doubleday. And Meier, B. (2003/2018). Pain Killer. Referenced for the documented history of Purdue Pharma’s OxyContin marketing.
+- Keefe, P. R. (2021). Empire of Pain: The Secret History of the Sackler Dynasty. Doubleday. And Meier, B. (2003/2018). Pain Killer. Referenced for the documented history of Purdue Pharma’s OxyContin marketing. https://www.penguinrandomhouse.com/books/612861/empire-of-pain-by-patrick-radden-keefe/9780385545686/
 
-- Massachusetts Attorney General’s office complaint against Purdue Pharma and members of the Sackler family, 2018–2019. Referenced for the release of Purdue internal documents.
+- Massachusetts Attorney General’s office complaint against Purdue Pharma and members of the Sackler family, 2018–2019. Referenced for the release of Purdue internal documents. https://www.mass.gov/doc/january-31-2019-first-amended-complaint-file-ref-nbr-43/download
 
-- Porter, J., and Jick, H. (1980). Addiction Rare in Patients Treated with Narcotics. New England Journal of Medicine, 302(2). Referenced for the single-paragraph letter misrepresented in Purdue marketing.
+- Porter, J., and Jick, H. (1980). Addiction Rare in Patients Treated with Narcotics. New England Journal of Medicine, 302(2). Referenced for the single-paragraph letter misrepresented in Purdue marketing. https://doi.org/10.1056/NEJM198001103020221
 
-- Harrington v. Purdue Pharma, 603 U.S. ___ (2024). Supreme Court ruling on non-debtor releases.
+- Harrington v. Purdue Pharma, 603 U.S. ___ (2024). Supreme Court ruling on non-debtor releases. https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf
 
-- Haugen, F. (2021). SEC disclosures and testimony before U.S. Senate Commerce Committee, October 5, 2021.
+- Haugen, F. (2021). SEC disclosures and testimony before U.S. Senate Commerce Committee, October 5, 2021. https://www.govinfo.gov/content/pkg/CHRG-117shrg54110/pdf/CHRG-117shrg54110.pdf
 
 - Wall Street Journal, “The Facebook Files” investigative series (2021). Referenced for direct quotations from internal Facebook research disclosed by Haugen.
 
-- Consumer Financial Protection Bureau Consent Order against Wells Fargo, September 8, 2016. And subsequent federal and state enforcement actions through 2020.
+- Consumer Financial Protection Bureau Consent Order against Wells Fargo, September 8, 2016. And subsequent federal and state enforcement actions through 2020. https://www.consumerfinance.gov/enforcement/actions/wells-fargo-bank-2016/
 
-- Johnson & Johnson internal talc documentation and litigation record. Referenced through Reutersinvestigative series (Lisa Girion, December 2018) and subsequent court filings. Current litigation status as of 2026.
+- Johnson & Johnson internal talc documentation and litigation record. Referenced through Reuters investigative series (Lisa Girion, December 2018) and subsequent court filings. Current litigation status as of 2026: Reuters (Dietrich Knauth), on the U.S. Bankruptcy Court in Houston rejecting the third bankruptcy, March 31, 2025; and Johnson & Johnson, “Johnson & Johnson Announces a Proposed Resolution of Ovarian Talc Litigation,” July 27, 2026. https://www.reuters.com/investigates/special-report/johnsonandjohnson-cancer/
 
 - State Attorneys General settlements with McKinsey & Company regarding opioid advisory work, 2021–2024. Total settlement figures exceeding $640 million across 49 states.
 
-- Bogdanich, W., and Forsythe, M. (2022). When McKinsey Comes to Town: The Hidden Influence of the World’s Most Powerful Consulting Firm. Doubleday. Referenced for documentation of McKinsey’s advisory relationships.
+- Bogdanich, W., and Forsythe, M. (2022). When McKinsey Comes to Town: The Hidden Influence of the World’s Most Powerful Consulting Firm. Doubleday. Referenced for documentation of McKinsey’s advisory relationships. https://www.penguinrandomhouse.com/books/634029/when-mckinsey-comes-to-town-by-walt-bogdanich-and-michael-forsythe/9780593081877/
 
-- Strategic Organizing Center (2024). The Injury Machine: How Amazon’s Production System Hurts Workers.Annual report using OSHA 300A data. Continuing reference from earlier episodes.
+- Strategic Organizing Center (2024). The Injury Machine: How Amazon’s Production System Hurts Workers.Annual report using OSHA 300A data. Continuing reference from earlier episodes. https://thesoc.org/resources/the-injury-machine-how-amazons-production-system-hurts-workers/
 
 - U.S. Occupational Safety and Health Administration, enforcement records against Amazon facilities, 2020–2025.
 
 - JPMorgan Chase consent order and penalty history, 2012–2024. Including the London Whale CFTC action, the precious metals manipulation settlement, and the Epstein victim settlements.
 
-- Brown and Williamson Tobacco Company internal memorandum (1969). Smoking and Health Proposal.Referenced for the “doubt is our product” quotation. Available through the University of California Truth Tobacco Industry Documents Library.
+- Brown and Williamson Tobacco Company internal memorandum (1969). Smoking and Health Proposal.Referenced for the “doubt is our product” quotation. Available through the University of California Truth Tobacco Industry Documents Library. https://www.industrydocuments.ucsf.edu/docs/xhvf0040
 
-- University of California San Francisco, Truth Tobacco Industry Documents Library. Referenced for access to tobacco industry internal documents released through litigation.
+- University of California San Francisco, Truth Tobacco Industry Documents Library. Referenced for access to tobacco industry internal documents released through litigation. https://www.industrydocuments.ucsf.edu/tobacco/
 
-- Michaels, D. (2008). Doubt is Their Product: How Industry’s Assault on Science Threatens Your Health. Oxford University Press. Referenced for the systematic analysis of corporate doubt-manufacturing strategies.
+- Michaels, D. (2008). Doubt is Their Product: How Industry’s Assault on Science Threatens Your Health. Oxford University Press. Referenced for the systematic analysis of corporate doubt-manufacturing strategies. https://global.oup.com/academic/product/doubt-is-their-product-9780195300673
 
 - The Economist, “The ESG investing industry is dangerous.” Leader, July 23, 2022. And related ongoing coverage of ESG fund fossil fuel holdings.
 
-- Berg, F., Koelbel, J. F., and Rigobon, R. (2022). Aggregate Confusion: The Divergence of ESG Ratings. Review of Finance, 26(6). Referenced for the poor correlation between ESG ratings and actual environmental performance.
+- Berg, F., Koelbel, J. F., and Rigobon, R. (2022). Aggregate Confusion: The Divergence of ESG Ratings. Review of Finance, 26(6). Referenced for the poor correlation between ESG ratings and actual environmental performance. https://doi.org/10.1093/rof/rfac033
 
 - Ioannou, I., and Serafeim, G. Ongoing research at Harvard Business School on ESG disclosure and performance correlation.
 
@@ -474,6 +478,6 @@ All 195 sources for the series
 
 - The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Loop The machine that learns you: algorithms, ad auctions and dark patterns

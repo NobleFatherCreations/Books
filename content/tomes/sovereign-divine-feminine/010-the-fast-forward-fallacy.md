@@ -5,7 +5,7 @@ chapter: 10
 title: "The Fast-Forward Fallacy"
 slug: "the-fast-forward-fallacy"
 source_html: "library/feminine/the-fast-forward-fallacy.html"
-word_count: 958
+word_count: 1007
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: love bombing, future faking, moving too fast in a relationship
 
 This chapter teaches you to recognize early capture tactics that bypass discernment and install attachment before character is known.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -69,6 +69,8 @@ On this page (19)
 ## The Mission
 
 This chapter teaches you to recognize early capture tactics that bypass discernment and install attachment before character is known.
+
+Where the names come from: Love bombing was described by the psychologist Margaret Singer in her studies of cult recruitment (Cults in Our Midst, 1995). “Future faking” is an informal name from survivor communities; Gavin de Becker described its cousin, the unsolicited promise, in The Gift of Fear (1997).
 
 ### Mirror Scene
 
@@ -290,7 +292,7 @@ You are hard to rush — and that is your protection.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

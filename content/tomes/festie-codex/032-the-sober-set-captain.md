@@ -18,7 +18,7 @@ Also known as: festival buddy system, sober buddy, festival safety plan
 
 Your Anchor Crew Protocol
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -66,7 +66,9 @@ Sister Lou Mantilla is doing none of these things.
 
 Sister Lou is standing at the camp’s designated briefing spot — the gap between the two main shade structures, which has been, for eleven consecutive years at this specific festival, the location of the Sober Set Captain’s pre-doors crew meeting — with a clipboard, a printed sheet, and the particular energy of someone who has been here before and who knows, with the accuracy of eleven years of repetition, exactly how the next seventeen minutes will go.
 
-She is fifty-eight. She has been in recovery for twenty-three years, which is long enough that her sobriety is not a recent achievement but a long-running infrastructure project — maintained, yes, with attention, but no longer fragile in the way new sobriety is fragile. She is the founding crew of the Wharf Rats at three regional circuits and has, over eleven years, run this specific pre-doors briefing at this specific festival without once missing it, which is a record she is simultaneously proud of and entirely unremarkable about in the way that people who do important things consistently are unremarkable about the consistency.
+She is fifty-eight. She has been in recovery for twenty-three years, which is long enough that her sobriety is not a recent achievement but a long-running infrastructure project — maintained, yes, with attention, but no longer fragile in the way new sobriety is fragile.
+
+She is the founding crew of the Wharf Rats at three regional circuits and has, over eleven years, run this specific pre-doors briefing at this specific festival without once missing it, which is a record she is simultaneously proud of and entirely unremarkable about in the way that people who do important things consistently are unremarkable about the consistency.
 
 She has the kind of authority that comes from not needing to assert it.
 
@@ -74,7 +76,9 @@ People know she is going to run the briefing.
 
 People know what the briefing costs to miss.
 
-What it costs to miss is: you will not receive a wristband from Sister Lou’s camp next year. This is not posted anywhere. It is not in writing. It is simply known, the way the Bunk Police booth location is known and the way the porta-situation in the south quadrant is known — as ambient community information, distributed through the specific social network of people who have been coming to this festival for multiple years and who understand that the briefing is not optional, not because anyone makes it mandatory, but because Sister Lou has been running it for eleven years and the people in her camp have watched what happens to the people who did not run it.
+What it costs to miss is: you will not receive a wristband from Sister Lou’s camp next year. This is not posted anywhere. It is not in writing.
+
+It is simply known, the way the Bunk Police booth location is known and the way the porta-situation in the south quadrant is known — as ambient community information, distributed through the specific social network of people who have been coming to this festival for multiple years and who understand that the briefing is not optional, not because anyone makes it mandatory, but because Sister Lou has been running it for eleven years and the people in her camp have watched what happens to the people who did not run it.
 
 Nobody flakes.
 
@@ -84,7 +88,9 @@ She knows this because she looked at her watch at the first arrival and at the l
 
 There are sixteen of them.
 
-Three she has worked with for the full eleven years. Eight she has worked with for three or more. Two are in their second year. Three are new this event — referred by existing crew, vetted through a single one-on-one conversation with Sister Lou that takes approximately twenty-five minutes and covers, in order: the person’s connection to the scene, their previous festival safety or anchor experience, their current sobriety or substance plan for the event, their emergency contact information, and a brief description of the worst situation they have ever seen at a festival and what they did about it.
+Three she has worked with for the full eleven years. Eight she has worked with for three or more. Two are in their second year.
+
+Three are new this event — referred by existing crew, vetted through a single one-on-one conversation with Sister Lou that takes approximately twenty-five minutes and covers, in order: the person’s connection to the scene, their previous festival safety or anchor experience, their current sobriety or substance plan for the event, their emergency contact information, and a brief description of the worst situation they have ever seen at a festival and what they did about it.
 
 The last question is the important one.
 
@@ -98,7 +104,9 @@ She begins at seven fifty-nine.
 
 “Government names.”
 
-The group goes around. Sixteen people say their government names to the person on their left. The person on their left repeats it back. This takes two minutes and forty seconds. She has timed it. The timing has gotten faster each year as the crew has gotten more practiced. In year one it took four minutes and twenty seconds and produced a conversation about why playa names weren’t sufficient that she does not need to have again because the answer has been the same for eleven years: “The medical tent needs the name on your ID, not the name you made up in 2018 that means something to you and nothing to anyone with a radio.”
+The group goes around. Sixteen people say their government names to the person on their left. The person on their left repeats it back. This takes two minutes and forty seconds. She has timed it. The timing has gotten faster each year as the crew has gotten more practiced.
+
+In year one it took four minutes and twenty seconds and produced a conversation about why playa names weren’t sufficient that she does not need to have again because the answer has been the same for eleven years: “The medical tent needs the name on your ID, not the name you made up in 2018 that means something to you and nothing to anyone with a radio.”
 
 “ICE contacts. Phones out. ICE-FIRST and ICE-SECOND. Names and numbers. Lock screens set to medical ID. Do it now. I’m watching.”
 
@@ -174,7 +182,9 @@ What this chapter is actually about
 
 This chapter does not have a Wook.
 
-This chapter is the counter-architecture to every Wook in the book. It is the Encore’s first movement: the turn from what the scene needs protecting from to what the scene looks like when it protects itself. Five protocols. Not Tracks — protocols. This chapter does not name moves to watch for. It names the infrastructure that makes the moves impossible to run, or at least significantly more expensive. The 3-Tier Anchor System, the Pre-Show Crew Briefing, the Code-Word Protocol, the Anchor’s Bill of Rights, and the Anchor Backup Plan. Together, these five things are the boring meeting that prevents nine chapters.
+This chapter is the counter-architecture to every Wook in the book. It is the Encore’s first movement: the turn from what the scene needs protecting from to what the scene looks like when it protects itself. Five protocols. Not Tracks — protocols. This chapter does not name moves to watch for.
+
+It names the infrastructure that makes the moves impossible to run, or at least significantly more expensive. The 3-Tier Anchor System, the Pre-Show Crew Briefing, the Code-Word Protocol, the Anchor’s Bill of Rights, and the Anchor Backup Plan. Together, these five things are the boring meeting that prevents nine chapters.
 
 The boring meeting is the chapter.
 
@@ -190,7 +200,9 @@ Prevention science is the public health framework that says: the most effective 
 
 Systems thinking says: a system performs as well as its weakest single point of failure. One anchor who is not briefed is the entire system’s vulnerability. One crew member who doesn’t know the meet-up spot is the missing-Jess scenario waiting to happen. The briefing is what distributes the load so that no single person’s distraction, departure, or dead phone collapses the whole thing.
 
-The Boring Meeting Principle is not a named theory but should be: the meetings that prevent the most catastrophic outcomes are the ones that feel, before any catastrophe occurs, the most like a waste of time. The fifteen-minute briefing feels like a waste of time at seven fifty-nine p.m. twenty minutes before doors when the music is about to start and everyone is excited and Sister Lou is clicking her pen. The four-hour missing-Jess search, the porta-line with gray lips, the beige RV in row 14 — those do not feel like a waste of time. They feel like exactly what they are. The boring meeting is cheaper.
+The Boring Meeting Principle is not a named theory but should be: the meetings that prevent the most catastrophic outcomes are the ones that feel, before any catastrophe occurs, the most like a waste of time. The fifteen-minute briefing feels like a waste of time at seven fifty-nine p.m. twenty minutes before doors when the music is about to start and everyone is excited and Sister Lou is clicking her pen.
+
+The four-hour missing-Jess search, the porta-line with gray lips, the beige RV in row 14 — those do not feel like a waste of time. They feel like exactly what they are. The boring meeting is cheaper.
 
 You are in.
 
@@ -216,7 +228,9 @@ Default-World Anchor: One person not at the festival who knows where you are, wh
 
 Why Three Tiers
 
-Single-point-of-failure systems fail at the single point. The person who is your only anchor will, at some point, be at the bass stage when you need them, or will have a dead battery, or will have been pulled into a forty-five-minute conversation by someone with Tyler’s name in their mouth. The three-tier system is engineered to survive one tier failing. It cannot survive all three failing simultaneously, but the probability of all three failing simultaneously is orders of magnitude lower than the probability of one tier failing, which is nearly certain across a multi-day event.
+Single-point-of-failure systems fail at the single point. The person who is your only anchor will, at some point, be at the bass stage when you need them, or will have a dead battery, or will have been pulled into a forty-five-minute conversation by someone with Tyler’s name in their mouth.
+
+The three-tier system is engineered to survive one tier failing. It cannot survive all three failing simultaneously, but the probability of all three failing simultaneously is orders of magnitude lower than the probability of one tier failing, which is nearly certain across a multi-day event.
 
 Building It Before The Event
 
@@ -464,15 +478,21 @@ The Anchor Crew Discog doesn’t have Wooks.
 
 Studio Debut — The New Crew
 
-First event. First time running the briefing. Government names with some laughter. ICE contacts set with mild embarrassment that they hadn’t been set before. Code word chosen and immediately forgotten by one person who was not paying attention. Buddy assignment made and immediately dissolved by the first interesting person each buddy encountered. The briefing was run. The system ran at approximately forty percent of its designed capacity. Nobody disappeared. This is the Studio Debut. The system at forty percent capacity still produced a better outcome than no system. Next year: sixty percent. The year after: eighty. Year five: Sister Lou’s clipboard.
+First event. First time running the briefing. Government names with some laughter. ICE contacts set with mild embarrassment that they hadn’t been set before. Code word chosen and immediately forgotten by one person who was not paying attention. Buddy assignment made and immediately dissolved by the first interesting person each buddy encountered.
+
+The briefing was run. The system ran at approximately forty percent of its designed capacity. Nobody disappeared. This is the Studio Debut. The system at forty percent capacity still produced a better outcome than no system. Next year: sixty percent. The year after: eighty. Year five: Sister Lou’s clipboard.
 
 Live Album — The Seasoned Crew
 
-The system running at operational capacity. Eleven years of iteration. The crew knows the briefing without the sheet. The code word has been used twice — once in a genuine extraction, once by accident when someone was genuinely looking for their charger, which produced a brief operational response and a note in the debrief. The Outer Anchor tier prevented one missing-friend situation in year seven. The Default-World Anchor has never needed to activate. This is what it looks like when the boring meeting has been run for eleven consecutive years. The Live Album sounds like nothing in particular. It sounds like everyone going home Sunday with their phones, their wallets, their keys, their hats, and their memories.
+The system running at operational capacity. Eleven years of iteration. The crew knows the briefing without the sheet. The code word has been used twice — once in a genuine extraction, once by accident when someone was genuinely looking for their charger, which produced a brief operational response and a note in the debrief.
+
+The Outer Anchor tier prevented one missing-friend situation in year seven. The Default-World Anchor has never needed to activate. This is what it looks like when the boring meeting has been run for eleven consecutive years. The Live Album sounds like nothing in particular. It sounds like everyone going home Sunday with their phones, their wallets, their keys, their hats, and their memories.
 
 Greatest Hits Compilation — The Festival With Infrastructure
 
-The festival that posts the DanceSafe booth location in the pre-event guide. The festival that provides the Good Samaritan amnesty information at the gate. The festival that offers a free wristband photo station at check-in for ICE contact purposes. The festival that has a safety briefing template available to camp leads in the information packet. The festival that built the harm-reduction tent as a permanent structure rather than as a volunteer-managed afterthought. The Greatest Hits Compilation is not one festival. It is a standard that a handful of festivals have partially reached and that the scene has been building toward for twenty years and that still does not fully exist anywhere. The standard is the target. Sister Lou’s clipboard is the minimum viable version of the target.
+The festival that posts the DanceSafe booth location in the pre-event guide. The festival that provides the Good Samaritan amnesty information at the gate. The festival that offers a free wristband photo station at check-in for ICE contact purposes. The festival that has a safety briefing template available to camp leads in the information packet.
+
+The festival that built the harm-reduction tent as a permanent structure rather than as a volunteer-managed afterthought. The Greatest Hits Compilation is not one festival. It is a standard that a handful of festivals have partially reached and that the scene has been building toward for twenty years and that still does not fully exist anywhere. The standard is the target. Sister Lou’s clipboard is the minimum viable version of the target.
 
 ## Tales From the Anchor Crew — The Save
 
@@ -584,11 +604,15 @@ Zero slang. Just the true thing.
 
 The magic does not protect itself.
 
-The magic is real. The music is real. The sunrises are real. The connections formed at five in the morning over cold coffee next to strangers who have become, over the course of a weekend, something more specific than strangers — those are real. The scene produces something that nothing else produces, and it has been producing it for fifty years, across generations of people who showed up with generators and gaff tape and a willingness to sleep in the dirt because the thing that would happen when they did was worth it.
+The magic is real. The music is real. The sunrises are real. The connections formed at five in the morning over cold coffee next to strangers who have become, over the course of a weekend, something more specific than strangers — those are real.
+
+The scene produces something that nothing else produces, and it has been producing it for fifty years, across generations of people who showed up with generators and gaff tape and a willingness to sleep in the dirt because the thing that would happen when they did was worth it.
 
 The magic does not protect itself.
 
-It has been protected, for all of those fifty years, by people with clipboards. By Sister Lou at seven fifty-nine, clicking the pen. By Hugo taking the three a.m. watch. By Beans at the water station eating a granola bar and watching for the boots with no scuffs. By the harm-reduction volunteer who stayed past their shift. By Mara Hot Water running a conversation at four in the morning with someone who needed it. By Wingnut under the shade structure looking for the clevis pin. By the person who wrote the napkin. By the person who answered the eleven a.m. phone call from a stranger asking about the Lantern Family. By Rosa photographing the wristband and saying “I know, it’s boring, but send it to the chat.”
+It has been protected, for all of those fifty years, by people with clipboards. By Sister Lou at seven fifty-nine, clicking the pen. By Hugo taking the three a.m. watch. By Beans at the water station eating a granola bar and watching for the boots with no scuffs. By the harm-reduction volunteer who stayed past their shift.
+
+By Mara Hot Water running a conversation at four in the morning with someone who needed it. By Wingnut under the shade structure looking for the clevis pin. By the person who wrote the napkin. By the person who answered the eleven a.m. phone call from a stranger asking about the Lantern Family. By Rosa photographing the wristband and saying “I know, it’s boring, but send it to the chat.”
 
 The magic is protected by the people who are willing to be boring about it. Who run the briefing. Who set the ICE contacts. Who carry the Narcan. Who stay sober when it is their turn to stay sober. Who say government names aloud into a circle at seven fifty-nine while the music is about to start and the dust is already rising and there is something extraordinary about to happen and the boring thing is what has to happen first.
 
@@ -628,8 +652,8 @@ The briefing prevents nine chapters. Chapter 28 is what happens to the people th
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

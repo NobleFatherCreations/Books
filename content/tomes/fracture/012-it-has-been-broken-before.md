@@ -5,7 +5,7 @@ chapter: 12
 title: "It Has Been Broken Before: The History That Works"
 slug: "it-has-been-broken-before"
 source_html: "library/fracture/it-has-been-broken-before.html"
-word_count: 5655
+word_count: 5657
 key_concepts: ["In plain words","Cold Open","Why the Wins Have Been Hidden","Precedent One — The Progressive Era","Precedent Two — The New Deal","Precedent Three — The Civil Rights Movement as Structural Architecture","International Precedent One — Iceland","International Precedent Two — Portugal"]
 media_cue: null
 ---
@@ -18,13 +18,13 @@ Also known as: history of reform movements, antitrust history, Progressive Era, 
 
 The resistance that has worked.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
 Episode 11 looks at times in history when concentrated economic power was successfully challenged, and what those movements had in common.
 
-Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial or tax advice. Full notice.
+Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial, tax, medical or therapeutic advice. Full notice.
 
 On this page (15)
 
@@ -344,7 +344,9 @@ When workers organize, the extraction slows. When they don’t, it accelerates. 
 
 Step back. The patterns matter more than the individual cases.
 
-First. Every one of them was built across years or decades. None was a sudden victory. The Progressive Era—40 years from the Granger movements of the 1870s to the Clayton Act in 1914. The New Deal—decades of labor organizing, socialist infrastructure, immigrant mutual aid, and academic analysis on top. The civil rights legal strategy—started in the 1930s with Charles Hamilton Houston, didn’t produce Brown until 1954. German codetermination—a century of European socialist and trade union organizing. Portugal’s drug reform—a decade of public health infrastructure. Cooperation Jackson—five decades of Black Southern radicalism.
+First. Every one of them was built across years or decades. None was a sudden victory. The Progressive Era—40 years from the Granger movements of the 1870s to the Clayton Act in 1914. The New Deal—decades of labor organizing, socialist infrastructure, immigrant mutual aid, and academic analysis on top.
+
+The civil rights legal strategy—started in the 1930s with Charles Hamilton Houston, didn’t produce Brown until 1954. German codetermination—a century of European socialist and trade union organizing. Portugal’s drug reform—a decade of public health infrastructure. Cooperation Jackson—five decades of Black Southern radicalism.
 
 Every one is a long game.
 
@@ -442,6 +444,6 @@ I’ll see you in Episode Twelve.
 
 - The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Loop The machine that learns you: algorithms, ad auctions and dark patterns

@@ -18,7 +18,7 @@ Also known as: vendor exploitation, artist exploitation, unpaid labor at festiva
 
 Booth Fees, Bad Splits, and Getting Skimmed in Patchouli
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -78,7 +78,9 @@ I have been Sebastián. Last year I was Atlas. The year before, Phoenix. Costa R
 
 This weekend I am Sterling.
 
-Sterling is a founder. Sterling is building something. Sterling is at this specific festival because this specific festival has a vendor row with forty-two booths of exactly the kind of small-scale makers I need for the retreat center concept I have been “raising capital” for since 2021. Forty-two booths. I estimate approximately twenty-eight of those makers will be financially stressed enough to be workable. Of those twenty-eight, I can realistically approach fifteen in one weekend without becoming conspicuous. Of those fifteen, I can probably close three to four conversations that go somewhere useful. That is my target: three to four relationships started, enough to provide materials, labor, inventory, or creative output to the retreat center concept over the next twelve months, in exchange for something that is not money.
+Sterling is a founder. Sterling is building something. Sterling is at this specific festival because this specific festival has a vendor row with forty-two booths of exactly the kind of small-scale makers I need for the retreat center concept I have been “raising capital” for since 2021. Forty-two booths. I estimate approximately twenty-eight of those makers will be financially stressed enough to be workable.
+
+Of those twenty-eight, I can realistically approach fifteen in one weekend without becoming conspicuous. Of those fifteen, I can probably close three to four conversations that go somewhere useful. That is my target: three to four relationships started, enough to provide materials, labor, inventory, or creative output to the retreat center concept over the next twelve months, in exchange for something that is not money.
 
 The something that is not money is different for each person. That is the art of it. Finding the right non-money currency for each specific maker is what separates the Sterling approach from the guys who just walk up to booths and say “I have a platform.” Those guys are amateurs. Those guys get turned down in forty seconds because they have not read the room. Reading the room is everything. The row is its own ecosystem and you have to understand the ecosystem before you can work inside it.
 
@@ -86,25 +88,35 @@ I do one slow lap before I engage. Assessment only. No eye contact. Just reading
 
 First pass. Left side of the row.
 
-Wire-wrap. Ten years at minimum — I can read tenure in a vendor’s setup the way a contractor reads a building. Her tray is hand-finished solid wood, not a bought display. The price cards are laminated, not handwritten. She has a Pelican case for her reader and her own small portable fan, which means she has been doing this long enough to know the heat problem. Her sign says WIRE WRAP. REAL SILVER. PRICED HONEST. CASH/VENMO/CARD. NO BARTER. NO “EXPOSURE.” The last two items in caps. She put them in caps because she has been asked for barter and exposure enough times that she decided to let the sign handle it so she doesn’t have to. I know exactly who she is. She is the Spool type. Spool types have seen enough of the world that their read on me will complete before I finish my opening sentence.
+Wire-wrap. Ten years at minimum — I can read tenure in a vendor’s setup the way a contractor reads a building. Her tray is hand-finished solid wood, not a bought display. The price cards are laminated, not handwritten. She has a Pelican case for her reader and her own small portable fan, which means she has been doing this long enough to know the heat problem. Her sign says WIRE WRAP. REAL SILVER.
+
+PRICED HONEST. CASH/VENMO/CARD. NO BARTER. NO “EXPOSURE.” The last two items in caps. She put them in caps because she has been asked for barter and exposure enough times that she decided to let the sign handle it so she doesn’t have to. I know exactly who she is. She is the Spool type. Spool types have seen enough of the world that their read on me will complete before I finish my opening sentence.
 
 Skip.
 
-Second booth: hand-poured soaps shaped like vintage tape decks. Twenty-eight, second year, the specific exhausted dignity of a person whose product is genuinely good and whose pricing is too low. She is currently being talked at by a man in a CONSCIOUS hat who is “exploring synergies.” She has the slightly fixed smile of someone who has been explaining that synergy does not pay her booth fee for approximately six minutes. That man is an amateur. He has led with the concept before establishing the rapport. She will end the conversation in the next thirty seconds and be slightly more guarded for the rest of the day.
+Second booth: hand-poured soaps shaped like vintage tape decks. Twenty-eight, second year, the specific exhausted dignity of a person whose product is genuinely good and whose pricing is too low. She is currently being talked at by a man in a CONSCIOUS hat who is “exploring synergies.”
+
+She has the slightly fixed smile of someone who has been explaining that synergy does not pay her booth fee for approximately six minutes. That man is an amateur. He has led with the concept before establishing the rapport. She will end the conversation in the next thirty seconds and be slightly more guarded for the rest of the day.
 
 This is the problem with the CONSCIOUS hat guys. They raise the defenses before I get there.
 
 Workable anyway. Second year, still calibrating. I file her for later.
 
-Live painter across the row. Four-foot canvas, acrylics, half-finished. Good composition. She is mid-brush, she has not eaten — I can read the metabolism state in the slight tension at the temple and the water bottle that has been empty for at least two hours. There is a man with a clipboard hovering for a break in her brush rhythm. I can see from here that the clipboard man is pitching the Tulum angle, which is the saturated approach in this circuit right now. Every second Wook on the row has the Tulum pitch. She has heard it twice this week already. Her jaw is set with the specific angle of a person deciding whether to let the clipboard man keep going or tell him to move.
+Live painter across the row. Four-foot canvas, acrylics, half-finished. Good composition. She is mid-brush, she has not eaten — I can read the metabolism state in the slight tension at the temple and the water bottle that has been empty for at least two hours. There is a man with a clipboard hovering for a break in her brush rhythm.
+
+I can see from here that the clipboard man is pitching the Tulum angle, which is the saturated approach in this circuit right now. Every second Wook on the row has the Tulum pitch. She has heard it twice this week already. Her jaw is set with the specific angle of a person deciding whether to let the clipboard man keep going or tell him to move.
 
 Saturated. Skip.
 
-Walking vendor, seventeen. Cooler, cold brew. He is here replacing his auntie who is at a medical appointment. I can read the delegation in the way he handles the cashbox — careful, slightly nervous, not the casual ease of someone who considers this theirs. He has the moral clarity of teenagers and accountants. He will not be moved by anything I am carrying. Also: the auntie network in this circuit is real, which means anything I try on the nephew gets back to the auntie and the auntie has been on this row since before I was Sterling.
+Walking vendor, seventeen. Cooler, cold brew. He is here replacing his auntie who is at a medical appointment. I can read the delegation in the way he handles the cashbox — careful, slightly nervous, not the casual ease of someone who considers this theirs. He has the moral clarity of teenagers and accountants.
+
+He will not be moved by anything I am carrying. Also: the auntie network in this circuit is real, which means anything I try on the nephew gets back to the auntie and the auntie has been on this row since before I was Sterling.
 
 Do not touch the kid.
 
-Hooper. Mid-forties. I have seen this person — not this specific person, this type of person — at forty festivals across eight years. The child support energy is specific and legible: a man who is very good at what he does, who has built something real and independent through his craft, who is one month behind on a payment that is real and fixed and does not care about the calendar of the festival economy. He needs money. The art and the need are right there together in the way he sets the hoop down when he talks to people — carefully, deliberately, like someone who knows the hoop is his income and treats it accordingly.
+Hooper. Mid-forties. I have seen this person — not this specific person, this type of person — at forty festivals across eight years. The child support energy is specific and legible: a man who is very good at what he does, who has built something real and independent through his craft, who is one month behind on a payment that is real and fixed and does not care about the calendar of the festival economy.
+
+He needs money. The art and the need are right there together in the way he sets the hoop down when he talks to people — carefully, deliberately, like someone who knows the hoop is his income and treats it accordingly.
 
 This is my target.
 
@@ -136,7 +148,9 @@ The day is young.
 
 I find Asha at booth thirty-one.
 
-She is twenty-four. Wire-wrap, but not Spool’s level — three seasons in, still doing the work of building her style. Her display is beautiful and slightly inconsistent, which is the signature of someone who is still discovering what her work is. Her pricing is higher than it should be for her market positioning, which means she has been told her work is underpriced more often than she has been told it is correctly priced, and she has overcorrected upward without the sales volume to support the new price point. I estimate she is at about sixty percent of what she needs to cover her weekend.
+She is twenty-four. Wire-wrap, but not Spool’s level — three seasons in, still doing the work of building her style. Her display is beautiful and slightly inconsistent, which is the signature of someone who is still discovering what her work is.
+
+Her pricing is higher than it should be for her market positioning, which means she has been told her work is underpriced more often than she has been told it is correctly priced, and she has overcorrected upward without the sales volume to support the new price point. I estimate she is at about sixty percent of what she needs to cover her weekend.
 
 Taped inside the lid of her cash box, facing her, where only she can see it: a school photo of a kid, maybe nine, gap in the front teeth, that maroon backdrop every school portrait in America has used since 1994. Brother, going by the age gap. She looks at it once while she is counting her float and her face does something that is not for anybody at this festival.
 
@@ -146,7 +160,9 @@ She needs the money, and she needs to believe in the thing.
 
 I start with the thing.
 
-I tell her I have been following the wire-wrap space for three years because I am building a retreat center in New Mexico that is going to do for craft what Marfa did for contemporary art — create the conditions for the work to be seen by the people who understand its value. I tell her that her work has the kind of intentionality that the retreat center is looking for. I tell her I have not said this to anyone else on the row today, which is technically true in the sense that I have not said it in this exact configuration.
+I tell her I have been following the wire-wrap space for three years because I am building a retreat center in New Mexico that is going to do for craft what Marfa did for contemporary art — create the conditions for the work to be seen by the people who understand its value.
+
+I tell her that her work has the kind of intentionality that the retreat center is looking for. I tell her I have not said this to anyone else on the row today, which is technically true in the sense that I have not said it in this exact configuration.
 
 She lights up. Of course she does. That is not a manipulation. That is a real human being receiving specific, genuine-sounding appreciation for work she has put her heart into in a setting that requires her to stand in the heat for twelve hours and ask strangers to value it. The lighting up is real. The connection it creates is real. The work she is going to do for my LLC over the next nine months will also be real.
 
@@ -156,7 +172,9 @@ Not money — equity. Twenty percent of the LLC, in exchange for becoming “a f
 
 She says: “Can I see the paperwork?”
 
-This is the moment. The document I produce looks legal. It is not drafted by a lawyer. It was drafted by me in a Google Doc in a van in Joshua Tree in March, with the help of a template from a website that charges forty-nine dollars a month and is not a substitute for actual legal counsel. The terms are not technically illegal. They are also not fair. The key clause — the one that assigns Asha a percentage of a company whose valuation I control — means that if the company produces any revenue at all, Asha gets twenty percent of whatever I decide the company is worth in the moment I decide to pay her. Which, historically, is nothing, because the company never quite closes its current round.
+This is the moment. The document I produce looks legal. It is not drafted by a lawyer. It was drafted by me in a Google Doc in a van in Joshua Tree in March, with the help of a template from a website that charges forty-nine dollars a month and is not a substitute for actual legal counsel. The terms are not technically illegal.
+
+They are also not fair. The key clause — the one that assigns Asha a percentage of a company whose valuation I control — means that if the company produces any revenue at all, Asha gets twenty percent of whatever I decide the company is worth in the moment I decide to pay her. Which, historically, is nothing, because the company never quite closes its current round.
 
 She is reading the document.
 
@@ -194,7 +212,9 @@ And the vendor row is full of people who came to sell things they made, and the 
 
 What this chapter is actually about
 
-This chapter is about how Wooks weaponize the festival economy — the cottage industry of makers, artists, builders, performers, healers, and touring workers who make up the actual economic substrate of the scene and who carry the real financial risk of every event they attend. Real money exists in this scene. Real artists make real livings. Real producers honor real splits. Real promoters wire real deposits. This chapter is about the part that doesn’t — and how to tell the difference, in real time, while standing under a white tent with a Square reader about to combust, being told that your work is “perfectly aligned with his vision.”
+This chapter is about how Wooks weaponize the festival economy — the cottage industry of makers, artists, builders, performers, healers, and touring workers who make up the actual economic substrate of the scene and who carry the real financial risk of every event they attend. Real money exists in this scene. Real artists make real livings.
+
+Real producers honor real splits. Real promoters wire real deposits. This chapter is about the part that doesn’t — and how to tell the difference, in real time, while standing under a white tent with a Square reader about to combust, being told that your work is “perfectly aligned with his vision.”
 
 ### The Tapers’ Section
 
@@ -420,7 +440,9 @@ The favor happens.
 
 The Venmo does not happen.
 
-You wait a week. You see them post a photo from another festival. You wait another week. You see a post about “abundance.” You send the request, gently. With an emoji. With a vague memo so it does not look needy. The request sits. A few days later, the payment arrives. With a note that says “thanks for holding the energy 💛” or “sacred exchange 🙏” or “for the magic ✨” or — the most elaborate version — “gratitude for your trust in the vision, we are building something real together 🌱.”
+You wait a week. You see them post a photo from another festival. You wait another week. You see a post about “abundance.” You send the request, gently. With an emoji. With a vague memo so it does not look needy. The request sits.
+
+A few days later, the payment arrives. With a note that says “thanks for holding the energy 💛” or “sacred exchange 🙏” or “for the magic ✨” or — the most elaborate version — “gratitude for your trust in the vision, we are building something real together 🌱.”
 
 The note is not a crime. The note is a receipt of a power dynamic. The note is specifically designed to make the transaction look like a friendship gesture rather than what it actually was: you being underpaid, slow-paid, and gently humiliated for having to ask.
 
@@ -656,15 +678,21 @@ We can stop.
 
 Studio Debut — An Artist Collective With No Accounting
 
-Twenty-six, running an “artist collective” for the first time. Genuinely excited about the vision. Has not yet learned that “we’re going to split the revenue once the concept is proven” is a sentence that has never produced the described outcome. Has not paid the first three contributors. Has told them this is normal for a pre-revenue stage company. The contributors are slowly becoming less available. The Studio Debut does not know it is running a Skim. It is running a Skim. The vision is real. The money is not in the plan.
+Twenty-six, running an “artist collective” for the first time. Genuinely excited about the vision. Has not yet learned that “we’re going to split the revenue once the concept is proven” is a sentence that has never produced the described outcome. Has not paid the first three contributors.
+
+Has told them this is normal for a pre-revenue stage company. The contributors are slowly becoming less available. The Studio Debut does not know it is running a Skim. It is running a Skim. The vision is real. The money is not in the plan.
 
 Live Album — White Linen, Rotating Name, Contract On His Phone
 
-Sterling. Walking the row in white linen under a rotating name with a Google Doc contract on his phone and eleven more booths after Mateo. Has refined the pitch across six years and three names. Knows exactly which version of the Sacred Labor Skim lands on painters versus wire-wrappers versus healers versus hoopers. Has one signed agreement from the last festival that produced nothing and cost the maker nine months. Does not think of this as harm. Thinks of this as stage one of something that hasn’t quite materialized yet. He will be at the next festival. He will have a different name. Eleven more booths. The day is young.
+Sterling. Walking the row in white linen under a rotating name with a Google Doc contract on his phone and eleven more booths after Mateo. Has refined the pitch across six years and three names. Knows exactly which version of the Sacred Labor Skim lands on painters versus wire-wrappers versus healers versus hoopers.
+
+Has one signed agreement from the last festival that produced nothing and cost the maker nine months. Does not think of this as harm. Thinks of this as stage one of something that hasn’t quite materialized yet. He will be at the next festival. He will have a different name. Eleven more booths. The day is young.
 
 Greatest Hits Compilation — Takes Thirty Percent And Calls It Exposure
 
-The festival itself. Booth fee: twelve hundred dollars. No electricity included. Booth electricity: four hundred dollars additional. Required permit: two hundred. Required insurance: three hundred. Labor to build and strike: three days. Revenue guarantee: zero — refundable only if festival cancels. The festival’s website shows 2019 attendance figures. It is 2026. The attendee numbers have declined. The vendor row has been moved to a less trafficked location. Three vendors asked for a refund when the move was announced. The refund policy, buried in section fourteen of the vendor agreement, says refunds are not issued for layout changes. Three vendors are owed money they will not receive. The festival posted beautiful photos of vendor row on its Instagram. The booth-fee Wook is not a person. It is a policy.
+The festival itself. Booth fee: twelve hundred dollars. No electricity included. Booth electricity: four hundred dollars additional. Required permit: two hundred. Required insurance: three hundred. Labor to build and strike: three days. Revenue guarantee: zero — refundable only if festival cancels. The festival’s website shows 2019 attendance figures. It is 2026. The attendee numbers have declined. The vendor row has been moved to a less trafficked location.
+
+Three vendors asked for a refund when the move was announced. The refund policy, buried in section fourteen of the vendor agreement, says refunds are not issued for layout changes. Three vendors are owed money they will not receive. The festival posted beautiful photos of vendor row on its Instagram. The booth-fee Wook is not a person. It is a policy.
 
 ## Tales From the Row — The Save
 
@@ -674,7 +702,9 @@ Asha Kowalczyk had been doing wire-wrap for three seasons. She set up at booth t
 
 She was charging more. She was not selling as much as she needed to at the new price point. It was Saturday at two p.m. and she was at sixty-two percent of what she needed to cover the weekend.
 
-She had talked to Spool two hours ago during the mid-afternoon dead hour. Not about anything specific. Just: Spool had seen her display and walked over and said “nice weight on the coils,” which is a thing that costs nothing to say and means everything to someone who spent three years learning how to get the weight right. They had talked for twenty minutes about pricing, markets, the specific problem of a festival vendor charging more than she charged at farmers markets, and why that was actually correct and not overreaching.
+She had talked to Spool two hours ago during the mid-afternoon dead hour. Not about anything specific. Just: Spool had seen her display and walked over and said “nice weight on the coils,” which is a thing that costs nothing to say and means everything to someone who spent three years learning how to get the weight right.
+
+They had talked for twenty minutes about pricing, markets, the specific problem of a festival vendor charging more than she charged at farmers markets, and why that was actually correct and not overreaching.
 
 Spool had also said, before leaving: “Someone’s going to come talk to you this afternoon in white linen. Ask for the cash rate first. If there’s no cash rate, there’s no deal.”
 
@@ -776,7 +806,9 @@ Zero slang. Just the true thing.
 
 The vendor row is one of the most real things the scene makes.
 
-The makers who show up with a wooden tray and a Square reader and ten years of skill encoded in their hands are doing something that deserves the economic dignity of any other skilled profession. The wire-wrap artist is as technically sophisticated as a jewelry designer working in a gallery. The live painter is working in public, at pace, at scale, in weather conditions that most studio artists never encounter. The healer with the verified lineage and the written consent protocol is providing a service that costs real training and real time.
+The makers who show up with a wooden tray and a Square reader and ten years of skill encoded in their hands are doing something that deserves the economic dignity of any other skilled profession. The wire-wrap artist is as technically sophisticated as a jewelry designer working in a gallery.
+
+The live painter is working in public, at pace, at scale, in weather conditions that most studio artists never encounter. The healer with the verified lineage and the written consent protocol is providing a service that costs real training and real time.
 
 The festival economy runs because these people show up. Not because of the vision deck in the Panama hat.
 
@@ -820,8 +852,8 @@ Asha drove home with her bins. Chapter 10 is the other half of that same economy
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

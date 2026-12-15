@@ -5,7 +5,7 @@ chapter: 51
 title: "Festival Safety and Harm Reduction Organizations"
 slug: "festival-safety-and-harm-reduction-organizations"
 source_html: "library/wook/festival-safety-and-harm-reduction-organizations.html"
-word_count: 290
+word_count: 289
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Appendix L
 
 Also known as: harm reduction organizations, DanceSafe, Zendo Project, Fireside Project
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -30,7 +30,7 @@ Testing and Harm Reduction
 
 DanceSafe: DanceSafe.org — test kits, harm-reduction information, festival booths, Good Samaritan law guide
 
-Bunk Police: bfrp.com — comprehensive testing kits and supply
+Bunk Police: bunkpolice.com — comprehensive testing kits and supply
 
 Zendo Project: zendoproject.org — psychedelic peer support and crisis response
 
@@ -42,7 +42,7 @@ Crisis Lines
 
 Crisis Text Line: Text HOME to 741741
 
-988 Suicide and Crisis Lifeline: Call or text 988
+988 Suicide & Crisis Lifeline: Call or text 988
 
 RAINN: 1-800-656-4673 or rainn.org
 
@@ -50,7 +50,7 @@ National Domestic Violence Hotline: 1-800-799-7233 or text START to 88788
 
 Coercive Control and Cult Recovery
 
-ICSA (International Cultic Studies Association): icsa.com
+ICSA (International Cultic Studies Association): internationalculticstudies.org
 
 Open Minds Foundation: openminds.info
 
@@ -74,8 +74,8 @@ Festival subreddits: survivor first whisper network — see Chapter 30
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

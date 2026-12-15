@@ -5,7 +5,7 @@ chapter: 2
 title: "The Ownership Class: Every Name, Every Sector"
 slug: "the-ownership-class"
 source_html: "library/fracture/the-ownership-class.html"
-word_count: 7069
+word_count: 7165
 key_concepts: ["In plain words","Cold Open","The Meta-landlords: The Big Three","The Founder-oligarchs","The Hedge Fund Principals","The Private Equity Class","The Dynastic Families — The Industrial Heritage","The Dynastic Families — The Media Concentration"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Episode 2
 
 Also known as: who owns America, ownership class, concentration of wealth, billionaire ownership
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
 Episode 2 maps who sits at the top of the ownership of the American economy, sector by sector, drawing on public filings and reporting.
 
-Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial or tax advice. Full notice.
+Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial, tax, medical or therapeutic advice. Full notice.
 
 On this page (14)
 
@@ -90,7 +90,13 @@ BlackRock, Vanguard, and State Street. Combined assets under management: approxi
 
 I want to show you what “top three shareholders of 9 out of 10 companies” actually means in your daily life. I am going to walk you through a single morning.
 
-You wake up. You check your phone. The phone is made by Apple—top institutional shareholders: Vanguard, BlackRock, State Street. You open a news app. The app is served through Alphabet or Meta—top institutional shareholders at both: Vanguard, BlackRock, State Street. You make coffee. The coffee came from Starbucks or a grocery-store brand owned by Nestle, Procter and Gamble, or Kraft Heinz—top institutional shareholders at each: Vanguard, BlackRock, State Street. You take your medication. The medication was made by Pfizer, Merck, Johnson and Johnson, AbbVie, or Eli Lilly—top institutional shareholders at every one: Vanguard, BlackRock, State Street. You put on clothing from brands owned by the parent companies of the global apparel and luxury sectors—same shareholders. You drive to work. The car was made by General Motors, Ford, or Stellantis—top institutional shareholders: Vanguard, BlackRock, State Street. You fill the tank with gas from ExxonMobil, Chevron, or ConocoPhillips—top institutional shareholders: Vanguard, BlackRock, State Street. You pay with a credit card issued by JPMorgan Chase, Bank of America, or Wells Fargo—top institutional shareholders: Vanguard, BlackRock, State Street. You get to work. You work for a Fortune 500 company—probability about 90% that your employer’s top three shareholders are Vanguard, BlackRock, State Street. You go to lunch. You pay for lunch at Chipotle, McDonald’s, or Starbucks—same top shareholders. You go home at the end of the day. Your health insurance is UnitedHealth, Elevance, Cigna, or Aetna-CVS—top institutional shareholders at every one: Vanguard, BlackRock, State Street. Your home mortgage is held by a servicer that packages the loan into a security—which is held, substantially, by the same three asset managers.
+You wake up. You check your phone. The phone is made by Apple—top institutional shareholders: Vanguard, BlackRock, State Street. You open a news app. The app is served through Alphabet or Meta—top institutional shareholders at both: Vanguard, BlackRock, State Street. You make coffee. The coffee came from Starbucks or a grocery-store brand owned by Nestle, Procter and Gamble, or Kraft Heinz—top institutional shareholders at each: Vanguard, BlackRock, State Street.
+
+You take your medication. The medication was made by Pfizer, Merck, Johnson and Johnson, AbbVie, or Eli Lilly—top institutional shareholders at every one: Vanguard, BlackRock, State Street. You put on clothing from brands owned by the parent companies of the global apparel and luxury sectors—same shareholders. You drive to work. The car was made by General Motors, Ford, or Stellantis—top institutional shareholders: Vanguard, BlackRock, State Street.
+
+You fill the tank with gas from ExxonMobil, Chevron, or ConocoPhillips—top institutional shareholders: Vanguard, BlackRock, State Street. You pay with a credit card issued by JPMorgan Chase, Bank of America, or Wells Fargo—top institutional shareholders: Vanguard, BlackRock, State Street. You get to work. You work for a Fortune 500 company—probability about 90% that your employer’s top three shareholders are Vanguard, BlackRock, State Street.
+
+You go to lunch. You pay for lunch at Chipotle, McDonald’s, or Starbucks—same top shareholders. You go home at the end of the day. Your health insurance is UnitedHealth, Elevance, Cigna, or Aetna-CVS—top institutional shareholders at every one: Vanguard, BlackRock, State Street. Your home mortgage is held by a servicer that packages the loan into a security—which is held, substantially, by the same three asset managers.
 
 One day. 45 separate commercial transactions. Three institutional names appearing at the top of almost all of them.
 
@@ -110,7 +116,9 @@ Underneath the asset managers, but in many cases more publicly visible, sits the
 
 I gave you some of these names in the last episode. Now I am going to give you the full picture, with the sectors each of them dominates.
 
-Elon Musk. Net worth approximately $300 billion, with substantial variance depending on Tesla’s share price. Chief executive of Tesla. Founder and controlling shareholder of SpaceX. Owner of X—the platform formerly known as Twitter. Controlling shareholder of xAI. Founder of Neuralink and the Boring Company. As of this recording in April of 2026, serves in the current federal administration in a capacity that has included substantial influence over the U.S. DOGE Service and the restructuring of federal agencies. Sectors touched: automotive, aerospace, telecommunications via Starlink, social media, artificial intelligence, federal contracting, and now directly, federal policy.
+Elon Musk. Net worth approximately $300 billion, with substantial variance depending on Tesla’s share price. Chief executive of Tesla. Founder and controlling shareholder of SpaceX. Owner of X—the platform formerly known as Twitter. Controlling shareholder of xAI. Founder of Neuralink and the Boring Company.
+
+As of this recording in April of 2026, serves in the current federal administration in a capacity that has included substantial influence over the U.S. DOGE Service and the restructuring of federal agencies. Sectors touched: automotive, aerospace, telecommunications via Starlink, social media, artificial intelligence, federal contracting, and now directly, federal policy.
 
 Jeff Bezos. Net worth over $200 billion. Founder and executive chairman of Amazon. Owner of Blue Origin. Personal owner of the Washington Post. Amazon operates in retail, logistics, cloud computing through Amazon Web Services which hosts substantial portions of the internet’s infrastructure, advertising, healthcare through One Medical, and defense contracting. AWS alone holds major contracts with the U.S. intelligence community. One man’s personal control now extends across six major sectors of the American economy.
 
@@ -122,11 +130,13 @@ Larry Ellison. Net worth over $200 billion. Co-founder of Oracle. Controlling in
 
 Michael Dell. Net worth over $100 billion. Founder and chief executive of Dell Technologies. Retains majority voting control of Dell through a dual-class structure. Dell Technologies owns Dell computers, the EMC storage empire, and retains a major stake in VMware. Sectors: enterprise hardware, storage, cloud computing.
 
-Jensen Huang. Net worth over $100 billion. Co-founder and chief executive of Nvidia. As of 2026, Nvidia has periodically been the most valuable publicly traded company in the world, driven by its effective monopoly on the graphics processing units required for artificial intelligence training. Huang is, in this moment, arguably the most systemically consequential individual in the infrastructure layer of artificial intelligence.
+Jensen Huang. Net worth over $100 billion. Co-founder and chief executive of Nvidia. As of 2026, Nvidia has periodically been the most valuable publicly traded company in the world (it passed $5 trillion in October 2025, and Apple briefly took the top spot back in July 2026, Al Jazeera reported), driven by its effective monopoly on the graphics processing units required for artificial intelligence training. Huang is, in this moment, arguably the most systemically consequential individual in the infrastructure layer of artificial intelligence.
 
-Peter Thiel. Net worth approximately 15 to $20 billion, with significant illiquid private holdings. Co-founder of PayPal. Co-founder and chairman of Palantir Technologies. Founder of Founders Fund. Early investor in Facebook. Has been, for over a decade, one of the most politically active individual donors in the United States, particularly in the funding of candidates aligned with the populist-right turn of the Republican Party. His protégé J.D. Vance is now the Vice President of the United States. Thiel sits at the intersection of technology, intelligence infrastructure, and federal policy in a way that no other individual currently does.
+Peter Thiel. Net worth approximately 15 to $20 billion, with significant illiquid private holdings. Co-founder of PayPal. Co-founder and chairman of Palantir Technologies. Founder of Founders Fund. Early investor in Facebook. Has been, for over a decade, one of the most politically active individual donors in the United States, particularly in the funding of candidates aligned with the populist-right turn of the Republican Party.
 
-Alex Karp. Chief executive of Palantir Technologies. Palantir’s software is used by U.S. Immigration and Customs Enforcement to track, identify, and locate individuals for detention. It is used by the National Security Agency. It is used by the Department of Defense. It is used by police departments, health systems, and corporations across the economy. Palantir’s revenue growth accelerated substantially after the 2024 election. Karp is less known publicly than Thiel, and functionally more operationally consequential.
+His protégé J.D. Vance is now the Vice President of the United States. Thiel sits at the intersection of technology, intelligence infrastructure, and federal policy in a way that no other individual currently does.
+
+Alex Karp. Chief executive of Palantir Technologies. Palantir’s software is used by U.S. Immigration and Customs Enforcement to track, identify, and locate individuals for detention. It is used by the National Security Agency. It is used by the Department of Defense. It is used by police departments, health systems, and corporations across the economy. Palantir’s revenue growth accelerated substantially after the 2024 election (its U.S. government revenue grew 52 percent in a year by the third quarter of 2025, its own earnings release shows). Karp is less known publicly than Thiel, and functionally more operationally consequential.
 
 Sam Altman. Chief executive of OpenAI. Leading figure in the commercial deployment of generative artificial intelligence. OpenAI, in partnership with Microsoft, has deployed large language models into hundreds of millions of daily users globally, with substantial influence over how information is retrieved, synthesized, and presented.
 
@@ -210,7 +220,7 @@ The partners at Clayton, Dubilier and Rice—major healthcare and industrial por
 
 The partners at Formation Capital—specialized in nursing home acquisitions, the sector where private equity has been associated with the largest documented increases in resident mortality.
 
-The partners at Alden Global Capital—led principals Randall Smith and Heath Freeman. Alden has acquired dozens of regional newspapers across the United States and stripped them of reporting capacity. If your local newspaper has been hollowed out over the past decade, Alden or a similar firm is statistically likely to be the reason.
+The partners at Alden Global Capital—led principals Randall Smith and Heath Freeman. Alden has acquired dozens of regional newspapers across the United States (its MediaNews Group owned 165 papers in 2025, Northwestern’s Medill school counted) and stripped them of reporting capacity. If your local newspaper has been hollowed out over the past decade, Alden or a similar firm may well be part of the reason: after private equity buyouts, papers employ fewer reporters and editors and cover less local government (Ewens, Gupta and Howell, 2022).
 
 These individuals—the roughly 30 to 50 senior principals of the major private equity firms—have, through leveraged buyouts across the past two decades, extracted hundreds of billions of dollars from companies that employed millions of Americans. The studies are now clear: private equity acquisition of hospitals correlates with increased adverse events. Private equity acquisition of nursing homes correlates with increased mortality. Private equity acquisition of news outlets correlates with reduced coverage and increased local corruption. Private equity acquisition of retail chains has correlated with mass layoffs, bankruptcies, and community disinvestment.
 
@@ -224,11 +234,17 @@ The next layer is older than the others. These are the families whose wealth was
 
 I will walk them by cluster.
 
-The Walton Family. Heirs of Sam Walton. Combined family wealth over $400 billion—making them, collectively, the wealthiest family in the United States, and by most measures, the wealthiest family in recorded human history. Through family members Jim Walton, Rob Walton, Alice Walton, and the descendants of Sam Walton’s other children, the family controls approximately 45% of Walmart—the largest private employer in the United States, with a workforce of approximately 1.5 million American workers. Through the Walton Family Foundation, they fund the largest charter school advocacy network in the country, shaping the privatization of American public education. Rob Walton’s descendants own the Denver Broncos. Alice Walton founded and funds the Crystal Bridges Museum of American Art. Ben Walton, Sam’s grandson, is emerging as a figure in technology investment and international development. Walmart is entering primary healthcare. Walmart has launched financial services. Walmart’s pricing decisions shape American food and retail inflation. One family. Multiple sectors.
+The Walton Family. Heirs of Sam Walton. Combined family wealth over $400 billion—making them, collectively, the wealthiest family in the United States, and by most measures, the wealthiest family in recorded human history. Through family members Jim Walton, Rob Walton, Alice Walton, and the descendants of Sam Walton’s other children, the family controls approximately 45% of Walmart—the largest private employer in the United States, with a workforce of approximately 1.5 million American workers.
 
-The Koch Family. Charles Koch—now the surviving founder-era Koch brother after the death of David Koch in 2019—leads Koch Industries, the second-largest privately held company in the United States. Annual revenue over $125 billion. Koch Industries operates in oil and gas refining, chemicals, fertilizer, pulp and paper through Georgia-Pacific (which makes Brawny, Dixie, Quilted Northern, and Angel Soft), ranching, and commodities trading. The family’s political infrastructure—described in detail by historian Jane Mayer in Dark Moneyand by political scientist Theda Skocpol—includes Americans for Prosperity, the State Policy Network, the American Legislative Exchange Council, the Mercatus Center, the Cato Institute, the Institute for Humane Studies, and dozens of smaller organizations. Koch political spending exceeds $1 billion per electoral cycle.
+Through the Walton Family Foundation, they fund the largest charter school advocacy network in the country, shaping the privatization of American public education. Rob Walton’s descendants own the Denver Broncos. Alice Walton founded and funds the Crystal Bridges Museum of American Art. Ben Walton, Sam’s grandson, is emerging as a figure in technology investment and international development. Walmart is entering primary healthcare. Walmart has launched financial services. Walmart’s pricing decisions shape American food and retail inflation. One family. Multiple sectors.
 
-The Sackler Family. The Purdue Pharma dynasty. Responsible for the introduction and aggressive marketing of OxyContin, which has been documented in court filings and academic research as a substantial contributor to the American opioid crisis. The United States has recorded over 640,000 opioid-related deaths since 1999. The Sackler family, through the Purdue Pharma bankruptcy process and the 2024 Supreme Court ruling in Harrington v. Purdue Pharma, will pay approximately $7 billion over 15 years—but retains the substantial portion of the wealth generated by OxyContin. No Sackler family member has been criminally convicted.
+The Koch Family. Charles Koch—now the surviving founder-era Koch brother after the death of David Koch in 2019—leads Koch Industries, the second-largest privately held company in the United States. Annual revenue over $125 billion. Koch Industries operates in oil and gas refining, chemicals, fertilizer, pulp and paper through Georgia-Pacific (which makes Brawny, Dixie, Quilted Northern, and Angel Soft), ranching, and commodities trading.
+
+The family’s political infrastructure—described in detail by historian Jane Mayer in Dark Moneyand by political scientist Theda Skocpol—includes Americans for Prosperity, the State Policy Network, the American Legislative Exchange Council, the Mercatus Center, the Cato Institute, the Institute for Humane Studies, and dozens of smaller organizations. Koch political spending exceeds $1 billion per electoral cycle.
+
+The Sackler Family. The Purdue Pharma dynasty. Responsible for the introduction and aggressive marketing of OxyContin, which has been documented in court filings and academic research as a substantial contributor to the American opioid crisis. The United States has recorded over 640,000 opioid-related deaths since 1999.
+
+The Sackler family, through the Purdue Pharma bankruptcy process and the 2024 Supreme Court ruling in Harrington v. Purdue Pharma, will pay approximately $7 billion over 15 years—but retains the substantial portion of the wealth generated by OxyContin. No Sackler family member has been criminally convicted.
 
 The Murdoch Family. Rupert Murdoch, in his mid-nineties as of this recording, and his son Lachlan Murdoch, now principally control News Corp and Fox Corporation—which together own the Wall Street Journal, the New York Post, the Sun, the Times of London, HarperCollins publishing, Fox News, Fox Sports, and substantial additional media properties. The late-2024 Nevada probate court ruling against Rupert’s attempted restructuring of the Murdoch Family Trust left the family’s succession arrangements unsettled, with ongoing implications for Fox News’s editorial direction after Rupert’s death.
 
@@ -372,7 +388,9 @@ It fits on a single piece of paper.
 
 And here is the structural point that I want to land before we close this episode.
 
-Many of these actors are owners of each other. Vanguard owns significant portions of BlackRock. BlackRock owns significant portions of State Street. The Big Three, together, are major shareholders of the banks, the insurance companies, the food companies, the technology companies, the pharmaceutical companies, the energy corporations, and the media conglomerates we have discussed. The donor-advised fund infrastructure is administered by the same asset managers. The sovereign wealth funds invest in the same companies and the same private equity firms. The private equity firms acquire the hospitals, the nursing homes, the housing, and the retail chains that are owned by the same family trusts and public pensions that are themselves managed by the same asset managers.
+Many of these actors are owners of each other. Vanguard owns significant portions of BlackRock. BlackRock owns significant portions of State Street. The Big Three, together, are major shareholders of the banks, the insurance companies, the food companies, the technology companies, the pharmaceutical companies, the energy corporations, and the media conglomerates we have discussed.
+
+The donor-advised fund infrastructure is administered by the same asset managers. The sovereign wealth funds invest in the same companies and the same private equity firms. The private equity firms acquire the hospitals, the nursing homes, the housing, and the retail chains that are owned by the same family trusts and public pensions that are themselves managed by the same asset managers.
 
 The Tier One roster is not 140 separate entities. It is 140 nodes of a single interconnected architecture. The ownership patterns overlap. The board memberships overlap. The foundations overlap. The political donations overlap. The strategic interests overlap.
 
@@ -416,57 +434,57 @@ I will see you in Episode Three.
 
 ## Sources for this chapter
 
-- BlackRock, Inc. Most recent 10-K filing and quarterly earnings release, U.S. Securities and Exchange Commission. Referenced for assets under management exceeding $11.5 trillion.
+- BlackRock, Inc. Most recent 10-K filing and quarterly earnings release, U.S. Securities and Exchange Commission. Referenced for assets under management exceeding $11.5 trillion. https://ir.blackrock.com/financials/sec-filings/default.aspx
 
-- The Vanguard Group. Most recent corporate disclosures. Referenced for assets under management of approximately $9 trillion.
+- The Vanguard Group. Most recent corporate disclosures. Referenced for assets under management of approximately $9 trillion. https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/who-we-are/facts-and-figures.html
 
-- State Street Corporation. Most recent 10-K filing. Referenced for State Street Global Advisors assets under management of approximately $4.5 trillion.
+- State Street Corporation. Most recent 10-K filing. Referenced for State Street Global Advisors assets under management of approximately $4.5 trillion. https://investors.statestreet.com/financial-information/sec-filings/default.aspx
 
-- Bebchuk, L., and Hirst, S. (2019). Index Funds and the Future of Corporate Governance: Theory, Evidence, and Policy. Columbia Law Review, 119(8). Referenced for documentation that the Big Three hold top-three shareholder positions in approximately 90 percent of S&P 500 companies.
+- Bebchuk, L., and Hirst, S. (2019). Index Funds and the Future of Corporate Governance: Theory, Evidence, and Policy. Columbia Law Review, 119(8). Referenced for documentation that the Big Three hold top-three shareholder positions in approximately 90 percent of S&P 500 companies. https://columbialawreview.org/content/index-funds-and-the-future-of-corporate-governance-theory-evidence-and-policy/
 
-- BlackRock annual letters from Larry Fink to CEOs, 2018–2025. Referenced for BlackRock’s role in shaping corporate governance through shareholder engagement.
+- BlackRock annual letters from Larry Fink to CEOs, 2018–2025. Referenced for BlackRock’s role in shaping corporate governance through shareholder engagement. https://www.blackrock.com/corporate/investor-relations/larry-fink-annual-chairmans-letter
 
 - Proxy statements (DEF 14A filings) for Meta Platforms, Alphabet, Oracle, Dell Technologies, and Ford Motor Company. Referenced for dual-class share structures conferring founder-family voting control.
 
-- Forbes World’s Billionaires List. Most recent edition. Referenced for individual net worth estimates across the founder-oligarch and dynastic family sections.
+- Forbes World’s Billionaires List. Most recent edition. Referenced for individual net worth estimates across the founder-oligarch and dynastic family sections. https://www.forbes.com/billionaires/
 
-- Bloomberg Billionaires Index. Ongoing. Referenced for real-time billionaire wealth tracking including the Walton family combined figure and Mars family combined figure.
+- Bloomberg Billionaires Index. Ongoing. Referenced for real-time billionaire wealth tracking including the Walton family combined figure and Mars family combined figure. https://www.bloomberg.com/billionaires/
 
 - Federal Election Commission records, 2024 election cycle. Referenced for Timothy Mellon’s political donations.
 
-- U.S. Department of Defense leadership records. Referenced for Stephen Feinberg’s appointment as Deputy Secretary of Defense.
+- U.S. Department of Defense leadership records. Referenced for Stephen Feinberg’s appointment as Deputy Secretary of Defense. https://history.defense.gov/DOD-History/Deputy-Secretaries-of-Defense/Article-View/Article/4244309/stephen-a-feinberg
 
 - White House staff appointments, 2025. Referenced for David Sacks’ appointment as AI and Crypto Czar.
 
 - Nevada probate court ruling, December 2024, regarding the Murdoch Family Trust. Referenced for the rejection of Rupert Murdoch’s attempted trust restructuring.
 
-- Mayer, J. (2016). Dark Money: The Hidden History of the Billionaires Behind the Rise of the Radical Right.Doubleday. Referenced for documentation of the Koch political infrastructure.
+- Mayer, J. (2016). Dark Money: The Hidden History of the Billionaires Behind the Rise of the Radical Right.Doubleday. Referenced for documentation of the Koch political infrastructure. https://www.penguinrandomhouse.com/books/215462/dark-money-by-jane-mayer/9780307947901/
 
-- Skocpol, T., and Hertel-Fernandez, A. (2016). The Koch Network and Republican Party Extremism. Perspectives on Politics, 14(3). Continuing reference from earlier episodes.
+- Skocpol, T., and Hertel-Fernandez, A. (2016). The Koch Network and Republican Party Extremism. Perspectives on Politics, 14(3). Continuing reference from earlier episodes. https://doi.org/10.1017/S1537592716001122
 
-- Keefe, P. R. (2021). Empire of Pain: The Secret History of the Sackler Dynasty. Doubleday. Referenced for Sackler family documentation.
+- Keefe, P. R. (2021). Empire of Pain: The Secret History of the Sackler Dynasty. Doubleday. Referenced for Sackler family documentation. https://www.penguinrandomhouse.com/books/612861/empire-of-pain-by-patrick-radden-keefe/9780385545686/
 
-- Harrington v. Purdue Pharma, 603 U.S. ___ (2024). U.S. Supreme Court ruling on bankruptcy-based non-debtor releases.
+- Harrington v. Purdue Pharma, 603 U.S. ___ (2024). U.S. Supreme Court ruling on bankruptcy-based non-debtor releases. https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf
 
-- Gupta, A., Howell, S. T., Yannelis, C., and Gupta, A. (2021). Does Private Equity Investment in Healthcare Benefit Patients? Evidence from Nursing Homes. National Bureau of Economic Research Working Paper 28474. Referenced for nursing home mortality finding.
+- Gupta, A., Howell, S. T., Yannelis, C., and Gupta, A. (2021). Does Private Equity Investment in Healthcare Benefit Patients? Evidence from Nursing Homes. National Bureau of Economic Research Working Paper 28474. Referenced for nursing home mortality finding. https://www.nber.org/papers/w28474
 
-- Kannan, S., Bruch, J. D., and Song, Z. (2023). Changes in Hospital Adverse Events and Patient Outcomes Associated With Private Equity Acquisition. JAMA, 330(24). Referenced for hospital-acquired condition findings.
+- Kannan, S., Bruch, J. D., and Song, Z. (2023). Changes in Hospital Adverse Events and Patient Outcomes Associated With Private Equity Acquisition. JAMA, 330(24). Referenced for hospital-acquired condition findings. https://doi.org/10.1001/jama.2023.23147
 
-- Forbes America’s Largest Private Companies list. Most recent edition. Referenced for Koch Industries and Cargill revenue figures.
+- Forbes America’s Largest Private Companies list. Most recent edition. Referenced for Koch Industries and Cargill revenue figures. https://www.forbes.com/lists/largest-private-companies/
 
-- U.S. Centers for Disease Control and Prevention, WONDER Database. Referenced for U.S. opioid-related deaths since 1999.
+- U.S. Centers for Disease Control and Prevention, WONDER Database. Referenced for U.S. opioid-related deaths since 1999. https://wonder.cdc.gov/
 
 - Blackstone, KKR, Apollo Global Management, Carlyle Group, Bain Capital, Cerberus Capital Management, and TPG most recent earnings releases and annual reports. Referenced for private equity firm assets under management and portfolio information.
 
-- Saudi Public Investment Fund annual reporting and announced transactions, 2020–2025. Referenced for PIF holdings in U.S. companies.
+- Saudi Public Investment Fund annual reporting and announced transactions, 2020–2025. Referenced for PIF holdings in U.S. companies. https://www.pif.gov.sa/en/annual-report-2025/
 
-- Norway Ministry of Finance, Government Pension Fund Global annual report. Referenced for NBIM assets under management.
+- Norway Ministry of Finance, Government Pension Fund Global annual report. Referenced for NBIM assets under management. https://www.nbim.no/en/publications/reports/
 
 - Fidelity Charitable, Schwab Charitable, and Vanguard Charitable annual reports. Referenced for donor-advised fund assets.
 
-- Hertel-Fernandez, A. (2019). State Capture: How Conservative Activists, Big Businesses, and Wealthy Donors Reshaped the American States — and the Nation. Oxford University Press. Referenced for the broader political infrastructure analysis.
+- Hertel-Fernandez, A. (2019). State Capture: How Conservative Activists, Big Businesses, and Wealthy Donors Reshaped the American States — and the Nation. Oxford University Press. Referenced for the broader political infrastructure analysis. https://global.oup.com/academic/product/state-capture-9780190870799
 
-- Giridharadas, A. (2018). Winners Take All: The Elite Charade of Changing the World. Knopf. Referenced as background for the philanthropic-industrial complex critique.
+- Giridharadas, A. (2018). Winners Take All: The Elite Charade of Changing the World. Knopf. Referenced as background for the philanthropic-industrial complex critique. https://www.penguinrandomhouse.com/books/539747/winners-take-all-by-anand-giridharadas/9781101972670/
 
 All 195 sources for the series
 
@@ -474,6 +492,6 @@ All 195 sources for the series
 
 - The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Loop The machine that learns you: algorithms, ad auctions and dark patterns

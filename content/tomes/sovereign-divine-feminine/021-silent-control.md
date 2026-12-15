@@ -18,7 +18,7 @@ Also known as: silent treatment, nonverbal manipulation, covert control
 
 This chapter teaches you to see the second conversation: the one happening beneath words.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -298,7 +298,7 @@ Your body is not the price of keeping someone comfortable.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

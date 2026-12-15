@@ -18,7 +18,7 @@ Also known as: stalking after festival, unwanted contact, harassment, blocking s
 
 The Part That Follows You Home
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -190,7 +190,9 @@ She drew a sun on it.
 
 What this chapter is actually about
 
-Chapter 25 was the text that arrives on Sunday afternoon, timed to land in the re-entry window. This is the one that arrives every Sunday after that, for eleven weeks, and then buys a ticket. Five Tracks. The first is about why he experiences a campaign as devotion, which is not a rationalization he invented — the culture handed it to him fully formed. The last is about the four or five decent people around her who keep the channel open because nobody wants to be the one who makes it a thing.
+Chapter 25 was the text that arrives on Sunday afternoon, timed to land in the re-entry window. This is the one that arrives every Sunday after that, for eleven weeks, and then buys a ticket. Five Tracks.
+
+The first is about why he experiences a campaign as devotion, which is not a rationalization he invented — the culture handed it to him fully formed. The last is about the four or five decent people around her who keep the channel open because nobody wants to be the one who makes it a thing.
 
 The specific claim of this chapter is that the scene’s greatest structural virtue is also the infrastructure. Openness, porousness, radical welcome, no gatekeeping, everybody is family, everybody is findable, nobody is turned away, and the same forty people are at the same eleven events every year. That is not a flaw in the culture. It is the culture, it is why any of us are here, and it is also a fully-built location and schedule service that a patient person can use for free, forever, with no one’s permission.
 
@@ -202,9 +204,13 @@ Short. Then back to the flag by the second gate.
 
 Intermittent reinforcement is the behavioral finding that a reward delivered unpredictably produces far more persistent behavior than one delivered reliably — it is why slot machines work, and it is the single best explanation for why the least effective possible response to unwanted contact is an inconsistent one. One reply in ten silences does not read as discouragement; it reads as confirmation that the machine pays out, and it will produce more messages than either consistent silence or a single clear no.
 
-The extinction burst is the companion finding, and it is the one that gets people hurt: when a previously reinforced behavior stops being rewarded, it does not decay smoothly — it spikes first. Harder, faster, more. Which means the period immediately after a block, a clear refusal, or a cut-off is predictably the most active and the most dangerous stretch of the entire thing. This is not a reason to avoid cutting contact. It is a reason to cut contact and plan for the next three weeks, because a burst that you expected is a burst you documented.
+The extinction burst is the companion finding, and it is the one that gets people hurt: when a previously reinforced behavior stops being rewarded, it does not decay smoothly — it spikes first. Harder, faster, more.
 
-Course of conduct is the legal concept underneath nearly every stalking and harassment statute in the English-speaking world, and it is the reason the cold open is written the way it is. These laws do not generally ask whether any single act was criminal. They ask whether a pattern of acts, taken together, would cause a reasonable person to fear for their safety or suffer substantial emotional distress. Four messages, a second account, a mention to a guy at a venue, and a ticket to an event are each, individually, nothing. Course of conduct is the machinery for seeing them as one object — and it only works on evidence that somebody kept.
+Which means the period immediately after a block, a clear refusal, or a cut-off is predictably the most active and the most dangerous stretch of the entire thing. This is not a reason to avoid cutting contact. It is a reason to cut contact and plan for the next three weeks, because a burst that you expected is a burst you documented.
+
+Course of conduct is the legal concept underneath nearly every stalking and harassment statute in the English-speaking world, and it is the reason the cold open is written the way it is. These laws do not generally ask whether any single act was criminal. They ask whether a pattern of acts, taken together, would cause a reasonable person to fear for their safety or suffer substantial emotional distress.
+
+Four messages, a second account, a mention to a guy at a venue, and a ticket to an event are each, individually, nothing. Course of conduct is the machinery for seeing them as one object — and it only works on evidence that somebody kept.
 
 That is enough. Back to the flag.
 
@@ -410,7 +416,9 @@ Step 5 — Tell one person and give them access. A friend who is not in the same
 
 Step 6 — Then put it away. Add to it, do not re-read it. This is the step nobody includes and the one that keeps the file from becoming the thing that eats your year. The folder exists so you can stop carrying it in your head — that is its entire job.
 
-A note on protective orders, honestly: they exist, they are free or cheap to file in most US states, and for some people they genuinely stop this. They also require a legal name, a jurisdiction, service of process, and a court appearance, they are unevenly enforced, and — per Chapter 14 — the calculation about involving the legal system is not the same for everybody. A documentation spine is what makes that route available if you want it and useful if you do not, which is why it comes first and the decision comes later.
+A note on protective orders, honestly: they exist, they are free or cheap to file in most US states, and for some people they genuinely stop this. They also require a legal name, a jurisdiction, service of process, and a court appearance, they are unevenly enforced, and — per Chapter 14 — the calculation about involving the legal system is not the same for everybody.
+
+A documentation spine is what makes that route available if you want it and useful if you do not, which is why it comes first and the decision comes later.
 
 ### Vibe Check
 
@@ -612,15 +620,21 @@ Now you have been told.
 
 Studio Debut — First Unanswered Text. Learns Exactly The Wrong Lesson.
 
-Twenty-two, and it is his first real one — the first time someone he was certain about stopped replying. Sends three messages over two weeks. Gets blocked. Makes one additional account, purely to explain that he understands and is going to stop, which he sincerely believes is a courtesy. Gets blocked again, and this time it lands, and he is genuinely mortified and does not do it again for eleven years. The Studio Debut is not a predator and may never become one — most of them do not. What he acquires here, and keeps, is a shape: the belief that an unanswered thing is unfinished rather than answered, and the sense that a blocked channel is an obstacle in a story rather than a sentence at the end of one.
+Twenty-two, and it is his first real one — the first time someone he was certain about stopped replying. Sends three messages over two weeks. Gets blocked. Makes one additional account, purely to explain that he understands and is going to stop, which he sincerely believes is a courtesy. Gets blocked again, and this time it lands, and he is genuinely mortified and does not do it again for eleven years.
+
+The Studio Debut is not a predator and may never become one — most of them do not. What he acquires here, and keeps, is a shape: the belief that an unanswered thing is unfinished rather than answered, and the sense that a blocked channel is an obstacle in a story rather than a sentence at the end of one.
 
 Live Album — Eleven Weeks, Four Messages, One Spare Account
 
-Marek. Thirty-six. Eleven weeks, four messages, one additional account, one mention to a guy at a venue, and one ticket to an event he was going to anyway. Can recite his own restraint as a defense and is not wrong about any individual item on it. Knows the flag, the spot by the second gate, and what she does alone on Sunday morning, and has assembled none of it — it was all simply told to him, at breakfast, in September, by forty people being warm. The Live Album has never threatened anybody, has never touched anybody, is on no list at any event he will ever attend, and is currently standing in a field with a wristband he paid for, deciding what he is going to do about a sunrise set.
+Marek. Thirty-six. Eleven weeks, four messages, one additional account, one mention to a guy at a venue, and one ticket to an event he was going to anyway. Can recite his own restraint as a defense and is not wrong about any individual item on it.
+
+Knows the flag, the spot by the second gate, and what she does alone on Sunday morning, and has assembled none of it — it was all simply told to him, at breakfast, in September, by forty people being warm. The Live Album has never threatened anybody, has never touched anybody, is on no list at any event he will ever attend, and is currently standing in a field with a wristband he paid for, deciding what he is going to do about a sunrise set.
 
 Greatest Hits Compilation — An Open Scene With No List And No Door
 
-An industry with no shared ban list, anywhere, between any events — so that removal from one festival in June is invisible to a different festival in August, and frequently invisible to the same promoter’s other event in the same season. No database, no notification, no body, nothing. A culture whose openness is genuine, load-bearing and beautiful, and which therefore publishes, for free and in advance, the location and schedule of nearly everybody in it. Forty mutuals who have blocked nobody. Forty thousand wristbands and one safety office that has never been told anything until 2 a.m. And the deepest instinct in the entire scene — smooth it over, don’t make it a thing, we all have to camp together in October — operating, without a single person intending it, as the transmission layer.
+An industry with no shared ban list, anywhere, between any events — so that removal from one festival in June is invisible to a different festival in August, and frequently invisible to the same promoter’s other event in the same season. No database, no notification, no body, nothing. A culture whose openness is genuine, load-bearing and beautiful, and which therefore publishes, for free and in advance, the location and schedule of nearly everybody in it.
+
+Forty mutuals who have blocked nobody. Forty thousand wristbands and one safety office that has never been told anything until 2 a.m. And the deepest instinct in the entire scene — smooth it over, don’t make it a thing, we all have to camp together in October — operating, without a single person intending it, as the transmission layer.
 
 ## Tales From the Off-Season — The Save
 
@@ -738,7 +752,9 @@ Step 4 — Name your buffer and tell them. One person, by name, whose job is to 
 
 Step 5 — Agree a meeting point and a word. Where to go, who to text, what word means come and get me now. Same drill as the Chapter 27 briefing, pointed at one person instead of the weekend generally.
 
-Step 6 — Decide, deliberately, what you are not giving up. This is the step that is not about safety and it is the reason for the other five. Name the one thing about this event that is yours — the sunrise set, the Friday headliner, the walk to the far stage at 2 a.m. Then build the weekend so you keep it. The entire point of the preceding five steps is that you do not hand over a single thing you love in order to be safe, because handing things over is how people end up leaving the scene entirely, and the scene is the thing worth protecting.
+Step 6 — Decide, deliberately, what you are not giving up. This is the step that is not about safety and it is the reason for the other five. Name the one thing about this event that is yours — the sunrise set, the Friday headliner, the walk to the far stage at 2 a.m.
+
+Then build the weekend so you keep it. The entire point of the preceding five steps is that you do not hand over a single thing you love in order to be safe, because handing things over is how people end up leaving the scene entirely, and the scene is the thing worth protecting.
 
 ## The Sunrise Set
 
@@ -808,8 +824,8 @@ Chapter 27
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -18,7 +18,7 @@ Also known as: reciprocity trap, favors with strings attached, weaponized genero
 
 This chapter teaches you how manipulators turn generosity into a leash-and how to receive without becoming owned.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -288,7 +288,7 @@ You are allowed to be grateful and still be free.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

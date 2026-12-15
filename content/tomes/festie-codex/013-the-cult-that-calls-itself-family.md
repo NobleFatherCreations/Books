@@ -18,7 +18,7 @@ Also known as: high-control groups, cult tactics, festival camp politics, flying
 
 Camp Hierarchy, Group Chat Governance, and the People Who Own the Trailer
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -90,11 +90,17 @@ This is when the camp tells the truth about itself. Not in its manifesto. Not in
 
 Out by the kitchen, three people are doing work.
 
-Dinah is on her knees breaking down the propane stove. She is forty-one, a structural engineer in her default life, the person who read the load-bearing specs on the shade structure in 2017 and has quietly kept everyone under it safe from a windstorm every year since. She has been at this camp for eight years. She has been on her knees since seven a.m. Her water bottle has been empty for forty minutes. Nobody has refilled it. Not because anyone decided not to — the decision was never made. It just did not occur to the people who are not on their knees that the person on their knees might need water, which is itself a finding.
+Dinah is on her knees breaking down the propane stove. She is forty-one, a structural engineer in her default life, the person who read the load-bearing specs on the shade structure in 2017 and has quietly kept everyone under it safe from a windstorm every year since. She has been at this camp for eight years.
 
-Hugo is folding the parachute cloth with the focused fury that only genuinely sober people can summon at this hour. Seven years clean. Six full builds. The single person in this camp whose Sunday morning is not also a hangover. He has been working since six-fifteen a.m. He can see the inner-circle cushions from where he stands. He is not looking at them. He is looking at the parachute and he is thinking something specific that he has not yet said out loud but that he will say, at eleven-fourteen a.m., to Dinah, when he puts down the parachute and walks the twelve feet.
+She has been on her knees since seven a.m. Her water bottle has been empty for forty minutes. Nobody has refilled it. Not because anyone decided not to — the decision was never made. It just did not occur to the people who are not on their knees that the person on their knees might need water, which is itself a finding.
 
-Tomás is sorting bins. He joined the camp last year. He has not stopped doing labor since Thursday at nine a.m. He has lost four pounds. He has the specific two-thousand-yard stare of a man who was told this camp is family and is standing at the exact moment he realizes that family, in this camp, is a verb that means do the strike. He has a particular stillness that is not peace. It is the stillness of someone holding a very specific question very carefully and not yet knowing whether it is safe to put it down.
+Hugo is folding the parachute cloth with the focused fury that only genuinely sober people can summon at this hour. Seven years clean. Six full builds. The single person in this camp whose Sunday morning is not also a hangover. He has been working since six-fifteen a.m.
+
+He can see the inner-circle cushions from where he stands. He is not looking at them. He is looking at the parachute and he is thinking something specific that he has not yet said out loud but that he will say, at eleven-fourteen a.m., to Dinah, when he puts down the parachute and walks the twelve feet.
+
+Tomás is sorting bins. He joined the camp last year. He has not stopped doing labor since Thursday at nine a.m. He has lost four pounds. He has the specific two-thousand-yard stare of a man who was told this camp is family and is standing at the exact moment he realizes that family, in this camp, is a verb that means do the strike.
+
+He has a particular stillness that is not peace. It is the stillness of someone holding a very specific question very carefully and not yet knowing whether it is safe to put it down.
 
 The question is: if this is family, why am I the one carrying boxes.
 
@@ -104,15 +110,25 @@ Eight feet away, in the last remaining patch of shade on the entire lot, the inn
 
 Five people on cushions. Not build cushions — actual brought-from-home meditation cushions in coordinated earth tones, which were carried to the festival in a dedicated padded bag and which have never touched a tent stake.
 
-Lorelei the camp lead, who founded the camp in 2016, which she will tell you only when it is strategically useful. She is holding a hand-thrown ceramic mug that says HOLD SPACE / NOT GRUDGES in tasteful sans-serif. She does not technically own the truck. She does not technically own the trailer. She does, however, control the group chat — admin since founding, never transferred; the build list; the volunteer schedule; the wristband distribution, which she describes as “intuitive” and which has been the same intuition for nine years running; the relationship with the festival organizers; the camp Instagram; the password to the shared Dropbox where the budget allegedly lives. The budget has not been seen by anyone outside the inner circle in four years. Lorelei calls this “streamlined.”
+Lorelei the camp lead, who founded the camp in 2016, which she will tell you only when it is strategically useful. She is holding a hand-thrown ceramic mug that says HOLD SPACE / NOT GRUDGES in tasteful sans-serif. She does not technically own the truck. She does not technically own the trailer.
 
-Brett, her partner, is half-listening while rolling something with the unhurried hands of a man who has not done a meaningful camp labor task since 2019 and who is universally beloved because Brett is “the vibes.” Brett’s actual contribution this weekend was being charming at the Saturday afters and bringing two pints of mango sorbet that he ate himself in the trailer with the door closed. This is known. It is not addressed. It is the kind of thing that gets filed under Brett is Brett, which is the specific cognitive category for beloved people whose account is perpetually overdrawn but whose social credit is inexhaustible.
+She does, however, control the group chat — admin since founding, never transferred; the build list; the volunteer schedule; the wristband distribution, which she describes as “intuitive” and which has been the same intuition for nine years running; the relationship with the festival organizers; the camp Instagram; the password to the shared Dropbox where the budget allegedly lives. The budget has not been seen by anyone outside the inner circle in four years. Lorelei calls this “streamlined.”
 
-Marisol, three years in, is nodding emphatically. Marisol identified in year one that proximity to Lorelei is the actual currency in this camp and has been spending it carefully ever since. Marisol does not do dishes. Marisol “holds the emotional container,” which is one of those phrases that consistently means the same three other people will be doing the dishes. Marisol is on the camp’s annual poster, which has required an ongoing and gradually more creative rewriting of contribution history. Nobody has said this out loud. Dinah has said it in her head approximately forty times.
+Brett, her partner, is half-listening while rolling something with the unhurried hands of a man who has not done a meaningful camp labor task since 2019 and who is universally beloved because Brett is “the vibes.” Brett’s actual contribution this weekend was being charming at the Saturday afters and bringing two pints of mango sorbet that he ate himself in the trailer with the door closed.
 
-Ash, returning camper, is mostly quiet. Ash has been watching this camp long enough to know that quiet is the only safe posture when the inner circle is convening, especially on Sunday at eleven a.m. when the weekend has happened and the accounting has not yet been done. Ash has watched this exact type of conversation happen in 2022, 2023, and 2024 — always on Sunday morning, always about someone in the middle ring who had started asking questions, always ending with that person not being at the camp next year. Ash has not asked questions. This is not wisdom. It is the survival adaptation of someone who decided that belonging costs a certain amount of visibility and has been paying that toll for four years.
+This is known. It is not addressed. It is the kind of thing that gets filed under Brett is Brett, which is the specific cognitive category for beloved people whose account is perpetually overdrawn but whose social credit is inexhaustible.
 
-Pippa is first season. She is sitting slightly too straight and laughing slightly too hard at things that are not jokes. She is being onboarded. She thinks she is in. She is, in fact, being assessed. The assessment has been running since Thursday at two p.m. when Pippa arrived and immediately and genuinely started helping with the shade structure, which is how the camp identifies labor capacity in new arrivals. Lorelei noticed. Lorelei noted. The note is in a category that does not get written down but that has been translated, in previous seasons, into specific requests made approximately four months from now when the build planning starts.
+Marisol, three years in, is nodding emphatically. Marisol identified in year one that proximity to Lorelei is the actual currency in this camp and has been spending it carefully ever since. Marisol does not do dishes.
+
+Marisol “holds the emotional container,” which is one of those phrases that consistently means the same three other people will be doing the dishes. Marisol is on the camp’s annual poster, which has required an ongoing and gradually more creative rewriting of contribution history. Nobody has said this out loud. Dinah has said it in her head approximately forty times.
+
+Ash, returning camper, is mostly quiet. Ash has been watching this camp long enough to know that quiet is the only safe posture when the inner circle is convening, especially on Sunday at eleven a.m. when the weekend has happened and the accounting has not yet been done.
+
+Ash has watched this exact type of conversation happen in 2022, 2023, and 2024 — always on Sunday morning, always about someone in the middle ring who had started asking questions, always ending with that person not being at the camp next year. Ash has not asked questions. This is not wisdom. It is the survival adaptation of someone who decided that belonging costs a certain amount of visibility and has been paying that toll for four years.
+
+Pippa is first season. She is sitting slightly too straight and laughing slightly too hard at things that are not jokes. She is being onboarded. She thinks she is in. She is, in fact, being assessed. The assessment has been running since Thursday at two p.m. when Pippa arrived and immediately and genuinely started helping with the shade structure, which is how the camp identifies labor capacity in new arrivals.
+
+Lorelei noticed. Lorelei noted. The note is in a category that does not get written down but that has been translated, in previous seasons, into specific requests made approximately four months from now when the build planning starts.
 
 The Moment they are having is about Dinah.
 
@@ -194,7 +210,9 @@ That is the distance of the entire chapter.
 
 What this chapter is actually about
 
-This chapter is about how camps — the thing this scene invented that is genuinely one of its most extraordinary gifts, the chosen family structure that has held people through divorces and deaths and sobriety milestones and gender transitions and thirty-year friendships — get turned into governance structures by people who would never tolerate being called a government. We are covering seven moves, and before we cover them we are saying clearly: camps are not the problem. This scene would not exist without them. The truck, the trailer, the kitchen, the shade, the generator, the coffee at six a.m. for a stranger — that is real and it is worth protecting. This chapter is for protecting it from the small, mean, quiet version that puts the manifesto on the outside and runs the cartel underneath.
+This chapter is about how camps — the thing this scene invented that is genuinely one of its most extraordinary gifts, the chosen family structure that has held people through divorces and deaths and sobriety milestones and gender transitions and thirty-year friendships — get turned into governance structures by people who would never tolerate being called a government.
+
+We are covering seven moves, and before we cover them we are saying clearly: camps are not the problem. This scene would not exist without them. The truck, the trailer, the kitchen, the shade, the generator, the coffee at six a.m. for a stranger — that is real and it is worth protecting. This chapter is for protecting it from the small, mean, quiet version that puts the manifesto on the outside and runs the cartel underneath.
 
 ### The Tapers’ Section
 
@@ -204,7 +222,9 @@ Quick translation. Then back to the dust.
 
 Irving Janis named groupthink in the 1970s: the thing that happens when a small cohesive group becomes so committed to its own harmony that it stops being able to process reality. In festival language: when your camp has lost the ability to hear a true sentence because it would inconvenience the vibe, the vibe is now governing. The vibe is the king. Everyone else is a peasant in tie-dye with a parachute to fold.
 
-Whisper networks are informal information channels people build when formal accountability systems fail them. They are sometimes literally lifesaving. They are also, sometimes, run by the exact people who created the conditions that made formal protection impossible. Both can be true. The test is whether the whisper protects the vulnerable or protects the powerful. A whisper that warns first-timers about a known predator is sacred. A whisper that runs “Dinah has been intense” through the inner circle while Dinah is on her knees at seven a.m. is governance in a soft voice.
+Whisper networks are informal information channels people build when formal accountability systems fail them. They are sometimes literally lifesaving. They are also, sometimes, run by the exact people who created the conditions that made formal protection impossible. Both can be true.
+
+The test is whether the whisper protects the vulnerable or protects the powerful. A whisper that warns first-timers about a known predator is sacred. A whisper that runs “Dinah has been intense” through the inner circle while Dinah is on her knees at seven a.m. is governance in a soft voice.
 
 Power without process is the concept that describes what Lorelei has. She controls the chat, the budget, the wristbands, the relationships, and the narrative — and none of it is written down, transferred, or accountable to the camp’s stated values. The power is real. The process that would make it legible and contestable does not exist. That asymmetry is not an accident. Unwritten power is unchallenged power. The HOLD SPACE / NOT GRUDGES mug is the PR department of unwritten power.
 
@@ -238,7 +258,9 @@ Throne: two coolers. Court: whoever still owes him. Title: “family.” Donatio
 
 ### The Behavior
 
-She — or he, or they, but let’s stay with she for this instance because the Camp Mom archetype has a specific gendered flavor in most scenes — started as the person who just “took care of things.” The person who made sure the kitchen was stocked. Who remembered birthdays. Who texted when someone seemed off. Who knew where the extra tent stakes were. Who had the festival organizer’s cell number. Who handled it. The care was real. The competence was real. The centrality that resulted was also real and also, gradually, structural.
+She — or he, or they, but let’s stay with she for this instance because the Camp Mom archetype has a specific gendered flavor in most scenes — started as the person who just “took care of things.” The person who made sure the kitchen was stocked.
+
+Who remembered birthdays. Who texted when someone seemed off. Who knew where the extra tent stakes were. Who had the festival organizer’s cell number. Who handled it. The care was real. The competence was real. The centrality that resulted was also real and also, gradually, structural.
 
 The Camp Mom Power Grab is the conversion of informal care-role into informal governance authority. She controls the group chat because she set it up and never transferred admin. She controls the wristband distribution because she handled the relationship with the festival contact and knows the allocation system. She controls the build list because she’s the one who’s always done it. She controls the narrative because she’s been there the longest and people default to her read on things.
 
@@ -346,7 +368,9 @@ The response was not a refusal. A refusal can be contested. The response was a s
 
 ### The Read
 
-Watch the temperature gradient. After a question, a concern, a boundary, or a no — does the warmth level stay the same? Does information still flow to you as easily as before? Do you still get the invitation to the things you used to get invited to? The Soft Exile runs on the hypothesis that you will attribute the cooling to your own behavior — that you will decide you did something wrong and self-correct, or that you will decide the environment is unwelcoming and leave. Either outcome serves the cartel.
+Watch the temperature gradient. After a question, a concern, a boundary, or a no — does the warmth level stay the same? Does information still flow to you as easily as before? Do you still get the invitation to the things you used to get invited to?
+
+The Soft Exile runs on the hypothesis that you will attribute the cooling to your own behavior — that you will decide you did something wrong and self-correct, or that you will decide the environment is unwelcoming and leave. Either outcome serves the cartel.
 
 ### Counter-Drop — Run This: → The Draft Check
 
@@ -496,7 +520,9 @@ And then at 11:14 a.m. on Sunday, the inner circle is on cushions assessing the 
 
 The mask is perfect. The camp is running.
 
-The PLUR Mask is the most dangerous version of the Cartel because it weaponizes the actual language of liberation against the people the language was supposed to protect. The concern-raising vocabulary is so fluent that anyone who raises a concern will have their concern managed using the same vocabulary, by someone who uses it better. The accountability language is so present that accountability conversations are always available as a theoretical option and never executed in practice. The manifesto is so beautiful that pointing at the gap between the manifesto and the behavior feels like attacking something precious.
+The PLUR Mask is the most dangerous version of the Cartel because it weaponizes the actual language of liberation against the people the language was supposed to protect. The concern-raising vocabulary is so fluent that anyone who raises a concern will have their concern managed using the same vocabulary, by someone who uses it better.
+
+The accountability language is so present that accountability conversations are always available as a theoretical option and never executed in practice. The manifesto is so beautiful that pointing at the gap between the manifesto and the behavior feels like attacking something precious.
 
 The mask is the manifesto’s perfect evil twin.
 
@@ -600,7 +626,9 @@ Mirror Check At The Trailer
 
 You have been in Lorelei’s camp, or you have been Lorelei, or you have been Marisol sitting on the cushions while Dinah was on her knees, or you have been Ash watching and staying quiet because the calculation said quiet was safer.
 
-Have you ever called a newcomer “family” before they’d earned it, because naming the family was useful to you? Have you ever controlled a resource — the chat, the budget, the passes, the relationships — and declined to share it, not because sharing would hurt the camp, but because sharing would reduce your leverage? Have you ever felt the warmth toward a camp member diminish after they asked a question you found inconvenient, and attributed the cooling to something about them? Have you ever sat on cushions while other people did the work and told yourself you were contributing in other ways?
+Have you ever called a newcomer “family” before they’d earned it, because naming the family was useful to you? Have you ever controlled a resource — the chat, the budget, the passes, the relationships — and declined to share it, not because sharing would hurt the camp, but because sharing would reduce your leverage?
+
+Have you ever felt the warmth toward a camp member diminish after they asked a question you found inconvenient, and attributed the cooling to something about them? Have you ever sat on cushions while other people did the work and told yourself you were contributing in other ways?
 
 The Camp Cartel does not require a villain in linen. It requires a culture that has mistaken the performance of values for the practice of them, a power structure that accumulated quietly over years of competent caregiving, and a social environment where asking about the bank account is treated as a betrayal of the magic.
 
@@ -614,15 +642,23 @@ Do you walk it?
 
 Studio Debut — A Storage Unit, A Truck Schedule, And Real Love For It
 
-Lorelei in year one, 2016. She genuinely built something. She coordinated the storage unit and the truck and the organizer relationships and the build plan because she was the one who wanted it enough to do it. She genuinely called it family because she genuinely felt it. The control was functional, not political. The power was informal because it was too early to formalize. The first season was real. The studio debut sounds like exactly what it was: someone who loved the scene enough to build a thing and called everyone in it family because they felt like family. That is not a Track. That is a foundation. The Track started when the foundation calcified into architecture.
+Lorelei in year one, 2016. She genuinely built something. She coordinated the storage unit and the truck and the organizer relationships and the build plan because she was the one who wanted it enough to do it. She genuinely called it family because she genuinely felt it. The control was functional, not political.
+
+The power was informal because it was too early to formalize. The first season was real. The studio debut sounds like exactly what it was: someone who loved the scene enough to build a thing and called everyone in it family because they felt like family. That is not a Track. That is a foundation. The Track started when the foundation calcified into architecture.
 
 Live Album — The Manifesto Has A Visual Brand Now
 
-Lorelei in year seven. The manifesto has been updated. The Instagram has a distinct visual brand. The first-season funnel is running with the efficiency of something that has been refined through repetition. The Soft Exile has taken three people. The budget has not been seen by the full camp in four years. The vocabulary is fluent enough that any concern can be managed, any question can be reframed, any discomfort can be held in the container until it stops being inconvenient. Lorelei has not made a single explicit decision to run a cartel. She has made a thousand small decisions to maintain her position, each one individually defensible, collectively constituting a structure that serves her and costs Dinah and Hugo and Tomás years. The Live Album sounds like community. It is governance.
+Lorelei in year seven. The manifesto has been updated. The Instagram has a distinct visual brand. The first-season funnel is running with the efficiency of something that has been refined through repetition. The Soft Exile has taken three people. The budget has not been seen by the full camp in four years.
+
+The vocabulary is fluent enough that any concern can be managed, any question can be reframed, any discomfort can be held in the container until it stops being inconvenient. Lorelei has not made a single explicit decision to run a cartel. She has made a thousand small decisions to maintain her position, each one individually defensible, collectively constituting a structure that serves her and costs Dinah and Hugo and Tomás years. The Live Album sounds like community. It is governance.
 
 Greatest Hits Compilation — Community. Spelled Governance.
 
-The festival within the festival. The camp that is large enough to have its own infrastructure: its own sound system, its own kitchen operation, its own healing village, its own volunteer coordination, its own social media presence, its own alumni network, its own physical infrastructure worth tens of thousands of dollars. The cartel at this scale is not run by one person. It is run by a board of four people who are all inner ring and none of whom have significant accountability to the three hundred people who constitute the camp’s middle ring and first-season arrivals. The budget is a nonprofit. The founder salary is real. The volunteer labor is classified as “contribution.” The wristband allocation is a staff meeting agenda item that the three hundred people have never been invited to. The Greatest Hits Compilation is profiled in scene media twice a year. The people who left are occasionally described as “not being ready for the container.”
+The festival within the festival. The camp that is large enough to have its own infrastructure: its own sound system, its own kitchen operation, its own healing village, its own volunteer coordination, its own social media presence, its own alumni network, its own physical infrastructure worth tens of thousands of dollars. The cartel at this scale is not run by one person.
+
+It is run by a board of four people who are all inner ring and none of whom have significant accountability to the three hundred people who constitute the camp’s middle ring and first-season arrivals. The budget is a nonprofit. The founder salary is real.
+
+The volunteer labor is classified as “contribution.” The wristband allocation is a staff meeting agenda item that the three hundred people have never been invited to. The Greatest Hits Compilation is profiled in scene media twice a year. The people who left are occasionally described as “not being ready for the container.”
 
 ## Tales From the Strike Line — The Save
 
@@ -794,8 +830,8 @@ Service Road has its manifesto. Chapter 9 is where the manifesto meets the row �
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

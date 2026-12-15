@@ -5,13 +5,13 @@
 Site: https://noblefathercreations.com
 Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 
-## At Will (48 chapters, 9,543 words)
+## At Will (85 chapters, 159,783 words)
 
 - Live: https://noblefathercreations.com/atwill
 - Text: content/tomes/atwill/
 - Index: content/index/tomes/atwill.json
 
-## The Festie Bible (291 chapters, 195,465 words)
+## The Festie Bible (291 chapters, 195,464 words)
 
 - Live: https://noblefathercreations.com/festival
 - Text: content/tomes/festie-bible/
@@ -308,7 +308,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [When It’s Your Partner, Not Your Kid](https://noblefathercreations.com/festival/home-when-its-your-partner-not-your-kid)
 - [I Think They’re Taking Something](https://noblefathercreations.com/festival/home-i-think-theyre-taking-something)
 
-## The Festie Codex (64 chapters, 336,146 words)
+## The Festie Codex (64 chapters, 336,484 words)
 
 - Live: https://noblefathercreations.com/wook
 - Text: content/tomes/festie-codex/
@@ -378,7 +378,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [The Immune System Infrastructure Checklist](https://noblefathercreations.com/wook/the-immune-system-infrastructure-checklist)
 - [The Closing Argument](https://noblefathercreations.com/wook/the-closing-argument)
 
-## The Fractal (34 chapters, 238,648 words)
+## The Fractal (37 chapters, 271,927 words)
 
 - Live: https://noblefathercreations.com/fractal
 - Text: content/tomes/fractal/
@@ -392,6 +392,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [Education](https://noblefathercreations.com/fractal/education)
 - [Healthcare & Medicine](https://noblefathercreations.com/fractal/healthcare-and-medicine)
 - [Finance & Economics](https://noblefathercreations.com/fractal/finance-and-economics)
+- [Technology](https://noblefathercreations.com/fractal/technology)
 - [Family & Relationships](https://noblefathercreations.com/fractal/family-and-relationships)
 - [Legal & Justice System](https://noblefathercreations.com/fractal/legal-and-justice-system)
 - [Corporate & Workplace](https://noblefathercreations.com/fractal/corporate-and-workplace)
@@ -404,6 +405,8 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [Science & Academia](https://noblefathercreations.com/fractal/science-and-academia)
 - [Non-Profit / NGO Industry](https://noblefathercreations.com/fractal/nonprofits-and-ngo-industry)
 - [Beauty, Fashion & Body Image](https://noblefathercreations.com/fractal/beauty-fashion-and-body-image)
+- [Dating, Sexuality & Romance](https://noblefathercreations.com/fractal/dating-sexuality-and-romance)
+- [Child Welfare, Foster Care & Adoption](https://noblefathercreations.com/fractal/child-welfare-foster-care-and-adoption)
 - [Aging, Death & End-of-Life](https://noblefathercreations.com/fractal/aging-death-and-end-of-life)
 - [Energy, Environment & Natural Resources](https://noblefathercreations.com/fractal/energy-environment-and-natural-resources)
 - [Transportation & Mobility](https://noblefathercreations.com/fractal/transportation-and-mobility)
@@ -418,7 +421,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [The Frequency](https://noblefathercreations.com/fractal/the-frequency)
 - [The Largest Body](https://noblefathercreations.com/fractal/the-largest-body)
 
-## The Fractal 2 (519 chapters, 601,162 words)
+## The Fractal 2 (670 chapters, 1,517,736 words)
 
 - Live: not yet registered in sites.json
 - Text: content/tomes/fractal-2/
@@ -430,7 +433,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - Text: content/tomes/fractal-entertainment/
 - Index: content/index/tomes/fractal-entertainment.json
 
-## The Fracture (13 chapters, 88,813 words)
+## The Fracture (13 chapters, 89,291 words)
 
 - Live: https://noblefathercreations.com/fracture
 - Text: content/tomes/fracture/
@@ -449,25 +452,25 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [It Has Been Broken Before: The History That Works](https://noblefathercreations.com/fracture/it-has-been-broken-before)
 - [What Changes at Every Scale: The Action Map](https://noblefathercreations.com/fracture/what-changes-at-every-scale)
 
-## The Long After (46 chapters, 9,655 words)
+## The Long After (99 chapters, 128,390 words)
 
 - Live: https://noblefathercreations.com/longafter
 - Text: content/tomes/longafter/
 - Index: content/index/tomes/longafter.json
 
-## The Loop (48 chapters, 28,067 words)
+## The Loop (76 chapters, 150,980 words)
 
 - Live: https://noblefathercreations.com/loop
 - Text: content/tomes/loop/
 - Index: content/index/tomes/loop.json
 
-## The Pattern Decoder (379 chapters, 415,963 words)
+## The Pattern Decoder (492 chapters, 692,646 words)
 
 - Live: https://noblefathercreations.com/playbook
 - Text: content/tomes/pattern-decoder/
 - Index: content/index/tomes/pattern-decoder.json
 
-## Playground Protectors (35 chapters, 57,674 words)
+## Playground Protectors (35 chapters, 58,057 words)
 
 - Live: https://noblefathercreations.com/children
 - Text: content/tomes/playground-protectors/
@@ -508,13 +511,13 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [The Playground Protectors Pledge](https://noblefathercreations.com/children/the-playground-protectors-pledge)
 - [Resources](https://noblefathercreations.com/children/resources)
 
-## The Repair (49 chapters, 27,289 words)
+## The Repair (49 chapters, 27,509 words)
 
 - Live: https://noblefathercreations.com/repair
 - Text: content/tomes/repair/
 - Index: content/index/tomes/repair.json
 
-## The Sacred Divide (35 chapters, 620,979 words)
+## The Sacred Divide (36 chapters, 636,252 words)
 
 - Live: https://noblefathercreations.com/faith
 - Text: content/tomes/sacred-divide/
@@ -525,6 +528,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [Buddhism](https://noblefathercreations.com/faith/buddhism)
 - [Catholicism](https://noblefathercreations.com/faith/catholicism)
 - [Christianity](https://noblefathercreations.com/faith/christianity)
+- [The Sacred Divide](https://noblefathercreations.com/faith/codex)
 - [Confucianism](https://noblefathercreations.com/faith/confucianism)
 - [Dawoodi Bohra](https://noblefathercreations.com/faith/dawoodi-bohra)
 - [Eastern Orthodoxy](https://noblefathercreations.com/faith/eastern-orthodoxy)
@@ -555,25 +559,25 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [Unification Church / Family Federation](https://noblefathercreations.com/faith/unification-church)
 - [Zoroastrianism](https://noblefathercreations.com/faith/zoroastrianism)
 
-## The Weighing (39 chapters, 21,550 words)
+## The Weighing (70 chapters, 126,433 words)
 
 - Live: https://noblefathercreations.com/scale
 - Text: content/tomes/scale/
 - Index: content/index/tomes/scale.json
 
-## The Silence (47 chapters, 11,452 words)
+## The Silence (83 chapters, 142,869 words)
 
 - Live: https://noblefathercreations.com/silence
 - Text: content/tomes/silence/
 - Index: content/index/tomes/silence.json
 
-## The Slow Take (46 chapters, 10,057 words)
+## The Slow Take (78 chapters, 147,114 words)
 
 - Live: https://noblefathercreations.com/slowtake
 - Text: content/tomes/slowtake/
 - Index: content/index/tomes/slowtake.json
 
-## The Sovereign Divine Feminine (46 chapters, 57,859 words)
+## The Sovereign Divine Feminine (46 chapters, 58,960 words)
 
 - Live: https://noblefathercreations.com/feminine
 - Text: content/tomes/sovereign-divine-feminine/

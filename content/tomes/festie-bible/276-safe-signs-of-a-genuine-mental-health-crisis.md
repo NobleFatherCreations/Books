@@ -5,7 +5,7 @@ chapter: 276
 title: "Signs of a Genuine Mental Health Crisis"
 slug: "safe-signs-of-a-genuine-mental-health-crisis"
 source_html: "library/festival/safe-signs-of-a-genuine-mental-health-crisis.html"
-word_count: 664
+word_count: 663
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — Crisis Resources At Festivals","The Move","Say This"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: Mental Health Crisis, Psychiatric Emergency
 
 When It Is More Than a Difficult Trip
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -72,7 +72,7 @@ Mental health crises at festivals are underreported and underidentified because 
 
 ## Dark Reality — Crisis Resources At Festivals
 
-Zendo Project (zendoproject.org): difficult psychedelic experiences and mental health crisis — present at many major festivals. Festival medical tents: handle mental health crises as well as physical ones. 988 Suicide and Crisis Lifeline: call or text 988, 24/7, trained crisis counselors. Crisis Text Line: text HOME to 741741 — useful when a voice call feels too hard. If someone says anything that sounds like they are thinking about hurting themselves: take it seriously, stay with them, get help. "I am just going to make sure you are okay — come on, let us go find somewhere quiet together."
+Zendo Project (zendoproject.org): difficult psychedelic experiences and mental health crisis — present at many major festivals. Festival medical tents: handle mental health crises as well as physical ones. 988 Suicide & Crisis Lifeline: call or text 988, 24/7, trained crisis counselors. Crisis Text Line: text HOME to 741741 — useful when a voice call feels too hard. If someone says anything that sounds like they are thinking about hurting themselves: take it seriously, stay with them, get help. "I am just going to make sure you are okay — come on, let us go find somewhere quiet together."
 
 ## The Move
 
@@ -92,6 +92,6 @@ Back to the S.A.F.E. guide · Open this scenario in the book
 
 - The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

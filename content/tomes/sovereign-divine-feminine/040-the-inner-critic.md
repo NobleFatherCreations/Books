@@ -5,7 +5,7 @@ chapter: 40
 title: "The Inner Critic"
 slug: "the-inner-critic"
 source_html: "library/feminine/the-inner-critic.html"
-word_count: 1482
+word_count: 1497
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: inner critic, negative self-talk, internalized abuse
 
 This chapter teaches you how manipulation continues after contact ends-through an internal voice that sounds like “self-awareness” but functions like a cage.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -73,6 +73,8 @@ On this page (21)
 ## The Mission
 
 This chapter teaches you how manipulation continues after contact ends-through an internal voice that sounds like “self-awareness” but functions like a cage.
+
+Where the names come from: The fawn response was named by the therapist Pete Walker.
 
 You will learn to identify the Inner Critic as conditioning, interrupt it with the.
 
@@ -464,7 +466,7 @@ Note: This section goes into Appendix A: Somatic Liberation Library (Before/Duri
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

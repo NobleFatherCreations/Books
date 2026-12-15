@@ -5,7 +5,7 @@ chapter: 5
 title: "THE SUPER-FAST BEST FRIEND"
 slug: "the-super-fast-best-friend"
 source_html: "library/children/the-super-fast-best-friend.html"
-word_count: 1576
+word_count: 1588
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
@@ -24,7 +24,7 @@ For grown-ups, also known as: love bombing, instant friendship, moving too fast
 
 Sometimes a new friend says you are their best friend really fast. Real friendship grows slowly, like a plant. It is okay to take your time.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -176,7 +176,7 @@ Red The intensity includes threats (“if you don’t be my best friend I’ll h
 
 ## GROWN-UP CORNER
 
-Love bombing — the adult term for what this chapter calls the Super-Fast Best Friend — is one of the most well-documented early phases of controlling relationships. In adult romantic relationships and some intense friendships, it creates a manufactured sense of deep connection before genuine trust exists. This makes it very difficult for the target to evaluate the relationship clearly later, because the early warmth creates a baseline the person is always trying to return to.
+Love bombing — the adult term for what this chapter calls the Super-Fast Best Friend, described by the psychologist Margaret Singer in her studies of cult recruitment — is one of the most well-documented early phases of controlling relationships. In adult romantic relationships and some intense friendships, it creates a manufactured sense of deep connection before genuine trust exists. This makes it very difficult for the target to evaluate the relationship clearly later, because the early warmth creates a baseline the person is always trying to return to.
 
 Teaching children that the speed of a connection is worth examining — that real closeness takes time and that intensity is not the same as depth — is one of the most relationship-protective things you can do. It doesn’t make them suspicious of warmth. It makes them able to tell the difference between warmth and acceleration.
 
@@ -208,6 +208,6 @@ Parent and child: Think of a friendship you have that took a long time to feel r
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

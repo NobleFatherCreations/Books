@@ -5,7 +5,7 @@ chapter: 31
 title: "The Digital Leash"
 slug: "the-digital-leash"
 source_html: "library/feminine/the-digital-leash.html"
-word_count: 1406
+word_count: 1469
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","V — Validate — Your feelings are data"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: tech abuse, digital coercive control, phone monitoring, stalkerwa
 
 This chapter teaches you how technology becomes a cage: not through romance, not through arguments, but through monitoring.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -67,6 +67,8 @@ On this page (18)
 ## The Mission
 
 This chapter teaches you how technology becomes a cage: not through romance, not through arguments, but through monitoring.
+
+Where the names come from: Coercive control is the sociologist Evan Stark’s term, from Coercive Control (2007).
 
 The Digital Leash is coercive control with a user interface.
 
@@ -398,6 +400,8 @@ Truth: surveillance is not love
 
 Write your Digital Boundary Policy (one sentence you can repeat):
 
+A word of care: Saying a line like this to a partner who checks your phone can make things more dangerous. If you are not safe, skip the line and go to your safety plan, or call the hotline first: 1-800-799-7233, or text START to 88788.
+
 - “My devices, accounts, and passwords are private.”
 
 Then list 3 actions you will take this week for digital autonomy (choose what’s safe):
@@ -420,7 +424,7 @@ You are a sovereign woman — and your privacy is part of your peace.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

@@ -6,7 +6,7 @@ title: "THE FRIENDSHIP ARCHITECT"
 slug: "the-friendship-architect"
 source_html: "library/children/the-friendship-architect.html"
 word_count: 2438
-key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
+key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","BUILDING BLOCK ONE: THE KINDNESS BRICK","BUILDING BLOCK TWO: THE TRUST BRICK","BUILDING BLOCK THREE: THE CELEBRATION BRICK","BUILDING BLOCK FOUR: THE APOLOGY BRICK"]
 media_cue: null
 ---
 
@@ -24,7 +24,7 @@ For grown-ups, also known as: healthy friendships, making friends, friendship sk
 
 Good friendships are built step by step, with kindness, honesty, and trust. This mission shows you how to build friendships that feel good.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -66,19 +66,19 @@ Every chapter before this one taught you to recognize what is wrong. This chapte
 
 A friendship is not just the absence of tricks. It is the presence of something exactly: four building blocks that have to be there for the friendship to hold weight.
 
-#### BUILDING BLOCK ONE: THE KINDNESS BRICK
+### BUILDING BLOCK ONE: THE KINDNESS BRICK
 
 Kindness in a real friendship is not just being pleasant when things are easy. It is being honest in a way that respects someone. It is staying warm when you disagree. It is noticing when someone needs something before they ask for it. It is the Zill move of saying fair enough and meaning it — absorbing the correction without making it a moment.
 
-#### BUILDING BLOCK TWO: THE TRUST BRICK
+### BUILDING BLOCK TWO: THE TRUST BRICK
 
 Trust is not given. It is built from consistent behavior over time. Every time someone does what they said they would, the Trust Brick gets a little stronger. Every time the story matches the behavior. Every time they show up when it costs them something. Trust is the building up of small consistent things — not one grand gesture, but a hundred ordinary ones.
 
-#### BUILDING BLOCK THREE: THE CELEBRATION BRICK
+### BUILDING BLOCK THREE: THE CELEBRATION BRICK
 
 Real friends celebrate your wins without planning what they get from them. They are genuinely happy for you when something goes right — not waiting to see if your success threatens something, not adjusting their warmth based on whether your win makes them feel smaller. The Celebration Brick is what separates a friendship from a competition wearing friendship’s face.
 
-#### BUILDING BLOCK FOUR: THE APOLOGY BRICK
+### BUILDING BLOCK FOUR: THE APOLOGY BRICK
 
 The Apology Brick is the glue of the whole structure. Real friends make real apologies — exactly, without conditions, without the but that transfers responsibility back. And real friends receive apologies without weaponizing them, without storing them up, without making the apologizer perform additional contrition before being allowed back in. Both directions of the Apology Brick matter equally.
 
@@ -260,6 +260,6 @@ Parent and child: Tell each other about a friendship — from any time in your l
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

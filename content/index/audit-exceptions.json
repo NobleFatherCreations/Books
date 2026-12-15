@@ -6,18 +6,18 @@
    "slug": "pattern-decoder",
    "title": "The Pattern Decoder",
    "roman": "I",
-   "chapters": 379,
-   "source_words": 415963,
-   "extracted_words": 415963,
+   "chapters": 492,
+   "source_words": 692646,
+   "extracted_words": 692646,
    "verbatim": "PASS"
   },
   {
    "slug": "sacred-divide",
    "title": "The Sacred Divide",
    "roman": "II",
-   "chapters": 35,
-   "source_words": 620979,
-   "extracted_words": 620979,
+   "chapters": 36,
+   "source_words": 636252,
+   "extracted_words": 636252,
    "verbatim": "PASS"
   },
   {
@@ -25,8 +25,8 @@
    "title": "The Festie Codex",
    "roman": "III",
    "chapters": 64,
-   "source_words": 336146,
-   "extracted_words": 336146,
+   "source_words": 336484,
+   "extracted_words": 336484,
    "verbatim": "PASS"
   },
   {
@@ -34,8 +34,8 @@
    "title": "The Festie Bible",
    "roman": "IV",
    "chapters": 291,
-   "source_words": 195465,
-   "extracted_words": 195465,
+   "source_words": 195464,
+   "extracted_words": 195464,
    "verbatim": "PASS"
   },
   {
@@ -43,26 +43,26 @@
    "title": "The Sovereign Divine Feminine",
    "roman": "V",
    "chapters": 46,
-   "source_words": 57859,
-   "extracted_words": 57859,
+   "source_words": 58960,
+   "extracted_words": 58960,
    "verbatim": "PASS"
   },
   {
    "slug": "fractal",
    "title": "The Fractal",
    "roman": "VI",
-   "chapters": 34,
-   "source_words": 238648,
-   "extracted_words": 238648,
+   "chapters": 37,
+   "source_words": 271927,
+   "extracted_words": 271927,
    "verbatim": "PASS"
   },
   {
    "slug": "fractal-2",
    "title": "The Fractal 2",
    "roman": "VII",
-   "chapters": 519,
-   "source_words": 601162,
-   "extracted_words": 601162,
+   "chapters": 670,
+   "source_words": 1517736,
+   "extracted_words": 1517736,
    "verbatim": "PASS"
   },
   {
@@ -79,8 +79,8 @@
    "title": "The Fracture",
    "roman": "IX",
    "chapters": 13,
-   "source_words": 88813,
-   "extracted_words": 88813,
+   "source_words": 89291,
+   "extracted_words": 89291,
    "verbatim": "PASS"
   },
   {
@@ -88,53 +88,53 @@
    "title": "Playground Protectors",
    "roman": "X",
    "chapters": 35,
-   "source_words": 57674,
-   "extracted_words": 57674,
+   "source_words": 58057,
+   "extracted_words": 58057,
    "verbatim": "PASS"
   },
   {
    "slug": "loop",
    "title": "The Loop",
    "roman": "XI",
-   "chapters": 48,
-   "source_words": 28067,
-   "extracted_words": 28067,
+   "chapters": 76,
+   "source_words": 150980,
+   "extracted_words": 150980,
    "verbatim": "PASS"
   },
   {
    "slug": "scale",
    "title": "The Weighing",
    "roman": "XII",
-   "chapters": 39,
-   "source_words": 21550,
-   "extracted_words": 21550,
+   "chapters": 70,
+   "source_words": 126433,
+   "extracted_words": 126433,
    "verbatim": "PASS"
   },
   {
    "slug": "silence",
    "title": "The Silence",
    "roman": "XIII",
-   "chapters": 47,
-   "source_words": 11452,
-   "extracted_words": 11452,
+   "chapters": 83,
+   "source_words": 142869,
+   "extracted_words": 142869,
    "verbatim": "PASS"
   },
   {
    "slug": "longafter",
    "title": "The Long After",
    "roman": "XIV",
-   "chapters": 46,
-   "source_words": 9655,
-   "extracted_words": 9655,
+   "chapters": 99,
+   "source_words": 128390,
+   "extracted_words": 128390,
    "verbatim": "PASS"
   },
   {
    "slug": "atwill",
    "title": "At Will",
    "roman": "XV",
-   "chapters": 48,
-   "source_words": 9543,
-   "extracted_words": 9543,
+   "chapters": 85,
+   "source_words": 159783,
+   "extracted_words": 159783,
    "verbatim": "PASS"
   },
   {
@@ -142,17 +142,17 @@
    "title": "The Repair",
    "roman": "XVI",
    "chapters": 49,
-   "source_words": 27289,
-   "extracted_words": 27289,
+   "source_words": 27509,
+   "extracted_words": 27509,
    "verbatim": "PASS"
   },
   {
    "slug": "slowtake",
    "title": "The Slow Take",
    "roman": "XVII",
-   "chapters": 46,
-   "source_words": 10057,
-   "extracted_words": 10057,
+   "chapters": 78,
+   "source_words": 147114,
+   "extracted_words": 147114,
    "verbatim": "PASS"
   }
  ],
@@ -170,14 +170,27 @@
   {
    "tome": "pattern-decoder",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 224,
+   "words": 263,
+   "files": [
+    "instruments/playbook/site/404.html",
+    "instruments/playbook/site/about-this-guide.html",
+    "instruments/playbook/site/abstraction-escalation.html"
+   ],
+   "instances": 116587,
+   "pages": 492
+  },
+  {
+   "tome": "pattern-decoder",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 4,
    "files": [
     "instruments/playbook/site/abstraction-escalation.html",
     "instruments/playbook/site/account-control.html",
     "instruments/playbook/site/accountability-evasion-via-diagnosis-trash-can-diagnosis.html"
    ],
-   "instances": 83670,
-   "pages": 379
+   "instances": 1681,
+   "pages": 367
   },
   {
    "tome": "sacred-divide",
@@ -214,8 +227,29 @@
     "library/faith/anglicanism.html",
     "library/faith/bahai.html"
    ],
-   "instances": 11523,
-   "pages": 35
+   "instances": 12668,
+   "pages": 36
+  },
+  {
+   "tome": "sacred-divide",
+   "kind": "empty-page",
+   "files": [
+    "library/faith/codex.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "sacred-divide",
+   "kind": "unknown-entity",
+   "entities": [
+    "&crarr;"
+   ],
+   "files": [
+    "library/faith/codex.html"
+   ],
+   "instances": 1,
+   "pages": 1
   },
   {
    "tome": "festie-codex",
@@ -231,13 +265,13 @@
   {
    "tome": "festie-codex",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 203,
+   "words": 213,
    "files": [
     "library/wook/before-we-roll.html",
     "library/wook/the-cast.html",
     "library/wook/the-lexicon.html"
    ],
-   "instances": 13647,
+   "instances": 14287,
    "pages": 64
   },
   {
@@ -267,13 +301,13 @@
   {
    "tome": "festie-bible",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 225,
+   "words": 235,
    "files": [
     "library/festival/women-attendees.html",
     "library/festival/grove-youre-my-person.html",
     "library/festival/grove-i-got-you-babe.html"
    ],
-   "instances": 63110,
+   "instances": 66020,
    "pages": 291
   },
   {
@@ -303,13 +337,13 @@
   {
    "tome": "sovereign-divine-feminine",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 202,
+   "words": 213,
    "files": [
     "library/feminine/preface.html",
     "library/feminine/the-30-minute-rescue.html",
     "library/feminine/the-sovereign-framework.html"
    ],
-   "instances": 9683,
+   "instances": 10189,
    "pages": 46
   },
   {
@@ -346,20 +380,20 @@
     "library/fractal/the-origin.html",
     "library/fractal/the-spiritual-lens.html"
    ],
-   "instances": 33,
-   "pages": 33
+   "instances": 36,
+   "pages": 36
   },
   {
    "tome": "fractal",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 199,
+   "words": 209,
    "files": [
     "library/fractal/the-pattern.html",
     "library/fractal/the-origin.html",
     "library/fractal/the-spiritual-lens.html"
    ],
-   "instances": 7004,
-   "pages": 34
+   "instances": 7998,
+   "pages": 37
   },
   {
    "tome": "fractal",
@@ -375,6 +409,44 @@
   {
    "tome": "fractal-2",
    "kind": "edge-tag",
+   "tag": "figure",
+   "count": 1,
+   "files": [
+    "library/fractal2/site/fractal2/corporate/bait-and-switch.html",
+    "library/fractal2/site/fractal2/corporate/categories/accountability-evasion.html",
+    "library/fractal2/site/fractal2/corporate/categories/capture-attachment.html"
+   ],
+   "instances": 151,
+   "pages": 150
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 3,
+   "files": [
+    "library/fractal2/site/fractal2/corporate/bait-and-switch.html",
+    "library/fractal2/site/fractal2/corporate/categories/accountability-evasion.html",
+    "library/fractal2/site/fractal2/corporate/categories/capture-attachment.html"
+   ],
+   "instances": 604,
+   "pages": 306
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 778,
+   "files": [
+    "library/fractal2/site/fractal2/corporate/bait-and-switch.html",
+    "library/fractal2/site/fractal2/corporate/categories/accountability-evasion.html",
+    "library/fractal2/site/fractal2/corporate/categories/capture-attachment.html"
+   ],
+   "instances": 261036,
+   "pages": 670
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "edge-tag",
    "tag": "input",
    "count": 1,
    "files": [
@@ -383,42 +455,6 @@
    ],
    "instances": 6,
    "pages": 2
-  },
-  {
-   "tome": "fractal-2",
-   "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 241,
-   "files": [
-    "library/fractal2/site/fractal2/entertainment/a-z.html",
-    "library/fractal2/site/fractal2/entertainment/bait-and-switch.html",
-    "library/fractal2/site/fractal2/entertainment/before-you-sign.html"
-   ],
-   "instances": 140577,
-   "pages": 519
-  },
-  {
-   "tome": "fractal-2",
-   "kind": "edge-tag",
-   "tag": "details",
-   "count": 1,
-   "files": [
-    "library/fractal2/site/fractal2/entertainment/bait-and-switch.html",
-    "library/fractal2/site/fractal2/entertainment/bureaucratic-violence.html",
-    "library/fractal2/site/fractal2/entertainment/character-assassination.html"
-   ],
-   "instances": 175,
-   "pages": 157
-  },
-  {
-   "tome": "fractal-2",
-   "kind": "edge-tag",
-   "tag": "figure",
-   "count": 1,
-   "files": [
-    "library/fractal2/site/fractal2/entertainment/map.html"
-   ],
-   "instances": 1,
-   "pages": 1
   },
   {
    "tome": "fractal-2",
@@ -443,6 +479,29 @@
    "pages": 1
   },
   {
+   "tome": "fractal-2",
+   "kind": "edge-tag",
+   "tag": "canvas",
+   "count": 1,
+   "files": [
+    "library/fractal2/site/fractal2/film.html",
+    "library/fractal2/site/fractal2/hub.html"
+   ],
+   "instances": 2,
+   "pages": 2
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "edge-tag",
+   "tag": "pre",
+   "count": 1,
+   "files": [
+    "library/fractal2/site/fractal2/film.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
    "tome": "fractal-entertainment",
    "kind": "edge-tag",
    "tag": "input",
@@ -456,13 +515,13 @@
   {
    "tome": "fractal-entertainment",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 214,
+   "words": 224,
    "files": [
     "library/fractal/sectors/ent/site/fractal/entertainment/a-z.html",
     "library/fractal/sectors/ent/site/fractal/entertainment/bait-and-switch.html",
     "library/fractal/sectors/ent/site/fractal/entertainment/bureaucratic-violence.html"
    ],
-   "instances": 37411,
+   "instances": 39151,
    "pages": 174
   },
   {
@@ -505,13 +564,13 @@
   {
    "tome": "fracture",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 206,
+   "words": 216,
    "files": [
     "library/fracture/fifty-trillion-dollars.html",
     "library/fracture/the-ownership-class.html",
     "library/fracture/thirty-pipelines-one-destination.html"
    ],
-   "instances": 2807,
+   "instances": 2937,
    "pages": 13
   },
   {
@@ -528,13 +587,13 @@
   {
    "tome": "playground-protectors",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 208,
+   "words": 218,
    "files": [
     "library/children/a-note-for-grown-ups-and-kids-reading-together.html",
     "library/children/the-memory-mixer-upper.html",
     "library/children/the-blame-game.html"
    ],
-   "instances": 7354,
+   "instances": 7704,
    "pages": 35
   },
   {
@@ -552,12 +611,25 @@
   },
   {
    "tome": "loop",
-   "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 201,
+   "kind": "page-not-extracted",
+   "why": "main restructured this book into one page per chapter; all.html duplicates them, index and contents are navigation",
    "files": [
+    "library/loop/all.html",
+    "library/loop/contents.html",
     "library/loop/index.html"
    ],
-   "instances": 201,
+   "instances": 3,
+   "pages": 3
+  },
+  {
+   "tome": "loop",
+   "kind": "edge-tag",
+   "tag": "form",
+   "count": 1,
+   "files": [
+    "library/loop/search.html"
+   ],
+   "instances": 1,
    "pages": 1
   },
   {
@@ -566,12 +638,35 @@
    "tag": "input",
    "count": 1,
    "files": [
-    "library/loop/index.html#BODIES[18]",
-    "library/loop/index.html#BODIES[24]",
-    "library/loop/index.html#BODIES[26]"
+    "library/loop/search.html"
    ],
-   "instances": 8,
-   "pages": 8
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "loop",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 210,
+   "files": [
+    "library/loop/search.html",
+    "library/loop/if-its-happening-right-now.html",
+    "library/loop/you-are-reading-this-on-it.html"
+   ],
+   "instances": 24132,
+   "pages": 76
+  },
+  {
+   "tome": "loop",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/loop/if-its-happening-right-now.html",
+    "library/loop/you-are-reading-this-on-it.html",
+    "library/loop/nobody-designed-this.html"
+   ],
+   "instances": 349,
+   "pages": 73
   },
   {
    "tome": "loop",
@@ -579,30 +674,21 @@
    "tag": "table",
    "count": 1,
    "files": [
-    "library/loop/index.html#BODIES[24]"
+    "library/loop/data-brokers.html",
+    "library/loop/the-desperation-premium.html",
+    "library/loop/prediction-markets-and-sweepstakes-casinos.html"
    ],
-   "instances": 1,
-   "pages": 1
+   "instances": 8,
+   "pages": 8
   },
   {
    "tome": "scale",
-   "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 202,
+   "kind": "page-not-extracted",
+   "why": "main restructured this book into one page per chapter; all.html duplicates them, index and contents are navigation",
    "files": [
+    "library/scale/all.html",
+    "library/scale/contents.html",
     "library/scale/index.html"
-   ],
-   "instances": 202,
-   "pages": 1
-  },
-  {
-   "tome": "scale",
-   "kind": "edge-tag",
-   "tag": "table",
-   "count": 1,
-   "files": [
-    "library/scale/index.html#BODIES[3]",
-    "library/scale/index.html#BODIES[12]",
-    "library/scale/index.html#BODIES[20]"
    ],
    "instances": 3,
    "pages": 3
@@ -610,65 +696,362 @@
   {
    "tome": "scale",
    "kind": "edge-tag",
+   "tag": "table",
+   "count": 1,
+   "files": [
+    "library/scale/you-learned-to-see-this-is-how-you-learn-to-weigh.html",
+    "library/scale/this-book-in-the-wrong-hands.html",
+    "library/scale/the-two-errors-and-what-they-actually-cost.html"
+   ],
+   "instances": 28,
+   "pages": 27
+  },
+  {
+   "tome": "scale",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 4,
+   "files": [
+    "library/scale/you-learned-to-see-this-is-how-you-learn-to-weigh.html",
+    "library/scale/the-two-errors-and-what-they-actually-cost.html",
+    "library/scale/most-people-most-days.html"
+   ],
+   "instances": 350,
+   "pages": 61
+  },
+  {
+   "tome": "scale",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 253,
+   "files": [
+    "library/scale/you-learned-to-see-this-is-how-you-learn-to-weigh.html",
+    "library/scale/this-book-in-the-wrong-hands.html",
+    "library/scale/the-two-errors-and-what-they-actually-cost.html"
+   ],
+   "instances": 17672,
+   "pages": 70
+  },
+  {
+   "tome": "scale",
+   "kind": "edge-tag",
+   "tag": "input",
+   "count": 4,
+   "files": [
+    "library/scale/this-book-in-the-wrong-hands.html",
+    "library/scale/a-boundary-or-a-rule.html",
+    "library/scale/grief-in-the-costume-of-analysis.html"
+   ],
+   "instances": 108,
+   "pages": 18
+  },
+  {
+   "tome": "scale",
+   "kind": "edge-tag",
+   "tag": "form",
+   "count": 1,
+   "files": [
+    "library/scale/search.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "silence",
+   "kind": "page-not-extracted",
+   "why": "main restructured this book into one page per chapter; all.html duplicates them, index and contents are navigation",
+   "files": [
+    "library/silence/all.html",
+    "library/silence/contents.html",
+    "library/silence/index.html"
+   ],
+   "instances": 3,
+   "pages": 3
+  },
+  {
+   "tome": "silence",
+   "kind": "edge-tag",
+   "tag": "form",
+   "count": 1,
+   "files": [
+    "library/silence/search.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "silence",
+   "kind": "edge-tag",
    "tag": "input",
    "count": 1,
    "files": [
-    "library/scale/index.html#BODIES[9]",
-    "library/scale/index.html#BODIES[17]",
-    "library/scale/index.html#BODIES[20]"
+    "library/silence/search.html"
    ],
-   "instances": 5,
-   "pages": 5
+   "instances": 1,
+   "pages": 1
   },
   {
    "tome": "silence",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 187,
+   "words": 210,
    "files": [
-    "library/silence/index.html"
+    "library/silence/search.html",
+    "library/silence/if-youre-not-safe-right-now.html",
+    "library/silence/nobody-asked-and-you-noticed.html"
    ],
-   "instances": 187,
+   "instances": 26790,
+   "pages": 83
+  },
+  {
+   "tome": "silence",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/silence/if-youre-not-safe-right-now.html",
+    "library/silence/nobody-asked-and-you-noticed.html",
+    "library/silence/why-this-sits-beside-the-book-for-women-not-instead-of-it.html"
+   ],
+   "instances": 378,
+   "pages": 80
+  },
+  {
+   "tome": "silence",
+   "kind": "edge-tag",
+   "tag": "table",
+   "count": 1,
+   "files": [
+    "library/silence/the-numbers-honestly.html"
+   ],
+   "instances": 1,
    "pages": 1
   },
   {
    "tome": "longafter",
-   "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 187,
+   "kind": "page-not-extracted",
+   "why": "main restructured this book into one page per chapter; all.html duplicates them, index and contents are navigation",
    "files": [
+    "library/longafter/all.html",
+    "library/longafter/contents.html",
     "library/longafter/index.html"
    ],
-   "instances": 187,
+   "instances": 3,
+   "pages": 3
+  },
+  {
+   "tome": "longafter",
+   "kind": "edge-tag",
+   "tag": "form",
+   "count": 1,
+   "files": [
+    "library/longafter/search.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "longafter",
+   "kind": "edge-tag",
+   "tag": "input",
+   "count": 1,
+   "files": [
+    "library/longafter/search.html",
+    "library/longafter/the-first-30-days.html",
+    "library/longafter/your-address-your-records-your-mail.html"
+   ],
+   "instances": 83,
+   "pages": 7
+  },
+  {
+   "tome": "longafter",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 213,
+   "files": [
+    "library/longafter/search.html",
+    "library/longafter/if-youre-not-safe-right-now.html",
+    "library/longafter/leaving-was-the-middle.html"
+   ],
+   "instances": 33059,
+   "pages": 99
+  },
+  {
+   "tome": "longafter",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/longafter/if-youre-not-safe-right-now.html",
+    "library/longafter/leaving-was-the-middle.html",
+    "library/longafter/what-is-post-separation-abuse.html"
+   ],
+   "instances": 85,
+   "pages": 85
+  },
+  {
+   "tome": "longafter",
+   "kind": "edge-tag",
+   "tag": "table",
+   "count": 1,
+   "files": [
+    "library/longafter/the-shape-it-takes-when-they-cant-reach-you-directly.html",
+    "library/longafter/abuse-or-a-hard-breakup.html",
+    "library/longafter/systems-abuse.html"
+   ],
+   "instances": 9,
+   "pages": 8
+  },
+  {
+   "tome": "atwill",
+   "kind": "page-not-extracted",
+   "why": "main restructured this book into one page per chapter; all.html duplicates them, index and contents are navigation",
+   "files": [
+    "library/atwill/all.html",
+    "library/atwill/contents.html",
+    "library/atwill/index.html"
+   ],
+   "instances": 3,
+   "pages": 3
+  },
+  {
+   "tome": "atwill",
+   "kind": "edge-tag",
+   "tag": "form",
+   "count": 1,
+   "files": [
+    "library/atwill/search.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "atwill",
+   "kind": "edge-tag",
+   "tag": "input",
+   "count": 1,
+   "files": [
+    "library/atwill/search.html"
+   ],
+   "instances": 1,
    "pages": 1
   },
   {
    "tome": "atwill",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 184,
+   "words": 210,
    "files": [
-    "library/atwill/index.html"
+    "library/atwill/search.html",
+    "library/atwill/if-youre-not-safe-at-work.html",
+    "library/atwill/most-of-your-waking-life-happens-here.html"
    ],
-   "instances": 184,
-   "pages": 1
+   "instances": 27204,
+   "pages": 85
+  },
+  {
+   "tome": "atwill",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/atwill/if-youre-not-safe-at-work.html",
+    "library/atwill/most-of-your-waking-life-happens-here.html",
+    "library/atwill/what-at-will-actually-means.html"
+   ],
+   "instances": 395,
+   "pages": 83
+  },
+  {
+   "tome": "atwill",
+   "kind": "edge-tag",
+   "tag": "table",
+   "count": 1,
+   "files": [
+    "library/atwill/a-bad-job-versus-a-coercive-one.html",
+    "library/atwill/manufactured-urgency-as-a-permanent-state.html",
+    "library/atwill/the-improvement-plan-that-is-a-termination.html"
+   ],
+   "instances": 8,
+   "pages": 8
   },
   {
    "tome": "repair",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 190,
+   "words": 198,
    "files": [
     "library/repair/index.html"
    ],
-   "instances": 190,
+   "instances": 198,
+   "pages": 1
+  },
+  {
+   "tome": "slowtake",
+   "kind": "page-not-extracted",
+   "why": "main restructured this book into one page per chapter; all.html duplicates them, index and contents are navigation",
+   "files": [
+    "library/slowtake/all.html",
+    "library/slowtake/contents.html",
+    "library/slowtake/index.html"
+   ],
+   "instances": 3,
+   "pages": 3
+  },
+  {
+   "tome": "slowtake",
+   "kind": "edge-tag",
+   "tag": "form",
+   "count": 1,
+   "files": [
+    "library/slowtake/search.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "slowtake",
+   "kind": "edge-tag",
+   "tag": "input",
+   "count": 1,
+   "files": [
+    "library/slowtake/search.html"
+   ],
+   "instances": 1,
    "pages": 1
   },
   {
    "tome": "slowtake",
    "kind": "aria-hidden-or-ui-text-skipped",
-   "words": 186,
+   "words": 212,
    "files": [
-    "library/slowtake/index.html"
+    "library/slowtake/search.html",
+    "library/slowtake/if-its-happening-right-now.html",
+    "library/slowtake/this-is-written-for-the-son-or-the-daughter.html"
    ],
-   "instances": 186,
-   "pages": 1
+   "instances": 25875,
+   "pages": 78
+  },
+  {
+   "tome": "slowtake",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/slowtake/if-its-happening-right-now.html",
+    "library/slowtake/this-is-written-for-the-son-or-the-daughter.html",
+    "library/slowtake/why-later-life-is-targeted.html"
+   ],
+   "instances": 351,
+   "pages": 75
+  },
+  {
+   "tome": "slowtake",
+   "kind": "edge-tag",
+   "tag": "table",
+   "count": 1,
+   "files": [
+    "library/slowtake/how-scammers-get-paid.html",
+    "library/slowtake/isolation-is-the-setup.html",
+    "library/slowtake/care-that-became-control.html"
+   ],
+   "instances": 20,
+   "pages": 17
   },
   {
    "kind": "source-not-extracted",

@@ -5,7 +5,7 @@ chapter: 39
 title: "If Someone’s Not Okay"
 slug: "bass-if-someones-not-okay"
 source_html: "library/festival/bass-if-someones-not-okay.html"
-word_count: 624
+word_count: 623
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — Crisis Resources At Festivals","The Move","Say This"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: Crisis Intervention, Peer Support
 
 Mental Health & Crisis Support at Festivals
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -72,7 +72,7 @@ Festival environments can precipitate real mental health crises — substance ef
 
 ## Dark Reality — Crisis Resources At Festivals
 
-Zendo Project (zendoproject.org) specializes in difficult psychedelic experiences and is present at many festivals — they can help with everything from bad trips to deeper crisis. Festival medical tents handle mental health crises — this is not just for physical injuries. Crisis Text Line: text HOME to 741741 — works where voice calls feel too hard. 988 Suicide and Crisis Lifeline: call or text 988, available 24/7. If someone is in immediate danger, get festival medical or call 911. Staying with someone in crisis until help arrives is the most important thing you can do.
+Zendo Project (zendoproject.org) specializes in difficult psychedelic experiences and is present at many festivals — they can help with everything from bad trips to deeper crisis. Festival medical tents handle mental health crises — this is not just for physical injuries. Crisis Text Line: text HOME to 741741 — works where voice calls feel too hard. 988 Suicide & Crisis Lifeline: call or text 988, available 24/7. If someone is in immediate danger, get festival medical or call 911. Staying with someone in crisis until help arrives is the most important thing you can do.
 
 ## The Move
 
@@ -92,6 +92,6 @@ Back to the B.A.S.S. guide · Open this scenario in the book
 
 - The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

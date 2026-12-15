@@ -5365,3 +5365,9 @@ Festie Bible, Repair, Fractal; remakes Silence → At Will → Slow Take → Loo
 casting, NFC). New `docs/BOOK-FLOW-V4.md`: 5-layer architecture, phases with gates, definition of done, lessons→gates,
 Step 0 shared tooling (generic build_book.py proven on Long After, pipeline.sh --book, shared guards) to build with The Silence.
 Wookbook archive checked: prose files are copies of the books; codex packets are Decoder prompts (finished text already in Books).
+
+## 2026-12-15 — Codex shell merged with main (hub v20), sources re-extracted
+- Branch `feat/codex-v20-merge` = origin/main + Codex `/tomes` shell. Conflicts: `.gitignore` (kept both), `.mcp.json` (our 6 servers).
+- main restructured loop, scale, silence, longafter, atwill, slowtake into one HTML page per chapter; extractor now reads them as `pages` (skips index/contents/all). Result: 2,398 chapters (was 1,913), 5,236,223 words (was 3,226,650 by the old count method), all verbatim.
+- longafter chapter 98 is a source redirect stub ("This page has moved"); kept verbatim, noindex in the shell.
+- Draft pathways remapped to new longafter/silence chapter titles (still draft). Release gate now compares to origin/main and counts totals dynamically.

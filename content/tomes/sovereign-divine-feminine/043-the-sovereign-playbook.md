@@ -5,7 +5,7 @@ chapter: 43
 title: "The Sovereign Playbook"
 slug: "the-sovereign-playbook"
 source_html: "library/feminine/the-sovereign-playbook.html"
-word_count: 1449
+word_count: 1470
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: scripts for manipulation, how to respond to a narcissist, boundar
 
 This chapter turns your insight into a repeatable field system-so you stop improvising while activated and start responding with muscle memory.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -71,6 +71,8 @@ On this page (20)
 ## The Mission
 
 This chapter turns your insight into a repeatable field system-so you stop improvising while activated and start responding with muscle memory.
+
+Where the names come from: The gray rock method was named in 2012 by a mental-health blogger who writes as Skylar.
 
 The Sovereign Playbook is how you hold your frame, protect your nervous system, and exit traps without needing to “win” inside them.
 
@@ -462,7 +464,7 @@ Sovereignty is not winning the war-it’s refusing to live on the battlefield.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

@@ -18,7 +18,7 @@ Also known as: persuasion techniques, author confession
 
 First person. From the PLURth Angel. The sixteen moves this book ran on you.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -36,11 +36,15 @@ This is not a trick ending. The teaching was real. The persuasion operations are
 
 Here are the sixteen moves. In order.
 
-1. The Reciprocity Hook In The Disclaimer. Before Chapter 1, the book gave you something: the honest statement that this was written by someone who has been in it, who loves it, who is writing to a friend in a tent at four a.m. with a flashlight. That gift was real. It was also the Kandi Debt Racket: by the time the chapters started asking things of you, you had already received something that made the asking feel like a conversation between equals rather than an instruction manual being read at you.
+1. The Reciprocity Hook In The Disclaimer. Before Chapter 1, the book gave you something: the honest statement that this was written by someone who has been in it, who loves it, who is writing to a friend in a tent at four a.m. with a flashlight.
+
+That gift was real. It was also the Kandi Debt Racket: by the time the chapters started asking things of you, you had already received something that made the asking feel like a conversation between equals rather than an instruction manual being read at you.
 
 2. The Authority Plus Vivid Imagery In Chapter 1. Daniel Weiss. Hannah Reyes. The sound of a head on asphalt. The chapter opened on a concrete disaster rather than an abstract principle, which bypassed your skeptical reader’s facility and put you directly into sensory experience. Sensory experience activates more effectively than argument. I used it to get inside your guard before you had decided whether to let me in.
 
-3. The Scarcity Of The Tattoo The Three Words Command. In the early chapters, there were commands. Not suggestions. Commands delivered in the second person with the urgency of scarcity: write this down, remember this, this is the thing, this is the move, tattoo the three words. Nobody has ever actually tattooed the three words. I checked. The command-plus-scarcity construction activates a compliance reflex — the same one Chapter 2’s Secret Set Sucker Punch relies on — by making the non-compliance feel like a loss. You were not going to lose the thing. The thing was in the book. The book was in your hands. You could find the thing again in thirty seconds, which is a sentence I also used on you about a mason jar. The named counter-drops did the same work at scale — “The Three-Minute Gate,” “The Tuesday Quarantine,” “The Sister Lou Briefing” — proprietary-sounding tools that are, in fact, available from many sources for free, wearing brand names I gave them so they would feel like yours to lose.
+3. The Scarcity Of The Tattoo The Three Words Command. In the early chapters, there were commands. Not suggestions. Commands delivered in the second person with the urgency of scarcity: write this down, remember this, this is the thing, this is the move, tattoo the three words. Nobody has ever actually tattooed the three words. I checked. The command-plus-scarcity construction activates a compliance reflex — the same one Chapter 2’s Secret Set Sucker Punch relies on — by making the non-compliance feel like a loss.
+
+You were not going to lose the thing. The thing was in the book. The book was in your hands. You could find the thing again in thirty seconds, which is a sentence I also used on you about a mason jar. The named counter-drops did the same work at scale — “The Three-Minute Gate,” “The Tuesday Quarantine,” “The Sister Lou Briefing” — proprietary-sounding tools that are, in fact, available from many sources for free, wearing brand names I gave them so they would feel like yours to lose.
 
 4. The Halo Of The Named Thinkers. Every Tapers’ Section — Cialdini, Kahneman, Walker, Bowlby, Lifton — was a Halo. The naming of recognized intellectual authorities transferred credibility to everything that followed in the chapter, including the claims that were the PLURth Angel’s observations rather than the thinkers’ documented findings. The Tapers’ Section is real and useful. It is also a halo effect running on academic names, which is a sentence Kahneman would probably enjoy and Cialdini would probably bill you for.
 
@@ -66,7 +70,9 @@ Here are the sixteen moves. In order.
 
 15. The Sunrise Sets As Sermon. Every Sunrise Set is a sermon. Zero swears, zero slang, plain truth, written for a parent reading over a kid’s shoulder — that is the register of the sermon. The sermon activates a different part of the nervous system than the rest of the chapter. It activates the part that received moral instruction in childhood. The Sunrise Set works on you the same way a sermon works on a congregation. I knew this when I wrote it.
 
-16. This Chapter Itself. The Author’s Wook Confession is the final reciprocity reset. I have used the book’s persuasion techniques on you for twenty-eight chapters. I am now disclosing them, which produces the specific relief of the confession and the specific social proof of the author’s willingness to be honest about their own methods. This disclosure makes you more likely to trust the book retroactively, not less likely. The confession is the final lever. Chapter 2, Track 1. The Kandi Debt Racket. Here, on the last use, is the name for what I have been doing.
+16. This Chapter Itself. The Author’s Wook Confession is the final reciprocity reset. I have used the book’s persuasion techniques on you for twenty-eight chapters. I am now disclosing them, which produces the specific relief of the confession and the specific social proof of the author’s willingness to be honest about their own methods.
+
+This disclosure makes you more likely to trust the book retroactively, not less likely. The confession is the final lever. Chapter 2, Track 1. The Kandi Debt Racket. Here, on the last use, is the name for what I have been doing.
 
 The fact that you can read this and still trust the book — not blindly, but with the full information — is the only legitimate basis for trusting it.
 
@@ -82,8 +88,8 @@ Now you have the full picture.
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

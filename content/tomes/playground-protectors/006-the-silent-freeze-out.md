@@ -5,7 +5,7 @@ chapter: 6
 title: "THE SILENT FREEZE-OUT"
 slug: "the-silent-freeze-out"
 source_html: "library/children/the-silent-freeze-out.html"
-word_count: 1511
+word_count: 1530
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
@@ -24,7 +24,7 @@ For grown-ups, also known as: silent treatment, stonewalling, being ignored on p
 
 Sometimes a person stops talking to you to make you feel bad. Being ignored is hard, but it is not your job to fix it by giving up what you need.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -162,7 +162,7 @@ Red The silence is combined with other behaviors — exclusion from activities, 
 
 ## GROWN-UP CORNER
 
-The silent treatment is one of the most psychologically documented forms of manipulation — psychologists call it “stonewalling” in adult relationships. What makes it uniquely damaging is that it gives the target nothing to respond to, while simultaneously triggering the human need for connection and belonging. Research by Dr. Kipling Williams on “ostracism” shows that even brief social exclusion activates the same brain regions as physical pain.
+The silent treatment is one of the most psychologically documented forms of manipulation (a 2014 review led by Paul Schrodt pooled 74 studies with more than 14,000 people) — the relationship researcher John Gottman calls it “stonewalling” in adult relationships. What makes it uniquely damaging is that it gives the target nothing to respond to, while simultaneously triggering the human need for connection and belonging. Research by Dr. Kipling Williams on “ostracism” shows that even brief social exclusion activates the same brain regions as physical pain.
 
 Children who learn early that the silent treatment is a tactic — not a verdict — are much less likely to chase, shrink, or apologize their way back into relationships with people who are actively controlling them. They also develop the ability to distinguish between someone who needs space (normal and healthy) and someone who is using silence as punishment (a different thing entirely).
 
@@ -186,6 +186,6 @@ Parent and child: What’s the difference between needing space when you’re up
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

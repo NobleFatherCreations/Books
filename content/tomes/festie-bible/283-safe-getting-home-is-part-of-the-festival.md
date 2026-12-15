@@ -5,7 +5,7 @@ chapter: 283
 title: "Getting Home Is Part of the Festival"
 slug: "safe-getting-home-is-part-of-the-festival"
 source_html: "library/festival/safe-getting-home-is-part-of-the-festival.html"
-word_count: 730
+word_count: 732
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — Sleep First, Then Drive","The Move","Say This"]
 media_cue: null
 ---
@@ -18,11 +18,11 @@ Also known as: Fatigue-Impaired Driving, Residual Impairment
 
 The Monday Drive / The Most Dangerous Part Of The Weekend
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
-The drive home is statistically the most dangerous part of a festival weekend and it gets no attention at all because the festival feels over. Three impairments stack: cumulative sleep debt from four nights in a tent, residual substances or a comedown, and in a large number of cases still being over the drink-drive limit the following morning.
+The drive home is one of the most dangerous parts of a festival weekend and it gets no attention at all because the festival feels over. Three impairments stack: cumulative sleep debt from four nights in a tent, residual substances or a comedown, and in a large number of cases still being over the drink-drive limit the following morning.
 
 Field guides for awareness and harm reduction, not medical, legal or mental-health advice. Scenarios are illustrative. In immediate danger, contact emergency services; in crisis, call or text 988. Full notice.
 
@@ -70,7 +70,7 @@ It is packed up, it is ten in the morning, and everyone is driving home. You fee
 
 ## What’s Actually Happening
 
-The drive home is statistically the most dangerous part of a festival weekend and it gets no attention at all because the festival feels over. Three impairments stack: cumulative sleep debt from four nights in a tent, residual substances or a comedown, and in a large number of cases still being over the drink-drive limit the following morning. Fatigue impairment is comparable to alcohol impairment, and the microsleep is the specific killer — a few seconds of sleep that the driver does not know occurred.
+The drive home is one of the most dangerous parts of a festival weekend and it gets no attention at all because the festival feels over. Three impairments stack: cumulative sleep debt from four nights in a tent, residual substances or a comedown, and in a large number of cases still being over the drink-drive limit the following morning. Fatigue impairment is comparable to alcohol impairment, and the microsleep is the specific killer — a few seconds of sleep that the driver does not know occurred.
 
 > S.A.F.E. — “E” CHECK: “How much have I actually slept since Thursday, and what is still in me?” Answer honestly, out loud, to somebody else in the car.
 
@@ -96,6 +96,6 @@ Back to the S.A.F.E. guide · Open this scenario in the book
 
 - The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

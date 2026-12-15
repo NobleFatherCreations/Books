@@ -18,7 +18,7 @@ Also known as: pressure tactics, false urgency, high-pressure manipulation
 
 This chapter teaches you how scarcity and urgency are used to bypass your discernment-so you stop making life-altering decisions inside adrenaline.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -340,7 +340,7 @@ You choose-slowly, wisely, and with your whole self intact.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

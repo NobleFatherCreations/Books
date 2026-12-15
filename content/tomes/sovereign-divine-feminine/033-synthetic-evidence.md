@@ -5,7 +5,7 @@ chapter: 33
 title: "Synthetic “Evidence”"
 slug: "synthetic-evidence"
 source_html: "library/feminine/synthetic-evidence.html"
-word_count: 1347
+word_count: 1349
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","V — Validate — Your feelings are data"]
 media_cue: null
 ---
@@ -16,9 +16,9 @@ Chapter 31
 
 Also known as: deepfakes, fake screenshots, fabricated evidence
 
-This chapter teaches you how modern manipulation
+This chapter teaches you how modern manipulation manufactures “proof.”
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -66,9 +66,7 @@ On this page (18)
 
 ## The Mission
 
-This chapter teaches you how modern manipulation
-
-- manufactures “proof.”
+This chapter teaches you how modern manipulation manufactures “proof.”
 
 The goal is not to persuade you with truth.
 
@@ -422,7 +420,7 @@ You are sovereign-and you respond with clarity.
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

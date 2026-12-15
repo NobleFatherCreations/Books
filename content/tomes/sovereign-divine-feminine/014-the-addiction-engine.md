@@ -5,7 +5,7 @@ chapter: 14
 title: "The Addiction Engine"
 slug: "the-addiction-engine"
 source_html: "library/feminine/the-addiction-engine.html"
-word_count: 1324
+word_count: 1359
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","S — Spot — Name the tactic","O — Orient — Return to facts & pattern","V — Validate — Your feelings are data","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: trauma bonding, intermittent reinforcement, why do I stay
 
 This chapter teaches you the core mechanism that makes intelligent women stay in dynamics that hurt them: an addiction loop built from unpredictability, withdrawal, relief, and hope.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -69,6 +69,8 @@ On this page (19)
 ## The Mission
 
 This chapter teaches you the core mechanism that makes intelligent women stay in dynamics that hurt them: an addiction loop built from unpredictability, withdrawal, relief, and hope.
+
+Where the names come from: Intermittent reinforcement comes from Charles Ferster and B. F. Skinner’s research on reward schedules (1957). The bond it builds was named “traumatic bonding” by Donald Dutton and Susan Painter (1981).
 
 You will learn to recognize the cycle, interrupt it, and stop confusing relief with love.
 
@@ -394,7 +396,7 @@ And you are sovereign because you can choose to step out of the cycle-even when 
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

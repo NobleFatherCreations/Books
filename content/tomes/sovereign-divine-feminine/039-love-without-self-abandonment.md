@@ -18,7 +18,7 @@ Also known as: self-abandonment, healthy relationships, codependency
 
 This chapter teaches you how to love in a sovereign way: with truth, boundaries, and nervous-system safety- without confusing love with endurance, loyalty with silence, or compassion with compliance.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -434,7 +434,7 @@ Say Next and I will write Chapter 38: The Inner Critic (Self-Gaslighting, Fawnin
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 

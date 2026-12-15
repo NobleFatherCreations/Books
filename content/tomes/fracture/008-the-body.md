@@ -5,7 +5,7 @@ chapter: 8
 title: "The Body: Where the Architecture Lives in You"
 slug: "the-body"
 source_html: "library/fracture/the-body.html"
-word_count: 4145
+word_count: 4211
 key_concepts: ["In plain words","Cold Open","What I’m Actually Talking About","What “Somatic” Means (in Plain English)","The Nervous System — The Quick Version","What Chronic Stress Actually Does to You","Why 80% of Autoimmune Disease Is in Women","The Gut — Where the Extraction Is Metabolized"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Episode 8
 
 Also known as: health effects of inequality, chronic stress, social determinants of health
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
 Episode 8 traces where economic pressure lands in the body: stress, chronic illness and the health effects of financial insecurity.
 
-Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial or tax advice. Full notice.
+Analysis and commentary drawn from public records; the creator's interpretation, not investment, legal, financial, tax, medical or therapeutic advice. Full notice.
 
 On this page (13)
 
@@ -128,11 +128,11 @@ Your body isn’t wrong. The environment is.
 
 Here’s the tour, in plain language.
 
-Your autonomic nervous system has three basic settings, thanks to researcher Stephen Porges and his polyvagal work.
+Your autonomic nervous system has three basic settings, in the model researcher Stephen Porges calls polyvagal theory. Read it as a map, not a measurement: in 2026, 39 nervous system researchers led by Paul Grossman called its physiology untenable, and Porges has replied.
 
 Setting one—safe. You feel connected. Curious. Present. Digestion works. Sleep is restful. You laugh. The world feels workable.
 
-Setting two—fight or flight. Heart pounds. Breath shortens. Stomach clenches. Your brain narrows to threat. This is meant to last a few minutes while you run from the bear. Not a few decades while you run from the rent.
+Setting two—fight or flight, the alarm response the physiologist Walter Cannon named in 1915. Heart pounds. Breath shortens. Stomach clenches. Your brain narrows to threat. This is meant to last a few minutes while you run from the bear. Not a few decades while you run from the rent.
 
 Setting three—freeze and shutdown. When fight or flight can’t solve it, the body drops into an older survival mode. Numb. Exhausted. Dissociated. Going through the motions. Doomscrolling for three hours and not remembering a single thing you saw.
 
@@ -244,7 +244,7 @@ The autoimmune epidemic in women isn’t a mystery. It’s an indictment.
 
 Quick tour of the second system.
 
-Your gut is basically a second brain. Half a billion neurons—more than in your spinal cord. And the vagus nerve that connects the gut to the brain sends more messages up than down. Your brain is mostly listening to your gut.
+Your gut is basically a second brain. Half a billion neurons—about as many as in your spinal cord, by the neuroscientist John Furness’s count. And the vagus nerve that connects the gut to the brain sends more messages up than down: 80 to 90 percent of its fibers carry signals up from the gut (Breit and colleagues, 2018). On that line, your brain is mostly listening to your gut.
 
 The research over the past 20 years has made it crystal clear: your gut bacteria—your microbiome—are central to your mood, your immune system, your inflammation, your thinking. A wrecked microbiome shows up as anxiety, depression, autoimmune disease, weight gain, brain fog.
 
@@ -398,6 +398,6 @@ You are coming home.
 
 - The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Loop The machine that learns you: algorithms, ad auctions and dark patterns

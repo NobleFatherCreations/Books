@@ -5,7 +5,7 @@ chapter: 16
 title: "The Bad Trip Babysitter"
 slug: "the-bad-trip-babysitter"
 source_html: "library/wook/the-bad-trip-babysitter.html"
-word_count: 9530
+word_count: 9533
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Forty-Five Minute Friend","Track 01: The Free Cap Funnel"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ Also known as: how to help someone having a bad trip, psychedelic crisis support
 
 How to Hold Someone Who’s Coming Apart
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 ## In plain words
 
@@ -152,7 +152,9 @@ The Free Cap Funnel is real. The warmth that operates it is also real. And you a
 
 What this chapter is actually about
 
-This chapter has two jobs. Job one: teach you the manipulation pattern that creates bad-trip conditions in the first place — the Free Cap Funnel, the false-intimacy play where the giver-with-no-receipts manufactures warmth and then hands you an untested substance and is gone before the warmth cools and the substance takes hold. Job two: teach you what to actually do when you are standing in the porta line with Marco’s grip going weak. Not the theory of harm reduction — the specific moves, in the specific order, executable at three a.m. with eleven percent battery and no training. Both jobs are the same chapter because they are the same problem: a Wook created the condition, and now you have to know what to do about the condition, and knowing both of those things simultaneously is the discernment spine this book has been building toward.
+This chapter has two jobs. Job one: teach you the manipulation pattern that creates bad-trip conditions in the first place — the Free Cap Funnel, the false-intimacy play where the giver-with-no-receipts manufactures warmth and then hands you an untested substance and is gone before the warmth cools and the substance takes hold. Job two: teach you what to actually do when you are standing in the porta line with Marco’s grip going weak.
+
+Not the theory of harm reduction — the specific moves, in the specific order, executable at three a.m. with eleven percent battery and no training. Both jobs are the same chapter because they are the same problem: a Wook created the condition, and now you have to know what to do about the condition, and knowing both of those things simultaneously is the discernment spine this book has been building toward.
 
 ### The Tapers’ Section
 
@@ -162,9 +164,11 @@ Brief. Then directly into the practical content.
 
 Harm reduction in its clinical form is the public-health principle that people will use substances regardless of legal status or moral instruction, and the goal is reducing the harms associated with that use: testing, information, crisis support, Narcan, clean equipment, non-punitive medical access. In scene language: DanceSafe, Zendo Project, Bunk Police, Wharf Rats, the medical tent, the harm-reduction volunteer with the vest and the fanny pack and the warm face that says “I am not here to judge you, I am here to make sure you don’t die.”
 
-Acute crisis response in festival settings is a specific skill set that is different from default-world first aid in key ways: the substances involved are often unknown, the setting is loud and disorienting and dark, the person in crisis may be terrified of medical intervention for legal reasons, and the babysitter — the friend, the stranger, the unicorn onesie — has often had no training. The protocols in this chapter are derived from Zendo Project, DanceSafe, and MAPS-affiliated training. They are simplified for use by people without formal training in the worst possible moment.
+Acute crisis response in festival settings is a specific skill set that is different from default-world first aid in key ways: the substances involved are often unknown, the setting is loud and disorienting and dark, the person in crisis may be terrified of medical intervention for legal reasons, and the babysitter — the friend, the stranger, the unicorn onesie — has often had no training.
 
-Good Samaritan law applies in all fifty US states in some form as of 2026. Most protect both the person in crisis and the person who calls for help from prosecution for possession when a medical emergency is being reported in good faith. The specifics vary by state — consult DanceSafe’s state-by-state guide, linked in the Safety Appendix. The law exists. Know it before you need it.
+The protocols in this chapter are derived from Zendo Project, DanceSafe, and MAPS-affiliated training. They are simplified for use by people without formal training in the worst possible moment.
+
+Most US states have some form of Good Samaritan law for drug emergencies, and what each one covers differs. Most protect both the person in crisis and the person who calls for help from prosecution for possession when a medical emergency is being reported in good faith. The specifics vary by state — consult DanceSafe’s state-by-state guide, linked in the Safety Appendix. The law exists. Know it before you need it.
 
 You are in.
 
@@ -196,7 +200,9 @@ Habitat: wherever you’re having a rough one. Warmth: genuine. Timeline: forty-
 
 He does not approach strangers. He builds relationships first.
 
-Forty-five minutes. An hour. Maybe longer. The conversation is real — he is genuinely warm, genuinely interested, genuinely good at reading what a person wants to feel and giving it to them. He knows the bands you’re there to see. He has a story about the last time they played that you could not have. He laughs at your jokes with the specific quality of someone who was actually listening. By the time the bag comes out, you have been talking long enough that he is not a stranger. He is the cool guy you met at the bass stage who you told that thing to.
+Forty-five minutes. An hour. Maybe longer. The conversation is real — he is genuinely warm, genuinely interested, genuinely good at reading what a person wants to feel and giving it to them. He knows the bands you’re there to see. He has a story about the last time they played that you could not have.
+
+He laughs at your jokes with the specific quality of someone who was actually listening. By the time the bag comes out, you have been talking long enough that he is not a stranger. He is the cool guy you met at the bass stage who you told that thing to.
 
 And then: “Here, on the house. You’re my dude.”
 
@@ -208,7 +214,9 @@ That calculation is the funnel.
 
 The Discernment Hook
 
-The manipulation in this chapter is upstream of the crisis. By the time Marco’s lips go gray, the Wook is at a different stage and the evidence of the play is gone. This is what makes the Free Cap Funnel harder to name than the Overt Lot Rat or the Covert Facilitator: it looks indistinguishable, in the moment, from genuine generosity. The forty-five minutes was real. The warmth was real. The cap is also real and it is also untested and also the person who gave it to you has no receipts and is not in the porta line with you.
+The manipulation in this chapter is upstream of the crisis. By the time Marco’s lips go gray, the Wook is at a different stage and the evidence of the play is gone. This is what makes the Free Cap Funnel harder to name than the Overt Lot Rat or the Covert Facilitator: it looks indistinguishable, in the moment, from genuine generosity.
+
+The forty-five minutes was real. The warmth was real. The cap is also real and it is also untested and also the person who gave it to you has no receipts and is not in the porta line with you.
 
 The read is not in the cap. The read is in the test kit that was not run and the name of the substance that was not provided and the conversation that was forty-five minutes of warm and three seconds of logistics.
 
@@ -262,7 +270,9 @@ The colleague who brings donuts on the morning of a difficult meeting. The warm 
 
 By the time you know the batch is bad, someone has already taken it.
 
-The information travels through the festival at person-to-person speed. The first reports come in from the medical tent around midnight. They go into a group chat. The group chat has four hundred people in it. Some of those four hundred people read the group chat at one a.m. Some of them read it at three a.m. Some of them will read it tomorrow morning over coffee and experience the specific horror of reading “don’t take anything from the guy in the red jacket, medical tent confirmed bad batch” while remembering that they took something from a guy in a red jacket at eleven p.m.
+The information travels through the festival at person-to-person speed. The first reports come in from the medical tent around midnight. They go into a group chat. The group chat has four hundred people in it. Some of those four hundred people read the group chat at one a.m.
+
+Some of them read it at three a.m. Some of them will read it tomorrow morning over coffee and experience the specific horror of reading “don’t take anything from the guy in the red jacket, medical tent confirmed bad batch” while remembering that they took something from a guy in a red jacket at eleven p.m.
 
 The person who took the cap at eleven p.m. is now in the porta line. The information was in the group chat at midnight. The gap between midnight and eleven p.m. is the Whisper Network Lag.
 
@@ -326,7 +336,7 @@ And the chapter needs you to know it is wrong with the same clarity you know the
 
 ### The Read
 
-Good Samaritan amnesty exists in all fifty US states. The specific protections vary. The coverage, in most states, includes the person in crisis and the person who calls for help. Neither is prosecuted for possession when calling for medical assistance in good faith. This is not a guarantee — the law has limits and implementation varies — but it is the law, and the law is better than you think it is.
+Good Samaritan amnesty exists in most US states. The specific protections vary. The coverage, in most states, includes the person in crisis and the person who calls for help. Neither is prosecuted for possession when calling for medical assistance in good faith. This is not a guarantee — the law has limits and implementation varies — but it is the law, and the law is better than you think it is.
 
 The more important read: the worst thing that happens at the medical tent is awkward. The worst thing that happens in the porta line is the word the Bunk Police volunteer says by looking at the ground.
 
@@ -540,11 +550,15 @@ Twenty-two, at their third festival, offering their friends a substance someone 
 
 Live Album — The Forty-Five-Minute Warm Guy At The Bass Stage
 
-The forty-five-minute warm guy at the bass stage. He has been doing this for years. Not dealing — sharing. He has a source he trusts. He has not tested in three months because his source has been solid for three months and the testing feels like distrust of his source. He does not think of himself as a risk vector. He thinks of himself as generous. He has given caps to maybe two hundred people over three years and nothing bad has happened. The Live Album cannot hear the silence that precedes the bad batch. The Live Album will hear it once.
+The forty-five-minute warm guy at the bass stage. He has been doing this for years. Not dealing — sharing. He has a source he trusts. He has not tested in three months because his source has been solid for three months and the testing feels like distrust of his source.
+
+He does not think of himself as a risk vector. He thinks of himself as generous. He has given caps to maybe two hundred people over three years and nothing bad has happened. The Live Album cannot hear the silence that precedes the bad batch. The Live Album will hear it once.
 
 Greatest Hits Compilation — No Receipts, Scaled To An Entire Circuit
 
-The festival that does not provide DanceSafe or Bunk Police access because it “doesn’t want to encourage drug use.” The event that has a no-tolerance policy that prevents its medical staff from receiving accurate information about what people have taken. The promoter who does not publish Good Samaritan amnesty information because it “sends the wrong message.” The Greatest Hits Compilation is not a person. It is a policy. The policy is running the Free Cap Funnel at institutional scale by creating the information vacuum the Funnel requires. The gray lips at three a.m. are downstream of the policy as much as they are downstream of the guy who did not test.
+The festival that does not provide DanceSafe or Bunk Police access because it “doesn’t want to encourage drug use.” The event that has a no-tolerance policy that prevents its medical staff from receiving accurate information about what people have taken. The promoter who does not publish Good Samaritan amnesty information because it “sends the wrong message.”
+
+The Greatest Hits Compilation is not a person. It is a policy. The policy is running the Free Cap Funnel at institutional scale by creating the information vacuum the Funnel requires. The gray lips at three a.m. are downstream of the policy as much as they are downstream of the guy who did not test.
 
 ## Tales From the Gate Line — The Save
 
@@ -554,7 +568,9 @@ Sadie Adeyemi is twenty-two. She is at her second festival and she learned one s
 
 She learned it from a friend who had been to six festivals and who told her, at a pre-event dinner, about a night at a desert regional where her friend’s friend had a bad trip and they spent four hours in the porter line making a decision they could have made in four minutes if they had known the Zendo was forty yards from the main stage and nobody was going to be arrested and the volunteers have done this before and “we don’t know what” is a complete sentence that medical professionals are trained to receive.
 
-Sadie has the Zendo tent on her festival map. She has it starred. She walked past it when she came in and noted its location relative to the main stage and the porta line and the second stage. She has a sober anchor — her friend Theo, who is not drinking this weekend for reasons he did not fully explain and which she did not press because Theo’s reasons are Theo’s — and they have the four-hour check-in rule and a physical meeting spot and a code word that is “have you seen my glasses” because Sadie does not wear glasses and therefore the sentence means nothing except extraction.
+Sadie has the Zendo tent on her festival map. She has it starred. She walked past it when she came in and noted its location relative to the main stage and the porta line and the second stage.
+
+She has a sober anchor — her friend Theo, who is not drinking this weekend for reasons he did not fully explain and which she did not press because Theo’s reasons are Theo’s — and they have the four-hour check-in rule and a physical meeting spot and a code word that is “have you seen my glasses” because Sadie does not wear glasses and therefore the sentence means nothing except extraction.
 
 At the bass stage she meets a guy who is warm and funny and knows the lineup. They talk for about an hour. He is easy company. At some point he mentions he has something if she wants. He is not pushy about it. He mentions it the way you mention you have a snack in your bag.
 
@@ -624,7 +640,7 @@ You do not need training to say yes to the person in the unicorn onesie who asks
 
 ### Safety Appendix — Chapter 11
 
-Concrete operational content. Screenshot this. Keep it on your phone.THE RECOVERY POSITIONIf someone is unconscious or semi-conscious and breathing:1. Turn them onto their left side.2. Bend the upper knee forward to stabilize — like a running position.3. Tilt the head back slightly to keep the airway open.4. Check that the mouth is clear and nothing is blocking the airway.5. Stay with them. Monitor breathing. Do not leave them on their back.The recovery position prevents aspiration — choking on vomit — which is the primary cause of preventable death in unconscious intoxicated individuals.WHEN 911 IS NON-NEGOTIABLELoss of consciousnessGray, blue, or white lipsBreathing that is labored, absent, or rattlingSeizureUnresponsive to voice or firm touchExtreme temperature (seizure-hot skin, hypothermia-cold)Chest pain or inability to breatheSignificant blood lossDo not do the Medical Tent Math when these signs are present. Call. Move.GOOD SAMARITAN AMNESTY — KNOW YOUR STATEAs of 2026, all fifty US states have some form of Good Samaritan law for drug-related medical emergencies. Most protect both the person calling for help and the person in crisis from prosecution for possession when calling in good faith.State-specific details: DanceSafe.org/good-samaritan-laws — updated regularly, searchable by state.Key points for most states:The protection applies when you are calling for medical help, not when you are discovered in possession by law enforcement independently.The protection covers the caller and the person in crisis.The protection does not cover trafficking or distribution charges.You should still consult local legal resources for your specific situation.THE FOUR WORDSWhen you reach any medical resource — medic, Zendo volunteer, ranger, harm-reduction worker:“We don’t know what.”This phrase communicates: the substance is unknown, the dose is unknown, the timeline is uncertain. It gives the medic the correct clinical posture without introducing inaccurate information. It also avoids creating legal exposure through specific assertions about controlled substances.Do not say: “She took molly.” Do not say: “He did one cap of MDMA.” Say: “We don’t know what.” And then answer specific questions as accurately as you can.TEST KIT BASICSMarquis reagent: for MDMA/MDEA/MDA. Purple-black is positive. Orange is amphetamines. No reaction or unexpected color: flag.Fentanyl strips: for everything. Dip in water with residue or small dissolved sample. One line = positive for fentanyl. Two lines = negative. Do not take anything that tests positive for fentanyl.Mecke reagent: for DXM/opiates/MDMA. Additional confirmation.Source: DanceSafe.org, Bunk Police. Bring both to every festival.WHERE HARM REDUCTION ISBefore you go in, locate and physically walk past:DanceSafe booth (if present)Bunk Police booth (if present)Zendo tent / peer support (if present)Medical tentRangers / securityNote locations relative to: main stage, porta line, your camp. Write them in your phone. Not because you expect to need them. Because at three a.m. with eleven percent battery, you will not remember.ZENDO PROJECTZendo provides psychedelic peer support — specifically, non-medical, non-law-enforcement crisis support for people having difficult psychological experiences. They do not facilitate arrests. They are not medical staff and do not provide clinical treatment. They do provide: safe space, calm presence, experience, and the specific ability to help someone navigate a difficult altered state without panic or intervention.They are the right call for psychological crisis without physical emergency signs.THE PRE-EVENT CREW BRIEFINGFifteen minutes before the first night:1. Everyone says their real name out loud — government name, the name on their ID.2. Everyone puts their ICE contacts in their phone: ICE-FIRST, ICE-SECOND. Set medical ID on lock screen. Do this now.3. Name the physical meeting spot that does not require cell service.4. Set the check-in interval: four hours or shorter.5. Agree on the code word for extraction.6. Designate the sober anchor if one exists.7. Confirm everyone knows where the medical tent is.Fifteen minutes. Prevents Chapters 11, 12, 15, 18, 19, and 21.
+Concrete operational content. Screenshot this. Keep it on your phone.THE RECOVERY POSITIONIf someone is unconscious or semi-conscious and breathing:1. Turn them onto their left side.2. Bend the upper knee forward to stabilize — like a running position.3. Tilt the head back slightly to keep the airway open.4. Check that the mouth is clear and nothing is blocking the airway.5. Stay with them. Monitor breathing. Do not leave them on their back.The recovery position prevents aspiration — choking on vomit — which is a common and preventable cause of death in people who are unconscious and intoxicated.WHEN 911 IS NON-NEGOTIABLELoss of consciousnessGray, blue, or white lipsBreathing that is labored, absent, or rattlingSeizureUnresponsive to voice or firm touchExtreme temperature (seizure-hot skin, hypothermia-cold)Chest pain or inability to breatheSignificant blood lossDo not do the Medical Tent Math when these signs are present. Call. Move.GOOD SAMARITAN AMNESTY — KNOW YOUR STATEMost US states have some form of Good Samaritan law for drug-related medical emergencies. Most protect both the person calling for help and the person in crisis from prosecution for possession when calling in good faith.State-specific details: DanceSafe.org/good-samaritan-laws — updated regularly, searchable by state.Key points for most states:The protection applies when you are calling for medical help, not when you are discovered in possession by law enforcement independently.The protection covers the caller and the person in crisis.The protection does not cover trafficking or distribution charges.You should still consult local legal resources for your specific situation.THE FOUR WORDSWhen you reach any medical resource — medic, Zendo volunteer, ranger, harm-reduction worker:“We don’t know what.”This phrase communicates: the substance is unknown, the dose is unknown, the timeline is uncertain. It gives the medic the correct clinical posture without introducing inaccurate information. It also avoids creating legal exposure through specific assertions about controlled substances.Do not say: “She took molly.” Do not say: “He did one cap of MDMA.” Say: “We don’t know what.” And then answer specific questions as accurately as you can.TEST KIT BASICSMarquis reagent: for MDMA/MDEA/MDA. Purple-black is positive. Orange is amphetamines. No reaction or unexpected color: flag.Fentanyl strips: for everything. Dip in water with residue or small dissolved sample. One line = positive for fentanyl. Two lines = negative. Do not take anything that tests positive for fentanyl.Mecke reagent: for DXM/opiates/MDMA. Additional confirmation.Source: DanceSafe.org, Bunk Police. Bring both to every festival.WHERE HARM REDUCTION ISBefore you go in, locate and physically walk past:DanceSafe booth (if present)Bunk Police booth (if present)Zendo tent / peer support (if present)Medical tentRangers / securityNote locations relative to: main stage, porta line, your camp. Write them in your phone. Not because you expect to need them. Because at three a.m. with eleven percent battery, you will not remember.ZENDO PROJECTZendo provides psychedelic peer support — specifically, non-medical, non-law-enforcement crisis support for people having difficult psychological experiences. They do not facilitate arrests. They are not medical staff and do not provide clinical treatment. They do provide: safe space, calm presence, experience, and the specific ability to help someone navigate a difficult altered state without panic or intervention.They are the right call for psychological crisis without physical emergency signs.THE PRE-EVENT CREW BRIEFINGFifteen minutes before the first night:1. Everyone says their real name out loud — government name, the name on their ID.2. Everyone puts their ICE contacts in their phone: ICE-FIRST, ICE-SECOND. Set medical ID on lock screen. Do this now.3. Name the physical meeting spot that does not require cell service.4. Set the check-in interval: four hours or shorter.5. Agree on the code word for extraction.6. Designate the sober anchor if one exists.7. Confirm everyone knows where the medical tent is.Fifteen minutes. Prevents Chapters 11, 12, 15, 18, 19, and 21.
 
 ## The Soundcheck
 
@@ -666,7 +682,9 @@ The answer is yes.
 
 The answer is almost always yes.
 
-You are allowed to need help. You are allowed to be the person who asks for it on behalf of someone who is gripping your arm and telling you not to. You are allowed to say “I hear you” and then walk toward the vest and the clipboard and the kind face and the words “we don’t know what” and the four-hour rule and the recovery position and the pre-loaded decision that you made three days ago in the parking lot in fifteen minutes over a boring note on your phone.
+You are allowed to need help. You are allowed to be the person who asks for it on behalf of someone who is gripping your arm and telling you not to.
+
+You are allowed to say “I hear you” and then walk toward the vest and the clipboard and the kind face and the words “we don’t know what” and the four-hour rule and the recovery position and the pre-loaded decision that you made three days ago in the parking lot in fifteen minutes over a boring note on your phone.
 
 The magic is not bulletproof. It is not supposed to be bulletproof. It is supposed to be beautiful, which it is, and it is supposed to be held by a village that knows the recovery position and has the help tent starred on the map.
 
@@ -706,8 +724,8 @@ Sadie sent the text. Chapter 12 is two cars ahead at the gate, and the homie is 
 
 ## Keep reading in the library
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

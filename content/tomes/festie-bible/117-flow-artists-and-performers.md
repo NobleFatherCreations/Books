@@ -18,7 +18,7 @@ Also known as: festival safety for flow artists & performers, flow artists & per
 
 You hand your body to gravity, fire, and other people’s hands. This guide is about who you hand it to.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 Field guides for awareness and harm reduction, not medical, legal or mental-health advice. Scenarios are illustrative. In immediate danger, contact emergency services; in crisis, call or text 988. Full notice.
 
@@ -86,6 +86,6 @@ You hand your body to gravity, fire, and other people's hands. This guide is abo
 
 - The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

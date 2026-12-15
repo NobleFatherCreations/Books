@@ -5,7 +5,7 @@ chapter: 2
 title: "THE MEMORY MIXER-UPPER"
 slug: "the-memory-mixer-upper"
 source_html: "library/children/the-memory-mixer-upper.html"
-word_count: 1806
+word_count: 1827
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
@@ -24,7 +24,7 @@ For grown-ups, also known as: gaslighting, denial, "that never happened"
 
 Sometimes a person says something never happened, even when you know it did. Your memory is real. You can say what you remember and tell a grown-up you trust.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 14, 2026 · Free to read
 
 For kids and the grown-ups reading with them; not a substitute for professional, medical, legal or mental-health advice. If a child is in danger, call emergency services. Childhelp: 1-800-422-4453. Full notice.
 
@@ -196,7 +196,7 @@ Red An adult is doing the Memory Mixer-Upper — a teacher, family member, or so
 
 ## GROWN-UP CORNER
 
-The Memory Mixer-Upper is gaslighting — one of the most psychologically damaging forms of manipulation that exists, and one that doesn’t become less common in adulthood. It becomes more sophisticated. Children who are taught to trust their own memories early, and to use language like “I remember it differently” rather than “you’re lying,” develop a foundation of self-trust that protects them across their entire lives.
+The Memory Mixer-Upper is gaslighting (the word comes from Patrick Hamilton’s 1938 play Gas Light, about a husband who makes his wife doubt her own mind) — one of the most psychologically damaging forms of manipulation that exists, and one that doesn’t become less common in adulthood. It becomes more sophisticated. Children who are taught to trust their own memories early, and to use language like “I remember it differently” rather than “you’re lying,” develop a foundation of self-trust that protects them across their entire lives.
 
 The reason the Memory Mixer-Upper works so well on kind children is that kind children are genuinely open to being wrong. That openness — which is a gift — gets weaponized. Helping your child identify the pattern (not just the single incident) is the key. One misremembering is human. A consistent pattern of “that never happened / you’re imagining it” from the same person is something else.
 
@@ -220,6 +220,6 @@ Parent and child: Think of a time when you were sure about something — a memor
 
 - The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
-- The Festie Bible Twelve guides for staying safe and kind in the festival world
+- The Festie Bible Twenty-one guides for staying safe and kind in the festival world

@@ -4,7 +4,8 @@
 import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { createRequire } from 'node:module'; import { execSync, spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { linkReport, redirectReport } from './lib-site-check.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), D = path.join(ROOT, 'dist');
 const SITE = (process.env.PUBLIC_SITE_URL || 'https://noblefathercreations.com').replace(/\/$/, '');
-const BASE = 'origin/claude/funny-cerf-d2ezik';
+const BASE = process.env.GATE_BASE || 'origin/main'; // integration target (hub v20); override with GATE_BASE
+const TOTAL = fs.readdirSync(path.join(ROOT, 'content/tomes'), { recursive: true }).filter((f) => String(f).endsWith('.md')).length;
 const sh = (c, o = {}) => spawnSync('sh', ['-c', c], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28, ...o });
 const walk = (d, o = []) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); e.isDirectory() ? walk(p, o) : o.push(p); } return o; };
 const R = []; const add = (n, name, ok, detail, extra) => R.push({ n, name, ok: !!ok, detail, extra });
@@ -16,7 +17,7 @@ const pageOf = (p) => H.has(p) ? p : null;
 // ---- 1 Prose lock
 { const a = sh('node scripts/prose-hashes.mjs').stdout.trim().split('\n').pop(), b = sh('node scripts/extract-codex.mjs --verify').stdout.trim().split('\n').pop();
   const ma = a.match(/^PASS (\d+)/), mb = b.match(/^PASS (\d+)/);
-  add(1, 'Prose lock', ma && mb && +ma[1] === 1913 && +mb[1] === 1913, ma && mb ? `${ma[1]} / 1913 hashes, ${mb[1]} / 1913 files` : `${a} | ${b}`); }
+  add(1, 'Prose lock', ma && mb && +ma[1] === TOTAL && +mb[1] === TOTAL, ma && mb ? `${ma[1]} / ${TOTAL} hashes, ${mb[1]} / ${TOTAL} files` : `${a} | ${b}`); }
 
 // ---- 2 Shell budget
 { const r = sh('node scripts/check-build.mjs'), j = (() => { try { return JSON.parse(r.stdout.slice(0, r.stdout.lastIndexOf('}') + 1)); } catch { return null; } })();
@@ -60,7 +61,7 @@ const bad = (e) => !/favicon/.test(e);
 // ---- 5 Offline & search
 { const det = []; let ok = true; const fail = (m) => { ok = false; det.push(m); };
   const ent = path.join(D, 'pagefind/pagefind-entry.json'); let pages = 0; if (fs.existsSync(ent)) pages = Object.values(JSON.parse(fs.readFileSync(ent, 'utf8')).languages || {}).reduce((a, l) => a + (l.page_count || 0), 0);
-  if (pages < 1913) fail(`pagefind pages ${pages}`); else det.push(`pagefind ${pages} pages`);
+  const STUBS = fs.readdirSync(path.join(ROOT, 'content/tomes'), { recursive: true }).filter((f) => String(f).endsWith('.md') && /^title: "This page has moved"$/m.test(fs.readFileSync(path.join(ROOT, 'content/tomes', String(f)), 'utf8'))).length; if (pages < TOTAL - STUBS) fail(`pagefind pages ${pages} (expected ${TOTAL - STUBS}: ${STUBS} redirect stub(s) are noindex)`); else det.push(`pagefind ${pages} pages (+${STUBS} noindex redirect stub)`);
   const sw = path.join(D, 'sw.js'); if (!fs.existsSync(sw) || !/codex-v1/.test(fs.readFileSync(sw, 'utf8'))) fail('sw.js');
   if (!browser) fail('no browser'); else {
     const ctx = await browser.newContext({ viewport: { width: 375, height: 800 } }), p = await ctx.newPage(), errs = []; p.on('pageerror', (e) => errs.push(String(e))); p.on('console', (m) => m.type() === 'error' && bad(m.text()) && errs.push(m.text()));
@@ -70,7 +71,7 @@ const bad = (e) => !/favicon/.test(e);
       const t = await p.$eval('#s-dlg li a', (a) => [a.textContent, a.getAttribute('href')]); if (!t[0] || /^\/tomes\//.test(t[0]) || !/^\/tomes\/[^/]+\/[^/]+\/$/.test(t[1])) fail('search title/url ' + t.join(' ')); else det.push('search ok'); await p.click('#s-dlg .x');
       await p.click('.sv'); await p.waitForFunction(() => /Saved\./.test(document.querySelector('.sv-s').textContent), null, { timeout: 120000 });
       await ctx.setOffline(true);
-      await p.goto(B() + '/tomes/loop/003-nobody-designed-this/'); if (!/Nobody designed this/.test(await p.textContent('h1'))) fail('offline chapter'); else det.push('offline chapter');
+      const offCh = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/index/tomes/loop.json'), 'utf8')).chapters[2], offSlug = path.basename(offCh.file, '.md'); await p.goto(B() + `/tomes/loop/${offSlug}/`); if ((await p.textContent('h1')).trim() !== offCh.title.trim() || !(await p.$('link[href*="_astro"]'))) fail('offline chapter'); else det.push('offline chapter');
       await p.click('#d-search'); await p.waitForSelector('#s-dlg[open]'); const badge = await p.$eval('#s-dlg [role=status]:not(.meta + .meta)', () => null).catch(() => null);
       const vis = await p.evaluate(() => [...document.querySelectorAll('#s-dlg p')].some((e) => !e.hidden && /Offline Mode — searching saved volumes only/.test(e.textContent))); if (!vis) fail('offline badge');
       await p.fill('#s-dlg input[type=search]', 'algorithm'); await p.waitForSelector('#s-dlg li a', { timeout: 15000 }); det.push('offline search + badge');
@@ -86,7 +87,7 @@ if (browser) await browser.close(); if (server) server.close();
     for (const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { const j = JSON.parse(m[1]); if (j['@context'] !== 'https://schema.org') throw 0; for (const n of j['@graph'] || [j]) types[n['@type']] = (types[n['@type']] || 0) + 1; } catch { badLd++; } } }
   if (badCanon) fail(`${badCanon} bad canonicals`); if (noOg) fail(`${noOg} missing og`); if (badLd) fail(`${badLd} invalid JSON-LD`);
   const cards = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/index/smart-cards.json'), 'utf8')).cards.length;
-  if (types.Book !== 17 || types.Chapter !== 1913 || types.DefinedTerm !== cards) fail(`schema counts ${JSON.stringify(types)}`);
+  if (types.Book !== 17 || types.Chapter !== TOTAL || types.DefinedTerm !== cards) fail(`schema counts ${JSON.stringify(types)}`);
   const sm = fs.existsSync(path.join(D, 'sitemap.xml')) ? [...fs.readFileSync(path.join(D, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]) : [];
   const expect = [...H.keys()].filter((p) => !/\/all\/$|^\/404/.test(p)); const miss = sm.filter((u) => !H.has(u.replace(SITE + '/tomes', ''))), dup = sm.length - new Set(sm).size;
   if (sm.length !== expect.length || miss.length || dup) fail(`sitemap ${sm.length}/${expect.length}, ${miss.length} dead, ${dup} dup`); else det.push(`sitemap ${sm.length} URLs`);
@@ -101,8 +102,8 @@ if (browser) await browser.close(); if (server) server.close();
   if (!drafts) { const ids = pw.pathways.map((x) => x.id); for (const f of files) if (/\.(html|json|js|txt)$/.test(f) && !f.includes('/pagefind/')) { const t = fs.readFileSync(f, 'utf8'); if (ids.some((i) => t.includes(`"${i}"`)) || t.includes('"status":"draft"')) { fail(`draft data in ${rel(f)}`); break; } } }
   if (files.some((f) => /\.mp4$/i.test(f))) fail('mp4 in dist');
   const added = sh(`git diff --name-only --diff-filter=A ${BASE}...HEAD -- '*.mp4'; git diff --name-only --diff-filter=A HEAD -- '*.mp4'; git ls-files --others --exclude-standard -- '*.mp4'`).stdout.split('\n').filter(Boolean); if (added.length) fail(`new mp4: ${added[0]}`);
-  const tracked = sh("git ls-files '*.mp4'").stdout.split('\n').filter(Boolean).length; if (tracked > 9) fail(`${tracked} tracked mp4 (was 9)`);
-  det.push(drafts ? 'drafts ENABLED for this build' : 'drafts excluded', `${tracked} tracked mp4 unchanged, 0 new`); add(7, 'Draft & media hygiene', ok, det.join('; ')); }
+  const tracked = sh("git ls-files '*.mp4'").stdout.split('\n').filter(Boolean).length; const baseMp4 = sh(`git ls-tree -r --name-only ${BASE} | grep -c '\.mp4$'`).stdout.trim() | 0; if (tracked > baseMp4) fail(`${tracked} tracked mp4 (base has ${baseMp4})`);
+  det.push(drafts ? 'drafts ENABLED for this build' : 'drafts excluded', `${tracked} tracked mp4 vs base, 0 new`); add(7, 'Draft & media hygiene', ok, det.join('; ')); }
 
 // ---- 8 MCP & skills
 { const det = []; let ok = true; const fail = (m) => { ok = false; det.push(m); };

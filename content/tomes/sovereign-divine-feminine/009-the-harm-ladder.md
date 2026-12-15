@@ -5,7 +5,7 @@ chapter: 9
 title: "The Harm Ladder: Repair, Limit, Exit"
 slug: "the-harm-ladder"
 source_html: "library/feminine/the-harm-ladder.html"
-word_count: 1194
+word_count: 1211
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","S — Spot — Name the tactic","V — Validate — Your feelings are data","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -16,9 +16,9 @@ Chapter 7
 
 Also known as: when to leave a relationship, boundaries, repair limit exit
 
-This chapter prevents the most common trap of smart,
+This chapter prevents the most common trap of smart, loving women: using “more understanding” where structure is required, and using “more structure” where repair is possible.
 
-By Shae Stovell · Updated November 8, 2026 · Free to read
+By Shae Stovell · Updated December 13, 2026 · Free to read
 
 ## In plain words
 
@@ -62,9 +62,7 @@ On this page (16)
 
 ## The Mission
 
-This chapter prevents the most common trap of smart,
-
-- loving women: using “more understanding” where structure is required, and using “more structure” where repair is possible.
+This chapter prevents the most common trap of smart, loving women: using “more understanding” where structure is required, and using “more structure” where repair is possible.
 
 You do not need to become colder.
 
@@ -354,7 +352,7 @@ CAPTURE (HOW THEY HOOK YOU)
 
 ## Keep reading in the library
 
-- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 335 manipulation and control tactics, each with signs and what to do
 
 - Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
