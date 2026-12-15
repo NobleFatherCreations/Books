@@ -5,7 +5,7 @@ chapter: 18
 title: "Mormonism / LDS"
 slug: "mormonism"
 source_html: "library/faith/mormonism.html"
-word_count: 20970
+word_count: 21106
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Mormonism / LDS is, who sits at the top, h
 
 ### Disclosure scorecard
 
-- Accounts publishedNo
+- Accounts published No
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyYes
+- Safeguarding policy Yes
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Seniority — a queue, not a choice", and to who can remove its holder, "Nobody. The office ends at death". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of accounts, leaders' pay, allegations going to police first or a written removal procedure. It does find a public safeguarding policy, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Seniority — a queue, not a choice", and to who can remove its holder, "Nobody. The office ends at death". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of accounts, leaders' pay, allegations going to police first or a written removal procedure. It does find a public safeguarding policy, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At ten she is on her phone and there is an article about the Ensign Peak settlem
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. The load-bearing evidence is not ex-member testimony. It is a Securi
 
 Why this matters to you
 
-Try answering the unanswered question yourself: A portfolio a whistleblower valued at over a hundred billion dollars was hidden from securities filings for two decades; the penalty was five million dollars and no resignation. On what date do the members see the books? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: A portfolio a whistleblower valued at over a hundred billion dollars was hidden from securities filings for two decades; the penalty was five million dollars and no resignation. On what date do the members see the books? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -164,7 +164,7 @@ Some of that standard is already on the record. From 2013 the Church published t
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -182,27 +182,27 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1820–1830Joseph Smith's visions; Book of Mormon published; Church organized 1830New scripture is joined to living prophetic authority, a claim that makes present leadership unchallengeable.
+- 1820–1830 Joseph Smith's visions; Book of Mormon published; Church organized 1830 New scripture is joined to living prophetic authority, a claim that makes present leadership unchallengeable.
 
-- 1831–1844Kirtland, Missouri (1838 executive order expelling the Saints), Nauvoo; polygamy introduced secretly; Smith killed at Carthage Jail 1844 11Leaders practice a secret doctrine while publicly denying it, the founding instance of a pattern. ACADEMIC SOURCE
+- 1831–1844 Kirtland, Missouri (1838 executive order expelling the Saints), Nauvoo; polygamy introduced secretly; Smith killed at Carthage Jail 1844 11 Leaders practice a secret doctrine while publicly denying it, the founding instance of a pattern. ACADEMIC SOURCE
 
-- 1846–1857Brigham Young leads migration to Utah; theocratic territorial governmentThe church is also a state, an economy and a court system.
+- 1846–1857 Brigham Young leads migration to Utah; theocratic territorial government The church is also a state, an economy and a court system.
 
-- 1857–1890Federal conflict over polygamy; 1890 Manifesto ends the practice officiallyDoctrine is reversed under state pressure and reframed as revelation. OFFICIAL POLICY
+- 1857–1890 Federal conflict over polygamy; 1890 Manifesto ends the practice officially Doctrine is reversed under state pressure and reframed as revelation. OFFICIAL POLICY
 
-- 1890–1950Assimilation; tithing systematized; welfare program builtThe institution consolidates and puts its finances under discipline.
+- 1890–1950 Assimilation; tithing systematized; welfare program built The institution consolidates and puts its finances under discipline.
 
-- 1959Church ceases publishing financial statements to members (U.S.)Members fund an institution whose books they may no longer see. FINANCIAL RECORD
+- 1959 Church ceases publishing financial statements to members (U.S.) Members fund an institution whose books they may no longer see. FINANCIAL RECORD
 
-- 1978Revelation ends the racial priesthood and temple banA doctrine held for over a century is reversed, and the prior teaching is later disavowed. OFFICIAL POLICY
+- 1978 Revelation ends the racial priesthood and temple ban A doctrine held for over a century is reversed, and the prior teaching is later disavowed. OFFICIAL POLICY
 
-- 1980s–2000sCorrelation (the headquarters program that reviews and standardizes all Church teaching materials) centralizes all curriculum; excommunication of the 'September Six' (1993)Historians and intellectuals are disciplined for their research. INVESTIGATIVE REPORT
+- 1980s–2000s Correlation (the headquarters program that reviews and standardizes all Church teaching materials) centralizes all curriculum; excommunication of the 'September Six' (1993) Historians and intellectuals are disciplined for their research. INVESTIGATIVE REPORT
 
-- 2013–2019Gospel Topics essays acknowledge polygamy, race, and translation issues; 2015 exclusion policy on LGBTQ families, reversed 2019Transparency arrives under internet pressure, and a major policy is reversed within four years. OFFICIAL POLICY
+- 2013–2019 Gospel Topics essays acknowledge polygamy, race, and translation issues; 2015 exclusion policy on LGBTQ families, reversed 2019 Transparency arrives under internet pressure, and a major policy is reversed within four years. OFFICIAL POLICY
 
-- 2018–presentWorthiness-interview reform campaigns; June 2018 guidelines let a youth invite a parent or other adult into the interview 25; abuse-reporting litigation over the clergy helplineThe reform pressure comes from believing members inside the Church, and it won a partial change. OFFICIAL POLICY / COURT RECORD / INVESTIGATIVE REPORT
+- 2018–present Worthiness-interview reform campaigns; June 2018 guidelines let a youth invite a parent or other adult into the interview 25; abuse-reporting litigation over the clergy helpline The reform pressure comes from believing members inside the Church, and it won a partial change. OFFICIAL POLICY / COURT RECORD / INVESTIGATIVE REPORT
 
-- 2019–2023Whistleblower alleges a $100B+ Ensign Peak reserve 27; SEC fines Church and Ensign Peak $5M (Feb 2023), without admission, over a securities portfolio hidden behind shell companies (about $32B by 2018)A federal regulator documents two decades of concealed filings. GOVERNMENT REPORT · SEC order
+- 2019–2023 Whistleblower alleges a $100B+ Ensign Peak reserve 27; SEC fines Church and Ensign Peak $5M (Feb 2023), without admission, over a securities portfolio hidden behind shell companies (about $32B by 2018) A federal regulator documents two decades of concealed filings. GOVERNMENT REPORT · SEC order
 
 ### Moments in the room
 
@@ -242,7 +242,7 @@ The tradition includes The Church of Jesus Christ of Latter-day Saints, which is
 
 Branch | Size and place | What differs on this page's questions
 
-The Church of Jesus Christ of Latter-day Saints | It has 17.9 million members on its rolls (2025) and is headquartered in Salt Lake City 8 | It is governed by a First Presidency (the president and his counselors) and a Quorum of the Twelve (apostles), and tithing is tied to temple access 610
+The Church of Jesus Christ of Latter-day Saints | It has 17.9 million members on its rolls (2025) and is headquartered in Salt Lake City 8 | It is governed by a First Presidency (the president and his counselors) and a Quorum of the Twelve (apostles), and tithing is tied to temple access 6 10
 
 Community of Christ (formerly RLDS) | It is much smaller and is based in Independence, Missouri | It has been separate since the succession dispute after Joseph Smith's death in 1844 11
 
@@ -272,7 +272,7 @@ Participation | The rolls/activity gap is one of the largest in this codex — m
 
 ### Authority
 
-- The hierarchy is strict. Authority runs from the prophet and apostles, who serve for life and choose their own successors, to stake presidents (who lead a stake, a group of wards) and then to bishops. Worthiness interviews gate temple access, including interviews of minors, which historically included sexually explicit questions and are a point of reform pressure. Since June 2018 a youth may invite a parent or another adult to be present, an adult should remain nearby, and the questions are shared in advance 2526 FORMER MEMBER TESTIMONY / INVESTIGATIVE REPORT.
+- The hierarchy is strict. Authority runs from the prophet and apostles, who serve for life and choose their own successors, to stake presidents (who lead a stake, a group of wards) and then to bishops. Worthiness interviews gate temple access, including interviews of minors, which historically included sexually explicit questions and are a point of reform pressure. Since June 2018 a youth may invite a parent or another adult to be present, an adult should remain nearby, and the questions are shared in advance 25 26 FORMER MEMBER TESTIMONY / INVESTIGATIVE REPORT.
 
 - Correlation gives headquarters centralized control of all curriculum and messaging. OFFICIAL POLICY
 
@@ -334,7 +334,7 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | What happened
 
-United States — securities | Investment managers must disclose large equity holdings on Form 13F 1 | The SEC found the church's investment arm hid its portfolio behind 13 shell companies from 1997 to 2019; penalties of $4m and $1m (2023) 12
+United States — securities | Investment managers must disclose large equity holdings on Form 13F 1 | The SEC found the church's investment arm hid its portfolio behind 13 shell companies from 1997 to 2019; penalties of $4m and $1m (2023) 1 2
 
 United States — Utah | A 2024 law protects clergy who choose to report abuse; confessions remain privileged 3 | Clergy are still not required to report what they hear in confession 3
 
@@ -342,7 +342,7 @@ United States — abuse reporting | The church runs a help line for bishops staf
 
 United States — Texas | Texas prosecuted child sexual assault after the 2008 raid on the FLDS ranch 16 | Warren Jeffs and seven other FLDS members were convicted 16
 
-United Kingdom | The church's British charity files public accounts 15 | Its income and spending are public; the worldwide church's are not 115
+United Kingdom | The church's British charity files public accounts 15 | Its income and spending are public; the worldwide church's are not 1 15
 
 ### Who can compel an answer
 
@@ -432,7 +432,7 @@ The Church of Jesus Christ of Latter-day Saints (Great Britain): income
 
 Why this matters to you
 
-Tithing is ten percent, and paying it is a condition of the temple recommend. That means it decides whether you may attend your own child's sealing. The genealogy section records that the Church stopped publishing financial statements to U.S. members in 1959. A whistleblower revealed a reserve fund of more than $100 billion in 2019. You are asked for a tenth of your income. Do you know where to read the books?The page's answer is that you can't.
+Tithing is ten percent, and paying it is a condition of the temple recommend. That means it decides whether you may attend your own child's sealing. The genealogy section records that the Church stopped publishing financial statements to U.S. members in 1959. A whistleblower revealed a reserve fund of more than $100 billion in 2019. You are asked for a tenth of your income. Do you know where to read the books? The page's answer is that you can't.
 
 Section 10 of 27
 
@@ -544,11 +544,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 12Documented 2Taught 12Cultural 2Reformed 2
+Codified 12 Documented 2 Taught 12 Cultural 2 Reformed 2
 
 ### All thirty at a glance
 
-1Love BombingTaught2Weaponized GenerosityTaught3Future FakingTaught4HooveringTaught5DevaluationCodified6GaslightingReformed7Double BindCodified8Intermittent ReinforcementTaught9Moving the GoalpostsCodified10Strategic AmbiguityTaught11ProjectionCultural12DARVOTaught13Normalization / DesensitizationCodified14IsolationCodified15TriangulationCodified16Flying MonkeysCultural17Smear CampaignDocumented18Silent Treatment / StonewallingDocumented19Manufactured ConsentCodified20Trauma BondingTaught21Learned HelplessnessTaught22Benevolent ControlCodified23InfantilizationCodified24Identity ErosionTaught25Spiritual BypassingTaught26Financial ControlCodified27Manufactured CrisisTaught28DiscardCodified29ReplacementCodified30Plausible DeniabilityReformed
+1 Love Bombing Taught 2 Weaponized Generosity Taught 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Codified 6 Gaslighting Reformed 7 Double Bind Codified 8 Intermittent Reinforcement Taught 9 Moving the Goalposts Codified 10 Strategic Ambiguity Taught 11 Projection Cultural 12 DARVO Taught 13 Normalization / Desensitization Codified 14 Isolation Codified 15 Triangulation Codified 16 Flying Monkeys Cultural 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Codified 20 Trauma Bonding Taught 21 Learned Helplessness Taught 22 Benevolent Control Codified 23 Infantilization Codified 24 Identity Erosion Taught 25 Spiritual Bypassing Taught 26 Financial Control Codified 27 Manufactured Crisis Taught 28 Discard Codified 29 Replacement Codified 30 Plausible Deniability Reformed
 
 ### Stage 1 · Idealize
 
@@ -1570,7 +1570,7 @@ Sources for this section: 1 2 11
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1662,7 +1662,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - what: Members reported that resignation requests were routed through local leaders who delayed or attempted to dissuade them. A pro bono legal service was established to submit resignations directly on members' behalf.
 
-- record: Former member accounts, the legal service's own record, and press reporting of the Church's 2019 change 1324
+- record: Former member accounts, the legal service's own record, and press reporting of the Church's 2019 change 13 24
 
 - outcome: In 2019 the Church began requiring notarized letters for resignations sent through the service, saying some of the filings were fraudulent 24. Members said the workaround existed because the ordinary route did not function.
 
@@ -1836,7 +1836,7 @@ If the members who funded a portfolio learned its size from a whistleblower and 
 
 #### Example already on this page
 
-The law table records the SEC's finding: the portfolio was hidden behind 13 shell companies from 1997 to 2019, with penalties of $4m and $1m in 2023 12. The glance table notes "no resignation."
+The law table records the SEC's finding: the portfolio was hidden behind 13 shell companies from 1997 to 2019, with penalties of $4m and $1m in 2023 1 2. The glance table notes "no resignation."
 
 Question 2 of 6
 
@@ -1908,7 +1908,7 @@ Sources for this section: 1 2
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1984,7 +1984,7 @@ This is practical guidance, not legal advice.
 
 - If you were abused, go to the police first; clergy are not required to report what they hear in confession in Utah 3.
 
-- Find support from the organizations in the next section 192021.
+- Find support from the organizations in the next section 19 20 21.
 
 Why this matters to you
 

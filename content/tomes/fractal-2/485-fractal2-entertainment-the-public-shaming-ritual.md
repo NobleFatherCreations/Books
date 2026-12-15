@@ -5,7 +5,7 @@ chapter: 485
 title: "The Public Shaming Ritual"
 slug: "fractal2-entertainment-the-public-shaming-ritual"
 source_html: "library/fractal2/site/fractal2/entertainment/the-public-shaming-ritual.html"
-word_count: 2875
+word_count: 2880
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Public Identificationstage 7
+- Public Identification stage 7
 
-- Moral Framingstage 6
+- Moral Framing stage 6
 
-- Audience Activationstage 5
+- Audience Activation stage 5
 
-- Social License GenerationPattern Decoder
+- Social License Generation Pattern Decoder
 
-- Correction Invisibilitystage 7
+- Correction Invisibility stage 7
 
 - Internalized Surveillance
 

@@ -5,18 +5,18 @@ chapter: 10
 title: "THE COMPARISON TRAP"
 slug: "the-comparison-trap"
 source_html: "library/children/the-comparison-trap.html"
-word_count: 1588
+word_count: 1597
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-⚖️WORLD 1 · MISSION 09
+⚖️ WORLD 1 · MISSION 09
 
 # THE COMPARISON TRAP
 
 A Guide to “Making You Feel Small by Comparing”
 
-In this mission:ShaelaBryant
+In this mission: Shaela Bryant
 
 For grown-ups, also known as: comparison, backhanded compliments, put-downs
 
@@ -76,7 +76,7 @@ And because it’s wrapped in a compliment, it’s hard to call out. “I’m ju
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Backhanded Compliment — “You’re good at this for…”
+TRICKY MOVE Move #1: The Backhanded Compliment — “You’re good at this for…”
 
 POWER-UP!
 
@@ -90,7 +90,7 @@ Say this
 
 Optional script out loud: “Thanks.” — and then stop there. You don’t have to engage with the “but.”
 
-TRICKY MOVEMove #2: The Better Person Comparison — “Not as fast as Jake, obviously…”
+TRICKY MOVE Move #2: The Better Person Comparison — “Not as fast as Jake, obviously…”
 
 POWER-UP!
 
@@ -102,7 +102,7 @@ Say this
 
 “Maybe! I’m happy with where I am.” Said warmly, genuinely, and with no visible hooks for them to grab onto.
 
-TRICKY MOVEMove #3: The Ranking — “I like hanging out with her more because she’s funnier than you.”
+TRICKY MOVE Move #3: The Ranking — “I like hanging out with her more because she’s funnier than you.”
 
 POWER-UP!
 
@@ -196,12 +196,12 @@ Read it back to yourself. That list lives inside you forever. No comparison can 
 
 Parent and child: Has anyone ever said something nice to you that somehow made you feel bad? Can you figure out where the sting was hiding? What do you wish you’d said back?
 
-⭐Mission 9 complete!Next mission →
+⭐ Mission 9 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

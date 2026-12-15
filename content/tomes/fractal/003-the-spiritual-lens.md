@@ -5,7 +5,7 @@ chapter: 3
 title: "The Spiritual Lens"
 slug: "the-spiritual-lens"
 source_html: "library/fractal/the-spiritual-lens.html"
-word_count: 8752
+word_count: 8755
 key_concepts: ["In plain words","Stage: Idealize — Divine principle: Election","Stage: Hook — Divine principle: Covenant","Stage: Devalue — Divine principle: Inherent Worth","Stage: Confuse — Divine principle: Truth","Stage: Isolate — Divine principle: Community","Stage: Extract — Divine principle: Abundance","Stage: Discard — Divine principle: Unfailing Presence"]
 media_cue: null
 ---
@@ -898,8 +898,8 @@ Total documented expressions: 30 techniques × 30 sectors × 3 levels = 2,700.
 
 ## Keep reading in the library
 
-- The FractureThe who: where roughly $50 trillion went, with 195 public-record sources
+- The Fracture The who: where roughly $50 trillion went, with 195 public-record sources
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

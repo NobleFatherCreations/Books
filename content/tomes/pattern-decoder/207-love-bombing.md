@@ -5,7 +5,7 @@ chapter: 207
 title: "Love Bombing"
 slug: "love-bombing"
 source_html: "instruments/playbook/site/love-bombing.html"
-word_count: 1223
+word_count: 1231
 key_concepts: ["Safety first","What is Love Bombing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Too much love, too fast
 
 Station 3 of 31 on the Love that hooks you line.
 
-Code L 03Stage: IdealizeStandard tactic T001
+Code L 03 Stage: Idealize Standard tactic T001
 
 ## Safety first
 
@@ -146,17 +146,17 @@ A surge of praise and attention at the start of a connection is what marks love 
 
 Future Faking centers on promises about what is coming, rather than on affection in the present. Hoovering happens after distance or a breakup.
 
-Exclusive MeaningClaiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
+Exclusive Meaning Claiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Idealize-Devalue-Discard CycleA three-stage arc. Someone is first placed on a pedestal, then steadily criticized and put down, and finally dropped.
+Idealize-Devalue-Discard Cycle A three-stage arc. Someone is first placed on a pedestal, then steadily criticized and put down, and finally dropped.
 
-Premature ExclusivityPushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.
+Premature Exclusivity Pushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.
 
-Manufactured IntimacyCreating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
+Manufactured Intimacy Creating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
 
 ## Where this comes up in the books
 

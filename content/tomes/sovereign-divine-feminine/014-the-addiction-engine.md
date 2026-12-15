@@ -5,7 +5,7 @@ chapter: 14
 title: "The Addiction Engine"
 slug: "the-addiction-engine"
 source_html: "library/feminine/the-addiction-engine.html"
-word_count: 1321
+word_count: 1324
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","S — Spot — Name the tactic","O — Orient — Return to facts & pattern","V — Validate — Your feelings are data","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -394,8 +394,8 @@ And you are sovereign because you can choose to step out of the cycle-even when 
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

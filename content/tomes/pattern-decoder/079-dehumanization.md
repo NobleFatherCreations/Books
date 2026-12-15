@@ -5,7 +5,7 @@ chapter: 79
 title: "Dehumanization"
 slug: "dehumanization"
 source_html: "instruments/playbook/site/dehumanization.html"
-word_count: 1078
+word_count: 1085
 key_concepts: ["Safety first","What is Dehumanization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 14 of 28 on the Put-downs that wear you down line.
 
-Code W 14Stage: DevalueStandard tactic T102
+Code W 14 Stage: Devalue Standard tactic T102
 
 ## Safety first
 
@@ -146,12 +146,12 @@ Shame-as-Governance Disguised as Advice speaks to you, to tell you what is wrong
 
 Overcorrection Demands needs you present to perform the repair, while dehumanization carries on without you.
 
-ObjectificationTreating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
+Objectification Treating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Overcorrection DemandsOvercorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
+Overcorrection Demands Overcorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
 
-Dispensing of ExistenceA group’s doctrine sorts people by who deserves to exist or counts as fully human, which makes harm to outsiders…
+Dispensing of Existence A group’s doctrine sorts people by who deserves to exist or counts as fully human, which makes harm to outsiders…
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.

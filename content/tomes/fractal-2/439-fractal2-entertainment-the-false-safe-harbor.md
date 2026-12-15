@@ -5,7 +5,7 @@ chapter: 439
 title: "The False Safe Harbor"
 slug: "fractal2-entertainment-the-false-safe-harbor"
 source_html: "library/fractal2/site/fractal2/entertainment/the-false-safe-harbor.html"
-word_count: 2805
+word_count: 2811
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Capture & Attachment · 6 tactics
 
 in the music and entertainment industry
 
-- Love Bombingstage 1
+- Love Bombing stage 1
 
-- Manufactured Intimacystage 1
+- Manufactured Intimacy stage 1
 
-- We're Family" Erasurestage 1
+- We're Family" Erasure stage 1
 
-- Isolationstage 5
+- Isolation stage 5
 
-- FOGPattern Decoder
+- FOG Pattern Decoder
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
 Quick read 5 min · full pattern 12 min
 

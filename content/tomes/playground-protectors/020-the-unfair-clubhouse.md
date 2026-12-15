@@ -5,18 +5,18 @@ chapter: 20
 title: "THE UNFAIR CLUBHOUSE"
 slug: "the-unfair-clubhouse"
 source_html: "library/children/the-unfair-clubhouse.html"
-word_count: 1750
+word_count: 1759
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🚪WORLD 3 · MISSION 19
+🚪 WORLD 3 · MISSION 19
 
 # THE UNFAIR CLUBHOUSE
 
 A Guide to “Groups That Use Rules to Control People”
 
-In this mission:ShaelaBryant
+In this mission: Shaela Bryant
 
 For grown-ups, also known as: cliques, high-control groups, unfair group rules
 
@@ -80,7 +80,7 @@ The trick works because belonging is a real need. The Unfair Clubhouse meets tha
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Loyalty Test — a rule or requirement that demonstrates your commitment to the group over your own judgment.
+TRICKY MOVE Move #1: The Loyalty Test — a rule or requirement that demonstrates your commitment to the group over your own judgment.
 
 POWER-UP!
 
@@ -104,7 +104,7 @@ Say this
 
 A healthy group can discuss its rules. A high-control group punishes the question.
 
-TRICKY MOVEMove #2: The Shame Game — using exclusion or disapproval to punish independent thinking or action.
+TRICKY MOVE Move #2: The Shame Game — using exclusion or disapproval to punish independent thinking or action.
 
 POWER-UP!
 
@@ -116,7 +116,7 @@ Say this
 
 “I’m happy to contribute to the group and follow fair rules. My thinking and my choices outside the group are mine.”
 
-TRICKY MOVEMove #3: The Exit Cost — making leaving feel catastrophically expensive, so members stay even when the group no longer serves them.
+TRICKY MOVE Move #3: The Exit Cost — making leaving feel catastrophically expensive, so members stay even when the group no longer serves them.
 
 POWER-UP!
 
@@ -218,12 +218,12 @@ Write your answers. If most answers are yes, you’re in a healthy group. If mos
 
 Parent and child: Have you ever been part of a group — at work, in a social setting, in a family system — where the rules felt more like control than structure? How did you know the difference? How did you exit if you needed to?
 
-⭐Mission 19 complete!Next mission →
+⭐ Mission 19 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

@@ -5,7 +5,7 @@ chapter: 505
 title: "The Trauma Bond Engine"
 slug: "fractal2-entertainment-the-trauma-bond-engine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-trauma-bond-engine.html"
-word_count: 3079
+word_count: 3086
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Capture & Attachment · 7 tactics
 
 in the music and entertainment industry
 
-- Intermittent Reinforcementstage 3
+- Intermittent Reinforcement stage 3
 
-- Trauma BondingPattern Decoder
+- Trauma Bonding Pattern Decoder
 
-- Relief Baitstage 2
+- Relief Bait stage 2
 
-- Push-Pullstage 3
+- Push-Pull stage 3
 
-- FOGPattern Decoder
+- FOG Pattern Decoder
 
-- Hooveringstage 2
+- Hoovering stage 2
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
 Quick read 5 min · full pattern 12 min
 

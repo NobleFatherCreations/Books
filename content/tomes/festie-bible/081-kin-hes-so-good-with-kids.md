@@ -5,7 +5,7 @@ chapter: 81
 title: "He’s So Good with Kids"
 slug: "kin-hes-so-good-with-kids"
 source_html: "library/festival/kin-hes-so-good-with-kids.html"
-word_count: 787
+word_count: 790
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — The Rule Exists So You Never Have To Judge","The Move","Say This"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ Back to the K.I.N. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

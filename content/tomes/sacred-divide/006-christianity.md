@@ -5,7 +5,7 @@ chapter: 6
 title: "Christianity"
 slug: "christianity"
 source_html: "library/faith/christianity.html"
-word_count: 20939
+word_count: 21076
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Christianity is, who sits at the top, how 
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedurePartial
+- Removal procedure Partial
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "A conclave of cardinals, every one appointed by a previous pope", and to who can remove its holder, "No body on earth. Canon law contains no removal procedure for a pope". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "A conclave of cardinals, every one appointed by a previous pope", and to who can remove its holder, "No body on earth. Canon law contains no removal procedure for a pope". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At 9:40 her husband asks whether the insurance went through. She says she is han
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. So this profile names structures rather than the faith: the independ
 
 Why this matters to you
 
-Try answering the unanswered question yourself: The largest charitable sector legally exempt from public accounts mostly does not file voluntarily. What, exactly, would disclosure cost — and to whom? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: The largest charitable sector legally exempt from public accounts mostly does not file voluntarily. What, exactly, would disclosure cost — and to whom? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -170,7 +170,7 @@ Sources for this section: 8 10 11
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -188,25 +188,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- c. 30–33 CEThe Jesus movement begins in Roman JudeaA spiritual claim exists with no institution, no clergy, and no treasury.
+- c. 30–33 CE The Jesus movement begins in Roman Judea A spiritual claim exists with no institution, no clergy, and no treasury.
 
-- c. 33–70 CEApostolic mission across the Mediterranean; house churchesGrowth requires coordination — the first authority disputes appear (Acts 15, Galatians).
+- c. 33–70 CE Apostolic mission across the Mediterranean; house churches Growth requires coordination — the first authority disputes appear (Acts 15, Galatians).
 
-- c. 50–120 CELetters and gospels written and circulatedTexts become the reference point; whoever interprets them acquires leverage.
+- c. 50–120 CE Letters and gospels written and circulated Texts become the reference point; whoever interprets them acquires leverage.
 
-- c. 100–250 CEBishops, presbyters (elders, the office that became the priesthood), and deacons formalize; persecution episodesLeadership becomes an office rather than a charisma — offices outlive people.
+- c. 100–250 CE Bishops, presbyters (elders, the office that became the priesthood), and deacons formalize; persecution episodes Leadership becomes an office rather than a charisma — offices outlive people.
 
-- 313–380 CEConstantine's toleration; Theodosius makes Christianity the imperial religionThe single most consequential event in this codex: spiritual authority fuses with state coercion.
+- 313–380 CE Constantine's toleration; Theodosius makes Christianity the imperial religion The single most consequential event in this codex: spiritual authority fuses with state coercion.
 
-- 325–787 CEEcumenical councils (councils of bishops from across the church, called to settle doctrine) define creed and canonBelief becomes standardized and dissent becomes prosecutable heresy.
+- 325–787 CE Ecumenical councils (councils of bishops from across the church, called to settle doctrine) define creed and canon Belief becomes standardized and dissent becomes prosecutable heresy.
 
-- 1054 / 1517East–West Schism; Protestant ReformationAuthority disputes become permanent institutional divisions.
+- 1054 / 1517 East–West Schism; Protestant Reformation Authority disputes become permanent institutional divisions.
 
-- 1500s–1900sColonial-era missions worldwideThe faith spreads bound to empire, trade, and land seizure.
+- 1500s–1900s Colonial-era missions worldwide The faith spreads bound to empire, trade, and land seizure.
 
-- 1900sPentecostalism, radio and television ministry, the megachurchCharisma scales; a single leader can now reach millions with no bishop above him.
+- 1900s Pentecostalism, radio and television ministry, the megachurch Charisma scales; a single leader can now reach millions with no bishop above him.
 
-- 1980s–presentGlobal abuse revelations, financial scandals, Global South majorityChristianity's center of gravity moves south while Northern institutions face reckoning.
+- 1980s–present Global abuse revelations, financial scandals, Global South majority Christianity's center of gravity moves south while Northern institutions face reckoning.
 
 ### Moments in the room
 
@@ -328,7 +328,7 @@ Sources for this section: 5 6 7 13
 
 Why this matters to you
 
-Most readers picture "the Church" as one body with one head. For many independent Protestant congregations the real top of the chain is the local pastor and a board, sometimes a board the pastor helped choose. If your pastor did something seriously wrong, do you know, in writing, who could remove him? Have you ever seen your church's bylaws?You are allowed to ask for them.
+Most readers picture "the Church" as one body with one head. For many independent Protestant congregations the real top of the chain is the local pastor and a board, sometimes a board the pastor helped choose. If your pastor did something seriously wrong, do you know, in writing, who could remove him? Have you ever seen your church's bylaws? You are allowed to ask for them.
 
 Section 08 of 27
 
@@ -340,7 +340,7 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | The accountability question
 
-United States | Churches are tax-exempt without applying and file no public Form 990 12, and clergy housing allowances are tax-free 3. | Churches are the largest group of charities that most Americans cannot look up, though a few smaller groups are excused too 2; the Supreme Court held in 2026 that bans on conversion talk therapy (counseling that tries to change a person's sexual orientation or gender identity) face strict scrutiny, and sent the case back to the lower courts 4.
+United States | Churches are tax-exempt without applying and file no public Form 990 1 2, and clergy housing allowances are tax-free 3. | Churches are the largest group of charities that most Americans cannot look up, though a few smaller groups are excused too 2; the Supreme Court held in 2026 that bans on conversion talk therapy (counseling that tries to change a person's sexual orientation or gender identity) face strict scrutiny, and sent the case back to the lower courts 4.
 
 England | The Church of England is an established church, and 26 of its bishops sit in the House of Lords by law 17. | The Archbishop of Canterbury resigned in 2024 after a review of the Smyth abuse 6
 
@@ -396,7 +396,7 @@ Path. Congregation → Denominational assessment or central treasury (the later 
 
 Disclosed. Not recorded on this page.
 
-Hidden. U.S. churches file no public Form 990 12; portfolio, compensation and holdings are not recorded on this page.
+Hidden. U.S. churches file no public Form 990 1 2; portfolio, compensation and holdings are not recorded on this page.
 
 #### State church tax
 
@@ -448,7 +448,7 @@ German church tax by church, 2025
 
 - Money abroad: Between 2007 and 2018, 28 US Christian-right groups spent at least $280m outside the US 9.
 
-- What the US does not publish: Churches are not required to file a Form 990, so no national total of church income exists 12. MinistryWatch rates US ministries on donor transparency 10.
+- What the US does not publish: Churches are not required to file a Form 990, so no national total of church income exists 1 2. MinistryWatch rates US ministries on donor transparency 10.
 
 Why this matters to you
 
@@ -560,11 +560,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 1Documented 3Taught 15Cultural 11
+Codified 1 Documented 3 Taught 15 Cultural 11
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringCultural5DevaluationTaught6GaslightingDocumented7Double BindTaught8Intermittent ReinforcementTaught9Moving the GoalpostsTaught10Strategic AmbiguityTaught11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationTaught15TriangulationTaught16Flying MonkeysCultural17Smear CampaignTaught18Silent Treatment / StonewallingDocumented19Manufactured ConsentTaught20Trauma BondingTaught21Learned HelplessnessTaught22Benevolent ControlTaught23InfantilizationCultural24Identity ErosionTaught25Spiritual BypassingTaught26Financial ControlCodified27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityDocumented
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Taught 6 Gaslighting Documented 7 Double Bind Taught 8 Intermittent Reinforcement Taught 9 Moving the Goalposts Taught 10 Strategic Ambiguity Taught 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Taught 15 Triangulation Taught 16 Flying Monkeys Cultural 17 Smear Campaign Taught 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Taught 20 Trauma Bonding Taught 21 Learned Helplessness Taught 22 Benevolent Control Taught 23 Infantilization Cultural 24 Identity Erosion Taught 25 Spiritual Bypassing Taught 26 Financial Control Codified 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Documented
 
 ### Stage 1 · Idealize
 
@@ -1554,7 +1554,7 @@ Sources for this section: 9
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1624,7 +1624,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - record: The Makin Review (Nov 2024) 6
 
-- outcome: The highest office in the Anglican Communion was vacated over a safeguarding failure 67.
+- outcome: The highest office in the Anglican Communion was vacated over a safeguarding failure 6 7.
 
 - tactics: 30 · Plausible Deniability, 18 · Silent Treatment / Stonewalling
 
@@ -1712,7 +1712,7 @@ Before you read
 
 People from inside Christianity who raised the hard question publicly, often at real cost. They answer the objection that criticism only ever comes from outsiders.
 
-- Rachael Denhollander. An abuse survivor and lawyer, she advised the Southern Baptist task force behind the 2022 investigation. In December 2025 Baptist News Global reported allegations of conflicting roles in that work, which she denies 1920.
+- Rachael Denhollander. An abuse survivor and lawyer, she advised the Southern Baptist task force behind the 2022 investigation. In December 2025 Baptist News Global reported allegations of conflicting roles in that work, which she denies 19 20.
 
 - The survivors of John Smyth. Their persistence produced the Makin Review 6.
 
@@ -1720,7 +1720,7 @@ People from inside Christianity who raised the hard question publicly, often at 
 
 - The reporters of The Rise and Fall of Mars Hill. Evangelical journalists at Christianity Today reported in depth on the collapse of a church in their own movement 11.
 
-- Christa Brown. A Baptist abuse survivor, author and retired attorney who for nearly twenty years pressed Southern Baptist leaders to act on clergy abuse, and met resistance and hostility from some on the Executive Committee, as the Guidepost report records 839.
+- Christa Brown. A Baptist abuse survivor, author and retired attorney who for nearly twenty years pressed Southern Baptist leaders to act on clergy abuse, and met resistance and hostility from some on the Executive Committee, as the Guidepost report records 8 39.
 
 Why this matters to you
 
@@ -1738,9 +1738,9 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: There is no apex for the whole; every denomination governs itself.
 
-- law: Churches file no Form 990, and clergy housing allowances are tax-free 123.
+- law: Churches file no Form 990, and clergy housing allowances are tax-free 1 2 3.
 
-- documented: The record covers the Guidepost investigation (2022) 8 and the Mars Hill, RZIM and Willow Creek findings 1112.
+- documented: The record covers the Guidepost investigation (2022) 8 and the Mars Hill, RZIM and Willow Creek findings 11 12.
 
 - exit: Leaving is legally free; the costs are social, family and, where the church is the employer or school, economic.
 
@@ -1750,7 +1750,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### England
 
-- apex: The Archbishop of Canterbury leads the church, with the Crown and Parliament in the background 717.
+- apex: The Archbishop of Canterbury leads the church, with the Crown and Parliament in the background 7 17.
 
 - law: The church is established by law, and its bishops sit in the Lords 17.
 
@@ -1868,7 +1868,7 @@ You are not being asked to stop praying. You are being asked to stop conflating 
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1934,7 +1934,7 @@ This is practical guidance, not legal advice.
 
 - If you were abused, go to the police or child-protection services first, not the church.
 
-- Find support that is not run by a church 212223.
+- Find support that is not run by a church 21 22 23.
 
 Why this matters to you
 

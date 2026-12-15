@@ -5,7 +5,7 @@ chapter: 18
 title: "The Road"
 slug: "the-road"
 source_html: "library/wook/the-road.html"
-word_count: 7575
+word_count: 7578
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Friendliest Seven Minutes","Track 01: The Consensual Encounter Approach"]
 media_cue: null
 ---
@@ -684,8 +684,8 @@ The corridor is behind them. Chapter 14 is about who gets stopped on that road i
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

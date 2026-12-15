@@ -5,7 +5,7 @@ chapter: 426
 title: "The DARVO Cascade"
 slug: "fractal2-entertainment-the-darvo-cascade"
 source_html: "library/fractal2/site/fractal2/entertainment/the-darvo-cascade.html"
-word_count: 4187
+word_count: 4194
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Accountability Evasion · 7 tactics
 
 in the music and entertainment industry
 
-- DARVOPattern Decoder
+- DARVO Pattern Decoder
 
-- Role Reversal Trapsstage 4
+- Role Reversal Traps stage 4
 
-- Preemptive Accusationstage 4
+- Preemptive Accusation stage 4
 
-- Complaint Weaponizationstage 4
+- Complaint Weaponization stage 4
 
-- Pity Playsstage 7
+- Pity Plays stage 7
 
-- Weaponized Tearsstage 7
+- Weaponized Tears stage 7
 
-- Credibility Theftstage 4
+- Credibility Theft stage 4
 
 Quick read 7 min · full pattern 18 min
 

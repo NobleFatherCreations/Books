@@ -5,7 +5,7 @@ chapter: 451
 title: "The Hostage Scenario"
 slug: "fractal2-entertainment-the-hostage-scenario"
 source_html: "library/fractal2/site/fractal2/entertainment/the-hostage-scenario.html"
-word_count: 3142
+word_count: 3148
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Emotional Hostage-Takingstage 6
+- Emotional Hostage-Taking stage 6
 
-- Threats of Harmstage 6
+- Threats of Harm stage 6
 
-- FOGPattern Decoder
+- FOG Pattern Decoder
 
-- Guilt-Trippingstage 6
+- Guilt-Tripping stage 6
 
-- Conditional Safetystage 6
+- Conditional Safety stage 6
 
-- Obligation Contractsstage 2
+- Obligation Contracts stage 2
 
 Quick read 6 min · full pattern 13 min
 

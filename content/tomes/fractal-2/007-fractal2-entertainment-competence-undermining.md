@@ -5,7 +5,7 @@ chapter: 7
 title: "Competence Undermining"
 slug: "fractal2-entertainment-competence-undermining"
 source_html: "library/fractal2/site/fractal2/entertainment/competence-undermining.html"
-word_count: 3106
+word_count: 3113
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Identity & Psychological Destruction · 7 tactics
 
 in the music and entertainment industry
 
-- Credit Theftstage 3
+- Credit Theft stage 3
 
-- Infantilizationstage 8
+- Infantilization stage 8
 
-- Neggingstage 3
+- Negging stage 3
 
-- Weaponized Incompetencestage 3
+- Weaponized Incompetence stage 3
 
-- Sabotaging Successstage 6
+- Sabotaging Success stage 6
 
-- Impossible Metricsstage 3
+- Impossible Metrics stage 3
 
-- Comparative Devaluationstage 3
+- Comparative Devaluation stage 3
 
 Quick read 6 min · full pattern 13 min
 

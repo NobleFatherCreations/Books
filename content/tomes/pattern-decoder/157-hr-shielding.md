@@ -5,7 +5,7 @@ chapter: 157
 title: "HR Shielding"
 slug: "hr-shielding"
 source_html: "instruments/playbook/site/hr-shielding.html"
-word_count: 1088
+word_count: 1095
 key_concepts: ["What is HR Shielding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ HR protecting the company, not you
 
 Station 5 of 61 on the Work, school and systems line.
 
-Code S 05Stage: ControlStandard tactic T213
+Code S 05 Stage: Control Standard tactic T213
 
 ## What is HR Shielding?
 
@@ -144,12 +144,12 @@ Pressure to Sign is a single push to accept a document on the spot, and may appe
 
 This one names a single route to it, a complaints function turned toward protecting the organization.
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Institutional BetrayalAn institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
+Institutional Betrayal An institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
 
-Silence as PolicyBuilding a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
+Silence as Policy Building a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…

@@ -5,7 +5,7 @@ chapter: 125
 title: "Financial Dependence by Design"
 slug: "financial-dependence-by-design"
 source_html: "instruments/playbook/site/financial-dependence-by-design.html"
-word_count: 1225
+word_count: 1233
 key_concepts: ["Safety first","What is Financial Dependence by Design?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 15 of 50 on the Control over your life line.
 
-Code C 15Stage: HookStandard tactic T044
+Code C 15 Stage: Hook Standard tactic T044
 
 ## Safety first
 
@@ -146,17 +146,17 @@ Platform Migration concerns where conversations happen and what record exists. P
 
 Here the commitment may be long made, and the issue is that you have no way out of it.
 
-Obligation ContractsHolding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
+Obligation Contracts Holding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
 
-Platform MigrationSteering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…
+Platform Migration Steering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…
 
-Premature ExclusivityPushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.
+Premature Exclusivity Pushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
-Forced DependencyOne person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
+Forced Dependency One person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
 
-Golden BarsSomeone offers real comfort, money or status that comes with unspoken conditions, so leaving or disagreeing means…
+Golden Bars Someone offers real comfort, money or status that comes with unspoken conditions, so leaving or disagreeing means…
 
 ## Where this comes up in the books
 

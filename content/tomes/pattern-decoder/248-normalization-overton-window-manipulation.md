@@ -5,7 +5,7 @@ chapter: 248
 title: "Normalization / Overton Window Manipulation"
 slug: "normalization-overton-window-manipulation"
 source_html: "instruments/playbook/site/normalization-overton-window-manipulation.html"
-word_count: 1039
+word_count: 1046
 key_concepts: ["What is Normalization / Overton Window Manipulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 7 of 46 on the Twisting what is real line.
 
-Code T 07Stage: ConfuseStandard tactic T131
+Code T 07 Stage: Confuse Standard tactic T131
 
 ## What is Normalization / Overton Window Manipulation?
 
@@ -140,15 +140,15 @@ Countering says it did not happen the way you said. Deflection moves the topic.
 
 Gaslighting shakes whether you can trust your own mind. Normalization leaves the facts alone and rules your objection out of bounds.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Thought-Stopping ClichésStock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
+Thought-Stopping Clichés Stock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 5
 title: "Catholicism"
 slug: "catholicism"
 source_html: "library/faith/catholicism.html"
-word_count: 20904
+word_count: 21039
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Catholicism is, who sits at the top, how t
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyYes
+- Safeguarding policy Yes
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "A conclave whose every elector was appointed by a previous pope", and to who can remove its holder, "Nobody. Canon law provides no mechanism to remove a pope; even resignation must be his own free act". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay or a written removal procedure. It does find a public safeguarding policy, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "A conclave whose every elector was appointed by a previous pope", and to who can remove its holder, "Nobody. Canon law provides no mechanism to remove a pope; even resignation must be his own free act". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay or a written removal procedure. It does find a public safeguarding policy, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At eleven she prays the rosary because her hands know it, and the words go where
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -148,7 +148,7 @@ Sources for this section: 9 10 44
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Every national inquiry found the files existed and were kept. Cardinal Law resigned in 2002 under public pressure. Which bishop has ever been removed by Rome, under a published rule, for keeping the files sealed? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Every national inquiry found the files existed and were kept. Cardinal Law resigned in 2002 under public pressure. Which bishop has ever been removed by Rome, under a published rule, for keeping the files sealed? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -168,7 +168,7 @@ Some of that standard is already on the record. The French bishops commissioned 
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -186,27 +186,27 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1st centuryChristian community at Rome; tradition of Peter's ministry thereFoundation of a later primacy claim.
+- 1st century Christian community at Rome; tradition of Peter's ministry there Foundation of a later primacy claim.
 
-- 2nd–4th c.Roman bishops assert precedence; imperial establishmentThe see of Rome gains political as well as spiritual weight.
+- 2nd–4th c. Roman bishops assert precedence; imperial establishment The see of Rome gains political as well as spiritual weight.
 
-- 5th–11th c.Papal claims consolidate; Papal States establishedThe Church becomes a territorial sovereign — a government with sacraments.
+- 5th–11th c. Papal claims consolidate; Papal States established The Church becomes a territorial sovereign — a government with sacraments.
 
-- 1054East–West SchismRome's universal jurisdiction claim becomes the permanent dividing line.
+- 1054 East–West Schism Rome's universal jurisdiction claim becomes the permanent dividing line.
 
-- 1150–1300Canon law systematized; Inquisition established; universities foundedA parallel legal system emerges that can prosecute belief.
+- 1150–1300 Canon law systematized; Inquisition established; universities founded A parallel legal system emerges that can prosecute belief.
 
-- 1545–1563Council of Trent responds to the ReformationClerical control of sacraments and interpretation is hardened by design.
+- 1545–1563 Council of Trent responds to the Reformation Clerical control of sacraments and interpretation is hardened by design.
 
-- 1870First Vatican Council defines papal infallibility; Papal States lostDoctrinal authority is maximized precisely as temporal territory disappears.
+- 1870 First Vatican Council defines papal infallibility; Papal States lost Doctrinal authority is maximized precisely as temporal territory disappears.
 
-- 1929Lateran Treaty creates Vatican City StateThe Church regains sovereignty — with diplomatic immunity and no external audit.
+- 1929 Lateran Treaty creates Vatican City State The Church regains sovereignty — with diplomatic immunity and no external audit.
 
-- 1962–65Second Vatican CouncilConscience, vernacular liturgy, and lay participation open genuine reform channels.
+- 1962–65 Second Vatican Council Conscience, vernacular liturgy, and lay participation open genuine reform channels.
 
-- 1985–presentGlobal abuse crisis: Boston 2002, Australian Royal Commission 2017, French CIASE 2021, U.S. grand juriesIndependent inquiries document that the pattern was institutional management, not isolated failure. GOVERNMENT REPORT
+- 1985–present Global abuse crisis: Boston 2002, Australian Royal Commission 2017, French CIASE 2021, U.S. grand juries Independent inquiries document that the pattern was institutional management, not isolated failure. GOVERNMENT REPORT
 
-- 2013–presentFinancial reform attempts; Cardinal Becciu convicted 2023, partial retrial ordered 2026First criminal conviction of a cardinal in the Vatican's own court — partial transparency under external pressure. COURT RECORD
+- 2013–present Financial reform attempts; Cardinal Becciu convicted 2023, partial retrial ordered 2026 First criminal conviction of a cardinal in the Vatican's own court — partial transparency under external pressure. COURT RECORD
 
 ### Moments in the room
 
@@ -344,11 +344,11 @@ Austria | The church collects its own contribution, enforced through the civil c
 
 Ireland | Mandatory reporting to the child and family agency, with no exemption for confession (2015) 17 | The Ryan, Murphy and Cloyne reports 16
 
-United States | Churches are exempt from filing Form 990, the public annual return other US charities must file. Scrutiny comes from state attorneys general and grand juries 1518 | 44 dioceses and religious organisations have filed for bankruptcy protection, with 15 cases still pending (March 2026) 11; a Washington state law requiring priests to report abuse heard in confession was blocked in 2025 12
+United States | Churches are exempt from filing Form 990, the public annual return other US charities must file. Scrutiny comes from state attorneys general and grand juries 15 18 | 44 dioceses and religious organisations have filed for bankruptcy protection, with 15 cases still pending (March 2026) 11; a Washington state law requiring priests to report abuse heard in confession was blocked in 2025 12
 
 Philippines | No divorce law — the only state besides Vatican City 23 | With no divorce law, the legal route out of a marriage is a civil annulment or declaration of nullity; a church annulment is needed to remarry in church but has no civil effect 43
 
-Vatican City / Holy See | A sovereign state with its own criminal court, and a UN observer 924 | "The First See is judged by no one" (canon 1404) 1
+Vatican City / Holy See | A sovereign state with its own criminal court, and a UN observer 9 24 | "The First See is judged by no one" (canon 1404) 1
 
 ### Who can compel an answer
 
@@ -584,11 +584,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 18Documented 6Cultural 5Reformed 1
+Codified 18 Documented 6 Cultural 5 Reformed 1
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingCodified4HooveringCodified5DevaluationCodified6GaslightingCodified7Double BindCodified8Intermittent ReinforcementCodified9Moving the GoalpostsCodified10Strategic AmbiguityCultural11ProjectionDocumented12DARVODocumented13Normalization / DesensitizationCodified14IsolationReformed15TriangulationCodified16Flying MonkeysCultural17Smear CampaignDocumented18Silent Treatment / StonewallingDocumented19Manufactured ConsentCodified20Trauma BondingCodified21Learned HelplessnessCodified22Benevolent ControlCodified23InfantilizationCodified24Identity ErosionCodified25Spiritual BypassingDocumented26Financial ControlDocumented27Manufactured CrisisCodified28DiscardCodified29ReplacementCultural30Plausible DeniabilityCodified
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Codified 4 Hoovering Codified 5 Devaluation Codified 6 Gaslighting Codified 7 Double Bind Codified 8 Intermittent Reinforcement Codified 9 Moving the Goalposts Codified 10 Strategic Ambiguity Cultural 11 Projection Documented 12 DARVO Documented 13 Normalization / Desensitization Codified 14 Isolation Reformed 15 Triangulation Codified 16 Flying Monkeys Cultural 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Codified 20 Trauma Bonding Codified 21 Learned Helplessness Codified 22 Benevolent Control Codified 23 Infantilization Codified 24 Identity Erosion Codified 25 Spiritual Bypassing Documented 26 Financial Control Documented 27 Manufactured Crisis Codified 28 Discard Codified 29 Replacement Cultural 30 Plausible Deniability Codified
 
 ### Stage 1 · Idealize
 
@@ -968,7 +968,7 @@ The strongest defense. The Church faces real anti-Catholic prejudice and must de
 
 The counter. Prejudice can be real and still be used as cover. If every internal critic is treated as an enemy of the Church, then the institution has made accountability sound like persecution.
 
-Evidence grade. Documented National inquiries found survivors disbelieved and treated as a danger to the Church's reputation 131415; casting critics as enemies of the Church is observed practice rather than written rule.
+Evidence grade. Documented National inquiries found survivors disbelieved and treated as a danger to the Church's reputation 13 14 15; casting critics as enemies of the Church is observed practice rather than written rule.
 
 #### 18 · Silent Treatment / Stonewalling
 
@@ -988,7 +988,7 @@ The strongest defense. Large institutions require careful investigation and cano
 
 The counter. Procedure becomes stonewalling when it protects hierarchy from direct moral confrontation. If the victim ages while the file circulates, the institution has converted time into a shield.
 
-Evidence grade. Documented Canonical confidentiality in abuse processing, established by the Australian Royal Commission, France's CIASE, and multiple U.S. grand juries 131415. (sourced)
+Evidence grade. Documented Canonical confidentiality in abuse processing, established by the Australian Royal Commission, France's CIASE, and multiple U.S. grand juries 13 14 15. (sourced)
 
 #### 19 · Manufactured Consent
 
@@ -1582,7 +1582,7 @@ Sources for this section: 20 24 46
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1910,7 +1910,7 @@ Sources for this section: 9 10
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1978,11 +1978,11 @@ Practical guidance, not legal advice.
 
 - Marriage. A civil divorce does not end a Catholic marriage in church law; remarriage in the church requires an annulment from a church tribunal 23.
 
-- If you were abused, civil reporting is the first route — in Ireland even what is said in confession must be reported 17; survivor networks can help 2627.
+- If you were abused, civil reporting is the first route — in Ireland even what is said in confession must be reported 17; survivor networks can help 26 27.
 
 - Your records. Sacramental records (baptism, marriage) are kept permanently in parish registers; leaving does not erase them.
 
-- Find support that is not run by the church 263940.
+- Find support that is not run by the church 26 39 40.
 
 Why this matters to you
 

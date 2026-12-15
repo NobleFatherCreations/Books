@@ -5,7 +5,7 @@ chapter: 367
 title: "Victim Blaming"
 slug: "victim-blaming"
 source_html: "instruments/playbook/site/victim-blaming.html"
-word_count: 1181
+word_count: 1191
 key_concepts: ["Safety first","What is Victim Blaming?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 38 of 46 on the Twisting what is real line.
 
-Code T 38Stage: ConfuseStandard tactic T183
+Code T 38 Stage: Confuse Standard tactic T183
 
 ## Safety first
 
@@ -148,18 +148,18 @@ Moral Disengagement may say the victim deserved it, but it covers many other exc
 
 Frame Control / False Framing, Weaponized Therapy-Speak, Authority Hijack and Accountability Evasion via Diagnosis / Trash-Can Diagnosis shape the conversation in other ways. Victim Blaming is marked by questions and remarks about your choices in place of their actions.
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
-Authority HijackAuthority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
+Authority Hijack Authority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Moral DisengagementHarmful acts are described in ways that make them feel acceptable: necessary, someone else’s decision, or deserved by…
+Moral Disengagement Harmful acts are described in ways that make them feel acceptable: necessary, someone else’s decision, or deserved by…
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
-Role Reversal TrapsSomeone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
+Role Reversal Traps Someone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.

@@ -5,7 +5,7 @@ chapter: 16
 title: "Jehovah's Witnesses"
 slug: "jehovahs-witnesses"
 source_html: "library/faith/jehovahs-witnesses.html"
-word_count: 19760
+word_count: 19896
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Jehovah's Witnesses is, who sits at the to
 
 ### Disclosure scorecard
 
-- Accounts publishedNo
+- Accounts published No
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "The existing members appoint the new members", and to who can remove its holder, "Themselves". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of accounts, leaders' pay, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "The existing members appoint the new members", and to who can remove its holder, "Themselves". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of accounts, leaders' pay, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At 10:40 she reads something on the noticeboard about the updated arrangement �
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. The internal record comes from the organization's own publications a
 
 Why this matters to you
 
-Try answering the unanswered question yourself: The organization's own files held one thousand and six alleged perpetrators, and none was reported. Who above the elder level answered for the policy that kept it that way? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: The organization's own files held one thousand and six alleged perpetrators, and none was reported. Who above the elder level answered for the policy that kept it that way? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -166,7 +166,7 @@ Sources for this section: 2 4 6 8 13
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -184,27 +184,27 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1870s–1916Charles Taze Russell's Bible Student movement; Zion's Watch Tower published 1879A publishing house is the organization's original form — literature is the institution.
+- 1870s–1916 Charles Taze Russell's Bible Student movement; Zion's Watch Tower published 1879 A publishing house is the organization's original form — literature is the institution.
 
-- 1917–1942Joseph Rutherford centralizes control; the name Jehovah's Witnesses adopted 1931Loose Bible study becomes a theocratic hierarchy answerable upward only.
+- 1917–1942 Joseph Rutherford centralizes control; the name Jehovah's Witnesses adopted 1931 Loose Bible study becomes a theocratic hierarchy answerable upward only.
 
-- 1930s–1940sPersecution: Nazi concentration camps; U.S. flag-salute and draft casesGenuine, severe persecution and landmark civil-liberties victories (West Virginia v. Barnette, 1943). COURT RECORD
+- 1930s–1940s Persecution: Nazi concentration camps; U.S. flag-salute and draft cases Genuine, severe persecution and landmark civil-liberties victories (West Virginia v. Barnette, 1943). COURT RECORD
 
-- 1945Blood transfusion prohibition adoptedA medical rule with life-and-death consequences becomes a condition of membership. OFFICIAL POLICY
+- 1945 Blood transfusion prohibition adopted A medical rule with life-and-death consequences becomes a condition of membership. OFFICIAL POLICY
 
-- 1952Formal disfellowshipping and shunning procedures establishedExit is converted into a punishable event enforced by every member. OFFICIAL POLICY
+- 1952 Formal disfellowshipping and shunning procedures established Exit is converted into a punishable event enforced by every member. OFFICIAL POLICY
 
-- 1966–1975Publications point to 1975 as a likely end date; members sold homes and forwent educationFailed prophecy followed by blame shifted to members' own expectations. INVESTIGATIVE REPORT
+- 1966–1975 Publications point to 1975 as a likely end date; members sold homes and forwent education Failed prophecy followed by blame shifted to members' own expectations. INVESTIGATIVE REPORT
 
-- 1971–presentGoverning Body established as the collective authorityA small body defines truth for millions with no election, appeal, or term.
+- 1971–present Governing Body established as the collective authority A small body defines truth for millions with no election, appeal, or term.
 
-- 1980s–2000sPurges of dissenters; two-witness rule (elders act on an accusation only if there is a confession or two witnesses) applied to abuse allegationsInternal evidentiary policy shields abusers structurally. GOVERNMENT REPORT
+- 1980s–2000s Purges of dissenters; two-witness rule (elders act on an accusation only if there is a confession or two witnesses) applied to abuse allegations Internal evidentiary policy shields abusers structurally. GOVERNMENT REPORT
 
-- 2015–2017Australian Royal Commission case study 29 finds 1,006 alleged abusers recorded internally, none reported to police by the organizationThe single most damning documented institutional record in this codex. GOVERNMENT REPORT
+- 2015–2017 Australian Royal Commission case study 29 finds 1,006 alleged abusers recorded internally, none reported to police by the organization The single most damning documented institutional record in this codex. GOVERNMENT REPORT
 
-- 2016–2018Brooklyn headquarters sold (properties totaling roughly $1B+; 25–30 Columbia Heights ~$340M); move to WarwickDecades of donated labor and funds realized as real-estate capital. FINANCIAL RECORD · Brooklyn sales to Kushner Cos. and partners, about $1 billion
+- 2016–2018 Brooklyn headquarters sold (properties totaling roughly $1B+; 25–30 Columbia Heights ~$340M); move to Warwick Decades of donated labor and funds realized as real-estate capital. FINANCIAL RECORD · Brooklyn sales to Kushner Cos. and partners, about $1 billion
 
-- 2023–2024Policy adjustments softening shunning practices (greeting disfellowshipped attendees)External and litigation pressure producing internal change. OFFICIAL POLICY · Governing Body Update, March 2024
+- 2023–2024 Policy adjustments softening shunning practices (greeting disfellowshipped attendees) External and litigation pressure producing internal change. OFFICIAL POLICY · Governing Body Update, March 2024
 
 ### Moments in the room
 
@@ -338,7 +338,7 @@ Australia | A Royal Commission had powers to compel documents 1 | The organizati
 
 England & Wales | The organization's British charity is regulated under charity law 14 | A nine-year Charity Commission inquiry (2014–2023) found the trustees "not as straightforward or transparent as they should have been" about who held safeguarding responsibility 14
 
-United States | Courts can impose civil liability for abuse 1516 | A 2012 jury awarded Candace Conti $28 million; on appeal the court held there was no duty to warn the congregation and cut the award to $2.8 million 1516
+United States | Courts can impose civil liability for abuse 15 16 | A 2012 jury awarded Candace Conti $28 million; on appeal the court held there was no duty to warn the congregation and cut the award to $2.8 million 15 16
 
 Norway | State registration and grants are conditioned on compliance with the law 3 | The state withdrew both in 2022; the Supreme Court held in 2026, by three votes to two, that the withdrawal was invalid 3
 
@@ -392,7 +392,7 @@ Source. Volunteers supply construction, service and administration.
 
 Path. Local congregation builds → Title held centrally → Sale or leverage at market value
 
-Disclosed. The sale prices of the Brooklyn properties were reported in the press 1011.
+Disclosed. The sale prices of the Brooklyn properties were reported in the press 10 11.
 
 Hidden. The destination of the proceeds.
 
@@ -418,7 +418,7 @@ Watch Tower Bible and Tract Society of Britain: income
 
 - Britain, year to August 2025: Income fell to £38.46m, and £78.17m was spent 13.
 
-- Brooklyn: Kushner Cos. and partners paid about $1 billion for the former headquarters properties 1011.
+- Brooklyn: Kushner Cos. and partners paid about $1 billion for the former headquarters properties 10 11.
 
 - Unpaid labor: Preaching, construction and branch service are done by volunteers (see Follow the money above).
 
@@ -536,11 +536,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 18Documented 3Taught 7Cultural 2
+Codified 18 Documented 3 Taught 7 Cultural 2
 
 ### All thirty at a glance
 
-1Love BombingTaught2Weaponized GenerosityTaught3Future FakingDocumented4HooveringCodified5DevaluationCodified6GaslightingCodified7Double BindCodified8Intermittent ReinforcementCodified9Moving the GoalpostsCodified10Strategic AmbiguityCodified11ProjectionTaught12DARVOTaught13Normalization / DesensitizationCodified14IsolationTaught15TriangulationCodified16Flying MonkeysCodified17Smear CampaignCodified18Silent Treatment / StonewallingCultural19Manufactured ConsentCodified20Trauma BondingCodified21Learned HelplessnessCodified22Benevolent ControlCodified23InfantilizationCodified24Identity ErosionTaught25Spiritual BypassingTaught26Financial ControlDocumented27Manufactured CrisisDocumented28DiscardCodified29ReplacementCultural30Plausible DeniabilityCodified
+1 Love Bombing Taught 2 Weaponized Generosity Taught 3 Future Faking Documented 4 Hoovering Codified 5 Devaluation Codified 6 Gaslighting Codified 7 Double Bind Codified 8 Intermittent Reinforcement Codified 9 Moving the Goalposts Codified 10 Strategic Ambiguity Codified 11 Projection Taught 12 DARVO Taught 13 Normalization / Desensitization Codified 14 Isolation Taught 15 Triangulation Codified 16 Flying Monkeys Codified 17 Smear Campaign Codified 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Codified 20 Trauma Bonding Codified 21 Learned Helplessness Codified 22 Benevolent Control Codified 23 Infantilization Codified 24 Identity Erosion Taught 25 Spiritual Bypassing Taught 26 Financial Control Documented 27 Manufactured Crisis Documented 28 Discard Codified 29 Replacement Cultural 30 Plausible Deniability Codified
 
 ### Stage 1 · Idealize
 
@@ -1554,7 +1554,7 @@ Sources for this section: 10 11
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1588,7 +1588,7 @@ Russian and other persecuted Witnesses | They have been banned as extremist and 
 
 Why this matters to you
 
-The first row is abused children: 1,006 alleged perpetrators in the organization's own Australian files, none reported by it to police, and a rule requiring a second witness to a crime that is usually committed with none. If you are a parent in a congregation today, ask your elders one question: if my child disclosed abuse, would you call the police before anything else?Ask them to show you where that is written.
+The first row is abused children: 1,006 alleged perpetrators in the organization's own Australian files, none reported by it to police, and a rule requiring a second witness to a crime that is usually committed with none. If you are a parent in a congregation today, ask your elders one question: if my child disclosed abuse, would you call the police before anything else? Ask them to show you where that is written.
 
 Section 18 of 27
 
@@ -1664,7 +1664,7 @@ Sources for this section: 1
 
 - record: Courthouse News, 14 April 2015 15; Reveal 16
 
-- outcome: The appeal court held the elders had no duty to warn members about a confessed molester and struck the punitive award; Watchtower's share fell to $2.8 million 1516.
+- outcome: The appeal court held the elders had no duty to warn members about a confessed molester and struck the punitive award; Watchtower's share fell to $2.8 million 15 16.
 
 - tactics: 30 · Plausible Deniability, 18 · Silent Treatment / Stonewalling
 
@@ -1732,7 +1732,7 @@ Before you read
 
 People from inside Jehovah's Witnesses who raised the hard question publicly, often at real cost. They answer the objection that criticism only ever comes from outsiders.
 
-- Candace Conti. Her $28 million verdict was described by her lawyer as the largest for a single victim in a religious child-abuse case in the country, before it was cut on appeal 2816.
+- Candace Conti. Her $28 million verdict was described by her lawyer as the largest for a single victim in a religious child-abuse case in the country, before it was cut on appeal 28 16.
 
 - The second-generation former members in Japan. Raised in the faith by Witness parents, they gave the accounts that formed the 2023 lawyers' report 17.
 
@@ -1876,7 +1876,7 @@ Sources for this section: 1 8
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1942,7 +1942,7 @@ Practical, non-theological guidance for someone who needs to step back or step a
 
 Practical guidance, not legal advice.
 
-- Know the two exits. Being removed (formerly disfellowshipped) or formally disassociating both lead to shunning by members, including family 18; some people "fade" quietly instead.
+- Know the two exits. Being removed (formerly disfellowshipped) or formally disassociating both lead to shunning by members, including family 1 8; some people "fade" quietly instead.
 
 - Since 2024 members may greet removed people at meetings 8; family contact outside that is still usually cut.
 
@@ -1950,7 +1950,7 @@ Practical guidance, not legal advice.
 
 - If you were abused, go to the police first; elders' records do not replace a police report 1. The organization's published policy says victims and parents may report to the authorities 27.
 
-- Find others who have left 181920.
+- Find others who have left 18 19 20.
 
 Why this matters to you
 

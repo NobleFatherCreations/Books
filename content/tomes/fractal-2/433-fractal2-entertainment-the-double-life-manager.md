@@ -5,7 +5,7 @@ chapter: 433
 title: "The Double Life Manager"
 slug: "fractal2-entertainment-the-double-life-manager"
 source_html: "library/fractal2/site/fractal2/entertainment/the-double-life-manager.html"
-word_count: 3147
+word_count: 3153
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Specialized Exploitation · 6 tactics
 
 in the music and entertainment industry
 
-- Dr. Jekyll/Mr. Hydestage 1
+- Dr. Jekyll/Mr. Hyde stage 1
 
-- Compartmentalizationstage 5
+- Compartmentalization stage 5
 
-- Plausible Deniabilitystage 5
+- Plausible Deniability stage 5
 
-- Performative Public Affectionstage 1
+- Performative Public Affection stage 1
 
-- GaslightingPattern Decoder
+- Gaslighting Pattern Decoder
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
 Quick read 6 min · full pattern 13 min
 

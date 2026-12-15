@@ -5,7 +5,7 @@ chapter: 2
 title: "The Ownership Class: Every Name, Every Sector"
 slug: "the-ownership-class"
 source_html: "library/fracture/the-ownership-class.html"
-word_count: 7066
+word_count: 7069
 key_concepts: ["In plain words","Cold Open","The Meta-landlords: The Big Three","The Founder-oligarchs","The Hedge Fund Principals","The Private Equity Class","The Dynastic Families — The Industrial Heritage","The Dynastic Families — The Media Concentration"]
 media_cue: null
 ---
@@ -472,8 +472,8 @@ All 195 sources for the series
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

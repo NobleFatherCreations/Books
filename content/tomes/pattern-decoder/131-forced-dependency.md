@@ -5,7 +5,7 @@ chapter: 131
 title: "Forced Dependency"
 slug: "forced-dependency"
 source_html: "instruments/playbook/site/forced-dependency.html"
-word_count: 1142
+word_count: 1150
 key_concepts: ["Safety first","What is Forced Dependency?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 20 of 50 on the Control over your life line.
 
-Code C 20Stage: ControlStandard tactic T241
+Code C 20 Stage: Control Standard tactic T241
 
 ## Safety first
 
@@ -148,14 +148,14 @@ Isolation reduces your ties to other people so that one person is left. Forced D
 
 Behavior Control hands you rules to follow. This leaves you without the means to act at all.
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
-Golden BarsSomeone offers real comfort, money or status that comes with unspoken conditions, so leaving or disagreeing means…
+Golden Bars Someone offers real comfort, money or status that comes with unspoken conditions, so leaving or disagreeing means…

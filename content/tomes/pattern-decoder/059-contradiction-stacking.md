@@ -5,7 +5,7 @@ chapter: 59
 title: "Contradiction Stacking"
 slug: "contradiction-stacking"
 source_html: "instruments/playbook/site/contradiction-stacking.html"
-word_count: 985
+word_count: 992
 key_concepts: ["What is Contradiction Stacking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 5 of 46 on the Twisting what is real line.
 
-Code T 05Stage: ConfuseStandard tactic T125
+Code T 05 Stage: Confuse Standard tactic T125
 
 ## What is Contradiction Stacking?
 
@@ -130,15 +130,15 @@ Contradiction stacking leaves your memory alone and buries the issue under two c
 
 Deflection moves to a different subject, but here the subject stays put and two answers pile onto it. Minimization shrinks the harm, but this tactic first denies it happened and then defends it.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Double BindsGiving someone demands that contradict each other, so that whatever they choose, they are told they chose wrong.
+Double Binds Giving someone demands that contradict each other, so that whatever they choose, they are told they chose wrong.
 
 ## Where this comes up in the books
 

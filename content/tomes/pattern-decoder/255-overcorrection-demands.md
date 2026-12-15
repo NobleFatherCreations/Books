@@ -5,7 +5,7 @@ chapter: 255
 title: "Overcorrection Demands"
 slug: "overcorrection-demands"
 source_html: "instruments/playbook/site/overcorrection-demands.html"
-word_count: 1134
+word_count: 1140
 key_concepts: ["Safety first","What is Overcorrection Demands?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 7 of 53 on the Guilt, pressure and fear line.
 
-Code G 07Stage: ControlStandard tactic T258
+Code G 07 Stage: Control Standard tactic T258
 
 ## Safety first
 
@@ -144,13 +144,13 @@ Shame-as-Governance Disguised as Advice answers a small lapse with a lesson abou
 
 Here the demand is often personal and unwritten. Dehumanization talks around you, but this one needs you present to perform the apology.
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-DehumanizationDehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…
+Dehumanization Dehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
 ## Where this comes up in the books
 

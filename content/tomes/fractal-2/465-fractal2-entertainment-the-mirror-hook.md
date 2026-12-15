@@ -5,7 +5,7 @@ chapter: 465
 title: "The Mirror Hook"
 slug: "fractal2-entertainment-the-mirror-hook"
 source_html: "library/fractal2/site/fractal2/entertainment/the-mirror-hook.html"
-word_count: 3171
+word_count: 3177
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Capture & Attachment · 6 tactics
 
 in the music and entertainment industry
 
-- Catfishingstage 1
+- Catfishing stage 1
 
-- Pacing and Leadingstage 1
+- Pacing and Leading stage 1
 
-- Premature Vulnerability / Trauma Dumpingstage 1
+- Premature Vulnerability / Trauma Dumping stage 1
 
-- Premature Trust Extractionstage 1
+- Premature Trust Extraction stage 1
 
-- Premature Exclusivitystage 2
+- Premature Exclusivity stage 2
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
 Quick read 5 min · full pattern 13 min
 

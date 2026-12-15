@@ -5,7 +5,7 @@ chapter: 31
 title: "The Trickster’s Glossary"
 slug: "the-tricksters-glossary"
 source_html: "library/children/the-tricksters-glossary.html"
-word_count: 987
+word_count: 990
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -138,8 +138,8 @@ For kids and the grown-ups reading with them; not a substitute for professional,
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

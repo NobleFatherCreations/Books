@@ -5,7 +5,7 @@ chapter: 360
 title: "Trauma Bonding"
 slug: "trauma-bonding"
 source_html: "instruments/playbook/site/trauma-bonding.html"
-word_count: 1380
+word_count: 1393
 key_concepts: ["Safety first","What is Trauma Bonding?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Feeling closest right after being hurt
 
 Station 15 of 31 on the Love that hooks you line.
 
-Code L 15Pattern
+Code L 15 Pattern
 
 ## Safety first
 
@@ -44,17 +44,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Trauma Bonding is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Idealize-Devalue-Discard CycleA three-stage arc. Someone is first placed on a pedestal, then steadily criticized and put down, and finally dropped.
+Idealize-Devalue-Discard Cycle A three-stage arc. Someone is first placed on a pedestal, then steadily criticized and put down, and finally dropped.
 
-Approval Addiction CultivationComing to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
+Approval Addiction Cultivation Coming to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
 
-Emotional FloodingPouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
+Emotional Flooding Pouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
 
 ## Signs it might be this
 
@@ -162,17 +162,17 @@ Kindness placed right after harm, to reset what you will tolerate, is the move c
 
 Intermittent Reinforcement concerns the unpredictable timing of rewards, whether or not pain precedes them. Conditional Love sets out terms; here the terms are never stated, and the bond is felt as love.
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Idealize-Devalue-Discard CycleA three-stage arc. Someone is first placed on a pedestal, then steadily criticized and put down, and finally dropped.
+Idealize-Devalue-Discard Cycle A three-stage arc. Someone is first placed on a pedestal, then steadily criticized and put down, and finally dropped.
 
-Approval Addiction CultivationComing to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
+Approval Addiction Cultivation Coming to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
 
-Emotional FloodingPouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
+Emotional Flooding Pouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
 
 ## Where this comes up in the books
 

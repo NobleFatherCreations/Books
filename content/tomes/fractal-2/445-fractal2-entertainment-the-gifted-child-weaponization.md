@@ -5,7 +5,7 @@ chapter: 445
 title: "The Gifted Child Weaponization"
 slug: "fractal2-entertainment-the-gifted-child-weaponization"
 source_html: "library/fractal2/site/fractal2/entertainment/the-gifted-child-weaponization.html"
-word_count: 3053
+word_count: 3059
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Specialized Exploitation · 6 tactics
 
 in the music and entertainment industry
 
-- Identification as Identity Assignmentstage 6
+- Identification as Identity Assignment stage 6
 
-- Expectation Inflationstage 3
+- Expectation Inflation stage 3
 
-- Struggle Prohibitionstage 3
+- Struggle Prohibition stage 3
 
-- Perfectionism Installationstage 3
+- Perfectionism Installation stage 3
 
-- Risk AversionPattern Decoder
+- Risk Aversion Pattern Decoder
 
-- Joy Extinctionstage 6
+- Joy Extinction stage 6
 
 Quick read 5 min · full pattern 12 min
 

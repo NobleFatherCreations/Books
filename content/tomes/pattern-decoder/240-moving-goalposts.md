@@ -5,7 +5,7 @@ chapter: 240
 title: "Moving Goalposts"
 slug: "moving-goalposts"
 source_html: "instruments/playbook/site/moving-goalposts.html"
-word_count: 1069
+word_count: 1077
 key_concepts: ["What is Moving Goalposts?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 3 of 46 on the Twisting what is real line.
 
-Code T 03Stage: DevalueStandard tactic T082
+Code T 03 Stage: Devalue Standard tactic T082
 
 ## What is Moving Goalposts?
 
@@ -142,17 +142,17 @@ Deflection changes the subject so that no standard is discussed. Gaslighting den
 
 The difference is a standard that existed, was met, and then was replaced.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Impossible MetricsGiving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
+Impossible Metrics Giving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
 
-Performance Framework ManipulationDesigning ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
+Performance Framework Manipulation Designing ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
 ## Where this comes up in the books
 

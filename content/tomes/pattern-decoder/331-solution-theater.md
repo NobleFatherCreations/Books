@@ -5,7 +5,7 @@ chapter: 331
 title: "Solution Theater"
 slug: "solution-theater"
 source_html: "instruments/playbook/site/solution-theater.html"
-word_count: 1102
+word_count: 1112
 key_concepts: ["What is Solution Theater?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 35 of 61 on the Work, school and systems line.
 
-Code S 35Stage: ConfuseStandard tactic T182
+Code S 35 Stage: Confuse Standard tactic T182
 
 ## What is Solution Theater?
 
@@ -142,18 +142,18 @@ Individualization of Systemic Issues often travels with Solution Theater: once c
 
 Diffusion of Responsibility, Agent Erasure, Abstraction Escalation and Willful Blindness as Complicity concern who answers and what is seen. Solution Theater is about doing something visible that leaves the cause in place.
 
-Abstraction EscalationA question about one specific harm is answered with broad statements about values, mission or culture, so the event…
+Abstraction Escalation A question about one specific harm is answered with broad statements about values, mission or culture, so the event…
 
-Agent ErasureAccounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
+Agent Erasure Accounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
 
-Captive ExpertiseAn outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
+Captive Expertise An outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
-Done-Deal FramingA decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
+Done-Deal Framing A decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
 
-Individualization of Systemic IssuesCalling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
+Individualization of Systemic Issues Calling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
 
-Language LaunderingCuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
+Language Laundering Cuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
 
-Policy as ProofThe existence of a written policy is offered as proof that a problem is handled, in place of evidence that the policy…
+Policy as Proof The existence of a written policy is offered as proof that a problem is handled, in place of evidence that the policy…

@@ -5,7 +5,7 @@ chapter: 357
 title: "Tokenism"
 slug: "tokenism"
 source_html: "instruments/playbook/site/tokenism.html"
-word_count: 1022
+word_count: 1030
 key_concepts: ["What is Tokenism?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Included for show, not for a voice
 
 Station 22 of 61 on the Work, school and systems line.
 
-Code S 22Stage: IdealizeStandard tactic T019
+Code S 22 Stage: Idealize Standard tactic T019
 
 ## What is Tokenism?
 
@@ -138,14 +138,14 @@ Tone policing reframes your distress as excessive, whereas Tokenism points to yo
 
 A token sits in the room and sees the decision made, but does not make it.
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
 
-Performative Allyship / False SolidarityPublic support for a cause or group that private actions and choices do not match, so it earns trust it has not backed…
+Performative Allyship / False Solidarity Public support for a cause or group that private actions and choices do not match, so it earns trust it has not backed…
 
-Weaponized Inclusion / Strategic ContainmentPlacing someone in a group or process where they stay visible but have little real influence, so being included…
+Weaponized Inclusion / Strategic Containment Placing someone in a group or process where they stay visible but have little real influence, so being included…
 
-Pseudo-ConsultationAsking for opinions, feedback or comment after the decision is already made, when the input can no longer change…
+Pseudo-Consultation Asking for opinions, feedback or comment after the decision is already made, when the input can no longer change…
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…

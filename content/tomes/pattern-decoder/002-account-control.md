@@ -5,7 +5,7 @@ chapter: 2
 title: "Account Control"
 slug: "account-control"
 source_html: "instruments/playbook/site/account-control.html"
-word_count: 1201
+word_count: 1207
 key_concepts: ["Safety first","What is Account Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 5 of 25 on the Online and technology line.
 
-Code O 05Stage: ControlStandard tactic T224
+Code O 05 Stage: Control Standard tactic T224
 
 ## Safety first
 
@@ -150,13 +150,13 @@ Account takeover goes in through your own logins, recovery details and the messa
 
 Here the thing removed is your access and your own voice.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Device Access DemandsInsisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
+Device Access Demands Insisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
 ## Where this comes up in the books
 

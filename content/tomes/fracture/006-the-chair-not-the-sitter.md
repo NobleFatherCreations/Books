@@ -5,7 +5,7 @@ chapter: 6
 title: "The Chair, Not the Sitter"
 slug: "the-chair-not-the-sitter"
 source_html: "library/fracture/the-chair-not-the-sitter.html"
-word_count: 7554
+word_count: 7557
 key_concepts: ["In plain words","Cold Open","Defining the Distinction","Case Study One — Harvey Weinstein and the Hollywood Chair","Case Study Two — Wells Fargo and the Industry Chair","Case Study Three — The Sacklers and the Pharmaceutical Chair","Case Study Four — Jeffrey Epstein and the Elite Impunity Chair","Case Study Five — The 2008 Financial Crisis and the Ultimate Chair"]
 media_cue: null
 ---
@@ -518,8 +518,8 @@ All 195 sources for the series
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

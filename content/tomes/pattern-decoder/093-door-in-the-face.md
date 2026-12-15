@@ -5,7 +5,7 @@ chapter: 93
 title: "Door-in-the-Face"
 slug: "door-in-the-face"
 source_html: "instruments/playbook/site/door-in-the-face.html"
-word_count: 1003
+word_count: 1010
 key_concepts: ["What is Door-in-the-Face?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A huge ask first, then a smaller one
 
 Station 27 of 53 on the Guilt, pressure and fear line.
 
-Code G 27Stage: HookStandard tactic T051
+Code G 27 Stage: Hook Standard tactic T051
 
 ## What is Door-in-the-Face?
 
@@ -140,12 +140,12 @@ Urgency Manufacturing uses a clock. This tactic uses your sense that a concessio
 
 Sunk Cost Exploitation leans on what you have already put in, and here you have put in nothing until the second yes.
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
 
-Commitment Traps / Foot-in-the-DoorWinning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
+Commitment Traps / Foot-in-the-Door Winning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
 
-AnchoringPutting forward a first number, price or claim that then shapes how every later figure and offer is judged.
+Anchoring Putting forward a first number, price or claim that then shapes how every later figure and offer is judged.

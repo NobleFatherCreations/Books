@@ -5,7 +5,7 @@ chapter: 310
 title: "Ritualized Exhaustion"
 slug: "ritualized-exhaustion"
 source_html: "instruments/playbook/site/ritualized-exhaustion.html"
-word_count: 1129
+word_count: 1137
 key_concepts: ["Safety first","What is Ritualized Exhaustion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 11 of 50 on the Control over your life line.
 
-Code C 11Stage: ControlStandard tactic T210
+Code C 11 Stage: Control Standard tactic T210
 
 ## Safety first
 
@@ -148,17 +148,17 @@ Resource Sabotage takes away the tools and support you need so that you fail. Ri
 
 “Managed Out” Through Exhaustion is a loss of purpose and belonging at work over months, so the person ends up sidelined rather than overloaded. Emotion Control limits what you may show, and this one drains how much you have left.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-“Managed Out” Through ExhaustionSlowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…
+“Managed Out” Through Exhaustion Slowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…
 
-Emotion ControlRewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
+Emotion Control Rewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
 
-Health SabotageInterfering with someone’s medicine, sleep, food, exercise or medical care in ways that make them weaker and more…
+Health Sabotage Interfering with someone’s medicine, sleep, food, exercise or medical care in ways that make them weaker and more…
 
-Cognitive OverloadBurying someone in more information, steps or demands than they can take in, so they cannot judge a decision clearly.
+Cognitive Overload Burying someone in more information, steps or demands than they can take in, so they cannot judge a decision clearly.
 
-Time TheftSomeone repeatedly spends another person’s time carelessly, through lateness, waiting and canceled plans, as if those…
+Time Theft Someone repeatedly spends another person’s time carelessly, through lateness, waiting and canceled plans, as if those…
 
 ## Where this comes up in the books
 

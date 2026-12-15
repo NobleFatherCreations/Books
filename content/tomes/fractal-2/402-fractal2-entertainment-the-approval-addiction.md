@@ -5,7 +5,7 @@ chapter: 402
 title: "The Approval Addiction"
 slug: "fractal2-entertainment-the-approval-addiction"
 source_html: "library/fractal2/site/fractal2/entertainment/the-approval-addiction.html"
-word_count: 3029
+word_count: 3035
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Conditioning & Behavioral Shaping · 6 tactics
 
 in the music and entertainment industry
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Intermittent Reinforcementstage 3
+- Intermittent Reinforcement stage 3
 
-- Pedestal Ploystage 1
+- Pedestal Ploy stage 1
 
-- Neggingstage 3
+- Negging stage 3
 
-- Shame Installationstage 3
+- Shame Installation stage 3
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
 Quick read 5 min · full pattern 13 min
 

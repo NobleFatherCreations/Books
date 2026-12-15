@@ -5,7 +5,7 @@ chapter: 45
 title: "Social Currency Manipulation"
 slug: "fractal2-entertainment-social-currency-manipulation"
 source_html: "library/fractal2/site/fractal2/entertainment/social-currency-manipulation.html"
-word_count: 2778
+word_count: 2784
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Vulnerability Identificationstage 1
+- Vulnerability Identification stage 1
 
-- Social Elevationstage 1
+- Social Elevation stage 1
 
-- Reciprocity Activationstage 2
+- Reciprocity Activation stage 2
 
-- Escalation Testingstage 2
+- Escalation Testing stage 2
 
-- Social Debt Invocationstage 2
+- Social Debt Invocation stage 2
 
-- Revocation Threatstage 6
+- Revocation Threat stage 6
 
 Quick read 4 min · full pattern 11 min
 

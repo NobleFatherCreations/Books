@@ -5,7 +5,7 @@ chapter: 488
 title: "The Reputation Hostage"
 slug: "fractal2-entertainment-the-reputation-hostage"
 source_html: "library/fractal2/site/fractal2/entertainment/the-reputation-hostage.html"
-word_count: 3037
+word_count: 3043
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Public Associationstage 2
+- Public Association stage 2
 
-- Reputation Braidingstage 2
+- Reputation Braiding stage 2
 
-- Mutual Exposure Framingstage 2
+- Mutual Exposure Framing stage 2
 
-- Silence Incentivizationstage 7
+- Silence Incentivization stage 7
 
-- Complicity Implicationstage 2
+- Complicity Implication stage 2
 
-- Successor Enablementstage 4
+- Successor Enablement stage 4
 
 Quick read 5 min · full pattern 13 min
 

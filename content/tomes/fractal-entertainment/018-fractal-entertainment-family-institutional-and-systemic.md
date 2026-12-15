@@ -5,7 +5,7 @@ chapter: 18
 title: "Institutional & Systemic"
 slug: "fractal-entertainment-family-institutional-and-systemic"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/family-institutional-and-systemic.html"
-word_count: 821
+word_count: 847
 key_concepts: []
 media_cue: null
 ---
@@ -22,28 +22,28 @@ Because it is structural, it is often invisible to everyone inside it. An assist
 
 The defense lives in questions that do not accuse anyone. Who benefits from this structure? Where is the policy, the formula, the underlying data behind this decision? What does the mission say, and what is actually funded, rewarded and counted? Ask in writing, ask a second time, ask someone independent to read the answer. A fair system can show its workings. A closed one tends to answer with the word standard.
 
-- The Data Weaponization SystemThe Data Weaponization System is the sequence in which a number is stripped of its surrounding facts, turned into a color or an arrow, set against a chosen set of peers, and then used to…6 tactics
+- The Data Weaponization System The Data Weaponization System is the sequence in which a number is stripped of its surrounding facts, turned into a color or an arrow, set against a chosen set of peers, and then used to… 6 tactics
 
-- The Hierarchy Enforcement EngineThe Hierarchy Enforcement Engine is the sequence in which formal reporting lines and access rules are used to keep information moving upward slowly, keep decision-makers out of reach, and…6 tactics · safety note
+- The Hierarchy Enforcement Engine The Hierarchy Enforcement Engine is the sequence in which formal reporting lines and access rules are used to keep information moving upward slowly, keep decision-makers out of reach, and… 6 tactics · safety note
 
-- The Resource Extraction PipelineThe Resource Extraction Pipeline is the sequence in which an organization is structured so that its mission cannot be funded as designed, the shortfall is quietly filled by the personal…6 tactics
+- The Resource Extraction Pipeline The Resource Extraction Pipeline is the sequence in which an organization is structured so that its mission cannot be funded as designed, the shortfall is quietly filled by the personal… 6 tactics
 
-- Coercive ControlCoercive Control is the sequence in which one person, who holds both an intimate and a professional position over another, regulates daily life, information, money, relationships, location…9 tactics · safety note
+- Coercive Control Coercive Control is the sequence in which one person, who holds both an intimate and a professional position over another, regulates daily life, information, money, relationships, location… 9 tactics · safety note
 
-- Bureaucratic ViolenceBureaucratic Violence is the sequence in which institutional process is turned into a weapon, with draining requirements that multiply without resolution, paperwork demands that consume all…8 tactics
+- Bureaucratic Violence Bureaucratic Violence is the sequence in which institutional process is turned into a weapon, with draining requirements that multiply without resolution, paperwork demands that consume all… 8 tactics
 
-- Professional DestructionThe Professional Destruction sequence is the pattern in which a person's standing in their field is dismantled step by step through institutional channels, using Credit Theft, Scapegoating…8 tactics
+- Professional Destruction The Professional Destruction sequence is the pattern in which a person's standing in their field is dismantled step by step through institutional channels, using Credit Theft, Scapegoating… 8 tactics
 
-- Knowledge WeaponizationThe Knowledge Weaponization sequence is the pattern in which expertise and credentials are deployed to dominate rather than illuminate, using Information Control, False Authority…7 tactics
+- Knowledge Weaponization The Knowledge Weaponization sequence is the pattern in which expertise and credentials are deployed to dominate rather than illuminate, using Information Control, False Authority… 7 tactics
 
-- The Total InstitutionThe Total Institution is the sequence where one system manages almost every part of a person's daily life, using Behavior Control, Information Control, Thought Control, Emotion Control…11 tactics · safety note
+- The Total Institution The Total Institution is the sequence where one system manages almost every part of a person's daily life, using Behavior Control, Information Control, Thought Control, Emotion Control… 11 tactics · safety note
 
-- Systemic EntrapmentThe Systemic Entrapment sequence is the pattern in which every route out of an arrangement is made costly, unclear or frightening, using Financial Dependence by Design, Isolation…8 tactics
+- Systemic Entrapment The Systemic Entrapment sequence is the pattern in which every route out of an arrangement is made costly, unclear or frightening, using Financial Dependence by Design, Isolation… 8 tactics
 
-- The Paper Trail AmbushThe Paper Trail Ambush is the sequence where a record is assembled in advance to support a conclusion already reached, using Paper-Trail Traps, False Reports, Complaint Weaponization…7 tactics
+- The Paper Trail Ambush The Paper Trail Ambush is the sequence where a record is assembled in advance to support a conclusion already reached, using Paper-Trail Traps, False Reports, Complaint Weaponization… 7 tactics
 
-- The Erased ContributorThe Erased Contributor is the sequence where a person is cut off when they speak, their point is repeated and credited to someone else, their work passes through hands until their name is…6 tactics
+- The Erased Contributor The Erased Contributor is the sequence where a person is cut off when they speak, their point is repeated and credited to someone else, their work passes through hands until their name is… 6 tactics
 
-- The Body Under RuleThe Body Under Rule is the sequence where every hour is scheduled, rest is cut short, movement needs permission, the body is handled under rules, a few meaningless choices stand in for…6 tactics · safety note
+- The Body Under Rule The Body Under Rule is the sequence where every hour is scheduled, rest is cut short, movement needs permission, the body is handled under rules, a few meaningless choices stand in for… 6 tactics · safety note
 
-- The Captured RefereeThe Captured Referee is the sequence where influence is gained over the body meant to oversee a practice, aligned parties are used to enforce its terms, the opposition is quietly guided, an…5 tactics
+- The Captured Referee The Captured Referee is the sequence where influence is gained over the body meant to oversee a practice, aligned parties are used to enforce its terms, the opposition is quietly guided, an… 5 tactics

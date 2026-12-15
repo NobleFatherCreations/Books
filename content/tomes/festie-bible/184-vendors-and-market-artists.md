@@ -5,7 +5,7 @@ chapter: 184
 title: "M.A.R.K.E.T.: Vendors & Market Artists Edition"
 slug: "vendors-and-market-artists"
 source_html: "library/festival/vendors-and-market-artists.html"
-word_count: 554
+word_count: 557
 key_concepts: ["The M.A.R.K.E.T. check","How the guide is built","Sentences to carry","The 18 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -100,8 +100,8 @@ Your booth is your business. Your inventory is your livelihood. Protect both.
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

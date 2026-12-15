@@ -5,7 +5,7 @@ chapter: 7
 title: "The Manipulation Cycle: Capture → Conditioning → Control → Punishment → Maintenance"
 slug: "the-manipulation-cycle"
 source_html: "library/feminine/the-manipulation-cycle.html"
-word_count: 1082
+word_count: 1085
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","S — Spot — Name the tactic","O — Orient — Return to facts & pattern","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -340,8 +340,8 @@ You are here to be loved like a human.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

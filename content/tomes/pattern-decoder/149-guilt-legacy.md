@@ -5,7 +5,7 @@ chapter: 149
 title: "Guilt Legacy"
 slug: "guilt-legacy"
 source_html: "instruments/playbook/site/guilt-legacy.html"
-word_count: 1022
+word_count: 1029
 key_concepts: ["What is Guilt Legacy?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 13 of 53 on the Guilt, pressure and fear line.
 
-Code G 13Stage: ReplaceStandard tactic T330
+Code G 13 Stage: Replace Standard tactic T330
 
 ## What is Guilt Legacy?
 
@@ -140,12 +140,12 @@ Guilt-Tripping pressures a refusal in the moment, while this arrives with a long
 
 Here the sacrifices belong to the family line, often people absent from the room.
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Martyrdom DisplayPointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
+Martyrdom Display Pointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
 
-“Sacred Duty” Manipulation / Mission FramingPresenting an ordinary request as a spiritual, moral or ancestral duty, so that saying no is treated as a sin or a…
+“Sacred Duty” Manipulation / Mission Framing Presenting an ordinary request as a spiritual, moral or ancestral duty, so that saying no is treated as a sin or a…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…

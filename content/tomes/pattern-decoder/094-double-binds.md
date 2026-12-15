@@ -5,7 +5,7 @@ chapter: 94
 title: "Double Binds"
 slug: "double-binds"
 source_html: "instruments/playbook/site/double-binds.html"
-word_count: 1031
+word_count: 1039
 key_concepts: ["What is Double Binds?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Wrong whatever you do
 
 Station 4 of 46 on the Twisting what is real line.
 
-Code T 04Stage: DevalueStandard tactic T087
+Code T 04 Stage: Devalue Standard tactic T087
 
 ## What is Double Binds?
 
@@ -140,17 +140,17 @@ DARVO flips who is accused. A double bind is not about one dispute; it is a rule
 
 The mark is that you cannot comply with one without breaking the other, and no exit is offered.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-WhataboutismThe reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
+Whataboutism The reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
-Moving GoalpostsChanging what counts as success after you have met the standard that was set, so that you can never quite finish.
+Moving Goalposts Changing what counts as success after you have met the standard that was set, so that you can never quite finish.
 
-Contradiction StackingSaying something never happened and then, in the same talk, defending it as justified, so no single answer settles the…
+Contradiction Stacking Saying something never happened and then, in the same talk, defending it as justified, so no single answer settles the…
 
-Strategic Apathy / Weaponized IndifferenceSaying ‘I don’t care’ or ‘whatever you want’ at decision points, then picking apart whatever the other person chooses.
+Strategic Apathy / Weaponized Indifference Saying ‘I don’t care’ or ‘whatever you want’ at decision points, then picking apart whatever the other person chooses.
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 514
 title: "Velvet Glove Control"
 slug: "fractal2-entertainment-velvet-glove-control"
 source_html: "library/fractal2/site/fractal2/entertainment/velvet-glove-control.html"
-word_count: 3759
+word_count: 3765
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Counterfeit Calmstage 4
+- Counterfeit Calm stage 4
 
-- Plausible Deniabilitystage 5
+- Plausible Deniability stage 5
 
-- Performative Public Affectionstage 1
+- Performative Public Affection stage 1
 
-- Concern Maskingstage 6
+- Concern Masking stage 6
 
-- Clinical Tone Policingstage 3
+- Clinical Tone Policing stage 3
 
-- Shame-as-Governance Disguised as Advicestage 6
+- Shame-as-Governance Disguised as Advice stage 6
 
 Quick read 6 min · full pattern 16 min
 

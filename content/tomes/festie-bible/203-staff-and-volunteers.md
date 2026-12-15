@@ -5,7 +5,7 @@ chapter: 203
 title: "H.O.L.D.: Staff & Volunteers Edition"
 slug: "staff-and-volunteers"
 source_html: "library/festival/staff-and-volunteers.html"
-word_count: 560
+word_count: 563
 key_concepts: ["The H.O.L.D. check","How the guide is built","Sentences to carry","The 17 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ You hold the event together. This guide holds you together while you do it.
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

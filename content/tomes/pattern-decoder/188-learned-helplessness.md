@@ -5,7 +5,7 @@ chapter: 188
 title: "Learned Helplessness"
 slug: "learned-helplessness"
 source_html: "instruments/playbook/site/learned-helplessness.html"
-word_count: 1283
+word_count: 1296
 key_concepts: ["Safety first","What is Learned Helplessness?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 22 of 28 on the Put-downs that wear you down line.
 
-Code W 22Pattern
+Code W 22 Pattern
 
 ## Safety first
 
@@ -40,17 +40,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Learned Helplessness is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-Identity ErosionInside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
+Identity Erosion Inside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Forced DependencyOne person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
+Forced Dependency One person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-Phobia Indoctrination / CatastrophizingIntense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
+Phobia Indoctrination / Catastrophizing Intense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
 
 ## Signs it might be this
 
@@ -162,17 +162,17 @@ Learned Helplessness takes away your confidence in doing things. Self-Gaslightin
 
 Learned Helplessness is doubt about your competence and capacity.
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-Identity ErosionInside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
+Identity Erosion Inside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Forced DependencyOne person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
+Forced Dependency One person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-Phobia Indoctrination / CatastrophizingIntense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
+Phobia Indoctrination / Catastrophizing Intense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
 
 ## Where this comes up in the books
 

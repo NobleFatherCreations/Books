@@ -5,7 +5,7 @@ chapter: 146
 title: "L.E.N.S.: Photographers, Filmers & Media Edition"
 slug: "photographers-and-media"
 source_html: "library/festival/photographers-and-media.html"
-word_count: 519
+word_count: 522
 key_concepts: ["The L.E.N.S. check","How the guide is built","Sentences to carry","The 8 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -78,8 +78,8 @@ You hold two things at once: a camera that gives you access, and a file that bel
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

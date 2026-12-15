@@ -5,7 +5,7 @@ chapter: 108
 title: "Enmeshment"
 slug: "enmeshment"
 source_html: "instruments/playbook/site/enmeshment.html"
-word_count: 823
+word_count: 828
 key_concepts: ["What is Enmeshment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 28 of 50 on the Control over your life line.
 
-Code C 28Stage: ControlStandard tactic T299
+Code C 28 Stage: Control Standard tactic T299
 
 ## What is Enmeshment?
 
@@ -138,8 +138,8 @@ Children as Leverage uses children to pressure someone; Enmeshment blurs the lin
 
 Extinction Bursts are escalations when old patterns stop working, and can appear when an enmeshed person tries to separate. Ordinary closeness differs because each person can disagree and still be loved.
 
-Children as LeverageUsing children’s wellbeing as a tool of control over adults.
+Children as Leverage Using children’s wellbeing as a tool of control over adults.
 
-Extinction BurstsA sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
+Extinction Bursts A sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
 
-Punishment by ProxyTrouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…
+Punishment by Proxy Trouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…

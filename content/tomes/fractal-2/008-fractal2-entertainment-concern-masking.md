@@ -5,7 +5,7 @@ chapter: 8
 title: "Concern Masking"
 slug: "fractal2-entertainment-concern-masking"
 source_html: "library/fractal2/site/fractal2/entertainment/concern-masking.html"
-word_count: 3709
+word_count: 3714
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Accountability Evasion · 5 tactics
 
 in the music and entertainment industry
 
-- Concern Trollingstage 6
+- Concern Trolling stage 6
 
-- Plausible Deniabilitystage 5
+- Plausible Deniability stage 5
 
-- Tone Policingstage 3
+- Tone Policing stage 3
 
-- Shame-as-Governance Disguised as Advicestage 6
+- Shame-as-Governance Disguised as Advice stage 6
 
-- Performative Public Affectionstage 1
+- Performative Public Affection stage 1
 
 Quick read 6 min · full pattern 16 min
 

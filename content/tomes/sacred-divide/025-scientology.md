@@ -5,7 +5,7 @@ chapter: 25
 title: "Scientology"
 slug: "scientology"
 source_html: "library/faith/scientology.html"
-word_count: 19742
+word_count: 19883
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Scientology is, who sits at the top, how t
 
 ### Disclosure scorecard
 
-- Accounts publishedNo
+- Accounts published No
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "He assumed control after L. Ron Hubbard's death", and to who can remove its holder, "No public record identifies any person or body with the power to remove him. In a corporate structure this thoroughly lawyered, that absence is itself the finding". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "He assumed control after L. Ron Hubbard's death", and to who can remove its holder, "No public record identifies any person or body with the power to remove him. In a corporate structure this thoroughly lawyered, that absence is itself the finding". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At 11:50 in the berthing (the staff dormitory) he does the arithmetic he does no
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. Every central claim here is attributed, in its receipt, to a court r
 
 Why this matters to you
 
-Try answering the unanswered question yourself: The church charges fixed prices for spiritual advancement and has had one chairman since 1987. Name the body and the procedure that could remove him. If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: The church charges fixed prices for spiritual advancement and has had one chairman since 1987. Name the body and the procedure that could remove him. If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -164,7 +164,7 @@ Section 3 records that a course may have helped a member concentrate, handle a c
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -182,25 +182,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1950Dianetics: The Modern Science of Mental Health publishedA self-help system sold before any church existed; critics argue the business model preceded the religion.
+- 1950 Dianetics: The Modern Science of Mental Health published A self-help system sold before any church existed; critics argue the business model preceded the religion.
 
-- 1952–1954Hubbard reframes the practice as Scientology; first Church founded 1954The church was founded in 1954; its religious status carries the tax and legal protections that apply to churches 9.
+- 1952–1954 Hubbard reframes the practice as Scientology; first Church founded 1954 The church was founded in 1954; its religious status carries the tax and legal protections that apply to churches 9.
 
-- 1960sSea Org founded; policies on 'suppressive persons' and 'fair game' writtenThe founder established an internal security apparatus in writing; in October 1968 he issued a letter ending the practice of declaring people 'fair game', and the church and critics differ on whether the policies behind it ended 19. OFFICIAL POLICY · Hubbard policy letters
+- 1960s Sea Org founded; policies on 'suppressive persons' and 'fair game' written The founder established an internal security apparatus in writing; in October 1968 he issued a letter ending the practice of declaring people 'fair game', and the church and critics differ on whether the policies behind it ended 19. OFFICIAL POLICY · Hubbard policy letters
 
-- 1967IRS revokes tax exemptionMore than two decades of litigation follow.
+- 1967 IRS revokes tax exemption More than two decades of litigation follow.
 
-- 1973–1979Operation Snow White: infiltration of federal agencies; 11 senior Scientologists convicted including Hubbard's wifeEleven senior members were convicted in 1979, and Hubbard was named an unindicted co-conspirator 26. COURT RECORD
+- 1973–1979 Operation Snow White: infiltration of federal agencies; 11 senior Scientologists convicted including Hubbard's wife Eleven senior members were convicted in 1979, and Hubbard was named an unindicted co-conspirator 26. COURT RECORD
 
-- 1986Hubbard dies; David Miscavige consolidates control of the Religious Technology CenterAuthority passes to trademark control — the 'tech' is intellectual property.
+- 1986 Hubbard dies; David Miscavige consolidates control of the Religious Technology Center Authority passes to trademark control — the 'tech' is intellectual property.
 
-- 1993IRS grants full tax exemption after a campaign including thousands of suits against the agency and its personnelThe exemption was granted in a 1993 closing agreement, after the church and its members had brought about 2,200 suits against the agency and its officials 2. INVESTIGATIVE REPORT
+- 1993 IRS grants full tax exemption after a campaign including thousands of suits against the agency and its personnel The exemption was granted in a 1993 closing agreement, after the church and its members had brought about 2,200 suits against the agency and its officials 2. INVESTIGATIVE REPORT
 
-- 1995–2000sLisa McPherson case (a church member who died in Clearwater, Florida, in 1995) and litigation; internet critics targetedFormer members and critics describe a 'fair game' pattern; the church says Hubbard cancelled the label in 1968 19. A Texas appeals court held in 2015 that officials had no free-speech right to stalk Monique Rathbun, who had never been a member 20. FORMER MEMBER TESTIMONY / COURT RECORD
+- 1995–2000s Lisa McPherson case (a church member who died in Clearwater, Florida, in 1995) and litigation; internet critics targeted Former members and critics describe a 'fair game' pattern; the church says Hubbard cancelled the label in 1968 19. A Texas appeals court held in 2015 that officials had no free-speech right to stalk Monique Rathbun, who had never been a member 20. FORMER MEMBER TESTIMONY / COURT RECORD
 
-- 2007–2015Mass defections of senior executives; investigative journalism and documentaries; Debbie Cook emailFormer executives publicly documented the internal disciplinary apparatus (the Hole, an office building at the church's international base where former executives say they were confined; forced abortions alleged; disconnection). INVESTIGATIVE REPORT / FORMER MEMBER TESTIMONY
+- 2007–2015 Mass defections of senior executives; investigative journalism and documentaries; Debbie Cook email Former executives publicly documented the internal disciplinary apparatus (the Hole, an office building at the church's international base where former executives say they were confined; forced abortions alleged; disconnection). INVESTIGATIVE REPORT / FORMER MEMBER TESTIMONY
 
-- 2010s–presentMembership decline widely reported while real-estate acquisition continues; 'Ideal Org' campaigns (drives to renovate and expand local churches)The membership base is shrinking while the property portfolio expands. INVESTIGATIVE REPORT
+- 2010s–present Membership decline widely reported while real-estate acquisition continues; 'Ideal Org' campaigns (drives to renovate and expand local churches) The membership base is shrinking while the property portfolio expands. INVESTIGATIVE REPORT
 
 ### Moments in the room
 
@@ -246,7 +246,7 @@ Independent field / "Free Zone" | Worldwide, but small | Its practitioners work 
 
 Associated programmes | Worldwide | These are drug-rehabilitation, education and anti-crime programmes linked to the church.
 
-Census counts are small: 1,854 in England and Wales (2021), about 1,700 in Australia (2016) and 1,655 in 2021 24 and 315 in New Zealand (2023) 78.
+Census counts are small: 1,854 in England and Wales (2021), about 1,700 in Australia (2016) and 1,655 in 2021 24 and 315 in New Zealand (2023) 7 8.
 
 Why this matters to you
 
@@ -324,13 +324,13 @@ Country | What the law does | What happened
 
 United States — tax | The IRS revoked exemption in 1967 and granted it in 1993 9 | The church paid $12.5 million under the closing agreement, after it and its members had brought about 2,200 suits against the agency 2
 
-United States — arbitration | Membership contracts include religious arbitration 34 | A federal appeals court enforced it against former members (2021) 4; California's courts refused to for claims arising after members left (2022) 3
+United States — arbitration | Membership contracts include religious arbitration 3 4 | A federal appeals court enforced it against former members (2021) 4; California's courts refused to for claims arising after members left (2022) 3
 
-United States — criminal | Ordinary criminal law applies. | Eleven church officials were convicted over Operation Snow White (1979) 126. Actor Danny Masterson was sentenced in 2023 for raping two women, both former members, and his appeal was set for oral argument in June 2026 21.
+United States — criminal | Ordinary criminal law applies. | Eleven church officials were convicted over Operation Snow White (1979) 1 26. Actor Danny Masterson was sentenced in 2023 for raping two women, both former members, and his appeal was set for oral argument in June 2026 21.
 
-France | Fraud law applies 1112. | The Paris Celebrity Centre and bookshop were convicted of "organised fraud" in 2009 and fined €600,000; the highest court upheld it in 2013 1112
+France | Fraud law applies 11 12. | The Paris Celebrity Centre and bookshop were convicted of "organised fraud" in 2009 and fined €600,000; the highest court upheld it in 2013 11 12
 
-Germany | In labour law the Federal Labour Court (1995) treated Scientology organisations as commercial 6. | The federal constitutional-protection office ended its separate nationwide observation of Scientology on 15 May 2026; Bavaria continues to monitor it 2223.
+Germany | In labour law the Federal Labour Court (1995) treated Scientology organisations as commercial 6. | The federal constitutional-protection office ended its separate nationwide observation of Scientology on 15 May 2026; Bavaria continues to monitor it 22 23.
 
 ### Who can compel an answer
 
@@ -538,11 +538,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 20Documented 1Contested 9
+Codified 20 Documented 1 Contested 9
 
 ### All thirty at a glance
 
-1Love BombingCodified2Weaponized GenerosityCodified3Future FakingCodified4HooveringContested5DevaluationCodified6GaslightingCodified7Double BindCodified8Intermittent ReinforcementContested9Moving the GoalpostsCodified10Strategic AmbiguityCodified11ProjectionCodified12DARVOContested13Normalization / DesensitizationCodified14IsolationCodified15TriangulationCodified16Flying MonkeysCodified17Smear CampaignDocumented18Silent Treatment / StonewallingContested19Manufactured ConsentCodified20Trauma BondingContested21Learned HelplessnessCodified22Benevolent ControlContested23InfantilizationCodified24Identity ErosionCodified25Spiritual BypassingCodified26Financial ControlContested27Manufactured CrisisContested28DiscardCodified29ReplacementContested30Plausible DeniabilityCodified
+1 Love Bombing Codified 2 Weaponized Generosity Codified 3 Future Faking Codified 4 Hoovering Contested 5 Devaluation Codified 6 Gaslighting Codified 7 Double Bind Codified 8 Intermittent Reinforcement Contested 9 Moving the Goalposts Codified 10 Strategic Ambiguity Codified 11 Projection Codified 12 DARVO Contested 13 Normalization / Desensitization Codified 14 Isolation Codified 15 Triangulation Codified 16 Flying Monkeys Codified 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Contested 19 Manufactured Consent Codified 20 Trauma Bonding Contested 21 Learned Helplessness Codified 22 Benevolent Control Contested 23 Infantilization Codified 24 Identity Erosion Codified 25 Spiritual Bypassing Codified 26 Financial Control Contested 27 Manufactured Crisis Contested 28 Discard Codified 29 Replacement Contested 30 Plausible Deniability Codified
 
 ### Stage 1 · Idealize
 
@@ -1548,7 +1548,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1648,11 +1648,11 @@ Sources for this section: 1 21 26
 
 - when: 2009–2013
 
-- what: The court found the Celebrity Centre and bookshop guilty of organised fraud for preying financially on followers in the 1990s, in a case that included complaints about large sums paid for personality tests, "purification" packs and other services 1112.
+- what: The court found the Celebrity Centre and bookshop guilty of organised fraud for preying financially on followers in the 1990s, in a case that included complaints about large sums paid for personality tests, "purification" packs and other services 11 12.
 
-- record: Paris criminal court (2009); Cour de cassation, 16 October 2013 1112
+- record: Paris criminal court (2009); Cour de cassation, 16 October 2013 11 12
 
-- outcome: The Celebrity Centre and bookshop were fined €600,000; the church's religious-freedom appeal was rejected 1112.
+- outcome: The Celebrity Centre and bookshop were fined €600,000; the church's religious-freedom appeal was rejected 11 12.
 
 - tactics: 26 · Financial Control, 1 · Love Bombing
 
@@ -1662,11 +1662,11 @@ Sources for this section: 1 21 26
 
 - when: 2021–2022
 
-- what: Former members who sued the church met arbitration clauses in the agreements they had signed as members 34.
+- what: Former members who sued the church met arbitration clauses in the agreements they had signed as members 3 4.
 
 - record: Garcia v. Church of Scientology Flag Service Org. (11th Cir. 2021) 4; Bixler v. Superior Court (Cal. Ct. App. 2022) 3
 
-- outcome: One federal court enforced arbitration in Garcia; California's courts did not for claims arising after members left in Bixler, and the California Supreme Court denied review in April 2022 34.
+- outcome: One federal court enforced arbitration in Garcia; California's courts did not for claims arising after members left in Bixler, and the California Supreme Court denied review in April 2022 3 4.
 
 - tactics: 18 · Silent Treatment / Stonewalling
 
@@ -1750,9 +1750,9 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: The apex is the same, with no religious recognition.
 
-- law: In labour law the Federal Labour Court (1995) treated Scientology organisations as commercial 6. The federal constitutional-protection office ended its separate nationwide observation of Scientology on 15 May 2026, and Bavaria continues to monitor it 2223. Consumer-protection and commercial law apply fully.
+- law: In labour law the Federal Labour Court (1995) treated Scientology organisations as commercial 6. The federal constitutional-protection office ended its separate nationwide observation of Scientology on 15 May 2026, and Bavaria continues to monitor it 22 23. Consumer-protection and commercial law apply fully.
 
-- documented: Monitoring by the federal office until May 2026, and by Bavaria since, is reported 2223. This page cites no source for employment-law restrictions on members.
+- documented: Monitoring by the federal office until May 2026, and by Bavaria since, is reported 22 23. This page cites no source for employment-law restrictions on members.
 
 - exit: The cost of exit is high socially, and the legal environment is materially more favourable to leavers than in the US.
 
@@ -1844,7 +1844,7 @@ Calling the finances a religious matter doesn't change the fact that the fees we
 
 #### Example already on this page
 
-The cases section records the French conviction for "organised fraud," over large sums paid for personality tests, "purification" packs and other services 1112.
+The cases section records the French conviction for "organised fraud," over large sums paid for personality tests, "purification" packs and other services 11 12.
 
 ### In closing
 
@@ -1856,7 +1856,7 @@ Sources for this section: 2
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1924,13 +1924,13 @@ Practical guidance, not legal advice.
 
 - Expect "disconnection": members may be told to cut contact with you 10.
 
-- Keep copies of anything you signed; arbitration clauses may affect later claims, and courts have split 34.
+- Keep copies of anything you signed; arbitration clauses may affect later claims, and courts have split 3 4.
 
 - Sea Org members may be told they owe "freeloader" debt; it is not a court judgment 10.
 
 - If you were assaulted, go to the police; former members' testimony convicted a prominent member in 2023, whose appeal was set for oral argument in June 2026 21.
 
-- Find support from the organizations listed in section 25 14151617.
+- Find support from the organizations listed in section 25 14 15 16 17.
 
 Why this matters to you
 

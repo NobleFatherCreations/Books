@@ -5,7 +5,7 @@ chapter: 174
 title: "Institutional Betrayal"
 slug: "institutional-betrayal"
 source_html: "instruments/playbook/site/institutional-betrayal.html"
-word_count: 1335
+word_count: 1345
 key_concepts: ["Safety first","What is Institutional Betrayal?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 29 of 61 on the Work, school and systems line.
 
-Code S 29Pattern
+Code S 29 Pattern
 
 ## Safety first
 
@@ -40,13 +40,13 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Institutional Betrayal is an umbrella name for several tactics. It is made of these tactics:
 
-Willful Blindness as ComplicityNot looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
+Willful Blindness as Complicity Not looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
 
-Victim BlamingThe harmed person is held partly or wholly responsible for what was done to them, through questions or remarks about…
+Victim Blaming The harmed person is held partly or wholly responsible for what was done to them, through questions or remarks about…
 
-Manufactured ClosureThe matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
+Manufactured Closure The matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
 
-Visible ImpunityThe person reported faces no visible consequence, which tells everyone watching that reporting does not work.
+Visible Impunity The person reported faces no visible consequence, which tells everyone watching that reporting does not work.
 
 ## Signs it might be this
 
@@ -160,15 +160,15 @@ HR Shielding is one mechanism, the complaint machinery working for the instituti
 
 Performance Framework Manipulation targets scores and reviews, not a response to a report.
 
-Silence as PolicyBuilding a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
+Silence as Policy Building a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
 
-HR ShieldingA workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
+HR Shielding A workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
 
-Performance Framework ManipulationDesigning ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
+Performance Framework Manipulation Designing ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
 
-Willful Blindness as ComplicityNot looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
+Willful Blindness as Complicity Not looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
 ## Where this comes up in the books
 

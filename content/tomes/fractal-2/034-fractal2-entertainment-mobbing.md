@@ -5,7 +5,7 @@ chapter: 34
 title: "Mobbing"
 slug: "fractal2-entertainment-mobbing"
 source_html: "library/fractal2/site/fractal2/entertainment/mobbing.html"
-word_count: 3069
+word_count: 3076
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Social Warfare · 7 tactics
 
 in the music and entertainment industry
 
-- Pile-Onsstage 5
+- Pile-Ons stage 5
 
-- Ostracismstage 5
+- Ostracism stage 5
 
-- Silent Coalitionsstage 5
+- Silent Coalitions stage 5
 
-- Smear Campaignsstage 5
+- Smear Campaigns stage 5
 
-- Group ConsolidationPattern Decoder
+- Group Consolidation Pattern Decoder
 
-- Scapegoatingstage 3
+- Scapegoating stage 3
 
-- Coordinated Reportingstage 8
+- Coordinated Reporting stage 8
 
 Quick read 5 min · full pattern 13 min
 

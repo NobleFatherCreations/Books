@@ -5,7 +5,7 @@ chapter: 43
 title: "The Safety Appendix Master"
 slug: "the-safety-appendix-master"
 source_html: "library/wook/the-safety-appendix-master.html"
-word_count: 1540
+word_count: 1543
 key_concepts: ["In plain words","FROM CHAPTER 11 — BAD TRIP RESPONSE","FROM CHAPTER 12 — GATE RIGHTS","FROM CHAPTER 13 — ROAD RIGHTS","FROM CHAPTER 15 — TESTING AND RECALL","FROM CHAPTER 16 — GIFTED SUBSTANCES","FROM CHAPTER 18 — RIGHTS AND THE FESTIE CODE","FROM CHAPTER 19 — PHYSICAL SECURITY"]
 media_cue: null
 ---
@@ -246,8 +246,8 @@ After any blackout or significant memory gap: open your camera roll immediately.
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

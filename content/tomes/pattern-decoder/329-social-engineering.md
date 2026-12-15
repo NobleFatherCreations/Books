@@ -5,7 +5,7 @@ chapter: 329
 title: "Social Engineering"
 slug: "social-engineering"
 source_html: "instruments/playbook/site/social-engineering.html"
-word_count: 1122
+word_count: 1129
 key_concepts: ["What is Social Engineering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Pretending to be someone to get access
 
 Station 4 of 25 on the Online and technology line.
 
-Code O 04Stage: IdealizeStandard tactic T016
+Code O 04 Stage: Idealize Standard tactic T016
 
 ## What is Social Engineering?
 
@@ -142,15 +142,15 @@ Credential-Costuming is about inflated titles and standing over time, while soci
 
 Here the pretext is usually short-lived and aimed at an action. Performative Allyship / False Solidarity trades on shared values, not on urgency or authority.
 
-Credential-CostumingWearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
+Credential-Costuming Wearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
 
-CatfishingBuilding an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
+Catfishing Building an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
 
-Performative Allyship / False SolidarityPublic support for a cause or group that private actions and choices do not match, so it earns trust it has not backed…
+Performative Allyship / False Solidarity Public support for a cause or group that private actions and choices do not match, so it earns trust it has not backed…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Account ControlTaking over someone’s email, social media, banking or cloud accounts, so they are watched, spoken for and cut off from…
+Account Control Taking over someone’s email, social media, banking or cloud accounts, so they are watched, spoken for and cut off from…
 
 ## Where this comes up in the books
 

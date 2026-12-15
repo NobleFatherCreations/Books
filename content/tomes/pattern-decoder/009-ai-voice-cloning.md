@@ -5,7 +5,7 @@ chapter: 9
 title: "AI Voice Cloning"
 slug: "ai-voice-cloning"
 source_html: "instruments/playbook/site/ai-voice-cloning.html"
-word_count: 1116
+word_count: 1122
 key_concepts: ["Safety first","What is AI Voice Cloning?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 3 of 25 on the Online and technology line.
 
-Code O 03Stage: ReplaceStandard tactic T333
+Code O 03 Stage: Replace Standard tactic T333
 
 ## Safety first
 
@@ -146,13 +146,13 @@ Deepfakes fabricate how someone looks and may also carry their voice; voice clon
 
 Doxxing publishes true private details instead of faking a speaker.
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-DoxxingPublishing a person’s private details, such as a home address or workplace, so others can find or harass them.
+Doxxing Publishing a person’s private details, such as a home address or workplace, so others can find or harass them.
 
-Social EngineeringGetting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
+Social Engineering Getting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
 
 ## Where this comes up in the books
 

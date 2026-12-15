@@ -5,7 +5,7 @@ chapter: 10
 title: "The Middle Tiers"
 slug: "the-middle-tiers"
 source_html: "library/fracture/the-middle-tiers.html"
-word_count: 6837
+word_count: 6840
 key_concepts: ["In plain words","Cold Open","Why This Episode Exists","Tier Two — The Executive Class, and the Capture That Is Identity","The Structural Purpose of the Middle Tiers","The Defection Wave — What Is Already Happening","What Defection Actually Looks Like","The Existing Institutions of Defection"]
 media_cue: null
 ---
@@ -434,8 +434,8 @@ The book itself notes that sources are not yet attached to this episode. See the
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

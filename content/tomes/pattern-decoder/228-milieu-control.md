@@ -5,7 +5,7 @@ chapter: 228
 title: "Milieu Control"
 slug: "milieu-control"
 source_html: "instruments/playbook/site/milieu-control.html"
-word_count: 1191
+word_count: 1201
 key_concepts: ["Safety first","What is Milieu Control?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A group controlling your information and contacts
 
 Station 8 of 25 on the Groups, cults and propaganda line.
 
-Code M 08Pattern
+Code M 08 Pattern
 
 ## Safety first
 
@@ -42,11 +42,11 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Milieu Control is a combination of tactics used together. It is made of these tactics:
 
-Information ControlNarrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
+Information Control Narrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Controlled CommunicationDictating how, when, and whether you may speak.
+Controlled Communication Dictating how, when, and whether you may speak.
 
 ## Signs it might be this
 
@@ -158,14 +158,14 @@ Sacred Science makes the doctrine unquestionable. Milieu control makes sure the 
 
 Bounded Choice describes how choices come to feel free. Here the matter is simply who may talk to whom.
 
-Doctrine Over PersonTeaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
+Doctrine Over Person Teaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
 
-Sacred ScienceTreating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
+Sacred Science Treating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
 
-Choice RestrictionSomeone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
+Choice Restriction Someone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Information ControlNarrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
+Information Control Narrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
 
-Echo Chamber ConstructionArranging what another person reads, hears and talks about so they mostly meet one view and see every other source as…
+Echo Chamber Construction Arranging what another person reads, hears and talks about so they mostly meet one view and see every other source as…

@@ -5,7 +5,7 @@ chapter: 231
 title: "C.A.R.E.: Harm Reduction Edition"
 slug: "harm-reduction"
 source_html: "library/festival/harm-reduction.html"
-word_count: 461
+word_count: 464
 key_concepts: ["The C.A.R.E. check","How the guide is built","Sentences to carry","The 10 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -82,8 +82,8 @@ You hold the space that holds everything. This guide holds you.
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

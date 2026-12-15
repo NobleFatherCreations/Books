@@ -5,7 +5,7 @@ chapter: 497
 title: "The Smear-and-Replace"
 slug: "fractal2-entertainment-the-smear-and-replace"
 source_html: "library/fractal2/site/fractal2/entertainment/the-smear-and-replace.html"
-word_count: 3089
+word_count: 3094
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Smear Campaignsstage 5
+- Smear Campaigns stage 5
 
-- Reputation Warfarestage 5
+- Reputation Warfare stage 5
 
-- Idealize-Devalue-DiscardPattern Decoder
+- Idealize-Devalue-Discard Pattern Decoder
 
 - Love Bombing (Redirected)
 
-- The Exception Script (Recycled)stage 1
+- The Exception Script (Recycled) stage 1
 
-- Comparative Devaluationstage 3
+- Comparative Devaluation stage 3
 
 Quick read 5 min · full pattern 13 min
 

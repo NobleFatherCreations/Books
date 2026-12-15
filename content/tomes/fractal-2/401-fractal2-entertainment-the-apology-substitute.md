@@ -5,7 +5,7 @@ chapter: 401
 title: "The Apology Substitute"
 slug: "fractal2-entertainment-the-apology-substitute"
 source_html: "library/fractal2/site/fractal2/entertainment/the-apology-substitute.html"
-word_count: 3171
+word_count: 3177
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Responsive Velocitystage 1
+- Responsive Velocity stage 1
 
-- Values Broadcastingstage 4
+- Values Broadcasting stage 4
 
-- Abstraction Escalationstage 4
+- Abstraction Escalation stage 4
 
-- Agent Erasurestage 4
+- Agent Erasure stage 4
 
-- Victim Redirectionstage 5
+- Victim Redirection stage 5
 
-- Resolution Without Acknowledgmentstage 7
+- Resolution Without Acknowledgment stage 7
 
 Quick read 6 min · full pattern 13 min
 

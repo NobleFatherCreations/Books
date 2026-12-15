@@ -40,7 +40,7 @@ You can revise it later if something arrives. Nearly nothing ever arrives.
 
 ### The vocabulary of the middle
 
-*See also: The Loop, which cites this vocabulary by name.
+* See also: The Loop, which cites this vocabulary by name.
 
 Most people own two words for belief — definitely and definitely not — and everything in between gets forced into whichever is nearer. That is a language problem producing false verdicts constantly.
 

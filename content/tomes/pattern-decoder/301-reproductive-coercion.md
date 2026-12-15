@@ -5,7 +5,7 @@ chapter: 301
 title: "Reproductive Coercion"
 slug: "reproductive-coercion"
 source_html: "instruments/playbook/site/reproductive-coercion.html"
-word_count: 1137
+word_count: 1145
 key_concepts: ["Safety first","What is Reproductive Coercion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Pressure or control over having children
 
 Station 31 of 50 on the Control over your life line.
 
-Code C 31Stage: ControlStandard tactic T230
+Code C 31 Stage: Control Standard tactic T230
 
 ## Safety first
 
@@ -144,17 +144,17 @@ Resource Sabotage removes tools or support so that a task fails. Reproductive co
 
 “Managed Out” Through Exhaustion strips a person’s place at work gradually, whereas here the consequence is tied to one decision and follows the answer. Emotion Control penalizes feelings generally, not a specific choice about family.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-“Managed Out” Through ExhaustionSlowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…
+“Managed Out” Through Exhaustion Slowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…
 
-Emotion ControlRewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
+Emotion Control Rewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
 
-Sexual CoercionUsing pressure, guilt, obligation or implied consequences to push someone into sexual activity without their free…
+Sexual Coercion Using pressure, guilt, obligation or implied consequences to push someone into sexual activity without their free…
 
-Health SabotageInterfering with someone’s medicine, sleep, food, exercise or medical care in ways that make them weaker and more…
+Health Sabotage Interfering with someone’s medicine, sleep, food, exercise or medical care in ways that make them weaker and more…
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
 ## Where this comes up in the books
 

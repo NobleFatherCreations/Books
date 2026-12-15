@@ -5,7 +5,7 @@ chapter: 64
 title: "Counterfeit Calm"
 slug: "counterfeit-calm"
 source_html: "instruments/playbook/site/counterfeit-calm.html"
-word_count: 938
+word_count: 944
 key_concepts: ["What is Counterfeit Calm?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 10 of 26 on the Dodging blame line.
 
-Code B 10Stage: ConfuseStandard tactic T132
+Code B 10 Stage: Confuse Standard tactic T132
 
 ## What is Counterfeit Calm?
 
@@ -136,13 +136,13 @@ Minimization shrinks what happened. Denial refuses the facts.
 
 An apology aimed at your reaction is a different move. Here, what stays unmatched is the person’s own steady manner placed next to your visible upset.
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Non-Apology ApologiesA statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
+Non-Apology Apologies A statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
 
 ## Where this comes up in the books
 

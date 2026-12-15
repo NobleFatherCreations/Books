@@ -5,7 +5,7 @@ chapter: 30
 title: "The Re-Entry Window"
 slug: "the-re-entry-window"
 source_html: "library/wook/the-re-entry-window.html"
-word_count: 6202
+word_count: 6205
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Sunday Afternoon Text","Track 01: The Comedown Text"]
 media_cue: null
 ---
@@ -588,8 +588,8 @@ Tuesday has come. The wristband is in a box with eleven others. Chapter 26 is th
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

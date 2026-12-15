@@ -5,7 +5,7 @@ chapter: 29
 title: "The Festie Hollowing"
 slug: "the-festie-hollowing"
 source_html: "library/wook/the-festie-hollowing.html"
-word_count: 9254
+word_count: 9257
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Contact List","Track 01: The Identity Erosion Drift"]
 media_cue: null
 ---
@@ -734,8 +734,8 @@ The room has windows. Chapter 25 is Ines on the seven-hour drive home with the w
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -5,7 +5,7 @@ chapter: 45
 title: "Cognitive Overload"
 slug: "cognitive-overload"
 source_html: "instruments/playbook/site/cognitive-overload.html"
-word_count: 983
+word_count: 989
 key_concepts: ["What is Cognitive Overload?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 34 of 53 on the Guilt, pressure and fear line.
 
-Code G 34Stage: ConfuseStandard tactic T142
+Code G 34 Stage: Confuse Standard tactic T142
 
 ## What is Cognitive Overload?
 
@@ -138,13 +138,13 @@ Interrogation demands answers from you, while overload pours material onto you. 
 
 Overload buries them under detail, so you cannot see how many options exist.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-InterrogationDemanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
+Interrogation Demanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-Gish Gallop / Firehose of FalsehoodOverwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
+Gish Gallop / Firehose of Falsehood Overwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
 
 ## Where this comes up in the books
 

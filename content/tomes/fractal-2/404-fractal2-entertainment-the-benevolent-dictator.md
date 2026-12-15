@@ -5,7 +5,7 @@ chapter: 404
 title: "The Benevolent Dictator"
 slug: "fractal2-entertainment-the-benevolent-dictator"
 source_html: "library/fractal2/site/fractal2/entertainment/the-benevolent-dictator.html"
-word_count: 2802
+word_count: 2809
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Specialized Exploitation · 7 tactics
 
 in the music and entertainment industry
 
-- Velvet Glove Controlstage 6
+- Velvet Glove Control stage 6
 
-- Performative Public Affectionstage 1
+- Performative Public Affection stage 1
 
-- I Know Best" Paternalismstage 6
+- I Know Best" Paternalism stage 6
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Infantilizationstage 8
+- Infantilization stage 8
 
-- Demonstrating Omnipotencestage 6
+- Demonstrating Omnipotence stage 6
 
-- Pseudo-Consultationstage 6
+- Pseudo-Consultation stage 6
 
 Quick read 5 min · full pattern 11 min
 

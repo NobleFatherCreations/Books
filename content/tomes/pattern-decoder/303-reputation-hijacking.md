@@ -5,7 +5,7 @@ chapter: 303
 title: "Reputation Hijacking"
 slug: "reputation-hijacking"
 source_html: "instruments/playbook/site/reputation-hijacking.html"
-word_count: 1140
+word_count: 1146
 key_concepts: ["Safety first","What is Reputation Hijacking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 25 of 25 on the Online and technology line.
 
-Code O 25Stage: IsolateStandard tactic T209
+Code O 25 Stage: Isolate Standard tactic T209
 
 ## Safety first
 
@@ -142,10 +142,10 @@ Stochastic Harassment Direction points a crowd at a target without giving explic
 
 Hijacking may include that, but it can also present a falsely positive or simply controlled picture, and its core is that your own voice no longer arrives first. Narrative Monopoly controls the dominant story about a situation, and hijacking controls the story about a person.
 
-Narrative MonopolyControlling the dominant story so alternative accounts can’t gain traction.
+Narrative Monopoly Controlling the dominant story so alternative accounts can’t gain traction.
 
-Pile-Ons / BrigadingMany people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
+Pile-Ons / Brigading Many people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-Stochastic Harassment DirectionSomeone keeps describing a named person in angry terms to a big audience, so some listeners predictably harass them…
+Stochastic Harassment Direction Someone keeps describing a named person in angry terms to a big audience, so some listeners predictably harass them…

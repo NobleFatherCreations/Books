@@ -5,7 +5,7 @@ chapter: 297
 title: "Rage as Regulation"
 slug: "rage-as-regulation"
 source_html: "instruments/playbook/site/rage-as-regulation.html"
-word_count: 1186
+word_count: 1193
 key_concepts: ["Safety first","What is Rage as Regulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 45 of 53 on the Guilt, pressure and fear line.
 
-Code G 45Stage: ControlStandard tactic T247
+Code G 45 Stage: Control Standard tactic T247
 
 ## Safety first
 
@@ -154,12 +154,12 @@ Contempt is cold and aimed at your worth, while rage is hot and aimed at the exc
 
 Rage often makes them impossible to voice at all, because the topic itself disappears.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Ambient Abuse / Atmosphere ControlA steady climate of tension, criticism and unpredictability. No single moment looks serious, but the whole leaves a…
+Ambient Abuse / Atmosphere Control A steady climate of tension, criticism and unpredictability. No single moment looks serious, but the whole leaves a…
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…

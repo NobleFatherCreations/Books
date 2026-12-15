@@ -5,7 +5,7 @@ chapter: 150
 title: "Guilt-Tripping"
 slug: "guilt-tripping"
 source_html: "instruments/playbook/site/guilt-tripping.html"
-word_count: 1005
+word_count: 1013
 key_concepts: ["What is Guilt-Tripping?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 3 of 53 on the Guilt, pressure and fear line.
 
-Code G 03Stage: ControlStandard tactic T211
+Code G 03 Stage: Control Standard tactic T211
 
 ## What is Guilt-Tripping?
 
@@ -140,17 +140,17 @@ Demand for Gratitude asks for thanks as payment for help given. Duty Scripts inv
 
 Guilt-tripping relies on your sense of owing and does not need a role.
 
-Martyrdom DisplayPointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
+Martyrdom Display Pointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
 
-Demand for GratitudeExpecting thanks on demand, in the right words or amount, as the price of help. The generosity ends up with conditions…
+Demand for Gratitude Expecting thanks on demand, in the right words or amount, as the price of help. The generosity ends up with conditions…
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-FOGFear, a sense of debt, and guilt layered around a request until saying no is frightening, ungrateful and cruel all at…
+FOG Fear, a sense of debt, and guilt layered around a request until saying no is frightening, ungrateful and cruel all at…
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Loan-Sharking GiftsGiving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
+Loan-Sharking Gifts Giving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
 
 ## Where this comes up in the books
 

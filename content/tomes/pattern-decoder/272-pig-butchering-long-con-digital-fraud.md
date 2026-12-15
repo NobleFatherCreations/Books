@@ -5,7 +5,7 @@ chapter: 272
 title: "Pig Butchering (Long-Con Digital Fraud)"
 slug: "pig-butchering-long-con-digital-fraud"
 source_html: "instruments/playbook/site/pig-butchering-long-con-digital-fraud.html"
-word_count: 1324
+word_count: 1336
 key_concepts: ["Safety first","What is Pig Butchering (Long-Con Digital Fraud)?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Online romance scam that ends in fake investing
 
 Station 17 of 25 on the Online and technology line.
 
-Code O 17Pattern
+Code O 17 Pattern
 
 ## Safety first
 
@@ -42,15 +42,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Pig Butchering (Long-Con Digital Fraud) is a combination of tactics used together. It is made of these tactics, usually in this order:
 
-Social EngineeringGetting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
+Social Engineering Getting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
 
-Manufactured IntimacyCreating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
+Manufactured Intimacy Creating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-Bait and SwitchPromising or advertising an appealing deal, then swapping in a worse one after the person has committed or given…
+Bait and Switch Promising or advertising an appealing deal, then swapping in a worse one after the person has committed or given…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
 ## Signs it might be this
 
@@ -162,14 +162,14 @@ Synthetic Persona Networks may supply the fake faces and voices. This tactic is 
 
 Dark Patterns (AI-Adaptive) trick a click in an interface, and here the trick is the relationship itself.
 
-Parasocial Manipulation EngineeringBuilding a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
+Parasocial Manipulation Engineering Building a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Dark Patterns (AI-Adaptive)Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
+Dark Patterns (AI-Adaptive) Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
 
-CatfishingBuilding an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
+Catfishing Building an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.

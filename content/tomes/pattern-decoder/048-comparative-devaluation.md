@@ -5,7 +5,7 @@ chapter: 48
 title: "Comparative Devaluation"
 slug: "comparative-devaluation"
 source_html: "instruments/playbook/site/comparative-devaluation.html"
-word_count: 993
+word_count: 1001
 key_concepts: ["What is Comparative Devaluation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 2 of 28 on the Put-downs that wear you down line.
 
-Code W 02Stage: DevalueStandard tactic T089
+Code W 02 Stage: Devalue Standard tactic T089
 
 ## What is Comparative Devaluation?
 
@@ -138,14 +138,14 @@ Contempt expresses disgust at who you are and needs no benchmark. Comparative de
 
 Shame Installation announces that something is wrong with you as a person, while comparison only says someone else is better. Name-Calling Disguised as Humor wraps the insult in a joke, but comparison can be said seriously and calmly.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Name-Calling Disguised as HumorPutting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
+Name-Calling Disguised as Humor Putting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
 
-Golden Child ElevationOne family member is held up as the model of excellence, and that standard is used to measure everyone else and find…
+Golden Child Elevation One family member is held up as the model of excellence, and that standard is used to measure everyone else and find…
 
-NeggingSlipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
+Negging Slipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
 
-ScapegoatingBlame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
+Scapegoating Blame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.

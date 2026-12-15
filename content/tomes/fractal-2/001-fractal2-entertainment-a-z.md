@@ -5,7 +5,7 @@ chapter: 1
 title: "A to Z"
 slug: "fractal2-entertainment-a-z"
 source_html: "library/fractal2/site/fractal2/entertainment/a-z.html"
-word_count: 2061
+word_count: 2549
 key_concepts: []
 media_cue: null
 ---
@@ -16,978 +16,978 @@ media_cue: null
 
 Filter
 
-- The "Both Sides" EqualizerPattern · Accountability Evasion
+- The "Both Sides" Equalizer Pattern · Accountability Evasion
 
-- Abstraction EscalationTactic · Confuse
+- Abstraction Escalation Tactic · Confuse
 
-- Account ControlTactic · Extract · Control
+- Account Control Tactic · Extract · Control
 
-- The Accountability Black HolePattern · Accountability Evasion
+- The Accountability Black Hole Pattern · Accountability Evasion
 
-- Accountability Evasion via Diagnosis / Trash-Can DiagnosisTactic · Confuse
+- Accountability Evasion via Diagnosis / Trash-Can Diagnosis Tactic · Confuse
 
-- The Accountability FirewallPattern · Accountability Evasion
+- The Accountability Firewall Pattern · Accountability Evasion
 
-- Accountability ResetTactic · Replace
+- Accountability Reset Tactic · Replace
 
-- Administrative EscalationTactic · Extract · Control
+- Administrative Escalation Tactic · Extract · Control
 
-- Aftercare ControlTactic · Discard
+- Aftercare Control Tactic · Discard
 
-- The AfterlifePattern · Exit Prevention & Entrapment
+- The Afterlife Pattern · Exit Prevention & Entrapment
 
-- Agent ErasureTactic · Confuse
+- Agent Erasure Tactic · Confuse
 
-- Agent of Influence OperationsTactic · Hook
+- Agent of Influence Operations Tactic · Hook
 
-- AI Voice CloningTactic · Replace
+- AI Voice Cloning Tactic · Replace
 
-- Algorithmic ManipulationTactic · Extract · Control
+- Algorithmic Manipulation Tactic · Extract · Control
 
-- The Algorithmic Sorting MachinePattern · Digital & Technological
+- The Algorithmic Sorting Machine Pattern · Digital & Technological
 
-- Algorithmic Targeting of Vulnerable PopulationsTactic · Hook
+- Algorithmic Targeting of Vulnerable Populations Tactic · Hook
 
-- The Alliance FracturePattern · Social Warfare
+- The Alliance Fracture Pattern · Social Warfare
 
-- The Allocation Scarcity EnginePattern · Capture & Attachment
+- The Allocation Scarcity Engine Pattern · Capture & Attachment
 
-- Ambient Abuse / Atmosphere ControlTactic · Confuse
+- Ambient Abuse / Atmosphere Control Tactic · Confuse
 
-- Ambient Sexual ThreatTactic · Extract · Control
+- Ambient Sexual Threat Tactic · Extract · Control
 
-- Ambiguity as Weapon / Strategic AmbiguityTactic · Isolate
+- Ambiguity as Weapon / Strategic Ambiguity Tactic · Isolate
 
-- AnchoringTactic · Hook
+- Anchoring Tactic · Hook
 
-- Anchoring to Peak MomentsTactic · Hook
+- Anchoring to Peak Moments Tactic · Hook
 
-- Apologies Without RepairTactic · Discard
+- Apologies Without Repair Tactic · Discard
 
-- The Apology SubstitutePattern · Accountability Evasion
+- The Apology Substitute Pattern · Accountability Evasion
 
-- The Approval AddictionPattern · Conditioning & Behavioral Shaping
+- The Approval Addiction Pattern · Conditioning & Behavioral Shaping
 
-- Arbitrary AuthorityTactic · Extract · Control
+- Arbitrary Authority Tactic · Extract · Control
 
-- Astroturfing / Sock PuppetsTactic · Confuse
+- Astroturfing / Sock Puppets Tactic · Confuse
 
-- Authority HijackTactic · Confuse
+- Authority Hijack Tactic · Confuse
 
-- Authority WorshipTactic · Hook
+- Authority Worship Tactic · Hook
 
-- Bait and SwitchPattern · Capture & Attachment
+- Bait and Switch Pattern · Capture & Attachment
 
-- Bait and SwitchTactic · Hook
+- Bait and Switch Tactic · Hook
 
-- Bait DisclosureTactic · Hook
+- Bait Disclosure Tactic · Hook
 
-- BaitingTactic · Devalue
+- Baiting Tactic · Devalue
 
-- The BenchPattern · Capture & Attachment
+- The Bench Pattern · Capture & Attachment
 
-- The Benevolent DictatorPattern · Specialized Exploitation
+- The Benevolent Dictator Pattern · Specialized Exploitation
 
-- The Big AskPattern · Conditioning & Behavioral Shaping
+- The Big Ask Pattern · Conditioning & Behavioral Shaping
 
-- Biometric ExploitationTactic · Extract · Control
+- Biometric Exploitation Tactic · Extract · Control
 
-- Black-Box DecisionsTactic · Extract · Control
+- Black-Box Decisions Tactic · Extract · Control
 
-- Blackmail / Leverage ExploitationTactic · Extract · Control
+- Blackmail / Leverage Exploitation Tactic · Extract · Control
 
-- Blame DiscardTactic · Discard
+- Blame Discard Tactic · Discard
 
-- The Blame Reversal EnginePattern · Accountability Evasion
+- The Blame Reversal Engine Pattern · Accountability Evasion
 
-- Blame-ShiftingTactic · Confuse
+- Blame-Shifting Tactic · Confuse
 
-- The Body AuditPattern · Identity & Psychological Destruction
+- The Body Audit Pattern · Identity & Psychological Destruction
 
-- Body Autonomy ViolationsTactic · Extract · Control
+- Body Autonomy Violations Tactic · Extract · Control
 
-- The Body Under RulePattern · Institutional & Systemic
+- The Body Under Rule Pattern · Institutional & Systemic
 
-- Boundary TestingTactic · Hook
+- Boundary Testing Tactic · Hook
 
-- Bread-crumbingTactic · Hook
+- Bread-crumbing Tactic · Hook
 
-- The Bridge BurnerPattern · Exit Prevention & Entrapment
+- The Bridge Burner Pattern · Exit Prevention & Entrapment
 
-- Burden of Proof Shifting / SealioningTactic · Confuse
+- Burden of Proof Shifting / Sealioning Tactic · Confuse
 
-- Bureaucratic ViolencePattern · Institutional & Systemic
+- Bureaucratic Violence Pattern · Institutional & Systemic
 
-- Buried ConsentTactic · Hook
+- Buried Consent Tactic · Hook
 
-- The Burnout MachinePattern · Conditioning & Behavioral Shaping
+- The Burnout Machine Pattern · Conditioning & Behavioral Shaping
 
-- Captive ExpertiseTactic · Confuse
+- Captive Expertise Tactic · Confuse
 
-- The Captured RefereePattern · Institutional & Systemic
+- The Captured Referee Pattern · Institutional & Systemic
 
-- CatfishingTactic · Idealize
+- Catfishing Tactic · Idealize
 
-- Celebration as CoverTactic · Extract · Control
+- Celebration as Cover Tactic · Extract · Control
 
-- Character AssassinationPattern · Social Warfare
+- Character Assassination Pattern · Social Warfare
 
-- Charismatic Authority DependenceTactic · Hook
+- Charismatic Authority Dependence Tactic · Hook
 
-- Children as LeverageTactic · Extract · Control
+- Children as Leverage Tactic · Extract · Control
 
-- Choice RestrictionTactic · Extract · Control
+- Choice Restriction Tactic · Extract · Control
 
-- The Circular Referral LoopPattern · Accountability Evasion
+- The Circular Referral Loop Pattern · Accountability Evasion
 
-- The Clinical Brush-OffPattern · Identity & Psychological Destruction
+- The Clinical Brush-Off Pattern · Identity & Psychological Destruction
 
-- Closed-Loop AppealsTactic · Extract · Control
+- Closed-Loop Appeals Tactic · Extract · Control
 
-- The Coded CrowdPattern · Social Warfare
+- The Coded Crowd Pattern · Social Warfare
 
-- Coerced DebtTactic · Extract · Control
+- Coerced Debt Tactic · Extract · Control
 
-- Coercive ControlPattern · Institutional & Systemic
+- Coercive Control Pattern · Institutional & Systemic
 
-- Cognitive OverloadTactic · Confuse
+- Cognitive Overload Tactic · Confuse
 
-- Collective PunishmentTactic · Extract · Control
+- Collective Punishment Tactic · Extract · Control
 
-- The Collective Punishment DeflectorPattern · Accountability Evasion
+- The Collective Punishment Deflector Pattern · Accountability Evasion
 
-- Commitment Traps / Foot-in-the-DoorTactic · Hook
+- Commitment Traps / Foot-in-the-Door Tactic · Hook
 
-- Comparative DevaluationTactic · Devalue
+- Comparative Devaluation Tactic · Devalue
 
-- The Comparison EnginePattern · Identity & Psychological Destruction
+- The Comparison Engine Pattern · Identity & Psychological Destruction
 
-- CompartmentalizationTactic · Isolate
+- Compartmentalization Tactic · Isolate
 
-- Competence UnderminingPattern · Identity & Psychological Destruction
+- Competence Undermining Pattern · Identity & Psychological Destruction
 
-- The Competitive Isolation GridPattern · Specialized Exploitation
+- The Competitive Isolation Grid Pattern · Specialized Exploitation
 
-- Competitive VictimhoodTactic · Discard
+- Competitive Victimhood Tactic · Discard
 
-- The Compliance CascadePattern · Conditioning & Behavioral Shaping
+- The Compliance Cascade Pattern · Conditioning & Behavioral Shaping
 
-- The Compliance EnginePattern · Conditioning & Behavioral Shaping
+- The Compliance Engine Pattern · Conditioning & Behavioral Shaping
 
-- The Compliment TrapPattern · Capture & Attachment
+- The Compliment Trap Pattern · Capture & Attachment
 
-- Concern MaskingPattern · Accountability Evasion
+- Concern Masking Pattern · Accountability Evasion
 
-- Concern Trolling / Shame-as-GovernanceTactic · Extract · Control
+- Concern Trolling / Shame-as-Governance Tactic · Extract · Control
 
-- Conditional LoveTactic · Devalue
+- Conditional Love Tactic · Devalue
 
-- Confidentiality as WeaponTactic · Extract · Control
+- Confidentiality as Weapon Tactic · Extract · Control
 
-- The Confidentiality CagePattern · Accountability Evasion
+- The Confidentiality Cage Pattern · Accountability Evasion
 
-- Confirmation Bias ExploitationTactic · Hook
+- Confirmation Bias Exploitation Tactic · Hook
 
-- The Confusion ProtocolPattern · Reality Distortion & Perception Control
+- The Confusion Protocol Pattern · Reality Distortion & Perception Control
 
-- ContemptTactic · Devalue
+- Contempt Tactic · Devalue
 
-- Context CollapseTactic · Replace
+- Context Collapse Tactic · Replace
 
-- Context PoisoningTactic · Confuse
+- Context Poisoning Tactic · Confuse
 
-- Contradiction StackingTactic · Confuse
+- Contradiction Stacking Tactic · Confuse
 
-- Contribution ErasureTactic · Isolate
+- Contribution Erasure Tactic · Isolate
 
-- Controlled CommunicationTactic · Extract · Control
+- Controlled Communication Tactic · Extract · Control
 
-- Controlled OppositionTactic · Extract · Control
+- Controlled Opposition Tactic · Extract · Control
 
-- Coordinated ReportingTactic · Replace
+- Coordinated Reporting Tactic · Replace
 
-- Counterfeit CalmTactic · Confuse
+- Counterfeit Calm Tactic · Confuse
 
-- CounteringTactic · Confuse
+- Countering Tactic · Confuse
 
-- Credential-CostumingTactic · Idealize
+- Credential-Costuming Tactic · Idealize
 
-- Credibility TheftTactic · Confuse
+- Credibility Theft Tactic · Confuse
 
-- Credit LaunderingTactic · Devalue
+- Credit Laundering Tactic · Devalue
 
-- Credit TheftTactic · Devalue
+- Credit Theft Tactic · Devalue
 
-- Crisis BondingTactic · Hook
+- Crisis Bonding Tactic · Hook
 
-- The Crisis CovenantPattern · Capture & Attachment
+- The Crisis Covenant Pattern · Capture & Attachment
 
-- The Cult of PersonalityPattern · Specialized Exploitation
+- The Cult of Personality Pattern · Specialized Exploitation
 
-- Cultural PenaltyTactic · Devalue
+- Cultural Penalty Tactic · Devalue
 
-- Cyber Manipulation Operations (CMOs)Tactic · Confuse
+- Cyber Manipulation Operations (CMOs) Tactic · Confuse
 
-- The DARVO CascadePattern · Accountability Evasion
+- The DARVO Cascade Pattern · Accountability Evasion
 
-- Data HarvestingTactic · Extract · Control
+- Data Harvesting Tactic · Extract · Control
 
-- Data Onward SharingTactic · Extract · Control
+- Data Onward Sharing Tactic · Extract · Control
 
-- The Data Weaponization SystemPattern · Institutional & Systemic
+- The Data Weaponization System Pattern · Institutional & Systemic
 
-- Debt BondageTactic · Extract · Control
+- Debt Bondage Tactic · Extract · Control
 
-- The Debt PrisonPattern · Exit Prevention & Entrapment
+- The Debt Prison Pattern · Exit Prevention & Entrapment
 
-- DeflectionTactic · Confuse
+- Deflection Tactic · Confuse
 
-- DehumanizationTactic · Devalue
+- Dehumanization Tactic · Devalue
 
-- Demand for GratitudeTactic · Hook
+- Demand for Gratitude Tactic · Hook
 
-- The Deniable AccusationPattern · Accountability Evasion
+- The Deniable Accusation Pattern · Accountability Evasion
 
-- Deniable AuthorizationTactic · Hook
+- Deniable Authorization Tactic · Hook
 
-- The Dependency WebPattern · Exit Prevention & Entrapment
+- The Dependency Web Pattern · Exit Prevention & Entrapment
 
-- Development SubordinationTactic · Extract · Control
+- Development Subordination Tactic · Extract · Control
 
-- Device Access DemandsTactic · Extract · Control
+- Device Access Demands Tactic · Extract · Control
 
-- Diffusion of ResponsibilityTactic · Confuse
+- Diffusion of Responsibility Tactic · Confuse
 
-- The Digital HostagePattern · Digital & Technological
+- The Digital Hostage Pattern · Digital & Technological
 
-- Digital Identity DestructionPattern · Digital & Technological
+- Digital Identity Destruction Pattern · Digital & Technological
 
-- Dispensing of ExistenceTactic · Devalue
+- Dispensing of Existence Tactic · Devalue
 
-- Disrupt-Then-ReframeTactic · Hook
+- Disrupt-Then-Reframe Tactic · Hook
 
-- Divide and ConquerPattern · Social Warfare
+- Divide and Conquer Pattern · Social Warfare
 
-- Divide and ConquerTactic · Isolate
+- Divide and Conquer Tactic · Isolate
 
-- Doctrine Over PersonTactic · Extract · Control
+- Doctrine Over Person Tactic · Extract · Control
 
-- Document ConfiscationTactic · Extract · Control
+- Document Confiscation Tactic · Extract · Control
 
-- Dog Whistling / Coded SignalingTactic · Confuse
+- Dog Whistling / Coded Signaling Tactic · Confuse
 
-- Done-Deal FramingTactic · Confuse
+- Done-Deal Framing Tactic · Confuse
 
-- Door-in-the-FaceTactic · Hook
+- Door-in-the-Face Tactic · Hook
 
-- The Double Bind TrapPattern · Reality Distortion & Perception Control
+- The Double Bind Trap Pattern · Reality Distortion & Perception Control
 
-- Double BindsTactic · Devalue
+- Double Binds Tactic · Devalue
 
-- The Double Life ManagerPattern · Specialized Exploitation
+- The Double Life Manager Pattern · Specialized Exploitation
 
-- DoxxingTactic · Replace
+- Doxxing Tactic · Replace
 
-- Duty ScriptsTactic · Hook
+- Duty Scripts Tactic · Hook
 
-- Echo Chamber ConstructionTactic · Isolate
+- Echo Chamber Construction Tactic · Isolate
 
-- The Economics Obfuscation LayerPattern · Accountability Evasion
+- The Economics Obfuscation Layer Pattern · Accountability Evasion
 
-- Emotional BlackmailTactic · Extract · Control
+- Emotional Blackmail Tactic · Extract · Control
 
-- Emotional Blackmail via Self-Harm ThreatsTactic · Replace
+- Emotional Blackmail via Self-Harm Threats Tactic · Replace
 
-- Emotional ContaminationTactic · Devalue
+- Emotional Contamination Tactic · Devalue
 
-- Emotional Debt SpiralPattern · Capture & Attachment
+- Emotional Debt Spiral Pattern · Capture & Attachment
 
-- Emotional FloodingTactic · Idealize
+- Emotional Flooding Tactic · Idealize
 
-- Emotional Hostage-TakingTactic · Extract · Control
+- Emotional Hostage-Taking Tactic · Extract · Control
 
-- Emotional InvalidationTactic · Devalue
+- Emotional Invalidation Tactic · Devalue
 
-- Emotional ParasitismTactic · Hook
+- Emotional Parasitism Tactic · Hook
 
-- Emotional SequencingTactic · Confuse
+- Emotional Sequencing Tactic · Confuse
 
-- Enforcing Trivial DemandsTactic · Extract · Control
+- Enforcing Trivial Demands Tactic · Extract · Control
 
-- EnmeshmentTactic · Extract · Control
+- Enmeshment Tactic · Extract · Control
 
-- The Erased ContributorPattern · Institutional & Systemic
+- The Erased Contributor Pattern · Institutional & Systemic
 
-- ExaggerationTactic · Confuse
+- Exaggeration Tactic · Confuse
 
-- The Exception ScriptPattern · Specialized Exploitation
+- The Exception Script Pattern · Specialized Exploitation
 
-- Exclusive MeaningTactic · Idealize
+- Exclusive Meaning Tactic · Idealize
 
-- Exit Prevention ArchitecturePattern · Exit Prevention & Entrapment
+- Exit Prevention Architecture Pattern · Exit Prevention & Entrapment
 
-- ExoticizationTactic · Devalue
+- Exoticization Tactic · Devalue
 
-- Experience ErasureTactic · Devalue
+- Experience Erasure Tactic · Devalue
 
-- The Expert Validation ShieldPattern · Accountability Evasion
+- The Expert Validation Shield Pattern · Accountability Evasion
 
-- Extinction BurstsTactic · Extract · Control
+- Extinction Bursts Tactic · Extract · Control
 
-- False AuthorityTactic · Confuse
+- False Authority Tactic · Confuse
 
-- False Consensus / Social Proof PressureTactic · Confuse
+- False Consensus / Social Proof Pressure Tactic · Confuse
 
-- False DilemmaTactic · Confuse
+- False Dilemma Tactic · Confuse
 
-- False EquivalenceTactic · Confuse
+- False Equivalence Tactic · Confuse
 
-- False Flag OperationsTactic · Confuse
+- False Flag Operations Tactic · Confuse
 
-- The False NarrativePattern · Reality Distortion & Perception Control
+- The False Narrative Pattern · Reality Distortion & Perception Control
 
-- False ReportsTactic · Extract · Control
+- False Reports Tactic · Extract · Control
 
-- The False Safe HarborPattern · Capture & Attachment
+- The False Safe Harbor Pattern · Capture & Attachment
 
-- Favor DebtTactic · Hook
+- Favor Debt Tactic · Hook
 
-- Fear InstallationTactic · Extract · Control
+- Fear Installation Tactic · Extract · Control
 
-- Feigned IgnoranceTactic · Confuse
+- Feigned Ignorance Tactic · Confuse
 
-- Financial ControlTactic · Extract · Control
+- Financial Control Tactic · Extract · Control
 
-- Financial Dependence by DesignTactic · Hook
+- Financial Dependence by Design Tactic · Hook
 
-- Financial EnmeshmentTactic · Hook
+- Financial Enmeshment Tactic · Hook
 
-- The Flying Monkey NetworkPattern · Social Warfare
+- The Flying Monkey Network Pattern · Social Warfare
 
-- Flying Monkeys / Proxy RecruitmentTactic · Isolate
+- Flying Monkeys / Proxy Recruitment Tactic · Isolate
 
-- Forced Confession / Self-Criticism RitualsTactic · Extract · Control
+- Forced Confession / Self-Criticism Rituals Tactic · Extract · Control
 
-- Forced ContinuityTactic · Hook
+- Forced Continuity Tactic · Hook
 
-- Forced DependencyPattern · Exit Prevention & Entrapment
+- Forced Dependency Pattern · Exit Prevention & Entrapment
 
-- Forced DependencyTactic · Extract · Control
+- Forced Dependency Tactic · Extract · Control
 
-- Forced Forgiveness / Weaponized ForgivenessTactic · Discard
+- Forced Forgiveness / Weaponized Forgiveness Tactic · Discard
 
-- Forced TeamingTactic · Idealize
+- Forced Teaming Tactic · Idealize
 
-- Forged Screenshots / Edited EvidenceTactic · Replace
+- Forged Screenshots / Edited Evidence Tactic · Replace
 
-- Frame Control / False FramingTactic · Confuse
+- Frame Control / False Framing Tactic · Confuse
 
-- The Frog in Boiling WaterPattern · Conditioning & Behavioral Shaping
+- The Frog in Boiling Water Pattern · Conditioning & Behavioral Shaping
 
-- Front-Person ExposureTactic · Isolate
+- Front-Person Exposure Tactic · Isolate
 
-- Future FakingTactic · Hook
+- Future Faking Tactic · Hook
 
-- The Gamification TrapPattern · Digital & Technological
+- The Gamification Trap Pattern · Digital & Technological
 
-- Gamified CompulsionTactic · Hook
+- Gamified Compulsion Tactic · Hook
 
-- The Gaslighting MachinePattern · Reality Distortion & Perception Control
+- The Gaslighting Machine Pattern · Reality Distortion & Perception Control
 
-- Gatekeeper GroomingTactic · Idealize
+- Gatekeeper Grooming Tactic · Idealize
 
-- GatekeepingTactic · Isolate
+- Gatekeeping Tactic · Isolate
 
-- The GauntletPattern · Specialized Exploitation
+- The Gauntlet Pattern · Specialized Exploitation
 
-- Ghosting as ControlTactic · Discard
+- Ghosting as Control Tactic · Discard
 
-- The Gifted Child WeaponizationPattern · Specialized Exploitation
+- The Gifted Child Weaponization Pattern · Specialized Exploitation
 
-- Gish Gallop / Firehose of FalsehoodTactic · Confuse
+- Gish Gallop / Firehose of Falsehood Tactic · Confuse
 
-- Golden BarsTactic · Hook
+- Golden Bars Tactic · Hook
 
-- The Golden CagePattern · Exit Prevention & Entrapment
+- The Golden Cage Pattern · Exit Prevention & Entrapment
 
-- Golden Child ElevationTactic · Idealize
+- Golden Child Elevation Tactic · Idealize
 
-- Golden HandcuffsPattern · Exit Prevention & Entrapment
+- Golden Handcuffs Pattern · Exit Prevention & Entrapment
 
-- Gotcha FramingTactic · Confuse
+- Gotcha Framing Tactic · Confuse
 
-- The Gratitude PrisonPattern · Capture & Attachment
+- The Gratitude Prison Pattern · Capture & Attachment
 
-- GroomingPattern · Capture & Attachment
+- Grooming Pattern · Capture & Attachment
 
-- Grooming Through PraiseTactic · Hook
+- Grooming Through Praise Tactic · Hook
 
-- The Guilt AnchorPattern · Exit Prevention & Entrapment
+- The Guilt Anchor Pattern · Exit Prevention & Entrapment
 
-- Guilt LegacyTactic · Replace
+- Guilt Legacy Tactic · Replace
 
-- Guilt-TrippingTactic · Extract · Control
+- Guilt-Tripping Tactic · Extract · Control
 
-- Half-Truth FramingTactic · Confuse
+- Half-Truth Framing Tactic · Confuse
 
-- Halo Effect ExploitationTactic · Hook
+- Halo Effect Exploitation Tactic · Hook
 
-- The Halo ShieldPattern · Accountability Evasion
+- The Halo Shield Pattern · Accountability Evasion
 
-- Harm to Pets or PropertyTactic · Extract · Control
+- Harm to Pets or Property Tactic · Extract · Control
 
-- Health SabotageTactic · Replace
+- Health Sabotage Tactic · Replace
 
-- Helicopter SurveillancePattern · Digital & Technological
+- Helicopter Surveillance Pattern · Digital & Technological
 
-- The Hierarchy Enforcement EnginePattern · Institutional & Systemic
+- The Hierarchy Enforcement Engine Pattern · Institutional & Systemic
 
-- Hoovering / Relief BaitTactic · Hook
+- Hoovering / Relief Bait Tactic · Hook
 
-- The Hostage ScenarioPattern · Exit Prevention & Entrapment
+- The Hostage Scenario Pattern · Exit Prevention & Entrapment
 
-- HR ShieldingTactic · Extract · Control
+- HR Shielding Tactic · Extract · Control
 
-- Humiliation RitualsTactic · Discard
+- Humiliation Rituals Tactic · Discard
 
-- "I Know Best" Paternalism / Velvet Glove ControlTactic · Extract · Control
+- "I Know Best" Paternalism / Velvet Glove Control Tactic · Extract · Control
 
-- Identity AuditingTactic · Idealize
+- Identity Auditing Tactic · Idealize
 
-- Identity HookingTactic · Hook
+- Identity Hooking Tactic · Hook
 
-- The Identity LockPattern · Exit Prevention & Entrapment
+- The Identity Lock Pattern · Exit Prevention & Entrapment
 
-- The Identity Replacement ProgramPattern · Identity & Psychological Destruction
+- The Identity Replacement Program Pattern · Identity & Psychological Destruction
 
-- Identity-Based IsolationTactic · Isolate
+- Identity-Based Isolation Tactic · Isolate
 
-- Immersive Manipulation (VR/AR)Tactic · Confuse
+- Immersive Manipulation (VR/AR) Tactic · Confuse
 
-- Impossible MetricsTactic · Devalue
+- Impossible Metrics Tactic · Devalue
 
-- The Impossible StandardPattern · Conditioning & Behavioral Shaping
+- The Impossible Standard Pattern · Conditioning & Behavioral Shaping
 
-- Incident SiloingTactic · Isolate
+- Incident Siloing Tactic · Isolate
 
-- Individualization of Systemic IssuesTactic · Confuse
+- Individualization of Systemic Issues Tactic · Confuse
 
-- InfantilizationTactic · Replace
+- Infantilization Tactic · Replace
 
-- Information LaunderingTactic · Confuse
+- Information Laundering Tactic · Confuse
 
-- The Information LaundromatPattern · Reality Distortion & Perception Control
+- The Information Laundromat Pattern · Reality Distortion & Perception Control
 
-- Initiative ChurnTactic · Extract · Control
+- Initiative Churn Tactic · Extract · Control
 
-- Institutional CaptureTactic · Extract · Control
+- Institutional Capture Tactic · Extract · Control
 
-- Intermittent Reinforcement / Push-PullTactic · Devalue
+- Intermittent Reinforcement / Push-Pull Tactic · Devalue
 
-- InterrogationTactic · Extract · Control
+- Interrogation Tactic · Extract · Control
 
-- Interruption PatternsTactic · Isolate
+- Interruption Patterns Tactic · Isolate
 
-- Intimate Image AbuseTactic · Replace
+- Intimate Image Abuse Tactic · Replace
 
-- IntimidationTactic · Extract · Control
+- Intimidation Tactic · Extract · Control
 
-- The Investigation TheaterPattern · Accountability Evasion
+- The Investigation Theater Pattern · Accountability Evasion
 
-- The Isolated Incident QuarantinePattern · Accountability Evasion
+- The Isolated Incident Quarantine Pattern · Accountability Evasion
 
-- IsolationTactic · Isolate
+- Isolation Tactic · Isolate
 
-- The Isolation CampaignPattern · Social Warfare
+- The Isolation Campaign Pattern · Social Warfare
 
-- Just Asking QuestionsTactic · Confuse
+- Just Asking Questions Tactic · Confuse
 
-- Kafka TrappingTactic · Confuse
+- Kafka Trapping Tactic · Confuse
 
-- Knowledge WeaponizationPattern · Institutional & Systemic
+- Knowledge Weaponization Pattern · Institutional & Systemic
 
-- Labeling as Identity WarfareTactic · Devalue
+- Labeling as Identity Warfare Tactic · Devalue
 
-- Labor ExtractionTactic · Extract · Control
+- Labor Extraction Tactic · Extract · Control
 
-- Language LaunderingTactic · Confuse
+- Language Laundering Tactic · Confuse
 
-- The Learned Helplessness MachinePattern · Conditioning & Behavioral Shaping
+- The Learned Helplessness Machine Pattern · Conditioning & Behavioral Shaping
 
-- Learned SilencePattern · Conditioning & Behavioral Shaping
+- Learned Silence Pattern · Conditioning & Behavioral Shaping
 
-- Legal / Administrative ThreatsTactic · Extract · Control
+- Legal / Administrative Threats Tactic · Extract · Control
 
-- Legal AbuseTactic · Discard
+- Legal Abuse Tactic · Discard
 
-- Legitimizing Paltry ContributionsTactic · Hook
+- Legitimizing Paltry Contributions Tactic · Hook
 
-- Liability ReframingTactic · Extract · Control
+- Liability Reframing Tactic · Extract · Control
 
-- Limited HangoutTactic · Confuse
+- Limited Hangout Tactic · Confuse
 
-- Loaded LanguageTactic · Confuse
+- Loaded Language Tactic · Confuse
 
-- Loan-Sharking GiftsTactic · Idealize
+- Loan-Sharking Gifts Tactic · Idealize
 
-- Location TrackingTactic · Extract · Control
+- Location Tracking Tactic · Extract · Control
 
-- The Long ConPattern · Digital & Technological
+- The Long Con Pattern · Digital & Technological
 
-- Love BombingTactic · Idealize
+- Love Bombing Tactic · Idealize
 
-- Loyalty BindsTactic · Extract · Control
+- Loyalty Binds Tactic · Extract · Control
 
-- The Loyalty TestPattern · Conditioning & Behavioral Shaping
+- The Loyalty Test Pattern · Conditioning & Behavioral Shaping
 
-- Loyalty TestingTactic · Hook
+- Loyalty Testing Tactic · Hook
 
-- The Loyalty TrapPattern · Exit Prevention & Entrapment
+- The Loyalty Trap Pattern · Exit Prevention & Entrapment
 
-- Lying by Omission / Gaslighting by OmissionTactic · Confuse
+- Lying by Omission / Gaslighting by Omission Tactic · Confuse
 
-- Malicious ComplianceTactic · Confuse
+- Malicious Compliance Tactic · Confuse
 
-- Managed ExitTactic · Discard
+- Managed Exit Tactic · Discard
 
-- "Managed Out" Through ExhaustionTactic · Extract · Control
+- "Managed Out" Through Exhaustion Tactic · Extract · Control
 
-- Managed PerceptionTactic · Extract · Control
+- Managed Perception Tactic · Extract · Control
 
-- Manufactured ClosureTactic · Discard
+- Manufactured Closure Tactic · Discard
 
-- Manufactured ConsensusPattern · Social Warfare
+- Manufactured Consensus Pattern · Social Warfare
 
-- Manufactured ConsentTactic · Extract · Control
+- Manufactured Consent Tactic · Extract · Control
 
-- Manufactured Crisis BondingPattern · Identity & Psychological Destruction
+- Manufactured Crisis Bonding Pattern · Identity & Psychological Destruction
 
-- Manufactured DestinyTactic · Idealize
+- Manufactured Destiny Tactic · Idealize
 
-- Manufactured IntimacyTactic · Idealize
+- Manufactured Intimacy Tactic · Idealize
 
-- Manufactured ScarcityTactic · Hook
+- Manufactured Scarcity Tactic · Hook
 
-- Manufactured UrgencyTactic · Hook
+- Manufactured Urgency Tactic · Hook
 
-- Martyrdom DisplayTactic · Hook
+- Martyrdom Display Tactic · Hook
 
-- Maternal GatekeepingTactic · Replace
+- Maternal Gatekeeping Tactic · Replace
 
-- The Meaning HijackPattern · Reality Distortion & Perception Control
+- The Meaning Hijack Pattern · Reality Distortion & Perception Control
 
-- The Memory HolePattern · Reality Distortion & Perception Control
+- The Memory Hole Pattern · Reality Distortion & Perception Control
 
-- Meta-GaslightingTactic · Confuse
+- Meta-Gaslighting Tactic · Confuse
 
-- Metric MaskingTactic · Confuse
+- Metric Masking Tactic · Confuse
 
-- Metric-Mission SubstitutionTactic · Extract · Control
+- Metric-Mission Substitution Tactic · Extract · Control
 
-- MicromanagementTactic · Extract · Control
+- Micromanagement Tactic · Extract · Control
 
-- MinimizationTactic · Devalue
+- Minimization Tactic · Devalue
 
-- The Mirror HookPattern · Capture & Attachment
+- The Mirror Hook Pattern · Capture & Attachment
 
-- Mirroring-on-DemandTactic · Idealize
+- Mirroring-on-Demand Tactic · Idealize
 
-- MobbingPattern · Social Warfare
+- Mobbing Pattern · Social Warfare
 
-- Mobility ControlTactic · Extract · Control
+- Mobility Control Tactic · Extract · Control
 
-- The Mood WeatherPattern · Conditioning & Behavioral Shaping
+- The Mood Weather Pattern · Conditioning & Behavioral Shaping
 
-- Moral DisengagementTactic · Confuse
+- Moral Disengagement Tactic · Confuse
 
-- Moral FramingTactic · Extract · Control
+- Moral Framing Tactic · Extract · Control
 
-- Moral Licensing / Strategic PhilanthropyTactic · Extract · Control
+- Moral Licensing / Strategic Philanthropy Tactic · Extract · Control
 
-- Moral Outrage as WeaponTactic · Extract · Control
+- Moral Outrage as Weapon Tactic · Extract · Control
 
-- Motivation DisplacementTactic · Extract · Control
+- Motivation Displacement Tactic · Extract · Control
 
-- Motte-and-BaileyTactic · Confuse
+- Motte-and-Bailey Tactic · Confuse
 
-- Moving GoalpostsTactic · Devalue
+- Moving Goalposts Tactic · Devalue
 
-- Moving-in-SilenceTactic · Extract · Control
+- Moving-in-Silence Tactic · Extract · Control
 
-- Mystical ManipulationTactic · Hook
+- Mystical Manipulation Tactic · Hook
 
-- Name-Calling Disguised as HumorTactic · Devalue
+- Name-Calling Disguised as Humor Tactic · Devalue
 
-- Narrative MonopolyTactic · Extract · Control
+- Narrative Monopoly Tactic · Extract · Control
 
-- The NDA SilencerPattern · Accountability Evasion
+- The NDA Silencer Pattern · Accountability Evasion
 
-- Negative Reinforcement TrapsTactic · Extract · Control
+- Negative Reinforcement Traps Tactic · Extract · Control
 
-- NeggingTactic · Devalue
+- Negging Tactic · Devalue
 
-- Non-Apology ApologiesTactic · Confuse
+- Non-Apology Apologies Tactic · Confuse
 
-- Normalization / Overton Window ManipulationTactic · Confuse
+- Normalization / Overton Window Manipulation Tactic · Confuse
 
-- The Normalization EnginePattern · Conditioning & Behavioral Shaping
+- The Normalization Engine Pattern · Conditioning & Behavioral Shaping
 
-- The Obedience LadderPattern · Conditioning & Behavioral Shaping
+- The Obedience Ladder Pattern · Conditioning & Behavioral Shaping
 
-- Obedience TrainingPattern · Conditioning & Behavioral Shaping
+- Obedience Training Pattern · Conditioning & Behavioral Shaping
 
-- ObjectificationTactic · Devalue
+- Objectification Tactic · Devalue
 
-- Obligation ContractsTactic · Hook
+- Obligation Contracts Tactic · Hook
 
-- Obligation HooksTactic · Hook
+- Obligation Hooks Tactic · Hook
 
-- The Obligation WebPattern · Exit Prevention & Entrapment
+- The Obligation Web Pattern · Exit Prevention & Entrapment
 
-- Omnipresence / Demonstrating OmnipotenceTactic · Extract · Control
+- Omnipresence / Demonstrating Omnipotence Tactic · Extract · Control
 
-- Online Reputation AnnihilationPattern · Digital & Technological
+- Online Reputation Annihilation Pattern · Digital & Technological
 
-- OrbitingTactic · Replace
+- Orbiting Tactic · Replace
 
-- OstracismTactic · Isolate
+- Ostracism Tactic · Isolate
 
-- Overcorrection DemandsTactic · Extract · Control
+- Overcorrection Demands Tactic · Extract · Control
 
-- Pacing and LeadingTactic · Idealize
+- Pacing and Leading Tactic · Idealize
 
-- Paid SilenceTactic · Discard
+- Paid Silence Tactic · Discard
 
-- The Paper CagePattern · Exit Prevention & Entrapment
+- The Paper Cage Pattern · Exit Prevention & Entrapment
 
-- The Paper Trail AmbushPattern · Institutional & Systemic
+- The Paper Trail Ambush Pattern · Institutional & Systemic
 
-- The Paper Trail FabricationPattern · Accountability Evasion
+- The Paper Trail Fabrication Pattern · Accountability Evasion
 
-- Paper-Trail TrapsTactic · Extract · Control
+- Paper-Trail Traps Tactic · Extract · Control
 
-- Parasocial Manipulation EngineeringTactic · Hook
+- Parasocial Manipulation Engineering Tactic · Hook
 
-- The Parent SilencerPattern · Specialized Exploitation
+- The Parent Silencer Pattern · Specialized Exploitation
 
-- ParentificationTactic · Replace
+- Parentification Tactic · Replace
 
-- Participation PenaltyTactic · Isolate
+- Participation Penalty Tactic · Isolate
 
-- Pavlovian ConditioningPattern · Conditioning & Behavioral Shaping
+- Pavlovian Conditioning Pattern · Conditioning & Behavioral Shaping
 
-- Pedestal Ploy / The Exception ScriptTactic · Idealize
+- Pedestal Ploy / The Exception Script Tactic · Idealize
 
-- The Perfectionism TrapPattern · Conditioning & Behavioral Shaping
+- The Perfectionism Trap Pattern · Conditioning & Behavioral Shaping
 
-- Performance ExtractionPattern · Conditioning & Behavioral Shaping
+- Performance Extraction Pattern · Conditioning & Behavioral Shaping
 
-- Performance Framework ManipulationTactic · Devalue
+- Performance Framework Manipulation Tactic · Devalue
 
-- Performance MonitoringTactic · Extract · Control
+- Performance Monitoring Tactic · Extract · Control
 
-- The Performative AllyPattern · Specialized Exploitation
+- The Performative Ally Pattern · Specialized Exploitation
 
-- Performative Allyship / False SolidarityTactic · Idealize
+- Performative Allyship / False Solidarity Tactic · Idealize
 
-- Performative Public Affection / Dr. Jekyll and Mr. HydeTactic · Idealize
+- Performative Public Affection / Dr. Jekyll and Mr. Hyde Tactic · Idealize
 
-- Performative ReceptionTactic · Idealize
+- Performative Reception Tactic · Idealize
 
-- Persistent NaggingTactic · Hook
+- Persistent Nagging Tactic · Hook
 
-- PerspecticideTactic · Confuse
+- Perspecticide Tactic · Confuse
 
-- The Perspective EraserPattern · Identity & Psychological Destruction
+- The Perspective Eraser Pattern · Identity & Psychological Destruction
 
-- Perspective PoisoningPattern · Reality Distortion & Perception Control
+- Perspective Poisoning Pattern · Reality Distortion & Perception Control
 
-- The Phantom EquityPattern · Exit Prevention & Entrapment
+- The Phantom Equity Pattern · Exit Prevention & Entrapment
 
-- Phobia Indoctrination / CatastrophizingTactic · Extract · Control
+- Phobia Indoctrination / Catastrophizing Tactic · Extract · Control
 
-- The Pile-On EnginePattern · Social Warfare
+- The Pile-On Engine Pattern · Social Warfare
 
-- Pile-Ons / BrigadingTactic · Isolate
+- Pile-Ons / Brigading Tactic · Isolate
 
-- Pity PlaysTactic · Discard
+- Pity Plays Tactic · Discard
 
-- The Platform Lock-InPattern · Digital & Technological
+- The Platform Lock-In Pattern · Digital & Technological
 
-- Platform MigrationTactic · Hook
+- Platform Migration Tactic · Hook
 
-- Plausible DeniabilityTactic · Isolate
+- Plausible Deniability Tactic · Isolate
 
-- PocketingTactic · Hook
+- Pocketing Tactic · Hook
 
-- Policy as ProofTactic · Confuse
+- Policy as Proof Tactic · Confuse
 
-- The Policy ShieldPattern · Accountability Evasion
+- The Policy Shield Pattern · Accountability Evasion
 
-- "Polite Hostile" EnvironmentsTactic · Isolate
+- "Polite Hostile" Environments Tactic · Isolate
 
-- The Positivity MuzzlePattern · Conditioning & Behavioral Shaping
+- The Positivity Muzzle Pattern · Conditioning & Behavioral Shaping
 
-- The Praise LeashPattern · Conditioning & Behavioral Shaping
+- The Praise Leash Pattern · Conditioning & Behavioral Shaping
 
-- Predictive TrackingTactic · Extract · Control
+- Predictive Tracking Tactic · Extract · Control
 
-- Preemptive Accusation / Complaint WeaponizationTactic · Confuse
+- Preemptive Accusation / Complaint Weaponization Tactic · Confuse
 
-- Premature ExclusivityTactic · Hook
+- Premature Exclusivity Tactic · Hook
 
-- Premature Trust ExtractionTactic · Idealize
+- Premature Trust Extraction Tactic · Idealize
 
-- Premature Vulnerability / Trauma DumpingTactic · Idealize
+- Premature Vulnerability / Trauma Dumping Tactic · Idealize
 
-- Priming / Narrative SeedingTactic · Confuse
+- Priming / Narrative Seeding Tactic · Confuse
 
-- Process ExhaustionTactic · Extract · Control
+- Process Exhaustion Tactic · Extract · Control
 
-- Professional DestructionPattern · Institutional & Systemic
+- Professional Destruction Pattern · Institutional & Systemic
 
-- ProjectionTactic · Confuse
+- Projection Tactic · Confuse
 
-- Pseudo-ConsultationTactic · Extract · Control
+- Pseudo-Consultation Tactic · Extract · Control
 
-- Pseudo-LogicTactic · Confuse
+- Pseudo-Logic Tactic · Confuse
 
-- Pseudo-Profundity / Intellectual IntimidationTactic · Confuse
+- Pseudo-Profundity / Intellectual Intimidation Tactic · Confuse
 
-- Psychological Identity TheftPattern · Identity & Psychological Destruction
+- Psychological Identity Theft Pattern · Identity & Psychological Destruction
 
-- The Public BreakingPattern · Social Warfare
+- The Public Breaking Pattern · Social Warfare
 
-- Public ExposureTactic · Discard
+- Public Exposure Tactic · Discard
 
-- The Public Shaming RitualPattern · Social Warfare
+- The Public Shaming Ritual Pattern · Social Warfare
 
-- Punishment by ProxyTactic · Extract · Control
+- Punishment by Proxy Tactic · Extract · Control
 
-- Punishment of BoundariesTactic · Devalue
+- Punishment of Boundaries Tactic · Devalue
 
-- Punitive TransferTactic · Discard
+- Punitive Transfer Tactic · Discard
 
-- Rage as RegulationTactic · Extract · Control
+- Rage as Regulation Tactic · Extract · Control
 
-- Reality ReplacementPattern · Reality Distortion & Perception Control
+- Reality Replacement Pattern · Reality Distortion & Perception Control
 
-- Record ErasureTactic · Discard
+- Record Erasure Tactic · Discard
 
-- The Recursive TrapPattern · Specialized Exploitation
+- The Recursive Trap Pattern · Specialized Exploitation
 
-- Repetition as TruthTactic · Confuse
+- Repetition as Truth Tactic · Confuse
 
-- Replacement DisplayTactic · Discard
+- Replacement Display Tactic · Discard
 
-- Reproductive CoercionTactic · Extract · Control
+- Reproductive Coercion Tactic · Extract · Control
 
-- The Reputation AssassinationPattern · Social Warfare
+- The Reputation Assassination Pattern · Social Warfare
 
-- Reputation BraidingTactic · Hook
+- Reputation Braiding Tactic · Hook
 
-- Reputation HijackingTactic · Isolate
+- Reputation Hijacking Tactic · Isolate
 
-- The Reputation HostagePattern · Exit Prevention & Entrapment
+- The Reputation Hostage Pattern · Exit Prevention & Entrapment
 
-- The Rescue HookTactic · Idealize
+- The Rescue Hook Tactic · Idealize
 
-- Rescuer PositioningTactic · Idealize
+- Rescuer Positioning Tactic · Idealize
 
-- The Resource Extraction PipelinePattern · Institutional & Systemic
+- The Resource Extraction Pipeline Pattern · Institutional & Systemic
 
-- Resource Sabotage / Sabotaging SuccessTactic · Extract · Control
+- Resource Sabotage / Sabotaging Success Tactic · Extract · Control
 
-- Response-Time PolicingTactic · Extract · Control
+- Response-Time Policing Tactic · Extract · Control
 
-- Retroactive JustificationTactic · Confuse
+- Retroactive Justification Tactic · Confuse
 
-- Reverse PsychologyTactic · Confuse
+- Reverse Psychology Tactic · Confuse
 
-- Revisionist HistoryTactic · Confuse
+- Revisionist History Tactic · Confuse
 
-- The Reward MazePattern · Conditioning & Behavioral Shaping
+- The Reward Maze Pattern · Conditioning & Behavioral Shaping
 
-- The Rigged GamePattern · Conditioning & Behavioral Shaping
+- The Rigged Game Pattern · Conditioning & Behavioral Shaping
 
-- Ritualized ExhaustionTactic · Extract · Control
+- Ritualized Exhaustion Tactic · Extract · Control
 
-- Role AssignmentTactic · Extract · Control
+- Role Assignment Tactic · Extract · Control
 
-- Role Reversal TrapsTactic · Confuse
+- Role Reversal Traps Tactic · Confuse
 
-- The RoomPattern · Conditioning & Behavioral Shaping
+- The Room Pattern · Conditioning & Behavioral Shaping
 
-- "Sacred Duty" Manipulation / Mission FramingTactic · Hook
+- "Sacred Duty" Manipulation / Mission Framing Tactic · Hook
 
-- Sacred ScienceTactic · Extract · Control
+- Sacred Science Tactic · Extract · Control
 
-- The Savior TrapPattern · Capture & Attachment
+- The Savior Trap Pattern · Capture & Attachment
 
-- The Scapegoat FunnelPattern · Accountability Evasion
+- The Scapegoat Funnel Pattern · Accountability Evasion
 
-- The Scapegoat MachinePattern · Identity & Psychological Destruction
+- The Scapegoat Machine Pattern · Identity & Psychological Destruction
 
-- ScapegoatingTactic · Devalue
+- Scapegoating Tactic · Devalue
 
-- Self-Fulfilling PredictionTactic · Confuse
+- Self-Fulfilling Prediction Tactic · Confuse
 
-- Semantic Erosion / Meaning DilutionTactic · Confuse
+- Semantic Erosion / Meaning Dilution Tactic · Confuse
 
-- Semantic TrapsTactic · Confuse
+- Semantic Traps Tactic · Confuse
 
-- Sexual CoercionTactic · Extract · Control
+- Sexual Coercion Tactic · Extract · Control
 
-- Shame InstallationTactic · Devalue
+- Shame Installation Tactic · Devalue
 
-- Shared Secret BindingTactic · Hook
+- Shared Secret Binding Tactic · Hook
 
-- Silence as PolicyTactic · Extract · Control
+- Silence as Policy Tactic · Extract · Control
 
-- The Silence TrainingPattern · Conditioning & Behavioral Shaping
+- The Silence Training Pattern · Conditioning & Behavioral Shaping
 
-- Silent CoalitionsTactic · Isolate
+- Silent Coalitions Tactic · Isolate
 
-- Sleep DeprivationTactic · Extract · Control
+- Sleep Deprivation Tactic · Extract · Control
 
-- Smart-Home CoercionTactic · Replace
+- Smart-Home Coercion Tactic · Replace
 
-- Smear CampaignsTactic · Isolate
+- Smear Campaigns Tactic · Isolate
 
-- The Smear-and-ReplacePattern · Social Warfare
+- The Smear-and-Replace Pattern · Social Warfare
 
-- Social Currency ManipulationPattern · Social Warfare
+- Social Currency Manipulation Pattern · Social Warfare
 
-- Social DeathPattern · Social Warfare
+- Social Death Pattern · Social Warfare
 
-- Social EngineeringTactic · Idealize
+- Social Engineering Tactic · Idealize
 
-- Social MappingTactic · Isolate
+- Social Mapping Tactic · Isolate
 
-- The Social Proof TrapPattern · Social Warfare
+- The Social Proof Trap Pattern · Social Warfare
 
-- The Soft SellPattern · Capture & Attachment
+- The Soft Sell Pattern · Capture & Attachment
 
-- Solution TheaterTactic · Confuse
+- Solution Theater Tactic · Confuse
 
-- SplittingTactic · Confuse
+- Splitting Tactic · Confuse
 
-- Status ThreatsTactic · Extract · Control
+- Status Threats Tactic · Extract · Control
 
-- The Statute of Limitations ExploitPattern · Accountability Evasion
+- The Statute of Limitations Exploit Pattern · Accountability Evasion
 
-- Stigma MarkingTactic · Devalue
+- Stigma Marking Tactic · Devalue
 
-- Stochastic Harassment DirectionTactic · Isolate
+- Stochastic Harassment Direction Tactic · Isolate
 
-- StonewallingTactic · Confuse
+- Stonewalling Tactic · Confuse
 
-- Strategic Apathy / Weaponized IndifferenceTactic · Devalue
+- Strategic Apathy / Weaponized Indifference Tactic · Devalue
 
-- Strategic Chaos / Crisis ManufacturingTactic · Extract · Control
+- Strategic Chaos / Crisis Manufacturing Tactic · Extract · Control
 
-- Strategic DelayTactic · Extract · Control
+- Strategic Delay Tactic · Extract · Control
 
-- Strategic LeakingTactic · Confuse
+- Strategic Leaking Tactic · Confuse
 
-- Strategic TimingTactic · Extract · Control
+- Strategic Timing Tactic · Extract · Control
 
-- Structural UnderfundingTactic · Extract · Control
+- Structural Underfunding Tactic · Extract · Control
 
-- The Student Athlete ExtractionPattern · Specialized Exploitation
+- The Student Athlete Extraction Pattern · Specialized Exploitation
 
-- Sudden DevaluationTactic · Discard
+- Sudden Devaluation Tactic · Discard
 
-- Sunk Cost ExploitationTactic · Hook
+- Sunk Cost Exploitation Tactic · Hook
 
-- The Sunk Cost PrisonPattern · Exit Prevention & Entrapment
+- The Sunk Cost Prison Pattern · Exit Prevention & Entrapment
 
-- Support System ExhaustionTactic · Isolate
+- Support System Exhaustion Tactic · Isolate
 
-- Surveillance ArchitecturePattern · Digital & Technological
+- Surveillance Architecture Pattern · Digital & Technological
 
-- SwattingTactic · Discard
+- Swatting Tactic · Discard
 
-- The Synthetic StormPattern · Digital & Technological
+- The Synthetic Storm Pattern · Digital & Technological
 
-- Systemic EntrapmentPattern · Institutional & Systemic
+- Systemic Entrapment Pattern · Institutional & Systemic
 
-- Target SelectionTactic · Idealize
+- Target Selection Tactic · Idealize
 
-- That's-Not-AllTactic · Hook
+- That's-Not-All Tactic · Hook
 
-- Thought-Stopping ClichésTactic · Confuse
+- Thought-Stopping Clichés Tactic · Confuse
 
-- Time ControlTactic · Extract · Control
+- Time Control Tactic · Extract · Control
 
-- Time TheftTactic · Devalue
+- Time Theft Tactic · Devalue
 
-- TokenismTactic · Idealize
+- Tokenism Tactic · Idealize
 
-- Tone PolicingTactic · Devalue
+- Tone Policing Tactic · Devalue
 
-- The Total InstitutionPattern · Institutional & Systemic
+- The Total Institution Pattern · Institutional & Systemic
 
-- Toxic Positivity / Weaponized OptimismTactic · Confuse
+- Toxic Positivity / Weaponized Optimism Tactic · Confuse
 
-- The Trauma Bond EnginePattern · Capture & Attachment
+- The Trauma Bond Engine Pattern · Capture & Attachment
 
-- TriangulationTactic · Isolate
+- Triangulation Tactic · Isolate
 
-- The Triangulation WebPattern · Social Warfare
+- The Triangulation Web Pattern · Social Warfare
 
-- UltimatumsTactic · Extract · Control
+- Ultimatums Tactic · Extract · Control
 
-- Uncorrected RecordTactic · Discard
+- Uncorrected Record Tactic · Discard
 
-- The Unwinnable ConversationPattern · Reality Distortion & Perception Control
+- The Unwinnable Conversation Pattern · Reality Distortion & Perception Control
 
-- Unwritten RulesTactic · Devalue
+- Unwritten Rules Tactic · Devalue
 
-- Vague Allegations with High ConsequencesTactic · Extract · Control
+- Vague Allegations with High Consequences Tactic · Extract · Control
 
-- Values-Fit PretextTactic · Discard
+- Values-Fit Pretext Tactic · Discard
 
-- Velvet Glove ControlPattern · Accountability Evasion
+- Velvet Glove Control Pattern · Accountability Evasion
 
-- The Velvet ThreatPattern · Accountability Evasion
+- The Velvet Threat Pattern · Accountability Evasion
 
-- Victim BlamingTactic · Confuse
+- Victim Blaming Tactic · Confuse
 
-- Visible ImpunityTactic · Discard
+- Visible Impunity Tactic · Discard
 
-- The Voluntary Departure RewritePattern · Accountability Evasion
+- The Voluntary Departure Rewrite Pattern · Accountability Evasion
 
-- Vulnerability WeaponizationTactic · Hook
+- Vulnerability Weaponization Tactic · Hook
 
-- Walking on EggshellsPattern · Conditioning & Behavioral Shaping
+- Walking on Eggshells Pattern · Conditioning & Behavioral Shaping
 
-- The WallPattern · Accountability Evasion
+- The Wall Pattern · Accountability Evasion
 
-- "We're Family" ErasureTactic · Idealize
+- "We're Family" Erasure Tactic · Idealize
 
-- Weaponized Generosity in PublicTactic · Idealize
+- Weaponized Generosity in Public Tactic · Idealize
 
-- The Weaponized Gift EconomyPattern · Specialized Exploitation
+- The Weaponized Gift Economy Pattern · Specialized Exploitation
 
-- Weaponized Inclusion / Strategic ContainmentTactic · Extract · Control
+- Weaponized Inclusion / Strategic Containment Tactic · Extract · Control
 
-- Weaponized IncompetenceTactic · Devalue
+- Weaponized Incompetence Tactic · Devalue
 
-- Weaponized Therapy LanguagePattern · Identity & Psychological Destruction
+- Weaponized Therapy Language Pattern · Identity & Psychological Destruction
 
-- Weaponized Therapy-SpeakTactic · Confuse
+- Weaponized Therapy-Speak Tactic · Confuse
 
-- The Wellness TrapPattern · Specialized Exploitation
+- The Wellness Trap Pattern · Specialized Exploitation
 
-- WhataboutismTactic · Confuse
+- Whataboutism Tactic · Confuse
 
-- The Whistleblower InversionPattern · Accountability Evasion
+- The Whistleblower Inversion Pattern · Accountability Evasion
 
-- Willful Blindness as ComplicityTactic · Confuse
+- Willful Blindness as Complicity Tactic · Confuse
 
-- Withholding / Silent TreatmentTactic · Devalue
+- Withholding / Silent Treatment Tactic · Devalue
 
-- Word SaladTactic · Confuse
+- Word Salad Tactic · Confuse
 
-- "You've Changed"Tactic · Devalue
+- "You've Changed" Tactic · Devalue

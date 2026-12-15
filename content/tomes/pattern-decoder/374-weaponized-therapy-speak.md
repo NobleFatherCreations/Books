@@ -5,7 +5,7 @@ chapter: 374
 title: "Weaponized Therapy-Speak"
 slug: "weaponized-therapy-speak"
 source_html: "instruments/playbook/site/weaponized-therapy-speak.html"
-word_count: 1048
+word_count: 1055
 key_concepts: ["What is Weaponized Therapy-Speak?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Therapy words used to shut you down
 
 Station 24 of 26 on the Dodging blame line.
 
-Code B 24Stage: ConfuseStandard tactic T116
+Code B 24 Stage: Confuse Standard tactic T116
 
 ## What is Weaponized Therapy-Speak?
 
@@ -140,15 +140,15 @@ Non-Apology Apology regrets your reaction without admitting what caused it. This
 
 Blame-Shifting says the problem is your fault in general terms, and here the blame arrives in expert vocabulary. Minimization says what happened was small, whereas this says your response to it is the symptom.
 
-Non-Apology ApologiesA statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
+Non-Apology Apologies A statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
 ## Where this comes up in the books
 

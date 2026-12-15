@@ -5,7 +5,7 @@ chapter: 362
 title: "Ultimatums"
 slug: "ultimatums"
 source_html: "instruments/playbook/site/ultimatums.html"
-word_count: 1160
+word_count: 1168
 key_concepts: ["Safety first","What is Ultimatums?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 36 of 53 on the Guilt, pressure and fear line.
 
-Code G 36Stage: ControlStandard tactic T255
+Code G 36 Stage: Control Standard tactic T255
 
 ## Safety first
 
@@ -148,17 +148,17 @@ A false dilemma hides options but need not threaten anything; an ultimatum alway
 
 Sunk cost leans on what has already been spent, where an ultimatum leans on what will be taken away next. The ultimatum is the one that says: do this, or lose that.
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Choice RestrictionSomeone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
+Choice Restriction Someone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
 
-Extinction BurstsA sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
+Extinction Bursts A sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
 
 ## Where this comes up in the books
 

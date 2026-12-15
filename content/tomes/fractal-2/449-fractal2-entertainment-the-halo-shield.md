@@ -5,7 +5,7 @@ chapter: 449
 title: "The Halo Shield"
 slug: "fractal2-entertainment-the-halo-shield"
 source_html: "library/fractal2/site/fractal2/entertainment/the-halo-shield.html"
-word_count: 3133
+word_count: 3138
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Accountability Evasion · 5 tactics
 
 in the music and entertainment industry
 
-- Halo Effect Exploitationstage 2
+- Halo Effect Exploitation stage 2
 
-- Confirmation Bias Exploitationstage 2
+- Confirmation Bias Exploitation stage 2
 
-- Performative Allyship / False Solidaritystage 1
+- Performative Allyship / False Solidarity stage 1
 
-- Moral Licensing / Strategic Philanthropystage 6
+- Moral Licensing / Strategic Philanthropy stage 6
 
-- Blame-Shiftingstage 4
+- Blame-Shifting stage 4
 
 Quick read 5 min · full pattern 13 min
 

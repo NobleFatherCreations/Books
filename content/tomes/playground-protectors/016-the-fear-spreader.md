@@ -5,18 +5,18 @@ chapter: 16
 title: "THE FEAR SPREADER"
 slug: "the-fear-spreader"
 source_html: "library/children/the-fear-spreader.html"
-word_count: 1779
+word_count: 1788
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-👻WORLD 2 · MISSION 15
+👻 WORLD 2 · MISSION 15
 
 # THE FEAR SPREADER
 
 A Guide to “Using Fear to Keep You in Line”
 
-In this mission:ShaelaJumby
+In this mission: Shaela Jumby
 
 For grown-ups, also known as: intimidation, threats, scare tactics
 
@@ -82,7 +82,7 @@ The delivery is almost always “I’m just saying” or “I’m just letting y
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Consequence Prediction — “If you do this, something bad will happen to you.”
+TRICKY MOVE Move #1: The Consequence Prediction — “If you do this, something bad will happen to you.”
 
 POWER-UP!
 
@@ -100,7 +100,7 @@ Say this
 
 The TRUTH BEAM shines not on Jumby but on the claim. Is it accurate? Usually it’s a partial truth or a possibility inflated to a certainty.
 
-TRICKY MOVEMove #2: The Reputation Threat — “Everyone will think of you as the one who tells.”
+TRICKY MOVE Move #2: The Reputation Threat — “Everyone will think of you as the one who tells.”
 
 POWER-UP!
 
@@ -116,7 +116,7 @@ Say this
 
 COURAGE SURGE doesn’t make the fear disappear. It makes the fear smaller than the reason.
 
-TRICKY MOVEMove #3: The Quiet Threat — calm, reasonable-sounding delivery of a consequence.
+TRICKY MOVE Move #3: The Quiet Threat — calm, reasonable-sounding delivery of a consequence.
 
 POWER-UP!
 
@@ -214,12 +214,12 @@ Write your answer down.
 
 Parent and child: Has fear ever stopped you from doing something you knew was right? What were you afraid of? Looking back, was that fear accurate? What would you tell your younger self about that moment?
 
-⭐Mission 15 complete!Next mission →
+⭐ Mission 15 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

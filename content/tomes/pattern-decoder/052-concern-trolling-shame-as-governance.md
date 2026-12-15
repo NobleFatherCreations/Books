@@ -5,7 +5,7 @@ chapter: 52
 title: "Concern Trolling / Shame-as-Governance"
 slug: "concern-trolling-shame-as-governance"
 source_html: "instruments/playbook/site/concern-trolling-shame-as-governance.html"
-word_count: 1015
+word_count: 1021
 key_concepts: ["What is Concern Trolling / Shame-as-Governance?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Fake worry used to push you
 
 Station 6 of 53 on the Guilt, pressure and fear line.
 
-Code G 06Stage: ControlStandard tactic T254
+Code G 06 Stage: Control Standard tactic T254
 
 ## What is Concern Trolling / Shame-as-Governance?
 
@@ -142,13 +142,13 @@ Flying Monkeys carry pressure on someone else’s behalf; concern trolling is de
 
 “We’re Family” Erasure cancels a limit by appeal to duty, and this one cancels it by appeal to worry for your own good.
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-“We’re Family” ErasureUsing family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
+“We’re Family” Erasure Using family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
 
-“I Know Best” Paternalism / Velvet Glove ControlOverriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
+“I Know Best” Paternalism / Velvet Glove Control Overriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
 
 ## Where this comes up in the books
 

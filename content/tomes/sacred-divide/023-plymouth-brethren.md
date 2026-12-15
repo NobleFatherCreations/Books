@@ -5,7 +5,7 @@ chapter: 23
 title: "Plymouth Brethren Christian Church (Exclusive Brethren)"
 slug: "plymouth-brethren"
 source_html: "library/faith/plymouth-brethren.html"
-word_count: 12389
+word_count: 12545
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The strongest objection, answered","What healthy looks like here","History"]
 media_cue: null
 ---
@@ -66,21 +66,21 @@ The whole page on one screen: how big Plymouth Brethren Christian Church (Exclus
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial(local UK meeting-hall trusts file public accounts, e.g. Preston Down Trust) 16
+- Accounts published Partial (local UK meeting-hall trusts file public accounts, e.g. Preston Down Trust) 16
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial(a policy exists and was strengthened on the Charity Commission's advice; its text is not published) 17
+- Safeguarding policy Partial (a policy exists and was strengthened on the Charity Commission's advice; its text is not published) 17
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordPartial(answered some questions on the record in 2025; declined others, citing legal proceedings) 18
+- Replies on record Partial (answered some questions on the record in 2025; declined others, citing legal proceedings) 18
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Recognition within the fellowship (succeeded his father)", and to who can remove its holder, "No procedure". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, allegations going to police first or a written removal procedure. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Recognition within the fellowship (succeeded his father)", and to who can remove its holder, "No procedure". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, allegations going to police first or a written removal procedure. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -112,7 +112,7 @@ Ruth is a composite drawn from documented patterns. No real person is depicted.
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -138,7 +138,7 @@ May a withdrawn parent eat with their children?
 
 Why this matters to you
 
-Try answering the unanswered question yourself: May a withdrawn parent eat with their children? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: May a withdrawn parent eat with their children? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -156,13 +156,13 @@ The church has more than 50,000 members, mainly in Australia, New Zealand, the U
 
 - In England the church accepted a deed of variation (a legal amendment to its trust deeds) committing its trusts to public benefit, including public access to worship 2.
 
-- Its UK meeting-hall trusts and its UK school charity file public accounts 1016.
+- Its UK meeting-hall trusts and its UK school charity file public accounts 10 16.
 
 - Some families stay in contact with relatives who have left, and the church says it issues no formal guidance on how families should respond 4.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -172,7 +172,7 @@ Before you read
 
 A dated timeline and a few moments where the direction changed. Dates matter because they show that most rules had a beginning. A rule that began in a particular year, for a particular reason, is a rule that can be examined, and sometimes retired.
 
-The Brethren movement began in Dublin and Plymouth in the 1820s–30s and split into Open and Exclusive branches in 1848. Among the Exclusives, a line of leaders centralized authority and intensified separation, especially under James Taylor Jr. (leader to 1970) 6. The leader's conduct in Aberdeen in July 1970, and the movement's refusal to investigate it, caused the largest schism in its history; in Scotland only about 200 of 3,000 members stayed with the leader 619. Bruce D. Hales, a Sydney businessman, has led since 2002, succeeding his father 1.
+The Brethren movement began in Dublin and Plymouth in the 1820s–30s and split into Open and Exclusive branches in 1848. Among the Exclusives, a line of leaders centralized authority and intensified separation, especially under James Taylor Jr. (leader to 1970) 6. The leader's conduct in Aberdeen in July 1970, and the movement's refusal to investigate it, caused the largest schism in its history; in Scotland only about 200 of 3,000 members stayed with the leader 6 19. Bruce D. Hales, a Sydney businessman, has led since 2002, succeeding his father 1.
 
 ### Timeline
 
@@ -184,7 +184,7 @@ Date | Event | Reading
 
 1959–70 | Separation is intensified under James Taylor Jr. 6 | Meals, associations and professions are restricted.
 
-Jul 1970 | The "Aberdeen incident" takes place, and many members leave; in Scotland only about 200 of 3,000 stay with the leader 619. | The leader's authority is protected by a refusal to investigate.
+Jul 1970 | The "Aberdeen incident" takes place, and many members leave; in Scotland only about 200 of 3,000 stay with the leader 6 19. | The leader's authority is protected by a refusal to investigate.
 
 2002 | Bruce D. Hales becomes leader 1. | He holds the top office today.
 
@@ -206,7 +206,7 @@ Year | Title | What happened | Why it matters
 
 1848 | The split | Separation becomes doctrine. | It is the founding choice.
 
-1970 | Aberdeen | Many members leave over the leader's conduct; in Scotland about 200 of 3,000 stay with him 619. | The leader is protected; the members leave.
+1970 | Aberdeen | Many members leave over the leader's conduct; in Scotland about 200 of 3,000 stay with him 6 19. | The leader is protected; the members leave.
 
 2014 | The regulator | A regulator extracts public-benefit changes 2. | The state's leverage is charitable status.
 
@@ -226,7 +226,7 @@ The Exclusive branch led by Bruce D. Hales is the Plymouth Brethren Christian Ch
 
 Branch | Where | What differs on this page's questions
 
-Plymouth Brethren Christian Church (Hales) | It is present in Australia, New Zealand, the UK and the Americas and has more than 50,000 members 1. | It has had one worldwide leader since 2002, and it practices separation, "shutting up" (temporary suspension) and "withdrawal" (excommunication) 14.
+Plymouth Brethren Christian Church (Hales) | It is present in Australia, New Zealand, the UK and the Americas and has more than 50,000 members 1. | It has had one worldwide leader since 2002, and it practices separation, "shutting up" (temporary suspension) and "withdrawal" (excommunication) 1 4.
 
 Other Exclusive groups | They are small fellowships formed in the 1970 split 6. | Many people left over the leader's conduct in Aberdeen and the refusal to investigate it 6.
 
@@ -258,7 +258,7 @@ The organizational chart: how many people and institutions there are, where auth
 
 ### Authority
 
-- A single worldwide leader, called within the fellowship the "Man of God" 15, whose ministry (his teaching) is authoritative.
+- A single worldwide leader, called within the fellowship the "Man of God" 1 5, whose ministry (his teaching) is authoritative.
 
 - Local assemblies (congregations) are under adult men, who are called "priests", and discipline is carried out locally 4.
 
@@ -276,7 +276,7 @@ Worldwide leader | Bruce D. Hales, since 2002 1 | He was recognized within the f
 
 Entity | Type | Holder | Holds | Sector | Receipt
 
-The leader ("Man of God") | Spiritual apex | Bruce D. Hales, since 2002 1 | Authoritative ministry | Every assembly | INVESTIGATIVE REPORT 15
+The leader ("Man of God") | Spiritual apex | Bruce D. Hales, since 2002 1 | Authoritative ministry | Every assembly | INVESTIGATIVE REPORT 1 5
 
 UBT | Business services | Network | About 3,000 connected companies 5 | Your livelihood | INVESTIGATIVE REPORT
 
@@ -302,9 +302,9 @@ England & Wales | Charities must show public benefit 2 | The Charity Commission 
 
 Australia — elections | Campaign material must be authorized 8 | The Electoral Commission examined seven pamphlets and ads linked to the Brethren in 2004 and found the spending disclosed in a third-party return, with no outstanding obligation 8
 
-Australia — tax | The Taxation Office can raid and audit 9 | It raided businesses associated with the church's business-services firm on 19 March 2024 920
+Australia — tax | The Taxation Office can raid and audit 9 | It raided businesses associated with the church's business-services firm on 19 March 2024 9 20
 
-Australia — schools | OneSchool Global's entities are registered charities and receive public funds 7 | In 2024 a senator asked the National Audit Office to review those funds; it declined to include the audit in its 2024–25 work program 721
+Australia — schools | OneSchool Global's entities are registered charities and receive public funds 7 | In 2024 a senator asked the National Audit Office to review those funds; it declined to include the audit in its 2024–25 work program 7 21
 
 New Zealand | Electoral law governs campaign material 3. | Pamphlets attacking Labour and the Greens were distributed in 2005 without disclosed origin 3
 
@@ -328,11 +328,11 @@ Where the money comes from, how each flow is justified, how it can be used to co
 
 - A business network. The ABC's Four Corners (2025) described an internationally connected network of about 3,000 companies centered on UBT (Universal Business Team), a member-business services firm. The church's own material has put combined member-business turnover at about A$22 billion a year 5.
 
-- Australian Taxation Office raid. The ATO raided businesses associated with UBT on 19 March 2024 920.
+- Australian Taxation Office raid. The ATO raided businesses associated with UBT on 19 March 2024 9 20.
 
 - Charitable status. Gospel-hall trusts hold meeting property. In England, the Charity Commission refused the Preston Down Trust registration in June 2012 for insufficient public benefit, then registered it in January 2014 after the trust adopted a deed of variation 2.
 
-- Schools. OneSchool Global runs schools for members' children; its Australian entities are registered charities 7. In July 2024 a senator asked the Australian National Audit Office (ANAO) to review the public funds allocated to OneSchool Global; in August 2024 the Acting Auditor-General declined to include the audit in the 2024–25 work program 721.
+- Schools. OneSchool Global runs schools for members' children; its Australian entities are registered charities 7. In July 2024 a senator asked the Australian National Audit Office (ANAO) to review the public funds allocated to OneSchool Global; in August 2024 the Acting Auditor-General declined to include the audit in the 2024–25 work program 7 21.
 
 - Relief. The Rapid Relief Team is a visible public-good arm 4.
 
@@ -344,9 +344,9 @@ UBT and the business network | Its stated purpose is business support. | It conn
 
 Gospel-hall trusts | They hold property for worship. | The property is charity-registered and held under deeds 2. | The fellowship benefits.
 
-OneSchool Global | Its stated purpose is education. | Children are schooled inside the fellowship, and an audit of its public funds was requested in 2024 and declined 721. | The fellowship benefits.
+OneSchool Global | Its stated purpose is education. | Children are schooled inside the fellowship, and an audit of its public funds was requested in 2024 and declined 7 21. | The fellowship benefits.
 
-Campaign material | No purpose is stated. | It seeks influence on elections 38. | The fellowship's policy interests benefit.
+Campaign material | No purpose is stated. | It seeks influence on elections 3 8. | The fellowship's policy interests benefit.
 
 ### Money in numbers
 
@@ -374,7 +374,7 @@ Rules with a history. Each card asks the same three questions: what was this rul
 
 - Separation from evil - Origin: The rule comes from 2 Timothy 2 and 19th-century Brethren ecclesiology (teaching on the nature of the church), and it was intensified from 1959 6. - Then: It protected the purity of the fellowship. - Expired? Applied to one's own withdrawn children, it becomes family separation 5. - Benefits now: The rule sustains the fellowship's cohesion and the cost of leaving it.
 
-- A single worldwide leader - Origin: Authority was centralized in the 20th century under the Taylors and is now held by the Hales family 16. - Then: It secured unity. - Expired? An anti-clerical movement ended with one authority figure. In 1970 his protection was chosen over investigating him 6. - Benefits now: The leadership benefits.
+- A single worldwide leader - Origin: Authority was centralized in the 20th century under the Taylors and is now held by the Hales family 1 6. - Then: It secured unity. - Expired? An anti-clerical movement ended with one authority figure. In 1970 his protection was chosen over investigating him 6. - Benefits now: The leadership benefits.
 
 Why this matters to you
 
@@ -392,7 +392,7 @@ How far the institution's authority extends into three private areas: what membe
 
 - Historically, members had no television, radio or unrestricted internet. Technology is now permitted through approved devices and software, according to former members. FORMER MEMBER TESTIMONY
 
-- University attendance was historically discouraged, and education is kept in-house through OneSchool Global 47.
+- University attendance was historically discouraged, and education is kept in-house through OneSchool Global 4 7.
 
 ### Children
 
@@ -420,11 +420,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 10Taught 7Cultural 13
+Documented 10 Taught 7 Cultural 13
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityDocumented3Future FakingTaught4HooveringCultural5DevaluationTaught6GaslightingDocumented7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityDocumented11ProjectionCultural12DARVODocumented13Normalization / DesensitizationTaught14IsolationDocumented15TriangulationCultural16Flying MonkeysDocumented17Smear CampaignDocumented18Silent Treatment / StonewallingDocumented19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlTaught23InfantilizationCultural24Identity ErosionTaught25Spiritual BypassingCultural26Financial ControlDocumented27Manufactured CrisisCultural28DiscardTaught29ReplacementCultural30Plausible DeniabilityDocumented
+1 Love Bombing Cultural 2 Weaponized Generosity Documented 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Taught 6 Gaslighting Documented 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Documented 11 Projection Cultural 12 DARVO Documented 13 Normalization / Desensitization Taught 14 Isolation Documented 15 Triangulation Cultural 16 Flying Monkeys Documented 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Taught 23 Infantilization Cultural 24 Identity Erosion Taught 25 Spiritual Bypassing Cultural 26 Financial Control Documented 27 Manufactured Crisis Cultural 28 Discard Taught 29 Replacement Cultural 30 Plausible Deniability Documented
 
 ### Stage 1 · Idealize
 
@@ -590,13 +590,13 @@ Language that sounds profound but means nothing specific — functioning as a sh
 
 How it shows here
 
-- The church calls itself "apolitical," yet members produced election material 38.
+- The church calls itself "apolitical," yet members produced election material 3 8.
 
 The strongest defense. Members acted privately.
 
-The counter. The same election work appeared in two countries 38, which is hard to call private.
+The counter. The same election work appeared in two countries 3 8, which is hard to call private.
 
-Evidence grade. Documented The church's self-description and the members' election material are on the record 38.
+Evidence grade. Documented The church's self-description and the members' election material are on the record 3 8.
 
 #### 11 · Projection
 
@@ -644,7 +644,7 @@ Evidence grade. Taught Separation from birth is the church's teaching 4.
 
 Your world narrows until every voice you hear is inside the system, and everything you came for now runs through a middleman.
 
-Meals, schools, technology and work all stay inside 45.
+Meals, schools, technology and work all stay inside 4 5.
 
 What it asks of you: Where is outside?
 
@@ -654,13 +654,13 @@ Shrinking your world until the only voices you hear are inside the system.
 
 How it shows here
 
-- Meals, media and schools are kept inside 47.
+- Meals, media and schools are kept inside 4 7.
 
 The strongest defense. Holiness.
 
 The counter. It is a world with no outside.
 
-Evidence grade. Documented The church's own pages and the national audit office record the separate meals, media and schools 47.
+Evidence grade. Documented The church's own pages and the national audit office record the separate meals, media and schools 4 7.
 
 #### 15 · Triangulation
 
@@ -836,13 +836,13 @@ The strongest defense. Separate businesses.
 
 The counter. "The church does not run any businesses." 5.
 
-Evidence grade. Documented Reporting records control through the business network and UBT 59.
+Evidence grade. Documented Reporting records control through the business network and UBT 5 9.
 
 ### Stage 7 · Discard
 
 You become expensive — too many questions, too much independence — and the urgency ramps up until you are removed.
 
-Members are "withdrawn from" 45.
+Members are "withdrawn from" 4 5.
 
 What it asks of you: "I have no contact with my mum." 5.
 
@@ -866,13 +866,13 @@ Removing members who become too costly — too many questions, too much independ
 
 How it shows here
 
-- The sanction is withdrawal 45.
+- The sanction is withdrawal 4 5.
 
 The strongest defense. Disciplinary, not punitive.
 
 The counter. Ask the children.
 
-Evidence grade. Taught Withdrawal is the church's taught sanction 45.
+Evidence grade. Taught Withdrawal is the church's taught sanction 4 5.
 
 ### Stage 8 · Replace
 
@@ -926,7 +926,7 @@ The seven loops below show how the practices connect, so that each step makes th
 
 #### 1 · Money
 
-Members' businesses, the gospel-hall trusts and the schools all sit inside the same fellowship; the page does not record how money passes between them 257.
+Members' businesses, the gospel-hall trusts and the schools all sit inside the same fellowship; the page does not record how money passes between them 2 5 7.
 
 How it runs.
 
@@ -998,7 +998,7 @@ An example from this page. In section 2, Ruth's nephew is at her table tonight b
 
 #### 4 · Aid
 
-The Rapid Relief Team and school funding build legitimacy 47.
+The Rapid Relief Team and school funding build legitimacy 4 7.
 
 How it runs.
 
@@ -1108,7 +1108,7 @@ Direct, checkable comparisons: a public statement on one side, the documented re
 
 They say | The record shows | Receipt
 
-"We do not vote; we are apolitical." | Members produced election material in Australia (2004) and New Zealand (2005) 38. In 2026 a parliamentary committee named the church a "significant third party" in the 2025 federal election; the church's director denied the allegations 22. | GOVERNMENT REPORT INVESTIGATIVE REPORT
+"We do not vote; we are apolitical." | Members produced election material in Australia (2004) and New Zealand (2005) 3 8. In 2026 a parliamentary committee named the church a "significant third party" in the 2025 federal election; the church's director denied the allegations 22. | GOVERNMENT REPORT INVESTIGATIVE REPORT
 
 "We do not prevent former members from contacting their families." 5 | Former members describe total separation 5. | INVESTIGATIVE REPORT
 
@@ -1116,7 +1116,7 @@ They say | The record shows | Receipt
 
 ### Accountability or theatre?
 
-- Last ran: Accountability last ran when a national broadcaster documented the network 5, the tax office raided it 9. An audit of the schools was requested in 2024, but the National Audit Office declined it 721.
+- Last ran: Accountability last ran when a national broadcaster documented the network 5, the tax office raided it 9. An audit of the schools was requested in 2024, but the National Audit Office declined it 7 21.
 
 - Chair now: The worldwide leader holds the chair 1.
 
@@ -1146,7 +1146,7 @@ What leaving actually costs here, in family, work, housing, money and legal stat
 
 ### What leaving costs
 
-- Discipline includes being "shut up" (temporary) and "withdrawn from" (excommunicated). Former members describe total separation from relatives who remain 45. One former member told the ABC: "I have no contact with my siblings, I have no contact with my mum" 5.
+- Discipline includes being "shut up" (temporary) and "withdrawn from" (excommunicated). Former members describe total separation from relatives who remain 4 5. One former member told the ABC: "I have no contact with my siblings, I have no contact with my mum" 5.
 
 - The PBCC denies it: "we do not prevent former members from contacting their families" 5. It issues no formal guidance on how families should respond, and some families stay in contact 4.
 
@@ -1172,7 +1172,7 @@ Channel | Level | Note
 
 Explicit policy | Medium | Separation is public doctrine; family separation is framed as individual choice 4.
 
-Informal enforcement | High | Families carry it 45.
+Informal enforcement | High | Families carry it 4 5.
 
 Leadership distance | High | Mr Hales "neither authorised nor knew" the interrogation 5.
 
@@ -1200,17 +1200,17 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 ### Who benefits
 
-- The leadership and its ministry network benefit 15.
+- The leadership and its ministry network benefit 1 5.
 
-- The business-services and trust structures benefit 25.
+- The business-services and trust structures benefit 2 5.
 
-- Parties and candidates benefited from members' campaign material in Australia (2004) and New Zealand (2005) 38.
+- Parties and candidates benefited from members' campaign material in Australia (2004) and New Zealand (2005) 3 8.
 
 ### Money out, leverage back
 
 - The business network makes exit a financial event 5.
 
-- Charitable and educational status bring public money and legitimacy 27.
+- Charitable and educational status bring public money and legitimacy 2 7.
 
 ### Who pays
 
@@ -1224,7 +1224,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1236,7 +1236,7 @@ Where the weight lands hardest, and what it compounds with: poverty, childhood, 
 
 ### Where the weight lands
 
-The costs in section 15 do not fall evenly. They fall hardest on people who are withdrawn from and lose family and work together, on children who can be separated from a parent, and on women, who are silent in meetings 45.
+The costs in section 15 do not fall evenly. They fall hardest on people who are withdrawn from and lose family and work together, on children who can be separated from a parent, and on women, who are silent in meetings 4 5.
 
 Who | How | Compounds
 
@@ -1292,7 +1292,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - ATO raid on UBT-associated businesses (19 Mar 2024) 9. INVESTIGATIVE REPORT · no charges known
 
-- ANAO audit request: public funds to OneSchool Global (Jul 2024; declined Aug 2024) 721. GOVERNMENT REPORT
+- ANAO audit request: public funds to OneSchool Global (Jul 2024; declined Aug 2024) 7 21. GOVERNMENT REPORT
 
 Why this matters to you
 
@@ -1336,7 +1336,7 @@ People from inside Plymouth Brethren Christian Church (Exclusive Brethren) who r
 
 - The former members who spoke to Four Corners (2025). One said: "I have no contact with my siblings, I have no contact with my mum" 5.
 
-- The people who left in 1970. Many walked out after the Aberdeen incident; in Scotland only about 200 of 3,000 members stayed with the leader 619.
+- The people who left in 1970. Many walked out after the Aberdeen incident; in Scotland only about 200 of 3,000 members stayed with the leader 6 19.
 
 - The former member who left five children behind. He told the ABC that he left five children when he left the church 5.
 
@@ -1356,13 +1356,13 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: Bruce D. Hales leads the church from Sydney 1.
 
-- law: Electoral, tax and charity law apply 789.
+- law: Electoral, tax and charity law apply 7 8 9.
 
 - documented: The record includes the 2004 pamphlets 8, the 2024 tax raid 9 and the 2025 Four Corners investigation 5.
 
 - exit: Leaving can mean losing family, job and social world together 5.
 
-- regulator: The Taxation Office, the Electoral Commission and the ACNC (the Australian Charities and Not-for-profits Commission, the charity regulator) regulate 789.
+- regulator: The Taxation Office, the Electoral Commission and the ACNC (the Australian Charities and Not-for-profits Commission, the charity regulator) regulate 7 8 9.
 
 - tell: The church's home country is where every regulator in the table has had to look at it.
 
@@ -1374,7 +1374,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - documented: The record includes the Preston Down Trust decision 2 and OneSchool Global UK's accounts 10.
 
-- exit: Leaving is legally free, and the social costs are the same as elsewhere 45.
+- exit: Leaving is legally free, and the social costs are the same as elsewhere 4 5.
 
 - regulator: The Charity Commission regulates 2.
 
@@ -1432,7 +1432,7 @@ The cost section records that discipline includes being "shut up" (temporarily) 
 
 Question 3 of 6
 
-Why does a church whose members do not vote produce election material 38, and why did a parliamentary committee in 2026 ask it about the 2025 federal election 22?
+Why does a church whose members do not vote produce election material 3 8, and why did a parliamentary committee in 2026 ask it about the 2025 federal election 22?
 
 #### Why this is asked
 
@@ -1440,7 +1440,7 @@ A church that does not vote but produces election material is making a political
 
 #### Example already on this page
 
-The say-do table sets "We do not vote; we are apolitical" beside election material in Australia (2004) and New Zealand (2005) 38.
+The say-do table sets "We do not vote; we are apolitical" beside election material in Australia (2004) and New Zealand (2005) 3 8.
 
 Question 4 of 6
 
@@ -1486,7 +1486,7 @@ The history section records the "Aberdeen incident" of July 1970, after which ma
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1548,7 +1548,7 @@ Practical, non-theological guidance for someone who needs to step back or step a
 
 Practical guidance, not legal advice.
 
-- Expect to be "shut up" or "withdrawn from". Former members describe total separation from relatives who stay 45; the church says it does not prevent contact 5.
+- Expect to be "shut up" or "withdrawn from". Former members describe total separation from relatives who stay 4 5; the church says it does not prevent contact 5.
 
 - Plan work and money first. Many members work in member businesses; leaving can cost your job 5.
 
@@ -1556,7 +1556,7 @@ Practical guidance, not legal advice.
 
 - If you are threatened or followed, report it to the police; former members have described surveillance and threats 5.
 
-- Find others who have left. Craig Hoyle's account and the Olive Leaf Network are starting points 1112.
+- Find others who have left. Craig Hoyle's account and the Olive Leaf Network are starting points 11 12.
 
 Why this matters to you
 
@@ -1676,7 +1676,7 @@ A dated log of what changed on this page: corrections, additions and new sources
 
 - 2026-09-27: Added Branches, Law & state, Money in numbers (OneSchool Global UK accounts 2020–2024), Voices from inside, three regional cards, Leaving safely and Where to get help.
 
-- 2026-09-29: Disclosure scorecard added: accounts, safeguarding and on-the-record replies are rated from the charity register, the Charity Commission's 2017 case report and the church's own 2025 response 161718; leaders' pay, police-first reporting and a removal procedure are not established from any public source.
+- 2026-09-29: Disclosure scorecard added: accounts, safeguarding and on-the-record replies are rated from the charity register, the Charity Commission's 2017 case report and the church's own 2025 response 16 17 18; leaders' pay, police-first reporting and a removal procedure are not established from any public source.
 
 Why this matters to you
 

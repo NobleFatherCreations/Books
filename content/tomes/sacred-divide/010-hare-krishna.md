@@ -5,7 +5,7 @@ chapter: 10
 title: "Hare Krishna / ISKCON"
 slug: "hare-krishna"
 source_html: "library/faith/hare-krishna.html"
-word_count: 18357
+word_count: 18500
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Hare Krishna / ISKCON is, who sits at the 
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyYes
+- Safeguarding policy Yes
 
-- Police firstYes
+- Police first Yes
 
-- Removal procedureYes
+- Removal procedure Yes
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Co-option by the GBC", and to who can remove its holder, "The GBC itself". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay. It does find a public safeguarding policy, allegations going to police first and a written removal procedure, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Co-option by the GBC", and to who can remove its holder, "The GBC itself". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay. It does find a public safeguarding policy, allegations going to police first and a written removal procedure, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At night, prasadam on a steel plate, and she is entirely happy in a way she does
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. So the profile records those reforms (sections 5 and 20) and says so
 
 Why this matters to you
 
-Try answering the unanswered question yourself: The settlement with the former pupils of the gurukulas (ISKCON's residential boarding schools) acknowledged the harm in writing. Which of the structures that produced it were dismantled, rather than renamed? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: The settlement with the former pupils of the gurukulas (ISKCON's residential boarding schools) acknowledged the harm in writing. Which of the structures that produced it were dismantled, rather than renamed? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -162,7 +162,7 @@ The International Society for Krishna Consciousness was founded in 1966 by A.C. 
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -180,27 +180,27 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1486–1534Chaitanya Mahaprabhu's bhakti movement in BengalIt was a devotional tradition that emphasized chanting and explicitly rejected caste barriers to devotion.
+- 1486–1534 Chaitanya Mahaprabhu's bhakti movement in Bengal It was a devotional tradition that emphasized chanting and explicitly rejected caste barriers to devotion.
 
-- 1896–1977Bhaktivedanta Swami Prabhupada's life, his training in the Gaudiya Vaishnava line and his mission in the WestA single missionary carried the lineage to the West at the age of 69.
+- 1896–1977 Bhaktivedanta Swami Prabhupada's life, his training in the Gaudiya Vaishnava line and his mission in the West A single missionary carried the lineage to the West at the age of 69.
 
-- 1966ISKCON incorporated in New YorkRecruitment from the counterculture brought people into a strict monastic-devotional discipline.
+- 1966 ISKCON incorporated in New York Recruitment from the counterculture brought people into a strict monastic-devotional discipline.
 
-- 1968–1977Rapid global expansion; gurukula boarding schools founded; book distribution campaignsGrowth outpaced safeguarding entirely.
+- 1968–1977 Rapid global expansion; gurukula boarding schools founded; book distribution campaigns Growth outpaced safeguarding entirely.
 
-- 1970–1977Governing Body Commission created 1970; Prabhupada dies 1977Succession was left to a committee plus eleven initiating gurus.
+- 1970–1977 Governing Body Commission created 1970; Prabhupada dies 1977 Succession was left to a committee plus eleven initiating gurus.
 
-- 1977–1987Zonal ācārya (senior teacher and guru) era: the eleven gurus assume near-absolute regional authorityThe era saw documented abuses of power, expulsions, and in one case murder convictions (New Vrindaban). COURT RECORD
+- 1977–1987 Zonal ācārya (senior teacher and guru) era: the eleven gurus assume near-absolute regional authority The era saw documented abuses of power, expulsions, and in one case murder convictions (New Vrindaban). COURT RECORD
 
-- 1980s–1990sGurukula abuse becomes known; reform of guru system; many second-generation members leaveThe children of the movement paid for its structure.
+- 1980s–1990s Gurukula abuse becomes known; reform of guru system; many second-generation members leave The children of the movement paid for its structure.
 
-- 1998ISKCON publishes an internal acknowledgment of gurukula child abuseThis was a rare instance of an institution documenting its own harm in print. OFFICIAL POLICY
+- 1998 ISKCON publishes an internal acknowledgment of gurukula child abuse This was a rare instance of an institution documenting its own harm in print. OFFICIAL POLICY
 
-- 2000–2008Turley litigation on behalf of former gurukula students; settlement following ISKCON bankruptcy filingsThe litigation brought legal accountability together with financial restructuring. COURT RECORD
+- 2000–2008 Turley litigation on behalf of former gurukula students; settlement following ISKCON bankruptcy filings The litigation brought legal accountability together with financial restructuring. COURT RECORD
 
-- 1990s–presentChild Protection Office established; congregational (non-ashram) membership becomes the majority modeThis structural reform reduced the highest-risk configuration.
+- 1990s–present Child Protection Office established; congregational (non-ashram) membership becomes the majority mode This structural reform reduced the highest-risk configuration.
 
-- 2000s–presentGrowth in India and among diaspora Hindus; large temple projectsThe movement's center of gravity returned to India.
+- 2000s–present Growth in India and among diaspora Hindus; large temple projects The movement's center of gravity returned to India.
 
 ### Moments in the room
 
@@ -240,7 +240,7 @@ The branches are ISKCON proper; the Gaudiya Math lineages (the older Gaudiya Vai
 
 Branch | Where | What differs on this page's questions
 
-ISKCON | ISKCON operates worldwide; it was founded in 1966 and has been governed by the Governing Body Commission (GBC) since 1970 7 | Its initiating gurus are approved by the GBC; women gurus were approved in 2019 and 2021 and paused in November 2022; in February 2026 the GBC resolved that, until the question is satisfactorily resolved, qualified women be recognized as siksa-gurus (instructing gurus) only, with the exception of Narayani Devi Dasi, who remains diksa-guru (initiating guru) of her current disciples 618
+ISKCON | ISKCON operates worldwide; it was founded in 1966 and has been governed by the Governing Body Commission (GBC) since 1970 7 | Its initiating gurus are approved by the GBC; women gurus were approved in 2019 and 2021 and paused in November 2022; in February 2026 the GBC resolved that, until the question is satisfactorily resolved, qualified women be recognized as siksa-gurus (instructing gurus) only, with the exception of Narayani Devi Dasi, who remains diksa-guru (initiating guru) of her current disciples 6 18
 
 Ritvik groups | Ritvik groups are found in India and elsewhere | They hold that Prabhupada's disciples should initiate only as his representatives, not as gurus in their own right. In the Bangalore dispute (section 19), ISKCON Bangalore, an independent registered society, took the view that disciples act as Prabhupada's representatives 10
 
@@ -320,9 +320,9 @@ Country | What the law does | What happened
 
 United States — abuse | Civil claims and bankruptcy law apply 3 | A suit filed in Texas in 2000 by 92 former gurukula pupils led, through ISKCON's Chapter 11 filings (US bankruptcy reorganization), to a $9.5 million settlement in 2005 covering about 450 victims 3
 
-United States — New Vrindaban | Criminal law applies 45 | A devotee was convicted of two murders: Charles St. Denis (killed 1983; convicted 1986) and Steve Bryant (killed 1986; convicted 1991) 4; the community's leader pleaded guilty to one racketeering count in 1996 523
+United States — New Vrindaban | Criminal law applies 4 5 | A devotee was convicted of two murders: Charles St. Denis (killed 1983; convicted 1986) and Steve Bryant (killed 1986; convicted 1991) 4; the community's leader pleaded guilty to one racketeering count in 1996 5 23
 
-India — property | Society registration law and the civil courts apply 10 | The Supreme Court held in May 2025 that the Bangalore temple belongs to ISKCON Bangalore, not ISKCON Mumbai, after a 25-year dispute; Mumbai's review petition produced a split decision in November 2025, and on 17 August 2026 the Chief Justice said the Court would consider a fresh bench, so the review remains pending 101119
+India — property | Society registration law and the civil courts apply 10 | The Supreme Court held in May 2025 that the Bangalore temple belongs to ISKCON Bangalore, not ISKCON Mumbai, after a 25-year dispute; Mumbai's review petition produced a split decision in November 2025, and on 17 August 2026 the Chief Justice said the Court would consider a fresh bench, so the review remains pending 10 11 19
 
 United Kingdom | Charity law applies 9 | Bhaktivedanta Manor files public accounts 9
 
@@ -482,11 +482,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 1Taught 11Cultural 15Contested 3
+Documented 1 Taught 11 Cultural 15 Contested 3
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringTaught5DevaluationTaught6GaslightingTaught7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignTaught18Silent Treatment / StonewallingCultural19Manufactured ConsentTaught20Trauma BondingTaught21Learned HelplessnessTaught22Benevolent ControlTaught23InfantilizationContested24Identity ErosionTaught25Spiritual BypassingDocumented26Financial ControlCultural27Manufactured CrisisContested28DiscardContested29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Taught 6 Gaslighting Taught 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Taught 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Taught 20 Trauma Bonding Taught 21 Learned Helplessness Taught 22 Benevolent Control Taught 23 Infantilization Contested 24 Identity Erosion Taught 25 Spiritual Bypassing Documented 26 Financial Control Cultural 27 Manufactured Crisis Contested 28 Discard Contested 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1424,7 +1424,7 @@ Reputation | Moderate | A leaver is labeled a fallen devotee, envious, or contam
 
 Channel | Level | Note
 
-Explicit policy | Medium | Doctrinal texts and initiation vows are published. The movement's own journal describes abuse in the residential schools it ran 12; this page cites no statement on whether it was ever policy.
+Explicit policy | Medium | Doctrinal texts and initiation vows are published. The movement's own journal describes abuse in the residential schools it ran 1 2; this page cites no statement on whether it was ever policy.
 
 Informal enforcement | High | Devotional peer pressure and guru relationships carry enforcement.
 
@@ -1482,7 +1482,7 @@ Sources for this section: 1 2 8
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1494,7 +1494,7 @@ Where the weight lands hardest, and what it compounds with: poverty, childhood, 
 
 ### Where the weight lands
 
-The harm recorded in the earlier sections does not fall evenly. The gurukula harm is documented in the movement's own journal 12 and in the litigation 3. The table names who carries it, how, and what it compounds with.
+The harm recorded in the earlier sections does not fall evenly. The gurukula harm is documented in the movement's own journal 1 2 and in the litigation 3. The table names who carries it, how, and what it compounds with.
 
 Who | How | What it compounds with
 
@@ -1570,7 +1570,7 @@ Sources for this section: 1 3
 
 - record: UPI, 20 August 1991 4; court record summarized in a reference work 5
 
-- outcome: Kirtanananda's 1991 conviction was overturned; he pleaded guilty to one racketeering count in 1996 523.
+- outcome: Kirtanananda's 1991 conviction was overturned; he pleaded guilty to one racketeering count in 1996 5 23.
 
 - tactics: —
 
@@ -1584,7 +1584,7 @@ Sources for this section: 1 3
 
 - record: Supreme Court of India, 16 May 2025 10; review, November 2025 11; hearing, 17 August 2026 19
 
-- outcome: The court found for ISKCON Bangalore, overturning the Karnataka High Court; the review petition produced a split verdict in November 2025, and on 17 August 2026 the Chief Justice said the Court would consider a fresh bench, so the review is still pending 101119.
+- outcome: The court found for ISKCON Bangalore, overturning the Karnataka High Court; the review petition produced a split verdict in November 2025, and on 17 August 2026 the Chief Justice said the Court would consider a fresh bench, so the review is still pending 10 11 19.
 
 - tactics: —
 
@@ -1646,7 +1646,7 @@ People from inside Hare Krishna / ISKCON who raised the hard question publicly, 
 
 - The researchers E. Burke Rochford and Jennifer Heinlein published a study of the movement's child abuse in ISKCON's own journal in 1998 1; a second article on ISKCON's response appeared in the same issue 2.
 
-- The women devotees are those whose path to becoming initiating gurus was approved in 2019 and 2021, paused in 2022, and in February 2026 limited to siksa-guru status, apart from one exception 618.
+- The women devotees are those whose path to becoming initiating gurus was approved in 2019 and 2021, paused in 2022, and in February 2026 limited to siksa-guru status, apart from one exception 6 18.
 
 Why this matters to you
 
@@ -1664,9 +1664,9 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: The apex is the GBC and its regional secretaries 7.
 
-- law: Civil and bankruptcy courts 3 and criminal courts 45 apply the law.
+- law: Civil and bankruptcy courts 3 and criminal courts 4 5 apply the law.
 
-- documented: The documented cases are the gurukula settlement 3 and New Vrindaban 45.
+- documented: The documented cases are the gurukula settlement 3 and New Vrindaban 4 5.
 
 - exit: Exit is legally free; the costs are community and, for temple residents, housing and work.
 
@@ -1694,7 +1694,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - law: Society registration law and the civil courts apply 10.
 
-- documented: The documented record is the Bangalore temple judgment and the pending review 101119.
+- documented: The documented record is the Bangalore temple judgment and the pending review 10 11 19.
 
 - exit: Exit is legally free.
 
@@ -1794,7 +1794,7 @@ The second generation who forced this into the open did not stop believing. This
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1864,7 +1864,7 @@ Practical guidance, not legal advice.
 
 - Leaving is legally free; the costs are community and, for full-time devotees, work and income.
 
-- Find support 131415.
+- Find support 13 14 15.
 
 Why this matters to you
 

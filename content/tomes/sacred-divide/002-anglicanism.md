@@ -5,7 +5,7 @@ chapter: 2
 title: "Anglicanism"
 slug: "anglicanism"
 source_html: "library/faith/anglicanism.html"
-word_count: 14202
+word_count: 14331
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The strongest objection, answered","What healthy looks like here","History"]
 media_cue: null
 ---
@@ -62,21 +62,21 @@ The whole page on one screen: how big Anglicanism is, who sits at the top, how t
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial5
+- Accounts published Partial 5
 
-- Leaders' payPartial(national stipend levels are published; senior pay is not)
+- Leaders' pay Partial (national stipend levels are published; senior pay is not)
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstPartial(the Code of Practice Measure, church law passed after IICSA 1, the Independent Inquiry into Child Sexual Abuse) 2
+- Police first Partial (the Code of Practice Measure, church law passed after IICSA 1, the Independent Inquiry into Child Sexual Abuse) 2
 
-- Removal procedurePartial(the Clergy Discipline Measure 2003 allows removal from office; not used against an archbishop on this page's record) 31
+- Removal procedure Partial (the Clergy Discipline Measure 2003 allows removal from office; not used against an archbishop on this page's record) 31
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Hereditary succession", and to who can remove its holder, "Parliament, by statute". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?Where the scorecard cannot be filled in, that is itself the finding: there is no single office to ask.
+The glance table's answer to who chooses the top office is "Hereditary succession", and to who can remove its holder, "Parliament, by statute". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? Where the scorecard cannot be filled in, that is itself the finding: there is no single office to ask.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ Clare is a composite drawn from documented patterns. No real person is depicted.
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -134,7 +134,7 @@ Who, fully outside the church, now holds the power to compel it on safeguarding?
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Who, fully outside the church, now holds the power to compel it on safeguarding? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Who, fully outside the church, now holds the power to compel it on safeguarding? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -152,7 +152,7 @@ About 85 million people in the Anglican Communion worldwide, in 42 member church
 
 - The ordination of women as priests (1994) and bishops (2014) was achieved by synodical vote.
 
-- An established church commissioned, published and acted on reports that condemned it 422, and its most senior archbishop resigned 3.
+- An established church commissioned, published and acted on reports that condemned it 4 22, and its most senior archbishop resigned 3.
 
 - There is no shunning (cutting off those who leave) and no compulsory giving.
 
@@ -160,7 +160,7 @@ About 85 million people in the Anglican Communion worldwide, in 42 member church
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -316,11 +316,11 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | The accountability question
 
-England | The church is established, and 26 bishops sit in the House of Lords 25. Blasphemy offences were abolished in 2008 26. | The Makin Review led to the Archbishop of Canterbury's resignation in November 2024 322
+England | The church is established, and 26 bishops sit in the House of Lords 25. Blasphemy offences were abolished in 2008 26. | The Makin Review led to the Archbishop of Canterbury's resignation in November 2024 3 22
 
 England — clergy | The Equality Act's occupational-requirement exception lets the church refuse a licence to a priest in a same-sex marriage (Pemberton v Inwood, 2018) 14 | Clergy housing and income depend on the bishop's licence
 
-England — safeguarding | The Safeguarding (Code of Practice) Measure followed the statutory inquiry's findings 12 | The church disbanded its own Independent Safeguarding Board in 2023 1623
+England — safeguarding | The Safeguarding (Code of Practice) Measure followed the statutory inquiry's findings 1 2 | The church disbanded its own Independent Safeguarding Board in 2023 16 23
 
 Uganda | Uganda passed the Anti-Homosexuality Act 2023, and the Church of Uganda welcomed it while opposing its death penalty 15. | The Archbishop of Canterbury publicly criticized that support 15
 
@@ -346,7 +346,7 @@ Where the money comes from, how each flow is justified, how it can be used to co
 
 ### Where it comes from
 
-- The Church Commissioners manage a historic endowment of £11.6bn at the end of 2025 (£11.1bn a year earlier) 215. In 2024 it contributed around 20% of the Church of England's running costs; the accounts are published 5. FINANCIAL RECORD
+- The Church Commissioners manage a historic endowment of £11.6bn at the end of 2025 (£11.1bn a year earlier) 21 5. In 2024 it contributed around 20% of the Church of England's running costs; the accounts are published 5. FINANCIAL RECORD
 
 - Parishes pay a "parish share" (common fund) to their diocese, largely to fund clergy stipends and housing. Dioceses publish accounts. FINANCIAL RECORD
 
@@ -376,7 +376,7 @@ Church Commissioners' endowment fund, year-end value
 
 - Distributions: Over £3.5 billion has been distributed since 2009 20.
 
-- Slavery-linked history: A £100m fund was announced in 2023, and an oversight group urged £1bn in 2024 67.
+- Slavery-linked history: A £100m fund was announced in 2023, and an oversight group urged £1bn in 2024 6 7.
 
 - Redress: Synod approved a £150m independent redress scheme for abuse survivors in July 2025 9; it is expected to open in the latter part of 2026 34.
 
@@ -454,11 +454,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 6Documented 7Taught 2Cultural 8Contested 6Ungraded 1
+Codified 6 Documented 7 Taught 2 Cultural 8 Contested 6 Ungraded 1
 
 ### All thirty at a glance
 
-1Love BombingContested2Weaponized GenerosityCodified3Future FakingTaught4HooveringCultural5DevaluationContested6GaslightingContested7Double BindCodified8Intermittent ReinforcementCultural9Moving the GoalpostsDocumented10Strategic AmbiguityTaught11ProjectionCultural12DARVODocumented13Normalization / DesensitizationDocumented14IsolationContested15TriangulationCultural16Flying MonkeysCultural17Smear CampaignDocumented18Silent Treatment / StonewallingDocumented19Manufactured ConsentCodified20Trauma BondingUngraded21Learned HelplessnessContested22Benevolent ControlCodified23InfantilizationCultural24Identity ErosionContested25Spiritual BypassingDocumented26Financial ControlCodified27Manufactured CrisisCultural28DiscardCodified29ReplacementCultural30Plausible DeniabilityDocumented
+1 Love Bombing Contested 2 Weaponized Generosity Codified 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Contested 6 Gaslighting Contested 7 Double Bind Codified 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Documented 10 Strategic Ambiguity Taught 11 Projection Cultural 12 DARVO Documented 13 Normalization / Desensitization Documented 14 Isolation Contested 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Codified 20 Trauma Bonding Ungraded 21 Learned Helplessness Contested 22 Benevolent Control Codified 23 Infantilization Cultural 24 Identity Erosion Contested 25 Spiritual Bypassing Documented 26 Financial Control Codified 27 Manufactured Crisis Cultural 28 Discard Codified 29 Replacement Cultural 30 Plausible Deniability Documented
 
 ### Stage 1 · Idealize
 
@@ -616,7 +616,7 @@ The strongest defense. Getting it right takes time.
 
 The counter. Survivors' time is the cost.
 
-Evidence grade. Documented The promises, redesigns and delays are on the record in Synod papers and press 81635.
+Evidence grade. Documented The promises, redesigns and delays are on the record in Synod papers and press 8 16 35.
 
 #### 10 · Strategic Ambiguity
 
@@ -738,13 +738,13 @@ Rewriting your character after departure to protect the institution from the imp
 
 How it shows here
 
-- IICSA 1 found the church failed to take abuse seriously, and survivors' accounts were disbelieved in documented cases 14.
+- IICSA 1 found the church failed to take abuse seriously, and survivors' accounts were disbelieved in documented cases 1 4.
 
 The strongest defense. Allegations must be tested.
 
 The counter. Allegations should be tested, not discredited.
 
-Evidence grade. Documented The national inquiry recorded the failure and the disbelief 14.
+Evidence grade. Documented The national inquiry recorded the failure and the disbelief 1 4.
 
 #### 18 · Silent Treatment / Stonewalling
 
@@ -938,7 +938,7 @@ The strongest defense. Dioceses are autonomous.
 
 The counter. The reviews found knowledge at the top.
 
-Evidence grade. Documented Reviews record senior figures deflecting responsibility while holding knowledge 134.
+Evidence grade. Documented Reviews record senior figures deflecting responsibility while holding knowledge 1 3 4.
 
 Why this matters to you
 
@@ -1258,7 +1258,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1270,7 +1270,7 @@ Where the weight lands hardest, and what it compounds with: poverty, childhood, 
 
 ### Where the weight lands
 
-The costs in section 15 do not fall evenly. They fall hardest where a person has the least power inside the institution and the fewest places to go outside it: on survivors whose reports went unanswered 13, and on clergy whose home, pay and ministry hang on one licence. The table names who carries the most, how, and what makes it worse.
+The costs in section 15 do not fall evenly. They fall hardest where a person has the least power inside the institution and the fewest places to go outside it: on survivors whose reports went unanswered 1 3, and on clergy whose home, pay and ministry hang on one licence. The table names who carries the most, how, and what makes it worse.
 
 Who | How | Compounds
 
@@ -1372,9 +1372,9 @@ Before you read
 
 People from inside Anglicanism who raised the hard question publicly, often at real cost. They answer the objection that criticism only ever comes from outsiders.
 
-- Jasvinder Sanghera and Steve Reeves. They were members of the Independent Safeguarding Board, and the Archbishops' Council (the church's national executive body) ended their contracts in June 2023. Sanghera told Synod: "We were too independent. We did our job too well." 2324
+- Jasvinder Sanghera and Steve Reeves. They were members of the Independent Safeguarding Board, and the Archbishops' Council (the church's national executive body) ended their contracts in June 2023. Sanghera told Synod: "We were too independent. We did our job too well." 23 24
 
-- The survivors of John Smyth. Their persistence produced the Makin Review 322, which examined the church's handling of Smyth, a barrister who abused boys and young men connected to church camps, and which led to the Archbishop's resignation.
+- The survivors of John Smyth. Their persistence produced the Makin Review 3 22, which examined the church's handling of Smyth, a barrister who abused boys and young men connected to church camps, and which led to the Archbishop's resignation.
 
 - Jeremy Pemberton. He is the priest who was refused a licence after marrying his male partner, and he took the case to the Court of Appeal 14.
 
@@ -1398,11 +1398,11 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - law: The church is established, and 26 bishops sit in the Lords 25.
 
-- documented: The record covers the statutory inquiry (2020) 1, the Peter Ball review (2017) 4 and the Makin Review (2024) 322.
+- documented: The record covers the statutory inquiry (2020) 1, the Peter Ball review (2017) 4 and the Makin Review (2024) 3 22.
 
 - exit: Leaving is free for lay members and costly for clergy, whose home comes with the licence.
 
-- regulator: The regulators are Parliament, the Charity Commission for church charities, and the new safeguarding body approved in 2026, which is still being designed 835.
+- regulator: The regulators are Parliament, the Charity Commission for church charities, and the new safeguarding body approved in 2026, which is still being designed 8 35.
 
 - tell: The church published the reviews that ended its archbishop's tenure, and it sacked its own independent safeguarding board the year before.
 
@@ -1540,7 +1540,7 @@ The reach section records that the 2014 "five guiding principles" let a parish r
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1610,9 +1610,9 @@ Practical guidance, not legal advice.
 
 - Church school places may depend on worship attendance; check a school's admissions criteria.
 
-- If you were abused, go to the police first. You can also contact the church's safeguarding team, and, once it opens (expected in the latter part of 2026), apply to the national redress scheme Synod approved in 2025 934.
+- If you were abused, go to the police first. You can also contact the church's safeguarding team, and, once it opens (expected in the latter part of 2026), apply to the national redress scheme Synod approved in 2025 9 34.
 
-- Find support that is independent of the church 2728.
+- Find support that is independent of the church 27 28.
 
 Why this matters to you
 

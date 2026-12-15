@@ -5,7 +5,7 @@ chapter: 479
 title: "The Pile-On Engine"
 slug: "fractal2-entertainment-the-pile-on-engine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-pile-on-engine.html"
-word_count: 3174
+word_count: 3180
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Moment Extractionstage 8
+- Moment Extraction stage 8
 
-- Context Eliminationstage 8
+- Context Elimination stage 8
 
-- Platform AmplificationPattern Decoder
+- Platform Amplification Pattern Decoder
 
-- Petition Legitimationstage 4
+- Petition Legitimation stage 4
 
-- Institutional ParalysisPattern Decoder
+- Institutional Paralysis Pattern Decoder
 
-- Permanent Digital Residuestage 7
+- Permanent Digital Residue stage 7
 
 Quick read 6 min · full pattern 13 min
 

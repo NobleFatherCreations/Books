@@ -5,7 +5,7 @@ chapter: 512
 title: "The Wellness Trap"
 slug: "fractal2-entertainment-the-wellness-trap"
 source_html: "library/fractal2/site/fractal2/entertainment/the-wellness-trap.html"
-word_count: 2780
+word_count: 2785
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Specialized Exploitation · 6 tactics
 
 in the music and entertainment industry
 
-- Therapeutic Manipulation/Pathological Framingstage 4
+- Therapeutic Manipulation/Pathological Framing stage 4
 
 - Strategic Chaos (Maintained)
 
-- Shame Installationstage 3
+- Shame Installation stage 3
 
-- Pseudo-Consultationstage 6
+- Pseudo-Consultation stage 6
 
-- Concern Trollingstage 6
+- Concern Trolling stage 6
 
-- Individualization of Systemic Issuesstage 4
+- Individualization of Systemic Issues stage 4
 
 Quick read 5 min · full pattern 11 min
 

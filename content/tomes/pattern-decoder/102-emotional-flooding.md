@@ -5,7 +5,7 @@ chapter: 102
 title: "Emotional Flooding"
 slug: "emotional-flooding"
 source_html: "instruments/playbook/site/emotional-flooding.html"
-word_count: 909
+word_count: 917
 key_concepts: ["What is Emotional Flooding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 16 of 31 on the Love that hooks you line.
 
-Code L 16Stage: IdealizeStandard tactic T008
+Code L 16 Stage: Idealize Standard tactic T008
 
 ## What is Emotional Flooding?
 
@@ -136,14 +136,14 @@ An Ultimatum is a single hard choice with a penalty attached. Flooding is a sust
 
 Interrogation demands justification from you, and flooding mostly offers you emotion to respond to.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-InterrogationDemanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
+Interrogation Demanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Trauma BondingA strong attachment that grows through cycles of hurt, then comfort from the same person. Fear and closeness become…
+Trauma Bonding A strong attachment that grows through cycles of hurt, then comfort from the same person. Fear and closeness become…

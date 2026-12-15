@@ -5,7 +5,7 @@ chapter: 154
 title: "Take It Down or I’ll Make It a Thing"
 slug: "lens-take-it-down-or-ill-make-it-a-thing"
 source_html: "library/festival/lens-take-it-down-or-ill-make-it-a-thing.html"
-word_count: 703
+word_count: 706
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — Delete First, Document Everything","The Move","Say This"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ Back to the L.E.N.S. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

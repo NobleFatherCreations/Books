@@ -5,7 +5,7 @@ chapter: 418
 title: "The Competitive Isolation Grid"
 slug: "fractal2-entertainment-the-competitive-isolation-grid"
 source_html: "library/fractal2/site/fractal2/entertainment/the-competitive-isolation-grid.html"
-word_count: 2716
+word_count: 2722
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Specialized Exploitation · 6 tactics
 
 in the music and entertainment industry
 
-- Triangulationstage 5
+- Triangulation stage 5
 
-- Comparative Devaluationstage 3
+- Comparative Devaluation stage 3
 
-- Manufactured Scarcitystage 2
+- Manufactured Scarcity stage 2
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- Isolationstage 5
+- Isolation stage 5
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
 Quick read 4 min · full pattern 11 min
 

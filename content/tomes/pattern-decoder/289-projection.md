@@ -5,7 +5,7 @@ chapter: 289
 title: "Projection"
 slug: "projection"
 source_html: "instruments/playbook/site/projection.html"
-word_count: 1055
+word_count: 1063
 key_concepts: ["What is Projection?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Accusing you of what they are doing
 
 Station 6 of 26 on the Dodging blame line.
 
-Code B 06Stage: ConfuseStandard tactic T114
+Code B 06 Stage: Confuse Standard tactic T114
 
 ## What is Projection?
 
@@ -140,17 +140,17 @@ Blame-Shifting moves responsibility for an event onto you, while projection hand
 
 Projection can be only the echo. Pseudo-Insight as Shutdown uses psychological-sounding terms to stop the talk, whereas projection keeps the talk going, in a circle.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Weaponized Therapy-SpeakUsing therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
+Weaponized Therapy-Speak Using therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
 ## Where this comes up in the books
 

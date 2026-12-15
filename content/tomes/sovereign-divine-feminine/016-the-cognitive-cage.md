@@ -5,7 +5,7 @@ chapter: 16
 title: "The Cognitive Cage"
 slug: "the-cognitive-cage"
 source_html: "library/feminine/the-cognitive-cage.html"
-word_count: 1012
+word_count: 1015
 key_concepts: ["In plain words","The Mission","Fracture Point","Core Concept","S — Spot — Name the tactic","O — Orient — Return to facts & pattern","V — Validate — Your feelings are data","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -288,8 +288,8 @@ You need a loyal relationship with your own reality.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

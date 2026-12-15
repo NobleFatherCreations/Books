@@ -5,7 +5,7 @@ chapter: 57
 title: "Context Collapse"
 slug: "context-collapse"
 source_html: "instruments/playbook/site/context-collapse.html"
-word_count: 1119
+word_count: 1127
 key_concepts: ["Safety first","What is Context Collapse?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 42 of 46 on the Twisting what is real line.
 
-Code T 42Stage: ReplaceStandard tactic T327
+Code T 42 Stage: Replace Standard tactic T327
 
 ## Safety first
 
@@ -148,14 +148,14 @@ Emotion Control penalizes a feeling as soon as it is shown, whereas evidence tra
 
 Here the material is something you already gave. Unlike a faked screenshot, nothing in an evidence trap is invented; the words are yours.
 
-Emotion ControlRewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
+Emotion Control Rewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-Gotcha FramingTaking an honest, tentative remark and presenting it as a confession, so that being open with someone has a price.
+Gotcha Framing Taking an honest, tentative remark and presenting it as a confession, so that being open with someone has a price.
 
-Paper-Trail TrapsCreating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
+Paper-Trail Traps Creating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
 
-Forced Confession / Self-Criticism RitualsRequired, repeated sharing of faults, doubts or past wrongs with the group, which brings shame and gives the group…
+Forced Confession / Self-Criticism Rituals Required, repeated sharing of faults, doubts or past wrongs with the group, which brings shame and gives the group…

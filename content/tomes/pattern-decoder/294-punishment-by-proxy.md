@@ -5,7 +5,7 @@ chapter: 294
 title: "Punishment by Proxy"
 slug: "punishment-by-proxy"
 source_html: "instruments/playbook/site/punishment-by-proxy.html"
-word_count: 1165
+word_count: 1172
 key_concepts: ["Safety first","What is Punishment by Proxy?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 20 of 22 on the Turning people against you line.
 
-Code P 20Stage: ControlStandard tactic T251
+Code P 20 Stage: Control Standard tactic T251
 
 ## Safety first
 
@@ -148,12 +148,12 @@ Weaponized Inclusion / Strategic Containment keeps you inside a structure with l
 
 Here the change is in how someone close to you is treated.
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-Weaponized Inclusion / Strategic ContainmentPlacing someone in a group or process where they stay visible but have little real influence, so being included…
+Weaponized Inclusion / Strategic Containment Placing someone in a group or process where they stay visible but have little real influence, so being included…
 
-Information CascadesA belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
+Information Cascades A belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…

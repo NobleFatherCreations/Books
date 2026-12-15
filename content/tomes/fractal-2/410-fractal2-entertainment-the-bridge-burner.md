@@ -5,7 +5,7 @@ chapter: 410
 title: "The Bridge Burner"
 slug: "fractal2-entertainment-the-bridge-burner"
 source_html: "library/fractal2/site/fractal2/entertainment/the-bridge-burner.html"
-word_count: 3122
+word_count: 3128
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Isolationstage 5
+- Isolation stage 5
 
-- Reputation Poisoningstage 5
+- Reputation Poisoning stage 5
 
-- Smear Campaignstage 5
+- Smear Campaign stage 5
 
-- Triangulationstage 5
+- Triangulation stage 5
 
-- FOGPattern Decoder
+- FOG Pattern Decoder
 
-- Hooveringstage 2
+- Hoovering stage 2
 
 Quick read 5 min · full pattern 13 min
 

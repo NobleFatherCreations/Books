@@ -5,7 +5,7 @@ chapter: 26
 title: "Helicopter Surveillance"
 slug: "fractal2-entertainment-helicopter-surveillance"
 source_html: "library/fractal2/site/fractal2/entertainment/helicopter-surveillance.html"
-word_count: 3235
+word_count: 3240
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Digital & Technological · 5 tactics
 
 in the music and entertainment industry
 
-- Location Trackingstage 6
+- Location Tracking stage 6
 
-- Stalking-by-Notificationstage 6
+- Stalking-by-Notification stage 6
 
-- Response-Time Policingstage 6
+- Response-Time Policing stage 6
 
-- Device Access Demandsstage 6
+- Device Access Demands stage 6
 
-- Demonstrating Omnipotencestage 6
+- Demonstrating Omnipotence stage 6
 
 Quick read 6 min · full pattern 13 min
 

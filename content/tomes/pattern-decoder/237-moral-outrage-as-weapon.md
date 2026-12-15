@@ -5,7 +5,7 @@ chapter: 237
 title: "Moral Outrage as Weapon"
 slug: "moral-outrage-as-weapon"
 source_html: "instruments/playbook/site/moral-outrage-as-weapon.html"
-word_count: 1001
+word_count: 1008
 key_concepts: ["What is Moral Outrage as Weapon?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 44 of 53 on the Guilt, pressure and fear line.
 
-Code G 44Stage: ControlStandard tactic T260
+Code G 44 Stage: Control Standard tactic T260
 
 ## What is Moral Outrage as Weapon?
 
@@ -136,12 +136,12 @@ Emotion Control sets which feelings are allowed in a household or group and pena
 
 Nonverbal Dominance uses a sigh, eye roll or stare, with no words needed. Here the weapon is a spoken, ethical charge, so that a question counts as a betrayal.
 
-Emotion ControlRewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
+Emotion Control Rewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Moral FramingAnswering someone’s boundary, objection or criticism with a judgment of their character, such as selfish or disloyal…
+Moral Framing Answering someone’s boundary, objection or criticism with a judgment of their character, such as selfish or disloyal…
 
-Pile-Ons / BrigadingMany people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
+Pile-Ons / Brigading Many people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
 
-Loaded LanguageChoosing words that carry a verdict, label or insult so that a judgment is made before the facts are discussed.
+Loaded Language Choosing words that carry a verdict, label or insult so that a judgment is made before the facts are discussed.

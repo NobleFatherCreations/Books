@@ -5,7 +5,7 @@ chapter: 243
 title: "Join Our Family"
 slug: "lead-join-our-family"
 source_html: "library/festival/lead-join-our-family.html"
-word_count: 667
+word_count: 670
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — Camp Health Self-Assessment","The Move","Say This"]
 media_cue: null
 ---
@@ -90,8 +90,8 @@ Back to the L.E.A.D. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

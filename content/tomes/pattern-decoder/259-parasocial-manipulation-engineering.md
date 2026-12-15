@@ -5,7 +5,7 @@ chapter: 259
 title: "Parasocial Manipulation Engineering"
 slug: "parasocial-manipulation-engineering"
 source_html: "instruments/playbook/site/parasocial-manipulation-engineering.html"
-word_count: 1003
+word_count: 1011
 key_concepts: ["What is Parasocial Manipulation Engineering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ One-sided closeness with a creator, used for money
 
 Station 12 of 25 on the Online and technology line.
 
-Code O 12Stage: HookStandard tactic T057
+Code O 12 Stage: Hook Standard tactic T057
 
 ## What is Parasocial Manipulation Engineering?
 
@@ -140,14 +140,14 @@ Dark Patterns rely on how a screen is laid out, while this relies on felt affect
 
 Here the closeness is built slowly with a stranger, character or creator.
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Dark Patterns (AI-Adaptive)Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
+Dark Patterns (AI-Adaptive) Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
 
-Social EngineeringGetting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
+Social Engineering Getting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
 
-Manufactured IntimacyCreating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
+Manufactured Intimacy Creating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
 
-Algorithmic Targeting of Vulnerable PopulationsFinding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
+Algorithmic Targeting of Vulnerable Populations Finding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
 
-Pig Butchering (Long-Con Digital Fraud)A slow online fraud where a stranger wins your trust over weeks or months, then steers you into a fake investment or…
+Pig Butchering (Long-Con Digital Fraud) A slow online fraud where a stranger wins your trust over weeks or months, then steers you into a fake investment or…

@@ -5,7 +5,7 @@ chapter: 184
 title: "Kafka Trapping"
 slug: "kafka-trapping"
 source_html: "instruments/playbook/site/kafka-trapping.html"
-word_count: 1117
+word_count: 1124
 key_concepts: ["What is Kafka Trapping?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ When denying it is taken as proof
 
 Station 18 of 26 on the Dodging blame line.
 
-Code B 18Stage: ConfuseStandard tactic T147
+Code B 18 Stage: Confuse Standard tactic T147
 
 ## What is Kafka Trapping?
 
@@ -140,12 +140,12 @@ DARVO turns the confrontation around so the accuser becomes the injured party. H
 
 Whataboutism answers a charge with a charge of your own. Nothing here needs a counter-charge.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
-WhataboutismThe reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
+Whataboutism The reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
 
-Pseudo-LogicDefending a claim by pointing back to the claim itself, so no outside fact is ever allowed to test it.
+Pseudo-Logic Defending a claim by pointing back to the claim itself, so no outside fact is ever allowed to test it.
 
-Double BindsGiving someone demands that contradict each other, so that whatever they choose, they are told they chose wrong.
+Double Binds Giving someone demands that contradict each other, so that whatever they choose, they are told they chose wrong.

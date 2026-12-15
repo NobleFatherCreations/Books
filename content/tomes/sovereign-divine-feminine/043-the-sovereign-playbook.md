@@ -5,7 +5,7 @@ chapter: 43
 title: "The Sovereign Playbook"
 slug: "the-sovereign-playbook"
 source_html: "library/feminine/the-sovereign-playbook.html"
-word_count: 1446
+word_count: 1449
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -462,8 +462,8 @@ Sovereignty is not winning the war-it’s refusing to live on the battlefield.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

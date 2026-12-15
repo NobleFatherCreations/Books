@@ -5,7 +5,7 @@ chapter: 104
 title: "Emotional Invalidation"
 slug: "emotional-invalidation"
 source_html: "instruments/playbook/site/emotional-invalidation.html"
-word_count: 975
+word_count: 983
 key_concepts: ["What is Emotional Invalidation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 8 of 28 on the Put-downs that wear you down line.
 
-Code W 08Stage: DevalueStandard tactic T085
+Code W 08 Stage: Devalue Standard tactic T085
 
 ## What is Emotional Invalidation?
 
@@ -136,17 +136,17 @@ Contempt looks down on you. Emotional invalidation may be said gently and still 
 
 Shame Installation says you are inadequate, while invalidation says your reaction is not permitted. Name-Calling Disguised as Humor reaches a similar place by making your hurt the joke, but invalidation simply rules the feeling out.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Name-Calling Disguised as HumorPutting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
+Name-Calling Disguised as Humor Putting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Toxic Positivity / Weaponized OptimismToxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…
+Toxic Positivity / Weaponized Optimism Toxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…
 
 ## Where this comes up in the books
 

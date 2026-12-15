@@ -5,7 +5,7 @@ chapter: 457
 title: "The Isolated Incident Quarantine"
 slug: "fractal2-entertainment-the-isolated-incident-quarantine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-isolated-incident-quarantine.html"
-word_count: 3148
+word_count: 3154
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Campus-Level Containmentstage 5
+- Campus-Level Containment stage 5
 
-- Case Closure Protocolstage 5
+- Case Closure Protocol stage 5
 
-- Cross-Campus Blindnessstage 5
+- Cross-Campus Blindness stage 5
 
-- Aggregate Reporting Substitutionstage 4
+- Aggregate Reporting Substitution stage 4
 
-- Policy Adequacy Defensestage 4
+- Policy Adequacy Defense stage 4
 
-- Accountability Fragmentationstage 4
+- Accountability Fragmentation stage 4
 
 Quick read 5 min · full pattern 13 min
 

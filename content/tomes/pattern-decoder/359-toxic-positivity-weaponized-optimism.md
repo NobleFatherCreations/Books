@@ -5,7 +5,7 @@ chapter: 359
 title: "Toxic Positivity / Weaponized Optimism"
 slug: "toxic-positivity-weaponized-optimism"
 source_html: "instruments/playbook/site/toxic-positivity-weaponized-optimism.html"
-word_count: 987
+word_count: 994
 key_concepts: ["What is Toxic Positivity / Weaponized Optimism?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 27 of 28 on the Put-downs that wear you down line.
 
-Code W 27Stage: ConfuseStandard tactic T140
+Code W 27 Stage: Confuse Standard tactic T140
 
 ## What is Toxic Positivity / Weaponized Optimism?
 
@@ -140,15 +140,15 @@ Dehumanization leaves out your viewpoint by talking about you, while this one he
 
 Here you are asked to feel better instead of being heard.
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-DehumanizationDehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…
+Dehumanization Dehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…
 
-Overcorrection DemandsOvercorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
+Overcorrection Demands Overcorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Thought-Stopping ClichésStock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
+Thought-Stopping Clichés Stock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
 
 ## Where this comes up in the books
 

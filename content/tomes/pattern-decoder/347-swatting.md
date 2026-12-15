@@ -5,7 +5,7 @@ chapter: 347
 title: "Swatting"
 slug: "swatting"
 source_html: "instruments/playbook/site/swatting.html"
-word_count: 1027
+word_count: 1031
 key_concepts: ["Safety first","What is Swatting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 22 of 25 on the Online and technology line.
 
-Code O 22Stage: DiscardStandard tactic T320
+Code O 22 Stage: Discard Standard tactic T320
 
 ## Safety first
 
@@ -150,6 +150,6 @@ Swatting is a false emergency report that brings an immediate armed response, so
 
 Swatting is knowingly false and aimed at a person. It can sit alongside Doxxing and other harassment, but what defines it is the use of emergency services as the weapon.
 
-DoxxingPublishing a person’s private details, such as a home address or workplace, so others can find or harass them.
+Doxxing Publishing a person’s private details, such as a home address or workplace, so others can find or harass them.
 
-Uncorrected RecordThe accusation is public, loud and lasting, while any correction is quiet or missing, so the first version stays.
+Uncorrected Record The accusation is public, loud and lasting, while any correction is quiet or missing, so the first version stays.

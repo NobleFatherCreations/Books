@@ -5,7 +5,7 @@ chapter: 356
 title: "Time Theft"
 slug: "time-theft"
 source_html: "instruments/playbook/site/time-theft.html"
-word_count: 980
+word_count: 986
 key_concepts: ["What is Time Theft?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 42 of 50 on the Control over your life line.
 
-Code C 42Stage: DevalueStandard tactic T091
+Code C 42 Stage: Devalue Standard tactic T091
 
 ## What is Time Theft?
 
@@ -140,10 +140,10 @@ Monitoring & Surveillance asks for an account of where your time went. Time Thef
 
 Infantilization treats you as unable to manage your own affairs. This treats your hours as expendable, whatever you can manage.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…

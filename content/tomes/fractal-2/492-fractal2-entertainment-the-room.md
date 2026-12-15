@@ -5,7 +5,7 @@ chapter: 492
 title: "The Room"
 slug: "fractal2-entertainment-the-room"
 source_html: "library/fractal2/site/fractal2/entertainment/the-room.html"
-word_count: 3235
+word_count: 3239
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Conditioning & Behavioral Shaping · 4 tactics
 
 in the music and entertainment industry
 
-- Intimidationstage 6
+- Intimidation stage 6
 
-- Interrogationstage 6
+- Interrogation stage 6
 
-- Ambient Sexual Threatstage 6
+- Ambient Sexual Threat stage 6
 
-- FawningPattern Decoder
+- Fawning Pattern Decoder
 
 Quick read 6 min · full pattern 14 min
 

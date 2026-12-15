@@ -5,7 +5,7 @@ chapter: 325
 title: "Silent Coalitions"
 slug: "silent-coalitions"
 source_html: "instruments/playbook/site/silent-coalitions.html"
-word_count: 1033
+word_count: 1041
 key_concepts: ["What is Silent Coalitions?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Group exclusion through small, deniable slights
 
 Station 5 of 22 on the Turning people against you line.
 
-Code P 05Stage: IsolateStandard tactic T192
+Code P 05 Stage: Isolate Standard tactic T192
 
 ## What is Silent Coalitions?
 
@@ -138,17 +138,17 @@ Triangulation is active and spoken, with third parties quoted against you. A sil
 
 Flying Monkeys act, pressing or checking on you for someone else, while the coalition simply withholds. A polite hostile environment punishes people for speaking up, whereas a silent coalition can sideline someone who has said nothing at all.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+“Polite Hostile” Environments A workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
 
-OstracismA person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
+Ostracism A person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
 
-MobbingA group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.
+Mobbing A group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.
 
-Group ConsolidationPublicly punishing one person harshly enough that everyone watching learns what disagreement will cost them.
+Group Consolidation Publicly punishing one person harshly enough that everyone watching learns what disagreement will cost them.
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 25
 title: "Information Cascades"
 slug: "information-cascades"
 source_html: "library/feminine/information-cascades.html"
-word_count: 1180
+word_count: 1183
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -374,8 +374,8 @@ Love-centered means you refuse to harm yourself-or other women-by participating 
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

@@ -5,7 +5,7 @@ chapter: 51
 title: "Computational Propaganda"
 slug: "computational-propaganda"
 source_html: "instruments/playbook/site/computational-propaganda.html"
-word_count: 1046
+word_count: 1053
 key_concepts: ["What is Computational Propaganda?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Bots making a message look popular
 
 Station 19 of 25 on the Groups, cults and propaganda line.
 
-Code M 19Pattern
+Code M 19 Pattern
 
 ## What is Computational Propaganda?
 
@@ -36,9 +36,9 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Computational Propaganda is a combination of tactics used together. It is made of these tactics:
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Algorithmic ManipulationUsing feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
+Algorithmic Manipulation Using feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
 
 ## Signs it might be this
 
@@ -148,10 +148,10 @@ Astroturfing stages grassroots support by many means, including paid people and 
 
 Wedge Issue Exploitation is about which divisive topic gets pushed, and bots are only one possible amplifier.
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Manufactured ConsentSteering what the public sees and hears so that agreement with a decision looks like free choice when it was guided.
+Manufactured Consent Steering what the public sees and hears so that agreement with a decision looks like free choice when it was guided.
 
-Divide and ConquerDistance or distrust is created between people who might otherwise support one another, so they do not compare notes…
+Divide and Conquer Distance or distrust is created between people who might otherwise support one another, so they do not compare notes…
 
-Gish Gallop / Firehose of FalsehoodOverwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
+Gish Gallop / Firehose of Falsehood Overwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.

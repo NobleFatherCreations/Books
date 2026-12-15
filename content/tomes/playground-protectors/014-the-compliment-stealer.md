@@ -5,18 +5,18 @@ chapter: 14
 title: "THE COMPLIMENT STEALER"
 slug: "the-compliment-stealer"
 source_html: "library/children/the-compliment-stealer.html"
-word_count: 1659
+word_count: 1668
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🎁WORLD 2 · MISSION 13
+🎁 WORLD 2 · MISSION 13
 
 # THE COMPLIMENT STEALER
 
 A Guide to “Nice Words With Strings Attached”
 
-In this mission:ShaelaAmy
+In this mission: Shaela Amy
 
 For grown-ups, also known as: flattery, compliments with strings attached, buttering up
 
@@ -70,7 +70,7 @@ Both versions use the same machinery: compliment → agreement → taking things
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Strategic Compliment — “You’re literally the best at this!” (followed immediately by a request)
+TRICKY MOVE Move #1: The Strategic Compliment — “You’re literally the best at this!” (followed immediately by a request)
 
 POWER-UP!
 
@@ -86,7 +86,7 @@ Say this
 
 You’re not rejecting the compliment. You’re refusing the trade that’s attached to it.
 
-TRICKY MOVEMove #2: The Guilt Compliment — “After everything nice I said about you, you won’t help me?”
+TRICKY MOVE Move #2: The Guilt Compliment — “After everything nice I said about you, you won’t help me?”
 
 POWER-UP!
 
@@ -102,7 +102,7 @@ Say this
 
 Said warmly and completely. No apology for the completeness of it.
 
-TRICKY MOVEMove #3: The Backhanded Option — “You could just do the creative parts — it’ll take you like ten minutes since you’re so good.”
+TRICKY MOVE Move #3: The Backhanded Option — “You could just do the creative parts — it’ll take you like ten minutes since you’re so good.”
 
 POWER-UP!
 
@@ -202,12 +202,12 @@ That’s what real compliments feel like. Keep that feeling so you know the diff
 
 Parent and child: Have you ever been complimented in a way that made you feel like you owed something? Have you ever — maybe without meaning to — used a compliment to soften a request? What’s the difference between a genuine compliment and one that’s doing work?
 
-⭐Mission 13 complete!Next mission →
+⭐ Mission 13 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

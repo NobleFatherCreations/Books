@@ -5,7 +5,7 @@ chapter: 87
 title: "Disrupt-Then-Reframe"
 slug: "disrupt-then-reframe"
 source_html: "instruments/playbook/site/disrupt-then-reframe.html"
-word_count: 1098
+word_count: 1108
 key_concepts: ["What is Disrupt-Then-Reframe?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 41 of 53 on the Guilt, pressure and fear line.
 
-Code G 41Stage: HookStandard tactic T075
+Code G 41 Stage: Hook Standard tactic T075
 
 ## What is Disrupt-Then-Reframe?
 
@@ -142,18 +142,18 @@ Future Faking promises rewards; the reframe redescribes what is in front of you.
 
 Gaslighting makes you doubt what happened, while this pattern shapes how you see it as it happens.
 
-Commitment Traps / Foot-in-the-DoorWinning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
+Commitment Traps / Foot-in-the-Door Winning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-Manufactured ScarcityClaiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
+Manufactured Scarcity Claiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…

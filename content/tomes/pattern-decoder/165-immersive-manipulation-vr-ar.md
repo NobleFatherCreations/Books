@@ -5,7 +5,7 @@ chapter: 165
 title: "Immersive Manipulation (VR/AR)"
 slug: "immersive-manipulation-vr-ar"
 source_html: "instruments/playbook/site/immersive-manipulation-vr-ar.html"
-word_count: 945
+word_count: 951
 key_concepts: ["What is Immersive Manipulation (VR/AR)?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 11 of 25 on the Online and technology line.
 
-Code O 11Stage: ConfuseStandard tactic T168
+Code O 11 Stage: Confuse Standard tactic T168
 
 ## What is Immersive Manipulation (VR/AR)?
 
@@ -138,10 +138,10 @@ Parasocial Manipulation Engineering builds a felt relationship with a figure, bu
 
 An immersive scene may never present a decision, only a lasting impression.
 
-Algorithmic ManipulationUsing feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
+Algorithmic Manipulation Using feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
 
-Parasocial Manipulation EngineeringBuilding a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
+Parasocial Manipulation Engineering Building a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
 
-Dark Patterns (AI-Adaptive)Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
+Dark Patterns (AI-Adaptive) Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
 
-Biometric ExploitationReading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…
+Biometric Exploitation Reading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…

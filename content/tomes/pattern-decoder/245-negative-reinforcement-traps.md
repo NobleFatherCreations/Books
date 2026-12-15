@@ -5,7 +5,7 @@ chapter: 245
 title: "Negative Reinforcement Traps"
 slug: "negative-reinforcement-traps"
 source_html: "instruments/playbook/site/negative-reinforcement-traps.html"
-word_count: 1141
+word_count: 1149
 key_concepts: ["What is Negative Reinforcement Traps?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ The tension stops only when you give in
 
 Station 18 of 53 on the Guilt, pressure and fear line.
 
-Code G 18Stage: ControlStandard tactic T232
+Code G 18 Stage: Control Standard tactic T232
 
 ## What is Negative Reinforcement Traps?
 
@@ -144,14 +144,14 @@ Nonverbal Dominance is the sigh, stare or eye roll itself. Here the point is how
 
 Ritualized Exhaustion wears down a person through demands and lost sleep. This pattern leaves your rest alone and works through the timing of relief.
 
-Emotion ControlRewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
+Emotion Control Rewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
 
-Withholding / Silent TreatmentWithholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…
+Withholding / Silent Treatment Withholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Ambient Abuse / Atmosphere ControlA steady climate of tension, criticism and unpredictability. No single moment looks serious, but the whole leaves a…
+Ambient Abuse / Atmosphere Control A steady climate of tension, criticism and unpredictability. No single moment looks serious, but the whole leaves a…

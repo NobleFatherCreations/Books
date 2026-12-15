@@ -5,7 +5,7 @@ chapter: 421
 title: "The Compliment Trap"
 slug: "fractal2-entertainment-the-compliment-trap"
 source_html: "library/fractal2/site/fractal2/entertainment/the-compliment-trap.html"
-word_count: 2685
+word_count: 2690
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Capture & Attachment · 5 tactics
 
 in the music and entertainment industry
 
-- Pedestal Ploystage 1
+- Pedestal Ploy stage 1
 
-- Neggingstage 3
+- Negging stage 3
 
-- Comparative Devaluationstage 3
+- Comparative Devaluation stage 3
 
-- Intermittent Reinforcementstage 3
+- Intermittent Reinforcement stage 3
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
 Quick read 4 min · full pattern 11 min
 

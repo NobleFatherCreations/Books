@@ -5,7 +5,7 @@ chapter: 103
 title: "A.C.C.E.S.S.: Disabled & Neurodivergent Edition"
 slug: "disabled-and-neurodivergent"
 source_html: "library/festival/disabled-and-neurodivergent.html"
-word_count: 663
+word_count: 666
 key_concepts: ["The A.C.C.E.S.S. check","How the guide is built","Sentences to carry","The 13 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -92,8 +92,8 @@ The scene says everyone belongs. This guide is for making that true for you — 
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

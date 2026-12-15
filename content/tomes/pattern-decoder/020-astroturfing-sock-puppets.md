@@ -5,7 +5,7 @@ chapter: 20
 title: "Astroturfing / Sock Puppets"
 slug: "astroturfing-sock-puppets"
 source_html: "instruments/playbook/site/astroturfing-sock-puppets.html"
-word_count: 1010
+word_count: 1017
 key_concepts: ["What is Astroturfing / Sock Puppets?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Fake grassroots support
 
 Station 12 of 25 on the Groups, cults and propaganda line.
 
-Code M 12Stage: ConfuseStandard tactic T163
+Code M 12 Stage: Confuse Standard tactic T163
 
 ## What is Astroturfing / Sock Puppets?
 
@@ -138,15 +138,15 @@ Manufactured Consent shapes what a whole society treats as normal through media 
 
 Normative Messaging uses real people’s norms to nudge behavior openly. Astroturfing is the one built on voices that hide who is behind them.
 
-Manufactured ConsentSteering what the public sees and hears so that agreement with a decision looks like free choice when it was guided.
+Manufactured Consent Steering what the public sees and hears so that agreement with a decision looks like free choice when it was guided.
 
-Computational PropagandaUsing bots, fake accounts and automated tools to flood public talk with political messages posing as real opinion, at…
+Computational Propaganda Using bots, fake accounts and automated tools to flood public talk with political messages posing as real opinion, at…
 
-False Consensus / Social Proof PressureSomeone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
+False Consensus / Social Proof Pressure Someone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
 
-Controlled OppositionA protest group, critic or movement secretly funded, steered or shaped by the power it seems to oppose, so dissent…
+Controlled Opposition A protest group, critic or movement secretly funded, steered or shaped by the power it seems to oppose, so dissent…
 
-Agent of Influence OperationsA public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
+Agent of Influence Operations A public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 124
 title: "Financial Control"
 slug: "financial-control"
 source_html: "instruments/playbook/site/financial-control.html"
-word_count: 1272
+word_count: 1280
 key_concepts: ["Safety first","What is Financial Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 14 of 50 on the Control over your life line.
 
-Code C 14Stage: ControlStandard tactic T228
+Code C 14 Stage: Control Standard tactic T228
 
 ## Safety first
 
@@ -150,17 +150,17 @@ Infantilization treats you as unable to run your affairs in general, while finan
 
 Here the rule can be simply that the money is theirs. Isolation undermines your other relationships, whereas this limits the money needed to pay, travel or stay.
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-“I Know Best” Paternalism / Velvet Glove ControlOverriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
+“I Know Best” Paternalism / Velvet Glove Control Overriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Financial Dependence by DesignSetting up money, work and account access so that one person cannot manage alone, no matter how either person feels…
+Financial Dependence by Design Setting up money, work and account access so that one person cannot manage alone, no matter how either person feels…
 
-Forced DependencyOne person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
+Forced Dependency One person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
 
-Moving-in-SilenceSettling a big matter that changes someone else’s life without telling or asking them, so they hear about it only when…
+Moving-in-Silence Settling a big matter that changes someone else’s life without telling or asking them, so they hear about it only when…
 
 ## Where this comes up in the books
 

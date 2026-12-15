@@ -5,7 +5,7 @@ chapter: 166
 title: "Impossible Metrics"
 slug: "impossible-metrics"
 source_html: "instruments/playbook/site/impossible-metrics.html"
-word_count: 1091
+word_count: 1098
 key_concepts: ["What is Impossible Metrics?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 9 of 61 on the Work, school and systems line.
 
-Code S 09Stage: DevalueStandard tactic T097
+Code S 09 Stage: Devalue Standard tactic T097
 
 ## What is Impossible Metrics?
 
@@ -148,12 +148,12 @@ Shame Installation turns a failure into a judgment about who you are, whereas th
 
 Here nothing is threatened, and the record carries the consequence.
 
-Comparative DevaluationHolding a person up against someone else, again and again, in a way that always leaves them coming up short.
+Comparative Devaluation Holding a person up against someone else, again and again, in a way that always leaves them coming up short.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…

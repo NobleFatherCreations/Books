@@ -5,7 +5,7 @@ chapter: 242
 title: "Mystical Manipulation"
 slug: "mystical-manipulation"
 source_html: "instruments/playbook/site/mystical-manipulation.html"
-word_count: 1093
+word_count: 1100
 key_concepts: ["Safety first","What is Mystical Manipulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Staged signs that the leader is chosen
 
 Station 25 of 25 on the Groups, cults and propaganda line.
 
-Code M 25Stage: HookStandard tactic T055
+Code M 25 Stage: Hook Standard tactic T055
 
 ## Safety first
 
@@ -142,15 +142,15 @@ Sacred Science protects the doctrine from questions, while mystical manipulation
 
 Milieu Control limits what members can check, which helps staged events stay unexamined. The marker here is an arranged event passed off as spontaneous.
 
-Sacred ScienceTreating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
+Sacred Science Treating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
 
-Demand for PuritySetting a standard of moral perfection that no one can meet, which leaves members ashamed and looking only to the…
+Demand for Purity Setting a standard of moral perfection that no one can meet, which leaves members ashamed and looking only to the…
 
-Milieu ControlA group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
+Milieu Control A group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
 
-Charismatic Authority DependenceMaking a single leader the only trusted source of truth, meaning and safety, so that winning the leader’s approval…
+Charismatic Authority Dependence Making a single leader the only trusted source of truth, meaning and safety, so that winning the leader’s approval…
 
-Manufactured DestinyPresenting a relationship as fated or cosmically arranged, so that doubting it, slowing it down or leaving it is…
+Manufactured Destiny Presenting a relationship as fated or cosmically arranged, so that doubting it, slowing it down or leaving it is…
 
 ## Where this comes up in the books
 

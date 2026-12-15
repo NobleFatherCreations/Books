@@ -5,7 +5,7 @@ chapter: 224
 title: "Meta-Gaslighting"
 slug: "meta-gaslighting"
 source_html: "instruments/playbook/site/meta-gaslighting.html"
-word_count: 1025
+word_count: 1033
 key_concepts: ["What is Meta-Gaslighting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Told that naming the problem is the problem
 
 Station 35 of 46 on the Twisting what is real line.
 
-Code T 35Stage: ConfuseStandard tactic T159
+Code T 35 Stage: Confuse Standard tactic T159
 
 ## What is Meta-Gaslighting?
 
@@ -136,14 +136,14 @@ Gaslighting disputes what you saw, while meta-gaslighting disputes your right to
 
 Countering contradicts your account of events. This tactic answers your account of the pattern by casting you as the offender.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
-Semantic Erosion / Meaning DilutionUsing a serious word for so many small things that it loses its weight when someone needs it for something real.
+Semantic Erosion / Meaning Dilution Using a serious word for so many small things that it loses its weight when someone needs it for something real.
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…

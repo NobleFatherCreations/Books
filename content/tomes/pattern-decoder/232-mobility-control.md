@@ -5,7 +5,7 @@ chapter: 232
 title: "Mobility Control"
 slug: "mobility-control"
 source_html: "instruments/playbook/site/mobility-control.html"
-word_count: 1116
+word_count: 1126
 key_concepts: ["Safety first","What is Mobility Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 23 of 50 on the Control over your life line.
 
-Code C 23Stage: ControlStandard tactic T238
+Code C 23 Stage: Control Standard tactic T238
 
 ## Safety first
 
@@ -144,18 +144,18 @@ Resource Sabotage / Sabotaging Success undermines work or progress. Location Tra
 
 Document Confiscation takes papers you need, which is one way of controlling movement, but mobility control also covers keys, transport, permission and physical barriers. Isolation cuts a person off from others, which restricting movement often does as a result.
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
-Document ConfiscationPassports, identity papers, visas or certificates are taken “for safekeeping”, so leaving, travelling or proving who…
+Document Confiscation Passports, identity papers, visas or certificates are taken “for safekeeping”, so leaving, travelling or proving who…
 
-HR ShieldingA workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
+HR Shielding A workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Paper-Trail TrapsCreating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
+Paper-Trail Traps Creating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…

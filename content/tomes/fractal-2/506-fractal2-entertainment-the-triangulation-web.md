@@ -5,7 +5,7 @@ chapter: 506
 title: "The Triangulation Web"
 slug: "fractal2-entertainment-the-triangulation-web"
 source_html: "library/fractal2/site/fractal2/entertainment/the-triangulation-web.html"
-word_count: 2931
+word_count: 2937
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Confidential Disclosure Seedingstage 5
+- Confidential Disclosure Seeding stage 5
 
-- Selective Truth Weaponizationstage 4
+- Selective Truth Weaponization stage 4
 
-- Defensive Withdrawal Inductionstage 5
+- Defensive Withdrawal Induction stage 5
 
-- Mirror Operationstage 5
+- Mirror Operation stage 5
 
-- Central Positioningstage 5
+- Central Positioning stage 5
 
-- Dependency Installationstage 6
+- Dependency Installation stage 6
 
 Quick read 5 min · full pattern 12 min
 

@@ -5,7 +5,7 @@ chapter: 321
 title: "Shame Installation"
 slug: "shame-installation"
 source_html: "instruments/playbook/site/shame-installation.html"
-word_count: 1029
+word_count: 1037
 key_concepts: ["What is Shame Installation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 1 of 28 on the Put-downs that wear you down line.
 
-Code W 01Stage: DevalueStandard tactic T079
+Code W 01 Stage: Devalue Standard tactic T079
 
 ## What is Shame Installation?
 
@@ -144,17 +144,17 @@ Emotional Invalidation disputes your feelings, while shame installation disputes
 
 Here the standard is a vague idea of what a decent human would be, and not a person.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Comparative DevaluationHolding a person up against someone else, again and again, in a way that always leaves them coming up short.
+Comparative Devaluation Holding a person up against someone else, again and again, in a way that always leaves them coming up short.
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Demand for PuritySetting a standard of moral perfection that no one can meet, which leaves members ashamed and looking only to the…
+Demand for Purity Setting a standard of moral perfection that no one can meet, which leaves members ashamed and looking only to the…
 
-Public ExposureSomeone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
+Public Exposure Someone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
 
 ## Where this comes up in the books
 

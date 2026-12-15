@@ -5,7 +5,7 @@ chapter: 13
 title: "The Cult That Calls Itself Family"
 slug: "the-cult-that-calls-itself-family"
 source_html: "library/wook/the-cult-that-calls-itself-family.html"
-word_count: 10860
+word_count: 10863
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","King Dave (Self-Crowned)","Track 01: The Camp Mom Power Grab"]
 media_cue: null
 ---
@@ -794,8 +794,8 @@ Service Road has its manifesto. Chapter 9 is where the manifesto meets the row �
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

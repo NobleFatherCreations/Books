@@ -5,7 +5,7 @@ chapter: 263
 title: "The Front of the Crowd"
 slug: "event-the-front-of-the-crowd"
 source_html: "library/festival/event-the-front-of-the-crowd.html"
-word_count: 741
+word_count: 744
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — Somebody Must Be Able To Stop It Without Permission","The Move","Say This"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ Back to the E.V.E.N.T. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

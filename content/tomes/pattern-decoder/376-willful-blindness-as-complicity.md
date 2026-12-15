@@ -5,7 +5,7 @@ chapter: 376
 title: "Willful Blindness as Complicity"
 slug: "willful-blindness-as-complicity"
 source_html: "instruments/playbook/site/willful-blindness-as-complicity.html"
-word_count: 1105
+word_count: 1113
 key_concepts: ["What is Willful Blindness as Complicity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 36 of 61 on the Work, school and systems line.
 
-Code S 36Stage: ConfuseStandard tactic T145
+Code S 36 Stage: Confuse Standard tactic T145
 
 ## What is Willful Blindness as Complicity?
 
@@ -142,14 +142,14 @@ Resource Sabotage removes what you need, such as funding or support, and then bl
 
 Emotion Control tells you which feelings are acceptable to show. This pattern is about someone declining to receive your report, whatever you feel.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Emotion ControlRewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
+Emotion Control Rewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
 
-Institutional BetrayalAn institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
+Institutional Betrayal An institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
-Silence as PolicyBuilding a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
+Silence as Policy Building a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
 
-Performative Allyship / False SolidarityPublic support for a cause or group that private actions and choices do not match, so it earns trust it has not backed…
+Performative Allyship / False Solidarity Public support for a cause or group that private actions and choices do not match, so it earns trust it has not backed…

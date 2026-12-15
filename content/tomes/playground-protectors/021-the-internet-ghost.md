@@ -5,18 +5,18 @@ chapter: 21
 title: "THE INTERNET GHOST"
 slug: "the-internet-ghost"
 source_html: "library/children/the-internet-ghost.html"
-word_count: 1920
+word_count: 1929
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-👾WORLD 3 · MISSION 20
+👾 WORLD 3 · MISSION 20
 
 # THE INTERNET GHOST
 
 A Guide to “Who Are You Actually Talking To?”
 
-In this mission:ShaelaZill
+In this mission: Shaela Zill
 
 For grown-ups, also known as: online stranger, catfishing, online grooming, online safety for kids
 
@@ -94,7 +94,7 @@ The elements Shaela encounters:
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Perfect Friend — someone online who seems to know exactly what you need to hear.
+TRICKY MOVE Move #1: The Perfect Friend — someone online who seems to know exactly what you need to hear.
 
 POWER-UP!
 
@@ -120,7 +120,7 @@ Say this
 
 Watch the response. Real peers are usually fine with this. Ghosts find reasons why it doesn’t work.
 
-TRICKY MOVEMove #2: The Platform Move — the request to shift from a visible, semi-public platform to a private channel.
+TRICKY MOVE Move #2: The Platform Move — the request to shift from a visible, semi-public platform to a private channel.
 
 POWER-UP!
 
@@ -134,7 +134,7 @@ Say this
 
 “I’m good chatting here for now — I’m not really comfortable sharing my number with someone I haven’t met in person properly yet. Makes sense, right?”
 
-TRICKY MOVEMove #3: The Resonance Hit — a message that feels so perfectly accurate it produces immediate deep trust.
+TRICKY MOVE Move #3: The Resonance Hit — a message that feels so perfectly accurate it produces immediate deep trust.
 
 POWER-UP!
 
@@ -244,12 +244,12 @@ If yes — adjust your privacy settings or remove the information. Your daily li
 
 Parent and child: Sit down together and look at your child’s public social media profiles. What information is visible? What could a stranger learn? What are the family rules about online friendships — when is it okay to share contact information, and what’s the verification process? Make the rules explicit now so they don’t have to be invented in a moment of pressure.
 
-⭐Mission 20 complete!Next mission →
+⭐ Mission 20 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

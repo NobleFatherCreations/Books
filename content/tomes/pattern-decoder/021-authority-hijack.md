@@ -5,7 +5,7 @@ chapter: 21
 title: "Authority Hijack"
 slug: "authority-hijack"
 source_html: "instruments/playbook/site/authority-hijack.html"
-word_count: 983
+word_count: 991
 key_concepts: ["What is Authority Hijack?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 27 of 46 on the Twisting what is real line.
 
-Code T 27Stage: ConfuseStandard tactic T117
+Code T 27 Stage: Confuse Standard tactic T117
 
 ## What is Authority Hijack?
 
@@ -142,17 +142,17 @@ Gaslighting disputes what happened, while this one disputes what is going on ins
 
 This one changes how you are told to see yourself.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Doctrine Over PersonTeaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
+Doctrine Over Person Teaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
 
-False AuthorityPresenting a personal opinion or bias as neutral fact. Disagreeing then looks like arguing against reality.
+False Authority Presenting a personal opinion or bias as neutral fact. Disagreeing then looks like arguing against reality.
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 296
 title: "Punitive Transfer"
 slug: "punitive-transfer"
 source_html: "instruments/playbook/site/punitive-transfer.html"
-word_count: 1087
+word_count: 1097
 key_concepts: ["What is Punitive Transfer?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 44 of 61 on the Work, school and systems line.
 
-Code S 44Stage: DiscardStandard tactic T315
+Code S 44 Stage: Discard Standard tactic T315
 
 ## What is Punitive Transfer?
 
@@ -142,18 +142,18 @@ Manufactured Closure and Record Erasure act on the complaint and its evidence ra
 
 A genuine protective move is one you were consulted about, often at your own request.
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
 
-Legal AbuseRepeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
+Legal Abuse Repeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
 
-Managed ExitOrchestrating the departure to maximize the system’s control over the narrative.
+Managed Exit Orchestrating the departure to maximize the system’s control over the narrative.
 
-Manufactured ClosureThe matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
+Manufactured Closure The matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
 
-Paid SilenceMoney, a reference, a role or another benefit is offered in exchange for not speaking about what happened.
+Paid Silence Money, a reference, a role or another benefit is offered in exchange for not speaking about what happened.
 
-Record ErasureRecords, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
+Record Erasure Records, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
 
-Replacement DisplayPublicly showcasing your replacement to signal your disposability.
+Replacement Display Publicly showcasing your replacement to signal your disposability.
 
-Sudden DevaluationAn abrupt shift from investment to disposal.
+Sudden Devaluation An abrupt shift from investment to disposal.

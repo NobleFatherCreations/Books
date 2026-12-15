@@ -5,7 +5,7 @@ chapter: 148
 title: "Group Consolidation"
 slug: "group-consolidation"
 source_html: "instruments/playbook/site/group-consolidation.html"
-word_count: 1171
+word_count: 1182
 key_concepts: ["What is Group Consolidation?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Punishing one person as a warning to all
 
 Station 4 of 22 on the Turning people against you line.
 
-Code P 04Pattern
+Code P 04 Pattern
 
 ## What is Group Consolidation?
 
@@ -36,15 +36,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Group Consolidation is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+“Polite Hostile” Environments A workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
 
-Silent CoalitionsA group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
+Silent Coalitions A group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Public ExposureSomeone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
+Public Exposure Someone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
 
-Humiliation RitualsA formal routine of shaming people in front of others, presented as initiation or growth, where the pain is treated as…
+Humiliation Rituals A formal routine of shaming people in front of others, presented as initiation or growth, where the pain is treated as…
 
 ## Signs it might be this
 
@@ -150,15 +150,15 @@ A polite hostile environment punishes quietly and deniably, while group consolid
 
 Triangulation sets two people against each other with borrowed voices. Consolidation speaks to the whole group through one person’s example.
 
-“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+“Polite Hostile” Environments A workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
 
-Silent CoalitionsA group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
+Silent Coalitions A group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Public ExposureSomeone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
+Public Exposure Someone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
 
-Humiliation RitualsA formal routine of shaming people in front of others, presented as initiation or growth, where the pain is treated as…
+Humiliation Rituals A formal routine of shaming people in front of others, presented as initiation or growth, where the pain is treated as…
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 167
 title: "Incident Siloing"
 slug: "incident-siloing"
 source_html: "instruments/playbook/site/incident-siloing.html"
-word_count: 1105
+word_count: 1112
 key_concepts: ["Safety first","What is Incident Siloing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 26 of 61 on the Work, school and systems line.
 
-Code S 26Stage: IsolateStandard tactic T207
+Code S 26 Stage: Isolate Standard tactic T207
 
 ## Safety first
 
@@ -144,12 +144,12 @@ Front-Person Exposure pushes blame onto one visible person, whereas siloing spre
 
 Participation Penalty punishes the person who speaks up, while siloing simply makes speaking up add up to nothing. Stonewalling refuses to engage, and siloing engages every time but closes the case.
 
-“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+“Polite Hostile” Environments A workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
 
-Front-Person ExposureOne person is made the public face of a decision many people shared, so they take the reaction alone.
+Front-Person Exposure One person is made the public face of a decision many people shared, so they take the reaction alone.
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-Participation PenaltyTaking part, asking for help or speaking up exposes a person to new risk, so staying away becomes the safer choice.
+Participation Penalty Taking part, asking for help or speaking up exposes a person to new risk, so staying away becomes the safer choice.
 
-StonewallingComplete refusal to engage, respond, or resolve.
+Stonewalling Complete refusal to engage, respond, or resolve.

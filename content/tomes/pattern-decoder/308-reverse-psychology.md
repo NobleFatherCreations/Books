@@ -5,7 +5,7 @@ chapter: 308
 title: "Reverse Psychology"
 slug: "reverse-psychology"
 source_html: "instruments/playbook/site/reverse-psychology.html"
-word_count: 905
+word_count: 912
 key_concepts: ["What is Reverse Psychology?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 37 of 53 on the Guilt, pressure and fear line.
 
-Code G 37Stage: ConfuseStandard tactic T141
+Code G 37 Stage: Confuse Standard tactic T141
 
 ## What is Reverse Psychology?
 
@@ -136,12 +136,12 @@ Interrogation demands answers and is openly forceful. Here the speaker seems to 
 
 The pull in this tactic comes from your resistance.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-InterrogationDemanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
+Interrogation Demanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
 
-BaitingProvoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
+Baiting Provoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
 
-Choice RestrictionSomeone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
+Choice Restriction Someone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…

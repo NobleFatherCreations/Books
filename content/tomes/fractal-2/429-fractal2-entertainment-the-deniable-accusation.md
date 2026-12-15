@@ -5,7 +5,7 @@ chapter: 429
 title: "The Deniable Accusation"
 slug: "fractal2-entertainment-the-deniable-accusation"
 source_html: "library/fractal2/site/fractal2/entertainment/the-deniable-accusation.html"
-word_count: 2800
+word_count: 2804
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Accountability Evasion · 4 tactics
 
 in the music and entertainment industry
 
-- Just Asking Questionsstage 4
+- Just Asking Questions stage 4
 
-- Motte-and-Baileystage 4
+- Motte-and-Bailey stage 4
 
-- Victim Blamingstage 4
+- Victim Blaming stage 4
 
-- Legal Abusestage 7
+- Legal Abuse stage 7
 
 Quick read 4 min · full pattern 12 min
 

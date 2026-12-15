@@ -5,7 +5,7 @@ chapter: 129
 title: "C.R.E.A.T.E.: Live Painters & Artists Edition"
 slug: "live-painters-and-artists"
 source_html: "library/festival/live-painters-and-artists.html"
-word_count: 559
+word_count: 562
 key_concepts: ["The C.R.E.A.T.E. check","How the guide is built","Sentences to carry","The 16 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -96,8 +96,8 @@ Your art is yours. Your body is yours. Your worth is not for sale.
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

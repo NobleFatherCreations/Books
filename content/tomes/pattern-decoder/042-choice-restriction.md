@@ -5,7 +5,7 @@ chapter: 42
 title: "Choice Restriction"
 slug: "choice-restriction"
 source_html: "instruments/playbook/site/choice-restriction.html"
-word_count: 1215
+word_count: 1221
 key_concepts: ["Safety first","What is Choice Restriction?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 46 of 50 on the Control over your life line.
 
-Code C 46Stage: ControlStandard tactic T266
+Code C 46 Stage: Control Standard tactic T266
 
 ## Safety first
 
@@ -150,10 +150,10 @@ Ultimatums attach a threatened loss to a forced either-or, while no threat is ne
 
 Choice restriction removes the alternatives to one outcome.
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Moving-in-SilenceSettling a big matter that changes someone else’s life without telling or asking them, so they hear about it only when…
+Moving-in-Silence Settling a big matter that changes someone else’s life without telling or asking them, so they hear about it only when…

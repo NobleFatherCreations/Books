@@ -5,7 +5,7 @@ chapter: 444
 title: "The Gauntlet"
 slug: "fractal2-entertainment-the-gauntlet"
 source_html: "library/fractal2/site/fractal2/entertainment/the-gauntlet.html"
-word_count: 3135
+word_count: 3143
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Specialized Exploitation · 8 tactics
 
 in the music and entertainment industry
 
-- Extinction Burstsstage 6
+- Extinction Bursts stage 6
 
-- Hooveringstage 2
+- Hoovering stage 2
 
-- Smear Campaignsstage 5
+- Smear Campaigns stage 5
 
-- Stalking-by-Notificationstage 6
+- Stalking-by-Notification stage 6
 
-- Flying Monkeysstage 5
+- Flying Monkeys stage 5
 
-- Punishment by Proxystage 6
+- Punishment by Proxy stage 6
 
-- Legal/Administrative Threatsstage 6
+- Legal/Administrative Threats stage 6
 
-- Emotional Blackmailstage 6
+- Emotional Blackmail stage 6
 
 Quick read 6 min · full pattern 13 min
 

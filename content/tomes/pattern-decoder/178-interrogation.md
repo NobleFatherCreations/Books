@@ -5,7 +5,7 @@ chapter: 178
 title: "Interrogation"
 slug: "interrogation"
 source_html: "instruments/playbook/site/interrogation.html"
-word_count: 1123
+word_count: 1130
 key_concepts: ["Safety first","What is Interrogation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 41 of 50 on the Control over your life line.
 
-Code C 41Stage: ControlStandard tactic T263
+Code C 41 Stage: Control Standard tactic T263
 
 ## Safety first
 
@@ -148,15 +148,15 @@ An ultimatum comes with a threat of loss, while questioning relies on persistenc
 
 The telling feature is that the answer is demanded, not requested.
 
-Response-Time PolicingTreating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.
+Response-Time Policing Treating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
-Overcorrection DemandsOvercorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
+Overcorrection Demands Overcorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
 
 ## Where this comes up in the books
 

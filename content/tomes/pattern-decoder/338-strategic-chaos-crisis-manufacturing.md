@@ -5,7 +5,7 @@ chapter: 338
 title: "Strategic Chaos / Crisis Manufacturing"
 slug: "strategic-chaos-crisis-manufacturing"
 source_html: "instruments/playbook/site/strategic-chaos-crisis-manufacturing.html"
-word_count: 1186
+word_count: 1196
 key_concepts: ["Safety first","What is Strategic Chaos / Crisis Manufacturing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 33 of 50 on the Control over your life line.
 
-Code C 33Stage: ControlStandard tactic T234
+Code C 33 Stage: Control Standard tactic T234
 
 ## Safety first
 
@@ -146,18 +146,18 @@ Forced Dependency makes you rely on someone, which chaos can feed. Moral Framing
 
 Manufactured Urgency puts a deadline on one decision, whereas strategic chaos is a standing climate of emergencies.
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
-Forced DependencyOne person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
+Forced Dependency One person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Moral FramingAnswering someone’s boundary, objection or criticism with a judgment of their character, such as selfish or disloyal…
+Moral Framing Answering someone’s boundary, objection or criticism with a judgment of their character, such as selfish or disloyal…
 
-Moral Licensing / Strategic PhilanthropyPointing to a good character or past good deeds as a reason the present complaint does not need an answer.
+Moral Licensing / Strategic Philanthropy Pointing to a good character or past good deeds as a reason the present complaint does not need an answer.
 
-Negative Reinforcement TrapsA cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
+Negative Reinforcement Traps A cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…

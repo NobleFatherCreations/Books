@@ -5,7 +5,7 @@ chapter: 9
 title: "Digital Identity Destruction"
 slug: "fractal2-entertainment-digital-identity-destruction"
 source_html: "library/fractal2/site/fractal2/entertainment/digital-identity-destruction.html"
-word_count: 3234
+word_count: 3243
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,23 +16,23 @@ Digital & Technological · 9 tactics
 
 in the music and entertainment industry
 
-- Doxxingstage 8
+- Doxxing stage 8
 
-- Deepfake Video/Audiostage 8
+- Deepfake Video/Audio stage 8
 
-- AI Voice Cloningstage 8
+- AI Voice Cloning stage 8
 
-- Forged Screenshotsstage 8
+- Forged Screenshots stage 8
 
-- Account Takeoverstage 6
+- Account Takeover stage 6
 
-- Intimate Image Abusestage 8
+- Intimate Image Abuse stage 8
 
-- Reputation Launderingstage 4
+- Reputation Laundering stage 4
 
-- Context Collapsestage 8
+- Context Collapse stage 8
 
-- Sock Puppetsstage 4
+- Sock Puppets stage 4
 
 Quick read 6 min · full pattern 12 min
 

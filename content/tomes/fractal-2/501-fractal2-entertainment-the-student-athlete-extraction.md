@@ -5,7 +5,7 @@ chapter: 501
 title: "The Student Athlete Extraction"
 slug: "fractal2-entertainment-the-student-athlete-extraction"
 source_html: "library/fractal2/site/fractal2/entertainment/the-student-athlete-extraction.html"
-word_count: 3231
+word_count: 3237
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Specialized Exploitation · 6 tactics
 
 in the music and entertainment industry
 
-- Talent Identification and Institutional Capturestage 1
+- Talent Identification and Institutional Capture stage 1
 
-- Academic Subordinationstage 6
+- Academic Subordination stage 6
 
-- Labor Extractionstage 6
+- Labor Extraction stage 6
 
-- Identity Narrowingstage 6
+- Identity Narrowing stage 6
 
-- Body Commodificationstage 3
+- Body Commodification stage 3
 
-- Disposability Architecturestage 7
+- Disposability Architecture stage 7
 
 Quick read 6 min · full pattern 13 min
 

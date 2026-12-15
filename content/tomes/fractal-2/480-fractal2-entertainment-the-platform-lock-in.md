@@ -5,7 +5,7 @@ chapter: 480
 title: "The Platform Lock-In"
 slug: "fractal2-entertainment-the-platform-lock-in"
 source_html: "library/fractal2/site/fractal2/entertainment/the-platform-lock-in.html"
-word_count: 3008
+word_count: 3013
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Digital & Technological · 6 tactics
 
 in the music and entertainment industry
 
-- Free Adoptionstage 1
+- Free Adoption stage 1
 
-- Ecosystem Embeddingstage 6
+- Ecosystem Embedding stage 6
 
-- Data Accumulationstage 6
+- Data Accumulation stage 6
 
 - Switching Cost Inflation
 
-- Terms Modificationstage 2
+- Terms Modification stage 2
 
-- Institutional Dependency Normalizationstage 4
+- Institutional Dependency Normalization stage 4
 
 Quick read 5 min · full pattern 12 min
 

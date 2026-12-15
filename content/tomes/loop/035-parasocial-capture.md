@@ -5,7 +5,7 @@ chapter: 35
 title: "Parasocial capture"
 slug: "parasocial-capture"
 source_html: "library/loop/index.html#BODIES[34]"
-word_count: 575
+word_count: 576
 key_concepts: ["Why this is not new, and what is","Where it tips","The commercial edge","Holding it in proportion"]
 media_cue: null
 ---
@@ -54,4 +54,4 @@ This is not an accusation against creators, most of whom disclose and many of wh
 
 The remedy is not to stop watching people you enjoy. It is to keep the accounting accurate.
 
-They are a performer whose work you value, which is an honourable thing to be and enough. You are one of many thousands, which is not an insult to either of you. The relationship is real in one direction and the direction matters.*See also: The Sovereign Divine Feminine, which addresses this same one-directional relational asymmetry directly. And the time it occupies is real time, which is worth asking about occasionally — not with guilt, just with arithmetic.
+They are a performer whose work you value, which is an honourable thing to be and enough. You are one of many thousands, which is not an insult to either of you. The relationship is real in one direction and the direction matters.* See also: The Sovereign Divine Feminine, which addresses this same one-directional relational asymmetry directly. And the time it occupies is real time, which is worth asking about occasionally — not with guilt, just with arithmetic.

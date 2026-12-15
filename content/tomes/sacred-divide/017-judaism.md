@@ -5,7 +5,7 @@ chapter: 17
 title: "Judaism"
 slug: "judaism"
 source_html: "library/faith/judaism.html"
-word_count: 19063
+word_count: 19195
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Judaism is, who sits at the top, how that 
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payPartial
+- Leaders' pay Partial
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedurePartial
+- Removal procedure Partial
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "A 150-member electoral body weighted toward rabbinic insiders chooses them", and to who can remove its holder, "The state that created the monopoly can remove them, and it has not". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?Where the scorecard cannot be filled in, that is itself the finding: there is no single office to ask.
+The glance table's answer to who chooses the top office is "A 150-member electoral body weighted toward rabbinic insiders chooses them", and to who can remove its holder, "The state that created the monopoly can remove them, and it has not". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? Where the scorecard cannot be filled in, that is itself the finding: there is no single office to ask.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At eleven she is doing the tuition spreadsheet again and David says, from the do
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. So note what this profile does. It states plainly that in liberal Ju
 
 Why this matters to you
 
-Try answering the unanswered question yourself: The rabbinic courts hold the only key to a get (a Jewish writ of divorce, which only the husband can give). Israel's rabbinical courts have held statutory sanctions against refusers since 1995 and apply them in some cases; diaspora courts have none. Why has the power to free an agunah (a woman whose husband refuses her a get) never been made an obligation instead of a discretion? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: The rabbinic courts hold the only key to a get (a Jewish writ of divorce, which only the husband can give). Israel's rabbinical courts have held statutory sanctions against refusers since 1995 and apply them in some cases; diaspora courts have none. Why has the power to free an agunah (a woman whose husband refuses her a get) never been made an obligation instead of a discretion? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -162,7 +162,7 @@ Judaism has about 15.8 million adherents worldwide, concentrated in Israel and t
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -180,25 +180,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- c. 1200–586 BCEIsraelite religion; monarchy; First TempleThe period had a priesthood, sacrifice, and a centralized cult tied to a state.
+- c. 1200–586 BCE Israelite religion; monarchy; First Temple The period had a priesthood, sacrifice, and a centralized cult tied to a state.
 
-- 586–539 BCEBabylonian exileA portable religion was invented under catastrophe, in which text, law and community replaced territory.
+- 586–539 BCE Babylonian exile A portable religion was invented under catastrophe, in which text, law and community replaced territory.
 
-- 516 BCE–70 CESecond Temple period; sects (Pharisees, Sadducees, Essenes)Authorities competed, and interpretation became the contested ground.
+- 516 BCE–70 CE Second Temple period; sects (Pharisees, Sadducees, Essenes) Authorities competed, and interpretation became the contested ground.
 
-- 70 CETemple destroyed; rabbinic Judaism emerges at YavnehPriests were replaced by scholars, and authority became textual and portable.
+- 70 CE Temple destroyed; rabbinic Judaism emerges at Yavneh Priests were replaced by scholars, and authority became textual and portable.
 
-- 200–600 CEMishnah (the earliest written collection of rabbinic law) and Talmud compiledThe law was codified in an argument format that preserves dissent inside the canon itself.
+- 200–600 CE Mishnah (the earliest written collection of rabbinic law) and Talmud compiled The law was codified in an argument format that preserves dissent inside the canon itself.
 
-- 600–1500Diaspora kehilla self-governance under Muslim and Christian ruleCommunities held real coercive power over members (bans, taxes, courts) as the price of tolerated autonomy.
+- 600–1500 Diaspora kehilla self-governance under Muslim and Christian rule Communities held real coercive power over members (bans, taxes, courts) as the price of tolerated autonomy.
 
-- 1700s–1800sHasidism (a devotional movement led by hereditary spiritual leaders called rebbes); Haskalah (the Jewish Enlightenment); Reform movement; emancipationModernity splits Judaism into denominations with rival authority claims.
+- 1700s–1800s Hasidism (a devotional movement led by hereditary spiritual leaders called rebbes); Haskalah (the Jewish Enlightenment); Reform movement; emancipation Modernity splits Judaism into denominations with rival authority claims.
 
-- 1881–1945Mass migration; Zionism; the HolocaustCatastrophe and statehood reshaped every institution and every argument about them.
+- 1881–1945 Mass migration; Zionism; the Holocaust Catastrophe and statehood reshaped every institution and every argument about them.
 
-- 1948State of Israel; the Mandate's religious-court system continued, and in 1953 statute gave rabbinical courts exclusive jurisdiction over Jewish marriage and divorceReligious authority acquired the enforcement of a modern state. OFFICIAL POLICY
+- 1948 State of Israel; the Mandate's religious-court system continued, and in 1953 statute gave rabbinical courts exclusive jurisdiction over Jewish marriage and divorce Religious authority acquired the enforcement of a modern state. OFFICIAL POLICY
 
-- 1970s–presentFeminist and egalitarian movements; ordination of women in liberal denominations; agunah advocacyInternal reform proceeds precisely where authority is not state-backed.
+- 1970s–present Feminist and egalitarian movements; ordination of women in liberal denominations; agunah advocacy Internal reform proceeds precisely where authority is not state-backed.
 
 ### Moments in the room
 
@@ -284,7 +284,7 @@ Judaism runs the codex's natural experiment: identical scripture, opposite gover
 
 Office | Who sits in it now | Chosen by | Removable by
 
-Chief Rabbinate of Israel — statutory monopoly over Jewish marriage and divorce in Israel, and gatekeeping over Orthodox conversion and most burial | The Chief Rabbis are Ashkenazi Chief Rabbi Kalman Ber and Sephardi Chief Rabbi David Yosef, elected in 2024 to ten-year terms on a state salary. | A 150-member electoral body, 80 of them rabbis in official positions and 70 public representatives, chooses them; 140 members voted in 2024 246. | The state that created the monopoly can remove them, and it has not.
+Chief Rabbinate of Israel — statutory monopoly over Jewish marriage and divorce in Israel, and gatekeeping over Orthodox conversion and most burial | The Chief Rabbis are Ashkenazi Chief Rabbi Kalman Ber and Sephardi Chief Rabbi David Yosef, elected in 2024 to ten-year terms on a state salary. | A 150-member electoral body, 80 of them rabbis in official positions and 70 public representatives, chooses them; 140 members voted in 2024 24 6. | The state that created the monopoly can remove them, and it has not.
 
 The dynastic courts | Rebbes hold the office by inheritance; the Orthodox / Hasidic page names the dynasties. | Bloodline decides who holds it. | Nobody can remove them.
 
@@ -338,7 +338,7 @@ In Israel: the Knesset and the High Court of Justice, which sit over the Rabbina
 
 Why this matters to you
 
-If you are an American Jewish couple about to marry, here is the most practical sentence on this page. Religious divorce sits outside civil law, and the main protection is a halakhic prenuptial agreement with binding arbitration. The Rabbinical Council of America said in 2006 that no member should officiate without one. Does your rabbi require one? Did you sign one?If not, your daughter may need to know this before her own wedding.
+If you are an American Jewish couple about to marry, here is the most practical sentence on this page. Religious divorce sits outside civil law, and the main protection is a halakhic prenuptial agreement with binding arbitration. The Rabbinical Council of America said in 2006 that no member should officiate without one. Does your rabbi require one? Did you sign one? If not, your daughter may need to know this before her own wedding.
 
 Section 09 of 27
 
@@ -396,7 +396,7 @@ United Synagogue (UK): income
 
 - United Synagogue, 2024: £24.49m of its £47.21m income came from donations and legacies, and it spent £49.95m 14.
 
-- Where money works as leverage: In religious divorce, a spouse can withhold the get, and the prenuptial agreement exists to deter that 716.
+- Where money works as leverage: In religious divorce, a spouse can withhold the get, and the prenuptial agreement exists to deter that 7 16.
 
 Why this matters to you
 
@@ -510,11 +510,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Cultural 8Contested 22
+Cultural 8 Contested 22
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingCultural4HooveringCultural5DevaluationContested6GaslightingContested7Double BindContested8Intermittent ReinforcementContested9Moving the GoalpostsContested10Strategic AmbiguityContested11ProjectionContested12DARVOContested13Normalization / DesensitizationContested14IsolationContested15TriangulationCultural16Flying MonkeysContested17Smear CampaignContested18Silent Treatment / StonewallingContested19Manufactured ConsentContested20Trauma BondingContested21Learned HelplessnessContested22Benevolent ControlContested23InfantilizationContested24Identity ErosionContested25Spiritual BypassingContested26Financial ControlCultural27Manufactured CrisisContested28DiscardContested29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Cultural 4 Hoovering Cultural 5 Devaluation Contested 6 Gaslighting Contested 7 Double Bind Contested 8 Intermittent Reinforcement Contested 9 Moving the Goalposts Contested 10 Strategic Ambiguity Contested 11 Projection Contested 12 DARVO Contested 13 Normalization / Desensitization Contested 14 Isolation Contested 15 Triangulation Cultural 16 Flying Monkeys Contested 17 Smear Campaign Contested 18 Silent Treatment / Stonewalling Contested 19 Manufactured Consent Contested 20 Trauma Bonding Contested 21 Learned Helplessness Contested 22 Benevolent Control Contested 23 Infantilization Contested 24 Identity Erosion Contested 25 Spiritual Bypassing Contested 26 Financial Control Cultural 27 Manufactured Crisis Contested 28 Discard Contested 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1510,7 +1510,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1696,7 +1696,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - exit: Leaving religious life is legally free; marrying outside the Rabbinate means marrying abroad or online 3.
 
-- regulator: The regulators are the Knesset and the High Court of Justice 23.
+- regulator: The regulators are the Knesset and the High Court of Justice 2 3.
 
 - tell: Israel is a democracy in which the state's own courts keep opening doors that the state's own rabbinate holds shut.
 
@@ -1716,7 +1716,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### United Kingdom
 
-- apex: Chief Rabbi Ephraim Mirvis leads the United Synagogue, and other movements have separate authorities 1327.
+- apex: Chief Rabbi Ephraim Mirvis leads the United Synagogue, and other movements have separate authorities 13 27.
 
 - law: Equality law applies to Jewish schools 13.
 
@@ -1724,7 +1724,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - exit: Leaving is legally free.
 
-- regulator: The Charity Commission and the courts regulate 1314.
+- regulator: The Charity Commission and the courts regulate 13 14.
 
 - tell: A court held that admitting children by descent was, in law, discrimination by ethnic origin 13.
 
@@ -1822,7 +1822,7 @@ Sources for this section: 2 3 20 25
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1888,13 +1888,13 @@ Practical guidance, not legal advice.
 
 - Leaving religious practice is legally free in every country on this page; the costs are family and community, and they are highest in Haredi communities (see Orthodox & Hasidic Judaism).
 
-- If you are marrying, sign a halakhic prenuptial agreement 78.
+- If you are marrying, sign a halakhic prenuptial agreement 7 8.
 
-- If your spouse refuses a get, get specialist help early 1618.
+- If your spouse refuses a get, get specialist help early 16 18.
 
 - In Israel, you can marry abroad or online and register the marriage 3.
 
-- Find support from the organizations in section 25 171819.
+- Find support from the organizations in section 25 17 18 19.
 
 Why this matters to you
 

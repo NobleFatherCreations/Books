@@ -5,7 +5,7 @@ chapter: 155
 title: "Honey Trapping"
 slug: "honey-trapping"
 source_html: "instruments/playbook/site/honey-trapping.html"
-word_count: 1156
+word_count: 1164
 key_concepts: ["Safety first","What is Honey Trapping?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A fake romance used to get secrets
 
 Station 14 of 25 on the Groups, cults and propaganda line.
 
-Code M 14Pattern
+Code M 14 Pattern
 
 ## Safety first
 
@@ -44,11 +44,11 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Honey Trapping is a combination of tactics used together. It is made of these tactics, usually in this order:
 
-Manufactured IntimacyCreating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
+Manufactured Intimacy Creating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
 
-Shared Secret BindingCreating complicity that makes leaving feel like betrayal.
+Shared Secret Binding Creating complicity that makes leaving feel like betrayal.
 
-Blackmail / Leverage ExploitationHolding private or damaging information, true or not, over someone to force compliance or silence, under a stated or…
+Blackmail / Leverage Exploitation Holding private or damaging information, true or not, over someone to force compliance or silence, under a stated or…
 
 ## Signs it might be this
 
@@ -156,10 +156,10 @@ MICE Framework Exploitation is the analyst’s checklist of levers such as money
 
 Here, one person is deceived about a single relationship.
 
-Agent of Influence OperationsA public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
+Agent of Influence Operations A public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
 
-Strategic Deception (Denial & Deception / D&D)Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…
+Strategic Deception (Denial & Deception / D&D) Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Blackmail / Leverage ExploitationHolding private or damaging information, true or not, over someone to force compliance or silence, under a stated or…
+Blackmail / Leverage Exploitation Holding private or damaging information, true or not, over someone to force compliance or silence, under a stated or…

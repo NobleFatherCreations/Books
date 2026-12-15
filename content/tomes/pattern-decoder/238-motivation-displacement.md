@@ -5,7 +5,7 @@ chapter: 238
 title: "Motivation Displacement"
 slug: "motivation-displacement"
 source_html: "instruments/playbook/site/motivation-displacement.html"
-word_count: 1004
+word_count: 1009
 key_concepts: ["What is Motivation Displacement?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 54 of 61 on the Work, school and systems line.
 
-Code S 54Stage: ControlStandard tactic T289
+Code S 54 Stage: Control Standard tactic T289
 
 ## What is Motivation Displacement?
 
@@ -140,8 +140,8 @@ Metric-Mission Substitution swaps an organization’s purpose for a measure; Mot
 
 Resource Sabotage / Sabotaging Success undermines someone’s work; this pattern often looks generous and supportive. Ordinary pay and recognition differ because they sit beside the person’s reasons rather than replacing them.
 
-Metric-Mission SubstitutionThe numbers chosen to measure a purpose quietly replace the purpose, and people are judged on the numbers.
+Metric-Mission Substitution The numbers chosen to measure a purpose quietly replace the purpose, and people are judged on the numbers.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…

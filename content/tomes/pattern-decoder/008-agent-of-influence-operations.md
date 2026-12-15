@@ -5,7 +5,7 @@ chapter: 8
 title: "Agent of Influence Operations"
 slug: "agent-of-influence-operations"
 source_html: "instruments/playbook/site/agent-of-influence-operations.html"
-word_count: 1016
+word_count: 1023
 key_concepts: ["What is Agent of Influence Operations?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A trusted voice secretly steered by others
 
 Station 13 of 25 on the Groups, cults and propaganda line.
 
-Code M 13Stage: HookStandard tactic T054
+Code M 13 Stage: Hook Standard tactic T054
 
 ## What is Agent of Influence Operations?
 
@@ -144,12 +144,12 @@ An agent of influence is the finished result. PSYOP Message Framing is about the
 
 An agent of influence is about who carries it and whether their independence is real.
 
-Honey TrappingUsing a romantic or sexual relationship as cover for an intelligence aim, like getting secrets, recruiting someone, or…
+Honey Trapping Using a romantic or sexual relationship as cover for an intelligence aim, like getting secrets, recruiting someone, or…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Controlled OppositionA protest group, critic or movement secretly funded, steered or shaped by the power it seems to oppose, so dissent…
+Controlled Opposition A protest group, critic or movement secretly funded, steered or shaped by the power it seems to oppose, so dissent…
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Strategic LeakingReleasing sensitive information through channels that look unauthorized, so a planned disclosure looks like a secret…
+Strategic Leaking Releasing sensitive information through channels that look unauthorized, so a planned disclosure looks like a secret…

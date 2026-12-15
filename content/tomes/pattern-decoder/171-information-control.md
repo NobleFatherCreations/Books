@@ -5,7 +5,7 @@ chapter: 171
 title: "Information Control"
 slug: "information-control"
 source_html: "instruments/playbook/site/information-control.html"
-word_count: 1290
+word_count: 1303
 key_concepts: ["Safety first","What is Information Control?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 1 of 50 on the Control over your life line.
 
-Code C 01Pattern
+Code C 01 Pattern
 
 ## Safety first
 
@@ -40,17 +40,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Information Control is an umbrella name for several tactics. It is made of these tactics:
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-CompartmentalizationKeeping information in separate pockets so different people know different parts, and nobody can see enough to notice…
+Compartmentalization Keeping information in separate pockets so different people know different parts, and nobody can see enough to notice…
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…
 
-Narrative MonopolyControlling the dominant story so alternative accounts can’t gain traction.
+Narrative Monopoly Controlling the dominant story so alternative accounts can’t gain traction.
 
-Controlled CommunicationDictating how, when, and whether you may speak.
+Controlled Communication Dictating how, when, and whether you may speak.
 
-Echo Chamber ConstructionArranging what another person reads, hears and talks about so they mostly meet one view and see every other source as…
+Echo Chamber Construction Arranging what another person reads, hears and talks about so they mostly meet one view and see every other source as…
 
 ## Signs it might be this
 
@@ -160,17 +160,17 @@ Monitoring & Surveillance watches what you do, while here the focus is what reac
 
 This one narrows what you have to choose from.
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
-“I Know Best” Paternalism / Velvet Glove ControlOverriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
+“I Know Best” Paternalism / Velvet Glove Control Overriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
 
-Milieu ControlA group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
+Milieu Control A group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
 
-Echo Chamber ConstructionArranging what another person reads, hears and talks about so they mostly meet one view and see every other source as…
+Echo Chamber Construction Arranging what another person reads, hears and talks about so they mostly meet one view and see every other source as…
 
-CompartmentalizationKeeping information in separate pockets so different people know different parts, and nobody can see enough to notice…
+Compartmentalization Keeping information in separate pockets so different people know different parts, and nobody can see enough to notice…
 
 ## Where this comes up in the books
 

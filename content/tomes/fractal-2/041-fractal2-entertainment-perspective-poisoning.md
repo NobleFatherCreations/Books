@@ -5,7 +5,7 @@ chapter: 41
 title: "Perspective Poisoning"
 slug: "fractal2-entertainment-perspective-poisoning"
 source_html: "library/fractal2/site/fractal2/entertainment/perspective-poisoning.html"
-word_count: 2677
+word_count: 2684
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Reality Distortion & Perception Control · 7 tactics
 
 in the music and entertainment industry
 
-- Anchoringstage 2
+- Anchoring stage 2
 
-- False Framingstage 4
+- False Framing stage 4
 
-- Selective Disclosurestage 4
+- Selective Disclosure stage 4
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- Repetition as Truthstage 4
+- Repetition as Truth stage 4
 
-- Social Proofstage 4
+- Social Proof stage 4
 
-- Primingstage 4
+- Priming stage 4
 
 Quick read 4 min · full pattern 11 min
 

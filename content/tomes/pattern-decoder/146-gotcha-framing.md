@@ -5,7 +5,7 @@ chapter: 146
 title: "Gotcha Framing"
 slug: "gotcha-framing"
 source_html: "instruments/playbook/site/gotcha-framing.html"
-word_count: 1048
+word_count: 1056
 key_concepts: ["What is Gotcha Framing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 41 of 46 on the Twisting what is real line.
 
-Code T 41Stage: ConfuseStandard tactic T127
+Code T 41 Stage: Confuse Standard tactic T127
 
 ## What is Gotcha Framing?
 
@@ -134,17 +134,17 @@ Blame-Shifting moves responsibility for something the speaker did onto you. Gotc
 
 Minimization shrinks what you said or felt, whereas this blows a small remark up into a confession. Denial refuses to admit anything, and the person here is the one demanding admission.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Context CollapseSaving a person’s messages, posts or remarks without their context, then bringing them out later at the moment they…
+Context Collapse Saving a person’s messages, posts or remarks without their context, then bringing them out later at the moment they…
 
-Semantic TrapsSteering a conversation to the exact wording someone used, so the original concern gets lost in a fight about…
+Semantic Traps Steering a conversation to the exact wording someone used, so the original concern gets lost in a fight about…
 
-BaitingProvoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
+Baiting Provoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
 
 ## Where this comes up in the books
 

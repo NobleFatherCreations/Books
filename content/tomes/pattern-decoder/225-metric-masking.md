@@ -5,7 +5,7 @@ chapter: 225
 title: "Metric Masking"
 slug: "metric-masking"
 source_html: "instruments/playbook/site/metric-masking.html"
-word_count: 1132
+word_count: 1142
 key_concepts: ["What is Metric Masking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 32 of 61 on the Work, school and systems line.
 
-Code S 32Stage: ConfuseStandard tactic T177
+Code S 32 Stage: Confuse Standard tactic T177
 
 ## What is Metric Masking?
 
@@ -144,18 +144,18 @@ Abstraction Escalation lifts the conversation to principles; Metric Masking lift
 
 Diffusion of Responsibility, Agent Erasure and Willful Blindness as Complicity concern who is answerable. Metric Masking concerns what is made visible.
 
-Abstraction EscalationA question about one specific harm is answered with broad statements about values, mission or culture, so the event…
+Abstraction Escalation A question about one specific harm is answered with broad statements about values, mission or culture, so the event…
 
-Agent ErasureAccounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
+Agent Erasure Accounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
 
-Captive ExpertiseAn outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
+Captive Expertise An outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
-Done-Deal FramingA decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
+Done-Deal Framing A decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
 
-Individualization of Systemic IssuesCalling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
+Individualization of Systemic Issues Calling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
 
-Language LaunderingCuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
+Language Laundering Cuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
 
-Willful Blindness as ComplicityNot looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
+Willful Blindness as Complicity Not looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…

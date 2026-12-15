@@ -5,7 +5,7 @@ chapter: 36
 title: "Obedience Training"
 slug: "fractal2-entertainment-obedience-training"
 source_html: "library/fractal2/site/fractal2/entertainment/obedience-training.html"
-word_count: 2911
+word_count: 2917
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Conditioning & Behavioral Shaping · 6 tactics
 
 in the music and entertainment industry
 
-- Enforcing Trivial Demandsstage 6
+- Enforcing Trivial Demands stage 6
 
-- Behavior ControlPattern Decoder
+- Behavior Control Pattern Decoder
 
-- Overcorrection Demandsstage 6
+- Overcorrection Demands stage 6
 
-- Punishment of Boundariesstage 3
+- Punishment of Boundaries stage 3
 
-- Negative Reinforcement Trapsstage 6
+- Negative Reinforcement Traps stage 6
 
-- Group ConsolidationPattern Decoder
+- Group Consolidation Pattern Decoder
 
 Quick read 5 min · full pattern 12 min
 

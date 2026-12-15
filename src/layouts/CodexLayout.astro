@@ -2,6 +2,8 @@
 import { ClientRouter } from 'astro:transitions';
 import ActionDock from '../components/ActionDock.astro';
 import SmartCardDrawer from '../components/SmartCardDrawer.astro';
+import CompanionAudio from '../components/CompanionAudio.astro';
+import SupportBar from '../components/SupportBar.astro';
 import '../styles/theme.css';
 const { title, description = 'A free library on manipulation and coercive control.', terms = [] } = Astro.props as { title: string; description?: string; terms?: string[] };
 ---
@@ -13,11 +15,13 @@ const { title, description = 'A free library on manipulation and coercive contro
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="noindex" />
+    <script is:inline>try{var r=document.documentElement,a=localStorage.getItem('codex_atmosphere');if(a==='obsidian'||a==='dusk'||a==='parchment')r.dataset.atmosphere=a;if(localStorage.getItem('codex_calm')==='1')r.setAttribute('data-calm','')}catch(e){}</script>
     <ClientRouter />
   </head>
   <body>
-    <main class="wrap" id="main"><slot /></main>
+    <main class="wrap" id="main"><slot /><SupportBar /></main>
     <SmartCardDrawer terms={terms} />
     <ActionDock />
+    <CompanionAudio />
   </body>
 </html>

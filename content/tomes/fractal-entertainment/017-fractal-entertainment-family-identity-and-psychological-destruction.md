@@ -5,7 +5,7 @@ chapter: 17
 title: "Identity & Psychological Destruction"
 slug: "fractal-entertainment-family-identity-and-psychological-destruction"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/family-identity-and-psychological-destruction.html"
-word_count: 712
+word_count: 732
 key_concepts: []
 media_cue: null
 ---
@@ -22,22 +22,22 @@ The danger is that the damage often comes dressed as care or honesty. Real criti
 
 What keeps a person upright is a life with more than one mirror. Keep friends, family, teachers and fellow musicians who knew you before the deal and do not depend on it. Hold on to something you make that nobody is measuring. Watch for labels that replace plain description. If a health or crisis concern is in the room, take it to a qualified professional, not to the party whose schedule benefits from your silence. You are more than a quarter's numbers.
 
-- The Comparison EngineThe Comparison Engine is the sequence where every performance is converted into a relative position, so that achievement is never experienced as sufficient, using Positional Scoring…6 tactics
+- The Comparison Engine The Comparison Engine is the sequence where every performance is converted into a relative position, so that achievement is never experienced as sufficient, using Positional Scoring… 6 tactics
 
-- Psychological Identity TheftPsychological Identity Theft is the sequence where a person's self-concept is first fused to another party's flattering view of them, then gradually dissolved, then replaced with installed…6 tactics
+- Psychological Identity Theft Psychological Identity Theft is the sequence where a person's self-concept is first fused to another party's flattering view of them, then gradually dissolved, then replaced with installed… 6 tactics
 
-- Competence UnderminingCompetence Undermining is the sequence where a person's belief in their own ability is steadily eroded so that they come to doubt that they can function without the system that diminishes…7 tactics
+- Competence Undermining Competence Undermining is the sequence where a person's belief in their own ability is steadily eroded so that they come to doubt that they can function without the system that diminishes… 7 tactics
 
-- Manufactured Crisis BondingManufactured Crisis Bonding is the sequence where an emergency is created or inflated specifically so that shared intensity, rather than trust, forms the attachment, using Strategic…5 tactics
+- Manufactured Crisis Bonding Manufactured Crisis Bonding is the sequence where an emergency is created or inflated specifically so that shared intensity, rather than trust, forms the attachment, using Strategic… 5 tactics
 
-- The Identity Replacement ProgramThe Identity Replacement Program is the sequence where belonging is offered first and the self is renegotiated afterward, using Love Bombing, Identity Hooking, Isolation, Thought Control…10 tactics
+- The Identity Replacement Program The Identity Replacement Program is the sequence where belonging is offered first and the self is renegotiated afterward, using Love Bombing, Identity Hooking, Isolation, Thought Control… 10 tactics
 
-- The Scapegoat MachineThe Scapegoat Machine is the sequence where a group under strain moves its shared problem onto one person, using Scapegoating, Labeling as Identity Warfare, Group Consolidation, Pile-Ons…8 tactics
+- The Scapegoat Machine The Scapegoat Machine is the sequence where a group under strain moves its shared problem onto one person, using Scapegoating, Labeling as Identity Warfare, Group Consolidation, Pile-Ons… 8 tactics
 
-- Weaponized Therapy LanguageWeaponized Therapy Language is the sequence where the vocabulary of care is used to reframe resistance as a symptom, using Therapeutic Manipulation/Pathological Framing, Labeling as…7 tactics · safety note
+- Weaponized Therapy Language Weaponized Therapy Language is the sequence where the vocabulary of care is used to reframe resistance as a symptom, using Therapeutic Manipulation/Pathological Framing, Labeling as… 7 tactics · safety note
 
-- The Perspective EraserThe Perspective Eraser is the sequence where a person's own account of events is gradually replaced by another party's, using Gaslighting, Perspecticide, Weaponized Therapy-Speak, Tone…5 tactics
+- The Perspective Eraser The Perspective Eraser is the sequence where a person's own account of events is gradually replaced by another party's, using Gaslighting, Perspecticide, Weaponized Therapy-Speak, Tone… 5 tactics
 
-- The Clinical Brush-OffThe Clinical Brush-Off is the sequence where a person's symptoms are treated as fragility, a normal result is used to end the conversation, concern is recast as catastrophizing, a catch-all…4 tactics
+- The Clinical Brush-Off The Clinical Brush-Off is the sequence where a person's symptoms are treated as fragility, a normal result is used to end the conversation, concern is recast as catastrophizing, a catch-all… 4 tactics
 
-- The Body AuditThe Body Audit is the sequence where small remarks about a performer's body, measured against a comparison nobody will show, turn the body into a standing deficiency and a work object…5 tactics · safety note
+- The Body Audit The Body Audit is the sequence where small remarks about a performer's body, measured against a comparison nobody will show, turn the body into a standing deficiency and a work object… 5 tactics · safety note

@@ -5,7 +5,7 @@ chapter: 186
 title: "Labor Extraction"
 slug: "labor-extraction"
 source_html: "instruments/playbook/site/labor-extraction.html"
-word_count: 1083
+word_count: 1093
 key_concepts: ["Safety first","What is Labor Extraction?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 49 of 61 on the Work, school and systems line.
 
-Code S 49Stage: ControlStandard tactic T286
+Code S 49 Stage: Control Standard tactic T286
 
 ## Safety first
 
@@ -150,18 +150,18 @@ Paper-Trail Traps and Administrative Escalation target people who complain. Conf
 
 The mark of Labor Extraction is work, time or money beyond what was agreed, expected and never counted.
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Celebration as CoverOverwork, self-funding or sacrifice is praised in public as dedication, so the shortage that required it is never fixed.
+Celebration as Cover Overwork, self-funding or sacrifice is praised in public as dedication, so the shortage that required it is never fixed.
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
-HR ShieldingA workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
+HR Shielding A workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
 
-Paper-Trail TrapsCreating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
+Paper-Trail Traps Creating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…

@@ -5,7 +5,7 @@ chapter: 247
 title: "Non-Apology Apologies"
 slug: "non-apology-apologies"
 source_html: "instruments/playbook/site/non-apology-apologies.html"
-word_count: 992
+word_count: 1000
 key_concepts: ["What is Non-Apology Apologies?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 9 of 26 on the Dodging blame line.
 
-Code B 09Stage: ConfuseStandard tactic T124
+Code B 09 Stage: Confuse Standard tactic T124
 
 ## What is Non-Apology Apologies?
 
@@ -140,17 +140,17 @@ Blame-Shifting says your behavior caused theirs, while this tactic need not blam
 
 Denial refuses any wrongdoing, whereas here something like a concession is offered and then emptied of the one thing it should contain, the act.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Apologies Without RepairAn apology is offered but no change in behavior follows, so the same harm returns and the apology closes the matter…
+Apologies Without Repair An apology is offered but no change in behavior follows, so the same harm returns and the apology closes the matter…
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Forced Forgiveness / Weaponized ForgivenessSomeone presses a person to forgive or move on before the harm has been acknowledged or made right, demanding…
+Forced Forgiveness / Weaponized Forgiveness Someone presses a person to forgive or move on before the harm has been acknowledged or made right, demanding…
 
 ## Where this comes up in the books
 

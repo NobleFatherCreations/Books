@@ -5,7 +5,7 @@ chapter: 212
 title: "Malicious Compliance"
 slug: "malicious-compliance"
 source_html: "instruments/playbook/site/malicious-compliance.html"
-word_count: 1057
+word_count: 1063
 key_concepts: ["What is Malicious Compliance?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Following instructions exactly so it fails
 
 Station 12 of 26 on the Dodging blame line.
 
-Code B 12Stage: ConfuseStandard tactic T134
+Code B 12 Stage: Confuse Standard tactic T134
 
 ## What is Malicious Compliance?
 
@@ -140,10 +140,10 @@ Blame-Shifting turns the fault toward you once something goes wrong; here the fa
 
 Denial contests what happened, but nothing is contested here: the request was met, just very narrowly.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Weaponized IncompetenceA pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.
+Weaponized Incompetence A pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.

@@ -5,7 +5,7 @@ chapter: 204
 title: "Loaded Language"
 slug: "loaded-language"
 source_html: "instruments/playbook/site/loaded-language.html"
-word_count: 990
+word_count: 998
 key_concepts: ["What is Loaded Language?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Heavy labels that do the arguing
 
 Station 15 of 46 on the Twisting what is real line.
 
-Code T 15Stage: ConfuseStandard tactic T137
+Code T 15 Stage: Confuse Standard tactic T137
 
 ## What is Loaded Language?
 
@@ -138,14 +138,14 @@ Gaslighting disputes what happened, whereas loaded language accepts that it happ
 
 Deflection moves the subject. Loaded language stays on the subject but settles the judgment through the vocabulary alone.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-Labeling as Identity WarfareOthers pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
+Labeling as Identity Warfare Others pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
 
-Semantic Erosion / Meaning DilutionUsing a serious word for so many small things that it loses its weight when someone needs it for something real.
+Semantic Erosion / Meaning Dilution Using a serious word for so many small things that it loses its weight when someone needs it for something real.
 
-Moral Outrage as WeaponAnswering a disagreement with intense moral anger far out of proportion, so that questioning it looks like siding with…
+Moral Outrage as Weapon Answering a disagreement with intense moral anger far out of proportion, so that questioning it looks like siding with…

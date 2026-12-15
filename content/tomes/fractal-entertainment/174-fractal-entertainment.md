@@ -5,7 +5,7 @@ chapter: 174
 title: "Entertainment & Music Industry"
 slug: "fractal-entertainment"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment.html"
-word_count: 549
+word_count: 593
 key_concepts: ["The ten that matter most","The Debt Prison","The Phantom Equity","The Erased Contributor","The Normalization Engine","The Room","The Halo Shield","The Economics Obfuscation Layer"]
 media_cue: null
 ---
@@ -90,45 +90,45 @@ Eight stages
 
 ## From first approach to replacement
 
-- 01IdealizeThe approach: attention, warmth and promise arrive before any terms do.27 tactics
+- 01 Idealize The approach: attention, warmth and promise arrive before any terms do. 27 tactics
 
-- 02HookThe binding: small commitments, debts and identities that make leaving costly.50 tactics
+- 02 Hook The binding: small commitments, debts and identities that make leaving costly. 50 tactics
 
-- 03DevalueThe turn: worth is chipped away so approval has to be earned back.34 tactics
+- 03 Devalue The turn: worth is chipped away so approval has to be earned back. 34 tactics
 
-- 04ConfuseThe fog: facts, memory and meaning are made unreliable.74 tactics
+- 04 Confuse The fog: facts, memory and meaning are made unreliable. 74 tactics
 
-- 05IsolateThe narrowing: outside voices and allies are cut away.24 tactics
+- 05 Isolate The narrowing: outside voices and allies are cut away. 24 tactics
 
-- 06ControlThe system: rules, money, information and surveillance do the steering.90 tactics
+- 06 Control The system: rules, money, information and surveillance do the steering. 90 tactics
 
-- 07DiscardThe exit on their terms: dropping, erasing or punishing the person.21 tactics
+- 07 Discard The exit on their terms: dropping, erasing or punishing the person. 21 tactics
 
-- 08ReplaceThe reset: someone new is brought in and the story is rewritten.15 tactics
+- 08 Replace The reset: someone new is brought in and the story is rewritten. 15 tactics
 
 Ten families
 
 ## How the tactics combine
 
-- 01Capture & Attachment13 patterns
+- 01 Capture & Attachment 13 patterns
 
-- 02Exit Prevention & Entrapment17 patterns
+- 02 Exit Prevention & Entrapment 17 patterns
 
-- 03Conditioning & Behavioral Shaping24 patterns
+- 03 Conditioning & Behavioral Shaping 24 patterns
 
-- 04Reality Distortion & Perception Control10 patterns
+- 04 Reality Distortion & Perception Control 10 patterns
 
-- 05Accountability Evasion26 patterns
+- 05 Accountability Evasion 26 patterns
 
-- 06Social Warfare17 patterns
+- 06 Social Warfare 17 patterns
 
-- 07Institutional & Systemic13 patterns
+- 07 Institutional & Systemic 13 patterns
 
-- 08Digital & Technological10 patterns
+- 08 Digital & Technological 10 patterns
 
-- 09Identity & Psychological Destruction10 patterns
+- 09 Identity & Psychological Destruction 10 patterns
 
-- 10Specialized Exploitation13 patterns
+- 10 Specialized Exploitation 13 patterns
 
 ## Updates
 

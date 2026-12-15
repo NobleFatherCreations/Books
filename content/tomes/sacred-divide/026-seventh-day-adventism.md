@@ -5,7 +5,7 @@ chapter: 26
 title: "Seventh-day Adventism"
 slug: "seventh-day-adventism"
 source_html: "library/faith/seventh-day-adventism.html"
-word_count: 19819
+word_count: 19956
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Seventh-day Adventism is, who sits at the 
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyYes
+- Safeguarding policy Yes
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedureYes
+- Removal procedure Yes
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Delegates from every division (the church's world regions) choose the president, voting in session roughly every five years", and to who can remove its holder, "The session can remove the president, and it has replaced presidents. This row is the strongest in the entire codex". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay. It does find a public safeguarding policy and a written removal procedure, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Delegates from every division (the church's world regions) choose the president, voting in session roughly every five years", and to who can remove its holder, "The session can remove the president, and it has replaced presidents. This row is the strongest in the entire codex". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay. It does find a public safeguarding policy and a written removal procedure, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At sundown they sing, and the singing is genuinely beautiful, and her father's f
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. None of which touches the specific finding: a claim was made in 1844
 
 Why this matters to you
 
-Try answering the unanswered question yourself: The church commissioned a study of Ellen White's writings, published its finding of extensive literary dependence (her unattributed borrowing from other authors), and changed nothing about how the prophetic claim is taught. What was the study for? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: The church commissioned a study of Ellen White's writings, published its finding of extensive literary dependence (her unattributed borrowing from other authors), and changed nothing about how the prophetic claim is taught. What was the study for? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -170,11 +170,11 @@ Seventh-day Adventism is a global Protestant denomination of about 24.4 million 
 
 - It has ministerial credentials that cannot be withdrawn for asking a question in good faith and in public.
 
-Some of that standard is already on the record. In July 2025 delegates in session elected a new president in succession to a fifteen-year incumbent 1. The 2015 vote on women's ordination was taken openly and its count published 3. The church commissioned the Veltman study of Ellen White's sources, and its conclusions were published in Ministry magazine 56. In the United Kingdom the British Union Conference files public accounts 11, and after the Davenport losses conflict-of-interest forms became a yearly requirement 12. Each is a place where the institution met the standard this page applies, and each is recorded here as credit.
+Some of that standard is already on the record. In July 2025 delegates in session elected a new president in succession to a fifteen-year incumbent 1. The 2015 vote on women's ordination was taken openly and its count published 3. The church commissioned the Veltman study of Ellen White's sources, and its conclusions were published in Ministry magazine 5 6. In the United Kingdom the British Union Conference files public accounts 11, and after the Davenport losses conflict-of-interest forms became a yearly requirement 12. Each is a place where the institution met the standard this page applies, and each is recorded here as credit.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -192,31 +192,31 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 22 October 1844The Great Disappointment — the Millerite date passes and Christ does not returnIt was the movement's founding falsification, and it was publicly acknowledged. What the movement did next is the subject of the rest of this page.
+- 22 October 1844 The Great Disappointment — the Millerite date passes and Christ does not return It was the movement's founding falsification, and it was publicly acknowledged. What the movement did next is the subject of the rest of this page.
 
-- 1844–1850sHiram Edson's sanctuary insight; the investigative-judgment doctrine forms; Ellen White's visions begin and confirm itA failed prediction is relocated to an unobservable realm. The claim survives by becoming untestable — the single most important structural move in this tradition. ACADEMIC SOURCE
+- 1844–1850s Hiram Edson's sanctuary insight; the investigative-judgment doctrine forms; Ellen White's visions begin and confirm it A failed prediction is relocated to an unobservable realm. The claim survives by becoming untestable — the single most important structural move in this tradition. ACADEMIC SOURCE
 
-- 1863The General Conference of Seventh-day Adventists is organized in Battle Creek, MichiganThe movement chooses representative structure with elected officers — the decision that gives this tradition a genuinely removable apex, unlike most pages in this codex.
+- 1863 The General Conference of Seventh-day Adventists is organized in Battle Creek, Michigan The movement chooses representative structure with elected officers — the decision that gives this tradition a genuinely removable apex, unlike most pages in this codex.
 
-- 1866–1900sThe Western Health Reform Institute becomes the Battle Creek Sanitarium under John Harvey Kellogg; the health message spreadsThe credit side of the ledger begins: a real and early contribution to nutrition, sanitation, and preventive medicine.
+- 1866–1900s The Western Health Reform Institute becomes the Battle Creek Sanitarium under John Harvey Kellogg; the health message spreads The credit side of the ledger begins: a real and early contribution to nutrition, sanitation, and preventive medicine.
 
-- 1907Kellogg is expelled from the church after doctrinal and institutional conflict; Battle Creek is lostIt was the first demonstration that the structure would separate from its most famous institution rather than lose control of doctrine.
+- 1907 Kellogg is expelled from the church after doctrinal and institutional conflict; Battle Creek is lost It was the first demonstration that the structure would separate from its most famous institution rather than lose control of doctrine.
 
-- 1919The Bible Conference debates the nature of Ellen White's inspiration; the transcripts are then filed away and not published for decadesLeaders privately discussed the limits of the prophetic claim and did not tell the members. The transcripts resurfaced in the 1970s. ACADEMIC SOURCE
+- 1919 The Bible Conference debates the nature of Ellen White's inspiration; the transcripts are then filed away and not published for decades Leaders privately discussed the limits of the prophetic claim and did not tell the members. The transcripts resurfaced in the 1970s. ACADEMIC SOURCE
 
-- 1970sMerikay Silver's equal-pay litigation against Pacific Press; the church's denominational pay practices are challenged in US federal courtA member used civil law against the institution's employment practice and the courts engaged. COURT RECORD
+- 1970s Merikay Silver's equal-pay litigation against Pacific Press; the church's denominational pay practices are challenged in US federal court A member used civil law against the institution's employment practice and the courts engaged. COURT RECORD
 
-- 1980Glacier View: theologian Desmond Ford challenges the investigative-judgment doctrine and has his ministerial credentials withdrawnThe tradition's clearest documented case of what happens to a credentialed insider who tests the load-bearing claim in public. Ford attended Adventist churches for the rest of his life. OFFICIAL POLICY
+- 1980 Glacier View: theologian Desmond Ford challenges the investigative-judgment doctrine and has his ministerial credentials withdrawn The tradition's clearest documented case of what happens to a credentialed insider who tests the load-bearing claim in public. Ford attended Adventist churches for the rest of his life. OFFICIAL POLICY
 
-- 1982Walter Rea publishes The White Lie, documenting extensive unattributed literary borrowing in Ellen White's writings; a church-commissioned study by Fred Veltman later confirms substantial dependence in The Desire of Ages (her book on the life of Christ)The institution's own commissioned research confirmed the substance of a critic's charge — a genuinely creditable act, and one whose implications for the prophetic claim were never squarely faced in public. ACADEMIC SOURCE
+- 1982 Walter Rea publishes The White Lie, documenting extensive unattributed literary borrowing in Ellen White's writings; a church-commissioned study by Fred Veltman later confirms substantial dependence in The Desire of Ages (her book on the life of Christ) The institution's own commissioned research confirmed the substance of a critic's charge — a genuinely creditable act, and one whose implications for the prophetic claim were never squarely faced in public. ACADEMIC SOURCE
 
-- 1980sThe Davenport affair: church entities lose substantial funds in the collapse of a member's investment scheme; internal reviews followIt was a financial failure that led the church to enforce conflict-of-interest declarations at every level of the denomination. FINANCIAL RECORD
+- 1980s The Davenport affair: church entities lose substantial funds in the collapse of a member's investment scheme; internal reviews follow It was a financial failure that led the church to enforce conflict-of-interest declarations at every level of the denomination. FINANCIAL RECORD
 
-- 2015The General Conference session in San Antonio votes against allowing divisions to authorize the ordination of womenA representative body voted, which is more than most institutions in this codex can say — and it voted to keep an exclusion that several of its own unions had already ended.
+- 2015 The General Conference session in San Antonio votes against allowing divisions to authorize the ordination of women A representative body voted, which is more than most institutions in this codex can say — and it voted to keep an exclusion that several of its own unions had already ended.
 
-- 2016–2018'Compliance' committees are established to address unions ordaining women; the mechanism is contested across the church's own governance bodiesThe apparatus turns inward on its own elected regional bodies — accountability machinery used to enforce rather than to examine.
+- 2016–2018 'Compliance' committees are established to address unions ordaining women; the mechanism is contested across the church's own governance bodies The apparatus turns inward on its own elected regional bodies — accountability machinery used to enforce rather than to examine.
 
-- 2025The General Conference session elects Erton Köhler as president, succeeding Ted N. C. Wilson after fifteen yearsIt was a peaceful, contested, scheduled transfer of the highest office. Almost nowhere else in this codex does that sentence appear.
+- 2025 The General Conference session elects Erton Köhler as president, succeeding Ted N. C. Wilson after fifteen years It was a peaceful, contested, scheduled transfer of the highest office. Almost nowhere else in this codex does that sentence appear.
 
 ### Moments in the room
 
@@ -260,7 +260,7 @@ General Conference | It has 24.4 million baptized members (2025) 20, and its pre
 
 Unions and conferences | They are regional bodies, such as the British Union Conference 11. | They receive the tithe and pay pastors, and in the UK they file public accounts 11.
 
-Institutions | They include hospitals, universities, and publishing houses 1013. | They are separately incorporated, and one was held liable as an employer under federal law 13.
+Institutions | They include hospitals, universities, and publishing houses 10 13. | They are separately incorporated, and one was held liable as an employer under federal law 13.
 
 Historical offshoots | They are small groups the church disavows. | They are not the subject of this page.
 
@@ -358,7 +358,7 @@ United States — bankruptcy | Bankruptcy courts and investigators, not church r
 
 United Kingdom | Charity law applies 11 | The British Union Conference files public accounts 11
 
-Worldwide — internal | The General Conference session is the highest authority, with elected delegates 13 | Delegates can and do vote leadership and policy 13
+Worldwide — internal | The General Conference session is the highest authority, with elected delegates 1 3 | Delegates can and do vote leadership and policy 1 3
 
 ### Who can compel an answer
 
@@ -528,11 +528,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 7Taught 6Cultural 15Reformed 2
+Codified 7 Taught 6 Cultural 15 Reformed 2
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityReformed3Future FakingTaught4HooveringCultural5DevaluationCodified6GaslightingCultural7Double BindCodified8Intermittent ReinforcementTaught9Moving the GoalpostsTaught10Strategic AmbiguityCodified11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCodified15TriangulationCodified16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentReformed20Trauma BondingTaught21Learned HelplessnessCultural22Benevolent ControlTaught23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCodified27Manufactured CrisisTaught28DiscardCodified29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Reformed 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Codified 6 Gaslighting Cultural 7 Double Bind Codified 8 Intermittent Reinforcement Taught 9 Moving the Goalposts Taught 10 Strategic Ambiguity Codified 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Codified 15 Triangulation Codified 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Reformed 20 Trauma Bonding Taught 21 Learned Helplessness Cultural 22 Benevolent Control Taught 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Codified 27 Manufactured Crisis Taught 28 Discard Codified 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1474,7 +1474,7 @@ Sources for this section: 10
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1632,7 +1632,7 @@ People from inside Seventh-day Adventism who raised the hard question publicly, 
 
 - Desmond Ford. A credentialed Adventist theologian, he challenged the investigative-judgment doctrine at Glacier View in 1980, and his ministerial credentials were withdrawn 8. He attended Adventist churches for the rest of his life.
 
-- Walter Rea. He wrote The White Lie (1982), on Ellen White's use of other writers, having lost his church employment in 1980 after a newspaper reported his findings 8. The church's own commissioned study later found she used others' writings "consciously and intentionally" 56.
+- Walter Rea. He wrote The White Lie (1982), on Ellen White's use of other writers, having lost his church employment in 1980 after a newspaper reported his findings 8. The church's own commissioned study later found she used others' writings "consciously and intentionally" 5 6.
 
 - The 977 delegates. In 2015 they voted to let each world division decide on ordaining women; 1,381 delegates voted against 3.
 
@@ -1774,7 +1774,7 @@ Sources for this section: 4 7
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1848,7 +1848,7 @@ Practical guidance, not legal advice.
 
 - If you were abused, go to the police first.
 
-- Find support 141516.
+- Find support 14 15 16.
 
 Why this matters to you
 

@@ -5,7 +5,7 @@ chapter: 154
 title: "Health Sabotage"
 slug: "health-sabotage"
 source_html: "instruments/playbook/site/health-sabotage.html"
-word_count: 1164
+word_count: 1171
 key_concepts: ["Safety first","What is Health Sabotage?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 21 of 50 on the Control over your life line.
 
-Code C 21Stage: ReplaceStandard tactic T325
+Code C 21 Stage: Replace Standard tactic T325
 
 ## Safety first
 
@@ -146,12 +146,12 @@ Ritualized Exhaustion uses forced schedules and relentless demands inside a grou
 
 Resource Sabotage removes tools, money or support so you fail at a task. Here the thing being worn down is your body and your access to treatment.
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Forced DependencyOne person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
+Forced Dependency One person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
 
-Reproductive CoercionPressuring or penalizing someone over whether, when or how to have children, using money, work, family standing or…
+Reproductive Coercion Pressuring or penalizing someone over whether, when or how to have children, using money, work, family standing or…
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.

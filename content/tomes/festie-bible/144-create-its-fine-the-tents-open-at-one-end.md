@@ -5,7 +5,7 @@ chapter: 144
 title: "It’s Fine, the Tent’s Open at One End"
 slug: "create-its-fine-the-tents-open-at-one-end"
 source_html: "library/festival/create-its-fine-the-tents-open-at-one-end.html"
-word_count: 727
+word_count: 730
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — Acclimatization Is Not Tolerance","The Move","Say This"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ Back to the C.R.E.A.T.E. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

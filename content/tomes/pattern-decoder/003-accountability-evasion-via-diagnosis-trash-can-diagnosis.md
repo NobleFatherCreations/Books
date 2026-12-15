@@ -5,7 +5,7 @@ chapter: 3
 title: "Accountability Evasion via Diagnosis / Trash-Can Diagnosis"
 slug: "accountability-evasion-via-diagnosis-trash-can-diagnosis"
 source_html: "instruments/playbook/site/accountability-evasion-via-diagnosis-trash-can-diagnosis.html"
-word_count: 1093
+word_count: 1100
 key_concepts: ["Safety first","What is Accountability Evasion via Diagnosis / Trash-Can Diagnosis?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Throwing a mental-health label at you
 
 Station 28 of 28 on the Put-downs that wear you down line.
 
-Code W 28Stage: ConfuseStandard tactic T118
+Code W 28 Stage: Confuse Standard tactic T118
 
 ## Safety first
 
@@ -148,12 +148,12 @@ Weaponized Therapy-Speak borrows ideas such as projecting or being triggered and
 
 Credibility Theft discounts you as a witness by many routes, and here the route is a medical-sounding label. Authority Hijack tells you what you really feel, whereas this tells you which condition you have.
 
-Weaponized Therapy-SpeakUsing therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
+Weaponized Therapy-Speak Using therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Authority HijackAuthority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
+Authority Hijack Authority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
 
-Labeling as Identity WarfareOthers pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
+Labeling as Identity Warfare Others pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.

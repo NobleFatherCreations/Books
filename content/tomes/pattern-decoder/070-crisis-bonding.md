@@ -5,7 +5,7 @@ chapter: 70
 title: "Crisis Bonding"
 slug: "crisis-bonding"
 source_html: "instruments/playbook/site/crisis-bonding.html"
-word_count: 1251
+word_count: 1261
 key_concepts: ["Safety first","What is Crisis Bonding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 32 of 53 on the Guilt, pressure and fear line.
 
-Code G 32Stage: HookStandard tactic T065
+Code G 32 Stage: Hook Standard tactic T065
 
 ## Safety first
 
@@ -152,18 +152,18 @@ Identity Hooking ties the cause to who you are. Future Faking promises a better 
 
 Commitment Traps / Foot-in-the-Door grow small agreements into large ones. The marker here is shared fear doing the work of trust.
 
-Commitment Traps / Foot-in-the-DoorWinning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
+Commitment Traps / Foot-in-the-Door Winning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-Loyalty TestingCreating scenarios to test allegiance, then punishing failure.
+Loyalty Testing Creating scenarios to test allegiance, then punishing failure.
 
-Manufactured ScarcityClaiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
+Manufactured Scarcity Claiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…

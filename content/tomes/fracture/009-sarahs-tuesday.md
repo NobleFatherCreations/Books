@@ -5,7 +5,7 @@ chapter: 9
 title: "Sarah’s Tuesday"
 slug: "sarahs-tuesday"
 source_html: "library/fracture/sarahs-tuesday.html"
-word_count: 4342
+word_count: 4345
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -222,8 +222,8 @@ Let’s begin.
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

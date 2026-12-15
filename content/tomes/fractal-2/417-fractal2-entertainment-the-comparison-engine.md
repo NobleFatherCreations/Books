@@ -5,7 +5,7 @@ chapter: 417
 title: "The Comparison Engine"
 slug: "fractal2-entertainment-the-comparison-engine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-comparison-engine.html"
-word_count: 3074
+word_count: 3079
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Identity & Psychological Destruction · 6 tactics
 
 in the music and entertainment industry
 
-- Positional Scoringstage 3
+- Positional Scoring stage 3
 
-- Real-Time Visibilitystage 3
+- Real-Time Visibility stage 3
 
-- Averages as Benchmarksstage 3
+- Averages as Benchmarks stage 3
 
-- Parental Amplificationstage 5
+- Parental Amplification stage 5
 
-- Intrinsic-Extrinsic Displacementstage 6
+- Intrinsic-Extrinsic Displacement stage 6
 
 - Permanent Insufficiency Installation
 

@@ -5,7 +5,7 @@ chapter: 315
 title: "Scapegoating"
 slug: "scapegoating"
 source_html: "instruments/playbook/site/scapegoating.html"
-word_count: 1062
+word_count: 1070
 key_concepts: ["What is Scapegoating?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 15 of 22 on the Turning people against you line.
 
-Code P 15Stage: DevalueStandard tactic T098
+Code P 15 Stage: Devalue Standard tactic T098
 
 ## What is Scapegoating?
 
@@ -140,17 +140,17 @@ Comparative Devaluation lowers you against other people. Scapegoating makes you 
 
 Shame Installation says you are inadequate as a person, while scapegoating is about who pays for one specific failure.
 
-Impossible MetricsGiving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
+Impossible Metrics Giving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
 
-Comparative DevaluationHolding a person up against someone else, again and again, in a way that always leaves them coming up short.
+Comparative Devaluation Holding a person up against someone else, again and again, in a way that always leaves them coming up short.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Golden Child ElevationOne family member is held up as the model of excellence, and that standard is used to measure everyone else and find…
+Golden Child Elevation One family member is held up as the model of excellence, and that standard is used to measure everyone else and find…
 
-MobbingA group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.
+Mobbing A group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
 ## Where this comes up in the books
 

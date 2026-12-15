@@ -5,7 +5,7 @@ chapter: 136
 title: "Front-Person Exposure"
 slug: "front-person-exposure"
 source_html: "instruments/playbook/site/front-person-exposure.html"
-word_count: 1086
+word_count: 1093
 key_concepts: ["What is Front-Person Exposure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 24 of 61 on the Work, school and systems line.
 
-Code S 24Stage: IsolateStandard tactic T206
+Code S 24 Stage: Isolate Standard tactic T206
 
 ## What is Front-Person Exposure?
 
@@ -140,12 +140,12 @@ Incident Siloing breaks complaints apart so no one sees a pattern, while this ta
 
 Participation Penalty makes speaking up risky, whereas here the person did not choose to speak but was sent. Scapegoating blames one person for a failure, and front-person exposure blames the person who delivers a decision.
 
-“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+“Polite Hostile” Environments A workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-Incident SiloingEach complaint is handled and closed on its own, in its own office or site, so no one is placed to see that the cases…
+Incident Siloing Each complaint is handled and closed on its own, in its own office or site, so no one is placed to see that the cases…
 
-Participation PenaltyTaking part, asking for help or speaking up exposes a person to new risk, so staying away becomes the safer choice.
+Participation Penalty Taking part, asking for help or speaking up exposes a person to new risk, so staying away becomes the safer choice.
 
-ScapegoatingBlame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
+Scapegoating Blame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.

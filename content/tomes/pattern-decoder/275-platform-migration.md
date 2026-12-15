@@ -5,7 +5,7 @@ chapter: 275
 title: "Platform Migration"
 slug: "platform-migration"
 source_html: "instruments/playbook/site/platform-migration.html"
-word_count: 1057
+word_count: 1064
 key_concepts: ["What is Platform Migration?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Moving serious talks where nothing is saved
 
 Station 44 of 46 on the Twisting what is real line.
 
-Code T 44Stage: HookStandard tactic T045
+Code T 44 Stage: Hook Standard tactic T045
 
 ## What is Platform Migration?
 
@@ -142,15 +142,15 @@ Financial Dependence by Design is about control of money and access, while this 
 
 This one takes away the trail you would need to show those people.
 
-Obligation ContractsHolding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
+Obligation Contracts Holding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
 
-Financial Dependence by DesignSetting up money, work and account access so that one person cannot manage alone, no matter how either person feels…
+Financial Dependence by Design Setting up money, work and account access so that one person cannot manage alone, no matter how either person feels…
 
-Halo Effect ExploitationAnswering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…
+Halo Effect Exploitation Answering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
 ## Where this comes up in the books
 

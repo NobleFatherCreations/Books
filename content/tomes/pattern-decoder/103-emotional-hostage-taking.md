@@ -5,7 +5,7 @@ chapter: 103
 title: "Emotional Hostage-Taking"
 slug: "emotional-hostage-taking"
 source_html: "instruments/playbook/site/emotional-hostage-taking.html"
-word_count: 1065
+word_count: 1071
 key_concepts: ["Safety first","What is Emotional Hostage-Taking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 15 of 53 on the Guilt, pressure and fear line.
 
-Code G 15Stage: ControlStandard tactic T261
+Code G 15 Stage: Control Standard tactic T261
 
 ## Safety first
 
@@ -142,10 +142,10 @@ Pity Plays perform helplessness to win sympathy, while here the upset is a state
 
 Hostage-taking stays at mood and symptoms and states no threat. Martyrdom Display advertises past sacrifices, whereas this one ties present wellbeing to your next yes.
 
-Pity PlaysAnswering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
+Pity Plays Answering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
 
-Emotional Blackmail via Self-Harm ThreatsSomeone says they will hurt or kill themselves if the other person leaves or refuses, tying that person’s decision to…
+Emotional Blackmail via Self-Harm Threats Someone says they will hurt or kill themselves if the other person leaves or refuses, tying that person’s decision to…
 
-Martyrdom DisplayPointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
+Martyrdom Display Pointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…

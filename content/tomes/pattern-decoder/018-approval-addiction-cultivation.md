@@ -5,7 +5,7 @@ chapter: 18
 title: "Approval Addiction Cultivation"
 slug: "approval-addiction-cultivation"
 source_html: "instruments/playbook/site/approval-addiction-cultivation.html"
-word_count: 1160
+word_count: 1173
 key_concepts: ["What is Approval Addiction Cultivation?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 25 of 28 on the Put-downs that wear you down line.
 
-Code W 25Pattern
+Code W 25 Pattern
 
 ## What is Approval Addiction Cultivation?
 
@@ -34,17 +34,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Approval Addiction Cultivation is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Charismatic Authority DependenceMaking a single leader the only trusted source of truth, meaning and safety, so that winning the leader’s approval…
+Charismatic Authority Dependence Making a single leader the only trusted source of truth, meaning and safety, so that winning the leader’s approval…
 
-Trauma BondingA strong attachment that grows through cycles of hurt, then comfort from the same person. Fear and closeness become…
+Trauma Bonding A strong attachment that grows through cycles of hurt, then comfort from the same person. Fear and closeness become…
 
 ## Signs it might be this
 
@@ -158,14 +158,14 @@ Fawning is appeasement driven by fear of a threatening person, while here the pu
 
 Here the achievement stays yours and only the verdict is outsourced.
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Charismatic Authority DependenceMaking a single leader the only trusted source of truth, meaning and safety, so that winning the leader’s approval…
+Charismatic Authority Dependence Making a single leader the only trusted source of truth, meaning and safety, so that winning the leader’s approval…
 
-Trauma BondingA strong attachment that grows through cycles of hurt, then comfort from the same person. Fear and closeness become…
+Trauma Bonding A strong attachment that grows through cycles of hurt, then comfort from the same person. Fear and closeness become…

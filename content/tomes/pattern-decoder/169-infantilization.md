@@ -5,7 +5,7 @@ chapter: 169
 title: "Infantilization"
 slug: "infantilization"
 source_html: "instruments/playbook/site/infantilization.html"
-word_count: 1166
+word_count: 1173
 key_concepts: ["Safety first","What is Infantilization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Treating you like a child
 
 Station 19 of 50 on the Control over your life line.
 
-Code C 19Stage: ReplaceStandard tactic T322
+Code C 19 Stage: Replace Standard tactic T322
 
 ## Safety first
 
@@ -152,15 +152,15 @@ Behavior Control dictates what you may do and wear. Infantilization takes over w
 
 Isolation cuts your contacts. Infantilization leaves you in company but doubting that you can act.
 
-“I Know Best” Paternalism / Velvet Glove ControlOverriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
+“I Know Best” Paternalism / Velvet Glove Control Overriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
-Forced DependencyOne person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
+Forced Dependency One person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
 
 ## Where this comes up in the books
 

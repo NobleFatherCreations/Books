@@ -5,7 +5,7 @@ chapter: 450
 title: "The Hierarchy Enforcement Engine"
 slug: "fractal2-entertainment-the-hierarchy-enforcement-engine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-hierarchy-enforcement-engine.html"
-word_count: 3146
+word_count: 3152
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Institutional & Systemic · 6 tactics
 
 in the music and entertainment industry
 
-- Communication Chain Restrictionstage 6
+- Communication Chain Restriction stage 6
 
-- Access Gatekeepingstage 5
+- Access Gatekeeping stage 5
 
-- Challenge Suppressionstage 6
+- Challenge Suppression stage 6
 
-- Role Confinementstage 6
+- Role Confinement stage 6
 
-- InternalizationPattern Decoder
+- Internalization Pattern Decoder
 
-- Firewall Functionstage 6
+- Firewall Function stage 6
 
 Quick read 6 min · full pattern 13 min
 

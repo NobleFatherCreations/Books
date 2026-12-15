@@ -5,7 +5,7 @@ chapter: 427
 title: "The Data Weaponization System"
 slug: "fractal2-entertainment-the-data-weaponization-system"
 source_html: "library/fractal2/site/fractal2/entertainment/the-data-weaponization-system.html"
-word_count: 3121
+word_count: 3127
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Institutional & Systemic · 6 tactics
 
 in the music and entertainment industry
 
-- Decontextualized Measurementstage 4
+- Decontextualized Measurement stage 4
 
-- Visual Simplificationstage 4
+- Visual Simplification stage 4
 
-- Comparison Architecturestage 3
+- Comparison Architecture stage 3
 
-- Resource Consequencestage 6
+- Resource Consequence stage 6
 
-- Narrative Capturestage 6
+- Narrative Capture stage 6
 
-- Self-Fulfilling Degradationstage 4
+- Self-Fulfilling Degradation stage 4
 
 Quick read 6 min · full pattern 13 min
 

@@ -5,7 +5,7 @@ chapter: 491
 title: "The Rigged Game"
 slug: "fractal2-entertainment-the-rigged-game"
 source_html: "library/fractal2/site/fractal2/entertainment/the-rigged-game.html"
-word_count: 2721
+word_count: 2728
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Impossible Metricsstage 3
+- Impossible Metrics stage 3
 
-- Moving Goalpostsstage 3
+- Moving Goalposts stage 3
 
-- Double Bindsstage 3
+- Double Binds stage 3
 
-- Scapegoatingstage 3
+- Scapegoating stage 3
 
-- Credit Theftstage 3
+- Credit Theft stage 3
 
-- Shame Installationstage 3
+- Shame Installation stage 3
 
-- Malicious Compliancestage 4
+- Malicious Compliance stage 4
 
 Quick read 5 min · full pattern 11 min
 

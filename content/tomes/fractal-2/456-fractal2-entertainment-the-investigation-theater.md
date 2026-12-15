@@ -5,7 +5,7 @@ chapter: 456
 title: "The Investigation Theater"
 slug: "fractal2-entertainment-the-investigation-theater"
 source_html: "library/fractal2/site/fractal2/entertainment/the-investigation-theater.html"
-word_count: 3055
+word_count: 3060
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Performative Receptionstage 1
+- Performative Reception stage 1
 
-- Strategic Delaystage 6
+- Strategic Delay stage 6
 
 - Investigative Inversion
 
-- Opacity Shieldstage 6
+- Opacity Shield stage 6
 
-- Visible Non-Consequencestage 7
+- Visible Non-Consequence stage 7
 
-- Retroactive Repositioningstage 4
+- Retroactive Repositioning stage 4
 
 Quick read 5 min · full pattern 13 min
 

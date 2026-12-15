@@ -5,7 +5,7 @@ chapter: 242
 title: "L.E.A.D.: Camp Leads & Organizers Edition"
 slug: "camp-leads-and-organizers"
 source_html: "library/festival/camp-leads-and-organizers.html"
-word_count: 481
+word_count: 484
 key_concepts: ["The L.E.A.D. check","How the guide is built","Sentences to carry","The 11 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -82,8 +82,8 @@ The power you hold in your camp is real. Use it to protect people, not to own th
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

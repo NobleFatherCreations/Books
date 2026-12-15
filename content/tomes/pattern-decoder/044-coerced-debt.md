@@ -5,7 +5,7 @@ chapter: 44
 title: "Coerced Debt"
 slug: "coerced-debt"
 source_html: "instruments/playbook/site/coerced-debt.html"
-word_count: 1030
+word_count: 1036
 key_concepts: ["Safety first","What is Coerced Debt?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 26 of 50 on the Control over your life line.
 
-Code C 26Stage: ControlStandard tactic T295
+Code C 26 Stage: Control Standard tactic T295
 
 ## Safety first
 
@@ -146,10 +146,10 @@ Financial Control limits your access to money you have; Coerced Debt loads you w
 
 Children as Leverage and Harm to Pets or Property use other pressure points. Ordinary shared borrowing differs because both people choose it freely and can see it.
 
-Children as LeverageUsing children’s wellbeing as a tool of control over adults.
+Children as Leverage Using children’s wellbeing as a tool of control over adults.
 
-Debt BondageFees for travel, housing, training or recruitment are charged against future earnings and keep growing, so you must…
+Debt Bondage Fees for travel, housing, training or recruitment are charged against future earnings and keep growing, so you must…
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
-Harm to Pets or PropertyBelongings are destroyed, or a pet is harmed or threatened, as a warning of what could happen next. (Treat as a safety…
+Harm to Pets or Property Belongings are destroyed, or a pet is harmed or threatened, as a warning of what could happen next. (Treat as a safety…

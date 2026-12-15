@@ -26,7 +26,7 @@ Testing is for uncertainty. If you already know, the tests have nothing to add a
 
 Before probing anyone, answer these. Honestly, and quickly — this is not an exercise in fairness.
 
-*Worth running first: Chapter ten’s pre-flight check. That one asks whether you are fit to judge right now — a different question from whether testing is safe, and this movement needs both answered.
+* Worth running first: Chapter ten’s pre-flight check. That one asks whether you are fit to judge right now — a different question from whether testing is safe, and this movement needs both answered.
 
 - Has there been violence, or a threat of it? Including to property, to pets, or to themselves as leverage. If yes, stop here.
 

@@ -5,7 +5,7 @@ chapter: 263
 title: "Pedestal Ploy / The Exception Script"
 slug: "pedestal-ploy-the-exception-script"
 source_html: "instruments/playbook/site/pedestal-ploy-the-exception-script.html"
-word_count: 1190
+word_count: 1197
 key_concepts: ["Safety first","What is Pedestal Ploy / The Exception Script?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ You’re special, unlike everyone around you
 
 Station 8 of 31 on the Love that hooks you line.
 
-Code L 08Stage: IdealizeStandard tactic T007
+Code L 08 Stage: Idealize Standard tactic T007
 
 ## Safety first
 
@@ -154,15 +154,15 @@ Love Bombing is a flood of attention and affection, while the exception script c
 
 This tactic lifts you up in a way that costs you your other relationships.
 
-Exclusive MeaningClaiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
+Exclusive Meaning Claiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-NeggingSlipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
+Negging Slipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Manufactured IntimacyCreating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
+Manufactured Intimacy Creating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
 
 ## Where this comes up in the books
 

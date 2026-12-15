@@ -5,7 +5,7 @@ chapter: 8
 title: "Dawoodi Bohra"
 slug: "dawoodi-bohra"
 source_html: "library/faith/dawoodi-bohra.html"
-word_count: 12931
+word_count: 13111
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The strongest objection, answered","What healthy looks like here","History"]
 media_cue: null
 ---
@@ -42,7 +42,7 @@ The whole page on one screen: how big Dawoodi Bohra is, who sits at the top, how
 
 - Chosen by
 
-- Designation (nass) by the predecessor; contested, upheld by the Bombay High Court in 2024 (appeal pending before a Division Bench) 431.
+- Designation (nass) by the predecessor; contested, upheld by the Bombay High Court in 2024 (appeal pending before a Division Bench) 4 31.
 
 - Removable by
 
@@ -62,21 +62,21 @@ The whole page on one screen: how big Dawoodi Bohra is, who sits at the top, how
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial(UK community charities file public accounts, e.g. Anjuman-e-Burhani, London) 27
+- Accounts published Partial (UK community charities file public accounts, e.g. Anjuman-e-Burhani, London) 27
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial(the London charity declares a safeguarding policy to the regulator; its text is not published) 27
+- Safeguarding policy Partial (the London charity declares a safeguarding policy to the regulator; its text is not published) 27
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Designation (nass) by the predecessor; contested, upheld by the Bombay High Court in 2024 (appeal pending before a Division Bench)", and to who can remove its holder, "No one". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Designation (nass) by the predecessor; contested, upheld by the Bombay High Court in 2024 (appeal pending before a Division Bench)", and to who can remove its holder, "No one". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ Zainab is a composite drawn from documented patterns. No real person is depicted
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -130,11 +130,11 @@ Why can a funeral need permission?
 
 - Concede: Bohras are a minority within a minority, and anti-Shia hostility is real.
 
-- Answer: The critics cited here are Bohras 1113, and the findings are courts' findings 124.
+- Answer: The critics cited here are Bohras 11 13, and the findings are courts' findings 1 2 4.
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Why can a funeral need permission? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Why can a funeral need permission? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -146,7 +146,7 @@ What genuinely works in Dawoodi Bohra, stated first and separately from any crit
 
 The community has about one million members 15, mostly in India (Gujarat, Maharashtra) and Pakistan, with communities in East Africa, the Gulf, the United Kingdom, the United States and Australia. It is a Shia Ismaili community (a branch of Shia Islam) led by a single spiritual leader, the Daʿi al-Mutlaq ("absolute missionary"), who acts on behalf of a hidden Imam 15. It is known for strong communal institutions, business networks, distinctive dress and an extensive welfare system.
 
-- The community runs an effective welfare system of interest-free loans, housing and community kitchens 1518.
+- The community runs an effective welfare system of interest-free loans, housing and community kitchens 15 18.
 
 - The community's own site describes literacy as very high, with no gap between girls and boys; no independent figure is recorded on this page 33.
 
@@ -158,7 +158,7 @@ The Saifee Burhani Upliftment Trust's redevelopment of the Bhendi Bazaar area of
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -168,7 +168,7 @@ Before you read
 
 A dated timeline and a few moments where the direction changed. Dates matter because they show that most rules had a beginning. A rule that began in a particular year, for a particular reason, is a rule that can be examined, and sometimes retired.
 
-The community descends from the Fatimid Ismaili tradition (the Ismaili caliphate of medieval Egypt) through the Mustaʿli line and the Tayyibi line in Yemen (successive lines of Ismaili succession). After the Imam al-Tayyib's concealment in the 12th century, authority passed to the Daʿi al-Mutlaq 14. In 1539 the 23rd Daʿi appointed an Indian successor, and the daʿwa's headquarters (the daʿwa is the community's organized mission, headed by the Daʿi) moved to Gujarat in the 1560s 14. A 1592 succession dispute split the Dawoodi (mainly Indian) from the Sulaymani (mainly Yemeni) 14. The 53rd Daʿi, Mufaddal Saifuddin, has led since 2014 15. His succession was challenged in court and upheld in 2024, and an appeal is pending before a Division Bench 431.
+The community descends from the Fatimid Ismaili tradition (the Ismaili caliphate of medieval Egypt) through the Mustaʿli line and the Tayyibi line in Yemen (successive lines of Ismaili succession). After the Imam al-Tayyib's concealment in the 12th century, authority passed to the Daʿi al-Mutlaq 14. In 1539 the 23rd Daʿi appointed an Indian successor, and the daʿwa's headquarters (the daʿwa is the community's organized mission, headed by the Daʿi) moved to Gujarat in the 1560s 14. A 1592 succession dispute split the Dawoodi (mainly Indian) from the Sulaymani (mainly Yemeni) 14. The 53rd Daʿi, Mufaddal Saifuddin, has led since 2014 15. His succession was challenged in court and upheld in 2024, and an appeal is pending before a Division Bench 4 31.
 
 ### Timeline
 
@@ -192,7 +192,7 @@ Date | Event | Reading
 
 2016 | Maharashtra social-boycott law 3; the Daʿi publicly describes female circumcision as a religious rite 16 | The legislature and the pulpit move in opposite directions.
 
-2017 | Detroit: the first US federal FGM prosecution 5; Sahiyo online survey (80% of 385 respondents cut) 1128 | The practice enters courtrooms and data.
+2017 | Detroit: the first US federal FGM prosecution 5; Sahiyo online survey (80% of 385 respondents cut) 11 28 | The practice enters courtrooms and data.
 
 2018 | US judge rules the 1996 federal FGM law unconstitutional and dismisses the FGM counts 5; NSW appeal court quashes the Australian convictions 10; India's Supreme Court refers the khatna petition to a Constitution Bench (a bench of five or more judges that hears constitutional questions) 12 | The three jurisdictions reach three different outcomes.
 
@@ -202,11 +202,11 @@ Date | Event | Reading
 
 Jan 2021 | STOP FGM Act signed in the US 7 | The law is rewritten after the case.
 
-Sep 2021 | Remaining US charges (conspiracy, false statements, witness tampering) dismissed; the judge found a vindictive prosecution 632 | No US FGM conviction stands.
+Sep 2021 | Remaining US charges (conspiracy, false statements, witness tampering) dismissed; the judge found a vindictive prosecution 6 32 | No US FGM conviction stands.
 
 2023 | Supreme Court refers the excommunication question to nine judges 2 | The 1962 ruling is in doubt.
 
-2024 | Bombay High Court dismisses the succession challenge 430; the appeal is admitted by a Division Bench in December and remains pending 31 | A secular court confirms the religious apex.
+2024 | Bombay High Court dismisses the succession challenge 4 30; the appeal is admitted by a Division Bench in December and remains pending 31 | A secular court confirms the religious apex.
 
 2026 | The nine-judge bench hearing the Sabarimala reference reserves judgment (14 May) 29 | The excommunication and khatna questions wait on it; no judgment had been reported when this page was last checked.
 
@@ -232,7 +232,7 @@ Before you read
 
 Dawoodi Bohra is not one bloc. This section maps the main branches and variants, so that nothing documented about one community is read as true of all of them.
 
-The community has a Dawoodi majority, two historical splits (the Sulaymani and Alavi Bohras) 1425, the Progressive Dawoodi Bohras, and the Qutbi line that contested the 2014 succession 4.
+The community has a Dawoodi majority, two historical splits (the Sulaymani and Alavi Bohras) 14 25, the Progressive Dawoodi Bohras, and the Qutbi line that contested the 2014 succession 4.
 
 Branch | Where | What differs on this page's questions
 
@@ -242,9 +242,9 @@ Sulaymani Bohra | Yemen, and a smaller Indian community 25 | Followed the rival 
 
 Alavi Bohra | Gujarat 25 | Split from the Dawoodi in 1621 25.
 
-Progressive Dawoodi Bohras | India and diaspora | They are a reform movement inside the community since the 1970s, demanding accountable finances and an end to excommunication, and their leader was expelled in 2004 1320.
+Progressive Dawoodi Bohras | India and diaspora | They are a reform movement inside the community since the 1970s, demanding accountable finances and an end to excommunication, and their leader was expelled in 2004 13 20.
 
-The 2014 succession dispute | India | A rival claim to the office after the 52nd dai's death was dismissed by the Bombay High Court in 2024, and an appeal is pending 431.
+The 2014 succession dispute | India | A rival claim to the office after the 52nd dai's death was dismissed by the Bombay High Court in 2024, and an appeal is pending 4 31.
 
 Why this matters to you
 
@@ -264,17 +264,17 @@ The organizational chart: how many people and institutions there are, where auth
 
 - regions: The community is found in India (Mumbai, Surat, Gujarat), Pakistan (Karachi), East Africa, the Gulf, the United Kingdom, the United States, Canada and Australia.
 
-- branches: The community has a Dawoodi majority, two historical splits (the Sulaymani and Alavi Bohras) 1425, the Progressive Dawoodi Bohras, and the Qutbi line that contested the 2014 succession 4.
+- branches: The community has a Dawoodi majority, two historical splits (the Sulaymani and Alavi Bohras) 14 25, the Progressive Dawoodi Bohras, and the Qutbi line that contested the 2014 succession 4.
 
 - trend: No independent figure for growth or prosperity is recorded on this page; the community describes itself as a worldwide body of about 1 million members 15.
 
-- participation: Participation is very high and institutionally recorded through the oath of allegiance (misaq), dues and functions 1319.
+- participation: Participation is very high and institutionally recorded through the oath of allegiance (misaq), dues and functions 13 19.
 
 ### Authority
 
 - One Daʿi al-Mutlaq holds authority over religious and communal life 15.
 
-- Local communities (jamaats) are run by ʿamils appointed by the Daʿi. Permission (raza) is required for religious functions and life-cycle rites. Reform sources and litigants describe permission depending on paid dues 1719.
+- Local communities (jamaats) are run by ʿamils appointed by the Daʿi. Permission (raza) is required for religious functions and life-cycle rites. Reform sources and litigants describe permission depending on paid dues 17 19.
 
 - An oath of allegiance (misaq) is taken before adulthood. The 1979 Nathwani Commission, appointed by the civil-society group Citizens for Democracy, is reported, in published summaries of its findings, to have called it "the main instrument" of control over the community 13.
 
@@ -286,7 +286,7 @@ One office, above every permission. A secular court confirmed who holds it.
 
 Office | Who sits in it now | Chosen by | Removable by
 
-Daʿi al-Mutlaq | Mufaddal Saifuddin, since 2014 15 | Designation (nass) by the predecessor; contested, upheld by the Bombay High Court in 2024 (appeal pending before a Division Bench) 431 | No one
+Daʿi al-Mutlaq | Mufaddal Saifuddin, since 2014 15 | Designation (nass) by the predecessor; contested, upheld by the Bombay High Court in 2024 (appeal pending before a Division Bench) 4 31 | No one
 
 ### Who holds what
 
@@ -312,19 +312,19 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law says | Where it stands
 
-India — excommunication | A 1949 Bombay law banning excommunication was struck down in 1962 as violating the community's religious freedom 1; Maharashtra's 2016 law bans social boycott 3 | In 2023 the Supreme Court doubted its own 1962 precedent and sent the question to a larger bench, which reserved judgment in May 2026 21729
+India — excommunication | A 1949 Bombay law banning excommunication was struck down in 1962 as violating the community's religious freedom 1; Maharashtra's 2016 law bans social boycott 3 | In 2023 the Supreme Court doubted its own 1962 precedent and sent the question to a larger bench, which reserved judgment in May 2026 2 17 29
 
-India — khatna (FGC) | India has no specific law on khatna, and a public-interest petition seeks a ban 12. | The petition was referred to a nine-judge constitution bench, which reserved judgment on the reference in May 2026, with survivors intervening 122129.
+India — khatna (FGC) | India has no specific law on khatna, and a public-interest petition seeks a ban 12. | The petition was referred to a nine-judge constitution bench, which reserved judgment on the reference in May 2026, with survivors intervening 12 21 29.
 
-United States — FGC | The 1996 federal FGM law was ruled unconstitutional in the first prosecution (2018); the case ended in 2021 56 | Congress replaced the law in 2021 (STOP FGM Act) 7
+United States — FGC | The 1996 federal FGM law was ruled unconstitutional in the first prosecution (2018); the case ended in 2021 5 6 | Congress replaced the law in 2021 (STOP FGM Act) 7
 
-Australia — FGC | The High Court held in 2019 that the practice falls within the offence 8 | Retrials ordered, then the Crown abandoned the case before any retrial in 2020 910
+Australia — FGC | The High Court held in 2019 that the practice falls within the offence 8 | Retrials ordered, then the Crown abandoned the case before any retrial in 2020 9 10
 
-United Kingdom — FGC | It is illegal, including taking a girl abroad for it, and specialist support exists 2223. | No prosecution involving the community is recorded on this page for the United Kingdom.
+United Kingdom — FGC | It is illegal, including taking a girl abroad for it, and specialist support exists 22 23. | No prosecution involving the community is recorded on this page for the United Kingdom.
 
 ### Who can compel an answer
 
-Indian courts (1212) and Maharashtra's boycott law 3 can compel an answer, as can criminal courts abroad (5–10) and charity regulators over diaspora trusts 27.
+Indian courts (1 2 12) and Maharashtra's boycott law 3 can compel an answer, as can criminal courts abroad (5–10) and charity regulators over diaspora trusts 27.
 
 Why this matters to you
 
@@ -378,11 +378,11 @@ Before you read
 
 Rules with a history. Each card asks the same three questions: what was this rule originally for, has that reason expired, and who benefits from the rule continuing anyway?
 
-- The permission (raza) system - Origin: The Daʿi held authority as deputy of the hidden Imam, and it was extended across religious life 1315. - Then: It gave order in a dispersed trading community with no state. - Expired? When burial can be refused 17, the office holds a key to the grave. - Benefits now: The central office benefits.
+- The permission (raza) system - Origin: The Daʿi held authority as deputy of the hidden Imam, and it was extended across religious life 13 15. - Then: It gave order in a dispersed trading community with no state. - Expired? When burial can be refused 17, the office holds a key to the grave. - Benefits now: The central office benefits.
 
 - Excommunication and boycott - Origin: The community asserted a right to discipline members, and the Supreme Court protected it in 1962 1. - Then: Its purpose was doctrinal integrity. - Expired? The Nathwani Commission recorded boycott used against reformers who questioned the priesthood's authority 13, and the Supreme Court now doubts the 1962 protection 2. - Benefits now: The office benefits, against its critics.
 
-- Khatna - Origin: It is a long-standing practice defended as a religious rite 1216. - Then: The sources on this page give no original purpose for it. - Expired? 81% of surveyed Bohra women want it ended 11, and diaspora authorities have told members to stop where it is illegal 16. - Benefits now: No one benefits. It persists where it is not clearly renounced everywhere.
+- Khatna - Origin: It is a long-standing practice defended as a religious rite 12 16. - Then: The sources on this page give no original purpose for it. - Expired? 81% of surveyed Bohra women want it ended 11, and diaspora authorities have told members to stop where it is illegal 16. - Benefits now: No one benefits. It persists where it is not clearly renounced everywhere.
 
 Why this matters to you
 
@@ -400,11 +400,11 @@ How far the institution's authority extends into three private areas: what membe
 
 - The Daʿi's sermons are the principal religious authority 15.
 
-- Reformists have described exclusion from mosques and community spaces after public criticism 1317.
+- Reformists have described exclusion from mosques and community spaces after public criticism 13 17.
 
 ### Children
 
-- Khatna (female genital cutting, most often at six or seven): in Sahiyo's 2017 online survey of 385 women, 80% said they had been cut, and 81% wanted the practice to end 1128.
+- Khatna (female genital cutting, most often at six or seven): in Sahiyo's 2017 online survey of 385 women, 80% said they had been cut, and 81% wanted the practice to end 11 28.
 
 - In India a petition to ban khatna is pending, referred to a nine-judge Constitution Bench that reserved judgment on the reference in May 2026 29; the community's defense argued it is an essential religious practice 12.
 
@@ -432,17 +432,17 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 14Cultural 12Contested 4
+Documented 14 Cultural 12 Contested 4
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityDocumented3Future FakingCultural4HooveringCultural5DevaluationDocumented6GaslightingDocumented7Double BindDocumented8Intermittent ReinforcementCultural9Moving the GoalpostsDocumented10Strategic AmbiguityContested11ProjectionCultural12DARVODocumented13Normalization / DesensitizationDocumented14IsolationDocumented15TriangulationCultural16Flying MonkeysDocumented17Smear CampaignDocumented18Silent Treatment / StonewallingDocumented19Manufactured ConsentDocumented20Trauma BondingCultural21Learned HelplessnessContested22Benevolent ControlCultural23InfantilizationDocumented24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlContested27Manufactured CrisisCultural28DiscardDocumented29ReplacementCultural30Plausible DeniabilityContested
+1 Love Bombing Cultural 2 Weaponized Generosity Documented 3 Future Faking Cultural 4 Hoovering Cultural 5 Devaluation Documented 6 Gaslighting Documented 7 Double Bind Documented 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Documented 10 Strategic Ambiguity Contested 11 Projection Cultural 12 DARVO Documented 13 Normalization / Desensitization Documented 14 Isolation Documented 15 Triangulation Cultural 16 Flying Monkeys Documented 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Documented 20 Trauma Bonding Cultural 21 Learned Helplessness Contested 22 Benevolent Control Cultural 23 Infantilization Documented 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Contested 27 Manufactured Crisis Cultural 28 Discard Documented 29 Replacement Cultural 30 Plausible Deniability Contested
 
 ### Stage 1 · Idealize
 
 You arrive with a need and are met with more warmth than you have had in years.
 
-The community feeds, lends to and houses its own 1518.
+The community feeds, lends to and houses its own 15 18.
 
 What it asks of you: Whose name is on the loan?
 
@@ -466,13 +466,13 @@ Giving help that installs unspoken obligation.
 
 How it shows here
 
-- Loans and housing come from the office that disciplines 1518.
+- Loans and housing come from the office that disciplines 15 18.
 
 The strongest defense. Welfare.
 
 The counter. Welfare that follows standing can be withdrawn with it.
 
-Evidence grade. Documented The community's own pages and press describe loans and housing run by the same office 1518.
+Evidence grade. Documented The community's own pages and press describe loans and housing run by the same office 15 18.
 
 ### Stage 2 · Hook
 
@@ -644,13 +644,13 @@ Practices that would seem extreme to an outsider feel normal to insiders because
 
 How it shows here
 
-- Khatna, most often at six or seven, is treated as a family rite 1128.
+- Khatna, most often at six or seven, is treated as a family rite 11 28.
 
 The strongest defense. Tradition.
 
 The counter. Tradition is not consent.
 
-Evidence grade. Documented The age and the framing are documented in survey research 1128.
+Evidence grade. Documented The age and the framing are documented in survey research 11 28.
 
 ### Stage 5 · Isolate
 
@@ -730,13 +730,13 @@ Refusing to engage with legitimate questions in order to maintain control.
 
 How it shows here
 
-- Litigation ran for decades before any reconsideration 12.
+- Litigation ran for decades before any reconsideration 1 2.
 
 The strongest defense. The courts decided.
 
 The counter. The courts are now deciding again 2.
 
-Evidence grade. Documented The court record shows decades of litigation 12.
+Evidence grade. Documented The court record shows decades of litigation 1 2.
 
 #### 19 · Manufactured Consent
 
@@ -772,13 +772,13 @@ Teaching you that your own judgment is unreliable until you stop trusting it ent
 
 How it shows here
 
-- Reformist accounts say every life event needs permission 1719.
+- Reformist accounts say every life event needs permission 17 19.
 
 The strongest defense. Order.
 
 The counter. Order that cannot be refused teaches people not to try.
 
-Evidence grade. Contested The claim rests on reformist accounts and is disputed by the community 1719.
+Evidence grade. Contested The claim rests on reformist accounts and is disputed by the community 17 19.
 
 #### 22 · Benevolent Control
 
@@ -854,7 +854,7 @@ Evidence grade. Contested The link between dues and permissions rests on reformi
 
 You become expensive — too many questions, too much independence — and the urgency ramps up until you are removed.
 
-Baraat and boycott discard members 11317.
+Baraat and boycott discard members 1 13 17.
 
 What it asks of you: The 1962 ruling upheld the power, and the 2023 referral doubted it 2.
 
@@ -878,13 +878,13 @@ Removing members who become too costly — too many questions, too much independ
 
 How it shows here
 
-- Members are discarded through baraat 11317.
+- Members are discarded through baraat 1 13 17.
 
 The strongest defense. Only for grave breaches.
 
 The counter. Who decides, and can you reply?
 
-Evidence grade. Documented Excommunication is recorded in court judgments and the Nathwani report 11317.
+Evidence grade. Documented Excommunication is recorded in court judgments and the Nathwani report 1 13 17.
 
 ### Stage 8 · Replace
 
@@ -920,7 +920,7 @@ The strongest defense. The institution does not perform it.
 
 The counter. It has defended it in court 12 and from the pulpit 16.
 
-Evidence grade. Contested The deflection is disputed, and no source on this page records the framing; the court and pulpit statements are recorded 1216.
+Evidence grade. Contested The deflection is disputed, and no source on this page records the framing; the court and pulpit statements are recorded 12 16.
 
 Why this matters to you
 
@@ -1056,7 +1056,7 @@ An example from this page. The evening majlis in section 2 gathers the whole com
 
 #### 6 · Scandal
 
-Prosecutions abroad ended without convictions 610, and the practice's status at home awaits a Constitution Bench 12.
+Prosecutions abroad ended without convictions 6 10, and the practice's status at home awaits a Constitution Bench 12.
 
 How it runs.
 
@@ -1124,11 +1124,11 @@ They say | The record shows | Receipt
 
 ### Accountability or theatre?
 
-- Last ran: Two national prosecutions of khatna ended without convictions 610. Laws were then rewritten or clarified 78.
+- Last ran: Two national prosecutions of khatna ended without convictions 6 10. Laws were then rewritten or clarified 7 8.
 
 - Chair now: The chair is held by the Daʿi al-Mutlaq 15.
 
-- Predict: Change will come through courts in India 212 and survivor campaigns 11, not a pulpit renunciation.
+- Predict: Change will come through courts in India 2 12 and survivor campaigns 11, not a pulpit renunciation.
 
 ### Words used here
 
@@ -1166,11 +1166,11 @@ What leaving actually costs here, in family, work, housing, money and legal stat
 
 Cost | Documented? | Detail | The official denial
 
-Excommunication and boycott | Yes 121317 | The person loses mosque, burial, marriage and community. | "Excommunication is a protected religious right." (the 1962 position 1)
+Excommunication and boycott | Yes 1 2 13 17 | The person loses mosque, burial, marriage and community. | "Excommunication is a protected religious right." (the 1962 position 1)
 
 Burial | Yes 17 | Community burial is denied to the excommunicated. | "Cemeteries are for members."
 
-Marriage and family | Reported 1319 | Permission is needed. | "Religious order."
+Marriage and family | Reported 13 19 | Permission is needed. | "Religious order."
 
 Business networks | Reported 13 | The excommunicated lose community trade relationships. | No denial is recorded on this page.
 
@@ -1208,31 +1208,31 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 ### Who benefits
 
-- The office of the Daʿi and the central administration benefit, because they hold the permission system, the trusts and the dues 131517.
+- The office of the Daʿi and the central administration benefit, because they hold the permission system, the trusts and the dues 13 15 17.
 
 - Appointed ʿamils benefit as well.
 
 ### Money out, leverage back
 
-- Reformist accounts describe every life event as a point of permission 1719.
+- Reformist accounts describe every life event as a point of permission 17 19.
 
 - Welfare is administered by the same office that disciplines 15.
 
-- Excommunication has had constitutional protection since 1962, now under review 12.
+- Excommunication has had constitutional protection since 1962, now under review 1 2.
 
 ### Who pays
 
 - Girls pay when they are subjected to khatna 11.
 
-- Reformists and dissenters pay when they are put under boycott 1317.
+- Reformists and dissenters pay when they are put under boycott 13 17.
 
-- Families pay when they are denied rites or burial 1719.
+- Families pay when they are denied rites or burial 17 19.
 
 - Women pay by living under an all-male hierarchy.
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1298,7 +1298,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - Sunita Tiwari v. Union of India — referred to a Constitution Bench, 24 Sep 2018 12. COURT RECORD
 
-- Bombay High Court succession judgment, 23 Apr 2024 (Suit No. 337 of 2014) 430; appeal pending before a Division Bench 31. COURT RECORD
+- Bombay High Court succession judgment, 23 Apr 2024 (Suit No. 337 of 2014) 4 30; appeal pending before a Division Bench 31. COURT RECORD
 
 - Nathwani Commission report (1979) 13. INVESTIGATIVE REPORT · non-governmental
 
@@ -1348,7 +1348,7 @@ People from inside Dawoodi Bohra who raised the hard question publicly, often at
 
 - Masooma Ranalvi and WeSpeakOut. They are survivors who went public about khatna from 2015 and brought their stories to the Supreme Court 21.
 
-- Sahiyo. It is a survivor-led group whose 2017 survey found 80% of respondents had been cut and 81% wanted the practice ended 111628.
+- Sahiyo. It is a survivor-led group whose 2017 survey found 80% of respondents had been cut and 81% wanted the practice ended 11 16 28.
 
 - The Nathwani Commission (1979). It was a citizens' inquiry into the community's governance, prompted by reformers 13.
 
@@ -1366,15 +1366,15 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### India
 
-- apex: The Dai al-Mutlaq sits in Mumbai, and the Bombay High Court upheld his succession in 2024, and an appeal is pending before a Division Bench 431.
+- apex: The Dai al-Mutlaq sits in Mumbai, and the Bombay High Court upheld his succession in 2024, and an appeal is pending before a Division Bench 4 31.
 
-- law: Excommunication has been protected as religious practice since 1962 and is now before a nine-judge bench that reserved judgment in May 2026 1229; Maharashtra has a social-boycott law 3; and khatna is before a nine-judge bench 1221.
+- law: Excommunication has been protected as religious practice since 1962 and is now before a nine-judge bench that reserved judgment in May 2026 1 2 29; Maharashtra has a social-boycott law 3; and khatna is before a nine-judge bench 12 21.
 
 - documented: The Nathwani Commission (1979) 13 and the Sahiyo survey 11 document it.
 
 - exit: Excommunication (baraat) can cut a member off from family, mosque and burial 19.
 
-- regulator: The Supreme Court is the regulator, and it has twice been asked to decide 212.
+- regulator: The Supreme Court is the regulator, and it has twice been asked to decide 2 12.
 
 - tell: This is a community whose leader's power to expel was protected by the constitution in 1962, and whose members are asking the same court sixty years later to reconsider.
 
@@ -1382,15 +1382,15 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: Local jamaats sit under the dai.
 
-- law: The federal FGM law was struck down in 2018 and replaced in 2021 57.
+- law: The federal FGM law was struck down in 2018 and replaced in 2021 5 7.
 
-- documented: The first federal FGM prosecution took place in Detroit (2017–2021) 56.
+- documented: The first federal FGM prosecution took place in Detroit (2017–2021) 5 6.
 
 - exit: Members are legally free to leave.
 
 - regulator: Federal prosecutors act as regulator under the 2021 law 7.
 
-- tell: The first prosecution failed on a constitutional point, the later charges were dismissed as a vindictive prosecution 632, and Congress rewrote the law because of it.
+- tell: The first prosecution failed on a constitutional point, the later charges were dismissed as a vindictive prosecution 6 32, and Congress rewrote the law because of it.
 
 ### Australia
 
@@ -1398,7 +1398,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - law: The High Court ruled in 2019 that the practice is within the offence 8.
 
-- documented: The 2015 convictions were quashed on appeal in 2018; the High Court allowed the Crown's appeals in 2019, retrials were ordered and the Crown abandoned the case 8910.
+- documented: The 2015 convictions were quashed on appeal in 2018; the High Court allowed the Crown's appeals in 2019, retrials were ordered and the Crown abandoned the case 8 9 10.
 
 - exit: Members are legally free to leave.
 
@@ -1498,7 +1498,7 @@ The history section records the 1979 Nathwani Commission report, which documente
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1564,11 +1564,11 @@ Practical guidance, not legal advice.
 
 - Understand baraat. Expulsion can mean exclusion from the mosque, the community's burial grounds and family events 19; in Maharashtra, a social boycott is itself illegal 3.
 
-- Protect daughters from khatna. It is illegal in the United Kingdom, the United States (federal law re-enacted in 2021) and Australia; specialist helplines exist 7822.
+- Protect daughters from khatna. It is illegal in the United Kingdom, the United States (federal law re-enacted in 2021) and Australia; specialist helplines exist 7 8 22.
 
 - Expect permissions to be withheld. Marriage and burial permissions run through the dai's office 19.
 
-- Find others who have spoken out 2116.
+- Find others who have spoken out 21 16.
 
 Why this matters to you
 

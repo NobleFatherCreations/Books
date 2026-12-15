@@ -5,7 +5,7 @@ chapter: 17
 title: "Apologies Without Repair"
 slug: "apologies-without-repair"
 source_html: "instruments/playbook/site/apologies-without-repair.html"
-word_count: 1086
+word_count: 1092
 key_concepts: ["Safety first","What is Apologies Without Repair?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 11 of 26 on the Dodging blame line.
 
-Code B 11Stage: DiscardStandard tactic T300
+Code B 11 Stage: Discard Standard tactic T300
 
 ## Safety first
 
@@ -152,13 +152,13 @@ Denial disputes what happened, whereas here it is admitted. Minimization makes l
 
 Here the damage may be fully owned and the same thing still happens again.
 
-Non-Apology ApologiesA statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
+Non-Apology Apologies A statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
 ## Where this comes up in the books
 

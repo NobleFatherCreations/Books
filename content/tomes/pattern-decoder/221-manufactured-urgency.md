@@ -5,7 +5,7 @@ chapter: 221
 title: "Manufactured Urgency"
 slug: "manufactured-urgency"
 source_html: "instruments/playbook/site/manufactured-urgency.html"
-word_count: 938
+word_count: 945
 key_concepts: ["What is Manufactured Urgency?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 33 of 53 on the Guilt, pressure and fear line.
 
-Code G 33Stage: HookStandard tactic T032
+Code G 33 Stage: Hook Standard tactic T032
 
 ## What is Manufactured Urgency?
 
@@ -140,12 +140,12 @@ Ultimatums force an either-or with a loss attached. Urgency squeezes the clock a
 
 False Dilemma narrows the options to two, where urgency only shortens the time to weigh whatever there is. Response-Time Policing objects after the fact that you were slow to reply, while this demands the answer before any delay can happen.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-Response-Time PolicingTreating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.
+Response-Time Policing Treating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.
 
-Manufactured ScarcityClaiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
+Manufactured Scarcity Claiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
 
-Social EngineeringGetting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
+Social Engineering Getting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…

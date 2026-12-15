@@ -5,7 +5,7 @@ chapter: 28
 title: "The Lantern Family"
 slug: "the-lantern-family"
 source_html: "library/wook/the-lantern-family.html"
-word_count: 11700
+word_count: 11703
 key_concepts: ["In plain words","The Drop","The Secondary Drop — “The Bus”","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","El (Not Their Real Name)"]
 media_cue: null
 ---
@@ -884,8 +884,8 @@ The napkin is in Cara’s sock. In three months it will be in a Signal thread. C
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

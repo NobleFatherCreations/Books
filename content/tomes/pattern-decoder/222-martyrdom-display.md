@@ -5,7 +5,7 @@ chapter: 222
 title: "Martyrdom Display"
 slug: "martyrdom-display"
 source_html: "instruments/playbook/site/martyrdom-display.html"
-word_count: 1037
+word_count: 1045
 key_concepts: ["What is Martyrdom Display?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Making sacrifices loud so you feel you owe
 
 Station 14 of 53 on the Guilt, pressure and fear line.
 
-Code G 14Stage: HookStandard tactic T049
+Code G 14 Stage: Hook Standard tactic T049
 
 ## What is Martyrdom Display?
 
@@ -142,14 +142,14 @@ Demand for Gratitude asks outright for thanks after help. Martyrdom display usua
 
 Guilt-Tripping blames you for something you did, whereas here the claim is about what the speaker has done for you. The difference is a ledger of the speaker’s effort, kept in view but never itemized as a bill.
 
-Pity PlaysAnswering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
+Pity Plays Answering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
 
-Demand for GratitudeExpecting thanks on demand, in the right words or amount, as the price of help. The generosity ends up with conditions…
+Demand for Gratitude Expecting thanks on demand, in the right words or amount, as the price of help. The generosity ends up with conditions…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Guilt LegacyTreating a family sacrifice or an ancestor’s hardship from before you were born as a debt you repay by doing what is…
+Guilt Legacy Treating a family sacrifice or an ancestor’s hardship from before you were born as a debt you repay by doing what is…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
 
-Competitive VictimhoodMeeting someone’s hurt with a bigger hurt of your own, so the conversation ends up about whose pain is worse.
+Competitive Victimhood Meeting someone’s hurt with a bigger hurt of your own, so the conversation ends up about whose pain is worse.

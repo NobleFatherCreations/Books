@@ -5,7 +5,7 @@ chapter: 5
 title: "Character Assassination"
 slug: "fractal2-entertainment-character-assassination"
 source_html: "library/fractal2/site/fractal2/entertainment/character-assassination.html"
-word_count: 3116
+word_count: 3122
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Smear Campaignsstage 5
+- Smear Campaigns stage 5
 
-- Credibility Theftstage 4
+- Credibility Theft stage 4
 
-- Labeling as Identity Warfarestage 3
+- Labeling as Identity Warfare stage 3
 
-- Reputation Launderingstage 4
+- Reputation Laundering stage 4
 
-- Information CascadesPattern Decoder
+- Information Cascades Pattern Decoder
 
-- Primingstage 4
+- Priming stage 4
 
 Quick read 5 min · full pattern 13 min
 

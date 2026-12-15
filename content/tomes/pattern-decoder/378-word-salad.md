@@ -5,7 +5,7 @@ chapter: 378
 title: "Word Salad"
 slug: "word-salad"
 source_html: "instruments/playbook/site/word-salad.html"
-word_count: 976
+word_count: 983
 key_concepts: ["What is Word Salad?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Long answers that never answer
 
 Station 9 of 46 on the Twisting what is real line.
 
-Code T 09Stage: ConfuseStandard tactic T121
+Code T 09 Stage: Confuse Standard tactic T121
 
 ## What is Word Salad?
 
@@ -142,12 +142,12 @@ Word Salad overloads you with language and gives no answer. Deflection gives a c
 
 Thought-Stopping Clichés use a short phrase to close the topic, while this uses a long one to dissolve it. Gaslighting contradicts what you remember, where word salad leaves you unsure what was said at all.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-Thought-Stopping ClichésStock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
+Thought-Stopping Clichés Stock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Pseudo-LogicDefending a claim by pointing back to the claim itself, so no outside fact is ever allowed to test it.
+Pseudo-Logic Defending a claim by pointing back to the claim itself, so no outside fact is ever allowed to test it.
 
-Pseudo-Profundity / Intellectual IntimidationPseudo-profundity uses grand, technical or abstract language that sounds deep but explains little, so questioning it…
+Pseudo-Profundity / Intellectual Intimidation Pseudo-profundity uses grand, technical or abstract language that sounds deep but explains little, so questioning it…

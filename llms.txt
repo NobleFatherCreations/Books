@@ -5,13 +5,13 @@
 Site: https://noblefathercreations.com
 Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 
-## At Will (48 chapters, 9,539 words)
+## At Will (48 chapters, 9,543 words)
 
 - Live: https://noblefathercreations.com/atwill
 - Text: content/tomes/atwill/
 - Index: content/index/tomes/atwill.json
 
-## The Festie Bible (291 chapters, 194,592 words)
+## The Festie Bible (291 chapters, 195,465 words)
 
 - Live: https://noblefathercreations.com/festival
 - Text: content/tomes/festie-bible/
@@ -308,7 +308,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [When It’s Your Partner, Not Your Kid](https://noblefathercreations.com/festival/home-when-its-your-partner-not-your-kid)
 - [I Think They’re Taking Something](https://noblefathercreations.com/festival/home-i-think-theyre-taking-something)
 
-## The Festie Codex (64 chapters, 335,954 words)
+## The Festie Codex (64 chapters, 336,146 words)
 
 - Live: https://noblefathercreations.com/wook
 - Text: content/tomes/festie-codex/
@@ -378,7 +378,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [The Immune System Infrastructure Checklist](https://noblefathercreations.com/wook/the-immune-system-infrastructure-checklist)
 - [The Closing Argument](https://noblefathercreations.com/wook/the-closing-argument)
 
-## The Fractal (34 chapters, 238,546 words)
+## The Fractal (34 chapters, 238,648 words)
 
 - Live: https://noblefathercreations.com/fractal
 - Text: content/tomes/fractal/
@@ -418,19 +418,19 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [The Frequency](https://noblefathercreations.com/fractal/the-frequency)
 - [The Largest Body](https://noblefathercreations.com/fractal/the-largest-body)
 
-## The Fractal 2 (519 chapters, 598,872 words)
+## The Fractal 2 (519 chapters, 601,161 words)
 
 - Live: not yet registered in sites.json
 - Text: content/tomes/fractal-2/
 - Index: content/index/tomes/fractal-2.json
 
-## The Fractal: Entertainment & Music Industry (174 chapters, 495,155 words)
+## The Fractal: Entertainment & Music Industry (174 chapters, 495,993 words)
 
 - Live: not yet registered in sites.json
 - Text: content/tomes/fractal-entertainment/
 - Index: content/index/tomes/fractal-entertainment.json
 
-## The Fracture (13 chapters, 88,774 words)
+## The Fracture (13 chapters, 88,813 words)
 
 - Live: https://noblefathercreations.com/fracture
 - Text: content/tomes/fracture/
@@ -455,19 +455,19 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - Text: content/tomes/longafter/
 - Index: content/index/tomes/longafter.json
 
-## The Loop (48 chapters, 28,042 words)
+## The Loop (48 chapters, 28,056 words)
 
 - Live: https://noblefathercreations.com/loop
 - Text: content/tomes/loop/
 - Index: content/index/tomes/loop.json
 
-## The Pattern Decoder (379 chapters, 410,773 words)
+## The Pattern Decoder (379 chapters, 415,585 words)
 
 - Live: https://noblefathercreations.com/playbook
 - Text: content/tomes/pattern-decoder/
 - Index: content/index/tomes/pattern-decoder.json
 
-## Playground Protectors (35 chapters, 57,353 words)
+## Playground Protectors (35 chapters, 57,674 words)
 
 - Live: https://noblefathercreations.com/children
 - Text: content/tomes/playground-protectors/
@@ -514,7 +514,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - Text: content/tomes/repair/
 - Index: content/index/tomes/repair.json
 
-## The Sacred Divide (35 chapters, 616,113 words)
+## The Sacred Divide (35 chapters, 620,897 words)
 
 - Live: https://noblefathercreations.com/faith
 - Text: content/tomes/sacred-divide/
@@ -555,7 +555,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [Unification Church / Family Federation](https://noblefathercreations.com/faith/unification-church)
 - [Zoroastrianism](https://noblefathercreations.com/faith/zoroastrianism)
 
-## The Weighing (39 chapters, 21,541 words)
+## The Weighing (39 chapters, 21,549 words)
 
 - Live: https://noblefathercreations.com/scale
 - Text: content/tomes/scale/
@@ -573,7 +573,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - Text: content/tomes/slowtake/
 - Index: content/index/tomes/slowtake.json
 
-## The Sovereign Divine Feminine (46 chapters, 57,721 words)
+## The Sovereign Divine Feminine (46 chapters, 57,859 words)
 
 - Live: https://noblefathercreations.com/feminine
 - Text: content/tomes/sovereign-divine-feminine/

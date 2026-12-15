@@ -5,7 +5,7 @@ chapter: 363
 title: "Uncorrected Record"
 slug: "uncorrected-record"
 source_html: "instruments/playbook/site/uncorrected-record.html"
-word_count: 1113
+word_count: 1118
 key_concepts: ["Safety first","What is Uncorrected Record?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 23 of 25 on the Online and technology line.
 
-Code O 23Stage: DiscardStandard tactic T317
+Code O 23 Stage: Discard Standard tactic T317
 
 ## Safety first
 
@@ -146,8 +146,8 @@ Record Erasure removes evidence of what happened, while Uncorrected Record keeps
 
 Ordinary corrections that are made in the same place and with similar reach are not this tactic, even if fewer people notice them.
 
-Manufactured ClosureThe matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
+Manufactured Closure The matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
 
-Record ErasureRecords, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
+Record Erasure Records, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
 
-SwattingA false emergency report brings an armed or emergency response to someone’s home or school, using the authorities as a…
+Swatting A false emergency report brings an armed or emergency response to someone’s home or school, using the authorities as a…

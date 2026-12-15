@@ -5,7 +5,7 @@ chapter: 8
 title: "The Payoff: What They Take / What It Costs You"
 slug: "the-payoff"
 source_html: "library/feminine/the-payoff.html"
-word_count: 860
+word_count: 863
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","O — Orient — Return to facts & pattern","V — Validate — Your feelings are data","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -262,8 +262,8 @@ Make sure it includes you.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

@@ -5,7 +5,7 @@ chapter: 2
 title: "The 30-Minute Rescue"
 slug: "the-30-minute-rescue"
 source_html: "library/feminine/the-30-minute-rescue.html"
-word_count: 619
+word_count: 622
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -232,8 +232,8 @@ Name: 5 things you see
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

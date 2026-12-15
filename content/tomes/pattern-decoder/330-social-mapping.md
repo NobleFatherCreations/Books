@@ -5,7 +5,7 @@ chapter: 330
 title: "Social Mapping"
 slug: "social-mapping"
 source_html: "instruments/playbook/site/social-mapping.html"
-word_count: 1217
+word_count: 1227
 key_concepts: ["Safety first","What is Social Mapping?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 11 of 22 on the Turning people against you line.
 
-Code P 11Stage: IsolateStandard tactic T202
+Code P 11 Stage: Isolate Standard tactic T202
 
 ## Safety first
 
@@ -146,18 +146,18 @@ Smear Campaigns spread damaging stories to many people at once, whereas Social M
 
 Silent Coalitions, Ostracism, Plausible Deniability and Ambiguity as Weapon / Strategic Ambiguity describe the group’s later behavior or the cover used. Social Mapping is the reading of the circle and the person-by-person plan.
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-OstracismA person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
+Ostracism A person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
 
-Plausible DeniabilitySomeone acts in ways that can always be explained as concern, policy or accident, so no single incident can be called…
+Plausible Deniability Someone acts in ways that can always be explained as concern, policy or accident, so no single incident can be called…
 
-Silent CoalitionsA group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
+Silent Coalitions A group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…

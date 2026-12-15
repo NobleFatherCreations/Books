@@ -5,7 +5,7 @@ chapter: 475
 title: "The Perfectionism Trap"
 slug: "fractal2-entertainment-the-perfectionism-trap"
 source_html: "library/fractal2/site/fractal2/entertainment/the-perfectionism-trap.html"
-word_count: 3227
+word_count: 3234
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Impossible Standardsstage 3
+- Impossible Standards stage 3
 
-- Conditional Worthstage 3
+- Conditional Worth stage 3
 
-- Comparative Devaluationstage 3
+- Comparative Devaluation stage 3
 
-- Moving Goalpostsstage 3
+- Moving Goalposts stage 3
 
-- Shame Cyclingstage 3
+- Shame Cycling stage 3
 
-- Internalized CriticPattern Decoder
+- Internalized Critic Pattern Decoder
 
-- Performance AddictionPattern Decoder
+- Performance Addiction Pattern Decoder
 
 Quick read 5 min · full pattern 13 min
 

@@ -5,7 +5,7 @@ chapter: 98
 title: "Emotion Control"
 slug: "emotion-control"
 source_html: "instruments/playbook/site/emotion-control.html"
-word_count: 1178
+word_count: 1190
 key_concepts: ["What is Emotion Control?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 12 of 50 on the Control over your life line.
 
-Code C 12Pattern
+Code C 12 Pattern
 
 ## What is Emotion Control?
 
@@ -34,15 +34,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Emotion Control is an umbrella name for several tactics. It is made of these tactics:
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Fear InstallationCreating persistent dread through unpredictable consequences.
+Fear Installation Creating persistent dread through unpredictable consequences.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Toxic Positivity / Weaponized OptimismToxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…
+Toxic Positivity / Weaponized Optimism Toxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
 ## Signs it might be this
 
@@ -154,14 +154,14 @@ A sigh or a stare may be one way it gets enforced. Ritualized Exhaustion drains 
 
 Emotion control leaves your energy alone and works on what you show.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Toxic Positivity / Weaponized OptimismToxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…
+Toxic Positivity / Weaponized Optimism Toxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
 
-Negative Reinforcement TrapsA cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
+Negative Reinforcement Traps A cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…

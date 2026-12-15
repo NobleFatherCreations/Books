@@ -5,7 +5,7 @@ chapter: 72
 title: "Cyber Manipulation Operations (CMOs)"
 slug: "cyber-manipulation-operations-cmos"
 source_html: "instruments/playbook/site/cyber-manipulation-operations-cmos.html"
-word_count: 893
+word_count: 899
 key_concepts: ["What is Cyber Manipulation Operations (CMOs)?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Secretly changing data people rely on
 
 Station 16 of 25 on the Groups, cults and propaganda line.
 
-Code M 16Stage: ConfuseStandard tactic T166
+Code M 16 Stage: Confuse Standard tactic T166
 
 ## What is Cyber Manipulation Operations (CMOs)?
 
@@ -140,10 +140,10 @@ Strategic Leaking releases real information at a chosen moment. This pattern alt
 
 PSYOP Message Framing shapes how a message is received. This pattern corrupts the record that decisions depend on.
 
-Strategic Deception (Denial & Deception / D&D)Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…
+Strategic Deception (Denial & Deception / D&D) Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…
 
-Strategic LeakingReleasing sensitive information through channels that look unauthorized, so a planned disclosure looks like a secret…
+Strategic Leaking Releasing sensitive information through channels that look unauthorized, so a planned disclosure looks like a secret…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Context PoisoningPlanting misleading or tampered material in shared information sources, or in AI training data, so that later readers…
+Context Poisoning Planting misleading or tampered material in shared information sources, or in AI training data, so that later readers…

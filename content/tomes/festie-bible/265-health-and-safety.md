@@ -5,7 +5,7 @@ chapter: 265
 title: "S.A.F.E.: Health & Safety Edition"
 slug: "health-and-safety"
 source_html: "library/festival/health-and-safety.html"
-word_count: 549
+word_count: 552
 key_concepts: ["The S.A.F.E. check","How the guide is built","Sentences to carry","The 18 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -98,8 +98,8 @@ The guide for looking out for yourself and everybody around you all weekend.
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

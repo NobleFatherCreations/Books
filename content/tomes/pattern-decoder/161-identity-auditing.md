@@ -5,7 +5,7 @@ chapter: 161
 title: "Identity Auditing"
 slug: "identity-auditing"
 source_html: "instruments/playbook/site/identity-auditing.html"
-word_count: 1177
+word_count: 1187
 key_concepts: ["Safety first","What is Identity Auditing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 17 of 31 on the Love that hooks you line.
 
-Code L 17Stage: IdealizeStandard tactic T022
+Code L 17 Stage: Idealize Standard tactic T022
 
 ## Safety first
 
@@ -152,18 +152,18 @@ Hyde splits public and private faces, and Credential-Costuming borrows authority
 
 Identity Auditing is the gathering and targeting that comes first.
 
-Credential-CostumingWearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
+Credential-Costuming Wearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
 
-Emotional FloodingPouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
+Emotional Flooding Pouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-Loan-Sharking GiftsGiving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
+Loan-Sharking Gifts Giving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
 
-Performative Public Affection / Dr. Jekyll and Mr. HydeShowing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
+Performative Public Affection / Dr. Jekyll and Mr. Hyde Showing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
 
-Premature Trust ExtractionPressuring the target to share before earning the right to hold it.
+Premature Trust Extraction Pressuring the target to share before earning the right to hold it.
 
-Vulnerability WeaponizationUsing shared fears or wounds as leverage.
+Vulnerability Weaponization Using shared fears or wounds as leverage.
 
-Weaponized Generosity in PublicGrand gestures witnessed by others to build reputation and create invisible obligation.
+Weaponized Generosity in Public Grand gestures witnessed by others to build reputation and create invisible obligation.

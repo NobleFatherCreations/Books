@@ -5,7 +5,7 @@ chapter: 279
 title: "“Polite Hostile” Environments"
 slug: "polite-hostile-environments"
 source_html: "instruments/playbook/site/polite-hostile-environments.html"
-word_count: 1007
+word_count: 1015
 key_concepts: ["What is “Polite Hostile” Environments?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 25 of 61 on the Work, school and systems line.
 
-Code S 25Stage: IsolateStandard tactic T196
+Code S 25 Stage: Isolate Standard tactic T196
 
 ## What is “Polite Hostile” Environments?
 
@@ -132,14 +132,14 @@ Concern Trolling is personal and aimed at one person’s choices. A polite hosti
 
 Forced Teaming demands loyalty to a ‘we’ by name, while here the loyalty is unspoken and enforced through omission. Triangulation uses specific third parties as ammunition, but this pattern needs no individual messenger at all.
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Silence as PolicyBuilding a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
+Silence as Policy Building a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
 
-Silent CoalitionsA group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
+Silent Coalitions A group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
 
-MobbingA group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.
+Mobbing A group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.

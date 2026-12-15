@@ -5,7 +5,7 @@ chapter: 306
 title: "Response-Time Policing"
 slug: "response-time-policing"
 source_html: "instruments/playbook/site/response-time-policing.html"
-word_count: 1014
+word_count: 1021
 key_concepts: ["What is Response-Time Policing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 40 of 50 on the Control over your life line.
 
-Code C 40Stage: ControlStandard tactic T225
+Code C 40 Stage: Control Standard tactic T225
 
 ## What is Response-Time Policing?
 
@@ -142,15 +142,15 @@ An ultimatum names a loss if you fail to comply, but here the penalty is usually
 
 The identifying feature is the clock running on your reply.
 
-InterrogationDemanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
+Interrogation Demanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Omnipresence / Demonstrating OmnipotenceShowing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
+Omnipresence / Demonstrating Omnipotence Showing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
 ## Where this comes up in the books
 

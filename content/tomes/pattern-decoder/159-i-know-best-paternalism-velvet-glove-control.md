@@ -5,7 +5,7 @@ chapter: 159
 title: "“I Know Best” Paternalism / Velvet Glove Control"
 slug: "i-know-best-paternalism-velvet-glove-control"
 source_html: "instruments/playbook/site/i-know-best-paternalism-velvet-glove-control.html"
-word_count: 980
+word_count: 987
 key_concepts: ["What is “I Know Best” Paternalism / Velvet Glove Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 17 of 50 on the Control over your life line.
 
-Code C 17Stage: ControlStandard tactic T262
+Code C 17 Stage: Control Standard tactic T262
 
 ## What is “I Know Best” Paternalism / Velvet Glove Control?
 
@@ -140,12 +140,12 @@ Behavior Control gives orders with no pretense of care, such as ‘you’re not 
 
 Infantilization assumes you cannot do ordinary adult tasks; paternalism accepts you can, and overrides one choice. Punishment of Boundaries is the cold shoulder or penalty that follows your no, which may come after either.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-Punishment of BoundariesWhen someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
+Punishment of Boundaries When someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Information ControlNarrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
+Information Control Narrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…

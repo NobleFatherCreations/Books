@@ -5,7 +5,7 @@ chapter: 484
 title: "The Public Breaking"
 slug: "fractal2-entertainment-the-public-breaking"
 source_html: "library/fractal2/site/fractal2/entertainment/the-public-breaking.html"
-word_count: 2876
+word_count: 2881
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Social Warfare · 5 tactics
 
 in the music and entertainment industry
 
-- Humiliation Ritualsstage 7
+- Humiliation Rituals stage 7
 
-- Overcorrection Demandsstage 6
+- Overcorrection Demands stage 6
 
-- Public Exposurestage 7
+- Public Exposure stage 7
 
-- Group Consolidation / Chilling EffectPattern Decoder
+- Group Consolidation / Chilling Effect Pattern Decoder
 
-- Silence InstallationPattern Decoder
+- Silence Installation Pattern Decoder
 
 Quick read 5 min · full pattern 12 min
 

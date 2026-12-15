@@ -5,7 +5,7 @@ chapter: 127
 title: "Flying Monkeys / Proxy Recruitment"
 slug: "flying-monkeys-proxy-recruitment"
 source_html: "instruments/playbook/site/flying-monkeys-proxy-recruitment.html"
-word_count: 1264
+word_count: 1272
 key_concepts: ["Safety first","What is Flying Monkeys / Proxy Recruitment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ People sent to pressure you for someone else
 
 Station 2 of 22 on the Turning people against you line.
 
-Code P 02Stage: IsolateStandard tactic T189
+Code P 02 Stage: Isolate Standard tactic T189
 
 ## Safety first
 
@@ -152,17 +152,17 @@ Concern Trolling wraps a control directive in worry, whether or not anyone else 
 
 Flying monkeys is the one defined by someone else standing in for the original person.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Divide and ConquerDistance or distrust is created between people who might otherwise support one another, so they do not compare notes…
+Divide and Conquer Distance or distrust is created between people who might otherwise support one another, so they do not compare notes…
 
 ## Where this comes up in the books
 

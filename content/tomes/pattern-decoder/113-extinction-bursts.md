@@ -5,7 +5,7 @@ chapter: 113
 title: "Extinction Bursts"
 slug: "extinction-bursts"
 source_html: "instruments/playbook/site/extinction-bursts.html"
-word_count: 1030
+word_count: 1037
 key_concepts: ["What is Extinction Bursts?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Things get worse right after you set limits
 
 Station 35 of 53 on the Guilt, pressure and fear line.
 
-Code G 35Stage: ControlStandard tactic T231
+Code G 35 Stage: Control Standard tactic T231
 
 ## What is Extinction Bursts?
 
@@ -138,12 +138,12 @@ An Ultimatum sets a fixed deadline with a stated cost; a burst has no new demand
 
 False Dilemma narrows your choices to two; a burst may offer no choices at all, just rising volume until you give way.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-Punishment of BoundariesWhen someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
+Punishment of Boundaries When someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
 
-Boundary TestingSomeone crosses a stated or implied limit in small steps, and each step that goes unchallenged is followed by a…
+Boundary Testing Someone crosses a stated or implied limit in small steps, and each step that goes unchallenged is followed by a…

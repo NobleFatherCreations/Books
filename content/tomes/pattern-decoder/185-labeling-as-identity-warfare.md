@@ -5,7 +5,7 @@ chapter: 185
 title: "Labeling as Identity Warfare"
 slug: "labeling-as-identity-warfare"
 source_html: "instruments/playbook/site/labeling-as-identity-warfare.html"
-word_count: 1034
+word_count: 1042
 key_concepts: ["What is Labeling as Identity Warfare?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 16 of 22 on the Turning people against you line.
 
-Code P 16Stage: DevalueStandard tactic T080
+Code P 16 Stage: Devalue Standard tactic T080
 
 ## What is Labeling as Identity Warfare?
 
@@ -142,14 +142,14 @@ Name-Calling Disguised as Humor needs a joke and a laugh, while a label is often
 
 Labeling works outward, on how other people see and treat you.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Name-Calling Disguised as HumorPutting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
+Name-Calling Disguised as Humor Putting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-ScapegoatingBlame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
+Scapegoating Blame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
 
-Golden Child ElevationOne family member is held up as the model of excellence, and that standard is used to measure everyone else and find…
+Golden Child Elevation One family member is held up as the model of excellence, and that standard is used to measure everyone else and find…
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.

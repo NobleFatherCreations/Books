@@ -5,7 +5,7 @@ chapter: 283
 title: "Preemptive Accusation / Complaint Weaponization"
 slug: "preemptive-accusation-complaint-weaponization"
 source_html: "instruments/playbook/site/preemptive-accusation-complaint-weaponization.html"
-word_count: 1038
+word_count: 1044
 key_concepts: ["What is Preemptive Accusation / Complaint Weaponization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 5 of 26 on the Dodging blame line.
 
-Code B 05Stage: ConfuseStandard tactic T119
+Code B 05 Stage: Confuse Standard tactic T119
 
 ## What is Preemptive Accusation / Complaint Weaponization?
 
@@ -140,13 +140,13 @@ DARVO needs you to have accused them first, so that they can deny and reverse it
 
 This one is defined by its timing: the charge is placed ahead of the account it is meant to cover.
 
-WhataboutismThe reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
+Whataboutism The reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
 ## Where this comes up in the books
 

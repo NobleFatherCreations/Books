@@ -5,7 +5,7 @@ chapter: 32
 title: "Digital Smear Campaigns"
 slug: "digital-smear-campaigns"
 source_html: "library/feminine/digital-smear-campaigns.html"
-word_count: 1375
+word_count: 1378
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","V — Validate — Your feelings are data"]
 media_cue: null
 ---
@@ -416,8 +416,8 @@ You owe yourself protection.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

@@ -5,7 +5,7 @@ chapter: 145
 title: "Golden Child Elevation"
 slug: "golden-child-elevation"
 source_html: "instruments/playbook/site/golden-child-elevation.html"
-word_count: 1007
+word_count: 1015
 key_concepts: ["What is Golden Child Elevation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ One favorite everyone else is measured against
 
 Station 17 of 22 on the Turning people against you line.
 
-Code P 17Stage: IdealizeStandard tactic T018
+Code P 17 Stage: Idealize Standard tactic T018
 
 ## What is Golden Child Elevation?
 
@@ -140,14 +140,14 @@ Triangulation sets two people against each other through a third, such as repeat
 
 Here the point is a difference in standing.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-“We’re Family” ErasureUsing family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
+“We’re Family” Erasure Using family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-Comparative DevaluationHolding a person up against someone else, again and again, in a way that always leaves them coming up short.
+Comparative Devaluation Holding a person up against someone else, again and again, in a way that always leaves them coming up short.
 
-ScapegoatingBlame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
+Scapegoating Blame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
 
-Labeling as Identity WarfareOthers pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
+Labeling as Identity Warfare Others pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…

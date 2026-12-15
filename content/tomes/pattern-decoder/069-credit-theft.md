@@ -5,7 +5,7 @@ chapter: 69
 title: "Credit Theft"
 slug: "credit-theft"
 source_html: "instruments/playbook/site/credit-theft.html"
-word_count: 1038
+word_count: 1044
 key_concepts: ["What is Credit Theft?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 11 of 61 on the Work, school and systems line.
 
-Code S 11Stage: DevalueStandard tactic T095
+Code S 11 Stage: Devalue Standard tactic T095
 
 ## What is Credit Theft?
 
@@ -142,13 +142,13 @@ Emotional Invalidation is what you may hear when you raise it (‘you’re being
 
 Credit theft leaves your adequacy alone and takes the evidence of it.
 
-Comparative DevaluationHolding a person up against someone else, again and again, in a way that always leaves them coming up short.
+Comparative Devaluation Holding a person up against someone else, again and again, in a way that always leaves them coming up short.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Credit LaunderingPassing someone’s idea or work along through several people, each rewording it a little, until no one can trace it…
+Credit Laundering Passing someone’s idea or work along through several people, each rewording it a little, until no one can trace it…
 
 ## Where this comes up in the books
 

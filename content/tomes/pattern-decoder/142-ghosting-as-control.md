@@ -5,7 +5,7 @@ chapter: 142
 title: "Ghosting as Control"
 slug: "ghosting-as-control"
 source_html: "instruments/playbook/site/ghosting-as-control.html"
-word_count: 1111
+word_count: 1118
 key_concepts: ["What is Ghosting as Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 14 of 31 on the Love that hooks you line.
 
-Code L 14Stage: DiscardStandard tactic T308
+Code L 14 Stage: Discard Standard tactic T308
 
 ## What is Ghosting as Control?
 
@@ -140,12 +140,12 @@ Ghosting as Control is absence, while Stalking & Surveillance (Post-Separation) 
 
 A Smear Campaign talks about you to other people; ghosting leaves the reason unspoken to everyone. What sets this one apart is silence that lifts when you begin to move on.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Overcorrection DemandsOvercorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
+Overcorrection Demands Overcorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Withholding / Silent TreatmentWithholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…
+Withholding / Silent Treatment Withholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…

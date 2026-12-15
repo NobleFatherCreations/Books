@@ -5,7 +5,7 @@ chapter: 155
 title: "H.E.A.L.: Healers & Practitioners Edition"
 slug: "healers-and-practitioners"
 source_html: "library/festival/healers-and-practitioners.html"
-word_count: 524
+word_count: 527
 key_concepts: ["The H.E.A.L. check","How the guide is built","Sentences to carry","The 9 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -82,8 +82,8 @@ You work on people at their most open. This guide is about protecting them, and 
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

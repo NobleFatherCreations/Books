@@ -5,7 +5,7 @@ chapter: 375
 title: "Whataboutism"
 slug: "whataboutism"
 source_html: "instruments/playbook/site/whataboutism.html"
-word_count: 1026
+word_count: 1034
 key_concepts: ["What is Whataboutism?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 16 of 26 on the Dodging blame line.
 
-Code B 16Stage: ConfuseStandard tactic T122
+Code B 16 Stage: Confuse Standard tactic T122
 
 ## What is Whataboutism?
 
@@ -136,17 +136,17 @@ DARVO denies the act, attacks you and casts the speaker as the victim. Whatabout
 
 Blame-Shifting says your behavior caused the act at issue, while whataboutism leaves that act alone and talks about another. Denial claims nothing happened, which whataboutism does not.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-False EquivalencePresenting very uneven harm as equally shared fault, so that no one is left holding the larger share.
+False Equivalence Presenting very uneven harm as equally shared fault, so that no one is left holding the larger share.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-Competitive VictimhoodMeeting someone’s hurt with a bigger hurt of your own, so the conversation ends up about whose pain is worse.
+Competitive Victimhood Meeting someone’s hurt with a bigger hurt of your own, so the conversation ends up about whose pain is worse.
 
 ## Where this comes up in the books
 

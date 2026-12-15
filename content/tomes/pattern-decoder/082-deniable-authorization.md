@@ -5,7 +5,7 @@ chapter: 82
 title: "Deniable Authorization"
 slug: "deniable-authorization"
 source_html: "instruments/playbook/site/deniable-authorization.html"
-word_count: 1066
+word_count: 1071
 key_concepts: ["Safety first","What is Deniable Authorization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 61 of 61 on the Work, school and systems line.
 
-Code S 61Stage: HookStandard tactic T069
+Code S 61 Stage: Hook Standard tactic T069
 
 ## Safety first
 
@@ -148,8 +148,8 @@ Buried Consent hides what you agreed to in long writing; this pattern avoids wri
 
 The marker is a permission that only ever existed in conversation.
 
-Buried ConsentAgreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
+Buried Consent Agreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-ScapegoatingBlame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
+Scapegoating Blame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.

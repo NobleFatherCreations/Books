@@ -5,7 +5,7 @@ chapter: 13
 title: "Indigenous / Folk / Ancestral Religions"
 slug: "indigenous"
 source_html: "library/faith/indigenous.html"
-word_count: 19380
+word_count: 19519
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,17 +66,17 @@ The whole page on one screen: how big Indigenous / Folk / Ancestral Religions is
 
 ### Disclosure scorecard
 
-- Accounts publishedNot assessable
+- Accounts published Not assessable
 
-- Leaders' payNot assessable
+- Leaders' pay Not assessable
 
-- Safeguarding policyNot assessable
+- Safeguarding policy Not assessable
 
-- Police firstNot assessable
+- Police first Not assessable
 
-- Removal procedureNot assessable
+- Removal procedure Not assessable
 
-- Replies on recordNot assessable
+- Replies on record Not assessable
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
@@ -108,7 +108,7 @@ At night she sits on the step. She thinks: everything that nearly destroyed us c
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. Sovereignty includes the authority to hold your own accountable. Pro
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Protection from outsiders is owed and overdue. Who protects the insider from the elder? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Protection from outsiders is owed and overdue. Who protects the insider from the elder? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -164,7 +164,7 @@ Indigenous, folk, and ancestral traditions are practiced worldwide (this page ci
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -182,31 +182,31 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- Deep time–presentContinuous land-based traditions predating all other entries in this codexThere is no founding date; the relevant history is what was done to these traditions.
+- Deep time–present Continuous land-based traditions predating all other entries in this codex There is no founding date; the relevant history is what was done to these traditions.
 
-- 1400s–1800sColonial conquest and missionary activityThe cases of religious suppression as state policy that this page sources are in Canada, the United States and Australia (below); it cites no source for other regions. PATTERN OBSERVED
+- 1400s–1800s Colonial conquest and missionary activity The cases of religious suppression as state policy that this page sources are in Canada, the United States and Australia (below); it cites no source for other regions. PATTERN OBSERVED
 
-- 1830s–1996Residential schools in Canada (from the 1830s; the last closed in 1996), federal boarding schools in the US (the Interior Department report covers 1819–1969), and missions and children's homes in AustraliaChildren removed from families to destroy language and ceremony. Canada's TRC (2015) documented the Canadian system; potential unmarked graves have been identified since 2021, most not yet excavated. GOVERNMENT REPORT · Canada's TRC 2015
+- 1830s–1996 Residential schools in Canada (from the 1830s; the last closed in 1996), federal boarding schools in the US (the Interior Department report covers 1819–1969), and missions and children's homes in Australia Children removed from families to destroy language and ceremony. Canada's TRC (2015) documented the Canadian system; potential unmarked graves have been identified since 2021, most not yet excavated. GOVERNMENT REPORT · Canada's TRC 2015
 
-- 1883–1978In Canada, the Potlatch (a ceremonial gift-giving feast of Pacific Northwest Coast nations) was banned by the Indian Act from 1885 to 1951 18, and the Sun Dance (a ceremony of several Plains nations) from 1895 19. In the US, the Interior Department's 1883 Code of Indian Offenses (the 'Religious Crimes Code'), which Congress never passed into law, banned ceremonies; NARF dates the ban to 1978, when the American Indian Religious Freedom Act passed 5Ceremony was illegal within living memory: by statute in Canada, by Interior Department rule in the US. OFFICIAL POLICY
+- 1883–1978 In Canada, the Potlatch (a ceremonial gift-giving feast of Pacific Northwest Coast nations) was banned by the Indian Act from 1885 to 1951 18, and the Sun Dance (a ceremony of several Plains nations) from 1895 19. In the US, the Interior Department's 1883 Code of Indian Offenses (the 'Religious Crimes Code'), which Congress never passed into law, banned ceremonies; NARF dates the ban to 1978, when the American Indian Religious Freedom Act passed 5 Ceremony was illegal within living memory: by statute in Canada, by Interior Department rule in the US. OFFICIAL POLICY
 
-- 1910–1970 / 1950s–1980sStolen Generations (Australia: Aboriginal and Torres Strait Islander children removed from their families) and Sixties Scoop (Canada: Indigenous children removed from their families into child welfare and adoption) child removalsFamily destruction as policy in Australia 4; the Sixties Scoop is not separately sourced on this page, and it cites no source for forced sterilization, which is therefore not recorded here. GOVERNMENT REPORT · Bringing Them Home
+- 1910–1970 / 1950s–1980s Stolen Generations (Australia: Aboriginal and Torres Strait Islander children removed from their families) and Sixties Scoop (Canada: Indigenous children removed from their families into child welfare and adoption) child removals Family destruction as policy in Australia 4; the Sixties Scoop is not separately sourced on this page, and it cites no source for forced sterilization, which is therefore not recorded here. GOVERNMENT REPORT · Bringing Them Home
 
-- 1970s–1990sRevival movements; land claims; repatriation laws (the Native American Graves Protection and Repatriation Act, NAGPRA 1990)Legal recognition begins; ancestral remains and objects returned.
+- 1970s–1990s Revival movements; land claims; repatriation laws (the Native American Graves Protection and Repatriation Act, NAGPRA 1990) Legal recognition begins; ancestral remains and objects returned.
 
-- 1990s–2000s'Plastic shaman' (an outsider who sells ceremony while claiming Indigenous authority) commercialization; Lakota declaration of war on exploiters (1993)Indigenous nations formally object to the sale of their ceremonies. OFFICIAL POLICY · Lakota Declaration
+- 1990s–2000s 'Plastic shaman' (an outsider who sells ceremony while claiming Indigenous authority) commercialization; Lakota declaration of war on exploiters (1993) Indigenous nations formally object to the sale of their ceremonies. OFFICIAL POLICY · Lakota Declaration
 
-- 2007UN Declaration on the Rights of Indigenous Peoples adoptedInternational framework for cultural and religious self-determination. OFFICIAL POLICY
+- 2007 UN Declaration on the Rights of Indigenous Peoples adopted International framework for cultural and religious self-determination. OFFICIAL POLICY
 
-- 2009Three deaths at James Arthur Ray's 'sweat lodge' (a heated enclosure used for ceremony) in Sedona; conviction 2011Three participants died at a sweat lodge an outsider ran for paying clients, and he was convicted of negligent homicide; whether it was appropriation is a characterization, not a court ruling. COURT RECORD
+- 2009 Three deaths at James Arthur Ray's 'sweat lodge' (a heated enclosure used for ceremony) in Sedona; conviction 2011 Three participants died at a sweat lodge an outsider ran for paying clients, and he was convicted of negligent homicide; whether it was appropriation is a characterization, not a court ruling. COURT RECORD
 
-- 2015–presentCanada's TRC findings; ayahuasca and psychedelic tourism boom; internal accountability movementsRevival now navigates both external extraction and internal accountability. GOVERNMENT REPORT
+- 2015–present Canada's TRC findings; ayahuasca and psychedelic tourism boom; internal accountability movements Revival now navigates both external extraction and internal accountability. GOVERNMENT REPORT
 
 ### Moments in the room
 
 #### 1883–1978 — Bans on ceremony in Canada and the United States
 
-Canada banned the Potlatch (1885–1951) and the Sun Dance (from 1895) by law 1819; the US Interior Department's 1883 Code of Indian Offenses banned ceremonies without an act of Congress, and NARF dates the ban to 1978 5. People were prosecuted under the Canadian ban and regalia was surrendered or confiscated.
+Canada banned the Potlatch (1885–1951) and the Sun Dance (from 1895) by law 18 19; the US Interior Department's 1883 Code of Indian Offenses banned ceremonies without an act of Congress, and NARF dates the ban to 1978 5. People were prosecuted under the Canadian ban and regalia was surrendered or confiscated.
 
 Why it matters. This page inverts the codex's usual question. The apex here was imposed from outside, by statute in Canada and by administrative rule in the US, and its harms are the documented ones.
 
@@ -240,7 +240,7 @@ These are not branches. They are thousands of distinct nations, languages, and l
 
 Region | Examples | On this page's questions
 
-North America | First Nations, Métis, Inuit; Native American and Alaska Native nations | The page's questions here are residential and boarding schools 113 and the 1883 ban on ceremonies, which the 1978 Religious Freedom Act lifted 5.
+North America | First Nations, Métis, Inuit; Native American and Alaska Native nations | The page's questions here are residential and boarding schools 1 13 and the 1883 ban on ceremonies, which the 1978 Religious Freedom Act lifted 5.
 
 Australia | Aboriginal and Torres Strait Islander peoples | The page's question here is forcible child removals, c. 1910–1970 4.
 
@@ -296,7 +296,7 @@ Entity | Type | Holder | Holds | Why it matters to you | Receipt
 
 Churches that operated residential and mission schools | External institution | The holders are named denominations under government contract. | They hold records and, in documented cases, unmet settlement commitments. | Your family's history is still held by the institution that took it. | GOVERNMENT REPORT · Truth and Reconciliation Commission of Canada
 
-Colonial and successor states | Government | The holders are national governments. | They hold the legacy of bans on ceremony: Canada's statutory bans on the Potlatch (1885–1951) and the Sun Dance (from 1895) 1819, and the US Interior Department's 1883 rules, which NARF dates to 1978 5. | It decided whether your grandparents could pray legally. | OFFICIAL POLICY
+Colonial and successor states | Government | The holders are national governments. | They hold the legacy of bans on ceremony: Canada's statutory bans on the Potlatch (1885–1951) and the Sun Dance (from 1895) 18 19, and the US Interior Department's 1883 rules, which NARF dates to 1978 5. | It decided whether your grandparents could pray legally. | OFFICIAL POLICY
 
 Ayahuasca and retreat operators | Commercial | The holders are private operators, frequently non-Indigenous. | They hold very large revenues at Western price points, with source communities bypassed. | Your ceremony is sold to strangers and nothing returns to you. | INVESTIGATIVE REPORT
 
@@ -324,9 +324,9 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | What happened
 
-Canada | Canada has the Indian Residential Schools Settlement and a Truth and Reconciliation Commission 1. The Indian Act banned the Potlatch (1885–1951) 18 and the Sun Dance (from 1895) 19. | The TRC called the system "cultural genocide" and recorded at least 3,200 deaths (2015) 12; the Pope apologized in 2022 14
+Canada | Canada has the Indian Residential Schools Settlement and a Truth and Reconciliation Commission 1. The Indian Act banned the Potlatch (1885–1951) 18 and the Sun Dance (from 1895) 19. | The TRC called the system "cultural genocide" and recorded at least 3,200 deaths (2015) 1 2; the Pope apologized in 2022 14
 
-United States | The 1883 Code of Indian Offenses, an Interior Department rule that Congress never passed into law, outlawed ceremonies 5; the American Indian Religious Freedom Act (1978) and NAGPRA (1990) reversed course 56 | The Interior Department confirmed at least 973 children died at federal boarding schools; it listed 417 such schools (2024) 13
+United States | The 1883 Code of Indian Offenses, an Interior Department rule that Congress never passed into law, outlawed ceremonies 5; the American Indian Religious Freedom Act (1978) and NAGPRA (1990) reversed course 5 6 | The Interior Department confirmed at least 973 children died at federal boarding schools; it listed 417 such schools (2024) 13
 
 Australia | A national inquiry examined child removals 4. | Bringing Them Home was tabled in 1997 4
 
@@ -502,11 +502,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Cultural 27Contested 3
+Cultural 27 Contested 3
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityContested3Future FakingContested4HooveringContested5DevaluationCultural6GaslightingCultural7Double BindCultural8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Contested 3 Future Faking Contested 4 Hoovering Contested 5 Devaluation Cultural 6 Gaslighting Cultural 7 Double Bind Cultural 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1502,7 +1502,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1514,7 +1514,7 @@ Where the weight lands hardest, and what it compounds with: poverty, childhood, 
 
 ### Where the weight lands
 
-The table below sets out who carries the heaviest weight and what each harm compounds with. Each row draws on material recorded elsewhere on this page 110111213.
+The table below sets out who carries the heaviest weight and what each harm compounds with. Each row draws on material recorded elsewhere on this page 1 10 11 12 13.
 
 Who | How | What it compounds with
 
@@ -1622,7 +1622,7 @@ Sources for this section: 1 2 3
 
 - record: NPR, 25 July 2022 14
 
-- outcome: An apology seven years after the TRC's final report; the church's financial record is set out above 1314. The apology attributes the evil to "so many Christians"; tagging it as Plausible Deniability (30) is this codex's reading, not a finding of any inquiry.
+- outcome: An apology seven years after the TRC's final report; the church's financial record is set out above 1 3 14. The apology attributes the evil to "so many Christians"; tagging it as Plausible Deniability (30) is this codex's reading, not a finding of any inquiry.
 
 - tactics: 30 · Plausible Deniability
 
@@ -1636,7 +1636,7 @@ Sources for this section: 1 2 3
 
 - record: CNN's report of the verdict in State of Arizona v. James Arthur Ray 9; KJZZ 22
 
-- outcome: Convicted of negligent homicide in 2011 922; the court ruled on the deaths, not on appropriation. Lakota leaders had condemned the sale of their ceremonies in 1993 8.
+- outcome: Convicted of negligent homicide in 2011 9 22; the court ruled on the deaths, not on appropriation. Lakota leaders had condemned the sale of their ceremonies in 1993 8.
 
 - tactics: 26 · Financial Control
 
@@ -1688,7 +1688,7 @@ People and bodies from within Indigenous communities whose public statements are
 
 - The Lakota Summit V, whose 1993 declaration condemned outsiders who sell Lakota spirituality 8.
 
-- The survivors who spoke to the TRC, whose testimony made the "cultural genocide" finding 12.
+- The survivors who spoke to the TRC, whose testimony made the "cultural genocide" finding 1 2.
 
 - The survivors heard in the US listening sessions, at 12 locations, quoted in the Interior report 13.
 
@@ -1716,7 +1716,7 @@ The same questions under different governments. What a member can say, leave, ma
 
 - exit: —
 
-- regulator: The regulators are the courts and the federal government 13.
+- regulator: The regulators are the courts and the federal government 1 3.
 
 - tell: The harm was done by church and state together 1.
 
@@ -1724,7 +1724,7 @@ The same questions under different governments. What a member can say, leave, ma
 
 - apex: Authority rests with each tribal nation's own governance.
 
-- law: The law is the 1978 Religious Freedom Act and NAGPRA 56.
+- law: The law is the 1978 Religious Freedom Act and NAGPRA 5 6.
 
 - documented: The documented record is the 2024 boarding-school report 13.
 
@@ -1794,7 +1794,7 @@ A ceremony sold by an outsider either has a community's authorization or it does
 
 #### Example already on this page
 
-The cases section records James Arthur Ray's sweat lodge for paying participants, where three died, and notes that Lakota leaders had condemned the sale of their ceremonies in 1993 89.
+The cases section records James Arthur Ray's sweat lodge for paying participants, where three died, and notes that Lakota leaders had condemned the sale of their ceremonies in 1993 8 9.
 
 Question 4 of 6
 
@@ -1840,7 +1840,7 @@ And still: sovereignty means governing yourselves, which includes the authority 
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1904,11 +1904,11 @@ Practical, non-theological guidance for someone who needs to step back or step a
 
 Practical guidance, not legal advice.
 
-- For survivors of residential and boarding schools and their families, Indigenous crisis lines exist 1516.
+- For survivors of residential and boarding schools and their families, Indigenous crisis lines exist 15 16.
 
 - For outsiders: if a "ceremony" is for sale to anyone who pays, the communities themselves have said it is not theirs to sell 8.
 
-- If a practice harms a child (FGM, witchcraft accusations), child-protection law may apply where you live; local child-protection services or the police are the people to ask 1011.
+- If a practice harms a child (FGM, witchcraft accusations), child-protection law may apply where you live; local child-protection services or the police are the people to ask 10 11.
 
 - Domestic violence support run by and for Native people is available in the US 17.
 

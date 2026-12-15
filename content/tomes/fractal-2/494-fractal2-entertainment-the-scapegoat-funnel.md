@@ -5,7 +5,7 @@ chapter: 494
 title: "The Scapegoat Funnel"
 slug: "fractal2-entertainment-the-scapegoat-funnel"
 source_html: "library/fractal2/site/fractal2/entertainment/the-scapegoat-funnel.html"
-word_count: 2888
+word_count: 2894
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Mission Framingstage 2
+- Mission Framing stage 2
 
-- Verbal Authorizationstage 2
+- Verbal Authorization stage 2
 
-- Visibility Inversionstage 5
+- Visibility Inversion stage 5
 
-- Pressure Accumulationstage 5
+- Pressure Accumulation stage 5
 
-- Narrative Severancestage 5
+- Narrative Severance stage 5
 
-- Sacrificial Repositioningstage 3
+- Sacrificial Repositioning stage 3
 
 Quick read 5 min · full pattern 12 min
 

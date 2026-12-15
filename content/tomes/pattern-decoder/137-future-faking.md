@@ -5,7 +5,7 @@ chapter: 137
 title: "Future Faking"
 slug: "future-faking"
 source_html: "instruments/playbook/site/future-faking.html"
-word_count: 1039
+word_count: 1047
 key_concepts: ["What is Future Faking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 5 of 31 on the Love that hooks you line.
 
-Code L 05Stage: HookStandard tactic T028
+Code L 05 Stage: Hook Standard tactic T028
 
 ## What is Future Faking?
 
@@ -138,17 +138,17 @@ Hoovering pulls you back after you have left, using promises, whereas future fak
 
 Conditional Love ties affection to obedience, and future faking ties your patience to a payoff that never comes.
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Bread-crumbingSending just enough occasional attention to keep someone hopeful and available, while the contact never turns into…
+Bread-crumbing Sending just enough occasional attention to keep someone hopeful and available, while the contact never turns into…
 
-Manufactured DestinyPresenting a relationship as fated or cosmically arranged, so that doubting it, slowing it down or leaving it is…
+Manufactured Destiny Presenting a relationship as fated or cosmically arranged, so that doubting it, slowing it down or leaving it is…
 
-Manufactured IntimacyCreating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
+Manufactured Intimacy Creating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
 
 ## Where this comes up in the books
 

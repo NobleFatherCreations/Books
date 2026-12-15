@@ -5,7 +5,7 @@ chapter: 254
 title: "E.V.E.N.T.: Promoters Accountability Edition"
 slug: "promoters-accountability"
 source_html: "library/festival/promoters-accountability.html"
-word_count: 464
+word_count: 467
 key_concepts: ["The E.V.E.N.T. check","How the guide is built","Sentences to carry","The 10 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -82,8 +82,8 @@ You create the conditions. Everything that happens at your event is shaped by yo
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

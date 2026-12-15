@@ -5,7 +5,7 @@ chapter: 173
 title: "Initiative Churn"
 slug: "initiative-churn"
 source_html: "instruments/playbook/site/initiative-churn.html"
-word_count: 975
+word_count: 985
 key_concepts: ["What is Initiative Churn?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 50 of 61 on the Work, school and systems line.
 
-Code S 50Stage: ControlStandard tactic T285
+Code S 50 Stage: Control Standard tactic T285
 
 ## What is Initiative Churn?
 
@@ -142,18 +142,18 @@ Confidentiality as Weapon and Vague Allegations with High Consequences block def
 
 The mark of Initiative Churn is activity that looks like progress and never stays long enough to be judged.
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
-HR ShieldingA workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
+HR Shielding A workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
 
-Paper-Trail TrapsCreating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
+Paper-Trail Traps Creating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
 
-Strategic Chaos / Crisis ManufacturingConstant emergencies preventing strategic thinking.
+Strategic Chaos / Crisis Manufacturing Constant emergencies preventing strategic thinking.

@@ -5,7 +5,7 @@ chapter: 29
 title: "Learned Silence"
 slug: "fractal2-entertainment-learned-silence"
 source_html: "library/fractal2/site/fractal2/entertainment/learned-silence.html"
-word_count: 2882
+word_count: 2889
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Punishment of Boundariesstage 3
+- Punishment of Boundaries stage 3
 
-- Group ConsolidationPattern Decoder
+- Group Consolidation Pattern Decoder
 
-- Pre-PunishmentPattern Decoder
+- Pre-Punishment Pattern Decoder
 
-- Ambient Abusestage 4
+- Ambient Abuse stage 4
 
-- Baitingstage 3
+- Baiting stage 3
 
-- Tone Policingstage 3
+- Tone Policing stage 3
 
-- Extinction Burstsstage 6
+- Extinction Bursts stage 6
 
 Quick read 5 min · full pattern 12 min
 

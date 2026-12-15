@@ -5,7 +5,7 @@ chapter: 177
 title: "Internalized Conditioning"
 slug: "internalized-conditioning"
 source_html: "instruments/playbook/site/internalized-conditioning.html"
-word_count: 1187
+word_count: 1198
 key_concepts: ["What is Internalized Conditioning?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 17 of 28 on the Put-downs that wear you down line.
 
-Code W 17Pattern
+Code W 17 Pattern
 
 ## What is Internalized Conditioning?
 
@@ -34,15 +34,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Internalized Conditioning is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Pre-PunishmentYou hold yourself back before anyone else can, by not applying, speaking or trying, because past experience taught you…
+Pre-Punishment You hold yourself back before anyone else can, by not applying, speaking or trying, because past experience taught you…
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
 
 ## Signs it might be this
 
@@ -154,15 +154,15 @@ Self-Gaslighting Induction is doubting your memory and perception. Internalized 
 
 Conditional Worth is the outside message that you matter only when useful, and internalized conditioning is that message carried inside. Fawning is appeasing a person who is present, but here the enforcer is missing and the flinch comes anyway.
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Pre-PunishmentYou hold yourself back before anyone else can, by not applying, speaking or trying, because past experience taught you…
+Pre-Punishment You hold yourself back before anyone else can, by not applying, speaking or trying, because past experience taught you…
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
 
 ## Where this comes up in the books
 

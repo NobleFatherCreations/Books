@@ -5,7 +5,7 @@ chapter: 80
 title: "K.I.N.: Family Camping & Parents Edition"
 slug: "family-camping-and-parents"
 source_html: "library/festival/family-camping-and-parents.html"
-word_count: 458
+word_count: 461
 key_concepts: ["The K.I.N. check","How the guide is built","Sentences to carry","The 7 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -72,8 +72,8 @@ You brought your kids to the best place you know. This guide is the boring infra
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

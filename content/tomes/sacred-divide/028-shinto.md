@@ -5,7 +5,7 @@ chapter: 28
 title: "Shinto"
 slug: "shinto"
 source_html: "library/faith/shinto.html"
-word_count: 17611
+word_count: 17748
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Shinto is, who sits at the top, how that p
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstNo
+- Police first No
 
-- Removal procedurePartial
+- Removal procedure Partial
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is that boards within the shrine world choose the president, and to who can remove its holder, that the board can remove the president and the courts have decided the disputes where the board failed. Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, a public safeguarding policy, allegations going to police first or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is that boards within the shrine world choose the president, and to who can remove its holder, that the board can remove the president and the courts have decided the disputes where the board failed. Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, a public safeguarding policy, allegations going to police first or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At night she puts the four thousand yen in the envelope and writes their family 
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. And that is precisely why it is here. A tradition with nothing writt
 
 Why this matters to you
 
-Try answering the unanswered question yourself: If participation is 'just culture' and belief is optional, why does refusal cost belonging? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: If participation is 'just culture' and belief is optional, why does refusal cost belonging? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -162,7 +162,7 @@ Shinto is Japan's indigenous tradition of kami (spirit-deities) veneration, shri
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -180,25 +180,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- Prehistory–6th c. CELocal kami veneration existed, with no name, no canon and no clergy classA landscape of local practice, not an organized religion.
+- Prehistory–6th c. CE Local kami veneration existed, with no name, no canon and no clergy class A landscape of local practice, not an organized religion.
 
-- 6th–8th c.Buddhism arrives, and the Kojiki (712) and Nihon Shoki (720), the earliest written chronicles of Japanese myth and imperial descent, are compiledMyth is written down in service of imperial legitimacy — the first political use of the tradition.
+- 6th–8th c. Buddhism arrives, and the Kojiki (712) and Nihon Shoki (720), the earliest written chronicles of Japanese myth and imperial descent, are compiled Myth is written down in service of imperial legitimacy — the first political use of the tradition.
 
-- 9th–19th c.Shinto and Buddhism are fused for a millennium, a blending known as shinbutsu-shūgōThe tradition's boundaries are historically porous — 'pure Shinto' is a modern invention.
+- 9th–19th c. Shinto and Buddhism are fused for a millennium, a blending known as shinbutsu-shūgō The tradition's boundaries are historically porous — 'pure Shinto' is a modern invention.
 
-- 1868The Meiji Restoration forces the separation of Shinto from Buddhism (shinbutsu bunri)The state reorganizes religion by decree; Buddhist property destroyed.
+- 1868 The Meiji Restoration forces the separation of Shinto from Buddhism (shinbutsu bunri) The state reorganizes religion by decree; Buddhist property destroyed.
 
-- 1871–1945Under State Shinto, shrines are nationalized, emperor worship is compulsory and shrine attendance is mandatedThe clearest case in this codex of a tradition converted wholesale into a state coercion instrument. GOVERNMENT REPORT
+- 1871–1945 Under State Shinto, shrines are nationalized, emperor worship is compulsory and shrine attendance is mandated The clearest case in this codex of a tradition converted wholesale into a state coercion instrument. GOVERNMENT REPORT
 
-- 1930s–1945Shrine rites are integrated into militarism and into colonial assimilation policy in Korea and TaiwanSacred ritual used to enforce imperial identity on subject populations. ACADEMIC SOURCE
+- 1930s–1945 Shrine rites are integrated into militarism and into colonial assimilation policy in Korea and Taiwan Sacred ritual used to enforce imperial identity on subject populations. ACADEMIC SOURCE
 
-- 1945–1946The Occupation's Shinto Directive disestablishes State Shinto, and the emperor renounces divinityReligion is legally separated from the state and shrines become private bodies.
+- 1945–1946 The Occupation's Shinto Directive disestablishes State Shinto, and the emperor renounces divinity Religion is legally separated from the state and shrines become private bodies.
 
-- 1946–presentAssociation of Shinto Shrines (Jinja Honcho) organizes most shrinesA voluntary umbrella body with real political interests.
+- 1946–present Association of Shinto Shrines (Jinja Honcho) organizes most shrines A voluntary umbrella body with real political interests.
 
-- 1969–presentOfficials visit Yasukuni Shrine (Tokyo's shrine to the war dead), and Shinto Seiji Renmei (the Shinto Political League) lobbies for constitutional revisionRe-entanglement of shrine and state, contested in Japanese courts. COURT RECORD
+- 1969–present Officials visit Yasukuni Shrine (Tokyo's shrine to the war dead), and Shinto Seiji Renmei (the Shinto Political League) lobbies for constitutional revision Re-entanglement of shrine and state, contested in Japanese courts. COURT RECORD
 
-- 2000s–presentShrines merge as rural areas depopulate, and ritual tourism growsInstitutional contraction alongside commercial expansion.
+- 2000s–present Shrines merge as rural areas depopulate, and ritual tourism grows Institutional contraction alongside commercial expansion.
 
 ### Moments in the room
 
@@ -324,7 +324,7 @@ Question | What the law says | What happened
 
 Separation of religion and state | Articles 20 and 89 of the Constitution (1947) separate religion and state 6, and the Shinto Directive of 1945 ended State Shinto 5 | The Supreme Court held public offerings to Yasukuni (1997) and free municipal land for a shrine (2010) unconstitutional 4
 
-Religious corporations | Shrines are religious corporations under prefectural or national oversight | Jinja Honcho's disputes ended up in the civil courts 123. Separately, the Unification Church (now the Family Federation) was ordered dissolved as a religious corporation for unlawful solicitation of donations: Tokyo District Court, March 2025; upheld by the Tokyo High Court, 4 March 2026 20; final when the Supreme Court dismissed the special appeal on 22 June 2026 (reported on the 23rd), the first dissolution of a religious corporation confirmed on grounds of civil-law wrongdoing 21. This page records no such order against a Shinto body.
+Religious corporations | Shrines are religious corporations under prefectural or national oversight | Jinja Honcho's disputes ended up in the civil courts 1 2 3. Separately, the Unification Church (now the Family Federation) was ordered dissolved as a religious corporation for unlawful solicitation of donations: Tokyo District Court, March 2025; upheld by the Tokyo High Court, 4 March 2026 20; final when the Supreme Court dismissed the special appeal on 22 June 2026 (reported on the 23rd), the first dissolution of a religious corporation confirmed on grounds of civil-law wrongdoing 21. This page records no such order against a Shinto body.
 
 Employment | Ordinary employment law applies to shrine bodies 1 | Courts voided Jinja Honcho's dismissal of the staff member who questioned a property sale (2021; final 2022) 1
 
@@ -392,7 +392,7 @@ The Jinja Honcho staff dormitory: sale and resales
 
 ¥ million — The final sale came about six months after the second, at more than ¥120 million above the first price; the research chief who questioned the sale was dismissed, and the courts voided the dismissal. 12
 
-- The court's view: The court held the dismissal void 112.
+- The court's view: The court held the dismissal void 1 12.
 
 - Shrine economies: Shrines raise money through amulets, ceremonies and neighbourhood festival levies (see Money above).
 
@@ -410,7 +410,7 @@ Rules with a history. Each card asks the same three questions: what was this rul
 
 #### State Shinto and emperor worship
 
-Origin. It was constructed deliberately from 1868, nationalizing shrines and making imperial reverence compulsory, and the Allied occupation's Shinto Directive of 15 December 1945 ended government sponsorship and support of it 2526. GOVERNMENT REPORT
+Origin. It was constructed deliberately from 1868, nationalizing shrines and making imperial reverence compulsory, and the Allied occupation's Shinto Directive of 15 December 1945 ended government sponsorship and support of it 25 26. GOVERNMENT REPORT
 
 What it was for. A modernizing state needed a unifying loyalty for a population that had lived under regional lords. Local kami practice was reorganized into a national ideology from above.
 
@@ -510,7 +510,7 @@ Cultural 30
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingCultural4HooveringCultural5DevaluationCultural6GaslightingCultural7Double BindCultural8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Cultural 4 Hoovering Cultural 5 Devaluation Cultural 6 Gaslighting Cultural 7 Double Bind Cultural 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1500,7 +1500,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1524,7 +1524,7 @@ Japanese Christians and others who refused | They were imprisoned under State Sh
 
 Colonized Koreans and Taiwanese | They were forced into shrine rites under assimilation policy. | It compounded with language and name erasure.
 
-Families the Yasukuni narrative erases | Their dead are conscripted into a political account. | It compounds for Korean and Taiwanese conscripts enshrined without consulting their families 1718.
+Families the Yasukuni narrative erases | Their dead are conscripted into a political account. | It compounds for Korean and Taiwanese conscripts enshrined without consulting their families 17 18.
 
 Why this matters to you
 
@@ -1568,7 +1568,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - what: Jinja Honcho sold a staff dormitory in Kawasaki for ¥184 million in October 2015; it was resold the next month for ¥212.4 million and six months later for ¥305 million. Takao Ina, a senior official, alleged a breach of trust by the leadership in December 2016; Jinja Honcho dismissed him in August 2017 and demoted a colleague 12.
 
-- record: Tokyo District Court (March 2021), upheld on appeal and final in 2022 11219
+- record: Tokyo District Court (March 2021), upheld on appeal and final in 2022 1 12 19
 
 - outcome: The dismissal was declared void 1.
 
@@ -1584,7 +1584,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - record: Tokyo Shimbun 2; Jinja Honcho notice 3
 
-- outcome: The Supreme Court rejected the rival claim on 2 October 2024 23.
+- outcome: The Supreme Court rejected the rival claim on 2 October 2024 2 3.
 
 - tactics: 30 · Plausible Deniability
 
@@ -1644,7 +1644,7 @@ Before you read
 
 The people this section names: a Jinja Honcho research chief who took a whistleblower case to court, citizens who took public support for shrines to the Supreme Court, and the women excluded from Okinoshima. Each appears in the record because of what they did in court or what was done to them.
 
-- Takao Ina. He was the Jinja Honcho research chief who blew the whistle on the dormitory sale and won in court 112.
+- Takao Ina. He was the Jinja Honcho research chief who blew the whistle on the dormitory sale and won in court 1 12.
 
 - The Ehime and Sorachibuto plaintiffs. They were citizens who took public support for shrines to the Supreme Court and won 4.
 
@@ -1666,13 +1666,13 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: Jinja Honcho's president and board hold the apex 3.
 
-- law: The Constitution and the law on religious corporations govern it 46.
+- law: The Constitution and the law on religious corporations govern it 4 6.
 
-- documented: The record covers the dormitory case 112 and the presidency dispute 23.
+- documented: The record covers the dormitory case 1 12 and the presidency dispute 2 3.
 
 - exit: Shrines can leave the network, and individuals rarely "belong" in the first place.
 
-- regulator: The courts act as regulator 13.
+- regulator: The courts act as regulator 1 3.
 
 - tell: The shrine world's governance disputes were settled by judges.
 
@@ -1712,7 +1712,7 @@ If Shinto were only culture, the constitution would not have needed a clause sep
 
 #### Example already on this page
 
-The law table records Articles 20 and 89 of the 1947 constitution, and that the 1945 Shinto Directive ended State Shinto 56.
+The law table records Articles 20 and 89 of the 1947 constitution, and that the 1945 Shinto Directive ended State Shinto 5 6.
 
 Question 2 of 6
 
@@ -1784,7 +1784,7 @@ Sources for this section: 1 2 6
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1856,7 +1856,7 @@ Practical guidance, not legal advice.
 
 - If you work for a shrine body, employment law protects whistleblowers — the courts voided a dismissal 1.
 
-- Find support through the organizations in section 25 141516.
+- Find support through the organizations in section 25 14 15 16.
 
 Why this matters to you
 

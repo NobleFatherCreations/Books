@@ -5,7 +5,7 @@ chapter: 219
 title: "Manufactured Intimacy"
 slug: "manufactured-intimacy"
 source_html: "instruments/playbook/site/manufactured-intimacy.html"
-word_count: 1270
+word_count: 1278
 key_concepts: ["Safety first","What is Manufactured Intimacy?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 4 of 31 on the Love that hooks you line.
 
-Code L 04Stage: IdealizeStandard tactic T003
+Code L 04 Stage: Idealize Standard tactic T003
 
 ## Safety first
 
@@ -148,17 +148,17 @@ Love Bombing is marked by praise, gifts and affection. This tactic can run on co
 
 Exclusive Meaning asserts that only one person truly understands you, a line that may show up after weeks of closeness. Future Faking borrows from tomorrow with promises, while manufactured intimacy borrows from the present by speeding it up.
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Exclusive MeaningClaiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
+Exclusive Meaning Claiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-Obligation HooksHanding someone a secret, a sacrifice or a rule they never agreed to, then treating their loyalty as a debt they must…
+Obligation Hooks Handing someone a secret, a sacrifice or a rule they never agreed to, then treating their loyalty as a debt they must…
 
-Emotional ParasitismA steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
+Emotional Parasitism A steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
 
-Pedestal Ploy / The Exception ScriptTelling you that you are uniquely different from everyone around you. Keeping that special status then depends on…
+Pedestal Ploy / The Exception Script Telling you that you are uniquely different from everyone around you. Keeping that special status then depends on…
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 5
 title: "The Official Language: What They Say Versus What They Do"
 slug: "the-official-language"
 source_html: "library/fracture/the-official-language.html"
-word_count: 6667
+word_count: 6670
 key_concepts: ["In plain words","Cold Open","Case One — BlackRock and “Long-term Value”","Case Two — ExxonMobil and “We Knew”","Case Three — Purdue Pharma and “Less Than 1%”","Case Four — Meta and “Bringing the World Closer Together”","Case Five — Wells Fargo and “Ethics”","Case Six — Johnson & Johnson and “Family Values”"]
 media_cue: null
 ---
@@ -472,8 +472,8 @@ All 195 sources for the series
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

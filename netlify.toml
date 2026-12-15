@@ -1,0 +1,10 @@
+# Build config for the Codex reading shell (Astro). Nothing here deploys by itself; deploys stay manual and owner-approved.
+[build]
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Heavy video never ships in this payload: it lives on Cloudflare R2 and is addressed through PUBLIC_MEDIA_CDN_URL.
+# `npm run build` runs scripts/check-build.mjs, which fails if any .mp4 reaches dist/.

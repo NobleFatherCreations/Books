@@ -5,7 +5,7 @@ chapter: 482
 title: "The Positivity Muzzle"
 slug: "fractal2-entertainment-the-positivity-muzzle"
 source_html: "library/fractal2/site/fractal2/entertainment/the-positivity-muzzle.html"
-word_count: 2981
+word_count: 2985
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Conditioning & Behavioral Shaping · 4 tactics
 
 in the music and entertainment industry
 
-- Toxic Positivity / Weaponized Optimismstage 4
+- Toxic Positivity / Weaponized Optimism stage 4
 
-- Name-Calling Disguised as Humorstage 3
+- Name-Calling Disguised as Humor stage 3
 
-- Forced Forgiveness / Weaponized Forgivenessstage 7
+- Forced Forgiveness / Weaponized Forgiveness stage 7
 
-- Silence InstallationPattern Decoder
+- Silence Installation Pattern Decoder
 
 Quick read 5 min · full pattern 12 min
 

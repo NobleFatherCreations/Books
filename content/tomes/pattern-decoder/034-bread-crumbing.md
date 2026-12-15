@@ -5,7 +5,7 @@ chapter: 34
 title: "Bread-crumbing"
 slug: "bread-crumbing"
 source_html: "instruments/playbook/site/bread-crumbing.html"
-word_count: 1047
+word_count: 1054
 key_concepts: ["What is Bread-crumbing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Just enough attention to keep you hoping
 
 Station 13 of 31 on the Love that hooks you line.
 
-Code L 13Stage: HookStandard tactic T046
+Code L 13 Stage: Hook Standard tactic T046
 
 ## What is Bread-crumbing?
 
@@ -142,15 +142,15 @@ Hoovering follows a break or an exit and tries to pull you back. Breadcrumbing r
 
 Next to the intensity of Love Bombing, it is the opposite: very thin attention, never a surge of it.
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Ghosting as ControlCutting off all contact with no explanation and then returning later, leaving the other person with questions they…
+Ghosting as Control Cutting off all contact with no explanation and then returning later, leaving the other person with questions they…
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
 ## Where this comes up in the books
 

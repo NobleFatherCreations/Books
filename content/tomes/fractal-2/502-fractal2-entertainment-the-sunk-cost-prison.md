@@ -5,7 +5,7 @@ chapter: 502
 title: "The Sunk Cost Prison"
 slug: "fractal2-entertainment-the-sunk-cost-prison"
 source_html: "library/fractal2/site/fractal2/entertainment/the-sunk-cost-prison.html"
-word_count: 3147
+word_count: 3153
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Sunk Cost Exploitationstage 2
+- Sunk Cost Exploitation stage 2
 
-- Commitment Trapsstage 2
+- Commitment Traps stage 2
 
-- Future Fakingstage 2
+- Future Faking stage 2
 
-- Moving Goalpostsstage 3
+- Moving Goalposts stage 3
 
-- FOGPattern Decoder
+- FOG Pattern Decoder
 
-- Learned HelplessnessPattern Decoder
+- Learned Helplessness Pattern Decoder
 
 Quick read 5 min · full pattern 13 min
 

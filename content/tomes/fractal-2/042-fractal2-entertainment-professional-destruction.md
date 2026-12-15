@@ -5,7 +5,7 @@ chapter: 42
 title: "Professional Destruction"
 slug: "fractal2-entertainment-professional-destruction"
 source_html: "library/fractal2/site/fractal2/entertainment/professional-destruction.html"
-word_count: 3098
+word_count: 3106
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Institutional & Systemic · 8 tactics
 
 in the music and entertainment industry
 
-- Credit Theftstage 3
+- Credit Theft stage 3
 
-- Scapegoatingstage 3
+- Scapegoating stage 3
 
-- Smear Campaignsstage 5
+- Smear Campaigns stage 5
 
-- Managed Out Through Exhaustionstage 6
+- Managed Out Through Exhaustion stage 6
 
-- PIP Weaponizationstage 6
+- PIP Weaponization stage 6
 
-- Reputation Warfarestage 5
+- Reputation Warfare stage 5
 
-- Administrative Escalationstage 6
+- Administrative Escalation stage 6
 
-- Labeling as Identity Warfarestage 3
+- Labeling as Identity Warfare stage 3
 
 Quick read 6 min · full pattern 13 min
 

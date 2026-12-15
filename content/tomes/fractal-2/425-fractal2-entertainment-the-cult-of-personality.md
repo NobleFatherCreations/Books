@@ -5,7 +5,7 @@ chapter: 425
 title: "The Cult of Personality"
 slug: "fractal2-entertainment-the-cult-of-personality"
 source_html: "library/fractal2/site/fractal2/entertainment/the-cult-of-personality.html"
-word_count: 2702
+word_count: 2711
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,23 +16,23 @@ Specialized Exploitation · 9 tactics
 
 in the music and entertainment industry
 
-- Charismatic Authoritystage 2
+- Charismatic Authority stage 2
 
-- Love Bombingstage 1
+- Love Bombing stage 1
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
-- Manufactured Destinystage 1
+- Manufactured Destiny stage 1
 
-- We're Family" Erasurestage 1
+- We're Family" Erasure stage 1
 
-- Thought-Stopping Clichésstage 4
+- Thought-Stopping Clichés stage 4
 
-- Phobia Indoctrinationstage 6
+- Phobia Indoctrination stage 6
 
-- Demonstrating Omnipotencestage 6
+- Demonstrating Omnipotence stage 6
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
 Quick read 5 min · full pattern 11 min
 

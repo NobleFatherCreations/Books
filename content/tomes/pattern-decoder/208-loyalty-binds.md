@@ -5,7 +5,7 @@ chapter: 208
 title: "Loyalty Binds"
 slug: "loyalty-binds"
 source_html: "instruments/playbook/site/loyalty-binds.html"
-word_count: 1059
+word_count: 1067
 key_concepts: ["Safety first","What is Loyalty Binds?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Loyalty means never telling or disagreeing
 
 Station 53 of 53 on the Guilt, pressure and fear line.
 
-Code G 53Stage: ControlStandard tactic T256
+Code G 53 Stage: Control Standard tactic T256
 
 ## Safety first
 
@@ -142,14 +142,14 @@ Conditional Worth ties your value to your usefulness, while Loyalty Binds ties y
 
 Fawning is the appeasing reflex you may carry, and a loyalty bind can be one of the things that sets it off.
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
 
-“We’re Family” ErasureUsing family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
+“We’re Family” Erasure Using family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
 
-ParentificationA child or partner is put in the permanent role of caring for an adult’s feelings, practical needs and crises, at the…
+Parentification A child or partner is put in the permanent role of caring for an adult’s feelings, practical needs and crises, at the…

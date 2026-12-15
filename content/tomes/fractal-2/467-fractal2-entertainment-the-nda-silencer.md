@@ -5,7 +5,7 @@ chapter: 467
 title: "The NDA Silencer"
 slug: "fractal2-entertainment-the-nda-silencer"
 source_html: "library/fractal2/site/fractal2/entertainment/the-nda-silencer.html"
-word_count: 3115
+word_count: 3121
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Systemic Neglect Documentationstage 4
+- Systemic Neglect Documentation stage 4
 
-- Crisis-Triggered Repairstage 6
+- Crisis-Triggered Repair stage 6
 
-- Reputational Threat Conversionstage 4
+- Reputational Threat Conversion stage 4
 
-- Economic Coercionstage 6
+- Economic Coercion stage 6
 
-- Consent Fabricationstage 6
+- Consent Fabrication stage 6
 
-- Institutional Memory Erasurestage 7
+- Institutional Memory Erasure stage 7
 
 Quick read 6 min · full pattern 13 min
 

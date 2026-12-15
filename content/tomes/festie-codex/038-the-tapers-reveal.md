@@ -5,7 +5,7 @@ chapter: 38
 title: "The Taper’s Reveal"
 slug: "the-tapers-reveal"
 source_html: "library/wook/the-tapers-reveal.html"
-word_count: 6837
+word_count: 6840
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Confessions","The Taper","Have You Been the Wook?","The Wook Discog"]
 media_cue: null
 ---
@@ -596,8 +596,8 @@ The flashlight is in your hand. Chapter 33 is six months later, different city, 
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

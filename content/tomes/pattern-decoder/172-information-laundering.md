@@ -5,7 +5,7 @@ chapter: 172
 title: "Information Laundering"
 slug: "information-laundering"
 source_html: "instruments/playbook/site/information-laundering.html"
-word_count: 980
+word_count: 987
 key_concepts: ["What is Information Laundering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A weak claim dressed up as well-sourced
 
 Station 22 of 25 on the Groups, cults and propaganda line.
 
-Code M 22Stage: ConfuseStandard tactic T162
+Code M 22 Stage: Confuse Standard tactic T162
 
 ## What is Information Laundering?
 
@@ -138,12 +138,12 @@ Information cascades spread a claim because agreeing is safer, and nobody needs 
 
 Strategic ambiguity keeps meaning vague to avoid being pinned down, while here the claim is specific but its origin is hidden. Reputation laundering does the same to a person’s image.
 
-Information CascadesA belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
+Information Cascades A belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
 
-Context PoisoningPlanting misleading or tampered material in shared information sources, or in AI training data, so that later readers…
+Context Poisoning Planting misleading or tampered material in shared information sources, or in AI training data, so that later readers…
 
-Gish Gallop / Firehose of FalsehoodOverwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
+Gish Gallop / Firehose of Falsehood Overwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.

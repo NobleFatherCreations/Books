@@ -5,7 +5,7 @@ chapter: 236
 title: "Moral Licensing / Strategic Philanthropy"
 slug: "moral-licensing-strategic-philanthropy"
 source_html: "instruments/playbook/site/moral-licensing-strategic-philanthropy.html"
-word_count: 1111
+word_count: 1118
 key_concepts: ["What is Moral Licensing / Strategic Philanthropy?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Pointing to good deeds to dodge a complaint
 
 Station 22 of 26 on the Dodging blame line.
 
-Code B 22Stage: ControlStandard tactic T226
+Code B 22 Stage: Control Standard tactic T226
 
 ## What is Moral Licensing / Strategic Philanthropy?
 
@@ -146,15 +146,15 @@ That can leave you feeling in debt. Minimization makes the harm small.
 
 Licensing swaps in a different question: are they a good person?
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Halo Effect ExploitationAnswering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…
+Halo Effect Exploitation Answering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…
 
-Martyrdom DisplayPointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
+Martyrdom Display Pointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
 
 ## Where this comes up in the books
 

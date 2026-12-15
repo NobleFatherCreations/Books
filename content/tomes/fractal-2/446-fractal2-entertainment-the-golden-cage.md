@@ -5,7 +5,7 @@ chapter: 446
 title: "The Golden Cage"
 slug: "fractal2-entertainment-the-golden-cage"
 source_html: "library/fractal2/site/fractal2/entertainment/the-golden-cage.html"
-word_count: 2563
+word_count: 2569
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Golden Barsstage 2
+- Golden Bars stage 2
 
-- Financial Enmeshmentstage 2
+- Financial Enmeshment stage 2
 
-- Financial Dependence by Designstage 2
+- Financial Dependence by Design stage 2
 
-- Sunk Cost Exploitationstage 2
+- Sunk Cost Exploitation stage 2
 
-- Performative Public Affectionstage 1
+- Performative Public Affection stage 1
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
 Quick read 4 min · full pattern 10 min
 

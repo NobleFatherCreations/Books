@@ -5,7 +5,7 @@ chapter: 413
 title: "The Circular Referral Loop"
 slug: "fractal2-entertainment-the-circular-referral-loop"
 source_html: "library/fractal2/site/fractal2/entertainment/the-circular-referral-loop.html"
-word_count: 3106
+word_count: 3112
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Sympathetic Intakestage 1
+- Sympathetic Intake stage 1
 
-- Authority Displacementstage 4
+- Authority Displacement stage 4
 
-- Procedural Embeddingstage 6
+- Procedural Embedding stage 6
 
-- Timeline Exploitationstage 6
+- Timeline Exploitation stage 6
 
-- Accountability Diffusionstage 4
+- Accountability Diffusion stage 4
 
-- Exhaustion Yieldstage 6
+- Exhaustion Yield stage 6
 
 Quick read 5 min · full pattern 12 min
 

@@ -5,7 +5,7 @@ chapter: 110
 title: "Exclusive Meaning"
 slug: "exclusive-meaning"
 source_html: "instruments/playbook/site/exclusive-meaning.html"
-word_count: 1205
+word_count: 1213
 key_concepts: ["Safety first","What is Exclusive Meaning?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 7 of 31 on the Love that hooks you line.
 
-Code L 07Stage: IdealizeStandard tactic T009
+Code L 07 Stage: Idealize Standard tactic T009
 
 ## Safety first
 
@@ -148,17 +148,17 @@ Exclusive Meaning is about the other person being the sole one who understands y
 
 Exclusive meaning can continue long after the early weeks and grows through small put-downs of the rest of your world.
 
-Pedestal Ploy / The Exception ScriptTelling you that you are uniquely different from everyone around you. Keeping that special status then depends on…
+Pedestal Ploy / The Exception Script Telling you that you are uniquely different from everyone around you. Keeping that special status then depends on…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Manufactured IntimacyCreating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
+Manufactured Intimacy Creating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
 
-Mirroring-on-DemandQuickly copying your interests, opinions and way of speaking so you feel unusually understood, whether or not the…
+Mirroring-on-Demand Quickly copying your interests, opinions and way of speaking so you feel unusually understood, whether or not the…
 
-Manufactured DestinyPresenting a relationship as fated or cosmically arranged, so that doubting it, slowing it down or leaving it is…
+Manufactured Destiny Presenting a relationship as fated or cosmically arranged, so that doubting it, slowing it down or leaving it is…
 
 ## Where this comes up in the books
 

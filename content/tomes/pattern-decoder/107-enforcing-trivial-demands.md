@@ -5,7 +5,7 @@ chapter: 107
 title: "Enforcing Trivial Demands"
 slug: "enforcing-trivial-demands"
 source_html: "instruments/playbook/site/enforcing-trivial-demands.html"
-word_count: 1131
+word_count: 1138
 key_concepts: ["Safety first","What is Enforcing Trivial Demands?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 18 of 50 on the Control over your life line.
 
-Code C 18Stage: ControlStandard tactic T265
+Code C 18 Stage: Control Standard tactic T265
 
 ## Safety first
 
@@ -148,12 +148,12 @@ Behavior Control sets rules about big areas, such as clothing, movement and frie
 
 Infantilization treats you as unable to manage your affairs, which can include picky rules but is about capacity. “I Know Best” Paternalism has a stated reason, ‘for your own good’, while trivial demands often have none.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-“I Know Best” Paternalism / Velvet Glove ControlOverriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
+“I Know Best” Paternalism / Velvet Glove Control Overriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
 
-Moving GoalpostsChanging what counts as success after you have met the standard that was set, so that you can never quite finish.
+Moving Goalposts Changing what counts as success after you have met the standard that was set, so that you can never quite finish.
 
-Rage as RegulationExplosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.
+Rage as Regulation Explosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.

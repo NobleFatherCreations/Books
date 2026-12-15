@@ -5,7 +5,7 @@ chapter: 318
 title: "Semantic Erosion / Meaning Dilution"
 slug: "semantic-erosion-meaning-dilution"
 source_html: "instruments/playbook/site/semantic-erosion-meaning-dilution.html"
-word_count: 1104
+word_count: 1111
 key_concepts: ["What is Semantic Erosion / Meaning Dilution?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Overusing serious words until they mean nothing
 
 Station 36 of 46 on the Twisting what is real line.
 
-Code T 36Stage: ConfuseStandard tactic T155
+Code T 36 Stage: Confuse Standard tactic T155
 
 ## What is Semantic Erosion / Meaning Dilution?
 
@@ -144,12 +144,12 @@ Accountability Evasion via Diagnosis replaces your account with a clinical label
 
 Here you are accepted as a witness but left without a word that carries weight.
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Loaded LanguageChoosing words that carry a verdict, label or insult so that a judgment is made before the facts are discussed.
+Loaded Language Choosing words that carry a verdict, label or insult so that a judgment is made before the facts are discussed.
 
-Meta-GaslightingAnswering a person’s naming of a harmful pattern by denying it and suggesting that naming it is itself the harm.
+Meta-Gaslighting Answering a person’s naming of a harmful pattern by denying it and suggesting that naming it is itself the harm.

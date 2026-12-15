@@ -5,7 +5,7 @@ chapter: 405
 title: "The Big Ask"
 slug: "fractal2-entertainment-the-big-ask"
 source_html: "library/fractal2/site/fractal2/entertainment/the-big-ask.html"
-word_count: 2902
+word_count: 2906
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Conditioning & Behavioral Shaping · 5 tactics
 
 in the music and entertainment industry
 
-- Door-in-the-Facestage 2
+- Door-in-the-Face stage 2
 
-- Anchoringstage 2
+- Anchoring stage 2
 
-- Commitment Traps / Foot-in-the-Doorstage 2
+- Commitment Traps / Foot-in-the-Door stage 2
 
-- Ultimatumsstage 6
+- Ultimatums stage 6
 
 - Obligation Enforcement
 

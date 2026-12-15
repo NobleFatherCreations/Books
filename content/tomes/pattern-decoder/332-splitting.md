@@ -5,7 +5,7 @@ chapter: 332
 title: "Splitting"
 slug: "splitting"
 source_html: "instruments/playbook/site/splitting.html"
-word_count: 1025
+word_count: 1032
 key_concepts: ["What is Splitting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Seeing you as all good, then all bad
 
 Station 24 of 31 on the Love that hooks you line.
 
-Code L 24Stage: ConfuseStandard tactic T133
+Code L 24 Stage: Confuse Standard tactic T133
 
 ## What is Splitting?
 
@@ -144,12 +144,12 @@ Forced Teaming builds a ‘we’ to override your separate choices, so closeness
 
 Flying Monkeys carry the verdict to others. Splitting is the verdict itself.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-Idealize-Devalue-Discard CycleA three-stage arc. Someone is first placed on a pedestal, then steadily criticized and put down, and finally dropped.
+Idealize-Devalue-Discard Cycle A three-stage arc. Someone is first placed on a pedestal, then steadily criticized and put down, and finally dropped.
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.

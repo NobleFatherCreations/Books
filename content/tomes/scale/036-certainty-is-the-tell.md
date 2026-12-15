@@ -5,7 +5,7 @@ chapter: 36
 title: "Certainty is the tell"
 slug: "certainty-is-the-tell"
 source_html: "library/scale/index.html#BODIES[35]"
-word_count: 579
+word_count: 580
 key_concepts: ["Why","The tell is the shape, not the content","Apply it to this book"]
 media_cue: null
 ---
@@ -48,7 +48,7 @@ Do not ask is this true? Ask what shape is this?
 
 - Urgency and escalation. There is always a reason this must be understood now, and always a next level.
 
-Read that list twice, because it is the same list this library uses for high-control religion, for coercive relationships, and for institutions. The shape is the finding. That is the whole thesis of the Fractal, arriving here as self-defence.*See also: The Loop, which cites this chapter twice as the foundation for its own argument about certainty.
+Read that list twice, because it is the same list this library uses for high-control religion, for coercive relationships, and for institutions. The shape is the finding. That is the whole thesis of the Fractal, arriving here as self-defence.* See also: The Loop, which cites this chapter twice as the foundation for its own argument about certainty.
 
 ### Apply it to this book
 

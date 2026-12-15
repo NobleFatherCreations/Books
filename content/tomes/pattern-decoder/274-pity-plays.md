@@ -5,7 +5,7 @@ chapter: 274
 title: "Pity Plays"
 slug: "pity-plays"
 source_html: "instruments/playbook/site/pity-plays.html"
-word_count: 1036
+word_count: 1042
 key_concepts: ["What is Pity Plays?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 20 of 26 on the Dodging blame line.
 
-Code B 20Stage: DiscardStandard tactic T301
+Code B 20 Stage: Discard Standard tactic T301
 
 ## What is Pity Plays?
 
@@ -138,10 +138,10 @@ Martyrdom Display advertises sacrifice already made (‘after all I do’), whil
 
 Guilt-Tripping blames you for a harm, whereas here the speaker is the one harmed. The difference is which story takes the stage: your concern, or their suffering.
 
-Martyrdom DisplayPointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
+Martyrdom Display Pointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Competitive VictimhoodMeeting someone’s hurt with a bigger hurt of your own, so the conversation ends up about whose pain is worse.
+Competitive Victimhood Meeting someone’s hurt with a bigger hurt of your own, so the conversation ends up about whose pain is worse.
 
-Emotional Blackmail via Self-Harm ThreatsSomeone says they will hurt or kill themselves if the other person leaves or refuses, tying that person’s decision to…
+Emotional Blackmail via Self-Harm Threats Someone says they will hurt or kill themselves if the other person leaves or refuses, tying that person’s decision to…

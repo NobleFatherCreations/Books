@@ -5,7 +5,7 @@ chapter: 471
 title: "The Paper Cage"
 slug: "fractal2-entertainment-the-paper-cage"
 source_html: "library/fractal2/site/fractal2/entertainment/the-paper-cage.html"
-word_count: 3029
+word_count: 3033
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Exit Prevention & Entrapment · 5 tactics
 
 in the music and entertainment industry
 
-- Debt Bondagestage 6
+- Debt Bondage stage 6
 
-- Document Confiscationstage 6
+- Document Confiscation stage 6
 
-- Status Threatsstage 6
+- Status Threats stage 6
 
-- Isolationstage 5
+- Isolation stage 5
 
 - Exit Prevention
 

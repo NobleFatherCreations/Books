@@ -5,7 +5,7 @@ chapter: 10
 title: "Divide and Conquer"
 slug: "fractal2-entertainment-divide-and-conquer"
 source_html: "library/fractal2/site/fractal2/entertainment/divide-and-conquer.html"
-word_count: 3015
+word_count: 3022
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Social Warfare · 7 tactics
 
 in the music and entertainment industry
 
-- Triangulationstage 5
+- Triangulation stage 5
 
-- Smear Campaignsstage 5
+- Smear Campaigns stage 5
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- Splittingstage 4
+- Splitting stage 4
 
-- Primingstage 4
+- Priming stage 4
 
-- Comparative Devaluationstage 3
+- Comparative Devaluation stage 3
 
-- Selective Information Sharingstage 5
+- Selective Information Sharing stage 5
 
 Quick read 5 min · full pattern 12 min
 

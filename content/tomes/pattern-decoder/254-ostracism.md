@@ -5,7 +5,7 @@ chapter: 254
 title: "Ostracism"
 slug: "ostracism"
 source_html: "instruments/playbook/site/ostracism.html"
-word_count: 1010
+word_count: 1017
 key_concepts: ["What is Ostracism?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Being left out on purpose
 
 Station 6 of 22 on the Turning people against you line.
 
-Code P 06Stage: IsolateStandard tactic T191
+Code P 06 Stage: Isolate Standard tactic T191
 
 ## What is Ostracism?
 
@@ -142,12 +142,12 @@ Triangulation brings a third party into a dispute to carry one side’s message,
 
 Flying Monkeys are recruited to pressure or monitor you, which means contact; ostracism shows up as the absence of contact. The difference is silence: you are left out of what everyone else is told.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-Silent CoalitionsA group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
+Silent Coalitions A group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
 
-Dispensing of ExistenceA group’s doctrine sorts people by who deserves to exist or counts as fully human, which makes harm to outsiders…
+Dispensing of Existence A group’s doctrine sorts people by who deserves to exist or counts as fully human, which makes harm to outsiders…
 
-MobbingA group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.
+Mobbing A group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.

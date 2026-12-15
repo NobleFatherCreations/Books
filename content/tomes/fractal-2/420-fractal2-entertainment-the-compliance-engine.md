@@ -5,7 +5,7 @@ chapter: 420
 title: "The Compliance Engine"
 slug: "fractal2-entertainment-the-compliance-engine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-compliance-engine.html"
-word_count: 3140
+word_count: 3148
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Conditioning & Behavioral Shaping · 8 tactics
 
 in the music and entertainment industry
 
-- Behavior ControlPattern Decoder
+- Behavior Control Pattern Decoder
 
-- Enforcing Trivial Demandsstage 6
+- Enforcing Trivial Demands stage 6
 
-- Negative Reinforcement Trapsstage 6
+- Negative Reinforcement Traps stage 6
 
-- Intermittent Reinforcementstage 3
+- Intermittent Reinforcement stage 3
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Group ConsolidationPattern Decoder
+- Group Consolidation Pattern Decoder
 
-- Punishment of Boundariesstage 3
+- Punishment of Boundaries stage 3
 
-- Demonstrating Omnipotencestage 6
+- Demonstrating Omnipotence stage 6
 
 Quick read 5 min · full pattern 12 min
 

@@ -5,7 +5,7 @@ chapter: 81
 title: "Demand for Purity"
 slug: "demand-for-purity"
 source_html: "instruments/playbook/site/demand-for-purity.html"
-word_count: 1137
+word_count: 1146
 key_concepts: ["Safety first","What is Demand for Purity?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Impossible standards that keep you ashamed
 
 Station 3 of 25 on the Groups, cults and propaganda line.
 
-Code M 03Pattern
+Code M 03 Pattern
 
 ## Safety first
 
@@ -42,9 +42,9 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Demand for Purity is a combination of tactics used together. It is made of these tactics:
 
-Impossible MetricsGiving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
+Impossible Metrics Giving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
 
-SplittingSeeing a person or group as all good or all bad, with no middle ground, and flipping that view suddenly after a minor…
+Splitting Seeing a person or group as all good or all bad, with no middle ground, and flipping that view suddenly after a minor…
 
 ## Signs it might be this
 
@@ -152,17 +152,17 @@ Sacred Science makes the doctrine unquestionable, while demand for purity makes 
 
 Dispensing of Existence ranks people by worth and treats outsiders as lesser. This one keeps insiders permanently short of the standard.
 
-Sacred ScienceTreating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
+Sacred Science Treating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
 
-Doctrine Over PersonTeaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
+Doctrine Over Person Teaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
 
-Dispensing of ExistenceA group’s doctrine sorts people by who deserves to exist or counts as fully human, which makes harm to outsiders…
+Dispensing of Existence A group’s doctrine sorts people by who deserves to exist or counts as fully human, which makes harm to outsiders…
 
-Forced Confession / Self-Criticism RitualsRequired, repeated sharing of faults, doubts or past wrongs with the group, which brings shame and gives the group…
+Forced Confession / Self-Criticism Rituals Required, repeated sharing of faults, doubts or past wrongs with the group, which brings shame and gives the group…
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-“Sacred Duty” Manipulation / Mission FramingPresenting an ordinary request as a spiritual, moral or ancestral duty, so that saying no is treated as a sin or a…
+“Sacred Duty” Manipulation / Mission Framing Presenting an ordinary request as a spiritual, moral or ancestral duty, so that saying no is treated as a sin or a…
 
 ## Where this comes up in the books
 

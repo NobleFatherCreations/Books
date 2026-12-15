@@ -5,7 +5,7 @@ chapter: 29
 title: "Sikhism"
 slug: "sikhism"
 source_html: "library/faith/sikhism.html"
-word_count: 18069
+word_count: 18197
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Sikhism is, who sits at the top, how that 
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedureYes
+- Removal procedure Yes
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "The SGPC executive chooses the Jathedar, and control of that body is itself won in party-contested elections", and to who can remove its holder, "The SGPC can remove him, and it has removed Jathedars repeatedly, which is the finding that the panth's (the Sikh community's) highest moral office is hire-and-fire". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, a public safeguarding policy or on-the-record replies. It does find a written removal procedure, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "The SGPC executive chooses the Jathedar, and control of that body is itself won in party-contested elections", and to who can remove its holder, "The SGPC can remove him, and it has removed Jathedars repeatedly, which is the finding that the panth's (the Sikh community's) highest moral office is hire-and-fire". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, a public safeguarding policy or on-the-record replies. It does find a written removal procedure, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At night her father asks, not unkindly, whether she is thinking about keeping he
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. But that concession creates the sharper question: why does culture w
 
 Why this matters to you
 
-Try answering the unanswered question yourself: The Gurus abolished caste five centuries ago. Why do the panth's own matrimonial pages still sort by it — and who profits from the sorting? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: The Gurus abolished caste five centuries ago. Why do the panth's own matrimonial pages still sort by it — and who profits from the sorting? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -166,7 +166,7 @@ Sources for this section: 8 9
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -184,25 +184,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1469–1539Guru Nanak's ministry in Punjab rejected caste, priestcraft and ritual monopoly.The tradition was founded explicitly as a critique of religious hierarchy, anti-control by design.
+- 1469–1539 Guru Nanak's ministry in Punjab rejected caste, priestcraft and ritual monopoly. The tradition was founded explicitly as a critique of religious hierarchy, anti-control by design.
 
-- 1539–1604Successor Gurus led the community, Amritsar was founded, and the Adi Granth (the first compilation of scripture) was compiled in 1604.Scripture was standardized early, which reduced interpretive monopoly.
+- 1539–1604 Successor Gurus led the community, Amritsar was founded, and the Adi Granth (the first compilation of scripture) was compiled in 1604. Scripture was standardized early, which reduced interpretive monopoly.
 
-- 1606–1675Guru Arjan and Guru Tegh Bahadur were martyred under Mughal rule.Persecution forged a martial, self-defending community.
+- 1606–1675 Guru Arjan and Guru Tegh Bahadur were martyred under Mughal rule. Persecution forged a martial, self-defending community.
 
-- 1699Guru Gobind Singh created the Khalsa.The Khalsa gave the community a collective identity with visible markers and a shared code.
+- 1699 Guru Gobind Singh created the Khalsa. The Khalsa gave the community a collective identity with visible markers and a shared code.
 
-- 1708Guruship passes to the scripture (Guru Granth Sahib), ending human successionThe change was a deliberate structural safeguard against personality cults, the tradition's core anti-guru move.
+- 1708 Guruship passes to the scripture (Guru Granth Sahib), ending human succession The change was a deliberate structural safeguard against personality cults, the tradition's core anti-guru move.
 
-- 1799–1849The Sikh Empire ruled under Ranjit Singh and was then annexed by the British.The community gained statehood and lost it, and its institutions reorganized under colonial law.
+- 1799–1849 The Sikh Empire ruled under Ranjit Singh and was then annexed by the British. The community gained statehood and lost it, and its institutions reorganized under colonial law.
 
-- 1873–1925The Singh Sabha reform movement ran, and the Gurdwara Act created the SGPC.Control of historic gurdwaras becomes a statutory, electable prize — religion enters party politics. OFFICIAL POLICY
+- 1873–1925 The Singh Sabha reform movement ran, and the Gurdwara Act created the SGPC. Control of historic gurdwaras becomes a statutory, electable prize — religion enters party politics. OFFICIAL POLICY
 
-- 1947Partition devastated Punjab and caused mass displacement.Partition brought community trauma and diaspora formation.
+- 1947 Partition devastated Punjab and caused mass displacement. Partition brought community trauma and diaspora formation.
 
-- 1984Operation Blue Star took place, Indira Gandhi was assassinated, and there were anti-Sikh massacres.State violence struck the community's holiest site, and unresolved justice shapes politics to this day. GOVERNMENT REPORT
+- 1984 Operation Blue Star took place, Indira Gandhi was assassinated, and there were anti-Sikh massacres. State violence struck the community's holiest site, and unresolved justice shapes politics to this day. GOVERNMENT REPORT
 
-- 1990s–presentThe global diaspora grew, dera movements expanded, and the Dera Sacha Sauda leader was convicted in 2017.Living-guru movements — the very thing scriptural guruship was meant to prevent — become major power centers. COURT RECORD
+- 1990s–present The global diaspora grew, dera movements expanded, and the Dera Sacha Sauda leader was convicted in 2017. Living-guru movements — the very thing scriptural guruship was meant to prevent — become major power centers. COURT RECORD
 
 ### Moments in the room
 
@@ -322,7 +322,7 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | The accountability question
 
-India — gurdwaras | The Sikh Gurdwaras Act 1925 makes the SGPC an elected body with a five-year term 1 | Its general house (the SGPC's full assembly) has not faced an election since 2011, and the electoral roll has fallen by almost half, about 46% (roughly 52 lakh voters in 2011 to 27.9 lakh in 2024) 12
+India — gurdwaras | The Sikh Gurdwaras Act 1925 makes the SGPC an elected body with a five-year term 1 | Its general house (the SGPC's full assembly) has not faced an election since 2011, and the electoral roll has fallen by almost half, about 46% (roughly 52 lakh voters in 2011 to 27.9 lakh in 2024) 1 2
 
 India — Akal Takht | The Jathedar is appointed and removed by the SGPC 3 | The Jathedar, Giani Raghbir Singh, was removed on 7 March 2025 amid political conflict 3
 
@@ -392,7 +392,7 @@ SGPC annual budget
 
 ₹ crore — Passed by the SGPC's general house; about ₹1,062 crore of the 2025–26 budget is for gurdwaras. 10 11
 
-- Growth: the budget rose about 15% in 2023–24 (₹988 to ₹1,138.14 crore), about 11% in 2024–25 and about 10% in 2025–26 1011.
+- Growth: the budget rose about 15% in 2023–24 (₹988 to ₹1,138.14 crore), about 11% in 2024–25 and about 10% in 2025–26 10 11.
 
 - Accountability: the general house that passes this budget was last elected in 2011 1.
 
@@ -400,7 +400,7 @@ SGPC annual budget
 
 Why this matters to you
 
-The golak, the donation box, at the major gurdwaras holds substantial revenue, and the page calls it "the acknowledged prize" of SGPC elections. If you drop money into a golak this week, who will decide how it is spent? Can you read last year's accounts?The questions section says to ask, and to note whether the answer is a number or an insult.
+The golak, the donation box, at the major gurdwaras holds substantial revenue, and the page calls it "the acknowledged prize" of SGPC elections. If you drop money into a golak this week, who will decide how it is spent? Can you read last year's accounts? The questions section says to ask, and to note whether the answer is a number or an insult.
 
 Section 10 of 27
 
@@ -514,7 +514,7 @@ Cultural 30
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingCultural4HooveringCultural5DevaluationCultural6GaslightingCultural7Double BindCultural8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Cultural 4 Hoovering Cultural 5 Devaluation Cultural 6 Gaslighting Cultural 7 Double Bind Cultural 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1500,7 +1500,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1600,7 +1600,7 @@ Sources for this section: 6
 
 - record: ThePrint, 7 March 2025 3
 
-- outcome: The highest seat of Sikh authority was changed by a body whose own members had not been elected since 2011 13.
+- outcome: The highest seat of Sikh authority was changed by a body whose own members had not been elected since 2011 1 3.
 
 - tactics: 29 · Replacement, 30 · Plausible Deniability
 
@@ -1688,7 +1688,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - law: The Sikh Gurdwaras Act 1925 makes the SGPC an elected body 1.
 
-- documented: The record covers the overdue election and the roll that fell by almost half 12 and the Jathedar removal 3.
+- documented: The record covers the overdue election and the roll that fell by almost half 1 2 and the Jathedar removal 3.
 
 - exit: Leaving is legally free, but there are social costs where family and village life centre on the gurdwara.
 
@@ -1818,7 +1818,7 @@ Sources for this section: 1 2
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1890,7 +1890,7 @@ Practical guidance, not legal advice.
 
 - An excommunication is a religious sanction issued by the Akal Takht 4. This page cites no legal source on its legal effect, so take advice if one is used against you.
 
-- Find support from the organizations listed in section 25 141617.
+- Find support from the organizations listed in section 25 14 16 17.
 
 Why this matters to you
 

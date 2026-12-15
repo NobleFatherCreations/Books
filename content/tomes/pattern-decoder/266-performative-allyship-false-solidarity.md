@@ -5,7 +5,7 @@ chapter: 266
 title: "Performative Allyship / False Solidarity"
 slug: "performative-allyship-false-solidarity"
 source_html: "instruments/playbook/site/performative-allyship-false-solidarity.html"
-word_count: 984
+word_count: 991
 key_concepts: ["What is Performative Allyship / False Solidarity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Saying they support you, then not showing up
 
 Station 37 of 61 on the Work, school and systems line.
 
-Code S 37Stage: IdealizeStandard tactic T020
+Code S 37 Stage: Idealize Standard tactic T020
 
 ## What is Performative Allyship / False Solidarity?
 
@@ -140,12 +140,12 @@ Identity Performances invents a history or persona. Performative allyship leaves
 
 Strategic Self-Deprecation / Performed Humility deflects through stated flaws, where this deflects through stated virtue. Social Engineering is a quick request under a pretext, while here the alliance is long-running and the cost is what is left undone.
 
-CatfishingBuilding an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
+Catfishing Building an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
 
-Pity PlaysAnswering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
+Pity Plays Answering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
 
-Social EngineeringGetting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
+Social Engineering Getting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
 
-TokenismIncluding one person, or a small number of people, from a group as a visible gesture. They are not given the voice or…
+Tokenism Including one person, or a small number of people, from a group as a visible gesture. They are not given the voice or…
 
-Willful Blindness as ComplicityNot looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
+Willful Blindness as Complicity Not looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…

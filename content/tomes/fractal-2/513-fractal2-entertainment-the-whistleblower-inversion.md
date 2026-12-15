@@ -5,7 +5,7 @@ chapter: 513
 title: "The Whistleblower Inversion"
 slug: "fractal2-entertainment-the-whistleblower-inversion"
 source_html: "library/fractal2/site/fractal2/entertainment/the-whistleblower-inversion.html"
-word_count: 3193
+word_count: 3197
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Internal Exhaustion Prerequisitestage 6
+- Internal Exhaustion Prerequisite stage 6
 
 - External Trigger Escalation
 
 - Surveillance Activation
 
-- Phantom Complaint Injectionstage 6
+- Phantom Complaint Injection stage 6
 
-- Professional Degradationstage 6
+- Professional Degradation stage 6
 
-- Geographic Displacementstage 7
+- Geographic Displacement stage 7
 
 Quick read 5 min · full pattern 13 min
 

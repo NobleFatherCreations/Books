@@ -5,7 +5,7 @@ chapter: 91
 title: "Dog Whistling / Coded Signaling"
 slug: "dog-whistling-coded-signaling"
 source_html: "instruments/playbook/site/dog-whistling-coded-signaling.html"
-word_count: 1093
+word_count: 1100
 key_concepts: ["What is Dog Whistling / Coded Signaling?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A message with a hidden second meaning
 
 Station 25 of 46 on the Twisting what is real line.
 
-Code T 25Stage: ConfuseStandard tactic T156
+Code T 25 Stage: Confuse Standard tactic T156
 
 ## What is Dog Whistling / Coded Signaling?
 
@@ -140,12 +140,12 @@ Priming / Narrative Seeding quietly installs a frame ahead of an encounter so la
 
 Frame Control sets the topic, and a coded phrase is a message inside it. Projection hands you the sender’s own behavior, while a dog whistle sends a second message that only certain listeners receive.
 
-Priming / Narrative SeedingGiving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
+Priming / Narrative Seeding Giving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Plausible DeniabilitySomeone acts in ways that can always be explained as concern, policy or accident, so no single incident can be called…
+Plausible Deniability Someone acts in ways that can always be explained as concern, policy or accident, so no single incident can be called…

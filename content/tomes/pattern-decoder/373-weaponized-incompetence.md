@@ -5,7 +5,7 @@ chapter: 373
 title: "Weaponized Incompetence"
 slug: "weaponized-incompetence"
 source_html: "instruments/playbook/site/weaponized-incompetence.html"
-word_count: 1018
+word_count: 1026
 key_concepts: ["What is Weaponized Incompetence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 13 of 26 on the Dodging blame line.
 
-Code B 13Stage: DevalueStandard tactic T093
+Code B 13 Stage: Devalue Standard tactic T093
 
 ## What is Weaponized Incompetence?
 
@@ -134,14 +134,14 @@ The pattern here is the quiet handover of the chore itself. Denial refuses that 
 
 This one often involves cheerful agreement that they are bad at the task.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Feigned IgnoranceSomeone acts as if they do not know or cannot follow something, so a responsibility is dropped or a hard conversation…
+Feigned Ignorance Someone acts as if they do not know or cannot follow something, so a responsibility is dropped or a hard conversation…
 
-Malicious ComplianceDoing exactly what was asked, to the letter, in a way that predictably defeats the point of the request.
+Malicious Compliance Doing exactly what was asked, to the letter, in a way that predictably defeats the point of the request.
 
-The Rescue HookShowing a need that seems helpless, so you take over tasks or feelings unasked and your effort is treated as devotion.
+The Rescue Hook Showing a need that seems helpless, so you take over tasks or feelings unasked and your effort is treated as devotion.

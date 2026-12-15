@@ -5,7 +5,7 @@ chapter: 23
 title: "B.A.S.S.: Men Attendees Edition"
 slug: "men-attendees"
 source_html: "library/festival/men-attendees.html"
-word_count: 530
+word_count: 533
 key_concepts: ["The B.A.S.S. check","How the guide is built","Sentences to carry","The 19 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -98,8 +98,8 @@ A field guide for men — the stuff nobody talks about but everybody needs.
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

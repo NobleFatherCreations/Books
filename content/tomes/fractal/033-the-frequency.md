@@ -5,7 +5,7 @@ chapter: 33
 title: "The Frequency"
 slug: "the-frequency"
 source_html: "library/fractal/the-frequency.html"
-word_count: 8880
+word_count: 8883
 key_concepts: ["In plain words","WHAT THE FREQUENCY IS","THE 30 COUNTER-PRACTICES","Stage: Idealize — What existed before the system made you feel chosen.","01 · Love Bombing → Genuine Welcome","02 · Weaponized Generosity → Clean Giving","Stage: Hook — What existed before the system created the attachment.","03 · Future Faking → Present Inhabiting"]
 media_cue: null
 ---
@@ -540,8 +540,8 @@ the frequency survived.
 
 ## Keep reading in the library
 
-- The FractureThe who: where roughly $50 trillion went, with 195 public-record sources
+- The Fracture The who: where roughly $50 trillion went, with 195 public-record sources
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

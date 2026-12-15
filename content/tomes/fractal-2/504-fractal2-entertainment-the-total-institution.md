@@ -5,7 +5,7 @@ chapter: 504
 title: "The Total Institution"
 slug: "fractal2-entertainment-the-total-institution"
 source_html: "library/fractal2/site/fractal2/entertainment/the-total-institution.html"
-word_count: 3174
+word_count: 3185
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,27 +16,27 @@ Institutional & Systemic · 11 tactics
 
 in the music and entertainment industry
 
-- Behavior ControlPattern Decoder
+- Behavior Control Pattern Decoder
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- Thought ControlPattern Decoder
+- Thought Control Pattern Decoder
 
-- Emotion ControlPattern Decoder
+- Emotion Control Pattern Decoder
 
-- Ritualized Exhaustionstage 6
+- Ritualized Exhaustion stage 6
 
-- We're Family" Erasurestage 1
+- We're Family" Erasure stage 1
 
-- Financial Dependence by Designstage 2
+- Financial Dependence by Design stage 2
 
-- Isolationstage 5
+- Isolation stage 5
 
-- Phobia Indoctrinationstage 6
+- Phobia Indoctrination stage 6
 
-- Demonstrating Omnipotencestage 6
+- Demonstrating Omnipotence stage 6
 
-- Enforcing Trivial Demandsstage 6
+- Enforcing Trivial Demands stage 6
 
 Quick read 6 min · full pattern 12 min
 

@@ -5,7 +5,7 @@ chapter: 179
 title: "Interruption Patterns"
 slug: "interruption-patterns"
 source_html: "instruments/playbook/site/interruption-patterns.html"
-word_count: 1038
+word_count: 1044
 key_concepts: ["What is Interruption Patterns?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 22 of 22 on the Turning people against you line.
 
-Code P 22Stage: IsolateStandard tactic T194
+Code P 22 Stage: Isolate Standard tactic T194
 
 ## What is Interruption Patterns?
 
@@ -136,13 +136,13 @@ Idea Theft in Real Time lets your point be said in full and then credits it to s
 
 Gatekeeping controls whether you get into the room or the resource at all, while interruptions work among people who already have a seat. Information Cascades build belief from repeated agreement and cut nobody off.
 
-Credit TheftSomeone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
+Credit Theft Someone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-Information CascadesA belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
+Information Cascades A belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
 
-Silent CoalitionsA group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
+Silent Coalitions A group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
 
 ## Where this comes up in the books
 

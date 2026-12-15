@@ -5,7 +5,7 @@ chapter: 281
 title: "Pre-Punishment"
 slug: "pre-punishment"
 source_html: "instruments/playbook/site/pre-punishment.html"
-word_count: 1116
+word_count: 1129
 key_concepts: ["What is Pre-Punishment?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Stopping yourself before anyone else can
 
 Station 18 of 28 on the Put-downs that wear you down line.
 
-Code W 18Pattern
+Code W 18 Pattern
 
 ## What is Pre-Punishment?
 
@@ -36,17 +36,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Pre-Punishment is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-InterrogationDemanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
+Interrogation Demanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
 
-Internalized ConditioningFollowing rules and reactions that once came from another person. Now they are enforced from inside your own head…
+Internalized Conditioning Following rules and reactions that once came from another person. Now they are enforced from inside your own head…
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
 
 ## Signs it might be this
 
@@ -156,14 +156,14 @@ The pressure is a remembered one, now carried inside. Sunk Cost Exploitation kee
 
 Pre-punishment keeps you out of things because of a punishment you expect.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-InterrogationDemanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
+Interrogation Demanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
 
-Internalized ConditioningFollowing rules and reactions that once came from another person. Now they are enforced from inside your own head…
+Internalized Conditioning Following rules and reactions that once came from another person. Now they are enforced from inside your own head…
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…

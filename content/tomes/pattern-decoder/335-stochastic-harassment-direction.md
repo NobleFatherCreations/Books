@@ -5,7 +5,7 @@ chapter: 335
 title: "Stochastic Harassment Direction"
 slug: "stochastic-harassment-direction"
 source_html: "instruments/playbook/site/stochastic-harassment-direction.html"
-word_count: 1138
+word_count: 1145
 key_concepts: ["Safety first","What is Stochastic Harassment Direction?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Stirring up a crowd against someone
 
 Station 21 of 22 on the Turning people against you line.
 
-Code P 21Stage: IsolateStandard tactic T198
+Code P 21 Stage: Isolate Standard tactic T198
 
 ## Safety first
 
@@ -150,12 +150,12 @@ Information cascades spread a belief because agreeing is safer, and no one aims 
 
 Here the speaker is out in the open, and the deniability comes from never giving an instruction.
 
-Punishment by ProxyTrouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…
+Punishment by Proxy Trouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…
 
-Information CascadesA belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
+Information Cascades A belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
 
-Pile-Ons / BrigadingMany people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
+Pile-Ons / Brigading Many people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
 
-DoxxingPublishing a person’s private details, such as a home address or workplace, so others can find or harass them.
+Doxxing Publishing a person’s private details, such as a home address or workplace, so others can find or harass them.

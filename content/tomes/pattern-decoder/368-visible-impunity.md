@@ -5,7 +5,7 @@ chapter: 368
 title: "Visible Impunity"
 slug: "visible-impunity"
 source_html: "instruments/playbook/site/visible-impunity.html"
-word_count: 1088
+word_count: 1098
 key_concepts: ["Safety first","What is Visible Impunity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 46 of 61 on the Work, school and systems line.
 
-Code S 46Stage: DiscardStandard tactic T319
+Code S 46 Stage: Discard Standard tactic T319
 
 ## Safety first
 
@@ -154,18 +154,18 @@ Values-Fit Pretext, Sudden Devaluation, Replacement Display and Legal Abuse are 
 
 A fair confidential outcome tells the reporter something was done.
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
 
-Legal AbuseRepeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
+Legal Abuse Repeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
 
-Managed ExitOrchestrating the departure to maximize the system’s control over the narrative.
+Managed Exit Orchestrating the departure to maximize the system’s control over the narrative.
 
-Manufactured ClosureThe matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
+Manufactured Closure The matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
 
-Paid SilenceMoney, a reference, a role or another benefit is offered in exchange for not speaking about what happened.
+Paid Silence Money, a reference, a role or another benefit is offered in exchange for not speaking about what happened.
 
-Punitive TransferAfter raising a concern, the person is moved to a different place, team, class or role, presented as routine.
+Punitive Transfer After raising a concern, the person is moved to a different place, team, class or role, presented as routine.
 
-Record ErasureRecords, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
+Record Erasure Records, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
 
-Replacement DisplayPublicly showcasing your replacement to signal your disposability.
+Replacement Display Publicly showcasing your replacement to signal your disposability.

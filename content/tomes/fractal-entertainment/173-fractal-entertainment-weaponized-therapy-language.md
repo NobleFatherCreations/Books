@@ -5,7 +5,7 @@ chapter: 173
 title: "Weaponized Therapy Language"
 slug: "fractal-entertainment-weaponized-therapy-language"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/weaponized-therapy-language.html"
-word_count: 2931
+word_count: 2932
 key_concepts: ["The scene","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -134,7 +134,7 @@ They may lose confidence in a support relationship that once helped, and may fin
 
 ### Institutional
 
-Wellness riders, label-arranged coaches and tour-based support can place a helper inside the same system that holds the artist's contract Common pattern. Where session summaries or notes are shared with management, the artist's private statements can become part of a business record Composite. Consent forms that cover "care coordination" in broad terms can make it hard for an artist to know what is shared and with whom Composite. Rules on confidentiality, consent and information-sharing in care settings vary by place and profession Varies by placeAwaiting expert review.
+Wellness riders, label-arranged coaches and tour-based support can place a helper inside the same system that holds the artist's contract Common pattern. Where session summaries or notes are shared with management, the artist's private statements can become part of a business record Composite. Consent forms that cover "care coordination" in broad terms can make it hard for an artist to know what is shared and with whom Composite. Rules on confidentiality, consent and information-sharing in care settings vary by place and profession Varies by place Awaiting expert review.
 
 The honest reading in most cases is that label-arranged support is often a sincere response to real risks on the road, that coaches and counselors usually act in good faith, and that sharing some information can be genuinely protective. Intent would require additional evidence, such as whether notes reach people who then use them in negotiations, and whether the artist knew what would be shared.
 

@@ -5,7 +5,7 @@ chapter: 481
 title: "The Policy Shield"
 slug: "fractal2-entertainment-the-policy-shield"
 source_html: "library/fractal2/site/fractal2/entertainment/the-policy-shield.html"
-word_count: 3055
+word_count: 3061
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Procedural Legitimationstage 1
+- Procedural Legitimation stage 1
 
-- Form Gatekeepingstage 6
+- Form Gatekeeping stage 6
 
-- Jurisdictional Displacementstage 4
+- Jurisdictional Displacement stage 4
 
-- Documentation Extractionstage 6
+- Documentation Extraction stage 6
 
-- Capacity Dilutionstage 6
+- Capacity Dilution stage 6
 
-- Unilateral Resolutionstage 7
+- Unilateral Resolution stage 7
 
 Quick read 5 min · full pattern 13 min
 

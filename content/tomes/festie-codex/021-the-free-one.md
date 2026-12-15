@@ -5,7 +5,7 @@ chapter: 21
 title: "The Free One"
 slug: "the-free-one"
 source_html: "library/wook/the-free-one.html"
-word_count: 7265
+word_count: 7268
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Generous One","Track 01: The First Free One"]
 media_cue: null
 ---
@@ -652,8 +652,8 @@ The jar is back in his bag. The seal is on the water Yara carried herself. Chapt
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

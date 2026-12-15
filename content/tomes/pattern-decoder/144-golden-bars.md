@@ -5,7 +5,7 @@ chapter: 144
 title: "Golden Bars"
 slug: "golden-bars"
 source_html: "instruments/playbook/site/golden-bars.html"
-word_count: 1168
+word_count: 1176
 key_concepts: ["Safety first","What is Golden Bars?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A comfortable life with strings attached
 
 Station 16 of 50 on the Control over your life line.
 
-Code C 16Stage: HookStandard tactic T042
+Code C 16 Stage: Hook Standard tactic T042
 
 ## Safety first
 
@@ -148,17 +148,17 @@ Behavior Control hands out explicit rules about what you wear, where you go or w
 
 Isolation cuts your ties to others, while Golden Bars can leave your friendships intact.
 
-Forced DependencyOne person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
+Forced Dependency One person sets up a relationship or setting so the other cannot manage without their ongoing help, and then keeps it…
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Financial Dependence by DesignSetting up money, work and account access so that one person cannot manage alone, no matter how either person feels…
+Financial Dependence by Design Setting up money, work and account access so that one person cannot manage alone, no matter how either person feels…
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
 
-“I Know Best” Paternalism / Velvet Glove ControlOverriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
+“I Know Best” Paternalism / Velvet Glove Control Overriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
 
 ## Where this comes up in the books
 

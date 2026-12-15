@@ -5,7 +5,7 @@ chapter: 278
 title: "Policy as Proof"
 slug: "policy-as-proof"
 source_html: "instruments/playbook/site/policy-as-proof.html"
-word_count: 1137
+word_count: 1147
 key_concepts: ["What is Policy as Proof?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 34 of 61 on the Work, school and systems line.
 
-Code S 34Stage: ConfuseStandard tactic T179
+Code S 34 Stage: Confuse Standard tactic T179
 
 ## What is Policy as Proof?
 
@@ -142,18 +142,18 @@ Done-Deal Framing says a decision cannot be changed, whereas Policy as Proof say
 
 Language Laundering, Agent Erasure, Abstraction Escalation, Individualization of Systemic Issues and Diffusion of Responsibility each blur what happened or who answers for it. Policy as Proof points at a document and stops there.
 
-Abstraction EscalationA question about one specific harm is answered with broad statements about values, mission or culture, so the event…
+Abstraction Escalation A question about one specific harm is answered with broad statements about values, mission or culture, so the event…
 
-Agent ErasureAccounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
+Agent Erasure Accounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
 
-Captive ExpertiseAn outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
+Captive Expertise An outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
-Done-Deal FramingA decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
+Done-Deal Framing A decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
 
-Individualization of Systemic IssuesCalling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
+Individualization of Systemic Issues Calling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
 
-Language LaunderingCuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
+Language Laundering Cuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
 
-Solution TheaterA visible purchase, program, support service or announcement is presented as the fix, while the cause of the problem…
+Solution Theater A visible purchase, program, support service or announcement is presented as the fix, while the cause of the problem…

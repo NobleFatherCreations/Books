@@ -5,7 +5,7 @@ chapter: 119
 title: "False Reports"
 slug: "false-reports"
 source_html: "instruments/playbook/site/false-reports.html"
-word_count: 1104
+word_count: 1112
 key_concepts: ["Safety first","What is False Reports?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 56 of 61 on the Work, school and systems line.
 
-Code S 56Stage: ControlStandard tactic T221
+Code S 56 Stage: Control Standard tactic T221
 
 ## Safety first
 
@@ -150,17 +150,17 @@ Fabricated Evidence manufactures proof, such as a forged message. A false report
 
 Vague Allegations stays unspecific so nothing can be checked. A false report is usually specific enough for records to contradict it.
 
-LyingSaying something the speaker knows to be untrue so that another person will believe it and act on it.
+Lying Saying something the speaker knows to be untrue so that another person will believe it and act on it.
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-Vague Allegations with High ConsequencesHinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
+Vague Allegations with High Consequences Hinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Coordinated ReportingOrganized mass reporting of an account or post, often on false grounds, to get a platform to remove or restrict it.
+Coordinated Reporting Organized mass reporting of an account or post, often on false grounds, to get a platform to remove or restrict it.
 
 ## Where this comes up in the books
 

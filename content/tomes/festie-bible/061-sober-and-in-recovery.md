@@ -5,7 +5,7 @@ chapter: 61
 title: "S.O.B.E.R.: Sober & In Recovery Edition"
 slug: "sober-and-in-recovery"
 source_html: "library/festival/sober-and-in-recovery.html"
-word_count: 576
+word_count: 579
 key_concepts: ["The S.O.B.E.R. check","How the guide is built","Sentences to carry","The 9 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -82,8 +82,8 @@ You do not need a substance to be here and you never did. This guide is about th
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

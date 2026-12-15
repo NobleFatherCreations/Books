@@ -5,7 +5,7 @@ chapter: 291
 title: "Pseudo-Logic"
 slug: "pseudo-logic"
 source_html: "instruments/playbook/site/pseudo-logic.html"
-word_count: 985
+word_count: 992
 key_concepts: ["What is Pseudo-Logic?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 10 of 46 on the Twisting what is real line.
 
-Code T 10Stage: ConfuseStandard tactic T169
+Code T 10 Stage: Confuse Standard tactic T169
 
 ## What is Pseudo-Logic?
 
@@ -140,12 +140,12 @@ Moving Goalposts changes what would count as proof after you meet it, but here n
 
 This tactic answers your question with the claim itself, dressed up as a reason.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-Moving GoalpostsChanging what counts as success after you have met the standard that was set, so that you can never quite finish.
+Moving Goalposts Changing what counts as success after you have met the standard that was set, so that you can never quite finish.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Kafka TrappingTreating a person’s denial of an accusation as proof of guilt, so that no answer they give could ever clear them.
+Kafka Trapping Treating a person’s denial of an accusation as proof of guilt, so that no answer they give could ever clear them.
 
-Word SaladAnswering with long, looping language that never reaches a point, so the listener cannot pin anything down.
+Word Salad Answering with long, looping language that never reaches a point, so the listener cannot pin anything down.

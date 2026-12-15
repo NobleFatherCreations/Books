@@ -5,7 +5,7 @@ chapter: 460
 title: "The Long Con"
 slug: "fractal2-entertainment-the-long-con"
 source_html: "library/fractal2/site/fractal2/entertainment/the-long-con.html"
-word_count: 3249
+word_count: 3255
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Digital & Technological · 6 tactics
 
 in the music and entertainment industry
 
-- Social Mappingstage 5
+- Social Mapping stage 5
 
-- Social Engineeringstage 1
+- Social Engineering stage 1
 
-- Manufactured Intimacystage 1
+- Manufactured Intimacy stage 1
 
-- Platform Migrationstage 2
+- Platform Migration stage 2
 
-- Pig Butchering (Long-Con Digital Fraud)Pattern Decoder
+- Pig Butchering (Long-Con Digital Fraud) Pattern Decoder
 
-- Manufactured Urgencystage 2
+- Manufactured Urgency stage 2
 
 Quick read 5 min · full pattern 13 min
 

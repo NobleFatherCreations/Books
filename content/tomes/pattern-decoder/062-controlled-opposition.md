@@ -5,7 +5,7 @@ chapter: 62
 title: "Controlled Opposition"
 slug: "controlled-opposition"
 source_html: "instruments/playbook/site/controlled-opposition.html"
-word_count: 1073
+word_count: 1081
 key_concepts: ["What is Controlled Opposition?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Fake opponents who keep change from happening
 
 Station 11 of 25 on the Groups, cults and propaganda line.
 
-Code M 11Stage: ControlStandard tactic T269
+Code M 11 Stage: Control Standard tactic T269
 
 ## What is Controlled Opposition?
 
@@ -142,14 +142,14 @@ Here the speaker’s independence is what is hidden. Information cascades need n
 
 This pattern needs someone behind the scenes.
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
-Information CascadesA belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
+Information Cascades A belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Agent of Influence OperationsA public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
+Agent of Influence Operations A public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
 
-Weaponized Inclusion / Strategic ContainmentPlacing someone in a group or process where they stay visible but have little real influence, so being included…
+Weaponized Inclusion / Strategic Containment Placing someone in a group or process where they stay visible but have little real influence, so being included…

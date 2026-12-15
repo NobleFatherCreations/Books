@@ -5,7 +5,7 @@ chapter: 44
 title: "I’ll Show You Everything"
 slug: "rave-ill-show-you-everything"
 source_html: "library/festival/rave-ill-show-you-everything.html"
-word_count: 565
+word_count: 568
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — Build Your Own Map In The First Two Hours","The Move","Say This"]
 media_cue: null
 ---
@@ -90,8 +90,8 @@ Back to the R.A.V.E. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

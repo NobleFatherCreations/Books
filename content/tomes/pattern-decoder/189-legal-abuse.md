@@ -5,7 +5,7 @@ chapter: 189
 title: "Legal Abuse"
 slug: "legal-abuse"
 source_html: "instruments/playbook/site/legal-abuse.html"
-word_count: 1167
+word_count: 1175
 key_concepts: ["Safety first","What is Legal Abuse?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 38 of 50 on the Control over your life line.
 
-Code C 38Stage: DiscardStandard tactic T305
+Code C 38 Stage: Discard Standard tactic T305
 
 ## Safety first
 
@@ -154,14 +154,14 @@ Forced Submission presses a person directly for words, while Legal Abuse works t
 
 Filings damage mostly through cost and time, and may become public record. Stalking & Surveillance (Post-Separation) follows a person’s movements, but legal filings can arrive without any physical contact.
 
-Overcorrection DemandsOvercorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
+Overcorrection Demands Overcorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…

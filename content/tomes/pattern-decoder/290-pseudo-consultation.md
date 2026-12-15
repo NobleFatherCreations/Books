@@ -5,7 +5,7 @@ chapter: 290
 title: "Pseudo-Consultation"
 slug: "pseudo-consultation"
 source_html: "instruments/playbook/site/pseudo-consultation.html"
-word_count: 1105
+word_count: 1113
 key_concepts: ["What is Pseudo-Consultation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Asked for input after it was decided
 
 Station 21 of 61 on the Work, school and systems line.
 
-Code S 21Stage: ControlStandard tactic T267
+Code S 21 Stage: Control Standard tactic T267
 
 ## What is Pseudo-Consultation?
 
@@ -140,14 +140,14 @@ Tone policing answers your distress by calling it excessive. Pseudo-Consultation
 
 Legal threats name an authority to frighten you into silence, but here nobody threatens you, and the invitation to speak is the whole exchange. Only this one asks you to take part first and then points to your taking part afterward.
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
 
-Weaponized Inclusion / Strategic ContainmentPlacing someone in a group or process where they stay visible but have little real influence, so being included…
+Weaponized Inclusion / Strategic Containment Placing someone in a group or process where they stay visible but have little real influence, so being included…
 
-Manufactured ConsentSteering what the public sees and hears so that agreement with a decision looks like free choice when it was guided.
+Manufactured Consent Steering what the public sees and hears so that agreement with a decision looks like free choice when it was guided.
 
-TokenismIncluding one person, or a small number of people, from a group as a visible gesture. They are not given the voice or…
+Tokenism Including one person, or a small number of people, from a group as a visible gesture. They are not given the voice or…
 
-Moving-in-SilenceSettling a big matter that changes someone else’s life without telling or asking them, so they hear about it only when…
+Moving-in-Silence Settling a big matter that changes someone else’s life without telling or asking them, so they hear about it only when…

@@ -5,7 +5,7 @@ chapter: 218
 title: "Manufactured Destiny"
 slug: "manufactured-destiny"
 source_html: "instruments/playbook/site/manufactured-destiny.html"
-word_count: 1090
+word_count: 1097
 key_concepts: ["What is Manufactured Destiny?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 6 of 31 on the Love that hooks you line.
 
-Code L 06Stage: IdealizeStandard tactic T002
+Code L 06 Stage: Idealize Standard tactic T002
 
 ## What is Manufactured Destiny?
 
@@ -140,15 +140,15 @@ Exclusive Meaning is a claim about your bond with one person who understands you
 
 Destiny says the future is already settled and your hesitation cannot change it.
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Exclusive MeaningClaiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
+Exclusive Meaning Claiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-Premature ExclusivityPushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.
+Premature Exclusivity Pushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.
 
-Mystical ManipulationStaging events that look spontaneous or divine, like visions, healings or signs, to persuade members that a leader…
+Mystical Manipulation Staging events that look spontaneous or divine, like visions, healings or signs, to persuade members that a leader…
 
 ## Where this comes up in the books
 

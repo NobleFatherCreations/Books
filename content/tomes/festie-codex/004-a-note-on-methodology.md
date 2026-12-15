@@ -5,7 +5,7 @@ chapter: 4
 title: "A Note on Methodology"
 slug: "a-note-on-methodology"
 source_html: "library/wook/a-note-on-methodology.html"
-word_count: 337
+word_count: 340
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -78,8 +78,8 @@ Chapter 1
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

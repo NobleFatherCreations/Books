@@ -5,7 +5,7 @@ chapter: 156
 title: "Hoovering / Relief Bait"
 slug: "hoovering-relief-bait"
 source_html: "instruments/playbook/site/hoovering-relief-bait.html"
-word_count: 1157
+word_count: 1164
 key_concepts: ["Safety first","What is Hoovering / Relief Bait?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Pulling you back after you leave
 
 Station 2 of 31 on the Love that hooks you line.
 
-Code L 02Stage: HookStandard tactic T040
+Code L 02 Stage: Hook Standard tactic T040
 
 ## Safety first
 
@@ -146,15 +146,15 @@ Future Faking keeps you waiting inside a relationship that is still going, using
 
 Love Bombing floods a new connection with praise. Conditional Love is affection offered only for compliance within the relationship, with no break required.
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Ghosting as ControlCutting off all contact with no explanation and then returning later, leaving the other person with questions they…
+Ghosting as Control Cutting off all contact with no explanation and then returning later, leaving the other person with questions they…
 
 ## Where this comes up in the books
 

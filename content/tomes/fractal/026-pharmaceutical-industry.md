@@ -5,7 +5,7 @@ chapter: 26
 title: "Pharmaceutical Industry"
 slug: "pharmaceutical-industry"
 source_html: "library/fractal/pharmaceutical-industry.html"
-word_count: 6581
+word_count: 6584
 key_concepts: ["In plain words","The Narrative — from the inside","Stage 1: Idealize","01 · Love Bombing","02 · Weaponized Generosity","Stage 2: Hook","03 · Future Faking","04 · Hoovering"]
 media_cue: null
 ---
@@ -388,8 +388,8 @@ Civilizational. The pharmaceutical industry's ultimate plausible deniability is 
 
 ## Keep reading in the library
 
-- The FractureThe who: where roughly $50 trillion went, with 195 public-record sources
+- The Fracture The who: where roughly $50 trillion went, with 195 public-record sources
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

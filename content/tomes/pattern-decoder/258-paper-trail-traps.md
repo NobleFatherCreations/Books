@@ -5,7 +5,7 @@ chapter: 258
 title: "Paper-Trail Traps"
 slug: "paper-trail-traps"
 source_html: "instruments/playbook/site/paper-trail-traps.html"
-word_count: 1095
+word_count: 1102
 key_concepts: ["Safety first","What is Paper-Trail Traps?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 7 of 61 on the Work, school and systems line.
 
-Code S 07Stage: ControlStandard tactic T212
+Code S 07 Stage: Control Standard tactic T212
 
 ## Safety first
 
@@ -148,15 +148,15 @@ Lying by Omission shapes one account by what it leaves out, while here the omiss
 
 Here there is plenty, and the problem is what it adds up to.
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…
 
-Vague Allegations with High ConsequencesHinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
+Vague Allegations with High Consequences Hinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
 
-Context CollapseSaving a person’s messages, posts or remarks without their context, then bringing them out later at the moment they…
+Context Collapse Saving a person’s messages, posts or remarks without their context, then bringing them out later at the moment they…
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
 ## Where this comes up in the books
 

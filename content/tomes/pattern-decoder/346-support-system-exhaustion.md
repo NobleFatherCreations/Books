@@ -5,7 +5,7 @@ chapter: 346
 title: "Support System Exhaustion"
 slug: "support-system-exhaustion"
 source_html: "instruments/playbook/site/support-system-exhaustion.html"
-word_count: 1190
+word_count: 1200
 key_concepts: ["Safety first","What is Support System Exhaustion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 12 of 22 on the Turning people against you line.
 
-Code P 12Stage: IsolateStandard tactic T203
+Code P 12 Stage: Isolate Standard tactic T203
 
 ## Safety first
 
@@ -156,18 +156,18 @@ Plausible Deniability and Ambiguity as Weapon / Strategic Ambiguity provide cove
 
 Support System Exhaustion uses help itself, repeated until it stops helping.
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-OstracismA person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
+Ostracism A person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
 
-Plausible DeniabilitySomeone acts in ways that can always be explained as concern, policy or accident, so no single incident can be called…
+Plausible Deniability Someone acts in ways that can always be explained as concern, policy or accident, so no single incident can be called…
 
-Silent CoalitionsA group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
+Silent Coalitions A group leaving one person out through many small, deniable slights, so no single clear incident ever stands out.
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…

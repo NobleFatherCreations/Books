@@ -5,7 +5,7 @@ chapter: 442
 title: "The Gamification Trap"
 slug: "fractal2-entertainment-the-gamification-trap"
 source_html: "library/fractal2/site/fractal2/entertainment/the-gamification-trap.html"
-word_count: 3114
+word_count: 3120
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Digital & Technological · 6 tactics
 
 in the music and entertainment industry
 
-- Variable Reward Schedulingstage 3
+- Variable Reward Scheduling stage 3
 
-- Streak Architecturestage 2
+- Streak Architecture stage 2
 
-- Progress Gamificationstage 2
+- Progress Gamification stage 2
 
-- Intrinsic Motivation Displacementstage 6
+- Intrinsic Motivation Displacement stage 6
 
-- Engagement-Learning Conflationstage 6
+- Engagement-Learning Conflation stage 6
 
-- A/B Tested Behavioral EngineeringPattern Decoder
+- A/B Tested Behavioral Engineering Pattern Decoder
 
 Quick read 6 min · full pattern 12 min
 

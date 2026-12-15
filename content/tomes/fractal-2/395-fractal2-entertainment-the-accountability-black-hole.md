@@ -5,7 +5,7 @@ chapter: 395
 title: "The Accountability Black Hole"
 slug: "fractal2-entertainment-the-accountability-black-hole"
 source_html: "library/fractal2/site/fractal2/entertainment/the-accountability-black-hole.html"
-word_count: 3878
+word_count: 3885
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Accountability Evasion · 7 tactics
 
 in the music and entertainment industry
 
-- Diffusion of Responsibilitystage 4
+- Diffusion of Responsibility stage 4
 
-- Plausible Deniabilitystage 5
+- Plausible Deniability stage 5
 
-- Process Exhaustionstage 6
+- Process Exhaustion stage 6
 
-- HR Shieldingstage 6
+- HR Shielding stage 6
 
-- Confidentiality as Weaponstage 6
+- Confidentiality as Weapon stage 6
 
-- Pseudo-Consultationstage 6
+- Pseudo-Consultation stage 6
 
-- Paper-Trail Trapsstage 6
+- Paper-Trail Traps stage 6
 
 Quick read 7 min · full pattern 16 min
 

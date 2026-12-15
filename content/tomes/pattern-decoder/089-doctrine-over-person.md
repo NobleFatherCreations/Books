@@ -5,7 +5,7 @@ chapter: 89
 title: "Doctrine Over Person"
 slug: "doctrine-over-person"
 source_html: "instruments/playbook/site/doctrine-over-person.html"
-word_count: 1099
+word_count: 1107
 key_concepts: ["Safety first","What is Doctrine Over Person?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Told your own experience is wrong
 
 Station 4 of 25 on the Groups, cults and propaganda line.
 
-Code M 04Stage: ControlStandard tactic T272
+Code M 04 Stage: Control Standard tactic T272
 
 ## Safety first
 
@@ -144,17 +144,17 @@ Sacred Science protects the doctrine from outside testing. Doctrine over person 
 
 Milieu Control restricts what you can see and who you can speak to, but not what you conclude. Bounded Choice shapes which options feel real, while this one discounts what you have already lived.
 
-Sacred ScienceTreating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
+Sacred Science Treating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
 
-Milieu ControlA group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
+Milieu Control A group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
 
-Choice RestrictionSomeone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
+Choice Restriction Someone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Thought ControlControlling the words, explanations and conclusions a person may use, so doubt is labeled a symptom and only one…
+Thought Control Controlling the words, explanations and conclusions a person may use, so doubt is labeled a symptom and only one…
 
-Charismatic Authority DependenceMaking a single leader the only trusted source of truth, meaning and safety, so that winning the leader’s approval…
+Charismatic Authority Dependence Making a single leader the only trusted source of truth, meaning and safety, so that winning the leader’s approval…
 
 ## Where this comes up in the books
 

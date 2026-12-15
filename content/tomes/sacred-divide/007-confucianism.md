@@ -5,7 +5,7 @@ chapter: 7
 title: "Confucianism"
 slug: "confucianism"
 source_html: "library/faith/confucianism.html"
-word_count: 17849
+word_count: 17982
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,17 +66,17 @@ The whole page on one screen: how big Confucianism is, who sits at the top, how 
 
 ### Disclosure scorecard
 
-- Accounts publishedNot assessable
+- Accounts published Not assessable
 
-- Leaders' payNot assessable
+- Leaders' pay Not assessable
 
-- Safeguarding policyNot assessable
+- Safeguarding policy Not assessable
 
-- Police firstNot assessable
+- Police first Not assessable
 
-- Removal procedureNot assessable
+- Removal procedure Not assessable
 
-- Replies on recordNot assessable
+- Replies on record Not assessable
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
@@ -108,7 +108,7 @@ At 11:20 he sits on the edge of the bed with his phone. He wants to say to someb
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -148,7 +148,7 @@ Sources for this section: 6
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Remonstrance (respectful correction of someone in authority) with erring parents is in the Analects (the collected sayings of Confucius). Why is the duty to obey usually taught and the duty to correct rarely taught? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Remonstrance (respectful correction of someone in authority) with erring parents is in the Analects (the collected sayings of Confucius). Why is the duty to obey usually taught and the duty to correct rarely taught? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -166,7 +166,7 @@ Some of that correction is already on the record in law. South Korea's Constitut
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -184,25 +184,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 551–479 BCEConfucius teaches in the state of LuAn ethic of reciprocal duty — including a superior's duty to be worthy of obedience.
+- 551–479 BCE Confucius teaches in the state of Lu An ethic of reciprocal duty — including a superior's duty to be worthy of obedience.
 
-- 4th–3rd c. BCEMencius and Xunzi (a rival Confucian thinker) develop rival readingsMencius asserts the right to remonstrate and even to depose an unworthy ruler — the tradition's own anti-authoritarian resource.
+- 4th–3rd c. BCE Mencius and Xunzi (a rival Confucian thinker) develop rival readings Mencius asserts the right to remonstrate and even to depose an unworthy ruler — the tradition's own anti-authoritarian resource.
 
-- 136 BCEHan dynasty establishes Confucian classics as state orthodoxyAn ethic becomes a licensing exam for political power.
+- 136 BCE Han dynasty establishes Confucian classics as state orthodoxy An ethic becomes a licensing exam for political power.
 
-- 605–1905 CEImperial examination systemFor 1,300 years, memorizing a canon is the only route to status — the most durable ideological monopoly in history.
+- 605–1905 CE Imperial examination system For 1,300 years, memorizing a canon is the only route to status — the most durable ideological monopoly in history.
 
-- 960–1279Neo-Confucian synthesis (Zhu Xi, the Song dynasty philosopher who systematized it); lineage halls (clan ancestral halls) and clan rules formalizeFamily hierarchy is codified as cosmic order; ancestor ritual becomes household law.
+- 960–1279 Neo-Confucian synthesis (Zhu Xi, the Song dynasty philosopher who systematized it); lineage halls (clan ancestral halls) and clan rules formalize Family hierarchy is codified as cosmic order; ancestor ritual becomes household law.
 
-- 1300–1900Spread to Korea, Japan, Vietnam; widow chastity cults; footbinding culturally entrenchedGender control intensifies far beyond anything in the founding texts. ACADEMIC SOURCE
+- 1300–1900 Spread to Korea, Japan, Vietnam; widow chastity cults; footbinding culturally entrenched Gender control intensifies far beyond anything in the founding texts. ACADEMIC SOURCE
 
-- 1905–1919Exams abolished; New Culture Movement (the early twentieth-century reform movement against traditional culture) attacks Confucianism as feudalModernizers identify filial hierarchy as the machinery of oppression.
+- 1905–1919 Exams abolished; New Culture Movement (the early twentieth-century reform movement against traditional culture) attacks Confucianism as feudal Modernizers identify filial hierarchy as the machinery of oppression.
 
-- 1949–1976PRC (People's Republic of China) campaigns against Confucianism, peaking in the Cultural Revolution (the 1966–1976 political campaign against traditional culture)A tradition of deference is itself violently suppressed.
+- 1949–1976 PRC (People's Republic of China) campaigns against Confucianism, peaking in the Cultural Revolution (the 1966–1976 political campaign against traditional culture) A tradition of deference is itself violently suppressed.
 
-- 1980s–2000s'Asian values' discourse; Confucius Institutes (Chinese language and culture centers abroad) founded 2004Filial and harmony language redeployed for state legitimacy and soft power. ACADEMIC SOURCE
+- 1980s–2000s 'Asian values' discourse; Confucius Institutes (Chinese language and culture centers abroad) founded 2004 Filial and harmony language redeployed for state legitimacy and soft power. ACADEMIC SOURCE
 
-- 2010s–presentOfficial promotion of filial piety and 'harmonious society'; elder-care lawDuty toward parents becomes enforceable state policy. OFFICIAL POLICY · PRC elderly rights law
+- 2010s–present Official promotion of filial piety and 'harmonious society'; elder-care law Duty toward parents becomes enforceable state policy. OFFICIAL POLICY · PRC elderly rights law
 
 ### Moments in the room
 
@@ -244,9 +244,9 @@ Stream | Where | On this page's questions
 
 Classical | China | The stream rests on Confucius, Mencius and Xunzi, and it became state orthodoxy from 136 BCE 1.
 
-Neo-Confucian | China, then Korea, Japan and Vietnam | Zhu Xi's synthesis became the basis of the civil-service examinations, which ran until 1905 12
+Neo-Confucian | China, then Korea, Japan and Vietnam | Zhu Xi's synthesis became the basis of the civil-service examinations, which ran until 1905 1 2
 
-Korean Confucianism | Korea | Korean Confucianism shaped family law, through the family-head (hoju) system and the same-clan marriage ban, until the courts struck both down 91011.
+Korean Confucianism | Korea | Korean Confucianism shaped family law, through the family-head (hoju) system and the same-clan marriage ban, until the courts struck both down 9 10 11.
 
 Ceremonial lineage | Taiwan | A descendant of Confucius holds a ceremonial office created in 1935 4
 
@@ -330,7 +330,7 @@ Country | What the law does | What happened
 
 China | The 2013 elderly-rights law requires adult children to visit and attend to the "spiritual needs" of parents over 60 3 | In the first case, a Wuxi court ordered a couple to visit the woman's 77-year-old mother at least once every two months and on at least two national holidays 12
 
-South Korea — family head | The hoju system made a man the legal head of every family 10 | The Constitutional Court found it unconstitutional on 3 February 2005 16; the National Assembly repealed it in March 2005 10, and it was replaced by individual registration on 1 January 2008 1011
+South Korea — family head | The hoju system made a man the legal head of every family 10 | The Constitutional Court found it unconstitutional on 3 February 2005 16; the National Assembly repealed it in March 2005 10, and it was replaced by individual registration on 1 January 2008 10 11
 
 South Korea — marriage | Article 809 banned marriage between people of the same surname and clan origin 9 | The Constitutional Court overturned the ban in July 1997 9
 
@@ -386,7 +386,7 @@ Hidden. Not recorded on this page.
 
 Confucianism has no donation economy of its own; its costs are paid in family labour, deference and life choices (see Money above).
 
-- Eldercare by law (China): adult children who neglect parents can be ordered by a court to visit 312.
+- Eldercare by law (China): adult children who neglect parents can be ordered by a court to visit 3 12.
 
 - Confucius Institutes: Confucius Institutes first opened in 2004 7. Until 2020 they were overseen and funded in part by Hanban, an office affiliated with the PRC Ministry of Education, which was renamed the Center for Language Education and Cooperation in 2020; in the United States the number fell from about 100 to fewer than five by July 2023 17.
 
@@ -504,11 +504,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 1Cultural 29
+Codified 1 Cultural 29
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingCultural4HooveringCultural5DevaluationCultural6GaslightingCultural7Double BindCultural8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCodified27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Cultural 4 Hoovering Cultural 5 Devaluation Cultural 6 Gaslighting Cultural 7 Double Bind Cultural 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Codified 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1496,7 +1496,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1576,7 +1576,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2005–2008
 
-- what: Women's-rights activists and the National Human Rights Commission challenged the hoju system, which made a man the legal head of each family 1011.
+- what: Women's-rights activists and the National Human Rights Commission challenged the hoju system, which made a man the legal head of each family 10 11.
 
 - record: Constitutional Court of Korea, 3 February 2005 16; National Assembly repeal, March 2005 10; National Human Rights Commission opinion, 2003 11
 
@@ -1680,15 +1680,15 @@ The same tradition under different governments. What a person raised in it can s
 
 - apex: There is no apex.
 
-- law: The Civil Code was reformed after court rulings 910.
+- law: The Civil Code was reformed after court rulings 9 10.
 
-- documented: The 1997 and 2005 rulings are documented 910.
+- documented: The 1997 and 2005 rulings are documented 9 10.
 
 - exit: —
 
-- regulator: The Constitutional Court acted as regulator 910.
+- regulator: The Constitutional Court acted as regulator 9 10.
 
-- tell: Family law shaped by Confucian practice, the family-head system and the same-clan marriage ban, was taken apart by the country's own courts 910.
+- tell: Family law shaped by Confucian practice, the family-head system and the same-clan marriage ban, was taken apart by the country's own courts 9 10.
 
 ### Taiwan
 
@@ -1796,7 +1796,7 @@ You can honor your parents and decline to be governed by them. You can care for 
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1862,11 +1862,11 @@ Practical guidance, not legal advice.
 
 - There is no membership to leave; the pressure comes from family expectations about care, marriage and career.
 
-- In China, the law can require you to visit your parents 312.
+- In China, the law can require you to visit your parents 3 12.
 
 - If family pressure becomes abuse or forced marriage, use specialist help 14.
 
-- Find support from services for people leaving religious or cultural control 1315.
+- Find support from services for people leaving religious or cultural control 13 15.
 
 Why this matters to you
 

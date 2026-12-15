@@ -5,7 +5,7 @@ chapter: 13
 title: "Capture & Attachment"
 slug: "fractal-entertainment-family-capture-and-attachment"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/family-capture-and-attachment.html"
-word_count: 880
+word_count: 906
 key_concepts: []
 media_cue: null
 ---
@@ -22,28 +22,28 @@ The sector has beautiful words for all of it. Discovery. A shot. Development. We
 
 So the work of this category is the work of the threshold. Slow the timeline. Ask for the draft and the date by which an answer is needed, in writing. Find advice that is not connected to the person making the offer. Write down what was promised in the room, and send it back as a short message so it can be corrected. None of this assumes bad faith. A good partner will welcome all of it, and a hard bargain can survive daylight. The pattern worth learning to recognize is the one that cannot.
 
-- GroomingGrooming is the sequence where attention, access and apparent specialness are staged to lower someone's guard, test what they will tolerate, and build an attachment later used to steer…7 tactics · safety note
+- Grooming Grooming is the sequence where attention, access and apparent specialness are staged to lower someone's guard, test what they will tolerate, and build an attachment later used to steer… 7 tactics · safety note
 
-- The Trauma Bond EngineThe Trauma Bond Engine is the sequence where each experience of harm or withdrawal is followed by enough warmth to deepen attachment, using Intermittent Reinforcement, Trauma Bonding…7 tactics · safety note
+- The Trauma Bond Engine The Trauma Bond Engine is the sequence where each experience of harm or withdrawal is followed by enough warmth to deepen attachment, using Intermittent Reinforcement, Trauma Bonding… 7 tactics · safety note
 
-- The Savior TrapThe Savior Trap is the sequence where a crisis and an appeal to competence are used to draw a skilled person into open-ended unpaid work, using The Rescue Hook, Premature Vulnerability…6 tactics
+- The Savior Trap The Savior Trap is the sequence where a crisis and an appeal to competence are used to draw a skilled person into open-ended unpaid work, using The Rescue Hook, Premature Vulnerability… 6 tactics
 
-- The Compliment TrapThe Compliment Trap is the sequence where elevation and diminishment are alternated so that one person's approval becomes the measure of another's worth, using Pedestal Ploy, Negging…5 tactics
+- The Compliment Trap The Compliment Trap is the sequence where elevation and diminishment are alternated so that one person's approval becomes the measure of another's worth, using Pedestal Ploy, Negging… 5 tactics
 
-- Bait and SwitchBait and Switch is the sequence where what was promised bears little resemblance to what is delivered, but the substitution is staged slowly enough that by the time the gap is visible…5 tactics
+- Bait and Switch Bait and Switch is the sequence where what was promised bears little resemblance to what is delivered, but the substitution is staged slowly enough that by the time the gap is visible… 5 tactics
 
-- Emotional Debt SpiralThe Emotional Debt Spiral is the sequence where every gift becomes a debt, every debt requires gratitude, and unmet expectations generate guilt, using Loan-Sharking Gifts, Favor Debt…6 tactics
+- Emotional Debt Spiral The Emotional Debt Spiral is the sequence where every gift becomes a debt, every debt requires gratitude, and unmet expectations generate guilt, using Loan-Sharking Gifts, Favor Debt… 6 tactics
 
-- The Gratitude PrisonThe Gratitude Prison is the sequence where continuous thankfulness becomes the price of belonging and any complaint is met with a recital of what has been done, using Loan-Sharking Gifts…6 tactics
+- The Gratitude Prison The Gratitude Prison is the sequence where continuous thankfulness becomes the price of belonging and any complaint is met with a recital of what has been done, using Loan-Sharking Gifts… 6 tactics
 
-- The False Safe HarborThe False Safe Harbor is the sequence where one person or group becomes a performer's only source of comfort and safety, and then uses that dependency to return them to the source of harm…6 tactics · safety note
+- The False Safe Harbor The False Safe Harbor is the sequence where one person or group becomes a performer's only source of comfort and safety, and then uses that dependency to return them to the source of harm… 6 tactics · safety note
 
-- The Allocation Scarcity EngineThe Allocation Scarcity Engine is the sequence where a person is told they are receiving rare access to something others are competing for, backed by demand and an anchor party that cannot…6 tactics
+- The Allocation Scarcity Engine The Allocation Scarcity Engine is the sequence where a person is told they are receiving rare access to something others are competing for, backed by demand and an anchor party that cannot… 6 tactics
 
-- The Mirror HookThe Mirror Hook is the sequence where a persona that appears to fit the target arrives, matches their pace and then sets it, offers curated disclosures that invite theirs, and asks for…6 tactics
+- The Mirror Hook The Mirror Hook is the sequence where a persona that appears to fit the target arrives, matches their pace and then sets it, offers curated disclosures that invite theirs, and asks for… 6 tactics
 
-- The BenchThe Bench is the sequence where a musician is kept available but never chosen, using Bread-crumbing, Anchoring to Peak Moments, Triangulation, Replacement Display and Orbiting to convert…5 tactics
+- The Bench The Bench is the sequence where a musician is kept available but never chosen, using Bread-crumbing, Anchoring to Peak Moments, Triangulation, Replacement Display and Orbiting to convert… 5 tactics
 
-- The Crisis CovenantThe Crisis Covenant is the sequence where a crisis, real or inflated, bonds people through shared urgency, "we" language seals an alliance, shared secrets make them complicit, speaking…5 tactics
+- The Crisis Covenant The Crisis Covenant is the sequence where a crisis, real or inflated, bonds people through shared urgency, "we" language seals an alliance, shared secrets make them complicit, speaking… 5 tactics
 
-- The Soft SellThe Soft Sell is the sequence where a tiny first ask is made to seem too small to refuse, extras are added before the offer can be weighed, confusing terms are followed by a reassuring…6 tactics
+- The Soft Sell The Soft Sell is the sequence where a tiny first ask is made to seem too small to refuse, extras are added before the offer can be weighed, confusing terms are followed by a reassuring… 6 tactics

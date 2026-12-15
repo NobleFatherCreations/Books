@@ -5,7 +5,7 @@ chapter: 496
 title: "The Silence Training"
 slug: "fractal2-entertainment-the-silence-training"
 source_html: "library/fractal2/site/fractal2/entertainment/the-silence-training.html"
-word_count: 3079
+word_count: 3086
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Punishment of Voicestage 3
+- Punishment of Voice stage 3
 
-- Public Shamingstage 7
+- Public Shaming stage 7
 
-- Reward of CompliancePattern Decoder
+- Reward of Compliance Pattern Decoder
 
-- Social Proofstage 4
+- Social Proof stage 4
 
-- Fear Installationstage 6
+- Fear Installation stage 6
 
-- Self-CensorshipPattern Decoder
+- Self-Censorship Pattern Decoder
 
-- Chilling EffectPattern Decoder
+- Chilling Effect Pattern Decoder
 
 Quick read 6 min · full pattern 13 min
 

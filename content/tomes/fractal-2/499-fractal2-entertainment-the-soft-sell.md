@@ -5,7 +5,7 @@ chapter: 499
 title: "The Soft Sell"
 slug: "fractal2-entertainment-the-soft-sell"
 source_html: "library/fractal2/site/fractal2/entertainment/the-soft-sell.html"
-word_count: 2887
+word_count: 2893
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Capture & Attachment · 6 tactics
 
 in the music and entertainment industry
 
-- Legitimizing Paltry Contributionsstage 2
+- Legitimizing Paltry Contributions stage 2
 
-- That's-Not-Allstage 2
+- That's-Not-All stage 2
 
-- Disrupt-Then-Reframestage 2
+- Disrupt-Then-Reframe stage 2
 
-- Forced Continuitystage 2
+- Forced Continuity stage 2
 
-- Persistent Naggingstage 2
+- Persistent Nagging stage 2
 
-- Sunk Cost Exploitationstage 2
+- Sunk Cost Exploitation stage 2
 
 Quick read 5 min · full pattern 12 min
 

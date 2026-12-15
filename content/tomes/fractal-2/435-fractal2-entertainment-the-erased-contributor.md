@@ -5,7 +5,7 @@ chapter: 435
 title: "The Erased Contributor"
 slug: "fractal2-entertainment-the-erased-contributor"
 source_html: "library/fractal2/site/fractal2/entertainment/the-erased-contributor.html"
-word_count: 3254
+word_count: 3260
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Institutional & Systemic · 6 tactics
 
 in the music and entertainment industry
 
-- Interruption Patternsstage 5
+- Interruption Patterns stage 5
 
-- Credit Theftstage 3
+- Credit Theft stage 3
 
-- Credit Launderingstage 3
+- Credit Laundering stage 3
 
-- Polite Hostile" Environmentsstage 5
+- Polite Hostile" Environments stage 5
 
-- MobbingPattern Decoder
+- Mobbing Pattern Decoder
 
-- Performance Framework Manipulationstage 3
+- Performance Framework Manipulation stage 3
 
 Quick read 5 min · full pattern 14 min
 

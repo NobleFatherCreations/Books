@@ -5,7 +5,7 @@ chapter: 139
 title: "Gaslighting"
 slug: "gaslighting"
 source_html: "instruments/playbook/site/gaslighting.html"
-word_count: 1163
+word_count: 1173
 key_concepts: ["What is Gaslighting?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Making you doubt your own memory
 
 Station 2 of 46 on the Twisting what is real line.
 
-Code T 02Pattern
+Code T 02 Pattern
 
 ## What is Gaslighting?
 
@@ -36,15 +36,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Gaslighting is an umbrella name for several tactics. It is made of these tactics:
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Revisionist HistoryChanging the agreed account of past events so it matches the story someone prefers now, even though others clearly…
+Revisionist History Changing the agreed account of past events so it matches the story someone prefers now, even though others clearly…
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…
 
 ## Signs it might be this
 
@@ -150,13 +150,13 @@ Countering puts forward a rival version of events to win a point; gaslighting we
 
 Selective Memory is forgetting convenient facts, often passively, while gaslighting asserts the facts did not occur. If the live question is ‘did this happen at all?’, you are closer to gaslighting than to the others.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Meta-GaslightingAnswering a person’s naming of a harmful pattern by denying it and suggesting that naming it is itself the harm.
+Meta-Gaslighting Answering a person’s naming of a harmful pattern by denying it and suggesting that naming it is itself the harm.
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
 ## Where this comes up in the books
 

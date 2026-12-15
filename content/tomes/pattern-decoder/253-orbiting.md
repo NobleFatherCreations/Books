@@ -5,7 +5,7 @@ chapter: 253
 title: "Orbiting"
 slug: "orbiting"
 source_html: "instruments/playbook/site/orbiting.html"
-word_count: 925
+word_count: 930
 key_concepts: ["What is Orbiting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 27 of 31 on the Love that hooks you line.
 
-Code L 27Stage: ReplaceStandard tactic T321
+Code L 27 Stage: Replace Standard tactic T321
 
 ## What is Orbiting?
 
@@ -140,8 +140,8 @@ Orbiting keeps the past present by watching from a distance. Hoovering / Relief 
 
 Location Tracking monitors where you physically are and is a safety matter. Ordinary friendly following after a mutual ending has no hook in it.
 
-Accountability ResetA change of leader, name or program is treated as a fresh start, so earlier promises and failures no longer count…
+Accountability Reset A change of leader, name or program is treated as a fresh start, so earlier promises and failures no longer count…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.

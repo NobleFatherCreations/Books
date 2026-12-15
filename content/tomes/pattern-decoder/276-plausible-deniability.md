@@ -5,7 +5,7 @@ chapter: 276
 title: "Plausible Deniability"
 slug: "plausible-deniability"
 source_html: "instruments/playbook/site/plausible-deniability.html"
-word_count: 1193
+word_count: 1200
 key_concepts: ["Safety first","What is Plausible Deniability?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 1 of 26 on the Dodging blame line.
 
-Code B 01Stage: IsolateStandard tactic T190
+Code B 01 Stage: Isolate Standard tactic T190
 
 ## Safety first
 
@@ -148,15 +148,15 @@ Denial says the act did not happen; here the act is admitted and given a good re
 
 Blame-Shifting places the fault on you; here nobody is at fault, because the explanation says nothing went wrong.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-Dog Whistling / Coded SignalingWords that sound ordinary to most listeners but carry a second, often threatening or exclusionary message for people…
+Dog Whistling / Coded Signaling Words that sound ordinary to most listeners but carry a second, often threatening or exclusionary message for people…
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 398
 title: "The Algorithmic Sorting Machine"
 slug: "fractal2-entertainment-the-algorithmic-sorting-machine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-algorithmic-sorting-machine.html"
-word_count: 2873
+word_count: 2879
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Digital & Technological · 6 tactics
 
 in the music and entertainment industry
 
-- Data Point Extractionstage 6
+- Data Point Extraction stage 6
 
-- Algorithmic Profilingstage 2
+- Algorithmic Profiling stage 2
 
-- Intervention Channelingstage 6
+- Intervention Channeling stage 6
 
-- Confirmation Feedback Loopstage 4
+- Confirmation Feedback Loop stage 4
 
-- Track Solidificationstage 6
+- Track Solidification stage 6
 
-- Demographic Patterningstage 2
+- Demographic Patterning stage 2
 
 Quick read 5 min · full pattern 12 min
 

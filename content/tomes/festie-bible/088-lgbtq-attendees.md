@@ -5,7 +5,7 @@ chapter: 88
 title: "P.R.I.D.E.: LGBTQ+ Attendees Edition"
 slug: "lgbtq-attendees"
 source_html: "library/festival/lgbtq-attendees.html"
-word_count: 502
+word_count: 505
 key_concepts: ["The P.R.I.D.E. check","How the guide is built","Sentences to carry","The 14 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -90,8 +90,8 @@ Festival spaces can be liberating AND they can be predatory. Know the difference
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -5,7 +5,7 @@ chapter: 6
 title: "The gradient"
 slug: "the-gradient"
 source_html: "library/scale/index.html#BODIES[5]"
-word_count: 509
+word_count: 515
 key_concepts: ["What separates the positions","Why inflation costs you","The other direction, because it cuts both ways"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ A reader who owns two words — fine and abuse — will describe an enormous ran
 
 Here is the missing middle.
 
-rudethoughtlessinconsiderateunkindharmfulcontrollingabusive
+rude thoughtless inconsiderate unkind harmful controlling abusive
 
 Seven positions, not two. They are not the same thing, they do not warrant the same response, and flattening them is the most common calibration failure there is.
 

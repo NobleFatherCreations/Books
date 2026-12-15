@@ -5,7 +5,7 @@ chapter: 133
 title: "Forced Teaming"
 slug: "forced-teaming"
 source_html: "instruments/playbook/site/forced-teaming.html"
-word_count: 1047
+word_count: 1055
 key_concepts: ["What is Forced Teaming?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A ‘we’ you never agreed to
 
 Station 51 of 53 on the Guilt, pressure and fear line.
 
-Code G 51Stage: IdealizeStandard tactic T004
+Code G 51 Stage: Idealize Standard tactic T004
 
 ## What is Forced Teaming?
 
@@ -138,17 +138,17 @@ Before taking on shared work, ask for roles, deadlines and decision rights in wr
 
 Triangulation brings in a third voice as proof, and forced teaming needs only the word ‘we’. Flying Monkeys carry out someone’s wishes on their behalf, whereas forced teaming makes you the one expected to carry them.
 
-“We’re Family” ErasureUsing family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
+“We’re Family” Erasure Using family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-False Consensus / Social Proof PressureSomeone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
+False Consensus / Social Proof Pressure Someone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
 
-Social EngineeringGetting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
+Social Engineering Getting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
 
-“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+“Polite Hostile” Environments A workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
 
 ## Where this comes up in the books
 

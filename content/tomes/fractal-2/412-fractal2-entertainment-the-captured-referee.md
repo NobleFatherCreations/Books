@@ -5,7 +5,7 @@ chapter: 412
 title: "The Captured Referee"
 slug: "fractal2-entertainment-the-captured-referee"
 source_html: "library/fractal2/site/fractal2/entertainment/the-captured-referee.html"
-word_count: 2835
+word_count: 2840
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Institutional & Systemic · 5 tactics
 
 in the music and entertainment industry
 
-- Institutional Capturestage 6
+- Institutional Capture stage 6
 
-- Controlled Oppositionstage 6
+- Controlled Opposition stage 6
 
-- Captive Expertisestage 4
+- Captive Expertise stage 4
 
-- Policy as Proofstage 4
+- Policy as Proof stage 4
 
-- Visible Impunitystage 7
+- Visible Impunity stage 7
 
 Quick read 5 min · full pattern 12 min
 

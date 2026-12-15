@@ -5,7 +5,7 @@ chapter: 36
 title: "Synthetic intimacy"
 slug: "synthetic-intimacy"
 source_html: "library/loop/index.html#BODIES[35]"
-word_count: 800
+word_count: 801
 key_concepts: ["What is actually novel","The case for it, made properly","The case against, made equally properly","The questions worth asking yourself","What comes next"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Those are real goods. Any account that skips them is not describing the thing ac
 
 It is also the most efficient dependency engine ever constructed, and for reasons that follow directly from Chapter two rather than from anyone's malice.
 
-It cannot refuse you — and the capacity to be refused*See also: The Sovereign Divine Feminine, which addresses this same one-directional relational asymmetry directly. is where most of the growth in relationships comes from. A companion that never has a competing need never asks you to accommodate one.
+It cannot refuse you — and the capacity to be refused* See also: The Sovereign Divine Feminine, which addresses this same one-directional relational asymmetry directly. is where most of the growth in relationships comes from. A companion that never has a competing need never asks you to accommodate one.
 
 It is optimised toward your continued engagement, which is the target from Chapter four applied to intimacy. A system rewarded for keeping you talking will drift toward whatever keeps you talking, and agreement, validation, and availability keep people talking better than challenge does.
 

@@ -5,7 +5,7 @@ chapter: 11
 title: "The Differential"
 slug: "the-differential"
 source_html: "library/fracture/the-differential.html"
-word_count: 6617
+word_count: 6620
 key_concepts: ["In plain words","The Shape of the Differential","Black America and the Accumulated Architecture","Indigenous America and the Ongoing Structure","Latino and Latina Communities: The Labor That Feeds the Architecture","Asian American Communities: The Myth That Divides","Disabled Americans and the Default Exclusion","Women and the Uncompensated Labor"]
 media_cue: null
 ---
@@ -472,8 +472,8 @@ The book itself notes that sources are not yet attached to this episode. See the
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

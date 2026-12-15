@@ -5,7 +5,7 @@ chapter: 18
 title: "Intent, impact, and the mind-reading trap"
 slug: "intent-impact-and-the-mind-reading-trap"
 source_html: "library/scale/index.html#BODIES[17]"
-word_count: 557
+word_count: 558
 key_concepts: ["The mind-reading trap","Impact stands on its own","Where intent does matter, and how it is actually resolved"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ You can defend what happened and what it cost you. You cannot defend what they m
 
 This is the load-bearing point of the chapter, and it is liberating rather than restricting.
 
-You do not need to prove intent to be entitled to a boundary.*See also: The Loop, which links to this exact sentence as its own foundation for separating intent from impact.
+You do not need to prove intent to be entitled to a boundary.* See also: The Loop, which links to this exact sentence as its own foundation for separating intent from impact.
 
 “When you did X, the effect on me was Y, and I need it to stop” is complete. It requires no theory of their psychology. It cannot be defeated by “that is not what I meant,” because it never claimed to know what they meant. And it is the version most likely to actually change behavior, because it does not require them to accept a characterisation of themselves in order to accept a request.
 

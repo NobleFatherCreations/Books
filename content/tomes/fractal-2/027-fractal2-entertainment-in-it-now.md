@@ -5,7 +5,7 @@ chapter: 27
 title: "First, your safety"
 slug: "fractal2-entertainment-in-it-now"
 source_html: "library/fractal2/site/fractal2/entertainment/in-it-now.html"
-word_count: 1065
+word_count: 1073
 key_concepts: ["Escalation Tiers For This Sector","What tends to come next","The ten most likely patterns, at two minutes each"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ URGENT — safety first. Threats, stalking, blackmail, extortion, physical dange
 
 Open the stage that sounds most like now. You will see what tends to come next and the patterns that live there.
 
-- 01 IdealizeThe approach: attention, warmth and promise arrive before any terms do.
+- 01 Idealize The approach: attention, warmth and promise arrive before any terms do.
 
 - What tends to come next
 
@@ -58,7 +58,7 @@ Open the stage that sounds most like now. You will see what tends to come next a
 
 - Manufactured Crisis Bonding
 
-- 02 HookThe binding: small commitments, debts and identities that make leaving costly.
+- 02 Hook The binding: small commitments, debts and identities that make leaving costly.
 
 - What tends to come next
 
@@ -82,7 +82,7 @@ Open the stage that sounds most like now. You will see what tends to come next a
 
 - Exit Prevention Architecture
 
-- 03 DevalueThe turn: worth is chipped away so approval has to be earned back.
+- 03 Devalue The turn: worth is chipped away so approval has to be earned back.
 
 - What tends to come next
 
@@ -106,7 +106,7 @@ Open the stage that sounds most like now. You will see what tends to come next a
 
 - The Body Audit
 
-- 04 ConfuseThe fog: facts, memory and meaning are made unreliable.
+- 04 Confuse The fog: facts, memory and meaning are made unreliable.
 
 - What tends to come next
 
@@ -130,7 +130,7 @@ Open the stage that sounds most like now. You will see what tends to come next a
 
 - Knowledge Weaponization
 
-- 05 IsolateThe narrowing: outside voices and allies are cut away.
+- 05 Isolate The narrowing: outside voices and allies are cut away.
 
 - What tends to come next
 
@@ -154,7 +154,7 @@ Open the stage that sounds most like now. You will see what tends to come next a
 
 - Online Reputation Annihilation
 
-- 06 Extract · ControlThe system: rules, money, information and surveillance do the steering.
+- 06 Extract · Control The system: rules, money, information and surveillance do the steering.
 
 - What tends to come next
 
@@ -178,7 +178,7 @@ Open the stage that sounds most like now. You will see what tends to come next a
 
 - Helicopter Surveillance
 
-- 07 DiscardThe exit on their terms: dropping, erasing or punishing the person.
+- 07 Discard The exit on their terms: dropping, erasing or punishing the person.
 
 - What tends to come next
 
@@ -202,7 +202,7 @@ Open the stage that sounds most like now. You will see what tends to come next a
 
 - The Afterlife
 
-- 08 ReplaceThe reset: someone new is brought in and the story is rewritten.
+- 08 Replace The reset: someone new is brought in and the story is rewritten.
 
 - What tends to come next
 

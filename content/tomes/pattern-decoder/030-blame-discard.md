@@ -5,7 +5,7 @@ chapter: 30
 title: "Blame Discard"
 slug: "blame-discard"
 source_html: "instruments/playbook/site/blame-discard.html"
-word_count: 1076
+word_count: 1080
 key_concepts: ["What is Blame Discard?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 25 of 26 on the Dodging blame line.
 
-Code B 25Stage: DiscardStandard tactic T311
+Code B 25 Stage: Discard Standard tactic T311
 
 ## What is Blame Discard?
 
@@ -140,6 +140,6 @@ Public Exposure reveals private information or mistakes to an audience. Blame Di
 
 Ordinary honest feedback names your part and theirs. Blame Discard names only yours.
 
-Humiliation RitualsA formal routine of shaming people in front of others, presented as initiation or growth, where the pain is treated as…
+Humiliation Rituals A formal routine of shaming people in front of others, presented as initiation or growth, where the pain is treated as…
 
-Public ExposureSomeone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
+Public Exposure Someone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…

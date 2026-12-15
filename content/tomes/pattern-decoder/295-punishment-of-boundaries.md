@@ -5,7 +5,7 @@ chapter: 295
 title: "Punishment of Boundaries"
 slug: "punishment-of-boundaries"
 source_html: "instruments/playbook/site/punishment-of-boundaries.html"
-word_count: 1208
+word_count: 1216
 key_concepts: ["Safety first","What is Punishment of Boundaries?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 6 of 50 on the Control over your life line.
 
-Code C 06Stage: DevalueStandard tactic T099
+Code C 06 Stage: Devalue Standard tactic T099
 
 ## Safety first
 
@@ -148,17 +148,17 @@ Behavior Control sets rules in advance about what you may do. Punishment of Boun
 
 Monitoring & Surveillance asks for constant accounting. Here the other person may ask nothing until you decline something.
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
-Extinction BurstsA sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
+Extinction Bursts A sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
 
-Withholding / Silent TreatmentWithholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…
+Withholding / Silent Treatment Withholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…
 
-Boundary TestingSomeone crosses a stated or implied limit in small steps, and each step that goes unchallenged is followed by a…
+Boundary Testing Someone crosses a stated or implied limit in small steps, and each step that goes unchallenged is followed by a…
 
 ## Where this comes up in the books
 

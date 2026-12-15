@@ -5,7 +5,7 @@ chapter: 226
 title: "Metric-Mission Substitution"
 slug: "metric-mission-substitution"
 source_html: "instruments/playbook/site/metric-mission-substitution.html"
-word_count: 1112
+word_count: 1119
 key_concepts: ["What is Metric-Mission Substitution?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 53 of 61 on the Work, school and systems line.
 
-Code S 53Stage: ControlStandard tactic T288
+Code S 53 Stage: Control Standard tactic T288
 
 ## What is Metric-Mission Substitution?
 
@@ -140,12 +140,12 @@ Ritualized Exhaustion wears people down with repeated steps; here the harm is th
 
 Process Exhaustion stalls a complaint, and Administrative Escalation moves a matter up the ladder against you. Motivation Displacement is the closest look-alike: it is about rewards replacing a person’s own reasons, while Metric-Mission Substitution is about a measure replacing the organization’s purpose.
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Motivation DisplacementPoints, scores and rewards replace a person’s own reasons for doing something, so they stop when the reward stops.
+Motivation Displacement Points, scores and rewards replace a person’s own reasons for doing something, so they stop when the reward stops.
 
-Paper-Trail TrapsCreating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
+Paper-Trail Traps Creating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…

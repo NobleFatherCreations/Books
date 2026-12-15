@@ -28,7 +28,7 @@ This is not a hypothetical. It is an established practice with an unglamorous na
 
 - Inferred segment. Whatever category the model has placed you in, which you cannot see.
 
-*See also: Chapter sixteen, which this chapter’s inference mechanism depends on directly.
+* See also: Chapter sixteen, which this chapter’s inference mechanism depends on directly.
 
 - Depletion. The end of the month, for someone whose behaviour pattern suggests a tight budget cycle.
 

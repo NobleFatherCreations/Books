@@ -5,7 +5,7 @@ chapter: 298
 title: "Record Erasure"
 slug: "record-erasure"
 source_html: "instruments/playbook/site/record-erasure.html"
-word_count: 1144
+word_count: 1154
 key_concepts: ["Safety first","What is Record Erasure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 42 of 61 on the Work, school and systems line.
 
-Code S 42Stage: DiscardStandard tactic T316
+Code S 42 Stage: Discard Standard tactic T316
 
 ## Safety first
 
@@ -150,18 +150,18 @@ Paid Silence buys the person who remembers, and Record Erasure removes the paper
 
 Legal Abuse uses formal proceedings as pressure, while Record Erasure takes away what you would bring to them. An ordinary records loss is reported openly and does not cluster around complaints.
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
 
-Legal AbuseRepeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
+Legal Abuse Repeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
 
-Managed ExitOrchestrating the departure to maximize the system’s control over the narrative.
+Managed Exit Orchestrating the departure to maximize the system’s control over the narrative.
 
-Manufactured ClosureThe matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
+Manufactured Closure The matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
 
-Paid SilenceMoney, a reference, a role or another benefit is offered in exchange for not speaking about what happened.
+Paid Silence Money, a reference, a role or another benefit is offered in exchange for not speaking about what happened.
 
-Punitive TransferAfter raising a concern, the person is moved to a different place, team, class or role, presented as routine.
+Punitive Transfer After raising a concern, the person is moved to a different place, team, class or role, presented as routine.
 
-Replacement DisplayPublicly showcasing your replacement to signal your disposability.
+Replacement Display Publicly showcasing your replacement to signal your disposability.
 
-Sudden DevaluationAn abrupt shift from investment to disposal.
+Sudden Devaluation An abrupt shift from investment to disposal.

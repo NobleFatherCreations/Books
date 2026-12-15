@@ -5,7 +5,7 @@ chapter: 243
 title: "Name-Calling Disguised as Humor"
 slug: "name-calling-disguised-as-humor"
 source_html: "instruments/playbook/site/name-calling-disguised-as-humor.html"
-word_count: 956
+word_count: 963
 key_concepts: ["What is Name-Calling Disguised as Humor?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 4 of 28 on the Put-downs that wear you down line.
 
-Code W 04Stage: DevalueStandard tactic T090
+Code W 04 Stage: Devalue Standard tactic T090
 
 ## What is Name-Calling Disguised as Humor?
 
@@ -140,12 +140,12 @@ Comparative Devaluation puts you next to someone else to your disadvantage, whil
 
 This tactic gets the same result by making your hurt the punchline.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Comparative DevaluationHolding a person up against someone else, again and again, in a way that always leaves them coming up short.
+Comparative Devaluation Holding a person up against someone else, again and again, in a way that always leaves them coming up short.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Labeling as Identity WarfareOthers pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
+Labeling as Identity Warfare Others pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…

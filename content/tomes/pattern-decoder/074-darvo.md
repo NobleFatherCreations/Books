@@ -5,7 +5,7 @@ chapter: 74
 title: "DARVO"
 slug: "darvo"
 source_html: "instruments/playbook/site/darvo.html"
-word_count: 1286
+word_count: 1296
 key_concepts: ["Safety first","What is DARVO?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Turning blame back on the person who complained
 
 Station 4 of 26 on the Dodging blame line.
 
-Code B 04Pattern
+Code B 04 Pattern
 
 ## Safety first
 
@@ -42,11 +42,11 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 DARVO is a combination of tactics used together. It is made of these tactics, usually in this order:
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Role Reversal TrapsSomeone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
+Role Reversal Traps Someone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
 
 ## Signs it might be this
 
@@ -156,14 +156,14 @@ Blame-Shifting puts the cause of the act on you but does not necessarily claim t
 
 Denial only refuses the facts. DARVO ends by casting the accuser as the wrongdoer and the accused as the victim.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-WhataboutismThe reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
+Whataboutism The reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Role Reversal TrapsSomeone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
+Role Reversal Traps Someone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…

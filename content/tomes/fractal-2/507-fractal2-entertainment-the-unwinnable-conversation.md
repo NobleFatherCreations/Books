@@ -5,7 +5,7 @@ chapter: 507
 title: "The Unwinnable Conversation"
 slug: "fractal2-entertainment-the-unwinnable-conversation"
 source_html: "library/fractal2/site/fractal2/entertainment/the-unwinnable-conversation.html"
-word_count: 3164
+word_count: 3169
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Reality Distortion & Perception Control · 7 tactics
 
 in the music and entertainment industry
 
-- Pseudo-Logicstage 4
+- Pseudo-Logic stage 4
 
-- Gish Gallop / Firehose of Falsehoodstage 4
+- Gish Gallop / Firehose of Falsehood stage 4
 
-- Exaggerationstage 4
+- Exaggeration stage 4
 
-- Gotcha Framingstage 4
+- Gotcha Framing stage 4
 
-- Tone Policingstage 3
+- Tone Policing stage 3
 
 - Metacommunicative Abuse
 

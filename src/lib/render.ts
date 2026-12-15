@@ -31,18 +31,18 @@ function inline(text: string, own: string, used: Set<string>): string {
 }
 
 export function renderBody(body: string, title: string, own: string) {
-  const used = new Set<string>(); let html = '', list = false, skippedTitle = false;
+  const used = new Set<string>(); let html = '<section class="cv">', list = false, skippedTitle = false;
   const closeList = () => { if (list) { html += '</ul>'; list = false; } };
   for (const line of body.split('\n')) {
     if (!line.trim()) continue; let m;
     if ((m = line.match(/^(#{1,6}) (.*)$/))) {
       closeList();
       if (!skippedTitle && m[1] === '#' && m[2] === title) { skippedTitle = true; continue; } // shown in the page header instead
-      const lv = Math.min(6, Math.max(2, m[1].length)); html += `<h${lv}>${esc(m[2])}</h${lv}>`;
+      const lv = Math.min(6, Math.max(2, m[1].length)); if (lv === 2 && html !== '<section class="cv">') html += '</section><section class="cv">'; html += `<h${lv}>${esc(m[2])}</h${lv}>`;
     } else if (line.startsWith('- ')) { if (!list) { html += '<ul>'; list = true; } html += `<li>${inline(line.slice(2), own, used)}</li>`; }
     else if (line.startsWith('> ')) { closeList(); html += `<blockquote><p>${inline(line.slice(2), own, used)}</p></blockquote>`; }
     else { closeList(); html += `<p>${inline(line, own, used)}</p>`; }
   }
-  closeList();
+  closeList(); html += '</section>';
   return { html, terms: [...used] };
 }

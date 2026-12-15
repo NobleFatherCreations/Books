@@ -5,7 +5,7 @@ chapter: 277
 title: "Pocketing"
 slug: "pocketing"
 source_html: "instruments/playbook/site/pocketing.html"
-word_count: 1150
+word_count: 1159
 key_concepts: ["Safety first","What is Pocketing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 12 of 31 on the Love that hooks you line.
 
-Code L 12Stage: HookStandard tactic T072
+Code L 12 Stage: Hook Standard tactic T072
 
 ## Safety first
 
@@ -150,16 +150,16 @@ Hoovering / Relief Bait pulls you back after distance, and Financial Enmeshment 
 
 Isolation cuts you off from your own people, whereas pocketing keeps you from theirs. The marker is a relationship that exists only in private, by one person’s choice.
 
-Bread-crumbingSending just enough occasional attention to keep someone hopeful and available, while the contact never turns into…
+Bread-crumbing Sending just enough occasional attention to keep someone hopeful and available, while the contact never turns into…
 
-Emotional ParasitismA steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
+Emotional Parasitism A steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
 
-EnmeshmentThe line between two people’s feelings, choices and identities is dissolved, so your moods, decisions and successes…
+Enmeshment The line between two people’s feelings, choices and identities is dissolved, so your moods, decisions and successes…
 
-Financial EnmeshmentTangling finances to make separation catastrophic.
+Financial Enmeshment Tangling finances to make separation catastrophic.
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Premature ExclusivityPushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.
+Premature Exclusivity Pushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.

@@ -5,7 +5,7 @@ chapter: 14
 title: "Islam"
 slug: "islam"
 source_html: "library/faith/islam.html"
-word_count: 21245
+word_count: 21383
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Islam is, who sits at the top, how that pe
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedurePartial
+- Removal procedure Partial
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Appointed by presidential decree in 2010; since 2012 the post has been filled by election by al-Azhar's Council of Senior Scholars, confirmed by presidential decree", and to who can remove its holder, "Nobody — Egypt's 2014 Constitution makes the Grand Imam irremovable". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Appointed by presidential decree in 2010; since 2012 the post has been filled by election by al-Azhar's Council of Senior Scholars, confirmed by presidential decree", and to who can remove its holder, "Nobody — Egypt's 2014 Constitution makes the Grand Imam irremovable". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ Later her mother asks, gently, in the kitchen, whether she has thought about Tar
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. And a rule making internal harm unspeakable protects the person who 
 
 Why this matters to you
 
-Try answering the unanswered question yourself: If there is no compulsion in religion, why do apostasy statutes still stand — and who benefits from keeping them on the books? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: If there is no compulsion in religion, why do apostasy statutes still stand — and who benefits from keeping them on the books? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -164,11 +164,11 @@ Healthy practice here looks like reformist and feminist scholarship from within,
 
 Qur’an 2:256, “there is no compulsion in religion”, is the tradition’s own standard, and it is the one this page measures the institutions against.
 
-Some of that standard is already on the record. Musawah, the global movement for equality in Muslim family law, was launched in Kuala Lumpur in 2009 by the Malaysian group Sisters in Islam 3435. Nahdlatul Ulama, the world's largest Muslim organization, chose its chair in a contested vote in 2021 25. Morocco's 2004 family code set the marriage age at 18 and opened divorce to wives 6. Indonesia raised the marriage age to 19 for both sexes in 2019 3, and Tunisia repealed its ban on Muslim women marrying non-Muslim men in 2017 7. In India a Muslim woman, Shayara Bano, won the case that struck down instant triple talaq (divorce by a husband pronouncing it three times at once) 2. Each is a place where members or institutions met the standard this page applies, and each is recorded here as credit.
+Some of that standard is already on the record. Musawah, the global movement for equality in Muslim family law, was launched in Kuala Lumpur in 2009 by the Malaysian group Sisters in Islam 34 35. Nahdlatul Ulama, the world's largest Muslim organization, chose its chair in a contested vote in 2021 25. Morocco's 2004 family code set the marriage age at 18 and opened divorce to wives 6. Indonesia raised the marriage age to 19 for both sexes in 2019 3, and Tunisia repealed its ban on Muslim women marrying non-Muslim men in 2017 7. In India a Muslim woman, Shayara Bano, won the case that struck down instant triple talaq (divorce by a husband pronouncing it three times at once) 2. Each is a place where members or institutions met the standard this page applies, and each is recorded here as credit.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -186,25 +186,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 610–622 CEMuhammad's prophetic mission in Mecca; persecution of early followersA movement without a state, defined against elite power.
+- 610–622 CE Muhammad's prophetic mission in Mecca; persecution of early followers A movement without a state, defined against elite power.
 
-- 622–632Hijra (the emigration of the Prophet and his followers) to Medina; community becomes a polityReligion and governance fuse in the founding generation itself — a durable template.
+- 622–632 Hijra (the emigration of the Prophet and his followers) to Medina; community becomes a polity Religion and governance fuse in the founding generation itself — a durable template.
 
-- 632–661Rashidun caliphate; succession disputes; Qur'an compiledPolitical succession and religious authority become inseparable questions.
+- 632–661 Rashidun caliphate; succession disputes; Qur'an compiled Political succession and religious authority become inseparable questions.
 
-- 661–1258Umayyad and Abbasid empires; legal schools (madhhabs) form; the sciences of hadith (reports of the Prophet's words and deeds) developScholars build interpretive authority independent of rulers — a genuine check on power.
+- 661–1258 Umayyad and Abbasid empires; legal schools (madhhabs) form; the sciences of hadith (reports of the Prophet's words and deeds) develop Scholars build interpretive authority independent of rulers — a genuine check on power.
 
-- 900–1500Sufi (mystical) orders, madrasas (religious schools), vast waqf endowmentsEnormous religious wealth accumulates in trusts with named administrators.
+- 900–1500 Sufi (mystical) orders, madrasas (religious schools), vast waqf endowments Enormous religious wealth accumulates in trusts with named administrators.
 
-- 1500–1900Ottoman, Safavid, Mughal empires; state-appointed clerical hierarchiesReligious offices become civil service posts.
+- 1500–1900 Ottoman, Safavid, Mughal empires; state-appointed clerical hierarchies Religious offices become civil service posts.
 
-- 1800s–1924Colonial rule; waqf and sharia (Islamic law) courts absorbed by colonial states; caliphate abolishedClassical scholarly independence is dismantled and never rebuilt.
+- 1800s–1924 Colonial rule; waqf and sharia (Islamic law) courts absorbed by colonial states; caliphate abolished Classical scholarly independence is dismantled and never rebuilt.
 
-- 1920s–1970sIslamic revival movements; state religious ministries establishedGovernments become the largest employers of clergy — endorsement for salary.
+- 1920s–1970s Islamic revival movements; state religious ministries established Governments become the largest employers of clergy — endorsement for salary.
 
-- 1970s–2000sOil wealth funds global religious infrastructure; satellite preachersInterpretation becomes an export market. ACADEMIC SOURCE
+- 1970s–2000s Oil wealth funds global religious infrastructure; satellite preachers Interpretation becomes an export market. ACADEMIC SOURCE
 
-- 2001–presentSecuritization of Muslims globally; online authority fragmentation; reform and feminist scholarshipExternal persecution and internal control operate simultaneously — both must be named honestly. GOVERNMENT REPORT
+- 2001–present Securitization of Muslims globally; online authority fragmentation; reform and feminist scholarship External persecution and internal control operate simultaneously — both must be named honestly. GOVERNMENT REPORT
 
 ### Moments in the room
 
@@ -238,7 +238,7 @@ Before you read
 
 Islam is not one bloc. This section maps the main branches and variants, so that nothing documented about one community is read as true of all of them.
 
-The main branches are Sunni (~87–90%) and Shia (~10–13%). Most Shia are Twelvers, who recognize a line of twelve imams after the Prophet; the Ismaili and Zaydi branches follow other lines of succession. There are also the Ibadi (Oman), the Ahmadi (persecuted, declared non-Muslim by Pakistan's law and restricted in Indonesia 448) and Turkey’s Alevis (a distinct tradition centered on devotion to Ali), and Sufi orders cross all of these lines.
+The main branches are Sunni (~87–90%) and Shia (~10–13%). Most Shia are Twelvers, who recognize a line of twelve imams after the Prophet; the Ismaili and Zaydi branches follow other lines of succession. There are also the Ibadi (Oman), the Ahmadi (persecuted, declared non-Muslim by Pakistan's law and restricted in Indonesia 4 48) and Turkey’s Alevis (a distinct tradition centered on devotion to Ali), and Sufi orders cross all of these lines.
 
 Sources for this section: 4 23 48
 
@@ -344,7 +344,7 @@ Divorce | — | India's Supreme Court struck down instant triple talaq in 2017 2
 
 Interfaith marriage for women | — | Tunisia repealed its ban on Muslim women marrying non-Muslim men in 2017 7.
 
-Religious-only marriage in a secular state | Women are left without legal status 8. | The UK review recommended civil registration in 2018 89.
+Religious-only marriage in a secular state | Women are left without legal status 8. | The UK review recommended civil registration in 2018 8 9.
 
 ### Who can compel an answer
 
@@ -436,7 +436,7 @@ Hajj pilgrims, 2015–2026
 
 pilgrims — One state sets the quotas, fees and visas for the pilgrimage every able Muslim owes once. 33
 
-- Turkey's Diyanet: It received ₺91.8bn in the 2024 state budget, against ₺35.9bn in the 2023 budget law, about 2.6 times as much 2450; the full series is on the Sunni Islam page.
+- Turkey's Diyanet: It received ₺91.8bn in the 2024 state budget, against ₺35.9bn in the 2023 budget law, about 2.6 times as much 24 50; the full series is on the Sunni Islam page.
 
 - Waqf land: a 2012 Karnataka commission report on waqf-board land is one of the few official audits of Islamic endowments anywhere 21.
 
@@ -552,11 +552,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 2Taught 3Cultural 8Contested 17
+Codified 2 Taught 3 Cultural 8 Contested 17
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingContested4HooveringContested5DevaluationTaught6GaslightingTaught7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsContested10Strategic AmbiguityContested11ProjectionContested12DARVOContested13Normalization / DesensitizationContested14IsolationContested15TriangulationContested16Flying MonkeysCultural17Smear CampaignContested18Silent Treatment / StonewallingContested19Manufactured ConsentCultural20Trauma BondingContested21Learned HelplessnessContested22Benevolent ControlCultural23InfantilizationContested24Identity ErosionContested25Spiritual BypassingContested26Financial ControlCodified27Manufactured CrisisContested28DiscardCultural29ReplacementCultural30Plausible DeniabilityCodified
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Contested 4 Hoovering Contested 5 Devaluation Taught 6 Gaslighting Taught 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Contested 10 Strategic Ambiguity Contested 11 Projection Contested 12 DARVO Contested 13 Normalization / Desensitization Contested 14 Isolation Contested 15 Triangulation Contested 16 Flying Monkeys Cultural 17 Smear Campaign Contested 18 Silent Treatment / Stonewalling Contested 19 Manufactured Consent Cultural 20 Trauma Bonding Contested 21 Learned Helplessness Contested 22 Benevolent Control Cultural 23 Infantilization Contested 24 Identity Erosion Contested 25 Spiritual Bypassing Contested 26 Financial Control Codified 27 Manufactured Crisis Contested 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Codified
 
 ### Stage 1 · Idealize
 
@@ -1558,7 +1558,7 @@ Sources for this section: 1 15 20 33 48 51
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1642,9 +1642,9 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2016–2018
 
-- what: A government-commissioned independent review, chaired by Prof. Mona Siddiqui, found women using sharia councils to obtain religious divorces, many in marriages never civilly registered and so without legal protection; it recommended requiring civil registration 89.
+- what: A government-commissioned independent review, chaired by Prof. Mona Siddiqui, found women using sharia councils to obtain religious divorces, many in marriages never civilly registered and so without legal protection; it recommended requiring civil registration 8 9.
 
-- record: The Independent Review into the Application of Sharia Law in England and Wales (Feb 2018) 89
+- record: The Independent Review into the Application of Sharia Law in England and Wales (Feb 2018) 8 9
 
 - outcome: The review made recommendations on civil registration, and no statutory change has followed to date 9.
 
@@ -1656,7 +1656,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2024
 
-- what: The Charity Commission opened a statutory inquiry into the Brighton Mosque and Muslim Community Centre in August 2022, after a former trustee was convicted on terrorism charges over a speech made at the mosque in November 2020. In July 2024 it disqualified another trustee, Karim Aboutayab, for four and a half years for failing to resolve a governance dispute within the charity 1054.
+- what: The Charity Commission opened a statutory inquiry into the Brighton Mosque and Muslim Community Centre in August 2022, after a former trustee was convicted on terrorism charges over a speech made at the mosque in November 2020. In July 2024 it disqualified another trustee, Karim Aboutayab, for four and a half years for failing to resolve a governance dispute within the charity 10 54.
 
 - record: Charity Commission inquiry report (published January 2025) 10
 
@@ -1670,7 +1670,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2019
 
-- what: Morocco's 2004 family code set the marriage age at 18 but let judges authorise exceptions; in 2019 judges approved 81% of some 32,000 requests to marry a minor 627.
+- what: Morocco's 2004 family code set the marriage age at 18 but let judges authorise exceptions; in 2019 judges approved 81% of some 32,000 requests to marry a minor 6 27.
 
 - record: Moroccan court statistics, as reported by TIMEP (2023) 27
 
@@ -1726,7 +1726,7 @@ Before you read
 
 People from inside Islam who raised the hard question publicly, often at real cost. They answer the objection that criticism only ever comes from outsiders.
 
-- Musawah and Sisters in Islam. Musawah is the global movement for equality in Muslim family law, launched in Kuala Lumpur in 2009, and Sisters in Islam is the Malaysian group that started it 3435.
+- Musawah and Sisters in Islam. Musawah is the global movement for equality in Muslim family law, launched in Kuala Lumpur in 2009, and Sisters in Islam is the Malaysian group that started it 34 35.
 
 - Shayara Bano. A Muslim woman, she took her divorce to India's Supreme Court and won 2.
 
@@ -1754,7 +1754,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - law: Religious courts have jurisdiction over Muslim family law. Blasphemy provisions exist and have been used. Marriage age was raised to 19 for both sexes in 2019.
 
-- documented: Nahdlatul Ulama chose its chair in a contested vote in 2021 25. In November 2025 its supreme council declared that chair dismissed, and in 2026 its congress moved the choice of chair from a delegate vote to a council of nine senior scholars 4041. Both organisations have publicly opposed hardline currents.
+- documented: Nahdlatul Ulama chose its chair in a contested vote in 2021 25. In November 2025 its supreme council declared that chair dismissed, and in 2026 its congress moved the choice of chair from a delegate vote to a council of nine senior scholars 40 41. Both organisations have publicly opposed hardline currents.
 
 - exit: Formal conversion out is legally fraught; social cost varies enormously between Java and Aceh, which operates its own sharia bylaws.
 
@@ -1814,7 +1814,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - exit: Leaving is legally free.
 
-- regulator: The Supreme Court and the state waqf boards are the regulators 221.
+- regulator: The Supreme Court and the state waqf boards are the regulators 2 21.
 
 - tell: The largest Muslim minority on earth changed its divorce law through a secular court, on a Muslim woman's petition.
 
@@ -1912,7 +1912,7 @@ You can be devout and refuse a salaried cleric's political ruling. You can pray 
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1986,9 +1986,9 @@ Practical guidance, not legal advice. See the country tables on Sunni Islam and 
 
 - Secure documents and money in your own name first.
 
-- If honour or forced marriage is invoked, use specialist help 2938.
+- If honour or forced marriage is invoked, use specialist help 29 38.
 
-- Find your people quietly 3031, or a Muslim helpline if you are staying 2836.
+- Find your people quietly 30 31, or a Muslim helpline if you are staying 28 36.
 
 Why this matters to you
 

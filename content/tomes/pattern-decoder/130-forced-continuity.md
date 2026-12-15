@@ -5,7 +5,7 @@ chapter: 130
 title: "Forced Continuity"
 slug: "forced-continuity"
 source_html: "instruments/playbook/site/forced-continuity.html"
-word_count: 1031
+word_count: 1039
 key_concepts: ["What is Forced Continuity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 14 of 25 on the Online and technology line.
 
-Code O 14Stage: HookStandard tactic T073
+Code O 14 Stage: Hook Standard tactic T073
 
 ## What is Forced Continuity?
 
@@ -142,14 +142,14 @@ Gamified Compulsion keeps you using something; continuity keeps you paying for i
 
 The marker is a start that turns into an ongoing cost with no clear yes.
 
-Algorithmic Targeting of Vulnerable PopulationsFinding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
+Algorithmic Targeting of Vulnerable Populations Finding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
 
-Buried ConsentAgreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
+Buried Consent Agreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
 
-Gamified CompulsionStreaks, badges, levels and progress bars make stopping feel like losing something already earned.
+Gamified Compulsion Streaks, badges, levels and progress bars make stopping feel like losing something already earned.
 
-Parasocial Manipulation EngineeringBuilding a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
+Parasocial Manipulation Engineering Building a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
 
-Persistent NaggingThe same request or prompt keeps coming back, with no way to make it stop, until giving in is easier than saying no…
+Persistent Nagging The same request or prompt keeps coming back, with no way to make it stop, until giving in is easier than saying no…
 
-Platform MigrationSteering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…
+Platform Migration Steering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…

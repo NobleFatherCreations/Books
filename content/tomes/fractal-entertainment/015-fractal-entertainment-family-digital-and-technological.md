@@ -5,7 +5,7 @@ chapter: 15
 title: "Digital & Technological"
 slug: "fractal-entertainment-family-digital-and-technological"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/family-digital-and-technological.html"
-word_count: 707
+word_count: 727
 key_concepts: []
 media_cue: null
 ---
@@ -22,22 +22,22 @@ None of this is automatically sinister. Platforms change rules for everyone. Tea
 
 Protect the basics. Own the account that holds your name. Know who has the logins and what each person can see. Keep a separate device or backup for the things that matter. Read the terms that touch your catalog, your payouts and your likeness. Export your dashboards while you still can. Ask what is collected, who can see it, and what happens to it when you leave.
 
-- Helicopter SurveillanceHelicopter Surveillance is the sequence where constant monitoring is demonstrated through casual references to a person's movements and responses, using Location Tracking…5 tactics · safety note
+- Helicopter Surveillance Helicopter Surveillance is the sequence where constant monitoring is demonstrated through casual references to a person's movements and responses, using Location Tracking… 5 tactics · safety note
 
-- Digital Identity DestructionDigital Identity Destruction is the sequence where a person's online existence is replaced with a fabricated version of themselves, using Doxxing, Deepfake Video/Audio, AI Voice Cloning…9 tactics · safety note
+- Digital Identity Destruction Digital Identity Destruction is the sequence where a person's online existence is replaced with a fabricated version of themselves, using Doxxing, Deepfake Video/Audio, AI Voice Cloning… 9 tactics · safety note
 
-- Online Reputation AnnihilationOnline Reputation Annihilation is the sequence where a coordinated, multi-platform attack replaces a person's public record with a fabricated or distorted one, using Smear Campaigns, Sock…9 tactics · safety note
+- Online Reputation Annihilation Online Reputation Annihilation is the sequence where a coordinated, multi-platform attack replaces a person's public record with a fabricated or distorted one, using Smear Campaigns, Sock… 9 tactics · safety note
 
-- The Algorithmic Sorting MachineThe Algorithmic Sorting Machine is the sequence where a platform's historical data about an artist is used to predict who will like their work and then to deliver the work only to those…6 tactics
+- The Algorithmic Sorting Machine The Algorithmic Sorting Machine is the sequence where a platform's historical data about an artist is used to predict who will like their work and then to deliver the work only to those… 6 tactics
 
-- The Gamification TrapThe Gamification Trap is the sequence where game mechanics manufacture engagement that looks like devotion and works as behavioral conditioning, using Variable Reward Scheduling, Streak…6 tactics · safety note
+- The Gamification Trap The Gamification Trap is the sequence where game mechanics manufacture engagement that looks like devotion and works as behavioral conditioning, using Variable Reward Scheduling, Streak… 6 tactics · safety note
 
-- The Platform Lock-InThe Platform Lock-In is the sequence where a free or low-cost tool becomes the infrastructure of an artist's career, so that data, workflow and audience relationships accumulate on one…6 tactics
+- The Platform Lock-In The Platform Lock-In is the sequence where a free or low-cost tool becomes the infrastructure of an artist's career, so that data, workflow and audience relationships accumulate on one… 6 tactics
 
-- Surveillance ArchitectureSurveillance Architecture is the sequence where private speech is captured under a vague disclosure, mined for vulnerabilities and leverage, passed on to people the speaker never named, and…6 tactics
+- Surveillance Architecture Surveillance Architecture is the sequence where private speech is captured under a vague disclosure, mined for vulnerabilities and leverage, passed on to people the speaker never named, and… 6 tactics
 
-- The Long ConThe Long Con is the sequence where a person's circle and habits are learned, a warm and credible contact (sometimes partly automated) builds trust over weeks, the conversation moves…6 tactics
+- The Long Con The Long Con is the sequence where a person's circle and habits are learned, a warm and credible contact (sometimes partly automated) builds trust over weeks, the conversation moves… 6 tactics
 
-- The Synthetic StormThe Synthetic Storm is the sequence where generated versions of a story drown out the original, fabricated media puts words in real mouths, records are altered from the inside, and…4 tactics
+- The Synthetic Storm The Synthetic Storm is the sequence where generated versions of a story drown out the original, fabricated media puts words in real mouths, records are altered from the inside, and… 4 tactics
 
-- The Digital HostageThe Digital Hostage is the sequence where online closeness is built until an intimate image becomes leverage, private details are exposed or threatened, an emergency response is sent to the…5 tactics · safety note
+- The Digital Hostage The Digital Hostage is the sequence where online closeness is built until an intimate image becomes leverage, private details are exposed or threatened, an emergency response is sent to the… 5 tactics · safety note

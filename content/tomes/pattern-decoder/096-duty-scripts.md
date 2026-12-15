@@ -5,7 +5,7 @@ chapter: 96
 title: "Duty Scripts"
 slug: "duty-scripts"
 source_html: "instruments/playbook/site/duty-scripts.html"
-word_count: 1114
+word_count: 1122
 key_concepts: ["What is Duty Scripts?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 4 of 53 on the Guilt, pressure and fear line.
 
-Code G 04Stage: HookStandard tactic T036
+Code G 04 Stage: Hook Standard tactic T036
 
 ## What is Duty Scripts?
 
@@ -142,17 +142,17 @@ Demand for Gratitude says you owe thanks for help given. Duty scripts say you ow
 
 The difference is where the authority is claimed: a rulebook of roles, instead of a record of acts.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Demand for GratitudeExpecting thanks on demand, in the right words or amount, as the price of help. The generosity ends up with conditions…
+Demand for Gratitude Expecting thanks on demand, in the right words or amount, as the price of help. The generosity ends up with conditions…
 
-“Sacred Duty” Manipulation / Mission FramingPresenting an ordinary request as a spiritual, moral or ancestral duty, so that saying no is treated as a sin or a…
+“Sacred Duty” Manipulation / Mission Framing Presenting an ordinary request as a spiritual, moral or ancestral duty, so that saying no is treated as a sin or a…
 
-Guilt LegacyTreating a family sacrifice or an ancestor’s hardship from before you were born as a debt you repay by doing what is…
+Guilt Legacy Treating a family sacrifice or an ancestor’s hardship from before you were born as a debt you repay by doing what is…
 
-“We’re Family” ErasureUsing family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
+“We’re Family” Erasure Using family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
 
 ## Where this comes up in the books
 

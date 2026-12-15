@@ -5,7 +5,7 @@ chapter: 233
 title: "Monitoring & Surveillance"
 slug: "monitoring-surveillance"
 source_html: "instruments/playbook/site/monitoring-surveillance.html"
-word_count: 1242
+word_count: 1253
 key_concepts: ["Safety first","What is Monitoring & Surveillance?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 39 of 50 on the Control over your life line.
 
-Code C 39Pattern
+Code C 39 Pattern
 
 ## Safety first
 
@@ -42,15 +42,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Monitoring & Surveillance is an umbrella name for several tactics. It is made of these tactics:
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Device Access DemandsInsisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
+Device Access Demands Insisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
 
-Omnipresence / Demonstrating OmnipotenceShowing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
+Omnipresence / Demonstrating Omnipotence Showing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
 
-Response-Time PolicingTreating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.
+Response-Time Policing Treating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.
 
-Smart-Home CoercionUsing connected home devices like locks, cameras, thermostats and speakers to watch, unsettle or control another…
+Smart-Home Coercion Using connected home devices like locks, cameras, thermostats and speakers to watch, unsettle or control another…
 
 ## Signs it might be this
 
@@ -160,12 +160,12 @@ Behavior Control sets rules about what you do, while monitoring checks on what y
 
 Surveillance can sit alongside a full social life and still leave you feeling inspected.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Device Access DemandsInsisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
+Device Access Demands Insisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
 
-Omnipresence / Demonstrating OmnipotenceShowing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
+Omnipresence / Demonstrating Omnipotence Showing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…

@@ -5,7 +5,7 @@ chapter: 431
 title: "The Digital Hostage"
 slug: "fractal2-entertainment-the-digital-hostage"
 source_html: "library/fractal2/site/fractal2/entertainment/the-digital-hostage.html"
-word_count: 2987
+word_count: 2990
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Digital & Technological · 5 tactics
 
 in the music and entertainment industry
 
-- Manufactured Intimacystage 1
+- Manufactured Intimacy stage 1
 
 - Sextortion
 
-- Doxxingstage 8
+- Doxxing stage 8
 
-- Swattingstage 7
+- Swatting stage 7
 
 - Need Concealment
 

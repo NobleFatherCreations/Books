@@ -5,7 +5,7 @@ chapter: 214
 title: "“Managed Out” Through Exhaustion"
 slug: "managed-out-through-exhaustion"
 source_html: "instruments/playbook/site/managed-out-through-exhaustion.html"
-word_count: 966
+word_count: 974
 key_concepts: ["What is “Managed Out” Through Exhaustion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 15 of 61 on the Work, school and systems line.
 
-Code S 15Stage: ControlStandard tactic T219
+Code S 15 Stage: Control Standard tactic T219
 
 ## What is “Managed Out” Through Exhaustion?
 
@@ -136,14 +136,14 @@ Resource Sabotage takes away tools and information for a task and cites the fail
 
 Ritualized Exhaustion overloads you until nothing is left, the opposite of the empty calendar here. Emotion Control sets which feelings may show and has nothing to do with the work you are given.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
 
-Emotion ControlRewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
+Emotion Control Rewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Performance Framework ManipulationDesigning ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
+Performance Framework Manipulation Designing ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
 
-Individualization of Systemic IssuesCalling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
+Individualization of Systemic Issues Calling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.

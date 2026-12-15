@@ -5,7 +5,7 @@ chapter: 292
 title: "Pseudo-Profundity / Intellectual Intimidation"
 slug: "pseudo-profundity-intellectual-intimidation"
 source_html: "instruments/playbook/site/pseudo-profundity-intellectual-intimidation.html"
-word_count: 999
+word_count: 1006
 key_concepts: ["What is Pseudo-Profundity / Intellectual Intimidation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Big words that say nothing
 
 Station 30 of 46 on the Twisting what is real line.
 
-Code T 30Stage: ConfuseStandard tactic T154
+Code T 30 Stage: Confuse Standard tactic T154
 
 ## What is Pseudo-Profundity / Intellectual Intimidation?
 
@@ -142,12 +142,12 @@ Authority Hijack claims the right to tell you what your own experience means. Th
 
 Credibility Theft damages your standing as a witness, where this damages your confidence as a questioner. Frame Control picks the topic, and here the topic is open but unanswerable.
 
-Authority HijackAuthority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
+Authority Hijack Authority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-False AuthorityPresenting a personal opinion or bias as neutral fact. Disagreeing then looks like arguing against reality.
+False Authority Presenting a personal opinion or bias as neutral fact. Disagreeing then looks like arguing against reality.
 
-Word SaladAnswering with long, looping language that never reaches a point, so the listener cannot pin anything down.
+Word Salad Answering with long, looping language that never reaches a point, so the listener cannot pin anything down.

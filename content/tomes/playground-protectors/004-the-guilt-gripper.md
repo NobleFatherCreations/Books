@@ -5,18 +5,18 @@ chapter: 4
 title: "THE GUILT GRIPPER"
 slug: "the-guilt-gripper"
 source_html: "library/children/the-guilt-gripper.html"
-word_count: 1678
+word_count: 1687
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🪢WORLD 1 · MISSION 03
+🪢 WORLD 1 · MISSION 03
 
 # THE GUILT GRIPPER
 
 A Guide to the “If You Really Cared, You Would…” Trick
 
-In this mission:ShaelaAmy
+In this mission: Shaela Amy
 
 For grown-ups, also known as: guilt-tripping, emotional blackmail, "if you really cared"
 
@@ -92,7 +92,7 @@ This is not how caring works. Caring about someone and saying no to them are not
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Guilt Trip — “I guess I’ll just be alone / I thought you cared more.”
+TRICKY MOVE Move #1: The Guilt Trip — “I guess I’ll just be alone / I thought you cared more.”
 
 POWER-UP!
 
@@ -106,7 +106,7 @@ Say this
 
 “I do care about you. I also don’t think I agreed to sit outside. Those two things can both be true.”
 
-TRICKY MOVEMove #2: The “After Everything I’ve Done” Card — “After all I’ve done for you, this is how you treat me?”
+TRICKY MOVE Move #2: The “After Everything I’ve Done” Card — “After all I’ve done for you, this is how you treat me?”
 
 POWER-UP!
 
@@ -122,7 +122,7 @@ Say this
 
 Then — and this part is important — you’re allowed to walk away. Not in anger. Just because the conversation is done.
 
-TRICKY MOVEMove #3: The Pity Exit — “Fine. I guess I’ll be alone.” (Said while clearly waiting for you to follow.)
+TRICKY MOVE Move #3: The Pity Exit — “Fine. I guess I’ll be alone.” (Said while clearly waiting for you to follow.)
 
 POWER-UP!
 
@@ -218,12 +218,12 @@ Write your answer down. You don’t have to share it with anyone. Just practice 
 
 Parent and child: What’s the difference between saying “I’m disappointed” and “I thought you cared about me”? Can you feel the difference? Which one is honest, and which one puts a weight on the other person?
 
-⭐Mission 3 complete!Next mission →
+⭐ Mission 3 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

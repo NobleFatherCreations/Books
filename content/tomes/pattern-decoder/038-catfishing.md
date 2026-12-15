@@ -5,7 +5,7 @@ chapter: 38
 title: "Catfishing"
 slug: "catfishing"
 source_html: "instruments/playbook/site/catfishing.html"
-word_count: 1041
+word_count: 1048
 key_concepts: ["What is Catfishing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 18 of 25 on the Online and technology line.
 
-Code O 18Stage: IdealizeStandard tactic T015
+Code O 18 Stage: Idealize Standard tactic T015
 
 ## What is Catfishing?
 
@@ -140,15 +140,15 @@ Exaggeration inflates real qualities such as height or income, while a fabricate
 
 A catfish profile may contain staged photos, but what defines it is that the person at the other end is not who they say.
 
-LyingSaying something the speaker knows to be untrue so that another person will believe it and act on it.
+Lying Saying something the speaker knows to be untrue so that another person will believe it and act on it.
 
-ExaggerationStretching a claim with words like always, never, everyone or nothing, so it sounds bigger and harder to answer than…
+Exaggeration Stretching a claim with words like always, never, everyone or nothing, so it sounds bigger and harder to answer than…
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-Pig Butchering (Long-Con Digital Fraud)A slow online fraud where a stranger wins your trust over weeks or months, then steers you into a fake investment or…
+Pig Butchering (Long-Con Digital Fraud) A slow online fraud where a stranger wins your trust over weeks or months, then steers you into a fake investment or…
 
-Mirroring-on-DemandQuickly copying your interests, opinions and way of speaking so you feel unusually understood, whether or not the…
+Mirroring-on-Demand Quickly copying your interests, opinions and way of speaking so you feel unusually understood, whether or not the…
 
 ## Where this comes up in the books
 

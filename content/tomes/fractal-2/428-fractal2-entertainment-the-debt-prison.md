@@ -5,7 +5,7 @@ chapter: 428
 title: "The Debt Prison"
 slug: "fractal2-entertainment-the-debt-prison"
 source_html: "library/fractal2/site/fractal2/entertainment/the-debt-prison.html"
-word_count: 2515
+word_count: 2521
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Financial Enmeshmentstage 2
+- Financial Enmeshment stage 2
 
-- Financial Dependence by Designstage 2
+- Financial Dependence by Design stage 2
 
-- Sunk Cost Exploitationstage 2
+- Sunk Cost Exploitation stage 2
 
-- Obligation Contractsstage 2
+- Obligation Contracts stage 2
 
-- Guilt Legacystage 8
+- Guilt Legacy stage 8
 
-- Process Exhaustionstage 6
+- Process Exhaustion stage 6
 
 Quick read 4 min · full pattern 10 min
 

@@ -5,7 +5,7 @@ chapter: 37
 title: "Online Reputation Annihilation"
 slug: "fractal2-entertainment-online-reputation-annihilation"
 source_html: "library/fractal2/site/fractal2/entertainment/online-reputation-annihilation.html"
-word_count: 2974
+word_count: 2983
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,23 +16,23 @@ Digital & Technological · 9 tactics
 
 in the music and entertainment industry
 
-- Smear Campaignsstage 5
+- Smear Campaigns stage 5
 
-- Sock Puppetsstage 4
+- Sock Puppets stage 4
 
-- Coordinated Reportingstage 8
+- Coordinated Reporting stage 8
 
-- Context Collapsestage 8
+- Context Collapse stage 8
 
-- Doxxingstage 8
+- Doxxing stage 8
 
-- Reputation Launderingstage 4
+- Reputation Laundering stage 4
 
-- Pile-Onsstage 5
+- Pile-Ons stage 5
 
-- Information CascadesPattern Decoder
+- Information Cascades Pattern Decoder
 
-- Brigadingstage 5
+- Brigading stage 5
 
 Quick read 6 min · full pattern 12 min
 

@@ -5,7 +5,7 @@ chapter: 319
 title: "Semantic Traps"
 slug: "semantic-traps"
 source_html: "instruments/playbook/site/semantic-traps.html"
-word_count: 961
+word_count: 968
 key_concepts: ["What is Semantic Traps?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Arguing over your exact words
 
 Station 40 of 46 on the Twisting what is real line.
 
-Code T 40Stage: ConfuseStandard tactic T126
+Code T 40 Stage: Confuse Standard tactic T126
 
 ## What is Semantic Traps?
 
@@ -140,12 +140,12 @@ Deflection changes the subject to something unrelated. Here the topic is still y
 
 Minimization says the harm was small, but this tactic never gets as far as discussing size.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-ExaggerationStretching a claim with words like always, never, everyone or nothing, so it sounds bigger and harder to answer than…
+Exaggeration Stretching a claim with words like always, never, everyone or nothing, so it sounds bigger and harder to answer than…
 
-Gotcha FramingTaking an honest, tentative remark and presenting it as a confession, so that being open with someone has a price.
+Gotcha Framing Taking an honest, tentative remark and presenting it as a confession, so that being open with someone has a price.

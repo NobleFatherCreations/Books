@@ -5,7 +5,7 @@ chapter: 320
 title: "Sexual Coercion"
 slug: "sexual-coercion"
 source_html: "instruments/playbook/site/sexual-coercion.html"
-word_count: 1178
+word_count: 1186
 key_concepts: ["Safety first","What is Sexual Coercion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Pressuring someone into sex
 
 Station 21 of 53 on the Guilt, pressure and fear line.
 
-Code G 21Stage: ControlStandard tactic T229
+Code G 21 Stage: Control Standard tactic T229
 
 ## Safety first
 
@@ -148,17 +148,17 @@ Urgency squeezes the time to decide, which may be one part of it. A false dilemm
 
 This tactic is the one aimed at consent itself.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-InterrogationDemanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
+Interrogation Demanding that someone explain, justify or defend themselves on command. The demander acts as if an answer is owed…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-Reproductive CoercionPressuring or penalizing someone over whether, when or how to have children, using money, work, family standing or…
+Reproductive Coercion Pressuring or penalizing someone over whether, when or how to have children, using money, work, family standing or…
 
-Intimate Image AbuseSharing or threatening to share private sexual images of someone without consent, including fake ones, often with a…
+Intimate Image Abuse Sharing or threatening to share private sexual images of someone without consent, including fake ones, often with a…
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 448
 title: "The Guilt Anchor"
 slug: "fractal2-entertainment-the-guilt-anchor"
 source_html: "library/fractal2/site/fractal2/entertainment/the-guilt-anchor.html"
-word_count: 3100
+word_count: 3106
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Guilt-Trippingstage 6
+- Guilt-Tripping stage 6
 
-- Obligation Hooksstage 2
+- Obligation Hooks stage 2
 
-- Martyrdom Displaystage 2
+- Martyrdom Display stage 2
 
-- Emotional Hostage-Takingstage 6
+- Emotional Hostage-Taking stage 6
 
-- FOGPattern Decoder
+- FOG Pattern Decoder
 
-- Duty Scriptsstage 2
+- Duty Scripts stage 2
 
 Quick read 6 min · full pattern 13 min
 

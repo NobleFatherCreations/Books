@@ -5,7 +5,7 @@ chapter: 9
 title: "Eastern Orthodoxy"
 slug: "eastern-orthodoxy"
 source_html: "library/faith/eastern-orthodoxy.html"
-word_count: 19549
+word_count: 19690
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Eastern Orthodoxy is, who sits at the top,
 
 ### Disclosure scorecard
 
-- Accounts publishedNo
+- Accounts published No
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "The Holy Synod", and to who can remove its holder, "The Synod, in theory". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of accounts, leaders' pay, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "The Holy Synod", and to who can remove its holder, "The Synod, in theory". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of accounts, leaders' pay, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At home, midnight. He checks his phone. Jared has sent a photo of a dog with no 
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. The sharpest claim here is not Western at all: it is conciliarity, t
 
 Why this matters to you
 
-Try answering the unanswered question yourself: A patriarch blessed an invasion from the pulpit. Which synod holds the authority to say no to him — and why has it never been used? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: A patriarch blessed an invasion from the pulpit. Which synod holds the authority to say no to him — and why has it never been used? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -162,11 +162,11 @@ Healthy practice here looks like parishes and jurisdictions that resisted state 
 
 The tradition has its own safeguards. Conciliarity teaches that the faith is guarded by the whole people, and the laity have historically rejected false councils. No single office can bind every church.
 
-Some of that standard is already on the record. In March 2022 more than 1,200 Orthodox theologians and scholars signed a declaration calling the "Russian World" teaching behind the war a heresy 15. Fr Alexei Uminsky refused to recite the prayer for victory and was defrocked in 2024 10. Fr Ioann Burdin preached against the war and was fined by the state and banned by the church 2132. In the United Kingdom, the Greek Orthodox Archdiocese of Thyateira files public accounts as a registered charity 18. Each is a place where members or institutions met the standard this page applies, and each is recorded here as credit.
+Some of that standard is already on the record. In March 2022 more than 1,200 Orthodox theologians and scholars signed a declaration calling the "Russian World" teaching behind the war a heresy 15. Fr Alexei Uminsky refused to recite the prayer for victory and was defrocked in 2024 10. Fr Ioann Burdin preached against the war and was fined by the state and banned by the church 21 32. In the United Kingdom, the Greek Orthodox Archdiocese of Thyateira files public accounts as a registered charity 18. Each is a place where members or institutions met the standard this page applies, and each is recorded here as credit.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -184,27 +184,27 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1st–4th c.Shared apostolic origins; patriarchates (churches headed by a patriarch) of Constantinople, Alexandria, Antioch, JerusalemAuthority is plural from the start — conciliar, not monarchical.
+- 1st–4th c. Shared apostolic origins; patriarchates (churches headed by a patriarch) of Constantinople, Alexandria, Antioch, Jerusalem Authority is plural from the start — conciliar, not monarchical.
 
-- 330–1453Byzantine 'symphonia' of emperor and churchThe template of throne-and-altar cooperation that still shapes the tradition.
+- 330–1453 Byzantine 'symphonia' of emperor and church The template of throne-and-altar cooperation that still shapes the tradition.
 
-- 726–843Iconoclast controversies resolved in favor of iconsLiturgical aesthetics become doctrinally central — and later, a powerful recruitment surface.
+- 726–843 Iconoclast controversies resolved in favor of icons Liturgical aesthetics become doctrinally central — and later, a powerful recruitment surface.
 
-- 1054Great SchismIndependence from Rome preserved conciliarity and left each national church exposed to its own state.
+- 1054 Great Schism Independence from Rome preserved conciliarity and left each national church exposed to its own state.
 
-- 1453–1821Ottoman millet system (rule of each religious community through its own leaders)The Patriarch becomes an administrator of a subject population — survival through political usefulness.
+- 1453–1821 Ottoman millet system (rule of each religious community through its own leaders) The Patriarch becomes an administrator of a subject population — survival through political usefulness.
 
-- 1721Peter I abolishes the Russian patriarchate, installs a state SynodChurch governance is absorbed into a government ministry for two centuries.
+- 1721 Peter I abolishes the Russian patriarchate, installs a state Synod Church governance is absorbed into a government ministry for two centuries.
 
-- 1917–1991Soviet persecution; millions of believers and clergy repressed; infiltration of hierarchyGenuine martyrdom alongside documented state co-option — both facts are real. ACADEMIC SOURCE
+- 1917–1991 Soviet persecution; millions of believers and clergy repressed; infiltration of hierarchy Genuine martyrdom alongside documented state co-option — both facts are real. ACADEMIC SOURCE
 
-- 1991–2010sPost-Soviet restoration; property restitution; state alliance rebuiltInstitutional wealth and political privilege reconstructed rapidly. INVESTIGATIVE REPORT
+- 1991–2010s Post-Soviet restoration; property restitution; state alliance rebuilt Institutional wealth and political privilege reconstructed rapidly. INVESTIGATIVE REPORT
 
-- 2018–2019Moscow–Constantinople rupture over Ukrainian autocephalyChurch jurisdiction becomes an instrument of geopolitics.
+- 2018–2019 Moscow–Constantinople rupture over Ukrainian autocephaly Church jurisdiction becomes an instrument of geopolitics.
 
-- 2022–presentMoscow Patriarchate's endorsement of the invasion of Ukraine; clergy sanctioned for dissentThe clearest live case of sacred legitimacy sold to a state. LEADERSHIP STATEMENT / INVESTIGATIVE REPORT
+- 2022–present Moscow Patriarchate's endorsement of the invasion of Ukraine; clergy sanctioned for dissent The clearest live case of sacred legitimacy sold to a state. LEADERSHIP STATEMENT / INVESTIGATIVE REPORT
 
-- 2000s–presentConvert boom in the West via online communitiesA new population enters through aesthetics and anti-modern politics rather than ethnic inheritance.
+- 2000s–present Convert boom in the West via online communities A new population enters through aesthetics and anti-modern politics rather than ethnic inheritance.
 
 ### Moments in the room
 
@@ -222,7 +222,7 @@ Why it matters. The hierarchy that survived was selected for its usefulness. Und
 
 #### 2022 — The pulpit and the invasion
 
-Patriarch Kirill preached in support of the invasion of Ukraine. Some of the 293 clergy who signed an open letter calling for reconciliation were prosecuted or disciplined, and priests who refused the prayer for victory were defrocked 1035. The patriarch faced no synodal process of any kind.
+Patriarch Kirill preached in support of the invasion of Ukraine. Some of the 293 clergy who signed an open letter calling for reconciliation were prosecuted or disciplined, and priests who refused the prayer for victory were defrocked 10 35. The patriarch faced no synodal process of any kind.
 
 Why it matters. The clearest demonstration in this codex of accountability running in exactly one direction — downward, quickly, and only against dissent.
 
@@ -244,11 +244,11 @@ The tradition is made up of autocephalous national churches (Constantinople, Mos
 
 Branch | Where | What differs on this page's questions
 
-Ecumenical Patriarchate of Constantinople | Istanbul; Mount Athos; much of the diaspora, including the UK 1618 | It is first among equals. It claims the right to grant autocephaly, and used it for Ukraine in 2019 17.
+Ecumenical Patriarchate of Constantinople | Istanbul; Mount Athos; much of the diaspora, including the UK 16 18 | It is first among equals. It claims the right to grant autocephaly, and used it for Ukraine in 2019 17.
 
-Moscow Patriarchate | Russia, Belarus, and parishes abroad; the largest by far 13 | It broke communion (ended shared worship and sacraments) with Constantinople in 2018 17, and its patriarch is sanctioned by the UK and others 12.
+Moscow Patriarchate | Russia, Belarus, and parishes abroad; the largest by far 13 | It broke communion (ended shared worship and sacraments) with Constantinople in 2018 17, and its patriarch is sanctioned by the UK and others 1 2.
 
-Other ancient and national churches | Alexandria, Antioch, Jerusalem; Serbia, Romania, Bulgaria, Georgia, Cyprus, Greece, Poland, Albania, the Czech Lands and Slovakia 16 | Each is governed by its own synod, and several are funded by their state or have clergy on its payroll 725.
+Other ancient and national churches | Alexandria, Antioch, Jerusalem; Serbia, Romania, Bulgaria, Georgia, Cyprus, Greece, Poland, Albania, the Czech Lands and Slovakia 16 | Each is governed by its own synod, and several are funded by their state or have clergy on its payroll 7 25.
 
 Orthodox Church of Ukraine | Ukraine | Constantinople granted it autocephaly on 5 January 2019. Moscow does not recognize it 17.
 
@@ -328,7 +328,7 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | The accountability question
 
-Russia | The 1997 religion law's preamble recognizes "the special role of Orthodoxy" in Russian history 23; since 2022, "discrediting" the armed forces is an offence — used against a priest for a sermon 21 | The state protects the patriarch; the church disciplines the priests who disagree with the state 1021
+Russia | The 1997 religion law's preamble recognizes "the special role of Orthodoxy" in Russian history 23; since 2022, "discrediting" the armed forces is an offence — used against a priest for a sermon 21 | The state protects the patriarch; the church disciplines the priests who disagree with the state 10 21
 
 Ukraine | Law No. 3894-IX (2024) allows courts to ban religious bodies affiliated with the Russian Orthodox Church 5 | UN experts warned in 2025 of persecution of the Ukrainian Orthodox Church 6
 
@@ -408,7 +408,7 @@ Greek Orthodox Archdiocese of Thyateira and Great Britain: income
 
 - Greece: About 10,000 Orthodox clergy are on the state payroll 7.
 
-- Russia: There are no published accounts. The one detailed record of the Patriarchate's commercial income is the 1990s reporting on duty-free tobacco and alcohol imports 89.
+- Russia: There are no published accounts. The one detailed record of the Patriarchate's commercial income is the 1990s reporting on duty-free tobacco and alcohol imports 8 9.
 
 - Thyateira, 2024: Spending was £1.88m against income of £1.13m, and £935,680 of the income came from donations and legacies 18.
 
@@ -518,11 +518,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 2Taught 6Cultural 22
+Documented 2 Taught 6 Cultural 22
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringTaught5DevaluationTaught6GaslightingTaught7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignDocumented18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisTaught28DiscardDocumented29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Taught 6 Gaslighting Taught 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Taught 28 Discard Documented 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1138,7 +1138,7 @@ The strongest defense. Orthodoxy grieves when people leave the fullness of the C
 
 The counter. Grief becomes DISCARD when it erases the person’s actual reasons. If departure is automatically diagnosed as pride or delusion, the person has not been heard. They have been filed under pathology.
 
-Evidence grade. Documented Clergy who publicly criticised or opposed the war were suspended, defrocked or dismissed, as recorded in section 19 1022; the discarding of lay converts described above is observed practice. (sourced)
+Evidence grade. Documented Clergy who publicly criticised or opposed the war were suspended, defrocked or dismissed, as recorded in section 19 10 22; the discarding of lay converts described above is observed practice. (sourced)
 
 ### Stage 8 · Replace
 
@@ -1506,7 +1506,7 @@ Sources for this section: 1 4
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1578,7 +1578,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - record: Forum 18, 11 March 2022 21; The Star / Reuters, 24 September 2024 32
 
-- outcome: The state fined the priest; the church then removed him. The patriarch who blessed the war faced no church process 132.
+- outcome: The state fined the priest; the church then removed him. The patriarch who blessed the war faced no church process 1 32.
 
 - tactics: 17 · Smear Campaign, 28 · Discard, 30 · Plausible Deniability
 
@@ -1684,7 +1684,7 @@ People from inside Eastern Orthodoxy who raised the hard question publicly, ofte
 
 - Fr Alexei Uminsky. A well-known Moscow priest, he refused to recite the patriarch's prayer for the victory of "Holy Rus" and was defrocked in January 2024 10.
 
-- Fr Ioann Burdin. A parish priest in Kostroma diocese, he preached against the invasion, citing "Thou shalt not kill". The state fined him and a church court later banned him from serving 2132.
+- Fr Ioann Burdin. A parish priest in Kostroma diocese, he preached against the invasion, citing "Thou shalt not kill". The state fined him and a church court later banned him from serving 21 32.
 
 - Sergei Chapnin. The executive editor of the Journal of the Moscow Patriarchate, he was dismissed in December 2015 after publicly criticizing the Patriarchate's direction 22.
 
@@ -1702,11 +1702,11 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### Russia
 
-- apex: Patriarch Kirill has led the church since 2009 and is sanctioned by the UK and others 12.
+- apex: Patriarch Kirill has led the church since 2009 and is sanctioned by the UK and others 1 2.
 
 - law: The 1997 religion law's preamble gives Orthodoxy a "special role" 23, and since 2022 "discrediting" the army has been an offence 21.
 
-- documented: The record covers Burdin, Uminsky and the anti-war clergy RFE/RL has tracked 10112132.
+- documented: The record covers Burdin, Uminsky and the anti-war clergy RFE/RL has tracked 10 11 21 32.
 
 - exit: Leaving the church is legally free; opposing it publicly on the war is not 21.
 
@@ -1848,7 +1848,7 @@ You do not have to leave the liturgy to stop obeying a man. Russian priests who 
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1922,7 +1922,7 @@ Practical guidance, not legal advice.
 
 - If you were abused, go to the police or child-protection services first, not the bishop.
 
-- Find support that is not run by a church 262728.
+- Find support that is not run by a church 26 27 28.
 
 Why this matters to you
 

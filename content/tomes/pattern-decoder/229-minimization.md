@@ -5,7 +5,7 @@ chapter: 229
 title: "Minimization"
 slug: "minimization"
 source_html: "instruments/playbook/site/minimization.html"
-word_count: 1067
+word_count: 1075
 key_concepts: ["What is Minimization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 2 of 26 on the Dodging blame line.
 
-Code B 02Stage: DevalueStandard tactic T094
+Code B 02 Stage: Devalue Standard tactic T094
 
 ## What is Minimization?
 
@@ -142,17 +142,17 @@ Tone Policing leaves the size alone and objects to how you said it. Blame-Shifti
 
 Gaslighting disputes whether you remember correctly, whereas minimization lets the memory stand and shrinks what it means.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Normalization / Overton Window ManipulationPresenting harmful or hurtful treatment as ordinary and not worth questioning, so that objecting to it seems like the…
+Normalization / Overton Window Manipulation Presenting harmful or hurtful treatment as ordinary and not worth questioning, so that objecting to it seems like the…
 
 ## Where this comes up in the books
 

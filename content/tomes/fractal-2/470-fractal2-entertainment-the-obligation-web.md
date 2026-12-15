@@ -5,7 +5,7 @@ chapter: 470
 title: "The Obligation Web"
 slug: "fractal2-entertainment-the-obligation-web"
 source_html: "library/fractal2/site/fractal2/entertainment/the-obligation-web.html"
-word_count: 2601
+word_count: 2609
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Exit Prevention & Entrapment · 8 tactics
 
 in the music and entertainment industry
 
-- Obligation Installationstage 2
+- Obligation Installation stage 2
 
-- Obligation Hooksstage 2
+- Obligation Hooks stage 2
 
-- Obligation Contractsstage 2
+- Obligation Contracts stage 2
 
-- Favor Debtstage 2
+- Favor Debt stage 2
 
-- Guilt Legacystage 8
+- Guilt Legacy stage 8
 
-- Duty Scriptsstage 2
+- Duty Scripts stage 2
 
-- FOGPattern Decoder
+- FOG Pattern Decoder
 
-- Demand for Gratitudestage 2
+- Demand for Gratitude stage 2
 
 Quick read 5 min · full pattern 11 min
 

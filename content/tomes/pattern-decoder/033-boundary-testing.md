@@ -5,7 +5,7 @@ chapter: 33
 title: "Boundary Testing"
 slug: "boundary-testing"
 source_html: "instruments/playbook/site/boundary-testing.html"
-word_count: 1027
+word_count: 1035
 key_concepts: ["What is Boundary Testing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 7 of 50 on the Control over your life line.
 
-Code C 07Stage: HookStandard tactic T047
+Code C 07 Stage: Hook Standard tactic T047
 
 ## What is Boundary Testing?
 
@@ -140,14 +140,14 @@ Monitoring & Surveillance asks for standing access and accounting. Testing can b
 
 Location Tracking is a fixed condition. A testing step may be arriving unannounced where you are, once, and then again.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Commitment Traps / Foot-in-the-DoorWinning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
+Commitment Traps / Foot-in-the-Door Winning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
 
-Extinction BurstsA sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
+Extinction Bursts A sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
 
-Sexual CoercionUsing pressure, guilt, obligation or implied consequences to push someone into sexual activity without their free…
+Sexual Coercion Using pressure, guilt, obligation or implied consequences to push someone into sexual activity without their free…

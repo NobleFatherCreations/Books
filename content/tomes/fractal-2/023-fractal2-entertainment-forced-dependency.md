@@ -5,7 +5,7 @@ chapter: 23
 title: "Forced Dependency"
 slug: "fractal2-entertainment-forced-dependency"
 source_html: "library/fractal2/site/fractal2/entertainment/forced-dependency.html"
-word_count: 2690
+word_count: 2697
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Exit Prevention & Entrapment · 7 tactics
 
 in the music and entertainment industry
 
-- Financial Enmeshmentstage 2
+- Financial Enmeshment stage 2
 
-- Isolationstage 5
+- Isolation stage 5
 
-- Resource Sabotagestage 6
+- Resource Sabotage stage 6
 
-- Golden Barsstage 2
+- Golden Bars stage 2
 
-- Financial Dependence by Designstage 2
+- Financial Dependence by Design stage 2
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- Health Sabotagestage 8
+- Health Sabotage stage 8
 
 Quick read 5 min · full pattern 11 min
 

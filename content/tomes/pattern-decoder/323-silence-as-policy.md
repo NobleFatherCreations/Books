@@ -5,7 +5,7 @@ chapter: 323
 title: "Silence as Policy"
 slug: "silence-as-policy"
 source_html: "instruments/playbook/site/silence-as-policy.html"
-word_count: 1060
+word_count: 1068
 key_concepts: ["What is Silence as Policy?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Workplaces that teach people to stay quiet
 
 Station 28 of 61 on the Work, school and systems line.
 
-Code S 28Stage: ControlStandard tactic T242
+Code S 28 Stage: Control Standard tactic T242
 
 ## What is Silence as Policy?
 
@@ -142,14 +142,14 @@ Here the question is whether anyone reports at all, while Institutional Betrayal
 
 In a silenced workplace, complaints stop arriving. Algorithmic Management controls people through automated decisions, and not through the lesson that colleagues learn from watching each other.
 
-Institutional BetrayalAn institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
+Institutional Betrayal An institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
 
-HR ShieldingA workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
+HR Shielding A workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
 
-MicromanagementSoftware that assigns tasks, tracks output and makes decisions about workers’ hours, pay or jobs, with little human…
+Micromanagement Software that assigns tasks, tracks output and makes decisions about workers’ hours, pay or jobs, with little human…
 
-“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+“Polite Hostile” Environments A workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
 
-Willful Blindness as ComplicityNot looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
+Willful Blindness as Complicity Not looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…

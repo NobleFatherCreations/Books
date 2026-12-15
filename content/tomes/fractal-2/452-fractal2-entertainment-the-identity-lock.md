@@ -5,7 +5,7 @@ chapter: 452
 title: "The Identity Lock"
 slug: "fractal2-entertainment-the-identity-lock"
 source_html: "library/fractal2/site/fractal2/entertainment/the-identity-lock.html"
-word_count: 3158
+word_count: 3164
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
-- Labelingstage 3
+- Labeling stage 3
 
-- You've Changedstage 3
+- You've Changed stage 3
 
-- Social Identity Threatstage 2
+- Social Identity Threat stage 2
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Isolationstage 5
+- Isolation stage 5
 
 Quick read 5 min · full pattern 13 min
 

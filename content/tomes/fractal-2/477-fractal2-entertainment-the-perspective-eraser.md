@@ -5,7 +5,7 @@ chapter: 477
 title: "The Perspective Eraser"
 slug: "fractal2-entertainment-the-perspective-eraser"
 source_html: "library/fractal2/site/fractal2/entertainment/the-perspective-eraser.html"
-word_count: 3111
+word_count: 3115
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Identity & Psychological Destruction · 5 tactics
 
 in the music and entertainment industry
 
-- GaslightingPattern Decoder
+- Gaslighting Pattern Decoder
 
-- Perspecticidestage 4
+- Perspecticide stage 4
 
-- Weaponized Therapy-Speakstage 4
+- Weaponized Therapy-Speak stage 4
 
-- Tone Policingstage 3
+- Tone Policing stage 3
 
 - Collapse of Narrative Continuity
 

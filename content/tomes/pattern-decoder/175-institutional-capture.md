@@ -5,7 +5,7 @@ chapter: 175
 title: "Institutional Capture"
 slug: "institutional-capture"
 source_html: "instruments/playbook/site/institutional-capture.html"
-word_count: 1195
+word_count: 1205
 key_concepts: ["Safety first","What is Institutional Capture?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 36 of 50 on the Control over your life line.
 
-Code C 36Stage: ControlStandard tactic T276
+Code C 36 Stage: Control Standard tactic T276
 
 ## Safety first
 
@@ -146,18 +146,18 @@ Guilt-Tripping and Moral Framing work on your conscience, while capture works on
 
 Negative Reinforcement Traps, Phobia Indoctrination / Catastrophizing and Strategic Chaos / Crisis Manufacturing create pressure directly. The mark of Institutional Capture is that the help you would turn to is already on the other side.
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Moral FramingAnswering someone’s boundary, objection or criticism with a judgment of their character, such as selfish or disloyal…
+Moral Framing Answering someone’s boundary, objection or criticism with a judgment of their character, such as selfish or disloyal…
 
-Moral Licensing / Strategic PhilanthropyPointing to a good character or past good deeds as a reason the present complaint does not need an answer.
+Moral Licensing / Strategic Philanthropy Pointing to a good character or past good deeds as a reason the present complaint does not need an answer.
 
-Negative Reinforcement TrapsA cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
+Negative Reinforcement Traps A cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
 
-Phobia Indoctrination / CatastrophizingIntense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
+Phobia Indoctrination / Catastrophizing Intense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
 
-Strategic Chaos / Crisis ManufacturingConstant emergencies preventing strategic thinking.
+Strategic Chaos / Crisis Manufacturing Constant emergencies preventing strategic thinking.

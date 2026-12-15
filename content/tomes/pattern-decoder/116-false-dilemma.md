@@ -5,7 +5,7 @@ chapter: 116
 title: "False Dilemma"
 slug: "false-dilemma"
 source_html: "instruments/playbook/site/false-dilemma.html"
-word_count: 987
+word_count: 994
 key_concepts: ["What is False Dilemma?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Pretending there are only two choices
 
 Station 22 of 53 on the Guilt, pressure and fear line.
 
-Code G 22Stage: ConfuseStandard tactic T128
+Code G 22 Stage: Confuse Standard tactic T128
 
 ## What is False Dilemma?
 
@@ -138,15 +138,15 @@ An ultimatum attaches a penalty to saying no; a false dilemma only hides the oth
 
 Sunk cost points back at what you already invested to block leaving. The false dilemma is the one where the menu itself has been trimmed.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
 
-Choice RestrictionSomeone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
+Choice Restriction Someone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
 
-Divide and ConquerDistance or distrust is created between people who might otherwise support one another, so they do not compare notes…
+Divide and Conquer Distance or distrust is created between people who might otherwise support one another, so they do not compare notes…
 
 ## Where this comes up in the books
 

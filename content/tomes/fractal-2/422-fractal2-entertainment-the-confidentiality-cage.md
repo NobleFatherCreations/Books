@@ -5,7 +5,7 @@ chapter: 422
 title: "The Confidentiality Cage"
 slug: "fractal2-entertainment-the-confidentiality-cage"
 source_html: "library/fractal2/site/fractal2/entertainment/the-confidentiality-cage.html"
-word_count: 3271
+word_count: 3277
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Dutiful Reportingstage 6
+- Dutiful Reporting stage 6
 
-- Legal Authority Transferstage 6
+- Legal Authority Transfer stage 6
 
-- Confidentiality Weaponizationstage 6
+- Confidentiality Weaponization stage 6
 
-- Access SeverancePattern Decoder
+- Access Severance Pattern Decoder
 
-- Quiet Resolutionstage 7
+- Quiet Resolution stage 7
 
-- Permanent Silencingstage 6
+- Permanent Silencing stage 6
 
 Quick read 6 min · full pattern 13 min
 

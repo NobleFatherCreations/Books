@@ -5,7 +5,7 @@ chapter: 337
 title: "Strategic Apathy / Weaponized Indifference"
 slug: "strategic-apathy-weaponized-indifference"
 source_html: "instruments/playbook/site/strategic-apathy-weaponized-indifference.html"
-word_count: 963
+word_count: 970
 key_concepts: ["What is Strategic Apathy / Weaponized Indifference?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 14 of 26 on the Dodging blame line.
 
-Code B 14Stage: DevalueStandard tactic T092
+Code B 14 Stage: Devalue Standard tactic T092
 
 ## What is Strategic Apathy / Weaponized Indifference?
 
@@ -138,12 +138,12 @@ Minimization says your concern is small. Here the person says their own opinion 
 
 Denial refuses to admit a problem. This one does not even stake out a position that could be denied.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Double BindsGiving someone demands that contradict each other, so that whatever they choose, they are told they chose wrong.
+Double Binds Giving someone demands that contradict each other, so that whatever they choose, they are told they chose wrong.
 
-Weaponized IncompetenceA pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.
+Weaponized Incompetence A pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.

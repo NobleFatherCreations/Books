@@ -5,7 +5,7 @@ chapter: 27
 title: "The bubble, honestly"
 slug: "the-bubble-honestly"
 source_html: "library/loop/index.html#BODIES[26]"
-word_count: 671
+word_count: 672
 key_concepts: ["What the evidence complicates","What survives, and it is not small","Why the weaker claim is the more useful one","Why this chapter is written this way"]
 media_cue: null
 ---
@@ -22,7 +22,7 @@ Several substantial studies have found that people encounter more politically cr
 
 Studies that experimentally altered what people were shown have generally found smaller effects on attitudes than the bubble story predicts. Work on news consumption has repeatedly found that the heaviest consumers of partisan media are a small minority, and that most people's media diets are more mixed and more incidental than assumed. And the strongest sorting effects appear to be social rather than algorithmic — who you chose to follow, and what your friends share, do more work than the ranking function.
 
-The honest position: the strong version of the filter bubble is not well supported.*Appendix C sorts every major claim in this book as well-evidenced, contested, or this book’s own inference — this chapter’s own text places this one in the contested category. People are exposed to disagreement online, often more than off it.
+The honest position: the strong version of the filter bubble is not well supported.* Appendix C sorts every major claim in this book as well-evidenced, contested, or this book’s own inference — this chapter’s own text places this one in the contested category. People are exposed to disagreement online, often more than off it.
 
 ### What survives, and it is not small
 

@@ -5,7 +5,7 @@ chapter: 307
 title: "Retroactive Justification"
 slug: "retroactive-justification"
 source_html: "instruments/playbook/site/retroactive-justification.html"
-word_count: 1095
+word_count: 1105
 key_concepts: ["What is Retroactive Justification?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 33 of 46 on the Twisting what is real line.
 
-Code T 33Stage: ConfuseStandard tactic T180
+Code T 33 Stage: Confuse Standard tactic T180
 
 ## What is Retroactive Justification?
 
@@ -142,18 +142,18 @@ Projection and Role Reversal Traps turn attention onto you, and Preemptive Accus
 
 Authority Hijack and Weaponized Therapy-Speak borrow outside weight for a claim, and Accountability Evasion via Diagnosis / Trash-Can Diagnosis uses a label to avoid blame. Retroactive Justification is about when a reason was born, and about pretending it was born earlier.
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
-Authority HijackAuthority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
+Authority Hijack Authority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
-Role Reversal TrapsSomeone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
+Role Reversal Traps Someone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
 
-Weaponized Therapy-SpeakUsing therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
+Weaponized Therapy-Speak Using therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…

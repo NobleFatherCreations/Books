@@ -5,7 +5,7 @@ chapter: 122
 title: "Fear Installation"
 slug: "fear-installation"
 source_html: "instruments/playbook/site/fear-installation.html"
-word_count: 1258
+word_count: 1268
 key_concepts: ["Safety first","What is Fear Installation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 35 of 50 on the Control over your life line.
 
-Code C 35Stage: ControlStandard tactic T248
+Code C 35 Stage: Control Standard tactic T248
 
 ## Safety first
 
@@ -150,18 +150,18 @@ Guilt-Tripping works through obligation rather than threat, and Moral Framing re
 
 Moral Licensing / Strategic Philanthropy is a separate move, using a good reputation as cover. The mark of Fear Installation is a background dread that stays even when nothing is happening.
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Moral FramingAnswering someone’s boundary, objection or criticism with a judgment of their character, such as selfish or disloyal…
+Moral Framing Answering someone’s boundary, objection or criticism with a judgment of their character, such as selfish or disloyal…
 
-Moral Licensing / Strategic PhilanthropyPointing to a good character or past good deeds as a reason the present complaint does not need an answer.
+Moral Licensing / Strategic Philanthropy Pointing to a good character or past good deeds as a reason the present complaint does not need an answer.
 
-Negative Reinforcement TrapsA cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
+Negative Reinforcement Traps A cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
 
-Phobia Indoctrination / CatastrophizingIntense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
+Phobia Indoctrination / Catastrophizing Intense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
 
-Strategic Chaos / Crisis ManufacturingConstant emergencies preventing strategic thinking.
+Strategic Chaos / Crisis Manufacturing Constant emergencies preventing strategic thinking.

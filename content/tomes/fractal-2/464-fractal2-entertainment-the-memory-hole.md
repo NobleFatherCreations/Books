@@ -5,7 +5,7 @@ chapter: 464
 title: "The Memory Hole"
 slug: "fractal2-entertainment-the-memory-hole"
 source_html: "library/fractal2/site/fractal2/entertainment/the-memory-hole.html"
-word_count: 2623
+word_count: 2629
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Reality Distortion & Perception Control · 6 tactics
 
 in the music and entertainment industry
 
-- Revisionist Historystage 4
+- Revisionist History stage 4
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- Social Proofstage 4
+- Social Proof stage 4
 
-- GaslightingPattern Decoder
+- Gaslighting Pattern Decoder
 
-- Document Destructionstage 7
+- Document Destruction stage 7
 
-- Repetition as Truthstage 4
+- Repetition as Truth stage 4
 
 Quick read 4 min · full pattern 11 min
 

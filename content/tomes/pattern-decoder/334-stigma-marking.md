@@ -5,7 +5,7 @@ chapter: 334
 title: "Stigma Marking"
 slug: "stigma-marking"
 source_html: "instruments/playbook/site/stigma-marking.html"
-word_count: 1095
+word_count: 1105
 key_concepts: ["What is Stigma Marking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 59 of 61 on the Work, school and systems line.
 
-Code S 59Stage: DevalueStandard tactic T110
+Code S 59 Stage: Devalue Standard tactic T110
 
 ## What is Stigma Marking?
 
@@ -144,18 +144,18 @@ Unwritten Rules hide a standard you are judged by, whereas here nothing is hidde
 
 Credit Theft, Credit Laundering and Weaponized Incompetence are about who gets credit and who does the work. Stigma Marking stands apart because the help or status itself is turned into a display.
 
-Credit LaunderingPassing someone’s idea or work along through several people, each rewording it a little, until no one can trace it…
+Credit Laundering Passing someone’s idea or work along through several people, each rewording it a little, until no one can trace it…
 
-Credit TheftSomeone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
+Credit Theft Someone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
 
-Cultural PenaltySpeech, work or knowledge that differs from one dominant style is marked as wrong or lesser, whatever its substance.
+Cultural Penalty Speech, work or knowledge that differs from one dominant style is marked as wrong or lesser, whatever its substance.
 
-Experience ErasureReal experience, skill or history is declared not to count because it lacks the system’s own credential, format or…
+Experience Erasure Real experience, skill or history is declared not to count because it lacks the system’s own credential, format or…
 
-Impossible MetricsGiving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
+Impossible Metrics Giving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
 
-Performance Framework ManipulationDesigning ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
+Performance Framework Manipulation Designing ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
 
-Unwritten RulesSuccess depends on expectations nobody states, and people who did not arrive already knowing them are judged as failing.
+Unwritten Rules Success depends on expectations nobody states, and people who did not arrive already knowing them are judged as failing.
 
-Weaponized IncompetenceA pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.
+Weaponized Incompetence A pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.

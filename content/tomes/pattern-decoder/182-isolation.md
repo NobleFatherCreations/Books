@@ -5,7 +5,7 @@ chapter: 182
 title: "Isolation"
 slug: "isolation"
 source_html: "instruments/playbook/site/isolation.html"
-word_count: 1174
+word_count: 1182
 key_concepts: ["Safety first","What is Isolation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 2 of 50 on the Control over your life line.
 
-Code C 02Stage: IsolateStandard tactic T186
+Code C 02 Stage: Isolate Standard tactic T186
 
 ## Safety first
 
@@ -150,14 +150,14 @@ Monitoring & Surveillance checks up on you, and a person can be monitored while 
 
 Isolation is the slower loss of people over many months, with no single refusal behind it.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
-Punishment of BoundariesWhen someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
+Punishment of Boundaries When someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
 
-Exclusive MeaningClaiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
+Exclusive Meaning Claiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
 
-Milieu ControlA group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
+Milieu Control A group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
 
-Information ControlNarrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
+Information Control Narrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…

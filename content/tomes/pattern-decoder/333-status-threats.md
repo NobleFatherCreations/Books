@@ -5,7 +5,7 @@ chapter: 333
 title: "Status Threats"
 slug: "status-threats"
 source_html: "instruments/playbook/site/status-threats.html"
-word_count: 986
+word_count: 993
 key_concepts: ["Safety first","What is Status Threats?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 37 of 50 on the Control over your life line.
 
-Code C 37Stage: ControlStandard tactic T298
+Code C 37 Stage: Control Standard tactic T298
 
 ## Safety first
 
@@ -146,12 +146,12 @@ Phobia Indoctrination / Catastrophizing builds a general fear of disaster; Statu
 
 Guilt-Tripping works through obligation rather than fear. Document Confiscation removes the papers themselves; status threats use the risk of losing status as the lever.
 
-Document ConfiscationPassports, identity papers, visas or certificates are taken “for safekeeping”, so leaving, travelling or proving who…
+Document Confiscation Passports, identity papers, visas or certificates are taken “for safekeeping”, so leaving, travelling or proving who…
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Phobia Indoctrination / CatastrophizingIntense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
+Phobia Indoctrination / Catastrophizing Intense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…

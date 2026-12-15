@@ -5,7 +5,7 @@ chapter: 7
 title: "How They Get Your Yes Before You Finish Your Dab"
 slug: "how-they-get-your-yes-before-you-finish-your-dab"
 source_html: "library/wook/how-they-get-your-yes-before-you-finish-your-dab.html"
-word_count: 12807
+word_count: 12810
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Wook in Sheep’s Clothing","Track 01: The Kandi Debt Racket"]
 media_cue: null
 ---
@@ -1034,8 +1034,8 @@ Chapter 3
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

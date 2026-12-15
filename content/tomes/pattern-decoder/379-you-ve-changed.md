@@ -5,7 +5,7 @@ chapter: 379
 title: "“You’ve Changed”"
 slug: "you-ve-changed"
 source_html: "instruments/playbook/site/you-ve-changed.html"
-word_count: 1188
+word_count: 1198
 key_concepts: ["What is “You’ve Changed”?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 10 of 28 on the Put-downs that wear you down line.
 
-Code W 10Stage: DevalueStandard tactic T106
+Code W 10 Stage: Devalue Standard tactic T106
 
 ## What is “You’ve Changed”?
 
@@ -144,18 +144,18 @@ Here warmth is tied to one condition, going back. Moving Goalposts shifts the st
 
 ‘You’ve Changed’ stands apart because it treats your growth itself as the offense.
 
-BaitingProvoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
+Baiting Provoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Labeling as Identity WarfareOthers pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
+Labeling as Identity Warfare Others pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
 
-Moving GoalpostsChanging what counts as success after you have met the standard that was set, so that you can never quite finish.
+Moving Goalposts Changing what counts as success after you have met the standard that was set, so that you can never quite finish.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.

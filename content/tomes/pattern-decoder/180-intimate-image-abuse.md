@@ -5,7 +5,7 @@ chapter: 180
 title: "Intimate Image Abuse"
 slug: "intimate-image-abuse"
 source_html: "instruments/playbook/site/intimate-image-abuse.html"
-word_count: 1292
+word_count: 1300
 key_concepts: ["Safety first","What is Intimate Image Abuse?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 24 of 25 on the Online and technology line.
 
-Code O 24Stage: ReplaceStandard tactic T334
+Code O 24 Stage: Replace Standard tactic T334
 
 ## Safety first
 
@@ -152,14 +152,14 @@ Public Humiliation exposes someone in front of others, though not always with se
 
 Intimate image abuse presses with a threat of exposure, and may ask for money or more images instead. Stalking & Surveillance (Post-Separation) may sit alongside it, but it is about following and watching, and not about exposing private images.
 
-Public ExposureSomeone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
+Public Exposure Someone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
 
-Overcorrection DemandsOvercorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
+Overcorrection Demands Overcorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-Blackmail / Leverage ExploitationHolding private or damaging information, true or not, over someone to force compliance or silence, under a stated or…
+Blackmail / Leverage Exploitation Holding private or damaging information, true or not, over someone to force compliance or silence, under a stated or…
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-Sexual CoercionUsing pressure, guilt, obligation or implied consequences to push someone into sexual activity without their free…
+Sexual Coercion Using pressure, guilt, obligation or implied consequences to push someone into sexual activity without their free…

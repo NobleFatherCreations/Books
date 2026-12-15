@@ -5,7 +5,7 @@ chapter: 7
 title: "The Enforcer: How You Carry It Home"
 slug: "the-enforcer"
 source_html: "library/fracture/the-enforcer.html"
-word_count: 7774
+word_count: 7777
 key_concepts: ["In plain words","Cold Open","What an Enforcer Actually Is","Role One — The Parent: Enforcement Through Love","The Exit — From Parent-enforcer to Parent-shield","Role Two — The Consumer: Enforcement Through Identity","The Exit — From Consumer-enforcer to Consumer-witness","Role Three — The Voter: Enforcement Through Team"]
 media_cue: null
 ---
@@ -430,8 +430,8 @@ All 195 sources for the series
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

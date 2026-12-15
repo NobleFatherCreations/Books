@@ -5,7 +5,7 @@ chapter: 273
 title: "Pile-Ons / Brigading"
 slug: "pile-ons-brigading"
 source_html: "instruments/playbook/site/pile-ons-brigading.html"
-word_count: 1037
+word_count: 1044
 key_concepts: ["What is Pile-Ons / Brigading?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 13 of 22 on the Turning people against you line.
 
-Code P 13Stage: IsolateStandard tactic T195
+Code P 13 Stage: Isolate Standard tactic T195
 
 ## What is Pile-Ons / Brigading?
 
@@ -144,12 +144,12 @@ A pile-on needs no recruiter and no plan. The crowd forms because people see oth
 
 What defines it is many separate voices stacked on one person in a short window.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-MobbingA group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.
+Mobbing A group harasses one person for weeks or months, most often at work or in a community, and wears down their standing.
 
-Stochastic Harassment DirectionSomeone keeps describing a named person in angry terms to a big audience, so some listeners predictably harass them…
+Stochastic Harassment Direction Someone keeps describing a named person in angry terms to a big audience, so some listeners predictably harass them…
 
-Context CollapseSaving a person’s messages, posts or remarks without their context, then bringing them out later at the moment they…
+Context Collapse Saving a person’s messages, posts or remarks without their context, then bringing them out later at the moment they…

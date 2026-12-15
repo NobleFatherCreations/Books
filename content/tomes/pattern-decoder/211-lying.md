@@ -5,7 +5,7 @@ chapter: 211
 title: "Lying"
 slug: "lying"
 source_html: "instruments/playbook/site/lying.html"
-word_count: 1057
+word_count: 1068
 key_concepts: ["What is Lying?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 43 of 46 on the Twisting what is real line.
 
-Code T 43Pattern
+Code T 43 Pattern
 
 ## What is Lying?
 
@@ -34,15 +34,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Lying is an umbrella name for several tactics. It is made of these tactics:
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Revisionist HistoryChanging the agreed account of past events so it matches the story someone prefers now, even though others clearly…
+Revisionist History Changing the agreed account of past events so it matches the story someone prefers now, even though others clearly…
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…
 
-Half-Truth FramingChoosing and arranging statements that are each true so that the listener ends up with a false overall picture.
+Half-Truth Framing Choosing and arranging statements that are each true so that the listener ends up with a false overall picture.
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
 ## Signs it might be this
 
@@ -154,12 +154,12 @@ Fabricated Evidence adds a manufactured document or screenshot to back the claim
 
 A lie stands alone as a flat statement the speaker knows is untrue.
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-ExaggerationStretching a claim with words like always, never, everyone or nothing, so it sounds bigger and harder to answer than…
+Exaggeration Stretching a claim with words like always, never, everyone or nothing, so it sounds bigger and harder to answer than…
 
-Half-Truth FramingChoosing and arranging statements that are each true so that the listener ends up with a false overall picture.
+Half-Truth Framing Choosing and arranging statements that are each true so that the listener ends up with a false overall picture.
 
-CatfishingBuilding an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
+Catfishing Building an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…

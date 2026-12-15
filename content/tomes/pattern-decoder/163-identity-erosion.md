@@ -5,7 +5,7 @@ chapter: 163
 title: "Identity Erosion"
 slug: "identity-erosion"
 source_html: "instruments/playbook/site/identity-erosion.html"
-word_count: 1398
+word_count: 1411
 key_concepts: ["Safety first","What is Identity Erosion?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 21 of 28 on the Put-downs that wear you down line.
 
-Code W 21Pattern
+Code W 21 Pattern
 
 ## Safety first
 
@@ -44,17 +44,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Identity Erosion is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Approval Addiction CultivationComing to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
+Approval Addiction Cultivation Coming to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
 ## Signs it might be this
 
@@ -166,17 +166,17 @@ Fawning is appeasing a person who feels threatening, as a way of staying safe, a
 
 Self-Gaslighting Induction is the habit of doubting your own memory and perception, whereas here what has faded is knowing what you want. Identity Hooking has someone claim your achievements as theirs, which this does not require.
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Approval Addiction CultivationComing to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
+Approval Addiction Cultivation Coming to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
 ## Where this comes up in the books
 

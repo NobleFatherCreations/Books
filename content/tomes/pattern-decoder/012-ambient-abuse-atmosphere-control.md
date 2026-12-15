@@ -5,7 +5,7 @@ chapter: 12
 title: "Ambient Abuse / Atmosphere Control"
 slug: "ambient-abuse-atmosphere-control"
 source_html: "instruments/playbook/site/ambient-abuse-atmosphere-control.html"
-word_count: 1125
+word_count: 1132
 key_concepts: ["Safety first","What is Ambient Abuse / Atmosphere Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A tense mood with no single incident
 
 Station 7 of 28 on the Put-downs that wear you down line.
 
-Code W 07Stage: ConfuseStandard tactic T135
+Code W 07 Stage: Confuse Standard tactic T135
 
 ## Safety first
 
@@ -146,12 +146,12 @@ Ambient abuse is an undercurrent with no single expression to point to, while co
 
 Emotional Invalidation answers your feelings when you state them. This mood is felt even when nothing is said.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Negative Reinforcement TrapsA cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
+Negative Reinforcement Traps A cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
 
-Ambient Sexual ThreatA sexually charged or menacing atmosphere around a person, kept alive by repeated small signals. The person stays on…
+Ambient Sexual Threat A sexually charged or menacing atmosphere around a person, kept alive by repeated small signals. The person stays on…

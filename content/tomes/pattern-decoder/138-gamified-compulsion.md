@@ -5,7 +5,7 @@ chapter: 138
 title: "Gamified Compulsion"
 slug: "gamified-compulsion"
 source_html: "instruments/playbook/site/gamified-compulsion.html"
-word_count: 1124
+word_count: 1132
 key_concepts: ["Safety first","What is Gamified Compulsion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 15 of 25 on the Online and technology line.
 
-Code O 15Stage: HookStandard tactic T070
+Code O 15 Stage: Hook Standard tactic T070
 
 ## Safety first
 
@@ -150,14 +150,14 @@ Parasocial Manipulation Engineering builds a one-sided bond with a person or cha
 
 Platform Migration moves you elsewhere. The marker is earned progress that resets when you rest.
 
-Algorithmic Targeting of Vulnerable PopulationsFinding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
+Algorithmic Targeting of Vulnerable Populations Finding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
 
-Buried ConsentAgreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
+Buried Consent Agreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
 
-Forced ContinuityA free or low-cost start turns into ongoing payment or commitment without a clear moment where you choose to continue.
+Forced Continuity A free or low-cost start turns into ongoing payment or commitment without a clear moment where you choose to continue.
 
-Parasocial Manipulation EngineeringBuilding a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
+Parasocial Manipulation Engineering Building a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
 
-Persistent NaggingThe same request or prompt keeps coming back, with no way to make it stop, until giving in is easier than saying no…
+Persistent Nagging The same request or prompt keeps coming back, with no way to make it stop, until giving in is easier than saying no…
 
-Platform MigrationSteering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…
+Platform Migration Steering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…

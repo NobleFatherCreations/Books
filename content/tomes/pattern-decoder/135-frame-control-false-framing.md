@@ -5,7 +5,7 @@ chapter: 135
 title: "Frame Control / False Framing"
 slug: "frame-control-false-framing"
 source_html: "instruments/playbook/site/frame-control-false-framing.html"
-word_count: 1120
+word_count: 1128
 key_concepts: ["What is Frame Control / False Framing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Changing what the conversation is about
 
 Station 22 of 46 on the Twisting what is real line.
 
-Code T 22Stage: ConfuseStandard tactic T112
+Code T 22 Stage: Confuse Standard tactic T112
 
 ## What is Frame Control / False Framing?
 
@@ -140,17 +140,17 @@ Deflection steps away from the issue with a tangent or a counter-question, and o
 
 Projection hands your complaint back as an accusation of the same behavior, while this hands it back as a remark about who you are. Priming / Narrative Seeding installs a lens before a talk begins, whereas this works inside the talk as it unfolds.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
-Priming / Narrative SeedingGiving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
+Priming / Narrative Seeding Giving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
 
-Meta-GaslightingAnswering a person’s naming of a harmful pattern by denying it and suggesting that naming it is itself the harm.
+Meta-Gaslighting Answering a person’s naming of a harmful pattern by denying it and suggesting that naming it is itself the harm.
 
-Half-Truth FramingChoosing and arranging statements that are each true so that the listener ends up with a false overall picture.
+Half-Truth Framing Choosing and arranging statements that are each true so that the listener ends up with a false overall picture.
 
-Burden of Proof Shifting / SealioningPressing someone again and again, in a polite tone, to produce evidence or explanation. It wears them out and does not…
+Burden of Proof Shifting / Sealioning Pressing someone again and again, in a polite tone, to produce evidence or explanation. It wears them out and does not…
 
 ## Where this comes up in the books
 

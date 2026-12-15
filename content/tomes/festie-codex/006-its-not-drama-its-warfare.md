@@ -5,7 +5,7 @@ chapter: 6
 title: "It’s Not Drama, It’s Warfare"
 slug: "its-not-drama-its-warfare"
 source_html: "library/wook/its-not-drama-its-warfare.html"
-word_count: 7798
+word_count: 7801
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Lot Rat","Track 01: The Overt Lot Rat"]
 media_cue: null
 ---
@@ -632,8 +632,8 @@ Chapter 2
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

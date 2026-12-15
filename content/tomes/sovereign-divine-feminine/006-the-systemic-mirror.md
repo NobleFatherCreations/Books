@@ -5,7 +5,7 @@ chapter: 6
 title: "The Systemic Mirror: How These Tactics Scale in Culture and Institutions"
 slug: "the-systemic-mirror"
 source_html: "library/feminine/the-systemic-mirror.html"
-word_count: 836
+word_count: 839
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Systemic Mirror — Patriarchal Echo — “Be nice.”","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -248,8 +248,8 @@ Your self-abandonment is not.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

@@ -5,7 +5,7 @@ chapter: 293
 title: "Public Exposure"
 slug: "public-exposure"
 source_html: "instruments/playbook/site/public-exposure.html"
-word_count: 1144
+word_count: 1152
 key_concepts: ["Safety first","What is Public Exposure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 13 of 28 on the Put-downs that wear you down line.
 
-Code W 13Stage: DiscardStandard tactic T307
+Code W 13 Stage: Discard Standard tactic T307
 
 ## Safety first
 
@@ -150,14 +150,14 @@ Shame Installation targets your sense of being deeply inadequate and can happen 
 
 Public humiliation is a moment played to the people in the room or the group chat. Humiliation Rituals dress the degradation as initiation or discipline and say the pain proves it is working.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-Humiliation RitualsA formal routine of shaming people in front of others, presented as initiation or growth, where the pain is treated as…
+Humiliation Rituals A formal routine of shaming people in front of others, presented as initiation or growth, where the pain is treated as…
 
-Group ConsolidationPublicly punishing one person harshly enough that everyone watching learns what disagreement will cost them.
+Group Consolidation Publicly punishing one person harshly enough that everyone watching learns what disagreement will cost them.
 
-Intimate Image AbuseSharing or threatening to share private sexual images of someone without consent, including fake ones, often with a…
+Intimate Image Abuse Sharing or threatening to share private sexual images of someone without consent, including fake ones, often with a…
 
-Overcorrection DemandsOvercorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
+Overcorrection Demands Overcorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…

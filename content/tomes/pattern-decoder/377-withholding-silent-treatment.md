@@ -5,7 +5,7 @@ chapter: 377
 title: "Withholding / Silent Treatment"
 slug: "withholding-silent-treatment"
 source_html: "instruments/playbook/site/withholding-silent-treatment.html"
-word_count: 1092
+word_count: 1100
 key_concepts: ["What is Withholding / Silent Treatment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 17 of 53 on the Guilt, pressure and fear line.
 
-Code G 17Stage: DevalueStandard tactic T081
+Code G 17 Stage: Devalue Standard tactic T081
 
 ## What is Withholding / Silent Treatment?
 
@@ -146,17 +146,17 @@ Hoovering is contact that returns after a break, with promises of change. The si
 
 Negging keeps up contact and lowers your confidence through digs. Here the contact itself is the thing taken away.
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-NeggingSlipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
+Negging Slipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
 
-Punishment of BoundariesWhen someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
+Punishment of Boundaries When someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
 
-Negative Reinforcement TrapsA cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
+Negative Reinforcement Traps A cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
 
-Ghosting as ControlCutting off all contact with no explanation and then returning later, leaving the other person with questions they…
+Ghosting as Control Cutting off all contact with no explanation and then returning later, leaving the other person with questions they…
 
 ## Where this comes up in the books
 

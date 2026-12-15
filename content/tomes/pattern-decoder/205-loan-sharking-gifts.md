@@ -5,7 +5,7 @@ chapter: 205
 title: "Loan-Sharking Gifts"
 slug: "loan-sharking-gifts"
 source_html: "instruments/playbook/site/loan-sharking-gifts.html"
-word_count: 1041
+word_count: 1048
 key_concepts: ["What is Loan-Sharking Gifts?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 9 of 53 on the Guilt, pressure and fear line.
 
-Code G 09Stage: IdealizeStandard tactic T010
+Code G 09 Stage: Idealize Standard tactic T010
 
 ## What is Loan-Sharking Gifts?
 
@@ -136,15 +136,15 @@ Demand for Gratitude asks for thanks as payment for help. This tactic treats the
 
 Guilt-Tripping targets your conscience after a refusal, without any gift. Pity Plays seek sympathy by showing helplessness, while this one builds an obligation out of something the giver actually handed over.
 
-Demand for GratitudeExpecting thanks on demand, in the right words or amount, as the price of help. The generosity ends up with conditions…
+Demand for Gratitude Expecting thanks on demand, in the right words or amount, as the price of help. The generosity ends up with conditions…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Pity PlaysAnswering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
+Pity Plays Answering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
 
-Obligation HooksHanding someone a secret, a sacrifice or a rule they never agreed to, then treating their loyalty as a debt they must…
+Obligation Hooks Handing someone a secret, a sacrifice or a rule they never agreed to, then treating their loyalty as a debt they must…
 
 ## Where this comes up in the books
 

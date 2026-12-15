@@ -5,7 +5,7 @@ chapter: 217
 title: "Manufactured Consent"
 slug: "manufactured-consent"
 source_html: "instruments/playbook/site/manufactured-consent.html"
-word_count: 1155
+word_count: 1163
 key_concepts: ["What is Manufactured Consent?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Shaping choices so people think they agreed
 
 Station 20 of 25 on the Groups, cults and propaganda line.
 
-Code M 20Stage: ControlStandard tactic T270
+Code M 20 Stage: Control Standard tactic T270
 
 ## What is Manufactured Consent?
 
@@ -140,17 +140,17 @@ Astroturfing fakes grassroots voices. Manufactured Consent needs no fake voices,
 
 Reflexive Control feeds chosen inputs to a particular opponent to steer a specific decision, while here the audience is a whole public. Normative Messaging announces what most people do, whereas this works through facts and options that never appear.
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Choice RestrictionSomeone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
+Choice Restriction Someone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
 
-False Consensus / Social Proof PressureSomeone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
+False Consensus / Social Proof Pressure Someone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
 
-Pseudo-ConsultationAsking for opinions, feedback or comment after the decision is already made, when the input can no longer change…
+Pseudo-Consultation Asking for opinions, feedback or comment after the decision is already made, when the input can no longer change…
 
-Normalization / Overton Window ManipulationPresenting harmful or hurtful treatment as ordinary and not worth questioning, so that objecting to it seems like the…
+Normalization / Overton Window Manipulation Presenting harmful or hurtful treatment as ordinary and not worth questioning, so that objecting to it seems like the…
 
-Computational PropagandaUsing bots, fake accounts and automated tools to flood public talk with political messages posing as real opinion, at…
+Computational Propaganda Using bots, fake accounts and automated tools to flood public talk with political messages posing as real opinion, at…
 
 ## Where this comes up in the books
 

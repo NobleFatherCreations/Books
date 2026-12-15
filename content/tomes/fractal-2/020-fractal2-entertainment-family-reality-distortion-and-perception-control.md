@@ -5,7 +5,7 @@ chapter: 20
 title: "Reality Distortion & Perception Control"
 slug: "fractal2-entertainment-family-reality-distortion-and-perception-control"
 source_html: "library/fractal2/site/fractal2/entertainment/family-reality-distortion-and-perception-control.html"
-word_count: 739
+word_count: 769
 key_concepts: []
 media_cue: null
 ---
@@ -22,22 +22,22 @@ The sector has its own phrases for it. That's not how it works. That's standard.
 
 The defense is deliberately unglamorous. After every call, send the short written summary: per our call, my understanding is. Ask for it to be corrected if it is wrong. Keep the date a split sheet was signed relative to the session. Save the versions. Find a witness who was in the room, or a colleague who will listen without trying to settle it for you. You are not trying to win an argument about the past. You are trying to keep your own account of it intact, in a form that someone else can read.
 
-- 01The Gaslighting MachineThe Gaslighting Machine is the sequence where a verbal promise about terms, credit or control is denied, rewritten, shrunk, reversed and repeated until the person who heard it stops…6 tactics
+- 01 The Gaslighting Machine The Gaslighting Machine is the sequence where a verbal promise about terms, credit or control is denied, rewritten, shrunk, reversed and repeated until the person who heard it stops… 6 tactics
 
-- 02Reality ReplacementReality Replacement is the sequence where an account of events is re-authored, repeated and endorsed until it takes the place of the original, using Revisionist History, Repetition as…6 tactics
+- 02 Reality Replacement Reality Replacement is the sequence where an account of events is re-authored, repeated and endorsed until it takes the place of the original, using Revisionist History, Repetition as… 6 tactics
 
-- 03The Confusion ProtocolThe Confusion Protocol is the sequence where a document or conversation is made so tangled, circular and crowded that the person with the question stops asking it, using Word Salad…6 tactics
+- 03 The Confusion Protocol The Confusion Protocol is the sequence where a document or conversation is made so tangled, circular and crowded that the person with the question stops asking it, using Word Salad… 6 tactics
 
-- 04The Memory HoleThe Memory Hole is the sequence where records, versions and witnesses are removed or recast until an event can no longer be shown to have happened as it did, using Revisionist History…6 tactics
+- 04 The Memory Hole The Memory Hole is the sequence where records, versions and witnesses are removed or recast until an event can no longer be shown to have happened as it did, using Revisionist History… 6 tactics
 
-- 05The False NarrativeThe False Narrative is the sequence where an inaccurate account of events is framed, spread and repeated until the person who disputes it is recast as the problem, using False Framing…7 tactics
+- 05 The False Narrative The False Narrative is the sequence where an inaccurate account of events is framed, spread and repeated until the person who disputes it is recast as the problem, using False Framing… 7 tactics
 
-- 06The Double Bind TrapThe Double Bind Trap is the sequence where two instructions that contradict each other are placed in the same document, so that any action can be framed as a failure, using Double Binds…6 tactics
+- 06 The Double Bind Trap The Double Bind Trap is the sequence where two instructions that contradict each other are placed in the same document, so that any action can be framed as a failure, using Double Binds… 6 tactics
 
-- 07Perspective PoisoningPerspective Poisoning is the sequence where the frame is installed before the evidence arrives, so that new information is read through a lens the person did not choose, using Anchoring…7 tactics
+- 07 Perspective Poisoning Perspective Poisoning is the sequence where the frame is installed before the evidence arrives, so that new information is read through a lens the person did not choose, using Anchoring… 7 tactics
 
-- 08The Meaning HijackThe Meaning Hijack is the sequence where warm, familiar words are kept deliberately open and then redefined in the document to mean something narrower, using Strategic Ambiguity, Redefining…6 tactics
+- 08 The Meaning Hijack The Meaning Hijack is the sequence where warm, familiar words are kept deliberately open and then redefined in the document to mean something narrower, using Strategic Ambiguity, Redefining… 6 tactics
 
-- 09The Unwinnable ConversationThe Unwinnable Conversation is the sequence where a discussion is arranged so that no point can be settled, using Pseudo-Logic, Gish Gallop / Firehose of Falsehood, Exaggeration, Gotcha…7 tactics
+- 09 The Unwinnable Conversation The Unwinnable Conversation is the sequence where a discussion is arranged so that no point can be settled, using Pseudo-Logic, Gish Gallop / Firehose of Falsehood, Exaggeration, Gotcha… 7 tactics
 
-- 10The Information LaundromatThe Information Laundromat is the sequence where a skewed or false claim is placed where people and tools will pick it up, passed along until its origin is lost, and made to look popular…7 tactics
+- 10 The Information Laundromat The Information Laundromat is the sequence where a skewed or false claim is placed where people and tools will pick it up, passed along until its origin is lost, and made to look popular… 7 tactics

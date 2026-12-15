@@ -5,7 +5,7 @@ chapter: 105
 title: "Emotional Parasitism"
 slug: "emotional-parasitism"
 source_html: "instruments/playbook/site/emotional-parasitism.html"
-word_count: 1007
+word_count: 1014
 key_concepts: ["What is Emotional Parasitism?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 11 of 31 on the Love that hooks you line.
 
-Code L 11Stage: HookStandard tactic T059
+Code L 11 Stage: Hook Standard tactic T059
 
 ## What is Emotional Parasitism?
 
@@ -140,12 +140,12 @@ Premature Vulnerability is an early burst of heavy disclosure that creates a dut
 
 The Rescue Hook draws you into practical tasks through visible helplessness, while parasitism is about emotional attention. Warmth poured on at the start is the opposite of this slow drain, and belongs to Love Bombing.
 
-Manufactured IntimacyCreating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
+Manufactured Intimacy Creating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
 
-The Rescue HookShowing a need that seems helpless, so you take over tasks or feelings unasked and your effort is treated as devotion.
+The Rescue Hook Showing a need that seems helpless, so you take over tasks or feelings unasked and your effort is treated as devotion.
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-ObjectificationTreating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
+Objectification Treating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
 
-ParentificationA child or partner is put in the permanent role of caring for an adult’s feelings, practical needs and crises, at the…
+Parentification A child or partner is put in the permanent role of caring for an adult’s feelings, practical needs and crises, at the…

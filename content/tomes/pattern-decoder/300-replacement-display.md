@@ -5,7 +5,7 @@ chapter: 300
 title: "Replacement Display"
 slug: "replacement-display"
 source_html: "instruments/playbook/site/replacement-display.html"
-word_count: 916
+word_count: 922
 key_concepts: ["What is Replacement Display?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 30 of 31 on the Love that hooks you line.
 
-Code L 30Stage: DiscardStandard tactic T310
+Code L 30 Stage: Discard Standard tactic T310
 
 ## What is Replacement Display?
 
@@ -138,10 +138,10 @@ Sudden Devaluation is the drop in how you are treated; Replacement Display adds 
 
 Managed Exit and Punitive Transfer move you out of a role; the display is about making that visible. Ordinary moving on differs because it is not aimed at you.
 
-Managed ExitOrchestrating the departure to maximize the system’s control over the narrative.
+Managed Exit Orchestrating the departure to maximize the system’s control over the narrative.
 
-Punitive TransferAfter raising a concern, the person is moved to a different place, team, class or role, presented as routine.
+Punitive Transfer After raising a concern, the person is moved to a different place, team, class or role, presented as routine.
 
-Record ErasureRecords, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
+Record Erasure Records, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
 
-Sudden DevaluationAn abrupt shift from investment to disposal.
+Sudden Devaluation An abrupt shift from investment to disposal.

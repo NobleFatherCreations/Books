@@ -5,7 +5,7 @@ chapter: 85
 title: "Diffusion of Responsibility"
 slug: "diffusion-of-responsibility"
 source_html: "instruments/playbook/site/diffusion-of-responsibility.html"
-word_count: 1079
+word_count: 1087
 key_concepts: ["What is Diffusion of Responsibility?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Everyone points to someone else
 
 Station 2 of 61 on the Work, school and systems line.
 
-Code S 02Stage: ConfuseStandard tactic T144
+Code S 02 Stage: Confuse Standard tactic T144
 
 ## What is Diffusion of Responsibility?
 
@@ -140,17 +140,17 @@ Legal threats name an authority to frighten you, but Diffusion of Responsibility
 
 Here no single person stays long enough to say anything. Therapy-speak needs a speaker using clinical words, and this runaround often involves none at all.
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.
 
-Weaponized Therapy-SpeakUsing therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
+Weaponized Therapy-Speak Using therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
 
-Willful Blindness as ComplicityNot looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
+Willful Blindness as Complicity Not looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
 
-MicromanagementSoftware that assigns tasks, tracks output and makes decisions about workers’ hours, pay or jobs, with little human…
+Micromanagement Software that assigns tasks, tracks output and makes decisions about workers’ hours, pay or jobs, with little human…
 
 ## Where this comes up in the books
 

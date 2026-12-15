@@ -5,7 +5,7 @@ chapter: 305
 title: "Resource Sabotage / Sabotaging Success"
 slug: "resource-sabotage-sabotaging-success"
 source_html: "instruments/playbook/site/resource-sabotage-sabotaging-success.html"
-word_count: 1097
+word_count: 1104
 key_concepts: ["Safety first","What is Resource Sabotage / Sabotaging Success?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 10 of 50 on the Control over your life line.
 
-Code C 10Stage: ControlStandard tactic T217
+Code C 10 Stage: Control Standard tactic T217
 
 ## Safety first
 
@@ -146,15 +146,15 @@ Ritualized Exhaustion fills your hours so you have nothing left. Resource sabota
 
 “Managed Out” Through Exhaustion is a slow thinning of purpose and visibility across months, whereas this concerns particular tasks and the tools for them. Nonverbal Dominance unsettles you in a moment with looks, and takes no tools away.
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
 
-“Managed Out” Through ExhaustionSlowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…
+“Managed Out” Through Exhaustion Slowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Impossible MetricsGiving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
+Impossible Metrics Giving someone a task or standard they are unlikely to meet with the means given, then treating the miss as proof they…
 
-Health SabotageInterfering with someone’s medicine, sleep, food, exercise or medical care in ways that make them weaker and more…
+Health Sabotage Interfering with someone’s medicine, sleep, food, exercise or medical care in ways that make them weaker and more…
 
 ## Where this comes up in the books
 

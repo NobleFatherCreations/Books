@@ -5,7 +5,7 @@ chapter: 5
 title: "The Real Ones"
 slug: "the-real-ones"
 source_html: "library/wook/the-real-ones.html"
-word_count: 936
+word_count: 939
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ The work: The OG harm-reduction booth crew of the U.S. scene. Since ’98 they�
 
 The fight: The RAVE Act made promoters terrified that letting them in counts as admitting drugs exist. They’ve been turned away, kicked out mid-festival, and treated like the problem while quietly being the cure — and they keep coming back, booth after booth, for over twenty-five years.
 
-DANCESAFE.ORG ↗DRUGSDATA.ORG ↗
+DANCESAFE.ORG ↗ DRUGSDATA.ORG ↗
 
 Repetitive Beats
 
@@ -94,7 +94,7 @@ The work: The world’s first psychedelic peer-support line. Free. Confidential.
 
 The fight: They took the hardest, loneliest moment in this entire book — the 3 a.m. encore, alone, no crew — and made sure there’s a human on the other end of it. Every volunteer trains for dozens of hours to earn the right to answer that call.
 
-FIRESIDEPROJECT.ORG ↗CALL 62-FIRESIDE ↗
+FIRESIDEPROJECT.ORG ↗ CALL 62-FIRESIDE ↗
 
 Pick Up
 
@@ -132,8 +132,8 @@ Find the booth. Learn the names. Tip the real ones. 💛
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

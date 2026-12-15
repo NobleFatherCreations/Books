@@ -5,7 +5,7 @@ chapter: 271
 title: "Phobia Indoctrination / Catastrophizing"
 slug: "phobia-indoctrination-catastrophizing"
 source_html: "instruments/playbook/site/phobia-indoctrination-catastrophizing.html"
-word_count: 1087
+word_count: 1093
 key_concepts: ["Safety first","What is Phobia Indoctrination / Catastrophizing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Fear planted so leaving feels terrifying
 
 Station 1 of 25 on the Groups, cults and propaganda line.
 
-Code M 01Stage: ControlStandard tactic T233
+Code M 01 Stage: Control Standard tactic T233
 
 ## Safety first
 
@@ -152,10 +152,10 @@ Fawning is appeasing a threatening person in the moment. Here the fear is of an 
 
 Loyalty Binds uses obligation and guilt to hold you in place, while this one runs on fear of what would happen.
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Loyalty BindsDefining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
+Loyalty Binds Defining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
 
-Dispensing of ExistenceA group’s doctrine sorts people by who deserves to exist or counts as fully human, which makes harm to outsiders…
+Dispensing of Existence A group’s doctrine sorts people by who deserves to exist or counts as fully human, which makes harm to outsiders…

@@ -5,7 +5,7 @@ chapter: 8
 title: "Your Brain on Day Three: A Horror Story"
 slug: "your-brain-on-day-three"
 source_html: "library/wook/your-brain-on-day-three.html"
-word_count: 11262
+word_count: 11265
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Now Goblin","Track 01: The Glitter Filter"]
 media_cue: null
 ---
@@ -904,8 +904,8 @@ You now know the bugs in your wetware — but Chapter 4 is about the wetware its
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

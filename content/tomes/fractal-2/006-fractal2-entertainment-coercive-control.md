@@ -5,7 +5,7 @@ chapter: 6
 title: "Coercive Control"
 slug: "fractal2-entertainment-coercive-control"
 source_html: "library/fractal2/site/fractal2/entertainment/coercive-control.html"
-word_count: 3124
+word_count: 3133
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,23 +16,23 @@ Institutional & Systemic · 9 tactics
 
 in the music and entertainment industry
 
-- Behavior ControlPattern Decoder
+- Behavior Control Pattern Decoder
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- Financial Controlstage 6
+- Financial Control stage 6
 
-- Isolationstage 5
+- Isolation stage 5
 
-- Location Trackingstage 6
+- Location Tracking stage 6
 
-- Device Access Demandsstage 6
+- Device Access Demands stage 6
 
-- Emotional Blackmailstage 6
+- Emotional Blackmail stage 6
 
-- Ritualized Exhaustionstage 6
+- Ritualized Exhaustion stage 6
 
-- Sexual Coercionstage 6
+- Sexual Coercion stage 6
 
 Quick read 6 min · full pattern 13 min
 

@@ -5,18 +5,18 @@ chapter: 26
 title: "THE FRIENDSHIP ARCHITECT"
 slug: "the-friendship-architect"
 source_html: "library/children/the-friendship-architect.html"
-word_count: 2432
+word_count: 2438
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🏰WORLD 4 · MISSION 25
+🏰 WORLD 4 · MISSION 25
 
 # THE FRIENDSHIP ARCHITECT
 
 A Guide to Building the Best Friendships Ever
 
-In this mission:ShaelaZill
+In this mission: Shaela Zill
 
 For grown-ups, also known as: healthy friendships, making friends, friendship skills
 
@@ -254,12 +254,12 @@ Then do that thing. Not perfectly. Just: one point higher.
 
 Parent and child: Tell each other about a friendship — from any time in your life — that had all four building blocks. What made it work? What happened to it? And: what is one building block you want to get better at offering in your own friendships — not just to your child’s friends, but to the people in your own life?
 
-⭐Mission 25 complete!Next mission →
+⭐ Mission 25 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

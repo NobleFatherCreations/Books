@@ -5,7 +5,7 @@ chapter: 121
 title: "Fawning"
 slug: "fawning"
 source_html: "instruments/playbook/site/fawning.html"
-word_count: 1122
+word_count: 1135
 key_concepts: ["What is Fawning?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ People-pleasing because you feel unsafe
 
 Station 20 of 28 on the Put-downs that wear you down line.
 
-Code W 20Pattern
+Code W 20 Pattern
 
 ## What is Fawning?
 
@@ -36,17 +36,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Fawning is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Identity ErosionInside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
+Identity Erosion Inside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-Approval Addiction CultivationComing to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
+Approval Addiction Cultivation Coming to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
 
-Internalized ConditioningFollowing rules and reactions that once came from another person. Now they are enforced from inside your own head…
+Internalized Conditioning Following rules and reactions that once came from another person. Now they are enforced from inside your own head…
 
 ## Signs it might be this
 
@@ -152,14 +152,14 @@ Self-Gaslighting Induction is doubt about your memory and perception, while Fawn
 
 Conditional Worth is the pricing someone else applies to you, which can be one of the things that sets this reflex off.
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Identity ErosionInside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
+Identity Erosion Inside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-Approval Addiction CultivationComing to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
+Approval Addiction Cultivation Coming to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
 
-Silence InstallationA learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
+Silence Installation A learned inability to speak about specific things. Naming them brings dread, because raising them has repeatedly cost…
 
-Internalized ConditioningFollowing rules and reactions that once came from another person. Now they are enforced from inside your own head…
+Internalized Conditioning Following rules and reactions that once came from another person. Now they are enforced from inside your own head…

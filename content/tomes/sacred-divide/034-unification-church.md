@@ -5,7 +5,7 @@ chapter: 34
 title: "Unification Church / Family Federation"
 slug: "unification-church"
 source_html: "library/faith/unification-church.html"
-word_count: 13682
+word_count: 13847
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The strongest objection, answered","What healthy looks like here","History"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ The whole page on one screen: how big Unification Church / Family Federation is,
 
 - Who's in charge
 
-- The leader is Hak Ja Han Moon, called True Mother (the movement teaches that she and Sun Myung Moon are the "True Parents"). A Seoul court sentenced her to two years in August 2026, a first-instance ruling the church said it will appeal 1427.
+- The leader is Hak Ja Han Moon, called True Mother (the movement teaches that she and Sun Myung Moon are the "True Parents"). A Seoul court sentenced her to two years in August 2026, a first-instance ruling the church said it will appeal 14 27.
 
 - Chosen by
 
@@ -50,7 +50,7 @@ The whole page on one screen: how big Unification Church / Family Federation is,
 
 - Money in one line
 
-- The money comes from donations, including "spiritual sales" in Japan, which Japan's lawyers' network and a scholarly account describe as goods sold at extreme prices by invoking ancestral karma (the claim that ancestors' suffering burdens the living) 1219.
+- The money comes from donations, including "spiritual sales" in Japan, which Japan's lawyers' network and a scholarly account describe as goods sold at extreme prices by invoking ancestral karma (the claim that ancestors' suffering burdens the living) 12 19.
 
 - Leaving in one line
 
@@ -66,21 +66,21 @@ The whole page on one screen: how big Unification Church / Family Federation is,
 
 ### Disclosure scorecard
 
-- Accounts publishedNo
+- Accounts published No
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNot assessable
+- Safeguarding policy Not assessable
 
-- Police firstNot assessable
+- Police first Not assessable
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "She holds the office by doctrinal succession", and to who can remove its holder, "The church has no internal procedure for removing her". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of accounts, leaders' pay, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "She holds the office by doctrinal succession", and to who can remove its holder, "The church has no internal procedure for removing her". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of accounts, leaders' pay, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -112,7 +112,7 @@ Haruka is a composite drawn from documented patterns. No real person is depicted
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -134,11 +134,11 @@ Why did the donations require courts to recover them?
 
 - Concede: The confinement of a member for twelve years was real and wrong, and a Japanese court said so 16.
 
-- Answer: Japan's courts based the dissolution on decades of civil findings about how money was solicited 45, and the Supreme Court held that it does not violate the constitutional guarantee of religious freedom 26. The church and UN experts dispute the breadth of the "public welfare" ground 2130. The Korean conviction, a first-instance ruling the church said it will appeal, is for bribery and embezzlement 1427.
+- Answer: Japan's courts based the dissolution on decades of civil findings about how money was solicited 4 5, and the Supreme Court held that it does not violate the constitutional guarantee of religious freedom 26. The church and UN experts dispute the breadth of the "public welfare" ground 21 30. The Korean conviction, a first-instance ruling the church said it will appeal, is for bribery and embezzlement 14 27.
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Why did the donations require courts to recover them? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Why did the donations require courts to recover them? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -154,7 +154,7 @@ The Unification Church is a new religious movement (a religion founded in the mo
 
 - Accountability mechanisms worked as designed:
 
-- Japan's courts and legislature acted against the church 458.
+- Japan's courts and legislature acted against the church 4 5 8.
 
 - A Korean court convicted its leader at first instance 14.
 
@@ -164,7 +164,7 @@ The Unification Church is a new religious movement (a religion founded in the mo
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -174,7 +174,7 @@ Before you read
 
 A dated timeline and a few moments where the direction changed. Dates matter because they show that most rules had a beginning. A rule that began in a particular year, for a particular reason, is a rule that can be examined, and sometimes retired.
 
-The movement was founded in Seoul in 1954 as the Holy Spirit Association for the Unification of World Christianity 1. Moon's Divine Principle (the movement's central doctrinal text) teaches that the Fall (in Christian theology, humanity's first sin) corrupted humanity's lineage, and that the True Parents restore it through the Blessing (arranged marriage) 1. The movement reached Japan in 1958 or 1959, depending on the source 1219, and the United States in the 1960s–70s. It built businesses and anti-communist political networks, which a US congressional subcommittee investigated in 1976–78 3. It took the name Family Federation for World Peace and Unification in the 1990s 1. After Moon's death, sons led rival organizations.
+The movement was founded in Seoul in 1954 as the Holy Spirit Association for the Unification of World Christianity 1. Moon's Divine Principle (the movement's central doctrinal text) teaches that the Fall (in Christian theology, humanity's first sin) corrupted humanity's lineage, and that the True Parents restore it through the Blessing (arranged marriage) 1. The movement reached Japan in 1958 or 1959, depending on the source 12 19, and the United States in the 1960s–70s. It built businesses and anti-communist political networks, which a US congressional subcommittee investigated in 1976–78 3. It took the name Family Federation for World Peace and Unification in the 1990s 1. After Moon's death, sons led rival organizations.
 
 ### Timeline
 
@@ -206,13 +206,13 @@ Sep 2025 | Hak Ja Han arrested in Seoul in a bribery case 15 | The apex was in c
 
 21 Jan 2026 | Assassin sentenced to life imprisonment by the Nara District Court 9 | —
 
-4 Mar 2026 | Tokyo High Court upholds dissolution; liquidation begins; the church files a special appeal to the Supreme Court 56 | The finding stands on appeal.
+4 Mar 2026 | Tokyo High Court upholds dissolution; liquidation begins; the church files a special appeal to the Supreme Court 5 6 | The finding stands on appeal.
 
 Jun 2026 | The Supreme Court rejects the church's special appeal, ruling that the dissolution order does not violate the constitutional guarantee of religious freedom 26 | The dissolution is final.
 
 22 Jul 2026 | The liquidator reports assets of over 83.4 billion yen at dissolution, 45 billion yen in cash and deposits, and more than 250 properties, including church facilities and parking lots, handed over 28 | The liquidation is under way.
 
-31 Aug 2026 | Seoul Central District Court sentences Hak Ja Han to two years for bribery, political-funds violations and embezzlement; the church said it will appeal 1427 | The leader was convicted at first instance.
+31 Aug 2026 | Seoul Central District Court sentences Hak Ja Han to two years for bribery, political-funds violations and embezzlement; the church said it will appeal 14 27 | The leader was convicted at first instance.
 
 ### Moments in the room
 
@@ -240,9 +240,9 @@ The movement has divided into the Family Federation (led by Hak Ja Han) and riva
 
 Body | Where | What differs on this page's questions
 
-Family Federation for World Peace and Unification | Its headquarters are in South Korea, and its largest follower base is in Japan 18 | It has been led since 2012 by Hak Ja Han Moon 1, who was sentenced at first instance in Korea in 2026, a ruling the church said it will appeal 1427
+Family Federation for World Peace and Unification | Its headquarters are in South Korea, and its largest follower base is in Japan 18 | It has been led since 2012 by Hak Ja Han Moon 1, who was sentenced at first instance in Korea in 2026, a ruling the church said it will appeal 14 27
 
-Japan church | It operates in Japan | According to experts cited in reporting, it is the majority funding source for the movement 18. The courts ordered it dissolved, and the Supreme Court made that final in June 2026 4526
+Japan church | It operates in Japan | According to experts cited in reporting, it is the majority funding source for the movement 18. The courts ordered it dissolved, and the Supreme Court made that final in June 2026 4 5 26
 
 Businesses and political networks | They operate in the United States, Korea and Japan | They include The Washington Times (founded 1982) and other holdings 1, and anti-communist political ties 3
 
@@ -268,7 +268,7 @@ The organizational chart: how many people and institutions there are, where auth
 
 - branches: the Family Federation (Hak Ja Han); rival organizations led by two of Moon's sons (Sanctuary Church; Family Peace Association) 1.
 
-- trend: The church has been dissolved as a religious corporation in Japan, and the Supreme Court made that final in June 2026 526. Its leader was convicted at first instance in Korea, and the church said it will appeal 1427.
+- trend: The church has been dissolved as a religious corporation in Japan, and the Supreme Court made that final in June 2026 5 26. Its leader was convicted at first instance in Korea, and the church said it will appeal 14 27.
 
 - participation: Participation is intense for core members, and the second generation is openly divided 13.
 
@@ -288,7 +288,7 @@ A Seoul court has convicted the True Mother at first instance, and Japanese cour
 
 Office | Who sits in it now | Chosen by | Removable by
 
-True Mother | Hak Ja Han Moon holds the office, and a Seoul court sentenced her to two years in August 2026, a first-instance ruling the church said it will appeal 1427. | She holds it by doctrinal succession. | No internal procedure exists for removing her.
+True Mother | Hak Ja Han Moon holds the office, and a Seoul court sentenced her to two years in August 2026, a first-instance ruling the church said it will appeal 14 27. | She holds it by doctrinal succession. | No internal procedure exists for removing her.
 
 Family Federation, Japan (legal corporation) | It has been in liquidation since the High Court ruling 5. | — | A court removed it: the Supreme Court rejected the church's special appeal in June 2026, which made the dissolution final 26.
 
@@ -298,7 +298,7 @@ Entity | Type | Holder | Holds | Sector | Receipt
 
 True Parents / True Mother | It is the spiritual apex. | Hak Ja Han Moon holds it (convicted at first instance, Aug 2026 14). | It holds supreme doctrinal authority. | It reaches your marriage and lineage. | OFFICIAL POLICY 1
 
-Family Federation, Japan (religious corporation) | It is the national church. | Appointed leadership holds it. | According to reporting, it holds the largest donation base 18. | It reaches your family's savings. | COURT RECORD 45
+Family Federation, Japan (religious corporation) | It is the national church. | Appointed leadership holds it. | According to reporting, it holds the largest donation base 18. | It reaches your family's savings. | COURT RECORD 4 5
 
 Korean headquarters | It is the headquarters. | The movement holds it. | It receives central funds; a scholarly account says Japan-based ventures sent it 10 billion yen a month in the 1980s 19. | It receives what Japan raises. | ACADEMIC SOURCE 19
 
@@ -318,13 +318,13 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | What happened
 
-Japan — dissolution | Courts can dissolve a religious corporation for harm to public welfare 7 | The Tokyo District Court ordered dissolution in March 2025; the Tokyo High Court upheld it in March 2026; the Supreme Court rejected the church's special appeal in June 2026, which made the dissolution final 45626
+Japan — dissolution | Courts can dissolve a religious corporation for harm to public welfare 7 | The Tokyo District Court ordered dissolution in March 2025; the Tokyo High Court upheld it in March 2026; the Supreme Court rejected the church's special appeal in June 2026, which made the dissolution final 4 5 6 26
 
 Japan — donations | A law enacted in December 2022 prohibits high-pressure solicitation of donations and supports victims' families 8; "spiritual sales" are a recognized category in consumer law 11 | Lawyers say they have sought ¥123.7 billion in damages for former followers 12
 
 Japan — children | The health ministry issued guidance in 2022 on child abuse linked to religious belief 20 | Second-generation members began speaking out publicly 13
 
-South Korea | Bribery law applies 1415. | Hak Ja Han was arrested in 2025 in a case involving a former president's wife, and sentenced to two years in August 2026, a first-instance ruling the church said it will appeal 141527
+South Korea | Bribery law applies 14 15. | Hak Ja Han was arrested in 2025 in a case involving a former president's wife, and sentenced to two years in August 2026, a first-instance ruling the church said it will appeal 14 15 27
 
 United States | Tax law applies 2. | The founder was convicted of filing false tax returns in 1982 and sentenced to 18 months 2
 
@@ -346,7 +346,7 @@ Where the money comes from, how each flow is justified, how it can be used to co
 
 ### Where it comes from
 
-- Donations in Japan, including "spiritual sales" are one source of money. Japan's lawyers' network and a scholarly account describe "spiritual sales" as the sale of goods at extreme prices as remedies for ancestral karma 1219. Reported examples include a 43-million-yen statuette that Japanese believers were told would absolve them or their ancestors 12.
+- Donations in Japan, including "spiritual sales" are one source of money. Japan's lawyers' network and a scholarly account describe "spiritual sales" as the sale of goods at extreme prices as remedies for ancestral karma 12 19. Reported examples include a 43-million-yen statuette that Japanese believers were told would absolve them or their ancestors 12.
 
 - Japan's National Network of Lawyers Against Spiritual Sales (founded 1987) says it has filed suits seeking 123.7 billion yen in damages for former followers 12.
 
@@ -362,7 +362,7 @@ Where the money comes from, how each flow is justified, how it can be used to co
 
 Flow | Stated purpose | How it controls | Who benefits
 
-Donations and "spiritual sales" (Japan) | The stated purpose is restoring the lineage and freeing ancestors. | They are solicited by invoking ancestral karma, and decades of civil claims have followed 1112. | Headquarters benefits, via Japan 18.
+Donations and "spiritual sales" (Japan) | The stated purpose is restoring the lineage and freeing ancestors. | They are solicited by invoking ancestral karma, and decades of civil claims have followed 11 12. | Headquarters benefits, via Japan 18.
 
 Ancestor-liberation offerings | The stated purpose is freeing ancestors' spirits. | A scholarly account says missionaries offered channels to the spirit world in return for a sizable donation 19; this page records no way to verify the outcome. | Not recorded on this page.
 
@@ -394,7 +394,7 @@ Before you read
 
 Rules with a history. Each card asks the same three questions: what was this rule originally for, has that reason expired, and who benefits from the rule continuing anyway?
 
-- Ancestral-karma giving - Origin: The doctrine holds that the lineage is restored through "indemnity" (restoration through sacrifice) 1. From 1971 the church also taught that Japan owed Korea for its colonial sins 18. - Then: Sacrifice carried theological meaning. - Expired? When courts treat the solicitation as unlawful, it is a sales method 411. - Benefits now: Headquarters benefits 18.
+- Ancestral-karma giving - Origin: The doctrine holds that the lineage is restored through "indemnity" (restoration through sacrifice) 1. From 1971 the church also taught that Japan owed Korea for its colonial sins 18. - Then: Sacrifice carried theological meaning. - Expired? When courts treat the solicitation as unlawful, it is a sales method 4 11. - Benefits now: Headquarters benefits 18.
 
 - Matched marriage - Origin: The Blessing is understood as the restoration of God's lineage 1. - Then: It was the central sacrament. - Expired? International matches move spouses across borders: by February 2023 some 13,000 Japanese women had married Korean men through mass weddings, and more than half of them moved to Korea 19. Former members' testimony describes dependency; this page cites no named account. - Benefits now: The institution controls family formation.
 
@@ -444,11 +444,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 8Taught 7Cultural 14Contested 1
+Documented 8 Taught 7 Cultural 14 Contested 1
 
 ### All thirty at a glance
 
-1Love BombingDocumented2Weaponized GenerosityTaught3Future FakingTaught4HooveringCultural5DevaluationTaught6GaslightingCultural7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityDocumented11ProjectionCultural12DARVOCultural13Normalization / DesensitizationDocumented14IsolationDocumented15TriangulationCultural16Flying MonkeysCultural17Smear CampaignContested18Silent Treatment / StonewallingDocumented19Manufactured ConsentTaught20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlTaught23InfantilizationCultural24Identity ErosionTaught25Spiritual BypassingCultural26Financial ControlDocumented27Manufactured CrisisDocumented28DiscardCultural29ReplacementCultural30Plausible DeniabilityDocumented
+1 Love Bombing Documented 2 Weaponized Generosity Taught 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Taught 6 Gaslighting Cultural 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Documented 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Documented 14 Isolation Documented 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Contested 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Taught 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Taught 23 Infantilization Cultural 24 Identity Erosion Taught 25 Spiritual Bypassing Cultural 26 Financial Control Documented 27 Manufactured Crisis Documented 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Documented
 
 ### Stage 1 · Idealize
 
@@ -554,7 +554,7 @@ How it shows here
 
 The strongest defense. Anti-religious bias.
 
-The counter. Two courts heard the evidence 45.
+The counter. Two courts heard the evidence 4 5.
 
 Evidence grade. Cultural Describing court findings as persecution is a pattern in the church's responses.
 
@@ -614,13 +614,13 @@ Language that sounds profound but means nothing specific — functioning as a sh
 
 How it shows here
 
-- The lawyers' network and legal analysis describe "donations" as solicited through sales of goods 1112.
+- The lawyers' network and legal analysis describe "donations" as solicited through sales of goods 11 12.
 
 The strongest defense. Legitimate religious offerings.
 
 The counter. Japan now classes it as a consumer-law category 11.
 
-Evidence grade. Documented The lawyers' network and published legal analysis record solicitation through sales 1112.
+Evidence grade. Documented The lawyers' network and published legal analysis record solicitation through sales 11 12.
 
 #### 11 · Projection
 
@@ -854,13 +854,13 @@ Extracting money through spiritual obligation while offering no transparency abo
 
 How it shows here
 
-- Donations and spiritual sales are the means of financial control 41112.
+- Donations and spiritual sales are the means of financial control 4 11 12.
 
 The strongest defense. Free-will offerings.
 
-The counter. Two courts disagreed 45.
+The counter. Two courts disagreed 4 5.
 
-Evidence grade. Documented Court rulings and legal analysis record donations and spiritual sales 41112.
+Evidence grade. Documented Court rulings and legal analysis record donations and spiritual sales 4 11 12.
 
 ### Stage 7 · Discard
 
@@ -930,9 +930,9 @@ How it shows here
 
 The strongest defense. Headquarters never ordered it.
 
-The counter. The courts attributed it to the organization 45.
+The counter. The courts attributed it to the organization 4 5.
 
-Evidence grade. Documented The church's attribution to individual excesses, and the courts' contrary finding, are on record 45.
+Evidence grade. Documented The church's attribution to individual excesses, and the courts' contrary finding, are on record 4 5.
 
 Why this matters to you
 
@@ -1022,7 +1022,7 @@ An example from this page. Section 2 shows Haruka, born Blessed, shown a photogr
 
 #### 4 · Aid
 
-Peace events and political relationships are read here as buying legitimacy; the page records the ties, not their effect 1014.
+Peace events and political relationships are read here as buying legitimacy; the page records the ties, not their effect 10 14.
 
 How it runs.
 
@@ -1090,7 +1090,7 @@ Why it closes. Blame stops at the individual solicitor, so the organization is n
 
 Where it could be broken, and by whom. Section 14 records that the courts rejected the claim of individual excess and attributed the conduct to the organization. That is the point at which the loop was broken, and it lay with the courts and the education ministry. This paragraph is analysis, not a documented finding.
 
-An example from this page. Section 15 records that the "individual members' excesses" explanation was rejected by the Tokyo courts 45.
+An example from this page. Section 15 records that the "individual members' excesses" explanation was rejected by the Tokyo courts 4 5.
 
 #### 7 · Persecution
 
@@ -1132,15 +1132,15 @@ Direct, checkable comparisons: a public statement on one side, the documented re
 
 They say | The record shows | Receipt
 
-"Donations are free will." | Two Tokyo courts ordered dissolution over solicitation practices 45. | COURT RECORD
+"Donations are free will." | Two Tokyo courts ordered dissolution over solicitation practices 4 5. | COURT RECORD
 
 "We are a family church." | Second-generation members testify to poverty and neglect 13. | INVESTIGATIVE REPORT
 
-"Religious persecution." | The courts based the dissolution on civil-law findings about fundraising 4, and the Supreme Court held that it does not violate religious freedom 26; the church and UN experts dispute the breadth of the "public welfare" ground 2130. | COURT RECORD
+"Religious persecution." | The courts based the dissolution on civil-law findings about fundraising 4, and the Supreme Court held that it does not violate religious freedom 26; the church and UN experts dispute the breadth of the "public welfare" ground 21 30. | COURT RECORD
 
 ### Accountability or theatre?
 
-- Last ran: Courts dissolved the Japanese corporation 45; a Korean court convicted the leader at first instance 14.
+- Last ran: Courts dissolved the Japanese corporation 4 5; a Korean court convicted the leader at first instance 14.
 
 - Chair now: Hak Ja Han Moon and the Korean headquarters hold the chair, with the Japanese entity in liquidation after the Supreme Court made the dissolution final 26.
 
@@ -1182,7 +1182,7 @@ Cost | Documented? | Detail | The official denial
 
 Marriage and family | Yes 13 | A spouse was matched within the movement. | "Marriage is a free choice."
 
-Money | Yes 1217 | Donations are lost, and the lawyers' network has sought recovery through lawsuits 12; the church's 2023 offer was a separate step 17. | "Donations are voluntary."
+Money | Yes 12 17 | Donations are lost, and the lawyers' network has sought recovery through lawsuits 12; the church's 2023 offer was a separate step 17. | "Donations are voluntary."
 
 Spiritual threat | Testimony | The threat attaches to leaving the lineage. | "A theological teaching."
 
@@ -1196,7 +1196,7 @@ Explicit policy | Medium | Doctrine is published; solicitation methods are not.
 
 Informal enforcement | Medium | —
 
-Leadership distance | Medium | The claim of "individual members' excesses" was rejected by the Tokyo courts, which attributed the conduct to the organization 45.
+Leadership distance | Medium | The claim of "individual members' excesses" was rejected by the Tokyo courts, which attributed the conduct to the organization 4 5.
 
 Doctrinal ambiguity | Low | —
 
@@ -1230,17 +1230,17 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 - In Japan, an internal survey of the Liberal Democratic Party (Sept 2022) found 179 of its 379 national lawmakers had some tie to the group, ranging from event attendance to election help 10.
 
-- In South Korea, a court convicted the leader at first instance in 2026 of giving bribes and illegal political funds; the church said it will appeal 1427.
+- In South Korea, a court convicted the leader at first instance in 2026 of giving bribes and illegal political funds; the church said it will appeal 14 27.
 
 ### Money out, leverage back
 
-- Ancestral fear is converted into payments, as Japanese courts and consumer law now recognize 411.
+- Ancestral fear is converted into payments, as Japanese courts and consumer law now recognize 4 11.
 
 - Political relationships existed between the movement and 179 of 379 Liberal Democratic Party lawmakers in 2022 10, and a Seoul court found at first instance that the movement gave gifts to political figures in Korea 14.
 
 ### Who pays
 
-- Japanese families have been reported impoverished by donations; in one reported case a mother who donated nearly 100 million yen later declared bankruptcy 912.
+- Japanese families have been reported impoverished by donations; in one reported case a mother who donated nearly 100 million yen later declared bankruptcy 9 12.
 
 - Second-generation children pay 13.
 
@@ -1250,7 +1250,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1266,7 +1266,7 @@ The table lists who bears the heaviest costs of the practices recorded above, an
 
 Who | How | Compounds
 
-Japanese elderly and families | They are hurt through donations; a scholarly account says elderly people and housewives are the most vulnerable to the fortune-telling and ancestor-worship approach 19. | The harm has compounded into bankruptcy in at least one reported case 912.
+Japanese elderly and families | They are hurt through donations; a scholarly account says elderly people and housewives are the most vulnerable to the fortune-telling and ancestor-worship approach 19. | The harm has compounded into bankruptcy in at least one reported case 9 12.
 
 Second-generation children | They are hurt through poverty and lineage identity. | The harm compounds because there is no exit without family loss 13.
 
@@ -1338,7 +1338,7 @@ Civil claims for victims | A Japanese lawyers' network brought them 12. | They b
 
 Donation-solicitation law | The Japanese Diet (parliament) passed it 8. | It passed in 2022. | An assassination prompted it.
 
-Dissolution ordered, upheld and made final | The Japanese government and courts did it 4526. | It happened between 2025 and June 2026. | —
+Dissolution ordered, upheld and made final | The Japanese government and courts did it 4 5 26. | It happened between 2025 and June 2026. | —
 
 Deprogramming ruled unlawful | A member confined for twelve years brought the case 16. | The ruling came in 2014. | The cost was twelve years of his life.
 
@@ -1382,21 +1382,21 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: The apex is the church's Japanese corporation, under the Korean headquarters 18.
 
-- law: The dissolution case and the donations law enacted in December 2022 apply 458.
+- law: The dissolution case and the donations law enacted in December 2022 apply 4 5 8.
 
-- documented: Decades of civil claims 12 and the dissolution rulings 4526 are documented.
+- documented: Decades of civil claims 12 and the dissolution rulings 4 5 26 are documented.
 
 - exit: Leaving can mean losing an arranged spouse and family 13.
 
 - regulator: The courts and the education ministry regulate it 7.
 
-- tell: The state sought dissolution only after a former prime minister was assassinated 79.
+- tell: The state sought dissolution only after a former prime minister was assassinated 7 9.
 
 ### South Korea
 
 - apex: Hak Ja Han Moon is the apex 1.
 
-- law: Criminal law applies 1415.
+- law: Criminal law applies 14 15.
 
 - documented: Her 2026 first-instance conviction is documented 14; the church said it will appeal 27.
 
@@ -1434,7 +1434,7 @@ The six questions the documented record could not resolve. Each is set out below
 
 Question 1 of 6
 
-If the donations were freely given, why did the church offer up to 10 billion yen for compensation 17 and still lose its legal status, a loss the Supreme Court made final 526?
+If the donations were freely given, why did the church offer up to 10 billion yen for compensation 17 and still lose its legal status, a loss the Supreme Court made final 5 26?
 
 #### Why this is asked
 
@@ -1470,7 +1470,7 @@ The reach section records that from 2022, second-generation members in Japan spo
 
 Question 4 of 6
 
-Why did two Japanese courts order the religious corporation dissolved 45?
+Why did two Japanese courts order the religious corporation dissolved 4 5?
 
 #### Why this is asked
 
@@ -1512,7 +1512,7 @@ The forefront section concedes that "the confinement of a member for twelve year
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1578,11 +1578,11 @@ Practical guidance, not legal advice.
 
 - Leaving is legally free. Families should never confine a member; Japanese courts have awarded damages for it 16.
 
-- If you gave money under pressure in Japan, the law enacted in December 2022 and lawyers' networks can help you seek it back 812; Houterasu, a government-backed legal aid body, runs a free consultation line for spiritual-sales harm 29.
+- If you gave money under pressure in Japan, the law enacted in December 2022 and lawyers' networks can help you seek it back 8 12; Houterasu, a government-backed legal aid body, runs a free consultation line for spiritual-sales harm 29.
 
 - Second-generation members can find others who have spoken out 13.
 
-- Find support 22232425.
+- Find support 22 23 24 25.
 
 Why this matters to you
 

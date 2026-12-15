@@ -5,7 +5,7 @@ chapter: 33
 title: "The Long Comedown"
 slug: "the-long-comedown"
 source_html: "library/wook/the-long-comedown.html"
-word_count: 10535
+word_count: 10538
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Installed Voice","Track 01: The 3 A.M. Encore"]
 media_cue: null
 ---
@@ -792,8 +792,8 @@ The five-sense ground works. Chapter 29 is the chapter where the camp elder who 
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -5,18 +5,18 @@ chapter: 24
 title: "THE PROTECTOR’S POWER-UPS"
 slug: "the-protectors-power-ups"
 source_html: "library/children/the-protectors-power-ups.html"
-word_count: 2198
+word_count: 2204
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","WHAT THIS CHAPTER IS","TRAFFIC LIGHT","GROWN-UP CORNER","YOUR QUEST!","LEVEL UP TOGETHER"]
 media_cue: null
 ---
 
-🛡️WORLD 3 · MISSION 23
+🛡️ WORLD 3 · MISSION 23
 
 # THE PROTECTOR’S POWER-UPS
 
 Your Complete Defense System, Fully Assembled
 
-In this mission:ShaelaZill
+In this mission: Shaela Zill
 
 For grown-ups, also known as: coping skills, assertiveness for kids, what to say to a bully
 
@@ -304,12 +304,12 @@ That page lives in your journal forever. It’s your system. Take it everywhere.
 
 Parent and child: Read through the Power-Up list together. For each one, your child explains what it is. For each one, you share whether you could have used it at some point in your own life — and what happened instead. This conversation is the whole point.
 
-⭐Mission 23 complete!Next mission →
+⭐ Mission 23 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

@@ -5,7 +5,7 @@ chapter: 165
 title: "S.O.U.N.D.: Musicians & Touring Edition"
 slug: "musicians-and-touring"
 source_html: "library/festival/musicians-and-touring.html"
-word_count: 518
+word_count: 521
 key_concepts: ["The S.O.U.N.D. check","How the guide is built","Sentences to carry","The 18 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -98,8 +98,8 @@ Your music is the power. Don't let anyone else hold the switch.
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

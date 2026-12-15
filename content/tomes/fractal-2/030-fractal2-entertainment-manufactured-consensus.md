@@ -5,7 +5,7 @@ chapter: 30
 title: "Manufactured Consensus"
 slug: "fractal2-entertainment-manufactured-consensus"
 source_html: "library/fractal2/site/fractal2/entertainment/manufactured-consensus.html"
-word_count: 3134
+word_count: 3141
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Social Warfare · 7 tactics
 
 in the music and entertainment industry
 
-- False Consensusstage 4
+- False Consensus stage 4
 
-- Social Proof Pressurestage 4
+- Social Proof Pressure stage 4
 
-- Information CascadesPattern Decoder
+- Information Cascades Pattern Decoder
 
-- Sock Puppetsstage 4
+- Sock Puppets stage 4
 
-- Coordinated Reportingstage 8
+- Coordinated Reporting stage 8
 
-- Primingstage 4
+- Priming stage 4
 
-- Reputation Launderingstage 4
+- Reputation Laundering stage 4
 
 Quick read 5 min · full pattern 12 min
 

@@ -5,7 +5,7 @@ chapter: 3
 title: "Baháʼí Faith"
 slug: "bahai"
 source_html: "library/faith/bahai.html"
-word_count: 18002
+word_count: 18158
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Baháʼí Faith is, who sits at the top, h
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedurePartial
+- Removal procedure Partial
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "National-assembly members meet in international convention and elect the House", and to who can remove its holder, "The next election can remove a member, though members are usually re-elected until they step down". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "National-assembly members meet in international convention and elect the House", and to who can remove its holder, "The next election can remove a member, though members are usually re-elected until they step down". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At night she and her mother count the cemetery. Agents took over the cemetery in
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. That is why the section is short and limited to three mechanisms, al
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Only men may sit on the House of Justice, in a faith that teaches the equality of the sexes. Who is permitted to ask why — and where is the answer filed? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Only men may sit on the House of Justice, in a faith that teaches the equality of the sexes. Who is permitted to ask why — and where is the answer filed? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -166,7 +166,7 @@ The Bahá'í International Community states up to 8 million members worldwide 23
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -184,25 +184,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1844The Báb declares his mission in ShirazIt was a messianic movement inside Shi'i Iran, and thousands of its followers were killed in the persecution that followed.
+- 1844 The Báb declares his mission in Shiraz It was a messianic movement inside Shi'i Iran, and thousands of its followers were killed in the persecution that followed.
 
-- 1863Baháʼu'lláh declares his prophetic station in Baghdad exileThis was the founding claim, made in exile and under state hostility.
+- 1863 Baháʼu'lláh declares his prophetic station in Baghdad exile This was the founding claim, made in exile and under state hostility.
 
-- 1868–1892Imprisonment in Akka; writings composed; Covenant established (Baháʼu'lláh's written designation of his successor)Succession is designated in writing specifically to prevent schism — an unusual founding safeguard.
+- 1868–1892 Imprisonment in Akka; writings composed; Covenant established (Baháʼu'lláh's written designation of his successor) Succession is designated in writing specifically to prevent schism — an unusual founding safeguard.
 
-- 1892–1921ʻAbduʼl-Bahá leads; Western expansion beginsThe Faith becomes global and interracial early, well ahead of its era.
+- 1892–1921 ʻAbduʼl-Bahá leads; Western expansion begins The Faith becomes global and interracial early, well ahead of its era.
 
-- 1921–1957Shoghi Effendi as Guardian (the appointed head of the Faith after ʻAbduʼl-Bahá); administrative order builtElected institutions replace clergy, a deliberate structural anti-clericalism.
+- 1921–1957 Shoghi Effendi as Guardian (the appointed head of the Faith after ʻAbduʼl-Bahá); administrative order built Elected institutions replace clergy, a deliberate structural anti-clericalism.
 
-- 1957–1963Interregnum; Universal House of Justice first elected 1963Authority becomes fully institutional and elected; Covenant-breaker designations are used against rival claimants. OFFICIAL POLICY
+- 1957–1963 Interregnum; Universal House of Justice first elected 1963 Authority becomes fully institutional and elected; Covenant-breaker designations are used against rival claimants. OFFICIAL POLICY
 
-- 1979–presentIslamic Republic persecution: more than 200 executed or killed after 1979, the last reported execution in 1998 19; since then arrest, imprisonment, university exclusion, cemetery desecrationBaháʼís are one of the most systematically persecuted religious minorities in the world today. GOVERNMENT REPORT · UN Special Rapporteur reporting
+- 1979–present Islamic Republic persecution: more than 200 executed or killed after 1979, the last reported execution in 1998 19; since then arrest, imprisonment, university exclusion, cemetery desecration Baháʼís are one of the most systematically persecuted religious minorities in the world today. GOVERNMENT REPORT · UN Special Rapporteur reporting
 
-- 1980s–1990sBahá'í Institute for Higher Education founded after university bans; faculty arrestedA community builds an underground university because the state bars its youth from education. GOVERNMENT REPORT
+- 1980s–1990s Bahá'í Institute for Higher Education founded after university bans; faculty arrested A community builds an underground university because the state bars its youth from education. GOVERNMENT REPORT
 
-- 1990s–2000sDisputes over pre-publication review and academic freedom; some scholars disenrolled or resignThe tradition's internal control question surfaces around its own historians. ACADEMIC SOURCE / FORMER MEMBER TESTIMONY
+- 1990s–2000s Disputes over pre-publication review and academic freedom; some scholars disenrolled or resign The tradition's internal control question surfaces around its own historians. ACADEMIC SOURCE / FORMER MEMBER TESTIMONY
 
-- 2000s–presentRuhi/Institute process (the Faith's sequence of study-circle courses) global expansion; continued Iranian persecutionThe Faith grows through structured study circles, and the persecution continues.
+- 2000s–present Ruhi/Institute process (the Faith's sequence of study-circle courses) global expansion; continued Iranian persecution The Faith grows through structured study circles, and the persecution continues.
 
 ### Moments in the room
 
@@ -242,7 +242,7 @@ The Faith is overwhelmingly a single unified body, and the Covenant structure ha
 
 Body | Where | What differs on this page's questions
 
-The Baháʼí Faith (Universal House of Justice) | The body operates worldwide, and its seat is in Haifa. | It has nine members, elected every five years by national assembly members, with no nominations or campaigning; women are not eligible 123
+The Baháʼí Faith (Universal House of Justice) | The body operates worldwide, and its seat is in Haifa. | It has nine members, elected every five years by national assembly members, with no nominations or campaigning; women are not eligible 1 2 3
 
 National and local spiritual assemblies | Assemblies exist in every country with Baháʼís. | Local and national assemblies are elected annually, and national assemblies are often registered charities 11
 
@@ -322,13 +322,13 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | The accountability question
 
-Iran | Baháʼís are not a recognized minority; community administration is prosecuted as membership of a "deviated sect" 812 | Two former leaders were sentenced in 2022 to a second ten-year term after an hour-long trial 12; arrests and imprisonments rose sharply in 2024 9; 63 Bahá'ís were detained as of June 2026 20
+Iran | Baháʼís are not a recognized minority; community administration is prosecuted as membership of a "deviated sect" 8 12 | Two former leaders were sentenced in 2022 to a second ten-year term after an hour-long trial 12; arrests and imprisonments rose sharply in 2024 9; 63 Bahá'ís were detained as of June 2026 20
 
 Iran — education | Baháʼís are excluded from universities 10 | The community founded its own Institute for Higher Education in 1987 10
 
 United Kingdom | Charity law governs the national assembly 11 | The national assembly files public accounts 11
 
-Internal | Members may be removed from the rolls by the institutions 567 | Scholars and online critics were removed in 1997, 2000 and 2005 567
+Internal | Members may be removed from the rolls by the institutions 5 6 7 | Scholars and online critics were removed in 1997, 2000 and 2005 5 6 7
 
 ### Who can compel an answer
 
@@ -484,11 +484,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 2Taught 5Cultural 20Contested 3
+Codified 2 Taught 5 Cultural 20 Contested 3
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringTaught5DevaluationTaught6GaslightingCultural7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityContested11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationContested15TriangulationContested16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCodified27Manufactured CrisisTaught28DiscardCodified29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Taught 6 Gaslighting Cultural 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Contested 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Contested 15 Triangulation Contested 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Codified 27 Manufactured Crisis Taught 28 Discard Codified 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1328,7 +1328,7 @@ Why it closes. Each case ends with the person and not with the policy. Because d
 
 Where it could be broken, and by whom. Section 20 names the change: publication of the reasoning behind the ineligibility ruling and open pre-election information about candidates. Both lie with the institutions. Charity regulators reach only the national assemblies' filings (section 8). This paragraph is analysis, not a documented finding.
 
-An example from this page. Michael McKenny (1997), Alison Marshall (2000) and Sen McGlinn (2005) were removed from membership, and Juan Cole resigned in 1996 after being warned (section 19) 4567.
+An example from this page. Michael McKenny (1997), Alison Marshall (2000) and Sen McGlinn (2005) were removed from membership, and Juan Cole resigned in 1996 after being warned (section 19) 4 5 6 7.
 
 #### 7 · Persecution to Solidarity to Insulation to Unaccountability
 
@@ -1490,7 +1490,7 @@ Sources for this section: 3 8 9 17 19 20
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1560,11 +1560,11 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 1997–2005
 
-- what: Michael McKenny (1997), Alison Marshall (2000) and the scholar Sen McGlinn (2005) were removed from membership after online discussion and scholarship the institutions objected to 567.
+- what: Michael McKenny (1997), Alison Marshall (2000) and the scholar Sen McGlinn (2005) were removed from membership after online discussion and scholarship the institutions objected to 5 6 7.
 
-- record: Their own published accounts and documents 567
+- record: Their own published accounts and documents 5 6 7
 
-- outcome: No appeal outside the institutions that made the decisions 567.
+- outcome: No appeal outside the institutions that made the decisions 5 6 7.
 
 - tactics: 17 · Smear Campaign, 28 · Discard
 
@@ -1588,7 +1588,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2008–2022
 
-- what: Mahvash Sabet and Fariba Kamalabadi, former members of the "Yaran" who administered Iran's Baháʼí community, served ten years from 2008 to 2017 1221.
+- what: Mahvash Sabet and Fariba Kamalabadi, former members of the "Yaran" who administered Iran's Baháʼí community, served ten years from 2008 to 2017 12 21.
 
 - record: USCIRF statement, 2022 12
 
@@ -1638,7 +1638,7 @@ Before you read
 
 People from inside Baháʼí Faith who raised the hard question publicly, often at real cost. They answer the objection that criticism only ever comes from outsiders.
 
-Four voices appear in the record this page cites. Two belong to people in Iran, imprisoned or excluded by the state, and two to scholars who met the Faith's own review policy 471012.
+Four voices appear in the record this page cites. Two belong to people in Iran, imprisoned or excluded by the state, and two to scholars who met the Faith's own review policy 4 7 10 12.
 
 - Mahvash Sabet and Fariba Kamalabadi. They were imprisoned for a second decade for administering their community 12.
 
@@ -1664,7 +1664,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: No apex is permitted; the Yaran were jailed 12.
 
-- law: The state gives no recognition and prosecutes community activity 812.
+- law: The state gives no recognition and prosecutes community activity 8 12.
 
 - documented: The UN Special Rapporteur's 2024 report 8 and the 2024 surge in arrests 9 document it.
 
@@ -1692,11 +1692,11 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: The apex is the Universal House of Justice 1.
 
-- law: The law is the Faith's own administrative order 13.
+- law: The law is the Faith's own administrative order 1 3.
 
-- documented: The removals from the rolls are the documented cases 567.
+- documented: The removals from the rolls are the documented cases 5 6 7.
 
-- exit: Resignation is possible; removal is decided without an outside appeal 567.
+- exit: Resignation is possible; removal is decided without an outside appeal 5 6 7.
 
 - regulator: No regulator exists outside the institutions.
 
@@ -1794,7 +1794,7 @@ But a faith confident in its own truth does not need to review what its historia
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1860,13 +1860,13 @@ Practical, non-theological guidance for someone who needs to step back or step a
 
 Practical guidance, not legal advice.
 
-- You can resign in writing; removal from the rolls is a separate process decided by the institutions 567.
+- You can resign in writing; removal from the rolls is a separate process decided by the institutions 5 6 7.
 
 - Resigning is not the same as being declared a "covenant-breaker".
 
-- In Iran, membership itself carries legal risk; seek advice before travelling 89.
+- In Iran, membership itself carries legal risk; seek advice before travelling 8 9.
 
-- Find support 13141516.
+- Find support 13 14 15 16.
 
 Why this matters to you
 

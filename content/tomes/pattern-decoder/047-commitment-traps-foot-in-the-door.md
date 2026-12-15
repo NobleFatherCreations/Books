@@ -5,7 +5,7 @@ chapter: 47
 title: "Commitment Traps / Foot-in-the-Door"
 slug: "commitment-traps-foot-in-the-door"
 source_html: "instruments/playbook/site/commitment-traps-foot-in-the-door.html"
-word_count: 1077
+word_count: 1085
 key_concepts: ["What is Commitment Traps / Foot-in-the-Door?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A small yes leading to bigger asks
 
 Station 24 of 53 on the Guilt, pressure and fear line.
 
-Code G 24Stage: HookStandard tactic T031
+Code G 24 Stage: Hook Standard tactic T031
 
 ## What is Commitment Traps / Foot-in-the-Door?
 
@@ -144,14 +144,14 @@ Ultimatums force an either-or under threat of loss. Here nothing is threatened, 
 
 Urgency Manufacturing squeezes the clock. The lever in this tactic is your own earlier consent, however unhurried the asking.
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Boundary TestingSomeone crosses a stated or implied limit in small steps, and each step that goes unchallenged is followed by a…
+Boundary Testing Someone crosses a stated or implied limit in small steps, and each step that goes unchallenged is followed by a…
 
-Door-in-the-FaceMaking a big request that is likely to be refused so that the smaller request that follows seems modest and hard to…
+Door-in-the-Face Making a big request that is likely to be refused so that the smaller request that follows seems modest and hard to…
 
-Bait and SwitchPromising or advertising an appealing deal, then swapping in a worse one after the person has committed or given…
+Bait and Switch Promising or advertising an appealing deal, then swapping in a worse one after the person has committed or given…

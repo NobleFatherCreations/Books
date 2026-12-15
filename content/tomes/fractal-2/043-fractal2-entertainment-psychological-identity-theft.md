@@ -5,7 +5,7 @@ chapter: 43
 title: "Psychological Identity Theft"
 slug: "fractal2-entertainment-psychological-identity-theft"
 source_html: "library/fractal2/site/fractal2/entertainment/psychological-identity-theft.html"
-word_count: 3093
+word_count: 3099
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Identity & Psychological Destruction · 6 tactics
 
 in the music and entertainment industry
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
-- Identity ErosionPattern Decoder
+- Identity Erosion Pattern Decoder
 
-- Labeling as Identity Warfarestage 3
+- Labeling as Identity Warfare stage 3
 
-- Shame Installationstage 3
+- Shame Installation stage 3
 
-- Dehumanizationstage 3
+- Dehumanization stage 3
 
-- Internalized ConditioningPattern Decoder
+- Internalized Conditioning Pattern Decoder
 
 Quick read 5 min · full pattern 13 min
 

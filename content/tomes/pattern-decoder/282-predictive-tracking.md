@@ -5,7 +5,7 @@ chapter: 282
 title: "Predictive Tracking"
 slug: "predictive-tracking"
 source_html: "instruments/playbook/site/predictive-tracking.html"
-word_count: 1112
+word_count: 1118
 key_concepts: ["Safety first","What is Predictive Tracking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 55 of 61 on the Work, school and systems line.
 
-Code S 55Stage: ControlStandard tactic T290
+Code S 55 Stage: Control Standard tactic T290
 
 ## Safety first
 
@@ -146,10 +146,10 @@ Vague Allegations with High Consequences attach an unclear charge to a person; P
 
 Resource Sabotage / Sabotaging Success blocks a specific effort, whereas tracking quietly narrows the menu. Metric-Mission Substitution judges by a number, and tracking places by a prediction.
 
-Metric-Mission SubstitutionThe numbers chosen to measure a purpose quietly replace the purpose, and people are judged on the numbers.
+Metric-Mission Substitution The numbers chosen to measure a purpose quietly replace the purpose, and people are judged on the numbers.
 
-Paper-Trail TrapsCreating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
+Paper-Trail Traps Creating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Vague Allegations with High ConsequencesHinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
+Vague Allegations with High Consequences Hinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…

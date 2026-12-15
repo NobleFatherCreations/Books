@@ -5,18 +5,18 @@ chapter: 23
 title: "THE MEAN VOICE IN YOUR HEAD"
 slug: "the-mean-voice-in-your-head"
 source_html: "library/children/the-mean-voice-in-your-head.html"
-word_count: 1818
+word_count: 1828
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🗯️WORLD 3 · MISSION 22
+🗯️ WORLD 3 · MISSION 22
 
 # THE MEAN VOICE IN YOUR HEAD
 
 A Guide to the Critic Who Lives Inside
 
-In this mission:ShaelaBryantZill
+In this mission: Shaela Bryant Zill
 
 For grown-ups, also known as: negative self-talk, inner critic, self-esteem for kids
 
@@ -110,7 +110,7 @@ The Comparer: makes an instant, unfavorable comparison with someone else. You do
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Critic — internal voice attacks the quality of your work or character.
+TRICKY MOVE Move #1: The Critic — internal voice attacks the quality of your work or character.
 
 POWER-UP!
 
@@ -126,7 +126,7 @@ Say this
 
 (internal): “What would I tell Zill if he got this grade? Okay. Say that to myself.”
 
-TRICKY MOVEMove #2: The Joy Thief — arrives in moments of success to redirect attention toward the next thing that could go wrong.
+TRICKY MOVE Move #2: The Joy Thief — arrives in moments of success to redirect attention toward the next thing that could go wrong.
 
 POWER-UP!
 
@@ -142,7 +142,7 @@ Say this
 
 Thirty seconds. No asterisks. No conditions.
 
-TRICKY MOVEMove #3: The Comparer — manufactured comparison to someone else that makes you come up short.
+TRICKY MOVE Move #3: The Comparer — manufactured comparison to someone else that makes you come up short.
 
 POWER-UP!
 
@@ -242,12 +242,12 @@ The Voice hates receipts. Collect them.
 
 Parent and child: What does your inner critic sound like? Where did it learn to talk that way? Have you ever noticed that the harshest things your inner voice says sound like someone exactly? Talking about your own experience with this — honestly, age-appropriately — is one of the most powerful things you can do for your child’s inner life.
 
-⭐Mission 22 complete!Next mission →
+⭐ Mission 22 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

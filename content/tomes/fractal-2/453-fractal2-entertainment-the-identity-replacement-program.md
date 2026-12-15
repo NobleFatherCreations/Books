@@ -5,7 +5,7 @@ chapter: 453
 title: "The Identity Replacement Program"
 slug: "fractal2-entertainment-the-identity-replacement-program"
 source_html: "library/fractal2/site/fractal2/entertainment/the-identity-replacement-program.html"
-word_count: 3210
+word_count: 3220
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,25 +16,25 @@ Identity & Psychological Destruction · 10 tactics
 
 in the music and entertainment industry
 
-- Love Bombingstage 1
+- Love Bombing stage 1
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
-- Isolationstage 5
+- Isolation stage 5
 
-- Thought ControlPattern Decoder
+- Thought Control Pattern Decoder
 
-- Loaded Languagestage 4
+- Loaded Language stage 4
 
-- Phobia Indoctrinationstage 6
+- Phobia Indoctrination stage 6
 
-- Shame Installationstage 3
+- Shame Installation stage 3
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Identity ErosionPattern Decoder
+- Identity Erosion Pattern Decoder
 
-- Internalized ConditioningPattern Decoder
+- Internalized Conditioning Pattern Decoder
 
 Quick read 6 min · full pattern 13 min
 

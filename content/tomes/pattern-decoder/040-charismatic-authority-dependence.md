@@ -5,7 +5,7 @@ chapter: 40
 title: "Charismatic Authority Dependence"
 slug: "charismatic-authority-dependence"
 source_html: "instruments/playbook/site/charismatic-authority-dependence.html"
-word_count: 1091
+word_count: 1098
 key_concepts: ["Safety first","What is Charismatic Authority Dependence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Needing one leader’s word for everything
 
 Station 7 of 25 on the Groups, cults and propaganda line.
 
-Code M 07Stage: HookStandard tactic T056
+Code M 07 Stage: Hook Standard tactic T056
 
 ## Safety first
 
@@ -150,12 +150,12 @@ Sacred Science puts the doctrine beyond question, while charismatic authority de
 
 Here the member’s experience yields to the leader’s reading. Mystical Manipulation stages events to prove special status, whereas dependence is the bond that shows itself in a member’s fear of losing approval.
 
-Sacred ScienceTreating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
+Sacred Science Treating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
 
-Doctrine Over PersonTeaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
+Doctrine Over Person Teaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
 
-Mystical ManipulationStaging events that look spontaneous or divine, like visions, healings or signs, to persuade members that a leader…
+Mystical Manipulation Staging events that look spontaneous or divine, like visions, healings or signs, to persuade members that a leader…
 
-Approval Addiction CultivationComing to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
+Approval Addiction Cultivation Coming to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
 
-Milieu ControlA group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
+Milieu Control A group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…

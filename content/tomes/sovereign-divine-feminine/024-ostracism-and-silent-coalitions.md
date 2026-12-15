@@ -5,7 +5,7 @@ chapter: 24
 title: "Ostracism & Silent Coalitions"
 slug: "ostracism-and-silent-coalitions"
 source_html: "library/feminine/ostracism-and-silent-coalitions.html"
-word_count: 1220
+word_count: 1223
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","V — Validate — Your feelings are data"]
 media_cue: null
 ---
@@ -356,8 +356,8 @@ Do not trade either for a seat in a room that requires you to disappear.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

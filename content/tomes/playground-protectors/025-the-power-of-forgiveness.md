@@ -5,18 +5,18 @@ chapter: 25
 title: "THE POWER OF FORGIVENESS"
 slug: "the-power-of-forgiveness"
 source_html: "library/children/the-power-of-forgiveness.html"
-word_count: 2145
+word_count: 2155
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","WHAT’S THE GOAL?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🕊️WORLD 3 · MISSION 24
+🕊️ WORLD 3 · MISSION 24
 
 # THE POWER OF FORGIVENESS
 
 A Guide to Forgiving Without Forgetting — And Without Leaving Yourself Behind
 
-In this mission:ShaelaFurbieAmy
+In this mission: Shaela Furbie Amy
 
 For grown-ups, also known as: forgiveness for kids, boundaries after hurt
 
@@ -96,7 +96,7 @@ The simplest version: forgiveness is putting something down. Not erasing it. Not
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Real Apology — an apology that takes full responsibility, no conditions.
+TRICKY MOVE Move #1: The Real Apology — an apology that takes full responsibility, no conditions.
 
 POWER-UP!
 
@@ -116,7 +116,7 @@ A real apology has these qualities:
 
 When you receive a real apology, FORGIVENESS COMPASS asks: am I ready to put this down? You don’t have to answer immediately. The question is enough for now.
 
-TRICKY MOVEMove #2: The Repeat Offender — someone who apologizes sincerely and then does the same thing again.
+TRICKY MOVE Move #2: The Repeat Offender — someone who apologizes sincerely and then does the same thing again.
 
 POWER-UP!
 
@@ -132,7 +132,7 @@ Say this
 
 Forgiveness is internal. Boundaries are about behavior. One doesn’t cancel the other.
 
-TRICKY MOVEMove #3: The Insincere Apology — “I’m sorry if you felt hurt / I’m sorry, but you made me do it.”
+TRICKY MOVE Move #3: The Insincere Apology — “I’m sorry if you felt hurt / I’m sorry, but you made me do it.”
 
 POWER-UP!
 
@@ -262,12 +262,12 @@ Beginning Part Four: BECOME THE HERO — Chapters 25 through 28 — in the next 
 
 You know the tricks. You have the tools. You have named what was wrong and built what was right. Part Four is not about defense anymore. It is about what you do with all of it — the friendships you build on purpose, the moments where you choose to speak, the kindness that travels further than you can see, and the celebration of how far you have come.
 
-⭐Mission 24 complete!Next mission →
+⭐ Mission 24 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

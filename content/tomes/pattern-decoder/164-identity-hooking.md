@@ -5,7 +5,7 @@ chapter: 164
 title: "Identity Hooking"
 slug: "identity-hooking"
 source_html: "instruments/playbook/site/identity-hooking.html"
-word_count: 1048
+word_count: 1056
 key_concepts: ["What is Identity Hooking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 29 of 31 on the Love that hooks you line.
 
-Code L 29Stage: HookStandard tactic T029
+Code L 29 Stage: Hook Standard tactic T029
 
 ## What is Identity Hooking?
 
@@ -138,14 +138,14 @@ Learned Helplessness insists you cannot cope, while Identity Hooking insists you
 
 Identity Hooking is the claim made out loud.
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
-Identity ErosionInside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
+Identity Erosion Inside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
 
-Credit TheftSomeone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
+Credit Theft Someone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
 
-Loyalty BindsDefining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
+Loyalty Binds Defining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…

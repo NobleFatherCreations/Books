@@ -5,7 +5,7 @@ chapter: 80
 title: "Demand for Gratitude"
 slug: "demand-for-gratitude"
 source_html: "instruments/playbook/site/demand-for-gratitude.html"
-word_count: 1003
+word_count: 1010
 key_concepts: ["What is Demand for Gratitude?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 8 of 53 on the Guilt, pressure and fear line.
 
-Code G 08Stage: HookStandard tactic T050
+Code G 08 Stage: Hook Standard tactic T050
 
 ## What is Demand for Gratitude?
 
@@ -136,12 +136,12 @@ Martyrdom Display shows sacrifice through sighs and ‘don’t mind me’ and as
 
 Guilt-Tripping makes you feel at fault for a harm, and demand for gratitude makes you feel at fault for not feeling thankful enough. The difference is the object: your thanks, in a particular form, as the thing being collected.
 
-Martyrdom DisplayPointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
+Martyrdom Display Pointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Loan-Sharking GiftsGiving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
+Loan-Sharking Gifts Giving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…

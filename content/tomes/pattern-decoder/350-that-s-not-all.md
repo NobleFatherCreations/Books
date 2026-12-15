@@ -5,7 +5,7 @@ chapter: 350
 title: "That’s-Not-All"
 slug: "that-s-not-all"
 source_html: "instruments/playbook/site/that-s-not-all.html"
-word_count: 1082
+word_count: 1092
 key_concepts: ["What is That’s-Not-All?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 38 of 53 on the Guilt, pressure and fear line.
 
-Code G 38Stage: HookStandard tactic T074
+Code G 38 Stage: Hook Standard tactic T074
 
 ## What is That’s-Not-All?
 
@@ -144,18 +144,18 @@ Future Faking promises rewards later, while here they are handed over now. Ident
 
 The marker is sweeteners that arrive before your answer can.
 
-Commitment Traps / Foot-in-the-DoorWinning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
+Commitment Traps / Foot-in-the-Door Winning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
 
-Door-in-the-FaceMaking a big request that is likely to be refused so that the smaller request that follows seems modest and hard to…
+Door-in-the-Face Making a big request that is likely to be refused so that the smaller request that follows seems modest and hard to…
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-Manufactured ScarcityClaiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
+Manufactured Scarcity Claiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…

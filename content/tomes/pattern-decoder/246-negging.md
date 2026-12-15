@@ -5,7 +5,7 @@ chapter: 246
 title: "Negging"
 slug: "negging"
 source_html: "instruments/playbook/site/negging.html"
-word_count: 958
+word_count: 966
 key_concepts: ["What is Negging?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Compliments with a put-down inside
 
 Station 3 of 28 on the Put-downs that wear you down line.
 
-Code W 03Stage: DevalueStandard tactic T088
+Code W 03 Stage: Devalue Standard tactic T088
 
 ## What is Negging?
 
@@ -140,14 +140,14 @@ Conditional Love holds back warmth until you comply, while negging delivers digs
 
 The Exception Script flatters by setting you above others, while negging lowers you in the same breath as it praises you.
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Exclusive MeaningClaiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
+Exclusive Meaning Claiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
 
-Pedestal Ploy / The Exception ScriptTelling you that you are uniquely different from everyone around you. Keeping that special status then depends on…
+Pedestal Ploy / The Exception Script Telling you that you are uniquely different from everyone around you. Keeping that special status then depends on…
 
-Name-Calling Disguised as HumorPutting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
+Name-Calling Disguised as Humor Putting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
 
-Comparative DevaluationHolding a person up against someone else, again and again, in a way that always leaves them coming up short.
+Comparative Devaluation Holding a person up against someone else, again and again, in a way that always leaves them coming up short.
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.

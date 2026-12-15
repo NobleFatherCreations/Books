@@ -5,7 +5,7 @@ chapter: 396
 title: "The Accountability Firewall"
 slug: "fractal2-entertainment-the-accountability-firewall"
 source_html: "library/fractal2/site/fractal2/entertainment/the-accountability-firewall.html"
-word_count: 4126
+word_count: 4134
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Accountability Evasion · 8 tactics
 
 in the music and entertainment industry
 
-- Deflectionstage 4
+- Deflection stage 4
 
-- Whataboutismstage 4
+- Whataboutism stage 4
 
-- Projectionstage 4
+- Projection stage 4
 
-- Contradiction Stackingstage 4
+- Contradiction Stacking stage 4
 
-- Non-Apology Apologystage 4
+- Non-Apology Apology stage 4
 
-- Role Reversal Trapsstage 4
+- Role Reversal Traps stage 4
 
-- Burden of Proof Shiftingstage 4
+- Burden of Proof Shifting stage 4
 
-- Diffusion of Responsibilitystage 4
+- Diffusion of Responsibility stage 4
 
 Quick read 7 min · full pattern 17 min
 

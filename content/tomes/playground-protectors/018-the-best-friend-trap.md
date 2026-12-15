@@ -5,18 +5,18 @@ chapter: 18
 title: "THE BEST FRIEND TRAP"
 slug: "the-best-friend-trap"
 source_html: "library/children/the-best-friend-trap.html"
-word_count: 1866
+word_count: 1875
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🎡WORLD 2 · MISSION 17
+🎡 WORLD 2 · MISSION 17
 
 # THE BEST FRIEND TRAP
 
 A Guide to the Super-Intense Roller-Coaster Friendship
 
-In this mission:ShaelaAmy
+In this mission: Shaela Amy
 
 For grown-ups, also known as: idealize and devalue, toxic friendship, on-and-off friendship
 
@@ -80,7 +80,7 @@ The cycle repeats. And each cycle deepens the bond, because the contrast between
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Pedestal — “You’re not like anyone else / You’re my only real friend.”
+TRICKY MOVE Move #1: The Pedestal — “You’re not like anyone else / You’re my only real friend.”
 
 POWER-UP!
 
@@ -98,7 +98,7 @@ Say this
 
 You don’t have to reject the warmth. You just stay on the ground while you receive it.
 
-TRICKY MOVEMove #2: The Takedown — sudden, unexplained withdrawal of warmth after a minor disagreement.
+TRICKY MOVE Move #2: The Takedown — sudden, unexplained withdrawal of warmth after a minor disagreement.
 
 POWER-UP!
 
@@ -112,7 +112,7 @@ Say this
 
 The first time it might be a bad week. The second time it’s information. The third time it’s a pattern. PATTERN SCANNER ELITE tracks all three.
 
-TRICKY MOVEMove #3: The “I’m Sorry, But…” — an apology that contains a justification for why the offense was actually your fault.
+TRICKY MOVE Move #3: The “I’m Sorry, But…” — an apology that contains a justification for why the offense was actually your fault.
 
 POWER-UP!
 
@@ -214,12 +214,12 @@ The friendships where disagreement is safe are the steady ones. The ones where d
 
 Parent and child: Have you ever been in a relationship — friend, family, colleague, partner — where the warmth was extraordinarily high but came with the possibility of an extraordinary withdrawal? How did you navigate that? What do you wish you’d known then?
 
-⭐Mission 17 complete!Next mission →
+⭐ Mission 17 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

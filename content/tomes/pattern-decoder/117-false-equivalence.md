@@ -5,7 +5,7 @@ chapter: 117
 title: "False Equivalence"
 slug: "false-equivalence"
 source_html: "instruments/playbook/site/false-equivalence.html"
-word_count: 984
+word_count: 990
 key_concepts: ["What is False Equivalence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Treating a small fault like a big one
 
 Station 15 of 26 on the Dodging blame line.
 
-Code B 15Stage: ConfuseStandard tactic T123
+Code B 15 Stage: Confuse Standard tactic T123
 
 ## What is False Equivalence?
 
@@ -138,13 +138,13 @@ Whataboutism answers an accusation with a different accusation about a separate 
 
 Here the harm may be fully admitted but placed beside something smaller. Blame-Shifting moves the blame onto you, and this one spreads it evenly, so nobody carries more.
 
-WhataboutismThe reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
+Whataboutism The reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 58
 title: "Context Poisoning"
 slug: "context-poisoning"
 source_html: "instruments/playbook/site/context-poisoning.html"
-word_count: 958
+word_count: 964
 key_concepts: ["What is Context Poisoning?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Planting false information where people and AI look
 
 Station 19 of 25 on the Online and technology line.
 
-Code O 19Stage: ConfuseStandard tactic T167
+Code O 19 Stage: Confuse Standard tactic T167
 
 ## What is Context Poisoning?
 
@@ -140,10 +140,10 @@ Synthetic Persona Networks create fake voices that speak. Here the damage is pla
 
 AI-Driven Social Engineering targets one person’s action, but this contaminates what many will read.
 
-Algorithmic ManipulationUsing feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
+Algorithmic Manipulation Using feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Social EngineeringGetting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
+Social Engineering Getting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
 
-Information LaunderingPassing a false or unverified claim through a series of apparently credible sources until it looks like established…
+Information Laundering Passing a false or unverified claim through a series of apparently credible sources until it looks like established…

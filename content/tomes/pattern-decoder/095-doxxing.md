@@ -5,7 +5,7 @@ chapter: 95
 title: "Doxxing"
 slug: "doxxing"
 source_html: "instruments/playbook/site/doxxing.html"
-word_count: 1026
+word_count: 1033
 key_concepts: ["Safety first","What is Doxxing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 2 of 25 on the Online and technology line.
 
-Code O 02Stage: ReplaceStandard tactic T328
+Code O 02 Stage: Replace Standard tactic T328
 
 ## Safety first
 
@@ -140,12 +140,12 @@ Deepfakes invent something false about you, while doxxing publishes something tr
 
 Doxxing hands your location to many. Coordinated Reporting targets your account, while doxxing exposes your doorstep.
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-Omnipresence / Demonstrating OmnipotenceShowing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
+Omnipresence / Demonstrating Omnipotence Showing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
 
-Coordinated ReportingOrganized mass reporting of an account or post, often on false grounds, to get a platform to remove or restrict it.
+Coordinated Reporting Organized mass reporting of an account or post, often on false grounds, to get a platform to remove or restrict it.
 
-Pile-Ons / BrigadingMany people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
+Pile-Ons / Brigading Many people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
 
-Stochastic Harassment DirectionSomeone keeps describing a named person in angry terms to a big audience, so some listeners predictably harass them…
+Stochastic Harassment Direction Someone keeps describing a named person in angry terms to a big audience, so some listeners predictably harass them…

@@ -5,7 +5,7 @@ chapter: 268
 title: "Performative Reception"
 slug: "performative-reception"
 source_html: "instruments/playbook/site/performative-reception.html"
-word_count: 1100
+word_count: 1105
 key_concepts: ["Safety first","What is Performative Reception?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 38 of 61 on the Work, school and systems line.
 
-Code S 38Stage: IdealizeStandard tactic T025
+Code S 38 Stage: Idealize Standard tactic T025
 
 ## Safety first
 
@@ -146,8 +146,8 @@ Pseudo-Consultation asks for input on a decision already made. Here you bring a 
 
 Honest slow processes give dates and reasons. The mark of this one is sympathy without movement.
 
-Performative Allyship / False SolidarityPublic support for a cause or group that private actions and choices do not match, so it earns trust it has not backed…
+Performative Allyship / False Solidarity Public support for a cause or group that private actions and choices do not match, so it earns trust it has not backed…
 
-Pseudo-ConsultationAsking for opinions, feedback or comment after the decision is already made, when the input can no longer change…
+Pseudo-Consultation Asking for opinions, feedback or comment after the decision is already made, when the input can no longer change…
 
-TokenismIncluding one person, or a small number of people, from a group as a visible gesture. They are not given the voice or…
+Tokenism Including one person, or a small number of people, from a group as a visible gesture. They are not given the voice or…

@@ -5,7 +5,7 @@ chapter: 455
 title: "The Information Laundromat"
 slug: "fractal2-entertainment-the-information-laundromat"
 source_html: "library/fractal2/site/fractal2/entertainment/the-information-laundromat.html"
-word_count: 3286
+word_count: 3293
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Reality Distortion & Perception Control · 7 tactics
 
 in the music and entertainment industry
 
-- Context Poisoningstage 4
+- Context Poisoning stage 4
 
-- Information Launderingstage 4
+- Information Laundering stage 4
 
-- Astroturfing / Sock Puppetsstage 4
+- Astroturfing / Sock Puppets stage 4
 
-- Computational PropagandaPattern Decoder
+- Computational Propaganda Pattern Decoder
 
-- False Consensus / Social Proof Pressurestage 4
+- False Consensus / Social Proof Pressure stage 4
 
-- Normalization / Overton Window Manipulationstage 4
+- Normalization / Overton Window Manipulation stage 4
 
-- Post-Truth Epistemic ManipulationPattern Decoder
+- Post-Truth Epistemic Manipulation Pattern Decoder
 
 Quick read 5 min · full pattern 13 min
 

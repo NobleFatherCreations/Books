@@ -5,7 +5,7 @@ chapter: 358
 title: "Tone Policing"
 slug: "tone-policing"
 source_html: "instruments/playbook/site/tone-policing.html"
-word_count: 1046
+word_count: 1052
 key_concepts: ["What is Tone Policing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Attacking how you said it, not what
 
 Station 3 of 26 on the Dodging blame line.
 
-Code B 03Stage: DevalueStandard tactic T084
+Code B 03 Stage: Devalue Standard tactic T084
 
 ## What is Tone Policing?
 
@@ -138,13 +138,13 @@ Minimization attacks the size of the problem, while tone policing attacks the ma
 
 Denial refuses the facts, whereas tone policing never reaches them.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Counterfeit CalmPutting on an unbothered, composed manner so that someone’s honest upset looks irrational or excessive by comparison.
+Counterfeit Calm Putting on an unbothered, composed manner so that someone’s honest upset looks irrational or excessive by comparison.
 
 ## Where this comes up in the books
 

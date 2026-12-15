@@ -5,7 +5,7 @@ chapter: 434
 title: "The Economics Obfuscation Layer"
 slug: "fractal2-entertainment-the-economics-obfuscation-layer"
 source_html: "library/fractal2/site/fractal2/entertainment/the-economics-obfuscation-layer.html"
-word_count: 3220
+word_count: 3226
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Structural Layeringstage 4
+- Structural Layering stage 4
 
-- Fee Diffusionstage 4
+- Fee Diffusion stage 4
 
-- Standard-Term Camouflagestage 2
+- Standard-Term Camouflage stage 2
 
-- Waterfall Opacitystage 4
+- Waterfall Opacity stage 4
 
-- Complexity-as-Authoritystage 4
+- Complexity-as-Authority stage 4
 
-- Disaggregated Consentstage 2
+- Disaggregated Consent stage 2
 
 Quick read 5 min · full pattern 13 min
 

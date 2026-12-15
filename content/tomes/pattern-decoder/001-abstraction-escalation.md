@@ -5,7 +5,7 @@ chapter: 1
 title: "Abstraction Escalation"
 slug: "abstraction-escalation"
 source_html: "instruments/playbook/site/abstraction-escalation.html"
-word_count: 1027
+word_count: 1037
 key_concepts: ["What is Abstraction Escalation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 17 of 61 on the Work, school and systems line.
 
-Code S 17Stage: ConfuseStandard tactic T172
+Code S 17 Stage: Confuse Standard tactic T172
 
 ## What is Abstraction Escalation?
 
@@ -146,18 +146,18 @@ Done-Deal Framing closes the future, and Captive Expertise borrows a credential.
 
 Abstraction Escalation stands apart because a question about one harm is answered with talk about everything.
 
-Agent ErasureAccounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
+Agent Erasure Accounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
 
-Captive ExpertiseAn outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
+Captive Expertise An outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
-Done-Deal FramingA decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
+Done-Deal Framing A decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
 
-Individualization of Systemic IssuesCalling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
+Individualization of Systemic Issues Calling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
 
-Language LaunderingCuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
+Language Laundering Cuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
 
-Metric MaskingAverages, color codes and summary figures stand in for what happened to particular people, so overall numbers look…
+Metric Masking Averages, color codes and summary figures stand in for what happened to particular people, so overall numbers look…
 
-Willful Blindness as ComplicityNot looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
+Willful Blindness as Complicity Not looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…

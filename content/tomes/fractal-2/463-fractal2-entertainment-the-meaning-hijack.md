@@ -5,7 +5,7 @@ chapter: 463
 title: "The Meaning Hijack"
 slug: "fractal2-entertainment-the-meaning-hijack"
 source_html: "library/fractal2/site/fractal2/entertainment/the-meaning-hijack.html"
-word_count: 2734
+word_count: 2740
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Reality Distortion & Perception Control · 6 tactics
 
 in the music and entertainment industry
 
-- Strategic Ambiguitystage 5
+- Strategic Ambiguity stage 5
 
-- Redefining Termsstage 4
+- Redefining Terms stage 4
 
-- False Framingstage 4
+- False Framing stage 4
 
-- Repetition as Truthstage 4
+- Repetition as Truth stage 4
 
-- Social Proofstage 4
+- Social Proof stage 4
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
 Quick read 4 min · full pattern 10 min
 

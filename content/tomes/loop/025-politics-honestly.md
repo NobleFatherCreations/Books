@@ -5,7 +5,7 @@ chapter: 25
 title: "Politics, honestly"
 slug: "politics-honestly"
 source_html: "library/loop/index.html#BODIES[24]"
-word_count: 770
+word_count: 771
 key_concepts: ["What is not in dispute","The strongest case that platforms significantly distort politics","The strongest case that the effect is overstated","The claim this book will make"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Ranking by engagement systematically advantages emotionally activating content, 
 
 Persuasion effects in political advertising are consistently measured as very small, across decades of research and across media — and there is no strong evidence that online targeting escapes this. Several large studies have found that people encounter more cross-cutting political content online than in their offline lives, which cuts against the simplest bubble story. Political polarisation has risen in some countries and not others despite similar platform use, and in several places it began rising well before these systems existed. Earlier media panics — radio, television — produced similar claims that did not hold. And people are not blank surfaces: most arrive with durable commitments that content does not easily move.
 
-The honest summary: the mechanisms are real and demonstrable. The magnitude of their effect on actual political outcomes is genuinely uncertain*Appendix C sorts every major claim in this book as well-evidenced, contested, or this book’s own inference — including this one., and anyone stating it confidently in either direction is going beyond the evidence.
+The honest summary: the mechanisms are real and demonstrable. The magnitude of their effect on actual political outcomes is genuinely uncertain* Appendix C sorts every major claim in this book as well-evidenced, contested, or this book’s own inference — including this one., and anyone stating it confidently in either direction is going beyond the evidence.
 
 ### The claim this book will make
 

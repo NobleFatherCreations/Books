@@ -5,7 +5,7 @@ chapter: 414
 title: "The Clinical Brush-Off"
 slug: "fractal2-entertainment-the-clinical-brush-off"
 source_html: "library/fractal2/site/fractal2/entertainment/the-clinical-brush-off.html"
-word_count: 2795
+word_count: 2798
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,11 +16,11 @@ Identity & Psychological Destruction · 4 tactics
 
 in the music and entertainment industry
 
-- Minimizationstage 3
+- Minimization stage 3
 
-- Tone Policingstage 3
+- Tone Policing stage 3
 
-- Accountability Evasion via Diagnosis / Trash-Can Diagnosisstage 4
+- Accountability Evasion via Diagnosis / Trash-Can Diagnosis stage 4
 
 - Need Concealment
 

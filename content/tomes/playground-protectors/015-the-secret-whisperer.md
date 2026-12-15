@@ -5,18 +5,18 @@ chapter: 15
 title: "THE SECRET WHISPERER"
 slug: "the-secret-whisperer"
 source_html: "library/children/the-secret-whisperer.html"
-word_count: 1867
+word_count: 1876
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🔒WORLD 2 · MISSION 14
+🔒 WORLD 2 · MISSION 14
 
 # THE SECRET WHISPERER
 
 A Guide to “Don’t Tell Anyone” — The Secret Trap
 
-In this mission:ShaelaFran
+In this mission: Shaela Fran
 
 For grown-ups, also known as: unsafe secrets, "don't tell anyone", safe and unsafe secrets
 
@@ -88,7 +88,7 @@ Fran uses Version One. She collects information and releases it in partial, maxi
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Promise Hook — “Promise you won’t tell anyone before I tell you.”
+TRICKY MOVE Move #1: The Promise Hook — “Promise you won’t tell anyone before I tell you.”
 
 POWER-UP!
 
@@ -104,7 +104,7 @@ Say this
 
 If they won’t tell you without the promise — that’s information. The secret probably needs more protection than you can give it alone.
 
-TRICKY MOVEMove #2: The Partial Disclosure — “Something’s being said about you, but I can’t say who or what.”
+TRICKY MOVE Move #2: The Partial Disclosure — “Something’s being said about you, but I can’t say who or what.”
 
 POWER-UP!
 
@@ -118,7 +118,7 @@ Say this
 
 Then let it go. You don’t carry warnings you can’t verify about things you can’t address from people you can’t identify. That’s not a secret. That’s a weight someone put on you.
 
-TRICKY MOVEMove #3: The Secret as Leash — “I told you this so now you can never leave / tell anyone.”
+TRICKY MOVE Move #3: The Secret as Leash — “I told you this so now you can never leave / tell anyone.”
 
 POWER-UP!
 
@@ -220,12 +220,12 @@ Write the two categories in your journal so they’re clear in your mind before 
 
 Parent and child: If your child came to you with a secret someone told them not to share — something that felt too heavy — would they know they could tell you? What would you want them to know about that? How do you want them to handle a secret that feels too big?
 
-⭐Mission 14 complete!Next mission →
+⭐ Mission 14 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

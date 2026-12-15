@@ -5,7 +5,7 @@ chapter: 29
 title: "Medical Gaslighting & Credibility Politics"
 slug: "medical-gaslighting-and-credibility-politics"
 source_html: "library/feminine/medical-gaslighting-and-credibility-politics.html"
-word_count: 1240
+word_count: 1243
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -382,8 +382,8 @@ Confirmed: the previous output did move forward correctly by introducing Chapter
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

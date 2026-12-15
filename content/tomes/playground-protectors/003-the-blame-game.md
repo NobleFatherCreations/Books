@@ -5,18 +5,18 @@ chapter: 3
 title: "THE BLAME GAME"
 slug: "the-blame-game"
 source_html: "library/children/the-blame-game.html"
-word_count: 1468
+word_count: 1476
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🎯WORLD 1 · MISSION 02
+🎯 WORLD 1 · MISSION 02
 
 # THE BLAME GAME
 
 A Guide to the “It’s Your Fault!” Trick
 
-In this mission:ShaelaJumby
+In this mission: Shaela Jumby
 
 For grown-ups, also known as: blame-shifting, scapegoating, "it's your fault"
 
@@ -78,7 +78,7 @@ The Blame Game tries to confuse those two things. It tries to make you responsib
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Finger-Pointer — “It’s your fault!”
+TRICKY MOVE Move #1: The Finger-Pointer — “It’s your fault!”
 
 POWER-UP!
 
@@ -92,7 +92,7 @@ Say this
 
 “I might have been a little noisy — I didn’t realize. But how you respond to that is still your choice, not mine.”
 
-TRICKY MOVEMove #2: The Twist — “You made me do it / I wouldn’t have done this if you hadn’t—”
+TRICKY MOVE Move #2: The Twist — “You made me do it / I wouldn’t have done this if you hadn’t—”
 
 POWER-UP!
 
@@ -192,12 +192,12 @@ You don’t have to do this out loud. Do it in your head, or write it down. Just
 
 Parent and child: Can you think of a time when you said “you made me do that” — or when someone said it to you? Was that actually true? What would’ve been a more accurate way to say it?
 
-⭐Mission 2 complete!Next mission →
+⭐ Mission 2 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

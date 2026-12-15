@@ -5,7 +5,7 @@ chapter: 4
 title: "The Six Loops: How the Extraction Self-Sustains"
 slug: "the-six-loops"
 source_html: "library/fracture/the-six-loops.html"
-word_count: 7265
+word_count: 7268
 key_concepts: ["In plain words","Cold Open","Loop One — Money to Policy to Money","Loop Two — Attention Captured, Attention Monetized, Attention Recaptured","Loop Three — Debt Is the New Labor Discipline","Loop Four — Fear Sells, Fear Pays, Fear Makes More Fear","Loop Five — The Loop That Runs Through Your Body","Loop Six — Education Trains the Workforce That Education Is Captured to Serve"]
 media_cue: null
 ---
@@ -468,8 +468,8 @@ All 195 sources for the series
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

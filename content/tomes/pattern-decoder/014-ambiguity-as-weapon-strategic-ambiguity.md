@@ -5,7 +5,7 @@ chapter: 14
 title: "Ambiguity as Weapon / Strategic Ambiguity"
 slug: "ambiguity-as-weapon-strategic-ambiguity"
 source_html: "instruments/playbook/site/ambiguity-as-weapon-strategic-ambiguity.html"
-word_count: 1145
+word_count: 1153
 key_concepts: ["What is Ambiguity as Weapon / Strategic Ambiguity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Vague words that can mean anything later
 
 Station 11 of 46 on the Twisting what is real line.
 
-Code T 11Stage: IsolateStandard tactic T193
+Code T 11 Stage: Isolate Standard tactic T193
 
 ## What is Ambiguity as Weapon / Strategic Ambiguity?
 
@@ -144,17 +144,17 @@ Moving Goalposts changes a standard that was stated after you meet it, whereas h
 
 Deflection answers a question with another topic, and here the question gets an answer that simply stays open. Strategic ambiguity is the one where the wording is the problem: it gives you nothing firm to hold.
 
-Moving GoalpostsChanging what counts as success after you have met the standard that was set, so that you can never quite finish.
+Moving Goalposts Changing what counts as success after you have met the standard that was set, so that you can never quite finish.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-Platform MigrationSteering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…
+Platform Migration Steering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…
 
-Plausible DeniabilitySomeone acts in ways that can always be explained as concern, policy or accident, so no single incident can be called…
+Plausible Deniability Someone acts in ways that can always be explained as concern, policy or accident, so no single incident can be called…
 
-Revisionist HistoryChanging the agreed account of past events so it matches the story someone prefers now, even though others clearly…
+Revisionist History Changing the agreed account of past events so it matches the story someone prefers now, even though others clearly…
 
 ## Where this comes up in the books
 

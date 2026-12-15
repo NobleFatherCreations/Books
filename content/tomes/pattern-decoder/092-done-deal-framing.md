@@ -5,7 +5,7 @@ chapter: 92
 title: "Done-Deal Framing"
 slug: "done-deal-framing"
 source_html: "instruments/playbook/site/done-deal-framing.html"
-word_count: 994
+word_count: 1004
 key_concepts: ["What is Done-Deal Framing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 20 of 61 on the Work, school and systems line.
 
-Code S 20Stage: ConfuseStandard tactic T175
+Code S 20 Stage: Confuse Standard tactic T175
 
 ## What is Done-Deal Framing?
 
@@ -146,18 +146,18 @@ Language Laundering and Metric Masking work through softened words and numbers. 
 
 Done-Deal Framing stands apart because the decision is made to look closed before anyone tries to open it.
 
-Abstraction EscalationA question about one specific harm is answered with broad statements about values, mission or culture, so the event…
+Abstraction Escalation A question about one specific harm is answered with broad statements about values, mission or culture, so the event…
 
-Agent ErasureAccounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
+Agent Erasure Accounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
 
-Captive ExpertiseAn outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
+Captive Expertise An outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
-Individualization of Systemic IssuesCalling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
+Individualization of Systemic Issues Calling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
 
-Language LaunderingCuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
+Language Laundering Cuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
 
-Metric MaskingAverages, color codes and summary figures stand in for what happened to particular people, so overall numbers look…
+Metric Masking Averages, color codes and summary figures stand in for what happened to particular people, so overall numbers look…
 
-Pseudo-ConsultationAsking for opinions, feedback or comment after the decision is already made, when the input can no longer change…
+Pseudo-Consultation Asking for opinions, feedback or comment after the decision is already made, when the input can no longer change…

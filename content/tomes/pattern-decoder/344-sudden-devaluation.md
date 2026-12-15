@@ -5,7 +5,7 @@ chapter: 344
 title: "Sudden Devaluation"
 slug: "sudden-devaluation"
 source_html: "instruments/playbook/site/sudden-devaluation.html"
-word_count: 962
+word_count: 968
 key_concepts: ["What is Sudden Devaluation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 31 of 31 on the Love that hooks you line.
 
-Code L 31Stage: DiscardStandard tactic T309
+Code L 31 Stage: Discard Standard tactic T309
 
 ## What is Sudden Devaluation?
 
@@ -142,10 +142,10 @@ Replacement Display adds a public showing of someone new in your place; Sudden D
 
 Manufactured Closure creates a false ending story, and Values-Fit Pretext gives a vague reason for removal. Ordinary endings differ because they come with honesty and basic respect.
 
-Managed ExitOrchestrating the departure to maximize the system’s control over the narrative.
+Managed Exit Orchestrating the departure to maximize the system’s control over the narrative.
 
-Manufactured ClosureThe matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
+Manufactured Closure The matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
 
-Replacement DisplayPublicly showcasing your replacement to signal your disposability.
+Replacement Display Publicly showcasing your replacement to signal your disposability.
 
-Values-Fit PretextA person’s results or questions are redescribed as a mismatch with the group’s values or culture, which becomes the…
+Values-Fit Pretext A person’s results or questions are redescribed as a mismatch with the group’s values or culture, which becomes the…

@@ -5,7 +5,7 @@ chapter: 409
 title: "The \"Both Sides\" Equalizer"
 slug: "fractal2-entertainment-the-both-sides-equalizer"
 source_html: "library/fractal2/site/fractal2/entertainment/the-both-sides-equalizer.html"
-word_count: 3114
+word_count: 3120
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Conflict Reframingstage 4
+- Conflict Reframing stage 4
 
-- Procedural Symmetrystage 4
+- Procedural Symmetry stage 4
 
-- Mutual Agreement Fabricationstage 6
+- Mutual Agreement Fabrication stage 6
 
-- File Equalizationstage 4
+- File Equalization stage 4
 
-- Privacy Weaponizationstage 6
+- Privacy Weaponization stage 6
 
-- Closure Manufacturestage 7
+- Closure Manufacture stage 7
 
 Quick read 5 min · full pattern 13 min
 

@@ -5,7 +5,7 @@ chapter: 423
 title: "The Confusion Protocol"
 slug: "fractal2-entertainment-the-confusion-protocol"
 source_html: "library/fractal2/site/fractal2/entertainment/the-confusion-protocol.html"
-word_count: 2784
+word_count: 2790
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Reality Distortion & Perception Control · 6 tactics
 
 in the music and entertainment industry
 
-- Word Saladstage 4
+- Word Salad stage 4
 
-- Circular Logicstage 4
+- Circular Logic stage 4
 
-- Strategic Ambiguitystage 5
+- Strategic Ambiguity stage 5
 
-- Cognitive Overloadstage 4
+- Cognitive Overload stage 4
 
-- Moving Goalpostsstage 3
+- Moving Goalposts stage 3
 
-- Topic Switchingstage 4
+- Topic Switching stage 4
 
 Quick read 5 min · full pattern 11 min
 

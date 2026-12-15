@@ -5,7 +5,7 @@ chapter: 11
 title: "Emotional Debt Spiral"
 slug: "fractal2-entertainment-emotional-debt-spiral"
 source_html: "library/fractal2/site/fractal2/entertainment/emotional-debt-spiral.html"
-word_count: 2617
+word_count: 2623
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Capture & Attachment · 6 tactics
 
 in the music and entertainment industry
 
-- Loan-Sharking Giftsstage 1
+- Loan-Sharking Gifts stage 1
 
-- Favor Debtstage 2
+- Favor Debt stage 2
 
-- Obligation Hooksstage 2
+- Obligation Hooks stage 2
 
-- Demand for Gratitudestage 2
+- Demand for Gratitude stage 2
 
-- Guilt-Trippingstage 6
+- Guilt-Tripping stage 6
 
-- Obligation Contractsstage 2
+- Obligation Contracts stage 2
 
 Quick read 4 min · full pattern 11 min
 

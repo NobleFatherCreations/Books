@@ -5,7 +5,7 @@ chapter: 50
 title: "Competitive Victimhood"
 slug: "competitive-victimhood"
 source_html: "instruments/playbook/site/competitive-victimhood.html"
-word_count: 1014
+word_count: 1021
 key_concepts: ["What is Competitive Victimhood?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 19 of 26 on the Dodging blame line.
 
-Code B 19Stage: DiscardStandard tactic T303
+Code B 19 Stage: Discard Standard tactic T303
 
 ## What is Competitive Victimhood?
 
@@ -138,12 +138,12 @@ Pity Plays perform helplessness to draw sympathy toward oneself, while here the 
 
 Guilt-Tripping targets what you are about to do or refuse; this one targets what you just said you felt.
 
-Pity PlaysAnswering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
+Pity Plays Answering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
 
-Martyrdom DisplayPointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
+Martyrdom Display Pointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Role Reversal TrapsSomeone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
+Role Reversal Traps Someone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
 
-WhataboutismThe reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
+Whataboutism The reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.

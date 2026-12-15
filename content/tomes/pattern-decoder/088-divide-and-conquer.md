@@ -5,7 +5,7 @@ chapter: 88
 title: "Divide and Conquer"
 slug: "divide-and-conquer"
 source_html: "instruments/playbook/site/divide-and-conquer.html"
-word_count: 956
+word_count: 962
 key_concepts: ["What is Divide and Conquer?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 19 of 22 on the Turning people against you line.
 
-Code P 19Stage: IsolateStandard tactic T199
+Code P 19 Stage: Isolate Standard tactic T199
 
 ## What is Divide and Conquer?
 
@@ -136,10 +136,10 @@ Triangulation puts a third person in the position of ammunition, with the focus 
 
 Flying Monkeys are third parties who carry pressure to you, often unknowingly, while here the thing carried is distorted talk about each other. Forced Teaming builds closeness to override your choices, while this pattern builds distance between people.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-CompartmentalizationKeeping information in separate pockets so different people know different parts, and nobody can see enough to notice…
+Compartmentalization Keeping information in separate pockets so different people know different parts, and nobody can see enough to notice…

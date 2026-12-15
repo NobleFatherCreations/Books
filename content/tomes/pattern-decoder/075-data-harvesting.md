@@ -5,7 +5,7 @@ chapter: 75
 title: "Data Harvesting"
 slug: "data-harvesting"
 source_html: "instruments/playbook/site/data-harvesting.html"
-word_count: 1082
+word_count: 1091
 key_concepts: ["Safety first","What is Data Harvesting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 20 of 25 on the Online and technology line.
 
-Code O 20Stage: ControlStandard tactic T282
+Code O 20 Stage: Control Standard tactic T282
 
 ## Safety first
 
@@ -148,16 +148,16 @@ Device Access Demands and Account Control are about someone taking control of yo
 
 The mark of Data Harvesting is broad, constant collection beyond what is needed.
 
-Account ControlTaking over someone’s email, social media, banking or cloud accounts, so they are watched, spoken for and cut off from…
+Account Control Taking over someone’s email, social media, banking or cloud accounts, so they are watched, spoken for and cut off from…
 
-Algorithmic ManipulationUsing feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
+Algorithmic Manipulation Using feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
 
-Biometric ExploitationReading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…
+Biometric Exploitation Reading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…
 
-Black-Box DecisionsConsequential decisions come from a system whose workings cannot be seen, explained or meaningfully questioned.
+Black-Box Decisions Consequential decisions come from a system whose workings cannot be seen, explained or meaningfully questioned.
 
-Data Onward SharingInformation collected for one purpose is passed, sold or shown to others, often described as anonymized, without the…
+Data Onward Sharing Information collected for one purpose is passed, sold or shown to others, often described as anonymized, without the…
 
-Device Access DemandsInsisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
+Device Access Demands Insisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
 
-Response-Time PolicingTreating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.
+Response-Time Policing Treating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.

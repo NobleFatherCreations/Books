@@ -5,7 +5,7 @@ chapter: 327
 title: "Smart-Home Coercion"
 slug: "smart-home-coercion"
 source_html: "instruments/playbook/site/smart-home-coercion.html"
-word_count: 1224
+word_count: 1231
 key_concepts: ["Safety first","What is Smart-Home Coercion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 9 of 50 on the Control over your life line.
 
-Code C 09Stage: ReplaceStandard tactic T332
+Code C 09 Stage: Replace Standard tactic T332
 
 ## Safety first
 
@@ -148,15 +148,15 @@ Resource Sabotage takes away money, tools or information you need. Here the devi
 
 The telltale sign is access that only one person holds.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
-Omnipresence / Demonstrating OmnipotenceShowing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
+Omnipresence / Demonstrating Omnipotence Showing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
 ## Where this comes up in the books
 

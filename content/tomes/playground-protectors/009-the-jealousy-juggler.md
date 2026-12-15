@@ -5,18 +5,18 @@ chapter: 9
 title: "THE JEALOUSY JUGGLER"
 slug: "the-jealousy-juggler"
 source_html: "library/children/the-jealousy-juggler.html"
-word_count: 1646
+word_count: 1656
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🤹WORLD 1 · MISSION 08
+🤹 WORLD 1 · MISSION 08
 
 # THE JEALOUSY JUGGLER
 
 A Guide to “Using Envy to Divide Friends”
 
-In this mission:ShaelaAmyZill
+In this mission: Shaela Amy Zill
 
 For grown-ups, also known as: using jealousy, divide and conquer, friendship jealousy
 
@@ -78,7 +78,7 @@ Both directions have the same goal: your world gets smaller. The Jealousy Juggle
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Comparison Game — “Why do you spend so much time with them? Am I not enough?”
+TRICKY MOVE Move #1: The Comparison Game — “Why do you spend so much time with them? Am I not enough?”
 
 POWER-UP!
 
@@ -90,7 +90,7 @@ Say this
 
 “I don’t compare my friends. I like you for you and I like them for them. Both can be true.”
 
-TRICKY MOVEMove #2: The Jealous Move-In — physically inserting themselves between you and your friend through attention, compliments, and presence.
+TRICKY MOVE Move #2: The Jealous Move-In — physically inserting themselves between you and your friend through attention, compliments, and presence.
 
 POWER-UP!
 
@@ -104,7 +104,7 @@ Say this
 
 Watch what happens next.
 
-TRICKY MOVEMove #3: The Jealous Rumor — saying things to your friend about other friends to create doubt or distance.
+TRICKY MOVE Move #3: The Jealous Rumor — saying things to your friend about other friends to create doubt or distance.
 
 POWER-UP!
 
@@ -200,12 +200,12 @@ You don’t have to do anything with this information right now. Just notice.
 
 Parent and child: Have you ever felt jealous of someone in a friendship — scared of being replaced or left out? What did that feel like? What’s the difference between feeling jealous and using jealousy as a weapon against someone else?
 
-⭐Mission 8 complete!Next mission →
+⭐ Mission 8 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

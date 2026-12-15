@@ -5,7 +5,7 @@ chapter: 78
 title: "Deflection"
 slug: "deflection"
 source_html: "instruments/playbook/site/deflection.html"
-word_count: 1064
+word_count: 1072
 key_concepts: ["What is Deflection?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 17 of 26 on the Dodging blame line.
 
-Code B 17Stage: ConfuseStandard tactic T120
+Code B 17 Stage: Confuse Standard tactic T120
 
 ## What is Deflection?
 
@@ -134,17 +134,17 @@ Whataboutism answers with someone else’s comparable conduct; deflection goes w
 
 Denial says no to the facts, but deflection says nothing about them. Thought-Stopping Clichés close the subject with a stock phrase, where deflection opens a different one.
 
-WhataboutismThe reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
+Whataboutism The reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Thought-Stopping ClichésStock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
+Thought-Stopping Clichés Stock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
 
-Word SaladAnswering with long, looping language that never reaches a point, so the listener cannot pin anything down.
+Word Salad Answering with long, looping language that never reaches a point, so the listener cannot pin anything down.
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
 ## Where this comes up in the books
 

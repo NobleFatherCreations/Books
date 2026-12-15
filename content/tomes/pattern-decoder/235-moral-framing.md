@@ -5,7 +5,7 @@ chapter: 235
 title: "Moral Framing"
 slug: "moral-framing"
 source_html: "instruments/playbook/site/moral-framing.html"
-word_count: 1042
+word_count: 1050
 key_concepts: ["What is Moral Framing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 43 of 53 on the Guilt, pressure and fear line.
 
-Code G 43Stage: ControlStandard tactic T227
+Code G 43 Stage: Control Standard tactic T227
 
 ## What is Moral Framing?
 
@@ -140,17 +140,17 @@ Moral framing is put into words. Resource Sabotage takes things away.
 
 Here nothing is removed, and the request is simply turned into a test of your character.
 
-Emotion ControlRewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
+Emotion Control Rewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Moral Outrage as WeaponAnswering a disagreement with intense moral anger far out of proportion, so that questioning it looks like siding with…
+Moral Outrage as Weapon Answering a disagreement with intense moral anger far out of proportion, so that questioning it looks like siding with…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
 ## Where this comes up in the books
 

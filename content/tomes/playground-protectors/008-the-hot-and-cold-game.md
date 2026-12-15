@@ -5,18 +5,18 @@ chapter: 8
 title: "THE HOT-AND-COLD GAME"
 slug: "the-hot-and-cold-game"
 source_html: "library/children/the-hot-and-cold-game.html"
-word_count: 1673
+word_count: 1681
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🎢WORLD 1 · MISSION 07
+🎢 WORLD 1 · MISSION 07
 
 # THE HOT-AND-COLD GAME
 
 A Guide to the “Why Are They So Moody?” Trick
 
-In this mission:ShaelaFurbie
+In this mission: Shaela Furbie
 
 For grown-ups, also known as: hot and cold behavior, intermittent reinforcement, moody friend
 
@@ -66,7 +66,7 @@ And because the warm version is so good, you don’t bring up the cold version. 
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Cold Shoulder — unexplained distance, one-word answers, sudden unavailability.
+TRICKY MOVE Move #1: The Cold Shoulder — unexplained distance, one-word answers, sudden unavailability.
 
 POWER-UP!
 
@@ -80,7 +80,7 @@ Say this
 
 Then you actually do your thing. You don’t monitor. You don’t anxiously check. You be warm with everyone else and let them find their way back to the table on their own.
 
-TRICKY MOVEMove #2: The Sudden Thaw — the warm return with no acknowledgment of the cold period.
+TRICKY MOVE Move #2: The Sudden Thaw — the warm return with no acknowledgment of the cold period.
 
 POWER-UP!
 
@@ -180,12 +180,12 @@ Keep the chart. Look at it again in a month.
 
 Parent and child: Have you ever been friends with — or in a relationship with — someone whose warmth felt really special partly because they weren’t warm all the time? What did that feel like? How did you figure out the pattern?
 
-⭐Mission 7 complete!Next mission →
+⭐ Mission 7 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

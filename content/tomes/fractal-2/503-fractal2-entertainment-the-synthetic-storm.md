@@ -5,7 +5,7 @@ chapter: 503
 title: "The Synthetic Storm"
 slug: "fractal2-entertainment-the-synthetic-storm"
 source_html: "library/fractal2/site/fractal2/entertainment/the-synthetic-storm.html"
-word_count: 3223
+word_count: 3227
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Digital & Technological · 4 tactics
 
 in the music and entertainment industry
 
-- Gish Gallop / Firehose of Falsehoodstage 4
+- Gish Gallop / Firehose of Falsehood stage 4
 
-- Forged Screenshots / Edited Evidencestage 8
+- Forged Screenshots / Edited Evidence stage 8
 
-- Cyber Manipulation Operations (CMOs)stage 4
+- Cyber Manipulation Operations (CMOs) stage 4
 
-- Immersive Manipulation (VR/AR)stage 4
+- Immersive Manipulation (VR/AR) stage 4
 
 Quick read 5 min · full pattern 13 min
 

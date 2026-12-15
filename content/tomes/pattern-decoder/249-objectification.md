@@ -5,7 +5,7 @@ chapter: 249
 title: "Objectification"
 slug: "objectification"
 source_html: "instruments/playbook/site/objectification.html"
-word_count: 1062
+word_count: 1069
 key_concepts: ["What is Objectification?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 15 of 28 on the Put-downs that wear you down line.
 
-Code W 15Stage: DevalueStandard tactic T101
+Code W 15 Stage: Devalue Standard tactic T101
 
 ## What is Objectification?
 
@@ -140,15 +140,15 @@ Credit Laundering takes your output without your name, while objectification can
 
 Objectification is relating to any one person, of any gender, as a supply of something.
 
-DehumanizationDehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…
+Dehumanization Dehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…
 
-Credit LaunderingPassing someone’s idea or work along through several people, each rewording it a little, until no one can trace it…
+Credit Laundering Passing someone’s idea or work along through several people, each rewording it a little, until no one can trace it…
 
-The “Good Woman Program”Unspoken rules reward women for going along and giving things up, and make them pay for being direct, setting…
+The “Good Woman Program” Unspoken rules reward women for going along and giving things up, and make them pay for being direct, setting…
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-Emotional ParasitismA steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
+Emotional Parasitism A steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
 
 ## Where this comes up in the books
 

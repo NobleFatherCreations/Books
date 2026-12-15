@@ -5,7 +5,7 @@ chapter: 353
 title: "Thought Control"
 slug: "thought-control"
 source_html: "instruments/playbook/site/thought-control.html"
-word_count: 1197
+word_count: 1209
 key_concepts: ["Safety first","What is Thought Control?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 5 of 25 on the Groups, cults and propaganda line.
 
-Code M 05Pattern
+Code M 05 Pattern
 
 ## Safety first
 
@@ -42,15 +42,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Thought Control is an umbrella name for several tactics. It is made of these tactics:
 
-Loaded LanguageChoosing words that carry a verdict, label or insult so that a judgment is made before the facts are discussed.
+Loaded Language Choosing words that carry a verdict, label or insult so that a judgment is made before the facts are discussed.
 
-Thought-Stopping ClichésStock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
+Thought-Stopping Clichés Stock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
 
-Sacred ScienceTreating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
+Sacred Science Treating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
 
-Doctrine Over PersonTeaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
+Doctrine Over Person Teaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
 
-Phobia Indoctrination / CatastrophizingIntense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
+Phobia Indoctrination / Catastrophizing Intense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
 
 ## Signs it might be this
 
@@ -160,17 +160,17 @@ Self-Gaslighting Induction is doubting your memory of events. Here the doubt is 
 
 Learned Helplessness tells you that you cannot cope alone, while thought control tells you that your own reading cannot be trusted.
 
-Loyalty BindsDefining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
+Loyalty Binds Defining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
-Sacred ScienceTreating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
+Sacred Science Treating the group’s doctrine as beyond question, so a doubt is read as a flaw in the doubter and the claim goes…
 
-Thought-Stopping ClichésStock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
+Thought-Stopping Clichés Stock phrases, said in a closing tone, that end a conversation about a problem before anyone has looked at it.
 
-Doctrine Over PersonTeaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
+Doctrine Over Person Teaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
 
 ## Where this comes up in the books
 

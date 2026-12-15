@@ -5,7 +5,7 @@ chapter: 351
 title: "The “Good Woman Program”"
 slug: "the-good-woman-program"
 source_html: "instruments/playbook/site/the-good-woman-program.html"
-word_count: 1157
+word_count: 1168
 key_concepts: ["What is The “Good Woman Program”?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Rules that reward women for putting others first
 
 Station 26 of 28 on the Put-downs that wear you down line.
 
-Code W 26Pattern
+Code W 26 Pattern
 
 ## What is The “Good Woman Program”?
 
@@ -36,15 +36,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 The “Good Woman Program” is an umbrella name for several tactics. It is made of these tactics:
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Negative Reinforcement TrapsA cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
+Negative Reinforcement Traps A cycle where coldness, criticism or withdrawal stays until someone gives in and then lifts at once, so giving in…
 
-Punishment of BoundariesWhen someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
+Punishment of Boundaries When someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
 
-Withholding / Silent TreatmentWithholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…
+Withholding / Silent Treatment Withholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…
 
 ## Signs it might be this
 
@@ -154,12 +154,12 @@ Overcorrection Demands asks for a big apology after a particular lapse. Here the
 
 Objectification values a person for use. This program rewards a woman for how little she asks.
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Overcorrection DemandsOvercorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
+Overcorrection Demands Overcorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
 
-ObjectificationTreating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
+Objectification Treating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.

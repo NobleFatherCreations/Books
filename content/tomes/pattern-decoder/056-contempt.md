@@ -5,7 +5,7 @@ chapter: 56
 title: "Contempt"
 slug: "contempt"
 source_html: "instruments/playbook/site/contempt.html"
-word_count: 1045
+word_count: 1052
 key_concepts: ["What is Contempt?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 5 of 28 on the Put-downs that wear you down line.
 
-Code W 05Stage: DevalueStandard tactic T086
+Code W 05 Stage: Devalue Standard tactic T086
 
 ## What is Contempt?
 
@@ -144,12 +144,12 @@ Name-Calling Disguised as Humor wraps the insult in a joke, while contempt needs
 
 Contempt rejects you, whatever you feel.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Name-Calling Disguised as HumorPutting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
+Name-Calling Disguised as Humor Putting an insult or demeaning label inside a joke, so that if you object, you can be accused of overreacting.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-DehumanizationDehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…
+Dehumanization Dehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…

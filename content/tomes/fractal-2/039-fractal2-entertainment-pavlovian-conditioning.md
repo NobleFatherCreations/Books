@@ -5,7 +5,7 @@ chapter: 39
 title: "Pavlovian Conditioning"
 slug: "fractal2-entertainment-pavlovian-conditioning"
 source_html: "library/fractal2/site/fractal2/entertainment/pavlovian-conditioning.html"
-word_count: 2858
+word_count: 2863
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Conditioning & Behavioral Shaping · 5 tactics
 
 in the music and entertainment industry
 
-- Intermittent Reinforcementstage 3
+- Intermittent Reinforcement stage 3
 
-- Negative Reinforcement Trapsstage 6
+- Negative Reinforcement Traps stage 6
 
-- Relief Baitstage 2
+- Relief Bait stage 2
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Withholdingstage 3
+- Withholding stage 3
 
 Quick read 5 min · full pattern 12 min
 

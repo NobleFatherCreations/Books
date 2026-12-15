@@ -5,18 +5,18 @@ chapter: 6
 title: "THE SILENT FREEZE-OUT"
 slug: "the-silent-freeze-out"
 source_html: "library/children/the-silent-freeze-out.html"
-word_count: 1503
+word_count: 1511
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-❄️WORLD 1 · MISSION 05
+❄️ WORLD 1 · MISSION 05
 
 # THE SILENT FREEZE-OUT
 
 A Guide to Using Silence as a Weapon
 
-In this mission:ShaelaFurbie
+In this mission: Shaela Furbie
 
 For grown-ups, also known as: silent treatment, stonewalling, being ignored on purpose
 
@@ -74,7 +74,7 @@ The trap: the person who is Freeze-Outed usually starts chasing. Apologizing for
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Cold Shoulder — full avoidance, no eye contact, no response.
+TRICKY MOVE Move #1: The Cold Shoulder — full avoidance, no eye contact, no response.
 
 POWER-UP!
 
@@ -86,7 +86,7 @@ Say this
 
 (inside your head): “This is about how they’re handling something. It is not a verdict on who I am.”
 
-TRICKY MOVEMove #2: The Group Freeze-Out — suddenly nobody in a group invites you, includes you, or talks to you.
+TRICKY MOVE Move #2: The Group Freeze-Out — suddenly nobody in a group invites you, includes you, or talks to you.
 
 POWER-UP!
 
@@ -180,12 +180,12 @@ Then let it be. Notice how it feels to say your piece and let the rest be theirs
 
 Parent and child: What’s the difference between needing space when you’re upset versus punishing someone with silence? How do you ask for space in a way that’s honest and fair?
 
-⭐Mission 5 complete!Next mission →
+⭐ Mission 5 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

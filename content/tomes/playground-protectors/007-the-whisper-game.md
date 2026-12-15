@@ -5,18 +5,18 @@ chapter: 7
 title: "THE WHISPER GAME"
 slug: "the-whisper-game"
 source_html: "library/children/the-whisper-game.html"
-word_count: 1806
+word_count: 1814
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🤫WORLD 1 · MISSION 06
+🤫 WORLD 1 · MISSION 06
 
 # THE WHISPER GAME
 
 A Guide to the “He Said, She Said” Trick
 
-In this mission:ShaelaBryant
+In this mission: Shaela Bryant
 
 For grown-ups, also known as: rumors, gossip, triangulation, "he said, she said"
 
@@ -90,7 +90,7 @@ Bryant uses this because he is precise. He knows exactly which piece of informat
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Concerned Whisper — “I’m just letting you know what people are saying about you / Did you hear what she said?”
+TRICKY MOVE Move #1: The Concerned Whisper — “I’m just letting you know what people are saying about you / Did you hear what she said?”
 
 POWER-UP!
 
@@ -106,7 +106,7 @@ Say this
 
 “I’d rather hear it from you directly, and I’d rather you hear it from me directly. Can we just talk instead of going through someone else?”
 
-TRICKY MOVEMove #2: The Blame Game Whisper — “I heard she said you were…” (setting two friends against each other)
+TRICKY MOVE Move #2: The Blame Game Whisper — “I heard she said you were…” (setting two friends against each other)
 
 POWER-UP!
 
@@ -216,12 +216,12 @@ Notice how different it feels to hear something from the person themselves versu
 
 Parent and child: Have you ever been in the middle of a “telephone game” situation — where a story changed completely by the time it got to you? What happened when someone finally told the truth directly? How did it feel compared to hearing it secondhand?
 
-⭐Mission 6 complete!Next mission →
+⭐ Mission 6 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

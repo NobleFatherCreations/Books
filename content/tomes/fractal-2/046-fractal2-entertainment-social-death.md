@@ -5,7 +5,7 @@ chapter: 46
 title: "Social Death"
 slug: "fractal2-entertainment-social-death"
 source_html: "library/fractal2/site/fractal2/entertainment/social-death.html"
-word_count: 3142
+word_count: 3150
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Social Warfare · 8 tactics
 
 in the music and entertainment industry
 
-- Ostracismstage 5
+- Ostracism stage 5
 
-- Smear Campaignsstage 5
+- Smear Campaigns stage 5
 
-- Silent Coalitionsstage 5
+- Silent Coalitions stage 5
 
-- Reputation Warfarestage 5
+- Reputation Warfare stage 5
 
-- Information CascadesPattern Decoder
+- Information Cascades Pattern Decoder
 
-- Doxxingstage 8
+- Doxxing stage 8
 
-- Context Collapsestage 8
+- Context Collapse stage 8
 
-- Group ConsolidationPattern Decoder
+- Group Consolidation Pattern Decoder
 
 Quick read 6 min · full pattern 13 min
 

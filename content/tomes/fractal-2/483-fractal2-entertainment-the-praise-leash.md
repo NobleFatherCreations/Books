@@ -5,7 +5,7 @@ chapter: 483
 title: "The Praise Leash"
 slug: "fractal2-entertainment-the-praise-leash"
 source_html: "library/fractal2/site/fractal2/entertainment/the-praise-leash.html"
-word_count: 2993
+word_count: 2998
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Conditioning & Behavioral Shaping · 5 tactics
 
 in the music and entertainment industry
 
-- Grooming Through Praisestage 2
+- Grooming Through Praise stage 2
 
-- Emotional Parasitismstage 2
+- Emotional Parasitism stage 2
 
-- Bait Disclosurestage 2
+- Bait Disclosure stage 2
 
-- Vulnerability Weaponizationstage 2
+- Vulnerability Weaponization stage 2
 
-- Withholding / Silent Treatmentstage 3
+- Withholding / Silent Treatment stage 3
 
 Quick read 5 min · full pattern 12 min
 

@@ -5,7 +5,7 @@ chapter: 23
 title: "Bait and Switch"
 slug: "bait-and-switch"
 source_html: "instruments/playbook/site/bait-and-switch.html"
-word_count: 991
+word_count: 998
 key_concepts: ["What is Bait and Switch?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 45 of 46 on the Twisting what is real line.
 
-Code T 45Stage: HookStandard tactic T053
+Code T 45 Stage: Hook Standard tactic T053
 
 ## What is Bait and Switch?
 
@@ -136,15 +136,15 @@ A False Dilemma gives you two options at the time of choosing. Here the choice w
 
 An Ultimatum attaches a penalty to a demand, whereas the switch simply alters what you agreed to.
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-Commitment Traps / Foot-in-the-DoorWinning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
+Commitment Traps / Foot-in-the-Door Winning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
 
-AnchoringPutting forward a first number, price or claim that then shapes how every later figure and offer is judged.
+Anchoring Putting forward a first number, price or claim that then shapes how every later figure and offer is judged.
 
 ## Where this comes up in the books
 

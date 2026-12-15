@@ -5,7 +5,7 @@ chapter: 261
 title: "Participation Penalty"
 slug: "participation-penalty"
 source_html: "instruments/playbook/site/participation-penalty.html"
-word_count: 1149
+word_count: 1156
 key_concepts: ["Safety first","What is Participation Penalty?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 27 of 61 on the Work, school and systems line.
 
-Code S 27Stage: IsolateStandard tactic T208
+Code S 27 Stage: Isolate Standard tactic T208
 
 ## Safety first
 
@@ -146,12 +146,12 @@ Incident Siloing quietly closes each report, while this tactic visibly punishes 
 
 Participation Penalty is the standing lesson people learn when asking, reporting or simply showing up keeps costing them.
 
-“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+“Polite Hostile” Environments A workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
 
-Front-Person ExposureOne person is made the public face of a decision many people shared, so they take the reaction alone.
+Front-Person Exposure One person is made the public face of a decision many people shared, so they take the reaction alone.
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-Incident SiloingEach complaint is handled and closed on its own, in its own office or site, so no one is placed to see that the cases…
+Incident Siloing Each complaint is handled and closed on its own, in its own office or site, so no one is placed to see that the cases…
 
-Punishment of BoundariesWhen someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
+Punishment of Boundaries When someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…

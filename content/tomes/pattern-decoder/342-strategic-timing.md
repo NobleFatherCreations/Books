@@ -5,7 +5,7 @@ chapter: 342
 title: "Strategic Timing"
 slug: "strategic-timing"
 source_html: "instruments/playbook/site/strategic-timing.html"
-word_count: 950
+word_count: 955
 key_concepts: ["What is Strategic Timing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 50 of 50 on the Control over your life line.
 
-Code C 50Stage: ControlStandard tactic T292
+Code C 50 Stage: Control Standard tactic T292
 
 ## What is Strategic Timing?
 
@@ -136,8 +136,8 @@ Strategic Chaos / Crisis Manufacturing creates the emergency itself; Strategic T
 
 Phobia Indoctrination / Catastrophizing makes outcomes seem worse than they are, while timing takes away the hours you would use to check. Ordinary urgency differs because the moment was set by events, not chosen.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Phobia Indoctrination / CatastrophizingIntense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
+Phobia Indoctrination / Catastrophizing Intense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
 
-Strategic Chaos / Crisis ManufacturingConstant emergencies preventing strategic thinking.
+Strategic Chaos / Crisis Manufacturing Constant emergencies preventing strategic thinking.

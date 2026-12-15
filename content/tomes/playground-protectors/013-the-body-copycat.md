@@ -5,18 +5,18 @@ chapter: 13
 title: "THE BODY COPYCAT"
 slug: "the-body-copycat"
 source_html: "library/children/the-body-copycat.html"
-word_count: 1662
+word_count: 1670
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🪞WORLD 2 · MISSION 12
+🪞 WORLD 2 · MISSION 12
 
 # THE BODY COPYCAT
 
 A Guide to “The Mirror That Isn’t Friendly”
 
-In this mission:ShaelaBryant
+In this mission: Shaela Bryant
 
 For grown-ups, also known as: mirroring, copycat behavior, fake closeness
 
@@ -80,7 +80,7 @@ It’s important to understand: mirroring itself is natural and often genuine. P
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Strategic Mirror — deliberate matching of posture, gesture, energy to manufacture comfort.
+TRICKY MOVE Move #1: The Strategic Mirror — deliberate matching of posture, gesture, energy to manufacture comfort.
 
 POWER-UP!
 
@@ -98,7 +98,7 @@ Say this
 
 (optional, if it becomes necessary): “I’ve noticed we’ve been very in-sync lately. I want to make sure the ideas I’m sharing stay mine until we agree to share them.”
 
-TRICKY MOVEMove #2: The Space Invasion — a gradual, strategic reduction of physical distance.
+TRICKY MOVE Move #2: The Space Invasion — a gradual, strategic reduction of physical distance.
 
 POWER-UP!
 
@@ -196,12 +196,12 @@ You don’t have to do anything with what you notice. Just observe. The skill of
 
 Parent and child: Have you ever felt unusually comfortable with someone, quickly, and later wondered why? Looking back, do you think the comfort was genuine or fake? What makes you trust someone — is it how they feel or what they do over time?
 
-⭐Mission 12 complete!Next mission →
+⭐ Mission 12 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

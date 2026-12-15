@@ -5,7 +5,7 @@ chapter: 28
 title: "Black-Box Decisions"
 slug: "black-box-decisions"
 source_html: "instruments/playbook/site/black-box-decisions.html"
-word_count: 1044
+word_count: 1053
 key_concepts: ["What is Black-Box Decisions?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 6 of 25 on the Online and technology line.
 
-Code O 06Stage: ControlStandard tactic T278
+Code O 06 Stage: Control Standard tactic T278
 
 ## What is Black-Box Decisions?
 
@@ -142,16 +142,16 @@ Account Control and Device Access Demands are about who controls your technology
 
 The mark of a Black-Box Decision is a consequential outcome no one can explain or review.
 
-Account ControlTaking over someone’s email, social media, banking or cloud accounts, so they are watched, spoken for and cut off from…
+Account Control Taking over someone’s email, social media, banking or cloud accounts, so they are watched, spoken for and cut off from…
 
-Algorithmic ManipulationUsing feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
+Algorithmic Manipulation Using feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
 
-Biometric ExploitationReading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…
+Biometric Exploitation Reading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…
 
-Data HarvestingDetailed information about behavior, location, feelings or performance is collected continuously and built into a…
+Data Harvesting Detailed information about behavior, location, feelings or performance is collected continuously and built into a…
 
-Data Onward SharingInformation collected for one purpose is passed, sold or shown to others, often described as anonymized, without the…
+Data Onward Sharing Information collected for one purpose is passed, sold or shown to others, often described as anonymized, without the…
 
-Device Access DemandsInsisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
+Device Access Demands Insisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
 
-Response-Time PolicingTreating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.
+Response-Time Policing Treating the time taken to answer a message as a failing that must be explained, so you feel permanently on call.

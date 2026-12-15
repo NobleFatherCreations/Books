@@ -5,7 +5,7 @@ chapter: 86
 title: "Dispensing of Existence"
 slug: "dispensing-of-existence"
 source_html: "instruments/playbook/site/dispensing-of-existence.html"
-word_count: 1261
+word_count: 1269
 key_concepts: ["Safety first","What is Dispensing of Existence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Outsiders and leavers treated as lesser
 
 Station 2 of 25 on the Groups, cults and propaganda line.
 
-Code M 02Stage: DevalueStandard tactic T104
+Code M 02 Stage: Devalue Standard tactic T104
 
 ## Safety first
 
@@ -144,17 +144,17 @@ Milieu Control manages what members can read, hear and discuss, while this patte
 
 Doctrine Over Person overrules a member’s own experience; this one removes someone else’s worth. Only here is a person’s right to be counted as human the thing at stake.
 
-Milieu ControlA group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
+Milieu Control A group’s tight control over what members can read, hear and discuss and whom they see, so the group becomes their…
 
-Demand for PuritySetting a standard of moral perfection that no one can meet, which leaves members ashamed and looking only to the…
+Demand for Purity Setting a standard of moral perfection that no one can meet, which leaves members ashamed and looking only to the…
 
-Doctrine Over PersonTeaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
+Doctrine Over Person Teaching members that if their own experience, memory or conscience contradicts the group’s doctrine, then the…
 
-DehumanizationDehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…
+Dehumanization Dehumanization reduces a person to a label, a number or a problem, so decisions about them leave no room for their…
 
-OstracismA person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
+Ostracism A person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
 
-Phobia Indoctrination / CatastrophizingIntense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
+Phobia Indoctrination / Catastrophizing Intense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
 
 ## Where this comes up in the books
 

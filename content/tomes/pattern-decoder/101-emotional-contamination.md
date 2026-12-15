@@ -5,7 +5,7 @@ chapter: 101
 title: "Emotional Contamination"
 slug: "emotional-contamination"
 source_html: "instruments/playbook/site/emotional-contamination.html"
-word_count: 1172
+word_count: 1182
 key_concepts: ["What is Emotional Contamination?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 11 of 28 on the Put-downs that wear you down line.
 
-Code W 11Stage: DevalueStandard tactic T105
+Code W 11 Stage: Devalue Standard tactic T105
 
 ## What is Emotional Contamination?
 
@@ -142,18 +142,18 @@ Baiting provokes a reaction you can be blamed for. Contamination may provoke one
 
 Contempt, Shame Installation and Labeling as Identity Warfare attack who you are, while Moving Goalposts and Tone Policing shift the standard you are judged by or how you may speak. Contamination stands apart because its target is the good moment itself.
 
-BaitingProvoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
+Baiting Provoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Labeling as Identity WarfareOthers pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
+Labeling as Identity Warfare Others pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
 
-Moving GoalpostsChanging what counts as success after you have met the standard that was set, so that you can never quite finish.
+Moving Goalposts Changing what counts as success after you have met the standard that was set, so that you can never quite finish.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.

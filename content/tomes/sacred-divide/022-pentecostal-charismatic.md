@@ -5,7 +5,7 @@ chapter: 22
 title: "Pentecostal & Charismatic"
 slug: "pentecostal-charismatic"
 source_html: "library/faith/pentecostal-charismatic.html"
-word_count: 21355
+word_count: 21494
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Pentecostal & Charismatic is, who sits at 
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstNo
+- Police first No
 
-- Removal procedurePartial
+- Removal procedure Partial
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Founders appoint themselves, and growth is taken as their validation", and to who can remove its holder, "Nobody can remove them. No public record identifies any body with the power to remove any of them". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, a public safeguarding policy, allegations going to police first or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Founders appoint themselves, and growth is taken as their validation", and to who can remove its holder, "Nobody can remove them. No public record identifies any body with the power to remove any of them". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, a public safeguarding policy, allegations going to police first or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At night she reads that a commission in another country found that some churches
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -148,7 +148,7 @@ Sources for this section: 8
 
 Why this matters to you
 
-Try answering the unanswered question yourself: A US Senate committee asked six ministries for basic financial information and closed its inquiry three years later without full answers and without penalties. If the seed produces the harvest, what exactly is the difficulty in publishing the accounts? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: A US Senate committee asked six ministries for basic financial information and closed its inquiry three years later without full answers and without penalties. If the seed produces the harvest, what exactly is the difficulty in publishing the accounts? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -172,11 +172,11 @@ Pentecostal and charismatic Christianity is the world's fastest-growing religiou
 
 - The pastor can be told no by a board they did not appoint, and has been, in living memory.
 
-- These markers exist inside the movement. The Assemblies of God elects its General Superintendent and has revoked the credentials of its most famous preachers: it defrocked Jim Bakker in 1987 and dismissed Jimmy Swaggart in 1988 12. Hillsong Church London, a registered charity in the United Kingdom, files public accounts with the Charity Commission 20.
+- These markers exist inside the movement. The Assemblies of God elects its General Superintendent and has revoked the credentials of its most famous preachers: it defrocked Jim Bakker in 1987 and dismissed Jimmy Swaggart in 1988 1 2. Hillsong Church London, a registered charity in the United Kingdom, files public accounts with the Charity Commission 20.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -194,29 +194,29 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1901–1906Charles Parham's Topeka school; then the Azusa Street revival under William J. Seymour, interracial and lay-ledAuthority located in personal experience rather than office — genuinely democratic, and structurally unaccountable from the first day, because an experience cannot be audited.
+- 1901–1906 Charles Parham's Topeka school; then the Azusa Street revival under William J. Seymour, interracial and lay-led Authority located in personal experience rather than office — genuinely democratic, and structurally unaccountable from the first day, because an experience cannot be audited.
 
-- 1914The Assemblies of God organizes in Hot Springs, Arkansas — the movement's first large denominational structureThe moment part of the movement chose accountable structure. The Assemblies of God still elects its General Superintendent, which is why its record differs from the empires'.
+- 1914 The Assemblies of God organizes in Hot Springs, Arkansas — the movement's first large denominational structure The moment part of the movement chose accountable structure. The Assemblies of God still elects its General Superintendent, which is why its record differs from the empires'.
 
-- 1940s–1950sThe healing revival economy: tent crusades, radio, and the first mass mail-order ministriesThe offering becomes a broadcast instrument. Giving is decoupled from a congregation that can see the books.
+- 1940s–1950s The healing revival economy: tent crusades, radio, and the first mass mail-order ministries The offering becomes a broadcast instrument. Giving is decoupled from a congregation that can see the books.
 
-- 1960s–1970sKenneth Hagin systematizes Word of Faith teaching, drawing on E. W. Kenyon; 'seed faith' enters mass circulation through Oral RobertsThe theological engine is installed: giving is reframed from duty into investment, with a guaranteed return. A promise that cannot fail is a promise that cannot be audited.
+- 1960s–1970s Kenneth Hagin systematizes Word of Faith teaching, drawing on E. W. Kenyon; 'seed faith' enters mass circulation through Oral Roberts The theological engine is installed: giving is reframed from duty into investment, with a guaranteed return. A promise that cannot fail is a promise that cannot be audited.
 
-- 1987–1989The collapse of PTL (Praise The Lord, Jim Bakker's television ministry); Jim Bakker convicted in 1989 on fraud and conspiracy charges over lifetime-partnership lodging sold many times overThe first proof that the instrument was legally actionable — and that it took a federal prosecution, not a church body, to establish it. COURT RECORD
+- 1987–1989 The collapse of PTL (Praise The Lord, Jim Bakker's television ministry); Jim Bakker convicted in 1989 on fraud and conspiracy charges over lifetime-partnership lodging sold many times over The first proof that the instrument was legally actionable — and that it took a federal prosecution, not a church body, to establish it. COURT RECORD
 
-- 1980s–2000sExplosive growth outside the West: the Redeemed Christian Church of God and Living Faith in Nigeria, the Universal Church of the Kingdom of God in Brazil, Yoido Full Gospel in SeoulThe movement's centre of gravity leaves America. So does most Western scrutiny of it.
+- 1980s–2000s Explosive growth outside the West: the Redeemed Christian Church of God and Living Faith in Nigeria, the Universal Church of the Kingdom of God in Brazil, Yoido Full Gospel in Seoul The movement's centre of gravity leaves America. So does most Western scrutiny of it.
 
-- 2007–2011US Senate Finance Committee inquiry under Senator Charles Grassley into six large media ministries; the 2011 review closes without penalties, and several ministries decline to provide full informationThe clearest demonstration in this codex of the church financial exemption in operation: a US Senate committee asked, and did not use its power to compel; staff said the committee lacked the time and resources to enforce subpoenas 31. GOVERNMENT REPORT
+- 2007–2011 US Senate Finance Committee inquiry under Senator Charles Grassley into six large media ministries; the 2011 review closes without penalties, and several ministries decline to provide full information The clearest demonstration in this codex of the church financial exemption in operation: a US Senate committee asked, and did not use its power to compel; staff said the committee lacked the time and resources to enforce subpoenas 31. GOVERNMENT REPORT
 
-- 2014Cho Yong-gi, founder of Yoido Full Gospel Church in Seoul — for decades the largest congregation on earth — is convicted of breach of trust involving church funds and given a suspended sentenceA founder convicted in a criminal court while the church continued. The conviction came from the state; the congregation was not the mechanism. COURT RECORD
+- 2014 Cho Yong-gi, founder of Yoido Full Gospel Church in Seoul — for decades the largest congregation on earth — is convicted of breach of trust involving church funds and given a suspended sentence A founder convicted in a criminal court while the church continued. The conviction came from the state; the congregation was not the mechanism. COURT RECORD
 
-- 2014A guesthouse of the Synagogue Church of All Nations collapses in Lagos, killing more than a hundred people, most of them foreign pilgrimsA mass-casualty event inside the pilgrimage economy, and a coroner's process that ran into obstruction. GOVERNMENT REPORT
+- 2014 A guesthouse of the Synagogue Church of All Nations collapses in Lagos, killing more than a hundred people, most of them foreign pilgrims A mass-casualty event inside the pilgrimage economy, and a coroner's process that ran into obstruction. GOVERNMENT REPORT
 
-- 2017South Africa's CRL Rights Commission (the Commission for the Promotion and Protection of the Rights of Cultural, Religious and Linguistic Communities) publishes its report on the commercialisation of religion, documenting the sale of anointed products and 'miracle' practices, and recommending a peer-review licensing systemA state human-rights commission naming the instrument in public and proposing regulation — and the proposal being fought by churches across the spectrum, including ones with no stake in the abuses. GOVERNMENT REPORT
+- 2017 South Africa's CRL Rights Commission (the Commission for the Promotion and Protection of the Rights of Cultural, Religious and Linguistic Communities) publishes its report on the commercialisation of religion, documenting the sale of anointed products and 'miracle' practices, and recommending a peer-review licensing system A state human-rights commission naming the instrument in public and proposing regulation — and the proposal being fought by churches across the spectrum, including ones with no stake in the abuses. GOVERNMENT REPORT
 
-- 2022–2023Brian Houston resigns as global senior pastor of Hillsong amid the church's own disclosures; in 2023 an Australian court acquits him of concealing his father's child sexual abuseBoth halves belong on the record: a resignation forced by disclosure, and an acquittal on the criminal charge. The codex reports outcomes, not the ones it would prefer. COURT RECORD
+- 2022–2023 Brian Houston resigns as global senior pastor of Hillsong amid the church's own disclosures; in 2023 an Australian court acquits him of concealing his father's child sexual abuse Both halves belong on the record: a resignation forced by disclosure, and an acquittal on the criminal charge. The codex reports outcomes, not the ones it would prefer. COURT RECORD
 
-- 2024A BBC Africa Eye investigation publishes extensive former-member testimony concerning the late T. B. Joshua and the Synagogue Church of All NationsThe founder had died in 2021 with no institutional process ever having examined him. The examination arrived three years late and from a newsroom. INVESTIGATIVE REPORT
+- 2024 A BBC Africa Eye investigation publishes extensive former-member testimony concerning the late T. B. Joshua and the Synagogue Church of All Nations The founder had died in 2021 with no institutional process ever having examined him. The examination arrived three years late and from a newsroom. INVESTIGATIVE REPORT
 
 ### Moments in the room
 
@@ -258,7 +258,7 @@ Sources for this section: 15
 
 Branch | Example | Where authority sits
 
-Classical Pentecostal | Assemblies of God (organized at Hot Springs, Arkansas, 1914); Church of God in Christ; Church of God (Cleveland, Tennessee) 15 | Authority sits with elected leaders and credentialing bodies that can revoke a minister's credentials, and have done so 12.
+Classical Pentecostal | Assemblies of God (organized at Hot Springs, Arkansas, 1914); Church of God in Christ; Church of God (Cleveland, Tennessee) 15 | Authority sits with elected leaders and credentialing bodies that can revoke a minister's credentials, and have done so 1 2.
 
 Foursquare and other founder-denominations | The Foursquare Church, founded by Aimee Semple McPherson (incorporated 1927) 15 | Authority rested first on the founder's constitution and later on a board.
 
@@ -266,7 +266,7 @@ Charismatic renewal | Charismatic groups inside Catholic and mainline churches |
 
 Word of Faith and prosperity ministries | The line from E. W. Kenyon to Kenneth Hagin; Oral Roberts's "seed faith" 16 | Authority sits with the founder, often with a board the founder chose.
 
-Global megachurch networks | Redeemed Christian Church of God and Living Faith (Nigeria); the Universal Church of the Kingdom of God (Brazil); Hillsong (Australia) 1718 | Authority sits with a founder or founding family, and in Brazil the founder also owns a national TV network 17.
+Global megachurch networks | Redeemed Christian Church of God and Living Faith (Nigeria); the Universal Church of the Kingdom of God (Brazil); Hillsong (Australia) 17 18 | Authority sits with a founder or founding family, and in Brazil the founder also owns a national TV network 17.
 
 Pew counted about 584 million Pentecostal and charismatic Christians in 2011 14.
 
@@ -544,11 +544,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 2Taught 10Cultural 18
+Documented 2 Taught 10 Cultural 18
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringCultural5DevaluationTaught6GaslightingCultural7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsTaught10Strategic AmbiguityTaught11ProjectionCultural12DARVOTaught13Normalization / DesensitizationDocumented14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingDocumented19Manufactured ConsentCultural20Trauma BondingTaught21Learned HelplessnessCultural22Benevolent ControlTaught23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlTaught27Manufactured CrisisTaught28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Taught 6 Gaslighting Cultural 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Taught 10 Strategic Ambiguity Taught 11 Projection Cultural 12 DARVO Taught 13 Normalization / Desensitization Documented 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Cultural 20 Trauma Bonding Taught 21 Learned Helplessness Cultural 22 Benevolent Control Taught 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Taught 27 Manufactured Crisis Taught 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -920,7 +920,7 @@ The strongest defense. Financial matters are handled by the board and are not co
 
 The counter. Then the board should publish, as most registered charities in most jurisdictions must. Note that a US Senate committee asked and did not get full answers from four of the six ministries 31 — which tells you the silence is a policy, not an oversight.
 
-Evidence grade. Documented Non-disclosure to a US Senate committee is documented in the committee's published review of the six ministries 431. (sourced)
+Evidence grade. Documented Non-disclosure to a US Senate committee is documented in the committee's published review of the six ministries 4 31. (sourced)
 
 #### 19 · Manufactured Consent
 
@@ -1492,7 +1492,7 @@ Sources for this section: 10
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1530,7 +1530,7 @@ Before you read
 
 The people in the middle: local clergy, teachers, officials and volunteers who apply rules they did not write. The section exists so that an institution is not collapsed into a monolith, and so that people in the middle can see their own position in it.
 
-Most of a ministry's work is done below the founder, by people who see how the money moves without deciding where it goes. The table sets out what each group does, what it sees, what it is asked to do and what it could refuse. In the classical denominations the credentialing officers hold one of the few real levers: the Assemblies of God used its credentialing process against Jim Bakker in 1987 and Jimmy Swaggart in 1988 12.
+Most of a ministry's work is done below the founder, by people who see how the money moves without deciding where it goes. The table sets out what each group does, what it sees, what it is asked to do and what it could refuse. In the classical denominations the credentialing officers hold one of the few real levers: the Assemblies of God used its credentialing process against Jim Bakker in 1987 and Jimmy Swaggart in 1988 1 2.
 
 Role | Does | Sees | Is asked to | Could refuse
 
@@ -1562,9 +1562,9 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - what: The Assemblies of God defrocked Jim Bakker in May 1987 1. In October 1989 he was convicted on all 24 counts of fraud and conspiracy over the PTL ministry's "lifetime partnerships" 3. The same denomination dismissed Jimmy Swaggart in 1988 2.
 
-- record: UPI, 6 May 1987 and 5 October 1989 13; Christianity Today, May 1988 2
+- record: UPI, 6 May 1987 and 5 October 1989 1 3; Christianity Today, May 1988 2
 
-- outcome: It is the rare case of a denomination's own removal mechanism being used, against two of its most famous preachers 12.
+- outcome: It is the rare case of a denomination's own removal mechanism being used, against two of its most famous preachers 1 2.
 
 - tactics: 26 · Financial Control, 3 · Future Faking
 
@@ -1676,13 +1676,13 @@ Before you read
 
 People from inside Pentecostal & Charismatic who raised the hard question publicly, often at real cost. They answer the objection that criticism only ever comes from outsiders.
 
-- Costi Hinn. The nephew of the faith-healer Benny Hinn, he worked his uncle's crusades, left the prosperity movement, and wrote God, Greed, and the (Prosperity) Gospel (2019) 2324.
+- Costi Hinn. The nephew of the faith-healer Benny Hinn, he worked his uncle's crusades, left the prosperity movement, and wrote God, Greed, and the (Prosperity) Gospel (2019) 23 24.
 
-- Anna Crenshaw. She was a student at Hillsong College when a Hillsong staff member indecently assaulted her; he pleaded guilty in 2020. In 2022 she took Hillsong to court over its handling of the assault 22. A settlement in principle in April 2024 fell through over a non-disclosure clause, and her claim against Hillsong continued after her claim against the staff member settled in July 2024 3233.
+- Anna Crenshaw. She was a student at Hillsong College when a Hillsong staff member indecently assaulted her; he pleaded guilty in 2020. In 2022 she took Hillsong to court over its handling of the assault 22. A settlement in principle in April 2024 fell through over a non-disclosure clause, and her claim against Hillsong continued after her claim against the staff member settled in July 2024 32 33.
 
 - The former disciples of T. B. Joshua. More than 30 of them described abuse at the Synagogue Church of All Nations to BBC Africa Eye in 2024 13.
 
-- The Assemblies of God presbyters of 1987–88. These elected officials, who oversee the denomination's ministers, used their own credentialing process against the movement's biggest stars 12.
+- The Assemblies of God presbyters of 1987–88. These elected officials, who oversee the denomination's ministers, used their own credentialing process against the movement's biggest stars 1 2.
 
 Why this matters to you
 
@@ -1836,7 +1836,7 @@ Sources for this section: 9 10
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1908,7 +1908,7 @@ Practical guidance, not legal advice.
 
 - If you were abused, go to the police first, not the pastor.
 
-- Find support 252627.
+- Find support 25 26 27.
 
 Why this matters to you
 

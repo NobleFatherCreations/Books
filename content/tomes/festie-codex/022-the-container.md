@@ -5,7 +5,7 @@ chapter: 22
 title: "The Container"
 slug: "the-container"
 source_html: "library/wook/the-container.html"
-word_count: 11638
+word_count: 11641
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Facilitator","Track 01: The Consent That Expires"]
 media_cue: null
 ---
@@ -776,8 +776,8 @@ Chapter 18
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

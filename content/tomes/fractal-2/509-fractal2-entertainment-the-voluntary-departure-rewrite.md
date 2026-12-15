@@ -5,7 +5,7 @@ chapter: 509
 title: "The Voluntary Departure Rewrite"
 slug: "fractal2-entertainment-the-voluntary-departure-rewrite"
 source_html: "library/fractal2/site/fractal2/entertainment/the-voluntary-departure-rewrite.html"
-word_count: 2989
+word_count: 2995
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Values Misalignment Manufacturingstage 7
+- Values Misalignment Manufacturing stage 7
 
-- Binary Choice Constructionstage 4
+- Binary Choice Construction stage 4
 
-- Positive Reference Leveragestage 7
+- Positive Reference Leverage stage 7
 
-- Voluntary Narrative Installationstage 7
+- Voluntary Narrative Installation stage 7
 
-- Community Confusion Exploitationstage 5
+- Community Confusion Exploitation stage 5
 
-- Legacy Erasurestage 5
+- Legacy Erasure stage 5
 
 Quick read 5 min · full pattern 12 min
 

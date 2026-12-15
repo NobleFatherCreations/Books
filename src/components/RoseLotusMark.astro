@@ -1,0 +1,10 @@
+---
+// The five-fold Venus pentagram from the Rose Lotus source map, redrawn as an inline SVG that takes its colour from the active atmosphere.
+// Source: deploy/snapshots/shaeroselotus.html (the only Rose Lotus vector in the repo). 5 nodes on a r=120 orbit.
+const { size = 48 } = Astro.props as { size?: number };
+---
+<svg viewBox="0 0 320 305" width={size} height={size * 305 / 320} role="img" aria-label="Rose Lotus pentagram" fill="none" stroke-width="3">
+  <circle cx="160" cy="150" r="120" stroke="var(--gold-foil)" opacity=".5"/>
+  <path d="M160 30 230.5 247.1 45.9 112.9H274.1L89.5 247.1Z" stroke="var(--gold-ink)"/>
+  <g fill="var(--gold-ink)" stroke="none"><circle cx="160" cy="30" r="7"/><circle cx="274.1" cy="112.9" r="7"/><circle cx="230.5" cy="247.1" r="7"/><circle cx="89.5" cy="247.1" r="7"/><circle cx="45.9" cy="112.9" r="7"/></g>
+</svg>

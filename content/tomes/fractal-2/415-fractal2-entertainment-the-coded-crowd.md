@@ -5,7 +5,7 @@ chapter: 415
 title: "The Coded Crowd"
 slug: "fractal2-entertainment-the-coded-crowd"
 source_html: "library/fractal2/site/fractal2/entertainment/the-coded-crowd.html"
-word_count: 4016
+word_count: 4022
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Dog Whistling / Coded Signalingstage 4
+- Dog Whistling / Coded Signaling stage 4
 
-- Stochastic Harassment Directionstage 5
+- Stochastic Harassment Direction stage 5
 
-- Moral Outrage as Weaponstage 6
+- Moral Outrage as Weapon stage 6
 
-- Pile-Ons / Brigadingstage 5
+- Pile-Ons / Brigading stage 5
 
-- Reputation Hijackingstage 5
+- Reputation Hijacking stage 5
 
-- Uncorrected Recordstage 7
+- Uncorrected Record stage 7
 
 Quick read 7 min · full pattern 17 min
 

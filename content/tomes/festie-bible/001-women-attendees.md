@@ -5,7 +5,7 @@ chapter: 1
 title: "G.R.O.V.E.: Women Attendees Edition"
 slug: "women-attendees"
 source_html: "library/festival/women-attendees.html"
-word_count: 555
+word_count: 558
 key_concepts: ["The G.R.O.V.E. check","How the guide is built","Sentences to carry","The 21 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -104,8 +104,8 @@ A field guide for women in the festival world — written by festies, for festie
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

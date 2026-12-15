@@ -5,7 +5,7 @@ chapter: 210
 title: "Lying by Omission / Gaslighting by Omission"
 slug: "lying-by-omission-gaslighting-by-omission"
 source_html: "instruments/playbook/site/lying-by-omission-gaslighting-by-omission.html"
-word_count: 1106
+word_count: 1113
 key_concepts: ["What is Lying by Omission / Gaslighting by Omission?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 18 of 46 on the Twisting what is real line.
 
-Code T 18Stage: ConfuseStandard tactic T160
+Code T 18 Stage: Confuse Standard tactic T160
 
 ## What is Lying by Omission / Gaslighting by Omission?
 
@@ -144,12 +144,12 @@ The gap is ongoing and builds dependence. Here the gap is a hidden piece in an o
 
 Countering flatly contradicts your version of events, whereas omission contradicts nothing and leaves your picture incomplete.
 
-LyingSaying something the speaker knows to be untrue so that another person will believe it and act on it.
+Lying Saying something the speaker knows to be untrue so that another person will believe it and act on it.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Half-Truth FramingChoosing and arranging statements that are each true so that the listener ends up with a false overall picture.
+Half-Truth Framing Choosing and arranging statements that are each true so that the listener ends up with a false overall picture.
 
-CompartmentalizationKeeping information in separate pockets so different people know different parts, and nobody can see enough to notice…
+Compartmentalization Keeping information in separate pockets so different people know different parts, and nobody can see enough to notice…
 
-Limited HangoutA limited hangout shares part of the truth or admits a smaller wrong, so it seems fully disclosed while the larger…
+Limited Hangout A limited hangout shares part of the truth or admits a smaller wrong, so it seems fully disclosed while the larger…

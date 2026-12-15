@@ -5,7 +5,7 @@ chapter: 26
 title: "Ally Power"
 slug: "ally-power"
 source_html: "library/feminine/ally-power.html"
-word_count: 1368
+word_count: 1371
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","V — Validate — Your feelings are data"]
 media_cue: null
 ---
@@ -412,8 +412,8 @@ You do not have to fight alone-and you do not have to leave other women alone in
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

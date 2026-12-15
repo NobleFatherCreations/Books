@@ -5,7 +5,7 @@ chapter: 3
 title: "The Sovereign Framework"
 slug: "the-sovereign-framework"
 source_html: "library/feminine/the-sovereign-framework.html"
-word_count: 1474
+word_count: 1477
 key_concepts: ["In plain words","The Mission","Quick-Start","S — Spot — Name the Tactic","O — Orient — Return to Facts + Pattern","V — Validate — Your Feelings as Data, Not a Verdict","E — Establish the Frame — REFUSE THE FALSE PREMISE","R — Respond — DON'T REACT"]
 media_cue: null
 ---
@@ -454,8 +454,8 @@ You will not shrink anymore.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

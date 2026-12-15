@@ -5,7 +5,7 @@ chapter: 35
 title: "Start from where it happens"
 slug: "fractal2-entertainment-notice"
 source_html: "library/fractal2/site/fractal2/entertainment/notice.html"
-word_count: 101
+word_count: 113
 key_concepts: ["Start from an area"]
 media_cue: null
 ---
@@ -24,28 +24,28 @@ If anyone is in danger, contact emergency services. If a child is involved, cont
 
 ## Start from an area
 
-- Signing & contracts44 patterns
+- Signing & contracts 44 patterns
 
-- Money, royalties & accounting46 patterns
+- Money, royalties & accounting 46 patterns
 
-- Touring & crew42 patterns
+- Touring & crew 42 patterns
 
-- Festivals & venues40 patterns
+- Festivals & venues 40 patterns
 
-- Management & labels57 patterns
+- Management & labels 57 patterns
 
-- Credit & authorship37 patterns
+- Credit & authorship 37 patterns
 
-- Reputation & online44 patterns
+- Reputation & online 44 patterns
 
-- Complaints, NDAs & retaliation45 patterns
+- Complaints, NDAs & retaliation 45 patterns
 
-- Young performers & families14 patterns
+- Young performers & families 14 patterns
 
-- Health, body & safety31 patterns
+- Health, body & safety 31 patterns
 
-- Group & belonging48 patterns
+- Group & belonging 48 patterns
 
-- Fans & volunteers8 patterns
+- Fans & volunteers 8 patterns
 
 I'm in it now

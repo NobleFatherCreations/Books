@@ -5,7 +5,7 @@ chapter: 65
 title: "Countering"
 slug: "countering"
 source_html: "instruments/playbook/site/countering.html"
-word_count: 1036
+word_count: 1042
 key_concepts: ["What is Countering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Flatly contradicting what you remember
 
 Station 6 of 46 on the Twisting what is real line.
 
-Code T 06Stage: ConfuseStandard tactic T149
+Code T 06 Stage: Confuse Standard tactic T149
 
 ## What is Countering?
 
@@ -146,10 +146,10 @@ Deflection does not contest the facts at all. It moves to a new subject.
 
 Gaslighting goes further than any one contradiction. It works over time to make you distrust your own mind, while countering can leave your confidence intact.
 
-DeflectionSteering a conversation away from the issue that was raised, so the concern never gets a direct answer.
+Deflection Steering a conversation away from the issue that was raised, so the concern never gets a direct answer.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Revisionist HistoryChanging the agreed account of past events so it matches the story someone prefers now, even though others clearly…
+Revisionist History Changing the agreed account of past events so it matches the story someone prefers now, even though others clearly…
 
-Semantic TrapsSteering a conversation to the exact wording someone used, so the original concern gets lost in a fight about…
+Semantic Traps Steering a conversation to the exact wording someone used, so the original concern gets lost in a fight about…

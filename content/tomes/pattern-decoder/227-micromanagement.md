@@ -5,7 +5,7 @@ chapter: 227
 title: "Micromanagement"
 slug: "micromanagement"
 source_html: "instruments/playbook/site/micromanagement.html"
-word_count: 1048
+word_count: 1055
 key_concepts: ["What is Micromanagement?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Software as your boss, with nobody to ask
 
 Station 30 of 61 on the Work, school and systems line.
 
-Code S 30Stage: ControlStandard tactic T244
+Code S 30 Stage: Control Standard tactic T244
 
 ## What is Micromanagement?
 
@@ -146,12 +146,12 @@ Institutional Betrayal is about a failed response to harm. Silence Engineering t
 
 This one controls pace, pay and hours through software that sees everything and answers no questions.
 
-Performance Framework ManipulationDesigning ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
+Performance Framework Manipulation Designing ratings, targets and reviews so that agreement and loyalty are rewarded, and skill, dissent and ethical…
 
-Institutional BetrayalAn institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
+Institutional Betrayal An institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
 
-Silence as PolicyBuilding a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
+Silence as Policy Building a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
-Biometric ExploitationReading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…
+Biometric Exploitation Reading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…

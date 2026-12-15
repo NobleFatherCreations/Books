@@ -5,7 +5,7 @@ chapter: 55
 title: "Start with these"
 slug: "fractal2-entertainment-start"
 source_html: "library/fractal2/site/fractal2/entertainment/start.html"
-word_count: 1166
+word_count: 1176
 key_concepts: ["The Debt Prison","The Phantom Equity","The Erased Contributor","The Normalization Engine","The Room","The Halo Shield","The Economics Obfuscation Layer","The NDA Silencer"]
 media_cue: null
 ---
@@ -42,7 +42,7 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Clause Test Ask: "Does my balance follow me from this record to the next?" Concern rises if: "Yes, and I was told it was a technicality."
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 02
 
@@ -70,7 +70,7 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Trigger Test Ask: "What exact event releases the paperwork, and by what date must it happen?" Concern rises if: the event has already changed once and no date is offered.
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 03
 
@@ -98,7 +98,7 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Hand-off Test Ask: "At which step in the chain did my name disappear, and who made that change?" Concern rises if: no one can say, and each person points at the next.
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 04
 
@@ -126,7 +126,7 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Favor Test Ask: "When was the last time a one-time favor was reversed?" Concern rises if: "Never, and it now has a column on the form."
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 05
 
@@ -154,7 +154,7 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Phone Test Ask: "Do I have a way to reach someone and a person who knows where I am?" Concern rises if: my phone is held and no one expects a message from me.
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 06
 
@@ -182,7 +182,7 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Same-Column Test Ask: "Can the statement's claim be checked against the actual table, date or approval it relies on?" Concern rises if: the report is cited as proof but nobody will walk through the column you asked about.
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 07
 
@@ -210,7 +210,7 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Ownership Test Ask: "Which of these companies are related, and who owns each?" Concern rises if: the answer is vague, or you learn of the link from the paperwork itself.
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 08
 
@@ -238,7 +238,7 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Carve-Out Test Ask: "Does the agreement say I can still speak to authorities, doctors, therapists and my own lawyer?" Concern rises if: it says nothing, or says the opposite.
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 09
 
@@ -266,7 +266,7 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Exit Test Ask: "Can I end this in as few steps as it took to start it?" Concern rises if: cancelling needs more screens, a call or a "Are you sure?" loop.
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 10
 
@@ -294,6 +294,6 @@ The ten patterns most likely to cost people money, credit, years or safety in th
 
 - The Purge Test Ask: "Will the purge pause for material that is currently questioned?" Concern rises if: it will not, or nobody can say.
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 Scores are editorial judgments, not statistics. Judgment scores 1-5 on likelihood, harm, hidden-ness, recognition; order by total then harm. Not statistics.

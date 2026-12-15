@@ -5,7 +5,7 @@ chapter: 4
 title: "Buddhism"
 slug: "buddhism"
 source_html: "library/faith/buddhism.html"
-word_count: 18722
+word_count: 18858
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -62,23 +62,23 @@ The whole page on one screen: how big Buddhism is, who sits at the top, how that
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "No global office exists. In Thailand the Crown chooses the Supreme Patriarch; the sources read for this page do not say who can remove him". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay or a written removal procedure. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "No global office exists. In Thailand the Crown chooses the Supreme Patriarch; the sources read for this page do not say who can remove him". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay or a written removal procedure. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -104,7 +104,7 @@ Nine p.m., her room, a phone with three bars. Her sister has texted asking if sh
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -142,7 +142,7 @@ The answer. The objection is to a specific inversion: a teacher applying them to
 
 Why this matters to you
 
-Try answering the unanswered question yourself: The Vinaya (the monastic code) prescribes confronting a monk who errs. Why did Western centers need outside investigators to do what the code already required? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: The Vinaya (the monastic code) prescribes confronting a monk who errs. Why did Western centers need outside investigators to do what the code already required? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -160,7 +160,7 @@ Some of that standard is already on the record. Rigpa commissioned the independe
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -178,25 +178,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- c. 5th–4th c. BCESiddhartha Gautama's renunciant movement in northern IndiaA wandering community with no property, explicitly outside caste and priestly authority.
+- c. 5th–4th c. BCE Siddhartha Gautama's renunciant movement in northern India A wandering community with no property, explicitly outside caste and priestly authority.
 
-- c. 400 BCEFirst councils; Vinaya (monastic code) establishedThe tradition writes its own accountability system — public confession, expulsion rules, no hereditary rank.
+- c. 400 BCE First councils; Vinaya (monastic code) established The tradition writes its own accountability system — public confession, expulsion rules, no hereditary rank.
 
-- c. 250 BCEAshoka's patronage; missions to Sri Lanka and beyondRoyal sponsorship arrives, and with it land, buildings, and dependence on rulers.
+- c. 250 BCE Ashoka's patronage; missions to Sri Lanka and beyond Royal sponsorship arrives, and with it land, buildings, and dependence on rulers.
 
-- 1st c. BCE–500 CEPali canon (the Theravada scriptures) written; Mahayana sutras; monastic universities (Nalanda)Institutional scholarship and endowments; monasteries become major landholders.
+- 1st c. BCE–500 CE Pali canon (the Theravada scriptures) written; Mahayana sutras; monastic universities (Nalanda) Institutional scholarship and endowments; monasteries become major landholders.
 
-- 500–1200 CESpread to China, Korea, Japan, Tibet, Southeast Asia; Chan/Zen lineages (the Chinese and Japanese meditation schools) formDharma transmission becomes a certified lineage — authority by pedigree.
+- 500–1200 CE Spread to China, Korea, Japan, Tibet, Southeast Asia; Chan/Zen lineages (the Chinese and Japanese meditation schools) form Dharma transmission becomes a certified lineage — authority by pedigree.
 
-- 1200–1800State Buddhism in Theravada kingdoms; Japan's temple-registration (danka) systemHouseholds compulsorily affiliated to temples; funeral monopoly established. ACADEMIC SOURCE
+- 1200–1800 State Buddhism in Theravada kingdoms; Japan's temple-registration (danka) system Households compulsorily affiliated to temples; funeral monopoly established. ACADEMIC SOURCE
 
-- 1800s–1940sColonial disruption; Buddhist modernism; Japanese imperial Zen supports militarismEthics subordinated to nationalism — documented by the tradition's own later self-criticism. ACADEMIC SOURCE
+- 1800s–1940s Colonial disruption; Buddhist modernism; Japanese imperial Zen supports militarism Ethics subordinated to nationalism — documented by the tradition's own later self-criticism. ACADEMIC SOURCE
 
-- 1950s–1970sCommunist suppression in China, Tibet, Cambodia; Vipassana (insight meditation) and Zen reach the WestTransmission to convert cultures with no local accountability structures.
+- 1950s–1970s Communist suppression in China, Tibet, Cambodia; Vipassana (insight meditation) and Zen reach the West Transmission to convert cultures with no local accountability structures.
 
-- 1980s–2010sWestern teacher-misconduct scandals across Zen, Vipassana-adjacent, and Tibetan lineagesCharisma without Vinaya produces predictable failure. INVESTIGATIVE REPORT
+- 1980s–2010s Western teacher-misconduct scandals across Zen, Vipassana-adjacent, and Tibetan lineages Charisma without Vinaya produces predictable failure. INVESTIGATIVE REPORT
 
-- 1990s–presentMindfulness commercialization; Buddhist nationalism in Myanmar and Sri LankaTechnique monetized without ethics; monks mobilized for ethnic violence. GOVERNMENT REPORT
+- 1990s–present Mindfulness commercialization; Buddhist nationalism in Myanmar and Sri Lanka Technique monetized without ethics; monks mobilized for ethnic violence. GOVERNMENT REPORT
 
 ### Moments in the room
 
@@ -236,7 +236,7 @@ The tradition has three main branches: Theravada (Southeast Asia and Sri Lanka),
 
 Branch | Where | Where authority sits
 
-Theravada | It is practiced in Sri Lanka, Thailand, Myanmar, Cambodia and Laos. | Authority sits with monastic orders. In Thailand a Supreme Patriarch has been named by the king since 2016 34, and full ordination of women is not recognized there 1314.
+Theravada | It is practiced in Sri Lanka, Thailand, Myanmar, Cambodia and Laos. | Authority sits with monastic orders. In Thailand a Supreme Patriarch has been named by the king since 2016 3 4, and full ordination of women is not recognized there 13 14.
 
 Mahayana | It is practiced in China, Taiwan, Korea, Japan and Vietnam. | Authority sits with schools and temples (Pure Land, Zen/Chan, Tiantai, Nichiren). In Japan, historic temple registration tied families to temples 9.
 
@@ -244,7 +244,7 @@ Vajrayana | It is practiced in Tibet, the Himalayas, Mongolia, and Western centr
 
 Western convert centres | They are found in Europe, North America and Australia. | Authority sits with a founding teacher and a board, and the centres are often registered charities 6.
 
-There were about 324 million Buddhists in 2020, down from 343 million in 2010, and Buddhism is the only major religion to shrink 12.
+There were about 324 million Buddhists in 2020, down from 343 million in 2010, and Buddhism is the only major religion to shrink 1 2.
 
 Why this matters to you
 
@@ -322,7 +322,7 @@ Country | What the law does | The accountability question
 
 Thailand | A 2016 amendment to the Sangha Act gave the king the power to name the Supreme Patriarch 3 | Officials of the National Office of Buddhism were charged with embezzling temple funds in 2018; a former head was later jailed 5
 
-Thailand — discipline | Monks who break the celibacy rule are disrobed 1112 | At least nine abbots and senior monks were disrobed in the 2025 blackmail scandal 1112
+Thailand — discipline | Monks who break the celibacy rule are disrobed 11 12 | At least nine abbots and senior monks were disrobed in the 2025 blackmail scandal 11 12
 
 Myanmar | No law on the monastic order is recorded here; in March 2017 the state Buddhist committee barred the monk Wirathu from preaching for a year 20 | A UN fact-finding mission documented hate speech, including by nationalist monks, against the Rohingya (2018) 7
 
@@ -336,7 +336,7 @@ Charity regulators can compel an answer wherever a center is a registered charit
 
 Why this matters to you
 
-If you meditate at a center registered as a UK charity, the Charity Commission can investigate its trustees, and in 2020 it found that Rigpa's former trustees had failed to act on what they knew. In Thailand the state disrobes monks and prosecutes officials. In Myanmar a UN mission documented hate speech by nationalist monks against the Rohingya. Is your center a registered charity?If so, you can look up its trustees and accounts today.
+If you meditate at a center registered as a UK charity, the Charity Commission can investigate its trustees, and in 2020 it found that Rigpa's former trustees had failed to act on what they knew. In Thailand the state disrobes monks and prosecutes officials. In Myanmar a UN mission documented hate speech by nationalist monks against the Rohingya. Is your center a registered charity? If so, you can look up its trustees and accounts today.
 
 Section 09 of 27
 
@@ -396,7 +396,7 @@ The English Sangha Trust (UK): income
 
 - English Sangha Trust, year to March 2025: £1.89m of £2.23m income from donations 10.
 
-- Thailand, 2025: the woman at the centre of the blackmail scandal received about 385 million baht over three years, police said 1112.
+- Thailand, 2025: the woman at the centre of the blackmail scandal received about 385 million baht over three years, police said 11 12.
 
 - Merit economies and funeral fees — see Money above.
 
@@ -510,11 +510,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 1Taught 6Cultural 21Contested 2
+Documented 1 Taught 6 Cultural 21 Contested 2
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringTaught5DevaluationTaught6GaslightingCultural7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVODocumented13Normalization / DesensitizationCultural14IsolationContested15TriangulationContested16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingTaught26Financial ControlTaught27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Taught 6 Gaslighting Cultural 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Documented 13 Normalization / Desensitization Cultural 14 Isolation Contested 15 Triangulation Contested 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Taught 26 Financial Control Taught 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1514,7 +1514,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1610,11 +1610,11 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2025
 
-- what: Police arrested a woman who, they said, had sexual relationships with senior monks and blackmailed them, receiving about 385 million baht over three years; they found more than 80,000 photos and videos 1112.
+- what: Police arrested a woman who, they said, had sexual relationships with senior monks and blackmailed them, receiving about 385 million baht over three years; they found more than 80,000 photos and videos 11 12.
 
-- record: Royal Thai Police Central Investigation Bureau, reported July 2025 1112
+- record: Royal Thai Police Central Investigation Bureau, reported July 2025 11 12
 
-- outcome: At least nine abbots and senior monks were disrobed 1112. No court outcome for the woman is recorded on this page.
+- outcome: At least nine abbots and senior monks were disrobed 11 12. No court outcome for the woman is recorded on this page.
 
 - tactics: —
 
@@ -1818,7 +1818,7 @@ You can keep the practice and drop the man. In fact the tradition tells you to: 
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1888,7 +1888,7 @@ Practical guidance, not legal advice.
 
 - Monks and nuns who disrobe may need help with housing, work and documents.
 
-- Find support 151617.
+- Find support 15 16 17.
 
 Why this matters to you
 

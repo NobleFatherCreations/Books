@@ -5,7 +5,7 @@ chapter: 63
 title: "Coordinated Reporting"
 slug: "coordinated-reporting"
 source_html: "instruments/playbook/site/coordinated-reporting.html"
-word_count: 1023
+word_count: 1030
 key_concepts: ["Safety first","What is Coordinated Reporting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 1 of 25 on the Online and technology line.
 
-Code O 01Stage: ReplaceStandard tactic T326
+Code O 01 Stage: Replace Standard tactic T326
 
 ## Safety first
 
@@ -140,15 +140,15 @@ Sock Puppets make a fake crowd that speaks in public. Coordinated reporting uses
 
 Doxxing sends people to your door instead of to your report queue, though the two can travel together. Stalking-by-Notification gathers your activity to use against you, while here the weapon is the platform’s own enforcement.
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-DoxxingPublishing a person’s private details, such as a home address or workplace, so others can find or harass them.
+Doxxing Publishing a person’s private details, such as a home address or workplace, so others can find or harass them.
 
-Omnipresence / Demonstrating OmnipotenceShowing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
+Omnipresence / Demonstrating Omnipotence Showing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
 
-Pile-Ons / BrigadingMany people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
+Pile-Ons / Brigading Many people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
 
-False ReportsMaking a formal complaint to an employer, school, agency or police that the filer knows is untrue, so the accused…
+False Reports Making a formal complaint to an employer, school, agency or police that the filer knows is untrue, so the accused…
 
 ## Where this comes up in the books
 

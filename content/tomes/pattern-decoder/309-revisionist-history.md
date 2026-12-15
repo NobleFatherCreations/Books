@@ -5,7 +5,7 @@ chapter: 309
 title: "Revisionist History"
 slug: "revisionist-history"
 source_html: "instruments/playbook/site/revisionist-history.html"
-word_count: 1005
+word_count: 1012
 key_concepts: ["What is Revisionist History?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 12 of 46 on the Twisting what is real line.
 
-Code T 12Stage: ConfuseStandard tactic T157
+Code T 12 Stage: Confuse Standard tactic T157
 
 ## What is Revisionist History?
 
@@ -140,12 +140,12 @@ Countering contradicts a single account on the spot, without needing a new narra
 
 Moving Goalposts accepts the deal and changes the standard.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Moving GoalpostsChanging what counts as success after you have met the standard that was set, so that you can never quite finish.
+Moving Goalposts Changing what counts as success after you have met the standard that was set, so that you can never quite finish.
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
-Aftercare ControlRecasting a hurtful act as a kindness after it happened. The person who was hurt begins to doubt their own memory of…
+Aftercare Control Recasting a hurtful act as a kindness after it happened. The person who was hurt begins to doubt their own memory of…

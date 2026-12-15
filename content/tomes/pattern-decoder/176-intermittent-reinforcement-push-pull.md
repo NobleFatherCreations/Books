@@ -5,7 +5,7 @@ chapter: 176
 title: "Intermittent Reinforcement / Push-Pull"
 slug: "intermittent-reinforcement-push-pull"
 source_html: "instruments/playbook/site/intermittent-reinforcement-push-pull.html"
-word_count: 1155
+word_count: 1162
 key_concepts: ["What is Intermittent Reinforcement / Push-Pull?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 1 of 31 on the Love that hooks you line.
 
-Code L 01Stage: DevalueStandard tactic T078
+Code L 01 Stage: Devalue Standard tactic T078
 
 ## What is Intermittent Reinforcement / Push-Pull?
 
@@ -140,15 +140,15 @@ Compared with Love Bombing, which front-loads affection and need never cool, thi
 
 Breadcrumbing is thin, steady scraps with no warm phase at all. Push-pull has both: real stretches of closeness, then real distance, again and again.
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Bread-crumbingSending just enough occasional attention to keep someone hopeful and available, while the contact never turns into…
+Bread-crumbing Sending just enough occasional attention to keep someone hopeful and available, while the contact never turns into…
 
-SplittingSeeing a person or group as all good or all bad, with no middle ground, and flipping that view suddenly after a minor…
+Splitting Seeing a person or group as all good or all bad, with no middle ground, and flipping that view suddenly after a minor…
 
-Emotional FloodingPouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
+Emotional Flooding Pouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
 
 ## Where this comes up in the books
 

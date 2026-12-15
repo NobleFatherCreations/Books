@@ -5,7 +5,7 @@ chapter: 489
 title: "The Resource Extraction Pipeline"
 slug: "fractal2-entertainment-the-resource-extraction-pipeline"
 source_html: "library/fractal2/site/fractal2/entertainment/the-resource-extraction-pipeline.html"
-word_count: 3005
+word_count: 3011
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Institutional & Systemic · 6 tactics
 
 in the music and entertainment industry
 
-- Structural Underfundingstage 6
+- Structural Underfunding stage 6
 
-- Gap Normalizationstage 4
+- Gap Normalization stage 4
 
-- Personal Subsidy Extractionstage 6
+- Personal Subsidy Extraction stage 6
 
-- Labor Extractionstage 6
+- Labor Extraction stage 6
 
-- Celebration Capturestage 6
+- Celebration Capture stage 6
 
-- Cycle Perpetuationstage 4
+- Cycle Perpetuation stage 4
 
 Quick read 5 min · full pattern 12 min
 

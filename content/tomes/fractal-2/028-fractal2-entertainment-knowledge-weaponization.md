@@ -5,7 +5,7 @@ chapter: 28
 title: "Knowledge Weaponization"
 slug: "fractal2-entertainment-knowledge-weaponization"
 source_html: "library/fractal2/site/fractal2/entertainment/knowledge-weaponization.html"
-word_count: 3015
+word_count: 3022
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Institutional & Systemic · 7 tactics
 
 in the music and entertainment industry
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- False Authoritystage 4
+- False Authority stage 4
 
-- Credential-Costumingstage 1
+- Credential-Costuming stage 1
 
-- Gaslighting by Omissionstage 4
+- Gaslighting by Omission stage 4
 
-- Strategic Incompletenessstage 4
+- Strategic Incompleteness stage 4
 
-- Authority Hijackstage 4
+- Authority Hijack stage 4
 
-- Sealioningstage 4
+- Sealioning stage 4
 
 Quick read 5 min · full pattern 13 min
 

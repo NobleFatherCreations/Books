@@ -5,7 +5,7 @@ chapter: 134
 title: "Forged Screenshots / Edited Evidence"
 slug: "forged-screenshots-edited-evidence"
 source_html: "instruments/playbook/site/forged-screenshots-edited-evidence.html"
-word_count: 1286
+word_count: 1292
 key_concepts: ["Safety first","What is Forged Screenshots / Edited Evidence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 17 of 46 on the Twisting what is real line.
 
-Code T 17Stage: ReplaceStandard tactic T329
+Code T 17 Stage: Replace Standard tactic T329
 
 ## Safety first
 
@@ -154,13 +154,13 @@ Lying by Omission invents nothing and leaves out a piece of a true story. Vague 
 
 Fabricated evidence gives you something concrete to inspect that turns out not to be authentic.
 
-LyingSaying something the speaker knows to be untrue so that another person will believe it and act on it.
+Lying Saying something the speaker knows to be untrue so that another person will believe it and act on it.
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…
 
-Vague Allegations with High ConsequencesHinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
+Vague Allegations with High Consequences Hinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
 
-False ReportsMaking a formal complaint to an employer, school, agency or police that the filer knows is untrue, so the accused…
+False Reports Making a formal complaint to an employer, school, agency or police that the filer knows is untrue, so the accused…
 
 ## Where this comes up in the books
 

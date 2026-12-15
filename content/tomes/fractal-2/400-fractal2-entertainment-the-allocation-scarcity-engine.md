@@ -5,7 +5,7 @@ chapter: 400
 title: "The Allocation Scarcity Engine"
 slug: "fractal2-entertainment-the-allocation-scarcity-engine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-allocation-scarcity-engine.html"
-word_count: 3181
+word_count: 3187
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Capture & Attachment · 6 tactics
 
 in the music and entertainment industry
 
-- Privileged Access Framingstage 1
+- Privileged Access Framing stage 1
 
-- Manufactured Oversubscriptionstage 2
+- Manufactured Oversubscription stage 2
 
-- Compressed Windowstage 2
+- Compressed Window stage 2
 
-- Phantom Leadstage 4
+- Phantom Lead stage 4
 
-- Commitment Before Verificationstage 2
+- Commitment Before Verification stage 2
 
-- FOMO Lockstage 2
+- FOMO Lock stage 2
 
 Quick read 6 min · full pattern 13 min
 

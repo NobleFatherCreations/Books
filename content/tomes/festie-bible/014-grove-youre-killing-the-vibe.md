@@ -5,7 +5,7 @@ chapter: 14
 title: "You’re Killing the Vibe*"
 slug: "grove-youre-killing-the-vibe"
 source_html: "library/festival/grove-youre-killing-the-vibe.html"
-word_count: 578
+word_count: 581
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — Undercovers & Buying/Selling Safety","The Move","Say This"]
 media_cue: null
 ---
@@ -90,8 +90,8 @@ Back to the G.R.O.V.E. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

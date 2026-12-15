@@ -5,7 +5,7 @@ chapter: 416
 title: "The Collective Punishment Deflector"
 slug: "fractal2-entertainment-the-collective-punishment-deflector"
 source_html: "library/fractal2/site/fractal2/entertainment/the-collective-punishment-deflector.html"
-word_count: 3212
+word_count: 3218
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Incident Identification Without Individual Accountabilitystage 6
+- Incident Identification Without Individual Accountability stage 6
 
-- Collective Consequencestage 6
+- Collective Consequence stage 6
 
-- Peer Pressure Weaponizationstage 5
+- Peer Pressure Weaponization stage 5
 
-- Moral Reframingstage 6
+- Moral Reframing stage 6
 
-- Silence InstallationPattern Decoder
+- Silence Installation Pattern Decoder
 
-- Retroactive Justificationstage 4
+- Retroactive Justification stage 4
 
 Quick read 5 min · full pattern 13 min
 

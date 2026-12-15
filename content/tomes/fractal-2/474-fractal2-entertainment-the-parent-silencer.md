@@ -5,7 +5,7 @@ chapter: 474
 title: "The Parent Silencer"
 slug: "fractal2-entertainment-the-parent-silencer"
 source_html: "library/fractal2/site/fractal2/entertainment/the-parent-silencer.html"
-word_count: 3112
+word_count: 3118
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Specialized Exploitation · 6 tactics
 
 in the music and entertainment industry
 
-- ID Gatekeepingstage 5
+- ID Gatekeeping stage 5
 
-- Form Intimidationstage 6
+- Form Intimidation stage 6
 
-- Language Barriers as Isolationstage 5
+- Language Barriers as Isolation stage 5
 
-- Confidentiality Uncertaintystage 5
+- Confidentiality Uncertainty stage 5
 
-- Engagement-Exposure Equationstage 5
+- Engagement-Exposure Equation stage 5
 
-- Children as Collateral Consequencestage 6
+- Children as Collateral Consequence stage 6
 
 Quick read 6 min · full pattern 12 min
 

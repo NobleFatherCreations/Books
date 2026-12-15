@@ -5,18 +5,18 @@ chapter: 11
 title: "THE DRAMA CREATOR"
 slug: "the-drama-creator"
 source_html: "library/children/the-drama-creator.html"
-word_count: 1820
+word_count: 1830
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-💣WORLD 1 · MISSION 10
+💣 WORLD 1 · MISSION 10
 
 # THE DRAMA CREATOR
 
 A Guide to “Stirring the Pot for Attention”
 
-In this mission:ShaelaFranJumby
+In this mission: Shaela Fran Jumby
 
 For grown-ups, also known as: drama, stirring the pot, attention-seeking conflict
 
@@ -86,7 +86,7 @@ Both moves put the Drama Creator at the center. Both moves give everyone else so
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Gossip Bomb — “I heard something but I don’t want to say…”
+TRICKY MOVE Move #1: The Gossip Bomb — “I heard something but I don’t want to say…”
 
 POWER-UP!
 
@@ -100,7 +100,7 @@ Say this
 
 Then actually let it go. Not as a performance — actually. Because the Drama Creator needs your anxiety to function. Without it, the bomb doesn’t go off.
 
-TRICKY MOVEMove #2: The Emotional Explosion — big, loud feelings designed to make you manage them.
+TRICKY MOVE Move #2: The Emotional Explosion — big, loud feelings designed to make you manage them.
 
 POWER-UP!
 
@@ -114,7 +114,7 @@ Say this
 
 This is not dismissing the feeling. It’s declining to be managed by it.
 
-TRICKY MOVEMove #3: The Vague Warning — “Just watch out / something’s going on / you should know…”
+TRICKY MOVE Move #3: The Vague Warning — “Just watch out / something’s going on / you should know…”
 
 POWER-UP!
 
@@ -222,12 +222,12 @@ Parent and child: Have you ever been in the middle of drama you didn’t start? 
 
 You’ve learned the most common tricks. Now the situations get more complicated — group dynamics, online spaces, patterns inside patterns. The Power-Ups get stronger too. Stay sharp.
 
-⭐Mission 10 complete!Next mission →
+⭐ Mission 10 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

@@ -5,7 +5,7 @@ chapter: 24
 title: "Protestant / Evangelical Christianity"
 slug: "protestant-evangelical"
 source_html: "library/faith/protestant-evangelical.html"
-word_count: 20571
+word_count: 20707
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Protestant / Evangelical Christianity is, 
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedurePartial
+- Removal procedure Partial
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "The founder, plus a board he selected", and to who can remove its holder, "The board he appointed — the arrangement the U.S. Senate's Grassley inquiry documented and could not penetrate". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "The founder, plus a board he selected", and to who can remove its holder, "The board he appointed — the arrangement the U.S. Senate's Grassley inquiry documented and could not penetrate". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ Eleven-forty. He is on the back steps with a guitar he isn't playing. He thinks 
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. The pattern is what makes it more than cherry-picking: the same arch
 
 Why this matters to you
 
-Try answering the unanswered question yourself: If membership is voluntary and the church has nothing to hide, why did departing staff have to sign non-disclosure agreements? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: If membership is voluntary and the church has nothing to hide, why did departing staff have to sign non-disclosure agreements? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -162,11 +162,11 @@ Healthy practice here looks like churches with plural elders (authority shared a
 
 The tradition has its own press, and that press has exposed its own. Christianity Today reported the rise and fall of Mars Hill 12 and the investigation of RZIM's founder 13; MinistryWatch reports on the movement's own institutions 21; and survivor-led accountability movements (#ChurchToo, in which survivors publicly named abuse in churches) have pressed for accountability.
 
-Some of that standard is already on the record. Southern Baptist messengers voted for an independent investigation of their own Executive Committee; its report was published in 2022, and the Executive Committee then released its list of accused ministers 78. Ravi Zacharias International Ministries commissioned an outside investigation of its late founder and made the finding public 13. In 2013 Alan Chambers apologized to gay people and shut down Exodus International 16, and in 2018 Joshua Harris discontinued his own bestseller, I Kissed Dating Goodbye 17. In England and Wales, churches that are registered charities file public accounts 6. Each is a place where members or institutions met the standard this page applies, and each is recorded here as credit.
+Some of that standard is already on the record. Southern Baptist messengers voted for an independent investigation of their own Executive Committee; its report was published in 2022, and the Executive Committee then released its list of accused ministers 7 8. Ravi Zacharias International Ministries commissioned an outside investigation of its late founder and made the finding public 13. In 2013 Alan Chambers apologized to gay people and shut down Exodus International 16, and in 2018 Joshua Harris discontinued his own bestseller, I Kissed Dating Goodbye 17. In England and Wales, churches that are registered charities file public accounts 6. Each is a place where members or institutions met the standard this page applies, and each is recorded here as credit.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -184,27 +184,27 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1517–1555Luther's protest; Reformation spreads under princely protectionBreaking Rome's monopoly required state sponsors — new establishments replaced the old.
+- 1517–1555 Luther's protest; Reformation spreads under princely protection Breaking Rome's monopoly required state sponsors — new establishments replaced the old.
 
-- 1530s–1600sConfessions written; state churches established; radical reformers persecuted'Priesthood of all believers' coexists with new coercive orthodoxies.
+- 1530s–1600s Confessions written; state churches established; radical reformers persecuted 'Priesthood of all believers' coexists with new coercive orthodoxies.
 
-- 1730s–1800sGreat Awakenings; revivalism; voluntary societiesReligion becomes entrepreneurial: persuasion, emotion, and audience replace inherited parish.
+- 1730s–1800s Great Awakenings; revivalism; voluntary societies Religion becomes entrepreneurial: persuasion, emotion, and audience replace inherited parish.
 
-- 1800sGlobal missions bound to colonial expansion; Bible and tract societiesMass media religion begins; conversion becomes a measurable output.
+- 1800s Global missions bound to colonial expansion; Bible and tract societies Mass media religion begins; conversion becomes a measurable output.
 
-- 1900–1930Pentecostal revival (Azusa Street); fundamentalist–modernist controversyExperience and inerrancy become rival authority bases.
+- 1900–1930 Pentecostal revival (Azusa Street); fundamentalist–modernist controversy Experience and inerrancy become rival authority bases.
 
-- 1940s–1970sBilly Graham crusades; radio and television ministry; parachurch empiresCharisma decouples from any denomination that could discipline it.
+- 1940s–1970s Billy Graham crusades; radio and television ministry; parachurch empires Charisma decouples from any denomination that could discipline it.
 
-- 1970s–1990sReligious Right mobilization; prosperity gospel; church growth movementCongregations become political constituencies and marketing targets.
+- 1970s–1990s Religious Right mobilization; prosperity gospel; church growth movement Congregations become political constituencies and marketing targets.
 
-- 1980s–2000sTelevangelist scandals; Senate (Grassley) inquiry 2007–2011Financial opacity documented at the federal level with no penalties following. GOVERNMENT REPORT
+- 1980s–2000s Televangelist scandals; Senate (Grassley) inquiry 2007–2011 Financial opacity documented at the federal level with no penalties following. GOVERNMENT REPORT
 
-- 2010s–presentMegachurch collapses (Mars Hill, Willow Creek, Hillsong, RZIM); #ChurchTooSame architecture each time: founder, hand-picked board, no external accountability. INVESTIGATIVE REPORT
+- 2010s–present Megachurch collapses (Mars Hill, Willow Creek, Hillsong, RZIM); #ChurchToo Same architecture each time: founder, hand-picked board, no external accountability. INVESTIGATIVE REPORT
 
-- 2019Houston Chronicle and San Antonio Express-News publish "Abuse of Faith"About 380 Southern Baptist leaders and volunteers are shown to have been accused of sexual misconduct since 1998, three years before the denomination's own commissioned investigation. INVESTIGATIVE REPORT 33
+- 2019 Houston Chronicle and San Antonio Express-News publish "Abuse of Faith" About 380 Southern Baptist leaders and volunteers are shown to have been accused of sexual misconduct since 1998, three years before the denomination's own commissioned investigation. INVESTIGATIVE REPORT 33
 
-- PresentGlobal South Pentecostalism is the growth engine; Western deconstruction waveThe tradition's future is African, Latin American, and Asian — with the same structural risks.
+- Present Global South Pentecostalism is the growth engine; Western deconstruction wave The tradition's future is African, Latin American, and Asian — with the same structural risks.
 
 ### Moments in the room
 
@@ -246,13 +246,13 @@ Branch | Example | Where authority sits
 
 Mainline | Examples are the Lutheran, Methodist, Presbyterian and Reformed churches. | Authority sits with bishops or elected assemblies, usually under a published constitution with a church court.
 
-Baptist | The Southern Baptist Convention had 12.3 million members in 2025, down from 16.3 million in 2006 2021. | Each congregation is autonomous; an annual meeting of messengers (voting delegates sent by member churches) votes on the convention's business 7.
+Baptist | The Southern Baptist Convention had 12.3 million members in 2025, down from 16.3 million in 2006 20 21. | Each congregation is autonomous; an annual meeting of messengers (voting delegates sent by member churches) votes on the convention's business 7.
 
 Pentecostal & Charismatic | Examples are the Assemblies of God, Hillsong and independent networks. Pentecostal and charismatic Christians numbered about 584 million worldwide in 2011 19. | Authority often sits with a founder and a board the founder chose (see the Pentecostal & Charismatic volume).
 
 Non-denominational and independent | Examples are megachurches and church-planting networks (networks that found new congregations) 12. | Authority sits with the founding pastor and the elders the pastor appointed, and no one sits above them 12.
 
-Parachurch ministries (Christian organizations that work outside any church's structure) | Examples are apologetics (defense of the faith by argument), broadcast, publishing and relief organizations 113. | Authority sits with a board, often of the founder's choosing 113.
+Parachurch ministries (Christian organizations that work outside any church's structure) | Examples are apologetics (defense of the faith by argument), broadcast, publishing and relief organizations 1 13. | Authority sits with a board, often of the founder's choosing 1 13.
 
 Why this matters to you
 
@@ -328,7 +328,7 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | The accountability question
 
-United States | Churches are exempt without applying and file no annual return 3. In July 2025 the IRS agreed in a court filing that a church could endorse candidates to its own congregation; on 31 March 2026 a federal judge dismissed the case, holding that the court could not approve the deal 2324 | The one rule churches face on politics was nearly given up in a settlement, not by Congress 2324
+United States | Churches are exempt without applying and file no annual return 3. In July 2025 the IRS agreed in a court filing that a church could endorse candidates to its own congregation; on 31 March 2026 a federal judge dismissed the case, holding that the court could not approve the deal 23 24 | The one rule churches face on politics was nearly given up in a settlement, not by Congress 23 24
 
 Australia | "Basic religious charities" are exempt from financial reporting 4; a Royal Commission examined churches along with other institutions (2013–2017) 5 | Brian Houston was acquitted in 2023 of concealing his father's child sex offences 15
 
@@ -446,7 +446,7 @@ million members — The figures come from the denomination's own Annual Church P
 
 - Missions: Southern Baptist members and churches spent nearly $800 million on missions in 2023 22.
 
-- Television ministries: The Senate inquiry into six ministries (2007–2011) closed without penalties, and most of the six did not fully disclose 12.
+- Television ministries: The Senate inquiry into six ministries (2007–2011) closed without penalties, and most of the six did not fully disclose 1 2.
 
 - Worship music: Congregations pay license fees through CCLI (Christian Copyright Licensing International), which passes royalties to songwriters and publishers 18.
 
@@ -560,11 +560,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 2Taught 18Cultural 10
+Documented 2 Taught 18 Cultural 10
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringTaught5DevaluationTaught6GaslightingTaught7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVODocumented13Normalization / DesensitizationCultural14IsolationTaught15TriangulationTaught16Flying MonkeysTaught17Smear CampaignTaught18Silent Treatment / StonewallingDocumented19Manufactured ConsentTaught20Trauma BondingTaught21Learned HelplessnessTaught22Benevolent ControlTaught23InfantilizationTaught24Identity ErosionTaught25Spiritual BypassingTaught26Financial ControlTaught27Manufactured CrisisTaught28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Taught 6 Gaslighting Taught 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Documented 13 Normalization / Desensitization Cultural 14 Isolation Taught 15 Triangulation Taught 16 Flying Monkeys Taught 17 Smear Campaign Taught 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Taught 20 Trauma Bonding Taught 21 Learned Helplessness Taught 22 Benevolent Control Taught 23 Infantilization Taught 24 Identity Erosion Taught 25 Spiritual Bypassing Taught 26 Financial Control Taught 27 Manufactured Crisis Taught 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1518,7 +1518,7 @@ Exit cost denial | High | 'The door is unlocked' is said by institutions that bu
 
 Why this matters to you
 
-Megachurches deliberately build a total social world: small groups, childcare, school and often your job. That is what makes them good to belong to, and what makes them expensive to leave. Departing staff and members are sometimes labeled "divisive" or "bitter". If you left tomorrow, which of your friendships would survive?Try naming them.
+Megachurches deliberately build a total social world: small groups, childcare, school and often your job. That is what makes them good to belong to, and what makes them expensive to leave. Departing staff and members are sometimes labeled "divisive" or "bitter". If you left tomorrow, which of your friendships would survive? Try naming them.
 
 Section 16 of 27
 
@@ -1564,7 +1564,7 @@ Sources for this section: 12 13 14
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1770,7 +1770,7 @@ People from inside Protestant / Evangelical Christianity who raised the hard que
 
 - Christa Brown. A survivor and retired lawyer, she wrote to 18 Baptist leaders in four states in 2004–05 to warn them about the youth minister who had abused her, and none of them offered help 25.
 
-- The survivors who built their own database. In 2026, after the Southern Baptist database was shelved, survivors led by Chellee Taylor launched ProtestantAccountability.org in August 2026, a searchable national database of more than 2,700 people accused of committing or covering up church abuse 1011.
+- The survivors who built their own database. In 2026, after the Southern Baptist database was shelved, survivors led by Chellee Taylor launched ProtestantAccountability.org in August 2026, a searchable national database of more than 2,700 people accused of committing or covering up church abuse 10 11.
 
 - Alan Chambers. As president of Exodus International, an ex-gay ministry, he apologized to gay people and shut the ministry down in 2013 16.
 
@@ -1924,7 +1924,7 @@ The people who exposed Mars Hill, Hillsong, and the SBC's own abuse records were
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1996,7 +1996,7 @@ Practical guidance, not legal advice.
 
 - If you were abused, go to the police or child-protection services first, not the church.
 
-- Find support that is not run by a church 262728.
+- Find support that is not run by a church 26 27 28.
 
 Why this matters to you
 

@@ -5,7 +5,7 @@ chapter: 33
 title: "The big ideas, on one page each"
 slug: "the-big-ideas-on-one-page-each"
 source_html: "library/children/the-big-ideas-on-one-page-each.html"
-word_count: 428
+word_count: 438
 key_concepts: ["The Protector’s Method","Real Friend vs 💔 Tricky Person","The Trickster Level Meter","Can I handle this — or is it grown-up time?","In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -24,25 +24,25 @@ Every trick in this book is beaten with the same four steps.
 
 🔍
 
-SPOT ITNotice the move. Something feels off.
+SPOT IT Notice the move. Something feels off.
 
 2
 
 🏷️
 
-NAME ITGive it its real name. “That’s a Guilt Gripper.”
+NAME IT Give it its real name. “That’s a Guilt Gripper.”
 
 3
 
 ⚡
 
-POWER-UPUse the tool. Say the words. Hold your ground.
+POWER-UP Use the tool. Say the words. Hold your ground.
 
 4
 
 🤝
 
-GET BACKUPToo big to handle alone? Tell a trusted grown-up.
+GET BACKUP Too big to handle alone? Tell a trusted grown-up.
 
 ### Real Friend vs 💔 Tricky Person
 
@@ -84,15 +84,15 @@ Tricks come in sizes. Knowing the size tells you what to do.
 
 🌱
 
-Level 1 · SmallA one-time thing. Handle it yourself with a Power-Up.
+Level 1 · Small A one-time thing. Handle it yourself with a Power-Up.
 
 🔥
 
-Level 2 · GrowingIt keeps happening. Use your Power-Up and tell someone you trust.
+Level 2 · Growing It keeps happening. Use your Power-Up and tell someone you trust.
 
 💀
 
-Level 3 · SeriousIt’s scary, mean, or won’t stop. This is a grown-up’s job now. Always tell.
+Level 3 · Serious It’s scary, mean, or won’t stop. This is a grown-up’s job now. Always tell.
 
 ### Can I handle this — or is it grown-up time?
 
@@ -114,8 +114,8 @@ For kids and the grown-ups reading with them; not a substitute for professional,
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

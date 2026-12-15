@@ -5,18 +5,18 @@ chapter: 27
 title: "QUIET HEROES"
 slug: "quiet-heroes"
 source_html: "library/children/quiet-heroes.html"
-word_count: 2303
+word_count: 2309
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🦸WORLD 4 · MISSION 26
+🦸 WORLD 4 · MISSION 26
 
 # QUIET HEROES
 
 A Guide to Everyday Bravery and Standing Up
 
-In this mission:ShaelaJumby
+In this mission: Shaela Jumby
 
 For grown-ups, also known as: upstander, bystander courage, standing up for others
 
@@ -234,12 +234,12 @@ Write both things down.
 
 Parent and child: Tell each other about a moment when you wish you had said something and did not. What stopped you? What do you wish you had done? And then tell each other about a moment when you did say something — however small. What happened? How did it feel afterward compared to the times you stayed quiet?
 
-⭐Mission 26 complete!Next mission →
+⭐ Mission 26 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

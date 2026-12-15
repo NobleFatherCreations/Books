@@ -5,7 +5,7 @@ chapter: 181
 title: "Intimidation"
 slug: "intimidation"
 source_html: "instruments/playbook/site/intimidation.html"
-word_count: 1069
+word_count: 1075
 key_concepts: ["Safety first","What is Intimidation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 19 of 53 on the Guilt, pressure and fear line.
 
-Code G 19Stage: ControlStandard tactic T253
+Code G 19 Stage: Control Standard tactic T253
 
 ## Safety first
 
@@ -144,13 +144,13 @@ Baiting provokes you so that your reaction can be used against you, while intimi
 
 Shame Installation attacks your worth; intimidation points to what might be done to you or taken from you.
 
-BaitingProvoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
+Baiting Provoking someone into an angry or upset reaction, then pointing to that reaction as the real problem.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Shame InstallationTreating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
+Shame Installation Treating a person’s mistake as proof that something is wrong with them as a whole, so shame replaces guilt.
 
-Rage as RegulationExplosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.
+Rage as Regulation Explosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.
 
 ## Where this comes up in the books
 

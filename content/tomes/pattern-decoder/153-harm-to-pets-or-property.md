@@ -5,7 +5,7 @@ chapter: 153
 title: "Harm to Pets or Property"
 slug: "harm-to-pets-or-property"
 source_html: "instruments/playbook/site/harm-to-pets-or-property.html"
-word_count: 1085
+word_count: 1091
 key_concepts: ["Safety first","What is Harm to Pets or Property?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 30 of 50 on the Control over your life line.
 
-Code C 30Stage: ControlStandard tactic T294
+Code C 30 Stage: Control Standard tactic T294
 
 ## Safety first
 
@@ -148,10 +148,10 @@ Punishment by Proxy hurts you by acting against people or things close to you th
 
 Extinction Bursts are sudden escalations when an old pattern stops working, and property damage can be one form of that. Ordinary anger differs when it is not aimed at you, is owned, and does not repeat.
 
-Children as LeverageUsing children’s wellbeing as a tool of control over adults.
+Children as Leverage Using children’s wellbeing as a tool of control over adults.
 
-Coerced DebtLoans, credit or bills are taken out in your name, or you are pressured into them, without real consent, so you carry…
+Coerced Debt Loans, credit or bills are taken out in your name, or you are pressured into them, without real consent, so you carry…
 
-Extinction BurstsA sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
+Extinction Bursts A sudden, sharper surge of a pressure tactic right after it stops working, as the person tries harder to get the old…
 
-Punishment by ProxyTrouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…
+Punishment by Proxy Trouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…

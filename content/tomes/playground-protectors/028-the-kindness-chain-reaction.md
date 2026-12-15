@@ -5,18 +5,18 @@ chapter: 28
 title: "THE KINDNESS CHAIN REACTION"
 slug: "the-kindness-chain-reaction"
 source_html: "library/children/the-kindness-chain-reaction.html"
-word_count: 2472
+word_count: 2478
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🔗WORLD 4 · MISSION 27
+🔗 WORLD 4 · MISSION 27
 
 # THE KINDNESS CHAIN REACTION
 
 A Guide to How One Good Thing Grows
 
-In this mission:ShaelaZill
+In this mission: Shaela Zill
 
 For grown-ups, also known as: kindness, prosocial behavior, paying it forward
 
@@ -228,12 +228,12 @@ You do not need a ripple effect to have succeeded. The giving was the success. T
 
 Parent and child: Tell each other about someone who was specifically kind to you — not in a big planned way, but in a small noticed way. What did they see in you that made the kindness specific and real? And then: what is one act of kindness you want to do this week — for someone who has not necessarily earned it yet, who might not even recognize it when it comes? Plan it together and report back.
 
-⭐Mission 27 complete!Next mission →
+⭐ Mission 27 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

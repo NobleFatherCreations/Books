@@ -5,7 +5,7 @@ chapter: 403
 title: "The Bench"
 slug: "fractal2-entertainment-the-bench"
 source_html: "library/fractal2/site/fractal2/entertainment/the-bench.html"
-word_count: 2965
+word_count: 2970
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Capture & Attachment · 5 tactics
 
 in the music and entertainment industry
 
-- Bread-crumbingstage 2
+- Bread-crumbing stage 2
 
-- Anchoring to Peak Momentsstage 2
+- Anchoring to Peak Moments stage 2
 
-- Triangulationstage 5
+- Triangulation stage 5
 
-- Replacement Displaystage 7
+- Replacement Display stage 7
 
-- Orbitingstage 8
+- Orbiting stage 8
 
 Quick read 5 min · full pattern 12 min
 

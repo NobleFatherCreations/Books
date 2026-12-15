@@ -5,7 +5,7 @@ chapter: 493
 title: "The Savior Trap"
 slug: "fractal2-entertainment-the-savior-trap"
 source_html: "library/fractal2/site/fractal2/entertainment/the-savior-trap.html"
-word_count: 2777
+word_count: 2783
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Capture & Attachment · 6 tactics
 
 in the music and entertainment industry
 
-- The Rescue Hookstage 1
+- The Rescue Hook stage 1
 
-- Premature Vulnerabilitystage 1
+- Premature Vulnerability stage 1
 
-- Emotional Parasitismstage 2
+- Emotional Parasitism stage 2
 
-- Obligation Installationstage 2
+- Obligation Installation stage 2
 
-- Guilt-Trippingstage 6
+- Guilt-Tripping stage 6
 
-- Duty Scriptsstage 2
+- Duty Scripts stage 2
 
 Quick read 5 min · full pattern 11 min
 

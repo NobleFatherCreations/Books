@@ -5,7 +5,7 @@ chapter: 25
 title: "Baiting"
 slug: "baiting"
 source_html: "instruments/playbook/site/baiting.html"
-word_count: 991
+word_count: 999
 key_concepts: ["What is Baiting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 9 of 28 on the Put-downs that wear you down line.
 
-Code W 09Stage: DevalueStandard tactic T083
+Code W 09 Stage: Devalue Standard tactic T083
 
 ## What is Baiting?
 
@@ -138,14 +138,14 @@ Emotional Invalidation tells you your reaction is wrong. Baiting is about drawin
 
 Contempt is scorn that stands on its own. In baiting, your response is what gets picked up and used afterward.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.
 
-Gotcha FramingTaking an honest, tentative remark and presenting it as a confession, so that being open with someone has a price.
+Gotcha Framing Taking an honest, tentative remark and presenting it as a confession, so that being open with someone has a price.
 
-Rage as RegulationExplosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.
+Rage as Regulation Explosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.

@@ -5,7 +5,7 @@ chapter: 352
 title: "The Rescue Hook"
 slug: "the-rescue-hook"
 source_html: "instruments/playbook/site/the-rescue-hook.html"
-word_count: 1075
+word_count: 1083
 key_concepts: ["What is The Rescue Hook?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 10 of 31 on the Love that hooks you line.
 
-Code L 10Stage: IdealizeStandard tactic T006
+Code L 10 Stage: Idealize Standard tactic T006
 
 ## What is The Rescue Hook?
 
@@ -136,17 +136,17 @@ Conditional Love ties affection to obedience, whereas the rescue hook ties it to
 
 Hoovering draws you back after distance with promises of change; the rescue hook works as a daily rhythm rather than a comeback.
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Emotional ParasitismA steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
+Emotional Parasitism A steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
 
-ParentificationA child or partner is put in the permanent role of caring for an adult’s feelings, practical needs and crises, at the…
+Parentification A child or partner is put in the permanent role of caring for an adult’s feelings, practical needs and crises, at the…
 
-Weaponized IncompetenceA pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.
+Weaponized Incompetence A pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.
 
 ## Where this comes up in the books
 

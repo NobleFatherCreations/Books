@@ -5,7 +5,7 @@ chapter: 31
 title: "Sunni Islam"
 slug: "sunni-islam"
 source_html: "library/faith/sunni-islam.html"
-word_count: 21840
+word_count: 22009
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Sunni Islam is, who sits at the top, how t
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Since a 2012 law, the Council of Senior Scholars is to elect the Grand Imam, but the current holder was appointed by the president in 2010, before that law, and this page records no election under it", and to who can remove its holder, "Nobody can remove him, because the 2014 Constitution makes the office irremovable". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Since a 2012 law, the Council of Senior Scholars is to elect the Grand Imam, but the current holder was appointed by the president in 2010, before that law, and this page records no election under it", and to who can remove its holder, "Nobody can remove him, because the 2014 Constitution makes the office irremovable". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At night on the roof he does something he does not do in front of anyone: he ope
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. But diversity cannot function as a permanent alibi. If a practice oc
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Who accredits the scholars who decide who counts as a scholar — and why does that trail end at a ministry almost every time? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Who accredits the scholars who decide who counts as a scholar — and why does that trail end at a ministry almost every time? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -162,13 +162,13 @@ Healthy practice here looks like independent scholars who keep the classical tra
 
 Indonesia’s Nahdlatul Ulama and Muhammadiyah — mass-membership organizations that choose their own leaders rather than having them appointed by the state, together representing well over a hundred million people — show that accountable Sunni institutions exist at scale.
 
-Some of that standard is already on the record. Nahdlatul Ulama replaced its chair through a contested delegate vote in 2021 17. In 2017 the Indonesian Congress of Women Ulama (KUPI) issued fatwas declaring child marriage harmful and its prevention obligatory 37. Sisters in Islam has run Telenisa, a free legal clinic on Islamic family law for women, since 2003 41, and initiated Musawah, the global movement for equality in Muslim family law, in 2009 40. Turkey publishes the Diyanet's budget as a line in the state budget 3233. Each is a place where the tradition met the standard this page applies, and each is recorded here as credit. The NU vote has since been overtaken: in November 2025 NU’s supreme council declared its elected chair dismissed, and a January 2026 plenary restored him 62. In August 2026 its congress voted 401 to 150 to have the chair chosen by a nine-member council of senior scholars rather than by delegates, and that council chose Abdul Hakim Mahfudz by consensus 63. NU no longer picks its chair by delegate vote.
+Some of that standard is already on the record. Nahdlatul Ulama replaced its chair through a contested delegate vote in 2021 17. In 2017 the Indonesian Congress of Women Ulama (KUPI) issued fatwas declaring child marriage harmful and its prevention obligatory 37. Sisters in Islam has run Telenisa, a free legal clinic on Islamic family law for women, since 2003 41, and initiated Musawah, the global movement for equality in Muslim family law, in 2009 40. Turkey publishes the Diyanet's budget as a line in the state budget 32 33. Each is a place where the tradition met the standard this page applies, and each is recorded here as credit. The NU vote has since been overtaken: in November 2025 NU’s supreme council declared its elected chair dismissed, and a January 2026 plenary restored him 62. In August 2026 its congress voted 401 to 150 to have the chair chosen by a nine-member council of senior scholars rather than by delegates, and that council chose Abdul Hakim Mahfudz by consensus 63. NU no longer picks its chair by delegate vote.
 
 Sources for this section: 17 18 32 33 37 40 41 62 63 64
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -186,25 +186,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 632–661 CESuccession settled by community consensus rather than lineageThe defining Sunni position: legitimate authority is communal, not hereditary-charismatic.
+- 632–661 CE Succession settled by community consensus rather than lineage The defining Sunni position: legitimate authority is communal, not hereditary-charismatic.
 
-- 700–950Four legal schools form around founders active c. 700–855 (Hanafi, Maliki, Shafi'i, Hanbali) and consolidate over the following centuryInterpretation becomes a professional discipline with credentials and precedent.
+- 700–950 Four legal schools form around founders active c. 700–855 (Hanafi, Maliki, Shafi'i, Hanbali) and consolidate over the following century Interpretation becomes a professional discipline with credentials and precedent.
 
-- 850–1100Canonical hadith collections (records of the Prophet's sayings and deeds) compiled (al-Bukhari, Muslim); theology (kalam) debates; Sufi mysticism spreads — organized Sufi orders (tariqas) follow in the 12th–13th centuriesAuthority is textual, and therefore belongs to whoever controls training.
+- 850–1100 Canonical hadith collections (records of the Prophet's sayings and deeds) compiled (al-Bukhari, Muslim); theology (kalam) debates; Sufi mysticism spreads — organized Sufi orders (tariqas) follow in the 12th–13th centuries Authority is textual, and therefore belongs to whoever controls training.
 
-- 1000–1500Madrasa systems and waqf (religious endowment) funding expand across the Islamic worldScholarly independence rests on endowment income — until states control the endowments.
+- 1000–1500 Madrasa systems and waqf (religious endowment) funding expand across the Islamic world Scholarly independence rests on endowment income — until states control the endowments.
 
-- 1517–1924Ottoman state appoints a religious hierarchy under the Shaykh al-Islam (the empire's chief religious official)Scholars become salaried officials; endorsement becomes a job requirement.
+- 1517–1924 Ottoman state appoints a religious hierarchy under the Shaykh al-Islam (the empire's chief religious official) Scholars become salaried officials; endorsement becomes a job requirement.
 
-- 1740s–1800sWahhabi movement allies with the House of SaudA purist reform movement acquires a state — and later, oil.
+- 1740s–1800s Wahhabi movement allies with the House of Saud A purist reform movement acquires a state — and later, oil.
 
-- 1900sColonial dismantling of waqf and sharia (Islamic law) courts; Muslim Brotherhood founded 1928Mass-movement Islamism emerges as a modern political form.
+- 1900s Colonial dismantling of waqf and sharia (Islamic law) courts; Muslim Brotherhood founded 1928 Mass-movement Islamism emerges as a modern political form.
 
-- 1970s–2000sPetro-funded global mosque, school, and publishing networksOne interpretation gains disproportionate global distribution capacity. ACADEMIC SOURCE
+- 1970s–2000s Petro-funded global mosque, school, and publishing networks One interpretation gains disproportionate global distribution capacity. ACADEMIC SOURCE
 
-- 2000s–presentSatellite and internet preachers; state crackdowns on independent clericsAuthority fragments online while states tighten control of the pulpit.
+- 2000s–present Satellite and internet preachers; state crackdowns on independent clerics Authority fragments online while states tighten control of the pulpit.
 
-- PresentReform and feminist scholarship; official establishments closely aligned with governmentsThe classical check on rulers is largely gone; the recovery effort is underway from the margins.
+- Present Reform and feminist scholarship; official establishments closely aligned with governments The classical check on rulers is largely gone; the recovery effort is underway from the margins.
 
 ### Moments in the room
 
@@ -248,13 +248,13 @@ Hanafi school (Abu Hanifa, c. 700–767) | Turkey, Central Asia, Pakistan, India
 
 Maliki school (Malik ibn Anas, d. 795) | North, West and Central Africa 54 | It reads the sources through the practice (ʿamal) of the Medina community 54.
 
-Shafi'i school (al-Shafi'i, 767–820) | East Africa, parts of Arabia, Indonesia, the Kurds 55 | It is the predominant school in Indonesia and Malaysia, where this page's court records on child-marriage dispensations (court permission to marry below the legal age) and apostasy jurisdiction come from 4531.
+Shafi'i school (al-Shafi'i, 767–820) | East Africa, parts of Arabia, Indonesia, the Kurds 55 | It is the predominant school in Indonesia and Malaysia, where this page's court records on child-marriage dispensations (court permission to marry below the legal age) and apostasy jurisdiction come from 4 5 31.
 
 Hanbali school (Ahmad ibn Hanbal, 780–855) | Saudi Arabia 56 | It is the textualist school, and its founder's refusal of the caliph's test (833–848) is the tradition's founding precedent for scholarly independence 49.
 
 Salafi and Wahhabi currents | Arabian origin, spread globally through Gulf-funded institutions (see Money) | These currents put direct reading of the texts ahead of the four schools' accumulated rulings, and the 1744 Saudi–Wahhabi pact joined the current to a state 57.
 
-Deobandi and Barelvi movements | South Asia and its diaspora; Deoband founded 1867 58 | They are rival South Asian seminary networks, and their disputes have at times turned violent 5859.
+Deobandi and Barelvi movements | South Asia and its diaspora; Deoband founded 1867 58 | They are rival South Asian seminary networks, and their disputes have at times turned violent 58 59.
 
 Sufi orders | Everywhere; strongest in Africa, the Balkans, South and Southeast Asia | Authority runs through a living shaykh (a spiritual master), and the 2016 Grozny conference defined orthodoxy to include Sufism and exclude Salafism 48.
 
@@ -336,21 +336,21 @@ Sunni Islam has no single legal regime; each state supplies its own. This table 
 
 Country | Leaving Islam | Criticizing Islam | Who controls the pulpit and the fatwa
 
-Saudi Arabia | Leaving Islam is punishable by death under the kingdom's application of Islamic law 50. | Criticism is prosecuted, and clerics who declined to back state positions have been detained since 2017 1351. | The Grand Mufti and the Council of Senior Scholars control them, by royal order 10.
+Saudi Arabia | Leaving Islam is punishable by death under the kingdom's application of Islamic law 50. | Criticism is prosecuted, and clerics who declined to back state positions have been detained since 2017 13 51. | The Grand Mufti and the Council of Senior Scholars control them, by royal order 10.
 
 United Arab Emirates | Hudud crimes (offences whose penalties are fixed in scripture), the basis for a death sentence for apostasy, were removed from the penal code in 2020 69; human-rights monitors still list apostasy as a risk 50. | Criticizing Islam is a crime: Decree-Law 34/2023 sets a minimum of one year for insulting religions or their rites (Art. 4) 65. The matching article of the 2021 Crimes and Penalties Law 19 is not confirmed on this page. | Awqaf (the General Authority of Islamic Affairs, Endowments and Zakat) writes one Friday sermon for every mosque 24, and the UAE Council for Fatwa is the official fatwa authority 21.
 
-Egypt | Leaving Islam is not a crime in the penal code, but courts have dissolved a marriage on apostasy grounds 27. | "Contempt of religion" carries up to five years (Art. 98(f)) and is actively prosecuted 26. | Authority sits with al-Azhar's Grand Imam, irremovable since 2014 89.
+Egypt | Leaving Islam is not a crime in the penal code, but courts have dissolved a marriage on apostasy grounds 27. | "Contempt of religion" carries up to five years (Art. 98(f)) and is actively prosecuted 26. | Authority sits with al-Azhar's Grand Imam, irremovable since 2014 8 9.
 
-Turkey | Leaving Islam carries no penalty. | Publicly insulting religious values carries six months to a year (Art. 216(3)), and the law has been used against critics 61. | The Diyanet, a state presidency, drafts the sermon for some 93,000 mosques 1112
+Turkey | Leaving Islam carries no penalty. | Publicly insulting religious values carries six months to a year (Art. 216(3)), and the law has been used against critics 61. | The Diyanet, a state presidency, drafts the sermon for some 93,000 mosques 11 12
 
 Pakistan | Apostasy is not codified as a crime, but Pakistan is listed among countries where expressing it can bring a death sentence 50. | Defiling the Prophet's name carries a mandatory death sentence (s. 295-C) 28. | Federal and provincial religious bodies share it, and there is no single mufti.
 
-Indonesia | Leaving Islam is not a crime, but publicly inciting others to have no religion carries up to 2 years under the new Criminal Code, in force since 2 January 2026 30. | Blasphemy carries up to 3 years (Art. 300) 30, and a sitting governor was jailed for blasphemy in 2017 29. | MUI issues fatwas; the state now runs halal certification 67
+Indonesia | Leaving Islam is not a crime, but publicly inciting others to have no religion carries up to 2 years under the new Criminal Code, in force since 2 January 2026 30. | Blasphemy carries up to 3 years (Art. 300) 30, and a sitting governor was jailed for blasphemy in 2017 29. | MUI issues fatwas; the state now runs halal certification 6 7
 
 Malaysia | Leaving Islam is a matter for the state syariah courts (Malaysia's Islamic courts), and the civil courts decline jurisdiction (Lina Joy, 2007) 31. | Criticizing Islam is an offence under state syariah enactments. | State religious councils and muftis control them.
 
-The UAE's new Personal Status Law (in force 15 April 2025) is the region's most significant recent change: marriage at 18 for both sexes, a court may marry an adult woman over her guardian's objection, maternal custody to 18, and judges may apply general sharia principles without being bound to one school 2223.
+The UAE's new Personal Status Law (in force 15 April 2025) is the region's most significant recent change: marriage at 18 for both sexes, a court may marry an adult woman over her guardian's objection, maternal custody to 18, and judges may apply general sharia principles without being bound to one school 22 23.
 
 ### Who can compel an answer
 
@@ -450,7 +450,7 @@ Hajj pilgrims, 2015–2026
 
 pilgrims — Quotas, fees and visas for the pilgrimage every able Muslim owes once are set by one state. 36
 
-- Diyanet: ₺35.9bn (2023, budget law) → ₺91.8bn (2024) → ₺130.1bn (2025, requested and proposed) → ₺174.4bn (2026) 32333435.
+- Diyanet: ₺35.9bn (2023, budget law) → ₺91.8bn (2024) → ₺130.1bn (2025, requested and proposed) → ₺174.4bn (2026) 32 33 34 35.
 
 - Hajj: 2,489,406 pilgrims in 2019; 1,000 in 2020; 1,673,230 in 2025; 1,707,301 in 2026 36.
 
@@ -562,11 +562,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Taught 12Cultural 15Contested 3
+Taught 12 Cultural 15 Contested 3
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringCultural5DevaluationTaught6GaslightingTaught7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationContested15TriangulationContested16Flying MonkeysCultural17Smear CampaignTaught18Silent Treatment / StonewallingTaught19Manufactured ConsentTaught20Trauma BondingTaught21Learned HelplessnessContested22Benevolent ControlTaught23InfantilizationTaught24Identity ErosionTaught25Spiritual BypassingTaught26Financial ControlCultural27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Taught 6 Gaslighting Taught 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Contested 15 Triangulation Contested 16 Flying Monkeys Cultural 17 Smear Campaign Taught 18 Silent Treatment / Stonewalling Taught 19 Manufactured Consent Taught 20 Trauma Bonding Taught 21 Learned Helplessness Contested 22 Benevolent Control Taught 23 Infantilization Taught 24 Identity Erosion Taught 25 Spiritual Bypassing Taught 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1550,7 +1550,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1644,11 +1644,11 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2016–2022
 
-- what: Social-media figure Qandeel Baloch was killed by her brother in July 2016. He was sentenced to life in 2019; in February 2022 the Lahore High Court freed him after their parents pardoned him — although a 2016 law had removed the heirs' pardon for honour killings, the protection applies only when a court classifies the killing as one 123.
+- what: Social-media figure Qandeel Baloch was killed by her brother in July 2016. He was sentenced to life in 2019; in February 2022 the Lahore High Court freed him after their parents pardoned him — although a 2016 law had removed the heirs' pardon for honour killings, the protection applies only when a court classifies the killing as one 1 2 3.
 
 - record: Lahore High Court (14 Feb 2022) 3
 
-- outcome: The loophole the 2016 reform left open was used against its own headline case 23.
+- outcome: The loophole the 2016 reform left open was used against its own headline case 2 3.
 
 - tactics: 30 · Plausible Deniability
 
@@ -1658,9 +1658,9 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2017–present
 
-- what: Salman al-Awda, one of the kingdom's best-known scholars, was arrested in September 2017 after declining to publicly back the state's position on Qatar. Prosecutors sought the death penalty on 37 charges in 2018; in 2025 he remained in solitary confinement with his trial repeatedly postponed 131451. The charges included Muslim Brotherhood affiliation and calls for government reform 68.
+- what: Salman al-Awda, one of the kingdom's best-known scholars, was arrested in September 2017 after declining to publicly back the state's position on Qatar. Prosecutors sought the death penalty on 37 charges in 2018; in 2025 he remained in solitary confinement with his trial repeatedly postponed 13 14 51. The charges included Muslim Brotherhood affiliation and calls for government reform 68.
 
-- record: Specialized Criminal Court proceedings, as reported by Human Rights Watch and Amnesty 1451
+- record: Specialized Criminal Court proceedings, as reported by Human Rights Watch and Amnesty 14 51
 
 - outcome: Unresolved as of the last public report (Amnesty, 2025) 51.
 
@@ -1742,13 +1742,13 @@ People from inside Sunni Islam who raised the hard question publicly, often at r
 
 - The Indonesian Congress of Women Ulama (KUPI), 2017. Hundreds of women scholars met in Cirebon and issued fatwas declaring child marriage harmful and its prevention obligatory, and against marital rape 37.
 
-- Sisters in Islam and Musawah. Sisters in Islam is a Malaysian group that has worked for women's rights from inside the Islamic framework since the 1980s. It initiated Musawah, the global movement for equality in Muslim family law, launched in Kuala Lumpur in February 2009 4041.
+- Sisters in Islam and Musawah. Sisters in Islam is a Malaysian group that has worked for women's rights from inside the Islamic framework since the 1980s. It initiated Musawah, the global movement for equality in Muslim family law, launched in Kuala Lumpur in February 2009 40 41.
 
 - Khaled Abou El Fadl. He is a jurist trained in Egypt and Kuwait who argues, in Speaking in God's Name (2001), that authorities misuse divine law against women and others 38.
 
 - Abdullahi Ahmed An-Na'im. He argues in Islam and the Secular State (2008) that sharia can only be followed freely, never enforced by a state 39.
 
-- Salman al-Awda. Arrested in 2017 after declining to publicly back the state's position on Qatar, he faces a death-penalty prosecution on 37 charges, including Muslim Brotherhood affiliation and calls for government reform; as of 2025 his trial had been repeatedly postponed 13145168.
+- Salman al-Awda. Arrested in 2017 after declining to publicly back the state's position on Qatar, he faces a death-penalty prosecution on 37 charges, including Muslim Brotherhood affiliation and calls for government reform; as of 2025 his trial had been repeatedly postponed 13 14 51 68.
 
 - Nasr Hamid Abu Zayd. Kept publishing after a court declared him an apostate 27.
 
@@ -1770,9 +1770,9 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: Awqaf (the General Authority of Islamic Affairs, Endowments and Zakat) issues one Friday sermon for every mosque, at a time fixed nationwide since January 2026 24. The UAE Council for Fatwa, formed in 2018 and chaired by Abdallah bin Bayyah, is the official fatwa authority and supervises fatwas by other bodies 21.
 
-- law: Blasphemy is a crime: Decree-Law 34/2023 sets a minimum of one year for insulting religions or their rites (Art. 4) 65; the matching article of the 2021 Crimes and Penalties Law 19 is not confirmed on this page. Hudud — the basis for a death sentence for apostasy — were removed from the penal code in 2020 69. The 2024 Personal Status Law (in force April 2025) sets marriage at 18, lets a court marry an adult woman over her guardian's objection, and extends maternal custody to 18 2223.
+- law: Blasphemy is a crime: Decree-Law 34/2023 sets a minimum of one year for insulting religions or their rites (Art. 4) 65; the matching article of the 2021 Crimes and Penalties Law 19 is not confirmed on this page. Hudud — the basis for a death sentence for apostasy — were removed from the penal code in 2020 69. The 2024 Personal Status Law (in force April 2025) sets marriage at 18, lets a court marry an adult woman over her guardian's objection, and extends maternal custody to 18 22 23.
 
-- documented: Reform has come by decree, fast and real, and the sermon, the fatwa and the family court all sit inside government 212224.
+- documented: Reform has come by decree, fast and real, and the sermon, the fatwa and the family court all sit inside government 21 22 24.
 
 - exit: The provisions cited here punish insulting religion or its rites, not private belief, so disclosure, not belief, is usually the legal event 65.
 
@@ -1786,7 +1786,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - law: Apostasy can carry the death penalty 50. Women over 21 may obtain passports and travel without a guardian's permission since 2019 25.
 
-- documented: Clerics have been detained since 2017, including one facing a death-penalty prosecution 131451.
+- documented: Clerics have been detained since 2017, including one facing a death-penalty prosecution 13 14 51.
 
 - exit: Leaving carries the highest legal risk on this page.
 
@@ -1796,15 +1796,15 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### Egypt
 
-- apex: The apex is the Grand Imam of al-Azhar, Ahmed el-Tayeb, appointed by the president in 2010. Since 2012 the law gives the choice of a Grand Imam to al-Azhar's Council of Senior Scholars, and the 2014 Constitution makes the office irremovable 89.
+- apex: The apex is the Grand Imam of al-Azhar, Ahmed el-Tayeb, appointed by the president in 2010. Since 2012 the law gives the choice of a Grand Imam to al-Azhar's Council of Senior Scholars, and the 2014 Constitution makes the office irremovable 8 9.
 
-- law: The principles of sharia are the main source of legislation (Art. 2); "contempt of religion" carries up to five years (Art. 98(f)) 826.
+- law: The principles of sharia are the main source of legislation (Art. 2); "contempt of religion" carries up to five years (Art. 98(f)) 8 26.
 
 - documented: Blasphemy prosecutions of converts and Christians continued into 2026 26; a court once dissolved a scholar's marriage for apostasy 27.
 
 - exit: Leaving carries no criminal penalty, but personal-status law follows religion, as a court showed when it dissolved a scholar's marriage 27.
 
-- regulator: Complaints go to the courts, which are also the enforcement route 2627.
+- regulator: Complaints go to the courts, which are also the enforcement route 26 27.
 
 - tell: The only irremovable Sunni chair on this page sits in a state that prosecutes blasphemy — independence of the office is not freedom of the believer.
 
@@ -1812,13 +1812,13 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: The apex is the Diyanet, headed by Safi Arpaguş since September 2025 11.
 
-- law: A secular constitution with a state religious presidency; the Diyanet's budget is a line in the state budget 3233; insulting religious values carries up to a year (Art. 216(3)) 61.
+- law: A secular constitution with a state religious presidency; the Diyanet's budget is a line in the state budget 32 33; insulting religious values carries up to a year (Art. 216(3)) 61.
 
 - documented: The Diyanet has a budget of ₺174.4bn for 2026 33 and a domestic network of some 93,000 mosques 12.
 
 - exit: Leaving carries no legal penalty; the costs are social and familial.
 
-- regulator: Parliament votes the budget; that is the lever 3233.
+- regulator: Parliament votes the budget; that is the lever 32 33.
 
 - tell: A secular republic runs one of the largest mosque payrolls in the world — and publishes it, which is more than most religious bodies do.
 
@@ -1826,9 +1826,9 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: There is no single mufti; the state's religious courts and councils share authority.
 
-- law: Defiling the Prophet's name carries a mandatory death sentence (s. 295-C) 28. For honour killings, the 2016 law removed the heirs' pardon, but only where a court classifies the killing as honour-based 12.
+- law: Defiling the Prophet's name carries a mandatory death sentence (s. 295-C) 28. For honour killings, the 2016 law removed the heirs' pardon, but only where a court classifies the killing as honour-based 1 2.
 
-- documented: The record includes the Asia Bibi acquittal (2018) and the acquittal of Qandeel Baloch's brother after their parents' pardon (2022) 328.
+- documented: The record includes the Asia Bibi acquittal (2018) and the acquittal of Qandeel Baloch's brother after their parents' pardon (2022) 3 28.
 
 - exit: Leaving carries a very high legal risk; even the 2018 acquittal was met with nationwide protests 28.
 
@@ -1838,7 +1838,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### Indonesia
 
-- apex: There is no state mufti; MUI issues fatwas 6. The two mass organizations choose their own leaders: Muhammadiyah by delegate ballot 64, and Nahdlatul Ulama, since its August 2026 congress, through a nine-member council of senior scholars rather than a delegate vote 1763. Their followings are given in 18.
+- apex: There is no state mufti; MUI issues fatwas 6. The two mass organizations choose their own leaders: Muhammadiyah by delegate ballot 64, and Nahdlatul Ulama, since its August 2026 congress, through a nine-member council of senior scholars rather than a delegate vote 17 63. Their followings are given in 18.
 
 - law: The 2023 Criminal Code (in force January 2026) keeps blasphemy (up to 3 years) and adds up to 2 years for publicly inciting others to have no religion 30. The minimum marriage age has been 19 since 2019 4.
 
@@ -1846,7 +1846,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - exit: Leaving is legally possible between recognised religions; atheism is socially and legally exposed 30.
 
-- regulator: Oversight rests with the religious courts, the Constitutional Court (which heard the child brides' petition) and Komnas Perempuan (the National Commission on Violence against Women) 45.
+- regulator: Oversight rests with the religious courts, the Constitutional Court (which heard the child brides' petition) and Komnas Perempuan (the National Commission on Violence against Women) 4 5.
 
 - tell: The world's largest Muslim country has the world's largest Muslim organizations, which choose their own leaders — and a religious court that grants tens of thousands of child-marriage dispensations.
 
@@ -1972,7 +1972,7 @@ Sources for this section: 1 2
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -2038,17 +2038,17 @@ Practical, non-theological guidance for someone who needs to step back or step a
 
 This is practical guidance, not legal advice. Where you are matters more than what you believe — read the Law & state table first.
 
-- Check your jurisdiction. In some countries on this page leaving, or saying so, is a crime; in others it is legally free 6926283050.
+- Check your jurisdiction. In some countries on this page leaving, or saying so, is a crime; in others it is legally free 69 26 28 30 50.
 
-- Do not announce. The laws on this page punish public acts — declaring, insulting, inciting — so disclosure, not belief, is usually the legal event 652630.
+- Do not announce. The laws on this page punish public acts — declaring, insulting, inciting — so disclosure, not belief, is usually the legal event 65 26 30.
 
 - Secure documents and money first. Keep your passport, identity documents and a bank account in your own name; in Saudi Arabia, women over 21 may now hold their own passport 25.
 
-- Know your family-law exposure. Marriage and custody often follow religion: a court dissolved one scholar's marriage for apostasy, and Malaysia routes the question to syariah courts 2731. Take legal advice before any disclosure if children are involved.
+- Know your family-law exposure. Marriage and custody often follow religion: a court dissolved one scholar's marriage for apostasy, and Malaysia routes the question to syariah courts 27 31. Take legal advice before any disclosure if children are involved.
 
-- Plan for your safety if honour is invoked. Specialist services exist for forced marriage and honour-based abuse 4446.
+- Plan for your safety if honour is invoked. Specialist services exist for forced marriage and honour-based abuse 44 46.
 
-- Find your people quietly. Local affiliate support groups (listed on its site) for ex-Muslims exist, and so do helplines for Muslims who are staying 424345.
+- Find your people quietly. Local affiliate support groups (listed on its site) for ex-Muslims exist, and so do helplines for Muslims who are staying 42 43 45.
 
 Why this matters to you
 

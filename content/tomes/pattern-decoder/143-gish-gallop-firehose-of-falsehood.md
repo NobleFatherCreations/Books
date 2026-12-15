@@ -5,7 +5,7 @@ chapter: 143
 title: "Gish Gallop / Firehose of Falsehood"
 slug: "gish-gallop-firehose-of-falsehood"
 source_html: "instruments/playbook/site/gish-gallop-firehose-of-falsehood.html"
-word_count: 1127
+word_count: 1134
 key_concepts: ["What is Gish Gallop / Firehose of Falsehood?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Too many claims to answer
 
 Station 24 of 46 on the Twisting what is real line.
 
-Code T 24Stage: ConfuseStandard tactic T152
+Code T 24 Stage: Confuse Standard tactic T152
 
 ## What is Gish Gallop / Firehose of Falsehood?
 
@@ -146,12 +146,12 @@ It buries the real subject under a pile of claims. Priming / Narrative Seeding s
 
 A gallop is loud and happens in the moment. Credibility Theft discounts you as a witness to what happened, whereas a gallop leaves you unable to keep up.
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Priming / Narrative SeedingGiving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
+Priming / Narrative Seeding Giving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Burden of Proof Shifting / SealioningPressing someone again and again, in a polite tone, to produce evidence or explanation. It wears them out and does not…
+Burden of Proof Shifting / Sealioning Pressing someone again and again, in a polite tone, to produce evidence or explanation. It wears them out and does not…
 
-Cognitive OverloadBurying someone in more information, steps or demands than they can take in, so they cannot judge a decision clearly.
+Cognitive Overload Burying someone in more information, steps or demands than they can take in, so they cannot judge a decision clearly.

@@ -5,7 +5,7 @@ chapter: 1
 title: "Fifty Trillion Dollars"
 slug: "fifty-trillion-dollars"
 source_html: "library/fracture/fifty-trillion-dollars.html"
-word_count: 6303
+word_count: 6306
 key_concepts: ["In plain words","Cold Open","The Number","Five Tiers, One Beneficiary","30 Pipelines","Why You Were Not Told","What Has Been Done Before","What This Series Will Do"]
 media_cue: null
 ---
@@ -408,8 +408,8 @@ All 195 sources for the series
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

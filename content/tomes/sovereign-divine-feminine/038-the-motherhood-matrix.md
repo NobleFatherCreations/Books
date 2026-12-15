@@ -5,7 +5,7 @@ chapter: 38
 title: "The Motherhood Matrix"
 slug: "the-motherhood-matrix"
 source_html: "library/feminine/the-motherhood-matrix.html"
-word_count: 1466
+word_count: 1469
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","O — Orient — Return to facts & pattern"]
 media_cue: null
 ---
@@ -390,8 +390,8 @@ Your child needs you free-free from shame economies, free from maternal gatekeep
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

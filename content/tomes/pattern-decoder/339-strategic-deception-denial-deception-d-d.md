@@ -5,7 +5,7 @@ chapter: 339
 title: "Strategic Deception (Denial & Deception / D&D)"
 slug: "strategic-deception-denial-deception-d-d"
 source_html: "instruments/playbook/site/strategic-deception-denial-deception-d-d.html"
-word_count: 1040
+word_count: 1048
 key_concepts: ["What is Strategic Deception (Denial & Deception / D&D)?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Hiding the real and showing the fake
 
 Station 15 of 25 on the Groups, cults and propaganda line.
 
-Code M 15Pattern
+Code M 15 Pattern
 
 ## What is Strategic Deception (Denial & Deception / D&D)?
 
@@ -36,9 +36,9 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Strategic Deception (Denial & Deception / D&D) is a combination of tactics used together. It is made of these tactics:
 
-Information ControlNarrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
+Information Control Narrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
 
-LyingSaying something the speaker knows to be untrue so that another person will believe it and act on it.
+Lying Saying something the speaker knows to be untrue so that another person will believe it and act on it.
 
 ## Signs it might be this
 
@@ -150,12 +150,12 @@ Agent of Influence Operations uses a credible voice to carry a message. Deceptio
 
 PSYOP Message Framing shapes how people feel about a message. Strategic deception is about hiding what is real and showing a false picture.
 
-Honey TrappingUsing a romantic or sexual relationship as cover for an intelligence aim, like getting secrets, recruiting someone, or…
+Honey Trapping Using a romantic or sexual relationship as cover for an intelligence aim, like getting secrets, recruiting someone, or…
 
-Agent of Influence OperationsA public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
+Agent of Influence Operations A public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-False Flag OperationsArranging an event to look like another group’s work, so a response seems justified or the blamed party is harmed.
+False Flag Operations Arranging an event to look like another group’s work, so a response seems justified or the blamed party is harmed.
 
-Half-Truth FramingChoosing and arranging statements that are each true so that the listener ends up with a false overall picture.
+Half-Truth Framing Choosing and arranging statements that are each true so that the listener ends up with a false overall picture.

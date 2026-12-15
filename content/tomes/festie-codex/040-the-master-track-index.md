@@ -5,7 +5,7 @@ chapter: 40
 title: "The Master Track Index"
 slug: "the-master-track-index"
 source_html: "library/wook/the-master-track-index.html"
-word_count: 2287
+word_count: 2290
 key_concepts: ["In plain words","SET ONE — KNOW THE PATTERN","Chapter 1","SET TWO — READ THE ROOM","ENCORE — PROTECT THE MAGIC","Keep reading in the library"]
 media_cue: null
 ---
@@ -440,8 +440,8 @@ No Tracks. Five pillars instead — The Known Perimeter, The Vetted Community, T
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -5,7 +5,7 @@ chapter: 33
 title: "Tibetan Buddhism"
 slug: "tibetan-buddhism"
 source_html: "library/faith/tibetan-buddhism.html"
-word_count: 18952
+word_count: 19091
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Tibetan Buddhism is, who sits at the top, 
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial
+- Safeguarding policy Partial
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordPartial
+- Replies on record Partial
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "The Dalai Lama is chosen by a recognition ritual controlled by the predecessor's own trust", and to who can remove its holder, "Nobody can remove him. The office is located in the man". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay or a written removal procedure. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "The Dalai Lama is chosen by a recognition ritual controlled by the predecessor's own trust", and to who can remove its holder, "Nobody can remove him. The office is located in the man". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay or a written removal procedure. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At night he lies in a small cold room and thinks about a report that was publish
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -128,7 +128,7 @@ Samaya forbids criticizing the lama. Who wrote the exemption for the lama's own 
 
 They say | The record shows | Receipt
 
-Criticizing the guru (the student's root teacher) breaks samaya and endangers you. | The Dalai Lama has publicly told students to expose abusive teachers: after a 1993 meeting with him, Western teachers agreed that a student should confront an abusive teacher and, if he does not reform, make the conduct public, and in a later talk the Dalai Lama said such teachers' names should be published 518. | LEADERSHIP STATEMENT
+Criticizing the guru (the student's root teacher) breaks samaya and endangers you. | The Dalai Lama has publicly told students to expose abusive teachers: after a 1993 meeting with him, Western teachers agreed that a student should confront an abusive teacher and, if he does not reform, make the conduct public, and in a later talk the Dalai Lama said such teachers' names should be published 5 18. | LEADERSHIP STATEMENT
 
 ### One cost of leaving, beside its denial
 
@@ -146,7 +146,7 @@ The answer. And the two central abuse findings came from investigations the orga
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Samaya forbids criticizing the lama. Who wrote the exemption for the lama's own conduct — and where is it published? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Samaya forbids criticizing the lama. Who wrote the exemption for the lama's own conduct — and where is it published? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -160,13 +160,13 @@ Tibetan Buddhism is Vajrayana (tantric) Buddhism of the Tibetan cultural world a
 
 Healthy practice here looks like the Dalai Lama's own public statements that students should expose abusive teachers, sanghas that commissioned and published independent investigations, and reform teachers who make ethics a prerequisite to tantra 5.
 
-Some of that standard is already on the record. In December 2016 the Dalai Lama awarded the geshema (the highest Gelug monastic degree) to 20 nuns, the first awarded to Tibetan nuns 6. The UK charity of Rigpa files public accounts 10. The Rigpa and Shambhala investigations were commissioned by the organizations themselves 12. Each is recorded here as credit.
+Some of that standard is already on the record. In December 2016 the Dalai Lama awarded the geshema (the highest Gelug monastic degree) to 20 nuns, the first awarded to Tibetan nuns 6. The UK charity of Rigpa files public accounts 10. The Rigpa and Shambhala investigations were commissioned by the organizations themselves 1 2. Each is recorded here as credit.
 
 Sources for this section: 1 2 5 6 10
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -184,27 +184,27 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 7th–9th c. CEBuddhism enters Tibet under royal sponsorship; Padmasambhava traditionImported religion allied to monarchy from the outset.
+- 7th–9th c. CE Buddhism enters Tibet under royal sponsorship; Padmasambhava tradition Imported religion allied to monarchy from the outset.
 
-- 11th–15th c.Second diffusion; Sakya, Kagyu, Nyingma, and later Gelug schools formCompeting monastic institutions with land, tenants, and armies.
+- 11th–15th c. Second diffusion; Sakya, Kagyu, Nyingma, and later Gelug schools form Competing monastic institutions with land, tenants, and armies.
 
-- 13th c.Tulku (reincarnate lama) system begins with the Karmapa lineProperty and authority now pass through recognized rebirth — an institution unique in world religion.
+- 13th c. Tulku (reincarnate lama) system begins with the Karmapa line Property and authority now pass through recognized rebirth — an institution unique in world religion.
 
-- 1642–1950Fifth Dalai Lama establishes Gaden Phodrang (the Dalai Lamas' governing institution); monastic government of TibetClergy govern a state; monasteries hold estates and serf-like labor obligations. ACADEMIC SOURCE
+- 1642–1950 Fifth Dalai Lama establishes Gaden Phodrang (the Dalai Lamas' governing institution); monastic government of Tibet Clergy govern a state; monasteries hold estates and serf-like labor obligations. ACADEMIC SOURCE
 
-- 1950–1959Chinese annexation; 1959 uprising; Dalai Lama flees to IndiaThe institution is severed from its territory and its economy.
+- 1950–1959 Chinese annexation; 1959 uprising; Dalai Lama flees to India The institution is severed from its territory and its economy.
 
-- 1960s–1980sExile reconstruction; first Western transmission (Trungpa, Sogyal, and others)Tantric guru relationships transplanted into cultures with no communal checks.
+- 1960s–1980s Exile reconstruction; first Western transmission (Trungpa, Sogyal, and others) Tantric guru relationships transplanted into cultures with no communal checks.
 
-- 1966–1976Cultural Revolution devastates Tibetan monasteriesCatastrophic external persecution — the context every internal critique must hold alongside.
+- 1966–1976 Cultural Revolution devastates Tibetan monasteries Catastrophic external persecution — the context every internal critique must hold alongside.
 
-- 1995Beijing detains the Dalai Lama's recognized Panchen Lama (the second-ranking lama of the Gelug school); installs its ownThe state seizes the recognition machinery itself. GOVERNMENT REPORT
+- 1995 Beijing detains the Dalai Lama's recognized Panchen Lama (the second-ranking lama of the Gelug school); installs its own The state seizes the recognition machinery itself. GOVERNMENT REPORT
 
-- 2007PRC State Administration for Religious Affairs Order No. 5 requires government approval for reincarnationsA government legislates who may be reborn. OFFICIAL POLICY
+- 2007 PRC State Administration for Religious Affairs Order No. 5 requires government approval for reincarnations A government legislates who may be reborn. OFFICIAL POLICY
 
-- 2011–presentDalai Lama's succession statements; Beijing insists on its own approvalThe next succession is a live geopolitical contest over sacred authority.
+- 2011–present Dalai Lama's succession statements; Beijing insists on its own approval The next succession is a live geopolitical contest over sacred authority.
 
-- 2017–2019Independent investigations find abuse by Sogyal Rinpoche (founder of Rigpa, 2018) and sexual misconduct by Sakyong Mipham (head of Shambhala, 2019)The Rigpa report records samaya as a pressure to stay silent; the Shambhala report records a power imbalance. INVESTIGATIVE REPORT
+- 2017–2019 Independent investigations find abuse by Sogyal Rinpoche (founder of Rigpa, 2018) and sexual misconduct by Sakyong Mipham (head of Shambhala, 2019) The Rigpa report records samaya as a pressure to stay silent; the Shambhala report records a power imbalance. INVESTIGATIVE REPORT
 
 ### Moments in the room
 
@@ -246,13 +246,13 @@ School | Where authority sits | On this page's questions
 
 Gelug | Authority sits with the Dalai Lama, whose school this is and whose Gaden Phodrang institution dates from 1642 8 | The Dalai Lama says the Gaden Phodrang Trust alone will recognize his successor (2025) 4
 
-Kagyu | Authority sits with the Karmapa, whose line is the first reincarnation (tulku) line, from the 13th century 8 | Two rival Karmapas were recognized, in 1992 and 1994 821
+Kagyu | Authority sits with the Karmapa, whose line is the first reincarnation (tulku) line, from the 13th century 8 | Two rival Karmapas were recognized, in 1992 and 1994 8 21
 
-Nyingma | Authority sits with lamas and lineages, and this is the school of Rigpa's founder 110 | An independent investigation into Rigpa took place in 2018 1
+Nyingma | Authority sits with lamas and lineages, and this is the school of Rigpa's founder 1 10 | An independent investigation into Rigpa took place in 2018 1
 
 Sakya | Authority sits with the Sakya throne-holder 8 | —
 
-Western organizations | Authority sits with a founding teacher and a board, as in Rigpa, Shambhala and others 12 | Independent investigations found misconduct in both 12
+Western organizations | Authority sits with a founding teacher and a board, as in Rigpa, Shambhala and others 1 2 | Independent investigations found misconduct in both 1 2
 
 Why this matters to you
 
@@ -336,7 +336,7 @@ Country | What the law does | The accountability question
 
 China | Order No. 5 (2007) requires state approval for the recognition of reincarnated lamas 3 | The Panchen Lama recognized by the Dalai Lama was taken with his family in 1995, aged six, and has not been seen since 7
 
-United States | The Tibetan Policy and Support Act (2020) makes it US policy that succession is for Tibetan Buddhists alone, and authorizes sanctions on Chinese officials who interfere 1213 | —
+United States | The Tibetan Policy and Support Act (2020) makes it US policy that succession is for Tibetan Buddhists alone, and authorizes sanctions on Chinese officials who interfere 12 13 | —
 
 United Kingdom | Charity law applies to registered dharma organizations 11 | The Charity Commission permanently removed a Rigpa trustee in 2019 for failing to act on allegations of abuse 11
 
@@ -540,11 +540,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 1Taught 17Cultural 12
+Documented 1 Taught 17 Cultural 12
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringTaught5DevaluationTaught6GaslightingTaught7Double BindTaught8Intermittent ReinforcementTaught9Moving the GoalpostsTaught10Strategic AmbiguityTaught11ProjectionTaught12DARVODocumented13Normalization / DesensitizationTaught14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentTaught20Trauma BondingTaught21Learned HelplessnessTaught22Benevolent ControlTaught23InfantilizationTaught24Identity ErosionCultural25Spiritual BypassingTaught26Financial ControlTaught27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Taught 6 Gaslighting Taught 7 Double Bind Taught 8 Intermittent Reinforcement Taught 9 Moving the Goalposts Taught 10 Strategic Ambiguity Taught 11 Projection Taught 12 DARVO Documented 13 Normalization / Desensitization Taught 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Taught 20 Trauma Bonding Taught 21 Learned Helplessness Taught 22 Benevolent Control Taught 23 Infantilization Taught 24 Identity Erosion Cultural 25 Spiritual Bypassing Taught 26 Financial Control Taught 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1424,7 +1424,7 @@ Direct, checkable comparisons: a public statement on one side, the documented re
 
 They say | The record shows | Receipt
 
-Criticizing the guru breaks samaya and endangers you. | The Dalai Lama has publicly told students to expose abusive teachers: after a 1993 meeting with him, Western teachers agreed that a student should confront an abusive teacher and, if he does not reform, make the conduct public, and in a later talk the Dalai Lama said such teachers' names should be published 518. | LEADERSHIP STATEMENT
+Criticizing the guru breaks samaya and endangers you. | The Dalai Lama has publicly told students to expose abusive teachers: after a 1993 meeting with him, Western teachers agreed that a student should confront an abusive teacher and, if he does not reform, make the conduct public, and in a later talk the Dalai Lama said such teachers' names should be published 5 18. | LEADERSHIP STATEMENT
 
 These were cultural misunderstandings between Tibetan teachers and Western students. | Both investigations were conducted by Western firms at the organizations' own request and found abuse. | INVESTIGATIVE REPORT
 
@@ -1540,7 +1540,7 @@ Six groups carry the cost.
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1696,7 +1696,7 @@ Before you read
 
 People from inside Tibetan Buddhism who raised the hard question publicly, often at real cost. They answer the objection that criticism only ever comes from outsiders.
 
-- The Rigpa students. Their complaints led to the 2018 investigation and the Charity Commission's inquiry 111.
+- The Rigpa students. Their complaints led to the 2018 investigation and the Charity Commission's inquiry 1 11.
 
 - The Dalai Lama in 1993. He told Western teachers that students should speak to an abusive teacher and, if that fails, make the behaviour public 5.
 
@@ -1732,7 +1732,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### India (exile)
 
-- apex: The apex is the Dalai Lama and the Central Tibetan Administration (the Tibetan government in exile) 46.
+- apex: The apex is the Dalai Lama and the Central Tibetan Administration (the Tibetan government in exile) 4 6.
 
 - law: Indian law applies.
 
@@ -1750,7 +1750,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - law: Charity law applies 11.
 
-- documented: The documented events are the Rigpa inquiry and the trustee's removal 111.
+- documented: The documented events are the Rigpa inquiry and the trustee's removal 1 11.
 
 - exit: Exit is legally free.
 
@@ -1858,7 +1858,7 @@ The say-do table sets "Criticizing the guru breaks samaya and endangers you" bes
 
 ### In closing
 
-The Dalai Lama himself has told students to expose abusive teachers: he told Western teachers to make the conduct public, and in a later talk said their names should be published 518. That instruction comes from the summit of your own tradition, which means anyone telling you that silence is devotion is contradicting the authority they claim to serve.
+The Dalai Lama himself has told students to expose abusive teachers: he told Western teachers to make the conduct public, and in a later talk said their names should be published 5 18. That instruction comes from the summit of your own tradition, which means anyone telling you that silence is devotion is contradicting the authority they claim to serve.
 
 You can keep the practice, the deity, the whole beautiful apparatus of mind training, and refuse a specific man's access to your body, your money, and your silence. Ethics precede tantra in the tradition's own sequence. Someone taught you to invert that order, and it was not the Buddha.
 
@@ -1866,7 +1866,7 @@ Sources for this section: 1 2 5 18
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1934,7 +1934,7 @@ Practical guidance, not legal advice.
 
 - The Dalai Lama's own advice to students of abusive teachers was to speak up and, if that fails, make it public 5.
 
-- Find support through the organizations listed in section 25 141516.
+- Find support through the organizations listed in section 25 14 15 16.
 
 Why this matters to you
 

@@ -5,7 +5,7 @@ chapter: 438
 title: "The False Narrative"
 slug: "fractal2-entertainment-the-false-narrative"
 source_html: "library/fractal2/site/fractal2/entertainment/the-false-narrative.html"
-word_count: 2649
+word_count: 2656
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Reality Distortion & Perception Control · 7 tactics
 
 in the music and entertainment industry
 
-- False Framingstage 4
+- False Framing stage 4
 
-- Smear Campaignstage 5
+- Smear Campaign stage 5
 
-- Reputation Poisoningstage 5
+- Reputation Poisoning stage 5
 
-- Social Proofstage 4
+- Social Proof stage 4
 
-- GaslightingPattern Decoder
+- Gaslighting Pattern Decoder
 
-- Repetition as Truthstage 4
+- Repetition as Truth stage 4
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
 Quick read 4 min · full pattern 11 min
 

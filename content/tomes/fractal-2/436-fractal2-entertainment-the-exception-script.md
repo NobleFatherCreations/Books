@@ -5,7 +5,7 @@ chapter: 436
 title: "The Exception Script"
 slug: "fractal2-entertainment-the-exception-script"
 source_html: "library/fractal2/site/fractal2/entertainment/the-exception-script.html"
-word_count: 2924
+word_count: 2930
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Specialized Exploitation · 6 tactics
 
 in the music and entertainment industry
 
-- Love Bombingstage 1
+- Love Bombing stage 1
 
-- Exclusive Meaningstage 1
+- Exclusive Meaning stage 1
 
-- Manufactured Destinystage 1
+- Manufactured Destiny stage 1
 
-- Future Fakingstage 2
+- Future Faking stage 2
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Comparative Devaluationstage 3
+- Comparative Devaluation stage 3
 
 Quick read 5 min · full pattern 11 min
 

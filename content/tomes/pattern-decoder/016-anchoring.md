@@ -5,7 +5,7 @@ chapter: 16
 title: "Anchoring"
 slug: "anchoring"
 source_html: "instruments/playbook/site/anchoring.html"
-word_count: 972
+word_count: 979
 key_concepts: ["What is Anchoring?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A first number that skews the rest
 
 Station 26 of 53 on the Guilt, pressure and fear line.
 
-Code G 26Stage: HookStandard tactic T052
+Code G 26 Stage: Hook Standard tactic T052
 
 ## What is Anchoring?
 
@@ -140,12 +140,12 @@ A False Dilemma limits your choices to two. An anchor leaves your choices open b
 
 Sunk Cost Exploitation uses what you have already spent to keep you in. An anchor works on the very first figure you hear, before you have spent anything.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-False DilemmaSaying there are only two possible answers when more exist, so the person feels pushed toward one.
+False Dilemma Saying there are only two possible answers when more exist, so the person feels pushed toward one.
 
-Sunk Cost ExploitationPointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
+Sunk Cost Exploitation Pointing to the time, money or effort already spent as a reason you cannot stop, change course or leave now.
 
-Door-in-the-FaceMaking a big request that is likely to be refused so that the smaller request that follows seems modest and hard to…
+Door-in-the-Face Making a big request that is likely to be refused so that the smaller request that follows seems modest and hard to…
 
-Bait and SwitchPromising or advertising an appealing deal, then swapping in a worse one after the person has committed or given…
+Bait and Switch Promising or advertising an appealing deal, then swapping in a worse one after the person has committed or given…

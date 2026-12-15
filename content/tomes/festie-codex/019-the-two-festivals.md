@@ -5,7 +5,7 @@ chapter: 19
 title: "The Two Festivals"
 slug: "the-two-festivals"
 source_html: "library/wook/the-two-festivals.html"
-word_count: 11182
+word_count: 11185
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Second Look","Track 01: The Two Tents"]
 media_cue: null
 ---
@@ -734,8 +734,8 @@ Chapter 15
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

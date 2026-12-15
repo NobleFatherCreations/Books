@@ -5,7 +5,7 @@ chapter: 270
 title: "When Someone Is in Trouble"
 slug: "safe-when-someone-is-in-trouble"
 source_html: "library/festival/safe-when-someone-is-in-trouble.html"
-word_count: 629
+word_count: 632
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — The 60-Second Overdose Response Protocol","The Move","Say This"]
 media_cue: null
 ---
@@ -90,8 +90,8 @@ Back to the S.A.F.E. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

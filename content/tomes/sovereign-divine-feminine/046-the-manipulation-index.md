@@ -5,7 +5,7 @@ chapter: 46
 title: "Appendix C — The Manipulation Index"
 slug: "the-manipulation-index"
 source_html: "library/feminine/the-manipulation-index.html"
-word_count: 2501
+word_count: 2504
 key_concepts: ["In plain words","PART 1 - PLAIN LANGUAGE","PART 2 - PLAIN LANGUAGE","PART 3 - PLAIN LANGUAGE","PART 4 - REVERSE TRANSLATOR (SYSTEM SPEAK → PLAIN ENGLISH)","PART 5 - TEMPLATES YOU CAN COPY/PASTE","PART 6 - COMMON MISTAKES (AND HOW TO FIX THEM)","Keep reading in the library"]
 media_cue: null
 ---
@@ -876,8 +876,8 @@ You need language that protects your reality in systems that reward documentatio
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

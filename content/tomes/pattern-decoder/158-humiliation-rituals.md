@@ -5,7 +5,7 @@ chapter: 158
 title: "Humiliation Rituals"
 slug: "humiliation-rituals"
 source_html: "instruments/playbook/site/humiliation-rituals.html"
-word_count: 1199
+word_count: 1206
 key_concepts: ["Safety first","What is Humiliation Rituals?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 24 of 25 on the Groups, cults and propaganda line.
 
-Code M 24Stage: DiscardStandard tactic T306
+Code M 24 Stage: Discard Standard tactic T306
 
 ## Safety first
 
@@ -150,15 +150,15 @@ Forced Submission centers on getting an apology or confession from one person. A
 
 A Smear Campaign spreads claims about a person to others, whereas here the audience watches the act itself.
 
-Public ExposureSomeone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
+Public Exposure Someone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
 
-Overcorrection DemandsOvercorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
+Overcorrection Demands Overcorrection demands ask for a far larger apology, payment or gesture than a small lapse needs, so repair follows…
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-Forced Confession / Self-Criticism RitualsRequired, repeated sharing of faults, doubts or past wrongs with the group, which brings shame and gives the group…
+Forced Confession / Self-Criticism Rituals Required, repeated sharing of faults, doubts or past wrongs with the group, which brings shame and gives the group…
 
-Group ConsolidationPublicly punishing one person harshly enough that everyone watching learns what disagreement will cost them.
+Group Consolidation Publicly punishing one person harshly enough that everyone watching learns what disagreement will cost them.
 
 ## Where this comes up in the books
 

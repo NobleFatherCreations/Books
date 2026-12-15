@@ -5,7 +5,7 @@ chapter: 299
 title: "Repetition as Truth"
 slug: "repetition-as-truth"
 source_html: "instruments/playbook/site/repetition-as-truth.html"
-word_count: 997
+word_count: 1003
 key_concepts: ["What is Repetition as Truth?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 1 of 46 on the Twisting what is real line.
 
-Code T 01Stage: ConfuseStandard tactic T158
+Code T 01 Stage: Confuse Standard tactic T158
 
 ## What is Repetition as Truth?
 
@@ -136,13 +136,13 @@ Gaslighting flatly denies what you saw or remember. This tactic states a claim, 
 
 Selective Memory leaves things out as though forgotten, but repetition keeps pressing one thing forward. Countering contradicts your account on the spot, while this works slowly, by wearing a line into familiarity.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Labeling as Identity WarfareOthers pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
+Labeling as Identity Warfare Others pin a fixed defect label on a person, such as ‘the difficult one’, until everything that person does is read…
 
-Gish Gallop / Firehose of FalsehoodOverwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
+Gish Gallop / Firehose of Falsehood Overwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
 
 ## Where this comes up in the books
 

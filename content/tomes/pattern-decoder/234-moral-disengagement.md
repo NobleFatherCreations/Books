@@ -5,7 +5,7 @@ chapter: 234
 title: "Moral Disengagement"
 slug: "moral-disengagement"
 source_html: "instruments/playbook/site/moral-disengagement.html"
-word_count: 1229
+word_count: 1239
 key_concepts: ["Safety first","What is Moral Disengagement?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 37 of 46 on the Twisting what is real line.
 
-Code T 37Stage: ConfuseStandard tactic T178
+Code T 37 Stage: Confuse Standard tactic T178
 
 ## Safety first
 
@@ -146,18 +146,18 @@ Moral Disengagement can include saying you deserved it, but its center is the ac
 
 Weaponized Therapy-Speak, Credibility Theft, Accountability Evasion via Diagnosis / Trash-Can Diagnosis and Preemptive Accusation / Complaint Weaponization each turn attention to you or to labels. Moral Disengagement keeps attention on the act and explains it away.
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
-Authority HijackAuthority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
+Authority Hijack Authority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
-Role Reversal TrapsSomeone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
+Role Reversal Traps Someone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
 
-Weaponized Therapy-SpeakUsing therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
+Weaponized Therapy-Speak Using therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…

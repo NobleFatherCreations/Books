@@ -5,7 +5,7 @@ chapter: 28
 title: "The pipeline"
 slug: "the-pipeline"
 source_html: "library/loop/index.html#BODIES[27]"
-word_count: 691
+word_count: 692
 key_concepts: ["The gradient","What arrives with the content","The shape is the same everywhere","The honest limits","For someone watching this happen to a person they love"]
 media_cue: null
 ---
@@ -22,7 +22,7 @@ The direction is set by the metric. More activating content generally outperform
 
 That is what makes it invisible from inside. There is never a moment where you are asked to accept something outrageous. You are offered something slightly more than the last thing, at a point where the last thing has already become ordinary.
 
-The mechanism is not persuasion. It is the steady relocation of what counts as moderate, achieved by moving the surrounding material rather than by arguing with you.*Appendix C sorts every major claim in this book as well-evidenced, contested, or this book’s own inference — including this one.
+The mechanism is not persuasion. It is the steady relocation of what counts as moderate, achieved by moving the surrounding material rather than by arguing with you.* Appendix C sorts every major claim in this book as well-evidenced, contested, or this book’s own inference — including this one.
 
 ### What arrives with the content
 

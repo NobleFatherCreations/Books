@@ -5,7 +5,7 @@ chapter: 288
 title: "Process Exhaustion"
 slug: "process-exhaustion"
 source_html: "instruments/playbook/site/process-exhaustion.html"
-word_count: 1069
+word_count: 1075
 key_concepts: ["What is Process Exhaustion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 1 of 61 on the Work, school and systems line.
 
-Code S 01Stage: ControlStandard tactic T214
+Code S 01 Stage: Control Standard tactic T214
 
 ## What is Process Exhaustion?
 
@@ -144,13 +144,13 @@ Pressure to Sign squeezes time down to nothing, while process exhaustion stretch
 
 Legal/Administrative Threats mention an authority as a warning. This tactic needs nothing said aloud, because the steps themselves wear you down.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
 ## Where this comes up in the books
 

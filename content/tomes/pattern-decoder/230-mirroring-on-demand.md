@@ -5,7 +5,7 @@ chapter: 230
 title: "Mirroring-on-Demand"
 slug: "mirroring-on-demand"
 source_html: "instruments/playbook/site/mirroring-on-demand.html"
-word_count: 1008
+word_count: 1014
 key_concepts: ["What is Mirroring-on-Demand?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Copying your likes to seem a perfect match
 
 Station 22 of 31 on the Love that hooks you line.
 
-Code L 22Stage: IdealizeStandard tactic T013
+Code L 22 Stage: Idealize Standard tactic T013
 
 ## What is Mirroring-on-Demand?
 
@@ -146,13 +146,13 @@ Exclusive Meaning states outright that you are understood like no one else, whil
 
 Mirroring does the opposite, by leaving you sure you are perfectly matched.
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Exclusive MeaningClaiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
+Exclusive Meaning Claiming that only this one person truly understands you. Gradually, everyone else in your life seems less worthy of…
 
-NeggingSlipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
+Negging Slipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
 
-CatfishingBuilding an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
+Catfishing Building an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
 
 ## Where this comes up in the books
 

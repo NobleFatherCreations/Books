@@ -5,7 +5,7 @@ chapter: 10
 title: "Algorithmic Manipulation"
 slug: "algorithmic-manipulation"
 source_html: "instruments/playbook/site/algorithmic-manipulation.html"
-word_count: 1125
+word_count: 1133
 key_concepts: ["What is Algorithmic Manipulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Hidden feed rules that steer your mood
 
 Station 7 of 25 on the Online and technology line.
 
-Code O 07Stage: ControlStandard tactic T274
+Code O 07 Stage: Control Standard tactic T274
 
 ## What is Algorithmic Manipulation?
 
@@ -144,17 +144,17 @@ Context Poisoning corrupts the underlying material that is stored or trained on.
 
 Synthetic Persona Networks supply fake voices, but algorithmic steering can run entirely on real posts by real people.
 
-Dark Patterns (AI-Adaptive)Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
+Dark Patterns (AI-Adaptive) Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
 
-Context PoisoningPlanting misleading or tampered material in shared information sources, or in AI training data, so that later readers…
+Context Poisoning Planting misleading or tampered material in shared information sources, or in AI training data, so that later readers…
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Algorithmic Targeting of Vulnerable PopulationsFinding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
+Algorithmic Targeting of Vulnerable Populations Finding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
 
-Echo Chamber ConstructionArranging what another person reads, hears and talks about so they mostly meet one view and see every other source as…
+Echo Chamber Construction Arranging what another person reads, hears and talks about so they mostly meet one view and see every other source as…
 
-Gish Gallop / Firehose of FalsehoodOverwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
+Gish Gallop / Firehose of Falsehood Overwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
 
 ## Where this comes up in the books
 

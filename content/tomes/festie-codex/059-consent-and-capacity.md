@@ -5,7 +5,7 @@ chapter: 59
 title: "Consent and Capacity: The Quick Reference"
 slug: "consent-and-capacity"
 source_html: "library/wook/consent-and-capacity.html"
-word_count: 241
+word_count: 244
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -60,8 +60,8 @@ The door is always open.
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

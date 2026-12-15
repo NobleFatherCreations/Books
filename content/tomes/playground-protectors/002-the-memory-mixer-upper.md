@@ -5,18 +5,18 @@ chapter: 2
 title: "THE MEMORY MIXER-UPPER"
 slug: "the-memory-mixer-upper"
 source_html: "library/children/the-memory-mixer-upper.html"
-word_count: 1797
+word_count: 1806
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🌀WORLD 1 · MISSION 01
+🌀 WORLD 1 · MISSION 01
 
 # THE MEMORY MIXER-UPPER
 
 A Guide to the “That Didn’t Happen” Trick
 
-In this mission:ShaelaFurbie
+In this mission: Shaela Furbie
 
 For grown-ups, also known as: gaslighting, denial, "that never happened"
 
@@ -86,7 +86,7 @@ The trick works best on kind, self-aware people — the kind who are always will
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Denial — “That didn’t happen / I never said that.”
+TRICKY MOVE Move #1: The Denial — “That didn’t happen / I never said that.”
 
 POWER-UP!
 
@@ -102,7 +102,7 @@ Say this
 
 That’s it. You’re not saying they’re lying (even if they are). You’re not getting pulled into a debate about who has the better memory. You’re just stating what you know.
 
-TRICKY MOVEMove #2: The Feeling Dismiss — “You’re overreacting / being too sensitive.”
+TRICKY MOVE Move #2: The Feeling Dismiss — “You’re overreacting / being too sensitive.”
 
 POWER-UP!
 
@@ -116,7 +116,7 @@ Say this
 
 “I’m not overreacting — I’m letting you know how I feel. The feeling is real even if we remember things differently.”
 
-TRICKY MOVEMove #3: The Fog Throw — “Maybe you lent it to someone else and forgot? / I think you’re confused.”
+TRICKY MOVE Move #3: The Fog Throw — “Maybe you lent it to someone else and forgot? / I think you’re confused.”
 
 POWER-UP!
 
@@ -214,12 +214,12 @@ Do this three times this week. Not because you think someone is going to Memory 
 
 Parent and child: Think of a time when you were sure about something — a memory, a promise, something that happened — and someone told you that you were wrong. How did it feel? Did you stay confident in what you remembered, or did you start to doubt yourself? What do you wish you’d done?
 
-⭐Mission 1 complete!Next mission →
+⭐ Mission 1 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

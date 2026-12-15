@@ -5,7 +5,7 @@ chapter: 518
 title: "Entertainment & Music Industry"
 slug: "fractal2-entertainment"
 source_html: "library/fractal2/site/fractal2/entertainment.html"
-word_count: 772
+word_count: 806
 key_concepts: ["Where are you right now?","The ten that matter most","The Debt Prison","The Phantom Equity","The Erased Contributor","The Normalization Engine","The Room","The Halo Shield"]
 media_cue: null
 ---
@@ -68,7 +68,7 @@ Start here
 
 - 4 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 02
 
@@ -92,7 +92,7 @@ Start here
 
 - 4 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 03
 
@@ -116,7 +116,7 @@ Start here
 
 - 5 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 04
 
@@ -140,7 +140,7 @@ Start here
 
 - 5 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 05
 
@@ -164,7 +164,7 @@ Start here
 
 - 4 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 06
 
@@ -188,7 +188,7 @@ Start here
 
 - 4 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 07
 
@@ -212,7 +212,7 @@ Start here
 
 - 3 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 08
 
@@ -236,7 +236,7 @@ Start here
 
 - 3 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 09
 
@@ -260,7 +260,7 @@ Start here
 
 - 4 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 - 10
 
@@ -284,41 +284,41 @@ Start here
 
 - 3 out of 5
 
-- 2-minute readFull pattern
+- 2-minute read Full pattern
 
 Scores are editorial judgments, not statistics. Judgment scores 1-5 on likelihood, harm, hidden-ness, recognition; order by total then harm. Not statistics.
 
 ## Three ways to browse
 
-- 01Patterns153 patterns: filter by setting, family or safety note.
+- 01 Patterns 153 patterns: filter by setting, family or safety note.
 
-- 02Tactics335 tactics in eight stages, each at three levels.
+- 02 Tactics 335 tactics in eight stages, each at three levels.
 
-- 03The mapWhich tactics recur, and which follow each other.
+- 03 The map Which tactics recur, and which follow each other.
 
 ## The eight stages
 
-- 01Idealize27 tactics
+- 01 Idealize 27 tactics
 
-- 02Hook50 tactics
+- 02 Hook 50 tactics
 
-- 03Devalue34 tactics
+- 03 Devalue 34 tactics
 
-- 04Confuse74 tactics
+- 04 Confuse 74 tactics
 
-- 05Isolate24 tactics
+- 05 Isolate 24 tactics
 
-- 06Extract · Control90 tactics
+- 06 Extract · Control 90 tactics
 
-- 07Discard21 tactics
+- 07 Discard 21 tactics
 
-- 08Replace15 tactics
+- 08 Replace 15 tactics
 
 ## Keep it, check it
 
-- Take it with youPrint any pattern as a hand-out.
+- Take it with you Print any pattern as a hand-out.
 
-- How this was madeWhat this is, the labels, the standards, how to cite.
+- How this was made What this is, the labels, the standards, how to cite.
 
 ## Updates
 

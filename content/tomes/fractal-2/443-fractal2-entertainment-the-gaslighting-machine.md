@@ -5,7 +5,7 @@ chapter: 443
 title: "The Gaslighting Machine"
 slug: "fractal2-entertainment-the-gaslighting-machine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-gaslighting-machine.html"
-word_count: 2960
+word_count: 2966
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Reality Distortion & Perception Control · 6 tactics
 
 in the music and entertainment industry
 
-- GaslightingPattern Decoder
+- Gaslighting Pattern Decoder
 
-- Revisionist Historystage 4
+- Revisionist History stage 4
 
-- Minimizationstage 3
+- Minimization stage 3
 
-- DARVOPattern Decoder
+- DARVO Pattern Decoder
 
-- Plausible Deniabilitystage 5
+- Plausible Deniability stage 5
 
-- Repetition as Truthstage 4
+- Repetition as Truth stage 4
 
 Quick read 5 min · full pattern 12 min
 

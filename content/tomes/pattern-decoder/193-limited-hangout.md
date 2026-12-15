@@ -5,7 +5,7 @@ chapter: 193
 title: "Limited Hangout"
 slug: "limited-hangout"
 source_html: "instruments/playbook/site/limited-hangout.html"
-word_count: 1050
+word_count: 1057
 key_concepts: ["What is Limited Hangout?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Admitting a little to hide a lot
 
 Station 34 of 46 on the Twisting what is real line.
 
-Code T 34Stage: ConfuseStandard tactic T153
+Code T 34 Stage: Confuse Standard tactic T153
 
 ## What is Limited Hangout?
 
@@ -146,12 +146,12 @@ Priming / Narrative Seeding sets up a view before the event. This tactic arrives
 
 Projection pins the speaker’s own conduct on you. A limited hangout simply tells a true piece and stops.
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Priming / Narrative SeedingGiving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
+Priming / Narrative Seeding Giving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
-Half-Truth FramingChoosing and arranging statements that are each true so that the listener ends up with a false overall picture.
+Half-Truth Framing Choosing and arranging statements that are each true so that the listener ends up with a false overall picture.
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…

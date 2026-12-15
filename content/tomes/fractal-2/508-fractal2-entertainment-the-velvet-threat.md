@@ -5,7 +5,7 @@ chapter: 508
 title: "The Velvet Threat"
 slug: "fractal2-entertainment-the-velvet-threat"
 source_html: "library/fractal2/site/fractal2/entertainment/the-velvet-threat.html"
-word_count: 3993
+word_count: 3999
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Ambient Abusestage 4
+- Ambient Abuse stage 4
 
-- Plausible Deniabilitystage 5
+- Plausible Deniability stage 5
 
-- Counterfeit Calmstage 4
+- Counterfeit Calm stage 4
 
-- Legal/Administrative Threatsstage 6
+- Legal/Administrative Threats stage 6
 
-- Demonstrating Omnipotencestage 6
+- Demonstrating Omnipotence stage 6
 
-- Ambiguity as Weaponstage 5
+- Ambiguity as Weapon stage 5
 
 Quick read 7 min · full pattern 17 min
 

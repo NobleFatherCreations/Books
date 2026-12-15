@@ -5,7 +5,7 @@ chapter: 411
 title: "The Burnout Machine"
 slug: "fractal2-entertainment-the-burnout-machine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-burnout-machine.html"
-word_count: 2871
+word_count: 2878
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Ritualized Exhaustionstage 6
+- Ritualized Exhaustion stage 6
 
-- Impossible Metricsstage 3
+- Impossible Metrics stage 3
 
-- Moving Goalpostsstage 3
+- Moving Goalposts stage 3
 
-- Duty Scriptsstage 2
+- Duty Scripts stage 2
 
-- Guilt-Trippingstage 6
+- Guilt-Tripping stage 6
 
-- Performance Extractionstage 6
+- Performance Extraction stage 6
 
-- Strategic Chaosstage 6
+- Strategic Chaos stage 6
 
 Quick read 5 min · full pattern 12 min
 

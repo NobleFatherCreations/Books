@@ -5,7 +5,7 @@ chapter: 221
 title: "B.U.I.L.D.: Build Crew & Installation Edition"
 slug: "build-crew-and-installation"
 source_html: "library/festival/build-crew-and-installation.html"
-word_count: 542
+word_count: 545
 key_concepts: ["The B.U.I.L.D. check","How the guide is built","Sentences to carry","The 9 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -82,8 +82,8 @@ You are on site two weeks before anyone else and you leave after the lights go. 
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

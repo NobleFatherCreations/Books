@@ -5,7 +5,7 @@ chapter: 43
 title: "R.A.V.E.: First-Timers Edition"
 slug: "first-timers"
 source_html: "library/festival/first-timers.html"
-word_count: 515
+word_count: 518
 key_concepts: ["The R.A.V.E. check","How the guide is built","Sentences to carry","The 17 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ For every first festival — the guide nobody hands you at the gate.
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -5,7 +5,7 @@ chapter: 336
 title: "Stonewalling"
 slug: "stonewalling"
 source_html: "instruments/playbook/site/stonewalling.html"
-word_count: 960
+word_count: 963
 key_concepts: ["What is Stonewalling?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 46 of 46 on the Twisting what is real line.
 
-Code T 46Stage: ConfuseStandard tactic T138
+Code T 46 Stage: Confuse Standard tactic T138
 
 ## What is Stonewalling?
 
@@ -140,4 +140,4 @@ The silent treatment withdraws contact as a punishment, while Stonewalling block
 
 Stonewalling pauses and never returns. It stands apart because there is nothing to answer, only absence.
 
-SplittingSeeing a person or group as all good or all bad, with no middle ground, and flipping that view suddenly after a minor…
+Splitting Seeing a person or group as all good or all bad, with no middle ground, and flipping that view suddenly after a minor…

@@ -5,7 +5,7 @@ chapter: 35
 title: "Burden of Proof Shifting / Sealioning"
 slug: "burden-of-proof-shifting-sealioning"
 source_html: "instruments/playbook/site/burden-of-proof-shifting-sealioning.html"
-word_count: 1018
+word_count: 1024
 key_concepts: ["What is Burden of Proof Shifting / Sealioning?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Polite questions that never stop
 
 Station 23 of 46 on the Twisting what is real line.
 
-Code T 23Stage: ConfuseStandard tactic T151
+Code T 23 Stage: Confuse Standard tactic T151
 
 ## What is Burden of Proof Shifting / Sealioning?
 
@@ -140,10 +140,10 @@ Whataboutism answers a charge with a counter-charge; sealioning answers a claim 
 
 Blame-Shifting assigns you the fault; sealioning assigns you the burden of proof, again and again.
 
-WhataboutismThe reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
+Whataboutism The reply to a complaint raises a different wrong from the other side. The original issue goes unanswered.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-Gish Gallop / Firehose of FalsehoodOverwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
+Gish Gallop / Firehose of Falsehood Overwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.

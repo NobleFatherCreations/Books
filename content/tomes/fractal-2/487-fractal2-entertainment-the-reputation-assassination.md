@@ -5,7 +5,7 @@ chapter: 487
 title: "The Reputation Assassination"
 slug: "fractal2-entertainment-the-reputation-assassination"
 source_html: "library/fractal2/site/fractal2/entertainment/the-reputation-assassination.html"
-word_count: 2971
+word_count: 2977
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Strategic Timingstage 6
+- Strategic Timing stage 6
 
-- Untraceable Seedingstage 5
+- Untraceable Seeding stage 5
 
-- Institutional Contaminationstage 4
+- Institutional Contamination stage 4
 
-- Narrative MutationPattern Decoder
+- Narrative Mutation Pattern Decoder
 
-- Social Proof Amplificationstage 4
+- Social Proof Amplification stage 4
 
-- Strategic Dissolutionstage 5
+- Strategic Dissolution stage 5
 
 Quick read 5 min · full pattern 12 min
 

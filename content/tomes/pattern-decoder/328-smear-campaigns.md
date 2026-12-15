@@ -5,7 +5,7 @@ chapter: 328
 title: "Smear Campaigns"
 slug: "smear-campaigns"
 source_html: "instruments/playbook/site/smear-campaigns.html"
-word_count: 1253
+word_count: 1261
 key_concepts: ["Safety first","What is Smear Campaigns?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 1 of 22 on the Turning people against you line.
 
-Code P 01Stage: IsolateStandard tactic T188
+Code P 01 Stage: Isolate Standard tactic T188
 
 ## Safety first
 
@@ -150,17 +150,17 @@ Flying Monkeys sends people to you with a message, while a smear tells people ab
 
 Legal Abuse (Post-Separation) operates in courts and filings, and a smear operates on opinion and trust. The smear is the one carried entirely by what others have been led to believe.
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-Public ExposureSomeone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
+Public Exposure Someone embarrasses or puts down a person in front of others, or puts private matters on show, so the audience adds to…
 
-Legal AbuseRepeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
+Legal Abuse Repeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
 
-Priming / Narrative SeedingGiving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
+Priming / Narrative Seeding Giving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
 
 ## Where this comes up in the books
 

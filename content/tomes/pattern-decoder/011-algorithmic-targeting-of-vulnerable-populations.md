@@ -5,7 +5,7 @@ chapter: 11
 title: "Algorithmic Targeting of Vulnerable Populations"
 slug: "algorithmic-targeting-of-vulnerable-populations"
 source_html: "instruments/playbook/site/algorithmic-targeting-of-vulnerable-populations.html"
-word_count: 1063
+word_count: 1070
 key_concepts: ["What is Algorithmic Targeting of Vulnerable Populations?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 8 of 25 on the Online and technology line.
 
-Code O 08Stage: HookStandard tactic T058
+Code O 08 Stage: Hook Standard tactic T058
 
 ## What is Algorithmic Targeting of Vulnerable Populations?
 
@@ -142,12 +142,12 @@ Algorithmic Manipulation shapes a person’s information diet and mood over time
 
 Dark Patterns (AI-Adaptive) change an interface to trick any user into a click, while here the person is chosen for their circumstances. Parasocial Manipulation Engineering builds a one-sided bond first, which is not required here.
 
-Algorithmic ManipulationUsing feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
+Algorithmic Manipulation Using feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
 
-Dark Patterns (AI-Adaptive)Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
+Dark Patterns (AI-Adaptive) Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
 
-Parasocial Manipulation EngineeringBuilding a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
+Parasocial Manipulation Engineering Building a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
 
-Biometric ExploitationReading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…
+Biometric Exploitation Reading someone’s face, voice or body signals in real time, often without clear knowledge, to time or tune an attempt…
 
-Pig Butchering (Long-Con Digital Fraud)A slow online fraud where a stranger wins your trust over weeks or months, then steers you into a fake investment or…
+Pig Butchering (Long-Con Digital Fraud) A slow online fraud where a stranger wins your trust over weeks or months, then steers you into a fake investment or…

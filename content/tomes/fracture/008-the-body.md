@@ -5,7 +5,7 @@ chapter: 8
 title: "The Body: Where the Architecture Lives in You"
 slug: "the-body"
 source_html: "library/fracture/the-body.html"
-word_count: 4142
+word_count: 4145
 key_concepts: ["In plain words","Cold Open","What I’m Actually Talking About","What “Somatic” Means (in Plain English)","The Nervous System — The Quick Version","What Chronic Stress Actually Does to You","Why 80% of Autoimmune Disease Is in Women","The Gut — Where the Extraction Is Metabolized"]
 media_cue: null
 ---
@@ -396,8 +396,8 @@ You are coming home.
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

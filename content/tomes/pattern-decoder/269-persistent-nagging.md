@@ -5,7 +5,7 @@ chapter: 269
 title: "Persistent Nagging"
 slug: "persistent-nagging"
 source_html: "instruments/playbook/site/persistent-nagging.html"
-word_count: 1085
+word_count: 1094
 key_concepts: ["Safety first","What is Persistent Nagging?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 16 of 25 on the Online and technology line.
 
-Code O 16Stage: HookStandard tactic T077
+Code O 16 Stage: Hook Standard tactic T077
 
 ## Safety first
 
@@ -148,16 +148,16 @@ Buried Consent hides what you agreed to, Platform Migration moves the conversati
 
 Love Bombing floods you with affection; nagging floods you with the same request. The marker is a no that is treated as ‘not yet’.
 
-Algorithmic Targeting of Vulnerable PopulationsFinding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
+Algorithmic Targeting of Vulnerable Populations Finding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
 
-Buried ConsentAgreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
+Buried Consent Agreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
 
-Forced ContinuityA free or low-cost start turns into ongoing payment or commitment without a clear moment where you choose to continue.
+Forced Continuity A free or low-cost start turns into ongoing payment or commitment without a clear moment where you choose to continue.
 
-Gamified CompulsionStreaks, badges, levels and progress bars make stopping feel like losing something already earned.
+Gamified Compulsion Streaks, badges, levels and progress bars make stopping feel like losing something already earned.
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Parasocial Manipulation EngineeringBuilding a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
+Parasocial Manipulation Engineering Building a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
 
-Platform MigrationSteering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…
+Platform Migration Steering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…

@@ -5,7 +5,7 @@ chapter: 49
 title: "Compartmentalization"
 slug: "compartmentalization"
 source_html: "instruments/playbook/site/compartmentalization.html"
-word_count: 941
+word_count: 947
 key_concepts: ["What is Compartmentalization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 20 of 46 on the Twisting what is real line.
 
-Code T 20Stage: IsolateStandard tactic T200
+Code T 20 Stage: Isolate Standard tactic T200
 
 ## What is Compartmentalization?
 
@@ -138,13 +138,13 @@ Strategic Incompleteness feeds one person pieces so they keep returning. Here no
 
 Vague Allegations hints at the whole with no detail, while each pocket here holds specific, true detail.
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…
 
-Vague Allegations with High ConsequencesHinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
+Vague Allegations with High Consequences Hinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
 
-Divide and ConquerDistance or distrust is created between people who might otherwise support one another, so they do not compare notes…
+Divide and Conquer Distance or distrust is created between people who might otherwise support one another, so they do not compare notes…
 
-Information ControlNarrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
+Information Control Narrowing what someone reads, hears and learns, and who they talk to, so one person’s account becomes the main version…
 
 ## Where this comes up in the books
 

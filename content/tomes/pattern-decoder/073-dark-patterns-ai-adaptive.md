@@ -5,7 +5,7 @@ chapter: 73
 title: "Dark Patterns (AI-Adaptive)"
 slug: "dark-patterns-ai-adaptive"
 source_html: "instruments/playbook/site/dark-patterns-ai-adaptive.html"
-word_count: 1165
+word_count: 1177
 key_concepts: ["What is Dark Patterns (AI-Adaptive)?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Apps designed to trick you into clicking yes
 
 Station 10 of 25 on the Online and technology line.
 
-Code O 10Pattern
+Code O 10 Pattern
 
 ## What is Dark Patterns (AI-Adaptive)?
 
@@ -36,15 +36,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Dark Patterns (AI-Adaptive) is an umbrella name for several tactics. It is made of these tactics:
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Manufactured ScarcityClaiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
+Manufactured Scarcity Claiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
 
-Buried ConsentAgreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
+Buried Consent Agreement is collected through long, vague or scattered terms that no ordinary person can realistically read, then…
 
-Gamified CompulsionStreaks, badges, levels and progress bars make stopping feel like losing something already earned.
+Gamified Compulsion Streaks, badges, levels and progress bars make stopping feel like losing something already earned.
 
-Algorithmic ManipulationUsing feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
+Algorithmic Manipulation Using feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
 
 ## Signs it might be this
 
@@ -154,14 +154,14 @@ AI-Driven Social Engineering impersonates someone to get you to act. Dark patter
 
 Parasocial Manipulation Engineering builds a felt relationship, but a dark pattern needs no relationship at all, only a screen built to win the click.
 
-Algorithmic ManipulationUsing feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
+Algorithmic Manipulation Using feed ranking and recommendation systems to steer what a person sees and feels, in ways they cannot inspect or…
 
-Social EngineeringGetting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
+Social Engineering Getting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
 
-Parasocial Manipulation EngineeringBuilding a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
+Parasocial Manipulation Engineering Building a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
 
-Manufactured ScarcityClaiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
+Manufactured Scarcity Claiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Algorithmic Targeting of Vulnerable PopulationsFinding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
+Algorithmic Targeting of Vulnerable Populations Finding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…

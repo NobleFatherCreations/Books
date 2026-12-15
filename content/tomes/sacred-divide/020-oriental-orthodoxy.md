@@ -5,7 +5,7 @@ chapter: 20
 title: "Oriental Orthodoxy"
 slug: "oriental-orthodoxy"
 source_html: "library/faith/oriental-orthodoxy.html"
-word_count: 14252
+word_count: 14390
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The strongest objection, answered","What healthy looks like here","History"]
 media_cue: null
 ---
@@ -54,7 +54,7 @@ The whole page on one screen: how big Oriental Orthodoxy is, who sits at the top
 
 - Leaving in one line
 
-- In Egypt marriage and divorce run through the church and there is no civil marriage, so under current law a failed marriage can have no way out; a draft law before parliament would add provisions on divorce and annulment 426.
+- In Egypt marriage and divorce run through the church and there is no civil marriage, so under current law a failed marriage can have no way out; a draft law before parliament would add provisions on divorce and annulment 4 26.
 
 - Evidence
 
@@ -66,21 +66,21 @@ The whole page on one screen: how big Oriental Orthodoxy is, who sits at the top
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial(rated on the Coptic Orthodox Church's UK body, which files public accounts; most churches in this family publish none) 24
+- Accounts published Partial (rated on the Coptic Orthodox Church's UK body, which files public accounts; most churches in this family publish none) 24
 
-- Leaders' payPartial(the UK filing discloses its highest earners in pay bands) 24
+- Leaders' pay Partial (the UK filing discloses its highest earners in pay bands) 24
 
-- Safeguarding policyPartial(declares a safeguarding policy to the regulator; its text is not published) 24
+- Safeguarding policy Partial (declares a safeguarding policy to the regulator; its text is not published) 24
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Electoral shortlist, then altar lot", and to who can remove its holder, "Death; no removal procedure". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Electoral shortlist, then altar lot", and to who can remove its holder, "Death; no removal procedure". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -112,7 +112,7 @@ Mariam is a composite drawn from documented patterns. No real person is depicted
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -132,13 +132,13 @@ When the state removes a patriarch, who in the church says no?
 
 - Attack: "You are criticizing persecuted Christians."
 
-- Concede: These churches are among the most persecuted institutions in this book. The bombings are recorded first 910.
+- Concede: These churches are among the most persecuted institutions in this book. The bombings are recorded first 9 10.
 
 - Answer: Persecution does not make a divorce rule just 4 or a state-managed patriarchate legitimate 2. The martyrs' standard, refusing rulers, applies to the patriarchate as well.
 
 Why this matters to you
 
-Try answering the unanswered question yourself: When the state removes a patriarch, who in the church says no? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: When the state removes a patriarch, who in the church says no? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -160,13 +160,13 @@ They are among the oldest Christian churches, known for ancient liturgies (Copti
 
 - The Armenian Church gives the laity real power: two-thirds of the assembly that elects the Catholicos (the church's supreme patriarch) are lay delegates 15.
 
-- Twenty-five Armenian bishops publicly backed their Catholicos against state pressure 1330. Solidarity against the state is also a check.
+- Twenty-five Armenian bishops publicly backed their Catholicos against state pressure 13 30. Solidarity against the state is also a check.
 
 Some of that standard is already on the record. The Coptic Orthodox Church's UK body files public accounts with the charity regulator, discloses its highest earners in pay bands and declares a safeguarding policy 24. Abune Antonios, Eritrea's patriarch, refused to excommunicate members of a Sunday-school renewal movement and called for the release of prisoners, and he was removed for it 2. Each is a place where the institution met the standard this page applies, and each is recorded here as credit.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -214,7 +214,7 @@ Feb 2022 | The Eritrean Patriarch dies after 15+ years' house arrest 2 | —
 
 Jan–Feb 2023 | A breakaway Oromia synod splits the Ethiopian church; about 30 people are killed, and the prime minister brokers a settlement 7 | Ethnic politics enters the synod, and the state settles it.
 
-2025–26 | Armenia arrests archbishops (Jun 2025); one is sentenced to two years (Oct 2025), a verdict overturned on appeal in June 2026 1225; the Catholicos and six bishops go on trial (Aug 2026) 13 | A state moves against its national church.
+2025–26 | Armenia arrests archbishops (Jun 2025); one is sentenced to two years (Oct 2025), a verdict overturned on appeal in June 2026 12 25; the Catholicos and six bishops go on trial (Aug 2026) 13 | A state moves against its national church.
 
 ### Moments in the room
 
@@ -294,7 +294,7 @@ The organizational chart: how many people and institutions there are, where auth
 
 - Ethiopia's prime minister brokered the 2023 settlement of a synod schism 7
 
-- Armenia's government has brought criminal cases against senior clergy and against the Catholicos himself (2025–26) 1213
+- Armenia's government has brought criminal cases against senior clergy and against the Catholicos himself (2025–26) 12 13
 
 ### The top of the chain
 
@@ -308,7 +308,7 @@ Ethiopian Patriarch | Abune Mathias (Abune, "our father", is the title of a patr
 
 Eritrean Patriarch | Abune Basilios, since 2025 18 | The synod chooses him, under government oversight | In practice the government can remove the patriarch, as it did in 2006 2
 
-Catholicos of All Armenians | Karekin II, since 1999 1315 | The National Ecclesiastical Assembly, two-thirds of it lay, elects him 15 | No church procedure exists; he is now facing criminal trial 13
+Catholicos of All Armenians | Karekin II, since 1999 13 15 | The National Ecclesiastical Assembly, two-thirds of it lay, elects him 15 | No church procedure exists; he is now facing criminal trial 13
 
 In at least two of these churches the removal column's real answer is "the government", and in a third the government is trying.
 
@@ -346,13 +346,13 @@ Eritrea | Only state-registered faiths may practice; the state removed the Ortho
 
 Ethiopia | The Derg nationalized rural land in 1975, including the church's 5 | The state settled the 2023 synod schism 7
 
-Armenia | Criminal cases against senior clergy, 2025–26 12; the Catholicos and six bishops are charged with obstructing enforcement of a court order concerning a bishop he had removed (Article 507) 13 | Twenty-five bishops publicly backed the Catholicos 1330
+Armenia | Criminal cases against senior clergy, 2025–26 12; the Catholicos and six bishops are charged with obstructing enforcement of a court order concerning a bishop he had removed (Article 507) 13 | Twenty-five bishops publicly backed the Catholicos 13 30
 
 India | Secular courts decide church property: the Supreme Court gave the Malankara Orthodox faction the right to administer about 1,100 churches (2017) 3 | In 2024 Kerala's government told the courts it was unable to implement the ruling 3; in 2026 it proposed mediation by the Chief Minister over six churches 27
 
 ### Who can compel an answer
 
-Egyptian courts can compel an answer on personal status, and in 2010 the Supreme Constitutional Court halted an order against the church 4. Indian courts can on property 3, and Armenian criminal courts have brought cases against clergy 1213. In Eritrea no domestic body can. International bodies such as USCIRF (the US Commission on International Religious Freedom) and the UN report without power to compel 2.
+Egyptian courts can compel an answer on personal status, and in 2010 the Supreme Constitutional Court halted an order against the church 4. Indian courts can on property 3, and Armenian criminal courts have brought cases against clergy 12 13. In Eritrea no domestic body can. International bodies such as USCIRF (the US Commission on International Religious Freedom) and the UN report without power to compel 2.
 
 Why this matters to you
 
@@ -472,11 +472,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 1Documented 7Taught 3Cultural 16Contested 3
+Codified 1 Documented 7 Taught 3 Cultural 16 Contested 3
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityContested3Future FakingTaught4HooveringCultural5DevaluationTaught6GaslightingCultural7Double BindCodified8Intermittent ReinforcementCultural9Moving the GoalpostsDocumented10Strategic AmbiguityCultural11ProjectionCultural12DARVOContested13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignDocumented18Silent Treatment / StonewallingDocumented19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessDocumented22Benevolent ControlTaught23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlContested27Manufactured CrisisCultural28DiscardDocumented29ReplacementDocumented30Plausible DeniabilityDocumented
+1 Love Bombing Cultural 2 Weaponized Generosity Contested 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Taught 6 Gaslighting Cultural 7 Double Bind Codified 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Documented 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Contested 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Documented 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Documented 22 Benevolent Control Taught 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Contested 27 Manufactured Crisis Cultural 28 Discard Documented 29 Replacement Documented 30 Plausible Deniability Documented
 
 ### Stage 1 · Idealize
 
@@ -604,7 +604,7 @@ Evidence grade. Codified The Coptic rule that a marriage cannot end except on na
 
 The rewards become unpredictable, the standard keeps moving, the answers stop meaning anything, and the accusation gets turned around.
 
-Criticism is framed as helping the persecutors of Christians 910.
+Criticism is framed as helping the persecutors of Christians 9 10.
 
 What it asks of you: Persecution is real. Does it end the question?
 
@@ -798,13 +798,13 @@ The wound and the bandage come from the same hand.
 
 How it shows here
 
-- Shared martyrdom memory 910 binds members to the hierarchy.
+- Shared martyrdom memory 9 10 binds members to the hierarchy.
 
 The strongest defense. We suffered together.
 
 The counter. Members suffered together with each other, not only with the office.
 
-Evidence grade. Cultural Shared memory of martyrdom 910 binding members is a pattern described by members.
+Evidence grade. Cultural Shared memory of martyrdom 9 10 binding members is a pattern described by members.
 
 #### 21 · Learned Helplessness
 
@@ -954,13 +954,13 @@ The institution is never responsible, because the authority is attributed to God
 
 How it shows here
 
-- Patriarchates cite the state; states cite the church 213.
+- Patriarchates cite the state; states cite the church 2 13.
 
 The strongest defense. It is their internal matter.
 
 The counter. Both hold the pen.
 
-Evidence grade. Documented USCIRF and press reports record church and state each citing the other 213.
+Evidence grade. Documented USCIRF and press reports record church and state each citing the other 2 13.
 
 Why this matters to you
 
@@ -1122,7 +1122,7 @@ An example from this page. The murder of Bishop Epiphanius in 2018 is the one in
 
 #### 7 · Persecution
 
-This is the strongest loop on this page. Real martyrdom 910 makes internal criticism unspeakable.
+This is the strongest loop on this page. Real martyrdom 9 10 makes internal criticism unspeakable.
 
 How it runs.
 
@@ -1164,7 +1164,7 @@ They say | The record shows | Receipt
 
 "Marriage is protected." | Divorced Copts cannot remarry without church permission, left in place when the highest constitutional court halted a 2010 order against the church 4. | COURT RECORD
 
-"We are one church." | Kerala's property dispute ran for decades; implementation was still stalled in 2024, and in 2026 the state proposed mediation 327. | COURT RECORD
+"We are one church." | Kerala's property dispute ran for decades; implementation was still stalled in 2024, and in 2026 the state proposed mediation 3 27. | COURT RECORD
 
 ### Accountability or theatre?
 
@@ -1230,7 +1230,7 @@ Explicit policy | Low | Divorce rules 4 and church-building law 8 are written.
 
 Informal enforcement | High | Family and community carry identity and fasting norms.
 
-Leadership distance | Medium | Patriarchates cite state pressure; states cite church autonomy 213.
+Leadership distance | Medium | Patriarchates cite state pressure; states cite church autonomy 2 13.
 
 Doctrinal ambiguity | Low | —
 
@@ -1264,9 +1264,9 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 ### Money out, leverage back
 
-- Persecution is real and continuous 910, and it makes internal critique feel like betrayal of martyrs.
+- Persecution is real and continuous 9 10, and it makes internal critique feel like betrayal of martyrs.
 
-- States gain leverage by recognizing, mediating between or prosecuting patriarchs 2713.
+- States gain leverage by recognizing, mediating between or prosecuting patriarchs 2 7 13.
 
 - The church controls personal status in Egypt 4.
 
@@ -1282,11 +1282,11 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 - Women pay, under purity rules 14 and an all-male clergy.
 
-- Communities that others have murdered, bombed or displaced pay 910. This is the page's first fact.
+- Communities that others have murdered, bombed or displaced pay 9 10. This is the page's first fact.
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1306,7 +1306,7 @@ Women | They bear purity rules 14, divorce rules 4 and an all-male clergy. | Sta
 
 Eritrean believers | The state controls their church 2. | The risk of detention compounds it.
 
-Minority congregations | They face persecution 910. | Emigration compounds it.
+Minority congregations | They face persecution 9 10. | Emigration compounds it.
 
 Why this matters to you
 
@@ -1352,7 +1352,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - Murder of Bishop Epiphanius (2018); former monk executed (2021); accomplice's sentence reduced to life 11. COURT RECORD
 
-- Armenia: archbishop sentenced to two years (Oct 2025), verdict overturned and retrial ordered (Jun 2026) 1225; trial of the Catholicos and six bishops (2026) 13. COURT RECORD
+- Armenia: archbishop sentenced to two years (Oct 2025), verdict overturned and retrial ordered (Jun 2026) 12 25; trial of the Catholicos and six bishops (2026) 13. COURT RECORD
 
 Why this matters to you
 
@@ -1376,7 +1376,7 @@ Supreme Court resolves Malankara ownership 3 | Litigants | 2017 | It took decade
 
 Church-construction law replaces presidential approval 8 | Egyptian parliament | 2016 | The law has been criticized as still restrictive 8
 
-Bishops publicly back the Catholicos against state pressure 1330 | Armenian bishops | 2025–26 | Clergy are being prosecuted
+Bishops publicly back the Catholicos against state pressure 13 30 | Armenian bishops | 2025–26 | Clergy are being prosecuted
 
 ### What would change this page
 
@@ -1396,11 +1396,11 @@ People from inside Oriental Orthodoxy who raised the hard question publicly, oft
 
 - Abune Antonios. Eritrea's patriarch, he was removed in 2006 after refusing, among other things, to excommunicate members of a Sunday-school renewal movement, and he died under house arrest in 2022 2.
 
-- The twenty-five Armenian bishops. They publicly backed their Catholicos against the government in 2025–26 1330.
+- The twenty-five Armenian bishops. They publicly backed their Catholicos against the government in 2025–26 13 30.
 
 - The Coptic men who asked the courts to let them remarry. The Supreme Administrative Court agreed in 2010; the Pope refused, and the Supreme Constitutional Court halted the order's enforcement 4.
 
-- The Oromia bishops of 2023. Their break over language and representation forced the church and the government to the table 717.
+- The Oromia bishops of 2023. Their break over language and representation forced the church and the government to the table 7 17.
 
 Why this matters to you
 
@@ -1420,7 +1420,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - law: The church controls personal status 4, and the 2016 church-construction law governs church building 8.
 
-- documented: The record includes the 2011 Alexandria and 2017 Palm Sunday bombings 910, the 2018 monastery murder 11 and the remarriage cases 4.
+- documented: The record includes the 2011 Alexandria and 2017 Palm Sunday bombings 9 10, the 2018 monastery murder 11 and the remarriage cases 4.
 
 - exit: Leaving the church can mean leaving the only lawful route to marriage and divorce available to you 4.
 
@@ -1460,7 +1460,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: The Catholicos of All Armenians leads the church; Karekin II was elected in 1999 15.
 
-- law: The state has brought criminal prosecutions against clergy in 2025–26 1213.
+- law: The state has brought criminal prosecutions against clergy in 2025–26 12 13.
 
 - documented: The record documents the 2026 trial of the Catholicos and six bishops, charged with obstructing enforcement of a court order 13.
 
@@ -1482,7 +1482,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - regulator: The courts and the state government regulate 3.
 
-- tell: The judgment settled ownership on paper, and the state told the courts in 2024 that it could not enforce it, and in 2026 proposed mediation 327.
+- tell: The judgment settled ownership on paper, and the state told the courts in 2024 that it could not enforce it, and in 2026 proposed mediation 3 27.
 
 Why this matters to you
 
@@ -1576,7 +1576,7 @@ The say-do table sets "The church is independent of the state" beside three reco
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1648,7 +1648,7 @@ Practical guidance, not legal advice.
 
 - If you were abused, go to the police, not the priest or bishop.
 
-- Find support from the organizations in section 25 202122.
+- Find support from the organizations in section 25 20 21 22.
 
 Why this matters to you
 

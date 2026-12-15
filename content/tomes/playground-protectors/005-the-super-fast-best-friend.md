@@ -5,18 +5,18 @@ chapter: 5
 title: "THE SUPER-FAST BEST FRIEND"
 slug: "the-super-fast-best-friend"
 source_html: "library/children/the-super-fast-best-friend.html"
-word_count: 1567
+word_count: 1576
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🏃WORLD 1 · MISSION 04
+🏃 WORLD 1 · MISSION 04
 
 # THE SUPER-FAST BEST FRIEND
 
 A Guide to the “You’re My Person” Trap
 
-In this mission:ShaelaAmy
+In this mission: Shaela Amy
 
 For grown-ups, also known as: love bombing, instant friendship, moving too fast
 
@@ -82,7 +82,7 @@ Tactics include:
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Compliment Shower — “You’re the only one who gets me!”
+TRICKY MOVE Move #1: The Compliment Shower — “You’re the only one who gets me!”
 
 POWER-UP!
 
@@ -94,7 +94,7 @@ Say this
 
 “Thank you — I like hanging out with you too. I just take friendships at my own pace.”
 
-TRICKY MOVEMove #2: The Forever Promise — “We’re best friends already, right?”
+TRICKY MOVE Move #2: The Forever Promise — “We’re best friends already, right?”
 
 POWER-UP!
 
@@ -106,7 +106,7 @@ Say this
 
 “I think we’re getting to know each other, which is great! I like to let friendships grow naturally.”
 
-TRICKY MOVEMove #3: The Guilt Trip — “I thought we always ate together.”
+TRICKY MOVE Move #3: The Guilt Trip — “I thought we always ate together.”
 
 POWER-UP!
 
@@ -202,12 +202,12 @@ Now notice: the friendship grew in layers, over time. That’s what real looks l
 
 Parent and child: Think of a friendship you have that took a long time to feel really solid and safe. What made it feel real? What’s the difference between someone who’s exciting to hang around and someone you actually trust?
 
-⭐Mission 4 complete!Next mission →
+⭐ Mission 4 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

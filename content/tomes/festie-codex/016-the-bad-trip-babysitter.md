@@ -5,7 +5,7 @@ chapter: 16
 title: "The Bad Trip Babysitter"
 slug: "the-bad-trip-babysitter"
 source_html: "library/wook/the-bad-trip-babysitter.html"
-word_count: 9527
+word_count: 9530
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Forty-Five Minute Friend","Track 01: The Free Cap Funnel"]
 media_cue: null
 ---
@@ -706,8 +706,8 @@ Sadie sent the text. Chapter 12 is two cars ahead at the gate, and the homie is 
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

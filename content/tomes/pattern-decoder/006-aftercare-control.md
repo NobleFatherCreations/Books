@@ -5,7 +5,7 @@ chapter: 6
 title: "Aftercare Control"
 slug: "aftercare-control"
 source_html: "instruments/playbook/site/aftercare-control.html"
-word_count: 1070
+word_count: 1077
 key_concepts: ["What is Aftercare Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Calling a past hurt good for you
 
 Station 13 of 46 on the Twisting what is real line.
 
-Code T 13Stage: DiscardStandard tactic T304
+Code T 13 Stage: Discard Standard tactic T304
 
 ## What is Aftercare Control?
 
@@ -138,15 +138,15 @@ Guilt-Tripping pressures a present refusal, while Aftercare Control rewrites a p
 
 This reframe says what you should feel about something already done to you. Martyrdom Display advertises the speaker’s own sacrifices, whereas here the move is relabeling what you went through as kindness.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Martyrdom DisplayPointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
+Martyrdom Display Pointing out one’s own unrewarded effort and sacrifice so that the other person feels in debt and unable to say no.
 
-Revisionist HistoryChanging the agreed account of past events so it matches the story someone prefers now, even though others clearly…
+Revisionist History Changing the agreed account of past events so it matches the story someone prefers now, even though others clearly…
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
 ## Where this comes up in the books
 

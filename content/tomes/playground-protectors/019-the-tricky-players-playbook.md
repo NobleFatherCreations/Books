@@ -5,18 +5,18 @@ chapter: 19
 title: "THE TRICKY PLAYER’S PLAYBOOK"
 slug: "the-tricky-players-playbook"
 source_html: "library/children/the-tricky-players-playbook.html"
-word_count: 2115
+word_count: 2124
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-📓WORLD 2 · MISSION 18
+📓 WORLD 2 · MISSION 18
 
 # THE TRICKY PLAYER’S PLAYBOOK
 
 A Guide to “How Super Tricky People Actually Operate”
 
-In this mission:ShaelaBryant
+In this mission: Shaela Bryant
 
 For grown-ups, also known as: manipulative behavior, bullying patterns, persistent bullying
 
@@ -98,7 +98,7 @@ Long game players are harder to catch because any single move is deniable and th
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Mirror Blame — projection: taking their own behavior and describing it as yours.
+TRICKY MOVE Move #1: The Mirror Blame — projection: taking their own behavior and describing it as yours.
 
 POWER-UP!
 
@@ -116,7 +116,7 @@ Say this
 
 (if necessary, external): “That’s not what happened. I know what I actually did.”
 
-TRICKY MOVEMove #2: The Good Guy / Bad Guy Switch — presenting themselves as the reasonable one, the calm one, the victim — while the person responding to them looks reactive.
+TRICKY MOVE Move #2: The Good Guy / Bad Guy Switch — presenting themselves as the reasonable one, the calm one, the victim — while the person responding to them looks reactive.
 
 POWER-UP!
 
@@ -134,7 +134,7 @@ Say this
 
 This doesn’t “win” against a Level 3 player. But it removes the fuel they need for the next move.
 
-TRICKY MOVEMove #3: The Ultimate Blame — making you responsible for everything that goes wrong in the environment around them.
+TRICKY MOVE Move #3: The Ultimate Blame — making you responsible for everything that goes wrong in the environment around them.
 
 POWER-UP!
 
@@ -236,12 +236,12 @@ Part Three: BUILD YOUR SHIELD — Chapters 19 through 24 — continues in the ne
 
 You know the tricks now. You know the players. Part Three turns inward — because the most important battles aren’t always with other people. Some of them are with yourself: your inner voice, your online world, your ability to forgive and stay whole. This is where you build the inside of the shield.
 
-⭐Mission 18 complete!Next mission →
+⭐ Mission 18 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

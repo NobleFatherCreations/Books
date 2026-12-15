@@ -5,7 +5,7 @@ chapter: 260
 title: "Parentification"
 slug: "parentification"
 source_html: "instruments/playbook/site/parentification.html"
-word_count: 1102
+word_count: 1109
 key_concepts: ["Safety first","What is Parentification?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A child made to care for the adult
 
 Station 23 of 28 on the Put-downs that wear you down line.
 
-Code W 23Stage: ReplaceStandard tactic T323
+Code W 23 Stage: Replace Standard tactic T323
 
 ## Safety first
 
@@ -154,12 +154,12 @@ Loyalty Binds defines love as silence and compliance, but here the demand is for
 
 It often goes with the role but can exist without it.
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
-Loyalty BindsDefining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
+Loyalty Binds Defining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
 
-Conditional LoveTreating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
+Conditional Love Treating a person’s value as something that rises and falls with their usefulness and their willingness to comply.
 
-Emotional ParasitismA steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
+Emotional Parasitism A steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
 
-The Rescue HookShowing a need that seems helpless, so you take over tasks or feelings unasked and your effort is treated as devotion.
+The Rescue Hook Showing a need that seems helpless, so you take over tasks or feelings unasked and your effort is treated as devotion.

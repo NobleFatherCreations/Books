@@ -5,7 +5,7 @@ chapter: 408
 title: "The Body Under Rule"
 slug: "fractal2-entertainment-the-body-under-rule"
 source_html: "library/fractal2/site/fractal2/entertainment/the-body-under-rule.html"
-word_count: 3419
+word_count: 3425
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Institutional & Systemic · 6 tactics
 
 in the music and entertainment industry
 
-- Time Controlstage 6
+- Time Control stage 6
 
-- Sleep Deprivationstage 6
+- Sleep Deprivation stage 6
 
-- Mobility Controlstage 6
+- Mobility Control stage 6
 
-- Body Autonomy Violationsstage 6
+- Body Autonomy Violations stage 6
 
-- Choice Restrictionstage 6
+- Choice Restriction stage 6
 
-- Ritualized Exhaustionstage 6
+- Ritualized Exhaustion stage 6
 
 Quick read 6 min · full pattern 14 min
 

@@ -5,7 +5,7 @@ chapter: 53
 title: "Conditional Love"
 slug: "conditional-love"
 source_html: "instruments/playbook/site/conditional-love.html"
-word_count: 1010
+word_count: 1018
 key_concepts: ["What is Conditional Love?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 16 of 28 on the Put-downs that wear you down line.
 
-Code W 16Stage: DevalueStandard tactic T100
+Code W 16 Stage: Devalue Standard tactic T100
 
 ## What is Conditional Love?
 
@@ -138,14 +138,14 @@ Fawning is your own appeasing reflex, while Conditional Worth is the pricing tha
 
 Conditional Worth treats any shortfall in usefulness as a loss of standing.
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Loyalty BindsDefining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
+Loyalty Binds Defining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
 
-ObjectificationTreating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
+Objectification Treating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
 
-Approval Addiction CultivationComing to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
+Approval Addiction Cultivation Coming to depend on one person’s approval, often built through warmth that comes and goes unpredictably. In the end…
 
-The “Good Woman Program”Unspoken rules reward women for going along and giving things up, and make them pay for being direct, setting…
+The “Good Woman Program” Unspoken rules reward women for going along and giving things up, and make them pay for being direct, setting…

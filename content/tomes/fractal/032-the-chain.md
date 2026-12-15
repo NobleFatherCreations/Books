@@ -5,7 +5,7 @@ chapter: 32
 title: "The Chain"
 slug: "the-chain"
 source_html: "library/fractal/the-chain.html"
-word_count: 6032
+word_count: 6035
 key_concepts: ["In plain words","THE FIRST INSTALLATION","HOW THE CYCLE TRANSMITS","CHANNEL 1 — THE NERVOUS SYSTEM","CHANNEL 2 — ATTACHMENT STYLE","CHANNEL 3 — EPIGENETICS","CHANNEL 4 — FAMILY MYTHOLOGY","THE CHAIN ACROSS TIME"]
 media_cue: null
 ---
@@ -374,8 +374,8 @@ That breath is the break.
 
 ## Keep reading in the library
 
-- The FractureThe who: where roughly $50 trillion went, with 195 public-record sources
+- The Fracture The who: where roughly $50 trillion went, with 195 public-record sources
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

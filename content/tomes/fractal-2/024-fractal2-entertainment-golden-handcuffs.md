@@ -5,7 +5,7 @@ chapter: 24
 title: "Golden Handcuffs"
 slug: "fractal2-entertainment-golden-handcuffs"
 source_html: "library/fractal2/site/fractal2/entertainment/golden-handcuffs.html"
-word_count: 2498
+word_count: 2503
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Exit Prevention & Entrapment · 5 tactics
 
 in the music and entertainment industry
 
-- Golden Barsstage 2
+- Golden Bars stage 2
 
-- Financial Dependence by Designstage 2
+- Financial Dependence by Design stage 2
 
-- Sunk Cost Exploitationstage 2
+- Sunk Cost Exploitation stage 2
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
 Quick read 4 min · full pattern 10 min
 

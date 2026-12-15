@@ -5,7 +5,7 @@ chapter: 251
 title: "Obligation Hooks"
 slug: "obligation-hooks"
 source_html: "instruments/playbook/site/obligation-hooks.html"
-word_count: 1028
+word_count: 1036
 key_concepts: ["What is Obligation Hooks?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 10 of 53 on the Guilt, pressure and fear line.
 
-Code G 10Stage: HookStandard tactic T034
+Code G 10 Stage: Hook Standard tactic T034
 
 ## What is Obligation Hooks?
 
@@ -140,14 +140,14 @@ Emotional Blackmail makes the relationship itself depend on your yes. Obligation
 
 Guilt-Tripping acts on a refusal in the moment, while this lays the groundwork for one.
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Obligation ContractsHolding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
+Obligation Contracts Holding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
 
-Manufactured IntimacyCreating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
+Manufactured Intimacy Creating deep closeness fast, through early confessions and painful sharing, before the two people have any shared…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…

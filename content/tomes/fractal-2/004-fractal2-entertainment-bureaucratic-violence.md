@@ -5,7 +5,7 @@ chapter: 4
 title: "Bureaucratic Violence"
 slug: "fractal2-entertainment-bureaucratic-violence"
 source_html: "library/fractal2/site/fractal2/entertainment/bureaucratic-violence.html"
-word_count: 2930
+word_count: 2938
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Institutional & Systemic · 8 tactics
 
 in the music and entertainment industry
 
-- Process Exhaustionstage 6
+- Process Exhaustion stage 6
 
-- Paper Terrorismstage 6
+- Paper Terrorism stage 6
 
-- Administrative Escalationstage 6
+- Administrative Escalation stage 6
 
-- Legal/Administrative Threatsstage 6
+- Legal/Administrative Threats stage 6
 
-- Confidentiality as Weaponstage 6
+- Confidentiality as Weapon stage 6
 
-- Vague Allegationsstage 6
+- Vague Allegations stage 6
 
-- Paper-Trail Trapsstage 6
+- Paper-Trail Traps stage 6
 
-- Pseudo-Consultationstage 6
+- Pseudo-Consultation stage 6
 
 Quick read 5 min · full pattern 12 min
 

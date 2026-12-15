@@ -5,7 +5,7 @@ chapter: 151
 title: "Half-Truth Framing"
 slug: "half-truth-framing"
 source_html: "instruments/playbook/site/half-truth-framing.html"
-word_count: 1091
+word_count: 1098
 key_concepts: ["What is Half-Truth Framing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 21 of 46 on the Twisting what is real line.
 
-Code T 21Stage: ConfuseStandard tactic T161
+Code T 21 Stage: Confuse Standard tactic T161
 
 ## What is Half-Truth Framing?
 
@@ -144,12 +144,12 @@ Lying by Omission is a gap, a fact left out of an otherwise complete account. He
 
 Frame Control decides the subject and terms of a conversation. A half-truth can sit inside any frame, as long as the facts told lead somewhere the whole would not.
 
-LyingSaying something the speaker knows to be untrue so that another person will believe it and act on it.
+Lying Saying something the speaker knows to be untrue so that another person will believe it and act on it.
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Limited HangoutA limited hangout shares part of the truth or admits a smaller wrong, so it seems fully disclosed while the larger…
+Limited Hangout A limited hangout shares part of the truth or admits a smaller wrong, so it seems fully disclosed while the larger…
 
-Strategic Deception (Denial & Deception / D&D)Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…
+Strategic Deception (Denial & Deception / D&D) Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…

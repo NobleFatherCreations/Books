@@ -5,7 +5,7 @@ chapter: 437
 title: "The Expert Validation Shield"
 slug: "fractal2-entertainment-the-expert-validation-shield"
 source_html: "library/fractal2/site/fractal2/entertainment/the-expert-validation-shield.html"
-word_count: 2990
+word_count: 2996
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Pre-Decision Concealmentstage 6
+- Pre-Decision Concealment stage 6
 
-- Expert Procurementstage 4
+- Expert Procurement stage 4
 
-- Process Performancestage 6
+- Process Performance stage 6
 
-- Credential Asymmetry Deploymentstage 4
+- Credential Asymmetry Deployment stage 4
 
-- Language Launderingstage 4
+- Language Laundering stage 4
 
-- Democratic Validationstage 6
+- Democratic Validation stage 6
 
 Quick read 5 min · full pattern 12 min
 

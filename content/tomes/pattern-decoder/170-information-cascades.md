@@ -5,7 +5,7 @@ chapter: 170
 title: "Information Cascades"
 slug: "information-cascades"
 source_html: "instruments/playbook/site/information-cascades.html"
-word_count: 1197
+word_count: 1208
 key_concepts: ["What is Information Cascades?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Believing it because everyone else does
 
 Station 10 of 25 on the Groups, cults and propaganda line.
 
-Code M 10Pattern
+Code M 10 Pattern
 
 ## What is Information Cascades?
 
@@ -36,15 +36,15 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Information Cascades is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-Information LaunderingPassing a false or unverified claim through a series of apparently credible sources until it looks like established…
+Information Laundering Passing a false or unverified claim through a series of apparently credible sources until it looks like established…
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
 
-False Consensus / Social Proof PressureSomeone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
+False Consensus / Social Proof Pressure Someone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
 
 ## Signs it might be this
 
@@ -156,15 +156,15 @@ Strategic Ambiguity is vague wording that lets a speaker later claim different m
 
 Gatekeeping controls who gets information or access, but a cascade needs no controller, only people following people. In a cascade, agreement is the evidence.
 
-Ambiguity as Weapon / Strategic AmbiguityWording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
+Ambiguity as Weapon / Strategic Ambiguity Wording a promise, an exclusion or an intention so loosely that several readings stay open, and the useful one is…
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-Information LaunderingPassing a false or unverified claim through a series of apparently credible sources until it looks like established…
+Information Laundering Passing a false or unverified claim through a series of apparently credible sources until it looks like established…
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
 
-False Consensus / Social Proof PressureSomeone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
+False Consensus / Social Proof Pressure Someone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
 
 ## Where this comes up in the books
 

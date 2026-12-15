@@ -5,7 +5,7 @@ chapter: 40
 title: "Performance Extraction"
 slug: "fractal2-entertainment-performance-extraction"
 source_html: "library/fractal2/site/fractal2/entertainment/performance-extraction.html"
-word_count: 2904
+word_count: 2911
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Future Fakingstage 2
+- Future Faking stage 2
 
-- Sunk Cost Exploitationstage 2
+- Sunk Cost Exploitation stage 2
 
-- Bread-crumbingstage 2
+- Bread-crumbing stage 2
 
-- Intermittent Reinforcementstage 3
+- Intermittent Reinforcement stage 3
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Manufactured Scarcitystage 2
+- Manufactured Scarcity stage 2
 
-- Moving Goalpostsstage 3
+- Moving Goalposts stage 3
 
 Quick read 5 min · full pattern 12 min
 

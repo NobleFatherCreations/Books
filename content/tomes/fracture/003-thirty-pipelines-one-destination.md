@@ -5,7 +5,7 @@ chapter: 3
 title: "Thirty Pipelines, One Destination"
 slug: "thirty-pipelines-one-destination"
 source_html: "library/fracture/thirty-pipelines-one-destination.html"
-word_count: 9108
+word_count: 9111
 key_concepts: ["In plain words","Cold Open","How the Map Is Organized","Cluster One — The Body","Cluster Two — The Mind","Cluster Three — The Bondage","Cluster Four — The Soul","The Full Map"]
 media_cue: null
 ---
@@ -596,8 +596,8 @@ All 195 sources for the series
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

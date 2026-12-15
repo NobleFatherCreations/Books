@@ -5,7 +5,7 @@ chapter: 430
 title: "The Dependency Web"
 slug: "fractal2-entertainment-the-dependency-web"
 source_html: "library/fractal2/site/fractal2/entertainment/the-dependency-web.html"
-word_count: 2856
+word_count: 2864
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Exit Prevention & Entrapment · 8 tactics
 
 in the music and entertainment industry
 
-- Financial Enmeshmentstage 2
+- Financial Enmeshment stage 2
 
-- Financial Dependence by Designstage 2
+- Financial Dependence by Design stage 2
 
-- Isolationstage 5
+- Isolation stage 5
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
-- Forced Dependencystage 6
+- Forced Dependency stage 6
 
-- Emotional Parasitismstage 2
+- Emotional Parasitism stage 2
 
-- We're Family" Erasurestage 1
+- We're Family" Erasure stage 1
 
 Quick read 5 min · full pattern 12 min
 

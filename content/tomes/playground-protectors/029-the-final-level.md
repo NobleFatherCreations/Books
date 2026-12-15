@@ -5,18 +5,18 @@ chapter: 29
 title: "THE FINAL LEVEL"
 slug: "the-final-level"
 source_html: "library/children/the-final-level.html"
-word_count: 2742
+word_count: 2748
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","WHAT’S THE GOAL?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🏆WORLD 4 · MISSION 28
+🏆 WORLD 4 · MISSION 28
 
 # THE FINAL LEVEL
 
 A Celebration of How Far You Have Come
 
-In this mission:ShaelaZill
+In this mission: Shaela Zill
 
 For grown-ups, also known as: book review for kids, recap
 
@@ -250,12 +250,12 @@ That conversation is the whole point.
 
 That conversation is what the book was for.
 
-⭐Mission 28 complete!See all Power-Ups →
+⭐ Mission 28 complete! See all Power-Ups →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

@@ -5,7 +5,7 @@ chapter: 7
 title: "Agent Erasure"
 slug: "agent-erasure"
 source_html: "instruments/playbook/site/agent-erasure.html"
-word_count: 1027
+word_count: 1037
 key_concepts: ["What is Agent Erasure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 18 of 61 on the Work, school and systems line.
 
-Code S 18Stage: ConfuseStandard tactic T173
+Code S 18 Stage: Confuse Standard tactic T173
 
 ## What is Agent Erasure?
 
@@ -148,18 +148,18 @@ Individualization of Systemic Issues pins a system’s problem on one person, ne
 
 Agent Erasure stands apart because the sentence has no doer.
 
-Abstraction EscalationA question about one specific harm is answered with broad statements about values, mission or culture, so the event…
+Abstraction Escalation A question about one specific harm is answered with broad statements about values, mission or culture, so the event…
 
-Captive ExpertiseAn outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
+Captive Expertise An outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
-Done-Deal FramingA decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
+Done-Deal Framing A decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
 
-Individualization of Systemic IssuesCalling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
+Individualization of Systemic Issues Calling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
 
-Language LaunderingCuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
+Language Laundering Cuts, losses or harms are described in soft, technical or upbeat words, so they sound like improvements.
 
-Metric MaskingAverages, color codes and summary figures stand in for what happened to particular people, so overall numbers look…
+Metric Masking Averages, color codes and summary figures stand in for what happened to particular people, so overall numbers look…
 
-Willful Blindness as ComplicityNot looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
+Willful Blindness as Complicity Not looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…

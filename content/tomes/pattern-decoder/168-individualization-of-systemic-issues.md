@@ -5,7 +5,7 @@ chapter: 168
 title: "Individualization of Systemic Issues"
 slug: "individualization-of-systemic-issues"
 source_html: "instruments/playbook/site/individualization-of-systemic-issues.html"
-word_count: 983
+word_count: 990
 key_concepts: ["What is Individualization of Systemic Issues?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Blamed for a problem the system caused
 
 Station 16 of 61 on the Work, school and systems line.
 
-Code S 16Stage: ConfuseStandard tactic T143
+Code S 16 Stage: Confuse Standard tactic T143
 
 ## What is Individualization of Systemic Issues?
 
@@ -142,12 +142,12 @@ Trash-can labels hand you a mental-health verdict, but Individualization only su
 
 Here the distress is accepted and sent back to you as a problem to solve.
 
-Weaponized Therapy-SpeakUsing therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
+Weaponized Therapy-Speak Using therapy words such as boundaries, projecting or triggered to turn someone’s limits and complaints into the…
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
-Tone PolicingResponding to how something was said and not what was said, so the complaint is never actually discussed.
+Tone Policing Responding to how something was said and not what was said, so the complaint is never actually discussed.
 
-“Managed Out” Through ExhaustionSlowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…
+“Managed Out” Through Exhaustion Slowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…
 
-Toxic Positivity / Weaponized OptimismToxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…
+Toxic Positivity / Weaponized Optimism Toxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…

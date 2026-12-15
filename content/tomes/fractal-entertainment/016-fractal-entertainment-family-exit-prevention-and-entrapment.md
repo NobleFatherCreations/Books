@@ -5,7 +5,7 @@ chapter: 16
 title: "Exit Prevention & Entrapment"
 slug: "fractal-entertainment-family-exit-prevention-and-entrapment"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/family-exit-prevention-and-entrapment.html"
-word_count: 953
+word_count: 987
 key_concepts: []
 media_cue: null
 ---
@@ -22,36 +22,36 @@ The sector's myths do a lot of the work for the contract. You have to pay your d
 
 The defense is a habit of pricing the exit before you need it. Know what an option clause actually binds, who owns the masters and when, what would be owed and to whom. Keep your own lawyer, your own account, a few people in the business who owe the deal nothing. Notice when generosity is calibrated, when each kindness arrives just as you start asking questions. Real investment and real loyalty welcome clear terms and a clean way out. Be wary of any arrangement where the mere mention of leaving makes the room go cold.
 
-- Exit Prevention ArchitectureThe Exit Prevention Architecture is the sequence where an imprint, label or management structure makes departure feel more costly, more dangerous and more disloyal than staying, layering…9 tactics · safety note
+- Exit Prevention Architecture The Exit Prevention Architecture is the sequence where an imprint, label or management structure makes departure feel more costly, more dangerous and more disloyal than staying, layering… 9 tactics · safety note
 
-- The Golden CageThe Golden Cage is the sequence where generous, real benefits are calibrated to make leaving feel ungrateful and unaffordable, using golden bars, financial enmeshment, financial dependence…6 tactics
+- The Golden Cage The Golden Cage is the sequence where generous, real benefits are calibrated to make leaving feel ungrateful and unaffordable, using golden bars, financial enmeshment, financial dependence… 6 tactics
 
-- Golden HandcuffsGolden Handcuffs is the sequence where compensation is calibrated to be just generous enough to make leaving unaffordable, using golden bars, financial dependence by design, sunk cost…5 tactics
+- Golden Handcuffs Golden Handcuffs is the sequence where compensation is calibrated to be just generous enough to make leaving unaffordable, using golden bars, financial dependence by design, sunk cost… 5 tactics
 
-- The Obligation WebThe Obligation Web is the sequence where favors, advances, family claims and delivery duties interlock until cutting one tie tightens others, using obligation installation, obligation…8 tactics
+- The Obligation Web The Obligation Web is the sequence where favors, advances, family claims and delivery duties interlock until cutting one tie tightens others, using obligation installation, obligation… 8 tactics
 
-- The Dependency WebThe Dependency Web is the sequence where money, contacts, information and identity all route through one controlling person or entity until the target cannot operate independently, using…8 tactics · safety note
+- The Dependency Web The Dependency Web is the sequence where money, contacts, information and identity all route through one controlling person or entity until the target cannot operate independently, using… 8 tactics · safety note
 
-- Forced DependencyForced Dependency is the sequence where an artist or crew member's money, contacts, information, resources and health are routed through a system until they cannot practically leave it…7 tactics · safety note
+- Forced Dependency Forced Dependency is the sequence where an artist or crew member's money, contacts, information, resources and health are routed through a system until they cannot practically leave it… 7 tactics · safety note
 
-- The Debt PrisonThe Debt Prison is the sequence where financial obligations are structured so they cannot be resolved, discharged or escaped, using financial enmeshment, financial dependence by design…6 tactics
+- The Debt Prison The Debt Prison is the sequence where financial obligations are structured so they cannot be resolved, discharged or escaped, using financial enmeshment, financial dependence by design… 6 tactics
 
-- The Loyalty TrapThe Loyalty Trap is the sequence where belonging to a group becomes the collateral for staying in it, using Forced Teaming, "We're Family" Erasure, Guilt Legacy, Obligation Contracts…6 tactics
+- The Loyalty Trap The Loyalty Trap is the sequence where belonging to a group becomes the collateral for staying in it, using Forced Teaming, "We're Family" Erasure, Guilt Legacy, Obligation Contracts… 6 tactics
 
-- The Guilt AnchorThe Guilt Anchor is the sequence where one person's displayed suffering becomes the weight that holds another person in place, using Guilt-Tripping, Obligation Hooks, Martyrdom Display…6 tactics
+- The Guilt Anchor The Guilt Anchor is the sequence where one person's displayed suffering becomes the weight that holds another person in place, using Guilt-Tripping, Obligation Hooks, Martyrdom Display… 6 tactics
 
-- The Identity LockThe Identity Lock is the sequence where an artist's public persona is fused to the institution that built it, using Identity Hooking, Labeling, "You've Changed", Social Identity Threat…6 tactics
+- The Identity Lock The Identity Lock is the sequence where an artist's public persona is fused to the institution that built it, using Identity Hooking, Labeling, "You've Changed", Social Identity Threat… 6 tactics
 
-- The Sunk Cost PrisonThe Sunk Cost Prison is the sequence where years of investment become the bars that keep an artist in a deal, using Sunk Cost Exploitation, Commitment Traps, Future Faking, Moving…6 tactics
+- The Sunk Cost Prison The Sunk Cost Prison is the sequence where years of investment become the bars that keep an artist in a deal, using Sunk Cost Exploitation, Commitment Traps, Future Faking, Moving… 6 tactics
 
-- The Bridge BurnerThe Bridge Burner is the sequence where leaving is made to feel like exile, using Isolation, Reputation Poisoning, Smear Campaign, Triangulation, FOG, and Hoovering to convert a departing…6 tactics
+- The Bridge Burner The Bridge Burner is the sequence where leaving is made to feel like exile, using Isolation, Reputation Poisoning, Smear Campaign, Triangulation, FOG, and Hoovering to convert a departing… 6 tactics
 
-- The Hostage ScenarioThe Hostage Scenario is the sequence where someone the target loves is used as leverage, using Emotional Hostage-Taking, Threats of Harm, FOG, Guilt-Tripping, Conditional Safety, and…6 tactics · safety note
+- The Hostage Scenario The Hostage Scenario is the sequence where someone the target loves is used as leverage, using Emotional Hostage-Taking, Threats of Harm, FOG, Guilt-Tripping, Conditional Safety, and… 6 tactics · safety note
 
-- The Phantom EquityThe Phantom Equity is the sequence where a promise of deferred ownership is used to buy discounted design, production or writing work, using Alignment Framing, Paper Deferral, Complexity…6 tactics
+- The Phantom Equity The Phantom Equity is the sequence where a promise of deferred ownership is used to buy discounted design, production or writing work, using Alignment Framing, Paper Deferral, Complexity… 6 tactics
 
-- The Reputation HostageThe Reputation Hostage is the sequence where a public endorsement is secured early, before any concern exists, so that the endorser's standing becomes tied to the endorsed party's, using…6 tactics
+- The Reputation Hostage The Reputation Hostage is the sequence where a public endorsement is secured early, before any concern exists, so that the endorser's standing becomes tied to the endorsed party's, using… 6 tactics
 
-- The AfterlifeThe Afterlife is the sequence where separation does not end the hold: after a person leaves a partner, manager or team, they may be monitored, their contact points and accounts may stay in…5 tactics · safety note
+- The Afterlife The Afterlife is the sequence where separation does not end the hold: after a person leaves a partner, manager or team, they may be monitored, their contact points and accounts may stay in… 5 tactics · safety note
 
-- The Paper CageThe Paper Cage is the sequence where a debt for placement, travel or housing grows faster than the work can pay it, identity papers are held "for safekeeping," immigration status is turned…5 tactics · safety note
+- The Paper Cage The Paper Cage is the sequence where a debt for placement, travel or housing grows faster than the work can pay it, identity papers are held "for safekeeping," immigration status is turned… 5 tactics · safety note

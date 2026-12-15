@@ -5,7 +5,7 @@ chapter: 183
 title: "Just Asking Questions"
 slug: "just-asking-questions"
 source_html: "instruments/playbook/site/just-asking-questions.html"
-word_count: 1168
+word_count: 1178
 key_concepts: ["Safety first","What is Just Asking Questions?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 31 of 46 on the Twisting what is real line.
 
-Code T 31Stage: ConfuseStandard tactic T184
+Code T 31 Stage: Confuse Standard tactic T184
 
 ## Safety first
 
@@ -152,18 +152,18 @@ Projection and Preemptive Accusation / Complaint Weaponization make direct accus
 
 Authority Hijack, Role Reversal Traps, Weaponized Therapy-Speak and Accountability Evasion via Diagnosis / Trash-Can Diagnosis each use other cover. This one uses the question mark.
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
-Authority HijackAuthority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
+Authority Hijack Authority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Motte-and-BaileyA bold claim is made, and when it is challenged the speaker retreats to a modest version anyone would accept, then…
+Motte-and-Bailey A bold claim is made, and when it is challenged the speaker retreats to a modest version anyone would accept, then…
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
-Role Reversal TrapsSomeone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.
+Role Reversal Traps Someone calls themselves the injured party when asked about harm, so sympathy shifts away from the person actually hurt.

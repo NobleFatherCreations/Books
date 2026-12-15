@@ -5,7 +5,7 @@ chapter: 26
 title: "Behavior Control"
 slug: "behavior-control"
 source_html: "instruments/playbook/site/behavior-control.html"
-word_count: 1240
+word_count: 1253
 key_concepts: ["Safety first","What is Behavior Control?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 5 of 50 on the Control over your life line.
 
-Code C 05Pattern
+Code C 05 Pattern
 
 ## Safety first
 
@@ -42,17 +42,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Behavior Control is an umbrella name for several tactics. It is made of these tactics:
 
-Time ControlDictating how every hour is spent to prevent autonomous thought.
+Time Control Dictating how every hour is spent to prevent autonomous thought.
 
-Mobility ControlRestricting physical movement to enforce submission.
+Mobility Control Restricting physical movement to enforce submission.
 
-Sleep DeprivationDisrupting rest to reduce cognitive and emotional resistance.
+Sleep Deprivation Disrupting rest to reduce cognitive and emotional resistance.
 
-Enforcing Trivial DemandsInsisting on exact compliance with small, pointless-looking rules, treated far more seriously than the stakes deserve…
+Enforcing Trivial Demands Insisting on exact compliance with small, pointless-looking rules, treated far more seriously than the stakes deserve…
 
-MicromanagementSoftware that assigns tasks, tracks output and makes decisions about workers’ hours, pay or jobs, with little human…
+Micromanagement Software that assigns tasks, tracks output and makes decisions about workers’ hours, pay or jobs, with little human…
 
-Body Autonomy ViolationsControlling the physical body under institutional justification.
+Body Autonomy Violations Controlling the physical body under institutional justification.
 
 ## Signs it might be this
 
@@ -162,17 +162,17 @@ Infantilization treats you as unable to manage your affairs and takes tasks over
 
 Punishment of Boundaries is what happens after you refuse. Behavior control is the rulebook you refused.
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-“I Know Best” Paternalism / Velvet Glove ControlOverriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
+“I Know Best” Paternalism / Velvet Glove Control Overriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
 
-Punishment of BoundariesWhen someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
+Punishment of Boundaries When someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Enforcing Trivial DemandsInsisting on exact compliance with small, pointless-looking rules, treated far more seriously than the stakes deserve…
+Enforcing Trivial Demands Insisting on exact compliance with small, pointless-looking rules, treated far more seriously than the stakes deserve…
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
 ## Where this comes up in the books
 

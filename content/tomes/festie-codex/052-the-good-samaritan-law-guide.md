@@ -5,7 +5,7 @@ chapter: 52
 title: "The Good Samaritan Law Guide"
 slug: "the-good-samaritan-law-guide"
 source_html: "library/wook/the-good-samaritan-law-guide.html"
-word_count: 279
+word_count: 282
 key_concepts: ["In plain words","Keep reading in the library"]
 media_cue: null
 ---
@@ -58,8 +58,8 @@ Gray lips do not have a calculation. Call first. Consult the law later.
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

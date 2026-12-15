@@ -5,7 +5,7 @@ chapter: 4
 title: "Frame Control: How the Game Is Rigged"
 slug: "frame-control"
 source_html: "library/feminine/frame-control.html"
-word_count: 661
+word_count: 664
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","R — Role swap — you become the problem","M — Moral trap — guilt/duty","E — Emotion bait — to make you react"]
 media_cue: null
 ---
@@ -192,8 +192,8 @@ You can be loving and still refuse distortion.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

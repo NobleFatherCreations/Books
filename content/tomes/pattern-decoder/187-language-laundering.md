@@ -5,7 +5,7 @@ chapter: 187
 title: "Language Laundering"
 slug: "language-laundering"
 source_html: "instruments/playbook/site/language-laundering.html"
-word_count: 1171
+word_count: 1181
 key_concepts: ["What is Language Laundering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 31 of 61 on the Work, school and systems line.
 
-Code S 31Stage: ConfuseStandard tactic T176
+Code S 31 Stage: Confuse Standard tactic T176
 
 ## What is Language Laundering?
 
@@ -142,18 +142,18 @@ Abstraction Escalation moves the talk to ever higher levels of principle, and Do
 
 Willful Blindness as Complicity is about not looking. Language Laundering is about how the thing is described once it has been seen.
 
-Abstraction EscalationA question about one specific harm is answered with broad statements about values, mission or culture, so the event…
+Abstraction Escalation A question about one specific harm is answered with broad statements about values, mission or culture, so the event…
 
-Agent ErasureAccounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
+Agent Erasure Accounts of what happened leave out who did it (“mistakes were made”, “the decision was taken”), so no one is…
 
-Captive ExpertiseAn outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
+Captive Expertise An outside expert is chosen or briefed so their findings support a decision already made, and their credentials are…
 
-Diffusion of ResponsibilityA decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
+Diffusion of Responsibility A decision or harm gets spread across so many people and steps that no one can be found who is answerable for it.
 
-Done-Deal FramingA decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
+Done-Deal Framing A decision is announced as already final and inevitable, so objecting feels pointless before anyone has been asked.
 
-Individualization of Systemic IssuesCalling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
+Individualization of Systemic Issues Calling a problem of workload, staffing or structure a personal weakness, and expecting the individual to fix it.
 
-Metric MaskingAverages, color codes and summary figures stand in for what happened to particular people, so overall numbers look…
+Metric Masking Averages, color codes and summary figures stand in for what happened to particular people, so overall numbers look…
 
-Willful Blindness as ComplicityNot looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…
+Willful Blindness as Complicity Not looking into, acknowledging or acting on wrongdoing there is good reason to suspect, so that ‘I didn’t know’ can…

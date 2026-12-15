@@ -5,7 +5,7 @@ chapter: 280
 title: "Post-Truth Epistemic Manipulation"
 slug: "post-truth-epistemic-manipulation"
 source_html: "instruments/playbook/site/post-truth-epistemic-manipulation.html"
-word_count: 1088
+word_count: 1096
 key_concepts: ["What is Post-Truth Epistemic Manipulation?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Making people feel nothing can be known
 
 Station 21 of 25 on the Groups, cults and propaganda line.
 
-Code M 21Pattern
+Code M 21 Pattern
 
 ## What is Post-Truth Epistemic Manipulation?
 
@@ -36,11 +36,11 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Post-Truth Epistemic Manipulation is an umbrella name for several tactics. It is made of these tactics:
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
 
-Gish Gallop / Firehose of FalsehoodOverwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
+Gish Gallop / Firehose of Falsehood Overwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
 
-False Consensus / Social Proof PressureSomeone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
+False Consensus / Social Proof Pressure Someone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
 
 ## Signs it might be this
 
@@ -150,10 +150,10 @@ Computational Propaganda names the automated machinery that can flood a feed. Po
 
 Overton Window Manipulation moves what is acceptable to say, not what can be known. The difference is the target, which is the possibility of knowing at all.
 
-Manufactured ConsentSteering what the public sees and hears so that agreement with a decision looks like free choice when it was guided.
+Manufactured Consent Steering what the public sees and hears so that agreement with a decision looks like free choice when it was guided.
 
-Computational PropagandaUsing bots, fake accounts and automated tools to flood public talk with political messages posing as real opinion, at…
+Computational Propaganda Using bots, fake accounts and automated tools to flood public talk with political messages posing as real opinion, at…
 
-Normalization / Overton Window ManipulationPresenting harmful or hurtful treatment as ordinary and not worth questioning, so that objecting to it seems like the…
+Normalization / Overton Window Manipulation Presenting harmful or hurtful treatment as ordinary and not worth questioning, so that objecting to it seems like the…
 
-Gish Gallop / Firehose of FalsehoodOverwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.
+Gish Gallop / Firehose of Falsehood Overwhelming a rival in live debate with a rapid stream of claims, many weak or false, too many to answer one by one.

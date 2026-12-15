@@ -5,7 +5,7 @@ chapter: 68
 title: "Credit Laundering"
 slug: "credit-laundering"
 source_html: "instruments/playbook/site/credit-laundering.html"
-word_count: 1056
+word_count: 1062
 key_concepts: ["What is Credit Laundering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Your idea passed along under someone else’s name
 
 Station 12 of 61 on the Work, school and systems line.
 
-Code S 12Stage: DevalueStandard tactic T096
+Code S 12 Stage: Devalue Standard tactic T096
 
 ## What is Credit Laundering?
 
@@ -140,13 +140,13 @@ Credit laundering is one way that output can be absorbed without the person bein
 
 Here you may feel fine about yourself and still find your work belongs to others.
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-ObjectificationTreating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
+Objectification Treating a person as a tool, a body or a source of output, so that only what they supply seems to count about them.
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Credit TheftSomeone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
+Credit Theft Someone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
 
 ## Where this comes up in the books
 

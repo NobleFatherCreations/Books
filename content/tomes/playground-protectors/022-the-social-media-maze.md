@@ -5,18 +5,18 @@ chapter: 22
 title: "THE SOCIAL MEDIA MAZE"
 slug: "the-social-media-maze"
 source_html: "library/children/the-social-media-maze.html"
-word_count: 1629
+word_count: 1638
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-🌐WORLD 3 · MISSION 21
+🌐 WORLD 3 · MISSION 21
 
 # THE SOCIAL MEDIA MAZE
 
 A Guide to Staying Safe and Kind Online
 
-In this mission:ShaelaAmy
+In this mission: Shaela Amy
 
 For grown-ups, also known as: cyberbullying, group chat bullying, online safety
 
@@ -76,7 +76,7 @@ The Fake Friend Request / Follow: Building on Chapter 20 — the online persona 
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Peer Pressure Pile-On — a group chat or comment thread turning against one person.
+TRICKY MOVE Move #1: The Peer Pressure Pile-On — a group chat or comment thread turning against one person.
 
 POWER-UP!
 
@@ -92,7 +92,7 @@ Say this
 
 You don’t have to announce it. You just do it.
 
-TRICKY MOVEMove #2: The Active Bystander Move — beyond muting, doing something.
+TRICKY MOVE Move #2: The Active Bystander Move — beyond muting, doing something.
 
 POWER-UP!
 
@@ -108,7 +108,7 @@ Or privately, to the person being targeted: “I see what’s happening and I wa
 
 The second message — the private one to the target — is often more important than the public one. Someone who is being slowly frozen out needs to know someone sees it.
 
-TRICKY MOVEMove #3: The Screenshot Trap — digital messages taken out of context or distributed without consent.
+TRICKY MOVE Move #3: The Screenshot Trap — digital messages taken out of context or distributed without consent.
 
 POWER-UP!
 
@@ -206,12 +206,12 @@ Write your own. Put them somewhere you’ll see them. These are yours.
 
 Parent and child: Set up your Family Online Agreement together — not a list of rules imposed from outside, but an actual conversation. What are the principles you both agree on? What happens when something feels wrong online — who does your child tell, and what happens then? Write it down. Both sign it.
 
-⭐Mission 21 complete!Next mission →
+⭐ Mission 21 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

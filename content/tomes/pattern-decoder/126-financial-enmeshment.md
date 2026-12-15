@@ -5,7 +5,7 @@ chapter: 126
 title: "Financial Enmeshment"
 slug: "financial-enmeshment"
 source_html: "instruments/playbook/site/financial-enmeshment.html"
-word_count: 1108
+word_count: 1116
 key_concepts: ["Safety first","What is Financial Enmeshment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 29 of 50 on the Control over your life line.
 
-Code C 29Stage: HookStandard tactic T043
+Code C 29 Stage: Hook Standard tactic T043
 
 ## Safety first
 
@@ -150,14 +150,14 @@ Pocketing keeps a partner hidden from others, while enmeshment makes them visibl
 
 The mark of this one is money arranged so the exit costs everything.
 
-Bread-crumbingSending just enough occasional attention to keep someone hopeful and available, while the contact never turns into…
+Bread-crumbing Sending just enough occasional attention to keep someone hopeful and available, while the contact never turns into…
 
-Emotional ParasitismA steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
+Emotional Parasitism A steady one-way arrangement where one person’s feelings get the attention and care, and the other is drained with…
 
-EnmeshmentThe line between two people’s feelings, choices and identities is dissolved, so your moods, decisions and successes…
+Enmeshment The line between two people’s feelings, choices and identities is dissolved, so your moods, decisions and successes…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-PocketingYou are kept apart from the other person’s friends, family and public life, so the relationship exists only in…
+Pocketing You are kept apart from the other person’s friends, family and public life, so the relationship exists only in…
 
-Premature ExclusivityPushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.
+Premature Exclusivity Pushing someone to commit exclusively and seriously before they have had time to know you well enough to choose freely.

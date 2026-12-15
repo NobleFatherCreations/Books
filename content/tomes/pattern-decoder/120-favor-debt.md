@@ -5,7 +5,7 @@ chapter: 120
 title: "Favor Debt"
 slug: "favor-debt"
 source_html: "instruments/playbook/site/favor-debt.html"
-word_count: 1008
+word_count: 1016
 key_concepts: ["What is Favor Debt?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 12 of 53 on the Guilt, pressure and fear line.
 
-Code G 12Stage: HookStandard tactic T035
+Code G 12 Stage: Hook Standard tactic T035
 
 ## What is Favor Debt?
 
@@ -142,14 +142,14 @@ Guilt-Tripping blames you for a hurt you caused. Favor debt claims you still owe
 
 The difference is the ledger: a specific past gift cited as payment due now.
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Loan-Sharking GiftsGiving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
+Loan-Sharking Gifts Giving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
 
-Obligation ContractsHolding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
+Obligation Contracts Holding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
 
-Obligation HooksHanding someone a secret, a sacrifice or a rule they never agreed to, then treating their loyalty as a debt they must…
+Obligation Hooks Handing someone a secret, a sacrifice or a rule they never agreed to, then treating their loyalty as a debt they must…

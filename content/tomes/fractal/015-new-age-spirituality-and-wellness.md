@@ -5,7 +5,7 @@ chapter: 15
 title: "New Age Spirituality & Wellness"
 slug: "new-age-spirituality-and-wellness"
 source_html: "library/fractal/new-age-spirituality-and-wellness.html"
-word_count: 7342
+word_count: 7345
 key_concepts: ["In plain words","The Narrative — from the inside","Stage 1: Idealize","01 · Love Bombing","02 · Weaponized Generosity","Stage 2: Hook","03 · Future Faking","04 · Hoovering"]
 media_cue: null
 ---
@@ -388,8 +388,8 @@ Civilizational. The wellness industry's most powerful plausible deniability is i
 
 ## Keep reading in the library
 
-- The FractureThe who: where roughly $50 trillion went, with 195 public-record sources
+- The Fracture The who: where roughly $50 trillion went, with 195 public-record sources
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

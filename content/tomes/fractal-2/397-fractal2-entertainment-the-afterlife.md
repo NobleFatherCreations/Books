@@ -5,7 +5,7 @@ chapter: 397
 title: "The Afterlife"
 slug: "fractal2-entertainment-the-afterlife"
 source_html: "library/fractal2/site/fractal2/entertainment/the-afterlife.html"
-word_count: 3168
+word_count: 3171
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,11 +16,11 @@ Exit Prevention & Entrapment · 5 tactics
 
 in the music and entertainment industry
 
-- Location Trackingstage 6
+- Location Tracking stage 6
 
-- Account Controlstage 6
+- Account Control stage 6
 
-- Legal Abusestage 7
+- Legal Abuse stage 7
 
 - Post-Separation Abuse
 

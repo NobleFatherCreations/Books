@@ -5,7 +5,7 @@ chapter: 267
 title: "Performative Public Affection / Dr. Jekyll and Mr. Hyde"
 slug: "performative-public-affection-dr-jekyll-and-mr-hyde"
 source_html: "instruments/playbook/site/performative-public-affection-dr-jekyll-and-mr-hyde.html"
-word_count: 1246
+word_count: 1254
 key_concepts: ["Safety first","What is Performative Public Affection / Dr. Jekyll and Mr. Hyde?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Kind in public, cruel in private
 
 Station 6 of 28 on the Put-downs that wear you down line.
 
-Code W 06Stage: IdealizeStandard tactic T012
+Code W 06 Stage: Idealize Standard tactic T012
 
 ## Safety first
 
@@ -152,14 +152,14 @@ Contempt is disgust toward you and can show in public and private alike; this on
 
 Flying Monkeys are third parties enlisted to pressure you, while here the audience usually has no idea, and is simply charmed. What is distinctive is that you have no witness who knows the private version.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-Ambient Abuse / Atmosphere ControlA steady climate of tension, criticism and unpredictability. No single moment looks serious, but the whole leaves a…
+Ambient Abuse / Atmosphere Control A steady climate of tension, criticism and unpredictability. No single moment looks serious, but the whole leaves a…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Halo Effect ExploitationAnswering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…
+Halo Effect Exploitation Answering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…

@@ -5,7 +5,7 @@ chapter: 19
 title: "New Age / Spiritual-but-Organized Movements"
 slug: "new-age"
 source_html: "library/faith/new-age.html"
-word_count: 18672
+word_count: 18808
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,17 +66,17 @@ The whole page on one screen: how big New Age / Spiritual-but-Organized Movement
 
 ### Disclosure scorecard
 
-- Accounts publishedNot assessable
+- Accounts published Not assessable
 
-- Leaders' payNot assessable
+- Leaders' pay Not assessable
 
-- Safeguarding policyNot assessable
+- Safeguarding policy Not assessable
 
-- Police firstNot assessable
+- Police first Not assessable
 
-- Removal procedureNot assessable
+- Removal procedure Not assessable
 
-- Replies on recordNot assessable
+- Replies on record Not assessable
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
@@ -108,7 +108,7 @@ At eleven she lies on the floor with her feet up the wall, which is the only thi
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. The absence of an institution is the problem rather than the defense
 
 Why this matters to you
 
-Try answering the unanswered question yourself: If the healing works, why does the funnel always need another tier? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: If the healing works, why does the funnel always need another tier? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -164,7 +164,7 @@ Some of that standard is already on the record. Section 20 records a minority of
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -182,23 +182,23 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1830s–1900sNew Thought, Mesmerism (healing by a supposed magnetic force), Spiritualism (communication with the dead), TheosophyMind-over-matter healing and channeled authority — the template for everything that follows.
+- 1830s–1900s New Thought, Mesmerism (healing by a supposed magnetic force), Spiritualism (communication with the dead), Theosophy Mind-over-matter healing and channeled authority — the template for everything that follows.
 
-- 1875–1930sTheosophical Society; Krishnamurti groomed as World Teacher and then repudiates the roleThe founding cautionary tale, delivered by the movement's own designated messiah.
+- 1875–1930s Theosophical Society; Krishnamurti groomed as World Teacher and then repudiates the role The founding cautionary tale, delivered by the movement's own designated messiah.
 
-- 1962–1970sEsalen Institute; human potential movement; est trainingsTransformation becomes a purchasable weekend product with high-pressure group dynamics.
+- 1962–1970s Esalen Institute; human potential movement; est trainings Transformation becomes a purchasable weekend product with high-pressure group dynamics.
 
-- 1970s–1980sChanneling boom (people claiming to speak for spirits), A Course in Miracles (a channeled spiritual text), crystals, harmonic convergence 1987 (a mass meditation event)Mass-market spirituality with no institutions and no accountability.
+- 1970s–1980s Channeling boom (people claiming to speak for spirits), A Course in Miracles (a channeled spiritual text), crystals, harmonic convergence 1987 (a mass meditation event) Mass-market spirituality with no institutions and no accountability.
 
-- 1990sThe Secret's precursors; wellness industry forms; MLM-spiritual hybrids emergeProsperity thinking without a church — and therefore without even a board.
+- 1990s The Secret's precursors; wellness industry forms; MLM-spiritual hybrids emerge Prosperity thinking without a church — and therefore without even a board.
 
-- 2006–2010The Secret becomes a global bestseller; James Arthur Ray's sweat lodge kills three (2009); convicted 2011Manifestation doctrine's blame-reversal logic reaches lethal consequence. COURT RECORD
+- 2006–2010 The Secret becomes a global bestseller; James Arthur Ray's sweat lodge kills three (2009); convicted 2011 Manifestation doctrine's blame-reversal logic reaches lethal consequence. COURT RECORD
 
-- 2010sInstagram and YouTube monetize spiritual influence; certification pyramids scaleThe teacher's income depends on the follower's aspiration, not on results.
+- 2010s Instagram and YouTube monetize spiritual influence; certification pyramids scale The teacher's income depends on the follower's aspiration, not on results.
 
-- 2017–2021NXIVM prosecuted; Keith Raniere convicted 2019Self-help to coercive control pipeline documented in federal court. COURT RECORD
+- 2017–2021 NXIVM prosecuted; Keith Raniere convicted 2019 Self-help to coercive control pipeline documented in federal court. COURT RECORD
 
-- 2020–presentPandemic-era conspirituality (spiritual belief merged with conspiracy theory); ayahuasca (a plant-based psychedelic brew) and psychedelic retreat boom; QAnon (a conspiracy-theory movement) overlapWellness spirituality is described as becoming a vector for medical and political misinformation; this page cites no study. PATTERN OBSERVED
+- 2020–present Pandemic-era conspirituality (spiritual belief merged with conspiracy theory); ayahuasca (a plant-based psychedelic brew) and psychedelic retreat boom; QAnon (a conspiracy-theory movement) overlap Wellness spirituality is described as becoming a vector for medical and political misinformation; this page cites no study. PATTERN OBSERVED
 
 ### Moments in the room
 
@@ -242,9 +242,9 @@ Older roots | The older roots are New Thought, Theosophy (1875) and Esalen (1962
 
 Manifestation and coaching | Examples are law-of-attraction courses, "masterminds" and large-group trainings. | Course prices escalate, and one self-help company, NXIVM, became a criminal enterprise 3.
 
-Ceremony and plant medicine | Examples are sweat lodges and ayahuasca and kambo retreats (kambo is a ritual in which a frog's skin secretion is applied to the body). | The risk is physical danger, with deaths at a 2009 sweat lodge and at unregulated retreats 26.
+Ceremony and plant medicine | Examples are sweat lodges and ayahuasca and kambo retreats (kambo is a ritual in which a frog's skin secretion is applied to the body). | The risk is physical danger, with deaths at a 2009 sweat lodge and at unregulated retreats 2 6.
 
-Wellness products | Examples are crystals, "energy" products and supplements. | The health claims are unproven, and regulators have acted 89.
+Wellness products | Examples are crystals, "energy" products and supplements. | The health claims are unproven, and regulators have acted 8 9.
 
 MLM-wellness hybrids | Examples are supplement and oil sellers. | The risk lies in income claims and recruitment structures 5. The FTC case cited, Herbalife, concerns a nutrition company, not a spiritual organization.
 
@@ -312,7 +312,7 @@ Sources for this section: 1 2 3 5 6 15
 
 Why this matters to you
 
-There is no church here. The glance table says no office exists and that teachers are independent. That means no body exists to protect you from a teacher's sales funnel. If a healer harmed you, who would you report it to?The page's answer is that for most of this industry, no one.
+There is no church here. The glance table says no office exists and that teachers are independent. That means no body exists to protect you from a teacher's sales funnel. If a healer harmed you, who would you report it to? The page's answer is that for most of this industry, no one.
 
 Section 08 of 27
 
@@ -324,9 +324,9 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | What happened
 
-United States — criminal | Criminal law on negligent homicide, racketeering and sex trafficking applies 23. | James Arthur Ray was convicted over three sweat-lodge deaths (2011) 2, and NXIVM's leader was sentenced to 120 years (2020) 3.
+United States — criminal | Criminal law on negligent homicide, racketeering and sex trafficking applies 2 3. | James Arthur Ray was convicted over three sweat-lodge deaths (2011) 2, and NXIVM's leader was sentenced to 120 years (2020) 3.
 
-United States — consumer | False-advertising law applies 89. | Ten California counties settled with Goop (Gwyneth Paltrow's wellness and lifestyle company, a retailer rather than a spiritual organization) in 2018, without an admission of liability, for $145,000 over unsupported health claims for its jade and rose-quartz eggs and a "flower essence" 89.
+United States — consumer | False-advertising law applies 8 9. | Ten California counties settled with Goop (Gwyneth Paltrow's wellness and lifestyle company, a retailer rather than a spiritual organization) in 2018, without an admission of liability, for $145,000 over unsupported health claims for its jade and rose-quartz eggs and a "flower essence" 8 9.
 
 United States — MLM | The Federal Trade Commission (FTC) Act, which prohibits unfair or deceptive business practices, applies 5. | Herbalife, a multi-level marketing company that sells diet and nutrition products, paid $200 million and restructured in 2016 5. Herbalife is not a spiritual organization; it is cited for the MLM structure only.
 
@@ -400,7 +400,7 @@ Hidden. Failure rates and income distribution are hidden.
 
 ### Money in numbers
 
-- Goop (2018): Goop, a wellness retailer rather than a spiritual organization, paid $145,000 in civil penalties without admitting liability, and refunds were offered to some customers 89.
+- Goop (2018): Goop, a wellness retailer rather than a spiritual organization, paid $145,000 in civil penalties without admitting liability, and refunds were offered to some customers 8 9.
 
 - Herbalife (2016): Herbalife, a nutrition company rather than a spiritual organization, paid $200 million to compensate distributors 5.
 
@@ -522,7 +522,7 @@ Cultural 30
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingCultural4HooveringCultural5DevaluationCultural6GaslightingCultural7Double BindCultural8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Cultural 4 Hoovering Cultural 5 Devaluation Cultural 6 Gaslighting Cultural 7 Double Bind Cultural 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1532,7 +1532,7 @@ Sources for this section: 5
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1638,9 +1638,9 @@ Sources for this section: 2 3 15
 
 - what: Goop marketed jade and rose-quartz eggs as able to balance hormones, regulate menstrual cycles, prevent uterine prolapse and increase bladder control, and a flower-essence blend as helping prevent depression 9.
 
-- record: Settlement with ten California district attorneys, September 2018 89
+- record: Settlement with ten California district attorneys, September 2018 8 9
 
-- outcome: The company paid $145,000 in civil penalties and accepted a ban on unsubstantiated health claims, and it called the settlement an "honest disagreement"; the settlement carried no admission of liability, and Goop is a wellness retailer rather than a spiritual organization 89.
+- outcome: The company paid $145,000 in civil penalties and accepted a ban on unsubstantiated health claims, and it called the settlement an "honest disagreement"; the settlement carried no admission of liability, and Goop is a wellness retailer rather than a spiritual organization 8 9.
 
 - tactics: 3 · Future Faking
 
@@ -1712,13 +1712,13 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: There is no apex; authority sits with teachers and companies.
 
-- law: Criminal, consumer and FTC law all apply 2358.
+- law: Criminal, consumer and FTC law all apply 2 3 5 8.
 
-- documented: The record covers Ray (2011) 2, NXIVM (2019–2020) 3 and Goop (2018) 89.
+- documented: The record covers Ray (2011) 2, NXIVM (2019–2020) 3 and Goop (2018) 8 9.
 
 - exit: Leaving is legally free; the costs are money, debts to course providers, and relationships inside the group.
 
-- regulator: District attorneys, the FTC and federal prosecutors act as regulators 358.
+- regulator: District attorneys, the FTC and federal prosecutors act as regulators 3 5 8.
 
 - tell: The industry's ceiling was set by prosecutors, not by any spiritual authority.
 
@@ -1794,7 +1794,7 @@ A method that no evidence could ever disprove isn't a method. The question asks 
 
 #### Example already on this page
 
-The cases section records Goop's settlement over claims that jade eggs balance hormones and prevent uterine prolapse. The company called it an "honest disagreement" 89.
+The cases section records Goop's settlement over claims that jade eggs balance hormones and prevent uterine prolapse. The company called it an "honest disagreement" 8 9.
 
 Question 5 of 6
 
@@ -1828,7 +1828,7 @@ The instinct that brought you here was sound — direct experience, no gatekeepe
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1900,7 +1900,7 @@ Practical guidance, not legal advice.
 
 - Before a plant-medicine retreat, read official travel warnings 6.
 
-- If a group has taken over your money, work or relationships, get outside help 111213.
+- If a group has taken over your money, work or relationships, get outside help 11 12 13.
 
 Why this matters to you
 

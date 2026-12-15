@@ -5,7 +5,7 @@ chapter: 498
 title: "The Social Proof Trap"
 slug: "fractal2-entertainment-the-social-proof-trap"
 source_html: "library/fractal2/site/fractal2/entertainment/the-social-proof-trap.html"
-word_count: 3121
+word_count: 3127
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Authority Presentationstage 4
+- Authority Presentation stage 4
 
-- Early Endorsement Seedingstage 4
+- Early Endorsement Seeding stage 4
 
-- Silence Harvestingstage 6
+- Silence Harvesting stage 6
 
-- Pluralistic Ignorance Installationstage 4
+- Pluralistic Ignorance Installation stage 4
 
-- Compliance CascadePattern Decoder
+- Compliance Cascade Pattern Decoder
 
-- Retroactive Justificationstage 4
+- Retroactive Justification stage 4
 
 Quick read 5 min · full pattern 13 min
 

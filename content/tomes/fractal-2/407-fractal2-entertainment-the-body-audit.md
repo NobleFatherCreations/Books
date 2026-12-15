@@ -5,7 +5,7 @@ chapter: 407
 title: "The Body Audit"
 slug: "fractal2-entertainment-the-body-audit"
 source_html: "library/fractal2/site/fractal2/entertainment/the-body-audit.html"
-word_count: 3062
+word_count: 3066
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Identity & Psychological Destruction · 5 tactics
 
 in the music and entertainment industry
 
-- Neggingstage 3
+- Negging stage 3
 
-- Comparative Devaluationstage 3
+- Comparative Devaluation stage 3
 
-- Objectificationstage 3
+- Objectification stage 3
 
-- Shame Installationstage 3
+- Shame Installation stage 3
 
 - Need Concealment
 

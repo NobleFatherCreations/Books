@@ -5,7 +5,7 @@ chapter: 90
 title: "Document Confiscation"
 slug: "document-confiscation"
 source_html: "instruments/playbook/site/document-confiscation.html"
-word_count: 995
+word_count: 1001
 key_concepts: ["Safety first","What is Document Confiscation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 24 of 50 on the Control over your life line.
 
-Code C 24Stage: ControlStandard tactic T297
+Code C 24 Stage: Control Standard tactic T297
 
 ## Safety first
 
@@ -146,10 +146,10 @@ Confidentiality as Weapon controls you through secrets; Document Confiscation co
 
 Paper-Trail Traps use records against you, while here your own records are kept from you. Status Threats use your legal status as a threat; confiscation removes the proof of status itself.
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
-Debt BondageFees for travel, housing, training or recruitment are charged against future earnings and keep growing, so you must…
+Debt Bondage Fees for travel, housing, training or recruitment are charged against future earnings and keep growing, so you must…
 
-Paper-Trail TrapsCreating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
+Paper-Trail Traps Creating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
 
-Status ThreatsYour visa, residency, enrollment or legal status is used as a threat: comply, or you or your family could be reported…
+Status Threats Your visa, residency, enrollment or legal status is used as a threat: comply, or you or your family could be reported…

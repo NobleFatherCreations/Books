@@ -5,7 +5,7 @@ chapter: 285
 title: "Premature Trust Extraction"
 slug: "premature-trust-extraction"
 source_html: "instruments/playbook/site/premature-trust-extraction.html"
-word_count: 1204
+word_count: 1214
 key_concepts: ["Safety first","What is Premature Trust Extraction?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 18 of 31 on the Love that hooks you line.
 
-Code L 18Stage: IdealizeStandard tactic T021
+Code L 18 Stage: Idealize Standard tactic T021
 
 ## Safety first
 
@@ -148,18 +148,18 @@ Jekyll and Mr. Hyde splits public and private faces, and Credential-Costuming bo
 
 Premature Vulnerability goes the other way: the other person discloses first. Here the pressure is on you to disclose, too soon.
 
-Credential-CostumingWearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
+Credential-Costuming Wearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
 
-Emotional FloodingPouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
+Emotional Flooding Pouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-Identity AuditingMapping the target’s vulnerabilities for strategic use.
+Identity Auditing Mapping the target’s vulnerabilities for strategic use.
 
-Loan-Sharking GiftsGiving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
+Loan-Sharking Gifts Giving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
 
-Performative Public Affection / Dr. Jekyll and Mr. HydeShowing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
+Performative Public Affection / Dr. Jekyll and Mr. Hyde Showing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
 
-Premature Vulnerability / Trauma DumpingDeep disclosures too early to create obligation and recruit caretaking.
+Premature Vulnerability / Trauma Dumping Deep disclosures too early to create obligation and recruit caretaking.
 
-Weaponized Generosity in PublicGrand gestures witnessed by others to build reputation and create invisible obligation.
+Weaponized Generosity in Public Grand gestures witnessed by others to build reputation and create invisible obligation.

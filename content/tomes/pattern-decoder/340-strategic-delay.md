@@ -5,7 +5,7 @@ chapter: 340
 title: "Strategic Delay"
 slug: "strategic-delay"
 source_html: "instruments/playbook/site/strategic-delay.html"
-word_count: 961
+word_count: 967
 key_concepts: ["What is Strategic Delay?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 57 of 61 on the Work, school and systems line.
 
-Code S 57Stage: ControlStandard tactic T291
+Code S 57 Stage: Control Standard tactic T291
 
 ## What is Strategic Delay?
 
@@ -140,10 +140,10 @@ Process Exhaustion wears you out with many steps; Strategic Delay works with tim
 
 Administrative Escalation moves your matter upward to raise the stakes, while delay keeps it still. Strategic Timing is the mirror image: it brings pressure at the worst moment, whereas delay holds things back until the moment has passed.
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
 
-Ritualized ExhaustionA relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
+Ritualized Exhaustion A relentless run of schedules, demands and lost sleep that keeps a person too depleted to think clearly, weigh options…
 
-Strategic TimingDamaging information or sudden pressure arrives just before an important moment, leaving no time to check or respond.
+Strategic Timing Damaging information or sudden pressure arrives just before an important moment, leaving no time to check or respond.

@@ -5,7 +5,7 @@ chapter: 220
 title: "Manufactured Scarcity"
 slug: "manufactured-scarcity"
 source_html: "instruments/playbook/site/manufactured-scarcity.html"
-word_count: 1058
+word_count: 1065
 key_concepts: ["What is Manufactured Scarcity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 29 of 53 on the Guilt, pressure and fear line.
 
-Code G 29Stage: HookStandard tactic T033
+Code G 29 Stage: Hook Standard tactic T033
 
 ## What is Manufactured Scarcity?
 
@@ -144,15 +144,15 @@ Isolation removes your other options by cutting you off from people. Here the ot
 
 Behavior Control governs how you live day to day, and scarcity pressure is usually tied to one particular decision.
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Dark Patterns (AI-Adaptive)Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
+Dark Patterns (AI-Adaptive) Screen designs that push people into purchases, data sharing or consent they did not intend, and that change to fit…
 
 ## Where this comes up in the books
 

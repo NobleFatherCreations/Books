@@ -5,7 +5,7 @@ chapter: 365
 title: "Vague Allegations with High Consequences"
 slug: "vague-allegations-with-high-consequences"
 source_html: "instruments/playbook/site/vague-allegations-with-high-consequences.html"
-word_count: 1017
+word_count: 1025
 key_concepts: ["What is Vague Allegations with High Consequences?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 19 of 46 on the Twisting what is real line.
 
-Code T 19Stage: ControlStandard tactic T215
+Code T 19 Stage: Control Standard tactic T215
 
 ## What is Vague Allegations with High Consequences?
 
@@ -140,17 +140,17 @@ A vague allegation gives you nothing to hold. Lying by Omission leaves a fact ou
 
 Here the account itself is what is missing.
 
-ExaggerationStretching a claim with words like always, never, everyone or nothing, so it sounds bigger and harder to answer than…
+Exaggeration Stretching a claim with words like always, never, everyone or nothing, so it sounds bigger and harder to answer than…
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-Lying by Omission / Gaslighting by OmissionLeaving out information the other person needs for an accurate picture, while everything that is said stays…
+Lying by Omission / Gaslighting by Omission Leaving out information the other person needs for an accurate picture, while everything that is said stays…
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
 
-Paper-Trail TrapsCreating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
+Paper-Trail Traps Creating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
 
 ## Where this comes up in the books
 

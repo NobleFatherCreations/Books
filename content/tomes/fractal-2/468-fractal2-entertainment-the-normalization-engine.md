@@ -5,7 +5,7 @@ chapter: 468
 title: "The Normalization Engine"
 slug: "fractal2-entertainment-the-normalization-engine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-normalization-engine.html"
-word_count: 3126
+word_count: 3133
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Gradual Escalationstage 2
+- Gradual Escalation stage 2
 
-- Repetition as Truthstage 4
+- Repetition as Truth stage 4
 
-- Social Proofstage 4
+- Social Proof stage 4
 
-- That's Just How It Isstage 4
+- That's Just How It Is stage 4
 
-- Anchoringstage 2
+- Anchoring stage 2
 
-- GaslightingPattern Decoder
+- Gaslighting Pattern Decoder
 
-- Window Shiftingstage 4
+- Window Shifting stage 4
 
 Quick read 6 min · full pattern 13 min
 

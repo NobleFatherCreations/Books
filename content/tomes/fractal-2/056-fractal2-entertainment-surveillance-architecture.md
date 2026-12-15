@@ -5,7 +5,7 @@ chapter: 56
 title: "Surveillance Architecture"
 slug: "fractal2-entertainment-surveillance-architecture"
 source_html: "library/fractal2/site/fractal2/entertainment/surveillance-architecture.html"
-word_count: 3250
+word_count: 3255
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Digital & Technological · 6 tactics
 
 in the music and entertainment industry
 
-- Buried Consent Disclosurestage 2
+- Buried Consent Disclosure stage 2
 
 - Covert Recording
 
-- Data Harvestingstage 6
+- Data Harvesting stage 6
 
-- Non-Consensual Distributionstage 6
+- Non-Consensual Distribution stage 6
 
-- Selective Deploymentstage 6
+- Selective Deployment stage 6
 
-- Chilling EffectPattern Decoder
+- Chilling Effect Pattern Decoder
 
 Quick read 5 min · full pattern 13 min
 

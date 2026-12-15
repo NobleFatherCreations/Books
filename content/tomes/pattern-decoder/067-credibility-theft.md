@@ -5,7 +5,7 @@ chapter: 67
 title: "Credibility Theft"
 slug: "credibility-theft"
 source_html: "instruments/playbook/site/credibility-theft.html"
-word_count: 1271
+word_count: 1279
 key_concepts: ["Safety first","What is Credibility Theft?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 8 of 22 on the Turning people against you line.
 
-Code P 08Stage: ConfuseStandard tactic T113
+Code P 08 Stage: Confuse Standard tactic T113
 
 ## Safety first
 
@@ -148,17 +148,17 @@ Priming / Narrative Seeding sets any interpretation before an encounter, while t
 
 This tactic needs no label at all, only the suggestion that you are not to be taken at your word.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Priming / Narrative SeedingGiving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
+Priming / Narrative Seeding Giving someone an interpretation of a person or event before they see it themselves, so what they notice afterward…
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-Performative Public Affection / Dr. Jekyll and Mr. HydeShowing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
+Performative Public Affection / Dr. Jekyll and Mr. Hyde Showing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
 
 ## Where this comes up in the books
 

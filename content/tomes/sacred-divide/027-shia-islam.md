@@ -5,7 +5,7 @@ chapter: 27
 title: "Shia Islam"
 slug: "shia-islam"
 source_html: "library/faith/shia-islam.html"
-word_count: 20295
+word_count: 20444
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Shia Islam is, who sits at the top, how th
 
 ### Disclosure scorecard
 
-- Accounts publishedNo
+- Accounts published No
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "The Assembly of Experts (an elected body of senior clerics) chooses him, and his own Guardian Council (a constitutional council of clerics and jurists) vets its candidates", and to who can remove its holder, "In theory, that Assembly can remove him. In thirty-seven years and two Leaders it never has, and it chose the late Leader's son". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "The Assembly of Experts (an elected body of senior clerics) chooses him, and his own Guardian Council (a constitutional council of clerics and jurists) vets its candidates", and to who can remove its holder, "In theory, that Assembly can remove him. In thirty-seven years and two Leaders it never has, and it chose the late Leader's son". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ Walking home her father talks about khums, which is due, and about which office 
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. The critique offered here is the Najaf critique (from the Iraqi shri
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Khums is a sacred obligation and the shrine conglomerates' books are closed. Who audits the deputy of the Imam? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Khums is a sacred obligation and the shrine conglomerates' books are closed. Who audits the deputy of the Imam? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -168,7 +168,7 @@ Shia Muslims are ~10–13% of all Muslims and a majority in Iran, Iraq, Azerbaij
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -186,25 +186,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 632–661 CESuccession claim of Ali; partisans of the House formAuthority is tied to lineage and designated knowledge, not consensus.
+- 632–661 CE Succession claim of Ali; partisans of the House form Authority is tied to lineage and designated knowledge, not consensus.
 
-- 680Karbala: Husayn killed by Umayyad forcesMartyrdom becomes the tradition's emotional and moral center — and a permanent mobilizing engine.
+- 680 Karbala: Husayn killed by Umayyad forces Martyrdom becomes the tradition's emotional and moral center — and a permanent mobilizing engine.
 
-- 874–941Minor Occultation (the period in which the hidden twelfth Imam was held to act through deputies): four named deputies act for the Twelfth Imam; from 941 the Major Occultation leaves no named deputyOver the following centuries jurists claim a general deputyship — the clerical class that still governs.
+- 874–941 Minor Occultation (the period in which the hidden twelfth Imam was held to act through deputies): four named deputies act for the Twelfth Imam; from 941 the Major Occultation leaves no named deputy Over the following centuries jurists claim a general deputyship — the clerical class that still governs.
 
-- 1501Safavid Iran adopts Twelver Shiism as state religionThe tradition acquires a state and a state-funded hierarchy.
+- 1501 Safavid Iran adopts Twelver Shiism as state religion The tradition acquires a state and a state-funded hierarchy.
 
-- 1700s–1800sUsuli school (which gives qualified jurists authority to derive rulings) prevails; marjaʿiyya and khums collection consolidateClerics gain an independent revenue stream — self-financing religious power.
+- 1700s–1800s Usuli school (which gives qualified jurists authority to derive rulings) prevails; marjaʿiyya and khums collection consolidate Clerics gain an independent revenue stream — self-financing religious power.
 
-- 1890s–1970sClerical involvement in Iranian constitutional and nationalist politicsThe hierarchy learns to move mass publics.
+- 1890s–1970s Clerical involvement in Iranian constitutional and nationalist politics The hierarchy learns to move mass publics.
 
-- 1979Iranian Revolution; velayat-e faqih installs clerical ruleFor the first time, a jurist rules a modern state as a matter of constitutional law. OFFICIAL POLICY
+- 1979 Iranian Revolution; velayat-e faqih installs clerical rule For the first time, a jurist rules a modern state as a matter of constitutional law. OFFICIAL POLICY
 
-- 1980s–2000sBonyads and shrine conglomerates expand; transnational networks growOff-budget religious economies answerable to the Leader alone. ACADEMIC SOURCE
+- 1980s–2000s Bonyads and shrine conglomerates expand; transnational networks grow Off-budget religious economies answerable to the Leader alone. ACADEMIC SOURCE
 
-- 2003–presentPost-Saddam Najaf revival; Sistani's quietist authorityA living demonstration that the tradition's own mainstream rejects clerical rule.
+- 2003–present Post-Saddam Najaf revival; Sistani's quietist authority A living demonstration that the tradition's own mainstream rejects clerical rule.
 
-- 2017–presentMass protests — in Iran against clerical governance, including by believers; in Iraq (2019) against a sectarian political class and militia power, with Najaf backing the protesters’ right to demonstrate; in 2026 the founding generation’s Leader is killed in war and the Assembly of Experts chooses his sonInternal dissent is religious, not merely secular — the most important fact for readers to hold. GOVERNMENT REPORT
+- 2017–present Mass protests — in Iran against clerical governance, including by believers; in Iraq (2019) against a sectarian political class and militia power, with Najaf backing the protesters’ right to demonstrate; in 2026 the founding generation’s Leader is killed in war and the Assembly of Experts chooses his son Internal dissent is religious, not merely secular — the most important fact for readers to hold. GOVERNMENT REPORT
 
 ### Moments in the room
 
@@ -244,7 +244,7 @@ The Twelvers are the vast majority. The Ismailis divide into the Nizari, under t
 
 Branch | Where | What differs on this page's questions
 
-Twelvers (Ithna ʿAshari) | Iran, Iraq, Azerbaijan, Bahrain, Lebanon, and large communities in Pakistan and India 1622 | The largest branch. Authority passes to the scholars (marjaʿiyya) while the twelfth Imam is in occultation; in Iran, to one scholar as head of state 122.
+Twelvers (Ithna ʿAshari) | Iran, Iraq, Azerbaijan, Bahrain, Lebanon, and large communities in Pakistan and India 16 22 | The largest branch. Authority passes to the scholars (marjaʿiyya) while the twelfth Imam is in occultation; in Iran, to one scholar as head of state 1 22.
 
 Ismailis — Nizari | South and Central Asia, East Africa, diaspora 22 | They follow a living, hereditary Imam (the Aga Khan) instead of a scholarly class, and dues are paid to the Imamate 22.
 
@@ -338,17 +338,17 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | Leaving Islam | Criticizing religion or clergy | Family law | Who holds the religious money and pulpit
 
-Iran | Leaving Islam can carry the death penalty 37. | Clerics are tried in the Special Court for the Clergy, and a reformist cleric served 17 months for his writing 30. | Hijab is compulsory; a harsher 2023 law was paused in December 2024, but existing rules stayed in force 24. Death is the prescribed penalty for same-sex acts 12. | The Leader holds them, and appoints the custodian of the largest shrine conglomerate 16.
+Iran | Leaving Islam can carry the death penalty 37. | Clerics are tried in the Special Court for the Clergy, and a reformist cleric served 17 months for his writing 30. | Hijab is compulsory; a harsher 2023 law was paused in December 2024, but existing rules stayed in force 24. Death is the prescribed penalty for same-sex acts 12. | The Leader holds them, and appoints the custodian of the largest shrine conglomerate 1 6.
 
-Iraq | — | — | A 2025 code lets Shia families opt into a Jaʿfari (Shia school of law) personal-status code that Human Rights Watch says makes women "second class" 813. | The Najaf marjaʿiyya holds them, outside the state; a state-funded militia commission was created after a 2014 fatwa (a jurist's ruling) 419.
+Iraq | — | — | A 2025 code lets Shia families opt into a Jaʿfari (Shia school of law) personal-status code that Human Rights Watch says makes women "second class" 8 13. | The Najaf marjaʿiyya holds them, outside the state; a state-funded militia commission was created after a 2014 fatwa (a jurist's ruling) 4 19.
 
-Lebanon | — | — | There is no civil marriage; Jaʿfari courts decide Shia marriage, divorce and custody, with no clear minimum marriage age 2526. | Sect-based religious councils and courts hold them 25.
+Lebanon | — | — | There is no civil marriage; Jaʿfari courts decide Shia marriage, divorce and custody, with no clear minimum marriage age 25 26. | Sect-based religious councils and courts hold them 25.
 
 Bahrain | — | Protest in 2011 was met with mistreatment that the state's own inquiry called torture 10. | — | A Sunni monarchy governs a Shia majority 10.
 
 Pakistan | — | — | — | Community clerics and trusts; no state religious office for Shia (see section 22).
 
-United Kingdom | Leaving is legally free. | Criticism is legally free. | A religious-only marriage leaves women without legal status (see Sunni Islam). | The Charity Commission appointed an interim manager to run the Supreme Leader's UK office in place of its trustees in 2023 2740
+United Kingdom | Leaving is legally free. | Criticism is legally free. | A religious-only marriage leaves women without legal status (see Sunni Islam). | The Charity Commission appointed an interim manager to run the Supreme Leader's UK office in place of its trustees in 2023 27 40
 
 ### Who can compel an answer
 
@@ -426,7 +426,7 @@ Khums — a fifth of annual surplus income — is the Shia tradition's defining 
 
 - Setad, the conglomerate under the Supreme Leader's office, was valued at about $95 billion by a 2013 Reuters investigation 14.
 
-- Astan Quds Razavi, the Imam Reza shrine's economic empire, is run by a custodian the Leader appoints 615.
+- Astan Quds Razavi, the Imam Reza shrine's economic empire, is run by a custodian the Leader appoints 6 15.
 
 - Arbaeen, the walk to Karbala, drew about 21 million people in 2025 by the shrine authorities' own electronic count — a figure no one independently audits 28. The 2026 pilgrimage drew about 20 million, during the regional war 50.
 
@@ -538,11 +538,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 2Documented 1Taught 13Cultural 13Contested 1
+Codified 2 Documented 1 Taught 13 Cultural 13 Contested 1
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringTaught5DevaluationTaught6GaslightingCultural7Double BindTaught8Intermittent ReinforcementTaught9Moving the GoalpostsCultural10Strategic AmbiguityTaught11ProjectionTaught12DARVOCultural13Normalization / DesensitizationTaught14IsolationTaught15TriangulationTaught16Flying MonkeysCultural17Smear CampaignDocumented18Silent Treatment / StonewallingCultural19Manufactured ConsentTaught20Trauma BondingTaught21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCodified24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCodified27Manufactured CrisisTaught28DiscardContested29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Taught 6 Gaslighting Cultural 7 Double Bind Taught 8 Intermittent Reinforcement Taught 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Taught 11 Projection Taught 12 DARVO Cultural 13 Normalization / Desensitization Taught 14 Isolation Taught 15 Triangulation Taught 16 Flying Monkeys Cultural 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Taught 20 Trauma Bonding Taught 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Codified 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Codified 27 Manufactured Crisis Taught 28 Discard Contested 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1538,7 +1538,7 @@ Sources for this section: 5 10 11
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1564,7 +1564,7 @@ LGBTQ Iranians | They face capital statutes. | It compounds when families report
 
 Ordinary khums payers | They pay a fifth of surplus income to offices that publish no audited accounts. | It compounds where asking is treated as impertinence.
 
-Girls in the Dawoodi Bohra community | Khatna (female genital cutting) has been examined in criminal courts, in the first US federal FGM prosecution (Detroit, 2017), whose FGM counts were dismissed in November 2018 when the 1996 federal law was ruled unconstitutional (Congress replaced it in 2021) and whose remaining charges were dismissed in September 2021 434445, and in Australia’s first FGM prosecution (convictions in 2015, quashed on appeal in 2018; the High Court allowed the Crown’s appeals and clarified the law in 2019; retrials were ordered in 2020, and the Crown then abandoned the case) 464748. | It compounds with social boycott, available against families who refuse; Maharashtra outlawed social boycott generally by an Act dated 2016 that received assent in 2017 7.
+Girls in the Dawoodi Bohra community | Khatna (female genital cutting) has been examined in criminal courts, in the first US federal FGM prosecution (Detroit, 2017), whose FGM counts were dismissed in November 2018 when the 1996 federal law was ruled unconstitutional (Congress replaced it in 2021) and whose remaining charges were dismissed in September 2021 43 44 45, and in Australia’s first FGM prosecution (convictions in 2015, quashed on appeal in 2018; the High Court allowed the Crown’s appeals and clarified the law in 2019; retrials were ordered in 2020, and the Crown then abandoned the case) 46 47 48. | It compounds with social boycott, available against families who refuse; Maharashtra outlawed social boycott generally by an Act dated 2016 that received assent in 2017 7.
 
 Sources for this section: 7 43 44 45 46 47 48
 
@@ -1650,7 +1650,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2022–2025
 
-- what: The Charity Commission opened a statutory inquiry into the Islamic Centre of England — the Supreme Leader's representative office in the UK — after its trustees failed to comply with an earlier warning, and in May 2023 appointed an interim manager to run the charity in place of its trustees 2740.
+- what: The Charity Commission opened a statutory inquiry into the Islamic Centre of England — the Supreme Leader's representative office in the UK — after its trustees failed to comply with an earlier warning, and in May 2023 appointed an interim manager to run the charity in place of its trustees 27 40.
 
 - record: Charity Commission statutory inquiry (opened Nov 2022) 27; interim manager appointed 4 May 2023 40; section 84 order, 16 May 2025 41
 
@@ -1726,7 +1726,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### Iran
 
-- apex: The Supreme Leader, Mojtaba Khamenei since March 2026, is chosen by the Assembly of Experts 123.
+- apex: The Supreme Leader, Mojtaba Khamenei since March 2026, is chosen by the Assembly of Experts 1 2 3.
 
 - law: Leaving Islam can carry the death penalty 37, hijab is compulsory 24, and same-sex acts are punishable by death 12.
 
@@ -1740,13 +1740,13 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### Iraq
 
-- apex: There are two poles: the Najaf marjaʿiyya, outside the state, and the parties and armed factions inside it 419.
+- apex: There are two poles: the Najaf marjaʿiyya, outside the state, and the parties and armed factions inside it 4 19.
 
-- law: A 2025 amendment lets Shia families choose a Jaʿfari personal-status code 813; the PMF was made a state body by law in 2016 4.
+- law: A 2025 amendment lets Shia families choose a Jaʿfari personal-status code 8 13; the PMF was made a state body by law in 2016 4.
 
 - documented: Sistani's sermons helped bring down a government in 2019 19; HRW on the 2025 code 13.
 
-- exit: Leaving brings family and community costs; Shia families may now opt into a Jaʿfari family code 813.
+- exit: Leaving brings family and community costs; Shia families may now opt into a Jaʿfari family code 8 13.
 
 - regulator: Iraq's courts regulate; the Najaf authorities hold moral, not legal, power 19.
 
@@ -1796,13 +1796,13 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### United Kingdom
 
-- apex: Independent mosques and foundations lead; the Islamic Centre of England, the Supreme Leader's representative office, is a registered charity whose governing document required one trustee to be his UK representative until the Charity Commission removed that requirement in 2025 2741.
+- apex: Independent mosques and foundations lead; the Islamic Centre of England, the Supreme Leader's representative office, is a registered charity whose governing document required one trustee to be his UK representative until the Charity Commission removed that requirement in 2025 27 41.
 
 - law: Charity law applies to religious charities 27.
 
-- documented: The Charity Commission appointed an interim manager to the Islamic Centre of England in place of its trustees in May 2023, and ordered governance reforms in May 2025 274041.
+- documented: The Charity Commission appointed an interim manager to the Islamic Centre of England in place of its trustees in May 2023, and ordered governance reforms in May 2025 27 40 41.
 
-- exit: Leaving is legally free, and support services exist 3334.
+- exit: Leaving is legally free, and support services exist 33 34.
 
 - regulator: The Charity Commission is the regulator 27.
 
@@ -1900,7 +1900,7 @@ You can weep every Muharram and refuse every man who monetizes it. In fact, if t
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1974,9 +1974,9 @@ Practical guidance, not legal advice.
 
 - Secure documents and money in your own name before any disclosure.
 
-- If honour or forced marriage is invoked, use specialist services 3138.
+- If honour or forced marriage is invoked, use specialist services 31 38.
 
-- Find your people quietly. Use vetted ex-Muslim communities, or Muslim peer helplines if you are staying 3436.
+- Find your people quietly. Use vetted ex-Muslim communities, or Muslim peer helplines if you are staying 34 36.
 
 Why this matters to you
 

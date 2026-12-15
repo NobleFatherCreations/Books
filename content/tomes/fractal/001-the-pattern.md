@@ -5,7 +5,7 @@ chapter: 1
 title: "The Pattern"
 slug: "the-pattern"
 source_html: "library/fractal/the-pattern.html"
-word_count: 5266
+word_count: 5269
 key_concepts: ["In plain words","The Needs","The Systems","The Capture","The 8 Stages","Stage: Idealize","Stage: Hook","Stage: Devalue"]
 media_cue: null
 ---
@@ -298,8 +298,8 @@ You are holding a map. This book documents thirty sectors of human existence. In
 
 ## Keep reading in the library
 
-- The FractureThe who: where roughly $50 trillion went, with 195 public-record sources
+- The Fracture The who: where roughly $50 trillion went, with 195 public-record sources
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

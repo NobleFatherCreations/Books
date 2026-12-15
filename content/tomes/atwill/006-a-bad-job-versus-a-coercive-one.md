@@ -5,7 +5,7 @@ chapter: 6
 title: "A bad job versus a coercive one"
 slug: "a-bad-job-versus-a-coercive-one"
 source_html: "library/atwill/index.html#BODIES[5]"
-word_count: 240
+word_count: 244
 key_concepts: ["The gradient","Why the distinction matters here specifically"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Before the rest of this book, one distinction that has to hold throughout it: a 
 
 ### The gradient
 
-disorganiseddemandingunfairexploitativecoercive
+disorganised demanding unfair exploitative coercive
 
 A disorganised workplace has unclear processes and a manager who forgets things. A demanding one asks a lot and delivers on its side of the bargain. An unfair one plays favourites. An exploitative one takes more than it gives, consistently, and knows it. A coercive one does all of that while also controlling what you can say, who you can talk to, and what happens if you try to leave or complain.
 

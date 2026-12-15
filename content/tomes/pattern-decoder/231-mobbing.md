@@ -5,7 +5,7 @@ chapter: 231
 title: "Mobbing"
 slug: "mobbing"
 source_html: "instruments/playbook/site/mobbing.html"
-word_count: 1127
+word_count: 1137
 key_concepts: ["What is Mobbing?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ A group ganging up on one person
 
 Station 14 of 22 on the Turning people against you line.
 
-Code P 14Pattern
+Code P 14 Pattern
 
 ## What is Mobbing?
 
@@ -36,11 +36,11 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Mobbing is a combination of tactics used together. It is made of these tactics:
 
-OstracismA person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
+Ostracism A person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
 
 ## Signs it might be this
 
@@ -152,14 +152,14 @@ Flying Monkeys are people enlisted by one person to pressure or monitor you. Mob
 
 Triangulation routes messages through a third party, but a mob acts directly. A Polite Hostile Environment penalizes truth-telling from everyone, and mobbing singles out one person for months of building pressure.
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-“Polite Hostile” EnvironmentsA workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
+“Polite Hostile” Environments A workplace or social setting that stays polite on the surface but quietly punishes anyone who speaks plainly or…
 
-ScapegoatingBlame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
+Scapegoating Blame for a failure shared by many lands on one person, who pays the price while the real cause stays untouched.
 
-Pile-Ons / BrigadingMany people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
+Pile-Ons / Brigading Many people pile criticism onto one person in a short span, so the sheer volume becomes the problem.
 
-OstracismA person is left out of invitations, conversations, decisions or information until they end up on the outside of their…
+Ostracism A person is left out of invitations, conversations, decisions or information until they end up on the outside of their…

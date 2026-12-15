@@ -5,7 +5,7 @@ chapter: 371
 title: "Weaponized Generosity in Public"
 slug: "weaponized-generosity-in-public"
 source_html: "instruments/playbook/site/weaponized-generosity-in-public.html"
-word_count: 1103
+word_count: 1112
 key_concepts: ["What is Weaponized Generosity in Public?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 52 of 53 on the Guilt, pressure and fear line.
 
-Code G 52Stage: IdealizeStandard tactic T011
+Code G 52 Stage: Idealize Standard tactic T011
 
 ## What is Weaponized Generosity in Public?
 
@@ -144,16 +144,16 @@ Premature Trust Extraction asks for your secrets, and Identity Auditing maps you
 
 Ordinary public kindness has no tally attached. The mark here is a gift made for the witnesses and used against you later.
 
-Credential-CostumingWearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
+Credential-Costuming Wearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
 
-Emotional FloodingPouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
+Emotional Flooding Pouring on emotion so fast and so hard that the other person cannot think, until speed and intensity get mistaken for…
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-Identity AuditingMapping the target’s vulnerabilities for strategic use.
+Identity Auditing Mapping the target’s vulnerabilities for strategic use.
 
-Loan-Sharking GiftsGiving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
+Loan-Sharking Gifts Giving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
 
-Performative Public Affection / Dr. Jekyll and Mr. HydeShowing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
+Performative Public Affection / Dr. Jekyll and Mr. Hyde Showing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
 
-Premature Trust ExtractionPressuring the target to share before earning the right to hold it.
+Premature Trust Extraction Pressuring the target to share before earning the right to hold it.

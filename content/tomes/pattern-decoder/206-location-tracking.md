@@ -5,7 +5,7 @@ chapter: 206
 title: "Location Tracking"
 slug: "location-tracking"
 source_html: "instruments/playbook/site/location-tracking.html"
-word_count: 1142
+word_count: 1149
 key_concepts: ["Safety first","What is Location Tracking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 8 of 50 on the Control over your life line.
 
-Code C 08Stage: ControlStandard tactic T222
+Code C 08 Stage: Control Standard tactic T222
 
 ## Safety first
 
@@ -146,15 +146,15 @@ Monitoring & Surveillance covers the whole of your day, such as messages, passwo
 
 Behavior Control tells you where you may or may not go, while tracking watches where you went and questions it. Punishment of Boundaries is the penalty that follows when you switch the sharing off.
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
-Punishment of BoundariesWhen someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
+Punishment of Boundaries When someone sets a limit, the other person answers with a penalty, such as coldness, withdrawn help or a taken-away…
 
-Device Access DemandsInsisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
+Device Access Demands Insisting on passwords, an unlocked phone or account logins as proof of trust, so that having a private space is read…
 
-Omnipresence / Demonstrating OmnipotenceShowing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
+Omnipresence / Demonstrating Omnipotence Showing off how much someone knows, controls or can reach in your life, until trying to act independently starts to…
 
 ## Where this comes up in the books
 

@@ -5,7 +5,7 @@ chapter: 4
 title: "Accountability Reset"
 slug: "accountability-reset"
 source_html: "instruments/playbook/site/accountability-reset.html"
-word_count: 941
+word_count: 946
 key_concepts: ["What is Accountability Reset?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 41 of 61 on the Work, school and systems line.
 
-Code S 41Stage: ReplaceStandard tactic T335
+Code S 41 Stage: Replace Standard tactic T335
 
 ## What is Accountability Reset?
 
@@ -138,8 +138,8 @@ Manufactured Closure declares one matter finished, while Accountability Reset us
 
 A genuine fresh start acknowledges the past and carries forward what is owed.
 
-Manufactured ClosureThe matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
+Manufactured Closure The matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
 
-OrbitingWatching from a distance to maintain psychological presence after discard.
+Orbiting Watching from a distance to maintain psychological presence after discard.
 
-Record ErasureRecords, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
+Record Erasure Records, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.

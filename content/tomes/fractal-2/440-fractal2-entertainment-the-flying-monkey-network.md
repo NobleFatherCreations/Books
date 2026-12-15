@@ -5,7 +5,7 @@ chapter: 440
 title: "The Flying Monkey Network"
 slug: "fractal2-entertainment-the-flying-monkey-network"
 source_html: "library/fractal2/site/fractal2/entertainment/the-flying-monkey-network.html"
-word_count: 2973
+word_count: 2979
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Complaint Leakingstage 4
+- Complaint Leaking stage 4
 
-- Proxy Recruitmentstage 5
+- Proxy Recruitment stage 5
 
-- Social Pressure Layeringstage 4
+- Social Pressure Layering stage 4
 
-- Plausible Deniabilitystage 5
+- Plausible Deniability stage 5
 
-- Community Reframingstage 4
+- Community Reframing stage 4
 
-- Withdrawal Pressurestage 6
+- Withdrawal Pressure stage 6
 
 Quick read 5 min · full pattern 12 min
 

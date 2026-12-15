@@ -5,14 +5,14 @@ chapter: 46
 title: "What this book might be wrong about"
 slug: "what-this-book-might-be-wrong-about"
 source_html: "library/loop/index.html#BODIES[45]"
-word_count: 593
+word_count: 594
 key_concepts: ["The history worth knowing","What is well evidenced","What is contested","What is this book's inference","What would falsify the central argument","What this book is most at risk of doing to you"]
 media_cue: null
 ---
 
 # What this book might be wrong about
 
-Books about new technology have a bad record, and this one owes you its own uncertainty rather than a confident finish.*Companion piece: Appendix C covers this same ground — chapter by chapter, with what would falsify the book’s own thesis.
+Books about new technology have a bad record, and this one owes you its own uncertainty rather than a confident finish.* Companion piece: Appendix C covers this same ground — chapter by chapter, with what would falsify the book’s own thesis.
 
 ### The history worth knowing
 

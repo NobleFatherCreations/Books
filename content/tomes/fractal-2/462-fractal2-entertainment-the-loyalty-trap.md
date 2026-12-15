@@ -5,7 +5,7 @@ chapter: 462
 title: "The Loyalty Trap"
 slug: "fractal2-entertainment-the-loyalty-trap"
 source_html: "library/fractal2/site/fractal2/entertainment/the-loyalty-trap.html"
-word_count: 3174
+word_count: 3180
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Forced Teamingstage 1
+- Forced Teaming stage 1
 
-- We're Family" Erasurestage 1
+- We're Family" Erasure stage 1
 
-- Guilt Legacystage 8
+- Guilt Legacy stage 8
 
-- Obligation Contractsstage 2
+- Obligation Contracts stage 2
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Punishment of Disloyaltystage 2
+- Punishment of Disloyalty stage 2
 
 Quick read 6 min · full pattern 13 min
 

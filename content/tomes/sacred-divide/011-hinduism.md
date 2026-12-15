@@ -5,7 +5,7 @@ chapter: 11
 title: "Hinduism"
 slug: "hinduism"
 source_html: "library/faith/hinduism.html"
-word_count: 19241
+word_count: 19376
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Hinduism is, who sits at the top, how that
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstPartial
+- Police first Partial
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Lineage designation", and to who can remove its holder, "No removal procedure is recorded". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, a public safeguarding policy, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Lineage designation", and to who can remove its holder, "No removal procedure is recorded". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, a public safeguarding policy, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ In the evening she lights the lamp and the whole room changes, the way it has ch
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -148,7 +148,7 @@ Sources for this section: 8
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Untouchability has been unconstitutional since 1950. Which religious authority has ever taken responsibility for what doctrine sanctified? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Untouchability has been unconstitutional since 1950. Which religious authority has ever taken responsibility for what doctrine sanctified? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -164,7 +164,7 @@ Hinduism has ~1.1–1.2 billion adherents, overwhelmingly in India and Nepal. It
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -182,25 +182,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- c. 1500–500 BCEVedic religion; ritual specialists; hymns transmitted orallyPriestly monopoly on ritual language — the original knowledge gatekeeping.
+- c. 1500–500 BCE Vedic religion; ritual specialists; hymns transmitted orally Priestly monopoly on ritual language — the original knowledge gatekeeping.
 
-- c. 800–200 BCEUpanishads; renunciant movements; Buddhism and Jainism emerge in critiqueInternal dissent against sacrifice and priestcraft is present from the beginning.
+- c. 800–200 BCE Upanishads; renunciant movements; Buddhism and Jainism emerge in critique Internal dissent against sacrifice and priestcraft is present from the beginning.
 
-- c. 200 BCE–500 CEDharmashastra literature (Sanskrit legal and ethical treatises, including the Manusmriti); epics; caste codified textuallySocial hierarchy acquires scriptural sanction — the most consequential control structure in this profile.
+- c. 200 BCE–500 CE Dharmashastra literature (Sanskrit legal and ethical treatises, including the Manusmriti); epics; caste codified textually Social hierarchy acquires scriptural sanction — the most consequential control structure in this profile.
 
-- 500–1500 CETemple-building era; vast temple economies; bhakti movementsEnormous institutional wealth alongside devotional movements that explicitly reject caste and priest mediation.
+- 500–1500 CE Temple-building era; vast temple economies; bhakti movements Enormous institutional wealth alongside devotional movements that explicitly reject caste and priest mediation.
 
-- 1500–1800Regional kingdoms, temple patronage, matha (monastic institution) networksMonastic and temple institutions become durable landholders.
+- 1500–1800 Regional kingdoms, temple patronage, matha (monastic institution) networks Monastic and temple institutions become durable landholders.
 
-- 1757–1947Colonial rule; 'Hinduism' codified as a single religion; reform movements (Brahmo Samaj, Arya Samaj)The category itself is partly a colonial administrative product. ACADEMIC SOURCE
+- 1757–1947 Colonial rule; 'Hinduism' codified as a single religion; reform movements (Brahmo Samaj, Arya Samaj) The category itself is partly a colonial administrative product. ACADEMIC SOURCE
 
-- 1920s–1947Hindu nationalist organizations founded; independence and partitionReligious identity becomes a modern political project.
+- 1920s–1947 Hindu nationalist organizations founded; independence and partition Religious identity becomes a modern political project.
 
-- 1950s–1990sConstitutional abolition of untouchability; state temple administration; global guru movementsLegal reform proceeds while caste practice persists; Indian states take over major temple funds. OFFICIAL POLICY
+- 1950s–1990s Constitutional abolition of untouchability; state temple administration; global guru movements Legal reform proceeds while caste practice persists; Indian states take over major temple funds. OFFICIAL POLICY
 
-- 1992–presentAyodhya and the rise of Hindutva to national powerReligious majoritarianism becomes state policy. INVESTIGATIVE REPORT
+- 1992–present Ayodhya and the rise of Hindutva to national power Religious majoritarianism becomes state policy. INVESTIGATIVE REPORT
 
-- 2010s–presentHigh-profile godman (self-styled holy man with a mass following) rape convictions (Ram Rahim 2017, Asaram 2018; upheld or pending on appeal); temple wealth disclosuresCourts document what devotion had shielded. COURT RECORD
+- 2010s–present High-profile godman (self-styled holy man with a mass following) rape convictions (Ram Rahim 2017, Asaram 2018; upheld or pending on appeal); temple wealth disclosures Courts document what devotion had shielded. COURT RECORD
 
 ### Moments in the room
 
@@ -240,7 +240,7 @@ Vaishnava, Shaiva, Shakta, Smarta traditions; countless sampradayas (traditions 
 
 Stream | What it centres on | Where authority sits
 
-Vaishnava | Vaishnava traditions center on Vishnu and his avatars (incarnations such as Krishna and Rama). | Authority sits with the sampradayas and their acharyas (teachers); the stream includes Swaminarayan (BAPS, the Bochasanwasi Shri Akshar Purushottam Swaminarayan Sanstha) and ISKCON (the International Society for Krishna Consciousness) 613.
+Vaishnava | Vaishnava traditions center on Vishnu and his avatars (incarnations such as Krishna and Rama). | Authority sits with the sampradayas and their acharyas (teachers); the stream includes Swaminarayan (BAPS, the Bochasanwasi Shri Akshar Purushottam Swaminarayan Sanstha) and ISKCON (the International Society for Krishna Consciousness) 6 13.
 
 Shaiva | Shaiva traditions center on Shiva. | Authority sits with monastic orders (mathas) and lineages.
 
@@ -248,7 +248,7 @@ Shakta | Shakta traditions center on the Goddess. | Authority sits with temples 
 
 Smarta | Smarta traditions center on several deities and on Advaita philosophy. | Authority sits with the Shankaracharya mathas.
 
-Guru movements | Guru movements center on a living teacher. | Authority sits with the guru, often with a trust or company he controls 14.
+Guru movements | Guru movements center on a living teacher. | Authority sits with the guru, often with a trust or company he controls 1 4.
 
 There are about 1.2 billion Hindus, 14.9% of the world's population (2020) 11.
 
@@ -332,13 +332,13 @@ Country | What the law does | The accountability question
 
 India — caste | The Constitution abolished untouchability (Article 17, 1950) 8. | Dowry deaths still ran to 6,450 in 2022 9.
 
-India — temples | Many large temples are run by state-appointed boards; Tirupati's trust published a white paper in 2022 10 | Sabarimala's ban on women of menstruating age was struck down in 2018; a nine-judge bench reserved judgment on 14 May 2026, and the verdict is expected in October 2026 526
+India — temples | Many large temples are run by state-appointed boards; Tirupati's trust published a white paper in 2022 10 | Sabarimala's ban on women of menstruating age was struck down in 2018; a nine-judge bench reserved judgment on 14 May 2026, and the verdict is expected in October 2026 5 26
 
-India — superstition | Maharashtra's anti-superstition ordinance came four days after Narendra Dabholkar's murder in 2013 18 | Two men were convicted of his murder in 2024; in August 2026 the High Court suspended one's life sentence and granted bail 1819
+India — superstition | Maharashtra's anti-superstition ordinance came four days after Narendra Dabholkar's murder in 2013 18 | Two men were convicted of his murder in 2024; in August 2026 the High Court suspended one's life sentence and granted bail 18 19
 
-United States — labour | Federal forced-labour law is the legal basis of the claims 67. | A 2021 lawsuit said the BAPS temple in New Jersey was built with forced labour; federal prosecutors closed their investigation without charges in 2025, and the civil case continues 67
+United States — labour | Federal forced-labour law is the legal basis of the claims 6 7. | A 2021 lawsuit said the BAPS temple in New Jersey was built with forced labour; federal prosecutors closed their investigation without charges in 2025, and the civil case continues 6 7
 
-United States — caste | Seattle banned caste discrimination in employment, housing and public accommodation in 2023, the first US city to do so 1628 | California's governor vetoed a statewide ban as "unnecessary" in October 2023 15
+United States — caste | Seattle banned caste discrimination in employment, housing and public accommodation in 2023, the first US city to do so 16 28 | California's governor vetoed a statewide ban as "unnecessary" in October 2023 15
 
 ### Who can compel an answer
 
@@ -410,7 +410,7 @@ BAPS Swaminarayan Sanstha (UK): income
 
 - BAPS UK, 2024: donations were £15.39m of £16.22m income, and £15.83m was spent 14.
 
-- Guru organizations publish little; their finances surface through courts 14.
+- Guru organizations publish little; their finances surface through courts 1 4.
 
 Why this matters to you
 
@@ -526,11 +526,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Taught 6Cultural 24
+Taught 6 Cultural 24
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringTaught5DevaluationTaught6GaslightingTaught7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingTaught26Financial ControlCultural27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Taught 6 Gaslighting Taught 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Taught 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1526,7 +1526,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1610,9 +1610,9 @@ Sources for this section: 5
 
 - when: 2017–2026
 
-- what: Gurmeet Ram Rahim Singh, head of the Dera Sacha Sauda, was convicted of rape on 25 August 2017 and is serving 20 years 3. His two murder convictions were overturned by the High Court in 2024 and 2026 12.
+- what: Gurmeet Ram Rahim Singh, head of the Dera Sacha Sauda, was convicted of rape on 25 August 2017 and is serving 20 years 3. His two murder convictions were overturned by the High Court in 2024 and 2026 1 2.
 
-- record: Punjab & Haryana High Court judgments 12; Outlook India 3
+- record: Punjab & Haryana High Court judgments 1 2; Outlook India 3
 
 - outcome: The rape sentence stands, and his appeal against the rape conviction is pending 24; the victim's family appealed the 2026 acquittal to the Supreme Court 2.
 
@@ -1852,7 +1852,7 @@ Sources for this section: 8
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1920,13 +1920,13 @@ Practical guidance, not legal advice.
 
 - Leaving a guru movement is legally free; if you work or live at an ashram, secure your documents, money and a place to stay first.
 
-- Caste discrimination at work is covered by existing law in some places and expressly in Seattle 1516.
+- Caste discrimination at work is covered by existing law in some places and expressly in Seattle 15 16.
 
 - If you face a forced marriage or honour-based abuse, use specialist help 22.
 
-- If you were abused by a guru or temple official, go to the police; Indian courts have convicted even the most powerful 34.
+- If you were abused by a guru or temple official, go to the police; Indian courts have convicted even the most powerful 3 4.
 
-- Find support through the helplines listed in section 25 2021.
+- Find support through the helplines listed in section 25 20 21.
 
 Why this matters to you
 

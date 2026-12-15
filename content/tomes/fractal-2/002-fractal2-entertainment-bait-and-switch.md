@@ -5,7 +5,7 @@ chapter: 2
 title: "Bait and Switch"
 slug: "fractal2-entertainment-bait-and-switch"
 source_html: "library/fractal2/site/fractal2/entertainment/bait-and-switch.html"
-word_count: 2612
+word_count: 2617
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Capture & Attachment · 5 tactics
 
 in the music and entertainment industry
 
-- Catfishingstage 1
+- Catfishing stage 1
 
-- Future Fakingstage 2
+- Future Faking stage 2
 
-- Moving Goalpostsstage 3
+- Moving Goalposts stage 3
 
-- Commitment Trapsstage 2
+- Commitment Traps stage 2
 
-- Sunk Cost Exploitationstage 2
+- Sunk Cost Exploitation stage 2
 
 Quick read 4 min · full pattern 11 min
 

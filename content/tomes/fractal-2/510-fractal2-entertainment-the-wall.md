@@ -5,7 +5,7 @@ chapter: 510
 title: "The Wall"
 slug: "fractal2-entertainment-the-wall"
 source_html: "library/fractal2/site/fractal2/entertainment/the-wall.html"
-word_count: 3037
+word_count: 3043
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- Stonewallingstage 4
+- Stonewalling stage 4
 
-- Feigned Ignorancestage 4
+- Feigned Ignorance stage 4
 
-- Reverse Psychologystage 4
+- Reverse Psychology stage 4
 
-- Limited Hangoutstage 4
+- Limited Hangout stage 4
 
-- LyingPattern Decoder
+- Lying Pattern Decoder
 
-- Competitive Victimhoodstage 7
+- Competitive Victimhood stage 7
 
 Quick read 6 min · full pattern 13 min
 

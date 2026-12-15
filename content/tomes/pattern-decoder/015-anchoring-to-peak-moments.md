@@ -5,7 +5,7 @@ chapter: 15
 title: "Anchoring to Peak Moments"
 slug: "anchoring-to-peak-moments"
 source_html: "instruments/playbook/site/anchoring-to-peak-moments.html"
-word_count: 1065
+word_count: 1075
 key_concepts: ["What is Anchoring to Peak Moments?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 25 of 53 on the Guilt, pressure and fear line.
 
-Code G 25Stage: HookStandard tactic T063
+Code G 25 Stage: Hook Standard tactic T063
 
 ## What is Anchoring to Peak Moments?
 
@@ -142,18 +142,18 @@ Commitment Traps / Foot-in-the-Door build on small yeses. Hoovering pulls someon
 
 Ordinary nostalgia is shared freely. The mark here is the past brought out to silence the present.
 
-AnchoringPutting forward a first number, price or claim that then shapes how every later figure and offer is judged.
+Anchoring Putting forward a first number, price or claim that then shapes how every later figure and offer is judged.
 
-Commitment Traps / Foot-in-the-DoorWinning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
+Commitment Traps / Foot-in-the-Door Winning a small yes first, then using it to secure a larger one, so each agreement makes the next harder to refuse.
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Favor DebtCiting past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
+Favor Debt Citing past gifts, money or support as the reason someone must agree to a present request. Past kindness is then…
 
-Future FakingMaking vivid promises about a better future together that keep you invested in the present. The promised things never…
+Future Faking Making vivid promises about a better future together that keep you invested in the present. The promised things never…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-Identity HookingSaying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
+Identity Hooking Saying that someone’s identity, skills or successes belong to you, so that standing apart from you means giving up the…
 
-Manufactured ScarcityClaiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.
+Manufactured Scarcity Claiming that a chance, a person or a deal is about to disappear, so that fear of losing it replaces careful thought.

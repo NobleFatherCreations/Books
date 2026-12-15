@@ -5,7 +5,7 @@ chapter: 20
 title: "The Batch"
 slug: "the-batch"
 source_html: "library/wook/the-batch.html"
-word_count: 9372
+word_count: 9375
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","My Guy","Track 01: The Not-Really-a-Dealer"]
 media_cue: null
 ---
@@ -710,8 +710,8 @@ He tested nothing and his name is in the screenshot. Chapter 16 is a man at the 
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -5,7 +5,7 @@ chapter: 150
 title: "The Consent Practice"
 slug: "lens-the-consent-practice"
 source_html: "library/festival/lens-the-consent-practice.html"
-word_count: 765
+word_count: 768
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — The Delete Is The Whole Reputation","The Move","Say This"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ Back to the L.E.N.S. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

@@ -5,7 +5,7 @@ chapter: 118
 title: "False Flag Operations"
 slug: "false-flag-operations"
 source_html: "instruments/playbook/site/false-flag-operations.html"
-word_count: 1033
+word_count: 1040
 key_concepts: ["What is False Flag Operations?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Staging an attack to blame someone else
 
 Station 18 of 25 on the Groups, cults and propaganda line.
 
-Code M 18Stage: ConfuseStandard tactic T164
+Code M 18 Stage: Confuse Standard tactic T164
 
 ## What is False Flag Operations?
 
@@ -140,12 +140,12 @@ Astroturfing fakes ordinary supporters; a false flag fakes an event and its auth
 
 Wedge Issue Exploitation uses real divisions to fracture a coalition, with no deceit about who did what. A false flag is the one where the deception is about who stands behind a staged act.
 
-Astroturfing / Sock PuppetsMaking a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
+Astroturfing / Sock Puppets Making a campaign look like spontaneous public support when it is staged, funded or run by a hidden sponsor.
 
-Choice RestrictionSomeone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
+Choice Restriction Someone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
 
-Divide and ConquerDistance or distrust is created between people who might otherwise support one another, so they do not compare notes…
+Divide and Conquer Distance or distrust is created between people who might otherwise support one another, so they do not compare notes…
 
-Strategic Deception (Denial & Deception / D&D)Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…
+Strategic Deception (Denial & Deception / D&D) Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…

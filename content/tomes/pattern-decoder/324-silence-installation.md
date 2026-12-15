@@ -5,7 +5,7 @@ chapter: 324
 title: "Silence Installation"
 slug: "silence-installation"
 source_html: "instruments/playbook/site/silence-installation.html"
-word_count: 1288
+word_count: 1301
 key_concepts: ["Safety first","What is Silence Installation?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 19 of 28 on the Put-downs that wear you down line.
 
-Code W 19Pattern
+Code W 19 Pattern
 
 ## Safety first
 
@@ -42,17 +42,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Silence Installation is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-Loyalty BindsDefining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
+Loyalty Binds Defining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Silence as PolicyBuilding a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
+Silence as Policy Building a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
 
-Rage as RegulationExplosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.
+Rage as Regulation Explosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.
 
-Pre-PunishmentYou hold yourself back before anyone else can, by not applying, speaking or trying, because past experience taught you…
+Pre-Punishment You hold yourself back before anyone else can, by not applying, speaking or trying, because past experience taught you…
 
 ## Signs it might be this
 
@@ -162,14 +162,14 @@ Loyalty Binds demand that you keep quiet, while silence installation is what is 
 
 Self-Gaslighting Induction is doubting whether what you saw was real, but with silence you know exactly what you saw and cannot say it.
 
-Loyalty BindsDefining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
+Loyalty Binds Defining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Self-Gaslighting InductionThe habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
+Self-Gaslighting Induction The habit of doubting your own memory and perception on reflex, long after anyone else has needed to challenge it.
 
-Silence as PolicyBuilding a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
+Silence as Policy Building a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
 
-Rage as RegulationExplosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.
+Rage as Regulation Explosive anger that reliably ends a disagreement, whatever lies behind it, because the people nearby learn to give way.
 
-Pre-PunishmentYou hold yourself back before anyone else can, by not applying, speaking or trying, because past experience taught you…
+Pre-Punishment You hold yourself back before anyone else can, by not applying, speaking or trying, because past experience taught you…

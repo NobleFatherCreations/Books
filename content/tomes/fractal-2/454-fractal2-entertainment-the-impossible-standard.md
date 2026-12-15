@@ -5,7 +5,7 @@ chapter: 454
 title: "The Impossible Standard"
 slug: "fractal2-entertainment-the-impossible-standard"
 source_html: "library/fractal2/site/fractal2/entertainment/the-impossible-standard.html"
-word_count: 2619
+word_count: 2625
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Conditioning & Behavioral Shaping · 6 tactics
 
 in the music and entertainment industry
 
-- Double Bindsstage 3
+- Double Binds stage 3
 
-- Moving Goalpostsstage 3
+- Moving Goalposts stage 3
 
-- Impossible Metricsstage 3
+- Impossible Metrics stage 3
 
-- Shame Installationstage 3
+- Shame Installation stage 3
 
-- Overcorrection Demandsstage 6
+- Overcorrection Demands stage 6
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
 Quick read 5 min · full pattern 11 min
 

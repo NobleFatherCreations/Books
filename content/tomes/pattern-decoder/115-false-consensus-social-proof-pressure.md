@@ -5,7 +5,7 @@ chapter: 115
 title: "False Consensus / Social Proof Pressure"
 slug: "false-consensus-social-proof-pressure"
 source_html: "instruments/playbook/site/false-consensus-social-proof-pressure.html"
-word_count: 1038
+word_count: 1044
 key_concepts: ["What is False Consensus / Social Proof Pressure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 18 of 22 on the Turning people against you line.
 
-Code P 18Stage: ConfuseStandard tactic T130
+Code P 18 Stage: Confuse Standard tactic T130
 
 ## What is False Consensus / Social Proof Pressure?
 
@@ -144,13 +144,13 @@ Triangulation quotes or compares real or invented third parties against you in a
 
 Flying Monkeys sends actual people to you, but in this tactic the people usually never appear.
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-Information CascadesA belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
+Information Cascades A belief or reputation spreads because each person sees others accepting it, so agreement takes the place of anyone…
 
 ## Where this comes up in the books
 

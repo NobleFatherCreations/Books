@@ -5,7 +5,7 @@ chapter: 239
 title: "Motte-and-Bailey"
 slug: "motte-and-bailey"
 source_html: "instruments/playbook/site/motte-and-bailey.html"
-word_count: 1053
+word_count: 1063
 key_concepts: ["What is Motte-and-Bailey?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 32 of 46 on the Twisting what is real line.
 
-Code T 32Stage: ConfuseStandard tactic T185
+Code T 32 Stage: Confuse Standard tactic T185
 
 ## What is Motte-and-Bailey?
 
@@ -140,18 +140,18 @@ Retroactive Justification changes the reasons for a decision after it is challen
 
 Authority Hijack, Weaponized Therapy-Speak and Accountability Evasion via Diagnosis / Trash-Can Diagnosis borrow outside weight or labels. Motte-and-Bailey is defined by the return trip to the bold claim.
 
-Accountability Evasion via Diagnosis / Trash-Can DiagnosisUsing a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
+Accountability Evasion via Diagnosis / Trash-Can Diagnosis Using a mental-health label about someone as an insult, a verdict, or a way to treat their limits and reactions as…
 
-Authority HijackAuthority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
+Authority Hijack Authority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Just Asking QuestionsAccusations or false claims are put as questions, so the claim spreads while the speaker can say they only asked.
+Just Asking Questions Accusations or false claims are put as questions, so the claim spreads while the speaker can say they only asked.
 
-Preemptive Accusation / Complaint WeaponizationSomeone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
+Preemptive Accusation / Complaint Weaponization Someone accuses another person of a fault first, often the very one they expect to hear about, so the reply sounds…
 
-ProjectionCharging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
+Projection Charging someone with a behavior or motive that the exchange shows more clearly in the person making the charge.
 
-Retroactive JustificationReasons for a decision appear only after it was made and challenged, and are presented as if they were the reasons all…
+Retroactive Justification Reasons for a decision appear only after it was made and challenged, and are presented as if they were the reasons all…

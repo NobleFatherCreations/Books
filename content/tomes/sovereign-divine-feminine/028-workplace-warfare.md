@@ -5,7 +5,7 @@ chapter: 28
 title: "Workplace Warfare"
 slug: "workplace-warfare"
 source_html: "library/feminine/workplace-warfare.html"
-word_count: 1459
+word_count: 1462
 key_concepts: ["In plain words","The Mission","Mirror Scene","Fracture Point","Core Concept","Quick-Start","S — Spot — Name the tactic","E — Establish the frame — Hold the frame"]
 media_cue: null
 ---
@@ -438,8 +438,8 @@ Your success is not something you need to apologize for.
 
 ## Keep reading in the library
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- Playground ProtectorsShaela's guide for brave kids: tricky people, power and friendship
+- Playground Protectors Shaela's guide for brave kids: tricky people, power and friendship
 
-- The Sacred DivideCoercive control inside faith communities, tradition by tradition
+- The Sacred Divide Coercive control inside faith communities, tradition by tradition

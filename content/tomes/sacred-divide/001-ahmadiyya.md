@@ -5,7 +5,7 @@ chapter: 1
 title: "Ahmadiyya"
 slug: "ahmadiyya"
 source_html: "library/faith/ahmadiyya.html"
-word_count: 14667
+word_count: 14797
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The strongest objection, answered","What healthy looks like here","History"]
 media_cue: null
 ---
@@ -66,21 +66,21 @@ The whole page on one screen: how big Ahmadiyya is, who sits at the top, how tha
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial(UK register) 13
+- Accounts published Partial (UK register) 13
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial(published policy) 21
+- Safeguarding policy Partial (published policy) 21
 
-- Police firstPartial(the published policy refers criminal concerns to police; it does not say whether that happens before any internal process) 21
+- Police first Partial (the published policy refers criminal concerns to police; it does not say whether that happens before any internal process) 21
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "An electoral college of senior office-bearers", and to who can remove its holder, "No one; the office is held for life". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "An electoral college of senior office-bearers", and to who can remove its holder, "No one; the office is held for life". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -112,7 +112,7 @@ Nusrat is a composite drawn from documented patterns. No real person is depicted
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -138,7 +138,7 @@ If the Khalifa errs, what written procedure corrects him — and why is there no
 
 Why this matters to you
 
-Try answering the unanswered question yourself: If the Khalifa errs, what written procedure corrects him — and why is there none? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: If the Khalifa errs, what written procedure corrects him — and why is there none? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -158,11 +158,11 @@ Independent sources estimate at least 10–20 million members worldwide, as summ
 
 - The community explicitly renounces violent jihad, and its humanitarian work (Humanity First) is open to all.
 
-Some of that standard is already on the record. The UK association files public accounts with the Charity Commission 1324, and it publishes a safeguarding policy, issued in 2022 and revised in 2024, that refers criminal concerns to police and statutory bodies 21. Contribution rates, marriage rules and the grounds for expulsion are published in the community's own literature 11112, so a member can read the rules that bind them.
+Some of that standard is already on the record. The UK association files public accounts with the Charity Commission 13 24, and it publishes a safeguarding policy, issued in 2022 and revised in 2024, that refers criminal concerns to police and statutory bodies 21. Contribution rates, marriage rules and the grounds for expulsion are published in the community's own literature 1 11 12, so a member can read the rules that bind them.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -318,7 +318,7 @@ Pakistan | Ahmadis were declared non-Muslim by constitutional amendment (1974) 4
 
 Indonesia | A 2008 joint ministerial decree orders them to stop spreading their teaching 7 | The decree preceded mob violence, including the Cikeusik killings of 2011 8.
 
-United Kingdom | Ahmadis are legally free, and the UK hosts the community's global headquarters | The UK charity files public accounts 1324 and publishes a safeguarding policy 21.
+United Kingdom | Ahmadis are legally free, and the UK hosts the community's global headquarters | The UK charity files public accounts 13 24 and publishes a safeguarding policy 21.
 
 ### Who can compel an answer
 
@@ -360,7 +360,7 @@ UK registered charities 13 | Charitable purposes | The charities are publicly re
 
 ### Money in numbers
 
-Chanda is a fixed share of income — 1/16 for Chanda Aam, with Wasiyyat pledges of at least 1/10 of income and estate 12 — recorded per member 19. The only public accounts are where charity law requires them.
+Chanda is a fixed share of income — 1/16 for Chanda Aam, with Wasiyyat pledges of at least 1/10 of income and estate 1 2 — recorded per member 19. The only public accounts are where charity law requires them.
 
 Ahmadiyya Muslim Association UK: income, all from donations
 
@@ -382,7 +382,7 @@ Before you read
 
 Rules with a history. Each card asks the same three questions: what was this rule originally for, has that reason expired, and who benefits from the rule continuing anyway?
 
-- Chanda as a fixed percentage of income - Origin: The rule began with the founder's call for financial sacrifice, which set the Chanda Aam and Wasiyyat rates 12. OFFICIAL POLICY - Then: A small persecuted movement with no state, no endowment and no patrons had to fund itself entirely. - Expired? The reason has partly expired. It is now a global organization with property, media and charities in dozens of countries, and the contribution rates have not been reduced. - Benefits now: The central administration and its schemes benefit. Where charities are registered (UK), disclosure exists 13; elsewhere it depends on the jurisdiction.
+- Chanda as a fixed percentage of income - Origin: The rule began with the founder's call for financial sacrifice, which set the Chanda Aam and Wasiyyat rates 1 2. OFFICIAL POLICY - Then: A small persecuted movement with no state, no endowment and no patrons had to fund itself entirely. - Expired? The reason has partly expired. It is now a global organization with property, media and charities in dozens of countries, and the contribution rates have not been reduced. - Benefits now: The central administration and its schemes benefit. Where charities are registered (UK), disclosure exists 13; elsewhere it depends on the jurisdiction.
 
 - Obedience to the Nizam (the system) - Origin: Unity under the Khalifa became the defining lesson of the 1914 split 20; obedience to the Nizam is taught as a duty 18. - Then: Obedience protected the community against schism and against state persecution that sought to break it apart. - Expired? The external threat is real, but it is now also the reason internal dissent is unspeakable. - Benefits now: The office-bearer structure benefits, and for it loyalty, not audit, is the measure.
 
@@ -414,7 +414,7 @@ How far the institution's authority extends into three private areas: what membe
 
 - Auxiliary membership begins at seven (Atfal for boys, Nasirat for girls), with attendance, study and contribution expectations. OFFICIAL POLICY
 
-- Waqf-e-Nau children are dedicated by their parents before birth, follow a structured syllabus by age, and are asked to renew the pledge themselves at fifteen 1533. OFFICIAL POLICY
+- Waqf-e-Nau children are dedicated by their parents before birth, follow a structured syllabus by age, and are asked to renew the pledge themselves at fifteen 15 33. OFFICIAL POLICY
 
 - In Pakistan, community elders report discrimination against Ahmadi students in educational institutions, as the UK Home Office records 31. The harm to children recorded on this page is overwhelmingly external. GOVERNMENT REPORT
 
@@ -442,11 +442,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 5Taught 7Cultural 18
+Codified 5 Taught 7 Cultural 18
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringCultural5DevaluationTaught6GaslightingCultural7Double BindTaught8Intermittent ReinforcementCultural9Moving the GoalpostsCodified10Strategic AmbiguityCodified11ProjectionCultural12DARVOCultural13Normalization / DesensitizationTaught14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignTaught18Silent Treatment / StonewallingCultural19Manufactured ConsentCodified20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlTaught23InfantilizationCultural24Identity ErosionTaught25Spiritual BypassingCultural26Financial ControlCodified27Manufactured CrisisCultural28DiscardCodified29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Taught 6 Gaslighting Cultural 7 Double Bind Taught 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Codified 10 Strategic Ambiguity Codified 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Taught 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Taught 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Codified 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Taught 23 Infantilization Cultural 24 Identity Erosion Taught 25 Spiritual Bypassing Cultural 26 Financial Control Codified 27 Manufactured Crisis Cultural 28 Discard Codified 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -598,13 +598,13 @@ The standard of success keeps shifting so you can never arrive.
 
 How it shows here
 
-- Aam leads to Wasiyyat, which leads to new schemes, each published with its rates 12; each level of sacrifice exposes the next.
+- Aam leads to Wasiyyat, which leads to new schemes, each published with its rates 1 2; each level of sacrifice exposes the next.
 
 The strongest defense. Sacrifice deepens with faith.
 
 The counter. Name the level at which a member has given enough.
 
-Evidence grade. Codified Each scheme is published with its rates by the community itself 12.
+Evidence grade. Codified Each scheme is published with its rates by the community itself 1 2.
 
 #### 10 · Strategic Ambiguity
 
@@ -754,13 +754,13 @@ Creating the appearance of choice when the conditions of choice were shaped befo
 
 How it shows here
 
-- Waqf-e-Nau children reaffirm at fifteen a pledge made for them before birth 1533.
+- Waqf-e-Nau children reaffirm at fifteen a pledge made for them before birth 15 33.
 
 The strongest defense. They choose it themselves at maturity.
 
 The counter. A choice made against a lifetime of expectation is not a clean choice.
 
-Evidence grade. Codified The pledge before birth and the reaffirmation at fifteen are written programme rules 1533.
+Evidence grade. Codified The pledge before birth and the reaffirmation at fifteen are written programme rules 15 33.
 
 #### 20 · Trauma Bonding
 
@@ -858,7 +858,7 @@ The strongest defense. Financial sacrifice is a pillar.
 
 The counter. Publish the worldwide accounts to the people who pay.
 
-Evidence grade. Codified Fixed percentages, estate pledges and arrears records are set out in the community's own finance rules 12.
+Evidence grade. Codified Fixed percentages, estate pledges and arrears records are set out in the community's own finance rules 1 2.
 
 ### Stage 7 · Discard
 
@@ -1112,7 +1112,7 @@ Why it closes. The persecution does not stop, so the argument against internal c
 
 Where it could be broken, and by whom. Section 3 answers the argument directly: persecution from outside does not make an internal rule beyond question. The loop weakens when members hold their own institution to the freedom of belief the community asks of states (section 23, In closing). That lies with members. This paragraph is analysis, not a documented finding.
 
-An example from this page. Section 16 records that persecution "is real 356 and is also the most effective argument against internal criticism: to question the system is to side with the people attacking the mosques."
+An example from this page. Section 16 records that persecution "is real 3 5 6 and is also the most effective argument against internal criticism: to question the system is to side with the people attacking the mosques."
 
 Why this matters to you
 
@@ -1184,7 +1184,7 @@ Marriage | Yes 11 | Women may not marry out | "Marriage within the faith protect
 
 Housing (Rabwah) | Not found | No independent source was found for housing loss on leaving. | —
 
-Legal jeopardy | Yes — imposed by Pakistan, not the community 314 | Ordinance XX, the passport declaration and a separate electoral list impose it | (external: "Ahmadis are free to be non-Muslims.")
+Legal jeopardy | Yes — imposed by Pakistan, not the community 3 14 | Ordinance XX, the passport declaration and a separate electoral list impose it | (external: "Ahmadis are free to be non-Muslims.")
 
 ### How the cost is denied
 
@@ -1228,15 +1228,15 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 ### Money out, leverage back
 
-- Persecution is real 356 and is also the most effective argument against internal criticism: to question the system is to side with the people attacking the mosques. PATTERN OBSERVED
+- Persecution is real 3 5 6 and is also the most effective argument against internal criticism: to question the system is to side with the people attacking the mosques. PATTERN OBSERVED
 
 - The Wasiyyat scheme links a member's estate and final resting place to lifelong good standing 2. OFFICIAL POLICY
 
-- Waqf-e-Nau creates a generation whose path was assigned before birth, though they are asked to reaffirm it at fifteen 1533. OFFICIAL POLICY
+- Waqf-e-Nau creates a generation whose path was assigned before birth, though they are asked to reaffirm it at fifteen 15 33. OFFICIAL POLICY
 
 ### Who pays
 
-- Ahmadis in Pakistan pay: they are criminally liable for calling themselves Muslim, calling their building a mosque, or using Islamic greetings 35, and they are excluded from the general voter list unless they renounce their faith 14. OFFICIAL POLICY COURT RECORD
+- Ahmadis in Pakistan pay: they are criminally liable for calling themselves Muslim, calling their building a mosque, or using Islamic greetings 3 5, and they are excluded from the general voter list unless they renounce their faith 14. OFFICIAL POLICY COURT RECORD
 
 - Women pay, under the asymmetric marriage rule and a male apex.
 
@@ -1248,7 +1248,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1384,7 +1384,7 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: The community has no apex of its own there; the state defines the community's legal identity 4.
 
-- law: The 1974 amendment, Ordinance XX (1984) and blasphemy laws govern Ahmadis 345.
+- law: The 1974 amendment, Ordinance XX (1984) and blasphemy laws govern Ahmadis 3 4 5.
 
 - documented: The record includes the 2010 Lahore mosque attacks, in which 94 were killed 6, the erased gravestone 25, the exclusion from voting 14 and two deaths in May 2025 34.
 
@@ -1396,9 +1396,9 @@ The same tradition under different governments. What a member can say, leave, ma
 
 ### United Kingdom
 
-- apex: The Khalifa has his headquarters here, and a National President (Amir) leads the UK community 1022.
+- apex: The Khalifa has his headquarters here, and a National President (Amir) leads the UK community 10 22.
 
-- law: Charity law requires public accounts and trustees 1324.
+- law: Charity law requires public accounts and trustees 13 24.
 
 - documented: The record includes a published safeguarding policy that refers criminal concerns to police 21.
 
@@ -1514,7 +1514,7 @@ The history section records that Waqf-e-Nau was launched on 3 April 1987, and th
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1588,7 +1588,7 @@ Practical guidance, not legal advice.
 
 - In Pakistan, your legal status as an Ahmadi does not change with leaving, and the risk you face comes from the law and the crowd, not from the community 3.
 
-- Find support from organizations that know high-control communities, listed in section 25 2627.
+- Find support from organizations that know high-control communities, listed in section 25 26 27.
 
 Why this matters to you
 

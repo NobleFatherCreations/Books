@@ -5,7 +5,7 @@ chapter: 495
 title: "The Scapegoat Machine"
 slug: "fractal2-entertainment-the-scapegoat-machine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-scapegoat-machine.html"
-word_count: 2974
+word_count: 2982
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Identity & Psychological Destruction · 8 tactics
 
 in the music and entertainment industry
 
-- Scapegoatingstage 3
+- Scapegoating stage 3
 
-- Labeling as Identity Warfarestage 3
+- Labeling as Identity Warfare stage 3
 
-- Group ConsolidationPattern Decoder
+- Group Consolidation Pattern Decoder
 
-- Pile-Onsstage 5
+- Pile-Ons stage 5
 
-- Smear Campaignsstage 5
+- Smear Campaigns stage 5
 
-- Ostracismstage 5
+- Ostracism stage 5
 
-- Shame Installationstage 3
+- Shame Installation stage 3
 
-- Internalized ConditioningPattern Decoder
+- Internalized Conditioning Pattern Decoder
 
 Quick read 5 min · full pattern 12 min
 

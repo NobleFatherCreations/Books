@@ -6,7 +6,6 @@ import graph from '../../content/index/graph-coords.json';
 import { renderBody } from './render';
 
 export { cat, back, bridges, graph };
-export const MAX_ARTICLE_BYTES = 52000; // article HTML ceiling so the whole page stays under 70 KB
 export const tomeInfo: Record<string, any> = Object.fromEntries(cat.tomes.map((t: any) => [t.slug, t]));
 export const fileId = (f: string) => f.replace(/^content\/tomes\//, '').replace(/\.md$/, '');
 
@@ -18,7 +17,7 @@ export async function chapters() {
   for (const e of all) {
     const r = renderBody(e.body ?? '', e.data.title, e.id);
     const bytes = Buffer.byteLength(r.html);
-    cache.set(e.id, { entry: e, html: r.html, terms: r.terms, bytes, compiled: bytes <= MAX_ARTICLE_BYTES });
+    cache.set(e.id, { entry: e, html: r.html, terms: r.terms, bytes, compiled: true });
   }
   return cache;
 }

@@ -5,7 +5,7 @@ chapter: 99
 title: "Emotional Blackmail via Self-Harm Threats"
 slug: "emotional-blackmail-via-self-harm-threats"
 source_html: "instruments/playbook/site/emotional-blackmail-via-self-harm-threats.html"
-word_count: 1246
+word_count: 1253
 key_concepts: ["Safety first","What is Emotional Blackmail via Self-Harm Threats?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 16 of 53 on the Guilt, pressure and fear line.
 
-Code G 16Stage: ReplaceStandard tactic T324
+Code G 16 Stage: Replace Standard tactic T324
 
 ## Safety first
 
@@ -150,12 +150,12 @@ Emotional Blackmail attaches many possible losses, such as withdrawn love, expos
 
 Guilt-Tripping stays with blame and conscience and holds no threat of actual harm. This is the entry where your choice is linked to whether someone lives.
 
-Emotional BlackmailMaking love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
+Emotional Blackmail Making love, closeness or the relationship itself depend on doing what someone wants, so that saying no feels like…
 
-Pity PlaysAnswering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
+Pity Plays Answering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Emotional Hostage-TakingLinking your own mood to another person’s answer so openly that they feel responsible for keeping you okay.
+Emotional Hostage-Taking Linking your own mood to another person’s answer so openly that they feel responsible for keeping you okay.
 
-Phobia Indoctrination / CatastrophizingIntense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…
+Phobia Indoctrination / Catastrophizing Intense, out-of-proportion dread attached to actions like leaving, disagreeing or trusting outsiders, until avoiding…

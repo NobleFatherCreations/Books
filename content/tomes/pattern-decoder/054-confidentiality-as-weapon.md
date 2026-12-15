@@ -5,7 +5,7 @@ chapter: 54
 title: "Confidentiality as Weapon"
 slug: "confidentiality-as-weapon"
 source_html: "instruments/playbook/site/confidentiality-as-weapon.html"
-word_count: 1110
+word_count: 1118
 key_concepts: ["What is Confidentiality as Weapon?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 4 of 61 on the Work, school and systems line.
 
-Code S 04Stage: ControlStandard tactic T216
+Code S 04 Stage: Control Standard tactic T216
 
 ## What is Confidentiality as Weapon?
 
@@ -142,14 +142,14 @@ Legal/Administrative Threats mention what an institution might do to you. Confid
 
 Pressure to Sign puts a document in front of you and a clock on you. Here nothing is put in front of you at all, and the pressure comes from absence.
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-HR ShieldingA workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
+HR Shielding A workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
 
-Vague Allegations with High ConsequencesHinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
+Vague Allegations with High Consequences Hinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
 
-Institutional BetrayalAn institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
+Institutional Betrayal An institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…

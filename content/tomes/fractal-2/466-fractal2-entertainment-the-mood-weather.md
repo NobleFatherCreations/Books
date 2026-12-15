@@ -5,7 +5,7 @@ chapter: 466
 title: "The Mood Weather"
 slug: "fractal2-entertainment-the-mood-weather"
 source_html: "library/fractal2/site/fractal2/entertainment/the-mood-weather.html"
-word_count: 3007
+word_count: 3011
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Conditioning & Behavioral Shaping · 4 tactics
 
 in the music and entertainment industry
 
-- Rage as Regulationstage 6
+- Rage as Regulation stage 6
 
-- Emotional Contaminationstage 3
+- Emotional Contamination stage 3
 
-- Emotional Sequencingstage 4
+- Emotional Sequencing stage 4
 
-- FawningPattern Decoder
+- Fawning Pattern Decoder
 
 Quick read 5 min · full pattern 13 min
 

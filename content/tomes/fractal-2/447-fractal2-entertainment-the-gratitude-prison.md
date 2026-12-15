@@ -5,7 +5,7 @@ chapter: 447
 title: "The Gratitude Prison"
 slug: "fractal2-entertainment-the-gratitude-prison"
 source_html: "library/fractal2/site/fractal2/entertainment/the-gratitude-prison.html"
-word_count: 2866
+word_count: 2872
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Capture & Attachment · 6 tactics
 
 in the music and entertainment industry
 
-- Loan-Sharking Giftsstage 1
+- Loan-Sharking Gifts stage 1
 
-- Demand for Gratitudestage 2
+- Demand for Gratitude stage 2
 
-- Weaponized Generosity in Publicstage 1
+- Weaponized Generosity in Public stage 1
 
-- Guilt Legacystage 8
+- Guilt Legacy stage 8
 
-- Obligation Contractsstage 2
+- Obligation Contracts stage 2
 
-- Punishment of Boundariesstage 3
+- Punishment of Boundaries stage 3
 
 Quick read 5 min · full pattern 11 min
 

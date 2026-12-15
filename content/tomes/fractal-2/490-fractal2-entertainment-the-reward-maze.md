@@ -5,7 +5,7 @@ chapter: 490
 title: "The Reward Maze"
 slug: "fractal2-entertainment-the-reward-maze"
 source_html: "library/fractal2/site/fractal2/entertainment/the-reward-maze.html"
-word_count: 2815
+word_count: 2822
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Token EconomyPattern Decoder
+- Token Economy Pattern Decoder
 
-- Intermittent Reinforcementstage 3
+- Intermittent Reinforcement stage 3
 
-- Variable Ratio Reinforcementstage 3
+- Variable Ratio Reinforcement stage 3
 
-- Conditional Worthstage 3
+- Conditional Worth stage 3
 
-- Moving Goalpostsstage 3
+- Moving Goalposts stage 3
 
-- Performance AddictionPattern Decoder
+- Performance Addiction Pattern Decoder
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
 Quick read 5 min · full pattern 12 min
 

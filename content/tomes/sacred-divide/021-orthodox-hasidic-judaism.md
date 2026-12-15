@@ -5,7 +5,7 @@ chapter: 21
 title: "Orthodox / Hasidic Judaism"
 slug: "orthodox-hasidic-judaism"
 source_html: "library/faith/orthodox-hasidic-judaism.html"
-word_count: 19011
+word_count: 19145
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Orthodox / Hasidic Judaism is, who sits at
 
 ### Disclosure scorecard
 
-- Accounts publishedNo
+- Accounts published No
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "The rebbe is chosen by bloodline, settled where necessary by succession fights", and to who can remove its holder, "No one can remove him, and no procedure exists or has ever existed". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "The rebbe is chosen by bloodline, settled where necessary by succession fights", and to who can remove its holder, "No one can remove him, and no procedure exists or has ever existed". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At 11:15 the house is finally quiet. She sits at the kitchen table with tea she 
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. The claims here come from inside: rabbis ruling that abuse reporting
 
 Why this matters to you
 
-Try answering the unanswered question yourself: If the community is voluntary, why did it take state investigators to establish what its own schools were not teaching its own children? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: If the community is voluntary, why did it take state investigators to establish what its own schools were not teaching its own children? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -164,7 +164,7 @@ Some of that standard is already on the record. Rabbi Elyashiv permitted reporti
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -182,25 +182,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- 1740s–1770sBaal Shem Tov's movement; Hasidism spreads in Eastern EuropeCharismatic rebbes create a new authority type: personal, dynastic, spiritually total.
+- 1740s–1770s Baal Shem Tov's movement; Hasidism spreads in Eastern Europe Charismatic rebbes create a new authority type: personal, dynastic, spiritually total.
 
-- 1772–1800sVilna Gaon's opposition; Mitnagdim (the rabbinic opponents of Hasidism)/Hasidic split; yeshiva (religious academy) movement foundedTwo rival systems — dynastic charisma and scholastic elitism — both intensely authoritative.
+- 1772–1800s Vilna Gaon's opposition; Mitnagdim (the rabbinic opponents of Hasidism)/Hasidic split; yeshiva (religious academy) movement founded Two rival systems — dynastic charisma and scholastic elitism — both intensely authoritative.
 
-- 1800sDynastic courts formalize (Satmar, Belz, Ger, Lubavitch, Bobov and others)Succession becomes hereditary property, with institutions as the estate.
+- 1800s Dynastic courts formalize (Satmar, Belz, Ger, Lubavitch, Bobov and others) Succession becomes hereditary property, with institutions as the estate.
 
-- 1881–1939Migration; Agudath Israel founded 1912 as political vehicleReligious authority learns electoral politics.
+- 1881–1939 Migration; Agudath Israel founded 1912 as political vehicle Religious authority learns electoral politics.
 
-- 1939–1945The Holocaust destroys the European heartlandReconstruction is driven by an explicit mandate: rebuild population and insulate from the outside world.
+- 1939–1945 The Holocaust destroys the European heartland Reconstruction is driven by an explicit mandate: rebuild population and insulate from the outside world.
 
-- 1946–1970sRebuilding in Brooklyn, Jerusalem, Bnei Brak, Montreal, LondonTotal communities designed deliberately — schools, housing, employment, marriage inside one boundary.
+- 1946–1970s Rebuilding in Brooklyn, Jerusalem, Bnei Brak, Montreal, London Total communities designed deliberately — schools, housing, employment, marriage inside one boundary.
 
-- 1977–presentIsraeli coalition politics gives Haredi parties leverage over budgets and draft exemptionsState funding sustains a full-time-study economic model. OFFICIAL POLICY
+- 1977–present Israeli coalition politics gives Haredi parties leverage over budgets and draft exemptions State funding sustains a full-time-study economic model. OFFICIAL POLICY
 
-- 1990s–presentExplosive demographic growth; global Chabad emissary network 23The fastest-growing Jewish segment by far.
+- 1990s–present Explosive demographic growth; global Chabad emissary network 23 The fastest-growing Jewish segment by far.
 
-- 2000s–presentAbuse prosecutions (Nechemya Weberman and others); mesirah taboo challenged from withinReporting to police becomes a live internal fight. COURT RECORD
+- 2000s–present Abuse prosecutions (Nechemya Weberman and others); mesirah taboo challenged from within Reporting to police becomes a live internal fight. COURT RECORD
 
-- 2012–presentNew York yeshiva secular-education investigations; Footsteps and OTD (off the derech, "off the path", meaning former members) networks growEducation standards and exit support become public policy questions. GOVERNMENT REPORT / INVESTIGATIVE REPORT
+- 2012–present New York yeshiva secular-education investigations; Footsteps and OTD (off the derech, "off the path", meaning former members) networks grow Education standards and exit support become public policy questions. GOVERNMENT REPORT / INVESTIGATIVE REPORT
 
 ### Moments in the room
 
@@ -284,7 +284,7 @@ The apex is a throne, held for life, passed by blood — and beneath it, the rea
 
 Office | Who sits in it now | Chosen by | Removable by
 
-The rebbe's court | The named dynasties sit here: Satmar, split since 2006 between the brothers Aaron Teitelbaum (Kiryas Joel) and Zalman Teitelbaum (Williamsburg) 1022; Ger, under Yaakov Aryeh Alter; and Belz, under Yissachar Dov Rokeach. Chabad has left its chair empty since 1994 and governs by board instead. | The rebbe is chosen by bloodline, settled where necessary by succession fights. | No one can remove him, and no procedure exists or has ever existed.
+The rebbe's court | The named dynasties sit here: Satmar, split since 2006 between the brothers Aaron Teitelbaum (Kiryas Joel) and Zalman Teitelbaum (Williamsburg) 10 22; Ger, under Yaakov Aryeh Alter; and Belz, under Yissachar Dov Rokeach. Chabad has left its chair empty since 1994 and governs by board instead. | The rebbe is chosen by bloodline, settled where necessary by succession fights. | No one can remove him, and no procedure exists or has ever existed.
 
 The Council of Torah Sages (Agudath Israel) | The seats are held by senior rebbes and roshei yeshiva (heads of yeshivas). | Members are chosen by co-option (existing members select new ones). | No one can remove them.
 
@@ -324,9 +324,9 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | What happened
 
-New York — schools | Private schools must give an education "substantially equivalent" to public schools. In 2022 the Board of Regents adopted rules on how that is decided; a state trial court in Albany struck down parts of them, an appeals court reinstated them, and on 18 June 2025 the Court of Appeals upheld the challenged provisions 1119 | The city's Department of Education found 18 of 39 yeshivas examined not substantially equivalent in 2023, and the state must still affirm 14 of those findings 4. Separately, a 2022 New York Times investigation found that about 100 Hasidic schools had received more than $1 billion in government funding over four years 111221
+New York — schools | Private schools must give an education "substantially equivalent" to public schools. In 2022 the Board of Regents adopted rules on how that is decided; a state trial court in Albany struck down parts of them, an appeals court reinstated them, and on 18 June 2025 the Court of Appeals upheld the challenged provisions 11 19 | The city's Department of Education found 18 of 39 yeshivas examined not substantially equivalent in 2023, and the state must still affirm 14 of those findings 4. Separately, a 2022 New York Times investigation found that about 100 Hasidic schools had received more than $1 billion in government funding over four years 11 12 21
 
-New York — abuse | Criminal law applies whatever the community's rules on informing (mesirah) 1 | Nechemya Weberman was convicted on 59 counts in 2012; community leaders later sought clemency for him 12
+New York — abuse | Criminal law applies whatever the community's rules on informing (mesirah) 1 | Nechemya Weberman was convicted on 59 counts in 2012; community leaders later sought clemency for him 1 2
 
 Israel — military service | The High Court ruled unanimously in 2024 that the army must draft Haredi men and cut funding to yeshivas whose students do not comply 5 | The blanket exemption had lasted decades 5
 
@@ -402,7 +402,7 @@ Hidden. Everything is hidden, because none of it is written.
 
 ### Money in numbers
 
-- New York: Hasidic schools that were not providing a basic education received about $1 billion in government funding over four years, according to a 2022 New York Times investigation 1112.
+- New York: Hasidic schools that were not providing a basic education received about $1 billion in government funding over four years, according to a 2022 New York Times investigation 11 12.
 
 - Israel: state money for yeshiva and kollel students and Haredi schools is set through coalition agreements; the IDI documented how the 2025 allocations avoided normal oversight 13.
 
@@ -522,11 +522,11 @@ This section applies thirty named techniques from domestic-abuse and social-psyc
 
 How the 30 techniques are established here
 
-Codified 2Documented 5Cultural 23
+Codified 2 Documented 5 Cultural 23
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingCultural4HooveringCultural5DevaluationCultural6GaslightingCultural7Double BindCultural8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVODocumented13Normalization / DesensitizationCultural14IsolationCodified15TriangulationCultural16Flying MonkeysCultural17Smear CampaignDocumented18Silent Treatment / StonewallingCodified19Manufactured ConsentDocumented20Trauma BondingCultural21Learned HelplessnessDocumented22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisCultural28DiscardDocumented29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Cultural 4 Hoovering Cultural 5 Devaluation Cultural 6 Gaslighting Cultural 7 Double Bind Cultural 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Documented 13 Normalization / Desensitization Cultural 14 Isolation Codified 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Documented 18 Silent Treatment / Stonewalling Codified 19 Manufactured Consent Documented 20 Trauma Bonding Cultural 21 Learned Helplessness Documented 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Documented 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1522,7 +1522,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1764,7 +1764,7 @@ If rabbis have ruled that reporting abuse is not mesirah, a family that reports 
 
 #### Example already on this page
 
-The law table records that criminal law applies whatever the community's rules on informing. Nechemya Weberman was convicted on 59 counts in 2012, and community leaders later sought clemency for him 12.
+The law table records that criminal law applies whatever the community's rules on informing. Nechemya Weberman was convicted on 59 counts in 2012, and community leaders later sought clemency for him 1 2.
 
 Question 3 of 6
 
@@ -1776,7 +1776,7 @@ Public money brings a public right to know what it pays for. The question asks w
 
 #### Example already on this page
 
-The law table records that the city found 18 of 39 yeshivas examined not "substantially equivalent" in 2023, and that about 100 Hasidic schools had received more than $1 billion in government funding over four years 41112.
+The law table records that the city found 18 of 39 yeshivas examined not "substantially equivalent" in 2023, and that about 100 Hasidic schools had received more than $1 billion in government funding over four years 4 11 12.
 
 Question 4 of 6
 
@@ -1822,7 +1822,7 @@ Nothing here asks you to stop covering your hair or to eat treif (non-kosher foo
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1892,9 +1892,9 @@ Practical guidance, not legal advice.
 
 - If you have children, see a family lawyer before you act; custody can become the hardest part.
 
-- If you are married, a religious divorce needs a get; see the help below 1516.
+- If you are married, a religious divorce needs a get; see the help below 15 16.
 
-- If you or a child were abused, go to the police; the law does not require you to ask a rabbi first 16.
+- If you or a child were abused, go to the police; the law does not require you to ask a rabbi first 1 6.
 
 - Find others who have left 7.
 

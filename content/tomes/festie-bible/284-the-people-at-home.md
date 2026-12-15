@@ -5,7 +5,7 @@ chapter: 284
 title: "H.O.M.E.: For The People At Home Edition"
 slug: "the-people-at-home"
 source_html: "library/festival/the-people-at-home.html"
-word_count: 523
+word_count: 526
 key_concepts: ["The H.O.M.E. check","How the guide is built","Sentences to carry","The 7 scenarios","Keep reading in the library"]
 media_cue: null
 ---
@@ -76,8 +76,8 @@ Somebody you love is going, and you are not. This one is for you — short, hone
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

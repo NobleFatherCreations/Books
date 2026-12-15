@@ -5,7 +5,7 @@ chapter: 472
 title: "The Paper Trail Ambush"
 slug: "fractal2-entertainment-the-paper-trail-ambush"
 source_html: "library/fractal2/site/fractal2/entertainment/the-paper-trail-ambush.html"
-word_count: 2977
+word_count: 2984
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Institutional & Systemic · 7 tactics
 
 in the music and entertainment industry
 
-- Paper-Trail Trapsstage 6
+- Paper-Trail Traps stage 6
 
-- False Reportsstage 6
+- False Reports stage 6
 
-- Complaint Weaponizationstage 4
+- Complaint Weaponization stage 4
 
-- Preemptive Accusationstage 4
+- Preemptive Accusation stage 4
 
-- Primingstage 4
+- Priming stage 4
 
-- Selective Memorystage 4
+- Selective Memory stage 4
 
-- Vague Allegationsstage 6
+- Vague Allegations stage 6
 
 Quick read 5 min · full pattern 12 min
 

@@ -5,7 +5,7 @@ chapter: 264
 title: "Performance Framework Manipulation"
 slug: "performance-framework-manipulation"
 source_html: "instruments/playbook/site/performance-framework-manipulation.html"
-word_count: 1035
+word_count: 1043
 key_concepts: ["What is Performance Framework Manipulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 14 of 61 on the Work, school and systems line.
 
-Code S 14Stage: DevalueStandard tactic T103
+Code S 14 Stage: Devalue Standard tactic T103
 
 ## What is Performance Framework Manipulation?
 
@@ -138,14 +138,14 @@ Here the harm is built into scoring and records with no report involved, unlike 
 
 Algorithmic Management also scores people, but through automated systems with no person to ask. This one is usually a human-run process with judgment applied unevenly.
 
-Institutional BetrayalAn institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
+Institutional Betrayal An institution that people depend on fails to prevent harm or to treat them fairly afterward, adding a second injury.
 
-Silence as PolicyBuilding a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
+Silence as Policy Building a workplace culture in which people learn that speaking up brings punishment and staying quiet brings safety.
 
-MicromanagementSoftware that assigns tasks, tracks output and makes decisions about workers’ hours, pay or jobs, with little human…
+Micromanagement Software that assigns tasks, tracks output and makes decisions about workers’ hours, pay or jobs, with little human…
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Moving GoalpostsChanging what counts as success after you have met the standard that was set, so that you can never quite finish.
+Moving Goalposts Changing what counts as success after you have met the standard that was set, so that you can never quite finish.
 
-“Managed Out” Through ExhaustionSlowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…
+“Managed Out” Through Exhaustion Slowly removing a person’s meaningful work, visibility and belonging until their leaving looks like a free choice on…

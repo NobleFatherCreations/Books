@@ -5,7 +5,7 @@ chapter: 160
 title: "Idealize-Devalue-Discard Cycle"
 slug: "idealize-devalue-discard-cycle"
 source_html: "instruments/playbook/site/idealize-devalue-discard-cycle.html"
-word_count: 1112
+word_count: 1123
 key_concepts: ["What is Idealize-Devalue-Discard Cycle?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Put on a pedestal, then dropped
 
 Station 23 of 31 on the Love that hooks you line.
 
-Code L 23Pattern
+Code L 23 Pattern
 
 ## What is Idealize-Devalue-Discard Cycle?
 
@@ -36,13 +36,13 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Idealize-Devalue-Discard Cycle is a combination of tactics used together. It is made of these tactics, usually in this order:
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Pedestal Ploy / The Exception ScriptTelling you that you are uniquely different from everyone around you. Keeping that special status then depends on…
+Pedestal Ploy / The Exception Script Telling you that you are uniquely different from everyone around you. Keeping that special status then depends on…
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Sudden DevaluationAn abrupt shift from investment to disposal.
+Sudden Devaluation An abrupt shift from investment to disposal.
 
 ## Signs it might be this
 
@@ -150,14 +150,14 @@ Love Bombing covers only the first stage, the overwhelming early affection, and 
 
 Negging is a steady stream of backhanded put-downs that can occur at any point. The cycle is the whole three-part arc, from the pedestal through the decline to the drop.
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Hoovering / Relief BaitReaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
+Hoovering / Relief Bait Reaching out to draw someone back into a relationship after they have pulled away or ended it. This often comes with…
 
-NeggingSlipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
+Negging Slipping in a subtle insult, wrapped as a compliment or a joke. You end up feeling a little smaller and a little more…
 
-SplittingSeeing a person or group as all good or all bad, with no middle ground, and flipping that view suddenly after a minor…
+Splitting Seeing a person or group as all good or all bad, with no middle ground, and flipping that view suddenly after a minor…
 
-Intermittent Reinforcement / Push-PullA repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
+Intermittent Reinforcement / Push-Pull A repeating cycle of warmth and distance that leaves the other person working to get back to the warm stretch.
 
-Trauma BondingA strong attachment that grows through cycles of hurt, then comfort from the same person. Fear and closeness become…
+Trauma Bonding A strong attachment that grows through cycles of hurt, then comfort from the same person. Fear and closeness become…

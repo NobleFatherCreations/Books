@@ -5,7 +5,7 @@ chapter: 109
 title: "Exaggeration"
 slug: "exaggeration"
 source_html: "instruments/playbook/site/exaggeration.html"
-word_count: 1010
+word_count: 1017
 key_concepts: ["What is Exaggeration?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 16 of 46 on the Twisting what is real line.
 
-Code T 16Stage: ConfuseStandard tactic T150
+Code T 16 Stage: Confuse Standard tactic T150
 
 ## What is Exaggeration?
 
@@ -134,15 +134,15 @@ Vague Allegations refers to unnamed critics or unspecified charges, while exagge
 
 Fabricated Evidence invents proof. Exaggeration needs none, only a word like ‘always’ that cannot be checked and that one example from you can puncture.
 
-Vague Allegations with High ConsequencesHinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
+Vague Allegations with High Consequences Hinting that unnamed people have complaints about someone, without saying what the complaints are. The claim cannot be…
 
-LyingSaying something the speaker knows to be untrue so that another person will believe it and act on it.
+Lying Saying something the speaker knows to be untrue so that another person will believe it and act on it.
 
-Forged Screenshots / Edited EvidencePassing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
+Forged Screenshots / Edited Evidence Passing off invented or altered messages, images or documents as genuine proof of something that did not happen or was…
 
-Semantic TrapsSteering a conversation to the exact wording someone used, so the original concern gets lost in a fight about…
+Semantic Traps Steering a conversation to the exact wording someone used, so the original concern gets lost in a fight about…
 
-Loaded LanguageChoosing words that carry a verdict, label or insult so that a judgment is made before the facts are discussed.
+Loaded Language Choosing words that carry a verdict, label or insult so that a judgment is made before the facts are discussed.
 
 ## Where this comes up in the books
 

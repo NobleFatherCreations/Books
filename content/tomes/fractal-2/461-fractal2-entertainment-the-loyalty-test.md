@@ -5,7 +5,7 @@ chapter: 461
 title: "The Loyalty Test"
 slug: "fractal2-entertainment-the-loyalty-test"
 source_html: "library/fractal2/site/fractal2/entertainment/the-loyalty-test.html"
-word_count: 2952
+word_count: 2959
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Manufactured Urgencystage 2
+- Manufactured Urgency stage 2
 
-- False Dilemmastage 4
+- False Dilemma stage 4
 
-- Duty Scriptsstage 2
+- Duty Scripts stage 2
 
-- Baitingstage 3
+- Baiting stage 3
 
-- Enforcing Trivial Demandsstage 6
+- Enforcing Trivial Demands stage 6
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
-- Punishment of Boundariesstage 3
+- Punishment of Boundaries stage 3
 
 Quick read 5 min · full pattern 12 min
 

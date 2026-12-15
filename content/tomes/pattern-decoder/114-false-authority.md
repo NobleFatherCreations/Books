@@ -5,7 +5,7 @@ chapter: 114
 title: "False Authority"
 slug: "false-authority"
 source_html: "instruments/playbook/site/false-authority.html"
-word_count: 1058
+word_count: 1066
 key_concepts: ["What is False Authority?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 28 of 46 on the Twisting what is real line.
 
-Code T 28Stage: ConfuseStandard tactic T129
+Code T 28 Stage: Confuse Standard tactic T129
 
 ## What is False Authority?
 
@@ -134,17 +134,17 @@ This tactic places the verdict on reality, so arguing with it looks unreasonable
 
 Here the person may admit lots of things but insists their framing of them is the only neutral one.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Authority HijackAuthority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
+Authority Hijack Authority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
 
-Pseudo-Profundity / Intellectual IntimidationPseudo-profundity uses grand, technical or abstract language that sounds deep but explains little, so questioning it…
+Pseudo-Profundity / Intellectual Intimidation Pseudo-profundity uses grand, technical or abstract language that sounds deep but explains little, so questioning it…
 
-Credential-CostumingWearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
+Credential-Costuming Wearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
 
 ## Where this comes up in the books
 

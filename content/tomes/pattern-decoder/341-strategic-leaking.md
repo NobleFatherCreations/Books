@@ -5,7 +5,7 @@ chapter: 341
 title: "Strategic Leaking"
 slug: "strategic-leaking"
 source_html: "instruments/playbook/site/strategic-leaking.html"
-word_count: 1015
+word_count: 1022
 key_concepts: ["What is Strategic Leaking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 17 of 25 on the Groups, cults and propaganda line.
 
-Code M 17Stage: ConfuseStandard tactic T165
+Code M 17 Stage: Confuse Standard tactic T165
 
 ## What is Strategic Leaking?
 
@@ -140,12 +140,12 @@ Agent of Influence works through a person with a credible public platform, and a
 
 A leak is about how it is delivered.
 
-Strategic Deception (Denial & Deception / D&D)Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…
+Strategic Deception (Denial & Deception / D&D) Organized efforts by a state or institution to hide what is real and show something false, so an opponent plans…
 
-Agent of Influence OperationsA public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
+Agent of Influence Operations A public figure, such as a journalist, academic, politician or executive, who is secretly guided by an outside party…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Choice RestrictionSomeone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
+Choice Restriction Someone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
 
-Cyber Manipulation Operations (CMOs)Quietly changing, inventing or deleting data inside a system, so people make decisions based on records they believe…
+Cyber Manipulation Operations (CMOs) Quietly changing, inventing or deleting data inside a system, so people make decisions based on records they believe…

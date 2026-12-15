@@ -5,7 +5,7 @@ chapter: 57
 title: "Systemic Entrapment"
 slug: "fractal2-entertainment-systemic-entrapment"
 source_html: "library/fractal2/site/fractal2/entertainment/systemic-entrapment.html"
-word_count: 3058
+word_count: 3066
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,21 +16,21 @@ Institutional & Systemic · 8 tactics
 
 in the music and entertainment industry
 
-- Financial Dependence by Designstage 2
+- Financial Dependence by Design stage 2
 
-- Isolationstage 5
+- Isolation stage 5
 
-- Information ControlPattern Decoder
+- Information Control Pattern Decoder
 
-- Legal/Administrative Threatsstage 6
+- Legal/Administrative Threats stage 6
 
-- Phobia Indoctrinationstage 6
+- Phobia Indoctrination stage 6
 
-- Golden Barsstage 2
+- Golden Bars stage 2
 
-- Process Exhaustionstage 6
+- Process Exhaustion stage 6
 
-- Diffusion of Responsibilitystage 4
+- Diffusion of Responsibility stage 4
 
 Quick read 5 min · full pattern 12 min
 

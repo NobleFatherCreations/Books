@@ -5,7 +5,7 @@ chapter: 223
 title: "Maternal Gatekeeping"
 slug: "maternal-gatekeeping"
 source_html: "instruments/playbook/site/maternal-gatekeeping.html"
-word_count: 1100
+word_count: 1107
 key_concepts: ["What is Maternal Gatekeeping?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ One parent blocking the other’s care of children
 
 Station 48 of 50 on the Control over your life line.
 
-Code C 48Stage: ReplaceStandard tactic T331
+Code C 48 Stage: Replace Standard tactic T331
 
 ## What is Maternal Gatekeeping?
 
@@ -142,15 +142,15 @@ Interruption patterns cut someone off in group talk, while here the cutting off 
 
 Here the target is the caregiving role itself, not a message.
 
-GatekeepingControlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
+Gatekeeping Controlling who can reach certain people, information, resources or opportunities, so some people must ask permission…
 
-Interruption PatternsThe same people keep getting cut off in group conversations, so their points never get finished while other speakers…
+Interruption Patterns The same people keep getting cut off in group conversations, so their points never get finished while other speakers…
 
-Punishment by ProxyTrouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…
+Punishment by Proxy Trouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…
 
-InfantilizationTreating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
+Infantilization Treating a capable adult as if they cannot manage their own money, tasks or decisions, and taking those over.
 
-Behavior ControlSetting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
+Behavior Control Setting rules about what another adult may wear, where they may go and who they may see, and enforcing them.
 
 ## Where this comes up in the books
 

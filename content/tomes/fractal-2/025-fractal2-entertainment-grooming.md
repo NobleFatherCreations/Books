@@ -5,7 +5,7 @@ chapter: 25
 title: "Grooming"
 slug: "fractal2-entertainment-grooming"
 source_html: "library/fractal2/site/fractal2/entertainment/grooming.html"
-word_count: 3161
+word_count: 3168
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Capture & Attachment · 7 tactics
 
 in the music and entertainment industry
 
-- Love Bombingstage 1
+- Love Bombing stage 1
 
-- Boundary Testingstage 2
+- Boundary Testing stage 2
 
-- Manufactured Intimacystage 1
+- Manufactured Intimacy stage 1
 
-- Intermittent Reinforcementstage 3
+- Intermittent Reinforcement stage 3
 
-- Isolationstage 5
+- Isolation stage 5
 
-- Identity Hookingstage 2
+- Identity Hooking stage 2
 
-- Conditional Lovestage 3
+- Conditional Love stage 3
 
 Quick read 5 min · full pattern 13 min
 

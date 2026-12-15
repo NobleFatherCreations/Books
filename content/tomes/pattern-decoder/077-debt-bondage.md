@@ -5,7 +5,7 @@ chapter: 77
 title: "Debt Bondage"
 slug: "debt-bondage"
 source_html: "instruments/playbook/site/debt-bondage.html"
-word_count: 1025
+word_count: 1030
 key_concepts: ["Safety first","What is Debt Bondage?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 25 of 50 on the Control over your life line.
 
-Code C 25Stage: ControlStandard tactic T296
+Code C 25 Stage: Control Standard tactic T296
 
 ## Safety first
 
@@ -146,8 +146,8 @@ Coerced Debt loads debt onto you in your own name, often in a close relationship
 
 Confidentiality as Weapon keeps you silent with secrecy; bondage keeps you working with debt. Ordinary pay advances differ because they are fixed, written and falling.
 
-Coerced DebtLoans, credit or bills are taken out in your name, or you are pressured into them, without real consent, so you carry…
+Coerced Debt Loans, credit or bills are taken out in your name, or you are pressured into them, without real consent, so you carry…
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
-Paper-Trail TrapsCreating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…
+Paper-Trail Traps Creating or shaping written records, like write-ups, emails and notes, to build a one-sided case against someone who…

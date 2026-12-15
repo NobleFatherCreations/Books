@@ -5,7 +5,7 @@ chapter: 473
 title: "The Paper Trail Fabrication"
 slug: "fractal2-entertainment-the-paper-trail-fabrication"
 source_html: "library/fractal2/site/fractal2/entertainment/the-paper-trail-fabrication.html"
-word_count: 3072
+word_count: 3077
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -18,15 +18,15 @@ in the music and entertainment industry
 
 - Trigger Identification
 
-- Retroactive Recharacterizationstage 4
+- Retroactive Recharacterization stage 4
 
-- Pattern Seedingstage 6
+- Pattern Seeding stage 6
 
-- Asymmetric Curationstage 6
+- Asymmetric Curation stage 6
 
-- Access Delaystage 6
+- Access Delay stage 6
 
-- Institutional Citationstage 6
+- Institutional Citation stage 6
 
 Quick read 5 min · full pattern 12 min
 

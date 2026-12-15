@@ -5,7 +5,7 @@ chapter: 441
 title: "The Frog in Boiling Water"
 slug: "fractal2-entertainment-the-frog-in-boiling-water"
 source_html: "library/fractal2/site/fractal2/entertainment/the-frog-in-boiling-water.html"
-word_count: 2790
+word_count: 2796
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Conditioning & Behavioral Shaping · 6 tactics
 
 in the music and entertainment industry
 
-- Boundary Testingstage 2
+- Boundary Testing stage 2
 
-- Normalizationstage 4
+- Normalization stage 4
 
-- Minimizationstage 3
+- Minimization stage 3
 
-- Commitment Trapsstage 2
+- Commitment Traps stage 2
 
-- Sunk Cost Exploitationstage 2
+- Sunk Cost Exploitation stage 2
 
-- Ambient Abusestage 4
+- Ambient Abuse stage 4
 
 Quick read 5 min · full pattern 11 min
 

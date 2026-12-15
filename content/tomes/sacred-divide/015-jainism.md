@@ -5,7 +5,7 @@ chapter: 15
 title: "Jainism"
 slug: "jainism"
 source_html: "library/faith/jainism.html"
-word_count: 16524
+word_count: 16655
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Jainism is, who sits at the top, how that 
 
 ### Disclosure scorecard
 
-- Accounts publishedNo
+- Accounts published No
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Lineage designation", and to who can remove its holder, "Nobody below". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Lineage designation", and to who can remove its holder, "Nobody below". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At nine Aarti asks if she can stop, and then, immediately, asks whether Nita wil
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -140,13 +140,13 @@ Marriage and business networks | Yes | Community integration means religious sta
 
 The objection. Nobody in this community forces anyone to do anything.
 
-What is true in it. The most accurate defense in the codex, and accurate for the monastic orders: nothing in them enforces lay conformity. It is not accurate for every community body. Caste and community councils have imposed social boycotts on Jain families, and Maharashtra legislated against the practice in 2016 1415.
+What is true in it. The most accurate defense in the codex, and accurate for the monastic orders: nothing in them enforces lay conformity. It is not accurate for every community body. Caste and community councils have imposed social boycotts on Jain families, and Maharashtra legislated against the practice in 2016 14 15.
 
 The answer. Which is exactly the finding. In a community this small and this commercially interwoven, total visibility makes force unnecessary — religious standing and business credit are the same asset. Anekantavada (the doctrine that reality has many sides and no single view captures it) is the tradition's own instrument for examining that, and it was not meant to be pointed only outward.
 
 Why this matters to you
 
-Try answering the unanswered question yourself: A tradition this serious about harm to the smallest insect — who examines the harm to the girl fasting for her family's standing? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: A tradition this serious about harm to the smallest insect — who examines the harm to the girl fasting for her family's standing? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -164,7 +164,7 @@ Jainism has ~4–5 million adherents, mostly in India. It is an ancient path of 
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -182,23 +182,23 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- c. 9th–5th c. BCETradition of 24 tirthankaras; Parshvanatha and then Mahavira (c. 599–527 BCE)Radical nonviolence and asceticism established as a full path outside Vedic priesthood.
+- c. 9th–5th c. BCE Tradition of 24 tirthankaras; Parshvanatha and then Mahavira (c. 599–527 BCE) Radical nonviolence and asceticism established as a full path outside Vedic priesthood.
 
-- c. 300 BCE–100 CESvetambara/Digambara division; Agamas (the canonical scriptures) compiledInstitutional split over monastic practice, especially clothing and women's capacity for liberation.
+- c. 300 BCE–100 CE Svetambara/Digambara division; Agamas (the canonical scriptures) compiled Institutional split over monastic practice, especially clothing and women's capacity for liberation.
 
-- 100–1200 CERoyal patronage in western and southern India; temple building; monastic orders formalizeWealthy lay patronage creates a durable temple economy.
+- 100–1200 CE Royal patronage in western and southern India; temple building; monastic orders formalize Wealthy lay patronage creates a durable temple economy.
 
-- 1200–1800Muslim and then Maratha-era adaptation; merchant communities consolidateThe community's commercial specialization becomes its social infrastructure.
+- 1200–1800 Muslim and then Maratha-era adaptation; merchant communities consolidate The community's commercial specialization becomes its social infrastructure.
 
-- 1800sColonial-era reform; print culture; diaspora trading networksCommunity identity codified; institutions modernize.
+- 1800s Colonial-era reform; print culture; diaspora trading networks Community identity codified; institutions modernize.
 
-- 1900sGlobal diaspora (East Africa, UK, US); institutional philanthropy expandsDiaspora wealth funds temples and community institutions internationally.
+- 1900s Global diaspora (East Africa, UK, US); institutional philanthropy expands Diaspora wealth funds temples and community institutions internationally.
 
-- 1970s–presentDiaspora temple building; animal-welfare and vegetarian advocacyAnimal-welfare and vegetarian advocacy reaches beyond the community; this page does not measure how far.
+- 1970s–present Diaspora temple building; animal-welfare and vegetarian advocacy Animal-welfare and vegetarian advocacy reaches beyond the community; this page does not measure how far.
 
-- 2015Rajasthan High Court rules santhara (sallekhana, the ritual fast toward death) illegal; Supreme Court stays the rulingThe state and the tradition collide over religious dying and family pressure. COURT RECORD
+- 2015 Rajasthan High Court rules santhara (sallekhana, the ritual fast toward death) illegal; Supreme Court stays the ruling The state and the tradition collide over religious dying and family pressure. COURT RECORD
 
-- 2000s–presentDebates over women's monastic status, caste practice, and business-community insularityInternal reform pressure in a small, tightly networked community.
+- 2000s–present Debates over women's monastic status, caste practice, and business-community insularity Internal reform pressure in a small, tightly networked community.
 
 ### Moments in the room
 
@@ -242,7 +242,7 @@ Branch | Where | What differs on this page's questions
 
 Śvetāmbara — Sthanakvasi and Terapanth | Rajasthan, Gujarat, diaspora | Neither order worships images, and the Terapanth has a single Acharya (Mahashraman, since 2010) 5
 
-Digambara | Karnataka, Maharashtra, Madhya Pradesh | Its monks go naked, and it holds that women cannot attain liberation without rebirth as men 67
+Digambara | Karnataka, Maharashtra, Madhya Pradesh | Its monks go naked, and it holds that women cannot attain liberation without rebirth as men 6 7
 
 About 4.45 million Jains in India (2011), with literacy of 94.9%, the highest of any religious community 1.
 
@@ -320,7 +320,7 @@ Question | What the law says | Where it stands
 
 Santhara (fast unto death) | The Rajasthan High Court treated it as suicide in 2015 2 | The Supreme Court stayed that ruling weeks later; the appeal is still pending 3
 
-Children's renunciation (diksha) | No law sets a minimum age; bills have failed since 1955 4 | A Surat family court stayed a seven-year-old girl's initiation in December 2025 on her father's plea, before a ceremony set for 8 February 2026 417. This page records no later order.
+Children's renunciation (diksha) | No law sets a minimum age; bills have failed since 1955 4 | A Surat family court stayed a seven-year-old girl's initiation in December 2025 on her father's plea, before a ceremony set for 8 February 2026 4 17. This page records no later order.
 
 Abuse by monks | Ordinary criminal law applies 9 | A Digambar monk was sentenced to ten years for rape in 2025 9
 
@@ -380,7 +380,7 @@ Oshwal Association of the UK: income
 
 £ million, years to 31 December — A UK Jain community charity; public because charity law requires it. 8
 
-- Oshwal Association, 2025: £2.10m income and about £1.7m spent 816. This page does not record the share that came from donations.
+- Oshwal Association, 2025: £2.10m income and about £1.7m spent 8 16. This page does not record the share that came from donations.
 
 - Temple trusts and auctioned ritual sponsorships in India: this page names no trust and cites no accounts for one, so it cannot say what they publish.
 
@@ -494,11 +494,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Taught 2Cultural 28
+Taught 2 Cultural 28
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringTaught5DevaluationCultural6GaslightingCultural7Double BindCultural8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Taught 5 Devaluation Cultural 6 Gaslighting Cultural 7 Double Bind Cultural 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1426,7 +1426,7 @@ Marriage and business networks | Yes | Community integration means religious sta
 
 Family honor | Yes | Public austerity and dietary conformity are family status; deviation is visible immediately | “No one forces anyone to fast.”
 
-Formal religious sanction | Rare | The monastic orders have no excommunication apparatus for ordinary members, but community councils have imposed boycotts on families 1415. | The denial is accurate for the monastic orders, since their exit penalties are low.
+Formal religious sanction | Rare | The monastic orders have no excommunication apparatus for ordinary members, but community councils have imposed boycotts on families 14 15. | The denial is accurate for the monastic orders, since their exit penalties are low.
 
 Spiritual framing | Yes | Karmic consequence for harm and laxity; guilt as the primary enforcement | “That is simply what karma means.”
 
@@ -1490,7 +1490,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1578,7 +1578,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - record: The Tribune, February 2026 4; The Week (PTI), 10 December 2025 17
 
-- outcome: The Surat family court stayed the diksha in December 2025 417.
+- outcome: The Surat family court stayed the diksha in December 2025 4 17.
 
 - tactics: 19 · Manufactured Consent, 22 · Benevolent Control
 
@@ -1662,9 +1662,9 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: No single authority; Acharyas lead their own orders 5.
 
-- law: Santhara and diksha have come before the courts 234.
+- law: Santhara and diksha have come before the courts 2 3 4.
 
-- documented: The record includes the 2015 santhara ruling and stay 23, the December 2025 diksha stay 4 and the 2025 rape conviction 9.
+- documented: The record includes the 2015 santhara ruling and stay 2 3, the December 2025 diksha stay 4 and the 2025 rape conviction 9.
 
 - exit: Leaving the monastic life is possible; for children initiated young, the question is whether they could choose at all.
 
@@ -1780,7 +1780,7 @@ Sources for this section: 4 6 7
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1848,7 +1848,7 @@ Practical guidance, not legal advice.
 
 - If a monk or nun abuses you, go to the police; a court has convicted a monk 9.
 
-- Find support 101112.
+- Find support 10 11 12.
 
 Why this matters to you
 

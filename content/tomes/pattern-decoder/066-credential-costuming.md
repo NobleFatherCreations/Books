@@ -5,7 +5,7 @@ chapter: 66
 title: "Credential-Costuming"
 slug: "credential-costuming"
 source_html: "instruments/playbook/site/credential-costuming.html"
-word_count: 1050
+word_count: 1057
 key_concepts: ["What is Credential-Costuming?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Fake or inflated titles to stop questions
 
 Station 29 of 46 on the Twisting what is real line.
 
-Code T 29Stage: IdealizeStandard tactic T014
+Code T 29 Stage: Idealize Standard tactic T014
 
 ## What is Credential-Costuming?
 
@@ -142,15 +142,15 @@ This one raises standing to block questions. Social Engineering often borrows a 
 
 Here the title is the point.
 
-CatfishingBuilding an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
+Catfishing Building an online relationship behind a made-up identity, such as borrowed photos or an invented life story, so…
 
-Pity PlaysAnswering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
+Pity Plays Answering a concern by showing helplessness or being the victim. The person who raised it ends up giving comfort, and…
 
-Social EngineeringGetting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
+Social Engineering Getting someone to hand over information, access or action by playing on their trust, urgency or habits, usually with…
 
-False AuthorityPresenting a personal opinion or bias as neutral fact. Disagreeing then looks like arguing against reality.
+False Authority Presenting a personal opinion or bias as neutral fact. Disagreeing then looks like arguing against reality.
 
-Halo Effect ExploitationAnswering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…
+Halo Effect Exploitation Answering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…
 
 ## Where this comes up in the books
 

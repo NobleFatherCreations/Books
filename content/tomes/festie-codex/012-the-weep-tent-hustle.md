@@ -5,7 +5,7 @@ chapter: 12
 title: "The Weep Tent Hustle"
 slug: "the-weep-tent-hustle"
 source_html: "library/wook/the-weep-tent-hustle.html"
-word_count: 11256
+word_count: 11259
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Weep Tent Operator","Track 01: The Trauma Dump Trap"]
 media_cue: null
 ---
@@ -838,8 +838,8 @@ The lantern circle is where Asher runs his moves. Chapter 8 is where the moves g
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

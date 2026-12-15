@@ -5,7 +5,7 @@ chapter: 289
 title: "I Can’t Reach Them"
 slug: "home-i-cant-reach-them"
 source_html: "library/festival/home-i-cant-reach-them.html"
-word_count: 772
+word_count: 775
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","The Move","Say This","The Truth"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ Back to the H.O.M.E. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

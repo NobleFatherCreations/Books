@@ -5,7 +5,7 @@ chapter: 132
 title: "Forced Forgiveness / Weaponized Forgiveness"
 slug: "forced-forgiveness-weaponized-forgiveness"
 source_html: "instruments/playbook/site/forced-forgiveness-weaponized-forgiveness.html"
-word_count: 1098
+word_count: 1105
 key_concepts: ["Safety first","What is Forced Forgiveness / Weaponized Forgiveness?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 50 of 53 on the Guilt, pressure and fear line.
 
-Code G 50Stage: DiscardStandard tactic T302
+Code G 50 Stage: Discard Standard tactic T302
 
 ## Safety first
 
@@ -150,12 +150,12 @@ Denial disputes the events, where this skips past them. A Non-Apology Apology of
 
 Here the sorry may be missing entirely, and the pressure falls on your forgiveness instead.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Non-Apology ApologiesA statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
+Non-Apology Apologies A statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
 
-Toxic Positivity / Weaponized OptimismToxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…
+Toxic Positivity / Weaponized Optimism Toxic positivity insists on cheer in answer to real pain or a real complaint, so the feeling becomes the problem and…
 
-“We’re Family” ErasureUsing family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.
+“We’re Family” Erasure Using family loyalty to make fairness, limits and the right to say no seem not to apply between relatives.

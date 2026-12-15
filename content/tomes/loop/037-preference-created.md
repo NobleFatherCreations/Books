@@ -5,14 +5,14 @@ chapter: 37
 title: "Preference, created"
 slug: "preference-created"
 source_html: "library/loop/index.html#BODIES[36]"
-word_count: 650
+word_count: 651
 key_concepts: ["The loop","Why this is not paranoid","Where you can see it","The trap in the obvious response","What follows"]
 media_cue: null
 ---
 
 # Preference, created
 
-The comfortable assumption underneath most criticism of these systems is that you have preferences*See also: Chapter four, which first raised and answered this same objection about revealed preference., and the system finds things matching them. Sometimes well, sometimes intrusively, but the preferences are yours and the system is downstream.
+The comfortable assumption underneath most criticism of these systems is that you have preferences* See also: Chapter four, which first raised and answered this same objection about revealed preference., and the system finds things matching them. Sometimes well, sometimes intrusively, but the preferences are yours and the system is downstream.
 
 That is not what happens, and the actual mechanism is the deepest thing in this book.
 

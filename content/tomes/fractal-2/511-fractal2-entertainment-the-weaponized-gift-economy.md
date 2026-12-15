@@ -5,7 +5,7 @@ chapter: 511
 title: "The Weaponized Gift Economy"
 slug: "fractal2-entertainment-the-weaponized-gift-economy"
 source_html: "library/fractal2/site/fractal2/entertainment/the-weaponized-gift-economy.html"
-word_count: 2797
+word_count: 2804
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Specialized Exploitation · 7 tactics
 
 in the music and entertainment industry
 
-- Loan-Sharking Giftsstage 1
+- Loan-Sharking Gifts stage 1
 
-- Weaponized Generosity in Publicstage 1
+- Weaponized Generosity in Public stage 1
 
-- Strategic Philanthropystage 6
+- Strategic Philanthropy stage 6
 
-- Demand for Gratitudestage 2
+- Demand for Gratitude stage 2
 
-- Obligation Hooksstage 2
+- Obligation Hooks stage 2
 
-- Guilt-Trippingstage 6
+- Guilt-Tripping stage 6
 
-- Financial Enmeshmentstage 2
+- Financial Enmeshment stage 2
 
 Quick read 4 min · full pattern 11 min
 

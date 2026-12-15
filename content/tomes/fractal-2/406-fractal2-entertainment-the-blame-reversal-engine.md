@@ -5,7 +5,7 @@ chapter: 406
 title: "The Blame Reversal Engine"
 slug: "fractal2-entertainment-the-blame-reversal-engine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-blame-reversal-engine.html"
-word_count: 3189
+word_count: 3195
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Accountability Evasion · 6 tactics
 
 in the music and entertainment industry
 
-- DARVOPattern Decoder
+- DARVO Pattern Decoder
 
-- Preemptive Documentationstage 6
+- Preemptive Documentation stage 6
 
-- Tone Policingstage 3
+- Tone Policing stage 3
 
-- Diagnostic Deflectionstage 4
+- Diagnostic Deflection stage 4
 
-- Source Poisoningstage 4
+- Source Poisoning stage 4
 
-- Record Inversionstage 4
+- Record Inversion stage 4
 
 Quick read 6 min · full pattern 13 min
 

@@ -5,7 +5,7 @@ chapter: 30
 title: "Soka Gakkai"
 slug: "soka-gakkai"
 source_html: "library/faith/soka-gakkai.html"
-word_count: 11417
+word_count: 11558
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The strongest objection, answered","What healthy looks like here","History"]
 media_cue: null
 ---
@@ -62,21 +62,21 @@ The whole page on one screen: how big Soka Gakkai is, who sits at the top, how t
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial(the UK charity files public accounts; the Japanese organization's are not public) 2
+- Accounts published Partial (the UK charity files public accounts; the Japanese organization's are not public) 2
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyPartial(the UK branch publishes safeguarding procedures) 16
+- Safeguarding policy Partial (the UK branch publishes safeguarding procedures) 16
 
-- Police firstNo(UK procedure: police for immediate danger; other allegations go first to an internal safeguarding team) 16
+- Police first No (UK procedure: police for immediate danger; other allegations go first to an internal safeguarding team) 16
 
-- Removal procedurePartial(a four-year presidential term, renewed by a selection committee; no mid-term removal procedure found) 17
+- Removal procedure Partial (a four-year presidential term, renewed by a selection committee; no mid-term removal procedure found) 17
 
-- Replies on recordNo
+- Replies on record No
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Organizational process", and to who can remove its holder, "Internal". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, allegations going to police first or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Organizational process", and to who can remove its holder, "Internal". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, allegations going to police first or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ Keiko is a composite drawn from documented patterns. No real person is depicted.
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -134,7 +134,7 @@ Who decides which candidate is kosen-rufu?
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Who decides which candidate is kosen-rufu (the movement's term for the widespread propagation of the Lotus Sutra for world peace)? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Who decides which candidate is kosen-rufu (the movement's term for the widespread propagation of the Lotus Sutra for world peace)? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -158,7 +158,7 @@ Soka Gakkai reports 8.27 million member households in Japan and around 3 million
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -190,13 +190,13 @@ Date | Event | Reading
 
 1995–99 | France's parliamentary commission (chair: Jacques Guyard) publishes a 1995 report listing 172 movements and a 1999 report that discusses Soka Gakkai 10 | It is a state classification abroad, itself controversial 10.
 
-1999 | Komeito enters a coalition with the Liberal Democratic Party (LDP) 4. | The partnership lasts twenty-six years, about twenty-three of them in government; Komeito was in opposition from 2009 to 2012 419.
+1999 | Komeito enters a coalition with the Liberal Democratic Party (LDP) 4. | The partnership lasts twenty-six years, about twenty-three of them in government; Komeito was in opposition from 2009 to 2012 4 19.
 
 2023 | Ikeda dies on 15 Nov 6. | The mentor era ends.
 
 Oct 2025 | Komeito leaves the coalition, citing political-fundraising reform 4. | Komeito leaves government.
 
-2026 | Komeito's lower-house members join the Centrist Reform Alliance in January; the Alliance disbands in September and they return 1819. | Komeito is an opposition party.
+2026 | Komeito's lower-house members join the Centrist Reform Alliance in January; the Alliance disbands in September and they return 18 19. | Komeito is an opposition party.
 
 ### Moments in the room
 
@@ -224,7 +224,7 @@ Soka Gakkai and Nichiren Shoshu, the priesthood, have been separate since 1991 9
 
 Body | Where | What differs on this page's questions
 
-Soka Gakkai (Japan) | It has 8.27 million member households (2021 announcement) 1. | It founded Komeito (1964), which was the LDP's coalition partner from 1999 to 2025, apart from 2009–12 in opposition 3419.
+Soka Gakkai (Japan) | It has 8.27 million member households (2021 announcement) 1. | It founded Komeito (1964), which was the LDP's coalition partner from 1999 to 2025, apart from 2009–12 in opposition 3 4 19.
 
 Soka Gakkai International (SGI) | It has about 3 million members in 192 countries and territories (2021 announcement) 1. | It consists of national organizations; SGI-UK, for one, is a registered charity 2.
 
@@ -276,9 +276,9 @@ Entity | Type | Holder | Holds | Sector | Receipt
 
 Soka Gakkai | It is a religious corporation. | President Minoru Harada holds it 1. | It holds the organization and its assets. | It operates in your district. | OFFICIAL POLICY
 
-Komeito | It is a political party. | The party leader holds it. Tetsuo Saito led it in 2025 4. In January 2026 its lower-house members joined the Centrist Reform Alliance, which disbanded in September 2026; Komeito, now in opposition, decided on 30 September 2026 to appoint Mitsunari Okamoto as its leader 1819. | It holds seats in the Diet (Japan's parliament). | It acts in national law. | OFFICIAL POLICY
+Komeito | It is a political party. | The party leader holds it. Tetsuo Saito led it in 2025 4. In January 2026 its lower-house members joined the Centrist Reform Alliance, which disbanded in September 2026; Komeito, now in opposition, decided on 30 September 2026 to appoint Mitsunari Okamoto as its leader 18 19. | It holds seats in the Diet (Japan's parliament). | It acts in national law. | OFFICIAL POLICY
 
-Seikyo Shimbun | It is a daily newspaper. | The organization holds it. | It carries members' main news. | It supplies what you read. | ACADEMIC SOURCE 58
+Seikyo Shimbun | It is a daily newspaper. | The organization holds it. | It carries members' main news. | It supplies what you read. | ACADEMIC SOURCE 5 8
 
 Soka University | It is an educational institution. | The organization holds it. | It holds the university itself. | — | OFFICIAL POLICY
 
@@ -296,7 +296,7 @@ What states actually do. That includes how they fund, protect, regulate or enfor
 
 Country | What the law does | The accountability question
 
-Japan — religious corporations | The Religious Corporations Law was revised on 8 December 1995, after the attack by Aum Shinrikyo (the religious group that released sarin gas on the Tokyo subway in 1995), moving oversight to central government and giving it more access to religious bodies' records 1112 | An LDP spokesman said on television the purpose was "to take measures against Soka Gakkai" 11
+Japan — religious corporations | The Religious Corporations Law was revised on 8 December 1995, after the attack by Aum Shinrikyo (the religious group that released sarin gas on the Tokyo subway in 1995), moving oversight to central government and giving it more access to religious bodies' records 11 12 | An LDP spokesman said on television the purpose was "to take measures against Soka Gakkai" 11
 
 Japan — politics | Religious bodies may support parties. | Soka Gakkai founded Komeito in 1964; after the 1969–70 book-suppression affair the two were formally "separated" 3
 
@@ -334,7 +334,7 @@ Flow | Stated purpose | How it controls | Who benefits
 
 Zaimu contributions | The stated purpose is supporting kosen-rufu (world peace through the Lotus Sutra). | Control works through annual drives that are locally encouraged 8. | The organization benefits.
 
-Seikyo Shimbun | The stated purpose is faith and news. | Members sell the subscriptions, and the circulation is unaudited 58. | The publishing arm benefits.
+Seikyo Shimbun | The stated purpose is faith and news. | Members sell the subscriptions, and the circulation is unaudited 5 8. | The publishing arm benefits.
 
 Election work | The stated purpose is kosen-rufu through politics. | Control works through members' unpaid campaign labor 5. | Komeito benefits, and until 2025 so did its coalition partner 4.
 
@@ -352,7 +352,7 @@ Soka Gakkai International – UK: income
 
 Why this matters to you
 
-Members are asked for annual contributions (zaimu), and the page notes that current practice is not established from a primary source. The daily Seikyo Shimbun claimed a circulation of about 5.5 million in 1997, but it sits outside Japan's official audit system, so the figure can't be checked. In the day inside, a member buys a second copy for a sister who doesn't read it. How many copies does your household buy, and why?In the UK, SGI-UK files public accounts, which shows it can be done.
+Members are asked for annual contributions (zaimu), and the page notes that current practice is not established from a primary source. The daily Seikyo Shimbun claimed a circulation of about 5.5 million in 1997, but it sits outside Japan's official audit system, so the figure can't be checked. In the day inside, a member buys a second copy for a sister who doesn't read it. How many copies does your household buy, and why? In the UK, SGI-UK files public accounts, which shows it can be done.
 
 Section 10 of 27
 
@@ -362,7 +362,7 @@ Before you read
 
 Rules with a history. Each card asks the same three questions: what was this rule originally for, has that reason expired, and who benefits from the rule continuing anyway?
 
-- A religion with a party - Origin: The rule began with Toda's and Ikeda's vision of kosen-rufu, which included politics, and Komeito was founded in 1964 3. - Then: It gave protection from a hostile state, in memory of the founder's death in prison 7. - Expired? A party in a governing coalition for most of 26 years 419 is not a persecuted minority's shield. - Benefits now: The party gains legislative power and the organization gains standing.
+- A religion with a party - Origin: The rule began with Toda's and Ikeda's vision of kosen-rufu, which included politics, and Komeito was founded in 1964 3. - Then: It gave protection from a hostile state, in memory of the founder's death in prison 7. - Expired? A party in a governing coalition for most of 26 years 4 19 is not a persecuted minority's shield. - Benefits now: The party gains legislative power and the organization gains standing.
 
 - The mentor–disciple relationship - Origin: It began in Nichiren's teaching, reframed around Ikeda 6. - Then: It gave inspiration and unity. - Expired? Since 2023 6, the question is who inherits the authority. - Benefits now: The organization's leadership benefits.
 
@@ -380,7 +380,7 @@ How far the institution's authority extends into three private areas: what membe
 
 ### Information
 
-- The Seikyo Shimbun and the organization's own publications are the main information sources for members 58.
+- The Seikyo Shimbun and the organization's own publications are the main information sources for members 5 8.
 
 - Members receive a strong mentor–disciple framing around Ikeda 6.
 
@@ -408,11 +408,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Documented 3Taught 2Cultural 17Contested 3Ungraded 5
+Documented 3 Taught 2 Cultural 17 Contested 3 Ungraded 5
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingTaught4HooveringCultural5DevaluationTaught6GaslightingContested7Double BindDocumented8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityDocumented11ProjectionCultural12DARVOContested13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignContested18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingUngraded21Learned HelplessnessUngraded22Benevolent ControlCultural23InfantilizationUngraded24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisCultural28DiscardUngraded29ReplacementUngraded30Plausible DeniabilityDocumented
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Taught 6 Gaslighting Contested 7 Double Bind Documented 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Documented 11 Projection Cultural 12 DARVO Contested 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Contested 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Ungraded 21 Learned Helplessness Ungraded 22 Benevolent Control Cultural 23 Infantilization Ungraded 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Ungraded 29 Replacement Ungraded 30 Plausible Deniability Documented
 
 ### Stage 1 · Idealize
 
@@ -528,19 +528,19 @@ A trap where both options lead to compliance. No exit serves you.
 
 How it shows here
 
-- The organization is "separate" from the party, yet campaigns for it 35.
+- The organization is "separate" from the party, yet campaigns for it 3 5.
 
 The strongest defense. Members act as citizens.
 
 The counter. The campaigning is organized by districts.
 
-Evidence grade. Documented The stated separation and the campaigning are both on record 35.
+Evidence grade. Documented The stated separation and the campaigning are both on record 3 5.
 
 ### Stage 4 · Confuse
 
 The rewards become unpredictable, the standard keeps moving, the answers stop meaning anything, and the accusation gets turned around.
 
-The organization is "separate" from the party, yet campaigns for it 35.
+The organization is "separate" from the party, yet campaigns for it 3 5.
 
 What it asks of you: Which is it?
 
@@ -666,7 +666,7 @@ Evidence grade. Cultural The alignment of family, district and mentor is reporte
 
 Now the harvest: your labor, your money, your identity, your silence, your children's schooling, your capacity to trust yourself.
 
-Members give contributions, newspaper sales and election labor 58.
+Members give contributions, newspaper sales and election labor 5 8.
 
 What it asks of you: Whose time funds whose seats?
 
@@ -804,13 +804,13 @@ Extracting money through spiritual obligation while offering no transparency abo
 
 How it shows here
 
-- Members give zaimu and pay for newspaper subscriptions 58.
+- Members give zaimu and pay for newspaper subscriptions 5 8.
 
 The strongest defense. Voluntary support.
 
 The counter. Publish the accounts.
 
-Evidence grade. Cultural Zaimu and newspaper subscriptions are described in fieldwork and reference summaries 58.
+Evidence grade. Cultural Zaimu and newspaper subscriptions are described in fieldwork and reference summaries 5 8.
 
 ### Stage 7 · Discard
 
@@ -864,13 +864,13 @@ The institution is never responsible, because the authority is attributed to the
 
 How it shows here
 
-- The organization says "members vote freely" and "the party is separate" 35.
+- The organization says "members vote freely" and "the party is separate" 3 5.
 
 The strongest defense. Formal separation.
 
 The counter. The voting is organized by the religion's own structure 5.
 
-Evidence grade. Documented The organisation's statements are on record 35.
+Evidence grade. Documented The organisation's statements are on record 3 5.
 
 Why this matters to you
 
@@ -888,7 +888,7 @@ The seven loops below show how the practices connect, so that each step makes th
 
 #### 1 · Money
 
-Contributions and newspaper sales fund the organization that teaches their value 58.
+Contributions and newspaper sales fund the organization that teaches their value 5 8.
 
 How it runs.
 
@@ -1002,7 +1002,7 @@ An example from this page. In section 2, Keiko's district leader calls with a li
 
 #### 6 · Scandal
 
-1970: apology plus a formal separation policy, while the campaigning continued 35.
+1970: apology plus a formal separation policy, while the campaigning continued 3 5.
 
 How it runs.
 
@@ -1072,7 +1072,7 @@ They say | The record shows | Receipt
 
 - Last ran: A critic's book was pressured; the organization apologized and formally separated from the party 3.
 
-- Chair now: The president, Minoru Harada, holds the chair, after Ikeda 16.
+- Chair now: The president, Minoru Harada, holds the chair, after Ikeda 1 6.
 
 - Predict: The post-Ikeda authority question is likely to be settled administratively: the president is reappointed by a selection committee, and no member vote is recorded 17. This is a prediction, not a finding.
 
@@ -1136,7 +1136,7 @@ Exit cost denial | Not assessed | The ledger of exit records only "Practice is v
 
 Why this matters to you
 
-There is no formal penalty for leaving. The cost is the density of it all: meetings, the newspaper, election work and multigenerational family ties. If you stopped doing election work but kept chanting, would anyone treat you differently?The closing line of the questions section puts it simply: you can chant every morning and vote however you choose.
+There is no formal penalty for leaving. The cost is the density of it all: meetings, the newspaper, election work and multigenerational family ties. If you stopped doing election work but kept chanting, would anyone treat you differently? The closing line of the questions section puts it simply: you can chant every morning and vote however you choose.
 
 Section 16 of 27
 
@@ -1150,7 +1150,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 - The organization benefits, and so does the party it founded, Komeito (founded 1964) 3.
 
-- Komeito was the Liberal Democratic Party's coalition partner from 1999 until it withdrew on 10 October 2025, apart from 2009–12 in opposition 419.
+- Komeito was the Liberal Democratic Party's coalition partner from 1999 until it withdrew on 10 October 2025, apart from 2009–12 in opposition 4 19.
 
 - The two were formally "separated" in 1970 after the book-suppression scandal 3.
 
@@ -1158,7 +1158,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 ### Money out, leverage back
 
-- Organized votes gave a religious corporation legislative influence for decades 345.
+- Organized votes gave a religious corporation legislative influence for decades 3 4 5.
 
 ### Who pays
 
@@ -1168,7 +1168,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1184,7 +1184,7 @@ The costs in section 15 fall on the people who do the organization's unpaid work
 
 Who | How | Compounds
 
-Active members in Japan | They carry election work, newspaper subscriptions and contributions 58. | The burden compounds with multi-generational family ties.
+Active members in Japan | They carry election work, newspaper subscriptions and contributions 5 8. | The burden compounds with multi-generational family ties.
 
 Why this matters to you
 
@@ -1286,9 +1286,9 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: The apex is President Minoru Harada, in office since 2006 1.
 
-- law: The law is the Religious Corporations Law as revised in 1995 1112.
+- law: The law is the Religious Corporations Law as revised in 1995 11 12.
 
-- documented: The documented record covers Komeito and its coalition years (1999–2025, except 2009–12) 419 and the 1969–70 affair 3.
+- documented: The documented record covers Komeito and its coalition years (1999–2025, except 2009–12) 4 19 and the 1969–70 affair 3.
 
 - exit: Exit is legally free, with social costs in tight local districts 5.
 
@@ -1416,7 +1416,7 @@ The history section records that Makiguchi was arrested in 1943 for refusing a S
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1488,7 +1488,7 @@ Practical guidance, not legal advice.
 
 - Expect social costs in close local districts and multi-generation families 5.
 
-- Find support 131415.
+- Find support 13 14 15.
 
 Why this matters to you
 
@@ -1594,7 +1594,7 @@ A dated log of what changed on this page: corrections, additions and new sources
 
 - 2026-09-27: Added Branches, Law & state, Money in numbers (SGI-UK accounts 2020–2024), Voices from inside, three regional cards, Leaving safely and Where to get help.
 
-- 2026-09-29: Disclosure scorecard added: safeguarding, police-first reporting and removal are rated from SGI-UK's published procedures and the organization's own 2023 announcement of the president's term 1617; accounts from the UK charity register 2; leaders' pay and on-the-record replies to critics are not established from any public source.
+- 2026-09-29: Disclosure scorecard added: safeguarding, police-first reporting and removal are rated from SGI-UK's published procedures and the organization's own 2023 announcement of the president's term 16 17; accounts from the UK charity register 2; leaders' pay and on-the-record replies to critics are not established from any public source.
 
 Why this matters to you
 

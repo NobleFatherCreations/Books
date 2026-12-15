@@ -5,7 +5,7 @@ chapter: 515
 title: "Walking on Eggshells"
 slug: "fractal2-entertainment-walking-on-eggshells"
 source_html: "library/fractal2/site/fractal2/entertainment/walking-on-eggshells.html"
-word_count: 2898
+word_count: 2904
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Conditioning & Behavioral Shaping · 6 tactics
 
 in the music and entertainment industry
 
-- Ambient Abusestage 4
+- Ambient Abuse stage 4
 
-- Intermittent Reinforcementstage 3
+- Intermittent Reinforcement stage 3
 
-- Baitingstage 3
+- Baiting stage 3
 
-- Punishment of Boundariesstage 3
+- Punishment of Boundaries stage 3
 
-- Push-Pullstage 3
+- Push-Pull stage 3
 
-- Dr. Jekyll/Mr. Hydestage 1
+- Dr. Jekyll/Mr. Hyde stage 1
 
 Quick read 5 min · full pattern 12 min
 

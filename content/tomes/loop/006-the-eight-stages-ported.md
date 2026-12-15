@@ -5,7 +5,7 @@ chapter: 6
 title: "The eight stages, ported"
 slug: "the-eight-stages-ported"
 source_html: "library/loop/index.html#BODIES[5]"
-word_count: 650
+word_count: 657
 key_concepts: ["The eight, ported","Why the match is not a metaphor","The one stage that genuinely differs"]
 media_cue: null
 ---
@@ -18,7 +18,7 @@ The Fractal maps one architecture — eight stages that coercive systems run on 
 
 So the honest test is whether the architecture actually fits, or whether it has been forced. Here it is, stage by stage.
 
-Idealise→Hook→Devalue→Confuse→Isolate→Extract→Discard→Replace↻
+Idealise → Hook → Devalue → Confuse → Isolate → Extract → Discard → Replace ↻
 
 ### The eight, ported
 

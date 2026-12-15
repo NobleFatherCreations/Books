@@ -5,7 +5,7 @@ chapter: 157
 title: "Just Relax Into It"
 slug: "heal-just-relax-into-it"
 source_html: "library/festival/heal-just-relax-into-it.html"
-word_count: 742
+word_count: 745
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — They Are Testing The Interrupt, Not The Consent","The Move","Say This"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ Back to the H.E.A.L. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

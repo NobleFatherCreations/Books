@@ -5,7 +5,7 @@ chapter: 424
 title: "The Crisis Covenant"
 slug: "fractal2-entertainment-the-crisis-covenant"
 source_html: "library/fractal2/site/fractal2/entertainment/the-crisis-covenant.html"
-word_count: 2940
+word_count: 2944
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,13 +16,13 @@ Capture & Attachment · 5 tactics
 
 in the music and entertainment industry
 
-- Crisis Bondingstage 2
+- Crisis Bonding stage 2
 
-- Forced Teamingstage 1
+- Forced Teaming stage 1
 
-- Shared Secret Bindingstage 2
+- Shared Secret Binding stage 2
 
-- Loyalty Bindsstage 6
+- Loyalty Binds stage 6
 
 - Exit Prevention
 

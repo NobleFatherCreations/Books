@@ -5,7 +5,7 @@ chapter: 36
 title: "Buried Consent"
 slug: "buried-consent"
 source_html: "instruments/playbook/site/buried-consent.html"
-word_count: 1289
+word_count: 1298
 key_concepts: ["Safety first","What is Buried Consent?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 13 of 25 on the Online and technology line.
 
-Code O 13Stage: HookStandard tactic T068
+Code O 13 Stage: Hook Standard tactic T068
 
 ## Safety first
 
@@ -148,16 +148,16 @@ Gamified Compulsion keeps you using something, it does not hide the terms. Platf
 
 Deniable Authorization is the mirror image: there the permission is never written down. The marker here is a written agreement no ordinary person could realistically read, treated as full consent.
 
-Algorithmic Targeting of Vulnerable PopulationsFinding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
+Algorithmic Targeting of Vulnerable Populations Finding people in a weak moment through their data, then targeting them with exploitative offers, scams or harmful…
 
-Deniable AuthorizationPermission is given only in conversation or by hint, never in writing, so it can later be denied.
+Deniable Authorization Permission is given only in conversation or by hint, never in writing, so it can later be denied.
 
-Forced ContinuityA free or low-cost start turns into ongoing payment or commitment without a clear moment where you choose to continue.
+Forced Continuity A free or low-cost start turns into ongoing payment or commitment without a clear moment where you choose to continue.
 
-Gamified CompulsionStreaks, badges, levels and progress bars make stopping feel like losing something already earned.
+Gamified Compulsion Streaks, badges, levels and progress bars make stopping feel like losing something already earned.
 
-Parasocial Manipulation EngineeringBuilding a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
+Parasocial Manipulation Engineering Building a one-sided feeling of friendship or closeness with an audience, then using it to draw out loyalty, money…
 
-Persistent NaggingThe same request or prompt keeps coming back, with no way to make it stop, until giving in is easier than saying no…
+Persistent Nagging The same request or prompt keeps coming back, with no way to make it stop, until giving in is easier than saying no…
 
-Platform MigrationSteering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…
+Platform Migration Steering a conversation from messages or email onto calls, disappearing-message apps or in-person talk when the topic…

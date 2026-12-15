@@ -5,7 +5,7 @@ chapter: 486
 title: "The Recursive Trap"
 slug: "fractal2-entertainment-the-recursive-trap"
 source_html: "library/fractal2/site/fractal2/entertainment/the-recursive-trap.html"
-word_count: 2734
+word_count: 2740
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Specialized Exploitation · 6 tactics
 
 in the music and entertainment industry
 
-- Double Bindsstage 3
+- Double Binds stage 3
 
-- Complaint Weaponizationstage 4
+- Complaint Weaponization stage 4
 
-- Role Reversal Trapsstage 4
+- Role Reversal Traps stage 4
 
-- Meta-Gaslightingstage 4
+- Meta-Gaslighting stage 4
 
-- Semantic Trapsstage 4
+- Semantic Traps stage 4
 
-- Kafka Trappingstage 4
+- Kafka Trapping stage 4
 
 Quick read 5 min · full pattern 11 min
 

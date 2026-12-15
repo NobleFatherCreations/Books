@@ -5,7 +5,7 @@ chapter: 32
 title: "Taoism / Daoism"
 slug: "taoism"
 source_html: "library/faith/taoism.html"
-word_count: 17390
+word_count: 17527
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Taoism / Daoism is, who sits at the top, h
 
 ### Disclosure scorecard
 
-- Accounts publishedNo
+- Accounts published No
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstNo
+- Police first No
 
-- Removal procedureNo
+- Removal procedure No
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Elected at the Association's national congress, under state supervision", and to who can remove its holder, "Not recorded on this page". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Elected at the Association's national congress, under state supervision", and to who can remove its holder, "Not recorded on this page". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of accounts, leaders' pay, a public safeguarding policy, allegations going to police first, a written removal procedure or on-the-record replies. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ In the evening her daughter calls from Denver and asks, carefully, how much leve
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -146,7 +146,7 @@ The answer. The entire project of Zhuangzi, the ancient Daoist philosopher, was 
 
 Why this matters to you
 
-Try answering the unanswered question yourself: If the transmission is real, why can no lineage be verified before the money changes hands? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: If the transmission is real, why can no lineage be verified before the money changes hands? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -162,7 +162,7 @@ Taoism is a Chinese religious-philosophical tradition of alignment with the Dao.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -180,25 +180,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- c. 4th–3rd c. BCEDaodejing and Zhuangzi circulateA philosophy explicitly skeptical of rulers, hierarchy, and moral posturing.
+- c. 4th–3rd c. BCE Daodejing and Zhuangzi circulate A philosophy explicitly skeptical of rulers, hierarchy, and moral posturing.
 
-- 142 CECelestial Masters movement (led by a hereditary line of leaders descended from Zhang Daoling) founded; organized religious Daoism with clergy and duesPhilosophy acquires an institution, a priesthood, and a tax — within about five centuries of the texts.
+- 142 CE Celestial Masters movement (led by a hereditary line of leaders descended from Zhang Daoling) founded; organized religious Daoism with clergy and dues Philosophy acquires an institution, a priesthood, and a tax — within about five centuries of the texts.
 
-- 300–900 CECanon formation; Shangqing and Lingbao (two scriptural traditions of early Daoism) traditions; imperial patronage cyclesCourt favor determines which lineages flourish.
+- 300–900 CE Canon formation; Shangqing and Lingbao (two scriptural traditions of early Daoism) traditions; imperial patronage cycles Court favor determines which lineages flourish.
 
-- 1100–1400Quanzhen (Complete Perfection) monasticism; Mongol-era patronageMonastic Daoism institutionalizes; internal alchemy traditions formalize.
+- 1100–1400 Quanzhen (Complete Perfection) monasticism; Mongol-era patronage Monastic Daoism institutionalizes; internal alchemy traditions formalize.
 
-- 1400–1900Temple networks, ritual specialists, folk-religion integrationDaoist ritual becomes the practical religion of village life across China.
+- 1400–1900 Temple networks, ritual specialists, folk-religion integration Daoist ritual becomes the practical religion of village life across China.
 
-- 1911–1949Republican-era suppression as 'superstition'; temple confiscationsModernizing states treat the tradition as backwardness.
+- 1911–1949 Republican-era suppression as 'superstition'; temple confiscations Modernizing states treat the tradition as backwardness.
 
-- 1949–1976PRC suppression; Cultural Revolution destroys temples and lineagesMassive rupture of transmission — a real persecution that must be stated alongside any critique.
+- 1949–1976 PRC suppression; Cultural Revolution destroys temples and lineages Massive rupture of transmission — a real persecution that must be stated alongside any critique.
 
-- 1957 / 1980sChina Taoist Association established; post-Mao revival under state licensingClergy and temples operate by government permission. OFFICIAL POLICY
+- 1957 / 1980s China Taoist Association established; post-Mao revival under state licensing Clergy and temples operate by government permission. OFFICIAL POLICY
 
-- 1980s–2000sQigong boom; Falun Gong (a qigong-based spiritual movement) emerges and is banned in 1999Mass practice movements and their suppression — state control of the spiritual field. GOVERNMENT REPORT
+- 1980s–2000s Qigong boom; Falun Gong (a qigong-based spiritual movement) emerges and is banned in 1999 Mass practice movements and their suppression — state control of the spiritual field. GOVERNMENT REPORT
 
-- 1990s–presentGlobal wellness market absorbs qigong, tai chi, feng shui; temple tourism monetizedWestern lineage entrepreneurship with no verifiable accountability. PATTERN OBSERVED
+- 1990s–present Global wellness market absorbs qigong, tai chi, feng shui; temple tourism monetized Western lineage entrepreneurship with no verifiable accountability. PATTERN OBSERVED
 
 ### Moments in the room
 
@@ -240,7 +240,7 @@ Branch | Where | What differs on this page's questions
 
 Quanzhen | Monastic; mainland China | Its clergy are celibate and live in temples 7.
 
-Zhengyi (Celestial Masters) | Married priests; mainland China and Taiwan | It follows a hereditary Celestial Master line, and rival claimants have contested the 65th generation since 2008 78.
+Zhengyi (Celestial Masters) | Married priests; mainland China and Taiwan | It follows a hereditary Celestial Master line, and rival claimants have contested the 65th generation since 2008 7 8.
 
 Local temple traditions | China, Taiwan, Southeast Asia | These traditions blend with folk religion; few people identify as Daoist, but 18% of Chinese adults say they believe in immortals 5.
 
@@ -320,9 +320,9 @@ Country | What the law does | The accountability question
 
 China — registration | The Regulations on Religious Affairs (in force February 2018) require clergy and venues to register 3; the China Taoist Association is the state-supervised body (president re-elected December 2025) 4 | On 2014 data, at least 120,000 Buddhist and Taoist clergy work within this system 6
 
-China — commerce | Twelve central departments barred companies from investing in, leasing or running Buddhist and Taoist venues in 2017, after a 2012 notice failed 12 | Temple tourism is regulated by the same state whose local officials have sought a share of its revenue 16
+China — commerce | Twelve central departments barred companies from investing in, leasing or running Buddhist and Taoist venues in 2017, after a 2012 notice failed 1 2 | Temple tourism is regulated by the same state whose local officials have sought a share of its revenue 1 6
 
-China — buildings | Religious statues need approval from religious-affairs authorities 1011 | Authorities ordered a Laozi statue demolished and another covered in 2018 1011
+China — buildings | Religious statues need approval from religious-affairs authorities 10 11 | Authorities ordered a Laozi statue demolished and another covered in 2018 10 11
 
 China — qigong | Falun Gong, a qigong movement, was banned in July 1999 9 | The state banned the movement outright 9.
 
@@ -334,7 +334,7 @@ In the West: consumer-protection law and the small-claims court — the teacher 
 
 Why this matters to you
 
-China regulates this tradition closely. In 2017 twelve central government departments barred companies from investing in or running Taoist and Buddhist temples. In 2018 officials covered a 38-meter Laozi statue in yellow cloth, and ordered a village's 18-meter statue demolished as "illegal construction." In the UK, by contrast, a registered tai chi charity files public accounts. If you take classes, is your school registered anywhere?If not, you have no regulator at all.
+China regulates this tradition closely. In 2017 twelve central government departments barred companies from investing in or running Taoist and Buddhist temples. In 2018 officials covered a 38-meter Laozi statue in yellow cloth, and ordered a village's 18-meter statue demolished as "illegal construction." In the UK, by contrast, a registered tai chi charity files public accounts. If you take classes, is your school registered anywhere? If not, you have no regulator at all.
 
 Section 09 of 27
 
@@ -348,7 +348,7 @@ Where the money comes from, how each flow is justified, how it can be used to co
 
 - The money comes from temple fees, ritual services (funerals, exorcisms, blessings), fortune-telling and feng shui economies, and the global qigong and wellness course market.
 
-- In the PRC, temple tourism is monetized: sacred sites are ticketed, with average admission of 6 yuan outside scenic parks and 59 yuan inside them, and local officials and developers have sought a share of the revenue 6. This page does not record where the ticket revenue finally goes. INVESTIGATIVE REPORT A 2017 directive barred outside investors from running temples 12. OFFICIAL POLICY
+- In the PRC, temple tourism is monetized: sacred sites are ticketed, with average admission of 6 yuan outside scenic parks and 59 yuan inside them, and local officials and developers have sought a share of the revenue 6. This page does not record where the ticket revenue finally goes. INVESTIGATIVE REPORT A 2017 directive barred outside investors from running temples 1 2. OFFICIAL POLICY
 
 ### Follow the money
 
@@ -404,7 +404,7 @@ Taoist Tai Chi Society of Great Britain: income
 
 - Laojun Mountain: The 38-metre bronze Laozi statue cost nearly ¥350 million (about $52 million), and the site is a state 5A tourist attraction (the highest grade in China's national rating of scenic areas) 10.
 
-- China, 2017: Companies were barred from investing in, leasing or running Buddhist and Taoist venues 12.
+- China, 2017: Companies were barred from investing in, leasing or running Buddhist and Taoist venues 1 2.
 
 Why this matters to you
 
@@ -516,7 +516,7 @@ Cultural 30
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCultural3Future FakingCultural4HooveringCultural5DevaluationCultural6GaslightingCultural7Double BindCultural8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCultural15TriangulationCultural16Flying MonkeysCultural17Smear CampaignCultural18Silent Treatment / StonewallingCultural19Manufactured ConsentCultural20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCultural23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisCultural28DiscardCultural29ReplacementCultural30Plausible DeniabilityCultural
+1 Love Bombing Cultural 2 Weaponized Generosity Cultural 3 Future Faking Cultural 4 Hoovering Cultural 5 Devaluation Cultural 6 Gaslighting Cultural 7 Double Bind Cultural 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Cultural 15 Triangulation Cultural 16 Flying Monkeys Cultural 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Cultural 19 Manufactured Consent Cultural 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Cultural 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Cultural 29 Replacement Cultural 30 Plausible Deniability Cultural
 
 ### Stage 1 · Idealize
 
@@ -1508,7 +1508,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1572,11 +1572,11 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - when: 2017
 
-- what: Twelve central government departments barred companies from investing in, contracting or running Buddhist and Taoist temples, after a 2012 ten-department notice had failed to stop commercialization 12.
+- what: Twelve central government departments barred companies from investing in, contracting or running Buddhist and Taoist temples, after a 2012 ten-department notice had failed to stop commercialization 1 2.
 
-- record: Sixth Tone and South China Morning Post, November 2017 12
+- record: Sixth Tone and South China Morning Post, November 2017 1 2
 
-- outcome: The state reasserted control over temple money; profit-making by outside investors was banned 12.
+- outcome: The state reasserted control over temple money; profit-making by outside investors was banned 1 2.
 
 - tactics: —
 
@@ -1674,11 +1674,11 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - law: The law is the 2018 Regulations on Religious Affairs 3 and the 2017 ban on commercialization 1.
 
-- documented: The documented cases are the 2018 statue orders 1011.
+- documented: The documented cases are the 2018 statue orders 10 11.
 
-- exit: Belief is rarely formal membership; the state's controls fall on clergy and temples 35.
+- exit: Belief is rarely formal membership; the state's controls fall on clergy and temples 3 5.
 
-- regulator: The regulator is the party-state 36.
+- regulator: The regulator is the party-state 3 6.
 
 - tell: The regulator here is the source of the pressure, not the remedy.
 
@@ -1788,7 +1788,7 @@ So use them the way they were meant to be used. A tradition that says the Dao ca
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1856,7 +1856,7 @@ Practical guidance, not legal advice.
 
 - Be wary of health claims: no practice replaces medical treatment.
 
-- Find support if a teacher's group has taken over your life 131415.
+- Find support if a teacher's group has taken over your life 13 14 15.
 
 Why this matters to you
 

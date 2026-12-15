@@ -5,7 +5,7 @@ chapter: 257
 title: "Paid Silence"
 slug: "paid-silence"
 source_html: "instruments/playbook/site/paid-silence.html"
-word_count: 1195
+word_count: 1205
 key_concepts: ["Safety first","What is Paid Silence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 43 of 61 on the Work, school and systems line.
 
-Code S 43Stage: DiscardStandard tactic T314
+Code S 43 Stage: Discard Standard tactic T314
 
 ## Safety first
 
@@ -148,18 +148,18 @@ Paid Silence keeps the evidence but buys the person who holds it. Punitive Trans
 
 Legal Abuse threatens with formal action, Sudden Devaluation withdraws warmth, and Replacement Display shows you have been swapped out. A fair, advised settlement differs from Paid Silence because it serves both sides and leaves the right to report intact.
 
-Legal / Administrative ThreatsRaising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
+Legal / Administrative Threats Raising the police, lawyers, HR, courts or other authorities as pressure in a personal or workplace dispute, instead…
 
-Legal AbuseRepeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
+Legal Abuse Repeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
 
-Managed ExitOrchestrating the departure to maximize the system’s control over the narrative.
+Managed Exit Orchestrating the departure to maximize the system’s control over the narrative.
 
-Manufactured ClosureThe matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
+Manufactured Closure The matter is declared resolved or closed by the side that caused it, without the harmed person agreeing and without…
 
-Punitive TransferAfter raising a concern, the person is moved to a different place, team, class or role, presented as routine.
+Punitive Transfer After raising a concern, the person is moved to a different place, team, class or role, presented as routine.
 
-Record ErasureRecords, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
+Record Erasure Records, files or evidence of what happened are deleted, lost or sealed, so the event can later be denied.
 
-Replacement DisplayPublicly showcasing your replacement to signal your disposability.
+Replacement Display Publicly showcasing your replacement to signal your disposability.
 
-Sudden DevaluationAn abrupt shift from investment to disposal.
+Sudden Devaluation An abrupt shift from investment to disposal.

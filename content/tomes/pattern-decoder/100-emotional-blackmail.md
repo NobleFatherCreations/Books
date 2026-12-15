@@ -5,7 +5,7 @@ chapter: 100
 title: "Emotional Blackmail"
 slug: "emotional-blackmail"
 source_html: "instruments/playbook/site/emotional-blackmail.html"
-word_count: 1148
+word_count: 1156
 key_concepts: ["Safety first","What is Emotional Blackmail?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 1 of 53 on the Guilt, pressure and fear line.
 
-Code G 01Stage: ControlStandard tactic T252
+Code G 01 Stage: Control Standard tactic T252
 
 ## Safety first
 
@@ -150,14 +150,14 @@ Self-Harm Threats as Leverage makes the stake the speaker’s own safety, while 
 
 It can be one way the withdrawal is delivered, but it needs no tie to a specific demand.
 
-Guilt-TrippingUsing guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
+Guilt-Tripping Using guilt about past help, sacrifice or hurt feelings to make saying no feel like a moral failing.
 
-Emotional Blackmail via Self-Harm ThreatsSomeone says they will hurt or kill themselves if the other person leaves or refuses, tying that person’s decision to…
+Emotional Blackmail via Self-Harm Threats Someone says they will hurt or kill themselves if the other person leaves or refuses, tying that person’s decision to…
 
-Withholding / Silent TreatmentWithholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…
+Withholding / Silent Treatment Withholding all communication, warmth or answers from someone, with no stated end. It lasts until they apologize or…
 
-FOGFear, a sense of debt, and guilt layered around a request until saying no is frightening, ungrateful and cruel all at…
+FOG Fear, a sense of debt, and guilt layered around a request until saying no is frightening, ungrateful and cruel all at…
 
-UltimatumsDemanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
+Ultimatums Demanding that someone pick one of two outcomes right away, with a loss attached to the option the speaker does not…
 
-Emotional Hostage-TakingLinking your own mood to another person’s answer so openly that they feel responsible for keeping you okay.
+Emotional Hostage-Taking Linking your own mood to another person’s answer so openly that they feel responsible for keeping you okay.

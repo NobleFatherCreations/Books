@@ -5,7 +5,7 @@ chapter: 458
 title: "The Isolation Campaign"
 slug: "fractal2-entertainment-the-isolation-campaign"
 source_html: "library/fractal2/site/fractal2/entertainment/the-isolation-campaign.html"
-word_count: 3104
+word_count: 3109
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -18,15 +18,15 @@ in the music and entertainment industry
 
 - Trigger Cataloging
 
-- Silent Coalition Buildingstage 5
+- Silent Coalition Building stage 5
 
-- Access Removalstage 5
+- Access Removal stage 5
 
-- Narrative Injectionstage 4
+- Narrative Injection stage 4
 
-- Ambient Exclusionstage 5
+- Ambient Exclusion stage 5
 
-- Self-Exile Completionstage 6
+- Self-Exile Completion stage 6
 
 Quick read 5 min · full pattern 13 min
 

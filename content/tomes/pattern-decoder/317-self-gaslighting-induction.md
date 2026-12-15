@@ -5,7 +5,7 @@ chapter: 317
 title: "Self-Gaslighting Induction"
 slug: "self-gaslighting-induction"
 source_html: "instruments/playbook/site/self-gaslighting-induction.html"
-word_count: 1125
+word_count: 1138
 key_concepts: ["What is Self-Gaslighting Induction?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Doubting yourself automatically
 
 Station 24 of 28 on the Put-downs that wear you down line.
 
-Code W 24Pattern
+Code W 24 Pattern
 
 ## What is Self-Gaslighting Induction?
 
@@ -36,17 +36,17 @@ Check it step by step in the guideTick what fits, compare look-alikes and save i
 
 Self-Gaslighting Induction is an effect: what can happen to a person, not a move someone makes. The tactics below can lead to it.
 
-Identity ErosionInside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
+Identity Erosion Inside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Internalized ConditioningFollowing rules and reactions that once came from another person. Now they are enforced from inside your own head…
+Internalized Conditioning Following rules and reactions that once came from another person. Now they are enforced from inside your own head…
 
-Thought ControlControlling the words, explanations and conclusions a person may use, so doubt is labeled a symptom and only one…
+Thought Control Controlling the words, explanations and conclusions a person may use, so doubt is labeled a symptom and only one…
 
 ## Signs it might be this
 
@@ -152,14 +152,14 @@ The slow loss of tastes, opinions and friendships belongs to Identity Erosion. S
 
 Fawning is appeasing a person in the moment, but this habit continues when the person is not there. Learned Helplessness is doubt about whether you can manage tasks, while this one is doubt about what you saw and remember.
 
-Identity ErosionInside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
+Identity Erosion Inside a relationship, your tastes, opinions, limits and friendships slowly fade, until the person you used to be is…
 
-FawningResponding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
+Fawning Responding to a threatening person by pleasing them, agreeing and shrinking yourself, as an automatic way to stay safe.
 
-Learned HelplessnessRepeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
+Learned Helplessness Repeatedly telling someone they could not cope alone, until they start to believe it and stop trying.
 
-GaslightingRepeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
+Gaslighting Repeatedly denying what someone saw, heard or remembers until they stop trusting their own account of events.
 
-Internalized ConditioningFollowing rules and reactions that once came from another person. Now they are enforced from inside your own head…
+Internalized Conditioning Following rules and reactions that once came from another person. Now they are enforced from inside your own head…
 
-Thought ControlControlling the words, explanations and conclusions a person may use, so doubt is labeled a symptom and only one…
+Thought Control Controlling the words, explanations and conclusions a person may use, so doubt is labeled a symptom and only one…

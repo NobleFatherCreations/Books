@@ -5,7 +5,7 @@ chapter: 123
 title: "Feigned Ignorance"
 slug: "feigned-ignorance"
 source_html: "instruments/playbook/site/feigned-ignorance.html"
-word_count: 1050
+word_count: 1056
 key_concepts: ["What is Feigned Ignorance?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 21 of 26 on the Dodging blame line.
 
-Code B 21Stage: ConfuseStandard tactic T148
+Code B 21 Stage: Confuse Standard tactic T148
 
 ## What is Feigned Ignorance?
 
@@ -134,10 +134,10 @@ Denial says the thing did not happen or was not wrong, while feigned ignorance c
 
 Blame-Shifting assigns the fault to you instead of to a gap in knowledge. Here the claim is ‘I did not know’, and the test is whether that fits what else you have seen them understand.
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-Weaponized IncompetenceA pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.
+Weaponized Incompetence A pattern in which someone seems unable to do an unwanted task, so that it falls to another person for good.

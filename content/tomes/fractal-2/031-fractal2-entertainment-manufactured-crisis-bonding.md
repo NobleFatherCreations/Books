@@ -5,7 +5,7 @@ chapter: 31
 title: "Manufactured Crisis Bonding"
 slug: "fractal2-entertainment-manufactured-crisis-bonding"
 source_html: "library/fractal2/site/fractal2/entertainment/manufactured-crisis-bonding.html"
-word_count: 2965
+word_count: 2970
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Identity & Psychological Destruction · 5 tactics
 
 in the music and entertainment industry
 
-- Strategic Chaos/Crisis Manufacturingstage 6
+- Strategic Chaos/Crisis Manufacturing stage 6
 
-- Forced Teamingstage 1
+- Forced Teaming stage 1
 
-- Trauma BondingPattern Decoder
+- Trauma Bonding Pattern Decoder
 
-- Emotional Floodingstage 1
+- Emotional Flooding stage 1
 
-- Isolationstage 5
+- Isolation stage 5
 
 Quick read 5 min · full pattern 12 min
 

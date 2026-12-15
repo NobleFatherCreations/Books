@@ -5,7 +5,7 @@ chapter: 459
 title: "The Learned Helplessness Machine"
 slug: "fractal2-entertainment-the-learned-helplessness-machine"
 source_html: "library/fractal2/site/fractal2/entertainment/the-learned-helplessness-machine.html"
-word_count: 3040
+word_count: 3047
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Arbitrary Authoritystage 6
+- Arbitrary Authority stage 6
 
-- Uncontrollable Outcomesstage 6
+- Uncontrollable Outcomes stage 6
 
-- Process Exhaustionstage 6
+- Process Exhaustion stage 6
 
-- GaslightingPattern Decoder
+- Gaslighting Pattern Decoder
 
-- Minimizationstage 3
+- Minimization stage 3
 
-- Learned HelplessnessPattern Decoder
+- Learned Helplessness Pattern Decoder
 
-- Apathy InstallationPattern Decoder
+- Apathy Installation Pattern Decoder
 
 Quick read 5 min · full pattern 13 min
 

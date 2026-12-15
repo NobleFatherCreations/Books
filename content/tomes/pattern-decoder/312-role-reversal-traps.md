@@ -5,7 +5,7 @@ chapter: 312
 title: "Role Reversal Traps"
 slug: "role-reversal-traps"
 source_html: "instruments/playbook/site/role-reversal-traps.html"
-word_count: 1184
+word_count: 1192
 key_concepts: ["Safety first","What is Role Reversal Traps?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 8 of 26 on the Dodging blame line.
 
-Code B 08Stage: ConfuseStandard tactic T115
+Code B 08 Stage: Confuse Standard tactic T115
 
 ## Safety first
 
@@ -152,14 +152,14 @@ Blame-Shifting points at you as the cause and does not need any claim of being h
 
 Minimization shrinks what happened to you, while this one swaps whose pain is the subject.
 
-DARVOA three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
+DARVO A three-part reply to being confronted: deny it happened, attack the person raising it, then claim to be the one who…
 
-CounteringFlatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
+Countering Flatly contradicting someone’s account of an event over and over, so the two of you can never agree on what happened.
 
-Blame-ShiftingPlacing the cause of your own action on the other person, so that your choice is described as something they did to you.
+Blame-Shifting Placing the cause of your own action on the other person, so that your choice is described as something they did to you.
 
-Non-Apology ApologiesA statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
+Non-Apology Apologies A statement that sounds like an apology but regrets your reaction or feelings, not the thing that was actually done.
 
-MinimizationShrinking how serious something was so that your reaction looks too big for what actually happened.
+Minimization Shrinking how serious something was so that your reaction looks too big for what actually happened.
 
-Competitive VictimhoodMeeting someone’s hurt with a bigger hurt of your own, so the conversation ends up about whose pain is worse.
+Competitive Victimhood Meeting someone’s hurt with a bigger hurt of your own, so the conversation ends up about whose pain is worse.

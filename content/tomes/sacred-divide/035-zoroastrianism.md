@@ -5,7 +5,7 @@ chapter: 35
 title: "Zoroastrianism"
 slug: "zoroastrianism"
 source_html: "library/faith/zoroastrianism.html"
-word_count: 17742
+word_count: 17877
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -66,23 +66,23 @@ The whole page on one screen: how big Zoroastrianism is, who sits at the top, ho
 
 ### Disclosure scorecard
 
-- Accounts publishedPartial
+- Accounts published Partial
 
-- Leaders' payNo
+- Leaders' pay No
 
-- Safeguarding policyNo
+- Safeguarding policy No
 
-- Police firstNo
+- Police first No
 
-- Removal procedureYes
+- Removal procedure Yes
 
-- Replies on recordNo
+- Replies on record No
 
 Y Yes — established from a public source · P Partial — true of some parts of the tradition, or true in some jurisdictions · N No — not established from any public source · ? Not assessable — no institutional apex exists to assess
 
 Why this matters to you
 
-The glance table's answer to who chooses the top office is "Community ballot", and to who can remove its holder, "The next ballot — and trustee fights are fought accordingly". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there?The scorecard finds no public evidence of leaders' pay, a public safeguarding policy, allegations going to police first or on-the-record replies. It does find a written removal procedure, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
+The glance table's answer to who chooses the top office is "Community ballot", and to who can remove its holder, "The next ballot — and trustee fights are fought accordingly". Read that as though it described the board of a pension fund holding your savings. Would you accept the arrangement there? The scorecard finds no public evidence of leaders' pay, a public safeguarding policy, allegations going to police first or on-the-record replies. It does find a written removal procedure, and that deserves credit. Each "No" is something the institution could publish tomorrow. Ask yourself why it hasn't.
 
 Section 02 of 27
 
@@ -108,7 +108,7 @@ At night she sits by the window. She thinks: we are one hundred thousand people 
 
 Why this matters to you
 
-Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open?The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
+Did any moment in that day feel familiar: a cost nobody questions, a door nobody can see how to open? The section of this page that explains that moment is the one to read first. If nothing felt familiar, ask whether that's because it isn't your life, or because the patterns have become normal to you.
 
 Section 03 of 27
 
@@ -148,7 +148,7 @@ Sources for this section: 4 6
 
 Why this matters to you
 
-Try answering the unanswered question yourself: Zarathustra taught free choice, so why is the child of a Parsi mother and a non-Parsi father still contested at the temple door? If you can't, who could, and would asking them be welcome?How an institution reacts to a fair question often tells you more than the answer does.
+Try answering the unanswered question yourself: Zarathustra taught free choice, so why is the child of a Parsi mother and a non-Parsi father still contested at the temple door? If you can't, who could, and would asking them be welcome? How an institution reacts to a fair question often tells you more than the answer does.
 
 Section 04 of 27
 
@@ -162,11 +162,11 @@ Zoroastrianism is one of the world's oldest continuously practiced religions, wi
 
 Healthy practice here looks like reformist associations that initiate the children of intermarried women, and Iranian Zoroastrian acceptance practices that diverge from Parsi orthodoxy. It also looks like the tradition's own ethic of free moral choice, used as an internal critique of coerced boundaries.
 
-Some of that standard is already on the record. The Bombay Parsi Punchayet's trustees are elected by an electorate of more than 25,000 7. Disputes over who counts as Parsi are litigated in open court rather than concealed 46. The Zoroastrian Trust Funds of Europe files public accounts with the Charity Commission 10, and Iran's constitution recognizes Zoroastrians as a minority with one reserved parliamentary seat 9. Each is a place where the tradition meets the standard this page applies, and each is recorded here as credit.
+Some of that standard is already on the record. The Bombay Parsi Punchayet's trustees are elected by an electorate of more than 25,000 7. Disputes over who counts as Parsi are litigated in open court rather than concealed 4 6. The Zoroastrian Trust Funds of Europe files public accounts with the Charity Commission 10, and Iran's constitution recognizes Zoroastrians as a minority with one reserved parliamentary seat 9. Each is a place where the tradition meets the standard this page applies, and each is recorded here as credit.
 
 Why this matters to you
 
-A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you?The surprise is a rough measure of what you had assumed.
+A bias check before the critique. People tend to read criticism of their own group as an attack and criticism of other groups as simply true. Social psychologists call this in-group bias; it shows up even when the groups are assigned at random (Tajfel's "minimal group" experiments, 1971). If you belong here, did this section feel fair? If you don't, did anything in it surprise you? The surprise is a rough measure of what you had assumed.
 
 Section 05 of 27
 
@@ -184,25 +184,25 @@ History at a glance
 
 Numbered markers match the timeline below; spacing is proportional to the years.
 
-- c. 1500–1000 BCE (contested)Zarathustra's teaching in ancient IranEthical dualism and individual moral choice — a foundation notably hostile to coercion.
+- c. 1500–1000 BCE (contested) Zarathustra's teaching in ancient Iran Ethical dualism and individual moral choice — a foundation notably hostile to coercion.
 
-- 550–330 BCEAchaemenid Persian EmpireRoyal patronage; the faith of a world empire.
+- 550–330 BCE Achaemenid Persian Empire Royal patronage; the faith of a world empire.
 
-- 224–651 CESasanian Empire; Zoroastrianism as state religion with an organized priesthoodState church with heresy enforcement — the tradition's own high-control era. ACADEMIC SOURCE
+- 224–651 CE Sasanian Empire; Zoroastrianism as state religion with an organized priesthood State church with heresy enforcement — the tradition's own high-control era. ACADEMIC SOURCE
 
-- 651–900 CEArab conquest; gradual conversion; jizya (the poll tax on non-Muslims under Islamic rule) taxation of remaining ZoroastriansFrom establishment to persecuted minority within two centuries.
+- 651–900 CE Arab conquest; gradual conversion; jizya (the poll tax on non-Muslims under Islamic rule) taxation of remaining Zoroastrians From establishment to persecuted minority within two centuries.
 
-- 8th–10th c. (traditional account; contested)Migration to Gujarat; the Parsi community formsSurvival strategy: tight endogamy (marriage only within the community) and community boundary maintenance.
+- 8th–10th c. (traditional account; contested) Migration to Gujarat; the Parsi community forms Survival strategy: tight endogamy (marriage only within the community) and community boundary maintenance.
 
-- 1600s–1800sParsi commercial prominence under Mughal and then British rule; Bombay Parsi Punchayet establishedEnormous communal trusts created — benevolence with governance power. FINANCIAL RECORD
+- 1600s–1800s Parsi commercial prominence under Mughal and then British rule; Bombay Parsi Punchayet established Enormous communal trusts created — benevolence with governance power. FINANCIAL RECORD
 
-- 1800sPriestly reform debates; Iranian Zoroastrians' jizya abolished 1882Reform currents emerge in both communities.
+- 1800s Priestly reform debates; Iranian Zoroastrians' jizya abolished 1882 Reform currents emerge in both communities.
 
-- 1900sDemographic decline begins; intermarriage disputes intensify; global diaspora formsBoundary questions become existential.
+- 1900s Demographic decline begins; intermarriage disputes intensify; global diaspora forms Boundary questions become existential.
 
-- 1908–presentIndian courts repeatedly adjudicate who counts as Parsi and who may use community facilities; heard by a nine-judge constitutional bench in 2026The state is asked to rule on religious belonging. COURT RECORD
+- 1908–present Indian courts repeatedly adjudicate who counts as Parsi and who may use community facilities; heard by a nine-judge constitutional bench in 2026 The state is asked to rule on religious belonging. COURT RECORD
 
-- 2000s–presentPopulation decline continues; reformist initiations of intermarried families' children; Iranian community pressuresThe tradition faces its boundary question with its own survival at stake.
+- 2000s–present Population decline continues; reformist initiations of intermarried families' children; Iranian community pressures The tradition faces its boundary question with its own survival at stake.
 
 ### Moments in the room
 
@@ -242,7 +242,7 @@ The main communities are the Parsi (Indian) and Iranian Zoroastrian communities.
 
 Community | Size and place | What differs on this page's questions
 
-Parsis (India) | The 2011 census counted 57,264 Parsis 1. | Trusts and panchayats (community councils) decide access to fire temples and Towers of Silence, and who counts as Parsi has been litigated since 1908 467.
+Parsis (India) | The 2011 census counted 57,264 Parsis 1. | Trusts and panchayats (community councils) decide access to fire temples and Towers of Silence, and who counts as Parsi has been litigated since 1908 4 6 7.
 
 Iranian Zoroastrians | Iran's census counted 25,271, and demographers estimate fewer 2. | They are a recognized minority with one reserved seat in parliament 9.
 
@@ -504,11 +504,11 @@ Thirty named techniques from domestic-abuse and social-psychology research, appl
 
 How the 30 techniques are established here
 
-Codified 9Taught 1Cultural 20
+Codified 9 Taught 1 Cultural 20
 
 ### All thirty at a glance
 
-1Love BombingCultural2Weaponized GenerosityCodified3Future FakingTaught4HooveringCultural5DevaluationCultural6GaslightingCultural7Double BindCultural8Intermittent ReinforcementCultural9Moving the GoalpostsCultural10Strategic AmbiguityCultural11ProjectionCultural12DARVOCultural13Normalization / DesensitizationCultural14IsolationCodified15TriangulationCodified16Flying MonkeysCodified17Smear CampaignCultural18Silent Treatment / StonewallingCodified19Manufactured ConsentCodified20Trauma BondingCultural21Learned HelplessnessCultural22Benevolent ControlCodified23InfantilizationCultural24Identity ErosionCultural25Spiritual BypassingCultural26Financial ControlCultural27Manufactured CrisisCultural28DiscardCodified29ReplacementCultural30Plausible DeniabilityCodified
+1 Love Bombing Cultural 2 Weaponized Generosity Codified 3 Future Faking Taught 4 Hoovering Cultural 5 Devaluation Cultural 6 Gaslighting Cultural 7 Double Bind Cultural 8 Intermittent Reinforcement Cultural 9 Moving the Goalposts Cultural 10 Strategic Ambiguity Cultural 11 Projection Cultural 12 DARVO Cultural 13 Normalization / Desensitization Cultural 14 Isolation Codified 15 Triangulation Codified 16 Flying Monkeys Codified 17 Smear Campaign Cultural 18 Silent Treatment / Stonewalling Codified 19 Manufactured Consent Codified 20 Trauma Bonding Cultural 21 Learned Helplessness Cultural 22 Benevolent Control Codified 23 Infantilization Cultural 24 Identity Erosion Cultural 25 Spiritual Bypassing Cultural 26 Financial Control Cultural 27 Manufactured Crisis Cultural 28 Discard Codified 29 Replacement Cultural 30 Plausible Deniability Codified
 
 ### Stage 1 · Idealize
 
@@ -1138,7 +1138,7 @@ The strongest defense. A small ancient community must protect continuity.
 
 The counter. Continuity becomes DISCARD when private life is judged as communal betrayal. If love narrows when someone refuses to become preservation infrastructure, the flame is being kept warm by burning people.
 
-Evidence grade. Codified Trust rules and initiation criteria conditioning membership on patrilineal descent, litigated in Indian courts, including Petit v. Jijibhai (1908) and Goolrokh Gupta v. Burjor Pardiwala 64. (sourced)
+Evidence grade. Codified Trust rules and initiation criteria conditioning membership on patrilineal descent, litigated in Indian courts, including Petit v. Jijibhai (1908) and Goolrokh Gupta v. Burjor Pardiwala 6 4. (sourced)
 
 ### Stage 8 · Replace
 
@@ -1498,7 +1498,7 @@ The balance sheet. It shows who benefits, who pays, and what leverage flows back
 
 Why this matters to you
 
-Find yourself in this table. Are you among those who benefit, those who pay, or both?Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
+Find yourself in this table. Are you among those who benefit, those who pay, or both? Most readers are both. The question is whether the exchange was ever explained to you in these terms, and whether you would agree to it if it had been.
 
 Section 17 of 27
 
@@ -1580,7 +1580,7 @@ Sources for this section: 4 5 6 16
 
 - when: 2010–present
 
-- what: Goolrokh Gupta, a Parsi woman who married a Hindu man under the Special Marriage Act (the Indian civil marriage law that lets people of different religions marry without conversion), was barred by the Parsi trust in Valsad from Parsi institutions, and feared she would be kept from her parents' funeral rites; the Gujarat High Court held that she had ceased to be Parsi 46.
+- what: Goolrokh Gupta, a Parsi woman who married a Hindu man under the Special Marriage Act (the Indian civil marriage law that lets people of different religions marry without conversion), was barred by the Parsi trust in Valsad from Parsi institutions, and feared she would be kept from her parents' funeral rites; the Gujarat High Court held that she had ceased to be Parsi 4 6.
 
 - record: Goolrokh Gupta v. Burjor Pardiwala (Supreme Court of India) 4
 
@@ -1612,7 +1612,7 @@ Sources for this section: 4 5 6 16
 
 - record: Petit v. Jijibhai (1908) 6
 
-- outcome: The ruling set the boundary still argued over today 46.
+- outcome: The ruling set the boundary still argued over today 4 6.
 
 - tactics: 14 · Isolation, 28 · Discard
 
@@ -1682,13 +1682,13 @@ The same tradition under different governments. What a member can say, leave, ma
 
 - apex: The apex is the elected trustees of the Bombay Parsi Punchayet and local panchayats 7.
 
-- law: Trust law and the courts govern the community 46.
+- law: Trust law and the courts govern the community 4 6.
 
-- documented: The Gupta and Nagpur cases document the position 45.
+- documented: The Gupta and Nagpur cases document the position 4 5.
 
 - exit: Leaving is free; marrying out can cost a woman access to temples and funeral rites 4.
 
-- regulator: The Supreme Court and India's charity-trust courts act as regulators 45.
+- regulator: The Supreme Court and India's charity-trust courts act as regulators 4 5.
 
 - tell: Women who marry out lose access in many places, although counsel told the Supreme Court that interim arrangements are already available to such women in Mumbai, Delhi, Kolkata and Pune; men who marry out do not — which is exactly what the 2026 petition challenges 5.
 
@@ -1812,7 +1812,7 @@ There are reformists inside your community doing exactly this work: initiating t
 
 Why this matters to you
 
-Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem?Whichever it was, the response is information.
+Choose one question and ask it this month, out loud, to a real person who could answer it. Then write down what happened. Were you answered, redirected, or told that asking was the problem? Whichever it was, the response is information.
 
 Questions to take with you
 
@@ -1880,9 +1880,9 @@ Practical guidance, not legal advice.
 
 - Marrying out is legal in India and the United Kingdom. In Iran, Article 1059 of the Civil Code does not allow a Muslim woman to marry a non-Muslim man, so a Zoroastrian man cannot legally marry a Muslim woman 15. In India it can affect a woman's access to fire temples and funeral rites 4.
 
-- Ask before you assume: some trusts and temples have changed practice, and counsel told the Supreme Court in May 2026 that interim arrangements exist in Mumbai, Delhi, Kolkata and Pune; the Supreme Court is still deciding 45.
+- Ask before you assume: some trusts and temples have changed practice, and counsel told the Supreme Court in May 2026 that interim arrangements exist in Mumbai, Delhi, Kolkata and Pune; the Supreme Court is still deciding 4 5.
 
-- Find support through the organizations listed in section 25 111213.
+- Find support through the organizations listed in section 25 11 12 13.
 
 Why this matters to you
 

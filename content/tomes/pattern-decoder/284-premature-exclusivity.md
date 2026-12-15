@@ -5,7 +5,7 @@ chapter: 284
 title: "Premature Exclusivity"
 slug: "premature-exclusivity"
 source_html: "instruments/playbook/site/premature-exclusivity.html"
-word_count: 1039
+word_count: 1046
 key_concepts: ["What is Premature Exclusivity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 26 of 31 on the Love that hooks you line.
 
-Code L 26Stage: HookStandard tactic T030
+Code L 26 Stage: Hook Standard tactic T030
 
 ## What is Premature Exclusivity?
 
@@ -136,15 +136,15 @@ Halo Effect Exploitation leans on someone’s impressive reputation to quiet dou
 
 Covert Contracts holds you to expectations nobody named. Here the request is spoken aloud, and the pressure lies in the speed and the penalty for slowness.
 
-Halo Effect ExploitationAnswering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…
+Halo Effect Exploitation Answering a concern about someone’s behavior by pointing to their achievements, talent or reputation, which have…
 
-Obligation ContractsHolding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
+Obligation Contracts Holding someone to rules or debts they never agreed to and were never told about, then punishing or shaming them when…
 
-Love BombingFlooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
+Love Bombing Flooding someone with intense affection, praise and attention very early. The pace outruns how well the two people…
 
-Manufactured DestinyPresenting a relationship as fated or cosmically arranged, so that doubting it, slowing it down or leaving it is…
+Manufactured Destiny Presenting a relationship as fated or cosmically arranged, so that doubting it, slowing it down or leaving it is…
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
 ## Where this comes up in the books
 

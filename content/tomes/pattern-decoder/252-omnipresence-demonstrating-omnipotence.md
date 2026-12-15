@@ -5,7 +5,7 @@ chapter: 252
 title: "Omnipresence / Demonstrating Omnipotence"
 slug: "omnipresence-demonstrating-omnipotence"
 source_html: "instruments/playbook/site/omnipresence-demonstrating-omnipotence.html"
-word_count: 1262
+word_count: 1269
 key_concepts: ["Safety first","What is Omnipresence / Demonstrating Omnipotence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Showing they know everything you do
 
 Station 3 of 50 on the Control over your life line.
 
-Code C 03Stage: ControlStandard tactic T250
+Code C 03 Stage: Control Standard tactic T250
 
 ## Safety first
 
@@ -152,15 +152,15 @@ Location Tracking depends on a specific mechanism such as live sharing. This can
 
 Isolation cuts your ties to other people. This one aims at your belief that anything you attempt will be known and countered.
 
-Monitoring & SurveillanceDemanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
+Monitoring & Surveillance Demanding constant access to a person’s phone, messages and movements. Every part of their day has to be explained.
 
-Location TrackingRequiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
+Location Tracking Requiring a person to keep their live location visible. Any gap in it is treated as a problem to be explained.
 
-IsolationSteadily cutting a person off from friends, family and other outside support, until only one relationship is left.
+Isolation Steadily cutting a person off from friends, family and other outside support, until only one relationship is left.
 
-Smart-Home CoercionUsing connected home devices like locks, cameras, thermostats and speakers to watch, unsettle or control another…
+Smart-Home Coercion Using connected home devices like locks, cameras, thermostats and speakers to watch, unsettle or control another…
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
 ## Where this comes up in the books
 

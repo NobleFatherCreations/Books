@@ -5,7 +5,7 @@ chapter: 123
 title: "The Clip’s Already Up"
 slug: "flow-the-clips-already-up"
 source_html: "library/festival/flow-the-clips-already-up.html"
-word_count: 786
+word_count: 789
 key_concepts: ["In plain words","Who You’re Dealing With","The Scene","Spot It — The Tells","What’s Actually Happening","Dark Reality — It Does Not Come Back Down","The Move","Say This"]
 media_cue: null
 ---
@@ -94,8 +94,8 @@ Back to the F.L.O.W. guide · Open this scenario in the book
 
 ## Keep reading in the library
 
-- The Festie CodexThe full field manual: 33 chapters on spotting Wooks in sheep's clothing
+- The Festie Codex The full field manual: 33 chapters on spotting Wooks in sheep's clothing
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

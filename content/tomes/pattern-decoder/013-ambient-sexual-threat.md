@@ -5,7 +5,7 @@ chapter: 13
 title: "Ambient Sexual Threat"
 slug: "ambient-sexual-threat"
 source_html: "instruments/playbook/site/ambient-sexual-threat.html"
-word_count: 1141
+word_count: 1149
 key_concepts: ["Safety first","What is Ambient Sexual Threat?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 20 of 53 on the Guilt, pressure and fear line.
 
-Code G 20Stage: ControlStandard tactic T257
+Code G 20 Stage: Control Standard tactic T257
 
 ## Safety first
 
@@ -142,14 +142,14 @@ Intimidation carries an implied consequence for non-compliance, and this one sta
 
 Emotional Invalidation answers your feelings once you voice them. This is attention aimed at you that makes you feel watched before you say anything.
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-ContemptTreating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
+Contempt Treating someone with open disgust or superiority. It is aimed at who they are, not at anything they did.
 
-Emotional InvalidationTelling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
+Emotional Invalidation Telling someone that what they feel is wrong, silly or not allowed, instead of accepting that they feel it.
 
-Sexual CoercionUsing pressure, guilt, obligation or implied consequences to push someone into sexual activity without their free…
+Sexual Coercion Using pressure, guilt, obligation or implied consequences to push someone into sexual activity without their free…
 
-Boundary TestingSomeone crosses a stated or implied limit in small steps, and each step that goes unchallenged is followed by a…
+Boundary Testing Someone crosses a stated or implied limit in small steps, and each step that goes unchallenged is followed by a…
 
-Ambient Abuse / Atmosphere ControlA steady climate of tension, criticism and unpredictability. No single moment looks serious, but the whole leaves a…
+Ambient Abuse / Atmosphere Control A steady climate of tension, criticism and unpredictability. No single moment looks serious, but the whole leaves a…

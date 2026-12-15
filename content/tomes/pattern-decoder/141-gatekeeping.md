@@ -5,7 +5,7 @@ chapter: 141
 title: "Gatekeeping"
 slug: "gatekeeping"
 source_html: "instruments/playbook/site/gatekeeping.html"
-word_count: 1065
+word_count: 1073
 key_concepts: ["What is Gatekeeping?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 23 of 61 on the Work, school and systems line.
 
-Code S 23Stage: IsolateStandard tactic T197
+Code S 23 Stage: Isolate Standard tactic T197
 
 ## What is Gatekeeping?
 
@@ -134,17 +134,17 @@ Interruption Patterns work once someone is already in the conversation. Gatekeep
 
 Weaponized Inclusion / Strategic Containment is the reverse, because the person gets a seat but little influence. Punishment by Proxy puts the difficulty on someone you care about, while here the obstacle stands in front of you.
 
-Interruption PatternsThe same people keep getting cut off in group conversations, so their points never get finished while other speakers…
+Interruption Patterns The same people keep getting cut off in group conversations, so their points never get finished while other speakers…
 
-Weaponized Inclusion / Strategic ContainmentPlacing someone in a group or process where they stay visible but have little real influence, so being included…
+Weaponized Inclusion / Strategic Containment Placing someone in a group or process where they stay visible but have little real influence, so being included…
 
-Punishment by ProxyTrouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…
+Punishment by Proxy Trouble, coldness or harm lands on someone you care about after a disagreement, so you carry the cost without any…
 
-Maternal GatekeepingA mother repeatedly corrects, redoes or limits the other parent’s or caregiver’s care of a child, until that person…
+Maternal Gatekeeping A mother repeatedly corrects, redoes or limits the other parent’s or caregiver’s care of a child, until that person…
 
-TokenismIncluding one person, or a small number of people, from a group as a visible gesture. They are not given the voice or…
+Tokenism Including one person, or a small number of people, from a group as a visible gesture. They are not given the voice or…
 
-Credit TheftSomeone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
+Credit Theft Someone presents another person’s work, idea or effort as their own, or lets the credit drift away from the person who…
 
 ## Where this comes up in the books
 

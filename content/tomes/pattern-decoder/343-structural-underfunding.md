@@ -5,7 +5,7 @@ chapter: 343
 title: "Structural Underfunding"
 slug: "structural-underfunding"
 source_html: "instruments/playbook/site/structural-underfunding.html"
-word_count: 1093
+word_count: 1099
 key_concepts: ["Safety first","What is Structural Underfunding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 58 of 61 on the Work, school and systems line.
 
-Code S 58Stage: ControlStandard tactic T293
+Code S 58 Stage: Control Standard tactic T293
 
 ## Safety first
 
@@ -146,10 +146,10 @@ Resource Sabotage / Sabotaging Success targets a person’s work or project; Str
 
 Strategic Delay slows a particular response, whereas underfunding makes slowness built in. HR Shielding protects the organization from complaints; underfunding makes failure seem nobody’s fault from the start.
 
-HR ShieldingA workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
+HR Shielding A workplace complaints process that, in practice, protects the organization’s reputation and the accused person better…
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Strategic DelayResponses, records or decisions are slowed until deadlines pass, evidence fades or the person gives up.
+Strategic Delay Responses, records or decisions are slowed until deadlines pass, evidence fades or the person gives up.

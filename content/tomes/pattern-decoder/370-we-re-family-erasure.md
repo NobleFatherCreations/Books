@@ -5,7 +5,7 @@ chapter: 370
 title: "“We’re Family” Erasure"
 slug: "we-re-family-erasure"
 source_html: "instruments/playbook/site/we-re-family-erasure.html"
-word_count: 1007
+word_count: 1015
 key_concepts: ["What is “We’re Family” Erasure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 5 of 53 on the Guilt, pressure and fear line.
 
-Code G 05Stage: IdealizeStandard tactic T017
+Code G 05 Stage: Idealize Standard tactic T017
 
 ## What is “We’re Family” Erasure?
 
@@ -138,14 +138,14 @@ Forced Teaming builds a ‘we’ out of nothing, between people who may barely k
 
 Triangulation uses a third person’s opinion as the weight, and here the weight is the relationship itself. Concern Trolling wraps a directive in worry, and this one wraps it in duty.
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-TriangulationPulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
+Triangulation Pulling a third person, real or made up, into a disagreement between two people, so their supposed opinion wins the…
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Duty ScriptsSomeone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
+Duty Scripts Someone uses a role like daughter, son or parent as a rule nobody can argue with, so refusing sounds like failing at…
 
-Loyalty BindsDefining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
+Loyalty Binds Defining loyalty as obedience and silence, so that disagreeing, asking questions or telling outsiders counts as…
 
-Forced Forgiveness / Weaponized ForgivenessSomeone presses a person to forgive or move on before the harm has been acknowledged or made right, demanding…
+Forced Forgiveness / Weaponized Forgiveness Someone presses a person to forgive or move on before the harm has been acknowledged or made right, demanding…

@@ -5,7 +5,7 @@ chapter: 478
 title: "The Phantom Equity"
 slug: "fractal2-entertainment-the-phantom-equity"
 source_html: "library/fractal2/site/fractal2/entertainment/the-phantom-equity.html"
-word_count: 3196
+word_count: 3201
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,15 +16,15 @@ Exit Prevention & Entrapment · 6 tactics
 
 in the music and entertainment industry
 
-- Alignment Framingstage 1
+- Alignment Framing stage 1
 
-- Paper Deferralstage 2
+- Paper Deferral stage 2
 
-- Complexity Shieldstage 4
+- Complexity Shield stage 4
 
-- Milestone Migrationstage 3
+- Milestone Migration stage 3
 
-- Dilution Disguisestage 4
+- Dilution Disguise stage 4
 
 - Exit Forfeiture
 

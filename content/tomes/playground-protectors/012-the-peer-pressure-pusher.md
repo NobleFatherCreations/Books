@@ -5,18 +5,18 @@ chapter: 12
 title: "THE PEER PRESSURE PUSHER"
 slug: "the-peer-pressure-pusher"
 source_html: "library/children/the-peer-pressure-pusher.html"
-word_count: 1790
+word_count: 1799
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-👉WORLD 2 · MISSION 11
+👉 WORLD 2 · MISSION 11
 
 # THE PEER PRESSURE PUSHER
 
 A Guide to “Getting You to Do What You Don’t Want to Do”
 
-In this mission:ShaelaJumby
+In this mission: Shaela Jumby
 
 For grown-ups, also known as: peer pressure, "everyone's doing it", saying no to friends
 
@@ -98,7 +98,7 @@ Most people don’t get to step five because steps two through four already work
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Group Push — “Everyone’s doing it / You’re the only one not coming.”
+TRICKY MOVE Move #1: The Group Push — “Everyone’s doing it / You’re the only one not coming.”
 
 POWER-UP!
 
@@ -116,7 +116,7 @@ That’s the whole script. No long explanation. No defensive justification. Just
 
 Why it works: Long explanations invite counter-arguments. A short, warm, final statement leaves nothing to argue against.
 
-TRICKY MOVEMove #2: The Minimizer — “It’s just an hour / It’s not even a big deal.”
+TRICKY MOVE Move #2: The Minimizer — “It’s just an hour / It’s not even a big deal.”
 
 POWER-UP!
 
@@ -132,7 +132,7 @@ Or, if you don’t want to explain at all — which is also completely fine: “
 
 The REASON SHIELD says: my reasons are mine. They don’t require your approval.
 
-TRICKY MOVEMove #3: The Exclusion Threat — “If you don’t come, you can’t be in our group anymore.”
+TRICKY MOVE Move #3: The Exclusion Threat — “If you don’t come, you can’t be in our group anymore.”
 
 POWER-UP!
 
@@ -226,12 +226,12 @@ Your INNER GPS needs coordinates before it can navigate. Write yours down now, s
 
 Parent and child: Has there been a time when you went along with something because everyone else was doing it — and later you wished you hadn’t? What would it have felt like to be the one person who said no? What do you think would have actually happened if you had?
 
-⭐Mission 11 complete!Next mission →
+⭐ Mission 11 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

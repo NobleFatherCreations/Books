@@ -5,7 +5,7 @@ chapter: 27
 title: "The Plug Wook"
 slug: "the-plug-wook"
 source_html: "library/wook/the-plug-wook.html"
-word_count: 10075
+word_count: 10078
 key_concepts: ["In plain words","The Drop","The Soundboard Quote","The Real F*cking Setlist","The Tapers’ Section","The Wook’s Setlist","The Plug Who Loves You","Track 01: The Free First Bump Funnel"]
 media_cue: null
 ---
@@ -748,8 +748,8 @@ Wedge is one of the best ones at being one of the good ones, and that is exactly
 
 ## Keep reading in the library
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Sovereign Divine FeminineA field guide to manipulation tactics and counter-moves
+- The Sovereign Divine Feminine A field guide to manipulation tactics and counter-moves

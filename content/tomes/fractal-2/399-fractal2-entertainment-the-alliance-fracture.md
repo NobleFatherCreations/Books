@@ -5,7 +5,7 @@ chapter: 399
 title: "The Alliance Fracture"
 slug: "fractal2-entertainment-the-alliance-fracture"
 source_html: "library/fractal2/site/fractal2/entertainment/the-alliance-fracture.html"
-word_count: 2880
+word_count: 2886
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,17 +16,17 @@ Social Warfare · 6 tactics
 
 in the music and entertainment industry
 
-- Target Selectionstage 1
+- Target Selection stage 1
 
-- Exclusive Accessstage 1
+- Exclusive Access stage 1
 
-- Information AsymmetryPattern Decoder
+- Information Asymmetry Pattern Decoder
 
-- Confidentiality Bindingstage 6
+- Confidentiality Binding stage 6
 
-- Reentry Disruptionstage 5
+- Reentry Disruption stage 5
 
-- Momentum Collapsestage 5
+- Momentum Collapse stage 5
 
 Quick read 5 min · full pattern 12 min
 

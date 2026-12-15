@@ -5,18 +5,18 @@ chapter: 17
 title: "THE GROUP-UP"
 slug: "the-group-up"
 source_html: "library/children/the-group-up.html"
-word_count: 1552
+word_count: 1561
 key_concepts: ["In plain words","PICTURE THIS","THE WAIT A MINUTE FEELING","What’s the trick?","THEIR MOVES & YOUR POWER-UPS","TRICKSTER LEVELS","TRAFFIC LIGHT","GROWN-UP CORNER"]
 media_cue: null
 ---
 
-👥WORLD 2 · MISSION 16
+👥 WORLD 2 · MISSION 16
 
 # THE GROUP-UP
 
 A Guide to “When the Crowd Becomes a Weapon”
 
-In this mission:ShaelaBryantZill
+In this mission: Shaela Bryant Zill
 
 For grown-ups, also known as: exclusion, ganging up, relational bullying, group bullying
 
@@ -80,7 +80,7 @@ The Rumor Mill: Creating a general atmosphere of doubt that is too diffuse to lo
 
 ## THEIR MOVES & YOUR POWER-UPS
 
-TRICKY MOVEMove #1: The Messenger — opinions delivered through third parties so the origin is untraceable.
+TRICKY MOVE Move #1: The Messenger — opinions delivered through third parties so the origin is untraceable.
 
 POWER-UP!
 
@@ -96,7 +96,7 @@ Say this
 
 People often say very different things to your face than they signal through group behavior. The direct ask is the circuit-breaker.
 
-TRICKY MOVEMove #2: The Rumor Mill — vague atmosphere of doubt with no traceable source.
+TRICKY MOVE Move #2: The Rumor Mill — vague atmosphere of doubt with no traceable source.
 
 POWER-UP!
 
@@ -186,12 +186,12 @@ Notice how it feels to put something out there on your own terms rather than wai
 
 Parent and child: Have you ever felt a group move against you without understanding why? What would you have wanted someone to do — or say to you — in that moment? And: have you ever been part of a group that moved against someone without totally understanding what you were participating in?
 
-⭐Mission 16 complete!Next mission →
+⭐ Mission 16 complete! Next mission →
 
 ## Keep reading in the library
 
-- The Sovereign Divine FeminineThe grown-up field guide: manipulation tactics and counter-moves
+- The Sovereign Divine Feminine The grown-up field guide: manipulation tactics and counter-moves
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The Festie BibleTwelve guides for staying safe and kind in the festival world
+- The Festie Bible Twelve guides for staying safe and kind in the festival world

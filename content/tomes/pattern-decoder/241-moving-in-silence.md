@@ -5,7 +5,7 @@ chapter: 241
 title: "Moving-in-Silence"
 slug: "moving-in-silence"
 source_html: "instruments/playbook/site/moving-in-silence.html"
-word_count: 1213
+word_count: 1221
 key_concepts: ["Safety first","What is Moving-in-Silence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Big decisions made behind your back
 
 Station 13 of 50 on the Control over your life line.
 
-Code C 13Stage: ControlStandard tactic T264
+Code C 13 Stage: Control Standard tactic T264
 
 ## Safety first
 
@@ -144,14 +144,14 @@ Resource Sabotage removes the tools, money or access you need and then blames yo
 
 Emotion Control comes in after the news, when your reaction is called an overreaction. The difference is timing: here the harm is in what happened before you knew.
 
-Resource Sabotage / Sabotaging SuccessTaking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
+Resource Sabotage / Sabotaging Success Taking away the tools, information, money or help someone needs, and calling the failure proof they are not up to it.
 
-Emotion ControlRewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
+Emotion Control Rewarding the feelings a person is allowed to show and punishing or shaming the rest, until they act out emotions…
 
-Financial ControlLimiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
+Financial Control Limiting what someone can reach, see or earn, or using money and assets to pressure them, so they depend on one person.
 
-“I Know Best” Paternalism / Velvet Glove ControlOverriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
+“I Know Best” Paternalism / Velvet Glove Control Overriding another adult’s choices in the name of what is good for them, and expecting them to be grateful.
 
-Pseudo-ConsultationAsking for opinions, feedback or comment after the decision is already made, when the input can no longer change…
+Pseudo-Consultation Asking for opinions, feedback or comment after the decision is already made, when the input can no longer change…
 
-Choice RestrictionSomeone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…
+Choice Restriction Someone closes off or hides your realistic options one by one, until a single outcome looks like the only sensible…

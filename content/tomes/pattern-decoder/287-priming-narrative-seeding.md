@@ -5,7 +5,7 @@ chapter: 287
 title: "Priming / Narrative Seeding"
 slug: "priming-narrative-seeding"
 source_html: "instruments/playbook/site/priming-narrative-seeding.html"
-word_count: 1117
+word_count: 1124
 key_concepts: ["What is Priming / Narrative Seeding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Telling you what to think before you look
 
 Station 9 of 22 on the Turning people against you line.
 
-Code P 09Stage: ConfuseStandard tactic T139
+Code P 09 Stage: Confuse Standard tactic T139
 
 ## What is Priming / Narrative Seeding?
 
@@ -146,12 +146,12 @@ Credibility Theft aims advance word at one thing: whether you can be believed as
 
 Frame Assassination swaps out a frame in the middle of a conversation, while priming places one before the conversation starts. Authority Hijack tells you what you feel, whereas priming tells you what you will see in someone else.
 
-Credibility TheftCredibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
+Credibility Theft Credibility theft casts doubt on someone’s reliability in advance, so whatever they later report is heard as doubtful…
 
-Frame Control / False FramingDeciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
+Frame Control / False Framing Deciding what a conversation is about, through loaded labels or topic swaps, so that your actual concern has no place…
 
-Authority HijackAuthority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
+Authority Hijack Authority Hijack insists it knows what another person really feels, thinks or meant better than they do, and treats…
 
-Repetition as TruthSaying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
+Repetition as Truth Saying the same claim over and over, with no new evidence, until its familiarity begins to feel like proof.
 
-Smear CampaignsSomeone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…
+Smear Campaigns Someone spreads distorted or false stories about a person to people who matter to them, so they are doubted, shunned…

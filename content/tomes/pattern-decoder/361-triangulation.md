@@ -5,7 +5,7 @@ chapter: 361
 title: "Triangulation"
 slug: "triangulation"
 source_html: "instruments/playbook/site/triangulation.html"
-word_count: 1141
+word_count: 1149
 key_concepts: ["What is Triangulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Bringing in other people’s opinions against you
 
 Station 3 of 22 on the Turning people against you line.
 
-Code P 03Stage: IsolateStandard tactic T187
+Code P 03 Stage: Isolate Standard tactic T187
 
 ## What is Triangulation?
 
@@ -142,17 +142,17 @@ Forced Teaming claims a shared ‘we’ that binds you and needs no third voice 
 
 Triangulation stands apart because the argument is carried by someone who is not in the room.
 
-Flying Monkeys / Proxy RecruitmentFriends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
+Flying Monkeys / Proxy Recruitment Friends, relatives or colleagues are drawn in to pass on pressure or criticism, or to report back, for a person who…
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-Concern Trolling / Shame-as-GovernanceVoicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
+Concern Trolling / Shame-as-Governance Voicing worry for someone’s wellbeing as cover for telling them what to do, so that refusing the advice looks like…
 
-Divide and ConquerDistance or distrust is created between people who might otherwise support one another, so they do not compare notes…
+Divide and Conquer Distance or distrust is created between people who might otherwise support one another, so they do not compare notes…
 
-Golden Child ElevationOne family member is held up as the model of excellence, and that standard is used to measure everyone else and find…
+Golden Child Elevation One family member is held up as the model of excellence, and that standard is used to measure everyone else and find…
 
-False Consensus / Social Proof PressureSomeone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
+False Consensus / Social Proof Pressure Someone claims that everyone else already agrees, to push one person into going along, whether or not the agreement is…
 
 ## Where this comes up in the books
 

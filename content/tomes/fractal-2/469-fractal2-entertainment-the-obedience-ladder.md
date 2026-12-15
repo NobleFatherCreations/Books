@@ -5,7 +5,7 @@ chapter: 469
 title: "The Obedience Ladder"
 slug: "fractal2-entertainment-the-obedience-ladder"
 source_html: "library/fractal2/site/fractal2/entertainment/the-obedience-ladder.html"
-word_count: 3170
+word_count: 3177
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,19 +16,19 @@ Conditioning & Behavioral Shaping · 7 tactics
 
 in the music and entertainment industry
 
-- Foot-in-the-Doorstage 2
+- Foot-in-the-Door stage 2
 
-- Authority Worshipstage 2
+- Authority Worship stage 2
 
-- Graduated Compliancestage 2
+- Graduated Compliance stage 2
 
-- Diffusion of Responsibilitystage 4
+- Diffusion of Responsibility stage 4
 
-- Moral Disengagementstage 4
+- Moral Disengagement stage 4
 
-- Normalizationstage 4
+- Normalization stage 4
 
-- Just Following Ordersstage 4
+- Just Following Orders stage 4
 
 Quick read 6 min · full pattern 13 min
 

@@ -5,7 +5,7 @@ chapter: 13
 title: "What Changes at Every Scale: The Action Map"
 slug: "what-changes-at-every-scale"
 source_html: "library/fracture/what-changes-at-every-scale.html"
-word_count: 9447
+word_count: 9450
 key_concepts: ["In plain words","Cold Open","A Framework for Deciding Where to Act","The Individual Scale — What Changes Inside You and Your Household","The Relational Scale — What Changes in Your Existing Relationships","The Community Scale — What Changes in Your Neighborhood, Town, and City","The Municipal Tradition You Have Not Been Told About","The Civilizational Scale — What Changes at the National and Global Level"]
 media_cue: null
 ---
@@ -530,8 +530,8 @@ All 195 sources for the series
 
 ## Keep reading in the library
 
-- The FractalThe where and the how: one manipulation pattern at every scale
+- The Fractal The where and the how: one manipulation pattern at every scale
 
-- The Pattern Decoder310 manipulation and control tactics, each with signs and what to do
+- The Pattern Decoder 310 manipulation and control tactics, each with signs and what to do
 
-- The LoopThe machine that learns you: algorithms, ad auctions and dark patterns
+- The Loop The machine that learns you: algorithms, ad auctions and dark patterns

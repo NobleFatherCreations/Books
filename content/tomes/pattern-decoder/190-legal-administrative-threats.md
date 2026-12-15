@@ -5,7 +5,7 @@ chapter: 190
 title: "Legal / Administrative Threats"
 slug: "legal-administrative-threats"
 source_html: "instruments/playbook/site/legal-administrative-threats.html"
-word_count: 1295
+word_count: 1303
 key_concepts: ["Safety first","What is Legal / Administrative Threats?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 3 of 61 on the Work, school and systems line.
 
-Code S 03Stage: ControlStandard tactic T220
+Code S 03 Stage: Control Standard tactic T220
 
 ## Safety first
 
@@ -150,17 +150,17 @@ Confidentiality as Weapon uses an institution’s rules to keep evidence from yo
 
 A threat names what might happen to you, and the other two limit what you can see or do.
 
-Manufactured UrgencySomeone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
+Manufactured Urgency Someone pushes for a decision right now, often with an invented or inflated deadline or emergency, so you have no time…
 
-Confidentiality as WeaponCiting confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
+Confidentiality as Weapon Citing confidentiality rules to keep from someone the accusation, the evidence or even the source of a complaint…
 
-Administrative EscalationTurning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
+Administrative Escalation Turning a small, informal concern into a formal complaint, report or legal step that is far heavier than what actually…
 
-Process ExhaustionSteps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
+Process Exhaustion Steps, forms, meetings and re-reviews keep piling up until the person gives up worn out, and not because their matter…
 
-IntimidationUsing a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
+Intimidation Using a hint or open warning of unwelcome consequences to push someone toward giving in or staying quiet.
 
-Legal AbuseRepeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
+Legal Abuse Repeatedly using court filings, motions and hearings after a separation to drain the other person’s money, time and…
 
 ## Where this comes up in the books
 

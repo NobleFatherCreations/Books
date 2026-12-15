@@ -5,7 +5,7 @@ chapter: 12
 title: "Exit Prevention Architecture"
 slug: "fractal2-entertainment-exit-prevention-architecture"
 source_html: "library/fractal2/site/fractal2/entertainment/exit-prevention-architecture.html"
-word_count: 3166
+word_count: 3175
 key_concepts: ["The scene Composite","What it is","The tactics, in order","Why this order","One pattern, three altitudes","Individual","Institutional","Civilizational"]
 media_cue: null
 ---
@@ -16,23 +16,23 @@ Exit Prevention & Entrapment · 9 tactics
 
 in the music and entertainment industry
 
-- Sunk Cost Exploitationstage 2
+- Sunk Cost Exploitation stage 2
 
-- Golden Barsstage 2
+- Golden Bars stage 2
 
-- Financial Enmeshmentstage 2
+- Financial Enmeshment stage 2
 
-- Financial Dependence by Designstage 2
+- Financial Dependence by Design stage 2
 
-- Catastrophizing as Controlstage 6
+- Catastrophizing as Control stage 6
 
-- FOGPattern Decoder
+- FOG Pattern Decoder
 
-- Phobia Indoctrinationstage 6
+- Phobia Indoctrination stage 6
 
-- Hooveringstage 2
+- Hoovering stage 2
 
-- Emotional Blackmail via Self-Harm Threatsstage 8
+- Emotional Blackmail via Self-Harm Threats stage 8
 
 Quick read 6 min · full pattern 13 min
 

@@ -5,7 +5,7 @@ chapter: 140
 title: "Gatekeeper Grooming"
 slug: "gatekeeper-grooming"
 source_html: "instruments/playbook/site/gatekeeper-grooming.html"
-word_count: 1173
+word_count: 1182
 key_concepts: ["Safety first","What is Gatekeeper Grooming?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 Station 19 of 31 on the Love that hooks you line.
 
-Code L 19Stage: IdealizeStandard tactic T027
+Code L 19 Stage: Idealize Standard tactic T027
 
 ## Safety first
 
@@ -154,16 +154,16 @@ Hyde splits public and private faces. Premature Trust Extraction draws out secre
 
 What marks this one is charm aimed at the protectors.
 
-Credential-CostumingWearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
+Credential-Costuming Wearing a title or affiliation that is invented, stretched or borrowed, so a claim carries more authority than the…
 
-Forced TeamingDeclaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
+Forced Teaming Declaring a shared ‘we’ that the other person never agreed to, so a separate choice starts to look like betrayal.
 
-Loan-Sharking GiftsGiving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
+Loan-Sharking Gifts Giving gifts, favors or help in a way that leaves the receiver in debt, so the giving can be used to press a later…
 
-Performative Public Affection / Dr. Jekyll and Mr. HydeShowing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
+Performative Public Affection / Dr. Jekyll and Mr. Hyde Showing one warm, admired face to the world and another harsh one to a particular person. Nobody else sees how that…
 
-Premature Trust ExtractionPressuring the target to share before earning the right to hold it.
+Premature Trust Extraction Pressuring the target to share before earning the right to hold it.
 
-Target SelectionOne person is singled out for special attention because they look most isolated, most eager or most useful, and the…
+Target Selection One person is singled out for special attention because they look most isolated, most eager or most useful, and the…
 
-Weaponized Generosity in PublicGrand gestures witnessed by others to build reputation and create invisible obligation.
+Weaponized Generosity in Public Grand gestures witnessed by others to build reputation and create invisible obligation.
