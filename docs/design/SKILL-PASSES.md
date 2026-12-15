@@ -81,6 +81,8 @@ near-black + one acid accent; ALL-CAPS tracked eyebrows; middle-dot meta strings
 
 ## Machine guards that come with this
 
+- `node scripts/design-generic-check.mjs <out> <cover> <chapter>`: the BIG surfaces, light and dark. Fails a neutral ground+container pair, a low-chroma slate/navy/charcoal dark ground, containers that do not separate from the ground, and stock black/white ink in both themes. Run it on comps (`--css`) before building. Details (highlighters, markers) never count toward "not generic"; surfaces do. Design dark as its own material from the start, never as an inversion of light.
+
 - `scripts/design-ledger-check.py <design dir>`: fails if any required skill lacks a ledger row, if
   `REGRESSIONS.md` is missing, if the `## Every aspect` sheet is missing or has blank rows, or if the
   skin's `# FACE` lines name a generic face.

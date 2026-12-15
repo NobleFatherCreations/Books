@@ -1,0 +1,20 @@
+/* B: THE DUPLICATE. No boxes: the page itself is the copy. Light: the pale blue duplicate tissue, near-black
+   blue ink, each section torn off at a perforation. Dark: the carbon paper (ultramarine), the text is its white
+   impression, sections torn at canary perforations. */
+@media (prefers-color-scheme:light){
+html{background-color:#dde4fb!important}
+body,main,article,article p,article li{color:#121a5c!important}
+h1{color:#0b1040!important;text-shadow:.045em .05em 0 #f2df72!important}
+.by,.by a,.lead .q{color:#121a5c!important}
+article .aw-sec,.short,.blk-summary{background:transparent!important;border:0!important;box-shadow:none!important;border-top:3px dotted #2a3fb8!important;border-radius:0!important;padding-top:28px!important}
+.short,.blk-summary{background:#f2df72!important;border-top:0!important;box-shadow:0 0 0 1px #121a5c!important}
+}
+@media (prefers-color-scheme:dark){
+html{background:#1630b0 linear-gradient(170deg,#1d3cc8 0,#1630b0 40%,#0f2185 100%) fixed!important}
+body,main,article,article p,article li{color:#ffffff!important}
+h1{color:#fff!important;text-shadow:.045em .05em 0 #0b1666!important}
+.by,.by a,.lead .q,.part{color:#e9eeff!important}
+article .aw-sec,.short,.blk-summary{background:transparent!important;border:0!important;box-shadow:none!important;border-top:3px dotted #f2df72!important;border-radius:0!important;padding-top:28px!important}
+.short,.blk-summary{background:#0b1666!important;border-top:0!important;box-shadow:6px 6px 0 #f2df72!important}
+article h2{color:#f2df72!important}
+}
