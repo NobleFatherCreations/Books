@@ -144,12 +144,12 @@
     ],
     "buildCommand": "python3 scripts/seo/build_home.py && python3 scripts/seo/build_site.py && python3 scripts/visit-counter.py hub/catalogue-redesign.html hub/topics.html hub/about.html",
     "lastDeploy": {
-      "date": "2026-12-14",
-      "version": "v20",
-      "deployId": "6b1f6fedeff3ed2c6f445cf4",
-      "commit": "f3b7631f0",
-      "branch": "claude/keen-cori-4y85ei",
-      "note": "v20: help line, About section, v5 remakes listed in llms.txt/sitemap; live = repo (Netlify rewrites only the feedback form tag)"
+      "date": "2026-12-15",
+      "version": "v20.1",
+      "deployId": "6b21857f44ebf5bcb103bcee",
+      "commit": "25e3ed6a6",
+      "branch": "claude/hopeful-brahmagupta-yzhqr6",
+      "note": "v20.1: /sources page only; every other homepage file unchanged from v20 (f3b7631f0)"
     },
     "visitCounter": "Homepage only. Function /api/visits (hub/netlify/functions/visits.mjs) needs Netlify env var CF_API_TOKEN (saved by the owner as CF_API_TOKEN1; the function reads either) (Functions scope). scripts/visit-counter.py adds the counter to the homepage and the Cloudflare beacon to any page missing it; it is chained in buildCommand.",
     "buildNote": "v19 (2026-11-21, deployed): build ONLY with buildCommand (build_site.py writes the SEO head). build_site.py rewrites hub/og.png; restore with git checkout if the card is not meant to change. Test: node scripts/verify-hub.mjs http://127.0.0.1:8765/"
