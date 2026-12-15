@@ -33,7 +33,7 @@
  "build": {
   "skin": "design/repair-v1/skin.py",
   "version": "v5",
-  "out": "library/_undeployed/repair-v5"
+  "out": "library/repair"
  },
  "remake": {
   "scene_line": "*Made up. Check it against your own record.*",

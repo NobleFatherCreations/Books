@@ -191,6 +191,16 @@ Your own browser is a different matter. It keeps a history unless you open the b
 
 The Leave button at the top of each page takes you off the book at once.
 
+## How do I cite this book?
+
+Stovell, S. (2026). *The Repair*. Noble Father Creations. noblefathercreations.com/repair
+
+To cite one chapter, put its title first and add its own address, which you'll find in the address bar.
+
+## How was this book written?
+
+This book was written by me with help from AI. How that worked, and what I checked: [noblefathercreations.com/about](/about). Formal reviews have been submitted and are pending.
+
 ## What if something here is wrong?
 
 Tell the author. [What this book might have wrong](ch:what-this-book-might-have-wrong) lists what's well supported, what's argued over and what's only this book's view, and says how to report a mistake.

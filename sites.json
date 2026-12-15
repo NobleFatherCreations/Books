@@ -1326,14 +1326,14 @@
       "codename": null,
       "slug": "repair",
       "title": "The Repair",
-      "tagline": "For the person on the other side of it",
+      "tagline": "For anyone who wants their abusive behavior to stop",
       "url": "https://noblefathercreations.com/repair",
       "netlifySite": "noble-the-repair",
       "netlifySiteId": "e91359be-0cf1-4390-8ce6-9660252b28cb",
       "deploySource": "cli (via @netlify/mcp deploy-site)",
       "hasGitRepo": true,
       "repoPath": "library/repair/index.html",
-      "chapters": 48,
+      "chapters": 91,
       "words": 27673,
       "selfContained": true,
       "houseTabLeak": {
@@ -1342,8 +1342,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v4.1",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-15",
+          "version": "v5",
+          "summary": "Remade for its real reader (owner, 14 Dec): 91 chapters in eleven parts, written without sugar-coating, every chapter with a short answer, one step to take alone and linked sources; book-wide Sources page; terms credited; Leave button. Plain interim styling (design/repair-v1/skin.py) until the owner's own design replaces it (owner, 15 Dec: 'I'll do design and redeploy later')."
+        },
         {
           "date": "2026-12-08",
           "version": "v4.1",
