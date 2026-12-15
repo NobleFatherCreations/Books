@@ -5,7 +5,7 @@
  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s6:48px;--s8:64px;--s12:96px;--s16:128px;
  --t-sm:15px;--t-body:17px;--t-lede:19px;--t-h3:clamp(24px,1.6vw + 14px,32px);--t-h2:clamp(40px,3.4vw + 20px,72px);--t-h1:clamp(42px,min(5.4vw + 10px,8.6svh + 14px),104px);--t-h3-lg:clamp(32px,2.4vw + 16px,56px);
  --ease-out:cubic-bezier(.23,1,.32,1);--ease-in-out:cubic-bezier(.77,0,.175,1);--ease-drawer:cubic-bezier(.32,.72,0,1);
- --display:"Gloock";--dur-1:.18s;--dur-2:.32s;
+ --display:"Fraunces","Fraunces Fallback",Georgia,serif;--dur-1:.18s;--dur-2:.32s;
  --wrap:1280px;--gut:var(--s8);--head:64px;
  color-scheme:dark;
 }
@@ -920,3 +920,20 @@ html[data-calm] .notice-btn,html.is-still .notice-btn{display:none}
 
 .notice-btn{visibility:hidden}.notice-btn.on{visibility:visible}
 .notice-note{min-height:0}
+
+/* ===== round 15: one voice (Fraunces, weight that moves like pigment) + the skin ===== */
+h1,h2,h3,.door-t b,.bk h3,.tool h3{font-family:"Fraunces","Fraunces Fallback",Georgia,serif;font-optical-sizing:auto;font-variation-settings:"SOFT" 30,"WONK" 0}
+h1{font-weight:760;letter-spacing:-.025em}
+h2{font-weight:640;letter-spacing:-.02em}
+h3{font-weight:600}
+@keyframes wt{from{font-weight:230;font-variation-settings:"SOFT" 100,"WONK" 1}to{font-weight:780;font-variation-settings:"SOFT" 0,"WONK" 0}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){html:not(.is-still):not([data-calm]) .sec-head h2,html:not(.is-still):not([data-calm]) .about h2{animation:wt linear both;animation-timeline:view();animation-range:entry 5% entry 95%}}}
+.skin-cv{position:fixed;inset:0;width:100vw;height:100lvh;pointer-events:none;z-index:40;mix-blend-mode:screen}
+html[data-theme=parchment] .skin-cv{mix-blend-mode:multiply}
+html[data-calm] .skin-cv,html.is-still .skin-cv{display:none}
+@media (forced-colors:active){.skin-cv{display:none}}
+
+@media (max-width:767px){.notice{margin-top:var(--s2)}}
+@media (max-width:767px){.notice-btn{margin-top:var(--s1)}.doors-cta{margin-top:var(--s2)}.notice-btn{min-height:48px}}
+h1{letter-spacing:-.035em}h2{letter-spacing:-.03em;font-weight:600}h3{letter-spacing:-.012em}
+@media (max-width:767px){h2{line-height:.98}h3{line-height:1.04}}

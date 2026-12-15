@@ -455,7 +455,7 @@
     const line = $('#notice-line'), btn = $('#notice-btn'), note = $('#notice-note'), doors = $('.doors-head');
     if (!line || !btn) return () => {};
     const html0 = line.innerHTML, label = line.textContent;
-    const parts = [{ t: 'Every book here is free. You owe ' }, { a: 'us nothing', b: 'it to yourself' }, { t: '. Read ' }, { a: 'at your own pace', b: 'before it’s too late' }, { t: '.' }];
+    const parts = [{ t: 'Every book here is free. You owe ' }, { a: 'us nothing.', b: 'it to yourself.' }, { t: ' Read ' }, { a: 'at your own pace.', b: 'before it’s too late.' }];
     line.setAttribute('aria-label', label); line.setAttribute('role', 'text');
     line.innerHTML = parts.map(p => p.t ? `<span class="nt" aria-hidden="true">${p.t}</span>` : `<span class="ns" aria-hidden="true"><span class="na">${p.a}</span><span class="nb">${p.b}</span></span>`).join('');
     const slots = $$('.ns', line); btn.removeAttribute('aria-hidden'); btn.removeAttribute('tabindex'); btn.classList.add('on');
@@ -484,6 +484,44 @@
     const click = () => { mm.progress(1); t0.kill(); mark(!marked); };
     btn.addEventListener('click', click);
     return () => { t0.kill(); mm.kill(); btn.removeEventListener('click', click); line.innerHTML = html0; line.removeAttribute('aria-label'); line.removeAttribute('role'); btn.setAttribute('aria-hidden', 'true'); btn.tabIndex = -1; btn.classList.remove('on'); note.hidden = true; line.classList.remove('is-marked'); };
+  }
+
+
+  /* The skin: a field of pigment cells over the whole page. It swells with scroll, ripples where you touch, and flashes mint when a signal crosses. */
+  function skin() {
+    const cv = document.createElement('canvas'); cv.className = 'skin-cv'; cv.setAttribute('aria-hidden', 'true'); document.body.appendChild(cv);
+    const g = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1), phone = matchMedia('(max-width:767px)').matches, S = phone ? 22 : 30;
+    let W = 0, H = 0, raf = 0, on = true, t = 0, sy = scrollY, vel = 0; const rip = [];
+    const size = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; }; size();
+    const rs = () => size(); addEventListener('resize', rs);
+    const add = (x, y, a) => { rip.push({ x, y, r: 0, a }); if (rip.length > 8) rip.shift(); };
+    let lastAdd = 0;
+    const pm = e => { const n = performance.now(); if (n - lastAdd > 90) { lastAdd = n; add(e.clientX, e.clientY, .7); } };
+    const pd = e => add(e.clientX, e.clientY, 1);
+    addEventListener('pointermove', pm, { passive: true }); addEventListener('pointerdown', pd, { passive: true });
+    const io = () => { on = !document.hidden; }; document.addEventListener('visibilitychange', io);
+    const draw = () => {
+      raf = requestAnimationFrame(draw); if (!on) return; t++; if (t & 1) return;
+      const ny = scrollY; vel += (Math.abs(ny - sy) - vel) * .12; sy = ny;
+      const mint = root.dataset.theme === 'parchment' ? '8,110,88' : '134,236,210', ember = root.dataset.theme === 'parchment' ? '120,72,20' : '226,150,84';
+      g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+      for (const r of rip) { r.r += 5 + vel * .3; r.a *= .965; } while (rip.length && rip[0].a < .03) rip.shift();
+      const ph = t * .016 + sy * .004, ang = .55 + sy * .0004, ca = Math.cos(ang), sa = Math.sin(ang);
+      const B = [new Path2D(), new Path2D(), new Path2D(), new Path2D()], MP = new Path2D(); let anyMint = false;
+      for (let y = S / 2; y < H; y += S) for (let x = S / 2 + ((y / S | 0) % 2) * S / 2; x < W; x += S) {
+        let w = .5 + .5 * Math.sin((x * ca + y * sa) * .016 - ph) * Math.sin((y * ca - x * sa) * .011 + ph * .6);
+        let flash = 0;
+        for (const r of rip) { const d = Math.hypot(x - r.x, y - r.y), k = Math.exp(-((d - r.r) * (d - r.r)) / 1800); w += k * r.a * .9; flash += k * r.a; }
+        w = Math.min(1, Math.max(0, w)); const rad = S * .5 * (.06 + .62 * w * w);
+        if (rad < .6) continue;
+        const p = flash > .35 ? MP : B[Math.min(3, w * 4 | 0)]; if (p === MP) anyMint = true;
+        p.moveTo(x + rad, y); p.arc(x, y, rad, 0, 6.2832);
+      }
+      B.forEach((p, i) => { g.fillStyle = `rgba(${ember},${.05 + i * .035})`; g.fill(p); });
+      if (anyMint) { g.fillStyle = `rgba(${mint},.4)`; g.fill(MP); }
+    };
+    draw();
+    return () => { cancelAnimationFrame(raf); removeEventListener('resize', rs); removeEventListener('pointermove', pm); removeEventListener('pointerdown', pd); document.removeEventListener('visibilitychange', io); cv.remove(); };
   }
 
   function peek() {
@@ -641,6 +679,7 @@
       cleanups.push(dust());
       cleanups.push(lamp());
       cleanups.push(notice());
+      cleanups.push(skin());
       // drag the cover open by hand (mouse or a sideways swipe); it springs shut when let go
       cleanups.push(peek());
       if (!fine) {
