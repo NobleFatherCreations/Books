@@ -1,5 +1,0 @@
-
-## The Codex: every chapter as plain text
-
-- [Codex map for AI agents](https://noblefathercreations.com/tomes/llms.txt): 17 volumes, 1,913 chapters, one URL per chapter
-- [Codex framework and tactic summary](https://noblefathercreations.com/tomes/llms-full.txt)

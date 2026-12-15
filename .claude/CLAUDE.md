@@ -5,15 +5,18 @@ Additive to the root `CLAUDE.md`. Where they conflict, the stricter rule wins.
 ## ZERO-KNOWLEDGE PHONE AUTO-PILOT
 The owner works only in plain English from a phone. They will not name skills, MCP servers, scripts or file paths. Never ask them to. In every session:
 1. **Translate silently.** Map the request to the exact lines via `content/index/catalogue-index.json` -> `content/index/tomes/<slug>.json` -> `content/index/terms/*.json` -> read only `start_line` to `end_line`. Never read a full book, `cross-ref-map.yaml` or `prose-lock.json`.
-2. **Auto-invoke the matching playbook** in `.claude/skills/` without being asked. Start with `session-navigator`; it routes to `tome-archiver`, `wikilink-mesh`, `steelman-audit`, `design-director`, `asset-forge`, `media-deck-studio`, `nfc-route-manager` and `seo-aeo-sentinel`.
-3. **Always run `npm run doctor` before committing any future change.** It must pass. Run `npm run release:gate` before anything is merged or deployed.
+2. **Auto-invoke the matching playbook** in `.claude/skills/` without being asked. Start with `session-navigator`; it routes to `tome-archiver`, `wikilink-mesh`, `steelman-audit`, `design-director`, `asset-forge`, `media-deck-studio`, `nfc-route-manager` and `seo-aeo-sentinel`, `motion-audit`, `svg-motion-craft`, `video-factory`, `voice-caption-studio`, and the six design and safety skills `behavioral-ux-architect`, `visual-art-director`, `a11y-trauma-guardian`, `vanilla-microapp-craft`, `typography-editorial-craft`, `conversion-sanctuary-architect` (19 in all).
+3. **Always run `npm run doctor` before committing any future change.** It must pass. Merges and deploys need the owner's go-ahead.
 4. **NEVER ASK TECHNICAL QUESTIONS — AUTO-CHAIN SKILLS SILENTLY.** Intent to chain: find or quote -> `session-navigator`; change words -> exact-wording approval, `steelman-audit`; add or update a book -> `tome-archiver` -> `steelman-audit` -> `seo-aeo-sentinel`; slower or heavier -> `asset-forge`; smoother, springier, progress bar -> `motion-audit`; animate a symbol -> `svg-motion-craft`; video or reel -> `video-factory` -> `voice-caption-studio` -> `media-deck-studio` (host only with go-ahead); look and feel -> `design-director`. Always finish with `npm run doctor`, then a plain-words summary. Ask only what only the owner can answer.
 5. Reply in short plain words. Production writes (deploys, R2, merges) still need the owner's go-ahead in that session.
 
-## Tiered design budgets (owner-approved 2026-12-15)
-- **Chapter reading pages: shell under 35 KB** (page HTML minus chapter prose, plus linked CSS and JS), so low-signal readers load in under 0.2 s. They may still use pure-CSS spring curves, scroll timelines (`animation-timeline: scroll()`) and `--gold-foil` effects, paid for inside that budget.
-- **Home, volume contents, Constellation, Gallery, Showcase and other interactive pages: under 150 KB** (HTML plus linked CSS and JS) for bespoke animation, SVG motion, sliders and choreography. Enforced by `node scripts/check-build.mjs` and the release gate.
-- All motion respects `prefers-reduced-motion` and Calm mode. No library, no autoplay.
+## Scope, words and bans (owner decision 2026-12-15)
+- The Astro reading shell is gone. Pages that matter live in `hub/` (the homepage) and each book's own site. Nothing is built from `src/` any more.
+- Use the words **books, entries and projects**. Never say "chapters".
+- **Never modify any file in `hub/` outside `hub/index.html`, `hub/home-master.css`, `hub/home-master.js` and `hub/home-data.json`** unless the owner explicitly asks. `npm run doctor` enforces this against `origin/main`.
+- The Rose Lotus mark is banned everywhere. `npm run doctor` counts matches in `hub/`.
+- Homepage rules from `.claude/rules/homepage.md` still bind: no third-party requests (except the Cloudflare beacon), nothing personal stored in the browser, WCAG AA, 44 px or larger targets, designed reduced-motion version, audio only on tap, absolute asset paths.
+- Quick-Exit on the homepage: `Esc` and a tap target call `window.location.replace('https://google.com')`.
 
 ## 1. Prose Lock
 Never rewrite, summarize, paraphrase or alter author prose in any tome: *The Pattern Decoder*, *The Sacred Divide*, *The Festie Codex*, the field guides, or any other book. All works remain 100% free.
@@ -58,7 +61,5 @@ Never rewrite, summarize, paraphrase or alter author prose in any tome: *The Pat
 
 **Untouchable.** `content/tomes/**/*.md`, `sites.json`, `hub/llms.txt`, and `.claude/skills/design-director/` are not edited by index or tooling work. Generated output goes to `content/index/` or `staging/`.
 
-## 7. Owner-approved exceptions (2026-12-15)
-- **Functional storage.** The reading shell may write exactly two `localStorage` keys, `codex_atmosphere` and `codex_calm`, so a reader's theme and Calm mode survive a reload. No cookies, no other keys, no analytics. This overrides the root "no storage" rule for the shell only.
-- **Page budget.** Long-form chapters are never blocked or split. The budget is on overhead: page shell plus CSS plus JS under 35 KB per page (`node scripts/check-build.mjs`).
-- **Offline cache (2026-12-15).** `public/sw.js` may use Cache Storage (`codex-v1`) so a reader can save a volume and its search for offline use. Same-origin only; no cookies, no tracking, no extra localStorage keys.
+## 7. Exceptions
+The 2026-12-15 shell exceptions (two localStorage keys, Cache Storage offline save) belonged to the removed Astro shell and are withdrawn. The homepage stores nothing in the browser.

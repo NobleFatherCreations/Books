@@ -1,16 +1,9 @@
 {
-  "name": "codex-reading-shell",
+  "name": "noble-father-creations-codex",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "node scripts/build-seo.mjs --pre && astro build && node scripts/build-seo.mjs && npx pagefind --site dist && node scripts/pagefind-manifest.mjs && node scripts/check-build.mjs",
-    "check:contrast": "node scripts/check-contrast.mjs",
-    "release:gate": "npm run build && node scripts/release-gate.mjs",
-    "doctor": "node scripts/doctor.mjs"
-  },
-  "devDependencies": {
-    "astro": "^5.0.0",
-    "pagefind": "^1.6.0"
+    "doctor": "node scripts/doctor.mjs",
+    "audit:hub": "node scripts/audit-hub.mjs"
   }
 }
