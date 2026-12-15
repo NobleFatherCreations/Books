@@ -280,6 +280,9 @@ def credits():
         art = h[h.find("<article"):h.find("</article>")]
         u = f"/{b}" if b in NOT_LIVE_PAGES else f"/{b}/terms-and-who-coined-them"
         for tag, term, c in re.findall(r"<(li|p)><strong>(.*?)</strong>(.*?)</\1>", art, re.S):
+            ct = text(c)
+            if re.match(r"(is|are|covers)\b", ct) or re.match(r"(and|,)[^.]*\b(mean|means|is|are)\b", ct):
+                continue   # a bold word in a usage sentence ("Abuse is the umbrella word..."), not a credited term
             term = text(term).rstrip(".:")
             if "," in term or len(term) > 80 or not text(c).strip():
                 continue
@@ -315,36 +318,72 @@ def merge_credits(rows):
 
 
 # ---------------------------------------------------------------- page
-CSS = """:root{color-scheme:dark;--bg:#141019;--fg:#ECE4D6;--mut:#BCB1A0;--acc:#E8C879;--line:#2C2236;--panel:#1B1622}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.6 Georgia,'Times New Roman',serif}
-a{color:var(--acc);text-underline-offset:.18em}a:hover{color:var(--fg)}:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-main{max-width:48rem;margin:0 auto;padding:32px 16px 96px}h1{font:600 clamp(2rem,1.4rem + 3vw,3rem)/1.1 Georgia,serif;margin:0 0 16px}
-.lede{color:var(--mut);font-size:1.1875rem;margin:0 0 16px}.crumbs{font-size:.9375rem;color:var(--mut);margin:0 0 24px}.crumbs a{color:var(--mut)}
-h2{font:600 1.5rem/1.25 Georgia,serif;margin:56px 0 8px;scroll-margin-top:96px}
-h3.letter{font:700 .875rem/1 system-ui,sans-serif;letter-spacing:.12em;color:#C9A35B;margin:40px 0 8px;scroll-margin-top:96px}
-.tools{position:sticky;top:0;z-index:2;background:var(--bg);padding:16px 0 8px;border-bottom:1px solid var(--line);display:none}
-.js .tools{display:block}.tools label{display:block;font:600 .875rem/1.4 system-ui,sans-serif;color:var(--mut);margin:0 0 8px}
-.row{display:flex;gap:8px;flex-wrap:wrap}.row input,.row select{font:inherit;font-size:1rem;min-height:44px;padding:8px 12px;border-radius:8px;border:1px solid #4A3E58;background:var(--panel);color:var(--fg)}
-.row input{flex:1 1 16rem;min-width:0}.row select{flex:0 1 14rem;max-width:100%}#count{font:400 .9375rem/1.4 system-ui,sans-serif;color:var(--mut);margin:8px 0 0}
-.az{display:flex;flex-wrap:wrap;gap:0 12px;margin:8px 0 0;font:700 1rem/1 system-ui,sans-serif}.az a{min-width:24px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
-ol.src,ol.terms{list-style:none;margin:0;padding:0}ol.src>li,ol.terms>li{padding:12px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
-.src .u{font-size:.9375rem}.in{display:block;margin:4px 0 0;font:400 .875rem/1.5 system-ui,sans-serif;color:var(--mut)}.in b{color:var(--fg);font-weight:600}
-.in a{color:var(--mut)}.terms .t{font-weight:600}.terms ul{margin:4px 0 0;padding-left:1.1em}.terms ul li{margin:4px 0}
-.note{background:var(--panel);border-left:3px solid var(--acc);padding:16px;margin:24px 0;font-size:1rem}.note p{margin:0 0 8px}.note p:last-child{margin:0}
-[hidden]{display:none!important}footer{max-width:48rem;margin:0 auto;padding:24px 16px 96px;color:var(--mut);font-size:.9375rem;border-top:1px solid var(--line)}footer a{color:var(--mut)}
-@media (prefers-reduced-motion:no-preference){a{transition:color .2s ease}}"""
+CSS = """@font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(/f/gloock-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/public-sans-100-900-normal.woff2) format('woff2')}
+:root{color-scheme:dark;--bg:#0c1112;--raise:#121a1b;--line:#1f2a28;--line2:#2c3a37;--fg:#e6dcc9;--paper:#ece2cf;--mut:#b9ad97;--acc:#e7c77d;--brass:#c9a24a}
+*{box-sizing:border-box}html{scroll-padding-top:128px}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.6 'Public Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{color:var(--paper)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+main{max-width:46rem;margin:0 auto;padding:24px 16px 0}
+.crumbs{font-size:.9375rem;color:var(--mut);margin:0 0 48px}.crumbs a{color:var(--mut)}
+h1,h2{font-family:'Gloock',Georgia,serif;font-weight:400;color:var(--paper);text-wrap:balance}
+h1{font-size:clamp(3rem,2rem + 5vw,5rem);line-height:1;letter-spacing:-.02em;margin:0 0 24px}
+.lede{font-size:clamp(1.1875rem,1.1rem + .4vw,1.375rem);line-height:1.5;color:var(--fg);margin:0 0 32px;max-width:38rem;text-wrap:pretty}
+.lede b{color:var(--paper);font-weight:600;font-variant-numeric:tabular-nums}
+.note{border:1px solid var(--line2);border-radius:12px;background:var(--raise);padding:20px 24px;margin:0 0 40px;font-size:.9375rem;line-height:1.6;color:var(--mut)}
+.note p{margin:0 0 12px}.note p:last-child{margin:0}.note strong{color:var(--paper);font-weight:600}
+.tools{position:sticky;top:0;z-index:3;margin:0 -16px;padding:12px 16px 8px;background:rgba(12,17,18,.86);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid var(--line);display:none}
+.js .tools{display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.row{display:flex;gap:8px}
+.row input,.row select{font:inherit;font-size:1rem;min-height:48px;border-radius:10px;border:1px solid var(--line2);background:#0f1617;color:var(--paper)}
+.row input{flex:1 1 auto;min-width:0;padding:0 16px}.row input::placeholder{color:#8f8676}
+.row select{flex:0 0 auto;width:10.5rem;padding:0 12px;color:var(--fg)}
+.row input:focus,.row select:focus{border-color:var(--brass);outline:none;box-shadow:0 0 0 3px rgba(201,162,74,.25)}
+.jump{display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;margin:8px 0 0;font-size:.875rem;color:var(--mut)}
+.jump a{display:inline-flex;align-items:center;gap:8px;min-height:40px;color:var(--fg);text-decoration:none;font-weight:600}
+.jump a:hover{color:var(--acc)}.jump .n{font-weight:400;color:var(--mut);font-variant-numeric:tabular-nums}
+#count{margin-left:auto;font-variant-numeric:tabular-nums}
+h2{font-size:clamp(2rem,1.6rem + 2vw,2.75rem);line-height:1.1;letter-spacing:-.01em;margin:72px 0 12px}
+.intro{color:var(--mut);margin:0 0 16px;max-width:38rem}
+.az{display:flex;flex-wrap:wrap;gap:0 4px;margin:0 0 8px}
+.az a{min-width:36px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;text-decoration:none;font-weight:600;font-size:.9375rem;color:var(--fg)}
+.az a:hover{background:var(--raise);color:var(--acc)}
+h3.letter{font:400 1.75rem/1 'Gloock',Georgia,serif;color:var(--brass);margin:40px 0 0;padding:0 0 12px;border-bottom:1px solid var(--line2)}
+ol.src,ol.terms{list-style:none;margin:0;padding:0}
+ol.src>li,ol.terms>li{padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+ol.src>li{padding-left:24px;text-indent:-24px}ol.src>li>*{text-indent:0}
+.u{font-size:.875rem;color:var(--mut);text-decoration-color:var(--line2)}.u:hover{color:var(--acc)}
+.in{display:block;margin:8px 0 0;font-size:.875rem;line-height:1.55;color:var(--mut)}
+.in b{color:var(--paper);font-weight:600}.in a{color:var(--mut);text-decoration-color:var(--line2)}.in a:hover{color:var(--acc);text-decoration-color:currentColor}
+.alt{display:block;margin:8px 0 0;font-size:.875rem;line-height:1.55;color:var(--mut)}.alt i{font-style:normal;color:var(--fg)}
+.terms .t{display:block;font-weight:650;font-size:1.0625rem;color:var(--paper)}
+.terms ul{list-style:none;margin:4px 0 0;padding:0}.terms ul li{margin:8px 0 0;padding-left:16px;border-left:1px solid var(--line2)}
+.empty{margin:32px 0;padding:24px;border:1px dashed var(--line2);border-radius:12px;color:var(--mut)}.empty b{color:var(--paper)}
+.empty button{font:inherit;font-weight:600;color:var(--acc);background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+[hidden]{display:none!important}
+footer{margin:96px 0 0;padding:32px 0 96px;color:var(--mut);font-size:.9375rem;border-top:1px solid var(--line)}footer a{color:var(--mut)}
+@media (max-width:480px){.row select{width:8.5rem}.tools{padding-top:8px}.note{padding:16px}}
+@media (prefers-reduced-transparency:reduce){.tools{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (prefers-reduced-motion:no-preference){a,.az a{transition:color .2s ease,background-color .2s ease}html{scroll-behavior:smooth}}"""
 
 JS = r"""(function(){document.documentElement.classList.add('js');
-var q=document.getElementById('q'),bk=document.getElementById('bk'),cnt=document.getElementById('count');
+var q=document.getElementById('q'),bk=document.getElementById('bk'),cnt=document.getElementById('count'),emp=document.getElementById('empty');
 var items=[].slice.call(document.querySelectorAll('ol.src>li,ol.terms>li')),heads=[].slice.call(document.querySelectorAll('h3.letter'));
-items.forEach(function(li){li._t=li.textContent.toLowerCase();});
-function run(){var w=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean),b=bk.value,n=0;
-items.forEach(function(li){var ok=(!b||(' '+li.getAttribute('data-b')+' ').indexOf(' '+b+' ')>=0)&&w.every(function(x){return li._t.indexOf(x)>=0;});li.hidden=!ok;if(ok)n++;});
+var nT=document.getElementById('nT'),nW=document.getElementById('nW'),fmt=function(n){return n.toLocaleString('en-US');};
+items.forEach(function(li){li._t=li.textContent.toLowerCase();li._w=li.parentNode.className==='src';});
+function run(){var w=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean),b=bk.value,n=0,t=0,s=0;
+items.forEach(function(li){var ok=(!b||(' '+li.getAttribute('data-b')+' ').indexOf(' '+b+' ')>=0)&&w.every(function(x){return li._t.indexOf(x)>=0;});li.hidden=!ok;if(ok){n++;if(li._w)s++;else t++;}});
 heads.forEach(function(h){var e=h.nextElementSibling,any=false;[].forEach.call(e.children,function(li){if(!li.hidden)any=true;});h.hidden=e.hidden=!any;});
-cnt.textContent=(w.length||b)?n+' of '+items.length+' entries match':items.length+' entries';}
+nT.textContent=fmt(t);nW.textContent=fmt(s);var f=w.length||b;[].forEach.call(document.querySelectorAll('.az'),function(z){z.hidden=!!f;});
+cnt.textContent=f?fmt(n)+' match'+(n==1?'':'es'):'';emp.hidden=!(f&&!n);
+if(f&&!n)document.getElementById('eq').textContent=q.value.trim()||bk.options[bk.selectedIndex].text;}
 function fromHash(){var m=location.hash.match(/^#q=(.*)$/);if(m){q.value=decodeURIComponent(m[1].replace(/\+/g,' '));run();}}
-var t;q.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){run();history.replaceState(null,'',q.value?'#q='+encodeURIComponent(q.value):location.pathname);},150);});
-bk.addEventListener('change',run);window.addEventListener('hashchange',fromHash);fromHash();if(!q.value)run();})();"""
+var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(function(){run();history.replaceState(null,'',q.value?'#q='+encodeURIComponent(q.value):location.pathname);},150);});
+bk.addEventListener('change',run);window.addEventListener('hashchange',fromHash);
+document.getElementById('clr').addEventListener('click',function(){q.value='';bk.value='';history.replaceState(null,'',location.pathname);run();q.focus();});
+fromHash();if(!q.value)run();})();"""
 
 
 def cites_html(cites):
@@ -386,17 +425,27 @@ def build(write=True):
             letters.append(L)
             lid = "w-" + (L.lower() if L != "#" else "num")
             body.append(f'<h3 class="letter" id="{lid}">{L}</h3><ol class="src">')
-        u = f' <a class="u" href="{S.esc(e["url"])}" rel="noopener">{S.esc(e["url"])}</a>' if e["url"] else ""
-        alt = ('<span class="in">Also cited as: ' + " · ".join(e["alts"]) + "</span>") if e["alts"] else ""
+        shown = re.sub(r"^https?://(www\.)?", "", e["url"]).rstrip("/") if e["url"] else ""
+        u = f' <a class="u" href="{S.esc(e["url"])}" rel="noopener">{S.esc(shown)}</a>' if e["url"] else ""
+        alt = ('<span class="alt">Also cited as: ' + " · ".join(e["alts"]) + "</span>") if e["alts"] else ""
         body.append(f'<li data-b="{" ".join(e["cites"])}">{e["text"]}{u}{alt}{cites_html(e["cites"])}</li>')
     body.append("</ol>")
     az = "".join(f'<a href="#w-{L.lower() if L != "#" else "num"}">{L}</a>' for L in letters)
 
-    tb = []
+    tb, tletters, cur = [], [], None
     for e in terms:
+        L = letter(e["term"])
+        if L != cur:
+            if cur is not None:
+                tb.append("</ol>")
+            cur = L
+            tletters.append(L)
+            tb.append(f'<h3 class="letter" id="n-{L.lower() if L != "#" else "num"}">{L}</h3><ol class="terms">')
         cl = "".join(f'<li>{c["text"]}{cites_html(c["where"])}</li>' for c in e["credits"].values())
         bs = sorted({b for c in e["credits"].values() for b in c["where"]})
         tb.append(f'<li data-b="{" ".join(bs)}"><span class="t">{S.esc(e["term"])}</span><ul>{cl}</ul></li>')
+    tb.append("</ol>")
+    taz = "".join(f'<a href="#n-{L.lower() if L != "#" else "num"}">{L}</a>' for L in tletters)
 
     books_w = sorted({b for e in ents for b in e["cites"]}, key=lambda b: NAMES[b])
     books_c = sorted({b for e in terms for c in e["credits"].values() for b in c["where"]}, key=lambda b: NAMES[b])
@@ -421,27 +470,27 @@ def build(write=True):
             f'<meta property="og:title" content="{S.esc(title)}">\n<meta property="og:description" content="{S.esc(desc)}">\n'
             f'<meta property="og:url" content="{url}">\n<meta property="og:image" content="{S.DOMAIN}/og.png">\n'
             f'<meta property="og:image:alt" content="Noble Father Creations: free books by Shae Stovell">\n<meta name="twitter:card" content="summary_large_image">\n'
-            f'<link rel="license" href="{S.LICENSE_URL}">\n<meta name="theme-color" content="#141019">\n<style>{CSS}</style>\n{menu[0]}\n'
+            f'<link rel="license" href="{S.LICENSE_URL}">\n<meta name="theme-color" content="#0c1112">\n<style>{CSS}</style>\n{menu[0]}\n'
             f'<script type="application/ld+json">{S.ld_json(ld)}</script>\n</head>\n<body>\n<main>\n'
             '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Noble Father Creations</a> › Sources</nav>\n'
-            f'<h1>Sources</h1>\n<p class="lede">Every source behind every book, in one place. {len(ents)} works cited and '
-            f'{len(terms)} named ideas, each with the books and chapters that use it. Where two books cite the same work, it appears once.</p>\n'
-            '<div class="note"><p><b>For researchers and the people cited here.</b> If a source is wrong, misattributed or stretched '
-            'past what it says, write to <a href="mailto:dapperdadnfc@gmail.com">dapperdadnfc@gmail.com</a>. Corrections '
-            'are made in the book and show up here the next time this page is built.</p>'
-            f'<p>Books with a full bibliography: {nl(books_w)}. Books that credit who named each idea but have no bibliography yet: '
-            f'{nl(credit_only)}. {nl(no_list)} have no source list.</p></div>\n'
-            '<div class="tools" role="search"><label for="q">Search every source (a name, a term, a journal, a book)</label>'
-            '<div class="row"><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try: Freyd, DARVO, coercive control">'
-            f'<select id="bk" aria-label="Only show one book"><option value="">All books</option>{opts}</select></div>'
-            '<p id="count" aria-live="polite"></p></div>\n'
-            f'<h2 id="named">Who named what</h2>\n<p>The terms the books use, who coined or first described each one, and where it appears. '
-            'Some ideas carry more than one credit line because books word them differently.</p>\n'
-            f'<ol class="terms">{"".join(tb)}</ol>\n'
-            f'<h2 id="works">Works cited</h2>\n<p>Research, books, laws, reports and services, A to Z.</p>\n'
-            f'<nav class="az" aria-label="Jump to a letter">{az}</nav>\n' + "\n".join(body) + "\n</main>\n"
+            f'<h1>Sources</h1>\n<p class="lede">Every source behind every book, in one place: <b>{len(ents):,}</b> works cited and '
+            f'<b>{len(terms):,}</b> named ideas, each linked to the chapters that use it. When two books cite the same work, it appears once.</p>\n'
+            '<div class="note"><p><strong>Spotted a mistake?</strong> If a source is wrong, misattributed or stretched past what it says, '
+            'write to <a href="mailto:dapperdadnfc@gmail.com">dapperdadnfc@gmail.com</a>. Corrections are made in the book and appear here the next time this page is built.</p>'
+            f'<p>Full bibliographies: {nl(books_w)}. Credits for named ideas only: {nl(credit_only)}. No source list: {nl(no_list)}.</p></div>\n'
+            '<div class="tools" role="search"><label class="sr" for="q">Search every source</label>'
+            '<div class="row"><input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Search a name, term or journal">'
+            f'<select id="bk" aria-label="Show one book"><option value="">All books</option>{opts}</select></div>'
+            '<p class="jump"><a href="#named">Who named what <span class="n" id="nT"></span></a><a href="#works">Works cited <span class="n" id="nW"></span></a>'
+            '<span id="count" aria-live="polite"></span></p></div>\n'
+            '<div class="empty" id="empty" hidden><p>Nothing matches <b id="eq"></b>. Try a surname or a single word. <button type="button" id="clr">Show everything</button></p></div>\n'
+            '<h2 id="named">Who named what</h2>\n<p class="intro">The terms the books use, who coined or first described each one, and where it appears. '
+            'Some ideas carry more than one credit because books word them differently.</p>\n'
+            f'<nav class="az" aria-label="Who named what, by letter">{taz}</nav>\n' + "\n".join(tb) + "\n"
+            '<h2 id="works">Works cited</h2>\n<p class="intro">Research, books, laws, reports and services, A to Z.</p>\n'
+            f'<nav class="az" aria-label="Works cited, by letter">{az}</nav>\n' + "\n".join(body) + "\n"
             f'<footer><p>{S.LICENSE_LINE}</p><p><a href="/">All books</a> · <a href="/topics">Topics</a> · '
-            '<a href="/playbook/sources">Pattern Decoder sources</a></p></footer>\n'
+            '<a href="/playbook/sources">Pattern Decoder sources</a></p></footer>\n</main>\n'
             f'<script>{JS}</script>\n' + menu[1] + "\n" + menu[2] + '\n</body>\n</html>\n')
     if write:
         S.write(HUB / "sources.html", page)
