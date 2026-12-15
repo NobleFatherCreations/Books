@@ -489,6 +489,47 @@
     draw();
     return () => { cancelAnimationFrame(raf); st.kill(); io.disconnect(); ro.disconnect(); document.removeEventListener('visibilitychange', vis); doors.removeEventListener('pointermove', at); doors.removeEventListener('pointerleave', away); doors.removeEventListener('pointercancel', away); offs.forEach(f => f()); doors.style.removeProperty('--dusk'); cv.remove(); };
   }
+
+  /* The page that edits itself: the homepage does, gently, what the books teach readers to notice. */
+  function notice() {
+    const line = $('#notice-line'), btn = $('#notice-btn'), note = $('#notice-note'), doors = $('.doors-head');
+    if (!line || !btn) return () => {};
+    const html0 = line.innerHTML, label = line.textContent;
+    const parts = [{ t: 'Every book here is free. You owe ' }, { a: 'us nothing', b: 'it to yourself' }, { t: '. Read ' }, { a: 'at your own pace', b: 'before it’s too late' }, { t: '.' }];
+    line.setAttribute('aria-label', label); line.setAttribute('role', 'text');
+    line.innerHTML = parts.map(p => p.t ? `<span class="nt" aria-hidden="true">${p.t}</span>` : `<span class="ns" aria-hidden="true"><span class="na">${p.a}</span><span class="nb">${p.b}</span></span>`).join('');
+    const slots = $$('.ns', line); btn.hidden = false;
+    const mm = gsap.timeline({ paused: true });
+    gsap.set($$('.nb', line), { autoAlpha: 0, yPercent: 55, filter: 'blur(8px)' });
+    slots.forEach(s => { s._wa = $('.na', s).offsetWidth; s._wb = $('.nb', s).offsetWidth; gsap.set(s, { width: s._wa }); });
+    const rise = (s, at) => { const a = $('.na', s), b = $('.nb', s);
+      mm.to(a, { autoAlpha: 0, yPercent: -55, filter: 'blur(8px)', duration: .9, ease: 'power3.inOut' }, at)
+        .to(b, { autoAlpha: 1, yPercent: 0, filter: 'blur(0px)', duration: 1.1, ease: 'expo.out' }, at + .35)
+        .to(s, { width: () => s._wb, duration: 1, ease: 'power3.inOut' }, at)
+        .fromTo(s, { '--ink': 0 }, { '--ink': 1, duration: .5, ease: 'power2.out' }, at + .3)
+        .to(s, { '--ink': 0, duration: 1.4, ease: 'power2.inOut' }, at + .9); };
+    rise(slots[0], 0); rise(slots[1], 2.6);
+    mm.call(() => { btn.classList.add('is-ready'); }, null, 4.6);
+    const meas = () => slots.forEach(s => { s._wa = $('.na', s).offsetWidth; s._wb = $('.nb', s).offsetWidth; });
+    const t0 = gsap.delayedCall(2, () => { meas(); mm.invalidate(); mm.play(0); });
+    (document.fonts && document.fonts.ready || Promise.resolve()).then(() => { if (!mm.progress()) { meas(); slots.forEach(s => gsap.set(s, { width: s._wa })); } });
+    let marked = false;
+    const mark = on => { marked = on; line.classList.toggle('is-marked', on); btn.setAttribute('aria-pressed', String(on));
+      btn.textContent = on ? 'Hide the marks' : 'Notice what changed';
+      if (on) { slots.forEach(s => gsap.set(s, { width: 'auto' }));
+        gsap.set($$('.na,.nb', line), { autoAlpha: 1, yPercent: 0, filter: 'blur(0px)' });
+        gsap.fromTo($$('.na', line), { '--strike': 0 }, { '--strike': 1, duration: .8, stagger: .5, ease: 'power3.inOut' });
+        gsap.fromTo($$('.nb', line), { '--under': 0 }, { '--under': 1, duration: .8, stagger: .5, delay: .4, ease: 'power3.inOut' });
+        gsap.fromTo(doors, { '--flare': 0 }, { '--flare': 1, duration: 1.2, ease: 'power2.out', yoyo: true, repeat: 1 });
+        note.hidden = false; note.textContent = 'Two lines changed while you read, and nothing announced it. Pressure rarely does. The books teach you to see it.';
+        gsap.fromTo(note, { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: .9, ease: 'expo.out', delay: .9 });
+      } else { gsap.set($$('.na', line), { autoAlpha: 0, '--strike': 0 }); gsap.set($$('.nb', line), { autoAlpha: 1, '--under': 0 });
+        slots.forEach(s => gsap.set(s, { width: s._wb })); note.hidden = true; } };
+    const click = () => { mm.progress(1); t0.kill(); mark(!marked); };
+    btn.addEventListener('click', click);
+    return () => { t0.kill(); mm.kill(); btn.removeEventListener('click', click); line.innerHTML = html0; line.removeAttribute('aria-label'); line.removeAttribute('role'); btn.hidden = true; note.hidden = true; line.classList.remove('is-marked'); };
+  }
+
   function peek() {
     let x0 = null, w = 1, id = null, maxed = false;
     const ry = gsap.quickTo(leaf, 'rotateY', { duration: .25, ease: 'power3.out' });
@@ -643,6 +684,7 @@
       // dust in the lamplight around the book (canvas sized in pixels from the stage box; pauses off-screen and under Still)
       cleanups.push(dust());
       cleanups.push(lamp());
+      cleanups.push(notice());
       // drag the cover open by hand (mouse or a sideways swipe); it springs shut when let go
       cleanups.push(peek());
       if (!fine) {
@@ -769,7 +811,7 @@
   const announce = t => { live.textContent = ''; setTimeout(() => { live.textContent = t; }, 40); };
   { const themes = [['obsidian', 'Obsidian', '#16110d'], ['dusk', 'Dusk', '#1b1626'], ['parchment', 'Warm Parchment', '#efe5d0']];
     const tb = $('#theme-btn'), meta = $('meta[name=theme-color]'), cs = $('meta[name=color-scheme]');
-    let ti = matchMedia('(prefers-color-scheme: light)').matches ? 2 : 0;
+    let ti = 0;
     const paint = () => { const [id, name, c] = themes[ti]; root.dataset.theme = id; tb.setAttribute('aria-label', 'Atmosphere: ' + name); tb.title = 'Atmosphere: ' + name + '. Tap for the next one (this visit only).'; if (meta) meta.content = c; if (cs) cs.content = id === 'parchment' ? 'light' : 'dark'; };
     tb.addEventListener('click', () => { ti = (ti + 1) % themes.length; paint(); snd.play('tick'); buzz(6); announce('Atmosphere: ' + themes[ti][1]); });
     paint(); }
