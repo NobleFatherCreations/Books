@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Concept A: The Lantern</title>
+<style>
+@font-face{font-family:Gloock;src:url(f/gloock-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Fraunces;font-weight:100 900;font-style:normal;src:url(f/fraunces-var-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Fraunces;font-weight:100 900;font-style:italic;src:url(f/fraunces-var-italic.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Public Sans';font-weight:100 900;src:url(f/public-sans-100-900-normal.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}html,body{margin:0;background:#efe4cf}
+body{font-family:'Public Sans',system-ui,sans-serif;color:#1b130c}
+.scene{position:relative;height:100svh;min-height:560px;overflow:hidden;touch-action:pan-y;cursor:none;user-select:none;-webkit-user-select:none}
+.layer{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,5vw,72px)}
+.light{background:radial-gradient(ellipse 70% 60% at 25% 30%,#fbf4e3,#efe4cf 70%)}
+.light::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.09;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
+.hero{width:100%;max-width:1240px;margin:0 auto}
+.eyebrow{font:600 12px/1 'Public Sans',sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#7a5a1c;margin:0}
+h1{font:400 clamp(52px,10.5vw,184px)/.92 Gloock,Georgia,serif;letter-spacing:-.02em;margin:.14em 0 .1em;text-wrap:balance}
+.tag{margin:0;font:400 clamp(24px,3.4vw,54px)/1.1 Fraunces,Georgia,serif;font-weight:340;font-variation-settings:"SOFT" 100,"WONK" 0}
+.tag-b{font-style:italic;font-weight:620;font-variation-settings:"SOFT" 100,"WONK" 1}
+.light .tag-b{color:transparent;-webkit-text-stroke:1px rgba(70,48,20,.38)}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2vw,24px);margin-top:clamp(18px,4vh,44px)}
+.door{position:relative;display:block;aspect-ratio:4/5;border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;background:#d8c9ab}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.door b{position:absolute;left:12px;right:12px;bottom:10px;font:400 clamp(16px,2vw,30px)/1.05 Gloock,serif}
+.light .door img{filter:grayscale(1) contrast(.75) brightness(1.15);opacity:.3;mix-blend-mode:multiply}
+.light .door{border:1px solid rgba(60,40,20,.25)}
+.hint{margin:clamp(14px,3vh,28px) 0 0;font-size:13px;letter-spacing:.04em;color:#6b5a43}
+/* the dark world, revealed only inside the lantern */
+.dark{--x:30%;--y:40%;--r:280px;pointer-events:none;background:radial-gradient(ellipse 60% 50% at 30% 20%,#2a1d12,#0b0806 70%);color:#eadfc8;
+ -webkit-mask-image:radial-gradient(circle at var(--x) var(--y),#000 calc(var(--r)*.5),rgba(0,0,0,.55) calc(var(--r)*.78),transparent var(--r));mask-image:radial-gradient(circle at var(--x) var(--y),#000 calc(var(--r)*.5),rgba(0,0,0,.55) calc(var(--r)*.78),transparent var(--r))}
+.dark::after{display:none}
+.dark .eyebrow{color:#e7c77d}.dark h1{color:#f3e9d4}.dark .hint{color:#a99a80}
+.dark .tag-a{opacity:.45}
+.dark .tag-b{color:#86ecd2;-webkit-text-stroke:0;text-shadow:0 0 38px rgba(134,236,210,.55)}
+.dark .door{border:1px solid rgba(231,199,125,.5);background:#000;box-shadow:0 0 40px rgba(134,236,210,.12)}
+.dark .door img{filter:none;opacity:1;mix-blend-mode:normal}.dark .door b{color:#f3e9d4;text-shadow:0 2px 14px #000}
+.dark::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(#0000 40%,#000a)}
+.dark canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.dark .hero{position:relative;z-index:1}
+/* the lantern itself: a small ring where the light is */
+.ring{position:absolute;left:0;top:0;width:26px;height:26px;margin:-13px 0 0 -13px;border:1.5px solid rgba(255,230,170,.9);border-radius:50%;pointer-events:none;mix-blend-mode:difference;z-index:5}
+.leave{position:fixed;top:max(12px,env(safe-area-inset-top));right:12px;z-index:9;display:inline-grid;place-items:center;min-height:48px;padding:0 18px;border-radius:24px;background:#9a3a2c;color:#fff;font:600 14px 'Public Sans',sans-serif;text-decoration:none;cursor:pointer}
+@media (hover:none){.scene{cursor:auto}.ring{display:none}}
+@media (prefers-reduced-motion:reduce){.ring{transition:none}}
+</style></head><body>
+<a class="leave" href="https://www.google.com" id="leave">Leave now</a>
+<main class="scene" id="scene">
+<section class="layer light" id="light"><div class="hero">
+<p class="eyebrow">Shae Stovell</p>
+<h1>Noble Father Creations</h1>
+<p class="tag"><span class="tag-a">Worn in the light.</span> <span class="tag-b">Alive in the dark.</span></p>
+<div class="doors"><a class="door" href="#library"><img src="media/logo-truth-560.webp" alt=""><b>The Library</b></a><a class="door" href="#portals"><img src="media/logo-fractal-560.webp" alt=""><b>The Portals</b></a><a class="door" href="#nfc"><img src="media/logo-wifi-560.webp" alt=""><b>NFC guide</b></a></div>
+<p class="hint">Move the light. Hold to open the night.</p>
+</div></section>
+<div class="ring" id="ring" aria-hidden="true"></div>
+</main>
+<script>
+(() => {
+  const scene = document.getElementById('scene'), light = document.getElementById('light'), ring = document.getElementById('ring');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const dark = light.cloneNode(true); dark.className = 'layer dark'; dark.removeAttribute('id'); dark.setAttribute('aria-hidden', 'true'); dark.setAttribute('inert', '');
+  dark.querySelectorAll('a').forEach(a => { a.removeAttribute('href'); a.tabIndex = -1; });
+  const cv = document.createElement('canvas'); dark.insertBefore(cv, dark.firstChild); scene.insertBefore(dark, ring);
+  const g = cv.getContext('2d'); let W = 0, H = 0, dpr = Math.min(2, devicePixelRatio || 1);
+  const size = () => { W = scene.clientWidth; H = scene.clientHeight; cv.width = W * dpr; cv.height = H * dpr; };
+  size(); addEventListener('resize', size);
+  const M = Array.from({ length: 80 }, () => ({ x: Math.random(), y: Math.random(), vx: (Math.random() - .5) * .00018, vy: -.00008 - Math.random() * .0002, r: .7 + Math.random() * 1.6, ph: Math.random() * 6.28 }));
+  const base = () => Math.min(.34 * Math.min(W, H) * 1.25, 320);
+  let x = W * .3, y = H * .42, tx = x, ty = y, r = base(), open = false, hold = 0, last = -9999, t = 0, px = -1, py = -1;
+  const set = (a, b) => { tx = a; ty = b; last = performance.now(); };
+  scene.addEventListener('pointermove', e => { const q = scene.getBoundingClientRect(); px = e.clientX - q.left; py = e.clientY - q.top; set(px, py); }, { passive: true });
+  scene.addEventListener('pointerdown', e => { const q = scene.getBoundingClientRect(); px = e.clientX - q.left; py = e.clientY - q.top; set(px, py); clearTimeout(hold); hold = setTimeout(() => { open = true; }, 380); });
+  const up = () => { clearTimeout(hold); open = false; px = py = -1; };
+  scene.addEventListener('pointerup', up); scene.addEventListener('pointercancel', up); scene.addEventListener('pointerleave', up);
+  addEventListener('keydown', e => { if (e.key === 'Escape') location.replace('https://www.google.com'); });
+  document.getElementById('leave').addEventListener('click', e => { e.preventDefault(); location.replace('https://www.google.com'); });
+  const frame = () => {
+    requestAnimationFrame(frame); t++;
+    if (!reduce && performance.now() - last > 2600) { tx = W * (.5 + .3 * Math.sin(t * .006)); ty = H * (.45 + .2 * Math.sin(t * .0083 + 1)); }
+    x += (tx - x) * .13; y += (ty - y) * .13;
+    const target = open ? Math.hypot(W, H) * 1.15 : base() * (1 + .05 * Math.sin(t * .04));
+    r += (target - r) * (open ? .035 : .1);
+    dark.style.setProperty('--x', x.toFixed(1) + 'px'); dark.style.setProperty('--y', y.toFixed(1) + 'px'); dark.style.setProperty('--r', r.toFixed(1) + 'px');
+    ring.style.transform = `translate(${x}px,${y}px)`;
+    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+    for (const m of M) {
+      if (!reduce) { m.x += m.vx; m.y += m.vy; } if (m.y < -.02) { m.y = 1.02; m.x = Math.random(); } if (m.x < -.02) m.x = 1.02; if (m.x > 1.02) m.x = -.02;
+      m.px = (m.x + Math.sin(t * .01 + m.ph) * .01) * W; m.py = m.y * H;
+    }
+    g.lineWidth = 1;
+    for (let i = 0; i < M.length; i++) for (let j = i + 1; j < M.length; j++) {
+      const a = M[i], b = M[j], d = Math.hypot(a.px - b.px, a.py - b.py);
+      if (d < 130) { g.strokeStyle = `rgba(134,236,210,${((1 - d / 130) * .38).toFixed(3)})`; g.beginPath(); g.moveTo(a.px, a.py); g.lineTo(b.px, b.py); g.stroke(); }
+    }
+    for (const m of M) { const lit = Math.max(.35, 1 - Math.hypot(m.px - x, m.py - y) / (r * 1.1)); g.fillStyle = `rgba(190,255,235,${(.35 + lit * .6).toFixed(3)})`; g.beginPath(); g.arc(m.px, m.py, m.r * (1 + lit * .6), 0, 6.283); g.fill(); }
+  };
+  frame();
+})();
+</script></body></html>

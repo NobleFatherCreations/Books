@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Concept B: Type that breathes</title>
+<style>
+@font-face{font-family:Gloock;src:url(f/gloock-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Fraunces;font-weight:100 900;font-style:normal;src:url(f/fraunces-var-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Fraunces;font-weight:100 900;font-style:italic;src:url(f/fraunces-var-italic.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Public Sans';font-weight:100 900;src:url(f/public-sans-100-900-normal.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:'Public Sans',system-ui,sans-serif;background:#0b0806}
+.track{height:340svh;position:relative}
+.pin{--p:0;--d:0;position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,5vw,72px);
+ --ink:color-mix(in oklab,#1b130c,#f3e9d4 calc(var(--p)*100%));--mint:color-mix(in oklab,#1b130c,#86ecd2 calc(var(--p)*100%));
+ background:radial-gradient(ellipse 70% 60% at calc(25% + 30%*var(--p)) calc(30% - 10%*var(--p)),color-mix(in oklab,#fbf4e3,#2a1d12 calc(var(--p)*100%)),color-mix(in oklab,#efe4cf,#0b0806 calc(var(--p)*100%)) 72%);color:var(--ink)}
+.wrap{width:100%;max-width:1240px;margin:0 auto}
+.eyebrow{font:600 12px/1 'Public Sans',sans-serif;letter-spacing:.3em;text-transform:uppercase;margin:0;color:color-mix(in oklab,#7a5a1c,#e7c77d calc(var(--p)*100%))}
+h1{margin:.12em 0 .08em;font:400 clamp(50px,10.2vw,180px)/.95 Fraunces,Georgia,serif;font-optical-sizing:none;letter-spacing:-.03em;color:var(--ink)}
+h1 .ch{display:inline-block;will-change:font-variation-settings;white-space:pre}
+h1 .wd{display:inline-block;white-space:nowrap;margin-right:.22em}
+.tag{margin:0;font:400 clamp(24px,3.4vw,54px)/1.1 Fraunces,Georgia,serif;font-weight:340}
+.tag .a{opacity:calc(1 - var(--p)*.65)}
+.tag .b{font-style:italic;font-weight:640;font-variation-settings:"SOFT" 100,"WONK" 1;opacity:calc(.3 + var(--p)*.7);color:var(--mint);text-shadow:0 0 calc(var(--p)*44px) rgba(134,236,210,.55)}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2vw,24px);margin-top:clamp(18px,4vh,44px);transform:translateY(calc((1 - var(--d))*60svh));opacity:var(--d)}
+.door{position:relative;display:block;aspect-ratio:4/5;border-radius:10px;overflow:hidden;text-decoration:none;color:#f3e9d4;background:#000;border:1px solid rgba(231,199,125,.5);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.door::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#000c)}
+.door b{position:absolute;z-index:1;left:12px;right:12px;bottom:10px;font:400 clamp(16px,2vw,30px)/1.05 Gloock,serif}
+.hint{position:absolute;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:calc(1 - var(--p)*4);color:#6b5a43}
+.after{min-height:60svh;display:grid;place-items:center;background:#0b0806;color:#a99a80;font:400 18px 'Public Sans',sans-serif}
+.leave{position:fixed;top:max(12px,env(safe-area-inset-top));right:12px;z-index:9;display:inline-grid;place-items:center;min-height:48px;padding:0 18px;border-radius:24px;background:#9a3a2c;color:#fff;font:600 14px 'Public Sans',sans-serif;text-decoration:none}
+@media (max-width:700px){.door{aspect-ratio:3/4}}
+</style></head><body>
+<a class="leave" href="https://www.google.com" id="leave">Leave now</a>
+<div class="track" id="track"><div class="pin" id="pin"><div class="wrap">
+<p class="eyebrow">Shae Stovell</p>
+<h1 id="h1" aria-label="Noble Father Creations">Noble Father Creations</h1>
+<p class="tag"><span class="a">Worn in the light.</span> <span class="b">Alive in the dark.</span></p>
+<div class="doors"><a class="door" href="#library"><img src="media/logo-truth-560.webp" alt=""><b>The Library</b></a><a class="door" href="#portals"><img src="media/logo-fractal-560.webp" alt=""><b>The Portals</b></a><a class="door" href="#nfc"><img src="media/logo-wifi-560.webp" alt=""><b>NFC guide</b></a></div>
+</div><p class="hint">Scroll</p></div></div>
+<section class="after">The library continues below.</section>
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const h1 = document.getElementById('h1'), pin = document.getElementById('pin'), track = document.getElementById('track');
+  const text = h1.textContent; h1.textContent = '';
+  const chars = [];
+  text.split(' ').forEach(w => { const wd = document.createElement('span'); wd.className = 'wd'; wd.setAttribute('aria-hidden', 'true'); [...w].forEach(c => { const s = document.createElement('span'); s.className = 'ch'; s.textContent = c; wd.appendChild(s); chars.push(s); }); h1.appendChild(wd); h1.appendChild(document.createTextNode(' ')); });
+  let p = 0, mx = -9999, my = -9999, t = 0, centers = [];
+  const first = () => { if (!centers.length) meas(); };
+  const meas = () => { centers = chars.map(c => { const r = c.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }); };
+  const prog = () => { const max = track.offsetHeight - innerHeight; p = Math.min(1, Math.max(0, scrollY / max)); pin.style.setProperty('--p', p.toFixed(4)); pin.style.setProperty('--d', Math.min(1, Math.max(0, (p - .3) / .35)).toFixed(4)); };
+  addEventListener('scroll', prog, { passive: true }); addEventListener('resize', () => { meas(); prog(); }); prog();
+  addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; }, { passive: true }); addEventListener('pointerleave', () => { mx = my = -9999; });
+  addEventListener('keydown', e => { if (e.key === 'Escape') location.replace('https://www.google.com'); });
+  document.getElementById('leave').addEventListener('click', e => { e.preventDefault(); location.replace('https://www.google.com'); });
+  document.fonts.ready.then(() => { meas(); });
+  const frame = () => {
+    requestAnimationFrame(frame); t++; first(); if (t % 20 === 0) meas();
+    const base = 240 + 460 * p, soft = 100 * (1 - p), wonk = p > .5 ? 1 : 0;
+    chars.forEach((c, i) => {
+      let w = base;
+      if (!reduce) w += 130 * Math.sin(t * .03 + i * .55);
+      if (fine && !reduce && centers[i]) { const d = Math.hypot(centers[i][0] - mx, centers[i][1] - my); w += 420 * Math.exp(-Math.pow(d / 170, 2)); }
+      w = Math.max(100, Math.min(900, w));
+      c.style.fontVariationSettings = `"wght" ${w.toFixed(0)},"opsz" 144,"SOFT" ${soft.toFixed(0)},"WONK" ${wonk}`;
+    });
+  };
+  frame();
+})();
+</script></body></html>

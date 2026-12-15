@@ -21,8 +21,9 @@
 <meta name="description" content="Free books and a Pattern Decoder on manipulation, narcissistic abuse, gaslighting and coercive control. Name the pattern, take a safe next step.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2713%27%20fill%3D%27%23141019%27%2F%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2724%27%20fill%3D%27none%27%20stroke%3D%27%23C9A35B%27%20stroke-width%3D%272%27%2F%3E%3Crect%20x%3D%2724%27%20y%3D%2720%27%20width%3D%2716%27%20height%3D%273%27%20fill%3D%27%23E8C879%27%2F%3E%3Crect%20x%3D%2726%27%20y%3D%2712%27%20width%3D%2712%27%20height%3D%278%27%20fill%3D%27%23E8C879%27%2F%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%274.6%27%20fill%3D%27%23E8C879%27%2F%3E%3Cpath%20d%3D%27M22%2047c0-6%204.6-9.5%2010-9.5S42%2041%2042%2047%27%20stroke%3D%27%23E8C879%27%20stroke-width%3D%272.6%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M46%2030v18%27%20stroke%3D%27%23C9A35B%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M46%2030c3%200%203%203%200%203%27%20stroke%3D%27%23C9A35B%27%20stroke-width%3D%272%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E" />
 <link rel="preload" href="/f/gloock-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/f/fraunces-var-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/media/v18/longafter-760.webp" as="image">
-<style>@font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(/f/gloock-400-normal.woff2) format('woff2')}@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/public-sans-100-900-normal.woff2) format('woff2')}/* Homepage v18 "The Press". Tokens: docs/hub-redesign/DESIGN-STATE.md. Built by scripts/seo/build_home.py. */
+<style>@font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(/f/gloock-400-normal.woff2) format('woff2')}@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/public-sans-100-900-normal.woff2) format('woff2')}@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/fraunces-var-normal.woff2) format('woff2')}@font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url(/f/fraunces-var-italic.woff2) format('woff2')}/* Homepage v18 "The Press". Tokens: docs/hub-redesign/DESIGN-STATE.md. Built by scripts/seo/build_home.py. */
 :root{
  --ink:#16110d;--ink-2:#1f1812;--ink-3:#2a2119;--line:#33291f;--paper:#ece2cf;--muted:#cbbda4;
  --brass:#c9a24a;--brass-hi:#e7c77d;--oxblood:#9a3a2c;--glow:#86ecd2;--night:#07090a;--night-2:#0c1112;--night-line:#1f2a28;
@@ -36,11 +37,11 @@
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--head) + var(--s2))}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{font-synthesis:none;margin:0;background:var(--ink);color:var(--paper);font:400 var(--t-body)/1.6 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{font-synthesis:none;margin:0;background:var(--ink);color:var(--paper);font:400 var(--t-body)/1.6 "Public Sans","Public Sans Fallback",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 button{font:inherit;color:inherit}
-h1,h2,h3{font-family:var(--display),Georgia,serif;font-weight:400;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--display),"Gloock Fallback",Georgia,serif;font-weight:400;letter-spacing:-.01em;margin:0;text-wrap:balance}
 h1,.h1{font-size:var(--t-h1);line-height:1;letter-spacing:-.025em}
 h2{font-size:var(--t-h2);line-height:.98;letter-spacing:-.015em}
 h3{font-size:var(--t-h3);line-height:1.05}
@@ -66,14 +67,14 @@ p{margin:0;max-width:62ch;text-wrap:pretty}
 .top{position:sticky;top:0;z-index:20;height:var(--head);background:var(--ink);border-bottom:1px solid transparent;transition:background-color .4s var(--ease-out),border-color .4s var(--ease-out)}
 .top.is-night{background:var(--night);border-color:var(--night-line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);height:100%}
-.brand{display:inline-flex;align-items:center;min-height:44px;font:400 27px/1 var(--display),Georgia,serif;text-decoration:none;white-space:nowrap}
+.brand{display:inline-flex;align-items:center;min-height:44px;font:400 27px/1 var(--display),"Gloock Fallback",Georgia,serif;text-decoration:none;white-space:nowrap}
 .nav{display:flex;gap:var(--s1)}
-.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:var(--t-sm);transition:color var(--dur-1) var(--ease-out),background-color var(--dur-1) var(--ease-out)}
-.nav a:hover{color:var(--paper)}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:var(--t-sm);transition:color var(--dur-1) var(--ease-out),background-color var(--dur-1) var(--ease-out)}@media (hover:hover){
+.nav a:hover{color:var(--paper)}}
 .nav a[aria-current="true"]{color:var(--paper);background:var(--ink-3)}
 .top-actions{display:flex;align-items:center;gap:var(--s1)}
-.leave{display:inline-flex;align-items:center;white-space:nowrap;min-height:44px;padding:0 16px;border-radius:999px;background:var(--oxblood);color:#fff;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer}
-.leave:hover{background:#b0453a}
+.leave{display:inline-flex;align-items:center;white-space:nowrap;min-height:44px;padding:0 16px;border-radius:999px;background:var(--oxblood);color:#fff;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer}@media (hover:hover){
+.leave:hover{background:#b0453a}}
 .menu-btn{display:none;min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--ink-2);cursor:pointer;font-size:15px;font-weight:600}
 
 /* phone menu */
@@ -82,20 +83,20 @@ p{margin:0;max-width:62ch;text-wrap:pretty}
 .sheet[data-open]{opacity:1;pointer-events:auto}
 .sheet-panel{background:var(--ink-2);border-top:1px solid var(--line);border-radius:8px 8px 0 0;padding:var(--s3) var(--s2) calc(var(--s4) + env(safe-area-inset-bottom));max-height:85vh;overflow:auto;transform:translateY(24px);transition:transform var(--dur-2) var(--ease-out)}
 .sheet[data-open] .sheet-panel{transform:none}
-.sheet-panel a{display:flex;align-items:center;min-height:52px;padding:0 var(--s2);border-radius:8px;text-decoration:none;font:400 27px/1 var(--display),Georgia,serif}
-.sheet-panel a:hover{background:var(--ink-3)}
+.sheet-panel a{display:flex;align-items:center;min-height:52px;padding:0 var(--s2);border-radius:8px;text-decoration:none;font:400 27px/1 var(--display),"Gloock Fallback",Georgia,serif}@media (hover:hover){
+.sheet-panel a:hover{background:var(--ink-3)}}
 .sheet-close{display:block;margin:var(--s2) auto 0;min-height:48px}
 
 /* ribbon of titles */
 .ribbon{border-bottom:1px solid var(--line);overflow:hidden;padding:16px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.ribbon-track{display:flex;width:max-content;font:400 27px/1 var(--display),Georgia,serif;color:var(--muted)}
+.ribbon-track{display:flex;width:max-content;font:400 27px/1 var(--display),"Gloock Fallback",Georgia,serif;color:var(--muted)}
 .ribbon-track span{padding-right:64px;white-space:nowrap}
 
 /* 1 hero */
 .hero{padding:var(--s8) 0 var(--s12)}
 .hero .wrap{display:grid;grid-template-columns:1.45fr .85fr;align-items:center;gap:var(--s6);min-height:min(calc(100svh - 150px),860px)}
 .lede{margin:var(--s3) 0 var(--s4);font-size:var(--t-lede);color:var(--muted);max-width:36ch}
-.ask{font:400 27px/1.1 var(--display),Georgia,serif;color:var(--brass-hi);margin-bottom:var(--s2)}
+.ask{font:400 27px/1.1 var(--display),"Gloock Fallback",Georgia,serif;color:var(--brass-hi);margin-bottom:var(--s2)}
 .chips{display:flex;flex-wrap:wrap;gap:var(--s1)}
 .chip{min-height:48px;display:inline-flex;align-items:center;padding:0 16px;touch-action:manipulation;border-radius:999px;border:1px solid #7a6850;background:var(--ink-2);font-size:var(--t-sm);cursor:pointer;transition:background-color var(--dur-1) var(--ease-out),color var(--dur-1) var(--ease-out),border-color var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out)}
 @media (hover:hover){.chip:hover{border-color:var(--brass)}}
@@ -107,7 +108,7 @@ p{margin:0;max-width:62ch;text-wrap:pretty}
 .book3d img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:3px;box-shadow:34px 44px 80px #000b}
 .book3d .sp{position:absolute;left:0;top:0;width:12%;height:100%;background:linear-gradient(90deg,#1b140d,#3d3020);transform:rotateY(-90deg);transform-origin:left}
 .book3d .pg{position:absolute;right:0;top:1%;width:10%;height:98%;background:repeating-linear-gradient(90deg,#efe5d1 0 1px,#d6c9ae 1px 2px);transform:rotateY(90deg);transform-origin:right}
-.stage figcaption{position:absolute;bottom:0;font:19px var(--display),Georgia,serif;color:var(--muted);text-align:center}
+.stage figcaption{position:absolute;bottom:0;font:19px var(--display),"Gloock Fallback",Georgia,serif;color:var(--muted);text-align:center}
 
 /* 2 start result */
 .result{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease-out);background:var(--ink-2);border-block:1px solid transparent}
@@ -117,11 +118,11 @@ p{margin:0;max-width:62ch;text-wrap:pretty}
 .result-head{margin-bottom:var(--s4)}
 .result-head p{margin-top:var(--s1)}
 .result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
-.pick{display:grid;grid-template-columns:96px 1fr;gap:var(--s3);align-items:center;text-decoration:none;padding:var(--s2);border-radius:8px;transition:background-color var(--dur-1) var(--ease-out)}
-.pick:hover{background:var(--ink-3)}
+.pick{display:grid;grid-template-columns:96px 1fr;gap:var(--s3);align-items:center;text-decoration:none;padding:var(--s2);border-radius:8px;transition:background-color var(--dur-1) var(--ease-out)}@media (hover:hover){
+.pick:hover{background:var(--ink-3)}}
 .pick img{width:96px;height:auto;border-radius:3px;box-shadow:10px 14px 26px #000a}
-.pick .k{font:19px/1.2 var(--display),Georgia,serif;color:var(--brass-hi)}
-.pick b{display:block;font:400 23px/1.1 var(--display),Georgia,serif;margin:2px 0 4px}
+.pick .k{font:19px/1.2 var(--display),"Gloock Fallback",Georgia,serif;color:var(--brass-hi)}
+.pick b{display:block;font:400 23px/1.1 var(--display),"Gloock Fallback",Georgia,serif;margin:2px 0 4px}
 .pick small{color:var(--muted);font-size:17px;line-height:1.45;display:block}
 
 /* sections */
@@ -138,7 +139,7 @@ p{margin:0;max-width:62ch;text-wrap:pretty}
 .bk .cov{display:block;position:relative;aspect-ratio:1696/2528;border-radius:3px;overflow:hidden;background:var(--ink-3);box-shadow:10px 14px 28px #000a;transition:transform var(--dur-2) var(--ease-out),box-shadow var(--dur-2) var(--ease-out)}
 .bk .cov::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0006,transparent 9%,#ffffff12 11%,transparent 16%);pointer-events:none}
 .bk img{width:100%;height:100%;object-fit:cover}
-.bk b{display:block;font:400 23px/1.1 var(--display),Georgia,serif;margin-top:var(--s2)}
+.bk b{display:block;font:400 23px/1.1 var(--display),"Gloock Fallback",Georgia,serif;margin-top:var(--s2)}
 .bk small{display:block;color:var(--muted);font-size:14px;line-height:1.45;margin-top:4px}
 @media (hover:hover){.bk:hover .cov{transform:translateY(-6px) rotate(-1deg);box-shadow:16px 24px 40px #000c}}
 .door{margin-top:var(--s8);border:1px solid var(--line);border-radius:8px;background:linear-gradient(90deg,#120e0a,#1d1610)}
@@ -154,8 +155,8 @@ p{margin:0;max-width:62ch;text-wrap:pretty}
 
 /* 4 tools */
 .tools{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4)}
-.tool{display:grid;grid-template-columns:200px 1fr;gap:var(--s4);align-items:center;padding:var(--s6);border:1px solid var(--line);border-radius:8px;background:var(--ink-2);text-decoration:none;transition:border-color var(--dur-1) var(--ease-out),transform var(--dur-2) var(--ease-out)}
-.tool:hover{border-color:var(--brass);transform:translateY(-2px)}
+.tool{display:grid;grid-template-columns:200px 1fr;gap:var(--s4);align-items:center;padding:var(--s6);border:1px solid var(--line);border-radius:8px;background:var(--ink-2);text-decoration:none;transition:border-color var(--dur-1) var(--ease-out),transform var(--dur-2) var(--ease-out)}@media (hover:hover){
+.tool:hover{border-color:var(--brass);transform:translateY(-2px)}}
 .tool img{width:200px;height:auto;border-radius:3px}
 .tool h3{margin-bottom:var(--s1);font-size:clamp(32px,2.4vw + 16px,44px)}
 
@@ -167,16 +168,16 @@ p{margin:0;max-width:62ch;text-wrap:pretty}
 .tracks{list-style:none;margin:0;padding:0}
 .trk{display:grid;grid-template-columns:44px 1fr auto;gap:var(--s3);align-items:center;min-height:76px;border-bottom:1px solid var(--line)}
 .play{width:44px;height:44px;border-radius:50%;border:1px solid var(--brass);background:none;display:grid;place-items:center;cursor:pointer;transition:background-color var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out)}
-.play svg{width:14px;height:14px;fill:var(--brass-hi)}
-.play:hover:not([disabled]){background:var(--brass)}.play:hover:not([disabled]) svg{fill:var(--ink)}
+.play svg{width:14px;height:14px;fill:var(--brass-hi)}@media (hover:hover){
+.play:hover:not([disabled]){background:var(--brass)}}@media (hover:hover){.play:hover:not([disabled]) svg{fill:var(--ink)}}
 .play[disabled]{opacity:.4;cursor:not-allowed}
-.trk .t{display:block;font:400 23px/1.15 var(--display),Georgia,serif}
+.trk .t{display:block;font:400 23px/1.15 var(--display),"Gloock Fallback",Georgia,serif}
 .trk .s{display:block;color:var(--muted);font-size:15px}
 .trk time{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
 .trk.is-playing .t{color:var(--brass-hi)}
 .bar{grid-column:2/4;height:2px;background:var(--line);margin-top:-14px;margin-bottom:12px;display:none}
 .trk.is-playing .bar{display:block}.bar i{display:block;height:100%;width:0;background:var(--brass)}
-.more{display:inline-flex;align-items:center;min-height:44px;font:400 25px/1 var(--display),Georgia,serif;color:var(--brass-hi);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;transition:text-underline-offset var(--dur-1) var(--ease-out)}
+.more{display:inline-flex;align-items:center;min-height:44px;font:400 25px/1 var(--display),"Gloock Fallback",Georgia,serif;color:var(--brass-hi);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;transition:text-underline-offset var(--dur-1) var(--ease-out)}
 @media (hover:hover){.more:hover{text-underline-offset:10px}}
 .workshop .more{color:var(--glow)}
 .note{margin-top:var(--s3);font-size:15px;color:var(--muted)}
@@ -206,11 +207,11 @@ p{margin:0;max-width:62ch;text-wrap:pretty}
 .card.guide img{width:100%;max-width:340px;height:auto;border-radius:8px;justify-self:center}
 .card.guide h3{font-size:var(--t-h3-lg);margin:var(--s1) 0 var(--s2)}
 .making{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s6);margin-top:var(--s6);padding-top:var(--s4);border-top:1px solid var(--night-line)}
-.making>p{font:400 23px var(--display),Georgia,serif;color:var(--glow)}
+.making>p{font:400 23px var(--display),"Gloock Fallback",Georgia,serif;color:var(--glow)}
 .mk{display:flex;align-items:center;gap:var(--s2)}
 .mk.card{border:0;background:none;padding:0;border-radius:0;flex-direction:row}
 .mk .mk-ico{width:44px;height:44px;margin:0;color:#c9b48a;flex:none}
-.mk b{display:block;font:400 23px/1.1 var(--display),Georgia,serif}
+.mk b{display:block;font:400 23px/1.1 var(--display),"Gloock Fallback",Georgia,serif}
 .mk small{color:var(--muted);font-size:15px}
 .card.guide .btn{background:var(--glow);border-color:var(--glow);color:var(--night);margin-top:var(--s3)}
 
@@ -221,10 +222,10 @@ p{margin:0;max-width:62ch;text-wrap:pretty}
 .pay{display:flex;gap:var(--s2);flex-wrap:wrap}
 footer{background:var(--night);border-top:1px solid var(--night-line);padding:var(--s12) 0 var(--s8);color:var(--muted);font-size:15px}
 footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr;gap:var(--s6)}
-footer h2{font:400 23px/1.2 var(--display),Georgia,serif;color:var(--paper);margin-bottom:var(--s2)}
+footer h2{font:400 23px/1.2 var(--display),"Gloock Fallback",Georgia,serif;color:var(--paper);margin-bottom:var(--s2)}
 footer ul{list-style:none;margin:0;padding:0}
-footer li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
-footer li a:hover{color:var(--paper)}
+footer li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}@media (hover:hover){
+footer li a:hover{color:var(--paper)}}
 .sig{width:220px;margin:var(--s2) 0}
 .legal{grid-column:1/-1;border-top:1px solid var(--night-line);padding-top:var(--s3);font-size:15px}
 .legal.help{border-top:0;padding-top:0;margin-top:calc(-1 * var(--s4));font-size:14px}
@@ -295,9 +296,9 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 .hero{padding-top:var(--s6)}
 @media (max-width:900px){.hero{padding-top:var(--s2)}}
 a,button{touch-action:manipulation}
-.trk .n{width:44px;height:44px;display:grid;place-items:center;font:400 23px/1 var(--display),Georgia,serif;color:var(--muted)}
+.trk .n{width:44px;height:44px;display:grid;place-items:center;font:400 23px/1 var(--display),"Gloock Fallback",Georgia,serif;color:var(--muted)}
 .result-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s3);flex-wrap:wrap}
-.result-head .redo{background:none;border:0;min-height:44px;padding:0;color:var(--brass-hi);font:400 21px/1 var(--display),Georgia,serif;text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+.result-head .redo{background:none;border:0;min-height:44px;padding:0;color:var(--brass-hi);font:400 21px/1 var(--display),"Gloock Fallback",Georgia,serif;text-decoration:underline;text-underline-offset:5px;cursor:pointer}
 
 .book-in,.book-tilt{transform-style:preserve-3d}
 .book3d .leaf{position:absolute;inset:0;transform-style:preserve-3d;backface-visibility:hidden}
@@ -334,8 +335,8 @@ a,button{touch-action:manipulation}
 
 /* v19: Still + Sound switches (header), sheet sound row */
 .ico{display:inline-flex;align-items:center;gap:8px;min-height:44px;min-width:44px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-size:15px;font-weight:600;transition:color var(--dur-1) var(--ease-out),border-color var(--dur-1) var(--ease-out),background-color var(--dur-1) var(--ease-out),transform 160ms var(--ease-out)}
-.ico svg,.sheet-sound svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.ico:hover{color:var(--paper);border-color:var(--muted)}
+.ico svg,.sheet-sound svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}@media (hover:hover){
+.ico:hover{color:var(--paper);border-color:var(--muted)}}
 .ico:active{transform:scale(.95)}
 .ico[aria-pressed="true"]{color:var(--ink);background:var(--brass);border-color:var(--brass)}
 .top.is-night .ico[aria-pressed="true"]{background:var(--glow);border-color:var(--glow);color:var(--night)}
@@ -414,8 +415,8 @@ a,button{touch-action:manipulation}
 .btn.hold .ring{display:none}
 @media (hover:hover),(pointer:coarse){.door:not([data-open]) .btn.hold .ring{display:block}}
 /* tools: tilt with a moving glare; the decoder scans, the root grows */
-.tool{position:relative;overflow:hidden;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
-.tool:hover{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-2px)}
+.tool{position:relative;overflow:hidden;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}@media (hover:hover){
+.tool:hover{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-2px)}}
 .tool .glare{position:absolute;inset:0;background:radial-gradient(360px circle at var(--gx,50%) var(--gy,50%),#ffffff14,transparent 60%);opacity:0;transition:opacity .3s var(--ease-out);pointer-events:none}
 @media (hover:hover){.tool:hover .glare{opacity:1}}
 .tool-art{position:relative;display:block}
@@ -517,13 +518,13 @@ html{background:var(--night)}
 .doors .wrap{position:relative;display:flex;flex-direction:column;gap:var(--s3);min-height:calc(100svh - var(--head) - var(--s8))}
 .doors-head .eyebrow{font-size:15px;color:var(--muted);letter-spacing:.02em}
 .doors-head h1{font-size:clamp(40px,4.2vw + 16px,96px);line-height:1;margin:4px 0 6px}
-.doors-head .tagline{font:400 clamp(21px,1.4vw + 14px,32px)/1.15 var(--display),Georgia,serif;color:var(--paper)}
+.doors-head .tagline{font:400 clamp(21px,1.4vw + 14px,32px)/1.15 var(--display),"Gloock Fallback",Georgia,serif;color:var(--paper)}
 .doors-head .tagline span{color:var(--glow);text-shadow:0 0 22px #86ecd266}
 .door-grid{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2);min-height:min(56svh,520px)}
 .door-t{position:relative;display:block;border-radius:12px;overflow:hidden;background:var(--night);border:1px solid var(--line);text-decoration:none;min-height:44px;transition:transform .25s var(--ease-out),border-color .25s var(--ease-out)}
 .door-t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .door-t::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#000d)}
-.door-t b{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;font:400 clamp(22px,1.2vw + 14px,32px)/1.05 var(--display),Georgia,serif;color:var(--paper);text-shadow:0 2px 12px #000}
+.door-t b{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;font:400 clamp(22px,1.2vw + 14px,32px)/1.05 var(--display),"Gloock Fallback",Georgia,serif;color:var(--paper);text-shadow:0 2px 12px #000}
 .door-t:active{transform:scale(.98)}
 @media (hover:hover){.door-t:hover{border-color:var(--brass)}}
 .deck{position:absolute;inset:0;pointer-events:none;display:none}
@@ -534,7 +535,7 @@ html{background:var(--night)}
 @media (min-width:901px){.door-grid{flex:none;min-height:0;grid-template-rows:clamp(260px,calc(100svh - 420px),520px)}.doors .wrap{min-height:0}.doors{min-height:0;padding:var(--s6) 0}}
 .cur:not(.is-on){visibility:hidden}
 /* the sitewide seal + Catalogue on the homepage */
-.nf-seal-mark{display:grid;place-items:center;width:100%;height:100%;font:400 19px/1 var(--display),Georgia,serif;letter-spacing:.02em;color:var(--brass-hi)}
+.nf-seal-mark{display:grid;place-items:center;width:100%;height:100%;font:400 19px/1 var(--display),"Gloock Fallback",Georgia,serif;letter-spacing:.02em;color:var(--brass-hi)}
 .nf-chrome .nf-panel{overflow-y:auto;overscroll-behavior:contain}
 .nf-chrome .nf-toc{flex:none;overflow:visible}
 @media (max-width:900px){.doors{padding-bottom:88px}}
@@ -549,7 +550,7 @@ html{background:var(--night)}
 .nowbar[hidden]{display:none}
 .nowbar .np-t{min-width:0}
 .nowbar .np-k{display:block;font-size:13px;color:var(--muted)}
-.nowbar b{display:block;font:400 19px/1.15 var(--display),Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nowbar b{display:block;font:400 19px/1.15 var(--display),"Gloock Fallback",Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .np-next{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center;cursor:pointer}
 .np-next svg{width:14px;height:14px;fill:var(--paper)}
 .np-bar{position:absolute;left:14px;right:14px;bottom:5px;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
@@ -566,7 +567,7 @@ html{background:var(--night)}
 .lookups a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #7a6850;background:var(--ink-2);color:var(--paper);text-decoration:none;font-size:var(--t-sm);transition:border-color var(--dur-1) var(--ease-out),background-color var(--dur-1) var(--ease-out)}
 @media (hover:hover){.lookups a:hover{border-color:var(--brass);background:var(--ink-3)}}
 .lookup-more{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s4);margin-top:var(--s3)}
-.lookup-more a{display:inline-flex;align-items:center;min-height:44px;color:var(--brass-hi);font:400 21px/1.1 var(--display),Georgia,serif;text-underline-offset:5px}
+.lookup-more a{display:inline-flex;align-items:center;min-height:44px;color:var(--brass-hi);font:400 21px/1.1 var(--display),"Gloock Fallback",Georgia,serif;text-underline-offset:5px}
 /* final sweep: Still also stops the seal's idle glow; a playing song never hides the end of the page */
 .is-still .nf-seal::after{animation:none}
 html.is-playing body{padding-bottom:96px}
@@ -593,7 +594,7 @@ html.is-playing body{padding-bottom:96px}
 /* Who made this: the owner's bio (content/about.md), a long read in one calm column */
 .about{background:var(--night-2);border-top:1px solid var(--night-line);padding:var(--s12) 0 var(--s16)}
 .ab-col{max-width:40rem;margin:0 auto}
-.ab-eyebrow{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-hi);margin-bottom:var(--s3)}
+.ab-eyebrow{font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-hi);margin-bottom:var(--s3)}
 .about h2{font-size:clamp(34px,2.6vw + 18px,56px);line-height:1.05;letter-spacing:-.015em;margin-bottom:var(--s6)}
 .ab-body{font-size:clamp(18px,.3vw + 17px,20px);line-height:1.7;color:#e6dcc9}
 .ab-body p{max-width:none;margin:0 0 1.15em}
@@ -603,14 +604,14 @@ html.is-playing body{padding-bottom:96px}
 .ab-body li::marker{color:var(--brass)}
 .ab-body strong{color:var(--paper);font-weight:650}
 .ab-body em{color:var(--paper)}
-.ab-body a{color:var(--brass-hi);text-underline-offset:.2em;text-decoration-thickness:1px}
-.ab-body a:hover{color:var(--paper)}
+.ab-body a{color:var(--brass-hi);text-underline-offset:.2em;text-decoration-thickness:1px}@media (hover:hover){
+.ab-body a:hover{color:var(--paper)}}
 .ab-rule{border:0;height:1px;margin:var(--s6) auto;width:96px;background:linear-gradient(90deg,transparent,var(--brass),transparent);opacity:.7}
 .ab-wordmark{width:min(280px,70%);height:auto;margin:var(--s3) 0 0;opacity:.95}
 .ab-social ul{list-style:none;margin:var(--s6) 0 0;padding:var(--s4) 0 0;border-top:1px solid var(--night-line);display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3)}
 .ab-social a{display:inline-flex;align-items:baseline;gap:8px;min-height:44px;align-items:center;text-decoration:none;color:var(--paper)}
-.ab-social a span{color:var(--muted);font-size:15px}
-.ab-social a:hover b{color:var(--brass-hi)}
+.ab-social a span{color:var(--muted);font-size:15px}@media (hover:hover){
+.ab-social a:hover b{color:var(--brass-hi)}}
 .ab-perma{margin-top:var(--s2);font-size:15px}
 .ab-perma a{color:var(--muted);display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:760px){.about{padding:var(--s8) 0 var(--s12)}}
@@ -672,7 +673,7 @@ html[data-theme=parchment] .btn.solid{color:#fbf4e3}
 .dock{position:fixed;left:max(8px,var(--sal));bottom:max(12px,var(--sab));z-index:9940;display:flex;align-items:center;gap:8px;height:var(--dock-h);padding:4px 8px;border-radius:28px;
  background:color-mix(in srgb,#0d0a08 80%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid color-mix(in srgb,#c9a24a 50%,transparent);box-shadow:0 12px 32px #0009,inset 0 1px 0 #ffffff1a;color:#ece2cf;
  transition:transform .5s var(--ease-out),opacity .3s var(--ease-out)}
-.dock .ico,.dock .leave{position:relative;display:inline-grid;place-items:center;width:48px;height:48px;min-width:48px;padding:0;border-radius:50%;border:1px solid transparent;background:none;color:#ece2cf;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer;font:600 14px/1 "Public Sans",system-ui,sans-serif;text-decoration:none;transition:transform .35s var(--spring)}
+.dock .ico,.dock .leave{position:relative;display:inline-grid;place-items:center;width:48px;height:48px;min-width:48px;padding:0;border-radius:50%;border:1px solid transparent;background:none;color:#ece2cf;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer;font:600 14px/1 "Public Sans","Public Sans Fallback",system-ui,sans-serif;text-decoration:none;transition:transform .35s var(--spring)}
 .dock .ico svg,.dock .leave svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .dock .ico-w{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .dock .ico[aria-pressed=true]{background:#c9a24a;color:#16110d}
@@ -716,7 +717,7 @@ footer{padding-bottom:calc(var(--s16) + var(--sab))}
 /* ---- section rhythm: roman numeral eyebrows and a gold-foil hairline ---- */
 main{counter-reset:sec}
 .sec-head,.threshold>.wrap>h2:first-child{counter-increment:sec}
-.sec-head::before{content:counter(sec,upper-roman) / "";display:block;margin-bottom:var(--s1);font:600 12px/1 "Public Sans",system-ui,sans-serif;letter-spacing:.18em;font-variant-numeric:tabular-nums;color:var(--brass-hi)}
+.sec-head::before{content:counter(sec,upper-roman) / "";display:block;margin-bottom:var(--s1);font:600 12px/1 "Public Sans","Public Sans Fallback",system-ui,sans-serif;letter-spacing:.18em;font-variant-numeric:tabular-nums;color:var(--brass-hi)}
 @media (min-width:768px){.sec-head::before{letter-spacing:.3em}}
 .sec-head::after{content:"";display:block;height:1px;margin-top:var(--s3);background:var(--gold-foil);opacity:.55}
 
@@ -724,12 +725,12 @@ main{counter-reset:sec}
 .lib-tools{display:flex;flex-direction:column;gap:var(--s2);margin:var(--s4) 0 var(--s2)}
 .strip{display:flex;gap:var(--s1);overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:none;margin-inline:calc(-1 * var(--gut));padding:4px var(--gut);-webkit-overflow-scrolling:touch}
 .strip::-webkit-scrollbar{display:none}
-.cat{flex:0 0 auto;scroll-snap-align:start;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--paper);font:500 15px/1 "Public Sans",system-ui,sans-serif;touch-action:manipulation;cursor:pointer;white-space:nowrap;transition:transform .35s var(--spring)}
+.cat{flex:0 0 auto;scroll-snap-align:start;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--paper);font:500 15px/1 "Public Sans","Public Sans Fallback",system-ui,sans-serif;touch-action:manipulation;cursor:pointer;white-space:nowrap;transition:transform .35s var(--spring)}
 .cat:active{transform:scale(.96)}
 .cat[aria-pressed=true]{background:var(--brass);border-color:var(--brass);color:var(--ink)}
 html[data-theme=parchment] .cat[aria-pressed=true]{color:#fbf4e3}
 @media (hover:hover){.cat:hover{border-color:var(--brass)}}
-.lib-q{width:100%;max-width:520px;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--ink-2);color:var(--paper);font:400 16px/1.2 "Public Sans",system-ui,sans-serif}
+.lib-q{width:100%;max-width:520px;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--ink-2);color:var(--paper);font:400 16px/1.2 "Public Sans","Public Sans Fallback",system-ui,sans-serif}
 .lib-q::placeholder{color:var(--muted);opacity:1}
 .lib-q:focus-visible{outline:2px solid var(--brass-hi);outline-offset:2px}
 @media (min-width:901px){.strip{margin-inline:0;padding-inline:0;flex-wrap:wrap}.lib-tools{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}}
@@ -869,7 +870,7 @@ html[data-theme=parchment] .doors-head h1{text-shadow:0 1px 0 #fff8}
 .cinema::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(closest-side at 50% 52%,color-mix(in srgb,var(--brass) 26%,transparent),transparent 78%)}
 .cinema .wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:var(--s3)}
 .cin-cap{max-width:34ch;margin:0;text-align:center;font-size:var(--t-sm);color:var(--muted)}
-.cin-cap b{display:block;margin-bottom:4px;font:600 12px/1 "Public Sans",system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-hi)}
+.cin-cap b{display:block;margin-bottom:4px;font:600 12px/1 "Public Sans","Public Sans Fallback",system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-hi)}
 @media (min-width:768px){
  .cin-cap b{letter-spacing:.3em}
  .cinema .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:var(--s8);padding-block:var(--s6)}
@@ -889,6 +890,36 @@ html[data-calm] .cinema::before,html[data-calm] .door-grid::before{display:none}
  .cinema .frame{width:min(100%,clamp(190px,48vw,220px))}
 }
 @media (max-width:767px){.cinema{padding-top:var(--s2)}.cinema .wrap{gap:var(--s1)}}
+@media (min-width:768px){.ab-eyebrow{letter-spacing:.3em}}
+@font-face{font-family:"Gloock Fallback";src:local("Times New Roman"),local("Liberation Serif"),local("Tinos");size-adjust:116.63%;ascent-override:83.59%;descent-override:19.29%;line-gap-override:0%}
+@font-face{font-family:"Public Sans Fallback";src:local("Arial"),local("Liberation Sans"),local("Arimo");size-adjust:103.13%;ascent-override:92.11%;descent-override:21.82%;line-gap-override:0%}
+.cinema video:focus-visible{outline:3px solid var(--brass-hi);outline-offset:3px}
+
+/* round 13d: advanced pass. variable-font tagline, lamp scene, tilting doors, kinetic titles. Moving parts sit under no-preference and stop in Still and Calm. */
+@font-face{font-family:"Fraunces Fallback";src:local("Times New Roman"),local("Liberation Serif"),local("Tinos");size-adjust:128.62%;ascent-override:76.04%;descent-override:19.83%;line-gap-override:0.00%}
+.doors-head .tagline{font-family:"Fraunces","Fraunces Fallback",Georgia,serif;font-weight:360;font-optical-sizing:auto;font-variation-settings:"SOFT" 100,"WONK" 0;letter-spacing:-.005em}
+.doors-head .tagline span{font-style:italic;font-weight:560;font-variation-settings:"SOFT" 100,"WONK" 1;text-shadow:0 0 calc(12px + 26px*var(--dusk,0)) rgb(134 236 210 / calc(.22 + .5*var(--dusk,0)))}
+html[data-theme=parchment] .doors-head .tagline span{text-shadow:none}
+@keyframes tag-wake{from{font-weight:100;font-variation-settings:"SOFT" 100,"WONK" 1;opacity:.35}}
+@keyframes tag-dusk{from{font-weight:560;font-variation-settings:"SOFT" 100,"WONK" 1}to{font-weight:860;font-variation-settings:"SOFT" 0,"WONK" 1}}
+@media (prefers-reduced-motion:no-preference){
+ html:not(.is-still):not([data-calm]) .doors-head .tagline span{animation:tag-wake 2.2s var(--ease-out) .35s backwards}
+ @supports (animation-timeline:scroll()){html:not(.is-still):not([data-calm]) .doors-head .tagline span{animation:tag-dusk linear both,tag-wake 2.2s var(--ease-out) .35s backwards;animation-timeline:scroll(root),auto;animation-range:0 70vh,normal}}
+ /* the doors' art drifts as you scroll: the phone form of the tilt */
+ @supports (animation-timeline:view()){
+  html:not(.is-still):not([data-calm]) .door-t img{scale:1.14;animation:tile-par linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+  html:not(.is-still):not([data-calm]) .sec-head h2{animation:h2-rise linear both;animation-timeline:view();animation-range:entry 4% entry 62%}
+ }
+}
+@keyframes tile-par{from{translate:0 -4.5%}to{translate:0 4.5%}}
+@keyframes h2-rise{from{clip-path:inset(0 -2% 100% -2%);transform:translateY(26px);opacity:.2}to{clip-path:inset(-10% -2% -28% -2%);transform:none;opacity:1}}
+@media (hover:hover) and (pointer:fine){
+ html:not(.is-still):not([data-calm]) .door-t{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s var(--ease-out),border-color .25s var(--ease-out)}
+ html:not(.is-still):not([data-calm]) .door-t:active{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(.97)}
+}
+.lamp-cv{position:absolute;inset:0;pointer-events:none;z-index:3}
+html[data-calm] .lamp-cv{display:none}
+@media (forced-colors:active){.lamp-cv{display:none}}
 </style>
 <style id="nf-chrome-css">
 /* ============ Noble Father shared chrome — design tokens ============ */
@@ -1093,7 +1124,7 @@ html[data-calm] .cinema::before,html[data-calm] .door-grid::before{display:none}
 
 
 
-<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure><p class="cin-cap"><b>Nine seconds.</b> <span>Starts quiet. Turn Sound on from the bar to hear it.</span></p></div></section>
+<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" aria-label="Introduction video, nine seconds, starts without sound" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure><p class="cin-cap"><b>Nine seconds.</b> <span>Starts quiet. Turn Sound on from the bar to hear it.</span></p></div></section>
 
 <section class="sec" id="library" data-nav="books"><div class="wrap">
 <div class="sec-head"><h2>The library</h2><p class="muted">Fourteen free books. Find the shelf that sounds like your life; each one opens straight to the first chapter.</p></div>
@@ -1207,7 +1238,7 @@ html[data-calm] .cinema::before,html[data-calm] .door-grid::before{display:none}
 <p class="legal help">In danger now? Call <a href="tel:911">911</a>. Crisis: call or text <a href="tel:988">988</a>. Domestic violence: <a href="tel:18007997233">1-800-799-7233</a> or text START to 88788. Outside the US, use your local emergency number.</p></div></footer><div id="nf-chrome" class="nf-chrome" data-nf-page="home"><div class="nf-veil" aria-hidden="true"></div><button class="nf-seal" type="button" aria-expanded="false" aria-controls="nf-panel" aria-label="NF, open the Catalogue — Noble Father Creations"><span class="nf-seal-mark" aria-hidden="true">NF</span></button><div class="nf-scrim" aria-hidden="true"></div><nav class="nf-panel" id="nf-panel" aria-label="The Catalogue" aria-hidden="true"><div class="nf-panel-head"><div><div class="nf-eyebrow">Noble Father Creations</div><h2 class="nf-panel-title">The Catalogue</h2></div><button class="nf-close" type="button" aria-label="Close the Catalogue">&#10005;</button></div><div class="nf-onpage"><p class="nf-eyebrow" style="padding:14px 26px 0">On this page</p><ul class="nf-toc nf-toc-page"><li class="nf-row"><a href="#welcome"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">00</span><span class="nf-vol">Where to go</span></a></li><li class="nf-row"><a href="#start-here"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">01</span><span class="nf-vol">Start here</span></a></li><li class="nf-row"><a href="#library"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">02</span><span class="nf-vol">The Library</span></a></li><li class="nf-row"><a href="/playbook"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">03</span><span class="nf-vol">The Pattern Decoder</span></a></li><li class="nf-row"><a href="/shadowroot"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">04</span><span class="nf-vol">The Root</span></a></li><li class="nf-row"><a href="#art"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">05</span><span class="nf-vol">The Portals</span></a></li><li class="nf-row"><a href="#guide"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">06</span><span class="nf-vol">NFC guide</span></a></li><li class="nf-row"><a href="#about"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">07</span><span class="nf-vol">Who made this</span></a></li><li class="nf-row"><a href="#support"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">08</span><span class="nf-vol">Support the work</span></a></li><li class="nf-row"><a href="/topics"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">09</span><span class="nf-vol">Topics A to Z</span></a></li></ul></div><p class="nf-eyebrow" style="padding:14px 26px 0">Every book and page</p><ul class="nf-toc"><li class="nf-row" style="--nf-i:0"><a href="https://noblefathercreations.com/loop"><span class="nf-dot" style="--va:#6E93B5" aria-hidden="true"></span><span class="nf-num">I</span><span class="nf-vol">The Loop</span><span class="nf-desc">The machine that learns you</span></a></li><li class="nf-row" style="--nf-i:1"><a href="https://noblefathercreations.com/press"><span class="nf-dot" style="--va:#E8C879" aria-hidden="true"></span><span class="nf-num">II</span><span class="nf-vol">The Press</span><span class="nf-desc">Real wax, a voice inside</span></a></li><li class="nf-row" style="--nf-i:2"><a href="https://noblefathercreations.com/portals"><span class="nf-dot" style="--va:#7FD9D4" aria-hidden="true"></span><span class="nf-num">III</span><span class="nf-vol">The Portals</span><span class="nf-desc">Strontium glow, no battery</span></a></li><li class="nf-row" style="--nf-i:3"><a href="https://noblefathercreations.com/shadowroot"><span class="nf-dot" style="--va:#D9964A" aria-hidden="true"></span><span class="nf-num">IV</span><span class="nf-vol">The Root</span><span class="nf-desc">A shadow work practice</span></a></li><li class="nf-row" style="--nf-i:4"><a href="https://noblefathercreations.com/scale"><span class="nf-dot" style="--va:#9B8FA8" aria-hidden="true"></span><span class="nf-num">V</span><span class="nf-vol">The Weighing</span><span class="nf-desc">How to be right about people</span></a></li><li class="nf-row" style="--nf-i:5"><a href="https://noblefathercreations.com/faith"><span class="nf-dot" style="--va:#C29A52" aria-hidden="true"></span><span class="nf-num">VI</span><span class="nf-vol">The Sacred Divide</span><span class="nf-desc">Honor the faith, name the machinery</span></a></li><li class="nf-row" style="--nf-i:6"><a href="https://noblefathercreations.com/fractal"><span class="nf-dot" style="--va:#E5A93C" aria-hidden="true"></span><span class="nf-num">VII</span><span class="nf-vol">The Fractal</span><span class="nf-desc">One pattern runs the world</span></a></li><li class="nf-row" style="--nf-i:7"><a href="https://noblefathercreations.com/fracture"><span class="nf-dot" style="--va:#C9A35B" aria-hidden="true"></span><span class="nf-num">VIII</span><span class="nf-vol">The Fracture</span><span class="nf-desc">The reading edition</span></a></li><li class="nf-row" style="--nf-i:8"><a href="https://noblefathercreations.com/feminine"><span class="nf-dot" style="--va:#C85F7E" aria-hidden="true"></span><span class="nf-num">IX</span><span class="nf-vol">The Sovereign Divine Feminine</span><span class="nf-desc">A field guide</span></a></li><li class="nf-row" style="--nf-i:9"><a href="https://noblefathercreations.com/children"><span class="nf-dot" style="--va:#FFC23D" aria-hidden="true"></span><span class="nf-num">X</span><span class="nf-vol">Playground Protectors</span><span class="nf-desc">Shaela&#8217;s guide for brave kids</span></a></li><li class="nf-row" style="--nf-i:10"><a href="https://noblefathercreations.com/wook"><span class="nf-dot" style="--va:#D8FF3D" aria-hidden="true"></span><span class="nf-num">XI</span><span class="nf-vol">The Festie Codex</span><span class="nf-desc">The gate &mdash; attendee&#8217;s cut</span></a></li><li class="nf-row" style="--nf-i:11"><a href="https://noblefathercreations.com/playbook"><span class="nf-dot" style="--va:#8A8071" aria-hidden="true"></span><span class="nf-num">XII</span><span class="nf-vol">The Pattern Decoder</span><span class="nf-desc">335 tactics, decoded</span></a></li><li class="nf-row" style="--nf-i:12"><a href="https://noblefathercreations.com/festival"><span class="nf-dot" style="--va:#E8C879" aria-hidden="true"></span><span class="nf-num">XIII</span><span class="nf-vol">The Festie Bible</span><span class="nf-desc">Twenty-one guides for the festival world</span></a></li><li class="nf-row" style="--nf-i:13"><a href="https://noblefathercreations.com/resin"><span class="nf-dot" style="--va:#7FD6C2" aria-hidden="true"></span><span class="nf-num">XIV</span><span class="nf-vol">The Casting</span><span class="nf-desc">Eco-resin, hand-painted</span></a></li><li class="nf-row" style="--nf-i:14"><a href="https://noblefathercreations.com/longafter"><span class="nf-dot" style="--va:#D9846A" aria-hidden="true"></span><span class="nf-num">XV</span><span class="nf-vol">The Long After</span><span class="nf-desc">What happens once you&#8217;ve left</span></a></li><li class="nf-row" style="--nf-i:15"><a href="https://noblefathercreations.com/silence"><span class="nf-dot" style="--va:#93A7B8" aria-hidden="true"></span><span class="nf-num">XVI</span><span class="nf-vol">The Silence</span><span class="nf-desc">For men nobody thought to ask</span></a></li><li class="nf-row" style="--nf-i:16"><a href="https://noblefathercreations.com/atwill"><span class="nf-dot" style="--va:#C98A2E" aria-hidden="true"></span><span class="nf-num">XVII</span><span class="nf-vol">At Will</span><span class="nf-desc">The coercive workplace</span></a></li><li class="nf-row" style="--nf-i:17"><a href="https://noblefathercreations.com/repair"><span class="nf-dot" style="--va:#A8474F" aria-hidden="true"></span><span class="nf-num">XVIII</span><span class="nf-vol">The Repair</span><span class="nf-desc">For the person on the other side of it</span></a></li><li class="nf-row" style="--nf-i:18"><a href="https://noblefathercreations.com/slowtake"><span class="nf-dot" style="--va:#B99A3F" aria-hidden="true"></span><span class="nf-num">XIX</span><span class="nf-vol">The Slow Take</span><span class="nf-desc">Coercion in later life</span></a></li><li class="nf-row" style="--nf-i:19"><a href="https://noblefathercreations.com/nfc/"><span class="nf-dot" style="--va:#C9A35B" aria-hidden="true"></span><span class="nf-num">XX</span><span class="nf-vol">How to Program NFC Tags</span><span class="nf-desc">139 recipes, iPhone &amp; Android</span></a></li></ul><div class="nf-panel-foot">Bound by hand in the study &mdash; twenty volumes &amp; counting.</div></nav></div><div class="dock" id="dock" role="toolbar" aria-label="Page controls"><button class="ico sw" id="sound-btn" type="button" aria-label="Sound" aria-pressed="false" title="Sound on or off (off until you turn it on)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><g class="on"><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></g><g class="off"><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></g></svg><span class="ico-w">Sound</span></button><button class="ico sw" id="still-btn" type="button" aria-label="Motion" aria-pressed="true" title="Moving effects on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="on"><path d="M12 3l1.8 4.9L19 9.7l-4.2 3.2 1.4 5.1L12 15.2 7.8 18l1.4-5.1L5 9.7l5.2-1.8z"/></g><g class="off"><circle cx="12" cy="12" r="9"/><line x1="10" x2="10" y1="15" y2="9"/><line x1="14" x2="14" y1="15" y2="9"/></g></svg><span class="ico-w">Motion</span></button><button class="ico sw" id="theme-btn" type="button" aria-label="Atmosphere: Obsidian" title="Atmosphere: Obsidian, Dusk or Warm Parchment (this visit only)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg><span class="ico-w">Atmosphere</span></button><button class="ico sw" id="calm-btn" type="button" aria-label="Calm mode" aria-pressed="false" title="Calm mode: no motion, no sound, fewer decorations, one next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg><span class="ico-w">Calm</span></button><a class="leave" href="https://www.google.com/search?q=weather" data-leave aria-label="Leave now" title="Leave this site now (or press Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg><span class="ico-w">Leave now</span></a></div>
 <script type="application/json" id="home-data">{"books": [{"slug": "feminine", "title": "The Sovereign Divine Feminine", "line": "A field guide for women", "img": "/media/v18/feminine-480.webp", "imgLg": "/media/v18/feminine-760.webp", "w": 480, "h": 694}, {"slug": "longafter", "title": "The Long After", "line": "What happens once you've left", "img": "/media/v18/longafter-480.webp", "imgLg": "/media/v18/longafter-760.webp", "w": 480, "h": 715}, {"slug": "silence", "title": "The Silence", "line": "For men nobody thought to ask", "img": "/media/v18/silence-480.webp", "imgLg": "/media/v18/silence-760.webp", "w": 480, "h": 715}, {"slug": "repair", "title": "The Repair", "line": "If you were the one who hurt someone", "img": "/media/v18/repair-480.webp", "imgLg": "/media/v18/repair-760.webp", "w": 480, "h": 715}, {"slug": "atwill", "title": "At Will", "line": "The coercive workplace", "img": "/media/v18/atwill-480.webp", "imgLg": "/media/v18/atwill-760.webp", "w": 480, "h": 715}, {"slug": "slowtake", "title": "The Slow Take", "line": "Coercion in later life, for the adult child", "img": "/media/v18/slowtake-480.webp", "imgLg": "/media/v18/slowtake-760.webp", "w": 480, "h": 715}, {"slug": "children", "title": "Playground Protectors", "line": "Shaela's guide for brave kids", "img": "/media/v18/children-480.webp", "imgLg": "/media/v18/children-760.webp", "w": 480, "h": 720}, {"slug": "loop", "title": "The Loop", "line": "The machine that learns you", "img": "/media/v18/loop-480.webp", "imgLg": "/media/v18/loop-760.webp", "w": 480, "h": 715}, {"slug": "scale", "title": "The Weighing", "line": "How to be right about people", "img": "/media/v18/scale-480.webp", "imgLg": "/media/v18/scale-760.webp", "w": 480, "h": 715}, {"slug": "wook", "title": "The Festie Codex", "line": "Spotting wooks in sheep's clothing", "img": "/media/v18/wook-480.webp", "imgLg": "/media/v18/wook-760.webp", "w": 480, "h": 643}, {"slug": "festival", "title": "The Festie Bible", "line": "Twenty-one guides for the festival world", "img": "/media/v18/festival-480.webp", "imgLg": "/media/v18/festival-760.webp", "w": 480, "h": 643}, {"slug": "fractal", "title": "The Fractal", "line": "One pattern, eight stages, thirty techniques", "img": "/media/v18/fractal-480.webp", "imgLg": "/media/v18/fractal-760.webp", "w": 480, "h": 715}, {"slug": "fracture", "title": "The Fracture", "line": "The pattern at work in real lives", "img": "/media/v18/fracture-480.webp", "imgLg": "/media/v18/fracture-760.webp", "w": 480, "h": 715}, {"slug": "faith", "title": "The Sacred Divide", "line": "Honor the faith, name the machinery", "img": "/media/v18/faith-480.webp", "imgLg": "/media/v18/faith-760.webp", "w": 480, "h": 715}], "tools": [{"slug": "playbook", "title": "The Pattern Decoder", "line": "335 tactics in plain words: what each looks like, what it isn't, and a safe next step.", "img": "/media/v18/playbook-480.webp"}, {"slug": "shadowroot", "title": "The Root", "line": "A shadow-work practice in eighteen guided steps. Three minutes or an evening.", "img": "/media/v18/shadowroot-480.webp"}], "situations": [{"id": "close", "label": "Someone close to me", "books": ["feminine", "silence"], "tool": "playbook", "note": "The first is written for women, the second for men. Both start from the same place."}, {"id": "work", "label": "Work or money", "books": ["atwill", "slowtake"], "tool": "playbook", "note": "One for the workplace, one for when the money belongs to an ageing parent."}, {"id": "family", "label": "My kids or my parents", "books": ["children", "slowtake"], "tool": "playbook", "note": "A guide to read with a child, and one for looking after a parent."}, {"id": "festival", "label": "At a festival", "books": ["wook", "festival"], "tool": "playbook", "note": "The attendee guide first, then the full set for crews and organisers."}, {"id": "looking", "label": "Just looking", "books": [], "tool": null, "note": ""}]}</script>
 <script defer src="/h/gsap-4d924dc868.js"></script>
-<script defer src="/h/home-7d8e052725.js"></script>
+<script defer src="/h/home-ffb9a55887.js"></script>
 <script id="nf-chrome-js">
 (function(){
   var root=document.getElementById('nf-chrome');if(!root)return;

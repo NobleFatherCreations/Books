@@ -433,6 +433,62 @@
     draw();
     return () => { cancelAnimationFrame(raf); io.disconnect(); ro.disconnect(); document.removeEventListener('visibilitychange', vis); cv.remove(); };
   }
+  /* ---------- Hero scene: the lamp. Warm motes in the light, mint motes alive in the dark, split along the same slanted seam as the night field.
+     The lamp eases toward the pointer or finger; motes scatter from it; scrolling away deepens the dusk (--dusk on .doors). Not built under Still or Calm. ---------- */
+  function lamp() {
+    const doors = $('.doors'), grid = $('.door-grid'); if (!doors || !grid) return () => {};
+    const cv = document.createElement('canvas'); cv.className = 'lamp-cv'; cv.setAttribute('aria-hidden', 'true'); doors.appendChild(cv);
+    const g = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1), fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+    let W = 0, H = 0, gy = 0, raf = 0, on = true, dusk = 0, px = -1, py = -1, lx = .16, ly = .24, tx = lx, ty = ly, t = 0;
+    const N = root.dataset.tier === 'high' ? 96 : 52, M = [];
+    const size = () => { const r = doors.getBoundingClientRect(), gr = grid.getBoundingClientRect(); W = Math.round(r.width); H = Math.round(r.height); gy = gr.top - r.top; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; };
+    size();
+    for (let i = 0; i < N; i++) M.push({ x: Math.random(), y: Math.random(), r: .6 + Math.random() * 1.8, v: .00016 + Math.random() * .0006, ph: Math.random() * 6.28, a: .25 + Math.random() * .6, vx: 0, vy: 0 });
+    const draw = () => {
+      raf = requestAnimationFrame(draw); if (!on) return; t++;
+      lx += (tx - lx) * .06; ly += (ty - ly) * .06;
+      const par = root.dataset.theme === 'parchment', warm = par ? '168,118,32' : '231,199,125', mint = par ? '12,120,96' : '134,236,210';
+      g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+      // the lamp's bloom, only in the light above the seam
+      g.save(); g.beginPath(); g.moveTo(0, 0); g.lineTo(W, 0); g.lineTo(W, gy - 40); g.lineTo(0, gy); g.closePath(); g.clip();
+      const R = Math.max(W, H) * .55, rg = g.createRadialGradient(lx * W, ly * H, 0, lx * W, ly * H, R);
+      rg.addColorStop(0, `rgba(${warm},${((par ? .17 : .24) * (1 - dusk * .85)).toFixed(3)})`); rg.addColorStop(1, `rgba(${warm},0)`);
+      g.fillStyle = rg; g.fillRect(0, 0, W, H); g.restore();
+      for (const m of M) {
+        m.y -= m.v * (1 + dusk * .7); if (m.y < -.03) { m.y = 1.03; m.x = Math.random(); }
+        let x = (m.x + Math.sin(t * .004 + m.ph) * .018) * W + m.vx, y = m.y * H + m.vy;
+        if (px >= 0) { const dx = x - px, dy = y - py, d = Math.hypot(dx, dy) || 1; if (d < 120) { const f = (1 - d / 120) * 1.8; m.vx += dx / d * f; m.vy += dy / d * f; } }
+        m.vx *= .93; m.vy *= .93;
+        const below = y > gy - 40 * (x / W), tw = .75 + .25 * Math.sin(t * .03 + m.ph);
+        if (below) {
+          const a = m.a * (.4 + dusk * .6) * tw;
+          g.fillStyle = `rgba(${mint},${(a * .13).toFixed(3)})`; g.beginPath(); g.arc(x, y, m.r * 4.2, 0, 6.283); g.fill();
+          g.fillStyle = `rgba(${mint},${a.toFixed(3)})`; g.beginPath(); g.arc(x, y, m.r, 0, 6.283); g.fill();
+        } else {
+          const lit = Math.max(0, 1 - Math.hypot(x / W - lx, (y / H - ly) * (H / W)) * 1.8), a = m.a * (.2 + lit) * (1 - dusk * .6) * tw;
+          g.fillStyle = `rgba(${warm},${a.toFixed(3)})`; g.beginPath(); g.arc(x, y, m.r, 0, 6.283); g.fill();
+        }
+      }
+    };
+    const io = new IntersectionObserver(([e]) => { on = e.isIntersecting && !document.hidden; }); io.observe(doors);
+    const vis = () => { on = !document.hidden; }; document.addEventListener('visibilitychange', vis);
+    const ro = new ResizeObserver(size); ro.observe(doors); ro.observe(grid);
+    const at = e => { const r = doors.getBoundingClientRect(); px = e.clientX - r.left; py = e.clientY - r.top; tx = Math.min(.9, Math.max(.06, px / W)); ty = Math.min(.5, Math.max(.1, py / H)); };
+    const away = () => { px = py = -1; tx = .16; ty = .24; };
+    doors.addEventListener('pointermove', at, { passive: true }); doors.addEventListener('pointerleave', away); doors.addEventListener('pointercancel', away); doors.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') away(); });
+    const st = ScrollTrigger.create({ trigger: doors, start: 'top top', end: 'bottom top', onUpdate: s => { dusk = s.progress; doors.style.setProperty('--dusk', dusk.toFixed(3)); } });
+    // the doors lean toward the pointer (mouse only; the phone form is the art drifting as you scroll, in CSS)
+    const tiles = $$('.door-t'), offs = [];
+    if (fine) tiles.forEach(el => {
+      let f = 0;
+      const mv = e => { if (f) return; f = requestAnimationFrame(() => { f = 0; const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height; el.style.setProperty('--ry', ((x - .5) * 9).toFixed(2) + 'deg'); el.style.setProperty('--rx', ((.5 - y) * 9).toFixed(2) + 'deg'); }); };
+      const lv = () => { el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); };
+      el.addEventListener('pointermove', mv, { passive: true }); el.addEventListener('pointerleave', lv);
+      offs.push(() => { el.removeEventListener('pointermove', mv); el.removeEventListener('pointerleave', lv); lv(); });
+    });
+    draw();
+    return () => { cancelAnimationFrame(raf); st.kill(); io.disconnect(); ro.disconnect(); document.removeEventListener('visibilitychange', vis); doors.removeEventListener('pointermove', at); doors.removeEventListener('pointerleave', away); doors.removeEventListener('pointercancel', away); offs.forEach(f => f()); doors.style.removeProperty('--dusk'); cv.remove(); };
+  }
   function peek() {
     let x0 = null, w = 1, id = null, maxed = false;
     const ry = gsap.quickTo(leaf, 'rotateY', { duration: .25, ease: 'power3.out' });
@@ -586,6 +642,7 @@
       }
       // dust in the lamplight around the book (canvas sized in pixels from the stage box; pauses off-screen and under Still)
       cleanups.push(dust());
+      cleanups.push(lamp());
       // drag the cover open by hand (mouse or a sideways swipe); it springs shut when let go
       cleanups.push(peek());
       if (!fine) {

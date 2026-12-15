@@ -89,13 +89,17 @@ def subset_fonts(text):
     FONTS.mkdir(exist_ok=True)
     chars = "".join(sorted(set(text + " .,;:!?'\"“”‘’—–-()&/0123456789$@%+…")))
     jobs = [("tools/fonts/gloock/Gloock-Regular.ttf", "gloock-400-normal.woff2"),
-            ("tools/fonts/public-sans/PublicSans[wght].ttf", "public-sans-100-900-normal.woff2")]
+            ("tools/fonts/public-sans/PublicSans[wght].ttf", "public-sans-100-900-normal.woff2"),
+            ("tools/fonts/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf", "fraunces-var-normal.woff2"),
+            ("tools/fonts/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf", "fraunces-var-italic.woff2")]
     for src, out in jobs:
         subprocess.run([sys.executable, "-m", "fontTools.subset", str(ROOT / src), f"--text={chars}",
                         "--flavor=woff2", f"--output-file={FONTS / out}", "--layout-features=kern,liga,calt,onum,pnum,tnum"],
                        check=True)
     return ("@font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(/f/gloock-400-normal.woff2) format('woff2')}"
-            "@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/public-sans-100-900-normal.woff2) format('woff2')}")
+            "@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/public-sans-100-900-normal.woff2) format('woff2')}"
+            "@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/fraunces-var-normal.woff2) format('woff2')}"
+            "@font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url(/f/fraunces-var-italic.woff2) format('woff2')}")
 
 
 ICONS = {
@@ -261,7 +265,7 @@ def main():
 
 
 
-<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure><p class="cin-cap"><b>Nine seconds.</b> <span>Starts quiet. Turn Sound on from the bar to hear it.</span></p></div></section>
+<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" aria-label="Introduction video, nine seconds, starts without sound" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure><p class="cin-cap"><b>Nine seconds.</b> <span>Starts quiet. Turn Sound on from the bar to hear it.</span></p></div></section>
 
 <section class="sec" id="library" data-nav="books"><div class="wrap">
 <div class="sec-head"><h2>The library</h2><p class="muted">Fourteen free books. Find the shelf that sounds like your life; each one opens straight to the first chapter.</p></div>
@@ -338,6 +342,7 @@ def main():
 <meta name="description" content="Free books and tools by Shae Stovell.">
 {(SRC / "favicon.html").read_text()}
 <link rel="preload" href="/f/gloock-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/f/fraunces-var-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{first["imgLg"]}" as="image">
 <style>{fontcss}{(SRC / "home.css").read_text()}</style>
 <style id="nf-chrome-css">{chrome_css}</style>
