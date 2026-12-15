@@ -642,8 +642,8 @@ time,.odo,.nf-num,[data-count]{font-variant-numeric:tabular-nums lining-nums}
 
 /* atmospheres: the page chrome follows; sections marked data-night stay dark in every one (the Portals glow in the dark) */
 html[data-theme=dusk]{--ink:#1b1626;--ink-2:#241d33;--ink-3:#2e2640;--line:#3d3454;--paper:#efe9f6;--muted:#d0c6df;--brass:#d6b160;--brass-hi:#f0d38f;color-scheme:dark}
-html[data-theme=parchment]{--ink:#efe5d0;--ink-2:#e7dbc1;--ink-3:#ddd0b1;--line:#c4b48e;--paper:#241c13;--muted:#4e3f2a;--brass:#7a5a14;--brass-hi:#684a08;--oxblood:#8a2f22;color-scheme:light}
-html[data-theme=dusk] [data-night],html[data-theme=parchment] [data-night],html[data-theme=parchment] footer,html[data-theme=dusk] footer{--ink:#16110d;--ink-2:#1f1812;--ink-3:#2a2119;--line:#33291f;--paper:#ece2cf;--muted:#cbbda4;--brass:#c9a24a;--brass-hi:#e7c77d;color:var(--paper)}
+html[data-theme=parchment]{--glow:#0a6652;--ink:#efe5d0;--ink-2:#e7dbc1;--ink-3:#ddd0b1;--line:#c4b48e;--paper:#241c13;--muted:#4e3f2a;--brass:#7a5a14;--brass-hi:#684a08;--oxblood:#8a2f22;color-scheme:light}
+html[data-theme=dusk] [data-night],html[data-theme=parchment] [data-night],html[data-theme=parchment] footer,html[data-theme=dusk] footer{--glow:#86ecd2;--ink:#16110d;--ink-2:#1f1812;--ink-3:#2a2119;--line:#33291f;--paper:#ece2cf;--muted:#cbbda4;--brass:#c9a24a;--brass-hi:#e7c77d;color:var(--paper)}
 html[data-theme=parchment] .doors{background:radial-gradient(ellipse 80% 60% at 50% 30%,#fbf4e3,var(--ink) 70%)}
 html[data-theme=dusk] .doors{background:radial-gradient(ellipse 80% 60% at 50% 30%,#3a2f52,var(--ink) 70%)}
 html[data-theme=parchment] .door,html[data-theme=parchment] .shelf{background-color:var(--ink)}
@@ -832,6 +832,11 @@ html[data-calm] .doors-cta .btn{min-height:56px;font-size:19px}
 /* below-the-fold sections are not laid out or painted until they near the screen; the size hints are their measured content heights, so the scroll height does not change */
 @media (max-width:767px){.about{content-visibility:auto;contain-intrinsic-size:auto 1069px}.support{content-visibility:auto;contain-intrinsic-size:auto 331px}.feedback{content-visibility:auto;contain-intrinsic-size:auto 48px}footer{content-visibility:auto;contain-intrinsic-size:auto 1011px}}
 @media (min-width:768px){.about{content-visibility:auto;contain-intrinsic-size:auto 903px}.support{content-visibility:auto;contain-intrinsic-size:auto 189px}.feedback{content-visibility:auto;contain-intrinsic-size:auto 48px}footer{content-visibility:auto;contain-intrinsic-size:auto 516px}}
+
+.door-t b{color:#ece2cf}
+html[data-theme=parchment] .doors-head .tagline span{text-shadow:none}
+html[data-theme=parchment] .shelf{background-image:none}
+html[data-theme=parchment] .cinema .frame{box-shadow:0 18px 40px #3a2a1340,0 0 0 1px #3a2a1322}
 </style>
 <style id="nf-chrome-css">
 /* ============ Noble Father shared chrome — design tokens ============ */

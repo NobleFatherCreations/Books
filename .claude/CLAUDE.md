@@ -13,7 +13,7 @@ The owner works only in plain English from a phone. They will not name skills, M
 ## Scope, words and bans (owner decision 2026-12-15)
 - The Astro reading shell is gone. Pages that matter live in `hub/` (the homepage) and each book's own site. Nothing is built from `src/` any more.
 - Use the words **books, entries and projects**. Never say "chapters".
-- **Never modify any file in `hub/` outside `hub/index.html`, `hub/home-master.css`, `hub/home-master.js` and `hub/home-data.json`** unless the owner explicitly asks. `npm run doctor` enforces this against `origin/main`.
+- **In `hub/`, only the homepage may change: `hub/catalogue-redesign.html` plus the scripts, fonts and images it loads (`hub/h/`, `hub/f/`, `hub/media/v18/`)** (owner decision 2026-12-15, replacing the earlier four-file rule). Build it with `bash scripts/seo/build_home_pipeline.sh` (sources: `design/hub-v18/*`, `scripts/seo/build_home.py`); the pipeline restores every other hub file. `npm run doctor` enforces this against `origin/main`.
 - The Rose Lotus mark is banned everywhere. `npm run doctor` counts matches in `hub/`.
 - Homepage rules from `.claude/rules/homepage.md` still bind: no third-party requests (except the Cloudflare beacon), nothing personal stored in the browser, WCAG AA, 44 px or larger targets, designed reduced-motion version, audio only on tap, absolute asset paths.
 - Quick-Exit on the homepage: `Esc` and a tap target call `window.location.replace('https://google.com')`.
