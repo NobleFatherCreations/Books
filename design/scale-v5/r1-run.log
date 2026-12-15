@@ -1,0 +1,20 @@
+== cover
+   WARN  16 distinct text colours (aim <= 6)
+   WARN  6 screens are > 70% empty (dead-space risk; intentional silence or unfinished?)
+
+PASSED: 0 failing check(s). Read <profile>/contact.jpg first, then the individual screenshots. These gates are necessary, not sufficient.
+== the-gradient
+   WARN  4 font families in use: Fraunces, ui-monospace, Georgia, system-ui (rule: max 2)
+   WARN  12 distinct text colours (aim <= 6)
+
+PASSED: 0 failing check(s). Read <profile>/contact.jpg first, then the individual screenshots. These gates are necessary, not sufficient.
+== field-card
+   WARN  4 font families in use: Fraunces, ui-monospace, Georgia, system-ui (rule: max 2)
+   WARN  11 distinct text colours (aim <= 6)
+
+PASSED: 0 failing check(s). Read <profile>/contact.jpg first, then the individual screenshots. These gates are necessary, not sufficient.
+== when-weighing-stops
+   WARN  4 font families in use: Fraunces, ui-monospace, Georgia, system-ui (rule: max 2)
+   WARN  12 distinct text colours (aim <= 6)
+
+PASSED: 0 failing check(s). Read <profile>/contact.jpg first, then the individual screenshots. These gates are necessary, not sufficient.

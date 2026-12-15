@@ -1,3 +1,7 @@
+> **Live state here may be stale.** Run `python3 scripts/live-status.py` and read `docs/STATUS.md` for what is live now; pending work is in `docs/OPEN-ITEMS.md`.
+
+> **2026-11-23: this page is out of date. Read `docs/handoff-2026-11-23/00-START-HERE.md` instead.**
+
 > **Fractal² intro / design system: read `docs/FABLE-HANDOFF.md` section 0 first** (v9 is live since 2026-11-12), then `docs/DESIGN-SYSTEM-FIELD-REPORT.md`.
 
 # AI quickstart (read this first; ~2 minutes)
@@ -34,8 +38,7 @@ Owner: Shae Stovell ("Dapper Dad"). Plain, direct answers; give exact click-by-c
 `_redirects`). `design/decoder_v20.py` applies the owner's package (`content/decoder-v20/`) on top of v19 data; plain
 page templates and CSS in `design/decoder_pages.py`; app in `design/decoder-v15/`. "It can sound like" lines for the
 110 new tactics were drafted by AI in `content/decoder-v20/sounds_like.json` (owner may want to skim). Test suite:
-`node scripts/decoder-verify.js instruments/playbook/site/index.html` (105/106; the section-tap check is a timing flake
-that also misses on v19). Deploy = copy the whole site folder to a staging dir, Netlify MCP deploy-site, siteId in sites.json.
+`node scripts/decoder-verify.js instruments/playbook/site/index.html` (106/106 since v22). Deploy = copy the whole site folder to a staging dir, Netlify MCP deploy-site, siteId in sites.json.
 
 ## Short commands
 | Owner says | Do |

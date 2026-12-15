@@ -39,6 +39,8 @@ manipulation, engagement-mechanic design, ad auctions, dark patterns.
 sticky nav bar, own THE HOUSE tab (was the source of the original leak,
 fix ready in `library/loop/index.html`).
 
+**v5 design (12 Dec 2026, built to library/_undeployed/loop-v5, not deployed): "Under glass".** v4 palette, Fraunces and Public Sans; step-through demos of the machine, a stop mark the reader places, decoders as specimens; no progress bar, no position counter, no scroll reveal, nothing stored. Record: content/loop-v2/DESIGN-PASS.md, decision log LO18.
+
 **Explicit stance (its own text):** *"this book has no streaks, no
 progress bar, no completion percentage, no badge... no stored reading
 position."* This is the book's argument, not an oversight.
@@ -235,11 +237,14 @@ index.
 
 ## playbook — The Pattern Decoder **[confirmed: source now in repo, 2026-10-18]**
 
+**2026-12-06: v22 adds a person's name to every credit and "Name given by the Pattern Decoder" on the 162 own-name tactics. v21 LIVE (deploy 6b14b5a8edc2df98d04fa5db): every one of the 367 tactics and patterns shows "Source" and its credit under the name, plus a /playbook/sources page.** Register `content/decoder-v20/attributions.tsv`; the build refuses an entry with no credit. Rule for every book: a coined term or named framework is credited where it appears.
+
 **Current live (2026-10-27): v16 = v15 "Wayfinding", made findable.** Owner dropped the privacy shield for SEO and AI discovery: no `noindex`, descriptive titles, named addresses, plus a plain page per tactic at `/playbook/<slug>`, per line, an index and sitemaps. Publish dir `instruments/playbook/site/`. See `docs/DECODER-SEO.md`.
 
 **Redesign built, not deployed (2026-10-24): v15 "Wayfinding"** in `instruments/playbook/_undeployed/v15/` (metro-signage world: ten lettered lines, stations, "change here for", answer-first entries with four steps, private by default, green Leave; Overpass + Atkinson Hyperlegible Next; nothing moves unprompted). Design record `instruments/playbook/DESIGN.md`, plan `docs/DECODER-V15-ARCHITECTURE.html`, tests `scripts/decoder-verify.js`. Needs the author's go-ahead to deploy.
+**LIVE since 2026-10-27: v15 "Wayfinding"** (deploy `6ae07f8d1d3cc016c185f5cc`, site noblepatterns, https://noblefathercreations.com/playbook). A metro-signage world: ten lettered, coloured lines; 310 stations; "change here for" interchanges; 109 routes; answer-first entries with four short steps; private by default (one scrambled `ui-state` entry only when saving is on); a green Leave button on every page; rest-a-line; station codes (G 01) with search by code; printable one-page station card; keys 1-4. Overpass for signs, Atkinson Hyperlegible Next for reading. Vivid line colours (solid tiles on Home, ten-colour stripe, glows) with a Quiet colours setting; ten phone upgrades (back to top, step bar, Paste, Text size, opt-in buzz, swipe tip, read-aloud with on-device voices only, touch-feel CSS). Every entry re-read for plain wording (mean reading grade 8.7 to 7.8). Built by `design/build-decoder-v15.py` (Books repo) behind a byte-for-byte gate; source of the page is `instruments/playbook/index.html` in Books and `content/prose/_raw/playbook-v15.html` in Wookbook (identical to live). Design record `instruments/playbook/DESIGN.md`; plan `docs/DECODER-V15-ARCHITECTURE.html`; tests `scripts/decoder-verify.js` (109 checks); accuracy flags `docs/DECODER-CONTENT-FLAGS.md`.
 
-**Current live (2026-10-24): v14 is LIVE.** 310 entries (349 source tactics, 39 merged as aliases), each in five parts (In short, Understand it, Is this it?, What you can do, Go deeper) built from 24 written fields. Built by `design/build-decoder-v10.py`; deployed file is `content/prose/_raw/playbook-v10.html` in Wookbook and `instruments/playbook/index.html` in Books (identical). Theme: an observatory at night. 310 stars in 10 constellations on a canvas sky, now set as a "grimoire" editorial: sharp hairline glass, film grain, Astra (the guide's own typeface) thin capitals, Cormorant italic for quotes and labels, Inter body at 1.85. Design stance: for a reader who is hurting and unsure. Plain words, a safety-first entry for the 105 safety-sensitive tactics, no gamification, Calm mode, private reading that stores nothing, and an optional reading pause. Older notes below describe v7 to v10 and are history.
+**Previous (v14, live 2026-10-24 to 2026-10-27, replaced by v15):** 310 entries (349 source tactics, 39 merged as aliases), each in five parts (In short, Understand it, Is this it?, What you can do, Go deeper) built from 24 written fields. Built by `design/build-decoder-v10.py`; deployed file is `content/prose/_raw/playbook-v10.html` in Wookbook and `instruments/playbook/index.html` in Books (identical). Theme: an observatory at night. 310 stars in 10 constellations on a canvas sky, now set as a "grimoire" editorial: sharp hairline glass, film grain, Astra (the guide's own typeface) thin capitals, Cormorant italic for quotes and labels, Inter body at 1.85. Design stance: for a reader who is hurting and unsure. Plain words, a safety-first entry for the 105 safety-sensitive tactics, no gamification, Calm mode, private reading that stores nothing, and an optional reading pause. Older notes below describe v7 to v10 and are history.
 
 Source: `instruments/playbook/index.html` (v8, single 4.5 MB HTML). Data:
 `content/playbook-data.json` (349 tactics, 349 × 38-field codex entries, 109
@@ -342,26 +347,39 @@ Read `library/PSYCHOLOGIST-AUDIT.md` for the content findings,
 deliberately left, `library/DESIGN.md` for the design reasoning, and
 `library/BOOK-TEMPLATE-NOTES.md` for what book six must carry from the start.
 
-## longafter — The Long After **[confirmed, worked on directly]**
+## longafter — The Long After **[confirmed, worked on directly; v6 live 2026-11-23]**
 
-*"What happens once you have left."* 45 chapters, 7 movements, ~9.6k words.
-Post-separation abuse: the coercion changing channel rather than stopping,
-the systems (courts, documentation, housing, benefits), what the body is
-doing, and rebuilding over years. Sits after *Sovereign*, which ends at the
-door.
+*"What happens once you've left."* **v6:** 97 pages (3 start pages, 83 chapters in 11 parts, an 11-page Toolbox), about 105k words. It's built from `content/longafter-v2/*.md` by `scripts/seo/build_longafter_v2.py`. Post-separation abuse: control changing channel instead of stopping, safety, contact, courts and systems, children, feelings, body and health, people around you, rebuilding, and "the ledger".
 
-**Stance:** the most patient voice in the library. Its own brief: read
-slowly, re-read, "often opened at 2am." Never prescriptive about feelings,
-never a universal timeline.
+**Voice (owner, 2026-11-23):** "a best friend sending their bestie info that may help". Warm and straight-talking, with humour where it fits, never near safety content or inside honest checks. It's still never prescriptive about feelings or timelines. The binding brief is `content/longafter-v2/V6-WRITING-BRIEF.md`.
 
-**Design:** Newsreader, self-hosted. The loosest leading and most air of the
-five; movement breaks drawn as a horizon that fades out at both ends. The
-one book of the five that keeps a card grid — a held container is right
-here. Dusk/plum.
+**Structure every chapter carries:**
+- the short answer
+- question headings
+- one home definition per concept
+- `:::` blocks: scene (made-up example), honest check, decoder (They say / What it's doing / A reply you could send), action (one physical step of 3 minutes or less), bridge (to At Will, The Silence, The Repair or The Slow Take), and sheet (print)
+- a handoff line to what to read next
+- Sources
 
-**Reference adaptation:** Stripe Press cover moment ✅. Aeon measure ✅.
-Wait But Why contents ✅. No stance conflict — this book has no
-anti-gamification argument to violate, unlike Loop.
+Legal lines say where they apply.
+
+**Design (v6):** Dusk to first light. Each part is a later hour, from dusk violet with coral to dawn with gold, shown in a sky band, the accent and horizon rules. Direction A "Notes on the table" (warm cards, chat bubbles with Copy, a lamp-lit honest check, the index-card step), plus C's hour-tinted cover tiles. Fonts are BookDisplay and BookSerif only.
+
+**Shell (nothing stored):**
+- Just the steps toggle
+- progress bar and reading time
+- on-this-page menu
+- byline and author strip to /about
+- share line
+- discreet mode, off by default
+- Leave, also on Escape pressed twice
+- printable sheets
+- desktop rail and phone dock
+- real checkboxes
+
+Record: `library/longafter/DESIGN-STATE.md`. Guards: `design/longafter-v6/check-v6.mjs`.
+
+**Reference adaptation:** Stripe Press cover moment ✅. Aeon measure ✅. Wait But Why contents ✅. No anti-gamification stance; the progress bar is fine and stores nothing.
 
 ## silence — The Silence **[confirmed, worked on directly]**
 
@@ -381,6 +399,8 @@ it clean.**
 is subtraction — no italic hero, no cards, a plain ruled list, tighter
 measure. Its brief asks for *less* literary, on purpose. Cool blue-grey.
 
+**v5 design (12 Dec 2026, built to library/_undeployed/silence-v5, not deployed): "Low voice".** Quiet slate, Source Serif 4, no capitals, the whole-rest as its one mark; situation doors, private sheet printing; no fill-in fields and no share button, so nothing the reader does can be found later. Record: content/silence-v2/DESIGN-PASS.md, decision log SI16.
+
 ## atwill — At Will **[confirmed, worked on directly]**
 
 *"The coercive workplace."* 47 chapters, 7 movements, ~9.5k words. Runs
@@ -396,6 +416,8 @@ car park before a shift."
 **Design:** Spectral. A working file: a rule under the masthead like a form
 header, movement titles underscored in full ink, chapters as filed rows.
 Orderly rather than cold. Navy/brass.
+
+**v5 design (12 Dec 2026, built to library/_undeployed/atwill-v5, not deployed): "Your copy".** Office paper and navy-black ink, a memo head on every chapter ("Re:" line), carbon-blue sheets for what the reader takes away; Spectral and IBM Plex Mono. Copy on scripts, fill-in sheets that save nothing. Record: content/atwill-v2/DESIGN-PASS.md, decision log A15.
 
 ## repair — The Repair **[confirmed, worked on directly]**
 
@@ -444,6 +466,8 @@ reference-manual reading, not linear reading. Chapters hang off a
 continuous vertical thread, because a record built entry by entry over
 months is what the book is asking for. Warm cream/olive/brass.
 
+**v5 design (12 Dec 2026, built to library/_undeployed/slowtake-v5, not deployed): "Safety paper".** Tinted cheque paper with a faint engraved band, Hanken Grotesk, brass thread, larger text on tablets; every number tap-to-call, "Numbers on this page" lists, situation links. Record: content/slowtake-v2/DESIGN-PASS.md, decision log ST15.
+
 ---
 
 ## Findability layer (2026-11-08, round 1 built; see docs/SEO-AEO-PLAN.md)
@@ -463,3 +487,14 @@ book's own design and stance are untouched; the plain pages use the book's own f
 | The Sacred Divide | (already 34 pages) | Tagged in place, no text moved; build_faith.py runs after sacred-divide-site.py |
 
 All seven: CC BY-NC-ND 4.0, visible byline + updated date, one-line notice linking the full notice.
+
+## The Weighing (scale) design, 2026-11-30
+Look: THE GAUGE PLATE (see content/scale-v2/review/DESIGN-FINAL-PHONE.md). Built with `SKIN=core python3 scripts/seo/build_scale_v2.py`; source design/scale-v7/. Bottom rail (Contents, Tools, Find help, Leave), Paper/Night themes via ?theme= and the phone setting, SVG dial with table alternative, tool tags, Contents/Tools/Display sheets, quiet register for content-note and crisis pages. Nothing stored; same-origin shared css/js; page weight shown in a colophon. Part 2 moments are pending (see MEMORY.md).
+
+## The Weighing (scale) design, v5, 2026-12-01
+Look: the final comp, built into every page (supersedes THE GAUGE PLATE). `SKIN=v8`; source design/scale-v8/book/ (README there has the page-type map). Ultra display and Crimson Pro text on aged-paper (Paper) or obsidian (Night) grounds with a vermilion ledger margin rule; home page opens on the tissue-guard cover plate (liftable); labelled-card system for the short answer and every block; brand-figure Lens on the 5 quiz-slip chapters; a plate per movement on the contents; pressed-type titles; quiet/crisis pages function-first (no texture, filters or motion, larger text, Find help first); discreet mode is plain. Safety = Function Only: Lens, Show both, Find help, Leave, trauma-informed wording all kept.
+
+## Covers (2026-11-20)
+The current cover for every book is listed in `content/tiktok-deck/covers.json`; use it before guessing a filename.
+- **New Artlist covers (2:3, high-res):** Decoder, Long After, Silence, Repair, At Will, Slow Take, Loop, Weighing, Root.
+- **Owner's existing covers (low-res):** Feminine, Children, Festie Codex, Festie Bible, Fractal, Fracture, Sacred Divide.

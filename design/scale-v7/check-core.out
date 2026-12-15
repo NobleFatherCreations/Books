@@ -1,0 +1,360 @@
+PASS built with SKIN=core  73 core pages in library/scale
+PASS rail is on every page (4 items, Leave last, Find help first on quiet pages), old top header absent  73 pages
+PASS rail visible, fixed, 4 targets each >=48px tall, after scrolling to top, middle, bottom, on all 14 page types
+PASS rail is never animated (no transition or animation on the rail or its items)
+PASS Leave: href about:blank and handler uses location.replace  about:blank
+PASS no beforeunload / unload handler in the source or any page
+PASS no beforeunload/unload listener registered at runtime  []
+PASS Leave replaces the page in history (Back does not return to the book)  after leave about:blank; after back about:blank
+PASS Esc that closes a sheet does not count towards the double-Esc leave
+PASS Esc twice quickly (no sheet open) leaves the page
+PASS keyboard sheet declares double Esc
+PASS cover 390x844: the whole safety notice is inside the first screen (above the rail)  notice bottom 766 <= rail top 787
+PASS cover 390x844: the Start action is inside the first screen, 44px or taller  bottom 649, height 52
+PASS cover: painted plate sits above the dial housing with no overlap  plate bottom 159 <= dial top 322
+PASS cover: plate is a compact crop (< 20% of the screen height)  17.2%
+PASS cover: situation doors sit just below the fold  doors heading top 800, list bottom 1103 > rail top 787
+PASS cover: title is above the dial
+PASS cover 360x740 (small phone): Start and the whole safety notice are above the rail (part 2 step 0)  notice bottom 640 vs rail 683 (inside)
+PASS dial: role=slider, min 1, max 7, now 1, plain valuetext and label  {"role":"slider","min":"1","max":"7","now":"1","txt":"Position 1 of 7: rude","lab":"Hurtful behaviour, from rude to abusive","w":56,"h":56,"ta":"none","stageTa":"auto","svgTa":"auto"}
+PASS dial: handle is 56px  56x56
+PASS dial: only the handle captures touch (touch-action none on the handle only)  handle none, stage auto
+PASS dial: arrows, Home, End, PageUp/Down move the value correctly  ArrowRight→2 ArrowUp→3 End→7 ArrowLeft→6 Home→1 PageUp→2 PageDown→1
+PASS dial: label and address hash follow the position (#abusive)  #abusive
+PASS dial: 'Show as a table' lists all seven positions and marks the current one  {"rows":7,"cur":"7abusive","sum":"Show as a table"}
+PASS dial: deep links #rude … #abusive set the position and the label
+PASS dial: seven detents drawn
+PASS dial: dragging the handle to the fourth detent gives position 4 (unkind)
+PASS dial: hairline shadow widens while the handle is held  idle: rgb(205, 211, 216) 0px 1px 0px 0px, rgba(21, 24, 28, 0.16) 0 | held: rgb(205, 211, 216) 0px 0px 0px 4px, rgba(21, 24, 28, 0.16) 0px 8px 16p
+PASS dial: tapping a detent on the track jumps there (position 6)
+PASS dial: 10ms navigator.vibrate tick on detent changes where supported  [10,10,10,10,10,10]
+PASS dial: works with navigator.vibrate missing (iPhone Safari)
+PASS dial: rubber band past the first end (moves a little beyond, stays position 1, returns on release)  overshoot -6.3px, returns within 0.00px
+PASS dial: needle is critically damped (travels, monotone, no overshoot, settles < 650ms)  final 274.5, max 274.5, settled at 460ms
+PASS dial: label changes by one 140ms drum-slide (out and in), identical every time, nothing special at the abusive end  [[140,"cubic-bezier(0.4, 0, 0.2, 1)"],[140,"cubic-bezier(0.4, 0, 0.2, 1)"]]
+PASS dial: no end-position decoration (no extra elements or classes at the abusive end)  {"w":"controlling","cls":"dial","extra":0}
+PASS dial: core.js has no special case for the abusive end
+PASS dial: no vernier micro-scale
+PASS thumb: a vertical swipe starting on the dial (not the handle) scrolls the page  scrollY 0 -> 285
+PASS thumb: dragging the handle by touch moves the dial and does not scroll the page  value 6, scrollY 0
+PASS tray: Tools button announces a dialog and its state
+PASS tray: opens by keyboard, focus moves into it, page behind is inert  {"vis":true,"modal":"true","inSheet":true,"inert":true,"exp":"true","n":9,"bottom":57,"railZ":true,"railH":57}
+PASS tray: lists the nine tool tags
+PASS tray: sits above the rail (rail stays visible and usable), safe-area aware  gap 57.0 vs rail 57.0
+PASS tray: bottom padding and rail height use env(safe-area-inset-bottom)
+PASS tray: focus is trapped (24 Tab / Shift+Tab presses never leave the sheet and rail)  strays 0
+PASS tray: Esc closes it and returns focus to the Tools button  {"hidden":true,"ae":"sh-tools","inert":false}
+PASS tray: snapping animates transform, never a layout property (no height transition anywhere)
+PASS tray: snaps between peek, half and full  [["half",523],["full",777],["peek",287]]
+PASS tray: dragging the grabber down closes it
+PASS tray: every tool is also reachable without the sheet and without script (rail link to the kit page, nine tags on the kit page, nine tag links on the cover)  rail→/scale/field-card, kit tags 9, cover chips 9
+PASS contents sheet: 'In this chapter' first, then the six movements  ["Contents","In this chapter","The six movements"] 9 sections, 6 movements
+PASS contents sheet: one entry per section of the chapter, current movement marked, no edge scrubber  9/9; current: 1Why weigh at all8 chapters
+PASS contents sheet: choosing a section closes it and scrolls there
+PASS theme: phone setting wins (light → Paper, dark → Night)  light rgb(237, 240, 242), dark rgb(17, 18, 20)
+PASS theme: Paper is the default when the phone gives no preference  rgb(237, 240, 242)
+PASS theme: ?theme=paper and ?theme=night override the phone setting  dark+paper rgb(237, 240, 242), light+night rgb(17, 18, 20)
+PASS theme: meta theme-color follows (media pair by default, single value when overridden)  ["#edf0f2|(prefers-color-scheme: light)","#111214|(prefers-color-scheme: dark)"] ["#111214|","#111214|"]
+PASS settings: Night button sets the theme, the address (?theme=night), the pressed state and theme-color  {"th":"night","url":"?theme=night","tc":"#111214"}
+PASS settings: internal links carry the choice to the next page  /scale/when-weighing-stops?theme=night
+PASS theme change: circular View Transition reveal growing from the tap point  clip circle starts at 335,380 (tap at 335,381), 520ms
+PASS settings: A+ twice and Roomy enlarge text and spacing, carried in the address  [20.16,1.7799999999999998,"?theme=night&size=2&space=2"]
+PASS settings: largest text still has no horizontal overflow
+PASS settings: changing everything stored nothing (no storage/cookie/IndexedDB calls)  []
+PASS theme change under reduced motion: instant swap, no view transition  {"svt":0,"bg":"rgb(17, 18, 20)"}
+PASS discreet (?discreet): plain title "Notes", painted plate gone, neutral grey, no grain  {"title":"Notes","plate":"none","grey":true,"bgi":"none","acc":"#444"}
+PASS more contrast (?contrast=more): secondary ink and edges become full ink, grain off  {"ink":"#15181c","ink2":"#15181c","edge":"#15181c","bgi":"none"}
+PASS prefers-contrast: more is honoured without any setting (designed, grain off)
+PASS forced-colors: designed (grain off, rail items and dial handle drawn with borders, no overflow)  {"bgi":"none","rbBorder":"1px","handle":"3px","over":true}
+PASS quiet register: no animations running, no transitions, no grain on content-note chapters and the crisis page  quiet1 anims=0 quiet2 anims=0 crisis anims=0
+PASS quiet register: larger text than a normal chapter  19.2/19.2/19.2 vs 17
+PASS quiet register: Find help first (first rail item and a bar above the opener)
+PASS cross-document view transition runs chapter → chapter  true
+PASS no view transition into or out of the content-note chapters and the crisis page  to quiet false, to crisis false, from quiet false
+PASS no view transition under reduced motion  false
+PASS view transition: the chapter number and title are named so they carry across  vt-num,vt-title
+PASS no horizontal overflow at 360, 390, 430 and 1440 on all 14 page types
+PASS nothing stuck at opacity 0 after scrolling the whole page
+PASS no console or page errors on any page at any width (the analytics beacon is blocked by the test, as it cannot load on localhost)
+PASS the last line of the page is never under the rail  {"fb":786.59375,"lb":758.59375,"rail":787}
+PASS no third-party hosts contacted on any page (the sanctioned Cloudflare beacon excluded)  hosts: localhost:8765, static.cloudflareinsights.com
+PASS no localStorage/sessionStorage/cookie/IndexedDB/service worker use at runtime, even after using every control  []
+PASS no storage API is even named in core.js or head.js
+PASS no page references a third-party asset
+PASS no device-orientation sensor, no SVG lighting filter, no feTurbulence anywhere
+PASS firewall: no score, streak, points, percentage or celebration in any rail or sheet text
+PASS firewall: the movement strip is orientation only (six segments, one marked, none filled)
+PASS firewall: no pre-ticked checkbox on any page
+  weights (raw HTML bytes, gzip not counted, shared fonts and shared core.css/core.js excluded; all.html is exempt: the whole book on one page, inline):
+    cover    budget 90 KB   pages 1   min 65.1   mean 65.1   max 65.1 (index)
+    kit      budget 80 KB   pages 1   min 47.6   mean 47.6   max 47.6 (field-card)
+    chapter  budget 70 KB   pages 70   min 29.3   mean 48.3   max 68.5 (questions-people-ask)
+    shared (cached after the first page): core.css 42.8 KB + core.js 19.8 KB; fonts 60.9 + 32.4 KB = 93.3 KB
+    first visit, everything except fonts: cover 127.6 KB, typical chapter 110.4 KB (median)
+    over budget: none
+PASS weight budget (failing guard): cover <= 90 KB, kit <= 80 KB, every chapter and reference page <= 70 KB of HTML  max chapter 68.5 KB, cover 65.1 KB, kit 47.6 KB
+PASS footer 'This page weighs N KB' is the measured size of that page  73 pages
+PASS grain: one pre-rendered tile, ~1.5 KB (PNG bytes)  1196 bytes (the build injects GRAIN_URL)
+PASS all.html is exempt from the budget (whole book inline for saving offline)  830 KB
+PASS colophon: the weight line opens a plain receipt (page size, font sizes, hosts, data stored: none, generated at build)  This page weighs 48 KB
+PASS colophon: no offline-cache line (there is no offline cache)
+PASS colophon receipt: serrated edge made with a CSS mask  conic-gradient(from -45deg at 50% 100%, rgba(0, 0, 0, 0), rg
+PASS colophon receipt: system monospace stack (no extra font download)
+PASS prefetch: only the next chapter, never help pages, never from quiet pages  62 prefetch links in total
+PASS material: scroll-driven metal sheen lives inside @supports (animation-timeline)
+PASS material: sheen runs on plate/bezel/eyelets where supported, static (50% highlight) otherwise  {"plate":"0%","an":"sheen","tl":"scroll(root)","support":true}
+PASS material: sheen position changes with scroll  0% → 9.18485%
+PASS material: hairline specimen plate around the short answer (and pull-quotes)
+PASS tag: eyelet, perforation, When, Ask yourself, and a 44px Copy this card button  {"hole":true,"perf":"dashed","when":true,"ask":true,"btn":true,"h":44,"name":"lowercase"}
+PASS tag: press transition is 120ms  0.12s transform
+PASS tag: label swaps in 2 x 70ms (140ms), status line announces, stamped state set  {"label":"Copied","status":"Card copied. Nothing was saved.","role":"status","stamped":true,"stamp":true} swap anims 1
+PASS tag: the card text is copied (name in sentence case, When, Ask yourself)  "One-sentence check\nWhen you’ve raised something hard with them, and later you’re"
+PASS tag: 'stamped' resets on reload and nothing is stored
+PASS safety gate: ticking a line fills the stop box and says what to do (nothing pre-ticked)  {"on":true,"t":"You ticked a line. Don’t test. Read the box below.","pre":1}
+PASS safety gate: nothing is pre-ticked on load
+  reduced-motion table (effect | normal | reduced | ok):
+    ok   cover plate develops once (560ms, opacity and filter only) | develop 0.56s | none opacity 1
+    ok   dial needle: critically damped spring | starts moving (frame 1 at 68 of 275) | jumps (275 = 275)
+    ok   dial label: 140ms drum-slide | animated (2 x 140ms) | text replaced, 0 animations
+    ok   dial handle: hairline shadow widens while held | 0.12s | 0s
+    ok   metal sheen on plate, bezel and eyelets (scroll-driven) | sheen | none
+    ok   sheet opens (22px rise and fade, 220ms) | up 0.22s | none 0s
+    ok   theme change: circular reveal from the tap point | 1 view transition | 0 view transitions (instant)
+    ok   page to page: number and title carry (cross-document view transition) | true | false
+    ok   tag 'Copy this card' press (120ms) | 0.12s | 0s
+    ok   tag label swap (2 x 70ms) and stamp | 2 animations | 0 animations (text replaced)
+    ok   safety gate: stop box fills (quiet register has none; reduced motion none) | quiet page: 0s | 0s
+    ok   running animations on a normal chapter at rest | 9 | 0
+    ok   thermal epigraph: ground develops chalk to ochre as it scrolls through (scroll-driven) | heat heat 0 anims 1 | none heat 1 anims 0
+    ok   lens slip: bar eases away for keyboard and Show both (240ms); dragging follows the finger directly | 0.24s | 0s
+    ok   receipts print downward once as they enter view (clip-path, 600ms) | rc-print 600ms clip inset(0px 0px calc(67.498% - 0.65004px)) | none clip none
+    ok   gradient scene: sticky panel, needle and bands follow the scroll | block sticky needle sc-needle | none static needle none (captions stacked)
+    ok   torn stub: stub drops and fades, number and title carry to the next opener (300ms view transition) | true | false (instant swap)
+    ok   movement interludes: giant numeral, blurb, vertical strip (no motion by design) | 0 animations | 0 animations
+PASS reduced motion: every effect has a designed still replacement (table above)  18 effects
+  contrast table (theme | pair | fg | bg | ratio | min | kind):
+    ok  paper          ink on bg                                #15181c  #edf0f2   15.56  >= 4.5  text
+    ok  paper          ink on sf                                #15181c  #f7f9fa   16.86  >= 4.5  text
+    ok  paper          ink on sf2                               #15181c  #e0e5e9   14.04  >= 4.5  text
+    ok  paper          ink2 on bg                               #454c55  #edf0f2    7.59  >= 4.5  text
+    ok  paper          ink2 on sf                               #454c55  #f7f9fa    8.22  >= 4.5  text
+    ok  paper          ink2 on sf2                              #454c55  #e0e5e9    6.85  >= 4.5  text
+    ok  paper          acc on bg                                #8a5600  #edf0f2    5.38  >= 4.5  text
+    ok  paper          acc on sf                                #8a5600  #f7f9fa    5.83  >= 4.5  text
+    ok  paper          acc on sf2                               #8a5600  #e0e5e9    4.85  >= 4.5  text
+    ok  paper          onacc on acc                             #fff     #8a5600    6.16  >= 4.5  text
+    ok  paper          onstop on stop                           #fff     #8f1d2c    8.82  >= 4.5  text
+    ok  paper          stopi on bg                              #8f1d2c  #edf0f2    7.71  >= 4.5  text
+    ok  paper          stopi on sf                              #8f1d2c  #f7f9fa    8.36  >= 4.5  text
+    ok  paper          bg on ink                                #edf0f2  #15181c   15.56  >= 4.5  text
+    ok  paper          ink on bg with grain at its worst        #15181c  #e5e8ea   14.47  >= 4.5  text
+    ok  paper          ink2 on bg with grain at its worst       #454c55  #e5e8ea    7.06  >= 4.5  text
+    ok  paper          acc on bg with grain at its worst        #8a5600  #e5e8ea    5.00  >= 4.5  text
+    ok  paper          stopi on bg with grain at its worst      #8f1d2c  #e5e8ea    7.17  >= 4.5  text
+    ok  paper          edge on bg                               #6a727b  #edf0f2    4.26  >= 3  non-text
+    ok  paper          edge on sf                               #6a727b  #f7f9fa    4.62  >= 3  non-text
+    ok  paper          edge on sf2                              #6a727b  #e0e5e9    3.84  >= 3  non-text
+    ok  paper          acc on bg (ring, fill)                   #8a5600  #edf0f2    5.38  >= 3  non-text
+    ok  paper          acc on sf (ring, fill)                   #8a5600  #f7f9fa    5.83  >= 3  non-text
+    ok  paper          acc on sf2 (ring, fill)                  #8a5600  #e0e5e9    4.85  >= 3  non-text
+    ok  paper          ramp r1 (min of bg, sf, sf2)             #a67717  bg/sf/sf2   3.14  >= 3  non-text
+    ok  paper          ramp r2 (min of bg, sf, sf2)             #996c13  bg/sf/sf2   3.67  >= 3  non-text
+    ok  paper          ramp r3 (min of bg, sf, sf2)             #8d620f  bg/sf/sf2   4.26  >= 3  non-text
+    ok  paper          ramp r4 (min of bg, sf, sf2)             #80570c  bg/sf/sf2   5.04  >= 3  non-text
+    ok  paper          ramp r5 (min of bg, sf, sf2)             #734c08  bg/sf/sf2   5.98  >= 3  non-text
+    ok  paper          ramp r6 (min of bg, sf, sf2)             #674204  bg/sf/sf2   7.02  >= 3  non-text
+    ok  paper          ramp r7 (min of bg, sf, sf2)             #5a3700  bg/sf/sf2   8.36  >= 3  non-text
+    ok  paper          stop fill on rail surface (Leave)        #8f1d2c  #f7f9fa    8.36  >= 3  non-text
+    ok  paper          focus ring (ink) on bg                   #15181c  #edf0f2   15.56  >= 3  non-text
+    ok  night          ink on bg                                #f2eee5  #111214   16.19  >= 4.5  text
+    ok  night          ink on sf                                #f2eee5  #1a1c1f   14.75  >= 4.5  text
+    ok  night          ink on sf2                               #f2eee5  #232629   13.14  >= 4.5  text
+    ok  night          ink2 on bg                               #bdb8ad  #111214    9.48  >= 4.5  text
+    ok  night          ink2 on sf                               #bdb8ad  #1a1c1f    8.64  >= 4.5  text
+    ok  night          ink2 on sf2                              #bdb8ad  #232629    7.69  >= 4.5  text
+    ok  night          acc on bg                                #f2c230  #111214   11.19  >= 4.5  text
+    ok  night          acc on sf                                #f2c230  #1a1c1f   10.19  >= 4.5  text
+    ok  night          acc on sf2                               #f2c230  #232629    9.08  >= 4.5  text
+    ok  night          onacc on acc                             #17140a  #f2c230   10.99  >= 4.5  text
+    ok  night          onstop on stop                           #fff     #c43d2e    5.18  >= 4.5  text
+    ok  night          stopi on bg                              #ff9aa2  #111214    9.28  >= 4.5  text
+    ok  night          stopi on sf                              #ff9aa2  #1a1c1f    8.45  >= 4.5  text
+    ok  night          bg on ink                                #111214  #f2eee5   16.19  >= 4.5  text
+    ok  night          ink on bg with grain at its worst        #f2eee5  #191a1c   15.04  >= 4.5  text
+    ok  night          ink2 on bg with grain at its worst       #bdb8ad  #191a1c    8.81  >= 4.5  text
+    ok  night          acc on bg with grain at its worst        #f2c230  #191a1c   10.39  >= 4.5  text
+    ok  night          stopi on bg with grain at its worst      #ff9aa2  #191a1c    8.62  >= 4.5  text
+    ok  night          edge on bg                               #7a7e84  #111214    4.59  >= 3  non-text
+    ok  night          edge on sf                               #7a7e84  #1a1c1f    4.18  >= 3  non-text
+    ok  night          edge on sf2                              #7a7e84  #232629    3.73  >= 3  non-text
+    ok  night          acc on bg (ring, fill)                   #f2c230  #111214   11.19  >= 3  non-text
+    ok  night          acc on sf (ring, fill)                   #f2c230  #1a1c1f   10.19  >= 3  non-text
+    ok  night          acc on sf2 (ring, fill)                  #f2c230  #232629    9.08  >= 3  non-text
+    ok  night          ramp r1 (min of bg, sf, sf2)             #94731f  bg/sf/sf2   3.43  >= 3  non-text
+    ok  night          ramp r2 (min of bg, sf, sf2)             #a68324  bg/sf/sf2   4.27  >= 3  non-text
+    ok  night          ramp r3 (min of bg, sf, sf2)             #b8932a  bg/sf/sf2   5.25  >= 3  non-text
+    ok  night          ramp r4 (min of bg, sf, sf2)             #caa22f  bg/sf/sf2   6.32  >= 3  non-text
+    ok  night          ramp r5 (min of bg, sf, sf2)             #dbb234  bg/sf/sf2   7.55  >= 3  non-text
+    ok  night          ramp r6 (min of bg, sf, sf2)             #edc23a  bg/sf/sf2   8.97  >= 3  non-text
+    ok  night          ramp r7 (min of bg, sf, sf2)             #ffd23f  bg/sf/sf2  10.53  >= 3  non-text
+    ok  night          stop fill on rail surface (Leave)        #c43d2e  #1a1c1f    3.30  >= 3  non-text
+    ok  night          focus ring (ink) on bg                   #f2eee5  #111214   16.19  >= 3  non-text
+    ok  discreet-paper ink on bg                                #222     #efefef   13.84  >= 4.5  text
+    ok  discreet-paper ink on sf                                #222     #fafafa   15.24  >= 4.5  text
+    ok  discreet-paper ink on sf2                               #222     #e2e2e2   12.28  >= 4.5  text
+    ok  discreet-paper ink2 on bg                               #4a4a4a  #efefef    7.71  >= 4.5  text
+    ok  discreet-paper ink2 on sf                               #4a4a4a  #fafafa    8.49  >= 4.5  text
+    ok  discreet-paper ink2 on sf2                              #4a4a4a  #e2e2e2    6.84  >= 4.5  text
+    ok  discreet-paper acc on bg                                #444     #efefef    8.47  >= 4.5  text
+    ok  discreet-paper acc on sf                                #444     #fafafa    9.33  >= 4.5  text
+    ok  discreet-paper acc on sf2                               #444     #e2e2e2    7.52  >= 4.5  text
+    ok  discreet-paper onacc on acc                             #fff     #444       9.74  >= 4.5  text
+    ok  discreet-paper onstop on stop                           #fff     #8f1d2c    8.82  >= 4.5  text
+    ok  discreet-paper stopi on bg                              #8f1d2c  #efefef    7.67  >= 4.5  text
+    ok  discreet-paper stopi on sf                              #8f1d2c  #fafafa    8.45  >= 4.5  text
+    ok  discreet-paper bg on ink                                #efefef  #222      13.84  >= 4.5  text
+    ok  discreet-paper edge on bg                               #6b6b6b  #efefef    4.63  >= 3  non-text
+    ok  discreet-paper edge on sf                               #6b6b6b  #fafafa    5.11  >= 3  non-text
+    ok  discreet-paper edge on sf2                              #6b6b6b  #e2e2e2    4.11  >= 3  non-text
+    ok  discreet-paper acc on bg (ring, fill)                   #444     #efefef    8.47  >= 3  non-text
+    ok  discreet-paper acc on sf (ring, fill)                   #444     #fafafa    9.33  >= 3  non-text
+    ok  discreet-paper acc on sf2 (ring, fill)                  #444     #e2e2e2    7.52  >= 3  non-text
+    ok  discreet-paper ramp r1 (min of bg, sf, sf2)             #7a7a7a  bg/sf/sf2   3.31  >= 3  non-text
+    ok  discreet-paper ramp r2 (min of bg, sf, sf2)             #6f6f6f  bg/sf/sf2   3.88  >= 3  non-text
+    ok  discreet-paper ramp r3 (min of bg, sf, sf2)             #646464  bg/sf/sf2   4.57  >= 3  non-text
+    ok  discreet-paper ramp r4 (min of bg, sf, sf2)             #595959  bg/sf/sf2   5.41  >= 3  non-text
+    ok  discreet-paper ramp r5 (min of bg, sf, sf2)             #4e4e4e  bg/sf/sf2   6.42  >= 3  non-text
+    ok  discreet-paper ramp r6 (min of bg, sf, sf2)             #434343  bg/sf/sf2   7.64  >= 3  non-text
+    ok  discreet-paper ramp r7 (min of bg, sf, sf2)             #383838  bg/sf/sf2   9.05  >= 3  non-text
+    ok  discreet-paper stop fill on rail surface (Leave)        #8f1d2c  #fafafa    8.45  >= 3  non-text
+    ok  discreet-paper focus ring (ink) on bg                   #222     #efefef   13.84  >= 3  non-text
+    ok  discreet-night ink on bg                                #e6e6e6  #161616   14.50  >= 4.5  text
+    ok  discreet-night ink on sf                                #e6e6e6  #1e1e1e   13.36  >= 4.5  text
+    ok  discreet-night ink on sf2                               #e6e6e6  #282828   11.81  >= 4.5  text
+    ok  discreet-night ink2 on bg                               #b4b4b4  #161616    8.73  >= 4.5  text
+    ok  discreet-night ink2 on sf                               #b4b4b4  #1e1e1e    8.04  >= 4.5  text
+    ok  discreet-night ink2 on sf2                              #b4b4b4  #282828    7.11  >= 4.5  text
+    ok  discreet-night acc on bg                                #cfcfcf  #161616   11.62  >= 4.5  text
+    ok  discreet-night acc on sf                                #cfcfcf  #1e1e1e   10.70  >= 4.5  text
+    ok  discreet-night acc on sf2                               #cfcfcf  #282828    9.46  >= 4.5  text
+    ok  discreet-night onacc on acc                             #111     #cfcfcf   12.12  >= 4.5  text
+    ok  discreet-night onstop on stop                           #fff     #c43d2e    5.18  >= 4.5  text
+    ok  discreet-night stopi on bg                              #ff9aa2  #161616    8.96  >= 4.5  text
+    ok  discreet-night stopi on sf                              #ff9aa2  #1e1e1e    8.25  >= 4.5  text
+    ok  discreet-night bg on ink                                #161616  #e6e6e6   14.50  >= 4.5  text
+    ok  discreet-night edge on bg                               #808080  #161616    4.58  >= 3  non-text
+    ok  discreet-night edge on sf                               #808080  #1e1e1e    4.22  >= 3  non-text
+    ok  discreet-night edge on sf2                              #808080  #282828    3.73  >= 3  non-text
+    ok  discreet-night acc on bg (ring, fill)                   #cfcfcf  #161616   11.62  >= 3  non-text
+    ok  discreet-night acc on sf (ring, fill)                   #cfcfcf  #1e1e1e   10.70  >= 3  non-text
+    ok  discreet-night acc on sf2 (ring, fill)                  #cfcfcf  #282828    9.46  >= 3  non-text
+    ok  discreet-night ramp r1 (min of bg, sf, sf2)             #808080  bg/sf/sf2   3.73  >= 3  non-text
+    ok  discreet-night ramp r2 (min of bg, sf, sf2)             #8d8d8d  bg/sf/sf2   4.44  >= 3  non-text
+    ok  discreet-night ramp r3 (min of bg, sf, sf2)             #9a9a9a  bg/sf/sf2   5.24  >= 3  non-text
+    ok  discreet-night ramp r4 (min of bg, sf, sf2)             #a7a7a7  bg/sf/sf2   6.13  >= 3  non-text
+    ok  discreet-night ramp r5 (min of bg, sf, sf2)             #b4b4b4  bg/sf/sf2   7.11  >= 3  non-text
+    ok  discreet-night ramp r6 (min of bg, sf, sf2)             #c1c1c1  bg/sf/sf2   8.19  >= 3  non-text
+    ok  discreet-night ramp r7 (min of bg, sf, sf2)             #cecece  bg/sf/sf2   9.37  >= 3  non-text
+    ok  discreet-night stop fill on rail surface (Leave)        #c43d2e  #1e1e1e    3.22  >= 3  non-text
+    ok  discreet-night focus ring (ink) on bg                   #e6e6e6  #161616   14.50  >= 3  non-text
+PASS contrast: every token pair in Paper, Night and both Discreet looks meets 4.5:1 for text and 3:1 for non-text (124 pairs)
+  axe-core 103 runs (page types x themes x forced-colors x open sheets), violations total 0
+PASS axe-core: zero violations on all page types in Paper, Night and forced-colors (also with each sheet, the dial table and the colophon open)  103 runs, 0 violations
+    [1] scripts/book/text-diff.py check against the frozen v5.1 snapshot (whole-page text; differs because the interface around the text changed):
+        73 pages compared; reader text differs on 73; HTML differs beyond block wrappers on 73
+    [2a block compare vs frozen v5.1 (cover sections added in v5.2 show as new here)] 73 pages; blocks lost: 2; unexplained new blocks: 22
+    index.html: 1 lost, 20 unexplained new
+        LOST  Start here
+        NEW   Start here Search the book
+        NEW   Pick the person on your mind. Each one has three chapters, in order.
+        NEW   A partner
+        NEW   Someone new
+        NEW   Family
+        NEW   A friend
+    sources.html: 1 lost, 1 unexplained new
+        LOST  Every source named in the chapters of The Weighing, 77 in all, in one list. Each one says where it is used. The findings in this b
+        NEW   Every source named in the chapters of The Weighing, 77 in all, in one list. Each one says where it is used. The findings in this b
+    when-weighing-stops.html: 0 lost, 1 unexplained new
+        NEW   Find help where you live
+    [2b block compare vs the live default build (the strict gate)] 73 pages; blocks lost: 0; unexplained new blocks: 0
+PASS page text unchanged versus the frozen text (text-diff.py check, then block-by-block: nothing lost, only declared interface strings added)  exit 0
+  dealt moments by page (one per chapter at most): a-boundary-or-a-rule = slip; assessment-is-not-decision = epi; certainty-is-the-tell = epi; difference-is-not-malice = slip; intent-impact-and-the-mind-reading-trap = epi; power-changes-the-meaning = slip; repair-and-apologys-counterfeit = slip; the-gradient = scene; the-naming-test = epi; the-two-errors-and-what-they-actually-cost = receipts; the-vocabulary-as-a-weapon = slip; trust-as-a-skill-you-rebuild = epi; what-is-evidence = epi; who-benefits-from-your-verdict = epi; you-learned-to-see-this-is-how-you-learn-to-weigh = epi
+PASS restraint ledger: no chapter carries more than one dealt moment (epigraph, receipts, lens slip, gradient scene), and none sits on a quiet page, the crisis page or a content-note chapter  15 pages carry one: epi,epi,epi,epi,epi,epi,epi,epi,receipts,scene,slip,slip,slip,slip,slip
+PASS ledger: the pages that carry a moment are exactly the ones named in slips.json and epigraphs.json (plus the one receipts page and the one gradient page)  5 slips, 8 epigraphs, 1 receipts, 1 scene
+PASS slips and epigraphs are built only from sentences that already existed (every string is a block of the live default build, word for word)  10 slip sentences, 8 pull blocks
+PASS movement interludes print only the six blurbs that already exist in plan.json (verbatim)
+PASS ledger: discreet mode (?discreet) shows every moment in its finished still state: nothing animates, no lens control, no redaction bar, no panel
+PASS ledger: print shows the finished state of every moment (both slip sentences stacked with no bar or control, white epigraph ground, receipts unclipped, no panel)
+PASS lens slip: both layers are real text in the DOM, the said line then the plain translation, exactly the book's own strings  order ok
+PASS lens slip: a labelled range input ("Lens") and a "Show both" button, one slip on the page  {"label":"Lens","btn":"Show both"}
+PASS lens slip: the lens is reachable by keyboard (Tab)  after 19 Tab presses
+PASS lens slip: arrows, End and Home work; End opens it fully; valuetext names the state  {"k1":"Part of each","k2":"The plain version"}
+PASS "Show both" is the next Tab stop and Enter shows everything  {"v":"10","ae":"Show both"}
+PASS lens slip: at lens 0 the bar covers the whole translation, at 5 half, at 10 none  0.00 / 0.33 / none
+PASS lens slip: a vertical swipe that starts on the handle scrolls the page and does not move the lens  scrollY 7155 -> 7436, lens 0
+PASS lens slip: a touch that starts on the track (not the handle) does nothing to the lens and scrolls the page  scrollY 7155 -> 7439, lens 0
+PASS lens slip: dragging the handle sideways by touch moves the lens and does not scroll  lens 10, scrollY change 0
+PASS lens slip: the control declares touch-action pan-y (vertical scroll is never trapped)
+PASS lens slip: with no script both sentences are shown stacked, no control, no bar  {"stacked":true,"ctl":0,"bar":"none"}
+PASS lens slip: forced colours shows both sentences with no bar (designed, not left to chance)  {"ctl":0,"bar":"none"}
+PASS lens slip: the bar eases 240ms for keyboard and Show both, and not at all under reduced motion  0.24s|slip step vs 0s|slip step
+PASS lens slip: never in a quiet or content-note chapter
+  epigraph exposure, Paper: before (below the fold): heat 0.00 ground #f7f9fa text 16.9:1 rule opacity 1.00 | entering: heat 0.06 ground #f7f8f6 text 16.7:1 rule opacity 1.00 | middle: heat 0.71 ground #f2e7cb text 14.5:1 rule opacity 1.00 | end (passing): heat 1.00 ground #f0dfb8 text 13.5:1 rule opacity 1.00
+PASS epigraph (Paper): text contrast is at least 4.5:1 at the start, entering, middle and end of the scroll range, and the text is never faded (opacity 1 throughout)  lowest 13.53:1
+PASS epigraph (Paper): the ground really develops (chalk to ochre / obsidian to warm dark) as it scrolls through  #f7f9fa -> #f0dfb8, heat 0 -> 1
+  epigraph exposure, Night: before (below the fold): heat 0.00 ground #1a1c1f text 14.7:1 rule opacity 1.00 | entering: heat 0.06 ground #1b1d1f text 14.6:1 rule opacity 1.00 | middle: heat 0.71 ground #27221b text 13.6:1 rule opacity 1.00 | end (passing): heat 1.00 ground #2d2519 text 13.0:1 rule opacity 1.00
+PASS epigraph (Night): text contrast is at least 4.5:1 at the start, entering, middle and end of the scroll range, and the text is never faded (opacity 1 throughout)  lowest 13.05:1
+PASS epigraph (Night): the ground really develops (chalk to ochre / obsidian to warm dark) as it scrolls through  #1a1c1f -> #2d2519, heat 0 -> 1
+PASS epigraph: where animation-timeline is unsupported the finished state shows at every scroll position, with no animation  1 0 / 1 0
+PASS epigraph: with reduced motion the finished state shows from the start (no animation)  {"heat":"1","a":0}
+PASS epigraph: forced colours shows the system canvas with no animation  {"bg":"rgb(255, 255, 255)","a":0}
+PASS epigraph: more contrast removes the tint (ground stays the plain surface)
+PASS epigraph: exactly one per chosen chapter, none in a quiet chapter  you-learned-to-see-this-is-how-you-learn-to-weigh, what-is-evidence, intent-impact-and-the-mind-reading-trap, the-naming-test, who-benefits-from-your-verdict, assessment-is-not-decision, trust-as-a-skill-you-rebuild, certainty-is-the-tell
+PASS interludes: six movement openers on the contents page  6
+PASS interludes: giant numeral in Literata, hairline frame, aria-hidden (Movement N of 6 is already read by the strip)  "1" "2" "3" "4" "5" "6"
+PASS interludes: the numeral is about four lines tall  3.5 3.5 3.5 3.5 3.5 3.5 lines
+PASS interludes: the vertical strip measures one thing (six movements, the current one marked, drawn vertically) and has no decorative ticks  1,2,3,4,5,6
+PASS interludes: each carries its own existing blurb word for word
+PASS interludes: no horizontal overflow on the contents page at 390
+PASS interludes: no horizontal overflow at 360
+PASS interludes: forced colours draws the frame with system colours
+PASS stub tile: appears only between ordinary chapters (never into or out of a content-note chapter or the crisis page) and carries no done state, count or progress word  61 tiles
+PASS stub tile: the chapter before a quiet chapter has a plain tile (no stub, no transition into it)
+PASS stub tile: on tap the tile's number and title take the transition names (vt-num, vt-title), the stub its own (vt-stub), and the old opener releases them  {"ev":"pageswap","num":"vt-num","title":"vt-title","cut":"vt-stub","onum":"none","otitle":"none","cls":"js vt-fwd"}
+PASS stub tile: the next opener's number and title receive the same names, so the pair carries across with the cross-document view transition  {"ev":"pagereveal","num":"none","title":"none","cut":"none","onum":"vt-num","otitle":"vt-title","vt":1,"type":"push"}
+PASS stub tile: going back reverses it (the tile's number and title receive the names on the page we return to)  {"ev":"pagereveal","num":"vt-num","title":"vt-title","cut":"none","onum":"none","otitle":"none","vt":1,"type":"traverse"}
+PASS stub tile: the two named groups run 300ms and the stub drops and fades in 300ms  {"group":"0.3s","stub":"stub-drop .3s var(--ease) both"}
+PASS stub tile: a perforation (dashed tear line) separates the top half from the stub  {"perf":"dashed","pw":"2px"}
+PASS stub tile: with no script it is a plain link and navigation works  http://localhost:8765/scale/one-thing-is-not-a-pattern
+PASS stub tile: under reduced motion the swap is instant (no view transition) and nothing is stored  {"vt":false,"log":[]}
+PASS stub tile: tapping it stores nothing and remembers nothing (no storage, cookie or IndexedDB call)  []
+PASS stub tile: print drops the stub and the notches
+PASS receipts: the two receipts (two columns of the existing table) on one page only  {"n":1,"th":2}
+PASS receipts: system monospace stack (no extra font download) and a serrated edge made by a CSS mask  ui-monospace | conic-gradient(from -45deg at 50% 100%, 
+PASS receipts: below the fold they wait, unprinted (clipped to nothing) until they enter view  inset(0px 0px 100%)
+PASS receipts: entering view prints them downward once, a clip-path reveal of 600ms  {"n":1,"name":"rc-print","dur":600,"clip":"inset(0px 0px calc(52.657% - 0.94686px))"}
+PASS receipts: finished state is plain and complete  {"clip":"none","cls":"blk blk-compare rcpt","a":0}
+PASS receipts: they print once only (scrolling away and back does not replay)
+PASS receipts: with reduced motion they are simply there (static, finished)  {"cls":"blk blk-compare rcpt","clip":"none","a":0}
+PASS receipts: with no script they are static and complete
+PASS receipts: forced colours draws the strips with system-colour borders
+PASS receipts: both strips fit at 360px without sideways scrolling
+PASS receipts: both strips fit at 390px without sideways scrolling
+PASS scene: on a phone the panel is sticky, decorative (aria-hidden), and the chapter's three tests are the captions  {"pos":"sticky","caps":3,"bands":["\"Freedom\"","\"Repetition\"","\"Response\""]}
+PASS scene: the panel takes less than a quarter of the screen and scroll-padding keeps focused text clear of it  panel 168px of 844, scroll-padding-top 184px
+  scene frames (panel top, needle angle, band opacities, caption marks): 8px 9deg [1.00,0.40,0.40] [1,0,0] | 8px 46deg [0.40,1.00,0.40] [0,1,0] | 8px 82deg [0.40,0.40,1.00] [0,0,1]
+PASS scene: the panel stays pinned at the top while the section scrolls  8,8,8
+PASS scene: the needle turns steadily to the right as the three tests scroll past  9 < 46 < 82
+PASS scene: the three bands light in turn (Freedom, Repetition, Response)  1.00/0.40/0.40 | 0.40/1.00/0.40 | 0.40/0.40/1.00
+PASS scene: the captions are the chapter's own paragraphs in their own order  Freedom. Thi | Repetition.  | Response. Wh
+PASS scene: where scroll-driven animation is unsupported the panel is not shown and the captions simply stack  {"d":"none","a":2}
+PASS scene: with reduced motion the panel is not shown and the captions simply stack  {"d":"none","a":0}
+PASS scene: phones only (no panel at desktop width)
+PASS scene: only the gradient chapter has it, and nothing else in that chapter is a dealt moment  the-gradient.html
+  CLS (sum of layout shifts after load and a full scroll): cover 0.0000; contents 0.0000; gradient (scene) 0.0000; epigraph + stub 0.0000; receipts 0.0000; slip power-changes-the-meaning 0.0000; slip a-boundary-or-a-rule 0.0000; slip repair-and-apologys-counterfeit 0.0000; slip the-vocabulary-as-a-weapon 0.0000; slip difference-is-not-malice 0.0000; epigraph what-is-evidence 0.0000; epigraph intent-impact-and-the-mind-reading-trap 0.0000; epigraph the-naming-test 0.0000; epigraph who-benefits-from-your-verdict 0.0000; epigraph assessment-is-not-decision 0.0000; epigraph trust-as-a-skill-you-rebuild 0.0000; epigraph certainty-is-the-tell 0.0000
+PASS CLS is 0 on every page that carries a part-2 component  17 pages
+PASS nothing stuck at opacity 0 or clipped to nothing after scrolling the whole page, on the pages that carry the new components
+PASS part 2 adds no storage, sensor, SVG lighting filter, feTurbulence, sound or network request (core.js and core.css scanned)
+PASS part 2 adds no gamification wording or mechanics (no score, streak, points, badge, confetti)
+
+184 passed, 0 failed

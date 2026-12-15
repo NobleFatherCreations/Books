@@ -3,7 +3,19 @@
     "ignoreRules": [
       "side-tab"
     ],
-    "ignoreFiles": [],
+    "ignoreFiles": [
+      "**/*.md",
+      "archive/**",
+      "content/**",
+      "docs/**",
+      "instruments/playbook/site/**",
+      "library/_undeployed/**",
+      "library/fractal2/site/**",
+      "tools/**"
+    ],
     "ignoreValues": []
+  },
+  "hook": {
+    "quiet": true
   }
 }

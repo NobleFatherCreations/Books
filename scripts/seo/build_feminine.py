@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 
 OUT = S.ROOT / "library/feminine"
 BOOK = {
-    "slug": "feminine", "contents_eyebrow": "Free to read · 42 chapters, the Preface, the Rescue and the Archive", "title": "The Sovereign Divine Feminine", "version": "v6",
+    "slug": "feminine", "contents_eyebrow": "Free to read · 42 chapters, the Preface, the Rescue and the Archive", "title": "The Sovereign Divine Feminine", "version": "v6.1",
     "fonts": ["Fraunces", "Cormorant Garamond"],
     "theme": {"fs": "1.375rem", "scheme": "dark", "bg": "#140E1C", "fg": "#F8F3EB", "fg2": "#D9CDE6", "panel": "#1C1428",
               "line": "#33264A", "glow": "#3a1f3f", "acc": "#F0CC83", "accink": "#140E1C",
@@ -36,8 +36,9 @@ BOOK = {
                      "harm, put safety first; in immediate danger, contact emergency services."),
     "notice_href": "/feminine#copyright",
     "unit": "chapters",
+    "leave": True, "help_foot": True,   # owner, round 4 (13 Dec 2026): Leave on every page, one small help line in the footer
 }
-RELATED = [("playbook", "The Pattern Decoder", "310 manipulation and control tactics, each with signs and what to do"),
+RELATED = [("playbook", "The Pattern Decoder", "335 manipulation and control tactics, each with signs and what to do"),
            ("children", "Playground Protectors", "Shaela's guide for brave kids: tricky people, power and friendship"),
            ("faith", "The Sacred Divide", "Coercive control inside faith communities, tradition by tradition")]
 
@@ -99,9 +100,9 @@ def build_chapters(h):
         mission = BeautifulSoup(c["raw"], "html.parser").select_one(".card-concept p:not(.c-tag)")
         c["lede"] = mission.get_text(" ", strip=True) if mission else None
         what = f"{c['eyebrow']}: " if c["eyebrow"].startswith("Chapter") else ""
-        c["desc"] = S.clip(f"{what}{c['lede'] or S.first_sentences(body, 150)}", 158)
-        if len(c["desc"]) < 70:
-            c["desc"] = S.clip(c["desc"] + " " + S.first_sentences(body, 120), 158)
+        c["desc"] = S.describe([c["lede"]], body,       # whole sentences only (pass B, 13 Dec)
+                               tail=[f"{what.rstrip(': ')} of The Sovereign Divine Feminine, free to read online." if what
+                                     else "From The Sovereign Divine Feminine, free to read online.", "Free to read online."])
         c["seo_title"] = c["title"]
         del c["raw"]
     return order
@@ -147,6 +148,14 @@ def main():
         anchor = '<h2 class="h-sec">Updates</h2>\n'
         assert anchor in h2, "feminine: updates heading not found"
         h2 = h2.replace(anchor, anchor + "  " + entry + "\n", 1)
+    entry61 = ('<p><strong class="lead">v6.1 &middot; December 8, 2026.</strong> Chapters now say who first named the tactics they '
+               'teach (Evan Stark, Jennifer Freyd, Gavin de Becker, Susan Forward, Steven Hassan, Robert Jay Lifton, Pete Walker '
+               'and others), and Appendix C ends with a list of terms and who coined them. The copyright note had an unfilled '
+               'template line; it now carries the licence and a corrections address. Safety First lists the US domestic '
+               'violence hotline and 988, and six chapter openings that had been split mid-sentence read whole again.</p>')
+    if "v6.1 &middot; December 8, 2026" not in h2:
+        anchor = '<h2 class="h-sec">Updates</h2>\n'
+        h2 = h2.replace(anchor, anchor + "  " + entry61 + "\n", 1)
     S.write(src, h2)
     S.make_og(BOOK, OUT, "Free field guide · 42 chapters", "Psychological manipulation: tactics, names and counter-moves.")
     print(f"feminine: {len(chs)} pages")

@@ -1,0 +1,638 @@
+[
+{
+"slug": "you-learned-to-see-this-is-how-you-learn-to-weigh",
+"file": "01-i-a.md",
+"claims": [
+"A calibrated person who says \"I'm 90% sure\" turns out right about nine times in ten."
+],
+"sources": []
+},
+{
+"slug": "this-book-in-the-wrong-hands",
+"file": "01-i-a.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "the-two-errors-and-what-they-actually-cost",
+"file": "01-i-a.md",
+"claims": [],
+"sources": [
+"- Nesse, R. M. (2019). The smoke detector principle: Signal detection and optimal defense regulation. *Evolution, Medicine, and Public Health*, 2019(1), 1. https://doi.org/10.1093/emph/eoy034"
+]
+},
+{
+"slug": "most-people-most-days",
+"file": "01-i-a.md",
+"claims": [
+"In a classic 1973 study, Daniel Kahneman and Amos Tversky gave people a personality sketch of a graduate student called Tom W.",
+"Most bad moments here have no strategy in them at all: stress, incompetence, mismatched expectations, fear, a phone on 2%, a bad night or a bad decade."
+],
+"sources": [
+"- Kahneman, D., & Tversky, A. (1973). On the psychology of prediction. *Psychological Review*, 80(4), 237\u2013251. https://doi.org/10.1037/h0034747"
+]
+},
+{
+"slug": "the-gradient",
+"file": "01-i-b.md",
+"claims": [
+"The seven notches are our own scale: a practical way to place behaviour that may help you see where it sits, not a research finding."
+],
+"sources": []
+},
+{
+"slug": "red-flag-flaw-or-dealbreaker",
+"file": "01-i-b.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "conflict-or-control",
+"file": "01-i-b.md",
+"claims": [
+"## What researchers found when they split the two",
+"For years, studies of \"domestic violence\" seemed to contradict each other.",
+"Johnson argued in 1995 that both were right: they were looking at two different things, and the difference was control.",
+"In his 2008 book, Johnson called the first **situational couple violence**: conflicts that escalate into violence, by either partner, without being part of a wider effort to control.",
+"::: warn Violence is never a storm to wait out\nJohnson's model sorts kinds of violence.",
+"The sociologist Evan Stark, in his 2007 book *Coercive Control*, called it a \"liberty crime,\" because the main harm is to the victim's freedom."
+],
+"sources": [
+"- Johnson, M. P. (1995). Patriarchal terrorism and common couple violence: Two forms of violence against women. *Journal of Marriage and the Family*, 57(2), 283\u2013294. https://doi.org/10.2307/353683",
+"- Johnson, M. P. (2008). *A typology of domestic violence: Intimate terrorism, violent resistance, and situational couple violence*. Northeastern University Press.",
+"- Kelly, J. B., & Johnson, M. P. (2008). Differentiation among types of intimate partner violence: Research update and implications for interventions. *Family Court Review*, 46(3), 476\u2013499.",
+"- Stark, E. (2007). *Coercive control: How men entrap women in personal life*. Oxford University Press."
+]
+},
+{
+"slug": "a-boundary-or-a-rule",
+"file": "01-i-b.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "your-detector-has-a-history",
+"file": "02-ii-a.md",
+"claims": [
+"If the voice is your mother's and you're forty-one, in a meeting about quarterly targets, the alarm is filing its report from 1994.",
+"::: bridge longafter:the-trauma-bond\nIf the middle layer is tuned to someone you still miss, or keep going back to, [The trauma bond](/longafter/the-trauma-bond) in The Long After explains why the pull is so strong and what loosens it."
+],
+"sources": [
+"- American Psychiatric Association (2013). *Diagnostic and Statistical Manual of Mental Disorders* (5th ed.). American Psychiatric Publishing. (Hypervigilance is listed under PTSD criterion E.)"
+]
+},
+{
+"slug": "the-gut-sensor-or-smoke-alarm",
+"file": "02-ii-a.md",
+"claims": [],
+"sources": [
+"- Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. *American Psychologist*, 64(6), 515\u2013526."
+]
+},
+{
+"slug": "gut-feeling-or-anxiety",
+"file": "02-ii-a.md",
+"claims": [
+"There's research on the trap.",
+"In a 1995 study, Arnoud Arntz and colleagues found that people with anxiety disorders inferred danger from their own anxious feelings as well as from the facts, while people without them went by the facts.",
+"Researchers have a name for the relationship version: Guy Doron and colleagues describe relationship obsessive-compulsive disorder (ROCD) as obsessive doubts centred on a partner or the relationship, with habits such as monitoring your own feelings and seeking reassurance."
+],
+"sources": [
+"- Arntz, A., Rauner, M., & van den Hout, M. (1995). \"If I feel anxious, there must be danger\": Ex-consequentia reasoning in inferring danger in anxiety disorders. *Behaviour Research and Therapy*, 33(8), 917\u2013925. https:/",
+"- Doron, G., Derby, D. S., & Szepsenwol, O. (2014). Relationship obsessive compulsive disorder (ROCD): A conceptual framework. *Journal of Obsessive-Compulsive and Related Disorders*, 3(2), 169\u2013180. https://doi.org/10.10"
+]
+},
+{
+"slug": "when-people-say-youre-overreacting",
+"file": "02-ii-a.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "the-biases-in-everyone",
+"file": "02-ii-a.md",
+"claims": [
+"The psychologist Lee Ross gave it its name in 1977.",
+"In a 1980 study, Kenneth Dodge had boys hear that a peer had ruined their work, in a way that was hostile, accidental or ambiguous.",
+"In 1977, Richard Nisbett and Timothy Wilson showed students one of two videos of the same lecturer, acting either warm or cold.",
+"In a 2001 review, Roy Baumeister and colleagues concluded that \"bad is stronger than good\" across a broad range of psychological findings.",
+"In 1975, Baruch Fischhoff found that people who were told how events turned out judged that outcome as more predictable than people who weren't told, and were largely unaware their judgement had shifted.",
+"Ziva Kunda's 1990 review found that people are more likely to arrive at the conclusions they want, limited mainly by whether they can build a reasonable-sounding case for them.",
+"The lab version is the 1995 ex-consequentia study in [Gut feeling or anxiety](ch:gut-feeling-or-anxiety): anxious people treated their own fear as evidence of danger.",
+"Geraldine Downey and Scott Feldman, in 1996, described people high in rejection sensitivity as tending to \"anxiously expect, readily perceive, and overreact to\" rejection."
+],
+"sources": [
+"- Arntz, A., Rauner, M., & van den Hout, M. (1995). \"If I feel anxious, there must be danger\": Ex-consequentia reasoning in inferring danger in anxiety disorders. *Behaviour Research and Therapy*, 33(8), 917\u2013925. https:/",
+"- Baumeister, R. F., Bratslavsky, E., Finkenauer, C., & Vohs, K. D. (2001). Bad is stronger than good. *Review of General Psychology*, 5(4), 323\u2013370. https://doi.org/10.1037/1089-2680.5.4.323",
+"- Dodge, K. A. (1980). Social cognition and children's aggressive behavior. *Child Development*, 51(1), 162\u2013170.",
+"- Downey, G., & Feldman, S. I. (1996). Implications of rejection sensitivity for intimate relationships. *Journal of Personality and Social Psychology*, 70(6), 1327\u20131343. https://doi.org/10.1037/0022-3514.70.6.1327",
+"- Fischhoff, B. (1975). Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. *Journal of Experimental Psychology: Human Perception and Performance*, 1(3), 288\u2013299. https://d",
+"- Kunda, Z. (1990). The case for motivated reasoning. *Psychological Bulletin*, 108(3), 480\u2013498. https://doi.org/10.1037/0033-2909.108.3.480",
+"- Nisbett, R. E., & Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments. *Journal of Personality and Social Psychology*, 35(4), 250\u2013256. https://doi.org/10.1037/0022-3514.35.4.250",
+"- Ross, L. (1977). The intuitive psychologist and his shortcomings: Distortions in the attribution process. In L. Berkowitz (Ed.), *Advances in Experimental Social Psychology* (Vol. 10, pp. 173\u2013220). Academic Press. http"
+]
+},
+{
+"slug": "grief-in-the-costume-of-analysis",
+"file": "02-ii-b.md",
+"claims": [
+"You have zoomed in on a photo from 2019 until it turned into squares.",
+"Reread the messages, rebuild the timeline, find the tell in the 2019 photo, name the tactics, explain it completely until it makes sense.",
+"Grief researchers have studied a version of this.",
+"In 2007, Margaret Stroebe and colleagues proposed that rumination after a death can work as avoidance: a way of not facing the painful reality of the loss."
+],
+"sources": [
+"- Stroebe, M., & Schut, H. (1999). The dual process model of coping with bereavement: Rationale and description. *Death Studies*, 23(3), 197\u2013224. https://doi.org/10.1080/074811899201046",
+"- Stroebe, M., Boelen, P. A., van den Hout, M., Stroebe, W., Salemink, E., & van den Bout, J. (2007). Ruminative coping as avoidance: A reinterpretation of its function in adjustment to bereavement. *European Archives of"
+]
+},
+{
+"slug": "the-retrospective-rewrite",
+"file": "02-ii-b.md",
+"claims": [
+"\"Crete, 2018\" becomes \"Crete, 2018 (he was texting her from the pool).\" The birthday becomes maintenance.",
+"A person can hide something enormous and still have laughed with you, properly, on a Tuesday in 2016."
+],
+"sources": []
+},
+{
+"slug": "the-state-youre-judging-from",
+"file": "02-ii-b.md",
+"claims": [
+"In a 2007 study led by Seung-Schik Yoo, people kept awake for about 35 hours showed roughly 60% more amygdala reaction to upsetting pictures than people who'd slept, and their amygdala, the brain's threat detector, was less connected to the part of the frontal cortex that reins it in.",
+"A 2010 study from the same lab, led by Els van der Helm, found that sleep-deprived people were worse at recognising anger and happiness in faces.",
+"In a 2019 study, Jennifer MacCormack and Kristen Lindquist found that hungry people rated ambiguous images more negatively, but only when they'd just seen something unpleasant."
+],
+"sources": [
+"- MacCormack, J. K., & Lindquist, K. A. (2019). Feeling hangry? When hunger is conceptualized as emotion. *Emotion*, 19(2), 301\u2013319. https://doi.org/10.1037/emo0000422",
+"- van der Helm, E., Gujar, N., & Walker, M. P. (2010). Sleep deprivation impairs the accurate recognition of human emotions. *Sleep*, 33(3), 335\u2013342. https://doi.org/10.1093/sleep/33.3.335",
+"- Yoo, S.-S., Gujar, N., Hu, P., Jolesz, F. A., & Walker, M. P. (2007). The human emotional brain without sleep: A prefrontal amygdala disconnect. *Current Biology*, 17(20), R877\u2013R878. https://doi.org/10.1016/j.cub.2007."
+]
+},
+{
+"slug": "the-reference-sample",
+"file": "02-ii-b.md",
+"claims": [
+"The relationship researcher John Gottman, who spent decades observing couples in his lab, reports in *The Seven Principles for Making Marriage Work* (with Nan Silver, 1999) that 69% of couples' conflicts are what he calls perpetual problems.",
+"They're our own, built on the base-rate idea of weighing against what's ordinary; Gottman's work supports the points about perpetual problems and repair, not the list."
+],
+"sources": [
+"- Gottman, J. M., & Silver, N. (1999). *The seven principles for making marriage work*. Crown Publishers."
+]
+},
+{
+"slug": "what-is-evidence",
+"file": "03-iii-a.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "one-thing-is-not-a-pattern",
+"file": "03-iii-a.md",
+"claims": [
+"A bad month that has lasted since 2021 has stopped being a month.",
+"The first question on the Danger Assessment, a tool developed by the nursing researcher Jacquelyn Campbell and used by many services, asks whether physical violence has increased in severity or frequency over the past year."
+],
+"sources": [
+"- Campbell, J. C. (2003). *Danger Assessment*. Johns Hopkins University School of Nursing. www.dangerassessment.org"
+]
+},
+{
+"slug": "the-file-that-builds-itself",
+"file": "03-iii-a.md",
+"claims": [
+"The psychologist Raymond Nickerson, in a 1998 review, stressed that people do it without meaning to treat evidence unfairly, and often without knowing.",
+"The file does three jobs at once, and the research has caught it doing each one.",
+"**It grades the evidence on a curve.** In a 1979 study, Charles Lord, Lee Ross and Mark Lepper gave people who supported and opposed the death penalty the same two studies, one for each side.",
+"Each group rated the study that agreed with them as better done and more convincing.",
+"**It manufactures its own evidence.** In 1978, Mark Snyder and William Swann asked people to find out whether someone was an extravert.",
+"**You're fetching rather than noticing.** Re-reading old messages, comparing timelines, scrolling back to 2019 at 1am."
+],
+"sources": [
+"- Lord, C. G., Ross, L., & Lepper, M. R. (1979). Biased assimilation and attitude polarization: The effects of prior theories on subsequently considered evidence. *Journal of Personality and Social Psychology*, 37(11), 2",
+"- Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology*, 2(2), 175\u2013220. https://doi.org/10.1037/1089-2680.2.2.175",
+"- Snyder, M., & Swann, W. B., Jr. (1978). Hypothesis-testing processes in social interaction. *Journal of Personality and Social Psychology*, 36(11), 1202\u20131212. https://doi.org/10.1037/0022-3514.36.11.1202"
+]
+},
+{
+"slug": "the-discipline-of-three-explanations",
+"file": "03-iii-a.md",
+"claims": [
+"In 1995, Edward Hirt and Keith Markman found that explaining any plausible alternative outcome reduced the bias that comes from explaining only one."
+],
+"sources": [
+"- Hirt, E. R., & Markman, K. D. (1995). Multiple explanation: A consider-an-alternative strategy for debiasing judgments. *Journal of Personality and Social Psychology*, 69(6), 1069\u20131086. https://doi.org/10.1037/0022-351"
+]
+},
+{
+"slug": "the-boring-explanations",
+"file": "03-iii-b.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "intent-impact-and-the-mind-reading-trap",
+"file": "03-iii-b.md",
+"claims": [
+"Mia studies her plate."
+],
+"sources": []
+},
+{
+"slug": "can-you-tell-when-someone-is-lying",
+"file": "03-iii-b.md",
+"claims": [
+"That's one of the steadiest findings in the research on lying, and the internet has spent twenty years selling you the opposite.",
+"In 2006, Charles Bond and Bella DePaulo pulled together 206 studies in which 24,483 people judged whether someone was lying.",
+"Average accuracy was 54%.",
+"A coin manages 50%.",
+"People did better at recognising truths, about 61%, than lies, about 47%.",
+"Two more findings from the same review: experts did no better than anyone else (police, judges and other professionals stayed under 55%), and knowing someone well didn't reliably help.",
+"In 2002, Hee Sun Park, Timothy Levine and colleagues asked people to describe a time they'd discovered someone lying to them, and how.",
+"Aldert Vrij and colleagues have spent years testing what separates liars from truth tellers in interviews.",
+"In 2008, asking people to tell their story backwards produced more signs of deceit.",
+"In 2009, pairs of liars and pairs of truth tellers were questioned separately about a meal they'd supposedly shared: on expected questions both pairs matched, but on unexpected ones about where they sat and what happened when, the liars' accounts stopped matching each other.",
+"Up to 80% of people were classified correctly that way.",
+"In a 2010 survey of 998 American adults, Kim Serota, Timothy Levine and Franklin Boster found that 60% reported telling no lies at all in the previous 24 hours.",
+"Half of all the lies reported came from just 5.3% of people.",
+"It was a self-report survey, so treat the numbers as rough, but the shape is the point.",
+"One small diary study of 30 students, by Jeff Hancock and colleagues in 2004, found people told the fewest lies by email and the most on the phone, perhaps because email leaves a record.",
+"::: warn A liar can quote this too\nA liar can quote this research too: \"You can't tell lies from faces, so you can't know.\" It says faces don't reveal lies, and nothing in favour of their story ([This book in the wrong hands](ch:this-book-in-the-wrong-hands))."
+],
+"sources": [
+"- Bond, C. F., Jr., & DePaulo, B. M. (2006). Accuracy of deception judgments. *Personality and Social Psychology Review*, 10(3), 214\u2013234. https://pubmed.ncbi.nlm.nih.gov/16859438/",
+"- DePaulo, B. M., Lindsay, J. J., Malone, B. E., Muhlenbruck, L., Charlton, K., & Cooper, H. (2003). Cues to deception. *Psychological Bulletin*, 129(1), 74\u2013118. https://pubmed.ncbi.nlm.nih.gov/12555795/",
+"- The Global Deception Research Team. (2006). A world of lies. *Journal of Cross-Cultural Psychology*, 37(1), 60\u201374. https://doi.org/10.1177/0022022105282295",
+"- Hancock, J. T., Thom-Santelli, J., & Ritchie, T. (2004). Deception and design: The impact of communication technology on lying behavior. *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI ",
+"- Park, H. S., Levine, T. R., McCornack, S. A., Morrison, K., & Ferrara, M. (2002). How people really detect lies. *Communication Monographs*, 69, 144\u2013157.",
+"- Serota, K. B., Levine, T. R., & Boster, F. J. (2010). The prevalence of lying in America: Three studies of self-reported lies. *Human Communication Research*, 36, 2\u201325. https://doi.org/10.1111/j.1468-2958.2009.01366.x",
+"- Vrij, A., Granhag, P. A., Mann, S., & Leal, S. (2011). Outsmarting the liars: Toward a cognitive lie detection approach. *Current Directions in Psychological Science*, 20(1), 28\u201332. https://doi.org/10.1177/096372141039",
+"- Vrij, A., Leal, S., Granhag, P. A., Mann, S., Fisher, R. P., Hillman, J., & Sperry, K. (2009). Outsmarting the liars: The benefit of asking unanticipated questions. *Law and Human Behavior*, 33, 159\u2013166.",
+"- Vrij, A., Mann, S. A., Fisher, R. P., Leal, S., Milne, R., & Bull, R. (2008). Increasing cognitive load to facilitate lie detection: The benefit of recalling an event in reverse order. *Law and Human Behavior*, 32(3), ",
+"- Wiseman, R., Watt, C., ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. (2012). The eyes don't have it: Lie detection and neuro-linguistic programming. *PLoS ONE*, 7(7), e40259. https://doi.org/10.1371/journal.p"
+]
+},
+{
+"slug": "reading-a-text-message",
+"file": "03-iii-b.md",
+"claims": [
+"In 2005, Justin Kruger, Nicholas Epley and colleagues ran a set of studies on reading tone in email.",
+"Senders expected about 78%.",
+"Readers actually got the tone right about 56% of the time, not much better than guessing.",
+"And readers believed they'd got it right about 90% of the time.",
+"In a 2009 study of nearly 7,000 instant messages, senders rated about one in ten as containing a lie, and about a fifth of those were \"butler lies\", small social excuses such as \"got to go\" or \"I completely forgot\"."
+],
+"sources": [
+"- Hancock, J., Birnholtz, J., Bazarova, N., Guillory, J., Perlin, J., & Amos, B. (2009). Butler lies: Awareness, deception, and design. *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 200",
+"- Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? *Journal of Personality and Social Psychology*, 89, 925\u2013936. https://pubmed.ncbi.nlm.nih.gov/16393"
+]
+},
+{
+"slug": "i-dont-remember-it-that-way",
+"file": "03-iii-c.md",
+"claims": [
+"Ask your brother who broke the greenhouse window in 1998.",
+"In 1932 the psychologist Frederic Bartlett had people retell stories and pass them along.",
+"In 1974 Elizabeth Loftus and John Palmer showed students a film of a car crash, then asked how fast the cars were going when they \"hit\" or \"smashed into\" each other.",
+"A week later, 32% of the \"smashed\" group said they'd seen broken glass, against 14% of the \"hit\" group.",
+"The memory research applies to everyone, including the person insisting you're the one who gets things wrong, so keep your own record and trust it over anyone's insistence ([This book in the wrong hands](ch:this-book-in-the-wrong-hands))."
+],
+"sources": [
+"- Bartlett, F. C. (1932). *Remembering: A Study in Experimental and Social Psychology*. Cambridge University Press. https://doi.org/10.1017/CBO9780511759185",
+"- Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. *Journal of Verbal Learning and Verbal Behavior*, 13(5), 585\u2013589.",
+"- Talarico, J. M., & Rubin, D. C. (2003). Confidence, not consistency, characterizes flashbulb memories. *Psychological Science*, 14(5), 455\u2013461. https://doi.org/10.1111/1467-9280.02453"
+]
+},
+{
+"slug": "screenshots-and-what-they-leave-out",
+"file": "03-iii-c.md",
+"claims": [
+"In 2021, Nils K\u00f6bis, Barbora Dole\u017ealov\u00e1 and Ivan Soraperra showed 210 people a mix of real videos and deepfakes.",
+"In 2019 the law professors Bobby Chesney and Danielle Citron called this the liar's dividend."
+],
+"sources": [
+"- Chesney, B., & Citron, D. (2019). Deep fakes: A looming challenge for privacy, democracy, and national security. *California Law Review*, 107, 1753. https://www.californialawreview.org/print/deep-fakes-a-looming-challe",
+"- K\u00f6bis, N. C., Dole\u017ealov\u00e1, B., & Soraperra, I. (2021). Fooled twice: People cannot detect deepfakes but think they can. *iScience*, 24(11), 103364. https://doi.org/10.1016/j.isci.2021.103364"
+]
+},
+{
+"slug": "secondhand-accounts",
+"file": "03-iii-c.md",
+"claims": [
+"This is the chain of retellings Frederic Bartlett described in 1932, the one from [I don't remember it that way](ch:i-dont-remember-it-that-way), played with burgers.",
+"In 2005, Gerald Echterhoff, Tory Higgins and Stephan Groll had people describe a man to a listener who either liked or disliked him."
+],
+"sources": [
+"- Bartlett, F. C. (1932). *Remembering: A Study in Experimental and Social Psychology*. Cambridge University Press. https://doi.org/10.1017/CBO9780511759185",
+"- Echterhoff, G., Higgins, E. T., & Groll, S. (2005). Audience-tuning effects on memory: The role of shared reality. *Journal of Personality and Social Psychology*, 89(3), 257\u2013276. https://doi.org/10.1037/0022-3514.89.3."
+]
+},
+{
+"slug": "judging-strangers-through-screens",
+"file": "03-iii-c.md",
+"claims": [
+"In 2021, Steve Rathje, Jay Van Bavel and Sander van der Linden studied about 2.7 million posts by news outlets and US politicians on Facebook and Twitter.",
+"Each word about the opposing political side raised the odds of a post being shared by about 67%."
+],
+"sources": [
+"- Rathje, S., Van Bavel, J. J., & van der Linden, S. (2021). Out-group animosity drives engagement on social media. *Proceedings of the National Academy of Sciences*, 118, e2024292118. https://doi.org/10.1073/pnas.202429"
+]
+},
+{
+"slug": "before-you-test-is-testing-safe",
+"file": "04-iv-a.md",
+"claims": [
+"You have already reached the answer that matters: this situation isn't safe enough to experiment inside.",
+"Dependency turns a small experiment into a large gamble, because someone who holds the things you need can make a refusal very expensive very fast.",
+"A study led by the nursing researcher Jacquelyn Campbell, across eleven US cities, compared women killed by a partner with abused women who survived.",
+"Someone who runs four tests in two weeks has stopped assessing a relationship and started managing an experiment inside it."
+],
+"sources": [
+"- Campbell, J. C., Webster, D., Koziol-McLain, J., Block, C., Campbell, D., Curry, M. A., Gary, F., Glass, N., McFarlane, J., Sachs, C., Sharps, P., Ulrich, Y., Wilt, S. A., Manganello, J., Xu, X., Schollenberger, J., Fr"
+]
+},
+{
+"slug": "the-naming-test",
+"file": "04-iv-a.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "repair-and-apologys-counterfeit",
+"file": "04-iv-a.md",
+"claims": [
+"One study of apology structure points the same way.",
+"In two experiments with 755 people, Roy Lewicki, Beth Polin and Robert Lount had participants rate apologies built from up to six parts, from regret to asking for forgiveness.",
+"The couples research covered in [The reference sample](ch:the-reference-sample) points the same way: what separates couples who last is whether their repairs land, and how often they fight barely figures."
+],
+"sources": [
+"- Lewicki, R. J., Polin, B., & Lount, R. B. (2016). An exploration of the structure of effective apologies. *Negotiation and Conflict Management Research*, 9(2), 177\u2013196. https://doi.org/10.34891/9awp-8644"
+]
+},
+{
+"slug": "the-cost-of-no",
+"file": "04-iv-a.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "is-it-you-or-is-it-everyone",
+"file": "04-iv-b.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "power-changes-the-meaning",
+"file": "04-iv-b.md",
+"claims": [
+"The five questions are our own tool, not a research finding.",
+"In a 2003 review in *Psychological Review*, the psychologists Dacher Keltner, Deborah Gruenfeld and Cameron Anderson argued that having less power makes people more alert to threat and to the people above them, while having more makes people less attentive to what others think and want.",
+"That research supports the psychology of power, not the map.",
+"If the honest answer frightens you, the Decoder's page on [financial control](/playbook/financial-control) describes the pattern, and [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) comes before any experiment."
+],
+"sources": [
+"- Keltner, D., Gruenfeld, D. H., & Anderson, C. (2003). Power, approach, and inhibition. *Psychological Review*, 110(2), 265\u2013284. https://doi.org/10.1037/0033-295X.110.2.265"
+]
+},
+{
+"slug": "difference-is-not-malice",
+"file": "04-iv-b.md",
+"claims": [
+"The sociologist Damian Milton argued in 2012 that the misunderstanding runs in both directions, and called it the double empathy problem."
+],
+"sources": [
+"- Milton, D. E. M. (2012). On the ontological status of autism: The 'double empathy problem'. *Disability & Society*, 27(6), 883\u2013887. https://doi.org/10.1080/09687599.2012.710008"
+]
+},
+{
+"slug": "institutions-weigh-differently",
+"file": "04-iv-b.md",
+"claims": [
+"The psychologists Carly Smith and Jennifer Freyd gave this a name in 2014: **institutional betrayal**, an institution harming the people who depend on it, including by failing to respond well when someone reports it."
+],
+"sources": [
+"- Smith, C. P., & Freyd, J. J. (2014). Institutional betrayal. *American Psychologist*, 69(6), 575\u2013584. https://doi.org/10.1037/a0037564"
+]
+},
+{
+"slug": "when-you-both-say-victim",
+"file": "04-iv-b.md",
+"claims": [
+"Michael Johnson's typology, covered in [Conflict or control](ch:conflict-or-control), has a name for violence used against a controlling partner: violent resistance.",
+"And when Suzanne Swan and David Snow studied 108 women who had all used physical violence against a male partner in the previous six months, they classed about a third of them as victims rather than aggressors.",
+"That study was about women, but men are controlled and provoked into reacting too, and the reaction gets used against them the same way."
+],
+"sources": [
+"- Johnson, M. P. (2008). *A typology of domestic violence: Intimate terrorism, violent resistance, and situational couple violence*. Northeastern University Press.",
+"- National Domestic Violence Hotline (n.d.). *Should I go to couples therapy with my abusive partner?* https://www.thehotline.org/?p=1410",
+"- Swan, S. C., & Snow, D. L. (2002). A typology of women's use of violence in intimate relationships. *Violence Against Women*, 8(3), 286\u2013319."
+]
+},
+{
+"slug": "weighing-someone-new",
+"file": "04-iv-c.md",
+"claims": [],
+"sources": [
+"- Hall, J. A. (2019). How many hours does it take to make a friend? *Journal of Social and Personal Relationships*, 36(4), 1278\u20131296. https://doi.org/10.1177/0265407518761225"
+]
+},
+{
+"slug": "weighing-family",
+"file": "04-iv-c.md",
+"claims": [
+"With family the second ruler matters more, because \"you're overreacting\" is often the family's way of closing a subject that's been closed since 1997.",
+"She has asked when you're getting married every year since 2009."
+],
+"sources": []
+},
+{
+"slug": "weighing-a-boss",
+"file": "04-iv-c.md",
+"claims": [
+"Researchers who study bad management have a name for the hostile end of it: **abusive supervision**.",
+"The management scholar Bennett Tepper defined it in 2000 as subordinates' perceptions of \"the sustained display of hostile verbal and nonverbal behaviors, excluding physical contact\" by their supervisors."
+],
+"sources": [
+"- Tepper, B. J. (2000). Consequences of abusive supervision. *Academy of Management Journal*, 43(2), 178\u2013190."
+]
+},
+{
+"slug": "weighing-a-friend",
+"file": "04-iv-c.md",
+"claims": [
+"Everyone also knows exactly who hasn't bought a round since 2019."
+],
+"sources": []
+},
+{
+"slug": "weighing-a-group",
+"file": "04-iv-c.md",
+"claims": [
+"The BITE model, built by the counsellor and author Steven Hassan, sorts how high-demand groups control members into four kinds: Behaviour, Information, Thought and Emotional control.",
+"Hassan set out the four kinds in his 1988 book *Combatting Cult Mind Control* and his 2020 doctoral dissertation.",
+"Some researchers who study religious movements reject \"mind control\" language altogether.",
+"The sociologist Eileen Barker, who studied the Unification Church in the 1970s, found that most people who went to its recruitment workshops never joined, which is hard to square with irresistible mind control.",
+"- What are the four letters in Hassan's BITE model?"
+],
+"sources": [
+"- Barker, E. (1984). *The Making of a Moonie: Choice or Brainwashing?* Basil Blackwell.",
+"- Hassan, S. (1988). *Combatting Cult Mind Control*. Park Street Press.",
+"- Hassan, S. A. (2020). *The BITE Model of Authoritarian Control: Undue Influence, Thought Reform, Brainwashing, Mind Control, Trafficking and the Law* (Doctoral dissertation). Fielding Graduate University. https://freed",
+"- Federal Trade Commission (n.d.). *Multi-level marketing businesses and pyramid schemes*. Consumer advice. https://consumer.ftc.gov/articles/multi-level-marketing-businesses-and-pyramid-schemes"
+]
+},
+{
+"slug": "am-i-the-one-doing-it",
+"file": "05-v.md",
+"claims": [
+"In a series of studies, Emily Pronin and Matthew Kugler found that people judged their own bias by looking inward at their motives, and other people's by their behaviour."
+],
+"sources": [
+"- Pronin, E., & Kugler, M. B. (2007). Valuing thoughts, ignoring behavior: The introspection illusion as a source of the bias blind spot. *Journal of Experimental Social Psychology*, 43(4), 565\u2013578. https://doi.org/10.10"
+]
+},
+{
+"slug": "the-vocabulary-as-a-weapon",
+"file": "05-v.md",
+"claims": [],
+"sources": [
+"- Haslam, N. (2016). Concept creep: Psychology's expanding concepts of harm and pathology. *Psychological Inquiry*, 27(1), 1\u201317. https://doi.org/10.1080/1047840X.2016.1082418"
+]
+},
+{
+"slug": "who-benefits-from-your-verdict",
+"file": "05-v.md",
+"claims": [
+"In his review of the research, Cass Sunstein calls it group polarisation: when people who already lean one way discuss something together, the group, and the individuals in it, tend to end up further in that direction than where they started."
+],
+"sources": [
+"- Sunstein, C. R. (2002). The law of group polarization. *The Journal of Political Philosophy*, 10(2), 175\u2013195. https://doi.org/10.1111/1467-9760.00148"
+]
+},
+{
+"slug": "when-youre-the-one-accused",
+"file": "05-v.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "being-wrong-well",
+"file": "05-v.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "assessment-is-not-decision",
+"file": "06-vi-a.md",
+"claims": [
+"Plenty of real decisions get made in the middle of the scale, at 40 or 60 per cent.",
+"### Small safe experiments",
+"A good experiment is small, and it's yours: you'd be glad you ran it even if the answer turned out boring.",
+"::: warn Before any experiment\nOnly experiment where [Before you test: is testing safe?](ch:before-you-test-is-testing-safe) came back clear.",
+"*\"What I believe is that she makes me look stupid in front of people, and I'm about 60% sure she knows it lands.\"*"
+],
+"sources": []
+},
+{
+"slug": "when-you-cant-ever-know",
+"file": "06-vi-a.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "scoring-your-own-past-calls",
+"file": "06-vi-a.md",
+"claims": [
+"Philip Tetlock spent years collecting forecasts from political experts and found them seriously overconfident: events they called near-certain failed to happen far more often than near-certain allows.",
+"In the forecasting tournament that came later, Barbara Mellers, Tetlock and colleagues found that training in probability, working in teams, and grouping the best forecasters together all improved accuracy.",
+"95%.",
+"60%.",
+"70%.",
+"Her cousin's boyfriend, called controlling at 55%: right.",
+"Three entries about charming men, all marked \"fine, just friendly\" at 80% or higher.",
+"Her gut said 85%, lovely."
+],
+"sources": [
+"- Mellers, B., Ungar, L., Baron, J., Ramos, J., Gurcay, B., Fincher, K., Scott, S. E., Moore, D., Atanasov, P., Swift, S. A., Murray, T., Stone, E., & Tetlock, P. E. (2014). Psychological strategies for winning a geopoli",
+"- Tetlock, P. E. (2005). *Expert political judgment: How good is it? How can we know?* Princeton University Press."
+]
+},
+{
+"slug": "certainty-is-the-tell",
+"file": "06-vi-a.md",
+"claims": [
+"In a classic set of studies, Baruch Fischhoff, Paul Slovic and Sarah Lichtenstein asked people general-knowledge questions and had them rate how sure they were.",
+"Answers people called completely certain were wrong roughly 15 to 30 per cent of the time.",
+"Philip Tetlock found something similar in experts: the ones organised around one big idea, the hedgehogs, forecast worse than the foxes who juggled many smaller ones."
+],
+"sources": [
+"- Fischhoff, B., Slovic, P., & Lichtenstein, S. (1977). Knowing with certainty: The appropriateness of extreme confidence. *Journal of Experimental Psychology: Human Perception and Performance*, 3(4), 552\u2013564. https://do",
+"- Hogg, M. A. (2014). From uncertainty to extremism: Social categorization and identity processes. *Current Directions in Psychological Science*, 23(5), 338\u2013342. https://doi.org/10.1177/0963721414540168",
+"- Tetlock, P. E. (2005). *Expert political judgment: How good is it? How can we know?* Princeton University Press."
+]
+},
+{
+"slug": "can-people-change",
+"file": "06-vi-a.md",
+"claims": [
+"## What the research says, briefly",
+"Brent Roberts and colleagues reviewed 207 studies of people going through an intervention, mostly therapy, lasting about 24 weeks on average.",
+"The most detailed UK study asked the women themselves."
+],
+"sources": [
+"- Babcock, J. C., Green, C. E., & Robie, C. (2004). Does batterers' treatment work? A meta-analytic review of domestic violence treatment. *Clinical Psychology Review*, 23(8), 1023\u20131053. https://doi.org/10.1016/j.cpr.200",
+"- Kelly, L., & Westmarland, N. (2015). *Domestic violence perpetrator programmes: Steps towards change. Project Mirabal final report.* London Metropolitan University and Durham University. https://repository.londonmet.ac",
+"- Roberts, B. W., Luo, J., Briley, D. A., Chow, P. I., Su, R., & Hill, P. L. (2017). A systematic review of personality trait change through intervention. *Psychological Bulletin*, 143(2), 117\u2013141. https://doi.org/10.103"
+]
+},
+{
+"slug": "weighing-an-expert",
+"file": "06-vi-b.md",
+"claims": [
+"In 1973 the American Psychiatric Association wrote into its ethics code that psychiatrists shouldn't give a professional opinion about a public figure they haven't examined.",
+"In 2020 a panel commissioned by the Ministry of Justice in England and Wales, with Rosemary Hunter, Mandy Burton and Liz Trinder as its lead authors, gathered more than 1,200 responses."
+],
+"sources": [
+"- Battered Women's Support Services. (2024, April 6). *Couples counselling is not the answer if your partner is abusive*. https://www.bwss.org/couples_counselling/",
+"- Hunter, R., Burton, M., & Trinder, L. (2020). *Assessing risk of harm to children and parents in private law children cases: Final report*. Ministry of Justice. https://assets.publishing.service.gov.uk/government/uploa",
+"- Kroll, J., & Pouncey, C. (2016). The ethics of APA's Goldwater Rule. *Journal of the American Academy of Psychiatry and the Law*, 44(2), 226\u2013235. https://jaapl.org/content/44/2/226",
+"- National Domestic Violence Hotline. (n.d., last modified 2022). *Should I go to couples therapy with my abusive partner?* https://www.thehotline.org/resources/should-i-go-to-couples-therapy-with-my-abusive-partner/"
+]
+},
+{
+"slug": "helping-someone-else-weigh",
+"file": "06-vi-b.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "weighing-after-youve-left",
+"file": "06-vi-b.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "when-weighing-stops",
+"file": "06-vi-b.md",
+"claims": [
+"In a large US study of women killed by a partner, led by Jacquelyn Campbell, separation from a controlling partner was linked to higher risk."
+],
+"sources": [
+"- Campbell, J. C., Webster, D., Koziol-McLain, J., Block, C., Campbell, D., Curry, M. A., Gary, F., Glass, N., McFarlane, J., Sachs, C., Sharps, P., Ulrich, Y., Wilt, S. A., Manganello, J., Xu, X., Schollenberger, J., Fr"
+]
+},
+{
+"slug": "changing-your-mind-out-loud",
+"file": "06-vi-b.md",
+"claims": [],
+"sources": []
+},
+{
+"slug": "trust-as-a-skill-you-rebuild",
+"file": "06-vi-b.md",
+"claims": [
+"## Can you ever trust someone 100%?"
+],
+"sources": []
+}
+]

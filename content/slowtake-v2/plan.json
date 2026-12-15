@@ -1,0 +1,1591 @@
+{
+ "parts": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "blurb": "Find your situation, act fast if money is moving right now, and see how this book works.",
+   "chapters": [
+    "where-are-you-right-now",
+    "if-its-happening-right-now",
+    "how-to-use-this-book",
+    "outside-the-us"
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Why this happens",
+   "blurb": "Why later life is targeted, and why your parent's right to choose sits at the center of everything here.",
+   "chapters": [
+    "this-is-written-for-the-son-or-the-daughter",
+    "why-later-life-is-targeted",
+    "autonomy-is-not-safety",
+    "what-youll-get-wrong-first"
+   ]
+  },
+  {
+   "id": "ii",
+   "title": "Scams by strangers",
+   "blurb": "Grandparent calls, impostors, romance and crypto scams: how strangers take money, and how they get paid.",
+   "chapters": [
+    "the-stranger-with-a-script",
+    "how-scammers-get-paid",
+    "the-grandparent-call",
+    "tech-support-and-the-bank-impostor",
+    "the-government-impostor",
+    "romance-scams",
+    "investment-and-crypto-scams",
+    "the-phone-that-rings-at-the-same-time-every-day",
+    "when-your-parent-is-asked-to-move-money"
+   ]
+  },
+  {
+   "id": "iii",
+   "title": "Family, friends and new romance",
+   "blurb": "When it's family, a new friend or a new partner, and how isolation sets it up.",
+   "chapters": [
+    "family-which-is-most-of-it",
+    "isolation-is-the-setup",
+    "the-new-friend",
+    "the-isolating-child",
+    "romance-later",
+    "the-spouse-when-its-always-been-like-this"
+   ]
+  },
+  {
+   "id": "iv",
+   "title": "Caregivers, professionals and care homes",
+   "blurb": "Paid caregivers, exhausted family carers, professionals and nursing homes.",
+   "chapters": [
+    "the-carer",
+    "care-that-became-control",
+    "when-its-exhaustion-rather-than-malice",
+    "neglect-which-is-harder-to-see",
+    "the-professional",
+    "the-institution"
+   ]
+  },
+  {
+   "id": "v",
+   "title": "The paper trail",
+   "blurb": "Wills, deeds, joint accounts, gifts and retirement money: the paper trail and what it can tell you.",
+   "chapters": [
+    "the-paperwork-that-appeared",
+    "undue-influence",
+    "the-will-that-changed",
+    "property-and-the-deed",
+    "joint-accounts-and-beneficiary-changes",
+    "gifts-loans-and-the-line-between-them",
+    "pensions-and-equity-release"
+   ]
+  },
+  {
+   "id": "vi",
+   "title": "Your parent's side",
+   "blurb": "Capacity, dementia, shame and loyalty to the scammer: what this looks like from your parent's side.",
+   "chapters": [
+    "capacity-and-the-fight-over-it",
+    "when-its-dementia-and-not-a-choice",
+    "why-they-defend-the-scammer",
+    "the-shame-that-hides-the-loss"
+   ]
+  },
+  {
+   "id": "vii",
+   "title": "The hard conversations",
+   "blurb": "Talking to your parent and your siblings without wrecking trust, and what to do when it doesn't work.",
+   "chapters": [
+    "talking-to-your-parent-without-taking-their-dignity",
+    "talking-to-your-sibling",
+    "documentation",
+    "a-second-opinion-that-isnt-the-familys",
+    "when-the-intervention-fails",
+    "if-they-choose-to-stay",
+    "when-you-have-to-act-against-their-wishes"
+   ]
+  },
+  {
+   "id": "viii",
+   "title": "Protecting the money",
+   "blurb": "Following the money, what to freeze first, banks, powers of attorney and recovery scams.",
+   "chapters": [
+    "following-it",
+    "what-to-freeze-first",
+    "protections-to-set-up-now",
+    "banks",
+    "power-of-attorney",
+    "when-the-power-of-attorney-is-abused",
+    "when-money-has-already-gone",
+    "recovery-scams"
+   ]
+  },
+  {
+   "id": "ix",
+   "title": "Who to call",
+   "blurb": "Adult Protective Services, police, scam reporting, the ombudsman and finding a lawyer, state by state.",
+   "chapters": [
+    "where-to-check",
+    "adult-protective-services",
+    "reporting-a-scam",
+    "when-police-are-the-right-call",
+    "care-home-complaints",
+    "finding-an-elder-law-attorney"
+   ]
+  },
+  {
+   "id": "x",
+   "title": "When someone else decides",
+   "blurb": "Capacity assessments, the alternatives to guardianship, guardianship itself and when it goes wrong.",
+   "chapters": [
+    "capacity-assessments",
+    "less-restrictive-alternatives",
+    "guardianship-and-conservatorship",
+    "when-guardianship-is-the-abuse",
+    "representative-payee-and-va-fiduciary"
+   ]
+  },
+  {
+   "id": "xi",
+   "title": "The ledger",
+   "blurb": "The honest look in the mirror: who benefits, paying yourself as a caregiver, and being investigated.",
+   "chapters": [
+    "am-i-the-one-benefiting",
+    "paying-a-family-caregiver",
+    "if-youre-the-one-being-investigated"
+   ]
+  },
+  {
+   "id": "xii",
+   "title": "You, and after",
+   "blurb": "Looking after yourself, life after it stops, the estate, and what a good arrangement looks like.",
+   "chapters": [
+    "looking-after-yourself-in-this",
+    "after-it-stops",
+    "when-they-die-and-the-fight-begins",
+    "what-a-good-arrangement-actually-looks-like"
+   ]
+  },
+  {
+   "id": "back",
+   "title": "Back of the book",
+   "blurb": "What this book might have wrong, the terms it uses and who coined them, and a page for professionals.",
+   "chapters": [
+    "what-this-book-might-have-wrong",
+    "terms-and-who-coined-them",
+    "for-professionals"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "slug": "where-are-you-right-now",
+   "part": "start",
+   "n": 1,
+   "title": "Where are you right now?",
+   "minutes": 6,
+   "keyword": "elderly parent being scammed what to do",
+   "keywords2": [
+    "my mom is being scammed what do i do",
+    "who to call about elder financial abuse",
+    "worried about elderly parent finances"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "if-its-happening-right-now",
+   "part": "start",
+   "n": 2,
+   "title": "If it's happening right now",
+   "minutes": 6,
+   "keyword": "parent being scammed right now",
+   "keywords2": [
+    "my dad is on the phone with a scammer",
+    "scammer sending courier to pick up cash",
+    "how to stop a wire transfer scam"
+   ],
+   "decoder": [
+    "fear-installation",
+    "manufactured-urgency"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "how-to-use-this-book",
+   "part": "start",
+   "n": 3,
+   "title": "How to use this book",
+   "minutes": 6,
+   "keyword": "elder financial abuse help for families",
+   "keywords2": [
+    "elder financial abuse guide for families",
+    "is my parent being exploited or am i overreacting"
+   ],
+   "decoder": [
+    "infantilization"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "outside-the-us",
+   "part": "start",
+   "n": 4,
+   "title": "Outside the US",
+   "minutes": 6,
+   "keyword": "elder financial abuse help outside the US",
+   "keywords2": [
+    "elderly parent scammed uk who to call",
+    "elder abuse helpline canada",
+    "elder abuse helpline australia",
+    "report elder financial abuse ireland"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "this-is-written-for-the-son-or-the-daughter",
+   "part": "i",
+   "n": 5,
+   "title": "This is written for the son or the daughter",
+   "minutes": 6,
+   "keyword": "worried about elderly parent's finances",
+   "keywords2": [
+    "signs elderly parent being taken advantage of",
+    "how to tell if my mom is being scammed",
+    "elderly parent financial exploitation warning signs"
+   ],
+   "decoder": [
+    "isolation",
+    "information-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "why-later-life-is-targeted",
+   "part": "i",
+   "n": 6,
+   "title": "Why later life is targeted",
+   "minutes": 7,
+   "keyword": "why are older people targeted by scammers",
+   "keywords2": [
+    "why are seniors targeted by scammers",
+    "what is elder financial exploitation",
+    "how common is elder financial abuse",
+    "lonely elderly parent scammed"
+   ],
+   "decoder": [
+    "target-selection",
+    "social-mapping"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "autonomy-is-not-safety",
+   "part": "i",
+   "n": 7,
+   "title": "Autonomy is not safety",
+   "minutes": 8,
+   "keyword": "elderly parent making bad financial decisions",
+   "keywords2": [
+    "can I stop my parent from making bad financial decisions",
+    "elderly parent right to make bad decisions",
+    "dignity of risk older adults"
+   ],
+   "decoder": [
+    "choice-restriction",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-youll-get-wrong-first",
+   "part": "i",
+   "n": 8,
+   "title": "What you'll get wrong first",
+   "minutes": 6,
+   "keyword": "suspect elder financial abuse",
+   "keywords2": [
+    "should I confront my parent about a scam",
+    "how to talk to elderly parent about financial abuse",
+    "mom's boyfriend after her money what to do"
+   ],
+   "decoder": [
+    "divide-and-conquer",
+    "infantilization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-stranger-with-a-script",
+   "part": "ii",
+   "n": 9,
+   "title": "The stranger with a script",
+   "minutes": 7,
+   "keyword": "how scammers target the elderly",
+   "keywords2": [
+    "common scams targeting seniors",
+    "how to protect elderly parents from scams",
+    "sweepstakes scam elderly parent"
+   ],
+   "decoder": [
+    "credential-costuming",
+    "manufactured-scarcity",
+    "information-control",
+    "social-engineering",
+    "infantilization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "how-scammers-get-paid",
+   "part": "ii",
+   "n": 10,
+   "title": "How scammers get paid",
+   "minutes": 6,
+   "keyword": "gift card wire transfer scam elderly",
+   "keywords2": [
+    "gift card scam elderly",
+    "bitcoin ATM scam",
+    "scammer asked for gift cards"
+   ],
+   "decoder": [
+    "manufactured-urgency",
+    "done-deal-framing"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-grandparent-call",
+   "part": "ii",
+   "n": 11,
+   "title": "The grandparent call",
+   "minutes": 6,
+   "keyword": "grandparent scam",
+   "keywords2": [
+    "grandson in jail scam call",
+    "AI voice scam family emergency",
+    "family code word scam"
+   ],
+   "decoder": [
+    "credential-costuming",
+    "manufactured-urgency",
+    "ai-voice-cloning",
+    "shared-secret-binding"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "tech-support-and-the-bank-impostor",
+   "part": "ii",
+   "n": 12,
+   "title": "Tech support and the bank impostor",
+   "minutes": 6,
+   "keyword": "tech support scam elderly",
+   "keywords2": [
+    "gave scammer remote access to computer",
+    "bank impersonation scam safe account",
+    "phantom hacker scam"
+   ],
+   "decoder": [
+    "account-control",
+    "credential-costuming",
+    "fear-installation"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "the-government-impostor",
+   "part": "ii",
+   "n": 13,
+   "title": "The government impostor",
+   "minutes": 6,
+   "keyword": "social security impostor scam",
+   "keywords2": [
+    "social security scam call",
+    "IRS scam call",
+    "jury duty scam call"
+   ],
+   "decoder": [
+    "authority-worship",
+    "fear-installation",
+    "legal-administrative-threats"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "romance-scams",
+   "part": "ii",
+   "n": 14,
+   "title": "Romance scams",
+   "minutes": 6,
+   "keyword": "elderly parent romance scam",
+   "keywords2": [
+    "mom in online romance scam",
+    "dad being catfished online",
+    "elderly parent sending money to online boyfriend"
+   ],
+   "decoder": [
+    "manufactured-intimacy",
+    "catfishing",
+    "future-faking",
+    "shared-secret-binding"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "investment-and-crypto-scams",
+   "part": "ii",
+   "n": 15,
+   "title": "Investment and crypto scams, including pig butchering",
+   "minutes": 6,
+   "keyword": "pig butchering crypto scam elderly",
+   "keywords2": [
+    "pig butchering scam",
+    "crypto investment scam elderly parent",
+    "fake crypto trading app withdrawal fee"
+   ],
+   "decoder": [
+    "premature-trust-extraction",
+    "pig-butchering-long-con-digital-fraud",
+    "sunk-cost-exploitation"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-phone-that-rings-at-the-same-time-every-day",
+   "part": "ii",
+   "n": 16,
+   "title": "The phone that rings at the same time every day",
+   "minutes": 6,
+   "keyword": "scammer keeps calling my parent",
+   "keywords2": [
+    "elderly parent on phone with scammer every day",
+    "how to block scam calls for elderly parent",
+    "scammer calling my mom daily"
+   ],
+   "decoder": [
+    "controlled-communication",
+    "monitoring-surveillance"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-your-parent-is-asked-to-move-money",
+   "part": "ii",
+   "n": 17,
+   "title": "When your parent is asked to move money for someone",
+   "minutes": 6,
+   "keyword": "parent money mule scam",
+   "keywords2": [
+    "money mule romance scam",
+    "is being a money mule illegal",
+    "mom receiving money from scammer"
+   ],
+   "decoder": [
+    "commitment-traps-foot-in-the-door",
+    "deniable-authorization",
+    "manufactured-intimacy"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "family-which-is-most-of-it",
+   "part": "iii",
+   "n": 18,
+   "title": "Family, which is much of it",
+   "minutes": 6,
+   "keyword": "family member stealing from elderly parent",
+   "keywords2": [
+    "son stealing from elderly mother",
+    "sibling taking money from elderly parent",
+    "adult child living with parent taking money"
+   ],
+   "decoder": [
+    "financial-enmeshment",
+    "loan-sharking-gifts",
+    "guilt-tripping"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "isolation-is-the-setup",
+   "part": "iii",
+   "n": 19,
+   "title": "Isolation is the setup",
+   "minutes": 6,
+   "keyword": "isolating elderly parent",
+   "keywords2": [
+    "signs of elder isolation",
+    "someone keeping my mom from family",
+    "elderly parent cut off from family"
+   ],
+   "decoder": [
+    "isolation",
+    "information-control",
+    "gatekeeping"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-new-friend",
+   "part": "iii",
+   "n": 20,
+   "title": "The new friend",
+   "minutes": 7,
+   "keyword": "new friend taking advantage of elderly parent",
+   "keywords2": [
+    "new friend controlling elderly mother",
+    "elderly mom new friend on bank account",
+    "signs someone is grooming an elderly person"
+   ],
+   "decoder": [
+    "love-bombing",
+    "gatekeeper-grooming",
+    "rescuer-positioning"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-isolating-child",
+   "part": "iii",
+   "n": 21,
+   "title": "The isolating child",
+   "minutes": 7,
+   "keyword": "sibling isolating elderly parent",
+   "keywords2": [
+    "sister won't let me see my mom",
+    "brother keeping dad from family",
+    "what to do when a sibling isolates a parent"
+   ],
+   "decoder": [
+    "gatekeeping",
+    "triangulation",
+    "flying-monkeys-proxy-recruitment"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "romance-later",
+   "part": "iii",
+   "n": 22,
+   "title": "Romance, later",
+   "minutes": 8,
+   "keyword": "elderly parent new partner money",
+   "keywords2": [
+    "elderly father marrying younger woman",
+    "prenup for second marriage later in life",
+    "does remarriage affect inheritance"
+   ],
+   "decoder": [
+    "premature-exclusivity",
+    "future-faking"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-spouse-when-its-always-been-like-this",
+   "part": "iii",
+   "n": 23,
+   "title": "The spouse, when it's always been like this",
+   "minutes": 7,
+   "keyword": "elderly spouse financial abuse",
+   "keywords2": [
+    "dad controls all my mom's money",
+    "financial abuse in elderly marriage",
+    "domestic violence older adults help"
+   ],
+   "decoder": [
+    "financial-control",
+    "financial-dependence-by-design",
+    "intimidation"
+   ],
+   "heavy": true
+  },
+  {
+   "slug": "the-carer",
+   "part": "iv",
+   "n": 24,
+   "title": "The paid caregiver",
+   "minutes": 7,
+   "keyword": "caregiver stealing from elderly parent",
+   "keywords2": [
+    "home health aide stole from my mother",
+    "signs a caregiver is stealing money",
+    "caregiver asking elderly parent for loans"
+   ],
+   "decoder": [
+    "favor-debt",
+    "rescuer-positioning",
+    "forced-dependency"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "care-that-became-control",
+   "part": "iv",
+   "n": 25,
+   "title": "Care that became control",
+   "minutes": 7,
+   "keyword": "controlling caregiver elderly",
+   "keywords2": [
+    "caregiver won't let me talk to my mom",
+    "signs of a controlling caregiver",
+    "caregiver making decisions for elderly parent"
+   ],
+   "decoder": [
+    "infantilization",
+    "forced-dependency"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-its-exhaustion-rather-than-malice",
+   "part": "iv",
+   "n": 26,
+   "title": "When it's exhaustion rather than malice",
+   "minutes": 7,
+   "keyword": "caregiver burnout neglect",
+   "keywords2": [
+    "sibling caregiver burnout what to do",
+    "respite care for family caregivers",
+    "how to help a burned out caregiver"
+   ],
+   "decoder": [
+    "martyrdom-display",
+    "support-system-exhaustion"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "neglect-which-is-harder-to-see",
+   "part": "iv",
+   "n": 27,
+   "title": "Neglect, which is harder to see",
+   "minutes": 8,
+   "keyword": "signs of elder neglect",
+   "keywords2": [
+    "elderly parent refuses help and living in filth",
+    "self-neglect in elderly parents",
+    "how to report elder neglect"
+   ],
+   "decoder": [
+    "health-sabotage",
+    "willful-blindness-as-complicity"
+   ],
+   "heavy": true
+  },
+  {
+   "slug": "the-professional",
+   "part": "iv",
+   "n": 28,
+   "title": "The professional",
+   "minutes": 7,
+   "keyword": "financial advisor elder abuse",
+   "keywords2": [
+    "is my parent's financial advisor a fiduciary",
+    "annuity sold to elderly parent",
+    "how to check a financial advisor"
+   ],
+   "decoder": [
+    "cognitive-overload",
+    "buried-consent",
+    "halo-effect-exploitation",
+    "manufactured-urgency"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-institution",
+   "part": "iv",
+   "n": 29,
+   "title": "Nursing homes and assisted living",
+   "minutes": 7,
+   "keyword": "nursing home financial abuse",
+   "keywords2": [
+    "do I have to sign as responsible party nursing home",
+    "nursing home arbitration agreement",
+    "items missing from nursing home room"
+   ],
+   "decoder": [
+    "structural-underfunding",
+    "institutional-betrayal"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-paperwork-that-appeared",
+   "part": "v",
+   "n": 30,
+   "title": "The paperwork that appeared",
+   "minutes": 6,
+   "keyword": "elderly parent signed papers",
+   "keywords2": [
+    "elderly parent signed documents without understanding",
+    "how to ask parent about papers they signed",
+    "right to cancel home equity loan 3 days"
+   ],
+   "decoder": [
+    "lying-by-omission-gaslighting-by-omission",
+    "buried-consent"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "undue-influence",
+   "part": "v",
+   "n": 31,
+   "title": "Undue influence",
+   "minutes": 6,
+   "keyword": "undue influence elderly",
+   "keywords2": [
+    "what is undue influence",
+    "signs of undue influence elderly",
+    "undue influence vs persuasion"
+   ],
+   "decoder": [
+    "isolation",
+    "gatekeeper-grooming"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-will-that-changed",
+   "part": "v",
+   "n": 32,
+   "title": "The will that changed",
+   "minutes": 7,
+   "keyword": "elderly parent changed will",
+   "keywords2": [
+    "contesting a will undue influence",
+    "deadline to contest a will",
+    "can my parent change their will"
+   ],
+   "decoder": [
+    "revisionist-history",
+    "gatekeeper-grooming"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "property-and-the-deed",
+   "part": "v",
+   "n": 33,
+   "title": "Property and the deed",
+   "minutes": 7,
+   "keyword": "elderly parent deed transfer",
+   "keywords2": [
+    "how to check who owns a property county",
+    "quitclaim deed elderly parent",
+    "property fraud alert county"
+   ],
+   "decoder": [
+    "deniable-authorization",
+    "done-deal-framing"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "joint-accounts-and-beneficiary-changes",
+   "part": "v",
+   "n": 34,
+   "title": "Joint accounts and beneficiary changes",
+   "minutes": 6,
+   "keyword": "joint account elderly parent",
+   "keywords2": [
+    "caregiver added to elderly parent's bank account",
+    "joint account vs convenience signer",
+    "payable on death vs joint account",
+    "beneficiary changed on parent's account"
+   ],
+   "decoder": [
+    "financial-enmeshment"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "gifts-loans-and-the-line-between-them",
+   "part": "v",
+   "n": 35,
+   "title": "Gifts, loans, and the line between them",
+   "minutes": 7,
+   "keyword": "elderly parent giving money away",
+   "keywords2": [
+    "is it a gift or a loan elderly parent",
+    "medicaid look back gifts to family",
+    "family loan agreement parent",
+    "gift tax limit 2026"
+   ],
+   "decoder": [
+    "loan-sharking-gifts",
+    "favor-debt"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "pensions-and-equity-release",
+   "part": "v",
+   "n": 36,
+   "title": "Reverse mortgages, annuities and retirement money",
+   "minutes": 7,
+   "keyword": "reverse mortgage scam elderly",
+   "keywords2": [
+    "is a reverse mortgage a good idea for my parents",
+    "hecm counseling",
+    "annuity sold to elderly parent",
+    "pension advance scam"
+   ],
+   "decoder": [
+    "manufactured-urgency",
+    "cognitive-overload",
+    "half-truth-framing"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "capacity-and-the-fight-over-it",
+   "part": "vi",
+   "n": 37,
+   "title": "Capacity, and the fight over it",
+   "minutes": 8,
+   "keyword": "mental capacity elderly parent",
+   "keywords2": [
+    "can my elderly parent make their own financial decisions",
+    "signs elderly parent cannot manage finances",
+    "who decides if a parent has capacity"
+   ],
+   "decoder": [
+    "labeling-as-identity-warfare",
+    "infantilization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-its-dementia-and-not-a-choice",
+   "part": "vi",
+   "n": 38,
+   "title": "When it's dementia and not a choice",
+   "minutes": 6,
+   "keyword": "dementia financial abuse",
+   "keywords2": [
+    "early signs of dementia money problems",
+    "dementia and paying bills",
+    "how to get elderly parent tested for dementia"
+   ],
+   "decoder": [
+    "gaslighting",
+    "cognitive-overload"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "why-they-defend-the-scammer",
+   "part": "vi",
+   "n": 39,
+   "title": "Why they defend the scammer",
+   "minutes": 6,
+   "keyword": "parent defends scammer",
+   "keywords2": [
+    "how to convince my mom she is being scammed",
+    "my dad won't believe it's a scam",
+    "elderly parent won't stop sending money to scammer"
+   ],
+   "decoder": [
+    "manufactured-intimacy",
+    "sunk-cost-exploitation",
+    "commitment-traps-foot-in-the-door",
+    "isolation",
+    "intermittent-reinforcement-push-pull",
+    "trauma-bonding"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-shame-that-hides-the-loss",
+   "part": "vi",
+   "n": 40,
+   "title": "The shame that hides the loss",
+   "minutes": 6,
+   "keyword": "elderly scam victims ashamed",
+   "keywords2": [
+    "my mom hid that she lost money to a scam",
+    "how to help a parent who was scammed",
+    "elderly scam victim depression"
+   ],
+   "decoder": [
+    "shame-installation",
+    "silence-installation"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "talking-to-your-parent-without-taking-their-dignity",
+   "part": "vii",
+   "n": 41,
+   "title": "Talking to your parent without taking their dignity",
+   "minutes": 9,
+   "keyword": "talk to elderly parent about scam",
+   "keywords2": [
+    "how to talk to elderly parent about money",
+    "how to tell my mom she is being scammed",
+    "talking to aging parents about finances"
+   ],
+   "decoder": [
+    "frame-control-false-framing"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "talking-to-your-sibling",
+   "part": "vii",
+   "n": 42,
+   "title": "Talking to your sibling, and when the family splits",
+   "minutes": 7,
+   "keyword": "siblings disagree elderly parent money",
+   "keywords2": [
+    "sibling taking advantage of elderly parent",
+    "family meeting about aging parents",
+    "elder mediation for siblings"
+   ],
+   "decoder": [
+    "scapegoating",
+    "divide-and-conquer"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "documentation",
+   "part": "vii",
+   "n": 43,
+   "title": "Documentation",
+   "minutes": 7,
+   "keyword": "document elder financial abuse",
+   "keywords2": [
+    "how to document elder abuse",
+    "is it legal to record my parent's phone calls",
+    "evidence of elder financial abuse"
+   ],
+   "decoder": [
+    "infantilization",
+    "revisionist-history",
+    "record-erasure"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "a-second-opinion-that-isnt-the-familys",
+   "part": "vii",
+   "n": 44,
+   "title": "A second opinion that isn't the family's",
+   "minutes": 6,
+   "keyword": "second opinion elderly parent decisions",
+   "keywords2": [
+    "geriatric care manager",
+    "geriatric assessment for elderly parent",
+    "who can evaluate my parent's decision making"
+   ],
+   "decoder": [
+    "infantilization",
+    "false-consensus-social-proof-pressure"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-the-intervention-fails",
+   "part": "vii",
+   "n": 45,
+   "title": "When the intervention fails",
+   "minutes": 6,
+   "keyword": "elderly parent won't listen scam",
+   "keywords2": [
+    "parent won't believe they're being scammed",
+    "mom still talking to scammer after we warned her",
+    "second conversation with parent about scam"
+   ],
+   "decoder": [
+    "silence-installation",
+    "hoovering-relief-bait"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "if-they-choose-to-stay",
+   "part": "vii",
+   "n": 46,
+   "title": "If they choose to stay",
+   "minutes": 8,
+   "keyword": "parent won't stop sending money to scammer",
+   "keywords2": [
+    "limit elderly parent's bank withdrawals",
+    "can I stop my mom from sending money to a scammer",
+    "dignity of risk elderly"
+   ],
+   "decoder": [
+    "intimidation",
+    "financial-dependence-by-design"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-you-have-to-act-against-their-wishes",
+   "part": "vii",
+   "n": 47,
+   "title": "When you have to act against their wishes",
+   "minutes": 8,
+   "keyword": "protect elderly parent against their will",
+   "keywords2": [
+    "can I take over my parent's finances",
+    "elderly parent refuses help what can I do",
+    "adult protective services against parent's wishes"
+   ],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "following-it",
+   "part": "viii",
+   "n": 48,
+   "title": "Following the money",
+   "minutes": 7,
+   "keyword": "track elderly parent's money",
+   "keywords2": [
+    "how to monitor elderly parent's bank account",
+    "view only access to parent's bank account",
+    "managing elderly parent's finances from a distance"
+   ],
+   "decoder": [
+    "monitoring-surveillance",
+    "information-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-to-freeze-first",
+   "part": "viii",
+   "n": 49,
+   "title": "What to freeze first",
+   "minutes": 6,
+   "keyword": "freeze elderly parent's accounts",
+   "keywords2": [
+    "how to freeze elderly parent's credit",
+    "someone opened a credit card in my elderly parent's name",
+    "credit freeze vs fraud alert"
+   ],
+   "decoder": [
+    "account-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "protections-to-set-up-now",
+   "part": "viii",
+   "n": 50,
+   "title": "Protections to set up now, while your parent is well",
+   "minutes": 6,
+   "keyword": "protect elderly parent from scams",
+   "keywords2": [
+    "trusted contact person",
+    "how to protect aging parents from financial scams",
+    "informed delivery for elderly parent"
+   ],
+   "decoder": [
+    "social-engineering"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "banks",
+   "part": "viii",
+   "n": 51,
+   "title": "Banks and brokers: what they can stop",
+   "minutes": 6,
+   "keyword": "can a bank stop elder financial abuse",
+   "keywords2": [
+    "can a bank stop an elderly person from withdrawing money",
+    "senior safe act",
+    "finra rule 2165 temporary hold"
+   ],
+   "decoder": [
+    "policy-as-proof",
+    "closed-loop-appeals"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "power-of-attorney",
+   "part": "viii",
+   "n": 52,
+   "title": "Power of attorney",
+   "minutes": 7,
+   "keyword": "power of attorney elderly parent",
+   "keywords2": [
+    "how to get power of attorney for elderly parent",
+    "durable power of attorney",
+    "power of attorney agent duties"
+   ],
+   "decoder": [
+    "deniable-authorization",
+    "financial-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-the-power-of-attorney-is-abused",
+   "part": "viii",
+   "n": 53,
+   "title": "When the power of attorney is abused",
+   "minutes": 6,
+   "keyword": "power of attorney abuse",
+   "keywords2": [
+    "sibling abusing power of attorney",
+    "how to revoke power of attorney",
+    "power of attorney accounting request"
+   ],
+   "decoder": [
+    "financial-control",
+    "confidentiality-as-weapon",
+    "lying-by-omission-gaslighting-by-omission"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "when-money-has-already-gone",
+   "part": "viii",
+   "n": 54,
+   "title": "When money has already gone",
+   "minutes": 8,
+   "keyword": "elderly parent lost money to scam",
+   "keywords2": [
+    "can you get money back from a scammer",
+    "bank refund after scam",
+    "regulation e unauthorized transfer"
+   ],
+   "decoder": [
+    "shame-installation",
+    "sunk-cost-exploitation"
+   ],
+   "heavy": true
+  },
+  {
+   "slug": "recovery-scams",
+   "part": "viii",
+   "n": 55,
+   "title": "Recovery scams",
+   "minutes": 6,
+   "keyword": "recovery scam",
+   "keywords2": [
+    "fund recovery scam",
+    "fbi recovery scam warning",
+    "someone says they can recover my scam money"
+   ],
+   "decoder": [
+    "target-selection",
+    "credential-costuming",
+    "sunk-cost-exploitation"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "where-to-check",
+   "part": "ix",
+   "n": 56,
+   "title": "Where to check the rules in your parent's state",
+   "minutes": 6,
+   "keyword": "elder abuse laws by state",
+   "keywords2": [
+    "elder abuse laws by state",
+    "state attorney general elder fraud",
+    "find state securities regulator"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "adult-protective-services",
+   "part": "ix",
+   "n": 57,
+   "title": "Adult Protective Services",
+   "minutes": 7,
+   "keyword": "adult protective services",
+   "keywords2": [
+    "what happens when you call aps",
+    "how to report elder financial abuse",
+    "can aps force someone into a nursing home"
+   ],
+   "decoder": [
+    "intimidation",
+    "diffusion-of-responsibility",
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "reporting-a-scam",
+   "part": "ix",
+   "n": 58,
+   "title": "Reporting a scam, and where it goes",
+   "minutes": 6,
+   "keyword": "report elder fraud",
+   "keywords2": [
+    "where to report elder fraud",
+    "national elder fraud hotline",
+    "report scam to ic3"
+   ],
+   "decoder": [
+    "institutional-betrayal"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "when-police-are-the-right-call",
+   "part": "ix",
+   "n": 59,
+   "title": "When police are the right call",
+   "minutes": 7,
+   "keyword": "call police elder financial abuse",
+   "keywords2": [
+    "is elder financial abuse a crime",
+    "police say it's a civil matter",
+    "elder exploitation felony"
+   ],
+   "decoder": [
+    "legal-administrative-threats",
+    "intimidation"
+   ],
+   "heavy": true
+  },
+  {
+   "slug": "care-home-complaints",
+   "part": "ix",
+   "n": 60,
+   "title": "Nursing home complaints and the long-term care ombudsman",
+   "minutes": 6,
+   "keyword": "nursing home complaint ombudsman",
+   "keywords2": [
+    "how to file a nursing home complaint",
+    "long-term care ombudsman",
+    "nursing home retaliation for complaints"
+   ],
+   "decoder": [
+    "closed-loop-appeals",
+    "institutional-betrayal"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "finding-an-elder-law-attorney",
+   "part": "ix",
+   "n": 61,
+   "title": "Finding an elder law attorney, including free help",
+   "minutes": 6,
+   "keyword": "elder law attorney",
+   "keywords2": [
+    "free elder law attorney",
+    "legal aid for seniors",
+    "certified elder law attorney"
+   ],
+   "decoder": [
+    "process-exhaustion"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "capacity-assessments",
+   "part": "x",
+   "n": 62,
+   "title": "Capacity assessments",
+   "minutes": 7,
+   "keyword": "capacity assessment elderly",
+   "keywords2": [
+    "how to get a capacity evaluation for elderly parent",
+    "financial capacity assessment",
+    "neuropsychological evaluation elderly parent"
+   ],
+   "decoder": [
+    "labeling-as-identity-warfare"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "less-restrictive-alternatives",
+   "part": "x",
+   "n": 63,
+   "title": "Less restrictive alternatives, and supported decision-making",
+   "minutes": 6,
+   "keyword": "alternatives to guardianship",
+   "keywords2": [
+    "supported decision making",
+    "least restrictive alternative guardianship",
+    "supported decision making agreement"
+   ],
+   "decoder": [
+    "i-know-best-paternalism-velvet-glove-control",
+    "choice-restriction"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "guardianship-and-conservatorship",
+   "part": "x",
+   "n": 64,
+   "title": "Guardianship and conservatorship",
+   "minutes": 8,
+   "keyword": "guardianship vs conservatorship",
+   "keywords2": [
+    "how to get guardianship of elderly parent",
+    "conservatorship vs guardianship",
+    "emergency guardianship elderly parent"
+   ],
+   "decoder": [
+    "choice-restriction"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-guardianship-is-the-abuse",
+   "part": "x",
+   "n": 65,
+   "title": "When guardianship is the abuse",
+   "minutes": 6,
+   "keyword": "guardianship abuse",
+   "keywords2": [
+    "how to remove a guardian",
+    "report guardian abuse to court",
+    "restoration of rights guardianship"
+   ],
+   "decoder": [
+    "isolation",
+    "process-exhaustion",
+    "legal-abuse"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "representative-payee-and-va-fiduciary",
+   "part": "x",
+   "n": 66,
+   "title": "Representative payees and VA fiduciaries",
+   "minutes": 6,
+   "keyword": "social security representative payee",
+   "keywords2": [
+    "how to become representative payee for my mother",
+    "VA fiduciary for elderly parent",
+    "report representative payee misuse"
+   ],
+   "decoder": [
+    "financial-control"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "am-i-the-one-benefiting",
+   "part": "xi",
+   "n": 67,
+   "title": "Am I the one benefiting?",
+   "minutes": 8,
+   "keyword": "am I taking advantage of my parent",
+   "keywords2": [
+    "am I taking advantage of my elderly parent",
+    "using elderly parent's money for myself",
+    "joint account with mom using her money"
+   ],
+   "decoder": [
+    "rescuer-positioning",
+    "moral-licensing-strategic-philanthropy"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "paying-a-family-caregiver",
+   "part": "xi",
+   "n": 68,
+   "title": "Paying yourself as the family caregiver",
+   "minutes": 6,
+   "keyword": "paying a family caregiver",
+   "keywords2": [
+    "can I get paid for taking care of my mom",
+    "personal care agreement",
+    "caregiver agreement Medicaid",
+    "taxes on paying a family caregiver"
+   ],
+   "decoder": [
+    "martyrdom-display",
+    "demand-for-gratitude"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "if-youre-the-one-being-investigated",
+   "part": "xi",
+   "n": 69,
+   "title": "If you're the one being investigated",
+   "minutes": 6,
+   "keyword": "accused of elder financial abuse",
+   "keywords2": [
+    "APS is investigating me for my mother",
+    "accused of elder abuse by sibling",
+    "what to do if APS contacts you"
+   ],
+   "decoder": [
+    "preemptive-accusation-complaint-weaponization",
+    "vague-allegations-with-high-consequences"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "looking-after-yourself-in-this",
+   "part": "xii",
+   "n": 70,
+   "title": "Looking after yourself in this",
+   "minutes": 6,
+   "keyword": "caregiver stress adult child",
+   "keywords2": [
+    "how to cope with parent being scammed",
+    "caregiver burnout adult child",
+    "FMLA leave to care for parent"
+   ],
+   "decoder": [
+    "support-system-exhaustion"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "after-it-stops",
+   "part": "xii",
+   "n": 71,
+   "title": "After it stops",
+   "minutes": 6,
+   "keyword": "after elder financial abuse",
+   "keywords2": [
+    "mom misses the scammer",
+    "grieving a romance scammer",
+    "scammer contacting again after scam"
+   ],
+   "decoder": [
+    "hoovering-relief-bait",
+    "trauma-bonding"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "when-they-die-and-the-fight-begins",
+   "part": "xii",
+   "n": 72,
+   "title": "When they die and the fight begins",
+   "minutes": 7,
+   "keyword": "siblings fighting over inheritance",
+   "keywords2": [
+    "contesting a will undue influence",
+    "executor accounting to beneficiaries",
+    "can an abuser inherit from victim"
+   ],
+   "decoder": [
+    "revisionist-history",
+    "smear-campaigns"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-a-good-arrangement-actually-looks-like",
+   "part": "xii",
+   "n": 73,
+   "title": "What a good arrangement looks like",
+   "minutes": 7,
+   "keyword": "managing elderly parent's finances",
+   "keywords2": [
+    "how to help aging parent with finances",
+    "family meeting about parent's finances",
+    "healthy financial arrangement aging parent"
+   ],
+   "decoder": [
+    "information-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-this-book-might-have-wrong",
+   "part": "back",
+   "n": 74,
+   "title": "What this book might have wrong",
+   "minutes": 7,
+   "keyword": "",
+   "keywords2": [
+    "elder financial abuse statistics accuracy",
+    "is elder fraud underreported",
+    "elder abuse autonomy vs protection"
+   ],
+   "decoder": [
+    "labeling-as-identity-warfare",
+    "i-know-best-paternalism-velvet-glove-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "terms-and-who-coined-them",
+   "part": "back",
+   "n": 75,
+   "title": "Terms and who coined them",
+   "minutes": 6,
+   "keyword": "elder abuse terms",
+   "keywords2": [
+    "undue influence definition",
+    "elder financial exploitation definition",
+    "pig butchering meaning",
+    "what is a trusted contact person"
+   ],
+   "decoder": [
+    "choice-restriction",
+    "gaslighting",
+    "sunk-cost-exploitation",
+    "trauma-bonding"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "for-professionals",
+   "part": "back",
+   "n": 76,
+   "title": "For professionals",
+   "minutes": 3,
+   "keyword": "elder financial exploitation guide for professionals",
+   "keywords2": [
+    "elder abuse resource for APS workers",
+    "elder fraud handout for clinics",
+    "how to cite The Slow Take"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  }
+ ]
+}

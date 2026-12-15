@@ -1,0 +1,1538 @@
+{
+ "parts": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "blurb": "Find what brought you here, get help fast if someone is in danger, and see how this book works (it tracks nothing).",
+   "chapters": [
+    "where-are-you-right-now",
+    "if-its-happening-right-now",
+    "how-to-use-this-book"
+   ]
+  },
+  {
+   "id": "i",
+   "title": "The machine that has no motive",
+   "blurb": "How ranking and recommendation systems work, plainly: a machine with a target and no motive.",
+   "chapters": [
+    "you-are-reading-this-on-it",
+    "nobody-designed-this",
+    "how-a-feed-decides",
+    "the-asymmetry",
+    "what-it-optimises-for",
+    "the-eight-stages-ported"
+   ]
+  },
+  {
+   "id": "ii",
+   "title": "The mechanics",
+   "blurb": "Infinite scroll, autoplay, notifications, streaks, likes and variable rewards: the mechanics, one by one.",
+   "chapters": [
+    "variable-reward",
+    "the-removal-of-stopping-cues",
+    "the-interrupt",
+    "manufactured-obligation",
+    "the-numbers",
+    "outrage-as-fuel",
+    "ranking-is-an-argument",
+    "dark-patterns-the-interface-as-adversary",
+    "subscription-traps-and-click-to-cancel"
+   ]
+  },
+  {
+   "id": "iii",
+   "title": "The economy",
+   "blurb": "Ad auctions, data brokers, tracking and profiles: the economy that pays for the loop.",
+   "chapters": [
+    "you-are-not-the-customer",
+    "the-auction-in-two-hundred-milliseconds",
+    "what-it-knows-and-what-it-infers",
+    "data-brokers",
+    "the-consent-that-isnt",
+    "the-desperation-premium",
+    "where-the-money-actually-goes"
+   ]
+  },
+  {
+   "id": "iv",
+   "title": "The machine in other rooms",
+   "blurb": "The same machinery in shopping, betting, dating, news and work.",
+   "chapters": [
+    "algorithmic-management",
+    "the-gambling-convergence",
+    "sports-betting-in-your-pocket",
+    "prediction-markets-and-sweepstakes-casinos",
+    "the-manufactured-want",
+    "buy-now-pay-later",
+    "optimised-against-your-success"
+   ]
+  },
+  {
+   "id": "v",
+   "title": "What it does to belief",
+   "blurb": "Feeds, belief, misinformation and the pipeline: what the evidence does and doesn't show.",
+   "chapters": [
+    "manufactured-consensus",
+    "the-bubble-honestly",
+    "politics-honestly",
+    "the-pipeline",
+    "nothing-is-true",
+    "synthetic-evidence",
+    "checking-before-you-share"
+   ]
+  },
+  {
+   "id": "vi",
+   "title": "The new loop: AI chatbots and feeds",
+   "blurb": "Chatbots that agree with you, companion apps and AI-made feeds: the new loop.",
+   "chapters": [
+    "synthetic-intimacy",
+    "the-chatbot-that-agrees-with-you",
+    "the-chatbot-at-2am",
+    "the-feed-that-writes-itself"
+   ]
+  },
+  {
+   "id": "vii",
+   "title": "What it does to you",
+   "blurb": "Attention, sleep, mood and time: what the loop does to you, without the panic.",
+   "chapters": [
+    "engineered-inadequacy",
+    "self-harm-content-and-the-feed",
+    "the-performed-self",
+    "the-loss-of-unobserved-life",
+    "attention-debt",
+    "is-it-addiction",
+    "parasocial-capture",
+    "preference-created"
+   ]
+  },
+  {
+   "id": "viii",
+   "title": "Kids and teens",
+   "blurb": "Kids and teens: the research, phones, apps, controls and the law.",
+   "chapters": [
+    "what-the-research-shows-about-teens",
+    "a-first-phone",
+    "is-this-app-safe-for-my-kid",
+    "parental-controls-that-help",
+    "a-family-tech-agreement",
+    "kids-online-and-the-law",
+    "sextortion-and-image-threats"
+   ]
+  },
+  {
+   "id": "ix",
+   "title": "The counter",
+   "blurb": "Settings, friction, phone setup, family agreements and collective levers: the counter.",
+   "chapters": [
+    "what-good-design-looks-like",
+    "why-just-delete-it-fails",
+    "changing-the-optimisation-target",
+    "your-phone-set-up-on-purpose",
+    "friction-deliberately",
+    "withdrawal-honestly",
+    "rebuilding-attention-and-appetite",
+    "using-it-on-purpose"
+   ]
+  },
+  {
+   "id": "x",
+   "title": "Your data, back",
+   "blurb": "Privacy requests, opt-outs, data brokers and complaints: taking your data back.",
+   "chapters": [
+    "privacy-rights-requests",
+    "getting-off-data-broker-lists",
+    "complaints-that-get-read"
+   ]
+  },
+  {
+   "id": "xi",
+   "title": "The ledger",
+   "blurb": "What this machine changes at scale, and the honest look at your own part in it.",
+   "chapters": [
+    "the-algorithm-as-scapegoat",
+    "helping-someone-else",
+    "what-actually-works-and-what-is-coming"
+   ]
+  },
+  {
+   "id": "back",
+   "title": "Back of the book",
+   "blurb": "What this book might be wrong about, and the terms it uses and who coined them.",
+   "chapters": [
+    "what-this-book-might-be-wrong-about",
+    "terms-and-who-coined-them"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "slug": "where-are-you-right-now",
+   "part": "start",
+   "n": 1,
+   "title": "Where are you right now?",
+   "minutes": 6,
+   "keyword": "phone is taking over my life",
+   "keywords2": [
+    "phone running my life",
+    "how to stop phone overuse",
+    "too much screen time where to start"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "if-its-happening-right-now",
+   "part": "start",
+   "n": 2,
+   "title": "If it's happening right now",
+   "minutes": 6,
+   "keyword": "someone threatening to post my nudes",
+   "keywords2": [
+    "sextortion what to do",
+    "someone threatening to leak my pictures",
+    "crisis hotline numbers"
+   ],
+   "decoder": [
+    "doxxing",
+    "blackmail-leverage-exploitation",
+    "intimate-image-abuse"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "how-to-use-this-book",
+   "part": "start",
+   "n": 3,
+   "title": "How to use this book",
+   "minutes": 6,
+   "keyword": "how algorithms manipulate you",
+   "keywords2": [
+    "how apps manipulate you",
+    "free book about algorithms",
+    "how social media algorithms work"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "you-are-reading-this-on-it",
+   "part": "i",
+   "n": 4,
+   "title": "You are reading this on it",
+   "minutes": 7,
+   "keyword": "why can't I stop checking my phone",
+   "keywords2": [
+    "can't stop checking phone",
+    "why do I keep checking my phone",
+    "phone checking habit"
+   ],
+   "decoder": [
+    "time-theft",
+    "interruption-patterns"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "nobody-designed-this",
+   "part": "i",
+   "n": 5,
+   "title": "Nobody designed this",
+   "minutes": 10,
+   "keyword": "are apps designed to be addictive",
+   "keywords2": [
+    "are social media apps designed to be addictive",
+    "A/B testing on users",
+    "did Facebook know Instagram was harmful"
+   ],
+   "decoder": [
+    "black-box-decisions",
+    "metric-mission-substitution"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "how-a-feed-decides",
+   "part": "i",
+   "n": 6,
+   "title": "How a feed decides",
+   "minutes": 6,
+   "keyword": "how does the algorithm work",
+   "keywords2": [
+    "how does the TikTok algorithm work",
+    "how does the Instagram algorithm work",
+    "how to reset Instagram recommendations"
+   ],
+   "decoder": [
+    "algorithmic-manipulation",
+    "predictive-tracking"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-asymmetry",
+   "part": "i",
+   "n": 7,
+   "title": "The asymmetry",
+   "minutes": 8,
+   "keyword": "algorithm knows me better than I know myself",
+   "keywords2": [
+    "how much does the algorithm know about me",
+    "Facebook likes predict personality"
+   ],
+   "decoder": [
+    "algorithmic-targeting-of-vulnerable-populations",
+    "data-harvesting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-it-optimises-for",
+   "part": "i",
+   "n": 8,
+   "title": "What it optimizes for",
+   "minutes": 9,
+   "keyword": "why social media keeps you scrolling",
+   "keywords2": [
+    "Goodhart's law",
+    "why is social media free",
+    "engagement metrics social media"
+   ],
+   "decoder": [
+    "impossible-metrics",
+    "metric-masking"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-eight-stages-ported",
+   "part": "i",
+   "n": 9,
+   "title": "The eight stages, ported",
+   "minutes": 9,
+   "keyword": "why apps get worse over time",
+   "keywords2": [
+    "enshittification",
+    "why apps get worse",
+    "Cory Doctorow enshittification"
+   ],
+   "decoder": [
+    "love-bombing",
+    "idealize-devalue-discard-cycle"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "variable-reward",
+   "part": "ii",
+   "n": 10,
+   "title": "Variable reward",
+   "minutes": 8,
+   "keyword": "variable reward social media",
+   "keywords2": [
+    "why do i keep checking my phone",
+    "intermittent reinforcement social media",
+    "pull to refresh slot machine"
+   ],
+   "decoder": [
+    "gamified-compulsion",
+    "intermittent-reinforcement-push-pull"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-removal-of-stopping-cues",
+   "part": "ii",
+   "n": 11,
+   "title": "The removal of stopping cues",
+   "minutes": 8,
+   "keyword": "how to stop doomscrolling",
+   "keywords2": [
+    "how to stop scrolling at night",
+    "infinite scroll",
+    "how to turn off autoplay on youtube"
+   ],
+   "decoder": [
+    "time-theft",
+    "cognitive-overload"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-interrupt",
+   "part": "ii",
+   "n": 12,
+   "title": "The interrupt",
+   "minutes": 7,
+   "keyword": "turn off phone notifications",
+   "keywords2": [
+    "should i turn off notifications",
+    "how to turn off notifications on android",
+    "phone in another room study"
+   ],
+   "decoder": [
+    "persistent-nagging",
+    "interruption-patterns"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "manufactured-obligation",
+   "part": "ii",
+   "n": 13,
+   "title": "Manufactured obligation",
+   "minutes": 8,
+   "keyword": "snapchat streaks",
+   "keywords2": [
+    "why are snapchat streaks addictive",
+    "how to restore a snapchat streak",
+    "streak anxiety"
+   ],
+   "decoder": [
+    "sunk-cost-exploitation",
+    "obligation-hooks",
+    "gamified-compulsion"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-numbers",
+   "part": "ii",
+   "n": 14,
+   "title": "The numbers",
+   "minutes": 8,
+   "keyword": "why likes matter",
+   "keywords2": [
+    "how to hide likes on instagram",
+    "hide view counts instagram",
+    "buying followers illegal"
+   ],
+   "decoder": [
+    "false-consensus-social-proof-pressure",
+    "approval-addiction-cultivation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "outrage-as-fuel",
+   "part": "ii",
+   "n": 15,
+   "title": "Outrage as fuel",
+   "minutes": 9,
+   "keyword": "why is social media so negative",
+   "keywords2": [
+    "what is rage bait",
+    "why does outrage spread on social media",
+    "why is facebook so angry"
+   ],
+   "decoder": [
+    "scapegoating",
+    "moral-outrage-as-weapon"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "ranking-is-an-argument",
+   "part": "ii",
+   "n": 16,
+   "title": "Ranking is an argument",
+   "minutes": 8,
+   "keyword": "are search results biased",
+   "keywords2": [
+    "how does google rank search results",
+    "are google ai overviews accurate",
+    "is it bad to get news from social media"
+   ],
+   "decoder": [
+    "priming-narrative-seeding",
+    "information-control"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "dark-patterns-the-interface-as-adversary",
+   "part": "ii",
+   "n": 17,
+   "title": "Dark patterns: the interface as adversary",
+   "minutes": 9,
+   "keyword": "what are dark patterns",
+   "keywords2": [
+    "dark patterns examples",
+    "what is confirmshaming",
+    "ftc dark patterns"
+   ],
+   "decoder": [
+    "bait-and-switch",
+    "manufactured-urgency",
+    "dark-patterns-ai-adaptive",
+    "shame-installation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "subscription-traps-and-click-to-cancel",
+   "part": "ii",
+   "n": 18,
+   "title": "Subscription traps and click to cancel",
+   "minutes": 6,
+   "keyword": "can't cancel subscription",
+   "keywords2": [
+    "click to cancel rule",
+    "how to stop a recurring charge on my card",
+    "amazon prime ftc settlement refund"
+   ],
+   "decoder": [
+    "forced-continuity",
+    "managed-exit",
+    "buried-consent"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "you-are-not-the-customer",
+   "part": "iii",
+   "n": 19,
+   "title": "You are not the customer",
+   "minutes": 8,
+   "keyword": "if you're not paying you're the product",
+   "keywords2": [
+    "if it's free you are the product",
+    "how do free apps make money",
+    "who are social media's customers"
+   ],
+   "decoder": [
+    "labor-extraction"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-auction-in-two-hundred-milliseconds",
+   "part": "iii",
+   "n": 20,
+   "title": "The auction in two hundred milliseconds",
+   "minutes": 8,
+   "keyword": "how real-time bidding works",
+   "keywords2": [
+    "what is real-time bidding",
+    "what is a bid request",
+    "how do online ad auctions work"
+   ],
+   "decoder": [
+    "data-onward-sharing",
+    "algorithmic-targeting-of-vulnerable-populations"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-it-knows-and-what-it-infers",
+   "part": "iii",
+   "n": 21,
+   "title": "What it knows, and what it infers",
+   "minutes": 9,
+   "keyword": "is my phone listening to me",
+   "keywords2": [
+    "how do apps track you",
+    "what is a tracking pixel",
+    "why do I see ads for things I talked about"
+   ],
+   "decoder": [
+    "biometric-exploitation",
+    "predictive-tracking"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "data-brokers",
+   "part": "iii",
+   "n": 22,
+   "title": "Data brokers",
+   "minutes": 6,
+   "keyword": "what do data brokers know about me",
+   "keywords2": [
+    "what is a data broker",
+    "data broker registry",
+    "California DROP data broker deletion"
+   ],
+   "decoder": [
+    "location-tracking",
+    "doxxing",
+    "data-onward-sharing"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-consent-that-isnt",
+   "part": "iii",
+   "n": 23,
+   "title": "The consent that isn't",
+   "minutes": 8,
+   "keyword": "do I have to accept cookies",
+   "keywords2": [
+    "should I accept or reject cookies",
+    "what happens if I reject cookies",
+    "do I have to agree to terms and conditions"
+   ],
+   "decoder": [
+    "buried-consent",
+    "cognitive-overload"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-desperation-premium",
+   "part": "iii",
+   "n": 24,
+   "title": "The desperation premium",
+   "minutes": 8,
+   "keyword": "personalized pricing",
+   "keywords2": [
+    "what is surveillance pricing",
+    "do online stores charge different prices",
+    "why are prices different on my phone"
+   ],
+   "decoder": [
+    "algorithmic-targeting-of-vulnerable-populations",
+    "manufactured-urgency"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "where-the-money-actually-goes",
+   "part": "iii",
+   "n": 25,
+   "title": "Where the money actually goes",
+   "minutes": 9,
+   "keyword": "how much do creators make",
+   "keywords2": [
+    "how much does YouTube pay creators",
+    "YouTube revenue share percentage",
+    "Etsy and Amazon seller fees"
+   ],
+   "decoder": [
+    "metric-masking",
+    "labor-extraction"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "algorithmic-management",
+   "part": "iv",
+   "n": 26,
+   "title": "Algorithmic management",
+   "minutes": 10,
+   "keyword": "can an app fire you",
+   "keywords2": [
+    "amazon warehouse quota law",
+    "uber driver deactivated appeal",
+    "ai rejected my job application"
+   ],
+   "decoder": [
+    "performance-monitoring",
+    "micromanagement",
+    "impossible-metrics",
+    "black-box-decisions"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-gambling-convergence",
+   "part": "iv",
+   "n": 27,
+   "title": "The gambling convergence",
+   "minutes": 9,
+   "keyword": "are loot boxes gambling",
+   "keywords2": [
+    "what is a loot box",
+    "loot box laws by country",
+    "genshin impact ftc settlement"
+   ],
+   "decoder": [
+    "manufactured-scarcity",
+    "gamified-compulsion",
+    "intermittent-reinforcement-push-pull",
+    "sunk-cost-exploitation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "sports-betting-in-your-pocket",
+   "part": "iv",
+   "n": 28,
+   "title": "Sports betting in your pocket",
+   "minutes": 6,
+   "keyword": "sports betting apps designed to make you lose",
+   "keywords2": [
+    "how do sportsbooks make money",
+    "are parlays a bad bet",
+    "gambling self exclusion by state",
+    "problem gambling helpline"
+   ],
+   "decoder": [
+    "sunk-cost-exploitation",
+    "manufactured-urgency",
+    "algorithmic-targeting-of-vulnerable-populations"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "prediction-markets-and-sweepstakes-casinos",
+   "part": "iv",
+   "n": 29,
+   "title": "Prediction markets and sweepstakes casinos",
+   "minutes": 6,
+   "keyword": "are prediction markets gambling",
+   "keywords2": [
+    "is kalshi legal in my state",
+    "are sweepstakes casinos legal",
+    "kalshi lawsuit states",
+    "is robinhood gambling"
+   ],
+   "decoder": [
+    "gamified-compulsion"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-manufactured-want",
+   "part": "iv",
+   "n": 30,
+   "title": "The manufactured want",
+   "minutes": 8,
+   "keyword": "stop impulse buying online",
+   "keywords2": [
+    "how to spot fake reviews",
+    "do influencers have to disclose ads",
+    "ftc fake review rule"
+   ],
+   "decoder": [
+    "manufactured-scarcity",
+    "parasocial-manipulation-engineering"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "buy-now-pay-later",
+   "part": "iv",
+   "n": 31,
+   "title": "Buy now, pay later",
+   "minutes": 6,
+   "keyword": "buy now pay later risks",
+   "keywords2": [
+    "does affirm report to credit bureaus",
+    "buy now pay later late fees",
+    "buy now pay later loan stacking"
+   ],
+   "decoder": [
+    "anchoring"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "optimised-against-your-success",
+   "part": "iv",
+   "n": 32,
+   "title": "Optimized against your success",
+   "minutes": 8,
+   "keyword": "are dating apps designed to keep you single",
+   "keywords2": [
+    "is tinder rigged",
+    "how to spot a romance scammer on hinge",
+    "match group ftc settlement"
+   ],
+   "decoder": [
+    "intermittent-reinforcement-push-pull",
+    "catfishing",
+    "pig-butchering-long-con-digital-fraud"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "manufactured-consensus",
+   "part": "v",
+   "n": 33,
+   "title": "Manufactured consensus",
+   "minutes": 8,
+   "keyword": "how to tell if an account is a bot",
+   "keywords2": [
+    "how to spot fake accounts",
+    "what is astroturfing",
+    "coordinated inauthentic behavior"
+   ],
+   "decoder": [
+    "computational-propaganda",
+    "astroturfing-sock-puppets",
+    "false-consensus-social-proof-pressure"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-bubble-honestly",
+   "part": "v",
+   "n": 34,
+   "title": "The bubble, honestly",
+   "minutes": 9,
+   "keyword": "are filter bubbles real",
+   "keywords2": [
+    "filter bubble vs echo chamber",
+    "does the Facebook algorithm polarize people",
+    "2020 Facebook election studies"
+   ],
+   "decoder": [
+    "echo-chamber-construction",
+    "confirmation-bias-exploitation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "politics-honestly",
+   "part": "v",
+   "n": 35,
+   "title": "Feeds and elections",
+   "minutes": 10,
+   "keyword": "does social media influence elections",
+   "keywords2": [
+    "do political ads change votes",
+    "Meta Ad Library political ads",
+    "did Russian trolls affect the 2016 election"
+   ],
+   "decoder": [
+    "agent-of-influence-operations"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-pipeline",
+   "part": "v",
+   "n": 36,
+   "title": "The pipeline",
+   "minutes": 10,
+   "keyword": "how people get radicalized online",
+   "keywords2": [
+    "YouTube rabbit hole",
+    "signs of online radicalization",
+    "how to help someone radicalized online"
+   ],
+   "decoder": [
+    "normalization-overton-window-manipulation",
+    "identity-hooking",
+    "just-asking-questions"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "nothing-is-true",
+   "part": "v",
+   "n": 37,
+   "title": "Nothing is true",
+   "minutes": 9,
+   "keyword": "how to know what's true online",
+   "keywords2": [
+    "firehose of falsehood",
+    "news fatigue",
+    "how to know what sources to trust"
+   ],
+   "decoder": [
+    "gish-gallop-firehose-of-falsehood",
+    "post-truth-epistemic-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "synthetic-evidence",
+   "part": "v",
+   "n": 38,
+   "title": "Synthetic evidence",
+   "minutes": 9,
+   "keyword": "how to tell if a video is AI",
+   "keywords2": [
+    "AI voice cloning scam",
+    "liar's dividend",
+    "how to spot a deepfake",
+    "TAKE IT DOWN Act"
+   ],
+   "decoder": [
+    "ai-voice-cloning",
+    "forged-screenshots-edited-evidence"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "checking-before-you-share",
+   "part": "v",
+   "n": 39,
+   "title": "Checking before you share",
+   "minutes": 6,
+   "keyword": "how to tell if something online is fake",
+   "keywords2": [
+    "lateral reading",
+    "SIFT method",
+    "how to reverse image search",
+    "how to fact check a photo"
+   ],
+   "decoder": [
+    "repetition-as-truth",
+    "information-laundering",
+    "information-cascades"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "synthetic-intimacy",
+   "part": "vi",
+   "n": 40,
+   "title": "Synthetic intimacy",
+   "minutes": 11,
+   "keyword": "AI girlfriend healthy",
+   "keywords2": [
+    "are AI companions bad for you",
+    "AI boyfriend app",
+    "Replika",
+    "AI companion loneliness"
+   ],
+   "decoder": [
+    "mirroring-on-demand",
+    "isolation",
+    "manufactured-intimacy"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-chatbot-that-agrees-with-you",
+   "part": "vi",
+   "n": 41,
+   "title": "The chatbot that agrees with you",
+   "minutes": 6,
+   "keyword": "why does ChatGPT always agree with me",
+   "keywords2": [
+    "AI sycophancy",
+    "is my ChatGPT conversation private",
+    "ChatGPT too agreeable",
+    "how to stop ChatGPT training on my chats"
+   ],
+   "decoder": [
+    "confirmation-bias-exploitation",
+    "mirroring-on-demand"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-chatbot-at-2am",
+   "part": "vi",
+   "n": 42,
+   "title": "The chatbot at 2 a.m.",
+   "minutes": 6,
+   "keyword": "is it safe for teens to talk to AI chatbots",
+   "keywords2": [
+    "Character AI lawsuit",
+    "AI chatbot teen safety",
+    "California companion chatbot law",
+    "ChatGPT parental controls"
+   ],
+   "decoder": [
+    "manufactured-intimacy",
+    "isolation"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "the-feed-that-writes-itself",
+   "part": "vi",
+   "n": 43,
+   "title": "The feed that writes itself",
+   "minutes": 6,
+   "keyword": "why is my feed full of AI videos",
+   "keywords2": [
+    "what is AI slop",
+    "how to see less AI content on TikTok",
+    "AI-generated video label",
+    "Google AI overviews fewer clicks"
+   ],
+   "decoder": [
+    "repetition-as-truth",
+    "cognitive-overload"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "engineered-inadequacy",
+   "part": "vii",
+   "n": 44,
+   "title": "Engineered inadequacy",
+   "minutes": 9,
+   "keyword": "is social media bad for mental health",
+   "keywords2": [
+    "does social media cause depression",
+    "instagram and body image",
+    "social media comparison",
+    "quitting facebook mental health study"
+   ],
+   "decoder": [
+    "comparative-devaluation",
+    "shame-installation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "self-harm-content-and-the-feed",
+   "part": "vii",
+   "n": 45,
+   "title": "Self-harm content and the feed",
+   "minutes": 6,
+   "keyword": "self-harm videos on my teen's feed",
+   "keywords2": [
+    "self harm content on tiktok",
+    "how to report self harm on instagram",
+    "molly russell inquest",
+    "tiktok algorithm mental health teens"
+   ],
+   "decoder": [
+    "algorithmic-targeting-of-vulnerable-populations",
+    "echo-chamber-construction"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "the-performed-self",
+   "part": "vii",
+   "n": 46,
+   "title": "The performed self",
+   "minutes": 9,
+   "keyword": "care what people think online",
+   "keywords2": [
+    "what is context collapse",
+    "why do I care about likes",
+    "does posting ruin the moment"
+   ],
+   "decoder": [
+    "approval-addiction-cultivation",
+    "context-collapse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-loss-of-unobserved-life",
+   "part": "vii",
+   "n": 47,
+   "title": "The loss of unobserved life",
+   "minutes": 8,
+   "keyword": "should I track my teenager's location",
+   "keywords2": [
+    "should parents track their kids location",
+    "stalkerware signs",
+    "illinois child influencer law"
+   ],
+   "decoder": [
+    "location-tracking",
+    "monitoring-surveillance"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "attention-debt",
+   "part": "vii",
+   "n": 48,
+   "title": "Attention debt",
+   "minutes": 8,
+   "keyword": "are attention spans getting shorter",
+   "keywords2": [
+    "is the goldfish attention span real",
+    "does phone in bed affect sleep",
+    "phone in another room focus study",
+    "does night shift help sleep"
+   ],
+   "decoder": [
+    "cognitive-overload",
+    "time-theft"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "is-it-addiction",
+   "part": "vii",
+   "n": 49,
+   "title": "Is it addiction?",
+   "minutes": 6,
+   "keyword": "is social media addictive",
+   "keywords2": [
+    "am i addicted to my phone",
+    "dopamine detox does it work",
+    "social media addiction lawsuit",
+    "is social media addiction a diagnosis"
+   ],
+   "decoder": [
+    "individualization-of-systemic-issues",
+    "gamified-compulsion"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "parasocial-capture",
+   "part": "vii",
+   "n": 50,
+   "title": "Parasocial capture",
+   "minutes": 8,
+   "keyword": "what is a parasocial relationship",
+   "keywords2": [
+    "parasocial relationship with a streamer",
+    "are super chats refundable",
+    "influencer disclosure rules ftc"
+   ],
+   "decoder": [
+    "parasocial-manipulation-engineering",
+    "manufactured-intimacy"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "preference-created",
+   "part": "vii",
+   "n": 51,
+   "title": "Preference, created",
+   "minutes": 10,
+   "keyword": "does the algorithm change what you like",
+   "keywords2": [
+    "does spotify narrow your music taste",
+    "mere exposure effect",
+    "how to break out of the algorithm"
+   ],
+   "decoder": [
+    "priming-narrative-seeding",
+    "normalization-overton-window-manipulation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-the-research-shows-about-teens",
+   "part": "viii",
+   "n": 52,
+   "title": "What the research shows about teens",
+   "minutes": 6,
+   "keyword": "is social media bad for teenagers",
+   "keywords2": [
+    "does social media cause teen depression",
+    "anxious generation criticism",
+    "social media effects on teenage mental health"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "a-first-phone",
+   "part": "viii",
+   "n": 53,
+   "title": "A first phone",
+   "minutes": 6,
+   "keyword": "what age should a kid get a phone",
+   "keywords2": [
+    "best first phone for kids",
+    "wait until 8th pledge",
+    "should my 11 year old have a phone"
+   ],
+   "decoder": [
+    "gamified-compulsion",
+    "obligation-hooks"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "is-this-app-safe-for-my-kid",
+   "part": "viii",
+   "n": 54,
+   "title": "Is this app safe for my kid?",
+   "minutes": 6,
+   "keyword": "is this app safe for kids",
+   "keywords2": [
+    "is roblox safe for kids",
+    "is discord safe for kids",
+    "signs of online grooming"
+   ],
+   "decoder": [
+    "gamified-compulsion",
+    "catfishing",
+    "grooming-through-praise"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "parental-controls-that-help",
+   "part": "viii",
+   "n": 55,
+   "title": "Parental controls that help",
+   "minutes": 6,
+   "keyword": "best parental controls for teens",
+   "keywords2": [
+    "how to set up screen time for a teenager",
+    "google family link for teens",
+    "how to see my child's messages"
+   ],
+   "decoder": [
+    "monitoring-surveillance"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "a-family-tech-agreement",
+   "part": "viii",
+   "n": 56,
+   "title": "A family tech agreement",
+   "minutes": 6,
+   "keyword": "family phone contract",
+   "keywords2": [
+    "screen time rules for teens",
+    "cell phone contract for kids",
+    "family media plan"
+   ],
+   "decoder": [
+    "obligation-contracts"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "kids-online-and-the-law",
+   "part": "viii",
+   "n": 57,
+   "title": "Kids online and the law",
+   "minutes": 6,
+   "keyword": "social media law kids under 13",
+   "keywords2": [
+    "social media age verification law",
+    "is kosa a law",
+    "coppa rule 2025 changes",
+    "why is this app asking for my id"
+   ],
+   "decoder": [
+    "data-harvesting",
+    "biometric-exploitation"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "sextortion-and-image-threats",
+   "part": "viii",
+   "n": 58,
+   "title": "Sextortion and image threats",
+   "minutes": 6,
+   "keyword": "my son is being sextorted",
+   "keywords2": [
+    "what to do if someone has your nudes",
+    "sextortion what to do",
+    "deepfake nudes of my daughter",
+    "take it down ncmec"
+   ],
+   "decoder": [
+    "manufactured-urgency",
+    "blackmail-leverage-exploitation",
+    "intimate-image-abuse"
+   ],
+   "heavy": true,
+   "new": true
+  },
+  {
+   "slug": "what-good-design-looks-like",
+   "part": "ix",
+   "n": 59,
+   "title": "What good design looks like",
+   "minutes": 8,
+   "keyword": "what does humane technology look like",
+   "keywords2": [
+    "humane technology examples",
+    "ethical app design",
+    "apps that respect your time"
+   ],
+   "decoder": [
+    "metric-masking"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "why-just-delete-it-fails",
+   "part": "ix",
+   "n": 60,
+   "title": "Why \"just delete it\" fails",
+   "minutes": 8,
+   "keyword": "should I delete social media",
+   "keywords2": [
+    "should I quit social media",
+    "quitting social media",
+    "is deleting social media worth it",
+    "digital minimalism"
+   ],
+   "decoder": [
+    "individualization-of-systemic-issues"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "changing-the-optimisation-target",
+   "part": "ix",
+   "n": 61,
+   "title": "Changing the optimization target",
+   "minutes": 10,
+   "keyword": "how to reset your algorithm",
+   "keywords2": [
+    "how to reset instagram algorithm",
+    "how to reset tiktok algorithm",
+    "digital services act addictive design",
+    "SAFE for Kids Act"
+   ],
+   "decoder": [
+    "echo-chamber-construction",
+    "algorithmic-manipulation",
+    "metric-masking"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "your-phone-set-up-on-purpose",
+   "part": "ix",
+   "n": 62,
+   "title": "Your phone, set up on purpose",
+   "minutes": 6,
+   "keyword": "make my phone less addictive",
+   "keywords2": [
+    "grayscale phone",
+    "how to turn off notifications",
+    "digital wellbeing app timer",
+    "iphone focus mode"
+   ],
+   "decoder": [
+    "persistent-nagging",
+    "interruption-patterns"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "friction-deliberately",
+   "part": "ix",
+   "n": 63,
+   "title": "Friction, deliberately",
+   "minutes": 9,
+   "keyword": "how to use my phone less",
+   "keywords2": [
+    "how to stop checking my phone",
+    "apps that make you wait before opening",
+    "implementation intentions examples",
+    "how to break phone habit"
+   ],
+   "decoder": [
+    "time-theft"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "withdrawal-honestly",
+   "part": "ix",
+   "n": 64,
+   "title": "The first weeks of cutting back",
+   "minutes": 8,
+   "keyword": "what happens when you quit social media",
+   "keywords2": [
+    "social media detox effects",
+    "quitting social media first week",
+    "is phone withdrawal real"
+   ],
+   "decoder": [
+    "response-time-policing",
+    "intermittent-reinforcement-push-pull"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "rebuilding-attention-and-appetite",
+   "part": "ix",
+   "n": 65,
+   "title": "Rebuilding attention and appetite",
+   "minutes": 9,
+   "keyword": "get my attention span back",
+   "keywords2": [
+    "how to improve attention span",
+    "how to read books again",
+    "reading on paper vs screen"
+   ],
+   "decoder": [
+    "cognitive-overload"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "using-it-on-purpose",
+   "part": "ix",
+   "n": 66,
+   "title": "Using it on purpose",
+   "minutes": 8,
+   "keyword": "use social media in a healthy way",
+   "keywords2": [
+    "how to use social media mindfully",
+    "benefits of social media",
+    "what did the Luddites believe"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "privacy-rights-requests",
+   "part": "x",
+   "n": 67,
+   "title": "Privacy rights requests",
+   "minutes": 6,
+   "keyword": "make a company delete my data",
+   "keywords2": [
+    "CCPA delete request",
+    "what is Global Privacy Control",
+    "state privacy laws 2026",
+    "how to opt out of targeted ads"
+   ],
+   "decoder": [
+    "data-harvesting",
+    "buried-consent"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "getting-off-data-broker-lists",
+   "part": "x",
+   "n": 68,
+   "title": "Getting off data broker lists",
+   "minutes": 6,
+   "keyword": "remove my information from people-search sites",
+   "keywords2": [
+    "how to opt out of people search sites",
+    "California DROP data broker",
+    "are data removal services worth it"
+   ],
+   "decoder": [
+    "doxxing",
+    "data-onward-sharing"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "complaints-that-get-read",
+   "part": "x",
+   "n": 69,
+   "title": "Complaints that get read",
+   "minutes": 6,
+   "keyword": "report a company to the FTC",
+   "keywords2": [
+    "file a complaint with the attorney general",
+    "CFPB complaint",
+    "how to report an app"
+   ],
+   "decoder": [
+    "closed-loop-appeals"
+   ],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-algorithm-as-scapegoat",
+   "part": "xi",
+   "n": 70,
+   "title": "The algorithm as scapegoat",
+   "minutes": 9,
+   "keyword": "is it the algorithm's fault",
+   "keywords2": [
+    "is social media to blame",
+    "blaming the algorithm",
+    "does social media cause polarization"
+   ],
+   "decoder": [
+    "scapegoating"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "helping-someone-else",
+   "part": "xi",
+   "n": 71,
+   "title": "Helping someone else",
+   "minutes": 10,
+   "keyword": "help someone addicted to their phone",
+   "keywords2": [
+    "how to talk to my teen about phone use",
+    "parent obsessed with conspiracy videos",
+    "how to help someone with a gambling problem"
+   ],
+   "decoder": [
+    "information-control",
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-actually-works-and-what-is-coming",
+   "part": "xi",
+   "n": 72,
+   "title": "What actually works, and what is coming",
+   "minutes": 10,
+   "keyword": "can big tech be regulated",
+   "keywords2": [
+    "big tech regulation 2026",
+    "social media laws 2026",
+    "Digital Fairness Act"
+   ],
+   "decoder": [
+    "individualization-of-systemic-issues",
+    "manufactured-consent"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "what-this-book-might-be-wrong-about",
+   "part": "back",
+   "n": 73,
+   "title": "What this book might be wrong about",
+   "minutes": 9,
+   "keyword": "panic about screens overblown",
+   "keywords2": [
+    "is screen time panic overblown",
+    "history of technology moral panics",
+    "does social media really harm teens"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "terms-and-who-coined-them",
+   "part": "back",
+   "n": 74,
+   "title": "Terms and who coined them",
+   "minutes": 6,
+   "keyword": "who coined dark patterns",
+   "keywords2": [
+    "who coined the term dark patterns",
+    "who coined enshittification",
+    "who coined filter bubble",
+    "attention economy origin"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  }
+ ]
+}

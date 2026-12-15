@@ -1,0 +1,666 @@
+{
+ "batch": "batch-16",
+ "kind": "normal",
+ "category": "Control structural",
+ "entries": [
+  {
+   "name": "Emotion Control",
+   "category": "Control structural",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "When only some feelings are safe to show, a person stops reporting the rest and eventually stops noticing them; what remains of their emotional life is the part that was permitted.",
+    "what_it_is_not": "Households and workplaces do have norms about how feelings get expressed, and cultures differ widely on this — a difference in emotional style is not a tactic. What matters is whether the norm falls evenly on everyone or lands on one person as a penalty for particular feelings."
+   },
+   "existing_specific_text": {
+    "short_definition": "Controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward.",
+    "expanded_definition": "Controlling the target's emotional expression through a combination of shame, fear, mandatory positivity, forced confession, punishment, and reward — dictating not just behavior but which feelings are permitted to be shown, and how. This differs from a single tactic like Toxic Positivity by combining multiple mechanisms to regulate the full range of the target's emotional life.",
+    "plain_language_summary": "In plain terms: controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to practical entrapment — the cost of leaving or objecting keeps rising the longer it continues. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward."
+    ],
+    "what_it_sounds_like": [
+     "Certain emotions (anger, sadness, doubt) are consistently met with punishment or shame, while others (gratitude, positivity) are rewarded with approval.",
+     "The target finds themselves performing an emotion they don't feel, specifically because the real one isn't permitted.",
+     "A pattern where expressing a genuine, proportionate feeling triggers a bigger reaction than the feeling itself warranted."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Every household and workplace has some norms about emotional expression that aren't manipulative. People sometimes have their own discomfort with certain emotions without weaponizing that discomfort."
+    ],
+    "common_false_positives": [
+     "A household or workplace with genuine, evenly-applied norms about emotional expression that aren't used to control any one person.",
+     "A person managing their own discomfort with certain emotions, without punishing the target for having them.",
+     "Cultural norms around emotional expression that differ from the target's expectations but aren't deployed as control."
+    ],
+    "discernment_questions": [
+     "Are certain emotions specifically punished while others are specifically rewarded, in a way that shapes the target's behavior?",
+     "Does the target find themselves performing feelings they don't have, to avoid a negative reaction?",
+     "Is the reaction to a given emotion proportionate to the emotion itself, or does it seem to exist mainly to suppress it?",
+     "Would this pattern be described the same way by someone outside the specific relationship?"
+    ],
+    "less_concerning_if": [
+     "Emotional norms, even if particular, are applied evenly and aren't tied to punishment or reward for the target specifically."
+    ],
+    "more_concerning_if": [
+     "Specific emotions are consistently punished or rewarded in a way that shapes what the target is willing to show."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate through concrete arrangements — money, contracts, timing — rather than anything said in the moment. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe practical entrapment — the cost of leaving or objecting keeps rising the longer it continues in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Ritualized Exhaustion",
+     "definition": "Forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance."
+    },
+    {
+     "name": "Nonverbal Dominance",
+     "definition": "Using body language, sighs, eye rolls, stares, or physical presence to intimidate, dismiss, or control without words."
+    },
+    {
+     "name": "Spatial Invasion",
+     "definition": "Using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat."
+    },
+    {
+     "name": "Resource Sabotage",
+     "definition": "Removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure."
+    },
+    {
+     "name": "\"Managed Out\" Through Exhaustion",
+     "definition": "Systematically removing purpose, opportunity, visibility, and belonging until the target leaves \"voluntarily.\"."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Ritualized Exhaustion",
+   "category": "Control structural",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "Depletion sustained over months narrows the capacity to think, weigh options and push back — and once that capacity is gone, noticing its absence gets harder too.",
+    "what_it_is_not": "Genuinely hard stretches exist — a launch, a new baby, a family crisis — and a demanding period with a real, disclosed end point is not the same as an open-ended schedule that never gives any rest back."
+   },
+   "existing_specific_text": {
+    "short_definition": "Forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance.",
+    "expanded_definition": "Forced schedules, sleep deprivation, and relentless, unending demands — deployed specifically to reduce the target's cognitive capacity, willpower, and ability to resist over time. Unlike a single instance of Cognitive Overload, this describes a sustained, systemic pattern that keeps the target chronically depleted rather than temporarily overwhelmed.",
+    "plain_language_summary": "In plain terms: forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to practical entrapment — the cost of leaving or objecting keeps rising the longer it continues. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance."
+    ],
+    "what_it_sounds_like": [
+     "A schedule that leaves little to no time for rest, reflection, or recovery, sustained over an extended period.",
+     "Demands that continue arriving faster than they can reasonably be met, with no acknowledgment of the resulting exhaustion.",
+     "The target notices their capacity to think clearly or push back has diminished specifically as the demands have piled up."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Genuinely demanding periods happen in life and work and are often temporary and disclosed. Some people willingly take on demanding schedules of their own choosing, without anyone else imposing it."
+    ],
+    "common_false_positives": [
+     "A genuinely demanding period (a launch, a crisis, a major life event) that's temporary and has a real, disclosed end point.",
+     "An organization or family with real, external pressures that create difficult but not deliberately engineered exhaustion.",
+     "A person's own choice to take on a demanding schedule, without anyone else imposing it."
+    ],
+    "discernment_questions": [
+     "Is the demanding schedule temporary and tied to a real, disclosed reason, or does it seem sustained indefinitely?",
+     "Does the exhaustion specifically correlate with reduced ability to resist or push back on other things?",
+     "Is there any acknowledgment of the toll, or does the pace continue regardless?",
+     "Would a reasonable person consider the pace sustainable and proportionate to genuine external demands?"
+    ],
+    "less_concerning_if": [
+     "The demanding period is temporary, has a real external cause, and eases with acknowledgment of the toll."
+    ],
+    "more_concerning_if": [
+     "The exhausting pace is sustained indefinitely and specifically correlates with reduced capacity to resist."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate through concrete arrangements — money, contracts, timing — rather than anything said in the moment. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe practical entrapment — the cost of leaving or objecting keeps rising the longer it continues in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Emotion Control",
+     "definition": "Controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward."
+    },
+    {
+     "name": "Nonverbal Dominance",
+     "definition": "Using body language, sighs, eye rolls, stares, or physical presence to intimidate, dismiss, or control without words."
+    },
+    {
+     "name": "Spatial Invasion",
+     "definition": "Using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat."
+    },
+    {
+     "name": "Resource Sabotage",
+     "definition": "Removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure."
+    },
+    {
+     "name": "\"Managed Out\" Through Exhaustion",
+     "definition": "Systematically removing purpose, opportunity, visibility, and belonging until the target leaves \"voluntarily.\"."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Spatial Invasion",
+   "category": "Control structural",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "The body reacts to a blocked exit well before there are words for it, so fear arrives in a conversation where nothing was ever threatened out loud.",
+    "what_it_is_not": "Personal-space norms vary a great deal between cultures and between individuals, and small rooms, lifts and crowded venues force closeness on everyone in them. A closeness noticed and corrected once is not this.",
+    "note": "Treated differing cultural norms about proximity as a first-line disconfirming case even though the entry carries no cultural flag, because the entry's own false-positive list raises it."
+   },
+   "existing_specific_text": {
+    "short_definition": "Using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat.",
+    "expanded_definition": "Using physical proximity — standing too close, cornering, blocking exits, eliminating personal space — to dominate and unsettle a target without any verbal threat being made. The physical positioning itself communicates intimidation, relying on the body's instinctive discomfort with invaded personal space rather than words that could be directly quoted.",
+    "plain_language_summary": "In plain terms: using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to practical entrapment — the cost of leaving or objecting keeps rising the longer it continues. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat."
+    ],
+    "what_it_sounds_like": [
+     "Standing unusually close during a disagreement, closer than the situation or relationship would normally call for.",
+     "Positioning between the target and an exit, or in a doorway, specifically during a tense conversation.",
+     "The target notices a physical instinct to back away or feel trapped, in a conversation where nothing was explicitly threatened."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Small or crowded spaces naturally limit personal distance without anyone intending anything by it. Cultural norms around personal space vary widely and aren't automatically intimidation."
+    ],
+    "common_false_positives": [
+     "A crowded or small physical space that naturally limits distance, without anyone's deliberate choice.",
+     "Cultural norms around personal space that differ from the target's own expectations, without intimidating intent.",
+     "A momentary, unintentional closeness during a normal conversation, corrected once noticed."
+    ],
+    "discernment_questions": [
+     "Does the physical closeness specifically occur during tense or conflictual moments, rather than throughout the relationship generally?",
+     "Is there a practical reason for the proximity (a small room, a specific task), or does it seem deliberately positioned?",
+     "Does the target's instinct to feel trapped or unsettled track a real, physical blocking of movement?",
+     "Would the same physical positioning happen in a calm, non-conflictual moment?"
+    ],
+    "less_concerning_if": [
+     "Proximity is explained by real physical constraints and isn't specific to tense moments."
+    ],
+    "more_concerning_if": [
+     "Physical closeness or blocking specifically and reliably occurs during conflict, unsettling the target."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate through concrete arrangements — money, contracts, timing — rather than anything said in the moment. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe practical entrapment — the cost of leaving or objecting keeps rising the longer it continues in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Emotion Control",
+     "definition": "Controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward."
+    },
+    {
+     "name": "Ritualized Exhaustion",
+     "definition": "Forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance."
+    },
+    {
+     "name": "Nonverbal Dominance",
+     "definition": "Using body language, sighs, eye rolls, stares, or physical presence to intimidate, dismiss, or control without words."
+    },
+    {
+     "name": "Resource Sabotage",
+     "definition": "Removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure."
+    },
+    {
+     "name": "\"Managed Out\" Through Exhaustion",
+     "definition": "Systematically removing purpose, opportunity, visibility, and belonging until the target leaves \"voluntarily.\"."
+    }
+   ],
+   "reviewer_requires_safety_sensitive": "TRUE. The 2026-08-27 clinical review named this entry as one most likely to be read by someone in current danger. Set safety_sensitive true and write the note and script accordingly.",
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Resource Sabotage",
+   "category": "Control structural",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "Failing without the tools needed to succeed reads to everyone watching — and often to the person themselves — as plain incompetence.",
+    "what_it_is_not": "Budgets get cut, colleagues forget things, and money and attention are legitimately redirected for real, stated reasons. The question is whether the shortfall lands on everyone or only ever on one person, and whether the missing support is acknowledged when the work then fails."
+   },
+   "existing_specific_text": {
+    "short_definition": "Removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure.",
+    "expanded_definition": "Removing tools, information, support, access, or funding the target needs to succeed at something, then using the resulting failure as evidence of their own inadequacy. This is a broader, more general version of Setting Up to Fail — it can apply to an ongoing relationship or role, not just a single assigned task.",
+    "plain_language_summary": "In plain terms: removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to practical entrapment — the cost of leaving or objecting keeps rising the longer it continues. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure."
+    ],
+    "what_it_sounds_like": [
+     "Resources or support that were previously available are quietly withdrawn right before they'd be needed for something important.",
+     "The target's requests for necessary tools or information are met with delay, denial, or redirection, without a clear reason.",
+     "A pattern where the target's failures are attributed to their own shortcomings, without acknowledgment of resources that went missing."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Genuine resource constraints affect everyone sometimes, for reasons outside anyone's control. People forget or get overwhelmed and unintentionally fail to provide something, without any pattern behind it."
+    ],
+    "common_false_positives": [
+     "Genuine resource constraints that affect everyone, not specifically the target, due to real external limitations.",
+     "A person who forgot or was too busy to provide something, correctable once raised, without any pattern of withholding.",
+     "A legitimate decision to redirect resources elsewhere for a real, disclosed business or family reason."
+    ],
+    "discernment_questions": [
+     "Is the resource withdrawal specific to the target, or does it reflect a genuine, broader constraint affecting others too?",
+     "Is there a plausible, non-strategic reason resources were withheld or delayed?",
+     "Does raising the issue lead to resources being restored, or continued withholding?",
+     "Does this pattern specifically track moments when the target was poised to succeed at something significant?"
+    ],
+    "less_concerning_if": [
+     "Resource limitations are genuine, broadly applied, and get resolved readily once raised."
+    ],
+    "more_concerning_if": [
+     "Withdrawal is specific to the target, unexplained, and tracks moments of the target's potential success."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate through concrete arrangements — money, contracts, timing — rather than anything said in the moment. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe practical entrapment — the cost of leaving or objecting keeps rising the longer it continues in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Emotion Control",
+     "definition": "Controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward."
+    },
+    {
+     "name": "Ritualized Exhaustion",
+     "definition": "Forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance."
+    },
+    {
+     "name": "Nonverbal Dominance",
+     "definition": "Using body language, sighs, eye rolls, stares, or physical presence to intimidate, dismiss, or control without words."
+    },
+    {
+     "name": "Spatial Invasion",
+     "definition": "Using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat."
+    },
+    {
+     "name": "\"Managed Out\" Through Exhaustion",
+     "definition": "Systematically removing purpose, opportunity, visibility, and belonging until the target leaves \"voluntarily.\"."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "\"Managed Out\" Through Exhaustion",
+   "category": "Control structural",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "A departure produced by these conditions looks, on paper and in memory, like a free choice — which leaves the person carrying the story that they simply could not cope.",
+    "what_it_is_not": "Restructures, shrinking budgets and genuine role mismatches all hollow out jobs, and an employer in real decline has less to offer everyone. A transparent change applied across a group is a different thing from a quiet, gradual removal aimed at one person while no complaint is ever filed."
+   },
+   "existing_specific_text": {
+    "short_definition": "Systematically removing purpose, opportunity, visibility, and belonging until the target leaves \"voluntarily.\".",
+    "expanded_definition": "Systematically removing purpose, opportunity, visibility, and belonging — reassigning meaningful work, excluding from decisions, withholding recognition — until the target leaves \"voluntarily,\" avoiding the accountability and cost of an actual termination or removal. The resignation looks like the target's own choice, but the conditions were engineered to make staying untenable.",
+    "plain_language_summary": "In plain terms: systematically removing purpose, opportunity, visibility, and belonging until the target leaves \"voluntarily.\".",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to practical entrapment — the cost of leaving or objecting keeps rising the longer it continues. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Systematically removing purpose, opportunity, visibility, and belonging until the target leaves \"voluntarily.\"."
+    ],
+    "what_it_sounds_like": [
+     "A previously engaged, visible person is gradually stripped of meaningful projects, decision-making input, and recognition, with no formal complaint ever filed against them.",
+     "\"No one's forcing you to stay\" said in a context where staying has been made steadily, deliberately harder.",
+     "The target notices their role has been hollowed out over months, even though nothing was ever formally taken away."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Organizations genuinely restructure and roles genuinely shrink for real business reasons that apply broadly. Sometimes a role and a person's skills simply stop being a good match, handled honestly."
+    ],
+    "common_false_positives": [
+     "A genuine, disclosed restructuring or role change that affects many people, not specifically targeting one individual.",
+     "A person's role naturally shrinking due to a real business need or skill mismatch, handled transparently.",
+     "An organization in real decline where everyone's opportunities are diminishing for genuinely external reasons."
+    ],
+    "discernment_questions": [
+     "Is the erosion of purpose and visibility specific to one person, or does it reflect a broader, disclosed organizational change?",
+     "Is there a formal, honest conversation about the role changes, or does everything happen quietly, without explanation?",
+     "Would a departure, if it happened, look voluntary on paper while actually being the predictable result of engineered conditions?",
+     "Does the erosion track specific moments (a complaint, a disagreement) rather than a general business shift?"
+    ],
+    "less_concerning_if": [
+     "Role changes are disclosed, explained, and apply based on a genuine, broader business reason."
+    ],
+    "more_concerning_if": [
+     "The erosion is specific to one person, undisclosed, and traces to a specific conflict or complaint."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate through concrete arrangements — money, contracts, timing — rather than anything said in the moment. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe practical entrapment — the cost of leaving or objecting keeps rising the longer it continues in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Emotion Control",
+     "definition": "Controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward."
+    },
+    {
+     "name": "Ritualized Exhaustion",
+     "definition": "Forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance."
+    },
+    {
+     "name": "Nonverbal Dominance",
+     "definition": "Using body language, sighs, eye rolls, stares, or physical presence to intimidate, dismiss, or control without words."
+    },
+    {
+     "name": "Spatial Invasion",
+     "definition": "Using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat."
+    },
+    {
+     "name": "Resource Sabotage",
+     "definition": "Removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Evidence Traps",
+   "category": "Control structural",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "Knowing that anything said may be stored and re-timed makes ordinary candour feel risky; speech starts being drafted rather than spoken.",
+    "what_it_is_not": "Keeping records is legitimate and often wise, and raising something someone said because it still matters, in the context it was said in, is just conversation. What is being described is the stripping of that context and the choosing of the moment it returns."
+   },
+   "existing_specific_text": {
+    "short_definition": "Communications, posts, or statements captured out of context and stored for selective deployment against the target.",
+    "expanded_definition": "Communications, posts, or statements deliberately captured out of context — screenshotted, saved, recorded — and stored for later, selective deployment against the target, often at a moment calculated to maximize damage. Unlike a single Forged Screenshot, the content here is genuine; the manipulation is in the selective timing and stripped context of its later use.",
+    "plain_language_summary": "In plain terms: communications, posts, or statements captured out of context and stored for selective deployment against the target.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to practical entrapment — the cost of leaving or objecting keeps rising the longer it continues. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Communications, posts, or statements captured out of context and stored for selective deployment against the target."
+    ],
+    "what_it_sounds_like": [
+     "An old message or statement, taken out of the context it was originally made in, resurfaces at a strategically damaging moment.",
+     "The target notices a pattern of things they've said being saved rather than responded to in the moment, only to reappear later.",
+     "A casual, off-hand comment gets treated as a formal, binding position when it's convenient to do so."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Legitimate record-keeping exists for many good reasons unrelated to weaponization. People naturally remember and reference things said earlier without having strategically saved them."
+    ],
+    "common_false_positives": [
+     "Someone genuinely and reasonably keeping records for legitimate documentation purposes, not for selective weaponization.",
+     "A message that's brought up again because it's still relevant, in its original context, to an ongoing conversation.",
+     "A person who happens to remember something the target said, without having specifically saved it for later use."
+    ],
+    "discernment_questions": [
+     "Does the resurfaced content lose important meaning when stripped of its original context?",
+     "Is the timing of the resurfacing calculated to maximize damage, rather than organically relevant?",
+     "Does this happen as a pattern, with content specifically saved rather than addressed at the time?",
+     "Would the target's original statement look different with its full context restored?"
+    ],
+    "less_concerning_if": [
+     "Content raised again retains its original context and meaning, and the timing is organically relevant."
+    ],
+    "more_concerning_if": [
+     "Content is stripped of context and resurfaces at a specifically damaging moment, as part of a recurring pattern."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate through concrete arrangements — money, contracts, timing — rather than anything said in the moment. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe practical entrapment — the cost of leaving or objecting keeps rising the longer it continues in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Emotion Control",
+     "definition": "Controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward."
+    },
+    {
+     "name": "Ritualized Exhaustion",
+     "definition": "Forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance."
+    },
+    {
+     "name": "Nonverbal Dominance",
+     "definition": "Using body language, sighs, eye rolls, stares, or physical presence to intimidate, dismiss, or control without words."
+    },
+    {
+     "name": "Spatial Invasion",
+     "definition": "Using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat."
+    },
+    {
+     "name": "Resource Sabotage",
+     "definition": "Removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Moral Framing",
+   "category": "Control structural",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "Once the subject has become what kind of person you are, the original issue is no longer on the table and cannot be settled.",
+    "what_it_is_not": "Sometimes an observation about character is accurate, specific and offered as real feedback, and sometimes two people simply hold different values and read the same event through them. A hurt remark later walked back and replaced with substance is not this."
+   },
+   "existing_specific_text": {
+    "short_definition": "Recasting the target's resistance, boundaries, or criticism as a moral or character failing rather than a legitimate response.",
+    "expanded_definition": "Recasting the target's resistance, reasonable boundaries, or fair criticism as a moral or character failing — selfishness, disloyalty, unkindness — rather than engaging with it as a legitimate response to something specific that happened. This shifts the conversation from what occurred to an indictment of the target's character.",
+    "plain_language_summary": "In plain terms: recasting the target's resistance, boundaries, or criticism as a moral or character failing rather than a legitimate response.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to practical entrapment — the cost of leaving or objecting keeps rising the longer it continues. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Recasting the target's resistance, boundaries, or criticism as a moral or character failing rather than a legitimate response."
+    ],
+    "what_it_sounds_like": [
+     "A specific, reasonable boundary is met with a response about what kind of person sets that kind of boundary, rather than engagement with the boundary itself.",
+     "\"That's a really selfish way to think about this\" applied to a fair, proportionate response to a real issue.",
+     "The target finds themselves defending their character rather than discussing the actual disagreement."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "People sometimes have genuinely different values that lead to different moral readings of the same situation. Momentary hurt reactions happen and can be walked back with genuine engagement afterward."
+    ],
+    "common_false_positives": [
+     "A genuine, specific, and accurate observation about a real character issue, raised as part of substantive feedback, not as a deflection.",
+     "Two people with real, differing values who each see the same situation through a genuinely different moral lens.",
+     "A momentary, human reaction of feeling hurt and saying something character-related, later walked back and engaged with substantively."
+    ],
+    "discernment_questions": [
+     "Does the moral framing replace engagement with the specific issue, or accompany genuine discussion of it?",
+     "Is the character judgment proportionate to what actually happened, or does it escalate a minor disagreement into a verdict on someone's worth?",
+     "Does this happen specifically around boundaries and resistance, or in a broader, more balanced way?",
+     "Would a neutral observer agree the moral framing accurately reflects the target's actual behavior?"
+    ],
+    "less_concerning_if": [
+     "The character comment is proportionate, specific, and accompanies real engagement with the underlying issue."
+    ],
+    "more_concerning_if": [
+     "Moral framing consistently replaces engagement with substance, specifically around boundaries and resistance."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate through concrete arrangements — money, contracts, timing — rather than anything said in the moment. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe practical entrapment — the cost of leaving or objecting keeps rising the longer it continues in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Emotion Control",
+     "definition": "Controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward."
+    },
+    {
+     "name": "Ritualized Exhaustion",
+     "definition": "Forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance."
+    },
+    {
+     "name": "Nonverbal Dominance",
+     "definition": "Using body language, sighs, eye rolls, stares, or physical presence to intimidate, dismiss, or control without words."
+    },
+    {
+     "name": "Spatial Invasion",
+     "definition": "Using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat."
+    },
+    {
+     "name": "Resource Sabotage",
+     "definition": "Removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Reproductive Coercion",
+   "category": "Control structural",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "A decision that belongs to one person's body and life ends up made under the weight of what refusal would cost them — job, money, support, standing in the family.",
+    "what_it_is_not": "People are allowed to want things and say so: a parent hoping for grandchildren, a partner describing the family they imagined. A neutral, lawful employment policy can also touch a reproductive decision without targeting it. What changes the picture is a consequence attached to the answer."
+   },
+   "existing_specific_text": {
+    "short_definition": "Controlling reproductive choices through institutional pressure, career consequences, or elimination of support.",
+    "expanded_definition": "Controlling another person's reproductive choices — whether to have children, when, or how many — through institutional pressure, career consequences, financial leverage, or the withdrawal of support, rather than respecting the choice as the individual's own to make. This can come from a partner, family, employer, or institution.",
+    "plain_language_summary": "In plain terms: controlling reproductive choices through institutional pressure, career consequences, or elimination of support.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to practical entrapment — the cost of leaving or objecting keeps rising the longer it continues. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Controlling reproductive choices through institutional pressure, career consequences, or elimination of support."
+    ],
+    "what_it_sounds_like": [
+     "Career or financial consequences implied or applied based on a reproductive decision the target is considering or has made.",
+     "Support (financial, emotional, practical) made conditional on a reproductive choice going a particular way.",
+     "Pressure applied through repeated, escalating institutional or family channels rather than respecting a stated decision as final."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "People often have genuine feelings and hopes about family planning that they share without any attached leverage. Neutral policies sometimes intersect with reproductive decisions without targeting them specifically."
+    ],
+    "common_false_positives": [
+     "A genuine, one-time expression of a personal opinion or hope about family planning, offered without any attached leverage or consequence.",
+     "An employer's genuinely neutral, legally-compliant policy that happens to intersect with a reproductive decision, without targeting it.",
+     "Family members sharing real feelings about wanting grandchildren or similar, without any actual leverage attached to the sharing."
+    ],
+    "discernment_questions": [
+     "Is there an actual consequence (financial, professional, relational) tied to the reproductive decision, or just an expressed opinion?",
+     "Is support genuinely conditional on the outcome, or does it continue regardless of what's decided?",
+     "Does pressure continue and escalate after a decision has been clearly stated, or is it respected once stated?",
+     "Would a reasonable person see the pressure as an attempt to override the individual's own choice?"
+    ],
+    "less_concerning_if": [
+     "Any expressed opinion is just that — an opinion — with no leverage or consequence actually attached."
+    ],
+    "more_concerning_if": [
+     "A real consequence or conditional support is attached to the reproductive decision, and pressure continues after a decision is stated."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate through concrete arrangements — money, contracts, timing — rather than anything said in the moment. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe practical entrapment — the cost of leaving or objecting keeps rising the longer it continues in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Emotion Control",
+     "definition": "Controlling the target's emotional expression through shame, fear, mandatory positivity, confession, punishment, and reward."
+    },
+    {
+     "name": "Ritualized Exhaustion",
+     "definition": "Forced schedules, sleep deprivation, and relentless demands designed to reduce cognitive capacity, willpower, and resistance."
+    },
+    {
+     "name": "Nonverbal Dominance",
+     "definition": "Using body language, sighs, eye rolls, stares, or physical presence to intimidate, dismiss, or control without words."
+    },
+    {
+     "name": "Spatial Invasion",
+     "definition": "Using physical proximity, cornering, blocking exits, or eliminating personal space to dominate and unsettle without verbal threat."
+    },
+    {
+     "name": "Resource Sabotage",
+     "definition": "Removing tools, information, support, access, or funding the target needs to succeed, then blaming them for the resulting failure."
+    }
+   ],
+   "reviewer_requires_safety_sensitive": "TRUE. The 2026-08-27 clinical review named this entry as one most likely to be read by someone in current danger. Set safety_sensitive true and write the note and script accordingly.",
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  }
+ ]
+}

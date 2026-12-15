@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 
 OUT = S.ROOT / "library/wook"
 BOOK = {
-    "slug": "wook", "contents_eyebrow": "Free to read · 33 chapters, the opening essays and the appendices", "title": "The Festie Codex", "version": "v15",
+    "slug": "wook", "contents_eyebrow": "Free to read · 33 chapters, the opening essays and the appendices", "title": "The Festie Codex", "version": "v15.1",
     "alternateName": "The Festie Codex: A Field Manual for Spotting Wooks in Sheep's Clothing",
     "fonts": ["Fraunces", "Bricolage Grotesque"],
     "theme": {"scheme": "dark", "bg": "#0D0918", "fg": "#F4EDDA", "fg2": "#CFC6E6", "panel": "#17122B",
@@ -36,8 +36,8 @@ BOOK = {
     "notice_href": "/wook#copyright",
     "unit": "chapters and appendices",
 }
-RELATED = [("festival", "The Festie Bible", "Twelve guides for staying safe and kind in the festival world"),
-           ("playbook", "The Pattern Decoder", "310 manipulation and control tactics, each with signs and what to do"),
+RELATED = [("festival", "The Festie Bible", "Twenty-one guides for staying safe and kind in the festival world"),
+           ("playbook", "The Pattern Decoder", "335 manipulation and control tactics, each with signs and what to do"),
            ("feminine", "The Sovereign Divine Feminine", "A field guide to manipulation tactics and counter-moves")]
 
 FRONT = ["before-we-roll", "cast", "lexicon", "methodology", "real-ones"]
@@ -144,11 +144,13 @@ def build(h):
         if c["eyebrow"].startswith("Chapter"):
             cand = f"{c['title']}: {c['lede']}" if c.get("lede") and ":" not in c["title"] else c["title"]
             c["seo_title"] = cand if len(cand) <= 65 else c["title"]
-            c["desc"] = S.clip(f"{c['eyebrow']} of The Festie Codex, free: {c['lede'] + '. ' if c.get('lede') else ''}"
-                               + (f"Covers {c['keys'].replace(' · ', ', ')}." if c.get("keys") else S.first_sentences(body, 120)), 158)
+            keys = c["keys"].replace(" · ", ", ") if c.get("keys") else ""     # whole sentences only (pass B, 13 Dec)
+            c["desc"] = S.describe([c.get("lede"), f"It covers {keys}." if keys else ""], body,
+                                   tail=[f"{c['eyebrow']} of The Festie Codex, free to read online.", "Free to read online."])
         else:
             c["seo_title"] = c["title"]
-            c["desc"] = S.clip(f"{c['title']}, from The Festie Codex (free): " + (c.get("lede") or S.first_sentences(body, 120)), 158)
+            c["desc"] = S.describe([c.get("lede")], body,
+                                   tail=["From The Festie Codex, free to read online.", "Free to read online."])
         for k in ("raw", "keys"):
             c.pop(k, None)
     return order
@@ -166,6 +168,11 @@ def patch_index(h, chs):
                '<a href="/wook/contents">noblefathercreations.com/wook/contents</a>.</p>', h)
     if S.LICENSE_URL not in h:
         raise SystemExit("wook: licence line not placed")
+    # the head's copyright tag matches the licence (pass B, 13 Dec), as The Festie Bible's does
+    h = h.replace('<meta name="copyright" content="Copyright © 2026 Shae Stovell. All rights reserved.">',
+                  '<meta name="copyright" content="© 2026 Shae Stovell. Free to share with credit under CC BY-NC-ND 4.0.">')
+    if "All rights reserved" in h:
+        raise SystemExit("wook: an 'All rights reserved' line was not replaced")
     entry = ('<p><strong class="lead">v15 · November 8, 2026.</strong> Every chapter, the opening essays, the confession '
              'and the bigger appendices now also have their own pages, so a search or an AI assistant can send someone '
              'straight to the part they need, like the Good Samaritan guide or the next-twelve-hours chapter '
@@ -174,6 +181,12 @@ def patch_index(h, chs):
     if "v15 · November 8, 2026" not in h:
         anchor = re.search(r'(<section class="panel pp-yellow prose" id="updates">.*?</div>)', h, re.S)
         h = h[:anchor.end()] + entry + h[anchor.end():]
+    entry151 = ('<p><strong class="lead">v15.1 · December 8, 2026.</strong> The Tapers’ Sections now name who coined the ideas '
+                'they explain (Thorndike, Ross, Monin and Miller, Tedeschi and Calhoun), A Note on Methodology lists the '
+                'terms the book borrows and who first named them, and the copyright page has an address for corrections.</p>')
+    if "v15.1 · December 8, 2026" not in h:
+        anchor = re.search(r'(<section class="panel pp-yellow prose" id="updates">.*?</div>)', h, re.S)
+        h = h[:anchor.end()] + entry151 + h[anchor.end():]
     return h
 
 

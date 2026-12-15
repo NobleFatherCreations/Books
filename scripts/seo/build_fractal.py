@@ -19,13 +19,13 @@ import seo_common as S
 OUT = S.ROOT / "library/fractal"
 CONTACT = "dapperdadnfc@gmail.com"
 BOOK = {
-    "slug": "fractal", "contents_eyebrow": "Free to read · 8 essays and 26 sectors", "title": "The Fractal", "version": "v4",
+    "slug": "fractal", "contents_eyebrow": "Free to read · 7 essays and 30 sectors", "title": "The Fractal", "version": "v4.1",
     "fonts": ["Fraunces", "Spectral"],
     "theme": {"scheme": "dark", "bg": "#0A0B11", "fg": "#E7E5EE", "fg2": "#A9AAC0", "panel": "#141625",
               "line": "#1F2236", "glow": "#2a1d3d", "acc": "#E5A93C", "accink": "#0A0B11",
               "disp": "'Fraunces',Georgia,serif", "body": "'Spectral',Georgia,serif"},
     "description": ("A free book on one manipulation cycle that runs at every scale: thirty techniques, from love "
-                    "bombing to learned helplessness, traced through religion, politics, healthcare, housing and 22 more "
+                    "bombing to learned helplessness, traced through religion, politics, healthcare, housing and 25 more "
                     "parts of life, in a person, an institution and a civilization."),
     "index_title": "The Fractal: How One Manipulation Pattern Runs the World (Free)",
     "index_desc": ("A free book tracing one manipulation cycle and its thirty techniques through religion, politics, "
@@ -41,14 +41,63 @@ BOOK = {
     "unit": "chapters",
 }
 RELATED = [("fracture", "The Fracture", "The who: where roughly $50 trillion went, with 195 public-record sources"),
-           ("playbook", "The Pattern Decoder", "310 manipulation and control tactics, each with signs and what to do"),
+           ("playbook", "The Pattern Decoder", "335 manipulation and control tactics, each with signs and what to do"),
            ("feminine", "The Sovereign Divine Feminine", "A field guide to manipulation tactics and counter-moves")]
 
 NOTICE_HTML = f"""<section class="fx-notice" id="notice" style="max-width:40rem;margin:64px auto;padding:24px;border:1px solid rgba(150,160,200,.16);border-radius:12px;font-size:.9375rem;line-height:1.6;color:#A9AAC0">
 <h2 style="font:600 1.25rem/1.3 'Fraunces',Georgia,serif;color:#E7E5EE;margin:0 0 12px">Editorial &amp; Legal Notice</h2>
 <p style="margin:0 0 12px"><b>What this is.</b> The Fractal is educational commentary and analysis. It describes how one pattern of manipulation can show up in a person, an institution and a society. Its examples illustrate patterns; they are not accusations that any particular person, organization or institution has done any particular thing.</p>
 <p style="margin:0 0 12px"><b>Opinion and interpretation.</b> The framings, comparisons and conclusions are the author&rsquo;s perspective. Where the book refers to real events, it draws on what has been publicly reported.</p>
+<p style="margin:0 0 12px"><b>How it was written.</b> These books were written by me with help from AI. How that worked, and what I checked: <a href="/about" style="color:#E5A93C">noblefathercreations.com/about</a>. Formal reviews have been submitted and are pending.</p>
 <p style="margin:0 0 12px"><b>Not advice.</b> Nothing here is legal, medical, psychological, financial or religious advice, or a diagnosis of anyone. If you are in danger, contact emergency services.</p>
+<p style="margin:0 0 12px"><b>Privacy facts.</b> No ads, no cookies, no accounts. Your place, text size and progress are kept only in this browser on your device. Only an anonymous page visit is counted, through Cloudflare Web Analytics.</p>
+<p style="margin:0 0 6px"><b>Terms and who coined them.</b> Each of the thirty techniques carries its own line saying where the name comes from. Other named ideas in the book:</p>
+<ul style="margin:0 0 12px;padding-left:1.2em">
+<li>Coercive control: the sociologist Evan Stark, <i>Coercive Control</i> (2007).</li>
+<li>Stockholm syndrome: named after a 1973 bank siege in Stockholm; the name is credited to the psychiatrist Nils Bejerot.</li>
+<li>Moral injury: the psychiatrist Jonathan Shay, <i>Achilles in Vietnam</i> (1994).</li>
+<li>Dorsal vagal shutdown: from Stephen Porges&rsquo;s polyvagal theory (1990s), which other researchers dispute.</li>
+<li>Fawn response: a term popularised by the therapist Pete Walker.</li>
+<li>Cognitive dissonance: the psychologist Leon Festinger (1957).</li>
+<li>Broken windows policing: after James Q. Wilson and George Kelling, &ldquo;Broken Windows&rdquo;, <i>The Atlantic</i> (1982).</li>
+<li>Regulatory capture: the economist George Stigler (1971).</li>
+<li>Planned obsolescence: popularised by Bernard London&rsquo;s 1932 pamphlet.</li>
+<li>Fight-or-flight: the physiologist Walter Cannon (1915).</li>
+<li><i>The Body Keeps the Score</i>: the psychiatrist Bessel van der Kolk&rsquo;s book (2014).</li>
+<li>Attention economy: Michael Goldhaber (1997), building on Herbert Simon&rsquo;s point (1971) that information consumes attention.</li>
+<li>Parasocial relationships: Donald Horton and Richard Wohl (1956).</li>
+<li>Loss aversion: Daniel Kahneman and Amos Tversky, prospect theory (1979).</li>
+<li>Peak experience: the psychologist Abraham Maslow (1964).</li>
+<li>Growth mindset: the psychologist Carol Dweck (2006).</li>
+<li>Emotional intelligence: Peter Salovey and John Mayer (1990); made popular by Daniel Goleman (1995).</li>
+<li>Burnout: the psychologist Herbert Freudenberger (1974); later measured by Christina Maslach.</li>
+<li>Emotional labor: the sociologist Arlie Hochschild, <i>The Managed Heart</i> (1983).</li>
+<li>Enmeshment: the family therapist Salvador Minuchin (1974).</li>
+<li>The shadow, as in shadow work: the psychiatrist Carl Jung.</li>
+<li>Restorative justice: the psychologist Albert Eglash (1958); developed by Howard Zehr, <i>Changing Lenses</i> (1990).</li>
+<li>Psychological safety: as used here, after Amy Edmondson&rsquo;s research on teams (1999).</li>
+<li>Cultural capital: the sociologist Pierre Bourdieu (1970s).</li>
+<li>Theory of mind: David Premack and Guy Woodruff (1978).</li>
+<li>Spiritual abuse: David Johnson and Jeff VanVonderen, <i>The Subtle Power of Spiritual Abuse</i> (1991).</li>
+<li>Astroturfing: coined by US Senator Lloyd Bentsen (1985).</li>
+<li>Computational propaganda: Samuel Woolley and Philip Howard (2010s).</li>
+<li>Post-truth: the playwright Steve Tesich (1992).</li>
+<li>Blaming the victim: the psychologist William Ryan, <i>Blaming the Victim</i> (1971).</li>
+<li>Pig butchering: a translation of <i>sha zhu pan</i>, the scammers&rsquo; own slang.</li>
+<li>Fractal: the mathematician Beno&icirc;t Mandelbrot (1975).</li>
+</ul>
+<p style="margin:0 0 6px"><b>Earlier work on the same ground.</b> Others mapped parts of this pattern before. These are good places to check the book&rsquo;s claims against:</p>
+<ul style="margin:0 0 12px;padding-left:1.2em">
+<li>Albert Biderman, Chart of Coercion (1957).</li>
+<li>Paulo Freire, <i>Pedagogy of the Oppressed</i> (1968).</li>
+<li>Ivan Illich, <i>Deschooling Society</i> (1971) and <i>Medical Nemesis</i> (1975).</li>
+<li>Jack D. Forbes, <i>Columbus and Other Cannibals</i> (1979).</li>
+<li>Donald Dutton and Susan Painter on traumatic bonding (1981).</li>
+<li>Judith Herman, <i>Trauma and Recovery</i> (1992).</li>
+<li>Walter Wink, <i>Engaging the Powers</i> (1992).</li>
+<li>Evan Stark, <i>Coercive Control</i> (2007).</li>
+<li>Miranda Fricker, <i>Epistemic Injustice</i> (2007).</li>
+</ul>
 <p style="margin:0 0 12px"><b>Corrections.</b> If you find a factual error, write to <a href="mailto:{CONTACT}" style="color:#E5A93C">{CONTACT}</a> and it will be reviewed and corrected.</p>
 <p style="margin:0">{S.LICENSE_LINE} <a href="/fractal/contents" style="color:#E5A93C">Read it chapter by chapter</a>.</p>
 {{CHAPTER_LINKS}}
@@ -85,7 +134,10 @@ def render_sector(sec, data):
     stages = {s["key"]: s for s in data["stages"]}
     out = [f"<p><strong>Controls</strong> {S.esc(sec['controls'])}</p>",
            f"<p><strong>Captured</strong> <em>{S.esc(sec['impulse'])}</em></p>",
-           "<h2>The Narrative — from the inside</h2>"]
+           ]
+    if sec.get("note"):
+        out.append(f"<p role=\"note\"><em>{S.esc(sec['note'])}</em></p>")
+    out.append("<h2>The Narrative — from the inside</h2>")
     out += [f"<p>{S.esc(p.strip())}</p>" for p in re.split(r"\n\s*\n", sec["narrative"]) if p.strip()]
     by_stage = {}
     for t in sec["techs"]:
@@ -99,12 +151,15 @@ def render_sector(sec, data):
         out.append(f"<h2>Stage {s['n']}: {S.esc(s['name'])}</h2><p><em>{S.esc(s['fn'])}</em></p>")
         for t in by_stage[sk]:
             ess = data["essence"].get(str(t["num"]), "")
+            nb = data.get("namedBy", {}).get(str(t["num"]), "")
             out.append(f"<h3>{int(t['num']):02d} · {S.esc(t['name'])}</h3>")
             if ess:
                 out.append(f"<p><em>{S.esc(ess)}</em></p>")
-            out.append(f"<p><strong>Individual.</strong> {S.esc(t['ind'])}</p>"
-                       f"<p><strong>Institutional.</strong> {S.esc(t['inst'])}</p>"
-                       f"<p><strong>Civilizational.</strong> {S.esc(t['civ'])}</p>")
+            if nb:
+                out.append(f'<p class="named-by"><small>Where the name comes from: {S.esc(nb)}</small></p>')
+            for key, lab in (("ind", "Individual"), ("inst", "Institutional"), ("civ", "Civilizational")):
+                ps = [p.strip() for p in re.split(r"\n\s*\n", t[key]) if p.strip()]
+                out.append(f"<p><strong>{lab}.</strong> {S.esc(ps[0])}</p>" + "".join(f"<p>{S.esc(p)}</p>" for p in ps[1:]))
     return "\n".join(out)
 
 
@@ -118,9 +173,7 @@ def build(h):
         order.append(dict(kind="closing", src=c, title=c["title"], eyebrow=c.get("kicker", ""), lede=c.get("sub"),
                           movement="Before the thirty", slug=S.slugify(c["title"], 48)))
     n = 0
-    for sec in data["sectors"]:
-        if sec["slug"] == "surveillance":
-            continue          # the book exchanges this one out
+    for sec in data["sectors"]:   # 29 sectors; The Mirror (below) is the thirtieth (13 Dec)
         n += 1
         if not sec.get("techs"):
             continue          # the book marks it "in production"
@@ -148,11 +201,15 @@ def build(h):
                           "institutional and societal scale.")
             cand = f"Manipulation in {c['src']['short']}: 30 Techniques"
             c["seo_title"] = S.fit_title(cand if len(cand) <= 65 else f"Manipulation in {c['src']['short']}", "The Fractal")
-            c["desc"] = S.clip(f"How love bombing, gaslighting and 28 more manipulation techniques run through "
-                               f"{c['src']['short'].lower()}, in a person, an institution and a society. Free, from The Fractal.", 158)
+            sl = c["src"]["short"].lower()       # whole sentences only (pass B, 13 Dec)
+            lead = (S.describe([f"How love bombing, gaslighting and 28 more manipulation techniques run through {sl}, "
+                                "in a person, an institution and a society."])
+                    or f"How 30 manipulation techniques run through {sl}, in a person, an institution and a society.")
+            c["desc"] = S.describe([lead], tail=["Free, from The Fractal."])
         else:
             c["seo_title"] = c["title"]
-            c["desc"] = S.clip(f"{c['title']}, from The Fractal (free): {c['lede'] or S.first_sentences(body, 120)}", 158)
+            c["desc"] = S.describe([c["lede"]], body, tail=[f"{S.plain(c['title'])}, from The Fractal, free to read online.",
+                                                            "From The Fractal, free to read online."])
         del c["src"]
     return order
 
@@ -169,6 +226,13 @@ def patch_index(h, chs):
     assert anchor in h, "fractal: updates heading not found"
     if "v4 &middot; November 8, 2026" not in h:
         h = h.replace(anchor, anchor + "          " + entry + "\n", 1)
+    entry41 = ('<p class="ch-p"><b>v4.1 &middot; December 8, 2026.</b> Each of the thirty techniques now says where its '
+               'name comes from, and the notice lists who coined the other named ideas and earlier work on the same ground. '
+               'Fixed two techniques whose one-line summaries were swapped (Spiritual Bypassing and Financial Control). '
+               'Long paragraphs are broken up for easier reading, the notice now states the privacy facts, and the links to the other books '
+               'go to their main addresses and use The Festie Codex&rsquo;s current name.</p>')
+    h = re.sub(r' *<p class="ch-p"><b>v4\.1 &middot; December 8, 2026\.</b>.*?</p>\n', "", h, flags=re.S)  # rewrite, not stack
+    h = h.replace(anchor, anchor + "          " + entry41 + "\n", 1)
     i = h.find('<div id="nf-chrome"')
     links = "".join(f'<li><a href="/{BOOK["slug"]}/{c["slug"]}" style="color:inherit">{S.esc(c["title"])}</a></li>'
                     for c in chs if (BOOK["slug"] != "festival" or c["eyebrow"].startswith("Guide for")))
@@ -187,7 +251,7 @@ def main():
     chs = build(h)
     S.write_book(BOOK, h, chs, OUT, RELATED)
     S.write(src, patch_index(h, chs))
-    S.make_og(BOOK, OUT, "Free to read · 30 techniques · 26 sectors", "One pattern. Every scale. Once you see it, you see it everywhere.")
+    S.make_og(BOOK, OUT, "Free to read · 30 techniques · 30 sectors", "One pattern. Every scale. Once you see it, you see it everywhere.")
     print(f"fractal: {len(chs)} pages")
     for c in chs:
         print(f"  {c['movement'][:20]:20} /fractal/{c['slug']:34} {len(S.plain(c['html']).split()):>6}w {len(c['heads']):>3}h  {c['seo_title'][:62]}")

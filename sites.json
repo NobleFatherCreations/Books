@@ -10,8 +10,33 @@
     "deploySource": "cli",
     "localSource": "hub/catalogue-redesign.html",
     "localSourceNote": "This is the first verified live deploy of the redesigned 'collected works' hub. A 2026-08-02 review package claimed the catalogue hub redesign was already deployed, but it did NOT byte-match live content at the time -- treat this 2026-08-05 deploy as the true first release.",
-    "version": "v17",
+    "version": "v20",
     "changelog": [
+      {
+        "date": "2026-12-14",
+        "version": "v20",
+        "summary": "Help line in the footer, tip-jar wording, About page section on how the books were made, contact and citation on About, menu and sitemap current."
+      },
+      {
+        "date": "2026-11-23",
+        "version": "v19",
+        "summary": "Who made this: Shae's full story on the homepage and at /about, with his Instagram, Threads and TikTok; the feedback link goes to TikTok."
+      },
+      {
+        "date": "2026-11-21",
+        "version": "v19",
+        "summary": "robots.txt lists 17 sitemaps, llms.txt lists every chapter of all 14 books, Topics page gains the seal menu, homepage menu lists all 21 entries."
+      },
+      {
+        "date": "2026-11-21",
+        "version": "v19",
+        "summary": "Owner fixes: NFC reading-position diagram, Motion and Sound switches in the header (phone included), stronger pendant glow and a touch hold that no longer cancels, Pattern Decoder and The Root linked in the menu."
+      },
+      {
+        "date": "2026-11-21",
+        "version": "v19",
+        "summary": "Full homepage redesign. Opens with a montage of the owner's logo figures settling into four doors (The Library, The Portals, The Listening Room, NFC guide); the book chooser and 3D book open the Library; four situation shelves with the three bigger-picture books behind a hold-to-open door; free tools; a working Listening Room (all 176 songs browsable and playable, now-playing bar); Portals from six sets with a charge-and-glow you paint by touch; NFC guide; the sitewide wax-seal Catalogue back in the corner; Still switch and opt-in sound; Leave now always on top. SEO: title and description for manipulation and narcissistic abuse, 18 'Look up a pattern' links into the Pattern Decoder and Topics, structured data naming those subjects. No version notes on the page (owner)."
+      },
       {
         "date": "2026-11-08",
         "version": "v17",
@@ -106,25 +131,29 @@
       "hub/og.png",
       "hub/robots.txt",
       "hub/sitemap.xml",
-      "hub/topics.html"
+      "hub/topics.html",
+      "hub/about.html",
+      "hub/netlify.toml",
+      "hub/netlify/"
     ],
-    "buildCommand": "python3 scripts/seo/build_hub.py && python3 scripts/seo/build_site.py",
+    "buildCommand": "python3 scripts/seo/build_home.py && python3 scripts/seo/build_site.py && python3 scripts/visit-counter.py hub/catalogue-redesign.html hub/topics.html hub/about.html",
     "lastDeploy": {
-      "id": "6af1238b68fb202899c80068",
-      "date": "2026-11-09",
-      "verified": "verify-deployed: in sync"
+      "date": "2026-12-14",
+      "version": "v20",
+      "deployId": "6b1f6fedeff3ed2c6f445cf4",
+      "commit": "f3b7631f0",
+      "branch": "claude/keen-cori-4y85ei",
+      "note": "v20: help line, About section, v5 remakes listed in llms.txt/sitemap; live = repo (Netlify rewrites only the feedback form tag)"
     },
-    "pendingDeploy": {
-      "since": "2026-11-09",
-      "note": "Repo is ahead of live by two lines only: the /fractal/entertainment proxy rules in hub/catalogue-redesign._redirects and one Sitemap line in hub/robots.txt. The page itself is unchanged. Deploy blocked by the permission classifier; awaiting the owner's 'deploy the homepage'. Staging recipe: index.html + _redirects + hub.siteFiles."
-    }
+    "visitCounter": "Homepage only. Function /api/visits (hub/netlify/functions/visits.mjs) needs Netlify env var CF_API_TOKEN (saved by the owner as CF_API_TOKEN1; the function reads either) (Functions scope). scripts/visit-counter.py adds the counter to the homepage and the Cloudflare beacon to any page missing it; it is chained in buildCommand.",
+    "buildNote": "v19 (2026-11-21, deployed): build ONLY with buildCommand (build_site.py writes the SEO head). build_site.py rewrites hub/og.png; restore with git checkout if the card is not meant to change. Test: node scripts/verify-hub.mjs http://127.0.0.1:8765/"
   },
   "projects": [
     {
       "codename": "decoder",
       "slug": "playbook",
       "title": "The Pattern Decoder",
-      "tagline": "310 tactics · put a name to what is happening",
+      "tagline": "335 tactics · put a name to what is happening",
       "url": "https://noblefathercreations.com/playbook",
       "netlifySite": "noblepatterns",
       "netlifySiteId": "8b3d5fdf-49e5-46eb-bb53-97d69039a44e",
@@ -134,8 +163,28 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v20",
+      "version": "v23",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v23",
+          "summary": "v23 (built 8 Dec, not deployed): on top of the deeper pages and checked sources, the privacy note names the one anonymous visit counter (Cloudflare Web Analytics, no cookie); the guide's About view and 'How this guide is made' page show the CC BY-NC-ND 4.0 licence and an email address for corrections. NOT yet deployed."
+        },
+        {
+          "date": "2026-12-08",
+          "version": "v23 (built, not deployed)",
+          "summary": "The Nov 23 rebuild (originally numbered v21 on another branch) merged on top of the live v22 credits. Built, not yet deployed (deploys with The Long After, the hub and the books on the owner's words). Plain pages now show all 21 parts of every entry (what it is not, ordinary explanations, false alarms, more worrying if, pattern over time, how it works, impact, repair and boundary checks); answer box with key signs; tactics link up to their patterns and to 109 new route pages; 'Research behind this' on 86 entries from 69 sources each verified against Crossref or Open Library and labelled; five more books in 'Where this comes up' with one row per book and the rest folded; 121 book links point straight at current addresses; 55 more 'Also called' names; safety boxes link to helplines by country; per-page share cards; real per-page dates; llms.txt lists every entry and llms-full.txt added; FAQ and citation structured data; About page; 404 page; titles kept under 60 characters."
+        },
+        {
+          "date": "2026-12-06",
+          "version": "v22",
+          "summary": "Every credit names a person. The 162 names the guide chose itself now read 'Name given by the Pattern Decoder (Noble Father Creations)' and then the published research (never 'coined by'). Popular terms with no single coiner (Hoovering, Bread-crumbing, Doxxing, Word Salad and others) now also name the researchers who study them; the Duluth Wheel credits Ellen Pence and colleagues; Catfish credits its directors. Tapping a section in a tactic's index highlights it at once (and the old flaky test now passes, 106/106). Sources page added to llms.txt."
+        },
+        {
+          "date": "2026-12-06",
+          "version": "v21",
+          "summary": "Every tactic and pattern (367) credits its source under its name: coined terms name the person or work (Perspecticide: Evan Stark, Coercive Control, 2007; developed by Lisa A. Fontes, Invisible Chains, 2015), framework items name the framework, concepts name the research, popular terms give their documented origin, and the guide's own names point to the closest research without claiming coinage. New /playbook/sources page lists all 367. Register content/decoder-v20/attributions.tsv; the build refuses to ship a tactic with no credit; audit scripts/decoder-attribution-audit.py."
+        },
         {
           "date": "2026-11-09",
           "version": "v20",
@@ -144,7 +193,7 @@
         {
           "date": "2026-10-27",
           "version": "v19",
-          "summary": "One scroll per tactic with a sticky four-part section index (keys 1-4, old /entry/slug/N links scroll to the section); the tabs, step bar, dock, swipe and every map or dot-track picture removed; Browse replaces the map; search field on Home; Quiet colours default with Vivid opt-in; frosted bars and grouped lists; sign bar slides away while reading down. Plain pages share the look. Findability: link-preview image, robots max-snippet, dateModified, /playbook/llms.txt. Suite 106 checks."
+          "summary": "One scroll per tactic with a sticky four-part section index (keys 1-4, old /entry/slug/N links scroll to the section); the tabs, step bar, dock, swipe and every map or dot-track picture removed; Browse replaces the map; search field on Home; Quiet colours default with Vivid opt-in; frosted bars and grouped lists; sign bar slides away while reading down. Plain pages share the look. Findability: link-preview image, robots max-snippet, dateModified, /playbook/llms.txt. Suite 106 checks. 2026-11-23: llms.txt linked from every page head and footer."
         },
         {
           "date": "2026-10-27",
@@ -246,12 +295,12 @@
       "repoPath": "instruments/playbook/site",
       "dataSource": "content/playbook-data.json",
       "lastDeploy": {
-        "date": "2026-11-09",
-        "version": "v20",
-        "deployId": "6af18f945eb27bb2b5d54b14",
-        "method": "netlify MCP deploy-site from a staging copy of instruments/playbook/site (384 files, 19 MB)",
-        "verified": "verify-deployed: 380 files identical to live; 301s for old addresses checked live; suite 105/106 (timing check, same on v19); axe clean",
-        "replaced": "v19 deploy 6ae0da00e86b4d164b8a4f3f"
+        "date": "2026-12-14",
+        "version": "v23",
+        "deployId": "6b1f6eaf2311d317c581ea27",
+        "commit": "9df3bbee8",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round; every live page md5 = repo"
       },
       "openItems": [
         {
@@ -330,8 +379,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v2",
+      "version": "v3",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v3",
+          "summary": "Fixes from the 13 Dec audit: heading, author and licence, not-therapy note, pause line before the deep questions, search and share tags, how it was written; menu counts current."
+        },
         {
           "date": "2026-09-01",
           "version": "v2",
@@ -347,6 +401,14 @@
       "repoPath": "instruments/shadowroot/index.html",
       "pendingDeploy": {
         "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
+      },
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v3",
+        "deployId": "6b1f6d04372747c6c9707beb",
+        "commit": "eabb4c4c9",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: audit fixes; menu counts; live md5 = repo"
       }
     },
     {
@@ -363,8 +425,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v6",
+      "version": "v6.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v6.1",
+          "summary": "Built, not deployed: chapters name who coined the tactics they teach (Stark, Freyd, de Becker, Forward, Hassan, Lifton, Walker and others) plus a terms list in Appendix C; the copyright panel's unfilled [Year] [Author Name] template line replaced with the licence and a corrections address; US DV hotline and 988 in Safety First; six chapter openings split mid-sentence rejoined. Second audit (Dec 10): terms list adds burnout, enmeshment, groupthink and spiritual abuse."
+        },
         {
           "date": "2026-11-08",
           "version": "v6",
@@ -389,9 +456,12 @@
       "repoPath": "library/feminine/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11b070c386018bd5ced31",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6d7921a6b88799afd5ed",
+        "commit": "ac2e2942b",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
       }
     },
     {
@@ -408,8 +478,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v6",
+      "version": "v6.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v6.1",
+          "summary": "Built, not deployed: Grown-Up Corners credit the people behind borrowed ideas (Fitzgerald for tricky people, Hamilton, Singer, Gottman, Skinner, Darley and Latane, Hassan, Siegel), negging re-attributed to pickup-artist guides, a where-these-ideas-come-from list in Resources, a corrections address on the back page, 3 long paragraphs split. Second audit (Dec 10): Where these ideas come from adds catfishing (Catfish, 2010)."
+        },
         {
           "date": "2026-11-08",
           "version": "v6",
@@ -434,9 +509,12 @@
       "repoPath": "library/children/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11b3153b8c9ec0981cfe5",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6d86c7d33477a9c9d6fc",
+        "commit": "ac2e2942b",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
       }
     },
     {
@@ -454,8 +532,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v15",
+      "version": "v15.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v15.1",
+          "summary": "Built, not deployed: Tapers' Sections credit Thorndike, Ross, Monin and Miller, Tedeschi and Calhoun; A Note on Methodology lists 25 borrowed terms and who first named them; corrections address on the copyright page; 390 paragraphs over 90 words split at sentence breaks. Second audit (Dec 10): methodology terms list adds burnout, cognitive load, concern trolling (hedged) and spiritual abuse."
+        },
         {
           "date": "2026-11-08",
           "version": "v15",
@@ -545,16 +628,19 @@
       "liveVerifiedNote": "Deployed via netlify-deploy-services-updater deploy-site + the returned one-shot proxy command, run from library/wook/. Live bytes (md5, 71a7871f...) confirmed identical to library/wook/index.html, both directly against the Netlify site URL and through the noblefathercreations.com/wook proxy path (200, 14,119,027 bytes all three). v14 patch note text and the rewritten Chapter 32 Save (the 'THEY FEEL SAFER THAN THEY ARE' line) both confirmed present on the live page. This field records what is actually live; 'version' records what has been built.",
       "reviewInProgress": "Full chapter-by-chapter review under content/wook-audits/wook-full-review-plan.md complete, including pass D2. v10 deployed 2026-09-15; see changelog.",
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11bc4c1816776b885dc9f",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v15.1",
+        "deployId": "6b1f6d9efd904aa8a813936b",
+        "commit": "ac2e2942b",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
       }
     },
     {
       "codename": "fractal",
       "slug": "fractal",
       "title": "The Fractal",
-      "tagline": "The architecture, 29 sectors wide",
+      "tagline": "The architecture, 30 sectors wide",
       "url": "https://noblefathercreations.com/fractal",
       "netlifySite": "thefractal",
       "netlifySiteId": "e94ed486-0392-4045-86c8-b9c3a26b911a",
@@ -564,8 +650,13 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v4",
+      "version": "v4.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v4.1",
+          "summary": "Where each technique's name comes from; terms and earlier-work lists; privacy facts; fixed the swapped Spiritual Bypassing / Financial Control summaries; long paragraphs split (built, not deployed) Second audit (Dec 10): notice adds 23 more credits (fight-or-flight to Mandelbrot); links to the other books use their main addresses and The Festie Codex's name."
+        },
         {
           "date": "2026-11-08",
           "version": "v4",
@@ -590,9 +681,12 @@
       "repoPath": "library/fractal/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11b5c1255ca0f56129311",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v4.1",
+        "deployId": "6b1f6e2bb1e8cb53b44168a9",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       }
     },
     {
@@ -614,8 +708,18 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v6",
+      "version": "v6.2",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v6.2",
+          "summary": "138 of 195 sources on the episode pages link to the original (each checked); new share card in The Long After design."
+        },
+        {
+          "date": "2026-12-08",
+          "version": "v6.1",
+          "summary": "Built, not deployed: originators credited where coined terms are explained (Shay/Litz, Hochschild, Festinger, Cannon, Freudenberger, Horton and Wohl), a terms-and-who-coined-them list ends the sources, 80 paragraphs over 90 words split at sentence breaks, and a 988 line in the legal notice. Second audit (Dec 10): terms list adds coercive control, fractal, learned helplessness and the shadow; book cards now link to /wook, /feminine, /children, /fractal (were old netlify.app addresses), use The Festie Codex's name and describe The Fractal correctly."
+        },
         {
           "date": "2026-11-08",
           "version": "v6",
@@ -645,9 +749,12 @@
       "repoPath": "library/fracture/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11ac8ecb9ca19341af288",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v6.2",
+        "deployId": "6b1fa858f7fb6fa9139bc5bf",
+        "commit": "9233d982c",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v6.2: 138 sources linked, new share card"
       }
     },
     {
@@ -669,8 +776,23 @@
         "deployed": true,
         "deployedAt": "2026-08-05"
       },
-      "version": "v3",
+      "version": "v5.1",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5.1",
+          "summary": "Every web address in the sources is a link; a new Sources page lists all 705 sources with the chapters that use them; new share picture."
+        },
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (74 chapters): plain answers first, how feeds and apps steer you and how to step back, sources on every chapter, Leave on every page, private search, nothing tracked. Design pass still to come."
+        },
+        {
+          "date": "2026-11-21",
+          "version": "v4",
+          "summary": "SEO round 2: one crawlable page per chapter (title, description, canonical, Book/Chapter/Breadcrumb data, share card, sitemap), a contents page, links from each chapter to the matching Pattern Decoder pages, and the findability head on the book itself. Also: the new signed cover art on the book page (cover.webp), the seal menu lists all 21 books and projects on every page, and the old \"no analytics\" line is removed. Built by scripts/seo/build_jsbook.py; Deployed 2026-11-21."
+        },
         {
           "date": "2026-09-01",
           "version": "v3",
@@ -690,9 +812,12 @@
       "repoPath": "library/loop/index.html",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-11-08",
-        "deployId": "6af0f8994deb519e0faa55d6",
-        "note": "Sacred Divide name + menu label fixes; verify-deployed in sync."
+        "date": "2026-12-14",
+        "version": "v5.1",
+        "deployId": "6b1fa69735303c7642b979a8",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.1: sources are links, Sources page (705), new share card"
       }
     },
     {
@@ -714,8 +839,33 @@
         "deployed": true,
         "deployedAt": "2026-08-05"
       },
-      "version": "v3",
+      "version": "v5.8",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5.8",
+          "summary": "Every web address in the sources is a link; long addresses on the Sources page fit a phone screen (it was wider than the screen); new share picture with the right chapter count (59)."
+        },
+        {
+          "date": "2026-12-08",
+          "version": "v5.7",
+          "summary": "Credits: the people behind the terms the book explains are named where each term is explained (gaslighting from Hamilton's Gas Light, confirmation bias and Wason, halo effect and Thorndike, love bombing and Singer, flying monkeys and Oz, coercive control and Stark), on 8 A to Z entries, and in a new 'Terms and who coined them' list in How to use this book, with matching Sources. Kahneman and Klein (2009) now tied to its claim in the gut-sensor chapter. 'It won't track you' now names the anonymous Cloudflare counter; a corrections email added. 12 paragraphs over 90 words split (the 7 Dec edits had left 11). credit-scan.py now scans every Weighing page. Built and checked (fast pipeline); browser checks not run (no Chromium in this session). NOT yet deployed. Second audit (Dec 10): terms list adds trauma bond, Lifton's terms, attachment styles, intermittent reinforcement, context collapse, cognitive load, I-statements, parentification, negging, catfishing and three hedged popular terms."
+        },
+        {
+          "date": "2026-12-06",
+          "version": "v5.6",
+          "summary": "The chapters read more like a friend talking you through the ideas: plainer words, full sentences, short connecting lines (about 700 edits across all 14 sources, no safety wording or links changed, no new facts). The kit opens as a small sheet from the cover. Movement V on the contents page has its own opener (a large red V, a larger mirror plate, a paper proof sheet that lifts off as you scroll, none under reduced motion). 178 checks pass; the text baseline was regenerated, so the text gate guards future drift only. Not read through by a person after the edits. Source audit: every researcher or author named in the prose now has a matching entry in a Sources list (added Freyd 1997 and Harsey et al. 2017 for DARVO to four more chapters, Hassan and Haslam and Stark to the A to Z, Bond and DePaulo and Kruger et al. to the questions page). Deployed 2026-12-06. 7 Dec: a two-line rhyme now ends 61 chapters, to make each idea easier to remember."
+        },
+        {
+          "date": "2026-12-01",
+          "version": "v5",
+          "summary": "New design across the whole book, built from the approved final comp: heavy letterpress type (Ultra, Crimson Pro), aged-paper and obsidian grounds, a cover under a tissue guard that lifts, the brand-figure Lens (a porcelain mask lifts off to show the plain meaning) on the home page and every quiz line, a pinned engraved balance on the gradient chapter where the heart cools as the evidence fills, a tally contents dial, a fanned kit card file, pressed-type chapter titles, a plate for each movement, labelled cards for the short answer and every block, a theme button in the rail, and larger print for small text. Safety is function only: Find help, Leave, discreet mode and the quiet pages keep their behaviour. The words of the book did not change. 178 checks pass. Built with SKIN=v8 by scripts/seo/build_scale_v2.py. Deployed 2026-12-01."
+        },
+        {
+          "date": "2026-11-21",
+          "version": "v4",
+          "summary": "SEO round 2: one crawlable page per chapter (title, description, canonical, Book/Chapter/Breadcrumb data, share card, sitemap), a contents page, links from each chapter to the matching Pattern Decoder pages, and the findability head on the book itself. Also: the new signed cover art on the book page (cover.webp), the seal menu lists all 21 books and projects on every page, and the old \"no analytics\" line is removed. Built by scripts/seo/build_jsbook.py; Deployed 2026-11-21."
+        },
         {
           "date": "2026-09-01",
           "version": "v3",
@@ -734,8 +884,13 @@
       ],
       "repoPath": "library/scale/index.html",
       "section": "library",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. It names the faith book 'The Sacred Divide' (renamed 2026-09-27; live on /faith since 2026-09-28); live still says 'The Coercive Control Codex' in this book's menu and in two sentences. Only that text differs, 2 lines in the menu plus 4 in body text. Needs the owner's explicit go-ahead to deploy (single-file site, id 27ab9f53-5850-4fb1-8bed-6513b33ee11f). Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v5.8",
+        "deployId": "6b1fa94522fb7c2448536b44",
+        "commit": "b4b33be72",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.8: sources linked, Sources page fits phones, new share card (59 chapters)"
       }
     },
     {
@@ -753,8 +908,18 @@
         "checkedAt": "2026-10-27",
         "note": "v5 pages generated by scripts/sacred-divide-site.py --live and scanned before deploy: no HTML comments, no build notes, no placeholders, no old help-line numbers, no external requests except the intended anonymous Cloudflare visit counter."
       },
-      "version": "v6",
+      "version": "v6.2",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v6.2",
+          "summary": "First mention of a known control tactic links to its Pattern Decoder entry; the reference edition at /faith/codex is back (it was missing live), with the crazy-wisdom correction; new share picture."
+        },
+        {
+          "date": "2026-12-08",
+          "version": "v6.1",
+          "summary": "Built, not deployed: each of the 30 techniques says where its name comes from (22 credited, from the Decoder credit register); coercive control credited to Evan Stark; tables explain the dash; corrections address and privacy facts on every page; 53 long paragraphs split (8 single sentences remain). og image not regenerated (no browser here). Second audit (Dec 10): front-page notice names who coined seven more ideas the pages use (Festinger, Maslow, Freudenberger, Hochschild, Jung, Leary and colleagues, Hunter)."
+        },
         {
           "date": "2026-11-08",
           "version": "v6",
@@ -797,9 +962,12 @@
         "note": "Never shipped. Superseded 2026-09-28 by the one-page-per-tradition redesign. Carried over from its owner decisions: the anonymous Cloudflare visit counter, and truthful privacy wording. Not carried over: the on-device section saver (the redesign keeps its state in the URL instead of storage)."
       },
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11c02233ad861dc5cea34",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v6.2",
+        "deployId": "6b1fa6c243588c4374710076",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v6.2: Decoder links at first mention, /faith/codex restored (was 404), PDFs kept, new share card"
       }
     },
     {
@@ -821,8 +989,18 @@
         "found": false,
         "checkedAt": "2026-08-02"
       },
-      "version": "v5",
+      "version": "v6",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v6",
+          "summary": "Menu counts current (335 tactics, 34 traditions)."
+        },
+        {
+          "date": "2026-11-21",
+          "version": "v5",
+          "summary": "Audio restored: all 176 songs uploaded from the owner's Drive folder (they had never been on the site, so every Play returned an error). Page unchanged."
+        },
         {
           "date": "2026-09-01",
           "version": "v5",
@@ -843,6 +1021,10 @@
       "repoPath": "instruments/music/index.html",
       "pendingDeploy": {
         "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
+      },
+      "lastDeploy": {
+        "date": "2026-11-21",
+        "verified": "176 of 176 audio files live at the right sizes; page byte-identical to the previous live page"
       }
     },
     {
@@ -860,8 +1042,13 @@
         "found": false,
         "checkedAt": "2026-08-10"
       },
-      "version": "v11",
+      "version": "v11.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v11.1",
+          "summary": "Built, not deployed: who first named each idea, credited where each guide explains it (29 places across 21 guides); a Terms and who coined them list and privacy facts in the notice; 293 long passages split into paragraphs (book and pages render a blank line as a new paragraph); 18 single long sentences remain. og image not regenerated (no browser here). Second audit (Dec 10): terms list adds flow, peak experience, ego dissolution, radical acceptance and culture of silence."
+        },
         {
           "date": "2026-11-08",
           "version": "v11",
@@ -923,9 +1110,12 @@
       "liveVersion": "v11",
       "liveVerifiedAt": "2026-09-17",
       "lastDeploy": {
-        "date": "2026-11-09",
-        "deployId": "6af11b8a64d52a983cca7517",
-        "note": "Round 1 findability; verify-deployed in sync (all pages)."
+        "date": "2026-12-14",
+        "version": "v11.1",
+        "deployId": "6b1f6e39c1b41cc37415a489",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
       }
     },
     {
@@ -948,8 +1138,28 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v3",
+      "version": "v6.1",
       "changelog": [
+        {
+          "date": "2026-12-08",
+          "version": "v6.1",
+          "summary": "Release round to the Book Flow v4 review checklist: coined terms credited where readers meet them (coercive control/Stark, DARVO/Freyd, grey rock/Skylar, coerced debt/Littwin, parentification, Stockholm syndrome, fawning, post-traumatic growth, emotional blackmail, future faking, breadcrumbing) in 30 chapters, credits on 15 A to Z entries, a 'Terms and who coined them' list in How to use this book; privacy note corrected (it said nothing tracks you; now names the anonymous Cloudflare counter); contact and corrections email. Built and checked; NOT yet deployed. Second audit (Dec 10): terms list adds enmeshment (Minuchin) and self-compassion (Neff)."
+        },
+        {
+          "date": "2026-11-23",
+          "version": "v6",
+          "summary": "Step 2 writing pass (best-friend voice, owner-approved) on all 97 pages: handoffs, closing action steps, decoder replies, GEO definitions, jurisdiction notes, weaponization counter-notes, sister-book bridges, steelman 3 + fact check. Design: direction A 'Notes on the table' + C cover tiles on Dusk to first light; shell (Just the steps toggle, progress, reading time, on-this-page, byline + author strip to /about, share line, discreet mode, Esc x2 Leave, print sheets, rail + dock, real checkboxes). FAQ schema restored. Deployed 2026-11-23 (deploy 6b0461fd63d6756ab403bce1)."
+        },
+        {
+          "date": "2026-11-22",
+          "version": "v5",
+          "summary": "Second edition: full voice rewrite and expansion to 96 pages (83 chapters in 11 parts, start pages, toolbox), built by scripts/seo/build_longafter_v2.py from content/longafter-v2; Dusk-to-first-light design; static crawlable pages, offline search, whole-book page, old #/c/N links forwarded. Built and checked; NOT yet deployed. | 2026-11-22 polish round: 15 new sections from Google search-suggestion and Search Console data (trauma bond vs Stockholm syndrome, legal abuse syndrome, covert narcissist co-parenting, court parenting classes, dissociation, funding, no-fault divorce, power and control wheel); AI-writing and copy-edit passes; tap-to-call numbers and emergency buttons on the crisis page; design-review fixes (Leave spacing, safety banner above the fold, AA contrast on late parts, dawn glow grows by part, press feedback, print styles); schema citations and visible review date; The Long After now feeds the site-wide Topics page and llms.txt summaries; scripts/longafter-pipeline.sh runs every check. NOT yet deployed. | 2026-11-22 expansion round: book expanded from 55,682 to 96,674 words (two passes, every chapter), voice audit (scripts/longafter-voice.py), duplicate check (scripts/longafter-dupes.py), no-AI-slop pass, steelman round 2 (STEELMAN-2.md, 11 gaps filled), fact check with 4 corrections and 28 new source lines, full pipeline passing. Design phase next. NOT deployed. | Final writing round: completeness and tone audits, 21 A to Z terms, new appendix 'Every source in this book' (263 sources, 104 linked), every internal and external link checked. Writing finished; design next. NOT deployed."
+        },
+        {
+          "date": "2026-11-21",
+          "version": "v4",
+          "summary": "SEO round 2: one crawlable page per chapter (title, description, canonical, Book/Chapter/Breadcrumb data, share card, sitemap), a contents page, links from each chapter to the matching Pattern Decoder pages, and the findability head on the book itself. Also: the new signed cover art on the book page (cover.webp), the seal menu lists all 21 books and projects on every page, and the old \"no analytics\" line is removed. Built by scripts/seo/build_jsbook.py; Deployed 2026-11-21."
+        },
         {
           "date": "2026-09-01",
           "version": "v3",
@@ -968,8 +1178,20 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-the-long-after.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v6.1",
+        "deployId": "6b1f6e1d85c2652628b98312",
+        "commit": "1e4f44f94",
+        "branch": "claude/keen-cori-4y85ei",
+        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
+      },
+      "workInProgress": {
+        "what": "Expansion to roughly double (owner, 2026-11-22): outline every chapter, write part by part, then voice audit, no-AI-slop, steelman, fact check, pipeline; design only after the writing is audited; deploy only on the owner's words.",
+        "checklist": "content/longafter-v2/CHECKLIST.md",
+        "progress": "content/longafter-v2/progress.json",
+        "outline": "content/longafter-v2/EXPANSION-OUTLINE.md",
+        "tracker": "scripts/longafter-progress.py"
       }
     },
     {
@@ -992,8 +1214,23 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v3",
+      "version": "v5.1",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5.1",
+          "summary": "Every web address in the sources is a link; a new Sources page lists all 499 sources with the chapters that use them; new share picture."
+        },
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (81 chapters): plain answers first, help that takes men seriously, sources on every chapter, Leave on every page, private search, discreet mode. Design pass still to come."
+        },
+        {
+          "date": "2026-11-21",
+          "version": "v4",
+          "summary": "SEO round 2: one crawlable page per chapter (title, description, canonical, Book/Chapter/Breadcrumb data, share card, sitemap), a contents page, links from each chapter to the matching Pattern Decoder pages, and the findability head on the book itself. Also: the new signed cover art on the book page (cover.webp), the seal menu lists all 21 books and projects on every page, and the old \"no analytics\" line is removed. Built by scripts/seo/build_jsbook.py; Deployed 2026-11-21."
+        },
         {
           "date": "2026-09-01",
           "version": "v3",
@@ -1012,8 +1249,13 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-the-silence.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v5.1",
+        "deployId": "6b1fa62c93d1daa4d9f2c04d",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.1: sources are links, Sources page (499), new share card"
       }
     },
     {
@@ -1036,8 +1278,23 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v3",
+      "version": "v5.1",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5.1",
+          "summary": "Every web address in the sources is a link; a new Sources page lists all 646 sources with the chapters that use them; new share picture."
+        },
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (83 chapters): plain answers first, state-by-state notes, sources on every chapter, Leave on every page, private search, discreet mode. Design pass still to come."
+        },
+        {
+          "date": "2026-11-21",
+          "version": "v4",
+          "summary": "SEO round 2: one crawlable page per chapter (title, description, canonical, Book/Chapter/Breadcrumb data, share card, sitemap), a contents page, links from each chapter to the matching Pattern Decoder pages, and the findability head on the book itself. Also: the new signed cover art on the book page (cover.webp), the seal menu lists all 21 books and projects on every page, and the old \"no analytics\" line is removed. Built by scripts/seo/build_jsbook.py; Deployed 2026-11-21."
+        },
         {
           "date": "2026-09-01",
           "version": "v3",
@@ -1056,22 +1313,27 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-at-will.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v5.1",
+        "deployId": "6b1fa64d348d334568c3d9d9",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.1: sources are links, Sources page (646), new share card"
       }
     },
     {
       "codename": null,
       "slug": "repair",
       "title": "The Repair",
-      "tagline": "For the person on the other side of it",
+      "tagline": "For anyone who wants their abusive behavior to stop",
       "url": "https://noblefathercreations.com/repair",
       "netlifySite": "noble-the-repair",
       "netlifySiteId": "e91359be-0cf1-4390-8ce6-9660252b28cb",
       "deploySource": "cli (via @netlify/mcp deploy-site)",
       "hasGitRepo": true,
       "repoPath": "library/repair/index.html",
-      "chapters": 48,
+      "chapters": 91,
       "words": 27673,
       "selfContained": true,
       "houseTabLeak": {
@@ -1080,8 +1342,23 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v3",
+      "version": "v5",
       "changelog": [
+        {
+          "date": "2026-12-15",
+          "version": "v5",
+          "summary": "Remade for its real reader (owner, 14 Dec): 91 chapters in eleven parts, written without sugar-coating, every chapter with a short answer, one step to take alone and linked sources; book-wide Sources page; terms credited; Leave button. Plain interim styling (design/repair-v1/skin.py) until the owner's own design replaces it (owner, 15 Dec: 'I'll do design and redeploy later')."
+        },
+        {
+          "date": "2026-12-08",
+          "version": "v4.1",
+          "summary": "Built, not deployed: sources for the well-evidenced points (Campbell 2003, Stith 2000, van der Helm 2010, Marlatt and Gordon 1985, Babcock 2004); coercive control credited to Evan Stark; a line on checking whether a programme is certified; corrections address, privacy facts and licence on the limits page; meta description no longer repeats the tagline (build_jsbook summary). og image not regenerated (no browser here). Second audit (Dec 10): limits page gains a short Terms and who coined them list (coercive control, emotional labour, gaslighting, abstinence violation effect)."
+        },
+        {
+          "date": "2026-11-21",
+          "version": "v4",
+          "summary": "SEO round 2: one crawlable page per chapter (title, description, canonical, Book/Chapter/Breadcrumb data, share card, sitemap), a contents page, links from each chapter to the matching Pattern Decoder pages, and the findability head on the book itself. Also: the new signed cover art on the book page (cover.webp), the seal menu lists all 21 books and projects on every page, and the old \"no analytics\" line is removed. Built by scripts/seo/build_jsbook.py; Deployed 2026-11-21."
+        },
         {
           "date": "2026-09-01",
           "version": "v3",
@@ -1102,6 +1379,11 @@
       "netlifyUrl": "https://noble-the-repair.netlify.app/",
       "pendingDeploy": {
         "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
+      },
+      "lastDeploy": {
+        "date": "2026-11-21",
+        "deployId": "6b0205404c706349f23b9f6a",
+        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
       }
     },
     {
@@ -1124,8 +1406,23 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v3",
+      "version": "v5.1",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v5.1",
+          "summary": "Every web address in the sources is a link; a new Sources page lists all 535 sources with the chapters that use them; new share picture."
+        },
+        {
+          "date": "2026-12-14",
+          "version": "v5",
+          "summary": "v5: the book rebuilt from scratch (76 chapters): plain answers first, what to freeze and who to call, a page for professionals, sources on every chapter, Leave on every page, private search. Design pass still to come."
+        },
+        {
+          "date": "2026-11-21",
+          "version": "v4",
+          "summary": "SEO round 2: one crawlable page per chapter (title, description, canonical, Book/Chapter/Breadcrumb data, share card, sitemap), a contents page, links from each chapter to the matching Pattern Decoder pages, and the findability head on the book itself. Also: the new signed cover art on the book page (cover.webp), the seal menu lists all 21 books and projects on every page, and the old \"no analytics\" line is removed. Built by scripts/seo/build_jsbook.py; Deployed 2026-11-21."
+        },
         {
           "date": "2026-09-01",
           "version": "v3",
@@ -1144,8 +1441,13 @@
       ],
       "section": "library",
       "netlifyUrl": "https://noble-the-slow-take.netlify.app/",
-      "pendingDeploy": {
-        "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v5.1",
+        "deployId": "6b1fa67cd1367a9d4e9bc488",
+        "commit": "ddea1d770",
+        "branch": "claude/hopeful-brahmagupta-yzhqr6",
+        "note": "v5.1: sources are links, Sources page (535), new share card"
       }
     },
     {
@@ -1171,6 +1473,29 @@
           "summary": "First edition online in the field-guide look of the sector PDFs: 335 tactics across eight stages, 153 patterns in ten families, the ten that matter most, sector standards and an A to Z. Deploy 6af1aefc6c9586bcb9b0274c."
         }
       ]
+    },
+    {
+      "codename": "fractal2-corp",
+      "slug": "fractal2-corporate",
+      "title": "Fractal²: Corporate & Consulting",
+      "tagline": "138 manipulation chains, each a full story with what to notice and what to do",
+      "url": "https://fractal2-corporate.netlify.app/fractal2/corporate",
+      "finalUrl": "https://noblefathercreations.com/fractal2/corporate",
+      "repoPath": "library/fractal2/site/fractal2/corporate.html (+ library/fractal2/site/fractal2/corporate/)",
+      "buildCommand": "python3 design/chains/build.py corp && python3 design/chains/verify.py corp",
+      "source": "content/fractal/_packages/combo_clusters_markdown_v2/CORP (owner package, verbatim)",
+      "deployed": true,
+      "deployNote": "Standalone Netlify site (owner go-ahead 2026-11-21). Staged folder = fractal2/corporate.html + fractal2/corporate/ + fractal2/_a/f/chains-* fonts and licences, plus _redirects (/, /fractal2, /fractal2/hub -> /fractal2/corporate, 302) and _headers (font caching). Not yet proxied onto noblefathercreations.com: that needs /fractal2/* rules in hub/catalogue-redesign._redirects and a hub redeploy.",
+      "version": "v1",
+      "changelog": [
+        {
+          "date": "2026-11-20",
+          "version": "v1",
+          "summary": "First edition: landing page, 10 categories, all 138 Corporate & Consulting manipulation chains in full."
+        }
+      ],
+      "siteId": "c336cd65-b9aa-4c4f-b6ef-da033f5fab11",
+      "lastDeploy": "2026-11-21 (deploy 6b00f7fc1dae013c5c710561)"
     }
   ],
   "craftBusiness": [
@@ -1282,8 +1607,13 @@
         "hub"
       ],
       "houseTab": "Carries the full 20-volume nf-chrome drawer, installed by scripts/nfcguide-chrome.py. Deliberately asymmetric: the guide links out to all twenty, but is NOT added to their drawers -- only the hub features it. Do not add it to scripts/nf-catalogue.py without being asked.",
-      "version": "v2",
+      "version": "v3",
       "changelog": [
+        {
+          "date": "2026-12-14",
+          "version": "v3",
+          "summary": "139 recipes everywhere, licence, search and share tags, 404 description, how it was written; analytics beacon."
+        },
         {
           "date": "2026-09-04",
           "version": "v2",
@@ -1294,7 +1624,14 @@
           "version": "v1",
           "summary": "First release. The complete guide to programming an NFC tag with the free NFC Tools app -- 139 searchable recipes for iPhone and Android, the five steps every one of them shares, how to pick a tag, and twelve real failure modes with what fixes each. Brought onto the house typefaces and colours so it matches the rest of the site, given the catalogue drawer that reaches every other project, and had every placeholder link filled in -- fourteen of them, including the share card and the sitemap, which would all have shipped dead. Also fixed two bugs in its own page: scrolling quickly to the bottom could leave whole blocks of cards permanently invisible on the way back up, and the app screenshots disappeared for anyone who reached it without the trailing slash on the address."
         }
-      ]
+      ],
+      "netlifySiteId": "d0ad7450-3016-4389-8111-65783369677c",
+      "lastDeploy": {
+        "date": "2026-12-14",
+        "version": "v3",
+        "deployId": "6b1f6ed5e9b3fbd5c9b964a5",
+        "note": "14 Dec round; live md5 = repo"
+      }
     }
   ],
   "otherLiveSites": [

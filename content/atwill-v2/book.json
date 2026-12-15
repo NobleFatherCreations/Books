@@ -1,0 +1,78 @@
+{
+  "_note": "Draft, 10 Dec 2026: only what Phase 1 and Phase 2 (measure) need. Shapes, concepts, voice and bridges wait on the owner's Phase 0 answers and the approved outline. Owner answers 10 Dec: best-friend voice, US only (federal plus state pointers), full coverage, psych-led design.",
+  "slug": "atwill",
+  "title": "At Will",
+  "source": "content/atwill-v2",
+  "plan": "plan.json",
+  "countries": [
+    "US"
+  ],
+  "shapes_allowed": [
+    "scenario",
+    "question",
+    "myth",
+    "tool"
+  ],
+  "chapter_class": {
+    "crisis": "heavy",
+    "legal_parts": []
+  },
+  "gate": {
+    "para_warn": 60,
+    "para_fail": 90,
+    "anchor_every": 350,
+    "grade_max": {
+      "crisis": 8,
+      "default": 9,
+      "legal": 11
+    }
+  },
+  "concepts": {},
+  "remake": {
+    "scene_line": "*Made up. You've worked with them.*",
+    "safety_slug": "if-youre-not-safe-at-work",
+    "grade_max": {
+      "default": 9,
+      "start": 8,
+      "v": 11,
+      "iii": 10
+    },
+    "last_slug": "what-changes-at-scale",
+    "exempt": {
+      "where-are-you-right-now": [
+        "sort"
+      ],
+      "if-youre-not-safe-at-work": [
+        "sort"
+      ],
+      "how-to-use-this-book": [
+        "sort",
+        "sources"
+      ],
+      "terms-and-who-coined-them": [
+        "summary",
+        "try",
+        "sort",
+        "handoff"
+      ],
+      "what-this-book-might-have-wrong": [
+        "sort"
+      ]
+    },
+    "repeat_ok": [
+      "made up. you've worked with them",
+      "if you're in danger right now",
+      "this is not legal advice",
+      "if you're in danger right now, call 911",
+      "call or text 988 (the 988 suicide & crisis lifeline)",
+      "if work has you thinking about not being here",
+      "if work has you thinking about not being here, call or text 988 (the 988 suicide & crisis lifeline)"
+    ]
+  },
+  "label": "Made up. You've worked with them.",
+  "build": {
+    "skin": "design/atwill-v1/skin.py",
+    "version": "v5.1",
+    "out": "library/atwill"
+  }
+}

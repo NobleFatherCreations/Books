@@ -1,0 +1,101 @@
+[
+ {
+  "id": 336228,
+  "file": "durer-melencolia-1514.webp",
+  "title": "Melencolia I",
+  "artist": "Albrecht D\u00fcrer",
+  "date": "1514",
+  "medium": "Engraving",
+  "public_domain": true,
+  "licence": "CC0 (The Met Open Access)",
+  "source": "https://www.metmuseum.org/art/collection/search/336228",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP820348.jpg",
+  "size_kb": 1357
+ },
+ {
+  "id": 423841,
+  "file": "debruyn-justice-1650.webp",
+  "title": "Justice, from the Cardinal Virtues",
+  "artist": "Nicolaes de Bruyn",
+  "date": "1648\u201356",
+  "medium": "Engraving",
+  "public_domain": true,
+  "licence": "CC0 (The Met Open Access)",
+  "source": "https://www.metmuseum.org/art/collection/search/423841",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP837136.jpg",
+  "size_kb": 1158
+ },
+ {
+  "id": 391087,
+  "file": "durer-justice-1499.webp",
+  "title": "Justice",
+  "artist": "Albrecht D\u00fcrer",
+  "date": "ca. 1499",
+  "medium": "Engraving",
+  "public_domain": true,
+  "licence": "CC0 (The Met Open Access)",
+  "source": "https://www.metmuseum.org/art/collection/search/391087",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP815402.jpg",
+  "size_kb": 817
+ },
+ {
+  "id": 364647,
+  "file": "moreau-maker-of-scales-1763.webp",
+  "title": "The Maker of Scales",
+  "artist": "Jean Michel Moreau le Jeune",
+  "date": "ca. 1763",
+  "medium": "Pen and black ink, brush and brown and gray wash, and graphite",
+  "public_domain": true,
+  "licence": "CC0 (The Met Open Access)",
+  "source": "https://www.metmuseum.org/art/collection/search/364647",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP807762.jpg",
+  "size_kb": 387
+ },
+ {
+  "id": 428829,
+  "file": "master-es-letter-e-1466.webp",
+  "title": "The Letter E, from The Alphabet",
+  "artist": "Master ES",
+  "date": "1466\u201367",
+  "medium": "Engraving",
+  "public_domain": true,
+  "licence": "CC0 (The Met Open Access)",
+  "source": "https://www.metmuseum.org/art/collection/search/428829",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP832292.jpg",
+  "size_kb": 697
+ },
+ {
+  "id": 194052,
+  "file": "cabrier-watch-movement-1750.webp",
+  "title": "Watch movement",
+  "artist": "Charles Cabrier II",
+  "date": "ca. 1740\u201360",
+  "medium": "Silver enamel, gilt-metal",
+  "public_domain": true,
+  "licence": "CC0 (The Met Open Access)",
+  "source": "https://www.metmuseum.org/art/collection/search/194052",
+  "image": "https://images.metmuseum.org/CRDImages/es/original/DP-12675-065.jpg",
+  "size_kb": 126
+ },
+ {
+  "id": 473394,
+  "file": "byzantine-balance-scale-500.webp",
+  "title": "Wooden Box with Bronze Balance Scale",
+  "artist": "",
+  "date": "500\u2013600",
+  "medium": "Wooden box and copper alloy scale",
+  "public_domain": true,
+  "licence": "CC0 (The Met Open Access)",
+  "source": "https://www.metmuseum.org/art/collection/search/473394",
+  "image": "https://images.metmuseum.org/CRDImages/md/original/sf14-2-2a-es13.jpg",
+  "size_kb": 165
+ },
+ {
+  "id": 428829,
+  "file": "paper-1466-margin.webp",
+  "title": "Paper texture cropped from the blank margin of Master ES, The Letter E (1466-67)",
+  "licence": "CC0 (The Met Open Access)",
+  "source": "https://www.metmuseum.org/art/collection/search/428829",
+  "size_kb": 77
+ }
+]

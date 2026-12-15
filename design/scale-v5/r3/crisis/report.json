@@ -1,0 +1,326 @@
+{
+ "url": "http://localhost:8765/scale/when-weighing-stops",
+ "at": "2026-11-30T03:53:26.119Z",
+ "engine": "chromium",
+ "profiles": {
+  "phone-dark": {
+   "steps": 16,
+   "fonts": [
+    "Public Sans",
+    "Bricolage",
+    "PS-fallback"
+   ],
+   "tokens": {
+    "radii": 6,
+    "shadows": 4,
+    "families": [
+     "Public Sans",
+     "Bricolage",
+     "ui-monospace",
+     "Georgia",
+     "system-ui"
+    ],
+    "colors": 12
+   },
+   "motion": {
+    "frames": 661,
+    "p50": 16.7,
+    "p95": 16.7,
+    "max": 33.3,
+    "over33": 0,
+    "over50": 0,
+    "longTasks": 0,
+    "longTaskMs": 0,
+    "reached": 100
+   },
+   "pixels": {
+    "hues": [
+     2,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "empty": [
+     0.21,
+     0.17,
+     0.13,
+     0.16,
+     0.27,
+     0.24,
+     0.21,
+     0.17,
+     0.29,
+     0.36,
+     0.32,
+     0.25,
+     0.36,
+     0.29,
+     0.48,
+     0.45
+    ],
+    "focal": [
+     0.22,
+     0.17,
+     0.17,
+     0.18,
+     0.2,
+     0.16,
+     0.17,
+     0.18,
+     0.19,
+     0.22,
+     0.23,
+     0.21,
+     0.2,
+     0.18,
+     0.31,
+     0.29
+    ],
+    "sizes": [],
+    "sync": [
+     0,
+     0.031,
+     0.029
+    ],
+    "contact": "design/scale-v5/r3/crisis/phone-dark/contact.jpg"
+   },
+   "problems": [
+    [
+     "WARN",
+     "tap targets under 40px",
+     [
+      "a.home \"The Weighing\" 97x39",
+      "a \"Full notice\" 72x17",
+      "a \"If you’re not safe right now\" 225x21",
+      "a \"Isolation\" 72x21"
+     ]
+    ],
+    [
+     "WARN",
+     "5 font families in use: Public Sans, Bricolage, ui-monospace, Georgia, system-ui (rule: max 2)"
+    ],
+    [
+     "WARN",
+     "12 distinct text colours (aim <= 6)"
+    ],
+    [
+     "WARN",
+     "low focal dominance (0.21): screens may lack one clear focal point"
+    ]
+   ]
+  },
+  "phone-reduced": {
+   "steps": 16,
+   "fonts": [
+    "Public Sans",
+    "Bricolage",
+    "PS-fallback"
+   ],
+   "tokens": {
+    "radii": 6,
+    "shadows": 4,
+    "families": [
+     "Public Sans",
+     "Bricolage",
+     "ui-monospace",
+     "Georgia",
+     "system-ui"
+    ],
+    "colors": 12
+   },
+   "motion": null,
+   "pixels": {
+    "hues": [
+     2,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "empty": [
+     0.21,
+     0.17,
+     0.13,
+     0.16,
+     0.27,
+     0.24,
+     0.21,
+     0.17,
+     0.29,
+     0.36,
+     0.32,
+     0.25,
+     0.36,
+     0.29,
+     0.48,
+     0.45
+    ],
+    "focal": [
+     0.22,
+     0.17,
+     0.17,
+     0.18,
+     0.2,
+     0.16,
+     0.17,
+     0.18,
+     0.19,
+     0.22,
+     0.23,
+     0.21,
+     0.2,
+     0.18,
+     0.31,
+     0.29
+    ],
+    "sizes": [],
+    "sync": [
+     0,
+     0.031,
+     0.029
+    ],
+    "contact": "design/scale-v5/r3/crisis/phone-reduced/contact.jpg"
+   },
+   "problems": [
+    [
+     "WARN",
+     "tap targets under 40px",
+     [
+      "a.home \"The Weighing\" 97x39",
+      "a \"Full notice\" 72x17",
+      "a \"If you’re not safe right now\" 225x21",
+      "a \"Isolation\" 72x21"
+     ]
+    ],
+    [
+     "WARN",
+     "5 font families in use: Public Sans, Bricolage, ui-monospace, Georgia, system-ui (rule: max 2)"
+    ],
+    [
+     "WARN",
+     "12 distinct text colours (aim <= 6)"
+    ],
+    [
+     "WARN",
+     "low focal dominance (0.21): screens may lack one clear focal point"
+    ]
+   ]
+  },
+  "desktop-dark": {
+   "steps": 11,
+   "fonts": [
+    "Public Sans",
+    "Bricolage",
+    "PS-fallback"
+   ],
+   "tokens": {
+    "radii": 7,
+    "shadows": 5,
+    "families": [
+     "Public Sans",
+     "Bricolage",
+     "ui-monospace",
+     "Georgia",
+     "system-ui"
+    ],
+    "colors": 12
+   },
+   "motion": {
+    "frames": 428,
+    "p50": 16.7,
+    "p95": 16.7,
+    "max": 16.8,
+    "over33": 0,
+    "over50": 0,
+    "longTasks": 0,
+    "longTaskMs": 0,
+    "reached": 100
+   },
+   "pixels": {
+    "hues": [
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "empty": [
+     0.52,
+     0.49,
+     0.55,
+     0.44,
+     0.5,
+     0.53,
+     0.59,
+     0.53,
+     0.57,
+     0.67,
+     0.71
+    ],
+    "focal": [
+     0.4,
+     0.29,
+     0.37,
+     0.25,
+     0.3,
+     0.37,
+     0.4,
+     0.32,
+     0.38,
+     0.5,
+     0.55
+    ],
+    "sizes": [],
+    "sync": [
+     0,
+     0.013,
+     0.017
+    ],
+    "contact": "design/scale-v5/r3/crisis/desktop-dark/contact.jpg"
+   },
+   "problems": [
+    [
+     "WARN",
+     "7 different corner radii (token sprawl; aim <= 4)"
+    ],
+    [
+     "WARN",
+     "5 font families in use: Public Sans, Bricolage, ui-monospace, Georgia, system-ui (rule: max 2)"
+    ],
+    [
+     "WARN",
+     "12 distinct text colours (aim <= 6)"
+    ]
+   ]
+  }
+ }
+}

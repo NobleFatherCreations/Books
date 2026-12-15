@@ -2,6 +2,7 @@
 __pycache__/
 node_modules/
 .impeccable/hook.cache.json
+.impeccable/live/
 
 # background-agent isolated worktrees (each is its own nested git repo,
 # actively in use while an agent is running -- never a real deliverable)
@@ -43,3 +44,21 @@ festie-bible-teleprompter-scripts.zip
 instruments/playbook/_undeployed/v15/draft.html
 Fractal2-intro-v9.zip
 .film-gate/
+.playwright-mcp/
+qa/v19/gates/
+qa/v19/shots/*.png
+qa/v19/crit/
+instruments/music/audio/
+qa/v19/final/
+design/scale-v5/text-before.json
+design/scale-v5/r1/*/*/[0-9]*.jpg
+design/scale-v5/r1/*/*/[0-9]*.json
+design/scale-v5/comp-shots/[abc]-*.png
+design/scale-v5/comps/
+design/scale-v5/r3/*/*/[0-9]*.jpg
+design/scale-v5/r3/*/*/[0-9]*.json
+design/scale-v5/r3/*/*/sync-*.jpg
+design/scale-v5/r3/*/*/*.png
+exports/fractal2-film/*.mp4
+design/fractal2/film/audio/*.wav
+.cache/

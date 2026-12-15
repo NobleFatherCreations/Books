@@ -1,0 +1,529 @@
+{
+ "batch": "batch-14",
+ "kind": "normal",
+ "category": "Control & Domination",
+ "entries": [
+  {
+   "name": "Punishment of Boundaries",
+   "category": "Control & Domination",
+   "tier": "Detected",
+   "branch": "detected",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {},
+   "existing_specific_text": {
+    "short_definition": "Retaliating when the target sets a limit.",
+    "expanded_definition": "Retaliating when the target sets a limit. Teaches that boundaries cost more than compliance, so they stop being set. As a communication pattern, Punishment of Boundaries-type behavior in the Control & Domination category tends to work by narrowing another person's practical options — money, movement, access — so compliance becomes the path of least resistance — describing a pattern in the exchange, not a fixed trait in the person.",
+    "plain_language_summary": "In plain terms: retaliating when the target sets a limit.",
+    "why_this_matters": "Teaches that boundaries cost more than compliance, so they stop being set. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Retaliating when the target sets a limit.",
+     "Teaches that boundaries cost more than compliance, so they stop being set.",
+     "Contrasts with a healthier version: \"Your limit stings, and I'll respect it.\".",
+     "Recognizable by phrasing such as \"Fine. Have your 'boundary.' See how the weekend goes\"."
+    ],
+    "what_it_sounds_like": [
+     "Fine. Have your 'boundary.' See how the weekend goes.",
+     "Oh, you need space? Enjoy silence then.",
+     "Oh, so now you have boundaries.",
+     "Since you need space, then don't come.",
+     "Fine, you can have it forever.",
+     "Fine, forget the whole thing then, see if I ever."
+    ],
+    "what_it_is_not": [
+     "An initial hurt reaction to a new boundary is human; it's the sustained retaliation that's the flag."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Honest disappointment about a boundary's impact, without retaliation, is a normal reaction."
+    ],
+    "common_false_positives": [
+     "A person genuinely, honestly expressing disappointment about a limit, without any retaliatory consequence attached.",
+     "Real, proportionate sadness about a boundary's impact, processed without punishing the person who set it.",
+     "A relationship where boundaries are sometimes uncomfortable to hear but are ultimately respected without retaliation."
+    ],
+    "discernment_questions": [
+     "Does setting the boundary produce any retaliatory consequence, or just honest disappointment?",
+     "Does the relationship's warmth actually cool specifically after a boundary is set?",
+     "Does this happen consistently whenever boundaries are set, or was this an isolated, honest reaction?",
+     "Would the target feel safe setting the same boundary again?"
+    ],
+    "less_concerning_if": [
+     "Disappointment about a boundary is expressed honestly, without any retaliatory consequence following it."
+    ],
+    "more_concerning_if": [
+     "Boundaries are consistently met with retaliation, teaching the target that setting them costs more than compliance."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate by narrowing another person's practical options — money, movement, access — so compliance becomes the path of least resistance. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe reduced practical independence and a narrowing sense of what options are actually available in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Isolation",
+     "definition": "Undermining the target's other relationships to increase dependence."
+    },
+    {
+     "name": "Monitoring & Surveillance",
+     "definition": "Demanding access, proof, and constant accounting of the target's activity."
+    },
+    {
+     "name": "Location Tracking",
+     "definition": "Requiring live location as a condition of peace."
+    },
+    {
+     "name": "Behavior Control",
+     "definition": "Issuing rules about clothing, movement, or association."
+    },
+    {
+     "name": "Infantilization",
+     "definition": "Treating a capable adult as unable to manage their own affairs."
+    },
+    {
+     "name": "\"I Know Best\" Paternalism",
+     "definition": "Overriding the target's choices 'for their own good'."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Information Control",
+   "category": "Control & Domination",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "Outside perspectives that might have supplied a second opinion never arrive, so one account of events becomes the only one available to reason with.",
+    "what_it_is_not": "Warning someone about a genuinely unreliable source is fair, and doing so without restricting their access to it is not control. A person who is simply uninformed themselves is filtering nothing. The distinguishing feature is what happens when the other person goes looking for a source independently."
+   },
+   "existing_specific_text": {
+    "short_definition": "Controlling what the target can access, who they can speak to, and what narratives they're permitted to hear or share.",
+    "expanded_definition": "Controlling what the target can access, who they can speak to, and what narratives or information they're permitted to hear or share — filtering the target's information environment so that outside perspectives that might challenge the controlling party's narrative rarely reach them. This is closely related to Isolation, but the specific mechanism here is control over information and narrative rather than direct restriction of relationships.",
+    "plain_language_summary": "In plain terms: controlling what the target can access, who they can speak to, and what narratives they're permitted to hear or share.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to reduced practical independence and a narrowing sense of what options are actually available. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Controlling what the target can access, who they can speak to, and what narratives they're permitted to hear or share."
+    ],
+    "what_it_sounds_like": [
+     "Consistent steering away from certain sources of information, framed as protective (\"that source is unreliable,\" \"those people don't understand our situation\").",
+     "The target notices they're mainly getting one perspective on important topics, filtered through one person.",
+     "Sharing information from an outside source is met with dismissal or an unusually strong negative reaction."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Genuine, honest skepticism about specific unreliable sources is normal and healthy. Not proactively sharing every outside perspective isn't the same as actively restricting access to them."
+    ],
+    "common_false_positives": [
+     "Someone genuinely sharing their honest perspective on unreliable information sources, without controlling access to alternatives.",
+     "A person who is simply not very informed themselves and doesn't proactively share outside perspectives, without restricting the target's own access.",
+     "Legitimate concern about a genuinely unreliable or harmful information source, expressed without preventing the target's independent access."
+    ],
+    "discernment_questions": [
+     "Does the target have genuine, unimpeded access to other sources and perspectives if they seek them out?",
+     "Is skepticism toward outside sources proportionate and specific, or does it apply broadly to any outside perspective?",
+     "Does sharing outside information produce discussion, or dismissal and negative reaction?",
+     "Would the target's independent judgment on a topic be trusted, or does it need to be pre-filtered?"
+    ],
+    "less_concerning_if": [
+     "The target has genuine, unimpeded access to outside information and their own judgment on it is respected."
+    ],
+    "more_concerning_if": [
+     "Outside information is consistently discouraged or dismissed, and the target's information diet is effectively filtered through one source."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate by narrowing another person's practical options — money, movement, access — so compliance becomes the path of least resistance. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe reduced practical independence and a narrowing sense of what options are actually available in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Isolation",
+     "definition": "Undermining the target's other relationships to increase dependence."
+    },
+    {
+     "name": "Monitoring & Surveillance",
+     "definition": "Demanding access, proof, and constant accounting of the target's activity."
+    },
+    {
+     "name": "Location Tracking",
+     "definition": "Requiring live location as a condition of peace."
+    },
+    {
+     "name": "Behavior Control",
+     "definition": "Issuing rules about clothing, movement, or association."
+    },
+    {
+     "name": "Infantilization",
+     "definition": "Treating a capable adult as unable to manage their own affairs."
+    },
+    {
+     "name": "\"I Know Best\" Paternalism",
+     "definition": "Overriding the target's choices 'for their own good'."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Device Access Demands",
+   "category": "Control & Domination",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "Refusing looks like concealment, so privacy has to be argued for rather than assumed, and the ordinary expectation of an unobserved thought quietly disappears.",
+    "what_it_is_not": "Mutually agreed and revocable arrangements exist — shared family device management for young children, for instance — and clearly disclosed institutional requirements applied consistently to everyone are not personal. Voluntary transparency that both people want and either can end at any time is a different thing entirely."
+   },
+   "existing_specific_text": {
+    "short_definition": "Requiring access to personal devices, passwords, or accounts, blurring the line between institutional authority and personal privacy.",
+    "expanded_definition": "Requiring access to someone's personal devices, passwords, or accounts, often justified by a claim of institutional authority, safety, or accountability that blurs the line between a legitimate concern and an invasion of ordinary personal privacy. The demand is often framed as reasonable or protective, which makes it harder for the target to object without seeming to have something to hide.",
+    "plain_language_summary": "In plain terms: requiring access to personal devices, passwords, or accounts, blurring the line between institutional authority and personal privacy.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to reduced practical independence and a narrowing sense of what options are actually available. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Requiring access to personal devices, passwords, or accounts, blurring the line between institutional authority and personal privacy."
+    ],
+    "what_it_sounds_like": [
+     "\"If you have nothing to hide, you shouldn't mind me having your passwords\" used to frame privacy itself as suspicious.",
+     "Access to devices or accounts is demanded as a condition of trust, rather than something offered voluntarily and revocably.",
+     "Any hesitation about sharing access is treated as evidence that something is being concealed."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Some genuine, mutually-agreed arrangements around device access exist and are healthy, like shared family accounts for young kids. Legitimate institutional policies, clearly disclosed, aren't inherently controlling."
+    ],
+    "common_false_positives": [
+     "A genuine, mutually-agreed, revocable arrangement (like shared family device management for young children) with clear, limited scope.",
+     "Legitimate institutional requirements disclosed clearly and applied consistently.",
+     "Voluntary, ongoing transparency that both people genuinely want and can adjust or end at any time."
+    ],
+    "discernment_questions": [
+     "Is the access voluntary and revocable, or effectively mandatory and treated as non-negotiable?",
+     "Does declining or wanting to adjust the arrangement produce a proportionate response, or suspicion and pressure?",
+     "Is the stated justification proportionate to the scope of access actually demanded?",
+     "Would a reasonable person in a similar relationship or role find this level of access appropriate?"
+    ],
+    "less_concerning_if": [
+     "Access is voluntary, has a clear and limited scope, and can be adjusted or revoked without conflict."
+    ],
+    "more_concerning_if": [
+     "Access is effectively mandatory, broad in scope, and hesitation is treated as suspicious."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate by narrowing another person's practical options — money, movement, access — so compliance becomes the path of least resistance. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe reduced practical independence and a narrowing sense of what options are actually available in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Isolation",
+     "definition": "Undermining the target's other relationships to increase dependence."
+    },
+    {
+     "name": "Monitoring & Surveillance",
+     "definition": "Demanding access, proof, and constant accounting of the target's activity."
+    },
+    {
+     "name": "Location Tracking",
+     "definition": "Requiring live location as a condition of peace."
+    },
+    {
+     "name": "Behavior Control",
+     "definition": "Issuing rules about clothing, movement, or association."
+    },
+    {
+     "name": "Infantilization",
+     "definition": "Treating a capable adult as unable to manage their own affairs."
+    },
+    {
+     "name": "\"I Know Best\" Paternalism",
+     "definition": "Overriding the target's choices 'for their own good'."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Enforcing Trivial Demands",
+   "category": "Control & Domination",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "Practising obedience on things that do not matter makes compliance on things that do feel like a smaller step than it is.",
+    "what_it_is_not": "Particular preferences about how things are done are widespread and often just fussiness, and a rule with a real functional purpose can look arbitrary to someone who has not been told the reason. High standards in an area someone genuinely cares about are not a rehearsal for anything."
+   },
+   "existing_specific_text": {
+    "short_definition": "Requiring compliance with meaningless, arbitrary rules specifically to establish the habit of obedience, where the submission is the point, not the content.",
+    "expanded_definition": "Requiring compliance with meaningless or arbitrary rules — a specific way of doing something with no functional benefit — specifically to establish and reinforce a habit of obedience. The content of the rule doesn't actually matter; what matters is that the target has practiced complying with something arbitrary, which makes future compliance with more consequential demands feel more natural.",
+    "plain_language_summary": "In plain terms: requiring compliance with meaningless, arbitrary rules specifically to establish the habit of obedience, where the submission is the point, not the content.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to reduced practical independence and a narrowing sense of what options are actually available. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Requiring compliance with meaningless, arbitrary rules specifically to establish the habit of obedience, where the submission is the point, not the content."
+    ],
+    "what_it_sounds_like": [
+     "Insistence on a specific, functionally meaningless way of doing something, enforced with disproportionate seriousness.",
+     "Pushback on a trivial rule is met with an outsized reaction, as though something much larger were at stake.",
+     "Looking at the rule objectively, there's no real functional reason it needs to be followed exactly as specified."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "People do have genuine, sometimes overly particular preferences that aren't about establishing obedience. Rules can have real functional purposes that aren't obvious to everyone."
+    ],
+    "common_false_positives": [
+     "A genuine personal preference or standard that, while perhaps overly particular, isn't being used to establish a broader pattern of obedience.",
+     "Legitimate rules or procedures that have a real functional purpose the target simply doesn't see or understand.",
+     "Someone with genuinely high standards in a specific area that reflects their values, not a control strategy."
+    ],
+    "discernment_questions": [
+     "Does the rule have any real, functional purpose, or is its content genuinely arbitrary?",
+     "Is the reaction to non-compliance proportionate to the actual stakes of the rule itself?",
+     "Does compliance with small, arbitrary rules seem connected to a broader pattern of escalating expectations?",
+     "Would this rule matter at all if it weren't about establishing who has the final say?"
+    ],
+    "less_concerning_if": [
+     "The rule, even if particular, has some real functional basis and reactions to non-compliance are proportionate."
+    ],
+    "more_concerning_if": [
+     "The rule is genuinely arbitrary, the reaction to non-compliance is disproportionate, and it connects to a broader pattern."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate by narrowing another person's practical options — money, movement, access — so compliance becomes the path of least resistance. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe reduced practical independence and a narrowing sense of what options are actually available in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Isolation",
+     "definition": "Undermining the target's other relationships to increase dependence."
+    },
+    {
+     "name": "Monitoring & Surveillance",
+     "definition": "Demanding access, proof, and constant accounting of the target's activity."
+    },
+    {
+     "name": "Location Tracking",
+     "definition": "Requiring live location as a condition of peace."
+    },
+    {
+     "name": "Behavior Control",
+     "definition": "Issuing rules about clothing, movement, or association."
+    },
+    {
+     "name": "Infantilization",
+     "definition": "Treating a capable adult as unable to manage their own affairs."
+    },
+    {
+     "name": "\"I Know Best\" Paternalism",
+     "definition": "Overriding the target's choices 'for their own good'."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Boundary Testing",
+   "category": "Control & Domination",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "Each step is too small to be worth a confrontation, which is precisely what allows the line to move without any single moment at which it could have been held.",
+    "what_it_is_not": "A one-off misjudgement with nothing following it is a mistake. Someone unclear where a line sits who adjusts once told has done exactly the right thing. Negotiating in good faith about where a reasonable boundary should sit is not testing it."
+   },
+   "existing_specific_text": {
+    "short_definition": "Small, incremental violations designed to gauge tolerance before escalating to larger transgressions.",
+    "expanded_definition": "Small, incremental violations of a stated or implied boundary, deployed specifically to gauge how much resistance they'll meet before escalating to larger transgressions. Each individual test is often minor enough to seem not worth objecting to, which is exactly what makes it an effective way to map out how far things can go.",
+    "plain_language_summary": "In plain terms: small, incremental violations designed to gauge tolerance before escalating to larger transgressions.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to reduced practical independence and a narrowing sense of what options are actually available. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Small, incremental violations designed to gauge tolerance before escalating to larger transgressions."
+    ],
+    "what_it_sounds_like": [
+     "A small rule or boundary is quietly crossed, followed by a pause to see whether it's noticed or objected to.",
+     "If the small violation goes unaddressed, a slightly larger one follows soon after.",
+     "Objecting to a small violation is met with a claim that the target is overreacting to something minor."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "People sometimes genuinely don't know where a boundary is until it's explicitly stated, and adjust once it is. One-off mistakes happen without being part of any escalating pattern."
+    ],
+    "common_false_positives": [
+     "A one-off mistake or misjudgment that isn't part of any escalating pattern.",
+     "Someone genuinely unclear about where a boundary actually is, who adjusts once it's clearly stated.",
+     "Ordinary, well-intentioned negotiation about where a reasonable boundary should sit."
+    ],
+    "discernment_questions": [
+     "Does a small violation, once tolerated, get reliably followed by a somewhat larger one?",
+     "Does clearly stating the boundary lead to it being respected, or to a slightly different, adjacent violation next time?",
+     "Is objecting to a minor violation met with genuine reconsideration, or dismissal as overreacting?",
+     "Would this look like escalating testing to a neutral observer tracking it over time?"
+    ],
+    "less_concerning_if": [
+     "A stated boundary, once clarified, gets consistently respected going forward."
+    ],
+    "more_concerning_if": [
+     "Small violations reliably escalate incrementally each time the previous one goes unaddressed."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate by narrowing another person's practical options — money, movement, access — so compliance becomes the path of least resistance. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe reduced practical independence and a narrowing sense of what options are actually available in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Isolation",
+     "definition": "Undermining the target's other relationships to increase dependence."
+    },
+    {
+     "name": "Monitoring & Surveillance",
+     "definition": "Demanding access, proof, and constant accounting of the target's activity."
+    },
+    {
+     "name": "Location Tracking",
+     "definition": "Requiring live location as a condition of peace."
+    },
+    {
+     "name": "Behavior Control",
+     "definition": "Issuing rules about clothing, movement, or association."
+    },
+    {
+     "name": "Infantilization",
+     "definition": "Treating a capable adult as unable to manage their own affairs."
+    },
+    {
+     "name": "\"I Know Best\" Paternalism",
+     "definition": "Overriding the target's choices 'for their own good'."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  },
+  {
+   "name": "Velvet Glove Control",
+   "category": "Control & Domination",
+   "tier": "Reference-only",
+   "branch": "reference",
+   "risk_flagged": false,
+   "source_definition_is_cut_off": false,
+   "approved_draft": {
+    "why_this_matters": "Nothing in the delivery offers anything to object to, so the narrowing of a person's choices happens while they feel well looked after.",
+    "what_it_is_not": "Gentle guidance from someone who ultimately accepts a decision they disagree with is care, not control, and a soft-spoken manner conceals nothing by itself. The test sits at the point of refusal, not in how the request was phrased."
+   },
+   "existing_specific_text": {
+    "short_definition": "Domination delivered through gentleness and softness rather than force, making it harder to name as control.",
+    "expanded_definition": "Domination delivered through gentleness, softness, and apparent care rather than force or overt demands, which makes it considerably harder to name as control — the target may feel cared for even while their autonomy is being steadily narrowed, since nothing about the delivery feels aggressive or unreasonable in the moment. The softness of the method doesn't change the substance of the outcome: choices are still being made for the target, just kindly.",
+    "plain_language_summary": "In plain terms: domination delivered through gentleness and softness rather than force, making it harder to name as control.",
+    "why_this_matters": "Patterns like this can shape communication, trust, and decision-making — left unnamed, they can contribute to reduced practical independence and a narrowing sense of what options are actually available. Naming a pattern accurately — without over-claiming — is usually what restores clarity faster than either ignoring it or catastrophizing it.",
+    "what_it_is": [
+     "Domination delivered through gentleness and softness rather than force, making it harder to name as control."
+    ],
+    "what_it_sounds_like": [
+     "Decisions consistently get made \"for the target's own good,\" delivered warmly, without the target ever quite being asked what they actually want.",
+     "Pushback is met not with anger but with gentle, concerned-sounding persistence that's hard to argue with without seeming unreasonable.",
+     "Looking back over time, the target notices their autonomy has narrowed considerably, even though no single moment felt confrontational."
+    ],
+    "innocent_or_ordinary_possibilities": [
+     "Genuinely gentle, caring people exist and can offer honest input while still respecting someone's final decision. A soft communication style doesn't automatically indicate hidden control."
+    ],
+    "common_false_positives": [
+     "Genuinely caring, gentle guidance from someone who ultimately respects the target's final decision, even while offering their honest opinion.",
+     "A naturally soft-spoken communication style that isn't hiding any controlling intent.",
+     "Real concern, gently expressed, about a decision where the target's autonomy to choose is still genuinely respected in the end."
+    ],
+    "discernment_questions": [
+     "When the target does make their own choice, different from what was gently suggested, is it actually respected?",
+     "Does the gentle persistence ever stop, or does it continue indefinitely until the target complies?",
+     "Looking at outcomes over time rather than any single interaction, has the target's autonomy actually narrowed?",
+     "Would this pattern be easier to name if it were delivered more bluntly, with the same underlying substance?"
+    ],
+    "less_concerning_if": [
+     "The target's own choices, when made, are genuinely respected even if they differ from the gentle suggestion."
+    ],
+    "more_concerning_if": [
+     "Gentle persistence continues indefinitely regardless of the target's stated choice, and autonomy visibly narrows over time."
+    ],
+    "repair_check": "After the incident, was there a genuine acknowledgment (not a non-apology), a concrete change in behavior, and no repeat of the same pattern? Repair is a pattern of change over time, not a single sentence of regret.",
+    "boundary_respect_check": "When a boundary was stated plainly in this area, was it honored going forward — or tested, ignored, punished, or reframed as unreasonable? Boundary respect observed over multiple instances is one of the more reliable signals available.",
+    "psychological_mechanism": "One documented mechanism behind patterns like this is that they can operate by narrowing another person's practical options — money, movement, access — so compliance becomes the path of least resistance. This describes a possible mechanism, not a claim about what any specific person intended.",
+    "possible_impact_on_receiver": "People sometimes describe reduced practical independence and a narrowing sense of what options are actually available in connection with patterns like this. Impact varies widely by person, history, and context — this is a possibility to consider, not a predicted or universal outcome, and it is not a diagnosis of the person on the receiving end of a sustained pattern like this.",
+    "safety_note": "A phrase-matching tool cannot decide safety. If this involves threats, monitoring, isolation, sex, money, housing, immigration, self-harm pressure, retaliation, or fear for safety, prioritize real-world support from a trusted person, local support service, legal/workplace resource, or emergency help if immediate danger exists.",
+    "misuse_warning": [
+     "One example is a signal to examine, not proof of motive, diagnosis, abuse, danger, or character. Do not use this label to attack, shame, threaten, expose, or retaliate against someone."
+    ]
+   },
+   "related_tactics": [
+    {
+     "name": "Isolation",
+     "definition": "Undermining the target's other relationships to increase dependence."
+    },
+    {
+     "name": "Monitoring & Surveillance",
+     "definition": "Demanding access, proof, and constant accounting of the target's activity."
+    },
+    {
+     "name": "Location Tracking",
+     "definition": "Requiring live location as a condition of peace."
+    },
+    {
+     "name": "Behavior Control",
+     "definition": "Issuing rules about clothing, movement, or association."
+    },
+    {
+     "name": "Infantilization",
+     "definition": "Treating a capable adult as unable to manage their own affairs."
+    },
+    {
+     "name": "\"I Know Best\" Paternalism",
+     "definition": "Overriding the target's choices 'for their own good'."
+    }
+   ],
+   "old_safety_signals": {
+    "old_page_badge": true,
+    "old_review_flag_safety_sensitive": false,
+    "other_flags": [],
+    "note": "Old signals were set by a coarse rule. Decide safety_sensitive yourself from the spec; hints only."
+   }
+  }
+ ]
+}

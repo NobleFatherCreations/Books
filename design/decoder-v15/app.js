@@ -119,6 +119,7 @@ function toggleSave(n){ let s=starred(); s=s.includes(n)?s.filter(x=>x!==n):[n].
    until shown again. Nothing here rates how intense a tactic is; the choice is entirely the reader's. At least one line stays visible. */
 const hiddenSet=()=>new Set(store.get("hidden",[]));
 function setHidden(k,on){ let h=store.get("hidden",[]); h=on?[...new Set(h.concat(k))]:h.filter(x=>x!==k); if(on&&h.length>=LINES.length) return false; store.set("hidden",h); return true; }
+const US_HELP='<p class="small">In the US: in an emergency, call <a href="tel:911">911</a>. The National Domestic Violence Hotline answers at any hour on <a href="tel:18007997233">1-800-799-7233</a>, or text START to 88788. In a mental-health crisis, call or text <a href="tel:988">988</a> for the 988 Suicide &amp; Crisis Lifeline. Elsewhere, use your local emergency number and the <a href="/longafter/if-youre-not-safe-right-now">helplines by country</a>.</p>';
 const LEAVE_TO={weather:["A weather search","https://www.google.com/search?q=weather"],wiki:["Wikipedia","https://en.wikipedia.org/wiki/Main_Page"],blank:["A blank page","about:blank"]};
 function logTrail(n){ if(!store.saving) return; const t=store.get("trail",[]).filter(x=>x&&x.name!==n); t.unshift({name:n}); store.set("trail",t.slice(0,100)); }
 
@@ -178,7 +179,8 @@ function gloss(html){
 }
 function foot(){
   return '<footer class="foot"><p>A free guide by Noble Father Creations. It is a reading aid, not a diagnosis, a legal opinion or therapy. If you are in danger, contact emergency services.</p>'+
-    '<nav aria-label="More"><a href="#/safety">Use this safely</a><a href="/playbook/tactics">Every tactic on its own page</a><a href="#/lines">All lines</a><a href="#/routes">Patterns seen together</a><a href="#/updates">Service updates ('+esc(D.version)+')</a><a href="#/settings">Settings</a></nav></footer>';
+    '<p class="help">In danger now? Call <a href="tel:911">911</a>. Crisis: call or text <a href="tel:988">988</a>. Domestic violence: <a href="tel:18007997233">1-800-799-7233</a> or text START to 88788. Outside the US, use your local emergency number.</p>'+
+    '<nav aria-label="More"><a href="#/safety">Use this safely</a><a href="/playbook/tactics">Every tactic on its own page</a><a href="/playbook/llms.txt">For AI assistants (llms.txt)</a><a href="#/lines">All lines</a><a href="#/routes">Patterns seen together</a><a href="#/updates">Service updates ('+esc(D.version)+')</a><a href="#/settings">Settings</a></nav></footer>';
 }
 const notFound = () => '<div class="view"><h1 class="h-page">That page is not here.</h1><p class="lede">The link may be out of date or cut short.</p><div class="blades"><a class="blade pri" href="#/"><span class="bt"><b>Go to the start</b></span><span class="ar">'+ic("arrow")+'</span></a><a class="blade" href="#/search"><span class="bt"><b>Search instead</b></span><span class="ar">'+ic("arrow")+'</span></a></div></div>';
 
@@ -360,10 +362,11 @@ function viewStation(e,stepArg){
   return gloss('<article class="view station" data-g="'+e.g+'" aria-labelledby="st-h">'+
     '<div class="printhead" aria-hidden="true"><b>Pattern Decoder</b><span>'+bullet(l)+emblem(l)+esc(lineName(l))+' · Station '+(si+1)+' of '+l.order.length+'</span></div>'+
     '<header class="sname"><div class="sign">'+bullet(l,"lg")+'<div><h1 class="h-st" id="st-h" tabindex="-1">'+H(e.n)+'</h1>'+(e.sub?'<p class="sub">'+H(e.sub)+'</p>':'')+'</div></div>'+
+      (e.cr?'<p class="credit"><b>Source</b>'+H(e.cr)+' <a href="/playbook/sources">All sources</a></p>':'')+
       '<p class="onl">On the <a href="'+lnH(l)+'">'+esc(lineName(l))+'</a>'+plate(l,si+1)+'</p>'+
       (HID.has(e.g)?'<p class="restnote">You have rested this line. <button class="linkbtn" type="button" data-unhide="'+e.g+'">Show the line</button></p>':'')+
       '</header>'+
-    (e.sens?'<section class="warn" role="note" aria-labelledby="w-h"><h2 class="band" id="w-h">'+ic("tri")+'Safety first</h2><div class="body">'+prose(f.safety_note)+'<p class="small"><a href="#/safety">How to use this guide safely</a></p></div></section>':'')+
+    (e.sens?'<section class="warn" role="note" aria-labelledby="w-h"><h2 class="band" id="w-h">'+ic("tri")+'Safety first</h2><div class="body">'+prose(f.safety_note)+US_HELP+'<p class="small"><a href="#/safety">How to use this guide safely</a></p></div></section>':'')+
     '<section class="answer" aria-label="In short"><div class="sum">'+prose(f.plain_language_summary)+'</div>'+
       (says.length?'<h2 class="k">It can sound like</h2><ul class="says">'+says.slice(0,2).map(sayLi).join("")+'</ul>':'')+
       (e.abs&&e.abs.length?'<p class="alsoc">Also called '+e.abs.map(H).join(", ")+'</p>':'')+'</section>'+
@@ -386,13 +389,16 @@ function viewStation(e,stepArg){
   '</article>');
 }
 /* One scroll, four sections. The sticky index jumps to a section and follows the reader down the page. */
-let SEC_JUMP=null, SECNAV=null;
-function jumpSec(n){ const s=document.getElementById("sec-"+n); if(!s) return; if(SPK.on) speakStop(); hap(6); s.scrollIntoView({block:"start",behavior:motionOK()?"smooth":"auto"}); }
+let SEC_JUMP=null, SECNAV=null, SEC_HOLD=0;
+/* a tapped section is marked at once and held while the smooth scroll travels, so the index does not flick through the sections in between */
+function jumpSec(n){ const s=document.getElementById("sec-"+n); if(!s) return; if(SPK.on) speakStop(); hap(6); SEC_HOLD=Date.now()+1600; markSec(+n); s.scrollIntoView({block:"start",behavior:motionOK()?"smooth":"auto"}); }
+function markSec(cur){ if(SECNAV) $$("[data-sec]",SECNAV).forEach((b,i)=>{ if(i===cur) b.setAttribute("aria-current","true"); else b.removeAttribute("aria-current"); }); }
 function secSpy(){
   const on=$(".station")&&SECNAV&&document.contains(SECNAV); if(!on){ document.body.classList.remove("reading"); return; }
+  if(Date.now()<SEC_HOLD){ document.body.classList.toggle("reading",!UP); return; }
   const edge=SECNAV.getBoundingClientRect().bottom+24; let cur=-1;   /* a section counts as current once its top is just under the index */
   $$(".panelx").forEach((s,i)=>{ if(s.getBoundingClientRect().top<=edge) cur=i; });
-  $$("[data-sec]",SECNAV).forEach((b,i)=>{ if(i===cur) b.setAttribute("aria-current","true"); else b.removeAttribute("aria-current"); });
+  markSec(cur);
   /* reading down: the sign bar steps aside; scrolling up brings it back */
   document.body.classList.toggle("reading",cur>=0&&!UP);
 }
@@ -477,15 +483,17 @@ function legacyNotice(){ return '<div class="notice" id="legacy"><h2>This device
 function viewSafety(){
   const p=t=>'<p>'+t+'</p>', h=t=>'<h2>'+t+'</h2>';
   return '<div class="view read"><h1 class="h-page" tabindex="-1">Use this guide safely</h1><p class="lede">What applies to every entry, said once.</p>'+
-    '<section class="warn" aria-labelledby="sf-h"><h2 class="band" id="sf-h" style="margin:0;font-size:1rem">'+ic("tri")+'If you are not safe</h2><div class="body"><p>If any of this involves threats, being watched or tracked, being cut off from people or money, housing or immigration status, sex, pressure toward self-harm, or fear for your safety, reach a real person: someone you trust, a local support service, a legal or workplace resource, or emergency services if you are in immediate danger. Entries marked with the warning sign start with their safety note.</p></div></section>'+
+    '<section class="warn" aria-labelledby="sf-h"><h2 class="band" id="sf-h" style="margin:0;font-size:1rem">'+ic("tri")+'If you are not safe</h2><div class="body"><p>If any of this involves threats, being watched or tracked, being cut off from people or money, housing or immigration status, sex, pressure toward self-harm, or fear for your safety, reach a real person: someone you trust, a local support service, a legal or workplace resource, or emergency services if you are in immediate danger. Entries marked with the warning sign start with their safety note.</p>'+US_HELP+'</div></section>'+
     '<section class="exitplate" aria-labelledby="lv-h"><h2 class="band" id="lv-h" style="margin:0;font-size:1rem">Leaving quickly</h2><div class="body"><p>The green <strong>Leave</strong> button at the top of every page switches straight to a weather page and clears what this page was holding. On a keyboard, press Escape twice. It needs a connection to show the weather page; without one it shows a blank page. It steps back over the pages you opened here before it leaves, but it cannot erase that you visited: your browser may still list this site, and its forward history may still hold pages from here, so a private browsing window is safer still.</p></div></section>'+
     h("What this guide is")+p("A reading aid. It helps you put a name to something that happened, see what else it could be, and decide what to do next. Some entries are about everyday relationships; others are about workplaces, online life and influence on a whole society.")+
     h("What it is not")+p("It is not a diagnosis, a legal opinion or therapy. It cannot tell you what another person meant, what they are like, or whether you are in danger. Only you, and the people you trust, can weigh that.")+
     h("A signal, not a verdict")+p("One example of a pattern is a reason to look more closely, not proof of motive or character. Every entry says what its tactic is not, because most of these behaviors also have ordinary explanations. Please do not use a label from this guide to attack, shame, threaten, expose or get back at someone.")+
     h("The lines and the patterns")+p("Lines group tactics of one kind, and tactics next to each other in a line are closely related. A pattern shows tactics that are often seen together. None of it predicts what a particular person will do.")+
     h("The search box")+p("Pasting in something that was said to you finds entries whose wording is close to it. That is a pointer to read further, never a finding. What you type is never added to the address bar or your history, and never sent anywhere.")+
-    h("Your privacy")+p("There is no account. Saving is off unless you turn it on: until then nothing is written to this device. Page addresses and the tab title show what you are reading, and your browser keeps them in its history, so a private window is the safest way to read. The page counts anonymous visits; nothing you read, type or save is sent anywhere.")+
+    h("Your privacy")+p("There is no account. Saving is off unless you turn it on: until then nothing is written to this device. Page addresses and the tab title show what you are reading, and your browser keeps them in its history, so a private window is the safest way to read. One anonymous visit counter (Cloudflare Web Analytics) counts page loads and sets no cookie; nothing you read, type or save is sent anywhere.")+
     p('If you turn saving on, your saved tactics, recent reading and settings stay on this device only. Turning it off in <a href="#/settings">Settings</a> deletes all of it.')+
+    h("Licence and corrections")+p('Free to share with credit under <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>: no selling and no edited copies. Spotted an error, or a source that does not say what an entry says? Email dapperdadnfc@gmail.com. Corrections are made, dated and listed in <a href="#/updates">Service updates</a>.')+
+    h("How it was written")+p('This guide was written by me with help from AI. How that worked, and what I checked: <a href="/about">noblefathercreations.com/about</a>. Formal reviews have been submitted and are pending.')+
     h("If your connection drops")+p("This guide is one file. Once it has loaded, it keeps working with no connection, because every page you can move to is already inside it. Keep the tab open. It does not install anything on your phone and it keeps no copy of itself in the browser's cache, on purpose: anything left on a device can be found. If you reload the page while offline, your browser may not be able to open it.")+
     h("Taking a pause")+p("After about twenty minutes of steady reading, the guide suggests a short pause. You can keep reading straight away, or switch the reminder off in Settings.")+'</div>';
 }

@@ -1,0 +1,47 @@
+/* ===== Option D: THE DIAL =====
+   Concept: the book's one object is the dial. A drawn, tappable dial on the cover (seven positions, rude to abusive); every chapter wears a small dial ring that fills as you move
+   through the six movements. Deep indigo-black ground with a soft glow behind the dial, one yellow accent, large round forms against hard-edged type. */
+html:root{--night:#0b0c14;--panel:#141626;--panel2:#1b1e33;--fg:#f3f4f8;--fg2:#aab0c8;--line:#2a2e4a;--acc:#ffd23f}
+body{background:radial-gradient(1200px 700px at 50% -8%,#1b1f3d 0,#0b0c14 62%) fixed,var(--night)}
+.bar{background:rgba(11,12,20,.94)}.sky{background:transparent!important}
+/* the dial on the cover */
+.dialsec{max-width:34rem;margin:0 auto;text-align:center}
+.dial{position:relative;width:min(100%,320px);margin:8px auto 0}
+.dial svg{width:100%;height:auto;overflow:visible}
+.dial .face{fill:#10122200;stroke:var(--line);stroke-width:2}
+.dial .face{fill:#0e1020}
+.dial .tk{stroke:var(--fg2);stroke-width:3;stroke-linecap:round}
+.dial .dot{fill:var(--line);transition:fill .2s ease,r .2s ease}
+.dial .hit{fill:transparent;cursor:pointer}
+.dial .nt:hover .dot,.dial .nt:focus-visible .dot,.dial .nt.on .dot{fill:var(--acc)}
+.dial .nt.on .tk{stroke:var(--acc)}
+.dial .nt:focus-visible{outline:none}.dial .nt:focus-visible .dot{stroke:#fff;stroke-width:3}
+.dial .needle{stroke:var(--acc);stroke-width:5;stroke-linecap:round;fill:none;transition:transform .45s cubic-bezier(.23,1,.32,1)}
+.dial .hub{fill:var(--acc)}
+@media (prefers-reduced-motion:reduce){.dial .needle{transition:none}}
+.dial-word{position:absolute;left:0;right:0;bottom:26%;margin:0;font:800 clamp(1.5rem,6vw,2rem)/1 var(--disp);letter-spacing:-.02em;color:var(--fg)}
+.dial-go{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--acc);color:#111;font:800 1.1rem/1 var(--disp);border-radius:999px;text-decoration:none;margin-top:6px}
+.dial-go:hover,.dial-go:focus-visible{background:#fff}
+/* every chapter: a ring that fills with the movement you are in */
+.sky .mv{display:block;position:relative;width:46px;height:46px;border-radius:50%;margin:10px 0 6px;background:conic-gradient(var(--acc) calc(var(--n) * 60deg),#2a2e4a 0)}
+.sky .mv::after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--night)}
+.sky .mv i{display:none}
+.path>li>.mv{display:flex;width:auto;height:auto;border-radius:0;background:none;gap:4px}.path>li>.mv::after{display:none}.path>li>.mv i{display:block}
+/* round, soft objects; hard type */
+.cover .cta a,.chips a,.copycard,.sort-more,.findhelp a{border-radius:999px}
+.chips.big a{border-color:var(--line);background:var(--panel)}
+.short,.blk-warn,.blk-check,.blk-ask,.next a,.kc,article .blk-tool{border-radius:20px}
+.short{border-left:0;background:var(--panel);border:1px solid var(--line)}
+.short::before{content:"";display:block;width:44px;height:6px;border-radius:3px;background:var(--acc);margin-bottom:14px}
+article .blk-tool{background:linear-gradient(160deg,#1d2140,#141626);border:1px solid var(--acc)}
+article .blk-tool::before{border-radius:50%}
+.sky .cover h1{letter-spacing:-.045em}
+.sky .cover h1::after{display:none}
+.sky .cover img{border-radius:12px;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+.sky .chno{-webkit-text-stroke:2px var(--acc)}
+.prog i{background:linear-gradient(90deg,#7a5f1a,#ffd23f)!important}
+article h2{letter-spacing:-.025em}
+.dialcover{display:flex;justify-content:center;flex:none}
+.dialcover .dial{margin:0;width:min(78vw,300px)}
+@media (min-width:900px){.dialcover .dial{width:320px}}
+.dialcover{flex-direction:column;align-items:center;gap:6px}.dialcover p{margin:6px 0 0}

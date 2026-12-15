@@ -1,0 +1,228 @@
+{
+ "url": "http://localhost:8765/scale/",
+ "at": "2026-11-30T03:49:10.775Z",
+ "engine": "chromium",
+ "profiles": {
+  "phone-dark": {
+   "steps": 6,
+   "fonts": [
+    "Public Sans",
+    "Bricolage",
+    "PS-fallback"
+   ],
+   "tokens": {
+    "radii": 6,
+    "shadows": 5,
+    "families": [
+     "Public Sans",
+     "Bricolage",
+     "ui-monospace",
+     "Georgia",
+     "system-ui"
+    ],
+    "colors": 10
+   },
+   "motion": {
+    "frames": 201,
+    "p50": 16.7,
+    "p95": 16.7,
+    "max": 16.8,
+    "over33": 0,
+    "over50": 0,
+    "longTasks": 0,
+    "longTaskMs": 0,
+    "reached": 100
+   },
+   "pixels": {
+    "hues": [
+     3,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "empty": [
+     0.54,
+     0.41,
+     0.33,
+     0.61,
+     0.3,
+     0.44
+    ],
+    "focal": [
+     0.42,
+     0.31,
+     0.27,
+     0.35,
+     0.23,
+     0.3
+    ],
+    "sizes": [],
+    "sync": [
+     0,
+     0.029,
+     0.025
+    ],
+    "contact": "design/scale-v5/r3/cover/phone-dark/contact.jpg"
+   },
+   "problems": [
+    [
+     "WARN",
+     "tap targets under 40px",
+     [
+      "a.home \"The Weighing\" 97x39",
+      "a \"When weighing stops\" 165x20",
+      "a \"Read why, and who made this \" 271x21",
+      "a \"CC BY-NC-ND 4.0\" 124x17"
+     ]
+    ],
+    [
+     "WARN",
+     "5 font families in use: Public Sans, Bricolage, ui-monospace, Georgia, system-ui (rule: max 2)"
+    ]
+   ]
+  },
+  "phone-reduced": {
+   "steps": 6,
+   "fonts": [
+    "Public Sans",
+    "Bricolage",
+    "PS-fallback"
+   ],
+   "tokens": {
+    "radii": 6,
+    "shadows": 5,
+    "families": [
+     "Public Sans",
+     "Bricolage",
+     "ui-monospace",
+     "Georgia",
+     "system-ui"
+    ],
+    "colors": 10
+   },
+   "motion": null,
+   "pixels": {
+    "hues": [
+     3,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "empty": [
+     0.54,
+     0.41,
+     0.33,
+     0.61,
+     0.3,
+     0.44
+    ],
+    "focal": [
+     0.42,
+     0.31,
+     0.27,
+     0.35,
+     0.23,
+     0.3
+    ],
+    "sizes": [],
+    "sync": [
+     0,
+     0.029,
+     0.025
+    ],
+    "contact": "design/scale-v5/r3/cover/phone-reduced/contact.jpg"
+   },
+   "problems": [
+    [
+     "WARN",
+     "tap targets under 40px",
+     [
+      "a.home \"The Weighing\" 97x39",
+      "a \"When weighing stops\" 165x20",
+      "a \"Read why, and who made this \" 271x21",
+      "a \"CC BY-NC-ND 4.0\" 124x17"
+     ]
+    ],
+    [
+     "WARN",
+     "5 font families in use: Public Sans, Bricolage, ui-monospace, Georgia, system-ui (rule: max 2)"
+    ]
+   ]
+  },
+  "desktop-dark": {
+   "steps": 5,
+   "fonts": [
+    "Public Sans",
+    "Bricolage",
+    "PS-fallback"
+   ],
+   "tokens": {
+    "radii": 6,
+    "shadows": 5,
+    "families": [
+     "Public Sans",
+     "Bricolage",
+     "ui-monospace",
+     "Georgia",
+     "system-ui"
+    ],
+    "colors": 10
+   },
+   "motion": {
+    "frames": 145,
+    "p50": 16.7,
+    "p95": 16.7,
+    "max": 16.8,
+    "over33": 0,
+    "over50": 0,
+    "longTasks": 0,
+    "longTaskMs": 0,
+    "reached": 100
+   },
+   "pixels": {
+    "hues": [
+     3,
+     2,
+     1,
+     0,
+     1
+    ],
+    "empty": [
+     0.78,
+     0.75,
+     0.82,
+     0.75,
+     0.75
+    ],
+    "focal": [
+     0.71,
+     0.59,
+     0.69,
+     0.58,
+     0.55
+    ],
+    "sizes": [],
+    "sync": [
+     0,
+     0.011,
+     0.011
+    ],
+    "contact": "design/scale-v5/r3/cover/desktop-dark/contact.jpg"
+   },
+   "problems": [
+    [
+     "WARN",
+     "5 font families in use: Public Sans, Bricolage, ui-monospace, Georgia, system-ui (rule: max 2)"
+    ],
+    [
+     "WARN",
+     "5 screens are > 70% empty (dead-space risk; intentional silence or unfinished?)"
+    ]
+   ]
+  }
+ }
+}

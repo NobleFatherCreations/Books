@@ -1,0 +1,59 @@
+# The Repair: inbound anchors (Phase 1, 14 Dec 2026)
+# Addresses on /repair that other books, the hub, the Decoder and the remake drafts link to (library/repair, content/repair-v2
+# and the preview build excluded). Every one must keep resolving after the remake: chapter slugs stay (all 48 are linked from
+# outside), the index keeps #part-i ... #part-vii (or forwards them), chapter pages keep #chapter, the JSON-LD keeps #book,
+# and #/limits (and #/card, #/help) keep forwarding through old_routes.json. Format: target  <- source folders.
+
+/repair  <- content/covers, content/longafter-v2, content/prose, content/scale-v2, content/tiktok-deck, design/decoder-v10, design/longafter-v6, hub/about.html, hub/catalogue-redesign.html, hub/llms.txt, hub/sitemap.xml, hub/topics.html, instruments/music, instruments/playbook, instruments/shadowroot, library/_undeployed, library/atwill, library/children, library/faith, library/feminine, library/festival, library/fractal, library/fractal2, library/fracture, library/longafter, library/loop, library/scale, library/silence, library/slowtake, library/wook, other/reaction-map, workshop/nfcguide, workshop/portals, workshop/seals
+/repair/being-wrong-in-public  <- content/scale-v2, hub/llms.txt, instruments/playbook, library/scale
+/repair/contents  <- hub/llms.txt
+/repair/fear  <- hub/llms.txt, instruments/playbook
+/repair/finding-real-help  <- hub/llms.txt, instruments/playbook
+/repair/if-they-do  <- hub/llms.txt, instruments/playbook
+/repair/if-they-never-forgive-you  <- content/longafter-v2, hub/llms.txt, instruments/playbook, library/longafter
+/repair/if-you-are-dangerous  <- content/scale-v2, hub/llms.txt, instruments/playbook, library/scale
+/repair/living-amends  <- hub/llms.txt, instruments/playbook
+/repair/new-relationships-honestly  <- hub/llms.txt
+/repair/not-becoming-your-worst-month  <- hub/llms.txt, instruments/playbook
+/repair/power-you-didnt-notice-holding  <- content/atwill-v2, content/scale-v2, hub/llms.txt, instruments/playbook, library/_undeployed, library/scale
+/repair/removing-the-conditions  <- hub/llms.txt, instruments/playbook
+/repair/stopping-is-not-repair  <- content/scale-v2, content/silence-v2, hub/llms.txt, instruments/playbook, library/_undeployed, library/scale
+/repair/substance-exhaustion-and-the-thing-you-were-avoiding  <- hub/llms.txt, instruments/playbook
+/repair/the-children-who-watched  <- hub/llms.txt, instruments/playbook
+/repair/the-cost-you-can-name-and-the-cost-you-cant  <- hub/llms.txt, instruments/playbook
+/repair/the-difference-and-why-its-practical  <- content/longafter-v2, content/scale-v2, hub/llms.txt, library/longafter, library/scale
+/repair/the-honesty-floor  <- hub/llms.txt, instruments/playbook
+/repair/the-inventory  <- hub/llms.txt, instruments/playbook
+/repair/the-letter-you-dont-send  <- hub/llms.txt, instruments/playbook
+/repair/the-moment-before  <- hub/llms.txt
+/repair/the-ones-you-didnt  <- hub/llms.txt
+/repair/the-ones-you-knew-about-at-the-time  <- hub/llms.txt
+/repair/the-pattern-youd-name-instantly-in-someone-else  <- hub/llms.txt
+/repair/the-people-who-use-this-book-as-a-shield  <- content/scale-v2, hub/llms.txt, library/scale
+/repair/the-people-you-isolated-them-from  <- hub/llms.txt, instruments/playbook
+/repair/the-story-you-told-yourself-while-doing-it  <- hub/llms.txt, instruments/playbook
+/repair/the-two-performances  <- hub/llms.txt, instruments/playbook
+/repair/this-book-will-not-call-you-a-monster  <- content/scale-v2, hub/llms.txt, instruments/playbook, library/scale
+/repair/what-an-apology-is-for  <- content/scale-v2, hub/llms.txt, instruments/playbook, library/scale
+/repair/what-changes-and-what-doesnt  <- content/scale-v2, hub/llms.txt, library/scale
+/repair/what-contact-costs-them  <- hub/llms.txt, instruments/playbook
+/repair/what-it-was-like-on-the-other-side  <- hub/llms.txt
+/repair/what-they-owe-you  <- hub/llms.txt
+/repair/what-to-do-with-the-urge  <- content/silence-v2, hub/llms.txt, instruments/playbook, library/_undeployed
+/repair/what-you-can-still-be  <- hub/llms.txt
+/repair/what-you-took-that-isnt-obvious  <- hub/llms.txt, instruments/playbook
+/repair/what-you-were-getting  <- hub/llms.txt
+/repair/what-you-were-taught  <- hub/llms.txt
+/repair/what-your-apologies-have-actually-been-for  <- hub/llms.txt, instruments/playbook
+/repair/when-amends-would-harm-them  <- hub/llms.txt, instruments/playbook
+/repair/when-you-slip  <- hub/llms.txt, instruments/playbook
+/repair/whether-you-have-a-condition  <- hub/llms.txt, instruments/playbook
+/repair/who-has-stopped-raising-things-with-you  <- content/atwill-v2, content/scale-v2, content/silence-v2, hub/llms.txt, instruments/playbook, library/_undeployed, library/scale
+/repair/who-has-to-know  <- hub/llms.txt, instruments/playbook
+/repair/who-this-is-not-for  <- hub/llms.txt, instruments/playbook
+/repair/why-they-stayed  <- hub/llms.txt, instruments/playbook
+/repair/you-looked-it-up  <- hub/llms.txt
+/repair/your-own-file  <- content/scale-v2, hub/llms.txt, instruments/playbook, library/scale
+/repair#book  <- hub/catalogue-redesign.html
+
+# Chapter slugs with no inbound link found: 0

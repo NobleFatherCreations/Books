@@ -1,19 +1,35 @@
 # Noble Father Creations — Standing Rules
 
-**Short on context? Read `docs/AI-QUICKSTART.md` first** — current live state and the exact commands, in one page.
+**Newest handoff: `docs/handoff-2026-12-08/00-START-HERE.md` (branch/repo/live audit, lessons, tools per step). Work from branch `main`.**
+
+**AUTOMATIC (hooks in `.claude/settings.json`, 8 Dec): session start merges `origin/main` into this branch, refreshes the book index and re-runs `scripts/live-status.py` → `docs/STATUS.md` in the background; each prompt naming a book gets a short routing card (`scripts/prompt_router.py`); every turn end commits, pushes this branch and merges it into `main` when clean (`scripts/autosync.sh`; off switch: create `.claude/autosync-off`). If a hook reports a conflict or "did not merge cleanly", fix that first.** Read `docs/STATUS.md` (wait ~1 min after start) before saying anything about live state. If it lists a stranded branch, merge it. After every deploy run `python3 scripts/record-deploy.py <slug> <deployId> "<summary>"` (skill `deploy-site` does the whole sequence; `session-wrap` closes a session). That generated page is the only source for what is live (repo vs live byte check on every page, live counts, meta descriptions, beacon). Pending work lives only in `docs/OPEN-ITEMS.md`. Every other note, handoff, audit or MEMORY line is a dated snapshot: where it disagrees with STATUS.md about live state, STATUS.md wins; where it lists work, check OPEN-ITEMS.md. New findings go into OPEN-ITEMS.md, never a new list. After any deploy, re-run with `--only <slug>` and tick what it fixed.
+
+**Continuing The Weighing (scale)? Read `docs/HANDOFF-WEIGHING-2026-11-24.md` first, then `docs/AUDIT-WEIGHING-2026-11-24.md`** (skill-by-skill recheck, fixes, order of work): writing finished and frozen; next is Phase 4 design.
+
+**Starting the next book, a remake or any book expansion/redesign? Read `docs/BOOK-FLOW-V4.md` first**: the architecture and flow combining The Long After v6 and The Weighing v5.6 (layers, phases with gates, definition of done, lessons→gates, remake order: Silence, At Will, Slow Take, Loop). `docs/BOOK-FLOW-V3.md` is its predecessor.
+
+**Older handoff (23 Nov, superseded by 8 Dec for live state and work items): `docs/handoff-2026-11-23/00-START-HERE.md`** (opening prompt, skills to load, binding deploy/rebuild lessons, what's left, Long After finish order, next book, About-the-author plan).
+
+**Short on context? Don't open big files: query `python3 scripts/lib_query.py`, read `docs/STATUS.md` and the top of `docs/OPEN-ITEMS.md`.** (`docs/AI-QUICKSTART.md` is an older snapshot.) Token and recall system explained in `docs/TOKEN-AND-RECALL-SYSTEM.md`.
 
 **Working on the Fractal project (Fractal, Fractal², Pattern Decoder, combinations, the explainer PDFs, the intro site)? Read `docs/FRACTAL-DIGEST.md` first.** It is a 2-minute summary of the project, the review verdict and the known defects, with a map of where everything lives. Then read `content/fractal2/design/FAILURE-LOG.md` (every past failure and a 10-step pre-flight checklist). Do not read the book itself to get oriented.
 
-**Read `MEMORY.md` first, every session** — it's the actual cross-session
-memory in this environment (a fresh container has no access to anything
-outside this repo, so plugin-based memory tools don't carry over between
-sessions here; this file does). Then `BOOKS.md` for what's actually built
-into each book (content, theme, design stance, per-book reference-site
-plan — the single file to hand another AI for "what's in each book").
-Then `docs/PROJECT-MASTER.md` for full context/history, `sites.json` for
-the live project registry, and `chapters.json` for raw chapter data. This
-file is the always-on rulebook — treat it as binding, not a suggestion.
-Update `MEMORY.md` and `BOOKS.md` as work happens.
+## Path-scoped rules (load automatically)
+
+Moved verbatim on 2026-12-08 so they cost tokens only when relevant. They are as binding as this file:
+- Homepage brief (10 rules) → `.claude/rules/homepage.md` (loads when `hub/**` or the hub build scripts are touched).
+- Design standard, book system architecture, patch notes & versioning → `.claude/rules/book-design-and-versioning.md`
+  (loads when a book, tool, content, design file, `sites.json` or `chapters.json` is touched). **Read it before any deploy.**
+- Channel routing, clip pipeline, outreach → `docs/MARKETING-RULES.md` (read before social/video/outreach work).
+- find-skills usage detail → `docs/FIND-SKILLS-GUIDE.md`.
+
+**Finding anything (books, sources, notes, past decisions): query the index, don't open whole files.**
+`python3 scripts/lib_query.py "<words>"` (skill `book-recall`; `--kind notes` for MEMORY/docs, `--where`, `--concept`, `--edit`).
+`MEMORY.md` is the dated cross-session log (~110k tokens): **never read it whole.** Read its newest entries with
+`tail -n 80 MEMORY.md` and query the rest. Then `BOOKS.md` for what's built into each book (content, theme, design
+stance, per-book reference-site plan), `docs/PROJECT-MASTER.md` for history, `sites.json` for the live project
+registry, `chapters.json` for raw chapter data. This file is the always-on rulebook — binding, not a suggestion.
+Append a dated entry to `MEMORY.md` and update `BOOKS.md` as work happens.
 
 **Never apply a design pattern uniformly across all 14 books.** Check each
 book's own content/stance first — several make deliberate anti-pattern
@@ -38,9 +54,9 @@ top-level sections exactly — checked against the live nav, not assumed:
   self-contained per its own `DEPLOYING.md` — it doesn't care where it
   lives in the tree.
 - **`instruments/`** — the tools/apps (The Instruments): Pattern Decoder
-  (`playbook/index.html` is the deployed v14 page, byte-identical to live;
-  it is BUILT by `design/build-decoder-v10.py` from `design/decoder-v10/`
-  and `content/` -- edit those, never the output; see `docs/DECODER-BLUEPRINT.md`
+  (`playbook/site/` is the publish directory; it is BUILT by
+  `design/build-decoder-v15.py` from `design/decoder-v15/`, `design/decoder_pages.py`
+  and `content/decoder-v2*/` -- edit those, never the output; live version: `docs/STATUS.md`; see `docs/DECODER-BLUEPRINT.md`
   and `docs/DECODER-CODEX.md`), The Root (`shadowroot/`), The Listening Room
   (`music/`).
 - **`hub/`** — the site-wide index/nav itself (`hub/catalogue-redesign.html`;
@@ -67,6 +83,20 @@ what two duplicate files were found and consolidated in the process, and
 one real mistake caught mid-move (a wrong file nearly became the canonical
 `faith` source).
 
+## find-skills — load every coding thread (non-negotiable)
+
+`find-skills` (`vercel-labs/skills@find-skills`) is installed at
+`.claude/skills/find-skills/` and pinned in `skills-lock.json`. At the start of
+**every** coding thread, invoke it with the Skill tool before starting work, and
+again whenever a task might be served by an installable skill ("is there a skill
+for X?", an unfamiliar domain, a repeatable workflow). Search with
+`npx skills find <query>`; verify install count and source before recommending;
+**never install a found skill without the user's go-ahead** (safety rule 1 below
+applies). The `SessionStart` hook re-announces this every session. Do not ask
+the user to retype the install command — if `.claude/skills/find-skills/` is
+missing in a fresh checkout, restore it with
+`npx skills add vercel-labs/skills@find-skills -a claude-code --copy -y`.
+
 ## Self-contained architecture (non-negotiable)
 
 Every book is: no dependencies, no external requests, no storage, fully
@@ -75,7 +105,7 @@ offline-capable — including THE HOUSE nav tab. Never add a CDN `<script>` or
 
 **The ONE sanctioned exception** (author-approved 2026-09-17, permanent): the
 Cloudflare Web Analytics beacon (`static.cloudflareinsights.com/beacon.min.js`)
-is present on all 485 deployed pages with one shared token and is intentional.
+must be on EVERY deployed page, with one shared token (owner, 2026-11-20). `python3 scripts/visit-counter.py --all` adds it wherever it is missing; run it after any build that rewrites pages. The visit counter goes on the homepage ONLY.
 It stays. Don't remove it, don't flag it in an audit. Nothing else gets added
 to that list without an explicit yes.
 
@@ -99,53 +129,6 @@ standing exception, and it earned its own top-level rules in
   scroll fades use native `IntersectionObserver`, no library.
 - Reading typography → Tufte CSS principles (`tools/edwardtufte-tufte-css/`).
 
-## Design standard
-
-**Designing a book? Read `docs/design-catalogue/13-html-books-playbook.md` first (binding).** **Designing anything visual? Run the `/design-director` skill** (process in `docs/design-catalogue/PROMPT-MASTER.md`; rules in `07-choosing-and-combining.md`; automated gates in `scripts/design-gates.mjs`). **Choosing a look?** Use `docs/design-catalogue/` (master list of styles, brands, type, colour, motion, navigation, techniques, safety and accessibility, with a selection method). Choose from it by ID, record the choices, and screenshot-review before scaling.
-
-Target: press.stripe.com (typography + a title/cover moment per book),
-aeon.co (reading-progress bar, ~60–70 char measure), waitbutwhy.com /
-The Marginalian (a real chapter-index page, a resources hub). Confirm/replace
-these references with the user's own if named later.
-
-Rules: generous whitespace, max 2 fonts with a dramatic scale, one restrained
-accent only, strict 8px spacing grid, subtle micro-interactions (0.2–0.3s
-hover/scroll easing). Iterate in passes — structure, type, space, motion,
-then a self-critique pass ("what would a $100k agency art director cut?").
-Preserve the dark theme, MOVEMENT labels, numbered chapter cards, and THE
-HOUSE tab across every book.
-
-## Book system architecture
-
-`chapters.json` is the single source of truth (project, movement, n, title,
-blurb, readMin, slug, url). Generate from it, never hand-maintain per page:
-the chapter-index/contents page, Prev/Next nav, reading-progress bar, and
-THE HOUSE cross-project map.
-
-## Channel routing
-
-- Books → warm, curious, value-first voice.
-- Craft/business (NFC wax seals, candles, resin) → visual, premium,
-  product-focused voice.
-- Music → mood, behind-the-scenes voice.
-Tag content by category at creation; never manage channels by hand.
-
-## Clip pipeline (long video → many posts)
-
-Input: timestamped transcript. Output: 30–50 clips (15–90s), each with
-start/end time, hook title, category, virality score, caption, 5 hashtags.
-Then: Claude writes an FFmpeg batch script to cut + crop to 9:16; Whisper
-auto-captions; category tag routes each clip to its channel. Always surface
-the top 5–10 "post first" clips. Free/open-source stack only.
-
-## Outreach system
-
-Loop: Analyze (core value, ideal audience, hook) → Find (~20 real targets)
-→ Draft (personalized, <150 words, leads with value to *their* audience) →
-Track (`outreach-tracker.csv`). **Human-in-the-loop is mandatory** — never
-auto-send. Frame: "I made something free that will genuinely help the
-people you serve," not self-promotion.
-
 ## Deploy hygiene
 
 - Repo is the source of truth wherever a repo exists (currently only `wook`
@@ -163,36 +146,6 @@ people you serve," not self-promotion.
   fixed corruption, structural bugs, or a content gap closed. A book that
   still needs a big pass stays on its last deployed version; don't ship it
   just because the branch moved.
-
-## Patch notes & versioning (every deploy-worthy round)
-
-Every site gets a simple version number (`v1`, `v2`, `v3`…, incrementing
-once per deployed round of work — not once per commit) plus the date, so
-anyone — us in a future session, or a reader coming back — can tell a new
-update shipped and what it actually changed, without diffing HTML.
-
-**Two places this lives, always kept in sync:**
-
-1. **On the page itself**, reader-facing. Add a small, unobtrusive
-   `<section id="updates">` (or fold it into the book's existing About/
-   colophon section if it has one — Fractal, Fracture, and Faith all do)
-   with a version badge (`v4 — 2026-08-05`) and a short reverse-chronological
-   list of one-line, plain-language entries — no commit-message jargon,
-   no internal file paths, just what changed for a reader ("Fixed several
-   broken sentences and a missing chapter section," not "§9 sub-label glue
-   bug, 4 instances"). This is a resources-hub-style destination
-   (Wait-But-Why/Marginalian reference), not a nav tab — reachable, not
-   prominent.
-2. **`sites.json`**, machine-readable, per project: a `"version"` string
-   and a `"changelog"` array of `{date, version, summary}` entries, newest
-   first. This is the canonical ledger — when in doubt about what's live
-   and when it last changed, read this before guessing.
-
-**Workflow:** after a round of real fixes to a book and before/as part of
-deploying it — bump `sites.json`'s version for that project, append a
-changelog entry there, and add the matching on-page entry in the book's
-own HTML. Both updates happen together, in the same commit, every time —
-never let the ledger drift from what the page itself says.
 
 ## Tools available in this environment
 

@@ -1,0 +1,1151 @@
+{
+ "parts": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "blurb": "",
+   "chapters": [
+    "what-are-you-trying-to-weigh",
+    "how-to-use-this-book"
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Why weigh at all",
+   "blurb": "The problem this book solves, the safeguard against its own misuse, and the three frames everything downstream rests on.",
+   "chapters": [
+    "you-learned-to-see-this-is-how-you-learn-to-weigh",
+    "this-book-in-the-wrong-hands",
+    "the-two-errors-and-what-they-actually-cost",
+    "most-people-most-days",
+    "the-gradient",
+    "red-flag-flaw-or-dealbreaker",
+    "conflict-or-control",
+    "a-boundary-or-a-rule"
+   ]
+  },
+  {
+   "id": "ii",
+   "title": "The instrument is you",
+   "blurb": "Before evidence: the detector itself. Where yours was calibrated, what distorts it, and what a healthy baseline actually looks like.",
+   "chapters": [
+    "your-detector-has-a-history",
+    "the-gut-sensor-or-smoke-alarm",
+    "gut-feeling-or-anxiety",
+    "when-people-say-youre-overreacting",
+    "the-biases-in-everyone",
+    "grief-in-the-costume-of-analysis",
+    "the-retrospective-rewrite",
+    "the-state-youre-judging-from",
+    "the-reference-sample"
+   ]
+  },
+  {
+   "id": "iii",
+   "title": "What counts",
+   "blurb": "Evidence standards. What is a pattern, how a case builds itself, and the two riskiest sources of information you will ever use.",
+   "chapters": [
+    "what-is-evidence",
+    "one-thing-is-not-a-pattern",
+    "the-file-that-builds-itself",
+    "the-discipline-of-three-explanations",
+    "the-boring-explanations",
+    "intent-impact-and-the-mind-reading-trap",
+    "can-you-tell-when-someone-is-lying",
+    "reading-a-text-message",
+    "i-dont-remember-it-that-way",
+    "screenshots-and-what-they-leave-out",
+    "secondhand-accounts",
+    "judging-strangers-through-screens"
+   ]
+  },
+  {
+   "id": "iv",
+   "title": "The tests that work",
+   "blurb": "Four discriminators that actually separate manipulation from ordinary human failure — and the safety gate that comes before all of them.",
+   "chapters": [
+    "before-you-test-is-testing-safe",
+    "the-naming-test",
+    "repair-and-apologys-counterfeit",
+    "the-cost-of-no",
+    "is-it-you-or-is-it-everyone",
+    "power-changes-the-meaning",
+    "difference-is-not-malice",
+    "institutions-weigh-differently",
+    "when-you-both-say-victim",
+    "weighing-someone-new",
+    "weighing-family",
+    "weighing-a-boss",
+    "weighing-a-friend",
+    "weighing-a-group"
+   ]
+  },
+  {
+   "id": "v",
+   "title": "The mirror",
+   "blurb": "Turning the instrument around before you act on anything it told you.",
+   "chapters": [
+    "am-i-the-one-doing-it",
+    "the-vocabulary-as-a-weapon",
+    "who-benefits-from-your-verdict",
+    "when-youre-the-one-accused",
+    "being-wrong-well"
+   ]
+  },
+  {
+   "id": "vi",
+   "title": "Living calibrated",
+   "blurb": "What to do with a conclusion, how to survive not having one, and how to get back to trusting people.",
+   "chapters": [
+    "assessment-is-not-decision",
+    "when-you-cant-ever-know",
+    "scoring-your-own-past-calls",
+    "certainty-is-the-tell",
+    "can-people-change",
+    "weighing-an-expert",
+    "helping-someone-else-weigh",
+    "weighing-after-youve-left",
+    "when-weighing-stops",
+    "changing-your-mind-out-loud",
+    "trust-as-a-skill-you-rebuild"
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "Toolbox",
+   "blurb": "Things to keep, print or screenshot.",
+   "chapters": [
+    "the-60-second-weigh",
+    "field-card",
+    "questions-people-ask",
+    "a-to-z",
+    "weighing-sheet",
+    "track-record-sheet",
+    "limits"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "slug": "what-are-you-trying-to-weigh",
+   "part": "start",
+   "n": null,
+   "title": "What are you trying to weigh?",
+   "keyword": "is it manipulation",
+   "keywords2": [
+    "am I being manipulated",
+    "manipulation or normal"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "how-to-use-this-book",
+   "part": "start",
+   "n": null,
+   "title": "How to use this book",
+   "keyword": "the weighing book",
+   "keywords2": [
+    "free book on manipulation",
+    "how to use the weighing"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "you-learned-to-see-this-is-how-you-learn-to-weigh",
+   "part": "i",
+   "n": 1,
+   "title": "You learned to see. This is how you learn to weigh.",
+   "keyword": "seeing manipulation everywhere",
+   "keywords2": [
+    "what is calibration",
+    "am I paranoid or being manipulated"
+   ],
+   "decoder": [
+    "stonewalling",
+    "withholding-silent-treatment",
+    "non-apology-apologies"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "this-book-in-the-wrong-hands",
+   "part": "i",
+   "n": 2,
+   "title": "This book in the wrong hands",
+   "keyword": "someone using therapy language against me",
+   "keywords2": [
+    "do I need proof to leave",
+    "told I'm overreacting"
+   ],
+   "decoder": [
+    "gaslighting",
+    "isolation",
+    "intimidation",
+    "minimization"
+   ],
+   "heavy": true,
+   "desc": "Someone using therapy language against you, like \"you're overreacting\" or \"it's your past,\" to make you doubt them is evidence. Three rules come first."
+  },
+  {
+   "slug": "the-two-errors-and-what-they-actually-cost",
+   "part": "i",
+   "n": 3,
+   "title": "The two errors, and what they actually cost",
+   "keyword": "false positive vs false negative in relationships",
+   "keywords2": [
+    "missing red flags",
+    "am I being paranoid in my relationship"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "desc": "False positive vs false negative in relationships: missing real manipulation, or calling ordinary failure manipulation. Neither is always worse. Price both."
+  },
+  {
+   "slug": "most-people-most-days",
+   "part": "i",
+   "n": 4,
+   "title": "Most people, most days",
+   "keyword": "what is a base rate",
+   "keywords2": [
+    "can't trust anyone after a toxic relationship",
+    "how do I know if this is normal"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-gradient",
+   "part": "i",
+   "n": 5,
+   "title": "The gradient",
+   "keyword": "rude or abusive",
+   "keywords2": [
+    "difference between rude and abusive",
+    "is it abuse or just rude"
+   ],
+   "decoder": [
+    "behavior-control",
+    "minimization"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "red-flag-flaw-or-dealbreaker",
+   "part": "i",
+   "n": 6,
+   "title": "Red flag, flaw or dealbreaker",
+   "keyword": "red flag vs flaw",
+   "keywords2": [
+    "red flag vs dealbreaker",
+    "what is considered a red flag"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "conflict-or-control",
+   "part": "i",
+   "n": 7,
+   "title": "Conflict or control",
+   "keyword": "toxic relationship or coercive control",
+   "keywords2": [
+    "normal fighting or abuse",
+    "what is coercive control"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true,
+   "desc": "Toxic relationship or coercive control? Conflict is weather: storms that pass, both still free. Control is climate: one adapts while their freedom shrinks."
+  },
+  {
+   "slug": "a-boundary-or-a-rule",
+   "part": "i",
+   "n": 8,
+   "title": "A boundary, or a rule for someone else",
+   "keyword": "boundaries vs control",
+   "keywords2": [
+    "is my partner setting boundaries or controlling me",
+    "boundary or rule"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "your-detector-has-a-history",
+   "part": "ii",
+   "n": 9,
+   "title": "Your detector has a history",
+   "keyword": "is it trauma or a red flag",
+   "keywords2": [
+    "hypervigilance in relationships",
+    "why do I overreact to small things"
+   ],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
+   "heavy": false,
+   "desc": "Is it trauma or a red flag? Your alarm was tuned in an old room by an old person. Ask whose voice it sounds like, which era it's from, and if the size fits."
+  },
+  {
+   "slug": "the-gut-sensor-or-smoke-alarm",
+   "part": "ii",
+   "n": 10,
+   "title": "The gut: sensor or smoke alarm",
+   "keyword": "should you trust your gut",
+   "keywords2": [
+    "trust your gut about cheating",
+    "gut feeling about someone"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "gut-feeling-or-anxiety",
+   "part": "ii",
+   "n": 11,
+   "title": "Gut feeling or anxiety",
+   "keyword": "gut feeling or anxiety",
+   "keywords2": [
+    "trusting your gut when you have anxiety",
+    "gut feeling or OCD"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true,
+   "desc": "Gut feeling or anxiety? Intuition points at something specific and settles with information. Anxiety loops back to you and wants another answer every time."
+  },
+  {
+   "slug": "when-people-say-youre-overreacting",
+   "part": "ii",
+   "n": 12,
+   "title": "When people say you’re overreacting",
+   "keyword": "am I overreacting",
+   "keywords2": [
+    "am I overreacting in a relationship",
+    "you're overreacting manipulation"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "the-biases-in-everyone",
+   "part": "ii",
+   "n": 13,
+   "title": "The biases in everyone",
+   "keyword": "cognitive biases in relationships",
+   "keywords2": [
+    "fundamental attribution error",
+    "hostile attribution bias"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true,
+   "desc": "Cognitive biases in relationships push toward suspicion of decent people and excuses for harmful ones. You can't switch them off, but each has a counter-move."
+  },
+  {
+   "slug": "grief-in-the-costume-of-analysis",
+   "part": "ii",
+   "n": 14,
+   "title": "Grief in the costume of analysis",
+   "keyword": "can't stop thinking about what happened",
+   "keywords2": [
+    "overthinking after a breakup",
+    "grief after betrayal"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-retrospective-rewrite",
+   "part": "ii",
+   "n": 15,
+   "title": "The retrospective rewrite",
+   "keyword": "was the whole relationship a lie",
+   "keywords2": [
+    "were the good times real",
+    "memories after infidelity"
+   ],
+   "decoder": [
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-state-youre-judging-from",
+   "part": "ii",
+   "n": 16,
+   "title": "The state you’re judging from",
+   "keyword": "why does everything feel worse at night",
+   "keywords2": [
+    "lack of sleep paranoia",
+    "overthinking at night"
+   ],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false,
+   "desc": "Why does everything feel worse at night? Judgement is done by a body, and sleep loss, hunger and fear push it toward threat while feeling just as certain."
+  },
+  {
+   "slug": "the-reference-sample",
+   "part": "ii",
+   "n": 17,
+   "title": "The reference sample",
+   "keyword": "what does a healthy relationship look like",
+   "keywords2": [
+    "is it normal to argue in a relationship",
+    "healthy relationship signs"
+   ],
+   "decoder": [
+    "hoovering-relief-bait",
+    "non-apology-apologies"
+   ],
+   "heavy": false,
+   "desc": "What does a healthy relationship look like? It still has arguments and unsolved problems. The difference is the aftermath: repair, and a \"no\" you survive."
+  },
+  {
+   "slug": "what-is-evidence",
+   "part": "iii",
+   "n": 18,
+   "title": "What is evidence",
+   "keyword": "what counts as evidence",
+   "keywords2": [
+    "are feelings evidence",
+    "how to prove emotional abuse"
+   ],
+   "decoder": [
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "one-thing-is-not-a-pattern",
+   "part": "iii",
+   "n": 19,
+   "title": "One thing is not a pattern",
+   "keyword": "is it a pattern",
+   "keywords2": [
+    "one-off or pattern",
+    "am I overreacting to one thing"
+   ],
+   "decoder": [
+    "financial-control",
+    "intimidation",
+    "gaslighting"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-file-that-builds-itself",
+   "part": "iii",
+   "n": 20,
+   "title": "The file that builds itself",
+   "keyword": "confirmation bias in relationships",
+   "keywords2": [
+    "what is confirmation bias",
+    "am I being paranoid about my partner"
+   ],
+   "decoder": [
+    "non-apology-apologies",
+    "accountability-reset",
+    "love-bombing"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-discipline-of-three-explanations",
+   "part": "iii",
+   "n": 21,
+   "title": "The discipline of three explanations",
+   "keyword": "is it me or am I being manipulated",
+   "keywords2": [
+    "three explanations exercise",
+    "how to stop assuming the worst"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "the-boring-explanations",
+   "part": "iii",
+   "n": 22,
+   "title": "The boring explanations",
+   "keyword": "manipulation or just tired",
+   "keywords2": [
+    "red flag or normal",
+    "manipulative or bad at communicating"
+   ],
+   "decoder": [
+    "monitoring-surveillance",
+    "minimization",
+    "non-apology-apologies"
+   ],
+   "heavy": false,
+   "desc": "Manipulation or just tired? Most behaviour that looks like a tactic has a cheaper cause. Someone who is just tired improves with sleep. A tactic survives it."
+  },
+  {
+   "slug": "intent-impact-and-the-mind-reading-trap",
+   "part": "iii",
+   "n": 23,
+   "title": "Intent, impact, and the mind-reading trap",
+   "keyword": "intent vs impact",
+   "keywords2": [
+    "does intent matter",
+    "mind reading in relationships"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "can-you-tell-when-someone-is-lying",
+   "part": "iii",
+   "n": 24,
+   "title": "Can you tell when someone is lying?",
+   "keyword": "how to tell if someone is lying",
+   "keywords2": [
+    "lying over text",
+    "body language of lying"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "reading-a-text-message",
+   "part": "iii",
+   "n": 25,
+   "title": "Reading a text message",
+   "keyword": "what does this text mean",
+   "keywords2": [
+    "left on read meaning",
+    "reply speed meaning"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true,
+   "desc": "What does this text mean? A text strips out face, voice and timing, so your brain fills in the tone, usually with your worst guess. Ask what you need to know."
+  },
+  {
+   "slug": "i-dont-remember-it-that-way",
+   "part": "iii",
+   "n": 26,
+   "title": "“I don’t remember it that way”",
+   "keyword": "gaslighting or remembering differently",
+   "keywords2": [
+    "is it normal to remember things differently",
+    "am I being gaslighted"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true,
+   "desc": "Gaslighting or remembering differently? Honest people often recall the same evening differently. Honest disagreement welcomes a check. Gaslighting fights it."
+  },
+  {
+   "slug": "screenshots-and-what-they-leave-out",
+   "part": "iii",
+   "n": 27,
+   "title": "Screenshots, and what they leave out",
+   "keyword": "can a screenshot be used as proof",
+   "keywords2": [
+    "how to tell if a screenshot is fake",
+    "is it AI or real"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "secondhand-accounts",
+   "part": "iii",
+   "n": 28,
+   "title": "Secondhand accounts",
+   "keyword": "should I believe what people tell me about my partner",
+   "keywords2": [
+    "secondhand information",
+    "hearsay in relationships"
+   ],
+   "decoder": [
+    "context-collapse"
+   ],
+   "heavy": false,
+   "desc": "Should you believe what people tell you about your partner? Only provisionally: stories change in transit. Ask who saw it and what they want."
+  },
+  {
+   "slug": "judging-strangers-through-screens",
+   "part": "iii",
+   "n": 29,
+   "title": "Judging strangers through screens",
+   "keyword": "can you judge someone from a video",
+   "keywords2": [
+    "viral video context",
+    "should I share this clip"
+   ],
+   "decoder": [
+    "contempt",
+    "non-apology-apologies",
+    "moral-outrage-as-weapon"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "before-you-test-is-testing-safe",
+   "part": "iv",
+   "n": 30,
+   "title": "Before you test: is testing safe?",
+   "keyword": "is it safe to confront a controlling partner",
+   "keywords2": [
+    "testing a controlling partner",
+    "scared of my partner's reaction"
+   ],
+   "decoder": [
+    "intimidation",
+    "administrative-escalation",
+    "non-apology-apologies",
+    "accountability-reset"
+   ],
+   "heavy": true,
+   "desc": "Is it safe to confront a controlling partner? Check first: violence or threats, punished refusals, fear, a child at risk, being cut off. One yes means don't."
+  },
+  {
+   "slug": "the-naming-test",
+   "part": "iv",
+   "n": 31,
+   "title": "The naming test",
+   "keyword": "how to call out manipulation",
+   "keywords2": [
+    "is getting defensive a sign of guilt",
+    "what is the naming test"
+   ],
+   "decoder": [
+    "gaslighting",
+    "non-apology-apologies",
+    "hoovering-relief-bait"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "repair-and-apologys-counterfeit",
+   "part": "iv",
+   "n": 32,
+   "title": "Repair, and apology’s counterfeit",
+   "keyword": "real apology vs fake apology",
+   "keywords2": [
+    "is sorry you feel that way an apology",
+    "why does my partner apologise but never change"
+   ],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false,
+   "desc": "Real apology vs fake apology: a real one names the thing, sets no conditions and is followed by weeks of change. A fake one ends with you comforting them."
+  },
+  {
+   "slug": "the-cost-of-no",
+   "part": "iv",
+   "n": 33,
+   "title": "The cost of “no”",
+   "keyword": "what happens when you say no to a controlling person",
+   "keywords2": [
+    "why am I scared to say no to my partner",
+    "cost of saying no"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "desc": "What happens when you say no to a controlling person? The price is quiet and lasting: the temperature drops and your no becomes proof you're selfish."
+  },
+  {
+   "slug": "is-it-you-or-is-it-everyone",
+   "part": "iv",
+   "n": 34,
+   "title": "Is it you, or is it everyone?",
+   "keyword": "nice to everyone but me",
+   "keywords2": [
+    "is it me or them",
+    "acts different in public"
+   ],
+   "decoder": [
+    "flying-monkeys-proxy-recruitment",
+    "monitoring-surveillance"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "power-changes-the-meaning",
+   "part": "iv",
+   "n": 35,
+   "title": "Power changes the meaning",
+   "keyword": "power imbalance in relationships",
+   "keywords2": [
+    "can I say no to my boss",
+    "financial power in relationships"
+   ],
+   "decoder": [
+    "intimidation",
+    "accountability-reset",
+    "administrative-escalation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "difference-is-not-malice",
+   "part": "iv",
+   "n": 36,
+   "title": "Difference is not malice",
+   "keyword": "red flag or just different",
+   "keywords2": [
+    "cultural differences in relationships",
+    "autism misunderstood as rude"
+   ],
+   "decoder": [
+    "non-apology-apologies"
+   ],
+   "heavy": false,
+   "desc": "Red flag or just different? Culture, neurotype, class, generation and language set different norms. Ask about the norm, then check the aftermath."
+  },
+  {
+   "slug": "institutions-weigh-differently",
+   "part": "iv",
+   "n": 37,
+   "title": "Institutions weigh differently",
+   "keyword": "institutional betrayal",
+   "keywords2": [
+    "nobody did anything when I reported it",
+    "is HR on my side"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "when-you-both-say-victim",
+   "part": "iv",
+   "n": 38,
+   "title": "When you both say you’re the victim",
+   "keyword": "reactive abuse",
+   "keywords2": [
+    "mutual abuse",
+    "am I the toxic one or the victim"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true,
+   "desc": "Reactive abuse: someone controlled for a long time snaps, and the snap is used against them. When you both say victim, ask who fears whom and who adapts."
+  },
+  {
+   "slug": "weighing-someone-new",
+   "part": "iv",
+   "n": 39,
+   "title": "Weighing someone new",
+   "keyword": "love bombing or genuine interest",
+   "keywords2": [
+    "how fast is too fast in a new relationship",
+    "trusting your gut when dating"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true,
+   "desc": "Love bombing or genuine interest? Genuine interest can be fast but lets you set the speed. Love bombing is fast and needs you to keep up. Watch the first no."
+  },
+  {
+   "slug": "weighing-family",
+   "part": "iv",
+   "n": 40,
+   "title": "Weighing your own family",
+   "keyword": "am I overreacting about my parents",
+   "keywords2": [
+    "is my parent controlling",
+    "stepping back from parents"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "weighing-a-boss",
+   "part": "iv",
+   "n": 41,
+   "title": "Weighing a boss",
+   "keyword": "bad boss vs toxic boss",
+   "keywords2": [
+    "is my boss trying to get me to quit",
+    "am I overreacting at work"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "weighing-a-friend",
+   "part": "iv",
+   "n": 42,
+   "title": "Weighing a friend",
+   "keyword": "one-sided friendship",
+   "keywords2": [
+    "is my friend using me",
+    "how to tell a friend I can't be their therapist"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true,
+   "desc": "A one-sided friendship never tips back, even when their life is fine. A hard season tips for a while. Look at two seasons, and ask for something small back."
+  },
+  {
+   "slug": "weighing-a-group",
+   "part": "iv",
+   "n": 43,
+   "title": "Weighing a group",
+   "keyword": "signs of a high-demand group",
+   "keywords2": [
+    "is it a cult",
+    "what is the BITE model"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "am-i-the-one-doing-it",
+   "part": "v",
+   "n": 44,
+   "title": "Am I the one doing it?",
+   "keyword": "am I the toxic one",
+   "keywords2": [
+    "how do I know if I'm being toxic",
+    "am I the problem in my relationship"
+   ],
+   "decoder": [
+    "projection",
+    "non-apology-apologies",
+    "guilt-tripping"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-vocabulary-as-a-weapon",
+   "part": "v",
+   "n": 45,
+   "title": "The vocabulary as a weapon",
+   "keyword": "weaponized therapy speak",
+   "keywords2": [
+    "therapy speak examples",
+    "is it gaslighting or disagreement"
+   ],
+   "decoder": [
+    "gaslighting",
+    "love-bombing",
+    "behavior-control",
+    "darvo"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "who-benefits-from-your-verdict",
+   "part": "v",
+   "n": 46,
+   "title": "Who benefits from your verdict",
+   "keyword": "should I listen to my friends about my relationship",
+   "keywords2": [
+    "group polarization",
+    "a neutral opinion on my relationship"
+   ],
+   "decoder": [
+    "administrative-escalation",
+    "isolation",
+    "legal-abuse"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "when-youre-the-one-accused",
+   "part": "v",
+   "n": 47,
+   "title": "When you’re the one accused",
+   "keyword": "accused of being abusive",
+   "keywords2": [
+    "falsely accused of manipulation",
+    "someone says I'm gaslighting them"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "being-wrong-well",
+   "part": "v",
+   "n": 48,
+   "title": "Being wrong well",
+   "keyword": "how to apologize for wrongly accusing someone",
+   "keywords2": [
+    "partly wrong apology",
+    "taking back an accusation"
+   ],
+   "decoder": [
+    "non-apology-apologies",
+    "contempt"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "assessment-is-not-decision",
+   "part": "vi",
+   "n": 49,
+   "title": "Assessment is not decision",
+   "keyword": "do I need proof to leave",
+   "keywords2": [
+    "leaving without proof of abuse",
+    "deciding when unsure about a relationship"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "desc": "Do you need proof to leave? No. Whether it's manipulation and what you'll do are separate questions. \"I don't want this\" is a complete reason to step back."
+  },
+  {
+   "slug": "when-you-cant-ever-know",
+   "part": "vi",
+   "n": 50,
+   "title": "When you can’t ever know",
+   "keyword": "closure when you'll never know the truth",
+   "keywords2": [
+    "closure without an apology",
+    "moving on without answers"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "scoring-your-own-past-calls",
+   "part": "vi",
+   "n": 51,
+   "title": "Scoring your own past calls",
+   "keyword": "how to stop second-guessing yourself",
+   "keywords2": [
+    "track record of your judgement",
+    "trust my judgement again"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "certainty-is-the-tell",
+   "part": "vi",
+   "n": 52,
+   "title": "Certainty is the tell",
+   "keyword": "is it paranoia if you're right",
+   "keywords2": [
+    "certainty as a red flag",
+    "leaving one cult and joining another"
+   ],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "can-people-change",
+   "part": "vi",
+   "n": 53,
+   "title": "Can people change?",
+   "keyword": "can a manipulative person change",
+   "keywords2": [
+    "should I give him a second chance",
+    "signs of real change"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "weighing-an-expert",
+   "part": "vi",
+   "n": 54,
+   "title": "Weighing an expert",
+   "keyword": "couples counselling with a controlling partner",
+   "keywords2": [
+    "can a therapist diagnose a narcissist",
+    "diagnosing someone online"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true,
+   "desc": "Couples counselling with a controlling partner, a therapist who met one of you, an online diagnosis: each saw a slice. Weigh what the expert actually saw."
+  },
+  {
+   "slug": "helping-someone-else-weigh",
+   "part": "vi",
+   "n": 55,
+   "title": "Helping someone else weigh",
+   "keyword": "how to help a friend in a toxic relationship",
+   "keywords2": [
+    "what to say to a friend in an abusive relationship",
+    "should I tell my friend to leave"
+   ],
+   "decoder": [
+    "intimidation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "weighing-after-youve-left",
+   "part": "vi",
+   "n": 56,
+   "title": "Weighing after you’ve left",
+   "keyword": "seeing red flags everywhere after a toxic relationship",
+   "keywords2": [
+    "hypervigilance after a toxic relationship",
+    "trusting your judgement after abuse"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "when-weighing-stops",
+   "part": "vi",
+   "n": 57,
+   "title": "When weighing stops",
+   "keyword": "what to do if you're scared of your partner",
+   "keywords2": [
+    "is it abuse if he hasn't hit me",
+    "when to leave an abusive relationship"
+   ],
+   "decoder": [
+    "intimidation",
+    "isolation",
+    "administrative-escalation"
+   ],
+   "heavy": true,
+   "desc": "Scared of your partner? Stop weighing and get safe if there's violence or threats, a child at risk, or you're cut off. You don't need proof. What to do now."
+  },
+  {
+   "slug": "changing-your-mind-out-loud",
+   "part": "vi",
+   "n": 58,
+   "title": "Changing your mind out loud",
+   "keyword": "how to admit you were wrong about someone",
+   "keywords2": [
+    "telling a friend they were right about your partner",
+    "correcting what you told people"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "trust-as-a-skill-you-rebuild",
+   "part": "vi",
+   "n": 59,
+   "title": "Trust as a skill you rebuild",
+   "keyword": "how to trust again after being manipulated",
+   "keywords2": [
+    "rebuilding trust after abuse",
+    "can you trust someone completely"
+   ],
+   "decoder": [
+    "isolation"
+   ],
+   "heavy": false
+  },
+  {
+   "slug": "the-60-second-weigh",
+   "part": "tools",
+   "n": null,
+   "title": "The 60-second weigh",
+   "keyword": "how to tell if you're being manipulated",
+   "keywords2": [
+    "quick manipulation check",
+    "is this manipulation checklist"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "field-card",
+   "part": "tools",
+   "n": null,
+   "title": "The kit",
+   "keyword": "manipulation or normal checklist",
+   "keywords2": [
+    "the weighing field card",
+    "printable manipulation checklist"
+   ],
+   "decoder": [],
+   "heavy": false
+  },
+  {
+   "slug": "questions-people-ask",
+   "part": "tools",
+   "n": null,
+   "title": "Questions people ask",
+   "keyword": "questions about manipulation",
+   "keywords2": [
+    "manipulation FAQ",
+    "am I being manipulated questions"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "a-to-z",
+   "part": "tools",
+   "n": null,
+   "title": "A to Z",
+   "keyword": "manipulation terms glossary",
+   "keywords2": [
+    "calibration glossary",
+    "relationship terms A to Z"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "weighing-sheet",
+   "part": "tools",
+   "n": null,
+   "title": "The weighing sheet",
+   "keyword": "relationship worksheet printable",
+   "keywords2": [
+    "manipulation worksheet",
+    "the weighing sheet"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "track-record-sheet",
+   "part": "tools",
+   "n": null,
+   "title": "Your track record sheet",
+   "keyword": "judgement journal template",
+   "keywords2": [
+    "decision journal",
+    "track record sheet"
+   ],
+   "decoder": [],
+   "heavy": false,
+   "new": true
+  },
+  {
+   "slug": "limits",
+   "part": "tools",
+   "n": null,
+   "title": "The limits of this instrument",
+   "keyword": "limits of self-help books",
+   "keywords2": [
+    "what this book can't do",
+    "the weighing limits"
+   ],
+   "decoder": [],
+   "heavy": false
+  }
+ ]
+}

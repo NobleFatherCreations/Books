@@ -1,0 +1,56 @@
+/* ===== Option C: THE LEDGER =====
+   Concept: weighing is accounting. Cool thermal-receipt white, ink black, one red stamp. Tool cards are tickets with a stub and a perforation,
+   the cost-of-refusing and track-record tools read like line items, dashed rules instead of boxes. Light theme: a deliberate break from the dark pages. */
+html:root{color-scheme:light;--night:#f3f4f1;--panel:#ffffff;--panel2:#e9eae6;--fg:#111214;--fg2:#4a4d52;--line:#c9cbc6;--acc:#d3302a}
+body{background:var(--night);color:var(--fg)}
+h1,h2,h3,.bar .home,.sky h1,.sky .q,blockquote.pull,.short p{color:var(--fg)!important}
+.bar{background:rgba(243,244,241,.96);border-bottom:2px solid var(--fg)}
+.bar a.b,.bar button{background:transparent;color:var(--fg);border:2px solid var(--fg)}
+.bar .leave{background:transparent;color:#a3201b;border-color:#a3201b}.bar .leave:hover{background:#a3201b;color:#fff}
+.dock{background:rgba(243,244,241,.97);border-top:2px solid var(--fg)}
+.dock a,.dock button{background:#fff;color:var(--fg);border:2px solid var(--fg)}
+.dock .leave{background:#a3201b!important;color:#fff!important;border-color:#a3201b!important}
+.sky{background:var(--night)!important}.sky::after{background:var(--fg)}
+.loc,.sky .loc,.r-loc{color:var(--acc)!important}
+a{color:var(--fg);text-decoration-color:var(--acc)}a:hover{color:var(--acc)}
+/* receipts: monospace-feel figures, dashed rules, a stamp for the safety note */
+.sky h1{font-weight:800;letter-spacing:-.04em}
+.sky .chno{-webkit-text-stroke:2px var(--acc);color:transparent}
+.sky .mv i{background:#cfd0cb}.sky .mv i.on{background:#6c6f74}.sky .mv i.now{background:var(--acc);box-shadow:0 0 0 2px var(--night),0 0 0 3px var(--acc)}
+.short{background:var(--panel);border:2px solid var(--fg);border-left:2px solid var(--fg);border-radius:0;box-shadow:6px 6px 0 var(--fg)}
+.short .lab{color:var(--acc)!important;letter-spacing:.14em;text-transform:uppercase}
+article h2{border-top:2px dashed var(--fg);padding-top:18px}
+article hr{border:0;border-top:2px dashed var(--fg)}
+/* tool cards are tickets: stub on the right, perforation, notches cut from the sides */
+article .blk-tool,.kc{background:#fff;border:2px solid var(--fg);border-radius:0;color:var(--fg);
+ -webkit-mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;
+ mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
+article .blk-tool::before,.kc::after{border-color:var(--fg);background:var(--night)}
+article .blk-tool .blk-k{color:var(--fg)}article .blk-tool p,article .blk-tool .when,.kc .when{color:var(--fg2)}
+article .blk-tool .ask,.kc .ask{color:var(--fg);border-top:2px dashed var(--fg)}
+.kc{border-color:var(--fg)}
+.blk-warn{background:#fff;border:2px solid var(--fg);border-radius:0}.blk-warn.blk-danger{border-color:var(--acc);box-shadow:6px 6px 0 var(--acc)}
+.blk-check{background:#fff;border:2px solid var(--fg);border-radius:0}
+.blk-ask,.blk-sheet{background:#fff;border:2px dashed var(--fg);border-radius:0}
+.blk-danger.is-on{background:#fde9e8;box-shadow:6px 6px 0 var(--acc)}
+.safe-tag{border:2px solid var(--acc);color:var(--acc);background:#fff;border-radius:0;transform:rotate(-2deg);font-weight:800;text-transform:uppercase;letter-spacing:.1em}.safe-tag:hover{background:var(--acc);color:#fff}
+p.safe{background:#fff;border:2px solid var(--fg);border-left:8px solid var(--acc);border-radius:0;color:var(--fg)}p.safe a{color:var(--acc)}
+.cover .cta a{background:var(--fg);color:#fff;border-radius:0}.cover .cta a.alt{background:transparent;color:var(--fg);border:2px solid var(--fg)}
+.chips a{background:#fff;color:var(--fg);border:2px solid var(--fg);border-radius:0;box-shadow:3px 3px 0 var(--fg)}.chips.tags a{color:var(--fg);border-color:var(--fg)}.chips.tags a::after{border-color:var(--fg)}
+.sky .cover h1::after{border-radius:0;height:8px;background:linear-gradient(90deg,#d9dad6 0 14.28%,#b9bbb6 0 28.56%,#8d9095 0 42.84%,#5c5f64 0 57.12%,#33353a 0 71.4%,#111214 0 85.68%,#d3302a 0)}
+.sky .cover img{box-shadow:8px 8px 0 var(--fg);border-radius:0}
+.path>li>details,.where a,.next a{background:#fff;border-color:var(--fg)}
+.next a{border:2px solid var(--fg);border-radius:0;box-shadow:4px 4px 0 var(--fg)}
+.next a::after{color:var(--acc)}
+.prog i{background:var(--acc)!important}
+.sort-more,.copycard{background:var(--fg);color:#fff;border:0;border-radius:0}.copycard{background:transparent;color:var(--fg);border:2px solid var(--fg)}.copycard:hover,.copycard:focus-visible{background:var(--fg);color:#fff}
+footer,.end{color:var(--fg2)}
+table,th,td{border-color:var(--fg)}
+@media print{html:root{--night:#fff}}
+.by,.by *,.sky .by{color:var(--fg2)!important}.by a{color:var(--fg)!important}
+.gate-live{color:var(--acc)}
+.tools .b,.sky button.b,.sky .tools button,.sky .tools a,.sky .tools summary{background:#fff!important;color:var(--fg)!important;border:2px solid var(--fg)!important}
+.rail{background:#fff;border:2px solid var(--fg);color:var(--fg);border-radius:0}.rail a,.rail .r-t,.rail li a{color:var(--fg)}.rail .r-loc a{color:var(--acc)}.rail li{border-color:var(--line)}
+.rail .leave{background:#a3201b;color:#fff;border:0}
+.otp{background:#fff;border:2px solid var(--fg);color:var(--fg)}
+.otp summary,.otp summary *,.otp li a{color:var(--fg)!important}.sky details.otp>summary{background:#fff;border:2px solid var(--fg)}

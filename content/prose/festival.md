@@ -183,7 +183,7 @@ Crisis Text Line: Text HOME to 741741
 RAINN Sexual Assault Hotline: 1-800-656-4673 · rainn.org
 National Domestic Violence Hotline: 1-800-799-7233 · thehotline.org
 DanceSafe: dancesafe.org · Good Samaritan Laws: dancesafe.org/good-samaritan-laws
-Bunk Police Test Kits: bfrp.com
+Bunk Police Test Kits: bunkpolice.com
 Zendo Project: zendoproject.org
 Fireside Project: 62-FIRESIDE (623-473-7433)
 ICSA (International Cultic Studies Association): icsa.com
@@ -9639,7 +9639,7 @@ The Four Words
 Test Kit Basics
 Marquis: MDMA purple-black. Orange = amphetamines. No reaction/unexpected color = unknown, do not distribute.
 Fentanyl strips: One line = positive. Two lines = negative. Positive = destroy the batch. Do not take anything positive for fentanyl.
-Source: DanceSafe.org, Bunk Police (bfrp.com).
+Source: DanceSafe.org, Bunk Police (bunkpolice.com).
 The Pre-Event Crew Briefing
 Real names out loud → ICE contacts entered → physical meeting spot → four-hour check-in interval → extraction code word → sober anchor designated → medical tent location confirmed → fifteen minutes, every event.
 ### FROM CHAPTER 10 — GATE RIGHTS
@@ -9850,7 +9850,7 @@ No one anchors more than two consecutive days on a multi-day event. Rotation on 
 Current as of manuscript date. Verify before use.
 Testing and Harm Reduction
 DanceSafe: DanceSafe.org — test kits, harm-reduction information, festival booths, Good Samaritan law guide
-Bunk Police: bfrp.com — comprehensive testing kits and supply
+Bunk Police: bunkpolice.com — comprehensive testing kits and supply
 Zendo Project: zendoproject.org — psychedelic peer support and crisis response
 Fireside Project: 62-FIRESIDE (623-473-7433) — psychedelic support line
 MAPS: maps.org — post-psychedelic integration resources

@@ -1,0 +1,151 @@
+{
+ "_note": "Remake config, 14 Dec 2026: decisions RP1-RP8 in docs/REMAKES-DECISION-LOG.md; outline in EXPANSION-OUTLINE.md. build.skin names design/repair-v1/skin.py, which does not exist yet (Phase 4); the Phase 1-2.5 preview was built with a throwaway skin outside the repo.",
+ "slug": "repair",
+ "title": "The Repair",
+ "source": "content/repair-v2",
+ "plan": "plan.json",
+ "countries": [
+  "US"
+ ],
+ "shapes_allowed": [
+  "scenario",
+  "question",
+  "myth",
+  "tool"
+ ],
+ "chapter_class": {
+  "crisis": "heavy",
+  "legal_parts": [
+   "vi"
+  ]
+ },
+ "gate": {
+  "para_warn": 60,
+  "para_fail": 90,
+  "anchor_every": 350,
+  "grade_max": {
+   "crisis": 8,
+   "default": 9,
+   "legal": 11
+  }
+ },
+ "concepts": {},
+ "build": {
+  "skin": "design/repair-v1/skin.py",
+  "version": "v5",
+  "out": "library/repair"
+ },
+ "remake": {
+  "scene_line": "*Made up. Check it against your own record.*",
+  "_scene_line_note": "Recommended of four; the owner picks at content freeze (EXPANSION-OUTLINE.md section A).",
+  "safety_slug": "if-you-are-dangerous",
+  "grade_max": {
+   "default": 9,
+   "start": 8,
+   "vi": 11,
+   "back": 10
+  },
+  "last_slug": "what-you-can-still-be",
+  "exempt": {
+   "where-are-you-right-now": [
+    "sort",
+    "sources"
+   ],
+   "if-youre-about-to-hurt-someone": [
+    "sort",
+    "summary"
+   ],
+   "if-you-are-dangerous": [
+    "sort"
+   ],
+   "how-to-use-this-book": [
+    "sort",
+    "sources"
+   ],
+   "outside-the-us": [
+    "sort"
+   ],
+   "what-this-book-might-have-wrong": [
+    "sort"
+   ],
+   "terms-and-who-coined-them": [
+    "summary",
+    "try",
+    "sort",
+    "handoff"
+   ]
+  },
+  "repeat_ok": [
+   "an apology sent through it is a violation, not repair.",
+   "made up. check it against your own record",
+   "if anyone is in danger right now, call 911",
+   "if your thoughts include hurting yourself and someone else, call 911 and leave now",
+   "if you're thinking about not being here, call or text 988 (the 988 suicide & crisis lifeline)",
+   "veterans and service members can call 988 and press 1, or text 838255",
+   "the national domestic violence hotline also talks with people worried about their own behavior: call 1-800-799-7233 or text start to 88788",
+   "the deaf hotline (asl, by videophone): 1-855-812-1001",
+   "stop it now's confidential helpline: 1-888-773-8368 (weekdays, noon to 6pm eastern)",
+   "rainn's national sexual assault hotline: 1-800-656-4673",
+   "samhsa's national helpline: 1-800-662-4357",
+   "this is general information, not legal advice"
+  ],
+  "legal_regex": "\\b(illegal|unlawful|against the law|the law (says|allows|requires|lets|protects)|legally|statutes?|entitled to|your rights?|protective orders?|restraining orders?|orders? of protection|no-contact orders?|ex parte|mandatory arrest|(primary|predominant) aggressor|custody (law|order|rules?)|best interests? of the child|child support|felony|misdemeanor|self-defen[cs]e|(one|all|two)-party consent|wiretap|firearms? (ban|prohibition)|922\\(g\\)|batterer intervention|diversion|probation|supervised visitation|CPS|child protective services|bail conditions?|(can|can't|cannot|may not|must) (legally )?(arrest|record|evict|deport|take the (kids|children)))\\b",
+  "place_regex": "\\b(federal|state|states|State|States|statewide|US|U\\.S\\.|United States|nationwide|American|Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming|DC|VAWA|USCIS|Title IX|UCCJEA|ADA|HIPAA|tribal|where you live|city|county|UK|England|Scotland|Wales|Ireland|Canada|Australia)\\b|ch:the-legal-picture",
+  "flags": [
+   {
+    "re": "\\b(brave|courageous|proud of you|well done|good for you|admirable|impressive)\\b",
+    "label": "RP4 praise for insight or effort (credit is for behavior over time)",
+    "except": [
+     "the-people-who-use-this-book-as-a-shield"
+    ]
+   },
+   {
+    "re": "\\b(win (them|her|him) back|get (them|her|him) back|earn (their|her|his) trust back|make (them|her|him) see)\\b",
+    "label": "RP4 pursuit framed as a goal",
+    "except": [
+     "when-they-leave",
+     "what-contact-costs-them",
+     "what-changes-and-what-doesnt"
+    ]
+   },
+   {
+    "re": "\\b(ask|tell) (them|her|him|your (partner|ex)) (to|for) (help|forgive|support|feedback|reassur\\w*|check)\\b",
+    "label": "RP4 asking the harmed person for something",
+    "except": []
+   },
+   {
+    "re": "\\b(she|he) (made|pushed|provoked) you\\b|\\b(made|drove) you (do|to) it\\b",
+    "label": "excuse stated as fact (quote it as the reader's sentence or cut it)",
+    "except": [
+     "the-sentences-you-use"
+    ]
+   },
+   {
+    "re": "\\b(step[- ]by[- ]step|how to (install|hide|track|monitor|access) )",
+    "label": "RP6 not a manual: no method steps for control",
+    "except": []
+   },
+   {
+    "re": "\\bchapter (one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|[a-z]+-[a-z]+|\\d+)\\b|\\bmovement (one|two|three|four|five|six|seven|\\d+)\\b",
+    "label": "chapter-number reference (use a ch: link)",
+    "except": []
+   },
+   {
+    "re": "\\b(behaviour|programme|apologis\\w*|organis\\w*|solicitor|tenancy|fortnight|judgement|colour|neighbour|favour\\w*|labour)\\b",
+    "label": "British spelling or term (S8)",
+    "except": []
+   },
+   {
+    "re": "\\b(abuser|batterer|perpetrator)s?\\b",
+    "label": "identity label for the reader (name the act; allowed in program names and quoted searches)",
+    "level": "warn",
+    "except": [
+     "batterer-intervention-programs",
+     "if-a-court-sent-you",
+     "terms-and-who-coined-them",
+     "am-i-abusive"
+    ]
+   }
+  ]
+ }
+}

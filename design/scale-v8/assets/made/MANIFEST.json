@@ -1,0 +1,16 @@
+{
+ "note": "Images made for The Weighing comps by script (2026-11-30). Derived works are from CC0 sources in pd/CREDITS.json; textures are generated procedurally.",
+ "files": {
+  "mv1-balance-light/gilt": "Detail of D\u00fcrer, Melencolia I (1514): the hanging balance. Movement I, Why weigh at all.",
+  "mv2-solid-light/gilt": "Detail of Melencolia I: the truncated solid. Movement II, The instrument is you (a strange object seen from your own angle).",
+  "mv3-number-square-light/gilt": "Detail of Melencolia I: the number square. Movement III, What counts.",
+  "mv4-dividers-light/gilt": "Detail of Melencolia I: the dividers in hand. Movement IV, The tests that work.",
+  "mv5-mirror-frame-light/gilt": "Nicolaes de Bruyn, Frames for Mirrors (c. 1600), cropped. Movement V, The mirror.",
+  "mv6-horizon-light/gilt": "Detail of Melencolia I: the comet, rainbow and sea. Movement VI, Living calibrated.",
+  "cover-hourglass-bell-light/gilt": "Detail of Melencolia I: hourglass, bell and number square.",
+  "tex-obsidian": "Procedural tileable obsidian (numpy FFT noise).",
+  "tex-brass": "Procedural tileable brushed brass.",
+  "tex-paper-1466-tile": "Mirror-tiled crop of the blank margin of Master ES, The Letter E (1466-67): real fifteenth-century paper.",
+  "variants": "-light = ink on warm paper (autocontrast, mapped to ink #16120F on paper #ECE2CC); -gilt = gilded plate (ink mapped to brass tones on obsidian)."
+ }
+}

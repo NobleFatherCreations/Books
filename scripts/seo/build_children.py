@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 
 OUT = S.ROOT / "library/children"
 BOOK = {
-    "slug": "children", "contents_eyebrow": "Free to read · 28 missions and the toolkit", "title": "Playground Protectors", "version": "v6",
+    "slug": "children", "contents_eyebrow": "Free to read · 28 missions and the toolkit", "title": "Playground Protectors", "version": "v6.1",
     "alternateName": "Shaela's Complete Guide to Tricky People, Power-Ups, and Real Friendships",
     "fonts": ["Baloo 2", "Nunito"],
     "theme": {"scheme": "light", "bg": "#FFFEFA", "fg": "#221A4A", "fg2": "#4A4470", "panel": "#FFF7E8",
@@ -41,8 +41,8 @@ BOOK = {
     "unit": "missions and guides",
 }
 RELATED = [("feminine", "The Sovereign Divine Feminine", "The grown-up field guide: manipulation tactics and counter-moves"),
-           ("playbook", "The Pattern Decoder", "310 manipulation and control tactics, each with signs and what to do"),
-           ("festival", "The Festie Bible", "Twelve guides for staying safe and kind in the festival world")]
+           ("playbook", "The Pattern Decoder", "335 manipulation and control tactics, each with signs and what to do"),
+           ("festival", "The Festie Bible", "Twenty-one guides for staying safe and kind in the festival world")]
 
 PROMOTE = [("div.panel-head", "h2"), ("div.pu-burst", "drop"), ("div.pu-name", "h3"), ("span.move-tag", "drop"),
            ("span.say-lab", "strong"), ("div.saybubble", "blockquote"), ("div.res-h", "h3"), ("div.plate-tag", "drop"),
@@ -104,12 +104,12 @@ def build(h):
             plain_sub = re.sub(r"^A Guide to (the )?", lambda m: "The " if m.group(1) else "", c["lede"]).strip()
             cand = f"{c['title']}: {plain_sub}"
             c["seo_title"] = cand if len(cand) <= 65 else c["title"]
-            c["desc"] = S.clip(f"{c['eyebrow']} of Playground Protectors, a free book for kids: {c['lede']}. "
-                               + S.first_sentences(body, 120), 158)
+            c["desc"] = S.describe([f"{c['eyebrow']} of Playground Protectors: {c['lede']}."], body,   # pass B, 13 Dec
+                                   tail=["A free book for kids and grown-ups.", "Free to read online."])
         else:
             c["seo_title"] = c["title"]
-            c["desc"] = S.clip(f"{c['title']}, from Playground Protectors, a free book for kids and grown-ups: "
-                               + (c["lede"] or S.first_sentences(body, 120)), 158)
+            c["desc"] = S.describe([c["lede"]], body,       # whole sentences only (pass B, 13 Dec)
+                                   tail=["From Playground Protectors, a free book for kids and grown-ups.", "Free to read online."])
         del c["raw"]
     return order
 
@@ -197,6 +197,13 @@ def kid_page(path, c):
     art["class"] = "kid-mission"
     art.append(BeautifulSoup(S.give_heading_ids(str(kid))[0], "html.parser"))
     soup.find("article").replace_with(art)
+    # the mission's own "Next mission" button pointed at #chN, which only exists in the one-page index
+    nx = soup.select_one('a[rel="next"]')
+    for b in art.select("a.next-btn"):
+        if nx and nx.get("href"):
+            b["href"] = nx["href"]
+        else:
+            b.decompose()
     # the plain-words box becomes Shaela's speech bubble, right under the mission card
     plain = main.select_one("section.plain")
     if plain:
@@ -255,6 +262,11 @@ def patch_index(h, chs):
              'wording is clearer.</p>')
     if "v6 · November 8, 2026" not in h:
         h = h.replace('<div class="plate-tag">UPDATES</div>', '<div class="plate-tag">UPDATES</div> ' + entry, 1)
+    entry61 = ('<p><b>v6.1 · December 8, 2026.</b> The Grown-Up Corners now name the people behind the ideas they borrow, '
+               'including Pattie Fitzgerald, who coined “tricky people”. Resources has a new list of where these ideas come '
+               'from, and the back page has an address for corrections.</p>')
+    if "v6.1 · December 8, 2026" not in h:
+        h = h.replace('<div class="plate-tag">UPDATES</div>', '<div class="plate-tag">UPDATES</div> ' + entry61, 1)
     return h
 
 

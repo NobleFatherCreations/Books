@@ -1,0 +1,15 @@
+- 01-i-a: check Jordan's HR-draft humour (survivor case), the washing-up mirror line, the Nesse 'dinner' line
+- 02-ii-a: crypto-man line, 'absolute goldfish', Bea's unresolved ending reads open
+- 02-ii-b: barbecue joke in betrayal chapter; 'unfair to someone who loves you' mirror; reference-sample opening weight
+- 03-iii-a: 'group chat accepts vibes'; counting-five-months line near a moral; 'hadn't eaten since breakfast' presumption
+- 03-iii-b: 'guess wearing a lab coat'; 'wrecked'; 'boiler' (regional)
+- 03-iii-c: Denise intent line ('knows exactly what at your age will do'); 'someone's head' ask near gaslighting; telephone-game names read British (Tamsin, Gethin); Köbis deepfake figures not re-checked
+- REQUIRED (07-tools): field card 'The safety gate.' lists 6 of 7 lines; add 'cutting me off from help, or making leaving hard or dangerous' to match before-you-test and when-weighing-stops
+- 04-iv-a: Phil thumbs-up closing joke; 'most of the population, probably including you' jab; 'the friction is the danger' line in safety chapter
+- 04-iv-b: 'twice, in the shower'; 'smear campaign with a hand-picked sample'; Lorraine 'four staff' count; Carol case facts changed (mould->lift, 4->5 calls)
+- 04-iv-c: 'align' meeting line; 'her stomach still thinks every keen man is her ex' (controlling-ex case); 'podcast they call into'
+- polish: conflict-or-control 'What is coercive control?' answer is 74 words; trim to 60
+- 05-v: Greg 'maturity, at some length' (mocking?); 'usually about the washing up' mirror vs demand/boundary point; Heather 'deletes the exclamation mark' too cute
+- 06-vi-a: 'very casual about the calendar' (wry for unresolved case); Aaron/Jamie 'I nearly pulled over' punchline; 'check the sums' line sounds cute; Tetlock and Mellers claims softened (no new claims)
+- 06-vi-b: 'Distance first, when you can get it safely' + 'domestic abuse service will help you plan it' added to when-weighing-stops (safety improvement: leaving is the high-risk time per Campbell; owner/steelman to confirm); 'chatbot tends to agree with whoever is typing' (no source; Sharma et al. 2023 on sycophancy could be cited); 'court reporter writes for the court' (generic); Gloria's ending on dialogue 'Can I take you out on Saturday?' abrupt?; 'Most of us have been that friend, and we'd met him once' swipe?
+- 07-tools: FAQ lines 'bad Tuesday looks a lot like a tactic', 'nobody has to prove a dealbreaker to a jury', 'if what comes back is a sulk, write that down'; kit section 1 is ~480 words (design may trim headings); weighing sheet gained 3 gate-matching ticks (additive); check sites.json/other places for old title 'The field card'

@@ -43,9 +43,9 @@ CATALOGUE = [
     ("feminine",   "The Sovereign Divine Feminine", "A field guide",                           "#C85F7E"),
     ("children",   "Playground Protectors",         "Shaela&#8217;s guide for brave kids",     "#FFC23D"),
     ("wook",       "The Festie Codex",              "The gate &mdash; attendee&#8217;s cut",   "#D8FF3D"),
-    ("playbook",   "The Pattern Decoder",           "310 tactics, decoded",                    "#8A8071"),
+    ("playbook",   "The Pattern Decoder",           "335 tactics, decoded",                    "#8A8071"),
     ("music",      "The Listening Room",            "Free to stream",                          "#C9A24A"),
-    ("festival",   "The Festie Bible",              "Twelve guides for the festival world",    "#E8C879"),
+    ("festival",   "The Festie Bible",              "Twenty-one guides for the festival world",    "#E8C879"),
     ("resin",      "The Casting",                   "Eco-resin, hand-painted",                 "#7FD6C2"),
     ("longafter",  "The Long After",                "What happens once you&#8217;ve left",     "#D9846A"),
     ("silence",    "The Silence",                   "For men nobody thought to ask",           "#93A7B8"),
@@ -63,7 +63,7 @@ def row(i, entry, here_slug):
     slug, title, desc, dot = entry
     here = slug == here_slug
     cls = "nf-row nf-here" if here else "nf-row"
-    href = "#" if here else f"{SITE}/{slug}"
+    href = f"{SITE}/{slug}"   # the current page links to itself too (chapter pages carry the same menu; "#" went nowhere)
     attrs = ' aria-current="page"' if here else ""
     vol = title + ('<span class="nf-here-dot" aria-hidden="true"></span>' if here else "")
     return (
@@ -77,10 +77,17 @@ def row(i, entry, here_slug):
     )
 
 
-def toc(here_slug):
-    """The full <ul class="nf-toc"> for a page, with its own row marked."""
-    rows = "".join(row(i, e, here_slug) for i, e in enumerate(CATALOGUE))
+def toc(here_slug, hide=()):
+    """The full <ul class="nf-toc"> for a page, with its own row marked.
+    hide: slugs left out of this page's copy (the hub hides "music" for now, owner 13 Dec 2026); the rest are numbered in order."""
+    rows = "".join(row(i, e, here_slug) for i, e in enumerate(e for e in CATALOGUE if e[0] not in hide))
     return f'<ul class="nf-toc">{rows}</ul>'
+
+
+def foot(hide=()):
+    """The drawer's volume count for a page that hides some entries."""
+    n = sum(1 for e in CATALOGUE if e[0] not in hide)
+    return "Bound by hand in the study &mdash; %s volumes &amp; counting." % WORD[n]
 
 
 TOC_RE = re.compile(r'<ul class="nf-toc">.*?</ul>', re.S)
@@ -88,11 +95,11 @@ FOOT_RE = re.compile(
     r'(<div class="nf-panel-foot">)Bound by hand in the study[^<]*(</div>)')
 
 
-def retoc(html, here_slug):
+def retoc(html, here_slug, hide=()):
     """Swap a page's existing catalogue + volume count for the canonical one."""
     assert TOC_RE.search(html), "no <ul class=\"nf-toc\"> found"
-    html = TOC_RE.sub(lambda _: toc(here_slug), html, count=1)
-    html = FOOT_RE.sub(lambda m: m.group(1) + FOOT + m.group(2), html, count=1)
+    html = TOC_RE.sub(lambda _: toc(here_slug, hide), html, count=1)
+    html = FOOT_RE.sub(lambda m: m.group(1) + foot(hide) + m.group(2), html, count=1)
     return html
 
 

@@ -30,14 +30,41 @@ LICENSE_URL = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 LICENSE_NAME = "CC BY-NC-ND 4.0"
 LICENSE_LINE = ("&copy; 2026 Shae Stovell &middot; Free forever. Share it freely with credit, under "
                 f'<a href="{LICENSE_URL}" rel="license">{LICENSE_NAME}</a> (no selling, no edited copies).')
+# owner, round 4 (13 Dec 2026): one plain line in every book on how it was written, beside "formal reviews pending"
+AI_LINE = ('These books were written by me with help from AI. How that worked, and what I checked: '
+           '<a href="/about">noblefathercreations.com/about</a>.')
+REVIEW_LINE = "Formal reviews have been submitted and are pending."
+AI_LINE_BOOK = AI_LINE.replace("These books were", "This book was")
+# owner, round 4 (13 Dec 2026): one small help line at the foot of the pages of books about abuse and safety
+HELP_LINE = ('In danger now? Call <a href="tel:911">911</a>. Crisis: call or text <a href="tel:988">988</a>. '
+             'Domestic violence: <a href="tel:18007997233">1-800-799-7233</a> or text START to 88788. '
+             'Outside the US, use your local emergency number.')
+# owner, round 4 (13 Dec 2026): a quick exit on every page of the books that ask for it (The Long After's pattern:
+# the button, or Escape twice, blanks the page and replaces it with a blank page, adding no history entry)
+LEAVE_CSS = (".cact{display:flex;align-items:center;gap:8px;flex:none}"
+             ".cbar .leave{display:inline-flex;align-items:center;min-height:44px;min-width:76px;justify-content:center;padding:0 16px;"
+             "border-radius:999px;border:1px solid #a33a45;background:#7a2730;color:#fff;font:600 .9375rem/1 var(--disp);cursor:pointer}"
+             ".cbar .leave:hover{background:#962f3a}@media (max-width:480px){.cbar .open{padding:0 12px}}@media print{.cbar .leave{display:none}}")
+LEAVE_BTN = '<button class="leave" type="button" data-leave aria-label="Leave this page now">Leave</button>'
+LEAVE_JS = ("<script>(function(){var D=document;function leave(){try{D.title='New Tab';D.body.innerHTML='';}catch(e){}location.replace('about:blank');}"
+            "D.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-leave]');if(t){e.preventDefault();leave();}});"
+            "var esc=0;D.addEventListener('keydown',function(e){if(e.key!=='Escape'||D.querySelector('.nf-open,[data-nf-open]'))return;"
+            "var n=Date.now();if(n-esc<1500)leave();else esc=n;});})();</script>")
 TODAY = _dt.date.today().isoformat()
 TODAY_HUMAN = _dt.date.today().strftime("%B %-d, %Y")
 
-PERSON = {"@type": "Person", "@id": DOMAIN + "/#shae", "name": AUTHOR, "alternateName": "Dapper Dad", "url": DOMAIN + "/",
-          "sameAs": ["https://www.tiktok.com/@noblefathercreatorsource"], "worksFor": {"@id": DOMAIN + "/#org"}}
+_SOCIAL = ["https://www.instagram.com/dapperdad_nfc/", "https://www.threads.net/@dapperdad_nfc", "https://www.tiktok.com/@noblefathercreatorsource",
+           "https://www.facebook.com/share/17yiyiuK6P/"]
+PERSON = {"@type": "Person", "@id": DOMAIN + "/#shae", "name": AUTHOR, "alternateName": ["Dapper Dad", "dapperdad_nfc"],
+          "url": DOMAIN + "/about", "jobTitle": "Author and maker",
+          "description": "Father of four and founder of Noble Father Creations. Writes free books and tools on manipulation, "
+                         "coercive control and staying safe, including the Pattern Decoder.",
+          "knowsAbout": ["manipulation", "coercive control", "narcissistic abuse", "gaslighting", "post-separation abuse",
+                         "spiritual abuse", "festival safety", "NFC technology", "resin art"],
+          "sameAs": _SOCIAL, "worksFor": {"@id": DOMAIN + "/#org"}}
 ORG = {"@type": "Organization", "@id": DOMAIN + "/#org", "name": "Noble Father Creations", "url": DOMAIN + "/",
-       "founder": {"@id": DOMAIN + "/#shae"},
-       "sameAs": ["https://www.tiktok.com/@noblefathercreatorsource"]}
+       "logo": DOMAIN + "/og.png", "founder": {"@id": DOMAIN + "/#shae"},
+       "sameAs": _SOCIAL}
 
 
 # ---------------------------------------------------------------- small helpers
@@ -91,6 +118,132 @@ def first_sentences(text, n=158):
             break
         out = (out + " " + sent).strip()
     return out if len(out) >= 60 else clip(t, n)
+
+
+# ---------------------------------------------------------------- meta descriptions (pass B, 13 Dec 2026)
+_ABBR = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|etc|No|Vol|pp|ch|Inc|Ltd|Co|Corp|approx|Prof|Rev|Gen|Sgt|Lt|Mt|ca)|"
+                   r"\b(?:[A-Za-z]\.){1,3}[A-Za-z]?)\.?$")
+_CONT = re.compile(r"^[“\"‘(]?(?:It|Its|It's|It’s|This|That|These|Those|They|Them|Their|He|She|His|Her|But|And|So|Or|Then|Which|"
+                   r"Also|Here|There|Both|Each|Such|Instead|Yet|Still|Otherwise|Even|Because|Nor)\b")
+_END = re.compile(r"[.!?][”\"’)\]]*$")
+
+
+def paragraphs(text):
+    """Sentences of an HTML fragment or plain string, grouped by paragraph (only <p> and <li> text when HTML)."""
+    if "<" in (text or "") and re.search(r"<(p|li)\b", text or ""):
+        soup = BeautifulSoup(text, "html.parser")
+        for bad in soup.select("h1,h2,h3,h4,h5,h6,figure,figcaption,nav,aside,details,table,script,style,button,blockquote"):
+            bad.decompose()
+        chunks = [("\x00" if el.name == "li" else "") + el.get_text(" ")
+                  for el in soup.find_all(["p", "li"]) if not el.find(["p", "li"])]
+    else:
+        chunks = [text or ""]
+    out = []
+    for ch in chunks:
+        li = ch.startswith("\x00")
+        t, start, para = plain(ch.lstrip("\x00")), 0, []
+        for m in re.finditer(r"[.!?]+[”\"’)\]]*\s+(?=[“\"‘(\[]?[A-Z0-9])", t):
+            head = t[start:m.end()].strip()
+            last = head[:-1].split(" ")[-1] if head.endswith(".") else ""
+            if last and _ABBR.search(last):
+                continue
+            para.append(head)
+            start = m.end()
+        if t[start:].strip():
+            para.append(t[start:].strip())
+        if li:      # a list item is used only when it is a full sentence of eight words or more
+            para = para[:1] if para and len(para[0].split()) >= 8 else []
+        if para:
+            out.append(para)
+    return out
+
+
+def sentences(text):
+    return [s for p in paragraphs(text) for s in p]
+
+
+def _ok_sentence(s, n, min_words=3):
+    return bool(12 <= len(s) <= n and _END.search(s) and not re.search(r"(…|\.\.\.)[”\"’)\]]*$", s)
+                and len(s.split()) >= min_words and s.count("“") == s.count("”") and s.count('"') % 2 == 0
+                and s.count("(") == s.count(")"))
+
+
+def describe(lead=(), body="", n=158, lo=118, tail=(), scan=8):
+    """Meta description made of whole sentences only (never cut mid-sentence, never ending in "…"), about lo..n chars.
+
+    lead: sentences written by the generator from the page's own facts (title, book, lede, short answer), tried first;
+    body: the page's own text (HTML or plain); its first `scan` paragraphs are tried in order;
+    tail: short whole sentences added only while the result is still under `lo` chars.
+    Each paragraph is used from its first sentence onward and left at the first sentence that does not fit, so no
+    sentence ever appears without the one it leans on; a paragraph that opens with "It", "This", "But"... is skipped."""
+    if isinstance(lead, str):
+        lead = [lead]
+    leads = []
+    for l in lead:
+        if l:
+            para = [s.strip().rstrip(":;,—– ") for p in paragraphs(l) for s in p]
+            leads.append([s if _END.search(s) else s + "." for s in para if s])
+    out = []
+
+    def size(xs):
+        return len(" ".join(xs))
+
+    def words(x):
+        return set(re.findall(r"[a-z’']{4,}", x.lower()))
+
+    def echoes(x):      # the body often restates the lead: skip a sentence that mostly repeats one already used
+        w = words(x)
+        return any(w and len(w & words(o)) >= 0.6 * len(w) for o in out)
+
+    def shorten(s, room):   # a sentence too long for the snippet keeps its main clause, before ":" ";" or " — "
+        for sep in (": ", "; ", " — ", " – "):
+            head = s.split(sep)[0].rstrip(",")
+            if head != s and len(head.split()) >= 8 and len(head) + 1 <= room:
+                return head + "."
+        return s
+
+    for para in leads:  # generator sentences: a misfit is skipped, but never a sentence that leans on it
+        skipped = False
+        for si, s in enumerate(para):
+            room = n - (size(out) + 1 if out else 0)
+            if si == 0 and len(s) > room:
+                s = shorten(s, room)
+            if skipped and (_CONT.match(s) or len(s.split()) < 6 or re.search(r"\b(it|its|this|that|these|those|they|them|their|he|she|his|her)\b",
+                                                         " ".join(s.lower().split()[:6]))):
+                break
+            if s in out or not _ok_sentence(s, n) or size(out + [s]) > n:
+                skipped = True
+                continue
+            out.append(s)
+
+    def add_tail():
+        for t in tail:
+            if size(out) >= lo:
+                break
+            if t not in out and size(out + [t]) <= n:
+                out.append(t)
+
+    if size(out) >= 90:  # a good lead plus the book line reads better than a body sentence out of its context
+        keep = list(out)
+        add_tail()
+        if size(out) >= lo:
+            return " ".join(out)
+        out[:] = keep
+    took = False
+    for para in paragraphs(body)[:scan]:
+        if size(out) >= lo or took:     # one paragraph of the page at most: sentences from far apart read as a list
+            break
+        before = len(out)
+        for si, s in enumerate(para):
+            if si == 0 and _CONT.match(s):
+                break
+            if (si and size(out) >= lo) or s in out or echoes(s) or not _ok_sentence(s, n, 6 if out else 4) \
+                    or size(out + [s]) > n:
+                break
+            out.append(s)
+        took = len(out) > before
+    add_tail()
+    return " ".join(out)
 
 
 def ld_json(obj):
@@ -355,10 +508,10 @@ def decoder_terms():
     site = ROOT / "instruments/playbook/site"
     out = []
     for f in sorted(site.glob("*.html")):
-        if f.name in ("index.html", "tactics.html") or f.name.startswith("line-"):
+        if f.name in ("index.html", "tactics.html", "patterns.html", "routes.html", "about-this-guide.html", "404.html") or f.name.startswith(("line-", "route-")):
             continue
         page = read(f)
-        t = re.search(r"<title>(.*?):", page)
+        t = re.search(r'<h1 id="h">(.*?)</h1>', page)
         if t:
             full = html.unescape(t.group(1)).strip()
             also = re.search(r'<p class="also">Also called (.*?)</p>', page)
@@ -388,19 +541,35 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:%(bg)s;c
 .c{box-sizing:border-box;width:1200px;height:630px;padding:72px 80px;display:flex;flex-direction:column;justify-content:space-between;
 background:radial-gradient(120%% 90%% at 85%% 0%%,%(glow)s 0%%,transparent 60%%),%(bg)s;border-bottom:12px solid %(acc)s}
 .k{font:600 24px/1.2 %(disp)s;letter-spacing:.14em;text-transform:uppercase;color:%(acc)s}
-h1{font:600 %(size)spx/1.02 %(disp)s;margin:0;letter-spacing:-.01em;max-width:1000px}
-p{font:400 34px/1.3 %(body)s;margin:32px 0 0;color:%(fg2)s;max-width:960px}
-.f{display:flex;justify-content:space-between;font:600 24px/1.2 %(disp)s;color:%(fg2)s}.f b{color:%(acc)s;font-weight:600}
-</style></head><body><div class="c"><div class="k">%(kicker)s</div><div><h1>%(title)s</h1><p>%(sub)s</p></div>
-<div class="f"><span>by Shae Stovell &middot; Noble Father Creations</span><b>noblefathercreations.com/%(slug)s</b></div></div></body></html>"""
+h1{font:600 %(size)spx/1.02 %(disp)s;margin:0;letter-spacing:-.01em;max-width:540px;position:relative}
+p{font:400 34px/1.3 %(body)s;margin:32px 0 0;color:%(fg2)s;max-width:430px;position:relative;text-wrap:balance}
+.fig{position:absolute;inset:0;width:1200px;height:630px;object-fit:cover}
+.veil{position:absolute;inset:0;background:linear-gradient(0deg,%(veil1)s 0%%,%(veil2)s 16%%,transparent 34%%),linear-gradient(90deg,%(veil1)s 0%%,%(veil1)s 40%%,%(veil2)s 52%%,transparent 64%%)}
+.k,.f,h1,p{position:relative;z-index:1}
+.f{display:flex;justify-content:space-between;align-items:center;font:600 24px/1.2 %(disp)s;color:%(fg2)s}.f b{color:%(acc)s;font-weight:600}
+.f{flex-direction:column;align-items:flex-start;gap:8px}.f span{display:flex}
+</style></head><body><div class="c">%(logo)s<div class="veil"></div><div class="k">%(kicker)s</div><div><h1>%(title)s</h1><p>%(sub)s</p></div>
+<div class="f"><span><span>Shae Stovell &middot; Noble Father Creations</span></span><b>noblefathercreations.com/%(slug)s</b></div></div></body></html>"""
+
+
+LA_CARD = {"fonts": ["bookdisplay", "bookserif"],
+           "theme": {"bg": "#1b1430", "fg": "#F4EEE6", "fg2": "#CBBFB6", "panel": "#241a3a", "glow": "#3a2346", "acc": "#e0957a",
+                     "disp": "'bookdisplay',Georgia,serif", "body": "'bookserif',Georgia,serif"}}
+
+
+def _rgba(hexcol, a):
+    h = hexcol.lstrip("#"); return "rgba(%d,%d,%d,%s)" % (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16), a)
 
 
 def make_og(book, out_dir, kicker, sub):
     """1200x630 share card in the book's own colours and display face (rendered by Playwright)."""
     import subprocess, tempfile
     out_dir = Path(out_dir)
+    # Owner, 14 Dec 2026: every share card looks like The Long After's (its Dusk colours and two faces, the
+    # Noble Father figure on the right). Only the words change per book; a builder's own theme is ignored.
+    book = dict(book, fonts=LA_CARD["fonts"], theme=LA_CARD["theme"])
     fonts = []
-    for f in sorted((out_dir / "f").glob("*.woff2")):
+    for f in sorted((ROOT / "library/longafter/f").glob("*.woff2")):
         fam = book["fonts"][0] if f.name.startswith(slugify(book["fonts"][0])) else (book["fonts"][1] if len(book["fonts"]) > 1 and f.name.startswith(slugify(book["fonts"][1])) else None)
         if fam:
             w = "1 999" if "1-999" in f.name else re.search(r"-(\d+)-", f.name).group(1) if re.search(r"-(\d+)-", f.name) else "400"
@@ -408,15 +577,23 @@ def make_og(book, out_dir, kicker, sub):
             fonts.append(f"@font-face{{font-family:'{fam}';font-weight:{w};font-style:{st};src:url('{f.as_uri()}')}}")
     th = book["theme"]
     title = book["title"]
-    size = 132 if len(title) <= 14 else 108 if len(title) <= 22 else 88
+    size = 120 if len(title) <= 14 else 96 if len(title) <= 22 else 80
     page = OG_HTML % dict(fonts="\n".join(fonts), bg=th["bg"], fg=th["fg"], fg2=th["fg2"], acc=th["acc"],
                           glow=th.get("glow", th["panel"]), disp=th["disp"], body=th["body"], size=size,
-                          kicker=esc(kicker), title=esc(title), sub=esc(sub), slug=book["slug"])
+                          kicker=esc(kicker), title=esc(title), sub=esc(sub), slug=book.get("path", book["slug"]),
+                          logo='<img class="fig" src="%s" alt="">' % (ROOT / "design/brand/card-bg-1200x630.jpg").as_uri(),
+                          veil1=_rgba(th["bg"], .9), veil2=_rgba(th["bg"], .62))
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as t:
         t.write(page)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:630}});"
           f"await p.goto('file://{t.name}');await p.waitForTimeout(400);await p.screenshot({{path:'{out_dir / 'og.png'}'}});await b.close();}})();")
-    subprocess.run(["node", "-e", js], check=True, cwd=str(ROOT))
+    r = subprocess.run(["node", "-e", js], cwd=str(ROOT), capture_output=True, text=True)
+    if r.returncode != 0:
+        # no Chromium in this session (cloud sessions often lack it): keep the og.png already in the folder
+        if (out_dir / "og.png").exists():
+            print(f"  og.png kept (could not render a new one here: no browser): {out_dir / 'og.png'}")
+            return out_dir / "og.png"
+        raise subprocess.CalledProcessError(r.returncode, "node -e <og render>", r.stdout, r.stderr)
     return out_dir / "og.png"
 
 
@@ -542,17 +719,19 @@ def frame(book, parts, *, title, desc, url, ld, body, image_alt):
             + head_tags(book, title, desc, url, f"{DOMAIN}/{book['slug']}/og.png", image_alt)
             + f'<meta name="theme-color" content="{book["theme"]["bg"]}">\n'
             + parts.get("preload", "") + "\n"
-            + f"<style>{parts['fonts']}\n{css}</style>\n{house_css}\n"
+            + f"<style>{parts['fonts']}\n{css}{LEAVE_CSS if book.get('leave') else ''}</style>\n{house_css}\n"
             + f'<script type="application/ld+json">{ld_json(ld)}</script>\n</head>\n<body>\n'
             + '<a class="cskip" href="#text">Skip to the text</a>\n'
             + f'<header class="cbar"><a class="bk" href="/{book["slug"]}/contents">{esc(book["title"])}</a>'
-            + f'<a class="open" href="/{book["slug"]}">Open the full book</a></header>\n'
+            + (f'<span class="cact"><a class="open" href="/{book["slug"]}">Open the full book</a>{LEAVE_BTN}</span></header>\n'
+               if book.get("leave") else f'<a class="open" href="/{book["slug"]}">Open the full book</a></header>\n')
             + body
             + f'\n<footer class="foot"><p>{LICENSE_LINE}</p>'
             + f'<p>{book["notice_short"]} <a href="{book["notice_href"]}">Read the full notice</a>.</p>'
+            + (f'<p class="help">{HELP_LINE}</p>' if book.get("help_foot") else "")
             + f'<nav aria-label="More"><a href="/{book["slug"]}/contents">Every chapter</a>'
             + f'<a href="/{book["slug"]}">The full book</a><a href="/topics">All topics</a><a href="/">Noble Father Creations</a></nav></footer>\n'
-            + house_html + "\n" + house_js + "\n" + parts["beacon"] + "\n</body>\n</html>\n")
+            + house_html + "\n" + house_js + "\n" + (LEAVE_JS + "\n" if book.get("leave") else "") + parts["beacon"] + "\n</body>\n</html>\n")
 
 
 # ---------------------------------------------------------------- chapter + contents pages
@@ -565,7 +744,15 @@ def chapter_page(book, parts, chs, i, related):
     url = f"{DOMAIN}/{book['slug']}/{c['slug']}"
     burl = f"{DOMAIN}/{book['slug']}"
     title = fit_title(c.get("seo_title") or plain(c["title"]), book["title"])
-    desc = clip(c["plain"], 158) if c.get("plain") else (c.get("desc") or first_sentences(c.get("lede") or c["html"]))
+    tail = [f"From {book['title']} by {AUTHOR}, free to read online.", "Free to read online."]
+    # whole sentences only, never cut with "…" (pass B, 13 Dec): the owner's two plain sentences when they fit,
+    # else the generator's own description, else the lede and the chapter's opening
+    if c.get("meta_desc"):
+        desc = c["meta_desc"]
+    elif c.get("plain") and describe([c["plain"]]):
+        desc = describe([c["plain"]], c["html"], tail=tail)
+    else:
+        desc = c.get("desc") or describe([c.get("lede")], c["html"], tail=tail)
     crumbs = [("Noble Father Creations", DOMAIN + "/"), (book["title"], burl), (plain(c["title"]), url)]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en",
@@ -597,7 +784,9 @@ def chapter_page(book, parts, chs, i, related):
         pn += f'<a class="nx" href="/{book["slug"]}/{n["slug"]}" rel="next"><small>Next</small><b>{esc(smart(plain(n["title"])))}</b></a>'
     pn += "</nav>"
     rel = ""
-    if related:
+    # the book's own related-books line already closes its last page (pass B, 13 Dec): no second list under it
+    closes_with_line = i == len(chs) - 1 and re.search(r'(books|others) of mine|books by the same author', c["html"][-1500:])
+    if related and not closes_with_line:
         rel = ('<aside class="rel" aria-labelledby="rel-h"><h2 id="rel-h">Keep reading in the library</h2><ul class="list">'
                + "".join(f'<li><a href="/{s}"><b>{esc(t)}</b><small>{esc(d)}</small></a></li>' for s, t, d in related)
                + "</ul></aside>")
@@ -622,7 +811,13 @@ def contents_page(book, parts, chs):
     url = f"{DOMAIN}/{book['slug']}/contents"
     burl = f"{DOMAIN}/{book['slug']}"
     title = book.get("contents_title") or f"{book['title']}: Every Chapter, Free to Read"
-    desc = clip(f"All {len(chs)} {book.get('unit', 'chapters')} of {book['title']} by {AUTHOR}, free to read online. {book['description']}")
+    count = book.get("contents_count") or f"{len(chs)} {book.get('unit', 'chapters')}"   # e.g. "12 episodes and a companion story"
+    lead = f"All {count} of {book['title']} by {AUTHOR}, free to read online."
+    cands = [describe([lead, book["description"]]),          # whole sentences only (pass B, 13 Dec)
+             describe([book["description"]], tail=[f"All {count}, free to read online.", "Free to read online."]),
+             describe([book.get("index_desc", "")], tail=[f"All {count}, free to read online.", "Free to read online."]),
+             describe([lead])]
+    desc = book.get("contents_desc") or next((d for d in cands if len(d) >= 110), max(cands, key=len))
     crumbs = [("Noble Father Creations", DOMAIN + "/"), (book["title"], burl), ("Contents", url)]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en",
@@ -692,7 +887,8 @@ def inject_index(book, index_html, chs):
 
 
 def load_extra(slug):
-    """content/seo/<book>.json: {page-slug: {"plain": "two plain sentences", "aka": ["standard term", ...]}}.
+    """content/seo/<book>.json: {page-slug: {"plain": "two plain sentences", "aka": ["standard term", ...],
+    "desc": "optional meta description, whole sentences, 120 to 158 chars"}}.
     The only NEW words on chapter pages (owner-approved 2026-11-08); everything else is the book's own text."""
     f = ROOT / "content" / "seo" / f"{slug}.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
@@ -715,6 +911,8 @@ def write_book(book, index_html, chs, out_dir, related=None, extra_pages=()):
         e = extra.get(c["slug"], {})
         c.setdefault("plain", e.get("plain"))
         c.setdefault("aka", e.get("aka"))
+        if e.get("desc"):           # a hand-tightened meta description where the plain sentences run past 158 chars
+            c["meta_desc"] = e["desc"]
     names = []
     for i, c in enumerate(chs):
         write(out_dir / f"{c['slug']}.html", chapter_page(book, parts, chs, i, related or []))
