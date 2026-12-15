@@ -953,3 +953,18 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em;font-weight:600}h3{letter-spa
 @media (prefers-reduced-motion:no-preference){html:not(.is-still):not([data-calm]) .so-cover{animation:so-float 6s ease-in-out infinite}}
 @keyframes so-float{0%,100%{translate:0 0}50%{translate:0 -8px}}
 @media (forced-colors:active){.so-cover{outline:2px solid LinkText}}
+
+/* phone: make room for the Sources door without removing anything (keeps the 60% scroll cut) */
+@media (max-width:767px){
+.sources{padding-block:24px}.so-wrap{grid-template-columns:minmax(0,1fr) 112px;gap:var(--s2)}
+.so-copy h2{font-size:30px}.so-copy .muted{font-size:16px;line-height:1.4}
+.about{padding-block:48px 56px}.about h2{margin-bottom:var(--s3)}
+.ab-social ul{margin-top:var(--s3);padding-top:var(--s2);gap:0 var(--s3)}
+.sec-head{margin-bottom:var(--s4)}
+}
+@media (max-width:767px){
+.sec{padding-block:32px}#tools.sec{padding-top:0}.hero{padding-bottom:32px}.threshold{padding-top:32px}
+.workshop .muted{margin-top:var(--s2)}.workshop .pairs,.workshop .more,.workshop .wk-row{margin-top:var(--s2)}
+.sec-head{margin-bottom:var(--s3)}
+}
+@media (max-width:767px){.about{padding-block:40px 48px}.support{padding-block:24px}.ab-eyebrow{margin-bottom:var(--s2)}}

@@ -979,6 +979,21 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em;font-weight:600}h3{letter-spa
 @media (prefers-reduced-motion:no-preference){html:not(.is-still):not([data-calm]) .so-cover{animation:so-float 6s ease-in-out infinite}}
 @keyframes so-float{0%,100%{translate:0 0}50%{translate:0 -8px}}
 @media (forced-colors:active){.so-cover{outline:2px solid LinkText}}
+
+/* phone: make room for the Sources door without removing anything (keeps the 60% scroll cut) */
+@media (max-width:767px){
+.sources{padding-block:24px}.so-wrap{grid-template-columns:minmax(0,1fr) 112px;gap:var(--s2)}
+.so-copy h2{font-size:30px}.so-copy .muted{font-size:16px;line-height:1.4}
+.about{padding-block:48px 56px}.about h2{margin-bottom:var(--s3)}
+.ab-social ul{margin-top:var(--s3);padding-top:var(--s2);gap:0 var(--s3)}
+.sec-head{margin-bottom:var(--s4)}
+}
+@media (max-width:767px){
+.sec{padding-block:32px}#tools.sec{padding-top:0}.hero{padding-bottom:32px}.threshold{padding-top:32px}
+.workshop .muted{margin-top:var(--s2)}.workshop .pairs,.workshop .more,.workshop .wk-row{margin-top:var(--s2)}
+.sec-head{margin-bottom:var(--s3)}
+}
+@media (max-width:767px){.about{padding-block:40px 48px}.support{padding-block:24px}.ab-eyebrow{margin-bottom:var(--s2)}}
 </style>
 <style id="nf-chrome-css">
 /* ============ Noble Father shared chrome — design tokens ============ */
@@ -1212,7 +1227,7 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em;font-weight:600}h3{letter-spa
 <a class="card guide" href="/nfc/"><img src="/media/v18/nfc-guide-640.webp" width="600" height="852" alt="" loading="lazy" decoding="async"><span><img class="nfc-pos" src="/media/v18/nfc-reading-position-640.webp" width="640" height="632" alt="Where to hold the phone: near the top of the back on an iPhone (XR and later), the centre or top of the back on Android" loading="lazy" decoding="async"><span class="tag">Free guide</span><h3>How to Program NFC Tags</h3><p class="muted">139 recipes for iPhone and Android: songs, messages, business cards and treasure hunts.</p><span class="btn">Read the guide</span></span></a>
 <div class="making"><p>In the making</p><div class="mk card soon"><svg class="mk-ico" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" opacity=".9" d="M32 4l4.6 3.4 5.6-.9 2.6 5 5.3 2-.3 5.7 3.9 4.1-2.4 5.2 2.4 5.2-3.9 4.1.3 5.7-5.3 2-2.6 5-5.6-.9L32 60l-4.6-3.4-5.6.9-2.6-5-5.3-2 .3-5.7-3.9-4.1 2.4-5.2-2.4-5.2 3.9-4.1-.3-5.7 5.3-2 2.6-5 5.6.9z"/><circle cx="32" cy="32" r="16" fill="none" stroke="#07090a" stroke-width="2" opacity=".55"/><path d="M25 40V24l14 16V24" fill="none" stroke="#07090a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg><span><b>The Press</b><small>Real wax seals with a voice inside.</small></span></div><div class="mk card soon"><svg class="mk-ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h18l-4 8H18z"/><path d="M23 16v10"/><path d="M10 30h44v22a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z"/><path d="M26 56V44a6 6 0 0 1 12 0v12"/><circle cx="32" cy="38" r="0.5" fill="currentColor"/><path d="M23 26c0 2 1 3 0 4"/></svg><span><b>The Casting</b><small>Eco-resin figures, hand-painted.</small></span></div></div></div></div></section>
 
-<section class="sources" id="sources-door" data-night="1" aria-labelledby="so-h"><div class="wrap so-wrap"><div class="so-copy"><h2 id="so-h">Check our work.</h2><p class="muted">Every tactic and pattern names where it came from. The whole list is open to anyone.</p><p><a class="btn" href="/sources">Open the list</a></p></div><div class="so-art"><a class="so-cover" href="/sources"><img src="/media/v18/sources-760.webp" srcset="/media/v18/sources-480.webp 480w, /media/v18/sources-760.webp 760w" sizes="(min-width:900px) 380px, 44vw" width="760" height="1140" alt="Sources: the master list. A faceless figure in a fedora reads a glowing book in a vast library." loading="lazy" decoding="async"></a></div></div></section>
+<section class="sources" id="sources-door" data-night="1" aria-labelledby="so-h"><div class="wrap so-wrap"><div class="so-copy"><h2 id="so-h">Check our work.</h2><p class="muted">Every tactic and pattern names its source. The whole list is open.</p><p><a class="btn" href="/sources">Open the list</a></p></div><div class="so-art"><a class="so-cover" href="/sources"><img src="/media/v18/sources-760.webp" srcset="/media/v18/sources-480.webp 480w, /media/v18/sources-760.webp 760w" sizes="(min-width:900px) 380px, 44vw" width="760" height="1140" alt="Sources: the master list. A faceless figure in a fedora reads a glowing book in a vast library." loading="lazy" decoding="async"></a></div></div></section>
 
 <section class="about" id="about" aria-labelledby="about-title" data-night="1"><div class="wrap"><article class="ab-col"><p class="ab-eyebrow">Who made this</p><h2 id="about-title">Someone studied the way I love, and used it to try to take everything I had.</h2><div class="ab-body"><p>They almost did.</p>
 <p>I'm Shae. I'm a father of four. A couple of years ago I was building a business, pouring every spare hour into something I believed could carry my family. Then my life got hit so hard I had to drop all of it and stand guard.</p>

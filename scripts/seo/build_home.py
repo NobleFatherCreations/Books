@@ -301,7 +301,7 @@ def main():
 <a class="card guide" href="{E(g["url"])}"><img src="{g["src"]}" width="600" height="852" alt="" loading="lazy" decoding="async"><span><img class="nfc-pos" src="{nfcpos}" width="640" height="632" alt="Where to hold the phone: near the top of the back on an iPhone (XR and later), the centre or top of the back on Android" loading="lazy" decoding="async"><span class="tag">Free guide</span><h3>{E(g["title"])}</h3><p class="muted">{E(g["line"])}</p><span class="btn">Read the guide</span></span></a>
 <div class="making"><p>In the making</p>{making}</div></div></div></section>
 
-<section class="sources" id="sources-door" data-night="1" aria-labelledby="so-h"><div class="wrap so-wrap"><div class="so-copy"><h2 id="so-h">Check our work.</h2><p class="muted">Every tactic and pattern names where it came from. The whole list is open to anyone.</p><p><a class="btn" href="/sources">Open the list</a></p></div><div class="so-art">{sources_cover()}</div></div></section>
+<section class="sources" id="sources-door" data-night="1" aria-labelledby="so-h"><div class="wrap so-wrap"><div class="so-copy"><h2 id="so-h">Check our work.</h2><p class="muted">Every tactic and pattern names its source. The whole list is open.</p><p><a class="btn" href="/sources">Open the list</a></p></div><div class="so-art">{sources_cover()}</div></div></section>
 
 {about}
 
