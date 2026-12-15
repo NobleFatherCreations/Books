@@ -112,8 +112,8 @@
 
   /* reading hairline: pure CSS scroll timeline, 0 KB JS */
   @media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: scroll()) { body:has(.prose)::before { content: ""; position: fixed; inset: 0 0 auto; height: 2px; background: var(--gold-foil); transform-origin: 0 50%; z-index: 50; animation: rd linear both; animation-timeline: scroll(root); } :root[data-calm] body::before { display: none; } }
-    .rl-s { stroke-dasharray: 1200; animation: dr 1.6s var(--spring) both; } .rl-r { animation: sh 5s ease-in-out infinite alternate; } }
-  @keyframes rd { from { scale: 0 1; } } @keyframes dr { from { stroke-dashoffset: 1200; } } @keyframes sh { to { opacity: .9; } }
+  }
+  @keyframes rd { from { scale: 0 1; } }
   /* thumb-arc dock */
   .dock { position: fixed; right: var(--s2); bottom: calc(var(--s2) + env(safe-area-inset-bottom)); width: 232px; height: 232px; z-index: 40; pointer-events: none; }
   .dock button { --r: 168px; position: absolute; right: 0; bottom: 0; width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--gold-foil); background: var(--raise); color: var(--text); display: grid; place-items: center; cursor: pointer; pointer-events: auto; font: 600 .66rem/1 var(--font-ui); letter-spacing: .04em; text-transform: uppercase; transition: box-shadow var(--dur) var(--ease), background var(--dur) var(--ease), scale .4s var(--spring); translate: calc(cos(var(--a)) * var(--r) * -1) calc(sin(var(--a)) * var(--r) * -1); }

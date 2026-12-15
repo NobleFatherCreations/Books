@@ -5374,3 +5374,6 @@ Wookbook archive checked: prose files are copies of the books; codex packets are
 
 ## 2026-12-15 — Silent auto-pilot, tiered budgets, tactile motion
 - Budgets: chapter shell <35 KB; home/contents/showcase pages <150 KB (check-build, doctor, gate). 4 new skills (motion-audit, svg-motion-craft, video-factory, voice-caption-studio) = 13 total. Spring easing, CSS scroll hairline, Rose Lotus draw+shimmer added; list styles moved out of chapter CSS to pay for them.
+
+## 2026-12-15 — Flagship landing, Fractal explorers, Rose Lotus mark removed
+- Landing at /tomes/ (src/pages/index.astro + showcase.css): telemetry, 3-door triage, flip card from smart cards, constellation, 56px catalogue with Save offline. Fractal and Fractal² now use src/components/Explorer.astro (4 realms > clusters > chapter nodes with jumps; groupings live in src/lib/explorer.ts). Rose Lotus SVG removed site-wide. pathways.json is read with fs at build, never imported, so the draft file cannot be bundled.

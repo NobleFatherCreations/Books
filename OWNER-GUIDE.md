@@ -34,6 +34,11 @@ You never need to name a file, script or tool. Say what you want in plain words.
 - "Make a vertical video from the Emotional Blackmail card with a calm voice and music."
 - "Make 5 reels from the Dodging blame cards, no music." (the 492 smart cards are the source; videos are saved to a staging folder, never published without your yes)
 
+**The front page and the Fractal explorers**
+- "Change the three doors on the front page to start at <chapter name>."
+- "Group the Fractal² explorer differently." (the four realm names and which chapters sit in them can change; the text never does)
+- "Show me what the front page looks like on a phone in Parchment mode."
+
 **Health and release**
 - "Is the site healthy?"
 - "Is it ready to go live?"
@@ -65,3 +70,6 @@ You never need to name a file, script or tool. Say what you want in plain words.
 - Your words are never rewritten, summarised or edited by a tool.
 - Nothing goes live without your yes.
 - No tracking, no ads, nothing stored about readers except their chosen look and calm mode.
+
+## What was built, in one paragraph (updated 2026-12-15)
+Eleven rounds built the `/tomes/` reader: your 17 volumes (2,398 chapters, 5.24M words) word for word, offline search, Calm mode and Esc exit, 13 silent helper skills, 6 tool servers, a front page with a three-door start, a pattern card and a map, and zoomable explorers for Fractal and Fractal². Chapter pages stay under 35 KB; showcase pages may use up to 150 KB. The Rose Lotus mark has been removed from the site. The full story is in `docs/BUILD-CHRONICLE.md`.

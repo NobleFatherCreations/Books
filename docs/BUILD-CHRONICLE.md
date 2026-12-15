@@ -1,60 +1,41 @@
-# Build chronicle
+# Noble Father Creations: Build Chronicle and System Architecture
 
-A record of seven build prompts, what each produced, and why. Branch: `feat/codex-sovereign-os`.
+Last updated 2026-12-15. Branch `feat/codex-v20-merge`. This is the single story of how the Codex reading shell was built, why, and how Claude is meant to run it.
 
-## Prompt 1: bootstrap
-- Isolated the work on its own branch. Wrote a minimal `.mcp.json` and the constitution `.claude/CLAUDE.md`.
-- Wrote seven dormant skills: `tome-archiver`, `wikilink-mesh`, `steelman-audit`, `asset-forge`, `media-deck-studio`, `nfc-route-manager`, `seo-aeo-sentinel`.
-- Built `scripts/extract-codex.mjs`: a deterministic HTML-to-Markdown extractor. It turned 17 volumes into 1,913 files under `content/tomes/`, with a per-paragraph SHA-256 lock.
-- Built the first indices and `llms.txt`.
+## 1. Why it is built this way
+- **Prose lock.** Your words across all 17 volumes (2,398 chapters, 5.24 million words) are never rewritten. Extraction is a deterministic script, and every paragraph is SHA-256 hashed (`content/index/prose-hashes.json`). `npm run doctor` re-checks 2,398 / 2,398.
+- **Zero token waste.** Claude never opens whole books. A 650-token catalogue points to a per-volume heading map and 42 small term shards, so any task reads only the 30 to 60 lines it needs.
+- **Tiered budgets.** Chapter reading pages keep a shell under 35 KB so a reader on weak signal gets a chapter fast and can save a whole volume offline. Showcase pages (home, volume explorers, gallery) get up to 150 KB for animation and visual work.
+- **Silent phone auto-pilot.** You talk in plain English. The 13 skills in `.claude/skills/` cost nothing until triggered, then chain themselves without asking technical questions.
+- **Never uniform.** Each book keeps its own design stance (`BOOKS.md`).
 
-**Why code, not an LLM:** the author's words must stay exact. A script can be re-run and proven; a model paraphrases.
+## 2. Prompt by prompt
+| # | What was built | Why |
+|---|---|---|
+| 1 | `scripts/extract-codex.mjs`, `.mcp.json`, `.claude/CLAUDE.md`, first skills, `content/tomes/` Markdown, catalogue and per-volume indexes, prose lock, `public/llms.txt` | Convert the books without spending tokens or risking rewrites |
+| 2 | Sharded cross-references, registry, backlinks, bridges, graph coordinates, smart cards, draft pathways, loop-checked 301 redirects, offline guardrails | Instant recall across 17 volumes; links stored outside the prose |
+| 3 | Astro shell, `theme.css` with Obsidian, Dusk and Parchment, gold-foil versus gold-ink, thumb-arc dock, Calm mode, Esc exit, card drawer, bridge notes, constellation | A calm, accessible, trauma-informed reading room with no animation framework |
+| 4 | Glued-word fix in the extractor, every long chapter compiled, image and audio manifests, media facade, support band | Whole library compiles with nothing split or skipped |
+| 5 | Pagefind offline search, service worker with Save Volume, zoomable constellation, Typst print templates, R2 offload inventory | Readers can load a volume before a festival and print pocket cards |
+| 6 | Sitemap, canonicals, Open Graph, JSON-LD, `llms.txt`, pinned `mcpdoc`, draft gating, the 8-point release gate | Findable by search engines and AI assistants, checked before every release |
+| 7 | `session-navigator`, plain-English skill triggers, `PUBLIC_INDEXABLE`, 539 redirects merged, `npm run doctor`, `OWNER-GUIDE.md` | You never name a file or tool |
+| 8 | Branch and deploy audit; the shell scoped under `/tomes/` as its own Netlify site; `scripts/hub-reconcile.mjs` | Never overwrite the live hub |
+| 9 | Merged with `main` (hub v20); re-extracted 17 volumes; six volumes rebuilt as per-chapter pages; indexes regenerated; 492 smart cards | Bring the newest books into the reader (1,913 to 2,398 chapters) |
+| 10 | Four new skills (`motion-audit`, `svg-motion-craft`, `video-factory`, `voice-caption-studio`), tiered budgets, spring easing, CSS reading hairline | Creative room where it is safe, speed where it matters |
+| 11 | Rose Lotus mark removed from the whole `/tomes/` site; flagship landing screen; zoomable Fractal and Fractal² explorers; this chronicle | A museum-grade front door and a way into 670 chapters |
 
-## Prompt 2: hardened guardrails
-- Audited MCP servers (`scripts/audit-mcp.mjs`). Sharded the cross-reference map so no one reads a 73k-token file.
-- Built the registry, backlinks, bridges, pathways (all `draft`), graph coordinates, voice profile and smart cards (379 entries).
-- Generated 539 verified 301 redirects and loop-checked them.
+## 3. What prompt 11 changed
+- **Rose Lotus removed.** The pentagram SVG component, its animation CSS and its use in the footer band are gone. The Sovereign Divine Feminine volume and its text are untouched.
+- **Landing screen** (`src/pages/index.astro`, served at `/tomes/`, styles in `src/styles/showcase.css`, loaded only by the landing screen and the two explorers): live telemetry (17 volumes, 2,398 chapters, 5.24M words, 100% free); a three-door triage; a flip card drawn from the 492 smart cards; the constellation; a 56 px catalogue grid with one-tap Save offline. Calm mode flattens the flip and removes the grain.
+- **Fractal and Fractal² explorers** (`src/components/Explorer.astro`): tier 1 four realms, tier 2 cluster drawers, tier 3 chapter nodes with up to two cross-volume jumps (Pattern Decoder, Loop, Weighing, Repair first). Chapter rows load only when a drawer opens (`explore.json`).
+- Realm and cluster names are navigation labels chosen by rule in `src/lib/explorer.ts` (Fractal by chapter number; Fractal² by the stage printed on each tactic page). Change them there if you want a different grouping. No chapter text is touched.
 
-## Prompt 3: reading shell, part one
-- Compact `prose-hashes.json`. A theme spine in `src/styles/theme.css`: three looks (Obsidian, Dusk, Parchment), two golds that never merge (`--gold-foil` decorative, `--gold-ink` for text), `forced-colors` support.
-- The action dock, smart-card drawer, bridge notes and a first constellation. An Astro static build.
+## 4. How Claude runs it automatically
+1. **Intent to skill chaining** (see `.claude/CLAUDE.md`): lookups and edits start at `session-navigator`; structure at `tome-archiver`; cross-links at `wikilink-mesh`; look and motion at `design-director` and `motion-audit`; audio and video at `media-deck-studio`, `video-factory`, `voice-caption-studio`; search visibility at `seo-aeo-sentinel`; `steelman-audit` before any commit.
+2. **Surgical reading.** Catalogue, then per-volume map, then term shards, then only the line range. Never a whole book, `cross-ref-map.yaml` or `prose-lock.json`.
+3. **Self-verification.** Before finishing, `npm run doctor` (7 checks) and `npm run release:gate` (8 criteria) must pass.
+4. **Production writes** (Netlify deploys, R2, merges to `main`) still need your go-ahead each time.
 
-## Prompt 4: all chapters, media, assets
-- Fixed glued words from the extractor and re-locked. Compiled all 1,913 chapters with `content-visibility`.
-- Added a calm mode and theme memory (the only two stored keys: `codex_atmosphere`, `codex_calm`). Video facade, audio bar, support band, artifact cards. Optimised art (AVIF/WebP).
-
-## Prompt 5: search, offline, print
-- Boundary-glue polish (808 spaces, text identical). Grouped, lazy contents pages (`fractal-2` contents 65.7 KB to 9.6 KB).
-- Pagefind full-text search with volume and family filters. A pan/zoom constellation. A service worker and a Save Volume button. Typst print and pocket-card templates. An R2 offload manifest. A draft pathways preview.
-
-## Prompt 6: release gate
-- `scripts/build-seo.mjs` (canonicals, social tags, JSON-LD, sitemap, `llms.txt`). `scripts/release-gate.mjs` with eight criteria. `mcpdoc` added, pinned to a version that actually starts. Draft gating at build time. `RELEASE.md`.
-
-## Prompt 7: auto-pilot (this round)
-- A ninth skill, `session-navigator`, and plain-English triggers on every skill. An auto-pilot section at the top of `.claude/CLAUDE.md`.
-- Indexing switched on in `netlify.toml`. Scripts moved out of the pages into one shared file. The 539 redirects merged into the main redirect file above all splat rules. `npm run doctor`. `OWNER-GUIDE.md`. `docs/DRAFT-PATHWAYS-REVIEW.md`.
-
-## Why things are the way they are
-- **`prose-lock.json` and `cross-ref-map.yaml` are gitignored.** Both are generated and large (the map is about 73k tokens). They are regenerated by `node scripts/extract-codex.mjs && node scripts/build-index.mjs`. Keeping them out of Git stops them being read into a model's context by accident. The tracked, compact `prose-hashes.json` (about 88 KB) is the guard that ships.
-- **339.88 MB of MP4s stay tracked until R2 exists.** Nine videos are tracked. Deleting them now would break the pages that use them, and there is no bucket yet to serve them from. `staging/r2-offload-manifest.json` lists them with checksums so the move is one step later. Nothing is deleted before you say so.
-- **Page budget.** Chapters are never split. The budget is on the shell: page HTML minus prose, plus linked CSS and JS, under 35 KB. It is nearly full (34.9 KB), mostly the page-transition script and the stylesheet.
-- **Drafts.** The four pathways stay `draft`. The preview file is not built unless `PUBLIC_ENABLE_DRAFTS=true`.
-- **A commit is not a deploy.** Production writes need your go-ahead.
-
-## How the 6 MCP servers and 9 skills fit together
-**MCP servers (tools Claude can call):**
-1. `playwright`: drives a real browser for checks.
-2. `sequential-thinking`: step-by-step planning.
-3. `higgsfield`: image and video generation (needs your key).
-4. `jcodemunch`: finds code by symbol, so files are not read whole.
-5. `context-mode`: keeps long logs out of the conversation.
-6. `mcpdoc`: lets Claude read `public/llms.txt` as a documentation map.
-
-**Skills (playbooks):** `session-navigator` hears your plain words and routes. It hands off to `tome-archiver` (add or re-extract text), `steelman-audit` (prove the words are unchanged), `wikilink-mesh` (cross-references), `seo-aeo-sentinel` (search and AI discovery), `asset-forge` (images and weight), `media-deck-studio` (video and audio), `design-director` (look and feel) and `nfc-route-manager` (keepsake links, only on request).
-
-**The loop:** you ask in plain English, `session-navigator` finds the exact lines via the indices, the matching skill does the work, `npm run doctor` and `npm run release:gate` check it, and nothing goes live until you say so.
-
-## Open items
-- Where the shell is deployed decides whether its `llms.txt`, `sitemap.xml` and `robots.txt` collide with the main site's root files. Decide before deploy.
-- The main site says the Pattern Decoder has 310 tactics; the new build lists 379 entries (366 tactics plus guide pages). Reconcile the wording when you choose.
-- The Venmo and Cash App links, the media address, and the R2 bucket are not yet supplied.
+## 5. Inventory
+**6 MCP servers** (`.mcp.json`): `jcodemunch`, `context-mode`, `mcpdoc`, `playwright`, `sequential-thinking`, `higgsfield` (dormant until an API key is set).
+**13 skills:** session-navigator, tome-archiver, wikilink-mesh, steelman-audit, design-director, asset-forge, media-deck-studio, nfc-route-manager, seo-aeo-sentinel, motion-audit, svg-motion-craft, video-factory, voice-caption-studio.

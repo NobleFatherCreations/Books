@@ -4,7 +4,7 @@ import '../../styles/extras.css';
 import SaveVolume from '../../components/SaveVolume.astro';
 import { B, cat, chapters, url } from '../../lib/data';
 import { BIG, groupOf } from '../../lib/groups';
-export async function getStaticPaths() { return cat.tomes.map((t: any) => ({ params: { tome: t.slug }, props: { t } })); }
+export async function getStaticPaths() { return cat.tomes.filter((t: any) => !['fractal', 'fractal-2'].includes(t.slug)).map((t: any) => ({ params: { tome: t.slug }, props: { t } })); }
 const { t } = Astro.props;
 const list = [...(await chapters()).values()].filter((c) => c.entry.data.tome === t.slug);
 const big = list.length > BIG;

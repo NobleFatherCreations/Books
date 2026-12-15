@@ -1,6 +1,6 @@
 ---
 name: svg-motion-craft
-description: Turn static SVGs such as the Rose Lotus pentagram into light GPU-friendly stroke-draw and ambient gold shimmer animations under 5 KB. WHEN TO AUTO-INVOKE whenever the owner says animate the logo, make the symbol glow, draw the star, add a shimmer, or add a new icon with motion. Use it silently and never ask which technique.
+description: Turn static SVGs into light GPU-friendly stroke-draw and ambient gold shimmer animations under 5 KB. WHEN TO AUTO-INVOKE whenever the owner says animate the logo, make the symbol glow, draw the star, add a shimmer, or add a new icon with motion. Use it silently and never ask which technique.
 ---
 
 # svg-motion-craft
@@ -16,7 +16,7 @@ Owner words like animate the logo, shimmer, glow, draw in, pulse; or a new inlin
 3. Ambient shimmer: animate `opacity` only, 4 to 6 s, `ease-in-out infinite alternate`. Only `opacity`, `transform`, `stroke-dashoffset` so it stays GPU composited.
 4. Total added CSS plus markup under 5 KB per symbol; under 400 B on chapter pages (35 KB shell budget).
 5. Wrap in `prefers-reduced-motion: no-preference`. The static symbol must look complete without the animation.
-6. The Rose Lotus mark lives in `src/components/RoseLotusMark.astro`; classes `rl-s` (star) and `rl-r` (ring) are styled in `src/styles/theme.css`.
+6. The Rose Lotus pentagram mark was removed from the /tomes/ site on 2026-12-15 by owner request. Do not add it back. The volume called the Sovereign Divine Feminine keeps its text; only the decorative mark is gone.
 
 ## Chain
 `svg-motion-craft`, then `npm run build`, `npm run doctor`. Describe the result in one sentence.

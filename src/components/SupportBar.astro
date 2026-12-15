@@ -3,13 +3,11 @@
 // Venmo / Cash App URLs are not stored in the repo: set PUBLIC_VENMO_URL and PUBLIC_CASHAPP_URL at build time. Unset links are not rendered.
 import sites from '../../sites.json';
 import { B, cat } from '../lib/data';
-import RoseLotusMark from './RoseLotusMark.astro';
 const by = Object.fromEntries((sites.projects as any[]).map((p) => [p.slug, p.url]));
 const tools = [['The Root', by.shadowroot], ['The Listening Room', by.music], ['The Pattern Decoder', by.playbook]].filter((t) => t[1]);
 const venmo = import.meta.env.PUBLIC_VENMO_URL || '', cash = import.meta.env.PUBLIC_CASHAPP_URL || '';
 ---
 <aside class="support analytic" aria-label="More from Noble Father Creations">
-  <RoseLotusMark size={36} />
   <p>The whole library is free: <a href={`${B}/`}>{cat.tomes.length} volumes</a>.</p>
   <ul class="support-links">
     {tools.map(([n, u]) => <li><a href={u as string}>{n}</a></li>)}
