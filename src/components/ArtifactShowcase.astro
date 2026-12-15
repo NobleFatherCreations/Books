@@ -1,8 +1,9 @@
 ---
 // Guide artifact cards: pointer/tilt shimmer in --gold-foil (paused while off-screen, off under reduced motion) and a before/after-style comparison slider.
+import { B } from '../lib/data';
 import report from '../../content/index/asset-report.json';
 const guides = [...new Set((report.rows as any[]).map((r) => r[0]))];
-const W = (g: string, k: string) => ({ avif: `/media/art/${g}-${k}-720.avif`, webp: `/media/art/${g}-${k}-720.webp`, a360: `/media/art/${g}-${k}-360.avif`, w360: `/media/art/${g}-${k}-360.webp` });
+const W = (g: string, k: string) => ({ avif: `${B}/media/art/${g}-${k}-720.avif`, webp: `${B}/media/art/${g}-${k}-720.webp`, a360: `${B}/media/art/${g}-${k}-360.avif`, w360: `${B}/media/art/${g}-${k}-360.webp` });
 const title = (g: string) => g.charAt(0).toUpperCase() + g.slice(1);
 const pic = (g: string, k: string, alt: string, lazy = true) => { const s = W(g, k); return { ...s, alt, lazy }; };
 ---

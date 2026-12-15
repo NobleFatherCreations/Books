@@ -1,9 +1,9 @@
 ---
-import CodexLayout from '../../../layouts/CodexLayout.astro';
-import BridgeNotes from '../../../components/BridgeNotes.astro';
-import { chapters, tomeInfo, url } from '../../../lib/data';
-import { CARDS } from '../../../lib/render';
-import { familyOf } from '../../../lib/groups';
+import CodexLayout from '../../layouts/CodexLayout.astro';
+import BridgeNotes from '../../components/BridgeNotes.astro';
+import { chapters, tomeInfo, url } from '../../lib/data';
+import { CARDS } from '../../lib/render';
+import { familyOf } from '../../lib/groups';
 export async function getStaticPaths() {
   const all = [...(await chapters()).values()];
   return all.filter((c) => c.compiled).map((c) => { const [tome, chapter] = c.entry.id.split('/'); const sib = all.filter((x) => x.compiled && x.entry.data.tome === tome); const i = sib.indexOf(c); return { params: { tome, chapter }, props: { c, prev: sib[i - 1]?.entry, next: sib[i + 1]?.entry } }; });
@@ -20,8 +20,8 @@ const { c, prev, next } = Astro.props; const d = c.entry.data, t = tomeInfo[d.to
       {card?.ground && <section class="grounding reveal" aria-label="Grounding step"><p class="eyebrow">Start here</p><p>{card.ground}</p></section>}
       <div class="prose reveal" data-pagefind-body data-pagefind-filter={fam ? "volume[data-v],family[data-f]" : "volume[data-v]"} data-v={t.title} data-f={fam || undefined} set:html={c.html} />
       <nav class="pager" aria-label="Chapters">
-        {prev ? <a href={url(prev.id)}>← {prev.data.title}</a> : <a href={`/tomes/${d.tome}/`}>Contents</a>}
-        {next ? <a href={url(next.id)}>{next.data.title} →</a> : <a href={`/tomes/${d.tome}/`}>Contents</a>}
+        {prev ? <a href={url(prev.id, d.tome)}>← {prev.data.title}</a> : <a href="../">Contents</a>}
+        {next ? <a href={url(next.id, d.tome)}>{next.data.title} →</a> : <a href="../">Contents</a>}
       </nav>
     </article>
     <BridgeNotes id={c.entry.id} />

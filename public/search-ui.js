@@ -1,5 +1,6 @@
 // Lazy full-text search (Pagefind, built into dist/pagefind). Loaded only when the dock's Find button is pressed.
 // Falls back to a title search over /search.json if the index is missing. No storage, no network beyond same-origin files.
+const BASE = new URL('./', import.meta.url).pathname; // the folder this file is served from (/tomes/)
 let dlg, q, vs, fs, ul, st, ob, pf, titles, tm;
 const el = (t, p = {}, k = []) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
 const opt = (s, label, val = '') => s.append(el('option', { value: val, textContent: label }));
@@ -15,11 +16,11 @@ async function boot() {
   dlg.setAttribute('data-pagefind-ignore', ''); document.body.append(dlg);
   opt(vs, 'All volumes'); opt(fs, 'All tactic families');
   try {
-    pf = await import('/pagefind/pagefind.js'); await pf.options({ excerptLength: 22 });
+    pf = await import(BASE + 'pagefind/pagefind.js'); await pf.options({ excerptLength: 22, baseUrl: BASE });
     const f = await pf.filters();
     for (const k of Object.keys(f.volume || {})) opt(vs, k, k);
     for (const k of Object.keys(f.family || {})) opt(fs, k, k);
-  } catch { pf = null; fs.hidden = vs.hidden = true; titles = fetch('/search.json').then((r) => r.json()); }
+  } catch { pf = null; fs.hidden = vs.hidden = true; titles = fetch(BASE + 'search.json').then((r) => r.json()); }
   q.oninput = vs.onchange = fs.onchange = () => { clearTimeout(tm); tm = setTimeout(run, 140); };
 }
 async function run() {

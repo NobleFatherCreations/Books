@@ -20,20 +20,21 @@ const pageOf = (p) => H.has(p) ? p : null;
 
 // ---- 2 Shell budget
 { const r = sh('node scripts/check-build.mjs'), j = (() => { try { return JSON.parse(r.stdout.slice(0, r.stdout.lastIndexOf('}') + 1)); } catch { return null; } })();
-  const f2 = fs.statSync(path.join(D, 'tomes/fractal-2/index.html')).size / 1024;
+  const f2 = fs.statSync(path.join(D, 'fractal-2/index.html')).size / 1024;
   add(2, 'Shell budget', j && j.chapters_over_35kb_shell === 0 && j.max_chapter_shell_kb <= 35 && j.verbatim_mismatches === 0 && f2 < 15, j ? `max shell ${j.max_chapter_shell_kb} KB (<35), fractal-2 contents ${f2.toFixed(1)} KB (<15), ${j.chapters_compiled} chapters verbatim` : 'check-build failed'); }
 
 // ---- 3 Links, orphans, redirects, placeholders
 { const lr = linkReport(D, H), rr = redirectReport([path.join(ROOT, 'hub/catalogue-redesign._redirects'), path.join(ROOT, 'staging/_redirects'), path.join(D, '_redirects')]);
   const ph = []; for (const f of files) if (!f.includes('/pagefind/') && /\.(html|json|js|css|txt|xml|webmanifest)$|_redirects$|_headers$/.test(f)) { const t = fs.readFileSync(f, 'utf8'); if (/<PUBLIC_[A-Z_]+>|%3CPUBLIC_[A-Z_]+%3E/.test(t)) ph.push(rel(f)); }
-  add(3, 'Links & redirects', !lr.broken.length && !lr.orphans.length && !rr.problems.length && !ph.length && rr.redirects > 0, `${H.size} pages, ${lr.broken.length} broken links, ${lr.orphans.length} orphans, ${rr.redirects} redirects (${rr.problems.length} problems), ${ph.length} placeholders in dist`, { broken: lr.broken.slice(0, 10), orphans: lr.orphans.slice(0, 10), problems: rr.problems.slice(0, 5), placeholders: ph }); }
+  const hr = spawnSync('node', ['scripts/hub-reconcile.mjs'], { cwd: ROOT, encoding: 'utf8' }); let hj = null; try { hj = JSON.parse(hr.stdout); } catch {}
+  add(3, 'Links & redirects', hj?.ok && !lr.broken.length && !lr.orphans.length && !rr.problems.length && !ph.length && rr.redirects > 0, `${H.size} pages, ${lr.broken.length} broken links, ${lr.orphans.length} orphans, ${rr.redirects} redirects (${rr.problems.length} problems), ${ph.length} placeholders in dist, hub/shell reconcile ${hj?.ok ? 'ok' : 'FAIL ' + (hj?.problems || []).join('; ')}`, { broken: lr.broken.slice(0, 10), orphans: lr.orphans.slice(0, 10), problems: rr.problems.slice(0, 5), placeholders: ph }); }
 
 // ---- browser (criteria 4 and 5)
 let browser = null, pw = null, server = null, port = 0;
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.xml': 'application/xml', '.txt': 'text/plain', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.avif': 'image/avif', '.webp': 'image/webp' };
 try {
   const g = execSync('npm root -g', { encoding: 'utf8' }).trim(); pw = createRequire(path.join(g, 'x.js'))('playwright');
-  server = http.createServer((req, res) => { let p = decodeURIComponent(req.url.split('?')[0]); let f = path.join(D, p); if (!f.startsWith(D)) { res.writeHead(403).end(); return; } if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
+  server = http.createServer((req, res) => { let p = decodeURIComponent(req.url.split('?')[0]); if (p !== '/tomes' && !p.startsWith('/tomes/')) { res.writeHead(404).end('outside shell'); return; } p = p.slice(6) || '/'; let f = path.join(D, p); if (!f.startsWith(D)) { res.writeHead(403).end(); return; } if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
     if (!fs.existsSync(f)) { res.writeHead(404).end('nf'); return; } res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }).end(fs.readFileSync(f)); });
   await new Promise((r) => server.listen(0, r)); port = server.address().port;
   browser = await pw.chromium.launch({ executablePath: process.env.CHROMIUM || '/opt/pw-browsers/chromium' });
@@ -48,7 +49,7 @@ const bad = (e) => !/favicon/.test(e);
   if (!browser) fail('no browser'); else {
     for (const [name, opts] of [['reduced-motion', { reducedMotion: 'reduce' }], ['forced-colors', { forcedColors: 'active' }]]) {
       const ctx = await browser.newContext({ viewport: { width: 375, height: 800 }, ...opts }), p = await ctx.newPage(), errs = []; p.on('pageerror', (e) => errs.push(String(e)));
-      for (const u of ['/', '/tomes/fractal-2/', '/tomes/loop/003-nobody-designed-this/']) { await p.goto(B() + u); await p.evaluate(() => scrollTo(0, 99999)); await p.waitForTimeout(300);
+      for (const u of ['/tomes/', '/tomes/fractal-2/', '/tomes/loop/003-nobody-designed-this/']) { await p.goto(B() + u); await p.evaluate(() => scrollTo(0, 99999)); await p.waitForTimeout(300);
         const r = await p.evaluate(() => ({ ov: document.documentElement.scrollWidth > innerWidth + 1, hid: [...document.querySelectorAll('.reveal')].filter((e) => getComputedStyle(e).opacity === '0').length, anim: document.getAnimations().filter((a) => a.playState === 'running').length }));
         if (r.ov || r.hid || (name === 'reduced-motion' && r.anim)) fail(`${name} ${u} ${JSON.stringify(r)}`); }
       if (errs.length) fail(`${name} errors`); await ctx.close(); }
@@ -66,7 +67,7 @@ const bad = (e) => !/favicon/.test(e);
     try {
       await p.goto(B() + '/tomes/loop/'); await p.evaluate(() => navigator.serviceWorker.ready); await p.reload(); await p.waitForSelector('.save:not([hidden])');
       await p.click('#d-search'); await p.waitForSelector('#s-dlg[open]'); await p.fill('#s-dlg input[type=search]', 'isolation'); await p.waitForSelector('#s-dlg li a', { timeout: 10000 });
-      const t = await p.$eval('#s-dlg li a', (a) => a.textContent); if (!t || /^\/tomes\//.test(t)) fail('search title meta'); else det.push('search ok'); await p.click('#s-dlg .x');
+      const t = await p.$eval('#s-dlg li a', (a) => [a.textContent, a.getAttribute('href')]); if (!t[0] || /^\/tomes\//.test(t[0]) || !/^\/tomes\/[^/]+\/[^/]+\/$/.test(t[1])) fail('search title/url ' + t.join(' ')); else det.push('search ok'); await p.click('#s-dlg .x');
       await p.click('.sv'); await p.waitForFunction(() => /Saved\./.test(document.querySelector('.sv-s').textContent), null, { timeout: 120000 });
       await ctx.setOffline(true);
       await p.goto(B() + '/tomes/loop/003-nobody-designed-this/'); if (!/Nobody designed this/.test(await p.textContent('h1'))) fail('offline chapter'); else det.push('offline chapter');
@@ -80,16 +81,16 @@ if (browser) await browser.close(); if (server) server.close();
 
 // ---- 6 SEO & schema
 { const det = []; let ok = true; const fail = (m) => { ok = false; det.push(m); }; const types = {}; let badCanon = 0, noOg = 0, badLd = 0, canonPages = 0;
-  for (const [p, h] of H) { if (p === '/404/' || p === '/404.html') continue; const exp = SITE + p.replace(/^(\/tomes\/[^/]+\/)all\/$/, '$1'); const cs = [...h.matchAll(/<link rel="canonical" href="([^"]*)"/g)].map((m) => m[1]);
+  for (const [p, h] of H) { if (p === '/404/' || p === '/404.html') continue; const exp = SITE + '/tomes' + p.replace(/^(\/[^/]+\/)all\/$/, '$1'); const cs = [...h.matchAll(/<link rel="canonical" href="([^"]*)"/g)].map((m) => m[1]);
     if (cs.length !== 1 || cs[0] !== exp) badCanon++; else canonPages++; if (!/property="og:title"/.test(h)) noOg++;
     for (const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { const j = JSON.parse(m[1]); if (j['@context'] !== 'https://schema.org') throw 0; for (const n of j['@graph'] || [j]) types[n['@type']] = (types[n['@type']] || 0) + 1; } catch { badLd++; } } }
   if (badCanon) fail(`${badCanon} bad canonicals`); if (noOg) fail(`${noOg} missing og`); if (badLd) fail(`${badLd} invalid JSON-LD`);
   const cards = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/index/smart-cards.json'), 'utf8')).cards.length;
   if (types.Book !== 17 || types.Chapter !== 1913 || types.DefinedTerm !== cards) fail(`schema counts ${JSON.stringify(types)}`);
   const sm = fs.existsSync(path.join(D, 'sitemap.xml')) ? [...fs.readFileSync(path.join(D, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]) : [];
-  const expect = [...H.keys()].filter((p) => !/\/all\/$|^\/404/.test(p)); const miss = sm.filter((u) => !H.has(u.replace(SITE, ''))), dup = sm.length - new Set(sm).size;
+  const expect = [...H.keys()].filter((p) => !/\/all\/$|^\/404/.test(p)); const miss = sm.filter((u) => !H.has(u.replace(SITE + '/tomes', ''))), dup = sm.length - new Set(sm).size;
   if (sm.length !== expect.length || miss.length || dup) fail(`sitemap ${sm.length}/${expect.length}, ${miss.length} dead, ${dup} dup`); else det.push(`sitemap ${sm.length} URLs`);
-  const ll = path.join(D, 'llms.txt'), lb = fs.existsSync(ll) ? fs.statSync(ll).size : 0; if (!lb || lb >= 4096 || !fs.existsSync(path.join(D, 'llms-full.txt'))) fail(`llms.txt ${lb} B`); else { const dead = [...fs.readFileSync(ll, 'utf8').matchAll(/\]\((https?:[^)]+)\)/g)].map((m) => m[1].replace(SITE, '')).filter((u) => !/sitemap|llms/.test(u) && !H.has(u)); if (dead.length) fail(`llms.txt dead links ${dead.length}`); else det.push(`llms.txt ${lb} B`); }
+  const ll = path.join(D, 'llms.txt'), lb = fs.existsSync(ll) ? fs.statSync(ll).size : 0; if (!lb || lb >= 4096 || !fs.existsSync(path.join(D, 'llms-full.txt'))) fail(`llms.txt ${lb} B`); else { const dead = [...fs.readFileSync(ll, 'utf8').matchAll(/\]\((https?:[^)]+)\)/g)].map((m) => m[1].replace(SITE, '')).filter((u) => !/sitemap|llms/.test(u) && !H.has(u.replace(/^\/tomes/, ''))); if (dead.length) fail(`llms.txt dead links ${dead.length}`); else det.push(`llms.txt ${lb} B`); }
   det.unshift(`${canonPages} canonicals, JSON-LD ${JSON.stringify(types)}`); add(6, 'SEO & schema', ok, det.join('; ')); }
 
 // ---- 7 Drafts & media

@@ -2,6 +2,13 @@
 
 Mobile-friendly. Nothing here runs by itself; every step needs you.
 
+## Where the shell goes live (read first)
+The main site is the hub, deployed by Netlify CLI from `hub/` (no git link). The Codex shell must never replace it, so it lives only under `/tomes/` as its own Netlify site, proxied by the hub like every other book. Nothing in the hub changes until you do this:
+1. Netlify: new site from this repo, build `npm run build`, publish `dist` (settings come from `netlify.toml`). Note its name, for example `noble-codex`.
+2. Check: `node scripts/hub-reconcile.mjs` must print `"ok":true`.
+3. Patch the hub (adds the `/tomes` proxy, one Sitemap line, one llms.txt section): `node scripts/hub-reconcile.mjs --apply --site noble-codex`
+4. Deploy the hub as you normally do. Only then do `/tomes/` pages appear.
+
 ## 0. Check first
 ```
 npm run release:gate

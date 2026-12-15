@@ -1,5 +1,6 @@
 // One shared, cacheable script for the reading shell: dock, card drawer, companion audio, bridge-note fold.
 export {};
+const BASE = import.meta.env.BASE_URL; // '/tomes/'
 // ActionDock
 {
   // Quick exit: Escape or tap. Replaces the history entry so Back does not return here.
@@ -19,13 +20,13 @@ export {};
     if (b.id === 'd-exit') leave();
     else if (b.id === 'd-atmo') { R.dataset.atmosphere = AT[(AT.indexOf(R.dataset.atmosphere || 'obsidian') + 1) % 3]; put('codex_atmosphere', R.dataset.atmosphere); sync(); }
     else if (b.id === 'd-calm') { put('codex_calm', R.toggleAttribute('data-calm') ? '1' : null); sync(); }
-    else if (b.id === 'd-search') import(/* @vite-ignore */ ['', 'search-ui.js'].join('/')).then((m) => m.open());
+    else if (b.id === 'd-search') import(/* @vite-ignore */ BASE + 'search-ui.js').then((m) => m.open());
   });
   // carry atmosphere and calm into the next page
   document.addEventListener('astro:before-swap', (e: any) => { const d = e.newDocument.documentElement; for (const k of ['atmosphere']) if (R.dataset[k]) d.dataset[k] = R.dataset[k]; R.hasAttribute('data-calm') ? d.setAttribute('data-calm', '') : d.removeAttribute('data-calm'); });
   document.addEventListener('astro:after-swap', sync);
   sync();
-  if (location.protocol !== 'file:') addEventListener('load', () => navigator.serviceWorker?.register('/sw.js').catch(() => {}));
+  if (location.protocol !== 'file:') addEventListener('load', () => navigator.serviceWorker?.register(BASE + 'sw.js').catch(() => {}));
 }
 // SmartCardDrawer
 {
@@ -35,11 +36,11 @@ export {};
       const dlg = document.getElementById('card-dlg') as HTMLDialogElement | null; if (!dlg) return;
       const el = e.target as HTMLElement, b = el.closest('.term') as HTMLElement | null;
       if (b) {
-        const id = b.dataset.term!; data ||= fetch('/cards.json').then((r) => r.json());
+        const id = b.dataset.term!; data ||= fetch(BASE + 'cards.json').then((r) => r.json());
         const c = (await data)[id]; if (!c) return;
         set('card-t', c[0]); set('card-cat', c[1]); set('card-g', c[3] || 'No grounding step recorded for this entry.');
         const ul = document.getElementById('card-ind')!; ul.textContent = ''; for (const i of c[2]) { const li = document.createElement('li'); li.textContent = i; ul.append(li); }
-        const [tm, ch] = id.split('/'); (document.getElementById('card-link') as HTMLAnchorElement).href = `/tomes/${tm}/${ch}/`;
+        const [tm, ch] = id.split('/'); (document.getElementById('card-link') as HTMLAnchorElement).href = `${BASE}${tm}/${ch}/`;
         dlg.showModal();
       } else if (el.id === 'card-close' || el === dlg) dlg.close();
     });
@@ -52,7 +53,7 @@ export {};
     if (one) { sel.hidden = true; au.src = one; }
     const load = async () => {
       if (loaded || one) return; loaded = true; sel.add(new Option('Choose a track', ''));
-      const pl = await (await fetch('/playlist.json')).json();
+      const pl = await (await fetch(BASE + 'playlist.json')).json();
       for (const t of pl.tracks) sel.add(new Option(`${t.title} (${Math.round(t.duration / 60)} min)`, t.url));
     };
     sel.addEventListener('focus', load); sel.addEventListener('pointerdown', load);

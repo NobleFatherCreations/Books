@@ -2,9 +2,10 @@
 import '../styles/extras.css';
 import CodexLayout from '../layouts/CodexLayout.astro';
 import MediaFacade from '../components/MediaFacade.astro';
+import { B } from '../lib/data';
 import media from '../../content/index/media.json';
 ---
 <CodexLayout title="Video decks">
-  <header class="reveal"><p class="eyebrow">Companion</p><h1>Video decks</h1><p class="meta" style="margin-top:16px"><a href="/">All volumes</a></p></header>
-  <div class="facade-grid">{media.videos.map((v: any) => <MediaFacade src={v.src} poster={v.poster} title={v.title} transcript={v.transcript} />)}</div>
+  <header class="reveal"><p class="eyebrow">Companion</p><h1>Video decks</h1><p class="meta" style="margin-top:16px"><a href={`${B}/`}>All volumes</a></p></header>
+  <div class="facade-grid">{media.videos.map((v: any) => <MediaFacade src={v.src} poster={B + v.poster} title={v.title} transcript={v.transcript} />)}</div>
 </CodexLayout>

@@ -1,4 +1,6 @@
-# Build config for the Codex reading shell (Astro). Nothing here deploys by itself; deploys stay manual and owner-approved.
+# Build config for the Codex reading shell (Astro) ONLY. It must be its OWN Netlify site, proxied by the hub at /tomes/*
+# (see staging/hub-integration/ and RELEASE.md). Never point the main noblefathercreations site at this config: the hub deploys from hub/ by CLI.
+# Nothing here deploys by itself; deploys stay manual and owner-approved.
 [build]
   command = "npm ci && npm run build"
   publish = "dist"

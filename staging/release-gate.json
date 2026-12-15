@@ -11,13 +11,13 @@
    "n": 2,
    "name": "Shell budget",
    "ok": true,
-   "detail": "max shell 34.9 KB (<35), fractal-2 contents 7.5 KB (<15), 1913 chapters verbatim"
+   "detail": "max shell 34.9 KB (<35), fractal-2 contents 7.6 KB (<15), 1913 chapters verbatim"
   },
   {
    "n": 3,
    "name": "Links & redirects",
    "ok": true,
-   "detail": "1937 pages, 0 broken links, 0 orphans, 1082 redirects (0 problems), 0 placeholders in dist",
+   "detail": "1937 pages, 0 broken links, 0 orphans, 1082 redirects (0 problems), 0 placeholders in dist, hub/shell reconcile ok",
    "extra": {
     "broken": [],
     "orphans": [],
@@ -41,7 +41,7 @@
    "n": 6,
    "name": "SEO & schema",
    "ok": true,
-   "detail": "1937 canonicals, JSON-LD {\"WebSite\":1,\"Chapter\":1913,\"Book\":17,\"DefinedTerm\":379}; sitemap 1933 URLs; llms.txt 2156 B"
+   "detail": "1937 canonicals, JSON-LD {\"Chapter\":1913,\"Book\":17,\"WebSite\":1,\"DefinedTerm\":379}; sitemap 1933 URLs; llms.txt 2188 B"
   },
   {
    "n": 7,

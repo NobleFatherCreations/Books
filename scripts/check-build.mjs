@@ -10,7 +10,7 @@ const sizeOf = (u) => { const f = path.join(D, u.split('?')[0]); return fs.exist
 let maxShell = [0, ''], maxOther = [0, ''], overShell = [], mp4 = files.filter((f) => /\.mp4$/i.test(f));
 const assets = files.filter((f) => /\.(js|css)$/.test(f)).map((f) => [path.relative(D, f), fs.statSync(f).size, zlib.gzipSync(fs.readFileSync(f)).length]);
 for (const f of html) {
-  const h = fs.readFileSync(f, 'utf8'), n = Buffer.byteLength(h), links = [...h.matchAll(/(?:src|href)="(\/_astro\/[^"]+\.(?:js|css))"/g)].map((m) => sizeOf(m[1].slice(1))).reduce((a, b) => a + b, 0);
+  const h = fs.readFileSync(f, 'utf8'), n = Buffer.byteLength(h), links = [...h.matchAll(/(?:src|href)="\/tomes(\/_astro\/[^"]+\.(?:js|css))"/g)].map((m) => sizeOf(m[1].slice(1))).reduce((a, b) => a + b, 0);
   const pm = h.match(/<div class="prose reveal"[^>]*>([\s\S]*?)<\/div>\s*<nav class="pager"/);
   if (pm) { const shell = n - Buffer.byteLength(pm[1]) + links; if (shell > maxShell[0]) maxShell = [shell, f]; if (shell > OVER) overShell.push(f); }
   else if (n + links > maxOther[0]) maxOther = [n + links, f];
@@ -19,7 +19,7 @@ for (const f of html) {
 let checked = 0, bad = [], omitted = [];
 const dec = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 for (const t of fs.readdirSync(path.join(ROOT, 'content/tomes'))) for (const f of fs.readdirSync(path.join(ROOT, 'content/tomes', t)).sort()) {
-  const id = `${t}/${f.replace(/\.md$/, '')}`, page = path.join(D, 'tomes', t, f.replace(/\.md$/, ''), 'index.html');
+  const id = `${t}/${f.replace(/\.md$/, '')}`, page = path.join(D, t, f.replace(/\.md$/, ''), 'index.html');
   const md = fs.readFileSync(path.join(ROOT, 'content/tomes', t, f), 'utf8'); const fm = md.match(/^---\n[\s\S]*?\n---\n/)[0], body = md.slice(fm.length), title = JSON.parse(fm.match(/^title: (.*)$/m)[1]);
   if (!fs.existsSync(page)) { omitted.push({ id, title }); continue; }
   const h = fs.readFileSync(page, 'utf8'), m = h.match(/<div class="prose reveal"[^>]*>([\s\S]*?)<\/div>\s*<nav class="pager"/);

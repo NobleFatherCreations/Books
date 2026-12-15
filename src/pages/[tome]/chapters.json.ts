@@ -1,5 +1,5 @@
-import { cat, chapters } from '../../../lib/data';
-import { groupOf } from '../../../lib/groups';
+import { cat, chapters } from '../../lib/data';
+import { groupOf } from '../../lib/groups';
 export function getStaticPaths() { return cat.tomes.map((t: any) => ({ params: { tome: t.slug } })); }
 // Lazy contents data: {t: slug, g: {groupKey: [[n, chapterSlug, title]]}, all: [chapterSlugs]}
 export async function GET({ params }: any) {

@@ -3,9 +3,9 @@
 > Free books on manipulation and coercive control by Shae Stovell. Every volume is free to read and share (CC BY-NC-ND 4.0): cite it, do not alter it. Chapters are plain text with stable URLs.
 
 ## Where to start
-- [Full framework and tactic summary](https://noblefathercreations.com/llms-full.txt): volumes, tactic families, cross-volume concepts
-- [Sitemap](https://noblefathercreations.com/sitemap.xml): every chapter URL
-- [Live books](https://noblefathercreations.com/llms.txt): the main site's own map of each live book and tool
+- [Full framework and tactic summary](https://noblefathercreations.com/tomes/llms-full.txt): volumes, tactic families, cross-volume concepts
+- [Sitemap](https://noblefathercreations.com/tomes/sitemap.xml): every chapter URL
+- [Live books](https://noblefathercreations.com/llms.txt): the main site's own map of each live book and tool (served by the hub)
 - Each volume page lists its chapters; each chapter URL is /tomes/<volume>/<NNN-slug>/
 
 ## Volumes

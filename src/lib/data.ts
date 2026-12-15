@@ -21,4 +21,7 @@ export async function chapters() {
   }
   return cache;
 }
-export const url = (id: string) => { const [t, c] = id.split('/'); return `/tomes/${t}/${c}/`; };
+// The whole shell is served under /tomes/ (its own Netlify site, proxied by the hub), so no root file of the hub is ever replaced.
+export const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+// from: the tome of the page that holds the link. Same-volume links from a chapter page are relative (../NNN-slug/), which also saves bytes.
+export const url = (id: string, from?: string) => { const [t, c] = id.split('/'); return from === t ? `../${c}/` : `${B}/${t}/${c}/`; };

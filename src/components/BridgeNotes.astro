@@ -4,7 +4,7 @@ import { back, bridges, fileId, tomeInfo, chapters, url } from '../lib/data';
 const { id } = Astro.props as { id: string };
 const files: string[] = back.files, i = files.findIndex((f) => fileId(f) === id);
 const all = await chapters();
-const row = (j: number) => { const k = fileId(files[j]), c = all.get(k); return c ? { k, tome: tomeInfo[k.split('/')[0]].title, title: c.entry.data.title, href: c.compiled ? url(k) : null } : null; };
+const row = (j: number) => { const k = fileId(files[j]), c = all.get(k); return c ? { k, tome: tomeInfo[k.split('/')[0]].title, title: c.entry.data.title, href: c.compiled ? url(k, id.split('/')[0]) : null } : null; };
 const from = ((back.linked_from as any)[i] || []).map(row).filter(Boolean).slice(0, 3);
 const to = ((back.links_to as any)[i] || []).map(row).filter(Boolean).slice(0, 3);
 const bridge = (bridges.concepts as any[]).find((c) => c.id === id.split('/')[1]?.replace(/^\d+-/, ''));

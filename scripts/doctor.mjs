@@ -23,6 +23,7 @@ const stale = have && fs.statSync(path.join(D, 'index.html')).mtimeMs < newest;
 { const t = fs.readFileSync(path.join(ROOT, 'netlify.toml'), 'utf8'); add('Indexable', /^\s*PUBLIC_INDEXABLE\s*=\s*"true"/m.test(t) && /^\s*PUBLIC_SITE_URL\s*=\s*"https:\/\/noblefathercreations\.com"/m.test(t), 'netlify.toml PUBLIC_INDEXABLE = "true"'); }
 { const rr = redirectReport([path.join(ROOT, 'hub/catalogue-redesign._redirects'), path.join(ROOT, 'staging/_redirects'), path.join(D, '_redirects')]); let lr = { broken: [], orphans: [] }, n = 0;
   if (have && !stale) { const H = loadPages(D); n = H.size; lr = linkReport(D, H); }
-  add('Links & redirects', have && !stale && !lr.broken.length && !lr.orphans.length && !rr.problems.length, `${n} pages, ${lr.broken.length} broken links, ${lr.orphans.length} orphans, ${rr.redirects} redirects, ${rr.problems.length} redirect problems${rr.problems[0] ? ': ' + rr.problems[0] : ''}`); }
+  const hr = sh('node scripts/hub-reconcile.mjs'); let hj = null; try { hj = JSON.parse(hr.stdout); } catch {}
+  add('Links & redirects', hj?.ok && have && !stale && !lr.broken.length && !lr.orphans.length && !rr.problems.length, `${n} pages, ${lr.broken.length} broken links, ${lr.orphans.length} orphans, ${rr.redirects} redirects, ${rr.problems.length} redirect problems${rr.problems[0] ? ': ' + rr.problems[0] : ''}, hub/shell reconcile ${hj?.ok ? 'ok' : 'FAIL'}`); }
 console.log('| Check | Result | Detail |\n|---|---|---|'); for (const [n, ok, d] of rows) console.log(`| ${n} | ${ok ? 'PASS' : 'FAIL'} | ${d} |`);
 const bad = rows.filter((r) => !r[1]).length; console.log(`\n${bad ? 'NOT HEALTHY' : 'HEALTHY'}: ${rows.length - bad}/${rows.length} checks pass`); process.exit(bad ? 1 : 0);

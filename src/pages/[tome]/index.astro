@@ -1,8 +1,8 @@
 ---
-import CodexLayout from '../../../layouts/CodexLayout.astro';
-import SaveVolume from '../../../components/SaveVolume.astro';
-import { cat, chapters, url } from '../../../lib/data';
-import { BIG, groupOf } from '../../../lib/groups';
+import CodexLayout from '../../layouts/CodexLayout.astro';
+import SaveVolume from '../../components/SaveVolume.astro';
+import { B, cat, chapters, url } from '../../lib/data';
+import { BIG, groupOf } from '../../lib/groups';
 export async function getStaticPaths() { return cat.tomes.map((t: any) => ({ params: { tome: t.slug }, props: { t } })); }
 const { t } = Astro.props;
 const list = [...(await chapters()).values()].filter((c) => c.entry.data.tome === t.slug);
@@ -16,22 +16,22 @@ const order = [...groups.entries()].sort((a, b) => a[0].localeCompare(b[0]));
   <header class="reveal">
     <p class="eyebrow"><span class="roman num">{t.roman}</span> &nbsp;Volume</p>
     <h1>{t.title}</h1>
-    <p class="meta" style="margin-top:16px"><a href="/">All volumes</a> · <span class="num">{t.chapters}</span> chapters{big && <> · <a href={`/tomes/${t.slug}/all/`}>Plain list</a></>}</p>
+    <p class="meta" style="margin-top:16px"><a href={`${B}/`}>All volumes</a> · <span class="num">{t.chapters}</span> chapters{big && <> · <a href="all/">Plain list</a></>}</p>
     <SaveVolume slug={t.slug} count={list.length} title={t.title} />
   </header>
   {big
     ? <div class="groups reveal" data-tome={t.slug}>
         {order.map(([k, g]) => <details class="grp" data-k={k} data-first={g.first}><summary>{g.name} <span class="meta num">{g.n}</span></summary><ol class="chapter-list" data-fill></ol></details>)}
-        <noscript><p><a href={`/tomes/${t.slug}/all/`}>Open the plain list of all {list.length} chapters</a></p></noscript>
+        <noscript><p><a href="all/">Open the plain list of all {list.length} chapters</a></p></noscript>
       </div>
     : <ol class="chapter-list reveal">
         {list.map((c) => <li><a href={url(c.entry.id)}>{c.entry.data.title}</a></li>)}
       </ol>}
   </div>
-  {big && <script is:inline>
+  {big && <script is:inline define:vars={{ B }}>
     (function(){var r=document.querySelector('.groups');if(!r)return;var d;
-    function load(){return d||(d=fetch('/tomes/'+r.dataset.tome+'/chapters.json').then(function(x){return x.json()}));}
+    function load(){return d||(d=fetch(B+'/'+r.dataset.tome+'/chapters.json').then(function(x){return x.json()}));}
     r.addEventListener('toggle',function(e){var g=e.target;if(!g.open||g.dataset.done)return;g.dataset.done=1;var ol=g.querySelector('ol');
-      load().then(function(j){var h='';j.g[g.dataset.k].forEach(function(c){h+='<li value="'+c[0]+'"><a href="/tomes/'+j.t+'/'+c[1]+'/">'+c[2]+'</a></li>';});ol.innerHTML=h;});},true);})();
+      load().then(function(j){var h='';j.g[g.dataset.k].forEach(function(c){h+='<li value="'+c[0]+'"><a href="'+B+'/'+j.t+'/'+c[1]+'/">'+c[2]+'</a></li>';});ol.innerHTML=h;});},true);})();
   </script>}
 </CodexLayout>

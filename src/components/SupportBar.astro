@@ -2,7 +2,7 @@
 // One calm band: the free library, the three tools, companion audio, and support links.
 // Venmo / Cash App URLs are not stored in the repo: set PUBLIC_VENMO_URL and PUBLIC_CASHAPP_URL at build time. Unset links are not rendered.
 import sites from '../../sites.json';
-import { cat } from '../lib/data';
+import { B, cat } from '../lib/data';
 import RoseLotusMark from './RoseLotusMark.astro';
 const by = Object.fromEntries((sites.projects as any[]).map((p) => [p.slug, p.url]));
 const tools = [['The Root', by.shadowroot], ['The Listening Room', by.music], ['The Pattern Decoder', by.playbook]].filter((t) => t[1]);
@@ -10,12 +10,12 @@ const venmo = import.meta.env.PUBLIC_VENMO_URL || '', cash = import.meta.env.PUB
 ---
 <aside class="support analytic" aria-label="More from Noble Father Creations">
   <RoseLotusMark size={36} />
-  <p>The whole library is free: <a href="/">{cat.tomes.length} volumes</a>.</p>
+  <p>The whole library is free: <a href={`${B}/`}>{cat.tomes.length} volumes</a>.</p>
   <ul class="support-links">
     {tools.map(([n, u]) => <li><a href={u as string}>{n}</a></li>)}
     <li><a href="#companion-audio">Companion audio</a></li>
-    <li><a href="/artifacts/">Guide cards</a></li>
-    <li><a href="/media/">Video decks</a></li>
+    <li><a href={`${B}/artifacts/`}>Guide cards</a></li>
+    <li><a href={`${B}/media/`}>Video decks</a></li>
   </ul>
   {(venmo || cash) && <p class="support-give">If it helped and you want to give back: {venmo && <a href={venmo} rel="noopener">Venmo</a>}{venmo && cash && ' · '}{cash && <a href={cash} rel="noopener">Cash App</a>}</p>}
 </aside>

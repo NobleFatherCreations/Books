@@ -1,4 +1,5 @@
 ---
+import { B } from '../lib/data';
 const { slug, count, title } = Astro.props;
 ---
 <div class="save" data-slug={slug} data-n={count} data-t={title} hidden>
@@ -6,19 +7,19 @@ const { slug, count, title } = Astro.props;
   <progress max="1" value="0" hidden aria-label="Offline save progress"></progress>
   <span class="meta sv-s" role="status" aria-live="polite"></span>
 </div>
-<script is:inline>
-(function(){var B=document.querySelector('.save');if(!B||!('serviceWorker' in navigator)||!window.caches)return;B.hidden=false;
-var btn=B.querySelector('.sv'),pr=B.querySelector('progress'),st=B.querySelector('.sv-s'),slug=B.dataset.slug,key='v:'+slug;
+<script is:inline define:vars={{ B }}>
+(function(){var Z=document.querySelector('.save');if(!Z||!('serviceWorker' in navigator)||!window.caches)return;Z.hidden=false;
+var btn=Z.querySelector('.sv'),pr=Z.querySelector('progress'),st=Z.querySelector('.sv-s'),slug=Z.dataset.slug,key='v:'+slug;
 navigator.serviceWorker.addEventListener('message',function(e){var m=e.data;if(!m||m.key!==key)return;pr.hidden=false;pr.value=m.done/m.total;
  if(m.done<m.total){st.textContent='Saving '+m.done+' of '+m.total+'…';return;}
  if(m.failed){st.textContent='Saved with '+m.failed+' files missing. Try again online.';btn.disabled=false;return;}
  st.textContent='Saving search text…';frags();});
-function frags(){import(['','pagefind','pagefind.js'].join('/')).then(function(pf){return pf.search(null,{filters:{volume:B.dataset.t}});}).then(function(r){var i=0,n=r.results.length;function w(){if(i>=n)return Promise.resolve();var h=r.results[i++];return h.data().then(w,w);}
+function frags(){import(B+'/pagefind/pagefind.js').then(function(pf){return pf.search(null,{filters:{volume:Z.dataset.t}});}).then(function(r){var i=0,n=r.results.length;function w(){if(i>=n)return Promise.resolve();var h=r.results[i++];return h.data().then(w,w);}
   var p=[];for(var k=0;k<6;k++)p.push(w());return Promise.all(p);}).then(function(){pr.value=1;st.textContent='Saved. This volume and its search now work offline.';btn.disabled=false;},function(){st.textContent='Chapters saved. Search text could not be saved.';btn.disabled=false;});}
 btn.addEventListener('click',function(){btn.disabled=true;st.textContent='Preparing…';
- Promise.all([fetch('/tomes/'+slug+'/chapters.json').then(function(r){return r.json()}),fetch('/pagefind/files.json').then(function(r){return r.ok?r.json():[]}).catch(function(){return[]}),navigator.serviceWorker.ready]).then(function(a){
-  var j=a[0],u=['/','/search-ui.js','/search.json','/cards.json','/tomes/'+slug+'/','/tomes/'+slug+'/chapters.json'];if(+B.dataset.n>150)u.push('/tomes/'+slug+'/all/');
-  j.all.forEach(function(c){u.push('/tomes/'+slug+'/'+c+'/')});u=u.concat(a[1]);a[2].active.postMessage({type:'save',key:key,urls:u});
+ Promise.all([fetch(B+'/'+slug+'/chapters.json').then(function(r){return r.json()}),fetch(B+'/pagefind/files.json').then(function(r){return r.ok?r.json():[]}).catch(function(){return[]}),navigator.serviceWorker.ready]).then(function(a){
+  var j=a[0],u=[B+'/',B+'/search-ui.js',B+'/search.json',B+'/cards.json',B+'/'+slug+'/',B+'/'+slug+'/chapters.json'];if(+Z.dataset.n>150)u.push(B+'/'+slug+'/all/');
+  j.all.forEach(function(c){u.push(B+'/'+slug+'/'+c+'/')});u=u.concat(a[1].map(function(x){return B+x}));a[2].active.postMessage({type:'save',key:key,urls:u});
  }).catch(function(){st.textContent='Could not start. Check your connection.';btn.disabled=false;});});
 })();
 </script>

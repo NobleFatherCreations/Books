@@ -5,7 +5,8 @@ export function loadPages(D) { const H = new Map(); for (const f of walk(D)) if 
 // Broken internal <a href> targets (inline <script> text is ignored) and pages unreachable from "/" by static links.
 export function linkReport(D, H) {
   const exists = (u) => H.has(u) || H.has(u.replace(/\/$/, '') + '/') || (fs.existsSync(path.join(D, u)) && fs.statSync(path.join(D, u)).isFile());
-  const norm = (href, from) => { try { const u = new URL(href, 'http://x' + from); return u.origin === 'http://x' ? decodeURIComponent(u.pathname) : null; } catch { return null; } };
+  // The shell is served under /tomes/; dist/ is unprefixed. A root path outside /tomes/ would land on the hub, so it counts as broken here.
+  const norm = (href, from) => { try { const u = new URL(href, 'http://x/tomes' + from); if (u.origin !== 'http://x') return null; const p = decodeURIComponent(u.pathname); return p === '/tomes' || p.startsWith('/tomes/') ? p.slice(6) || '/' : '/!outside-shell' + p; } catch { return null; } };
   const broken = [], edges = new Map();
   for (const [p, h0] of H) { const h = h0.replace(/<script[\s\S]*?<\/script>/g, ''), out = new Set();
     for (const m of h.matchAll(/<a\s[^>]*?href="([^"#][^"]*)"/g)) { if (/^(mailto:|tel:|javascript:)/.test(m[1])) continue; const t = norm(m[1].replace(/&amp;/g, '&'), p); if (!t) continue; out.add(t); if (!exists(t)) broken.push(`${p} -> ${t}`); }

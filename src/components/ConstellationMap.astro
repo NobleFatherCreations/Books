@@ -1,6 +1,6 @@
 ---
 // Static constellation: coordinates are precomputed in content/index/graph-coords.json. No runtime physics; filtering is CSS :has().
-import { graph, tomeInfo, chapters, url, bridges } from '../lib/data';
+import { graph, tomeInfo, chapters, url, bridges, B } from '../lib/data';
 const all = await chapters();
 const CL: Record<string, string> = Object.fromEntries(Object.entries(graph.clusters as Record<string, string>).map(([k, v]) => [v, k]));
 const LABEL: Record<string, string> = { analysis: 'Tactics and systems', recovery: 'Self and recovery', festival: 'Festival', faith_and_young: 'Faith and young readers' };
@@ -8,7 +8,7 @@ const nodes: any[] = graph.nodes, pad = 80;
 const xs = nodes.map((n) => n.x), ys = nodes.map((n) => n.y);
 const x0 = Math.min(...xs) - pad, y0 = Math.min(...ys) - pad, w = Math.max(...xs) - x0 + pad, h = Math.max(...ys) - y0 + pad;
 const at = Object.fromEntries(nodes.map((n) => [n.id, n]));
-const href = (n: any) => { if (n.t === 'v') return `/tomes/${n.id}/`; const k = [...all.keys()].find((x) => x.startsWith('pattern-decoder/') && x.endsWith('-' + n.id)); return k && all.get(k).compiled ? url(k) : null; };
+const href = (n: any) => { if (n.t === 'v') return `${B}/${n.id}/`; const k = [...all.keys()].find((x) => x.startsWith('pattern-decoder/') && x.endsWith('-' + n.id)); return k && all.get(k).compiled ? url(k) : null; };
 const CON: Record<string, any> = Object.fromEntries((bridges.concepts as any[]).map((c) => [c.id, c]));
 const sub = (n: any) => { if (n.t === 'v') { const t = tomeInfo[n.id]; return `Volume ${t.roman}, ${t.chapters} chapters`; } const c = CON[n.id]; return c ? `Appears in ${c.tomes.length} volumes, among them ${c.tomes.slice(0, 3).map((x: string) => tomeInfo[x]?.title).join(', ')}` : 'Concept in the Pattern Decoder'; };
 const label = (n: any) => (n.t === 'v' ? tomeInfo[n.id]?.title : n.id.replace(/-/g, ' '));
@@ -27,7 +27,7 @@ const label = (n: any) => (n.t === 'v' ? tomeInfo[n.id]?.title : n.id.replace(/-
     {nodes.map((n) => { const k = CL[n.c], l = label(n), hr = href(n); const body = <><circle cx={n.x} cy={n.y} r={n.t === 'v' ? n.r : 5} fill={n.c} stroke="var(--surface)" /><text x={n.x + (n.t === 'v' ? n.r + 4 : 8)} y={n.y + 4}>{l}</text></>;
       return hr ? <a class={`node k-${k} ${n.t === 'v' ? 'volume' : 'concept'}`} href={hr} aria-label={l} data-l={l} data-s={sub(n)}>{body}</a> : <g class={`node k-${k} ${n.t === 'v' ? 'volume' : 'concept'}`} data-l={l} data-s={sub(n)}><title>{l}</title>{body}</g>; })}
   </g></svg>
-  <div class="cm-card" role="dialog" aria-label="Preview" hidden><strong class="cm-t"></strong><p class="meta cm-s"></p><div class="cm-a"><a class="cm-o" href="/">Open</a> <button type="button" class="cm-x">Close</button></div></div>
+  <div class="cm-card" role="dialog" aria-label="Preview" hidden><strong class="cm-t"></strong><p class="meta cm-s"></p><div class="cm-a"><a class="cm-o" href={`${B}/`}>Open</a> <button type="button" class="cm-x">Close</button></div></div>
 </section>
 <script is:inline>
 (function(){var R=document.querySelector('.constellation');if(!R)return;var S=R.querySelector('svg'),G=R.querySelector('.zg'),T=R.querySelector('.cm-tools'),C=R.querySelector('.cm-card'),Q=R.querySelector('.cm-q');
