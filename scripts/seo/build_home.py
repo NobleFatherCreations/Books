@@ -97,16 +97,16 @@ def subset_fonts(text):
     chars = "".join(sorted(set(text + " .,;:!?'\"“”‘’—–-()&/0123456789$@%+…")))
     jobs = [("tools/fonts/gloock/Gloock-Regular.ttf", "gloock-400-normal.woff2"),
             ("tools/fonts/public-sans/PublicSans[wght].ttf", "public-sans-100-900-normal.woff2"),
-            ("tools/fonts/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf", "fraunces-var-normal.woff2"),
-            ("tools/fonts/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf", "fraunces-var-italic.woff2")]
+            ("tools/fonts/bodonimoda/BodoniModa[opsz,wght].ttf", "bodoni-var-normal.woff2"),
+            ("tools/fonts/bodonimoda/BodoniModa-Italic[opsz,wght].ttf", "bodoni-var-italic.woff2")]
     for src, out in jobs:
         subprocess.run([sys.executable, "-m", "fontTools.subset", str(ROOT / src), f"--text={chars}",
                         "--flavor=woff2", f"--output-file={FONTS / out}", "--layout-features=kern,liga,calt,onum,pnum,tnum"],
                        check=True)
     return ("@font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(/f/gloock-400-normal.woff2) format('woff2')}"
             "@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/public-sans-100-900-normal.woff2) format('woff2')}"
-            "@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/fraunces-var-normal.woff2) format('woff2')}"
-            "@font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url(/f/fraunces-var-italic.woff2) format('woff2')}")
+            "@font-face{font-family:'Bodoni Moda';font-style:normal;font-weight:400 900;font-display:swap;src:url(/f/bodoni-var-normal.woff2) format('woff2')}"
+            "@font-face{font-family:'Bodoni Moda';font-style:italic;font-weight:400 900;font-display:swap;src:url(/f/bodoni-var-italic.woff2) format('woff2')}")
 
 
 ICONS = {
@@ -351,8 +351,8 @@ def main():
 <meta name="description" content="Free books and tools by Shae Stovell.">
 {(SRC / "favicon.html").read_text()}
 <link rel="preload" href="/f/gloock-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/f/fraunces-var-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/f/fraunces-var-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/f/bodoni-var-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/f/bodoni-var-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{first["imgLg"]}" as="image">
 <style>{fontcss}{(SRC / "home.css").read_text()}</style>
 <style id="nf-chrome-css">{chrome_css}</style>

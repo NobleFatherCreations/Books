@@ -634,3 +634,5 @@ Full checklist of every recommended fix and its state: `docs/RELEASE-CHECK.md`.
 - [ ] NOT deployed: The Listening Room (its 176 songs, about 1.26 GB, are not in the repo; a deploy from here would delete them; its only change is a menu count). The Repair (held for its own v5 remake). Fractal² and the shop sites (outside this round).
 - [ ] The v5 remakes now build into library/<slug> (promoted 14 Dec); the redesign sessions work there. The engine and the homepage builder take the drawer from scripts/book/house-template.html.
 - Deploys need the "Books deploy" environment (network: noblefathercreations.com, api.netlify.com, netlify-mcp.netlify.app) and NODE_USE_ENV_PROXY=1 for the Netlify upload.
+
+- [ ] Homepage round 15 on feat/codex-v20-merge: needs owner go-ahead to merge and deploy; token sprawl (radii/shadows) unconsolidated; screen-reader listen and real-phone feel untested.

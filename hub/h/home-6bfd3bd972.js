@@ -490,7 +490,7 @@
   /* The skin: a field of pigment cells over the whole page. It swells with scroll, ripples where you touch, and flashes mint when a signal crosses. */
   function skin() {
     const cv = document.createElement('canvas'); cv.className = 'skin-cv'; cv.setAttribute('aria-hidden', 'true'); document.body.appendChild(cv);
-    const g = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1), phone = matchMedia('(max-width:767px)').matches, S = phone ? 22 : 30;
+    const g = cv.getContext('2d'), dpr = Math.min(1.5, devicePixelRatio || 1), phone = matchMedia('(max-width:767px)').matches, S = phone ? 28 : 30;
     let W = 0, H = 0, raf = 0, on = true, t = 0, sy = scrollY, vel = 0, still = 0, fade = 0; const rip = [];
     const size = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; }; size();
     const rs = () => size(); addEventListener('resize', rs);
@@ -512,16 +512,30 @@
         let w = .5 + .5 * Math.sin((x * ca + y * sa) * .016 - ph) * Math.sin((y * ca - x * sa) * .011 + ph * .6);
         let flash = 0;
         for (const r of rip) { const d = Math.hypot(x - r.x, y - r.y), k = Math.exp(-((d - r.r) * (d - r.r)) / 1800); w += k * r.a * .9; flash += k * r.a; }
-        w = w * (1 - still) + .22 * still; w = Math.min(1, Math.max(0, w)); const rad = S * .5 * (.06 + .62 * w * w);
+        w = w * (1 - still) + .22 * still; w = Math.min(1, Math.max(0, w)); const rad = S * .5 * (.05 + .5 * w * w * w);
         if (rad < .6) continue;
         const p = flash > .35 ? MP : B[Math.min(3, w * 4 | 0)]; if (p === MP) anyMint = true;
         p.moveTo(x + rad, y); p.arc(x, y, rad, 0, 6.2832);
       }
-      B.forEach((p, i) => { g.fillStyle = `rgba(${ember},${.05 + i * .035})`; g.fill(p); });
+      B.forEach((p, i) => { g.fillStyle = `rgba(${ember},${.03 + i * .022})`; g.fill(p); });
       if (anyMint) { g.fillStyle = `rgba(${mint},.4)`; g.fill(MP); }
     };
     const st = setTimeout(draw, 700);
     return () => { clearTimeout(st); cancelAnimationFrame(raf); removeEventListener('resize', rs); removeEventListener('pointermove', pm); removeEventListener('pointerdown', pd); document.removeEventListener('visibilitychange', io); cv.remove(); };
+  }
+
+
+  /* tool names decode into place the first time they are reached */
+  function decode() {
+    const hs = $$('.tool h3'); if (!hs.length || !('IntersectionObserver' in window)) return () => {};
+    const G = 'abcdefghijklmnopqrstuvwxyz', raf = []; const done = new WeakSet();
+    const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting || done.has(e.target)) return; done.add(e.target); io.unobserve(e.target);
+      const el = e.target, txt = el.textContent; el.setAttribute('aria-label', txt); const t0 = performance.now(), dur = 520 + txt.length * 26;
+      const step = now => { const k = Math.min(1, (now - t0) / dur), n = Math.floor(k * txt.length);
+        el.textContent = txt.split('').map((ch, i) => i < n || ch === ' ' ? ch : G[Math.random() * 26 | 0]).join(''); if (k < 1) raf.push(requestAnimationFrame(step)); else { el.textContent = txt; el.removeAttribute('aria-label'); } };
+      raf.push(requestAnimationFrame(step)); }), { threshold: .6 });
+    hs.forEach(h => io.observe(h));
+    return () => { io.disconnect(); raf.forEach(cancelAnimationFrame); };
   }
 
   function peek() {
@@ -680,7 +694,8 @@
       cleanups.push(lamp());
       cleanups.push(notice());
       cleanups.push(skin());
-      { const so = $('.so-art'); if (so) { ScrollTrigger.create({ trigger: so, start: 'top 85%', end: 'bottom 15%', onToggle: st => { if (st.isActive) root.dataset.skin = 'off'; else if (root.dataset.skin === 'off') delete root.dataset.skin; } }); } }
+      cleanups.push(decode());
+      $$('.so-art, .portals, .cinema').forEach(so => { ScrollTrigger.create({ trigger: so, start: 'top 90%', end: 'bottom 10%', onToggle: st => { if (st.isActive) root.dataset.skin = 'off'; else if (root.dataset.skin === 'off') delete root.dataset.skin; } }); });
       // when the author speaks plainly the page stops performing: the skin goes still and the words light up as they are read
       { const ab = $('.about'); if (ab) {
         ScrollTrigger.create({ trigger: ab, start: 'top 70%', end: 'bottom 30%', onToggle: st => { if (st.isActive) root.dataset.skin = 'still'; else delete root.dataset.skin; } });
