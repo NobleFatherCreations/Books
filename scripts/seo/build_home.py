@@ -261,7 +261,7 @@ def main():
 
 
 
-<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure></div></section>
+<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure><p class="cin-cap"><b>Nine seconds.</b> <span>Starts quiet. Turn Sound on from the bar to hear it.</span></p></div></section>
 
 <section class="sec" id="library" data-nav="books"><div class="wrap">
 <div class="sec-head"><h2>The library</h2><p class="muted">Fourteen free books. Find the shelf that sounds like your life; each one opens straight to the first chapter.</p></div>

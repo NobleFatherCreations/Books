@@ -24,6 +24,13 @@ Done in the repo (each needs "deploy <book>" to reach readers):
 - [ ] Still to deploy for the new share card only: feminine, children, festival, wook, fractal, fracture, longafter, playbook (owner chose "only the 6" this round).
 - [x] Bug caught before deploy: the Sacred Divide builder stacked a second credit line on rerun (BeautifulSoup rewrote its marker); fixed + release-check row.
 
+## Homepage (15 Dec, round 13c): waiting on the owner, NOT deployed
+- [ ] Quick-Exit goes to a Google weather search (kept from the old page); the a11y rule text says plain google.com. Owner to pick.
+- [ ] Deploy / merge to main for the new homepage: owner's go-ahead ("deploy the homepage").
+- [ ] `@forgespace/branding-mcp` not installed (needs an API key; owner's yes).
+- [ ] chrome-devtools MCP is registered locally; first real use is next session.
+- [ ] audit-hub 1440 scroll-pacing timing check is flaky in the sandbox (fails on old and new builds alike); re-run on a quiet machine.
+
 ## Remake redesign prep (14 Dec)
 - [x] Engine hook `POST(kind, slug, html)` added to `build_book.py` (default off; At Will and Loop rebuild byte-identical) so a v2 skin can rebuild the shared chrome without engine edits. Shared brief: `docs/REMAKE-DESIGN-CORE.md`.
 - [ ] Owner decision, once for all books: "Last reviewed" prints the build date on every chapter (engine). Keep as build date, rename to "Built", or take a real per-chapter review date from the text.
