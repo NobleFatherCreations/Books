@@ -360,6 +360,33 @@ ol.src>li{padding-left:24px;text-indent:-24px}ol.src>li>*{text-indent:0}
 .alt{display:block;margin:8px 0 0;font-size:.875rem;line-height:1.55;color:var(--mut)}.alt i{font-style:normal;color:var(--fg)}
 .terms .t{display:block;font-weight:650;font-size:1.0625rem;color:var(--paper)}
 .terms ul{list-style:none;margin:4px 0 0;padding:0}.terms ul li{margin:8px 0 0;padding-left:16px;border-left:1px solid var(--line2)}
+.brand{display:block;margin:0 -16px 24px;border-radius:0 0 16px 16px;overflow:hidden;background:#0a0e14}
+.brand img{display:block;width:100%;height:auto;aspect-ratio:1600/893;max-height:340px;object-fit:cover;object-position:center 40%}
+@media (min-width:760px){.brand{margin:16px 0 32px;border-radius:16px;border:1px solid var(--line)}}
+mark{background:rgba(231,199,125,.22);color:var(--paper);border-radius:3px;padding:0 1px;box-shadow:0 0 0 1px rgba(231,199,125,.25)}
+ol.src>li,ol.terms>li{margin:0 -12px;padding-left:12px;padding-right:12px;border-radius:10px}
+ol.src>li{padding-left:36px}
+ol.src>li:hover,ol.terms>li:hover,ol.src>li:focus-within,ol.terms>li:focus-within{background:var(--raise)}
+.u::after{content:"";display:inline-block;width:.7em;height:.7em;margin-left:4px;vertical-align:-.02em;background:currentColor;opacity:.75;
+-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7h10v10M7 17 17 7'/%3E%3C/svg%3E") center/contain no-repeat;
+mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7h10v10M7 17 17 7'/%3E%3C/svg%3E") center/contain no-repeat}
+.in .bk{display:block;margin:2px 0 0}
+.bkf{font:inherit;font-weight:600;color:var(--paper);background:none;border:0;padding:0;margin:0 4px 0 0;cursor:default}
+.js .bkf{cursor:pointer;text-decoration:underline dotted var(--line2);text-underline-offset:.25em}.js .bkf:hover{color:var(--acc);text-decoration-color:currentColor}
+details.alt{margin:8px 0 0;font-size:.875rem;line-height:1.55;color:var(--mut)}
+details summary{cursor:pointer;color:var(--mut);list-style:none;display:inline-flex;align-items:center;min-height:32px}
+details summary::-webkit-details-marker{display:none}
+details.alt>summary::before{content:"";width:0;height:0;border:4px solid transparent;border-left:6px solid currentColor;margin-right:8px;transition:transform .2s ease}
+details.alt[open]>summary::before{transform:rotate(90deg) translateX(2px)}
+details summary:hover{color:var(--acc)}
+details.more{display:inline}details.more>summary{display:inline;min-height:0;text-decoration:underline dotted;text-underline-offset:.25em}details.more[open]>summary{display:none}
+.top{position:fixed;left:16px;bottom:16px;z-index:4;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);
+background:rgba(18,26,27,.92);color:var(--paper);font:600 .875rem/1 'Public Sans',system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.35);
+opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .25s ease,transform .25s ease}
+.top.on{opacity:1;transform:none;pointer-events:auto}.top:hover{color:var(--acc)}
+.kbd{font:600 .75rem/1 'Public Sans',system-ui,sans-serif;border:1px solid var(--line2);border-radius:4px;padding:2px 6px;color:var(--mut)}
+@media (hover:none){.kbd{display:none}}
+@media (prefers-reduced-motion:reduce){.top{transition:none}details.alt>summary::before{transition:none}}
 .empty{margin:32px 0;padding:24px;border:1px dashed var(--line2);border-radius:12px;color:var(--mut)}.empty b{color:var(--paper)}
 .empty button{font:inherit;font-weight:600;color:var(--acc);background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
 [hidden]{display:none!important}
@@ -371,27 +398,45 @@ footer{margin:96px 0 0;padding:32px 0 96px;color:var(--mut);font-size:.9375rem;b
 JS = r"""(function(){document.documentElement.classList.add('js');
 var q=document.getElementById('q'),bk=document.getElementById('bk'),cnt=document.getElementById('count'),emp=document.getElementById('empty');
 var items=[].slice.call(document.querySelectorAll('ol.src>li,ol.terms>li')),heads=[].slice.call(document.querySelectorAll('h3.letter'));
-var nT=document.getElementById('nT'),nW=document.getElementById('nW'),fmt=function(n){return n.toLocaleString('en-US');};
+var nT=document.getElementById('nT'),nW=document.getElementById('nW'),fmt=function(n){return n.toLocaleString('en-US');},lit=[];
 items.forEach(function(li){li._t=li.textContent.toLowerCase();li._w=li.parentNode.className==='src';});
-function run(){var w=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean),b=bk.value,n=0,t=0,s=0;
-items.forEach(function(li){var ok=(!b||(' '+li.getAttribute('data-b')+' ').indexOf(' '+b+' ')>=0)&&w.every(function(x){return li._t.indexOf(x)>=0;});li.hidden=!ok;if(ok){n++;if(li._w)s++;else t++;}});
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function unmark(){lit.forEach(function(li){li.innerHTML=li._h;});lit=[];}
+function mark(li,re){li._h=li.innerHTML;lit.push(li);var w=document.createTreeWalker(li,4),ns=[],n;while(n=w.nextNode())if(re.test(n.nodeValue))ns.push(n);re.lastIndex=0;
+ns.forEach(function(n){var f=document.createDocumentFragment(),s=n.nodeValue,i=0;s.replace(re,function(m,o){f.appendChild(document.createTextNode(s.slice(i,o)));var k=document.createElement('mark');k.textContent=m;f.appendChild(k);i=o+m.length;});f.appendChild(document.createTextNode(s.slice(i)));n.parentNode.replaceChild(f,n);});}
+function run(){unmark();var w=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean),b=bk.value,n=0,t=0,s=0,shown=[];
+items.forEach(function(li){var ok=(!b||(' '+li.getAttribute('data-b')+' ').indexOf(' '+b+' ')>=0)&&w.every(function(x){return li._t.indexOf(x)>=0;});li.hidden=!ok;if(ok){n++;if(li._w)s++;else t++;shown.push(li);}});
 heads.forEach(function(h){var e=h.nextElementSibling,any=false;[].forEach.call(e.children,function(li){if(!li.hidden)any=true;});h.hidden=e.hidden=!any;});
 nT.textContent=fmt(t);nW.textContent=fmt(s);var f=w.length||b;[].forEach.call(document.querySelectorAll('.az'),function(z){z.hidden=!!f;});
+if(w.length&&shown.length<=400){var re=new RegExp(w.map(esc).join('|'),'gi');shown.forEach(function(li){mark(li,re);});}
 cnt.textContent=f?fmt(n)+' match'+(n==1?'':'es'):'';emp.hidden=!(f&&!n);
 if(f&&!n)document.getElementById('eq').textContent=q.value.trim()||bk.options[bk.selectedIndex].text;}
 function fromHash(){var m=location.hash.match(/^#q=(.*)$/);if(m){q.value=decodeURIComponent(m[1].replace(/\+/g,' '));run();}}
 var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(function(){run();history.replaceState(null,'',q.value?'#q='+encodeURIComponent(q.value):location.pathname);},150);});
 bk.addEventListener('change',run);window.addEventListener('hashchange',fromHash);
 document.getElementById('clr').addEventListener('click',function(){q.value='';bk.value='';history.replaceState(null,'',location.pathname);run();q.focus();});
+document.addEventListener('click',function(e){var x=e.target.closest&&e.target.closest('.bkf');if(!x)return;var li=x.closest('li[data-b]');bk.value=bk.value===x.getAttribute('data-f')?'':x.getAttribute('data-f');run();
+if(li&&!li.hidden)li.scrollIntoView({block:'center'});});
+var top=document.getElementById('top');addEventListener('scroll',function(){top.classList.toggle('on',scrollY>1200);},{passive:true});
+document.addEventListener('keydown',function(e){if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();q.focus();q.select();}});
 fromHash();if(!q.value)run();})();"""
 
 
+EXT = ('<svg class="ext" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" '
+       'stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>')
+
+
 def cites_html(cites):
-    parts = []
+    lines = []
     for b, pages in cites.items():
-        links = ", ".join(f'<a href="{u}">{S.esc(n)}</a>' for u, n in pages.items())
-        parts.append(f"<b>{NAMES[b]}</b>: {links}")
-    return '<span class="in">' + "; ".join(parts) + "</span>"
+        items = [f'<a href="{u}">{S.esc(n)}</a>' for u, n in pages.items()]
+        links = ", ".join(items[:3])
+        if len(items) > 4:
+            links += f' <details class="more"><summary>+{len(items) - 3} more</summary>{", ".join(items[3:])}</details>'
+        elif len(items) == 4:
+            links += ", " + items[3]
+        lines.append(f'<span class=bk><button class=bkf data-f={b}>{NAMES[b]}</button> {links}</span>')
+    return '<span class="in">' + "".join(lines) + "</span>"
 
 
 def sort_key(t):
@@ -426,8 +471,10 @@ def build(write=True):
             lid = "w-" + (L.lower() if L != "#" else "num")
             body.append(f'<h3 class="letter" id="{lid}">{L}</h3><ol class="src">')
         shown = re.sub(r"^https?://(www\.)?", "", e["url"]).rstrip("/") if e["url"] else ""
-        u = f' <a class="u" href="{S.esc(e["url"])}" rel="noopener">{S.esc(shown)}</a>' if e["url"] else ""
-        alt = ('<span class="alt">Also cited as: ' + " · ".join(e["alts"]) + "</span>") if e["alts"] else ""
+        u = (f' <a class="u" href="{S.esc(e["url"])}" rel="noopener">{S.esc(shown)}</a>') if e["url"] else ""
+        na = len(e["alts"])
+        alt = (f'<details class="alt"><summary>Also cited as ({na} other wording{"s" if na > 1 else ""})</summary>'
+               + "<br>".join(e["alts"]) + "</details>") if e["alts"] else ""
         body.append(f'<li data-b="{" ".join(e["cites"])}">{e["text"]}{u}{alt}{cites_html(e["cites"])}</li>')
     body.append("</ol>")
     az = "".join(f'<a href="#w-{L.lower() if L != "#" else "num"}">{L}</a>' for L in letters)
@@ -472,6 +519,8 @@ def build(write=True):
             f'<meta property="og:image:alt" content="Noble Father Creations: free books by Shae Stovell">\n<meta name="twitter:card" content="summary_large_image">\n'
             f'<link rel="license" href="{S.LICENSE_URL}">\n<meta name="theme-color" content="#0c1112">\n<style>{CSS}</style>\n{menu[0]}\n'
             f'<script type="application/ld+json">{S.ld_json(ld)}</script>\n</head>\n<body>\n<main>\n'
+            '<a class="brand" id="top-of-page" href="/" aria-label="Noble Father Creations, home"><img src="/media/v18/brand-header-1600.webp" width="1600" height="893" '
+            'alt="Noble Father Creations" fetchpriority="high" decoding="async"></a>\n'
             '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Noble Father Creations</a> › Sources</nav>\n'
             f'<h1>Sources</h1>\n<p class="lede">Every source behind every book, in one place: <b>{len(ents):,}</b> works cited and '
             f'<b>{len(terms):,}</b> named ideas, each linked to the chapters that use it. When two books cite the same work, it appears once.</p>\n'
@@ -482,7 +531,7 @@ def build(write=True):
             '<div class="row"><input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Search a name, term or journal">'
             f'<select id="bk" aria-label="Show one book"><option value="">All books</option>{opts}</select></div>'
             '<p class="jump"><a href="#named">Who named what <span class="n" id="nT"></span></a><a href="#works">Works cited <span class="n" id="nW"></span></a>'
-            '<span id="count" aria-live="polite"></span></p></div>\n'
+            '<span id="count" aria-live="polite"></span><span class="kbd" aria-hidden="true">/ to search</span></p></div>\n'
             '<div class="empty" id="empty" hidden><p>Nothing matches <b id="eq"></b>. Try a surname or a single word. <button type="button" id="clr">Show everything</button></p></div>\n'
             '<h2 id="named">Who named what</h2>\n<p class="intro">The terms the books use, who coined or first described each one, and where it appears. '
             'Some ideas carry more than one credit because books word them differently.</p>\n'
@@ -491,6 +540,7 @@ def build(write=True):
             f'<nav class="az" aria-label="Works cited, by letter">{az}</nav>\n' + "\n".join(body) + "\n"
             f'<footer><p>{S.LICENSE_LINE}</p><p><a href="/">All books</a> · <a href="/topics">Topics</a> · '
             '<a href="/playbook/sources">Pattern Decoder sources</a></p></footer>\n</main>\n'
+            '<a class="top" id="top" href="#top-of-page">↑ Back to top</a>\n'
             f'<script>{JS}</script>\n' + menu[1] + "\n" + menu[2] + '\n</body>\n</html>\n')
     if write:
         S.write(HUB / "sources.html", page)

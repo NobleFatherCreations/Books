@@ -15,7 +15,7 @@
       {
         "date": "2026-12-15",
         "version": "v20.1",
-        "summary": "New /sources page: every source cited across all the books in one searchable list (3,744 works merged where books share them, 627 named ideas with who coined them), linked from Topics, About, llms.txt and the sitemap. The analytics beacon added to /about."
+        "summary": "New /sources page only (every source cited across the books in one searchable list: 3,744 works merged where books share them, 621 named ideas with who coined them; brand header, search highlighting, tap a book to filter, back to top). Every other homepage file deployed unchanged from v20 (commit f3b7631f0); the Topics/About/llms.txt/sitemap links to /sources and the /about beacon wait for the next homepage deploy."
       },
       {
         "date": "2026-12-14",
