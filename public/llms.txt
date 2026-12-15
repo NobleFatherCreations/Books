@@ -1,0 +1,28 @@
+# The Codex by Noble Father Creations
+
+> Free books on manipulation and coercive control by Shae Stovell. Every volume is free to read and share (CC BY-NC-ND 4.0): cite it, do not alter it. Chapters are plain text with stable URLs.
+
+## Where to start
+- [Full framework and tactic summary](https://noblefathercreations.com/llms-full.txt): volumes, tactic families, cross-volume concepts
+- [Sitemap](https://noblefathercreations.com/sitemap.xml): every chapter URL
+- [Live books](https://noblefathercreations.com/llms.txt): the main site's own map of each live book and tool
+- Each volume page lists its chapters; each chapter URL is /tomes/<volume>/<NNN-slug>/
+
+## Volumes
+- [At Will](https://noblefathercreations.com/tomes/atwill/): 48 chapters
+- [The Festie Bible](https://noblefathercreations.com/tomes/festie-bible/): 291 chapters
+- [The Festie Codex](https://noblefathercreations.com/tomes/festie-codex/): 64 chapters
+- [The Fractal](https://noblefathercreations.com/tomes/fractal/): 34 chapters
+- [The Fractal 2](https://noblefathercreations.com/tomes/fractal-2/): 519 chapters
+- [The Fractal: Entertainment & Music Industry](https://noblefathercreations.com/tomes/fractal-entertainment/): 174 chapters
+- [The Fracture](https://noblefathercreations.com/tomes/fracture/): 13 chapters
+- [The Long After](https://noblefathercreations.com/tomes/longafter/): 46 chapters
+- [The Loop](https://noblefathercreations.com/tomes/loop/): 48 chapters
+- [The Pattern Decoder](https://noblefathercreations.com/tomes/pattern-decoder/): 379 chapters
+- [Playground Protectors](https://noblefathercreations.com/tomes/playground-protectors/): 35 chapters
+- [The Repair](https://noblefathercreations.com/tomes/repair/): 49 chapters
+- [The Sacred Divide](https://noblefathercreations.com/tomes/sacred-divide/): 35 chapters
+- [The Weighing](https://noblefathercreations.com/tomes/scale/): 39 chapters
+- [The Silence](https://noblefathercreations.com/tomes/silence/): 47 chapters
+- [The Slow Take](https://noblefathercreations.com/tomes/slowtake/): 46 chapters
+- [The Sovereign Divine Feminine](https://noblefathercreations.com/tomes/sovereign-divine-feminine/): 46 chapters

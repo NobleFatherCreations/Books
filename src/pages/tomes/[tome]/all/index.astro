@@ -1,0 +1,17 @@
+---
+import CodexLayout from '../../../../layouts/CodexLayout.astro';
+import { cat, chapters, url } from '../../../../lib/data';
+import { BIG } from '../../../../lib/groups';
+// Only long tomes have a grouped contents page that needs a plain-list fallback.
+export async function getStaticPaths() { return cat.tomes.filter((t: any) => t.chapters > BIG).map((t: any) => ({ params: { tome: t.slug }, props: { t } })); }
+const { t } = Astro.props;
+const list = [...(await chapters()).values()].filter((c) => c.entry.data.tome === t.slug);
+---
+<CodexLayout title={`${t.title}: plain list`}>
+  <meta name="robots" content="noindex" slot="head" />
+  <div data-pagefind-ignore>
+  <header><p class="eyebrow"><span class="roman num">{t.roman}</span> &nbsp;Volume</p><h1>{t.title}</h1>
+  <p class="meta"><a href={`/tomes/${t.slug}/`}>Grouped contents</a> · <span class="num">{list.length}</span> chapters</p></header>
+  <ol class="chapter-list">{list.map((c) => <li><a href={url(c.entry.id)}>{c.entry.data.title}</a></li>)}</ol>
+  </div>
+</CodexLayout>

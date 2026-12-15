@@ -1,0 +1,26 @@
+---
+import '../styles/extras.css';
+import CodexLayout from '../layouts/CodexLayout.astro';
+import ConstellationMap from '../components/ConstellationMap.astro';
+import { cat } from '../lib/data';
+const drafts = import.meta.env.PUBLIC_ENABLE_DRAFTS === 'true';
+---
+<CodexLayout title="The Codex" manifest>
+  <header class="reveal">
+    <p class="eyebrow">Noble Father Creations</p>
+    <h1>The Codex</h1>
+    <p class="meta" style="margin-top:16px">{cat.tomes.length} volumes. Free to read.</p>
+  </header>
+  <ConstellationMap />
+  <ul class="tome-list reveal">
+    {[...cat.tomes].sort((a: any, b: any) => 0).map((t: any) => (
+      <li><a href={`/tomes/${t.slug}/`}><span class="roman num eyebrow">{t.roman}</span><span>{t.title}</span><span class="meta num">{t.chapters} chapters</span></a></li>
+    ))}
+  </ul>
+  {drafts && <section id="pw" class="reveal" data-pagefind-ignore hidden></section>}
+  {drafts && <script is:inline>
+  // Draft pathways stay hidden unless the author opens /?preview=pathways
+  if(new URLSearchParams(location.search).get('preview')==='pathways')fetch('/preview/pathways.json').then(function(r){return r.json()}).then(function(j){var s=document.getElementById('pw'),h='<p class="eyebrow">Draft pathways · preview only</p>';
+   j.pathways.forEach(function(p){h+='<h2>'+p.title+' <span class="meta">DRAFT</span></h2><p class="meta">'+p.pacing+'</p><ol class="chapter-list">';p.steps.forEach(function(t){h+='<li>'+(t.href?'<a href="'+t.href+'">'+t.title+'</a>':t.title)+'</li>';});h+='</ol>';});s.innerHTML=h;s.hidden=false;});
+  </script>}
+</CodexLayout>

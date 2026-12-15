@@ -1,0 +1,60 @@
+# Owner guide (phone version)
+
+You never need to name a file, script or tool. Say what you want in plain words. Claude finds the right place, checks it, and tells you what changed.
+
+## Sentences you can copy and paste
+
+**Find or read something**
+- "Show me where the Pattern Decoder talks about gaslighting."
+- "Quote the grounding step for Emotional Blackmail."
+- "Which books mention isolation?"
+
+**Change wording (safe)**
+- "In the chapter called <title>, change this sentence to <new sentence>." Claude will repeat the exact change and wait for your yes before touching your words.
+- "Check my words are still exactly mine." This proves nothing in the books changed.
+
+**Search and ideas**
+- "Where else does love bombing appear across the books?"
+- "Connect the chapters about coercive control."
+
+**Print and cards**
+- "Make a print PDF of The Loop."
+- "Make pocket cards for Dodging blame."
+
+**Links and media, later**
+- "Add my Venmo link: <paste link>."
+- "Add my Cash App link: <paste link>."
+- "Turn on the music and videos. Here is my media address: <paste address>."
+- "Use this one song for the audio bar: <paste link>."
+
+**Health and release**
+- "Is the site healthy?"
+- "Is it ready to go live?"
+- "Can Google and AI assistants find the site?"
+
+**Reading pathways**
+- "Show me the draft pathways." Review them in docs/DRAFT-PATHWAYS-REVIEW.md, then say "Publish the pathway called <name>."
+
+## What is on and what is optional
+
+| Item | Status |
+|---|---|
+| All 17 volumes, 1,913 chapters, word-for-word | Active |
+| Search across every chapter, with filters | Active |
+| Save a volume to read offline | Active |
+| Calm mode, three looks, instant exit (Esc or the Exit button) | Active |
+| Map of ideas across the books | Active |
+| Search engines allowed to index | Active (set in the build settings) |
+| Sitemap and AI reading map (llms.txt) | Active |
+| Old page links redirecting to clean links | Active in the main site's redirect file, goes live at your next deploy |
+| Venmo and Cash App links | Optional later |
+| Music, audio bar and videos | Optional later (needs your media address) |
+| Moving the 9 video files to Cloudflare R2 | Optional later. They stay in the project until then |
+| Draft reading pathways | Optional later. Hidden until you approve |
+| Print PDFs and pocket cards | On request |
+| Going live (deploy, merge) | Only when you say so |
+
+## Safety promises
+- Your words are never rewritten, summarised or edited by a tool.
+- Nothing goes live without your yes.
+- No tracking, no ads, nothing stored about readers except their chosen look and calm mode.

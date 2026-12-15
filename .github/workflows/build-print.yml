@@ -1,0 +1,37 @@
+name: build-print
+# Print PDFs (tome editions and pocket cards). Manual or on a release tag only; never on push.
+on:
+  workflow_dispatch:
+    inputs:
+      tome:
+        description: "Tome slug to print, or 'all'"
+        default: all
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install typst
+      - name: Build PDFs
+        env:
+          TOME: ${{ github.event.inputs.tome || 'all' }}
+        run: |
+          mkdir -p out
+          if [ "$TOME" = "all" ]; then SLUGS=$(ls content/tomes); else SLUGS="$TOME"; fi
+          for s in $SLUGS; do
+            node scripts/build-print-data.mjs "$s"
+            python -c "import typst; typst.compile('templates/tome-print.typ', output='out/$s.pdf', root='.', sys_inputs={'data': '/staging/print/$s.json'})"
+          done
+          python -c "import typst; typst.compile('templates/pocket-card.typ', output='out/pocket-cards.pdf', root='.')"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: print-pdfs
+          path: out/*.pdf

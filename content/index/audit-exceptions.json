@@ -1,0 +1,701 @@
+{
+ "generated_by": "scripts/extract-codex.mjs",
+ "mismatches": 0,
+ "tomes": [
+  {
+   "slug": "pattern-decoder",
+   "title": "The Pattern Decoder",
+   "roman": "I",
+   "chapters": 379,
+   "source_words": 415963,
+   "extracted_words": 415963,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "sacred-divide",
+   "title": "The Sacred Divide",
+   "roman": "II",
+   "chapters": 35,
+   "source_words": 620979,
+   "extracted_words": 620979,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "festie-codex",
+   "title": "The Festie Codex",
+   "roman": "III",
+   "chapters": 64,
+   "source_words": 336146,
+   "extracted_words": 336146,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "festie-bible",
+   "title": "The Festie Bible",
+   "roman": "IV",
+   "chapters": 291,
+   "source_words": 195465,
+   "extracted_words": 195465,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "sovereign-divine-feminine",
+   "title": "The Sovereign Divine Feminine",
+   "roman": "V",
+   "chapters": 46,
+   "source_words": 57859,
+   "extracted_words": 57859,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "fractal",
+   "title": "The Fractal",
+   "roman": "VI",
+   "chapters": 34,
+   "source_words": 238648,
+   "extracted_words": 238648,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "fractal-2",
+   "title": "The Fractal 2",
+   "roman": "VII",
+   "chapters": 519,
+   "source_words": 601162,
+   "extracted_words": 601162,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "fractal-entertainment",
+   "title": "The Fractal: Entertainment & Music Industry",
+   "roman": "VIII",
+   "chapters": 174,
+   "source_words": 496328,
+   "extracted_words": 496328,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "fracture",
+   "title": "The Fracture",
+   "roman": "IX",
+   "chapters": 13,
+   "source_words": 88813,
+   "extracted_words": 88813,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "playground-protectors",
+   "title": "Playground Protectors",
+   "roman": "X",
+   "chapters": 35,
+   "source_words": 57674,
+   "extracted_words": 57674,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "loop",
+   "title": "The Loop",
+   "roman": "XI",
+   "chapters": 48,
+   "source_words": 28067,
+   "extracted_words": 28067,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "scale",
+   "title": "The Weighing",
+   "roman": "XII",
+   "chapters": 39,
+   "source_words": 21550,
+   "extracted_words": 21550,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "silence",
+   "title": "The Silence",
+   "roman": "XIII",
+   "chapters": 47,
+   "source_words": 11452,
+   "extracted_words": 11452,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "longafter",
+   "title": "The Long After",
+   "roman": "XIV",
+   "chapters": 46,
+   "source_words": 9655,
+   "extracted_words": 9655,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "atwill",
+   "title": "At Will",
+   "roman": "XV",
+   "chapters": 48,
+   "source_words": 9543,
+   "extracted_words": 9543,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "repair",
+   "title": "The Repair",
+   "roman": "XVI",
+   "chapters": 49,
+   "source_words": 27289,
+   "extracted_words": 27289,
+   "verbatim": "PASS"
+  },
+  {
+   "slug": "slowtake",
+   "title": "The Slow Take",
+   "roman": "XVII",
+   "chapters": 46,
+   "source_words": 10057,
+   "extracted_words": 10057,
+   "verbatim": "PASS"
+  }
+ ],
+ "items": [
+  {
+   "tome": "pattern-decoder",
+   "kind": "page-not-extracted",
+   "why": "index.html is the interactive app shell; each tactic has its own page",
+   "files": [
+    "instruments/playbook/site/index.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "pattern-decoder",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 224,
+   "files": [
+    "instruments/playbook/site/abstraction-escalation.html",
+    "instruments/playbook/site/account-control.html",
+    "instruments/playbook/site/accountability-evasion-via-diagnosis-trash-can-diagnosis.html"
+   ],
+   "instances": 83670,
+   "pages": 379
+  },
+  {
+   "tome": "sacred-divide",
+   "kind": "edge-tag",
+   "tag": "table",
+   "count": 14,
+   "files": [
+    "library/faith/ahmadiyya.html",
+    "library/faith/anglicanism.html",
+    "library/faith/bahai.html"
+   ],
+   "instances": 516,
+   "pages": 35
+  },
+  {
+   "tome": "sacred-divide",
+   "kind": "edge-tag",
+   "tag": "figure",
+   "count": 2,
+   "files": [
+    "library/faith/ahmadiyya.html",
+    "library/faith/anglicanism.html",
+    "library/faith/bahai.html"
+   ],
+   "instances": 89,
+   "pages": 34
+  },
+  {
+   "tome": "sacred-divide",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 335,
+   "files": [
+    "library/faith/ahmadiyya.html",
+    "library/faith/anglicanism.html",
+    "library/faith/bahai.html"
+   ],
+   "instances": 11523,
+   "pages": 35
+  },
+  {
+   "tome": "festie-codex",
+   "kind": "page-not-extracted",
+   "why": "index.html is the single-file reader (duplicates the chapter pages); contents.html is generated navigation",
+   "files": [
+    "library/wook/contents.html",
+    "library/wook/index.html"
+   ],
+   "instances": 2,
+   "pages": 2
+  },
+  {
+   "tome": "festie-codex",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 203,
+   "files": [
+    "library/wook/before-we-roll.html",
+    "library/wook/the-cast.html",
+    "library/wook/the-lexicon.html"
+   ],
+   "instances": 13647,
+   "pages": 64
+  },
+  {
+   "tome": "festie-codex",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/wook/its-not-drama-its-warfare.html",
+    "library/wook/how-they-get-your-yes-before-you-finish-your-dab.html",
+    "library/wook/your-brain-on-day-three.html"
+   ],
+   "instances": 34,
+   "pages": 34
+  },
+  {
+   "tome": "festie-bible",
+   "kind": "page-not-extracted",
+   "why": "index.html is the catalogue shell; contents.html is generated navigation",
+   "files": [
+    "library/festival/contents.html",
+    "library/festival/index.html"
+   ],
+   "instances": 2,
+   "pages": 2
+  },
+  {
+   "tome": "festie-bible",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 225,
+   "files": [
+    "library/festival/women-attendees.html",
+    "library/festival/grove-youre-my-person.html",
+    "library/festival/grove-i-got-you-babe.html"
+   ],
+   "instances": 63110,
+   "pages": 291
+  },
+  {
+   "tome": "festie-bible",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/festival/grove-youre-my-person.html",
+    "library/festival/grove-i-got-you-babe.html",
+    "library/festival/grove-this-is-fate-babe.html"
+   ],
+   "instances": 270,
+   "pages": 270
+  },
+  {
+   "tome": "sovereign-divine-feminine",
+   "kind": "page-not-extracted",
+   "why": "index.html is the single-file reader (duplicates the chapter pages); contents.html is generated navigation",
+   "files": [
+    "library/feminine/contents.html",
+    "library/feminine/index.html"
+   ],
+   "instances": 2,
+   "pages": 2
+  },
+  {
+   "tome": "sovereign-divine-feminine",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 202,
+   "files": [
+    "library/feminine/preface.html",
+    "library/feminine/the-30-minute-rescue.html",
+    "library/feminine/the-sovereign-framework.html"
+   ],
+   "instances": 9683,
+   "pages": 46
+  },
+  {
+   "tome": "sovereign-divine-feminine",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/feminine/the-sovereign-framework.html",
+    "library/feminine/frame-control.html",
+    "library/feminine/reality-checks.html"
+   ],
+   "instances": 42,
+   "pages": 42
+  },
+  {
+   "tome": "fractal",
+   "kind": "page-not-extracted",
+   "why": "index.html is the interactive reader; contents.html is generated navigation",
+   "files": [
+    "library/fractal/contents.html",
+    "library/fractal/index.html"
+   ],
+   "instances": 2,
+   "pages": 2
+  },
+  {
+   "tome": "fractal",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/fractal/the-pattern.html",
+    "library/fractal/the-origin.html",
+    "library/fractal/the-spiritual-lens.html"
+   ],
+   "instances": 33,
+   "pages": 33
+  },
+  {
+   "tome": "fractal",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 199,
+   "files": [
+    "library/fractal/the-pattern.html",
+    "library/fractal/the-origin.html",
+    "library/fractal/the-spiritual-lens.html"
+   ],
+   "instances": 7004,
+   "pages": 34
+  },
+  {
+   "tome": "fractal",
+   "kind": "edge-tag",
+   "tag": "table",
+   "count": 11,
+   "files": [
+    "library/fractal/the-spiritual-lens.html"
+   ],
+   "instances": 11,
+   "pages": 1
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "edge-tag",
+   "tag": "input",
+   "count": 1,
+   "files": [
+    "library/fractal2/site/fractal2/entertainment/a-z.html",
+    "library/fractal2/site/fractal2/entertainment/patterns.html"
+   ],
+   "instances": 6,
+   "pages": 2
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 241,
+   "files": [
+    "library/fractal2/site/fractal2/entertainment/a-z.html",
+    "library/fractal2/site/fractal2/entertainment/bait-and-switch.html",
+    "library/fractal2/site/fractal2/entertainment/before-you-sign.html"
+   ],
+   "instances": 140577,
+   "pages": 519
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/fractal2/site/fractal2/entertainment/bait-and-switch.html",
+    "library/fractal2/site/fractal2/entertainment/bureaucratic-violence.html",
+    "library/fractal2/site/fractal2/entertainment/character-assassination.html"
+   ],
+   "instances": 175,
+   "pages": 157
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "edge-tag",
+   "tag": "figure",
+   "count": 1,
+   "files": [
+    "library/fractal2/site/fractal2/entertainment/map.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "edge-tag",
+   "tag": "table",
+   "count": 2,
+   "files": [
+    "library/fractal2/site/fractal2/entertainment/map.html"
+   ],
+   "instances": 2,
+   "pages": 1
+  },
+  {
+   "tome": "fractal-2",
+   "kind": "edge-tag",
+   "tag": "form",
+   "count": 1,
+   "files": [
+    "library/fractal2/site/fractal2/entertainment/patterns.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "fractal-entertainment",
+   "kind": "edge-tag",
+   "tag": "input",
+   "count": 1,
+   "files": [
+    "library/fractal/sectors/ent/site/fractal/entertainment/a-z.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "fractal-entertainment",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 214,
+   "files": [
+    "library/fractal/sectors/ent/site/fractal/entertainment/a-z.html",
+    "library/fractal/sectors/ent/site/fractal/entertainment/bait-and-switch.html",
+    "library/fractal/sectors/ent/site/fractal/entertainment/bureaucratic-violence.html"
+   ],
+   "instances": 37411,
+   "pages": 174
+  },
+  {
+   "tome": "fractal-entertainment",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/fractal/sectors/ent/site/fractal/entertainment/bait-and-switch.html",
+    "library/fractal/sectors/ent/site/fractal/entertainment/bureaucratic-violence.html",
+    "library/fractal/sectors/ent/site/fractal/entertainment/character-assassination.html"
+   ],
+   "instances": 153,
+   "pages": 153
+  },
+  {
+   "tome": "fracture",
+   "kind": "page-not-extracted",
+   "why": "index.html is the single-file reader; contents.html is generated navigation",
+   "files": [
+    "library/fracture/contents.html",
+    "library/fracture/index.html"
+   ],
+   "instances": 2,
+   "pages": 2
+  },
+  {
+   "tome": "fracture",
+   "kind": "edge-tag",
+   "tag": "details",
+   "count": 1,
+   "files": [
+    "library/fracture/fifty-trillion-dollars.html",
+    "library/fracture/the-ownership-class.html",
+    "library/fracture/thirty-pipelines-one-destination.html"
+   ],
+   "instances": 12,
+   "pages": 12
+  },
+  {
+   "tome": "fracture",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 206,
+   "files": [
+    "library/fracture/fifty-trillion-dollars.html",
+    "library/fracture/the-ownership-class.html",
+    "library/fracture/thirty-pipelines-one-destination.html"
+   ],
+   "instances": 2807,
+   "pages": 13
+  },
+  {
+   "tome": "playground-protectors",
+   "kind": "page-not-extracted",
+   "why": "index.html is the single-file reader; contents.html is generated navigation",
+   "files": [
+    "library/children/contents.html",
+    "library/children/index.html"
+   ],
+   "instances": 2,
+   "pages": 2
+  },
+  {
+   "tome": "playground-protectors",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 208,
+   "files": [
+    "library/children/a-note-for-grown-ups-and-kids-reading-together.html",
+    "library/children/the-memory-mixer-upper.html",
+    "library/children/the-blame-game.html"
+   ],
+   "instances": 7354,
+   "pages": 35
+  },
+  {
+   "tome": "playground-protectors",
+   "kind": "edge-tag",
+   "tag": "figure",
+   "count": 1,
+   "files": [
+    "library/children/the-memory-mixer-upper.html",
+    "library/children/the-guilt-gripper.html",
+    "library/children/the-whisper-game.html"
+   ],
+   "instances": 10,
+   "pages": 10
+  },
+  {
+   "tome": "loop",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 201,
+   "files": [
+    "library/loop/index.html"
+   ],
+   "instances": 201,
+   "pages": 1
+  },
+  {
+   "tome": "loop",
+   "kind": "edge-tag",
+   "tag": "input",
+   "count": 1,
+   "files": [
+    "library/loop/index.html#BODIES[18]",
+    "library/loop/index.html#BODIES[24]",
+    "library/loop/index.html#BODIES[26]"
+   ],
+   "instances": 8,
+   "pages": 8
+  },
+  {
+   "tome": "loop",
+   "kind": "edge-tag",
+   "tag": "table",
+   "count": 1,
+   "files": [
+    "library/loop/index.html#BODIES[24]"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "tome": "scale",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 202,
+   "files": [
+    "library/scale/index.html"
+   ],
+   "instances": 202,
+   "pages": 1
+  },
+  {
+   "tome": "scale",
+   "kind": "edge-tag",
+   "tag": "table",
+   "count": 1,
+   "files": [
+    "library/scale/index.html#BODIES[3]",
+    "library/scale/index.html#BODIES[12]",
+    "library/scale/index.html#BODIES[20]"
+   ],
+   "instances": 3,
+   "pages": 3
+  },
+  {
+   "tome": "scale",
+   "kind": "edge-tag",
+   "tag": "input",
+   "count": 1,
+   "files": [
+    "library/scale/index.html#BODIES[9]",
+    "library/scale/index.html#BODIES[17]",
+    "library/scale/index.html#BODIES[20]"
+   ],
+   "instances": 5,
+   "pages": 5
+  },
+  {
+   "tome": "silence",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 187,
+   "files": [
+    "library/silence/index.html"
+   ],
+   "instances": 187,
+   "pages": 1
+  },
+  {
+   "tome": "longafter",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 187,
+   "files": [
+    "library/longafter/index.html"
+   ],
+   "instances": 187,
+   "pages": 1
+  },
+  {
+   "tome": "atwill",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 184,
+   "files": [
+    "library/atwill/index.html"
+   ],
+   "instances": 184,
+   "pages": 1
+  },
+  {
+   "tome": "repair",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 190,
+   "files": [
+    "library/repair/index.html"
+   ],
+   "instances": 190,
+   "pages": 1
+  },
+  {
+   "tome": "slowtake",
+   "kind": "aria-hidden-or-ui-text-skipped",
+   "words": 186,
+   "files": [
+    "library/slowtake/index.html"
+   ],
+   "instances": 186,
+   "pages": 1
+  },
+  {
+   "kind": "source-not-extracted",
+   "why": "The Root is an interactive guided practice (state machine), not prose pages",
+   "files": [
+    "instruments/shadowroot/index.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "kind": "source-not-extracted",
+   "why": "The Listening Room is audio, not prose",
+   "files": [
+    "instruments/music/index.html"
+   ],
+   "instances": 1,
+   "pages": 1
+  },
+  {
+   "kind": "source-not-extracted",
+   "why": "alternate editions, not the live copy",
+   "files": [
+    "library/_undeployed"
+   ],
+   "instances": 1,
+   "pages": 1
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "generated_by": "scripts/audit-media-offload.mjs",
+ "note": "Nothing is deleted or uploaded by this script. Upload with the owner's go-ahead, then replace the placeholder host.",
+ "tracked_mp4": 9,
+ "total_mb": 339.88,
+ "redirects": [
+  "/media/intro.mp4  <PUBLIC_MEDIA_CDN_URL>/video/intro.mp4  301",
+  "/wook/video/companion.mp4  <PUBLIC_MEDIA_CDN_URL>/video/companion.mp4  301"
+ ],
+ "items": [
+  {
+   "path": "exports/counterfeit-fractal-tiktok-safe-part1.mp4",
+   "bytes": 27735462,
+   "mb": 26.45,
+   "sha256": "3a6f850eaa04baf5160f5fc9531685fb1f5fd9a06a69f025d0fd20d1a4d5c369",
+   "r2_key": "video/counterfeit-fractal-tiktok-safe-part1.mp4",
+   "served_at": null,
+   "redirect": null
+  },
+  {
+   "path": "exports/counterfeit-fractal-tiktok-safe-part2.mp4",
+   "bytes": 24068184,
+   "mb": 22.95,
+   "sha256": "f7aaa9fa422a9dde79d6c066059cdb8af0fbda606751e6a666e59464f080474d",
+   "r2_key": "video/counterfeit-fractal-tiktok-safe-part2.mp4",
+   "served_at": null,
+   "redirect": null
+  },
+  {
+   "path": "exports/counterfeit-fractal-tiktok-safe-part3.mp4",
+   "bytes": 28130707,
+   "mb": 26.83,
+   "sha256": "cabebd54c51433e16401ce36cbf053a13b155dac6c01db202e7f736b5ec67322",
+   "r2_key": "video/counterfeit-fractal-tiktok-safe-part3.mp4",
+   "served_at": null,
+   "redirect": null
+  },
+  {
+   "path": "exports/counterfeit-fractal-tiktok-safe.mp4",
+   "bytes": 79373695,
+   "mb": 75.7,
+   "sha256": "f7a80f272dbc4a2a334cd474088c4cc3c681b631ef12cbfbf2135ac68a311784",
+   "r2_key": "video/counterfeit-fractal-tiktok-safe.mp4",
+   "served_at": null,
+   "redirect": null
+  },
+  {
+   "path": "exports/counterfeit-fractal.mp4",
+   "bytes": 79185348,
+   "mb": 75.52,
+   "sha256": "40e3590252355af471a274af72923bdb80bebda3a07901fe660d956d8b7a09c0",
+   "r2_key": "video/counterfeit-fractal.mp4",
+   "served_at": null,
+   "redirect": null
+  },
+  {
+   "path": "exports/counterfeit-religion.mp4",
+   "bytes": 30285105,
+   "mb": 28.88,
+   "sha256": "2a03aba487d847e0c69031fafb7a0cd7d16f0d296c94a1f26d33f04a2c28048d",
+   "r2_key": "video/counterfeit-religion.mp4",
+   "served_at": null,
+   "redirect": null
+  },
+  {
+   "path": "hub/media/intro.mp4",
+   "bytes": 643592,
+   "mb": 0.61,
+   "sha256": "a253328097d7fb03a0b0bf9ca1b977fe09004cc4f1ab20fa948f119e339423a6",
+   "r2_key": "video/intro.mp4",
+   "served_at": "/media/intro.mp4",
+   "redirect": "/media/intro.mp4  <PUBLIC_MEDIA_CDN_URL>/video/intro.mp4  301"
+  },
+  {
+   "path": "library/wook/video/companion.mp4",
+   "bytes": 85199747,
+   "mb": 81.25,
+   "sha256": "2e442158963690e6164992769f3cd62c78dee259c62530897ea7ecb4307a68e0",
+   "r2_key": "video/companion.mp4",
+   "served_at": "/wook/video/companion.mp4",
+   "redirect": "/wook/video/companion.mp4  <PUBLIC_MEDIA_CDN_URL>/video/companion.mp4  301"
+  },
+  {
+   "path": "tools/ykdojo-claude-code-tips/content/butterfly-clip.mp4",
+   "bytes": 1765211,
+   "mb": 1.68,
+   "sha256": "2dc09e9d6729065979147b780550b75f81796774cd312fe6535df3ee82197e72",
+   "r2_key": "video/butterfly-clip.mp4",
+   "served_at": null,
+   "redirect": null
+  }
+ ]
+}

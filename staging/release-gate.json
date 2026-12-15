@@ -1,0 +1,59 @@
+{
+ "go": true,
+ "results": [
+  {
+   "n": 1,
+   "name": "Prose lock",
+   "ok": true,
+   "detail": "1913 / 1913 hashes, 1913 / 1913 files"
+  },
+  {
+   "n": 2,
+   "name": "Shell budget",
+   "ok": true,
+   "detail": "max shell 34.9 KB (<35), fractal-2 contents 7.5 KB (<15), 1913 chapters verbatim"
+  },
+  {
+   "n": 3,
+   "name": "Links & redirects",
+   "ok": true,
+   "detail": "1937 pages, 0 broken links, 0 orphans, 1082 redirects (0 problems), 0 placeholders in dist",
+   "extra": {
+    "broken": [],
+    "orphans": [],
+    "problems": [],
+    "placeholders": []
+   }
+  },
+  {
+   "n": 4,
+   "name": "Accessibility & safety",
+   "ok": true,
+   "detail": "contrast AA x3; forced-colors rules; Esc exit"
+  },
+  {
+   "n": 5,
+   "name": "Offline & search",
+   "ok": true,
+   "detail": "pagefind 1913 pages; search ok; offline chapter; offline search + badge; 0 console errors"
+  },
+  {
+   "n": 6,
+   "name": "SEO & schema",
+   "ok": true,
+   "detail": "1937 canonicals, JSON-LD {\"WebSite\":1,\"Chapter\":1913,\"Book\":17,\"DefinedTerm\":379}; sitemap 1933 URLs; llms.txt 2156 B"
+  },
+  {
+   "n": 7,
+   "name": "Draft & media hygiene",
+   "ok": true,
+   "detail": "drafts excluded; 9 tracked mp4 unchanged, 0 new"
+  },
+  {
+   "n": 8,
+   "name": "MCP & skill integrity",
+   "ok": true,
+   "detail": "6 MCP servers runnable; 9/9 skills; sites.json, hub/ (except the merged 301s), design-director untouched"
+  }
+ ]
+}
