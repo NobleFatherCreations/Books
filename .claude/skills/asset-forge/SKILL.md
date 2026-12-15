@@ -1,6 +1,6 @@
 ---
 name: asset-forge
-description: Optimise images to AVIF/WebP, strip SVG bloat using CSS-variable inheritance, and enforce the 70 KB per-page budget. Use when adding or changing images, icons or fonts, or when a page is over budget.
+description: Shrink and tidy images, icons, fonts and page weight. Use whenever the owner says the site is slow, a page is too heavy, an image looks big or blurry, add a picture or logo, or optimise the artwork.
 ---
 
 # asset-forge

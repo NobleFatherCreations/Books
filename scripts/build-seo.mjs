@@ -22,6 +22,7 @@ if (process.argv.includes('--pre')) {
 ## Where to start
 - [Full framework and tactic summary](${SITE}/llms-full.txt): volumes, tactic families, cross-volume concepts
 - [Sitemap](${SITE}/sitemap.xml): every chapter URL
+- [Live books](${SITE}/llms.txt): the main site's own map of each live book and tool
 - Each volume page lists its chapters; each chapter URL is /tomes/<volume>/<NNN-slug>/
 
 ## Volumes
@@ -75,7 +76,7 @@ for (const f of pages) {
     const t = cat.tomes.find((x) => x.slug === parts[1]), n = +parts[2].match(/^(\d+)-/)?.[1];
     graph.push({ '@type': 'Chapter', name: title.replace(/ · .*$/, ''), position: n, isPartOf: { '@type': 'Book', name: t.title, url: vurl(t.slug) } });
     const c = parts[1] === 'pattern-decoder' && cardByAt[rel];
-    if (c) graph.push({ '@type': 'DefinedTerm', name: c.t, inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'The Pattern Decoder' } });
+    if (c) graph.push({ '@type': 'DefinedTerm', name: c.t, ...(c.cat ? { description: `A pattern in the “${c.cat}” family of the Pattern Decoder.` } : {}), inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'The Pattern Decoder' } });
   } else if (rel === '/media/' && cdn) {
     for (const v of J('media.json').videos) { const up = gitDate('exports/' + v.src); graph.push({ '@type': 'VideoObject', name: v.title, contentUrl: `${cdn}/video/${v.src}`, thumbnailUrl: SITE + v.poster, ...(up ? { uploadDate: up } : {}) }); }
   }

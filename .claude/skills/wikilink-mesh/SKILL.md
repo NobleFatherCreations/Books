@@ -1,6 +1,6 @@
 ---
 name: wikilink-mesh
-description: Resolve [[concept]] and [[tactic-id]] wikilinks against content/index/registry.yaml, detect where Pattern Decoder, Sacred Divide and Rose Lotus material intersect, and update cross-ref-map.yaml. Use when linking concepts across volumes or checking for broken wikilinks.
+description: Link ideas across volumes and find where the Pattern Decoder, Sacred Divide and Rose Lotus material overlap. Use whenever the owner asks where else a concept appears, which books mention something, to connect or cross-reference chapters, or to check for broken links between books.
 ---
 
 # wikilink-mesh

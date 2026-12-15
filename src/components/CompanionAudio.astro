@@ -10,17 +10,3 @@ const ready = !!(one || cdn);
     <audio id="ca-a" controls preload="none"></audio>
   </>) : <span>Companion audio: standby (no track URL configured)</span>}
 </div>
-<script>
-  const bar = document.getElementById('companion-audio'), sel = document.getElementById('ca-sel') as HTMLSelectElement | null, au = document.getElementById('ca-a') as HTMLAudioElement | null;
-  if (bar && sel && au) {
-    const { one } = bar.dataset; let loaded = false;
-    if (one) { sel.hidden = true; au.src = one; }
-    const load = async () => {
-      if (loaded || one) return; loaded = true; sel.add(new Option('Choose a track', ''));
-      const pl = await (await fetch('/playlist.json')).json();
-      for (const t of pl.tracks) sel.add(new Option(`${t.title} (${Math.round(t.duration / 60)} min)`, t.url));
-    };
-    sel.addEventListener('focus', load); sel.addEventListener('pointerdown', load);
-    sel.addEventListener('change', () => { if (sel.value) { au.src = sel.value; au.play().catch(() => {}); } });
-  }
-</script>

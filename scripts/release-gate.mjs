@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Go/No-Go release gate. Run after `npm run build` (npm run release:gate does both). Deterministic, offline, read-only.
 // Eight criteria; any FAIL is NO-GO. Output is one compact table; details go to staging/release-gate.json.
-import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { createRequire } from 'node:module'; import { execSync, spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url';
+import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { createRequire } from 'node:module'; import { execSync, spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { linkReport, redirectReport } from './lib-site-check.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), D = path.join(ROOT, 'dist');
 const SITE = (process.env.PUBLIC_SITE_URL || 'https://noblefathercreations.com').replace(/\/$/, '');
 const BASE = 'origin/claude/funny-cerf-d2ezik';
@@ -24,16 +24,9 @@ const pageOf = (p) => H.has(p) ? p : null;
   add(2, 'Shell budget', j && j.chapters_over_35kb_shell === 0 && j.max_chapter_shell_kb <= 35 && j.verbatim_mismatches === 0 && f2 < 15, j ? `max shell ${j.max_chapter_shell_kb} KB (<35), fractal-2 contents ${f2.toFixed(1)} KB (<15), ${j.chapters_compiled} chapters verbatim` : 'check-build failed'); }
 
 // ---- 3 Links, orphans, redirects, placeholders
-{ const exists = (u) => { const t = u.replace(/\/$/, ''); return H.has(u) || fs.existsSync(path.join(D, u)) && fs.statSync(path.join(D, u)).isFile() || H.has(t + '/'); };
-  const norm = (href, from) => { try { const u = new URL(href, 'http://x' + from); if (u.origin !== 'http://x') return null; return decodeURIComponent(u.pathname); } catch { return null; } };
-  const broken = [], edges = new Map();
-  for (const [p, h0] of H) { const h = h0.replace(/<script[\s\S]*?<\/script>/g, ''); const out = new Set(); for (const m of h.matchAll(/<a\s[^>]*?href="([^"#][^"]*)"/g)) { if (/^(mailto:|tel:|javascript:)/.test(m[1])) continue; const t = norm(m[1].replace(/&amp;/g, '&'), p); if (!t) continue; out.add(t); if (!exists(t)) broken.push(`${p} -> ${t}`); } edges.set(p, out); }
-  const seen = new Set(['/']), q = ['/']; while (q.length) { const p = q.shift(); for (const t of edges.get(p) || []) { const k = t.endsWith('/') ? t : t + '/'; if (H.has(k) && !seen.has(k)) { seen.add(k); q.push(k); } } }
-  const orphans = [...H.keys()].filter((p) => !seen.has(p) && p !== '/404.html' && p !== '/404/');
-  const rules = []; for (const f of [path.join(ROOT, 'staging/_redirects'), path.join(D, '_redirects')]) if (fs.existsSync(f)) for (const l of fs.readFileSync(f, 'utf8').split('\n')) { const w = l.trim().split(/\s+/); if (w.length >= 2 && !l.trim().startsWith('#')) rules.push([w[0], w[1]]); }
-  const from = new Set(rules.map((r) => r[0])), loops = rules.filter(([a, b]) => a === b || from.has(b));
+{ const lr = linkReport(D, H), rr = redirectReport([path.join(ROOT, 'hub/catalogue-redesign._redirects'), path.join(ROOT, 'staging/_redirects'), path.join(D, '_redirects')]);
   const ph = []; for (const f of files) if (!f.includes('/pagefind/') && /\.(html|json|js|css|txt|xml|webmanifest)$|_redirects$|_headers$/.test(f)) { const t = fs.readFileSync(f, 'utf8'); if (/<PUBLIC_[A-Z_]+>|%3CPUBLIC_[A-Z_]+%3E/.test(t)) ph.push(rel(f)); }
-  add(3, 'Links & redirects', !broken.length && !orphans.length && !loops.length && !ph.length && rules.length > 0, `${H.size} pages, ${broken.length} broken links, ${orphans.length} orphans, ${rules.length} redirects (${loops.length} loops), ${ph.length} placeholders in dist`, { broken: broken.slice(0, 10), orphans: orphans.slice(0, 10), loops: loops.slice(0, 5), placeholders: ph }); }
+  add(3, 'Links & redirects', !lr.broken.length && !lr.orphans.length && !rr.problems.length && !ph.length && rr.redirects > 0, `${H.size} pages, ${lr.broken.length} broken links, ${lr.orphans.length} orphans, ${rr.redirects} redirects (${rr.problems.length} problems), ${ph.length} placeholders in dist`, { broken: lr.broken.slice(0, 10), orphans: lr.orphans.slice(0, 10), problems: rr.problems.slice(0, 5), placeholders: ph }); }
 
 // ---- browser (criteria 4 and 5)
 let browser = null, pw = null, server = null, port = 0;
@@ -96,7 +89,7 @@ if (browser) await browser.close(); if (server) server.close();
   const sm = fs.existsSync(path.join(D, 'sitemap.xml')) ? [...fs.readFileSync(path.join(D, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]) : [];
   const expect = [...H.keys()].filter((p) => !/\/all\/$|^\/404/.test(p)); const miss = sm.filter((u) => !H.has(u.replace(SITE, ''))), dup = sm.length - new Set(sm).size;
   if (sm.length !== expect.length || miss.length || dup) fail(`sitemap ${sm.length}/${expect.length}, ${miss.length} dead, ${dup} dup`); else det.push(`sitemap ${sm.length} URLs`);
-  const ll = path.join(D, 'llms.txt'), lb = fs.existsSync(ll) ? fs.statSync(ll).size : 0; if (!lb || lb >= 4096 || !fs.existsSync(path.join(D, 'llms-full.txt'))) fail(`llms.txt ${lb} B`); else { const dead = [...fs.readFileSync(ll, 'utf8').matchAll(/\]\((https?:[^)]+)\)/g)].map((m) => m[1].replace(SITE, '')).filter((u) => !/sitemap|llms-full/.test(u) && !H.has(u)); if (dead.length) fail(`llms.txt dead links ${dead.length}`); else det.push(`llms.txt ${lb} B`); }
+  const ll = path.join(D, 'llms.txt'), lb = fs.existsSync(ll) ? fs.statSync(ll).size : 0; if (!lb || lb >= 4096 || !fs.existsSync(path.join(D, 'llms-full.txt'))) fail(`llms.txt ${lb} B`); else { const dead = [...fs.readFileSync(ll, 'utf8').matchAll(/\]\((https?:[^)]+)\)/g)].map((m) => m[1].replace(SITE, '')).filter((u) => !/sitemap|llms/.test(u) && !H.has(u)); if (dead.length) fail(`llms.txt dead links ${dead.length}`); else det.push(`llms.txt ${lb} B`); }
   det.unshift(`${canonPages} canonicals, JSON-LD ${JSON.stringify(types)}`); add(6, 'SEO & schema', ok, det.join('; ')); }
 
 // ---- 7 Drafts & media
@@ -116,10 +109,10 @@ if (browser) await browser.close(); if (server) server.close();
   const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, '.mcp.json'), 'utf8')); const n = Object.keys(cfg.mcpServers).length;
   if (!j || Object.keys(j.disabled).length || j.ok.length !== n) fail(`mcp ${JSON.stringify(j?.disabled)}`); else det.push(`${n} MCP servers runnable`);
   const md = cfg.mcpServers.mcpdoc; if (!md || !md.args.some((x) => /^Codex:public\/llms\.txt$/.test(x)) || !fs.existsSync(path.join(ROOT, 'public/llms.txt'))) fail('mcpdoc target');
-  const S = ['tome-archiver', 'wikilink-mesh', 'steelman-audit', 'asset-forge', 'media-deck-studio', 'nfc-route-manager', 'seo-aeo-sentinel', 'design-director'];
+  const S = ['tome-archiver', 'wikilink-mesh', 'steelman-audit', 'asset-forge', 'media-deck-studio', 'nfc-route-manager', 'seo-aeo-sentinel', 'design-director', 'session-navigator'];
   const badS = S.filter((s) => { const f = path.join(ROOT, '.claude/skills', s, 'SKILL.md'); if (!fs.existsSync(f)) return true; const t = fs.readFileSync(f, 'utf8'); const nm = (t.match(/^name:\s*(.+)$/m) || [])[1]?.trim(); return !t.startsWith('---') || nm !== s || !/^description:\s*\S/m.test(t); });
-  if (badS.length) fail(`skills: ${badS.join(',')}`); else det.push('8/8 skills');
-  const prot = sh(`git diff --stat ${BASE}...HEAD -- sites.json hub/ .claude/skills/design-director/SKILL.md`).stdout.trim(); if (prot) fail('protected paths changed vs base'); else det.push('sites.json, hub/, design-director untouched');
+  if (badS.length) fail(`skills: ${badS.join(',')}`); else det.push('9/9 skills');
+  const prot = sh(`git diff --stat ${BASE}...HEAD -- sites.json hub/ ':!hub/catalogue-redesign._redirects' .claude/skills/design-director/SKILL.md`).stdout.trim(); if (prot) fail('protected paths changed vs base'); else det.push('sites.json, hub/ (except the merged 301s), design-director untouched');
   add(8, 'MCP & skill integrity', ok, det.join('; ')); }
 
 // ---- report

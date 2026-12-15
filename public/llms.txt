@@ -5,6 +5,7 @@
 ## Where to start
 - [Full framework and tactic summary](https://noblefathercreations.com/llms-full.txt): volumes, tactic families, cross-volume concepts
 - [Sitemap](https://noblefathercreations.com/sitemap.xml): every chapter URL
+- [Live books](https://noblefathercreations.com/llms.txt): the main site's own map of each live book and tool
 - Each volume page lists its chapters; each chapter URL is /tomes/<volume>/<NNN-slug>/
 
 ## Volumes

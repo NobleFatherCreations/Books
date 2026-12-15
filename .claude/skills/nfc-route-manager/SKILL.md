@@ -1,6 +1,6 @@
 ---
 name: nfc-route-manager
-description: Map physical NFC chip IDs to permanent /nfc/<id> redirects in the Netlify _redirects file, with fallback routing. Use when issuing a chip, retargeting a keepsake, or auditing NFC routes.
+description: Maintain permanent /nfc/<id> links for physical keepsakes. Use only when the owner asks to issue, change or check an NFC tag or keepsake link, and never build new NFC features unprompted.
 ---
 
 # nfc-route-manager

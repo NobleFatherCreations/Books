@@ -1,6 +1,6 @@
 ---
 name: media-deck-studio
-description: Manage hyperframes HTML-to-MP4 vertical decks, poster compression, transcripts, and persistent View-Transition album audio bindings. Use when building, re-rendering or embedding the TikTok decks or any video.
+description: Handle videos, short clips, audio players and posters. Use whenever the owner says add a video, add music or audio, make a TikTok clip, update the video page, the player is not working, or host media on Cloudflare R2.
 ---
 
 # media-deck-studio

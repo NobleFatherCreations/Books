@@ -1,6 +1,6 @@
 ---
 name: seo-aeo-sentinel
-description: Validate canonical URLs, sitemaps, llms.txt and JSON-LD (Book, DefinedTerm, VideoObject, AudioObject) against sites.json, and find orphan pages. Use before a deploy, after adding pages, or when asked for an SEO/AEO or structured-data check.
+description: Check how the site appears to Google and to AI assistants, covering canonical links, the sitemap, llms.txt and structured data. Use whenever the owner says check search, can people find this, is Google indexing it, will AI cite it, or before any deploy.
 ---
 
 # seo-aeo-sentinel

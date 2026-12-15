@@ -10,20 +10,4 @@ const { terms = [] } = Astro.props as { terms?: string[] };
     <p class="meta" style="margin-top:16px">A grounding step</p><p id="card-g"></p>
     <p style="margin-top:16px"><a id="card-link" href="#">Read the full entry</a></p>
   </dialog>
-  <script>
-    let data: Promise<Record<string, any>> | null = null;
-    const set = (id: string, v: string) => (document.getElementById(id)!.textContent = v || '');
-    document.addEventListener('click', async (e) => {
-      const dlg = document.getElementById('card-dlg') as HTMLDialogElement | null; if (!dlg) return;
-      const el = e.target as HTMLElement, b = el.closest('.term') as HTMLElement | null;
-      if (b) {
-        const id = b.dataset.term!; data ||= fetch('/cards.json').then((r) => r.json());
-        const c = (await data)[id]; if (!c) return;
-        set('card-t', c[0]); set('card-cat', c[1]); set('card-g', c[3] || 'No grounding step recorded for this entry.');
-        const ul = document.getElementById('card-ind')!; ul.textContent = ''; for (const i of c[2]) { const li = document.createElement('li'); li.textContent = i; ul.append(li); }
-        const [tm, ch] = id.split('/'); (document.getElementById('card-link') as HTMLAnchorElement).href = `/tomes/${tm}/${ch}/`;
-        dlg.showModal();
-      } else if (el.id === 'card-close' || el === dlg) dlg.close();
-    });
-  </script>
 </>)}

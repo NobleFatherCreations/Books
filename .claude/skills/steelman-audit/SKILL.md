@@ -1,6 +1,6 @@
 ---
 name: steelman-audit
-description: Verbatim prose audit. Proves before_words === after_words using paragraph hashes in prose-lock.json, checks broken anchors, and fails if any prose changed without explicit approval. Use before every commit or deploy that touches a book, a tome, or the build scripts.
+description: Prove no author prose changed using paragraph hashes. Use before every commit or deploy and whenever the owner says check my words are untouched, did anything change in the books, is the text still exactly mine, or after any edit, extraction, build or script change that touches a book.
 ---
 
 # steelman-audit

@@ -20,7 +20,3 @@ const n = from.length + to.length;
     </details>
   </aside>
 )}
-<script>
-  const fold = () => { if (innerWidth < 1120) document.querySelectorAll<HTMLDetailsElement>('[data-bridge]').forEach((d) => (d.open = false)); };
-  document.addEventListener('astro:page-load', fold); fold();
-</script>

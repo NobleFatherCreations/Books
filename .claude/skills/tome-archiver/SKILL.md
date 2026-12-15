@@ -1,6 +1,6 @@
 ---
 name: tome-archiver
-description: Archive or re-archive a book/tome into /content/tomes/<tome-slug>/ with the standard YAML frontmatter, then refresh llms.txt and sitemap.xml. Use when adding a tome or chapter, or when asked to archive, extract or index a book.
+description: Add, extract, re-extract or index a book or chapter into content/tomes with its frontmatter, then refresh llms.txt and the sitemap. Use whenever the owner says add this book, import this chapter, update the text of a book, re-index the library, or pull a new draft into the site, even without naming any tool.
 ---
 
 # tome-archiver
