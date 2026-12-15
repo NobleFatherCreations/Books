@@ -337,3 +337,15 @@ title "Reading", no-JS weather.gov, Keep a copy keyboard and drag, 200% zoom no 
 CLS <= 0.001, fonts 149-167 KB. Screenshots read: phone light/dark (cover, chapter x2, safety, longest page),
 desktop light/dark (cover, chapter), Discreet light/dark.
 Open: the dark cover photograph sits on a black desk, not the blue carbon; new art would need credits (ask first).
+
+## Round 5 (2026-12-15): Gate 3 critic, first verdict and fixes
+
+One fresh critic (Awwwards rubric, screenshots only): Visual Surprise 5, Typographic Drama 6, Tactile Materiality 6,
+Motion Craft 6 (motion judged from description + frames). Floors: AA PASS; 44px FAIL (byline 43px); 200% zoom FAIL
+(a test artefact, see FIX-LOG 29); frightened-worker: help in 5 s PASS, Discreet dull PASS, "draws attention across a
+room" FAIL (a vivid yellow or blue page is loud; Discreet is the answer for that reader and is one tap away).
+Verdict: no. Main fault: "a new palette and new fonts on the old template".
+Fixed (FIX-LOG 29-35): chapter head as a printed form with captioned fields and ruled question lines; desktop margin
+column; cover as a form slip on the desk photo; photos blended onto the desk; carbon copy clears the bar and looks
+carbon; tape off the text; blue ghost; byline 44px; 911 leads, 988 outlined; short-screen stub; Discreet closes tray.
+Checks after: fault PASS, generic PASS, axe clean 6x2, interactions unchanged, targets<44 none, zoom 640x400 no overflow.

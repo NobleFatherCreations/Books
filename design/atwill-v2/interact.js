@@ -39,7 +39,7 @@ c=await b.newContext({viewport:{width:390,height:844},javaScriptEnabled:false});
 log('nojs leave href',await p.locator('.bar .leave').getAttribute('href'));
 const t=p.locator('.blk-try').first();await t.scrollIntoViewIfNeeded();await p.screenshot({path:O+'nojs-try.png'});
 await p.goto('http://localhost:8766/atwill/documentation-starting-today.html').catch(()=>{});await c.close();
-// 7 200% zoom ~ 195px wide viewport
-c=await b.newContext({viewport:{width:640,height:800},deviceScaleFactor:1});p=await c.newPage();await p.goto(U);await p.evaluate(()=>document.body.style.zoom='2');await p.waitForTimeout(300);
+// 7 real 200% browser zoom on a 1280x800 laptop = a 640x400 CSS viewport (body.style.zoom skipped the media queries: FIX-LOG 29)
+c=await b.newContext({viewport:{width:640,height:400},deviceScaleFactor:2});p=await c.newPage();await p.goto(U);await p.waitForTimeout(300);
 log('zoom200 overflow',await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth));await p.screenshot({path:O+'zoom200.png'});
 await b.close()})();

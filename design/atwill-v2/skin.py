@@ -47,7 +47,7 @@ BOOK = {
 # deep-blue inked sheets edged in canary; the ink is warm paper white. Neither theme is an inversion of the other.
 LIGHT = {"bg": "#ecd987", "sheet": "#fffdf4", "fg": "#1b2780", "fg2": "#3d4688", "line": "#b9a65a", "acc": "#1e3bb8",
          "on-acc": "#ffffff", "carbon": "#e3e8fa", "carbon-line": "#b3bfec", "canary": "#f7e68c", "canary-soft": "#fff6c9",
-         "on-canary": "#141a55", "ghost": "rgba(27,39,128,.28)", "safe": "#b3261e", "safebg": "#fbeceb", "leave": "#b3261e",
+         "on-canary": "#141a55", "ghost": "#97a3e4", "safe": "#b3261e", "safebg": "#fbeceb", "leave": "#b3261e",
          "leave-h": "#921d17", "grey": "#d9d2b0"}
 DARK = {"bg": "#13228a", "sheet": "#0b1458", "fg": "#f4ecd0", "fg2": "#d6cfae", "line": "#3a50c4", "acc": "#ffe27a",
         "on-acc": "#0b1458", "carbon": "#1a2c9e", "carbon-line": "#4a5fd0", "canary": "#e8d26a", "canary-soft": "#16247a",
@@ -171,7 +171,7 @@ background:var(--sheet);color:var(--fg);font:650 1rem/1.2 var(--sans);text-align
 .tray button:only-child{margin:0}
 .tray [data-discreet]{margin-top:10px!important}.tray [data-discreet]::after{border-radius:3px!important}
 .tray [data-discreet][aria-pressed=true]::after{background:currentColor;box-shadow:inset 0 0 0 3px var(--grey)}
-@media (max-width:359px){.bar .leave{min-width:80px;padding:0 12px}.stub{left:96px}.stub>a,.stub>details>summary{font-size:.6875rem}}
+@media (max-height:480px) and (min-width:360px){:root{--stub-h:48px}.stub>a,.stub>details>summary{flex-direction:row;gap:8px}.stub i{width:20px;height:20px}}@media (max-width:359px){.bar .leave{min-width:80px;padding:0 12px}.stub{left:96px}.stub>a,.stub>details>summary{font-size:.6875rem}}
 @media (max-width:299px){body{padding-bottom:calc(var(--stub-h)*2 + 36px)}body::after{height:calc(var(--stub-h)*2 + 24px)}.bar .leave{right:4px;left:4px;min-width:0}.stub{left:4px;right:4px;bottom:calc(var(--stub-h) + 14px + env(safe-area-inset-bottom))}.stub>a,.stub>details>summary{font-size:0;gap:0;min-width:0}.stub i{width:24px;height:24px}}
 .tray button::after{content:"";margin-left:auto;width:20px;height:20px;border:2px solid currentColor;border-radius:50%}
 .tray button[aria-pressed=true]::after{background:currentColor;box-shadow:inset 0 0 0 3px var(--sheet)}
@@ -186,7 +186,7 @@ transition:none!important;font:900 13px/1 var(--sans)!important;letter-spacing:.
 .nf-close{font-size:0!important;min-width:44px!important;min-height:44px!important}.nf-close::before{content:"";display:block;width:20px;height:20px;margin:auto;background:currentColor;%M_X%}
 .nf-veil,.nf-veil.nf-veil-out{opacity:0!important;animation:none!important;transition:none!important}
 ::view-transition-old(root),::view-transition-new(root){animation:none!important}
-.prog{height:4px!important}.prog i{background:repeating-linear-gradient(90deg,var(--acc) 0 9px,transparent 9px 13px)!important}
+.prog{height:7px!important;background:var(--bg);box-shadow:0 1px 0 var(--line)}.prog i{display:block;height:4px!important;margin-top:1px}.prog i{background:repeating-linear-gradient(90deg,var(--acc) 0 9px,transparent 9px 13px)!important}
 /* ---------------------------------------------------------------- the head: the top sheet, struck in heavy type */
 .sky{position:relative;background:var(--bg);color:var(--fg);padding:16px 20px 0}
 .sky .in,.wrap{max-width:var(--col);margin:0 auto;position:relative}
@@ -398,7 +398,50 @@ footer .wrap{background:var(--sheet);padding:28px 20px 24px;max-width:calc(var(-
 footer .help{border-left:4px solid var(--safe);padding:6px 0 6px 12px;color:var(--fg)}
 /* the stub on a wide screen: a tear-off, not a toolbar */
 @media (min-width:900px){.stub{right:auto;width:440px}}
-html:has([data-discreet][aria-pressed=true]){background-image:none;--hl:transparent}html:has([data-discreet][aria-pressed=true]){--bg:#ffffff;--sheet:#ffffff;--fg:#222222;--fg2:#555555;--line:#dddddd;--acc:#2a4f8f;--on-acc:#fff;--carbon:#f2f2f2;--carbon-line:#ccc;--canary:#eeeeee;--canary-soft:#f6f6f6;--on-canary:#222;--ghost:transparent;--grey:#ddd;background-color:#fff}@media (prefers-color-scheme:dark){html:has([data-discreet][aria-pressed=true]){--bg:#1e1e1e;--sheet:#1e1e1e;--fg:#dddddd;--fg2:#aaaaaa;--line:#3a3a3a;--acc:#9db4d6;--on-acc:#1e1e1e;--carbon:#2a2a2a;--carbon-line:#444;--canary:#333333;--canary-soft:#262626;--on-canary:#dddddd;--grey:#3a3a3a;background-color:#1e1e1e}}html:has([data-discreet][aria-pressed=true]) body{background:none}html:has([data-discreet][aria-pressed=true]) :is(article .aw-sec,.short,.path>li){background-image:none!important;border:0!important;box-shadow:none!important}html:has([data-discreet][aria-pressed=true]) :is(.q,.hero .sub){font-family:var(--body)}html:has([data-discreet][aria-pressed=true]) .stub::before{box-shadow:none}
+/* ---- round 5 (Gate 3 critic): the chapter head IS a printed form, not a header with a card under it ---- */
+.sky .in{background:var(--sheet);border:2px solid var(--fg);border-top-width:10px;padding:14px 16px 16px;box-shadow:7px 7px 0 -2px var(--sheet),7px 7px 0 0 var(--fg)}
+.sky .in::after{display:none}
+.sky .in>:is(.loc,h1,.q,.by){position:relative;margin:0;padding:22px 0 10px;border-bottom:1px solid var(--fg)}
+.sky .in>:is(.loc,h1,.q,.by)::before{position:absolute;left:0;top:4px;font:650 .8125rem/1 var(--sans);color:var(--fg2);letter-spacing:0;text-shadow:none;text-transform:none}
+.sky .in>.loc{padding-top:22px}.sky .in>.loc::before{content:"Filed under"}
+.sky .in>h1{padding-top:26px}.sky .in>h1::before{content:"Subject";font-size:.8125rem}
+.sky .in>.q{padding-top:24px;line-height:28px!important;background:repeating-linear-gradient(transparent 0 27px,var(--line) 27px 28px) 0 24px/100% calc(100% - 34px) no-repeat}
+.sky .in>.q::before{content:"Your question, in your words"}.sky .in>.q{border-bottom:0!important;padding-bottom:0!important;background-size:100% calc(100% - 24px)!important}
+.sky .in>.by{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:0;padding:0;border-bottom:0}.sky .in>.by>span:first-child{grid-column:1 / -1;border-right:0;border-bottom:1px solid var(--line)}
+.sky .in>.by::before{content:none}
+.sky .in>.by>span{padding:6px 12px 6px 0;border-right:1px solid var(--line)}.sky .in>.by>span:last-child{border-right:0;padding-left:12px}
+.sky .in>.hrow{margin-top:6px}
+.aw-crisis .sky .in>.q{background:none}.aw-crisis .sky .in>.loc,.aw-crisis .sky .in>.by{display:none!important}.aw-crisis .sky .in{padding-bottom:4px}.aw-crisis .sky .in>.q{border-bottom:0;padding-bottom:4px}.aw-crisis .callnow{margin-top:16px}
+@media (prefers-color-scheme:dark){.sky .in{border-color:var(--canary);box-shadow:7px 7px 0 -2px var(--sheet),7px 7px 0 0 var(--canary)}.sky .in>:is(.loc,h1,.q){border-bottom-color:var(--line)}}
+@media (min-width:1100px){
+ .sky .in{max-width:66rem;display:grid;grid-template-columns:minmax(0,1fr) 15rem;column-gap:28px;padding:18px 28px 20px}
+ .sky .in>h1{grid-column:1;grid-row:1 / span 2;font-size:clamp(4.5rem,2rem + 4.6vw,7.25rem)!important;line-height:.88!important;border-bottom:0;align-self:start}
+ .sky .in>.loc{grid-column:2;grid-row:1}
+ .sky .in>.by{grid-column:2;grid-row:2;grid-template-columns:1fr;align-self:start}.sky .in>.by>span{border-right:0;border-bottom:1px solid var(--line)}
+ .sky .in>.q{grid-column:1 / -1;grid-row:3;font-size:1.4rem!important;line-height:32px!important;background:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px) 0 24px/100% calc(100% - 34px) no-repeat}
+ .sky .in>.hrow{grid-column:1 / -1}
+ .sky .in>.by>span:last-child{padding-left:0}.sky .in>.q{max-width:none}
+ .hero .in{display:block!important;max-width:38rem!important;margin:12vh 0 0 6vw!important;padding:18px 28px 24px!important}
+ .hero .in>h1{font-size:clamp(5.25rem,3rem + 6vw,9.5rem)!important;line-height:.86!important;border-bottom:1px solid var(--fg)!important}
+}
+html:has([data-discreet][aria-pressed=true]) .sky .in{border:0;box-shadow:none;background:none;padding:0}
+html:has([data-discreet][aria-pressed=true]) .sky .in>:is(.loc,h1,.q,.by){border:0;background:none}
+html:has([data-discreet][aria-pressed=true]) .sky .in>:is(.loc,h1,.q)::before{content:none}
+/* 3 the photographs sit on THIS desk: multiply onto the canary in light, a blue duotone in dark */
+.plate-hero,.plate{background:var(--bg)}
+@media (prefers-color-scheme:light){:is(.plate-hero,.plate) img{mix-blend-mode:multiply}}
+@media (prefers-color-scheme:dark){:is(.plate-hero,.plate) img{mix-blend-mode:luminosity;opacity:.92}}
+html:has([data-discreet][aria-pressed=true]) :is(.plate-hero,.plate) img{mix-blend-mode:normal;opacity:1}
+/* 4 the copy looks carbon: grain, smudged blue type */
+.aw-under{background:var(--carbon) url(/atwill/art/grain-l.png) 0 0/192px}
+.aw-under .aw-ghost{text-shadow:.5px .35px 0 currentColor,0 0 .7px currentColor}
+/* small: 44px byline target */
+.by a{display:inline-block;min-height:44px;line-height:44px;margin-block:-12px}
+/* safety page: 911 leads, 988 rows outlined */
+.aw-crisis .callnow li:first-child a{min-height:84px}.aw-crisis .callnow li:first-child b{font-size:2.4rem}
+.aw-crisis .callnow li+li a{background:var(--sheet);color:var(--safe);border:2px solid var(--leave)}
+@media (prefers-color-scheme:dark){.aw-crisis .callnow li+li a{color:#ffd6d1}}
+html:has([data-discreet][aria-pressed=true]){background-image:none;--hl:transparent}html:has([data-discreet][aria-pressed=true]){--bg:#ffffff;--sheet:#ffffff;--fg:#222222;--fg2:#555555;--line:#dddddd;--acc:#2a4f8f;--on-acc:#fff;--carbon:#f2f2f2;--carbon-line:#ccc;--canary:#eeeeee;--canary-soft:#f6f6f6;--on-canary:#222;--ghost:transparent;--grey:#ddd;background-color:#fff}@media (prefers-color-scheme:dark){html:has([data-discreet][aria-pressed=true]){--bg:#1e1e1e;--sheet:#1e1e1e;--fg:#dddddd;--fg2:#aaaaaa;--line:#3a3a3a;--acc:#9db4d6;--on-acc:#1e1e1e;--carbon:#2a2a2a;--carbon-line:#444;--canary:#333333;--canary-soft:#262626;--on-canary:#dddddd;--grey:#3a3a3a;background-color:#1e1e1e}}html:has([data-discreet][aria-pressed=true]) body{background:none}html:has([data-discreet][aria-pressed=true]) :is(article .aw-sec,.short,.path>li){background-image:none!important;border:0!important;box-shadow:none!important}html:has([data-discreet][aria-pressed=true]) :is(.q,.hero .sub){font-family:var(--body)}html:has([data-discreet][aria-pressed=true]) .stub::before{box-shadow:none}html:has([data-discreet][aria-pressed=true]) .nf-seal{color:var(--fg2)!important;border-color:var(--line)!important}
 html:has([data-discreet][aria-pressed=true]) :is(article .aw-sec,footer .wrap){box-shadow:none!important;-webkit-mask:none;mask:none}
 html:has([data-discreet][aria-pressed=true]) article .aw-sec>h2::before{display:none}
 html:has([data-discreet][aria-pressed=true]) :is(.aw-b,.dv-copy,form.find button,footer .disc){box-shadow:none!important}
@@ -544,6 +587,8 @@ kept=[].map.call(ins,function(x){return x.value});if(!kept.join(''))return rest(
 r.textContent='Undo clear';r.setAttribute('aria-label','Undo clear');say('Sheet cleared. Undo clear brings it back for ten seconds.');r._u=setTimeout(rest,10000)};a.appendChild(r);
 sh.appendChild(a)});
 /* Escape closes the Read tray and puts focus back on its tab (the shell still counts it toward Escape-twice-to-leave) */
+/* Discreet closes its own tray so nothing is left open over the text; focus returns to View */
+D.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.tray [data-discreet]');if(!t)return;var d=t.closest('details');setTimeout(function(){if(d){d.open=false;d.querySelector('summary').focus()}},120)});
 D.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var d=D.querySelector('.stub details[open]');if(d){d.open=false;d.querySelector('summary').focus()}});
 /* Keep a copy. The "Try this" block becomes a top sheet over its carbon: drag the tab up (or press it) and the sheet
    slides the carbon out from under it; that is the reader's copy, stamped with today's date, with a Copy button. Nothing stored. */
@@ -563,7 +608,7 @@ var lift=D.createElement('button');lift.type='button';lift.className='aw-lift';l
 top.appendChild(lift);bk.classList.add('aw-kc');var slot=D.createElement('div');slot.className='aw-slot';var inner=D.createElement('div');inner.appendChild(under);slot.appendChild(inner);
 bk.appendChild(top);bk.appendChild(slot);under.inert=true;var open=false,drag=null;
 function set(o){open=o;bk.classList.toggle('aw-open',o);lift.setAttribute('aria-expanded',String(o));under.inert=!o;lift.textContent=o?'Put the copy back':'Keep a copy';
-inner.style.height='';under.style.transform='';if(o)say('Your copy is showing, stamped with today’s date.')}
+inner.style.height='';under.style.transform='';if(o)setTimeout(function(){var st=D.querySelector('.stub'),lim=innerHeight-(st?st.offsetHeight+24:24),r=bk.getBoundingClientRect();if(r.bottom>lim)scrollBy({top:Math.min(r.bottom-lim,r.top-72),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})},320);if(o)say('Your copy is showing, stamped with today’s date.')}
 lift.addEventListener('click',function(e){if(drag&&drag.moved){e.preventDefault();return}set(!open)});
 /* pull the copy down with a finger: the slot follows, release past a third or on a flick and it stays out */
 function rb(o,d){return o*d*.55/(d+.55*Math.abs(o))}
