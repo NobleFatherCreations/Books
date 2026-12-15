@@ -45,6 +45,8 @@ def chrome_parts():
     js = js.replace(old_end, "    }\n  },true);\n  // bookmark ribbon")
     return css, js
 
+DOCK = '<div class="dock" id="dock" role="toolbar" aria-label="Page controls"><button class="ico sw" id="sound-btn" type="button" aria-label="Sound" aria-pressed="false" title="Sound on or off (off until you turn it on)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><g class="on"><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></g><g class="off"><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></g></svg><span class="ico-w">Sound</span></button><button class="ico sw" id="still-btn" type="button" aria-label="Motion" aria-pressed="true" title="Moving effects on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="on"><path d="M12 3l1.8 4.9L19 9.7l-4.2 3.2 1.4 5.1L12 15.2 7.8 18l1.4-5.1L5 9.7l5.2-1.8z"/></g><g class="off"><circle cx="12" cy="12" r="9"/><line x1="10" x2="10" y1="15" y2="9"/><line x1="14" x2="14" y1="15" y2="9"/></g></svg><span class="ico-w">Motion</span></button><button class="ico sw" id="theme-btn" type="button" aria-label="Atmosphere: Obsidian" title="Atmosphere: Obsidian, Dusk or Warm Parchment (this visit only)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg><span class="ico-w">Atmosphere</span></button><button class="ico sw" id="calm-btn" type="button" aria-label="Calm mode" aria-pressed="false" title="Calm mode: no motion, no sound, fewer decorations, one next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg><span class="ico-w">Calm</span></button><a class="leave" href="https://www.google.com/search?q=weather" data-leave aria-label="Leave now" title="Leave this site now (or press Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg><span class="ico-w">Leave now</span></a></div>'
+
 ONPAGE = [("#welcome", "Where to go"), ("#start-here", "Start here"), ("#library", "The Library"), ("/playbook", "The Pattern Decoder"), ("/shadowroot", "The Root"),
           ("#music", "The Listening Room"), ("#art", "The Portals"), ("#guide", "NFC guide"), ("#about", "Who made this"), ("#support", "Support the work"), ("/topics", "Topics A to Z")]
 
@@ -141,7 +143,7 @@ def main():
     fmt = lambda s: f"{s // 60}:{s % 60:02d}"
 
     def book_li(b, eager=False):
-        return (f'<li><a class="bk" href="/{b["slug"]}"><span class="cov" style="aspect-ratio:{b["w"]}/{b["h"]}"><img src="{b["img"]}" width="{b["w"]}" height="{b["h"]}" '
+        return (f'<li data-shelf="{b["shelf"]}" data-q="{E((b["title"] + " " + b["line"]).lower())}"><a class="bk" href="/{b["slug"]}"><span class="cov" style="aspect-ratio:{b["w"]}/{b["h"]}"><img src="{b["img"]}" width="{b["w"]}" height="{b["h"]}" '
                 f'alt="" loading="{"eager" if eager else "lazy"}" decoding="async"><span class="glint" aria-hidden="true"></span></span><b>{E(b["title"])}</b><small>{E(b["line"])}</small></a></li>')
 
     def tint(sid):
@@ -157,6 +159,7 @@ def main():
         f'<div class="shelf" id="shelf-{s["id"]}" style="--tint:{tint(s["id"])}"><div><h3>{E(s["name"])}</h3><svg class="rule" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 C40 3 80 8 120 5 S180 3 198 6"/></svg><p class="why">{E(s["why"])}</p></div>'
         f'<ul class="books" aria-label="{E(s["name"])}">' + "".join(book_li(b) for b in d["books"] if b["shelf"] == s["id"]) + "</ul></div>"
         for s in d["shelves"])
+    catbtns = "".join(f'<button class="cat" type="button" data-cat="{s["id"]}" aria-pressed="false">{E(s["name"])}</button>' for s in d["shelves"]) + '<button class="cat" type="button" data-cat="bigger" aria-pressed="false">The bigger picture</button>'
     bigger = "".join(book_li(b) for b in d["books"] if b["shelf"] == "bigger")
     spines = "".join(f'<i style="background-image:url({b["img"]})"></i>' for b in d["books"] if b["shelf"] == "bigger")
     chips = "".join(f'<button class="chip" type="button" data-s="{s["id"]}" aria-pressed="false">{E(s["label"])}</button>' for s in d["situations"])
@@ -191,6 +194,8 @@ def main():
     ab_title, ab_body = AB.blocks()
     ab_body = ab_body.replace("{WORDMARK}", AB.WORDMARK.format(w=wm.width, h=wm.height))
     ab_social = "".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener me"><b>{E(n)}</b> <span>{E(h)}</span></a></li>' for n, u, h in AB.SOCIAL)
+    _cut = [m.end() for m in re.finditer(r"</p>", ab_body)][3]
+    ab_body = ab_body[:_cut] + '<details class="ab-more" id="about-more"><summary><span>Read the whole story</span></summary>' + ab_body[_cut:] + '</details>'
     about = (f'<section class="about" id="about" aria-labelledby="about-title" data-night="1"><div class="wrap"><article class="ab-col">'
              f'<p class="ab-eyebrow">Who made this</p><h2 id="about-title">{E(ab_title)}</h2><div class="ab-body">{ab_body}</div>'
              f'<nav class="ab-social" aria-label="Shae Stovell elsewhere"><ul>{ab_social}</ul></nav>'
@@ -234,13 +239,12 @@ def main():
     body = f"""<a class="skip" href="#main">Skip to the books</a>
 <header class="top"><div class="wrap"><a class="brand" href="/">Noble Father</a>
 <nav class="nav" aria-label="Sections"><span class="pill" aria-hidden="true"></span>{navhtml}</nav>
-<div class="top-actions"><button class="ico sw" id="sound-btn" type="button" aria-label="Sound" aria-pressed="false" title="Sound on or off (off until you turn it on)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><g class="on"><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></g><g class="off"><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></g></svg><span class="ico-w">Sound</span></button><button class="ico sw" id="still-btn" type="button" aria-label="Motion" aria-pressed="true" title="Moving effects on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="on"><path d="M12 3l1.8 4.9L19 9.7l-4.2 3.2 1.4 5.1L12 15.2 7.8 18l1.4-5.1L5 9.7l5.2-1.8z"/></g><g class="off"><circle cx="12" cy="12" r="9"/><line x1="10" x2="10" y1="15" y2="9"/><line x1="14" x2="14" y1="15" y2="9"/></g></svg><span class="ico-w">Motion</span></button><button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></svg><span class="menu-w">Menu</span></button>
-<a class="leave" href="https://www.google.com/search?q=weather" data-leave title="Leave this site now (or press Esc twice)">Leave now</a></div></div><span class="progress" aria-hidden="true"><i></i></span></header>
-{nowbar}<div class="sheet" id="sheet" hidden><div class="sheet-panel" role="dialog" aria-modal="true" aria-label="Menu">{sheet_links}<button class="btn sheet-close" id="sheet-close" type="button">Close</button></div></div>
+</div><span class="progress" aria-hidden="true"><i></i></span></header>
+{nowbar}
 <div class="ribbon" aria-hidden="true"><div class="ribbon-track">{ribbon}</div></div>
 <main id="main">
 <section class="doors" id="welcome" aria-labelledby="welcome-title"><span class="anchor" id="top"></span><div class="wrap">
-<div class="doors-head"><p class="eyebrow">Shae Stovell</p><h1 id="welcome-title">Noble Father Creations</h1><p class="tagline">Worn in the light. <span>Alive in the dark.</span></p></div>
+<div class="doors-head"><p class="eyebrow">Shae Stovell</p><h1 id="welcome-title">Noble Father Creations</h1><p class="tagline">Worn in the light. <span>Alive in the dark.</span></p><p class="doors-cta"><a class="btn solid" href="#start-here">Start here</a></p></div>
 <nav class="door-grid" aria-label="Where to go">{door_tiles}</nav>
 <div class="deck" aria-hidden="true">{deck}</div></div></section>
 <section class="hero" id="start-here" data-nav="books"><div class="wrap"><div>
@@ -257,8 +261,11 @@ def main():
 
 
 
+<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure></div></section>
+
 <section class="sec" id="library" data-nav="books"><div class="wrap">
 <div class="sec-head"><h2>The library</h2><p class="muted">Fourteen free books. Find the shelf that sounds like your life; each one opens straight to the first chapter.</p></div>
+<div class="lib-tools"><div class="strip" id="cat-strip" role="group" aria-label="Show books by shelf"><button class="cat" type="button" data-cat="all" aria-pressed="true">All</button>{catbtns}</div><label class="vh" for="lib-q">Search the books</label><input class="lib-q" id="lib-q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="Search the books" spellcheck="false"></div><p class="vh" id="lib-status" role="status"></p>
 {shelves}
 <div class="door" id="door" data-open><div class="door-head"><div class="spines" aria-hidden="true">{spines}</div>
 <div><h3>{E(d["bigger"]["name"])}</h3><p class="muted">{E(d["bigger"]["why"])}</p></div></div>
@@ -305,6 +312,7 @@ def main():
     ink = Image.new("RGBA", rgba.size, (58, 44, 26, 0)); ink.putalpha(rgba.getchannel("A")); ink.save(MEDIA / "signature-ink.png", optimize=True)
 
     body += chrome_html(() if show_music else ("music",))
+    body += DOCK
     chrome_css, chrome_js = chrome_parts()
     text = re.sub(r"<[^>]+>", " ", body) + json.dumps(client, ensure_ascii=False) + "Close the bigger picture Pause That song could not start"
     fontcss = subset_fonts(html.unescape(text))

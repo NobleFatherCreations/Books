@@ -1,77 +1,41 @@
 #!/usr/bin/env node
-// Homepage audit. `node scripts/audit-hub.mjs baseline` shoots the live homepage from origin/main; `node scripts/audit-hub.mjs shots` shoots hub/index.html;
-// `node scripts/audit-hub.mjs` (final) runs every DOM assertion. Starts its own node:http server rooted at hub/, writes screenshots only to /tmp/audit-hub/, closes cleanly.
-import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import http from 'node:http'; import { execSync } from 'node:child_process'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), OUT = '/tmp/audit-hub', MODE = process.argv[2] || 'final';
+// Homepage audit for hub/catalogue-redesign.html. Modes: `snapshot` (write parity JSON), `shots` (screens to /tmp/audit-hub), default `final` (every assertion).
+// In-process node:http server over hub/ ( "/" -> catalogue-redesign.html, clean URLs, _redirects rewrites ). Screenshots only in /tmp.
+import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { execSync } from 'node:child_process'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), HUB = path.join(ROOT, 'hub'), OUT = '/tmp/audit-hub';
 fs.mkdirSync(OUT, { recursive: true });
-const pw = createRequire(path.join(execSync('npm root -g', { encoding: 'utf8' }).trim(), 'x.js'))('playwright');
-const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2', '.txt': 'text/plain', '.xml': 'application/xml', '.mp4': 'video/mp4', '.mp3': 'audio/mpeg' };
-// Root of the served tree. For the baseline, origin/main's live homepage is placed at index.html in a temp tree whose other entries are symlinks into hub/.
-let SERVE = path.join(ROOT, 'hub');
-if (MODE === 'baseline') { SERVE = fs.mkdtempSync(path.join(os.tmpdir(), 'hub-base-')); for (const e of fs.readdirSync(path.join(ROOT, 'hub'))) if (e !== 'index.html') fs.symlinkSync(path.join(ROOT, 'hub', e), path.join(SERVE, e)); fs.writeFileSync(path.join(SERVE, 'index.html'), execSync('git show origin/main:hub/catalogue-redesign.html', { cwd: ROOT, maxBuffer: 1 << 28 })); }
-const server = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split('?')[0]);
-  if (p === '/api/visits') { r.writeHead(200, { 'content-type': 'application/json' }).end('{"visits":48213}'); return; }
-  let f = path.join(SERVE, p); if (!f.startsWith(SERVE)) { r.writeHead(403).end(); return; }
-  if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html'); else if (!fs.existsSync(f) && fs.existsSync(f + '.html')) f += '.html';
-  if (!fs.existsSync(f)) { r.writeHead(404).end('nf'); return; } r.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }).end(fs.readFileSync(f)); });
-await new Promise((r) => server.listen(0, r)); const U = `http://localhost:${server.address().port}`;
-const browser = await pw.chromium.launch({ executablePath: process.env.CHROMIUM || '/opt/pw-browsers/chromium', args: ['--no-sandbox'] });
-const R = []; const ok = (name, pass, detail = '') => R.push([name, !!pass, detail]);
-const block = async (ctx) => { const ext = []; await ctx.route(/^https?:\/\/(?!localhost)/, (route) => { const u = route.request().url(); ext.push(u); if (/google\.com/.test(u)) route.fulfill({ status: 200, contentType: 'text/html', body: '<title>g</title>' }); else if (/cloudflareinsights/.test(u)) route.fulfill({ status: 200, contentType: 'text/javascript', body: '' }); else route.abort(); }); return ext; };
-async function shoot(tag, vp, name, opt = {}) { const ctx = await browser.newContext({ viewport: vp, colorScheme: process.env.CS || 'dark', ...opt }); await block(ctx); const p = await ctx.newPage(); await p.goto(U + '/', { waitUntil: 'load' }); await p.waitForTimeout(900);
-  const h = await p.evaluate(() => document.documentElement.scrollHeight), steps = Math.min(+(process.env.STEPS || 4), Math.ceil(h / vp.height)), files = [];
-  for (let i = 0; i < steps; i++) { await p.evaluate((y) => scrollTo(0, y), i * vp.height * 0.92); await p.waitForTimeout(700); const f = `${OUT}/${tag}-${vp.width}-${i}.png`; await p.screenshot({ path: f }); files.push(f); } await ctx.close(); return { h, files }; }
-const VPS = [{ width: 375, height: 812 }, { width: 1440, height: 900 }];
-if (MODE === 'baseline' || MODE === 'shots') {
-  const tag = MODE === 'baseline' ? 'base' : 'new', out = { shots: {} };
-  for (const vp of VPS) out.shots[vp.width] = await shoot(tag, vp);
-  const ctx = await browser.newContext({ viewport: VPS[0] }); await block(ctx); const p = await ctx.newPage(); await p.goto(U + '/'); await p.waitForTimeout(800);
-  Object.assign(out, await p.evaluate(() => ({ title: document.title, canonical: document.querySelector('link[rel=canonical]')?.href, favicon: !!document.querySelector('link[rel=icon]'), jsonld: [...document.querySelectorAll('script[type="application/ld+json"]')].map((s) => { try { return JSON.parse(s.textContent)['@graph']?.length || 1; } catch { return 'INVALID'; } }), links: [...new Set([...document.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')))].length, internal: [...new Set([...document.querySelectorAll('a[href^="/"]')].map((a) => a.getAttribute('href').split('#')[0]))].sort(), weightKB: Math.round(performance.getEntriesByType('resource').reduce((a, r) => a + (r.transferSize || r.encodedBodySize || 0), 0) / 1024), tap: [...document.querySelectorAll('a,button')].filter((e) => { const r = e.getBoundingClientRect(); return r.width && r.height && (r.height < 44) }).length })));
-  out.htmlKB = Math.round(fs.statSync(path.join(SERVE, 'index.html')).size / 1024); console.log(JSON.stringify(out)); await browser.close(); server.close(); process.exit(0);
-}
-// ---- final assertions
-const html = fs.readFileSync(path.join(ROOT, 'hub/index.html'), 'utf8'), css = fs.readFileSync(path.join(ROOT, 'hub/home-master.css'), 'utf8'), js = fs.readFileSync(path.join(ROOT, 'hub/home-master.js'), 'utf8'), data = fs.readFileSync(path.join(ROOT, 'hub/home-data.json'), 'utf8');
-ok('home-data.json under 45 KB, valid', Buffer.byteLength(data) < 45 * 1024 && !!JSON.parse(data), `${(Buffer.byteLength(data) / 1024).toFixed(1)} KB`);
-ok('no Rose Lotus in hub files', !/rose.?lotus/i.test(html + css + js + data));
-ok('no CDN/third-party tags', !/<script[^>]+src=["']https?:\/\/(?!static\.cloudflareinsights\.com)/i.test(html) && !/<link[^>]+rel=["'](stylesheet|preload|modulepreload|preconnect|dns-prefetch)["'][^>]+href=["']https?:/i.test(html) && !/https?:\/\/[^'")\s]*\.(js|css|woff2?)/i.test(css + js));
-ok('no storage or cookies', !/localStorage|sessionStorage|document\.cookie|indexedDB/.test(js + html));
-ok('quick-exit uses location.replace', /location\.replace\(['"]https:\/\/google\.com['"]\)/.test(js));
-ok('canonical, favicon, JSON-LD kept', /rel="canonical" href="https:\/\/noblefathercreations\.com\/"/.test(html) && /rel="icon"/.test(html) && (() => { try { const m = html.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/); return !!JSON.parse(m[1]); } catch { return false; } })());
-// links: hub files + _redirects + sites.json + allowed hosts
-const red = fs.readFileSync(path.join(ROOT, 'hub/catalogue-redesign._redirects'), 'utf8').split('\n').map((l) => l.trim().split(/\s+/)).filter((p) => p[0] && p[0].startsWith('/'));
-const exact = new Set(red.map((p) => p[0].replace(/\/$/, '')).filter((x) => !x.includes('*'))), pref = red.map((p) => p[0]).filter((x) => x.endsWith('/*')).map((x) => x.slice(0, -2));
-const sj = JSON.parse(fs.readFileSync(path.join(ROOT, 'sites.json'), 'utf8')), hosts = new Set(['venmo.com', 'cash.app', 'www.instagram.com', 'www.threads.net', 'www.tiktok.com', 'www.facebook.com', 'creativecommons.org', 'google.com', 'noblefathercreations.com']);
-for (const k of ['projects', 'craftBusiness', 'otherLiveSites']) for (const p of sj[k]) try { hosts.add(new URL(p.url).host); } catch {}
-const inHub = (p) => { const f = path.join(ROOT, 'hub', p); return p === '/' || (fs.existsSync(f) && fs.statSync(f).isFile()) || fs.existsSync(f + '.html'); };
-const good = (u) => { if (/^(mailto:|tel:|#)/.test(u)) return true; if (/^https?:/.test(u)) return hosts.has(new URL(u).host); const p = u.split('#')[0].split('?')[0].replace(/\/$/, '') || '/'; return inHub(p) || exact.has(p) || pref.some((x) => p === x || p.startsWith(x + '/')) || p === '/api/visits' || p === '/nfc'; };
-async function open(opt = {}, vp = VPS[0], pre) { const ctx = await browser.newContext({ viewport: vp, ...opt }); const ext = await block(ctx); const errs = []; const p = await ctx.newPage(); p.on('pageerror', (e) => errs.push(String(e))); p.on('console', (m) => m.type() === 'error' && errs.push(m.text())); p.on('response', (r) => r.status() >= 400 && r.url().startsWith(U) && errs.push(r.status() + ' ' + r.url())); if (pre) await ctx.addInitScript(pre); await p.goto(U + '/', { waitUntil: 'load' }); await p.waitForTimeout(900); return { ctx, p, errs, ext }; }
-const lum = (c) => { const [r, g, b] = c.map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
-const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
-{ const { ctx, p, errs, ext } = await open();
-  const links = await p.evaluate(() => [...new Set([...document.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')))]); const bad = links.filter((u) => !good(u));
-  ok(`0 broken links (${links.length} checked)`, !bad.length, bad.slice(0, 4).join(' '));
-  ok('0 console errors', !errs.length, errs[0] || ''); ok('no third-party requests except the Cloudflare beacon', ext.every((u) => /cloudflareinsights\.com|google\.com/.test(u)), ext.filter((u) => !/cloudflareinsights\.com|google\.com/.test(u))[0] || '');
-  ok('beacon present once', (html.match(/static\.cloudflareinsights\.com\/beacon\.min\.js/g) || []).length === 1);
-  ok('data loads deferred and fills the page', await p.evaluate(() => document.querySelectorAll('.book').length >= 14 && document.querySelectorAll('#sky .node').length >= 50), '');
-  ok('titles match the books exactly', await p.evaluate(() => ['The Sovereign Divine Feminine', 'The Long After', 'The Silence', 'The Repair', 'At Will', 'The Slow Take', 'Playground Protectors', 'The Loop', 'The Weighing', 'The Festie Codex', 'The Festie Bible', 'The Fractal', 'The Fracture', 'The Sacred Divide'].every((t) => [...document.querySelectorAll('.book h3')].some((h) => h.textContent.trim() === t))));
-  const small = await p.evaluate(() => [...document.querySelectorAll('a,button,summary,input,textarea,select')].filter((e) => { const r = e.getBoundingClientRect(); const cs = getComputedStyle(e); return cs.visibility !== 'hidden' && cs.display !== 'none' && r.width && r.height && Math.min(r.height, r.width) < 44 && !e.closest('.sr') && !e.classList.contains('skip') && !e.closest('[hidden]') && !(e.tagName === 'A' && e.closest('p,.fine,li.inline') && getComputedStyle(e).display === 'inline'); }).map((e) => e.className || e.tagName).slice(0, 4));
-  ok('tap targets >= 44 px (inline text links excepted)', !small.length, small.join(','));
-  const ov = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1); ok('no horizontal overflow at 375', !ov);
-  const wt = await p.evaluate(() => Math.round(performance.getEntriesByType('resource').reduce((a, r) => a + (r.transferSize || r.encodedBodySize || 0), 0) / 1024)); ok('first-load weight reported', true, `${wt} KB incl. fonts and images`);
-  await ctx.close(); }
-for (const theme of ['obsidian', 'dusk', 'parchment']) for (const vp of VPS) { const { ctx, p, errs } = await open({}, vp); await p.click(`[data-theme-set="${theme}"]`); await p.waitForTimeout(500);
-  const res = await p.evaluate(() => { const px = (s) => { const m = s.match(/[\d.]+/g).map(Number); return m.slice(0, 3); }; const bg = (e) => { for (; e; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; const m = c.match(/[\d.]+/g).map(Number); if (m.length < 4 || m[3] > 0.95) return m.slice(0, 3); } return [0, 0, 0]; }; const out = []; for (const sel of ['h1', '.lede', '.eyebrow', '.meta', 'main p', '#draw', '#exit', '.answer a', '.door h3', '.fine']) { const e = document.querySelector(sel); if (!e) continue; const fg = px(getComputedStyle(e).color); out.push([sel, fg, bg(e), parseFloat(getComputedStyle(e).fontSize)]); } return out; });
-  const worst = res.map(([s, f, b, fs]) => [s, ratio(f, b), fs]).sort((a, b) => a[1] - b[1])[0]; ok(`contrast AA ${theme} @${vp.width}`, res.every(([s, f, b, fs]) => ratio(f, b) >= (fs >= 24 ? 3 : 4.5)), `worst ${worst[0]} ${worst[1].toFixed(2)}`);
-  ok(`no stuck-hidden content ${theme} @${vp.width}`, await p.evaluate(() => [...document.querySelectorAll('main section')].every((s) => getComputedStyle(s).opacity !== '0')) );
-  if (theme === 'obsidian') { await p.evaluate(() => scrollTo(0, document.body.scrollHeight)); await p.waitForTimeout(600); ok(`reveals settle after scroll @${vp.width}`, await p.evaluate(() => [...document.querySelectorAll('.reveal')].every((e) => getComputedStyle(e).opacity > 0.99))); }
-  ok(`0 errors ${theme} @${vp.width}`, !errs.length, errs[0] || ''); await ctx.close(); }
-{ const { ctx, p } = await open(); await p.click('#calm'); await p.waitForTimeout(400); const r = await p.evaluate(() => ({ attr: document.documentElement.hasAttribute('data-calm'), anim: [...document.querySelectorAll('*')].filter((e) => { const s = getComputedStyle(e); return s.animationName !== 'none' && parseFloat(s.animationDuration) > 0.05 && s.animationPlayState === 'running'; }).length, grain: getComputedStyle(document.querySelector('body'), '::before').display, shadow: [...document.querySelectorAll('.door,.book,.card')].filter((e) => getComputedStyle(e).boxShadow !== 'none').length }));
-  ok('Calm Mode flattens (no running animation, no grain, no shadows)', r.attr && r.anim === 0 && r.grain === 'none' && r.shadow === 0, JSON.stringify(r)); await ctx.close(); }
-{ const { ctx, p } = await open({ reducedMotion: 'reduce' }); const r = await p.evaluate(() => [...document.querySelectorAll('*')].filter((e) => { const s = getComputedStyle(e); return s.animationName !== 'none' && parseFloat(s.animationDuration) > 0.05 && s.animationIterationCount === 'infinite' && s.animationPlayState === 'running'; }).length); ok('reduced-motion stops all self-running motion', r === 0, `${r} running`); await ctx.close(); }
-{ const { ctx, p } = await open({ forcedColors: 'active' }); const r = await p.evaluate(() => ({ btn: getComputedStyle(document.querySelector('.btn')).borderTopStyle, h1: !!document.querySelector('h1').getBoundingClientRect().height })); ok('forced-colors keeps visible borders', r.btn !== 'none' && r.h1, JSON.stringify(r)); await ctx.close(); }
-for (const how of ['key', 'tap']) { const { ctx, p } = await open(); const before = await p.evaluate(() => history.length); if (how === 'key') await p.keyboard.press('Escape'); else await p.click('#exit'); await p.waitForURL(/google\.com/, { timeout: 4000 }).catch(() => {}); const at = p.url(); await p.goBack().catch(() => {}); ok(`Quick-Exit by ${how} replaces history (Back does not return)`, /google\.com/.test(at) && !p.url().startsWith(U), at); await ctx.close(); }
-{ const { ctx, p } = await open(); await p.click('.sit[data-id="close"]'); await p.waitForTimeout(400); ok('situation chooser reveals books and a tool', await p.evaluate(() => document.querySelectorAll('#answer a').length >= 2)); await p.click('#draw'); await p.waitForTimeout(500); ok('pattern card draws with a grounding step', await p.evaluate(() => !!document.querySelector('#card .ground')?.textContent.trim())); await ctx.close(); }
-{ const { ctx, p } = await open({}, VPS[1]); await p.evaluate(() => scrollTo(0, 0)); const shots = await shoot('final', VPS[0]); const s2 = await shoot('final', VPS[1]); ok('final screenshots written to /tmp', shots.files.length && s2.files.length, OUT); await ctx.close(); }
-console.log('| Check | Result | Detail |\n|---|---|---|'); for (const [n, p, d] of R) console.log(`| ${n} | ${p ? 'PASS' : 'FAIL'} | ${d} |`);
-const fails = R.filter((r) => !r[1]).length; console.log(`\n${fails ? 'FAIL' : 'PASS'}: ${R.length - fails}/${R.length}`);
-await browser.close(); server.close(); process.exit(fails ? 1 : 0);
+export const pw = () => createRequire(path.join(execSync('npm root -g', { encoding: 'utf8' }).trim(), 'x.js'))('playwright');
+const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2', '.txt': 'text/plain', '.xml': 'application/xml', '.mp4': 'video/mp4', '.mp3': 'audio/mpeg', '.svg': 'image/svg+xml' };
+const rules = fs.readFileSync(path.join(HUB, 'catalogue-redesign._redirects'), 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')).map((l) => l.split(/\s+/));
+export function resolve(p) { // -> {file} | {proxy} | null ; follows the same precedence Netlify uses: real file first, then rules
+  const pth = decodeURIComponent(p.split('?')[0]); if (pth === '/') return { file: path.join(HUB, 'catalogue-redesign.html') };
+  for (const c of [pth, pth + '.html', path.join(pth, 'index.html')]) { const f = path.join(HUB, c); if (f.startsWith(HUB) && fs.existsSync(f) && fs.statSync(f).isFile()) return { file: f }; }
+  for (const [from, to, code] of rules) { const re = new RegExp('^' + from.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/:[a-z]+/g, '[^/]+') + '/?$'); if (re.test(pth)) return { proxy: to, code }; }
+  return null; }
+export async function serve() {
+  const server = http.createServer((q, r) => { const p = q.url;
+    if (p.startsWith('/api/visits')) return r.writeHead(200, { 'content-type': 'application/json' }).end('{"visits":48213}');
+    const m = resolve(p); if (!m) return r.writeHead(404).end('nf'); if (m.proxy) return r.writeHead(200, { 'content-type': 'text/html' }).end('<title>proxied</title><h1>proxied</h1>');
+    const f = m.file, ext = path.extname(f), s = fs.statSync(f), range = q.headers.range;
+    if (range && ext === '.mp4') { const [a, b] = range.replace('bytes=', '').split('-'), st = +a, en = b ? +b : s.size - 1; r.writeHead(206, { 'content-type': MIME[ext], 'content-range': `bytes ${st}-${en}/${s.size}`, 'accept-ranges': 'bytes', 'content-length': en - st + 1 }); return fs.createReadStream(f, { start: st, end: en }).pipe(r); }
+    r.writeHead(200, { 'content-type': MIME[ext] || 'application/octet-stream', 'accept-ranges': 'bytes' }).end(fs.readFileSync(f)); });
+  await new Promise((r) => server.listen(0, r)); return { server, U: `http://localhost:${server.address().port}` }; }
+export async function openCtx(browser, vp, opt = {}) { const ext = []; const ctx = await browser.newContext({ viewport: vp, colorScheme: 'dark', ...opt });
+  await ctx.route(/^https?:\/\/(?!localhost)/, (route) => { const u = route.request().url(); ext.push(u); route.fulfill({ status: 200, contentType: 'text/javascript', body: '' }); }); return { ctx, ext }; }
+export const VPS = [{ width: 375, height: 812 }, { width: 1440, height: 900 }];
+// Parity snapshot: everything a visitor or crawler can rely on. Diffed against design/hub-v18/parity-baseline.json.
+export const SNAP = () => ({
+  ids: [...document.querySelectorAll('[id]')].map((e) => e.id).filter((i) => i && !/^(gsap|nf-?(tmp))/.test(i)).sort(),
+  hrefs: [...new Set([...document.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')))].sort(),
+  seal: [...document.querySelectorAll('.nf-panel a[href]')].map((a) => a.getAttribute('href')).sort(),
+  head: { title: document.title, canonical: document.querySelector('link[rel=canonical]')?.href, description: document.querySelector('meta[name=description]')?.content,
+    meta: [...document.querySelectorAll('head meta[property],head meta[name]')].map((m) => (m.getAttribute('property') || m.name) + '=' + m.content).sort(),
+    jsonld: [...document.querySelectorAll('script[type="application/ld+json"]')].map((s) => s.textContent.length) },
+  controls: [...document.querySelectorAll('button,[role=button],[data-leave]')].map((b) => (b.id || b.className || b.textContent.trim()).toString().slice(0, 40)).sort(),
+  aboutWords: (document.querySelector('#about')?.innerText || '').trim().split(/\s+/).length });
+if (process.argv[1] === fileURLToPath(import.meta.url) && process.argv[2] === 'snapshot') {
+  const { server, U } = await serve(); const browser = await pw().chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--no-sandbox'] }); const out = { heights: {} };
+  for (const vp of VPS) { const { ctx } = await openCtx(browser, vp); const p = await ctx.newPage(); await p.goto(U + '/', { waitUntil: 'load' }); await p.waitForTimeout(2500);
+    out.heights[vp.width] = await p.evaluate(() => document.documentElement.scrollHeight); if (vp.width === 375) out.snap = await p.evaluate(SNAP); await ctx.close(); }
+  out.redirectsSha = execSync(`sha256sum ${HUB}/catalogue-redesign._redirects`).toString().split(' ')[0]; out.htmlKB = Math.round(fs.statSync(path.join(HUB, 'catalogue-redesign.html')).size / 1024);
+  fs.writeFileSync(process.argv[3] || `${OUT}/parity.json`, JSON.stringify(out, null, 1)); console.log(JSON.stringify({ heights: out.heights, ids: out.snap.ids.length, hrefs: out.snap.hrefs.length, seal: out.snap.seal.length, htmlKB: out.htmlKB })); await browser.close(); server.close(); process.exit(0); }

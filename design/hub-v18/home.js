@@ -99,28 +99,9 @@
   document.addEventListener('click', e => { if (e.target.closest('.chip, .btn, .pick, .bk a, .tool, .nav a, .menu-btn, .redo, .card a')) snd.play('tick'); });
 
   /* ---------- Leave: one tap (or Esc twice) to a neutral page, replacing this one in history ---------- */
-  const leave = () => { try { snd.kill(); document.querySelectorAll('audio').forEach(a => a.pause()); if (window.__nfAudio) window.__nfAudio.pause(); if (window.gsap) gsap.globalTimeline.pause(); } catch (e) {} try { document.body.style.visibility = 'hidden'; } catch (e) {} location.replace('https://www.google.com/search?q=weather'); };
+  const leave = () => { try { snd.kill(); document.querySelectorAll('audio').forEach(a => a.pause()); if (window.__nfAudio) window.__nfAudio.pause(); if (window.gsap) gsap.globalTimeline.pause(); } catch (e) {} try { document.title = ''; document.documentElement.style.visibility = 'hidden'; } catch (e) {} location.replace('https://www.google.com/search?q=weather'); };
   $$('[data-leave]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); leave(); }));
-  let lastEsc = 0;
-  addEventListener('keydown', e => {
-    if (e.key !== 'Escape') return;
-    if (sheet.hasAttribute('data-open')) { closeSheet(); return; }
-    const now = Date.now(); if (now - lastEsc < 600) leave(); lastEsc = now;
-  });
-
-  /* ---------- Phone menu ---------- */
-  const sheet = $('#sheet'), menuBtn = $('#menu-btn'); let hideT;
-  const openSheet = () => { clearTimeout(hideT); sheet.hidden = false; requestAnimationFrame(() => sheet.setAttribute('data-open', '')); menuBtn.setAttribute('aria-expanded', 'true'); $('a', sheet).focus(); };
-  const closeSheet = () => { sheet.removeAttribute('data-open'); menuBtn.setAttribute('aria-expanded', 'false'); clearTimeout(hideT); hideT = setTimeout(() => { sheet.hidden = true; }, 320); menuBtn.focus(); };
-  menuBtn.addEventListener('click', openSheet);
-  $('#sheet-close').addEventListener('click', closeSheet);
-  sheet.addEventListener('click', e => { if (e.target === sheet || e.target.closest('a')) closeSheet(); });
-  sheet.addEventListener('keydown', e => {
-    if (e.key !== 'Tab') return;
-    const f = $$('a,button', sheet), first = f[0], last = f[f.length - 1];
-    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-  });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented) leave(); });
 
   /* ---------- Start here: answer -> books + tool; the hero book turns to the first one, then the answer comes into view ---------- */
   const result = $('#result'), heroImg = $('#hero-cover'), leaf = $('#hero-leaf'), book = $('.book3d'), status = $('#result-status');
@@ -540,7 +521,6 @@
         deckImgs.filter(im => !tiles.some(t => t.dataset.logo === im.dataset.logo)).forEach(im => gsap.to(im, { autoAlpha: 0, scale: .9, duration: .4 }));
       }, '+=.15');
       mt.to({}, { duration: .78 });
-      mt.from('.doors-head > *', { y: 24, opacity: 0, duration: .6, stagger: .07, ease: 'expo.out' }, '-=.25');
       const skip = () => { if (mt.progress() < 1) mt.progress(1); };
       if (late) mt.progress(1);
       const evs = ['pointerdown', 'wheel', 'keydown', 'touchstart'];
@@ -726,4 +706,52 @@
   });
   build();
   rebuild = () => { mm.revert(); mm = gsap.matchMedia(); build(); };
+
+  /* ---------- v20: Atmosphere, Calm, dock, library filter, seal sheet, cinema, sheen (nothing saved: no storage, no cookies) ---------- */
+  const live = document.createElement('p'); live.className = 'vh'; live.setAttribute('role', 'status'); document.body.appendChild(live);
+  const announce = t => { live.textContent = ''; setTimeout(() => { live.textContent = t; }, 40); };
+  { const themes = [['obsidian', 'Obsidian', '#16110d'], ['dusk', 'Dusk', '#1b1626'], ['parchment', 'Warm Parchment', '#efe5d0']];
+    const tb = $('#theme-btn'), meta = $('meta[name=theme-color]'), cs = $('meta[name=color-scheme]');
+    let ti = matchMedia('(prefers-color-scheme: light)').matches ? 2 : 0;
+    const paint = () => { const [id, name, c] = themes[ti]; root.dataset.theme = id; tb.setAttribute('aria-label', 'Atmosphere: ' + name); tb.title = 'Atmosphere: ' + name + '. Tap for the next one (this visit only).'; if (meta) meta.content = c; if (cs) cs.content = id === 'parchment' ? 'light' : 'dark'; };
+    tb.addEventListener('click', () => { ti = (ti + 1) % themes.length; paint(); snd.play('tick'); buzz(6); announce('Atmosphere: ' + themes[ti][1]); });
+    paint(); }
+  { const cb = $('#calm-btn'); let was = false;
+    cb.addEventListener('click', () => { const on = cb.getAttribute('aria-pressed') !== 'true'; cb.setAttribute('aria-pressed', String(on)); root.toggleAttribute('data-calm', on);
+      if (on) { was = still; setStill(true); } else setStill(was);
+      announce(on ? 'Calm mode on' : 'Calm mode off'); buzz(6); }); }
+  // keep the dock and seal out of the way of the phone keyboard
+  { const inputs = 'input:not([type=hidden]),textarea,select';
+    const kb = () => root.classList.toggle('kb-up', !!(document.activeElement && document.activeElement.matches && document.activeElement.matches(inputs)) || (window.visualViewport && visualViewport.height < innerHeight * .78));
+    addEventListener('focusin', kb); addEventListener('focusout', () => setTimeout(kb, 60)); if (window.visualViewport) visualViewport.addEventListener('resize', kb); }
+  // library: shelf strip + live filter. Every book stays in the page; the filter only hides.
+  { const strip = $('#cat-strip'), q = $('#lib-q'), st = $('#lib-status'), lis = $$('#library .books li[data-shelf]'), shelves = $$('#library .shelf'), door = $('#door'); let cat = 'all';
+    const setCat = c => { cat = c; $$('.cat', strip).forEach(x => x.setAttribute('aria-pressed', String(x.dataset.cat === c))); };
+    const apply = () => { const t = q.value.trim().toLowerCase(); let n = 0;
+      lis.forEach(li => { const show = (cat === 'all' || li.dataset.shelf === cat) && (!t || li.dataset.q.includes(t)); li.hidden = !show; if (show) n++; });
+      shelves.forEach(sh => { sh.hidden = !$$('li:not([hidden])', sh).length; });
+      door.hidden = !$$('li:not([hidden])', door).length; root.classList.toggle('is-filtered', cat !== 'all' || !!t);
+      st.textContent = n ? n + (n === 1 ? ' book shown' : ' books shown') : 'No book matches. Clear the search to see them all.'; };
+    strip.addEventListener('click', e => { const b = e.target.closest('.cat'); if (!b) return; setCat(b.dataset.cat); apply(); snd.play('tick'); });
+    q.addEventListener('input', apply);
+    // a link to a shelf, a book or the About text clears any filter / opens the disclosure first, so a #hash always lands on something visible
+    const reveal = () => { const h = location.hash; if (!h || h.length < 2) return; let el; try { el = document.getElementById(decodeURIComponent(h.slice(1))); } catch (x) { return; } if (!el) return;
+      if (el.closest('#library') && (cat !== 'all' || q.value)) { setCat('all'); q.value = ''; apply(); }
+      const d = el.closest('details'); if (d) d.open = true; };
+    addEventListener('hashchange', reveal); reveal(); }
+  // seal -> phone sheet: the browser Back gesture closes it
+  { const nf = $('#nf-chrome'), small = matchMedia('(max-width:767px)'); let pushed = false, closing = false;
+    if (nf) { new MutationObserver(() => { const open = nf.classList.contains('nf-open');
+        if (open && small.matches && !pushed) { history.pushState({ nfSheet: 1 }, ''); pushed = true; }
+        if (!open && pushed && !closing) { pushed = false; if (history.state && history.state.nfSheet) history.back(); } }).observe(nf, { attributes: true, attributeFilter: ['class'] });
+      addEventListener('popstate', () => { if (pushed && nf.classList.contains('nf-open')) { closing = true; pushed = false; $('.nf-close', nf).click(); closing = false; } else pushed = false; }); } }
+  // cinema: sound follows the Sound switch; it never autoplays and stops when it leaves the screen
+  { const v = $('#intro-video'); if (v) { const sync = () => { v.muted = !snd.on; }; sync(); v.addEventListener('play', sync);
+      soundBtns.forEach(b => b.addEventListener('click', () => setTimeout(sync, 0)));
+      new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting && !v.paused) v.pause(); }), { threshold: 0 }).observe(v); } }
+  // specular sheen on the gold frames: pointer position written once per frame, only while a fine pointer is over one
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches) { let f = 0, el = null, x = 0, y = 0;
+    const set = () => { f = 0; if (el) { el.style.setProperty('--mx', x + 'px'); el.style.setProperty('--my', y + 'px'); } };
+    document.addEventListener('pointermove', e => { const t = e.target.closest && e.target.closest('.bk .cov, .frame, .tool, .door-t'); if (!t || root.hasAttribute('data-calm') || root.classList.contains('is-still')) { el = null; return; }
+      const r = t.getBoundingClientRect(); el = t; x = e.clientX - r.left; y = e.clientY - r.top; if (!f) f = requestAnimationFrame(set); }, { passive: true }); }
 })();

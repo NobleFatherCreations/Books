@@ -606,3 +606,146 @@ html.is-playing body{padding-bottom:96px}
 .fb-contact{margin-top:var(--s4);font-size:15px;color:var(--muted)}
 .fb-contact a{display:inline-block;padding:12px 2px;margin:-12px 0}
 footer li a[href^="mailto:"]{word-break:break-all}
+
+/* ===== v20 (owner, 2026-12-15): first-paint headline, thumb dock, three atmospheres, Calm, cinema frame, library strip, short phone page ===== */
+:root{--gold-foil:linear-gradient(135deg,#e8c879,#8e6b2f 30%,#c9a35b 55%,#e8c879 78%,#7a5a28);--spring:linear(0,.4 8%,.82 19%,1.04 32%,1.07 40%,1.01 55%,.995 70%,1);--dock-h:56px;--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+[hidden]{display:none!important}
+html{overflow-x:clip}
+body{font-kerning:normal;font-optical-sizing:auto;font-feature-settings:"kern","liga","calt"}
+h1,h2,h3,.tagline,.lede,.sec-head p{text-wrap:balance}
+.ab-body,.ab-body p{text-wrap:pretty;hanging-punctuation:first}
+time,.odo,.nf-num,[data-count]{font-variant-numeric:tabular-nums lining-nums}
+
+/* atmospheres: the page chrome follows; sections marked data-night stay dark in every one (the Portals glow in the dark) */
+html[data-theme=dusk]{--ink:#1b1626;--ink-2:#241d33;--ink-3:#2e2640;--line:#3d3454;--paper:#efe9f6;--muted:#d0c6df;--brass:#d6b160;--brass-hi:#f0d38f;color-scheme:dark}
+html[data-theme=parchment]{--ink:#efe5d0;--ink-2:#e7dbc1;--ink-3:#ddd0b1;--line:#c4b48e;--paper:#241c13;--muted:#4e3f2a;--brass:#7a5a14;--brass-hi:#684a08;--oxblood:#8a2f22;color-scheme:light}
+html[data-theme=dusk] [data-night],html[data-theme=parchment] [data-night],html[data-theme=parchment] footer,html[data-theme=dusk] footer{--ink:#16110d;--ink-2:#1f1812;--ink-3:#2a2119;--line:#33291f;--paper:#ece2cf;--muted:#cbbda4;--brass:#c9a24a;--brass-hi:#e7c77d;color:var(--paper)}
+html[data-theme=parchment] .doors{background:radial-gradient(ellipse 80% 60% at 50% 30%,#fbf4e3,var(--ink) 70%)}
+html[data-theme=dusk] .doors{background:radial-gradient(ellipse 80% 60% at 50% 30%,#3a2f52,var(--ink) 70%)}
+html[data-theme=parchment] .door,html[data-theme=parchment] .shelf{background-color:var(--ink)}
+html[data-theme=parchment] .door{background-color:var(--ink-2)}
+html[data-theme=parchment] .bk .cov{box-shadow:6px 10px 22px #3a2a1366}
+html[data-theme=parchment] body::before{opacity:.035}
+html[data-theme=parchment] .top{background:var(--ink)}
+html[data-theme=parchment] .top .brand{color:var(--paper)}
+
+/* first paint: the headline and the primary action are on screen at once; the montage plays beneath them */
+.doors-head .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-hi)}
+@media (min-width:768px){.doors-head .eyebrow{letter-spacing:.3em}}
+.doors-cta{margin-top:var(--s3)}
+.doors-cta .btn{min-height:52px;padding:0 32px;font-size:17px}
+@media (max-width:900px){
+ .deck{top:var(--deck-top,292px);bottom:0}
+ .doors{min-height:calc(100svh - var(--head));min-height:calc(100dvh - var(--head))}
+}
+@media (min-width:901px){.deck{top:230px}}
+
+/* buttons stay real buttons in every atmosphere */
+.btn.solid{background:var(--brass);color:var(--ink)}
+html[data-theme=parchment] .btn.solid{color:#fbf4e3}
+
+/* ---- the dock: Sound, Motion, Atmosphere, Calm, Leave now, reachable by thumb ---- */
+.dock{position:fixed;left:max(8px,var(--sal));bottom:max(12px,var(--sab));z-index:9940;display:flex;align-items:center;gap:8px;height:var(--dock-h);padding:4px 8px;border-radius:28px;
+ background:color-mix(in srgb,#0d0a08 80%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid color-mix(in srgb,#c9a24a 50%,transparent);box-shadow:0 12px 32px #0009,inset 0 1px 0 #ffffff1a;color:#ece2cf;
+ transition:transform .5s var(--ease-out),opacity .3s var(--ease-out)}
+.dock .ico,.dock .leave{position:relative;display:inline-grid;place-items:center;width:48px;height:48px;min-width:48px;padding:0;border-radius:50%;border:1px solid transparent;background:none;color:#ece2cf;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer;font:600 14px/1 "Public Sans",system-ui,sans-serif;text-decoration:none;transition:transform .35s var(--spring),background-color .2s var(--ease-out),color .2s var(--ease-out)}
+.dock .ico svg,.dock .leave svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dock .ico-w{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.dock .ico[aria-pressed=true]{background:var(--brass);color:#16110d}
+.dock #sound-btn[aria-pressed=false] .on,.dock #sound-btn[aria-pressed=true] .off,.dock #still-btn[aria-pressed=true] .off,.dock #still-btn[aria-pressed=false] .on{display:none}
+.dock #theme-btn[aria-label*=Obsidian]{box-shadow:inset 0 0 0 1px #c9a24a66}
+.dock .leave{background:#9a3a2c;color:#fff}
+.dock .ico:active,.dock .leave:active{transform:scale(.92)}
+@media (hover:hover){.dock .ico:hover{background:#ffffff14}.dock .ico[aria-pressed=true]:hover{background:var(--brass-hi)}.dock .leave:hover{background:#b24536}}
+.dock :focus-visible{outline:2px solid #f0d38f;outline-offset:2px}
+@media (min-width:768px){
+ .dock{left:50%;transform:translateX(-50%);gap:8px;padding:4px 10px}
+ .dock .ico,.dock .leave{width:auto;min-width:48px;padding:0 16px;border-radius:24px;gap:8px;display:inline-flex}
+ .dock .ico-w{position:static;width:auto;height:auto;clip:auto;overflow:visible}
+}
+html.kb-up .dock{transform:translateY(160%);opacity:0;pointer-events:none}
+@media (min-width:768px){html.kb-up .dock{transform:translate(-50%,160%)}}
+html.kb-up .nf-chrome .nf-seal{transform:translateY(160%);opacity:0;pointer-events:none}
+html .nf-chrome .nf-seal{right:max(12px,var(--sar));bottom:max(12px,var(--sab));transition:transform .5s var(--ease-out),opacity .3s var(--ease-out)}
+footer{padding-bottom:calc(var(--s16) + var(--sab))}
+
+/* the seal's Catalogue: a bottom sheet on phones */
+@media (max-width:767px){
+ html #nf-chrome .nf-panel{top:auto;left:0;right:0;bottom:0;width:100%;height:min(82dvh,680px);border-radius:24px 24px 0 0;padding-bottom:var(--sab);transform:translateY(106%);box-shadow:0 -24px 64px #000c;transition:transform .5s var(--spring),visibility 0s .5s}
+ html #nf-chrome.nf-open .nf-panel{transform:none;transition:transform .5s var(--spring),visibility 0s}
+ html #nf-chrome .nf-panel::before{left:24px;right:24px;top:8px;height:4px;width:auto;border-radius:2px}
+ html #nf-chrome .nf-panel a{min-height:48px;display:flex;align-items:center}
+ html #nf-chrome .nf-close{min-width:48px;min-height:48px}
+}
+
+/* ---- cinema frame ---- */
+.cinema{padding:var(--s6) 0 0}
+.cinema .frame{position:relative;margin:0 auto;width:min(100%,clamp(220px,56vw,300px));padding:8px;border:1px solid transparent;border-radius:6px;background:linear-gradient(#0d0a08,#0d0a08) padding-box,var(--gold-foil) border-box;box-shadow:0 30px 60px #000a,0 0 0 1px #0006}
+.cinema video{display:block;width:100%;height:auto;aspect-ratio:540/960;object-fit:cover;background:#000;border-radius:2px}
+.sheen{position:absolute;inset:0;pointer-events:none;border-radius:6px;opacity:0;transition:opacity .3s var(--ease-out);background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),#ffe9a855,transparent 60%)}
+@media (hover:hover) and (pointer:fine){.frame:hover .sheen,.bk .cov:hover .sheen{opacity:1}}
+.bk .cov,.tool,.door-t{--mx:50%;--my:50%}
+@media (hover:hover) and (pointer:fine){html:not(.is-still):not([data-calm]) .bk .cov::after,html:not(.is-still):not([data-calm]) .door-t::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s var(--ease-out);background:radial-gradient(180px circle at var(--mx) var(--my),#ffe9a840,transparent 65%)}
+ html:not(.is-still):not([data-calm]) .bk .cov:hover::after,html:not(.is-still):not([data-calm]) .door-t:hover::before{opacity:1}}
+.bk:active .cov,.tool:active,.door-t:active,.pick:active,.btn:active{transform:scale(.97)}
+
+/* ---- section rhythm: roman numeral eyebrows and a gold-foil hairline ---- */
+main{counter-reset:sec}
+.sec-head,.threshold>.wrap>h2:first-child{counter-increment:sec}
+.sec-head::before{content:counter(sec,upper-roman) / "";display:block;margin-bottom:var(--s1);font:600 12px/1 "Public Sans",system-ui,sans-serif;letter-spacing:.18em;font-variant-numeric:tabular-nums;color:var(--brass-hi)}
+@media (min-width:768px){.sec-head::before{letter-spacing:.3em}}
+.sec-head::after{content:"";display:block;height:1px;margin-top:var(--s3);background:var(--gold-foil);opacity:.55}
+
+/* ---- library: shelf strip + live filter ---- */
+.lib-tools{display:flex;flex-direction:column;gap:var(--s2);margin:var(--s4) 0 var(--s2)}
+.strip{display:flex;gap:var(--s1);overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:none;margin-inline:calc(-1 * var(--gut));padding:4px var(--gut);-webkit-overflow-scrolling:touch}
+.strip::-webkit-scrollbar{display:none}
+.cat{flex:0 0 auto;scroll-snap-align:start;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--paper);font:500 15px/1 "Public Sans",system-ui,sans-serif;touch-action:manipulation;cursor:pointer;white-space:nowrap;transition:transform .35s var(--spring),background-color .2s var(--ease-out),border-color .2s var(--ease-out)}
+.cat:active{transform:scale(.96)}
+.cat[aria-pressed=true]{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+html[data-theme=parchment] .cat[aria-pressed=true]{color:#fbf4e3}
+@media (hover:hover){.cat:hover{border-color:var(--brass)}}
+.lib-q{width:100%;max-width:520px;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--ink-2);color:var(--paper);font:400 16px/1.2 "Public Sans",system-ui,sans-serif}
+.lib-q::placeholder{color:var(--muted);opacity:1}
+.lib-q:focus-visible{outline:2px solid var(--brass-hi);outline-offset:2px}
+@media (min-width:901px){.strip{margin-inline:0;padding-inline:0;flex-wrap:wrap}.lib-tools{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}}
+.is-filtered .shelf{border-top-color:transparent}
+
+/* ---- About: the whole text stays; it opens from the disclosure, a #hash or find-in-page ---- */
+.ab-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 24px;margin:var(--s1) 0 var(--s4);border:1px solid var(--brass);border-radius:999px;font-weight:600;touch-action:manipulation}
+.ab-more>summary::-webkit-details-marker{display:none}
+.ab-more>summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .35s var(--spring)}
+.ab-more[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
+.ab-more[open]>summary span{font-size:0}
+.ab-more[open]>summary span::after{content:"Show less";font-size:16px}
+@media (hover:hover){.ab-more>summary:hover{background:var(--brass);color:#16110d}}
+
+/* ---- the short phone page ---- */
+@media (max-width:767px){
+ .sec{padding:var(--s8) 0}
+ .sec-head p{margin-top:var(--s1)}
+ .shelf{padding:var(--s3) 0;gap:var(--s2)}
+ .shelf .why{margin-top:4px}
+ .hero{padding-bottom:var(--s6)}
+ .threshold{padding:var(--s8) 0 var(--s4)}
+ .wk-row{margin-top:var(--s6)}
+ .support{padding-block:var(--s6)}
+ footer .wrap{gap:var(--s4) var(--s3)}
+}
+
+/* ---- Calm mode: nothing moves, nothing decorates, one next step ---- */
+html[data-calm] *,html[data-calm] *::before,html[data-calm] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html[data-calm] .ribbon,html[data-calm] .deck,html[data-calm] .halo,html[data-calm] .stars,html[data-calm] .burn,html[data-calm] .lamp,html[data-calm] .glint,html[data-calm] .sheen,html[data-calm] .door-grid,html[data-calm] .making,html[data-calm] .lookups,html[data-calm] .cursor,html[data-calm] body::before{display:none!important}
+html[data-calm] .doors{min-height:0;padding-bottom:var(--s6)}
+html[data-calm] .doors-cta .btn{min-height:56px;font-size:19px}
+
+/* ---- motion: transform and opacity only; the page never leans on the main thread ---- */
+@media (prefers-reduced-motion:reduce){.dock,.dock *,.cat,.ab-more summary::after{transition:none!important}.sheen{display:none}}
+
+@media (forced-colors:active){
+ .dock{background:Canvas;border:1px solid CanvasText;backdrop-filter:none;-webkit-backdrop-filter:none}
+ .dock .ico,.dock .leave{border:1px solid ButtonText;color:ButtonText;background:ButtonFace}
+ .dock .ico[aria-pressed=true]{background:Highlight;color:HighlightText;forced-color-adjust:none}
+ .cat,.lib-q,.ab-more>summary{border:1px solid ButtonText}.cat[aria-pressed=true]{background:Highlight;color:HighlightText;forced-color-adjust:none}
+ .cinema .frame{border:2px solid CanvasText;background:Canvas}.sheen{display:none}
+}
