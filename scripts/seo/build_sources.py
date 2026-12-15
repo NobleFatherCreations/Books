@@ -292,6 +292,20 @@ def credits():
     blk = blk[:blk.find("</ul>")]
     for term, c in re.findall(r"<li><strong>(.*?):</strong>\s*(.*?)</li>", blk, re.S):
         out.append((text(term), clean_inline(c), "scale", "How to use this book", "/scale/how-to-use-this-book#terms-and-who-coined-them"))
+    # Playground Protectors: the "Where these ideas come from" card on its resources page.
+    h = S.read(LIB / "children/resources.html")
+    blk = h[h.find("Where these ideas come from"):]
+    blk = blk[blk.find("</div>") + 6:]
+    blk = blk[:blk.find("</div>")]
+    for term, c in re.findall(r"<p>(.*?):\s*(.*?)</p>", blk, re.S):
+        out.append((text(term).strip("“”\""), clean_inline(c), "children", "Resources", "/children/resources"))
+    # The Festie Codex: the research foundations paragraph ("persuasion science (Robert Cialdini, Daniel Kahneman), ...").
+    h = S.read(LIB / "wook/a-note-on-methodology.html")
+    m = re.search(r"derived from:</p><p>(.*?)</p>", h, re.S)
+    if m:
+        for field, who in re.findall(r"([A-Za-z][^,()]*?)\s*\(([^)]+)\)", text(m.group(1))):
+            field = re.sub(r"^(and|Clinical literature on)\s+", "", field.strip())
+            out.append((field[:1].upper() + field[1:], html.escape(who), "wook", "A Note on Methodology", "/wook/a-note-on-methodology"))
     h = S.read(LIB / "wook/a-note-on-methodology.html")
     blk = h[h.find("Terms the book borrows"):]
     blk = blk[:blk.find("</ul>")]
@@ -502,8 +516,8 @@ def build(write=True):
     books_w = sorted({b for e in ents for b in e["cites"]}, key=lambda b: NAMES[b])
     books_c = sorted({b for e in terms for c in e["credits"].values() for b in c["where"]}, key=lambda b: NAMES[b])
     opts = "".join(f'<option value="{b}">{NAMES[b]}</option>' for b in sorted(set(books_w) | set(books_c), key=lambda b: NAMES[b]))
-    credit_only = [b for b in ("fractal", "feminine", "wook") if b not in books_w]
-    no_list = ["children", "festival"]
+    credit_only = [b for b in ("fractal", "feminine", "wook", "children") if b not in books_w]
+    no_list = ["festival"]
 
     url = f"{S.DOMAIN}/sources"
     title = "Sources: Every Book’s Research in One List"
@@ -570,11 +584,42 @@ def check():
     for r in miss[:10]:
         print("   ", r[0], text(r[1])[:100])
     print("page size KB:", round(len(page.encode()) / 1024))
-    return not lost and not miss
+    # Checked against the BOOKS, not against what the extractor found (15 Dec: The Sovereign Divine Feminine's credit
+    # lines were missed because they lack the usual class, and the old checks could not see what was never extracted).
+    bad = 0
+    for b in ("fractal", "faith", "feminine"):
+        raw = sum(len(re.findall(r"Where the names? comes? from:", S.read(f))) for f in (LIB / b).glob("*.html") if f.name not in SKIP)
+        got = sum(1 for r in crows if r[2] == b)
+        if raw != got:
+            bad += 1
+            print(f"CREDIT LINES {b}: {raw} in the book, {got} on the page")
+    places = {b: LIB / b for b in NAMES if b != "playbook"}
+    places["playbook"] = S.ROOT / "instruments/playbook/site"
+    for name in WATCH + WATCH_TERMS:
+        inbook = {b for b, d in places.items() if d.exists() and any(name.lower() in S.read(f).lower()
+                  for f in d.glob("*.html") if f.name not in SKIP)}
+        shown = {b for e in ents if name.lower() in (text(e["text"]) + " ".join(text(a) for a in e["alts"])).lower() for b in e["cites"]}
+        shown |= {b for e in terms for c in e["credits"].values() if name.lower() in text(c["text"]).lower() for b in c["where"]}
+        shown |= {b for e in terms if name.lower() in e["term"].lower() for c in e["credits"].values() for b in c["where"]}
+        gone = inbook - shown
+        if name in WATCH:   # a person (or DARVO): every book that names them must show on the page
+            print(f"{name}: in {len(inbook)} books, on the page for {len(shown & inbook)}" + (f"; MISSING {sorted(gone)}" if gone else " OK"))
+            bad += bool(gone)
+        elif gone:          # a term used in a book that never credits where it comes from: a gap in the BOOK
+            print(f"  note, term used without a credit in the book itself: {name}: {sorted(gone)}")
+    return not lost and not miss and not bad
+
+
+# Names and terms whose coverage is checked book by book against the books' own pages. Add any name the owner
+# is writing to or asks about.
+WATCH = ["Freyd", "DARVO", "Stark", "Herman", "Bancroft", "Lifton", "Hassan", "Cialdini"]   # surnames: books write names many ways
+WATCH_TERMS = ["institutional betrayal", "coercive control", "gaslighting", "trauma bond"]
 
 
 if __name__ == "__main__":
     if "--check" in sys.argv:
         sys.exit(0 if check() else 1)
+    if not check():
+        sys.exit("build_sources: coverage check failed (see above); hub/sources.html NOT written")
     _, ents, _, terms, page = build()
     print(f"sources: {len(ents)} works, {len(terms)} terms, {round(len(page.encode())/1024)} KB -> hub/sources.html")

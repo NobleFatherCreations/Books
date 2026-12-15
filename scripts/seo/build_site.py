@@ -343,6 +343,8 @@ def main():
     nt = topics()
     about()
     import build_sources
+    if not build_sources.check():
+        sys.exit("build_site: /sources coverage check failed; nothing more written")
     _, sw, _, st, _ = build_sources.build()
     sm = S.read(HUB / "sitemap.xml")
     for path in ("/topics", "/about", "/sources"):
