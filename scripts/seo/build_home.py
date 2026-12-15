@@ -55,7 +55,7 @@ def chrome_html(hide=()):
     rows = [(h, t) for h, t in ONPAGE if not ("music" in hide and h == "#music")]
     onpage = "".join(f'<li class="nf-row"><a href="{h}"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">{i:02d}</span><span class="nf-vol">{t}</span></a></li>' for i, (h, t) in enumerate(rows))
     return ('<div id="nf-chrome" class="nf-chrome" data-nf-page="home"><div class="nf-veil" aria-hidden="true"></div>'
-            '<button class="nf-seal" type="button" aria-expanded="false" aria-controls="nf-panel" aria-label="Open the Catalogue — Noble Father Creations"><span class="nf-seal-mark" aria-hidden="true">NF</span></button>'
+            '<button class="nf-seal" type="button" aria-expanded="false" aria-controls="nf-panel" aria-label="NF, open the Catalogue — Noble Father Creations"><span class="nf-seal-mark" aria-hidden="true">NF</span></button>'
             '<div class="nf-scrim" aria-hidden="true"></div>'
             '<nav class="nf-panel" id="nf-panel" aria-label="The Catalogue" aria-hidden="true"><div class="nf-panel-head"><div><div class="nf-eyebrow">Noble Father Creations</div><h2 class="nf-panel-title">The Catalogue</h2></div>'
             '<button class="nf-close" type="button" aria-label="Close the Catalogue">&#10005;</button></div>'
@@ -194,7 +194,7 @@ def main():
     ab_title, ab_body = AB.blocks()
     ab_body = ab_body.replace("{WORDMARK}", AB.WORDMARK.format(w=wm.width, h=wm.height))
     ab_social = "".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener me"><b>{E(n)}</b> <span>{E(h)}</span></a></li>' for n, u, h in AB.SOCIAL)
-    _cut = [m.end() for m in re.finditer(r"</p>", ab_body)][3]
+    _cut = [m.end() for m in re.finditer(r"</p>", ab_body)][2]
     ab_body = ab_body[:_cut] + '<details class="ab-more" id="about-more"><summary><span>Read the whole story</span></summary>' + ab_body[_cut:] + '</details>'
     about = (f'<section class="about" id="about" aria-labelledby="about-title" data-night="1"><div class="wrap"><article class="ab-col">'
              f'<p class="ab-eyebrow">Who made this</p><h2 id="about-title">{E(ab_title)}</h2><div class="ab-body">{ab_body}</div>'
@@ -220,7 +220,7 @@ def main():
     music_foot = '<li><a href="/music">The Listening Room</a></li>' if show_music else ""
     # feedback box (owner, 13 Dec 2026): Netlify Forms on this same site, plain HTML POST, works without JS
     feedback = f"""<section class="feedback" id="feedback" aria-labelledby="feedback-title" data-night="1"><div class="wrap">
-<h2 id="feedback-title">Send me a note</h2>
+<details class="fb-more" id="feedback-more"><summary><h2 id="feedback-title">Send me a note</h2></summary>
 <p class="fb-why">For feedback, corrections, or to tell me something helped. What you type here is sent to me by email and kept by the site host.</p>
 <form class="fb-form" name="feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field">
 <input type="hidden" name="form-name" value="feedback">
@@ -229,7 +229,7 @@ def main():
 <div><label for="fb-email">Your email (only if you want a reply)</label><input id="fb-email" type="email" name="email" autocomplete="email" inputmode="email"></div>
 <button class="btn" type="submit">Send</button>
 </form>
-<p class="fb-contact">Or email <a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a>.</p>
+<p class="fb-contact">Or email <a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a>.</p></details>
 </div></section>"""
     navhtml = "".join(f'<a href="{h}" data-nav="{k}">{t}</a>' for k, h, t in nav)
     sheet_links = "".join(f'<a href="{h}">{t}</a>' for k, h, t in nav) + '<a href="/topics">Topics A to Z</a><a href="#about">Who made this</a><a href="#support">Support the work</a>'
@@ -322,6 +322,14 @@ def main():
         home_js = re.sub(r"  /\* music:start .*?/\* music:end \*/\n", "", home_js, count=1, flags=re.S)
         assert "music:start" not in home_js and "#nowbar" not in home_js, "music block not removed"
     gs = "\n".join((ROOT / f"tools/vendor/gsap-3.13.0/{p}.min.js").read_text() for p in ["gsap"] + GSAP_PLUGINS)
+    # scripts ship as same-origin, content-hashed files so Chrome parses them off the main thread (inline scripts are parsed on it) and repeat visits cache them
+    import hashlib
+    JSD = HUB / "h"; JSD.mkdir(exist_ok=True); urls = []
+    for nm, code in (("gsap", gs), ("home", home_js)):
+        fn = f"{nm}-{hashlib.sha256(code.encode()).hexdigest()[:10]}.js"; (JSD / fn).write_text(code); urls.append(f"/h/{fn}")
+    for old in JSD.glob("*.js"):
+        if f"/h/{old.name}" not in urls: old.unlink()
+    gs_url, home_url = urls
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -336,8 +344,8 @@ def main():
 </head><body>
 {body}
 <script type="application/json" id="home-data">{json.dumps(client, ensure_ascii=False).replace("</", "<\\/")}</script>
-<script>{gs}</script>
-<script>{home_js}</script>
+<script defer src="{gs_url}"></script>
+<script defer src="{home_url}"></script>
 <script id="nf-chrome-js">{chrome_js}</script>
 </body></html>
 """

@@ -675,7 +675,7 @@
     gsap.fromTo('.sig', { '--sig': '100%' }, { '--sig': '0%', ease: 'none', scrollTrigger: { trigger: 'footer', start: 'top 95%', end: 'top 50%', scrub: .5 } });
     gsap.to('.motif', { rotation: 360, ease: 'none', scrollTrigger: { trigger: document.documentElement, start: 'top top', end: 'bottom bottom', scrub: 1 } });
     const ls = SplitText.create('.lede', { type: 'words', aria: 'none' });
-    gsap.fromTo(ls.words, { color: '#cbbda4' }, { color: '#f6eedf', stagger: .1, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top 60%', end: '30% top', scrub: .5 } });
+    gsap.fromTo(ls.words, { '--lit': 0 }, { '--lit': 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top 60%', end: '30% top', scrub: .5 } });
     gsap.to('.ribbon-track', { xPercent: -45, ease: 'none', scrollTrigger: { trigger: document.body, start: 'top top', end: () => '+=' + innerHeight * 1.6, scrub: .8 } });
     // the spine catches more light as the book turns toward the reader
     gsap.fromTo('.book3d', { rotateY: -30, rotateX: 7, rotateZ: -3, '--spl': .75 }, { rotateY: -8, rotateX: 2, rotateZ: 0, '--spl': 1.25, ease: 'none', immediateRender: false,
@@ -704,8 +704,8 @@
     firstBuild = false;
     return () => cleanups.forEach(f => f());
   });
-  build();
   rebuild = () => { mm.revert(); mm = gsap.matchMedia(); build(); };
+  requestAnimationFrame(() => setTimeout(build, 0));   // the first paint (headline, doors, dock) never waits for the scroll choreography
 
   /* ---------- v20: Atmosphere, Calm, dock, library filter, seal sheet, cinema, sheen (nothing saved: no storage, no cookies) ---------- */
   const live = document.createElement('p'); live.className = 'vh'; live.setAttribute('role', 'status'); document.body.appendChild(live);
@@ -734,10 +734,13 @@
       st.textContent = n ? n + (n === 1 ? ' book shown' : ' books shown') : 'No book matches. Clear the search to see them all.'; };
     strip.addEventListener('click', e => { const b = e.target.closest('.cat'); if (!b) return; setCat(b.dataset.cat); apply(); snd.play('tick'); });
     q.addEventListener('input', apply);
-    // a link to a shelf, a book or the About text clears any filter / opens the disclosure first, so a #hash always lands on something visible
+    // phones open on one shelf (the strip is the choice); a link to a shelf or to the About text selects / opens it first, so a #hash always lands on something visible
+    const phone = matchMedia('(max-width:767px)');
     const reveal = () => { const h = location.hash; if (!h || h.length < 2) return; let el; try { el = document.getElementById(decodeURIComponent(h.slice(1))); } catch (x) { return; } if (!el) return;
-      if (el.closest('#library') && (cat !== 'all' || q.value)) { setCat('all'); q.value = ''; apply(); }
-      const d = el.closest('details'); if (d) d.open = true; };
+      if (el.closest('#library')) { const host = el.closest('.shelf, #door'), want = host ? (host.id === 'door' ? 'bigger' : host.id.slice(6)) : 'all';
+        q.value = ''; if (cat !== 'all' || phone.matches) setCat(cat === 'all' && !phone.matches ? 'all' : want); apply(); }
+      const d = el.closest('details'); if (d) d.open = true; requestAnimationFrame(() => el.scrollIntoView()); };
+    if (phone.matches && !location.hash) { setCat($$('.cat', strip)[1].dataset.cat); apply(); }
     addEventListener('hashchange', reveal); reveal(); }
   // seal -> phone sheet: the browser Back gesture closes it
   { const nf = $('#nf-chrome'), small = matchMedia('(max-width:767px)'); let pushed = false, closing = false;
