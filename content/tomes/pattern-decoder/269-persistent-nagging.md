@@ -5,7 +5,7 @@ chapter: 269
 title: "Persistent Nagging"
 slug: "persistent-nagging"
 source_html: "instruments/playbook/site/persistent-nagging.html"
-word_count: 1094
+word_count: 1095
 key_concepts: ["Safety first","What is Persistent Nagging?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Persistent Nagging keeps bringing back the same request or prompt, with no way t
 
 - Did you think any more about lending me the car? What about now?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

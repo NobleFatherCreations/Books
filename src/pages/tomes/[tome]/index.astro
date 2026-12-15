@@ -1,19 +1,37 @@
 ---
 import CodexLayout from '../../../layouts/CodexLayout.astro';
+import SaveVolume from '../../../components/SaveVolume.astro';
 import { cat, chapters, url } from '../../../lib/data';
+import { BIG, groupOf } from '../../../lib/groups';
 export async function getStaticPaths() { return cat.tomes.map((t: any) => ({ params: { tome: t.slug }, props: { t } })); }
 const { t } = Astro.props;
 const list = [...(await chapters()).values()].filter((c) => c.entry.data.tome === t.slug);
+const big = list.length > BIG;
+const groups = new Map<string, { name: string; first: number; n: number }>();
+list.forEach((c, i) => { const [k, name] = groupOf(t.slug, c.entry.id, c.entry.id.split('/')[1]); const g = groups.get(k) || { name, first: i, n: 0 }; g.n++; groups.set(k, g); });
+const order = [...groups.entries()].sort((a, b) => a[0].localeCompare(b[0]));
 ---
 <CodexLayout title={`${t.title}: contents`}>
+  <div data-pagefind-ignore>
   <header class="reveal">
     <p class="eyebrow"><span class="roman num">{t.roman}</span> &nbsp;Volume</p>
     <h1>{t.title}</h1>
-    <p class="meta" style="margin-top:16px"><a href="/">All volumes</a> · <span class="num">{t.chapters}</span> chapters</p>
+    <p class="meta" style="margin-top:16px"><a href="/">All volumes</a> · <span class="num">{t.chapters}</span> chapters{big && <> · <a href={`/tomes/${t.slug}/all/`}>Plain list</a></>}</p>
+    <SaveVolume slug={t.slug} count={list.length} title={t.title} />
   </header>
-  <ol class="chapter-list reveal">
-    {list.map((c) => c.compiled
-      ? <li><a href={url(c.entry.id)}>{c.entry.data.title}</a></li>
-      : <li class="off">{c.entry.data.title} <span class="meta">(too long for this reader)</span></li>)}
-  </ol>
+  {big
+    ? <div class="groups reveal" data-tome={t.slug}>
+        {order.map(([k, g]) => <details class="grp" data-k={k} data-first={g.first}><summary>{g.name} <span class="meta num">{g.n}</span></summary><ol class="chapter-list" data-fill></ol></details>)}
+        <noscript><p><a href={`/tomes/${t.slug}/all/`}>Open the plain list of all {list.length} chapters</a></p></noscript>
+      </div>
+    : <ol class="chapter-list reveal">
+        {list.map((c) => <li><a href={url(c.entry.id)}>{c.entry.data.title}</a></li>)}
+      </ol>}
+  </div>
+  {big && <script is:inline>
+    (function(){var r=document.querySelector('.groups');if(!r)return;var d;
+    function load(){return d||(d=fetch('/tomes/'+r.dataset.tome+'/chapters.json').then(function(x){return x.json()}));}
+    r.addEventListener('toggle',function(e){var g=e.target;if(!g.open||g.dataset.done)return;g.dataset.done=1;var ol=g.querySelector('ol');
+      load().then(function(j){var h='';j.g[g.dataset.k].forEach(function(c){h+='<li value="'+c[0]+'"><a href="/tomes/'+j.t+'/'+c[1]+'/">'+c[2]+'</a></li>';});ol.innerHTML=h;});},true);})();
+  </script>}
 </CodexLayout>

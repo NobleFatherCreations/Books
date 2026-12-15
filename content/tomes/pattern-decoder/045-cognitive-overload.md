@@ -5,7 +5,7 @@ chapter: 45
 title: "Cognitive Overload"
 slug: "cognitive-overload"
 source_html: "instruments/playbook/site/cognitive-overload.html"
-word_count: 989
+word_count: 990
 key_concepts: ["What is Cognitive Overload?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You are handed so much to read, learn or do at once that you cannot think straig
 
 Also called Complexity Saturation, Complexity Shield, Dilution Disguise, Drip Pricing, Fee Diffusion, Financial Obfuscation, Overcomplication, Sneaking, Strategic Confusion, Structural Layering, Waterfall Opacity
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

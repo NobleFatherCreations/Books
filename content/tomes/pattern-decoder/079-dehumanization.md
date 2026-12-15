@@ -5,7 +5,7 @@ chapter: 79
 title: "Dehumanization"
 slug: "dehumanization"
 source_html: "instruments/playbook/site/dehumanization.html"
-word_count: 1085
+word_count: 1086
 key_concepts: ["Safety first","What is Dehumanization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ A person is talked about or handled as a case, a number or a type, and no one se
 
 - We’ll tell him what’s been decided when it’s been decided.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

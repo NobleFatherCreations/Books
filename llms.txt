@@ -418,13 +418,13 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [The Frequency](https://noblefathercreations.com/fractal/the-frequency)
 - [The Largest Body](https://noblefathercreations.com/fractal/the-largest-body)
 
-## The Fractal 2 (519 chapters, 601,161 words)
+## The Fractal 2 (519 chapters, 601,162 words)
 
 - Live: not yet registered in sites.json
 - Text: content/tomes/fractal-2/
 - Index: content/index/tomes/fractal-2.json
 
-## The Fractal: Entertainment & Music Industry (174 chapters, 495,993 words)
+## The Fractal: Entertainment & Music Industry (174 chapters, 496,328 words)
 
 - Live: not yet registered in sites.json
 - Text: content/tomes/fractal-entertainment/
@@ -455,13 +455,13 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - Text: content/tomes/longafter/
 - Index: content/index/tomes/longafter.json
 
-## The Loop (48 chapters, 28,056 words)
+## The Loop (48 chapters, 28,067 words)
 
 - Live: https://noblefathercreations.com/loop
 - Text: content/tomes/loop/
 - Index: content/index/tomes/loop.json
 
-## The Pattern Decoder (379 chapters, 415,585 words)
+## The Pattern Decoder (379 chapters, 415,963 words)
 
 - Live: https://noblefathercreations.com/playbook
 - Text: content/tomes/pattern-decoder/
@@ -514,7 +514,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - Text: content/tomes/repair/
 - Index: content/index/tomes/repair.json
 
-## The Sacred Divide (35 chapters, 620,897 words)
+## The Sacred Divide (35 chapters, 620,979 words)
 
 - Live: https://noblefathercreations.com/faith
 - Text: content/tomes/sacred-divide/
@@ -555,7 +555,7 @@ Existing hub map: https://noblefathercreations.com/llms.txt (hub/llms.txt)
 - [Unification Church / Family Federation](https://noblefathercreations.com/faith/unification-church)
 - [Zoroastrianism](https://noblefathercreations.com/faith/zoroastrianism)
 
-## The Weighing (39 chapters, 21,549 words)
+## The Weighing (39 chapters, 21,550 words)
 
 - Live: https://noblefathercreations.com/scale
 - Text: content/tomes/scale/

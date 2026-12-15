@@ -5,7 +5,7 @@ chapter: 348
 title: "Every tactic"
 slug: "tactics"
 source_html: "instruments/playbook/site/tactics.html"
-word_count: 1679
+word_count: 1680
 key_concepts: ["Turning people against you","Twisting what is real","Dodging blame","Work, school and systems","Control over your life","Guilt, pressure and fear","Love that hooks you","Put-downs that wear you down"]
 media_cue: null
 ---
@@ -14,7 +14,7 @@ media_cue: null
 
 335 manipulation and control tactics in ten groups. Each has its own page in plain words: what it is, what it can sound like, how to tell if it fits, and what you can do.
 
-Not sure what to look for?Answer two short questions in the guide instead.
+Not sure what to look for? Answer two short questions in the guide instead.
 
 ## Turning people against you
 

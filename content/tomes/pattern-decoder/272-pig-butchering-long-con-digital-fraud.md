@@ -5,7 +5,7 @@ chapter: 272
 title: "Pig Butchering (Long-Con Digital Fraud)"
 slug: "pig-butchering-long-con-digital-fraud"
 source_html: "instruments/playbook/site/pig-butchering-long-con-digital-fraud.html"
-word_count: 1336
+word_count: 1337
 key_concepts: ["Safety first","What is Pig Butchering (Long-Con Digital Fraud)?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ A friendly or romantic stranger online spends weeks winning your trust. Then the
 
 - After weeks of chat, they bring up making money and encourage you to take a look.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

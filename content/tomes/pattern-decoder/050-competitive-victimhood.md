@@ -5,7 +5,7 @@ chapter: 50
 title: "Competitive Victimhood"
 slug: "competitive-victimhood"
 source_html: "instruments/playbook/site/competitive-victimhood.html"
-word_count: 1021
+word_count: 1022
 key_concepts: ["What is Competitive Victimhood?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ You say something hurt, and the other person answers with something that hurt th
 
 - I’ve had it much worse, and you don’t see me complaining.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

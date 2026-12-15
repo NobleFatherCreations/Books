@@ -5,7 +5,7 @@ chapter: 46
 title: "Idealize"
 slug: "fractal-entertainment-stage-idealize"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/stage-idealize.html"
-word_count: 3381
+word_count: 3408
 key_concepts: ["Love Bombing","Manufactured Destiny","Manufactured Intimacy","Forced Teaming","Premature Vulnerability / Trauma Dumping","The Rescue Hook","Pedestal Ploy / The Exception Script","Emotional Flooding"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Stage 1 of 8
 
 The approach: attention, warmth and promise arrive before any terms do. 27 tactics, each shown in a person's life, inside an organization, and in the culture around it.
 
-1.1Idealize
+1.1 Idealize
 
 ## Love Bombing
 
@@ -36,7 +36,7 @@ The discovery myth says the moment someone important notices you is the moment y
 
 Seen in these patterns Grooming The False Safe Harbor The Identity Replacement Program The Exception Script The Cult of Personality
 
-1.2Idealize
+1.2 Idealize
 
 ## Manufactured Destiny
 
@@ -56,7 +56,7 @@ Civilizational
 
 Seen in these patterns The Exception Script The Cult of Personality
 
-1.3Idealize
+1.3 Idealize
 
 ## Manufactured Intimacy
 
@@ -78,7 +78,7 @@ The studio is treated as a confessional where everyone bares their soul — so i
 
 Seen in these patterns Grooming The False Safe Harbor The Long Con The Digital Hostage
 
-1.4Idealize
+1.4 Idealize
 
 ## Forced Teaming
 
@@ -100,7 +100,7 @@ Civilizational
 
 Seen in these patterns The Loyalty Trap Manufactured Crisis Bonding The Phantom Equity The Crisis Covenant
 
-1.5Idealize
+1.5 Idealize
 
 ## Premature Vulnerability / Trauma Dumping
 
@@ -122,7 +122,7 @@ Lore about the tortured genius who gave everything makes heavy early disclosure 
 
 Seen in these patterns The Savior Trap The Mirror Hook
 
-1.7Idealize
+1.7 Idealize
 
 ## The Rescue Hook
 
@@ -142,7 +142,7 @@ The romance of the struggling indie that "just needs one hit" leaves artists fee
 
 Seen in these patterns The Savior Trap
 
-1.8Idealize
+1.8 Idealize
 
 ## Pedestal Ploy / The Exception Script
 
@@ -164,7 +164,7 @@ Star culture lifts the frontperson above the players, writers and crew — a ped
 
 Seen in these patterns The Compliment Trap The Approval Addiction Social Currency Manipulation The Smear-and-Replace
 
-1.9Idealize
+1.9 Idealize
 
 ## Emotional Flooding
 
@@ -186,7 +186,7 @@ The big moment is sold as the most emotional night of your life — so the adren
 
 Seen in these patterns Manufactured Crisis Bonding
 
-1.10Idealize
+1.10 Idealize
 
 ## Exclusive Meaning
 
@@ -208,7 +208,7 @@ Civilizational
 
 Seen in these patterns The Alliance Fracture The Exception Script The Allocation Scarcity Engine
 
-1.11Idealize
+1.11 Idealize
 
 ## Loan-Sharking Gifts
 
@@ -230,7 +230,7 @@ The belief that help in this business is pure generosity hides how a gift can be
 
 Seen in these patterns Emotional Debt Spiral The Gratitude Prison The Platform Lock-In The Weaponized Gift Economy
 
-1.12Idealize
+1.12 Idealize
 
 ## Weaponized Generosity in Public
 
@@ -250,7 +250,7 @@ Civilizational
 
 Seen in these patterns The Gratitude Prison The Weaponized Gift Economy
 
-1.13Idealize
+1.13 Idealize
 
 ## Performative Public Affection / Dr. Jekyll and Mr. Hyde
 
@@ -272,7 +272,7 @@ Fans and press see onstage chemistry and assume it continues offstage — a habi
 
 Seen in these patterns The Golden Cage Concern Masking Velvet Glove Control The Performative Ally The Double Life Manager The Benevolent Dictator
 
-1.14Idealize
+1.14 Idealize
 
 ## Mirroring-on-Demand
 
@@ -292,7 +292,7 @@ Civilizational
 
 A business that prizes "getting the vibe" rewards people who reflect artists back to themselves — so mirroring passes for understanding.
 
-1.15Idealize
+1.15 Idealize
 
 ## Credential-Costuming
 
@@ -312,7 +312,7 @@ The business runs on name-dropping, so a confident claim of connections is often
 
 Seen in these patterns Knowledge Weaponization
 
-1.17Idealize
+1.17 Idealize
 
 ## Catfishing
 
@@ -334,7 +334,7 @@ Because breaks so often seem to arrive through a message, young artists learn to
 
 Seen in these patterns Bait and Switch The Mirror Hook
 
-1.18Idealize
+1.18 Idealize
 
 ## Social Engineering
 
@@ -356,7 +356,7 @@ Civilizational
 
 Seen in these patterns The Long Con
 
-1.19Idealize
+1.19 Idealize
 
 ## "We're Family" Erasure
 
@@ -376,7 +376,7 @@ Civilizational
 
 Seen in these patterns The False Safe Harbor The Dependency Web The Loyalty Trap The Total Institution The Cult of Personality
 
-1.20Idealize
+1.20 Idealize
 
 ## Golden Child Elevation
 
@@ -394,7 +394,7 @@ Civilizational
 
 The legend of the natural who made it overnight is told as proof the business is fair — one shining example held up so every other artist's struggle reads as a personal failing.
 
-1.21Idealize
+1.21 Idealize
 
 ## Tokenism
 
@@ -416,7 +416,7 @@ The belief that one face on the lineup poster means the business belongs to ever
 
 Seen in these patterns The Performative Ally
 
-1.22Idealize
+1.22 Idealize
 
 ## Performative Allyship / False Solidarity
 
@@ -436,7 +436,7 @@ The norm that a statement is the response — companies in the business judged b
 
 Seen in these patterns The Halo Shield
 
-1.8Idealize
+1.8 Idealize
 
 ## Premature Trust Extraction
 
@@ -456,7 +456,7 @@ The idea that a real artist is an open book — newcomers taught that pouring ev
 
 Seen in these patterns The Mirror Hook
 
-1.9Idealize
+1.9 Idealize
 
 ## Identity Auditing
 
@@ -478,7 +478,7 @@ The business treats knowing everything about its talent as care — so having yo
 
 Seen in these patterns Social Currency Manipulation
 
-1.13Idealize
+1.13 Idealize
 
 ## Rescuer Positioning
 
@@ -498,7 +498,7 @@ Civilizational
 
 The myth of the one person who finally "gets you" and saves your career — so whoever arrives during your worst moment is easily mistaken for a lifeline rather than another party with interests.
 
-1.23Idealize
+1.23 Idealize
 
 ## Pacing and Leading
 
@@ -518,7 +518,7 @@ The industry story of the patient mentor who meets you where you are makes gradu
 
 Seen in these patterns The Mirror Hook
 
-1.24Idealize
+1.24 Idealize
 
 ## Performative Reception
 
@@ -540,7 +540,7 @@ The business has learned that a kind reply ends most complaints — so warmth an
 
 Seen in these patterns The Investigation Theater The Circular Referral Loop The Policy Shield The Apology Substitute The Statute of Limitations Exploit
 
-1.25Idealize
+1.25 Idealize
 
 ## Target Selection
 
@@ -562,7 +562,7 @@ The discovery story loves the lonely outsider who gets picked — so attention a
 
 Seen in these patterns The Alliance Fracture The Student Athlete Extraction
 
-1.26Idealize
+1.26 Idealize
 
 ## Gatekeeper Grooming
 

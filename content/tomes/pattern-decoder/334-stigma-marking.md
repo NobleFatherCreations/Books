@@ -5,7 +5,7 @@ chapter: 334
 title: "Stigma Marking"
 slug: "stigma-marking"
 source_html: "instruments/playbook/site/stigma-marking.html"
-word_count: 1105
+word_count: 1106
 key_concepts: ["What is Stigma Marking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Stigma Marking is when a system makes a person’s need, status or condition vis
 
 Also called Architectural Stigma, Categorical Visibility, Peer Witnessing
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

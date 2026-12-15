@@ -5,7 +5,7 @@ chapter: 207
 title: "Love Bombing"
 slug: "love-bombing"
 source_html: "instruments/playbook/site/love-bombing.html"
-word_count: 1231
+word_count: 1232
 key_concepts: ["Safety first","What is Love Bombing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Someone showers you with love, praise and big promises far faster than they coul
 
 - Let’s get away this weekend, just us. I already booked it.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 10
 title: "Hare Krishna / ISKCON"
 slug: "hare-krishna"
 source_html: "library/faith/hare-krishna.html"
-word_count: 18500
+word_count: 18502
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1562,7 +1562,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 Sources for this section: 1 3
 
-### United States · 1983–1996New Vrindaban
+### United States · 1983–1996 New Vrindaban
 
 - when: 1983–1996
 
@@ -1576,7 +1576,7 @@ Sources for this section: 1 3
 
 - grade: Documented
 
-### India · 2000 to the presentThe temple two ISKCONs claimed
+### India · 2000 to the present The temple two ISKCONs claimed
 
 - when: 2000 to the present (review pending)
 

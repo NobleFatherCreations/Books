@@ -5,7 +5,7 @@ chapter: 247
 title: "Non-Apology Apologies"
 slug: "non-apology-apologies"
 source_html: "instruments/playbook/site/non-apology-apologies.html"
-word_count: 1000
+word_count: 1001
 key_concepts: ["What is Non-Apology Apologies?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone says sorry, but the sorry is about how you took it, not what they did. Y
 
 Also called Non-Apology Apology, Faux Apology
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

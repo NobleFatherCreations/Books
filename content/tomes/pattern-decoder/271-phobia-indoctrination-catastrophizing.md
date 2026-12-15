@@ -5,7 +5,7 @@ chapter: 271
 title: "Phobia Indoctrination / Catastrophizing"
 slug: "phobia-indoctrination-catastrophizing"
 source_html: "instruments/playbook/site/phobia-indoctrination-catastrophizing.html"
-word_count: 1093
+word_count: 1094
 key_concepts: ["Safety first","What is Phobia Indoctrination / Catastrophizing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ After so many scary stories about one choice, just thinking of it brings panic. 
 
 Also called Catastrophizing as Control, Phobia Indoctrination
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

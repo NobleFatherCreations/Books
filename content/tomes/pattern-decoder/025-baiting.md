@@ -5,7 +5,7 @@ chapter: 25
 title: "Baiting"
 slug: "baiting"
 source_html: "instruments/playbook/site/baiting.html"
-word_count: 999
+word_count: 1000
 key_concepts: ["What is Baiting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone pokes at you until you snap, then points to your reaction as proof that 
 
 Also called Reactive Abuse Provocation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

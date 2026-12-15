@@ -5,7 +5,7 @@ chapter: 251
 title: "Obligation Hooks"
 slug: "obligation-hooks"
 source_html: "instruments/playbook/site/obligation-hooks.html"
-word_count: 1036
+word_count: 1037
 key_concepts: ["What is Obligation Hooks?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone gives you a secret or a sacrifice, or expects things they never told you
 
 Also called Obligation Installation, Social Debt Invocation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

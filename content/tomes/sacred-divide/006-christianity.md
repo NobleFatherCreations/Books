@@ -5,7 +5,7 @@ chapter: 6
 title: "Christianity"
 slug: "christianity"
 source_html: "library/faith/christianity.html"
-word_count: 21076
+word_count: 21080
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1616,7 +1616,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### England · 2024The Smyth review and a resignation
+### England · 2024 The Smyth review and a resignation
 
 - when: 2024
 
@@ -1630,7 +1630,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United States · 2022The list the convention said it could not keep
+### United States · 2022 The list the convention said it could not keep
 
 - when: 2022
 
@@ -1644,7 +1644,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United States · 2014A megachurch that dissolved
+### United States · 2014 A megachurch that dissolved
 
 - when: 2014
 
@@ -1658,7 +1658,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United States · 2021A posthumous investigation
+### United States · 2021 A posthumous investigation
 
 - when: 2021
 

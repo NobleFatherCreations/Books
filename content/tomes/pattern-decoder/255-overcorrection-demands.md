@@ -5,7 +5,7 @@ chapter: 255
 title: "Overcorrection Demands"
 slug: "overcorrection-demands"
 source_html: "instruments/playbook/site/overcorrection-demands.html"
-word_count: 1140
+word_count: 1141
 key_concepts: ["Safety first","What is Overcorrection Demands?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ You make a small mistake and are asked for a very large apology or payment. When
 
 Also called Forced Submission
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

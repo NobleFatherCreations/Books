@@ -5,7 +5,7 @@ chapter: 284
 title: "Premature Exclusivity"
 slug: "premature-exclusivity"
 source_html: "instruments/playbook/site/premature-exclusivity.html"
-word_count: 1046
+word_count: 1047
 key_concepts: ["What is Premature Exclusivity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Someone asks you to be exclusive far sooner than you can know them. If you want 
 
 - I deleted the apps last night. I assumed you would too.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

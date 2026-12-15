@@ -5,7 +5,7 @@ chapter: 234
 title: "Moral Disengagement"
 slug: "moral-disengagement"
 source_html: "instruments/playbook/site/moral-disengagement.html"
-word_count: 1239
+word_count: 1240
 key_concepts: ["Safety first","What is Moral Disengagement?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Moral Disengagement is the way harm gets talked about so that it stops feeling l
 
 - It was only a joke. No real harm done.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

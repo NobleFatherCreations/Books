@@ -5,7 +5,7 @@ chapter: 154
 title: "Health Sabotage"
 slug: "health-sabotage"
 source_html: "instruments/playbook/site/health-sabotage.html"
-word_count: 1171
+word_count: 1172
 key_concepts: ["Safety first","What is Health Sabotage?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Someone interferes with your pills, sleep, food or appointments in ways that wea
 
 - I can’t take you to the clinic today, something’s come up. Again.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 89
 title: "Doctrine Over Person"
 slug: "doctrine-over-person"
 source_html: "instruments/playbook/site/doctrine-over-person.html"
-word_count: 1107
+word_count: 1108
 key_concepts: ["Safety first","What is Doctrine Over Person?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ When what you lived through does not match what the group teaches, you are told 
 
 - You felt hurt because you’re still attached to your old self.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

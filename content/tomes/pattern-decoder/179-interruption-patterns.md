@@ -5,7 +5,7 @@ chapter: 179
 title: "Interruption Patterns"
 slug: "interruption-patterns"
 source_html: "instruments/playbook/site/interruption-patterns.html"
-word_count: 1044
+word_count: 1045
 key_concepts: ["What is Interruption Patterns?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ In meetings or at the table, the same person keeps getting talked over, so their
 
 - “What she’s trying to say is...” followed by a different version of her point.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 253
 title: "Orbiting"
 slug: "orbiting"
 source_html: "instruments/playbook/site/orbiting.html"
-word_count: 930
+word_count: 931
 key_concepts: ["What is Orbiting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Orbiting is when someone who has ended contact, or been distanced, keeps watchin
 
 - Saw you’re seeing someone new. Cute.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

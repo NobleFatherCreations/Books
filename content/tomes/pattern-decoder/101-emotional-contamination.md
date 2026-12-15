@@ -5,7 +5,7 @@ chapter: 101
 title: "Emotional Contamination"
 slug: "emotional-contamination"
 source_html: "instruments/playbook/site/emotional-contamination.html"
-word_count: 1182
+word_count: 1183
 key_concepts: ["What is Emotional Contamination?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Emotional Contamination is the habit of breaking into someone’s good moment wi
 
 - Before we toast, I just want to say I’m still upset about the money.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

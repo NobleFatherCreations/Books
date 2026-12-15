@@ -5,7 +5,7 @@ chapter: 319
 title: "Semantic Traps"
 slug: "semantic-traps"
 source_html: "instruments/playbook/site/semantic-traps.html"
-word_count: 968
+word_count: 969
 key_concepts: ["What is Semantic Traps?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ One small slip in how you phrased something becomes the whole argument. You end 
 
 - That’s not what I said. I said ‘maybe,’ and you heard ‘yes.’
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

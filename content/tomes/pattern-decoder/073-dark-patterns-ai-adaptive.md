@@ -5,7 +5,7 @@ chapter: 73
 title: "Dark Patterns (AI-Adaptive)"
 slug: "dark-patterns-ai-adaptive"
 source_html: "instruments/playbook/site/dark-patterns-ai-adaptive.html"
-word_count: 1177
+word_count: 1178
 key_concepts: ["What is Dark Patterns (AI-Adaptive)?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Apps and websites sometimes set up screens so you agree, buy or share more than 
 
 - A countdown timer that resets when you reload the page.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

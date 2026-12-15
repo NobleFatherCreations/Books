@@ -5,7 +5,7 @@ chapter: 282
 title: "Predictive Tracking"
 slug: "predictive-tracking"
 source_html: "instruments/playbook/site/predictive-tracking.html"
-word_count: 1118
+word_count: 1119
 key_concepts: ["Safety first","What is Predictive Tracking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Predictive Tracking is when people are sorted into tracks, groups, bands or labe
 
 Also called Automatic Sorting, Intervention Channeling, Track Solidification
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 61
 title: "Controlled Communication"
 slug: "controlled-communication"
 source_html: "instruments/playbook/site/controlled-communication.html"
-word_count: 1122
+word_count: 1123
 key_concepts: ["Safety first","What is Controlled Communication?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Controlled Communication is the dictating of how, when and whether a person may 
 
 Also called Communication Chain Restriction, Constraining Verbal Expression, Vocal Regulation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

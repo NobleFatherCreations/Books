@@ -5,7 +5,7 @@ chapter: 106
 title: "Emotional Sequencing"
 slug: "emotional-sequencing"
 source_html: "instruments/playbook/site/emotional-sequencing.html"
-word_count: 1229
+word_count: 1230
 key_concepts: ["Safety first","What is Emotional Sequencing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Emotional Sequencing is a rapid run of emotions, such as warmth, anger, tears, c
 
 Also called Emotional Non Sequiturs, Erratic Emotional Behavior
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

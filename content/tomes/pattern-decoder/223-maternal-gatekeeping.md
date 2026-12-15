@@ -5,7 +5,7 @@ chapter: 223
 title: "Maternal Gatekeeping"
 slug: "maternal-gatekeeping"
 source_html: "instruments/playbook/site/maternal-gatekeeping.html"
-word_count: 1107
+word_count: 1108
 key_concepts: ["What is Maternal Gatekeeping?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ One parent keeps correcting or redoing how the other cares for the child. The ot
 
 - You did put his socks on inside out. I’ll fix it.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

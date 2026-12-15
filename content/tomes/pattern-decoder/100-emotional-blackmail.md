@@ -5,7 +5,7 @@ chapter: 100
 title: "Emotional Blackmail"
 slug: "emotional-blackmail"
 source_html: "instruments/playbook/site/emotional-blackmail.html"
-word_count: 1156
+word_count: 1157
 key_concepts: ["Safety first","What is Emotional Blackmail?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Someone makes their love, their company or their goodwill depend on you giving i
 
 Also called Conditional Love, Conditional Safety, Emotional Blackmail via Implicit Consequence, Revocation Threat
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

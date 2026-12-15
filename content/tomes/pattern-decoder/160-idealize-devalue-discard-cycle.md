@@ -5,7 +5,7 @@ chapter: 160
 title: "Idealize-Devalue-Discard Cycle"
 slug: "idealize-devalue-discard-cycle"
 source_html: "instruments/playbook/site/idealize-devalue-discard-cycle.html"
-word_count: 1123
+word_count: 1124
 key_concepts: ["What is Idealize-Devalue-Discard Cycle?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ At first you are treated as perfect, then slowly as a disappointment. Then you a
 
 - The ambition I loved is just selfishness, honestly.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

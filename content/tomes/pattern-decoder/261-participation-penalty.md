@@ -5,7 +5,7 @@ chapter: 261
 title: "Participation Penalty"
 slug: "participation-penalty"
 source_html: "instruments/playbook/site/participation-penalty.html"
-word_count: 1156
+word_count: 1157
 key_concepts: ["Safety first","What is Participation Penalty?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Participation Penalty describes a setting where taking part, asking for help or 
 
 Also called Engagement-Exposure Equation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

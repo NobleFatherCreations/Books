@@ -5,7 +5,7 @@ chapter: 114
 title: "False Authority"
 slug: "false-authority"
 source_html: "instruments/playbook/site/false-authority.html"
-word_count: 1066
+word_count: 1067
 key_concepts: ["What is False Authority?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Someone gives you their opinion but speaks as if it were plain fact. If you disa
 
 - Anyone sensible would see it this way.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

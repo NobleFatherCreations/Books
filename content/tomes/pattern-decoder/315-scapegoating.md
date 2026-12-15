@@ -5,7 +5,7 @@ chapter: 315
 title: "Scapegoating"
 slug: "scapegoating"
 source_html: "instruments/playbook/site/scapegoating.html"
-word_count: 1070
+word_count: 1071
 key_concepts: ["What is Scapegoating?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ When something goes wrong for a whole group, one person is named as the cause an
 
 Also called Sacrificial Repositioning
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 280
 title: "Post-Truth Epistemic Manipulation"
 slug: "post-truth-epistemic-manipulation"
 source_html: "instruments/playbook/site/post-truth-epistemic-manipulation.html"
-word_count: 1096
+word_count: 1097
 key_concepts: ["What is Post-Truth Epistemic Manipulation?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ People are pushed to feel that no one can know what is true, so they stop checki
 
 - That’s your truth; here’s mine.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

@@ -5,7 +5,7 @@ chapter: 256
 title: "Pacing and Leading"
 slug: "pacing-and-leading"
 source_html: "instruments/playbook/site/pacing-and-leading.html"
-word_count: 1143
+word_count: 1144
 key_concepts: ["Safety first","What is Pacing and Leading?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Pacing and Leading is first matching another person’s rhythm, mood, words and 
 
 - Maybe your friends don’t really get you the way I do.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

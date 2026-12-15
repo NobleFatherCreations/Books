@@ -53,3 +53,4 @@ dist/
 # Heavy video stays out of Git and out of deploys (R2 + PUBLIC_MEDIA_CDN_URL). Files already tracked in exports/, hub/ and library/ are untouched.
 *.mp4
 content/tiktok-deck/out/
+staging/print/

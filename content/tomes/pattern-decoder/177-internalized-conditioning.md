@@ -5,7 +5,7 @@ chapter: 177
 title: "Internalized Conditioning"
 slug: "internalized-conditioning"
 source_html: "instruments/playbook/site/internalized-conditioning.html"
-word_count: 1198
+word_count: 1199
 key_concepts: ["What is Internalized Conditioning?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ The rules of someone who once controlled the room now play inside your own head,
 
 - I can’t eat that in front of people. Nobody has said a word, I just can’t.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

@@ -5,7 +5,7 @@ chapter: 140
 title: "Gatekeeper Grooming"
 slug: "gatekeeper-grooming"
 source_html: "instruments/playbook/site/gatekeeper-grooming.html"
-word_count: 1182
+word_count: 1183
 key_concepts: ["Safety first","What is Gatekeeper Grooming?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Gatekeeper Grooming, also called Grooming the Environment, is when the people ar
 
 Also called Grooming the Environment
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

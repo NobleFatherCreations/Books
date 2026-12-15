@@ -5,7 +5,7 @@ chapter: 211
 title: "Lying"
 slug: "lying"
 source_html: "instruments/playbook/site/lying.html"
-word_count: 1068
+word_count: 1069
 key_concepts: ["What is Lying?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Someone tells you something they know is not true, and you make choices based on
 
 - The payment went through last week.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

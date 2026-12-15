@@ -5,7 +5,7 @@ chapter: 300
 title: "Replacement Display"
 slug: "replacement-display"
 source_html: "instruments/playbook/site/replacement-display.html"
-word_count: 922
+word_count: 923
 key_concepts: ["What is Replacement Display?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Replacement Display is publicly showcasing your replacement in a way that signal
 
 - Look at the photos from our trip. You’d never have enjoyed it this much.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

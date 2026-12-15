@@ -5,7 +5,7 @@ chapter: 217
 title: "Manufactured Consent"
 slug: "manufactured-consent"
 source_html: "instruments/playbook/site/manufactured-consent.html"
-word_count: 1163
+word_count: 1164
 key_concepts: ["What is Manufactured Consent?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ You feel you made up your own mind about a decision. But the facts and choices y
 
 Also called Consent Fabrication, Democratic Validation, Mutual Agreement Fabrication, Silence Harvesting
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

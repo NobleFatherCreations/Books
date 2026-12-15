@@ -5,7 +5,7 @@ chapter: 337
 title: "Strategic Apathy / Weaponized Indifference"
 slug: "strategic-apathy-weaponized-indifference"
 source_html: "instruments/playbook/site/strategic-apathy-weaponized-indifference.html"
-word_count: 970
+word_count: 971
 key_concepts: ["What is Strategic Apathy / Weaponized Indifference?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You are told ‘I don’t care, you decide’, and then whatever you choose turn
 
 Also called Strategic Apathy, Weaponized Indifference
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

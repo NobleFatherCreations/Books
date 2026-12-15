@@ -5,7 +5,7 @@ chapter: 310
 title: "Ritualized Exhaustion"
 slug: "ritualized-exhaustion"
 source_html: "instruments/playbook/site/ritualized-exhaustion.html"
-word_count: 1137
+word_count: 1138
 key_concepts: ["Safety first","What is Ritualized Exhaustion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ You are kept so busy and so short of sleep that you have nothing left for thinki
 
 Also called Induced Debility
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 331
 title: "Solution Theater"
 slug: "solution-theater"
 source_html: "instruments/playbook/site/solution-theater.html"
-word_count: 1112
+word_count: 1113
 key_concepts: ["What is Solution Theater?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Solution Theater is a fix that is easy to see and that leaves the cause alone. A
 
 Also called Support Theater, Vendor Solution Adoption
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

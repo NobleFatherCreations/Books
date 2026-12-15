@@ -5,7 +5,7 @@ chapter: 59
 title: "Contradiction Stacking"
 slug: "contradiction-stacking"
 source_html: "instruments/playbook/site/contradiction-stacking.html"
-word_count: 992
+word_count: 993
 key_concepts: ["What is Contradiction Stacking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Whatever you say back seems to prove the other half right: first the thing never
 
 Also called Reality Layering
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

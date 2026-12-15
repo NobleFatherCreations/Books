@@ -5,7 +5,7 @@ chapter: 268
 title: "Performative Reception"
 slug: "performative-reception"
 source_html: "instruments/playbook/site/performative-reception.html"
-word_count: 1105
+word_count: 1106
 key_concepts: ["Safety first","What is Performative Reception?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Performative Reception is when a concern is received with warmth, speed and symp
 
 Also called Institutional Intake Performance, Procedural Legitimation, Responsive Performance, Responsive Velocity, Sympathetic Intake
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 351
 title: "The “Good Woman Program”"
 slug: "the-good-woman-program"
 source_html: "instruments/playbook/site/the-good-woman-program.html"
-word_count: 1168
+word_count: 1169
 key_concepts: ["What is The “Good Woman Program”?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Unwritten rules praise women for putting others first and quietly punish them fo
 
 - Why can’t you just be nice about it?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

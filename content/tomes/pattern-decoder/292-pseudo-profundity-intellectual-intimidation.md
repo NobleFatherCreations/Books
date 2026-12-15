@@ -5,7 +5,7 @@ chapter: 292
 title: "Pseudo-Profundity / Intellectual Intimidation"
 slug: "pseudo-profundity-intellectual-intimidation"
 source_html: "instruments/playbook/site/pseudo-profundity-intellectual-intimidation.html"
-word_count: 1006
+word_count: 1007
 key_concepts: ["What is Pseudo-Profundity / Intellectual Intimidation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Someone speaks in big, abstract words that sound impressive but never land on an
 
 Also called Complexity-as-Authority
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

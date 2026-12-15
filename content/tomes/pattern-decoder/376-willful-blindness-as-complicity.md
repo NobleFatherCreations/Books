@@ -5,7 +5,7 @@ chapter: 376
 title: "Willful Blindness as Complicity"
 slug: "willful-blindness-as-complicity"
 source_html: "instruments/playbook/site/willful-blindness-as-complicity.html"
-word_count: 1113
+word_count: 1114
 key_concepts: ["What is Willful Blindness as Complicity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone who could see the harm doesn’t look and doesn’t ask, then says they 
 
 Also called Active Danger Preservation, Successor Enablement, Systemic Neglect Documentation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

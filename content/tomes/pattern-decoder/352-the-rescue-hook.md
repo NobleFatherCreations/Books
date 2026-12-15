@@ -5,7 +5,7 @@ chapter: 352
 title: "The Rescue Hook"
 slug: "the-rescue-hook"
 source_html: "instruments/playbook/site/the-rescue-hook.html"
-word_count: 1083
+word_count: 1084
 key_concepts: ["What is The Rescue Hook?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Someone seems unable to cope, and you step in without being asked. Over time you
 
 - I don’t know what I’d do without you. I really can’t do this by myself.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

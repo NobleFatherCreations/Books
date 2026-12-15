@@ -5,7 +5,7 @@ chapter: 243
 title: "Name-Calling Disguised as Humor"
 slug: "name-calling-disguised-as-humor"
 source_html: "instruments/playbook/site/name-calling-disguised-as-humor.html"
-word_count: 963
+word_count: 964
 key_concepts: ["What is Name-Calling Disguised as Humor?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone says something insulting and wraps it in ‘just kidding’, so if you a
 
 Also called Sarcasm as Weapon, Humor as Weapon
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

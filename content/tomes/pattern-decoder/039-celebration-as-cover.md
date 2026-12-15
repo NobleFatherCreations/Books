@@ -5,7 +5,7 @@ chapter: 39
 title: "Celebration as Cover"
 slug: "celebration-as-cover"
 source_html: "instruments/playbook/site/celebration-as-cover.html"
-word_count: 1042
+word_count: 1043
 key_concepts: ["What is Celebration as Cover?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Celebration as Cover is when overwork, self-funding or sacrifice is praised in p
 
 Also called Celebration Capture, Celebration as Extraction Cover
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

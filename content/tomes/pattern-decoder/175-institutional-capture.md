@@ -5,7 +5,7 @@ chapter: 175
 title: "Institutional Capture"
 slug: "institutional-capture"
 source_html: "instruments/playbook/site/institutional-capture.html"
-word_count: 1205
+word_count: 1206
 key_concepts: ["Safety first","What is Institutional Capture?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Institutional Capture is when the place you would normally turn to for help has 
 
 Also called System Recruitment
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

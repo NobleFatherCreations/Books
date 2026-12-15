@@ -5,7 +5,7 @@ chapter: 367
 title: "Victim Blaming"
 slug: "victim-blaming"
 source_html: "instruments/playbook/site/victim-blaming.html"
-word_count: 1191
+word_count: 1192
 key_concepts: ["Safety first","What is Victim Blaming?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Victim Blaming shifts responsibility for a harm toward the person who was harmed
 
 - You must have said something to set him off.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

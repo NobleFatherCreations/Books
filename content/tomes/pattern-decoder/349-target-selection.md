@@ -5,7 +5,7 @@ chapter: 349
 title: "Target Selection"
 slug: "target-selection"
 source_html: "instruments/playbook/site/target-selection.html"
-word_count: 1201
+word_count: 1202
 key_concepts: ["Safety first","What is Target Selection?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Target Selection is when one person is singled out for special attention because
 
 Also called Talent Identification and Institutional Capture
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

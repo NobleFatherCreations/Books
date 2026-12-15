@@ -5,7 +5,7 @@ chapter: 127
 title: "Flying Monkeys / Proxy Recruitment"
 slug: "flying-monkeys-proxy-recruitment"
 source_html: "instruments/playbook/site/flying-monkeys-proxy-recruitment.html"
-word_count: 1272
+word_count: 1273
 key_concepts: ["Safety first","What is Flying Monkeys / Proxy Recruitment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -40,7 +40,7 @@ People close to you start passing on someone else’s demands or questions. They
 
 Also called Proxy Recruitment, Flying Monkeys, Parental Amplification, Peer Pressure Weaponization, Proxy Control
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 240
 title: "Moving Goalposts"
 slug: "moving-goalposts"
 source_html: "instruments/playbook/site/moving-goalposts.html"
-word_count: 1077
+word_count: 1078
 key_concepts: ["What is Moving Goalposts?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You do what was asked, and then the request changes, again and again. You can ne
 
 Also called Milestone Migration, Moving the Goalpost, Standards Shifting
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

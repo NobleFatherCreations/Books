@@ -5,7 +5,7 @@ chapter: 336
 title: "Stonewalling"
 slug: "stonewalling"
 source_html: "instruments/playbook/site/stonewalling.html"
-word_count: 963
+word_count: 964
 key_concepts: ["What is Stonewalling?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Stonewalling is a complete refusal to engage with a concern: no answer, no argum
 
 - Your complaint has been received. No further update is available.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

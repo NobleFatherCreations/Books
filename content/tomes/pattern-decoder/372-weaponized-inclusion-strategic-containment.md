@@ -5,7 +5,7 @@ chapter: 372
 title: "Weaponized Inclusion / Strategic Containment"
 slug: "weaponized-inclusion-strategic-containment"
 source_html: "instruments/playbook/site/weaponized-inclusion-strategic-containment.html"
-word_count: 1051
+word_count: 1052
 key_concepts: ["What is Weaponized Inclusion / Strategic Containment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ You get invited in and given a seat, but the real decisions happen elsewhere. An
 
 Also called Critique Absorption, Dissent Absorption, Inclusion Capture
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

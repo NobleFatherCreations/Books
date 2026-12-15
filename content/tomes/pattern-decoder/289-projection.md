@@ -5,7 +5,7 @@ chapter: 289
 title: "Projection"
 slug: "projection"
 source_html: "instruments/playbook/site/projection.html"
-word_count: 1063
+word_count: 1064
 key_concepts: ["What is Projection?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You say something is happening, and you are told you are the one doing it, even 
 
 - You’re always accusing me of lying. You’re the liar here.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

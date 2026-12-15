@@ -5,7 +5,7 @@ chapter: 17
 title: "Judaism"
 slug: "judaism"
 source_html: "library/faith/judaism.html"
-word_count: 19195
+word_count: 19198
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1582,7 +1582,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### United Kingdom · 2009The school that asked who counts
+### United Kingdom · 2009 The school that asked who counts
 
 - when: 2009
 
@@ -1596,7 +1596,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Israel · 2021Conversions recognized
+### Israel · 2021 Conversions recognized
 
 - when: 2021
 
@@ -1610,7 +1610,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Israel · 2023Marriage by video link
+### Israel · 2023 Marriage by video link
 
 - when: 2023
 

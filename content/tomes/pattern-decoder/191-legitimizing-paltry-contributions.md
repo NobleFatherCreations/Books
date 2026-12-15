@@ -5,7 +5,7 @@ chapter: 191
 title: "Legitimizing Paltry Contributions"
 slug: "legitimizing-paltry-contributions"
 source_html: "instruments/playbook/site/legitimizing-paltry-contributions.html"
-word_count: 1035
+word_count: 1036
 key_concepts: ["What is Legitimizing Paltry Contributions?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Legitimizing Paltry Contributions frames a request so that even the smallest con
 
 - We’re not asking for much. Anything at all, really.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

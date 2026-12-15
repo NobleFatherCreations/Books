@@ -5,7 +5,7 @@ chapter: 112
 title: "Experience Erasure"
 slug: "experience-erasure"
 source_html: "instruments/playbook/site/experience-erasure.html"
-word_count: 1142
+word_count: 1143
 key_concepts: ["What is Experience Erasure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Experience Erasure is when an institution declares that real skill, work or hist
 
 Also called Status Reset, Theoretical Displacement
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

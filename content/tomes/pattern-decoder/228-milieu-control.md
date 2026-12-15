@@ -5,7 +5,7 @@ chapter: 228
 title: "Milieu Control"
 slug: "milieu-control"
 source_html: "instruments/playbook/site/milieu-control.html"
-word_count: 1201
+word_count: 1202
 key_concepts: ["Safety first","What is Milieu Control?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ The group decides what you may read, hear and say, and who you may talk to. In t
 
 - Anyone you talk to outside should be mentioned to your leader first.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

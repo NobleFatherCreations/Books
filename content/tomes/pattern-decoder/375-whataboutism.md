@@ -5,7 +5,7 @@ chapter: 375
 title: "Whataboutism"
 slug: "whataboutism"
 source_html: "instruments/playbook/site/whataboutism.html"
-word_count: 1034
+word_count: 1035
 key_concepts: ["What is Whataboutism?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ You raise a problem, and instead of a reply you get a different problem about yo
 
 - Well, what about when you left me waiting at the airport?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

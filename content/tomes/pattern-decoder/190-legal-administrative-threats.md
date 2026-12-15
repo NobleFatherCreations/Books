@@ -5,7 +5,7 @@ chapter: 190
 title: "Legal / Administrative Threats"
 slug: "legal-administrative-threats"
 source_html: "instruments/playbook/site/legal-administrative-threats.html"
-word_count: 1303
+word_count: 1304
 key_concepts: ["Safety first","What is Legal / Administrative Threats?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Whenever you disagree, they bring up the police, a lawyer, your boss or an agenc
 
 Also called Legal/Administrative Threats
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

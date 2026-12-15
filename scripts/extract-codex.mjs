@@ -70,7 +70,7 @@ export function htmlToLines(html, opts = {}) {
   const tagRe = /<!--[\s\S]*?-->|<(\/?)([a-zA-Z][\w:-]*)((?:[^>"']|"[^"]*"|'[^']*')*)>|<!\w[^>]*>|<\?[\s\S]*?\?>|[^<]+|</g;
   const stack = []; // {tag, skip}
   let skipDepth = 0, mainDepth = hasMain ? 0 : 1, liDepth = 0, bqDepth = 0, headLevel = 0, preDepth = 0;
-  let buf = '', gap = false; // gap: an inline element just closed with no whitespace after it
+  let buf = '', gap = false, tedge = false; // tedge: last token was an inline tag (open or close) // gap: an inline element just closed with no whitespace after it
   const decode = (s) => s.replace(/&(#x[0-9a-fA-F]+|#\d+|[a-zA-Z][a-zA-Z0-9]*);/g, (m, e) => {
     if (e[0] === '#') { const cp = e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10); try { return cp === 160 ? ' ' : String.fromCodePoint(cp); } catch { res.unknown.add(m); return m; } }
     if (Object.hasOwn(ENT, e)) return ENT[e];
@@ -97,7 +97,12 @@ export function htmlToLines(html, opts = {}) {
       if (tok === '<') { if (skipDepth === 0 && mainDepth > 0) buf += '<'; continue; }
       const t = decode(tok); if (t) gap = false;
       if (skipDepth > 0) { res.skippedWords += countWords(t); continue; }
-      if (mainDepth > 0) buf += t;
+      if (mainDepth > 0) {
+        // text glued to an inline tag: '</b>Next' or 'word<i>Next': a lowercase/punctuation end meeting a capital start is two words
+        if (tedge && buf && /[a-z0-9.,;:!?)”’]$/.test(buf) && /^[A-Z]/.test(t)) buf += ' ';
+        buf += t;
+      }
+      tedge = false;
       continue;
     }
     const closing = m[1] === '/', tag = m[2].toLowerCase(), a = m[3] || '';
@@ -115,6 +120,7 @@ export function htmlToLines(html, opts = {}) {
       continue;
     }
     if (!closing) {
+      if (!BLOCK.has(tag) && tag !== 'br' && !VOID.has(tag)) tedge = true; else tedge = false;
       if (gap && !BLOCK.has(tag) && tag !== 'br' && mainDepth > 0 && skipDepth === 0 && buf && !/\s$/.test(buf)) buf += ' '; // </span><span> : two adjacent labels, not one word
       gap = false;
       if (mainDepth > 0 && skipDepth === 0) {
@@ -145,7 +151,7 @@ export function htmlToLines(html, opts = {}) {
         if (skipDepth > 0) continue;
         if (e.tag === 'main') { flush(); mainDepth = Math.max(0, mainDepth - 1); continue; }
         if (mainDepth === 0) continue;
-        if (BLOCK.has(e.tag)) flush(); else gap = true;
+        if (BLOCK.has(e.tag)) { flush(); tedge = false; } else { gap = true; tedge = true; }
         if (/^h[1-6]$/.test(e.tag)) headLevel = 0;
         else if (e.tag === 'li' || e.tag === 'dd' || e.tag === 'dt') liDepth = Math.max(0, liDepth - 1);
         else if (e.tag === 'blockquote') bqDepth = Math.max(0, bqDepth - 1);

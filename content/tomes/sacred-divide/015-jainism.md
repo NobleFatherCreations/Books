@@ -5,7 +5,7 @@ chapter: 15
 title: "Jainism"
 slug: "jainism"
 source_html: "library/faith/jainism.html"
-word_count: 16655
+word_count: 16658
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1556,7 +1556,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### India · 2015–presentThe fast unto death in court
+### India · 2015–present The fast unto death in court
 
 - when: 2015–present
 
@@ -1570,7 +1570,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Contested
 
-### India · 2025–2026A seven-year-old's initiation stopped
+### India · 2025–2026 A seven-year-old's initiation stopped
 
 - when: December 2025 (ceremony planned for 8 February 2026)
 
@@ -1584,7 +1584,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### India · 2017–2025A monk convicted of rape
+### India · 2017–2025 A monk convicted of rape
 
 - when: 2017–2025
 

@@ -5,7 +5,7 @@ chapter: 81
 title: "Demand for Purity"
 slug: "demand-for-purity"
 source_html: "instruments/playbook/site/demand-for-purity.html"
-word_count: 1146
+word_count: 1147
 key_concepts: ["Safety first","What is Demand for Purity?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ The rules for being good are set so high that everyone fails. The only way to fe
 
 - Outsiders are contaminated. Being near them pulls you down.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

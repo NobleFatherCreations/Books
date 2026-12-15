@@ -5,7 +5,7 @@ chapter: 84
 title: "Device Access Demands"
 slug: "device-access-demands"
 source_html: "instruments/playbook/site/device-access-demands.html"
-word_count: 1121
+word_count: 1122
 key_concepts: ["Safety first","What is Device Access Demands?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ You are expected to hand over your phone or passwords whenever asked. Saying no 
 
 - Give me your password, or I’ll assume the worst.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

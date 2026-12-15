@@ -5,7 +5,7 @@ chapter: 264
 title: "Performance Framework Manipulation"
 slug: "performance-framework-manipulation"
 source_html: "instruments/playbook/site/performance-framework-manipulation.html"
-word_count: 1043
+word_count: 1044
 key_concepts: ["What is Performance Framework Manipulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ The way you are scored at work seems to reward agreeing and going along. It mark
 
 - Targets are raised the week after you reach them, with no change in the resources you get.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

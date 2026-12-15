@@ -5,7 +5,7 @@ chapter: 143
 title: "Gish Gallop / Firehose of Falsehood"
 slug: "gish-gallop-firehose-of-falsehood"
 source_html: "instruments/playbook/site/gish-gallop-firehose-of-falsehood.html"
-word_count: 1134
+word_count: 1135
 key_concepts: ["What is Gish Gallop / Firehose of Falsehood?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Someone throws out so many points so fast that you cannot answer them all, then 
 
 Also called AI-Driven Narrative Hijacking, Firehose of Falsehood, Gish Gallop, Memory Flooding
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

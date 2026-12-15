@@ -5,7 +5,7 @@ chapter: 74
 title: "DARVO"
 slug: "darvo"
 source_html: "instruments/playbook/site/darvo.html"
-word_count: 1296
+word_count: 1297
 key_concepts: ["Safety first","What is DARVO?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ You bring up something that hurt you. Within minutes you are the one saying sorr
 
 - After everything I’ve put up with from you, you have the nerve to accuse me?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

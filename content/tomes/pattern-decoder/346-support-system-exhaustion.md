@@ -5,7 +5,7 @@ chapter: 346
 title: "Support System Exhaustion"
 slug: "support-system-exhaustion"
 source_html: "instruments/playbook/site/support-system-exhaustion.html"
-word_count: 1200
+word_count: 1201
 key_concepts: ["Safety first","What is Support System Exhaustion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -40,7 +40,7 @@ Each referral sounds supportive. Taken together, they keep the person moving wit
 
 Also called Victim Redirection
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

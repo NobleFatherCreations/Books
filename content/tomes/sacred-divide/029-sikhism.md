@@ -5,7 +5,7 @@ chapter: 29
 title: "Sikhism"
 slug: "sikhism"
 source_html: "library/faith/sikhism.html"
-word_count: 18197
+word_count: 18200
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1578,7 +1578,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 Sources for this section: 6
 
-### India · 2003Excommunication of a scholar
+### India · 2003 Excommunication of a scholar
 
 - when: 2003
 
@@ -1592,7 +1592,7 @@ Sources for this section: 6
 
 - grade: Documented
 
-### India · 2025The Jathedar of the Akal Takht removed
+### India · 2025 The Jathedar of the Akal Takht removed
 
 - when: 2025
 
@@ -1606,7 +1606,7 @@ Sources for this section: 6
 
 - grade: Documented
 
-### Canada · 2001–2006The kirpan in the classroom
+### Canada · 2001–2006 The kirpan in the classroom
 
 - when: 2001–2006
 

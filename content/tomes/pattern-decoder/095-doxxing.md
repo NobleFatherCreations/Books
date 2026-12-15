@@ -5,7 +5,7 @@ chapter: 95
 title: "Doxxing"
 slug: "doxxing"
 source_html: "instruments/playbook/site/doxxing.html"
-word_count: 1033
+word_count: 1034
 key_concepts: ["Safety first","What is Doxxing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Someone posts your private details, like where you live or work, where strangers
 
 - Deliveries, calls or visitors you did not request arriving at your home or workplace.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 275
 title: "Platform Migration"
 slug: "platform-migration"
 source_html: "instruments/playbook/site/platform-migration.html"
-word_count: 1064
+word_count: 1065
 key_concepts: ["What is Platform Migration?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Easy topics stay in writing, but promises and complaints get moved to calls or v
 
 - I’d rather explain in person than put it in an email.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

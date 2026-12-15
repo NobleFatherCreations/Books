@@ -5,7 +5,7 @@ chapter: 11
 title: "Algorithmic Targeting of Vulnerable Populations"
 slug: "algorithmic-targeting-of-vulnerable-populations"
 source_html: "instruments/playbook/site/algorithmic-targeting-of-vulnerable-populations.html"
-word_count: 1070
+word_count: 1071
 key_concepts: ["What is Algorithmic Targeting of Vulnerable Populations?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Data about you shows when you are struggling. Then ads, messages or videos that 
 
 Also called Algorithmic Profiling, Demographic Patterning
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 340
 title: "Strategic Delay"
 slug: "strategic-delay"
 source_html: "instruments/playbook/site/strategic-delay.html"
-word_count: 967
+word_count: 968
 key_concepts: ["What is Strategic Delay?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Strategic Delay is when replies, records, decisions or services are slowed down 
 
 Also called Access Delay, Recommendation Deferral, Timeline Elongation, Timeline Exploitation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

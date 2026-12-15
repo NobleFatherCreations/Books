@@ -5,7 +5,7 @@ chapter: 182
 title: "Isolation"
 slug: "isolation"
 source_html: "instruments/playbook/site/isolation.html"
-word_count: 1182
+word_count: 1183
 key_concepts: ["Safety first","What is Isolation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Over time, the people who used to support you drop out of your life. You end up 
 
 Also called Cultural/Spiritual Isolation, Digital Isolation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 276
 title: "Plausible Deniability"
 slug: "plausible-deniability"
 source_html: "instruments/playbook/site/plausible-deniability.html"
-word_count: 1200
+word_count: 1201
 key_concepts: ["Safety first","What is Plausible Deniability?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Every time something harmful happens, there is a decent-sounding reason, so you 
 
 Also called Narrative Severance, Strategic Dissolution
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

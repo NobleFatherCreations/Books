@@ -5,7 +5,7 @@ chapter: 186
 title: "Labor Extraction"
 slug: "labor-extraction"
 source_html: "instruments/playbook/site/labor-extraction.html"
-word_count: 1093
+word_count: 1094
 key_concepts: ["Safety first","What is Labor Extraction?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Labor Extraction is when work, time, care or personal money beyond what was agre
 
 Also called Administrative Displacement, Compassion Exploitation, Invisibility of Clinical Labor, Performance Extraction, Personal Subsidy Extraction, Ratio Exploitation, Role Inflation, Role Overload
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

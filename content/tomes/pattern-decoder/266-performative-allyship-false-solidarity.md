@@ -5,7 +5,7 @@ chapter: 266
 title: "Performative Allyship / False Solidarity"
 slug: "performative-allyship-false-solidarity"
 source_html: "instruments/playbook/site/performative-allyship-false-solidarity.html"
-word_count: 991
+word_count: 992
 key_concepts: ["What is Performative Allyship / False Solidarity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone says all the right things about standing with you or your cause, but whe
 
 - I’m one of the good ones. I’ve read all the books.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

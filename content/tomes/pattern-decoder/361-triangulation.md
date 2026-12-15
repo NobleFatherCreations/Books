@@ -5,7 +5,7 @@ chapter: 361
 title: "Triangulation"
 slug: "triangulation"
 source_html: "instruments/playbook/site/triangulation.html"
-word_count: 1149
+word_count: 1150
 key_concepts: ["What is Triangulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Instead of saying what they think, someone keeps telling you that other people a
 
 Also called Central Positioning, Jealousy Manufacturing, Mirror Operation, Triangulation (Positive), Triangulation (Weaponized)
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

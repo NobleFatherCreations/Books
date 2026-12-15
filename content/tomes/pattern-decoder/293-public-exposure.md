@@ -5,7 +5,7 @@ chapter: 293
 title: "Public Exposure"
 slug: "public-exposure"
 source_html: "instruments/playbook/site/public-exposure.html"
-word_count: 1152
+word_count: 1153
 key_concepts: ["Safety first","What is Public Exposure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -40,7 +40,7 @@ The audience is what makes it hurt.
 
 Also called Public Humiliation, Public Identification, Public Shaming
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

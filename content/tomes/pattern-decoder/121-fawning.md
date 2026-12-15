@@ -5,7 +5,7 @@ chapter: 121
 title: "Fawning"
 slug: "fawning"
 source_html: "instruments/playbook/site/fawning.html"
-word_count: 1135
+word_count: 1136
 key_concepts: ["What is Fawning?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ When someone feels scary, you switch into pleasing them: agreeing, saying sorry,
 
 - Laughing along with a cruel joke because the room feels tense.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

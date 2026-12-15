@@ -5,7 +5,7 @@ chapter: 184
 title: "Kafka Trapping"
 slug: "kafka-trapping"
 source_html: "instruments/playbook/site/kafka-trapping.html"
-word_count: 1124
+word_count: 1125
 key_concepts: ["What is Kafka Trapping?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You are accused of something, and whatever you say back, including ‘no’, get
 
 - If you weren’t hiding something, you wouldn’t be so upset.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

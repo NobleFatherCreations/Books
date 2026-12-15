@@ -5,7 +5,7 @@ chapter: 221
 title: "Manufactured Urgency"
 slug: "manufactured-urgency"
 source_html: "instruments/playbook/site/manufactured-urgency.html"
-word_count: 945
+word_count: 946
 key_concepts: ["What is Manufactured Urgency?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You are told you must decide this minute, and asking for time to think only make
 
 Also called Crisis Manufacturing, Pressure to Sign, Urgency Manufacturing, Commitment Before Verification, Compressed Window
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

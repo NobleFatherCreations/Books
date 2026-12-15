@@ -5,7 +5,7 @@ chapter: 43
 title: "Devalue"
 slug: "fractal-entertainment-stage-devalue"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/stage-devalue.html"
-word_count: 3828
+word_count: 3862
 key_concepts: ["Intermittent Reinforcement / Push-Pull","Shame Installation","Labeling as Identity Warfare","Withholding / Silent Treatment","Moving Goalposts","Baiting","Tone Policing","Emotional Invalidation"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Stage 3 of 8
 
 The turn: worth is chipped away so approval has to be earned back. 34 tactics, each shown in a person's life, inside an organization, and in the culture around it.
 
-3.1Devalue
+3.1 Devalue
 
 ## Intermittent Reinforcement / Push-Pull
 
@@ -38,7 +38,7 @@ The lottery logic that anyone could blow up overnight keeps artists hooked on a 
 
 Seen in these patterns Grooming The Trauma Bond Engine The Compliment Trap Pavlovian Conditioning Walking on Eggshells The Approval Addiction Performance Extraction The Compliance Engine The Reward Maze The Gamification Trap
 
-3.2Devalue
+3.2 Devalue
 
 ## Shame Installation
 
@@ -60,7 +60,7 @@ Flop culture treats an artist whose record didn't sell as someone missing someth
 
 Seen in these patterns The Impossible Standard The Rigged Game The Approval Addiction The Perfectionism Trap The Double Bind Trap Psychological Identity Theft The Identity Replacement Program The Scapegoat Machine Weaponized Therapy Language The Wellness Trap The Body Audit
 
-3.3Devalue
+3.3 Devalue
 
 ## Labeling as Identity Warfare
 
@@ -82,7 +82,7 @@ Civilizational
 
 Seen in these patterns The Identity Lock Character Assassination Professional Destruction Psychological Identity Theft The Scapegoat Machine Weaponized Therapy Language
 
-3.4Devalue
+3.4 Devalue
 
 ## Withholding / Silent Treatment
 
@@ -104,7 +104,7 @@ Access is treated as a gift rather than a service, so taking it away looks like 
 
 Seen in these patterns Pavlovian Conditioning The Praise Leash
 
-3.5Devalue
+3.5 Devalue
 
 ## Moving Goalposts
 
@@ -126,7 +126,7 @@ Civilizational
 
 Seen in these patterns Bait and Switch The Sunk Cost Prison The Impossible Standard The Rigged Game Performance Extraction The Burnout Machine The Reward Maze The Perfectionism Trap The Confusion Protocol The Double Bind Trap The Phantom Equity
 
-3.6Devalue
+3.6 Devalue
 
 ## Baiting
 
@@ -148,7 +148,7 @@ The myth of the volatile artist means one heated moment becomes the whole story 
 
 Seen in these patterns Walking on Eggshells Learned Silence The Loyalty Test
 
-3.7Devalue
+3.7 Devalue
 
 ## Tone Policing
 
@@ -170,7 +170,7 @@ Being "easy to work with" is prized above almost everything, which means a conce
 
 Seen in these patterns Learned Silence The Blame Reversal Engine Concern Masking Velvet Glove Control Weaponized Therapy Language The Unwinnable Conversation The Perspective Eraser The Clinical Brush-Off
 
-3.8Devalue
+3.8 Devalue
 
 ## Emotional Invalidation
 
@@ -190,7 +190,7 @@ Civilizational
 
 The romance of suffering for your art makes distress look like a sign you're doing it right — so it never counts as information.
 
-3.10Devalue
+3.10 Devalue
 
 ## Contempt
 
@@ -210,7 +210,7 @@ Civilizational
 
 The sneer at "wannabes" and "bedroom artists" teaches newcomers that being looked down on is what they deserve.
 
-3.11Devalue
+3.11 Devalue
 
 ## Double Binds
 
@@ -232,7 +232,7 @@ Artists are told to stay humble and to sell themselves constantly, a double bind
 
 Seen in these patterns The Impossible Standard The Rigged Game The Double Bind Trap The Recursive Trap
 
-3.12Devalue
+3.12 Devalue
 
 ## Negging
 
@@ -254,7 +254,7 @@ Civilizational
 
 Seen in these patterns The Compliment Trap The Approval Addiction Competence Undermining The Body Audit
 
-3.13Devalue
+3.13 Devalue
 
 ## Comparative Devaluation
 
@@ -276,7 +276,7 @@ Ranking culture — charts, follower counts, festival billing — turns every ar
 
 Seen in these patterns The Compliment Trap The Perfectionism Trap Divide and Conquer The Smear-and-Replace The Data Weaponization System The Comparison Engine Competence Undermining The Exception Script The Competitive Isolation Grid The Body Audit
 
-3.14Devalue
+3.14 Devalue
 
 ## Name-Calling Disguised as Humor
 
@@ -298,7 +298,7 @@ Road banter is protected as part of the life, so laughing along becomes the pric
 
 Seen in these patterns The Positivity Muzzle
 
-3.15Devalue
+3.15 Devalue
 
 ## Time Theft
 
@@ -316,7 +316,7 @@ Civilizational
 
 "Hurry up and wait" is accepted as part of the job, so the hours taken from artists and crew never register as work.
 
-3.16Devalue
+3.16 Devalue
 
 ## Strategic Apathy / Weaponized Indifference
 
@@ -336,7 +336,7 @@ Civilizational
 
 The cool, detached industry persona — which makes not caring look like professionalism and leaves those in distress feeling foolish for showing emotion.
 
-3.17Devalue
+3.17 Devalue
 
 ## Weaponized Incompetence
 
@@ -356,7 +356,7 @@ Civilizational
 
 Seen in these patterns Competence Undermining
 
-3.19Devalue
+3.19 Devalue
 
 ## Minimization
 
@@ -378,7 +378,7 @@ Civilizational
 
 Seen in these patterns The Frog in Boiling Water The Learned Helplessness Machine The Gaslighting Machine The Clinical Brush-Off
 
-3.21Devalue
+3.21 Devalue
 
 ## Credit Theft
 
@@ -400,7 +400,7 @@ The belief that the star or the producer "made the record" erases session player
 
 Seen in these patterns The Rigged Game Professional Destruction Competence Undermining The Erased Contributor
 
-3.22Devalue
+3.22 Devalue
 
 ## Credit Laundering
 
@@ -420,7 +420,7 @@ Treating songs as products moving through a supply chain lets authorship dissolv
 
 Seen in these patterns The Erased Contributor
 
-3.23Devalue
+3.23 Devalue
 
 ## Impossible Metrics
 
@@ -442,7 +442,7 @@ Success stories set the bar at viral fame, so ordinary, sustainable careers get 
 
 Seen in these patterns The Impossible Standard The Rigged Game The Burnout Machine The Perfectionism Trap Competence Undermining The Gifted Child Weaponization
 
-3.24Devalue
+3.24 Devalue
 
 ## Scapegoating
 
@@ -464,7 +464,7 @@ Dropping the artist when things go wrong lets broken deals and bad accounting es
 
 Seen in these patterns The Rigged Game The Scapegoat Funnel Mobbing Professional Destruction The Scapegoat Machine
 
-3.26Devalue
+3.26 Devalue
 
 ## Punishment of Boundaries
 
@@ -486,7 +486,7 @@ Civilizational
 
 Seen in these patterns The Gratitude Prison Obedience Training Walking on Eggshells Learned Silence The Loyalty Test The Compliance Engine The Silence Training
 
-3.27Devalue
+3.27 Devalue
 
 ## Conditional Love
 
@@ -508,7 +508,7 @@ The business sells itself as a family that loves you as long as you are useful �
 
 Seen in these patterns Grooming The Trauma Bond Engine The Compliment Trap The False Safe Harbor The Golden Cage Golden Handcuffs The Loyalty Trap The Identity Lock Pavlovian Conditioning The Impossible Standard The Loyalty Test The Approval Addiction Performance Extraction The Compliance Engine The Reward Maze The Perfectionism Trap The Double Bind Trap The Identity Replacement Program The Gifted Child Weaponization The Exception Script The Competitive Isolation Grid The Benevolent Dictator The Cult of Personality
 
-3.28Devalue
+3.28 Devalue
 
 ## Objectification
 
@@ -530,7 +530,7 @@ The business treats artists as content, catalogs and faces — so being used for
 
 Seen in these patterns The Student Athlete Extraction The Body Audit
 
-3.29Devalue
+3.29 Devalue
 
 ## Dehumanization
 
@@ -550,7 +550,7 @@ The disposable-artist idea, that there is always another one behind you, strips 
 
 Seen in these patterns Psychological Identity Theft
 
-3.31Devalue
+3.31 Devalue
 
 ## Performance Framework Manipulation
 
@@ -570,7 +570,7 @@ The business calls cooperative artists "professional" and difficult ones "a risk
 
 Seen in these patterns The Erased Contributor
 
-3.33Devalue
+3.33 Devalue
 
 ## Dispensing of Existence
 
@@ -588,7 +588,7 @@ Civilizational
 
 The industry draws a line between those "in the business" and those who walked away — and people on the outside, or who leave it, are treated as though they do not matter.
 
-3.117Devalue
+3.117 Devalue
 
 ## Emotional Contamination
 
@@ -608,7 +608,7 @@ The business teaches you to brace for the bad news after every win — so you le
 
 Seen in these patterns The Mood Weather
 
-3.34Devalue
+3.34 Devalue
 
 ## "You've Changed"
 
@@ -628,7 +628,7 @@ The story that fame changes people for the worse makes every new boundary sound 
 
 Seen in these patterns The Identity Lock
 
-3.35Devalue
+3.35 Devalue
 
 ## Cultural Penalty
 
@@ -648,7 +648,7 @@ Civilizational
 
 The business's idea of "mainstream" treats one style as neutral and every other as niche — so difference reads as a flaw instead of a voice.
 
-3.37Devalue
+3.37 Devalue
 
 ## Exoticization
 
@@ -666,7 +666,7 @@ Civilizational
 
 The business sells some cultures as spice for a lineup — so artists from them are seen as a flavor, never as complex people with their own careers.
 
-3.38Devalue
+3.38 Devalue
 
 ## Experience Erasure
 
@@ -686,7 +686,7 @@ Civilizational
 
 The industry says you only exist once you are signed — so everything artists did before the deal is treated as practice that does not count.
 
-3.40Devalue
+3.40 Devalue
 
 ## Stigma Marking
 
@@ -706,7 +706,7 @@ Civilizational
 
 The business sorts people by colored passes, green rooms and backstage tiers — so status and need are always on display, and being marked feels normal.
 
-3.41Devalue
+3.41 Devalue
 
 ## Unwritten Rules
 

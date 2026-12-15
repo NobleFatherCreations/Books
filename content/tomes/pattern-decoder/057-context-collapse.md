@@ -5,7 +5,7 @@ chapter: 57
 title: "Context Collapse"
 slug: "context-collapse"
 source_html: "instruments/playbook/site/context-collapse.html"
-word_count: 1127
+word_count: 1128
 key_concepts: ["Safety first","What is Context Collapse?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Things you said casually are saved, then held up later without their context. Ev
 
 Also called Context Collapse Exploitation, Evidence Traps, Context Elimination, Context Stripping, Moment Extraction
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

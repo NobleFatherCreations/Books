@@ -5,7 +5,7 @@ chapter: 209
 title: "Loyalty Testing"
 slug: "loyalty-testing"
 source_html: "instruments/playbook/site/loyalty-testing.html"
-word_count: 1411
+word_count: 1412
 key_concepts: ["Safety first","What is Loyalty Testing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Loyalty Testing sets up a situation whose real purpose is to see whether you wil
 
 Also called Punishment of Disloyalty
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

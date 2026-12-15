@@ -5,7 +5,7 @@ chapter: 83
 title: "Development Subordination"
 slug: "development-subordination"
 source_html: "instruments/playbook/site/development-subordination.html"
-word_count: 964
+word_count: 965
 key_concepts: ["What is Development Subordination?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Development Subordination is when a person’s own learning, health or future is
 
 Also called Academic Subordination
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 6
 title: "Aftercare Control"
 slug: "aftercare-control"
 source_html: "instruments/playbook/site/aftercare-control.html"
-word_count: 1077
+word_count: 1078
 key_concepts: ["What is Aftercare Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Something hurt you. Afterward you are told it was really for your benefit and yo
 
 - It wasn’t punishment. It was discipline, and you needed it.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

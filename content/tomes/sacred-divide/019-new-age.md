@@ -5,7 +5,7 @@ chapter: 19
 title: "New Age / Spiritual-but-Organized Movements"
 slug: "new-age"
 source_html: "library/faith/new-age.html"
-word_count: 18808
+word_count: 18809
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1632,7 +1632,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 Sources for this section: 2 3 15
 
-### United States · 2018Health claims in court
+### United States · 2018 Health claims in court
 
 - when: 2018
 

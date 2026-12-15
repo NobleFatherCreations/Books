@@ -5,7 +5,7 @@ chapter: 210
 title: "Lying by Omission / Gaslighting by Omission"
 slug: "lying-by-omission-gaslighting-by-omission"
 source_html: "instruments/playbook/site/lying-by-omission-gaslighting-by-omission.html"
-word_count: 1113
+word_count: 1114
 key_concepts: ["What is Lying by Omission / Gaslighting by Omission?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You are told true things, but not the one fact that would have changed what you 
 
 Also called Gaslighting by Omission, Selective Information Sharing, Strategic Incompleteness, Lying by Omission, Information Drip
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

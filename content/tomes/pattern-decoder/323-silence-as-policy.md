@@ -5,7 +5,7 @@ chapter: 323
 title: "Silence as Policy"
 slug: "silence-as-policy"
 source_html: "instruments/playbook/site/silence-as-policy.html"
-word_count: 1068
+word_count: 1069
 key_concepts: ["What is Silence as Policy?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ People at a workplace see what happens to those who raise problems, so they stop
 
 Also called Organizational Silence Engineering, Challenge Suppression, Permanent Silencing
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

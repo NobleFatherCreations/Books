@@ -5,7 +5,7 @@ chapter: 170
 title: "Information Cascades"
 slug: "information-cascades"
 source_html: "instruments/playbook/site/information-cascades.html"
-word_count: 1208
+word_count: 1209
 key_concepts: ["What is Information Cascades?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Most people believe it because everyone else seems to, and nobody can say who ac
 
 - Why question this? The whole team already agrees.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

@@ -5,7 +5,7 @@ chapter: 34
 title: "Bread-crumbing"
 slug: "bread-crumbing"
 source_html: "instruments/playbook/site/bread-crumbing.html"
-word_count: 1054
+word_count: 1055
 key_concepts: ["What is Bread-crumbing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Someone sends you tiny scraps of attention now and then, enough to keep you wait
 
 Also called Benching, Breadcrumbing, Cushioning, Hope as a Leash
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

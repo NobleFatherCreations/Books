@@ -5,7 +5,7 @@ chapter: 215
 title: "Managed Perception"
 slug: "managed-perception"
 source_html: "instruments/playbook/site/managed-perception.html"
-word_count: 1165
+word_count: 1166
 key_concepts: ["Safety first","What is Managed Perception?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Managed Perception is when an organization or system puts its effort into how it
 
 Also called Crisis-Triggered Repair
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

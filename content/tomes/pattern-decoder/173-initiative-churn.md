@@ -5,7 +5,7 @@ chapter: 173
 title: "Initiative Churn"
 slug: "initiative-churn"
 source_html: "instruments/playbook/site/initiative-churn.html"
-word_count: 985
+word_count: 986
 key_concepts: ["What is Initiative Churn?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Initiative Churn is when new programs, plans or tools are launched one after ano
 
 Also called Implementation Interruption, Initiative Proliferation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

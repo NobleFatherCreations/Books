@@ -5,7 +5,7 @@ chapter: 80
 title: "Demand for Gratitude"
 slug: "demand-for-gratitude"
 source_html: "instruments/playbook/site/demand-for-gratitude.html"
-word_count: 1010
+word_count: 1011
 key_concepts: ["What is Demand for Gratitude?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ You were helped, and now you are expected to keep showing how thankful you are, 
 
 - I’m still waiting to hear thank you.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

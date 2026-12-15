@@ -5,7 +5,7 @@ chapter: 222
 title: "Martyrdom Display"
 slug: "martyrdom-display"
 source_html: "instruments/playbook/site/martyrdom-display.html"
-word_count: 1045
+word_count: 1046
 key_concepts: ["What is Martyrdom Display?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone makes their sacrifices obvious instead of asking for help, so you feel y
 
 - I gave up my whole twenties for this family, but sure, go.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

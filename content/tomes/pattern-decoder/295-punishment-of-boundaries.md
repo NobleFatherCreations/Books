@@ -5,7 +5,7 @@ chapter: 295
 title: "Punishment of Boundaries"
 slug: "punishment-of-boundaries"
 source_html: "instruments/playbook/site/punishment-of-boundaries.html"
-word_count: 1216
+word_count: 1217
 key_concepts: ["Safety first","What is Punishment of Boundaries?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ You say no or ask for space, and something you value goes cold or goes missing u
 
 Also called Punishment of Voice
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 20
 title: "Where the money actually goes"
 slug: "where-the-money-actually-goes"
 source_html: "library/loop/index.html#BODIES[19]"
-word_count: 564
+word_count: 572
 key_concepts: ["The chain","The creator's position","Where the value actually accumulates","Why this explains the design"]
 media_cue: null
 ---
@@ -38,35 +38,35 @@ An advertiser sets aside money to reach people. Between that money and the perso
 
 Each takes a share. Multiple independent studies over the past decade have found that a substantial portion of the original spend — on some estimates approaching half — is consumed before reaching the publisher, and that a meaningful fraction cannot be traced at all. The industry disputes the exact figures. Nobody seriously disputes that the chain is long and opaque.
 
-1Agency
+1 Agency
 
 →
 
-2Demand-side platform
+2 Demand-side platform
 
 →
 
-3Exchange
+3 Exchange
 
 →
 
-4Supply-side platform
+4 Supply-side platform
 
 →
 
-5Verification & measurement
+5 Verification & measurement
 
 →
 
-6Data suppliers
+6 Data suppliers
 
 →
 
-7Platform / publisher
+7 Platform / publisher
 
 →
 
-8The creator
+8 The creator
 
 The person who made the thing is at the end of the chain, receives the smallest share, and carries all of the risk.
 

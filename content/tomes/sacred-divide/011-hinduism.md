@@ -5,7 +5,7 @@ chapter: 11
 title: "Hinduism"
 slug: "hinduism"
 source_html: "library/faith/hinduism.html"
-word_count: 19376
+word_count: 19380
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1606,7 +1606,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 Sources for this section: 5
 
-### India · 2017–2026A guru's conviction, and the acquittals
+### India · 2017–2026 A guru's conviction, and the acquittals
 
 - when: 2017–2026
 
@@ -1620,7 +1620,7 @@ Sources for this section: 5
 
 - grade: Documented
 
-### India · 2026A life sentence upheld
+### India · 2026 A life sentence upheld
 
 - when: 2026
 
@@ -1634,7 +1634,7 @@ Sources for this section: 5
 
 - grade: Documented
 
-### United States · 2021–2025A temple built on whose labour?
+### United States · 2021–2025 A temple built on whose labour?
 
 - when: 2021–2025
 
@@ -1648,7 +1648,7 @@ Sources for this section: 5
 
 - grade: Contested
 
-### India · 2013–2026The rationalist who was shot
+### India · 2013–2026 The rationalist who was shot
 
 - when: 2013–2026
 

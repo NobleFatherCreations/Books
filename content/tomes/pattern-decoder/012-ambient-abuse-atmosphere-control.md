@@ -5,7 +5,7 @@ chapter: 12
 title: "Ambient Abuse / Atmosphere Control"
 slug: "ambient-abuse-atmosphere-control"
 source_html: "instruments/playbook/site/ambient-abuse-atmosphere-control.html"
-word_count: 1132
+word_count: 1133
 key_concepts: ["Safety first","What is Ambient Abuse / Atmosphere Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -40,7 +40,7 @@ You end up tired all the time and cannot say why.
 
 Also called Ambient Abuse, Erosion Through Accumulation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

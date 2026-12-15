@@ -5,7 +5,7 @@ chapter: 267
 title: "Performative Public Affection / Dr. Jekyll and Mr. Hyde"
 slug: "performative-public-affection-dr-jekyll-and-mr-hyde"
 source_html: "instruments/playbook/site/performative-public-affection-dr-jekyll-and-mr-hyde.html"
-word_count: 1254
+word_count: 1255
 key_concepts: ["Safety first","What is Performative Public Affection / Dr. Jekyll and Mr. Hyde?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -42,7 +42,7 @@ Because no one else sees it, you wonder who will believe you.
 
 Also called Performative Public Affection, Dr. Jekyll/Mr. Hyde, Charm Offensive, Dr. Jekyll / Mr. Hyde, Public Praise / Private Punishment
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 141
 title: "Gatekeeping"
 slug: "gatekeeping"
 source_html: "instruments/playbook/site/gatekeeping.html"
-word_count: 1073
+word_count: 1074
 key_concepts: ["What is Gatekeeping?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone stands at the door to something you need, and the rules for getting thro
 
 Also called Access Control, Access Gatekeeping, Financial Filtration, ID Gatekeeping, Institutional Verification Monopoly, Legal Gatekeeping, Standardized Assessment Gatekeeping
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

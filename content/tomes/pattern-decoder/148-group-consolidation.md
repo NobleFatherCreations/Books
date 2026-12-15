@@ -5,7 +5,7 @@ chapter: 148
 title: "Group Consolidation"
 slug: "group-consolidation"
 source_html: "instruments/playbook/site/group-consolidation.html"
-word_count: 1182
+word_count: 1183
 key_concepts: ["What is Group Consolidation?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ One person is punished in front of everyone, and the punishment is bigger than w
 
 - A group chat member who disagreed is removed, and the rest are told it was ‘for the good of the group’.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

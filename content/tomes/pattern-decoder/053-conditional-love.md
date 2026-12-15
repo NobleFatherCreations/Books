@@ -5,7 +5,7 @@ chapter: 53
 title: "Conditional Love"
 slug: "conditional-love"
 source_html: "instruments/playbook/site/conditional-love.html"
-word_count: 1018
+word_count: 1019
 key_concepts: ["What is Conditional Love?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone makes you feel that you matter only while you are helpful or agreeable, 
 
 Also called Conditional Worth, Conditional Approval, Love as Performance Metric, Struggle Prohibition
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

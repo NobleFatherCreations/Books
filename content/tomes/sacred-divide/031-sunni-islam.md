@@ -5,7 +5,7 @@ chapter: 31
 title: "Sunni Islam"
 slug: "sunni-islam"
 source_html: "library/faith/sunni-islam.html"
-word_count: 22009
+word_count: 22015
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1612,7 +1612,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### Egypt · 1993–1996The professor declared an apostate
+### Egypt · 1993–1996 The professor declared an apostate
 
 - when: 1993–1996
 
@@ -1626,7 +1626,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Pakistan · 2010–2018The blasphemy death sentence overturned
+### Pakistan · 2010–2018 The blasphemy death sentence overturned
 
 - when: 2010–2018
 
@@ -1640,7 +1640,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Pakistan · 2016–2022A pardon for an honour killing
+### Pakistan · 2016–2022 A pardon for an honour killing
 
 - when: 2016–2022
 
@@ -1654,7 +1654,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Saudi Arabia · 2017–presentThe cleric facing the death penalty
+### Saudi Arabia · 2017–present The cleric facing the death penalty
 
 - when: 2017–present
 
@@ -1668,7 +1668,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Indonesia · 2016–2017A governor jailed for blasphemy
+### Indonesia · 2016–2017 A governor jailed for blasphemy
 
 - when: 2016–2017
 
@@ -1682,7 +1682,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Malaysia · 2007The convert the civil courts would not hear
+### Malaysia · 2007 The convert the civil courts would not hear
 
 - when: 2007
 

@@ -5,7 +5,7 @@ chapter: 32
 title: "Body Autonomy Violations"
 slug: "body-autonomy-violations"
 source_html: "instruments/playbook/site/body-autonomy-violations.html"
-word_count: 1093
+word_count: 1094
 key_concepts: ["Safety first","What is Body Autonomy Violations?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Body Autonomy Violations are attempts to control another person’s body, often 
 
 - Stop fussing. I’m doing this whether you like it or not.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

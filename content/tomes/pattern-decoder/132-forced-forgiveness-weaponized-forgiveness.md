@@ -5,7 +5,7 @@ chapter: 132
 title: "Forced Forgiveness / Weaponized Forgiveness"
 slug: "forced-forgiveness-weaponized-forgiveness"
 source_html: "instruments/playbook/site/forced-forgiveness-weaponized-forgiveness.html"
-word_count: 1105
+word_count: 1106
 key_concepts: ["Safety first","What is Forced Forgiveness / Weaponized Forgiveness?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ The people around you want it over. You are told to forgive and move on though n
 
 Also called Forced Forgiveness, Weaponized Forgiveness
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

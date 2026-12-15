@@ -5,7 +5,7 @@ chapter: 314
 title: "Sacred Science"
 slug: "sacred-science"
 source_html: "instruments/playbook/site/sacred-science.html"
-word_count: 1002
+word_count: 1003
 key_concepts: ["Safety first","What is Sacred Science?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ The group’s central ideas can’t be questioned. If you doubt them, the proble
 
 - Real students don’t need proof.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

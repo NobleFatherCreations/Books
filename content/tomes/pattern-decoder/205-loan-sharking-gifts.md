@@ -5,7 +5,7 @@ chapter: 205
 title: "Loan-Sharking Gifts"
 slug: "loan-sharking-gifts"
 source_html: "instruments/playbook/site/loan-sharking-gifts.html"
-word_count: 1048
+word_count: 1049
 key_concepts: ["What is Loan-Sharking Gifts?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone does you a favor or gives you something. Later they use it as a reason y
 
 Also called Weaponized Generosity, Free Adoption, Gift Economy
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

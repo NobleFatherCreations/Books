@@ -5,7 +5,7 @@ chapter: 88
 title: "Divide and Conquer"
 slug: "divide-and-conquer"
 source_html: "instruments/playbook/site/divide-and-conquer.html"
-word_count: 962
+word_count: 963
 key_concepts: ["What is Divide and Conquer?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ People who would normally compare notes and back each other up drift apart. Each
 
 Also called Wedge Issue Exploitation, Ally Poisoning, Defensive Withdrawal Induction, Manufactured Conflict, Momentum Collapse, Reentry Disruption
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

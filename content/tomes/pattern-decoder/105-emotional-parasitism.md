@@ -5,7 +5,7 @@ chapter: 105
 title: "Emotional Parasitism"
 slug: "emotional-parasitism"
 source_html: "instruments/playbook/site/emotional-parasitism.html"
-word_count: 1014
+word_count: 1015
 key_concepts: ["What is Emotional Parasitism?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You give most of the listening, comfort and energy, and they give little back. O
 
 Also called Emotional Labor Extraction
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

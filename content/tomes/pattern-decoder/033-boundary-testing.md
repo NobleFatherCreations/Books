@@ -5,7 +5,7 @@ chapter: 33
 title: "Boundary Testing"
 slug: "boundary-testing"
 source_html: "instruments/playbook/site/boundary-testing.html"
-word_count: 1035
+word_count: 1036
 key_concepts: ["What is Boundary Testing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone keeps nudging past a line you have drawn, a little further each time. It
 
 Also called Boundary Testing (Disguised)
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

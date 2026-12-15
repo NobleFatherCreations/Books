@@ -5,7 +5,7 @@ chapter: 119
 title: "False Reports"
 slug: "false-reports"
 source_html: "instruments/playbook/site/false-reports.html"
-word_count: 1112
+word_count: 1113
 key_concepts: ["Safety first","What is False Reports?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Someone reports you to an authority for something that never happened. You have 
 
 Also called Phantom Complaint Injection
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

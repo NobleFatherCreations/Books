@@ -5,7 +5,7 @@ chapter: 258
 title: "Paper-Trail Traps"
 slug: "paper-trail-traps"
 source_html: "instruments/playbook/site/paper-trail-traps.html"
-word_count: 1102
+word_count: 1103
 key_concepts: ["Safety first","What is Paper-Trail Traps?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Someone quietly collects written ‘evidence’ against you that you never saw o
 
 Also called Asymmetric Curation, Institutional Citation, Pattern Seeding, Preemptive Documentation, Selective Record-Keeping, Weaponized Documentation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 208
 title: "Loyalty Binds"
 slug: "loyalty-binds"
 source_html: "instruments/playbook/site/loyalty-binds.html"
-word_count: 1067
+word_count: 1068
 key_concepts: ["Safety first","What is Loyalty Binds?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Being loyal comes to mean never disagreeing or telling anyone. So if you speak u
 
 - A real friend wouldn’t go around questioning me.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

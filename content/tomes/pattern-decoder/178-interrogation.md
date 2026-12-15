@@ -5,7 +5,7 @@ chapter: 178
 title: "Interrogation"
 slug: "interrogation"
 source_html: "instruments/playbook/site/interrogation.html"
-word_count: 1130
+word_count: 1131
 key_concepts: ["Safety first","What is Interrogation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Instead of asking, someone demands that you explain yourself right now, and each
 
 - Answer me when I’m talking to you.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

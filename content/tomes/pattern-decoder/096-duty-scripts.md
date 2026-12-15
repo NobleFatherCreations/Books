@@ -5,7 +5,7 @@ chapter: 96
 title: "Duty Scripts"
 slug: "duty-scripts"
 source_html: "instruments/playbook/site/duty-scripts.html"
-word_count: 1122
+word_count: 1123
 key_concepts: ["What is Duty Scripts?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Someone says what a good son, daughter, parent or friend would do, and the reque
 
 - I didn’t raise you to talk back to your father.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

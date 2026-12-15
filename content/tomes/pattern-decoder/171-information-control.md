@@ -5,7 +5,7 @@ chapter: 171
 title: "Information Control"
 slug: "information-control"
 source_html: "instruments/playbook/site/information-control.html"
-word_count: 1303
+word_count: 1304
 key_concepts: ["Safety first","What is Information Control?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ One person decides what you get to read, hear and know. Their version of events 
 
 - I’ll call the bank for you. You’ll only get confused.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

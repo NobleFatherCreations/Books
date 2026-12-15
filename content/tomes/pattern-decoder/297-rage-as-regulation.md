@@ -5,7 +5,7 @@ chapter: 297
 title: "Rage as Regulation"
 slug: "rage-as-regulation"
 source_html: "instruments/playbook/site/rage-as-regulation.html"
-word_count: 1193
+word_count: 1194
 key_concepts: ["Safety first","What is Rage as Regulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -40,7 +40,7 @@ After enough blow-ups, you stop raising things that might set one off, so the an
 
 Also called Rage as Control, Disproportionate Reactivity
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 339
 title: "Strategic Deception (Denial & Deception / D&D)"
 slug: "strategic-deception-denial-deception-d-d"
 source_html: "instruments/playbook/site/strategic-deception-denial-deception-d-d.html"
-word_count: 1048
+word_count: 1049
 key_concepts: ["What is Strategic Deception (Denial & Deception / D&D)?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Powerful groups sometimes hide what is real and show something false at the same
 
 - Visible activity at one site that draws attention while the real activity is elsewhere and hidden.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

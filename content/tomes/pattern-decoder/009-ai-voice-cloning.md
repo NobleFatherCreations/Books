@@ -5,7 +5,7 @@ chapter: 9
 title: "AI Voice Cloning"
 slug: "ai-voice-cloning"
 source_html: "instruments/playbook/site/ai-voice-cloning.html"
-word_count: 1122
+word_count: 1123
 key_concepts: ["Safety first","What is AI Voice Cloning?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ A computer-made copy of someone’s voice that can say things they never said. I
 
 - A caller who resists being phoned back, or insists you stay on the line and tell no one.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

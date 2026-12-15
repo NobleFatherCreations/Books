@@ -5,7 +5,7 @@ chapter: 19
 title: "Arbitrary Authority"
 slug: "arbitrary-authority"
 source_html: "instruments/playbook/site/arbitrary-authority.html"
-word_count: 1047
+word_count: 1048
 key_concepts: ["What is Arbitrary Authority?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Arbitrary Authority is when decisions that affect you follow no stated rule, so 
 
 Also called Effort-Outcome Mismatch, Uncontrollable Outcomes
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

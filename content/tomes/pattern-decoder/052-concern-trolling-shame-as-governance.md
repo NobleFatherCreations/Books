@@ -5,7 +5,7 @@ chapter: 52
 title: "Concern Trolling / Shame-as-Governance"
 slug: "concern-trolling-shame-as-governance"
 source_html: "instruments/playbook/site/concern-trolling-shame-as-governance.html"
-word_count: 1021
+word_count: 1022
 key_concepts: ["What is Concern Trolling / Shame-as-Governance?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Someone says they are worried about you, but the worry always ends in an order. 
 
 Also called Shame-as-Governance Disguised as Advice, Concern Trolling, Concern Masking, Shame-as-Governance
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

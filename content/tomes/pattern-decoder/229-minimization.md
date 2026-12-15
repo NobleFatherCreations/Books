@@ -5,7 +5,7 @@ chapter: 229
 title: "Minimization"
 slug: "minimization"
 source_html: "instruments/playbook/site/minimization.html"
-word_count: 1075
+word_count: 1076
 key_concepts: ["What is Minimization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone agrees it happened but insists it was tiny, or that you are too sensitiv
 
 Also called Trivializing, False Conclusion from Normal Labs, Medical Gaslighting, Effort Minimization, Gaslighting by Minimization
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

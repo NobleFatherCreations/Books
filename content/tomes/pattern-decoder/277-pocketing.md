@@ -5,7 +5,7 @@ chapter: 277
 title: "Pocketing"
 slug: "pocketing"
 source_html: "instruments/playbook/site/pocketing.html"
-word_count: 1159
+word_count: 1160
 key_concepts: ["Safety first","What is Pocketing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Pocketing, also called Stashing, keeps you apart from the other person’s frien
 
 Also called Stashing
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

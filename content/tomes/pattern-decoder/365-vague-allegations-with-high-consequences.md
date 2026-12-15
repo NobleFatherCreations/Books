@@ -5,7 +5,7 @@ chapter: 365
 title: "Vague Allegations with High Consequences"
 slug: "vague-allegations-with-high-consequences"
 source_html: "instruments/playbook/site/vague-allegations-with-high-consequences.html"
-word_count: 1025
+word_count: 1026
 key_concepts: ["What is Vague Allegations with High Consequences?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone says there are complaints about you but won’t say who, what or when. Y
 
 Also called Vague Allegations
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

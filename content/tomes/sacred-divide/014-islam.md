@@ -5,7 +5,7 @@ chapter: 14
 title: "Islam"
 slug: "islam"
 source_html: "library/faith/islam.html"
-word_count: 21383
+word_count: 21387
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1624,7 +1624,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### India · 2016–2017Instant divorce struck down
+### India · 2016–2017 Instant divorce struck down
 
 - when: 2016–2017
 
@@ -1638,7 +1638,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United Kingdom · 2016–2018The sharia councils review
+### United Kingdom · 2016–2018 The sharia councils review
 
 - when: 2016–2018
 
@@ -1652,7 +1652,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United Kingdom · 2024A mosque trustee disqualified
+### United Kingdom · 2024 A mosque trustee disqualified
 
 - when: 2024
 
@@ -1666,7 +1666,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Morocco · 2019Underage marriage by permission
+### Morocco · 2019 Underage marriage by permission
 
 - when: 2019
 

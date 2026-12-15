@@ -5,7 +5,7 @@ chapter: 63
 title: "Coordinated Reporting"
 slug: "coordinated-reporting"
 source_html: "instruments/playbook/site/coordinated-reporting.html"
-word_count: 1030
+word_count: 1031
 key_concepts: ["Safety first","What is Coordinated Reporting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Many people file complaints about the same account at the same time, not because
 
 - Several posts removed within an hour for different stated reasons.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

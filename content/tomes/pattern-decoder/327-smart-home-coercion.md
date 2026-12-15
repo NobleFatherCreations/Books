@@ -5,7 +5,7 @@ chapter: 327
 title: "Smart-Home Coercion"
 slug: "smart-home-coercion"
 source_html: "instruments/playbook/site/smart-home-coercion.html"
-word_count: 1231
+word_count: 1232
 key_concepts: ["Safety first","What is Smart-Home Coercion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Devices in the home, like locks, cameras and heating, are used to watch you or k
 
 - You hear: You got in at 11:40 last night, didn’t you? (You did not say.)
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

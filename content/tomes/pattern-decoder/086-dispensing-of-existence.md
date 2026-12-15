@@ -5,7 +5,7 @@ chapter: 86
 title: "Dispensing of Existence"
 slug: "dispensing-of-existence"
 source_html: "instruments/playbook/site/dispensing-of-existence.html"
-word_count: 1269
+word_count: 1270
 key_concepts: ["Safety first","What is Dispensing of Existence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ The group teaches that people who disagree or walk away are worth less, or are n
 
 - She doesn’t exist to us now. Don’t say her name.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

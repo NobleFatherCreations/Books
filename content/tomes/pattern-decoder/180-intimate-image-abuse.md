@@ -5,7 +5,7 @@ chapter: 180
 title: "Intimate Image Abuse"
 slug: "intimate-image-abuse"
 source_html: "instruments/playbook/site/intimate-image-abuse.html"
-word_count: 1300
+word_count: 1301
 key_concepts: ["Safety first","What is Intimate Image Abuse?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Someone shares, or says they will share, private sexual pictures or videos of yo
 
 Also called Deepfake / AI Voice / SIM Swap / Intimate Image Abuse / Smart-Home Coercion
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

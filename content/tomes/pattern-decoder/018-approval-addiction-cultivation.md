@@ -5,7 +5,7 @@ chapter: 18
 title: "Approval Addiction Cultivation"
 slug: "approval-addiction-cultivation"
 source_html: "instruments/playbook/site/approval-addiction-cultivation.html"
-word_count: 1173
+word_count: 1174
 key_concepts: ["What is Approval Addiction Cultivation?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ One person’s mood decides whether you feel good about yourself, and you find y
 
 - I’ll decide what I think about the movie once I hear what she thought.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

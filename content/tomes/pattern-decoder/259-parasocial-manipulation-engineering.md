@@ -5,7 +5,7 @@ chapter: 259
 title: "Parasocial Manipulation Engineering"
 slug: "parasocial-manipulation-engineering"
 source_html: "instruments/playbook/site/parasocial-manipulation-engineering.html"
-word_count: 1011
+word_count: 1012
 key_concepts: ["What is Parasocial Manipulation Engineering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You feel like someone’s close friend, but the closeness runs one way, and it i
 
 - Tiers where higher payment buys closer contact, or the promise of being remembered.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

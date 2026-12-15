@@ -5,7 +5,7 @@ chapter: 115
 title: "False Consensus / Social Proof Pressure"
 slug: "false-consensus-social-proof-pressure"
 source_html: "instruments/playbook/site/false-consensus-social-proof-pressure.html"
-word_count: 1044
+word_count: 1045
 key_concepts: ["What is False Consensus / Social Proof Pressure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You are told everyone else already agrees, so your doubts seem odd. But nobody c
 
 Also called False Consensus, Normative Messaging, Social Proof Pressure, Early Endorsement Seeding, Gaslighting by Consensus, Petition Legitimation, Phantom Endorsement, Phantom Lead, Pluralistic Ignorance Installation, Social Pressure Layering, Social Proof, Social Proof Amplification, Social Proof Engineering
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

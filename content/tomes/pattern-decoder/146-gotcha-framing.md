@@ -5,7 +5,7 @@ chapter: 146
 title: "Gotcha Framing"
 slug: "gotcha-framing"
 source_html: "instruments/playbook/site/gotcha-framing.html"
-word_count: 1056
+word_count: 1057
 key_concepts: ["What is Gotcha Framing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ You say something honest and unfinished, like ‘I’m not sure I handled that w
 
 - You just said you might have been wrong. So you were.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

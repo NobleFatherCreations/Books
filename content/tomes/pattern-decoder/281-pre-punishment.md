@@ -5,7 +5,7 @@ chapter: 281
 title: "Pre-Punishment"
 slug: "pre-punishment"
 source_html: "instruments/playbook/site/pre-punishment.html"
-word_count: 1129
+word_count: 1130
 key_concepts: ["What is Pre-Punishment?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You turn yourself down before anyone else gets the chance. You do not apply, spe
 
 - I’d rather not send it. Then no one can say it is bad.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

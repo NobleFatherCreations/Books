@@ -5,7 +5,7 @@ chapter: 263
 title: "Pedestal Ploy / The Exception Script"
 slug: "pedestal-ploy-the-exception-script"
 source_html: "instruments/playbook/site/pedestal-ploy-the-exception-script.html"
-word_count: 1197
+word_count: 1198
 key_concepts: ["Safety first","What is Pedestal Ploy / The Exception Script?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -40,7 +40,7 @@ Someone praises you by putting down everyone else in your life. Slowly, being sp
 
 Also called Pedestal Ploy, The Exception Script, Social Elevation, The Exception Script (Recycled)
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 357
 title: "Tokenism"
 slug: "tokenism"
 source_html: "instruments/playbook/site/tokenism.html"
-word_count: 1030
+word_count: 1031
 key_concepts: ["What is Tokenism?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ A seat, a title or a spot in the photo makes the group look inclusive. But the p
 
 Also called Recruitment Without Preparation, Representational Tokenism
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 3
 title: "Accountability Evasion via Diagnosis / Trash-Can Diagnosis"
 slug: "accountability-evasion-via-diagnosis-trash-can-diagnosis"
 source_html: "instruments/playbook/site/accountability-evasion-via-diagnosis-trash-can-diagnosis.html"
-word_count: 1100
+word_count: 1101
 key_concepts: ["Safety first","What is Accountability Evasion via Diagnosis / Trash-Can Diagnosis?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -40,7 +40,7 @@ Someone calls you ‘paranoid’ or ‘unstable’ to brush off what you said. T
 
 Also called Identity Diminishment via Pathologizing, Accountability Evasion via Diagnosis, Trash-Can Diagnosis, Diagnostic Deflection
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

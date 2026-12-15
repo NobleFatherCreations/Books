@@ -5,7 +5,7 @@ chapter: 41
 title: "Children as Leverage"
 slug: "children-as-leverage"
 source_html: "instruments/playbook/site/children-as-leverage.html"
-word_count: 1203
+word_count: 1204
 key_concepts: ["Safety first","What is Children as Leverage?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Children as Leverage is the use of a child’s wellbeing, access or future as a 
 
 Also called Children as Collateral Consequence
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

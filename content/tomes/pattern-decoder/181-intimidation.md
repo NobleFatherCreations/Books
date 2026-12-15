@@ -5,7 +5,7 @@ chapter: 181
 title: "Intimidation"
 slug: "intimidation"
 source_html: "instruments/playbook/site/intimidation.html"
-word_count: 1075
+word_count: 1076
 key_concepts: ["Safety first","What is Intimidation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Someone makes you afraid of what will happen if you disagree or say no, whether 
 
 Also called Nonverbal Dominance, Spatial Invasion, Form Intimidation, Implied Threat, Postural Dominance, Threats of Harm, Withdrawal Pressure
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 64
 title: "Counterfeit Calm"
 slug: "counterfeit-calm"
 source_html: "instruments/playbook/site/counterfeit-calm.html"
-word_count: 944
+word_count: 945
 key_concepts: ["What is Counterfeit Calm?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ They stay cool and gentle while you are upset. Somehow your being upset becomes 
 
 - I’m just trying to keep things peaceful. Why are you so angry?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

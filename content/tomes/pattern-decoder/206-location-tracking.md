@@ -5,7 +5,7 @@ chapter: 206
 title: "Location Tracking"
 slug: "location-tracking"
 source_html: "instruments/playbook/site/location-tracking.html"
-word_count: 1149
+word_count: 1150
 key_concepts: ["Safety first","What is Location Tracking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Someone insists on seeing where you are at all times. If you turn your location 
 
 Also called Stalking & Surveillance (Post-Separation), Stalking (Covert), Stalking (Overt)
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

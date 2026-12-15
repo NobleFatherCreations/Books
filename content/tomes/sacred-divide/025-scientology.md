@@ -5,7 +5,7 @@ chapter: 25
 title: "Scientology"
 slug: "scientology"
 source_html: "library/faith/scientology.html"
-word_count: 19883
+word_count: 19885
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1630,7 +1630,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 Sources for this section: 1 21 26
 
-### United States · 2023Convicted on former members' testimony
+### United States · 2023 Convicted on former members' testimony
 
 - when: 2023
 
@@ -1658,7 +1658,7 @@ Sources for this section: 1 21 26
 
 - grade: Documented
 
-### United States · 2021–2022Bound by the contract?
+### United States · 2021–2022 Bound by the contract?
 
 - when: 2021–2022
 

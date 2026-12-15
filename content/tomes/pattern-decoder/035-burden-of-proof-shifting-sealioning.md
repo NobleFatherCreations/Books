@@ -5,7 +5,7 @@ chapter: 35
 title: "Burden of Proof Shifting / Sealioning"
 slug: "burden-of-proof-shifting-sealioning"
 source_html: "instruments/playbook/site/burden-of-proof-shifting-sealioning.html"
-word_count: 1024
+word_count: 1025
 key_concepts: ["What is Burden of Proof Shifting / Sealioning?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Someone politely asks you to prove and explain, again and again. Nothing you giv
 
 Also called Burden of Proof Shifting, Sealioning
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

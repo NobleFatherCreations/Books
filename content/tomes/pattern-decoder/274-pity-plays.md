@@ -5,7 +5,7 @@ chapter: 274
 title: "Pity Plays"
 slug: "pity-plays"
 source_html: "instruments/playbook/site/pity-plays.html"
-word_count: 1042
+word_count: 1043
 key_concepts: ["What is Pity Plays?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You bring up something that bothered you, and the conversation turns into you re
 
 Also called Strategic Self-Deprecation / Performed Humility, Weaponized Tears, Strategic Self-Deprecation, Strategic Vulnerability, Strategic Vulnerability / Weaponized Tears
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

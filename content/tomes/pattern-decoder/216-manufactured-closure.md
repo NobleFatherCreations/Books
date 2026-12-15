@@ -5,7 +5,7 @@ chapter: 216
 title: "Manufactured Closure"
 slug: "manufactured-closure"
 source_html: "instruments/playbook/site/manufactured-closure.html"
-word_count: 1122
+word_count: 1123
 key_concepts: ["What is Manufactured Closure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Manufactured Closure is when the side that caused a harm announces that the matt
 
 Also called Closure Manufacture, Quiet Resolution, Resolution Without Acknowledgment, Unilateral Resolution
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

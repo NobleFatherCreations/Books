@@ -5,7 +5,7 @@ chapter: 26
 title: "Behavior Control"
 slug: "behavior-control"
 source_html: "instruments/playbook/site/behavior-control.html"
-word_count: 1253
+word_count: 1254
 key_concepts: ["Safety first","What is Behavior Control?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Someone tells you what you can wear, where you can go or who you can see. They m
 
 - Take that photo down right now.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

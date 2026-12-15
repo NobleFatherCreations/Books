@@ -5,7 +5,7 @@ chapter: 377
 title: "Withholding / Silent Treatment"
 slug: "withholding-silent-treatment"
 source_html: "instruments/playbook/site/withholding-silent-treatment.html"
-word_count: 1100
+word_count: 1101
 key_concepts: ["What is Withholding / Silent Treatment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone stops talking to you, or takes away warmth and information, with no end 
 
 Also called Stonewalling, Withholding, Silent Treatment, Attention Starvation, Emotional Withholding, Love Withdrawal, Punishment by Withdrawal
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

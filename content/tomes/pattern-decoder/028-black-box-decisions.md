@@ -5,7 +5,7 @@ chapter: 28
 title: "Black-Box Decisions"
 slug: "black-box-decisions"
 source_html: "instruments/playbook/site/black-box-decisions.html"
-word_count: 1053
+word_count: 1054
 key_concepts: ["What is Black-Box Decisions?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Black-Box Decisions are consequential outcomes that come from a system whose wor
 
 Also called High-Stakes Consequence, Invisibility of the Mechanism
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 13
 title: "Ambient Sexual Threat"
 slug: "ambient-sexual-threat"
 source_html: "instruments/playbook/site/ambient-sexual-threat.html"
-word_count: 1149
+word_count: 1150
 key_concepts: ["Safety first","What is Ambient Sexual Threat?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Nothing happens that you could report, yet you are always aware of one person. Y
 
 - Relax, I’m only kidding. You’re no fun.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

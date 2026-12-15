@@ -5,7 +5,7 @@ chapter: 303
 title: "Reputation Hijacking"
 slug: "reputation-hijacking"
 source_html: "instruments/playbook/site/reputation-hijacking.html"
-word_count: 1146
+word_count: 1147
 key_concepts: ["Safety first","What is Reputation Hijacking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Reputation Hijacking is when someone else takes control of how you are presented
 
 - I’ve posted my side of the breakup. People deserve to know who you are.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

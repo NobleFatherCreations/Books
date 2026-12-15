@@ -5,7 +5,7 @@ chapter: 224
 title: "Meta-Gaslighting"
 slug: "meta-gaslighting"
 source_html: "instruments/playbook/site/meta-gaslighting.html"
-word_count: 1033
+word_count: 1034
 key_concepts: ["What is Meta-Gaslighting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ When you describe what keeps happening, you’re told that describing it is unfa
 
 - Now you’re calling me names. I won’t be spoken to this way.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

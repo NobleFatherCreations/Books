@@ -5,7 +5,7 @@ chapter: 360
 title: "Trauma Bonding"
 slug: "trauma-bonding"
 source_html: "instruments/playbook/site/trauma-bonding.html"
-word_count: 1393
+word_count: 1394
 key_concepts: ["Safety first","What is Trauma Bonding?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ You feel most attached to the person right after they hurt you. The same person 
 
 - A tearful apology, a long hug and a promise, a few hours after you were threatened or humiliated.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

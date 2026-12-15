@@ -5,7 +5,7 @@ chapter: 49
 title: "Compartmentalization"
 slug: "compartmentalization"
 source_html: "instruments/playbook/site/compartmentalization.html"
-word_count: 947
+word_count: 948
 key_concepts: ["What is Compartmentalization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Everyone in the family or team is told a different piece. No one can see the who
 
 Also called Confidential Disclosure Seeding, Selective Information Sharing
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 102
 title: "Emotional Flooding"
 slug: "emotional-flooding"
 source_html: "instruments/playbook/site/emotional-flooding.html"
-word_count: 917
+word_count: 918
 key_concepts: ["What is Emotional Flooding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Things move through such big highs and lows, so quickly, that you never get a ca
 
 Also called Intensity as Intimacy
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

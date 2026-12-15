@@ -5,7 +5,7 @@ chapter: 213
 title: "Managed Exit"
 slug: "managed-exit"
 source_html: "instruments/playbook/site/managed-exit.html"
-word_count: 1127
+word_count: 1128
 key_concepts: ["What is Managed Exit?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Managed Exit is when a departure is arranged so the organization, family or grou
 
 Also called Voluntary Narrative Installation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

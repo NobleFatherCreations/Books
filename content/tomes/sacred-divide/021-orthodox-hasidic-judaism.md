@@ -5,7 +5,7 @@ chapter: 21
 title: "Orthodox / Hasidic Judaism"
 slug: "orthodox-hasidic-judaism"
 source_html: "library/faith/orthodox-hasidic-judaism.html"
-word_count: 19145
+word_count: 19146
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1622,7 +1622,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Israel · 2024The draft exemption ends in court
+### Israel · 2024 The draft exemption ends in court
 
 - when: 2024
 

@@ -5,7 +5,7 @@ chapter: 158
 title: "Humiliation Rituals"
 slug: "humiliation-rituals"
 source_html: "instruments/playbook/site/humiliation-rituals.html"
-word_count: 1206
+word_count: 1207
 key_concepts: ["Safety first","What is Humiliation Rituals?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ A group makes members or newcomers look foolish in front of others, again and ag
 
 Also called Degradation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

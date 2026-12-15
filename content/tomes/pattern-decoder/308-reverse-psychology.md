@@ -5,7 +5,7 @@ chapter: 308
 title: "Reverse Psychology"
 slug: "reverse-psychology"
 source_html: "instruments/playbook/site/reverse-psychology.html"
-word_count: 912
+word_count: 913
 key_concepts: ["What is Reverse Psychology?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Someone talks you out of something they actually want you to do, hoping you will
 
 - I wouldn’t ask you to take on that project. It might be too much for you.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

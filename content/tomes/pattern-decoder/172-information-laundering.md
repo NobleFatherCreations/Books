@@ -5,7 +5,7 @@ chapter: 172
 title: "Information Laundering"
 slug: "information-laundering"
 source_html: "instruments/playbook/site/information-laundering.html"
-word_count: 987
+word_count: 988
 key_concepts: ["What is Information Laundering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ A shaky claim gets passed from one source to a more respected one, then another.
 
 - An expert on a panel quoting ‘a widely reported figure’ that cannot be traced to a study.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 226
 title: "Metric-Mission Substitution"
 slug: "metric-mission-substitution"
 source_html: "instruments/playbook/site/metric-mission-substitution.html"
-word_count: 1119
+word_count: 1120
 key_concepts: ["What is Metric-Mission Substitution?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Metric-Mission Substitution happens when the numbers picked to track a purpose s
 
 Also called Engagement-Learning Conflation, Metric Installation, Metric Substitution
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

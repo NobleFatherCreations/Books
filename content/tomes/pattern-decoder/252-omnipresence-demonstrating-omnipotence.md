@@ -5,7 +5,7 @@ chapter: 252
 title: "Omnipresence / Demonstrating Omnipotence"
 slug: "omnipresence-demonstrating-omnipotence"
 source_html: "instruments/playbook/site/omnipresence-demonstrating-omnipotence.html"
-word_count: 1269
+word_count: 1270
 key_concepts: ["Safety first","What is Omnipresence / Demonstrating Omnipotence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -40,7 +40,7 @@ Someone keeps showing you how much they know and can do, in ways you never asked
 
 Also called Stalking-by-Notification, Demonstrating Omnipotence, Omnipresence
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

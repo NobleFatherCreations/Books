@@ -5,7 +5,7 @@ chapter: 296
 title: "Punitive Transfer"
 slug: "punitive-transfer"
 source_html: "instruments/playbook/site/punitive-transfer.html"
-word_count: 1097
+word_count: 1098
 key_concepts: ["What is Punitive Transfer?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Punitive Transfer is when, after someone raises a concern, they are moved to a d
 
 Also called Geographic Displacement
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

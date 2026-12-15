@@ -5,7 +5,7 @@ chapter: 129
 title: "Forced Confession / Self-Criticism Rituals"
 slug: "forced-confession-self-criticism-rituals"
 source_html: "instruments/playbook/site/forced-confession-self-criticism-rituals.html"
-word_count: 1082
+word_count: 1083
 key_concepts: ["Safety first","What is Forced Confession / Self-Criticism Rituals?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ You are required to tell the group your faults and secrets, again and again. Wha
 
 - Write out every doubt you’ve had this year and read it aloud.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

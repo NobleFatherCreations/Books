@@ -5,7 +5,7 @@ chapter: 125
 title: "Financial Dependence by Design"
 slug: "financial-dependence-by-design"
 source_html: "instruments/playbook/site/financial-dependence-by-design.html"
-word_count: 1233
+word_count: 1234
 key_concepts: ["Safety first","What is Financial Dependence by Design?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Money, work and accounts are set up so that you could not support yourself if yo
 
 - Receipts, please. I want to see where every dollar went.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

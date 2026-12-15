@@ -5,7 +5,7 @@ chapter: 347
 title: "Swatting"
 slug: "swatting"
 source_html: "instruments/playbook/site/swatting.html"
-word_count: 1031
+word_count: 1032
 key_concepts: ["Safety first","What is Swatting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Swatting is when someone makes a false emergency report so that an armed or emer
 
 - Funny how the emergency crews always find your address, isn’t it?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

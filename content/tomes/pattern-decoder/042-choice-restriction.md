@@ -5,7 +5,7 @@ chapter: 42
 title: "Choice Restriction"
 slug: "choice-restriction"
 source_html: "instruments/playbook/site/choice-restriction.html"
-word_count: 1221
+word_count: 1222
 key_concepts: ["Safety first","What is Choice Restriction?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Your options get closed off or made to look unworkable, one at a time. In the en
 
 Also called Choice Architecture Manipulation, Bounded Choice, Reflexive Control, Coercive Framing, Institutional Adoption, Token Autonomy, Token Autonomy / Coercive Framing
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

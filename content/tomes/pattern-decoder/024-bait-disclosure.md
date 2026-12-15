@@ -5,7 +5,7 @@ chapter: 24
 title: "Bait Disclosure"
 slug: "bait-disclosure"
 source_html: "instruments/playbook/site/bait-disclosure.html"
-word_count: 1234
+word_count: 1235
 key_concepts: ["Safety first","What is Bait Disclosure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Bait Disclosure offers you what looks like a confidence or an inside piece of in
 
 - See? You’re crying again. This is exactly what everyone means about you.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

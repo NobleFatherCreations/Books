@@ -5,7 +5,7 @@ chapter: 16
 title: "Anchoring"
 slug: "anchoring"
 source_html: "instruments/playbook/site/anchoring.html"
-word_count: 979
+word_count: 980
 key_concepts: ["What is Anchoring?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ The first number you hear sticks in your mind. Later numbers then look big or sm
 
 - “We’re thinking about forty thousand for this role.” (when the going rate is well above)
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

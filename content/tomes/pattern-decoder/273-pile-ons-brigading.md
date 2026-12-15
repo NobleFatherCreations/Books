@@ -5,7 +5,7 @@ chapter: 273
 title: "Pile-Ons / Brigading"
 slug: "pile-ons-brigading"
 source_html: "instruments/playbook/site/pile-ons-brigading.html"
-word_count: 1044
+word_count: 1045
 key_concepts: ["What is Pile-Ons / Brigading?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Lots of people criticize you at the same moment. Even small comments add up to s
 
 Also called Brigading, Pile-Ons, Audience Activation, Pressure Accumulation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

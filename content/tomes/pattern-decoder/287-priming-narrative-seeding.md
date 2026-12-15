@@ -5,7 +5,7 @@ chapter: 287
 title: "Priming / Narrative Seeding"
 slug: "priming-narrative-seeding"
 source_html: "instruments/playbook/site/priming-narrative-seeding.html"
-word_count: 1124
+word_count: 1125
 key_concepts: ["What is Priming / Narrative Seeding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Someone tells you what to think about a person or event before you have seen it 
 
 Also called Institutional Contamination, Narrative Injection, Narrative Seeding, Priming
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

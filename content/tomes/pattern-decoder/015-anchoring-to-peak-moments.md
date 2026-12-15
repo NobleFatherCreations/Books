@@ -5,7 +5,7 @@ chapter: 15
 title: "Anchoring to Peak Moments"
 slug: "anchoring-to-peak-moments"
 source_html: "instruments/playbook/site/anchoring-to-peak-moments.html"
-word_count: 1075
+word_count: 1076
 key_concepts: ["What is Anchoring to Peak Moments?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Anchoring to Peak Moments is referring to past highs to keep someone attached in
 
 - Look at these photos and tell me you want to throw all that away.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 239
 title: "Motte-and-Bailey"
 slug: "motte-and-bailey"
 source_html: "instruments/playbook/site/motte-and-bailey.html"
-word_count: 1063
+word_count: 1064
 key_concepts: ["What is Motte-and-Bailey?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Motte-and-Bailey takes its name from an old kind of castle: a pleasant, open yar
 
 - You never help around here. I only meant you could do a bit more sometimes.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

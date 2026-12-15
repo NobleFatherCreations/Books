@@ -5,7 +5,7 @@ chapter: 248
 title: "Normalization / Overton Window Manipulation"
 slug: "normalization-overton-window-manipulation"
 source_html: "instruments/playbook/site/normalization-overton-window-manipulation.html"
-word_count: 1046
+word_count: 1047
 key_concepts: ["What is Normalization / Overton Window Manipulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ When you say something hurt, you are told it is normal and everyone goes through
 
 Also called Overton Window Manipulation, Normalization, Cycle Perpetuation, Gap Normalization, Institutional Dependency Normalization, Window Shifting
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 260
 title: "Parentification"
 slug: "parentification"
 source_html: "instruments/playbook/site/parentification.html"
-word_count: 1109
+word_count: 1110
 key_concepts: ["Safety first","What is Parentification?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Instead of being looked after, you became the one who looked after a parent or p
 
 - Can you call the landlord? You’re better at this than I am.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

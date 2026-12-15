@@ -5,7 +5,7 @@ chapter: 131
 title: "Forced Dependency"
 slug: "forced-dependency"
 source_html: "instruments/playbook/site/forced-dependency.html"
-word_count: 1150
+word_count: 1151
 key_concepts: ["Safety first","What is Forced Dependency?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ One person ends up unable to manage key parts of life alone. The knowledge or ac
 
 Also called Dependency Engineering, Dependency Installation, Device Dependency, Ecosystem Embedding
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

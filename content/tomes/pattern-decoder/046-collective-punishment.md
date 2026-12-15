@@ -5,7 +5,7 @@ chapter: 46
 title: "Collective Punishment"
 slug: "collective-punishment"
 source_html: "instruments/playbook/site/collective-punishment.html"
-word_count: 1107
+word_count: 1108
 key_concepts: ["Safety first","What is Collective Punishment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Collective Punishment is when a whole group pays for something one person did, o
 
 Also called Collective Consequence, Incident Identification Without Individual Accountability
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

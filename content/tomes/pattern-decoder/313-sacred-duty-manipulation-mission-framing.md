@@ -5,7 +5,7 @@ chapter: 313
 title: "“Sacred Duty” Manipulation / Mission Framing"
 slug: "sacred-duty-manipulation-mission-framing"
 source_html: "instruments/playbook/site/sacred-duty-manipulation-mission-framing.html"
-word_count: 1088
+word_count: 1089
 key_concepts: ["What is “Sacred Duty” Manipulation / Mission Framing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ A request gets dressed up as a duty to God, your ancestors or your family. Then 
 
 Also called “Sacred Duty” Manipulation, Mission Declaration, Mission Framing, Spiritual Abuse/Sacred Manipulation, Spiritual Coercion
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

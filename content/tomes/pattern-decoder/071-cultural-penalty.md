@@ -5,7 +5,7 @@ chapter: 71
 title: "Cultural Penalty"
 slug: "cultural-penalty"
 source_html: "instruments/playbook/site/cultural-penalty.html"
-word_count: 1218
+word_count: 1219
 key_concepts: ["What is Cultural Penalty?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Cultural Penalty is when a system marks work, speech or knowledge as wrong becau
 
 Also called Knowledge Hierarchy Enforcement, Training Data Bias
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 124
 title: "Financial Control"
 slug: "financial-control"
 source_html: "instruments/playbook/site/financial-control.html"
-word_count: 1280
+word_count: 1281
 key_concepts: ["Safety first","What is Financial Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ One person decides what money you can see, spend or earn. Access shifts with how
 
 Also called Financial Enmeshment, Economic Abuse, Economic Coercion, Financial Isolation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

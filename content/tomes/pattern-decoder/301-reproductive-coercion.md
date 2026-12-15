@@ -5,7 +5,7 @@ chapter: 301
 title: "Reproductive Coercion"
 slug: "reproductive-coercion"
 source_html: "instruments/playbook/site/reproductive-coercion.html"
-word_count: 1145
+word_count: 1146
 key_concepts: ["Safety first","What is Reproductive Coercion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Someone ties your job, money, home or place in the family to what you decide abo
 
 - My parents will cut us off if there isn’t a grandchild by next year.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

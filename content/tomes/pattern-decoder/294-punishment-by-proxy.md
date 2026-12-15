@@ -5,7 +5,7 @@ chapter: 294
 title: "Punishment by Proxy"
 slug: "punishment-by-proxy"
 source_html: "instruments/playbook/site/punishment-by-proxy.html"
-word_count: 1172
+word_count: 1173
 key_concepts: ["Safety first","What is Punishment by Proxy?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ After you stand your ground, someone close to you suddenly has a hard time. It i
 
 - I’m only being honest: people are asking questions about your mother now.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

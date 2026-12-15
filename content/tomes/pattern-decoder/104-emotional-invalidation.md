@@ -5,7 +5,7 @@ chapter: 104
 title: "Emotional Invalidation"
 slug: "emotional-invalidation"
 source_html: "instruments/playbook/site/emotional-invalidation.html"
-word_count: 983
+word_count: 984
 key_concepts: ["What is Emotional Invalidation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ When you say how you feel, you get told you should not feel that way, so you sto
 
 Also called Covert Invalidation, Delegitimizing Emotion
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 9
 title: "Eastern Orthodoxy"
 slug: "eastern-orthodoxy"
 source_html: "library/faith/eastern-orthodoxy.html"
-word_count: 19690
+word_count: 19695
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1570,7 +1570,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### Russia · 2022–2023A priest fined for a sermon
+### Russia · 2022–2023 A priest fined for a sermon
 
 - when: 2022–2023
 
@@ -1584,7 +1584,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Russia · 2024Defrocked for a prayer he would not say
+### Russia · 2024 Defrocked for a prayer he would not say
 
 - when: 2024
 
@@ -1598,7 +1598,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Russia · 2015The editor dismissed
+### Russia · 2015 The editor dismissed
 
 - when: 2015
 
@@ -1612,7 +1612,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Serbian Orthodox Church · 2012–2013A bishop's resignation, accepted late
+### Serbian Orthodox Church · 2012–2013 A bishop's resignation, accepted late
 
 - when: 2012–2013
 
@@ -1626,7 +1626,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Greece · 2008–2017The monastery land exchange
+### Greece · 2008–2017 The monastery land exchange
 
 - when: 2008–2017
 

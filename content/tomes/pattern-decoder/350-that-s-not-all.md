@@ -5,7 +5,7 @@ chapter: 350
 title: "That’s-Not-All"
 slug: "that-s-not-all"
 source_html: "instruments/playbook/site/that-s-not-all.html"
-word_count: 1092
+word_count: 1093
 key_concepts: ["What is That’s-Not-All?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ That’s-Not-All adds extras or lowers the price of an offer before you have had
 
 - Plus the extended cover, plus the carry case. All of it, if you decide now.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

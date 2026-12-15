@@ -5,7 +5,7 @@ chapter: 90
 title: "Document Confiscation"
 slug: "document-confiscation"
 source_html: "instruments/playbook/site/document-confiscation.html"
-word_count: 1001
+word_count: 1002
 key_concepts: ["Safety first","What is Document Confiscation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Document Confiscation is when passports, identity cards, visas, work permits, bi
 
 - Why do you need your ID? You’re not going anywhere.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

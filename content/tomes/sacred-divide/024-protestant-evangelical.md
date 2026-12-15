@@ -5,7 +5,7 @@ chapter: 24
 title: "Protestant / Evangelical Christianity"
 slug: "protestant-evangelical"
 source_html: "library/faith/protestant-evangelical.html"
-word_count: 20707
+word_count: 20711
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1664,7 +1664,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United States · 2014A megachurch with no one above the founder
+### United States · 2014 A megachurch with no one above the founder
 
 - when: 2014
 
@@ -1678,7 +1678,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United States · 2021The apologist's ministry investigates its founder
+### United States · 2021 The apologist's ministry investigates its founder
 
 - when: 2021
 
@@ -1692,7 +1692,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Australia · 2021–2023The founder, the father and the court
+### Australia · 2021–2023 The founder, the father and the court
 
 - when: 2021–2023
 
@@ -1706,7 +1706,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United States · 2018–2019Willow Creek: the elder board and the founder
+### United States · 2018–2019 Willow Creek: the elder board and the founder
 
 - when: 2018–2019
 

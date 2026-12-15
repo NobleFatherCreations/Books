@@ -5,7 +5,7 @@ chapter: 17
 title: "Apologies Without Repair"
 slug: "apologies-without-repair"
 source_html: "instruments/playbook/site/apologies-without-repair.html"
-word_count: 1092
+word_count: 1093
 key_concepts: ["Safety first","What is Apologies Without Repair?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ They say sorry, sometimes beautifully, and then do the same thing again. After a
 
 Also called Apology Without Repair, Accountability Mimicry
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

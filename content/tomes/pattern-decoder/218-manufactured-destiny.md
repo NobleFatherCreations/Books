@@ -5,7 +5,7 @@ chapter: 218
 title: "Manufactured Destiny"
 slug: "manufactured-destiny"
 source_html: "instruments/playbook/site/manufactured-destiny.html"
-word_count: 1097
+word_count: 1098
 key_concepts: ["What is Manufactured Destiny?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Someone tells you the two of you are meant to be. Each time you hesitate, they u
 
 - If you walk away from this, you’ll regret it your whole life.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

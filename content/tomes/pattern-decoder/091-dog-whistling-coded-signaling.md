@@ -5,7 +5,7 @@ chapter: 91
 title: "Dog Whistling / Coded Signaling"
 slug: "dog-whistling-coded-signaling"
 source_html: "instruments/playbook/site/dog-whistling-coded-signaling.html"
-word_count: 1100
+word_count: 1101
 key_concepts: ["What is Dog Whistling / Coded Signaling?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ A comment sounds normal to everyone, but you or a certain group hear a second me
 
 - A particular phrase that, every time it is used, comes shortly before a punishment or a withdrawal.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

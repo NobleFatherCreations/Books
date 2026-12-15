@@ -5,7 +5,7 @@ chapter: 379
 title: "“You’ve Changed”"
 slug: "you-ve-changed"
 source_html: "instruments/playbook/site/you-ve-changed.html"
-word_count: 1198
+word_count: 1199
 key_concepts: ["What is “You’ve Changed”?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ The words ‘you’ve changed’ can be a plain observation or a quiet accusatio
 
 - That counsellor has filled your head with ideas. This isn’t you.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

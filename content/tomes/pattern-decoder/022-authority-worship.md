@@ -5,7 +5,7 @@ chapter: 22
 title: "Authority Worship"
 slug: "authority-worship"
 source_html: "instruments/playbook/site/authority-worship.html"
-word_count: 1185
+word_count: 1186
 key_concepts: ["Safety first","What is Authority Worship?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ is recast as rudeness, arrogance or disrespect.
 
 - I have a doctorate in this. Your opinion isn’t needed.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

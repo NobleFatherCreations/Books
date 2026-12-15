@@ -5,7 +5,7 @@ chapter: 7
 title: "Confucianism"
 slug: "confucianism"
 source_html: "library/faith/confucianism.html"
-word_count: 17982
+word_count: 17985
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1558,7 +1558,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### China · 2013The court-ordered visit
+### China · 2013 The court-ordered visit
 
 - when: 2013
 
@@ -1572,7 +1572,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### South Korea · 2005–2008The family head abolished
+### South Korea · 2005–2008 The family head abolished
 
 - when: 2005–2008
 
@@ -1586,7 +1586,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### South Korea · 1997Married to someone of the same clan
+### South Korea · 1997 Married to someone of the same clan
 
 - when: 1997
 

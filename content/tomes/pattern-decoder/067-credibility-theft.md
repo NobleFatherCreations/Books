@@ -5,7 +5,7 @@ chapter: 67
 title: "Credibility Theft"
 slug: "credibility-theft"
 source_html: "instruments/playbook/site/credibility-theft.html"
-word_count: 1279
+word_count: 1280
 key_concepts: ["Safety first","What is Credibility Theft?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Before you say a word, others have been told you exaggerate or get confused. So 
 
 Also called Competence Undermining, Source Poisoning
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

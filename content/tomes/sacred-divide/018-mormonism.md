@@ -5,7 +5,7 @@ chapter: 18
 title: "Mormonism / LDS"
 slug: "mormonism"
 source_html: "library/faith/mormonism.html"
-word_count: 21106
+word_count: 21109
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1670,7 +1670,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Cultural
 
-### United States · 2018The bishop who asked for a closed door to open
+### United States · 2018 The bishop who asked for a closed door to open
 
 - when: 2017–2018
 
@@ -1684,7 +1684,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United States · 2014Excommunicated for asking
+### United States · 2014 Excommunicated for asking
 
 - when: 2014
 
@@ -1698,7 +1698,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United States · 1993The September Six
+### United States · 1993 The September Six
 
 - when: 1993
 

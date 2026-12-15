@@ -5,7 +5,7 @@ chapter: 13
 title: "Indigenous / Folk / Ancestral Religions"
 slug: "indigenous"
 source_html: "library/faith/indigenous.html"
-word_count: 19519
+word_count: 19522
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1586,7 +1586,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 Sources for this section: 1 2 3
 
-### United States · 2022–2024The boarding-school count
+### United States · 2022–2024 The boarding-school count
 
 - when: 2022–2024
 
@@ -1614,7 +1614,7 @@ Sources for this section: 1 2 3
 
 - grade: Documented
 
-### Canada · 2022A papal apology
+### Canada · 2022 A papal apology
 
 - when: 2022
 
@@ -1628,7 +1628,7 @@ Sources for this section: 1 2 3
 
 - grade: Documented
 
-### United States · 2009–2011Ceremony sold, three dead
+### United States · 2009–2011 Ceremony sold, three dead
 
 - when: 2009–2011
 

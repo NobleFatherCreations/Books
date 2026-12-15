@@ -5,7 +5,7 @@ chapter: 82
 title: "Deniable Authorization"
 slug: "deniable-authorization"
 source_html: "instruments/playbook/site/deniable-authorization.html"
-word_count: 1071
+word_count: 1072
 key_concepts: ["Safety first","What is Deniable Authorization?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Deniable Authorization gives permission only in conversation, by hint or by a no
 
 Also called Verbal Authorization
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 232
 title: "Mobility Control"
 slug: "mobility-control"
 source_html: "instruments/playbook/site/mobility-control.html"
-word_count: 1126
+word_count: 1127
 key_concepts: ["Safety first","What is Mobility Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Mobility Control is the restricting of a person’s physical movement to make th
 
 - Text me when you get there, and again when you leave, every time.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -15,8 +15,12 @@ const { title, description = 'A free library on manipulation and coercive contro
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="noindex" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#0c0b0a" />
+    <slot name="head" />
     <script is:inline>try{var r=document.documentElement,a=localStorage.getItem('codex_atmosphere');if(a==='obsidian'||a==='dusk'||a==='parchment')r.dataset.atmosphere=a;if(localStorage.getItem('codex_calm')==='1')r.setAttribute('data-calm','')}catch(e){}</script>
     <ClientRouter />
+    <script is:inline>if('serviceWorker' in navigator&&location.protocol!=='file:')addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})</script>
   </head>
   <body>
     <main class="wrap" id="main"><slot /><SupportBar /></main>

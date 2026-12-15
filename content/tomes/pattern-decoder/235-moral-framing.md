@@ -5,7 +5,7 @@ chapter: 235
 title: "Moral Framing"
 slug: "moral-framing"
 source_html: "instruments/playbook/site/moral-framing.html"
-word_count: 1050
+word_count: 1051
 key_concepts: ["What is Moral Framing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You say what you need or what bothered you, and the reply is about what kind of 
 
 Also called Moral Reframing, The “Good Mother” Frame
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

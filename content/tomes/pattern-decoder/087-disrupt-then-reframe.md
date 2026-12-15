@@ -5,7 +5,7 @@ chapter: 87
 title: "Disrupt-Then-Reframe"
 slug: "disrupt-then-reframe"
 source_html: "instruments/playbook/site/disrupt-then-reframe.html"
-word_count: 1108
+word_count: 1109
 key_concepts: ["What is Disrupt-Then-Reframe?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Disrupt-Then-Reframe uses an odd, confusing or unexpected phrase to throw you of
 
 - Think of the overtime not as hours but as ownership. You’re building something.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

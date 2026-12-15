@@ -5,7 +5,7 @@ chapter: 5
 title: "Administrative Escalation"
 slug: "administrative-escalation"
 source_html: "instruments/playbook/site/administrative-escalation.html"
-word_count: 1101
+word_count: 1102
 key_concepts: ["Safety first","What is Administrative Escalation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ A small disagreement suddenly turns into an official complaint or filing. You sp
 
 Also called PIP Weaponization, Intervention Cascade, Professional Degradation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

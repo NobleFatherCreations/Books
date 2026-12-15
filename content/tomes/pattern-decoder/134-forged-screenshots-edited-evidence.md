@@ -5,7 +5,7 @@ chapter: 134
 title: "Forged Screenshots / Edited Evidence"
 slug: "forged-screenshots-edited-evidence"
 source_html: "instruments/playbook/site/forged-screenshots-edited-evidence.html"
-word_count: 1292
+word_count: 1293
 key_concepts: ["Safety first","What is Forged Screenshots / Edited Evidence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Someone shows others a screenshot or document that looks real but was made up or
 
 Also called Forged Screenshots, Deepfakes, Edited Recordings, Fabricated Evidence, Deepfake Video/Audio
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

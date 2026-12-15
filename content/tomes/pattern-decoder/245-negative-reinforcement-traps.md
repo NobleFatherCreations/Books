@@ -5,7 +5,7 @@ chapter: 245
 title: "Negative Reinforcement Traps"
 slug: "negative-reinforcement-traps"
 source_html: "instruments/playbook/site/negative-reinforcement-traps.html"
-word_count: 1149
+word_count: 1150
 key_concepts: ["What is Negative Reinforcement Traps?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ The atmosphere stays tense until you do what is wanted, and then it turns warm a
 
 Also called Fear-Then-Relief
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

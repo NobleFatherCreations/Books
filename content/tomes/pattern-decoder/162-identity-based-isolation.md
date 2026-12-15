@@ -5,7 +5,7 @@ chapter: 162
 title: "Identity-Based Isolation"
 slug: "identity-based-isolation"
 source_html: "instruments/playbook/site/identity-based-isolation.html"
-word_count: 1240
+word_count: 1241
 key_concepts: ["Safety first","What is Identity-Based Isolation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Identity-Based Isolation uses a part of who someone is, often a part that alread
 
 Also called Language Barriers as Isolation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

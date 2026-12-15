@@ -5,7 +5,7 @@ chapter: 165
 title: "Immersive Manipulation (VR/AR)"
 slug: "immersive-manipulation-vr-ar"
 source_html: "instruments/playbook/site/immersive-manipulation-vr-ar.html"
-word_count: 951
+word_count: 952
 key_concepts: ["What is Immersive Manipulation (VR/AR)?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ A headset experience can feel so real that it stays with you. A staged scene can
 
 - A virtual space where an avatar or character expresses warmth and affection toward you, then recommends a product or a belief.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

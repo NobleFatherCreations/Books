@@ -5,7 +5,7 @@ chapter: 318
 title: "Semantic Erosion / Meaning Dilution"
 slug: "semantic-erosion-meaning-dilution"
 source_html: "instruments/playbook/site/semantic-erosion-meaning-dilution.html"
-word_count: 1111
+word_count: 1112
 key_concepts: ["What is Semantic Erosion / Meaning Dilution?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ A serious word gets used for so many small things that when you need it for some
 
 Also called Redefining Terms
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

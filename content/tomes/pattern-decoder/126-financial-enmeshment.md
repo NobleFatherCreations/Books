@@ -5,7 +5,7 @@ chapter: 126
 title: "Financial Enmeshment"
 slug: "financial-enmeshment"
 source_html: "instruments/playbook/site/financial-enmeshment.html"
-word_count: 1116
+word_count: 1117
 key_concepts: ["Safety first","What is Financial Enmeshment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Financial Enmeshment is tangling finances together so that separating becomes ca
 
 - Your job, your flat and your visa all come through the company. Think about that.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

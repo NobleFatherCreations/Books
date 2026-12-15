@@ -5,7 +5,7 @@ chapter: 302
 title: "Reputation Braiding"
 slug: "reputation-braiding"
 source_html: "instruments/playbook/site/reputation-braiding.html"
-word_count: 1166
+word_count: 1167
 key_concepts: ["Safety first","What is Reputation Braiding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Reputation Braiding ties your name to another person or organization in public, 
 
 Also called Public Association
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

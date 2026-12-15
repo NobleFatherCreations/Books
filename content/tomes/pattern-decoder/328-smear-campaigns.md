@@ -5,7 +5,7 @@ chapter: 328
 title: "Smear Campaigns"
 slug: "smear-campaigns"
 source_html: "instruments/playbook/site/smear-campaigns.html"
-word_count: 1261
+word_count: 1262
 key_concepts: ["Safety first","What is Smear Campaigns?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Someone spreads a distorted story about you to the people whose view of you matt
 
 Also called Reputation Poisoning, Reputation Warfare (Post-Separation), Smear Campaign, Reputation Warfare, Smear Campaign (Preemptive), Smear Campaign (Reactive), Untraceable Seeding
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

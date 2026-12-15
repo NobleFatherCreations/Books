@@ -5,7 +5,7 @@ chapter: 32
 title: "Taoism / Daoism"
 slug: "taoism"
 source_html: "library/faith/taoism.html"
-word_count: 17527
+word_count: 17530
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1568,7 +1568,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### China · 2017The state takes temples out of business
+### China · 2017 The state takes temples out of business
 
 - when: 2017
 
@@ -1582,7 +1582,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### China · 2018The statue under a yellow cloth
+### China · 2018 The statue under a yellow cloth
 
 - when: 2018
 
@@ -1596,7 +1596,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### China · 2018A village statue demolished
+### China · 2018 A village statue demolished
 
 - when: 2018
 

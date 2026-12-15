@@ -5,7 +5,7 @@ chapter: 298
 title: "Record Erasure"
 slug: "record-erasure"
 source_html: "instruments/playbook/site/record-erasure.html"
-word_count: 1154
+word_count: 1155
 key_concepts: ["Safety first","What is Record Erasure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Record Erasure is when records, files or evidence of what happened are deleted, 
 
 Also called Document Destruction, Institutional Memory Erasure
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

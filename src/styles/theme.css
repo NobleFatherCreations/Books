@@ -136,7 +136,8 @@
   @starting-style { dialog.sheet[open] { translate: 0 100%; opacity: 0; } }
   dialog input { width: 100%; padding: var(--s1) var(--s2); background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); }
   dialog .row { display: flex; justify-content: space-between; gap: var(--s2); align-items: baseline; margin-bottom: var(--s2); }
-  dialog ul { margin-top: var(--s2); }
+  dialog .sf { justify-content: flex-start; } dialog select { flex: 1 1 0; min-width: 0; width: 50%; min-height: 40px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); padding: 0 var(--s1); }
+  dialog ul { margin-top: var(--s2); list-style: none; padding: 0; }
   dialog li + li { margin-top: var(--s1); }
   dialog .x { background: none; border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s1) var(--s2); cursor: pointer; min-height: 44px; }
 

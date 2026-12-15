@@ -5,7 +5,7 @@ chapter: 145
 title: "Golden Child Elevation"
 slug: "golden-child-elevation"
 source_html: "instruments/playbook/site/golden-child-elevation.html"
-word_count: 1015
+word_count: 1016
 key_concepts: ["What is Golden Child Elevation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ One person is held up as the example. Everyone else is regularly measured agains
 
 - Look what Daniel did this year. Now that’s someone who takes things seriously.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

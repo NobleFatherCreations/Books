@@ -5,7 +5,7 @@ chapter: 47
 title: "Commitment Traps / Foot-in-the-Door"
 slug: "commitment-traps-foot-in-the-door"
 source_html: "instruments/playbook/site/commitment-traps-foot-in-the-door.html"
-word_count: 1085
+word_count: 1086
 key_concepts: ["What is Commitment Traps / Foot-in-the-Door?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ You agree to something small. Then a bigger ask arrives, and your first yes is u
 
 Also called Graduated Compliance, Commitment Traps, Foot-in-the-Door, Escalation Testing, Gradual Escalation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

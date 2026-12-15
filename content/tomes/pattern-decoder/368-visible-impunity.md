@@ -5,7 +5,7 @@ chapter: 368
 title: "Visible Impunity"
 slug: "visible-impunity"
 source_html: "instruments/playbook/site/visible-impunity.html"
-word_count: 1098
+word_count: 1099
 key_concepts: ["Safety first","What is Visible Impunity?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Visible Impunity is when the person who was reported faces no visible consequenc
 
 Also called Visible Non-Consequence
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

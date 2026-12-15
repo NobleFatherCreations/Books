@@ -5,7 +5,7 @@ chapter: 144
 title: "Golden Bars"
 slug: "golden-bars"
 source_html: "instruments/playbook/site/golden-bars.html"
-word_count: 1176
+word_count: 1177
 key_concepts: ["Safety first","What is Golden Bars?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ You are given a good life, but it seems to depend on behaving a certain way. Tha
 
 - I give you a good life. All I ask is a little consideration.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

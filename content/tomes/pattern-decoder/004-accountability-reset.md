@@ -5,7 +5,7 @@ chapter: 4
 title: "Accountability Reset"
 slug: "accountability-reset"
 source_html: "instruments/playbook/site/accountability-reset.html"
-word_count: 946
+word_count: 947
 key_concepts: ["What is Accountability Reset?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Accountability Reset is when a change of leader, name or program is treated as a
 
 - I’ve turned over a new leaf, so why are you bringing up the past?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 174
 title: "Institutional Betrayal"
 slug: "institutional-betrayal"
 source_html: "instruments/playbook/site/institutional-betrayal.html"
-word_count: 1345
+word_count: 1346
 key_concepts: ["Safety first","What is Institutional Betrayal?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ You were hurt and turned to the place that was supposed to help. That place made
 
 - You are asked to retell the whole event to several different people, and each of them seems to start over.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

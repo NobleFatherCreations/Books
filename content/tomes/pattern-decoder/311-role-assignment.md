@@ -5,7 +5,7 @@ chapter: 311
 title: "Role Assignment"
 slug: "role-assignment"
 source_html: "instruments/playbook/site/role-assignment.html"
-word_count: 1149
+word_count: 1150
 key_concepts: ["Safety first","What is Role Assignment?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Role Assignment is the fixing of an identity on a person that then shapes how th
 
 Also called Identification as Identity Assignment, Identity Narrowing, Role Confinement
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

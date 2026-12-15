@@ -5,7 +5,7 @@ chapter: 324
 title: "Silence Installation"
 slug: "silence-installation"
 source_html: "instruments/playbook/site/silence-installation.html"
-word_count: 1301
+word_count: 1302
 key_concepts: ["Safety first","What is Silence Installation?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ There are things you cannot make yourself say, because the earlier times you tri
 
 - It’s not worth bringing up. It never goes well.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

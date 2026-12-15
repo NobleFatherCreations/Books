@@ -5,7 +5,7 @@ chapter: 353
 title: "Thought Control"
 slug: "thought-control"
 source_html: "instruments/playbook/site/thought-control.html"
-word_count: 1209
+word_count: 1210
 key_concepts: ["Safety first","What is Thought Control?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ A group or person gives you a fixed set of words and explanations. Any doubt you
 
 - We don’t use that word here. We say it this way.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

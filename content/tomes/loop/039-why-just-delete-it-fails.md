@@ -5,7 +5,7 @@ chapter: 39
 title: "Why “just delete it” fails"
 slug: "why-just-delete-it-fails"
 source_html: "library/loop/index.html#BODIES[38]"
-word_count: 617
+word_count: 620
 key_concepts: ["Why it fails","The class dimension, said plainly","What the deletion instinct gets right","What replaces it"]
 media_cue: null
 ---
@@ -58,14 +58,14 @@ Rebuild the displaced capacities — attention, and appetite for slow things. Ch
 
 None of these require you to leave anything. All of them work at partial adoption, which matters more than it sounds: a strategy that degrades gracefully is one you will still be running in a year.
 
-Strategy 1Change the target — Ch. 39
+Strategy 1 Change the target — Ch. 39
 
 →
 
-Strategy 2Restore structure — Ch. 40
+Strategy 2 Restore structure — Ch. 40
 
 →
 
-Strategy 3Rebuild capacities — Ch. 42
+Strategy 3 Rebuild capacities — Ch. 42
 
 Chapter forty-one sits between Strategy 2 and Strategy 3 in the book, but it isn’t a fourth strategy — it’s what actually running Strategy 2 feels like.

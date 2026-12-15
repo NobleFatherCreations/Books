@@ -5,7 +5,7 @@ chapter: 161
 title: "Identity Auditing"
 slug: "identity-auditing"
 source_html: "instruments/playbook/site/identity-auditing.html"
-word_count: 1187
+word_count: 1188
 key_concepts: ["Safety first","What is Identity Auditing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Identity Auditing, also called Vulnerability Identification, is the quiet mappin
 
 Also called Vulnerability Identification
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

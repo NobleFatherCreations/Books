@@ -5,7 +5,7 @@ chapter: 51
 title: "Computational Propaganda"
 slug: "computational-propaganda"
 source_html: "instruments/playbook/site/computational-propaganda.html"
-word_count: 1053
+word_count: 1054
 key_concepts: ["What is Computational Propaganda?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Software and fake accounts pose as crowds of ordinary people. That makes a polit
 
 - A hashtag that trends overnight with most activity coming from accounts with no earlier history.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

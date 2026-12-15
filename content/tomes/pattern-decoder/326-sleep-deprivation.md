@@ -5,7 +5,7 @@ chapter: 326
 title: "Sleep Deprivation"
 slug: "sleep-deprivation"
 source_html: "instruments/playbook/site/sleep-deprivation.html"
-word_count: 1136
+word_count: 1137
 key_concepts: ["Safety first","What is Sleep Deprivation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Sleep Deprivation as a tactic is the repeated disruption of a person’s rest, s
 
 - Sleep is for lazy people. You can rest when the work is done.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

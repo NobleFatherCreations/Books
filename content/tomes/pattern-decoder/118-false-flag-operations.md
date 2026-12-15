@@ -5,7 +5,7 @@ chapter: 118
 title: "False Flag Operations"
 slug: "false-flag-operations"
 source_html: "instruments/playbook/site/false-flag-operations.html"
-word_count: 1040
+word_count: 1041
 key_concepts: ["What is False Flag Operations?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ An attack or incident is arranged to look like someone else did it, so blame, an
 
 - Blame assigned to a group before investigators have said anything.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

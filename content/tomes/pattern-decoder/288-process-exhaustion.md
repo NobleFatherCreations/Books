@@ -5,7 +5,7 @@ chapter: 288
 title: "Process Exhaustion"
 slug: "process-exhaustion"
 source_html: "instruments/playbook/site/process-exhaustion.html"
-word_count: 1075
+word_count: 1076
 key_concepts: ["What is Process Exhaustion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Each time you ask for something, a new form, meeting or review starts. After eno
 
 Also called Paper Terrorism, Documentation Extraction, Exhaustion Yield, Form Gatekeeping, Internal Exhaustion Prerequisite, Procedural Embedding, Sludge
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

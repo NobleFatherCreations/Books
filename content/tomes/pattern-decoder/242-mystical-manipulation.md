@@ -5,7 +5,7 @@ chapter: 242
 title: "Mystical Manipulation"
 slug: "mystical-manipulation"
 source_html: "instruments/playbook/site/mystical-manipulation.html"
-word_count: 1100
+word_count: 1101
 key_concepts: ["Safety first","What is Mystical Manipulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ A moving or ‘miraculous’ moment is secretly set up, then called an unplanned
 
 - The message came to me last night, and it was about you.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

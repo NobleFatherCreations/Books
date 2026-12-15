@@ -5,7 +5,7 @@ chapter: 153
 title: "Harm to Pets or Property"
 slug: "harm-to-pets-or-property"
 source_html: "instruments/playbook/site/harm-to-pets-or-property.html"
-word_count: 1091
+word_count: 1092
 key_concepts: ["Safety first","What is Harm to Pets or Property?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Harm to Pets or Property is when belongings are destroyed, or a pet is hurt or t
 
 - That dog of yours had better stay out of my way tonight.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

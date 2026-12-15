@@ -5,7 +5,7 @@ chapter: 47
 title: "Isolate"
 slug: "fractal-entertainment-stage-isolate"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/stage-isolate.html"
-word_count: 2824
+word_count: 2848
 key_concepts: ["Isolation","Triangulation","Smear Campaigns","Flying Monkeys / Proxy Recruitment","Plausible Deniability","Ostracism","Silent Coalitions","Ambiguity as Weapon / Strategic Ambiguity"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Stage 5 of 8
 
 The narrowing: outside voices and allies are cut away. 24 tactics, each shown in a person's life, inside an organization, and in the culture around it.
 
-5.1Isolate
+5.1 Isolate
 
 ## Isolation
 
@@ -38,7 +38,7 @@ Civilizational
 
 Seen in these patterns Grooming The False Safe Harbor The Dependency Web Forced Dependency The Identity Lock The Bridge Burner Coercive Control The Total Institution Systemic Entrapment Manufactured Crisis Bonding The Identity Replacement Program The Competitive Isolation Grid The Paper Cage
 
-5.2Isolate
+5.2 Isolate
 
 ## Triangulation
 
@@ -60,7 +60,7 @@ Fan wars and chart battles keep artists focused on each other instead of on the 
 
 Seen in these patterns The Bridge Burner The Triangulation Web Divide and Conquer The Competitive Isolation Grid The Bench
 
-5.3Isolate
+5.3 Isolate
 
 ## Smear Campaigns
 
@@ -82,7 +82,7 @@ The industry's fondness for scandal and gossip — which makes reputation attack
 
 Seen in these patterns The Bridge Burner The False Narrative The Reputation Assassination Character Assassination Social Death Divide and Conquer Mobbing The Smear-and-Replace Professional Destruction Online Reputation Annihilation The Scapegoat Machine The Gauntlet
 
-5.4Isolate
+5.4 Isolate
 
 ## Flying Monkeys / Proxy Recruitment
 
@@ -104,7 +104,7 @@ The industry habit of "sending a message" through others — which makes pressur
 
 Seen in these patterns The Collective Punishment Deflector The Flying Monkey Network The Comparison Engine The Gauntlet
 
-5.5Isolate
+5.5 Isolate
 
 ## Plausible Deniability
 
@@ -126,7 +126,7 @@ The language of "protecting the artist" blurs care and control, which keeps both
 
 Seen in these patterns The Gaslighting Machine The Scapegoat Funnel The Accountability Black Hole Concern Masking Velvet Glove Control The Velvet Threat The Reputation Assassination The Flying Monkey Network The Double Life Manager
 
-5.6Isolate
+5.6 Isolate
 
 ## Ostracism
 
@@ -148,7 +148,7 @@ Civilizational
 
 Seen in these patterns The Isolation Campaign Social Death Mobbing The Scapegoat Machine
 
-5.7Isolate
+5.7 Isolate
 
 ## Silent Coalitions
 
@@ -170,7 +170,7 @@ The habit of "not getting involved" lets group exclusion happen without anyone t
 
 Seen in these patterns The Isolation Campaign Social Death Mobbing
 
-5.8Isolate
+5.8 Isolate
 
 ## Ambiguity as Weapon / Strategic Ambiguity
 
@@ -192,7 +192,7 @@ The unwritten code of never saying no directly keeps rejected artists guessing a
 
 Seen in these patterns The Confusion Protocol The Meaning Hijack The Voluntary Departure Rewrite The Velvet Threat The Parent Silencer
 
-5.10Isolate
+5.10 Isolate
 
 ## Interruption Patterns
 
@@ -212,7 +212,7 @@ Letting executives speak for artists means some voices are interrupted before th
 
 Seen in these patterns The Erased Contributor
 
-5.12Isolate
+5.12 Isolate
 
 ## Pile-Ons / Brigading
 
@@ -234,7 +234,7 @@ Stan culture turns criticism of a star into an offence the crowd feels entitled 
 
 Seen in these patterns The Scapegoat Funnel The Public Shaming Ritual Mobbing Online Reputation Annihilation The Scapegoat Machine The Coded Crowd
 
-5.13Isolate
+5.13 Isolate
 
 ## "Polite Hostile" Environments
 
@@ -254,7 +254,7 @@ Polished professionalism lets the punishment of truth-tellers happen behind smil
 
 Seen in these patterns The Erased Contributor
 
-5.14Isolate
+5.14 Isolate
 
 ## Gatekeeping
 
@@ -276,7 +276,7 @@ The myth that you have to "know someone" makes the gatekeeper's approval feel li
 
 Seen in these patterns The Statute of Limitations Exploit The Hierarchy Enforcement Engine The Parent Silencer
 
-5.15Isolate
+5.15 Isolate
 
 ## Stochastic Harassment Direction
 
@@ -296,7 +296,7 @@ Fan armies are treated as weather, not as something a star can point — so hara
 
 Seen in these patterns The Coded Crowd
 
-5.17Isolate
+5.17 Isolate
 
 ## Divide and Conquer
 
@@ -318,7 +318,7 @@ The belief that every artist is your competition for the same slots keeps musici
 
 Seen in these patterns The Triangulation Web The Alliance Fracture
 
-5.18Isolate
+5.18 Isolate
 
 ## Compartmentalization
 
@@ -340,7 +340,7 @@ Civilizational
 
 Seen in these patterns The Triangulation Web Divide and Conquer The Double Life Manager
 
-5.19Isolate
+5.19 Isolate
 
 ## Echo Chamber Construction
 
@@ -358,7 +358,7 @@ Civilizational
 
 The idea that only insiders understand the business teaches artists to tune out anyone outside the circle, and the circle ends up being the only voice they hear.
 
-5.167Isolate
+5.167 Isolate
 
 ## Social Mapping
 
@@ -378,7 +378,7 @@ Civilizational
 
 Seen in these patterns The Long Con
 
-5.176Isolate
+5.176 Isolate
 
 ## Support System Exhaustion
 
@@ -400,7 +400,7 @@ Civilizational
 
 Seen in these patterns The Apology Substitute
 
-5.182Isolate
+5.182 Isolate
 
 ## Identity-Based Isolation
 
@@ -422,7 +422,7 @@ The expectation that artists from marginalised groups should be grateful for any
 
 Seen in these patterns The Parent Silencer
 
-5.21Isolate
+5.21 Isolate
 
 ## Contribution Erasure
 
@@ -444,7 +444,7 @@ The industry's origin stories are told through a few stars, so whole communities
 
 Seen in these patterns The Voluntary Departure Rewrite
 
-5.22Isolate
+5.22 Isolate
 
 ## Front-Person Exposure
 
@@ -466,7 +466,7 @@ Because audiences only see the star, the star is expected to answer for every ch
 
 Seen in these patterns The Scapegoat Funnel
 
-5.23Isolate
+5.23 Isolate
 
 ## Incident Siloing
 
@@ -488,7 +488,7 @@ Civilizational
 
 Seen in these patterns The Isolated Incident Quarantine
 
-5.24Isolate
+5.24 Isolate
 
 ## Participation Penalty
 
@@ -510,7 +510,7 @@ The belief that asking questions marks you as difficult teaches newcomers that s
 
 Seen in these patterns The Parent Silencer
 
-5.25Isolate
+5.25 Isolate
 
 ## Reputation Hijacking
 

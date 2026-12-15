@@ -5,7 +5,7 @@ chapter: 519
 title: "Fractal²: the closer you look, the more there is"
 slug: "fractal2"
 source_html: "library/fractal2/site/fractal2.html"
-word_count: 1435
+word_count: 1436
 key_concepts: ["The room","The shape","Thirty techniques","The closer you look","The danger","The old words","Why I carry it","The work"]
 media_cue: null
 ---
@@ -222,7 +222,7 @@ The first sector, Entertainment & Music, is open: 335 tactics, 153 patterns. An 
 
 This work names patterns, never people. It is for recognition and for finding safe help. It is never a playbook, a diagnosis or a verdict. If you or anyone you know is in danger, reach real help first: emergency services, a crisis line, or child protection if a child is involved.
 
-v14 · 2026-11-12What changed
+v14 · 2026-11-12 What changed
 
 - v14: Captions now move at exactly the speed of your scroll. Nothing plays twice. The picture no longer jumps when the browser bar slides away. The light sits higher at the end so the closing words have room.
 

@@ -5,7 +5,7 @@ chapter: 69
 title: "Credit Theft"
 slug: "credit-theft"
 source_html: "instruments/playbook/site/credit-theft.html"
-word_count: 1044
+word_count: 1045
 key_concepts: ["What is Credit Theft?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Your work or idea is shown as someone else’s, once or over and over. In the en
 
 Also called Idea Theft in Real Time
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

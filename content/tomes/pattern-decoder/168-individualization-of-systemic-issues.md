@@ -5,7 +5,7 @@ chapter: 168
 title: "Individualization of Systemic Issues"
 slug: "individualization-of-systemic-issues"
 source_html: "instruments/playbook/site/individualization-of-systemic-issues.html"
-word_count: 990
+word_count: 991
 key_concepts: ["What is Individualization of Systemic Issues?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ When the real problem is the workload or the system, you are told to fix yoursel
 
 Also called Deficit Attribution
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

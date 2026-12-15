@@ -5,7 +5,7 @@ chapter: 257
 title: "Paid Silence"
 slug: "paid-silence"
 source_html: "instruments/playbook/site/paid-silence.html"
-word_count: 1205
+word_count: 1206
 key_concepts: ["Safety first","What is Paid Silence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Paid Silence is when money, a good reference, a role, a grade or some other bene
 
 Also called Positive Reference Leverage, Silence Incentivization
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

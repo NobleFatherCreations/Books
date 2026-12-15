@@ -5,7 +5,7 @@ chapter: 142
 title: "Ghosting as Control"
 slug: "ghosting-as-control"
 source_html: "instruments/playbook/site/ghosting-as-control.html"
-word_count: 1118
+word_count: 1119
 key_concepts: ["What is Ghosting as Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone vanishes without a word, leaves you guessing, and then turns up again ju
 
 Also called Ghosting-Orbiting Cycle, Ghost Discard
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 157
 title: "HR Shielding"
 slug: "hr-shielding"
 source_html: "instruments/playbook/site/hr-shielding.html"
-word_count: 1095
+word_count: 1096
 key_concepts: ["What is HR Shielding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ You report harm to HR, and the process seems to protect the company and the pers
 
 Also called Strategic HR Complicity, Dutiful Reporting, Firewall Function
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

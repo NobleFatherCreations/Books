@@ -5,7 +5,7 @@ chapter: 44
 title: "Discard"
 slug: "fractal-entertainment-stage-discard"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/stage-discard.html"
-word_count: 2339
+word_count: 2360
 key_concepts: ["Apologies Without Repair","Pity Plays","Forced Forgiveness / Weaponized Forgiveness","Competitive Victimhood","Aftercare Control","Legal Abuse","Humiliation Rituals","Public Exposure"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Stage 7 of 8
 
 The exit on their terms: dropping, erasing or punishing the person. 21 tactics, each shown in a person's life, inside an organization, and in the culture around it.
 
-7.2Discard
+7.2 Discard
 
 ## Apologies Without Repair
 
@@ -36,7 +36,7 @@ Civilizational
 
 The industry cycle of public apologies after each exposure — which teaches audiences to accept regret as resolution while the conditions that caused the harm stay in place.
 
-7.3Discard
+7.3 Discard
 
 ## Pity Plays
 
@@ -58,7 +58,7 @@ The cultural reflex to rally around whoever cries most visibly — which can tur
 
 Seen in these patterns The DARVO Cascade
 
-7.4Discard
+7.4 Discard
 
 ## Forced Forgiveness / Weaponized Forgiveness
 
@@ -80,7 +80,7 @@ The cultural pressure to "be the bigger person" — which treats instant forgive
 
 Seen in these patterns Weaponized Therapy Language The Positivity Muzzle
 
-7.5Discard
+7.5 Discard
 
 ## Competitive Victimhood
 
@@ -100,7 +100,7 @@ Civilizational
 
 Seen in these patterns The Wall
 
-7.7Discard
+7.7 Discard
 
 ## Aftercare Control
 
@@ -118,7 +118,7 @@ Civilizational
 
 The belief that tough treatment builds great artists — which makes it hard to name harm because the industry calls it mentorship.
 
-7.9Discard
+7.9 Discard
 
 ## Legal Abuse
 
@@ -140,7 +140,7 @@ The belief that the big side always wins in court — which turns the threat of 
 
 Seen in these patterns The Afterlife The Deniable Accusation
 
-7.11Discard
+7.11 Discard
 
 ## Humiliation Rituals
 
@@ -162,7 +162,7 @@ The belief that humiliation is part of becoming a professional — which makes d
 
 Seen in these patterns The Public Breaking
 
-7.12Discard
+7.12 Discard
 
 ## Public Exposure
 
@@ -184,7 +184,7 @@ The culture of public "call-outs" in the industry — which teaches artists that
 
 Seen in these patterns The Silence Training The Public Shaming Ritual The Public Breaking
 
-7.15Discard
+7.15 Discard
 
 ## Ghosting as Control
 
@@ -204,7 +204,7 @@ Civilizational
 
 The cultural acceptance of silent exits in the industry — which leaves people unsure what happened and makes them blame themselves.
 
-7.20Discard
+7.20 Discard
 
 ## Sudden Devaluation
 
@@ -226,7 +226,7 @@ The industry's love of hype and impatience — which makes sudden abandonment lo
 
 Seen in these patterns The Student Athlete Extraction
 
-7.21Discard
+7.21 Discard
 
 ## Replacement Display
 
@@ -246,7 +246,7 @@ The industry's constant "next big thing" narrative — which makes every artist 
 
 Seen in these patterns The Bench
 
-7.23Discard
+7.23 Discard
 
 ## Blame Discard
 
@@ -264,7 +264,7 @@ Civilizational
 
 The belief that if you're dropped, you must have done something wrong — which puts responsibility for the system's choices on the artist.
 
-7.24Discard
+7.24 Discard
 
 ## Managed Exit
 
@@ -286,7 +286,7 @@ The industry habit of tidy, "mutual" separations — which hides real stories an
 
 Seen in these patterns The Voluntary Departure Rewrite
 
-7.33Discard
+7.33 Discard
 
 ## Manufactured Closure
 
@@ -308,7 +308,7 @@ The rush to "move on" in the business lets the side that caused harm declare it 
 
 Seen in these patterns The Policy Shield The Confidentiality Cage The Apology Substitute The "Both Sides" Equalizer
 
-7.34Discard
+7.34 Discard
 
 ## Paid Silence
 
@@ -330,7 +330,7 @@ The industry's habit of making problems "go away quietly" turns money and opport
 
 Seen in these patterns The Voluntary Departure Rewrite The Reputation Hostage
 
-7.35Discard
+7.35 Discard
 
 ## Punitive Transfer
 
@@ -352,7 +352,7 @@ Civilizational
 
 Seen in these patterns The Whistleblower Inversion
 
-7.36Discard
+7.36 Discard
 
 ## Record Erasure
 
@@ -374,7 +374,7 @@ The belief that old trouble is best left buried makes lost files and wiped recor
 
 Seen in these patterns The Memory Hole The NDA Silencer
 
-7.37Discard
+7.37 Discard
 
 ## Uncorrected Record
 
@@ -396,7 +396,7 @@ Headlines about artists travel far faster than retractions, so the first version
 
 Seen in these patterns The Pile-On Engine The Public Shaming Ritual The Coded Crowd
 
-7.38Discard
+7.38 Discard
 
 ## Values-Fit Pretext
 
@@ -418,7 +418,7 @@ The language of "vibe" and "chemistry" in the business lets asking hard question
 
 Seen in these patterns The Voluntary Departure Rewrite
 
-7.39Discard
+7.39 Discard
 
 ## Visible Impunity
 
@@ -440,7 +440,7 @@ Stories of powerful figures who were reported and never touched become part of t
 
 Seen in these patterns The Investigation Theater The Captured Referee
 
-7.41Discard
+7.41 Discard
 
 ## Swatting
 

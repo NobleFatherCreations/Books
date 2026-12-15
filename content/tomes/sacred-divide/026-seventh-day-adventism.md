@@ -5,7 +5,7 @@ chapter: 26
 title: "Seventh-day Adventism"
 slug: "seventh-day-adventism"
 source_html: "library/faith/seventh-day-adventism.html"
-word_count: 19956
+word_count: 19959
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1542,7 +1542,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### United States · 1981The Davenport collapse
+### United States · 1981 The Davenport collapse
 
 - when: 1981–1983
 
@@ -1556,7 +1556,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United States · 1972–1982Equal pay in a church publishing house
+### United States · 1972–1982 Equal pay in a church publishing house
 
 - when: 1972–1982
 
@@ -1570,7 +1570,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### 1980Glacier View
+### 1980 Glacier View
 
 - when: 1980
 

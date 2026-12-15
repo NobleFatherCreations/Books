@@ -5,7 +5,7 @@ chapter: 227
 title: "Micromanagement"
 slug: "micromanagement"
 source_html: "instruments/playbook/site/micromanagement.html"
-word_count: 1055
+word_count: 1056
 key_concepts: ["What is Micromanagement?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Software decides your tasks, your hours or whether you keep the job. There is no
 
 Also called Algorithmic Management, Autonomy Displacement, Pattern Recognition as Evaluation, Teacher Displacement
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

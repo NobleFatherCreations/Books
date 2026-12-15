@@ -5,7 +5,7 @@ chapter: 305
 title: "Resource Sabotage / Sabotaging Success"
 slug: "resource-sabotage-sabotaging-success"
 source_html: "instruments/playbook/site/resource-sabotage-sabotaging-success.html"
-word_count: 1104
+word_count: 1105
 key_concepts: ["Safety first","What is Resource Sabotage / Sabotaging Success?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ The things you need to succeed keep going missing, and then the failure is blame
 
 Also called Sabotaging Success, Resource Sabotage, Resource Consequence
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

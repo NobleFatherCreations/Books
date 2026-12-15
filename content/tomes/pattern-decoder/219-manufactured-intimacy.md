@@ -5,7 +5,7 @@ chapter: 219
 title: "Manufactured Intimacy"
 slug: "manufactured-intimacy"
 source_html: "instruments/playbook/site/manufactured-intimacy.html"
-word_count: 1278
+word_count: 1279
 key_concepts: ["Safety first","What is Manufactured Intimacy?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Someone shares deep things, even serious pain, very fast. You end up feeling clo
 
 Also called Premature Vulnerability, Weaponized AI Empathy
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

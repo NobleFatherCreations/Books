@@ -5,7 +5,7 @@ chapter: 116
 title: "False Dilemma"
 slug: "false-dilemma"
 source_html: "instruments/playbook/site/false-dilemma.html"
-word_count: 994
+word_count: 995
 key_concepts: ["What is False Dilemma?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ You are told there are only two choices, and both are bad or lopsided, when othe
 
 Also called Binary Choice Construction
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

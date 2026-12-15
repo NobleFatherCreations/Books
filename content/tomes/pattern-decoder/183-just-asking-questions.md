@@ -5,7 +5,7 @@ chapter: 183
 title: "Just Asking Questions"
 slug: "just-asking-questions"
 source_html: "instruments/playbook/site/just-asking-questions.html"
-word_count: 1178
+word_count: 1179
 key_concepts: ["Safety first","What is Just Asking Questions?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Questions are how people find out the truth, and most questions are what they se
 
 - I’m just asking. Isn’t it odd that he’s always around when things go missing?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

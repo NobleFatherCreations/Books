@@ -5,7 +5,7 @@ chapter: 10
 title: "Algorithmic Manipulation"
 slug: "algorithmic-manipulation"
 source_html: "instruments/playbook/site/algorithmic-manipulation.html"
-word_count: 1133
+word_count: 1134
 key_concepts: ["What is Algorithmic Manipulation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ A hidden process decides what shows up in your feed and in what order. It may be
 
 Also called Epistemic Coercion via AI
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

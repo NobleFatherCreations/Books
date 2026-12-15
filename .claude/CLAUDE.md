@@ -48,3 +48,4 @@ Never rewrite, summarize, paraphrase or alter author prose in any tome: *The Pat
 ## 7. Owner-approved exceptions (2026-12-15)
 - **Functional storage.** The reading shell may write exactly two `localStorage` keys, `codex_atmosphere` and `codex_calm`, so a reader's theme and Calm mode survive a reload. No cookies, no other keys, no analytics. This overrides the root "no storage" rule for the shell only.
 - **Page budget.** Long-form chapters are never blocked or split. The budget is on overhead: page shell plus CSS plus JS under 35 KB per page (`node scripts/check-build.mjs`).
+- **Offline cache (2026-12-15).** `public/sw.js` may use Cache Storage (`codex-v1`) so a reader can save a volume and its search for offline use. Same-origin only; no cookies, no tracking, no extra localStorage keys.

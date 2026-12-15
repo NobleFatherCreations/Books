@@ -5,7 +5,7 @@ chapter: 290
 title: "Pseudo-Consultation"
 slug: "pseudo-consultation"
 source_html: "instruments/playbook/site/pseudo-consultation.html"
-word_count: 1113
+word_count: 1114
 key_concepts: ["What is Pseudo-Consultation?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ You are invited to have your say about something already decided. Afterward it g
 
 Also called Pre-Decision Concealment, Process Performance, Structural Dilution
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

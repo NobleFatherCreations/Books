@@ -5,7 +5,7 @@ chapter: 75
 title: "Data Harvesting"
 slug: "data-harvesting"
 source_html: "instruments/playbook/site/data-harvesting.html"
-word_count: 1091
+word_count: 1092
 key_concepts: ["Safety first","What is Data Harvesting?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Data Harvesting is the continuous collection of detailed information about someo
 
 Also called Ambient Data Collection, Data Accumulation, Data Point Extraction, Profile Construction
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 185
 title: "Labeling as Identity Warfare"
 slug: "labeling-as-identity-warfare"
 source_html: "instruments/playbook/site/labeling-as-identity-warfare.html"
-word_count: 1042
+word_count: 1043
 key_concepts: ["What is Labeling as Identity Warfare?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone gets a one-line description like ‘the difficult one’. From then on, 
 
 Also called Condition-Identity Fusion, Deficit Framing, Institutional Language Framing, Labeling, Name Erosion, Program Naming, Strength Invisibility
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

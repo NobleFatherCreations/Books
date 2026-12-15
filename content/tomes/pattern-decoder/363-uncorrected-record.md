@@ -5,7 +5,7 @@ chapter: 363
 title: "Uncorrected Record"
 slug: "uncorrected-record"
 source_html: "instruments/playbook/site/uncorrected-record.html"
-word_count: 1118
+word_count: 1119
 key_concepts: ["Safety first","What is Uncorrected Record?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Uncorrected Record is when an accusation is made in public, loudly and in a last
 
 Also called Correction Invisibility, Permanent Digital Residue
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

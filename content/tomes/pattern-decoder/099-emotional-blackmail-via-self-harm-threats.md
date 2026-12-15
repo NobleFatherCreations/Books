@@ -5,7 +5,7 @@ chapter: 99
 title: "Emotional Blackmail via Self-Harm Threats"
 slug: "emotional-blackmail-via-self-harm-threats"
 source_html: "instruments/playbook/site/emotional-blackmail-via-self-harm-threats.html"
-word_count: 1253
+word_count: 1254
 key_concepts: ["Safety first","What is Emotional Blackmail via Self-Harm Threats?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Someone says they will hurt themselves if you go or say no, and your choice sudd
 
 Also called Self-Harm Threats as Leverage
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

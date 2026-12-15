@@ -5,7 +5,7 @@ chapter: 76
 title: "Data Onward Sharing"
 slug: "data-onward-sharing"
 source_html: "instruments/playbook/site/data-onward-sharing.html"
-word_count: 1089
+word_count: 1090
 key_concepts: ["Safety first","What is Data Onward Sharing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Data Onward Sharing is when information collected for one purpose is passed, sol
 
 Also called De-identification Laundering, Non-Consensual Distribution, Secondary Market Exploitation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

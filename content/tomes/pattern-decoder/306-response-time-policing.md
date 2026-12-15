@@ -5,7 +5,7 @@ chapter: 306
 title: "Response-Time Policing"
 slug: "response-time-policing"
 source_html: "instruments/playbook/site/response-time-policing.html"
-word_count: 1021
+word_count: 1022
 key_concepts: ["What is Response-Time Policing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Someone treats a slow reply as an offense, so you feel you must stay reachable a
 
 - You were online and you didn’t text back. Who else was on your phone?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

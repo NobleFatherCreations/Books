@@ -5,7 +5,7 @@ chapter: 28
 title: "Shinto"
 slug: "shinto"
 source_html: "library/faith/shinto.html"
-word_count: 17748
+word_count: 17751
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1562,7 +1562,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### Japan · 2015–2022The dormitory sale and the whistleblower
+### Japan · 2015–2022 The dormitory sale and the whistleblower
 
 - when: 2015–2022
 
@@ -1576,7 +1576,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Japan · 2022–2024Two presidents at once
+### Japan · 2022–2024 Two presidents at once
 
 - when: 2022–2024
 
@@ -1590,7 +1590,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Japan · 2017A succession feud ends in murder
+### Japan · 2017 A succession feud ends in murder
 
 - when: 2017
 

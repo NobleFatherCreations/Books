@@ -5,7 +5,7 @@ chapter: 65
 title: "Countering"
 slug: "countering"
 source_html: "instruments/playbook/site/countering.html"
-word_count: 1042
+word_count: 1043
 key_concepts: ["What is Countering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ You say what happened, and you get an instant, sure ‘no, it didn’t’, every
 
 Also called Denial, Selective Memory
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

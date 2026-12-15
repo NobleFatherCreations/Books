@@ -5,7 +5,7 @@ chapter: 27
 title: "Shia Islam"
 slug: "shia-islam"
 source_html: "library/faith/shia-islam.html"
-word_count: 20444
+word_count: 20448
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1604,7 +1604,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### Iran · 2022–2024The death in custody
+### Iran · 2022–2024 The death in custody
 
 - when: 2022–2024
 
@@ -1618,7 +1618,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Bahrain · 2011The state's own inquiry
+### Bahrain · 2011 The state's own inquiry
 
 - when: 2011
 
@@ -1632,7 +1632,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Iran · 1999–2000The cleric jailed for his writing
+### Iran · 1999–2000 The cleric jailed for his writing
 
 - when: 1999–2000
 
@@ -1646,7 +1646,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United Kingdom · 2022–2025The Leader's UK office and the charity regulator
+### United Kingdom · 2022–2025 The Leader's UK office and the charity regulator
 
 - when: 2022–2025
 

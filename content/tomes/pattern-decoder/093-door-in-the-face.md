@@ -5,7 +5,7 @@ chapter: 93
 title: "Door-in-the-Face"
 slug: "door-in-the-face"
 source_html: "instruments/playbook/site/door-in-the-face.html"
-word_count: 1010
+word_count: 1011
 key_concepts: ["What is Door-in-the-Face?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone asks for far too much, you say no, and then they ask for less. The small
 
 - I met you halfway, so now it’s your turn to meet me.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

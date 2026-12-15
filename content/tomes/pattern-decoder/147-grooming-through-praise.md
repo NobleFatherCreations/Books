@@ -5,7 +5,7 @@ chapter: 147
 title: "Grooming Through Praise"
 slug: "grooming-through-praise"
 source_html: "instruments/playbook/site/grooming-through-praise.html"
-word_count: 1073
+word_count: 1074
 key_concepts: ["What is Grooming Through Praise?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Grooming Through Praise is selectively praising the behaviors that serve the per
 
 - I love how easy you are. You always go along with my plans.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

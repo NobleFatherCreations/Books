@@ -5,7 +5,7 @@ chapter: 4
 title: "Buddhism"
 slug: "buddhism"
 source_html: "library/faith/buddhism.html"
-word_count: 18858
+word_count: 18862
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1578,7 +1578,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### Thailand · 2018Temple funds embezzled by officials
+### Thailand · 2018 Temple funds embezzled by officials
 
 - when: 2018
 
@@ -1592,7 +1592,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United Kingdom · 2017–2020The teacher and the trustees
+### United Kingdom · 2017–2020 The teacher and the trustees
 
 - when: 2017–2020
 
@@ -1606,7 +1606,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Thailand · 2025The abbots and the blackmail
+### Thailand · 2025 The abbots and the blackmail
 
 - when: 2025
 
@@ -1620,7 +1620,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Myanmar · 2012–2018Monks and hate speech
+### Myanmar · 2012–2018 Monks and hate speech
 
 - when: 2012–2018
 

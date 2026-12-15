@@ -5,7 +5,7 @@ chapter: 109
 title: "Exaggeration"
 slug: "exaggeration"
 source_html: "instruments/playbook/site/exaggeration.html"
-word_count: 1017
+word_count: 1018
 key_concepts: ["What is Exaggeration?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ A specific problem gets turned into ‘you never’ or ‘you always’. Then yo
 
 - Nobody on the team agrees with you.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

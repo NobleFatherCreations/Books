@@ -5,7 +5,7 @@ chapter: 22
 title: "Pentecostal & Charismatic"
 slug: "pentecostal-charismatic"
 source_html: "library/faith/pentecostal-charismatic.html"
-word_count: 21494
+word_count: 21499
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1556,7 +1556,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### United States · 1987–1989Defrocked, then convicted
+### United States · 1987–1989 Defrocked, then convicted
 
 - when: 1987–1989
 
@@ -1570,7 +1570,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### South Korea · 2014The world's largest congregation and its founder
+### South Korea · 2014 The world's largest congregation and its founder
 
 - when: 2014
 
@@ -1584,7 +1584,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Nigeria · 2014The guesthouse collapse
+### Nigeria · 2014 The guesthouse collapse
 
 - when: 2014
 
@@ -1598,7 +1598,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### United Kingdom · 2011–2016A regulator steps in at a church
+### United Kingdom · 2011–2016 A regulator steps in at a church
 
 - when: 2011–2016
 
@@ -1612,7 +1612,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Australia · 2020 onwardA student's lawsuit
+### Australia · 2020 onward A student's lawsuit
 
 - when: 2020 onward
 

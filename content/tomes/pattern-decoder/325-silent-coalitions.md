@@ -5,7 +5,7 @@ chapter: 325
 title: "Silent Coalitions"
 slug: "silent-coalitions"
 source_html: "instruments/playbook/site/silent-coalitions.html"
-word_count: 1041
+word_count: 1042
 key_concepts: ["What is Silent Coalitions?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ A group keeps one person on the edge through lots of small, hard-to-prove moment
 
 Also called Ambient Exclusion, Silent Coalition Building
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 214
 title: "“Managed Out” Through Exhaustion"
 slug: "managed-out-through-exhaustion"
 source_html: "instruments/playbook/site/managed-out-through-exhaustion.html"
-word_count: 974
+word_count: 975
 key_concepts: ["What is “Managed Out” Through Exhaustion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Your work, your say and your place at the table slip away bit by bit, until quit
 
 Also called Discard by Degradation, Self-Exile Completion
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

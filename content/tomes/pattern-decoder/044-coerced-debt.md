@@ -5,7 +5,7 @@ chapter: 44
 title: "Coerced Debt"
 slug: "coerced-debt"
 source_html: "instruments/playbook/site/coerced-debt.html"
-word_count: 1036
+word_count: 1037
 key_concepts: ["Safety first","What is Coerced Debt?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Coerced Debt is when loans, credit cards, contracts or bills end up in your name
 
 - If you won’t co-sign, don’t expect me to stick around.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

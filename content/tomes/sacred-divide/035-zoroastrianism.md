@@ -5,7 +5,7 @@ chapter: 35
 title: "Zoroastrianism"
 slug: "zoroastrianism"
 source_html: "library/faith/zoroastrianism.html"
-word_count: 17877
+word_count: 17880
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1576,7 +1576,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 Sources for this section: 4 5 6 16
 
-### India · 2010–presentMarried out, and shut out
+### India · 2010–present Married out, and shut out
 
 - when: 2010–present
 
@@ -1590,7 +1590,7 @@ Sources for this section: 4 5 6 16
 
 - grade: Documented
 
-### India · 2026A prayer at the agiary
+### India · 2026 A prayer at the agiary
 
 - when: 2026
 
@@ -1604,7 +1604,7 @@ Sources for this section: 4 5 6 16
 
 - grade: Documented
 
-### India · 1908Who counts as Parsi
+### India · 1908 Who counts as Parsi
 
 - when: 1908
 

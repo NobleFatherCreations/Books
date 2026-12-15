@@ -5,7 +5,7 @@ chapter: 241
 title: "Moving-in-Silence"
 slug: "moving-in-silence"
 source_html: "instruments/playbook/site/moving-in-silence.html"
-word_count: 1221
+word_count: 1222
 key_concepts: ["Safety first","What is Moving-in-Silence?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Big choices that change your life get made without you, and you find out afterwa
 
 - It’s already done, so there’s no point getting upset now.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

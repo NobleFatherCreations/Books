@@ -5,7 +5,7 @@ chapter: 16
 title: "Jehovah's Witnesses"
 slug: "jehovahs-witnesses"
 source_html: "library/faith/jehovahs-witnesses.html"
-word_count: 19896
+word_count: 19899
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1642,7 +1642,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 Sources for this section: 1
 
-### England & Wales · 2014–2023The inquiry that took nine years
+### England & Wales · 2014–2023 The inquiry that took nine years
 
 - when: 2014–2023
 
@@ -1656,7 +1656,7 @@ Sources for this section: 1
 
 - grade: Documented
 
-### United States · 2012–2015No duty to warn
+### United States · 2012–2015 No duty to warn
 
 - when: 2012–2015
 
@@ -1670,7 +1670,7 @@ Sources for this section: 1
 
 - grade: Documented
 
-### Russia · 2017Banned as "extremist"
+### Russia · 2017 Banned as "extremist"
 
 - when: 2017
 

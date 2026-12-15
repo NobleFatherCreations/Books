@@ -5,7 +5,7 @@ chapter: 312
 title: "Role Reversal Traps"
 slug: "role-reversal-traps"
 source_html: "instruments/playbook/site/role-reversal-traps.html"
-word_count: 1192
+word_count: 1193
 key_concepts: ["Safety first","What is Role Reversal Traps?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ After hurting you, they become the hurt one. You, and maybe others, end up carin
 
 Also called Victim Role Reversal, Reputational Threat Conversion, Role Reversal via Therapy Language
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

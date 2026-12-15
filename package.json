@@ -4,10 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/check-build.mjs",
+    "build": "astro build && npx pagefind --site dist && node scripts/pagefind-manifest.mjs && node scripts/check-build.mjs",
     "check:contrast": "node scripts/check-contrast.mjs"
   },
   "devDependencies": {
-    "astro": "^5.0.0"
+    "astro": "^5.0.0",
+    "pagefind": "^1.6.0"
   }
 }

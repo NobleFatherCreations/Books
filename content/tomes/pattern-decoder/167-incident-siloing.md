@@ -5,7 +5,7 @@ chapter: 167
 title: "Incident Siloing"
 slug: "incident-siloing"
 source_html: "instruments/playbook/site/incident-siloing.html"
-word_count: 1112
+word_count: 1113
 key_concepts: ["Safety first","What is Incident Siloing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Incident Siloing is the handling of each complaint as a separate, closed matter,
 
 Also called Campus-Level Containment, Case Closure Protocol, Cross-Campus Blindness
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

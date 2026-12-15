@@ -5,7 +5,7 @@ chapter: 370
 title: "“We’re Family” Erasure"
 slug: "we-re-family-erasure"
 source_html: "instruments/playbook/site/we-re-family-erasure.html"
-word_count: 1015
+word_count: 1016
 key_concepts: ["What is “We’re Family” Erasure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ A relative says ‘we’re family’ to shut down your limit or your sense of wh
 
 - You can’t charge your own cousin.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

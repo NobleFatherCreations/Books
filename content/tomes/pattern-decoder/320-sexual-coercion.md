@@ -5,7 +5,7 @@ chapter: 320
 title: "Sexual Coercion"
 slug: "sexual-coercion"
 source_html: "instruments/playbook/site/sexual-coercion.html"
-word_count: 1186
+word_count: 1187
 key_concepts: ["Safety first","What is Sexual Coercion?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Someone makes saying no costly, through guilt, anger, pressure or threats, until
 
 Also called Sexual Leverage
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

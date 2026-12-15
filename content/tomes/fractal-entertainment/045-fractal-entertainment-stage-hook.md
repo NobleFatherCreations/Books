@@ -5,7 +5,7 @@ chapter: 45
 title: "Hook"
 slug: "fractal-entertainment-stage-hook"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/stage-hook.html"
-word_count: 5890
+word_count: 5940
 key_concepts: ["Future Faking","Identity Hooking","Premature Exclusivity","Commitment Traps / Foot-in-the-Door","Manufactured Urgency","Manufactured Scarcity","Obligation Hooks","Favor Debt"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Stage 2 of 8
 
 The binding: small commitments, debts and identities that make leaving costly. 50 tactics, each shown in a person's life, inside an organization, and in the culture around it.
 
-2.1Hook
+2.1 Hook
 
 ## Future Faking
 
@@ -38,7 +38,7 @@ Civilizational
 
 Seen in these patterns Bait and Switch The Sunk Cost Prison Performance Extraction The Exception Script The Phantom Equity
 
-2.2Hook
+2.2 Hook
 
 ## Identity Hooking
 
@@ -60,7 +60,7 @@ The belief that an artist is their career, with no self outside the stage, makes
 
 Seen in these patterns Grooming Golden Handcuffs The Dependency Web The Identity Lock The Approval Addiction The Reward Maze Psychological Identity Theft The Identity Replacement Program The Cult of Personality The Mirror Hook
 
-2.3Hook
+2.3 Hook
 
 ## Premature Exclusivity
 
@@ -80,7 +80,7 @@ Civilizational
 
 Seen in these patterns The Mirror Hook
 
-2.4Hook
+2.4 Hook
 
 ## Commitment Traps / Foot-in-the-Door
 
@@ -102,7 +102,7 @@ Civilizational
 
 Seen in these patterns Bait and Switch The Sunk Cost Prison The Frog in Boiling Water The Compliance Cascade The Normalization Engine The Obedience Ladder Social Currency Manipulation The Big Ask
 
-2.5Hook
+2.5 Hook
 
 ## Manufactured Urgency
 
@@ -124,7 +124,7 @@ The "strike while it's hot" script makes every pause feel fatal — so pressure 
 
 Seen in these patterns The Loyalty Test The Allocation Scarcity Engine The Long Con
 
-2.6Hook
+2.6 Hook
 
 ## Manufactured Scarcity
 
@@ -146,7 +146,7 @@ The belief that each person gets a single shot turns every offer into the last o
 
 Seen in these patterns Performance Extraction The Competitive Isolation Grid The Allocation Scarcity Engine
 
-2.8Hook
+2.8 Hook
 
 ## Obligation Hooks
 
@@ -168,7 +168,7 @@ Civilizational
 
 Seen in these patterns The Savior Trap Emotional Debt Spiral The Obligation Web The Guilt Anchor Social Currency Manipulation The Weaponized Gift Economy
 
-2.9Hook
+2.9 Hook
 
 ## Favor Debt
 
@@ -190,7 +190,7 @@ The business runs on favours that are rarely written down — which lets whoever
 
 Seen in these patterns Emotional Debt Spiral The Obligation Web Social Currency Manipulation
 
-2.11Hook
+2.11 Hook
 
 ## Duty Scripts
 
@@ -210,7 +210,7 @@ Civilizational
 
 Seen in these patterns The Savior Trap The Obligation Web The Guilt Anchor The Loyalty Test The Burnout Machine
 
-2.12Hook
+2.12 Hook
 
 ## Sunk Cost Exploitation
 
@@ -230,7 +230,7 @@ Civilizational
 
 Seen in these patterns Bait and Switch Exit Prevention Architecture The Golden Cage Golden Handcuffs The Debt Prison The Sunk Cost Prison The Frog in Boiling Water Performance Extraction The Soft Sell
 
-2.13Hook
+2.13 Hook
 
 ## Confirmation Bias Exploitation
 
@@ -250,7 +250,7 @@ Civilizational
 
 Seen in these patterns The Halo Shield
 
-2.14Hook
+2.14 Hook
 
 ## Halo Effect Exploitation
 
@@ -270,7 +270,7 @@ Treating hitmakers as untouchable lets one success outshine a long pattern of co
 
 Seen in these patterns The Halo Shield
 
-2.16Hook
+2.16 Hook
 
 ## Hoovering / Relief Bait
 
@@ -292,7 +292,7 @@ Reunion and homecoming stories romanticise returning to the people who hurt you 
 
 Seen in these patterns The Trauma Bond Engine Exit Prevention Architecture The Bridge Burner Pavlovian Conditioning The Gauntlet
 
-2.17Hook
+2.17 Hook
 
 ## Obligation Contracts
 
@@ -314,7 +314,7 @@ Civilizational
 
 Seen in these patterns Emotional Debt Spiral The Gratitude Prison The Obligation Web The Debt Prison The Loyalty Trap The Hostage Scenario
 
-2.18Hook
+2.18 Hook
 
 ## Golden Bars
 
@@ -334,7 +334,7 @@ The dream of fame sells the cage as the prize, so losing control feels like the 
 
 Seen in these patterns Exit Prevention Architecture The Golden Cage Golden Handcuffs Forced Dependency Systemic Entrapment
 
-2.20Hook
+2.20 Hook
 
 ## Financial Enmeshment
 
@@ -354,7 +354,7 @@ Tangled money between artists, managers and labels is treated as normal, so few 
 
 Seen in these patterns Exit Prevention Architecture The Golden Cage The Dependency Web Forced Dependency The Debt Prison The Weaponized Gift Economy
 
-2.21Hook
+2.21 Hook
 
 ## Financial Dependence by Design
 
@@ -374,7 +374,7 @@ Civilizational
 
 Seen in these patterns Exit Prevention Architecture The Golden Cage Golden Handcuffs The Dependency Web Forced Dependency The Debt Prison The Total Institution Systemic Entrapment
 
-2.22Hook
+2.22 Hook
 
 ## Platform Migration
 
@@ -394,7 +394,7 @@ Handshake culture treats asking for something in writing as distrust, which keep
 
 Seen in these patterns The Long Con
 
-2.23Hook
+2.23 Hook
 
 ## Bread-crumbing
 
@@ -416,7 +416,7 @@ Civilizational
 
 Seen in these patterns Performance Extraction The Bench
 
-2.25Hook
+2.25 Hook
 
 ## Boundary Testing
 
@@ -438,7 +438,7 @@ Civilizational
 
 Seen in these patterns Grooming The Frog in Boiling Water
 
-2.27Hook
+2.27 Hook
 
 ## "Sacred Duty" Manipulation / Mission Framing
 
@@ -460,7 +460,7 @@ The belief that music is a calling and not a job turns asking for fair pay into 
 
 Seen in these patterns The Scapegoat Funnel
 
-2.29Hook
+2.29 Hook
 
 ## Martyrdom Display
 
@@ -480,7 +480,7 @@ The business celebrates the burnt-out manager and the overworked crew as heroes 
 
 Seen in these patterns The Guilt Anchor
 
-2.30Hook
+2.30 Hook
 
 ## Demand for Gratitude
 
@@ -500,7 +500,7 @@ The rule that you thank everyone who ever helped and never bite the hand — so 
 
 Seen in these patterns Emotional Debt Spiral The Gratitude Prison The Obligation Web The Weaponized Gift Economy
 
-2.31Hook
+2.31 Hook
 
 ## Door-in-the-Face
 
@@ -520,7 +520,7 @@ The industry habit of starting every ask at the extreme trains artists to feel l
 
 Seen in these patterns The Big Ask
 
-2.32Hook
+2.32 Hook
 
 ## Anchoring
 
@@ -540,7 +540,7 @@ The business tells and retells the worst deals as normal — so the first terms 
 
 Seen in these patterns The Normalization Engine Perspective Poisoning The Big Ask
 
-2.33Hook
+2.33 Hook
 
 ## Bait and Switch
 
@@ -562,7 +562,7 @@ The industry treats the pitch and the deal as two different things — so findin
 
 Seen in these patterns The Platform Lock-In
 
-2.36Hook
+2.36 Hook
 
 ## Agent of Influence Operations
 
@@ -580,7 +580,7 @@ Civilizational
 
 The business runs on word of mouth that nobody discloses — so a trusted voice with a hidden stake passes as honest guidance, and no one thinks to ask who benefits.
 
-2.38Hook
+2.38 Hook
 
 ## Mystical Manipulation
 
@@ -598,7 +598,7 @@ Civilizational
 
 The lore of the chance encounter that changes everything makes artists read arranged moments as signs — so a scripted break feels like proof you were meant to sign.
 
-2.39Hook
+2.39 Hook
 
 ## Charismatic Authority Dependence
 
@@ -620,7 +620,7 @@ The cult of the visionary producer teaches artists that genius flows from one pe
 
 Seen in these patterns The Cult of Personality
 
-2.41Hook
+2.41 Hook
 
 ## Parasocial Manipulation Engineering
 
@@ -638,7 +638,7 @@ Civilizational
 
 The business treats the feeling that you know a performer as fair game — so a one-way bond is mined for money and no one calls it anything but fandom.
 
-2.44Hook
+2.44 Hook
 
 ## Algorithmic Targeting of Vulnerable Populations
 
@@ -660,7 +660,7 @@ The idea that anyone can be discovered online makes targeted promises look like 
 
 Seen in these patterns The Algorithmic Sorting Machine
 
-2.46Hook
+2.46 Hook
 
 ## Emotional Parasitism
 
@@ -682,7 +682,7 @@ The business calls endless giving to the people above you "being a team player" 
 
 Seen in these patterns The Savior Trap The Dependency Web The Praise Leash
 
-2.41Hook
+2.41 Hook
 
 ## Vulnerability Weaponization
 
@@ -704,7 +704,7 @@ The fragile-artist myth lets the business treat any disclosed struggle as proof 
 
 Seen in these patterns The Praise Leash
 
-2.46Hook
+2.46 Hook
 
 ## Shared Secret Binding
 
@@ -726,7 +726,7 @@ The code that what happens on tour stays on tour turns secrets into glue — so 
 
 Seen in these patterns The Reputation Hostage The Crisis Covenant
 
-2.48Hook
+2.48 Hook
 
 ## Grooming Through Praise
 
@@ -746,7 +746,7 @@ The business calls compliant artists "easy to work with" as its highest complime
 
 Seen in these patterns The Praise Leash
 
-2.50Hook
+2.50 Hook
 
 ## Anchoring to Peak Moments
 
@@ -766,7 +766,7 @@ The industry tells you to remember why you started — so nostalgia for the best
 
 Seen in these patterns The Bench
 
-2.66Hook
+2.66 Hook
 
 ## Loyalty Testing
 
@@ -788,7 +788,7 @@ The business prizes loyalty above everything — so tests of allegiance look lik
 
 Seen in these patterns The Loyalty Trap
 
-2.69Hook
+2.69 Hook
 
 ## Crisis Bonding
 
@@ -808,7 +808,7 @@ The romance of the chaotic studio and the tour on the edge of collapse makes con
 
 Seen in these patterns The Crisis Covenant
 
-2.71Hook
+2.71 Hook
 
 ## Bait Disclosure
 
@@ -828,7 +828,7 @@ The business runs on confidences and whispers — so a planted secret feels like
 
 Seen in these patterns The Praise Leash
 
-2.47Hook
+2.47 Hook
 
 ## Authority Worship
 
@@ -848,7 +848,7 @@ The culture of legends and gatekeepers makes rank feel sacred — so questioning
 
 Seen in these patterns The Compliance Cascade The Obedience Ladder
 
-2.48Hook
+2.48 Hook
 
 ## Buried Consent
 
@@ -870,7 +870,7 @@ The business assumes nobody reads the contract and calls that normal — so agre
 
 Seen in these patterns Surveillance Architecture The Economics Obfuscation Layer
 
-2.49Hook
+2.49 Hook
 
 ## Deniable Authorization
 
@@ -892,7 +892,7 @@ The business runs on handshakes and "we're good" — so permission that exists o
 
 Seen in these patterns The Scapegoat Funnel
 
-2.50Hook
+2.50 Hook
 
 ## Gamified Compulsion
 
@@ -914,7 +914,7 @@ The release-constantly-or-disappear rule turns a career into a game you cannot p
 
 Seen in these patterns The Gamification Trap
 
-2.52Hook
+2.52 Hook
 
 ## Reputation Braiding
 
@@ -936,7 +936,7 @@ The business sells artists as inseparable from their team and their camp — so 
 
 Seen in these patterns The Reputation Hostage
 
-2.53Hook
+2.53 Hook
 
 ## Pocketing
 
@@ -956,7 +956,7 @@ Civilizational
 
 The idea that your team is your secret weapon and should stay hidden makes isolation look like strategy — so nobody notices when there is no one around to compare notes with.
 
-2.54Hook
+2.54 Hook
 
 ## Forced Continuity
 
@@ -976,7 +976,7 @@ The business treats rolling contracts and auto-renewals as standard — so findi
 
 Seen in these patterns The Soft Sell
 
-2.55Hook
+2.55 Hook
 
 ## That's-Not-All
 
@@ -996,7 +996,7 @@ The industry's love of the "deal of a lifetime" pitch teaches artists to grab th
 
 Seen in these patterns The Soft Sell
 
-2.56Hook
+2.56 Hook
 
 ## Disrupt-Then-Reframe
 
@@ -1016,7 +1016,7 @@ The business's jargon is so thick that a calm voice saying "trust me, it's fine"
 
 Seen in these patterns The Soft Sell
 
-2.57Hook
+2.57 Hook
 
 ## Legitimizing Paltry Contributions
 
@@ -1036,7 +1036,7 @@ The business treats every small unpaid favor as a gift to the scene — so turni
 
 Seen in these patterns The Soft Sell
 
-2.58Hook
+2.58 Hook
 
 ## Persistent Nagging
 

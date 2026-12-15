@@ -5,7 +5,7 @@ chapter: 237
 title: "Moral Outrage as Weapon"
 slug: "moral-outrage-as-weapon"
 source_html: "instruments/playbook/site/moral-outrage-as-weapon.html"
-word_count: 1008
+word_count: 1009
 key_concepts: ["What is Moral Outrage as Weapon?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -28,7 +28,7 @@ Someone reacts with such strong moral anger that you stop disagreeing. Asking a 
 
 - I’m shaking, I’m so disgusted. And you’re making it about timing?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

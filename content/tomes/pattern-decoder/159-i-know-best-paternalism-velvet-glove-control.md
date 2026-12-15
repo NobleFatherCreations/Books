@@ -5,7 +5,7 @@ chapter: 159
 title: "“I Know Best” Paternalism / Velvet Glove Control"
 slug: "i-know-best-paternalism-velvet-glove-control"
 source_html: "instruments/playbook/site/i-know-best-paternalism-velvet-glove-control.html"
-word_count: 987
+word_count: 988
 key_concepts: ["What is “I Know Best” Paternalism / Velvet Glove Control?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone says they are acting for your good, but they do not accept your decision
 
 Also called Velvet Glove Control, “I Know Best” Paternalism, Using Privilege
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

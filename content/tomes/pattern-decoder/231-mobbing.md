@@ -5,7 +5,7 @@ chapter: 231
 title: "Mobbing"
 slug: "mobbing"
 source_html: "instruments/playbook/site/mobbing.html"
-word_count: 1137
+word_count: 1138
 key_concepts: ["What is Mobbing?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ A group keeps picking on one person over weeks or months. Every attempt to raise
 
 - We’ve had several people raise concerns about you. (with no names and no examples)
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 

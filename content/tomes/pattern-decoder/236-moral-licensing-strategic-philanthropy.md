@@ -5,7 +5,7 @@ chapter: 236
 title: "Moral Licensing / Strategic Philanthropy"
 slug: "moral-licensing-strategic-philanthropy"
 source_html: "instruments/playbook/site/moral-licensing-strategic-philanthropy.html"
-word_count: 1118
+word_count: 1119
 key_concepts: ["What is Moral Licensing / Strategic Philanthropy?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Instead of talking about what you raised, the other person reminds you how good 
 
 Also called Moral Licensing, Strategic Benevolence, Strategic Benevolence / Strategic Philanthropy, Strategic Philanthropy, Virtue Signaling as Shield
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

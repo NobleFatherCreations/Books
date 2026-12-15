@@ -5,7 +5,7 @@ chapter: 374
 title: "Weaponized Therapy-Speak"
 slug: "weaponized-therapy-speak"
 source_html: "instruments/playbook/site/weaponized-therapy-speak.html"
-word_count: 1055
+word_count: 1056
 key_concepts: ["What is Weaponized Therapy-Speak?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Therapy words get used to turn your limit or complaint into a flaw in you. The t
 
 Also called Role Reversal via Therapy Language, Pseudo-Insight as Shutdown, Identity Diminishment via Pathologizing, Sanity Framing, Therapeutic Manipulation/Pathological Framing, Weaponized Therapy Language
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

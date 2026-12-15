@@ -5,7 +5,7 @@ chapter: 48
 title: "Replace"
 slug: "fractal-entertainment-stage-replace"
 source_html: "library/fractal/sectors/ent/site/fractal/entertainment/stage-replace.html"
-word_count: 1734
+word_count: 1749
 key_concepts: ["Orbiting","Infantilization","Parentification","Emotional Blackmail via Self-Harm Threats","Health Sabotage","Coordinated Reporting","Context Collapse","Doxxing"]
 media_cue: null
 ---
@@ -16,7 +16,7 @@ Stage 8 of 8
 
 The reset: someone new is brought in and the story is rewritten. 15 tactics, each shown in a person's life, inside an organization, and in the culture around it.
 
-8.1Replace
+8.1 Replace
 
 ## Orbiting
 
@@ -36,7 +36,7 @@ The industry habit of "staying friendly" with everyone you've worked with — wh
 
 Seen in these patterns The Bench
 
-8.9Replace
+8.9 Replace
 
 ## Infantilization
 
@@ -58,7 +58,7 @@ The cultural image of artists as childlike and impractical — which justifies k
 
 Seen in these patterns Competence Undermining The Benevolent Dictator
 
-8.10Replace
+8.10 Replace
 
 ## Parentification
 
@@ -76,7 +76,7 @@ Civilizational
 
 The industry story of the loyal sidekick who holds the star together — which makes being the caretaker of someone with more power look like devotion instead of a reversed hierarchy.
 
-8.11Replace
+8.11 Replace
 
 ## Emotional Blackmail via Self-Harm Threats
 
@@ -98,7 +98,7 @@ The myth of the fragile genius who must be protected at any cost — which turns
 
 Seen in these patterns Exit Prevention Architecture
 
-8.12Replace
+8.12 Replace
 
 ## Health Sabotage
 
@@ -118,7 +118,7 @@ The rock-and-roll legend of excess as part of the job — which makes damage to 
 
 Seen in these patterns Forced Dependency
 
-8.14Replace
+8.14 Replace
 
 ## Coordinated Reporting
 
@@ -138,7 +138,7 @@ The trust that platform takedowns mean someone did something wrong — which let
 
 Seen in these patterns Manufactured Consensus Mobbing Online Reputation Annihilation
 
-8.15Replace
+8.15 Replace
 
 ## Context Collapse
 
@@ -160,7 +160,7 @@ The belief that "the receipts don't lie" — which makes a cropped screenshot fe
 
 Seen in these patterns The Pile-On Engine Social Death Digital Identity Destruction Online Reputation Annihilation
 
-8.16Replace
+8.16 Replace
 
 ## Doxxing
 
@@ -180,7 +180,7 @@ The belief that public figures give up all privacy — which makes exposing an a
 
 Seen in these patterns Social Death Digital Identity Destruction Online Reputation Annihilation The Digital Hostage
 
-8.18Replace
+8.18 Replace
 
 ## Forged Screenshots / Edited Evidence
 
@@ -202,7 +202,7 @@ The belief that a screenshot is evidence — which makes fabricated material per
 
 Seen in these patterns Digital Identity Destruction The Synthetic Storm
 
-8.20Replace
+8.20 Replace
 
 ## Guilt Legacy
 
@@ -222,7 +222,7 @@ The industry romance of musical dynasties — which makes inherited obligation l
 
 Seen in these patterns The Gratitude Prison The Obligation Web The Debt Prison The Loyalty Trap
 
-8.21Replace
+8.21 Replace
 
 ## Maternal Gatekeeping
 
@@ -240,7 +240,7 @@ Civilizational
 
 The cultural belief that a devoted parent always knows best for a young performer — which makes undermining their confidence look like protection.
 
-8.29Replace
+8.29 Replace
 
 ## Smart-Home Coercion
 
@@ -258,7 +258,7 @@ Civilizational
 
 The idea that being watched is just part of fame makes cameras and connected devices in an artist's home seem normal, even when they are used to control the people inside.
 
-8.31Replace
+8.31 Replace
 
 ## AI Voice Cloning
 
@@ -278,7 +278,7 @@ Because the business already treats a singer's voice as a product that can be co
 
 Seen in these patterns Digital Identity Destruction
 
-8.33Replace
+8.33 Replace
 
 ## Intimate Image Abuse
 
@@ -300,7 +300,7 @@ The belief that anything digital is fair game once it exists — which makes usi
 
 Seen in these patterns Digital Identity Destruction
 
-8.35Replace
+8.35 Replace
 
 ## Accountability Reset
 

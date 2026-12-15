@@ -5,7 +5,7 @@ chapter: 85
 title: "Diffusion of Responsibility"
 slug: "diffusion-of-responsibility"
 source_html: "instruments/playbook/site/diffusion-of-responsibility.html"
-word_count: 1087
+word_count: 1088
 key_concepts: ["What is Diffusion of Responsibility?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ Everyone points to someone else, so a harm that really happened has no person wh
 
 Also called “Just Following Orders”, Accountability Diffusion, Accountability Fragmentation, Authority Displacement, Jurisdictional Displacement, Responsibility Displacement
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

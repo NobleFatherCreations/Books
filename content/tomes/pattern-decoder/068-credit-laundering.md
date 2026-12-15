@@ -5,7 +5,7 @@ chapter: 68
 title: "Credit Laundering"
 slug: "credit-laundering"
 source_html: "instruments/playbook/site/credit-laundering.html"
-word_count: 1062
+word_count: 1063
 key_concepts: ["What is Credit Laundering?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Your idea is repeated by one person, then another, each changing a few words. It
 
 - I think someone mentioned it in a meeting a while back.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

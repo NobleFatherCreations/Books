@@ -5,7 +5,7 @@ chapter: 72
 title: "Cyber Manipulation Operations (CMOs)"
 slug: "cyber-manipulation-operations-cmos"
 source_html: "instruments/playbook/site/cyber-manipulation-operations-cmos.html"
-word_count: 899
+word_count: 900
 key_concepts: ["What is Cyber Manipulation Operations (CMOs)?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Instead of stealing information, someone secretly changes it. The people who rel
 
 - Records show an action no one remembers taking.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

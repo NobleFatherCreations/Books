@@ -5,7 +5,7 @@ chapter: 23
 title: "Bait and Switch"
 slug: "bait-and-switch"
 source_html: "instruments/playbook/site/bait-and-switch.html"
-word_count: 998
+word_count: 999
 key_concepts: ["What is Bait and Switch?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ You are drawn in by one offer, and after you commit, you are handed a worse one.
 
 Also called Lowball Technique, Terms Modification
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 330
 title: "Social Mapping"
 slug: "social-mapping"
 source_html: "instruments/playbook/site/social-mapping.html"
-word_count: 1227
+word_count: 1228
 key_concepts: ["Safety first","What is Social Mapping?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Social Mapping is the work of learning who matters in a person’s life, and the
 
 - Which colleague would notice if something was off with you?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

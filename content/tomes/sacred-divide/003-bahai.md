@@ -5,7 +5,7 @@ chapter: 3
 title: "Baháʼí Faith"
 slug: "bahai"
 source_html: "library/faith/bahai.html"
-word_count: 18158
+word_count: 18161
 key_concepts: ["At a glance","Disclosure scorecard","A day inside","The forefront","The unanswered question","The widest gap between word and record","One cost of leaving, beside its denial","The strongest objection, answered"]
 media_cue: null
 ---
@@ -1556,7 +1556,7 @@ Before you read
 
 Named, dated, sourced incidents: court records, government inquiries, regulators' findings and on-the-record reporting. Read the outcome lines in particular. They show what actually changed, if anything.
 
-### 1997–2005Removed from the rolls
+### 1997–2005 Removed from the rolls
 
 - when: 1997–2005
 
@@ -1570,7 +1570,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### 1996A scholar resigns under warning
+### 1996 A scholar resigns under warning
 
 - when: 1996
 
@@ -1584,7 +1584,7 @@ Named, dated, sourced incidents: court records, government inquiries, regulators
 
 - grade: Documented
 
-### Iran · 2008–2022A second decade in prison
+### Iran · 2008–2022 A second decade in prison
 
 - when: 2008–2022
 

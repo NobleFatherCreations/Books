@@ -5,14 +5,14 @@ chapter: 10
 title: "The retrospective rewrite"
 slug: "the-retrospective-rewrite"
 source_html: "library/scale/index.html#BODIES[9]"
-word_count: 667
+word_count: 668
 key_concepts: ["Why the rewrite happens","What the rewrite gets right","What the total overwrite costs","Selective revision","Holding both"]
 media_cue: null
 ---
 
 # The retrospective rewrite
 
-* Related to Chapter eight, but distinct: that was grief mistaken for analysis; this is memory rewriting itself after a revelation.Something is revealed. A confession, a document, a diagnosis, a pattern you finally see. And in the hours after it, your entire history reorganises itself around the new fact.
+* Related to Chapter eight, but distinct: that was grief mistaken for analysis; this is memory rewriting itself after a revelation. Something is revealed. A confession, a document, a diagnosis, a pattern you finally see. And in the hours after it, your entire history reorganises itself around the new fact.
 
 Every memory changes at once. The holiday was reconnaissance. The kindness was maintenance. The good year was a lull. That photograph, which you loved, is now unbearable, because you can see what he was doing with his hand.
 

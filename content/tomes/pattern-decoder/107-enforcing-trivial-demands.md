@@ -5,7 +5,7 @@ chapter: 107
 title: "Enforcing Trivial Demands"
 slug: "enforcing-trivial-demands"
 source_html: "instruments/playbook/site/enforcing-trivial-demands.html"
-word_count: 1138
+word_count: 1139
 key_concepts: ["Safety first","What is Enforcing Trivial Demands?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Petty rules with no point are enforced as if they mattered enormously, and you l
 
 - It’s not about the towel, it’s about listening.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

@@ -5,7 +5,7 @@ chapter: 92
 title: "Done-Deal Framing"
 slug: "done-deal-framing"
 source_html: "instruments/playbook/site/done-deal-framing.html"
-word_count: 1004
+word_count: 1005
 key_concepts: ["What is Done-Deal Framing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Done-Deal Framing announces a decision as already final and inevitable, so that 
 
 Also called Authority Presentation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

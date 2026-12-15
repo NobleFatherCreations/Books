@@ -5,7 +5,7 @@ chapter: 204
 title: "Loaded Language"
 slug: "loaded-language"
 source_html: "instruments/playbook/site/loaded-language.html"
-word_count: 998
+word_count: 999
 key_concepts: ["What is Loaded Language?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ A heavy label gets stuck on something ordinary. You end up fighting the word ins
 
 - I’m just being honest. You’re being hysterical.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

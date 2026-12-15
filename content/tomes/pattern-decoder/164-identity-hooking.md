@@ -5,7 +5,7 @@ chapter: 164
 title: "Identity Hooking"
 slug: "identity-hooking"
 source_html: "instruments/playbook/site/identity-hooking.html"
-word_count: 1056
+word_count: 1057
 key_concepts: ["What is Identity Hooking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Someone insists that who you are and what you have achieved are really theirs, s
 
 Also called Identity Installation, Social Identity Threat
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

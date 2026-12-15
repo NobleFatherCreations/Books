@@ -5,7 +5,7 @@ chapter: 316
 title: "Self-Fulfilling Prediction"
 slug: "self-fulfilling-prediction"
 source_html: "instruments/playbook/site/self-fulfilling-prediction.html"
-word_count: 1090
+word_count: 1091
 key_concepts: ["What is Self-Fulfilling Prediction?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -30,7 +30,7 @@ Self-Fulfilling Prediction runs in a loop. Someone decides early what a person i
 
 Also called Confirmation Feedback Loop, Self-Fulfilling Degradation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

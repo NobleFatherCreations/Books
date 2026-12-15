@@ -5,7 +5,7 @@ chapter: 70
 title: "Crisis Bonding"
 slug: "crisis-bonding"
 source_html: "instruments/playbook/site/crisis-bonding.html"
-word_count: 1261
+word_count: 1262
 key_concepts: ["Safety first","What is Crisis Bonding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Crisis Bonding creates or inflates emergencies so that the people involved draw 
 
 - If we don’t pull together tonight, we’ll lose everything we built.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

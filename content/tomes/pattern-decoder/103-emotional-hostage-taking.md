@@ -5,7 +5,7 @@ chapter: 103
 title: "Emotional Hostage-Taking"
 slug: "emotional-hostage-taking"
 source_html: "instruments/playbook/site/emotional-hostage-taking.html"
-word_count: 1071
+word_count: 1072
 key_concepts: ["Safety first","What is Emotional Hostage-Taking?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Your answer decides whether the other person falls apart or is fine. Every choic
 
 - I haven’t slept since you said you’d go.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

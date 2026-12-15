@@ -5,7 +5,7 @@ chapter: 7
 title: "Agent Erasure"
 slug: "agent-erasure"
 source_html: "instruments/playbook/site/agent-erasure.html"
-word_count: 1037
+word_count: 1038
 key_concepts: ["What is Agent Erasure?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ The event is admitted, sometimes with regret, but the person or office who acted
 
 - Unfortunately, errors occurred during the process.
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

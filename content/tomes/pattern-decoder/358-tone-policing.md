@@ -5,7 +5,7 @@ chapter: 358
 title: "Tone Policing"
 slug: "tone-policing"
 source_html: "instruments/playbook/site/tone-policing.html"
-word_count: 1052
+word_count: 1053
 key_concepts: ["What is Tone Policing?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters","How it shows up"]
 media_cue: null
 ---
@@ -32,7 +32,7 @@ You raise a problem, and the reply is about how you said it. The problem itself 
 
 Also called “You’re Too Emotional”, Clinical Tone Policing, Frame Assassination
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

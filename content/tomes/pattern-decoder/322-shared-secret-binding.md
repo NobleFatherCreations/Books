@@ -5,7 +5,7 @@ chapter: 322
 title: "Shared Secret Binding"
 slug: "shared-secret-binding"
 source_html: "instruments/playbook/site/shared-secret-binding.html"
-word_count: 1189
+word_count: 1190
 key_concepts: ["Safety first","What is Shared Secret Binding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ Shared Secret Binding is creating complicity so that leaving or speaking up feel
 
 Also called Complicity Implication, Mutual Exposure Framing
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

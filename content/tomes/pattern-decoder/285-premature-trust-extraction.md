@@ -5,7 +5,7 @@ chapter: 285
 title: "Premature Trust Extraction"
 slug: "premature-trust-extraction"
 source_html: "instruments/playbook/site/premature-trust-extraction.html"
-word_count: 1214
+word_count: 1215
 key_concepts: ["Safety first","What is Premature Trust Extraction?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -34,7 +34,7 @@ Premature Trust Extraction is pressure to share private things before the other 
 
 - You’re holding back. Do you have trust issues?
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

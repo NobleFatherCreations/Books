@@ -5,7 +5,7 @@ chapter: 343
 title: "Structural Underfunding"
 slug: "structural-underfunding"
 source_html: "instruments/playbook/site/structural-underfunding.html"
-word_count: 1099
+word_count: 1100
 key_concepts: ["Safety first","What is Structural Underfunding?","It can sound like","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is","Why it matters"]
 media_cue: null
 ---
@@ -36,7 +36,7 @@ Structural Underfunding is when a service that is meant to help is kept too smal
 
 Also called Capacity Dilution, Environmental Degradation
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## Signs it might be this
 

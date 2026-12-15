@@ -5,7 +5,7 @@ chapter: 163
 title: "Identity Erosion"
 slug: "identity-erosion"
 source_html: "instruments/playbook/site/identity-erosion.html"
-word_count: 1411
+word_count: 1412
 key_concepts: ["Safety first","What is Identity Erosion?","It can sound like","A pattern, not a single move","Signs it might be this","Signs it is probably something else","Questions to ask yourself","What it is"]
 media_cue: null
 ---
@@ -38,7 +38,7 @@ You look up and cannot say what you like, what you think or where your limits ar
 
 Also called Self-Abandonment
 
-Check it step by step in the guideTick what fits, compare look-alikes and save it, all on your own device.
+Check it step by step in the guide Tick what fits, compare look-alikes and save it, all on your own device.
 
 ## A pattern, not a single move
 
