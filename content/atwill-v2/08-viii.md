@@ -431,7 +431,7 @@ Some words have no single inventor. Where the first use is unknown or argued ove
 
 **Information asymmetry.** When one side of a deal knows much more than the other. Economist George Akerlof's 1970 paper on used cars is the founding analysis; he shared a Nobel prize for it in 2001. [Information asymmetry](ch:information-asymmetry).
 
-**Institutional betrayal.** When an organization people depend on fails them, or makes harm worse, after it happens. Carly Parnitzke Smith and Jennifer Freyd set out the idea in a 2014 paper; Freyd used the term earlier. [HR is not your friend](ch:hr-is-not-your-friend).
+**Institutional betrayal.** When an organization people depend on fails them, or makes harm worse, after it happens. The psychologist Jennifer Freyd introduced the term in 2008; she and Carly Parnitzke Smith set out the idea in a 2014 paper. [HR is not your friend](ch:hr-is-not-your-friend).
 
 **Intersectionality.** How being in more than one group, like Black and a woman, can create discrimination that neither category alone explains. Law professor Kimberlé Crenshaw coined it in 1989. [Discrimination and harassment](ch:discrimination-and-harassment).
 
@@ -537,7 +537,7 @@ The last chapter turns from words to what changes when enough people act on them
 - Peter M. Gollwitzer, *Goal achievement: The role of intentions* (1993). European Review of Social Psychology 4, 141-185. University of Konstanz repository. https://kops.uni-konstanz.de/entities/publication/f2d833d5-63af-473b-9b0b-73c58e9f00c7
 - Peter M. Gollwitzer, *Implementation intentions: Strong effects of simple plans* (1999). American Psychologist 54, 493-503. https://www.socmot.uni-konstanz.de/sites/default/files/99_Gollwitzer_Implementation_Intentions.pdf
 - The Nobel Prize, *The Prize in Economic Sciences 2001*. https://www.nobelprize.org/prizes/economic-sciences/2001/summary/
-- Carly Parnitzke Smith and Jennifer J. Freyd, *Institutional betrayal* (2014). American Psychologist 69(6), 575-584. https://pure.psu.edu/en/publications/institutional-betrayal/
+- Carly Parnitzke Smith and Jennifer J. Freyd, *Institutional betrayal* (2014). American Psychologist 69(6), 575–587. https://pure.psu.edu/en/publications/institutional-betrayal/
 - Kimberlé W. Crenshaw, *Demarginalizing the Intersection of Race and Sex* (1989). University of Chicago Legal Forum. https://scholarship.law.columbia.edu/faculty_scholarship/3007
 - Brigitte C. Madrian, *Employment-Based Health Insurance and Job Mobility: Is There Evidence of Job-Lock?* (1994). https://ideas.repec.org/p/nbr/nberwo/4476.html
 - Wikipedia, *Job lock*. https://en.wikipedia.org/wiki/Job_lock

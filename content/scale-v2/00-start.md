@@ -165,7 +165,7 @@ This book borrows words from researchers and writers. Here's who they came from.
 
 - **Coercive control:** the sociologist Evan Stark (2007).
 - **DARVO:** the psychologist Jennifer Freyd (1997).
-- **Institutional betrayal:** Carly Parnitzke Smith and Jennifer Freyd (2014).
+- **Institutional betrayal:** Jennifer Freyd (2008); set out with Carly Parnitzke Smith (2014).
 - **BITE model:** Steven Hassan (1988).
 - **Concept creep:** the psychologist Nick Haslam (2016).
 - **Gaslighting:** from Patrick Hamilton's play *Gas Light* (1938).

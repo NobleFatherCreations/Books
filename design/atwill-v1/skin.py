@@ -22,7 +22,7 @@ from pathlib import Path as _Path
 from urllib.parse import quote as _quote
 
 BOOK = {
-    "slug": "atwill", "title": "At Will", "version": "v5.1",
+    "slug": "atwill", "title": "At Will", "version": "v5.2",
     "published": "2026-09-01",
     "description": ("A free guide to the coercive workplace for US workers: the tactics, what's legal and what isn't, "
                     "your rights by state, and what to do next."),
@@ -493,6 +493,7 @@ def index_html():
             f'<ul class="where" style="margin-bottom:28px"><li><a href="{BASE}/how-to-use-this-book">How to use this book</a></li>'
             f'<li><a href="{BASE}/if-youre-not-safe-at-work">If you’re not safe at work</a></li></ul>{contents_list()}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            f'<p class="lede"><b>v5.2 · 15 December 2026.</b> Corrected who named institutional betrayal and when: the psychologist Jennifer Freyd introduced the term in 2008, then set it out with Carly Parnitzke Smith. The page numbers of their 2014 paper are now right too (575–587).</p>'
             f'<p class="lede"><b>v5.1 · 14 December 2026.</b> Every web address in the sources is now a link, and a new <a href="{BASE}/sources">Sources</a> page lists every source in the book with the chapters that use it. A new share picture for links.</p>'
             f'<p class="lede"><b>v5 · December 2026.</b> Rewritten for US readers and greatly expanded: {len(PLAN["chapters"])} chapters, {n} of them in eight parts, '
             'every legal line tied to federal law or a named state and checked against the official source, a two-minute version and one '

@@ -115,6 +115,7 @@ def llms(sites):
     lines.append("")
     lines += ["", "## Optional", "", f"- [Home]({S.DOMAIN}/): the whole catalogue",
               f"- [Topics]({S.DOMAIN}/topics): every term (gaslighting, DARVO, coercive control, harm reduction...) with the chapters that cover it",
+              f"- [Sources]({S.DOMAIN}/sources): every source cited across all the books in one list, merged where books share a work, with who named each term",
               "- Corrections and contact: dapperdadnfc@gmail.com, or the feedback box on the homepage "
               f"({S.DOMAIN}/#feedback), which sends the author what people choose to type there.", ""]
     S.write(HUB / "llms.txt", "\n".join(lines))
@@ -256,7 +257,7 @@ def topics():
             '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Noble Father Creations</a> › Topics</nav>\n'
             f'<h1>Topics</h1>\n<p class="lede">{S.esc(desc)} Every chapter is free to read.</p>\n'
             f'<nav class="az" aria-label="Jump to a letter">{az}</nav>\n' + "\n".join(body) + "\n</main>\n"
-            f'<footer><p>{S.LICENSE_LINE}</p><p><a href="/">All books</a> · <a href="/playbook/tactics">Every tactic in the Pattern Decoder</a></p></footer>\n'
+            f'<footer><p>{S.LICENSE_LINE}</p><p><a href="/">All books</a> · <a href="/playbook/tactics">Every tactic in the Pattern Decoder</a> · <a href="/sources">Every source</a></p></footer>\n'
             + menu[1] + "\n" + menu[2] + '\n</body>\n</html>\n')
     S.write(HUB / "topics.html", page)
     return len(order)
@@ -328,7 +329,7 @@ def about():
             f'<p class="contact">Corrections and contact: <a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a>, or the <a href="/#feedback">feedback box</a> on the homepage.</p>\n</main>\n'
             f'<footer><p>Last updated <time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time>.</p>'
             f'<p>To cite this page: Stovell, S. (2026). <cite>Who made this</cite>. Noble Father Creations. {url}</p>'
-            f'<p>{S.LICENSE_LINE}</p><p class="help">{S.HELP_LINE}</p><p><a href="/">All the free books</a> · <a href="/playbook">The Pattern Decoder</a> · <a href="/topics">Topics A to Z</a></p></footer>\n'
+            f'<p>{S.LICENSE_LINE}</p><p class="help">{S.HELP_LINE}</p><p><a href="/">All the free books</a> · <a href="/playbook">The Pattern Decoder</a> · <a href="/topics">Topics A to Z</a> · <a href="/sources">Every source</a></p></footer>\n'
             + menu[1] + "\n" + menu[2] + '\n</body>\n</html>\n')
     S.write(HUB / "about.html", page)
 
@@ -341,12 +342,14 @@ def main():
     hub_head(sites)
     nt = topics()
     about()
+    import build_sources
+    _, sw, _, st, _ = build_sources.build()
     sm = S.read(HUB / "sitemap.xml")
-    for path in ("/topics", "/about"):
+    for path in ("/topics", "/about", "/sources"):
         if f"{path}<" not in sm:
             sm = sm.replace("</urlset>", f"  <url><loc>{S.DOMAIN}{path}</loc><lastmod>{S.TODAY}</lastmod></url>\n</urlset>")
     S.write(HUB / "sitemap.xml", sm)
-    print(f"topics: {nt}")
+    print(f"topics: {nt}; sources: {len(sw)} works, {len(st)} terms")
     print(f"robots.txt: {len(maps)} sitemaps; llms.txt: {n} lines; hub head + og.png written")
 
 

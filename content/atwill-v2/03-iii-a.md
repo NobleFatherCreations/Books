@@ -100,7 +100,7 @@ If you're hesitating, you're in a big crowd. In the EEOC's 2016 task force repor
 
 ## What if HR is part of the problem?
 
-Sometimes the people meant to protect you make it worse. They play down the report, tip off the manager, or start picking at your performance. Psychologists Carly Parnitzke Smith and Jennifer Freyd named that second injury institutional betrayal, in a 2014 paper. The Decoder breaks it into parts in [Institutional Betrayal](/playbook/institutional-betrayal).
+Sometimes the people meant to protect you make it worse. They play down the report, tip off the manager, or start picking at your performance. The psychologist Jennifer Freyd named that second injury institutional betrayal in 2008, and set it out with Carly Parnitzke Smith in a 2014 paper. The Decoder breaks it into parts in [Institutional Betrayal](/playbook/institutional-betrayal).
 
 You have routes that don't run through HR:
 
@@ -137,7 +137,7 @@ Some of what keeps people quiet at work is a document they signed on day one, an
 - US Equal Employment Opportunity Commission, *Select Task Force on the Study of Harassment in the Workplace: Report of Co-Chairs Chai R. Feldblum and Victoria A. Lipnic* (2016). https://www.eeoc.gov/select-task-force-study-harassment-workplace-report-co-chairs-chai-r-feldblum-victoria-lipnic
 - National Labor Relations Board, *Weingarten Rights*. https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/weingarten-rights
 - Supreme Court of the United States, *NLRB v. J. Weingarten, Inc.*, 420 U.S. 251 (1975). Legal Information Institute, Cornell Law School. https://www.law.cornell.edu/supremecourt/text/420/251
-- Carly Parnitzke Smith and Jennifer J. Freyd, *Institutional betrayal* (2014). American Psychologist 69(6), 575-584. Penn State research portal. https://pure.psu.edu/en/publications/institutional-betrayal/
+- Carly Parnitzke Smith and Jennifer J. Freyd, *Institutional betrayal* (2014). American Psychologist 69(6), 575–587. Penn State research portal. https://pure.psu.edu/en/publications/institutional-betrayal/
 - US Equal Employment Opportunity Commission, *Retaliation*. https://www.eeoc.gov/retaliation
 - US Equal Employment Opportunity Commission, *Time Limits for Filing a Charge*. https://www.eeoc.gov/time-limits-filing-charge
 - National Labor Relations Board, *Concerted Activity*. https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/concerted-activity

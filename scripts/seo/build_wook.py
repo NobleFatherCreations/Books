@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 
 OUT = S.ROOT / "library/wook"
 BOOK = {
-    "slug": "wook", "contents_eyebrow": "Free to read · 33 chapters, the opening essays and the appendices", "title": "The Festie Codex", "version": "v15.1",
+    "slug": "wook", "contents_eyebrow": "Free to read · 33 chapters, the opening essays and the appendices", "title": "The Festie Codex", "version": "v15.2",
     "alternateName": "The Festie Codex: A Field Manual for Spotting Wooks in Sheep's Clothing",
     "fonts": ["Fraunces", "Bricolage Grotesque"],
     "theme": {"scheme": "dark", "bg": "#0D0918", "fg": "#F4EDDA", "fg2": "#CFC6E6", "panel": "#17122B",
@@ -187,6 +187,11 @@ def patch_index(h, chs):
     if "v15.1 · December 8, 2026" not in h:
         anchor = re.search(r'(<section class="panel pp-yellow prose" id="updates">.*?</div>)', h, re.S)
         h = h[:anchor.end()] + entry151 + h[anchor.end():]
+    entry152 = ('<p><strong class="lead">v15.2 · December 15, 2026.</strong> A Note on Methodology now gives the right year for '
+                'institutional betrayal: Jennifer Freyd introduced the term in 2008, then set it out with Carly Parnitzke Smith in 2014.</p>')
+    if "v15.2 · December 15, 2026" not in h:
+        anchor = re.search(r'(<section class="panel pp-yellow prose" id="updates">.*?</div>)', h, re.S)
+        h = h[:anchor.end()] + entry152 + h[anchor.end():]
     return h
 
 
