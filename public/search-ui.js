@@ -1,6 +1,6 @@
 // Lazy full-text search (Pagefind, built into dist/pagefind). Loaded only when the dock's Find button is pressed.
 // Falls back to a title search over /search.json if the index is missing. No storage, no network beyond same-origin files.
-let dlg, q, vs, fs, ul, st, pf, titles, tm;
+let dlg, q, vs, fs, ul, st, ob, pf, titles, tm;
 const el = (t, p = {}, k = []) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
 const opt = (s, label, val = '') => s.append(el('option', { value: val, textContent: label }));
 async function boot() {
@@ -8,8 +8,10 @@ async function boot() {
   q = el('input', { type: 'search', placeholder: 'Search every chapter', autocomplete: 'off', ariaLabel: 'Search the full text' });
   vs = el('select', { ariaLabel: 'Volume' }); fs = el('select', { ariaLabel: 'Tactic family' });
   ul = el('ul'); st = el('p', { className: 'meta', ariaLive: 'polite' });
+  ob = el('p', { className: 'meta', role: 'status', textContent: 'Offline Mode — searching saved volumes only', hidden: true });
+  const net = () => { ob.hidden = navigator.onLine; }; addEventListener('online', net); addEventListener('offline', net); net();
   const x = el('button', { type: 'button', className: 'x', textContent: 'Close' }); x.onclick = () => dlg.close();
-  dlg = el('dialog', { id: 's-dlg', ariaLabel: 'Search chapters' }, [el('div', { className: 'row' }, [el('strong', { textContent: 'Search chapters' }), x]), q, el('div', { className: 'row sf' }, [vs, fs]), st, ul]);
+  dlg = el('dialog', { id: 's-dlg', ariaLabel: 'Search chapters' }, [el('div', { className: 'row' }, [el('strong', { textContent: 'Search chapters' }), x]), q, el('div', { className: 'row sf' }, [vs, fs]), ob, st, ul]);
   dlg.setAttribute('data-pagefind-ignore', ''); document.body.append(dlg);
   opt(vs, 'All volumes'); opt(fs, 'All tactic families');
   try {
@@ -40,4 +42,4 @@ async function run() {
     for (const [u, t, tt] of rows) ul.append(el('li', {}, [el('a', { href: u, textContent: `${t} (${tt})` })]));
   }
 }
-export async function open() { await boot(); dlg.showModal(); q.focus(); }
+export async function open() { await boot(); ob.hidden = navigator.onLine; dlg.showModal(); q.focus(); }

@@ -15,10 +15,10 @@ const { c, prev, next } = Astro.props; const d = c.entry.data, t = tomeInfo[d.to
     <article>
       <header class="reveal">
         <p class="eyebrow"><span class="roman num">{d.roman_numeral}</span> &nbsp;{t.title} · <span class="num">{d.chapter}</span></p>
-        <h1 style="margin-top:16px">{d.title}</h1>
+        <h1 data-pagefind-meta="title">{d.title}</h1>
       </header>
       {card?.ground && <section class="grounding reveal" aria-label="Grounding step"><p class="eyebrow">Start here</p><p>{card.ground}</p></section>}
-      <div class="prose reveal" style="margin-top:32px" data-pagefind-body data-pagefind-filter={fam ? "volume[data-v], family[data-f]" : "volume[data-v]"} data-pagefind-meta="title[data-t]" data-v={t.title} data-t={d.title} data-f={fam || undefined} set:html={c.html} />
+      <div class="prose reveal" data-pagefind-body data-pagefind-filter={fam ? "volume[data-v],family[data-f]" : "volume[data-v]"} data-v={t.title} data-f={fam || undefined} set:html={c.html} />
       <nav class="pager" aria-label="Chapters">
         {prev ? <a href={url(prev.id)}>← {prev.data.title}</a> : <a href={`/tomes/${d.tome}/`}>Contents</a>}
         {next ? <a href={url(next.id)}>{next.data.title} →</a> : <a href={`/tomes/${d.tome}/`}>Contents</a>}

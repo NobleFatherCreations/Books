@@ -36,6 +36,20 @@
         "-y",
         "context-mode@2.2.20"
       ]
+    },
+    "mcpdoc": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "mcpdoc==0.0.10",
+        "--with",
+        "mcp<2",
+        "mcpdoc",
+        "--urls",
+        "Codex:public/llms.txt",
+        "--transport",
+        "stdio"
+      ]
     }
   }
 }

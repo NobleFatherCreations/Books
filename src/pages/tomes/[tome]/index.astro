@@ -11,7 +11,7 @@ const groups = new Map<string, { name: string; first: number; n: number }>();
 list.forEach((c, i) => { const [k, name] = groupOf(t.slug, c.entry.id, c.entry.id.split('/')[1]); const g = groups.get(k) || { name, first: i, n: 0 }; g.n++; groups.set(k, g); });
 const order = [...groups.entries()].sort((a, b) => a[0].localeCompare(b[0]));
 ---
-<CodexLayout title={`${t.title}: contents`}>
+<CodexLayout title={`${t.title}: contents`} manifest>
   <div data-pagefind-ignore>
   <header class="reveal">
     <p class="eyebrow"><span class="roman num">{t.roman}</span> &nbsp;Volume</p>

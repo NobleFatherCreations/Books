@@ -1,7 +1,9 @@
 ---
 import CodexLayout from '../../../../layouts/CodexLayout.astro';
 import { cat, chapters, url } from '../../../../lib/data';
-export async function getStaticPaths() { return cat.tomes.map((t: any) => ({ params: { tome: t.slug }, props: { t } })); }
+import { BIG } from '../../../../lib/groups';
+// Only long tomes have a grouped contents page that needs a plain-list fallback.
+export async function getStaticPaths() { return cat.tomes.filter((t: any) => t.chapters > BIG).map((t: any) => ({ params: { tome: t.slug }, props: { t } })); }
 const { t } = Astro.props;
 const list = [...(await chapters()).values()].filter((c) => c.entry.data.tome === t.slug);
 ---

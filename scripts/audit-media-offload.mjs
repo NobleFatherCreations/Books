@@ -11,4 +11,6 @@ const items = files.map((f) => {
 const total = items.reduce((a, i) => a + i.bytes, 0);
 const m = { generated_by: 'scripts/audit-media-offload.mjs', note: 'Nothing is deleted or uploaded by this script. Upload with the owner\'s go-ahead, then replace the placeholder host.', tracked_mp4: items.length, total_mb: +(total / 1048576).toFixed(2), redirects: items.filter((i) => i.redirect).map((i) => i.redirect), items };
 fs.mkdirSync('staging', { recursive: true }); fs.writeFileSync('staging/r2-offload-manifest.json', JSON.stringify(m, null, 1));
+// The placeholder lines live ONLY here, never in dist/_redirects; the release gate fails if one reaches dist/.
+fs.writeFileSync('staging/_redirects.r2-media.txt', '# Paste into the deploy _redirects ONLY after replacing <PUBLIC_MEDIA_CDN_URL> with the real bucket host.\n' + m.redirects.join('\n') + '\n');
 console.log(`${items.length} tracked MP4s, ${m.total_mb} MB inventoried -> staging/r2-offload-manifest.json`);

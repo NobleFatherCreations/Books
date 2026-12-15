@@ -32,4 +32,5 @@
   document.addEventListener('astro:before-swap', (e: any) => { const d = e.newDocument.documentElement; for (const k of ['atmosphere']) if (R.dataset[k]) d.dataset[k] = R.dataset[k]; R.hasAttribute('data-calm') ? d.setAttribute('data-calm', '') : d.removeAttribute('data-calm'); });
   document.addEventListener('astro:after-swap', sync);
   sync();
+  if (location.protocol !== 'file:') addEventListener('load', () => navigator.serviceWorker?.register('/sw.js').catch(() => {}));
 </script>

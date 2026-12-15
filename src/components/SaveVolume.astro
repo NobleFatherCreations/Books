@@ -17,7 +17,7 @@ function frags(){import(['','pagefind','pagefind.js'].join('/')).then(function(p
   var p=[];for(var k=0;k<6;k++)p.push(w());return Promise.all(p);}).then(function(){pr.value=1;st.textContent='Saved. This volume and its search now work offline.';btn.disabled=false;},function(){st.textContent='Chapters saved. Search text could not be saved.';btn.disabled=false;});}
 btn.addEventListener('click',function(){btn.disabled=true;st.textContent='Preparing…';
  Promise.all([fetch('/tomes/'+slug+'/chapters.json').then(function(r){return r.json()}),fetch('/pagefind/files.json').then(function(r){return r.ok?r.json():[]}).catch(function(){return[]}),navigator.serviceWorker.ready]).then(function(a){
-  var j=a[0],u=['/','/search-ui.js','/search.json','/cards.json','/tomes/'+slug+'/','/tomes/'+slug+'/chapters.json','/tomes/'+slug+'/all/'];
+  var j=a[0],u=['/','/search-ui.js','/search.json','/cards.json','/tomes/'+slug+'/','/tomes/'+slug+'/chapters.json'];if(+B.dataset.n>150)u.push('/tomes/'+slug+'/all/');
   j.all.forEach(function(c){u.push('/tomes/'+slug+'/'+c+'/')});u=u.concat(a[1]);a[2].active.postMessage({type:'save',key:key,urls:u});
  }).catch(function(){st.textContent='Could not start. Check your connection.';btn.disabled=false;});});
 })();
