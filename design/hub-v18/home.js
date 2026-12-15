@@ -531,7 +531,7 @@
   function skin() {
     const cv = document.createElement('canvas'); cv.className = 'skin-cv'; cv.setAttribute('aria-hidden', 'true'); document.body.appendChild(cv);
     const g = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1), phone = matchMedia('(max-width:767px)').matches, S = phone ? 22 : 30;
-    let W = 0, H = 0, raf = 0, on = true, t = 0, sy = scrollY, vel = 0, still = 0; const rip = [];
+    let W = 0, H = 0, raf = 0, on = true, t = 0, sy = scrollY, vel = 0, still = 0, fade = 0; const rip = [];
     const size = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; }; size();
     const rs = () => size(); addEventListener('resize', rs);
     const add = (x, y, a) => { rip.push({ x, y, r: 0, a }); if (rip.length > 8) rip.shift(); };
@@ -546,7 +546,7 @@
       const mint = root.dataset.theme === 'parchment' ? '8,110,88' : '134,236,210', ember = root.dataset.theme === 'parchment' ? '120,72,20' : '226,150,84';
       g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
       for (const r of rip) { r.r += 5 + vel * .3; r.a *= .965; } while (rip.length && rip[0].a < .03) rip.shift();
-      still += ((root.dataset.skin === 'still' ? 1 : 0) - still) * .06; const ph = t * .016 * (1 - still) + sy * .004 * (1 - still), ang = .55 + sy * .0004, ca = Math.cos(ang), sa = Math.sin(ang);
+      still += ((root.dataset.skin === 'still' ? 1 : 0) - still) * .06; fade += ((root.dataset.skin === 'off' ? 1 : 0) - fade) * .1; g.globalAlpha = 1 - fade; if (fade > .98) return; const ph = t * .016 * (1 - still) + sy * .004 * (1 - still), ang = .55 + sy * .0004, ca = Math.cos(ang), sa = Math.sin(ang);
       const B = [new Path2D(), new Path2D(), new Path2D(), new Path2D()], MP = new Path2D(); let anyMint = false;
       for (let y = S / 2; y < H; y += S) for (let x = S / 2 + ((y / S | 0) % 2) * S / 2; x < W; x += S) {
         let w = .5 + .5 * Math.sin((x * ca + y * sa) * .016 - ph) * Math.sin((y * ca - x * sa) * .011 + ph * .6);
@@ -720,6 +720,7 @@
       cleanups.push(lamp());
       cleanups.push(notice());
       cleanups.push(skin());
+      { const so = $('.so-art'); if (so) { ScrollTrigger.create({ trigger: so, start: 'top 85%', end: 'bottom 15%', onToggle: st => { if (st.isActive) root.dataset.skin = 'off'; else if (root.dataset.skin === 'off') delete root.dataset.skin; } }); } }
       // when the author speaks plainly the page stops performing: the skin goes still and the words light up as they are read
       { const ab = $('.about'); if (ab) {
         ScrollTrigger.create({ trigger: ab, start: 'top 70%', end: 'bottom 30%', onToggle: st => { if (st.isActive) root.dataset.skin = 'still'; else delete root.dataset.skin; } });

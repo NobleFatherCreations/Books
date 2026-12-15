@@ -84,6 +84,54 @@ def webp(src, name, width, quality=80):
     return f"/media/v18/{out.name}", im.width, im.height
 
 
+def sources_scene():
+    """The reader in the library, peering over a massive book whose cover is the link to /sources. Pure inline SVG."""
+    import random
+    r = random.Random(7); shelves = []
+    pal = ["#3a2418","#2c1c14","#4a2b1b","#1f2a2e","#2a2f24","#3b2a35","#21242f","#4b3a22","#2e1d1a","#3a3326"]
+    for row, y in enumerate((120, 340, 560)):
+        x = -20; out = []
+        while x < 1640:
+            w = r.randint(22, 46); h = r.randint(150, 200); c = r.choice(pal)
+            out.append(f'<rect x="{x}" y="{y+200-h}" width="{w}" height="{h}" fill="{c}"/>')
+            if r.random() < .5: out.append(f'<rect x="{x}" y="{y+200-h+16}" width="{w}" height="3" fill="#b88a3e" opacity=".55"/>')
+            x += w + r.randint(0, 3)
+        shelves.append(f'<g>{"".join(out)}<rect x="-20" y="{y+200}" width="1680" height="14" fill="#0c0805"/></g>')
+    motes = "".join(f'<text class="so-n" x="{x}" y="{y}" style="--d:{d}s">{t}</text>' for x, y, t, d in
+                    ((420,330,"1",0),(1180,300,"2",1.4),(300,620,"3",2.2),(1300,640,"4",.7),(560,220,"5",3),(1060,210,"6",2.6),(250,430,"7",1.9),(1350,470,"8",3.4)))
+    return (f'<svg class="so-svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="group" aria-labelledby="so-t so-d">'
+      '<title id="so-t">A figure in a fedora reads a massive book called Sources</title><desc id="so-d">A faceless figure in a fedora and dark suit stands in a candle-lit library and holds an enormous book upright, peering over its top. The cover reads Sources and opens the master sources list.</desc>'
+      '<defs><linearGradient id="so-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0907"/><stop offset="1" stop-color="#241810"/></linearGradient>'
+      '<radialGradient id="so-lamp" cx=".22" cy=".42" r=".6"><stop offset="0" stop-color="#ffbb66" stop-opacity=".55"/><stop offset="1" stop-color="#ffbb66" stop-opacity="0"/></radialGradient>'
+      '<radialGradient id="so-moon" cx=".82" cy=".1" r=".7"><stop offset="0" stop-color="#86ecd2" stop-opacity=".28"/><stop offset="1" stop-color="#86ecd2" stop-opacity="0"/></radialGradient>'
+      '<linearGradient id="so-cov" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b1d22"/><stop offset=".55" stop-color="#3b1216"/><stop offset="1" stop-color="#25090c"/></linearGradient>'
+      '<linearGradient id="so-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1d38a"/><stop offset=".5" stop-color="#c79a45"/><stop offset="1" stop-color="#f1d38a"/></linearGradient>'
+      '<linearGradient id="so-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1b10"/><stop offset="1" stop-color="#0a0604"/></linearGradient>'
+      '<filter id="so-blur"><feGaussianBlur stdDeviation="14"/></filter></defs>'
+      '<rect width="1600" height="1000" fill="url(#so-wall)"/>' + "".join(shelves) +
+      '<rect width="1600" height="1000" fill="url(#so-lamp)"/><rect width="1600" height="1000" fill="url(#so-moon)"/>'
+      '<rect y="860" width="1600" height="140" fill="url(#so-floor)"/><ellipse cx="800" cy="900" rx="330" ry="26" fill="#000" opacity=".6" filter="url(#so-blur)"/>'
+      # figure behind the book
+      '<g class="so-fig"><path d="M545 880 L575 540 Q600 430 700 410 L900 410 Q1000 430 1025 540 L1055 880 Z" fill="#14151a"/>'
+      '<path d="M700 410 L800 520 L900 410 L860 400 L800 470 L740 400 Z" fill="#23252c"/><path d="M790 520 L800 700 L810 520 Z" fill="#0b0b0e"/>'
+      '<ellipse cx="800" cy="360" rx="58" ry="66" fill="#050507"/><path d="M742 330 Q800 300 858 330 L858 345 Q800 320 742 345 Z" fill="#101014"/>'
+      '<path d="M648 322 Q800 296 952 322 Q972 330 950 340 Q800 372 650 340 Q628 330 648 322 Z" fill="#0b0b0e"/>'
+      '<path d="M718 318 Q720 214 800 204 Q880 214 882 318 Q800 296 718 318 Z" fill="#0e0e12"/><path d="M722 300 Q800 282 878 300 L878 316 Q800 296 722 316 Z" fill="#4a4a52"/>'
+      '<path d="M648 322 Q800 296 952 322" fill="none" stroke="#86ecd2" stroke-opacity=".55" stroke-width="2"/><path d="M718 318 Q722 218 800 206" fill="none" stroke="#ffbb66" stroke-opacity=".5" stroke-width="2"/></g>'
+      + motes +
+      # the book, which is the link
+      '<a href="/sources" class="so-link"><g transform="translate(0 -80)"><g class="so-book">'
+      '<rect x="604" y="446" width="394" height="570" rx="6" fill="#0b0405" transform="translate(14 14)" opacity=".5"/>'
+      '<rect x="600" y="436" width="400" height="570" rx="6" fill="url(#so-cov)"/><rect x="586" y="436" width="22" height="570" rx="4" fill="#1d0709"/>'
+      '<rect x="620" y="456" width="360" height="530" rx="3" fill="none" stroke="url(#so-gold)" stroke-width="3"/><rect x="632" y="468" width="336" height="506" rx="2" fill="none" stroke="url(#so-gold)" stroke-width="1" opacity=".7"/>'
+      '<circle cx="800" cy="600" r="64" fill="none" stroke="url(#so-gold)" stroke-width="2"/><circle cx="800" cy="600" r="50" fill="none" stroke="url(#so-gold)" stroke-width="1" opacity=".6"/>'
+      '<path d="M800 556 L800 644 M756 600 L844 600 M769 569 L831 631 M831 569 L769 631" stroke="url(#so-gold)" stroke-width="1.5" opacity=".8"/>'
+      '<text x="800" y="770" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="54" letter-spacing="5" fill="url(#so-gold)">SOURCES</text>'
+      '<path d="M690 800 H910" stroke="url(#so-gold)" stroke-width="1.5"/><text x="800" y="846" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="26" fill="#e9cf91">The master list</text>'
+      '<text x="800" y="940" text-anchor="middle" font-family="Public Sans,system-ui,sans-serif" font-size="17" letter-spacing="5" fill="#c79a45" opacity=".9">SHAE STOVELL</text></g>'
+      # hands over the book
+      '<g class="so-hands" fill="#0a0a0d"><path d="M566 560 q-8 60 6 110 q10 20 28 10 l8 -100 q-6 -24 -22 -30 q-14 0 -20 10z"/><path d="M1034 560 q8 60 -6 110 q-10 20 -28 10 l-8 -100 q6 -24 22 -30 q14 0 20 10z"/></g></g></a></svg>')
+
 def subset_fonts(text):
     """Subset the two families to the characters the page uses."""
     FONTS.mkdir(exist_ok=True)
@@ -293,6 +341,8 @@ def main():
 <div class="wk-row" id="guide" data-nav="nfc">
 <a class="card guide" href="{E(g["url"])}"><img src="{g["src"]}" width="600" height="852" alt="" loading="lazy" decoding="async"><span><img class="nfc-pos" src="{nfcpos}" width="640" height="632" alt="Where to hold the phone: near the top of the back on an iPhone (XR and later), the centre or top of the back on Android" loading="lazy" decoding="async"><span class="tag">Free guide</span><h3>{E(g["title"])}</h3><p class="muted">{E(g["line"])}</p><span class="btn">Read the guide</span></span></a>
 <div class="making"><p>In the making</p>{making}</div></div></div></section>
+
+<section class="sources" id="sources-door" data-night="1" aria-labelledby="so-h"><div class="wrap so-wrap"><div class="so-copy"><h2 id="so-h">Check our work.</h2><p class="muted">Every tactic and pattern names where it came from. The whole list is open to anyone.</p><p><a class="btn" href="/sources">Open the sources list</a></p></div><div class="so-art">{sources_scene()}</div></div></section>
 
 {about}
 
