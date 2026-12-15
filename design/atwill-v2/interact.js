@@ -1,5 +1,5 @@
 // Interaction checks on the v2 preview (serve design/atwill-v2/preview at :8766): node design/atwill-v2/interact.js
-const {chromium}=require('playwright');const O='design/atwill-v2/shots/v3i/';const U='http://localhost:8766/atwill/being-managed-out.html';
+const {chromium}=require('playwright');const O=require('path').join(__dirname,'shots/v3i/');const U='http://localhost:8766/atwill/being-managed-out.html';
 (async()=>{const b=await chromium.launch();const log=(...a)=>console.log(...a);
 // 1 Keep a copy by keyboard, light phone
 let c=await b.newContext({viewport:{width:390,height:844}});let p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));
@@ -19,7 +19,12 @@ log('storage',await p.evaluate(()=>[localStorage.length,sessionStorage.length,do
 log('targets<44',await p.evaluate(()=>[...document.querySelectorAll('a,button,summary,input')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&r.height&&(r.height<44||r.width<44)&&getComputedStyle(e).display!=='inline'}).map(e=>e.className+':'+e.textContent.trim().slice(0,20)+':'+Math.round(e.getBoundingClientRect().height)).slice(0,15)));
 // 3 Discreet
 await p.locator('.st-read summary').click();await p.locator('.tray [data-discreet]').click();await p.waitForTimeout(300);
-log('discreet title',await p.title());await p.screenshot({path:O+'discreet.png'});await p.screenshot({path:O+'discreet-full.png',fullPage:true});
+log('discreet title',await p.title());
+// Discreet must be a plain, dull document in BOTH themes (FIX-LOG 28): grey ground, no typewriter
+for(const cs of ['light','dark']){const cx=await b.newContext({viewport:{width:390,height:844},colorScheme:cs});const q=await cx.newPage();await q.goto(U);
+ await q.locator('.st-read summary').click();await q.locator('.tray [data-discreet]').click();await q.waitForTimeout(300);
+ const r=await q.evaluate(()=>{const c=getComputedStyle(document.documentElement).backgroundColor.match(/\d+/g).map(Number);return{spread:Math.max(...c)-Math.min(...c),qf:getComputedStyle(document.querySelector('.q')).fontFamily}});
+ log('discreet plain '+cs+':',(r.spread<=12&&!/AWType/.test(r.qf))?'ok':'FAIL','bg spread',r.spread,'question font',r.qf.split(',')[0]);await cx.close()}await p.screenshot({path:O+'discreet.png'});await p.screenshot({path:O+'discreet-full.png',fullPage:true});
 // 4 Leave
 await p.locator('.bar .leave').click();await p.waitForTimeout(500);log('after leave',p.url());
 log('errors',errs);await c.close();

@@ -294,7 +294,7 @@ from `make-fonts.py`, 16–23 KB each.
 | Display face | safe grotesque | Bricolage Grotesque condensed, opsz 72, 800 |
 | Reading face | Newsreader/Georgia | Fraunces opsz 14, SOFT 0; WONK italic questions |
 | Headings | bigger + bold | Stamped header with a carbon-blue ghost offset; blue bar + canary mark on h2 |
-| Section containers | rounded cards | White sheet with one sheet showing beneath |
+| Section containers | rounded cards | Light: white original with a printed form header band (5px + 1px rules) on the yellow copy; dark: deep-blue inked sheet, canary edge and perforation; Contents parts are sheets too |
 | Links | underline only | Canary highlighter that draws in on hover |
 | Buttons | soft pill | Key with 3px hard shadow; presses down |
 | List markers | bullet | Blue slash tally; numbers only for real sequences |
@@ -308,8 +308,32 @@ from `make-fonts.py`, 16–23 KB each.
 | Search field | rounded input | Form line, italic hint, key button |
 | Footer | link strip | Receipt with a torn edge; red rule on the help line |
 | Drop cap / first line | none | Struck Fraunces 900 capital, canary offset |
-| Paper / ground | flat colour | Grain tile per theme |
+| Paper / ground | flat colour | Light: the canary copy is the desk (#ecd987); dark: the ultramarine carbon paper (#13228a) with a sheen; grain tile per theme |
 | Cover moment | gradient | Full-bleed carbon-pad art, title stamped over it |
 | Motion | fade-up everywhere | One strike; tray fan; press; drag physics; scroll-linked plates |
-| Dark theme | inverted greys | Carbon navy with its own canary and grain |
+| Dark theme | inverted greys | Designed as its own material: carbon-paper ultramarine desk, deep-blue sheets edged in canary with perforations, warm paper-white ink, canary bold lead-ins |
 | Discreet / print | ignored | Plain dull document: art, shadows, rotation, marks off |
+
+---
+
+## Round 4 (2026-12-15): direction A "Copy desk", owner pick
+
+Owner: "Why am I not seeing any unique styles fonts boxes or unique look? Why does the dark look generic? WTF keeps
+your checks allowing this?" Cause: the big surfaces (ground, containers, ink) were stock in both themes; the checks
+measured breakage and paperwork, never surfaces. New guard `scripts/design-generic-check.mjs` failed the round-3 build
+10 times. Two full-surface comps (`comps-surface/`); owner picked A.
+
+Built into `skin.py` (tokens, not overrides):
+- Light: canary copy desk, white originals with a printed form header band, carbon-blue ink (#1b2780) for all text.
+- Dark: ultramarine carbon desk with a sheen, deep-blue sheets (#0b1458) edged in canary with perforations, warm
+  ink (#f4ecd0), canary accent; bold lead-ins in canary ink (a marker band read as a link underline).
+- Type: the reader's own question and the cover line in Special Elite (typewriter, Apache 2.0), preloaded.
+- Contents: each Part on its own sheet (the generic check found a bare list on the desk).
+- Discreet: now a deliberate plain grey document in both themes (dark had stayed vivid blue).
+
+Checks on the final build: generic check PASS (cover, chapter, contents, safety; light and dark); axe WCAG 2.2 AA
+clean on 6 pages x 2 themes; fault check PASS; interactions unchanged (Leave first, about:blank, storage 0, Discreet
+title "Reading", no-JS weather.gov, Keep a copy keyboard and drag, 200% zoom no overflow); throttled LCP 0.95-1.66 s,
+CLS <= 0.001, fonts 149-167 KB. Screenshots read: phone light/dark (cover, chapter x2, safety, longest page),
+desktop light/dark (cover, chapter), Discreet light/dark.
+Open: the dark cover photograph sits on a black desk, not the blue carbon; new art would need credits (ask first).

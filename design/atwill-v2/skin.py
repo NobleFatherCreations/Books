@@ -42,14 +42,17 @@ BOOK = {
 # ---------------------------------------------------------------- colour (every text pair AA in both themes; DESIGN-STATE.md)
 # bg = the desk/page, sheet = a top sheet, carbon = the copy you keep, canary = the second sheet (the stub, the summary),
 # acc = carbon-blue ink, ghost = the struck offset under titles, safe = the one safety red.
-LIGHT = {"bg": "#f3f4ef", "sheet": "#ffffff", "fg": "#16181f", "fg2": "#50566a", "line": "#cdd1c7", "acc": "#1e3bb8",
-         "on-acc": "#ffffff", "carbon": "#e3e8fa", "carbon-line": "#b3bfec", "canary": "#f2df72", "canary-soft": "#fbf3c8",
-         "on-canary": "#16181f", "ghost": "rgba(30,59,184,.30)", "safe": "#b3261e", "safebg": "#fbeceb", "leave": "#b3261e",
-         "leave-h": "#921d17", "grey": "#d9dbd6"}
-DARK = {"bg": "#121833", "sheet": "#1a2245", "fg": "#e7e9f3", "fg2": "#a9b0c8", "line": "#2e3866", "acc": "#97a9ff",
-        "on-acc": "#121833", "carbon": "#1f2a5c", "carbon-line": "#3a4a8c", "canary": "#e3cf63", "canary-soft": "#272c4a",
-        "on-canary": "#121833", "ghost": "rgba(151,169,255,.30)", "safe": "#ff8a80", "safebg": "#2d1a26", "leave": "#c2372e",
-        "leave-h": "#a82e26", "grey": "#3a405a"}
+# Direction A, "Copy desk" (owner pick 2026-12-15). Light: the canary copy is the desk, white originals lie on it,
+# everything is typed in carbon-blue ink. Dark: the carbon paper itself (ultramarine) is the desk; the originals are
+# deep-blue inked sheets edged in canary; the ink is warm paper white. Neither theme is an inversion of the other.
+LIGHT = {"bg": "#ecd987", "sheet": "#fffdf4", "fg": "#1b2780", "fg2": "#3d4688", "line": "#b9a65a", "acc": "#1e3bb8",
+         "on-acc": "#ffffff", "carbon": "#e3e8fa", "carbon-line": "#b3bfec", "canary": "#f7e68c", "canary-soft": "#fff6c9",
+         "on-canary": "#141a55", "ghost": "rgba(27,39,128,.28)", "safe": "#b3261e", "safebg": "#fbeceb", "leave": "#b3261e",
+         "leave-h": "#921d17", "grey": "#d9d2b0"}
+DARK = {"bg": "#13228a", "sheet": "#0b1458", "fg": "#f4ecd0", "fg2": "#d6cfae", "line": "#3a50c4", "acc": "#ffe27a",
+        "on-acc": "#0b1458", "carbon": "#1a2c9e", "carbon-line": "#4a5fd0", "canary": "#e8d26a", "canary-soft": "#16247a",
+        "on-canary": "#0b1458", "ghost": "rgba(4,8,44,.7)", "safe": "#ffb4ab", "safebg": "#3a1030", "leave": "#c2372e",
+        "leave-h": "#a82e26", "grey": "#2a3a9a"}
 
 CRISIS = {"if-youre-not-safe-at-work"}                                  # no byline, no share line, no plate
 TEL_PAGES = {"if-youre-not-safe-at-work", "where-to-check", "where-are-you-right-now", "legal-advice-with-no-money",
@@ -58,8 +61,9 @@ TEL_PAGES = {"if-youre-not-safe-at-work", "where-to-check", "where-are-you-right
 # ---------------------------------------------------------------- fonts and plates (copied into the build, never fetched)
 HERE = _Path(__file__).parent
 # FACE display = Bricolage Grotesque (condensed, opsz 72): stamped form headers
-# FACE reading = Fraunces (opsz 14, SOFT 0): the body text; its WONK italic carries the reader's questions
-FONT_FILES = ["awdisp-800", "awsans-650", "awsans-800", "awserif-400", "awserif-400i", "awserif-600", "awserif-900", "awglyph"]
+# FACE reading = Fraunces (opsz 14, SOFT 0): the body text
+# FACE questions = Special Elite (typewriter): the reader's own words, typed onto the form
+FONT_FILES = ["awdisp-800", "awsans-650", "awsans-800", "awserif-400", "awserif-400i", "awserif-600", "awserif-900", "awglyph", "awtype-400"]
 ART_FILES = sorted(p.name for p in (HERE / "art").glob("*.*"))
 
 
@@ -88,10 +92,11 @@ FONTS = "".join([
     _face("AWSans", "400 700", "normal", "awsans-650"), _face("AWSans", "750 900", "normal", "awsans-800"),
     _face("AWSerif", "300 500", "normal", "awserif-400"), _face("AWSerif", "550 700", "normal", "awserif-600"),
     _face("AWSerif", "800 900", "normal", "awserif-900"), _face("AWSerif", "300 700", "italic", "awserif-400i"),
+    _face("AWType", "400", "normal", "awtype-400"),
     # the glyphs neither family draws (the engine's "→" and the "▸" marker), from Spectral, by range only
     _face("AWGlyph", "300 900", "normal", "awglyph", "U+2192,U+25B8"),
 ])
-PRELOAD = ["awdisp-800", "awserif-400", "awserif-400i"]
+PRELOAD = ["awdisp-800", "awserif-400", "awtype-400"]
 
 # ---------------------------------------------------------------- icons: drawn for this book, office things (24px grid, 2px stroke)
 _LIFE = '<path d="M6.5 3.5h3l1.6 4.2-2.2 1.4a11 11 0 0 0 5.9 5.9l1.4-2.2 4.2 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/>'  # Help: the handset
@@ -145,7 +150,7 @@ body::after{content:"";position:fixed;left:0;right:0;bottom:0;z-index:8990;point
 .stub{position:fixed;z-index:9000;right:8px;left:112px;bottom:calc(8px + env(safe-area-inset-bottom));height:var(--stub-h);display:flex;align-items:stretch;
 color:var(--on-canary);isolation:isolate}
 /* the paper and its perforation sit on a layer of their own, so the mask never clips the tray above the stub */
-.stub::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--canary);
+.stub::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--canary);box-shadow:inset 0 0 0 1px rgba(20,26,85,.35);
 -webkit-mask:radial-gradient(circle at 0 6px,transparent 3.2px,#000 3.6px) 0 0/100% 12px repeat-y;mask:radial-gradient(circle at 0 6px,transparent 3.2px,#000 3.6px) 0 0/100% 12px repeat-y}
 .stub>a,.stub>details>summary{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:44px;padding:6px 2px 4px;
 color:var(--on-canary);text-decoration:none;font:650 .8125rem/1 var(--sans);letter-spacing:.005em;cursor:pointer;list-style:none}
@@ -191,7 +196,7 @@ transition:none!important;font:900 13px/1 var(--sans)!important;letter-spacing:.
 .loc a:hover{text-decoration:underline}
 h1{font:900 clamp(3rem,1.6rem + 6vw,5.75rem)/.9 var(--disp);letter-spacing:-.005em;margin:0 0 16px;color:var(--fg);text-wrap:balance;
 text-shadow:.045em .05em 0 var(--ghost);overflow-wrap:break-word;hyphens:manual}
-.q{margin:0;font:italic 400 1.25rem/1.45 var(--body);color:var(--fg);max-width:34rem}
+.q{margin:0;font:400 1.22rem/1.45 'AWType',var(--body);letter-spacing:-.01em;color:var(--fg);max-width:34rem}
 .by{color:var(--fg2)!important;font:400 .9375rem/1.5 var(--body)!important;margin:14px 0 0!important;display:flex;flex-wrap:wrap;column-gap:18px}
 .by a{color:var(--fg)!important}
 .hrow{margin:12px 0 0!important}.sky:has(.hrow){padding-bottom:0}
@@ -362,6 +367,9 @@ body{background:transparent}.sky,.hero,footer{background:transparent}
 body::after{background:linear-gradient(to top,var(--bg) 78%,transparent)}
 article .aw-sec{position:relative;margin:2.75rem -8px 0;padding:8px 16px 22px;background:var(--sheet);border:1px solid var(--line);
 box-shadow:5px 5px 0 -1px var(--sheet),5px 5px 0 0 var(--line)}
+article .aw-sec,.short{background-image:linear-gradient(var(--fg),var(--fg)),linear-gradient(var(--fg),var(--fg));background-size:100% 5px,100% 1px;background-position:0 0,0 9px;background-repeat:no-repeat}
+@media (prefers-color-scheme:light){article .aw-sec,.short{border-color:rgba(27,39,128,.3);box-shadow:7px 7px 0 -1px #f9f1d0,7px 7px 0 0 rgba(27,39,128,.38)}}
+@media (prefers-color-scheme:dark){html{background-color:#13228a}body{background:linear-gradient(165deg,rgba(40,64,200,.45),transparent 45%,rgba(4,10,60,.35))}article .aw-sec,.short{border:0;box-shadow:7px 7px 0 -1px var(--sheet),7px 7px 0 0 var(--canary);background-image:radial-gradient(circle,var(--bg) 2.5px,transparent 3px);background-size:14px 14px;background-position:3px -7px;background-repeat:repeat-x}article .blk-summary{background:var(--canary-soft)}}
 @media (min-width:700px){article .aw-sec{margin:3.25rem -28px 0;padding:12px 28px 28px}}
 article .aw-sec>h2{margin-top:.9em}
 article .aw-sec>h2::before{content:"";display:block;width:36px;height:5px;margin:0 0 14px;background:var(--acc);box-shadow:4px 4px 0 var(--canary)}
@@ -372,7 +380,7 @@ article:not(.aw-plain)>.blk-summary+p::first-letter{float:left;font:900 3.7em/.7
 /* bold lead-ins: a highlighter pass */
 article li>strong:first-child,article p>strong:first-child:not(.dv-l){background:linear-gradient(100deg,transparent 0 .2em,var(--hl) .3em calc(100% - .3em),transparent calc(100% - .15em)) 0 72%/100% 46% no-repeat;
 -webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .15em;margin:0 -.15em}
-:root{--hl:rgba(242,223,114,.75)}@media (prefers-color-scheme:dark){:root{--hl:rgba(227,207,99,.42)}article li>strong:first-child,article p>strong:first-child:not(.dv-l){background-position:0 96%;background-size:100% 26%}}
+:root{--hl:rgba(242,223,114,.75)}@media (prefers-color-scheme:dark){:root{--hl:rgba(227,207,99,.42)}article li>strong:first-child,article p>strong:first-child:not(.dv-l){background:none;color:var(--acc)}}
 /* messages to send: a folded corner */
 article blockquote{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);box-shadow:none;border-left:5px solid var(--acc);position:relative}
 article blockquote::before{content:"";position:absolute;right:0;top:0;width:22px;height:22px;background:linear-gradient(225deg,transparent 50%,var(--carbon-line) 50%)}
@@ -390,7 +398,7 @@ footer .wrap{background:var(--sheet);padding:28px 20px 24px;max-width:calc(var(-
 footer .help{border-left:4px solid var(--safe);padding:6px 0 6px 12px;color:var(--fg)}
 /* the stub on a wide screen: a tear-off, not a toolbar */
 @media (min-width:900px){.stub{right:auto;width:440px}}
-html:has([data-discreet][aria-pressed=true]){background-image:none;--hl:transparent}
+html:has([data-discreet][aria-pressed=true]){background-image:none;--hl:transparent}html:has([data-discreet][aria-pressed=true]){--bg:#ffffff;--sheet:#ffffff;--fg:#222222;--fg2:#555555;--line:#dddddd;--acc:#2a4f8f;--on-acc:#fff;--carbon:#f2f2f2;--carbon-line:#ccc;--canary:#eeeeee;--canary-soft:#f6f6f6;--on-canary:#222;--ghost:transparent;--grey:#ddd;background-color:#fff}@media (prefers-color-scheme:dark){html:has([data-discreet][aria-pressed=true]){--bg:#1e1e1e;--sheet:#1e1e1e;--fg:#dddddd;--fg2:#aaaaaa;--line:#3a3a3a;--acc:#9db4d6;--on-acc:#1e1e1e;--carbon:#2a2a2a;--carbon-line:#444;--canary:#333333;--canary-soft:#262626;--on-canary:#dddddd;--grey:#3a3a3a;background-color:#1e1e1e}}html:has([data-discreet][aria-pressed=true]) body{background:none}html:has([data-discreet][aria-pressed=true]) :is(article .aw-sec,.short,.path>li){background-image:none!important;border:0!important;box-shadow:none!important}html:has([data-discreet][aria-pressed=true]) :is(.q,.hero .sub){font-family:var(--body)}html:has([data-discreet][aria-pressed=true]) .stub::before{box-shadow:none}
 html:has([data-discreet][aria-pressed=true]) :is(article .aw-sec,footer .wrap){box-shadow:none!important;-webkit-mask:none;mask:none}
 html:has([data-discreet][aria-pressed=true]) article .aw-sec>h2::before{display:none}
 html:has([data-discreet][aria-pressed=true]) :is(.aw-b,.dv-copy,form.find button,footer .disc){box-shadow:none!important}
@@ -448,7 +456,7 @@ COVER_CSS = """
 .hero .in{position:relative;z-index:1;width:100%;max-width:calc(var(--col) + 40px);margin:0 auto;padding:64px 20px 24px}
 .hero .in::after{display:none}
 .hero h1{font-size:clamp(5.25rem,3rem + 10vw,11rem);line-height:.86;letter-spacing:-.01em;margin:0 0 .2em;text-shadow:.04em .045em 0 var(--ghost)}
-.hero .sub{font:italic 400 1.3rem/1.35 var(--body);color:var(--fg);margin:0;max-width:20rem}
+.hero .sub{font:400 1.3rem/1.35 'AWType',var(--body);color:var(--fg);margin:0;max-width:20rem}
 @media (max-width:899px){.hero{min-height:0}.plate-hero{position:static;order:2}.plate-hero img{height:auto;aspect-ratio:4/3;object-position:50% 72%}.hero .in{padding:32px 20px 20px}}
 @media (min-width:900px){.hero{min-height:min(86vh,56.25vw)}.plate-hero img{object-position:100% 50%}
 .hero .in{max-width:1240px;padding:15vh 48px 48px}body:has(.hero) .bar .home{max-width:1240px;padding-left:48px}.hero .sub{font-size:1.6rem;max-width:26rem}}
@@ -470,7 +478,7 @@ details.more{margin-top:10px}details.more summary{cursor:pointer;min-height:48px
 form.find{display:flex;gap:0}
 form.find{gap:12px;align-items:flex-end}form.find input{flex:1;min-width:0;min-height:52px;padding:0 4px;border-radius:0;border:0;border-bottom:2px solid var(--fg);background:transparent;color:var(--fg);font:italic 1.125rem var(--body)}
 form.find button{min-height:52px;padding:0 20px;border-radius:0;border:2px solid var(--fg);background:var(--fg);color:var(--bg);font:800 1rem var(--sans);cursor:pointer}
-.path{list-style:none;margin:0;padding:0}.path>li{margin:0 0 44px}
+.path{list-style:none;margin:0;padding:0}.path>li{margin:0 -8px 44px;padding:20px 16px 8px;background:var(--sheet);border:1px solid var(--line);background-image:linear-gradient(var(--fg),var(--fg)),linear-gradient(var(--fg),var(--fg));background-size:100% 5px,100% 1px;background-position:0 0,0 9px;background-repeat:no-repeat}@media (prefers-color-scheme:light){.path>li{border-color:rgba(27,39,128,.3);box-shadow:7px 7px 0 -1px #f9f1d0,7px 7px 0 0 rgba(27,39,128,.38)}}@media (prefers-color-scheme:dark){.path>li{border:0;box-shadow:7px 7px 0 -1px var(--sheet),7px 7px 0 0 var(--canary);background-image:radial-gradient(circle,var(--bg) 2.5px,transparent 3px);background-size:14px 14px;background-position:3px -7px;background-repeat:repeat-x}}@media (min-width:700px){.path>li{margin:0 -28px 52px;padding:24px 28px 12px}}
 .path h3{display:flex;align-items:baseline;gap:12px;font:900 1.5rem/1.1 var(--disp);letter-spacing:-.02em;margin:0;padding:0 0 10px;border-bottom:3px solid var(--fg)}
 .path h3 small{flex:none;font:800 .8125rem/1 var(--sans);color:var(--acc);border:2px solid var(--acc);padding:5px 7px 4px;transform:rotate(-4deg);letter-spacing:.04em}
 .path ol{list-style:none;margin:0;padding:0;counter-reset:c}.path ol li{counter-increment:c;border-bottom:1px solid var(--line)}

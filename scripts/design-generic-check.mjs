@@ -76,8 +76,14 @@ for (const [ui, url] of urls.entries()) {
     }
     await p.close();
     const total = [...counts.values()].reduce((a, c) => a + c, 0);
-    const top = [...counts.entries()].sort((a, c) => c[1] - a[1]).slice(0, 3)
-      .map(([k, v]) => { const rgb = k.split(',').map(n => n * 8 + 4); return { rgb, lab: oklab(rgb), share: v / total }; });
+    // merge buckets closer than 0.035 in OKLab (one gradient ground is one surface), then take the three largest
+    const merged = [];
+    for (const [k, v] of [...counts.entries()].sort((a, c) => c[1] - a[1])) {
+      const rgb = k.split(',').map(n => n * 8 + 4), lab = oklab(rgb);
+      const hit = merged.find(m => dist(m.lab, lab) < 0.035);
+      if (hit) hit.share += v / total; else merged.push({ rgb, lab, share: v / total });
+    }
+    const top = merged.sort((a, c) => c.share - a.share).slice(0, 3);
     const tag = `${url.replace(/^https?:\/\/[^/]+/, '')} ${theme}`;
     const say = (ok, id, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${id} ${tag}: ${msg}`); if (!ok) fails++; };
     console.log(`     ${tag}: top surfaces ` + top.map(t => `${hex(t.rgb)} ${(t.share * 100).toFixed(0)}% C=${t.lab[3].toFixed(3)}`).join(', '));
