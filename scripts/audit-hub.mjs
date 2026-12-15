@@ -174,10 +174,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
   // ---------- Quick-Exit ----------
   // (a) the request to Google is held open so we can read the page the instant it starts leaving; (b) a normal fast exit, then Back
   for (const how of ['Escape key', 'tap']) {
-    { const { ctx } = await openCtx(browser, VPS[0]); let asked = ''; await ctx.route(/^https:\/\/www\.google\.com\//, (r) => { asked = r.request().url(); /* held open: never answered */ });
-      const p = await ctx.newPage(); await p.goto(U + '/'); await wait(p, 2500); const act = how === 'tap' ? p.click('#dock .leave', { noWaitAfter: true, timeout: 4000 }) : p.keyboard.press('Escape'); await wait(p, 500);
-      const mid = await p.evaluate(() => ({ t: document.title, v: document.documentElement.style.visibility, url: location.href })); await act.catch(() => {});
-      ok(`Quick-Exit by ${how}: title + screen hidden the instant it starts, request goes to Google`, mid.t === '' && mid.v === 'hidden' && /google\.com/.test(asked), `${JSON.stringify({ t: mid.t, v: mid.v })} -> ${asked.slice(0, 44)}`); await ctx.unrouteAll({ behavior: 'ignoreErrors' }).catch(() => {}); await Promise.race([ctx.close().catch(() => {}), new Promise((z) => setTimeout(z, 4000))]); }
+    { const { ctx } = await openCtx(browser, VPS[0]); let asked = '', mid = { t: 'never', v: 'never' }; const p = await ctx.newPage();
+      // the instant the page asks for Google, read the page that is leaving (route handlers run while it is still alive)
+      await ctx.route(/^https:\/\/www\.google\.com\//, async (r) => { asked = r.request().url(); mid = await p.evaluate(() => ({ t: document.title, v: document.documentElement.style.visibility })).catch((e) => ({ t: 'err', v: String(e).slice(0, 40) })); await r.fulfill({ status: 200, contentType: 'text/html', body: '<title>g</title>' }); });
+      await p.goto(U + '/'); await wait(p, 2500); if (how === 'tap') await p.click('#dock .leave'); else await p.keyboard.press('Escape'); await wait(p, 1200);
+      ok(`Quick-Exit by ${how}: title + screen hidden before the request to Google leaves`, mid.t === '' && mid.v === 'hidden' && /google\.com/.test(asked), `${JSON.stringify(mid)} -> ${asked.slice(0, 44)}`); await ctx.close(); }
     { const { ctx } = await openCtx(browser, VPS[0]); await ctx.route(/^https:\/\/www\.google\.com\//, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: '<title>g</title>' }));
       const p = await ctx.newPage(); await p.goto(U + '/'); await wait(p, 2500); if (how === 'tap') await p.click('#dock .leave'); else await p.keyboard.press('Escape'); await wait(p, 800);
       const at = p.url(); await p.goBack().catch(() => {}); await wait(p, 400);
