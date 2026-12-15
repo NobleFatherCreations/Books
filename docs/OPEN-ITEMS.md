@@ -3,6 +3,10 @@
 **Readable per-book version, in priority order: `docs/FINAL-FIX-PLAN.md`.** The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
 branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live page was byte-checked.
 
+## Live vs repo, checked 15 Dec (`node scripts/verify-deployed.mjs` from this branch)
+A report said 11 projects had live edits the repo lacked (e.g. a Freyd sentence on Feminine). From the current branch that is not so: every book is identical to live (19 in sync), Feminine's live front page is byte-identical to `library/feminine/index.html`, Freyd included. The report came from a different, older checkout (it named /home/user/Wookbook, which is not in this container). Before trusting a drift report: `git fetch && git status -sb` and check the branch is current.
+Real gaps: music and repair = repo ahead (not deployed); hub = only Netlify's rewrite of the feedback form tag; portals (/portals) and seals (served at /press) = repo has the shared menu fix not yet deployed; fractal-entertainment = unpublished draft; reaction map = capture is older than live.
+
 ## Share cards, sources, links, SEO (14 Dec, second pass) — built, NOT deployed
 
 Done in the repo (each needs "deploy <book>" to reach readers):
