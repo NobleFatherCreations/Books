@@ -498,36 +498,32 @@
     const parts = [{ t: 'Every book here is free. You owe ' }, { a: 'us nothing', b: 'it to yourself' }, { t: '. Read ' }, { a: 'at your own pace', b: 'before it’s too late' }, { t: '.' }];
     line.setAttribute('aria-label', label); line.setAttribute('role', 'text');
     line.innerHTML = parts.map(p => p.t ? `<span class="nt" aria-hidden="true">${p.t}</span>` : `<span class="ns" aria-hidden="true"><span class="na">${p.a}</span><span class="nb">${p.b}</span></span>`).join('');
-    const slots = $$('.ns', line); btn.hidden = false;
+    const slots = $$('.ns', line); btn.removeAttribute('aria-hidden'); btn.removeAttribute('tabindex'); btn.classList.add('on');
     const mm = gsap.timeline({ paused: true });
-    gsap.set($$('.nb', line), { autoAlpha: 0, yPercent: 55, filter: 'blur(8px)' });
-    slots.forEach(s => { s._wa = $('.na', s).offsetWidth; s._wb = $('.nb', s).offsetWidth; gsap.set(s, { width: s._wa }); });
+    gsap.set($$('.nb', line), { autoAlpha: 0, yPercent: 55 });
+    const meas = () => slots.forEach(s => { s.style.width = ''; s.style.width = Math.ceil(Math.max($('.na', s).offsetWidth, $('.nb', s).offsetWidth)) + 'px'; }); meas();
     const rise = (s, at) => { const a = $('.na', s), b = $('.nb', s);
-      mm.to(a, { autoAlpha: 0, yPercent: -55, filter: 'blur(8px)', duration: .9, ease: 'power3.inOut' }, at)
-        .to(b, { autoAlpha: 1, yPercent: 0, filter: 'blur(0px)', duration: 1.1, ease: 'expo.out' }, at + .35)
-        .to(s, { width: () => s._wb, duration: 1, ease: 'power3.inOut' }, at)
-        .fromTo(s, { '--ink': 0 }, { '--ink': 1, duration: .5, ease: 'power2.out' }, at + .3)
-        .to(s, { '--ink': 0, duration: 1.4, ease: 'power2.inOut' }, at + .9); };
+      mm.to(a, { autoAlpha: 0, yPercent: -55, duration: .9, ease: 'power3.inOut' }, at)
+        .to(b, { autoAlpha: 1, yPercent: 0, duration: 1.1, ease: 'expo.out' }, at + .35); };
     rise(slots[0], 0); rise(slots[1], 2.6);
     mm.call(() => { btn.classList.add('is-ready'); }, null, 4.6);
-    const meas = () => slots.forEach(s => { s._wa = $('.na', s).offsetWidth; s._wb = $('.nb', s).offsetWidth; });
-    const t0 = gsap.delayedCall(2, () => { meas(); mm.invalidate(); mm.play(0); });
-    (document.fonts && document.fonts.ready || Promise.resolve()).then(() => { if (!mm.progress()) { meas(); slots.forEach(s => gsap.set(s, { width: s._wa })); } });
+    const t0 = gsap.delayedCall(2, () => { mm.play(0); });
+    (document.fonts && document.fonts.ready || Promise.resolve()).then(() => { if (!mm.progress()) meas(); });
     let marked = false;
     const mark = on => { marked = on; line.classList.toggle('is-marked', on); btn.setAttribute('aria-pressed', String(on));
       btn.textContent = on ? 'Hide the marks' : 'Notice what changed';
-      if (on) { slots.forEach(s => gsap.set(s, { width: 'auto' }));
-        gsap.set($$('.na,.nb', line), { autoAlpha: 1, yPercent: 0, filter: 'blur(0px)' });
+      if (on) { slots.forEach(s => { s.style.width = 'auto'; });
+        gsap.set($$('.na,.nb', line), { autoAlpha: 1, yPercent: 0 });
         gsap.fromTo($$('.na', line), { '--strike': 0 }, { '--strike': 1, duration: .8, stagger: .5, ease: 'power3.inOut' });
         gsap.fromTo($$('.nb', line), { '--under': 0 }, { '--under': 1, duration: .8, stagger: .5, delay: .4, ease: 'power3.inOut' });
         gsap.fromTo(doors, { '--flare': 0 }, { '--flare': 1, duration: 1.2, ease: 'power2.out', yoyo: true, repeat: 1 });
         note.hidden = false; note.textContent = 'Two lines changed while you read, and nothing announced it. Pressure rarely does. The books teach you to see it.';
         gsap.fromTo(note, { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: .9, ease: 'expo.out', delay: .9 });
       } else { gsap.set($$('.na', line), { autoAlpha: 0, '--strike': 0 }); gsap.set($$('.nb', line), { autoAlpha: 1, '--under': 0 });
-        slots.forEach(s => gsap.set(s, { width: s._wb })); note.hidden = true; } };
+        meas(); note.hidden = true; } };
     const click = () => { mm.progress(1); t0.kill(); mark(!marked); };
     btn.addEventListener('click', click);
-    return () => { t0.kill(); mm.kill(); btn.removeEventListener('click', click); line.innerHTML = html0; line.removeAttribute('aria-label'); line.removeAttribute('role'); btn.hidden = true; note.hidden = true; line.classList.remove('is-marked'); };
+    return () => { t0.kill(); mm.kill(); btn.removeEventListener('click', click); line.innerHTML = html0; line.removeAttribute('aria-label'); line.removeAttribute('role'); btn.setAttribute('aria-hidden', 'true'); btn.tabIndex = -1; btn.classList.remove('on'); note.hidden = true; line.classList.remove('is-marked'); };
   }
 
   function peek() {

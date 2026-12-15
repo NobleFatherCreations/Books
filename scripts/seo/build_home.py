@@ -248,7 +248,7 @@ def main():
 <div class="ribbon" aria-hidden="true"><div class="ribbon-track">{ribbon}</div></div>
 <main id="main">
 <section class="doors" id="welcome" aria-labelledby="welcome-title"><span class="anchor" id="top"></span><div class="wrap">
-<div class="doors-head"><p class="eyebrow">Shae Stovell</p><h1 id="welcome-title">Noble Father Creations</h1><p class="tagline">Worn in the light. <span>Alive in the dark.</span></p><div class="notice" id="notice"><p class="notice-line" id="notice-line">Every book here is free. You owe us nothing. Read at your own pace.</p><button class="notice-btn" id="notice-btn" type="button" hidden>Notice what changed</button><p class="notice-note" id="notice-note" aria-live="polite" hidden></p></div><p class="doors-cta"><a class="btn solid" href="#start-here">Start here</a></p></div>
+<div class="doors-head"><p class="eyebrow">Shae Stovell</p><h1 id="welcome-title">Noble Father Creations</h1><p class="tagline">Worn in the light. <span>Alive in the dark.</span></p><div class="notice" id="notice"><p class="notice-line" id="notice-line">Every book here is free. You owe us nothing. Read at your own pace.</p><button class="notice-btn" id="notice-btn" type="button" tabindex="-1" aria-hidden="true">Notice what changed</button><p class="notice-note" id="notice-note" aria-live="polite" hidden></p></div><p class="doors-cta"><a class="btn solid" href="#start-here">Start here</a></p></div>
 <nav class="door-grid" aria-label="Where to go">{door_tiles}</nav>
 <div class="deck" aria-hidden="true">{deck}</div></div></section>
 <section class="hero" id="start-here" data-nav="books"><div class="wrap"><div>
@@ -343,6 +343,7 @@ def main():
 {(SRC / "favicon.html").read_text()}
 <link rel="preload" href="/f/gloock-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/f/fraunces-var-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/f/fraunces-var-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{first["imgLg"]}" as="image">
 <style>{fontcss}{(SRC / "home.css").read_text()}</style>
 <style id="nf-chrome-css">{chrome_css}</style>
