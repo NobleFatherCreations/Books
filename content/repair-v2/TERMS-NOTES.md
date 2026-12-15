@@ -143,3 +143,8 @@ Writers append each named idea, its originator and year, with the source. These 
 - **DARVO**: Jennifer J. Freyd, 1997 (re-checked on her page today: "introduced the term ... near the end of a 1997 publication"). https://www.jjfreyd.com/darvo (for-the-person-who-was-hurt)
 - **Weaponized therapy speak**: Decoder page name only, linked; no originator claimed (for-the-person-who-was-hurt).
 - **Moral licensing**: named in what-this-book-might-have-wrong only as a claim the book dropped (Xiao and others 2024 replication found no consistent effect); not credited as a term the book uses. https://pmc.ncbi.nlm.nih.gov/articles/PMC12372676/
+
+### 00-start-a
+- **Shame versus guilt**: Helen Block Lewis, *Shame and Guilt in Neurosis*, 1971; tested by June Price Tangney and colleagues (review 2007). Already logged under 01-i-a; credited again at first use here. https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/ (when-the-shame-gets-dangerous)
+- Decoder page names only, linked, no originator checked: Intimidation, Rage as regulation (if-youre-about-to-hurt-someone); Fear installation, Emotional blackmail via self-harm threats (if-you-are-dangerous, when-the-shame-gets-dangerous); route: The shame spiral (when-the-shame-gets-dangerous).
+- No other coined terms introduced. The v4 card (where-are-you-right-now) reuses the book's own terms: the two exits, the relief test, the shield test, the honesty floor.

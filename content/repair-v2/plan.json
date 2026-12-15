@@ -191,7 +191,11 @@
    "title": "Where are you right now?",
    "minutes": 7,
    "keyword": "am I the problem in my relationship",
-   "keywords2": [],
+   "keywords2": [
+    "am I the toxic one in my relationship",
+    "I think I'm the abusive one",
+    "how to stop being abusive in a relationship"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
@@ -206,7 +210,11 @@
    "title": "If you’re about to hurt someone",
    "minutes": 7,
    "keyword": "I'm scared I'm going to hurt my wife",
-   "keywords2": [],
+   "keywords2": [
+    "how to stop myself from hitting my partner",
+    "I'm afraid I'll hurt my girlfriend",
+    "what to do when you're about to lose control"
+   ],
    "decoder": [
     "rage-as-regulation",
     "intimidation"
@@ -224,10 +232,15 @@
    "title": "If you are dangerous",
    "minutes": 6,
    "keyword": "am I dangerous to my partner",
-   "keywords2": [],
+   "keywords2": [
+    "signs I'm dangerous to my partner",
+    "am I a danger to my wife",
+    "domestic violence danger signs"
+   ],
    "decoder": [
     "intimidation",
-    "fear-installation"
+    "fear-installation",
+    "emotional-blackmail-via-self-harm-threats"
    ],
    "heavy": true,
    "new": false,
@@ -242,8 +255,14 @@
    "title": "When the shame gets dangerous",
    "minutes": 7,
    "keyword": "I hate myself for how I treated my wife",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "I ruined my family I want to die",
+    "I hate myself for hurting my girlfriend",
+    "suicidal after domestic violence arrest"
+   ],
+   "decoder": [
+    "emotional-blackmail-via-self-harm-threats"
+   ],
    "heavy": true,
    "new": true,
    "status": "new",
