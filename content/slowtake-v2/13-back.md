@@ -239,7 +239,7 @@ Some words in this field get used loosely. In this book, each has one meaning:
 
 **Lichtenberg Financial Decision Rating Scale.** A structured interview about one specific money decision. Peter Lichtenberg and colleagues published it in 2015. [Capacity assessments](ch:capacity-assessments).
 
-**Institutional betrayal.** The harm done when an institution someone depends on fails to prevent abuse or to respond to it fairly. Carly Parnell Smith and Jennifer Freyd introduced the term in 2013. [The institution](ch:the-institution)
+**Institutional betrayal.** The harm done when an institution someone depends on fails to prevent abuse or to respond to it fairly. The psychologist Jennifer Freyd introduced the term in 2008, and set it out with Carly Parnitzke Smith in papers in 2013 and 2014. [The institution](ch:the-institution)
 
 **Long-term care ombudsman.** An advocate for people living in nursing homes and assisted living. A program of the federal Older Americans Act that began as a demonstration in 1972. [Nursing home complaints and the long-term care ombudsman](ch:care-home-complaints).
 

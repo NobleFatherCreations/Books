@@ -267,6 +267,8 @@ Where a book or paper made a term known but an earlier use may exist, it says th
 - **Emotional labor.** The sociologist Arlie Russell Hochschild, *The Managed Heart* (1983), about paid work. The book applies it to a household and says so. [What it was like on the other side](ch:what-it-was-like-on-the-other-side).
 - **Traumatic bonding.** Donald G. Dutton and Susan L. Painter (1981). [Why they stayed](ch:why-they-stayed).
 - **Chilling effect** (holding back complaints from a partner who has power over you). The communication researchers Roloff and Cloven (1990). [Who has stopped raising things with you](ch:who-has-stopped-raising-things-with-you).
+- **Emotional blackmail** and **FOG** (fear, obligation and guilt). The therapist Susan Forward, *Emotional Blackmail* (1997). [Threats, intimidation and violence](ch:threats-intimidation-and-violence), [When they leave](ch:when-they-leave).
+- **Parentification** (a child taking on a parent's emotional or practical job). Salvador Minuchin and colleagues introduced it in 1967, as credited by Lisa M. Hooper (2011). [The children who watched](ch:the-children-who-watched).
 - **Gender symmetry.** A debate, not a coinage: Murray Straus (2010) for symmetry, and R. P. Dobash, R. E. Dobash, M. Wilson and M. Daly, "the myth of sexual symmetry" (1992), against. [When your partner is also hurting you](ch:when-your-partner-is-also-hurting-you).
 
 ## How people explain what they did
@@ -281,6 +283,8 @@ Where a book or paper made a term known but an earlier use may exist, it says th
 - **Shame and guilt** as different feelings, one about the self and one about an act. The psychologist Helen Block Lewis (1971), tested by June Tangney and colleagues. [This book will not call you a monster](ch:this-book-will-not-call-you-a-monster).
 - **Male peer support.** The sociologist Walter DeKeseredy (1988), built around men and their male friends. [Telling the people in your life](ch:telling-the-people-in-your-life), [Work and friendships](ch:work-and-friendships).
 - **Abusive supervision.** The management researcher Bennett Tepper (2000). [Work and friendships](ch:work-and-friendships).
+- **Whataboutery** (answering a complaint with a complaint of your own). The Irish journalist John Healy used the word in his *Irish Times* column in February 1974, days after a reader, Sean O'Conaill, wrote in about "whatabouts". **Whataboutism** came later. [The sentences you use](ch:the-sentences-you-use).
+- **Tone policing** (answering how something was said instead of what was said). No coiner found. A 2015 comic by the artist Robot Hugs made it widely known. [Your own file](ch:your-own-file).
 - **Context collapse.** Alice Marwick and danah boyd wrote about it in 2011; first use not confirmed. [Being wrong in public](ch:being-wrong-in-public).
 
 ## Change, slips and help
@@ -309,7 +313,11 @@ Where a book or paper made a term known but an earlier use may exist, it says th
 
 ## Words with no single coiner
 
-**Hoovering**, **future faking**, **flying monkeys** and **walking on eggshells** are popular phrases. No originator could be documented, so none is credited. The Decoder's pages, such as [Hoovering](/playbook/hoovering-relief-bait), describe them from the other side.
+**Hoovering**, **future faking**, **flying monkeys** and **walking on eggshells** are popular phrases. No originator could be documented, so none is credited.
+
+The nearest named idea to future faking is the "unsolicited promise", one of the warning signs the security consultant Gavin de Becker set out in *The Gift of Fear* (1997).
+
+The Decoder's pages, such as [Hoovering](/playbook/hoovering-relief-bait), describe them from the other side.
 
 **Narcissistic personality disorder**, **borderline** and **antisocial personality disorder**, **ADHD** and **PTSD** are diagnoses in the American Psychiatric Association's manual, not coinages. [Am I a narcissist?](ch:am-i-a-narcissist) and [Whether you have a condition](ch:whether-you-have-a-condition) use them.
 
@@ -320,6 +328,11 @@ Email dapperdadnfc@gmail.com with the term and your source. Credits are checked 
 ## Sources
 
 - Evan Stark, *Coercive Control: How Men Entrap Women in Personal Life* (2007). Oxford University Press. Abstract, NCJ 218941: https://ojp.gov/ncjrs/virtual-library/abstracts/coercive-control-how-men-entrap-women-personal-life
+- Publishers Weekly, review of Susan Forward with Donna Frazier, *Emotional Blackmail: When the People in Your Life Use Fear, Obligation, and Guilt to Manipulate You* (1997). https://publishersweekly.com/9780060187576
+- Wikipedia, *Parentification*, citing L. M. Hooper, "Parentification", Encyclopedia of Adolescence (2011), for Minuchin et al. (1967). https://en.wikipedia.org/wiki/Parentification
+- Word Histories, *Whataboutery: the coinage of an Irish political term* (2018), on John Healy's column of 2 February 1974 and Sean O'Conaill's letter of 30 January 1974. https://wordhistories.net/2018/12/24/whataboutery-origin/
+- Wikipedia, *Tone policing*, citing Robot Hugs, "No, We Won't Calm Down: Tone Policing Is Just Another Way to Protect Privilege", Everyday Feminism (December 7, 2015). https://en.wikipedia.org/wiki/Tone_policing
+- Wikipedia, *The Gift of Fear* (Gavin de Becker, 1997), listing "the unsolicited promise" among its warning signs. https://en.wikipedia.org/wiki/The_Gift_of_Fear
 - Michael P. Johnson, *A Typology of Domestic Violence: Intimate Terrorism, Violent Resistance, and Situational Couple Violence* (2008). Northeastern University Press. https://muse.jhu.edu/book/15706
 - Domestic Abuse Intervention Programs, *The Development of the Power and Control and Equality Wheels*. The Duluth Model. https://www.theduluthmodel.org/wp-content/uploads/2017/03/The-Development-of-the-Power-and-Control.pdf
 - Domestic Abuse Intervention Programs, *FAQs about the Wheels*. The Duluth Model. https://www.theduluthmodel.org/wheels/faqs-about-the-wheel/

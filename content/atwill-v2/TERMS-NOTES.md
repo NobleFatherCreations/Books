@@ -54,7 +54,7 @@ Writers append each named idea, its originator and year, with the source. These 
 
 ## 03-iii-a
 
-- Institutional betrayal: Carly Parnitzke Smith and Jennifer J. Freyd, "Institutional betrayal", American Psychologist 69(6), 575-584 (2014). Freyd used the term earlier in her betrayal trauma work; the chapter credits the 2014 paper. https://pure.psu.edu/en/publications/institutional-betrayal/
+- Institutional betrayal: Carly Parnitzke Smith and Jennifer J. Freyd, "Institutional betrayal", American Psychologist 69(6), 575–587 (2014). Freyd used the term earlier in her betrayal trauma work; the chapter credits the 2014 paper. https://pure.psu.edu/en/publications/institutional-betrayal/
 - Weingarten rights: named after NLRB v. J. Weingarten, Inc., 420 U.S. 251 (1975). https://www.law.cornell.edu/supremecourt/text/420/251
 - TRAPs (training repayment agreement provisions): term as used in the CFPB's Issue Spotlight on employer-driven debt (July 2023); who coined it was not verified, so the chapter credits only the report's use. https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-consumer-risks-posed-by-employer-driven-debt/full-report/
 - Garden leave: statutory term in Massachusetts General Laws c.149, §24L ("garden leave clause"). Not credited to a person.
