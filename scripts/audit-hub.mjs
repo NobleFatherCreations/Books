@@ -14,6 +14,7 @@ export function resolve(p) { // -> {file} | {proxy} | null ; follows the same pr
   return null; }
 export async function serve() {
   const server = http.createServer((q, r) => { const p = q.url;
+    if (p.startsWith('/__qe')) { let b = ''; q.on('data', (c) => { b += c; }); q.on('end', () => { try { globalThis.__qe = JSON.parse(b); } catch (e) {} r.writeHead(204).end(); }); return; }
     if (p.startsWith('/api/visits')) return r.writeHead(200, { 'content-type': 'application/json' }).end('{"visits":48213}');
     const m = resolve(p); if (!m) return r.writeHead(404).end('nf'); if (m.proxy) return r.writeHead(200, { 'content-type': 'text/html' }).end('<title>proxied</title><h1>proxied</h1>');
     const f = m.file, ext = path.extname(f), s = fs.statSync(f), range = q.headers.range;
@@ -136,7 +137,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
     await p.goto(U + '/#feedback-title'); await wait(p, 500); ok(`[${T}] #feedback-title opens the note form`, await p.evaluate(() => document.querySelector('#feedback-more').open));
     await p.goto(U + '/#shelf-work'); await wait(p, 800); ok(`[${T}] #shelf-work lands on a visible shelf`, await p.evaluate(() => { const r = document.querySelector('#shelf-work').getBoundingClientRect(); return !document.querySelector('#shelf-work').hidden && r.height > 0 && r.top < innerHeight; }));
     // About text parity: every word of the original is still in the page
-    await p.goto(U + '/'); await wait(p, 800); await p.evaluate(() => { document.querySelector('#about-more').open = true; document.querySelector('#about').scrollIntoView(); }); await wait(p, 500);
+    await p.goto(U + '/'); await wait(p, 800); await p.evaluate(() => { document.querySelector('#about-more').open = true; document.querySelector('#about').scrollIntoView({ behavior: 'instant' }); }); await wait(p, 500);
     const aw = await p.evaluate(() => document.querySelector('#about').innerText.trim().split(/\s+/).length);
     const baseAbout = base.snap.aboutWords; ok(`[${T}] About text: no word lost (${baseAbout} words before)`, aw >= baseAbout && aw <= baseAbout + 6, `${aw} now (+Read/Show-less label)`);
     await ctx.close();
@@ -175,10 +176,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
   // (a) the request to Google is held open so we can read the page the instant it starts leaving; (b) a normal fast exit, then Back
   for (const how of ['Escape key', 'tap']) {
     { const { ctx } = await openCtx(browser, VPS[0]); let asked = ''; const p = await ctx.newPage();
-      // the request to Google is held for 4 s, so the page that is leaving is still on screen: it must already be blank and untitled
-      await ctx.route(/^https:\/\/www\.google\.com\//, (r) => { asked = r.request().url(); setTimeout(() => r.fulfill({ status: 200, contentType: 'text/html', body: '<title>g</title>' }).catch(() => {}), 4000); });
-      await p.goto(U + '/'); await wait(p, 2500); const act = how === 'tap' ? p.click('#dock .leave', { noWaitAfter: true, timeout: 5000 }) : p.keyboard.press('Escape'); await wait(p, 900);
-      const mid = await p.evaluate(() => ({ t: document.title, v: document.documentElement.style.visibility })).catch((e) => ({ t: 'ERR', v: String(e).slice(0, 50) })); await act.catch(() => {});
+      // the leaving page reports its own state as it is torn down: it must already be blank and untitled
+      await ctx.route(/^https:\/\/www\.google\.com\//, (r) => { asked = r.request().url(); r.fulfill({ status: 200, contentType: 'text/html', body: '<title>g</title>' }).catch(() => {}); });
+      // test-only: when the page is torn down for the navigation, it reports its own title and visibility to this server
+      await p.addInitScript(() => addEventListener('pagehide', () => navigator.sendBeacon('/__qe', JSON.stringify({ t: document.title, v: document.documentElement.style.visibility }))));
+      globalThis.__qe = null; await p.goto(U + '/'); await wait(p, 2500); const act = how === 'tap' ? p.click('#dock .leave', { noWaitAfter: true, timeout: 5000 }) : p.keyboard.press('Escape'); await wait(p, 5500); await act.catch(() => {});
+      const mid = globalThis.__qe || { t: 'no report', v: 'no report' };
       const order = /document\.title = ''; document\.documentElement\.style\.visibility = 'hidden';[^\n]*location\.replace/.test(js);
       ok(`Quick-Exit by ${how}: title cleared + screen hidden in the same call as location.replace`, mid.t === '' && mid.v === 'hidden' && /google\.com/.test(asked) && order, `${JSON.stringify(mid)} -> ${asked.slice(0, 44)}; hide-before-replace in source: ${order}`); await ctx.close(); }
     { const { ctx } = await openCtx(browser, VPS[0]); await ctx.route(/^https:\/\/www\.google\.com\//, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: '<title>g</title>' }));
