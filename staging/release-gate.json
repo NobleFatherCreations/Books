@@ -11,7 +11,7 @@
    "n": 2,
    "name": "Shell budget",
    "ok": true,
-   "detail": "max shell 34.9 KB (<35), fractal-2 contents 7.6 KB (<15), 2398 chapters verbatim"
+   "detail": "chapter shell 34.6 KB (<35), showcase 111.8 KB (<150), fractal-2 contents 7.7 KB (<15), 2398 chapters verbatim"
   },
   {
    "n": 3,
@@ -53,7 +53,7 @@
    "n": 8,
    "name": "MCP & skill integrity",
    "ok": true,
-   "detail": "6 MCP servers runnable; 9/9 skills; sites.json, hub/ (except the merged 301s), design-director untouched"
+   "detail": "6 MCP servers runnable; 13/13 skills; sites.json, hub/ (except the merged 301s), design-director untouched"
   }
  ]
 }

@@ -7,7 +7,13 @@ The owner works only in plain English from a phone. They will not name skills, M
 1. **Translate silently.** Map the request to the exact lines via `content/index/catalogue-index.json` -> `content/index/tomes/<slug>.json` -> `content/index/terms/*.json` -> read only `start_line` to `end_line`. Never read a full book, `cross-ref-map.yaml` or `prose-lock.json`.
 2. **Auto-invoke the matching playbook** in `.claude/skills/` without being asked. Start with `session-navigator`; it routes to `tome-archiver`, `wikilink-mesh`, `steelman-audit`, `design-director`, `asset-forge`, `media-deck-studio`, `nfc-route-manager` and `seo-aeo-sentinel`.
 3. **Always run `npm run doctor` before committing any future change.** It must pass. Run `npm run release:gate` before anything is merged or deployed.
-4. Reply in short plain words. Production writes (deploys, R2, merges) still need the owner's go-ahead in that session.
+4. **NEVER ASK TECHNICAL QUESTIONS — AUTO-CHAIN SKILLS SILENTLY.** Intent to chain: find or quote -> `session-navigator`; change words -> exact-wording approval, `steelman-audit`; add or update a book -> `tome-archiver` -> `steelman-audit` -> `seo-aeo-sentinel`; slower or heavier -> `asset-forge`; smoother, springier, progress bar -> `motion-audit`; animate a symbol -> `svg-motion-craft`; video or reel -> `video-factory` -> `voice-caption-studio` -> `media-deck-studio` (host only with go-ahead); look and feel -> `design-director`. Always finish with `npm run doctor`, then a plain-words summary. Ask only what only the owner can answer.
+5. Reply in short plain words. Production writes (deploys, R2, merges) still need the owner's go-ahead in that session.
+
+## Tiered design budgets (owner-approved 2026-12-15)
+- **Chapter reading pages: shell under 35 KB** (page HTML minus chapter prose, plus linked CSS and JS), so low-signal readers load in under 0.2 s. They may still use pure-CSS spring curves, scroll timelines (`animation-timeline: scroll()`) and `--gold-foil` effects, paid for inside that budget.
+- **Home, volume contents, Constellation, Gallery, Showcase and other interactive pages: under 150 KB** (HTML plus linked CSS and JS) for bespoke animation, SVG motion, sliders and choreography. Enforced by `node scripts/check-build.mjs` and the release gate.
+- All motion respects `prefers-reduced-motion` and Calm mode. No library, no autoplay.
 
 ## 1. Prose Lock
 Never rewrite, summarize, paraphrase or alter author prose in any tome: *The Pattern Decoder*, *The Sacred Divide*, *The Festie Codex*, the field guides, or any other book. All works remain 100% free.

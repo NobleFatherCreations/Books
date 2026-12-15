@@ -20,7 +20,7 @@
     --step-0: clamp(1.06rem, 1rem + .3vw, 1.2rem);
     --step-2: clamp(1.5rem, 1.2rem + 1.4vw, 2.2rem);
     --step-4: clamp(2.5rem, 1.6rem + 4vw, 4.75rem);
-    --measure: 65ch; --ease: cubic-bezier(.2, .7, .2, 1); --dur: .25s;
+    --measure: 65ch; --ease: cubic-bezier(.2, .7, .2, 1); --spring: linear(0, .42 8%, .86 18%, 1.07 30%, 1.03 42%, .99 56%, 1); --dur: .25s;
     --radius: 8px;
   }
 }
@@ -92,14 +92,6 @@
   .reveal { transition: opacity .5s var(--ease), translate .5s var(--ease); }
   @starting-style { .reveal { opacity: 0; translate: 0 var(--s2); } }
 
-  .tome-list { display: grid; gap: var(--s1); margin-top: var(--s4); }
-  .tome-list a { display: grid; grid-template-columns: 5ch 1fr auto; gap: var(--s2); align-items: baseline; padding: var(--s2); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); text-decoration: none; transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
-  .tome-list a:hover { border-color: var(--gold-foil); box-shadow: inset 0 1px 0 var(--specular); }
-  .chapter-list { display: grid; gap: var(--s1); margin-top: var(--s3); list-style: none; padding: 0; counter-reset: ch; }
-  .chapter-list li { counter-increment: ch; display: grid; grid-template-columns: 5ch 1fr; gap: var(--s2); align-items: baseline; padding: var(--s2); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
-  .chapter-list li::before { content: counter(ch); font: var(--step--1)/1 var(--font-ui); font-variant-numeric: tabular-nums; color: var(--muted); }
-  .chapter-list li:has(a:hover) { border-color: var(--gold-foil); box-shadow: inset 0 1px 0 var(--specular); }
-  .chapter-list li.off { color: var(--muted); border-style: dashed; }
   .meta { color: var(--muted); font: var(--step--1)/1.4 var(--font-ui); }
 
   .term { all: unset; cursor: pointer; border-bottom: 1px dotted var(--gold-ink); transition: background var(--dur) var(--ease); }
@@ -115,12 +107,17 @@
   .bridge { font: var(--step--1)/1.5 var(--font-ui); color: var(--muted); border-top: 1px solid var(--line); padding-top: var(--s2); }
   .bridge summary { cursor: pointer; list-style: none; color: var(--text); padding-block: var(--s1); min-height: 44px; display: flex; align-items: center; }
   .bridge summary::-webkit-details-marker { display: none; }
-  .bridge li { margin-top: var(--s1); }
+  .bridge li { margin-top: var(--s1); } .bridge[open] li { animation: lift .45s var(--spring) both; } @keyframes lift { from { translate: 0 8px; opacity: 0; } }
   @media (min-width: 70rem) { .bridge { position: sticky; top: var(--s4); align-self: start; border-top: 0; border-left: 1px solid var(--line); padding: 0 0 0 var(--s2); } .bridge summary { pointer-events: none; min-height: 0; } }
 
+  /* reading hairline: pure CSS scroll timeline, 0 KB JS */
+  @media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: scroll()) { body:has(.prose)::before { content: ""; position: fixed; inset: 0 0 auto; height: 2px; background: var(--gold-foil); transform-origin: 0 50%; z-index: 50; animation: rd linear both; animation-timeline: scroll(root); } :root[data-calm] body::before { display: none; } }
+    .rl-s { stroke-dasharray: 1200; animation: dr 1.6s var(--spring) both; } .rl-r { animation: sh 5s ease-in-out infinite alternate; } }
+  @keyframes rd { from { scale: 0 1; } } @keyframes dr { from { stroke-dashoffset: 1200; } } @keyframes sh { to { opacity: .9; } }
   /* thumb-arc dock */
   .dock { position: fixed; right: var(--s2); bottom: calc(var(--s2) + env(safe-area-inset-bottom)); width: 232px; height: 232px; z-index: 40; pointer-events: none; }
-  .dock button { --r: 168px; position: absolute; right: 0; bottom: 0; width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--gold-foil); background: var(--raise); color: var(--text); display: grid; place-items: center; cursor: pointer; pointer-events: auto; font: 600 .66rem/1 var(--font-ui); letter-spacing: .04em; text-transform: uppercase; transition: box-shadow var(--dur) var(--ease), background var(--dur) var(--ease); translate: calc(cos(var(--a)) * var(--r) * -1) calc(sin(var(--a)) * var(--r) * -1); }
+  .dock button { --r: 168px; position: absolute; right: 0; bottom: 0; width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--gold-foil); background: var(--raise); color: var(--text); display: grid; place-items: center; cursor: pointer; pointer-events: auto; font: 600 .66rem/1 var(--font-ui); letter-spacing: .04em; text-transform: uppercase; transition: box-shadow var(--dur) var(--ease), background var(--dur) var(--ease), scale .4s var(--spring); translate: calc(cos(var(--a)) * var(--r) * -1) calc(sin(var(--a)) * var(--r) * -1); }
+  .dock button:active { scale: .92; }
   .dock button:hover { box-shadow: 0 0 0 3px var(--specular); }
   .dock button[aria-pressed="true"] { background: var(--gold-ink); color: var(--bg); }
   .dock .exit { --r: 0px; width: 60px; height: 60px; border-color: var(--text); font-weight: 700; }
@@ -132,7 +129,7 @@
 
   dialog { color: var(--text); background: var(--surface); border: 1px solid var(--gold-foil); border-radius: var(--radius); padding: var(--s3); max-width: min(34rem, calc(100% - var(--s4))); }
   dialog::backdrop { background: rgb(0 0 0 / .55); }
-  dialog.sheet { margin: auto auto 0; width: 100%; max-width: 40rem; border-radius: var(--radius) var(--radius) 0 0; max-height: 80vh; overflow: auto; transition: translate .3s var(--ease), opacity .3s var(--ease), display .3s allow-discrete, overlay .3s allow-discrete; }
+  dialog.sheet { margin: auto auto 0; width: 100%; max-width: 40rem; border-radius: var(--radius) var(--radius) 0 0; max-height: 80vh; overflow: auto; transition: translate .45s var(--spring), opacity .3s var(--ease), display .3s allow-discrete, overlay .3s allow-discrete; }
   @starting-style { dialog.sheet[open] { translate: 0 100%; opacity: 0; } }
   dialog input { width: 100%; padding: var(--s1) var(--s2); background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); }
   dialog .row { display: flex; justify-content: space-between; gap: var(--s2); align-items: baseline; margin-bottom: var(--s2); }

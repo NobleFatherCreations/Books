@@ -4,7 +4,7 @@
 const { size = 48 } = Astro.props as { size?: number };
 ---
 <svg viewBox="0 0 320 305" width={size} height={Math.round(size * 305 / 32) / 10} role="img" aria-label="Rose Lotus pentagram" fill="none" stroke-width="3">
-  <circle cx="160" cy="150" r="120" stroke="var(--gold-foil)" opacity=".5"/>
-  <path d="M160 30 230.5 247.1 45.9 112.9H274.1L89.5 247.1Z" stroke="var(--gold-ink)"/>
+  <circle class="rl-r" cx="160" cy="150" r="120" stroke="var(--gold-foil)" opacity=".5"/>
+  <path class="rl-s" d="M160 30 230.5 247.1 45.9 112.9H274.1L89.5 247.1Z" stroke="var(--gold-ink)"/>
   <path d="M160 30h0M274 113h0M231 247h0M90 247h0M46 113h0" stroke="var(--gold-ink)" stroke-width="14" stroke-linecap="round"/>
 </svg>

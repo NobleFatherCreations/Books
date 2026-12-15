@@ -5371,3 +5371,6 @@ Wookbook archive checked: prose files are copies of the books; codex packets are
 - main restructured loop, scale, silence, longafter, atwill, slowtake into one HTML page per chapter; extractor now reads them as `pages` (skips index/contents/all). Result: 2,398 chapters (was 1,913), 5,236,223 words (was 3,226,650 by the old count method), all verbatim.
 - longafter chapter 98 is a source redirect stub ("This page has moved"); kept verbatim, noindex in the shell.
 - Draft pathways remapped to new longafter/silence chapter titles (still draft). Release gate now compares to origin/main and counts totals dynamically.
+
+## 2026-12-15 — Silent auto-pilot, tiered budgets, tactile motion
+- Budgets: chapter shell <35 KB; home/contents/showcase pages <150 KB (check-build, doctor, gate). 4 new skills (motion-audit, svg-motion-craft, video-factory, voice-caption-studio) = 13 total. Spring easing, CSS scroll hairline, Rose Lotus draw+shimmer added; list styles moved out of chapter CSS to pay for them.

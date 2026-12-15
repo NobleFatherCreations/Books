@@ -1,5 +1,14 @@
 /* Page-specific styles: constellation (home), artifact cards, media facade. Loaded only by those pages. */
 @layer components {
+  /* contents lists (home, volume index, all-in-one) */
+  .tome-list { display: grid; gap: var(--s1); margin-top: var(--s4); }
+  .tome-list a { display: grid; grid-template-columns: 5ch 1fr auto; gap: var(--s2); align-items: baseline; padding: var(--s2); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); text-decoration: none; transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
+  .tome-list a:hover { border-color: var(--gold-foil); box-shadow: inset 0 1px 0 var(--specular); }
+  .chapter-list { display: grid; gap: var(--s1); margin-top: var(--s3); list-style: none; padding: 0; counter-reset: ch; }
+  .chapter-list li { counter-increment: ch; display: grid; grid-template-columns: 5ch 1fr; gap: var(--s2); align-items: baseline; padding: var(--s2); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  .chapter-list li::before { content: counter(ch); font: var(--step--1)/1 var(--font-ui); font-variant-numeric: tabular-nums; color: var(--muted); }
+  .chapter-list li:has(a:hover) { border-color: var(--gold-foil); box-shadow: inset 0 1px 0 var(--specular); }
+  .chapter-list li.off { color: var(--muted); border-style: dashed; }
   /* media facade, artifact cards, support band */
   .facade-grid, .showcase { display: grid; gap: var(--s3); margin-top: var(--s4); grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); }
   .facade video, .facade-standby { width: 100%; border-radius: var(--radius); background: var(--surface) center / cover; border: 1px solid var(--line); }

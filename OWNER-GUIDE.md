@@ -27,6 +27,13 @@ You never need to name a file, script or tool. Say what you want in plain words.
 - "Turn on the music and videos. Here is my media address: <paste address>."
 - "Use this one song for the audio bar: <paste link>."
 
+**Animation, symbols and videos**
+- "Make the buttons feel springier."
+- "Add a reading progress line to chapters." (already on)
+- "Make the Rose Lotus symbol shimmer." / "Draw the star in when the page opens."
+- "Make a vertical video from the Emotional Blackmail card with a calm voice and music."
+- "Make 5 reels from the Dodging blame cards, no music." (the 492 smart cards are the source; videos are saved to a staging folder, never published without your yes)
+
 **Health and release**
 - "Is the site healthy?"
 - "Is it ready to go live?"

@@ -22,7 +22,7 @@ const pageOf = (p) => H.has(p) ? p : null;
 // ---- 2 Shell budget
 { const r = sh('node scripts/check-build.mjs'), j = (() => { try { return JSON.parse(r.stdout.slice(0, r.stdout.lastIndexOf('}') + 1)); } catch { return null; } })();
   const f2 = fs.statSync(path.join(D, 'fractal-2/index.html')).size / 1024;
-  add(2, 'Shell budget', j && j.chapters_over_35kb_shell === 0 && j.max_chapter_shell_kb <= 35 && j.verbatim_mismatches === 0 && f2 < 15, j ? `max shell ${j.max_chapter_shell_kb} KB (<35), fractal-2 contents ${f2.toFixed(1)} KB (<15), ${j.chapters_compiled} chapters verbatim` : 'check-build failed'); }
+  add(2, 'Shell budget', j && j.chapters_over_35kb_shell === 0 && j.max_chapter_shell_kb <= 35 && j.max_non_chapter_page_plus_assets_kb < 150 && j.verbatim_mismatches === 0 && f2 < 15, j ? `chapter shell ${j.max_chapter_shell_kb} KB (<35), showcase ${j.max_non_chapter_page_plus_assets_kb} KB (<150), fractal-2 contents ${f2.toFixed(1)} KB (<15), ${j.chapters_compiled} chapters verbatim` : 'check-build failed'); }
 
 // ---- 3 Links, orphans, redirects, placeholders
 { const lr = linkReport(D, H), rr = redirectReport([path.join(ROOT, 'hub/catalogue-redesign._redirects'), path.join(ROOT, 'staging/_redirects'), path.join(D, '_redirects')]);
@@ -111,9 +111,9 @@ if (browser) await browser.close(); if (server) server.close();
   const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, '.mcp.json'), 'utf8')); const n = Object.keys(cfg.mcpServers).length;
   if (!j || Object.keys(j.disabled).length || j.ok.length !== n) fail(`mcp ${JSON.stringify(j?.disabled)}`); else det.push(`${n} MCP servers runnable`);
   const md = cfg.mcpServers.mcpdoc; if (!md || !md.args.some((x) => /^Codex:public\/llms\.txt$/.test(x)) || !fs.existsSync(path.join(ROOT, 'public/llms.txt'))) fail('mcpdoc target');
-  const S = ['tome-archiver', 'wikilink-mesh', 'steelman-audit', 'asset-forge', 'media-deck-studio', 'nfc-route-manager', 'seo-aeo-sentinel', 'design-director', 'session-navigator'];
+  const S = ['tome-archiver', 'wikilink-mesh', 'steelman-audit', 'asset-forge', 'media-deck-studio', 'nfc-route-manager', 'seo-aeo-sentinel', 'design-director', 'session-navigator', 'motion-audit', 'svg-motion-craft', 'video-factory', 'voice-caption-studio'];
   const badS = S.filter((s) => { const f = path.join(ROOT, '.claude/skills', s, 'SKILL.md'); if (!fs.existsSync(f)) return true; const t = fs.readFileSync(f, 'utf8'); const nm = (t.match(/^name:\s*(.+)$/m) || [])[1]?.trim(); return !t.startsWith('---') || nm !== s || !/^description:\s*\S/m.test(t); });
-  if (badS.length) fail(`skills: ${badS.join(',')}`); else det.push('9/9 skills');
+  if (badS.length) fail(`skills: ${badS.join(',')}`); else det.push(`${S.length}/${S.length} skills`);
   const prot = sh(`git diff --stat ${BASE}...HEAD -- sites.json hub/ ':!hub/catalogue-redesign._redirects' .claude/skills/design-director/SKILL.md`).stdout.trim(); if (prot) fail('protected paths changed vs base'); else det.push('sites.json, hub/ (except the merged 301s), design-director untouched');
   add(8, 'MCP & skill integrity', ok, det.join('; ')); }
 

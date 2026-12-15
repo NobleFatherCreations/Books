@@ -1,6 +1,6 @@
 ---
 name: session-navigator
-description: Zero-knowledge router for plain-English requests. Use FIRST whenever the owner asks in everyday words to find, read, quote, edit, reword, search, audit, export, print, update, publish or check any part of the site or books, for example show me the chapter on gaslighting, change this sentence, is the site healthy, make a pocket card, or add my Venmo link. It maps the words to the right index lines and skills so the owner never names a file, script or tool.
+description: Zero-knowledge router for plain-English requests. Use FIRST whenever the owner asks in everyday words to find, read, quote, edit, reword, search, audit, export, print, update, publish or check any part of the site or books, for example show me the chapter on gaslighting, change this sentence, is the site healthy, make a pocket card, or add my Venmo link. It maps the words to the right index lines and skills so the owner never names a file, script or tool. Auto-invoke it silently from plain words, never ask the owner which tool.
 ---
 
 # session-navigator
@@ -26,6 +26,10 @@ The owner speaks plain English from a phone. Never ask them for a file, script, 
 | video, audio, music, TikTok, R2 | `media-deck-studio` |
 | Google, search, AI, sitemap | `seo-aeo-sentinel` |
 | look, feel, layout, colours | `design-director` |
+| animate, smoother, springy, scroll bar, tactile | `motion-audit` |
+| animate the logo, glow, shimmer, draw the symbol | `svg-motion-craft` |
+| make a video, reel, TikTok from a card or chapter | `video-factory`, then `voice-caption-studio` |
+| narrate, voiceover, subtitles, add music | `voice-caption-studio` |
 | NFC tag or keepsake link | `nfc-route-manager` (only if asked) |
 | print, PDF, pocket cards | `node scripts/build-print-data.mjs <volume>`, then the Typst templates in `templates/` |
 | is the site healthy | `npm run doctor`, then `npm run release:gate` |
@@ -40,3 +44,6 @@ The owner speaks plain English from a phone. Never ask them for a file, script, 
 
 ## 4. Reply style
 Short, plain, phone-sized. Say what you did and what the owner should check. No file paths unless asked.
+
+## NEVER ASK TECHNICAL QUESTIONS — AUTO-CHAIN SKILLS SILENTLY
+Do not ask the owner which skill, script, file or approach to use. Detect the intent from plain words, run the chain (every other skill, picked from the owner words alone), verify with `npm run doctor`, then reply in a few plain sentences. Ask only what only the owner can answer (a wording choice, a price, a go-ahead for a production deploy).
