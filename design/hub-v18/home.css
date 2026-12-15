@@ -452,7 +452,7 @@ a,button{touch-action:manipulation}
 #nf-visits .odo>span{display:flex;flex-direction:column;transition:transform 1.4s cubic-bezier(.23,1,.32,1)}
 #nf-visits .odo>span>b{display:block;height:1.5em;font-weight:inherit}
 /* paper grain drifts (stops under Still and reduced motion) */
-body::before{inset:-50%}
+body::before{inset:-5%}
 @keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
 @media (prefers-reduced-motion:no-preference){html:not(.is-still) body::before{animation:grain 1.1s steps(5) infinite}}
 /* batch 6.1: a book with real thickness (T = 11% of its width) */
