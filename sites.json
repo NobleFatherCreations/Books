@@ -1253,8 +1253,13 @@
         "note": "Shared catalogue drawer installed."
       },
       "status": "live",
-      "version": "v5",
+      "version": "v5.1",
       "changelog": [
+        {
+          "date": "2026-12-16",
+          "version": "v5.1",
+          "summary": "v5.1: the design pass. Each chapter is a form on a clerk's desk: its own title photograph, pressure-tapered ballpoint marks, story copy, decoder ledger and torn checklist slip, Part divider tabs, a margin card on wide screens, a carbon-paper dark theme that keeps each Part's colour, a tear-off page turn. Help numbers in the home page's first screen at every width. No text changed."
+        },
         {
           "date": "2026-12-14",
           "version": "v5",
