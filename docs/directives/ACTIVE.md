@@ -91,3 +91,7 @@ Status at saving: build stopped; hub/ outputs restored to HEAD; the drafted home
 ## Owner order, 2026-12-16 (verbatim)
 "I expect every advanced design technique animation, ui , high end design fonts and backrounds, effects, to be listed so that you can clearly see and prove and audit against what the top websites in the world and award winners would compare against"
 Status at saving: decisions for all 56 catalogue categories written to design/hub-v23/technique-decisions.py; coverage script and matrix next. No building.
+
+## Owner order, 2026-12-16 (verbatim)
+"We are not hiding the home page for safety - we are wowing people who come to my site for the first time with the design layout and high end design"
+Meaning I took: the first screen is built to WOW a first-time visitor with layout and high-end design. Safety stays as the owner's own listed invariants (Leave now, Calm, reduced-motion, crisis block) but must not make the page timid, hide things, or cut spectacle.

@@ -2,7 +2,7 @@
 
 Source: docs/design-catalogue/06-master-names-bible.md. Names parsed: **1966** in **56** categories. Undecided: **0**.
 
-Decision counts: ADAPT 158, APPLY 83, NOT 1445, USE 280
+Decision counts: ADAPT 161, APPLY 83, NOT 1437, USE 285
 
 Honesty note: a category-level default applies to names without their own line; the reason code is stated on every row. USE/ADAPT/APPLY rows name the SCHEME.md section that specifies them. A decision is a design decision, not proof it was built or works: proof comes from the verification plan after the build.
 
@@ -187,7 +187,7 @@ Honesty note: a category-level default applies to names without their own line; 
 | product-render hero (3D turntable) | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | WebGL scene hero | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | shader-gradient hero | NOT | SLOP: A known template or AI tell (failure F4/F10 in 07) with no reason in this concept |  |
-| particle-field hero | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) | dust cut after the critic |
+| particle-field hero | ADAPT | S5 | dust in the lamp beam only |
 | interactive-cursor hero | NOT | DESK: Desktop-only: this audience is phone-first and nothing may depend on hover or a cursor |  |
 | pinned scroll-scrubbed hero | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | zoom-through hero | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
@@ -351,7 +351,7 @@ Honesty note: a category-level default applies to names without their own line; 
 | scroll-linked video scrubbing / frame sequences on canvas | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | scroll-linked 3D camera path | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | scroll-driven number counters | NOT | SAFE: Unsafe or distressing for a reader who may be in danger (autoplay, flashing, sudden motion, a hidden exi |  |
-| scroll-driven color/theme changes (background shifts per section) | ADAPT | S2 | one cut, not a gradient |
+| scroll-driven color/theme changes (background shifts per section) | USE | S2 | night rises to dawn |
 | scroll-driven text highlight (words light up as read) | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) | weight rises on hover/focus only |
 | scroll-progress bars | USE | S4 | 2 px hairline |
 | scroll-spy | USE | S4 | current section marked |
@@ -663,7 +663,7 @@ Honesty note: a category-level default applies to names without their own line; 
 | duotone | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
 | tritone | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
 | halftone | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
-| grain-treated | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) | cut from night |
+| grain-treated | USE | S5 | film grain in the room |
 | high-contrast black-and-white | ADAPT | S5 | dark-adapted covers are greyscale at 42% brightness |
 | colour-graded | ADAPT | S5 | the pool tint is taken from the lit cover |
 | double exposure | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
@@ -779,10 +779,10 @@ Honesty note: a category-level default applies to names without their own line; 
 | wireframe | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | point clouds | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | instanced meshes (thousands of objects) | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
-| particles (GPU particles, FBO particles) | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) | dust cut after the critic: decoration |
+| particles (GPU particles, FBO particles) | ADAPT | S5 | about 300 dust motes in the beam, one draw call, raw WebGL, ~3 KB |
 | flow fields | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | curl noise | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
-| simplex/perlin/value noise | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) | no particles |
+| simplex/perlin/value noise | ADAPT | S5 | drift of the dust |
 | fbm (fractal Brownian motion) | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | domain warping | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
 | voronoi/worley | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
@@ -796,7 +796,7 @@ Honesty note: a category-level default applies to names without their own line; 
 | chromatic aberration | NOT | SAFE: Unsafe or distressing for a reader who may be in danger (autoplay, flashing, sudden motion, a hidden exi |  |
 | depth of field | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) |  |
 | motion blur | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) |  |
-| film grain | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) | cut from night; paper keeps 6 percent tile |
+| film grain | ADAPT | S5 | tiled texture, 20 percent, on night and paper |
 | vignette | ADAPT | S5 | CSS radial |
 | CRT/scanline | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
 | dithering (ordered, blue-noise) | NOT | GPU: Needs heavy 3D/GPU work or a large library: breaks the 850 KB load budget and cannot be proven on a phone |  |
@@ -864,7 +864,7 @@ Honesty note: a category-level default applies to names without their own line; 
 | lens flares | NOT | SAFE: Unsafe or distressing for a reader who may be in danger (autoplay, flashing, sudden motion, a hidden exi |  |
 | waves | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
 | liquid distortion | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
-| film grain overlay | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) | cut from night |
+| film grain overlay | USE | S5 | tile, 20 percent overlay |
 | paper fibre | ADAPT | S2 | the same grain, multiplied, on the dawn sections |
 | concrete | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
 | marble | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
@@ -979,7 +979,7 @@ Honesty note: a category-level default applies to names without their own line; 
 | elevation scales | USE | S3 | three levels |
 | surface tint | NOT | CONCEPT: Contradicts the concept (a lit shelf, plain words) or the register (grave, quiet, trusted) |  |
 | scrims | USE | S4 | header scrim and dialog backdrop |
-| vignettes. | NOT | BUDGET: Would break the budget of at most three feature effects per screen (failure F1) | cut from the hero |
+| vignettes. | USE | S5 | CSS radial |
 
 ## 22. Shapes, masks and geometry
 
@@ -1611,7 +1611,7 @@ Honesty note: a category-level default applies to names without their own line; 
 | focus shift | USE | S5 | the lamp |
 | direction/spatial model | ADAPT | S7 | in and out along the same path |
 | hierarchy of motion | USE | S17 | one thing moves at a time |
-| idle/ambient motion | NOT | SAFE: Unsafe or distressing for a reader who may be in danger (autoplay, flashing, sudden motion, a hidden exi | no autoplay; the reader moves the lamp |
+| idle/ambient motion | USE | S5 | lamp walk every 7 s with a visible Pause; dust; off under Calm |
 | interruptibility | USE | S7 | flight is cancelled by Esc |
 | reduced-motion variants | USE | S19 | cross-fades only |
 | frame budget | USE | S20 | 16 ms; dust drops to CSS above 24 ms |

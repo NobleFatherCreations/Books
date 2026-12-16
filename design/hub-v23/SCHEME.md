@@ -1,6 +1,6 @@
 # Homepage scheme v23: "The Lit Shelf"
 
-Status: a decided scheme, **not built**. Revision 3 after two blind critics (see S24). Not built. Written 2026-12-16 from the owner's orders in `docs/directives/ACTIVE.md`. Every technique decision lives in `TECHNIQUE-MATRIX.md` (generated from `technique-decisions.py`); section ids below ({#S0}…{#S24}) are what that matrix points to.
+Status: a decided scheme, **not built**. Revision 4: owner correction "wow first" (S26) overrides revision 3 where they conflict. Not built; needs a new blind critic pass. Written 2026-12-16 from the owner's orders in `docs/directives/ACTIVE.md`. Every technique decision lives in `TECHNIQUE-MATRIX.md` (generated from `technique-decisions.py`); section ids below ({#S0}…{#S24}) are what that matrix points to.
 
 ## The winning combination, in one place
 
@@ -35,16 +35,15 @@ The one-sentence idea a stranger understands: **a dark room, one lamp, and the n
 - **Leitmotif:** light equals attention, everywhere. Lit means "you chose this". The lamp pool is the only glow; the coral Leave now is a colour, not a glow.
 - **One accent:** warm coral `#ff8272` is reserved for safety only (Leave now, crisis lines). It never decorates.
 - **Signature move (the screenshot frame):** the reader taps the sentence that sounds like their week; the room's lamp swings onto one grey book, it comes into colour, and a pattern name swells from small to huge in Newsreader's optical-size axis with its plain definition under it. Then the kept book-opening flight carries that book into its panel.
-- **Principles statement:** (1) Nothing moves that does not mean something (so no dust, no reflection, no decorative loops). (2) Everything that moves can be stopped, and nothing autoplays. (3) The exit is always on screen. (4) Plain words before clever ones. (5) The reader lights the lamp; the page never decides for them.
+- **Principles statement:** (1) Every effect belongs to the lamp: if it is not light, shadow or depth, it is not on the page. (2) Everything that moves can be stopped, and no audio ever autoplays. (3) The exit is always on screen. (4) Plain words before clever ones. (5) The first ten seconds are a cinematic opening, and the page is fully usable from the first frame.
 - **Deliberately not:** gold-on-black, mesh gradients, glass, bento, 3D, particles everywhere, carousels, marquees, pendants (they belong on the Portals page), the Rose Lotus, weapons, the faceless hat-man more than once.
 
-## S2. Light model: one cut from night to dawn {#S2}
+## S2. Light model: night rises to dawn {#S2}
 
-- The hero and library are the dark room. At About the page **cuts** to dawn paper `#f2ede1` (no gradient band, no scroll-driven fade: the critic called a gradient fade a stock tell, and nothing proved it served the meaning). The cut says: here you read, and here you get help. About, Support, FAQ and Help are paper; the footer returns to ink.
-- Help sits in daylight on purpose: maximum legibility where it matters most.
-- Light-scheme phones get the same cut. Brightness on a dark-adapted phone is a risk, so the paper is the softer `#e8e1d1` by default (not near-white), Help is no brighter than the rest, and Calm dims it further. The exact cool or warm paper tone is chosen in the comps from the owner's cover stock; cream-and-serif is a flagged template risk. The cut is a hard edge, tested in comps; a decorative torn or folded edge is not added unless it passes the slop check.
-- Grain is dropped from the night ground; paper keeps a barely visible 6% tile for material, off under Calm and forced-colors.
-- The only scroll-linked motion left is the 2 px reading hairline.
+- The page is a night that ends in morning. The ground rises from night `#06070b` through the library and tools to dawn paper at About, Support, FAQ and Help, by a native scroll-driven CSS gradient (`animation-timeline: view()` inside `@supports`; 0 KB script; stepped colours without support). It carries meaning: you start in the dark, you finish in daylight with help.
+- Paper keeps the same grain (multiplied) so night and dawn are one material. A deliberate empty 96 px beat of paper before About. Footer returns to ink.
+- Paper tone is chosen in comps (`#f2ede1` baseline; `#e8e1d1` under Calm).
+- Scroll-linked motion: this gradient, the 2 px reading hairline, and lit-cover reveals. No scroll-jacking.
 
 ## S3. Tokens {#S3}
 
@@ -84,34 +83,28 @@ Coral is never the only signal. No text sits on a translucent surface.
 - Header scrim is a gradient; it never hides on scroll.
 - Gap: label order is not validated by card sort or tree test (none can be run here).
 
-## S5. Hero: a name for what happened, and the reader lights the lamp {#S5}
+## S5. Hero: the lamp ignites {#S5}
 
-**First state (the cold-load frame, which must stand alone as a screenshot):** the room is dark, the lamp is on and resting on one cover, the cone and pool visible, the other covers grey. On load the lamp swings in from off-screen once (1.6 s, never repeats, Calm and reduced motion: already at rest). No pattern name is shown. Headline (Newsreader, 76 / 176 px): *A name for what happened.* (flagged for owner approval). Under it the question in Hanken: *Which of these sounds like your week?* followed by three neutral sentences as 56 px buttons plus a fourth, *None of these*, and a quiet *Hide these* control that removes them for the visit (a bystander must not read abuse wording off the first screen; examples: *Something feels off with someone close to me*, *I am being kept away from people*, *I do not trust my own memory lately*; final wording in the copy deck, owner approves) (final wording written in the copy deck, each sentence mapped to a book and a pattern the book's own text names):
+**Owner correction (2026-12-16): the hero exists to wow a first-time visitor. Revision 3's hiding, neutering and "nothing moves until you tap" are withdrawn.** Safety stays only as the owner's own invariants: Leave now, Calm, reduced motion, no flashing, no autoplay audio.
 
-```
-┌──────────────────────┐
-│ NF         Menu [Leave now] │
-│                      │
-│ A name for           │  Newsreader 76px
-│ what happened.       │
-│                      │
-│ Which sounds like    │
-│ your week?           │
-│ [ I keep doubting …  ] │  three buttons, 56px, lower half
-│ [ They go cold when… ] │
-│ [ I am scared of …   ] │
-│  ▂▃▅▃▂  grey shelf   │
-└──────────────────────┘
-```
+**The load sequence (about 4 s, plays once, a camera move, not a loader):**
+1. 0 s: black. A single warm point of light blooms at the top right (opacity and scale, 900 ms, ease-in-out, no strobe).
+2. 0.6 s: the lamp cone unfolds across the room; volumetric depth from layered conic masks and a real-time dust field in the beam (about 300 motes, raw WebGL, ~3 KB).
+3. 1.2 s: the shelf rises into view in 3D perspective (CSS 3D, `translateZ` and `rotateX`, five covers on a plank with a soft reflection), the camera slowly pushing in (scale 1 → 1.06 over 8 s, then holds).
+4. 1.8 s: the first pattern name is typeset huge, 176 px at desktop and 76 px on phones, **set letter by letter by the optical-size and weight axes** swelling in (variable-font axis animation on one element, not split text, so screen readers read it whole), with its plain definition under it.
+5. 3.4 s: Start here and A quiet minute settle in.
 
-**Choosing lights the lamp** (the screenshot frame): the cone swings onto the chosen book; it comes into colour (250 ms); the pattern name replaces the headline with an optical-size swell (opsz 8 → 72, weight 300 → 380, 600 ms, a real variable-font axis rather than a blur); the Decoder's published definition appears under it, with *Open the book* and *Look this up in the Pattern Decoder*. The choice is never stored, never written into the URL or history, and is forgotten on reload. No pattern name is shown to a reader who has not chosen, so nobody meets "Gaslighting" first by accident (fixes the critic's flaw that the first word could land on someone in the middle of it).
-- **Start here** is retired as a separate button: the three sentences are the start. A quiet text link **Browse all books** scrolls to the library. One of them is primary visually (the first sentence).
-- **Lamp system (one effect):** a CSS conic cone, a radial pool under the lit book tinted from that cover, and **a directional shadow on the covers that moves with the lamp** (so it behaves as a physical light, not a spotlight sticker). No dust, no grain, no vignette, no plank reflection: each was decoration and was cut.
-- **No rotation, no autoplay.** The lamp moves only when the reader chooses or taps a cover.
-- Entrance: the room fades up from black once (900 ms). Calm and reduced motion: instant, the name swell is a cross-fade.
-- Wide screens: the name runs across the top (176 px), the three sentences left, the shelf bottom right, the cone from top right.
-- **Meditation ("A quiet minute"):** hidden until the transcript exists; audio only on tap; the pool dims and breathes slowly; Pause button; Calm stops the breathing.
-- Value line for search engines and screen readers (plain): *Fourteen free books and two tools that name what happened.* Flagged for approval.
+**Then it lives:** every 7 s the lamp walks to the next book: the old cover drops into grey over 1.6 s while the new one comes into colour in 250 ms, the dust catches the new light, the name re-sets with the same axis swell, the pool tint changes to that cover's colour. Pause is visible and obvious. Pointer parallax on desktop (covers shift by depth, 12 px max, eased); phones get a slow autonomous drift (no gyroscope, no permission prompts). Swipe or tap a cover and the lamp goes there.
+
+**Layers (counted for the budget):** lamp system (cone, pool, dust, directional cover shadow) = one feature effect; film (grain 20%, vignette) = second; 3D shelf with reflection and camera push = third. The library and everything below use no more than two at once.
+
+**Pairings** (Pattern name ↔ book, definitions from the Decoder's published text): At Will ↔ Gaslighting; Feminine ↔ The silent treatment; Silence ↔ Coercive control; more written before the build.
+
+**Layout at 390 × 844:** the name takes the upper third; the lit book sits centre-low, large (the covers bleed off the right edge to suggest the shelf continues, with the lit one fully in view); the actions sit in the lower half. **At 1440 × 900:** the name runs full width at the top; the shelf spans the bottom right in perspective; the cone comes from the top right and crosses the type.
+
+**Start here** scrolls to the library and moves focus to the "What's happening?" group. **A quiet minute** starts the meditation on tap only (still gated by its transcript). **Calm** and `prefers-reduced-motion` give the finished composed still: lamp lit, name set, no dust, no camera push, no walk. That still must itself be screenshot-worthy.
+
+**Frame the jury screenshots:** the cone raking across a 176 px italic name, one saturated cover lit against grey ones, dust glowing in the beam.
 
 ## S6. Library: a real shelf of spines {#S6}
 
@@ -245,3 +238,7 @@ Critic scored the plan Design 6, Usability 8, Creativity 5, Content 6 (a sub-age
 ## S25. Second critic (revision 3) {#S25}
 
 Scored the plan Design 6, Usability 8, Creativity 6, Content 7 (a sub-agent's reading of the plan, not a site score). Applied: cold-load frame designed as its own still (lamp resting, one-time swing in); neutral first-screen wording with None of these and Hide these; choice never stored; tab-title detail removed; vertical spines removed for horizontal-titled covers; softer paper and a tested hard cut; Leave now inside every dialog. Not resolved: a bolder display-type decision (to be tested in comps before the build); whether the cut needs a physical edge.
+
+## S26. Owner correction: wow first {#S26}
+
+On 2026-12-16 the owner said the home page is not being softened for safety: it exists to wow first-time visitors with layout and high-end design. Effect: S5 restored to a cinematic opening (ignition, 3D shelf, dust, grain, camera push, walking lamp, axis-swelling type); S2 restored to the night-to-dawn scroll; the neutral-sentence, "Hide these" and static first-state decisions are withdrawn. Safety remains only as the owner's own invariants (Leave now always visible, Calm, reduced motion, no flashing, audio on tap, crisis block). The tab-title detail stays refused because it is a privacy leak, not a wow feature; a visible detail replaces it (the lamp tint carried into the panel and Menu). Both critics' notes that cut spectacle are overruled where they conflict with this order; their notes on the cold-load frame, the display-type decision and the paper tone are kept as comp tasks. Revision 3's critic scores no longer describe this plan; a new blind critic pass is needed.
