@@ -1,38 +1,93 @@
-# Jury scorecard, comps3 (stills only: 9 desktop 1440x900 PNGs)
-Not judged (no evidence): phone, motion, hover, focus, keyboard, load, axe, SEO. Self-score by a fresh critic, no jury offset.
+# Comps3 scorecard (blind critic, stills only)
 
-## A (dark teal, serif, lit shelf)
-Idea: a quiet, lit shelf of covers you pull down to read.
-- Design 7.5: A3 is the strongest of all nine frames: 120px serif title, italic deck, hairline-ruled list, cover with glow; one mint accent, two fonts held throughout (A1-A3). A1 headline wraps to five lines with the orphan "right." and a flat 250px empty band under the CTA.
-- Usability 7: A2 task chips plus bordered category cards and search orient fast; covers are large (224px); A3 has one clear CTA. Small grey eyebrow labels (A3 "WHAT YOU GET") and nav text are low contrast on teal. A2 row 2 leaves the right third empty.
-- Creativity 6.5: dark premium library with glow is a known trope; the pull-off-the-shelf idea shows only as a lit centre cover in A1.
-- Content 7: specific, humane copy (A3 "won't call you a monster, and won't let you off").
-- Weighted 7.1
-- Generic: bordered category cards, glow vignette. Dead zones: A1 bottom, A2 right of row 2. Clipping: none. Pattern names next to books: none beyond cover art ("Elder financial exploitation" is printed on the cover itself, A1/A2, unavoidable).
-- Honorable Mention on stills: yes. Juror shot: A3.
-- Fixes: 1 A1 widen the headline to four lines, no orphan; 2 A1 fill the lower third (shelf lower or larger); 3 A3 raise eyebrow and label contrast; 4 A2 centre or span the rows so no empty right third; 5 A2 make category cards lighter than the covers.
+Scope: nine 1440x900 stills. Motion, hover, phone, keyboard, reduced motion, performance and the developer areas are NOT judged. Usability here means orientation, hierarchy, target size and contrast as visible in stills. Each category starts at 6.
 
-## B (cobalt, huge grotesk caps)
-Idea: shouted, poster-scale type that tells you you are not wrong.
-- Design 7: B1 reads as a poster, tight caps, one colour, covers as a tidy row. B2 stacks search, chips and a giant heading with no air; B3 cream rules are heavy and the cover's white underline floats.
-- Usability 6.5: B1 covers are only 152px and sit in a dead zone right; B2 search and chips are crammed under the nav; the second heading is dimmed lavender and cut at the fold; B3 split is clear with a clear CTA.
-- Creativity 7: type as image and the cream/blue split panel (B3) are distinct.
-- Content 7.5: B1 "FREE BOOKS FOR THE MOMENT YOU DOUBT WHAT YOU SAW." is the best line in the set.
-- Weighted 6.9
-- Generic: none strongly. Dead zones: B1 below CTA, B2 right of the covers, B3 blue panel bottom. Weak: caps volume is aggressive for frightened readers; "14 books, 2 tools" lavender on blue is thin. Names next to books: none.
-- Honorable Mention: yes, borderline. Juror shot: B1.
-- Fixes: 1 B1 cover row to 240px+; 2 B2 separate search and chips from the headline; 3 B2 show the second section fully; 4 B3 thin the black rules to hairlines; 5 B3 drop the cover underline or align it.
+## Ranking
+1. C (7.0)  2. A (6.8)  3. B (6.7). The gaps are small and inside the noise of stills.
 
-## C (pale grey, didone serif, mono)
-Idea: editorial index with one cover held up.
-- Design 6: C1 serif headline is elegant, but C3 has black rules that cut through and under body text ("urge", "for", "harm") and a tilted bar under the cover; C2 heading collides with the divider and the "01" baseline.
-- Usability 6: C2 covers are 160px with 55 percent of the width empty; C3 stray lines hurt reading; C1 one cover only.
-- Creativity 6.5: tilted cover and thick shelf bars hint at an idea, carried unevenly.
-- Content 7: same copy as the others.
-- Weighted 6.2
-- Generic: editorial grey with a blue pill. Overlap or clipping: C3 stray lines, C2 heading touching the rule. Dead zones: C1 bottom, C2 right. Names next to books: none.
-- Honorable Mention on stills: no. Juror shot: C1.
-- Fixes: 1 C3 remove the stray rules; 2 C2 covers 2x larger; 3 C2 fix heading/rule spacing; 4 C1 show more than one cover; 5 C1 fill the lower band.
+## Concept A: dark teal, serif, covers on shelves
+Idea: a quiet night-library where each book is lifted off a lit shelf.
 
-## Rank
-1 A 7.1, 2 B 6.9, 3 C 6.2.
+| Category | Score | Evidence |
+|---|---|---|
+| Design (40%) | 7 | A1: serif headline against shelf rows with a lit centre cover is a coherent poster. A3: the 120px-class italic/roman title system is the best typography in A. |
+| Usability (30%) | 7 | A1: "Start here" and "Free. No account." read at once. "Leave now" is always visible. A2: filter chips and search are clear. |
+| Creativity (20%) | 6 | A1: the shelf and spotlight is competent but expected, and it is not carried into A2, where the shelf is just a thin rule. |
+| Content (10%) | 7 | Real, specific copy ("won't call you a monster"). A3 has a clear structure. |
+
+Weighted: 6.8.
+
+- Generic patterns: the dark glow-vignette panel (A3), a pill nav, and a plain card grid (A2).
+- Dead zones: A1 lower-left below the CTA; A2 right gutter, because the grid stops at about 1280 while the nav ends at 1376; the A2 left rail is empty under its two short captions.
+- Weak type: A1 and A2 covers are dimmed, so their own titles are muddy. A2 sidebar caps are small and low-key. A3 eyebrows and "WHAT YOU GET" are tiny and tight to the lines above.
+- Overlap or clipping: none. The A3 glow washes behind the text column, so body contrast is lower on its left edge.
+- Contrast: A1 dimmed covers and grey-on-teal body copy are the weakest spots.
+- Pattern names next to books: none. The only labels are the categories "Someone close to me" and "Work, money and family".
+- Territory: Honorable Mention. Site of the Day is not reached.
+- Screenshot frame: A3.
+
+Five fixes:
+1. A1: undim the covers and let the shelf carry the weight.
+2. A2: align the grid to the 1376 right edge so it matches the nav.
+3. A2: give the left rail real work (larger category titles in the A3 serif) or delete it.
+4. A1: fill the lower-left dead zone, or lower the headline block to meet the shelf.
+5. A3: remove the glow behind the copy and enlarge the eyebrow and section labels.
+
+## Concept B: cobalt, all-caps grotesk, poster layout
+Idea: a loud poster wall, with the headline as the main image.
+
+| Category | Score | Evidence |
+|---|---|---|
+| Design (40%) | 7 | B1: the two-line caps headline is a strong poster. B2: caps section headings beside a cover row give clear rhythm. |
+| Usability (30%) | 6 | B3: the split panel is readable, but the saturated blue with shouting caps is wrong for a frightened reader, and B3's light-blue label has weaker contrast. |
+| Creativity (20%) | 7 | It is the most committed palette and the most distinct from other sites. The type is a common trope, though. |
+| Content (10%) | 7 | "Free books for the moment you doubt what you saw" has voice. |
+
+Weighted: 6.7.
+
+- Generic patterns: bold caps grotesk on a flat saturated colour is this season's trope.
+- Dead zones: B2 right of the three-book row and under the headings; B3 lower-right under the cover and the whole lower-left.
+- Weak type: B3 mixes a caps heading, an italic serif tagline and small body copy, with three voices in one panel. B3 "Best for" is a run-in bold label, not a styled one.
+- Overlap or clipping: none. Misalignment: the B1 cover row ends at about 1328, short of the 1376 rule; the B3 seam at 752 is off the grid and the nav bar changes colour across it.
+- Contrast: B1 "14 books, 2 tools" is light-on-blue and low. B3 light-blue caps on cobalt is the weakest text.
+- Pattern names next to books: none (category labels only).
+- Territory: Honorable Mention. Site of the Day is not reached.
+- Screenshot frame: B1.
+
+Five fixes:
+1. B3: unify the type to one voice, caps title plus one serif accent.
+2. B1: extend the cover row to the 1376 edge or centre it on the rule.
+3. B2: fill the short row (a tool or a note) or centre the three books.
+4. B3: raise the label contrast and move the seam onto the grid.
+5. B1 and B2: soften the blue or bring one warm tone in, so a distressed reader is not shouted at.
+
+## Concept C: pale grey, editorial display serif, black bars
+Idea: a printed bookshelf in a magazine layout, with black bars as shelf edges.
+
+| Category | Score | Evidence |
+|---|---|---|
+| Design (40%) | 7.5 | C2 is the most disciplined frame: the 64 to 1376 grid matches the nav, the covers are large, the numbered headings carry rhythm, and the mono labels and serif headings are one system. C3 has a strong display title. |
+| Usability (30%) | 7 | C2: search, chips, large covers and numbered sections give instant orientation. C1: a clear CTA with a count. |
+| Creativity (20%) | 6 | The editorial serif plus mono is a known pairing. The black shelf bars are the only idea specific to a library. |
+| Content (10%) | 7 | Specific copy, and it is clear that the books are free. |
+
+Weighted: 7.0.
+
+- Generic patterns: tight-tracked serif display on light grey, mono eyebrows, a blue CTA.
+- Dead zones: C1 between the CTA and the cover row, and in the middle right; C3 lower-left under the cover and the whole lower band.
+- Weak type: C1 mono "14 books. 2 tools. Free." is small. C3 "WHAT YOU GET" sits tight on its rule. C3 tagline is plain sans and loses the serif voice.
+- Overlap or clipping: none. Misalignment: the C1 cover row stops at about 1360 against a 1376 rule, and the lone featured cover with its bar is not tied to the row below it.
+- Contrast: strong throughout, the best of the three.
+- Pattern names next to books: none.
+- Territory: top of Honorable Mention. Site of the Day is not reached on stills.
+- Screenshot frame: C2.
+
+Five fixes:
+1. C1: join the featured cover to the shelf row (shared rule) and close the gap beneath the CTA.
+2. C1: align the cover row to the 1376 edge.
+3. C3: apply the C2 serif to the tagline and tighten label spacing.
+4. C2: keep the black bar but vary its weight and cover scale so it is not a repeat of C1.
+5. C3: use the lower band for the second tagline or the next book, so the panel is not half empty.
+
+## Overall
+None of the three reaches Site of the Day on stills. Cover art is the strongest asset in all three. All sit in Honorable Mention territory, with C highest.

@@ -35,3 +35,8 @@ Updated 2026-12-16. Status words: DONE (evidence named), PARTIAL, NOT DONE, CONF
 
 ## Owner order: no manipulation names beside books
 - CONFLICT FOUND AND REMOVED: my hero/shelf/panel ideas put pattern names (Gaslighting, The silent treatment, Coercive control) next to books. The prompt never asked for it. Removed. Allowed only in Tools (Look up a pattern pills) and the search, as the prompt says. Any skill output that pairs a manipulation name with a book will be rejected and re-run.
+
+## Update after comps pass 2 and jury pass 3 (2026-12-16)
+- Ideas: produced by awwwards-juliobsz skill run (ideas/awwwards-concepts.md); rendered by a transcriber agent; fixed by fixer agents from jury lists. Not by me.
+- Audits: jury-skill blind critics, stills only (scorecards in .jury/comps3/: scorecard-1, -2, scorecard.md). Latest: C 7.0, A 6.8, B 6.7, all Honorable Mention range, none Site of the Day. Not 10/10.
+- Prompt gaps still open: phone (390x844) comps, motion proof, impeccable/design-director/visual-art-director passes on these concepts, asset inventory, build, measured invariants, 13 categories list.
