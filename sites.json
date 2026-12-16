@@ -1345,12 +1345,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-at-will.netlify.app/",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v5.1",
-        "deployId": "6b1fa64d348d334568c3d9d9",
-        "commit": "ddea1d770",
-        "branch": "claude/hopeful-brahmagupta-yzhqr6",
-        "note": "v5.1: sources are links, Sources page (646), new share card"
+        "date": "2026-12-16",
+        "version": "v5.3",
+        "deployId": "6b22204a04bf72f30f388eaa",
+        "commit": "c2cb62d09",
+        "branch": "claude/fervent-dijkstra-5ztf0u",
+        "note": "v5.3 design pass: clerk's-desk forms, title photos, tapered ink, tear-off page turn; main's source fixes included"
       }
     },
     {
