@@ -406,7 +406,7 @@ footer .help{border-left:4px solid var(--safe);padding:6px 0 6px 12px;color:var(
 .sky .in>.q{padding-top:24px;line-height:28px!important;background:repeating-linear-gradient(transparent 0 27px,var(--line) 27px 28px) 0 24px/100% calc(100% - 34px) no-repeat}
 .sky .in>.q::before{content:"Your question, in your words"}.sky .in>.q{border-bottom:0!important;padding-bottom:0!important;background-size:100% calc(100% - 24px)!important}
 .sky .in>.by{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:0;padding:0;border-bottom:0}.sky .in>.by>span:first-child{grid-column:1 / -1;border-right:0;border-bottom:1px solid var(--line)}
-.sky .in>.by::before{content:none}
+.nf-seal{display:none!important}.sky .in>.by::before{content:none}.sky .in>.by>span:only-child{padding-left:0;border-right:0}
 .sky .in>.by>span{padding:6px 12px 6px 0;border-right:1px solid var(--line)}.sky .in>.by>span:last-child{border-right:0;padding-left:12px}
 .sky .in>.hrow{margin-top:6px}
 .aw-crisis .sky .in>.q{background:none}.aw-crisis .sky .in>.loc,.aw-crisis .sky .in>.by{display:none!important}.aw-crisis .sky .in{padding-bottom:4px}.aw-crisis .sky .in>.q{border-bottom:0;padding-bottom:4px}.aw-crisis .callnow{margin-top:16px}
@@ -539,6 +539,24 @@ form.find button{min-height:52px;padding:0 20px;border-radius:0;border:2px solid
 @media (max-width:299px){.cover-foot{grid-template-columns:1fr}a.tel{white-space:normal}main,footer{overflow-wrap:anywhere}h1{font-size:2.25rem}.hero h1{font-size:3.5rem}.hero{min-height:0}.plate-hero{position:static;order:2}.plate-hero img{height:auto;aspect-ratio:3/4}.hero .in{padding-top:24px}main :is(h2,h3,.aw-h){overflow-wrap:break-word;hyphens:auto}}
 .path ol a{overflow-wrap:anywhere}
 .cover-foot img{width:clamp(96px,28vw,180px);height:auto;box-shadow:6px 6px 0 var(--canary)}
+
+/* ---------------------------------------------------------------- the exhibit: each chapter's own photograph, a print clipped to the form */
+.sky .in>.aw-exhibit{position:relative;margin:18px 4px 10px;padding:8px 8px 22px;background:#fffef8;box-shadow:0 1px 0 rgba(27,39,128,.25),0 6px 14px -6px rgba(20,26,85,.45);transform:rotate(-1.1deg)}
+.sky .in>.aw-exhibit img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.sky .in>.aw-exhibit::before{content:"";position:absolute;z-index:1;top:-14px;right:22%;width:14px;height:40px;border:2.5px solid #8d97b8;border-radius:8px;border-bottom-color:#8d97b8;box-shadow:inset 0 0 0 2.5px transparent;background:linear-gradient(#8d97b8,#8d97b8) 50% 6px/2.5px 22px no-repeat}
+@media (prefers-color-scheme:dark){.sky .in>.aw-exhibit{background:#f4ecd0;box-shadow:0 6px 16px -6px rgba(0,0,20,.7)}.sky .in>.aw-exhibit img{filter:saturate(.92)}}
+@media (min-width:1100px){
+ .sky .in{grid-template-columns:minmax(0,1fr) 19rem}
+ .sky .in:has(>.aw-exhibit){grid-template-rows:auto auto auto 1fr}
+ .sky .in:has(>.aw-exhibit)>h1{grid-column:1;grid-row:1}
+ .sky .in:has(>.aw-exhibit)>.q{grid-column:1;grid-row:2}
+ .sky .in:has(>.aw-exhibit)>.loc{grid-column:1;grid-row:3;border-bottom:1px solid var(--line)}
+ .sky .in:has(>.aw-exhibit)>.by{grid-column:1;grid-row:4}
+ .sky .in>.aw-exhibit{grid-column:2;grid-row:1 / span 4;align-self:start;margin:10px 0 12px}
+ .sky .in:has(>.aw-exhibit)>.hrow{grid-row:5}
+}
+html:has([data-discreet][aria-pressed=true]) .aw-exhibit{display:none}
+@media print{.aw-exhibit{display:none}}
 /* ---------------------------------------------------------------- the copy set: each Part on its own copy stock */
 :root{--stock:#f3e08a}html[data-part=ii],#part-ii{--stock:#f4c9d3}html[data-part=iii],#part-iii{--stock:#ecc466}html[data-part=iv],#part-iv{--stock:#cfe3b8}html[data-part=v],#part-v{--stock:#c3d8ef}html[data-part=vi],#part-vi{--stock:#ecdcb9}html[data-part=vii],#part-vii{--stock:#ddcdea}html[data-part=viii],#part-viii{--stock:#f3c7ab}
 @media (prefers-color-scheme:light){
@@ -783,7 +801,10 @@ def POST(kind, slug, h):
     h = re.sub(r'<nav class="dock".*?</nav>', "", h, count=1, flags=re.S)
     h = re.sub(r'<div class="tools" data-js><div class="mode".*?</div><button class="disc"[^>]*>Discreet mode</button></div>', "", h, count=1, flags=re.S)
     # the byline is three fields, not a dotted string
-    h = re.sub(r'<p class="by">(.*?)</p>', lambda m: '<p class="by">' + "".join(f"<span>{x}</span>" for x in m.group(1).split(" · ")) + "</p>", h, count=1, flags=re.S)
+    # owner, 16 Dec 2026: no author name and no "last reviewed" line on the page; the read time stays (the date stays in the page data)
+    h = re.sub(r'<p class="by">(.*?)</p>', lambda m: '<p class="by">' + "".join(f"<span>{x}</span>" for x in m.group(1).split(" · ") if not re.match(r"\s*(By |Last reviewed|Reviewed|Updated)", x)) + "</p>", h, count=1, flags=re.S)
+    # owner, 16 Dec 2026: no NF circle; the way home is the footer's "Noble Father Creations" and "All topics" links
+    h = re.sub(r'(<aside class="end"[^>]*>)<p>Made by .*?</p>', r"\1", h, count=1, flags=re.S)
     # the seal's accessible name starts with the letters it shows (WCAG 2.5.3)
     h = h.replace('aria-label="Open the Catalogue — Noble Father Creations" class="nf-seal"', 'aria-label="NF: open the Catalogue of Noble Father Creations" class="nf-seal"')
     part = CH[slug]["part"] if kind == "chapter" and slug in CH else None
@@ -801,9 +822,13 @@ def POST(kind, slug, h):
     if kind == "chapter" and slug not in CRISIS:
         h = _sheets(h)
     # the interlude plate at the end of a chapter (none on the safety page)
-    if kind == "chapter" and slug not in CRISIS:
-        art = PLATE_BY_PART.get(CH[slug]["part"], "folder")
-        h = h.replace("</article>", "</article>" + _pic(art, "phone", "tall", 720, 900), 1)
+    # owner, 16 Dec 2026: every chapter has its own title image, clipped to the form under the question
+    # (it replaces the stamp/folder plate that used to repeat at the end of every chapter)
+    if kind == "chapter" and slug not in CRISIS and (HERE / "art" / f"title-{slug}.avif").exists():
+        fig = (f'<figure class="aw-exhibit" aria-hidden="true"><picture><source srcset="{BASE}/art/title-{slug}.avif" type="image/avif">'
+               f'<img src="{BASE}/art/title-{slug}.webp" width="720" height="540" alt="" decoding="async"></picture></figure>')
+        h, n = re.subn(r'(<p class="q"[^>]*>.*?</p>)', lambda m: m.group(1) + fig, h, count=1, flags=re.S)
+        assert n == 1, f"title image: no question line on {slug}"
     return h
 
 

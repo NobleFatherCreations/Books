@@ -85,3 +85,8 @@ See `docs/design-catalogue/templates/OWNER-TASTE.md` for the table to fill; add 
 - "Nothing ever should look generic ever": every visual and UI aspect (links, buttons, markers, focus, selection, icons, progress, search, footer, tables, motion, dark, discreet) gets its own idea from the book's world. Copying another book's answer is also generic.
 - "Continue logging every fix for future designs": `docs/design/FIX-LOG.md`, in the same commit as the fix.
 - A 3D tilt on a sheet of text smears it on a phone: text stays flat; depth comes from offset sheets and shadows.
+
+## 2026-12-16 (At Will)
+- No author name or "last reviewed" date on book pages. No NF circle seal in the design.
+- Every chapter's title image must be bespoke to that chapter: never one picture repeated across chapters.
+- Flat mustard yellow reads as cheap: grounds need texture, light and variation (At Will: a copy colour per Part).
