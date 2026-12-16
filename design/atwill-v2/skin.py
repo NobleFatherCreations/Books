@@ -662,8 +662,17 @@ _PEN_SHAPES = {
 _PEN_INK = {"l": "#1e3bb8", "d": "#ffe27a"}
 _PEN_TAPER = {"u1": "M2 9.5C10 8.4 18 7.8 28 7.5", "u2": "M2 6.5C10 6 18 5.6 27 5.4", "u3": "M7 3.5C2.5 6.5 3.5 10 12 9.6C16 9.4 20 9.2 25 9",
               "ring": "M23 4.5C17 3.8 12 5.6 8.5 9", "oval": "M34 6C22 7 12 10 7 15"}
+# perfect-freehand (MIT), run at build time by tools/pen-ink.mjs: each mark is a filled, pressure-tapered outline
+# (heavy where the pen lands, thin where it lifts). The wave tiles, so it stays a plain stroke.
+import json as _json
+_INK = _json.loads((HERE / "pen-ink.json").read_text())
+def _ink(vb, k, col, stretch=False):
+    pa = " preserveAspectRatio='none'" if stretch else ''
+    svg = f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='{vb}'{pa}><path d='{_INK[k]}' fill='{col}'/></svg>"
+    return 'url("data:image/svg+xml,' + svg.replace('#', '%23').replace('<', '%3C').replace('>', '%3E') + '")'
 def _pen_vars(t):
-    return ";".join(f"--pen-{k}:{_pen(vb, d, _PEN_INK[t], sw, st, _PEN_TAPER.get(k))}" for k, (vb, d, sw, st) in _PEN_SHAPES.items())
+    return ";".join(f"--pen-{k}:" + (_ink(vb, k, _PEN_INK[t], st) if k in _INK else _pen(vb, d, _PEN_INK[t], sw, st))
+                    for k, (vb, d, sw, st) in _PEN_SHAPES.items())
 _DOODLES = {  # masks: the colour comes from var(--acc), so both themes and Discreet follow
     1: ("0 0 48 20", "M2 8C14 5 28 9 44 6M7 14C18 12 30 15 40 13"),
     2: ("0 0 48 20", "M12 2L12 18M5 5.5L19 14.5M19 5.5L5 14.5M27 10.5L31 10.5"),
@@ -674,7 +683,7 @@ _DOODLES = {  # masks: the colour comes from var(--acc), so both themes and Disc
 PEN_CSS = (":root{" + _pen_vars("l") + "}@media (prefers-color-scheme:dark){:root{" + _pen_vars("d") + "}}"
   # section heads: a different pen mark each time, cycling through five
   + "".join(f"article .aw-sec:nth-of-type(5n+{i % 5})>h2::before{{width:48px;height:20px;margin:0 0 10px -2px;background:var(--acc);box-shadow:none;"
-            f"-webkit-mask:{_pen(vb, d, '#000', 2.4)} left center/contain no-repeat;mask:{_pen(vb, d, '#000', 2.4)} left center/contain no-repeat}}"
+            f"-webkit-mask:{_ink(vb, f'd{i}', '#000')} left center/contain no-repeat;mask:{_ink(vb, f'd{i}', '#000')} left center/contain no-repeat}}"
             for i, (vb, d) in _DOODLES.items())
   # list lead-ins: underlined by hand, three strokes so no two neighbours match
   + "article .aw-sec li>strong:first-child{background:var(--pen-u1) 0 100%/100% .62em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.36em}"
@@ -700,9 +709,9 @@ _POSTMARK = _pen("0 0 120 60", "M56 30A26 26 0 1 1 4 30A26 26 0 1 1 56 30ZM51 30
                  "M30 19L32.6 26.2L40 26.6L34.2 31.2L36.2 38.4L30 34.3L23.8 38.4L25.8 31.2L20 26.6L27.4 26.2Z"
                  "M62 18C72 14 80 22 90 18S108 14 118 18M62 26C72 22 80 30 90 26S108 22 118 26"
                  "M62 34C72 30 80 38 90 34S108 30 118 34M62 42C72 38 80 46 90 42S108 38 118 42", "#000", 2.2)
-_TICKBOX = _pen("0 0 48 20", "M3 4.5C8 3.8 13 4.2 17 4.6C17.6 9 17.2 14 17.2 18.4C12.4 18.9 7.4 18.6 3.2 18.4C2.6 13.6 2.9 9 3 4.5ZM6.5 11L10 15.2L22 1.8", "#000", 2.4)
-_QUOTES = _pen("0 0 48 20", "M9 3C4.5 5.5 4 10 6.5 13.5M18 3C13.5 5.5 13 10 15.5 13.5", "#000", 2.6)
-_HERE = _pen("0 0 24 16", "M2 8.5C8 7 14 9 20 7.6M14.5 2.8L21 7.6L15.2 13", "#000", 2.2)
+_TICKBOX = _ink("0 0 48 20", "tick", "#000")
+_QUOTES = _ink("0 0 48 20", "quotes", "#000")
+_HERE = _ink("0 0 24 16", "here", "#000")
 _CLIP = ("content:'';position:absolute;z-index:2;width:14px;height:40px;border:2.5px solid #8d97b8;border-radius:8px;"
          "background:linear-gradient(#8d97b8,#8d97b8) 50% 6px/2.5px 22px no-repeat")
 D_ON = "html:has([data-discreet][aria-pressed=true])"
@@ -737,7 +746,7 @@ R13_CSS = (
   "@keyframes aw-tissue{from{opacity:.94}to{opacity:0;transform:translateY(-100%)}}"
   # C7 + M5: the short answer is stapled to the form and franked, once, as it arrives
   "main#text>.short{position:relative}"
-  "main#text>.short::before{content:'';position:absolute;z-index:2;top:-7px;left:30px;width:30px;height:9px;border:2.5px solid #8d97b8;border-bottom:0;border-radius:2px 2px 0 0;box-shadow:0 2px 0 rgba(20,26,85,.25)}"
+  "main#text>.short::before{content:'';position:absolute;z-index:2;top:-2px;left:22px;width:40px;height:6px;border-radius:3px;background:linear-gradient(#f4f6fb,#c3c9d9 35%,#7d869f 60%,#a7aec2 80%,#5d6680);box-shadow:0 1px 0 rgba(20,26,85,.35),0 2px 3px rgba(20,26,85,.25),-3px 0 0 -1px rgba(20,26,85,.18),3px 0 0 -1px rgba(20,26,85,.18);transform:rotate(-4deg)}"
   f"main#text>.short::after{{content:'';position:absolute;top:-22px;right:14px;width:118px;height:59px;background:var(--acc);opacity:.5;transform:rotate(-9deg);pointer-events:none;"
   f"-webkit-mask:{_POSTMARK} center/contain no-repeat;mask:{_POSTMARK} center/contain no-repeat}}"
   "@media (prefers-reduced-motion:no-preference){main#text>.short::after{animation:aw-frank .24s .35s cubic-bezier(.23,1,.32,1) both}}"
@@ -809,7 +818,66 @@ _ICON_URLS = {"search": _mask_svg(_SEARCH), "copy": ico("copy"), "printer": ico(
               "list": _mask_svg(_LIST), "layers": _mask_svg(_LAYERS), "life": _mask_svg(_LIFE), "x": _mask_svg(_X),
               "phone": _mask_svg('<path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>'),
               "msg": _mask_svg('<path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/><path d="M7 9h10M7 13h6"/>')}
-CSS = (CSS + COVER_CSS + PEN_CSS + R13_CSS).replace("%LIGHT%", _vars(LIGHT) + ";" + ";".join(f"--m-{k}:{v}" for k, v in _ICON_URLS.items())) \
+# ---------------------------------------------------------------- round 14 (16 Dec): each section role on its own paper
+def _tear(fill, ink):  # one 24px tile of a torn edge; first and last points match so it repeats without a seam
+    import random as _r
+    g = _r.Random(14); x, pts = 0.0, []
+    while x < 160:   # irregular steps and depths, like paper torn by hand along a weak line
+        pts.append((round(x, 1), round(2 + g.random() * 7 + (g.random() < .15) * 3, 1))); x += 1.5 + g.random() * 4.5
+    pts.append((160, pts[0][1]))
+    pts = " ".join(f"{a} {b}" for a, b in pts)
+    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 14' preserveAspectRatio='none'>"
+           f"<polygon points='{pts} 160 14 0 14' fill='{fill}'/><polyline points='{pts}' fill='none' stroke='{ink}' stroke-width='1.1'/></svg>")
+    return 'url("data:image/svg+xml,' + svg.replace('#', '%23').replace('<', '%3C').replace('>', '%3E') + '")'
+R14_CSS = (
+  ":root{--tear:" + _tear(LIGHT["sheet"], LIGHT["fg"]) + ";--pen-tick:" + _ink("0 0 48 20", "tick", _PEN_INK["l"]) + "}"
+  "@media (prefers-color-scheme:dark){:root{--tear:" + _tear(DARK["sheet"], DARK["fg"]) + ";--pen-tick:" + _ink("0 0 48 20", "tick", _PEN_INK["d"]) + "}}"
+  # the story is the canary copy of the form: the second sheet of the set, with the pink third copy under it
+  "@media (prefers-color-scheme:light){article .aw-sec .blk-scene{position:relative;background-color:var(--cp2);"
+  "box-shadow:inset 3px 0 0 var(--acc),0 0 0 1px rgba(27,39,128,.42),6px 6px 0 -1px var(--cp3),6px 6px 0 0 rgba(27,39,128,.32)}"
+  "article .aw-sec .blk-scene::after{content:'';position:absolute;right:0;top:0;width:24px;height:24px;background:linear-gradient(225deg,var(--sheet) 50%,#e2cf6f 50%);box-shadow:-1px 1px 0 rgba(27,39,128,.3)}}"
+  # the decoder is a ledger: a double rule between what they said and what it does, rows ruled like an account book
+  "@media (min-width:640px){article .blk-decoder{background:linear-gradient(90deg,transparent calc(10.5rem + 6px),var(--carbon-line) 0 calc(10.5rem + 7px),"
+  "transparent 0 calc(10.5rem + 10px),var(--carbon-line) 0 calc(10.5rem + 11px),transparent 0) 0 0/100% 100% no-repeat}"
+  "article .blk-decoder .dv-reply{margin-left:0}}"
+  "article .blk-decoder{border-top:4px double var(--fg);border-bottom:4px double var(--fg)}"
+  "article .dv-why{border-top:1px solid var(--carbon-line)}"
+  # try this: a slip torn off a checklist pad, its top edge ragged, a ticked box by the pen instead of the arrow
+  "article .blk-try{position:relative;border-top:0;margin-top:2.4rem}"
+  "article .blk-try::after{content:'';position:absolute;left:-1px;right:-1px;top:-13px;height:14px;background:var(--tear) 0 0/160px 14px repeat-x}"
+  "article .blk-try::before{background:var(--pen-tick) -3px 50%/58px 24px no-repeat;padding:4px 0 4px 34px}"
+  ".js article .blk-try.aw-kc::after{display:none}"
+  ".aw-top{border-top:0}.aw-top::after{content:'';position:absolute;left:-1px;right:-1px;top:-13px;height:14px;background:var(--tear) 0 0/160px 14px repeat-x}"
+  "article .aw-sec .aw-top>.aw-h{background:var(--pen-tick) -3px 50%/58px 24px no-repeat;padding:4px 0 4px 34px}"
+  # dark: every sheet is carbon paper, waxy, with the ghost of what was written on the copy above
+  "@media (prefers-color-scheme:dark){article .aw-sec,.short{background-image:radial-gradient(circle,var(--bg) 2.5px,transparent 3px),"
+  "linear-gradient(115deg,rgb(160 180 255/0) 28%,rgb(160 180 255/.07) 47%,rgb(160 180 255/0) 64%),url(/atwill/art/carbon-d.webp);"
+  "background-size:14px 14px,100% 100%,256px;background-position:3px -7px,0 0,0 0;background-repeat:repeat-x,no-repeat,repeat}"
+  ".sky .in,.aw-card{background-image:linear-gradient(115deg,rgb(160 180 255/0) 30%,rgb(160 180 255/.07) 48%,rgb(160 180 255/0) 64%),url(/atwill/art/carbon-d.webp);background-size:100% 100%,256px}"
+  "article .aw-sec .blk-scene{background-color:#0f1d6e}"
+  ".aw-crisis .sky .in,.aw-crisis article .aw-sec,.aw-crisis .short{background-image:none}}"
+  # captions: one voice, the clerk's italic, the same three fields in the same order at every width
+  ".sky .in>:is(.loc,h1,.q,.by)::before,.sky .in>h1::before{font:italic 400 .8125rem/1 var(--body);letter-spacing:0;color:var(--fg2)}"
+  "@media (min-width:1100px){.sky .in>.loc{display:block!important}.sky .in:has(>.aw-exhibit)>.loc{grid-row:1;border-bottom:0;padding-top:22px;margin-bottom:4px}"
+  ".sky .in:has(>.aw-exhibit)>h1{grid-row:2}.sky .in:has(>.aw-exhibit)>.q{grid-row:3}}"
+  # the first chapter of each Part opens on a divider: a tab in that Part's paper, standing up from the head
+  ".aw-divider{position:relative;z-index:1;margin:0 auto -16px;max-width:var(--w-head,72rem);padding:0 16px;pointer-events:none}"
+  ".aw-divider span{display:inline-flex;align-items:baseline;gap:12px;margin-left:var(--tk,0);padding:14px 22px 12px;background:var(--fg);color:var(--sheet);"
+  "box-shadow:inset 0 -6px 0 var(--dvs);border-radius:6px 6px 0 0;font:900 clamp(1.5rem,1.1rem + 1.6vw,2.25rem)/1 var(--disp)}"
+  ".aw-divider small{font:italic 400 1.0625rem/1 var(--body);color:var(--dvs)}"
+  "@media (prefers-color-scheme:dark){.aw-divider span{background:var(--sheet);color:var(--fg);border:2px solid var(--dvs);border-bottom:0}}"
+  "html:has([data-discreet][aria-pressed=true]) .aw-divider{display:none}"
+  "html:has([data-discreet][aria-pressed=true]) article .blk-try::after,html:has([data-discreet][aria-pressed=true]) article .aw-sec .blk-scene::after{display:none}"
+  "html:has([data-discreet][aria-pressed=true]) article .blk-try{border-top:1px solid var(--fg)}"
+  "html:has([data-discreet][aria-pressed=true]) article .blk-try::before{background:none;padding-left:0}"
+  "html:has([data-discreet][aria-pressed=true]) .aw-top::after{display:none}html:has([data-discreet][aria-pressed=true]) .aw-top{border-top:1px solid var(--fg)}"
+  "html:has([data-discreet][aria-pressed=true]) article .aw-sec .aw-top>.aw-h{background:none;padding-left:0}"
+  "html:has([data-discreet][aria-pressed=true]) article .aw-sec .blk-scene{background-color:transparent}"
+  "html:has([data-discreet][aria-pressed=true]) article .blk-decoder{background:none}"
+  "@media print{.aw-divider,article .blk-try::after,article .aw-sec .blk-scene::after{display:none}article .blk-try{border-top:1px solid}article .blk-try::before{background:none;padding-left:0}article .aw-sec .blk-scene,article .blk-decoder{background:none}}"
+)
+
+CSS = (CSS + COVER_CSS + PEN_CSS + R13_CSS + R14_CSS).replace("%LIGHT%", _vars(LIGHT) + ";" + ";".join(f"--m-{k}:{v}" for k, v in _ICON_URLS.items())) \
     .replace("%DARK%", _vars(DARK)).replace("%I_CHECK%", ico("check", "#ffffff"))
 for _k in _ICON_URLS:
     CSS = CSS.replace(f"%M_{_k.upper()}%", f"-webkit-mask:var(--m-{_k}) center/contain no-repeat;mask:var(--m-{_k}) center/contain no-repeat;")
@@ -1075,6 +1143,12 @@ def POST(kind, slug, h):
             lt = re.sub(r"<[^>]+>", "", loc.group(1))
             pn, _, rest = lt.partition(", ")
             stamp = f'<p class="aw-stamp" aria-hidden="true"><b>{pn}</b>{rest}</p>'
+            if rest.startswith("chapter 1 of"):   # round 14: a Part opens on a divider tab in its own paper
+                pno, _, pname = pn.partition(": ")
+                pk = CH[slug]["part"]
+                tk = list(STOCK_NAME).index(pk) if pk in STOCK_NAME else 0
+                h = h.replace('<div class="sky"', f'<p class="aw-divider" aria-hidden="true" style="--dvs:{STOCK.get(pk, LIGHT["bg"])};--tk:{tk * 7}%">'
+                              f'<span>{pno}<small>{pname}</small></span></p><div class="sky"', 1)
             route = f'<p class="aw-route">{nx.group(1)}</p>' if nx else ""
             aside = f'<aside class="aw-margin" aria-label="On this page"><div class="aw-card">{stamp}<ol>{otp.group(1)}</ol>{route}</div></aside>'
             h = h.replace('<main id="text">', '<main id="text">' + aside, 1)

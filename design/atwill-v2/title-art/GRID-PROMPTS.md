@@ -31,6 +31,8 @@ A 3x3 grid of nine separate, equal-size photographs, separated by thin pure whit
 
 ## grid-02
 
+> **Redo (16 Dec):** the first grid-02 came back as generic desk objects (compass, ruler, inkwell…) instead of these nine chapters, so these chapters keep their current images until it is remade. When you redo it, paste the prompt below on its own in a fresh chat, so the tool doesn't carry the earlier grids' objects over, and ask for the largest size (the first batch came back at 1152 × 864, so every cell had to be upscaled 2×).
+
 | Cell | Saved as | Chapter / use |
 |---|---|---|
 | 1 (top left) | `why-its-so-hard-to-leave` | Why it’s so hard to leave |
