@@ -34,7 +34,7 @@ from pathlib import Path as _Path
 from urllib.parse import quote as _quote
 
 BOOK = {
-    "slug": "loop", "title": "The Loop", "version": "v5",
+    "slug": "loop", "title": "The Loop", "version": "v5.1",
     "published": "2026-08-05",          # the earliest dated release in sites.json (v2); v1's date was never recorded
     "description": ("A free book on how feeds, apps and ads are built to hold your attention: dark patterns, "
                     "data brokers, AI chatbots, kids online, and what you can change."),
@@ -689,6 +689,7 @@ def index_html():
             f'<p class="lede">{nparts.capitalize()} parts, then the back of the book. Every chapter stands alone, with its sources.</p>'
             f'{contents_list()}</section>'
             '<section class="sec updates" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            f'<p class="lede"><b>v5.1 · 14 December 2026.</b> Every web address in the sources is now a link, and a new <a href="{BASE}/sources">Sources</a> page lists every source in the book with the chapters that use it. A new share picture for links.</p>'
             f'<p class="lede"><b>v5 · December 2026.</b> The remake. The book is rewritten for readers in the US, with EU '
             f'and UK rules named where they are the ones platforms follow, and reorganized into {nparts} parts, growing from '
             f'47 chapters to {len(ORDER)} pages, with every old address kept. New parts cover AI chatbots and feeds, kids and '

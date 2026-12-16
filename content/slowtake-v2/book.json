@@ -192,7 +192,7 @@
  },
  "build": {
   "skin": "design/slowtake-v1/skin.py",
-  "version": "v5",
+  "version": "v5.2",
   "out": "library/slowtake"
  }
 }

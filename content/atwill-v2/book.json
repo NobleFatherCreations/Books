@@ -72,7 +72,7 @@
   "label": "Made up. You've worked with them.",
   "build": {
     "skin": "design/atwill-v2/skin.py",
-    "version": "v5.1",
+    "version": "v5.3",
     "out": "library/atwill"
   }
 }

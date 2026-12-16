@@ -193,7 +193,7 @@
  },
  "build": {
   "skin": "design/loop-v1/skin.py",
-  "version": "v5",
+  "version": "v5.1",
   "out": "library/loop"
  }
 }
