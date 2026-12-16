@@ -129,12 +129,12 @@ Adults being pressured by a partner, relative, employer, group or scammer who ca
 Fourteen free books and three tools live, no sign-up. About 1,000 visits in the last 90 days (Cloudflare count). [Confirm: 100+ handmade NFC pieces gifted at one festival.] Pre-launch for this project: no funding, partners or outside reviewers yet. Measuring: kits placed, sites running them, reader feedback.
 ```
 
-**Project Impact** (147 / 150 words)
+**Project Impact** (146 / 150 words)
 
 ```
 If this works, resisting manipulation stops being something you must find, join and be tracked to use. A librarian prints a kit on Monday and has it working by Friday. The open Tap Kit becomes a default for any public-interest information that has to reach people privately: safety, rights, health, scams.
 
-Anyone can change the wording, language and look to suit their own community. The cheapest, most private way to reach someone mid-crisis becomes an object they already own and can leave in a drawer.
+Anyone can adapt it to their own community. A bridge, not a moat. The cheapest, most private way to reach someone mid-crisis becomes an object they already own and can leave in a drawer.
 
 The wider change is cultural. People learn the names of the techniques, so false urgency and guilt-trips get called out loud, at work, in congregations, in families, online.
 
@@ -147,14 +147,14 @@ Success looks like hundreds of sites running the kit that I never placed myself,
 Persuasion that depends on silence: pressure sales, scams and control tactics that work because nobody names the technique. Quietly, also advice content locked behind accounts, paywalls and tracking, which this shows is unnecessary.
 ```
 
-**Project Milestones** (113 / 150 words)
+**Project Milestones** (124 / 150 words)
 
 ```
-Q1 (Jun-Aug 2027): Kick-off. Co-design sessions with three groups (survivors, librarians, advocates). Design the first 12 objects. Draft the open kit spec. Test every page on old phones, offline.
+Q1 (Jun-Aug 2027): Kick-off. Co-design sessions with three groups (survivors, librarians, advocates). Design the first 12 objects. Draft the open kit spec. Safety review of what a tap leaves on a phone; test every page offline on old phones.
 
-Q2 (Sep-Nov): Pilot at 10 sites. Present at MozFest. Record what people actually tap, ignore and misread, by hand count only.
+Q2 (Sep-Nov): Pilot at 10 sites. Present at MozFest. Record what people tap, ignore and misread, by hand count only.
 
-Q3 (Dec-Feb 2028): Revise from the pilot. Add plain-language and Spanish versions with partners. Run a public street series in the wildposting spirit.
+Q3 (Dec-Feb 2028): Revise from the pilot. Add plain-language and Spanish versions with partners. Run a street series in the wildposting spirit, placed with permission.
 
 Q4 (Mar-May): Publish Tap Kit v1 under an open licence, with a plain report of what failed. Hand over to at least three sites that run it without me.
 
@@ -166,7 +166,7 @@ Q4 (Mar-May): Publish Tap Kit v1 under an open licence, with a plain report of w
 ```
 Beyond the people who tap an object: libraries, shelters, schools and small nonprofits get a free, printable, private way to share safety information without buying software or collecting data. Families and friends who find a piece can pass it on. Designers and researchers get an open specification they can reuse for any public-interest message.
 
-Charitable purpose: education and public safety. All guides are free, ad-free and account-free, and the Fellowship outputs will be openly licensed.
+Charitable purpose: education and public safety. Privacy is built in, not offered as an option: no accounts, no ads, and Fellowship outputs openly licensed.
 
 I will make no safety claims beyond what independent reviewers have checked. Every factual statement carries a source and a "last checked" date. Pilot wording is co-designed with the people it is for, and anything a survivor advocate flags as risky does not ship.
 ```
