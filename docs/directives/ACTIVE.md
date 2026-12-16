@@ -95,3 +95,7 @@ Status at saving: decisions for all 56 catalogue categories written to design/hu
 ## Owner order, 2026-12-16 (verbatim)
 "We are not hiding the home page for safety - we are wowing people who come to my site for the first time with the design layout and high end design"
 Meaning I took: the first screen is built to WOW a first-time visitor with layout and high-end design. Safety stays as the owner's own listed invariants (Leave now, Calm, reduced-motion, crisis block) but must not make the page timid, hide things, or cut spectacle.
+
+## Owner order, 2026-12-16 (verbatim)
+"Ensure every design idea is made by a skill and not you, and every audit is done by a jury and not you"
+Confession at saving: I wrote the three comps (A lit shelf, B daylight gallery, C index) myself and read them myself, which breaks this order. They are withdrawn and were not sent. Design ideas come only from skill procedures (awwwards, impeccable, design-director, visual-art-director); audits come only from the jury skill.
