@@ -16,6 +16,12 @@
      Still stops every self-running effect and every sound for this visit. Nothing is saved (no storage, no cookies). */
   const root = document.documentElement;
   let still = false, rebuild = () => {};
+  /* performance governor: watches real frame times while the page scrolls. On a machine that cannot hold the frame rate it drops only the decorative canvases (skin, lamp, dust); every other effect stays. */
+  { let last = 0, moved = 0, n = 0, bad = 0;
+    addEventListener('scroll', () => { moved = performance.now(); }, { passive: true });
+    const tick = now => { if (last && now - moved < 150 && !document.hidden) { n++; if (now - last > 26) bad++; if (n >= 40) { if (bad / n > .3) { root.dataset.perf = 'lite'; return; } n = bad = 0; } } last = now; requestAnimationFrame(tick); };
+    requestAnimationFrame(tick); }
+
   const calm = () => reduce.matches || still;
   root.dataset.tier = (() => { try { const ok = !!document.createElement('canvas').getContext('webgl2'); return ok && (navigator.deviceMemory || 8) >= 4 && (navigator.hardwareConcurrency || 8) >= 4 ? 'high' : 'low'; } catch (e) { return 'low'; } })();
 
@@ -98,6 +104,22 @@
   // any tap on a real control gets a quiet tick (sound only when Sound is on)
   document.addEventListener('click', e => { if (e.target.closest('.chip, .btn, .pick, .bk a, .tool, .nav a, .menu-btn, .redo, .card a')) snd.play('tick'); });
 
+  /* ---------- Introduction film: full screen, silent, slowly zooms out, then dissolves into the homepage. Skippable; never on reload, back, a #link, Save-Data or reduced motion. ---------- */
+  { const el = $('#intro'); if (el && root.classList.contains('has-intro')) {
+      const v = $('#intro-video', el), skip = $('.intro-skip', el), others = [...document.body.children].filter(c => c !== el && c.tagName !== 'SCRIPT'); let done = false, started = false;
+      if (window.gsap) gsap.globalTimeline.pause();   // the page's own entrance waits until the film has gone
+      others.forEach(c => { c.inert = true; }); skip.focus({ preventScroll: true });
+      const finish = () => { if (done) return; done = true; if (window.gsap) gsap.globalTimeline.resume(); others.forEach(c => { c.inert = false; }); el.classList.add('is-out');
+        const end = () => { el.remove(); root.classList.remove('has-intro'); const m = $('#main'); if (m) { m.tabIndex = -1; m.focus({ preventScroll: true }); } }; el.addEventListener('transitionend', e => { if (e.target === el) end(); }); setTimeout(end, 1800); };
+      v.addEventListener('playing', () => { if (started) return; started = true; el.classList.add('is-on'); const dur = (v.duration || 9.5) * 1000;
+        if (v.animate) v.animate([{ transform: 'scale(1.34)' }, { transform: 'scale(1)' }], { duration: dur, easing: 'cubic-bezier(.3,.12,.25,1)', fill: 'forwards' }); });
+      v.addEventListener('timeupdate', () => { if (v.duration && v.currentTime > v.duration - 1.25) finish(); });
+      v.addEventListener('ended', finish); v.addEventListener('error', finish);
+      const p = v.play(); if (p && p.catch) p.catch(finish);
+      setTimeout(() => { if (!started) finish(); }, 4000); setTimeout(finish, 14000);   // never stuck: no playback in 4s, or any hang, and the page just opens
+      skip.addEventListener('click', finish); el.addEventListener('click', finish);
+    } }
+
   /* ---------- Leave: one tap (or Esc twice) to a neutral page, replacing this one in history ---------- */
   const leave = () => { try { snd.kill(); document.querySelectorAll('audio').forEach(a => a.pause()); if (window.__nfAudio) window.__nfAudio.pause(); if (window.gsap) gsap.globalTimeline.pause(); } catch (e) {} try { document.title = ''; document.documentElement.style.visibility = 'hidden'; } catch (e) {} location.replace('https://www.google.com/search?q=weather'); };
   $$('[data-leave]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); leave(); }));
@@ -171,135 +193,32 @@
   /* The bigger picture: its three books show openly, like the other shelves (owner, 13 Dec 2026; the hold-to-open door is gone). */
   $$('.shelf .books').forEach(ul => ul.addEventListener('scrollend', () => { if (ul.scrollWidth > ul.clientWidth + 4) { buzz(4); snd.play('tick'); } }));
 
-  /* ---------- Portals: strontium charges in light, then glows and fades in the dark ----------
-     v19: the glow is painted. Where the light touched is where it glows: a small charge map masks the night photo on a canvas,
-     and the canvas fades with the afterglow curve. Under Still / reduced motion the whole photo simply glows (the v18 behaviour). */
-  const wkEl = $('.workshop'), wkVal = new Map();   // the whole room takes the colour of whichever pendant is brightest
-  const wkSet = (fig, val) => { if (!wkEl) return; wkVal.set(fig, val); let best = fig, m = 0; wkVal.forEach((v, f) => { if (v > m) { m = v; best = f; } });
-    wkEl.style.setProperty('--wk', m.toFixed(3)); const h = best.style.getPropertyValue('--hue'); if (h) wkEl.style.setProperty('--wc', h); };
-  const CHARGE_S = 1.2, GLOW_S = 7;   // hold ~1.2 s to charge fully; the afterglow fades over ~7 s, fast at first then slow, like the real thing
-  const veil = document.createElement('div'); veil.className = 'veil'; veil.setAttribute('aria-hidden', 'true'); document.body.appendChild(veil);
-  let lightsOffDone = false;
-  // the first full charge of the visit: the rest of the page goes dark for a moment so the pendant glows alone (Leave now stays above it)
-  const lightsOff = li => {
-    if (lightsOffDone || calm() || !hasG) return; lightsOffDone = true;
-    li.classList.add('is-raised');
-    gsap.timeline({ onComplete: () => li.classList.remove('is-raised') })
-      .to(veil, { opacity: .93, duration: .6, ease: 'power2.out' })
-      .to(veil, { opacity: 0, duration: 1.4, ease: 'power2.inOut' }, '+=2.2');
-  };
-  const DPR = Math.min(2, devicePixelRatio || 1);
-  $$('.portal').forEach(fig => {
-    const li = fig.parentElement, night = $('.night', fig), day = $('.day', fig), btn = $('.charge', li), label = $('.label', btn), live = $('.portal-status', li), name = fig.dataset.name;
-    const v = { c: 0, g: 0 }; let chargeT, glowT, held = false, hum = null, buzzT = 0, trickle = false;
-    // layers: the painted glow, the afterglow trail, a moving glint
-    const mk = (tag, cls) => { const e = document.createElement(tag); e.className = cls; e.setAttribute('aria-hidden', 'true'); return e; };
-    const cv = mk('canvas', 'glowpaint'), tr = mk('canvas', 'trail'), glint = mk('span', 'glint');
-    fig.insertBefore(cv, $('.lamp', fig)); fig.appendChild(tr); fig.appendChild(glint);
-    const gx = cv.getContext('2d'), tx = tr.getContext('2d');
-    const map = document.createElement('canvas'); map.width = map.height = 96; const mx = map.getContext('2d');
-    let S = 0, px = .5, py = .5, brushR = .2, parts = [], trRaf = 0;
-    const sizeCv = () => { const w = Math.round(fig.clientWidth * DPR); if (w && w !== S) { S = w; cv.width = cv.height = tr.width = tr.height = w; } };
-    const painted = () => !calm() && night.complete && night.naturalWidth > 0;
-    const paintAt = (x, y, r, a) => { const g = mx.createRadialGradient(x * 96, y * 96, 0, x * 96, y * 96, Math.max(1, r * 96)); g.addColorStop(0, `rgba(255,255,255,${a})`); g.addColorStop(1, 'rgba(255,255,255,0)'); mx.fillStyle = g; mx.fillRect(0, 0, 96, 96); };
-    const redraw = () => {
-      sizeCv(); gx.globalCompositeOperation = 'source-over'; gx.clearRect(0, 0, S, S);
-      if (!painted()) return;
-      // painted light at full strength on top of the whole pendant's own glow, so a short hold still clearly glows
-      gx.drawImage(night, 0, 0, S, S); gx.globalCompositeOperation = 'destination-in'; gx.drawImage(map, 0, 0, S, S);
-      gx.globalCompositeOperation = 'destination-over'; gx.globalAlpha = .7; gx.drawImage(night, 0, 0, S, S); gx.globalAlpha = 1;
-    };
-    const clearMap = () => { mx.clearRect(0, 0, 96, 96); redraw(); };
+
+  /* ---------- Guided meditation: one tap starts it; it keeps playing while the visitor scrolls. Audio loads only on tap, nothing is stored. ---------- */
+  (() => {
+    const box = $('#med'), go = $('#med-go'), top = $('#med-top'); if (!go || !top) return;
+    const label = $('.med-l', go), bar = $('.med-bar i', box); let a = null;
     const paint = () => {
-      const c = v.c.toFixed(3); fig.style.setProperty('--c', c); btn.style.setProperty('--c', c);
-      if (painted()) { cv.style.opacity = v.g; night.style.opacity = 0; } else { night.style.opacity = v.g; cv.style.opacity = 0; }
-      day.style.opacity = 1 - v.g * .92; wkSet(fig, Math.max(v.c * .9, v.g * .85)); if (wkEl && v.c + v.g > .02) { const r = fig.getBoundingClientRect(); wkEl.style.setProperty('--bx', (r.left + r.width / 2).toFixed(0) + 'px'); wkEl.style.setProperty('--by', (r.top + r.height / 2).toFixed(0) + 'px'); } glint.style.opacity = (v.g * .55).toFixed(3);
+      const on = !!a && !a.paused, started = !!a;
+      [go, top].forEach(b => b.setAttribute('aria-pressed', on)); box.classList.toggle('is-on', on); top.classList.toggle('is-on', on);
+      label.textContent = on ? 'Pause' : (started && a.currentTime > 1 && !a.ended ? 'Resume' : 'Click here');
+      top.setAttribute('aria-label', on ? 'Pause the guided meditation' : (started && !a.ended ? 'Resume the guided meditation' : 'Play the guided meditation'));
+      const w = top.querySelector('.ico-w'); if (w) w.textContent = on ? 'Pause' : 'Meditate';
     };
-    const rest = () => { fig.classList.remove('is-glowing', 'is-charging'); label.textContent = 'Hold to charge'; };
-    // while held, the light spreads out from the finger and soaks in
-    const soak = () => { if (!held) return; brushR = Math.min(.85, brushR + .02); paintAt(px, py, brushR, .2); redraw(); requestAnimationFrame(soak); };
-    const decay = (peak, len, done) => {
-      if (glowT) glowT.kill();
-      glowT = gsap.timeline()
-        .to(v, { g: peak, duration: .35, ease: 'power2.out', onUpdate: paint })
-        .to(v, { c: 0, duration: .5, ease: 'power2.out', onUpdate: paint }, 0)
-        .to(v, { g: 0, duration: len, ease: 'power1.out', onUpdate: paint, onComplete: () => { rest(); live.textContent = ''; clearMap(); if (done) done(); } });
+    const toggle = () => {
+      if (!a) {
+        a = new Audio('/media/v18/meditation.mp3'); a.preload = 'auto';
+        a.addEventListener('play', paint); a.addEventListener('pause', paint); a.addEventListener('ended', () => { a.currentTime = 0; paint(); bar.style.transform = 'scaleX(0)'; });
+        a.addEventListener('timeupdate', () => { if (a.duration) bar.style.transform = 'scaleX(' + (a.currentTime / a.duration).toFixed(4) + ')'; });
+        a.addEventListener('error', () => { label.textContent = 'Could not load'; setTimeout(() => { a = null; paint(); }, 2500); });
+      }
+      if (a.paused) a.play().catch(() => paint()); else a.pause();
+      paint();
     };
-    const glow = () => {
-      if (!held) return; held = false; if (hum) { hum.stop(); hum = null; } clearTimeout(buzzT);
-      if (chargeT) chargeT.kill(); fig.classList.remove('is-charging');
-      if (v.c < .05) { v.c = 0; v.g = 0; paint(); rest(); clearMap(); return; }
-      fig.classList.add('is-glowing'); label.textContent = 'Glowing'; snd.play('chime');
-      live.textContent = `${name} is glowing in the dark.`;
-      if (!hasG || calm()) { v.g = 1; v.c = 0; paint(); return; }   // reduced motion: it simply glows until charged again
-      const full = v.c > .97;
-      decay(Math.min(1, .6 + v.c), GLOW_S * Math.max(.5, v.c));
-      if (full) lightsOff(li);
-    };
-    const charge = () => {
-      if (held) return; held = true; trickle = false;
-      if (glowT) glowT.kill(); fig.classList.add('is-charging'); label.textContent = 'Charging';
-      hum = snd.hum(); buzz(6);
-      // Android: a pulse that quickens as the charge rises (iPhone gets one tick at the start and one at full)
-      if ('vibrate' in navigator && !still) { let gap = 220; const pulse = () => { buzz(6); gap = Math.max(60, gap * .8); buzzT = setTimeout(pulse, gap); }; buzzT = setTimeout(pulse, gap); }
-      if (!hasG || calm()) { v.c = 1; v.g = 0; mx.fillStyle = '#fff'; mx.fillRect(0, 0, 96, 96); paint(); return; }
-      if (v.g > 0) gsap.to(v, { g: 0, duration: .25, ease: 'power2.out', onUpdate: paint });   // from glowing back to the light, no snap
-      brushR = .2; requestAnimationFrame(soak);
-      chargeT = gsap.to(v, { c: 1, duration: CHARGE_S * (1 - v.c), ease: 'none', onUpdate: () => { paint(); if (hum) hum.set(v.c); }, onComplete: () => { clearTimeout(buzzT); buzz(18); snd.play('full'); } });
-    };
-    const at = e => { const r = fig.getBoundingClientRect(); px = gsap.utils.clamp(0, 1, (e.clientX - r.left) / r.width); py = gsap.utils.clamp(0, 1, (e.clientY - r.top) / r.height); fig.style.setProperty('--lx', px * 100 + '%'); fig.style.setProperty('--ly', py * 100 + '%'); };
-    // afterglow trail: moving over a glowing pendant sheds a few sparks of light
-    const sparks = () => {
-      trRaf = 0; sizeCv(); tx.clearRect(0, 0, S, S); tx.globalCompositeOperation = 'lighter';
-      parts = parts.filter(q => (q.life -= 1 / 60) > 0);
-      for (const q of parts) { q.x += q.vx; q.y += q.vy; q.vy -= .00012; const a = q.life * q.life; tx.fillStyle = `rgba(180,255,236,${(a * .9).toFixed(3)})`; tx.beginPath(); tx.arc(q.x * S, q.y * S, q.r * DPR * (1 + (1 - q.life)), 0, 6.283); tx.fill(); }
-      if (parts.length) trRaf = requestAnimationFrame(sparks);
-    };
-    const shed = () => {
-      if (calm() || v.g < .15 || parts.length > 80) return;
-      for (let i = 0; i < 2; i++) parts.push({ x: px, y: py, vx: (Math.random() - .5) * .006, vy: (Math.random() - .5) * .006, r: .8 + Math.random() * 1.6, life: .7 + Math.random() * .5 });
-      if (!trRaf) trRaf = requestAnimationFrame(sparks);
-    };
-    [fig, btn].forEach(el => {
-      el.addEventListener('pointerdown', e => {
-        if (e.button > 0) return;
-        if (el === fig) at(e); else { px = py = .5; fig.style.setProperty('--lx', '50%'); fig.style.setProperty('--ly', '50%'); }
-        try { el.setPointerCapture(e.pointerId); } catch (x) {}
-        charge();
-      });
-      el.addEventListener('pointerup', glow);
-      el.addEventListener('pointercancel', glow);
-      el.addEventListener('contextmenu', e => e.preventDefault());
-    });
-    const fine = matchMedia('(hover: hover) and (pointer: fine)');
-    fig.addEventListener('pointermove', e => {
-      at(e); fig.style.setProperty('--gx', px * 100 + '%'); fig.style.setProperty('--gy', py * 100 + '%');
-      shed();
-      // the UV lamp: just passing over a pendant charges it a little where the light falls
-      if (!held && fine.matches && !calm() && v.g < .05) { paintAt(px, py, .14, .06); redraw(); trickle = true; }
-    });
-    fig.addEventListener('pointerleave', () => { if (trickle && !held && v.g < .05 && !calm() && hasG) { trickle = false; fig.classList.add('is-glowing'); decay(.5, GLOW_S * .55); } });
-    // keyboard: hold Space or Enter to charge, let go to glow
-    btn.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); px = py = .5; fig.style.setProperty('--lx', '50%'); fig.style.setProperty('--ly', '50%'); charge(); } });
-    btn.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); glow(); } });
-    btn.addEventListener('blur', glow);
-    new ResizeObserver(() => { sizeCv(); redraw(); }).observe(fig);
-    paint();
-  });
-  // phones that allow it without asking (Android): tilting the phone moves the glint across every glowing pendant
-  if ('DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function' && !matchMedia('(pointer: fine)').matches) {
-    const portals = $$('.portal');
-    addEventListener('deviceorientation', e => { if (e.gamma == null || calm()) return; const x = 50 + gsap.utils.clamp(-40, 40, e.gamma * 1.4), y = 50 + gsap.utils.clamp(-40, 40, (e.beta - 45) * 1.2); portals.forEach(f => { f.style.setProperty('--gx', x + '%'); f.style.setProperty('--gy', y + '%'); }); });
-  }
-  // the UV lamp follows the pointer through the dark Workshop (desktop)
-  if (matchMedia('(hover: hover) and (pointer: fine)').matches && hasG) {
-    const uv = document.createElement('div'); uv.className = 'uv'; uv.setAttribute('aria-hidden', 'true'); document.body.appendChild(uv);
-    const ux = gsap.quickTo(uv, 'x', { duration: .35, ease: 'power3.out' }), uy = gsap.quickTo(uv, 'y', { duration: .35, ease: 'power3.out' });
-    const wk = $('.workshop');
-    wk.addEventListener('pointerenter', () => uv.classList.add('is-on'));
-    wk.addEventListener('pointerleave', () => uv.classList.remove('is-on'));
-    wk.addEventListener('pointermove', e => { ux(e.clientX); uy(e.clientY); });
-  }
+    go.addEventListener('click', toggle); top.addEventListener('click', toggle);
+    // Quick exit must silence it too
+    document.addEventListener('click', e => { if (e.target.closest('[data-leave]') && a) a.pause(); }, true);
+  })();
 
   /* ---------- v19 batch 5: footer, counter, support, motif, the glow secret ---------- */
   // back to the light: up to the top (the burn reverses with the scroll)
@@ -416,12 +335,13 @@
     let W = 0, H = 0, raf = 0, on = true, t = 0;
     const N = root.dataset.tier === 'high' ? 46 : 22, motes = [];
     const cap = $('figcaption', stage);
-    const size = () => { const r = stage.getBoundingClientRect(), ch = cap && cap.offsetParent ? cap.offsetHeight + 16 : 0; if (Math.round(r.width) === W && Math.round(r.height - ch) === H) return; W = Math.round(r.width); H = Math.round(r.height - ch); cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; };
+    const size = () => { const r = stage.getBoundingClientRect(), ch = cap && cap.offsetParent ? cap.offsetHeight + 16 : 0; if (Math.round(r.width) === W && Math.round(r.height - ch) === H) return; W = Math.round(r.width); H = Math.round(r.height - ch); cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px';
+    };
     size();
     for (let i = 0; i < N; i++) motes.push({ x: Math.random(), y: Math.random(), r: .5 + Math.random() * 1.4, v: .00025 + Math.random() * .0006, ph: Math.random() * 6.28, a: .15 + Math.random() * .45 });
     const glow = root.classList.contains('after-dark') ? '134,236,210' : '231,199,125';
     const draw = () => {
-      raf = requestAnimationFrame(draw); if (!on) return; t += 1;
+      raf = requestAnimationFrame(draw); if (!on || root.dataset.perf === 'lite') return; t += 1;
       g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
       for (const m of motes) {
         m.y -= m.v; if (m.y < -.05) { m.y = 1.05; m.x = Math.random(); }
@@ -441,22 +361,21 @@
   function lamp() {
     const doors = $('.doors'), grid = $('.door-grid'); if (!doors || !grid) return () => {};
     const cv = document.createElement('canvas'); cv.className = 'lamp-cv'; cv.setAttribute('aria-hidden', 'true'); doors.appendChild(cv);
-    const g = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1), fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
-    let W = 0, H = 0, gy = 0, raf = 0, on = true, dusk = 0, px = -1, py = -1, lx = .16, ly = .24, tx = lx, ty = ly, t = 0;
+    const g = cv.getContext('2d'), dpr = Math.min(1.25, devicePixelRatio || 1), fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+    const clip = document.createElement('div'); clip.className = 'lamp-clip'; clip.setAttribute('aria-hidden', 'true'); const bl = document.createElement('div'); bl.className = 'lamp-bloom'; clip.appendChild(bl); doors.insertBefore(clip, cv);
+    let W = 0, H = 0, gy = 0, R = 0, raf = 0, on = true, dusk = 0, px = -1, py = -1, lx = .16, ly = .24, tx = lx, ty = ly, t = 0;
     const N = root.dataset.tier === 'high' ? 96 : 52, M = [];
-    const size = () => { const r = doors.getBoundingClientRect(), gr = grid.getBoundingClientRect(); W = Math.round(r.width); H = Math.round(r.height); gy = gr.top - r.top; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; };
+    const size = () => { const r = doors.getBoundingClientRect(), gr = grid.getBoundingClientRect(); W = Math.round(r.width); H = Math.round(r.height); gy = gr.top - r.top; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px';
+      R = Math.max(W, H) * .55; bl.style.width = bl.style.height = (R * 2) + 'px'; clip.style.height = Math.max(0, gy - 20) + 'px'; };
     size();
     for (let i = 0; i < N; i++) M.push({ x: Math.random(), y: Math.random(), r: .6 + Math.random() * 1.8, v: .00016 + Math.random() * .0006, ph: Math.random() * 6.28, a: .25 + Math.random() * .6, vx: 0, vy: 0 });
     const draw = () => {
-      raf = requestAnimationFrame(draw); if (!on) return; t++;
+      raf = requestAnimationFrame(draw); if (!on || root.dataset.perf === 'lite') return; t++;
       lx += (tx - lx) * .06; ly += (ty - ly) * .06;
+      bl.style.transform = `translate3d(${(lx * W - R).toFixed(1)}px,${(ly * H - R).toFixed(1)}px,0)`;   // the lamp's bloom moves on the compositor, not in the canvas
+      if (t & 1) return;
       const par = root.dataset.theme === 'parchment', warm = par ? '168,118,32' : '231,199,125', mint = par ? '12,120,96' : '134,236,210';
       g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
-      // the lamp's bloom, only in the light above the seam
-      g.save(); g.beginPath(); g.moveTo(0, 0); g.lineTo(W, 0); g.lineTo(W, gy - 40); g.lineTo(0, gy); g.closePath(); g.clip();
-      const R = Math.max(W, H) * .55, rg = g.createRadialGradient(lx * W, ly * H, 0, lx * W, ly * H, R);
-      rg.addColorStop(0, `rgba(${warm},${((par ? .17 : .24) * (1 - dusk * .85)).toFixed(3)})`); rg.addColorStop(1, `rgba(${warm},0)`);
-      g.fillStyle = rg; g.fillRect(0, 0, W, H); g.restore();
       for (const m of M) {
         m.y -= m.v * (1 + dusk * .7); if (m.y < -.03) { m.y = 1.03; m.x = Math.random(); }
         let x = (m.x + Math.sin(t * .004 + m.ph) * .018) * W + m.vx, y = m.y * H + m.vy;
@@ -479,7 +398,7 @@
     const at = e => { const r = doors.getBoundingClientRect(); px = e.clientX - r.left; py = e.clientY - r.top; tx = Math.min(.9, Math.max(.06, px / W)); ty = Math.min(.5, Math.max(.1, py / H)); };
     const away = () => { px = py = -1; tx = .16; ty = .24; };
     doors.addEventListener('pointermove', at, { passive: true }); doors.addEventListener('pointerleave', away); doors.addEventListener('pointercancel', away); doors.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') away(); });
-    const st = ScrollTrigger.create({ trigger: doors, start: 'top top', end: 'bottom top', onUpdate: s => { dusk = s.progress; doors.style.setProperty('--dusk', dusk.toFixed(3)); } });
+    const st = ScrollTrigger.create({ trigger: doors, start: 'top top', end: 'bottom top', onUpdate: s => { dusk = s.progress; bl.style.opacity = (1 - dusk * .85).toFixed(3); doors.style.setProperty('--dusk', dusk.toFixed(3)); } });
     // the doors lean toward the pointer (mouse only; the phone form is the art drifting as you scroll, in CSS)
     const tiles = $$('.door-t'), offs = [];
     if (fine) tiles.forEach(el => {
@@ -533,7 +452,7 @@
   /* The skin: a field of pigment cells over the whole page. It swells with scroll, ripples where you touch, and flashes mint when a signal crosses. */
   function skin() {
     const cv = document.createElement('canvas'); cv.className = 'skin-cv'; cv.setAttribute('aria-hidden', 'true'); document.body.appendChild(cv);
-    const g = cv.getContext('2d'), dpr = Math.min(1.5, devicePixelRatio || 1), phone = matchMedia('(max-width:767px)').matches, S = phone ? 28 : 30;
+    const g = cv.getContext('2d'), dpr = .5, phone = matchMedia('(max-width:767px)').matches, S = phone ? 28 : 30;   // half resolution: the cells are soft, and a quarter of the pixels is a quarter of the cost
     let W = 0, H = 0, raf = 0, on = true, t = 0, sy = scrollY, vel = 0, still = 0, fade = 0; const rip = [];
     const size = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; }; size();
     const rs = () => size(); addEventListener('resize', rs);
@@ -550,8 +469,8 @@
     addEventListener('pointermove', pm, { passive: true }); addEventListener('pointerdown', pd, { passive: true });
     const io = () => { on = !document.hidden; }; document.addEventListener('visibilitychange', io);
     const draw = () => {
-      raf = requestAnimationFrame(draw); if (!on) return; t++; if (t & 1) return;
-      const ny = scrollY; vel += (Math.abs(ny - sy) - vel) * .12; sy = ny;
+      raf = requestAnimationFrame(draw); if (!on || root.dataset.perf === 'lite') return; t++; const ny = scrollY, moving = Math.abs(ny - sy) > 1; if (t % (moving ? 8 : 3)) return;   // 20 fps at rest, ~7 fps while the page scrolls (the field swells slowly)
+       vel += (Math.abs(ny - sy) - vel) * .12; sy = ny;
       for (let i = 0; i < 3; i++) amb[i] += (ambT[i] - amb[i]) * .06;
       const par = root.dataset.theme === 'parchment', mint = par ? '8,110,88' : '134,236,210', ember = par ? '120,72,20' : amb.map(Math.round).join(',');
       g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
@@ -567,8 +486,8 @@
         const p = flash > .35 ? MP : B[Math.min(3, w * 4 | 0)]; if (p === MP) anyMint = true;
         p.moveTo(x + rad, y); p.arc(x, y, rad, 0, 6.2832);
       }
-      B.forEach((p, i) => { g.fillStyle = `rgba(${ember},${.03 + i * .022})`; g.fill(p); });
-      if (anyMint) { const rc = rip.length && rip[rip.length - 1].c; g.fillStyle = `rgba(${rc ? rc.join(',') : mint},.45)`; g.fill(MP); }
+      B.forEach((p, i) => { g.fillStyle = `rgba(${ember},${.02 + i * .014})`; g.fill(p); });
+      if (anyMint) { const rc = rip.length && rip[rip.length - 1].c; g.fillStyle = `rgba(${rc ? rc.join(',') : mint},.2)`; g.fill(MP); }
     };
     const st = setTimeout(draw, 700);
     return () => { clearTimeout(st); cancelAnimationFrame(raf); removeEventListener('resize', rs); removeEventListener('scroll', sc); clearTimeout(scT); removeEventListener('pointermove', pm); removeEventListener('pointerdown', pd); document.removeEventListener('visibilitychange', io); cv.remove(); };
@@ -616,7 +535,7 @@
       if (pushed && !fromPop) { pushed = false; history.back(); } else pushed = false;
       if (host) host.focus({ preventScroll: true });
     };
-    const click = e => { const h = e.target.closest('.shelf .bk, .tools .tool'); if (!h || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || still()) return; e.preventDefault(); open(h); };
+    const click = e => { const h = e.target.closest('.tools .tool'); if (!h || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || still()) return; e.preventDefault(); open(h); };
     const pop = () => { if (!sh.hidden) { pushed = false; shut(true); } };
     const key = e => { if (sh.hidden || e.key !== 'Tab') return; const f = [$go, $x]; const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[1].focus(); } else if (!e.shiftKey && i === 1) { e.preventDefault(); f[0].focus(); } else if (i < 0) { e.preventDefault(); $go.focus(); } };
     $x.addEventListener('click', () => shut(false)); document.addEventListener('click', click); addEventListener('popstate', pop); document.addEventListener('keydown', key);
@@ -632,16 +551,6 @@
     const hide = () => { done = true; h.classList.remove('show'); clearTimeout(t1); clearTimeout(t2); };
     t1 = setTimeout(show, 9000); addEventListener('scroll', onScroll, { passive: true }); seal.addEventListener('click', hide);
     return () => { clearTimeout(t1); clearTimeout(t2); removeEventListener('scroll', onScroll); seal.removeEventListener('click', hide); h.classList.remove('show'); };
-  }
-
-  /* the introduction video gets a real play button over the poster; the browser's own controls stay underneath for scrubbing and captions */
-  function cinemaPlay() {
-    const v = $('#intro-video'), fr = v && v.closest('.frame'); if (!v || !fr) return () => {};
-    const b = document.createElement('button'); b.type = 'button'; b.className = 'cin-play'; b.setAttribute('aria-label', 'Play the introduction video');
-    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>'; fr.appendChild(b);
-    const sync = () => { b.hidden = !v.paused; }, go = () => { const r = v.play(); if (r && r.catch) r.catch(() => {}); };
-    b.addEventListener('click', go); ['play', 'pause', 'ended'].forEach(e => v.addEventListener(e, sync)); sync();
-    return () => { b.remove(); ['play', 'pause', 'ended'].forEach(e => v.removeEventListener(e, sync)); };
   }
 
   /* tool names decode into place the first time they are reached */
@@ -694,28 +603,7 @@
     }, onLeave: () => show(false), onLeaveBack: () => show(false) });
     return () => { st.kill(); show(false); ghost.remove(); };
   }
-  // batch 6.3: desktop wheels glide (trackpads, keyboards, scrollbars and phones keep their own native scrolling)
-  function glide() {
-    let target = scrollY, cur = scrollY, raf = 0, active = false;
-    const max = () => document.documentElement.scrollHeight - innerHeight;
-    const step = () => {
-      cur += (target - cur) * .12;
-      if (Math.abs(target - cur) < .5) { cur = target; active = false; raf = 0; scrollTo({ top: cur, behavior: 'instant' }); return; }
-      scrollTo({ top: cur, behavior: 'instant' }); raf = requestAnimationFrame(step);
-    };
-    const wheel = e => {
-      if (e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || document.documentElement.classList.contains('has-sheet')) return;
-      const d = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * innerHeight : e.deltaY;
-      if (e.deltaMode === 0 && Math.abs(d) < 50 && !active) return;   // small, continuous deltas are a trackpad: leave them native
-      e.preventDefault();
-      if (!active) { cur = target = scrollY; active = true; }
-      target = gsap.utils.clamp(0, max(), target + d);
-      if (!raf) raf = requestAnimationFrame(step);
-    };
-    const keyOrBar = () => { if (active) { cancelAnimationFrame(raf); raf = 0; active = false; } };
-    addEventListener('wheel', wheel, { passive: false }); addEventListener('keydown', keyOrBar); addEventListener('pointerdown', keyOrBar);
-    return () => { removeEventListener('wheel', wheel); removeEventListener('keydown', keyOrBar); removeEventListener('pointerdown', keyOrBar); cancelAnimationFrame(raf); };
-  }
+  // (batch 6.3 "glide" removed 16 Dec 2026: a non-passive wheel listener that called scrollTo every frame kept the browser from scrolling on the compositor thread, which was the stutter. Native wheel scrolling is already smooth.)
 
   /* ---------- Motion (GSAP). Reduced motion: nothing self-running; scroll-linked motion stays. ---------- */
   if (!hasG) return;
@@ -813,7 +701,7 @@
       cleanups.push(lamp());
       cleanups.push(notice());
       cleanups.push(skin());
-      { let tn = null; const tt = setTimeout(() => { tn = tint(); }, 1800); cleanups.push(() => { clearTimeout(tt); if (tn) tn(); }); } { let bs = null; const bt = setTimeout(() => { bs = bookSheet(); }, 2000); cleanups.push(() => { clearTimeout(bt); if (bs) bs(); }); } cleanups.push(sealHint()); cleanups.push(cinemaPlay());
+      { let tn = null; const tt = setTimeout(() => { tn = tint(); }, 1800); cleanups.push(() => { clearTimeout(tt); if (tn) tn(); }); } { let bs = null; const bt = setTimeout(() => { bs = bookSheet(); }, 2000); cleanups.push(() => { clearTimeout(bt); if (bs) bs(); }); } cleanups.push(sealHint());
       $$('.so-art, .portals, .cinema').forEach(so => { ScrollTrigger.create({ trigger: so, start: 'top 90%', end: 'bottom 10%', onToggle: st => { if (st.isActive) root.dataset.skin = 'off'; else if (root.dataset.skin === 'off') delete root.dataset.skin; } }); });
       // when the author speaks plainly the page stops performing: the skin goes still and the words light up as they are read
       { const ab = $('.about'); if (ab) {
@@ -857,14 +745,8 @@
         if (castIco) { const ps = $$('path', castIco); gsap.fromTo(ps, { drawSVG: '0%' }, { drawSVG: '100%', duration: .9, stagger: .15, ease: 'power2.inOut', delay: .2 }); }
       } });
       cleanups.push(flight());
-      if (!matchMedia('(min-width: 901px)').matches) $$('.shelf').forEach(sh => gsap.fromTo(sh, { y: 40, scale: .97 }, { y: 0, scale: 1, ease: 'none', scrollTrigger: { trigger: sh, start: 'top 100%', end: 'top 60%', scrub: .4 } }));
-      if (fine) cleanups.push(glide());
-      // stacking shelves: the shelf being covered sinks back a little as the next one slides over it
-      const shelfEls = $$('.shelf');
-      if (matchMedia('(min-width: 901px)').matches) shelfEls.slice(0, -1).forEach((sh, i) => gsap.fromTo(sh, { scale: 1, filter: 'brightness(1)' }, { scale: .95, filter: 'brightness(.55)', ease: 'none',
-        scrollTrigger: { trigger: shelfEls[i + 1], start: 'top 40%', end: () => 'top ' + ($('.top').offsetHeight + 8) + 'px', scrub: .3 } }));
-      // page turn: Tools, The Listening Room and the support panel arrive with a diagonal edge sweeping down, like a turning page
-      if (matchMedia('(min-width: 901px)').matches) $$('#tools, #music, #support').forEach(sec => gsap.fromTo(sec, { clipPath: 'polygon(0% 0%, 100% 0%, 100% 0%, 0% 35%)' }, { clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 135%)', ease: 'none',
+      // page turn: Tools and the support panel arrive with a diagonal edge sweeping down, like a turning page (clip-path, once per section)
+      if (matchMedia('(min-width: 901px)').matches) $$('#tools, #support').forEach(sec => gsap.fromTo(sec, { clipPath: 'polygon(0% 0%, 100% 0%, 100% 0%, 0% 35%)' }, { clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 135%)', ease: 'none',
         scrollTrigger: { trigger: sec, start: 'top 95%', end: 'top 25%', scrub: .4, onLeave: () => gsap.set(sec, { clipPath: 'none' }), onEnterBack: () => {} } }));
       // section titles rise line by line into a mask as they arrive (once), on every screen
       $$('.sec-head h2, .workshop h3, .support h2').forEach(h => {
@@ -961,34 +843,94 @@
   { const inputs = 'input:not([type=hidden]),textarea,select';
     const kb = () => root.classList.toggle('kb-up', !!(document.activeElement && document.activeElement.matches && document.activeElement.matches(inputs)) || (window.visualViewport && visualViewport.height < innerHeight * .78));
     addEventListener('focusin', kb); addEventListener('focusout', () => setTimeout(kb, 60)); if (window.visualViewport) visualViewport.addEventListener('resize', kb); }
-  // library: shelf strip + live filter. Every book stays in the page; the filter only hides.
-  { const strip = $('#cat-strip'), q = $('#lib-q'), st = $('#lib-status'), lis = $$('#library .books li[data-shelf]'), shelves = $$('#library .shelf'), door = $('#door'); let cat = 'all';
-    const setCat = c => { cat = c; $$('.cat', strip).forEach(x => x.setAttribute('aria-pressed', String(x.dataset.cat === c))); };
-    const apply = () => { const t = q.value.trim().toLowerCase(); let n = 0;
+  // library: one sideways reel with every book, a shelf filter, search, and a full description beside the cover of the book you choose.
+  { const strip = $('#cat-strip'), pill = $('.seg-pill', strip), q = $('#lib-q'), st = $('#lib-status'), track = $('#reel-track'), lis = $$('li', track), detail = $('#detail'), arts = $$('.dt', detail),
+      bar = $('.reel-prog i'), prev = $('.reel-nav.prev'), next = $('.reel-nav.next'), hint = $('#reel-count'), total = lis.length;
+    let cat = 'all', cur = '', raf = 0, centers = [], dragged = false;
+    const smooth = () => (reduce.matches || root.hasAttribute('data-calm') || still) ? 'auto' : 'smooth';
+    const shown = () => lis.filter(li => !li.hidden);
+    const place = () => { const b = $('.cat[aria-pressed=true]', strip); if (b) { strip.classList.add('ready'); pill.style.setProperty('--x', b.offsetLeft + 'px'); pill.style.setProperty('--w', b.offsetWidth + 'px'); } };
+    const measure = () => { centers = lis.map(li => li.hidden ? 1e9 : li.offsetLeft + li.offsetWidth / 2); };
+    // coverflow: the book in the middle faces you, the ones either side turn away a little (transforms only, once per frame)
+    const tilt = () => { raf = 0; const w = track.clientWidth, sl = track.scrollLeft, max = track.scrollWidth - w, flat = reduce.matches || root.hasAttribute('data-calm') || still;
+      lis.forEach((li, i) => { if (li.hidden) return; const k = Math.max(-1, Math.min(1, (centers[i] - sl - w / 2) / (w * .5)));
+        li.style.setProperty('--ry', flat ? '0deg' : (k * -14).toFixed(1) + 'deg'); li.style.setProperty('--sc', flat ? '1' : (1 - Math.abs(k) * .08).toFixed(3)); });
+      const vis = max > 0 ? w / track.scrollWidth : 1; bar.style.width = (vis * 100).toFixed(1) + '%'; bar.style.transform = 'translateX(' + (max > 0 ? sl / max * (1 / vis - 1) * 100 : 0).toFixed(1) + '%)';
+      prev.disabled = sl < 4; next.disabled = max <= 0 || sl > max - 4; };
+    const queue = () => { if (!raf) raf = requestAnimationFrame(tilt); };
+    track.addEventListener('scroll', queue, { passive: true });
+    const refresh = () => { measure(); place(); tilt(); }; addEventListener('resize', refresh); if (document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);
+    const page = dir => track.scrollBy({ left: dir * Math.max(240, track.clientWidth * .8), behavior: smooth() });
+    prev.addEventListener('click', () => page(-1)); next.addEventListener('click', () => page(1));
+    // dragging with a mouse (touch and trackpads already scroll sideways natively)
+    track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button) return; const x0 = e.clientX, l0 = track.scrollLeft; dragged = false;
+      const mv = m => { const dx = m.clientX - x0; if (!dragged && Math.abs(dx) > 5) { dragged = true; track.classList.add('is-drag'); } if (dragged) track.scrollLeft = l0 - dx; };
+      const up = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); track.classList.remove('is-drag'); setTimeout(() => { dragged = false; }, 0); };
+      addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up); });
+    track.addEventListener('dragstart', e => e.preventDefault());
+    track.addEventListener('keydown', e => { const keys = { ArrowRight: 1, ArrowLeft: -1, Home: -9, End: 9 }; if (!(e.key in keys)) return; const links = shown().map(li => $('a', li)), i = links.indexOf(document.activeElement); if (i < 0) return;
+      e.preventDefault(); const n = Math.abs(keys[e.key]) === 9 ? (keys[e.key] > 0 ? links.length - 1 : 0) : Math.max(0, Math.min(links.length - 1, i + keys[e.key])); links[n].focus({ preventScroll: true }); links[n].closest('li').scrollIntoView({ inline: 'center', block: 'nearest', behavior: smooth() }); });
+    // choose a book: its panel opens below the reel
+    const setSel = slug => { cur = slug; lis.forEach(li => { const on = li.dataset.slug === slug; li.classList.toggle('is-sel', on); $('a', li).setAttribute('aria-expanded', String(on)); }); };
+    // the text of a panel rises in line by line (each element waits its turn through --d)
+    const rise = art => { let i = 0; $$('.dt-eyebrow,h3,.dt-hook,.dt-about p,.dt-k,.dt-gets li,.dt-for,.dt-act', art).forEach(el => el.style.setProperty('--d', i++)); art.classList.add('is-in'); };
+    const prime = li => { const b = bookBy[li.dataset.slug]; if (b && !li._p) { li._p = 1; new Image().src = b.imgLg; } };   // fetch the large cover while the pointer is still on its way
+    track.addEventListener('pointerover', e => { const li = e.target.closest('li'); if (li) prime(li); }); track.addEventListener('focusin', e => { const li = e.target.closest('li'); if (li) prime(li); });
+    // pulling a book off the shelf: its cover lifts out of the reel, turns a little in the air and lands where the panel's cover sits, while the page scrolls to meet it
+    const open = (slug, go, from) => { const art = $('#dt-' + slug, detail), li = lis.find(x => x.dataset.slug === slug); if (!art || !li) return;
+      if (li.hidden) { setCat('all'); apply(); }
+      const flat = reduce.matches || root.hasAttribute('data-calm') || still, srcImg = $('.cov img', li), r0 = srcImg.getBoundingClientRect(), dst = $('.dt-cov img', art), fly = !!(go && from && !flat && r0.width && !art.dataset.flying);
+      arts.forEach(x => { x.hidden = x !== art; x.classList.remove('is-in', 'is-flying'); });
+      art.style.setProperty('--hue', getComputedStyle($('a', li)).getPropertyValue('--hue') || '#c9a24a'); dst.loading = 'eager';
+      detail.inert = false; detail.removeAttribute('aria-hidden'); setSel(slug); root.dataset.skin = 'still';
+      if (fly) detail.style.transition = 'none'; detail.classList.add('is-open');
+      const head = $('.top') ? $('.top').offsetHeight : 64, target = Math.max(0, detail.getBoundingClientRect().top + scrollY - head - 12);
+      track.scrollTo({ left: li.offsetLeft + li.offsetWidth / 2 - track.clientWidth / 2, behavior: smooth() });
+      if (go) scrollTo({ top: target, behavior: smooth() });
+      if (!fly) { rise(art); if (go) setTimeout(() => { const h = $('h3', art); h.tabIndex = -1; h.focus({ preventScroll: true }); }, 400); return; }
+      const rr = dst.getBoundingClientRect(), r1 = { left: rr.left, top: rr.top + scrollY - target, width: rr.width, height: rr.height };
+      const cl = srcImg.cloneNode(); cl.removeAttribute('loading'); cl.removeAttribute('id'); cl.className = 'dt-flyer'; cl.alt = '';
+      Object.assign(cl.style, { left: r1.left + 'px', top: r1.top + 'px', width: r1.width + 'px', height: r1.height + 'px' }); document.body.appendChild(cl); art.classList.add('is-flying'); art.dataset.flying = '1';
+      const dx = (r0.left + r0.width / 2) - (r1.left + r1.width / 2), dy = (r0.top + r0.height / 2) - (r1.top + r1.height / 2), sx = r0.width / r1.width, sy = r0.height / r1.height, L = (a, b, t) => a + (b - a) * t;
+      const anim = cl.animate([
+        { transform: `translate(${dx}px,${dy}px) scale(${sx},${sy})`, offset: 0, easing: 'cubic-bezier(.3,0,.2,1)' },
+        { transform: `translate(${dx * .55}px,${dy * .55 - 36}px) rotate(-4deg) scale(${L(sx, 1, .45) * 1.07},${L(sy, 1, .45) * 1.07})`, offset: .38, easing: 'cubic-bezier(.2,.7,.2,1)' },
+        { transform: 'translate(0,0) rotate(0deg) scale(1,1)', offset: 1 }], { duration: 820, fill: 'forwards' });
+      const rt = setTimeout(() => rise(art), 430);
+      const done = () => { clearTimeout(rt); cl.remove(); delete art.dataset.flying; art.classList.remove('is-flying'); if (!art.classList.contains('is-in')) rise(art); detail.style.transition = ''; const h = $('h3', art); h.tabIndex = -1; h.focus({ preventScroll: true }); };
+      anim.finished.then(done, done); };
+    const shut = back => { detail.classList.remove('is-open'); if (root.dataset.skin === 'still') delete root.dataset.skin; detail.inert = true; detail.setAttribute('aria-hidden', 'true'); const was = cur; setSel(''); arts.forEach(a => { a.hidden = true; });
+      if (back) { const li = lis.find(x => x.dataset.slug === was); scrollTo({ top: track.getBoundingClientRect().top + scrollY - ($('.top') ? $('.top').offsetHeight : 64) - 24, behavior: smooth() }); if (li) $('a', li).focus({ preventScroll: true }); } };
+    track.addEventListener('click', e => { const a = e.target.closest('a.bk'); if (!a) return; if (dragged) { e.preventDefault(); return; } if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault(); open(a.closest('li').dataset.slug, true, true); snd.play('tick'); buzz(6); });
+    detail.addEventListener('click', e => { if (e.target.closest('.dt-x')) shut(true); else if (e.target.closest('.dt-next')) { const v = shown(), i = v.findIndex(li => li.dataset.slug === cur); if (v.length) open(v[(i + 1) % v.length].dataset.slug, false); } });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && cur && detail.contains(document.activeElement)) { e.preventDefault(); shut(true); } });
+    if (matchMedia('(hover:hover) and (pointer:fine)').matches) { let f = 0, tgt = null, px = 0, py = 0;
+      const set = () => { f = 0; if (!tgt) return; const r = tgt.getBoundingClientRect(); tgt.style.setProperty('--ry', (((px - r.left) / r.width - .5) * 14).toFixed(2) + 'deg'); tgt.style.setProperty('--rx', ((.5 - (py - r.top) / r.height) * 10).toFixed(2) + 'deg'); tgt.style.setProperty('--gx', ((px - r.left) / r.width * 100).toFixed(1) + '%'); tgt.style.setProperty('--gy', ((py - r.top) / r.height * 100).toFixed(1) + '%'); };
+      detail.addEventListener('pointermove', e => { if (reduce.matches || root.hasAttribute('data-calm') || still) return; const c = e.target.closest('.dt-cov'); if (tgt && tgt !== c) { tgt.style.removeProperty('--rx'); tgt.style.removeProperty('--ry'); } tgt = c; if (!c) return; px = e.clientX; py = e.clientY; if (!f) f = requestAnimationFrame(set); }, { passive: true });
+      detail.addEventListener('pointerleave', () => { if (tgt) { tgt.style.removeProperty('--rx'); tgt.style.removeProperty('--ry'); tgt = null; } }); }
+    // filter + search. Every book stays in the page; the filter only hides.
+    const setCat = c => { cat = c; $$('.cat', strip).forEach(x => x.setAttribute('aria-pressed', String(x.dataset.cat === c))); place(); };
+    function apply() { const t = q.value.trim().toLowerCase(); let n = 0;
       lis.forEach(li => { const show = (cat === 'all' || li.dataset.shelf === cat) && (!t || li.dataset.q.includes(t)); li.hidden = !show; if (show) n++; });
-      shelves.forEach(sh => { sh.hidden = !$$('li:not([hidden])', sh).length; });
-      door.hidden = !$$('li:not([hidden])', door).length; root.classList.toggle('is-filtered', cat !== 'all' || !!t);
-      st.textContent = n ? n + (n === 1 ? ' book shown' : ' books shown') : 'No book matches. Clear the search to see them all.'; };
+      root.classList.toggle('is-filtered', cat !== 'all' || !!t); measure(); track.scrollTo({ left: 0, behavior: 'auto' }); tilt();
+      if (cur && lis.find(li => li.dataset.slug === cur).hidden) shut(false);
+      const msg = n ? (n === total ? total + ' books. ' : n + (n === 1 ? ' book shown. ' : ' books shown. ')) + 'Swipe, drag or use the arrows. Choose one to read about it.' : 'No book matches. Clear the search to see them all.';
+      hint.textContent = msg; st.textContent = n ? n + (n === 1 ? ' book shown' : ' books shown') : msg; }
     strip.addEventListener('click', e => { const b = e.target.closest('.cat'); if (!b) return; setCat(b.dataset.cat); apply(); snd.play('tick'); });
     q.addEventListener('input', apply);
-    // phones open on one shelf (the strip is the choice); a link to a shelf or to the About text selects / opens it first, so a #hash always lands on something visible
-    const phone = matchMedia('(max-width:767px)');
-    const reveal = () => { const h = location.hash; if (!h || h.length < 2) return; let el; try { el = document.getElementById(decodeURIComponent(h.slice(1))); } catch (x) { return; } if (!el) return;
-      if (el.closest('#library')) { const host = el.closest('.shelf, #door'), want = host ? (host.id === 'door' ? 'bigger' : host.id.slice(6)) : 'all';
-        q.value = ''; if (cat !== 'all' || phone.matches) setCat(cat === 'all' && !phone.matches ? 'all' : want); apply(); }
-      const d = el.closest('details'); if (d) d.open = true; requestAnimationFrame(() => el.scrollIntoView()); };
-    if (phone.matches && !location.hash) { setCat($$('.cat', strip)[1].dataset.cat); apply(); }
-    addEventListener('hashchange', reveal); reveal(); }
+    // a link to #book-<slug> opens that book; #shelf-<id> / #door pick the shelf; the About text opens first so a #hash always lands on something visible
+    const reveal = () => { const h = location.hash; if (!h || h.length < 2) return; let id; try { id = decodeURIComponent(h.slice(1)); } catch (x) { return; }
+      if (id.startsWith('book-')) { open(id.slice(5), true); return; }
+      if (id.startsWith('shelf-') || id === 'door') { q.value = ''; setCat(id === 'door' ? 'bigger' : id.slice(6)); apply(); }
+      const el = document.getElementById(id); if (!el) return; const d = el.closest('details'); if (d) d.open = true; requestAnimationFrame(() => el.scrollIntoView()); };
+    addEventListener('hashchange', reveal); measure(); place(); tilt(); reveal(); }
   // seal -> phone sheet: the browser Back gesture closes it
   { const nf = $('#nf-chrome'), small = matchMedia('(max-width:767px)'); let pushed = false, closing = false;
     if (nf) { new MutationObserver(() => { const open = nf.classList.contains('nf-open');
         if (open && small.matches && !pushed) { history.pushState({ nfSheet: 1 }, ''); pushed = true; }
         if (!open && pushed && !closing) { pushed = false; if (history.state && history.state.nfSheet) history.back(); } }).observe(nf, { attributes: true, attributeFilter: ['class'] });
       addEventListener('popstate', () => { if (pushed && nf.classList.contains('nf-open')) { closing = true; pushed = false; $('.nf-close', nf).click(); closing = false; } else pushed = false; }); } }
-  // cinema: sound follows the Sound switch; it never autoplays and stops when it leaves the screen
-  { const v = $('#intro-video'); if (v) { const sync = () => { v.muted = !snd.on; }; sync(); v.addEventListener('play', sync);
-      soundBtns.forEach(b => b.addEventListener('click', () => setTimeout(sync, 0)));
-      new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting && !v.paused) v.pause(); }), { threshold: 0 }).observe(v); } }
   // specular sheen on the gold frames: pointer position written once per frame, only while a fine pointer is over one
   if (matchMedia('(hover:hover) and (pointer:fine)').matches) { let f = 0, el = null, x = 0, y = 0;
     const set = () => { f = 0; if (el) { el.style.setProperty('--mx', x + 'px'); el.style.setProperty('--my', y + 'px'); } };

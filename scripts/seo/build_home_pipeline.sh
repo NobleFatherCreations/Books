@@ -10,7 +10,7 @@ python3 scripts/seo/build_home.py
 python3 scripts/seo/build_site.py >/dev/null
 python3 scripts/visit-counter.py hub/catalogue-redesign.html >/dev/null
 # 1. tracked hub files the chain rewrote that are not the homepage: restore from origin/main (else HEAD)
-REF=origin/main; git rev-parse -q --verify "$REF" >/dev/null || REF=HEAD
+REF=HEAD   # this branch carries the deployed hub files; origin/main is far behind live
 git diff --name-only -- hub | { grep -vx 'hub/catalogue-redesign.html' || true; } | { grep -v -e '^hub/media/v18/' -e '^hub/h/' || true; } | while read -r f; do git checkout "$REF" -- "$f"; done
 # the signature PNGs are re-encoded on every run (same pixels, new bytes): keep the committed ones
 git checkout HEAD -- hub/media/v18/signature.png hub/media/v18/signature-ink.png 2>/dev/null || true

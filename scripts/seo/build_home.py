@@ -49,7 +49,7 @@ SETTINGS_BTNS = '<button class="ico sw" id="sound-btn" type="button" aria-label=
 DOCK = '<div class="dock" id="dock" role="toolbar" aria-label="Page controls"><a class="leave" href="https://www.google.com/search?q=weather" data-leave aria-label="Leave now" title="Leave this site now (or press Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg><span class="ico-w">Leave now</span></a></div>'
 
 ONPAGE = [("#welcome", "Where to go"), ("#start-here", "Start here"), ("#library", "The Library"), ("/playbook", "The Pattern Decoder"), ("/shadowroot", "The Root"),
-          ("#music", "The Listening Room"), ("#art", "The Portals"), ("#guide", "NFC guide"), ("#about", "Who made this"), ("#support", "Support the work"), ("/topics", "Topics A to Z")]
+          ("#music", "The Listening Room"), ("#guide", "NFC guide"), ("#about", "Who made this"), ("#support", "Support the work"), ("/topics", "Topics A to Z")]
 
 def chrome_html(hide=()):
     """hide: catalogue slugs left off the homepage (data.json music.hidden hides "music": its on-page row and its Catalogue row)."""
@@ -146,9 +146,6 @@ def main():
     # the navigator's wax seal (Artlist render, cut out with its alpha kept): 168px = 3x the 56px button
     sw = Image.open(SRC / "img/seal-wax.png").convert("RGBA").resize((168, 168), Image.LANCZOS)
     sw.save(MEDIA / "seal-wax-168.webp", "WEBP", quality=86, method=6)
-    for i, p in enumerate(d["portals"]):
-        p["dayImg"] = webp(SRC / "img" / p["day"], f"portal-{i}-day", 720)[0]
-        p["nightImg"] = webp(SRC / "img" / p["night"], f"portal-{i}-night", 720)[0]
     nfcpos = webp(SRC / "img" / "nfc-reading-position.jpg", "nfc-reading-position", 640, 78)[0]
     d["guide"]["src"] = webp(SRC / "img" / d["guide"]["img"], "nfc-guide", 640)[0]
     for t in d["music"]["tracks"]:
@@ -156,26 +153,30 @@ def main():
     books = {b["slug"]: b for b in d["books"]}
     fmt = lambda s: f"{s // 60}:{s % 60:02d}"
 
-    def book_li(b, eager=False):
-        return (f'<li data-shelf="{b["shelf"]}" data-q="{E((b["title"] + " " + b["line"]).lower())}"><a class="bk" href="/{b["slug"]}"><span class="cov" style="aspect-ratio:{b["w"]}/{b["h"]}"><img src="{b["img"]}" width="{b["w"]}" height="{b["h"]}" '
-                f'alt="" loading="{"eager" if eager else "lazy"}" decoding="async"><span class="glint" aria-hidden="true"></span></span><b>{E(b["title"])}</b><small>{E(b["line"])}</small></a></li>')
+    shelf_name = {sh["id"]: sh["name"] for sh in d["shelves"]}; shelf_name["bigger"] = d["bigger"]["name"]
+    order = [b for sh in d["shelves"] for b in d["books"] if b["shelf"] == sh["id"]] + [b for b in d["books"] if b["shelf"] == "bigger"]
+    assert len(order) == len(d["books"]), "a book is on no shelf"
 
-    def tint(sid):
-        px = []
-        for b in d["books"]:
-            if b["shelf"] != sid: continue
-            im = Image.open(HUB / b["img"].lstrip("/")).convert("RGB").resize((8, 8))
-            px += [im.getpixel((x, y)) for x in range(8) for y in range(8)]
-        r, g, bl = (sum(c[i] for c in px) // len(px) for i in range(3))
-        return f"#{r:02x}{g:02x}{bl:02x}"
+    def reel_li(b, eager=False):
+        return (f'<li data-shelf="{b["shelf"]}" data-slug="{b["slug"]}" data-q="{E((b["title"] + " " + b["line"] + " " + b["hook"]).lower())}"><a class="bk" href="/{b["slug"]}" aria-expanded="false" aria-controls="detail"><span class="cov" style="aspect-ratio:{b["w"]}/{b["h"]}"><img src="{b["img"]}" width="{b["w"]}" height="{b["h"]}" '
+                f'alt="" loading="{"eager" if eager else "lazy"}" decoding="async" draggable="false"><span class="glint" aria-hidden="true"></span></span><b>{E(b["title"])}</b><small>{E(b["line"])}</small></a></li>')
 
-    shelves = "".join(
-        f'<div class="shelf" id="shelf-{s["id"]}" style="--tint:{tint(s["id"])}"><div><h3>{E(s["name"])}</h3><svg class="rule" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 C40 3 80 8 120 5 S180 3 198 6"/></svg><p class="why">{E(s["why"])}</p></div>'
-        f'<ul class="books" aria-label="{E(s["name"])}">' + "".join(book_li(b) for b in d["books"] if b["shelf"] == s["id"]) + "</ul></div>"
-        for s in d["shelves"])
-    catbtns = "".join(f'<button class="cat" type="button" data-cat="{s["id"]}" aria-pressed="false">{E(s["name"])}</button>' for s in d["shelves"]) + '<button class="cat" type="button" data-cat="bigger" aria-pressed="false">The bigger picture</button>'
-    bigger = "".join(book_li(b) for b in d["books"] if b["shelf"] == "bigger")
-    spines = "".join(f'<i style="background-image:url({b["img"]})"></i>' for b in d["books"] if b["shelf"] == "bigger")
+    def detail_article(b):
+        gets = "".join(f"<li>{E(x)}</li>" for x in b["gets"])
+        about = "".join(f"<p>{E(x)}</p>" for x in b["about"])
+        return (f'<article class="dt" id="dt-{b["slug"]}" data-slug="{b["slug"]}" aria-labelledby="dt-{b["slug"]}-h" hidden>'
+                f'<div class="dt-cov"><span class="dt-gloss" aria-hidden="true"></span><img src="{b["imgLg"]}" width="760" height="{round(760 * b["h"] / b["w"])}" alt="{E(b["title"])}, cover" loading="lazy" decoding="async"></div>'
+                f'<div class="dt-head"><p class="dt-eyebrow">{E(shelf_name[b["shelf"]])}</p><h3 id="dt-{b["slug"]}-h">{E(b["title"])}</h3><p class="dt-hook">{E(b["hook"])}</p></div>'
+                f'<div class="dt-main"><div class="dt-about">{about}</div><h4 class="dt-k">What you get</h4><ul class="dt-gets">{gets}</ul>'
+                f'<p class="dt-for"><b>Best for</b> {E(b["for"])}</p>'
+                f'<div class="dt-act"><a class="btn dt-go" href="/{b["slug"]}">Start reading, free</a><button class="dt-next" type="button">Next book</button><button class="dt-x" type="button">Back to all books</button></div></div></article>')
+
+    reel = "".join(reel_li(b, eager=i < 4) for i, b in enumerate(order))
+    details = "".join(detail_article(b) for b in order)
+    cnt = lambda sid: sum(1 for b in d["books"] if b["shelf"] == sid)
+    catbtns = "".join(f'<button class="cat" type="button" data-cat="{sh["id"]}" aria-pressed="false">{E(sh["name"])}<i>{cnt(sh["id"])}</i></button>' for sh in d["shelves"]) + f'<button class="cat" type="button" data-cat="bigger" aria-pressed="false">The bigger picture<i>{cnt("bigger")}</i></button>'
+    anchors = "".join(f'<span class="anchor" id="shelf-{sh["id"]}"></span>' for sh in d["shelves"]) + '<span class="anchor" id="door"></span>'
+    NBOOKS = len(order)
     chips = "".join(f'<button class="chip" type="button" data-s="{s["id"]}" aria-pressed="false">{E(s["label"])}</button>' for s in d["situations"])
     lookups = "".join(f'<li><a href="{E(x["href"])}">{E(x["label"])}</a></li>' for x in d["lookups"])
     tools = "".join(f'<a class="tool tool-{t["slug"]}" href="/{t["slug"]}"><span class="tool-art"><img src="{t["img"]}" width="{t["w"]}" height="{t["h"]}" alt="" loading="lazy" decoding="async">' + ('<span class="scan" aria-hidden="true"></span>' if t["slug"] == "playbook" else ROOTS_SVG if t["slug"] == "shadowroot" else '') + '</span><span class="glare" aria-hidden="true"></span>'
@@ -187,14 +188,6 @@ def main():
         + (f'<button class="play" type="button" aria-label="Play {E(t["title"])}">{PLAY}</button>' if live else f'<span class="n" aria-hidden="true">{i + 1}</span>')
         + f'<span><span class="t">{E(t["title"])}</span><span class="s">{E(t["shelf"])}</span></span><time>{fmt(t["dur"])}</time>'
         + '<span class="bar" aria-hidden="true"><i></i></span></li>' for i, t in enumerate(d["music"]["tracks"]))
-    pairs = "".join(
-        f'<li><figure class="portal" data-name="{E(p["name"])}" data-set="{E(p["set"])}"><img class="day" src="{p["dayImg"]}" width="700" height="875" alt="{E(p["name"])} pendant in daylight" loading="lazy" decoding="async">'
-        f'<img class="night" src="{p["nightImg"]}" width="700" height="875" alt="" loading="lazy" decoding="async">'
-        f'<span class="lamp" aria-hidden="true"></span></figure>'
-        f'<p class="legend"><span>{E(p["name"])}</span><button class="charge" type="button">'
-        f'<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" class="track"/><circle cx="24" cy="24" r="20" class="fill" pathLength="1"/></svg>'
-        f'<span class="label">Hold to charge</span><span class="vh"> {E(p["name"])}</span></button></p><p class="vh portal-status" role="status"></p></li>'
-        for p in d["portals"])
     making = "".join(f'<div class="mk card soon">{ICONS[m["icon"]]}<span><b>{E(m["title"])}</b><small>{E(m["line"])}</small></span></div>' for m in d["making"])
     g = d["guide"]
     pay = "".join(f'<a class="btn" href="{E(p["url"])}" target="_blank" rel="noopener">{E(p["name"])} {E(p["handle"])}</a>' for p in d["support"])
@@ -223,7 +216,7 @@ def main():
                         "t": [[t["title"], t["file"], round(t["duration"]), [sh["id"] for sh in MUSIC["shelves"]].index(t["shelf"])] for t in MUSIC["tracks"]]}}
     if not show_music:
         del client["songs"]
-    nav = [("books", "#library", "Books"), ("decoder", "/playbook", "Pattern Decoder"), ("root", "/shadowroot", "The Root"), ("music", "#music", "Music"), ("art", "#art", "Art"), ("nfc", "#guide", "NFC guide")]
+    nav = [("books", "#library", "Books"), ("decoder", "/playbook", "Pattern Decoder"), ("root", "/shadowroot", "The Root"), ("music", "#music", "Music"), ("art", "/portals", "Portals"), ("nfc", "#guide", "NFC guide")]
     if not show_music:
         nav = [x for x in nav if x[0] != "music"]
     music_sec = f"""<section class="sec music" id="music" data-nav="music"><div class="wrap"><div class="music-head"><div><h2>The Listening Room</h2><p class="muted" style="margin-top:16px">Songs written and produced by Shae: call-outs, love songs, festival anthems.</p></div>
@@ -253,12 +246,14 @@ def main():
     body = f"""<a class="skip" href="#main">Skip to the books</a>
 <header class="top"><div class="wrap"><a class="brand" href="/">Noble Father</a>
 <nav class="nav" aria-label="Sections"><span class="pill" aria-hidden="true"></span>{navhtml}</nav>
+<button class="ico med-top" id="med-top" type="button" aria-pressed="false" aria-label="Play the guided meditation" title="Guided meditation (plays only when you press it)"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="mi-play" d="M7 4.5v15l12-7.5z"/><g class="mi-pause"><path d="M8 5v14M16 5v14"/></g></svg><span class="ico-w">Meditate</span></button>
 </div><span class="progress" aria-hidden="true"><i></i></span></header>
 {nowbar}
 <div class="ribbon" aria-hidden="true"><div class="ribbon-track">{ribbon}</div></div>
 <main id="main">
 <section class="doors" id="welcome" aria-labelledby="welcome-title"><span class="anchor" id="top"></span><div class="wrap">
 <div class="doors-head"><p class="eyebrow">Shae Stovell</p><h1 id="welcome-title">Noble Father Creations</h1><p class="tagline">Worn in the light. <span>Alive in the dark.</span></p><div class="notice" id="notice"><p class="notice-line" id="notice-line">Every book here is free. You owe us nothing. Read at your own pace.</p><button class="notice-btn" id="notice-btn" type="button" tabindex="-1" aria-hidden="true">Notice what changed</button><p class="notice-note" id="notice-note" aria-live="polite" hidden></p></div><p class="doors-cta"><a class="btn solid" href="#start-here">Start here</a></p></div>
+<div class="med" id="med" role="group" aria-labelledby="med-k"><div class="med-t"><p class="med-k" id="med-k">Guided meditation · about ten minutes</p><p class="med-s">Ease in. Press play, then browse, read and scroll while a calm voice guides you.</p></div><button class="med-go" id="med-go" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="mi-play" d="M7 4.5v15l12-7.5z"/><g class="mi-pause"><path d="M8 5v14M16 5v14"/></g></svg><span class="med-l">Click here</span></button><span class="med-bar" aria-hidden="true"><i></i></span></div>
 <nav class="door-grid" aria-label="Where to go">{door_tiles}</nav>
 <div class="deck" aria-hidden="true">{deck}</div></div></section>
 <section class="hero" id="start-here" data-nav="books"><div class="wrap"><div>
@@ -275,15 +270,16 @@ def main():
 
 
 
-<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" aria-label="Introduction video, nine seconds, starts without sound" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure><p class="cin-cap"><b>Nine seconds.</b> <span>Starts quiet. Turn Sound on in the seal menu to hear it.</span></p></div></section>
-
 <section class="sec" id="library" data-nav="books"><div class="wrap">
-<div class="sec-head"><h2>The library</h2><p class="muted">Fourteen free books. Find the shelf that sounds like your life; each one opens straight to the first chapter.</p></div>
-<div class="lib-tools"><div class="strip" id="cat-strip" role="group" aria-label="Show books by shelf"><button class="cat" type="button" data-cat="all" aria-pressed="true">All</button>{catbtns}</div><label class="vh" for="lib-q">Search the books</label><input class="lib-q" id="lib-q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="Search the books" spellcheck="false"></div><p class="vh" id="lib-status" role="status"></p>
-{shelves}
-<div class="door" id="door" data-open><div class="door-head"><div class="spines" aria-hidden="true">{spines}</div>
-<div><h3>{E(d["bigger"]["name"])}</h3><p class="muted">{E(d["bigger"]["why"])}</p></div></div>
-<div class="door-body" id="door-body"><div><ul class="books" aria-label="The bigger picture">{bigger}</ul></div></div></div>
+<div class="sec-head"><h2>The library</h2><p class="muted">Fourteen free books on one wheel. Swipe through them all, narrow by shelf, or choose a cover to see what it gives you.</p></div>
+<div class="lib-bar"><div class="seg" id="cat-strip" role="group" aria-label="Show books by shelf"><span class="seg-pill" aria-hidden="true"></span><button class="cat" type="button" data-cat="all" aria-pressed="true">All<i>{NBOOKS}</i></button>{catbtns}</div>
+<div class="lib-find"><label class="vh" for="lib-q">Search the books</label><input class="lib-q" id="lib-q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="Search the books" spellcheck="false"></div></div>
+<p class="vh" id="lib-status" role="status"></p>{anchors}
+<div class="reel" id="reel"><button class="reel-nav prev" type="button" aria-label="Previous books" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<ul class="reel-track" id="reel-track" role="list" aria-label="Every book in the library. Choose one to read about it.">{reel}</ul>
+<button class="reel-nav next" type="button" aria-label="Next books"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="reel-meta"><span class="reel-prog" aria-hidden="true"><i></i></span><span class="reel-hint" id="reel-count">{NBOOKS} books. Swipe, drag or use the arrows. Choose one to read about it.</span></div>
+<div class="detail" id="detail" aria-hidden="true" inert><div class="dt-wrap">{details}</div></div>
 </div></section>
 
 <section class="sec" id="tools" data-nav="tools" style="padding-top:0"><span class="anchor" id="instruments"></span><div class="wrap">
@@ -297,9 +293,6 @@ def main():
 <p class="muted">The Workshop: hand-poured resin pendants with a strontium glow and a chip inside that plays a song, a message or a memory when a phone touches it.</p></div></section>
 
 <section class="workshop" data-nav="art" data-night="1"><div class="wrap">
-<h3>The Portals</h3><p class="muted" style="margin-top:20px">A portfolio of finished pieces. Strontium drinks in light and gives it back in the dark: press and hold a pendant to charge it, then let go. Every photo shows the real glow; each set glows its own colour. The shop opens soon.</p>
-<ul class="pairs portals">{pairs}</ul>
-<a class="more" href="/portals" style="margin-top:24px">See every Portal</a>
 <div class="wk-row" id="guide" data-nav="nfc">
 <a class="card guide" href="{E(g["url"])}"><img src="{g["src"]}" width="600" height="852" alt="" loading="lazy" decoding="async"><span><img class="nfc-pos" src="{nfcpos}" width="640" height="632" alt="Where to hold the phone: near the top of the back on an iPhone (XR and later), the centre or top of the back on Android" loading="lazy" decoding="async"><span class="tag">Free guide</span><h3>{E(g["title"])}</h3><p class="muted">{E(g["line"])}</p><span class="btn">Read the guide</span></span></a>
 <div class="making"><p>In the making</p>{making}</div></div></div></section>
@@ -316,7 +309,7 @@ def main():
 <footer><div class="wrap"><div><h2>Noble Father Creations</h2><p>Books, tools and art by</p><img class="sig" src="/media/v18/signature.png" width="220" height="64" alt="Shae Stovell" loading="lazy"><button class="btn up" id="up" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Back to the light</button></div>
 <div><h2>Books</h2><ul>{"".join(f'<li><a href="#shelf-{s["id"]}">{E(s["name"])}</a></li>' for s in d["shelves"])}<li><a href="#door">The bigger picture</a></li></ul></div>
 <div><h2>{"Tools and music" if show_music else "Tools"}</h2><ul><li><a href="/playbook">The Pattern Decoder</a></li><li><a href="/shadowroot">The Root</a></li>{music_foot}<li><a href="/topics">Topics A to Z</a></li></ul></div>
-<div><h2>Art</h2><ul><li><a href="/portals">The Portals</a></li><li><a href="/nfc/">NFC guide</a></li><li><a href="{E(d["tiktok"])}" target="_blank" rel="noopener">TikTok</a></li><li><a href="#support">Support the work</a></li></ul></div>
+<div><h2>Art</h2><ul><li><a href="/nfc/">NFC guide</a></li><li><a href="{E(d["tiktok"])}" target="_blank" rel="noopener">TikTok</a></li><li><a href="#support">Support the work</a></li></ul></div>
 <div><h2>The maker</h2><ul><li><a href="/about">Who made this</a></li><li><a href="{E(AB.INSTAGRAM)}" target="_blank" rel="noopener me">Instagram</a></li><li><a href="{E(AB.THREADS)}" target="_blank" rel="noopener me">Threads</a></li><li><a href="{E(AB.FACEBOOK)}" target="_blank" rel="noopener me">Facebook</a></li><li><a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a></li><li><a href="#feedback">Send a note</a></li></ul></div>
 <p class="legal">Every book is free to share under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>: credit the author, no selling, no changes.</p>
 <p class="legal help">{HELP_LINE}</p></div></footer>"""
@@ -350,6 +343,7 @@ def main():
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#16110d"><meta name="color-scheme" content="dark">
+<script>(function(){{var d=document.documentElement,n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],c=navigator.connection;if(location.hash||(n&&n.type!=="navigate")||(c&&c.saveData)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;d.classList.add("has-intro")}})()</script>
 <title>Noble Father Creations</title>
 <meta name="description" content="Free books and tools by Shae Stovell.">
 {(SRC / "favicon.html").read_text()}
@@ -360,6 +354,7 @@ def main():
 <style>{fontcss}{(SRC / "home.css").read_text()}</style>
 <style id="nf-chrome-css">{chrome_css}</style>
 </head><body>
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Introduction film. It is silent and lasts nine seconds."><div class="intro-bg"></div><video class="intro-v" id="intro-video" muted playsinline preload="auto" poster="/media/v18/intro-film-poster.webp" aria-hidden="true" tabindex="-1"><source src="/media/v18/intro-film.mp4" type="video/mp4"></video><a class="intro-leave" href="https://www.google.com/search?q=weather" data-leave>Leave now</a><button class="intro-skip" type="button">Skip intro</button></div>
 {body}
 <script type="application/json" id="home-data">{json.dumps(client, ensure_ascii=False).replace("</", "<\\/")}</script>
 <script defer src="{gs_url}"></script>

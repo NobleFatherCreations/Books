@@ -73,3 +73,5 @@ dist/
 *.mp4
 content/tiktok-deck/out/
 staging/print/
+
+!hub/media/v18/*.mp4
