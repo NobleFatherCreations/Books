@@ -66,6 +66,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
   const { server, U } = await serve(); const browser = await pw().chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--no-sandbox'] });
   const axeSrc = fs.readFileSync('/tmp/axe/node_modules/axe-core/axe.min.js', 'utf8');
   const wait = (p, ms) => p.waitForTimeout(ms);
+  // owner decision 2026-12-16: the seal's menu carries Sound, Motion, Atmosphere and Calm; the dock keeps only Leave now. A setting is used by opening the menu, pressing it, closing the menu.
+  const setting = async (p, sel) => { const open = await p.evaluate(() => document.querySelector('#nf-chrome').classList.contains('nf-open')); if (!open) { await p.click('.nf-seal'); await wait(p, 700); } await p.click(sel); await wait(p, 200); await p.click('.nf-close'); await wait(p, 600); };
   const rect = (p, sel) => p.evaluate((s) => { const e = document.querySelector(s); if (!e) return null; const r = e.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height, r: r.right, b: r.bottom }; }, sel);
   const overlap = (a, b) => a && b && a.x < b.r && b.x < a.r && a.y < b.b && b.y < a.b;
   async function page(vp, opt = {}, init) { const { ctx, ext } = await openCtx(browser, vp, opt); const p = await ctx.newPage(); const errs = [], bad = [];
@@ -103,7 +105,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
     ok(`[${T}] dock and seal do not overlap`, !overlap(dock, seal) && seal.r <= vp.width && seal.b <= vp.height, `gap ${Math.round(seal.x - dock.r)}px`);
     const gaps = await p.evaluate(() => { const bs = [...document.querySelectorAll('#dock>*')].map((e) => e.getBoundingClientRect()); return bs.slice(1).map((r, i) => Math.round(r.left - bs[i].right)); });
     ok(`[${T}] >= 8 px between dock buttons`, gaps.every((g) => g >= 8), gaps.join(','));
-    const css2 = await p.evaluate(() => { const b = document.querySelector('#dock .ico'), d = document.querySelector('#dock'), c = getComputedStyle(b), h1 = getComputedStyle(document.querySelector('.ab-body p') || document.body); return { ta: c.touchAction, tap: c.webkitTapHighlightColor, ease: c.transitionTimingFunction, bf: getComputedStyle(d).backdropFilter || getComputedStyle(d).webkitBackdropFilter, wrap: h1.textWrap }; });
+    const css2 = await p.evaluate(() => { const b = document.querySelector('#dock .ico, #dock .leave'), d = document.querySelector('#dock'), c = getComputedStyle(b), h1 = getComputedStyle(document.querySelector('.ab-body p') || document.body); return { ta: c.touchAction, tap: c.webkitTapHighlightColor, ease: c.transitionTimingFunction, bf: getComputedStyle(d).backdropFilter || getComputedStyle(d).webkitBackdropFilter, wrap: h1.textWrap }; });
     ok(`[${T}] dock: touch-action, no tap highlight, blur(12px), spring easing`, css2.ta === 'manipulation' && /rgba\(0, 0, 0, 0\)|transparent/.test(css2.tap) && /blur\(12px\)/.test(css2.bf) && /linear\(/.test(css2.ease), JSON.stringify(css2));
     // ---- cinema
     const v = await p.evaluate(() => { const v = document.querySelector('#intro-video'); const r = v.getBoundingClientRect(); return { pre: v.preload, inline: v.hasAttribute('playsinline'), poster: v.getAttribute('poster'), paused: v.paused, muted: v.muted, ratio: +(r.width / r.height).toFixed(3), auto: v.autoplay }; });
@@ -111,7 +113,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
     const mp4 = await p.evaluate(async () => { const r = await fetch('/media/intro.mp4', { headers: { range: 'bytes=0-99' } }); return r.status; });
     ok(`[${T}] intro.mp4 + poster served`, [200, 206].includes(mp4) && (await p.evaluate(async () => (await fetch('/media/intro-poster.webp')).status)) === 200, String(mp4));
     // ---- sound toggle drives the video
-    await p.click('#sound-btn'); await wait(p, 150); const un = await p.evaluate(() => document.querySelector('#intro-video').muted); await p.click('#sound-btn'); await wait(p, 150);
+    await setting(p, '#sound-btn'); await wait(p, 150); const un = await p.evaluate(() => document.querySelector('#intro-video').muted); await setting(p, '#sound-btn'); await wait(p, 150);
     ok(`[${T}] Sound toggle unmutes / remutes the video`, un === false && (await p.evaluate(() => document.querySelector('#intro-video').muted)) === true);
     // ---- CLS + long tasks (no input yet)
     const perf = await p.evaluate(() => ({ cls: window.__cls, lt: window.__lt }));
@@ -194,12 +196,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
   async function axe(p, tag) { await p.evaluate(axeSrc); const res = await p.evaluate(async () => { const r = await axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] }, resultTypes: ['violations'] }); return r.violations.map((v) => ({ id: v.id, impact: v.impact, n: v.nodes.length, ex: v.nodes.slice(0, 6).map((n) => n.target.join(' ') + ' :: ' + (n.any[0]?.message || n.all[0]?.message || n.none[0]?.message || '').slice(0, 90)) })); });
     ok(`axe WCAG 2.1 AA: 0 violations — ${tag}`, res.length === 0, res.map((v) => `${v.id}(${v.impact},${v.n}) ${v.ex.join(' ;; ')}`).join(' || ').slice(0, 900)); }
   for (const vp of VPS) for (const th of ['obsidian', 'dusk', 'parchment']) { const { p, ctx } = await page(vp, { colorScheme: th === 'parchment' ? 'light' : 'dark', reducedMotion: 'reduce' }); await wait(p, 1500);
-    let guard = 0; while ((await p.evaluate(() => document.documentElement.dataset.theme)) !== th && guard++ < 3) { await p.click('#theme-btn'); await wait(p, 200); }
+    let guard = 0; while ((await p.evaluate(() => document.documentElement.dataset.theme)) !== th && guard++ < 3) { await setting(p, '#theme-btn'); await wait(p, 200); }
     const lab = await p.getAttribute('#theme-btn', 'aria-label'); ok(`[${vp.width}] Atmosphere switch reaches ${th}`, (await p.evaluate(() => document.documentElement.dataset.theme)) === th && /Atmosphere/.test(lab), lab);
     await p.evaluate(() => { document.querySelector('#about-more').open = true; document.querySelector('#feedback-more').open = true; }); await wait(p, 300);
     await axe(p, `${vp.width} ${th}`); await p.screenshot({ path: `${OUT}/f-${vp.width}-${th}.png` });
     if (vp.width === 375 && th === 'parchment') { await p.click('.nf-seal'); await wait(p, 700); await axe(p, '375 parchment + seal sheet open'); await p.screenshot({ path: `${OUT}/f-375-parchment-sheet.png` }); }
-    if (th === 'obsidian') { await p.reload(); await wait(p, 1500); await p.click('#calm-btn'); await wait(p, 400); await p.evaluate(() => { document.querySelector('#about-more').open = true; });
+    if (th === 'obsidian') { await p.reload(); await wait(p, 1500); await setting(p, '#calm-btn'); await wait(p, 400); await p.evaluate(() => { document.querySelector('#about-more').open = true; });
       const c = await p.evaluate(() => ({ calm: document.documentElement.hasAttribute('data-calm'), run: document.getAnimations().filter((a) => a.playState === 'running').length, ribbon: getComputedStyle(document.querySelector('.ribbon')).display, doors: getComputedStyle(document.querySelector('.door-grid')).display, motion: document.querySelector('#still-btn').getAttribute('aria-pressed'), snd: document.querySelector('#sound-btn').getAttribute('aria-pressed') }));
       ok(`[${vp.width}] Calm mode: motion stopped, decorations hidden, sound off`, c.calm && c.run === 0 && c.ribbon === 'none' && c.doors === 'none' && c.motion === 'false' && c.snd === 'false', JSON.stringify(c)); await axe(p, `${vp.width} calm`); await p.screenshot({ path: `${OUT}/f-${vp.width}-calm.png` }); }
     await ctx.close(); }
@@ -207,10 +209,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && (process.argv[2] || 'f
   { const { p, ctx } = await page(VPS[0], { reducedMotion: 'reduce' }); await wait(p, 2500); const r = await p.evaluate(() => ({ run: document.getAnimations().filter((a) => a.playState === 'running' && a.effect && a.effect.getComputedTiming().iterations === Infinity).length, tiles: getComputedStyle(document.querySelector('.door-t')).opacity, still: document.documentElement.classList.contains('is-still') || matchMedia('(prefers-reduced-motion: reduce)').matches }));
     ok('prefers-reduced-motion: no endless animation, doors shown at once', r.run === 0 && +r.tiles === 1, JSON.stringify(r)); await ctx.close(); }
   // forced colors
-  for (const vp of VPS) { const { p, ctx } = await page(vp, { forcedColors: 'active' }); await wait(p, 2500); const f = await p.evaluate(() => { const d = getComputedStyle(document.querySelector('#dock')), b = getComputedStyle(document.querySelector('#dock .ico')); return { bw: d.borderTopWidth, bs: d.borderTopStyle, ibw: b.borderTopWidth, ov: document.documentElement.scrollWidth <= innerWidth }; });
+  for (const vp of VPS) { const { p, ctx } = await page(vp, { forcedColors: 'active' }); await wait(p, 2500); const f = await p.evaluate(() => { const d = getComputedStyle(document.querySelector('#dock')), b = getComputedStyle(document.querySelector('#dock .ico, #dock .leave')); return { bw: d.borderTopWidth, bs: d.borderTopStyle, ibw: b.borderTopWidth, ov: document.documentElement.scrollWidth <= innerWidth }; });
     ok(`[${vp.width}] forced-colors: dock + buttons keep visible borders, no overflow`, f.bw === '1px' && f.bs === 'solid' && f.ibw === '1px' && f.ov, JSON.stringify(f)); await p.screenshot({ path: `${OUT}/f-${vp.width}-forced.png` }); await ctx.close(); }
   // nothing stored
-  { const { p, ctx } = await page(VPS[0]); await wait(p, 2000); for (const s of ['#theme-btn', '#calm-btn', '#sound-btn', '#still-btn']) await p.click(s); await p.fill('#lib-q', 'a'); await wait(p, 300);
+  { const { p, ctx } = await page(VPS[0]); await wait(p, 2000); for (const s of ['#theme-btn', '#calm-btn', '#sound-btn', '#still-btn']) await setting(p, s); await p.fill('#lib-q', 'a'); await wait(p, 300);
     const st = await p.evaluate(async () => ({ ls: localStorage.length, ss: sessionStorage.length, ck: document.cookie, db: (await indexedDB.databases?.())?.length || 0, ca: (await caches.keys()).length })); ok('0 localStorage / sessionStorage / cookies / IndexedDB / Cache after using every control', st.ls + st.ss + st.db + st.ca === 0 && st.ck === '', JSON.stringify(st)); await ctx.close(); }
   await browser.close(); server.close();
   const fail = R.filter((r) => !r[1]); for (const [n, pass, d] of R) console.log((pass ? 'PASS ' : 'FAIL ') + n + (d && (!pass || process.env.V) ? '  [' + d + ']' : ''));

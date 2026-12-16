@@ -45,7 +45,8 @@ def chrome_parts():
     js = js.replace(old_end, "    }\n  },true);\n  // bookmark ribbon")
     return css, js
 
-DOCK = '<div class="dock" id="dock" role="toolbar" aria-label="Page controls"><button class="ico sw" id="sound-btn" type="button" aria-label="Sound" aria-pressed="false" title="Sound on or off (off until you turn it on)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><g class="on"><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></g><g class="off"><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></g></svg><span class="ico-w">Sound</span></button><button class="ico sw" id="still-btn" type="button" aria-label="Motion" aria-pressed="true" title="Moving effects on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="on"><path d="M12 3l1.8 4.9L19 9.7l-4.2 3.2 1.4 5.1L12 15.2 7.8 18l1.4-5.1L5 9.7l5.2-1.8z"/></g><g class="off"><circle cx="12" cy="12" r="9"/><line x1="10" x2="10" y1="15" y2="9"/><line x1="14" x2="14" y1="15" y2="9"/></g></svg><span class="ico-w">Motion</span></button><button class="ico sw" id="theme-btn" type="button" aria-label="Atmosphere: Obsidian" title="Atmosphere: Obsidian, Dusk or Warm Parchment (this visit only)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg><span class="ico-w">Atmosphere</span></button><button class="ico sw" id="calm-btn" type="button" aria-label="Calm mode" aria-pressed="false" title="Calm mode: no motion, no sound, fewer decorations, one next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg><span class="ico-w">Calm</span></button><a class="leave" href="https://www.google.com/search?q=weather" data-leave aria-label="Leave now" title="Leave this site now (or press Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg><span class="ico-w">Leave now</span></a></div>'
+SETTINGS_BTNS = '<button class="ico sw" id="sound-btn" type="button" aria-label="Sound" aria-pressed="false" title="Sound on or off (off until you turn it on)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><g class="on"><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></g><g class="off"><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></g></svg><span class="ico-w">Sound</span></button><button class="ico sw" id="still-btn" type="button" aria-label="Motion" aria-pressed="true" title="Moving effects on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="on"><path d="M12 3l1.8 4.9L19 9.7l-4.2 3.2 1.4 5.1L12 15.2 7.8 18l1.4-5.1L5 9.7l5.2-1.8z"/></g><g class="off"><circle cx="12" cy="12" r="9"/><line x1="10" x2="10" y1="15" y2="9"/><line x1="14" x2="14" y1="15" y2="9"/></g></svg><span class="ico-w">Motion</span></button><button class="ico sw" id="theme-btn" type="button" aria-label="Atmosphere: Obsidian" title="Atmosphere: Obsidian, Dusk or Warm Parchment (this visit only)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg><span class="ico-w">Atmosphere</span></button><button class="ico sw" id="calm-btn" type="button" aria-label="Calm mode" aria-pressed="false" title="Calm mode: no motion, no sound, fewer decorations, one next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg><span class="ico-w">Calm</span></button>'
+DOCK = '<div class="dock" id="dock" role="toolbar" aria-label="Page controls"><a class="leave" href="https://www.google.com/search?q=weather" data-leave aria-label="Leave now" title="Leave this site now (or press Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg><span class="ico-w">Leave now</span></a></div>'
 
 ONPAGE = [("#welcome", "Where to go"), ("#start-here", "Start here"), ("#library", "The Library"), ("/playbook", "The Pattern Decoder"), ("/shadowroot", "The Root"),
           ("#music", "The Listening Room"), ("#art", "The Portals"), ("#guide", "NFC guide"), ("#about", "Who made this"), ("#support", "Support the work"), ("/topics", "Topics A to Z")]
@@ -56,9 +57,11 @@ def chrome_html(hide=()):
     onpage = "".join(f'<li class="nf-row"><a href="{h}"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">{i:02d}</span><span class="nf-vol">{t}</span></a></li>' for i, (h, t) in enumerate(rows))
     return ('<div id="nf-chrome" class="nf-chrome" data-nf-page="home"><div class="nf-veil" aria-hidden="true"></div>'
             '<button class="nf-seal" type="button" aria-expanded="false" aria-controls="nf-panel" aria-label="NF, open the Catalogue — Noble Father Creations"><span class="nf-seal-mark" aria-hidden="true">NF</span></button>'
+            '<span class="nf-hint" aria-hidden="true">The seal opens the whole site</span>'
             '<div class="nf-scrim" aria-hidden="true"></div>'
             '<nav class="nf-panel" id="nf-panel" aria-label="The Catalogue" aria-hidden="true"><div class="nf-panel-head"><div><div class="nf-eyebrow">Noble Father Creations</div><h2 class="nf-panel-title">The Catalogue</h2></div>'
             '<button class="nf-close" type="button" aria-label="Close the Catalogue">&#10005;</button></div>'
+            '<div class="nf-settings-wrap"><p class="nf-eyebrow" style="padding:14px 26px 0">This visit</p><div class="nf-settings" role="group" aria-label="Page settings">' + SETTINGS_BTNS + '</div></div>'
             f'<div class="nf-onpage"><p class="nf-eyebrow" style="padding:14px 26px 0">On this page</p><ul class="nf-toc nf-toc-page">{onpage}</ul></div>'
             '<p class="nf-eyebrow" style="padding:14px 26px 0">Every book and page</p>'
             + CAT.toc("home", hide) + f'<div class="nf-panel-foot">{CAT.foot(hide)}</div></nav></div>')
@@ -272,7 +275,7 @@ def main():
 
 
 
-<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" aria-label="Introduction video, nine seconds, starts without sound" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure><p class="cin-cap"><b>Nine seconds.</b> <span>Starts quiet. Turn Sound on from the bar to hear it.</span></p></div></section>
+<section class="cinema" id="intro" aria-label="Introduction video"><div class="wrap"><figure class="frame"><video id="intro-video" aria-label="Introduction video, nine seconds, starts without sound" playsinline preload="metadata" controls controlslist="nodownload noremoteplayback" disablepictureinpicture muted poster="/media/intro-poster.webp" width="540" height="960"><source src="/media/intro.mp4" type="video/mp4"></video><span class="sheen" aria-hidden="true"></span></figure><p class="cin-cap"><b>Nine seconds.</b> <span>Starts quiet. Turn Sound on in the seal menu to hear it.</span></p></div></section>
 
 <section class="sec" id="library" data-nav="books"><div class="wrap">
 <div class="sec-head"><h2>The library</h2><p class="muted">Fourteen free books. Find the shelf that sounds like your life; each one opens straight to the first chapter.</p></div>
@@ -290,7 +293,7 @@ def main():
 
 {music_sec}
 <section class="threshold" id="art" data-nav="art" data-night="1"><span class="anchor" id="workshop"></span><span class="anchor" id="manifesto"></span><span class="burn" aria-hidden="true"></span><span class="stars" aria-hidden="true"></span><div class="wrap">
-<h2><span class="lit">Worn in the light.</span> <span class="glowline">Alive in the dark.</span></h2>
+<h2><span class="lit">W<span class="kw">orn</span> in the light.</span> <span class="glowline">Alive in the dark.</span></h2>
 <p class="muted">The Workshop: hand-poured resin pendants with a strontium glow and a chip inside that plays a song, a message or a memory when a phone touches it.</p></div></section>
 
 <section class="workshop" data-nav="art" data-night="1"><div class="wrap">
@@ -305,7 +308,7 @@ def main():
 
 {about}
 
-<section class="support" id="support" data-night="1"><div class="wrap"><div><h2 style="font-size:clamp(32px,2vw + 18px,48px)">Every book is free, and always will be.</h2>
+<section class="support" id="support" data-night="1"><div class="wrap"><div><h2>Every book is free, and always will be.</h2>
 <p class="muted" style="margin-top:16px">If one found you at the right moment, you can leave something in the hat. Pay what you like, or nothing at all; it keeps the next one free for the next person.</p></div>
 <div class="pay">{pay}</div></div><span class="anchor" id="maker"></span></section>
 {feedback}

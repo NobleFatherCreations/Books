@@ -174,6 +174,9 @@
   /* ---------- Portals: strontium charges in light, then glows and fades in the dark ----------
      v19: the glow is painted. Where the light touched is where it glows: a small charge map masks the night photo on a canvas,
      and the canvas fades with the afterglow curve. Under Still / reduced motion the whole photo simply glows (the v18 behaviour). */
+  const wkEl = $('.workshop'), wkVal = new Map();   // the whole room takes the colour of whichever pendant is brightest
+  const wkSet = (fig, val) => { if (!wkEl) return; wkVal.set(fig, val); let best = fig, m = 0; wkVal.forEach((v, f) => { if (v > m) { m = v; best = f; } });
+    wkEl.style.setProperty('--wk', m.toFixed(3)); const h = best.style.getPropertyValue('--hue'); if (h) wkEl.style.setProperty('--wc', h); };
   const CHARGE_S = 1.2, GLOW_S = 7;   // hold ~1.2 s to charge fully; the afterglow fades over ~7 s, fast at first then slow, like the real thing
   const veil = document.createElement('div'); veil.className = 'veil'; veil.setAttribute('aria-hidden', 'true'); document.body.appendChild(veil);
   let lightsOffDone = false;
@@ -210,7 +213,7 @@
     const paint = () => {
       const c = v.c.toFixed(3); fig.style.setProperty('--c', c); btn.style.setProperty('--c', c);
       if (painted()) { cv.style.opacity = v.g; night.style.opacity = 0; } else { night.style.opacity = v.g; cv.style.opacity = 0; }
-      day.style.opacity = 1 - v.g * .92; glint.style.opacity = (v.g * .55).toFixed(3);
+      day.style.opacity = 1 - v.g * .92; wkSet(fig, Math.max(v.c * .9, v.g * .85)); if (wkEl && v.c + v.g > .02) { const r = fig.getBoundingClientRect(); wkEl.style.setProperty('--bx', (r.left + r.width / 2).toFixed(0) + 'px'); wkEl.style.setProperty('--by', (r.top + r.height / 2).toFixed(0) + 'px'); } glint.style.opacity = (v.g * .55).toFixed(3);
     };
     const rest = () => { fig.classList.remove('is-glowing', 'is-charging'); label.textContent = 'Hold to charge'; };
     // while held, the light spreads out from the finger and soaks in
@@ -534,7 +537,13 @@
     let W = 0, H = 0, raf = 0, on = true, t = 0, sy = scrollY, vel = 0, still = 0, fade = 0; const rip = [];
     const size = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; }; size();
     const rs = () => size(); addEventListener('resize', rs);
-    const add = (x, y, a) => { rip.push({ x, y, r: 0, a }); if (rip.length > 8) rip.shift(); };
+    const rgb = s => { const m = (s || '').match(/\d+/g); return m && m.length >= 3 ? m.slice(0, 3).map(Number) : null; };
+    const hueAt = (x, y) => { const el = document.elementFromPoint(x, y), h = el && el.closest('.bk,.tool,.portal,.so-art'); return h ? rgb(getComputedStyle(h).getPropertyValue('--hue')) : null; };
+    let amb = [226, 150, 84], ambT = amb, scT = 0;
+    const near = () => { scT = 0; let best = null, bd = 1e9; document.querySelectorAll('#library .bk, .tool, .so-art').forEach(h => { const b = h.getBoundingClientRect(); if (b.bottom < 0 || b.top > innerHeight) return; const d = Math.abs(b.top + b.height / 2 - innerHeight * .5); if (d < bd) { bd = d; best = h; } });
+      ambT = (best && bd < innerHeight * .4 && rgb(getComputedStyle(best).getPropertyValue('--hue'))) || [226, 150, 84]; };
+    const sc = () => { if (!scT) scT = setTimeout(near, 120); }; addEventListener('scroll', sc, { passive: true });
+    const add = (x, y, a) => { rip.push({ x, y, r: 0, a, c: hueAt(x, y) }); if (rip.length > 8) rip.shift(); };
     let lastAdd = 0;
     const pm = e => { const n = performance.now(); if (n - lastAdd > 90) { lastAdd = n; add(e.clientX, e.clientY, .7); } };
     const pd = e => add(e.clientX, e.clientY, 1);
@@ -543,7 +552,8 @@
     const draw = () => {
       raf = requestAnimationFrame(draw); if (!on) return; t++; if (t & 1) return;
       const ny = scrollY; vel += (Math.abs(ny - sy) - vel) * .12; sy = ny;
-      const mint = root.dataset.theme === 'parchment' ? '8,110,88' : '134,236,210', ember = root.dataset.theme === 'parchment' ? '120,72,20' : '226,150,84';
+      for (let i = 0; i < 3; i++) amb[i] += (ambT[i] - amb[i]) * .06;
+      const par = root.dataset.theme === 'parchment', mint = par ? '8,110,88' : '134,236,210', ember = par ? '120,72,20' : amb.map(Math.round).join(',');
       g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
       for (const r of rip) { r.r += 5 + vel * .3; r.a *= .965; } while (rip.length && rip[0].a < .03) rip.shift();
       still += ((root.dataset.skin === 'still' ? 1 : 0) - still) * .06; fade += ((root.dataset.skin === 'off' ? 1 : 0) - fade) * .1; g.globalAlpha = 1 - fade; if (fade > .98) return; const ph = t * .016 * (1 - still) + sy * .004 * (1 - still), ang = .55 + sy * .0004, ca = Math.cos(ang), sa = Math.sin(ang);
@@ -558,12 +568,81 @@
         p.moveTo(x + rad, y); p.arc(x, y, rad, 0, 6.2832);
       }
       B.forEach((p, i) => { g.fillStyle = `rgba(${ember},${.03 + i * .022})`; g.fill(p); });
-      if (anyMint) { g.fillStyle = `rgba(${mint},.4)`; g.fill(MP); }
+      if (anyMint) { const rc = rip.length && rip[rip.length - 1].c; g.fillStyle = `rgba(${rc ? rc.join(',') : mint},.45)`; g.fill(MP); }
     };
     const st = setTimeout(draw, 700);
-    return () => { clearTimeout(st); cancelAnimationFrame(raf); removeEventListener('resize', rs); removeEventListener('pointermove', pm); removeEventListener('pointerdown', pd); document.removeEventListener('visibilitychange', io); cv.remove(); };
+    return () => { clearTimeout(st); cancelAnimationFrame(raf); removeEventListener('resize', rs); removeEventListener('scroll', sc); clearTimeout(scT); removeEventListener('pointermove', pm); removeEventListener('pointerdown', pd); document.removeEventListener('visibilitychange', io); cv.remove(); };
   }
 
+
+  /* chromatophores: every cover, tool and pendant takes its colour from its own picture, the way skin takes the colour of what it rests on */
+  function tint() {
+    const cv = document.createElement('canvas'); cv.width = cv.height = 8; const x = cv.getContext('2d', { willReadFrequently: true });
+    const one = img => { try { x.clearRect(0, 0, 8, 8); x.drawImage(img, 0, 0, 8, 8); const d = x.getImageData(0, 0, 8, 8).data; let r = 0, g = 0, b = 0, w = 0;
+      for (let i = 0; i < d.length; i += 4) { const mx = Math.max(d[i], d[i + 1], d[i + 2]), mn = Math.min(d[i], d[i + 1], d[i + 2]), s = mx - mn + 1, k = s * s * (mx + 30); r += d[i] * k; g += d[i + 1] * k; b += d[i + 2] * k; w += k; }
+      r /= w; g /= w; b /= w; { const a = (r + g + b) / 3; r = Math.max(0, a + (r - a) * 1.7); g = Math.max(0, a + (g - a) * 1.7); b = Math.max(0, a + (b - a) * 1.7); } const f = Math.min(1.7, 210 / (Math.max(r, g, b) || 1)); return `rgb(${Math.min(255, r * f) | 0} ${Math.min(255, g * f) | 0} ${Math.min(255, b * f) | 0})`; } catch (e) { return null; } };
+    const set = img => { const host = img.closest('.bk,.tool,.portal,.so-art'); if (!host || host.style.getPropertyValue('--hue')) return; const c = one(img); if (c) host.style.setProperty('--hue', c); };
+    const q = $$('.bk img, .tool-art img, .portal .night, .so-cover img'); let tm = 0;
+    const step = () => { const t0 = performance.now(); while (q.length && performance.now() - t0 < 6) { const img = q.shift(); if (img.complete && img.naturalWidth) set(img); else img.addEventListener('load', () => set(img), { once: true }); } if (q.length) tm = setTimeout(step, 50); };
+    step();
+    return () => clearTimeout(tm);
+  }
+
+  /* pull a book off the shelf: a cover or tool lifts out of its slot and grows into a reading sheet (View Transitions).
+     One extra tap on purpose: the sheet carries the book's own line, then Start reading. Calm and Still, and any browser without the API, go straight to the book as before. */
+  function bookSheet() {
+    if (!document.startViewTransition) return () => {};
+    const sh = document.createElement('div'); sh.className = 'bk-sheet'; sh.hidden = true; sh.setAttribute('role', 'dialog'); sh.setAttribute('aria-modal', 'true'); sh.setAttribute('aria-labelledby', 'bks-t');
+    sh.innerHTML = '<div class="bks-in"><img class="bks-cov" alt="" width="320" height="480"><div class="bks-txt"><h3 id="bks-t"></h3><p class="bks-p"></p><a class="btn bks-go" href="#">Start reading</a><button type="button" class="bks-x">Back to the shelf</button></div></div>';
+    document.body.appendChild(sh);
+    const $t = $('#bks-t', sh), $p = $('.bks-p', sh), $go = $('.bks-go', sh), $x = $('.bks-x', sh), $c = $('.bks-cov', sh);
+    let host = null, pushed = false, closing = false;
+    const still = () => calm() || root.hasAttribute('data-calm');
+    const run = fn => { if (still()) { fn(); return; } const vt = document.startViewTransition(fn); vt.finished.finally(() => { $$('[style*="view-transition-name"]').forEach(e => { if (e !== $c || sh.hidden) e.style.viewTransitionName = ''; }); }); };
+    const fill = h => {
+      const img = $('img', h), isTool = h.classList.contains('tool');
+      $t.textContent = $(isTool ? 'h3' : 'b', h).textContent.trim(); $p.textContent = ($(isTool ? 'p' : 'small', h) || {}).textContent || '';
+      $c.src = img.currentSrc || img.src; $go.href = h.getAttribute('href'); $go.textContent = isTool ? 'Open it' : 'Start reading';
+      const hue = getComputedStyle(h).getPropertyValue('--hue'); sh.style.setProperty('--hue', hue || '#c9a24a');
+    };
+    const open = h => {
+      host = h; const cov = $('.cov', h) || $('.tool-art img', h) || $('img', h); cov.style.viewTransitionName = 'bkc';
+      run(() => { cov.style.viewTransitionName = ''; fill(h); sh.hidden = false; root.classList.add('has-sheet'); $c.style.viewTransitionName = 'bkc'; });
+      history.pushState({ bks: 1 }, ''); pushed = true; setTimeout(() => $go.focus({ preventScroll: true }), 80);
+    };
+    const shut = fromPop => {
+      if (sh.hidden || closing) return; closing = true; const cov = host && ($('.cov', host) || $('.tool-art img', host) || $('img', host));
+      run(() => { $c.style.viewTransitionName = ''; if (cov) cov.style.viewTransitionName = 'bkc'; sh.hidden = true; root.classList.remove('has-sheet'); closing = false; });
+      if (pushed && !fromPop) { pushed = false; history.back(); } else pushed = false;
+      if (host) host.focus({ preventScroll: true });
+    };
+    const click = e => { const h = e.target.closest('.shelf .bk, .tools .tool'); if (!h || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || still()) return; e.preventDefault(); open(h); };
+    const pop = () => { if (!sh.hidden) { pushed = false; shut(true); } };
+    const key = e => { if (sh.hidden || e.key !== 'Tab') return; const f = [$go, $x]; const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[1].focus(); } else if (!e.shiftKey && i === 1) { e.preventDefault(); f[0].focus(); } else if (i < 0) { e.preventDefault(); $go.focus(); } };
+    $x.addEventListener('click', () => shut(false)); document.addEventListener('click', click); addEventListener('popstate', pop); document.addEventListener('keydown', key);
+    return () => { document.removeEventListener('click', click); removeEventListener('popstate', pop); document.removeEventListener('keydown', key); sh.remove(); root.classList.remove('has-sheet'); };
+  }
+
+  /* the seal says what it is, once: after the reader has scrolled past the first screen (or waited a while), a small label fades in beside it and fades out again. Nothing is stored. */
+  function sealHint() {
+    const h = $('.nf-hint'), seal = $('.nf-seal'); if (!h || !seal) return () => {};
+    let done = false, t1 = 0, t2 = 0;
+    const show = () => { if (done) return; done = true; removeEventListener('scroll', onScroll); h.classList.add('show'); t2 = setTimeout(() => h.classList.remove('show'), 5000); };
+    const onScroll = () => { if (scrollY > innerHeight * .8) show(); };
+    const hide = () => { done = true; h.classList.remove('show'); clearTimeout(t1); clearTimeout(t2); };
+    t1 = setTimeout(show, 9000); addEventListener('scroll', onScroll, { passive: true }); seal.addEventListener('click', hide);
+    return () => { clearTimeout(t1); clearTimeout(t2); removeEventListener('scroll', onScroll); seal.removeEventListener('click', hide); h.classList.remove('show'); };
+  }
+
+  /* the introduction video gets a real play button over the poster; the browser's own controls stay underneath for scrubbing and captions */
+  function cinemaPlay() {
+    const v = $('#intro-video'), fr = v && v.closest('.frame'); if (!v || !fr) return () => {};
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'cin-play'; b.setAttribute('aria-label', 'Play the introduction video');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>'; fr.appendChild(b);
+    const sync = () => { b.hidden = !v.paused; }, go = () => { const r = v.play(); if (r && r.catch) r.catch(() => {}); };
+    b.addEventListener('click', go); ['play', 'pause', 'ended'].forEach(e => v.addEventListener(e, sync)); sync();
+    return () => { b.remove(); ['play', 'pause', 'ended'].forEach(e => v.removeEventListener(e, sync)); };
+  }
 
   /* tool names decode into place the first time they are reached */
   function decode() {
@@ -734,14 +813,14 @@
       cleanups.push(lamp());
       cleanups.push(notice());
       cleanups.push(skin());
-      cleanups.push(decode());
+      { let tn = null; const tt = setTimeout(() => { tn = tint(); }, 1800); cleanups.push(() => { clearTimeout(tt); if (tn) tn(); }); } { let bs = null; const bt = setTimeout(() => { bs = bookSheet(); }, 2000); cleanups.push(() => { clearTimeout(bt); if (bs) bs(); }); } cleanups.push(sealHint()); cleanups.push(cinemaPlay());
       $$('.so-art, .portals, .cinema').forEach(so => { ScrollTrigger.create({ trigger: so, start: 'top 90%', end: 'bottom 10%', onToggle: st => { if (st.isActive) root.dataset.skin = 'off'; else if (root.dataset.skin === 'off') delete root.dataset.skin; } }); });
       // when the author speaks plainly the page stops performing: the skin goes still and the words light up as they are read
       { const ab = $('.about'); if (ab) {
         ScrollTrigger.create({ trigger: ab, start: 'top 70%', end: 'bottom 30%', onToggle: st => { if (st.isActive) root.dataset.skin = 'still'; else delete root.dataset.skin; } });
         cleanups.push(() => { delete root.dataset.skin; });
-        $$('.about h2, .ab-body > p:nth-of-type(-n+2)').forEach(el => { const sp = SplitText.create(el, { type: 'words' }); cleanups.push(() => sp.revert());
-          gsap.fromTo(sp.words, { opacity: .22 }, { opacity: 1, ease: 'none', stagger: .08, scrollTrigger: { trigger: el, start: 'top 88%', end: 'bottom 60%', scrub: true } }); });
+        $$('.about h2, .ab-body > p:nth-of-type(-n+2), .support h2').forEach(el => { const sp = SplitText.create(el, { type: 'words' }); cleanups.push(() => sp.revert());
+          gsap.fromTo(sp.words, { opacity: .55 }, { opacity: 1, ease: 'none', stagger: .08, scrollTrigger: { trigger: el, start: 'top 88%', end: 'bottom 60%', scrub: true } }); });
       } }
 
       // drag the cover open by hand (mouse or a sideways swipe); it springs shut when let go

@@ -203,7 +203,7 @@ footer li a{display:inline-flex;align-items:center;min-height:44px;text-decorati
 footer li a:hover{color:var(--paper)}}
 .sig{width:220px;margin:var(--s2) 0}
 .legal{grid-column:1/-1;border-top:1px solid var(--night-line);padding-top:var(--s3);font-size:15px}
-.legal.help{border-top:0;padding-top:0;margin-top:calc(-1 * var(--s4));font-size:14px}
+.legal.help{border-top:0;padding-top:0;margin-top:0;font-size:14px}
 
 /* phone */
 @media (max-width:900px){
@@ -975,4 +975,225 @@ h1{letter-spacing:-.035em}h2{letter-spacing:-.03em;font-weight:600}h3{letter-spa
 html:not(.is-still):not([data-calm]) .bk .cov::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(circle,#e2965466 0 2.5px,#0000 3.5px) 0 0/13px 13px,linear-gradient(135deg,#1a0f08,#0b0705);animation:peel linear both;animation-timeline:view();animation-range:entry 15% entry 85%}}}
 
 /* crisis numbers: touch targets at least 44 px wide without moving the sentence */
-a[href^="tel:"]{display:inline-block;min-width:44px;min-height:44px;line-height:44px;text-align:center;margin-inline:-6px;padding-inline:6px;vertical-align:middle}
+a[href^="tel:"]{display:inline;position:relative}
+a[href^="tel:"]::after{content:"";position:absolute;inset:-12px -12px}
+footer li a[href^="mailto:"]{white-space:nowrap;font-size:13px}
+footer .legal{line-height:1.55;margin-top:var(--s2)}
+
+/* ===== round 16: middle sections re-architected ===== */
+/* chromatophore shelf: every cover pours its own colour onto the shelf under it */
+.bk .cov{box-shadow:10px 14px 28px #000a,0 26px 46px -22px var(--hue,transparent)}
+@media (hover:hover){.bk:hover .cov{box-shadow:16px 24px 40px #000c,0 34px 60px -14px var(--hue,transparent)}}
+@media (min-width:901px){.shelf .books::after{left:0;right:0}}
+/* orphaned brass dots after headings are cut */
+.sec-head .motif,.workshop .motif,.support .motif,.card.guide .motif,.threshold .motif{display:none}
+/* tools: one slab and one offset tile, covers break out of their frames and glow in their own colour */
+.tool{overflow:visible;box-shadow:0 34px 60px -40px var(--hue,#000)}
+.tool .glare{border-radius:inherit}
+.tool-art img{box-shadow:0 22px 50px -14px var(--hue,#000);transition:transform .45s var(--ease-out)}
+.tool:hover .tool-art img,.tool:active .tool-art img{transform:rotate(0) translateY(-6px) scale(1.04)}
+@media (min-width:901px){
+ .tools{grid-template-columns:1.6fr 1fr;gap:var(--s8);align-items:start;padding-top:var(--s6)}
+ .tools .tool-playbook{grid-template-columns:280px 1fr;gap:var(--s6);padding:var(--s8) var(--s6) var(--s8) var(--s6)}
+ .tools .tool-playbook .tool-art{margin-top:-72px}
+ .tools .tool-playbook img{width:280px;transform:rotate(-3.5deg)}
+ .tools .tool-playbook h3{font-size:clamp(48px,3.2vw + 20px,84px);line-height:.92;letter-spacing:-.035em}
+ .tools .tool-shadowroot{margin-top:var(--s16);grid-template-columns:1fr;padding:var(--s6)}
+ .tools .tool-shadowroot .tool-art{margin-top:-56px;justify-self:start}
+ .tools .tool-shadowroot img{width:190px;transform:rotate(3deg)}
+}
+@media (max-width:900px){
+ .tools{gap:var(--s6);padding-top:var(--s4)}
+ .tools .tool-playbook{grid-template-columns:132px 1fr;gap:var(--s3);padding:var(--s3)}
+ .tools .tool-playbook .tool-art{margin-top:-28px}
+ .tools .tool-playbook img{width:132px;transform:rotate(-3.5deg)}
+ .tools .tool-playbook h3{font-size:clamp(34px,9.5vw,52px);line-height:.95}
+ .tools .tool-shadowroot{margin-left:var(--s4);grid-template-columns:1fr 92px;gap:var(--s3);padding:var(--s3)}
+ .tools .tool-shadowroot .tool-art{order:2;margin-top:-20px}
+ .tools .tool-shadowroot img{width:92px;transform:rotate(3deg)}
+}
+/* portals: a dark room; the whole room takes the colour of the pendant you are charging */
+.workshop{position:relative;isolation:isolate}
+.workshop::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:var(--wk,0);background:radial-gradient(ellipse 120% 900px at 50% 380px,color-mix(in srgb,var(--wc,#86ecd2) 70%,transparent),transparent 74%)}
+.portal{box-shadow:0 30px 60px -34px var(--hue,#000)}
+/* support: the hat, set as one big line the reader lights word by word */
+.support h2{font-size:clamp(40px,6vw + 8px,96px);line-height:.95;letter-spacing:-.03em;max-width:14ch}
+.support .wrap{grid-template-columns:1fr;gap:var(--s6)}
+.support .muted{max-width:44ch}
+.pay{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);max-width:720px}
+.pay .btn{min-height:72px;justify-content:center;text-align:center;font-size:clamp(16px,1.2vw + 12px,20px);border-radius:16px;transition:transform 160ms var(--ease-out)}
+.pay .btn:active{transform:scale(.97)}
+@media (max-width:560px){.pay{grid-template-columns:1fr}}
+@media (min-width:901px){.tools .tool-shadowroot .tool-art{margin-bottom:var(--s10,80px)}}
+@media (max-width:900px){.tools .tool-shadowroot .tool-art{margin-bottom:var(--s3)}}
+
+/* shelf: each book pools its own colour on the plank; while one is held in attention the rest go quiet */
+@media (min-width:901px){
+ .shelf .books>li{position:relative}
+ .shelf .bk::after{content:"";position:absolute;left:6%;right:6%;bottom:128px;height:18px;border-radius:50%;background:var(--hue,transparent);filter:blur(9px);opacity:.5;pointer-events:none;transition:opacity .35s var(--ease-out)}
+ .shelf .bk:hover::after,.shelf .bk:focus-visible::after{opacity:.95}
+ .shelf .books>li{transition:opacity .35s var(--ease-out)}
+ .shelf .books:has(.bk:hover)>li:not(:hover),.shelf .books:has(.bk:focus-visible)>li:not(:has(.bk:focus-visible)){opacity:.5}
+}
+
+/* tools: one composed spread, equal height on a shared baseline */
+@media (min-width:901px){
+ .tools{align-items:stretch}
+ .tools .tool-shadowroot{margin-top:0;align-content:end}
+}
+/* NFC chart: a white sheet in a dark room is the loudest thing on the page; it is inverted into the palette */
+.nfc-pos{filter:invert(.9) hue-rotate(180deg) saturate(.7);opacity:.92}
+/* sources: big type, tilted cover glowing in its own colour */
+.sources h2{font-size:clamp(52px,9vw,132px);line-height:.9;letter-spacing:-.04em}
+.so-cover{box-shadow:0 40px 80px -30px var(--hue,#000)}
+@media (min-width:901px){.so-cover{transform:rotate(3deg);transition:transform .5s var(--ease-out)}.so-cover:hover{transform:rotate(0) scale(1.03)}}
+@media (min-width:901px){.tools .tool-playbook{padding-bottom:var(--s6);align-content:center}}
+
+/* readable display type: thicker hairlines (low optical size), looser tracking, no tight leading; no scrambled letters anywhere */
+h1,h2,h3,.door-t b,.bk h3,.tool h3,.notice-line,.doors-head .tagline,.sources h2,.support h2{font-optical-sizing:none;font-variation-settings:"opsz" 24}
+h1{letter-spacing:-.012em;line-height:1.02}h2{letter-spacing:-.01em;font-weight:600;line-height:1.08}h3{letter-spacing:0}
+.tools .tool-playbook h3{letter-spacing:-.01em;line-height:1}
+.support h2{letter-spacing:-.012em;line-height:1.02}
+.sources h2{letter-spacing:-.015em;line-height:1}
+/* stray roman-numeral tick above section titles is cut */
+.sec-head::before{display:none}
+/* shelf: an outlined index numeral fills the left rail, set like a library shelf mark */
+@media (min-width:901px){
+ .shelf{counter-increment:shelf}
+ .shelf>div:first-child::after{content:counter(shelf,decimal-leading-zero) / "";display:block;margin-top:var(--s6);font:700 clamp(96px,9vw,150px)/1 var(--display);font-variation-settings:"opsz" 24;color:transparent;-webkit-text-stroke:1px #c9a24a66}
+}
+/* support: headline left, the two pay buttons stacked right on a shared baseline */
+@media (min-width:901px){
+ .support .wrap{grid-template-columns:1.5fr 1fr;align-items:end;gap:var(--s12)}
+ .pay{grid-template-columns:1fr;max-width:none}
+}
+@media (min-width:901px){.support .wrap{grid-template-columns:2fr 1fr}.support h2{max-width:none;font-size:clamp(48px,5vw,84px)}}
+/* phone: the wax seal sits flush against the dock and matches its height, so the two read as one bar (the dock was 290 px wide and the seal overlapped it at 360 px) */
+@media (max-width:767px){
+ html .nf-chrome .nf-seal{right:auto;left:calc(max(8px,var(--sal)) + 290px + 6px);width:48px;height:48px;bottom:calc(max(12px,var(--sab)) + 4px)}
+}
+
+/* ===== overdrive: pull a book off the shelf (View Transitions) ===== */
+.bk-sheet{position:fixed;inset:0;z-index:9930;overflow:auto;display:grid;place-items:center;padding:calc(var(--head,56px) + 16px) var(--gut,16px) 120px;background:radial-gradient(120% 70% at 50% 0,color-mix(in srgb,var(--hue,#c9a24a) 55%,#0b0907),#0b0907 72%)}
+.bk-sheet[hidden]{display:none}
+.bks-in{display:grid;gap:var(--s4);justify-items:center;text-align:center;max-width:560px}
+.bks-cov{width:min(58vw,300px);height:auto;border-radius:4px;box-shadow:0 40px 80px -20px #000,0 30px 90px -30px var(--hue,#c9a24a)}
+.bks-txt h3{font-size:clamp(34px,6vw,56px);line-height:1.05;margin:0 0 var(--s2)}
+.bks-p{color:#e6dcc9;font-size:clamp(17px,.5vw + 15px,20px);line-height:1.55;margin:0 auto var(--s3);max-width:44ch}
+.bks-go{min-height:56px;padding:0 var(--s5,32px)}
+.bks-x{display:block;margin:var(--s3) auto 0;min-height:48px;padding:0 var(--s3);background:none;border:0;color:var(--brass-hi);font:600 16px "Public Sans",system-ui,sans-serif;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+html.has-sheet{overflow:hidden}
+@supports (view-transition-name:x){
+ ::view-transition-group(bkc){animation-duration:.6s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+ ::view-transition-old(bkc),::view-transition-new(bkc){height:100%;object-fit:cover}
+ ::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}
+}
+/* ===== overdrive: lights out in the Portals ===== */
+.workshop::after{content:"";position:fixed;inset:0;z-index:18;pointer-events:none;opacity:calc(var(--wk,0) * .95);background:radial-gradient(circle at var(--bx,50%) var(--by,50%),color-mix(in srgb,var(--wc,#86ecd2) 60%,transparent) 0,transparent 46%),radial-gradient(circle at var(--bx,50%) var(--by,50%),transparent 0,#000 78%);mix-blend-mode:normal}
+.pairs>li.is-raised,.pairs>li:has(.is-charging),.pairs>li:has(.is-glowing){z-index:19}
+html[data-calm] .workshop::after,html.is-still .workshop::after{display:none}
+
+@media (max-width:767px){
+ .tools{gap:var(--s3);padding-top:var(--s1)}
+ .tools .tool-playbook{padding:var(--s2) var(--s2) var(--s2) var(--s2)}
+ .tools .tool-playbook h3{font-size:clamp(28px,8vw,40px)}
+ .tools .tool-playbook .tool-art{margin-top:-20px}
+ .tools .tool-shadowroot{padding:var(--s2)}
+ .sources h2{font-size:clamp(34px,10vw,44px);line-height:1}
+ .about h2{font-size:clamp(28px,7.4vw,32px);line-height:1.1}
+}
+
+/* ===== the seal takes over the bottom: the dock keeps only Leave now; Sound, Motion, Atmosphere and Calm live in the seal's menu ===== */
+.nf-settings{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 26px 6px}
+.nf-settings .ico{display:flex!important;align-items:center;gap:12px;width:auto;height:auto;min-width:0;min-height:56px;padding:0 16px;border-radius:14px;border:1px solid #c9a24a55;background:#ffffff0a;color:#ece2cf;font:600 16px/1.2 "Public Sans",system-ui,sans-serif;text-align:left;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.nf-settings .ico[aria-pressed=true]{background:#c9a24a;color:#16110d}
+.nf-settings .ico svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nf-settings .ico .ico-w{display:block!important;position:static;width:auto;height:auto;clip:auto;overflow:visible;font-size:16px;letter-spacing:0;line-height:1.2}
+.nf-settings #sound-btn[aria-pressed=false] .on,.nf-settings #sound-btn[aria-pressed=true] .off,.nf-settings #still-btn[aria-pressed=true] .off,.nf-settings #still-btn[aria-pressed=false] .on{display:none}
+.nf-settings .ico:focus-visible{outline:2px solid #f0d38f;outline-offset:2px}
+@media (max-width:360px){.nf-settings{grid-template-columns:1fr}}
+/* the dock is now one button; it sits at the left of the seal on phones, centred beside it on desktop */
+#dock{padding:4px;gap:0}
+@media (max-width:767px){
+ #dock{width:auto}
+ html .nf-chrome .nf-seal{left:calc(max(8px,var(--sal)) + 58px + 8px)}
+}
+@media (min-width:768px){#dock .ico.leave{width:auto;min-width:48px;padding:0 18px;border-radius:24px}#dock .ico-w{position:static;width:auto;height:auto;clip:auto;overflow:visible;font-size:15px;margin-left:8px}}
+.nf-settings{margin:12px 26px 6px;padding:0}
+.nf-settings .ico{flex-direction:row!important;box-sizing:border-box;margin:0;width:100%!important}
+
+.dock .leave .ico-w{color:#fff}
+@media (max-width:767px){
+ .ab-body{line-height:1.6}
+ .support h2{font-size:clamp(30px,8.4vw,36px)}
+ .pay .btn{min-height:56px}
+ .tools .tool-shadowroot{margin-left:var(--s2)}
+ .tools .tool-playbook h3{font-size:clamp(26px,7.4vw,34px)}
+ .about{padding-block:32px 40px}
+}
+@media (max-width:767px){
+ .pairs>li{flex-basis:56%}
+ .ab-body p{margin-bottom:.9em}
+ .ab-body h3{margin-top:var(--s5)}
+ .ab-body ul{margin-bottom:.9em}
+ .sec-head p{margin-top:var(--s1)}
+}
+@media (max-width:767px){
+ .workshop{padding-bottom:var(--s4)}
+ .workshop .pairs{margin-top:var(--s2)}
+ .card.guide{padding:var(--s2)}
+ .making{margin-top:var(--s2);padding-top:var(--s1)}
+ .sec{padding-block:var(--s4)}
+ .lookup{margin-top:var(--s2)}
+}
+@media (max-width:767px){footer{padding:32px 0 24px}footer .legal{margin-top:var(--s1)}.cinema{padding-block:var(--s2)}}
+
+/* seal hint: a quiet label that appears once beside the seal */
+.nf-hint{position:fixed;z-index:9941;display:block;max-width:min(220px,50vw);padding:9px 14px;border-radius:999px;background:color-mix(in srgb,#0d0a08 92%,transparent);border:1px solid color-mix(in srgb,#c9a24a 55%,transparent);color:#f3ead9;font:600 14px/1.25 "Public Sans",system-ui,sans-serif;box-shadow:0 8px 24px #0008;pointer-events:none;opacity:0;transform:translateX(-8px)}
+.nf-hint.show{opacity:1;transform:none;transition:opacity .5s var(--ease-out),transform .5s var(--ease-out)}
+.nf-hint:not(.show){transition:opacity .4s var(--ease-out),transform .4s var(--ease-out)}
+.nf-open .nf-hint,html.kb-up .nf-hint{display:none}
+@media (max-width:767px){.nf-hint{left:calc(max(8px,var(--sal)) + 58px + 8px + 48px + 10px);bottom:calc(max(12px,var(--sab)) + 6px)}}
+@media (min-width:768px){.nf-hint{right:calc(max(12px,var(--sar)) + 60px + 12px);bottom:max(26px,calc(var(--sab) + 14px));transform:translateX(8px)}.nf-hint.show{transform:none}}
+@media (prefers-reduced-motion:reduce){.nf-hint,.nf-hint.show{transition:none}}
+
+.nf-hint{white-space:nowrap;max-width:none}
+.frame{position:relative}
+.cin-play{position:absolute;left:50%;top:44%;translate:-50% -50%;z-index:3;display:grid;place-items:center;width:76px;height:76px;padding:0;border-radius:50%;border:1.5px solid #e7c77d;background:color-mix(in srgb,#0d0a08 55%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#f0d38f;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:scale .25s var(--ease-out)}
+.cin-play[hidden]{display:none}
+.cin-play svg{width:30px;height:30px;fill:currentColor;margin-left:4px}
+.cin-play:active{scale:.94}
+.cin-play:focus-visible{outline:2px solid #f0d38f;outline-offset:3px}
+@media (hover:hover){.cin-play:hover{scale:1.06}}
+@keyframes cinp{from{transform:scale(.92);opacity:.9}to{transform:scale(1.4);opacity:0}}
+@media (prefers-reduced-motion:no-preference){html:not(.is-still):not([data-calm]) .cin-play::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid #e7c77d88;animation:cinp 2.4s ease-out infinite;pointer-events:none}}
+/* ===== type polish (two families only: Bodoni Moda for display, Public Sans for reading and labels) ===== */
+h1,h2,h3,.tagline,.notice-line,.bks-txt h3{text-wrap:balance;font-kerning:normal;font-feature-settings:"kern","liga","calt";font-variant-ligatures:common-ligatures}
+p,li,.muted,.bks-p{text-wrap:pretty;hanging-punctuation:first}
+body{font-kerning:normal;font-variant-numeric:lining-nums proportional-nums;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+/* every small label speaks in one voice: Public Sans caps, wide tracking, brass */
+.ab-eyebrow,.nf-eyebrow,.card .tag,.kicker,.doors-head .eyebrow,.tag{font-family:"Public Sans","Public Sans Fallback",system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.24em;font-size:12px;line-height:1.4}
+.bk b,.tool h3,.door-t b{font-variant-numeric:lining-nums}
+/* pull accents in Bodoni italic */
+.tagline em,.notice-note,.workshop .glowline,.threshold .glowline{font-style:italic}
+/* ===== round 17: fixes from the independent review ===== */
+/* seal menu: the panel's own "div{margin:0}" beat the tile gutter */
+.nf-panel .nf-settings{margin:12px 26px 6px;padding:0}
+/* tools (desktop): each card keeps its own height; the stagger is deliberate, not dead space */
+@media (min-width:901px){.tools{align-items:start}.tools .tool-shadowroot{margin-top:var(--s12)}}
+/* small Bodoni keeps its hairlines: low optical size and a touch more weight below ~26px */
+.brand,.making>p,.bk b,.shelf h3,.mk b,.door-t b,.nf-panel-title,.nf-toc b{font-variation-settings:"opsz" 11;font-weight:500}
+/* Workshop headline: even kerning, both lines readable, and a strontium glow fills the empty right side */
+.threshold{position:relative;overflow:hidden}
+.threshold h2{font-kerning:normal;letter-spacing:-.005em}
+.threshold h2 .lit{color:#e8dec9}
+@media (min-width:901px){.threshold::before{content:"";position:absolute;right:-6%;top:8%;width:min(52vw,760px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#86ecd236 0,#86ecd214 38%,transparent 66%);pointer-events:none}}
+@keyframes strontium{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+@media (min-width:901px) and (prefers-reduced-motion:no-preference){html:not(.is-still):not([data-calm]) .threshold::before{animation:strontium 7s ease-in-out infinite}}
+/* labels and links that sit over the portal wash stay readable */
+.workshop .more,.pairs .legend,.pairs .legend *{text-shadow:0 1px 10px #000,0 0 2px #000}
+.pairs .legend{color:#f3ead9}
+/* Send me a note lines up with the page column */
+.feedback .wrap{max-width:var(--wrap)}.feedback .wrap>*{max-width:46rem}
+
+.threshold h2 .kw{margin-left:-.07em}
