@@ -399,6 +399,7 @@ Every book below has a contents page and one plain HTML page per chapter, so you
 
 ## The Silence: chapters
 
+- [Sources](https://noblefathercreations.com/silence/sources)
 - [Where are you right now?](https://noblefathercreations.com/silence/where-are-you-right-now)
 - [If you’re not safe right now](https://noblefathercreations.com/silence/if-youre-not-safe-right-now)
 - [How to use this book](https://noblefathercreations.com/silence/how-to-use-this-book)
@@ -534,12 +535,13 @@ Every book below has a contents page and one plain HTML page per chapter, so you
 
 ## At Will: chapters
 
+- [Sources](https://noblefathercreations.com/atwill/sources)
 - [Where are you right now?](https://noblefathercreations.com/atwill/where-are-you-right-now)
 - [If you’re not safe at work](https://noblefathercreations.com/atwill/if-youre-not-safe-at-work)
 - [How to use this book](https://noblefathercreations.com/atwill/how-to-use-this-book)
 - [Most of your waking life happens here](https://noblefathercreations.com/atwill/most-of-your-waking-life-happens-here)
 - [What “at will” actually means](https://noblefathercreations.com/atwill/what-at-will-actually-means)
-- [“We’re a family”](https://noblefathercreations.com/atwill/were-a-family)
+- [“ We’re a family”](https://noblefathercreations.com/atwill/were-a-family)
 - [Where the power actually sits](https://noblefathercreations.com/atwill/where-the-power-actually-sits)
 - [Passion as a wage discount](https://noblefathercreations.com/atwill/passion-as-a-wage-discount)
 - [A bad job versus a coercive one](https://noblefathercreations.com/atwill/a-bad-job-versus-a-coercive-one)
@@ -620,6 +622,7 @@ Every book below has a contents page and one plain HTML page per chapter, so you
 
 ## The Slow Take: chapters
 
+- [Sources](https://noblefathercreations.com/slowtake/sources)
 - [Where are you right now?](https://noblefathercreations.com/slowtake/where-are-you-right-now)
 - [If it’s happening right now](https://noblefathercreations.com/slowtake/if-its-happening-right-now)
 - [How to use this book](https://noblefathercreations.com/slowtake/how-to-use-this-book)
@@ -699,6 +702,7 @@ Every book below has a contents page and one plain HTML page per chapter, so you
 
 ## The Loop: chapters
 
+- [Sources](https://noblefathercreations.com/loop/sources)
 - [Where are you right now?](https://noblefathercreations.com/loop/where-are-you-right-now)
 - [If it’s happening right now](https://noblefathercreations.com/loop/if-its-happening-right-now)
 - [How to use this book](https://noblefathercreations.com/loop/how-to-use-this-book)
