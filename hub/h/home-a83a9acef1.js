@@ -1,0 +1,957 @@
+/* Homepage v18 behaviour. Content works without this script; it only adds the interactions.
+   Motion layers on the hero book (never two tweens on one property):
+   .book-in  = entrance + short float (y, opacity)   .book-tilt = mouse tilt (rotationY)
+   .book3d   = scroll tilt                            #hero-face = scroll cover swing   .leaf = answer turn */
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const D = JSON.parse($('#home-data').textContent);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const hasG = typeof window.gsap !== 'undefined';
+  const smooth = () => (calm() ? 'auto' : 'smooth');
+  const bookBy = Object.fromEntries(D.books.map(b => [b.slug, b]));
+  const toolBy = Object.fromEntries(D.tools.map(t => [t.slug, t]));
+
+  /* ---------- v19 foundations: Still switch, sound (off until tapped), haptics, device tier ----------
+     Still stops every self-running effect and every sound for this visit. Nothing is saved (no storage, no cookies). */
+  const root = document.documentElement;
+  let still = false, rebuild = () => {};
+  const calm = () => reduce.matches || still;
+  root.dataset.tier = (() => { try { const ok = !!document.createElement('canvas').getContext('webgl2'); return ok && (navigator.deviceMemory || 8) >= 4 && (navigator.hardwareConcurrency || 8) >= 4 ? 'high' : 'low'; } catch (e) { return 'low'; } })();
+
+  // sound: synthesised in the page (no files), created only by a tap on the Sound switch (browser rule + homepage rule 5)
+  const snd = (() => {
+    let ac = null, out = null, on = false;
+    const ensure = () => {
+      if (!ac) { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null; ac = new AC(); out = ac.createGain(); out.gain.value = .55; out.connect(ac.destination); }
+      if (ac.state === 'suspended') ac.resume(); return ac;
+    };
+    const tone = (f, dur, type = 'sine', vol = .15, to) => {
+      const t = ac.currentTime, o = ac.createOscillator(), g = ac.createGain();
+      o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + dur);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .006); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+      o.connect(g).connect(out); o.start(t); o.stop(t + dur + .02);
+    };
+    const noise = (dur, f, q, vol, sweep) => {
+      const t = ac.currentTime, len = Math.ceil(ac.sampleRate * dur), b = ac.createBuffer(1, len, ac.sampleRate), d = b.getChannelData(0);
+      for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      const src = ac.createBufferSource(), bp = ac.createBiquadFilter(), g = ac.createGain();
+      src.buffer = b; bp.type = 'bandpass'; bp.frequency.setValueAtTime(f, t); if (sweep) bp.frequency.exponentialRampToValueAtTime(sweep, t + dur); bp.Q.value = q;
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + dur * .2); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+      src.connect(bp).connect(g).connect(out); src.start(t);
+    };
+    const kit = {
+      tick: () => tone(2200, .035, 'triangle', .05),
+      press: () => { tone(140, .14, 'sine', .3, 55); noise(.05, 900, 1.2, .08); },
+      page: () => noise(.22, 3200, .8, .09, 1400),
+      door: () => { noise(.7, 260, .6, .12, 520); tone(70, .6, 'sine', .08, 90); },
+      full: () => tone(1320, .09, 'sine', .07),
+      chime: () => { tone(660, 1.6, 'sine', .07); tone(990, 1.9, 'sine', .035); tone(1485, 2.2, 'sine', .015); }
+    };
+    return {
+      get on() { return on; },
+      set(v) { on = v && !still; if (on) ensure(); else if (ac) ac.suspend(); },
+      play(name) { if (!on || still || !ac) return; try { kit[name](); } catch (e) {} },
+      // a held tone that rises with the charge; returns a handle the Portals drive
+      hum() {
+        if (!on || still || !ac) return { set() {}, stop() {} };
+        const t = ac.currentTime, o = ac.createOscillator(), o2 = ac.createOscillator(), g = ac.createGain();
+        o.type = 'sine'; o2.type = 'triangle'; o.frequency.value = 110; o2.frequency.value = 220.7;
+        g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.06, t + .08);
+        o.connect(g); o2.connect(g); g.connect(out); o.start(); o2.start();
+        return {
+          set(p) { const n = ac.currentTime; o.frequency.setTargetAtTime(110 + p * 330, n, .05); o2.frequency.setTargetAtTime(220.7 + p * 660, n, .05); g.gain.setTargetAtTime(.04 + p * .05, n, .05); },
+          stop() { const n = ac.currentTime; g.gain.setTargetAtTime(0, n, .06); o.stop(n + .4); o2.stop(n + .4); }
+        };
+      },
+      kill() { on = false; try { if (ac) ac.close(); } catch (e) {} ac = null; }
+    };
+  })();
+
+  // haptics: Android/Chrome vibrate; iPhone has no vibration API, so a hidden native switch gives one system tick on a real tap
+  const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  let tickLabel = null;
+  const buzz = (p = 8) => {
+    if (still) return;
+    if ('vibrate' in navigator) { try { navigator.vibrate(p); } catch (e) {} return; }
+    if (!isIOS) return;
+    if (!tickLabel) {
+      tickLabel = document.createElement('label'); tickLabel.setAttribute('aria-hidden', 'true');
+      tickLabel.style.cssText = 'position:fixed;left:-9999px;top:0;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none';
+      const i = document.createElement('input'); i.type = 'checkbox'; i.setAttribute('switch', ''); i.tabIndex = -1; tickLabel.appendChild(i); document.body.appendChild(tickLabel);
+    }
+    const had = document.activeElement; tickLabel.click(); if (had && had.focus) had.focus({ preventScroll: true });
+  };
+
+  { const h = new Date().getHours(); if (h >= 21 || h < 6) root.classList.add('after-dark'); }
+  // chips: a hidden copy of the label rolls in on hover (aria-hidden, so the name is read once)
+  $$('.chip').forEach(c => { const t = c.textContent; c.innerHTML = `<span class="rl"><span>${t}</span><span aria-hidden="true">${t}</span></span>`; });
+  const stillBtns = $$('#still-btn, #sheet-still'), soundBtns = $$('#sound-btn, #sheet-sound');
+  const showSound = () => soundBtns.forEach(b => b.setAttribute('aria-pressed', String(snd.on)));
+  soundBtns.forEach(b => b.addEventListener('click', () => { if (still && !snd.on) setStill(false); snd.set(!snd.on); showSound(); snd.play('tick'); buzz(6); }));
+  const setStill = v => {
+    still = v; stillBtns.forEach(b => b.setAttribute('aria-pressed', String(b.id === 'still-btn' ? !v : v))); root.classList.toggle('is-still', v);
+    if (v) { snd.set(false); showSound(); if (window.__nfAudio) window.__nfAudio.pause(); }
+    rebuild();
+  };
+  stillBtns.forEach(b => b.addEventListener('click', () => { buzz(6); setStill(!still); }));
+  // any tap on a real control gets a quiet tick (sound only when Sound is on)
+  document.addEventListener('click', e => { if (e.target.closest('.chip, .btn, .pick, .bk a, .tool, .nav a, .menu-btn, .redo, .card a')) snd.play('tick'); });
+
+  /* ---------- Leave: one tap (or Esc twice) to a neutral page, replacing this one in history ---------- */
+  const leave = () => { try { snd.kill(); document.querySelectorAll('audio').forEach(a => a.pause()); if (window.__nfAudio) window.__nfAudio.pause(); if (window.gsap) gsap.globalTimeline.pause(); } catch (e) {} try { document.title = ''; document.documentElement.style.visibility = 'hidden'; } catch (e) {} location.replace('https://www.google.com/search?q=weather'); };
+  $$('[data-leave]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); leave(); }));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented) leave(); });
+
+  /* ---------- Start here: answer -> books + tool; the hero book turns to the first one, then the answer comes into view ---------- */
+  const result = $('#result'), heroImg = $('#hero-cover'), leaf = $('#hero-leaf'), book = $('.book3d'), status = $('#result-status');
+  let turnT;
+  const pickHTML = (k, item, href) => `<a class="pick" href="${href}"><img src="${item.img}" alt="" width="96" height="143" loading="lazy" decoding="async"><span><span class="k">${k}</span><b>${item.title}</b><small>${item.line}</small></span></a>`;
+  // bring only the top of the card into view, never a long jump
+  const reveal = () => { const first = $('#result-grid .pick'); if (!first) return; const over = first.getBoundingClientRect().bottom + 24 - innerHeight; if (over > 0) scrollBy({ top: Math.min(over, Math.round(innerHeight * .46)), behavior: smooth() }); };
+  const swapCover = (src, alt, ar, done) => {
+    if (heroImg.getAttribute('src') === src) { done(); return; }
+    if (!hasG || calm()) { book.style.setProperty('--ar', ar); heroImg.src = src; heroImg.alt = alt; done(); return; }
+    if (turnT) turnT.progress(1).kill();
+    const pages = $$('.riffle i', book);
+    turnT = gsap.timeline({ onComplete: () => { book.classList.remove('is-turning'); gsap.set(pages, { rotateY: 0 }); done(); } })
+      .add(() => { book.classList.add('is-turning'); snd.play('page'); buzz(6); })
+      .to(leaf, { rotateY: -100, duration: .3, ease: 'power2.in' })
+      .fromTo(pages, { rotateY: 0, z: .5 }, { rotateY: -178, duration: .34, stagger: .055, ease: 'power1.inOut' }, '-=.05')
+      .add(() => { book.style.setProperty('--ar', ar); heroImg.src = src; heroImg.alt = alt; snd.play('page'); }, '-=.12')
+      .to(leaf, { rotateY: 0, duration: .5, ease: 'back.out(1.3)' }, '-=.08');
+  };
+  // the answer heading decodes from press type into the words (about 0.5 s)
+  const GLYPHS = 'abcdefghijklmnopqrstuvwxyz§¶†‡';
+  let scrT;
+  const scramble = (el, text) => {
+    clearInterval(scrT); let f = 0; const n = 14;
+    scrT = setInterval(() => {
+      f++; const k = Math.floor(text.length * f / n);
+      el.innerHTML = text.slice(0, k) + '<span class="sc" aria-hidden="true">' + [...text.slice(k)].map(ch => ch === ' ' ? ' ' : GLYPHS[Math.floor(Math.random() * GLYPHS.length)]).join('') + '</span>';
+      if (f >= n) { clearInterval(scrT); el.textContent = text; }
+    }, 36);
+  };
+  const setOpen = open => { result.toggleAttribute('data-open', open); result.inert = !open; };
+  setOpen(false);
+  $$('.chip').forEach(chip => chip.addEventListener('click', () => {
+    const s = D.situations.find(x => x.id === chip.dataset.s);
+    $$('.chip').forEach(c => c.setAttribute('aria-pressed', String(c === chip))); buzz(8);
+    if (!s.books.length) {
+      // collapse instantly so the scroll lands on the library, not mid-way
+      result.style.transition = 'none'; setOpen(false); void result.offsetHeight;
+      $('#library').scrollIntoView({ behavior: smooth() });
+      requestAnimationFrame(() => { result.style.transition = ''; });
+      status.textContent = ''; return;
+    }
+    const [a, b] = s.books.map(x => bookBy[x]); const t = toolBy[s.tool];
+    $('#result-title').textContent = `For “${s.label.toLowerCase()}”`;
+    $('#result-note').textContent = s.note;
+    $('#result-grid').innerHTML = pickHTML('Start here', a, '/' + a.slug) + pickHTML('Or', b, '/' + b.slug) + pickHTML('Then try', t, '/' + t.slug);
+    status.textContent = `Three suggestions for ${s.label.toLowerCase()}: ${a.title}, ${b.title}, and ${t.title}.`;
+    setOpen(true);
+    if (hasG && !calm()) {
+      const br = book.getBoundingClientRect(), bx = br.left + br.width / 2, by = br.top + br.height / 2;
+      $$('#result-grid .pick').forEach((pk, i) => {
+        const r = pk.getBoundingClientRect();
+        gsap.from(pk, { x: bx - (r.left + r.width / 2), y: by - (r.top + r.height / 2), rotation: -10 + i * 7, scale: .35, opacity: 0, duration: .75, delay: .18 + i * .09, ease: 'expo.out', clearProps: 'all' });
+      });
+      scramble($('#result-title'), `For “${s.label.toLowerCase()}”`);
+    }
+    swapCover(a.imgLg, a.title + ', cover', a.w + '/' + a.h, () => setTimeout(reveal, calm() ? 0 : 120));
+  }));
+  $$('.chip').forEach(c => c.addEventListener('pointerdown', e => {
+    if (calm() || !hasG) return;
+    const r = c.getBoundingClientRect(), ring = document.createElement('span');
+    ring.className = 'seal'; ring.style.left = (e.clientX - r.left) + 'px'; ring.style.top = (e.clientY - r.top) + 'px'; c.appendChild(ring);
+    gsap.fromTo(ring, { scale: .2, opacity: 1 }, { scale: Math.max(r.width, r.height) / 6, opacity: 0, duration: .6, ease: 'power2.out', onComplete: () => ring.remove() });
+  }));
+  $('#redo').addEventListener('click', () => { const c = $('.chip[aria-pressed="true"]') || $('.chip'); $('#ask').scrollIntoView({ behavior: smooth(), block: 'center' }); c.focus({ preventScroll: true }); });
+
+  /* The bigger picture: its three books show openly, like the other shelves (owner, 13 Dec 2026; the hold-to-open door is gone). */
+  $$('.shelf .books').forEach(ul => ul.addEventListener('scrollend', () => { if (ul.scrollWidth > ul.clientWidth + 4) { buzz(4); snd.play('tick'); } }));
+
+  /* ---------- Portals: strontium charges in light, then glows and fades in the dark ----------
+     v19: the glow is painted. Where the light touched is where it glows: a small charge map masks the night photo on a canvas,
+     and the canvas fades with the afterglow curve. Under Still / reduced motion the whole photo simply glows (the v18 behaviour). */
+  const wkEl = $('.workshop'), wkVal = new Map();   // the whole room takes the colour of whichever pendant is brightest
+  const wkSet = (fig, val) => { if (!wkEl) return; wkVal.set(fig, val); let best = fig, m = 0; wkVal.forEach((v, f) => { if (v > m) { m = v; best = f; } });
+    wkEl.style.setProperty('--wk', m.toFixed(3)); const h = best.style.getPropertyValue('--hue'); if (h) wkEl.style.setProperty('--wc', h); };
+  const CHARGE_S = 1.2, GLOW_S = 7;   // hold ~1.2 s to charge fully; the afterglow fades over ~7 s, fast at first then slow, like the real thing
+  const veil = document.createElement('div'); veil.className = 'veil'; veil.setAttribute('aria-hidden', 'true'); document.body.appendChild(veil);
+  let lightsOffDone = false;
+  // the first full charge of the visit: the rest of the page goes dark for a moment so the pendant glows alone (Leave now stays above it)
+  const lightsOff = li => {
+    if (lightsOffDone || calm() || !hasG) return; lightsOffDone = true;
+    li.classList.add('is-raised');
+    gsap.timeline({ onComplete: () => li.classList.remove('is-raised') })
+      .to(veil, { opacity: .93, duration: .6, ease: 'power2.out' })
+      .to(veil, { opacity: 0, duration: 1.4, ease: 'power2.inOut' }, '+=2.2');
+  };
+  const DPR = Math.min(2, devicePixelRatio || 1);
+  $$('.portal').forEach(fig => {
+    const li = fig.parentElement, night = $('.night', fig), day = $('.day', fig), btn = $('.charge', li), label = $('.label', btn), live = $('.portal-status', li), name = fig.dataset.name;
+    const v = { c: 0, g: 0 }; let chargeT, glowT, held = false, hum = null, buzzT = 0, trickle = false;
+    // layers: the painted glow, the afterglow trail, a moving glint
+    const mk = (tag, cls) => { const e = document.createElement(tag); e.className = cls; e.setAttribute('aria-hidden', 'true'); return e; };
+    const cv = mk('canvas', 'glowpaint'), tr = mk('canvas', 'trail'), glint = mk('span', 'glint');
+    fig.insertBefore(cv, $('.lamp', fig)); fig.appendChild(tr); fig.appendChild(glint);
+    const gx = cv.getContext('2d'), tx = tr.getContext('2d');
+    const map = document.createElement('canvas'); map.width = map.height = 96; const mx = map.getContext('2d');
+    let S = 0, px = .5, py = .5, brushR = .2, parts = [], trRaf = 0;
+    const sizeCv = () => { const w = Math.round(fig.clientWidth * DPR); if (w && w !== S) { S = w; cv.width = cv.height = tr.width = tr.height = w; } };
+    const painted = () => !calm() && night.complete && night.naturalWidth > 0;
+    const paintAt = (x, y, r, a) => { const g = mx.createRadialGradient(x * 96, y * 96, 0, x * 96, y * 96, Math.max(1, r * 96)); g.addColorStop(0, `rgba(255,255,255,${a})`); g.addColorStop(1, 'rgba(255,255,255,0)'); mx.fillStyle = g; mx.fillRect(0, 0, 96, 96); };
+    const redraw = () => {
+      sizeCv(); gx.globalCompositeOperation = 'source-over'; gx.clearRect(0, 0, S, S);
+      if (!painted()) return;
+      // painted light at full strength on top of the whole pendant's own glow, so a short hold still clearly glows
+      gx.drawImage(night, 0, 0, S, S); gx.globalCompositeOperation = 'destination-in'; gx.drawImage(map, 0, 0, S, S);
+      gx.globalCompositeOperation = 'destination-over'; gx.globalAlpha = .7; gx.drawImage(night, 0, 0, S, S); gx.globalAlpha = 1;
+    };
+    const clearMap = () => { mx.clearRect(0, 0, 96, 96); redraw(); };
+    const paint = () => {
+      const c = v.c.toFixed(3); fig.style.setProperty('--c', c); btn.style.setProperty('--c', c);
+      if (painted()) { cv.style.opacity = v.g; night.style.opacity = 0; } else { night.style.opacity = v.g; cv.style.opacity = 0; }
+      day.style.opacity = 1 - v.g * .92; wkSet(fig, Math.max(v.c * .9, v.g * .85)); if (wkEl && v.c + v.g > .02) { const r = fig.getBoundingClientRect(); wkEl.style.setProperty('--bx', (r.left + r.width / 2).toFixed(0) + 'px'); wkEl.style.setProperty('--by', (r.top + r.height / 2).toFixed(0) + 'px'); } glint.style.opacity = (v.g * .55).toFixed(3);
+    };
+    const rest = () => { fig.classList.remove('is-glowing', 'is-charging'); label.textContent = 'Hold to charge'; };
+    // while held, the light spreads out from the finger and soaks in
+    const soak = () => { if (!held) return; brushR = Math.min(.85, brushR + .02); paintAt(px, py, brushR, .2); redraw(); requestAnimationFrame(soak); };
+    const decay = (peak, len, done) => {
+      if (glowT) glowT.kill();
+      glowT = gsap.timeline()
+        .to(v, { g: peak, duration: .35, ease: 'power2.out', onUpdate: paint })
+        .to(v, { c: 0, duration: .5, ease: 'power2.out', onUpdate: paint }, 0)
+        .to(v, { g: 0, duration: len, ease: 'power1.out', onUpdate: paint, onComplete: () => { rest(); live.textContent = ''; clearMap(); if (done) done(); } });
+    };
+    const glow = () => {
+      if (!held) return; held = false; if (hum) { hum.stop(); hum = null; } clearTimeout(buzzT);
+      if (chargeT) chargeT.kill(); fig.classList.remove('is-charging');
+      if (v.c < .05) { v.c = 0; v.g = 0; paint(); rest(); clearMap(); return; }
+      fig.classList.add('is-glowing'); label.textContent = 'Glowing'; snd.play('chime');
+      live.textContent = `${name} is glowing in the dark.`;
+      if (!hasG || calm()) { v.g = 1; v.c = 0; paint(); return; }   // reduced motion: it simply glows until charged again
+      const full = v.c > .97;
+      decay(Math.min(1, .6 + v.c), GLOW_S * Math.max(.5, v.c));
+      if (full) lightsOff(li);
+    };
+    const charge = () => {
+      if (held) return; held = true; trickle = false;
+      if (glowT) glowT.kill(); fig.classList.add('is-charging'); label.textContent = 'Charging';
+      hum = snd.hum(); buzz(6);
+      // Android: a pulse that quickens as the charge rises (iPhone gets one tick at the start and one at full)
+      if ('vibrate' in navigator && !still) { let gap = 220; const pulse = () => { buzz(6); gap = Math.max(60, gap * .8); buzzT = setTimeout(pulse, gap); }; buzzT = setTimeout(pulse, gap); }
+      if (!hasG || calm()) { v.c = 1; v.g = 0; mx.fillStyle = '#fff'; mx.fillRect(0, 0, 96, 96); paint(); return; }
+      if (v.g > 0) gsap.to(v, { g: 0, duration: .25, ease: 'power2.out', onUpdate: paint });   // from glowing back to the light, no snap
+      brushR = .2; requestAnimationFrame(soak);
+      chargeT = gsap.to(v, { c: 1, duration: CHARGE_S * (1 - v.c), ease: 'none', onUpdate: () => { paint(); if (hum) hum.set(v.c); }, onComplete: () => { clearTimeout(buzzT); buzz(18); snd.play('full'); } });
+    };
+    const at = e => { const r = fig.getBoundingClientRect(); px = gsap.utils.clamp(0, 1, (e.clientX - r.left) / r.width); py = gsap.utils.clamp(0, 1, (e.clientY - r.top) / r.height); fig.style.setProperty('--lx', px * 100 + '%'); fig.style.setProperty('--ly', py * 100 + '%'); };
+    // afterglow trail: moving over a glowing pendant sheds a few sparks of light
+    const sparks = () => {
+      trRaf = 0; sizeCv(); tx.clearRect(0, 0, S, S); tx.globalCompositeOperation = 'lighter';
+      parts = parts.filter(q => (q.life -= 1 / 60) > 0);
+      for (const q of parts) { q.x += q.vx; q.y += q.vy; q.vy -= .00012; const a = q.life * q.life; tx.fillStyle = `rgba(180,255,236,${(a * .9).toFixed(3)})`; tx.beginPath(); tx.arc(q.x * S, q.y * S, q.r * DPR * (1 + (1 - q.life)), 0, 6.283); tx.fill(); }
+      if (parts.length) trRaf = requestAnimationFrame(sparks);
+    };
+    const shed = () => {
+      if (calm() || v.g < .15 || parts.length > 80) return;
+      for (let i = 0; i < 2; i++) parts.push({ x: px, y: py, vx: (Math.random() - .5) * .006, vy: (Math.random() - .5) * .006, r: .8 + Math.random() * 1.6, life: .7 + Math.random() * .5 });
+      if (!trRaf) trRaf = requestAnimationFrame(sparks);
+    };
+    [fig, btn].forEach(el => {
+      el.addEventListener('pointerdown', e => {
+        if (e.button > 0) return;
+        if (el === fig) at(e); else { px = py = .5; fig.style.setProperty('--lx', '50%'); fig.style.setProperty('--ly', '50%'); }
+        try { el.setPointerCapture(e.pointerId); } catch (x) {}
+        charge();
+      });
+      el.addEventListener('pointerup', glow);
+      el.addEventListener('pointercancel', glow);
+      el.addEventListener('contextmenu', e => e.preventDefault());
+    });
+    const fine = matchMedia('(hover: hover) and (pointer: fine)');
+    fig.addEventListener('pointermove', e => {
+      at(e); fig.style.setProperty('--gx', px * 100 + '%'); fig.style.setProperty('--gy', py * 100 + '%');
+      shed();
+      // the UV lamp: just passing over a pendant charges it a little where the light falls
+      if (!held && fine.matches && !calm() && v.g < .05) { paintAt(px, py, .14, .06); redraw(); trickle = true; }
+    });
+    fig.addEventListener('pointerleave', () => { if (trickle && !held && v.g < .05 && !calm() && hasG) { trickle = false; fig.classList.add('is-glowing'); decay(.5, GLOW_S * .55); } });
+    // keyboard: hold Space or Enter to charge, let go to glow
+    btn.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); px = py = .5; fig.style.setProperty('--lx', '50%'); fig.style.setProperty('--ly', '50%'); charge(); } });
+    btn.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); glow(); } });
+    btn.addEventListener('blur', glow);
+    new ResizeObserver(() => { sizeCv(); redraw(); }).observe(fig);
+    paint();
+  });
+  // phones that allow it without asking (Android): tilting the phone moves the glint across every glowing pendant
+  if ('DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function' && !matchMedia('(pointer: fine)').matches) {
+    const portals = $$('.portal');
+    addEventListener('deviceorientation', e => { if (e.gamma == null || calm()) return; const x = 50 + gsap.utils.clamp(-40, 40, e.gamma * 1.4), y = 50 + gsap.utils.clamp(-40, 40, (e.beta - 45) * 1.2); portals.forEach(f => { f.style.setProperty('--gx', x + '%'); f.style.setProperty('--gy', y + '%'); }); });
+  }
+  // the UV lamp follows the pointer through the dark Workshop (desktop)
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches && hasG) {
+    const uv = document.createElement('div'); uv.className = 'uv'; uv.setAttribute('aria-hidden', 'true'); document.body.appendChild(uv);
+    const ux = gsap.quickTo(uv, 'x', { duration: .35, ease: 'power3.out' }), uy = gsap.quickTo(uv, 'y', { duration: .35, ease: 'power3.out' });
+    const wk = $('.workshop');
+    wk.addEventListener('pointerenter', () => uv.classList.add('is-on'));
+    wk.addEventListener('pointerleave', () => uv.classList.remove('is-on'));
+    wk.addEventListener('pointermove', e => { ux(e.clientX); uy(e.clientY); });
+  }
+
+  /* ---------- v19 batch 5: footer, counter, support, motif, the glow secret ---------- */
+  // back to the light: up to the top (the burn reverses with the scroll)
+  $('#up').addEventListener('click', () => { buzz(8); snd.play('page'); scrollTo({ top: 0, behavior: smooth() }); setTimeout(() => $('.brand').focus({ preventScroll: true }), calm() ? 0 : 900); });
+  // support: a few coins jump from the button (it still opens the link)
+  $$('.pay .btn').forEach(a => a.addEventListener('click', () => {
+    buzz([6, 30, 6]); snd.play('full');
+    if (calm() || !hasG) return;
+    const r = a.getBoundingClientRect();
+    for (let i = 0; i < 9; i++) {
+      const c = document.createElement('span'); c.className = 'coin'; document.body.appendChild(c);
+      gsap.fromTo(c, { x: r.left + r.width / 2, y: r.top + r.height / 2, scale: .6 }, { x: `+=${(Math.random() - .5) * 180}`, y: `-=${70 + Math.random() * 110}`, scale: 1, duration: .5, ease: 'power2.out', onComplete: () => gsap.to(c, { y: '+=160', opacity: 0, duration: .55, ease: 'power2.in', onComplete: () => c.remove() }) });
+    }
+  }));
+  // the visit counter (filled on the real domain) rolls its digits into place when it comes into view
+  // the counter block is added after this script by scripts/visit-counter.py, so wait for the page to finish parsing
+  const setupVisits = () => { const visits = document.getElementById('nf-visits');
+  if (visits) {
+    const roll = () => {
+      const m = visits.textContent.match(/^([\d,]+)(.*)$/); if (!m || visits.querySelector('.odo')) return;
+      visits.setAttribute('aria-label', visits.textContent);
+      const cols = [...m[1]].map(ch => /\d/.test(ch) ? `<span data-d="${ch}">${'0123456789'.split('').map(n => `<b>${n}</b>`).join('')}</span>` : `<span><b>${ch}</b></span>`).join('');
+      visits.innerHTML = `<span class="odo" aria-hidden="true">${cols}</span><span aria-hidden="true">${m[2]}</span>`;
+      const go = () => visits.querySelectorAll('.odo>span[data-d]').forEach((c, i) => { c.style.transitionDelay = (i * 90) + 'ms'; c.style.transform = `translateY(-${c.dataset.d * 1.5}em)`; });
+      if (calm()) { visits.querySelectorAll('.odo>span').forEach(c => c.style.transition = 'none'); go(); return; }
+      new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { o.disconnect(); requestAnimationFrame(go); } }).observe(visits);
+    };
+    new MutationObserver(roll).observe(visits, { childList: true, characterData: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
+  } };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setupVisits); else setupVisits();
+  // a small seal mark recurs in each section title (decorative; it turns as the page scrolls)
+  const SEAL = '<svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 4l4.6 3.4 5.6-.9 2.6 5 5.3 2-.3 5.7 3.9 4.1-2.4 5.2 2.4 5.2-3.9 4.1.3 5.7-5.3 2-2.6 5-5.6-.9L32 60l-4.6-3.4-5.6.9-2.6-5-5.3-2 .3-5.7-3.9-4.1 2.4-5.2-2.4-5.2 3.9-4.1-.3-5.7 5.3-2 2.6-5 5.6.9z"/></svg>';
+  $$('.sec-head h2, .workshop h3, .support h2').forEach(h => h.insertAdjacentHTML('beforeend', `<span class="motif" aria-hidden="true">${SEAL}</span>`));
+  // the glow secret: type "glow" (or tap "Alive in the dark." three times) and the lights go out for a moment
+  const egg = document.createElement('div'); egg.className = 'egg'; egg.setAttribute('aria-hidden', 'true'); document.body.appendChild(egg);
+  for (let k = 0; k < 4; k++) { const i = document.createElement('i'), dots = []; for (let n = 0; n < 6; n++) { const r = (.7 + Math.random() * 1.2).toFixed(1); dots.push(`radial-gradient(circle at ${Math.round(Math.random() * 100)}% ${Math.round(Math.random() * 100)}%,#86ecd2 0 ${r}px,#0000 ${(+r + 1).toFixed(1)}px)`); } i.style.backgroundImage = dots.join(','); i.style.backgroundSize = `${180 + k * 53}px ${150 + k * 41}px`; egg.appendChild(i); }
+  let eggOn = false;
+  const lightsOut = () => {
+    if (eggOn || calm() || !hasG) return; eggOn = true; buzz([10, 60, 10, 60, 30]); snd.play('chime');
+    gsap.timeline({ onComplete: () => { eggOn = false; } })
+      .to(egg, { opacity: .96, duration: .6, ease: 'power2.out' })
+      .fromTo(egg.children, { opacity: 0 }, { opacity: 1, duration: .5, stagger: .35, ease: 'power1.out' }, .3)
+      .to(egg, { opacity: 0, duration: 1.4, ease: 'power2.inOut' }, '+=1.8');
+  };
+  let typed = '';
+  addEventListener('keydown', e => { if (e.target.closest && e.target.closest('input,textarea,[contenteditable]')) return; typed = (typed + (e.key || '')).slice(-4).toLowerCase(); if (typed === 'glow') lightsOut(); });
+  let taps = [];
+  $('.glowline').addEventListener('pointerup', () => { const n = performance.now(); taps = taps.filter(t => n - t < 700); taps.push(n); if (taps.length >= 3) { taps = []; lightsOut(); } });
+
+
+  /* ---------- Where am I: nav marker + header turns to night in the Workshop ---------- */
+  const navLinks = $$('.nav a'); const top = $('.top'), pill = $('.nav .pill');
+  const movePill = () => {
+    const a = $('.nav a[aria-current="true"]'); if (!a || !pill || !a.offsetParent) { if (pill) pill.style.opacity = 0; return; }
+    $('.nav').classList.add('has-pill');
+    const to = { x: a.offsetLeft, width: a.offsetWidth, opacity: 1 };
+    if (hasG && !calm() && pill.style.opacity === '1') gsap.to(pill, { ...to, duration: .45, ease: 'expo.out', overwrite: true }); else { gsap ? gsap.set(pill, to) : 0; pill.style.opacity = 1; }
+  };
+  addEventListener('resize', () => { const a = $('.nav a[aria-current="true"]'); if (a && pill && hasG) gsap.set(pill, { x: a.offsetLeft, width: a.offsetWidth }); });
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const id = e.target.dataset.nav;
+    navLinks.forEach(a => a.setAttribute('aria-current', String(a.dataset.nav === id)));
+    movePill();
+    top.classList.toggle('is-night', e.target.dataset.night === '1');
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  $$('[data-nav]').forEach(s => s.matches('section') && io.observe(s));
+
+  /* ---------- Hero helpers (called inside the motion build; each returns its cleanup) ---------- */
+  const stage = $('.stage');
+  function dust() {
+    const cv = document.createElement('canvas'); cv.className = 'dust'; cv.setAttribute('aria-hidden', 'true'); stage.prepend(cv);
+    const g = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1);
+    let W = 0, H = 0, raf = 0, on = true, t = 0;
+    const N = root.dataset.tier === 'high' ? 46 : 22, motes = [];
+    const cap = $('figcaption', stage);
+    const size = () => { const r = stage.getBoundingClientRect(), ch = cap && cap.offsetParent ? cap.offsetHeight + 16 : 0; if (Math.round(r.width) === W && Math.round(r.height - ch) === H) return; W = Math.round(r.width); H = Math.round(r.height - ch); cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; };
+    size();
+    for (let i = 0; i < N; i++) motes.push({ x: Math.random(), y: Math.random(), r: .5 + Math.random() * 1.4, v: .00025 + Math.random() * .0006, ph: Math.random() * 6.28, a: .15 + Math.random() * .45 });
+    const glow = root.classList.contains('after-dark') ? '134,236,210' : '231,199,125';
+    const draw = () => {
+      raf = requestAnimationFrame(draw); if (!on) return; t += 1;
+      g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+      for (const m of motes) {
+        m.y -= m.v; if (m.y < -.05) { m.y = 1.05; m.x = Math.random(); }
+        const x = (m.x + Math.sin(t * .006 + m.ph) * .02) * W, y = m.y * H;
+        const d = Math.hypot(x / W - .5, y / H - .45), lit = Math.max(0, 1 - d * 1.9);   // brighter inside the lamp's circle
+        g.fillStyle = `rgba(${glow},${(m.a * (.25 + lit)).toFixed(3)})`; g.beginPath(); g.arc(x, y, m.r, 0, 6.283); g.fill();
+      }
+    };
+    const io = new IntersectionObserver(([e]) => { on = e.isIntersecting && !document.hidden; }); io.observe(stage);
+    const vis = () => { on = !document.hidden; }; document.addEventListener('visibilitychange', vis);
+    const ro = new ResizeObserver(size); ro.observe(stage);
+    draw();
+    return () => { cancelAnimationFrame(raf); io.disconnect(); ro.disconnect(); document.removeEventListener('visibilitychange', vis); cv.remove(); };
+  }
+  /* ---------- Hero scene: the lamp. Warm motes in the light, mint motes alive in the dark, split along the same slanted seam as the night field.
+     The lamp eases toward the pointer or finger; motes scatter from it; scrolling away deepens the dusk (--dusk on .doors). Not built under Still or Calm. ---------- */
+  function lamp() {
+    const doors = $('.doors'), grid = $('.door-grid'); if (!doors || !grid) return () => {};
+    const cv = document.createElement('canvas'); cv.className = 'lamp-cv'; cv.setAttribute('aria-hidden', 'true'); doors.appendChild(cv);
+    const g = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1), fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+    let W = 0, H = 0, gy = 0, raf = 0, on = true, dusk = 0, px = -1, py = -1, lx = .16, ly = .24, tx = lx, ty = ly, t = 0;
+    const N = root.dataset.tier === 'high' ? 96 : 52, M = [];
+    const size = () => { const r = doors.getBoundingClientRect(), gr = grid.getBoundingClientRect(); W = Math.round(r.width); H = Math.round(r.height); gy = gr.top - r.top; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; };
+    size();
+    for (let i = 0; i < N; i++) M.push({ x: Math.random(), y: Math.random(), r: .6 + Math.random() * 1.8, v: .00016 + Math.random() * .0006, ph: Math.random() * 6.28, a: .25 + Math.random() * .6, vx: 0, vy: 0 });
+    const draw = () => {
+      raf = requestAnimationFrame(draw); if (!on) return; t++;
+      lx += (tx - lx) * .06; ly += (ty - ly) * .06;
+      const par = root.dataset.theme === 'parchment', warm = par ? '168,118,32' : '231,199,125', mint = par ? '12,120,96' : '134,236,210';
+      g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+      // the lamp's bloom, only in the light above the seam
+      g.save(); g.beginPath(); g.moveTo(0, 0); g.lineTo(W, 0); g.lineTo(W, gy - 40); g.lineTo(0, gy); g.closePath(); g.clip();
+      const R = Math.max(W, H) * .55, rg = g.createRadialGradient(lx * W, ly * H, 0, lx * W, ly * H, R);
+      rg.addColorStop(0, `rgba(${warm},${((par ? .17 : .24) * (1 - dusk * .85)).toFixed(3)})`); rg.addColorStop(1, `rgba(${warm},0)`);
+      g.fillStyle = rg; g.fillRect(0, 0, W, H); g.restore();
+      for (const m of M) {
+        m.y -= m.v * (1 + dusk * .7); if (m.y < -.03) { m.y = 1.03; m.x = Math.random(); }
+        let x = (m.x + Math.sin(t * .004 + m.ph) * .018) * W + m.vx, y = m.y * H + m.vy;
+        if (px >= 0) { const dx = x - px, dy = y - py, d = Math.hypot(dx, dy) || 1; if (d < 120) { const f = (1 - d / 120) * 1.8; m.vx += dx / d * f; m.vy += dy / d * f; } }
+        m.vx *= .93; m.vy *= .93;
+        const below = y > gy - 40 * (x / W), tw = .75 + .25 * Math.sin(t * .03 + m.ph);
+        if (below) {
+          const a = m.a * (.4 + dusk * .6) * tw;
+          g.fillStyle = `rgba(${mint},${(a * .13).toFixed(3)})`; g.beginPath(); g.arc(x, y, m.r * 4.2, 0, 6.283); g.fill();
+          g.fillStyle = `rgba(${mint},${a.toFixed(3)})`; g.beginPath(); g.arc(x, y, m.r, 0, 6.283); g.fill();
+        } else {
+          const lit = Math.max(0, 1 - Math.hypot(x / W - lx, (y / H - ly) * (H / W)) * 1.8), a = m.a * (.2 + lit) * (1 - dusk * .6) * tw;
+          g.fillStyle = `rgba(${warm},${a.toFixed(3)})`; g.beginPath(); g.arc(x, y, m.r, 0, 6.283); g.fill();
+        }
+      }
+    };
+    const io = new IntersectionObserver(([e]) => { on = e.isIntersecting && !document.hidden; }); io.observe(doors);
+    const vis = () => { on = !document.hidden; }; document.addEventListener('visibilitychange', vis);
+    const ro = new ResizeObserver(size); ro.observe(doors); ro.observe(grid);
+    const at = e => { const r = doors.getBoundingClientRect(); px = e.clientX - r.left; py = e.clientY - r.top; tx = Math.min(.9, Math.max(.06, px / W)); ty = Math.min(.5, Math.max(.1, py / H)); };
+    const away = () => { px = py = -1; tx = .16; ty = .24; };
+    doors.addEventListener('pointermove', at, { passive: true }); doors.addEventListener('pointerleave', away); doors.addEventListener('pointercancel', away); doors.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') away(); });
+    const st = ScrollTrigger.create({ trigger: doors, start: 'top top', end: 'bottom top', onUpdate: s => { dusk = s.progress; doors.style.setProperty('--dusk', dusk.toFixed(3)); } });
+    // the doors lean toward the pointer (mouse only; the phone form is the art drifting as you scroll, in CSS)
+    const tiles = $$('.door-t'), offs = [];
+    if (fine) tiles.forEach(el => {
+      let f = 0;
+      const mv = e => { if (f) return; f = requestAnimationFrame(() => { f = 0; const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height; el.style.setProperty('--ry', ((x - .5) * 9).toFixed(2) + 'deg'); el.style.setProperty('--rx', ((.5 - y) * 9).toFixed(2) + 'deg'); }); };
+      const lv = () => { el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); };
+      el.addEventListener('pointermove', mv, { passive: true }); el.addEventListener('pointerleave', lv);
+      offs.push(() => { el.removeEventListener('pointermove', mv); el.removeEventListener('pointerleave', lv); lv(); });
+    });
+    draw();
+    return () => { cancelAnimationFrame(raf); st.kill(); io.disconnect(); ro.disconnect(); document.removeEventListener('visibilitychange', vis); doors.removeEventListener('pointermove', at); doors.removeEventListener('pointerleave', away); doors.removeEventListener('pointercancel', away); offs.forEach(f => f()); doors.style.removeProperty('--dusk'); cv.remove(); };
+  }
+
+  /* The page that edits itself: the homepage does, gently, what the books teach readers to notice. */
+  function notice() {
+    const line = $('#notice-line'), btn = $('#notice-btn'), note = $('#notice-note'), doors = $('.doors-head');
+    if (!line || !btn) return () => {};
+    const html0 = line.innerHTML, label = line.textContent;
+    const parts = [{ t: 'Every book here is free. You owe ' }, { a: 'us nothing.', b: 'it to yourself.' }, { t: ' Read ' }, { a: 'at your own pace.', b: 'before it’s too late.' }];
+    line.setAttribute('aria-label', label); line.setAttribute('role', 'text');
+    line.innerHTML = parts.map(p => p.t ? `<span class="nt" aria-hidden="true">${p.t}</span>` : `<span class="ns" aria-hidden="true"><span class="na">${p.a}</span><span class="nb">${p.b}</span></span>`).join('');
+    const slots = $$('.ns', line); btn.removeAttribute('aria-hidden'); btn.removeAttribute('tabindex'); btn.classList.add('on');
+    const mm = gsap.timeline({ paused: true });
+    gsap.set($$('.nb', line), { autoAlpha: 0, yPercent: 55 });
+    const meas = () => slots.forEach(s => { s.style.width = ''; s.style.width = Math.ceil(Math.max($('.na', s).offsetWidth, $('.nb', s).offsetWidth)) + 'px'; }); meas();
+    const rise = (s, at) => { const a = $('.na', s), b = $('.nb', s);
+      mm.to(a, { autoAlpha: 0, yPercent: -55, duration: .9, ease: 'power3.inOut' }, at)
+        .to(b, { autoAlpha: 1, yPercent: 0, duration: 1.1, ease: 'expo.out' }, at + .35); };
+    rise(slots[0], 0); rise(slots[1], 2.6);
+    mm.call(() => { btn.classList.add('is-ready'); }, null, 4.6);
+    const t0 = gsap.delayedCall(2, () => { mm.play(0); });
+    (document.fonts && document.fonts.ready || Promise.resolve()).then(() => { if (!mm.progress()) meas(); });
+    let marked = false;
+    const mark = on => { marked = on; line.classList.toggle('is-marked', on); btn.setAttribute('aria-pressed', String(on));
+      btn.textContent = on ? 'Hide the marks' : 'Notice what changed';
+      if (on) { slots.forEach(s => { s.style.width = 'auto'; });
+        gsap.set($$('.na,.nb', line), { autoAlpha: 1, yPercent: 0 });
+        gsap.fromTo($$('.na', line), { '--strike': 0 }, { '--strike': 1, duration: .8, stagger: .5, ease: 'power3.inOut' });
+        gsap.fromTo($$('.nb', line), { '--under': 0 }, { '--under': 1, duration: .8, stagger: .5, delay: .4, ease: 'power3.inOut' });
+        gsap.fromTo(doors, { '--flare': 0 }, { '--flare': 1, duration: 1.2, ease: 'power2.out', yoyo: true, repeat: 1 });
+        note.hidden = false; note.textContent = 'Two lines changed while you read, and nothing announced it. Pressure rarely does. The books teach you to see it.';
+        gsap.fromTo(note, { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: .9, ease: 'expo.out', delay: .9 });
+      } else { gsap.set($$('.na', line), { autoAlpha: 0, '--strike': 0 }); gsap.set($$('.nb', line), { autoAlpha: 1, '--under': 0 });
+        meas(); note.hidden = true; } };
+    const click = () => { mm.progress(1); t0.kill(); mark(!marked); };
+    btn.addEventListener('click', click);
+    return () => { t0.kill(); mm.kill(); btn.removeEventListener('click', click); line.innerHTML = html0; line.removeAttribute('aria-label'); line.removeAttribute('role'); btn.setAttribute('aria-hidden', 'true'); btn.tabIndex = -1; btn.classList.remove('on'); note.hidden = true; line.classList.remove('is-marked'); };
+  }
+
+
+  /* The skin: a field of pigment cells over the whole page. It swells with scroll, ripples where you touch, and flashes mint when a signal crosses. */
+  function skin() {
+    const cv = document.createElement('canvas'); cv.className = 'skin-cv'; cv.setAttribute('aria-hidden', 'true'); document.body.appendChild(cv);
+    const g = cv.getContext('2d'), dpr = Math.min(1.5, devicePixelRatio || 1), phone = matchMedia('(max-width:767px)').matches, S = phone ? 28 : 30;
+    let W = 0, H = 0, raf = 0, on = true, t = 0, sy = scrollY, vel = 0, still = 0, fade = 0; const rip = [];
+    const size = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; }; size();
+    const rs = () => size(); addEventListener('resize', rs);
+    const rgb = s => { const m = (s || '').match(/\d+/g); return m && m.length >= 3 ? m.slice(0, 3).map(Number) : null; };
+    const hueAt = (x, y) => { const el = document.elementFromPoint(x, y), h = el && el.closest('.bk,.tool,.portal,.so-art'); return h ? rgb(getComputedStyle(h).getPropertyValue('--hue')) : null; };
+    let amb = [226, 150, 84], ambT = amb, scT = 0;
+    const near = () => { scT = 0; let best = null, bd = 1e9; document.querySelectorAll('#library .bk, .tool, .so-art').forEach(h => { const b = h.getBoundingClientRect(); if (b.bottom < 0 || b.top > innerHeight) return; const d = Math.abs(b.top + b.height / 2 - innerHeight * .5); if (d < bd) { bd = d; best = h; } });
+      ambT = (best && bd < innerHeight * .4 && rgb(getComputedStyle(best).getPropertyValue('--hue'))) || [226, 150, 84]; };
+    const sc = () => { if (!scT) scT = setTimeout(near, 120); }; addEventListener('scroll', sc, { passive: true });
+    const add = (x, y, a) => { rip.push({ x, y, r: 0, a, c: hueAt(x, y) }); if (rip.length > 8) rip.shift(); };
+    let lastAdd = 0;
+    const pm = e => { const n = performance.now(); if (n - lastAdd > 90) { lastAdd = n; add(e.clientX, e.clientY, .7); } };
+    const pd = e => add(e.clientX, e.clientY, 1);
+    addEventListener('pointermove', pm, { passive: true }); addEventListener('pointerdown', pd, { passive: true });
+    const io = () => { on = !document.hidden; }; document.addEventListener('visibilitychange', io);
+    const draw = () => {
+      raf = requestAnimationFrame(draw); if (!on) return; t++; if (t & 1) return;
+      const ny = scrollY; vel += (Math.abs(ny - sy) - vel) * .12; sy = ny;
+      for (let i = 0; i < 3; i++) amb[i] += (ambT[i] - amb[i]) * .06;
+      const par = root.dataset.theme === 'parchment', mint = par ? '8,110,88' : '134,236,210', ember = par ? '120,72,20' : amb.map(Math.round).join(',');
+      g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+      for (const r of rip) { r.r += 5 + vel * .3; r.a *= .965; } while (rip.length && rip[0].a < .03) rip.shift();
+      still += ((root.dataset.skin === 'still' ? 1 : 0) - still) * .06; fade += ((root.dataset.skin === 'off' ? 1 : 0) - fade) * .1; g.globalAlpha = 1 - fade; if (fade > .98) return; const ph = t * .016 * (1 - still) + sy * .004 * (1 - still), ang = .55 + sy * .0004, ca = Math.cos(ang), sa = Math.sin(ang);
+      const B = [new Path2D(), new Path2D(), new Path2D(), new Path2D()], MP = new Path2D(); let anyMint = false;
+      for (let y = S / 2; y < H; y += S) for (let x = S / 2 + ((y / S | 0) % 2) * S / 2; x < W; x += S) {
+        let w = .5 + .5 * Math.sin((x * ca + y * sa) * .016 - ph) * Math.sin((y * ca - x * sa) * .011 + ph * .6);
+        let flash = 0;
+        for (const r of rip) { const d = Math.hypot(x - r.x, y - r.y), k = Math.exp(-((d - r.r) * (d - r.r)) / 1800); w += k * r.a * .9; flash += k * r.a; }
+        w = w * (1 - still) + .22 * still; w = Math.min(1, Math.max(0, w)); const rad = S * .5 * (.05 + .5 * w * w * w);
+        if (rad < .6) continue;
+        const p = flash > .35 ? MP : B[Math.min(3, w * 4 | 0)]; if (p === MP) anyMint = true;
+        p.moveTo(x + rad, y); p.arc(x, y, rad, 0, 6.2832);
+      }
+      B.forEach((p, i) => { g.fillStyle = `rgba(${ember},${.03 + i * .022})`; g.fill(p); });
+      if (anyMint) { const rc = rip.length && rip[rip.length - 1].c; g.fillStyle = `rgba(${rc ? rc.join(',') : mint},.45)`; g.fill(MP); }
+    };
+    const st = setTimeout(draw, 700);
+    return () => { clearTimeout(st); cancelAnimationFrame(raf); removeEventListener('resize', rs); removeEventListener('scroll', sc); clearTimeout(scT); removeEventListener('pointermove', pm); removeEventListener('pointerdown', pd); document.removeEventListener('visibilitychange', io); cv.remove(); };
+  }
+
+
+  /* chromatophores: every cover, tool and pendant takes its colour from its own picture, the way skin takes the colour of what it rests on */
+  function tint() {
+    const cv = document.createElement('canvas'); cv.width = cv.height = 8; const x = cv.getContext('2d', { willReadFrequently: true });
+    const one = img => { try { x.clearRect(0, 0, 8, 8); x.drawImage(img, 0, 0, 8, 8); const d = x.getImageData(0, 0, 8, 8).data; let r = 0, g = 0, b = 0, w = 0;
+      for (let i = 0; i < d.length; i += 4) { const mx = Math.max(d[i], d[i + 1], d[i + 2]), mn = Math.min(d[i], d[i + 1], d[i + 2]), s = mx - mn + 1, k = s * s * (mx + 30); r += d[i] * k; g += d[i + 1] * k; b += d[i + 2] * k; w += k; }
+      r /= w; g /= w; b /= w; { const a = (r + g + b) / 3; r = Math.max(0, a + (r - a) * 1.7); g = Math.max(0, a + (g - a) * 1.7); b = Math.max(0, a + (b - a) * 1.7); } const f = Math.min(1.7, 210 / (Math.max(r, g, b) || 1)); return `rgb(${Math.min(255, r * f) | 0} ${Math.min(255, g * f) | 0} ${Math.min(255, b * f) | 0})`; } catch (e) { return null; } };
+    const set = img => { const host = img.closest('.bk,.tool,.portal,.so-art'); if (!host || host.style.getPropertyValue('--hue')) return; const c = one(img); if (c) host.style.setProperty('--hue', c); };
+    const q = $$('.bk img, .tool-art img, .portal .night, .so-cover img'); let tm = 0;
+    const step = () => { const t0 = performance.now(); while (q.length && performance.now() - t0 < 6) { const img = q.shift(); if (img.complete && img.naturalWidth) set(img); else img.addEventListener('load', () => set(img), { once: true }); } if (q.length) tm = setTimeout(step, 50); };
+    step();
+    return () => clearTimeout(tm);
+  }
+
+  /* pull a book off the shelf: a cover or tool lifts out of its slot and grows into a reading sheet (View Transitions).
+     One extra tap on purpose: the sheet carries the book's own line, then Start reading. Calm and Still, and any browser without the API, go straight to the book as before. */
+  function bookSheet() {
+    if (!document.startViewTransition) return () => {};
+    const sh = document.createElement('div'); sh.className = 'bk-sheet'; sh.hidden = true; sh.setAttribute('role', 'dialog'); sh.setAttribute('aria-modal', 'true'); sh.setAttribute('aria-labelledby', 'bks-t');
+    sh.innerHTML = '<div class="bks-in"><img class="bks-cov" alt="" width="320" height="480"><div class="bks-txt"><h3 id="bks-t"></h3><p class="bks-p"></p><a class="btn bks-go" href="#">Start reading</a><button type="button" class="bks-x">Back to the shelf</button></div></div>';
+    document.body.appendChild(sh);
+    const $t = $('#bks-t', sh), $p = $('.bks-p', sh), $go = $('.bks-go', sh), $x = $('.bks-x', sh), $c = $('.bks-cov', sh);
+    let host = null, pushed = false, closing = false;
+    const still = () => calm() || root.hasAttribute('data-calm');
+    const run = fn => { if (still()) { fn(); return; } const vt = document.startViewTransition(fn); vt.finished.finally(() => { $$('[style*="view-transition-name"]').forEach(e => { if (e !== $c || sh.hidden) e.style.viewTransitionName = ''; }); }); };
+    const fill = h => {
+      const img = $('img', h), isTool = h.classList.contains('tool');
+      $t.textContent = $(isTool ? 'h3' : 'b', h).textContent.trim(); $p.textContent = ($(isTool ? 'p' : 'small', h) || {}).textContent || '';
+      $c.src = img.currentSrc || img.src; $go.href = h.getAttribute('href'); $go.textContent = isTool ? 'Open it' : 'Start reading';
+      const hue = getComputedStyle(h).getPropertyValue('--hue'); sh.style.setProperty('--hue', hue || '#c9a24a');
+    };
+    const open = h => {
+      host = h; const cov = $('.cov', h) || $('.tool-art img', h) || $('img', h); cov.style.viewTransitionName = 'bkc';
+      run(() => { cov.style.viewTransitionName = ''; fill(h); sh.hidden = false; root.classList.add('has-sheet'); $c.style.viewTransitionName = 'bkc'; });
+      history.pushState({ bks: 1 }, ''); pushed = true; setTimeout(() => $go.focus({ preventScroll: true }), 80);
+    };
+    const shut = fromPop => {
+      if (sh.hidden || closing) return; closing = true; const cov = host && ($('.cov', host) || $('.tool-art img', host) || $('img', host));
+      run(() => { $c.style.viewTransitionName = ''; if (cov) cov.style.viewTransitionName = 'bkc'; sh.hidden = true; root.classList.remove('has-sheet'); closing = false; });
+      if (pushed && !fromPop) { pushed = false; history.back(); } else pushed = false;
+      if (host) host.focus({ preventScroll: true });
+    };
+    const click = e => { const h = e.target.closest('.shelf .bk, .tools .tool'); if (!h || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || still()) return; e.preventDefault(); open(h); };
+    const pop = () => { if (!sh.hidden) { pushed = false; shut(true); } };
+    const key = e => { if (sh.hidden || e.key !== 'Tab') return; const f = [$go, $x]; const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[1].focus(); } else if (!e.shiftKey && i === 1) { e.preventDefault(); f[0].focus(); } else if (i < 0) { e.preventDefault(); $go.focus(); } };
+    $x.addEventListener('click', () => shut(false)); document.addEventListener('click', click); addEventListener('popstate', pop); document.addEventListener('keydown', key);
+    return () => { document.removeEventListener('click', click); removeEventListener('popstate', pop); document.removeEventListener('keydown', key); sh.remove(); root.classList.remove('has-sheet'); };
+  }
+
+  /* the seal says what it is, once: after the reader has scrolled past the first screen (or waited a while), a small label fades in beside it and fades out again. Nothing is stored. */
+  function sealHint() {
+    const h = $('.nf-hint'), seal = $('.nf-seal'); if (!h || !seal) return () => {};
+    let done = false, t1 = 0, t2 = 0;
+    const show = () => { if (done) return; done = true; removeEventListener('scroll', onScroll); h.classList.add('show'); t2 = setTimeout(() => h.classList.remove('show'), 5000); };
+    const onScroll = () => { if (scrollY > innerHeight * .8) show(); };
+    const hide = () => { done = true; h.classList.remove('show'); clearTimeout(t1); clearTimeout(t2); };
+    t1 = setTimeout(show, 9000); addEventListener('scroll', onScroll, { passive: true }); seal.addEventListener('click', hide);
+    return () => { clearTimeout(t1); clearTimeout(t2); removeEventListener('scroll', onScroll); seal.removeEventListener('click', hide); h.classList.remove('show'); };
+  }
+
+  /* the introduction video gets a real play button over the poster; the browser's own controls stay underneath for scrubbing and captions */
+  function cinemaPlay() {
+    const v = $('#intro-video'), fr = v && v.closest('.frame'); if (!v || !fr) return () => {};
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'cin-play'; b.setAttribute('aria-label', 'Play the introduction video');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>'; fr.appendChild(b);
+    const sync = () => { b.hidden = !v.paused; }, go = () => { const r = v.play(); if (r && r.catch) r.catch(() => {}); };
+    b.addEventListener('click', go); ['play', 'pause', 'ended'].forEach(e => v.addEventListener(e, sync)); sync();
+    return () => { b.remove(); ['play', 'pause', 'ended'].forEach(e => v.removeEventListener(e, sync)); };
+  }
+
+  /* tool names decode into place the first time they are reached */
+  function decode() {
+    const hs = $$('.tool h3'); if (!hs.length || !('IntersectionObserver' in window)) return () => {};
+    const G = 'abcdefghijklmnopqrstuvwxyz', raf = []; const done = new WeakSet();
+    const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting || done.has(e.target)) return; done.add(e.target); io.unobserve(e.target);
+      const el = e.target, txt = el.textContent; el.setAttribute('aria-label', txt); const t0 = performance.now(), dur = 520 + txt.length * 26;
+      const step = now => { const k = Math.min(1, (now - t0) / dur), n = Math.floor(k * txt.length);
+        el.textContent = txt.split('').map((ch, i) => i < n || ch === ' ' ? ch : G[Math.random() * 26 | 0]).join(''); if (k < 1) raf.push(requestAnimationFrame(step)); else { el.textContent = txt; el.removeAttribute('aria-label'); } };
+      raf.push(requestAnimationFrame(step)); }), { threshold: .6 });
+    hs.forEach(h => io.observe(h));
+    return () => { io.disconnect(); raf.forEach(cancelAnimationFrame); };
+  }
+
+  function peek() {
+    let x0 = null, w = 1, id = null, maxed = false;
+    const ry = gsap.quickTo(leaf, 'rotateY', { duration: .25, ease: 'power3.out' });
+    const down = e => { if ((turnT && turnT.isActive()) || e.button > 0) return; x0 = e.clientX; w = book.getBoundingClientRect().width; id = e.pointerId; maxed = false; book.classList.add('is-peek'); gsap.killTweensOf(leaf); };
+    const move = e => { if (x0 === null || e.pointerId !== id) return; const a = gsap.utils.clamp(-80, 0, (e.clientX - x0) / w * 110); if (a < -20) { try { book.setPointerCapture(id); } catch (x) {} } ry(a); if (a <= -79 && !maxed) { maxed = true; buzz(10); snd.play('page'); } };
+    const up = () => { if (x0 === null) return; x0 = null; gsap.to(leaf, { rotateY: 0, duration: .9, ease: 'elastic.out(1,.55)', overwrite: true, onComplete: () => book.classList.remove('is-peek') }); };
+    book.addEventListener('pointerdown', down); book.addEventListener('pointermove', move); book.addEventListener('pointerup', up); book.addEventListener('pointercancel', up); book.addEventListener('lostpointercapture', up);
+    return () => { ['pointerdown', 'pointermove', 'pointerup', 'pointercancel', 'lostpointercapture'].forEach((ev, i) => book.removeEventListener(ev, [down, move, up, up, up][i])); gsap.set(leaf, { rotateY: 0 }); book.classList.remove('is-peek'); };
+  }
+
+  // batch 6.2: as you scroll down from the hero, a copy of the cover flies and lands on its own place on the shelf
+  function flight() {
+    const ghost = document.createElement('img'); ghost.className = 'ghost'; ghost.alt = ''; ghost.setAttribute('aria-hidden', 'true'); document.body.appendChild(ghost);
+    let tgt = null, tgtImg = null, src = ''; const desk = matchMedia('(min-width: 901px)');
+    const pick = () => {
+      if (heroImg.getAttribute('src') === src) return tgt; src = heroImg.getAttribute('src');
+      const bk = D.books.find(b => b.imgLg === src); tgt = bk ? $(`.shelf .bk[href="/${bk.slug}"] .cov`) : null; tgtImg = tgt && $('img', tgt);
+      if (tgt) ghost.src = $('img', tgt).currentSrc || $('img', tgt).src; return tgt;
+    };
+    const cap = $('.stage figcaption');
+    const show = (inFlight) => { ghost.style.visibility = inFlight ? 'visible' : 'hidden'; if (cap) cap.style.visibility = inFlight ? 'hidden' : ''; book.style.visibility = inFlight ? 'hidden' : ''; if (tgtImg) tgtImg.style.visibility = inFlight ? 'hidden' : ''; };
+    const near = () => { const t = pick(); if (!t) return false; const gap = t.getBoundingClientRect().top - $('.hero').getBoundingClientRect().bottom; return gap < innerHeight * 1.6; };
+    const st = ScrollTrigger.create({ trigger: '.hero', start: 'bottom 75%', end: () => '+=' + Math.round(innerHeight * .9), onUpdate: s => {
+      const p = s.progress;
+      if (p <= 0 || p >= 1 || !near()) { show(false); return; }
+      const a = book.getBoundingClientRect(), b = tgt.getBoundingClientRect(), e = gsap.parseEase('power2.inOut')(p);
+      if (!desk.matches && (a.bottom > 0 || b.top > innerHeight)) { show(false); return; }
+      const chips = $('.chips').getBoundingClientRect();
+      if (chips.bottom > 0 && chips.top < innerHeight && !desk.matches) { show(false); return; }
+      ghost.style.opacity = Math.min(1, p * 6).toFixed(2);
+      const w = a.width + (b.width - a.width) * e, x = a.left + (b.left - a.left) * e, y = a.top + (b.top - a.top) * e;
+      ghost.style.width = b.width + 'px'; ghost.style.height = b.height + 'px';
+      ghost.style.transform = `translate(${x}px,${y}px) scale(${w / b.width}) rotate(${(-6 * (1 - e)).toFixed(2)}deg)`;
+      show(true);
+    }, onLeave: () => show(false), onLeaveBack: () => show(false) });
+    return () => { st.kill(); show(false); ghost.remove(); };
+  }
+  // batch 6.3: desktop wheels glide (trackpads, keyboards, scrollbars and phones keep their own native scrolling)
+  function glide() {
+    let target = scrollY, cur = scrollY, raf = 0, active = false;
+    const max = () => document.documentElement.scrollHeight - innerHeight;
+    const step = () => {
+      cur += (target - cur) * .12;
+      if (Math.abs(target - cur) < .5) { cur = target; active = false; raf = 0; scrollTo({ top: cur, behavior: 'instant' }); return; }
+      scrollTo({ top: cur, behavior: 'instant' }); raf = requestAnimationFrame(step);
+    };
+    const wheel = e => {
+      if (e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || document.documentElement.classList.contains('has-sheet')) return;
+      const d = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * innerHeight : e.deltaY;
+      if (e.deltaMode === 0 && Math.abs(d) < 50 && !active) return;   // small, continuous deltas are a trackpad: leave them native
+      e.preventDefault();
+      if (!active) { cur = target = scrollY; active = true; }
+      target = gsap.utils.clamp(0, max(), target + d);
+      if (!raf) raf = requestAnimationFrame(step);
+    };
+    const keyOrBar = () => { if (active) { cancelAnimationFrame(raf); raf = 0; active = false; } };
+    addEventListener('wheel', wheel, { passive: false }); addEventListener('keydown', keyOrBar); addEventListener('pointerdown', keyOrBar);
+    return () => { removeEventListener('wheel', wheel); removeEventListener('keydown', keyOrBar); removeEventListener('pointerdown', keyOrBar); cancelAnimationFrame(raf); };
+  }
+
+  /* ---------- Motion (GSAP). Reduced motion: nothing self-running; scroll-linked motion stays. ---------- */
+  if (!hasG) return;
+  gsap.registerPlugin(ScrollTrigger, SplitText, DrawSVGPlugin);
+  let mm = gsap.matchMedia(), firstBuild = true;
+  const build = () => mm.add({ motion: '(prefers-reduced-motion: no-preference)', still: '(prefers-reduced-motion: reduce)' }, ctx => {
+    const motion = ctx.conditions.motion && !still, entrance = motion && firstBuild;
+    const cleanups = [];
+    if (entrance) {
+      // the opening montage: the logo figures are dealt one after another, then the ones that stand for each door fly into place.
+      // Under five seconds, any tap, scroll, key or focus skips straight to the doors.
+      const doorsEl = $('.doors'), deckImgs = $$('.deck img'), tiles = $$('.door-t');
+      // a slow phone that only gets here late has already painted the doors: never replay over them, just keep the doors
+      const late = performance.now() > 1400 || scrollY > 40;
+      if (!late) doorsEl.classList.add('is-montage');
+      const mt = gsap.timeline({ paused: late, onComplete: () => { doorsEl.classList.remove('is-montage'); deckImgs.forEach(i => gsap.set(i, { clearProps: 'all' })); off(); } });
+      // the first figure is on screen at once (it is the page's largest picture); each later one lands a touch smaller, so none outgrows it
+      gsap.set(deckImgs[0], { xPercent: -50, yPercent: -50, rotation: -6, autoAlpha: 1 });
+      deckImgs.slice(1).forEach((im, n) => { const k = n + 1; mt.fromTo(im, { xPercent: -50, yPercent: -46, scale: .98, rotation: k % 2 ? 4 : -4, autoAlpha: 0 },
+        { yPercent: -50, scale: .96, rotation: k % 2 ? 2.5 : -2.5, autoAlpha: 1, duration: .32, ease: 'power3.out' }, .3 + (k - 1) * .38); });
+      mt.add(() => {
+        const box = doorsEl.getBoundingClientRect();
+        tiles.forEach(t => {
+          const im = $(`.deck img[data-logo="${t.dataset.logo}"]`), r = t.getBoundingClientRect(), ir = im.getBoundingClientRect();
+          gsap.to(im, { x: r.left + r.width / 2 - (ir.left + ir.width / 2), y: r.top + r.height / 2 - (ir.top + ir.height / 2), scaleX: r.width / ir.width * (im._gsap.scaleX || 1), scaleY: r.height / ir.height * (im._gsap.scaleY || 1), rotation: 0, borderRadius: 12, duration: .75, ease: 'expo.inOut' });
+        });
+        deckImgs.filter(im => !tiles.some(t => t.dataset.logo === im.dataset.logo)).forEach(im => gsap.to(im, { autoAlpha: 0, scale: .9, duration: .4 }));
+      }, '+=.15');
+      mt.to({}, { duration: .78 });
+      const skip = () => { if (mt.progress() < 1) mt.progress(1); };
+      if (late) mt.progress(1);
+      const evs = ['pointerdown', 'wheel', 'keydown', 'touchstart'];
+      const off = () => { evs.forEach(ev => removeEventListener(ev, skip)); removeEventListener('scroll', skip); doorsEl.removeEventListener('focusin', skip); };
+      evs.forEach(ev => addEventListener(ev, skip, { passive: true })); addEventListener('scroll', skip, { passive: true }); doorsEl.addEventListener('focusin', skip);
+      cleanups.push(() => { mt.progress(1); off(); });
+      // the book's own entrance now plays when the Library opening scrolls into view
+      const h1 = $('.hero .h1'), lns = $$('.hero .h1 .ln');
+      h1.setAttribute('aria-label', h1.textContent.replace(/\s+/g, ' ').trim()); lns.forEach(l => l.setAttribute('aria-hidden', 'true'));
+      const hs = SplitText.create('.hero .h1 .ln>span', { type: 'words,chars', aria: 'none' });
+      const unsplit = () => { hs.revert(); h1.removeAttribute('aria-label'); lns.forEach(l => l.removeAttribute('aria-hidden')); };
+      cleanups.push(unsplit);
+      const ent = gsap.timeline({ paused: true, onComplete: unsplit })
+        .from(hs.chars, { yPercent: 115, duration: .9, stagger: .022, ease: 'expo.out' }, 0)
+        .from(hs.chars, { color: '#e7c77d', duration: 1.3, stagger: .022, ease: 'power1.in' }, .25)
+        .from('.lede, .ask, .chips', { y: 18, duration: .8, stagger: .1, ease: 'expo.out' }, .55)
+        .from('.book-in', { y: -70, opacity: 0, duration: 1.1, ease: 'expo.out' }, .35)
+        .from('.book-tilt', { rotationY: -34, duration: 1.4, ease: 'expo.out' }, .35)
+        .from('.floor', { opacity: 0, scale: .4, duration: 1.1, ease: 'expo.out' }, .35)
+        .fromTo('.book-tilt', { rotationX: 0 }, { rotationX: -6, duration: .55, ease: 'power2.inOut', yoyo: true, repeat: 1 }, 1.45)
+        .to('.book-in', { y: -10, duration: 1.1, ease: 'sine.inOut', yoyo: true, repeat: 3 }, 1.55)
+        .to('.floor', { scale: .82, opacity: .65, duration: 1.1, ease: 'sine.inOut', yoyo: true, repeat: 3 }, 1.55);
+      ScrollTrigger.create({ trigger: '.hero', start: 'top 75%', once: true, onEnter: () => ent.play() });
+      // the title strip drifts in once on arrival (4 s, then it follows the scroll)
+      gsap.from('.ribbon-track', { x: 220, duration: 4, ease: 'power2.out' });
+      // shelf books arrive one at a time, once; hidden before the first paint of the shelf so they never blink
+      gsap.set('.shelf .bk, .door .bk', { opacity: 0, y: 28, rotate: -1.5 });
+      ScrollTrigger.batch('.shelf .bk, .door .bk', { start: 'top 92%', once: true,
+        onEnter: els => { gsap.to(els, { opacity: 1, y: 0, rotate: 0, duration: .6, stagger: .08, ease: 'power3.out', overwrite: true });
+          gsap.fromTo(els.map(e => $('.glint', e)), { xPercent: -130 }, { xPercent: 130, duration: 1.1, stagger: .08, ease: 'power2.inOut', delay: .35 }); } });
+    }
+    if (entrance) {
+      const onFocus = e => { const bk = e.target.closest && e.target.closest('.shelf .bk, .door .bk'); if (bk) gsap.to(bk, { opacity: 1, y: 0, rotate: 0, duration: .2, overwrite: true }); };
+      document.addEventListener('focusin', onFocus); cleanups.push(() => document.removeEventListener('focusin', onFocus));
+    }
+    if (motion) {
+      const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+      // the title strip leans with scroll speed
+      const sk = gsap.quickTo('.ribbon-track', 'skewX', { duration: .5, ease: 'power3.out' });
+      ScrollTrigger.create({ trigger: document.body, start: 'top top', end: 'bottom bottom', onUpdate: st => sk(gsap.utils.clamp(-8, 8, st.getVelocity() / -300)) });
+      // the decoder scans its page once when it arrives, and again on hover
+      const scan = () => gsap.fromTo('.tool .scan', { top: '0%', opacity: 1 }, { top: '100%', duration: 1.1, ease: 'power1.inOut', onComplete: () => gsap.set('.tool .scan', { opacity: 0 }) });
+      ScrollTrigger.create({ trigger: '.tool-playbook', start: 'top 80%', once: true, onEnter: scan });
+      const tp = $('.tool-playbook'); if (tp && fine) { tp.addEventListener('pointerenter', scan); cleanups.push(() => tp.removeEventListener('pointerenter', scan)); }
+      if (fine) {
+        // shelf spotlight + covers turn toward the pointer
+        $$('.shelf').forEach(sh => {
+          const covs = $$('.cov', sh);
+          const mv = e => { const r = sh.getBoundingClientRect(); sh.style.setProperty('--sx', (e.clientX - r.left) + 'px'); sh.style.setProperty('--sy', (e.clientY - r.top) + 'px');
+            covs.forEach(c => { const cr = c.getBoundingClientRect(); const k = gsap.utils.clamp(-1, 1, (e.clientX - (cr.left + cr.width / 2)) / 400); c.style.setProperty('--ty', (k * 10).toFixed(2) + 'deg'); }); };
+          const lv = () => { sh.style.removeProperty('--sx'); sh.style.removeProperty('--sy'); covs.forEach(c => c.style.removeProperty('--ty')); };
+          sh.addEventListener('pointermove', mv); sh.addEventListener('pointerleave', lv);
+          cleanups.push(() => { sh.removeEventListener('pointermove', mv); sh.removeEventListener('pointerleave', lv); lv(); });
+        });
+        // tool cards tilt with a glare that follows the pointer
+        $$('.tool').forEach(t => {
+          const mv = e => { const r = t.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+            t.style.setProperty('--ry', ((x - .5) * 6).toFixed(2) + 'deg'); t.style.setProperty('--rx', ((.5 - y) * 6).toFixed(2) + 'deg'); t.style.setProperty('--gx', (x * 100) + '%'); t.style.setProperty('--gy', (y * 100) + '%'); };
+          const lv = () => ['--rx', '--ry'].forEach(k => t.style.removeProperty(k));
+          t.addEventListener('pointermove', mv); t.addEventListener('pointerleave', lv);
+          cleanups.push(() => { t.removeEventListener('pointermove', mv); t.removeEventListener('pointerleave', lv); lv(); });
+        });
+      }
+      // dust in the lamplight around the book (canvas sized in pixels from the stage box; pauses off-screen and under Still)
+      cleanups.push(dust());
+      cleanups.push(lamp());
+      cleanups.push(notice());
+      cleanups.push(skin());
+      { let tn = null; const tt = setTimeout(() => { tn = tint(); }, 1800); cleanups.push(() => { clearTimeout(tt); if (tn) tn(); }); } { let bs = null; const bt = setTimeout(() => { bs = bookSheet(); }, 2000); cleanups.push(() => { clearTimeout(bt); if (bs) bs(); }); } cleanups.push(sealHint()); cleanups.push(cinemaPlay());
+      $$('.so-art, .portals, .cinema').forEach(so => { ScrollTrigger.create({ trigger: so, start: 'top 90%', end: 'bottom 10%', onToggle: st => { if (st.isActive) root.dataset.skin = 'off'; else if (root.dataset.skin === 'off') delete root.dataset.skin; } }); });
+      // when the author speaks plainly the page stops performing: the skin goes still and the words light up as they are read
+      { const ab = $('.about'); if (ab) {
+        ScrollTrigger.create({ trigger: ab, start: 'top 70%', end: 'bottom 30%', onToggle: st => { if (st.isActive) root.dataset.skin = 'still'; else delete root.dataset.skin; } });
+        cleanups.push(() => { delete root.dataset.skin; });
+        $$('.about h2, .ab-body > p:nth-of-type(-n+2), .support h2').forEach(el => { const sp = SplitText.create(el, { type: 'words' }); cleanups.push(() => sp.revert());
+          gsap.fromTo(sp.words, { opacity: .55 }, { opacity: 1, ease: 'none', stagger: .08, scrollTrigger: { trigger: el, start: 'top 88%', end: 'bottom 60%', scrub: true } }); });
+      } }
+
+      // drag the cover open by hand (mouse or a sideways swipe); it springs shut when let go
+      cleanups.push(peek());
+      if (!fine) {
+        // phones: a carousel turn. Covers and pendants turn toward the centre of their row as the thumb scrolls it,
+        // the one in front sits a little larger, and the phone ticks when a row settles.
+        const rows = [...$$('.shelf .books').map(ul => [ul, $$('.cov', ul), 'cov']), ...$$('.pairs').map(ul => [ul, $$('.portal', ul), 'portal'])];
+        rows.forEach(([ul, items, kind]) => {
+          let raf = 0;
+          const turn = () => {
+            raf = 0; const r = ul.getBoundingClientRect(), mid = r.left + (kind === 'cov' ? r.width * .25 : r.width * .45);
+            items.forEach(el => { const b = el.getBoundingClientRect(), k = gsap.utils.clamp(-1, 1, (b.left + b.width / 2 - mid) / (r.width * .6));
+              if (kind === 'cov') { el.style.setProperty('--ty', (k * -22).toFixed(2) + 'deg'); el.style.setProperty('--cs', (1 - Math.abs(k) * .08).toFixed(3)); }
+              else el.style.setProperty('--ps', (1 - Math.abs(k) * .07).toFixed(3)); });
+          };
+          const on = () => { if (!raf) raf = requestAnimationFrame(turn); };
+          ul.addEventListener('scroll', on, { passive: true }); turn();
+          const settle = () => { buzz(4); snd.play('tick'); };
+          if (kind === 'portal') ul.addEventListener('scrollend', settle);
+          cleanups.push(() => { ul.removeEventListener('scroll', on); ul.removeEventListener('scrollend', settle); items.forEach(el => ['--ty', '--cs', '--ps'].forEach(v => el.style.removeProperty(v))); });
+        });
+        // tools: a band of light crosses each card as it passes through the screen, and the card settles flat
+        $$('.tool').forEach(t => {
+          gsap.fromTo(t, { '--gx': '0%', '--go': 0 }, { '--gx': '100%', ease: 'none', scrollTrigger: { trigger: t, start: 'top 90%', end: 'bottom 20%', scrub: .4,
+            onUpdate: st => t.style.setProperty('--go', (Math.sin(st.progress * Math.PI) * .9).toFixed(3)) } });
+          gsap.fromTo(t, { '--rx': '8deg' }, { '--rx': '0deg', ease: 'none', scrollTrigger: { trigger: t, start: 'top 95%', end: 'top 60%', scrub: .4 } });
+        });
+      }
+      // The Press stamps down; The Casting pours and its figure rises
+      const [sealIco, castIco] = $$('.mk .mk-ico');
+      ScrollTrigger.create({ trigger: '.making', start: 'top 85%', once: true, onEnter: () => {
+        if (sealIco) gsap.timeline().fromTo(sealIco, { scale: 1.6, rotation: -25, opacity: 0 }, { scale: .88, rotation: 0, opacity: 1, duration: .35, ease: 'power3.in' }).to(sealIco, { scale: 1, duration: .5, ease: 'elastic.out(1,.4)' }).add(() => buzz(6), '<');
+        if (castIco) { const ps = $$('path', castIco); gsap.fromTo(ps, { drawSVG: '0%' }, { drawSVG: '100%', duration: .9, stagger: .15, ease: 'power2.inOut', delay: .2 }); }
+      } });
+      cleanups.push(flight());
+      if (!matchMedia('(min-width: 901px)').matches) $$('.shelf').forEach(sh => gsap.fromTo(sh, { y: 40, scale: .97 }, { y: 0, scale: 1, ease: 'none', scrollTrigger: { trigger: sh, start: 'top 100%', end: 'top 60%', scrub: .4 } }));
+      if (fine) cleanups.push(glide());
+      // stacking shelves: the shelf being covered sinks back a little as the next one slides over it
+      const shelfEls = $$('.shelf');
+      if (matchMedia('(min-width: 901px)').matches) shelfEls.slice(0, -1).forEach((sh, i) => gsap.fromTo(sh, { scale: 1, filter: 'brightness(1)' }, { scale: .95, filter: 'brightness(.55)', ease: 'none',
+        scrollTrigger: { trigger: shelfEls[i + 1], start: 'top 40%', end: () => 'top ' + ($('.top').offsetHeight + 8) + 'px', scrub: .3 } }));
+      // page turn: Tools, The Listening Room and the support panel arrive with a diagonal edge sweeping down, like a turning page
+      if (matchMedia('(min-width: 901px)').matches) $$('#tools, #music, #support').forEach(sec => gsap.fromTo(sec, { clipPath: 'polygon(0% 0%, 100% 0%, 100% 0%, 0% 35%)' }, { clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 135%)', ease: 'none',
+        scrollTrigger: { trigger: sec, start: 'top 95%', end: 'top 25%', scrub: .4, onLeave: () => gsap.set(sec, { clipPath: 'none' }), onEnterBack: () => {} } }));
+      // section titles rise line by line into a mask as they arrive (once), on every screen
+      $$('.sec-head h2, .workshop h3, .support h2').forEach(h => {
+        const sp = SplitText.create(h, { type: 'lines', mask: 'lines', aria: 'none' });
+        gsap.from(sp.lines, { yPercent: 105, duration: .9, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: h, start: 'top 88%', once: true }, onComplete: () => sp.revert() });
+        cleanups.push(() => sp.revert());
+      });
+      if (fine) {
+        // chips lean toward the pointer
+        $$('.chip').forEach(c => {
+          const mx = gsap.quickTo(c, '--mx', { duration: .4, ease: 'power3.out', unit: 'px' }), my = gsap.quickTo(c, '--my', { duration: .4, ease: 'power3.out', unit: 'px' });
+          const mv = e => { const r = c.getBoundingClientRect(); mx((e.clientX - r.left - r.width / 2) * .22); my((e.clientY - r.top - r.height / 2) * .3); };
+          const lv = () => { mx(0); my(0); };
+          c.addEventListener('pointermove', mv); c.addEventListener('pointerleave', lv);
+          cleanups.push(() => { c.removeEventListener('pointermove', mv); c.removeEventListener('pointerleave', lv); c.style.removeProperty('--mx'); c.style.removeProperty('--my'); });
+        });
+      } else if ('DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function') {
+        // phones that allow it without asking (Android): tilting the phone tilts the book
+        const gy = gsap.quickTo('.book-tilt', 'rotationY', { duration: .9, ease: 'power3.out' }), gx = gsap.quickTo('.book-tilt', 'rotationX', { duration: .9, ease: 'power3.out' });
+        let live = false; const t0 = setTimeout(() => { live = true; }, 3000);
+        const or = e => { if (!live || e.gamma == null) return; gy(gsap.utils.clamp(-14, 14, e.gamma * .5)); gx(gsap.utils.clamp(-8, 8, (e.beta - 45) * -.2)); };
+        addEventListener('deviceorientation', or);
+        cleanups.push(() => { clearTimeout(t0); removeEventListener('deviceorientation', or); });
+      }
+      if (fine) {
+        // desktop: a ring follows the pointer, grows over anything you can press, and turns green in the dark
+        const cur = document.createElement('div'); cur.className = 'cur'; cur.setAttribute('aria-hidden', 'true'); document.body.appendChild(cur);
+        const cx = gsap.quickTo(cur, 'x', { duration: .2, ease: 'power3.out' }), cy = gsap.quickTo(cur, 'y', { duration: .2, ease: 'power3.out' });
+        const cm = e => { cur.classList.add('is-on'); cx(e.clientX); cy(e.clientY); cur.classList.toggle('is-big', !!(e.target.closest && e.target.closest('a,button,.portal,.book3d'))); cur.classList.toggle('is-night', !!(e.target.closest && e.target.closest('[data-night]'))); };
+        const cl = () => cur.classList.remove('is-on');
+        addEventListener('pointermove', cm); document.addEventListener('pointerleave', cl);
+        cleanups.push(() => { removeEventListener('pointermove', cm); document.removeEventListener('pointerleave', cl); cur.remove(); });
+        const tx = gsap.quickTo('.book-tilt', 'rotationY', { duration: .8, ease: 'power3.out' }), face = $('#hero-face'), hero = $('.hero');
+        const fx = gsap.quickTo('.floor', 'x', { duration: .8, ease: 'power3.out' });
+        const onMove = e => { const k = e.clientX / innerWidth; face.style.setProperty('--sheen', (100 - k * 100) + '%'); tx((k - .5) * 10); fx((k - .5) * -24); };
+        hero.addEventListener('pointermove', onMove); cleanups.push(() => hero.removeEventListener('pointermove', onMove));
+      }
+    }
+    if (!CSS.supports('animation-timeline: scroll()')) gsap.fromTo('.progress i', { scaleX: 0 }, { scaleX: 1, ease: 'none', scrollTrigger: { trigger: document.documentElement, start: 'top top', end: 'bottom bottom', scrub: .3 } });
+    ScrollTrigger.create({ start: 200, end: 'max', onToggle: st => top.classList.toggle('is-compact', st.isActive) });
+    $$('.shelf .rule path').forEach(pth => gsap.fromTo(pth, { drawSVG: '0%' }, { drawSVG: '100%', ease: 'none', scrollTrigger: { trigger: pth.closest('.shelf'), start: 'top 85%', end: 'top 55%', scrub: .5 } }));
+    gsap.fromTo('.tool .roots path', { drawSVG: '0%' }, { drawSVG: '100%', stagger: .08, ease: 'none', scrollTrigger: { trigger: '.tool-shadowroot', start: 'top 85%', end: 'bottom 60%', scrub: .5 } });
+    // the guide's cover lifts like a page as it arrives; the signature writes itself across as the footer comes up
+    gsap.fromTo('.card.guide img', { rotateX: 14, transformPerspective: 900 }, { rotateX: 0, ease: 'none', scrollTrigger: { trigger: '.card.guide', start: 'top 95%', end: 'top 45%', scrub: .5 } });
+    gsap.fromTo('.sig', { '--sig': '100%' }, { '--sig': '0%', ease: 'none', scrollTrigger: { trigger: 'footer', start: 'top 95%', end: 'top 50%', scrub: .5 } });
+    gsap.to('.motif', { rotation: 360, ease: 'none', scrollTrigger: { trigger: document.documentElement, start: 'top top', end: 'bottom bottom', scrub: 1 } });
+    const ls = SplitText.create('.lede', { type: 'words', aria: 'none' });
+    gsap.fromTo(ls.words, { '--lit': 0 }, { '--lit': 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top 60%', end: '30% top', scrub: .5 } });
+    gsap.to('.ribbon-track', { xPercent: -45, ease: 'none', scrollTrigger: { trigger: document.body, start: 'top top', end: () => '+=' + innerHeight * 1.6, scrub: .8 } });
+    // the spine catches more light as the book turns toward the reader
+    gsap.fromTo('.book3d', { rotateY: -30, rotateX: 7, rotateZ: -3, '--spl': .75 }, { rotateY: -8, rotateX: 2, rotateZ: 0, '--spl': 1.25, ease: 'none', immediateRender: false,
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: .6 } });
+    gsap.fromTo('#hero-face', { rotateY: 0, '--sheen': '100%' }, { rotateY: -42, '--sheen': '0%', ease: 'none', immediateRender: false,
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom 30%', scrub: .6, onUpdate: st => book.classList.toggle('is-open', st.progress > .02) } });
+    gsap.fromTo('.glowline', { opacity: .82 }, { opacity: 1, ease: 'none', scrollTrigger: { trigger: '.threshold', start: 'top 80%', end: 'center center', scrub: true } });
+    {
+      const th = $('.threshold'), burn = $('.threshold .burn'), gl = $('.glowline'), lit = $('.threshold .lit');
+      // stars of phosphor: six layers of tiny dots (plain CSS backgrounds), each layer comes out as the dark deepens
+      const layers = Array.from({ length: 6 }, (_, k) => {
+        // a small tile of dots repeated; each layer has its own tile size so the repeat never lines up
+        const i = document.createElement('i'), n = 4, dots = [], tw = 260 + k * 47, thh = 210 + k * 39;
+        for (let d = 0; d < n; d++) { const r = (.6 + Math.random() * 1.1).toFixed(1); dots.push(`radial-gradient(circle at ${Math.round(Math.random() * 100)}% ${Math.round(Math.random() * 100)}%,#86ecd2cc 0 ${r}px,#0000 ${(+r + .8).toFixed(1)}px)`); }
+        i.style.backgroundImage = dots.join(','); i.style.backgroundSize = `${tw}px ${thh}px`; $('.threshold .stars').appendChild(i); return { i, t: .12 + k * .13 };
+      });
+      const drawStars = p => layers.forEach(L => { L.i.style.opacity = gsap.utils.clamp(0, 1, (p - L.t) * 5).toFixed(3); });
+      ScrollTrigger.create({ trigger: th, start: 'top 85%', end: 'bottom 70%', scrub: true, onUpdate: st => {
+        const p = st.progress;
+        burn.style.setProperty('--b', (130 - p * 145).toFixed(1));
+        gl.style.setProperty('--gl', p.toFixed(3));
+        lit.style.color = `rgb(${Math.round(236 - p * 60)},${Math.round(226 - p * 58)},${Math.round(207 - p * 54)})`;
+        drawStars(p);
+      }, onRefresh: st => drawStars(st.progress) });
+    }
+    firstBuild = false;
+    return () => cleanups.forEach(f => f());
+  });
+  rebuild = () => { mm.revert(); mm = gsap.matchMedia(); build(); };
+  requestAnimationFrame(() => setTimeout(build, 0));   // the first paint (headline, doors, dock) never waits for the scroll choreography
+
+  /* ---------- v20: Atmosphere, Calm, dock, library filter, seal sheet, cinema, sheen (nothing saved: no storage, no cookies) ---------- */
+  const live = document.createElement('p'); live.className = 'vh'; live.setAttribute('role', 'status'); document.body.appendChild(live);
+  const announce = t => { live.textContent = ''; setTimeout(() => { live.textContent = t; }, 40); };
+  { const themes = [['obsidian', 'Obsidian', '#16110d'], ['dusk', 'Dusk', '#1b1626'], ['parchment', 'Warm Parchment', '#efe5d0']];
+    const tb = $('#theme-btn'), meta = $('meta[name=theme-color]'), cs = $('meta[name=color-scheme]');
+    let ti = 0;
+    const paint = () => { const [id, name, c] = themes[ti]; root.dataset.theme = id; tb.setAttribute('aria-label', 'Atmosphere: ' + name); tb.title = 'Atmosphere: ' + name + '. Tap for the next one (this visit only).'; if (meta) meta.content = c; if (cs) cs.content = id === 'parchment' ? 'light' : 'dark'; };
+    tb.addEventListener('click', () => { ti = (ti + 1) % themes.length; paint(); snd.play('tick'); buzz(6); announce('Atmosphere: ' + themes[ti][1]); });
+    paint(); }
+  { const cb = $('#calm-btn'); let was = false;
+    cb.addEventListener('click', () => { const on = cb.getAttribute('aria-pressed') !== 'true'; cb.setAttribute('aria-pressed', String(on)); root.toggleAttribute('data-calm', on);
+      if (on) { was = still; setStill(true); } else setStill(was);
+      announce(on ? 'Calm mode on' : 'Calm mode off'); buzz(6); }); }
+  // keep the dock and seal out of the way of the phone keyboard
+  { const inputs = 'input:not([type=hidden]),textarea,select';
+    const kb = () => root.classList.toggle('kb-up', !!(document.activeElement && document.activeElement.matches && document.activeElement.matches(inputs)) || (window.visualViewport && visualViewport.height < innerHeight * .78));
+    addEventListener('focusin', kb); addEventListener('focusout', () => setTimeout(kb, 60)); if (window.visualViewport) visualViewport.addEventListener('resize', kb); }
+  // library: shelf strip + live filter. Every book stays in the page; the filter only hides.
+  { const strip = $('#cat-strip'), q = $('#lib-q'), st = $('#lib-status'), lis = $$('#library .books li[data-shelf]'), shelves = $$('#library .shelf'), door = $('#door'); let cat = 'all';
+    const setCat = c => { cat = c; $$('.cat', strip).forEach(x => x.setAttribute('aria-pressed', String(x.dataset.cat === c))); };
+    const apply = () => { const t = q.value.trim().toLowerCase(); let n = 0;
+      lis.forEach(li => { const show = (cat === 'all' || li.dataset.shelf === cat) && (!t || li.dataset.q.includes(t)); li.hidden = !show; if (show) n++; });
+      shelves.forEach(sh => { sh.hidden = !$$('li:not([hidden])', sh).length; });
+      door.hidden = !$$('li:not([hidden])', door).length; root.classList.toggle('is-filtered', cat !== 'all' || !!t);
+      st.textContent = n ? n + (n === 1 ? ' book shown' : ' books shown') : 'No book matches. Clear the search to see them all.'; };
+    strip.addEventListener('click', e => { const b = e.target.closest('.cat'); if (!b) return; setCat(b.dataset.cat); apply(); snd.play('tick'); });
+    q.addEventListener('input', apply);
+    // phones open on one shelf (the strip is the choice); a link to a shelf or to the About text selects / opens it first, so a #hash always lands on something visible
+    const phone = matchMedia('(max-width:767px)');
+    const reveal = () => { const h = location.hash; if (!h || h.length < 2) return; let el; try { el = document.getElementById(decodeURIComponent(h.slice(1))); } catch (x) { return; } if (!el) return;
+      if (el.closest('#library')) { const host = el.closest('.shelf, #door'), want = host ? (host.id === 'door' ? 'bigger' : host.id.slice(6)) : 'all';
+        q.value = ''; if (cat !== 'all' || phone.matches) setCat(cat === 'all' && !phone.matches ? 'all' : want); apply(); }
+      const d = el.closest('details'); if (d) d.open = true; requestAnimationFrame(() => el.scrollIntoView()); };
+    if (phone.matches && !location.hash) { setCat($$('.cat', strip)[1].dataset.cat); apply(); }
+    addEventListener('hashchange', reveal); reveal(); }
+  // seal -> phone sheet: the browser Back gesture closes it
+  { const nf = $('#nf-chrome'), small = matchMedia('(max-width:767px)'); let pushed = false, closing = false;
+    if (nf) { new MutationObserver(() => { const open = nf.classList.contains('nf-open');
+        if (open && small.matches && !pushed) { history.pushState({ nfSheet: 1 }, ''); pushed = true; }
+        if (!open && pushed && !closing) { pushed = false; if (history.state && history.state.nfSheet) history.back(); } }).observe(nf, { attributes: true, attributeFilter: ['class'] });
+      addEventListener('popstate', () => { if (pushed && nf.classList.contains('nf-open')) { closing = true; pushed = false; $('.nf-close', nf).click(); closing = false; } else pushed = false; }); } }
+  // cinema: sound follows the Sound switch; it never autoplays and stops when it leaves the screen
+  { const v = $('#intro-video'); if (v) { const sync = () => { v.muted = !snd.on; }; sync(); v.addEventListener('play', sync);
+      soundBtns.forEach(b => b.addEventListener('click', () => setTimeout(sync, 0)));
+      new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting && !v.paused) v.pause(); }), { threshold: 0 }).observe(v); } }
+  // specular sheen on the gold frames: pointer position written once per frame, only while a fine pointer is over one
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches) { let f = 0, el = null, x = 0, y = 0;
+    const set = () => { f = 0; if (el) { el.style.setProperty('--mx', x + 'px'); el.style.setProperty('--my', y + 'px'); } };
+    document.addEventListener('pointermove', e => { const t = e.target.closest && e.target.closest('.bk .cov, .frame, .tool, .door-t'); if (!t || root.hasAttribute('data-calm') || root.classList.contains('is-still')) { el = null; return; }
+      const r = t.getBoundingClientRect(); el = t; x = e.clientX - r.left; y = e.clientY - r.top; if (!f) f = requestAnimationFrame(set); }, { passive: true }); }
+})();
