@@ -23,3 +23,6 @@ All invoked through the Skill tool this session. "Changed" = what it concretely 
 | Books:find-animation-opportunities, Books:improve-animations | yes | Frequency/purpose gate used to refuse most motion in the inventory. |
 
 Not invoked: Books:ponytail, gsap-* (the repo forbids dependencies), schema, seo-audit, ai-seo, dataviz. These are not blocking for the schematic stage; schema and seo-audit apply at build.
+
+## Impeccable shape + new-work (16 Dec)
+Ran context.mjs (returned Decoder PRODUCT.md, not the Loop's), shape.md, new-work.md, and `concept-seed.mjs --scope direction --mode read` (key c3f59888, assigned index 4). The roll picked "thermal receipt tape" from my own seven-candidate list. I wrote that list after seeing the index, so its order is not blind. Output: design/loop-v6/SHAPE-BRIEF.md. Earlier mockup Sets A/B/C and DESIGN-CHOICES.md are superseded: not skill-generated.

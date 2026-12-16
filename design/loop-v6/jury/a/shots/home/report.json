@@ -1,0 +1,237 @@
+{
+  "url": "http://127.0.0.1:4410/a/",
+  "errors": [],
+  "failed": [],
+  "desktop": {
+    "loadMs": 91,
+    "loaderMs": null,
+    "settledMs": 2247,
+    "vitals": {
+      "lcpMs": 120,
+      "lcpElement": "h1.t",
+      "cls": 0
+    },
+    "height": 900,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "The machine that learns you."
+    ],
+    "smallTargets": [
+      "The Loop 86x20",
+      "911 23x19",
+      "988 27x19"
+    ],
+    "glHidden": [],
+    "title": "The Loop",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 61,
+      "worstFrameMs": 17
+    },
+    "nav": {
+      "href": "/a/index.html",
+      "scrollYAfter": 0,
+      "title": "The Loop"
+    },
+    "idleMotion": false,
+    "idleAt": null
+  },
+  "mobile": {
+    "throttled": true,
+    "loadMs": 5418,
+    "loaderMs": null,
+    "settledMs": 7358,
+    "vitals": {
+      "lcpMs": 2016,
+      "lcpElement": "h1.t",
+      "cls": 0
+    },
+    "height": 1251,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "The machine that learns you."
+    ],
+    "smallTargets": [
+      "The Loop 82x19",
+      "911 23x19",
+      "988 27x19"
+    ],
+    "glHidden": [],
+    "title": "The Loop",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 61,
+      "worstFrameMs": 17
+    }
+  },
+  "files": [
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-00-firstpaint.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-01-hero.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-02-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-03-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-04-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-05-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-06-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-07-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-90-transition-a.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-90-transition-b.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-90-transition-c.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-91-after-nav.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/d-92-back.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/k-01-focus.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/k-02-focus.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/k-03-focus.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/k-04-focus.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-01-rest.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-01-hover.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-02-rest.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-02-hover.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-03-rest.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-03-hover.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-04-rest.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-04-hover.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-05-rest.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-05-hover.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-06-rest.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-06-hover.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-07-rest.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-07-hover.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-08-rest.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/h-08-hover.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/m-01-hero.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/m-02-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/m-03-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/m-04-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/m-05-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/m-06-scroll.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/r-01-hero.png",
+    "/home/user/Books/design/loop-v6/jury/a/shots/home/r-02-mid.png"
+  ],
+  "notes": [
+    "desktop FPS runs headless on a software GPU: treat it as a floor, not a measurement of real hardware",
+    "mobile runs at 4x CPU slowdown on slow 4G: mobile.vitals and mobile.scrollFps are the numbers that count",
+    "loadMs: ms from navigation to the load event, null if it had not fired after 30 s (desktop) or 60 s (phone); a heavy page takes long, while visitors see content at vitals.lcpMs. loaderMs: ms until the #loader ended, null when the page has none",
+    "settledMs: ms from navigation by which the first screen stopped changing, never before the fixed wait. null: still changing at the cap, either a long intro or continuous motion (a live shader, video); d-01-hero / m-01-hero tell which. reduced.moving: the screen was still changing 1.5 s after load with reduced motion on"
+  ],
+  "keyboard": {
+    "stops": [
+      "a \"The Loop\"",
+      "a \"Search\"",
+      "a \"Help\"",
+      "button \"Display\"",
+      "a \"Leave now\"",
+      "a \"Start here\"",
+      "a \"Where are you right now?\"",
+      "a \"911\"",
+      "a \"988\"",
+      "a \"If it’s happening right now\"",
+      "(body: focus left the page)"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": [],
+    "invisibleFocus": [],
+    "stuck": false
+  },
+  "hover": {
+    "targets": [
+      {
+        "shot": "h-01",
+        "label": "button \"Display\"",
+        "interactive": true,
+        "primary": true,
+        "react": "none",
+        "changed": []
+      },
+      {
+        "shot": "h-02",
+        "label": "a \"Start here\"",
+        "interactive": true,
+        "primary": true,
+        "react": "none",
+        "changed": []
+      },
+      {
+        "shot": "h-03",
+        "label": "a \"Where are you right now?\"",
+        "interactive": true,
+        "primary": true,
+        "react": "none",
+        "changed": []
+      },
+      {
+        "shot": "h-04",
+        "label": "a \"911\"",
+        "interactive": true,
+        "primary": true,
+        "react": "none",
+        "changed": []
+      },
+      {
+        "shot": "h-05",
+        "label": "a \"The Loop\"",
+        "interactive": true,
+        "primary": true,
+        "react": "none",
+        "changed": []
+      },
+      {
+        "shot": "h-06",
+        "label": "a \"Search\"",
+        "interactive": true,
+        "primary": true,
+        "react": "none",
+        "changed": []
+      },
+      {
+        "shot": "h-07",
+        "label": "a \"Help\"",
+        "interactive": true,
+        "primary": true,
+        "react": "none",
+        "changed": []
+      },
+      {
+        "shot": "h-08",
+        "label": "a \"Leave now\"",
+        "interactive": true,
+        "primary": true,
+        "react": "none",
+        "changed": []
+      }
+    ],
+    "noHoverChange": [
+      "h-01 button \"Display\"",
+      "h-02 a \"Start here\"",
+      "h-03 a \"Where are you right now?\"",
+      "h-04 a \"911\"",
+      "h-05 a \"The Loop\"",
+      "h-06 a \"Search\"",
+      "h-07 a \"Help\"",
+      "h-08 a \"Leave now\""
+    ],
+    "colorOnly": [],
+    "covered": [],
+    "cursorFollower": false
+  },
+  "reduced": {
+    "hiddenText": 0,
+    "moving": false
+  },
+  "a11y": {
+    "violations": [
+      {
+        "id": "definition-list",
+        "impact": "serious",
+        "help": "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+        "count": 1,
+        "nodes": [
+          "dl"
+        ]
+      }
+    ],
+    "serious": 1,
+    "contrastNeedsReview": 12
+  }
+}
