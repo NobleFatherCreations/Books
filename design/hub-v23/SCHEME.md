@@ -1,6 +1,6 @@
 # Homepage scheme v23: "The Lit Shelf"
 
-Status: a decided scheme, **not built**. Revision 2 after the first blind critic (see S24). Not yet re-audited. Written 2026-12-16 from the owner's orders in `docs/directives/ACTIVE.md`. Every technique decision lives in `TECHNIQUE-MATRIX.md` (generated from `technique-decisions.py`); section ids below ({#S0}…{#S24}) are what that matrix points to.
+Status: a decided scheme, **not built**. Revision 3 after two blind critics (see S24). Not built. Written 2026-12-16 from the owner's orders in `docs/directives/ACTIVE.md`. Every technique decision lives in `TECHNIQUE-MATRIX.md` (generated from `technique-decisions.py`); section ids below ({#S0}…{#S24}) are what that matrix points to.
 
 ## The winning combination, in one place
 
@@ -18,7 +18,7 @@ Of the 22 recurring winner patterns (09 §4) the rows below say which are taken,
 | 22 | Scroll as narrative engine | One deliberate cut from night to dawn paper where reading and help begin; no scroll-jacking | S2 |
 | 13 | Per-product universes | Each book's lit pool takes that cover's own tint | S5 S6 |
 | 14 | Bespoke imagery, not stock | The owner's own covers, wax-seal photograph and signature only | S6 S9 |
-| 16 | Details and easter eggs | One: the tab title becomes the open book's title | S7 |
+| 16 | Details and easter eggs | Refused: a title in the tab strip leaks on a shared phone. The detail is the lamp's tint carried into the panel and menu | S7 |
 | 15 | Sound designed with the visuals | Only the existing meditation, only on tap | S4 |
 | 18 | Prototype before building | This scheme, the comps, the blind critic | S23 |
 | 11 | Unconventional navigation, user-tested | **Refused**: no user testing is possible here; standard labelled nav | S4 |
@@ -42,7 +42,7 @@ The one-sentence idea a stranger understands: **a dark room, one lamp, and the n
 
 - The hero and library are the dark room. At About the page **cuts** to dawn paper `#f2ede1` (no gradient band, no scroll-driven fade: the critic called a gradient fade a stock tell, and nothing proved it served the meaning). The cut says: here you read, and here you get help. About, Support, FAQ and Help are paper; the footer returns to ink.
 - Help sits in daylight on purpose: maximum legibility where it matters most.
-- Light-scheme phones get the same cut. Dark-scheme phones keep it too (a deliberate light section is allowed to be bright; Calm dims it to `#e8e1d1`).
+- Light-scheme phones get the same cut. Brightness on a dark-adapted phone is a risk, so the paper is the softer `#e8e1d1` by default (not near-white), Help is no brighter than the rest, and Calm dims it further. The exact cool or warm paper tone is chosen in the comps from the owner's cover stock; cream-and-serif is a flagged template risk. The cut is a hard edge, tested in comps; a decorative torn or folded edge is not added unless it passes the slop check.
 - Grain is dropped from the night ground; paper keeps a barely visible 6% tile for material, off under Calm and forced-colors.
 - The only scroll-linked motion left is the 2 px reading hairline.
 
@@ -80,13 +80,13 @@ Coral is never the only signal. No text sits on a translucent surface.
 - Fixed header with **two** controls and a wordmark: wordmark left; **Menu** (text label) and **Leave now** (coral, 48 px) right. Calm and Meditate moved into the Menu (critic: four controls crowd the thumb zone and the exit on a 390 px screen). Meditate also appears as "A quiet minute" in the hero, and only once the meditation transcript exists (see S19).
 - Nav labels: Books, Tools, Workshop and music, About, Get help. Desktop shows them inline with a visible current-section mark (scroll-spy). Phones open a native `<dialog>` drawer with the same labels, 56 px rows, Calm switch at the top, Close button, focus trap, Esc to close.
 - A 2 px reading hairline under the header (scroll-driven CSS).
-- Skip link first. `Esc` with nothing open leaves the site (`location.replace('https://google.com')`); with a dialog open it only closes the dialog.
+- **Leave now is always one tap, even with a dialog open:** every dialog and the Menu drawer carries its own Leave now button as its first control (a modal dialog makes the header inert, so it cannot rely on the header). Skip link first. `Esc` with nothing open leaves the site (`location.replace('https://google.com')`); with a dialog open it only closes the dialog.
 - Header scrim is a gradient; it never hides on scroll.
 - Gap: label order is not validated by card sort or tree test (none can be run here).
 
 ## S5. Hero: a name for what happened, and the reader lights the lamp {#S5}
 
-**First state (static, nothing moves, nothing clinical):** the room is dark, the lamp is off, five grey covers stand on one shelf. Headline (Newsreader, 76 / 176 px): *A name for what happened.* (flagged for owner approval). Under it the question in Hanken: *Which of these sounds like your week?* followed by three plain sentences as 56 px buttons, in the reader's words (final wording written in the copy deck, each sentence mapped to a book and a pattern the book's own text names):
+**First state (the cold-load frame, which must stand alone as a screenshot):** the room is dark, the lamp is on and resting on one cover, the cone and pool visible, the other covers grey. On load the lamp swings in from off-screen once (1.6 s, never repeats, Calm and reduced motion: already at rest). No pattern name is shown. Headline (Newsreader, 76 / 176 px): *A name for what happened.* (flagged for owner approval). Under it the question in Hanken: *Which of these sounds like your week?* followed by three neutral sentences as 56 px buttons plus a fourth, *None of these*, and a quiet *Hide these* control that removes them for the visit (a bystander must not read abuse wording off the first screen; examples: *Something feels off with someone close to me*, *I am being kept away from people*, *I do not trust my own memory lately*; final wording in the copy deck, owner approves) (final wording written in the copy deck, each sentence mapped to a book and a pattern the book's own text names):
 
 ```
 ┌──────────────────────┐
@@ -104,7 +104,7 @@ Coral is never the only signal. No text sits on a translucent surface.
 └──────────────────────┘
 ```
 
-**Choosing lights the lamp** (the screenshot frame): the cone swings onto the chosen book; it comes into colour (250 ms); the pattern name replaces the headline with an optical-size swell (opsz 8 → 72, weight 300 → 380, 600 ms, a real variable-font axis rather than a blur); the Decoder's published definition appears under it, with *Open the book* and *Look this up in the Pattern Decoder*. No pattern name is shown to a reader who has not chosen, so nobody meets "Gaslighting" first by accident (fixes the critic's flaw that the first word could land on someone in the middle of it).
+**Choosing lights the lamp** (the screenshot frame): the cone swings onto the chosen book; it comes into colour (250 ms); the pattern name replaces the headline with an optical-size swell (opsz 8 → 72, weight 300 → 380, 600 ms, a real variable-font axis rather than a blur); the Decoder's published definition appears under it, with *Open the book* and *Look this up in the Pattern Decoder*. The choice is never stored, never written into the URL or history, and is forgotten on reload. No pattern name is shown to a reader who has not chosen, so nobody meets "Gaslighting" first by accident (fixes the critic's flaw that the first word could land on someone in the middle of it).
 - **Start here** is retired as a separate button: the three sentences are the start. A quiet text link **Browse all books** scrolls to the library. One of them is primary visually (the first sentence).
 - **Lamp system (one effect):** a CSS conic cone, a radial pool under the lit book tinted from that cover, and **a directional shadow on the covers that moves with the lamp** (so it behaves as a physical light, not a spotlight sticker). No dust, no grain, no vignette, no plank reflection: each was decoration and was cut.
 - **No rotation, no autoplay.** The lamp moves only when the reader chooses or taps a cover.
@@ -116,9 +116,8 @@ Coral is never the only signal. No text sits on a translucent surface.
 ## S6. Library: a real shelf of spines {#S6}
 
 - Heading "What's happening?" with five situation chips and one search field (48 px, 16 px text, 120 ms debounce) matching titles, descriptions, shelf names **and tactic names and also-called names** ("gas" finds Gaslighting and does not hide Tools). Zero results: plain message and a button that clears the filter.
-- Each shelf is a row of up to five **spines** (the physical books), 56 px wide and tall enough to read, with the title running vertically in Newsreader; hover, focus or tap pulls the book forward from the shelf to show its cover (the first half of the kept flight), and the lamp falls on it. Spine width follows the book's length only if the data holds a length for every book; otherwise widths are equal and I will not invent a measure (to check in the build).
-- Spine titles in vertical text are a legibility risk, so each spine also has an accessible name, and Calm, forced-colors and print show a plain list of cover and title instead. The comp must pass a squint and greyscale test before this ships; if it fails, the fallback is a uniform cover grid.
-- Covers are dark-adapted (pre-made greyscale WebP cross-faded by opacity, 250 ms lit and 1.6 s fade-back); all lit under Calm and reduced motion. Cards are not used for books on the shelf.
+- Each shelf is a row of **covers standing on a plank** with the title in **horizontal** text under each (vertical spine text was cut as a legibility risk). On phones a shelf shows two large covers at a time in a vertical stack of shelves, not a carousel; on desktop up to five. Hover, focus or tap raises the cover and the lamp falls on it (the first half of the kept flight). Calm, forced-colors and print show the same covers without the plank.
+- Covers are dark-adapted (pre-made greyscale WebP cross-faded by opacity, 250 ms lit and 1.6 s fade-back); all lit under Calm and reduced motion. The 14 books are not put in identical cards.
 - The owner's own signed covers; no new illustration. Under 6 px lift only on hover-capable devices.
 
 ## S7. Book panel (kept: "off shelf physics") {#S7}
@@ -126,7 +125,7 @@ Coral is never the only signal. No text sits on a translucent surface.
 - Kept as built: the cover lifts out of its slot, turns in the air and lands where the panel's cover sits (clone image `position: fixed`, 820 ms Web Animations API, mid-air at 38%, anticipation lift of 40 px), then the description rises line by line (65 ms stagger over 700 ms).
 - Panel contents: shelf name, title, hook, about, "What you get", "Best for", actions (Read, and the next book where it exists). First-entry URLs are the verified ones (feminine, children, scale, wook, fractal, fracture); the rest read "Open the book".
 - A native `<dialog>` with the phone sheet at full height. Focus goes to the title; Esc and a visible Close return focus to the cover that opened it; `history.replaceState` only, `#book-<slug>`, never `pushState`. The flight cancels cleanly if closed mid-way. Reduced motion: cross-fade only.
-- Easter egg (the one): while a panel is open the tab title is the book's title; it returns on close.
+- The tab title never changes (a book title in the tab strip or task switcher would leak on a shared phone). The visible detail instead: the panel and Menu take a faint tint of the open book's cover. `replaceState` writes `#book-<slug>` only while the panel is open and the hash is removed on close, so history keeps a clean URL. Leave now is the panel's first control.
 
 ## S8. Tools: Pattern Decoder and The Root {#S8}
 
@@ -242,3 +241,7 @@ Critic scored the plan Design 6, Usability 8, Creativity 5, Content 6 (a sub-age
 
 - Whether coral underline or any accent should appear in the hero (decided: neutral line).
 - Phone frame rate of the lamp swing and flight; real-reader comprehension of the nav labels; the meditation transcript; the final five pairings; the wax-seal photograph choice. Each is listed so it is not mistaken for done.
+
+## S25. Second critic (revision 3) {#S25}
+
+Scored the plan Design 6, Usability 8, Creativity 6, Content 7 (a sub-agent's reading of the plan, not a site score). Applied: cold-load frame designed as its own still (lamp resting, one-time swing in); neutral first-screen wording with None of these and Hide these; choice never stored; tab-title detail removed; vertical spines removed for horizontal-titled covers; softer paper and a tested hard cut; Leave now inside every dialog. Not resolved: a bolder display-type decision (to be tested in comps before the build); whether the cut needs a physical edge.

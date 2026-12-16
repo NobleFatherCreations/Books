@@ -270,7 +270,7 @@ cat(50, ("NOT", "CONCEPT"),
     U("deep links", "S7", "#book-slug"), A("copy-link per section", "S4", "every section has an id"), A("share cards", "S21", "OG image exists"), A("print/pdf export", "S19"), N("badges", "CONCEPT"),
     N("community walls", "SAFE"), N("ugc galleries", "SAFE"), N("\"wrapped\"", "STORE"), N("watermarking", "CONCEPT"))
 cat(51, ("NOT", "OWNER", "Loop and the Faith book refuse tracking and gamification; the owner banned streaks and rewards"),
-    A("easter eggs", "S7", "one small detail: the tab title becomes the open book's title"), A("progress bars", "S4", "wayfinding, not reward"), A("quizzes", "FUTURE"))
+    N("easter eggs", "SAFE", "tab-title detail refused: it leaks on a shared phone"), A("progress bars", "S4", "wayfinding, not reward"), A("quizzes", "FUTURE"))
 cat(52, ("NOT", "DARK", "avoided, and checked absent in the audit"))
 cat(53, ("NOT", "PROC"),
     U("brief", "S0"), U("audience", "S0"), U("reader state", "S0"), U("moodboard", "S0", "REFERENCES.md"), U("reference audit", "S0", "REFERENCES.md"), U("wireframe", "S5", "ASCII wireframes in SCHEME.md"),

@@ -2,7 +2,7 @@
 
 Source: docs/design-catalogue/06-master-names-bible.md. Names parsed: **1966** in **56** categories. Undecided: **0**.
 
-Decision counts: ADAPT 159, APPLY 83, NOT 1444, USE 280
+Decision counts: ADAPT 158, APPLY 83, NOT 1445, USE 280
 
 Honesty note: a category-level default applies to names without their own line; the reason code is stated on every row. USE/ADAPT/APPLY rows name the SCHEME.md section that specifies them. A decision is a design decision, not proof it was built or works: proof comes from the verification plan after the build.
 
@@ -2071,7 +2071,7 @@ Honesty note: a category-level default applies to names without their own line; 
 | progress bars | ADAPT | S4 | wayfinding, not reward |
 | quests | NOT | OWNER: Banned by the owner's directive (ACTIVE.md) | Loop and the Faith book refuse tracking and gamification; the owner banned streaks and rewards |
 | unlockables | NOT | OWNER: Banned by the owner's directive (ACTIVE.md) | Loop and the Faith book refuse tracking and gamification; the owner banned streaks and rewards |
-| easter eggs | ADAPT | S7 | one small detail: the tab title becomes the open book's title |
+| easter eggs | NOT | SAFE: Unsafe or distressing for a reader who may be in danger (autoplay, flashing, sudden motion, a hidden exi | tab-title detail refused: it leaks on a shared phone |
 | collectibles | NOT | OWNER: Banned by the owner's directive (ACTIVE.md) | Loop and the Faith book refuse tracking and gamification; the owner banned streaks and rewards |
 | mini-games | NOT | OWNER: Banned by the owner's directive (ACTIVE.md) | Loop and the Faith book refuse tracking and gamification; the owner banned streaks and rewards |
 | quizzes | ADAPT | FUTURE |  |
