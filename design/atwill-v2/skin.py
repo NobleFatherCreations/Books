@@ -829,6 +829,15 @@ def _tear(fill, ink):  # one 24px tile of a torn edge; first and last points mat
     svg = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 14' preserveAspectRatio='none'>"
            f"<polygon points='{pts} 160 14 0 14' fill='{fill}'/><polyline points='{pts}' fill='none' stroke='{ink}' stroke-width='1.1'/></svg>")
     return 'url("data:image/svg+xml,' + svg.replace('#', '%23').replace('<', '%3C').replace('>', '%3E') + '")'
+def _tearmask():  # the sheet as it comes off the pad: solid above, ragged along the bottom
+    import random as _r
+    g = _r.Random(23); x, pts = 0.0, []
+    while x < 160:
+        pts.append((round(x, 1), round(4 + g.random() * 8 + (g.random() < .15) * 3, 1))); x += 1.5 + g.random() * 4.5
+    pts.append((160, pts[0][1]))
+    poly = " ".join(f"{a} {b}" for a, b in pts)
+    svg = f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 16' preserveAspectRatio='none'><polygon points='0 0 160 0 {poly}' fill='%23000'/></svg>"
+    return 'url("data:image/svg+xml,' + svg.replace('<', '%3C').replace('>', '%3E') + '")'
 R14_CSS = (
   ":root{--tear:" + _tear(LIGHT["sheet"], LIGHT["fg"]) + ";--pen-tick:" + _ink("0 0 48 20", "tick", _PEN_INK["l"]) + "}"
   "@media (prefers-color-scheme:dark){:root{--tear:" + _tear(DARK["sheet"], DARK["fg"]) + ";--pen-tick:" + _ink("0 0 48 20", "tick", _PEN_INK["d"]) + "}}"
@@ -863,6 +872,23 @@ R14_CSS = (
   "@media (min-width:900px){.hero{min-height:min(62vh,52vw)!important}.lead{display:flex;flex-direction:column}.lead .safe{order:-1;margin-bottom:24px}}"
   # round 15: Updates on a phone: the cover above the notes, not a 4-word column beside it
   "@media (max-width:519px){.cover-foot{grid-template-columns:1fr;gap:28px;margin-top:32px}}"
+  # round 16 (motion): the page is torn off the pad, its bottom edge ragged as it lifts away
+  "html::view-transition-old(root){-webkit-mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 15px) no-repeat," + _tearmask() + " 0 100%/160px 16px repeat-x;"
+  "mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 15px) no-repeat," + _tearmask() + " 0 100%/160px 16px repeat-x}"
+  # round 16 (motion): the recall answer is under a real tissue: you see it blurred through the paper, then the tissue lifts
+  "ul.sort details[open] p::after{background:rgb(255 253 244/.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);box-shadow:0 2px 0 var(--line),inset 0 0 0 1px rgb(27 39 128/.08)}"
+  "@media (prefers-color-scheme:dark){ul.sort details[open] p::after{background:rgb(11 20 88/.6)}}"
+  # round 16 (type): captions one step bigger, each with the form's own fill-in rule running out from it
+  ".sky .in>:is(.loc,h1,.q,.by)::before,.sky .in>h1::before{font-size:.875rem}"
+  "main#text>.short .lab,.short>.lab{font-size:.875rem}"
+  # round 16 (surprise): on a desk-wide index a loose print lies beside the danger line, clipped to the pad
+  ".aw-loose{display:none}"
+  "@media (min-width:1100px){.lead{position:relative}.aw-loose{display:block;position:absolute;right:calc(-1 * clamp(220px,20vw,300px) - 48px);top:-8px;width:clamp(220px,20vw,300px);margin:0;padding:8px 8px 22px;"
+  "background:#fffef8;box-shadow:0 1px 0 rgba(27,39,128,.25),0 10px 18px -8px rgba(20,26,85,.45);transform:rotate(2.4deg)}"
+  ".aw-loose img{display:block;width:100%;height:auto}"
+  ".aw-loose::before{content:'';position:absolute;z-index:1;top:-18px;left:30%;width:17px;height:52px;background:url(/atwill/art/clip.webp) center/contain no-repeat;filter:drop-shadow(1px 2px 1px rgb(20 26 85/.35))}}"
+  "@media (prefers-color-scheme:dark){.aw-loose{background:#f4ecd0}}"
+  "html:has([data-discreet][aria-pressed=true]) .aw-loose{display:none!important}@media print{.aw-loose{display:none!important}}"
   # a real steel clip (the owner's asset sheet, cut from its paper) holds every print, in place of the drawn outline
   ".sky .in>.aw-exhibit::before,.aw-held::before{border:0;border-radius:0;box-shadow:none;width:17px;height:52px;top:-18px;"
   "background:url(/atwill/art/clip.webp) center/contain no-repeat;filter:drop-shadow(1px 2px 1px rgb(20 26 85/.35))}"
@@ -1162,6 +1188,8 @@ def POST(kind, slug, h):
             route = f'<p class="aw-route">{nx.group(1)}</p>' if nx else ""
             aside = f'<aside class="aw-margin" aria-label="On this page"><div class="aw-card">{stamp}<ol>{otp.group(1)}</ol>{route}</div></aside>'
             h = h.replace('<main id="text">', '<main id="text">' + aside, 1)
+    if kind == "index":   # round 16: a loose print beside the danger line on a desk-wide screen (decorative)
+        h = h.replace('<p class="safe">', '<figure class="aw-loose" aria-hidden="true"><img src="/atwill/art/title-where-are-you-right-now.webp" width="720" height="540" alt="" loading="lazy" decoding="async"></figure><p class="safe">', 1)
     # a title that opens on a quotation mark hangs it in the margin, so the letters keep the left edge
     h = re.sub(r'<h1 id="top">“', '<h1 id="top"><span class="aw-hang">“</span>', h, count=1)
     # owner, 16 Dec 2026: every chapter has its own title image, clipped to the form under the question
