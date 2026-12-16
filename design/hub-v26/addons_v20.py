@@ -28,6 +28,10 @@ html.is-still .aur i,html[data-calm] .aur i{animation:none}
 .nav a:focus-visible,.btn:focus-visible,.chip:focus-visible,.bk:focus-visible,.ico:focus-visible,.sheet-panel a:focus-visible{outline:3px solid #e6c668;outline-offset:4px}
 .bk b{font-weight:500}
 @media (prefers-reduced-motion:reduce){.btn,.chip,.btn::after{transition:none}}
+::selection{background:#c9a24a;color:#1a130b}
+html{scrollbar-color:#8f7747 #16110d}
+@media (prefers-reduced-motion:no-preference){html:not(.is-still):not([data-calm]) h1{background:linear-gradient(100deg,#f3ead8 18%,#e6c668 42%,#fff6d6 50%,#e6c668 58%,#f3ead8 82%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:gilt 11s ease-in-out infinite alternate}}
+@keyframes gilt{from{background-position:100% 0}to{background-position:0 0}}
 @media print{.aur{display:none}}
 '''
 h=h.replace('</head>','<style>'+css+'</style></head>',1)
