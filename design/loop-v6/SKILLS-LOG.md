@@ -26,3 +26,8 @@ Not invoked: Books:ponytail, gsap-* (the repo forbids dependencies), schema, seo
 
 ## Impeccable shape + new-work (16 Dec)
 Ran context.mjs (returned Decoder PRODUCT.md, not the Loop's), shape.md, new-work.md, and `concept-seed.mjs --scope direction --mode read` (key c3f59888, assigned index 4). The roll picked "thermal receipt tape" from my own seven-candidate list. I wrote that list after seeing the index, so its order is not blind. Output: design/loop-v6/SHAPE-BRIEF.md. Earlier mockup Sets A/B/C and DESIGN-CHOICES.md are superseded: not skill-generated.
+
+## Round 3 (16 Dec): owner-pinned spec, v6 build
+- impeccable: re-invoked (craft args); craft-floor.md read before editing. Its "refuse" list met the owner's brief in three places (section numbers, an eyebrow, monospace); the owner's pinned words won, except the eyebrow, which I did not add. Its shape/new-work roll is superseded by the pinned spec.
+- jury: real evidence run (`shoot.mjs --crawl --nav`, `audit.mjs`) on the final build; its own findings fixed: crisis/footer link tap size, hover feedback. Blind critic: see scorecard if present.
+- NOT re-invoked this round: awwwards, frontend-design, design-director, emil-design-eng, better-accessibility. Checks that stand in for them were run with axe-core and my own Playwright scripts, not through those skills.

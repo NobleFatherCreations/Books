@@ -5365,3 +5365,17 @@ Festie Bible, Repair, Fractal; remakes Silence → At Will → Slow Take → Loo
 casting, NFC). New `docs/BOOK-FLOW-V4.md`: 5-layer architecture, phases with gates, definition of done, lessons→gates,
 Step 0 shared tooling (generic build_book.py proven on Long After, pipeline.sh --book, shared guards) to build with The Silence.
 Wookbook archive checked: prose files are copies of the books; codex packets are Decoder prompts (finished text already in Books).
+
+## 2026-12-16 — The Loop v6 "Instrument" restyle (built in the repo, NOT deployed, NOT yet scored)
+Owner pinned a visual spec (docs/directives/ACTIVE.md, Order 3) after the receipt-direction roll: it beats the roll. Built as a
+RESTYLE of v5.1 on the shared engine: `design/loop-v7/skin.py` (book.json build.skin now points at it; version v6), output in
+`library/loop/` (reader text identical on all 78 other pages, `text-diff` against the pre-build snapshot; only the first page gained
+words). Done: #090B0E/#11141A surfaces, 4 background layers, glass panels with pointer light, chapter numeral landmarks, waveform
+dividers (SVG masks), first-page hero (loop-480.webp tilted + scroll-driven diagram), Paper/Large text/Calm under "Display" (nothing
+stored), variable-reward timing comparator, Chapter 1 drop cap, hairline pull-quotes, 44px crisis/footer links.
+Adapted, not applied: top reading-progress thread, "Read Depth %", "Est. minutes left", "CH.01 / 14" (all break the no-progress
+stance LO5 and the owner's own "location only" answer); 01-14 numerals are the real chapter number inside its part (01-09);
+IntersectionObserver headline reveals use a CSS view() timeline instead; "geometric sans" kept as Public Sans (pinned LO10 pair);
+expandable Pattern Decoder tactic cards NOT built (the book holds no tactic text; inventing it is not allowed).
+Open: Leave target (weather.gov kept), single vs double Esc, pre-existing `tel:1800...` (no +1) in the footer help line of v5.1,
+engine "Last reviewed" date stamps the build day (pinned to 14 Dec for this build). Evidence: design/loop-v7/{shots,jury}.
