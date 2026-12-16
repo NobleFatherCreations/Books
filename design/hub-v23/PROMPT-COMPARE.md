@@ -32,3 +32,6 @@ Updated 2026-12-16. Status words: DONE (evidence named), PARTIAL, NOT DONE, CONF
 - Pendants on the Portals page, not the hub; keep the shelf book-opening animation with description (+ "Click to read" button): in scheme S7; no skill-authored version yet.
 - Wow first-time visitors (not timid): S26 in scheme; to be re-derived by the skills.
 - Skills make ideas, jury audits: being applied from this point.
+
+## Owner order: no manipulation names beside books
+- CONFLICT FOUND AND REMOVED: my hero/shelf/panel ideas put pattern names (Gaslighting, The silent treatment, Coercive control) next to books. The prompt never asked for it. Removed. Allowed only in Tools (Look up a pattern pills) and the search, as the prompt says. Any skill output that pairs a manipulation name with a book will be rejected and re-run.

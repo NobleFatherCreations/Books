@@ -1,3 +1,5 @@
+> **OWNER ORDER 2026-12-16: all pattern-name pairing is REMOVED (hero name headline, "Gaslighting"-style words beside books, pairings table). Wherever this file pairs a manipulation name with a book, that text is void. This file is also withdrawn as design authority (skills decide).**
+
 # Homepage scheme v23: "The Lit Shelf"
 
 Status: a decided scheme, **not built**. Revision 4: owner correction "wow first" (S26) overrides revision 3 where they conflict. Not built; needs a new blind critic pass. Written 2026-12-16 from the owner's orders in `docs/directives/ACTIVE.md`. Every technique decision lives in `TECHNIQUE-MATRIX.md` (generated from `technique-decisions.py`); section ids below ({#S0}…{#S24}) are what that matrix points to.

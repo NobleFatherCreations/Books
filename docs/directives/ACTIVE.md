@@ -103,3 +103,7 @@ Confession at saving: I wrote the three comps (A lit shelf, B daylight gallery, 
 ## Owner order, 2026-12-16 (verbatim)
 "Every step from now on should be compared to the prompt I gave you"
 How I apply it: design/hub-v23/PROMPT-COMPARE.md maps every line of the MASTER DIRECTIVE above to its current status. I re-check it after each step and say what a step changed in it.
+
+## Owner order, 2026-12-16 (verbatim)
+"And why the fuck are you naming random manipulations for the design next to. A book get rid of it what the fuck"
+Meaning I took: no manipulation or pattern names (Gaslighting, The silent treatment, Coercive control, etc.) anywhere beside, over, or paired with a book in the hero, shelf or book panel. I invented that pairing idea; it was never in the prompt. It is removed everywhere. Pattern names appear only where the prompt asks for them: Tools "Look up a pattern" pills and the search.
