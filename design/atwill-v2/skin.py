@@ -613,9 +613,58 @@ html:active-view-transition-type(back)::view-transition-new(root){animation:aw-l
 @media (prefers-color-scheme:dark){html::view-transition-old(root),html:active-view-transition-type(back)::view-transition-new(root){filter:drop-shadow(0 4px 0 var(--stock)) drop-shadow(0 22px 26px rgb(0 0 30/.6))}}
 @media print{.path h3 small{background:none}}
 """
+
+# ---------------------------------------------------------------- the clerk's pen: hand marks in the margin and under the copy
+def _pen(vb, d, col, sw=1.8, stretch=False):
+    pa = " preserveAspectRatio='none'" if stretch else ''
+    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='{vb}'{pa}><path d='{d}' fill='none' stroke='{col}' "
+           f"stroke-width='{sw}' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/></svg>")
+    return 'url("data:image/svg+xml,' + svg.replace('#', '%23').replace('<', '%3C').replace('>', '%3E') + '")'
+_PEN_SHAPES = {
+    "u1": ("0 0 120 14", "M2 9.5C25 6.5 60 9 95 7C106 6.4 113 4.6 118 2.2", 2.3, True),
+    "u2": ("0 0 120 14", "M2 6.5C40 4.5 80 8 118 5M14 11.8C45 10 82 12.4 106 10.6", 1.7, True),
+    "u3": ("0 0 120 14", "M7 3.5C2.5 6.5 3.5 10 12 9.6C40 8 80 11 118 7.6", 2.1, True),
+    "wave": ("0 0 12 6", "M0 3Q3 .4 6 3T12 3", 1.3, False),
+    "ring": ("0 0 40 40", "M23 4.5C11 3 3.5 12 4.5 22C5.5 32 14 37.5 23.5 36C33 34.5 37.5 26 36 17C34.5 9 27 4 15 7.5", 1.7, False),
+    "oval": ("0 0 200 40", "M34 6C12 8 2.5 16 4 24C7 34 60 37.5 112 36.5C162 35.5 197.5 30 196 18C194.5 8 150 3 100 3C68 3 38 5.5 20 10", 1.6, True),
+    "arrow": ("0 0 40 30", "M3 5C14 1 27 5 31 15C33 21 31 25 29 27M22.5 21.5L29 27.6L34.5 21", 1.8, False),
+}
+_PEN_INK = {"l": "#1e3bb8", "d": "#ffe27a"}
+def _pen_vars(t):
+    return ";".join(f"--pen-{k}:{_pen(vb, d, _PEN_INK[t], sw, st)}" for k, (vb, d, sw, st) in _PEN_SHAPES.items())
+_DOODLES = {  # masks: the colour comes from var(--acc), so both themes and Discreet follow
+    1: ("0 0 48 20", "M2 8C14 5 28 9 44 6M7 14C18 12 30 15 40 13"),
+    2: ("0 0 48 20", "M12 2L12 18M5 5.5L19 14.5M19 5.5L5 14.5M27 10.5L31 10.5"),
+    3: ("0 0 48 20", "M2 11C14 8 26 12 40 9.5M33 4L41 9.6L34.5 15.5"),
+    4: ("0 0 48 20", "M3 10L9 16.5L21 2.5M27 15L40 15"),
+    5: ("0 0 48 20", "M2 14C8 4 14 4 12 12C10 18 18 18 22 10C26 2 32 4 30 12C28 18 38 18 46 7"),
+}
+PEN_CSS = (":root{" + _pen_vars("l") + "}@media (prefers-color-scheme:dark){:root{" + _pen_vars("d") + "}}"
+  # section heads: a different pen mark each time, cycling through five
+  + "".join(f"article .aw-sec:nth-of-type(5n+{i % 5})>h2::before{{width:48px;height:20px;margin:0 0 10px -2px;background:var(--acc);box-shadow:none;"
+            f"-webkit-mask:{_pen(vb, d, '#000', 2.4)} left center/contain no-repeat;mask:{_pen(vb, d, '#000', 2.4)} left center/contain no-repeat}}"
+            for i, (vb, d) in _DOODLES.items())
+  # list lead-ins: underlined by hand, three strokes so no two neighbours match
+  + "article .aw-sec li>strong:first-child{background:var(--pen-u1) 0 100%/100% .62em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.36em}"
+  + "article .aw-sec li:nth-child(3n+2)>strong:first-child{background-image:var(--pen-u2)}"
+  + "article .aw-sec li:nth-child(3n)>strong:first-child{background-image:var(--pen-u3)}"
+  # the two-minute version: its heading circled, the way an editor rings what to keep
+  + "article .blk-summary h2{display:table;padding:12px 26px 14px 20px;margin:-10px 0 4px -16px;background:var(--pen-oval) center/100% 100% no-repeat}"
+  # what they say: the copy editor's wavy line, the mark for "query this"
+  + ".dv-say .dv-t{background:var(--pen-wave) 0 100%/.75em .38em repeat-x;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.3em}"
+  # recall numbers: ringed by hand
+  + "ul.sort summary{grid-template-columns:2em minmax(0,1fr) auto}"
+  + "ul.sort summary::before{display:inline-block;width:2em;height:2em;line-height:2em;text-align:center;margin:-.5em 0 0 -.4em;background:var(--pen-ring) center/100% 100% no-repeat}"
+  + "ul.sort li:nth-child(even) summary::before{background-size:92% 108%;background-position:40% 60%}"
+  # try this: a curl of pen pointing down into the box
+  + "article .blk-try::before,.aw-top>.aw-h{display:table;background:var(--pen-arrow) right 0 bottom -6px/34px 26px no-repeat;padding-right:46px}"
+  # Discreet and print: a plain document, no pen
+  + "html:has([data-discreet][aria-pressed=true]) article .aw-sec li>strong:first-child,html:has([data-discreet][aria-pressed=true]) article .blk-summary h2,html:has([data-discreet][aria-pressed=true]) .dv-say .dv-t,html:has([data-discreet][aria-pressed=true]) ul.sort summary::before,html:has([data-discreet][aria-pressed=true]) article .blk-try::before,html:has([data-discreet][aria-pressed=true]) .aw-top>.aw-h{background:none!important}"
+  + ".aw-crisis article .aw-sec li>strong:first-child,.aw-crisis .dv-say .dv-t{background:none}.aw-crisis article .aw-sec>h2::before{display:none}"
+  + "@media print{article .aw-sec li>strong:first-child,article .blk-summary h2,.dv-say .dv-t,ul.sort summary::before,article .blk-try::before,.aw-top>.aw-h{background:none!important}article .aw-sec>h2::before{display:none}}")
 _ICON_URLS = {"search": _mask_svg(_SEARCH), "copy": ico("copy"), "printer": ico("printer"), "signpost": ico("signpost"),
               "list": _mask_svg(_LIST), "layers": _mask_svg(_LAYERS), "life": _mask_svg(_LIFE), "x": _mask_svg(_X)}
-CSS = (CSS + COVER_CSS).replace("%LIGHT%", _vars(LIGHT) + ";" + ";".join(f"--m-{k}:{v}" for k, v in _ICON_URLS.items())) \
+CSS = (CSS + COVER_CSS + PEN_CSS).replace("%LIGHT%", _vars(LIGHT) + ";" + ";".join(f"--m-{k}:{v}" for k, v in _ICON_URLS.items())) \
     .replace("%DARK%", _vars(DARK)).replace("%I_CHECK%", ico("check", "#ffffff"))
 for _k in _ICON_URLS:
     CSS = CSS.replace(f"%M_{_k.upper()}%", f"-webkit-mask:var(--m-{_k}) center/contain no-repeat;mask:var(--m-{_k}) center/contain no-repeat;")
