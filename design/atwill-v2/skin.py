@@ -748,7 +748,7 @@ R13_CSS = (
   "main#text>.short{position:relative}"
   "main#text>.short::before{content:'';position:absolute;z-index:2;top:-2px;left:22px;width:40px;height:6px;border-radius:3px;background:linear-gradient(#f4f6fb,#c3c9d9 35%,#7d869f 60%,#a7aec2 80%,#5d6680);box-shadow:0 1px 0 rgba(20,26,85,.35),0 2px 3px rgba(20,26,85,.25),-3px 0 0 -1px rgba(20,26,85,.18),3px 0 0 -1px rgba(20,26,85,.18);transform:rotate(-4deg)}"
   f"main#text>.short::after{{content:'';position:absolute;top:-22px;right:14px;width:118px;height:59px;background:var(--acc);opacity:.5;transform:rotate(-9deg);pointer-events:none;"
-  f"-webkit-mask:{_POSTMARK} center/contain no-repeat;mask:{_POSTMARK} center/contain no-repeat}}"
+  f"-webkit-mask:url(/atwill/art/postmark.webp) center/contain no-repeat;mask:url(/atwill/art/postmark.webp) center/contain no-repeat}}"
   "@media (prefers-reduced-motion:no-preference){main#text>.short::after{animation:aw-frank .24s .35s cubic-bezier(.23,1,.32,1) both}}"
   "@keyframes aw-frank{from{opacity:0;transform:rotate(-9deg) scale(1.3)}}"
   ".aw-crisis main#text>.short::after,.aw-crisis main#text>.short::before{display:none}"
@@ -856,6 +856,9 @@ R14_CSS = (
   ".sky .in,.aw-card{background-image:linear-gradient(115deg,rgb(160 180 255/0) 30%,rgb(160 180 255/.07) 48%,rgb(160 180 255/0) 64%),url(/atwill/art/carbon-d.webp);background-size:100% 100%,256px}"
   "article .aw-sec .blk-scene{background-color:#0f1d6e}"
   ".aw-crisis .sky .in,.aw-crisis article .aw-sec,.aw-crisis .short{background-image:none}}"
+  # a real steel clip (the owner's asset sheet, cut from its paper) holds every print, in place of the drawn outline
+  ".sky .in>.aw-exhibit::before,.aw-held::before{border:0;border-radius:0;box-shadow:none;width:17px;height:52px;top:-18px;"
+  "background:url(/atwill/art/clip.webp) center/contain no-repeat;filter:drop-shadow(1px 2px 1px rgb(20 26 85/.35))}"
   # captions: one voice, the clerk's italic, the same three fields in the same order at every width
   ".sky .in>:is(.loc,h1,.q,.by)::before,.sky .in>h1::before{font:italic 400 .8125rem/1 var(--body);letter-spacing:0;color:var(--fg2)}"
   "@media (min-width:1100px){.sky .in>.loc{display:block!important}.sky .in:has(>.aw-exhibit)>.loc{grid-row:1;border-bottom:0;padding-top:22px;margin-bottom:4px}"

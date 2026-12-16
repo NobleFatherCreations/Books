@@ -399,3 +399,10 @@ Owner to decide: (1) make the 82 title photos again from PROMPTS-V2.md (the crit
 Scores: Visual Surprise 8.0 (7.6), Typographic Drama 8.4 (8.1), Tactile Materiality 8.8 (8.3), Motion Craft 7.6 (7.4). Still below 9. Floors pass (contrast of the 11px captions and dark italic labels to be measured; zoom 200% verified for the chapter head only).
 Worked: 3-part set, punched tops, margin card, bigger heads and question, postmark, index-card recall, 1100px head, pen underlines, Next cards on stock, call/text icons, Escape hint, danger line in the phone index's first screen. Partly: folder tabs (stagger hard to see), captions now too small, short answer at 360 only three lines above the dock. Did not: staple and tissue do not read in stills, the "*-" doodle reads as a typo (it is doodle 2, asterisk plus dash, over any section), the foot cover image is off-world AI art, fibre invisible on phones.
 Top ideas next: break the identical-sheet rhythm by section role (story as canary second copy, decoder as ledger form, "this week" as torn checklist slip, Part divider sheet at each Part's first chapter); replace or typeset the foot cover; captions 12-13px serif italic, one field order at every width; a real metal staple and a translucent tissue; dark sheets as carbon paper; a tear-off page turn without the hard band; record 60fps clips of the motion; remake the title photos (PROMPTS-V2.md).
+
+## Round 14 (2026-12-16): open-source quality pass + the owner's grids (FIX-LOG rows 57–58)
+- Ink: perfect-freehand tapered outlines for every pen mark (underlines, ring, oval, arrow, 5 head doodles, tickbox, quotes, here-arrow); the "*-" doodle lost its dash.
+- Role sheets: canary story copy; ledger decoder; torn Try-this slip with the pen's ticked box; Part divider tabs (8).
+- Dark: carbon-paper sheets (procedural sheen + rubbed marks), not on the safety page.
+- Captions: serif italic, one order at every width. Steel staple. Real clip + inked postmark from the owner's asset grid.
+- Title images: grids 1, 3–10 (73 chapters) cut on the gutters and upscaled with EDSR; grid 2 (chapters 10–18) rejected, redo requested.
