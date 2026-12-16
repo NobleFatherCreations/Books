@@ -107,6 +107,7 @@
   /* ---------- Introduction film: full screen, silent, slowly zooms out, then dissolves into the homepage. Skippable; never on reload, back, a #link, Save-Data or reduced motion. ---------- */
   { const el = $('#intro'); if (el && root.classList.contains('has-intro')) {
       const v = $('#intro-video', el), skip = $('.intro-skip', el), others = [...document.body.children].filter(c => c !== el && c.tagName !== 'SCRIPT'); let done = false, started = false;
+      v.preload = 'auto'; v.load();   // the film is fetched only when it will play
       if (window.gsap) gsap.globalTimeline.pause();   // the page's own entrance waits until the film has gone
       others.forEach(c => { c.inert = true; }); skip.focus({ preventScroll: true });
       const finish = () => { if (done) return; done = true; if (window.gsap) gsap.globalTimeline.resume(); others.forEach(c => { c.inert = false; }); el.classList.add('is-out');
@@ -194,6 +195,7 @@
   $$('.shelf .books').forEach(ul => ul.addEventListener('scrollend', () => { if (ul.scrollWidth > ul.clientWidth + 4) { buzz(4); snd.play('tick'); } }));
 
 
+  { const mt = $('#menu-top'), seal = $('.nf-seal'); if (mt && seal) mt.addEventListener('click', () => seal.click()); }
   // the opening cover montage sits exactly over the door tiles, wherever the text above them ends
   { const deck = $('.deck'), grid = $('.door-grid'); if (deck && grid) { const fit = () => { const p = deck.offsetParent || deck.parentElement; deck.style.top = Math.round(grid.getBoundingClientRect().top - p.getBoundingClientRect().top) + 'px'; }; fit(); addEventListener('resize', fit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit); } }
 
@@ -662,10 +664,6 @@
       // the title strip drifts in once on arrival (4 s, then it follows the scroll)
       gsap.from('.ribbon-track', { x: 220, duration: 4, ease: 'power2.out' });
       // shelf books arrive one at a time, once; hidden before the first paint of the shelf so they never blink
-      gsap.set('.shelf .bk, .door .bk', { opacity: 0, y: 28, rotate: -1.5 });
-      ScrollTrigger.batch('.shelf .bk, .door .bk', { start: 'top 92%', once: true,
-        onEnter: els => { gsap.to(els, { opacity: 1, y: 0, rotate: 0, duration: .6, stagger: .08, ease: 'power3.out', overwrite: true });
-          gsap.fromTo(els.map(e => $('.glint', e)), { xPercent: -130 }, { xPercent: 130, duration: 1.1, stagger: .08, ease: 'power2.inOut', delay: .35 }); } });
       // section headings and ledes rise once as each section arrives (opacity and transform only; nothing is hidden until it is about to play)
       ScrollTrigger.batch('main h2:not(.h1), .sec .lede, .sec>.wrap>.muted, .sec .blurb', { start: 'top 90%', once: true,
         onEnter: els => gsap.from(els, { y: 24, opacity: 0, duration: .6, stagger: .08, ease: 'power3.out', clearProps: 'transform,opacity' }) });
@@ -673,10 +671,6 @@
       ScrollTrigger.create({ trigger: '#reel-track', start: 'top 88%', once: true, onEnter: () => {
         const vis = $$('#reel-track>li').filter(li => !li.hidden && li.getBoundingClientRect().left < innerWidth).slice(0, 8);
         gsap.from(vis, { y: 30, opacity: 0, duration: .6, stagger: .06, ease: 'power3.out', clearProps: 'translate,opacity', overwrite: false }); } });
-    }
-    if (entrance) {
-      const onFocus = e => { const bk = e.target.closest && e.target.closest('.shelf .bk, .door .bk'); if (bk) gsap.to(bk, { opacity: 1, y: 0, rotate: 0, duration: .2, overwrite: true }); };
-      document.addEventListener('focusin', onFocus); cleanups.push(() => document.removeEventListener('focusin', onFocus));
     }
     if (motion) {
       const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -834,7 +828,7 @@
     return () => cleanups.forEach(f => f());
   });
   rebuild = () => { mm.revert(); mm = gsap.matchMedia(); build(); };
-  requestAnimationFrame(() => setTimeout(build, 0));   // the first paint (headline, doors, dock) never waits for the scroll choreography
+  requestAnimationFrame(() => { let ran = false; const go = () => { if (!ran) { ran = true; build(); } }; if (document.fonts && document.fonts.ready) { document.fonts.ready.then(go); setTimeout(go, 1500); } else go(); });   // the first paint (headline, doors, dock) never waits for the scroll choreography
 
   /* ---------- v20: Atmosphere, Calm, dock, library filter, seal sheet, cinema, sheen (nothing saved: no storage, no cookies) ---------- */
   const live = document.createElement('p'); live.className = 'vh'; live.setAttribute('role', 'status'); document.body.appendChild(live);

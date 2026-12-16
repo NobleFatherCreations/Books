@@ -216,7 +216,7 @@ def main():
                         "t": [[t["title"], t["file"], round(t["duration"]), [sh["id"] for sh in MUSIC["shelves"]].index(t["shelf"])] for t in MUSIC["tracks"]]}}
     if not show_music:
         del client["songs"]
-    nav = [("books", "#library", "Books"), ("decoder", "/playbook", "Pattern Decoder"), ("root", "/shadowroot", "The Root"), ("music", "#music", "Music"), ("art", "/portals", "Portals"), ("nfc", "#guide", "NFC guide")]
+    nav = [("books", "#library", "Books"), ("decoder", "/playbook", "Pattern Decoder"), ("root", "/shadowroot", "The Root"), ("music", "#music", "Music"), ("portals", "/portals", "Portals"), ("nfc", "#guide", "NFC guide")]
     if not show_music:
         nav = [x for x in nav if x[0] != "music"]
     music_sec = f"""<section class="sec music" id="music" data-nav="music"><div class="wrap"><div class="music-head"><div><h2>The Listening Room</h2><p class="muted" style="margin-top:16px">Songs written and produced by Shae: call-outs, love songs, festival anthems.</p></div>
@@ -246,6 +246,7 @@ def main():
     body = f"""<a class="skip" href="#main">Skip to the books</a>
 <header class="top"><div class="wrap"><a class="brand" href="/">Noble Father</a>
 <nav class="nav" aria-label="Sections"><span class="pill" aria-hidden="true"></span>{navhtml}</nav>
+<button class="ico menu-top" id="menu-top" type="button" aria-label="Open the menu" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="ico-w">Menu</span></button>
 <button class="ico calm-top" id="calm-top" type="button" aria-pressed="false" aria-label="Calm mode: stop all movement and sound" title="Calm mode: stops all movement and sound"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c3-5 7-5 10 0s7 5 10 0"/></svg><span class="ico-w">Calm</span></button>
 <button class="ico med-top" id="med-top" type="button" aria-pressed="false" aria-label="Play the guided meditation" title="Guided meditation (plays only when you press it)"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="mi-play" d="M7 4.5v15l12-7.5z"/><g class="mi-pause"><path d="M8 5v14M16 5v14"/></g></svg><span class="ico-w">Meditate</span></button>
 </div><span class="progress" aria-hidden="true"><i></i></span></header>
@@ -254,7 +255,7 @@ def main():
 <main id="main">
 <section class="doors" id="welcome" aria-labelledby="welcome-title"><span class="anchor" id="top"></span><div class="wrap">
 <div class="doors-head"><p class="eyebrow">Shae Stovell</p><h1 id="welcome-title">Noble Father Creations</h1><p class="tagline">Worn in the light. <span>Alive in the dark.</span></p><div class="notice" id="notice"><p class="notice-line" id="notice-line">Every book here is free. You owe us nothing. Read at your own pace.</p><button class="notice-btn" id="notice-btn" type="button" tabindex="-1" aria-hidden="true">Notice what changed</button><p class="notice-note" id="notice-note" aria-live="polite" hidden></p></div><p class="doors-cta"><a class="btn solid" href="#start-here">Start here</a></p></div>
-<div class="med" id="med" role="group" aria-labelledby="med-k"><div class="med-t"><p class="med-k" id="med-k">Guided meditation · about ten minutes</p><p class="med-s">Ease in. Press play, then browse, read and scroll while a calm voice guides you.</p></div><button class="med-go" id="med-go" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="mi-play" d="M7 4.5v15l12-7.5z"/><g class="mi-pause"><path d="M8 5v14M16 5v14"/></g></svg><span class="med-l">Click here</span></button><span class="med-bar" aria-hidden="true"><i></i></span></div>
+<div class="med" id="med" role="group" aria-labelledby="med-k"><div class="med-t"><p class="med-k" id="med-k">Guided meditation · about ten minutes</p><p class="med-s">Ease in. Press play, then browse, read and scroll while a calm voice guides you.</p></div><button class="med-go" id="med-go" type="button" aria-pressed="false" aria-label="Play the guided meditation, about ten minutes"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="mi-play" d="M7 4.5v15l12-7.5z"/><g class="mi-pause"><path d="M8 5v14M16 5v14"/></g></svg><span class="med-l">Click here</span></button><span class="med-bar" aria-hidden="true"><i></i></span></div>
 <nav class="door-grid" aria-label="Where to go">{door_tiles}</nav>
 <div class="deck" aria-hidden="true">{deck}</div></div></section>
 <section class="hero" id="start-here" data-nav="books"><div class="wrap"><div>
@@ -355,7 +356,7 @@ def main():
 <style>{fontcss}{(SRC / "home.css").read_text()}</style>
 <style id="nf-chrome-css">{chrome_css}</style>
 </head><body>
-<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Introduction film. It is silent and lasts nine seconds."><div class="intro-bg"></div><video class="intro-v" id="intro-video" muted playsinline preload="auto" poster="/media/v18/intro-film-poster.webp" aria-hidden="true" tabindex="-1"><source src="/media/v18/intro-film.mp4" type="video/mp4"></video><a class="intro-leave" href="https://www.google.com/search?q=weather" data-leave>Leave now</a><button class="intro-skip" type="button">Skip intro</button></div>
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Introduction film. It is silent and lasts nine seconds."><div class="intro-bg"></div><video class="intro-v" id="intro-video" muted playsinline preload="none" poster="/media/v18/intro-film-poster.webp" aria-hidden="true" tabindex="-1"><source src="/media/v18/intro-film.mp4" type="video/mp4"></video><a class="intro-leave" href="https://www.google.com/search?q=weather" data-leave>Leave now</a><button class="intro-skip" type="button">Skip intro</button></div>
 {body}
 <script type="application/json" id="home-data">{json.dumps(client, ensure_ascii=False).replace("</", "<\\/")}</script>
 <script defer src="{gs_url}"></script>

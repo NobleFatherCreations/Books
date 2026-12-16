@@ -1344,3 +1344,9 @@ html[data-theme=parchment] .dt-gets li{background:#f4ecd8aa;color:#2a2119}html[d
 .reel-nav:active{transform:scale(.92)}
 .calm-top[aria-pressed=true]{color:var(--paper);border-color:var(--brass-hi);background:color-mix(in srgb,var(--brass) 18%,transparent)}
 .calm-top svg{width:18px;height:18px}
+
+/* menu button: phones only (the five links are hidden there) */
+.menu-top{display:none}
+@media (max-width:900px){.menu-top{display:inline-flex}.menu-top svg{width:18px;height:18px}.ico-w{display:none}}
+/* targets of at least 44px for inline links in the safety notes and footer */
+footer a[href^="tel:"],footer a[href^="sms:"],footer a[href^="mailto:"]{display:inline-block;min-height:44px;line-height:44px;padding:0 6px;margin:0 -6px}
