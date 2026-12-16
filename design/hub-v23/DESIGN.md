@@ -30,3 +30,14 @@ Would a generic model land here for "free books on manipulation, dark site"? It 
 - The Listening Room returns to the hub (directive lists #music; it was hidden on 13 Dec).
 - "Read Chapter One" is written "Read the first entry" (project rule: never "chapters").
 - No pendant prices exist in the repo; the page makes no price claim.
+
+## Decisions log (2026-12-16, after the owner said: decide with the skills, do not ask)
+Each line = skill, what it decided, so nothing is "I asked the owner".
+- **Direction (design-director N4 + impeccable critique, blind critic A):** comps A/B/C scored 26/26/28 of 32 and the critic said only the "name the thing" idea could not belong to another product. Chosen: the lit shelf (kept shelf physics) WITH the pattern name as the headline. Flat-colour comps dropped.
+- **visual-art-director:** one lead idea (lamp on one book, its pattern name as the headline), one signature move (cover lifts off the shelf into the reader), one accent role: none invented; colour comes from the covers; coral only for exit and crisis. Materiality in CSS: grain, vignette, plank edge light, contact shadow and floor reflection. No stock imagery.
+- **behavioral-ux-architect:** max three primary choices at the first screen (Start here, a quiet minute, the shelf); Leave now always visible; the lamp moves slowly and never faster than one book per 6 s; nothing urgent.
+- **typography-editorial-craft:** Newsreader (display, reading) + Bricolage Grotesque (interface). Self-hosted subset woff2 from /f/, font-display swap, fallback metrics set with size-adjust/ascent/descent override, clamp() display scale, text-wrap balance, tabular-nums for counts, display tracking -0.035em (apple-design: tracking shrinks as size grows).
+- **a11y-trauma-guardian:** targets 48px; AA on all three atmospheres (dark default, light, Calm); Esc and the Leave now button both call location.replace('https://google.com'); no cookie/localStorage; forced-colors gets real borders; Calm mode removes grain, glow, motion.
+- **motion-audit + emil-design-eng + apple-design:** easing --ease-out cubic-bezier(.23,1,.32,1); transitions (interruptible) not keyframes for lamp and hover; press scale .97 at 120ms; lamp in 250ms, out 1600ms (asymmetric); cover flight uses WAAPI from the live on-screen rect, cancellable by Esc (interruptible); transform and opacity only; no animation on keyboard-initiated actions beyond the focus ring; hover effects gated by (hover:hover) and (pointer:fine); reduced motion = cross-fade and no flight.
+- **conversion-sanctuary-architect:** everything says free; support (Venmo, Cash App) once, after the books, never a banner; no scarcity or streaks; each book panel ends in "Next book" and the matching tool.
+- **Open flags for the owner (cannot be settled by a skill):** which pattern name belongs to which book on the lamp (placeholder pairing unconfirmed), and the new hero sentence.

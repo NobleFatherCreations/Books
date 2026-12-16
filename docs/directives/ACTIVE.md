@@ -83,3 +83,11 @@ While your active design skills have total creative authority over the aesthetic
 ## Owner order repeated, 2026-12-16 (after the three comps were sent)
 "You will use each skill to its highest capability.  You will never again cut corners in any way"
 Session note: three phone comps (design/hub-v23/comps/sheet.png) sent; the owner's pick question was not answered yet. Skills actually invoked via the Skill tool this turn: visual-art-director, behavioral-ux-architect, impeccable (critique run as two isolated sub-agents, A then B).
+
+## Owner order, 2026-12-16 (verbatim)
+"Don't build anything until you have decided in a full .01% website design scheme with all details listed and audited against generic slop or anything where the scheme wouldn't be an award winner"
+Status at saving: build stopped; hub/ outputs restored to HEAD; the drafted home.css/home.js/build_home.py are unbuilt drafts and do not count as the scheme.
+
+## Owner order, 2026-12-16 (verbatim)
+"I expect every advanced design technique animation, ui , high end design fonts and backrounds, effects, to be listed so that you can clearly see and prove and audit against what the top websites in the world and award winners would compare against"
+Status at saving: decisions for all 56 catalogue categories written to design/hub-v23/technique-decisions.py; coverage script and matrix next. No building.
