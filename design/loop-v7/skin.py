@@ -653,6 +653,11 @@ main>article.first>p:first-of-type::first-letter{float:left;font:600 4.25em/.82 
 /* reader's display controls: a spring-loaded switch, nothing stored */
 .dspl{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0;padding:0;border:0}
 .bar .home{min-height:44px}
+footer p a{display:inline-block;min-width:44px;text-align:center;padding:14px 3px;margin:-14px 0}
+a.tel{display:inline-flex!important;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin:-10px 0!important;padding:0 3px!important}
+.by a{display:inline-block;padding:11px 0;margin:-11px 0}
+@media (hover:hover) and (pointer:fine){.bar .home:hover{color:var(--mach)}.bar a.b:hover{background:color-mix(in srgb,var(--mach) 14%,transparent)}
+.disc:hover,.mode button:hover{border-color:var(--human)!important;color:var(--human)!important}}
 .dsp{margin:0 0 20px}.hero-l>.dsp{max-width:22rem}
 .sw{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 10px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--fg);
 font:600 .9375rem/1 var(--body);cursor:pointer;transition:border-color .2s ease,transform .35s var(--ease-spring)}
