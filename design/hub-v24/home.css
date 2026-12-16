@@ -299,3 +299,34 @@ footer a,.legal a,.ab-social a{display:inline-flex;align-items:center;min-height
 .legal a{display:inline;min-height:0;padding-block:12px}
 .legal{line-height:2.4}
 footer{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+
+/* ===== round 3: backgrounds you can actually see, both modes ===== */
+body{background:linear-gradient(180deg,#FFFBF0 0,#F6E7C4 7%,#F7F1E3 15%,#E4EEE6 30%,#F4ECD8 46%,#F1DDB4 58%,#F7F1E3 70%,#EBD9B8 84%,#F3EBDB 100%)}
+html[data-theme=night] body{background:linear-gradient(180deg,#0B0806 0,#2A1A0B 7%,#15100B 15%,#0C1815 30%,#1B120A 46%,#2E1C0C 58%,#110D09 70%,#25170B 84%,#0B0806 100%)}
+.sec::before{inset:-56px -6%;animation:wash 24s ease-in-out infinite alternate;will-change:transform}
+@keyframes wash{from{transform:translate3d(-2.5%,-1.5%,0) scale(1)}to{transform:translate3d(2.5%,2%,0) scale(1.07)}}
+#books::before{background:radial-gradient(55% 45% at 90% 8%,rgba(212,175,55,.5),transparent 70%),radial-gradient(40% 40% at 6% 60%,rgba(166,124,46,.22),transparent 70%),repeating-linear-gradient(115deg,rgba(166,124,46,.1) 0 1px,transparent 1px 22px)}
+#tools::before{background:radial-gradient(55% 50% at 8% 18%,rgba(45,180,160,.34),transparent 70%),radial-gradient(50% 45% at 94% 88%,rgba(212,175,55,.3),transparent 72%)}
+#workshop::before{background:radial-gradient(42% 55% at 76% 42%,rgba(255,196,96,.6),transparent 70%),radial-gradient(40% 40% at 6% 92%,rgba(166,90,40,.25),transparent 70%)}
+#sources::before{background:repeating-linear-gradient(0deg,rgba(166,124,46,.14) 0 1px,transparent 1px 34px),radial-gradient(50% 60% at 18% 40%,rgba(214,150,110,.34),transparent 70%)}
+.about{position:relative;isolation:isolate}.about::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(70% 60% at 50% 0,rgba(150,100,50,.2),transparent 70%),radial-gradient(60% 50% at 50% 100%,rgba(166,124,46,.22),transparent 70%)}
+html[data-theme=night] #books::before{background:radial-gradient(55% 45% at 90% 8%,rgba(212,175,55,.3),transparent 70%),radial-gradient(40% 40% at 6% 60%,rgba(166,90,40,.28),transparent 70%),repeating-linear-gradient(115deg,rgba(212,175,55,.08) 0 1px,transparent 1px 22px)}
+html[data-theme=night] #tools::before{background:radial-gradient(55% 50% at 8% 18%,rgba(45,212,191,.24),transparent 70%),radial-gradient(50% 45% at 94% 88%,rgba(212,175,55,.2),transparent 72%)}
+html[data-theme=night] #workshop::before{background:radial-gradient(42% 55% at 76% 42%,rgba(255,150,60,.3),transparent 70%),radial-gradient(40% 40% at 6% 92%,rgba(166,90,40,.3),transparent 70%)}
+html[data-theme=night] #sources::before{background:repeating-linear-gradient(0deg,rgba(212,175,55,.09) 0 1px,transparent 1px 34px),radial-gradient(50% 60% at 18% 40%,rgba(214,120,80,.24),transparent 70%)}
+html[data-theme=night] .about::before{background:radial-gradient(70% 60% at 50% 0,rgba(212,175,55,.16),transparent 70%),radial-gradient(60% 50% at 50% 100%,rgba(166,90,40,.22),transparent 70%)}
+/* The Listening Room: a dark teal-dusk band in both modes, with equaliser lines */
+#music{--vel:#0F1A1A;--vel2:#142423;--ink:#F5EFE6;--umb:#CDD9D2;--goldt:#E2BE5E;--card:#16262A;--line:rgba(212,175,55,.5);--hl:rgba(255,226,160,.16);color:var(--ink);padding-block:clamp(48px,7vw,96px);margin-block:clamp(32px,5vw,64px);border-block:1px solid var(--gold);background:linear-gradient(135deg,#0B1514,#12292A 45%,#0F1A22)}
+#music::before{inset:0;-webkit-mask-image:none;mask-image:none;background:radial-gradient(55% 70% at 22% 40%,rgba(45,212,191,.38),transparent 70%),radial-gradient(45% 60% at 90% 80%,rgba(212,175,55,.26),transparent 70%),repeating-linear-gradient(90deg,rgba(45,212,191,.12) 0 2px,transparent 2px 16px);animation:wash 18s ease-in-out infinite alternate}
+#music .btn{background:transparent;color:var(--ink);border-color:var(--gold2)}#music .play{background:var(--gold2);color:#14100D;border-color:var(--gold2)}
+/* sections that follow keep breathing room; page ending */
+.faq{margin-top:clamp(48px,6vw,88px)}.fb{margin-top:8px}
+/* Leave now: the highest-contrast control in the header */
+.leave{background:var(--ink);color:var(--vel);border-color:var(--ink)}.leave svg{stroke:currentColor}
+/* focus ring in the gold family */
+:focus-visible{outline:3px solid var(--goldt);outline-offset:3px;box-shadow:0 0 0 6px color-mix(in srgb,var(--vel) 80%,transparent)}
+html[data-theme=night] :focus-visible{outline-color:var(--gold2)}
+#music :focus-visible{outline-color:var(--gold2)}
+#grid .shelf>header .ct{margin-top:18px;font:600 .9375rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+@media(prefers-reduced-motion:reduce){.sec::before,#music::before{animation:none}}
+.sec,.about{overflow-x:clip}

@@ -128,7 +128,7 @@ def main():
     PLAY = ic('<path d="M7 4.5v15l12-7.5z"/>')
 
     def roman(n, label):
-        return (f'<div class="rule" role="separator" aria-label="Section {n}: {E(label)}"><i></i><span aria-hidden="true">{n}</span><i></i></div>')
+        return (f'<div class="rule" aria-hidden="true"><i></i><span>{n}</span><i></i></div>')
 
     # ---- hero: three bound books ----
     def book3d(slug, cls):
@@ -144,7 +144,7 @@ def main():
         cards = "".join(
             f'<li data-slug="{b["slug"]}"><a class="card" href="/{b["slug"]}" data-slug="{b["slug"]}"><span class="cv"><span class="spine"></span><img src="{b["img"]}" width="{b["w"]}" height="{b["h"]}" alt="" loading="lazy" decoding="async"></span>'
             f'<b>{E(b["title"])}</b><small>{E(b["line"])}</small></a></li>' for b in order if b["shelf"] == sid)
-        shelves_html += (f'<section class="shelf" data-shelf="{sid}" aria-label="{E(shelf_name[sid])}"><header><h3>{E(shelf_name[sid])}</h3><p>{E(shelf_why[sid])}</p></header>'
+        shelves_html += (f'<section class="shelf" data-shelf="{sid}" aria-label="{E(shelf_name[sid])}"><header><h3>{E(shelf_name[sid])}</h3><p>{E(shelf_why[sid])}</p><span class="ct">{sum(1 for b in order if b["shelf"] == sid)} books</span></header>'
                          f'<ul class="row" role="list">{cards}</ul></section>')
     def article(b):
         paras = [f"<p>{E(x)}</p>" for x in b["about"]]
