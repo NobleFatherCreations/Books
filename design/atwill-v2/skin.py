@@ -644,10 +644,11 @@ html:active-view-transition-type(back)::view-transition-new(root){animation:aw-l
 """
 
 # ---------------------------------------------------------------- the clerk's pen: hand marks in the margin and under the copy
-def _pen(vb, d, col, sw=1.8, stretch=False):
+def _pen(vb, d, col, sw=1.8, stretch=False, d2=None):
     pa = " preserveAspectRatio='none'" if stretch else ''
-    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='{vb}'{pa}><path d='{d}' fill='none' stroke='{col}' "
-           f"stroke-width='{sw}' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/></svg>")
+    st = (f"fill='none' stroke='{col}' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'")
+    extra = f"<path d='{d2}' {st} stroke-width='{sw + 0.9:.1f}'/>" if d2 else ""   # the pen lands heavier, then lifts
+    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='{vb}'{pa}><path d='{d}' {st} stroke-width='{sw}'/>{extra}</svg>")
     return 'url("data:image/svg+xml,' + svg.replace('#', '%23').replace('<', '%3C').replace('>', '%3E') + '")'
 _PEN_SHAPES = {
     "u1": ("0 0 120 14", "M2 9.5C25 6.5 60 9 95 7C106 6.4 113 4.6 118 2.2", 2.3, True),
@@ -659,12 +660,14 @@ _PEN_SHAPES = {
     "arrow": ("0 0 40 30", "M3 5C14 1 27 5 31 15C33 21 31 25 29 27M22.5 21.5L29 27.6L34.5 21", 1.8, False),
 }
 _PEN_INK = {"l": "#1e3bb8", "d": "#ffe27a"}
+_PEN_TAPER = {"u1": "M2 9.5C10 8.4 18 7.8 28 7.5", "u2": "M2 6.5C10 6 18 5.6 27 5.4", "u3": "M7 3.5C2.5 6.5 3.5 10 12 9.6C16 9.4 20 9.2 25 9",
+              "ring": "M23 4.5C17 3.8 12 5.6 8.5 9", "oval": "M34 6C22 7 12 10 7 15"}
 def _pen_vars(t):
-    return ";".join(f"--pen-{k}:{_pen(vb, d, _PEN_INK[t], sw, st)}" for k, (vb, d, sw, st) in _PEN_SHAPES.items())
+    return ";".join(f"--pen-{k}:{_pen(vb, d, _PEN_INK[t], sw, st, _PEN_TAPER.get(k))}" for k, (vb, d, sw, st) in _PEN_SHAPES.items())
 _DOODLES = {  # masks: the colour comes from var(--acc), so both themes and Discreet follow
     1: ("0 0 48 20", "M2 8C14 5 28 9 44 6M7 14C18 12 30 15 40 13"),
     2: ("0 0 48 20", "M12 2L12 18M5 5.5L19 14.5M19 5.5L5 14.5M27 10.5L31 10.5"),
-    3: ("0 0 48 20", "M2 11C14 8 26 12 40 9.5M33 4L41 9.6L34.5 15.5"),
+    3: ("0 0 48 20", "M13 2L15.6 7.8L22 8.3L17.1 12.4L18.6 18.6L13 15.3L7.4 18.6L8.9 12.4L4 8.3L10.4 7.8Z"),
     4: ("0 0 48 20", "M3 10L9 16.5L21 2.5M27 15L40 15"),
     5: ("0 0 48 20", "M2 14C8 4 14 4 12 12C10 18 18 18 22 10C26 2 32 4 30 12C28 18 38 18 46 7"),
 }
@@ -691,9 +694,122 @@ PEN_CSS = (":root{" + _pen_vars("l") + "}@media (prefers-color-scheme:dark){:roo
   + "html:has([data-discreet][aria-pressed=true]) article .aw-sec li>strong:first-child,html:has([data-discreet][aria-pressed=true]) article .blk-summary h2,html:has([data-discreet][aria-pressed=true]) .dv-say .dv-t,html:has([data-discreet][aria-pressed=true]) ul.sort summary::before,html:has([data-discreet][aria-pressed=true]) article .blk-try::before,html:has([data-discreet][aria-pressed=true]) .aw-top>.aw-h{background:none!important}"
   + ".aw-crisis article .aw-sec li>strong:first-child,.aw-crisis .dv-say .dv-t{background:none}.aw-crisis article .aw-sec>h2::before{display:none}"
   + "@media print{article .aw-sec li>strong:first-child,article .blk-summary h2,.dv-say .dv-t,ul.sort summary::before,article .blk-try::before,.aw-top>.aw-h{background:none!important}article .aw-sec>h2::before{display:none}}")
+
+# ---------------------------------------------------------------- round 13 (Gate 3 critic, 16 Dec): 16 changes, see DESIGN-STATE
+_POSTMARK = _pen("0 0 120 60", "M56 30A26 26 0 1 1 4 30A26 26 0 1 1 56 30ZM51 30A21 21 0 1 1 9 30A21 21 0 1 1 51 30Z"
+                 "M30 19L32.6 26.2L40 26.6L34.2 31.2L36.2 38.4L30 34.3L23.8 38.4L25.8 31.2L20 26.6L27.4 26.2Z"
+                 "M62 18C72 14 80 22 90 18S108 14 118 18M62 26C72 22 80 30 90 26S108 22 118 26"
+                 "M62 34C72 30 80 38 90 34S108 30 118 34M62 42C72 38 80 46 90 42S108 38 118 42", "#000", 2.2)
+_TICKBOX = _pen("0 0 48 20", "M3 4.5C8 3.8 13 4.2 17 4.6C17.6 9 17.2 14 17.2 18.4C12.4 18.9 7.4 18.6 3.2 18.4C2.6 13.6 2.9 9 3 4.5ZM6.5 11L10 15.2L22 1.8", "#000", 2.4)
+_QUOTES = _pen("0 0 48 20", "M9 3C4.5 5.5 4 10 6.5 13.5M18 3C13.5 5.5 13 10 15.5 13.5", "#000", 2.6)
+_HERE = _pen("0 0 24 16", "M2 8.5C8 7 14 9 20 7.6M14.5 2.8L21 7.6L15.2 13", "#000", 2.2)
+_CLIP = ("content:'';position:absolute;z-index:2;width:14px;height:40px;border:2.5px solid #8d97b8;border-radius:8px;"
+         "background:linear-gradient(#8d97b8,#8d97b8) 50% 6px/2.5px 22px no-repeat")
+D_ON = "html:has([data-discreet][aria-pressed=true])"
+R13_CSS = (
+  # C2 the three-part set: a white top copy with its canary and pink copies offset underneath every sheet
+  ":root{--cp2:#f7e68c;--cp3:#f4c9d3}"
+  "@media (prefers-color-scheme:light){article .aw-sec,.short,.sky .in,main#text>.wrap>section[id],main#text>.wrap:has(>.lede){"
+  "box-shadow:6px 6px 0 -1px var(--cp2),6px 6px 0 0 rgba(27,39,128,.42),12px 12px 0 -1px var(--cp3),12px 12px 0 0 rgba(27,39,128,.32)}"
+  # C6 + M4: paper fibre inside the sheet; the top edge punched like a pad the sheet was torn from
+  "article .aw-sec,.short{background-image:radial-gradient(circle,var(--bg) 2.5px,transparent 3px),linear-gradient(var(--fg),var(--fg)),linear-gradient(var(--fg),var(--fg)),url(/atwill/art/grain-l.png);"
+  "background-size:14px 14px,100% 5px,100% 1px,256px;background-position:3px -7px,0 0,0 9px,0 0;background-repeat:repeat-x,no-repeat,no-repeat,repeat;background-blend-mode:normal,normal,normal,multiply}"
+  ".sky .in,.aw-card{background-image:url(/atwill/art/grain-l.png);background-size:256px;background-blend-mode:multiply}}"
+  "@media (prefers-color-scheme:dark){article .aw-sec,.short,.sky .in{box-shadow:6px 6px 0 -1px var(--sheet),6px 6px 0 0 var(--canary),12px 12px 0 -1px var(--sheet),12px 12px 0 0 #e9b8c6}"
+  "article .aw-sec,.short{background-image:radial-gradient(circle,var(--bg) 2.5px,transparent 3px),url(/atwill/art/grain-d.png);background-size:14px 14px,256px;background-position:3px -7px,0 0;background-repeat:repeat-x,repeat}"
+  ".sky .in,.aw-card{background-image:url(/atwill/art/grain-d.png);background-size:256px}}"
+  # C5 type: section heads take a real step up; form captions go quiet; the reader's typed question gets the room
+  "article .aw-sec>h2{font-size:clamp(2rem,1.45rem + 2.4vw,3.125rem);line-height:.98}"
+  ".sky .in>:is(.loc,h1,.q,.by)::before,.sky .in>h1::before{font:600 .6875rem/1 var(--sans);letter-spacing:.01em}"
+  ".short .lab{font:600 .75rem/1.2 var(--sans);color:var(--fg2)}"
+  ".sky .in>.q{font-size:clamp(1.25rem,1.02rem + 1vw,1.625rem)!important;line-height:36px!important;"
+  "background:repeating-linear-gradient(transparent 0 35px,var(--line) 35px 36px) 0 24px/100% calc(100% - 24px) no-repeat!important}"
+  # M1 doodles chosen by the section's job: a ticked box over Recall it, pen quote marks over a decoder section
+  f"article .aw-sec:has(.blk-sort)>h2::before{{-webkit-mask:{_TICKBOX} left center/contain no-repeat;mask:{_TICKBOX} left center/contain no-repeat}}"
+  f"article .aw-sec:has(.blk-decoder)>h2::before{{-webkit-mask:{_QUOTES} left center/contain no-repeat;mask:{_QUOTES} left center/contain no-repeat}}"
+  # M2 recall questions on ruled index cards, a small stack, each its own card
+  "ul.sort li{background:var(--sheet) repeating-linear-gradient(transparent 0 23px,rgba(30,59,184,.12) 23px 24px) 0 36px;border:1px solid var(--line)!important;border-top:3px solid var(--acc)!important;"
+  "margin:0 0 12px!important;padding:0 12px;box-shadow:3px 3px 0 -1px var(--cp2),3px 3px 0 0 rgba(27,39,128,.3)}"
+  "@media (prefers-color-scheme:dark){ul.sort li{background-image:repeating-linear-gradient(transparent 0 23px,rgba(255,226,122,.10) 23px 24px);box-shadow:3px 3px 0 -1px var(--sheet),3px 3px 0 0 var(--canary)}}"
+  # C7 recall: the answer sits under a tissue that lifts away
+  "@media (prefers-reduced-motion:no-preference){ul.sort details p{position:relative}"
+  "ul.sort details[open] p::after{content:'';position:absolute;inset:0;background:var(--sheet);box-shadow:0 2px 0 var(--line);pointer-events:none;animation:aw-tissue .34s .05s cubic-bezier(.32,.72,0,1) both}}"
+  "@keyframes aw-tissue{from{opacity:.94}to{opacity:0;transform:translateY(-100%)}}"
+  # C7 + M5: the short answer is stapled to the form and franked, once, as it arrives
+  "main#text>.short{position:relative}"
+  "main#text>.short::before{content:'';position:absolute;z-index:2;top:-7px;left:30px;width:30px;height:9px;border:2.5px solid #8d97b8;border-bottom:0;border-radius:2px 2px 0 0;box-shadow:0 2px 0 rgba(20,26,85,.25)}"
+  f"main#text>.short::after{{content:'';position:absolute;top:-22px;right:14px;width:118px;height:59px;background:var(--acc);opacity:.5;transform:rotate(-9deg);pointer-events:none;"
+  f"-webkit-mask:{_POSTMARK} center/contain no-repeat;mask:{_POSTMARK} center/contain no-repeat}}"
+  "@media (prefers-reduced-motion:no-preference){main#text>.short::after{animation:aw-frank .24s .35s cubic-bezier(.23,1,.32,1) both}}"
+  "@keyframes aw-frank{from{opacity:0;transform:rotate(-9deg) scale(1.3)}}"
+  ".aw-crisis main#text>.short::after,.aw-crisis main#text>.short::before{display:none}"
+  # C7 pen draws on, once, as a list reaches you (JS adds .aw-ink only when motion is welcome)
+  ".aw-ink article .aw-sec li>strong:first-child{background-size:0 .62em;transition:background-size .55s cubic-bezier(.23,1,.32,1)}"
+  ".aw-ink article .aw-sec li:nth-child(2)>strong:first-child{transition-delay:.08s}.aw-ink article .aw-sec li:nth-child(3)>strong:first-child{transition-delay:.16s}"
+  ".aw-ink article .aw-sec li:nth-child(n+4)>strong:first-child{transition-delay:.24s}"
+  ".aw-ink article .aw-sec li>strong.aw-inked{background-size:100% .62em}"
+  # M6 phone and tablet head: the print sits beside the meta, so the short answer reaches the first screen
+  "@media (max-width:1099px){.sky .in:has(>.aw-exhibit){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,44%);column-gap:16px;align-items:start}"
+  ".sky .in:has(>.aw-exhibit)>*{grid-column:1 / -1}"
+  ".sky .in:has(>.aw-exhibit)>.aw-exhibit{grid-column:2;grid-row:4 / span 2;margin:16px 2px 8px;padding:6px 6px 16px}"
+  ".sky .in:has(>.aw-exhibit)>.aw-exhibit::before{top:-12px;height:32px}"
+  ".sky .in:has(>.aw-exhibit)>.by{grid-column:1;grid-row:4}.sky .in:has(>.aw-exhibit)>.hrow{grid-column:1;grid-row:5}"
+  ".sky .in:has(>.aw-exhibit)>.hrow:has(details[open]){grid-column:1 / -1;grid-row:6}}"
+  # C3 desktop: the empty right of the desk becomes a margin card (stamp, where you are, the routing slip)
+  ".aw-margin{display:none}"
+  "@media (min-width:1100px){main#text:has(>.aw-margin){position:relative}"
+  ".aw-margin{display:block;position:absolute;top:0;right:0;bottom:0;width:18rem}"
+  "html:has(.aw-margin) .sky .in>.hrow{display:none}"
+  ".aw-card{position:sticky;top:24px;background-color:var(--sheet);border:1px solid var(--line);border-top:4px solid var(--fg);padding:16px 18px 14px;"
+  "box-shadow:5px 5px 0 -1px var(--cp2),5px 5px 0 0 rgba(27,39,128,.38)}"
+  ".aw-stamp{display:inline-block;margin:2px 0 14px;padding:6px 10px;border:2px solid var(--acc);outline:1px solid var(--acc);outline-offset:2px;color:var(--acc);font:800 .8125rem/1.3 var(--sans);transform:rotate(-2.5deg)}"
+  ".aw-stamp b{display:block;font:900 1.125rem/1.1 var(--disp)}"
+  ".aw-margin ol{list-style:none;margin:0;padding:0}.aw-margin ol li{margin:0;border-bottom:1px solid var(--line)}"
+  ".aw-margin ol a{position:relative;display:flex;align-items:center;min-height:44px;padding:4px 0 4px 28px;color:var(--fg);text-decoration:none;background:none;font:600 .875rem/1.3 var(--sans)}"
+  f".aw-margin ol a[aria-current]{{color:var(--acc)}}.aw-margin ol a[aria-current]::before{{content:'';position:absolute;left:0;top:50%;width:22px;height:15px;margin-top:-8px;background:var(--acc);-webkit-mask:{_HERE} center/contain no-repeat;mask:{_HERE} center/contain no-repeat}}"
+  ".aw-route{margin:14px 0 0;padding:12px 0 0;border-top:2px dashed var(--line)}.aw-route a{display:block;min-height:44px;color:var(--fg);text-decoration:none;background:none;font:900 1.125rem/1.15 var(--disp)}"
+  ".aw-route a small{display:block;font:italic 400 .875rem/1.3 var(--body);color:var(--fg2);margin-bottom:4px}"
+  "@media (hover:hover) and (pointer:fine){.aw-margin ol a:hover,.aw-route a:hover{color:var(--acc)}}}"
+  "@media (prefers-color-scheme:dark){.aw-card{box-shadow:5px 5px 0 -1px var(--sheet),5px 5px 0 0 var(--canary);border-top-color:var(--canary)}}"
+  # C4 contents: each Part is a folder in the drawer, its tab standing up at its own place
+  ".path>li[id]{position:relative;margin-top:64px!important;background-color:var(--stock)!important;border:1px solid rgba(27,39,128,.45)!important;padding:12px 10px 10px!important;"
+  "box-shadow:0 3px 0 -1px rgba(27,39,128,.18),0 8px 14px -10px rgba(20,26,85,.5)!important}"
+  "@media (prefers-color-scheme:light){.path>li[id]{background-image:url(/atwill/art/grain-l.png)!important;background-size:256px!important;background-blend-mode:multiply}}"
+  "@media (prefers-color-scheme:dark){.path>li[id]{background-color:var(--sheet)!important;background-image:none!important;border:2px solid var(--stock)!important}}"
+  ".path>li[id]>h3{position:absolute;top:1px;left:var(--tk,0px);transform:translateY(-100%);max-width:calc(100% - var(--tk,0px));background:var(--stock);color:#1b2780;"
+  "border:1px solid rgba(27,39,128,.45);border-bottom:0;border-radius:9px 9px 0 0;padding:10px 16px 8px}"
+  ".path>li[id]:nth-child(4n+2){--tk:min(12%,96px)}.path>li[id]:nth-child(4n+3){--tk:min(24%,192px)}.path>li[id]:nth-child(4n){--tk:min(36%,288px)}"
+  ".path>li[id]>ol{background:var(--sheet);border:1px solid rgba(27,39,128,.3);padding:2px 14px;box-shadow:3px 3px 0 -1px var(--cp2),3px 3px 0 0 rgba(27,39,128,.3)}"
+  "@media (prefers-color-scheme:dark){.path>li[id]>ol{box-shadow:3px 3px 0 -1px var(--sheet),3px 3px 0 0 var(--stock)}}"
+  # C8 the 988 call and text lines look different: a handset and a message
+  ".callnow a::before{content:'';flex:none;width:22px;height:22px;background:currentColor;%M_PHONE%}"
+  ".callnow a[href^='sms:']::before{%M_MSG%}"
+  # C8 index on a phone: the hero gives back room so the danger line reaches the first screen
+  "@media (max-width:519px){.hero{min-height:0}.plate-hero img{height:200px!important;object-fit:cover}.lead{display:flex;flex-direction:column}.lead .safe{order:-1;margin-bottom:20px}}"
+  # M3 the cover at the foot of the index is a print clipped to the desk like every title photo
+  ".aw-held{position:relative;display:block;width:fit-content}"
+  ".cover-foot .aw-held img{padding:7px 7px 18px;background:#fffef8;box-shadow:0 1px 0 rgba(27,39,128,.25),0 8px 16px -6px rgba(20,26,85,.45)!important;transform:rotate(-1.6deg)}"
+  f".aw-held::before{{{_CLIP};top:-14px;right:22%}}"
+  "@media (prefers-color-scheme:dark){.cover-foot .aw-held img{background:#f4ecd0;box-shadow:0 8px 18px -6px rgba(0,0,20,.8)!important}}"
+  # M8 the next chapter's card is already on that chapter's paper
+  "@media (prefers-color-scheme:light){.next a[style]{background:var(--ns)}}@media (prefers-color-scheme:dark){.next a[style]{box-shadow:inset 6px 0 0 var(--ns)}}"
+  # M7 Escape once: say what the second press does
+  ".aw-esc{position:fixed;left:12px;bottom:92px;z-index:60;margin:0;padding:8px 12px;background:var(--leave);color:#fff;font:650 .9375rem/1.2 var(--sans);box-shadow:3px 3px 0 var(--fg)}.aw-esc:empty{display:none}"
+  # Discreet and print: plain, no stamp, no staple, no folders, the head's own contents link back
+  f"{D_ON} :is(main#text>.short)::before,{D_ON} main#text>.short::after,{D_ON} .aw-held::before,{D_ON} .aw-margin,{D_ON} .aw-esc{{display:none!important}}"
+  f"{D_ON} .sky .in>.hrow{{display:block!important}}{D_ON} ul.sort li{{background:none!important;box-shadow:none!important;border:0!important;border-bottom:1px solid var(--line)!important}}"
+  f"{D_ON} .path>li[id]>h3{{position:static;transform:none;background:none;border:0;color:var(--fg);padding:0 0 10px}}{D_ON} .path>li[id]>ol{{background:none;border:0;box-shadow:none}}"
+  f"{D_ON} .next a{{background:var(--sheet)!important;box-shadow:none!important}}{D_ON} .cover-foot .aw-held img{{transform:none;padding:0;background:none;box-shadow:none!important}}"
+  f"{D_ON} :is(article .aw-sec,.short,.sky .in){{background-image:none!important}}"
+  "@media print{.aw-margin,.aw-esc,main#text>.short::after,main#text>.short::before,.aw-held::before{display:none!important}.path>li[id]>h3{position:static;transform:none}"
+  ".sky .in>.hrow{display:block!important}ul.sort li{box-shadow:none!important;background:none!important}}"
+)
+
 _ICON_URLS = {"search": _mask_svg(_SEARCH), "copy": ico("copy"), "printer": ico("printer"), "signpost": ico("signpost"),
-              "list": _mask_svg(_LIST), "layers": _mask_svg(_LAYERS), "life": _mask_svg(_LIFE), "x": _mask_svg(_X)}
-CSS = (CSS + COVER_CSS + PEN_CSS).replace("%LIGHT%", _vars(LIGHT) + ";" + ";".join(f"--m-{k}:{v}" for k, v in _ICON_URLS.items())) \
+              "list": _mask_svg(_LIST), "layers": _mask_svg(_LAYERS), "life": _mask_svg(_LIFE), "x": _mask_svg(_X),
+              "phone": _mask_svg('<path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>'),
+              "msg": _mask_svg('<path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/><path d="M7 9h10M7 13h6"/>')}
+CSS = (CSS + COVER_CSS + PEN_CSS + R13_CSS).replace("%LIGHT%", _vars(LIGHT) + ";" + ";".join(f"--m-{k}:{v}" for k, v in _ICON_URLS.items())) \
     .replace("%DARK%", _vars(DARK)).replace("%I_CHECK%", ico("check", "#ffffff"))
 for _k in _ICON_URLS:
     CSS = CSS.replace(f"%M_{_k.upper()}%", f"-webkit-mask:var(--m-{_k}) center/contain no-repeat;mask:var(--m-{_k}) center/contain no-repeat;")
@@ -794,6 +910,22 @@ function vq(v){if(v&&v.ready)v.ready.catch(function(){})}
 addEventListener('pageswap',function(e){vq(e.viewTransition);if(e.viewTransition&&document.querySelector('[data-discreet][aria-pressed=true]'))e.viewTransition.skipTransition()});
 addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;vq(v);if(document.body.classList.contains('aw-crisis')||matchMedia('(prefers-reduced-motion: reduce)').matches){v.skipTransition();return}
 try{var a=navigation.activation;if(a&&a.navigationType==='traverse'&&a.from&&a.entry&&a.entry.index<a.from.index)v.types.add('back')}catch(x){}});
+</script><script>
+/* round 13: the pen draws each lead-in underline once as its list reaches you; the margin card marks where you are;
+   one Escape says what the second one does. Nothing is stored. */
+(function(){var D=document,H=D.documentElement;
+if(!(D.body&&D.body.classList.contains('aw-crisis'))&&'IntersectionObserver' in window&&matchMedia('(prefers-reduced-motion: no-preference)').matches){
+ var L=D.querySelectorAll('article .aw-sec li>strong:first-child');
+ if(L.length){H.classList.add('aw-ink');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('aw-inked');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});L.forEach(function(x){io.observe(x)})}}
+var M=D.querySelector('.aw-margin');
+if(M&&'IntersectionObserver' in window){var links={};M.querySelectorAll('ol a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+ var cur=null,sp=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=links[e.target.id];if(!a||a===cur)return;if(cur)cur.removeAttribute('aria-current');a.setAttribute('aria-current','location');cur=a})},{rootMargin:'0px 0px -72% 0px'});
+ D.querySelectorAll('article h2[id]').forEach(function(h){if(links[h.id])sp.observe(h)})}
+var ek=0;D.addEventListener('keydown',function(e){if(e.key!=='Escape'||D.querySelector('.nf-open,[data-nf-open]'))return;var n=Date.now();if(n-ek<1500){ek=0;return}ek=n;
+ if(D.querySelector('[data-discreet][aria-pressed=true]'))return;
+ var t=D.querySelector('.aw-esc');if(!t){t=D.createElement('p');t.className='aw-esc';t.setAttribute('role','status');D.body.appendChild(t)}
+ t.textContent='Press Escape again to leave';clearTimeout(t._h);t._h=setTimeout(function(){t.textContent=''},1500)});
+})();
 </script>"""
 
 # ---------------------------------------------------------------- hooks the engine calls (scripts/book/build_book.py)
@@ -927,6 +1059,25 @@ def POST(kind, slug, h):
     if kind == "chapter" and slug not in CRISIS:
         h = _sheets(h)
     # the interlude plate at the end of a chapter (none on the safety page)
+    # round 13 (M3): the cover at the foot of the index is held by a clip, like the title prints
+    h = re.sub(r'(<div class="cover-foot">)(<img [^>]*>)', r'\1<span class="aw-held">\2</span>', h, count=1)
+    # round 13 (M8): each Next card is printed on the paper of the chapter it leads to
+    def _ns(m):
+        p2 = CH[m.group(1)]["part"] if m.group(1) in CH else None
+        return m.group(0) if p2 not in STOCK_NAME else f'<a href="/atwill/{m.group(1)}" style="--ns:{STOCK[p2]}"><small>'
+    h = re.sub(r'(?s)(<[a-z]+ class="next".*?</ul>)', lambda blk: re.sub(r'<a href="/atwill/([a-z0-9-]+)"><small>', _ns, blk.group(1)), h, count=1)
+    # round 13 (C3): on a desk-wide screen the head's contents move to a margin card: a stamp, where you are, the routing slip
+    if kind == "chapter" and slug not in CRISIS:
+        loc = re.search(r'<p class="loc">(.*?)</p>', h, flags=re.S)
+        otp = re.search(r'<details class="otp"><summary>On this page</summary><ol>(.*?)</ol></details>', h, flags=re.S)
+        nx = re.search(r'<[a-z]+ class="next".*?<li>(<a href="[^"]+"[^>]*><small>.*?</a>)</li>', h, flags=re.S)
+        if loc and otp:
+            lt = re.sub(r"<[^>]+>", "", loc.group(1))
+            pn, _, rest = lt.partition(", ")
+            stamp = f'<p class="aw-stamp" aria-hidden="true"><b>{pn}</b>{rest}</p>'
+            route = f'<p class="aw-route">{nx.group(1)}</p>' if nx else ""
+            aside = f'<aside class="aw-margin" aria-label="On this page"><div class="aw-card">{stamp}<ol>{otp.group(1)}</ol>{route}</div></aside>'
+            h = h.replace('<main id="text">', '<main id="text">' + aside, 1)
     # a title that opens on a quotation mark hangs it in the margin, so the letters keep the left edge
     h = re.sub(r'<h1 id="top">“', '<h1 id="top"><span class="aw-hang">“</span>', h, count=1)
     # owner, 16 Dec 2026: every chapter has its own title image, clipped to the form under the question
