@@ -31,7 +31,7 @@ log('errors',errs);await c.close();
 // 5 reduced motion dark
 c=await b.newContext({viewport:{width:390,height:844},colorScheme:'dark',reducedMotion:'reduce'});p=await c.newPage();await p.goto(U);await p.waitForTimeout(300);
 await p.screenshot({path:O+'reduced-dark.png'});
-const l2=p.locator('.aw-lift').first();await l2.scrollIntoViewIfNeeded();await l2.click();await p.waitForTimeout(100);await p.evaluate(()=>scrollBy(0,-250));await p.screenshot({path:O+'reduced-keep.png'});
+const l2=p.locator('.aw-lift').first();await l2.scrollIntoViewIfNeeded();await l2.click();await p.waitForTimeout(450);await p.screenshot({path:O+'reduced-keep.png'});
 log('hidden<0.05 opacity',await p.evaluate(()=>[...document.querySelectorAll('main *')].filter(e=>+getComputedStyle(e).opacity<.05&&e.getBoundingClientRect().height>0).length));
 await c.close();
 // 6 no JS

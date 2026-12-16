@@ -349,3 +349,6 @@ Fixed (FIX-LOG 29-35): chapter head as a printed form with captioned fields and 
 column; cover as a form slip on the desk photo; photos blended onto the desk; carbon copy clears the bar and looks
 carbon; tape off the text; blue ghost; byline 44px; 911 leads, 988 outlined; short-screen stub; Discreet closes tray.
 Checks after: fault PASS, generic PASS, axe clean 6x2, interactions unchanged, targets<44 none, zoom 640x400 no overflow.
+
+## Round 6 (2026-12-16): critic 2 faults
+Critic 2 (fresh): Surprise 7.5, Type 7, Material 8, Motion 7.5; floors pass; not yet 9. Fixed all five faults (FIX-LOG 36-40): header/body edges aligned on desktop, larger cover slip, stronger ghost in both themes, index sections as sheets, reduced-motion keep test corrected. Checks re-run: faults PASS, generic PASS, ledger PASS, interact all ok, axe clean.
