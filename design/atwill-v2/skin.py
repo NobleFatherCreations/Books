@@ -1188,6 +1188,8 @@ def POST(kind, slug, h):
             route = f'<p class="aw-route">{nx.group(1)}</p>' if nx else ""
             aside = f'<aside class="aw-margin" aria-label="On this page"><div class="aw-card">{stamp}<ol>{otp.group(1)}</ol>{route}</div></aside>'
             h = h.replace('<main id="text">', '<main id="text">' + aside, 1)
+    if kind == "index":   # the cover sits in a labelled region, like each chapter's title block (axe "region")
+        h = re.sub(r'<div class="sky hero"(?![^>]*role=)', '<div class="sky hero" role="region" aria-label="Title"', h, count=1)
     if kind == "index":   # round 16: a loose print beside the danger line on a desk-wide screen (decorative)
         h = h.replace('<p class="safe">', '<figure class="aw-loose" aria-hidden="true"><img src="/atwill/art/title-where-are-you-right-now.webp" width="720" height="540" alt="" loading="lazy" decoding="async"></figure><p class="safe">', 1)
     # a title that opens on a quotation mark hangs it in the margin, so the letters keep the left edge
