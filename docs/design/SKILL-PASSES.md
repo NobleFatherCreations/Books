@@ -40,6 +40,8 @@ until the owner caught it from a phone screenshot. Every row below is now mandat
 | 15 | `web-perf` | before owner review | Throttled LCP/CLS per page type; font and image weight; preload choices |
 | 16 | `copy-editing` | before owner review | Every UI word we wrote (labels, statuses, buttons). Book text is frozen. |
 | 17 | `no-ai-slop` | if we wrote prose | Notes, captions, alt text, patch notes. `n/a` only if no new prose. |
+| 18 | `impeccable` (overdrive) | after the owner picks a direction | 2-3 ambitious directions shown to the owner, one built, verified by frames (At Will: the copy set + page turn). Check that shared templates do not override it (`document.getAnimations()`). |
+| 19 | `ui-ux-pro-max` | after 18 | `--domain ux` searches on what was just built (colour-only meaning, back behaviour, reduced motion, focus not obscured); 375px + landscape. Its palette database is generic: do not take colours from it. |
 
 Only #16 and #17 may be `n/a`, and only with a reason. Everything else runs on every book.
 The Gate 3 critic (one agent, Awwwards rubric) comes after all of these, not instead of them.

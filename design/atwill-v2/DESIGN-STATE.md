@@ -286,6 +286,8 @@ from `make-fonts.py`, 16–23 KB each.
 | web-perf | 2026-12-14 | CLS 0.0046 came from the italic question face swapping in late | Preload `awserif-400i`; LCP 0.86–1.51 s, CLS 0–0.002 throttled |
 | copy-editing | 2026-12-14 | UI words only (book text frozen): "Read" was ambiguous next to the text; copy status lacked the next step | "View"; Leave line on the cover; "Copied, with today's date. Paste it into notes on your own phone." |
 | no-ai-slop | 2026-12-14 | n/a: no reader-facing prose written this round (book text frozen; UI labels went through copy-editing) | none |
+| impeccable (overdrive) | 2026-12-16 | Owner pick of 3 directions: a carbonless copy set (each Part on its own copy stock) + one page turn (the sheet is pulled off and the next copy is underneath) | `STOCK` per Part on `<html data-part>`; lamp light, edge falloff, fibre grain; Contents stamps and fanned copies in stock colours; cross-document View Transition `aw-pull`/`aw-lay`, Leave and stub held still |
+| ui-ux-pro-max | 2026-12-16 | UX rules on the new work: colour never the only cue (Part named in "Filed under"), back behaviour (reverse turn on Back), reduced motion (turn skipped in script, since the shared house template re-enables transitions), focus not obscured, 375px + landscape | Reduced-motion skip in `pagereveal`; `.ready` rejection caught; palette search off-topic (podcast/recipe palettes) and not used |
 
 ## Every aspect
 
@@ -352,3 +354,10 @@ Checks after: fault PASS, generic PASS, axe clean 6x2, interactions unchanged, t
 
 ## Round 6 (2026-12-16): critic 2 faults
 Critic 2 (fresh): Surprise 7.5, Type 7, Material 8, Motion 7.5; floors pass; not yet 9. Fixed all five faults (FIX-LOG 36-40): header/body edges aligned on desktop, larger cover slip, stronger ghost in both themes, index sections as sheets, reduced-motion keep test corrected. Checks re-run: faults PASS, generic PASS, ledger PASS, interact all ok, axe clean.
+
+## Round 7 (2026-12-16): overdrive, the copy set and the page turn (owner pick)
+- Ground: flat mustard #ecd987 replaced by a copy set. Light: the desk is the Part's copy stock (I canary #f3e08a, II pink #f4c9d3, III goldenrod #ecc466, IV green #cfe3b8, V blue #c3d8ef, VI buff #ecdcb9, VII orchid #ddcdea, VIII salmon #f3c7ab); ink 7.7:1 or better, links 5.3:1 or better on every stock. Dark: the desk stays ultramarine and the stock shows as the copy edge under each sheet. Phone browser bar (theme-color) follows the stock.
+- Paper: new 256px fibre-and-tooth grain (9K each theme), lamp light at the top, faint edge falloff.
+- Contents: each Part stamp is filled with its stock; each Part sheet has its copy fanned beneath it.
+- Motion: going on, the sheet is pulled off the desk (460ms) and the next copy is already underneath; Back lays it down (440ms). Leave and the stub never move. Skipped in Discreet, onto the safety page, under reduced motion and in Firefox (plain load).
+- Checks: faults, generic, ledger PASS; interact all ok (Leave first and about:blank, storage 0, Discreet plain on a pink page); axe clean; LCP 1.0-1.7s, CLS 0-0.002; 375px and landscape, no overflow; frames read at 150/300ms phone and desktop, both themes.

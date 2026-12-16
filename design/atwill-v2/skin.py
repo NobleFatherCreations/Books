@@ -45,7 +45,7 @@ BOOK = {
 # Direction A, "Copy desk" (owner pick 2026-12-15). Light: the canary copy is the desk, white originals lie on it,
 # everything is typed in carbon-blue ink. Dark: the carbon paper itself (ultramarine) is the desk; the originals are
 # deep-blue inked sheets edged in canary; the ink is warm paper white. Neither theme is an inversion of the other.
-LIGHT = {"bg": "#ecd987", "sheet": "#fffdf4", "fg": "#1b2780", "fg2": "#3d4688", "line": "#b9a65a", "acc": "#1e3bb8",
+LIGHT = {"bg": "#f3e08a", "sheet": "#fffdf4", "fg": "#1b2780", "fg2": "#3d4688", "line": "#b9a65a", "acc": "#1e3bb8",
          "on-acc": "#ffffff", "carbon": "#e3e8fa", "carbon-line": "#b3bfec", "canary": "#f7e68c", "canary-soft": "#fff6c9",
          "on-canary": "#141a55", "ghost": "#97a3e4", "safe": "#b3261e", "safebg": "#fbeceb", "leave": "#b3261e",
          "leave-h": "#921d17", "grey": "#d9d2b0"}
@@ -185,7 +185,6 @@ transition:none!important;font:900 13px/1 var(--sans)!important;letter-spacing:.
 .nf-seal:focus-visible{outline:3px solid var(--acc)!important;outline-offset:2px!important}
 .nf-close{font-size:0!important;min-width:44px!important;min-height:44px!important}.nf-close::before{content:"";display:block;width:20px;height:20px;margin:auto;background:currentColor;%M_X%}
 .nf-veil,.nf-veil.nf-veil-out{opacity:0!important;animation:none!important;transition:none!important}
-::view-transition-old(root),::view-transition-new(root){animation:none!important}
 .prog{height:7px!important;background:var(--bg);box-shadow:0 1px 0 var(--line)}.prog i{display:block;height:4px!important;margin-top:1px}.prog i{background:repeating-linear-gradient(90deg,var(--acc) 0 9px,transparent 9px 13px)!important}
 /* ---------------------------------------------------------------- the head: the top sheet, struck in heavy type */
 .sky{position:relative;background:var(--bg);color:var(--fg);padding:16px 20px 0}
@@ -361,8 +360,7 @@ padding:8px 10px;min-height:44px;width:min(100%,17em);margin:2px 6px 2px 0;verti
 .steps :is(article,.aw-sec)>:not(.aw-sec):not(.blk-summary):not(.blk-try):not(.blk-decoder):not(.blk-warn):not(.blk-sheet):not(blockquote):not(p:has(+blockquote)):not(ul):not(ol):not(.tbl):not(h2:has(+ul,+ol,+.tbl,+blockquote)):not(p:has(a.tel,a[href$="/if-youre-not-safe-at-work"],a[href$="/where-to-check"])),
 .steps details.sources,.steps .plate{display:none}
 /* ---------------------------------------------------------------- the paper: grain on the desk, each section its own sheet */
-html{background:var(--bg) url(/atwill/art/grain-l.png) 0 0/192px}
-@media (prefers-color-scheme:dark){html{background-image:url(/atwill/art/grain-d.png)}}
+html{background-color:var(--bg)}
 body{background:transparent}.sky,.hero,footer{background:transparent}
 body::after{background:linear-gradient(to top,var(--bg) 78%,transparent)}
 article .aw-sec{position:relative;margin:2.75rem -8px 0;padding:8px 16px 22px;background:var(--sheet);border:1px solid var(--line);
@@ -541,6 +539,35 @@ form.find button{min-height:52px;padding:0 20px;border-radius:0;border:2px solid
 @media (max-width:299px){.cover-foot{grid-template-columns:1fr}a.tel{white-space:normal}main,footer{overflow-wrap:anywhere}h1{font-size:2.25rem}.hero h1{font-size:3.5rem}.hero{min-height:0}.plate-hero{position:static;order:2}.plate-hero img{height:auto;aspect-ratio:3/4}.hero .in{padding-top:24px}main :is(h2,h3,.aw-h){overflow-wrap:break-word;hyphens:auto}}
 .path ol a{overflow-wrap:anywhere}
 .cover-foot img{width:clamp(96px,28vw,180px);height:auto;box-shadow:6px 6px 0 var(--canary)}
+/* ---------------------------------------------------------------- the copy set: each Part on its own copy stock */
+:root{--stock:#f3e08a}html[data-part=ii],#part-ii{--stock:#f4c9d3}html[data-part=iii],#part-iii{--stock:#ecc466}html[data-part=iv],#part-iv{--stock:#cfe3b8}html[data-part=v],#part-v{--stock:#c3d8ef}html[data-part=vi],#part-vi{--stock:#ecdcb9}html[data-part=vii],#part-vii{--stock:#ddcdea}html[data-part=viii],#part-viii{--stock:#f3c7ab}
+@media (prefers-color-scheme:light){
+html[data-part]{--bg:var(--stock)}
+html{background-image:radial-gradient(85% 900px at 36% -140px,rgb(255 253 240/.55),rgb(255 253 240/0) 72%),linear-gradient(90deg,rgb(90 60 0/.08),rgb(90 60 0/0) 12%,rgb(90 60 0/0) 88%,rgb(90 60 0/.08)),url(/atwill/art/grain-l.png);background-size:100% 1100px,100% 100%,256px;background-repeat:no-repeat,no-repeat,repeat}
+.path>li{box-shadow:8px 8px 0 -1px #fffdf4,8px 8px 0 0 rgba(27,39,128,.38),20px 18px 0 -1px var(--stock),20px 18px 0 0 rgba(27,39,128,.34)}
+}
+@media (prefers-color-scheme:dark){
+html{background-image:radial-gradient(85% 900px at 36% -140px,rgb(90 120 255/.30),rgb(90 120 255/0) 72%),url(/atwill/art/grain-d.png);background-size:100% 1100px,256px;background-repeat:no-repeat,repeat}
+html[data-part] main,.path>li[id]{--canary:var(--stock)}
+}
+.path h3 small{background:var(--stock);color:#1b2780;border-color:#1b2780}
+html:has([data-discreet][aria-pressed=true]) main,html:has([data-discreet][aria-pressed=true]) .path>li[id]{--canary:inherit;--stock:transparent}
+html:has([data-discreet][aria-pressed=true]) .path h3 small{background:none;color:var(--fg);border-color:var(--line)}
+html:has([data-discreet][aria-pressed=true]) .path>li{box-shadow:none}
+/* the page turn: going on, this sheet is pulled off the desk and the next copy is already underneath */
+@view-transition{navigation:auto}
+.bar .leave{view-transition-name:aw-leave}.stub{view-transition-name:aw-stub}
+html::view-transition-group(root),::view-transition-group(aw-leave),::view-transition-group(aw-stub),::view-transition-new(aw-leave),::view-transition-new(aw-stub){animation:none}
+::view-transition-old(aw-leave),::view-transition-old(aw-stub){display:none}
+html::view-transition-old(root){animation:aw-pull .46s cubic-bezier(.55,0,.8,.2) both;z-index:2;transform-origin:24% 0;filter:drop-shadow(0 18px 22px rgb(10 16 60/.3))}
+html::view-transition-new(root){animation:none;z-index:1}
+@keyframes aw-pull{to{transform:translate(-5%,-104%) rotate(-3.5deg)}}
+html:active-view-transition-type(back)::view-transition-old(root){animation:none;z-index:1;filter:none}
+html:active-view-transition-type(back)::view-transition-new(root){animation:aw-lay .44s cubic-bezier(.23,1,.32,1) both;z-index:2;transform-origin:24% 0;filter:drop-shadow(0 18px 22px rgb(10 16 60/.3))}
+@keyframes aw-lay{from{transform:translate(-5%,-104%) rotate(-3.5deg)}}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+@media (prefers-color-scheme:dark){html::view-transition-old(root),html:active-view-transition-type(back)::view-transition-new(root){filter:drop-shadow(0 4px 0 var(--stock)) drop-shadow(0 22px 26px rgb(0 0 30/.6))}}
+@media print{.path h3 small{background:none}}
 """
 _ICON_URLS = {"search": _mask_svg(_SEARCH), "copy": ico("copy"), "printer": ico("printer"), "signpost": ico("signpost"),
               "list": _mask_svg(_LIST), "layers": _mask_svg(_LAYERS), "life": _mask_svg(_LIFE), "x": _mask_svg(_X)}
@@ -548,6 +575,13 @@ CSS = (CSS + COVER_CSS).replace("%LIGHT%", _vars(LIGHT) + ";" + ";".join(f"--m-{
     .replace("%DARK%", _vars(DARK)).replace("%I_CHECK%", ico("check", "#ffffff"))
 for _k in _ICON_URLS:
     CSS = CSS.replace(f"%M_{_k.upper()}%", f"-webkit-mask:var(--m-{_k}) center/contain no-repeat;mask:var(--m-{_k}) center/contain no-repeat;")
+
+# ---------------------------------------------------------------- the copy set (overdrive, owner pick 16 Dec 2026)
+# A carbonless form set: each Part is filed on its own copy stock. Light: the desk is that copy. Dark: the desk stays
+# ultramarine and the copy shows as the edge under each sheet. Discreet and print drop it all.
+STOCK = {"start": "#f3e08a", "i": "#f3e08a", "ii": "#f4c9d3", "iii": "#ecc466", "iv": "#cfe3b8",
+         "v": "#c3d8ef", "vi": "#ecdcb9", "vii": "#ddcdea", "viii": "#f3c7ab", "tools": "#f3e08a"}
+STOCK_NAME = {"i": "canary", "ii": "pink", "iii": "goldenrod", "iv": "green", "v": "blue", "vi": "buff", "vii": "orchid", "viii": "salmon"}
 
 # ---------------------------------------------------------------- the reader's copy: scripts that only add tools, never hide text
 # Nothing here stores anything: what is typed into a sheet lives in the page until it is closed, reloaded or Left.
@@ -631,6 +665,12 @@ if(inner.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches){inner
 under.animate([{transform:uf||'none'},{transform:o?'translateY(0) rotate(-1deg)':'translateY(-34%)'}],{duration:200,easing:'cubic-bezier(.23,1,.32,1)'})}}
 lift.addEventListener('pointerup',end);lift.addEventListener('pointercancel',end)});
 })();
+
+/* the page turn: skip it in Discreet mode, and onto the safety page (that page is immediate); back lays the sheet down */
+function vq(v){if(v&&v.ready)v.ready.catch(function(){})}
+addEventListener('pageswap',function(e){vq(e.viewTransition);if(e.viewTransition&&document.querySelector('[data-discreet][aria-pressed=true]'))e.viewTransition.skipTransition()});
+addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;vq(v);if(document.body.classList.contains('aw-crisis')||matchMedia('(prefers-reduced-motion: reduce)').matches){v.skipTransition();return}
+try{var a=navigation.activation;if(a&&a.navigationType==='traverse'&&a.from&&a.entry&&a.entry.index<a.from.index)v.types.add('back')}catch(x){}});
 </script>"""
 
 # ---------------------------------------------------------------- hooks the engine calls (scripts/book/build_book.py)
@@ -746,9 +786,12 @@ def POST(kind, slug, h):
     h = re.sub(r'<p class="by">(.*?)</p>', lambda m: '<p class="by">' + "".join(f"<span>{x}</span>" for x in m.group(1).split(" · ")) + "</p>", h, count=1, flags=re.S)
     # the seal's accessible name starts with the letters it shows (WCAG 2.5.3)
     h = h.replace('aria-label="Open the Catalogue — Noble Father Creations" class="nf-seal"', 'aria-label="NF: open the Catalogue of Noble Father Creations" class="nf-seal"')
-    # two theme colours
+    part = CH[slug]["part"] if kind == "chapter" and slug in CH else None
+    if part in STOCK_NAME:
+        h = h.replace('<html lang="en">', f'<html lang="en" data-part="{part}">', 1)
+    # two theme colours (the light one is the Part's copy stock)
     h = re.sub(r'<meta name="theme-color" content="[^"]*">',
-               f'<meta name="theme-color" content="{LIGHT["bg"]}" media="(prefers-color-scheme: light)">'
+               f'<meta name="theme-color" content="{STOCK.get(part, LIGHT["bg"])}" media="(prefers-color-scheme: light)">'
                f'<meta name="theme-color" content="{DARK["bg"]}" media="(prefers-color-scheme: dark)">', h, count=1)
     # the owner-approved line at the top of every fill-in sheet (scripts or not)
     h = h.replace('<div class="blk blk-sheet">', f'<div class="blk blk-sheet">\n<p class="aw-own">{OWN_DEVICE}</p>')

@@ -12,8 +12,7 @@ REQUIRED = [
     "design-director", "impeccable (shape)", "frontend-design", "taste-skill", "refactoring-ui",
     "cognitive-design", "ux-heuristics", "web-design-guidelines", "emil-design-eng", "apple-design",
     "find-animation-opportunities", "improve-animations", "impeccable (critique)",
-    "better-accessibility", "web-perf", "copy-editing", "no-ai-slop",
-]
+    "better-accessibility", "web-perf", "copy-editing", "no-ai-slop", "impeccable (overdrive)", "ui-ux-pro-max"]
 MAY_BE_NA = {"copy-editing", "no-ai-slop"}
 ASPECTS = [
     "Display face", "Reading face", "Headings", "Section containers", "Links", "Buttons",
