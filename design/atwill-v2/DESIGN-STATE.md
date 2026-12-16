@@ -406,3 +406,6 @@ Top ideas next: break the identical-sheet rhythm by section role (story as canar
 - Dark: carbon-paper sheets (procedural sheen + rubbed marks), not on the safety page.
 - Captions: serif italic, one order at every width. Steel staple. Real clip + inked postmark from the owner's asset grid.
 - Title images: grids 1, 3–10 (73 chapters) cut on the gutters and upscaled with EDSR; grid 2 (chapters 10–18) rejected, redo requested.
+
+## Gate 3 critic, round 14 build (2026-12-16) → round 15
+Scores: Visual Surprise 8.4, Typographic Drama 8.5, Tactile Materiality 9.0, Motion Craft 7.8 (report: `critic-r14.md`). Round 15 fixed the desktop first-screen danger notice, dark-mode Part paper, directional carbon, the doodle dash and the phone Updates layout (FIX-LOG 59). Open for 9+: Motion Craft (tear-off page turn, recall tissue over reserved space), Visual Surprise (empty right desk at 1440 on the index), Typographic Drama (bigger captions with form-field rules).

@@ -5,13 +5,13 @@ import numpy as np
 from PIL import Image
 from pathlib import Path
 N, rng = 256, np.random.default_rng(7)
-def band(lo, hi):  # tileable band-limited noise via FFT
-    f = np.fft.fftfreq(N)[:, None] ** 2 + np.fft.fftfreq(N)[None, :] ** 2
+def band(lo, hi, stretch=1.0):  # tileable band-limited noise via FFT; stretch > 1 drags it sideways like a rubbed carbon
+    f = (np.fft.fftfreq(N)[:, None]) ** 2 + (np.fft.fftfreq(N)[None, :] * stretch) ** 2
     m = ((f >= lo ** 2) & (f <= hi ** 2)).astype(float)
     x = np.real(np.fft.ifft2(np.fft.fft2(rng.standard_normal((N, N))) * m))
     return (x - x.min()) / (np.ptp(x) + 1e-9)
-sheen = np.clip(band(0.002, 0.012) * 1.6 - .55, 0, 1)          # wax catching the light in broad patches
-fibre = band(0.18, 0.5)                                          # paper tooth
+sheen = np.clip(band(0.002, 0.03, 7) * 1.7 - .6, 0, 1)   # long horizontal wax streaks          # wax catching the light in broad patches
+fibre = band(0.12, 0.5, 3)                                          # paper tooth
 # rubbed marks: short horizontal strokes, the ghost of handwriting pressed through from the top copy
 rub = np.zeros((N, N))
 for _ in range(22):

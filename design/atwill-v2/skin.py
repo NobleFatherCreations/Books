@@ -677,7 +677,7 @@ _DOODLES = {  # masks: the colour comes from var(--acc), so both themes and Disc
     1: ("0 0 48 20", "M2 8C14 5 28 9 44 6M7 14C18 12 30 15 40 13"),
     2: ("0 0 48 20", "M12 2L12 18M5 5.5L19 14.5M19 5.5L5 14.5M27 10.5L31 10.5"),
     3: ("0 0 48 20", "M13 2L15.6 7.8L22 8.3L17.1 12.4L18.6 18.6L13 15.3L7.4 18.6L8.9 12.4L4 8.3L10.4 7.8Z"),
-    4: ("0 0 48 20", "M3 10L9 16.5L21 2.5M27 15L40 15"),
+    4: ("0 0 48 20", "M3 10L9 16.5L21 2.5"),
     5: ("0 0 48 20", "M2 14C8 4 14 4 12 12C10 18 18 18 22 10C26 2 32 4 30 12C28 18 38 18 46 7"),
 }
 PEN_CSS = (":root{" + _pen_vars("l") + "}@media (prefers-color-scheme:dark){:root{" + _pen_vars("d") + "}}"
@@ -855,7 +855,14 @@ R14_CSS = (
   "background-size:14px 14px,100% 100%,256px;background-position:3px -7px,0 0,0 0;background-repeat:repeat-x,no-repeat,repeat}"
   ".sky .in,.aw-card{background-image:linear-gradient(115deg,rgb(160 180 255/0) 30%,rgb(160 180 255/.07) 48%,rgb(160 180 255/0) 64%),url(/atwill/art/carbon-d.webp);background-size:100% 100%,256px}"
   "article .aw-sec .blk-scene{background-color:#0f1d6e}"
-  ".aw-crisis .sky .in,.aw-crisis article .aw-sec,.aw-crisis .short{background-image:none}}"
+  ".aw-crisis .sky .in,.aw-crisis article .aw-sec,.aw-crisis .short{background-image:none}"
+  # round 15: the Part paper survives the night: the story copy keeps a canary tint, Next cards keep their Part band
+  "article .aw-sec .blk-scene{background-color:color-mix(in srgb,var(--cp2) 13%,var(--sheet))}"
+  ".next a[style]{background-color:color-mix(in srgb,var(--ns) 12%,var(--sheet))!important;box-shadow:inset 0 6px 0 var(--ns)!important}}"
+  # round 15: on a desk-wide screen the danger line is in the first screen, under the cover card, not below the photograph
+  "@media (min-width:900px){.hero{min-height:min(62vh,52vw)!important}.lead{display:flex;flex-direction:column}.lead .safe{order:-1;margin-bottom:24px}}"
+  # round 15: Updates on a phone: the cover above the notes, not a 4-word column beside it
+  "@media (max-width:519px){.cover-foot{grid-template-columns:1fr;gap:28px;margin-top:32px}}"
   # a real steel clip (the owner's asset sheet, cut from its paper) holds every print, in place of the drawn outline
   ".sky .in>.aw-exhibit::before,.aw-held::before{border:0;border-radius:0;box-shadow:none;width:17px;height:52px;top:-18px;"
   "background:url(/atwill/art/clip.webp) center/contain no-repeat;filter:drop-shadow(1px 2px 1px rgb(20 26 85/.35))}"
