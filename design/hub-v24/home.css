@@ -176,3 +176,14 @@ h2+p,.sec-head h2+p{margin-top:16px}.so-i{max-width:460px}
 .hero{min-height:calc(100svh - var(--head));display:flex;align-items:center}.hero-in{width:100%}@media(max-width:900px){.hero{min-height:0;display:block}}
 @media(max-width:560px){.stage{aspect-ratio:1/.92}.books{width:68%;height:82%}.bk3.c{left:22cqw;--w:35cqw}.bk3.l{left:2cqw;--w:29cqw}.bk3.r{left:43cqw;--w:29cqw}.chg{width:30%;right:3%;bottom:19%}.plinth{height:19%}.cap{left:auto;right:0;transform:none;margin-top:2cqw}}
 @media(max-width:560px){.stage{aspect-ratio:1.3/1}.hero{padding-bottom:24px}}
+/* idle life and clearer hover answers */
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes breathe{0%,100%{opacity:.0}50%{opacity:.22}}
+.books{animation:bob 9s ease-in-out infinite}.medal .ph{animation:bob 7s ease-in-out -2s infinite}.medal .halo{animation:breathe 6s ease-in-out infinite}
+[data-charge] .medal[aria-pressed=true] .halo{animation:none}
+.pillbtn,.quiet{transition:background .25s var(--ease),border-color .25s,transform .25s var(--ease),box-shadow .25s,text-decoration-thickness .25s}
+.pillbtn:hover{transform:translateY(-1px);box-shadow:0 8px 16px -10px var(--sh)}
+.quiet:hover{text-decoration-thickness:3px;transform:translateX(4px);color:var(--goldt)}
+.medal:hover .tr{stroke:var(--gold2);stroke-width:2.4}.medal:hover .halo{opacity:.4;animation:none}
+@media(hover:hover){.bk3:hover .fr{box-shadow:0 0 0 2px var(--gold2),0 18px 30px -12px rgba(0,0,0,.5)}}
+.bk3:focus-visible .fr{box-shadow:0 0 0 3px var(--teal)}

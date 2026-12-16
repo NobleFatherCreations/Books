@@ -167,12 +167,12 @@ def main():
     dec = next(t for t in d["tools"] if t["slug"] == "playbook"); root_t = next(t for t in d["tools"] if t["slug"] == "shadowroot")
     sounds = "".join(f"<li>“{E(x)}”</li>" for x in g["says"])
     tools_html = (
-        f'<article class="tool" data-tilt><a class="tool-cv" href="/playbook" tabindex="-1" aria-hidden="true"><img src="{dec["img"]}" width="{dec["w"]}" height="{dec["h"]}" alt="" loading="lazy" decoding="async"></a>'
+        f'<article class="tool" data-tilt><div class="tool-cv"><img src="{dec["img"]}" width="{dec["w"]}" height="{dec["h"]}" alt="" loading="lazy" decoding="async"></div>'
         f'<div class="tool-tx"><p class="eyebrow">335 tactics</p><h3><a href="/playbook">{E(dec["title"])}</a></h3><p>{E(dec["line"])}</p>'
         f'<div class="seg" role="group" aria-label="Example: {E(g["label"])}"><button type="button" aria-pressed="true" data-seg="a">What it sounds like</button><button type="button" aria-pressed="false" data-seg="b">What is actually happening</button></div>'
         f'<div class="seg-body" aria-live="polite"><ul data-pane="a">{sounds}</ul><p data-pane="b" hidden>{E(g["def"])}</p></div>'
         f'<a class="btn" href="/playbook">Open the Pattern Decoder</a></div></article>'
-        f'<article class="tool" data-tilt><a class="tool-cv" href="/shadowroot" tabindex="-1" aria-hidden="true"><img src="{root_t["img"]}" width="{root_t["w"]}" height="{root_t["h"]}" alt="" loading="lazy" decoding="async"></a>'
+        f'<article class="tool" data-tilt><div class="tool-cv"><img src="{root_t["img"]}" width="{root_t["w"]}" height="{root_t["h"]}" alt="" loading="lazy" decoding="async"></div>'
         f'<div class="tool-tx"><p class="eyebrow">18 steps</p><h3><a href="/shadowroot">{E(root_t["title"])}</a></h3><p>{E(root_t["line"])}</p>'
         f'<ol class="steps" aria-label="The practice, in four moves"><li>A reaction</li><li>The belief under it</li><li>Where it came from</li><li>One true thing to do</li></ol>'
         f'<a class="btn" href="/shadowroot">Begin the Root</a></div></article>')
