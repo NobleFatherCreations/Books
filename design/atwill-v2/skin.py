@@ -25,7 +25,7 @@ from pathlib import Path as _Path
 from urllib.parse import quote as _quote
 
 BOOK = {
-    "slug": "atwill", "title": "At Will", "version": "v5",
+    "slug": "atwill", "title": "At Will", "version": "v5.3",
     "published": "2026-09-01",
     "description": ("A free guide to the coercive workplace for US workers: the tactics, what's legal and what isn't, "
                     "your rights by state, and what to do next."),
