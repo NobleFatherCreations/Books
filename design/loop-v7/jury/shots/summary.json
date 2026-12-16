@@ -1,0 +1,74 @@
+[
+ {
+  "page": "home",
+  "url": "http://127.0.0.1:4420/loop/",
+  "errors": 21,
+  "overflow": false,
+  "smallTargets": 1,
+  "hiddenTextReduced": 22,
+  "movingReduced": false,
+  "heroSettledMs": 2472,
+  "mobileLcpMs": 1344,
+  "mobileCls": 0,
+  "desktopFps": 60,
+  "mobileFps": 60,
+  "axeSerious": 1,
+  "axeViolations": [
+   "label-content-name-mismatch x1"
+  ],
+  "skipLinkFirst": false,
+  "noVisibleFocus": 0,
+  "invisibleFocus": 0,
+  "noHoverChange": 1,
+  "colorOnly": 4,
+  "idleMotion": false
+ },
+ {
+  "page": "loop",
+  "url": "http://127.0.0.1:4420/loop",
+  "errors": 21,
+  "overflow": false,
+  "smallTargets": 1,
+  "hiddenTextReduced": 22,
+  "movingReduced": false,
+  "heroSettledMs": 2310,
+  "mobileLcpMs": 1344,
+  "mobileCls": 0,
+  "desktopFps": 60,
+  "mobileFps": 60,
+  "axeSerious": 1,
+  "axeViolations": [
+   "label-content-name-mismatch x1"
+  ],
+  "skipLinkFirst": false,
+  "noVisibleFocus": 0,
+  "invisibleFocus": 0,
+  "noHoverChange": 1,
+  "colorOnly": 4,
+  "idleMotion": false
+ },
+ {
+  "page": "loop-item",
+  "url": "http://127.0.0.1:4420/loop/search",
+  "errors": 21,
+  "overflow": false,
+  "smallTargets": 0,
+  "hiddenTextReduced": 22,
+  "movingReduced": false,
+  "heroSettledMs": 2261,
+  "mobileLcpMs": 1496,
+  "mobileCls": 0,
+  "desktopFps": 60,
+  "mobileFps": 61,
+  "axeSerious": 1,
+  "axeViolations": [
+   "label-content-name-mismatch x1"
+  ],
+  "skipLinkFirst": false,
+  "noVisibleFocus": 0,
+  "invisibleFocus": 0,
+  "noHoverChange": 1,
+  "colorOnly": 6,
+  "idleMotion": false
+ }
+]

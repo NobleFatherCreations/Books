@@ -1,0 +1,235 @@
+shooting home: http://127.0.0.1:4420/loop/
+shooting loop: http://127.0.0.1:4420/loop
+shooting loop-item: http://127.0.0.1:4420/loop/search
+shooting playbook: http://127.0.0.1:4420/playbook
+shooting topics: http://127.0.0.1:4420/topics
+shooting about: http://127.0.0.1:4420/about
+shooting playbook-item: http://127.0.0.1:4420/playbook/doxxing
+shooting longafter-item: http://127.0.0.1:4420/longafter/intimate-images-and-online-threats
+shooting 404: http://127.0.0.1:4420/__shoot-missing-page-1797403797271
+[
+  {
+    "page": "home",
+    "url": "http://127.0.0.1:4420/loop/",
+    "errors": 21,
+    "overflow": false,
+    "smallTargets": 1,
+    "hiddenTextReduced": 22,
+    "movingReduced": false,
+    "heroSettledMs": 2472,
+    "mobileLcpMs": 1344,
+    "mobileCls": 0,
+    "desktopFps": 60,
+    "mobileFps": 60,
+    "axeSerious": 1,
+    "axeViolations": [
+      "label-content-name-mismatch x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 1,
+    "colorOnly": 4,
+    "idleMotion": false
+  },
+  {
+    "page": "loop",
+    "url": "http://127.0.0.1:4420/loop",
+    "errors": 21,
+    "overflow": false,
+    "smallTargets": 1,
+    "hiddenTextReduced": 22,
+    "movingReduced": false,
+    "heroSettledMs": 2310,
+    "mobileLcpMs": 1344,
+    "mobileCls": 0,
+    "desktopFps": 60,
+    "mobileFps": 60,
+    "axeSerious": 1,
+    "axeViolations": [
+      "label-content-name-mismatch x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 1,
+    "colorOnly": 4,
+    "idleMotion": false
+  },
+  {
+    "page": "loop-item",
+    "url": "http://127.0.0.1:4420/loop/search",
+    "errors": 21,
+    "overflow": false,
+    "smallTargets": 0,
+    "hiddenTextReduced": 22,
+    "movingReduced": false,
+    "heroSettledMs": 2261,
+    "mobileLcpMs": 1496,
+    "mobileCls": 0,
+    "desktopFps": 60,
+    "mobileFps": 61,
+    "axeSerious": 1,
+    "axeViolations": [
+      "label-content-name-mismatch x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 1,
+    "colorOnly": 6,
+    "idleMotion": false
+  },
+  {
+    "page": "playbook",
+    "url": "http://127.0.0.1:4420/playbook",
+    "errors": 10,
+    "overflow": false,
+    "smallTargets": 0,
+    "hiddenTextReduced": 0,
+    "movingReduced": false,
+    "heroSettledMs": 2113,
+    "mobileLcpMs": 208,
+    "mobileCls": 0,
+    "desktopFps": 60,
+    "mobileFps": 60,
+    "axeSerious": 2,
+    "axeViolations": [
+      "document-title x1",
+      "html-has-lang x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 0,
+    "colorOnly": 0,
+    "idleMotion": false
+  },
+  {
+    "page": "topics",
+    "url": "http://127.0.0.1:4420/topics",
+    "errors": 10,
+    "overflow": false,
+    "smallTargets": 0,
+    "hiddenTextReduced": 0,
+    "movingReduced": false,
+    "heroSettledMs": 2108,
+    "mobileLcpMs": 212,
+    "mobileCls": 0,
+    "desktopFps": 61,
+    "mobileFps": 61,
+    "axeSerious": 2,
+    "axeViolations": [
+      "document-title x1",
+      "html-has-lang x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 0,
+    "colorOnly": 0,
+    "idleMotion": false
+  },
+  {
+    "page": "about",
+    "url": "http://127.0.0.1:4420/about",
+    "errors": 10,
+    "overflow": false,
+    "smallTargets": 0,
+    "hiddenTextReduced": 0,
+    "movingReduced": false,
+    "heroSettledMs": 2094,
+    "mobileLcpMs": 208,
+    "mobileCls": 0,
+    "desktopFps": 60,
+    "mobileFps": 61,
+    "axeSerious": 2,
+    "axeViolations": [
+      "document-title x1",
+      "html-has-lang x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 0,
+    "colorOnly": 0,
+    "idleMotion": false
+  },
+  {
+    "page": "playbook-item",
+    "url": "http://127.0.0.1:4420/playbook/doxxing",
+    "errors": 10,
+    "overflow": false,
+    "smallTargets": 0,
+    "hiddenTextReduced": 0,
+    "movingReduced": false,
+    "heroSettledMs": 2103,
+    "mobileLcpMs": 204,
+    "mobileCls": 0,
+    "desktopFps": 61,
+    "mobileFps": 60,
+    "axeSerious": 2,
+    "axeViolations": [
+      "document-title x1",
+      "html-has-lang x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 0,
+    "colorOnly": 0,
+    "idleMotion": false
+  },
+  {
+    "page": "longafter-item",
+    "url": "http://127.0.0.1:4420/longafter/intimate-images-and-online-threats",
+    "errors": 10,
+    "overflow": false,
+    "smallTargets": 0,
+    "hiddenTextReduced": 0,
+    "movingReduced": false,
+    "heroSettledMs": 2102,
+    "mobileLcpMs": 212,
+    "mobileCls": 0,
+    "desktopFps": 60,
+    "mobileFps": 61,
+    "axeSerious": 2,
+    "axeViolations": [
+      "document-title x1",
+      "html-has-lang x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 0,
+    "colorOnly": 0,
+    "idleMotion": false
+  },
+  {
+    "page": "404",
+    "url": "http://127.0.0.1:4420/__shoot-missing-page-1797403797271",
+    "errors": 0,
+    "overflow": false,
+    "smallTargets": 0,
+    "hiddenTextReduced": 0,
+    "movingReduced": false,
+    "heroSettledMs": 2106,
+    "mobileLcpMs": 204,
+    "mobileCls": 0,
+    "desktopFps": 60,
+    "mobileFps": 60,
+    "axeSerious": 2,
+    "axeViolations": [
+      "document-title x1",
+      "html-has-lang x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 0,
+    "colorOnly": 0,
+    "idleMotion": false
+  }
+]
+
+9 pages shot into /home/user/Books/design/loop-v7/jury/shots/<page>/ (report.json in each). Read every PNG.
