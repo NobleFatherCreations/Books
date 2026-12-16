@@ -99,3 +99,7 @@ Meaning I took: the first screen is built to WOW a first-time visitor with layou
 ## Owner order, 2026-12-16 (verbatim)
 "Ensure every design idea is made by a skill and not you, and every audit is done by a jury and not you"
 Confession at saving: I wrote the three comps (A lit shelf, B daylight gallery, C index) myself and read them myself, which breaks this order. They are withdrawn and were not sent. Design ideas come only from skill procedures (awwwards, impeccable, design-director, visual-art-director); audits come only from the jury skill.
+
+## Owner order, 2026-12-16 (verbatim)
+"Every step from now on should be compared to the prompt I gave you"
+How I apply it: design/hub-v23/PROMPT-COMPARE.md maps every line of the MASTER DIRECTIVE above to its current status. I re-check it after each step and say what a step changed in it.
