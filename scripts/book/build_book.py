@@ -81,7 +81,8 @@ def leave_ctl(named=False):
     label = ' aria-label="Leave this page now"' if named else ""
     href = getattr(K, "LEAVE_HREF", "")
     if href:
-        return f'<a class="leave" href="{html.escape(href)}" data-leave rel="noreferrer"{label}>Leave</a>'
+        return (f'<a class="leave" href="{html.escape(href)}" data-leave rel="{getattr(K, "LEAVE_REL", "noreferrer")}"{label}>'
+                f'{getattr(K, "LEAVE_LABEL", "Leave")}</a>')
     return f'<button class="leave" type="button" data-leave{label}>Leave</button>'
 
 
