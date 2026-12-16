@@ -15,9 +15,9 @@ Built from Mozilla's own RFP (the PDF's "Letters of Intent Questions" section, q
 
 Low, as your own plan says: ten Fellowships, global pool, and only a small shortlist is invited to the full application (Feb 16). Two things work in your favour: **Creative Advocacy** is an art-first lane and the only one where "still only an idea" is allowed, and almost no one else will bring a physical, offline, no-account object backed by fourteen real books. Two things work against you: the Independent track says it wants "senior, recognized innovators", and your measured readership is small (about 1,000 visits in 90 days). The draft is built to be honest about both rather than hide them.
 
-## The strategy in one paragraph
+## The strategy in one paragraph (updated 16 Dec)
 
-Apply to **Track II (Independent) → Creative Advocacy**. Mozilla's call for that slot reads like a description of your work: "speculative objects that make an argument you can hold in your hand", a "Trickster-in-Residence", "shake things up and ask in public whose imagination gets built". The proposal reframes your existing library as the *content* and the NFC art as the *delivery system*, and gives it a trickster hook that fits Mozilla's own wildposting campaign: **an object that looks like manipulation, and when you tap it, tells you what it wants from you, which is nothing.** The funded, open deliverable is the **Tap Kit standard**, which is what lets it be judged on Mozilla's "commons" test and not as one maker's craft project.
+Apply to **Track II (Independent) → Creative Advocacy**, and lead with what you have **already built**: handmade pieces (a pendant, a cast statue, a wax seal) with an NFC chip sealed inside, which hold information in an object nobody would suspect, plus your free **139-recipe guide at /nfc** that teaches anyone to make their own. Mozilla's call for that slot asks for "speculative objects that make an argument you can hold in your hand". The funded work adds the layer your own guide says is missing, because **"a tag is not a secret"**: anyone who taps it can read it, and a password only stops rewriting. So the proposal builds (1) **sealed notes** (an offline page that locks text on the person's own phone before it goes on the chip), (2) **decoys and a threat model** co-designed with survivors and tech-safety advocates, and (3) an open kit and free workshops. The sealed-note page does **not exist yet**; the letter says "will build". Do not claim the chip keeps passwords safe, and store a clue, never the password. The call also names "devices and data that outlive the company that made them" as an example; a battery-free chip with no server fits it, so borrow the language without choosing that area.
 
 ### How it scores against Mozilla's own test
 
@@ -25,13 +25,13 @@ Mozilla judges every bet on three questions (**agency, commons, economic conditi
 
 | Mozilla asks | Where the draft answers |
 |---|---|
-| Agency: does it put people in control? | No app, account or stored data; the person owns the object and the page works offline |
-| Commons: does it cultivate open infrastructure? | The Tap Kit is released as an open standard anyone can print and adapt |
+| Agency: does it put people in control? | The person makes, owns and rewrites the object free for life; no app account or vendor; the page works offline |
+| Commons: does it cultivate open infrastructure? | An open kit, the sealed-note page and the guide are free to copy and adapt; no company can switch it off |
 | Economic conditions: can it change how markets work? | "Sell the art, give away the knowledge": shows public-interest help needs no ad or data business |
-| Is it early? | Physical, offline delivery of safety knowledge is unfunded and unsettled |
-| Who is it for? | People being worked who cannot search openly, and the staff nearest them |
-| Can you build it? | Fourteen shipped books, three tools, a published NFC guide; 12-month plan with a clear "done" |
-| Who holds the power? | Survivors, librarians and advocates co-design and can veto what ships ("with, not about") |
+| Is it early? | Private, offline, object-based storage for ordinary people is unsettled and unfunded |
+| Who is it for? | People who must keep something private from someone who watches them, and the staff who teach them |
+| Can you build it? | Hand-made pieces already exist; a 139-recipe published guide; fourteen books; 12-month plan with a clear "done" |
+| Who holds the power? | Survivors, tech-safety advocates and librarians define the threat model and can veto what ships ("with, not about") |
 | Cohort fit | You bring a different discipline (craft plus safety content) |
 | Defining voice? | The person libraries and shelters call for private, free delivery |
 | "Show us the thing" | Nine live links in the Builder Profile field, starting with /nfc and /playbook |
@@ -41,13 +41,17 @@ Mozilla judges every bet on three questions (**agency, commons, economic conditi
 ## What past winners and Mozilla's own examples show
 
 - **The current cohort's pattern** (from the RFP): each named example has a specific community, a link you can open, and a governance angle: Adalat AI (privacy-first AI for India's courts, later Y Combinator), open quantum tooling feeding a European Commission conversation, permissioned posts so communities run their own spaces on the AT Protocol, and Paqarina (Indigenous communities owning and licensing their movement data). None is "a good website". Each says who holds the power. That is why the draft leans on co-design and an open standard.
-- **Mozilla says it backs "bridges, not moats"** and is "least interested in work whose value depends on keeping everyone else out." That is why the open Tap Kit is the headline deliverable and not the pendants.
-- **Creative Advocacy's reference point is the New York "wildposting" campaign:** posters on building sides and barricades naming tech billionaires, designed to be photographed and shared. The proposal borrows the tactic (street objects, public posters) and turns it to a different target.
+- **Mozilla says it backs "bridges, not moats"** and is "least interested in work whose value depends on keeping everyone else out." That is why the open kit, the free guide and the sealed-note page are the headline deliverables, and not the pendants.
+- **Creative Advocacy's reference point is the New York "wildposting" campaign:** posters on building sides and barricades naming tech billionaires, designed to be photographed and shared. The proposal keeps only a small public element, a "statue trail" placed with permission.
 - **Mozilla's earlier Creative Media Awards** (2018–2023, roughly $15,000–$30,000 each) funded mostly digital work: games, web experiences, video. A physical, offline object is a real point of difference, and a safer one to say than "no one has done this".
 - **The one thing every strong entry has is something to open.** The RFP says so in so many words: "The strongest applications link to something we can open… Tell us who uses it and how you know." Your nine links are the application's strongest asset; keep them near the top.
 - **I did not find a published rubric beyond the six questions**, nor a list of past Creative Advocacy winners (this slot is new this cycle). Third-party sites give conflicting funding numbers. The RFP itself says Independent = $125,000 ($100,000 stipend + $25,000 project budget) and is the only source I used for amounts.
 
 ## Claims in the draft you must keep honest
+
+- **"A tag is not a secret."** Your own /nfc guide says anyone who taps a tag can read it, and a password only blocks rewriting. The draft never says the chip keeps passwords safe. It proposes sealed notes as the fix, and they are **not built yet**. Store a clue only you understand, never the password itself.
+- **Your guide uses a free but closed app (NFC Tools).** A reviewer may notice; add one recipe using an open-source writer (check F-Droid; I did not verify a specific app).
+- **Dual use.** Hidden storage can be misused; the draft says the kit is for keeping your own information private and the guidance will say so.
 
 - **"No tracking" is not exactly true.** Every page carries a Cloudflare Web Analytics beacon (your own rule, sanctioned in `CLAUDE.md`). The draft says "no accounts, ads or sign-ups" and "nothing stored" about the *tools*. If you add "no tracking" anywhere, add "beyond aggregate page counts". Mozilla's reviewers will check.
 - **Licences.** Mozilla requires Fellows to release "code and non-confidential content created during the fellowship under open licenses determined in consultation with Mozilla." Your current books are **CC BY-NC-ND**, which many open-licence definitions do **not** treat as open. The draft therefore says the *Fellowship outputs* will be "openly licensed" and does not claim the existing books are open. Decide before the full application what you will release as CC BY-SA, CC0 or MIT.
@@ -62,154 +66,150 @@ Copy each block into the matching field. Word counts are from the draft as writt
 
 ### SECTION 1: Applicant information & eligibility
 
-Fill by hand (I don't have these): full name, preferred name, email, current location (city, country), any other countries you can work in, LinkedIn and GitHub URLs if you have them, professional website (**https://noblefathercreations.com**), and **Years of relevant professional experience** (pick the honest bracket).
+Fill by hand: full name, preferred name, email, location, LinkedIn/GitHub (optional), website (**https://noblefathercreations.com**), and **Years of relevant professional experience**.
 
-**Current Role & Organization** (101 / 150 chars)
+**Current Role & Organization** (131 / 150 chars)
 
 ```
-Independent author and maker, Noble Father Creations: free books on manipulation and handmade NFC art
+Independent maker and author, Noble Father Creations: handmade NFC pieces, a free guide to program them, free books on manipulation
 ```
 
-**Builder Profile: links** (68 / 200 words)
+**Builder Profile: links** (73 / 200 words)
 
 ```
 All free, no sign-up, nothing to install:
-https://noblefathercreations.com (the library and workshop)
-https://noblefathercreations.com/nfc (How to Program NFC Tags)
+https://noblefathercreations.com/nfc (How to Program NFC Tags: 139 recipes)
+https://noblefathercreations.com/statues (The Collection: cast pieces with chips sealed inside)
+https://noblefathercreations.com/portals (the handmade NFC pendants)
 https://noblefathercreations.com/playbook (Pattern Decoder, runs offline, stores nothing)
 https://noblefathercreations.com/shadowroot (The Root, a private guided practice)
-https://noblefathercreations.com/statues (NFC-linked handmade pieces)
-https://noblefathercreations.com/portals (the shop)
+https://noblefathercreations.com (the library and workshop)
 https://noblefathercreations.com/children (Playground Protectors)
 https://noblefathercreations.com/faith (The Sacred Divide, with per-page sources)
 https://noblefathercreations.com/longafter (The Long After)
-Start with /nfc and /playbook: they show the offline, no-account approach this proposal builds on.
+Start with /nfc: it is the thing this proposal builds on.
 ```
-
 
 ### SECTION 3: Project proposal
 
 **Project Title** (9 / 10 words)
 
 ```
-Tap to See the Trick: Honest Objects Against Manipulation
+Hidden in Plain Sight: Make Your Own Private Vault
 ```
 
 **Project Summary** (199 / 200 words)
 
 ```
-For two years I have built free field guides to manipulation and coercive control: fourteen books and three tools at noblefathercreations.com, with no accounts, ads or sign-ups. Delivery is the problem. The people who most need them are in the middle of being worked, and will not search for a book like that or leave a trace.
+I make handmade pieces, a pendant, a cast statue, a wax seal, with a tiny NFC chip sealed inside. Tap one with a phone and it opens whatever you put there. You can rewrite it free, for life, from your own phone. I wrote the free guide that teaches anyone to do it: 139 recipes, no account, no battery.
 
-Tap to See the Trick makes delivery the art: posters, stickers and handmade glow-resin pendants styled as the pressure they expose, such as the false deadline, the guilt offer, the "only I understand you" line. Tap one and it names the technique, shows how to answer it, and opens a free offline page. No app, no account.
+The chip hides in something nobody would expect. For someone being watched or controlled, that matters: the one place a partner, parent or boss will not look is a piece of jewelry or a statue on a shelf.
 
-In twelve months I will:
-1. Place the series in libraries, laundromats, festivals and waiting rooms.
-2. Co-design wording and placement with survivors, librarians and advocates, who decide what ships.
-3. Release the Tap Kit as an open standard (NFC card, QR fallback, offline page) any shelter or library can print for under a dollar a card.
-4. Publish what worked and what failed.
+But my own guide is honest: a tag is not a secret. Anyone who taps it can read it. This project builds the missing layer:
+1. Sealed notes: a free offline page that locks your text on your own phone before it goes on the chip, so a stranger reads nothing.
+2. Decoys and threat modelling, designed with survivors and tech-safety advocates, who decide what ships.
+3. An open kit and free workshops, so libraries and shelters can teach anyone to make their own.
 
-It is a prank played honestly: the one object on the street that tells you what it wants from you, which is nothing.
+No cloud, no account, no company that can disappear. It is a vault that looks like a gift.
 ```
 
-**One-Liner** (28 / 30 words)
+**One-Liner** (29 / 30 words)
 
 ```
-Posters, stickers and handmade pendants styled as the pressure they expose. Tap one and it names the trick, then opens a free, private, offline guide to answering it.
+A necklace or statue that quietly holds your safety plan or notes, sealed so a stranger who taps it reads nothing, and a free guide to make your own.
 ```
 
-**Target Users** (45 / 50 words)
+**Target Users** (46 / 50 words)
 
 ```
-Adults being pressured by a partner, relative, employer, group or scammer who cannot search openly. Also the people nearest them: librarians, shelter and clinic staff, festival crews, teachers. First pilots: a small-town Wisconsin library, a shelter, and festival sites. [Confirm which partners have actually agreed.]
+People who must keep something private from someone who watches their phone, accounts or home: partners, parents, workers, older adults. And the people who teach them: librarians, shelter and clinic staff, festival crews. First pilots: a small-town Wisconsin library and a shelter. [Confirm partners have agreed.]
 ```
 
-**Traction to Date** (47 / 50 words)
+**Traction to Date** (44 / 50 words)
 
 ```
-Fourteen free books and three tools live, no sign-up. About 1,000 visits in the last 90 days (Cloudflare count). [Confirm: 100+ handmade NFC pieces gifted at one festival.] Pre-launch for this project: no funding, partners or outside reviewers yet. Measuring: kits placed, sites running them, reader feedback.
+Live and free: an NFC guide with 139 recipes; fourteen books and three tools, no sign-up. About 1,000 visits in 90 days (Cloudflare count). [Confirm: number of pieces made or gifted, and people who have used the guide.] No funding, partners or reviewers yet.
 ```
 
 **Project Impact** (147 / 150 words)
 
 ```
-If this works, resisting manipulation stops being something you must find, join and be tracked to use. A librarian prints a kit on Monday and has it working by Friday. The open Tap Kit becomes a default for any public-interest information that has to reach people privately: safety, rights, health, scams.
+If this works, keeping something private stops meaning trusting a company, a cloud or a password manager that the person watching you can open. It means an object. Anyone can make one in a minute, for a dollar or two, with the phone they already own, and nobody needs my permission or my company.
 
-Anyone can adapt it to their own community. A bridge, not a moat. The cheapest, most private way to reach someone mid-crisis becomes an object they already own and can leave in a drawer.
+Libraries teach it. Shelters hand it out. People adapt the recipes into their own languages and hide them in things I never thought of.
 
-The wider change is cultural. People learn the names of the techniques, so false urgency and guilt-trips get called out loud, at work, in congregations, in families, online.
+The wider change is a habit: seeing an ordinary object as a place to keep what matters, and knowing exactly what it does and does not protect.
 
-Success looks like hundreds of sites running the kit that I never placed myself, translations made by others, and schools, libraries and funders treating "no account, no tracking" as the normal standard for help.
+Success looks like sealed-note recipes used by people I will never meet, a threat-model guide tested by advocates, translations I did not make, and "works offline, no account, outlives its maker" becoming something help organizations ask for. A bridge, not a moat.
 ```
 
-**Disruption** (33 / 50 words)
+**Disruption** (39 / 50 words)
 
 ```
-Persuasion that depends on silence: pressure sales, scams and control tactics that work because nobody names the technique. Quietly, also advice content locked behind accounts, paywalls and tracking, which this shows is unnecessary.
+Companies whose business needs your private life on their servers. And anyone whose control depends on seeing a person's phone, accounts and cupboards: it gives their target a place to keep things that they will never think to search.
 ```
 
-**Project Milestones** (124 / 150 words)
+**Project Milestones** (110 / 150 words)
 
 ```
-Q1 (Jun-Aug 2027): Kick-off. Co-design sessions with three groups (survivors, librarians, advocates). Design the first 12 objects. Draft the open kit spec. Safety review of what a tap leaves on a phone; test every page offline on old phones.
+Q1 (Jun-Aug 2027): Kick-off. Threat-model sessions with survivors, tech-safety advocates and librarians. Specify the sealed note. Safety review of what a tap leaves on a phone.
 
-Q2 (Sep-Nov): Pilot at 10 sites. Present at MozFest. Record what people tap, ignore and misread, by hand count only.
+Q2 (Sep-Nov): Build the offline sealed-note page, open source, tested on old phones. Present at MozFest. Run free workshops at 10 sites.
 
-Q3 (Dec-Feb 2028): Revise from the pilot. Add plain-language and Spanish versions with partners. Run a street series in the wildposting spirit, placed with permission.
+Q3 (Dec-Feb 2028): Write the decoy and concealment guide. Add plain-language and Spanish versions with partners. Place a public "statue trail" with permission.
 
-Q4 (Mar-May): Publish Tap Kit v1 under an open licence, with a plain report of what failed. Hand over to at least three sites that run it without me.
+Q4 (Mar-May): Publish the kit under an open licence with a plain report of what failed. Hand over to at least three sites that teach it without me.
 
 [Confirm reviewer and partner names only once they agree in writing.]
 ```
 
-**Public benefit (Section 3)** (122 / 150 words)
+**Public benefit (Section 3)** (126 / 150 words)
 
 ```
-Beyond the people who tap an object: libraries, shelters, schools and small nonprofits get a free, printable, private way to share safety information without buying software or collecting data. Families and friends who find a piece can pass it on. Designers and researchers get an open specification they can reuse for any public-interest message.
+Beyond the people who make a piece: libraries, shelters, clinics and small nonprofits get a free way to teach private, offline record-keeping with no software to buy and no data collected. Families and friends who find a piece can pass the idea on. Designers and researchers get an open format and a documented threat model.
 
-Charitable purpose: education and public safety. Privacy is built in, not offered as an option: no accounts, no ads, and Fellowship outputs openly licensed.
+Charitable purpose: education and public safety. Privacy is built in, not offered as an option, and Fellowship outputs will be openly licensed.
 
-I will make no safety claims beyond what independent reviewers have checked. Every factual statement carries a source and a "last checked" date. Pilot wording is co-designed with the people it is for, and anything a survivor advocate flags as risky does not ship.
+I will say plainly what a piece does not protect against, and I will make no safety claims beyond what independent reviewers have checked. Anything a survivor advocate flags as risky does not ship. The kit is for keeping your own information private, and its guidance will say so.
 ```
-
 
 ### SECTION 4: Professional background
 
-**Most Relevant Professional Experience** (111 / 150 words)
+**Most Relevant Professional Experience** (98 / 150 words)
 
 ```
-1. Fourteen free books and three tools, written and published in two years, each with named sources: manipulation in families, faith, work, scams, festivals and the music industry. The Pattern Decoder and The Root run fully offline and store nothing.
+1. "How to Program NFC Tags", a free guide with 139 recipes, searchable, offline, no trackers. It teaches anyone to put their own information on a chip, and to rewrite it for life from their own phone.
 
-2. "How to Program NFC Tags", a free illustrated guide, and an NFC-linked collection of handmade resin and wax pieces. [Confirm: 100+ pieces gifted at one festival; commissions such as festival keepsakes.]
+2. Handmade pieces with chips sealed inside resin, wax and cast statues, readable through the material. [Confirm: number made or gifted; any commissions.]
 
-3. Standing rules I hold myself to: no external requests, no storage, nothing to install, so anything I publish works on an old phone with no signal. [Add the one thing you are proudest of, in your own words.]
+3. Fourteen free books and three tools in two years, each with named sources. The Pattern Decoder and The Root run fully offline and store nothing. [Add the one thing you are proudest of, in your own words.]
 ```
 
-**Technical Expertise** (68 / 100 words)
+**Technical Expertise** (67 / 100 words)
 
 ```
-Offline-first static web: pages with no dependencies, inlined fonts and icons, nothing stored. NFC tag programming and testing across phone models. Resin casting, wax sealing and hand finishing. Fact-checking and source tracking across a large body of text. Accessibility basics and privacy-first publishing. [Edit to be true: I build with AI coding assistants under my direction, and I check outputs against sources and by testing on real devices.]
+NFC tags: record types, chip capacities, password protection and permanent locking, and how read range changes through resin, wax, fabric and wood. Sealing chips into cast and handmade objects. Offline-first web pages with no dependencies and nothing stored. Fact-checking and source tracking across a large body of text. [Edit to be true: I build with AI coding assistants under my direction, and I test on real phones.]
 ```
 
-**Your Role in the Field** (118 / 150 words)
+**Your Role in the Field** (124 / 150 words)
 
 ```
-A year from now I am the person a librarian, shelter or festival crew calls when they want to hand someone safety information without collecting anything about them.
+A year from now I am the person a librarian, shelter or festival crew calls when they want to teach someone to keep something private in an ordinary object, and to be honest about what that does and does not protect.
 
-I hold the open Tap Kit and the example that proves free knowledge can travel by hand. A journalist asking how you reach people who cannot be seen searching has an answer with photographs. A funder asking whether art can carry safety information has a pilot with honest numbers, including the misses.
+I hold the open kit and a worked threat model. A journalist asking how you keep a safety plan from someone who checks your phone has an answer with photographs. A funder asking whether art can carry real privacy has a pilot with honest numbers, including the misses.
 
-What has changed because of my work: the technique names are in circulation, the kit is running at sites I have never visited, and "free, private, no account" is something a small organization can ask for by name.
+What has changed because of my work: people make their own, the recipes exist in other languages, and "no account, works offline, outlives its maker" is something a small organization can ask for by name.
 ```
 
 **What's Next?** (123 / 150 words)
 
 ```
-The next door is a steward for the Tap Kit standard: a library system, a state coalition of shelters, or a small cooperative that maintains it, so it does not depend on me. Who has to say yes: library directors, a coalition's staff, and a fiscal home willing to hold a small open-source and art project.
+The next door is a steward for the kit: a library system, a tech-safety clinic or a state coalition of shelters that maintains it so it does not depend on me. Who has to say yes: library directors, a coalition's staff, and a fiscal home willing to hold a small open-source and art project.
 
-Money after the Fellowship: sell the art, give away the knowledge. Pendant sales, commissions, and sponsored kits (a local business pays for 100 cards with its name on the back) cover materials and printing. A second route is small arts and humanities grants for community pilots, applied for with a library or nonprofit partner.
+Money after the Fellowship: sell the art, give away the knowledge. Pendant and statue sales, commissions, and sponsored kits (a local business pays for 100 chips with its name on the back) cover materials and printing. A second route is small arts and humanities grants for community pilots, applied for with a library or nonprofit partner.
 
-I would need Mozilla's help on introductions to library and public-interest technology networks.
+I would need Mozilla's help with introductions to library and public-interest technology networks.
 ```
-
 
 ### SECTION 5: Mission alignment & motivation
 
@@ -219,7 +219,6 @@ I would need Mozilla's help on introductions to library and public-interest tech
 None for this work to date. Every book and tool is self-funded and free. [List only applications actually submitted, for example the Pollination Project, and any state arts grants.]
 ```
 
-
 ### SECTION 6: AI and translation disclosure
 
 **AI and Translation Disclosure (how used)** (49 / no limit)
@@ -227,7 +226,6 @@ None for this work to date. Every book and tool is self-funded and free. [List o
 ```
 Yes. I used Claude to read the call, check the form's word limits and draft a first version of these answers from my own notes. I then rewrote every answer in my own words, checked every figure against my own records, and removed anything I could not stand behind.
 ```
-
 
 ### Fixed-choice answers
 
@@ -237,8 +235,8 @@ Yes. I used Claude to read the call, check the form's word limits and draft a fi
 | Legal Eligibility | Yes, **only if** true | You sign it |
 | Track | **Track II: Independent** | Embedded hosts (Indonesia, Chile, Germany, US quantum, Nigeria) don't fit |
 | Primary Issue Area | **Creative Advocacy** | The one slot that fits; it also waives the prototype requirement |
-| Primary Project Outputs | Creative or artistic work; Educational resources; Community organizing tools; Technology platform or tool (the kit spec) | All four are real deliverables |
-| Project Stage | **Working prototype** | The pieces and guides exist; the kit and pilot do not yet |
+| Primary Project Outputs | Creative or artistic work; Educational resources; Community organizing tools; Technology platform or tool (sealed-note page) | All four are real deliverables |
+| Project Stage | **Working prototype**, or "Deployed with early users" if you can name real users | The pieces and guide exist; sealed notes and the pilot do not yet |
 | Will this serve a charitable purpose? | Yes | Education and public safety |
 | How will you work in the open? | Open sourcing code or other assets; Publishing educational materials; Public workshops or presentations; Another public-facing resource | Matches the milestones |
 | Fellowship Motivation (pick 3) | Funding to focus on my work; Peer learning with a cohort; Technical support or expert advice | Mozilla says it won't fund "funds without the cohort", so peer learning must be in the three |
