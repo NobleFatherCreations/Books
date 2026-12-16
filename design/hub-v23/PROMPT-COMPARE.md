@@ -47,3 +47,15 @@ Updated 2026-12-16. Status words: DONE (evidence named), PARTIAL, NOT DONE, CONF
 - CONFLICT: "Keep the shelf pull-off book opening with description + Click to read" (earlier) vs "Accessible Book Drawer with Read Chapter One above the synopsis" (this one). Both honoured: drawer opens via the kept pull-off flight; primary button reads "Click to read" and links to the first entry (Read Chapter One label where the book has chapter one).
 - Manipulation names beside books: still banned; hero h1 is the directive's own line; pattern names only in Tools pills/search.
 - Build is now ordered. Earlier hold ("don't build until scheme audited") is lifted by this directive's own build order.
+
+## Surgical elevation order (2026-12-16) compared with the build
+
+| Order | Where it stands |
+|---|---|
+| Remove hero pendant and flat pedestal; three covers asymmetric, spine crease, page edge, layered shadows, pointer lift | Built. Pendant, charge ring and plinth deleted from page, CSS and JS. Pointer lift only under hover and fine pointer. |
+| Library fills 1320px, 3 or 4 columns, minmax(260px,1fr) | Built as one continuous grid; shelf names became plaques inside the grid. |
+| Workshop: no charge widget; gallery-framed Portals link card, atelier cards | Built. Link is /portals (live returned 200 this turn). Cards: Press, Casting, Listening Room, NFC guide. |
+| Type and multi-layer backgrounds both modes | Built: grid hairlines, blooms, grain, per-section atmosphere, scroll-linked skylight. Fonts unchanged (Bodoni Var, Hanken Grotesk, Space Mono). |
+| Hover/focus choreography | Built: underline sweeps, radial border light, book lift. |
+| Better book descriptions in writing, font, background | Font and background built. WRITING: only restructured (lede, body, list, who it is for). No sentence was rewritten. New copy needs owner approval. |
+| Flag | The owner has now asked for the pendant in the hero, then Portals only, then none on the homepage. The newest order was followed. |

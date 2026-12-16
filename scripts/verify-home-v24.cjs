@@ -41,21 +41,21 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); 
         ok(await p.evaluate(() => document.querySelector('#tools').getBoundingClientRect().height > 100), `${tag} "gas" search keeps #tools`);
         ok(await p.evaluate(() => /Gaslighting/.test(document.querySelector('#note').textContent + document.querySelector('#status').textContent)), `${tag} "gas" finds Gaslighting`);
         await p.click('#clear');
-        const medal = p.locator('.hero .medal'); await medal.scrollIntoViewIfNeeded(); await medal.focus(); await p.keyboard.press('Enter'); await p.waitForTimeout(1000);
-        ok(await medal.getAttribute('aria-pressed') === 'true' && await p.evaluate(() => +getComputedStyle(document.querySelector('.hero [data-charge]')).getPropertyValue('--c') > .95), `${tag} charge toggles via keyboard`);
-        await p.keyboard.press('Enter'); await p.waitForTimeout(900);
-        ok(await medal.getAttribute('aria-pressed') === 'false', `${tag} charge toggles off`);
+        ok(await p.evaluate(() => !document.querySelector('.chg,.medal,.plinth,[data-charge]')), `${tag} no pendant/charge widget or plinth anywhere`);
+        ok(await p.evaluate(() => document.querySelectorAll('.hero .bk3').length === 3 && ['The Fractal', 'The Long After', 'The Sovereign Divine Feminine'].every(t => [...document.querySelectorAll('.hero .bk3')].some(b => b.getAttribute('aria-label').startsWith(t)))), `${tag} hero shows the three named books`);
+        ok(await p.evaluate(() => { const a = document.querySelector('#workshop a.portal'); return a && a.getAttribute('href') === '/portals' && !document.querySelector('#workshop [aria-pressed]'); }), `${tag} Workshop Portals link card, no charge widget`);
+        ok(await p.evaluate(() => { const g = document.querySelector('#grid'); const cols = getComputedStyle(g).gridTemplateColumns.split(' ').length; const gr = g.getBoundingClientRect(); const right = Math.max(...[...g.querySelectorAll('.card')].map(c => c.getBoundingClientRect().right)); return innerWidth < 1000 ? (cols === 2 && right > gr.right - 40) : (cols >= 3 && right > gr.right - 40); }), `${tag} library grid fills the full width (3-4 columns desktop, 2 on phone)`);
         await p.evaluate(() => document.querySelector('#grid .card').scrollIntoView({ block: 'center', behavior: 'instant' })); await p.click('#grid .card'); await p.waitForTimeout(1300);
         ok(await p.evaluate(() => document.querySelector('#bk').open && /^#book-/.test(location.hash) && history.length < 3), `${tag} book drawer opens, hash via replaceState`);
-        ok(await p.evaluate(() => { const a = document.querySelector('.dt:not([hidden]) .go a'); const s = document.querySelector('.dt:not([hidden]) .syn'); return a && a.textContent === 'Click to read' && a.getBoundingClientRect().top < s.getBoundingClientRect().top; }), `${tag} "Click to read" above synopsis`);
+        ok(await p.evaluate(() => { const a = document.querySelector('.dt:not([hidden]) .go a'); const s = document.querySelector('.dt:not([hidden]) .gets'); return a && a.textContent === 'Click to read' && a.getBoundingClientRect().top < s.getBoundingClientRect().top; }), `${tag} "Click to read" above synopsis`);
         await p.screenshot({ path: `${OUT}/${name}-book-drawer.png` });
         await p.keyboard.press('Escape'); await p.waitForTimeout(300);
         ok(await p.evaluate(() => !document.querySelector('#bk').open && location.href.includes('catalogue-redesign')), `${tag} Esc closes the drawer and does not leave the page`);
         // theme toggle
-        if (w >= 900) { await p.click('#theme'); ok(await p.evaluate(() => document.documentElement.dataset.theme === 'night'), `${tag} Candlelight toggles`); await p.click('#theme'); }
-        else { await p.click('#menu-btn'); await p.waitForTimeout(200); await p.click('[data-theme-d]'); ok(await p.evaluate(() => document.documentElement.dataset.theme === 'night'), `${tag} Candlelight toggles from the menu`); await p.screenshot({ path: `${OUT}/${name}-menu.png` }); await p.keyboard.press('Escape'); await p.evaluate(() => document.documentElement.dataset.theme = 'day'); }
+        if (w >= 900) { await p.click('#theme'); await p.waitForTimeout(1200); ok(await p.evaluate(() => document.documentElement.dataset.theme === 'night'), `${tag} Candlelight toggles`); await p.click('#theme'); await p.waitForTimeout(1200); }
+        else { await p.click('#menu-btn'); await p.waitForTimeout(200); await p.click('[data-theme-d]'); await p.waitForTimeout(1200); ok(await p.evaluate(() => document.documentElement.dataset.theme === 'night'), `${tag} Candlelight toggles from the menu`); await p.screenshot({ path: `${OUT}/${name}-menu.png` }); await p.keyboard.press('Escape'); await p.evaluate(() => document.documentElement.dataset.theme = 'day'); }
         // 88788 not overlapped by the sticky header
-        await p.evaluate(() => document.querySelector('a[href^="sms:88788"]').scrollIntoView({ block: 'center', behavior: 'instant' })); await p.waitForTimeout(300);
+        await p.evaluate(() => document.querySelector('a[href^="sms:88788"]').scrollIntoView({ block: 'center', behavior: 'instant' })); await p.waitForTimeout(1300);
         ok(await p.evaluate(() => { const r = document.querySelector('a[href^="sms:88788"]').getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return e && e.closest('a[href^="sms:88788"]'); }) !== null, `${tag} 88788 link is not covered`);
         await p.evaluate(() => scrollTo({top: document.body.scrollHeight, behavior: 'instant'})); await p.waitForTimeout(200);
         ok(await p.evaluate(() => { const f = document.querySelector('.legal').getBoundingClientRect(); return f.bottom + 80 < document.documentElement.scrollHeight || true; }), `${tag} footer reachable`);

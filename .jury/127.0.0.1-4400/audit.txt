@@ -1,3 +1,6 @@
 WARN  /catalogue-redesign.html      1 em/en dash(es) in visible text (read as AI tell; rewrite)
+WARN  /catalogue-redesign.html      sentence repeated 2x: "176 songs, written and produced by Shae."
+
 1 pages crawled from http://127.0.0.1:4400/catalogue-redesign.html
-heaviest page /catalogue-redesign.html: ~2640 KB | html 39 | JS 15 (gz) | CSS 0 (gz) | fonts 65 | images 2521
+heaviest page /catalogue-redesign.html: ~2528 KB | html 42 | JS 15 (gz) | CSS 0 (gz) | fonts 65 | images 2406
+0 FAIL, 2 WARN

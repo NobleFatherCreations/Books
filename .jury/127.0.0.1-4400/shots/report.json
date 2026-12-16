@@ -17,27 +17,25 @@
   ],
   "failed": [
     "[desktop] https://cloudflareinsights.com/cdn-cgi/rum net::ERR_FAILED",
-    "[desktop] 404 http://127.0.0.1:4400/festival",
     "[desktop] 404 http://127.0.0.1:4400/playbook",
     "[desktop] https://cloudflareinsights.com/cdn-cgi/rum net::ERR_ABORTED",
     "[desktop] https://cloudflareinsights.com/cdn-cgi/rum net::ERR_FAILED",
     "[keyboard] https://cloudflareinsights.com/cdn-cgi/rum net::ERR_FAILED",
     "[hover] https://cloudflareinsights.com/cdn-cgi/rum net::ERR_FAILED",
     "[mobile] https://cloudflareinsights.com/cdn-cgi/rum net::ERR_FAILED",
-    "[mobile] 404 http://127.0.0.1:4400/faith",
-    "[mobile] 404 http://127.0.0.1:4400/music",
+    "[mobile] 404 http://127.0.0.1:4400/nfc/",
     "[reduced] https://cloudflareinsights.com/cdn-cgi/rum net::ERR_FAILED"
   ],
   "desktop": {
-    "loadMs": 401,
+    "loadMs": 335,
     "loaderMs": null,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 204,
+      "lcpMs": 284,
       "lcpElement": "h1#hero-h",
       "cls": 0
     },
-    "height": 15867,
+    "height": 16396,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -64,15 +62,15 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 10982,
+    "loadMs": 10477,
     "loaderMs": null,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 664,
+      "lcpMs": 868,
       "lcpElement": "p.lede",
-      "cls": 0.002
+      "cls": 0
     },
-    "height": 23018,
+    "height": 23264,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -120,6 +118,8 @@
     "/home/user/Books/.jury/127.0.0.1-4400/shots/h-05-hover.png",
     "/home/user/Books/.jury/127.0.0.1-4400/shots/h-06-rest.png",
     "/home/user/Books/.jury/127.0.0.1-4400/shots/h-06-hover.png",
+    "/home/user/Books/.jury/127.0.0.1-4400/shots/h-07-rest.png",
+    "/home/user/Books/.jury/127.0.0.1-4400/shots/h-07-hover.png",
     "/home/user/Books/.jury/127.0.0.1-4400/shots/m-01-hero.png",
     "/home/user/Books/.jury/127.0.0.1-4400/shots/m-02-scroll.png",
     "/home/user/Books/.jury/127.0.0.1-4400/shots/m-03-scroll.png",
@@ -192,8 +192,10 @@
         "label": "button \"The Fractal. Read about it.\"",
         "interactive": true,
         "primary": true,
-        "react": "masked",
-        "changed": []
+        "react": "moves",
+        "changed": [
+          "translate"
+        ]
       },
       {
         "shot": "h-05",
@@ -202,28 +204,37 @@
         "primary": true,
         "react": "moves",
         "changed": [
+          "transform",
+          "translate",
           "boxShadow"
         ]
       },
       {
         "shot": "h-06",
-        "label": "button \"Charge the pendant: hold or tap. The pen\"",
+        "label": "button \"The Sovereign Divine Feminine. Read abou\"",
         "interactive": true,
         "primary": true,
         "react": "moves",
         "changed": [
-          "opacity",
-          "transform"
+          "transform",
+          "translate",
+          "boxShadow"
         ]
+      },
+      {
+        "shot": "h-07",
+        "label": "button \"Search all 14 books\"",
+        "interactive": true,
+        "primary": true,
+        "react": "masked",
+        "changed": []
       }
     ],
     "noHoverChange": [
       "h-03 button \"Listen to Shae's 10-minute guided medita\""
     ],
     "colorOnly": [],
-    "covered": [
-      "button \"The Sovereign Divine Feminine. Read abou\""
-    ],
+    "covered": [],
     "cursorFollower": false
   },
   "reduced": {
@@ -233,6 +244,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 3
+    "contrastNeedsReview": 137
   }
 }

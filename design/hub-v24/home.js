@@ -18,7 +18,13 @@
   /* ---- Daylight / Candlelight (this visit only) ---- */
   const themeBtns = () => [$('#theme'), $('[data-theme-d]')];
   const setTheme = night => { root.dataset.theme = night ? 'night' : 'day'; themeBtns().forEach(b => b.setAttribute('aria-pressed', night)); $('meta[name=theme-color]').content = night ? '#14100D' : '#F7F3EB'; };
-  themeBtns().forEach(b => b.addEventListener('click', () => setTheme(root.dataset.theme !== 'night')));
+  themeBtns().forEach(b => b.addEventListener('click', () => {
+    const go = () => setTheme(root.dataset.theme !== 'night');
+    if (!document.startViewTransition || still()) { go(); return; }
+    const r = b.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, rad = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+    const t = document.startViewTransition(go);
+    t.ready.then(() => root.animate({ clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${rad}px at ${x}px ${y}px)`] }, { duration: 900, easing: 'cubic-bezier(.16,1,.3,1)', pseudoElement: '::view-transition-new(root)' })).catch(() => {});
+  }));
   if (matchMedia('(prefers-color-scheme: dark)').matches) setTheme(true);
 
   /* ---- Calm: stops movement and sound ---- */
@@ -77,20 +83,6 @@
     $$('.sec-head,.twin,.wk,.atelier,.so,.sup,.shelf').forEach(el => { if (el.getBoundingClientRect().top > innerHeight) rv.observe(el); });
     const sg = $('.sigimg'); if (sg) new IntersectionObserver(([e], o) => { if (!e.isIntersecting) return; o.disconnect(); if (!still()) sg.animate([{ clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0 0 0)' }], { duration: 1800, easing: 'cubic-bezier(.5,0,.2,1)' }); }, { threshold: .6 }).observe(sg);
   }
-
-  /* ---- charge ring: hold or tap; keyboard Enter/Space toggles ---- */
-  $$('[data-charge]').forEach(box => {
-    const btn = $('.medal', box); let c = 0, latched = false, raf = 0, down = 0, held = false;
-    const set = v => { c = v; box.style.setProperty('--c', v.toFixed(3)); };
-    const to = (target, ms) => { cancelAnimationFrame(raf); if (still()) { set(target); return; } const a = c, t0 = performance.now(); const step = t => { const k = Math.min(1, (t - t0) / ms); set(a + (target - a) * (1 - Math.pow(1 - k, 3))); if (k < 1) raf = requestAnimationFrame(step); }; raf = requestAnimationFrame(step); };
-    const label = () => { btn.setAttribute('aria-pressed', latched); $('.cl', box).textContent = latched ? 'Charged. Tap to rest it' : 'Hold or Tap to Charge'; };
-    btn.addEventListener('pointerdown', e => { if (e.button) return; down = performance.now(); held = false; btn.setPointerCapture(e.pointerId); if (!still()) to(1, 1400 * (1 - c) + 200); });
-    btn.addEventListener('pointerup', e => { const dur = performance.now() - down; if (dur < 320) { latched = !latched; to(latched ? 1 : 0, 700); held = true; } else { if (c >= .98) latched = true; else to(latched ? 1 : 0, 600); } label(); });
-    btn.addEventListener('pointercancel', () => { to(latched ? 1 : 0, 500); });
-    btn.addEventListener('click', e => { if (e.detail === 0) { latched = !latched; to(latched ? 1 : 0, 700); label(); } });
-    btn.addEventListener('keydown', e => { if (e.key === ' ') e.preventDefault(); });
-    btn.addEventListener('keyup', e => { if (e.key === ' ') { latched = !latched; to(latched ? 1 : 0, 700); label(); } });
-  });
 
   /* ---- library: situations, search ---- */
   const cards = $$('#grid li'), shelves = $$('#grid .shelf'), note = $('#note'), q = $('#q'), status = $('#status'), empty = $('#empty');
@@ -160,4 +152,17 @@
     b.setAttribute('aria-pressed', 'true'); const x = D.lookups.find(l => l.slug === b.dataset.slug);
     box.innerHTML = `<div><h4>What it looks like</h4>${x.says.length ? `<ul>${li(x.says, s => '“' + esc(s) + '”')}</ul>` : ''}<p>${esc(x.def)}</p></div><div><h4>What it isn't</h4>${x.isnt.length ? `<ul>${li(x.isnt, esc)}</ul>` : '<p>Not every hard moment is manipulation. The full entry shows what to rule out.</p>'}</div><div><h4>A safe next step</h4><p>${esc(x.next || 'Step back and write down what happened, in your own words.')}</p></div><p class="lk-foot"><a href="/playbook/${x.slug}">Read the full entry on ${esc(x.label)}</a></p>`;
   }));
+
+  /* ---- v25: hero books follow the pointer; cards light their own edge ---- */
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    const stage = $('.stage');
+    if (stage) {
+      let pf = 0, px = 0, py = 0;
+      const upd = () => { pf = 0; stage.style.setProperty('--ry', (px * 10).toFixed(2) + 'deg'); stage.style.setProperty('--rx', (-py * 6).toFixed(2) + 'deg'); $$('.bk3', stage).forEach(b => { const r = rectOf(b); b.style.setProperty('--mx', ((px * 60 + 50) - 10) + '%'); b.style.setProperty('--my', (py * 40 + 30) + '%'); }); };
+      stage.addEventListener('pointermove', e => { if (still()) return; const r = rectOf(stage); px = (e.clientX - r.left) / r.width - .5; py = (e.clientY - r.top) / r.height - .5; if (!pf) pf = requestAnimationFrame(upd); });
+      stage.addEventListener('pointerleave', () => { px = 0; py = 0; upd(); });
+    }
+    $$('.atelier,.tool,.mu-c,.portal').forEach(el => el.addEventListener('pointermove', e => { const r = rectOf(el); el.style.setProperty('--mx', (e.clientX - r.left) + 'px'); el.style.setProperty('--my', (e.clientY - r.top) + 'px'); }));
+  }
+
 })();

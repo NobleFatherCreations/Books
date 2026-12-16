@@ -1,39 +1,38 @@
 # Scorecard (critic, evidence only)
 
-Idea (one sentence): a calm, warm-parchment "safe room" homepage for a free library of books and tools on manipulation and coercive control, with a handmade glowing resin pendant as the tactile signature object and a Leave-now exit always in reach.
+**Idea (one sentence):** A calm, parchment-and-gold, trauma-aware front door to fourteen free books about manipulation and coercive control, a pattern decoder and handmade glow-in-the-dark resin pieces, from one author who speaks in first person, with a "Leave now" quick-exit and crisis numbers built in.
+
+Not seen: the d-90..92 transition (d-91-after-nav is a bare "Directory listing for /", the nav probe hit the static server root, not a site state; d-90-* frames are blank gradient crops). Page transitions are unjudged, not scored down heavily.
 
 ## Scores
+
 | Area | Score | Evidence |
 |---|---|---|
-| Design | 7.0 | d-01-hero: high-contrast Didone display, gold eyebrow, one gold CTA, book-stack-on-shelf plus pendant; coherent palette and measure. d-04/d-06: ~65-char reading column, drop cap, hairline rules. Costs: d-02 book rows fill only the left 60% of the width and leave a dead right half; d-01 shelf slab with a lone "Hold or Tap to Charge" label looks empty; book covers (illustrated) clash with the quiet editorial shell; d-04..06 is a long wall of text. |
-| Usability | 7.0 | keyboard.skipLinkFirst true, noVisibleFocus [], stuck false; "Leave now" and Calm/Candlelight in the top bar (d-01, m-01); LCP 204 ms desktop, 664 ms throttled phone, CLS 0/0.002, scrollFps 60/60. Costs: h-03 "Listen to Shae's 10-minute..." is in hover.noHoverChange (primary, no reaction); hover.covered lists the Sovereign Divine Feminine card as covered; 404s for /festival, /playbook, /faith, /music in failed[]; m-01 header has no wordmark-to-nav room (Menu collapse OK) but phone hero pushes the visual below the fold; mobile loadMs 10.9 s (2.5 MB images). |
-| Creativity | 6.5 | The charge-the-pendant hold interaction (h-06 moves opacity+transform) and the calm/candlelight/meditate controls are specific to this subject and not a template. But the page structure (hero, topic chips, shelves, long essay) is a known pattern; no signature moment beyond the pendant. |
-| Content | 8.0 | d-04/d-06: first-person voice, specific, non-lecturing, honest about scope ("I'm not a guru"). Real titles and covers (d-02). Straight claims on price/availability. Only WARN: one em dash in the lede (d-01, m-01). |
-| Overall (0.4/0.3/0.2/0.1) | 7.0 | 0.4*7.0+0.3*7.0+0.2*6.5+0.1*8.0 = 2.8+2.1+1.3+0.8 = 7.0 |
+| Design | 7.0 | d-01-hero: high-contrast Didone display (about 80px, tight), one gold accent, eyebrow in tracked caps, three floating book covers with soft shadows; poster-strong static frame. d-03: "Made by hand, with something inside" framed pendant, ornamental rule, pill chips; consistent system. d-04/d-05: drop cap, measure about 650px, good reading rhythm. d-07: dark help block against parchment is a deliberate tonal break. Held back: d-02 book grid mixes real covers with empty cream text-cards ("Screens and judgement", "Festivals") that read as placeholders with big blank interiors; d-07 footer ends in about 250px of dead gradient and the licence line sits at x=48, off the 108px column; d-05 and d-06 are long unbroken prose with no visual events (report height 16396px desktop, 23264px mobile). Beautiful but safe, nothing you would recognise from a crop beyond the type. |
+| Usability | 7.0 | Orientation is instant (d-01: H1, lede, one gold CTA "Start here"). keyboard.skipLinkFirst true, 12 stops, noVisibleFocus and invisibleFocus empty, k-02-focus shows a clear teal ring. "Leave now" always in the header (d-01, m-01). Mobile collapses to Menu plus Leave now (m-01). Costs: hover.noHoverChange has h-03 "Listen to Shae's 10-minute guided meditation" (no reaction, a primary hero link); h-07 "Search all 14 books" reads as masked, not a change; mobile loadMs 10477 under throttle (LCP is fine at 868, so this is asset weight); desktop smallTargets "A 211x23" and "CC BY-NC-ND 4.0 118x20" under 24px height. Failed requests: /playbook 404 (desktop) and /nfc/ 404 (mobile) are internal links that did not resolve on the test server; may be routing from `_redirects`, flagged not scored. 60fps scroll both viewports. |
+| Creativity | 6.0 | The subject-specific ideas are in the product, not the visuals: Quick-exit, Candlelight/Calm/Meditate mode buttons in the header (d-01), "Look up a pattern" chip lookup (d-03). The layout is otherwise a polished editorial landing template (hero, grid, feature band, long-read, footer). No signature moment or concept-driven motion visible; floating books are a common trope. Concept is partially carried, mostly by voice. |
+| Content | 8.0 | Specific, human, honest copy with a real voice (d-04, d-05, d-06: "I won't tell you what happened... I'm not here to sell you my pain", "Take what helps. Leave the rest. You were never too much."). Real covers, real crisis numbers (d-07: 911, 988, 1-800-799-7233, 88788), sources named. Minus: audit WARN repeated sentence "176 songs, written and produced by Shae." and one em dash in the lede (d-01 "pieces—100% free"). |
+| Semantics/SEO | 7.0 | audit: 0 FAIL, 2 WARN; one H1 ("Free books and tools to take your mind back."), descriptive title, sitemap.xml, robots.txt and llms.txt present in the d-91 listing. Only one page crawled; no per-page uniqueness evidence. Dev 8 needs a verified real 404 and JSON-LD evidence, neither shown. |
+| Animations/Transitions | 6.0 | hover: 6 of 7 primary targets "moves" (transform, boxShadow, translate; h-05-hover shows the cover lifting), colorOnly empty, cursorFollower false: good. But noHoverChange has h-03, h-07 is masked, so primary coverage is 5 of 7 to 6 of 7. idleMotion true (book float: d-01 vs r-01 vs k-02 show slight position drift). scrollFps 60. Page transition not evidenced (d-91 is a directory listing). No visible scroll choreography beyond fades. |
+| Accessibility | 8.0 | a11y.violations [] and serious 0 (contrastNeedsReview 137 is a lead, not a fault); skip link first; all focus stops visible (k-02); reduced.hiddenText 0, reduced.moving false (r-01 calm, complete); quick-exit and crisis help built in; text sizes large. Small targets (23px, 20px) cost a point; 137 contrast items need human review, gold eyebrow text on cream (d-01) looks near the limit. |
+| WPO | 7.0 | Desktop LCP 284 ms, CLS 0; mobile throttled LCP 868 ms (p.lede), CLS 0; JS 15 KB gz, CSS inline, fonts 65 KB; no loader. Against: heaviest page about 2528 KB, images 2406 KB (many full covers); mobile loadMs 10477 ms throttled; the page is 23264px tall mobile. Under the 3 MB line but little headroom. |
+| Responsive | 7.5 | overflowX false and offenders [] at both widths; m-01 is composed (display type fills the width, books stack under the CTA, Menu plus Leave now in the header, 44px+ buttons); m-04 prose is comfortable with indented bullets; m-06 footer stacks cleanly. Costs: m-01 hero pushes the books below the fold, and the m-06 footer ends in about 500px of empty gradient; smallTargets on mobile "A 199x22" and the licence link 20px. |
+| Markup/Meta-data | 7.0 | audit 0 FAIL; og.png exists in the d-91 listing; title and viewport fine; a11y has no unnamed controls. The buttons "The Fractal. Read about it." etc. have accessible names. Meta description, OG and Twitter tag presence is not itemised in the audit output, so not credited above 7. Console errors are all the blocked beacon (ignored). |
 
-## Developer areas
-| Area | Score | Evidence |
-|---|---|---|
-| Semantics/SEO | 8 | audit 0 FAIL; one h1 (desktop.h1); unique descriptive title; sitemap.xml, robots.txt, llms.txt present in listing (d-91). |
-| Animations/Transitions | 6 | Hover: 5 of 6 primary targets move (transform/boxShadow) and colorOnly is empty, good; h-03 has none, h-04 only masked. d-90..d-92: page transition frames are not usable evidence (d-91 is a server directory listing, a test-routing artifact of "/" ); no continuous transition proven. Reduced motion calm (reduced.moving false). |
-| Accessibility | 8 | axe violations [], serious 0; skip link first; every stop has a visible focus (k-*); reduced.hiddenText 0; contrastNeedsReview 3 to clear; small targets 23 px link and 20 px licence link (smallTargets). |
-| WPO | 6 | Page ~2640 KB, images 2521 KB (under the 3 MB line but heavy); JS 15 KB gz; LCP 204/664 ms; CLS ~0; but mobile loadMs 10982 ms on throttled 4G. |
-| Responsive | 8 | m-01, m-04: no overflowX, no offenders, readable 390 px type, clear Leave-now/Menu header; hero visual dropped under the copy and cropped by the pendant at the right edge (m-01 bottom). smallTargets 22 px link. |
-| Markup/Meta-data | 8 | audit 0 FAIL; og.png exists; lang and viewport pass. Cloudflare beacon CORS noise on localhost is environment, not scored. |
+## Weighted overall
+0.4 x 7.0 + 0.3 x 7.0 + 0.2 x 6.0 + 0.1 x 8.0 = 2.80 + 2.10 + 1.20 + 0.80 = **6.9**
 
-## Visible defects
-- d-02: right 40% of the Books shelves is empty beside two-book rows.
-- d-01: the shelf slab under the books is a blank beige block with one small label.
-- d-91: navigation landed on a bare "Directory listing for /" (logo href "/" resolved on the test server; check that it is correct live).
-- m-01: pendant overlaps the third book at the bottom of the hero.
-- 404 targets in report.failed: /festival, /playbook, /faith, /music.
+Honorable-Mention territory (bar 6.5); below the 7.2 to 7.6 Site-of-the-Day average, chiefly on Creativity and the lack of a signature moment.
 
-## Top 8 fixes (most gain first)
-1. d-02: fill the book shelves (grid of 4 to 5 covers or a feature plus list) so the right half is not empty; +0.4 Design.
-2. Hover: give h-03 (guided meditation link) and h-04 a motion response (underline draw, arrow nudge, lift) so noHoverChange is empty; +0.3 Animations, +0.2 Usability.
-3. Fix the 404 internal links (/festival, /playbook, /faith, /music in report.failed) or confirm they are proxy routes live; +0.3 Usability.
-4. d-01: replace the empty shelf slab with a purposeful treatment (caption row, book labels, or shorter slab) and keep the pendant from overlapping the book on phone (m-01); +0.3 Design.
-5. WPO: convert the cover images to AVIF/WebP at display size and lazy-load below the fold; target page <1.2 MB and lower mobile loadMs (10.9 s); +1 WPO.
-6. Creativity: carry the pendant's "charge/glow" idea into one more moment (a section that warms up as you scroll, or the Candlelight mode shown in a screenshot); +0.5 Creativity.
-7. Break up the long essay (d-04..d-06) with a pull quote or marginal note and a visual pause; +0.2 Design.
-8. Raise small targets (211x23 and 118x20 links in smallTargets) to 24 px minimum and clear the 3 contrast "needs review" items; +0.5 Accessibility.
+## Ranked fixes (most score gained first)
+
+1. **Creativity / Design: no signature moment.** d-01 to d-07 are a competent landing page. Make the existing concept (quiet, safe, "take your mind back") drive one visible interaction: for example the Candlelight/Calm header buttons visibly change the whole page's light and type (show it in a screenshot pair), or the pattern chips (d-03) open an inline decoder card in place. Worth up to +1 Creativity and +0.5 Design.
+2. **Design: d-02 book grid has empty text-cards.** "Screens and judgement", "Festivals" and "The bigger picture" cards (about 280x420 px) are mostly blank cream with 2 lines of text. Shrink them to header-sized dividers spanning the row, or put a cover or a number in them, so the grid reads as rhythm not gaps. +0.5 Design.
+3. **Animations: h-03 (noHoverChange) and h-07 (masked).** The hero meditation link and "Search all 14 books" give no response. Give them the same lift or underline-draw (transform plus underline scaleX, 200 ms) the covers use, so all 7 primary targets answer. +0.5 to +1 Animations, +0.3 Usability.
+4. **Design / Responsive: dead space at the bottom of d-07 and m-06.** About 250px (desktop) and 500px (phone) of empty gradient below the licence line; the licence line at x=48 breaks the 108px column. Trim the footer's bottom padding and align the line to the grid. +0.3 Design.
+5. **Usability / Accessibility: small targets.** "A 211x23", "A 199x22" and the "CC BY-NC-ND 4.0 118x20" link are under 24 px tall. Pad them to at least 24 px, ideally 44 px on phone. +0.3 Usability, +0.5 Accessibility.
+6. **WPO: 2406 KB of images, mobile loadMs 10477.** Serve the covers as AVIF or WebP at display size (about 290px wide in the grid), loading="lazy" below the fold, so the page is under 1.5 MB. +0.5 WPO.
+7. **Design: long-read sections d-04 to d-06 are a wall of prose.** About 3 screens with only a drop cap and one rule. Add pull quotes or a break element that echoes the hero covers, keeping the 650 px measure. +0.3 Design.
+8. **Content: audit WARNs.** "176 songs, written and produced by Shae." appears twice; replace one. Replace the em dash in the lede (d-01 "pieces—100% free") with a comma or full stop. +0.2 Content.
+9. **Usability: internal 404s.** /playbook (desktop) and /nfc/ (mobile) returned 404 during the run. If these are only Netlify rewrites missing on the bare server, ignore; otherwise fix the hrefs. Up to +0.3 Usability.
+10. **Evidence gap: page transitions.** d-90 frames are blank and d-91 is a directory listing; the transition probe did not exercise a real internal link. Re-run against a link (e.g. "About") to earn Animations points.

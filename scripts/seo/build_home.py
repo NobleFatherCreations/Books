@@ -60,7 +60,7 @@ def meta_def(slug):
 
 
 HERO = ["longafter", "fractal", "feminine"]
-PENDANTS = {"hero": "portal-0", "shop": "portal-4"}
+PENDANTS = {"shop": "portal-4"}
 
 
 def entry(slug):
@@ -83,6 +83,17 @@ def pend(name, key, width=560, q=70):
     return f"/media/v18/{out.name}", im.width, im.height
 
 
+def palette(src):
+    """Two dominant, saturated colours from a cover, used for that book's own atmosphere."""
+    im = Image.open(src).convert("RGB").resize((48, 72)); q = im.quantize(6).convert("RGB")
+    cols = [c for n, c in sorted(q.getcolors(), reverse=True)]
+    sat = lambda c: (max(c) - min(c)) / (max(c) or 1) * (1 if 40 < sum(c) / 3 < 220 else .35)
+    cols.sort(key=lambda c: -sat(c)); a = cols[0]
+    b = next((c for c in cols[1:] if sum(abs(x - y) for x, y in zip(a, c)) > 90), cols[-1])
+    hx = lambda c: "#%02x%02x%02x" % c
+    return hx(a), hx(b)
+
+
 def paper():
     """Tiny seamless paper-grain tile (the directive asks for an inline SVG feTurbulence; this returns that data URI)."""
     svg = ("<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/>"
@@ -100,12 +111,12 @@ def main():
         b["img"], b["w"], b["h"] = webp(src, b["slug"], 340, 72)
         b["imgMd"] = webp(src, b["slug"], 480, 76)[0]
         b["imgLg"] = webp(src, b["slug"], 760)[0]
+        b["c1"], b["c2"] = palette(src)
     for t in d["tools"]:
         t["img"], t["w"], t["h"] = webp(ROOT / "content/covers/signed" / t["cover"], t["slug"], 360, 72)
     guide_img = webp(SRC / "img" / d["guide"]["img"], "nfc-guide", 640)[0]
     so, sw, sh = webp(SRC / "sources-cover.png", "sources", 760, 84)
     pa = {k: (pend(k, v + "-day"), pend(k, v + "-night")) for k, v in PENDANTS.items()}
-    names = {"hero": "portal-0", "shop": "portal-1"}
     shelf_name = {s["id"]: s["name"] for s in d["shelves"]}; shelf_name["bigger"] = d["bigger"]["name"]
     shelf_why = {s["id"]: s["why"] for s in d["shelves"]}; shelf_why["bigger"] = d["bigger"]["why"]
     order = [b for s in d["shelves"] for b in d["books"] if b["shelf"] == s["id"]] + [b for b in d["books"] if b["shelf"] == "bigger"]
@@ -119,21 +130,13 @@ def main():
     def roman(n, label):
         return (f'<div class="rule" role="separator" aria-label="Section {n}: {E(label)}"><i></i><span aria-hidden="true">{n}</span><i></i></div>')
 
-    # ---- hero: three bound books + the pendant ----
+    # ---- hero: three bound books ----
     def book3d(slug, cls):
         b = books[slug]
         return (f'<button class="bk3 {cls}" type="button" data-open="{slug}" aria-label="{E(b["title"])}. Read about it.">'
                 f'<span class="bx"><span class="fr"><img src="{b["imgMd"]}" width="480" height="{round(480 * b["h"] / b["w"])}" alt="" decoding="async"{" fetchpriority=high" if slug == "longafter" else ""}><span class="sp"></span></span>'
                 f'<span class="pg"></span><span class="bk"></span></span><span class="cs"></span></button>')
-    def charge(key, lead):
-        day, night = pa[key]
-        return (f'<div class="chg" data-charge><button class="medal" type="button" aria-pressed="false" aria-label="Charge the pendant: hold or tap. The pendant glows when charged.">'
-                f'<span class="halo" aria-hidden="true"></span><span class="ph"><img class="d" src="{day[0]}" width="{day[1]}" height="{day[2]}" alt="A handmade resin pendant with gold flecks, seen in daylight" decoding="async" loading="{lead}">'
-                f'<img class="n" src="{night[0]}" width="{night[1]}" height="{night[2]}" alt="" decoding="async" loading="{lead}"></span>'
-                f'<svg class="ring" viewBox="0 0 100 125" aria-hidden="true" focusable="false"><path class="tr" d="M50 1.5A48.5 61 0 1 1 50 123.5A48.5 61 0 1 1 50 1.5"/><path class="fg" d="M50 1.5A48.5 61 0 1 1 50 123.5A48.5 61 0 1 1 50 1.5" pathLength="1"/></svg></button>'
-                f'<span class="cast" aria-hidden="true"></span><span class="cap"><span class="cl">Hold or Tap to Charge</span></span></div>')
-    hero_stage = (f'<div class="stage" aria-label="Three books and a handmade pendant on a gallery plinth"><div class="books">{book3d("fractal","l")}{book3d("longafter","c")}{book3d("feminine","r")}</div>'
-                  f'{charge("hero", "eager")}<div class="plinth" aria-hidden="true"></div></div>')
+    hero_stage = (f'<div class="stage" aria-label="Three of the books, standing in the light"><div class="books">{book3d("fractal","l")}{book3d("longafter","c")}{book3d("feminine","r")}</div></div>')
 
     # ---- library ----
     shelves_html = ""
@@ -144,11 +147,15 @@ def main():
         shelves_html += (f'<section class="shelf" data-shelf="{sid}" aria-label="{E(shelf_name[sid])}"><header><h3>{E(shelf_name[sid])}</h3><p>{E(shelf_why[sid])}</p></header>'
                          f'<ul class="row" role="list">{cards}</ul></section>')
     def article(b):
-        about = "".join(f"<p>{E(x)}</p>" for x in b["about"]); gets = "".join(f"<li>{E(x)}</li>" for x in b["gets"])
+        paras = [f"<p>{E(x)}</p>" for x in b["about"]]
+        lede = f'<p class="dlede">{E(b["about"][0])}</p>' if b["about"] else ""
+        rest = "".join(paras[1:]); gets = "".join(f"<li>{E(x)}</li>" for x in b["gets"])
         go = FIRST.get(b["slug"]) or f"/{b['slug']}"
-        return (f'<article class="dt" data-slug="{b["slug"]}" aria-labelledby="h-{b["slug"]}" hidden><div class="dt-cov"><span class="spine"></span><img src="{b["imgLg"]}" width="760" height="{round(760 * b["h"] / b["w"])}" alt="{E(b["title"])}, cover" decoding="async"></div>'
+        return (f'<article class="dt" data-slug="{b["slug"]}" aria-labelledby="h-{b["slug"]}" style="--c1:{b["c1"]};--c2:{b["c2"]}" hidden><div class="dt-bg" aria-hidden="true"></div>'
+                f'<div class="dt-cov"><span class="spine"></span><img src="{b["imgLg"]}" width="760" height="{round(760 * b["h"] / b["w"])}" alt="{E(b["title"])}, cover" decoding="async"></div>'
                 f'<div class="dt-tx"><p class="eyebrow">{E(shelf_name[b["shelf"]])}</p><h3 id="h-{b["slug"]}">{E(b["title"])}</h3><p class="hook">{E(b["hook"])}</p>'
-                f'<p class="go"><a class="btn gold" href="{go}">Click to read</a></p><div class="syn">{about}</div><h4>What you get</h4><ul>{gets}</ul><p class="for"><b>Best for</b> {E(b["for"])}</p>'
+                f'<p class="go"><a class="btn gold" href="{go}">Click to read</a></p>{lede}<div class="syn">{rest}</div><h4>What you get</h4><ul class="gets">{gets}</ul>'
+                f'<aside class="for"><b>Who it is for</b>{E(b["for"])}</aside>'
                 f'<div class="dnav"><button class="btn" type="button" data-prev>Previous book</button><button class="btn" type="button" data-next>Next book</button></div></div></article>')
     articles = "".join(article(b) for b in order)
     chips = "".join(f'<button class="chip" type="button" data-s="{s["id"]}" aria-pressed="false">{E(s["label"])}</button>' for s in d["situations"])
@@ -177,7 +184,12 @@ def main():
         f'<ol class="steps" aria-label="The practice, in four moves"><li>A reaction</li><li>The belief under it</li><li>Where it came from</li><li>One true thing to do</li></ol>'
         f'<a class="btn" href="/shadowroot">Begin the Root</a></div></article>')
     nsongs = len(json.loads((ROOT / "instruments/music/MANIFEST.json").read_text())["tracks"])
-    making = "".join(f'<article class="atelier">{"<img src=/media/v18/seal-wax-168.webp width=84 height=84 alt= loading=lazy decoding=async>" if m["slug"] == "press" else ""}<div><h3>{E(m["title"])}</h3><p>{E(m["line"])}</p></div></article>' for m in d["making"])
+    sd, sn = pa["shop"]
+    portal = (f'<a class="portal" href="/portals"><span class="mat"><img class="d" src="{sd[0]}" width="{sd[1]}" height="{sd[2]}" alt="A handmade resin pendant with gold flecks, seen in daylight" loading="lazy" decoding="async">'
+              f'<img class="n" src="{sn[0]}" width="{sn[1]}" height="{sn[2]}" alt="" loading="lazy" decoding="async"></span>'
+              f'<span class="plate">The Portals<span>Handmade resin pendants that glow in the dark. See them all.</span></span></a>')
+    DROP = ic('<path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-4 3-6 6-10z"/>')
+    making = "".join(f'<article class="atelier"><span class="m">{"<img src=/media/v18/seal-wax-168.webp width=84 height=84 alt= loading=lazy decoding=async>" if m["slug"] == "press" else DROP}</span><div><h3>{E(m["title"])}</h3><p>{E(m["line"])}</p></div></article>' for m in d["making"])
     pay = "".join(f'<a class="btn" href="{E(p["url"])}" target="_blank" rel="noopener noreferrer">{E(p["name"])} {E(p["handle"])}</a>' for p in d["support"])
 
     # ---- the founder story, verbatim, with the pull-quote placed after the paragraph that holds the sentence ----
@@ -205,7 +217,7 @@ def main():
         {"@type": "Brand", "name": "Noble Father Creations", "url": "https://noblefathercreations.com/"},
         {"@type": "Product", "name": "Handmade strontium resin pendants", "brand": {"@type": "Brand", "name": "Noble Father Creations"},
          "description": "Handmade resin pendants that glow in the dark.", "url": "https://noblefathercreations.com/portals",
-         "image": "https://noblefathercreations.com" + pa["hero"][0][0]}]}
+         "image": "https://noblefathercreations.com" + pa["shop"][0][0]}]}
     faq_ld = json.dumps(ld, ensure_ascii=False)
 
     nav = [("books", "Books"), ("tools", "Tools"), ("workshop", "Workshop"), ("music", "Music"), ("about", "About"), ("help", "Get help")]
@@ -259,8 +271,8 @@ def main():
 <p class="muted">Strontium resin pendants charge in daylight and glow when the lights go out. Wax seals and resin figures carry a song, a message or a memory.</p>
 <p class="acts"><a class="btn gold" href="/portals">See the pendants</a></p>
 <p class="muted small">What is available, and what each piece costs, is shown on the pendants page.</p></div>
-<div class="wk-r">{charge("shop", "lazy")}</div>
-<div class="ateliers">{making}<a class="atelier" href="{E(d["guide"]["url"])}"><img src="{guide_img}" width="640" height="632" alt="" loading="lazy" decoding="async"><span><b>{E(d["guide"]["title"])}</b><span>{E(d["guide"]["line"])}</span></span></a></div>
+<div class="wk-r">{portal}</div>
+<div class="ateliers">{making}<a class="atelier" href="#music"><span class="m">{PLAY}</span><div><h3>The Listening Room</h3><p>Call-outs, love songs, festival anthems.</p></div></a><a class="atelier" href="{E(d["guide"]["url"])}"><span class="m"><img src="{guide_img}" width="640" height="632" alt="" loading="lazy" decoding="async"></span><div><h3>{E(d["guide"]["title"])}</h3><p>{E(d["guide"]["line"])}</p></div></a></div>
 </div></section>
 
 {roman("IV", "The Listening Room")}
