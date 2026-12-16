@@ -664,7 +664,7 @@
       scrollTo({ top: cur, behavior: 'instant' }); raf = requestAnimationFrame(step);
     };
     const wheel = e => {
-      if (e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || sheet.hasAttribute('data-open')) return;
+      if (e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || document.documentElement.classList.contains('has-sheet')) return;
       const d = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * innerHeight : e.deltaY;
       if (e.deltaMode === 0 && Math.abs(d) < 50 && !active) return;   // small, continuous deltas are a trackpad: leave them native
       e.preventDefault();
