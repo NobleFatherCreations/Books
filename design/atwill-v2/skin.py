@@ -557,6 +557,32 @@ form.find button{min-height:52px;padding:0 20px;border-radius:0;border:2px solid
 }
 html:has([data-discreet][aria-pressed=true]) .aw-exhibit{display:none}
 @media print{.aw-exhibit{display:none}}
+
+/* ---------------------------------------------------------------- polish 16 Dec: one left edge, every text page on a sheet */
+main#text>.wrap:has(>.lede){position:relative;background:var(--sheet);border:1px solid rgba(27,39,128,.3);padding:20px 18px 24px!important;margin:24px 16px 0;max-width:calc(var(--col) + 40px);
+background-image:linear-gradient(var(--fg),var(--fg)),linear-gradient(var(--fg),var(--fg));background-size:100% 5px,100% 1px;background-position:0 0,0 9px;background-repeat:no-repeat;box-shadow:7px 7px 0 -1px #f9f1d0,7px 7px 0 0 rgba(27,39,128,.38)}
+main#text>.wrap:has(>.lede)>.lede:first-child{margin-top:8px}
+@media (prefers-color-scheme:dark){main#text>.wrap:has(>.lede){border:0;box-shadow:7px 7px 0 -1px var(--sheet),7px 7px 0 0 var(--canary)}}
+/* the whole book: each chapter is its own sheet inside the bound copy, not a sheet in a sheet */
+main#text>.wrap:has(>section[id]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+main#text>.wrap:has(>section[id])>:is(.lede,ol){background:var(--sheet);margin:0 0 32px;padding:16px 18px;border:1px solid rgba(27,39,128,.3)}
+main#text>.wrap>section[id]{background:var(--sheet);border:1px solid rgba(27,39,128,.3);border-top:5px solid var(--fg);padding:8px 18px 20px;margin:0 0 40px;box-shadow:7px 7px 0 -1px #f9f1d0,7px 7px 0 0 rgba(27,39,128,.38)}
+main#text>.wrap>section[id] .short{background:var(--carbon)!important;border:0!important;box-shadow:none!important;background-image:none!important;padding:12px 14px!important}
+@media (prefers-color-scheme:dark){main#text>.wrap:has(>section[id])>:is(.lede,ol),main#text>.wrap>section[id]{border-color:var(--line)}main#text>.wrap>section[id]{border-top-color:var(--canary);box-shadow:7px 7px 0 -1px var(--sheet),7px 7px 0 0 var(--canary)}}
+html:has([data-discreet][aria-pressed=true]) :is(main#text>.wrap:has(>.lede),main#text>.wrap>section[id],main#text>.wrap:has(>section[id])>:is(.lede,ol)){background:none!important;border:0!important;box-shadow:none!important;background-image:none!important}
+@media (min-width:700px){main#text>.wrap:has(>.lede){padding:24px 28px 28px!important}}
+@media (min-width:1100px){
+ main#text:has(>.wrap>.lede){box-sizing:border-box;max-width:66rem;margin:0 auto;padding:0 calc(24rem - 56px) 0 0}
+ main#text>.wrap:has(>.lede){margin:32px 0 0;max-width:none}
+ body:not(:has(.hero)) footer{box-sizing:border-box;max-width:66rem;margin:0 auto;padding-right:calc(24rem - 56px)}
+ body:not(:has(.hero)) footer .wrap{margin-left:0;max-width:calc(var(--col) + 56px)}
+ body.aw-crisis main#text:has(article){box-sizing:border-box;max-width:66rem;margin:0 auto;padding-left:0;padding-right:calc(24rem - 56px)}
+ body.aw-crisis main#text:has(article)>:is(.short,.callnow){max-width:calc(var(--col) + 56px);margin-left:0}
+}
+@media (max-width:519px){.find{flex-wrap:wrap;row-gap:12px}form.find input{flex:1 1 100%;min-width:0}form.find button{flex:0 0 auto}}
+.results:empty{display:none!important}
+main#text>.wrap>section[id]>h2:first-child{margin-top:16px!important}
+@media print{main#text>.wrap,main#text>.wrap>section[id]{box-shadow:none!important;border:0!important;background:none!important}}
 /* ---------------------------------------------------------------- the copy set: each Part on its own copy stock */
 :root{--stock:#f3e08a}html[data-part=ii],#part-ii{--stock:#f4c9d3}html[data-part=iii],#part-iii{--stock:#ecc466}html[data-part=iv],#part-iv{--stock:#cfe3b8}html[data-part=v],#part-v{--stock:#c3d8ef}html[data-part=vi],#part-vi{--stock:#ecdcb9}html[data-part=vii],#part-vii{--stock:#ddcdea}html[data-part=viii],#part-viii{--stock:#f3c7ab}
 @media (prefers-color-scheme:light){
@@ -826,7 +852,7 @@ def POST(kind, slug, h):
     # (it replaces the stamp/folder plate that used to repeat at the end of every chapter)
     if kind == "chapter" and slug not in CRISIS and (HERE / "art" / f"title-{slug}.avif").exists():
         fig = (f'<figure class="aw-exhibit" aria-hidden="true"><picture><source srcset="{BASE}/art/title-{slug}.avif" type="image/avif">'
-               f'<img src="{BASE}/art/title-{slug}.webp" width="720" height="540" alt="" decoding="async"></picture></figure>')
+               f'<img src="{BASE}/art/title-{slug}.webp" width="720" height="540" alt="" fetchpriority="high" decoding="async"></picture></figure>')
         h, n = re.subn(r'(<p class="q"[^>]*>.*?</p>)', lambda m: m.group(1) + fig, h, count=1, flags=re.S)
         assert n == 1, f"title image: no question line on {slug}"
     return h
