@@ -69,3 +69,17 @@ While your active design skills have total creative authority over the aesthetic
 ## Owner correction, 2026-12-16 (verbatim, added mid-session; supersedes the pendant-in-hero parts above)
 
 "To be clear the portal pendants are supposed to be on the seperate portal page - the main hub should navigate the books.  Keep the book opening off shelf physics with the description that was built to enter the book - but everything else I expect to be fully reimagined"
+
+
+---
+## Owner orders, 2026-12-16 (verbatim, added mid-session)
+
+"Outline when you will activate every skill and use it not just read its file in this process"
+
+"You will use each skill to its highest capability.  You will never again cut corners in any way"
+
+(Session note: the design-director skill's New track says three directions are shown as phone hero comps and the owner picks by picture; the awwwards skill says three scored concepts. Both are being done before any page code.)
+
+## Owner order repeated, 2026-12-16 (after the three comps were sent)
+"You will use each skill to its highest capability.  You will never again cut corners in any way"
+Session note: three phone comps (design/hub-v23/comps/sheet.png) sent; the owner's pick question was not answered yet. Skills actually invoked via the Skill tool this turn: visual-art-director, behavioral-ux-architect, impeccable (critique run as two isolated sub-agents, A then B).
