@@ -129,7 +129,7 @@ Adults being pressured by a partner, relative, employer, group or scammer who ca
 Fourteen free books and three tools live, no sign-up. About 1,000 visits in the last 90 days (Cloudflare count). [Confirm: 100+ handmade NFC pieces gifted at one festival.] Pre-launch for this project: no funding, partners or outside reviewers yet. Measuring: kits placed, sites running them, reader feedback.
 ```
 
-**Project Impact** (146 / 150 words)
+**Project Impact** (147 / 150 words)
 
 ```
 If this works, resisting manipulation stops being something you must find, join and be tracked to use. A librarian prints a kit on Monday and has it working by Friday. The open Tap Kit becomes a default for any public-interest information that has to reach people privately: safety, rights, health, scams.
@@ -161,7 +161,7 @@ Q4 (Mar-May): Publish Tap Kit v1 under an open licence, with a plain report of w
 [Confirm reviewer and partner names only once they agree in writing.]
 ```
 
-**Public benefit (Section 3)** (119 / 150 words)
+**Public benefit (Section 3)** (122 / 150 words)
 
 ```
 Beyond the people who tap an object: libraries, shelters, schools and small nonprofits get a free, printable, private way to share safety information without buying software or collecting data. Families and friends who find a piece can pass it on. Designers and researchers get an open specification they can reuse for any public-interest message.
