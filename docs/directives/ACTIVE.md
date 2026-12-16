@@ -63,3 +63,9 @@ While your active design skills have total creative authority over the aesthetic
 2. **Execute `/jury` / `/impeccable critique` + Playwright Verification at `1440x900` and `390x844`:**
    - Run automated assertions verifying: `0` console errors/warnings, `< 850 KB` transfer, `0` storage/cookies, `100%` of mobile touch targets `>= 44x44px`, `100%` of text `>= 15px`, `"gas"` search working without hiding `#tools`, accessible book drawer, and zero overlap between `Leave now` and the `88788` crisis block.
    - Capture full-page and fold screenshots at `1440x900` and `390x844`. Run your critique skill (`/jury` or `/impeccable critique`) against the rendered screenshots—rejecting any generic layout patterns, visual dead zones, or weak typography—and iterate through at least two full polish passes until every single category is an undeniable **10/10**.
+
+
+---
+## Owner correction, 2026-12-16 (verbatim, added mid-session; supersedes the pendant-in-hero parts above)
+
+"To be clear the portal pendants are supposed to be on the seperate portal page - the main hub should navigate the books.  Keep the book opening off shelf physics with the description that was built to enter the book - but everything else I expect to be fully reimagined"
