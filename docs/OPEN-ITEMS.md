@@ -627,3 +627,7 @@ Full checklist of every recommended fix and its state: `docs/RELEASE-CHECK.md`.
 - [ ] NOT deployed: The Listening Room (its 176 songs, about 1.26 GB, are not in the repo; a deploy from here would delete them; its only change is a menu count). The Repair (held for its own v5 remake). Fractal² and the shop sites (outside this round).
 - [ ] The v5 remakes now build into library/<slug> (promoted 14 Dec); the redesign sessions work there. The engine and the homepage builder take the drawer from scripts/book/house-template.html.
 - Deploys need the "Books deploy" environment (network: noblefathercreations.com, api.netlify.com, netlify-mcp.netlify.app) and NODE_USE_ENV_PROXY=1 for the Netlify upload.
+
+## At Will v5.3 design pass (16 Dec 2026): built, checked, NOT live
+- [ ] Deploy blocked: Netlify refused deploy 6b221e6483595e7541bb39ba with "Skipped due to account credit usage exceeded" (owner's Netlify account out of credits). Everything else is done and committed: pipeline passed (SEO, credits, screenshots, axe 0, LCP ≤2.0 s), release check PASS for atwill and hub, v5.3 in sites.json + on-page Updates note. Once credits are restored: `bash scripts/stage-release.sh atwill`, deploy from the staging copy (deploy-site skill step 6), `node scripts/verify-deployed.mjs atwill`, `python3 scripts/record-deploy.py atwill <deployId> "v5.3 design pass"`. The hub (homepage) was rebuilt too and needs its own "deploy the homepage".
+- [ ] FAQ page with FAQPage schema: none in At Will (no FAQ chapter exists and the text is frozen); owner decides whether to write one.
