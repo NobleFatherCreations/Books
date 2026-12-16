@@ -156,11 +156,11 @@
     "buildCommand": "python3 scripts/seo/build_home.py && python3 scripts/seo/build_site.py && python3 scripts/visit-counter.py hub/catalogue-redesign.html hub/topics.html hub/about.html",
     "lastDeploy": {
       "date": "2026-12-16",
-      "version": "v20.2",
-      "deployId": "6b21fba7fe8e55c7831a4ee9",
-      "commit": "fb88b6f19",
-      "branch": "feat/codex-v20-merge",
-      "note": "Homepage: reading sheet, lights-out Portals, seal merged with dock, readable type; scroll error fixed"
+      "version": "v20.3",
+      "deployId": "6b22e6cddc62f183aa75f25a",
+      "commit": "26165e564",
+      "branch": "claude/sharp-fermi-eipuf9",
+      "note": "Homepage v20.3: restored live look, book-open panel, meditation on/off box"
     },
     "visitCounter": "Homepage only. Function /api/visits (hub/netlify/functions/visits.mjs) needs Netlify env var CF_API_TOKEN (saved by the owner as CF_API_TOKEN1; the function reads either) (Functions scope). scripts/visit-counter.py adds the counter to the homepage and the Cloudflare beacon to any page missing it; it is chained in buildCommand.",
     "buildNote": "v19 (2026-11-21, deployed): build ONLY with buildCommand (build_site.py writes the SEO head). build_site.py rewrites hub/og.png; restore with git checkout if the card is not meant to change. Test: node scripts/verify-hub.mjs http://127.0.0.1:8765/"
