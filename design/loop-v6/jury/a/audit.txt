@@ -1,0 +1,46 @@
+FAIL  /a/                           missing meta description
+FAIL  /a/index.html                 missing meta description
+FAIL  /a/chapter.html               missing meta description
+FAIL  /a/hard.html                  missing meta description
+FAIL  /a/contents.html              missing meta description
+WARN  /a/                           no canonical link
+WARN  /a/                           missing og:title
+WARN  /a/                           missing og:description
+WARN  /a/                           missing og:image
+WARN  /a/                           missing twitter:card
+WARN  /a/                           no favicon link
+WARN  /a/index.html                 no canonical link
+WARN  /a/index.html                 missing og:title
+WARN  /a/index.html                 missing og:description
+WARN  /a/index.html                 missing og:image
+WARN  /a/index.html                 missing twitter:card
+WARN  /a/index.html                 no favicon link
+WARN  /a/chapter.html               no canonical link
+WARN  /a/chapter.html               missing og:title
+WARN  /a/chapter.html               missing og:description
+WARN  /a/chapter.html               missing og:image
+WARN  /a/chapter.html               missing twitter:card
+WARN  /a/chapter.html               no favicon link
+WARN  /a/chapter.html               sentence repeated 2x: "Why can’t I stop checking my phone?"
+WARN  /a/chapter.html               sentence repeated 2x: "What should I notice while I read this?"
+WARN  /a/hard.html                  no canonical link
+WARN  /a/hard.html                  missing og:title
+WARN  /a/hard.html                  missing og:description
+WARN  /a/hard.html                  missing og:image
+WARN  /a/hard.html                  missing twitter:card
+WARN  /a/hard.html                  no favicon link
+WARN  /a/contents.html              no canonical link
+WARN  /a/contents.html              missing og:title
+WARN  /a/contents.html              missing og:description
+WARN  /a/contents.html              missing og:image
+WARN  /a/contents.html              missing twitter:card
+WARN  /a/contents.html              no favicon link
+WARN  /a/contents.html              heading level skips h1 -> h3
+WARN  site                          404 page has no <h1> (design it: a way back, in the site voice)
+WARN  site                          no robots.txt
+WARN  site                          no sitemap
+WARN  site                          no valid JSON-LD on any page (Person, Organization or WebSite)
+
+5 pages crawled from http://127.0.0.1:4410/a/
+heaviest page /a/: ~6 KB | html 6 | JS 0 (gz) | CSS 0 (gz) | fonts 0 | images 0
+5 FAIL, 37 WARN

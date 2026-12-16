@@ -1,2 +1,80 @@
 shooting home: http://127.0.0.1:4410/a/
 shooting a-item: http://127.0.0.1:4410/a/index.html
+shooting 404: http://127.0.0.1:4410/__shoot-missing-page-1797401570016
+[
+  {
+    "page": "home",
+    "url": "http://127.0.0.1:4410/a/",
+    "errors": 0,
+    "overflow": false,
+    "smallTargets": 3,
+    "hiddenTextReduced": 0,
+    "movingReduced": false,
+    "heroSettledMs": 2247,
+    "mobileLcpMs": 2016,
+    "mobileCls": 0,
+    "desktopFps": 61,
+    "mobileFps": 61,
+    "axeSerious": 1,
+    "axeViolations": [
+      "definition-list x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 8,
+    "colorOnly": 0,
+    "idleMotion": false
+  },
+  {
+    "page": "a-item",
+    "url": "http://127.0.0.1:4410/a/index.html",
+    "errors": 0,
+    "overflow": false,
+    "smallTargets": 3,
+    "hiddenTextReduced": 0,
+    "movingReduced": false,
+    "heroSettledMs": 2139,
+    "mobileLcpMs": 2016,
+    "mobileCls": 0,
+    "desktopFps": 60,
+    "mobileFps": 60,
+    "axeSerious": 1,
+    "axeViolations": [
+      "definition-list x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 8,
+    "colorOnly": 0,
+    "idleMotion": false
+  },
+  {
+    "page": "404",
+    "url": "http://127.0.0.1:4410/__shoot-missing-page-1797401570016",
+    "errors": 0,
+    "overflow": false,
+    "smallTargets": 0,
+    "hiddenTextReduced": 0,
+    "movingReduced": false,
+    "heroSettledMs": 2121,
+    "mobileLcpMs": 228,
+    "mobileCls": 0,
+    "desktopFps": 60,
+    "mobileFps": 61,
+    "axeSerious": 2,
+    "axeViolations": [
+      "document-title x1",
+      "html-has-lang x1"
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": 0,
+    "invisibleFocus": 0,
+    "noHoverChange": 0,
+    "colorOnly": 0,
+    "idleMotion": false
+  }
+]
+
+3 pages shot into /home/user/Books/design/loop-v6/jury/a/shots/<page>/ (report.json in each). Read every PNG.
