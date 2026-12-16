@@ -40,3 +40,10 @@ Updated 2026-12-16. Status words: DONE (evidence named), PARTIAL, NOT DONE, CONF
 - Ideas: produced by awwwards-juliobsz skill run (ideas/awwwards-concepts.md); rendered by a transcriber agent; fixed by fixer agents from jury lists. Not by me.
 - Audits: jury-skill blind critics, stills only (scorecards in .jury/comps3/: scorecard-1, -2, scorecard.md). Latest: C 7.0, A 6.8, B 6.7, all Honorable Mention range, none Site of the Day. Not 10/10.
 - Prompt gaps still open: phone (390x844) comps, motion proof, impeccable/design-director/visual-art-director passes on these concepts, asset inventory, build, measured invariants, 13 categories list.
+
+## NEW MASTER DIRECTIVE: Gallery Atelier (saved in ACTIVE.md 2026-12-16)
+- It supersedes the earlier lit-shelf/skill concepts A, B, C as the design direction: vellum #F7F3EB + espresso #1C1613, antique gold hairlines, strontium teal only for pendant/audio, Candlelight toggle, Bodoni/Didone display, Roman numeral dividers I-VI, pull-quote, signature stroke-draw. A/B/C comps remain only as reference for the book-opening and are NOT the target.
+- CONFLICT TO FLAG: the owner's earlier correction said pendants belong on the separate Portals page. The new directive puts a pendant with a charge ring in the hero and Workshop. The newer directive wins; the hub also links to the Portals page.
+- CONFLICT: "Keep the shelf pull-off book opening with description + Click to read" (earlier) vs "Accessible Book Drawer with Read Chapter One above the synopsis" (this one). Both honoured: drawer opens via the kept pull-off flight; primary button reads "Click to read" and links to the first entry (Read Chapter One label where the book has chapter one).
+- Manipulation names beside books: still banned; hero h1 is the directive's own line; pattern names only in Tools pills/search.
+- Build is now ordered. Earlier hold ("don't build until scheme audited") is lifted by this directive's own build order.
