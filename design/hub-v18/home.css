@@ -1332,3 +1332,15 @@ html[data-theme=parchment] .dt-gets li{background:#f4ecd8aa;color:#2a2119}html[d
 .med.is-on{border-color:var(--brass-hi)}
 @media (max-width:900px){.med-top{padding:0}}
 @media (forced-colors:active){.med-go{border:2px solid ButtonText}}
+
+/* Meditation: while it plays, a slow ring breathes around the button (opacity only, about five seconds a breath) */
+.med-go,.med-top{position:relative}
+.med-go::after,.med-top::after{content:"";position:absolute;inset:-5px;border-radius:inherit;border:1.5px solid var(--brass-hi);opacity:0;pointer-events:none}
+.med.is-on .med-go::after,.med-top.is-on::after{opacity:.45}
+@media (prefers-reduced-motion:no-preference){
+ html:not(.is-still):not([data-calm]) .med.is-on .med-go::after,html:not(.is-still):not([data-calm]) .med-top.is-on::after{animation:medBreath 5.2s ease-in-out infinite}
+}
+@keyframes medBreath{0%,100%{opacity:0}50%{opacity:.8}}
+.reel-nav:active{transform:scale(.92)}
+.calm-top[aria-pressed=true]{color:var(--paper);border-color:var(--brass-hi);background:color-mix(in srgb,var(--brass) 18%,transparent)}
+.calm-top svg{width:18px;height:18px}

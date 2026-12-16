@@ -246,6 +246,7 @@ def main():
     body = f"""<a class="skip" href="#main">Skip to the books</a>
 <header class="top"><div class="wrap"><a class="brand" href="/">Noble Father</a>
 <nav class="nav" aria-label="Sections"><span class="pill" aria-hidden="true"></span>{navhtml}</nav>
+<button class="ico calm-top" id="calm-top" type="button" aria-pressed="false" aria-label="Calm mode: stop all movement and sound" title="Calm mode: stops all movement and sound"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c3-5 7-5 10 0s7 5 10 0"/></svg><span class="ico-w">Calm</span></button>
 <button class="ico med-top" id="med-top" type="button" aria-pressed="false" aria-label="Play the guided meditation" title="Guided meditation (plays only when you press it)"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="mi-play" d="M7 4.5v15l12-7.5z"/><g class="mi-pause"><path d="M8 5v14M16 5v14"/></g></svg><span class="ico-w">Meditate</span></button>
 </div><span class="progress" aria-hidden="true"><i></i></span></header>
 {nowbar}

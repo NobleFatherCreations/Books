@@ -194,6 +194,9 @@
   $$('.shelf .books').forEach(ul => ul.addEventListener('scrollend', () => { if (ul.scrollWidth > ul.clientWidth + 4) { buzz(4); snd.play('tick'); } }));
 
 
+  // the opening cover montage sits exactly over the door tiles, wherever the text above them ends
+  { const deck = $('.deck'), grid = $('.door-grid'); if (deck && grid) { const fit = () => { const p = deck.offsetParent || deck.parentElement; deck.style.top = Math.round(grid.getBoundingClientRect().top - p.getBoundingClientRect().top) + 'px'; }; fit(); addEventListener('resize', fit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit); } }
+
   /* ---------- Guided meditation: one tap starts it; it keeps playing while the visitor scrolls. Audio loads only on tap, nothing is stored. ---------- */
   (() => {
     const box = $('#med'), go = $('#med-go'), top = $('#med-top'); if (!go || !top) return;
@@ -663,6 +666,13 @@
       ScrollTrigger.batch('.shelf .bk, .door .bk', { start: 'top 92%', once: true,
         onEnter: els => { gsap.to(els, { opacity: 1, y: 0, rotate: 0, duration: .6, stagger: .08, ease: 'power3.out', overwrite: true });
           gsap.fromTo(els.map(e => $('.glint', e)), { xPercent: -130 }, { xPercent: 130, duration: 1.1, stagger: .08, ease: 'power2.inOut', delay: .35 }); } });
+      // section headings and ledes rise once as each section arrives (opacity and transform only; nothing is hidden until it is about to play)
+      ScrollTrigger.batch('main h2:not(.h1), .sec .lede, .sec>.wrap>.muted, .sec .blurb', { start: 'top 90%', once: true,
+        onEnter: els => gsap.from(els, { y: 24, opacity: 0, duration: .6, stagger: .08, ease: 'power3.out', clearProps: 'transform,opacity' }) });
+      // the reel's covers arrive in a short wave the first time the library scrolls into view
+      ScrollTrigger.create({ trigger: '#reel-track', start: 'top 88%', once: true, onEnter: () => {
+        const vis = $$('#reel-track>li').filter(li => !li.hidden && li.getBoundingClientRect().left < innerWidth).slice(0, 8);
+        gsap.from(vis, { y: 30, opacity: 0, duration: .6, stagger: .06, ease: 'power3.out', clearProps: 'translate,opacity', overwrite: false }); } });
     }
     if (entrance) {
       const onFocus = e => { const bk = e.target.closest && e.target.closest('.shelf .bk, .door .bk'); if (bk) gsap.to(bk, { opacity: 1, y: 0, rotate: 0, duration: .2, overwrite: true }); };
@@ -835,7 +845,8 @@
     const paint = () => { const [id, name, c] = themes[ti]; root.dataset.theme = id; tb.setAttribute('aria-label', 'Atmosphere: ' + name); tb.title = 'Atmosphere: ' + name + '. Tap for the next one (this visit only).'; if (meta) meta.content = c; if (cs) cs.content = id === 'parchment' ? 'light' : 'dark'; };
     tb.addEventListener('click', () => { ti = (ti + 1) % themes.length; paint(); snd.play('tick'); buzz(6); announce('Atmosphere: ' + themes[ti][1]); });
     paint(); }
-  { const cb = $('#calm-btn'); let was = false;
+  { const cb = $('#calm-btn'), ct = $('#calm-top'); let was = false;
+    if (ct) { ct.addEventListener('click', () => cb.click()); new MutationObserver(() => ct.setAttribute('aria-pressed', cb.getAttribute('aria-pressed'))).observe(cb, { attributes: true, attributeFilter: ['aria-pressed'] }); }
     cb.addEventListener('click', () => { const on = cb.getAttribute('aria-pressed') !== 'true'; cb.setAttribute('aria-pressed', String(on)); root.toggleAttribute('data-calm', on);
       if (on) { was = still; setStill(true); } else setStill(was);
       announce(on ? 'Calm mode on' : 'Calm mode off'); buzz(6); }); }
@@ -861,7 +872,10 @@
     track.addEventListener('scroll', queue, { passive: true });
     const refresh = () => { measure(); place(); tilt(); }; addEventListener('resize', refresh); if (document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);
     const page = dir => track.scrollBy({ left: dir * Math.max(240, track.clientWidth * .8), behavior: smooth() });
+    const nudge = dir => { if (reduce.matches || root.hasAttribute('data-calm') || still || !track.animate) return; track.animate([{ translate: '0 0' }, { translate: (dir * -10) + 'px 0', offset: .4 }, { translate: '0 0' }], { duration: 320, easing: 'cubic-bezier(.23,1,.32,1)' }); };
     prev.addEventListener('click', () => page(-1)); next.addEventListener('click', () => page(1));
+    // keyboard against either end: a small elastic nudge instead of a dead stop
+    track.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' && track.scrollLeft < 4) nudge(-1); else if (e.key === 'ArrowRight' && track.scrollLeft > track.scrollWidth - track.clientWidth - 4) nudge(1); });
     // dragging with a mouse (touch and trackpads already scroll sideways natively)
     track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button) return; const x0 = e.clientX, l0 = track.scrollLeft; dragged = false;
       const mv = m => { const dx = m.clientX - x0; if (!dragged && Math.abs(dx) > 5) { dragged = true; track.classList.add('is-drag'); } if (dragged) track.scrollLeft = l0 - dx; };
@@ -899,11 +913,14 @@
       const rt = setTimeout(() => rise(art), 430);
       const done = () => { clearTimeout(rt); cl.remove(); delete art.dataset.flying; art.classList.remove('is-flying'); if (!art.classList.contains('is-in')) rise(art); detail.style.transition = ''; const h = $('h3', art); h.tabIndex = -1; h.focus({ preventScroll: true }); };
       anim.finished.then(done, done); };
-    const shut = back => { detail.classList.remove('is-open'); if (root.dataset.skin === 'still') delete root.dataset.skin; detail.inert = true; detail.setAttribute('aria-hidden', 'true'); const was = cur; setSel(''); arts.forEach(a => { a.hidden = true; });
+    const out = (art, cb) => { const flat = reduce.matches || root.hasAttribute('data-calm') || still; if (flat || !art || art.hidden || !art.animate) return cb();
+      art.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateY(10px) scale(.985)' }], { duration: 160, easing: 'cubic-bezier(.4,0,1,1)' }).finished.then(cb, cb); };
+    const shut = back => { out(arts.find(a => !a.hidden), () => shut0(back)); };
+    const shut0 = back => { detail.classList.remove('is-open'); if (root.dataset.skin === 'still') delete root.dataset.skin; detail.inert = true; detail.setAttribute('aria-hidden', 'true'); const was = cur; setSel(''); arts.forEach(a => { a.hidden = true; });
       if (back) { const li = lis.find(x => x.dataset.slug === was); scrollTo({ top: track.getBoundingClientRect().top + scrollY - ($('.top') ? $('.top').offsetHeight : 64) - 24, behavior: smooth() }); if (li) $('a', li).focus({ preventScroll: true }); } };
     track.addEventListener('click', e => { const a = e.target.closest('a.bk'); if (!a) return; if (dragged) { e.preventDefault(); return; } if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       e.preventDefault(); open(a.closest('li').dataset.slug, true, true); snd.play('tick'); buzz(6); });
-    detail.addEventListener('click', e => { if (e.target.closest('.dt-x')) shut(true); else if (e.target.closest('.dt-next')) { const v = shown(), i = v.findIndex(li => li.dataset.slug === cur); if (v.length) open(v[(i + 1) % v.length].dataset.slug, false); } });
+    detail.addEventListener('click', e => { if (e.target.closest('.dt-x')) shut(true); else if (e.target.closest('.dt-next')) { const v = shown(), i = v.findIndex(li => li.dataset.slug === cur); if (v.length) out(arts.find(a => !a.hidden), () => open(v[(i + 1) % v.length].dataset.slug, false)); } });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && cur && detail.contains(document.activeElement)) { e.preventDefault(); shut(true); } });
     if (matchMedia('(hover:hover) and (pointer:fine)').matches) { let f = 0, tgt = null, px = 0, py = 0;
       const set = () => { f = 0; if (!tgt) return; const r = tgt.getBoundingClientRect(); tgt.style.setProperty('--ry', (((px - r.left) / r.width - .5) * 14).toFixed(2) + 'deg'); tgt.style.setProperty('--rx', ((.5 - (py - r.top) / r.height) * 10).toFixed(2) + 'deg'); tgt.style.setProperty('--gx', ((px - r.left) / r.width * 100).toFixed(1) + '%'); tgt.style.setProperty('--gy', ((py - r.top) / r.height * 100).toFixed(1) + '%'); };
@@ -912,8 +929,13 @@
     // filter + search. Every book stays in the page; the filter only hides.
     const setCat = c => { cat = c; $$('.cat', strip).forEach(x => x.setAttribute('aria-pressed', String(x.dataset.cat === c))); place(); };
     function apply() { const t = q.value.trim().toLowerCase(); let n = 0;
+      const flat = reduce.matches || root.hasAttribute('data-calm') || still, was = new Map(); if (!flat) shown().forEach(li => was.set(li, li.getBoundingClientRect().left));
       lis.forEach(li => { const show = (cat === 'all' || li.dataset.shelf === cat) && (!t || li.dataset.q.includes(t)); li.hidden = !show; if (show) n++; });
       root.classList.toggle('is-filtered', cat !== 'all' || !!t); measure(); track.scrollTo({ left: 0, behavior: 'auto' }); tilt();
+      // the covers that stay glide to their new places; the ones that arrive rise in (the individual `translate` property, so the coverflow tilt is left alone)
+      if (!flat && was.size) { let k = 0; shown().slice(0, 9).forEach(li => { const o = was.get(li), x = li.getBoundingClientRect().left; if (!li.animate) return;
+          if (o != null) { if (Math.abs(o - x) > 2) li.animate([{ translate: (o - x) + 'px 0' }, { translate: '0 0' }], { duration: 360, easing: 'cubic-bezier(.32,.72,0,1)' }); }
+          else li.animate([{ translate: '0 14px', opacity: 0 }, { translate: '0 0', opacity: 1 }], { duration: 320, delay: 30 * k++, easing: 'cubic-bezier(.23,1,.32,1)', fill: 'backwards' }); }); }
       if (cur && lis.find(li => li.dataset.slug === cur).hidden) shut(false);
       const msg = n ? (n === total ? total + ' books. ' : n + (n === 1 ? ' book shown. ' : ' books shown. ')) + 'Swipe, drag or use the arrows. Choose one to read about it.' : 'No book matches. Clear the search to see them all.';
       hint.textContent = msg; st.textContent = n ? n + (n === 1 ? ' book shown' : ' books shown') : msg; }
