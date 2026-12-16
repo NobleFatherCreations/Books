@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Note</title>
+<style>
+:root{--bg:#0e0d12;--card:#17151d;--ink:#ece8f1;--mute:#a49eae;--line:#2c2935;--acc:#e0b354;--bad:#e7836f}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:560px;margin:0 auto;padding:72px 16px 96px}
+h1{font-size:22px;margin:8px 0 4px}
+p{margin:8px 0;color:var(--mute)}
+label{display:block;margin:16px 0 6px;font-weight:600}
+textarea,input{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit}
+textarea{min-height:120px;resize:vertical}
+button{min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 16px system-ui,sans-serif;cursor:pointer}
+button.go{background:var(--acc);color:#1b1500;border-color:var(--acc)}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+.out{word-break:break-all;font:13px/1.4 ui-monospace,Menlo,monospace;color:var(--ink)}
+.meter span{display:inline-block;margin-right:12px}
+.ok{color:#8fd19e}.no{color:var(--bad)}
+.note{white-space:pre-wrap;font-size:18px;color:var(--ink)}
+#leave{position:fixed;right:12px;top:12px;z-index:9;background:#3a1f1f;border-color:#6a3030}
+details{margin-top:24px}summary{cursor:pointer;color:var(--mute);min-height:44px;display:flex;align-items:center}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<button id="leave" type="button" aria-label="Leave this page now">Leave</button>
+<main>
+
+<section id="open" hidden>
+  <h1>Enter code</h1>
+  <form id="openForm" autocomplete="off">
+    <label for="openPass">Code</label>
+    <input id="openPass" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+    <div class="row"><button class="go" type="submit">Open</button></div>
+  </form>
+  <div id="openOut" class="box" hidden aria-live="polite"></div>
+  <div class="row"><button id="wipe" type="button">Clear and close</button></div>
+</section>
+
+<section id="make">
+  <h1>Seal a note for your piece</h1>
+  <p>Write a short note. It is locked on this phone with a code you choose. Nothing is sent anywhere and nothing is saved. You get a link to write onto your chip. Anyone who taps the piece sees only "Enter code".</p>
+  <form id="makeForm" autocomplete="off">
+    <label for="note">Your note</label>
+    <textarea id="note" maxlength="600" required placeholder="For example: who to call, where the papers are, a reminder only you understand."></textarea>
+    <label for="pass">Your code</label>
+    <input id="pass" type="password" autocomplete="new-password" autocapitalize="off" spellcheck="false" required minlength="6">
+    <p>Use at least 6 characters you will remember. If you forget it, the note cannot be opened. Not by you, not by us.</p>
+    <details>
+      <summary>Add a decoy (optional)</summary>
+      <p>A second, harmless note behind a second code. If someone makes you open the piece, give them this code. Nothing shows that a second note exists.</p>
+      <label for="note2">Decoy note</label>
+      <textarea id="note2" maxlength="600" placeholder="For example: a shopping list or a favourite quote."></textarea>
+      <label for="pass2">Decoy code</label>
+      <input id="pass2" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+    </details>
+    <div class="row"><button class="go" type="submit">Seal it</button></div>
+  </form>
+
+  <div id="result" class="box" hidden aria-live="polite">
+    <p><b>Your link</b>: write this onto your chip as a <b>URL</b> record (NFC Tools: Write, Add a record, URL/URI, paste).</p>
+    <p class="out" id="link"></p>
+    <div class="row"><button id="copy" type="button">Copy link</button><button id="test" type="button">Test it here</button></div>
+    <p class="meter" id="meter"></p>
+  </div>
+
+  <details>
+    <summary>What this protects, and what it does not</summary>
+    <p>It protects the words. Someone who taps your piece, or finds the link, sees only "Enter code"; without the code the note is unreadable. The note travels after the # in the link, which browsers never send to any server.</p>
+    <p>It does not hide that you tapped something. Your phone's browser history will show a visit to this page, so clear it if that matters. It cannot protect you if someone forces or watches you enter the code: that is what the decoy is for. Never put a full password, card number or bank details in a note; write a clue only you understand.</p>
+    <p>Opening a piece needs this page to load once, so it needs a connection the first time.</p>
+  </details>
+</main>
+<script>
+(()=>{
+"use strict";
+const $=id=>document.getElementById(id);
+const te=new TextEncoder(), td=new TextDecoder();
+const ITER=300000, SLOT=240; // bytes of note per slot (both slots identical size)
+const BASE=location.origin+location.pathname;
+
+$("leave").onclick=()=>{try{history.replaceState(null,"",location.pathname)}catch(e){};location.replace("https://www.google.com/search?q=weather")};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("leave").click()});
+
+const b64u=b=>{let s="";b.forEach(x=>s+=String.fromCharCode(x));return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")};
+const unb64u=s=>{s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";const r=atob(s);return Uint8Array.from(r,c=>c.charCodeAt(0))};
+async function key(pass,salt){
+  const k=await crypto.subtle.importKey("raw",te.encode(pass.normalize("NFC")),"PBKDF2",false,["deriveKey"]);
+  return crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:ITER,hash:"SHA-256"},k,{name:"AES-GCM",length:256},false,["encrypt","decrypt"]);
+}
+function pad(text){
+  const t=te.encode(text);
+  if(t.length>SLOT-2) throw new Error("long");
+  const p=new Uint8Array(SLOT); p[0]=t.length>>8; p[1]=t.length&255; p.set(t,2);
+  crypto.getRandomValues(p.subarray(2+t.length)); return p;
+}
+async function seal(note,pass,note2,pass2){
+  const salt=crypto.getRandomValues(new Uint8Array(16));
+  const slots=[];
+  for(const [n,p] of [[note,pass],[note2,pass2]]){
+    const iv=crypto.getRandomValues(new Uint8Array(12));
+    let ct;
+    if(n&&p){ct=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv},await key(p,salt),pad(n)));}
+    else{ct=crypto.getRandomValues(new Uint8Array(SLOT+16));} // indistinguishable filler
+    const s=new Uint8Array(12+ct.length);s.set(iv);s.set(ct,12);slots.push(s);
+  }
+  if(crypto.getRandomValues(new Uint8Array(1))[0]&1) slots.reverse();
+  const out=new Uint8Array(1+16+slots[0].length*2);
+  out[0]=1;out.set(salt,1);out.set(slots[0],17);out.set(slots[1],17+slots[0].length);
+  return b64u(out);
+}
+async function unseal(code,pass){
+  const b=unb64u(code); if(b[0]!==1) return null;
+  const salt=b.slice(1,17), n=(b.length-17)/2, k=await key(pass,salt);
+  for(let i=0;i<2;i++){
+    const s=b.slice(17+i*n,17+(i+1)*n);
+    try{const p=new Uint8Array(await crypto.subtle.decrypt({name:"AES-GCM",iv:s.slice(0,12)},k,s.slice(12)));
+      const len=(p[0]<<8)|p[1]; return td.decode(p.slice(2,2+len));}catch(e){}
+  }
+  return null;
+}
+function ndefBytes(url){return url.replace(/^https:\/\//,"").length+1+7} // URI prefix byte + record/TLV overhead
+function showMeter(url){
+  const n=ndefBytes(url), caps=[["NTAG213",137],["NTAG215",496],["NTAG216",868]];
+  $("meter").innerHTML="About "+n+" bytes on the chip. "+caps.map(([c,m])=>'<span class="'+(n<=m?"ok":"no")+'">'+c+(n<=m?" fits":" too small")+"</span>").join(" ");
+}
+
+const frag=location.hash.slice(1);
+if(frag){
+  $("make").hidden=true;$("open").hidden=false;
+  $("openForm").onsubmit=async e=>{e.preventDefault();const o=$("openOut");o.hidden=false;o.textContent="Opening…";
+    let t=null;try{t=await unseal(frag,$("openPass").value)}catch(x){}
+    $("openPass").value="";
+    if(t===null){o.innerHTML='<p>Nothing here.</p>'}else{o.innerHTML='';const d=document.createElement("div");d.className="note";d.textContent=t;o.appendChild(d)}};
+  $("wipe").onclick=()=>{$("openOut").textContent="";try{history.replaceState(null,"",location.pathname)}catch(e){};location.replace(location.pathname)};
+}else{
+  $("makeForm").onsubmit=async e=>{e.preventDefault();
+    const n=$("note").value,p=$("pass").value,n2=$("note2").value,p2=$("pass2").value;
+    if(n2&&!p2){alert("Add a decoy code, or clear the decoy note.");return}
+    if(p2&&p2===p){alert("The decoy code must be different from your code.");return}
+    try{const code=await seal(n,p,n2&&p2?n2:"",n2&&p2?p2:"");
+      const url=BASE+"#"+code;$("link").textContent=url;$("result").hidden=false;showMeter(url);
+      $("copy").onclick=()=>navigator.clipboard.writeText(url).then(()=>{$("copy").textContent="Copied"});
+      $("test").onclick=()=>{window.open(url,"_blank","noopener")};
+      $("note").value="";$("pass").value="";$("note2").value="";$("pass2").value="";
+    }catch(x){alert(x.message==="long"?"That note is too long for a chip. Keep it under about 230 characters.":"Something went wrong. Nothing was saved.")}};
+}
+})();
+</script>
+</body>
+</html>
