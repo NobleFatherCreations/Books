@@ -118,22 +118,11 @@ def main():
                      f'<span class="seat"><span class="cov"><img src="{url}" alt="" width="{w}" height="{h}" loading="{"eager" if i < 3 else "lazy"}" decoding="async"><i class="sheen"></i></span></span>'
                      f'<h3>{E(b["title"])}</h3><p>{E(b["shelfLine"])}</p></a></li>')
         client.append({k: b[k] for k in ("slug", "group", "title", "statement", "forWhom", "inside", "quote", "shelfLine", "readHref", "crop")} | {"img": url, "lg": lg})
-    look = "\n".join(f'      <li><a href="{E(x["href"])}">{E(x["label"])}</a></li>' for x in d["lookups"])
     tools = []
     for t in d["tools"]:
         url, w, h = media(t["img"])
         tools.append(f'      <a class="card tool" href="{t["href"]}"><span class="tc"><img src="{url}" alt="" loading="lazy" decoding="async" width="{w}" height="{h}"></span>'
                      f'<span><h3>{E(t["title"])}</h3><p>{E(t["text"])}</p></span></a>')
-    names = d["portals"]["names"]
-    por = []
-    for i, n in enumerate(names):
-        day, w, h = media(f"portal-{i}-day-720.webp")
-        night, _, _ = media(f"portal-{i}-night-720.webp")
-        por.append(f'        <li class="slide" role="group" aria-roledescription="slide" aria-label="{i + 1} of {len(names)}: {E(n)}" data-name="{E(n)}"><figure class="fig">'
-                   f'<img src="{day}" alt="{E(n)}, a resin pendant in daylight" width="{w}" height="{h}" loading="lazy" decoding="async" draggable="false">'
-                   f'<img class="night" src="{night}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async" draggable="false">'
-                   f'<figcaption class="fig-cap"><h3>{E(n)}</h3></figcaption></figure></li>')
-    dots = "".join(f'<button type="button" aria-label="{E(n)}" aria-current="{"true" if i == 0 else "false"}"><i></i></button>' for i, n in enumerate(names))
     nfc, nw, nh = media(d["nfc"]["img"])
     sig, sw, sh = media("signature.png")
     works, ideas = sources_figures()
@@ -150,9 +139,9 @@ def main():
         media(name)
     slots = {"FAVICON": (SRC / "favicon.html").read_text().strip(), "HERO_IMG": hero, "HERO_W": hw, "HERO_H": hh, "FONT_DISPLAY": "nf23-newsreader.woff2",
              "H1": h1, "LEDE": E(d["hero"]["lede"]), "CTA": E(d["hero"]["cta"]["label"]), "CTA_HREF": d["hero"]["cta"]["href"], "INDEX": idx,
-             "ROWS": rows, "BOOKS": "\n".join(cards), "LOOKUPS": look, "TOOLS": "\n".join(tools),
+             "ROWS": rows, "BOOKS": "\n".join(cards), "TOOLS": "\n".join(tools),
              "SRC_WORKS": works, "SRC_WORKS_N": works.replace(",", ""), "SRC_IDEAS": ideas,
-             "P_BRAND": E(d["portals"]["brand"]), "P_COPY": E(d["portals"]["copy"]), "PORTALS": "\n".join(por), "DOTS": dots, "P_N": len(names), "P_FIRST": E(names[0]),
+             "P_BRAND": E(d["portals"]["brand"]), "P_COPY": E(d["portals"]["copy"]),
              "NFC_TITLE": E(d["nfc"]["title"]), "NFC_TEXT": E(d["nfc"]["text"]), "NFC_IMG": nfc, "NFC_W": nw, "NFC_H": nh, "NFC_ALT": E(d["nfc"]["alt"]),
              "SIG_IMG": sig, "SIG_W": sw, "SIG_H": sh, "SUPPORT": support, "SOCIAL": social,
              "DATA": json.dumps({"books": client}, ensure_ascii=False).replace("</", "<\\/"),

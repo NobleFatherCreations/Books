@@ -101,8 +101,13 @@ function fill(slug){
   goB.href=b.readHref;
   const i=list.indexOf(slug);$('#sh-n').textContent=(i+1)+' of '+list.length;
   prevB.setAttribute('aria-disabled',String(i<=0));nextB.setAttribute('aria-disabled',String(i>=list.length-1));
-  shBody.classList.remove('scrolls');shBody.scrollTop=0;requestAnimationFrame(()=>shBody.classList.toggle('scrolls',shBody.scrollHeight>shBody.clientHeight+1));
+  shBody.scrollTop=0;fitScroll();
 }
+/* the sheet scrolls whenever its content is taller than the room: re-measured on every size change, a book change and once the font is in */
+function fitScroll(){shBody.classList.toggle('scrolls',shBody.scrollHeight>shBody.clientHeight+1)}
+if('ResizeObserver' in window){const ro=new ResizeObserver(fitScroll);ro.observe($('#sh-in'));ro.observe(shBody)}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitScroll);
+addEventListener('resize',fitScroll);
 const cardOf=s=>books.find(b=>b.dataset.slug===s);
 const coverOf=s=>{const c=cardOf(s);return c&&$('.cov',c)};
 function inView(r){return r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth}
@@ -237,46 +242,6 @@ function endDrag(e,cancel){
 sheet.addEventListener('pointerup',e=>endDrag(e,false));
 sheet.addEventListener('pointercancel',e=>endDrag(e,true));
 addEventListener('resize',()=>{if(!sheetOpen)return;const full=!desk.matches&&restY===0;layout();restY=desk.matches||full?0:halfY;if(ySpring)ySpring.stop();setY(restY)});
-
-/* ---- Portals: native swipe + pager + hold to charge ---- */
-const track=$('#track'),slides=$$('.slide',track),dots=$$('#pager button'),pn=$('#pager-n'),charge=$('#charge'),ct=$('#charge-t'),cs=$('#charge-s');
-let pi=0;const cc=slides.map(()=>0);let holding=false,craf=0,clast=0;
-function goSlide(i,smooth=true){i=clamp(i,0,slides.length-1);track.scrollTo({left:i*track.clientWidth,behavior:smooth&&!reduce.matches?'smooth':'auto'})}
-function showIdx(i){if(i===pi)return;pi=i;
-  dots.forEach((d,k)=>d.setAttribute('aria-current',String(k===i)));pn.textContent=(i+1)+' of '+slides.length;
-  $('#p-prev').setAttribute('aria-disabled',String(i===0));$('#p-next').setAttribute('aria-disabled',String(i===slides.length-1));
-  const nm=slides[i].dataset.name;charge.setAttribute('aria-label','Hold to charge '+nm);release();paint()}
-let sraf=0;track.addEventListener('scroll',()=>{if(sraf)return;sraf=requestAnimationFrame(()=>{sraf=0;showIdx(Math.round(track.scrollLeft/track.clientWidth))})},{passive:true});
-dots.forEach((d,i)=>d.addEventListener('click',()=>goSlide(i)));
-$('#p-prev').addEventListener('click',()=>goSlide(pi-1));$('#p-next').addEventListener('click',()=>goSlide(pi+1));
-$('#slider').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){goSlide(pi-1)}else if(e.key==='ArrowRight'){goSlide(pi+1)}});
-$('#p-prev').setAttribute('aria-disabled','true');
-function paint(){
-  const c=cc[pi];slides[pi].querySelector('.fig').style.setProperty('--c',c.toFixed(3));charge.style.setProperty('--c',c.toFixed(3));
-  charge.classList.toggle('holding',holding);charge.classList.toggle('glow',!holding&&c>.02);
-  ct.textContent=holding?(c>=1?'Fully charged':'Charging'):(c>.02?'Glowing':'Hold to charge');
-}
-function loop(t){const dt=Math.min(64,t-clast)/1000;clast=t;
-  let c=cc[pi];
-  if(holding){c=Math.min(1,c+dt/1.0)}else{c=Math.max(0,c-dt/2.6)}
-  cc[pi]=c;paint();
-  if(holding||c>0)craf=requestAnimationFrame(loop);else{craf=0;cs.textContent=''}}
-function hold(){if(holding)return;holding=true;
-  if(reduce.matches){cc[pi]=cc[pi]>.5?0:1;holding=false;paint();cs.textContent=cc[pi]?slides[pi].dataset.name+' is glowing in the dark.':'';return}
-  clast=performance.now();if(!craf)craf=requestAnimationFrame(loop);cs.textContent=''}
-function release(){if(!holding)return;holding=false;if(cc[pi]>.05)cs.textContent=slides[pi].dataset.name+' is glowing in the dark.';
-  if(!craf&&cc[pi]>0){clast=performance.now();craf=requestAnimationFrame(loop)}paint()}
-charge.addEventListener('pointerdown',e=>{if(e.button!==0)return;charge.setPointerCapture(e.pointerId);hold()});
-['pointerup','pointercancel','lostpointercapture'].forEach(n=>charge.addEventListener(n,release));
-charge.addEventListener('contextmenu',e=>e.preventDefault());
-charge.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();hold()}});
-charge.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter')release()});
-/* press and hold on the photograph itself (swipe still scrolls natively; a scroll cancels the hold) */
-slides.forEach((s,i)=>{const f=$('.fig',s);let timer=0,sx=0,sy=0;
-  f.addEventListener('pointerdown',e=>{if(i!==pi)return;sx=e.clientX;sy=e.clientY;timer=setTimeout(hold,220)});
-  f.addEventListener('pointermove',e=>{if(timer&&Math.hypot(e.clientX-sx,e.clientY-sy)>8){clearTimeout(timer);timer=0}});
-  ['pointerup','pointercancel','pointerleave'].forEach(n=>f.addEventListener(n,()=>{clearTimeout(timer);timer=0;release()}));
-  f.addEventListener('contextmenu',e=>e.preventDefault())});
 
 /* =====================================================================
    v23 finish (2026-12-18): first-impression upgrades. Nothing stored, nothing fetched.

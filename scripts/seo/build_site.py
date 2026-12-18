@@ -140,7 +140,6 @@ def hub_head(sites):
          "description": desc, "publisher": {"@id": S.ORG["@id"]}, "creator": {"@id": S.PERSON["@id"]}, "inLanguage": "en", "license": S.LICENSE_URL,
          # the subjects people search for, each pointing at the page that explains it (homepage "Look up a pattern")
          "about": [{"@type": "Thing", "name": x["label"], "url": S.DOMAIN + x["href"]} for x in json.loads((S.ROOT / "design/hub-v18/data.json").read_text())["lookups"]],
-         "keywords": "manipulation, narcissistic abuse, gaslighting, coercive control, love bombing, trauma bonding, emotional abuse, DARVO, silent treatment",
          "hasPart": [{"@id": p["url"] + "#book"} if p["url"].rsplit("/", 1)[-1] in BOOKS_WITH_PAGES else {"@type": "CreativeWork", "name": p["title"], "url": p["url"]}
                      for p in sites["projects"] if on_hub(p)]},
         {"@type": "CollectionPage", "@id": S.DOMAIN + "/", "url": S.DOMAIN + "/", "name": title, "description": desc,
