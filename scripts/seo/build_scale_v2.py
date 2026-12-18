@@ -40,7 +40,7 @@ spec = _iu.spec_from_file_location("nf_catalogue", ROOT / "scripts/nf-catalogue.
 CAT = _iu.module_from_spec(spec); spec.loader.exec_module(CAT)
 
 BOOK = {
-    "slug": "scale", "title": "The Weighing", "version": "v5.9",
+    "slug": "scale", "title": "The Weighing", "version": "v5.10",
     "description": ("A free book on how to be right about people: telling manipulation from ordinary conflict, "
                     "weighing evidence, checking your own read, and trusting again."),
     "genre": ["Psychology", "Critical thinking", "Self-help"],
@@ -1174,6 +1174,7 @@ def core_index():
             f'<section class="sec" id="toolbox" aria-labelledby="t-h"><h2 id="t-h">Toolbox</h2><p class="lede">Things to keep, print or screenshot.</p>{tools_list()}</section>'
             f'<section class="sec" id="who" aria-labelledby="who-h"><h2 id="who-h">About the author</h2>{about_author(heading=False)}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            '<p class="lede"><b>v5.10 · 18 December 2026.</b> Removed all analytics. Nothing on this site counts visits any more, and no page loads anything from another company’s server.</p>'
             '<p class="lede"><b>v5.9 · 15 December 2026.</b> Corrected who named institutional betrayal and when: the psychologist Jennifer Freyd introduced the term in 2008, then set it out with Carly Parnitzke Smith in 2014.</p>'
             f'<p class="lede"><b>v5.8 · 14 December 2026.</b> Every web address on the <a href="{BASE}/sources">Sources</a> page and in each chapter’s sources is now a link, long addresses fit on a phone screen, and there is a new share picture for links.</p>'
             '<p class="lede"><b>v5.7 · 8 December 2026.</b> The researchers and writers behind the terms this book uses are now credited where each term is explained, in the A to Z, and in a new list of who coined what in How to use this book. A clearer privacy note and an email address for corrections. '

@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 
 OUT = S.ROOT / "library/feminine"
 BOOK = {
-    "slug": "feminine", "contents_eyebrow": "Free to read · 42 chapters, the Preface, the Rescue and the Archive", "title": "The Sovereign Divine Feminine", "version": "v6.1",
+    "slug": "feminine", "contents_eyebrow": "Free to read · 42 chapters, the Preface, the Rescue and the Archive", "title": "The Sovereign Divine Feminine", "version": "v6.2",
     "fonts": ["Fraunces", "Cormorant Garamond"],
     "theme": {"fs": "1.375rem", "scheme": "dark", "bg": "#140E1C", "fg": "#F8F3EB", "fg2": "#D9CDE6", "panel": "#1C1428",
               "line": "#33264A", "glow": "#3a1f3f", "acc": "#F0CC83", "accink": "#140E1C",

@@ -8,7 +8,7 @@ content/longafter-v2/.
 """
 
 BOOK = {
-    "slug": "longafter", "title": "The Long After", "version": "v6.1",
+    "slug": "longafter", "title": "The Long After", "version": "v6.2",
     "description": ("A free guide to life after leaving an abusive relationship: post-separation abuse, safety, contact, "
                     "courts, children, feelings and rebuilding."),
     "genre": ["Self-help", "Psychology", "Domestic abuse recovery"],
@@ -312,6 +312,7 @@ def index_html():
             f'<li><a href="{BASE}/if-youre-not-safe-right-now">If you\u2019re not safe right now</a></li></ul>{contents_list()}</section>'
             f'<section class="sec" id="toolbox" aria-labelledby="t-h"><h2 id="t-h">Toolbox</h2><p class="lede">Things to print, copy or keep. Keep them somewhere private.</p>{tools_list()}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            '<p class="lede"><b>v6.2 \u00b7 18 December 2026.</b> Removed all analytics. Nothing on this site counts visits any more, and no page loads anything from another company’s server.</p>'
             '<p class="lede"><b>v6.1 \u00b7 8 December 2026.</b> The researchers and writers behind the terms this book uses are now credited where each term comes up, '
             'with a list of who coined what in How to use this book. A clearer privacy note '
             'and an email address for corrections.</p>'

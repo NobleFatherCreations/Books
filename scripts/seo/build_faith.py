@@ -24,7 +24,7 @@ from bs4 import BeautifulSoup
 OUT = S.ROOT / "library/faith"
 CONTACT = "dapperdadnfc@gmail.com"
 BOOK = {
-    "slug": "faith", "title": "The Sacred Divide", "version": "v6.2",
+    "slug": "faith", "title": "The Sacred Divide", "version": "v6.3",
     "fonts": ["Codex Display", "Newsreader"],
     "theme": {"scheme": "dark", "bg": "#141010", "fg": "#ECE4D6", "fg2": "#BCB1A0", "panel": "#1E1817",
               "line": "#2E2624", "glow": "#33231a", "acc": "#C9A35B", "accink": "#141010",

@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 
 OUT = S.ROOT / "library/children"
 BOOK = {
-    "slug": "children", "contents_eyebrow": "Free to read · 28 missions and the toolkit", "title": "Playground Protectors", "version": "v6.1",
+    "slug": "children", "contents_eyebrow": "Free to read · 28 missions and the toolkit", "title": "Playground Protectors", "version": "v6.2",
     "alternateName": "Shaela's Complete Guide to Tricky People, Power-Ups, and Real Friendships",
     "fonts": ["Baloo 2", "Nunito"],
     "theme": {"scheme": "light", "bg": "#FFFEFA", "fg": "#221A4A", "fg2": "#4A4470", "panel": "#FFF7E8",

@@ -38,7 +38,7 @@ from pathlib import Path as _Path
 from urllib.parse import quote as _quote
 
 BOOK = {
-    "slug": "slowtake", "title": "The Slow Take", "version": "v5.2",
+    "slug": "slowtake", "title": "The Slow Take", "version": "v5.3",
     "published": "2026-09-01",
     "description": ("A free US guide for adult children worried about a parent's money: scams, family and caregiver "
                     "exploitation, what to say, who to call and how to help."),
@@ -624,6 +624,7 @@ def index_html():
             '<section class="sec updates" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
             f'<figure class="art"><img src="{BASE}/cover.webp" width="720" height="1073" loading="lazy" decoding="async" '
             'alt="The Slow Take by Shae Stovell, book cover"><figcaption>The cover of this edition.</figcaption></figure>'
+            '<p class="lede"><b>v5.3 \u00b7 18 December 2026.</b> Removed all analytics. Nothing on this site counts visits any more, and no page loads anything from another company’s server.</p>'
             f'<p class="lede"><b>v5.2 · 15 December 2026.</b> Corrected who named institutional betrayal and when: the psychologist Jennifer Freyd introduced the term in 2008, then set it out with Carly Parnitzke Smith. Her co-author’s name was also misspelled; it is now right.</p>'
             f'<p class="lede"><b>v5.1 · 14 December 2026.</b> Every web address in the sources is now a link, and a new <a href="{BASE}/sources">Sources</a> page lists every source in the book with the chapters that use it. A new share picture for links.</p>'
             f'<p class="lede"><b>v5 · December 2026.</b> Rewritten for US readers and grown from 45 chapters to {total}, '

@@ -7,7 +7,7 @@ session and replaces this file. Text never lives here: words are in content/repa
 """
 
 BOOK = {
-    "slug": "repair", "title": "The Repair", "version": "v5",
+    "slug": "repair", "title": "The Repair", "version": "v5.1",
     "description": ("A free book for people who have controlled, frightened or hurt someone close and want it to stop: "
                     "what you did, why, stopping, real help and amends."),
     "genre": ["Self-help", "Psychology", "Domestic abuse"],
@@ -269,6 +269,7 @@ def index_html():
             f'<ul class="where" style="margin-bottom:24px"><li><a href="{BASE}/how-to-use-this-book">How to use this book</a></li>'
             f'<li><a href="{BASE}/sources">Every source in the book</a></li></ul>{contents_list()}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            '<p class="lede"><b>v5.1 \u00b7 18 December 2026.</b> Removed all analytics. Nothing on this site counts visits any more, and no page loads anything from another company’s server.</p>'
             '<p class="lede"><b>v5 \u00b7 15 December 2026.</b> Rewritten for the reader it is for: 91 chapters in eleven parts, '
             'written without sugar-coating, each with a short answer, one step to take alone, and its sources linked. New parts on what you '
             'actually did, the people you did it to, the children, the law, stopping, help that works and amends. Plain styling for now; '
