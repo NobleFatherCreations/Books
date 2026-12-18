@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18 04:40 UTC",
+ "checked": "2026-12-18 04:54 UTC",
  "quick": false,
  "sites": [
   {
@@ -277,7 +277,7 @@
    "title": "The Weighing: Is It Manipulation or Ordinary Conflict?",
    "url": "https://noblefathercreations.com/scale",
    "repo": "library/scale",
-   "ledgerVersion": "v5.9",
+   "ledgerVersion": "v5.10",
    "state": "DRIFT",
    "pagesChecked": 73,
    "pagesDiffer": [
@@ -362,10 +362,8 @@
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "faith",
@@ -479,7 +477,7 @@
    "title": "At Will: A Free Guide to the Coercive Workplace (US)",
    "url": "https://noblefathercreations.com/atwill",
    "repo": "library/atwill",
-   "ledgerVersion": "v5.2",
+   "ledgerVersion": "v5.3",
    "state": "DRIFT",
    "pagesChecked": 88,
    "pagesDiffer": [
@@ -579,17 +577,15 @@
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "repair",
    "title": "The Repair: How to Stop Being Controlling (Free Book)",
    "url": "https://noblefathercreations.com/repair",
    "repo": "library/repair",
-   "ledgerVersion": "v5",
+   "ledgerVersion": "v5.1",
    "state": "DRIFT",
    "pagesChecked": 96,
    "pagesDiffer": [
@@ -698,11 +694,10 @@
     310
    ],
    "traditions": [],
-   "beacon": true,
+   "beacon": false,
    "problems": [
     "meta description repeats the title",
-    "says 310 tactics (should be 335)",
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+    "says 310 tactics (should be 335)"
    ]
   },
   {
@@ -710,7 +705,7 @@
    "title": "The Slow Take: A Free Book on Elder Financial Exploitation (US)",
    "url": "https://noblefathercreations.com/slowtake",
    "repo": "library/slowtake",
-   "ledgerVersion": "v5.2",
+   "ledgerVersion": "v5.3",
    "state": "DRIFT",
    "pagesChecked": 81,
    "pagesDiffer": [
@@ -753,6 +748,7 @@
     "what-youll-get-wrong-first.html",
     "when-the-power-of-attorney-is-abused.html",
     "index.html",
+    "search.html",
     "when-guardianship-is-the-abuse.html",
     "joint-accounts-and-beneficiary-changes.html",
     "am-i-the-one-benefiting.html",
@@ -802,10 +798,8 @@
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "fractal-entertainment",

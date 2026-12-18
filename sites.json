@@ -959,12 +959,12 @@
       "repoPath": "library/scale/index.html",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v5.8",
-        "deployId": "6b1fa94522fb7c2448536b44",
-        "commit": "b4b33be72",
-        "branch": "claude/hopeful-brahmagupta-yzhqr6",
-        "note": "v5.8: sources linked, Sources page fits phones, new share card (59 chapters)"
+        "date": "2026-12-18",
+        "version": "v5.10",
+        "deployId": "6b24bbe65ddc168ab987e7b9",
+        "commit": "0a7dac181",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed the analytics beacon only; rest is the exact previous live copy"
       }
     },
     {
@@ -1423,12 +1423,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-at-will.netlify.app/",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v5.1",
-        "deployId": "6b1fa64d348d334568c3d9d9",
-        "commit": "ddea1d770",
-        "branch": "claude/hopeful-brahmagupta-yzhqr6",
-        "note": "v5.1: sources are links, Sources page (646), new share card"
+        "date": "2026-12-18",
+        "version": "v5.3",
+        "deployId": "6b24bbe71b921312eb1723b3",
+        "commit": "0a7dac181",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed the analytics beacon only; rest is the exact previous live copy"
       }
     },
     {
@@ -1495,9 +1495,12 @@
         "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
       },
       "lastDeploy": {
-        "date": "2026-11-21",
-        "deployId": "6b0205404c706349f23b9f6a",
-        "note": "v4 SEO round 2 + covers + full seal menu; every file byte-identical live; IndexNow 200"
+        "date": "2026-12-18",
+        "version": "v5.1",
+        "deployId": "6b24bbe5fff954c8fc72136d",
+        "commit": "0a7dac181",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed the analytics beacon only; rest is the exact previous live copy"
       }
     },
     {
@@ -1566,12 +1569,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-the-slow-take.netlify.app/",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v5.1",
-        "deployId": "6b1fa67cd1367a9d4e9bc488",
-        "commit": "ddea1d770",
-        "branch": "claude/hopeful-brahmagupta-yzhqr6",
-        "note": "v5.1: sources are links, Sources page (535), new share card"
+        "date": "2026-12-18",
+        "version": "v5.3",
+        "deployId": "6b24bbe639cdc952a039fea4",
+        "commit": "0a7dac181",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed the analytics beacon only; rest is the exact previous live copy"
       }
     },
     {
