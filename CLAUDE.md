@@ -1,6 +1,6 @@
 **HARD RULES, READ FIRST, EVERY SESSION: `.claude/HONESTY-RULES.md`** (do exactly what the owner asked; no "done/verified/10" without a check run this turn after the last edit; say what is NOT done first). A hook prints the rules on every prompt.
 
-**PERMANENT DESIGN RULE (owner, 18 Dec 2026): any request to design, redesign, restyle, remake or visually overhaul a site, page or book starts the skill `redesign` (`.claude/skills/redesign/SKILL.md`) and moves only through `scripts/redesign/rd.py`. No page is built before the owner has picked a direction from pictures. No design is called good, done or award-level by anyone but the owner. A reported visual fault uses the fix track of the same skill. There is no house look: old notes that prescribe one are void. Why: `docs/redesign/ROOT-CAUSES.md`.**
+**PERMANENT DESIGN RULE (owner, 18 Dec 2026): Any request to design, redesign, restyle, remake or visually overhaul any site, page or book MUST immediately invoke the `redesign` skill (`.claude/skills/redesign/SKILL.md`) and advance strictly through `scripts/redesign/rd.py`. Never improvise, never skip steps, and never build past hero mock-ups or polish without owner approval. At a HUMAN GATE, send the pictures and end the turn. No design is called good, done or award-level by anyone but the owner. A reported visual fault uses the fix track of the same skill. There is no house look: older notes that prescribe one are void. Standards and taste: `content/design/OWNER-TASTE.md`. Why: `docs/redesign/ROOT-CAUSES.md`.**
 
 # Noble Father Creations — Standing Rules
 
@@ -10,7 +10,7 @@
 
 **Continuing The Weighing (scale)? Read `docs/HANDOFF-WEIGHING-2026-11-24.md` first, then `docs/AUDIT-WEIGHING-2026-11-24.md`** (skill-by-skill recheck, fixes, order of work): writing finished and frozen; next is Phase 4 design.
 
-**Starting the next book, a remake or any book expansion/redesign? Read `docs/BOOK-FLOW-V4.md` first**: the architecture and flow combining The Long After v6 and The Weighing v5.6 (layers, phases with gates, definition of done, lessons→gates, remake order: Silence, At Will, Slow Take, Loop). `docs/BOOK-FLOW-V3.md` is its predecessor.
+**Starting the next book, a remake or any book expansion? Read `docs/BOOK-FLOW-V4.md` first (for the look and any redesign, the `redesign` skill wins over it)**: the architecture and flow combining The Long After v6 and The Weighing v5.6 (layers, phases with gates, definition of done, lessons→gates, remake order: Silence, At Will, Slow Take, Loop). `docs/BOOK-FLOW-V3.md` is its predecessor.
 
 **Older handoff (23 Nov, superseded by 8 Dec for live state and work items): `docs/handoff-2026-11-23/00-START-HERE.md`** (opening prompt, skills to load, binding deploy/rebuild lessons, what's left, Long After finish order, next book, About-the-author plan).
 
@@ -29,8 +29,8 @@ Moved verbatim on 2026-12-08 so they cost tokens only when relevant. They are as
 
 **Finding anything (books, sources, notes, past decisions): query the index, don't open whole files.**
 `python3 scripts/lib_query.py "<words>"` (skill `book-recall`; `--kind notes` for MEMORY/docs, `--where`, `--concept`, `--edit`).
-`MEMORY.md` is the dated cross-session log (~110k tokens): **never read it whole.** Read its newest entries with
-`tail -n 80 MEMORY.md` and query the rest. Then `BOOKS.md` for what's built into each book (content, theme, design
+`MEMORY.md` is the lean cross-session log; the full log to 18 Dec 2026 is `archive/MEMORY-2026-12-18.md`
+(445 KB: **never read it whole**, query it). Then `BOOKS.md` for what's built into each book (content, theme, design
 stance, per-book reference-site plan), `docs/PROJECT-MASTER.md` for history, `sites.json` for the live project
 registry, `chapters.json` for raw chapter data. This file is the always-on rulebook — binding, not a suggestion.
 Append a dated entry to `MEMORY.md` and update `BOOKS.md` as work happens.
@@ -129,8 +129,9 @@ standing exception, and it earned its own top-level rules in
 
 - Fonts → self-hosted `@font-face` (see `tools/fonts/`), subset/base64 as needed.
 - Icons → inline SVG (see `tools/lucide-icons-lucide/icons/`), never an icon font.
-- Animation → copy CSS keyframes from `tools/animate-css-animate.css/` piecemeal;
-  scroll fades use native `IntersectionObserver`, no library.
+- Animation → native CSS and `IntersectionObserver` first; locally vendored GSAP + ScrollTrigger, Lenis, Three.js
+  and custom GLSL are allowed (owner, 18 Dec 2026) when served from the site's own files: see `tools/vendor/` and
+  the four standards in `.claude/rules/book-design-and-versioning.md`. Never a CDN.
 - Reading typography → Tufte CSS principles (`tools/edwardtufte-tufte-css/`).
 
 ## Deploy hygiene

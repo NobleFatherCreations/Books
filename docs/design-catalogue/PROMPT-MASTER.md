@@ -1,3 +1,5 @@
+> Process superseded by the `redesign` skill (18 Dec 2026). This file is reference only; where it prescribes a look or a process, the skill and `content/design/OWNER-TASTE.md` win.
+
 # MASTER PROMPT — paste this as the first message of any design session
 
 (Fill the `<<BRIEF>>` block. Everything else is reusable. Works for a new build, a redesign, or a rescue of something that "looks horrible".)

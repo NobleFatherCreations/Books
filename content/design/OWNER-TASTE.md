@@ -9,6 +9,7 @@ Seeded 2026-11-10 from the owner's own words in this project's conversations and
 - Wants an interview at the start "to narrow down ideas", and reassurance that the result is the best possible without having to know design.
 
 ## References the owner has named (CLAUDE.md "Design standard")
+(Superseded 18 Dec 2026 by the Gold Standard list at the end of this file.)
 - press.stripe.com (typography + a title/cover moment per book), aeon.co (reading-progress bar where allowed, ~60-70 character measure), waitbutwhy.com / The Marginalian (a real chapter index, a resources hub). "Confirm/replace with the user's own if named later."
 
 ## Standing rules and preferences (do not re-litigate; sources: CLAUDE.md, AI-QUICKSTART.md, MEMORY.md, BOOKS.md)
@@ -16,7 +17,7 @@ Seeded 2026-11-10 from the owner's own words in this project's conversations and
 - Only deploy what the owner names in the current conversation. Production deploys need explicit go-ahead.
 - Self-contained pages: no CDN, no external requests (one sanctioned Cloudflare beacon). The Sacred Divide is relaxed (2026-09-28) and wants "polished, small-detail luxury" with information as the focal point.
 - No gamification/tracking/progress UI in Loop, The Weighing, The Sacred Divide; Playground Protectors wants gamification.
-- Design standard: generous whitespace, max 2 fonts with dramatic scale, one restrained accent, strict 8 px grid, subtle micro-interactions (0.2-0.3 s), preserve dark theme, MOVEMENT labels, numbered chapter cards, THE HOUSE tab.
+- (VOID since 30 Nov 2026, removed 18 Dec 2026: the old house-look line. There is no standing look.)
 - Owner prefers plain, direct answers and exact click-by-click steps when they must do something.
 - New writing only with owner approval; never auto-send outreach.
 
@@ -78,3 +79,38 @@ See `docs/design-catalogue/templates/OWNER-TASTE.md` for the table to fill; add 
   - Depth: full coverage, no word target (the Weighing rule).
   - Design the writing around named psychological principles so it lands and helps; the outline names the principles used.
 - Example-story label: not answered; draft options for the owner to pick at content freeze.
+
+## 2026-12-18: permanent standards, benchmarks and tools (owner)
+
+### The four permanent standards (owner, 18 Dec 2026; apply to every book and project)
+
+1. **Local high-craft typography.** A literary display serif, a precise monospace for annotations and an effortless reading face, chosen per project to contrast. All self-hosted. Sizes come from a modular scale written as `clamp()` and derived by arithmetic, not guessed.
+2. **Trauma-safe instant reading.** No blocking preloader and no forced intro. Body text is readable at first paint (target under 100 ms after HTML arrives; never waits for a script, font or WebGL). Reading text is never scroll-jacked. The exit and navigation trigger stays visible and tappable on a phone at all times, with WebGL or GSAP running or not. `prefers-reduced-motion` gives the same content and the same controls.
+3. **Universe + artifact.** One quiet cross-book thread links the library and the Pattern Decoder on every site. Inside it, each book is its own physical artifact: its own atmosphere, surface texture and motion mechanic. Never one look across books.
+4. **A signature tactile interaction, always.** Every redesign has at least one bespoke, touch-first interaction built for its subject (for example a draggable truth/reality split, an X-ray lens over subtext, a scrubbable cycle diagram, spring-physics evidence cards). It answers the reader's hand, works with reduced motion, and never blocks reading.
+
+**Allowed tools (owner, 18 Dec 2026):** locally vendored GSAP + ScrollTrigger, Lenis, Three.js and custom GLSL shaders, variable fonts, procedural SVG and Canvas physics. Always served from the site's own files: no CDN, no outside request except the Cloudflare beacon. Lenis or any smooth-scroll goes only on showcase surfaces, never on reading text (standard 2). Anything on the GPU must hold up on an iPhone: one canvas, capped pixel ratio, paused off-screen, and a still fallback.
+
+### Gold Standard studios: the quality floor and baseline, not a ceiling
+
+| Studio | What to measure and take |
+|---|---|
+| The Pudding | scrollytelling diagrams: sticky graphic beside moving prose |
+| Bartosz Ciechanowski | scrubbable models inside calm single-column prose |
+| Locomotive | Swiss editorial grids and print pacing |
+| Obys Agency | typographic precision and index numbering |
+| Studio Freight | weighted scroll and kinetic type |
+| Active Theory | custom GLSL atmospheric light and depth |
+| Resn | tactile surface and X-ray reveals |
+
+Also named as favourites: Lusion, Basement Studio, Monopo, Aristide Benoist, AREA 17.
+For every redesign pick 3 to 4 benchmarks from `docs/design-catalogue/TOP-100-BENCHMARKS.md` across different
+roles (colour, motion, UI, navigation, interaction, typography), mix these studios with fresh references from the
+catalogue or any link or screenshot the owner sends, and never repeat the same set on two projects.
+
+### What the owner rejected
+- 2026-12-18, The Loop, "The Plate" (cyanotype blue ground, chronophotography contact-sheet frames, tall serif title,
+  amber accent), built without the owner's pick. Owner: "looks like shit". Sheet of the three directions shown that day:
+  `content/design/rejected/2026-12-18-loop-directions.jpg`. Do not offer this look or a repaint of it again.
+
+## Decisions log (written by `scripts/redesign/rd.py owner`; one line per owner answer at a gate)

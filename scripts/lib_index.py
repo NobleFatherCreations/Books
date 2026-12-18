@@ -25,7 +25,7 @@ SKIP_DIRS = ("_undeployed", "/f/", "/og/", "/assets/", "/statues/", "node_module
 SOURCES = ["content/scale-v2/*.md", "content/longafter-v2/*.md", "content/wook-new-chapters/**/*.md",
            "content/fractal/**/*.md", "content/fractal2/**/*.md", "content/sacred-divide/**/*.md", "content/prose/*.md",
            "content/about.md", "content/festie-new-guides/**/*.md"]
-NOTES = ["MEMORY.md", "BOOKS.md", "CLAUDE.md", "docs/**/*.md", "content/design/OWNER-TASTE.md", "content/scale-v2/review/*.md"]
+NOTES = ["MEMORY.md", "archive/MEMORY-*.md", "BOOKS.md", "CLAUDE.md", "docs/**/*.md", "content/design/OWNER-TASTE.md", "content/scale-v2/review/*.md"]
 
 
 def sites():

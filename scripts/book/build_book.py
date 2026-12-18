@@ -21,7 +21,6 @@ scripts/seo/build_longafter_v2.py (scripts/book/build-proof.sh longafter).
 import html
 import importlib.util as _iu
 import json
-import os
 import re
 import sys
 import types
@@ -50,11 +49,7 @@ def setup(slug):
     SLUG = slug
     SRC = ROOT / f"content/{slug}-v2"
     BOOKCFG = json.loads((SRC / "book.json").read_text())
-    build = dict(BOOKCFG.get("build") or {})
-    # Redesign staging (scripts/redesign/rd.py): build with another skin into another folder, so live output and
-    # book.json are never touched while a redesign is being judged. Both unset = exactly the normal build.
-    if os.environ.get("RD_SKIN"): build["skin"] = os.environ["RD_SKIN"]
-    if os.environ.get("RD_OUT"): build["out"] = os.environ["RD_OUT"]
+    build = BOOKCFG.get("build") or {}
     assert build.get("skin"), f"{SRC}/book.json has no build.skin: name the book's skin file (design/<slug>-v1/skin.py)"
     OUT = ROOT / build.get("out", f"library/{slug}")
     BASE = "/" + slug

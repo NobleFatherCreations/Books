@@ -15,7 +15,7 @@ SITES = {
     "repair": (r"\brepair\b", "### The Repair", "python3 scripts/seo/build_jsbook.py", ""),
     "atwill": (r"at will|atwill", "### At Will", "python3 scripts/seo/build_jsbook.py", "REMAKE queued: docs/BOOK-FLOW-V4.md (no interim deploy)"),
     "slowtake": (r"slow take|slowtake", "### The Slow Take", "python3 scripts/seo/build_jsbook.py", "REMAKE queued: docs/BOOK-FLOW-V4.md (no interim deploy)"),
-    "loop": (r"\bthe loop\b|\bloop book\b|\bloop\b", "### The Loop", "python3 scripts/seo/build_jsbook.py (Loop refuses gamification/tracking: BOOKS.md)", "REMAKE queued: docs/BOOK-FLOW-V4.md (no interim deploy)"),
+    "loop": (r"\bthe loop\b|\bloop book\b|\bloop\b", "### The Loop", "python3 scripts/book/build_book.py loop (Loop refuses gamification/tracking: BOOKS.md)", "look rejected by owner 18 Dec 2026: redesign pending, skill `redesign`"),
     "fracture": (r"fracture", "### The Fracture", "see BOOKS.md (Fracture: no living people in titles/summaries)", ""),
     "fractal": (r"fractal", "### The Fractal", "see docs/FRACTAL-DIGEST.md", "docs/FRACTAL-DIGEST.md, content/fractal2/design/FAILURE-LOG.md"),
     "faith": (r"sacred divide|\bfaith\b", "### The Sacred Divide", "see BOOKS.md", ""),
@@ -33,7 +33,7 @@ SITES = {
 }
 INTENTS = [
     (r"\bdeploy|go live|make (it )?live|ship\b", "DEPLOY: use skill `deploy-site` (lineage check → build → verify → deploy only the named site → record-deploy.py → version/changelog). Owner's words 'deploy <site>' are required."),
-    (r"design|redesign|layout|look|animation|visual", "DESIGN: run skill `design-director` (binding); screenshot 375 + 1440, light/dark, reduced motion before saying done."),
+    (r"design|redesign|restyle|remake|overhaul|layout|look|animation|visual", "DESIGN: run skill `redesign` (binding). Nothing past the hero directions is built before the owner picks from pictures; at a HUMAN GATE end your turn."),
     (r"credit|coined|source|citation", "CREDITS: `python3 scripts/lib_query.py --concept <term>`; register content/decoder-v20/attributions.tsv; scan scripts/credit-scan.py."),
     (r"what'?s live|is it live|live version|stale|up to date", "LIVE STATE: only docs/STATUS.md (refreshed at session start by scripts/live-status.py)."),
     (r"where|find|which (book|page|file)|mention", "FIND: `python3 scripts/lib_query.py \"<words>\"` (--where, --concept, --edit for file:line)."),

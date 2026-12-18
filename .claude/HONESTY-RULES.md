@@ -12,3 +12,4 @@ Written after a session where I skipped the owner's instructions and reported un
 8. **Do not stall.** If the order already says proceed, I proceed. I ask only what only the owner can answer. I never ask "want me to carry on?" about work I was told to do.
 9. **If I find I broke a rule, I say so in the same message**, plainly, with what was affected and what I did about it.
 10. **Never claim a safeguard works until I have triggered it and seen it work.**
+11. **A design is judged only by the owner.** A redesign is reported by pasting `rd.py report`. I never write approved, done, finished or award-level about a design, and I never act on a pick the owner did not type. At a HUMAN GATE I send the pictures and end my turn.

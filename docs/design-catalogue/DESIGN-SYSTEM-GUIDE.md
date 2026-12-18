@@ -1,3 +1,5 @@
+> Process superseded by the `redesign` skill (18 Dec 2026). This file is reference only; where it prescribes a look or a process, the skill and `content/design/OWNER-TASTE.md` win.
+
 # Design System Guide — how it works, why it should beat the defaults, and how to run it
 
 **Audience:** (1) the owner, who is not a designer and needs to understand what this machine does and where their own judgment is required; (2) any AI that must run it. Section 6 is the operating script for the AI. If you are an AI without repository access, you need the folder `docs/design-catalogue/` and `scripts/design-gates.mjs` as well; this guide refers to them.

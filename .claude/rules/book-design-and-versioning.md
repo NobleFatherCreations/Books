@@ -15,16 +15,24 @@ paths:
 
 ## Design standard
 
-**PERMANENT DESIGN RULE (owner, 18 Dec 2026): any request to design, redesign, restyle, remake or visually overhaul a site, page or book starts the skill `redesign` (`.claude/skills/redesign/SKILL.md`) and moves only through `scripts/redesign/rd.py`. No page is built before the owner has picked a direction from pictures. No design is called good, done or award-level by anyone but the owner. A reported visual fault uses the fix track of the same skill. There is no house look: old notes that prescribe one are void. Why: `docs/redesign/ROOT-CAUSES.md`.**
+**PERMANENT DESIGN RULE (owner, 18 Dec 2026): Any request to design, redesign, restyle, remake or visually overhaul any site, page or book MUST immediately invoke the `redesign` skill (`.claude/skills/redesign/SKILL.md`) and advance strictly through `scripts/redesign/rd.py`. Never improvise, never skip steps, and never build past hero mock-ups or polish without owner approval. At a HUMAN GATE, send the pictures and end the turn. No design is called good, done or award-level by anyone but the owner. A reported visual fault uses the fix track of the same skill. There is no house look: older notes that prescribe one are void. Standards and taste: `content/design/OWNER-TASTE.md`. Why: `docs/redesign/ROOT-CAUSES.md`.**
 
-There is no standing look for these sites. Each design comes out of its own subject through the `redesign` skill.
-The catalogue in `docs/design-catalogue/` is a library to choose from (start at `INDEX-FOR-CLAUDE.md`), never a recipe.
+There is no standing look. Each design comes out of its own subject through the `redesign` skill. The catalogue in
+`docs/design-catalogue/` is a library to choose from (start at `INDEX-FOR-CLAUDE.md`; benchmarks in `TOP-100-BENCHMARKS.md`), never a recipe.
 
-Floors that hold for every design (these are limits, not a style):
-- Self-contained: no outside requests except the Cloudflare beacon; fonts and art self-hosted; nothing stored in the browser.
+### The four permanent standards (owner, 18 Dec 2026; apply to every book and project)
+
+1. **Local high-craft typography.** A literary display serif, a precise monospace for annotations and an effortless reading face, chosen per project to contrast. All self-hosted. Sizes come from a modular scale written as `clamp()` and derived by arithmetic, not guessed.
+2. **Trauma-safe instant reading.** No blocking preloader and no forced intro. Body text is readable at first paint (target under 100 ms after HTML arrives; never waits for a script, font or WebGL). Reading text is never scroll-jacked. The exit and navigation trigger stays visible and tappable on a phone at all times, with WebGL or GSAP running or not. `prefers-reduced-motion` gives the same content and the same controls.
+3. **Universe + artifact.** One quiet cross-book thread links the library and the Pattern Decoder on every site. Inside it, each book is its own physical artifact: its own atmosphere, surface texture and motion mechanic. Never one look across books.
+4. **A signature tactile interaction, always.** Every redesign has at least one bespoke, touch-first interaction built for its subject (for example a draggable truth/reality split, an X-ray lens over subtext, a scrubbable cycle diagram, spring-physics evidence cards). It answers the reader's hand, works with reduced motion, and never blocks reading.
+
+**Allowed tools (owner, 18 Dec 2026):** locally vendored GSAP + ScrollTrigger, Lenis, Three.js and custom GLSL shaders, variable fonts, procedural SVG and Canvas physics. Always served from the site's own files: no CDN, no outside request except the Cloudflare beacon. Lenis or any smooth-scroll goes only on showcase surfaces, never on reading text (standard 2). Anything on the GPU must hold up on an iPhone: one canvas, capped pixel ratio, paused off-screen, and a still fallback.
+
+Floors that hold for every design (limits, not a style):
+- Self-contained: fonts, scripts and art served from the site's own files; nothing stored in the browser.
 - Readable: AA contrast in every theme, body text 18 px or more on phones, 44 px tap targets, no sideways scroll.
-- Motion answers the reader; reduced motion is respected without stripping the page.
-- Each site's own stance and safety contract (see `BOOKS.md`) outranks any design idea.
+- Each site's own stance and safety contract (`BOOKS.md`) outranks any design idea. A clash goes to the owner at the next gate.
 - Book words are frozen. Built output is never edited by hand. Nothing is deployed without the owner's words.
 
 ## Book system architecture
