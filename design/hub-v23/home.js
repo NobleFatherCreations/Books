@@ -97,6 +97,7 @@ function layout(){
 function fill(slug){
   const b=bySlug[slug];cur=slug;
   $('#sh-t').textContent=b.title;$('#sh-l').textContent=b.shelfLine;$('#sh-s').textContent=b.statement;$('#sh-f').textContent=b.forWhom;const fx=$('#sh-facts');fx.replaceChildren(...(b.inside||[]).map(t=>{const li=document.createElement('li');li.textContent=t;return li}));fx.hidden=!(b.inside&&b.inside.length);const q=$('#sh-q');q.textContent=b.quote||'';q.hidden=!b.quote;
+  $('#sh-sec').replaceChildren(...(b.sections||[]).flatMap(x=>{const h=document.createElement('h3'),p=document.createElement('p');h.textContent=x.h;p.textContent=x.p;return[h,p]}));
   shImg.src=b.img;shImg.style.setProperty('--crop',b.crop);shCover.style.setProperty('--ar',b.w+'/'+b.h);shCover.style.setProperty('--crop',b.crop);
   goB.href=b.readHref;
   const i=list.indexOf(slug);$('#sh-n').textContent=(i+1)+' of '+list.length;

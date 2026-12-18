@@ -3,14 +3,32 @@
   "books": {
     "festival": {
       "title": "The Festie Bible",
-      "statement": "A culture built on love, music and trust deserves a shared language for looking after each other. Twenty-one field guides and 270 real scenarios turn what the scene has only ever passed around by word of mouth into something a first-timer, a medic and a volunteer can all act on, from crowd and physical risk to the quieter ways people get hurt. A safer scene for everyone who makes it, without losing the magic.",
+      "statement": "A culture built on love, music and trust deserves a shared language for looking after each other. Twenty-one field guides and 270 scenarios turn what the scene has only ever passed around by word of mouth into something a first-timer, a medic and a volunteer can all act on, from crowd and physical risk to the quieter ways people get hurt. A safer scene for everyone who makes it, without losing the magic.",
       "forWhom": "For everyone who makes or attends a festival: women, first-timers, sober attendees, LGBTQ+ folks, artists, vendors and crew.",
       "inside": [
         "21 field guides",
         "270 scenarios, each with the tells and what to say",
         "Crowd and physical risk, alongside the psychological"
       ],
-      "shelfLine": "Twenty-one field guides, 270 real scenarios, one safety language."
+      "shelfLine": "Twenty-one field guides, 270 scenarios, one safety language.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "Twenty-one field guides to psychological safety in the festival world, each named by an acronym and written for one kind of person on the field: women, men, first-timers, people in recovery, BIPOC festival-goers, families, LGBTQ+ people, disabled and neurodivergent people, flow artists, painters, photographers, healers, musicians, vendors, staff, build crews, harm-reduction teams, camp leads, promoters, health and safety teams, and the people at home. Two hundred and seventy scenarios between them."
+        },
+        {
+          "h": "The content",
+          "p": "Every guide opens with an intro and a short lettered check you can run in your head. For women it is G.R.O.V.E.: Gut check, Rapid pace?, Out alone?, Verify later, Exit is mine. Then come the scenarios. Each gives the scene, the tells, what is actually happening, the move, and the exact words to say. They follow the same arc as the cycle itself, from capture through conditioning and control to the tools, then community or accountability."
+        },
+        {
+          "h": "The intent",
+          "p": "Written by festies, for festies, for awareness and harm reduction, and built, in its own words, “because we love this world too much to let predators move through it unchecked.” It diagnoses no one and says plainly that it is not medical, legal or mental-health advice."
+        },
+        {
+          "h": "What makes it different",
+          "p": "One safety talk does not fit a vendor, a volunteer and a first-timer, because each faces different pressure and has a different way out. Twenty-one guides mean you read the one written for your position on the field. It is free forever and free to share under CC BY-NC-ND 4.0, and the page says nothing you read is stored."
+        }
+      ]
     },
     "wook": {
       "title": "The Festie Codex",
@@ -21,7 +39,25 @@
         "Consent, bad trips, drug checking and aftercare",
         "What a bystander can actually do"
       ],
-      "shelfLine": "Spot the predator's pattern before it reaches your camp."
+      "shelfLine": "Spot the predator's pattern before it reaches your camp.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A field manual for spotting a wook in sheep’s clothing, built like a festival night: thirty-three chapters in three sets (Know the Pattern, Read the Room, Protect the Magic), narrated by the PLURth Angel, with music. After the setlist comes the Archive, appendixes A to Z."
+        },
+        {
+          "h": "The content",
+          "p": "Each chapter opens with a soundboard quote and a cold open, then plays its tracks. Every pattern gets a clinical anchor, a Counter-Drop (a numbered five-step move) and a translation into plain “Sober Tuesday” language. Vibe Check cards let you test what you saw, and each chapter closes with a one-page Fanny Pack summary and a Kandi Trade, a closing vow. The Archive holds the tools: a pre-event checklist, a bystander interruption kit, a Good Samaritan law guide, a long-exit protocol, the Sixteen Moves and a glossary."
+        },
+        {
+          "h": "The intent",
+          "p": "For first-timers, veterans, camp leads, harm-reduction volunteers, artists and vendors, and the people who love someone who is on the bus. Its one-line position: “I love the magic. This book is about what eats it.”"
+        },
+        {
+          "h": "What makes it different",
+          "p": "A wook here is “a behavioral pattern, not an aesthetic.” The book defines the problem by what a person does, never by how they look, so it protects the scene without policing it, and it turns the question on the reader too, with a chapter called Have You Been The Wook? It carries 164 Vibe Checks and 164 Counter-Drops."
+        }
+      ]
     },
     "feminine": {
       "title": "The Sovereign Divine Feminine",
@@ -33,7 +69,25 @@
         "A translator from what happened to what systems hear",
         "Safety planning and the long work of healing"
       ],
-      "shelfLine": "Precise words that still work at 2 a.m."
+      "shelfLine": "Precise words that still work at 2 a.m.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A forty-two-chapter field guide for women facing psychological manipulation in romantic relationships, families, workplaces, institutions, online and in high-control groups. It opens with the 30-Minute Rescue, runs through eleven parts, and ends with three appendices. Two reading tracks: “Help me right now” and “Teach me the whole landscape.” The portable method is the SOVEREIGN walk: Spot, Orient, Validate, Establish and enforce, Respond, Invest, Ground, Navigate."
+        },
+        {
+          "h": "The content",
+          "p": "The arc goes from an operating system (frame control, reality checks) and a map of the manipulation cycle, through capture, conditioning and control, then social and group warfare, institutional and administrative control, the digital terrain, high-control systems, and family and motherhood, and ends in recovery. Every chapter has a Mirror Scene, a Fracture Point and a Core Concept, a Reality Check, counter-move scripts, a one-page cheat sheet, a five-minute drill and a Love-Centered Mandate. The appendices give somatic tools, exit logistics and a manipulation index with decision trees."
+        },
+        {
+          "h": "The intent",
+          "p": "To give women language that works: not only a name for what happened but the sentence to say. The book says the Divine Feminine “is not a religion,” that “the tone may be poetic” and “the tools will be practical.” It is centred on women and includes trans women and gender-expansive readers."
+        },
+        {
+          "h": "What makes it different",
+          "p": "Every chapter carries a Reality Check that separates manipulation from ordinary friction, so the book sharpens your read instead of teaching you to see harm everywhere. It is free, and the author’s note says why: “I will not put hard-won, lived-experience wisdom behind a paywall.” Your place is kept only on your own phone."
+        }
+      ]
     },
     "children": {
       "title": "Playground Protectors",
@@ -45,7 +99,25 @@
         "Power-Ups: what to say and do",
         "Notes for parents and teachers"
       ],
-      "shelfLine": "The protective words most of us learned too late."
+      "shelfLine": "The protective words most of us learned too late.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "An illustrated mission-map book for a child and the grown-up reading beside them: twenty-eight missions in four worlds (Spot the Trick, Level Up, Build Your Shield, Become the Hero). It is written for two readers at once, the child and the parent."
+        },
+        {
+          "h": "The content",
+          "p": "Each mission names one trick: the Memory Mixer-Upper, the Blame Game, the Guilt Gripper, the Super-Fast Best Friend, the Whisper Game, the Hot-and-Cold Game, the Peer Pressure Pusher, the Internet Ghost. It gives a Feeling Word, the Power-Ups to say back, three Trickster Levels (accidental, occasional, the full trick), a story, a traffic light, a Grown-Up Corner and a quest. The toolbox holds the Truth Lock, the Feeling Protector, the Memory Vault, the Emergency Eject, a pledge and a trickster’s glossary."
+        },
+        {
+          "h": "The intent",
+          "p": "“I wrote this for my daughter — so she’d have the words before she needed them.” It gives children the vocabulary at the age they meet these patterns, and gives parent and child one shared language to talk in."
+        },
+        {
+          "h": "What makes it different",
+          "p": "It is gamified on purpose: badges light as missions are finished. The three Trickster Levels teach a child the difference between a slip and a scheme, so small hurts do not become enemies. The characters are fictional, and the page says a child’s progress is kept only in that browser and nothing is sent anywhere."
+        }
+      ]
     },
     "fractal": {
       "title": "The Fractal",
@@ -58,7 +130,25 @@
         "3 altitudes: a person, an institution, a civilization"
       ],
       "quote": "A pattern you can see is a pattern you can exit.",
-      "shelfLine": "Once you see the pattern, it stops catching you."
+      "shelfLine": "Once you see the pattern, it stops catching you.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A reading atlas of one pattern: an eight-stage cycle (Idealize, Hook, Devalue, Confuse, Isolate, Extract, Discard, Replace) followed through thirty sectors of human life at three scales, a person, an institution and a civilization. Thirty named techniques across thirty sectors make a grid of nine hundred cells."
+        },
+        {
+          "h": "The content",
+          "p": "It opens with “It was never about one person,” then lays out the machine (the eight stages), the proof (the three levels of scale) and the vocabulary (thirty techniques, from Love Bombing to Plausible Deniability). The sector chapters run from Religion to Energy. The closing chapters are The Mirror, The Body, The Chain, The Frequency and The Largest Body, followed by The Grid and The Proving Ground."
+        },
+        {
+          "h": "The intent",
+          "p": "“Not so you can fight it. So you can finally see it.” It is for anyone who keeps meeting the same shape in different places, and it ends with a way out: “A pattern you can see is a pattern you can exit.”"
+        },
+        {
+          "h": "What makes it different",
+          "p": "It tests itself in public. The Proving Ground gives every technique a documented case, the strongest objection to it and a way to tell it from its look-alikes, then sets out what would count as falsifying the theory, and where the theory bends. Its examples “are not accusations.”"
+        }
+      ]
     },
     "fracture": {
       "title": "The Fracture",
@@ -69,7 +159,25 @@
         "30 pipelines, 6 loops",
         "195 public sources"
       ],
-      "shelfLine": "Fifty trillion dollars moved. This is the receipt."
+      "shelfLine": "Fifty trillion dollars moved. This is the receipt.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A documentary in twelve episodes, in reading form, built on the public record and asking one question: who received the transfer of fifty trillion dollars. A companion story sits between episodes eight and nine, and the back matter carries one hundred and ninety-five numbered sources."
+        },
+        {
+          "h": "The content",
+          "p": "The episodes: Fifty Trillion Dollars; The Ownership Class; Thirty Pipelines, One Destination; The Six Loops; The Official Language; The Chair, Not the Sitter; The Enforcer; The Body; The Middle Tiers; The Differential; It Has Been Broken Before; and What Changes at Every Scale: The Action Map. Along the way it sets out five tiers of the system, thirty pipelines and six self-sustaining loops."
+        },
+        {
+          "h": "The intent",
+          "p": "“The Fractal mapped the where and the how. The Fracture asks who.” It is for readers who have been told that “the difficulty of your life is a personal failure,” and who want the record on the other side of that sentence."
+        },
+        {
+          "h": "What makes it different",
+          "p": "It separates the chair from the sitter: change the person and keep the structure and the outcome stays the same. It is built to be checked: one hundred and ninety-five sources, of which the changelog says 138 now link to the original, plus a published address for corrections and right of reply. Episode eleven documents the times these loops were actually broken."
+        }
+      ]
     },
     "loop": {
       "title": "The Loop",
@@ -80,7 +188,25 @@
         "Dark patterns and data brokers, named",
         "AI chatbots and kids online"
       ],
-      "shelfLine": "Win back what the feed was engineered to take."
+      "shelfLine": "Win back what the feed was engineered to take.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A seventy-four-chapter book, one idea per page, on how feeds, apps and ad systems are built to hold your attention, what that does to you, and what you can change. Eleven parts, then a back of the book with what the book might be wrong about, who coined each term, and seven hundred and five sources."
+        },
+        {
+          "h": "The content",
+          "p": "The machine that has no motive; the mechanics; the economy; the machine in other rooms; what it does to belief; the new loop of AI chatbots and feeds; what it does to you; kids and teens; the counter; your data, back; the ledger. Chapters are titled by the reader’s own question and open with the short answer and a two-minute version, then an invented person’s story, a cover-the-page recall and one small step. There are stepped explainers for feed ranking and the ad auction, a search box, and a Leave button."
+        },
+        {
+          "h": "The intent",
+          "p": "“Explained by how the machine works, not by how scary it is.” It is for anyone who checks, scrolls and returns without quite choosing to, and it starts from the reassuring fact that “the urge to check is mostly habit.”"
+        },
+        {
+          "h": "What makes it different",
+          "p": "“This book uses none of the tools it describes: no streaks, no progress bar, no badges, no saved place, nothing stored on your device.” It refuses the attention tricks it explains, and it gives a whole section to what it might have wrong."
+        }
+      ]
     },
     "scale": {
       "title": "The Weighing",
@@ -91,7 +217,25 @@
         "Nine tools to keep",
         "Worksheets you can use"
       ],
-      "shelfLine": "Never be fooled. Never wrongly accuse."
+      "shelfLine": "Never be fooled. Never wrongly accuse.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A fifty-nine-chapter book in six movements on telling manipulation from ordinary conflict: how to be right about people. It has eighty-two sources and entry points by person: a partner, someone new, family, a friend, a boss or group, or yourself."
+        },
+        {
+          "h": "The content",
+          "p": "I Why weigh at all; II The instrument is you; III What counts; IV The tests that work; V The mirror; VI Living calibrated. The tools are named and kept: the dial of seven positions from rude to abusive, then the aftermath check, three explanations, the evidence ladder, “safe to find out?”, the one-sentence check, the cost of refusing, the dashcam and the track record. The toolbox adds a 60-second weigh, a weighing sheet and a track-record sheet."
+        },
+        {
+          "h": "The intent",
+          "p": "To help you weigh evidence, check your own read and trust again, so that you are neither fooled nor wrong about someone. It keeps one rule above the rest: “In danger right now? Stop weighing and get safe.”"
+        },
+        {
+          "h": "What makes it different",
+          "p": "It turns the instrument on you. Movement five asks whether you are the one doing it, and the whole book is about calibration, not verdicts, with a closing chapter on the limits of its own method. The page weighs 74 KB and, by its own account, stores nothing on your device."
+        }
+      ]
     },
     "faith": {
       "title": "The Sacred Divide",
@@ -103,7 +247,25 @@
         "Every claim sourced",
         "PDFs to keep"
       ],
-      "shelfLine": "Keep your faith, and see clearly who uses it."
+      "shelfLine": "Keep your faith, and see clearly who uses it.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A reference of thirty-four religious traditions in ten families, one page each. Every page has the same twenty-seven sections, every claim is numbered to a source, and each tradition has a downloadable PDF. The families run from Christianity and Islam to Judaism, the Dharmic and East Asian traditions, new movements, and Indigenous and folk traditions."
+        },
+        {
+          "h": "The content",
+          "p": "Each page asks the same questions: at a glance, structure, law and state, money, the thirty techniques of control, the loops, what is said versus what is done, the cost and cover, who is hurt most, documented cases, voices from inside, leaving safely, and where to get help. The front page keeps a disclosure ledger: six questions put to every tradition (accounts published, leaders’ pay, safeguarding policy, police first, removal procedure, replies on record), scored the same way each time."
+        },
+        {
+          "h": "The intent",
+          "p": "“Faith is honored here. What is examined is the institution built around it: who holds power, where the money goes, what leaving costs, and who is protected when something goes wrong.” It is for believers who want leverage from inside, and for those leaving."
+        },
+        {
+          "h": "What makes it different",
+          "p": "One standard for all thirty-four, “and nothing that can’t be traced to a source,” so no tradition is singled out. Evidence is graded (Codified, Documented, Cultural, Reformed). The book labels the grades as the author’s own judgment as of December 2026 and says the institutions have not yet been asked to reply. A quick-exit button is on the page."
+        }
+      ]
     },
     "silence": {
       "title": "The Silence",
@@ -115,7 +277,25 @@
         "Police, courts and the law",
         "Leaving, and the children"
       ],
-      "shelfLine": "It happens to men, too. Here is the way out."
+      "shelfLine": "It happens to men, too. Here is the way out.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "An eighty-one-chapter book, one chapter per page, for men in abusive or coercive relationships, US edition: four chapters to start, seventy-five in ten parts, and two at the back. It cites four hundred and ninety-nine sources."
+        },
+        {
+          "h": "The content",
+          "p": "Why nobody asked; what it looks like; why you haven’t said anything; help and safety; police, courts and the law; the people around you; men the usual picture leaves out; the mirror; leaving and the children; after. Each chapter opens with the short answer and a two-minute version, uses question headings, and ends with a cover-the-page recall and one small step. It has six “start where you are” questions, a search box, a book on one card, printable sheets, a Just the steps mode, a Discreet mode and a Leave button."
+        },
+        {
+          "h": "The intent",
+          "p": "“It believes you first. Then it tries to be useful”: what this looks like, what help exists, and what to do next. It is written to a reader who finds that “nobody asked you, and almost nothing was written to you.”"
+        },
+        {
+          "h": "What makes it different",
+          "p": "Every legal line names federal law or the state it applies to. It includes the men the usual picture leaves out, and a chapter, The Mirror, for the reader to check their own conduct. It sits beside the library’s book for women, not instead of it, and keeps no score and stores nothing."
+        }
+      ]
     },
     "atwill": {
       "title": "At Will",
@@ -126,7 +306,25 @@
         "Your rights, by state",
         "What you are owed, and your options"
       ],
-      "shelfLine": "Know when work crosses the line, and what you're owed."
+      "shelfLine": "Know when work crosses the line, and what you're owed.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "An eighty-three-chapter guide to the coercive workplace, US edition: three chapters to start, then eighty in eight parts, with six hundred and forty-six sources. It starts from where you are, with twenty-plus situations such as “I think they’re about to fire me” and “I got hurt.”"
+        },
+        {
+          "h": "The content",
+          "p": "The frame; the moves; the machinery; who is doing it; what you’re owed; your options; after; the ledger. The chapters on the machinery and the law cover the NDA, non-competes, the arbitration clause, stay-or-pay clauses, wage theft, filing an EEOC charge and whistleblowing. Each chapter opens with the short answer and a two-minute version, then a recall check. A Discreet mode and a red Leave button are on every page."
+        },
+        {
+          "h": "The intent",
+          "p": "“When your job uses your need for it against you.” A guide to the tactics, the law in your state and what to do next, for anyone whose employer uses the paycheque, the visa, the reference or the schedule as leverage."
+        },
+        {
+          "h": "What makes it different",
+          "p": "It will not call every bad job coercive: “A bad job isn’t automatically a coercive one.” Every legal line names its place, federal law or a state. It also has a chapter for the person on the other side of the desk, Am I the manager doing this?, and one on what changes at scale."
+        }
+      ]
     },
     "slowtake": {
       "title": "The Slow Take",
@@ -137,7 +335,25 @@
         "Scams, family, caregivers and care homes",
         "The paper trail, and who to call"
       ],
-      "shelfLine": "Protect your parent's money, and their dignity."
+      "shelfLine": "Protect your parent's money, and their dignity.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A seventy-six-chapter book on elder financial exploitation, US edition, written to the adult child with the parent welcome: four chapters to start, sixty-nine in twelve parts, three at the back, and five hundred and thirty-five sources."
+        },
+        {
+          "h": "The content",
+          "p": "Why this happens; scams by strangers; family, friends and new romance; caregivers, professionals and care homes; the paper trail; your parent’s side; the hard conversations; protecting the money; who to call; when someone else decides; the ledger; you, and after. Every chapter opens with a made-up family’s story. It starts from ten “Where are you right now?” questions, the first being “Is money moving right now?” The back of the book has a section for professionals."
+        },
+        {
+          "h": "The intent",
+          "p": "What to look for, what to say and who to call when someone may be taking your parent’s money, “without taking your parent’s choices away.”"
+        },
+        {
+          "h": "What makes it different",
+          "p": "It holds protection and autonomy together: “Your parent keeps the right to decide, and to decide badly. This book holds both.” It also teaches restraint, since “one change proves nothing,” and it lists the National Elder Fraud Hotline for the moment you need a person."
+        }
+      ]
     },
     "longafter": {
       "title": "The Long After",
@@ -149,7 +365,25 @@
         "Courts, contact and children",
         "Rebuilding, at your pace"
       ],
-      "shelfLine": "No timeline telling you to be over it by now."
+      "shelfLine": "No timeline telling you to be over it by now.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "An eighty-three-chapter guide to post-separation abuse, in eleven parts, for the person who has left and found it has not ended. It cites two hundred and sixty-three sources and is arranged so each part is a later hour of the night, from the first night to first light."
+        },
+        {
+          "h": "The content",
+          "p": "What is happening; staying safe after you leave; how it continues; contact; courts and the systems; children; feelings; body, health and help; the people around you; rebuilding; the ledger. The toolbox holds a record to keep, a safety-plan worksheet, a device and account audit, a court-day checklist and a pocket card of words you can use. Each chapter gives the short answer, shows its reading time and last-reviewed date, and has a Just the steps mode, a Discreet mode and a Leave button."
+        },
+        {
+          "h": "The intent",
+          "p": "A free guide to post-separation abuse, safety, courts, children, feelings and rebuilding. It is for people to whom “leaving turns out to be the middle,” and it tells them: “You’ve found the part the films skip.”"
+        },
+        {
+          "h": "What makes it different",
+          "p": "Most writing stops at the leaving. This book begins there and treats what follows (contact, courts, children, the people who take sides, the body, rebuilding) as the main subject, with a full sources page and a section for professionals."
+        }
+      ]
     },
     "repair": {
       "title": "The Repair",
@@ -160,7 +394,25 @@
         "An honest inventory of the harm",
         "Change measured by the people affected"
       ],
-      "shelfLine": "Stop the harm. Become someone people can trust again."
+      "shelfLine": "Stop the harm. Become someone people can trust again.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A forty-eight-chapter book in seven movements for the person on the other side of it: someone who read a description of manipulation, recognised their own conduct and wants it to stop. It ends with the Card, a one-page summary, and a section on what the book might have wrong."
+        },
+        {
+          "h": "The content",
+          "p": "Before you decide what you are; what you actually did; why, causes not excuses; the people you did it to; stopping; amends, properly; the rest of your life. The tools are named and used: the honesty floor of three admissions, the two exits, the relief test, the shield test, the moment before, the leave-the-room move, and the danger markers that mean stop and get help."
+        },
+        {
+          "h": "The intent",
+          "p": "One objective: “that the people around you have a different year than the last one.” It is written to the person who did the harm, without offering absolution and without calling them a monster."
+        },
+        {
+          "h": "What makes it different",
+          "p": "“Almost every book about coercion is written for the person it was done to. This one is not.” It treats relief as a warning: “Relief is a symptom here, not a result,” and if you finish a chapter feeling better, something has gone wrong. Nothing to buy, no programme, no account, nothing stored, works offline."
+        }
+      ]
     },
     "playbook": {
       "title": "The Pattern Decoder",

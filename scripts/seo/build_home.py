@@ -90,7 +90,7 @@ def main():
         fc = fc.get("books", fc) if isinstance(fc, dict) else fc
         fc = {x["slug"]: x for x in fc} if isinstance(fc, list) else fc
         for b in books:
-            for k in ("statement", "forWhom", "inside", "quote", "shelfLine", "readHref"):
+            for k in ("statement", "forWhom", "inside", "quote", "shelfLine", "readHref", "sections"):
                 if k in fc.get(b["slug"], {}):
                     b[k] = fc[b["slug"]][k]
         print(f"book copy: {sum(1 for b in books if b['slug'] in fc)} of 14 books from {final.relative_to(ROOT)}")
@@ -117,7 +117,7 @@ def main():
         cards.append(f'      <li class="book" data-slug="{b["slug"]}" data-group="{b["group"]}" style="--crop:{b["crop"]}"><a class="bk" href="{E(b["readHref"])}">'
                      f'<span class="seat"><span class="cov"><img src="{url}" alt="" width="{w}" height="{h}" loading="{"eager" if i < 3 else "lazy"}" decoding="async"><i class="sheen"></i></span></span>'
                      f'<h3>{E(b["title"])}</h3><p>{E(b["shelfLine"])}</p></a></li>')
-        client.append({k: b[k] for k in ("slug", "group", "title", "statement", "forWhom", "inside", "quote", "shelfLine", "readHref", "crop")} | {"img": url, "lg": lg})
+        client.append({k: b[k] for k in ("slug", "group", "title", "statement", "forWhom", "inside", "quote", "shelfLine", "readHref", "crop")} | {"sections": b.get("sections", [])} | {"img": url, "lg": lg})
     tools = []
     for t in d["tools"]:
         url, w, h = media(t["img"])
