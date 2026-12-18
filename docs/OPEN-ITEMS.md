@@ -3,6 +3,9 @@
 **Readable per-book version, in priority order: `docs/FINAL-FIX-PLAN.md`.** The one file for everything still to fix, and the plan to fix it.** Last reconciled 2026-12-08 (second pass: all 3 repos, every session record and every Netlify site audited), after all 18 GitHub
 branches were merged into `claude/hopeful-brahmagupta-yzhqr6` and every live page was byte-checked.
 
+## No-tracking release (18 Dec) - built in repo, NOT deployed
+Beacon, counters, Google Fonts (Casting) and off-domain audio/video removed from source and rebuilt for every site in `sites.json` except Fractal². `release-check --all` 21 pass 0 fail; Playwright off-domain crawl of 2,243 repo pages at 1440 and 375 px: zero third-party requests. NOT deployed because the deploy-site gates stop it: repo carries other undeployed work for repair, fractal, music, longafter, portals, press, shop, nfc, and live atwill has a commit NOT in HEAD's history. Owner to say per site: "deploy <site>". Hub needs the exact words "deploy the homepage". Not fixed: separate *.netlify.app sites (noblereactionmap, nfchq, shaeroselotus, noble-nfc-tour, noble-codex-hub) and Fractal² sites. Host-side: Netlify keeps server logs and form submissions (disclosed in hub footer and book Q&A). Pre-existing 375 px overflow: playbook, feminine, wook (live too), repair repo pages.
+
 ## Master /sources page + Freyd corrections (15 Dec) — built, NOT deployed
 
 - [x] **/sources is live** (15 Dec, deploy 6b21857f44ebf5bcb103bcee, owner: "absolutely deploy the source page live" / "just deploying source page for now"). Shipped ONLY `sources.html`; every other homepage file was re-sent unchanged from v20 (commit f3b7631f0), byte-checked against live before and after. STATUS shows hub DRIFT because the repo's regenerated homepage files are newer than live; that is expected.
