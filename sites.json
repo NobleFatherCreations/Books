@@ -490,12 +490,12 @@
       "repoPath": "library/feminine/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v6.1",
-        "deployId": "6b1f6d7921a6b88799afd5ed",
-        "commit": "ac2e2942b",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
+        "date": "2026-12-18",
+        "version": "v6.2",
+        "deployId": "6b24b7c0f4efb1824e01cd61",
+        "commit": "fd89113d3",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics; otherwise identical to previous live"
       }
     },
     {
@@ -548,12 +548,12 @@
       "repoPath": "library/children/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v6.1",
-        "deployId": "6b1f6d86c7d33477a9c9d6fc",
-        "commit": "ac2e2942b",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
+        "date": "2026-12-18",
+        "version": "v6.2",
+        "deployId": "6b24b78a1457276116708085",
+        "commit": "fd89113d3",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics; otherwise identical to previous live"
       }
     },
     {
@@ -808,12 +808,12 @@
       "repoPath": "library/fracture/",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v6.2",
-        "deployId": "6b1fa858f7fb6fa9139bc5bf",
-        "commit": "9233d982c",
-        "branch": "claude/hopeful-brahmagupta-yzhqr6",
-        "note": "v6.2: 138 sources linked, new share card"
+        "date": "2026-12-18",
+        "version": "v6.3",
+        "deployId": "6b24b7c0643cf2b90387db86",
+        "commit": "fd89113d3",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics; otherwise identical to previous live"
       }
     },
     {
@@ -876,12 +876,12 @@
       "repoPath": "library/loop/index.html",
       "section": "library",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v5.1",
-        "deployId": "6b1fa69735303c7642b979a8",
-        "commit": "ddea1d770",
-        "branch": "claude/hopeful-brahmagupta-yzhqr6",
-        "note": "v5.1: sources are links, Sources page (705), new share card"
+        "date": "2026-12-18",
+        "version": "v5.2",
+        "deployId": "6b24b7c1990ff195fc00369f",
+        "commit": "fd89113d3",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics; otherwise identical to previous live"
       }
     },
     {
@@ -1041,12 +1041,12 @@
         "note": "Never shipped. Superseded 2026-09-28 by the one-page-per-tradition redesign. Carried over from its owner decisions: the anonymous Cloudflare visit counter, and truthful privacy wording. Not carried over: the on-device section saver (the redesign keeps its state in the URL instead of storage)."
       },
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v6.2",
-        "deployId": "6b1fa6c243588c4374710076",
-        "commit": "ddea1d770",
-        "branch": "claude/hopeful-brahmagupta-yzhqr6",
-        "note": "v6.2: Decoder links at first mention, /faith/codex restored (was 404), PDFs kept, new share card"
+        "date": "2026-12-18",
+        "version": "v6.3",
+        "deployId": "6b24b7c1458179150ddac9cf",
+        "commit": "fd89113d3",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics; otherwise identical to previous live"
       }
     },
     {

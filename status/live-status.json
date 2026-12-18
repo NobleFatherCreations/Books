@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18 04:32 UTC",
+ "checked": "2026-12-18 04:33 UTC",
  "quick": false,
  "sites": [
   {
@@ -89,7 +89,7 @@
    "title": "Playground Protectors: Free Kids&#x27; Book on Tricky People (Ages 5+)",
    "url": "https://noblefathercreations.com/children",
    "repo": "library/children",
-   "ledgerVersion": "v6.1",
+   "ledgerVersion": "v6.2",
    "state": "MATCH",
    "pagesChecked": 37,
    "pagesDiffer": [],
@@ -100,10 +100,8 @@
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "wook",
