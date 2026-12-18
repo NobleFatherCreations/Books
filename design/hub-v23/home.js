@@ -83,7 +83,7 @@ const desk=matchMedia('(min-width:720px)');
 let sheetOpen=false,cur=null,list=[],y=0,H=100,halfY=0,restY=0,ySpring=null,flip=null,opener=null,flipToken=0;
 const inertEls=[$('#main'),$('footer'),$('#bar')];
 
-function setY(v){y=v;sheet.style.setProperty('--y',v+'px');
+function setY(v){y=v;sheet.style.setProperty('--y',v+'px');if(!desk.matches){sheet.style.setProperty('--off',Math.min(v,halfY)+'px');if(v===0||v===halfY)fitScroll()}
   sheet.style.setProperty('--p',clamp(1-v/Math.max(H,1),0,1).toFixed(4));
   if(!desk.matches){const k=halfY>0?clamp(v/halfY,0,1):0;sheet.style.setProperty('--pk',k.toFixed(3));$('#sh-peek').inert=k<.5}
   const ref=desk.matches?0:halfY,so=clamp(1-(v-ref)/Math.max(H-ref,1),0,1);scrim.style.opacity=String(so);

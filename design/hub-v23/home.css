@@ -249,7 +249,7 @@ footer .f-give a{display:inline-flex;align-items:center;min-height:44px}
 @media(hover:hover){.grab:hover::before{background:#ffffff80;width:48px}}
 .grab:focus-visible{outline-offset:-4px;border-radius:var(--r) var(--r) 0 0}
 .sh-x{display:none}
-.sh-body{flex:1 1 auto;min-height:0;overflow:hidden;padding:0 var(--s3) calc(var(--s5) + env(safe-area-inset-bottom))}
+.sh-body{flex:1 1 auto;min-height:0;overflow:hidden;padding:0 var(--s3) calc(var(--s5) + env(safe-area-inset-bottom) + var(--off,0px))}
 .sh-body.scrolls{overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .sh-in{--cw:min(144px,38vw);display:grid;grid-template-columns:var(--cw) minmax(0,1fr);column-gap:var(--s3);grid-template-rows:calc(var(--cw)*1.5) auto auto;grid-template-areas:"cover head" "act act" "desc desc"}
 .sw{transform:translateX(var(--sx,0px));opacity:var(--so,1)}
@@ -558,3 +558,8 @@ h2.arrive::after{animation:nf-rule .9s var(--ease) both}
 }
 /* note form: fields you can find */
 .fb-form textarea,.fb-form input[type=email]{background:#17130f;border-color:#3a3226}
+
+/* v23.4 (impeccable + apple-design critique, 18 Dec): the 44px floor on every link, and a three-line phone headline */
+.p-also a,.f-sm a{padding-block:14px}
+.f-social a,.elsewhere a{min-width:44px}
+@media(max-width:599px){.hero-copy h1{max-width:none;font-size:clamp(40px,11.2vw,47px)}}
