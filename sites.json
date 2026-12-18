@@ -152,12 +152,12 @@
     ],
     "buildCommand": "python3 scripts/seo/build_home.py && python3 scripts/seo/build_site.py && python3 scripts/visit-counter.py hub/catalogue-redesign.html hub/topics.html hub/about.html hub/sources.html",
     "lastDeploy": {
-      "date": "2026-12-15",
-      "version": "v20.2",
-      "deployId": "6b218e886d07dbb8c3ef52da",
-      "commit": "0a4c60c52",
-      "branch": "claude/hopeful-brahmagupta-yzhqr6",
-      "note": "v20.2 /sources only: Decoder research lists, Fracture source list, Long After and Festie Bible term credits, all links; book colour chips, example searches, Copy button, Cited-in-N badge. Other homepage files unchanged from v20 (f3b7631f0)."
+      "date": "2026-12-18",
+      "version": "v21",
+      "deployId": "6b24a37d77b0b02d2cdac9ce",
+      "commit": "08a9e4dc2",
+      "branch": "claude/laughing-lamport-n1mgkw",
+      "note": "Homepage v21: Newsreader font, full logo crest, one-line book statements, ten finishing effects, styled footer; tracking beacon and /api/visits removed from the homepage"
     },
     "buildNote": "v19 (2026-11-21, deployed): build ONLY with buildCommand (build_site.py writes the SEO head). build_site.py rewrites hub/og.png; restore with git checkout if the card is not meant to change. Test: node scripts/verify-hub.mjs http://127.0.0.1:8765/",
     "tracking": "None (owner order 2026-12-18: no tracking of any kind). The /api/visits function and netlify.toml were deleted in v21; scripts/visit-counter.py now REMOVES any beacon or counter it finds."
