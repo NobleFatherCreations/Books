@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FF5A1F"><title>How a feed decides</title><style>@font-face{font-family:'Anton';src:url(../f/anton.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:'SSerif';src:url(../f/sserif.woff2) format('woff2');font-weight:300 800;font-style:normal;font-display:swap}@font-face{font-family:'SSerif';src:url(../f/sserif-i.woff2) format('woff2');font-weight:300 800;font-style:italic;font-display:swap}
+:root{--flag:#FF5A1F;--k:#0B0A09;--w:#FBFAF6;--tape:#FFE14A}
+*{box-sizing:border-box}html{background:var(--flag)}
+body{margin:0;background:var(--flag);color:var(--k);font:400 1.1875rem/1.6 SSerif,serif;font-variation-settings:"opsz" 18;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.b-rail{position:sticky;top:0;z-index:5;background:var(--k);color:var(--w)}
+.b-rail .row{display:flex;align-items:center;gap:10px;padding:6px 10px}
+.b-rail a.leave{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;background:var(--w);color:var(--k);text-decoration:none;font:400 1.25rem/1 Anton;letter-spacing:.04em;text-transform:uppercase}
+.b-rail a.leave:active,.b-frame:active{transform:scale(.97)}
+.b-rail .where{font:italic 400 1rem/1.2 SSerif;margin-left:auto;text-align:right}
+.perf{height:18px;background:var(--k);background-image:linear-gradient(90deg,var(--flag) 0 12px,transparent 12px);background-size:26px 9px;background-repeat:repeat-x;background-position:7px 4px}
+.perf.w{background-image:linear-gradient(90deg,var(--w) 0 12px,transparent 12px)}
+.b-hero{padding:14px 12px 0;position:relative}
+h1{font:400 clamp(7rem,45vw,22rem)/.8 Anton,sans-serif;letter-spacing:-.01em;text-transform:uppercase;margin:0;color:var(--k)}
+.b-hero h1 span{display:block}.b-hero h1 span+span{margin-top:.04em}
+.b-tag{display:inline-block;background:var(--w);padding:6px 12px 7px;margin:14px 0 0;font:italic 500 1.375rem/1.2 SSerif;border:3px solid var(--k)}
+.b-x{position:absolute;right:8px;top:18px;width:34vw;max-width:200px;pointer-events:none}
+.b-win{background:var(--w);border:3px solid var(--k);margin:14px 12px;padding:16px 16px 18px}
+.b-win p{margin:0 0 10px}.b-win p:last-child{margin:0}
+.tel{display:inline-flex;min-width:64px;min-height:48px;align-items:center;justify-content:center;background:var(--k);color:var(--w);font:400 1.5rem/1 Anton;letter-spacing:.04em;text-decoration:none;margin:2px 4px;padding:0 12px}
+.b-now{display:flex;min-height:56px;align-items:center;justify-content:space-between;background:var(--k);color:var(--w);padding:0 16px;text-decoration:none;font:400 1.375rem/1.1 Anton;letter-spacing:.03em;text-transform:uppercase;margin-top:12px}
+.b-reel{margin:34px 0 0}
+.b-reel header{padding:0 12px 8px;display:flex;align-items:flex-end;gap:12px}
+.b-reel header .rn{font:400 4.5rem/.8 Anton}
+.b-reel h2{font:400 1.75rem/1 Anton;text-transform:uppercase;letter-spacing:.01em;margin:0}
+.b-strip{background:var(--k)}
+.b-frames{display:flex;gap:10px;overflow-x:auto;padding:8px 12px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.b-frame{flex:0 0 72%;max-width:320px;scroll-snap-align:start;background:var(--w);color:var(--k);text-decoration:none;padding:14px 14px 16px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .12s cubic-bezier(.23,1,.32,1)}
+.b-frame b{font:400 1.625rem/1.02 Anton;text-transform:uppercase;letter-spacing:.01em}
+.b-frame span{font-size:1.0625rem;line-height:1.35;margin-top:10px}
+.b-head{padding:20px 12px 18px}
+.b-head .part{font:italic 500 1.125rem/1.3 SSerif;margin:0 0 10px}
+.b-head h1{font-size:clamp(5rem,27vw,13rem);line-height:.84}
+.b-read{background:var(--w);border:3px solid var(--k);margin:0 10px;padding:20px 18px 26px}
+.b-read .q{font:italic 500 1.5rem/1.25 SSerif;font-variation-settings:"opsz" 32;margin:0 0 10px}
+.b-read .meta{font-size:1rem;margin:0 0 20px;padding-bottom:16px;border-bottom:3px solid var(--k)}
+.b-read h2{font:400 1.375rem/1 Anton;text-transform:uppercase;letter-spacing:.03em;margin:0 0 8px}
+.b-read p{margin:0 0 18px}
+.b-pull{font:400 2.5rem/1 Anton;text-transform:uppercase;margin:28px -18px;padding:22px 18px;background:var(--flag);border-top:3px solid var(--k);border-bottom:3px solid var(--k)}
+.b-steps{margin:8px -18px 0}
+.b-steps .b-frame{flex-basis:62%;min-height:190px;border:0}
+.b-steps .b-frame i{font:400 3.5rem/.8 Anton;font-style:normal}
+.b-end{margin:26px 12px 40px;display:flex;align-items:center;gap:12px;font:400 1.375rem/1 Anton;text-transform:uppercase;letter-spacing:.04em}
+.b-end::before{content:"";width:44px;height:44px;border-radius:50%;background:var(--k);flex:none}
+.b-end::after{content:"";height:3px;background:var(--k);flex:1}
+@media(min-width:900px){.b-hero h1 span{display:inline}.b-frame{flex-basis:300px}.b-read{max-width:46rem;margin:auto;padding:36px 48px}.b-pull,.b-steps{margin-left:-48px;margin-right:-48px}.b-head{max-width:1200px;margin:auto}}
+</style></head><body><header class="b-rail"><div class="row"><a class="leave" href="https://www.weather.gov/">Leave</a><span class="where">Part I, the machine that has no motive</span></div><div class="perf"></div></header><article class="b-art"><header class="b-head"><p class="part">Part I: The machine that has no motive</p><h1>How a feed decides</h1></header><div class="b-read"><p class="q">How does the TikTok algorithm work, and how does any feed choose what I see?</p><p class="meta">By Shae Stovell. Last reviewed December 14, 2026. An 8 minute read.</p><h2>The short answer</h2><p>A feed gathers posts you might see, predicts what you’ll do with each one (watch, like, share, skip), turns those predictions into a score, applies rules for safety and variety, and shows the highest scores first. TikTok, Instagram, YouTube and X have each published their own version.</p><p>A recommendation system is software that picks, from everything available, the few items to show one person, by predicting which ones that person is most likely to engage with. Feeds, “Up next” lists, suggested accounts and “you might also like” rows are all recommendation systems. A big app runs dozens of them at once.</p><p>A ranking function is the formula inside a recommendation system that gives each candidate item a score and puts the items in order. The score is built from predictions (how likely you are to watch, like, share or skip) weighted by what the company values.</p><p class="b-pull">Change the weights, and the same posts come out in a different order.</p><p>As of December 2026, Meta’s own description of Instagram’s main feed, updated in June 2026, sets out four steps.</p><div class="b-steps b-strip"><div class="perf w"></div><div class="b-frames"><div class="b-frame"><i>1</i><span><b>Gather</b><br>Collect possible posts, starting with accounts you follow, and remove any that break the rules.</span></div><div class="b-frame"><i>2</i><span><b>Narrow</b><br>A quick, light model picks about 700 of the most relevant.</span></div><div class="b-frame"><i>3</i><span><b>Predict</b><br>Heavier models estimate what you’ll do with each: enjoy it, share it, skip it.</span></div><div class="b-frame"><i>4</i><span><b>Score and sort</b><br>About 500 are scored, rules are applied, and the highest scores are shown first.</span></div></div><div class="perf w"></div></div></div><p class="b-end">End of reel</p></article></body></html>

@@ -1,0 +1,50 @@
+{
+ "sha": "6a7340cae97a",
+ "at": "2026-12-18T07:19:00.627Z",
+ "fails": [],
+ "summary": {
+  "pages checked": "index.html, how-a-feed-decides.html, if-its-happening-right-now.html, contents.html",
+  "views": "phone 390 light and dark, desktop 1440, reduced motion, 320 px, scripts off",
+  "first load (KB)": "index 383, how-a-feed-decides 293, if-its-happening-right-now 294, contents 300",
+  "layout shift": "index 0, how-a-feed-decides 0, if-its-happening-right-now 0, contents 0",
+  "floors": "all passed: no errors, no outside requests, no missing files, no sideways scroll, nothing stored, AA contrast, 44 px targets, text size, layout shift, dead links, words present with scripts off"
+ },
+ "sheets": [
+  "index--phone-light.jpg",
+  "index--phone-dark.jpg",
+  "index--desk-light.jpg",
+  "index--phone-reduced.jpg",
+  "how-a-feed-decides--phone-light.jpg",
+  "how-a-feed-decides--phone-dark.jpg",
+  "how-a-feed-decides--desk-light.jpg",
+  "how-a-feed-decides--phone-reduced.jpg",
+  "if-its-happening-right-now--phone-light.jpg",
+  "if-its-happening-right-now--phone-dark.jpg",
+  "if-its-happening-right-now--desk-light.jpg",
+  "contents--phone-light.jpg",
+  "contents--phone-dark.jpg",
+  "contents--desk-light.jpg"
+ ],
+ "per": {
+  "index": {
+   "kb": 383,
+   "cls": 0,
+   "text": 9411
+  },
+  "how-a-feed-decides": {
+   "kb": 293,
+   "cls": 0,
+   "text": 11605
+  },
+  "if-its-happening-right-now": {
+   "kb": 294,
+   "cls": 0,
+   "text": 11793
+  },
+  "contents": {
+   "kb": 300,
+   "cls": 0,
+   "text": 6894
+  }
+ }
+}

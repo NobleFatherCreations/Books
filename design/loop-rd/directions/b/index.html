@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FF5A1F"><title>The Loop</title><style>@font-face{font-family:'Anton';src:url(../f/anton.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:'SSerif';src:url(../f/sserif.woff2) format('woff2');font-weight:300 800;font-style:normal;font-display:swap}@font-face{font-family:'SSerif';src:url(../f/sserif-i.woff2) format('woff2');font-weight:300 800;font-style:italic;font-display:swap}
+:root{--flag:#FF5A1F;--k:#0B0A09;--w:#FBFAF6;--tape:#FFE14A}
+*{box-sizing:border-box}html{background:var(--flag)}
+body{margin:0;background:var(--flag);color:var(--k);font:400 1.1875rem/1.6 SSerif,serif;font-variation-settings:"opsz" 18;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.b-rail{position:sticky;top:0;z-index:5;background:var(--k);color:var(--w)}
+.b-rail .row{display:flex;align-items:center;gap:10px;padding:6px 10px}
+.b-rail a.leave{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;background:var(--w);color:var(--k);text-decoration:none;font:400 1.25rem/1 Anton;letter-spacing:.04em;text-transform:uppercase}
+.b-rail a.leave:active,.b-frame:active{transform:scale(.97)}
+.b-rail .where{font:italic 400 1rem/1.2 SSerif;margin-left:auto;text-align:right}
+.perf{height:18px;background:var(--k);background-image:linear-gradient(90deg,var(--flag) 0 12px,transparent 12px);background-size:26px 9px;background-repeat:repeat-x;background-position:7px 4px}
+.perf.w{background-image:linear-gradient(90deg,var(--w) 0 12px,transparent 12px)}
+.b-hero{padding:14px 12px 0;position:relative}
+h1{font:400 clamp(7rem,45vw,22rem)/.8 Anton,sans-serif;letter-spacing:-.01em;text-transform:uppercase;margin:0;color:var(--k)}
+.b-hero h1 span{display:block}.b-hero h1 span+span{margin-top:.04em}
+.b-tag{display:inline-block;background:var(--w);padding:6px 12px 7px;margin:14px 0 0;font:italic 500 1.375rem/1.2 SSerif;border:3px solid var(--k)}
+.b-x{position:absolute;right:8px;top:18px;width:34vw;max-width:200px;pointer-events:none}
+.b-win{background:var(--w);border:3px solid var(--k);margin:14px 12px;padding:16px 16px 18px}
+.b-win p{margin:0 0 10px}.b-win p:last-child{margin:0}
+.tel{display:inline-flex;min-width:64px;min-height:48px;align-items:center;justify-content:center;background:var(--k);color:var(--w);font:400 1.5rem/1 Anton;letter-spacing:.04em;text-decoration:none;margin:2px 4px;padding:0 12px}
+.b-now{display:flex;min-height:56px;align-items:center;justify-content:space-between;background:var(--k);color:var(--w);padding:0 16px;text-decoration:none;font:400 1.375rem/1.1 Anton;letter-spacing:.03em;text-transform:uppercase;margin-top:12px}
+.b-reel{margin:34px 0 0}
+.b-reel header{padding:0 12px 8px;display:flex;align-items:flex-end;gap:12px}
+.b-reel header .rn{font:400 4.5rem/.8 Anton}
+.b-reel h2{font:400 1.75rem/1 Anton;text-transform:uppercase;letter-spacing:.01em;margin:0}
+.b-strip{background:var(--k)}
+.b-frames{display:flex;gap:10px;overflow-x:auto;padding:8px 12px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.b-frame{flex:0 0 72%;max-width:320px;scroll-snap-align:start;background:var(--w);color:var(--k);text-decoration:none;padding:14px 14px 16px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .12s cubic-bezier(.23,1,.32,1)}
+.b-frame b{font:400 1.625rem/1.02 Anton;text-transform:uppercase;letter-spacing:.01em}
+.b-frame span{font-size:1.0625rem;line-height:1.35;margin-top:10px}
+.b-head{padding:20px 12px 18px}
+.b-head .part{font:italic 500 1.125rem/1.3 SSerif;margin:0 0 10px}
+.b-head h1{font-size:clamp(5rem,27vw,13rem);line-height:.84}
+.b-read{background:var(--w);border:3px solid var(--k);margin:0 10px;padding:20px 18px 26px}
+.b-read .q{font:italic 500 1.5rem/1.25 SSerif;font-variation-settings:"opsz" 32;margin:0 0 10px}
+.b-read .meta{font-size:1rem;margin:0 0 20px;padding-bottom:16px;border-bottom:3px solid var(--k)}
+.b-read h2{font:400 1.375rem/1 Anton;text-transform:uppercase;letter-spacing:.03em;margin:0 0 8px}
+.b-read p{margin:0 0 18px}
+.b-pull{font:400 2.5rem/1 Anton;text-transform:uppercase;margin:28px -18px;padding:22px 18px;background:var(--flag);border-top:3px solid var(--k);border-bottom:3px solid var(--k)}
+.b-steps{margin:8px -18px 0}
+.b-steps .b-frame{flex-basis:62%;min-height:190px;border:0}
+.b-steps .b-frame i{font:400 3.5rem/.8 Anton;font-style:normal}
+.b-end{margin:26px 12px 40px;display:flex;align-items:center;gap:12px;font:400 1.375rem/1 Anton;text-transform:uppercase;letter-spacing:.04em}
+.b-end::before{content:"";width:44px;height:44px;border-radius:50%;background:var(--k);flex:none}
+.b-end::after{content:"";height:3px;background:var(--k);flex:1}
+@media(min-width:900px){.b-hero h1 span{display:inline}.b-frame{flex-basis:300px}.b-read{max-width:46rem;margin:auto;padding:36px 48px}.b-pull,.b-steps{margin-left:-48px;margin-right:-48px}.b-head{max-width:1200px;margin:auto}}
+</style></head><body><header class="b-rail"><div class="row"><a class="leave" href="https://www.weather.gov/">Leave</a><span class="where">The Loop, a book in 74 chapters</span></div><div class="perf"></div></header><main class="b-main"><section class="b-hero"><svg class="b-x" viewBox="0 0 100 100" aria-hidden="true"><path d="M8 12 C30 30 62 66 92 90 M90 8 C66 34 34 62 10 92" fill="none" stroke="#FBFAF6" stroke-width="7" stroke-linecap="round"/></svg><h1><span>The</span> <span>Loop</span></h1><p class="b-tag">The machine that learns you</p></section><section class="b-win"><p>How feeds, apps and ad systems are built to hold your attention, what that does to you, and what you can change. Explained by how the machine works, not by how scary it is.</p><p><b>This book uses none of the tools it describes: no streaks, no progress bar, no badges, no saved place, nothing stored on your device.</b></p></section><section class="b-win"><p>If you or someone else is in danger right now, call <a class="tel" href="tel:911">911</a>. If you’re thinking about not being here, call or text <a class="tel" href="tel:988">988</a>.</p><a class="b-now" href="#"><span>If it’s happening right now</span><span aria-hidden="true">&#9654;</span></a></section><section class="b-reel"><header><span class="rn" aria-hidden="true">I</span><h2>Part I<br>The machine that has no motive</h2></header><div class="b-strip"><div class="perf w"></div><div class="b-frames"><a class="b-frame" href="chapter.html"><b>You are reading this on it</b><span>Why can’t I stop checking my phone, even when I don’t want to?</span></a><a class="b-frame" href="chapter.html"><b>Nobody designed this</b><span>Are apps designed to be addictive, or did they just turn out that way?</span></a><a class="b-frame" href="chapter.html"><b>How a feed decides</b><span>How does the TikTok algorithm work, and how does any feed choose what I see?</span></a><a class="b-frame" href="chapter.html"><b>The asymmetry</b><span>Does the algorithm know me better than I know myself?</span></a><a class="b-frame" href="chapter.html"><b>What it optimizes for</b><span>Why is social media designed to keep you scrolling?</span></a><a class="b-frame" href="chapter.html"><b>The eight stages, ported</b><span>Why do apps get worse over time, once I’ve come to rely on them?</span></a></div><div class="perf w"></div></div></section><section class="b-reel"><header><span class="rn" aria-hidden="true">II</span><h2>Part II<br>The mechanics</h2></header><div class="b-strip"><div class="perf w"></div><div class="b-frames"><a class="b-frame" href="chapter.html"><b>Variable reward</b><span>Why do I keep checking my phone for no reason?</span></a><a class="b-frame" href="chapter.html"><b>The removal of stopping cues</b><span>How do I stop doomscrolling? I keep telling myself I need more willpower.</span></a><a class="b-frame" href="chapter.html"><b>The interrupt</b><span>Should I turn off notifications on my phone?</span></a><a class="b-frame" href="chapter.html"><b>Manufactured obligation</b><span>Why are Snapchat streaks so addictive, and why does losing one feel so bad?</span></a><a class="b-frame" href="chapter.html"><b>The numbers</b><span>Why do likes matter so much to me, even when I know they shouldn’t?</span></a><a class="b-frame" href="chapter.html"><b>Outrage as fuel</b><span>Why is social media so negative, and why does the angriest stuff always reach me?</span></a></div><div class="perf w"></div></div></section><section class="b-reel"><header><span class="rn" aria-hidden="true">III</span><h2>Part III<br>The economy</h2></header><div class="b-strip"><div class="perf w"></div><div class="b-frames"><a class="b-frame" href="chapter.html"><b>You are not the customer</b><span>If I’m not paying, am I the product?</span></a><a class="b-frame" href="chapter.html"><b>The auction in two hundred milliseconds</b><span>How does real-time bidding work?</span></a><a class="b-frame" href="chapter.html"><b>What it knows, and what it infers</b><span>Is my phone listening to me?</span></a><a class="b-frame" href="chapter.html"><b>Data brokers</b><span>What do data brokers know about me?</span></a></div><div class="perf w"></div></div></section></main></body></html>

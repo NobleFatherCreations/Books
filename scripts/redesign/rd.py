@@ -1,0 +1,488 @@
+#!/usr/bin/env python3
+"""The redesign ledger: one state file per redesign, and the only way a phase is allowed to pass.
+
+Why this exists: ten redesign sessions (docs/redesign/ROOT-CAUSES.md) failed the same way. The rules were prose, so a
+step could be skipped, a check could be reported without being run, and "done" could be said about an older build.
+Here every phase must leave files, this script checks the files, and every result is tied to the hash of the build
+it was measured on. An edit after a check cancels the check. The owner's report is printed from this ledger.
+
+  rd.py start  <slug> "<the owner's words, verbatim>"     open a run in design/<slug>-rd/
+  rd.py status [<slug>]                                    where the run is; what is NOT done comes first
+  rd.py skill  <slug> <skill-name> "<what it returned>"    log a real Skill-tool run (phase 3 needs these)
+  rd.py set    <slug> key=value ...                        build="<cmd>" out=<dir> base=/loop pages=a.html,b.html text=<snap.json>
+  rd.py pass   <slug> <phase>                              check the phase's files; refuses to skip ahead
+  rd.py sha    <slug>                                      hash of the current build
+  rd.py verify <slug>                                      phase 7: run the browser floors on the current build
+  rd.py report <slug>                                      phase 9: write REPORT.md from the ledger
+  rd.py close  <slug>                                      after the owner has the report
+
+Phases: 0 order, 1 before, 2 references, 3 ideas, 4 directions, 5 spec, 6 build, 7 verify, 8 jury, 9 report.
+The process itself is .claude/skills/redesign/SKILL.md.
+"""
+import hashlib, json, re, subprocess, sys, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+PHASES = ["order", "before", "references", "ideas", "directions", "spec", "build", "verify", "jury", "report"]
+IDEA_SKILLS = ["impeccable", "frontend-design", "ui-ux-pro-max", "emil-design-eng", "apple-design"]
+CATEGORIES = ["display type", "reading type", "ground and colour", "page structure", "navigation", "signature interaction",
+              "scroll and motion", "imagery and texture", "micro-details", "contents page", "chapter opening",
+              "chapter ending", "dark theme", "discreet or safety look", "print", "share card"]
+JURY = ["first impression", "distinct identity", "typography", "colour and material", "layout and structure",
+        "motion and interaction", "detail and finish", "phone experience", "fit to the subject"]
+BAR = 9          # every jury category must reach this for the word "finished"
+MAX_ROUNDS = 3   # jury rounds per redesign; after that the report says BELOW BAR, truthfully
+
+
+def die(msg):
+    print("RD FAIL:", msg); sys.exit(1)
+
+
+def run_dir(slug):
+    return ROOT / "design" / f"{slug}-rd"
+
+
+def load(slug):
+    f = run_dir(slug) / "LEDGER.json"
+    if not f.exists():
+        die(f"no redesign open for '{slug}'. Start one: python3 scripts/redesign/rd.py start {slug} \"<owner's words>\"")
+    return json.loads(f.read_text())
+
+
+def save(L):
+    (run_dir(L["slug"]) / "LEDGER.json").write_text(json.dumps(L, indent=1) + "\n")
+
+
+def build_sha(L):
+    out = L.get("out")
+    if not out or not (ROOT / out).is_dir():
+        return None
+    h = hashlib.sha256()
+    for f in sorted((ROOT / out).rglob("*")):
+        if f.is_file() and f.suffix in (".html", ".css", ".js", ".json", ".svg", ".webp", ".avif", ".woff2", ".png", ".jpg"):
+            b = f.read_bytes()
+            if f.suffix == ".html":   # dates stamped by the engine change every day; they are not the design
+                b = re.sub(rb"20\d\d-\d\d-\d\d(T[\d:.+Z-]*)?", b"DATE", b)
+            h.update(str(f.relative_to(ROOT / out)).encode()); h.update(b)
+    return h.hexdigest()[:12]
+
+
+def text(p):
+    return p.read_text(encoding="utf-8") if p.exists() else ""
+
+
+def need(cond, msg, errs):
+    if not cond:
+        errs.append(msg)
+
+
+def reqs(D):
+    """REQUIREMENTS.md rows: | R1 | what | source | STATUS | evidence |"""
+    rows = []
+    for m in re.finditer(r"^\|\s*(R\d+)\s*\|(.*?)\|(.*?)\|(.*?)\|(.*?)\|\s*$", text(D / "REQUIREMENTS.md"), re.M):
+        rows.append({"id": m[1], "what": m[2].strip(), "source": m[3].strip(), "status": m[4].strip().upper(), "evidence": m[5].strip()})
+    return rows
+
+
+def jury_rounds(D):
+    """jury/<sha>/critic-*.md, each with one ```json block {"scores":{category:n}, "cites":[files], "to_ten":{category:"..."}}"""
+    out = {}
+    for d in sorted((D / "jury").glob("*")) if (D / "jury").is_dir() else []:
+        cs = []
+        for f in sorted(d.glob("critic-*.md")):
+            m = re.search(r"```json\s*(.*?)```", f.read_text(), re.S)
+            if m:
+                try:
+                    cs.append(json.loads(m[1]))
+                except Exception as e:
+                    die(f"{f}: the json block does not parse ({e})")
+        if cs:
+            out[d.name] = cs
+    return out
+
+
+# ---------- one check per phase: returns a list of what is missing ----------
+
+def check_order(L, D):
+    e = []
+    need(len(text(D / "ORDER.md").strip()) > 20, "ORDER.md: the owner's words, verbatim", e)
+    b = text(D / "BRIEF.md")
+    for h in ("## Subject and reader", "## Must keep", "## Must not", "## Conflicts settled", "## Live state"):
+        need(h in b, f"BRIEF.md needs the section '{h}'", e)
+    need(len(reqs(D)) >= 5, "REQUIREMENTS.md: one row per thing the owner asked and per standing contract (at least 5 rows: | R1 | what | source | TODO | |)", e)
+    t = D / "TOOLS.json"
+    need(t.exists(), "TOOLS.json: run `rd.py tools <slug>` (probes every skill and tool the process uses)", e)
+    if t.exists():
+        miss = [k for k, v in json.loads(t.read_text()).items() if v is not True]
+        need(not miss or "## Missing tools told to the owner" in b,
+             f"tools missing {miss}: say so to the owner in one sentence and record it in BRIEF.md under '## Missing tools told to the owner'", e)
+    return e
+
+
+def check_before(L, D):
+    e = []
+    shots = list((D / "before").glob("*.jpg")) if (D / "before").is_dir() else []
+    need(len(shots) >= 4, "before/: at least 4 screenshots of what exists now (phone and desktop): `rd.py verify <slug> --before`", e)
+    g = text(D / "before" / "GENERIC.md")
+    cites = set(re.findall(r"[\w./-]+\.jpg", g))
+    need(len(re.findall(r"^- ", g, re.M)) >= 5 and len(cites) >= 3,
+         "before/GENERIC.md: a FRESH agent (not you) lists at least 5 things that read as generic or broken, each citing a before/*.jpg", e)
+    for c in cites:
+        need((D / "before" / Path(c).name).exists(), f"before/GENERIC.md cites {c}, which does not exist", e)
+    return e
+
+
+def check_references(L, D):
+    e = []
+    r = text(D / "REFERENCES.md")
+    need(len(re.findall(r"^### ", r, re.M)) >= 5, "REFERENCES.md: at least 5 real references, each under its own '### name (url or file)' heading", e)
+    need(len(re.findall(r"^steal:", r, re.M | re.I)) >= 5, "REFERENCES.md: each reference needs a 'steal:' line (the one concrete technique we take)", e)
+    need(re.search(r"^seen:", r, re.M | re.I), "REFERENCES.md: each reference says how it was seen ('seen: screenshot <file>' or 'seen: not reachable from here, from memory')", e)
+    return e
+
+
+def check_ideas(L, D):
+    e = []
+    logged = {s["name"] for s in L.get("skills", [])}
+    for s in IDEA_SKILLS:
+        need(s in logged, f"skill '{s}' has not been run and logged (Skill tool, then `rd.py skill {L['slug']} {s} \"...\"`)", e)
+        n = len(re.findall(r"^- IDEA:", text(D / "ideas" / f"{s}.md"), re.M))
+        need(n >= 5, f"ideas/{s}.md: at least 5 lines starting '- IDEA:' that came out of that skill for THIS site (has {n})", e)
+    t = text(D / "TECHNIQUES.md").lower()
+    for c in CATEGORIES:
+        need(re.search(r"^\|\s*" + re.escape(c) + r"\s*\|.*\|\s*(use|not)\b.*\|", t, re.M),
+             f"TECHNIQUES.md: a row for '{c}' (| category | technique | USE or NOT | which skill or reference it came from |)", e)
+    return e
+
+
+def check_directions(L, D):
+    e = []
+    dd = D / "directions"
+    for k in "abc":
+        need((dd / k / "index.html").exists() and (dd / k / "chapter.html").exists(),
+             f"directions/{k}/: index.html and chapter.html, built on the site's real words", e)
+        need((dd / "shots" / f"{k}-phone-index.jpg").exists(), f"directions/shots/{k}-phone-index.jpg (run `rd.py verify <slug> --directions`)", e)
+    need(len(re.findall(r"^concept:", text(dd / "DIRECTIONS.md"), re.M | re.I)) >= 3, "directions/DIRECTIONS.md: a 'concept:' sentence for each of the three", e)
+    dj = dd / "distinct.json"
+    need(dj.exists(), "directions/distinct.json (written by `rd.py verify <slug> --directions`)", e)
+    if dj.exists():
+        for f in json.loads(dj.read_text()).get("fails", []):
+            e.append("directions are not distinct enough: " + f)
+    need((dd / "sheet.jpg").exists(), "directions/sheet.jpg: the side-by-side picture the owner sees", e)
+    p = text(dd / "PICK.md")
+    m = re.search(r"^pick:\s*([abc])\b", p, re.M | re.I)
+    need(m, "directions/PICK.md: 'pick: a|b|c' and 'by: owner' or 'by: jury'", e)
+    if re.search(r"^by:\s*jury", p, re.M | re.I):
+        n = len(list(dd.glob("juror-*.md")))
+        need(n >= 3, f"a jury pick needs 3 fresh jurors (directions/juror-1.md .. juror-3.md); has {n}", e)
+    need("sent:" in p.lower(), "directions/PICK.md: 'sent: yes' once sheet.jpg has been shown to the owner (SendUserFile)", e)
+    return e
+
+
+def check_spec(L, D):
+    e = []
+    d = text(D / "DESIGN.md")
+    need(d.startswith("---") and "colors:" in d and "typography:" in d, "DESIGN.md: token front matter (colors:, typography:) then the reasons, in the DESIGN.md format", e)
+    s = text(D / "STRUCTURE.md")
+    m = re.search(r"^label:\s*(redesign|restyle)\b", s, re.M | re.I)
+    need(m, "STRUCTURE.md: 'label: redesign' or 'label: restyle' (honest name for the work)", e)
+    rebuilt = re.search(r"## Rebuilt(.*?)(?=\n## |\Z)", s, re.S)
+    n = len(re.findall(r"^- ", rebuilt[1], re.M)) if rebuilt else 0
+    if m and m[1].lower() == "redesign":
+        need(n >= 4, f"STRUCTURE.md '## Rebuilt': a redesign changes structure, not paint; list at least 4 structures that are rebuilt (has {n}). Otherwise label it restyle and tell the owner", e)
+    need("## Kept" in s, "STRUCTURE.md '## Kept': what is reused from the old build, said plainly", e)
+    return e
+
+
+def text_changed(L):
+    """Pages whose reader-visible words differ from the snapshot (same rule as scripts/book/text-diff.py), leaving
+    out the pages named in text_except. A page missing from the build counts as changed."""
+    import html as _h
+    def text(h):
+        h = re.sub(r"<(script|style)\b.*?</\1>", " ", h, flags=re.S | re.I)
+        return re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
+    snap = json.loads((ROOT / L["text"]).read_text())
+    skip = set(filter(None, (L.get("text_except") or "").split(",")))
+    out = ROOT / L["out"]; bad = []
+    for name, v in snap.items():
+        if name in skip: continue
+        f = out / name
+        if not f.exists() or text(f.read_text(encoding="utf-8")) != v["text"]: bad.append(name)
+    return bad
+
+def check_build(L, D):
+    e = []
+    need(L.get("build") and L.get("out"), "set the build: rd.py set <slug> build=\"<command>\" out=<folder>", e)
+    sha = build_sha(L)
+    need(sha, "the build folder does not exist yet: run the build", e)
+    if L.get("text") and sha:
+        bad = text_changed(L)
+        need(not bad, "the words changed on %d page(s): %s. Fix them, or name pages whose words the redesign is allowed to change with rd.py set <slug> text_except=index.html (they are listed in the report)" % (len(bad), ", ".join(bad[:8])), e)
+    elif not L.get("text"):
+        need(L.get("text_free"), "no text snapshot set: rd.py set <slug> text=<snap.json> (frozen words), or text_free=1 if the owner allowed new copy", e)
+    return e
+
+
+def check_verify(L, D):
+    e = []
+    sha = build_sha(L)
+    v = D / "verify" / str(sha)
+    m = v / "measures.json"
+    if not m.exists():
+        return [f"the current build ({sha}) has not been verified: `rd.py verify {L['slug']}`. Earlier runs were on other builds and do not count"]
+    M = json.loads(m.read_text())
+    for f in M.get("fails", []):
+        e.append("floor failed: " + f)
+    read = text(v / "READ.md")
+    for s in M.get("sheets", []):
+        mm = re.search(re.escape(s) + r"\s*[:|-]\s*(.{40,})", read)
+        need(mm, f"verify/{sha}/READ.md: open {s} with the Read tool and write one line on what is actually in it ('{s}: ...', 40+ characters)", e)
+    return e
+
+
+def check_jury(L, D):
+    e = []
+    sha = build_sha(L)
+    rounds = jury_rounds(D)
+    if sha not in rounds:
+        return [f"the current build ({sha}) has no jury. Dispatch ONE fresh critic (template: scripts/redesign/JURY.md) and save its answer as jury/{sha}/critic-1.md. "
+                f"Rounds used: {len(rounds)} of {MAX_ROUNDS}"]
+    sheets = json.loads(text(D / "verify" / sha / "measures.json") or "{}").get("sheets", [])
+    for i, c in enumerate(rounds[sha], 1):
+        sc = {k.lower(): v for k, v in c.get("scores", {}).items()}
+        for j in JURY:
+            need(j in sc, f"critic-{i}: no score for '{j}'", e)
+        cited = " ".join(c.get("cites", []))
+        missing = [s for s in sheets if s not in cited]
+        need(not missing, f"critic-{i} did not look at every sheet (missing {missing[:4]}{'...' if len(missing) > 4 else ''}): a jury that skipped pictures does not count", e)
+    return e
+
+
+def check_report(L, D):
+    e = []
+    for r in reqs(D):
+        need(r["status"] in ("DONE", "ADAPTED", "NOT DONE", "OWNER"), f"{r['id']} has status '{r['status']}': every row ends as DONE, ADAPTED, NOT DONE or OWNER", e)
+        if r["status"] in ("DONE", "ADAPTED"):
+            need(len(r["evidence"]) > 5, f"{r['id']} is {r['status']} with no evidence (a file, a measure name or a sheet)", e)
+    need((D / "REPORT.md").exists(), "REPORT.md: `rd.py report <slug>`", e)
+    return e
+
+
+CHECKS = dict(zip(PHASES, [check_order, check_before, check_references, check_ideas, check_directions, check_spec,
+                           check_build, check_verify, check_jury, check_report]))
+
+
+def verdict(L, D):
+    """(word, detail). The only words allowed in a report."""
+    sha = build_sha(L)
+    rounds = jury_rounds(D)
+    if not sha or sha not in rounds:
+        return "NOT JUDGED", f"no jury has seen the current build ({sha})"
+    low = {}
+    for c in rounds[sha]:
+        for k, v in c.get("scores", {}).items():
+            if v < BAR:
+                low[k] = min(v, low.get(k, 10))
+    if not low:
+        return "AT THE BAR", f"every category {BAR}+ on build {sha} (jury round {list(rounds).index(sha) + 1})"
+    left = MAX_ROUNDS - len(rounds)
+    return "BELOW BAR", (f"build {sha}: " + ", ".join(f"{k} {v}" for k, v in sorted(low.items(), key=lambda x: x[1])) +
+                         (f". {left} jury round(s) left: do every 'to_ten' item in one batch, rebuild, verify, re-jury." if left > 0
+                          else ". No jury rounds left: stop, report this truthfully, and let the owner decide."))
+
+
+# ---------- commands ----------
+
+def cmd_start(slug, words):
+    D = run_dir(slug)
+    if (D / "LEDGER.json").exists() and json.loads((D / "LEDGER.json").read_text()).get("state") == "open":
+        die(f"a redesign of '{slug}' is already open: rd.py status {slug}")
+    for sub in ("before", "ideas", "directions", "verify", "jury"):
+        (D / sub).mkdir(parents=True, exist_ok=True)
+    stamp = time.strftime("%Y-%m-%d")
+    (D / "ORDER.md").write_text(f"# The owner's order ({stamp}), word for word\n\n{words}\n")
+    for name, body in (
+        ("BRIEF.md", "# Brief\n\n## Subject and reader\n\n## Must keep\n(functions and promises that survive any look: safety, privacy, URLs, frozen words)\n\n## Must not\n\n## Conflicts settled\n(owner's newest words > the site's own stance > standing rules > old notes; one line each: what clashed, which won, how the loser was adapted)\n\n## Live state\n(what is live, from docs/STATUS.md; where the source is; any stranded branch)\n"),
+        ("REQUIREMENTS.md", "# Requirements\n\nOne row for every separate thing in ORDER.md and every standing contract in BRIEF.md. Status ends as DONE, ADAPTED, NOT DONE or OWNER.\n\n| id | what | source | status | evidence |\n|---|---|---|---|---|\n| R1 |  |  | TODO |  |\n"),
+    ):
+        if not (D / name).exists():
+            (D / name).write_text(body)
+    L = {"slug": slug, "state": "open", "started": stamp, "passed": {}, "skills": [], "decisions": []}
+    save(L)
+    print(f"opened design/{slug}-rd/. The owner's words are saved in ORDER.md.\nNext: phase 0 in .claude/skills/redesign/SKILL.md, then `rd.py pass {slug} order`.")
+
+
+def cmd_tools(slug):
+    L = load(slug); D = run_dir(slug)
+    t = {}
+    for s in IDEA_SKILLS + ["design-director", "better-accessibility", "web-perf"]:
+        t["skill:" + s] = (ROOT / ".claude/skills" / s / "SKILL.md").exists() or f"missing: .claude/skills/{s}"
+    r = subprocess.run(["node", "scripts/redesign/rd-shoot.mjs", "--probe"], cwd=ROOT, capture_output=True, text=True)
+    t["browser"] = True if r.returncode == 0 else ("browser did not start: " + (r.stdout + r.stderr)[-200:])
+    try:
+        import PIL  # noqa: F401
+        t["image library"] = True
+    except Exception:
+        t["image library"] = "PIL missing"
+    (D / "TOOLS.json").write_text(json.dumps(t, indent=1) + "\n")
+    bad = {k: v for k, v in t.items() if v is not True}
+    print("all tools present" if not bad else "MISSING (tell the owner in one sentence before going on):\n" + json.dumps(bad, indent=1))
+
+
+def cmd_status(slug=None, short=False):
+    slugs = [slug] if slug else [p.parent.name[:-3] for p in sorted((ROOT / "design").glob("*-rd/LEDGER.json"))]
+    for s in slugs:
+        L = load(s); D = run_dir(s)
+        if L.get("state") != "open" and not slug:
+            continue
+        nxt = next((p for p in PHASES if p not in L["passed"]), None)
+        sha = build_sha(L)
+        stale = [p for p in ("verify", "jury") if p in L["passed"] and L["passed"][p].get("sha") != sha]
+        word, detail = verdict(L, D)
+        print(f"[redesign {s}] passed: {', '.join(L['passed']) or 'nothing'} | NEXT: {nxt or 'close'} | verdict: {word}" +
+              (f" | CANCELLED by a later edit: {', '.join(stale)}" if stale else ""))
+        if short:
+            print(f"  Follow .claude/skills/redesign/SKILL.md phase '{nxt}'. Say done/verified/finished only as `rd.py report {s}` prints it.")
+            continue
+        print("  " + detail)
+        if nxt:
+            miss = CHECKS[nxt](L, D)
+            print(f"  NOT DONE in phase '{nxt}':" if miss else f"  phase '{nxt}' is ready: rd.py pass {s} {nxt}")
+            for m in miss:
+                print("   - " + m)
+        todo = [r for r in reqs(D) if r["status"] not in ("DONE", "ADAPTED", "OWNER")]
+        if todo:
+            print(f"  requirements not done ({len(todo)}): " + "; ".join(f"{r['id']} {r['what'][:50]}" for r in todo[:12]))
+
+
+def cmd_pass(slug, phase):
+    L = load(slug); D = run_dir(slug)
+    if phase not in PHASES:
+        die("phases: " + ", ".join(PHASES))
+    for p in PHASES[:PHASES.index(phase)]:
+        if p not in L["passed"]:
+            die(f"phase '{p}' has not passed. No skipping ahead: rd.py status {slug}")
+    sha = build_sha(L)
+    for p in ("verify", "jury"):      # an edit after a check cancels the check
+        if p in L["passed"] and L["passed"][p].get("sha") != sha and PHASES.index(phase) > PHASES.index(p):
+            die(f"the build changed after '{p}' passed (was {L['passed'][p].get('sha')}, now {sha}). Run it again on this build")
+    miss = CHECKS[phase](L, D)
+    if miss:
+        print(f"RD FAIL: phase '{phase}' is NOT done:")
+        for m in miss:
+            print(" - " + m)
+        sys.exit(1)
+    L["passed"][phase] = {"at": time.strftime("%Y-%m-%d %H:%M"), "sha": sha}
+    save(L)
+    nxt = next((p for p in PHASES if p not in L["passed"]), "close")
+    print(f"phase '{phase}' PASSED (build {sha}). Next: {nxt}")
+    if phase == "jury":
+        w, d = verdict(L, D); print(f"verdict: {w}: {d}")
+
+
+def cmd_skill(slug, name, note):
+    L = load(slug)
+    if len(note) < 30:
+        die("say what the skill returned (30+ characters). Reading its file is not running it")
+    L["skills"].append({"name": name, "at": time.strftime("%Y-%m-%d %H:%M"), "returned": note}); save(L)
+    print(f"logged {name}")
+
+
+def cmd_set(slug, pairs):
+    L = load(slug)
+    for p in pairs:
+        k, v = p.split("=", 1)
+        L[k] = v.split(",") if k == "pages" else v
+    save(L); print("set:", ", ".join(pairs))
+
+
+def cmd_decide(slug, line):
+    L = load(slug); L["decisions"].append(line); save(L); print("recorded")
+
+
+def cmd_verify(slug, extra):
+    L = load(slug); D = run_dir(slug)
+    mode = "--before" if "--before" in extra else "--directions" if "--directions" in extra else "--build"
+    if mode == "--build":
+        sha = build_sha(L) or die("no build yet")
+        out = D / "verify" / sha
+    else:
+        sha, out = "-", (D / "before" if mode == "--before" else D / "directions")
+    cfg = {"mode": mode[2:], "root": str(ROOT), "site": L.get("out") if mode == "--build" else L.get("live_dir", L.get("out")),
+           "base": L.get("base", "/" + slug), "pages": L.get("pages", ["index.html"]), "out": str(out), "sha": sha,
+           "siblings": L.get("siblings", "").split(",") if L.get("siblings") else [], "floors": L.get("floors", {}),
+           "min_text": int(L.get("min_text", 14)), "budget_kb": int(L.get("budget_kb", 800))}
+    out.mkdir(parents=True, exist_ok=True)
+    r = subprocess.run(["node", "scripts/redesign/rd-shoot.mjs", json.dumps(cfg)], cwd=ROOT)
+    sys.exit(r.returncode)
+
+
+def cmd_report(slug):
+    L = load(slug); D = run_dir(slug)
+    sha = build_sha(L)
+    word, detail = verdict(L, D)
+    R = reqs(D)
+    notdone = [r for r in R if r["status"] not in ("DONE", "ADAPTED")]
+    M = json.loads(text(D / "verify" / str(sha) / "measures.json") or "{}")
+    rounds = jury_rounds(D)
+    o = [f"# Redesign report: {slug} (build {sha}, {time.strftime('%Y-%m-%d %H:%M')})", "",
+         "Printed by `scripts/redesign/rd.py report` from the ledger. Nothing in it is typed by hand.", "",
+         "## NOT done", ""]
+    if word != "AT THE BAR":
+        o.append(f"- **The design is {word}.** {detail}")
+    unpassed = [p for p in PHASES[:-1] if p not in L["passed"] or (p in ("verify", "jury") and L["passed"][p].get("sha") != sha)]
+    if unpassed:
+        o.append("- Phases not passed on this build: " + ", ".join(unpassed))
+    o += [f"- {r['id']} {r['what']} ({r['status']}{': ' + r['evidence'] if r['evidence'] else ''})" for r in notdone]
+    o.append("- **Not live.** Nothing was deployed. It goes live only when you say \"deploy " + slug + "\".")
+    o += ["", "## Verdict", "", f"**{word}**: {detail}", ""]
+    if sha in rounds:
+        o += ["| category | " + " | ".join(f"critic {i}" for i in range(1, len(rounds[sha]) + 1)) + " |", "|---|" + "---|" * len(rounds[sha])]
+        for j in JURY:
+            o.append(f"| {j} | " + " | ".join(str({k.lower(): v for k, v in c.get('scores', {}).items()}.get(j, '-')) for c in rounds[sha]) + " |")
+        tt = [f"- {k}: {v}" for c in rounds[sha] for k, v in c.get("to_ten", {}).items()]
+        if tt:
+            o += ["", "What the jury says would make it a 10:", ""] + tt
+    hist = [(s, min(v for c in cs for v in c.get("scores", {}).values())) for s, cs in rounds.items()]
+    if len(hist) > 1:
+        o += ["", "Jury rounds (build, lowest score): " + ", ".join(f"{s} {m}" for s, m in hist)]
+    o += ["", "## Measured on this build", ""]
+    if M:
+        o += [f"- {k}: {v}" for k, v in M.get("summary", {}).items()]
+        o += [f"- FAILED: {f}" for f in M.get("fails", [])] or ["- every floor passed"]
+        o.append(f"- pictures: design/{slug}-rd/verify/{sha}/ ({len(M.get('sheets', []))} sheets)")
+    else:
+        o.append("- NOT MEASURED: this build has no verify run")
+    o += ["", "## What you asked for, row by row", "", "| id | what | status | evidence |", "|---|---|---|---|"]
+    o += [f"| {r['id']} | {r['what']} | {r['status']} | {r['evidence']} |" for r in R]
+    o += ["", "## Decisions made for you (say the word to reverse any)", ""] + ([f"- {d}" for d in L["decisions"]] or ["- none"])
+    o += ["", "## Skills that ran, and what each gave", ""] + [f"- {s['name']} ({s['at']}): {s['returned']}" for s in L["skills"]]
+    pc = text(D / "PHONE-CARD.md").strip()
+    o += ["", "## Only you can check these (on your phone)", "", pc or "- (none written)"]
+    (D / "REPORT.md").write_text("\n".join(o) + "\n")
+    print("\n".join(o[:60]))
+    print(f"\n(full report: design/{slug}-rd/REPORT.md)")
+
+
+def main(a):
+    if not a:
+        print(__doc__); return
+    c = a[0]
+    if c == "start": cmd_start(a[1], a[2])
+    elif c == "tools": cmd_tools(a[1])
+    elif c == "status": cmd_status(next((x for x in a[1:] if not x.startswith("--")), None), "--short" in a)
+    elif c == "pass": cmd_pass(a[1], a[2])
+    elif c == "skill": cmd_skill(a[1], a[2], a[3])
+    elif c == "set": cmd_set(a[1], a[2:])
+    elif c == "decide": cmd_decide(a[1], a[2])
+    elif c == "sha": print(build_sha(load(a[1])))
+    elif c == "verify": cmd_verify(a[1], a[2:])
+    elif c == "report": cmd_report(a[1])
+    elif c == "close":
+        L = load(a[1]); L["state"] = "closed"; save(L); print("closed")
+    else:
+        print(__doc__)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
