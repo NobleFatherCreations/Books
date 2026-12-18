@@ -156,7 +156,7 @@
  },
  "build": {
   "skin": "design/silence-v1/skin.py",
-  "version": "v5.1",
+  "version": "v5.2",
   "out": "library/silence"
  }
 }

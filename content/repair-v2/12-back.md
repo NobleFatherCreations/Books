@@ -199,7 +199,7 @@ It is not a treatment, a diagnosis or a program, and it can't count as one. It d
 
 This is the fifth edition of The Repair, December 2026: 91 chapters, written first for readers in the US, with one page for [readers elsewhere](ch:outside-the-us). It was written by Shae Stovell with help from AI. How that worked, and what was checked: [noblefathercreations.com/about](/about).
 
-The book has no account, no sign-in and no ads, and keeps nothing you type. Pages count visits with Cloudflare Web Analytics, which Cloudflare says uses no cookies and doesn't track individual visitors. Your browser history does record the visit, so use a private window if that matters.
+The book has no account, no sign-in and no ads, and keeps nothing you type. The site runs no analytics and sets no cookies. The company that hosts it keeps ordinary server records of requests, as any web host does. Your browser history does record the visit, so use a private window if that matters.
 
 Found an error, especially in a law, a phone number or a source? Email dapperdadnfc@gmail.com. Corrections are checked, made and dated.
 
@@ -234,8 +234,6 @@ Where each named idea in the book comes from is in [Terms and who coined them](c
 - Mary E. Larimer, Rebekka S. Palmer and G. Alan Marlatt, *Relapse prevention: An overview of Marlatt's cognitive-behavioral model* (1999). Alcohol Research & Health 23(2), 151-160. https://pmc.ncbi.nlm.nih.gov/articles/PMC6760427
 - James K. McNulty, *The Dark Side of Forgiveness: The Tendency to Forgive Predicts Continued Psychological and Physical Aggression in Marriage* (2011). Personality and Social Psychology Bulletin 37(6), 770-783. https://pmc.ncbi.nlm.nih.gov/articles/PMC4112745/
 - Qinyu Xiao, Lok Ching Li, Ying Lam Au, See Ngueh Tan, Wing Tung Chung and Gilad Feldman, *Licensing via Credentials: Replication Registered Report of Monin and Miller (2001)* (2024). International Review of Social Psychology 37, article 10. https://pmc.ncbi.nlm.nih.gov/articles/PMC12372676/
-- Cloudflare, *Privacy-first web analytics* (blog post on how Web Analytics works without cookies or tracking individuals). https://blog.cloudflare.com/privacy-first-web-analytics
-- Cloudflare, *About Web Analytics* (developer documentation). https://developers.cloudflare.com/web-analytics/about/
 
 === terms-and-who-coined-them
 title: Terms and who coined them

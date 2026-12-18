@@ -169,9 +169,7 @@ function pageHTML({ site, piece, facets, cardURL, master }) {
 <title>${esc(title)} — ${esc(site.name)}</title>
 <meta name="description" content="${esc(descr)}" />
 <link rel="canonical" href="${esc(url)}" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,400&family=Jost:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/css/fonts.css" />
 <link rel="stylesheet" href="/assets/css/theme.css" />
 <link rel="stylesheet" href="/assets/css/piece.css" />
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
@@ -219,7 +217,6 @@ function pageHTML({ site, piece, facets, cardURL, master }) {
   </div>
 </footer>
 
-<!-- Cloudflare Web Analytics --><script defer type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c8d1aea530814aea8c7a92baa2accef3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 `;

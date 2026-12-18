@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18 03:08 UTC",
+ "checked": "2026-12-18 03:26 UTC",
  "quick": false,
  "sites": [
   {
@@ -40,7 +40,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "shadowroot",
@@ -59,7 +61,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "feminine",
@@ -78,7 +82,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "children",
@@ -97,7 +103,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "wook",
@@ -183,7 +191,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "fractal",
@@ -222,7 +232,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "fracture",
@@ -241,7 +253,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "loop",
@@ -260,7 +274,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "scale",
@@ -353,7 +369,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "faith",
@@ -374,7 +392,9 @@
     34
    ],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "music",
@@ -399,7 +419,8 @@
    "beacon": true,
    "problems": [
     "says 349 tactics (should be 335)",
-    "says 25 traditions (should be 34)"
+    "says 25 traditions (should be 34)",
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
    ]
   },
   {
@@ -419,7 +440,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "longafter",
@@ -427,10 +450,12 @@
    "url": "https://noblefathercreations.com/longafter",
    "repo": "library/longafter",
    "ledgerVersion": "v6.1",
-   "state": "MATCH",
+   "state": "DRIFT",
    "pagesChecked": 102,
    "pagesDiffer": [],
-   "pagesMissingLive": [],
+   "pagesMissingLive": [
+    "your-family-and-mutual-friends.html (error: TimeoutError)"
+   ],
    "description": "A free guide to life after leaving an abusive relationship: post-separation abuse, safety, contact, courts, children, feelings and rebuilding.",
    "pageVersion": "v6.1",
    "tactics": [
@@ -438,7 +463,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "silence",
@@ -457,7 +484,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "atwill",
@@ -505,6 +534,7 @@
     "raising-it-internally.html",
     "the-moving-target.html",
     "index.html",
+    "search.html",
     "where-the-power-actually-sits.html",
     "the-after-hours-leash.html",
     "is-my-boss-a-narcissist.html",
@@ -558,13 +588,15 @@
    ],
    "pagesMissingLive": [],
    "description": "A free guide to the coercive workplace for US workers: the tactics, what&#x27;s legal and what isn&#x27;t, your rights by state, and what to do next.",
-   "pageVersion": "v5.1",
+   "pageVersion": null,
    "tactics": [
     335
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "repair",
@@ -683,7 +715,8 @@
    "beacon": true,
    "problems": [
     "meta description repeats the title",
-    "says 310 tactics (should be 335)"
+    "says 310 tactics (should be 335)",
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
    ]
   },
   {
@@ -784,7 +817,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "fractal-entertainment",
@@ -999,7 +1034,8 @@
    "problems": [
     "no meta description",
     "says 349 tactics (should be 335)",
-    "says 25 traditions (should be 34)"
+    "says 25 traditions (should be 34)",
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
    ]
   },
   {
@@ -1026,7 +1062,8 @@
    "problems": [
     "no meta description",
     "says 349 tactics (should be 335)",
-    "says 25 traditions (should be 34)"
+    "says 25 traditions (should be 34)",
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
    ]
   },
   {
@@ -1044,7 +1081,9 @@
    "tactics": [],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   },
   {
    "slug": "how-to-program-nfc-tags",
@@ -1063,7 +1102,9 @@
    ],
    "traditions": [],
    "beacon": true,
-   "problems": []
+   "problems": [
+    "tracking beacon still live (owner removed all tracking 2026-12-18)"
+   ]
   }
  ]
 }

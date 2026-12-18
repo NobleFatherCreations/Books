@@ -45,8 +45,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WOOK = ROOT / "library/wook/index.html"
-AUDIO_BASE = "https://wook-in-sheeps-clothing.netlify.app/audio/"
-VIDEO_BASE = "https://wook-in-sheeps-clothing.netlify.app/video/"
+AUDIO_BASE = "https://noblefathercreations.com/wook/audio/"
+VIDEO_BASE = "https://noblefathercreations.com/wook/video/"
 
 # Free Discernment lives here as a source file too, alongside the hosted
 # tracks, even though the page never links to it directly -- it's what

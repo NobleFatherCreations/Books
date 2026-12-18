@@ -27,6 +27,9 @@ CUT_DESC = r're:<meta name="description" content="[^"]*…"'
 COMMON = [
     ("*.html", "cloudflareinsights", "none", "Owner 2026-12-18: no tracking of any kind (beacon removed)"),
     ("*.html", "api/visits", "none", "Owner 2026-12-18: no visit counter"),
+    ("*.html", "fonts.googleapis.com", "none", "Owner 2026-12-18: no third-party requests (fonts are self-hosted)"),
+    ("*.html", "fonts.gstatic.com", "none", "Owner 2026-12-18: no third-party requests (fonts are self-hosted)"),
+    ("*.html", "re:only an anonymous page visit|tallies (page )?visits|counts? visits with|One anonymous visit counter|anonymous count of visits", "none", "Owner 2026-12-18: no page may say visits are counted"),
     ("*.html", "re:(?<!<em>)(?<!Commission, )988 Suicide and Crisis", "none", "Fix pass A: 988 Suicide & Crisis Lifeline (the FCC page title is a source title)"),
     ("*.html", "Twelve guides for the festival world", "none", "Fix pass A: Festie Bible has 21 guides"),
     ("*.html", "#REPLACE", "none", "Deploy hygiene: no placeholders"),

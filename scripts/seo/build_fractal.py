@@ -19,7 +19,7 @@ import seo_common as S
 OUT = S.ROOT / "library/fractal"
 CONTACT = "dapperdadnfc@gmail.com"
 BOOK = {
-    "slug": "fractal", "contents_eyebrow": "Free to read · 7 essays and 30 sectors", "title": "The Fractal", "version": "v4.1",
+    "slug": "fractal", "contents_eyebrow": "Free to read · 7 essays and 30 sectors", "title": "The Fractal", "version": "v4.2",
     "fonts": ["Fraunces", "Spectral"],
     "theme": {"scheme": "dark", "bg": "#0A0B11", "fg": "#E7E5EE", "fg2": "#A9AAC0", "panel": "#141625",
               "line": "#1F2236", "glow": "#2a1d3d", "acc": "#E5A93C", "accink": "#0A0B11",
@@ -50,7 +50,7 @@ NOTICE_HTML = f"""<section class="fx-notice" id="notice" style="max-width:40rem;
 <p style="margin:0 0 12px"><b>Opinion and interpretation.</b> The framings, comparisons and conclusions are the author&rsquo;s perspective. Where the book refers to real events, it draws on what has been publicly reported.</p>
 <p style="margin:0 0 12px"><b>How it was written.</b> These books were written by me with help from AI. How that worked, and what I checked: <a href="/about" style="color:#E5A93C">noblefathercreations.com/about</a>. Formal reviews have been submitted and are pending.</p>
 <p style="margin:0 0 12px"><b>Not advice.</b> Nothing here is legal, medical, psychological, financial or religious advice, or a diagnosis of anyone. If you are in danger, contact emergency services.</p>
-<p style="margin:0 0 12px"><b>Privacy facts.</b> No ads, no cookies, no accounts. Your place, text size and progress are kept only in this browser on your device. Only an anonymous page visit is counted, through Cloudflare Web Analytics.</p>
+<p style="margin:0 0 12px"><b>Privacy facts.</b> No ads, no cookies, no accounts. Your place, text size and progress are kept only in this browser on your device. The site runs no analytics.</p>
 <p style="margin:0 0 6px"><b>Terms and who coined them.</b> Each of the thirty techniques carries its own line saying where the name comes from. Other named ideas in the book:</p>
 <ul style="margin:0 0 12px;padding-left:1.2em">
 <li>Coercive control: the sociologist Evan Stark, <i>Coercive Control</i> (2007).</li>

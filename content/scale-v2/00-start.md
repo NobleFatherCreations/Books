@@ -125,7 +125,7 @@ The findings in this book come from published research, and each chapter names i
 
 ## Three refusals
 
-**It won't track you.** Nothing you read or tap is stored on your device. There are no ads, cookies, streaks or progress bars, and you never make an account. One anonymous visit counter (Cloudflare Web Analytics) counts page loads; it sets no cookie and records nothing about you.
+**It won't track you.** Nothing you read or tap is stored on your device. There are no ads, cookies, streaks or progress bars, and you never make an account. The site runs no analytics and sets no cookie. The company that hosts it keeps ordinary server records of requests, as any web host does.
 
 The **Leave** button at the top blanks the page at once. One thing to know: if someone checks your phone, a private window hides your history but not what's on your screen.
 

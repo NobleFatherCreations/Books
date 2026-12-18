@@ -40,7 +40,7 @@ spec = _iu.spec_from_file_location("nf_catalogue", ROOT / "scripts/nf-catalogue.
 CAT = _iu.module_from_spec(spec); spec.loader.exec_module(CAT)
 
 BOOK = {
-    "slug": "scale", "title": "The Weighing", "version": "v5.9",
+    "slug": "scale", "title": "The Weighing", "version": "v5.10",
     "description": ("A free book on how to be right about people: telling manipulation from ordinary conflict, "
                     "weighing evidence, checking your own read, and trusting again."),
     "genre": ["Psychology", "Critical thinking", "Self-help"],
@@ -866,7 +866,7 @@ STRINGS = {
     "when": "When", "ask": "Ask yourself", "copy": "Copy this card", "copied": "Copied", "copy_status": "Card copied. Nothing was saved.", "copy_fail": "Could not copy. Select the text instead.",
     "weighs": "This page weighs {kb} KB", "colo_h": "How this page was made",
     "colo_size": "This page", "colo_shared": "Style and script (shared, kept for the next page)", "colo_inline": "inside this page", "colo_fonts": "Fonts", "colo_hosts": "Hosts contacted", "colo_store": "Data stored on your device",
-    "colo_none": "none", "colo_hosts_v": "none, except an anonymous visit counter (no cookies, nothing about you)",
+    "colo_none": "none", "colo_hosts_v": "none",
     "colo_built": "Generated at build", "colo_reload": "Everything here resets when you reload the page.",
     "find_help_bar": "Find help", "gate_on": "You ticked a line. Don\u2019t test. Read the box below.",
     "safe": "In danger right now? Stop weighing and get safe. Call <a href=\"tel:911\">911</a>, call or text <a href=\"tel:988\">988</a> for the 988 Suicide &amp; Crisis Lifeline, or call the National Domestic Violence Hotline at <a href=\"tel:18007997233\">1-800-799-7233</a> (or text START to 88788). <a href=\"{u}\">When weighing stops</a>. The <b>Leave</b> button at the bottom of the screen clears this page instantly.",
@@ -1174,9 +1174,10 @@ def core_index():
             f'<section class="sec" id="toolbox" aria-labelledby="t-h"><h2 id="t-h">Toolbox</h2><p class="lede">Things to keep, print or screenshot.</p>{tools_list()}</section>'
             f'<section class="sec" id="who" aria-labelledby="who-h"><h2 id="who-h">About the author</h2>{about_author(heading=False)}</section>'
             '<section class="sec" id="updates" aria-labelledby="u-h"><h2 id="u-h">Updates</h2>'
+            '<p class="lede"><b>v5.10 · 18 December 2026.</b> Removed all analytics. Nothing on this site counts visits any more, and no page loads anything from another company’s server.</p>'
             '<p class="lede"><b>v5.9 · 15 December 2026.</b> Corrected who named institutional betrayal and when: the psychologist Jennifer Freyd introduced the term in 2008, then set it out with Carly Parnitzke Smith in 2014.</p>'
             f'<p class="lede"><b>v5.8 · 14 December 2026.</b> Every web address on the <a href="{BASE}/sources">Sources</a> page and in each chapter’s sources is now a link, long addresses fit on a phone screen, and there is a new share picture for links.</p>'
-            '<p class="lede"><b>v5.7 · 8 December 2026.</b> The researchers and writers behind the terms this book uses are now credited where each term is explained, in the A to Z, and in a new list of who coined what in How to use this book. A clearer privacy note (one anonymous visit counter, no cookies, nothing saved on your device) and an email address for corrections. '
+            '<p class="lede"><b>v5.7 · 8 December 2026.</b> The researchers and writers behind the terms this book uses are now credited where each term is explained, in the A to Z, and in a new list of who coined what in How to use this book. A clearer privacy note and an email address for corrections. '
             'v5.6 · 6 December 2026. The chapters now read more like a friend talking you through the ideas, in plainer words and full sentences. The kit opens as a small sheet from the cover, and Movement V has its own opener. Every researcher the book names is now credited in a Sources list, including the originators of DARVO, the BITE model and concept creep. '
             'v5 · 1 December 2026. A new design for the whole book. '
             'v4 · 21 November 2026. Every chapter got its own page, a contents page, links to the matching patterns in the '

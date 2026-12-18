@@ -24,7 +24,7 @@ from bs4 import BeautifulSoup
 OUT = S.ROOT / "library/faith"
 CONTACT = "dapperdadnfc@gmail.com"
 BOOK = {
-    "slug": "faith", "title": "The Sacred Divide", "version": "v6.2",
+    "slug": "faith", "title": "The Sacred Divide", "version": "v6.3",
     "fonts": ["Codex Display", "Newsreader"],
     "theme": {"scheme": "dark", "bg": "#141010", "fg": "#ECE4D6", "fg2": "#BCB1A0", "panel": "#1E1817",
               "line": "#2E2624", "glow": "#33231a", "acc": "#C9A35B", "accink": "#141010",
@@ -50,7 +50,7 @@ NOTICE_INDEX = f"""<section id="notice" data-seo-block style="max-width:44rem;ma
 <p style="margin:0 0 12px">The evidence grades on each page are my own judgment as of December 2026, made from the sources listed there. They are not court findings or researchers' verdicts, and a source for each grade is still being added. These grades haven't been reviewed yet, and the institutions haven't been asked to reply.</p>
 <p style="margin:0 0 12px">Every page lists its sources and its own corrections. If you find an error, write to <a href="mailto:{CONTACT}" style="color:#C9A35B">{CONTACT}</a> and it will be reviewed and corrected.</p>
 <p style="margin:0 0 12px">{S.AI_LINE_BOOK.replace('<a href="/about">', '<a href="/about" style="color:#C9A35B">')} {S.REVIEW_LINE}</p>
-<p style="margin:0 0 12px">Privacy facts: no ads, no cookies, no accounts, nothing you read is stored. The only thing counted is an anonymous page visit (Cloudflare Web Analytics).</p>
+<p style="margin:0 0 12px">Privacy facts: no ads, no cookies, no accounts, no analytics, and nothing you read is stored.</p>
 <p style="margin:0 0 12px">Where the names come from: the thirty techniques draw on named research, and each technique's entry on a tradition page says where its name comes from. "Coercive control" is Evan Stark's term (<i>Coercive Control</i>, 2007).</p>
 <p style="margin:0 0 12px">Other named ideas in these pages: cognitive dissonance, Leon Festinger (1957); peak experience, Abraham Maslow (1964); burnout, Herbert Freudenberger (1974); emotional labor, Arlie Hochschild (1983); the shadow, as in shadow work, Carl Jung; ego death, Timothy Leary, Ralph Metzner and Richard Alpert, <i>The Psychedelic Experience</i> (1964); brainwashing, the journalist Edward Hunter (1950).</p>
 <p style="margin:0 0 12px">{S.LICENSE_LINE}</p>
@@ -60,8 +60,8 @@ PAGE_FOOT = (f'<aside data-seo-block style="max-width:44rem;margin:48px auto 120
              f'color:#BCB1A0;font:400 .9375rem/1.6 \'Newsreader\',Georgia,serif"><p style="margin:0 0 8px">By Shae Stovell · Updated '
              f'<time datetime="{S.TODAY}">{S.TODAY_HUMAN}</time> · Free to read</p><p style="margin:0 0 8px">{BOOK["notice_short"]} '
              f'<a href="/faith#notice" style="color:#C9A35B">Full notice</a>.</p><p style="margin:0 0 8px">Found an error? Write to '
-             f'<a href="mailto:{CONTACT}" style="color:#C9A35B">{CONTACT}</a>. No ads, no cookies, no accounts; only an anonymous '
-             f'page visit is counted.</p><p style="margin:0">{S.LICENSE_LINE}</p></aside>')
+             f'<a href="mailto:{CONTACT}" style="color:#C9A35B">{CONTACT}</a>. No ads, no cookies, no accounts, no analytics.'
+             f'</p><p style="margin:0">{S.LICENSE_LINE}</p></aside>')
 # Where each technique's name comes from (one short line under the name, on every tradition page). From the Pattern
 # Decoder's credit register (content/decoder-v20/attributions.tsv); techniques with no known originator get no line.
 NAMED_BY = {

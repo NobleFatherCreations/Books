@@ -308,14 +308,14 @@ For the full steps on image threats, with what to say to a teen, read [Sextortio
 title: How to use this book
 question: Is this book anti-technology?
 seo: How algorithms manipulate you: how to use this free book
-short: The Loop is a free book about how algorithms manipulate attention, and what you can change. It isn't anti-technology. Read any chapter on its own: each starts with a two-minute version and ends with one small step. The book stores nothing about you. An anonymous counter tallies visits to the site.
+short: The Loop is a free book about how algorithms manipulate attention, and what you can change. It isn't anti-technology. Read any chapter on its own: each starts with a two-minute version and ends with one small step. The book stores nothing about you, and the site runs no analytics.
 ---
 ::: summary
 ## The two-minute version
 - This book explains how feeds, apps and ad systems hold attention, and hands you the controls. It won't tell you to throw your phone away.
 - Read any chapter on its own. [Where are you right now?](ch:where-are-you-right-now) sends you to the right one.
 - Each chapter opens with a two-minute version and ends with one small step you can do in three minutes.
-- An anonymous counter tallies visits. The book keeps no record of what you read, and stores nothing on your device.
+- No analytics, no cookies, no accounts. The book keeps no record of what you read, and stores nothing on your device.
 :::
 
 ::: scene
@@ -394,7 +394,7 @@ On eight topics, researchers disagree in good faith. Those chapters open with a 
 
 ## What does this book record about me?
 
-The site counts visits with an anonymous counter, Cloudflare Web Analytics. Cloudflare says it doesn't use cookies or any other data stored on your device for this, and doesn't fingerprint visitors or track individual people. It counts page views.
+The site does not count visits. There is no analytics script, no tracking pixel and no cookie on any page. The company that hosts the site keeps ordinary server records of requests, as any web host does; the book itself runs no analytics.
 
 The book itself has no account, no ads and no notifications. It keeps no record of what you read. It saves no reading position, so it won't open where you left off. There are no streaks, no badges, no progress bar and no "chapters left."
 
@@ -426,7 +426,4 @@ To start at the beginning, read [You are reading this on it](ch:you-are-reading-
 
 ## Sources
 
-- Cloudflare, *Web Analytics* (checked December 2026). https://www.cloudflare.com/web-analytics/
-- Cloudflare, *Cloudflare's privacy-first Web Analytics is now available for everyone* (2020). The Cloudflare Blog. https://blog.cloudflare.com/privacy-first-web-analytics
-- Cloudflare, *About Web Analytics*. Cloudflare Docs (checked December 2026). https://developers.cloudflare.com/web-analytics/about/
 - Henry L. Roediger III and Jeffrey D. Karpicke, *Test-enhanced learning: Taking memory tests improves long-term retention* (2006). Psychological Science 17(3), 249-255. https://pubmed.ncbi.nlm.nih.gov/16507066/

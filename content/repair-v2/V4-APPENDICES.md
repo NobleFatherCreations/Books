@@ -88,7 +88,7 @@ Not clinical. Not a programme. Not a substitute for an assessment, a specialist 
 
 ## About this edition
 This book was written by me with help from AI. How that worked, and what I checked: [noblefathercreations.com/about](/about). Formal reviews have been submitted and are pending.
-Found an error? Write to [dapperdadnfc@gmail.com](mailto:dapperdadnfc@gmail.com) and it will be checked and corrected. Privacy facts: no ads, no cookies, no accounts, nothing you write or read is stored. The only thing counted is an anonymous page visit (Cloudflare Web Analytics).
+Found an error? Write to [dapperdadnfc@gmail.com](mailto:dapperdadnfc@gmail.com) and it will be checked and corrected. Privacy facts: no ads, no cookies, no accounts, nothing you write or read is stored, and the site runs no analytics.
 © 2026 Shae Stovell · Free forever. Share it freely with credit, under the Creative Commons BY-NC-ND 4.0 licence (no selling, no edited copies).
 
 ---
